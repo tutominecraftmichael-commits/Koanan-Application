@@ -56,16 +56,14 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
           "paragraphText": "• Oxydoréduction par voie sèche : réaction d'oxydoréduction qui se déroule en dehors du milieu aqueux.\nLa combustion du magnésium en est un exemple, comme celle des feux d'artifice.",
           "exercise": {
             "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p01_q1",
-            "type": "mcq",
-            "prompt": "Une réaction d'oxydoréduction par voie sèche se déroule :",
+            "type": "true_false",
+            "prompt": "Une oxydoréduction par voie sèche se déroule en dehors du milieu aqueux.",
             "options": [
-              "En solution aqueuse",
-              "En dehors du milieu aqueux",
-              "Uniquement dans l'eau de chaux",
-              "Sans transfert d'électrons"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Dans la combustion du magnésium, la réaction a lieu entre un solide (le magnésium) et un gaz (le dioxygène), hors de toute solution : c'est la voie sèche."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : elle oppose des corps solides ou gazeux, souvent chauffés."
           }
         },
         {
@@ -77,16 +75,15 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
           "paragraphText": "La combustion du magnésium est très vive.\nElle produit une lumière blanche intense et une fumée blanche d'oxyde de magnésium qui se dépose.",
           "exercise": {
             "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p01_q2",
-            "type": "mcq",
-            "prompt": "Le produit formé lors de la combustion du magnésium est :",
+            "type": "fill_words",
+            "prompt": "La combustion du magnésium produit de l’oxyde de ___.",
             "options": [
-              "Du dioxyde de carbone",
-              "De l'oxyde de magnésium $MgO$",
-              "Du cuivre métallique",
-              "De l'alumine"
+              "magnésium",
+              "cuivre",
+              "carbone"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La fumée blanche observée est constituée de particules solides d'oxyde de magnésium."
+            "correctAnswerIndex": 0,
+            "explanation": "2 Mg + O₂ → 2 MgO."
           }
         },
         {
@@ -98,16 +95,15 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
           "paragraphText": "Chaque atome de magnésium se transforme en cation en cédant 2 électrons.\nCéder des électrons est une oxydation : le magnésium est le réducteur de cette réaction.",
           "exercise": {
             "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p01_q3",
-            "type": "mcq",
-            "prompt": "Dans la demi-équation du magnésium, le nombre d'électrons cédés par atome est :",
+            "type": "fill_words",
+            "prompt": "Lors de sa combustion, chaque atome de magnésium cède ___ électrons.",
             "options": [
-              "1",
-              "4",
               "2",
-              "0"
+              "1",
+              "4"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L'atome $Mg$ devient l'ion $Mg^{2+}$ : il a perdu exactement 2 électrons."
+            "correctAnswerIndex": 0,
+            "explanation": "Mg → Mg²⁺ + 2 e⁻."
           }
         },
         {
@@ -209,42 +205,38 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p01_q1",
-          "type": "mcq",
-          "prompt": "Une réaction d'oxydoréduction par voie sèche se déroule :",
+          "type": "true_false",
+          "prompt": "Une oxydoréduction par voie sèche se déroule en dehors du milieu aqueux.",
           "options": [
-            "En solution aqueuse",
-            "En dehors du milieu aqueux",
-            "Uniquement dans l'eau de chaux",
-            "Sans transfert d'électrons"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Dans la combustion du magnésium, la réaction a lieu entre un solide (le magnésium) et un gaz (le dioxygène), hors de toute solution : c'est la voie sèche."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : elle oppose des corps solides ou gazeux, souvent chauffés."
         },
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p01_q2",
-          "type": "mcq",
-          "prompt": "Le produit formé lors de la combustion du magnésium est :",
+          "type": "fill_words",
+          "prompt": "La combustion du magnésium produit de l’oxyde de ___.",
           "options": [
-            "Du dioxyde de carbone",
-            "De l'oxyde de magnésium $MgO$",
-            "Du cuivre métallique",
-            "De l'alumine"
+            "magnésium",
+            "cuivre",
+            "carbone"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La fumée blanche observée est constituée de particules solides d'oxyde de magnésium."
+          "correctAnswerIndex": 0,
+          "explanation": "2 Mg + O₂ → 2 MgO."
         },
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p01_q3",
-          "type": "mcq",
-          "prompt": "Dans la demi-équation du magnésium, le nombre d'électrons cédés par atome est :",
+          "type": "fill_words",
+          "prompt": "Lors de sa combustion, chaque atome de magnésium cède ___ électrons.",
           "options": [
-            "1",
-            "4",
             "2",
-            "0"
+            "1",
+            "4"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L'atome $Mg$ devient l'ion $Mg^{2+}$ : il a perdu exactement 2 électrons."
+          "correctAnswerIndex": 0,
+          "explanation": "Mg → Mg²⁺ + 2 e⁻."
         },
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p01_q4",
@@ -343,16 +335,15 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
           "paragraphText": "L'expérience montre un dépôt rouge sur les parois du tube à essais.\nCette couleur caractéristique est celle du cuivre métallique formé.",
           "exercise": {
             "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p02_q1",
-            "type": "mcq",
-            "prompt": "Le dépôt rouge formé dans le tube est :",
+            "type": "fill_words",
+            "prompt": "En chauffant de l’oxyde de cuivre II avec du carbone, on obtient un dépôt rouge de ___ métallique.",
             "options": [
-              "De l'oxyde de cuivre",
-              "Du carbone",
-              "Du cuivre métallique",
-              "De l'alumine"
+              "cuivre",
+              "fer",
+              "zinc"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L'oxyde de cuivre, noir au départ, est réduit en cuivre de couleur rouge brique."
+            "correctAnswerIndex": 0,
+            "explanation": "L’oxyde de cuivre II est réduit en cuivre."
           }
         },
         {
@@ -364,16 +355,15 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
           "paragraphText": "Le carbone est oxydé pendant la réaction.\nLe gaz produit est mis en évidence par l'eau de chaux, qu'il trouble.",
           "exercise": {
             "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p02_q2",
-            "type": "mcq",
-            "prompt": "Le gaz formé, qui trouble l'eau de chaux, est :",
+            "type": "fill_words",
+            "prompt": "Le gaz formé par l’oxyde de cuivre II chauffé avec du carbone trouble l’eau de chaux : c’est le ___.",
             "options": [
-              "Le dioxygène",
-              "Le dihydrogène",
-              "Le monoxyde de carbone",
-              "Le dioxyde de carbone"
+              "dioxyde de carbone",
+              "dioxygène",
+              "dihydrogène"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le trouble de l'eau de chaux est le test caractéristique du dioxyde de carbone."
+            "correctAnswerIndex": 0,
+            "explanation": "2 CuO + C → 2 Cu + CO₂."
           }
         },
         {
@@ -385,16 +375,14 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
           "paragraphText": "L'oxyde de cuivre II perd son oxygène et donne le métal : il est réduit, donc il joue le rôle d'oxydant.\nLe carbone gagne cet oxygène et se transforme en dioxyde de carbone : il est oxydé, donc réducteur.",
           "exercise": {
             "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p02_q3",
-            "type": "mcq",
-            "prompt": "On chauffe un mélange d'oxyde de cuivre II et de carbone, deux solides : il se forme du cuivre et du dioxyde de carbone. Dans cette réaction, quel est le réducteur ?",
+            "type": "true_false",
+            "prompt": "On chauffe de l’oxyde de cuivre II avec du carbone : il se forme du cuivre et du dioxyde de carbone. Le réducteur est l’oxyde de cuivre II.",
             "options": [
-              "Le carbone",
-              "L'oxyde de cuivre II",
-              "Le cuivre formé",
-              "Le dioxyde de carbone formé"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Le carbone est oxydé de l'état 0 à l'état +IV : c'est lui le réducteur."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : le réducteur est le carbone ; il est oxydé en dioxyde de carbone."
           }
         },
         {
@@ -496,42 +484,38 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p02_q1",
-          "type": "mcq",
-          "prompt": "Le dépôt rouge formé dans le tube est :",
+          "type": "fill_words",
+          "prompt": "En chauffant de l’oxyde de cuivre II avec du carbone, on obtient un dépôt rouge de ___ métallique.",
           "options": [
-            "De l'oxyde de cuivre",
-            "Du carbone",
-            "Du cuivre métallique",
-            "De l'alumine"
+            "cuivre",
+            "fer",
+            "zinc"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L'oxyde de cuivre, noir au départ, est réduit en cuivre de couleur rouge brique."
+          "correctAnswerIndex": 0,
+          "explanation": "L’oxyde de cuivre II est réduit en cuivre."
         },
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p02_q2",
-          "type": "mcq",
-          "prompt": "Le gaz formé, qui trouble l'eau de chaux, est :",
+          "type": "fill_words",
+          "prompt": "Le gaz formé par l’oxyde de cuivre II chauffé avec du carbone trouble l’eau de chaux : c’est le ___.",
           "options": [
-            "Le dioxygène",
-            "Le dihydrogène",
-            "Le monoxyde de carbone",
-            "Le dioxyde de carbone"
+            "dioxyde de carbone",
+            "dioxygène",
+            "dihydrogène"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le trouble de l'eau de chaux est le test caractéristique du dioxyde de carbone."
+          "correctAnswerIndex": 0,
+          "explanation": "2 CuO + C → 2 Cu + CO₂."
         },
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p02_q3",
-          "type": "mcq",
-          "prompt": "On chauffe un mélange d'oxyde de cuivre II et de carbone, deux solides : il se forme du cuivre et du dioxyde de carbone. Dans cette réaction, quel est le réducteur ?",
+          "type": "true_false",
+          "prompt": "On chauffe de l’oxyde de cuivre II avec du carbone : il se forme du cuivre et du dioxyde de carbone. Le réducteur est l’oxyde de cuivre II.",
           "options": [
-            "Le carbone",
-            "L'oxyde de cuivre II",
-            "Le cuivre formé",
-            "Le dioxyde de carbone formé"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Le carbone est oxydé de l'état 0 à l'état +IV : c'est lui le réducteur."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : le réducteur est le carbone ; il est oxydé en dioxyde de carbone."
         },
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p02_q4",
@@ -639,16 +623,15 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
           "paragraphText": "• Aluminothermie : réduction d'un oxyde métallique par l'aluminium métallique.\nIci, l'oxyde ferrique est réduit et il se forme de l'alumine, une poudre blanche.",
           "exercise": {
             "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p03_q1",
-            "type": "mcq",
-            "prompt": "Le produit oxyde formé lors de l'aluminothermie de l'oxyde ferrique est :",
+            "type": "fill_words",
+            "prompt": "L’aluminothermie de l’oxyde ferrique produit du fer et de l’___.",
             "options": [
-              "L'oxyde de magnésium",
-              "L'alumine $Al_2O_3$",
-              "L'oxyde de cuivre",
-              "Le dioxyde de carbone"
+              "alumine",
+              "oxyde de magnésium",
+              "acier"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La poudre blanche observée après la combustion est l'alumine."
+            "correctAnswerIndex": 0,
+            "explanation": "Fe₂O₃ + 2 Al → 2 Fe + Al₂O₃ (alumine)."
           }
         },
         {
@@ -660,16 +643,14 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
           "paragraphText": "L'aluminium métallique se transforme en ion $Al^{3+}$.\nPour respecter la charge, il cède exactement 3 électrons.",
           "exercise": {
             "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p03_q2",
-            "type": "mcq",
-            "prompt": "L'aluminium cède, par atome :",
+            "type": "true_false",
+            "prompt": "Dans l’aluminothermie, chaque atome d’aluminium cède 3 électrons.",
             "options": [
-              "1 électron",
-              "2 électrons",
-              "3 électrons",
-              "6 électrons"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L'ion formé est $Al^{3+}$ : la perte est de 3 électrons, compensée par les 3 électrons captés par $Fe^{3+}$."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : Al → Al³⁺ + 3 e⁻."
           }
         },
         {
@@ -702,16 +683,15 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
           "paragraphText": "Le chrome métallique est préparé industriellement par aluminothermie.\nOn part de l'oxyde de chrome III et de l'aluminium, et on obtient le chrome et l'alumine.",
           "exercise": {
             "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p03_q4",
-            "type": "mcq",
-            "prompt": "Par aluminothermie, on prépare industriellement :",
+            "type": "fill_words",
+            "prompt": "Par aluminothermie, on prépare industriellement le ___.",
             "options": [
-              "Le magnésium",
-              "Le cuivre",
-              "Le chrome",
-              "Le carbone"
+              "chrome",
+              "cuivre",
+              "carbone"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L'aluminium réduit l'oxyde de chrome III selon $Cr_2O_3 + 2Al \\rightarrow 2Cr + Al_2O_3$ : on obtient du chrome métallique et de l'alumine."
+            "correctAnswerIndex": 0,
+            "explanation": "Cr₂O₃ + 2 Al → 2 Cr + Al₂O₃."
           }
         },
         {
@@ -792,29 +772,26 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p03_q1",
-          "type": "mcq",
-          "prompt": "Le produit oxyde formé lors de l'aluminothermie de l'oxyde ferrique est :",
+          "type": "fill_words",
+          "prompt": "L’aluminothermie de l’oxyde ferrique produit du fer et de l’___.",
           "options": [
-            "L'oxyde de magnésium",
-            "L'alumine $Al_2O_3$",
-            "L'oxyde de cuivre",
-            "Le dioxyde de carbone"
+            "alumine",
+            "oxyde de magnésium",
+            "acier"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La poudre blanche observée après la combustion est l'alumine."
+          "correctAnswerIndex": 0,
+          "explanation": "Fe₂O₃ + 2 Al → 2 Fe + Al₂O₃ (alumine)."
         },
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p03_q2",
-          "type": "mcq",
-          "prompt": "L'aluminium cède, par atome :",
+          "type": "true_false",
+          "prompt": "Dans l’aluminothermie, chaque atome d’aluminium cède 3 électrons.",
           "options": [
-            "1 électron",
-            "2 électrons",
-            "3 électrons",
-            "6 électrons"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L'ion formé est $Al^{3+}$ : la perte est de 3 électrons, compensée par les 3 électrons captés par $Fe^{3+}$."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : Al → Al³⁺ + 3 e⁻."
         },
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p03_q3",
@@ -831,16 +808,15 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p03_q4",
-          "type": "mcq",
-          "prompt": "Par aluminothermie, on prépare industriellement :",
+          "type": "fill_words",
+          "prompt": "Par aluminothermie, on prépare industriellement le ___.",
           "options": [
-            "Le magnésium",
-            "Le cuivre",
-            "Le chrome",
-            "Le carbone"
+            "chrome",
+            "cuivre",
+            "carbone"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L'aluminium réduit l'oxyde de chrome III selon $Cr_2O_3 + 2Al \\rightarrow 2Cr + Al_2O_3$ : on obtient du chrome métallique et de l'alumine."
+          "correctAnswerIndex": 0,
+          "explanation": "Cr₂O₃ + 2 Al → 2 Cr + Al₂O₃."
         },
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p03_q5",
@@ -936,16 +912,15 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
           "paragraphText": "• Nombre d'oxydation : nombre algébrique qui indique l'état d'oxydation d'un élément dans l'espèce chimique considérée.\nIl s'écrit en chiffres romains, avec un signe plus ou moins.",
           "exercise": {
             "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p04_q1",
-            "type": "mcq",
-            "prompt": "Le nombre d'oxydation s'écrit :",
+            "type": "fill_words",
+            "prompt": "Le nombre d’oxydation s’écrit en chiffres ___, précédés d’un signe + ou −.",
             "options": [
-              "En chiffres arabes sans signe",
-              "En chiffres romains précédés d'un signe + ou -",
-              "Toujours sans signe",
-              "En lettres uniquement"
+              "romains",
+              "arabes",
+              "décimaux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "C'est la remarque qui suit la définition dans la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "Exemples : +II, −II, +IV."
           }
         },
         {
@@ -957,16 +932,14 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
           "paragraphText": "Un élément à l'état de corps pur simple n'a ni gagné ni perdu d'électrons.\nLa leçon donne en exemples le sodium et le fer, de nombre d'oxydation nul.",
           "exercise": {
             "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p04_q2",
-            "type": "mcq",
-            "prompt": "Le nombre d'oxydation d'un élément dans un corps pur simple est :",
+            "type": "true_false",
+            "prompt": "Dans un corps pur simple, le nombre d’oxydation d’un élément vaut +I.",
             "options": [
-              "+I",
-              "-II",
-              "Égal à sa charge",
-              "Nul"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Un corps pur simple n'a ni gagné ni perdu d'électrons : par exemple le sodium $Na$ et le fer $Fe$ ont un nombre d'oxydation de 0."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : dans un corps pur simple (O₂, Fe, H₂…), il est nul."
           }
         },
         {
@@ -1020,16 +993,15 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
           "paragraphText": "On pose l'équation de neutralité pour $CO_2$, avec l'oxygène à -II.\nLe carbone compense à lui seul deux fois -II.",
           "exercise": {
             "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p04_q5",
-            "type": "mcq",
-            "prompt": "Le nombre d'oxydation du carbone dans $CO_2$ est :",
+            "type": "fill_words",
+            "prompt": "Dans CO₂, le nombre d’oxydation du carbone est ___.",
             "options": [
+              "+IV",
               "+II",
-              "+VI",
-              "0",
-              "+IV"
+              "−II"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Dans $CO_2$, la somme des nombres d'oxydation est nulle : $x + 2 \\times (-II) = 0$, donc $x = +IV$."
+            "correctAnswerIndex": 0,
+            "explanation": "x + 2 × (−II) = 0, donc x = +IV."
           }
         },
         {
@@ -1089,29 +1061,26 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p04_q1",
-          "type": "mcq",
-          "prompt": "Le nombre d'oxydation s'écrit :",
+          "type": "fill_words",
+          "prompt": "Le nombre d’oxydation s’écrit en chiffres ___, précédés d’un signe + ou −.",
           "options": [
-            "En chiffres arabes sans signe",
-            "En chiffres romains précédés d'un signe + ou -",
-            "Toujours sans signe",
-            "En lettres uniquement"
+            "romains",
+            "arabes",
+            "décimaux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "C'est la remarque qui suit la définition dans la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "Exemples : +II, −II, +IV."
         },
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p04_q2",
-          "type": "mcq",
-          "prompt": "Le nombre d'oxydation d'un élément dans un corps pur simple est :",
+          "type": "true_false",
+          "prompt": "Dans un corps pur simple, le nombre d’oxydation d’un élément vaut +I.",
           "options": [
-            "+I",
-            "-II",
-            "Égal à sa charge",
-            "Nul"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Un corps pur simple n'a ni gagné ni perdu d'électrons : par exemple le sodium $Na$ et le fer $Fe$ ont un nombre d'oxydation de 0."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : dans un corps pur simple (O₂, Fe, H₂…), il est nul."
         },
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p04_q3",
@@ -1141,16 +1110,15 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p04_q5",
-          "type": "mcq",
-          "prompt": "Le nombre d'oxydation du carbone dans $CO_2$ est :",
+          "type": "fill_words",
+          "prompt": "Dans CO₂, le nombre d’oxydation du carbone est ___.",
           "options": [
+            "+IV",
             "+II",
-            "+VI",
-            "0",
-            "+IV"
+            "−II"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Dans $CO_2$, la somme des nombres d'oxydation est nulle : $x + 2 \\times (-II) = 0$, donc $x = +IV$."
+          "correctAnswerIndex": 0,
+          "explanation": "x + 2 × (−II) = 0, donc x = +IV."
         },
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p04_q6",
@@ -1227,16 +1195,14 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
           "paragraphText": "Une augmentation du nombre d'oxydation traduit une perte d'électrons.\nLe corps qui contient cet élément est alors le réducteur de la réaction.",
           "exercise": {
             "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p05_q1",
-            "type": "mcq",
-            "prompt": "Si le nombre d'oxydation d'un élément augmente, cet élément subit :",
+            "type": "true_false",
+            "prompt": "Si le nombre d’oxydation d’un élément augmente, cet élément subit une oxydation.",
             "options": [
-              "Une réduction",
-              "Une oxydation",
-              "Aucune transformation",
-              "Une simple dilution"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Un nombre d'oxydation qui augmente traduit une perte d'électrons, c'est-à-dire une oxydation."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : à l’inverse, s’il diminue, l’élément subit une réduction."
           }
         },
         {
@@ -1269,16 +1235,15 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
           "paragraphText": "Le magnésium part de l'état de corps pur simple, de nombre d'oxydation 0.\nIl finit en ion $Mg^{2+}$, de nombre d'oxydation +II.",
           "exercise": {
             "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p05_q3",
-            "type": "mcq",
-            "prompt": "Dans la combustion du magnésium, son nombre d'oxydation passe de :",
+            "type": "fill_words",
+            "prompt": "Dans la combustion du magnésium, le nombre d’oxydation du magnésium passe de 0 à ___.",
             "options": [
-              "+II à 0",
-              "0 à -II",
-              "+II à +IV",
-              "0 à +II"
+              "+II",
+              "−II",
+              "+IV"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Il augmente de 0 (corps pur simple $Mg$) à +II (ion $Mg^{2+}$) : le magnésium a perdu deux électrons, il a été oxydé."
+            "correctAnswerIndex": 0,
+            "explanation": "Mg devient Mg²⁺ dans MgO : il est oxydé."
           }
         },
         {
@@ -1332,16 +1297,15 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
           "paragraphText": "Piège de vocabulaire : l'oxydant est le corps qui contient l'élément dont le nombre d'oxydation diminue.\nC'est l'autre corps, le réducteur, qui est oxydé.",
           "exercise": {
             "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p05_q6",
-            "type": "mcq",
-            "prompt": "Le corps oxydé dans une réaction est :",
+            "type": "fill_words",
+            "prompt": "Dans une réaction d’oxydoréduction, le corps oxydé est le ___.",
             "options": [
-              "L'oxydant",
-              "Celui dont un élément voit son nombre d'oxydation diminuer",
-              "Le réducteur",
-              "Toujours un produit"
+              "réducteur",
+              "oxydant",
+              "solvant"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le réducteur est oxydé : son nombre d'oxydation augmente pendant qu'il fait réduire l'oxydant."
+            "correctAnswerIndex": 0,
+            "explanation": "Le réducteur cède des électrons : il est oxydé."
           }
         },
         {
@@ -1380,16 +1344,14 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p05_q1",
-          "type": "mcq",
-          "prompt": "Si le nombre d'oxydation d'un élément augmente, cet élément subit :",
+          "type": "true_false",
+          "prompt": "Si le nombre d’oxydation d’un élément augmente, cet élément subit une oxydation.",
           "options": [
-            "Une réduction",
-            "Une oxydation",
-            "Aucune transformation",
-            "Une simple dilution"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Un nombre d'oxydation qui augmente traduit une perte d'électrons, c'est-à-dire une oxydation."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : à l’inverse, s’il diminue, l’élément subit une réduction."
         },
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p05_q2",
@@ -1406,16 +1368,15 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p05_q3",
-          "type": "mcq",
-          "prompt": "Dans la combustion du magnésium, son nombre d'oxydation passe de :",
+          "type": "fill_words",
+          "prompt": "Dans la combustion du magnésium, le nombre d’oxydation du magnésium passe de 0 à ___.",
           "options": [
-            "+II à 0",
-            "0 à -II",
-            "+II à +IV",
-            "0 à +II"
+            "+II",
+            "−II",
+            "+IV"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Il augmente de 0 (corps pur simple $Mg$) à +II (ion $Mg^{2+}$) : le magnésium a perdu deux électrons, il a été oxydé."
+          "correctAnswerIndex": 0,
+          "explanation": "Mg devient Mg²⁺ dans MgO : il est oxydé."
         },
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p05_q4",
@@ -1445,16 +1406,15 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p05_q6",
-          "type": "mcq",
-          "prompt": "Le corps oxydé dans une réaction est :",
+          "type": "fill_words",
+          "prompt": "Dans une réaction d’oxydoréduction, le corps oxydé est le ___.",
           "options": [
-            "L'oxydant",
-            "Celui dont un élément voit son nombre d'oxydation diminuer",
-            "Le réducteur",
-            "Toujours un produit"
+            "réducteur",
+            "oxydant",
+            "solvant"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le réducteur est oxydé : son nombre d'oxydation augmente pendant qu'il fait réduire l'oxydant."
+          "correctAnswerIndex": 0,
+          "explanation": "Le réducteur cède des électrons : il est oxydé."
         },
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p05_relier",
@@ -1519,16 +1479,15 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
           "paragraphText": "Le soufre passe de +VI dans l'acide sulfurique à +IV dans le dioxyde de soufre.\nLe carbone passe de 0 à +IV dans le dioxyde de carbone.",
           "exercise": {
             "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p06_q1",
-            "type": "mcq",
-            "prompt": "La réaction entre le carbone et l'acide sulfurique concentré est une oxydoréduction car :",
+            "type": "fill_words",
+            "prompt": "Le carbone et l’acide sulfurique concentré donnent une oxydoréduction : les nombres d’oxydation du soufre et du ___ varient.",
             "options": [
-              "Elle dégage de la chaleur seulement",
-              "Les nombres d'oxydation du soufre et du carbone varient",
-              "Elle produit de l'eau",
-              "Elle se fait à chaud"
+              "carbone",
+              "hydrogène",
+              "fer"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le soufre passe de +VI dans $H_2SO_4$ à +IV dans $SO_2$ (réduction) et le carbone de 0 à +IV dans $CO_2$ (oxydation) : ces variations prouvent le caractère redox."
+            "correctAnswerIndex": 0,
+            "explanation": "Le carbone est oxydé et le soufre est réduit."
           }
         },
         {
@@ -1582,16 +1541,14 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
           "paragraphText": "Le minerai de fer contient de l'oxyde de fer III mélangé à de la gangue.",
           "exercise": {
             "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p06_q4",
-            "type": "mcq",
-            "prompt": "Dans le haut fourneau, l'oxyde de fer III est réduit par :",
+            "type": "true_false",
+            "prompt": "Dans le haut fourneau, l’oxyde de fer III est réduit par l’aluminium.",
             "options": [
-              "Le monoxyde de carbone",
-              "L'aluminium",
-              "Le magnésium",
-              "La soude"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Au haut fourneau, le monoxyde de carbone réduit l'oxyde de fer III : $Fe_2O_3 + 3CO \\rightarrow 2Fe + 3CO_2$."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : il est réduit par le monoxyde de carbone CO."
           }
         },
         {
@@ -1603,16 +1560,15 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
           "paragraphText": "Le fer passe de +III à 0 : son nombre d'oxydation diminue.\nLe carbone du monoxyde de carbone passe de +II à +IV : son nombre d'oxydation augmente.",
           "exercise": {
             "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p06_q5",
-            "type": "mcq",
-            "prompt": "Dans la réaction du haut fourneau, l'espèce qui capte des électrons est :",
+            "type": "fill_words",
+            "prompt": "Dans le haut fourneau, l’espèce qui capte des électrons est l’oxyde de ___.",
             "options": [
-              "Le monoxyde de carbone",
-              "L'oxyde de fer III",
-              "Le fer formé",
-              "Le dioxyde de carbone formé"
+              "fer III",
+              "carbone",
+              "aluminium"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'oxyde de fer est l'oxydant : il est réduit en fer métallique, donc il capte des électrons."
+            "correctAnswerIndex": 0,
+            "explanation": "L’oxyde de fer III est l’oxydant ; le monoxyde de carbone est le réducteur."
           }
         },
         {
@@ -1672,16 +1628,15 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p06_q1",
-          "type": "mcq",
-          "prompt": "La réaction entre le carbone et l'acide sulfurique concentré est une oxydoréduction car :",
+          "type": "fill_words",
+          "prompt": "Le carbone et l’acide sulfurique concentré donnent une oxydoréduction : les nombres d’oxydation du soufre et du ___ varient.",
           "options": [
-            "Elle dégage de la chaleur seulement",
-            "Les nombres d'oxydation du soufre et du carbone varient",
-            "Elle produit de l'eau",
-            "Elle se fait à chaud"
+            "carbone",
+            "hydrogène",
+            "fer"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le soufre passe de +VI dans $H_2SO_4$ à +IV dans $SO_2$ (réduction) et le carbone de 0 à +IV dans $CO_2$ (oxydation) : ces variations prouvent le caractère redox."
+          "correctAnswerIndex": 0,
+          "explanation": "Le carbone est oxydé et le soufre est réduit."
         },
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p06_q2",
@@ -1711,29 +1666,26 @@ export const CHIMIE_1ERE_CD_L10_OXYDOREDUCTION_VOIE_SECHE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p06_q4",
-          "type": "mcq",
-          "prompt": "Dans le haut fourneau, l'oxyde de fer III est réduit par :",
+          "type": "true_false",
+          "prompt": "Dans le haut fourneau, l’oxyde de fer III est réduit par l’aluminium.",
           "options": [
-            "Le monoxyde de carbone",
-            "L'aluminium",
-            "Le magnésium",
-            "La soude"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Au haut fourneau, le monoxyde de carbone réduit l'oxyde de fer III : $Fe_2O_3 + 3CO \\rightarrow 2Fe + 3CO_2$."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : il est réduit par le monoxyde de carbone CO."
         },
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p06_q5",
-          "type": "mcq",
-          "prompt": "Dans la réaction du haut fourneau, l'espèce qui capte des électrons est :",
+          "type": "fill_words",
+          "prompt": "Dans le haut fourneau, l’espèce qui capte des électrons est l’oxyde de ___.",
           "options": [
-            "Le monoxyde de carbone",
-            "L'oxyde de fer III",
-            "Le fer formé",
-            "Le dioxyde de carbone formé"
+            "fer III",
+            "carbone",
+            "aluminium"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'oxyde de fer est l'oxydant : il est réduit en fer métallique, donc il capte des électrons."
+          "correctAnswerIndex": 0,
+          "explanation": "L’oxyde de fer III est l’oxydant ; le monoxyde de carbone est le réducteur."
         },
         {
           "id": "premiere_c_chimie_l10_oxydoreduction_voie_seche_p06_q6",

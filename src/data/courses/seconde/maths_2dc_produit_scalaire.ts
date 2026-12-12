@@ -41,16 +41,14 @@ export const MATHS_2DC_GEO_L10_PRODUIT_SCALAIRE: CurriculumChapter = {
           "paragraphText": "Le produit scalaire $\\vec u\\cdot\\vec v$ de deux vecteurs est un nombre réel, pas un vecteur.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p01_q1",
-            "type": "mcq",
-            "prompt": "Quelle est la nature du produit scalaire $\\vec u\\cdot\\vec v$ ?",
+            "type": "true_false",
+            "prompt": "Le produit scalaire $\\vec u\\cdot\\vec v$ de deux vecteurs est un nombre réel.",
             "options": [
-              "Un vecteur",
-              "Un point du plan",
-              "Un nombre réel",
-              "Une droite"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Scalaire = nombre : le résultat n'a pas de direction."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : ce n'est ni un vecteur ni un point."
           }
         },
         {
@@ -62,16 +60,15 @@ export const MATHS_2DC_GEO_L10_PRODUIT_SCALAIRE: CurriculumChapter = {
           "paragraphText": "Si $\\vec u\\neq\\vec 0$ et $\\vec v\\neq\\vec 0$ :\n$\\vec u\\cdot\\vec v=\\|\\vec u\\|\\times\\|\\vec v\\|\\times\\cos(\\vec u,\\vec v)$.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p01_q2",
-            "type": "mcq",
-            "prompt": "$\\|\\vec u\\|=2\\sqrt3$, $\\|\\vec v\\|=4$ et $\\cos(\\vec u,\\vec v)=\\dfrac{\\sqrt3}{2}$. Que vaut $\\vec u\\cdot\\vec v$ ?",
+            "type": "fill_words",
+            "prompt": "$\\|\\vec u\\|=2\\sqrt3$, $\\|\\vec v\\|=4$ et $\\cos(\\vec u,\\vec v)=\\dfrac{\\sqrt3}{2}$. Donc $\\vec u\\cdot\\vec v=$ ___.",
             "options": [
               "$12$",
               "$8\\sqrt3$",
-              "$4\\sqrt3$",
               "$6$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "$2\\sqrt3\\times4\\times\\frac{\\sqrt3}{2}=\\frac{24}{2}=12$."
+            "explanation": "$2\\sqrt3\\times4\\times\\dfrac{\\sqrt3}{2}=12$."
           }
         },
         {
@@ -146,16 +143,15 @@ export const MATHS_2DC_GEO_L10_PRODUIT_SCALAIRE: CurriculumChapter = {
           "paragraphText": "$\\vec u$ et $\\vec v$ colinéaires de sens contraires ⇔ $\\vec u\\cdot\\vec v=-\\|\\vec u\\|\\times\\|\\vec v\\|$ ($\\cos\\pi=-1$).",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p01_q6",
-            "type": "mcq",
-            "prompt": "$\\|\\vec u\\|=15$, $\\|\\vec v\\|=7$, colinéaires de sens contraires. Que vaut $\\vec u\\cdot\\vec v$ ?",
+            "type": "fill_words",
+            "prompt": "$\\|\\vec u\\|=15$, $\\|\\vec v\\|=7$, et ils sont colinéaires de sens contraires. Donc $\\vec u\\cdot\\vec v=$ ___.",
             "options": [
+              "$-105$",
               "$105$",
-              "$0$",
-              "$-22$",
-              "$-105$"
+              "$-22$"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "$-15\\times7=-105$."
+            "correctAnswerIndex": 0,
+            "explanation": "Sens contraires : $\\vec u\\cdot\\vec v=-15\\times7=-105$."
           }
         },
         {
@@ -183,29 +179,26 @@ export const MATHS_2DC_GEO_L10_PRODUIT_SCALAIRE: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p01_q1",
-          "type": "mcq",
-          "prompt": "Quelle est la nature du produit scalaire $\\vec u\\cdot\\vec v$ ?",
+          "type": "true_false",
+          "prompt": "Le produit scalaire $\\vec u\\cdot\\vec v$ de deux vecteurs est un nombre réel.",
           "options": [
-            "Un vecteur",
-            "Un point du plan",
-            "Un nombre réel",
-            "Une droite"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Scalaire = nombre : le résultat n'a pas de direction."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : ce n'est ni un vecteur ni un point."
         },
         {
           "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p01_q2",
-          "type": "mcq",
-          "prompt": "$\\|\\vec u\\|=2\\sqrt3$, $\\|\\vec v\\|=4$ et $\\cos(\\vec u,\\vec v)=\\dfrac{\\sqrt3}{2}$. Que vaut $\\vec u\\cdot\\vec v$ ?",
+          "type": "fill_words",
+          "prompt": "$\\|\\vec u\\|=2\\sqrt3$, $\\|\\vec v\\|=4$ et $\\cos(\\vec u,\\vec v)=\\dfrac{\\sqrt3}{2}$. Donc $\\vec u\\cdot\\vec v=$ ___.",
           "options": [
             "$12$",
             "$8\\sqrt3$",
-            "$4\\sqrt3$",
             "$6$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "$2\\sqrt3\\times4\\times\\frac{\\sqrt3}{2}=\\frac{24}{2}=12$."
+          "explanation": "$2\\sqrt3\\times4\\times\\dfrac{\\sqrt3}{2}=12$."
         },
         {
           "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p01_q3",
@@ -248,16 +241,15 @@ export const MATHS_2DC_GEO_L10_PRODUIT_SCALAIRE: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p01_q6",
-          "type": "mcq",
-          "prompt": "$\\|\\vec u\\|=15$, $\\|\\vec v\\|=7$, colinéaires de sens contraires. Que vaut $\\vec u\\cdot\\vec v$ ?",
+          "type": "fill_words",
+          "prompt": "$\\|\\vec u\\|=15$, $\\|\\vec v\\|=7$, et ils sont colinéaires de sens contraires. Donc $\\vec u\\cdot\\vec v=$ ___.",
           "options": [
+            "$-105$",
             "$105$",
-            "$0$",
-            "$-22$",
-            "$-105$"
+            "$-22$"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "$-15\\times7=-105$."
+          "correctAnswerIndex": 0,
+          "explanation": "Sens contraires : $\\vec u\\cdot\\vec v=-15\\times7=-105$."
         },
         {
           "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p01_q7",
@@ -301,16 +293,15 @@ export const MATHS_2DC_GEO_L10_PRODUIT_SCALAIRE: CurriculumChapter = {
           "paragraphText": "$\\vec u\\cdot\\vec u$ se note $\\vec u^{\\,2}$ et vaut $\\|\\vec u\\|^2$.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p02_q1",
-            "type": "mcq",
-            "prompt": "$\\|\\vec v\\|=\\sqrt5$. Que vaut $\\vec v^{\\,2}$ ?",
+            "type": "fill_words",
+            "prompt": "Si $\\|\\vec v\\|=\\sqrt5$, alors $\\vec v^{\\,2}=$ ___.",
             "options": [
-              "$\\sqrt5$",
-              "$25$",
               "$5$",
-              "$10$"
+              "$25$",
+              "$\\sqrt5$"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "$(\\sqrt5)^2=5$."
+            "correctAnswerIndex": 0,
+            "explanation": "Le carré scalaire est le carré de la norme."
           }
         },
         {
@@ -322,16 +313,14 @@ export const MATHS_2DC_GEO_L10_PRODUIT_SCALAIRE: CurriculumChapter = {
           "paragraphText": "Pour deux points $A$ et $B$ : $\\vec{AB}^{\\,2}=AB^2$.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p02_q2",
-            "type": "mcq",
-            "prompt": "$AB=7$. Que vaut $\\vec{AB}^{\\,2}$ ?",
+            "type": "true_false",
+            "prompt": "Si $AB=7$, alors $\\vec{AB}^{\\,2}=14$.",
             "options": [
-              "$7$",
-              "$14$",
-              "$\\sqrt7$",
-              "$49$"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le carré scalaire est le carré de la longueur."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : $\\vec{AB}^{\\,2}=AB^2=49$."
           }
         },
         {
@@ -364,16 +353,15 @@ export const MATHS_2DC_GEO_L10_PRODUIT_SCALAIRE: CurriculumChapter = {
           "paragraphText": "$ABCD$ est un carré de côté $4$. Le projeté de $C$ sur $(AB)$ est $B$.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p02_q4",
-            "type": "mcq",
-            "prompt": "$ABCD$ est un carré de côté $4$. Que vaut $\\vec{AB}\\cdot\\vec{AC}$ ?",
+            "type": "fill_words",
+            "prompt": "$ABCD$ est un carré de côté $4$. Donc $\\vec{AB}\\cdot\\vec{AC}=$ ___.",
             "options": [
-              "$4\\sqrt2$",
               "$16$",
-              "$16\\sqrt2$",
-              "$0$"
+              "$4\\sqrt2$",
+              "$16\\sqrt2$"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "$\\overline{AB}\\times\\overline{AB}=4\\times4=16$."
+            "correctAnswerIndex": 0,
+            "explanation": "Le projeté de $C$ sur $(AB)$ est $B$ : $\\vec{AB}\\cdot\\vec{AC}=AB^2=16$."
           }
         },
         {
@@ -443,29 +431,26 @@ export const MATHS_2DC_GEO_L10_PRODUIT_SCALAIRE: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p02_q1",
-          "type": "mcq",
-          "prompt": "$\\|\\vec v\\|=\\sqrt5$. Que vaut $\\vec v^{\\,2}$ ?",
+          "type": "fill_words",
+          "prompt": "Si $\\|\\vec v\\|=\\sqrt5$, alors $\\vec v^{\\,2}=$ ___.",
           "options": [
-            "$\\sqrt5$",
-            "$25$",
             "$5$",
-            "$10$"
+            "$25$",
+            "$\\sqrt5$"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "$(\\sqrt5)^2=5$."
+          "correctAnswerIndex": 0,
+          "explanation": "Le carré scalaire est le carré de la norme."
         },
         {
           "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p02_q2",
-          "type": "mcq",
-          "prompt": "$AB=7$. Que vaut $\\vec{AB}^{\\,2}$ ?",
+          "type": "true_false",
+          "prompt": "Si $AB=7$, alors $\\vec{AB}^{\\,2}=14$.",
           "options": [
-            "$7$",
-            "$14$",
-            "$\\sqrt7$",
-            "$49$"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le carré scalaire est le carré de la longueur."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : $\\vec{AB}^{\\,2}=AB^2=49$."
         },
         {
           "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p02_q3",
@@ -482,16 +467,15 @@ export const MATHS_2DC_GEO_L10_PRODUIT_SCALAIRE: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p02_q4",
-          "type": "mcq",
-          "prompt": "$ABCD$ est un carré de côté $4$. Que vaut $\\vec{AB}\\cdot\\vec{AC}$ ?",
+          "type": "fill_words",
+          "prompt": "$ABCD$ est un carré de côté $4$. Donc $\\vec{AB}\\cdot\\vec{AC}=$ ___.",
           "options": [
-            "$4\\sqrt2$",
             "$16$",
-            "$16\\sqrt2$",
-            "$0$"
+            "$4\\sqrt2$",
+            "$16\\sqrt2$"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "$\\overline{AB}\\times\\overline{AB}=4\\times4=16$."
+          "correctAnswerIndex": 0,
+          "explanation": "Le projeté de $C$ sur $(AB)$ est $B$ : $\\vec{AB}\\cdot\\vec{AC}=AB^2=16$."
         },
         {
           "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p02_q5",
@@ -603,16 +587,14 @@ export const MATHS_2DC_GEO_L10_PRODUIT_SCALAIRE: CurriculumChapter = {
           "paragraphText": "Pour $A\\neq B$ et $C\\neq D$ : $(AB)\\perp(CD)$ ⇔ $\\vec{AB}\\cdot\\vec{CD}=0$.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p03_q3",
-            "type": "mcq",
-            "prompt": "$\\vec{AB}\\cdot\\vec{CD}=0$, avec $A\\neq B$ et $C\\neq D$. Que dire des droites $(AB)$ et $(CD)$ ?",
+            "type": "true_false",
+            "prompt": "Si $\\vec{AB}\\cdot\\vec{CD}=0$, avec $A\\neq B$ et $C\\neq D$, alors les droites $(AB)$ et $(CD)$ sont perpendiculaires.",
             "options": [
-              "Elles sont parallèles",
-              "Elles sont confondues",
-              "Elles sont perpendiculaires",
-              "Elles sont sécantes en $A$"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Produit scalaire nul ⇔ perpendicularité."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : les vecteurs sont orthogonaux, donc les droites aussi."
           }
         },
         {
@@ -624,16 +606,15 @@ export const MATHS_2DC_GEO_L10_PRODUIT_SCALAIRE: CurriculumChapter = {
           "paragraphText": "$M$ appartient au cercle de diamètre $[AB]$ ⇔ $\\vec{MA}\\cdot\\vec{MB}=0$ : l'angle $\\widehat{AMB}$ est droit.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p03_q4",
-            "type": "mcq",
-            "prompt": "$\\vec{MA}\\cdot\\vec{MB}=0$ avec $A\\neq B$. Où se trouve le point $M$ ?",
+            "type": "fill_words",
+            "prompt": "Si $\\vec{MA}\\cdot\\vec{MB}=0$ avec $A\\neq B$, le point $M$ est sur le cercle de ___ $[AB]$.",
             "options": [
-              "Sur la médiatrice de $[AB]$",
-              "Au milieu de $[AB]$",
-              "Sur la droite $(AB)$ seulement",
-              "Sur le cercle de diamètre $[AB]$"
+              "diamètre",
+              "rayon",
+              "corde"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Un angle inscrit droit intercepte un diamètre."
+            "correctAnswerIndex": 0,
+            "explanation": "L'angle $\\widehat{AMB}$ est droit (ou $M$ est en $A$ ou en $B$)."
           }
         },
         {
@@ -687,16 +668,15 @@ export const MATHS_2DC_GEO_L10_PRODUIT_SCALAIRE: CurriculumChapter = {
           "paragraphText": "Ne confonds pas :\n• orthogonaux : $\\vec u\\cdot\\vec v=0$ (angle droit) ;\n• colinéaires : $\\det(\\vec u,\\vec v)=0$ (même direction).",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p03_q7",
-            "type": "mcq",
-            "prompt": "Quelle condition traduit que $\\vec u$ et $\\vec v$ sont colinéaires ?",
+            "type": "fill_words",
+            "prompt": "Les vecteurs $\\vec u$ et $\\vec v$ sont colinéaires si et seulement si ___.",
             "options": [
-              "$\\vec u\\cdot\\vec v=0$",
               "$\\det(\\vec u,\\vec v)=0$",
-              "$\\|\\vec u\\|=\\|\\vec v\\|$",
-              "$\\vec u\\cdot\\vec v=1$"
+              "$\\vec u\\cdot\\vec v=0$",
+              "$\\|\\vec u\\|=\\|\\vec v\\|$"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le produit scalaire teste l'orthogonalité, le déterminant teste la colinéarité."
+            "correctAnswerIndex": 0,
+            "explanation": "$\\vec u\\cdot\\vec v=0$ traduit l'orthogonalité, pas la colinéarité."
           }
         }
       ],
@@ -729,29 +709,26 @@ export const MATHS_2DC_GEO_L10_PRODUIT_SCALAIRE: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p03_q3",
-          "type": "mcq",
-          "prompt": "$\\vec{AB}\\cdot\\vec{CD}=0$, avec $A\\neq B$ et $C\\neq D$. Que dire des droites $(AB)$ et $(CD)$ ?",
+          "type": "true_false",
+          "prompt": "Si $\\vec{AB}\\cdot\\vec{CD}=0$, avec $A\\neq B$ et $C\\neq D$, alors les droites $(AB)$ et $(CD)$ sont perpendiculaires.",
           "options": [
-            "Elles sont parallèles",
-            "Elles sont confondues",
-            "Elles sont perpendiculaires",
-            "Elles sont sécantes en $A$"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Produit scalaire nul ⇔ perpendicularité."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : les vecteurs sont orthogonaux, donc les droites aussi."
         },
         {
           "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p03_q4",
-          "type": "mcq",
-          "prompt": "$\\vec{MA}\\cdot\\vec{MB}=0$ avec $A\\neq B$. Où se trouve le point $M$ ?",
+          "type": "fill_words",
+          "prompt": "Si $\\vec{MA}\\cdot\\vec{MB}=0$ avec $A\\neq B$, le point $M$ est sur le cercle de ___ $[AB]$.",
           "options": [
-            "Sur la médiatrice de $[AB]$",
-            "Au milieu de $[AB]$",
-            "Sur la droite $(AB)$ seulement",
-            "Sur le cercle de diamètre $[AB]$"
+            "diamètre",
+            "rayon",
+            "corde"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Un angle inscrit droit intercepte un diamètre."
+          "correctAnswerIndex": 0,
+          "explanation": "L'angle $\\widehat{AMB}$ est droit (ou $M$ est en $A$ ou en $B$)."
         },
         {
           "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p03_q5",
@@ -781,16 +758,15 @@ export const MATHS_2DC_GEO_L10_PRODUIT_SCALAIRE: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p03_q7",
-          "type": "mcq",
-          "prompt": "Quelle condition traduit que $\\vec u$ et $\\vec v$ sont colinéaires ?",
+          "type": "fill_words",
+          "prompt": "Les vecteurs $\\vec u$ et $\\vec v$ sont colinéaires si et seulement si ___.",
           "options": [
-            "$\\vec u\\cdot\\vec v=0$",
             "$\\det(\\vec u,\\vec v)=0$",
-            "$\\|\\vec u\\|=\\|\\vec v\\|$",
-            "$\\vec u\\cdot\\vec v=1$"
+            "$\\vec u\\cdot\\vec v=0$",
+            "$\\|\\vec u\\|=\\|\\vec v\\|$"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le produit scalaire teste l'orthogonalité, le déterminant teste la colinéarité."
+          "correctAnswerIndex": 0,
+          "explanation": "$\\vec u\\cdot\\vec v=0$ traduit l'orthogonalité, pas la colinéarité."
         }
       ]
     },
@@ -821,16 +797,15 @@ export const MATHS_2DC_GEO_L10_PRODUIT_SCALAIRE: CurriculumChapter = {
           "paragraphText": "$\\vec u\\cdot(\\vec v+\\vec w)=\\vec u\\cdot\\vec v+\\vec u\\cdot\\vec w$.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p04_q1",
-            "type": "mcq",
-            "prompt": "$\\vec u\\cdot\\vec v=3$ et $\\vec u\\cdot\\vec w=-5$. Que vaut $\\vec u\\cdot(\\vec v+\\vec w)$ ?",
+            "type": "fill_words",
+            "prompt": "$\\vec u\\cdot\\vec v=3$ et $\\vec u\\cdot\\vec w=-5$. Donc $\\vec u\\cdot(\\vec v+\\vec w)=$ ___.",
             "options": [
               "$-2$",
               "$8$",
-              "$-15$",
-              "$2$"
+              "$-15$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "$3+(-5)=-2$."
+            "explanation": "Distributivité : $3+(-5)=-2$."
           }
         },
         {
@@ -842,16 +817,15 @@ export const MATHS_2DC_GEO_L10_PRODUIT_SCALAIRE: CurriculumChapter = {
           "paragraphText": "$(k\\vec u)\\cdot\\vec v=k(\\vec u\\cdot\\vec v)$.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p04_q2",
-            "type": "mcq",
-            "prompt": "$\\vec u\\cdot\\vec v=4$. Que vaut $(-3\\vec u)\\cdot\\vec v$ ?",
+            "type": "fill_words",
+            "prompt": "Si $\\vec u\\cdot\\vec v=4$, alors $(-3\\vec u)\\cdot\\vec v=$ ___.",
             "options": [
+              "$-12$",
               "$12$",
-              "$1$",
-              "$-7$",
-              "$-12$"
+              "$1$"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "$-3\\times4=-12$."
+            "correctAnswerIndex": 0,
+            "explanation": "$(-3\\vec u)\\cdot\\vec v=-3\\times4=-12$."
           }
         },
         {
@@ -947,45 +921,41 @@ export const MATHS_2DC_GEO_L10_PRODUIT_SCALAIRE: CurriculumChapter = {
           "paragraphText": "Attention à ne pas oublier le double produit :\n$(\\vec u+\\vec v)^2\\neq\\vec u^{\\,2}+\\vec v^{\\,2}$, sauf si $\\vec u\\cdot\\vec v=0$.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p04_q7",
-            "type": "mcq",
-            "prompt": "Dans quel cas a-t-on $\\|\\vec u+\\vec v\\|^2=\\|\\vec u\\|^2+\\|\\vec v\\|^2$ ?",
+            "type": "true_false",
+            "prompt": "Pour tous vecteurs $\\vec u$ et $\\vec v$, on a $\\|\\vec u+\\vec v\\|^2=\\|\\vec u\\|^2+\\|\\vec v\\|^2$.",
             "options": [
-              "Toujours",
-              "Quand $\\vec u$ et $\\vec v$ sont orthogonaux",
-              "Quand $\\vec u$ et $\\vec v$ sont colinéaires",
-              "Quand $\\|\\vec u\\|=\\|\\vec v\\|$"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est le théorème de Pythagore sous forme vectorielle."
+            "explanation": "Faux : $\\|\\vec u+\\vec v\\|^2=\\|\\vec u\\|^2+2\\vec u\\cdot\\vec v+\\|\\vec v\\|^2$ ; l'égalité n'a lieu que si $\\vec u$ et $\\vec v$ sont orthogonaux."
           }
         }
       ],
       "exercises": [
         {
           "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p04_q1",
-          "type": "mcq",
-          "prompt": "$\\vec u\\cdot\\vec v=3$ et $\\vec u\\cdot\\vec w=-5$. Que vaut $\\vec u\\cdot(\\vec v+\\vec w)$ ?",
+          "type": "fill_words",
+          "prompt": "$\\vec u\\cdot\\vec v=3$ et $\\vec u\\cdot\\vec w=-5$. Donc $\\vec u\\cdot(\\vec v+\\vec w)=$ ___.",
           "options": [
             "$-2$",
             "$8$",
-            "$-15$",
-            "$2$"
+            "$-15$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "$3+(-5)=-2$."
+          "explanation": "Distributivité : $3+(-5)=-2$."
         },
         {
           "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p04_q2",
-          "type": "mcq",
-          "prompt": "$\\vec u\\cdot\\vec v=4$. Que vaut $(-3\\vec u)\\cdot\\vec v$ ?",
+          "type": "fill_words",
+          "prompt": "Si $\\vec u\\cdot\\vec v=4$, alors $(-3\\vec u)\\cdot\\vec v=$ ___.",
           "options": [
+            "$-12$",
             "$12$",
-            "$1$",
-            "$-7$",
-            "$-12$"
+            "$1$"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "$-3\\times4=-12$."
+          "correctAnswerIndex": 0,
+          "explanation": "$(-3\\vec u)\\cdot\\vec v=-3\\times4=-12$."
         },
         {
           "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p04_q3",
@@ -1041,16 +1011,14 @@ export const MATHS_2DC_GEO_L10_PRODUIT_SCALAIRE: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p04_q7",
-          "type": "mcq",
-          "prompt": "Dans quel cas a-t-on $\\|\\vec u+\\vec v\\|^2=\\|\\vec u\\|^2+\\|\\vec v\\|^2$ ?",
+          "type": "true_false",
+          "prompt": "Pour tous vecteurs $\\vec u$ et $\\vec v$, on a $\\|\\vec u+\\vec v\\|^2=\\|\\vec u\\|^2+\\|\\vec v\\|^2$.",
           "options": [
-            "Toujours",
-            "Quand $\\vec u$ et $\\vec v$ sont orthogonaux",
-            "Quand $\\vec u$ et $\\vec v$ sont colinéaires",
-            "Quand $\\|\\vec u\\|=\\|\\vec v\\|$"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est le théorème de Pythagore sous forme vectorielle."
+          "explanation": "Faux : $\\|\\vec u+\\vec v\\|^2=\\|\\vec u\\|^2+2\\vec u\\cdot\\vec v+\\|\\vec v\\|^2$ ; l'égalité n'a lieu que si $\\vec u$ et $\\vec v$ sont orthogonaux."
         }
       ]
     },
@@ -1102,16 +1070,15 @@ export const MATHS_2DC_GEO_L10_PRODUIT_SCALAIRE: CurriculumChapter = {
           "paragraphText": "Dans un triangle : $BC^2=AB^2+AC^2-2\\times AB\\times AC\\times\\cos\\widehat{BAC}$.\nC'est Pythagore « corrigé » par le cosinus.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p05_q2",
-            "type": "mcq",
-            "prompt": "$AB=8$, $AC=3$ et $\\widehat{BAC}=\\dfrac{\\pi}{3}$. Que vaut $BC$ ?",
+            "type": "fill_words",
+            "prompt": "$AB=8$, $AC=3$ et $\\widehat{BAC}=\\dfrac{\\pi}{3}$. Donc $BC=$ ___.",
             "options": [
-              "$\\sqrt{73}$",
+              "$7$",
               "$11$",
-              "$5$",
-              "$7$"
+              "$\\sqrt{73}$"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "$BC^2=64+9-2\\times8\\times3\\times\\frac12=49$, donc $BC=7$."
+            "correctAnswerIndex": 0,
+            "explanation": "Al-Kashi : $BC^2=64+9-2\\times8\\times3\\times\\dfrac12=49$."
           }
         },
         {
@@ -1186,16 +1153,14 @@ export const MATHS_2DC_GEO_L10_PRODUIT_SCALAIRE: CurriculumChapter = {
           "paragraphText": "$H$ pied de la hauteur issue de $A$. $ABC$ est rectangle en $A$ ⇔ $BA^2=\\overline{BH}\\times\\overline{BC}$.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p05_q6",
-            "type": "mcq",
-            "prompt": "$AB=6$, $BC=9$ et $BH=4$ ($H$ entre $B$ et $C$). Le triangle $ABC$ est-il rectangle en $A$ ?",
+            "type": "true_false",
+            "prompt": "$H$ est le pied de la hauteur issue de $A$, entre $B$ et $C$ ; $AB=6$, $BC=9$ et $BH=4$. Le triangle $ABC$ est rectangle en $A$.",
             "options": [
-              "Non, car $AB^2+BH^2$ ne vaut pas $BC^2$",
-              "Oui, car $AB+BH=10$ dépasse $BC$",
-              "Oui, car $AB^2=\\overline{BH}\\times\\overline{BC}=36$",
-              "On ne peut pas savoir sans l'angle $\\widehat A$"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "$6^2=36$ et $4\\times9=36$ : l'égalité est vérifiée."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $\\overline{BH}\\times\\overline{BC}=4\\times9=36=AB^2$."
           }
         },
         {
@@ -1207,16 +1172,15 @@ export const MATHS_2DC_GEO_L10_PRODUIT_SCALAIRE: CurriculumChapter = {
           "paragraphText": "Dans Al-Kashi, ne pas oublier le facteur $2$ : $-2\\,bc\\cos\\widehat A$.\nC'est l'erreur la plus fréquente.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p05_q7",
-            "type": "mcq",
-            "prompt": "Quelle est l'écriture correcte du théorème d'Al-Kashi ?",
+            "type": "fill_words",
+            "prompt": "Théorème d'Al-Kashi : $a^2=b^2+c^2-$ ___ $\\cos\\widehat A$.",
             "options": [
-              "$a^2=b^2+c^2-bc\\cos\\widehat A$",
-              "$a^2=b^2+c^2-2bc\\cos\\widehat A$",
-              "$a^2=b^2+c^2+2bc\\cos\\widehat A$",
-              "$a=b+c-2bc\\cos\\widehat A$"
+              "$2bc$",
+              "$bc$",
+              "$\\dfrac{bc}{2}$"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Avec $\\widehat A=\\frac{\\pi}{2}$, on retrouve Pythagore."
+            "correctAnswerIndex": 0,
+            "explanation": "Si $\\widehat A$ est droit, on retrouve Pythagore."
           }
         }
       ],
@@ -1236,16 +1200,15 @@ export const MATHS_2DC_GEO_L10_PRODUIT_SCALAIRE: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p05_q2",
-          "type": "mcq",
-          "prompt": "$AB=8$, $AC=3$ et $\\widehat{BAC}=\\dfrac{\\pi}{3}$. Que vaut $BC$ ?",
+          "type": "fill_words",
+          "prompt": "$AB=8$, $AC=3$ et $\\widehat{BAC}=\\dfrac{\\pi}{3}$. Donc $BC=$ ___.",
           "options": [
-            "$\\sqrt{73}$",
+            "$7$",
             "$11$",
-            "$5$",
-            "$7$"
+            "$\\sqrt{73}$"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "$BC^2=64+9-2\\times8\\times3\\times\\frac12=49$, donc $BC=7$."
+          "correctAnswerIndex": 0,
+          "explanation": "Al-Kashi : $BC^2=64+9-2\\times8\\times3\\times\\dfrac12=49$."
         },
         {
           "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p05_q3",
@@ -1288,29 +1251,26 @@ export const MATHS_2DC_GEO_L10_PRODUIT_SCALAIRE: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p05_q6",
-          "type": "mcq",
-          "prompt": "$AB=6$, $BC=9$ et $BH=4$ ($H$ entre $B$ et $C$). Le triangle $ABC$ est-il rectangle en $A$ ?",
+          "type": "true_false",
+          "prompt": "$H$ est le pied de la hauteur issue de $A$, entre $B$ et $C$ ; $AB=6$, $BC=9$ et $BH=4$. Le triangle $ABC$ est rectangle en $A$.",
           "options": [
-            "Non, car $AB^2+BH^2$ ne vaut pas $BC^2$",
-            "Oui, car $AB+BH=10$ dépasse $BC$",
-            "Oui, car $AB^2=\\overline{BH}\\times\\overline{BC}=36$",
-            "On ne peut pas savoir sans l'angle $\\widehat A$"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "$6^2=36$ et $4\\times9=36$ : l'égalité est vérifiée."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $\\overline{BH}\\times\\overline{BC}=4\\times9=36=AB^2$."
         },
         {
           "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p05_q7",
-          "type": "mcq",
-          "prompt": "Quelle est l'écriture correcte du théorème d'Al-Kashi ?",
+          "type": "fill_words",
+          "prompt": "Théorème d'Al-Kashi : $a^2=b^2+c^2-$ ___ $\\cos\\widehat A$.",
           "options": [
-            "$a^2=b^2+c^2-bc\\cos\\widehat A$",
-            "$a^2=b^2+c^2-2bc\\cos\\widehat A$",
-            "$a^2=b^2+c^2+2bc\\cos\\widehat A$",
-            "$a=b+c-2bc\\cos\\widehat A$"
+            "$2bc$",
+            "$bc$",
+            "$\\dfrac{bc}{2}$"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Avec $\\widehat A=\\frac{\\pi}{2}$, on retrouve Pythagore."
+          "correctAnswerIndex": 0,
+          "explanation": "Si $\\widehat A$ est droit, on retrouve Pythagore."
         }
       ]
     },
@@ -1341,13 +1301,12 @@ export const MATHS_2DC_GEO_L10_PRODUIT_SCALAIRE: CurriculumChapter = {
           "paragraphText": "Dans une base orthonormée : $\\vec u(x\\,;y)$, $\\vec v(x'\\,;y')$ ⇒ $\\vec u\\cdot\\vec v=xx'+yy'$.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p06_q1",
-            "type": "mcq",
-            "prompt": "Dans une base orthonormée, $\\vec u(2\\,;-3)$ et $\\vec v(-5\\,;2)$. Que vaut $\\vec u\\cdot\\vec v$ ?",
+            "type": "fill_words",
+            "prompt": "Dans une base orthonormée, $\\vec u(2\\,;-3)$ et $\\vec v(-5\\,;2)$. Donc $\\vec u\\cdot\\vec v=$ ___.",
             "options": [
               "$-16$",
               "$-4$",
-              "$4$",
-              "$-11$"
+              "$4$"
             ],
             "correctAnswerIndex": 0,
             "explanation": "$2\\times(-5)+(-3)\\times2=-10-6=-16$."
@@ -1383,16 +1342,14 @@ export const MATHS_2DC_GEO_L10_PRODUIT_SCALAIRE: CurriculumChapter = {
           "paragraphText": "La formule $xx'+yy'$ n'est valable que dans une base orthonormée.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p06_q3",
-            "type": "mcq",
-            "prompt": "Dans quelle base peut-on utiliser $\\vec u\\cdot\\vec v=xx'+yy'$ ?",
+            "type": "true_false",
+            "prompt": "La formule $\\vec u\\cdot\\vec v=xx'+yy'$ s'applique dans n'importe quelle base.",
             "options": [
-              "Dans n'importe quelle base",
-              "Dans une base orthonormée",
-              "Dans une base de vecteurs colinéaires",
-              "Seulement si $\\vec u=\\vec v$"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Il faut $\\vec i\\perp\\vec j$ et $\\|\\vec i\\|=\\|\\vec j\\|=1$."
+            "explanation": "Faux : elle n'est valable que dans une base orthonormée."
           }
         },
         {
@@ -1467,15 +1424,14 @@ export const MATHS_2DC_GEO_L10_PRODUIT_SCALAIRE: CurriculumChapter = {
           "paragraphText": "Avec $\\vec u\\cdot\\vec u=x^2+y^2$, on retrouve $\\|\\vec u\\|=\\sqrt{x^2+y^2}$.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p06_q7",
-            "type": "mcq",
-            "prompt": "Dans une base orthonormée, $\\vec u(3\\,;-4)$. Que vaut $\\vec u^{\\,2}$ ?",
+            "type": "fill_words",
+            "prompt": "Dans une base orthonormée, $\\vec u(3\\,;-4)$. Donc $\\vec u^{\\,2}=$ ___.",
             "options": [
-              "$-7$",
+              "$25$",
               "$5$",
-              "$7$",
-              "$25$"
+              "$-7$"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "$3^2+(-4)^2=9+16=25$."
           }
         }
@@ -1483,13 +1439,12 @@ export const MATHS_2DC_GEO_L10_PRODUIT_SCALAIRE: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p06_q1",
-          "type": "mcq",
-          "prompt": "Dans une base orthonormée, $\\vec u(2\\,;-3)$ et $\\vec v(-5\\,;2)$. Que vaut $\\vec u\\cdot\\vec v$ ?",
+          "type": "fill_words",
+          "prompt": "Dans une base orthonormée, $\\vec u(2\\,;-3)$ et $\\vec v(-5\\,;2)$. Donc $\\vec u\\cdot\\vec v=$ ___.",
           "options": [
             "$-16$",
             "$-4$",
-            "$4$",
-            "$-11$"
+            "$4$"
           ],
           "correctAnswerIndex": 0,
           "explanation": "$2\\times(-5)+(-3)\\times2=-10-6=-16$."
@@ -1509,16 +1464,14 @@ export const MATHS_2DC_GEO_L10_PRODUIT_SCALAIRE: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p06_q3",
-          "type": "mcq",
-          "prompt": "Dans quelle base peut-on utiliser $\\vec u\\cdot\\vec v=xx'+yy'$ ?",
+          "type": "true_false",
+          "prompt": "La formule $\\vec u\\cdot\\vec v=xx'+yy'$ s'applique dans n'importe quelle base.",
           "options": [
-            "Dans n'importe quelle base",
-            "Dans une base orthonormée",
-            "Dans une base de vecteurs colinéaires",
-            "Seulement si $\\vec u=\\vec v$"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Il faut $\\vec i\\perp\\vec j$ et $\\|\\vec i\\|=\\|\\vec j\\|=1$."
+          "explanation": "Faux : elle n'est valable que dans une base orthonormée."
         },
         {
           "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p06_q4",
@@ -1561,15 +1514,14 @@ export const MATHS_2DC_GEO_L10_PRODUIT_SCALAIRE: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p06_q7",
-          "type": "mcq",
-          "prompt": "Dans une base orthonormée, $\\vec u(3\\,;-4)$. Que vaut $\\vec u^{\\,2}$ ?",
+          "type": "fill_words",
+          "prompt": "Dans une base orthonormée, $\\vec u(3\\,;-4)$. Donc $\\vec u^{\\,2}=$ ___.",
           "options": [
-            "$-7$",
+            "$25$",
             "$5$",
-            "$7$",
-            "$25$"
+            "$-7$"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "$3^2+(-4)^2=9+16=25$."
         }
       ]

@@ -45,15 +45,14 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
           "paragraphText": "• Période moderne : du XVIe siècle au XVIIIe siècle.\nElle succède au Moyen Âge et à la Renaissance dans l'histoire de la philosophie.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p01_q1",
-            "type": "mcq",
-            "prompt": "La période moderne s'étend :",
+            "type": "fill_words",
+            "prompt": "La période moderne s’étend du XVIe siècle au ___ siècle.",
             "options": [
-              "Du VIe siècle avant J.-C. au Ve siècle après J.-C.",
-              "Du VIe siècle au XVe siècle",
-              "Du XVIe siècle au XVIIIe siècle",
-              "Du XIXe siècle à nos jours"
+              "XVIIIe",
+              "XVe",
+              "XXe"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Ce sont les bornes données dans l'introduction de la leçon."
           }
         },
@@ -66,15 +65,14 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
           "paragraphText": "Les réflexions des philosophes de cette époque portent sur la recherche de la source ou du fondement de la connaissance.\nC'est ce qui oppose puis articule rationalisme et empirisme dans la leçon.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p01_q2",
-            "type": "mcq",
-            "prompt": "La réflexion centrale de la période moderne porte sur :",
+            "type": "fill_words",
+            "prompt": "La réflexion centrale de la période moderne porte sur la source ou le ___ de la connaissance.",
             "options": [
-              "Les rapports entre philosophie et religion",
-              "La source ou le fondement de la connaissance",
-              "La place de la liberté uniquement",
-              "Les deux cités, terrestre et céleste"
+              "fondement",
+              "prix",
+              "refus"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Raison ou expérience comme source de la connaissance : telle est la question moderne selon l'introduction."
           }
         },
@@ -129,16 +127,14 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
           "paragraphText": "La troisième partie de la leçon étudie le rôle de la raison et des sens dans l'élaboration de la connaissance avec Kant.\nEn affirmant que la connaissance naît de l'union entre la raison et l'expérience, Kant réconcilie empirisme et rationalisme.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p01_q5",
-            "type": "mcq",
-            "prompt": "Selon le criticisme de Kant, qui réconcilie empirisme et rationalisme, d’où naît la connaissance ?",
+            "type": "true_false",
+            "prompt": "Pour le criticisme de Kant, la connaissance naît de l’union entre la raison et l’expérience.",
             "options": [
-              "De la raison seule, sans les sens",
-              "Des sens seuls, sans la raison",
-              "De l'union entre la raison et l'expérience",
-              "De la suspension du jugement"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Union de la raison et de l'expérience : c'est la réconciliation opérée par le criticisme kantien."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : Kant réconcilie ainsi le rationalisme (Descartes) et l’empirisme (Locke)."
           }
         },
         {
@@ -198,28 +194,26 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p01_q1",
-          "type": "mcq",
-          "prompt": "La période moderne s'étend :",
+          "type": "fill_words",
+          "prompt": "La période moderne s’étend du XVIe siècle au ___ siècle.",
           "options": [
-            "Du VIe siècle avant J.-C. au Ve siècle après J.-C.",
-            "Du VIe siècle au XVe siècle",
-            "Du XVIe siècle au XVIIIe siècle",
-            "Du XIXe siècle à nos jours"
+            "XVIIIe",
+            "XVe",
+            "XXe"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Ce sont les bornes données dans l'introduction de la leçon."
         },
         {
           "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p01_q2",
-          "type": "mcq",
-          "prompt": "La réflexion centrale de la période moderne porte sur :",
+          "type": "fill_words",
+          "prompt": "La réflexion centrale de la période moderne porte sur la source ou le ___ de la connaissance.",
           "options": [
-            "Les rapports entre philosophie et religion",
-            "La source ou le fondement de la connaissance",
-            "La place de la liberté uniquement",
-            "Les deux cités, terrestre et céleste"
+            "fondement",
+            "prix",
+            "refus"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Raison ou expérience comme source de la connaissance : telle est la question moderne selon l'introduction."
         },
         {
@@ -250,16 +244,14 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p01_q5",
-          "type": "mcq",
-          "prompt": "Selon le criticisme de Kant, qui réconcilie empirisme et rationalisme, d’où naît la connaissance ?",
+          "type": "true_false",
+          "prompt": "Pour le criticisme de Kant, la connaissance naît de l’union entre la raison et l’expérience.",
           "options": [
-            "De la raison seule, sans les sens",
-            "Des sens seuls, sans la raison",
-            "De l'union entre la raison et l'expérience",
-            "De la suspension du jugement"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Union de la raison et de l'expérience : c'est la réconciliation opérée par le criticisme kantien."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : Kant réconcilie ainsi le rationalisme (Descartes) et l’empirisme (Locke)."
         },
         {
           "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p01_q6",
@@ -328,16 +320,14 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
           "paragraphText": "René Descartes (1596-1650), philosophe français, obtient en 1616 le baccalauréat et la licence en droit.\nÀ partir de 1628, il vit fréquemment en Hollande et y écrit ses principales œuvres, dont Le Discours de la méthode et Les Méditations métaphysiques.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p02_q1",
-            "type": "mcq",
-            "prompt": "Laquelle de ces œuvres a été écrite par René Descartes ?",
+            "type": "true_false",
+            "prompt": "Le Discours de la méthode a été écrit par Emmanuel Kant.",
             "options": [
-              "L'Essai concernant l'entendement humain",
-              "La Critique de la raison pure",
-              "Le Discours de la méthode",
-              "Le Prince"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Les Règles pour la direction de l'esprit, Le Discours de la méthode, Les Méditations métaphysiques, Les Principes de philosophie et Les Passions de l'âme sont les œuvres cartésiennes listées."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : il a été écrit par René Descartes ; Kant est l’auteur de la Critique de la raison pure."
           }
         },
         {
@@ -370,15 +360,14 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
           "paragraphText": "Les trois sortes d'idées chez Descartes.\n• Adventices : elles viennent de l'extérieur.\n• Factices : elles sont faites, fabriquées par nous.\n• Innées : elles sont propres à l'esprit.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p02_q3",
-            "type": "mcq",
-            "prompt": "Une idée factice est une idée :",
+            "type": "fill_words",
+            "prompt": "Chez Descartes, une idée ___ est une idée fabriquée par nous.",
             "options": [
-              "Qui vient de l'extérieur",
-              "Qui est propre à l'esprit dès la naissance",
-              "Qui représente une essence éternelle",
-              "Qui est fabriquée par nous"
+              "factice",
+              "innée",
+              "adventice"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Exemple du texte : l'idée du soleil que les astronomes font par leur raisonnement est factice, donc fabriquée."
           }
         },
@@ -391,13 +380,12 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
           "paragraphText": "Exemple d'idée innée : l'idée de Dieu, avec celles de l'esprit, du corps et du triangle.\nEn général, sont innées toutes les idées qui représentent des essences vraies, immuables et éternelles, c'est-à-dire qui ne subissent pas de modifications et durent de manière perpétuelle.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p02_q4",
-            "type": "mcq",
-            "prompt": "L'idée du triangle est, chez Descartes, une idée :",
+            "type": "fill_words",
+            "prompt": "Chez Descartes, l’idée du triangle, qui représente une essence vraie, immuable et éternelle, est une idée ___.",
             "options": [
-              "Innée, représentant une essence vraie, immuable et éternelle",
-              "Adventice, venue de l'extérieur",
-              "Factice, fabriquée par les astronomes",
-              "Sensible, produite par un mouvement corporel"
+              "innée",
+              "factice",
+              "adventice"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le triangle est cité parmi les idées innées, avec Dieu, l'esprit et le corps."
@@ -481,16 +469,14 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p02_q1",
-          "type": "mcq",
-          "prompt": "Laquelle de ces œuvres a été écrite par René Descartes ?",
+          "type": "true_false",
+          "prompt": "Le Discours de la méthode a été écrit par Emmanuel Kant.",
           "options": [
-            "L'Essai concernant l'entendement humain",
-            "La Critique de la raison pure",
-            "Le Discours de la méthode",
-            "Le Prince"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Les Règles pour la direction de l'esprit, Le Discours de la méthode, Les Méditations métaphysiques, Les Principes de philosophie et Les Passions de l'âme sont les œuvres cartésiennes listées."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : il a été écrit par René Descartes ; Kant est l’auteur de la Critique de la raison pure."
         },
         {
           "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p02_q2",
@@ -507,26 +493,24 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p02_q3",
-          "type": "mcq",
-          "prompt": "Une idée factice est une idée :",
+          "type": "fill_words",
+          "prompt": "Chez Descartes, une idée ___ est une idée fabriquée par nous.",
           "options": [
-            "Qui vient de l'extérieur",
-            "Qui est propre à l'esprit dès la naissance",
-            "Qui représente une essence éternelle",
-            "Qui est fabriquée par nous"
+            "factice",
+            "innée",
+            "adventice"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Exemple du texte : l'idée du soleil que les astronomes font par leur raisonnement est factice, donc fabriquée."
         },
         {
           "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p02_q4",
-          "type": "mcq",
-          "prompt": "L'idée du triangle est, chez Descartes, une idée :",
+          "type": "fill_words",
+          "prompt": "Chez Descartes, l’idée du triangle, qui représente une essence vraie, immuable et éternelle, est une idée ___.",
           "options": [
-            "Innée, représentant une essence vraie, immuable et éternelle",
-            "Adventice, venue de l'extérieur",
-            "Factice, fabriquée par les astronomes",
-            "Sensible, produite par un mouvement corporel"
+            "innée",
+            "factice",
+            "adventice"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le triangle est cité parmi les idées innées, avec Dieu, l'esprit et le corps."
@@ -611,13 +595,12 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
           "paragraphText": "• Raison : pour Descartes, c'est-à-dire le bon sens, la faculté de bien juger et de découvrir la vérité dans les sciences.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p03_q1",
-            "type": "mcq",
-            "prompt": "Pour Descartes, la raison est :",
+            "type": "fill_words",
+            "prompt": "Pour Descartes, la raison est la faculté de bien ___ et de découvrir la vérité dans les sciences.",
             "options": [
-              "La faculté de bien juger et de découvrir la vérité dans les sciences",
-              "L'ensemble des organes des sens",
-              "Une table rase vide de caractères",
-              "Un composé d'impressions sensibles"
+              "juger",
+              "sentir",
+              "obéir"
             ],
             "correctAnswerIndex": 0,
             "explanation": "La leçon définit la raison cartésienne comme le bon sens, faculté de bien juger."
@@ -674,16 +657,14 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
           "paragraphText": "Piège : attribuer à Descartes la thèse de la table rase ou de l'expérience source de tout.\nCes thèses sont celles de Locke, empiriste ; Descartes soutient des idées innées et la primauté de la raison.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p03_q4",
-            "type": "mcq",
-            "prompt": "Laquelle de ces thèses n'est pas celle de Descartes ?",
+            "type": "true_false",
+            "prompt": "Pour Descartes, il existe des idées innées, propres à l’esprit.",
             "options": [
-              "Il existe des idées innées propres à l'esprit",
-              "La raison est la faculté de bien juger",
-              "L'âme est au commencement une table rase vide de tous caractères",
-              "Les notions communes sont universelles"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La table rase est l'hypothèse de Locke dans l'Essai concernant l'entendement humain, à l'opposé de l'innéisme cartésien."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c’est Locke, et non Descartes, qui compare l’âme à une table rase vide de tous caractères."
           }
         },
         {
@@ -716,13 +697,12 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
           "paragraphText": "Pour Descartes, deux actes de notre entendement nous permettent de parvenir à la connaissance.\nCes deux actes sont l'intuition et la déduction.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p03_q6",
-            "type": "mcq",
-            "prompt": "Selon Descartes, nous parvenons à la connaissance par :",
+            "type": "fill_words",
+            "prompt": "Selon Descartes, nous parvenons à la connaissance par l’intuition et la ___.",
             "options": [
-              "L'intuition et la déduction",
-              "Les perceptions des sens uniquement",
-              "Des pensées sans matière",
-              "L'induction sans sensation"
+              "déduction",
+              "sensation",
+              "croyance"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Intuition et déduction : ce sont, pour Descartes, les deux actes de l'entendement qui mènent à la connaissance."
@@ -764,13 +744,12 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p03_q1",
-          "type": "mcq",
-          "prompt": "Pour Descartes, la raison est :",
+          "type": "fill_words",
+          "prompt": "Pour Descartes, la raison est la faculté de bien ___ et de découvrir la vérité dans les sciences.",
           "options": [
-            "La faculté de bien juger et de découvrir la vérité dans les sciences",
-            "L'ensemble des organes des sens",
-            "Une table rase vide de caractères",
-            "Un composé d'impressions sensibles"
+            "juger",
+            "sentir",
+            "obéir"
           ],
           "correctAnswerIndex": 0,
           "explanation": "La leçon définit la raison cartésienne comme le bon sens, faculté de bien juger."
@@ -803,16 +782,14 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p03_q4",
-          "type": "mcq",
-          "prompt": "Laquelle de ces thèses n'est pas celle de Descartes ?",
+          "type": "true_false",
+          "prompt": "Pour Descartes, il existe des idées innées, propres à l’esprit.",
           "options": [
-            "Il existe des idées innées propres à l'esprit",
-            "La raison est la faculté de bien juger",
-            "L'âme est au commencement une table rase vide de tous caractères",
-            "Les notions communes sont universelles"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La table rase est l'hypothèse de Locke dans l'Essai concernant l'entendement humain, à l'opposé de l'innéisme cartésien."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c’est Locke, et non Descartes, qui compare l’âme à une table rase vide de tous caractères."
         },
         {
           "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p03_q5",
@@ -829,13 +806,12 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p03_q6",
-          "type": "mcq",
-          "prompt": "Selon Descartes, nous parvenons à la connaissance par :",
+          "type": "fill_words",
+          "prompt": "Selon Descartes, nous parvenons à la connaissance par l’intuition et la ___.",
           "options": [
-            "L'intuition et la déduction",
-            "Les perceptions des sens uniquement",
-            "Des pensées sans matière",
-            "L'induction sans sensation"
+            "déduction",
+            "sensation",
+            "croyance"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Intuition et déduction : ce sont, pour Descartes, les deux actes de l'entendement qui mènent à la connaissance."
@@ -895,15 +871,14 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
           "paragraphText": "• Table rase : au commencement, l'âme est vide de tous caractères, sans aucune idée, quelle qu'elle soit.\nLocke oppose cette supposition au sentiment généralement établi des idées innées gravées dans l'âme dès le premier moment de l'existence.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p04_q1",
-            "type": "mcq",
-            "prompt": "Supposer l'âme comme une table rase signifie qu'au commencement elle est :",
+            "type": "fill_words",
+            "prompt": "Pour Locke, au commencement, l’âme est une table ___, vide de tous caractères.",
             "options": [
-              "Pleine d'idées innées",
-              "Vide de tous caractères, sans aucune idée",
-              "Pleine de notions universelles",
-              "Déjà savante par la raison"
+              "rase",
+              "pleine",
+              "ronde"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "C'est l'hypothèse de Locke au livre II de l'Essai concernant l'entendement humain."
           }
         },
@@ -916,15 +891,14 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
           "paragraphText": "« À cela je réponds en un mot, de l'expérience : c'est là le fondement de toutes nos connaissances, et c'est de là qu'elles tirent leur première origine. »\nL'expérience désigne la constatation spontanée d'un fait ou sa découverte par une observation dirigée.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p04_q2",
-            "type": "mcq",
-            "prompt": "Pour Locke, toutes nos connaissances tirent leur première origine :",
+            "type": "fill_words",
+            "prompt": "Pour Locke, toutes nos connaissances tirent leur première origine de l’___.",
             "options": [
-              "Des idées innées",
-              "De la déduction rationnelle",
-              "De l'expérience",
-              "Des essences éternelles"
+              "expérience",
+              "imagination",
+              "intuition"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "C'est l'identification de la position de l'auteur retenue par la leçon : l'expérience est la source de toutes nos connaissances."
           }
         },
@@ -979,16 +953,14 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
           "paragraphText": "• Empirisme : doctrine philosophique selon laquelle toutes les connaissances humaines proviennent de l'expérience.\nElle s'oppose point par point au rationalisme, pour qui seule la raison donne accès à la connaissance.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p04_q5",
-            "type": "mcq",
-            "prompt": "L'empirisme est la doctrine selon laquelle :",
+            "type": "true_false",
+            "prompt": "L’empirisme est la doctrine selon laquelle seule la raison permet d’accéder à la connaissance.",
             "options": [
-              "Seule la raison permet d'accéder à la connaissance",
-              "Toutes les connaissances humaines proviennent de l'expérience",
-              "La vérité est intelligible et relève de l'Idée",
-              "Il faut suspendre son jugement"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la définition qui conclut la partie sur l'empirisme dans la leçon."
+            "explanation": "Faux : c’est la définition du rationalisme ; l’empirisme affirme que toutes nos connaissances proviennent de l’expérience."
           }
         },
         {
@@ -1048,28 +1020,26 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p04_q1",
-          "type": "mcq",
-          "prompt": "Supposer l'âme comme une table rase signifie qu'au commencement elle est :",
+          "type": "fill_words",
+          "prompt": "Pour Locke, au commencement, l’âme est une table ___, vide de tous caractères.",
           "options": [
-            "Pleine d'idées innées",
-            "Vide de tous caractères, sans aucune idée",
-            "Pleine de notions universelles",
-            "Déjà savante par la raison"
+            "rase",
+            "pleine",
+            "ronde"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "C'est l'hypothèse de Locke au livre II de l'Essai concernant l'entendement humain."
         },
         {
           "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p04_q2",
-          "type": "mcq",
-          "prompt": "Pour Locke, toutes nos connaissances tirent leur première origine :",
+          "type": "fill_words",
+          "prompt": "Pour Locke, toutes nos connaissances tirent leur première origine de l’___.",
           "options": [
-            "Des idées innées",
-            "De la déduction rationnelle",
-            "De l'expérience",
-            "Des essences éternelles"
+            "expérience",
+            "imagination",
+            "intuition"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "C'est l'identification de la position de l'auteur retenue par la leçon : l'expérience est la source de toutes nos connaissances."
         },
         {
@@ -1100,16 +1070,14 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p04_q5",
-          "type": "mcq",
-          "prompt": "L'empirisme est la doctrine selon laquelle :",
+          "type": "true_false",
+          "prompt": "L’empirisme est la doctrine selon laquelle seule la raison permet d’accéder à la connaissance.",
           "options": [
-            "Seule la raison permet d'accéder à la connaissance",
-            "Toutes les connaissances humaines proviennent de l'expérience",
-            "La vérité est intelligible et relève de l'Idée",
-            "Il faut suspendre son jugement"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la définition qui conclut la partie sur l'empirisme dans la leçon."
+          "explanation": "Faux : c’est la définition du rationalisme ; l’empirisme affirme que toutes nos connaissances proviennent de l’expérience."
         },
         {
           "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p04_q6",
@@ -1180,15 +1148,14 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
           "paragraphText": "Emmanuel Kant (1724-1804) naît à Königsberg et y meurt sans l'avoir jamais quittée.\nParmi ses œuvres : Critique de la raison pure, Critique de la raison pratique, Critique de la faculté de juger et Fondements de la métaphysique des mœurs.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p05_q1",
-            "type": "mcq",
-            "prompt": "Laquelle de ces œuvres a été écrite par Emmanuel Kant ?",
+            "type": "fill_words",
+            "prompt": "La Critique de la raison ___ est une œuvre d’Emmanuel Kant.",
             "options": [
-              "Le Discours de la méthode",
-              "L'Essai concernant l'entendement humain",
-              "Les Méditations métaphysiques",
-              "La Critique de la raison pure"
+              "pure",
+              "sensible",
+              "naïve"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "C'est de l'introduction à la deuxième édition de la Critique de la raison pure que le texte de la leçon est extrait."
           }
         },
@@ -1243,13 +1210,12 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
           "paragraphText": "• Connaissance a priori : absolument indépendante de toute expérience.\n• Connaissance empirique : possible seulement a posteriori, c'est-à-dire par expérience.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p05_q4",
-            "type": "mcq",
-            "prompt": "Une connaissance a priori est, chez Kant :",
+            "type": "fill_words",
+            "prompt": "Chez Kant, une connaissance a ___ est absolument indépendante de toute expérience.",
             "options": [
-              "Absolument indépendante de toute expérience",
-              "Possible seulement par expérience",
-              "Toujours mêlée d'empirique",
-              "Une simple opinion"
+              "priori",
+              "posteriori",
+              "fortiori"
             ],
             "correctAnswerIndex": 0,
             "explanation": "A priori et a posteriori s'opposent ainsi dans l'introduction de la Critique de la raison pure."
@@ -1285,16 +1251,14 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
           "paragraphText": "• Criticisme : philosophie de Kant, rationalisme critique qui critique le rationalisme absolu et l'empirisme dogmatique.\nKant réconcilie empirisme et rationalisme en affirmant que la connaissance naît de l'union entre la raison et l'expérience.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p05_q6",
-            "type": "mcq",
-            "prompt": "Le criticisme de Kant consiste à :",
+            "type": "true_false",
+            "prompt": "Le criticisme de Kant réconcilie empirisme et rationalisme.",
             "options": [
-              "Choisir le rationalisme absolu contre l'empirisme",
-              "Choisir l'empirisme dogmatique contre le rationalisme",
-              "Réconcilier empirisme et rationalisme par l'union de la raison et de l'expérience",
-              "Renoncer à toute connaissance"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Critique des deux dogmatismes et réconciliation des deux doctrines : c'est la définition du criticisme qui conclut la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : pour Kant, la connaissance commence avec l’expérience, mais notre pouvoir de connaître y ajoute ce qu’il produit de lui-même."
           }
         },
         {
@@ -1333,15 +1297,14 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p05_q1",
-          "type": "mcq",
-          "prompt": "Laquelle de ces œuvres a été écrite par Emmanuel Kant ?",
+          "type": "fill_words",
+          "prompt": "La Critique de la raison ___ est une œuvre d’Emmanuel Kant.",
           "options": [
-            "Le Discours de la méthode",
-            "L'Essai concernant l'entendement humain",
-            "Les Méditations métaphysiques",
-            "La Critique de la raison pure"
+            "pure",
+            "sensible",
+            "naïve"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "C'est de l'introduction à la deuxième édition de la Critique de la raison pure que le texte de la leçon est extrait."
         },
         {
@@ -1372,13 +1335,12 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p05_q4",
-          "type": "mcq",
-          "prompt": "Une connaissance a priori est, chez Kant :",
+          "type": "fill_words",
+          "prompt": "Chez Kant, une connaissance a ___ est absolument indépendante de toute expérience.",
           "options": [
-            "Absolument indépendante de toute expérience",
-            "Possible seulement par expérience",
-            "Toujours mêlée d'empirique",
-            "Une simple opinion"
+            "priori",
+            "posteriori",
+            "fortiori"
           ],
           "correctAnswerIndex": 0,
           "explanation": "A priori et a posteriori s'opposent ainsi dans l'introduction de la Critique de la raison pure."
@@ -1398,16 +1360,14 @@ export const PHILO_1ERE_L08_PERIODE_MODERNE: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p05_q6",
-          "type": "mcq",
-          "prompt": "Le criticisme de Kant consiste à :",
+          "type": "true_false",
+          "prompt": "Le criticisme de Kant réconcilie empirisme et rationalisme.",
           "options": [
-            "Choisir le rationalisme absolu contre l'empirisme",
-            "Choisir l'empirisme dogmatique contre le rationalisme",
-            "Réconcilier empirisme et rationalisme par l'union de la raison et de l'expérience",
-            "Renoncer à toute connaissance"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Critique des deux dogmatismes et réconciliation des deux doctrines : c'est la définition du criticisme qui conclut la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : pour Kant, la connaissance commence avec l’expérience, mais notre pouvoir de connaître y ajoute ce qu’il produit de lui-même."
         },
         {
           "id": "premiere_philo_histoire_philosophie_l08_periode_moderne_p05_relier",

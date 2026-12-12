@@ -46,15 +46,14 @@ export const PHILO_TLE_L08_PROGRES_BONHEUR: CurriculumChapter = {
           "paragraphText": "• Désir : expression d'un manque ; aspiration à posséder quelque chose qui nous manque.\nIl est provoqué par un objet ou un être qu'on imagine source de satisfaction.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p01_q1",
-            "type": "mcq",
-            "prompt": "Quelle définition s'applique au désir ?",
+            "type": "fill_words",
+            "prompt": "Le désir est une aspiration profonde à posséder quelque chose qui nous ___.",
             "options": [
-              "Excès d'émotion qui détourne de la raison",
-              "Ensemble de procédés pour fabriquer",
-              "Aspiration profonde à posséder quelque chose qui nous manque",
-              "Production du beau"
+              "manque",
+              "appartient",
+              "fatigue"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le désir naît du manque. L'excès d'émotion qui égare décrit plutôt la passion."
           }
         },
@@ -109,15 +108,14 @@ export const PHILO_TLE_L08_PROGRES_BONHEUR: CurriculumChapter = {
           "paragraphText": "Épicure (Lettre à Ménécée) :\n• naturels et nécessaires (manger, boire, s'abriter) ;\n• naturels et non nécessaires (manger raffiné) ;\n• ni naturels ni nécessaires (gloire, richesse sans fin).\nLe sage se contente des désirs naturels et nécessaires.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p01_q4",
-            "type": "mcq",
-            "prompt": "Selon Épicure, de quels désirs le sage se contente-t-il ?",
+            "type": "fill_words",
+            "prompt": "Selon Épicure, le sage se contente des désirs naturels et ___.",
             "options": [
-              "De tous les désirs",
-              "Des désirs naturels et nécessaires",
-              "Des désirs de gloire",
-              "Des désirs ni naturels ni nécessaires"
+              "nécessaires",
+              "vains",
+              "illimités"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Limiter ses désirs, c'est s'assurer la tranquillité."
           }
         },
@@ -130,16 +128,14 @@ export const PHILO_TLE_L08_PROGRES_BONHEUR: CurriculumChapter = {
           "paragraphText": "Les moralistes condamnent les passions, mais certaines donnent de l'énergie à l'action.\nRousseau (La Nouvelle Héloïse) : il n'y a que des « âmes de feu » qui sachent combattre et vaincre.\nHegel (La Raison dans l'histoire) : « Rien de grand ne s'est accompli dans le monde sans passion ».",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p01_q5",
-            "type": "mcq",
-            "prompt": "Qui a écrit : « Rien de grand ne s'est accompli dans le monde sans passion » ?",
+            "type": "true_false",
+            "prompt": "Hegel a écrit : « Rien de grand ne s’est accompli dans le monde sans passion ».",
             "options": [
-              "Épicure",
-              "Hegel",
-              "Platon",
-              "Voltaire"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La passion peut être une force créatrice."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : pour Hegel, la passion est l’énergie qui fait agir les grands hommes de l’histoire."
           }
         },
         {
@@ -199,15 +195,14 @@ export const PHILO_TLE_L08_PROGRES_BONHEUR: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p01_q1",
-          "type": "mcq",
-          "prompt": "Quelle définition s'applique au désir ?",
+          "type": "fill_words",
+          "prompt": "Le désir est une aspiration profonde à posséder quelque chose qui nous ___.",
           "options": [
-            "Excès d'émotion qui détourne de la raison",
-            "Ensemble de procédés pour fabriquer",
-            "Aspiration profonde à posséder quelque chose qui nous manque",
-            "Production du beau"
+            "manque",
+            "appartient",
+            "fatigue"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le désir naît du manque. L'excès d'émotion qui égare décrit plutôt la passion."
         },
         {
@@ -238,29 +233,26 @@ export const PHILO_TLE_L08_PROGRES_BONHEUR: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p01_q4",
-          "type": "mcq",
-          "prompt": "Selon Épicure, de quels désirs le sage se contente-t-il ?",
+          "type": "fill_words",
+          "prompt": "Selon Épicure, le sage se contente des désirs naturels et ___.",
           "options": [
-            "De tous les désirs",
-            "Des désirs naturels et nécessaires",
-            "Des désirs de gloire",
-            "Des désirs ni naturels ni nécessaires"
+            "nécessaires",
+            "vains",
+            "illimités"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Limiter ses désirs, c'est s'assurer la tranquillité."
         },
         {
           "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p01_q5",
-          "type": "mcq",
-          "prompt": "Qui a écrit : « Rien de grand ne s'est accompli dans le monde sans passion » ?",
+          "type": "true_false",
+          "prompt": "Hegel a écrit : « Rien de grand ne s’est accompli dans le monde sans passion ».",
           "options": [
-            "Épicure",
-            "Hegel",
-            "Platon",
-            "Voltaire"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La passion peut être une force créatrice."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : pour Hegel, la passion est l’énergie qui fait agir les grands hommes de l’histoire."
         },
         {
           "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p01_q6",
@@ -350,15 +342,14 @@ export const PHILO_TLE_L08_PROGRES_BONHEUR: CurriculumChapter = {
           "paragraphText": "Le mot travail viendrait du latin tripalium, un instrument de torture à trois pieux.\nCette étymologie, discutée par les linguistes, rappelle que le travail est d'abord vécu comme une peine.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p02_q2",
-            "type": "mcq",
-            "prompt": "Que rappelle l'étymologie tripalium ?",
+            "type": "fill_words",
+            "prompt": "L’étymologie tripalium rappelle que le travail est vécu comme une ___.",
             "options": [
-              "Que le travail est un jeu",
-              "Que le travail est réservé aux savants",
-              "Que le travail est vécu comme une peine",
-              "Que le travail est un art"
+              "peine",
+              "fête",
+              "prière"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le travail est d'abord une contrainte à surmonter."
           }
         },
@@ -392,15 +383,14 @@ export const PHILO_TLE_L08_PROGRES_BONHEUR: CurriculumChapter = {
           "paragraphText": "• Technique : ensemble de procédés permettant de produire, fabriquer, inventer ; le savoir-faire de l'homme.\nAujourd'hui, elle est surtout l'application de la science : on parle de technoscience.\nL'homme est un homo faber, un fabricant d'outils.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p02_q4",
-            "type": "mcq",
-            "prompt": "Que signifie « homo faber » ?",
+            "type": "fill_words",
+            "prompt": "« Homo faber » désigne l’homme fabricant d’___.",
             "options": [
-              "L'homme qui pense",
-              "L'homme qui prie",
-              "L'homme fabricant d'outils",
-              "L'homme qui joue"
+              "outils",
+              "images",
+              "idées"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Faber : celui qui fabrique."
           }
         },
@@ -434,16 +424,14 @@ export const PHILO_TLE_L08_PROGRES_BONHEUR: CurriculumChapter = {
           "paragraphText": "Le travail n'est pas toujours libérateur. Marx (Manuscrits de 1844) dénonce l'aliénation : l'ouvrier, soumis à la machine, ne se reconnaît plus dans ce qu'il produit.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p02_q6",
-            "type": "mcq",
-            "prompt": "Laquelle de ces affirmations est fausse ?",
+            "type": "true_false",
+            "prompt": "Le travail rend toujours l’homme libre, sans exception.",
             "options": [
-              "Le travail rend toujours l'homme libre, sans exception",
-              "Marx dénonce l'aliénation du travailleur",
-              "La machine peut déshumaniser le travail",
-              "Le travail peut être source de dignité"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Le travail libère ou aliène selon ses conditions."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : il peut être source de dignité, mais Marx dénonce l’aliénation du travailleur, et la machine peut déshumaniser le travail."
           }
         },
         {
@@ -495,15 +483,14 @@ export const PHILO_TLE_L08_PROGRES_BONHEUR: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p02_q2",
-          "type": "mcq",
-          "prompt": "Que rappelle l'étymologie tripalium ?",
+          "type": "fill_words",
+          "prompt": "L’étymologie tripalium rappelle que le travail est vécu comme une ___.",
           "options": [
-            "Que le travail est un jeu",
-            "Que le travail est réservé aux savants",
-            "Que le travail est vécu comme une peine",
-            "Que le travail est un art"
+            "peine",
+            "fête",
+            "prière"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le travail est d'abord une contrainte à surmonter."
         },
         {
@@ -521,15 +508,14 @@ export const PHILO_TLE_L08_PROGRES_BONHEUR: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p02_q4",
-          "type": "mcq",
-          "prompt": "Que signifie « homo faber » ?",
+          "type": "fill_words",
+          "prompt": "« Homo faber » désigne l’homme fabricant d’___.",
           "options": [
-            "L'homme qui pense",
-            "L'homme qui prie",
-            "L'homme fabricant d'outils",
-            "L'homme qui joue"
+            "outils",
+            "images",
+            "idées"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Faber : celui qui fabrique."
         },
         {
@@ -547,16 +533,14 @@ export const PHILO_TLE_L08_PROGRES_BONHEUR: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p02_q6",
-          "type": "mcq",
-          "prompt": "Laquelle de ces affirmations est fausse ?",
+          "type": "true_false",
+          "prompt": "Le travail rend toujours l’homme libre, sans exception.",
           "options": [
-            "Le travail rend toujours l'homme libre, sans exception",
-            "Marx dénonce l'aliénation du travailleur",
-            "La machine peut déshumaniser le travail",
-            "Le travail peut être source de dignité"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Le travail libère ou aliène selon ses conditions."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : il peut être source de dignité, mais Marx dénonce l’aliénation du travailleur, et la machine peut déshumaniser le travail."
         },
         {
           "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p02_relier",
@@ -611,13 +595,12 @@ export const PHILO_TLE_L08_PROGRES_BONHEUR: CurriculumChapter = {
           "paragraphText": "• Art : production du beau par les œuvres d'un être conscient (peinture, sculpture, musique, poésie…).",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p03_q1",
-            "type": "mcq",
-            "prompt": "Quelle définition correspond à l'art ?",
+            "type": "fill_words",
+            "prompt": "L’art est la création du ___.",
             "options": [
-              "Création du beau",
-              "Production de l'utile",
-              "Ensemble de procédés de fabrication",
-              "Récit imaginaire des origines"
+              "beau",
+              "profit",
+              "vrai"
             ],
             "correctAnswerIndex": 0,
             "explanation": "L'art vise le beau ; la technique vise l'utile."
@@ -632,16 +615,14 @@ export const PHILO_TLE_L08_PROGRES_BONHEUR: CurriculumChapter = {
           "paragraphText": "Platon (République, livre X) : « l'art d'imiter est bien éloigné du vrai ; il ne touche qu'une petite partie de chaque chose, et cette partie n'est qu'un fantôme ».\nLe tableau copie un objet, qui lui-même copie l'Idée : une copie de copie.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p03_q2",
-            "type": "mcq",
-            "prompt": "Pourquoi Platon condamne-t-il l'art d'imitation ?",
+            "type": "true_false",
+            "prompt": "Platon condamne l’art d’imitation, car il est éloigné du vrai : c’est une copie de copie.",
             "options": [
-              "Parce qu'il coûte trop cher",
-              "Parce qu'il est éloigné du vrai, une copie de copie",
-              "Parce qu'il est trop scientifique",
-              "Parce qu'il fait progresser l'humanité"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Pour Platon, l'imitation éloigne de la vérité."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l’objet sensible copie déjà l’Idée ; l’œuvre qui l’imite n’est qu’une copie de cette copie."
           }
         },
         {
@@ -653,15 +634,14 @@ export const PHILO_TLE_L08_PROGRES_BONHEUR: CurriculumChapter = {
           "paragraphText": "Kant (Critique de la faculté de juger, paragraphe 48) : la beauté artistique est « une belle représentation d'une chose », et non la représentation d'une belle chose.\nL'artiste peut rendre beau même un sujet laid.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p03_q3",
-            "type": "mcq",
-            "prompt": "Pour Kant, qu'est-ce que l'art ?",
+            "type": "fill_words",
+            "prompt": "Pour Kant, l’art n’est pas la représentation d’une belle chose, mais la belle ___ d’une chose.",
             "options": [
-              "La représentation d'une belle chose",
-              "Une copie exacte de la nature",
-              "La belle représentation d'une chose",
-              "Un savoir-faire utile"
+              "représentation",
+              "copie",
+              "fabrication"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La beauté est dans la représentation, pas dans le modèle."
           }
         },
@@ -764,41 +744,37 @@ export const PHILO_TLE_L08_PROGRES_BONHEUR: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p03_q1",
-          "type": "mcq",
-          "prompt": "Quelle définition correspond à l'art ?",
+          "type": "fill_words",
+          "prompt": "L’art est la création du ___.",
           "options": [
-            "Création du beau",
-            "Production de l'utile",
-            "Ensemble de procédés de fabrication",
-            "Récit imaginaire des origines"
+            "beau",
+            "profit",
+            "vrai"
           ],
           "correctAnswerIndex": 0,
           "explanation": "L'art vise le beau ; la technique vise l'utile."
         },
         {
           "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p03_q2",
-          "type": "mcq",
-          "prompt": "Pourquoi Platon condamne-t-il l'art d'imitation ?",
+          "type": "true_false",
+          "prompt": "Platon condamne l’art d’imitation, car il est éloigné du vrai : c’est une copie de copie.",
           "options": [
-            "Parce qu'il coûte trop cher",
-            "Parce qu'il est éloigné du vrai, une copie de copie",
-            "Parce qu'il est trop scientifique",
-            "Parce qu'il fait progresser l'humanité"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Pour Platon, l'imitation éloigne de la vérité."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l’objet sensible copie déjà l’Idée ; l’œuvre qui l’imite n’est qu’une copie de cette copie."
         },
         {
           "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p03_q3",
-          "type": "mcq",
-          "prompt": "Pour Kant, qu'est-ce que l'art ?",
+          "type": "fill_words",
+          "prompt": "Pour Kant, l’art n’est pas la représentation d’une belle chose, mais la belle ___ d’une chose.",
           "options": [
-            "La représentation d'une belle chose",
-            "Une copie exacte de la nature",
-            "La belle représentation d'une chose",
-            "Un savoir-faire utile"
+            "représentation",
+            "copie",
+            "fabrication"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La beauté est dans la représentation, pas dans le modèle."
         },
         {
@@ -893,16 +869,14 @@ export const PHILO_TLE_L08_PROGRES_BONHEUR: CurriculumChapter = {
           "paragraphText": "• Progrès : marche en avant ; changement graduel qui constitue une évolution bénéfique, d'un état inférieur à un état supérieur.\nUn changement en mal (aggravation) n'est pas un progrès.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p04_q1",
-            "type": "mcq",
-            "prompt": "Laquelle de ces définitions du progrès est juste ?",
+            "type": "true_false",
+            "prompt": "Le progrès désigne tout changement, en bien ou en mal.",
             "options": [
-              "Un changement graduel qui constitue une évolution bénéfique",
-              "Tout changement, en bien ou en mal",
-              "Un retour en arrière",
-              "Une aggravation lente"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Le progrès implique une amélioration."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : le progrès est un changement graduel qui constitue une évolution bénéfique."
           }
         },
         {
@@ -935,15 +909,14 @@ export const PHILO_TLE_L08_PROGRES_BONHEUR: CurriculumChapter = {
           "paragraphText": "C'est Marx, et non Hegel, qui fait du progrès l'œuvre de l'homme lui-même, par son travail et son action (La Sainte Famille).\nAu vrai ou faux « D'après Hegel, le progrès est l'œuvre de l'homme lui-même », il faut répondre faux.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p04_q3",
-            "type": "mcq",
-            "prompt": "Qui voit le progrès comme l'œuvre de l'homme lui-même, par son travail ?",
+            "type": "fill_words",
+            "prompt": "___ voit le progrès comme l’œuvre de l’homme lui-même, par son travail.",
             "options": [
-              "Hegel",
               "Marx",
-              "Platon",
-              "Épicure"
+              "Hegel",
+              "Platon"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Hegel : l'Esprit ; Marx : l'homme qui travaille."
           }
         },
@@ -956,13 +929,12 @@ export const PHILO_TLE_L08_PROGRES_BONHEUR: CurriculumChapter = {
           "paragraphText": "Le progrès matériel est la conséquence de la science et de la technique.\nDescartes (Discours de la méthode, VIe partie) annonçait que la science nous rendrait « comme maîtres et possesseurs de la nature ».",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p04_q4",
-            "type": "mcq",
-            "prompt": "Qui a annoncé que la science nous rendrait « comme maîtres et possesseurs de la nature » ?",
+            "type": "fill_words",
+            "prompt": "Descartes annonce que la science nous rendra « comme maîtres et ___ de la nature ».",
             "options": [
-              "Descartes",
-              "Rousseau",
-              "Freud",
-              "Bergson"
+              "possesseurs",
+              "esclaves",
+              "ennemis"
             ],
             "correctAnswerIndex": 0,
             "explanation": "La « prophétie cartésienne » s'accomplit avec la technoscience."
@@ -1046,16 +1018,14 @@ export const PHILO_TLE_L08_PROGRES_BONHEUR: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p04_q1",
-          "type": "mcq",
-          "prompt": "Laquelle de ces définitions du progrès est juste ?",
+          "type": "true_false",
+          "prompt": "Le progrès désigne tout changement, en bien ou en mal.",
           "options": [
-            "Un changement graduel qui constitue une évolution bénéfique",
-            "Tout changement, en bien ou en mal",
-            "Un retour en arrière",
-            "Une aggravation lente"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Le progrès implique une amélioration."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : le progrès est un changement graduel qui constitue une évolution bénéfique."
         },
         {
           "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p04_q2",
@@ -1072,26 +1042,24 @@ export const PHILO_TLE_L08_PROGRES_BONHEUR: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p04_q3",
-          "type": "mcq",
-          "prompt": "Qui voit le progrès comme l'œuvre de l'homme lui-même, par son travail ?",
+          "type": "fill_words",
+          "prompt": "___ voit le progrès comme l’œuvre de l’homme lui-même, par son travail.",
           "options": [
-            "Hegel",
             "Marx",
-            "Platon",
-            "Épicure"
+            "Hegel",
+            "Platon"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Hegel : l'Esprit ; Marx : l'homme qui travaille."
         },
         {
           "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p04_q4",
-          "type": "mcq",
-          "prompt": "Qui a annoncé que la science nous rendrait « comme maîtres et possesseurs de la nature » ?",
+          "type": "fill_words",
+          "prompt": "Descartes annonce que la science nous rendra « comme maîtres et ___ de la nature ».",
           "options": [
-            "Descartes",
-            "Rousseau",
-            "Freud",
-            "Bergson"
+            "possesseurs",
+            "esclaves",
+            "ennemis"
           ],
           "correctAnswerIndex": 0,
           "explanation": "La « prophétie cartésienne » s'accomplit avec la technoscience."
@@ -1175,16 +1143,14 @@ export const PHILO_TLE_L08_PROGRES_BONHEUR: CurriculumChapter = {
           "paragraphText": "Freud (Malaise dans la civilisation, 1930) : les hommes sont fiers de leur domination sur la nature, mais n'ont pas le sentiment d'être devenus plus heureux.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p05_q1",
-            "type": "mcq",
-            "prompt": "Quel constat fait Freud dans Malaise dans la civilisation ?",
+            "type": "true_false",
+            "prompt": "Dans Malaise dans la civilisation, Freud constate que la maîtrise de la nature n’a pas rendu les hommes plus heureux.",
             "options": [
-              "La technique a supprimé toute souffrance",
-              "Les hommes ont honte du progrès",
-              "La maîtrise de la nature n'a pas rendu les hommes plus heureux",
-              "Le progrès est impossible"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Progrès matériel et bonheur ne coïncident pas."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : il en conclut que cette maîtrise n’est pas la seule condition du bonheur, même si elle a de la valeur."
           }
         },
         {
@@ -1217,15 +1183,14 @@ export const PHILO_TLE_L08_PROGRES_BONHEUR: CurriculumChapter = {
           "paragraphText": "Rousseau (Discours sur les sciences et les arts, 1750) : « nos âmes se sont corrompues à mesure que nos sciences et nos arts se sont avancés à la perfection ».",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p05_q3",
-            "type": "mcq",
-            "prompt": "Selon Rousseau, qu'ont produit les progrès des sciences et des arts ?",
+            "type": "fill_words",
+            "prompt": "Selon Rousseau, les progrès des sciences et des arts ont produit la ___ des âmes.",
             "options": [
-              "La vertu universelle",
-              "La fin des inégalités",
-              "Le bonheur de tous",
-              "La corruption des âmes"
+              "corruption",
+              "élévation",
+              "libération"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Pour Rousseau, progrès intellectuel et progrès moral divergent."
           }
         },
@@ -1238,15 +1203,14 @@ export const PHILO_TLE_L08_PROGRES_BONHEUR: CurriculumChapter = {
           "paragraphText": "Adorno et Horkheimer (La Dialectique de la raison, 1944), de l'école de Francfort, montrent que la raison technique peut servir n'importe quelle fin, même les crimes de masse du XXe siècle.\nLe progrès peut se muer en régression.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p05_q4",
-            "type": "mcq",
-            "prompt": "Que montrent Adorno et Horkheimer ?",
+            "type": "fill_words",
+            "prompt": "Adorno et Horkheimer montrent que la raison technique peut servir n’importe quelle fin, même la ___.",
             "options": [
-              "Que la technique rend toujours meilleur",
-              "Que la raison technique peut servir n'importe quelle fin, même la barbarie",
-              "Que le mythe est l'enfance de l'esprit",
-              "Que le travail éloigne le vice"
+              "barbarie",
+              "paix",
+              "justice"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Une raison sans fins morales devient dangereuse."
           }
         },
@@ -1328,16 +1292,14 @@ export const PHILO_TLE_L08_PROGRES_BONHEUR: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p05_q1",
-          "type": "mcq",
-          "prompt": "Quel constat fait Freud dans Malaise dans la civilisation ?",
+          "type": "true_false",
+          "prompt": "Dans Malaise dans la civilisation, Freud constate que la maîtrise de la nature n’a pas rendu les hommes plus heureux.",
           "options": [
-            "La technique a supprimé toute souffrance",
-            "Les hommes ont honte du progrès",
-            "La maîtrise de la nature n'a pas rendu les hommes plus heureux",
-            "Le progrès est impossible"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Progrès matériel et bonheur ne coïncident pas."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : il en conclut que cette maîtrise n’est pas la seule condition du bonheur, même si elle a de la valeur."
         },
         {
           "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p05_q2",
@@ -1354,28 +1316,26 @@ export const PHILO_TLE_L08_PROGRES_BONHEUR: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p05_q3",
-          "type": "mcq",
-          "prompt": "Selon Rousseau, qu'ont produit les progrès des sciences et des arts ?",
+          "type": "fill_words",
+          "prompt": "Selon Rousseau, les progrès des sciences et des arts ont produit la ___ des âmes.",
           "options": [
-            "La vertu universelle",
-            "La fin des inégalités",
-            "Le bonheur de tous",
-            "La corruption des âmes"
+            "corruption",
+            "élévation",
+            "libération"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Pour Rousseau, progrès intellectuel et progrès moral divergent."
         },
         {
           "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p05_q4",
-          "type": "mcq",
-          "prompt": "Que montrent Adorno et Horkheimer ?",
+          "type": "fill_words",
+          "prompt": "Adorno et Horkheimer montrent que la raison technique peut servir n’importe quelle fin, même la ___.",
           "options": [
-            "Que la technique rend toujours meilleur",
-            "Que la raison technique peut servir n'importe quelle fin, même la barbarie",
-            "Que le mythe est l'enfance de l'esprit",
-            "Que le travail éloigne le vice"
+            "barbarie",
+            "paix",
+            "justice"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Une raison sans fins morales devient dangereuse."
         },
         {
@@ -1499,15 +1459,14 @@ export const PHILO_TLE_L08_PROGRES_BONHEUR: CurriculumChapter = {
           "paragraphText": "Bergson (Les Deux Sources de la morale et de la religion, 1932) : la technique a agrandi démesurément le corps de l'humanité ; ce corps agrandi attend un « supplément d'âme ».",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p06_q3",
-            "type": "mcq",
-            "prompt": "Selon Bergson, que manque-t-il à une humanité très avancée techniquement ?",
+            "type": "fill_words",
+            "prompt": "Selon Bergson, il manque à une humanité très avancée techniquement un supplément d’___.",
             "options": [
-              "Plus de machines",
-              "Plus de richesses",
-              "Moins de science",
-              "Un supplément d'âme"
+              "âme",
+              "argent",
+              "outils"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Il faut un progrès spirituel à la mesure du progrès technique."
           }
         },
@@ -1520,15 +1479,14 @@ export const PHILO_TLE_L08_PROGRES_BONHEUR: CurriculumChapter = {
           "paragraphText": "Épicure (Lettre à Ménécée) : le plaisir visé n'est pas la débauche, mais « l'absence de douleur dans le corps et l'absence de trouble dans l'âme » (l'ataraxie).\nPour lui, le bonheur est accessible par la sagesse.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p06_q4",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que l'ataraxie chez Épicure ?",
+            "type": "fill_words",
+            "prompt": "Chez Épicure, l’___ est l’absence de trouble de l’âme.",
             "options": [
-              "La recherche de tous les plaisirs",
-              "La passion amoureuse",
-              "L'absence de trouble de l'âme",
-              "Le travail à la chaîne"
+              "ataraxie",
+              "épochè",
+              "utopie"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le plaisir épicurien est un état de calme, pas d'excès."
           }
         },
@@ -1541,16 +1499,14 @@ export const PHILO_TLE_L08_PROGRES_BONHEUR: CurriculumChapter = {
           "paragraphText": "Platon (Gorgias) compare l'âme de celui qui ne maîtrise pas ses désirs à un tonneau percé : on le remplit sans cesse, il se vide toujours.\nSchopenhauer : la satisfaction ressemble à l'aumône donnée au mendiant, qui le fait vivre aujourd'hui pour qu'il ait faim demain.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p06_q5",
-            "type": "mcq",
-            "prompt": "Que signifie l'image du tonneau percé ?",
+            "type": "true_false",
+            "prompt": "L’image du tonneau percé signifie que le désir est vite satisfait.",
             "options": [
-              "Le désir est vite satisfait",
-              "Le désir n'est jamais comblé",
-              "Le travail est inutile",
-              "La technique est parfaite"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le désir se renouvelle sans fin : l'homme est insatiable."
+            "explanation": "Faux : elle signifie que le désir n’est jamais comblé ; plus on le remplit, plus il se vide."
           }
         },
         {
@@ -1636,42 +1592,38 @@ export const PHILO_TLE_L08_PROGRES_BONHEUR: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p06_q3",
-          "type": "mcq",
-          "prompt": "Selon Bergson, que manque-t-il à une humanité très avancée techniquement ?",
+          "type": "fill_words",
+          "prompt": "Selon Bergson, il manque à une humanité très avancée techniquement un supplément d’___.",
           "options": [
-            "Plus de machines",
-            "Plus de richesses",
-            "Moins de science",
-            "Un supplément d'âme"
+            "âme",
+            "argent",
+            "outils"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Il faut un progrès spirituel à la mesure du progrès technique."
         },
         {
           "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p06_q4",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que l'ataraxie chez Épicure ?",
+          "type": "fill_words",
+          "prompt": "Chez Épicure, l’___ est l’absence de trouble de l’âme.",
           "options": [
-            "La recherche de tous les plaisirs",
-            "La passion amoureuse",
-            "L'absence de trouble de l'âme",
-            "Le travail à la chaîne"
+            "ataraxie",
+            "épochè",
+            "utopie"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le plaisir épicurien est un état de calme, pas d'excès."
         },
         {
           "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p06_q5",
-          "type": "mcq",
-          "prompt": "Que signifie l'image du tonneau percé ?",
+          "type": "true_false",
+          "prompt": "L’image du tonneau percé signifie que le désir est vite satisfait.",
           "options": [
-            "Le désir est vite satisfait",
-            "Le désir n'est jamais comblé",
-            "Le travail est inutile",
-            "La technique est parfaite"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le désir se renouvelle sans fin : l'homme est insatiable."
+          "explanation": "Faux : elle signifie que le désir n’est jamais comblé ; plus on le remplit, plus il se vide."
         },
         {
           "id": "terminale_philo_conditions_bonheur_l03_progres_bonheur_p06_q6",

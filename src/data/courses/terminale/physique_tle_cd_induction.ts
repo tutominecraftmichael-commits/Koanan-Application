@@ -70,16 +70,15 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
           "paragraphText": "• Flux magnétique : produit scalaire du vecteur champ par le vecteur surface, Φ = B·S·cos θ.\nC'est une grandeur algébrique : son signe dépend de l'orientation choisie pour le circuit.",
           "exercise": {
             "id": "terminale_c_physique_l09_induction_p01_q2",
-            "type": "mcq",
-            "prompt": "Le flux magnétique à travers un circuit d'aire S dans un champ uniforme B vaut :",
+            "type": "fill_words",
+            "prompt": "Le flux d’un champ uniforme B à travers un circuit d’aire S vaut φ = B × S × ___θ.",
             "options": [
-              "$\\phi = B \\times S \\times \\sin\\theta$",
-              "$\\phi = B \\times S \\times \\cos\\theta$",
-              "$\\phi = B/S$",
-              "$\\phi = B + S$"
+              "cos",
+              "sin",
+              "tan"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le flux est le produit scalaire B⃗·S⃗ = B·S·cos θ, où θ est l'angle entre B⃗ et S⃗."
+            "correctAnswerIndex": 0,
+            "explanation": "θ est l’angle entre B et le vecteur surface."
           }
         },
         {
@@ -91,16 +90,15 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
           "paragraphText": "L'unité légale du flux magnétique est le weber, de symbole Wb.\nLe flux magnétique se mesure à l'aide d'un fluxmètre.",
           "exercise": {
             "id": "terminale_c_physique_l09_induction_p01_q3",
-            "type": "mcq",
-            "prompt": "Le flux magnétique s'exprime en webers (Wb) et se mesure avec :",
+            "type": "fill_words",
+            "prompt": "Le flux magnétique s’exprime en webers et se mesure avec un ___.",
             "options": [
-              "Un teslamètre",
-              "Un galvanomètre",
-              "Un fluxmètre",
-              "Un wattmètre"
+              "fluxmètre",
+              "teslamètre",
+              "wattmètre"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le flux se mesure avec un fluxmètre ; le teslamètre, lui, mesure le champ B, pas le flux."
+            "correctAnswerIndex": 0,
+            "explanation": "Le teslamètre mesure le champ B, pas le flux."
           }
         },
         {
@@ -154,16 +152,14 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
           "paragraphText": "• Règle du flux maximal : un circuit fermé, parcouru par un courant continu et mobile dans un champ magnétique uniforme, s'oriente de telle sorte que le flux magnétique soit maximal dans sa position d'équilibre.\nLe sens positif étant celui du courant, le flux maximal vaut Φ = N·B·S (normale alignée sur B).",
           "exercise": {
             "id": "terminale_c_physique_l09_induction_p01_q6",
-            "type": "mcq",
-            "prompt": "D'après la règle du flux maximal, un circuit mobile parcouru par un courant s'oriente dans un champ uniforme de façon à rendre le flux :",
+            "type": "true_false",
+            "prompt": "Un circuit mobile parcouru par un courant s’oriente dans un champ uniforme de façon à rendre le flux qui le traverse maximal.",
             "options": [
-              "Nul",
-              "Maximal dans sa position d'équilibre",
-              "Minimal",
-              "Indépendant de sa position"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Un circuit mobile parcouru par un courant s'oriente pour rendre le flux maximal : à l'équilibre, θ = 0 entre B⃗ et S⃗."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c’est la règle du flux maximal."
           }
         },
         {
@@ -215,29 +211,27 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l09_induction_p01_q2",
-          "type": "mcq",
-          "prompt": "Le flux magnétique à travers un circuit d'aire S dans un champ uniforme B vaut :",
+          "type": "fill_words",
+          "prompt": "Le flux d’un champ uniforme B à travers un circuit d’aire S vaut φ = B × S × ___θ.",
           "options": [
-            "$\\phi = B \\times S \\times \\sin\\theta$",
-            "$\\phi = B \\times S \\times \\cos\\theta$",
-            "$\\phi = B/S$",
-            "$\\phi = B + S$"
+            "cos",
+            "sin",
+            "tan"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le flux est le produit scalaire B⃗·S⃗ = B·S·cos θ, où θ est l'angle entre B⃗ et S⃗."
+          "correctAnswerIndex": 0,
+          "explanation": "θ est l’angle entre B et le vecteur surface."
         },
         {
           "id": "terminale_c_physique_l09_induction_p01_q3",
-          "type": "mcq",
-          "prompt": "Le flux magnétique s'exprime en webers (Wb) et se mesure avec :",
+          "type": "fill_words",
+          "prompt": "Le flux magnétique s’exprime en webers et se mesure avec un ___.",
           "options": [
-            "Un teslamètre",
-            "Un galvanomètre",
-            "Un fluxmètre",
-            "Un wattmètre"
+            "fluxmètre",
+            "teslamètre",
+            "wattmètre"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le flux se mesure avec un fluxmètre ; le teslamètre, lui, mesure le champ B, pas le flux."
+          "correctAnswerIndex": 0,
+          "explanation": "Le teslamètre mesure le champ B, pas le flux."
         },
         {
           "id": "terminale_c_physique_l09_induction_p01_q4",
@@ -267,16 +261,14 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l09_induction_p01_q6",
-          "type": "mcq",
-          "prompt": "D'après la règle du flux maximal, un circuit mobile parcouru par un courant s'oriente dans un champ uniforme de façon à rendre le flux :",
+          "type": "true_false",
+          "prompt": "Un circuit mobile parcouru par un courant s’oriente dans un champ uniforme de façon à rendre le flux qui le traverse maximal.",
           "options": [
-            "Nul",
-            "Maximal dans sa position d'équilibre",
-            "Minimal",
-            "Indépendant de sa position"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Un circuit mobile parcouru par un courant s'oriente pour rendre le flux maximal : à l'équilibre, θ = 0 entre B⃗ et S⃗."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c’est la règle du flux maximal."
         },
         {
           "id": "terminale_c_physique_l09_induction_p01_relier",
@@ -338,16 +330,15 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
           "paragraphText": "Dans le phénomène d'induction, la source du champ magnétique se nomme l'inducteur.\nLe circuit où apparaît le courant (ou la tension) induit se nomme l'induit, ou circuit induit.",
           "exercise": {
             "id": "terminale_c_physique_l09_induction_p02_q1",
-            "type": "mcq",
-            "prompt": "Dans un phénomène d'induction, l'inducteur est :",
+            "type": "fill_words",
+            "prompt": "Dans un phénomène d’induction, l’inducteur est la source du champ ___.",
             "options": [
-              "Le circuit où apparaît le courant induit",
-              "La source du champ magnétique",
-              "Le galvanomètre",
-              "La résistance du circuit"
+              "magnétique",
+              "électrique",
+              "de pesanteur"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'aimant (ou la bobine alimentée) crée le champ : c'est l'inducteur ; la bobine où naît le courant est l'induit."
+            "correctAnswerIndex": 0,
+            "explanation": "Le circuit où apparaît le courant induit est l’induit."
           }
         },
         {
@@ -359,16 +350,15 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
           "paragraphText": "L'intensité du courant induit augmente avec la vitesse de déplacement de l'aimant.\nEn effet, un déplacement plus rapide fait varier le flux plus vite, donc produit une f.é.m. plus grande.",
           "exercise": {
             "id": "terminale_c_physique_l09_induction_p02_q2",
-            "type": "mcq",
-            "prompt": "L'intensité du courant induit dans la bobine augmente lorsque :",
+            "type": "fill_words",
+            "prompt": "Le courant induit dans la bobine est plus intense quand la ___ de déplacement de l’aimant augmente.",
             "options": [
-              "L'aimant reste immobile plus longtemps",
-              "On éloigne le galvanomètre",
-              "La vitesse de déplacement de l'aimant augmente",
-              "La bobine a une plus grande résistance"
+              "vitesse",
+              "masse",
+              "couleur"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Plus l'aimant se déplace vite, plus le flux varie rapidement : ce qui compte, c'est la rapidité de la variation de flux."
+            "correctAnswerIndex": 0,
+            "explanation": "Le flux varie plus vite."
           }
         },
         {
@@ -380,16 +370,14 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
           "paragraphText": "Le courant induit s'annule lorsque le déplacement cesse.\nMême plongée dans un champ intense, une bobine immobile par rapport à l'aimant n'est le siège d'aucun courant induit.",
           "exercise": {
             "id": "terminale_c_physique_l09_induction_p02_q3",
-            "type": "mcq",
-            "prompt": "L'aimant est immobile à l'intérieur de la bobine, dans un champ intense : le courant induit est :",
+            "type": "true_false",
+            "prompt": "Un aimant immobile à l’intérieur d’une bobine crée un courant induit maximal si son champ est intense.",
             "options": [
-              "Maximal",
-              "Constant et non nul",
-              "Proportionnel à B",
-              "Nul, car le flux ne varie plus"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Aimant immobile : le flux ne varie plus. Or le courant induit ne dure que le temps de la variation du flux : il est nul."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : le flux ne varie plus, le courant induit est nul."
           }
         },
         {
@@ -491,42 +479,38 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_physique_l09_induction_p02_q1",
-          "type": "mcq",
-          "prompt": "Dans un phénomène d'induction, l'inducteur est :",
+          "type": "fill_words",
+          "prompt": "Dans un phénomène d’induction, l’inducteur est la source du champ ___.",
           "options": [
-            "Le circuit où apparaît le courant induit",
-            "La source du champ magnétique",
-            "Le galvanomètre",
-            "La résistance du circuit"
+            "magnétique",
+            "électrique",
+            "de pesanteur"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'aimant (ou la bobine alimentée) crée le champ : c'est l'inducteur ; la bobine où naît le courant est l'induit."
+          "correctAnswerIndex": 0,
+          "explanation": "Le circuit où apparaît le courant induit est l’induit."
         },
         {
           "id": "terminale_c_physique_l09_induction_p02_q2",
-          "type": "mcq",
-          "prompt": "L'intensité du courant induit dans la bobine augmente lorsque :",
+          "type": "fill_words",
+          "prompt": "Le courant induit dans la bobine est plus intense quand la ___ de déplacement de l’aimant augmente.",
           "options": [
-            "L'aimant reste immobile plus longtemps",
-            "On éloigne le galvanomètre",
-            "La vitesse de déplacement de l'aimant augmente",
-            "La bobine a une plus grande résistance"
+            "vitesse",
+            "masse",
+            "couleur"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Plus l'aimant se déplace vite, plus le flux varie rapidement : ce qui compte, c'est la rapidité de la variation de flux."
+          "correctAnswerIndex": 0,
+          "explanation": "Le flux varie plus vite."
         },
         {
           "id": "terminale_c_physique_l09_induction_p02_q3",
-          "type": "mcq",
-          "prompt": "L'aimant est immobile à l'intérieur de la bobine, dans un champ intense : le courant induit est :",
+          "type": "true_false",
+          "prompt": "Un aimant immobile à l’intérieur d’une bobine crée un courant induit maximal si son champ est intense.",
           "options": [
-            "Maximal",
-            "Constant et non nul",
-            "Proportionnel à B",
-            "Nul, car le flux ne varie plus"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Aimant immobile : le flux ne varie plus. Or le courant induit ne dure que le temps de la variation du flux : il est nul."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : le flux ne varie plus, le courant induit est nul."
         },
         {
           "id": "terminale_c_physique_l09_induction_p02_q4",
@@ -632,16 +616,15 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
           "paragraphText": "• Loi de Lenz : le sens du courant induit est tel que, par ses effets, il s'oppose à la cause qui lui donne naissance.\nCette loi permet de prévoir le sens du courant induit.",
           "exercise": {
             "id": "terminale_c_physique_l09_induction_p03_q1",
-            "type": "mcq",
-            "prompt": "D'après la loi de Lenz, le courant induit a un sens tel que, par ses effets, il :",
+            "type": "fill_words",
+            "prompt": "D’après la loi de Lenz, le courant induit, par ses effets, s’___ à la cause qui lui donne naissance.",
             "options": [
-              "S'oppose à la cause qui lui donne naissance",
-              "Renforce toujours le champ inducteur",
-              "Suit toujours le sens du courant inducteur",
-              "S'oppose à la résistance du circuit"
+              "oppose",
+              "ajoute",
+              "associe"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La loi de Lenz : le courant induit, par ses effets, s'oppose à la cause qui lui donne naissance."
+            "explanation": "C’est une loi de modération."
           }
         },
         {
@@ -674,16 +657,14 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
           "paragraphText": "On approche le pôle nord d'un aimant d'une bobine : le flux entrant augmente.\nPar la loi de Lenz, le courant induit crée un champ qui s'y oppose : la face de la bobine tournée vers l'aimant devient un pôle nord, qui repousse l'aimant.",
           "exercise": {
             "id": "terminale_c_physique_l09_induction_p03_q3",
-            "type": "mcq",
-            "prompt": "On approche le pôle nord d'un aimant d'une bobine fermée : la face de la bobine la plus proche devient :",
+            "type": "true_false",
+            "prompt": "Quand on approche le pôle nord d’un aimant d’une bobine fermée, la face la plus proche devient un pôle nord qui repousse l’aimant.",
             "options": [
-              "Un pôle sud, qui attire l'aimant",
-              "Neutre",
-              "Un pôle nord, qui repousse l'aimant (opposition à l'approche)",
-              "Un pôle nord seulement si l'aimant est lent"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Par la loi de Lenz, la bobine s'oppose à l'approche du pôle nord : sa face proche devient un pôle nord, qui repousse l'aimant."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : la bobine s’oppose à l’approche de l’aimant."
           }
         },
         {
@@ -695,16 +676,15 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
           "paragraphText": "• Loi de Faraday : tout circuit électrique soumis à une variation de flux magnétique est le siège d'une force électromotrice induite e = −dΦ/dt.\nPlus le flux varie vite, plus la f.é.m. est grande ; son signe dépend de l'orientation choisie.",
           "exercise": {
             "id": "terminale_c_physique_l09_induction_p03_q4",
-            "type": "mcq",
-            "prompt": "La f.é.m. induite dans un circuit soumis à une variation de flux est donnée par :",
+            "type": "fill_words",
+            "prompt": "D’après la loi de Faraday, la f.é.m. induite vaut e = −dφ / ___.",
             "options": [
-              "$e = -d\\phi/dt$",
-              "$e = \\phi \\times t$",
-              "$e = -\\phi/t^2$",
-              "$e = R \\times \\phi$"
+              "dt",
+              "dS",
+              "dB"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la loi de Faraday : e = −dΦ/dt ; le signe moins traduit la loi de Lenz."
+            "explanation": "C’est la variation du flux par unité de temps, avec un signe moins."
           }
         },
         {
@@ -785,16 +765,15 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_physique_l09_induction_p03_q1",
-          "type": "mcq",
-          "prompt": "D'après la loi de Lenz, le courant induit a un sens tel que, par ses effets, il :",
+          "type": "fill_words",
+          "prompt": "D’après la loi de Lenz, le courant induit, par ses effets, s’___ à la cause qui lui donne naissance.",
           "options": [
-            "S'oppose à la cause qui lui donne naissance",
-            "Renforce toujours le champ inducteur",
-            "Suit toujours le sens du courant inducteur",
-            "S'oppose à la résistance du circuit"
+            "oppose",
+            "ajoute",
+            "associe"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La loi de Lenz : le courant induit, par ses effets, s'oppose à la cause qui lui donne naissance."
+          "explanation": "C’est une loi de modération."
         },
         {
           "id": "terminale_c_physique_l09_induction_p03_q2",
@@ -811,29 +790,26 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l09_induction_p03_q3",
-          "type": "mcq",
-          "prompt": "On approche le pôle nord d'un aimant d'une bobine fermée : la face de la bobine la plus proche devient :",
+          "type": "true_false",
+          "prompt": "Quand on approche le pôle nord d’un aimant d’une bobine fermée, la face la plus proche devient un pôle nord qui repousse l’aimant.",
           "options": [
-            "Un pôle sud, qui attire l'aimant",
-            "Neutre",
-            "Un pôle nord, qui repousse l'aimant (opposition à l'approche)",
-            "Un pôle nord seulement si l'aimant est lent"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Par la loi de Lenz, la bobine s'oppose à l'approche du pôle nord : sa face proche devient un pôle nord, qui repousse l'aimant."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : la bobine s’oppose à l’approche de l’aimant."
         },
         {
           "id": "terminale_c_physique_l09_induction_p03_q4",
-          "type": "mcq",
-          "prompt": "La f.é.m. induite dans un circuit soumis à une variation de flux est donnée par :",
+          "type": "fill_words",
+          "prompt": "D’après la loi de Faraday, la f.é.m. induite vaut e = −dφ / ___.",
           "options": [
-            "$e = -d\\phi/dt$",
-            "$e = \\phi \\times t$",
-            "$e = -\\phi/t^2$",
-            "$e = R \\times \\phi$"
+            "dt",
+            "dS",
+            "dB"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la loi de Faraday : e = −dΦ/dt ; le signe moins traduit la loi de Lenz."
+          "explanation": "C’est la variation du flux par unité de temps, avec un signe moins."
         },
         {
           "id": "terminale_c_physique_l09_induction_p03_q5",
@@ -926,16 +902,15 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
           "paragraphText": "Le circuit induit se comporte comme un générateur de f.é.m. e et de résistance interne r, fermé sur R.\nLa loi des mailles donne alors i = e/(R + r) : la loi de Faraday fournit e, la loi d'Ohm fournit i.",
           "exercise": {
             "id": "terminale_c_physique_l09_induction_p04_q1",
-            "type": "mcq",
-            "prompt": "L'intensité du courant induit dans un circuit de résistance totale (R + r) est :",
+            "type": "fill_words",
+            "prompt": "Dans un circuit de résistance totale R + r, l’intensité du courant induit vaut i = e / (___).",
             "options": [
-              "$i = e/(R + r)$",
-              "$i = e \\times (R + r)$",
-              "$i = (R + r)/e$",
-              "$i = e - R$"
+              "R + r",
+              "R − r",
+              "R × r"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le circuit induit est un générateur de f.é.m. e et de résistance interne r, fermé sur R : la loi des mailles donne i = e/(R + r)."
+            "explanation": "C’est la loi d’Ohm appliquée au circuit fermé."
           }
         },
         {
@@ -947,16 +922,14 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
           "paragraphText": "Si le circuit est ouvert, il n'y a pas de courant induit, mais la f.é.m. existe toujours.\nOn la mesure alors comme une tension aux bornes du circuit ouvert : u = −e, par exemple avec un oscillographe.",
           "exercise": {
             "id": "terminale_c_physique_l09_induction_p04_q2",
-            "type": "mcq",
-            "prompt": "Un circuit ouvert, soumis à une variation de flux :",
+            "type": "true_false",
+            "prompt": "Un circuit ouvert soumis à une variation de flux n’a ni f.é.m. induite ni courant.",
             "options": [
-              "N'a ni f.é.m. ni courant",
-              "A un courant induit mais pas de f.é.m.",
-              "A une f.é.m. induite mesurable comme tension, mais aucun courant",
-              "Court-circuite le champ magnétique"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La f.é.m. d'induction existe même si le circuit est ouvert : on la mesure comme une tension, mais aucun courant ne circule."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : la f.é.m. existe et se mesure comme une tension ; seul le courant est nul."
           }
         },
         {
@@ -1010,16 +983,15 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
           "paragraphText": "Exemple : une tige de 25 cm avance à 10 m/s sur des rails dans un champ de 1 T : la surface balayée fait croître le flux régulièrement.\nOn obtient une f.é.m. constante e = B·ℓ·v = 2,5 V et, la résistance totale valant 1 Ω, un courant i = 2,5 A.",
           "exercise": {
             "id": "terminale_c_physique_l09_induction_p04_q5",
-            "type": "mcq",
-            "prompt": "Une tige de longueur ℓ = 25 cm glisse à v = 10 m/s sur des rails, dans un champ B = 1 T perpendiculaire au plan des rails. La f.é.m. induite vaut :",
+            "type": "fill_words",
+            "prompt": "Une tige de 25 cm glisse à 10 m/s sur des rails, dans un champ de 1 T perpendiculaire aux rails : e = ___.",
             "options": [
-              "0,25 V",
-              "25 V",
               "2,5 V",
-              "1 V"
+              "0,25 V",
+              "25 V"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "e = B·ℓ·v = 1 × 0,25 × 10 = 2,5 V (avec ℓ converti en mètres)."
+            "correctAnswerIndex": 0,
+            "explanation": "e = B·ℓ·v = 1 × 0,25 × 10 = 2,5 V."
           }
         },
         {
@@ -1079,29 +1051,26 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_physique_l09_induction_p04_q1",
-          "type": "mcq",
-          "prompt": "L'intensité du courant induit dans un circuit de résistance totale (R + r) est :",
+          "type": "fill_words",
+          "prompt": "Dans un circuit de résistance totale R + r, l’intensité du courant induit vaut i = e / (___).",
           "options": [
-            "$i = e/(R + r)$",
-            "$i = e \\times (R + r)$",
-            "$i = (R + r)/e$",
-            "$i = e - R$"
+            "R + r",
+            "R − r",
+            "R × r"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le circuit induit est un générateur de f.é.m. e et de résistance interne r, fermé sur R : la loi des mailles donne i = e/(R + r)."
+          "explanation": "C’est la loi d’Ohm appliquée au circuit fermé."
         },
         {
           "id": "terminale_c_physique_l09_induction_p04_q2",
-          "type": "mcq",
-          "prompt": "Un circuit ouvert, soumis à une variation de flux :",
+          "type": "true_false",
+          "prompt": "Un circuit ouvert soumis à une variation de flux n’a ni f.é.m. induite ni courant.",
           "options": [
-            "N'a ni f.é.m. ni courant",
-            "A un courant induit mais pas de f.é.m.",
-            "A une f.é.m. induite mesurable comme tension, mais aucun courant",
-            "Court-circuite le champ magnétique"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La f.é.m. d'induction existe même si le circuit est ouvert : on la mesure comme une tension, mais aucun courant ne circule."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : la f.é.m. existe et se mesure comme une tension ; seul le courant est nul."
         },
         {
           "id": "terminale_c_physique_l09_induction_p04_q3",
@@ -1131,16 +1100,15 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l09_induction_p04_q5",
-          "type": "mcq",
-          "prompt": "Une tige de longueur ℓ = 25 cm glisse à v = 10 m/s sur des rails, dans un champ B = 1 T perpendiculaire au plan des rails. La f.é.m. induite vaut :",
+          "type": "fill_words",
+          "prompt": "Une tige de 25 cm glisse à 10 m/s sur des rails, dans un champ de 1 T perpendiculaire aux rails : e = ___.",
           "options": [
-            "0,25 V",
-            "25 V",
             "2,5 V",
-            "1 V"
+            "0,25 V",
+            "25 V"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "e = B·ℓ·v = 1 × 0,25 × 10 = 2,5 V (avec ℓ converti en mètres)."
+          "correctAnswerIndex": 0,
+          "explanation": "e = B·ℓ·v = 1 × 0,25 × 10 = 2,5 V."
         },
         {
           "id": "terminale_c_physique_l09_induction_p04_q6",
@@ -1257,16 +1225,14 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
           "paragraphText": "Piège : alimenté en courant continu, le primaire crée un flux constant.\nSans variation de flux, aucune f.é.m. n'est induite au secondaire : les transformateurs ne fonctionnent pas en courant continu.",
           "exercise": {
             "id": "terminale_c_physique_l09_induction_p05_q3",
-            "type": "mcq",
-            "prompt": "Un transformateur alimenté en courant continu :",
+            "type": "true_false",
+            "prompt": "Un transformateur alimenté en courant continu ne délivre aucune tension au secondaire.",
             "options": [
-              "Fonctionne normalement",
-              "Double la tension",
-              "Ne délivre aucune tension au secondaire, car le flux est constant",
-              "Fonctionne seulement à vide"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L'induction exige une variation de flux : en courant continu, le flux est constant et le secondaire ne délivre aucune tension."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le flux est constant, il n’y a pas d’induction."
           }
         },
         {
@@ -1278,16 +1244,15 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
           "paragraphText": "Les tensions efficaces sont dans le même rapport que les nombres de spires : U₂/U₁ = N₂/N₁.\nExemple : 3 V et 6 V correspondent à 33 et 66 spires, rapport 0,5 dans les deux cas.",
           "exercise": {
             "id": "terminale_c_physique_l09_induction_p05_q4",
-            "type": "mcq",
-            "prompt": "Le rapport de transformation d'un transformateur est :",
+            "type": "fill_words",
+            "prompt": "Le rapport de transformation d’un transformateur vaut k = U₂/U₁ = N₂/___.",
             "options": [
-              "k = U₁/U₂",
-              "k = N₁ × N₂",
-              "k = U₂ × U₁",
-              "k = U₂/U₁ = N₂/N₁"
+              "N₁",
+              "U₂",
+              "I₂"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le rapport de transformation s'écrit k = U₂/U₁ = N₂/N₁."
+            "correctAnswerIndex": 0,
+            "explanation": "Rapport des nombres de spires du secondaire et du primaire."
           }
         },
         {
@@ -1299,16 +1264,15 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
           "paragraphText": "Si N₂/N₁ < 1, alors U₂ < U₁ : le transformateur est abaisseur de tension.\nSi le rapport dépasse 1, il est élévateur ; s'il vaut exactement 1, c'est un transformateur d'isolement.",
           "exercise": {
             "id": "terminale_c_physique_l09_induction_p05_q5",
-            "type": "mcq",
-            "prompt": "Un transformateur dont le secondaire a moins de spires que le primaire est :",
+            "type": "fill_words",
+            "prompt": "Un transformateur dont le secondaire a moins de spires que le primaire est ___ de tension.",
             "options": [
-              "Abaisseur de tension",
-              "Élévateur de tension",
-              "D'isolement",
-              "En panne"
+              "abaisseur",
+              "élévateur",
+              "générateur"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "k = N₂/N₁ < 1 implique U₂ < U₁ : la tension est abaissée."
+            "explanation": "k = N₂/N₁ < 1, donc U₂ < U₁."
           }
         },
         {
@@ -1394,42 +1358,38 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l09_induction_p05_q3",
-          "type": "mcq",
-          "prompt": "Un transformateur alimenté en courant continu :",
+          "type": "true_false",
+          "prompt": "Un transformateur alimenté en courant continu ne délivre aucune tension au secondaire.",
           "options": [
-            "Fonctionne normalement",
-            "Double la tension",
-            "Ne délivre aucune tension au secondaire, car le flux est constant",
-            "Fonctionne seulement à vide"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L'induction exige une variation de flux : en courant continu, le flux est constant et le secondaire ne délivre aucune tension."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le flux est constant, il n’y a pas d’induction."
         },
         {
           "id": "terminale_c_physique_l09_induction_p05_q4",
-          "type": "mcq",
-          "prompt": "Le rapport de transformation d'un transformateur est :",
+          "type": "fill_words",
+          "prompt": "Le rapport de transformation d’un transformateur vaut k = U₂/U₁ = N₂/___.",
           "options": [
-            "k = U₁/U₂",
-            "k = N₁ × N₂",
-            "k = U₂ × U₁",
-            "k = U₂/U₁ = N₂/N₁"
+            "N₁",
+            "U₂",
+            "I₂"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le rapport de transformation s'écrit k = U₂/U₁ = N₂/N₁."
+          "correctAnswerIndex": 0,
+          "explanation": "Rapport des nombres de spires du secondaire et du primaire."
         },
         {
           "id": "terminale_c_physique_l09_induction_p05_q5",
-          "type": "mcq",
-          "prompt": "Un transformateur dont le secondaire a moins de spires que le primaire est :",
+          "type": "fill_words",
+          "prompt": "Un transformateur dont le secondaire a moins de spires que le primaire est ___ de tension.",
           "options": [
-            "Abaisseur de tension",
-            "Élévateur de tension",
-            "D'isolement",
-            "En panne"
+            "abaisseur",
+            "élévateur",
+            "générateur"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "k = N₂/N₁ < 1 implique U₂ < U₁ : la tension est abaissée."
+          "explanation": "k = N₂/N₁ < 1, donc U₂ < U₁."
         },
         {
           "id": "terminale_c_physique_l09_induction_p05_q6",
@@ -1509,16 +1469,15 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
           "paragraphText": "• Alternateur : machine qui produit des tensions alternatives en convertissant l'énergie mécanique en énergie électrique.\nLa rotation d'un aimant devant une bobine y fait apparaître une f.é.m. induite : la bobine devient génératrice de courant.",
           "exercise": {
             "id": "terminale_c_physique_l09_induction_p06_q1",
-            "type": "mcq",
-            "prompt": "Un alternateur sert à :",
+            "type": "fill_words",
+            "prompt": "Un alternateur convertit l’énergie ___ en énergie électrique.",
             "options": [
-              "Produire des tensions alternatives en convertissant l'énergie mécanique en énergie électrique",
-              "Convertir l'énergie électrique en mouvement uniquement",
-              "Stocker le courant continu",
-              "Mesurer un champ magnétique"
+              "mécanique",
+              "chimique",
+              "lumineuse"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Un alternateur convertit l'énergie mécanique (rotation) en énergie électrique, sous forme de tensions alternatives."
+            "explanation": "La rotation du rotor produit une tension alternative."
           }
         },
         {
@@ -1551,16 +1510,15 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
           "paragraphText": "Avec une rotation uniforme, l'angle vaut θ = ω·t et le flux s'écrit Φ = N·B·S·cos(ωt).\nLa loi de Faraday donne alors une tension alternative sinusoïdale, dont l'amplitude N·B·S·ω croît avec la vitesse de rotation.",
           "exercise": {
             "id": "terminale_c_physique_l09_induction_p06_q3",
-            "type": "mcq",
-            "prompt": "La f.é.m. produite par un alternateur en rotation uniforme est :",
+            "type": "fill_words",
+            "prompt": "Un alternateur en rotation uniforme produit une f.é.m. alternative ___, d’amplitude N·B·S·ω.",
             "options": [
-              "Continue et constante",
-              "En créneaux",
-              "Alternative sinusoïdale, d'amplitude N·B·S·ω",
-              "Nulle une fois le régime établi"
+              "sinusoïdale",
+              "en créneaux",
+              "triangulaire"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "e = −dΦ/dt appliquée à Φ = N·B·S·cos(ωt) donne e = N·B·S·ω·sin(ωt) : une tension sinusoïdale d'amplitude N·B·S·ω."
+            "correctAnswerIndex": 0,
+            "explanation": "Le flux varie comme cos(ωt)."
           }
         },
         {
@@ -1593,16 +1551,14 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
           "paragraphText": "Le courant i₁ triangulaire a une dérivée constante par morceaux : la f.é.m. induite e₂ = −k·di₁/dt est donc constante par morceaux.\nOn obtient e₂ = −6 mV pendant la croissance de i₁, 0 pendant son palier, et +6 mV pendant sa décroissance.",
           "exercise": {
             "id": "terminale_c_physique_l09_induction_p06_q5",
-            "type": "mcq",
-            "prompt": "Quand le courant i₁ est constant (palier entre 2 et 3 ms), la f.é.m. induite e₂ dans le second enroulement vaut :",
+            "type": "true_false",
+            "prompt": "Quand le courant dans le premier de deux enroulements couplés reste constant, la f.é.m. induite dans le second est maximale.",
             "options": [
-              "0 V, car le flux ne varie pas",
-              "−6 mV",
-              "+6 mV",
-              "Elle double"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "e₂ = −k·di₁/dt : si i₁ est constant, di₁/dt = 0 donc e₂ = 0."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : le flux ne varie pas, la f.é.m. induite est nulle."
           }
         },
         {
@@ -1662,16 +1618,15 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_physique_l09_induction_p06_q1",
-          "type": "mcq",
-          "prompt": "Un alternateur sert à :",
+          "type": "fill_words",
+          "prompt": "Un alternateur convertit l’énergie ___ en énergie électrique.",
           "options": [
-            "Produire des tensions alternatives en convertissant l'énergie mécanique en énergie électrique",
-            "Convertir l'énergie électrique en mouvement uniquement",
-            "Stocker le courant continu",
-            "Mesurer un champ magnétique"
+            "mécanique",
+            "chimique",
+            "lumineuse"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Un alternateur convertit l'énergie mécanique (rotation) en énergie électrique, sous forme de tensions alternatives."
+          "explanation": "La rotation du rotor produit une tension alternative."
         },
         {
           "id": "terminale_c_physique_l09_induction_p06_q2",
@@ -1688,16 +1643,15 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l09_induction_p06_q3",
-          "type": "mcq",
-          "prompt": "La f.é.m. produite par un alternateur en rotation uniforme est :",
+          "type": "fill_words",
+          "prompt": "Un alternateur en rotation uniforme produit une f.é.m. alternative ___, d’amplitude N·B·S·ω.",
           "options": [
-            "Continue et constante",
-            "En créneaux",
-            "Alternative sinusoïdale, d'amplitude N·B·S·ω",
-            "Nulle une fois le régime établi"
+            "sinusoïdale",
+            "en créneaux",
+            "triangulaire"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "e = −dΦ/dt appliquée à Φ = N·B·S·cos(ωt) donne e = N·B·S·ω·sin(ωt) : une tension sinusoïdale d'amplitude N·B·S·ω."
+          "correctAnswerIndex": 0,
+          "explanation": "Le flux varie comme cos(ωt)."
         },
         {
           "id": "terminale_c_physique_l09_induction_p06_q4",
@@ -1714,16 +1668,14 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l09_induction_p06_q5",
-          "type": "mcq",
-          "prompt": "Quand le courant i₁ est constant (palier entre 2 et 3 ms), la f.é.m. induite e₂ dans le second enroulement vaut :",
+          "type": "true_false",
+          "prompt": "Quand le courant dans le premier de deux enroulements couplés reste constant, la f.é.m. induite dans le second est maximale.",
           "options": [
-            "0 V, car le flux ne varie pas",
-            "−6 mV",
-            "+6 mV",
-            "Elle double"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "e₂ = −k·di₁/dt : si i₁ est constant, di₁/dt = 0 donc e₂ = 0."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : le flux ne varie pas, la f.é.m. induite est nulle."
         },
         {
           "id": "terminale_c_physique_l09_induction_p06_q6",

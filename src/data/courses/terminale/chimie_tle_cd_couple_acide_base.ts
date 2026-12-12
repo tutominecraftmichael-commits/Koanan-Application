@@ -50,16 +50,15 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
           "paragraphText": "• Acide (selon Brönsted) : espèce chimique capable de libérer un ou plusieurs protons H⁺.\nExemple : CH₃COOH libère un proton et devient CH₃COO⁻.",
           "exercise": {
             "id": "terminale_c_chimie_l09_couple_acide_base_p01_q1",
-            "type": "mcq",
-            "prompt": "Selon Brönsted, un acide est une espèce chimique capable de :",
+            "type": "fill_words",
+            "prompt": "Selon Brönsted, un acide est une espèce capable de libérer un ou plusieurs ___.",
             "options": [
-              "Libérer un ou plusieurs protons H⁺",
-              "Capter un ou plusieurs protons H⁺",
-              "Libérer des électrons",
-              "Capter des ions OH⁻"
+              "protons",
+              "électrons",
+              "neutrons"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Selon Brönsted, un acide est une espèce capable de libérer (céder) un ou plusieurs protons H⁺."
+            "explanation": "Une base, elle, capte un ou plusieurs protons H⁺."
           }
         },
         {
@@ -113,16 +112,15 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
           "paragraphText": "Exemples de couples : CH₃COOH/CH₃COO⁻, HCOOH/HCOO⁻, CH₂ClCOOH/CH₂ClCOO⁻, NH₄⁺/NH₃, CH₃NH₃⁺/CH₃NH₂ et C₂H₅NH₃⁺/C₂H₅NH₂.\nDans chaque couple, l'acide possède un proton de plus que la base.",
           "exercise": {
             "id": "terminale_c_chimie_l09_couple_acide_base_p01_q4",
-            "type": "mcq",
-            "prompt": "Le couple acide/base de l'ammoniac est :",
+            "type": "fill_words",
+            "prompt": "Le couple acide/base de l’ammoniac s’écrit ___/NH₃.",
             "options": [
-              "NH₃/NH₂⁻",
-              "NH₄⁺/NH₄OH",
-              "H₃O⁺/NH₃",
-              "NH₄⁺/NH₃"
+              "NH₄⁺",
+              "NH₂⁻",
+              "H₃O⁺"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "L'acide est l'ion ammonium NH₄⁺, qui perd un proton pour donner NH₃ : couple NH₄⁺/NH₃."
+            "correctAnswerIndex": 0,
+            "explanation": "NH₄⁺ ⇌ NH₃ + H⁺."
           }
         },
         {
@@ -155,16 +153,14 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
           "paragraphText": "• Amphotère (ou ampholyte) : espèce capable de se comporter tantôt comme un acide, tantôt comme une base.\nL'eau a ce double comportement grâce à ses deux couples.",
           "exercise": {
             "id": "terminale_c_chimie_l09_couple_acide_base_p01_q6",
-            "type": "mcq",
-            "prompt": "On dit que l'eau est amphotère parce que :",
+            "type": "true_false",
+            "prompt": "L’eau est amphotère : elle peut être l’acide d’un couple et la base d’un autre.",
             "options": [
-              "Elle est neutre",
-              "Elle peut jouer le rôle d'acide dans un couple et de base dans un autre",
-              "Elle contient des ions H₃O⁺",
-              "Elle dissout les sels"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'eau est la base du couple H₃O⁺/H₂O et l'acide du couple H₂O/OH⁻ : elle est amphotère."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : acide dans H₂O/OH⁻, base dans H₃O⁺/H₂O."
           }
         },
         {
@@ -203,16 +199,15 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_chimie_l09_couple_acide_base_p01_q1",
-          "type": "mcq",
-          "prompt": "Selon Brönsted, un acide est une espèce chimique capable de :",
+          "type": "fill_words",
+          "prompt": "Selon Brönsted, un acide est une espèce capable de libérer un ou plusieurs ___.",
           "options": [
-            "Libérer un ou plusieurs protons H⁺",
-            "Capter un ou plusieurs protons H⁺",
-            "Libérer des électrons",
-            "Capter des ions OH⁻"
+            "protons",
+            "électrons",
+            "neutrons"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Selon Brönsted, un acide est une espèce capable de libérer (céder) un ou plusieurs protons H⁺."
+          "explanation": "Une base, elle, capte un ou plusieurs protons H⁺."
         },
         {
           "id": "terminale_c_chimie_l09_couple_acide_base_p01_q2",
@@ -242,16 +237,15 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l09_couple_acide_base_p01_q4",
-          "type": "mcq",
-          "prompt": "Le couple acide/base de l'ammoniac est :",
+          "type": "fill_words",
+          "prompt": "Le couple acide/base de l’ammoniac s’écrit ___/NH₃.",
           "options": [
-            "NH₃/NH₂⁻",
-            "NH₄⁺/NH₄OH",
-            "H₃O⁺/NH₃",
-            "NH₄⁺/NH₃"
+            "NH₄⁺",
+            "NH₂⁻",
+            "H₃O⁺"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "L'acide est l'ion ammonium NH₄⁺, qui perd un proton pour donner NH₃ : couple NH₄⁺/NH₃."
+          "correctAnswerIndex": 0,
+          "explanation": "NH₄⁺ ⇌ NH₃ + H⁺."
         },
         {
           "id": "terminale_c_chimie_l09_couple_acide_base_p01_q5",
@@ -268,16 +262,14 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l09_couple_acide_base_p01_q6",
-          "type": "mcq",
-          "prompt": "On dit que l'eau est amphotère parce que :",
+          "type": "true_false",
+          "prompt": "L’eau est amphotère : elle peut être l’acide d’un couple et la base d’un autre.",
           "options": [
-            "Elle est neutre",
-            "Elle peut jouer le rôle d'acide dans un couple et de base dans un autre",
-            "Elle contient des ions H₃O⁺",
-            "Elle dissout les sels"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'eau est la base du couple H₃O⁺/H₂O et l'acide du couple H₂O/OH⁻ : elle est amphotère."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : acide dans H₂O/OH⁻, base dans H₃O⁺/H₂O."
         },
         {
           "id": "terminale_c_chimie_l09_couple_acide_base_p01_relier",
@@ -391,16 +383,14 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
           "paragraphText": "Propriétés de Ka : Ka est sans unité ; Ka dépend de la température ; Ka est indépendante des autres espèces chimiques présentes en solution.\nKa ne dépend donc que du couple et de la température.",
           "exercise": {
             "id": "terminale_c_chimie_l09_couple_acide_base_p02_q3",
-            "type": "mcq",
-            "prompt": "La constante d'acidité Ka d'un couple donné dépend :",
+            "type": "true_false",
+            "prompt": "La constante d’acidité Ka d’un couple dépend de la concentration de la solution.",
             "options": [
-              "De la concentration de la solution",
-              "Des autres espèces présentes",
-              "De la température uniquement (pour un couple donné)",
-              "Du volume de la solution"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Ka est sans unité, dépend de la température et ne dépend pas des autres espèces présentes."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : pour un couple donné, elle ne dépend que de la température."
           }
         },
         {
@@ -412,16 +402,15 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
           "paragraphText": "• pKa : $\\mathrm{p}K_a = -\\log K_a$.\nRéciproquement, $K_a = 10^{-pKa}$ : un grand Ka correspond à un petit pKa.",
           "exercise": {
             "id": "terminale_c_chimie_l09_couple_acide_base_p02_q4",
-            "type": "mcq",
-            "prompt": "Si le Ka d'un couple vaut 1,8 × 10⁻⁵, son pKa vaut environ :",
+            "type": "fill_words",
+            "prompt": "Si le Ka d’un couple vaut 1,8 × 10⁻⁵, son pKa vaut environ ___.",
             "options": [
+              "4,7",
               "5,0",
-              "−4,7",
-              "1,8",
-              "4,7"
+              "−4,7"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "pKa = −log(1,8 × 10⁻⁵) ≈ 4,7 : c'est la valeur du tableau pour le couple CH₃COOH/CH₃COO⁻."
+            "correctAnswerIndex": 0,
+            "explanation": "pKa = −log Ka ≈ 4,7."
           }
         },
         {
@@ -433,16 +422,15 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
           "paragraphText": "De l'expression de Ka, on déduit : $\\mathrm{pH} = \\mathrm{p}K_a + \\log([B]/[A])$.\nElle relie le pH d'un mélange au rapport des concentrations de la base et de l'acide du couple.",
           "exercise": {
             "id": "terminale_c_chimie_l09_couple_acide_base_p02_q5",
-            "type": "mcq",
-            "prompt": "Dans un mélange où [B] = [A], la relation pH = pKa + log([B]/[A]) donne :",
+            "type": "fill_words",
+            "prompt": "Dans un mélange où [B] = [A], la relation pH = pKa + log([B]/[A]) donne pH = ___.",
             "options": [
-              "pH = pKa",
-              "pH = 7",
-              "pH = 0",
-              "pH = 2 × pKa"
+              "pKa",
+              "7",
+              "0"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Si [B] = [A], le rapport vaut 1 et son logarithme est nul : pH = pKa."
+            "explanation": "log 1 = 0."
           }
         },
         {
@@ -528,42 +516,38 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l09_couple_acide_base_p02_q3",
-          "type": "mcq",
-          "prompt": "La constante d'acidité Ka d'un couple donné dépend :",
+          "type": "true_false",
+          "prompt": "La constante d’acidité Ka d’un couple dépend de la concentration de la solution.",
           "options": [
-            "De la concentration de la solution",
-            "Des autres espèces présentes",
-            "De la température uniquement (pour un couple donné)",
-            "Du volume de la solution"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Ka est sans unité, dépend de la température et ne dépend pas des autres espèces présentes."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : pour un couple donné, elle ne dépend que de la température."
         },
         {
           "id": "terminale_c_chimie_l09_couple_acide_base_p02_q4",
-          "type": "mcq",
-          "prompt": "Si le Ka d'un couple vaut 1,8 × 10⁻⁵, son pKa vaut environ :",
+          "type": "fill_words",
+          "prompt": "Si le Ka d’un couple vaut 1,8 × 10⁻⁵, son pKa vaut environ ___.",
           "options": [
+            "4,7",
             "5,0",
-            "−4,7",
-            "1,8",
-            "4,7"
+            "−4,7"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "pKa = −log(1,8 × 10⁻⁵) ≈ 4,7 : c'est la valeur du tableau pour le couple CH₃COOH/CH₃COO⁻."
+          "correctAnswerIndex": 0,
+          "explanation": "pKa = −log Ka ≈ 4,7."
         },
         {
           "id": "terminale_c_chimie_l09_couple_acide_base_p02_q5",
-          "type": "mcq",
-          "prompt": "Dans un mélange où [B] = [A], la relation pH = pKa + log([B]/[A]) donne :",
+          "type": "fill_words",
+          "prompt": "Dans un mélange où [B] = [A], la relation pH = pKa + log([B]/[A]) donne pH = ___.",
           "options": [
-            "pH = pKa",
-            "pH = 7",
-            "pH = 0",
-            "pH = 2 × pKa"
+            "pKa",
+            "7",
+            "0"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Si [B] = [A], le rapport vaut 1 et son logarithme est nul : pH = pKa."
+          "explanation": "log 1 = 0."
         },
         {
           "id": "terminale_c_chimie_l09_couple_acide_base_p02_q6",
@@ -659,16 +643,14 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
           "paragraphText": "Remarque : tout se passe comme si CH₃COOH et CH₃COO⁻ ne réagissaient pas dans le mélange.\nOn calcule donc [A] et [B] par simple dilution des quantités apportées.",
           "exercise": {
             "id": "terminale_c_chimie_l09_couple_acide_base_p03_q2",
-            "type": "mcq",
-            "prompt": "Pour calculer [A] et [B] dans un mélange d'un acide faible et de sa base conjuguée, on considère que :",
+            "type": "true_false",
+            "prompt": "Pour calculer [A] et [B] dans un mélange d’un acide faible et de sa base conjuguée, on fait comme s’ils ne réagissaient pas.",
             "options": [
-              "L'acide réagit totalement sur la base",
-              "Tout se passe comme si l'acide et sa base conjuguée ne réagissaient pas",
-              "La base disparaît complètement",
-              "Le pH vaut toujours 7"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'acide et sa base conjuguée ne se transforment pas l'un en l'autre de façon notable : leurs concentrations s'obtiennent par simple dilution."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : on calcule simplement leurs concentrations après dilution dans le mélange."
           }
         },
         {
@@ -701,16 +683,15 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
           "paragraphText": "On applique $\\mathrm{p}K_a = \\mathrm{pH} - \\log([B]/[A])$ avec pH = 5,4 et un rapport [B]/[A] = 8 × 10⁻² / 2 × 10⁻² = 4.\nOn obtient pKa = 5,4 − log 4 = 4,80.",
           "exercise": {
             "id": "terminale_c_chimie_l09_couple_acide_base_p03_q4",
-            "type": "mcq",
-            "prompt": "Un mélange du couple CH₃COOH/CH₃COO⁻ de pH 5,4 contient quatre fois plus de base que d'acide ([B]/[A] = 4). Le pKa du couple vaut :",
+            "type": "fill_words",
+            "prompt": "Un mélange CH₃COOH/CH₃COO⁻ de pH 5,4 contient 4 fois plus de base que d’acide : pKa = 5,4 − log 4 ≈ ___.",
             "options": [
-              "5,40",
-              "4,75 uniquement",
-              "6,00",
-              "4,80"
+              "4,8",
+              "5,4",
+              "6,0"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "pKa = pH − log([B]/[A]) = 5,4 − log 4 ≈ 4,80 (une étude graphique donne 4,75, valeur très proche)."
+            "correctAnswerIndex": 0,
+            "explanation": "log 4 ≈ 0,6 ; 5,4 − 0,6 = 4,8."
           }
         },
         {
@@ -722,16 +703,15 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
           "paragraphText": "En mélangeant acide et base conjuguée de même concentration (Va + Vb = 100 mL), le graphe pH = f(log(Vb/Va)) est une droite affine.\nSon coefficient directeur vaut α = 1, ce qui confirme la forme pH = pKa + log(Vb/Va) quand Ca = Cb.",
           "exercise": {
             "id": "terminale_c_chimie_l09_couple_acide_base_p03_q5",
-            "type": "mcq",
-            "prompt": "Le coefficient directeur de la droite pH = f(log(Vb/Va)) vaut :",
+            "type": "fill_words",
+            "prompt": "La droite pH = f(log(Vb/Va)) a un coefficient directeur égal à ___.",
             "options": [
               "1",
-              "4,75",
-              "0,5",
-              "−1"
+              "−1",
+              "0,5"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "α = ΔpH/Δlog(Vb/Va) = 1 : la droite a pour pente 1, comme le prévoit pH = pKa + log(Vb/Va)."
+            "explanation": "pH = pKa + log(Vb/Va) (pour Ca = Cb) : pente 1, ordonnée à l’origine pKa."
           }
         },
         {
@@ -804,16 +784,14 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l09_couple_acide_base_p03_q2",
-          "type": "mcq",
-          "prompt": "Pour calculer [A] et [B] dans un mélange d'un acide faible et de sa base conjuguée, on considère que :",
+          "type": "true_false",
+          "prompt": "Pour calculer [A] et [B] dans un mélange d’un acide faible et de sa base conjuguée, on fait comme s’ils ne réagissaient pas.",
           "options": [
-            "L'acide réagit totalement sur la base",
-            "Tout se passe comme si l'acide et sa base conjuguée ne réagissaient pas",
-            "La base disparaît complètement",
-            "Le pH vaut toujours 7"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'acide et sa base conjuguée ne se transforment pas l'un en l'autre de façon notable : leurs concentrations s'obtiennent par simple dilution."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : on calcule simplement leurs concentrations après dilution dans le mélange."
         },
         {
           "id": "terminale_c_chimie_l09_couple_acide_base_p03_q3",
@@ -830,29 +808,27 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l09_couple_acide_base_p03_q4",
-          "type": "mcq",
-          "prompt": "Un mélange du couple CH₃COOH/CH₃COO⁻ de pH 5,4 contient quatre fois plus de base que d'acide ([B]/[A] = 4). Le pKa du couple vaut :",
+          "type": "fill_words",
+          "prompt": "Un mélange CH₃COOH/CH₃COO⁻ de pH 5,4 contient 4 fois plus de base que d’acide : pKa = 5,4 − log 4 ≈ ___.",
           "options": [
-            "5,40",
-            "4,75 uniquement",
-            "6,00",
-            "4,80"
+            "4,8",
+            "5,4",
+            "6,0"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "pKa = pH − log([B]/[A]) = 5,4 − log 4 ≈ 4,80 (une étude graphique donne 4,75, valeur très proche)."
+          "correctAnswerIndex": 0,
+          "explanation": "log 4 ≈ 0,6 ; 5,4 − 0,6 = 4,8."
         },
         {
           "id": "terminale_c_chimie_l09_couple_acide_base_p03_q5",
-          "type": "mcq",
-          "prompt": "Le coefficient directeur de la droite pH = f(log(Vb/Va)) vaut :",
+          "type": "fill_words",
+          "prompt": "La droite pH = f(log(Vb/Va)) a un coefficient directeur égal à ___.",
           "options": [
             "1",
-            "4,75",
-            "0,5",
-            "−1"
+            "−1",
+            "0,5"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "α = ΔpH/Δlog(Vb/Va) = 1 : la droite a pour pente 1, comme le prévoit pH = pKa + log(Vb/Va)."
+          "explanation": "pH = pKa + log(Vb/Va) (pour Ca = Cb) : pente 1, ordonnée à l’origine pKa."
         },
         {
           "id": "terminale_c_chimie_l09_couple_acide_base_p03_q6",
@@ -947,16 +923,14 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
           "paragraphText": "Règle : si pH < pKa, alors [B] < [A].\nL'acide est alors l'espèce prédominante ; loin du pKa, on a même [B] très inférieure à [A] (« A domine »).",
           "exercise": {
             "id": "terminale_c_chimie_l09_couple_acide_base_p04_q2",
-            "type": "mcq",
-            "prompt": "Pour un couple de pKa = 9,2 dans une solution de pH = 7, l'espèce prédominante est :",
+            "type": "true_false",
+            "prompt": "Pour un couple de pKa 9,2, dans une solution de pH 7, c’est la base qui prédomine.",
             "options": [
-              "La base conjuguée",
-              "L'acide",
-              "Aucune des deux",
-              "L'ion hydroxyde"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "pH = 7 < pKa = 9,2 : l'acide prédomine, par exemple NH₄⁺ dans le couple NH₄⁺/NH₃."
+            "explanation": "Faux : pH < pKa, c’est l’acide qui prédomine."
           }
         },
         {
@@ -1010,16 +984,15 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
           "paragraphText": "• Zone de virage : intervalle de pH compris entre pKai − 1 et pKai + 1.\nEn dessous, la forme acide impose sa couleur ; au-dessus, la forme basique ; dans la zone, les deux couleurs se superposent.",
           "exercise": {
             "id": "terminale_c_chimie_l09_couple_acide_base_p04_q5",
-            "type": "mcq",
-            "prompt": "La zone de virage d'un indicateur coloré de pKai donné est l'intervalle :",
+            "type": "fill_words",
+            "prompt": "La zone de virage d’un indicateur coloré s’étend de pKai − 1 à pKai + ___.",
             "options": [
-              "[pKai − 1 ; pKai + 1]",
-              "[0 ; 14]",
-              "[pKai ; pKai + 2]",
-              "[pKai − 2 ; pKai]"
+              "1",
+              "2",
+              "0"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La zone de virage va de pKai − 1 à pKai + 1 : les deux formes colorées s'y superposent."
+            "explanation": "Dans cette zone, on voit la teinte sensible, mélange des deux formes."
           }
         },
         {
@@ -1031,16 +1004,15 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
           "paragraphText": "Principaux indicateurs colorés : hélianthine, rouge en milieu acide et jaune en milieu basique (3,1–4,4) ; bleu de bromothymol, jaune puis bleu (6–7,6).\nLa phénolphtaléine est incolore en milieu acide et rouge violacée en milieu basique (8,2–10).",
           "exercise": {
             "id": "terminale_c_chimie_l09_couple_acide_base_p04_q6",
-            "type": "mcq",
-            "prompt": "Le bleu de bromothymol (BBT) passe du jaune au bleu dans la zone de virage :",
+            "type": "fill_words",
+            "prompt": "Le bleu de bromothymol passe du jaune au bleu entre pH 6 et pH ___.",
             "options": [
-              "3,1 – 4,4",
-              "6 – 7,6",
-              "8,2 – 10",
-              "0 – 2"
+              "7,6",
+              "4,4",
+              "10"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le BBT vire du jaune au bleu entre pH 6 et pH 7,6."
+            "correctAnswerIndex": 0,
+            "explanation": "Sa zone de virage est 6 – 7,6."
           }
         },
         {
@@ -1092,16 +1064,14 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l09_couple_acide_base_p04_q2",
-          "type": "mcq",
-          "prompt": "Pour un couple de pKa = 9,2 dans une solution de pH = 7, l'espèce prédominante est :",
+          "type": "true_false",
+          "prompt": "Pour un couple de pKa 9,2, dans une solution de pH 7, c’est la base qui prédomine.",
           "options": [
-            "La base conjuguée",
-            "L'acide",
-            "Aucune des deux",
-            "L'ion hydroxyde"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "pH = 7 < pKa = 9,2 : l'acide prédomine, par exemple NH₄⁺ dans le couple NH₄⁺/NH₃."
+          "explanation": "Faux : pH < pKa, c’est l’acide qui prédomine."
         },
         {
           "id": "terminale_c_chimie_l09_couple_acide_base_p04_q3",
@@ -1131,29 +1101,27 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l09_couple_acide_base_p04_q5",
-          "type": "mcq",
-          "prompt": "La zone de virage d'un indicateur coloré de pKai donné est l'intervalle :",
+          "type": "fill_words",
+          "prompt": "La zone de virage d’un indicateur coloré s’étend de pKai − 1 à pKai + ___.",
           "options": [
-            "[pKai − 1 ; pKai + 1]",
-            "[0 ; 14]",
-            "[pKai ; pKai + 2]",
-            "[pKai − 2 ; pKai]"
+            "1",
+            "2",
+            "0"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La zone de virage va de pKai − 1 à pKai + 1 : les deux formes colorées s'y superposent."
+          "explanation": "Dans cette zone, on voit la teinte sensible, mélange des deux formes."
         },
         {
           "id": "terminale_c_chimie_l09_couple_acide_base_p04_q6",
-          "type": "mcq",
-          "prompt": "Le bleu de bromothymol (BBT) passe du jaune au bleu dans la zone de virage :",
+          "type": "fill_words",
+          "prompt": "Le bleu de bromothymol passe du jaune au bleu entre pH 6 et pH ___.",
           "options": [
-            "3,1 – 4,4",
-            "6 – 7,6",
-            "8,2 – 10",
-            "0 – 2"
+            "7,6",
+            "4,4",
+            "10"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le BBT vire du jaune au bleu entre pH 6 et pH 7,6."
+          "correctAnswerIndex": 0,
+          "explanation": "Sa zone de virage est 6 – 7,6."
         },
         {
           "id": "terminale_c_chimie_l09_couple_acide_base_p04_relier",
@@ -1209,16 +1177,15 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
           "paragraphText": "Expérience : on compare une solution S₁ d'acide méthanoïque et une solution S₂ d'acide éthanoïque, toutes deux à C = 10⁻² mol/L.\nLes pH mesurés sont 2,9 pour S₁ et 3,4 pour S₂ : S₁ contient plus d'ions H₃O⁺.",
           "exercise": {
             "id": "terminale_c_chimie_l09_couple_acide_base_p05_q1",
-            "type": "mcq",
-            "prompt": "À concentration égale (10⁻² mol/L), l'acide dont la solution a le pH le plus bas est :",
+            "type": "fill_words",
+            "prompt": "À la même concentration, l’acide méthanoïque (pH 2,9) est plus ___ que l’acide éthanoïque (pH 3,4).",
             "options": [
-              "L'acide méthanoïque (pH = 2,9), plus ionisé",
-              "L'acide éthanoïque (pH = 3,4)",
-              "Les deux acides ont exactement la même force",
-              "On ne peut pas conclure"
+              "fort",
+              "faible",
+              "dilué"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le pH le plus bas correspond à la plus grande [H₃O⁺] : à concentration égale, l'acide méthanoïque s'ionise davantage, il est plus fort."
+            "explanation": "Il est plus ionisé, donc il libère plus d’ions H₃O⁺."
           }
         },
         {
@@ -1230,16 +1197,14 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
           "paragraphText": "Les constantes calculées valent Ka(HCOOH/HCOO⁻) = 1,8 × 10⁻⁴ et Ka(CH₃COOH/CH₃COO⁻) = 1,65 × 10⁻⁵.\nConclusion : de deux acides faibles, le plus fort est celui du couple qui a le plus grand Ka, donc le pKa le plus faible.",
           "exercise": {
             "id": "terminale_c_chimie_l09_couple_acide_base_p05_q2",
-            "type": "mcq",
-            "prompt": "De deux acides faibles, le plus fort est celui dont le couple a :",
+            "type": "true_false",
+            "prompt": "De deux acides faibles, le plus fort est celui dont le couple a le plus petit pKa.",
             "options": [
-              "Le plus petit Ka",
-              "Le plus grand Ka et donc le plus petit pKa",
-              "Le plus grand pKa",
-              "Un Ka égal à 1"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Un grand Ka signifie que l'acide s'ionise beaucoup : HCOOH (Ka = 1,8 × 10⁻⁴) est plus fort que CH₃COOH (Ka = 1,65 × 10⁻⁵)."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : plus petit pKa = plus grand Ka."
           }
         },
         {
@@ -1272,16 +1237,15 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
           "paragraphText": "Pour les couples des deux bases : Ka(NH₄⁺/NH₃) = 6,1 × 10⁻¹⁰ (pKa = 9,2) et Ka(CH₃NH₃⁺/CH₃NH₂) = 2 × 10⁻¹¹ (pKa = 10,7).\nConclusion : de deux bases faibles, la plus forte est celle du couple qui a le plus petit Ka, donc le pKa le plus grand.",
           "exercise": {
             "id": "terminale_c_chimie_l09_couple_acide_base_p05_q4",
-            "type": "mcq",
-            "prompt": "De deux bases faibles, la plus forte est celle dont le couple a :",
+            "type": "fill_words",
+            "prompt": "De deux bases faibles, la plus forte est celle dont le couple a le plus ___ pKa.",
             "options": [
-              "Le plus grand Ka",
-              "Le plus petit pKa",
-              "Un Ka égal à celui de l'eau",
-              "Le plus petit Ka et donc le plus grand pKa"
+              "grand",
+              "petit",
+              "faible"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La méthylamine (pKa du couple 10,7) est plus forte que l'ammoniac (9,2) : la base la plus forte a le plus grand pKa."
+            "correctAnswerIndex": 0,
+            "explanation": "Une base forte correspond à un acide conjugué faible, donc à un grand pKa."
           }
         },
         {
@@ -1362,29 +1326,26 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_chimie_l09_couple_acide_base_p05_q1",
-          "type": "mcq",
-          "prompt": "À concentration égale (10⁻² mol/L), l'acide dont la solution a le pH le plus bas est :",
+          "type": "fill_words",
+          "prompt": "À la même concentration, l’acide méthanoïque (pH 2,9) est plus ___ que l’acide éthanoïque (pH 3,4).",
           "options": [
-            "L'acide méthanoïque (pH = 2,9), plus ionisé",
-            "L'acide éthanoïque (pH = 3,4)",
-            "Les deux acides ont exactement la même force",
-            "On ne peut pas conclure"
+            "fort",
+            "faible",
+            "dilué"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le pH le plus bas correspond à la plus grande [H₃O⁺] : à concentration égale, l'acide méthanoïque s'ionise davantage, il est plus fort."
+          "explanation": "Il est plus ionisé, donc il libère plus d’ions H₃O⁺."
         },
         {
           "id": "terminale_c_chimie_l09_couple_acide_base_p05_q2",
-          "type": "mcq",
-          "prompt": "De deux acides faibles, le plus fort est celui dont le couple a :",
+          "type": "true_false",
+          "prompt": "De deux acides faibles, le plus fort est celui dont le couple a le plus petit pKa.",
           "options": [
-            "Le plus petit Ka",
-            "Le plus grand Ka et donc le plus petit pKa",
-            "Le plus grand pKa",
-            "Un Ka égal à 1"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Un grand Ka signifie que l'acide s'ionise beaucoup : HCOOH (Ka = 1,8 × 10⁻⁴) est plus fort que CH₃COOH (Ka = 1,65 × 10⁻⁵)."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : plus petit pKa = plus grand Ka."
         },
         {
           "id": "terminale_c_chimie_l09_couple_acide_base_p05_q3",
@@ -1401,16 +1362,15 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l09_couple_acide_base_p05_q4",
-          "type": "mcq",
-          "prompt": "De deux bases faibles, la plus forte est celle dont le couple a :",
+          "type": "fill_words",
+          "prompt": "De deux bases faibles, la plus forte est celle dont le couple a le plus ___ pKa.",
           "options": [
-            "Le plus grand Ka",
-            "Le plus petit pKa",
-            "Un Ka égal à celui de l'eau",
-            "Le plus petit Ka et donc le plus grand pKa"
+            "grand",
+            "petit",
+            "faible"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La méthylamine (pKa du couple 10,7) est plus forte que l'ammoniac (9,2) : la base la plus forte a le plus grand pKa."
+          "correctAnswerIndex": 0,
+          "explanation": "Une base forte correspond à un acide conjugué faible, donc à un grand pKa."
         },
         {
           "id": "terminale_c_chimie_l09_couple_acide_base_p05_q5",
@@ -1492,16 +1452,15 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
           "paragraphText": "La réaction d'un acide fort avec l'eau est totale : l'acide est entièrement transformé en H₃O⁺.\nTous les acides forts sont donc plus forts que H₃O⁺, et H₃O⁺ est le seul acide fort qui puisse exister dans l'eau.",
           "exercise": {
             "id": "terminale_c_chimie_l09_couple_acide_base_p06_q1",
-            "type": "mcq",
-            "prompt": "Dans l'eau, le seul acide fort qui puisse exister est :",
+            "type": "fill_words",
+            "prompt": "Dans l’eau, le seul acide fort qui puisse exister est l’ion ___.",
             "options": [
-              "L'ion hydronium H₃O⁺",
-              "L'acide chlorhydrique moléculaire",
-              "L'acide éthanoïque",
-              "L'ion ammonium"
+              "hydronium",
+              "ammonium",
+              "hydroxyde"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Tout acide fort est totalement converti en H₃O⁺ dans l'eau : il ne reste que H₃O⁺ comme acide fort."
+            "explanation": "Tous les acides forts sont transformés en ions H₃O⁺."
           }
         },
         {
@@ -1513,16 +1472,14 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
           "paragraphText": "Les bases conjuguées des acides forts ne réagissent pas avec l'eau : elles sont plus faibles que H₂O.\nOn les dit « indifférentes » dans l'eau : c'est le cas de l'ion chlorure Cl⁻, base conjuguée de HCl.",
           "exercise": {
             "id": "terminale_c_chimie_l09_couple_acide_base_p06_q2",
-            "type": "mcq",
-            "prompt": "La base conjuguée d'un acide fort, comme Cl⁻ pour HCl, est dans l'eau :",
+            "type": "true_false",
+            "prompt": "Dans l’eau, la base conjuguée d’un acide fort, comme Cl⁻, est une base forte.",
             "options": [
-              "Une base forte",
-              "Indifférente : elle ne réagit pas avec l'eau",
-              "Un acide faible",
-              "Toujours absente"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La base conjuguée d'un acide fort est plus faible que H₂O : elle ne réagit pas avec l'eau, elle est indifférente."
+            "explanation": "Faux : elle est indifférente, elle ne réagit pas avec l’eau."
           }
         },
         {
@@ -1576,16 +1533,15 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
           "paragraphText": "Pour les couples dont l'acide et la base sont faibles, la réaction avec l'eau est partielle et caractérisée par Ka.\nLa base conjuguée d'un acide faible est faible, et plus un acide faible est fort, plus sa base conjuguée est faible.",
           "exercise": {
             "id": "terminale_c_chimie_l09_couple_acide_base_p06_q5",
-            "type": "mcq",
-            "prompt": "Si un acide faible devient plus fort (Ka augmente), sa base conjuguée devient :",
+            "type": "fill_words",
+            "prompt": "Si un acide faible devient plus fort, sa base conjuguée devient plus ___.",
             "options": [
-              "Plus faible",
-              "Plus forte",
-              "Indifférente",
-              "Inchangée"
+              "faible",
+              "forte",
+              "concentrée"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Les forces de l'acide et de sa base conjuguée varient en sens inverse : un acide plus fort a une base conjuguée plus faible."
+            "explanation": "Plus un acide est fort, plus sa base conjuguée est faible."
           }
         },
         {
@@ -1645,29 +1601,26 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_chimie_l09_couple_acide_base_p06_q1",
-          "type": "mcq",
-          "prompt": "Dans l'eau, le seul acide fort qui puisse exister est :",
+          "type": "fill_words",
+          "prompt": "Dans l’eau, le seul acide fort qui puisse exister est l’ion ___.",
           "options": [
-            "L'ion hydronium H₃O⁺",
-            "L'acide chlorhydrique moléculaire",
-            "L'acide éthanoïque",
-            "L'ion ammonium"
+            "hydronium",
+            "ammonium",
+            "hydroxyde"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Tout acide fort est totalement converti en H₃O⁺ dans l'eau : il ne reste que H₃O⁺ comme acide fort."
+          "explanation": "Tous les acides forts sont transformés en ions H₃O⁺."
         },
         {
           "id": "terminale_c_chimie_l09_couple_acide_base_p06_q2",
-          "type": "mcq",
-          "prompt": "La base conjuguée d'un acide fort, comme Cl⁻ pour HCl, est dans l'eau :",
+          "type": "true_false",
+          "prompt": "Dans l’eau, la base conjuguée d’un acide fort, comme Cl⁻, est une base forte.",
           "options": [
-            "Une base forte",
-            "Indifférente : elle ne réagit pas avec l'eau",
-            "Un acide faible",
-            "Toujours absente"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La base conjuguée d'un acide fort est plus faible que H₂O : elle ne réagit pas avec l'eau, elle est indifférente."
+          "explanation": "Faux : elle est indifférente, elle ne réagit pas avec l’eau."
         },
         {
           "id": "terminale_c_chimie_l09_couple_acide_base_p06_q3",
@@ -1697,16 +1650,15 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l09_couple_acide_base_p06_q5",
-          "type": "mcq",
-          "prompt": "Si un acide faible devient plus fort (Ka augmente), sa base conjuguée devient :",
+          "type": "fill_words",
+          "prompt": "Si un acide faible devient plus fort, sa base conjuguée devient plus ___.",
           "options": [
-            "Plus faible",
-            "Plus forte",
-            "Indifférente",
-            "Inchangée"
+            "faible",
+            "forte",
+            "concentrée"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Les forces de l'acide et de sa base conjuguée varient en sens inverse : un acide plus fort a une base conjuguée plus faible."
+          "explanation": "Plus un acide est fort, plus sa base conjuguée est faible."
         },
         {
           "id": "terminale_c_chimie_l09_couple_acide_base_p06_q6",

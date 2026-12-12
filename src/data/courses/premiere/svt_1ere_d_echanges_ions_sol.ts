@@ -62,16 +62,14 @@ export const SVT_1ERE_D_L08_ECHANGES_IONS_SOL: CurriculumChapter = {
           "paragraphText": "Lorsqu’on verse du bleu de méthylène sur l’échantillon de terre argileuse ou humique, on obtient un filtrat décoloré après filtration.\nCette décoloration signifie que les particules colorées ont été retenues par la terre.",
           "exercise": {
             "id": "premiere_d_svt_l08_echanges_ions_sol_p01_q2",
-            "type": "mcq",
-            "prompt": "Après filtration sur terre argileuse ou humique, le filtrat de bleu de méthylène est :",
+            "type": "true_false",
+            "prompt": "Après filtration sur une terre argileuse ou humique, une solution de bleu de méthylène est décolorée.",
             "options": [
-              "Encore plus bleu",
-              "Rouge",
-              "Décoloré",
-              "Inchangé"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "C’est le résultat de l’expérience 1 analysé dans la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : les particules bleues, chargées positivement, sont retenues par l’argile et l’humus, chargés négativement."
           }
         },
         {
@@ -104,16 +102,15 @@ export const SVT_1ERE_D_L08_ECHANGES_IONS_SOL: CurriculumChapter = {
           "paragraphText": "On sait que deux charges de même signe se repoussent et que deux charges de signes contraires s’attirent.\nLa rétention des charges positives et le passage des charges négatives permettent de déduire le signe de la charge des particules du sol.",
           "exercise": {
             "id": "premiere_d_svt_l08_echanges_ions_sol_p01_q4",
-            "type": "mcq",
-            "prompt": "Deux charges de signes contraires :",
+            "type": "fill_words",
+            "prompt": "Deux charges électriques de signes contraires s’___.",
             "options": [
-              "Se repoussent",
-              "S’annulent toujours",
-              "Ne peuvent pas coexister",
-              "S’attirent"
+              "attirent",
+              "éloignent",
+              "évitent"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "C’est le rappel utilisé dans l’interprétation de l’expérience 1."
+            "correctAnswerIndex": 0,
+            "explanation": "Des charges de signes contraires s’attirent ; des charges de même signe se repoussent."
           }
         },
         {
@@ -146,16 +143,15 @@ export const SVT_1ERE_D_L08_ECHANGES_IONS_SOL: CurriculumChapter = {
           "paragraphText": "Piège : les cations sont les ions chargés positivement et les anions les ions chargés négativement.\nC’est parce que les cations du bleu de méthylène sont retenus que le filtrat se décolore.",
           "exercise": {
             "id": "premiere_d_svt_l08_echanges_ions_sol_p01_q6",
-            "type": "mcq",
-            "prompt": "Un cation est un ion :",
+            "type": "fill_words",
+            "prompt": "Un ion chargé positivement s’appelle un ___.",
             "options": [
-              "Chargé positivement",
-              "Chargé négativement",
-              "Sans charge",
-              "Toujours lié à l’humus"
+              "cation",
+              "anion",
+              "électron"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La leçon précise que les particules colorées du bleu de méthylène, chargées positivement, sont des cations."
+            "explanation": "Un cation est chargé positivement (Ca²⁺, K⁺) ; un anion est chargé négativement (Cl⁻)."
           }
         },
         {
@@ -207,16 +203,14 @@ export const SVT_1ERE_D_L08_ECHANGES_IONS_SOL: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l08_echanges_ions_sol_p01_q2",
-          "type": "mcq",
-          "prompt": "Après filtration sur terre argileuse ou humique, le filtrat de bleu de méthylène est :",
+          "type": "true_false",
+          "prompt": "Après filtration sur une terre argileuse ou humique, une solution de bleu de méthylène est décolorée.",
           "options": [
-            "Encore plus bleu",
-            "Rouge",
-            "Décoloré",
-            "Inchangé"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "C’est le résultat de l’expérience 1 analysé dans la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : les particules bleues, chargées positivement, sont retenues par l’argile et l’humus, chargés négativement."
         },
         {
           "id": "premiere_d_svt_l08_echanges_ions_sol_p01_q3",
@@ -233,16 +227,15 @@ export const SVT_1ERE_D_L08_ECHANGES_IONS_SOL: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l08_echanges_ions_sol_p01_q4",
-          "type": "mcq",
-          "prompt": "Deux charges de signes contraires :",
+          "type": "fill_words",
+          "prompt": "Deux charges électriques de signes contraires s’___.",
           "options": [
-            "Se repoussent",
-            "S’annulent toujours",
-            "Ne peuvent pas coexister",
-            "S’attirent"
+            "attirent",
+            "éloignent",
+            "évitent"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "C’est le rappel utilisé dans l’interprétation de l’expérience 1."
+          "correctAnswerIndex": 0,
+          "explanation": "Des charges de signes contraires s’attirent ; des charges de même signe se repoussent."
         },
         {
           "id": "premiere_d_svt_l08_echanges_ions_sol_p01_q5",
@@ -259,16 +252,15 @@ export const SVT_1ERE_D_L08_ECHANGES_IONS_SOL: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l08_echanges_ions_sol_p01_q6",
-          "type": "mcq",
-          "prompt": "Un cation est un ion :",
+          "type": "fill_words",
+          "prompt": "Un ion chargé positivement s’appelle un ___.",
           "options": [
-            "Chargé positivement",
-            "Chargé négativement",
-            "Sans charge",
-            "Toujours lié à l’humus"
+            "cation",
+            "anion",
+            "électron"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La leçon précise que les particules colorées du bleu de méthylène, chargées positivement, sont des cations."
+          "explanation": "Un cation est chargé positivement (Ca²⁺, K⁺) ; un anion est chargé négativement (Cl⁻)."
         },
         {
           "id": "premiere_d_svt_l08_echanges_ions_sol_p01_relier",
@@ -325,16 +317,14 @@ export const SVT_1ERE_D_L08_ECHANGES_IONS_SOL: CurriculumChapter = {
           "paragraphText": "Lorsqu’on ajoute du chlorure de calcium au filtrat de terre argileuse, on obtient une floculation.\nDans le tube témoin sans chlorure de calcium, l’argile fine reste en suspension ; de même, l’humus reste en solution colloïdale sans chlorure de calcium.",
           "exercise": {
             "id": "premiere_d_svt_l08_echanges_ions_sol_p02_q1",
-            "type": "mcq",
-            "prompt": "Sans chlorure de calcium, l’argile fine du filtrat :",
+            "type": "true_false",
+            "prompt": "Sans chlorure de calcium, l’argile fine en suspension dans l’eau flocule immédiatement.",
             "options": [
-              "Flocule immédiatement",
-              "Se dissout complètement",
-              "Change de couleur",
-              "Reste en suspension"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "C’est le résultat de la première étape de l’expérience 2, comparé au tube témoin."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : sans ions calcium, l’argile reste en suspension ; ce sont les ions Ca²⁺ qui provoquent la floculation."
           }
         },
         {
@@ -367,16 +357,15 @@ export const SVT_1ERE_D_L08_ECHANGES_IONS_SOL: CurriculumChapter = {
           "paragraphText": "• Pont calcique : liaison assurée par les cations calcium entre une particule d’argile et une particule d’humus, toutes deux électronégatives.\nSans cet intermédiaire, les deux particules, de même signe, ne pourraient pas se fixer l’une à l’autre.",
           "exercise": {
             "id": "premiere_d_svt_l08_echanges_ions_sol_p02_q3",
-            "type": "mcq",
-            "prompt": "Le pont calcique est formé par :",
+            "type": "fill_words",
+            "prompt": "Le pont calcique est formé par des cations ___ placés entre l’argile et l’humus.",
             "options": [
-              "Des anions entre l’argile et l’humus",
-              "Des cations calcium entre l’argile et l’humus",
-              "Des molécules d’eau uniquement",
-              "Des micelles d’humus entre elles"
+              "calcium",
+              "chlorure",
+              "sodium"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon précise que les cations calcium forment un pont dit pont calcique entre l’argile et l’humus."
+            "correctAnswerIndex": 0,
+            "explanation": "Les ions Ca²⁺, chargés positivement, s’intercalent entre l’argile et l’humus, chargés négativement, et les relient."
           }
         },
         {
@@ -388,16 +377,15 @@ export const SVT_1ERE_D_L08_ECHANGES_IONS_SOL: CurriculumChapter = {
           "paragraphText": "• Complexe argilo-humique : association de l’argile et de l’humus réalisée grâce au pont calcique.\nDans cette association, les micelles d’humus forment autour de celles de l’argile une enveloppe protectrice ; les micelles sont des particules de très petite taille, mesurant entre 0,001 et 0,3 micron.",
           "exercise": {
             "id": "premiere_d_svt_l08_echanges_ions_sol_p02_q4",
-            "type": "mcq",
-            "prompt": "Dans le complexe argilo-humique, les micelles d’humus forment autour des micelles d’argile :",
+            "type": "fill_words",
+            "prompt": "Dans le complexe argilo-humique, les micelles d’humus forment autour des micelles d’argile une enveloppe ___.",
             "options": [
-              "Un pont calcique",
-              "Une solution colloïdale",
-              "Un feuillet rigide",
-              "Une enveloppe protectrice"
+              "protectrice",
+              "rigide",
+              "liquide"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Les micelles d’humus entourent celles de l’argile d’une enveloppe protectrice ; le pont calcique, lui, les relie."
+            "correctAnswerIndex": 0,
+            "explanation": "L’humus enveloppe et protège les micelles d’argile au sein du complexe."
           }
         },
         {
@@ -478,16 +466,14 @@ export const SVT_1ERE_D_L08_ECHANGES_IONS_SOL: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_svt_l08_echanges_ions_sol_p02_q1",
-          "type": "mcq",
-          "prompt": "Sans chlorure de calcium, l’argile fine du filtrat :",
+          "type": "true_false",
+          "prompt": "Sans chlorure de calcium, l’argile fine en suspension dans l’eau flocule immédiatement.",
           "options": [
-            "Flocule immédiatement",
-            "Se dissout complètement",
-            "Change de couleur",
-            "Reste en suspension"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "C’est le résultat de la première étape de l’expérience 2, comparé au tube témoin."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : sans ions calcium, l’argile reste en suspension ; ce sont les ions Ca²⁺ qui provoquent la floculation."
         },
         {
           "id": "premiere_d_svt_l08_echanges_ions_sol_p02_q2",
@@ -504,29 +490,27 @@ export const SVT_1ERE_D_L08_ECHANGES_IONS_SOL: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l08_echanges_ions_sol_p02_q3",
-          "type": "mcq",
-          "prompt": "Le pont calcique est formé par :",
+          "type": "fill_words",
+          "prompt": "Le pont calcique est formé par des cations ___ placés entre l’argile et l’humus.",
           "options": [
-            "Des anions entre l’argile et l’humus",
-            "Des cations calcium entre l’argile et l’humus",
-            "Des molécules d’eau uniquement",
-            "Des micelles d’humus entre elles"
+            "calcium",
+            "chlorure",
+            "sodium"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon précise que les cations calcium forment un pont dit pont calcique entre l’argile et l’humus."
+          "correctAnswerIndex": 0,
+          "explanation": "Les ions Ca²⁺, chargés positivement, s’intercalent entre l’argile et l’humus, chargés négativement, et les relient."
         },
         {
           "id": "premiere_d_svt_l08_echanges_ions_sol_p02_q4",
-          "type": "mcq",
-          "prompt": "Dans le complexe argilo-humique, les micelles d’humus forment autour des micelles d’argile :",
+          "type": "fill_words",
+          "prompt": "Dans le complexe argilo-humique, les micelles d’humus forment autour des micelles d’argile une enveloppe ___.",
           "options": [
-            "Un pont calcique",
-            "Une solution colloïdale",
-            "Un feuillet rigide",
-            "Une enveloppe protectrice"
+            "protectrice",
+            "rigide",
+            "liquide"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Les micelles d’humus entourent celles de l’argile d’une enveloppe protectrice ; le pont calcique, lui, les relie."
+          "correctAnswerIndex": 0,
+          "explanation": "L’humus enveloppe et protège les micelles d’argile au sein du complexe."
         },
         {
           "id": "premiere_d_svt_l08_echanges_ions_sol_p02_q5",
@@ -629,16 +613,14 @@ export const SVT_1ERE_D_L08_ECHANGES_IONS_SOL: CurriculumChapter = {
           "paragraphText": "Il existe un équilibre entre les ions de la solution du sol et ceux du complexe argilo-humique.\nCet équilibre peut être déplacé dans les deux sens, selon que la solution du sol gagne ou perd des ions.",
           "exercise": {
             "id": "premiere_d_svt_l08_echanges_ions_sol_p03_q2",
-            "type": "mcq",
-            "prompt": "Entre la solution du sol et le complexe argilo-humique, il existe :",
+            "type": "true_false",
+            "prompt": "Entre la solution du sol et le complexe argilo-humique, il existe un équilibre permanent, qui peut se déplacer dans les deux sens.",
             "options": [
-              "Un échange à sens unique",
-              "Aucun échange",
-              "Un équilibre permanent, déplaçable dans les deux sens",
-              "Un équilibre seulement en présence d’engrais"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Les ions passent dans les deux sens entre la solution du sol et le complexe : c’est un équilibre permanent."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le complexe libère des ions quand la solution s’appauvrit et en fixe quand elle s’enrichit."
           }
         },
         {
@@ -671,16 +653,15 @@ export const SVT_1ERE_D_L08_ECHANGES_IONS_SOL: CurriculumChapter = {
           "paragraphText": "Le changement d’équilibre peut aussi survenir lorsque les ions sont entraînés par lessivage.\nDans ce cas comme dans celui de l’absorption par les plantes, il y a déficit d’ions dans la solution du sol.",
           "exercise": {
             "id": "premiere_d_svt_l08_echanges_ions_sol_p03_q4",
-            "type": "mcq",
-            "prompt": "Le lessivage provoque au niveau de la solution du sol :",
+            "type": "fill_words",
+            "prompt": "Le ___ entraîne les ions de la solution du sol et provoque un déficit d’ions.",
             "options": [
-              "Un excès d’ions",
-              "Une formation de ponts calciques",
-              "Une floculation",
-              "Un déficit d’ions, les ions étant entraînés"
+              "lessivage",
+              "labour",
+              "paillage"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La leçon cite l’absorption par les racines et l’entraînement par lessivage comme causes de déficit d’ions."
+            "correctAnswerIndex": 0,
+            "explanation": "L’eau de pluie qui s’infiltre entraîne les ions en profondeur : c’est le lessivage."
           }
         },
         {
@@ -692,16 +673,15 @@ export const SVT_1ERE_D_L08_ECHANGES_IONS_SOL: CurriculumChapter = {
           "paragraphText": "Pour combler le déficit d’ions de la solution du sol, le complexe argilo-humique libère des ions.\nCette libération rétablit l’équilibre ionique entre le complexe et la solution.",
           "exercise": {
             "id": "premiere_d_svt_l08_echanges_ions_sol_p03_q5",
-            "type": "mcq",
-            "prompt": "En cas de déficit d’ions dans la solution du sol, le complexe argilo-humique :",
+            "type": "fill_words",
+            "prompt": "En cas de déficit d’ions dans la solution du sol, le complexe argilo-humique ___ des ions pour combler ce déficit.",
             "options": [
-              "Fixe des ions",
-              "Arrête tout échange",
-              "Libère des ions pour combler le déficit",
-              "Libère uniquement de l’eau"
+              "libère",
+              "fixe",
+              "détruit"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "C’est la réponse du complexe décrite dans l’interprétation de la partie II."
+            "correctAnswerIndex": 0,
+            "explanation": "Le complexe sert de réserve : il cède des ions à la solution du sol quand elle s’appauvrit."
           }
         },
         {
@@ -774,16 +754,14 @@ export const SVT_1ERE_D_L08_ECHANGES_IONS_SOL: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l08_echanges_ions_sol_p03_q2",
-          "type": "mcq",
-          "prompt": "Entre la solution du sol et le complexe argilo-humique, il existe :",
+          "type": "true_false",
+          "prompt": "Entre la solution du sol et le complexe argilo-humique, il existe un équilibre permanent, qui peut se déplacer dans les deux sens.",
           "options": [
-            "Un échange à sens unique",
-            "Aucun échange",
-            "Un équilibre permanent, déplaçable dans les deux sens",
-            "Un équilibre seulement en présence d’engrais"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Les ions passent dans les deux sens entre la solution du sol et le complexe : c’est un équilibre permanent."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le complexe libère des ions quand la solution s’appauvrit et en fixe quand elle s’enrichit."
         },
         {
           "id": "premiere_d_svt_l08_echanges_ions_sol_p03_q3",
@@ -800,29 +778,27 @@ export const SVT_1ERE_D_L08_ECHANGES_IONS_SOL: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l08_echanges_ions_sol_p03_q4",
-          "type": "mcq",
-          "prompt": "Le lessivage provoque au niveau de la solution du sol :",
+          "type": "fill_words",
+          "prompt": "Le ___ entraîne les ions de la solution du sol et provoque un déficit d’ions.",
           "options": [
-            "Un excès d’ions",
-            "Une formation de ponts calciques",
-            "Une floculation",
-            "Un déficit d’ions, les ions étant entraînés"
+            "lessivage",
+            "labour",
+            "paillage"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La leçon cite l’absorption par les racines et l’entraînement par lessivage comme causes de déficit d’ions."
+          "correctAnswerIndex": 0,
+          "explanation": "L’eau de pluie qui s’infiltre entraîne les ions en profondeur : c’est le lessivage."
         },
         {
           "id": "premiere_d_svt_l08_echanges_ions_sol_p03_q5",
-          "type": "mcq",
-          "prompt": "En cas de déficit d’ions dans la solution du sol, le complexe argilo-humique :",
+          "type": "fill_words",
+          "prompt": "En cas de déficit d’ions dans la solution du sol, le complexe argilo-humique ___ des ions pour combler ce déficit.",
           "options": [
-            "Fixe des ions",
-            "Arrête tout échange",
-            "Libère des ions pour combler le déficit",
-            "Libère uniquement de l’eau"
+            "libère",
+            "fixe",
+            "détruit"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "C’est la réponse du complexe décrite dans l’interprétation de la partie II."
+          "correctAnswerIndex": 0,
+          "explanation": "Le complexe sert de réserve : il cède des ions à la solution du sol quand elle s’appauvrit."
         },
         {
           "id": "premiere_d_svt_l08_echanges_ions_sol_p03_q6",
@@ -892,16 +868,15 @@ export const SVT_1ERE_D_L08_ECHANGES_IONS_SOL: CurriculumChapter = {
           "paragraphText": "Lorsqu’on apporte à la solution du sol des ions, par un apport d’engrais ou d’amendements, le complexe argilo-humique fixe ces ions.\nCet apport crée un excès d’ions dans la solution du sol.",
           "exercise": {
             "id": "premiere_d_svt_l08_echanges_ions_sol_p04_q1",
-            "type": "mcq",
-            "prompt": "Un apport d’engrais ou d’amendements provoque dans la solution du sol :",
+            "type": "fill_words",
+            "prompt": "Un apport d’engrais ou d’amendements provoque un ___ d’ions dans la solution du sol.",
             "options": [
-              "Un déficit d’ions",
-              "Une disparition des colloïdes",
-              "Une acidification systématique",
-              "Un excès d’ions"
+              "excès",
+              "déficit",
+              "arrêt"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "C’est la situation décrite dans l’analyse et l’interprétation de la partie II."
+            "correctAnswerIndex": 0,
+            "explanation": "L’engrais apporte des ions : la solution du sol en contient alors trop, et le complexe en fixe une partie."
           }
         },
         {
@@ -934,16 +909,14 @@ export const SVT_1ERE_D_L08_ECHANGES_IONS_SOL: CurriculumChapter = {
           "paragraphText": "Dans le sol, le complexe argilo-humique fixe à sa surface des cations provenant de la solution du sol.\nLa leçon cite comme exemples les cations calcium et potassium présents dans la solution du sol.",
           "exercise": {
             "id": "premiere_d_svt_l08_echanges_ions_sol_p04_q3",
-            "type": "mcq",
-            "prompt": "Parmi les ions suivants, lesquels sont cités comme cations fixés par le complexe ?",
+            "type": "true_false",
+            "prompt": "Les ions chlorure sont les principaux cations fixés par le complexe argilo-humique.",
             "options": [
-              "Les ions chlorure uniquement",
-              "Les ions calcium et potassium",
-              "Les anions de l’éosine",
-              "Les ions hydrogène de l’eau distillée uniquement"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L’interprétation cite des cations tels que le calcium et le potassium provenant de la solution du sol."
+            "explanation": "Faux : les ions chlorure sont des anions ; le complexe fixe des cations, comme les ions calcium et potassium."
           }
         },
         {
@@ -976,16 +949,15 @@ export const SVT_1ERE_D_L08_ECHANGES_IONS_SOL: CurriculumChapter = {
           "paragraphText": "Grâce à ces échanges, les ions fixés par le complexe peuvent être libérés lorsque les plantes absorbent ceux de la solution du sol.\nLe complexe argilo-humique constitue ainsi une réserve d’ions échangeables pour la nutrition des plantes.",
           "exercise": {
             "id": "premiere_d_svt_l08_echanges_ions_sol_p04_q5",
-            "type": "mcq",
-            "prompt": "Pour les plantes, le complexe argilo-humique joue le rôle :",
+            "type": "fill_words",
+            "prompt": "Pour les plantes, le complexe argilo-humique joue le rôle d’une ___ d’ions.",
             "options": [
-              "D’une réserve d’ions qu’il peut libérer dans la solution du sol",
-              "D’un obstacle à l’absorption des ions",
-              "D’un producteur d’engrais chimique",
-              "D’une couche imperméable"
+              "réserve",
+              "barrière",
+              "pompe"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le complexe libère des ions pour remplacer ceux que les plantes absorbent : c’est son rôle de réserve échangeable."
+            "explanation": "Le complexe retient les ions et les libère peu à peu dans la solution du sol, où les racines les absorbent."
           }
         },
         {
@@ -1045,16 +1017,15 @@ export const SVT_1ERE_D_L08_ECHANGES_IONS_SOL: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_svt_l08_echanges_ions_sol_p04_q1",
-          "type": "mcq",
-          "prompt": "Un apport d’engrais ou d’amendements provoque dans la solution du sol :",
+          "type": "fill_words",
+          "prompt": "Un apport d’engrais ou d’amendements provoque un ___ d’ions dans la solution du sol.",
           "options": [
-            "Un déficit d’ions",
-            "Une disparition des colloïdes",
-            "Une acidification systématique",
-            "Un excès d’ions"
+            "excès",
+            "déficit",
+            "arrêt"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "C’est la situation décrite dans l’analyse et l’interprétation de la partie II."
+          "correctAnswerIndex": 0,
+          "explanation": "L’engrais apporte des ions : la solution du sol en contient alors trop, et le complexe en fixe une partie."
         },
         {
           "id": "premiere_d_svt_l08_echanges_ions_sol_p04_q2",
@@ -1071,16 +1042,14 @@ export const SVT_1ERE_D_L08_ECHANGES_IONS_SOL: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l08_echanges_ions_sol_p04_q3",
-          "type": "mcq",
-          "prompt": "Parmi les ions suivants, lesquels sont cités comme cations fixés par le complexe ?",
+          "type": "true_false",
+          "prompt": "Les ions chlorure sont les principaux cations fixés par le complexe argilo-humique.",
           "options": [
-            "Les ions chlorure uniquement",
-            "Les ions calcium et potassium",
-            "Les anions de l’éosine",
-            "Les ions hydrogène de l’eau distillée uniquement"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L’interprétation cite des cations tels que le calcium et le potassium provenant de la solution du sol."
+          "explanation": "Faux : les ions chlorure sont des anions ; le complexe fixe des cations, comme les ions calcium et potassium."
         },
         {
           "id": "premiere_d_svt_l08_echanges_ions_sol_p04_q4",
@@ -1097,16 +1066,15 @@ export const SVT_1ERE_D_L08_ECHANGES_IONS_SOL: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l08_echanges_ions_sol_p04_q5",
-          "type": "mcq",
-          "prompt": "Pour les plantes, le complexe argilo-humique joue le rôle :",
+          "type": "fill_words",
+          "prompt": "Pour les plantes, le complexe argilo-humique joue le rôle d’une ___ d’ions.",
           "options": [
-            "D’une réserve d’ions qu’il peut libérer dans la solution du sol",
-            "D’un obstacle à l’absorption des ions",
-            "D’un producteur d’engrais chimique",
-            "D’une couche imperméable"
+            "réserve",
+            "barrière",
+            "pompe"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le complexe libère des ions pour remplacer ceux que les plantes absorbent : c’est son rôle de réserve échangeable."
+          "explanation": "Le complexe retient les ions et les libère peu à peu dans la solution du sol, où les racines les absorbent."
         },
         {
           "id": "premiere_d_svt_l08_echanges_ions_sol_p04_q6",

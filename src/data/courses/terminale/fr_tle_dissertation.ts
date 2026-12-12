@@ -47,15 +47,14 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
           "paragraphText": "• Information : partie du sujet qui contient le thème à développer et la thèse de l'auteur.\nDans le sujet 1, l'information est « l'écrivain est celui qui montre du doigt une parcelle du monde ».",
           "exercise": {
             "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p01_q1",
-            "type": "mcq",
-            "prompt": "Dans un sujet de dissertation, l'information contient :",
+            "type": "fill_words",
+            "prompt": "Dans un sujet de dissertation, l'information contient le thème à développer et la ___ de l'auteur.",
             "options": [
-              "La tâche à accomplir uniquement",
-              "Le thème à développer et la thèse de l'auteur",
-              "Le plan du développement",
-              "Les exemples à utiliser"
+              "thèse",
+              "biographie",
+              "conclusion"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon définit l'information comme la partie du sujet qui contient le thème à développer et la thèse de l'auteur."
           }
         },
@@ -68,15 +67,14 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
           "paragraphText": "• Consigne : tâche à accomplir ; elle permet de choisir le type de plan à adopter dans le développement.\n« Expliquez » signifie étayer la thèse de l'auteur ; « discutez » signifie montrer les limites, les insuffisances de cette thèse.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p01_q2",
-            "type": "mcq",
-            "prompt": "Dans la consigne « expliquez et discutez », discuter consiste à :",
+            "type": "fill_words",
+            "prompt": "Dans la consigne « expliquez et discutez », discuter, c'est montrer les ___ de la thèse de l'auteur.",
             "options": [
-              "Répéter la thèse de l'auteur",
-              "Illustrer la thèse par des exemples",
-              "Montrer les limites ou les insuffisances de la thèse de l'auteur",
-              "Reformuler le sujet"
+              "limites",
+              "exemples",
+              "qualités"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Expliquer, c'est étayer la thèse ; discuter, c'est en montrer les limites et les insuffisances."
           }
         },
@@ -89,16 +87,14 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
           "paragraphText": "Méthode : identifier les mots ou expressions clés du sujet, puis les expliquer en contexte.\nDans le sujet 1 : l'écrivain est la personne qui écrit des œuvres littéraires ; montrer du doigt signifie présenter, exposer, dénoncer une situation ; une parcelle du monde désigne certains aspects, certaines réalités de la société.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p01_q3",
-            "type": "mcq",
-            "prompt": "Dans le sujet de Le Clézio, « montrer du doigt » signifie :",
+            "type": "true_false",
+            "prompt": "Dans un sujet de Le Clézio sur le rôle de l'écrivain, « montrer du doigt » signifie présenter, exposer, dénoncer une situation.",
             "options": [
-              "Cacher une situation",
-              "Présenter, exposer, dénoncer une situation",
-              "Écrire un roman",
-              "Lire une œuvre littéraire"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "C'est l'explication en contexte donnée dans la leçon : montrer du doigt, c'est présenter, exposer, dénoncer une situation."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l'écrivain met à nu certaines réalités sociales."
           }
         },
         {
@@ -200,42 +196,38 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p01_q1",
-          "type": "mcq",
-          "prompt": "Dans un sujet de dissertation, l'information contient :",
+          "type": "fill_words",
+          "prompt": "Dans un sujet de dissertation, l'information contient le thème à développer et la ___ de l'auteur.",
           "options": [
-            "La tâche à accomplir uniquement",
-            "Le thème à développer et la thèse de l'auteur",
-            "Le plan du développement",
-            "Les exemples à utiliser"
+            "thèse",
+            "biographie",
+            "conclusion"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon définit l'information comme la partie du sujet qui contient le thème à développer et la thèse de l'auteur."
         },
         {
           "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p01_q2",
-          "type": "mcq",
-          "prompt": "Dans la consigne « expliquez et discutez », discuter consiste à :",
+          "type": "fill_words",
+          "prompt": "Dans la consigne « expliquez et discutez », discuter, c'est montrer les ___ de la thèse de l'auteur.",
           "options": [
-            "Répéter la thèse de l'auteur",
-            "Illustrer la thèse par des exemples",
-            "Montrer les limites ou les insuffisances de la thèse de l'auteur",
-            "Reformuler le sujet"
+            "limites",
+            "exemples",
+            "qualités"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Expliquer, c'est étayer la thèse ; discuter, c'est en montrer les limites et les insuffisances."
         },
         {
           "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p01_q3",
-          "type": "mcq",
-          "prompt": "Dans le sujet de Le Clézio, « montrer du doigt » signifie :",
+          "type": "true_false",
+          "prompt": "Dans un sujet de Le Clézio sur le rôle de l'écrivain, « montrer du doigt » signifie présenter, exposer, dénoncer une situation.",
           "options": [
-            "Cacher une situation",
-            "Présenter, exposer, dénoncer une situation",
-            "Écrire un roman",
-            "Lire une œuvre littéraire"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "C'est l'explication en contexte donnée dans la leçon : montrer du doigt, c'est présenter, exposer, dénoncer une situation."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l'écrivain met à nu certaines réalités sociales."
         },
         {
           "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p01_q4",
@@ -332,15 +324,14 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
           "paragraphText": "• Recherche des idées : étape qui consiste à trouver des arguments pêle-mêle qui répondent au problème posé par le sujet.\nÀ ce stade, les idées ne sont pas encore ordonnées : l'ordre viendra avec l'élaboration du plan.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p02_q1",
-            "type": "mcq",
-            "prompt": "La recherche des idées se fait :",
+            "type": "fill_words",
+            "prompt": "La recherche des idées se fait d'abord ___, sans ordonner les arguments.",
             "options": [
-              "En rédigeant directement les paragraphes",
-              "En trouvant des arguments pêle-mêle, sans les ordonner",
-              "En écrivant l'introduction d'abord",
-              "En classant les idées par ordre d'importance"
+              "pêle-mêle",
+              "au propre",
+              "par ordre"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon précise que cette étape se fait sans que les idées ne soient ordonnées."
           }
         },
@@ -374,15 +365,14 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
           "paragraphText": "Le champ de recherche des exemples oriente le choix des œuvres : roman, poésie, théâtre ou même la littérature en général.\nIl faut alors se rappeler les œuvres lues ou étudiées qui traitent du problème relevé dans l'analyse du sujet.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p02_q3",
-            "type": "mcq",
-            "prompt": "Selon la leçon, les exemples de la recherche doivent être cherchés parmi :",
+            "type": "fill_words",
+            "prompt": "Les exemples se cherchent parmi les œuvres lues ou ___ qui traitent du problème du sujet.",
             "options": [
-              "Des œuvres inventées pour le devoir",
-              "Des œuvres quelconques sans rapport avec le problème",
-              "Les œuvres lues ou étudiées qui traitent du problème du sujet",
-              "Les seules œuvres poétiques"
+              "étudiées",
+              "inventées",
+              "interdites"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La recherche s'appuie sur les œuvres lues ou étudiées qui traitent du problème relevé dans l'analyse."
           }
         },
@@ -416,16 +406,14 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
           "paragraphText": "Piège : vouloir déjà classer et rédiger pendant la recherche, ou puiser des exemples hors du champ indiqué par le sujet.\nLa recherche livre des idées en vrac, dans le champ du sujet ; le classement est l'étape suivante, celle du plan.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p02_q5",
-            "type": "mcq",
-            "prompt": "Quel comportement est une erreur pendant la recherche des idées ?",
+            "type": "true_false",
+            "prompt": "Pendant la recherche des idées, chercher des exemples sans rapport avec le problème du sujet est une bonne habitude.",
             "options": [
-              "Noter les arguments au fur et à mesure",
-              "Se rappeler la problématique",
-              "Chercher des exemples sans rapport avec le problème du sujet",
-              "Mobiliser les œuvres étudiées en classe"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Des exemples sans rapport avec le problème relèvent du hors-sujet : la recherche reste guidée par la thèse, la problématique et le champ de recherche."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : c'est une erreur qui mène au hors-sujet ; on garde en tête la thèse, la problématique et le champ de recherche."
           }
         },
         {
@@ -485,15 +473,14 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p02_q1",
-          "type": "mcq",
-          "prompt": "La recherche des idées se fait :",
+          "type": "fill_words",
+          "prompt": "La recherche des idées se fait d'abord ___, sans ordonner les arguments.",
           "options": [
-            "En rédigeant directement les paragraphes",
-            "En trouvant des arguments pêle-mêle, sans les ordonner",
-            "En écrivant l'introduction d'abord",
-            "En classant les idées par ordre d'importance"
+            "pêle-mêle",
+            "au propre",
+            "par ordre"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon précise que cette étape se fait sans que les idées ne soient ordonnées."
         },
         {
@@ -511,15 +498,14 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p02_q3",
-          "type": "mcq",
-          "prompt": "Selon la leçon, les exemples de la recherche doivent être cherchés parmi :",
+          "type": "fill_words",
+          "prompt": "Les exemples se cherchent parmi les œuvres lues ou ___ qui traitent du problème du sujet.",
           "options": [
-            "Des œuvres inventées pour le devoir",
-            "Des œuvres quelconques sans rapport avec le problème",
-            "Les œuvres lues ou étudiées qui traitent du problème du sujet",
-            "Les seules œuvres poétiques"
+            "étudiées",
+            "inventées",
+            "interdites"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La recherche s'appuie sur les œuvres lues ou étudiées qui traitent du problème relevé dans l'analyse."
         },
         {
@@ -537,16 +523,14 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p02_q5",
-          "type": "mcq",
-          "prompt": "Quel comportement est une erreur pendant la recherche des idées ?",
+          "type": "true_false",
+          "prompt": "Pendant la recherche des idées, chercher des exemples sans rapport avec le problème du sujet est une bonne habitude.",
           "options": [
-            "Noter les arguments au fur et à mesure",
-            "Se rappeler la problématique",
-            "Chercher des exemples sans rapport avec le problème du sujet",
-            "Mobiliser les œuvres étudiées en classe"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Des exemples sans rapport avec le problème relèvent du hors-sujet : la recherche reste guidée par la thèse, la problématique et le champ de recherche."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c'est une erreur qui mène au hors-sujet ; on garde en tête la thèse, la problématique et le champ de recherche."
         },
         {
           "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p02_q6",
@@ -636,15 +620,14 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
           "paragraphText": "Méthode : l'élaboration du plan est fonction du verbe de la consigne.\nAvec « expliquez et discutez », le plan qui s'impose est le plan dialectique, en thèse puis antithèse.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p03_q2",
-            "type": "mcq",
-            "prompt": "Avec la consigne « expliquez et discutez », le plan qui s'impose est :",
+            "type": "fill_words",
+            "prompt": "Avec la consigne « expliquez et discutez », le plan qui s'impose est le plan ___.",
             "options": [
-              "Le plan analytique",
-              "Le plan par énumération libre",
-              "Le plan dialectique",
-              "Aucun plan n'est nécessaire"
+              "dialectique",
+              "analytique",
+              "thématique"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon rattache le plan dialectique à la consigne « expliquez et discutez » : expliquer relève de la thèse, discuter de l'antithèse."
           }
         },
@@ -657,15 +640,14 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
           "paragraphText": "• Thèse : justification de la pensée de l'auteur.\n• Antithèse : partie qui présente les limites ou les insuffisances de la thèse.\nDans le sujet 1, la thèse soutient que l'écrivain dénonce des tares sociales ; l'antithèse présente ses autres rôles.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p03_q3",
-            "type": "mcq",
-            "prompt": "L'antithèse, dans un plan dialectique, présente :",
+            "type": "fill_words",
+            "prompt": "Dans un plan dialectique, l'___ présente les limites ou les insuffisances de la thèse.",
             "options": [
-              "La justification de la pensée de l'auteur",
-              "Les limites ou les insuffisances de la thèse",
-              "L'annonce du plan",
-              "La reformulation du sujet"
+              "antithèse",
+              "introduction",
+              "ouverture"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La thèse justifie la pensée ; l'antithèse en présente les limites ou les insuffisances."
           }
         },
@@ -720,16 +702,14 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
           "paragraphText": "Exemple : après la transition « peut-on confiner l'écrivain dans l'unique fonction de dénonciateur ? », l'antithèse présente les autres rôles de l'écrivain.\n• Expression des sentiments personnels : l'amour (Phèdre de Racine, « À une passante » de Baudelaire), la haine (Les Frasques d'Ebinto)\n• Divertissement : comique et humour (L'Avare de Molière), évasion et rêve (L'Île aux trésors de Stevenson)\n• Recherche du beau et de l'esthétique : le style, la beauté typographique (Calligrammes d'Apollinaire)",
           "exercise": {
             "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p03_q6",
-            "type": "mcq",
-            "prompt": "Dans le plan du sujet 1, L'Île aux trésors de Stevenson illustre, dans l'antithèse :",
+            "type": "true_false",
+            "prompt": "Dans une dissertation sur le rôle de l'écrivain, L'Île aux trésors de Stevenson peut illustrer l'évasion et le rêve, c'est-à-dire le rôle de divertissement de l'écrivain.",
             "options": [
-              "La dénonciation des abus du pouvoir",
-              "L'évasion et le rêve, rôle de divertissement de l'écrivain",
-              "La critique des pratiques culturelles",
-              "La mauvaise gouvernance"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'Île aux trésors est cité pour le plaisir lié à l'aventure : un rôle de divertissement, donc dans l'antithèse."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : ce roman d'aventures sert d'exemple dans l'antithèse : l'écrivain ne fait pas que dénoncer, il fait aussi rêver."
           }
         },
         {
@@ -781,28 +761,26 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p03_q2",
-          "type": "mcq",
-          "prompt": "Avec la consigne « expliquez et discutez », le plan qui s'impose est :",
+          "type": "fill_words",
+          "prompt": "Avec la consigne « expliquez et discutez », le plan qui s'impose est le plan ___.",
           "options": [
-            "Le plan analytique",
-            "Le plan par énumération libre",
-            "Le plan dialectique",
-            "Aucun plan n'est nécessaire"
+            "dialectique",
+            "analytique",
+            "thématique"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon rattache le plan dialectique à la consigne « expliquez et discutez » : expliquer relève de la thèse, discuter de l'antithèse."
         },
         {
           "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p03_q3",
-          "type": "mcq",
-          "prompt": "L'antithèse, dans un plan dialectique, présente :",
+          "type": "fill_words",
+          "prompt": "Dans un plan dialectique, l'___ présente les limites ou les insuffisances de la thèse.",
           "options": [
-            "La justification de la pensée de l'auteur",
-            "Les limites ou les insuffisances de la thèse",
-            "L'annonce du plan",
-            "La reformulation du sujet"
+            "antithèse",
+            "introduction",
+            "ouverture"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La thèse justifie la pensée ; l'antithèse en présente les limites ou les insuffisances."
         },
         {
@@ -833,16 +811,14 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p03_q6",
-          "type": "mcq",
-          "prompt": "Dans le plan du sujet 1, L'Île aux trésors de Stevenson illustre, dans l'antithèse :",
+          "type": "true_false",
+          "prompt": "Dans une dissertation sur le rôle de l'écrivain, L'Île aux trésors de Stevenson peut illustrer l'évasion et le rêve, c'est-à-dire le rôle de divertissement de l'écrivain.",
           "options": [
-            "La dénonciation des abus du pouvoir",
-            "L'évasion et le rêve, rôle de divertissement de l'écrivain",
-            "La critique des pratiques culturelles",
-            "La mauvaise gouvernance"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'Île aux trésors est cité pour le plaisir lié à l'aventure : un rôle de divertissement, donc dans l'antithèse."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : ce roman d'aventures sert d'exemple dans l'antithèse : l'écrivain ne fait pas que dénoncer, il fait aussi rêver."
         },
         {
           "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p03_relier",
@@ -942,15 +918,14 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
           "paragraphText": "Méthode : une transition est nécessaire pour passer d'une grande partie du développement à une autre.\nElle consiste à résumer brièvement ce qui précède et à annoncer ce qui va suivre.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p04_q3",
-            "type": "mcq",
-            "prompt": "La transition entre la thèse et l'antithèse consiste à :",
+            "type": "fill_words",
+            "prompt": "La transition résume brièvement ce qui précède et ___ ce qui va suivre.",
             "options": [
-              "Répéter l'introduction",
-              "Résumer brièvement ce qui précède et annoncer ce qui va suivre",
-              "Donner un nouvel exemple sans lien",
-              "Présenter l'opinion personnelle du candidat"
+              "annonce",
+              "efface",
+              "répète"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "C'est la définition de la transition donnée par la leçon : résumé de ce qui précède, annonce de ce qui suit."
           }
         },
@@ -984,16 +959,14 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
           "paragraphText": "Piège : aligner le nom d'une œuvre sans l'insérer dans le raisonnement ni l'expliquer.\nLe schéma exige l'insertion et l'explication de l'exemple : l'exemple doit prouver l'idée directrice du paragraphe.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p04_q5",
-            "type": "mcq",
-            "prompt": "Quelle pratique contredit le schéma du paragraphe argumentatif ?",
+            "type": "true_false",
+            "prompt": "Dans un paragraphe argumentatif, on peut citer une œuvre sans l'expliquer ni la rattacher à l'idée.",
             "options": [
-              "Expliquer l'exemple après l'avoir inséré",
-              "Citer une œuvre sans l'expliquer ni la rattacher à l'idée",
-              "Terminer par une phrase conclusive",
-              "Présenter l'idée directrice en tête du paragraphe"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Citer sans expliquer ne démontre rien : l'exemple doit être inséré puis expliqué au service de l'idée directrice."
+            "explanation": "Faux : l'exemple est inséré, puis expliqué et rattaché à l'idée directrice."
           }
         },
         {
@@ -1005,15 +978,14 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
           "paragraphText": "Exemple de rédaction : sur le plan social, les inégalités sont évoquées par Eza Boto dans Ville cruelle.\nIl présente le « tanga nord » d'une minorité de riches opposée au « tanga sud » composé de la majorité des pauvres ; s'y ajoutent les injustices dont est victime le petit peuple, comme Méka dans Le vieux nègre et la médaille de Ferdinand Oyono.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p04_q6",
-            "type": "mcq",
-            "prompt": "Dans le roman Ville cruelle d'Eza Boto, le « tanga nord » est habité par une minorité de riches. Que désigne le « tanga sud » ?",
+            "type": "fill_words",
+            "prompt": "Dans Ville cruelle d'Eza Boto, le « tanga nord » est habité par une minorité de riches, le « tanga sud » par la majorité des ___.",
             "options": [
-              "Une minorité de riches",
-              "Le quartier des dirigeants corrompus",
-              "La majorité des pauvres",
-              "Les nobles du XVIIe siècle"
+              "pauvres",
+              "nobles",
+              "étrangers"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le « tanga sud » est opposé au « tanga nord » des riches : c'est le cadre de vie de la majorité pauvre et indigente."
           }
         },
@@ -1079,15 +1051,14 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p04_q3",
-          "type": "mcq",
-          "prompt": "La transition entre la thèse et l'antithèse consiste à :",
+          "type": "fill_words",
+          "prompt": "La transition résume brièvement ce qui précède et ___ ce qui va suivre.",
           "options": [
-            "Répéter l'introduction",
-            "Résumer brièvement ce qui précède et annoncer ce qui va suivre",
-            "Donner un nouvel exemple sans lien",
-            "Présenter l'opinion personnelle du candidat"
+            "annonce",
+            "efface",
+            "répète"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "C'est la définition de la transition donnée par la leçon : résumé de ce qui précède, annonce de ce qui suit."
         },
         {
@@ -1105,28 +1076,25 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p04_q5",
-          "type": "mcq",
-          "prompt": "Quelle pratique contredit le schéma du paragraphe argumentatif ?",
+          "type": "true_false",
+          "prompt": "Dans un paragraphe argumentatif, on peut citer une œuvre sans l'expliquer ni la rattacher à l'idée.",
           "options": [
-            "Expliquer l'exemple après l'avoir inséré",
-            "Citer une œuvre sans l'expliquer ni la rattacher à l'idée",
-            "Terminer par une phrase conclusive",
-            "Présenter l'idée directrice en tête du paragraphe"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Citer sans expliquer ne démontre rien : l'exemple doit être inséré puis expliqué au service de l'idée directrice."
+          "explanation": "Faux : l'exemple est inséré, puis expliqué et rattaché à l'idée directrice."
         },
         {
           "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p04_q6",
-          "type": "mcq",
-          "prompt": "Dans le roman Ville cruelle d'Eza Boto, le « tanga nord » est habité par une minorité de riches. Que désigne le « tanga sud » ?",
+          "type": "fill_words",
+          "prompt": "Dans Ville cruelle d'Eza Boto, le « tanga nord » est habité par une minorité de riches, le « tanga sud » par la majorité des ___.",
           "options": [
-            "Une minorité de riches",
-            "Le quartier des dirigeants corrompus",
-            "La majorité des pauvres",
-            "Les nobles du XVIIe siècle"
+            "pauvres",
+            "nobles",
+            "étrangers"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le « tanga sud » est opposé au « tanga nord » des riches : c'est le cadre de vie de la majorité pauvre et indigente."
         },
         {
@@ -1185,15 +1153,14 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
           "paragraphText": "• Introduction : texte rédigé en un seul paragraphe, en quatre étapes.\n• La perspective générale\n• L'annonce du sujet\n• La problématique\n• L'annonce du plan",
           "exercise": {
             "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p05_q1",
-            "type": "mcq",
-            "prompt": "Combien d'étapes compte l'introduction d'une dissertation, selon la leçon ?",
+            "type": "fill_words",
+            "prompt": "L'introduction d'une dissertation compte ___ étapes.",
             "options": [
-              "Trois étapes",
-              "Quatre étapes",
-              "Cinq étapes",
-              "Deux étapes"
+              "quatre",
+              "trois",
+              "deux"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Perspective générale, annonce du sujet, problématique et annonce du plan : quatre étapes, en un seul paragraphe."
           }
         },
@@ -1227,15 +1194,14 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
           "paragraphText": "Méthode : dans l'annonce du sujet, le sujet se présente sous sa forme initiale s'il est court et doit être reformulé s'il est long.\nDans l'annonce du plan, il s'agit de dire simplement et clairement le travail à faire, c'est-à-dire les grands points du développement.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p05_q3",
-            "type": "mcq",
-            "prompt": "Si le sujet est long, son annonce dans l'introduction doit :",
+            "type": "fill_words",
+            "prompt": "Si le sujet est long, on le ___ dans l'introduction.",
             "options": [
-              "Le recopier intégralement sans changement",
-              "Le reformuler",
-              "Le remplacer par la problématique",
-              "L'omettre pour gagner du temps"
+              "reformule",
+              "recopie",
+              "supprime"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La règle de la leçon : sujet court, forme initiale ; sujet long, reformulation."
           }
         },
@@ -1248,16 +1214,14 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
           "paragraphText": "• Conclusion : texte rédigé en un seul paragraphe, en trois étapes.\n• Le bilan : synthèse ou rappel des grandes idées du développement\n• L'opinion personnelle : jugement sur l'affirmation, ou dépassement des deux thèses pour les concilier\n• L'ouverture : un aspect du sujet devient une autre préoccupation",
           "exercise": {
             "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p05_q4",
-            "type": "mcq",
-            "prompt": "L'ouverture, dernière étape de la conclusion, consiste à :",
+            "type": "true_false",
+            "prompt": "L'ouverture, dernière étape de la conclusion, élargit un aspect du sujet vers une autre préoccupation.",
             "options": [
-              "Rappeler les grandes idées du développement",
-              "Porter un jugement sur l'affirmation",
-              "Considérer un aspect du sujet pour en faire une autre préoccupation",
-              "Annoncer les grands points du développement"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le bilan rappelle, l'opinion personnelle juge ou dépasse, et l'ouverture fait d'un aspect du sujet une autre préoccupation."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : après le bilan et la prise de position, l'ouverture prolonge la réflexion."
           }
         },
         {
@@ -1338,15 +1302,14 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p05_q1",
-          "type": "mcq",
-          "prompt": "Combien d'étapes compte l'introduction d'une dissertation, selon la leçon ?",
+          "type": "fill_words",
+          "prompt": "L'introduction d'une dissertation compte ___ étapes.",
           "options": [
-            "Trois étapes",
-            "Quatre étapes",
-            "Cinq étapes",
-            "Deux étapes"
+            "quatre",
+            "trois",
+            "deux"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Perspective générale, annonce du sujet, problématique et annonce du plan : quatre étapes, en un seul paragraphe."
         },
         {
@@ -1364,29 +1327,26 @@ export const FR_TLE_EE_L01_DISSERTATION: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p05_q3",
-          "type": "mcq",
-          "prompt": "Si le sujet est long, son annonce dans l'introduction doit :",
+          "type": "fill_words",
+          "prompt": "Si le sujet est long, on le ___ dans l'introduction.",
           "options": [
-            "Le recopier intégralement sans changement",
-            "Le reformuler",
-            "Le remplacer par la problématique",
-            "L'omettre pour gagner du temps"
+            "reformule",
+            "recopie",
+            "supprime"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La règle de la leçon : sujet court, forme initiale ; sujet long, reformulation."
         },
         {
           "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p05_q4",
-          "type": "mcq",
-          "prompt": "L'ouverture, dernière étape de la conclusion, consiste à :",
+          "type": "true_false",
+          "prompt": "L'ouverture, dernière étape de la conclusion, élargit un aspect du sujet vers une autre préoccupation.",
           "options": [
-            "Rappeler les grandes idées du développement",
-            "Porter un jugement sur l'affirmation",
-            "Considérer un aspect du sujet pour en faire une autre préoccupation",
-            "Annoncer les grands points du développement"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le bilan rappelle, l'opinion personnelle juge ou dépasse, et l'ouverture fait d'un aspect du sujet une autre préoccupation."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : après le bilan et la prise de position, l'ouverture prolonge la réflexion."
         },
         {
           "id": "terminale_a1_francais_ee_l01_dissertation_litteraire_p05_q5",

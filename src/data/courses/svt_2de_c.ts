@@ -69,14 +69,9 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_c_svt_ch1_p1_grands_ensembles_socle_bassin_ex1",
-          "type": "mcq",
-          "prompt": "Quelle proportion du territoire de la Côte d'Ivoire est occupée par le socle cristallin précambrien ?",
-          "options": [
-            "97,5 %",
-            "2,5 %",
-            "50 %",
-            "75 %"
-          ],
+          "type": "fill_words",
+          "prompt": "Le socle cristallin précambrien occupe environ ___ du territoire ivoirien.",
+          "options": ["97,5 %","2,5 %","50 %"],
           "correctAnswerIndex": 0,
           "explanation": "Le socle précambrien recouvre 97,5 % du territoire national, ce qui fait de la Côte d'Ivoire un pays de socle."
         },
@@ -108,16 +103,11 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch1_p1_grands_ensembles_socle_bassin_ex4",
-          "type": "mcq",
-          "prompt": "Quelle est la différence d'âge fondamentale entre le socle cristallin et le bassin sédimentaire ?",
-          "options": [
-            "Le socle date du Précambrien alors que le bassin date du Secondaire au Quaternaire",
-            "Le bassin est plus ancien que le socle",
-            "Ils ont exactement le même âge géologique",
-            "Le socle date du Quaternaire"
-          ],
+          "type": "true_false",
+          "prompt": "Le socle cristallin ivoirien date du Précambrien, alors que le bassin sédimentaire côtier date du Secondaire au Quaternaire.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Le socle s'est formé au Précambrien (4 000 à 540 Ma) alors que le bassin est très récent, né à l'ère Secondaire (135 Ma)."
+          "explanation": "Vrai : le socle est donc beaucoup plus ancien que le bassin côtier."
         },
         {
           "id": "seconde_c_svt_ch1_p1_grands_ensembles_socle_bassin_ex5",
@@ -134,14 +124,9 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch1_p1_grands_ensembles_socle_bassin_ex6",
-          "type": "mcq",
-          "prompt": "Comment se nomme la faille subméridienne majeure séparant l'Archéen du Protérozoïque ?",
-          "options": [
-            "La faille de Sassandra",
-            "La faille des lagunes",
-            "La faille du Bandama",
-            "La faille de San-Pédro"
-          ],
+          "type": "fill_words",
+          "prompt": "La faille de ___ sépare le domaine archéen du domaine protérozoïque.",
+          "options": ["Sassandra","Bouaké","Korhogo"],
           "correctAnswerIndex": 0,
           "explanation": "La faille de Sassandra, d'orientation générale Nord-Sud, est la fracture majeure qui sépare les deux domaines du socle."
         },
@@ -188,14 +173,9 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
           "keyRule": "Chiffres clés à retenir : socle cristallin = 97,5 % (la quasi-totalité du pays) ; bassin sédimentaire côtier = 2,5 % (au Sud).",
           "exercise": {
             "id": "seconde_c_svt_ch1_p1_grands_ensembles_socle_bassin_ex1",
-            "type": "mcq",
-            "prompt": "Quelle proportion du territoire de la Côte d'Ivoire est occupée par le socle cristallin précambrien ?",
-            "options": [
-              "97,5 %",
-              "2,5 %",
-              "50 %",
-              "75 %"
-            ],
+            "type": "fill_words",
+            "prompt": "Le socle cristallin précambrien occupe environ ___ du territoire ivoirien.",
+            "options": ["97,5 %","2,5 %","50 %"],
             "correctAnswerIndex": 0,
             "explanation": "Le socle précambrien recouvre 97,5 % du territoire national, ce qui fait de la Côte d'Ivoire un pays de socle."
           }
@@ -269,16 +249,11 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
           "keyRule": "Chiffres clés à retenir : socle cristallin = 97,5 % (la quasi-totalité du pays) ; bassin sédimentaire côtier = 2,5 % (au Sud).",
           "exercise": {
             "id": "seconde_c_svt_ch1_p1_grands_ensembles_socle_bassin_ex4",
-            "type": "mcq",
-            "prompt": "Quelle est la différence d'âge fondamentale entre le socle cristallin et le bassin sédimentaire ?",
-            "options": [
-              "Le socle date du Précambrien alors que le bassin date du Secondaire au Quaternaire",
-              "Le bassin est plus ancien que le socle",
-              "Ils ont exactement le même âge géologique",
-              "Le socle date du Quaternaire"
-            ],
+            "type": "true_false",
+            "prompt": "Le socle cristallin ivoirien date du Précambrien, alors que le bassin sédimentaire côtier date du Secondaire au Quaternaire.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "Le socle s'est formé au Précambrien (4 000 à 540 Ma) alors que le bassin est très récent, né à l'ère Secondaire (135 Ma)."
+            "explanation": "Vrai : le socle est donc beaucoup plus ancien que le bassin côtier."
           }
         },
         {
@@ -323,14 +298,9 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
           "keyRule": "Chiffres clés à retenir : socle cristallin = 97,5 % (la quasi-totalité du pays) ; bassin sédimentaire côtier = 2,5 % (au Sud).",
           "exercise": {
             "id": "seconde_c_svt_ch1_p1_grands_ensembles_socle_bassin_ex6",
-            "type": "mcq",
-            "prompt": "Comment se nomme la faille subméridienne majeure séparant l'Archéen du Protérozoïque ?",
-            "options": [
-              "La faille de Sassandra",
-              "La faille des lagunes",
-              "La faille du Bandama",
-              "La faille de San-Pédro"
-            ],
+            "type": "fill_words",
+            "prompt": "La faille de ___ sépare le domaine archéen du domaine protérozoïque.",
+            "options": ["Sassandra","Bouaké","Korhogo"],
             "correctAnswerIndex": 0,
             "explanation": "La faille de Sassandra, d'orientation générale Nord-Sud, est la fracture majeure qui sépare les deux domaines du socle."
           }
@@ -418,16 +388,11 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_c_svt_ch1_p2_domaine_archen_keniema_man_ex1",
-          "type": "mcq",
-          "prompt": "Dans quelle région de Côte d'Ivoire se situe exclusivement le domaine géologique archéen ?",
-          "options": [
-            "À l'Ouest de la faille de Sassandra, dans la région de Man et Danané",
-            "Au Centre, dans la région du V baoulé vers Bouaké",
-            "À l'Est, dans la région d'Abengourou",
-            "Au Sud, le long des plages de San-Pédro"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "Le domaine archéen (Kéniéma-Man) est situé exclusivement à l'Ouest de la faille de Sassandra (régions de Man, Danané, Touba, Guiglo)."
+          "type": "true_false",
+          "prompt": "Le domaine archéen ivoirien se situe à l’Est de la faille de Sassandra.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : il se situe à l’Ouest de la faille de Sassandra, dans la région de Man et de Danané."
         },
         {
           "id": "seconde_c_svt_ch1_p2_domaine_archen_keniema_man_ex2",
@@ -444,14 +409,9 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch1_p2_domaine_archen_keniema_man_ex3",
-          "type": "mcq",
-          "prompt": "Quels sont les deux grands cycles orogéniques qui ont structuré le domaine archéen en Côte d'Ivoire ?",
-          "options": [
-            "Les cycles Léonnien et Libérien",
-            "Les cycles Hercynien et Alpin",
-            "Les cycles Calédonien et Varisque",
-            "Les cycles Jurassique et Crétacé"
-          ],
+          "type": "fill_words",
+          "prompt": "Les cycles orogéniques Léonnien et ___ ont structuré le domaine archéen.",
+          "options": ["Libérien","Alpin","Hercynien"],
           "correctAnswerIndex": 0,
           "explanation": "Le domaine archéen a été plissé et métamorphisé par le cycle Léonnien (3 000 Ma) puis par le cycle Libérien (2 600 Ma)."
         },
@@ -509,14 +469,9 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch1_p2_domaine_archen_keniema_man_ex8",
-          "type": "mcq",
-          "prompt": "Sous quel autre nom officiel désigne-t-on le domaine archéen dans le programme ivoirien ?",
-          "options": [
-            "Le domaine de Kéniéma-Man",
-            "Le domaine Baoulé-Mossi",
-            "Le domaine du Littoral",
-            "Le domaine Guinéen côtier"
-          ],
+          "type": "fill_words",
+          "prompt": "Le domaine archéen est aussi appelé domaine de Kéniéma-___.",
+          "options": ["Man","Bouaké","Korhogo"],
           "correctAnswerIndex": 0,
           "explanation": "Dans tous les manuels de SVT du programme, le domaine archéen est nommé « domaine de Kéniéma-Man »."
         }
@@ -537,16 +492,11 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
           "keyRule": "Archéen = Ouest de la faille de Sassandra = Région montagneuse de Man = 4 000 à 2 500 Ma (Précambrien inférieur) = Orogenèses léonnienne et libérienne.",
           "exercise": {
             "id": "seconde_c_svt_ch1_p2_domaine_archen_keniema_man_ex1",
-            "type": "mcq",
-            "prompt": "Dans quelle région de Côte d'Ivoire se situe exclusivement le domaine géologique archéen ?",
-            "options": [
-              "À l'Ouest de la faille de Sassandra, dans la région de Man et Danané",
-              "Au Centre, dans la région du V baoulé vers Bouaké",
-              "À l'Est, dans la région d'Abengourou",
-              "Au Sud, le long des plages de San-Pédro"
-            ],
-            "correctAnswerIndex": 0,
-            "explanation": "Le domaine archéen (Kéniéma-Man) est situé exclusivement à l'Ouest de la faille de Sassandra (régions de Man, Danané, Touba, Guiglo)."
+            "type": "true_false",
+            "prompt": "Le domaine archéen ivoirien se situe à l’Est de la faille de Sassandra.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : il se situe à l’Ouest de la faille de Sassandra, dans la région de Man et de Danané."
           }
         },
         {
@@ -591,14 +541,9 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
           "keyRule": "Archéen = Ouest de la faille de Sassandra = Région montagneuse de Man = 4 000 à 2 500 Ma (Précambrien inférieur) = Orogenèses léonnienne et libérienne.",
           "exercise": {
             "id": "seconde_c_svt_ch1_p2_domaine_archen_keniema_man_ex3",
-            "type": "mcq",
-            "prompt": "Quels sont les deux grands cycles orogéniques qui ont structuré le domaine archéen en Côte d'Ivoire ?",
-            "options": [
-              "Les cycles Léonnien et Libérien",
-              "Les cycles Hercynien et Alpin",
-              "Les cycles Calédonien et Varisque",
-              "Les cycles Jurassique et Crétacé"
-            ],
+            "type": "fill_words",
+            "prompt": "Les cycles orogéniques Léonnien et ___ ont structuré le domaine archéen.",
+            "options": ["Libérien","Alpin","Hercynien"],
             "correctAnswerIndex": 0,
             "explanation": "Le domaine archéen a été plissé et métamorphisé par le cycle Léonnien (3 000 Ma) puis par le cycle Libérien (2 600 Ma)."
           }
@@ -726,14 +671,9 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
           "keyRule": "Archéen = Ouest de la faille de Sassandra = Région montagneuse de Man = 4 000 à 2 500 Ma (Précambrien inférieur) = Orogenèses léonnienne et libérienne.",
           "exercise": {
             "id": "seconde_c_svt_ch1_p2_domaine_archen_keniema_man_ex8",
-            "type": "mcq",
-            "prompt": "Sous quel autre nom officiel désigne-t-on le domaine archéen dans le programme ivoirien ?",
-            "options": [
-              "Le domaine de Kéniéma-Man",
-              "Le domaine Baoulé-Mossi",
-              "Le domaine du Littoral",
-              "Le domaine Guinéen côtier"
-            ],
+            "type": "fill_words",
+            "prompt": "Le domaine archéen est aussi appelé domaine de Kéniéma-___.",
+            "options": ["Man","Bouaké","Korhogo"],
             "correctAnswerIndex": 0,
             "explanation": "Dans tous les manuels de SVT du programme, le domaine archéen est nommé « domaine de Kéniéma-Man »."
           }
@@ -767,29 +707,19 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_c_svt_ch1_p3_petrographie_archen_charnockites_itabirites_ex1",
-          "type": "mcq",
-          "prompt": "Quelle roche magmatique plutonique à hypersthène est emblématique du domaine archéen de Man ?",
-          "options": [
-            "La charnockite",
-            "Le basalte vacuolaire",
-            "Le calcaire coquillier",
-            "La craie blanche"
-          ],
+          "type": "fill_words",
+          "prompt": "La ___, roche plutonique à hypersthène, est emblématique du domaine archéen de Man.",
+          "options": ["charnockite","craie","bauxite"],
           "correctAnswerIndex": 0,
           "explanation": "La charnockite est un granitoïde sombre à hypersthène cristallisé sous haute température dans le faciès granulite."
         },
         {
           "id": "seconde_c_svt_ch1_p3_petrographie_archen_charnockites_itabirites_ex2",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qu'une itabirite dans le domaine archéen ivoirien ?",
-          "options": [
-            "Un quartzite ferrugineux rubané riche en magnétite et hématite (minerai de fer)",
-            "Une roche calcaire contenant des coquilles fossiles",
-            "Une coulée de lave basaltique liquide récente",
-            "Une couche d'argile meuble humide"
-          ],
+          "type": "true_false",
+          "prompt": "L’itabirite est un quartzite ferrugineux rubané, riche en magnétite et en hématite : c’est un minerai de fer.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Les itabirites sont des quartzites rubanés composés d'une alternance de lits de quartz blanc et de lits d'oxydes de fer noirs (hématite, magnétite)."
+          "explanation": "Vrai : on en trouve d’importantes réserves dans les monts de la région de Man (Mont Klahoyo, Mont Gao)."
         },
         {
           "id": "seconde_c_svt_ch1_p3_petrographie_archen_charnockites_itabirites_ex3",
@@ -832,14 +762,9 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch1_p3_petrographie_archen_charnockites_itabirites_ex6",
-          "type": "mcq",
-          "prompt": "Quelle roche métamorphique rubanée résulte de la fusion partielle (anatexie) dans le socle archéen ?",
-          "options": [
-            "La migmatite",
-            "Le gypse",
-            "La bauxite",
-            "L'argile rouge"
-          ],
+          "type": "fill_words",
+          "prompt": "La ___, roche rubanée, résulte de la fusion partielle (anatexie) dans le socle archéen.",
+          "options": ["migmatite","bauxite","craie"],
           "correctAnswerIndex": 0,
           "explanation": "La migmatite est une roche mixte formée lorsque la roche métamorphique commence à fondre partiellement en profondeur."
         },
@@ -886,14 +811,9 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
           "keyRule": "Charnockite = granitoïde à hypersthène (faciès granulite). Itabirite = quartzite ferrugineux rubané (minerai de fer de Klahoyo, Gao et Nimba).",
           "exercise": {
             "id": "seconde_c_svt_ch1_p3_petrographie_archen_charnockites_itabirites_ex1",
-            "type": "mcq",
-            "prompt": "Quelle roche magmatique plutonique à hypersthène est emblématique du domaine archéen de Man ?",
-            "options": [
-              "La charnockite",
-              "Le basalte vacuolaire",
-              "Le calcaire coquillier",
-              "La craie blanche"
-            ],
+            "type": "fill_words",
+            "prompt": "La ___, roche plutonique à hypersthène, est emblématique du domaine archéen de Man.",
+            "options": ["charnockite","craie","bauxite"],
             "correctAnswerIndex": 0,
             "explanation": "La charnockite est un granitoïde sombre à hypersthène cristallisé sous haute température dans le faciès granulite."
           }
@@ -913,16 +833,11 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
           "keyRule": "Charnockite = granitoïde à hypersthène (faciès granulite). Itabirite = quartzite ferrugineux rubané (minerai de fer de Klahoyo, Gao et Nimba).",
           "exercise": {
             "id": "seconde_c_svt_ch1_p3_petrographie_archen_charnockites_itabirites_ex2",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qu'une itabirite dans le domaine archéen ivoirien ?",
-            "options": [
-              "Un quartzite ferrugineux rubané riche en magnétite et hématite (minerai de fer)",
-              "Une roche calcaire contenant des coquilles fossiles",
-              "Une coulée de lave basaltique liquide récente",
-              "Une couche d'argile meuble humide"
-            ],
+            "type": "true_false",
+            "prompt": "L’itabirite est un quartzite ferrugineux rubané, riche en magnétite et en hématite : c’est un minerai de fer.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "Les itabirites sont des quartzites rubanés composés d'une alternance de lits de quartz blanc et de lits d'oxydes de fer noirs (hématite, magnétite)."
+            "explanation": "Vrai : on en trouve d’importantes réserves dans les monts de la région de Man (Mont Klahoyo, Mont Gao)."
           }
         },
         {
@@ -1021,14 +936,9 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
           "keyRule": "Charnockite = granitoïde à hypersthène (faciès granulite). Itabirite = quartzite ferrugineux rubané (minerai de fer de Klahoyo, Gao et Nimba).",
           "exercise": {
             "id": "seconde_c_svt_ch1_p3_petrographie_archen_charnockites_itabirites_ex6",
-            "type": "mcq",
-            "prompt": "Quelle roche métamorphique rubanée résulte de la fusion partielle (anatexie) dans le socle archéen ?",
-            "options": [
-              "La migmatite",
-              "Le gypse",
-              "La bauxite",
-              "L'argile rouge"
-            ],
+            "type": "fill_words",
+            "prompt": "La ___, roche rubanée, résulte de la fusion partielle (anatexie) dans le socle archéen.",
+            "options": ["migmatite","bauxite","craie"],
             "correctAnswerIndex": 0,
             "explanation": "La migmatite est une roche mixte formée lorsque la roche métamorphique commence à fondre partiellement en profondeur."
           }
@@ -1117,14 +1027,9 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_c_svt_ch1_p4_faille_de_sassandra_frontiere_tectonique_ex1",
-          "type": "mcq",
-          "prompt": "Quelle est l'orientation générale (direction géographique) de la faille de Sassandra ?",
-          "options": [
-            "Subméridienne (direction générale Nord-Sud)",
-            "Strictement Est-Ouest",
-            "Nord-Est vers Sud-Ouest",
-            "Circulaire"
-          ],
+          "type": "fill_words",
+          "prompt": "La faille de Sassandra, subméridienne, a une direction générale ___.",
+          "options": ["Nord-Sud","Est-Ouest","circulaire"],
           "correctAnswerIndex": 0,
           "explanation": "La faille de Sassandra est orientée Nord-Sud (subméridienne) sur toute sa traversée du territoire national."
         },
@@ -1143,16 +1048,11 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch1_p4_faille_de_sassandra_frontiere_tectonique_ex3",
-          "type": "mcq",
-          "prompt": "Quel contraste d'âge observe-t-on en franchissant la faille de Sassandra d'Ouest en Est ?",
-          "options": [
-            "On passe de roches très anciennes (> 2 500 Ma) à l'Ouest à des roches plus jeunes (< 2 500 Ma) à l'Est",
-            "On passe d'un socle jeune à un socle plus vieux",
-            "L'âge est strictement identique des deux côtés",
-            "L'Est a 5 milliards d'années"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "Le franchissement de la faille fait rajeunir le socle rocheux de plus d'un milliard d'années en un seul contact tectonique."
+          "type": "true_false",
+          "prompt": "En franchissant la faille de Sassandra d’Ouest en Est, on passe de roches jeunes à des roches plus anciennes.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c’est l’inverse ; les roches de l’Ouest ont plus de 2 500 Ma, celles de l’Est moins de 2 500 Ma."
         },
         {
           "id": "seconde_c_svt_ch1_p4_faille_de_sassandra_frontiere_tectonique_ex4",
@@ -1169,14 +1069,9 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch1_p4_faille_de_sassandra_frontiere_tectonique_ex5",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qu'une mylonite que l'on observe le long du plan de la faille de Sassandra ?",
-          "options": [
-            "Une roche métamorphique broyée et cisaillée mécaniquement lors du jeu de la faille",
-            "Une roche calcaire sédimentaire riche en coquilles",
-            "Une roche volcanique liquide émise par un cratère",
-            "Un cristal de sel marin"
-          ],
+          "type": "fill_words",
+          "prompt": "Le long de la faille de Sassandra, on observe une roche broyée et cisaillée appelée ___.",
+          "options": ["mylonite","craie","basalte"],
           "correctAnswerIndex": 0,
           "explanation": "Les mylonites résultent de la déformation plastique et du broyage dynamique des minéraux le long des zones de cisaillement ductile."
         },
@@ -1236,14 +1131,9 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
           "keyRule": "Faille de Sassandra = Direction Nord-Sud (subméridienne) = Sépare l'Archéen (Ouest) du Protérozoïque (Est) = Guidage du fleuve Sassandra.",
           "exercise": {
             "id": "seconde_c_svt_ch1_p4_faille_de_sassandra_frontiere_tectonique_ex1",
-            "type": "mcq",
-            "prompt": "Quelle est l'orientation générale (direction géographique) de la faille de Sassandra ?",
-            "options": [
-              "Subméridienne (direction générale Nord-Sud)",
-              "Strictement Est-Ouest",
-              "Nord-Est vers Sud-Ouest",
-              "Circulaire"
-            ],
+            "type": "fill_words",
+            "prompt": "La faille de Sassandra, subméridienne, a une direction générale ___.",
+            "options": ["Nord-Sud","Est-Ouest","circulaire"],
             "correctAnswerIndex": 0,
             "explanation": "La faille de Sassandra est orientée Nord-Sud (subméridienne) sur toute sa traversée du territoire national."
           }
@@ -1290,16 +1180,11 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
           "keyRule": "Faille de Sassandra = Direction Nord-Sud (subméridienne) = Sépare l'Archéen (Ouest) du Protérozoïque (Est) = Guidage du fleuve Sassandra.",
           "exercise": {
             "id": "seconde_c_svt_ch1_p4_faille_de_sassandra_frontiere_tectonique_ex3",
-            "type": "mcq",
-            "prompt": "Quel contraste d'âge observe-t-on en franchissant la faille de Sassandra d'Ouest en Est ?",
-            "options": [
-              "On passe de roches très anciennes (> 2 500 Ma) à l'Ouest à des roches plus jeunes (< 2 500 Ma) à l'Est",
-              "On passe d'un socle jeune à un socle plus vieux",
-              "L'âge est strictement identique des deux côtés",
-              "L'Est a 5 milliards d'années"
-            ],
-            "correctAnswerIndex": 0,
-            "explanation": "Le franchissement de la faille fait rajeunir le socle rocheux de plus d'un milliard d'années en un seul contact tectonique."
+            "type": "true_false",
+            "prompt": "En franchissant la faille de Sassandra d’Ouest en Est, on passe de roches jeunes à des roches plus anciennes.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : c’est l’inverse ; les roches de l’Ouest ont plus de 2 500 Ma, celles de l’Est moins de 2 500 Ma."
           }
         },
         {
@@ -1344,14 +1229,9 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
           "keyRule": "Faille de Sassandra = Direction Nord-Sud (subméridienne) = Sépare l'Archéen (Ouest) du Protérozoïque (Est) = Guidage du fleuve Sassandra.",
           "exercise": {
             "id": "seconde_c_svt_ch1_p4_faille_de_sassandra_frontiere_tectonique_ex5",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qu'une mylonite que l'on observe le long du plan de la faille de Sassandra ?",
-            "options": [
-              "Une roche métamorphique broyée et cisaillée mécaniquement lors du jeu de la faille",
-              "Une roche calcaire sédimentaire riche en coquilles",
-              "Une roche volcanique liquide émise par un cratère",
-              "Un cristal de sel marin"
-            ],
+            "type": "fill_words",
+            "prompt": "Le long de la faille de Sassandra, on observe une roche broyée et cisaillée appelée ___.",
+            "options": ["mylonite","craie","basalte"],
             "correctAnswerIndex": 0,
             "explanation": "Les mylonites résultent de la déformation plastique et du broyage dynamique des minéraux le long des zones de cisaillement ductile."
           }
@@ -1492,27 +1372,17 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch1_p5_domaine_proterozoique_birrimien_eburneen_ex3",
-          "type": "mcq",
-          "prompt": "Quel grand cycle orogénique mondial a donné naissance et forme au domaine birrimien ?",
-          "options": [
-            "Le mégacycle orogénique éburnéen (vers 2 100 Ma)",
-            "Le cycle hercynien",
-            "Le cycle alpin",
-            "Le cycle calédonien"
-          ],
+          "type": "fill_words",
+          "prompt": "Le domaine birrimien a été formé par le cycle orogénique ___, vers 2 100 Ma.",
+          "options": ["éburnéen","hercynien","alpin"],
           "correctAnswerIndex": 0,
           "explanation": "L'orogenèse éburnéenne (du nom latin de la Côte d'Ivoire, Côte d'Ivoire = Eburnea) s'est déroulée entre 2 400 et 1 800 Ma."
         },
         {
           "id": "seconde_c_svt_ch1_p5_domaine_proterozoique_birrimien_eburneen_ex4",
-          "type": "mcq",
-          "prompt": "Sous quel autre nom est communément désigné le domaine Protérozoïque en Afrique de l'Ouest ?",
-          "options": [
-            "Le domaine Baoulé-Mossi (ou Birrimien)",
-            "Le domaine du Sahara occidental",
-            "Le domaine Atlantique",
-            "Le domaine Congolais"
-          ],
+          "type": "fill_words",
+          "prompt": "Le domaine protérozoïque est aussi appelé domaine Baoulé-___ (ou Birrimien).",
+          "options": ["Mossi","Man","Kéniéma"],
           "correctAnswerIndex": 0,
           "explanation": "On l'appelle domaine Baoulé-Mossi car il s'étend du pays Baoulé en Côte d'Ivoire jusqu'au plateau Mossi au Burkina Faso."
         },
@@ -1557,16 +1427,11 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch1_p5_domaine_proterozoique_birrimien_eburneen_ex8",
-          "type": "mcq",
-          "prompt": "Pourquoi le cycle éburnéen porte-t-il ce nom dans la géologie mondiale ?",
-          "options": [
-            "En référence au nom latin de la Côte d'Ivoire (Eburnea / Côte des Éléphants) où il fut défini",
-            "En référence à un chercheur nommé Éburnéen",
-            "En référence à une fleur locale",
-            "C'est un mot d'origine anglaise"
-          ],
+          "type": "true_false",
+          "prompt": "Le cycle éburnéen doit son nom au nom latin de la Côte d’Ivoire, Eburnea.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Le mégacycle éburnéen a été défini en Côte d'Ivoire et est aujourd'hui utilisé par tous les géologues de la planète."
+          "explanation": "Vrai : ce cycle orogénique a été défini en Côte d’Ivoire, d’où son nom."
         }
       ],
       "structuredSteps": [
@@ -1639,14 +1504,9 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
           "keyRule": "Protérozoïque = Birrimien = Domaine Baoulé-Mossi = Est, Centre et Nord = 2 500 à 540 Ma = Orogenèse éburnéenne (2 100 Ma).",
           "exercise": {
             "id": "seconde_c_svt_ch1_p5_domaine_proterozoique_birrimien_eburneen_ex3",
-            "type": "mcq",
-            "prompt": "Quel grand cycle orogénique mondial a donné naissance et forme au domaine birrimien ?",
-            "options": [
-              "Le mégacycle orogénique éburnéen (vers 2 100 Ma)",
-              "Le cycle hercynien",
-              "Le cycle alpin",
-              "Le cycle calédonien"
-            ],
+            "type": "fill_words",
+            "prompt": "Le domaine birrimien a été formé par le cycle orogénique ___, vers 2 100 Ma.",
+            "options": ["éburnéen","hercynien","alpin"],
             "correctAnswerIndex": 0,
             "explanation": "L'orogenèse éburnéenne (du nom latin de la Côte d'Ivoire, Côte d'Ivoire = Eburnea) s'est déroulée entre 2 400 et 1 800 Ma."
           }
@@ -1666,14 +1526,9 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
           "keyRule": "Protérozoïque = Birrimien = Domaine Baoulé-Mossi = Est, Centre et Nord = 2 500 à 540 Ma = Orogenèse éburnéenne (2 100 Ma).",
           "exercise": {
             "id": "seconde_c_svt_ch1_p5_domaine_proterozoique_birrimien_eburneen_ex4",
-            "type": "mcq",
-            "prompt": "Sous quel autre nom est communément désigné le domaine Protérozoïque en Afrique de l'Ouest ?",
-            "options": [
-              "Le domaine Baoulé-Mossi (ou Birrimien)",
-              "Le domaine du Sahara occidental",
-              "Le domaine Atlantique",
-              "Le domaine Congolais"
-            ],
+            "type": "fill_words",
+            "prompt": "Le domaine protérozoïque est aussi appelé domaine Baoulé-___ (ou Birrimien).",
+            "options": ["Mossi","Man","Kéniéma"],
             "correctAnswerIndex": 0,
             "explanation": "On l'appelle domaine Baoulé-Mossi car il s'étend du pays Baoulé en Côte d'Ivoire jusqu'au plateau Mossi au Burkina Faso."
           }
@@ -1774,16 +1629,11 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
           "keyRule": "Protérozoïque = Birrimien = Domaine Baoulé-Mossi = Est, Centre et Nord = 2 500 à 540 Ma = Orogenèse éburnéenne (2 100 Ma).",
           "exercise": {
             "id": "seconde_c_svt_ch1_p5_domaine_proterozoique_birrimien_eburneen_ex8",
-            "type": "mcq",
-            "prompt": "Pourquoi le cycle éburnéen porte-t-il ce nom dans la géologie mondiale ?",
-            "options": [
-              "En référence au nom latin de la Côte d'Ivoire (Eburnea / Côte des Éléphants) où il fut défini",
-              "En référence à un chercheur nommé Éburnéen",
-              "En référence à une fleur locale",
-              "C'est un mot d'origine anglaise"
-            ],
+            "type": "true_false",
+            "prompt": "Le cycle éburnéen doit son nom au nom latin de la Côte d’Ivoire, Eburnea.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "Le mégacycle éburnéen a été défini en Côte d'Ivoire et est aujourd'hui utilisé par tous les géologues de la planète."
+            "explanation": "Vrai : ce cycle orogénique a été défini en Côte d’Ivoire, d’où son nom."
           }
         }
       ]
@@ -1841,14 +1691,9 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch1_p6_lithologie_metallogenie_birrimien_or_ex3",
-          "type": "mcq",
-          "prompt": "Quelle ressource minière précieuse majeure de la Côte d'Ivoire est associée au Birrimien ?",
-          "options": [
-            "L'or (gisements filoniens et disséminés)",
-            "L'émeraude verte",
-            "Le rubis rouge",
-            "Le sel gemme"
-          ],
+          "type": "fill_words",
+          "prompt": "La principale ressource minière précieuse associée au Birrimien est l’___.",
+          "options": ["or","émeraude","uranium"],
           "correctAnswerIndex": 0,
           "explanation": "Toutes les grandes mines d'or ivoiriennes (Tongon, Yaouré, Bonikro, Agbaou, Ity) sont encaissées dans le Birrimien."
         },
@@ -1880,27 +1725,17 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch1_p6_lithologie_metallogenie_birrimien_or_ex6",
-          "type": "mcq",
-          "prompt": "Quelle roche magmatique filonienne blanche riche en silice est le vecteur principal de l'or ?",
-          "options": [
-            "Le filon de quartz hydrothermal",
-            "Le calcaire coquillier",
-            "L'argile rouge latéritique",
-            "Le gypse"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "Les fluides chauds ascendants précipitent la silice pure sous forme de quartz laiteux en piégeant les paillettes d'or natif."
+          "type": "true_false",
+          "prompt": "L’or du Birrimien se trouve surtout dans des couches de calcaire coquillier.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : le vecteur principal de l’or est le filon de quartz hydrothermal."
         },
         {
           "id": "seconde_c_svt_ch1_p6_lithologie_metallogenie_birrimien_or_ex7",
-          "type": "mcq",
-          "prompt": "En plus de l'or, quel autre minerai métallique stratégique est extrait du Birrimien (ex: à Bondoukou et Lauzoua) ?",
-          "options": [
-            "Le manganèse",
-            "Le mercure",
-            "L'uranium radioactif",
-            "Le platine liquide"
-          ],
+          "type": "fill_words",
+          "prompt": "En plus de l’or, le Birrimien fournit du ___, extrait par exemple à Bondoukou.",
+          "options": ["manganèse","mercure","platine"],
           "correctAnswerIndex": 0,
           "explanation": "La Côte d'Ivoire exploite d'importants gisements de manganèse sédimentaire métamorphisé dans les sillons birrimiens."
         },
@@ -1988,14 +1823,9 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
           "keyRule": "Birrimien = Ceintures de roches vertes (schistes) + Granitoïdes éburnéens = Principale réserve d'or de Côte d'Ivoire.",
           "exercise": {
             "id": "seconde_c_svt_ch1_p6_lithologie_metallogenie_birrimien_or_ex3",
-            "type": "mcq",
-            "prompt": "Quelle ressource minière précieuse majeure de la Côte d'Ivoire est associée au Birrimien ?",
-            "options": [
-              "L'or (gisements filoniens et disséminés)",
-              "L'émeraude verte",
-              "Le rubis rouge",
-              "Le sel gemme"
-            ],
+            "type": "fill_words",
+            "prompt": "La principale ressource minière précieuse associée au Birrimien est l’___.",
+            "options": ["or","émeraude","uranium"],
             "correctAnswerIndex": 0,
             "explanation": "Toutes les grandes mines d'or ivoiriennes (Tongon, Yaouré, Bonikro, Agbaou, Ity) sont encaissées dans le Birrimien."
           }
@@ -2069,16 +1899,11 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
           "keyRule": "Birrimien = Ceintures de roches vertes (schistes) + Granitoïdes éburnéens = Principale réserve d'or de Côte d'Ivoire.",
           "exercise": {
             "id": "seconde_c_svt_ch1_p6_lithologie_metallogenie_birrimien_or_ex6",
-            "type": "mcq",
-            "prompt": "Quelle roche magmatique filonienne blanche riche en silice est le vecteur principal de l'or ?",
-            "options": [
-              "Le filon de quartz hydrothermal",
-              "Le calcaire coquillier",
-              "L'argile rouge latéritique",
-              "Le gypse"
-            ],
-            "correctAnswerIndex": 0,
-            "explanation": "Les fluides chauds ascendants précipitent la silice pure sous forme de quartz laiteux en piégeant les paillettes d'or natif."
+            "type": "true_false",
+            "prompt": "L’or du Birrimien se trouve surtout dans des couches de calcaire coquillier.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : le vecteur principal de l’or est le filon de quartz hydrothermal."
           }
         },
         {
@@ -2096,14 +1921,9 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
           "keyRule": "Birrimien = Ceintures de roches vertes (schistes) + Granitoïdes éburnéens = Principale réserve d'or de Côte d'Ivoire.",
           "exercise": {
             "id": "seconde_c_svt_ch1_p6_lithologie_metallogenie_birrimien_or_ex7",
-            "type": "mcq",
-            "prompt": "En plus de l'or, quel autre minerai métallique stratégique est extrait du Birrimien (ex: à Bondoukou et Lauzoua) ?",
-            "options": [
-              "Le manganèse",
-              "Le mercure",
-              "L'uranium radioactif",
-              "Le platine liquide"
-            ],
+            "type": "fill_words",
+            "prompt": "En plus de l’or, le Birrimien fournit du ___, extrait par exemple à Bondoukou.",
+            "options": ["manganèse","mercure","platine"],
             "correctAnswerIndex": 0,
             "explanation": "La Côte d'Ivoire exploite d'importants gisements de manganèse sédimentaire métamorphisé dans les sillons birrimiens."
           }
@@ -2164,16 +1984,11 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_c_svt_ch1_p7_bassin_sedimentaire_cotier_ouverture_atlantique_ex1",
-          "type": "mcq",
-          "prompt": "Entre quelles localités côtières s'étend le bassin sédimentaire ivoirien d'Ouest en Est ?",
-          "options": [
-            "De Fresco à Assinie (frontière du Ghana)",
-            "De San-Pédro à Tabou",
-            "De Sassandra à Grand-Lahou",
-            "D'Abidjan à Yamoussoukro"
-          ],
+          "type": "fill_words",
+          "prompt": "D’Ouest en Est, le bassin sédimentaire côtier ivoirien s’étend de Fresco à ___.",
+          "options": ["Assinie","Tabou","Man"],
           "correctAnswerIndex": 0,
-          "explanation": "Le bassin sédimentaire commence à l'embouchure du fleuve Sassandra vers Fresco et s'achève à Assinie au Ghana."
+          "explanation": "Le bassin sédimentaire commence vers Fresco, à l’Ouest, et s’achève à Assinie, près de la frontière du Ghana."
         },
         {
           "id": "seconde_c_svt_ch1_p7_bassin_sedimentaire_cotier_ouverture_atlantique_ex2",
@@ -2203,16 +2018,11 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch1_p7_bassin_sedimentaire_cotier_ouverture_atlantique_ex4",
-          "type": "mcq",
-          "prompt": "Quel trait structural fondamental différencie les couches du bassin côtier de celles du socle birrimien ?",
-          "options": [
-            "Les couches du bassin sont subhorizontales et non plissées, sans aucun métamorphisme",
-            "Les couches du bassin sont verticales et cuites",
-            "Le bassin est plus dur que le granite",
-            "Il n'y a pas de différence"
-          ],
+          "type": "true_false",
+          "prompt": "Les couches du bassin sédimentaire côtier sont subhorizontales, non plissées et sans métamorphisme.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Déposées calmement au fond de l'eau, les strates sédimentaires n'ont subi aucun plissement orogénique."
+          "explanation": "Vrai : contrairement au socle birrimien, le bassin n’a subi aucune compression orogénique."
         },
         {
           "id": "seconde_c_svt_ch1_p7_bassin_sedimentaire_cotier_ouverture_atlantique_ex5",
@@ -2242,14 +2052,9 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch1_p7_bassin_sedimentaire_cotier_ouverture_atlantique_ex7",
-          "type": "mcq",
-          "prompt": "Comment nomme-t-on la formation géologique sédimentaire rouge superficielle très répandue à Abidjan ?",
-          "options": [
-            "Le Continental Terminal (sables et argiles ocre-rouge du Tertiaire)",
-            "Le granite de Bondoukou",
-            "L'itabirite de Gao",
-            "La moraine glaciaire"
-          ],
+          "type": "fill_words",
+          "prompt": "La formation sédimentaire rouge très répandue à Abidjan s’appelle le Continental ___.",
+          "options": ["Terminal","Intercalaire","Crétacé"],
           "correctAnswerIndex": 0,
           "explanation": "Le Continental Terminal forme les plateaux d'Abidjan (Cocody, Plateau, Yopougon) entaillés par les vallées de talwegs."
         },
@@ -2283,16 +2088,11 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
           "keyRule": "Bassin côtier = 2,5 % = Sud (Fresco à Assinie) = Crétacé (135 Ma, ère Secondaire) = Ouverture Atlantique = Couches horizontales non plissées.",
           "exercise": {
             "id": "seconde_c_svt_ch1_p7_bassin_sedimentaire_cotier_ouverture_atlantique_ex1",
-            "type": "mcq",
-            "prompt": "Entre quelles localités côtières s'étend le bassin sédimentaire ivoirien d'Ouest en Est ?",
-            "options": [
-              "De Fresco à Assinie (frontière du Ghana)",
-              "De San-Pédro à Tabou",
-              "De Sassandra à Grand-Lahou",
-              "D'Abidjan à Yamoussoukro"
-            ],
+            "type": "fill_words",
+            "prompt": "D’Ouest en Est, le bassin sédimentaire côtier ivoirien s’étend de Fresco à ___.",
+            "options": ["Assinie","Tabou","Man"],
             "correctAnswerIndex": 0,
-            "explanation": "Le bassin sédimentaire commence à l'embouchure du fleuve Sassandra vers Fresco et s'achève à Assinie au Ghana."
+            "explanation": "Le bassin sédimentaire commence vers Fresco, à l’Ouest, et s’achève à Assinie, près de la frontière du Ghana."
           }
         },
         {
@@ -2364,16 +2164,11 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
           "keyRule": "Bassin côtier = 2,5 % = Sud (Fresco à Assinie) = Crétacé (135 Ma, ère Secondaire) = Ouverture Atlantique = Couches horizontales non plissées.",
           "exercise": {
             "id": "seconde_c_svt_ch1_p7_bassin_sedimentaire_cotier_ouverture_atlantique_ex4",
-            "type": "mcq",
-            "prompt": "Quel trait structural fondamental différencie les couches du bassin côtier de celles du socle birrimien ?",
-            "options": [
-              "Les couches du bassin sont subhorizontales et non plissées, sans aucun métamorphisme",
-              "Les couches du bassin sont verticales et cuites",
-              "Le bassin est plus dur que le granite",
-              "Il n'y a pas de différence"
-            ],
+            "type": "true_false",
+            "prompt": "Les couches du bassin sédimentaire côtier sont subhorizontales, non plissées et sans métamorphisme.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "Déposées calmement au fond de l'eau, les strates sédimentaires n'ont subi aucun plissement orogénique."
+            "explanation": "Vrai : contrairement au socle birrimien, le bassin n’a subi aucune compression orogénique."
           }
         },
         {
@@ -2445,14 +2240,9 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
           "keyRule": "Bassin côtier = 2,5 % = Sud (Fresco à Assinie) = Crétacé (135 Ma, ère Secondaire) = Ouverture Atlantique = Couches horizontales non plissées.",
           "exercise": {
             "id": "seconde_c_svt_ch1_p7_bassin_sedimentaire_cotier_ouverture_atlantique_ex7",
-            "type": "mcq",
-            "prompt": "Comment nomme-t-on la formation géologique sédimentaire rouge superficielle très répandue à Abidjan ?",
-            "options": [
-              "Le Continental Terminal (sables et argiles ocre-rouge du Tertiaire)",
-              "Le granite de Bondoukou",
-              "L'itabirite de Gao",
-              "La moraine glaciaire"
-            ],
+            "type": "fill_words",
+            "prompt": "La formation sédimentaire rouge très répandue à Abidjan s’appelle le Continental ___.",
+            "options": ["Terminal","Intercalaire","Crétacé"],
             "correctAnswerIndex": 0,
             "explanation": "Le Continental Terminal forme les plateaux d'Abidjan (Cocody, Plateau, Yopougon) entaillés par les vallées de talwegs."
           }
@@ -2513,14 +2303,9 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_c_svt_ch1_p8_faille_des_lagunes_hydrogeologie_petrole_ex1",
-          "type": "mcq",
-          "prompt": "Quelle est l'orientation géographique de la grande faille des lagunes ?",
-          "options": [
-            "Direction générale Est-Ouest (parallèle au littoral)",
-            "Strictement Nord-Sud",
-            "Diagonale Nord-Ouest",
-            "Verticale circulaire"
-          ],
+          "type": "fill_words",
+          "prompt": "La faille des lagunes a une direction générale ___, parallèle au littoral.",
+          "options": ["Est-Ouest","Nord-Sud","circulaire"],
           "correctAnswerIndex": 0,
           "explanation": "Contrairement à la faille de Sassandra (Nord-Sud), la faille des lagunes s'étire parallèlement à la côte d'Est en Ouest."
         },
@@ -2565,16 +2350,11 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch1_p8_faille_des_lagunes_hydrogeologie_petrole_ex5",
-          "type": "mcq",
-          "prompt": "Quels sont les deux compartiments tectoniques séparés par la faille des lagunes ?",
-          "options": [
-            "Le compartiment Nord soulevé (socle cristallin) et le compartiment Sud affaissé (bassin sédimentaire)",
-            "L'Afrique et l'Europe",
-            "L'océan Indien et l'océan Pacifique",
-            "Le pôle Nord et le pôle Sud"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "Au Nord de la faille, le socle rocheux dur est à l'air libre ; au Sud, il est enfoui sous 5 km de sédiments marins."
+          "type": "true_false",
+          "prompt": "Au nord de la faille des lagunes, le compartiment est affaissé ; au sud, il est soulevé.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : le compartiment Nord (socle cristallin) est soulevé et le compartiment Sud (bassin sédimentaire) est affaissé."
         },
         {
           "id": "seconde_c_svt_ch1_p8_faille_des_lagunes_hydrogeologie_petrole_ex6",
@@ -2604,14 +2384,9 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch1_p8_faille_des_lagunes_hydrogeologie_petrole_ex8",
-          "type": "mcq",
-          "prompt": "Quel est le type tectonique exact de la faille des lagunes (mouvement relatif) ?",
-          "options": [
-            "Une faille normale distensive",
-            "Une faille inverse compressive",
-            "Un pli synclinal",
-            "Une discordance érosive"
-          ],
+          "type": "fill_words",
+          "prompt": "La faille des lagunes est une faille ___ distensive.",
+          "options": ["normale","inverse","plissée"],
           "correctAnswerIndex": 0,
           "explanation": "Une faille normale est provoquée par un mouvement d'extension (écartement) : le compartiment supérieur descend le long du plan de faille."
         }
@@ -2632,14 +2407,9 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
           "keyRule": "Faille des lagunes = Direction Est-Ouest = Rejet vertical descendant de 5 000 m vers le Sud = Piégeage des hydrocarbures (Baleine, Espoir, Baobab).",
           "exercise": {
             "id": "seconde_c_svt_ch1_p8_faille_des_lagunes_hydrogeologie_petrole_ex1",
-            "type": "mcq",
-            "prompt": "Quelle est l'orientation géographique de la grande faille des lagunes ?",
-            "options": [
-              "Direction générale Est-Ouest (parallèle au littoral)",
-              "Strictement Nord-Sud",
-              "Diagonale Nord-Ouest",
-              "Verticale circulaire"
-            ],
+            "type": "fill_words",
+            "prompt": "La faille des lagunes a une direction générale ___, parallèle au littoral.",
+            "options": ["Est-Ouest","Nord-Sud","circulaire"],
             "correctAnswerIndex": 0,
             "explanation": "Contrairement à la faille de Sassandra (Nord-Sud), la faille des lagunes s'étire parallèlement à la côte d'Est en Ouest."
           }
@@ -2740,16 +2510,11 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
           "keyRule": "Faille des lagunes = Direction Est-Ouest = Rejet vertical descendant de 5 000 m vers le Sud = Piégeage des hydrocarbures (Baleine, Espoir, Baobab).",
           "exercise": {
             "id": "seconde_c_svt_ch1_p8_faille_des_lagunes_hydrogeologie_petrole_ex5",
-            "type": "mcq",
-            "prompt": "Quels sont les deux compartiments tectoniques séparés par la faille des lagunes ?",
-            "options": [
-              "Le compartiment Nord soulevé (socle cristallin) et le compartiment Sud affaissé (bassin sédimentaire)",
-              "L'Afrique et l'Europe",
-              "L'océan Indien et l'océan Pacifique",
-              "Le pôle Nord et le pôle Sud"
-            ],
-            "correctAnswerIndex": 0,
-            "explanation": "Au Nord de la faille, le socle rocheux dur est à l'air libre ; au Sud, il est enfoui sous 5 km de sédiments marins."
+            "type": "true_false",
+            "prompt": "Au nord de la faille des lagunes, le compartiment est affaissé ; au sud, il est soulevé.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : le compartiment Nord (socle cristallin) est soulevé et le compartiment Sud (bassin sédimentaire) est affaissé."
           }
         },
         {
@@ -2821,14 +2586,9 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
           "keyRule": "Faille des lagunes = Direction Est-Ouest = Rejet vertical descendant de 5 000 m vers le Sud = Piégeage des hydrocarbures (Baleine, Espoir, Baobab).",
           "exercise": {
             "id": "seconde_c_svt_ch1_p8_faille_des_lagunes_hydrogeologie_petrole_ex8",
-            "type": "mcq",
-            "prompt": "Quel est le type tectonique exact de la faille des lagunes (mouvement relatif) ?",
-            "options": [
-              "Une faille normale distensive",
-              "Une faille inverse compressive",
-              "Un pli synclinal",
-              "Une discordance érosive"
-            ],
+            "type": "fill_words",
+            "prompt": "La faille des lagunes est une faille ___ distensive.",
+            "options": ["normale","inverse","plissée"],
             "correctAnswerIndex": 0,
             "explanation": "Une faille normale est provoquée par un mouvement d'extension (écartement) : le compartiment supérieur descend le long du plan de faille."
           }
@@ -2875,29 +2635,19 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch1_p9_accidents_tectoniques_cassants_failles_ex2",
-          "type": "mcq",
-          "prompt": "Comment nomme-t-on la surface polie et striée par le frottement des blocs le long de la faille ?",
-          "options": [
-            "Le miroir de faille",
-            "Le toit de faille",
-            "La charnière",
-            "Le flanc"
-          ],
+          "type": "fill_words",
+          "prompt": "La surface polie et striée par le frottement des blocs le long d’une faille s’appelle le ___ de faille.",
+          "options": ["miroir","rejet","pendage"],
           "correctAnswerIndex": 0,
           "explanation": "Le frottement mécanique écrasant polit le plan de fracture et y imprime des stries parallèles à la direction du déplacement."
         },
         {
           "id": "seconde_c_svt_ch1_p9_accidents_tectoniques_cassants_failles_ex3",
-          "type": "mcq",
-          "prompt": "Quel type de faille est provoqué par un régime tectonique d'extension (distension) ?",
-          "options": [
-            "Une faille normale (écartement et allongement du terrain)",
-            "Une faille inverse",
-            "Un chevauchement alpin",
-            "Un anticlinal"
-          ],
+          "type": "true_false",
+          "prompt": "Une faille normale est provoquée par une extension (distension) du terrain.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Dans une faille normale, les blocs s'écartent et le compartiment supérieur descend le long du plan de faille."
+          "explanation": "Vrai : à l’inverse, une compression du terrain provoque une faille inverse."
         },
         {
           "id": "seconde_c_svt_ch1_p9_accidents_tectoniques_cassants_failles_ex4",
@@ -2914,14 +2664,9 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch1_p9_accidents_tectoniques_cassants_failles_ex5",
-          "type": "mcq",
-          "prompt": "Comment appelle-t-on une faille où les deux blocs coulissent horizontalement l'un contre l'autre ?",
-          "options": [
-            "Un décrochement (dextre ou sénestre)",
-            "Une faille normale",
-            "Un synclinal",
-            "Une discordance"
-          ],
+          "type": "fill_words",
+          "prompt": "Une faille dont les deux blocs coulissent horizontalement l’un contre l’autre s’appelle un ___.",
+          "options": ["décrochement","synclinal","graben"],
           "correctAnswerIndex": 0,
           "explanation": "Dans un décrochement, le déplacement est purement horizontal le long d'un plan de faille vertical."
         },
@@ -3008,14 +2753,9 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
           "keyRule": "Déformation cassante = Faille (avec déplacement / rejet). Faille normale = distension. Faille inverse = compression. Décrochement = coulissage.",
           "exercise": {
             "id": "seconde_c_svt_ch1_p9_accidents_tectoniques_cassants_failles_ex2",
-            "type": "mcq",
-            "prompt": "Comment nomme-t-on la surface polie et striée par le frottement des blocs le long de la faille ?",
-            "options": [
-              "Le miroir de faille",
-              "Le toit de faille",
-              "La charnière",
-              "Le flanc"
-            ],
+            "type": "fill_words",
+            "prompt": "La surface polie et striée par le frottement des blocs le long d’une faille s’appelle le ___ de faille.",
+            "options": ["miroir","rejet","pendage"],
             "correctAnswerIndex": 0,
             "explanation": "Le frottement mécanique écrasant polit le plan de fracture et y imprime des stries parallèles à la direction du déplacement."
           }
@@ -3035,16 +2775,11 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
           "keyRule": "Déformation cassante = Faille (avec déplacement / rejet). Faille normale = distension. Faille inverse = compression. Décrochement = coulissage.",
           "exercise": {
             "id": "seconde_c_svt_ch1_p9_accidents_tectoniques_cassants_failles_ex3",
-            "type": "mcq",
-            "prompt": "Quel type de faille est provoqué par un régime tectonique d'extension (distension) ?",
-            "options": [
-              "Une faille normale (écartement et allongement du terrain)",
-              "Une faille inverse",
-              "Un chevauchement alpin",
-              "Un anticlinal"
-            ],
+            "type": "true_false",
+            "prompt": "Une faille normale est provoquée par une extension (distension) du terrain.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "Dans une faille normale, les blocs s'écartent et le compartiment supérieur descend le long du plan de faille."
+            "explanation": "Vrai : à l’inverse, une compression du terrain provoque une faille inverse."
           }
         },
         {
@@ -3089,14 +2824,9 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
           "keyRule": "Déformation cassante = Faille (avec déplacement / rejet). Faille normale = distension. Faille inverse = compression. Décrochement = coulissage.",
           "exercise": {
             "id": "seconde_c_svt_ch1_p9_accidents_tectoniques_cassants_failles_ex5",
-            "type": "mcq",
-            "prompt": "Comment appelle-t-on une faille où les deux blocs coulissent horizontalement l'un contre l'autre ?",
-            "options": [
-              "Un décrochement (dextre ou sénestre)",
-              "Une faille normale",
-              "Un synclinal",
-              "Une discordance"
-            ],
+            "type": "fill_words",
+            "prompt": "Une faille dont les deux blocs coulissent horizontalement l’un contre l’autre s’appelle un ___.",
+            "options": ["décrochement","synclinal","graben"],
             "correctAnswerIndex": 0,
             "explanation": "Dans un décrochement, le déplacement est purement horizontal le long d'un plan de faille vertical."
           }
@@ -3224,14 +2954,9 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch1_p10_accidents_tectoniques_souples_plis_ex2",
-          "type": "mcq",
-          "prompt": "Comment nomme-t-on un pli dont la courbure est convexe vers le haut (en forme de voûte ou de dôme) ?",
-          "options": [
-            "Un anticlinal",
-            "Un synclinal",
-            "Une faille normale",
-            "Un graben"
-          ],
+          "type": "fill_words",
+          "prompt": "Un pli convexe vers le haut, en forme de voûte, s’appelle un ___.",
+          "options": ["anticlinal","synclinal","graben"],
           "correctAnswerIndex": 0,
           "explanation": "Dans un anticlinal, les couches s'élèvent en bosse (convexe vers le ciel), et les strates les plus anciennes occupent le cœur."
         },
@@ -3250,29 +2975,19 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch1_p10_accidents_tectoniques_souples_plis_ex4",
-          "type": "mcq",
-          "prompt": "Comment s'appelle la zone de courbure maximale reliant les deux flancs d'un pli ?",
-          "options": [
-            "La charnière du pli",
-            "Le miroir",
-            "Le rejet",
-            "Le fossé"
-          ],
+          "type": "fill_words",
+          "prompt": "La zone de courbure maximale qui relie les deux flancs d’un pli s’appelle la ___.",
+          "options": ["charnière","faille","discordance"],
           "correctAnswerIndex": 0,
           "explanation": "La charnière est la ligne axiale où la courbure des couches est la plus prononcée."
         },
         {
           "id": "seconde_c_svt_ch1_p10_accidents_tectoniques_souples_plis_ex5",
-          "type": "mcq",
-          "prompt": "Quel grand type de force tectonique engendre la formation de plis ?",
-          "options": [
-            "Des forces de compression horizontale (rapprochement et poussée des couches)",
-            "Des forces de distension (écartement)",
-            "Des forces magnétiques polaires",
-            "L'attraction de la Lune"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "Seules les forces de compression latérale peuvent comprimer des couches horizontales et les contraindre à onduler en plis."
+          "type": "true_false",
+          "prompt": "Les plis sont formés par des forces de distension, qui écartent les couches.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : les plis sont formés par des forces de compression horizontale, qui rapprochent les couches."
         },
         {
           "id": "seconde_c_svt_ch1_p10_accidents_tectoniques_souples_plis_ex6",
@@ -3357,14 +3072,9 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
           "keyRule": "Déformation souple = Pli (SANS cassure). Anticlinal = courbure vers le haut (convexe), couches anciennes au centre. Synclinal = creux vers le bas (concave), couches récentes au centre.",
           "exercise": {
             "id": "seconde_c_svt_ch1_p10_accidents_tectoniques_souples_plis_ex2",
-            "type": "mcq",
-            "prompt": "Comment nomme-t-on un pli dont la courbure est convexe vers le haut (en forme de voûte ou de dôme) ?",
-            "options": [
-              "Un anticlinal",
-              "Un synclinal",
-              "Une faille normale",
-              "Un graben"
-            ],
+            "type": "fill_words",
+            "prompt": "Un pli convexe vers le haut, en forme de voûte, s’appelle un ___.",
+            "options": ["anticlinal","synclinal","graben"],
             "correctAnswerIndex": 0,
             "explanation": "Dans un anticlinal, les couches s'élèvent en bosse (convexe vers le ciel), et les strates les plus anciennes occupent le cœur."
           }
@@ -3411,14 +3121,9 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
           "keyRule": "Déformation souple = Pli (SANS cassure). Anticlinal = courbure vers le haut (convexe), couches anciennes au centre. Synclinal = creux vers le bas (concave), couches récentes au centre.",
           "exercise": {
             "id": "seconde_c_svt_ch1_p10_accidents_tectoniques_souples_plis_ex4",
-            "type": "mcq",
-            "prompt": "Comment s'appelle la zone de courbure maximale reliant les deux flancs d'un pli ?",
-            "options": [
-              "La charnière du pli",
-              "Le miroir",
-              "Le rejet",
-              "Le fossé"
-            ],
+            "type": "fill_words",
+            "prompt": "La zone de courbure maximale qui relie les deux flancs d’un pli s’appelle la ___.",
+            "options": ["charnière","faille","discordance"],
             "correctAnswerIndex": 0,
             "explanation": "La charnière est la ligne axiale où la courbure des couches est la plus prononcée."
           }
@@ -3438,16 +3143,11 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
           "keyRule": "Déformation souple = Pli (SANS cassure). Anticlinal = courbure vers le haut (convexe), couches anciennes au centre. Synclinal = creux vers le bas (concave), couches récentes au centre.",
           "exercise": {
             "id": "seconde_c_svt_ch1_p10_accidents_tectoniques_souples_plis_ex5",
-            "type": "mcq",
-            "prompt": "Quel grand type de force tectonique engendre la formation de plis ?",
-            "options": [
-              "Des forces de compression horizontale (rapprochement et poussée des couches)",
-              "Des forces de distension (écartement)",
-              "Des forces magnétiques polaires",
-              "L'attraction de la Lune"
-            ],
-            "correctAnswerIndex": 0,
-            "explanation": "Seules les forces de compression latérale peuvent comprimer des couches horizontales et les contraindre à onduler en plis."
+            "type": "true_false",
+            "prompt": "Les plis sont formés par des forces de distension, qui écartent les couches.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : les plis sont formés par des forces de compression horizontale, qui rapprochent les couches."
           }
         },
         {
@@ -3574,14 +3274,9 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch1_p11_discordances_geologiques_surface_erosion_ex2",
-          "type": "mcq",
-          "prompt": "Comment nomme-t-on la limite physique séparant l'ensemble inférieur plissé de l'ensemble supérieur horizontal ?",
-          "options": [
-            "La surface de discordance (ou surface d'érosion)",
-            "Le plan de faille miroir",
-            "La charnière axiale",
-            "Le cratère d'impact"
-          ],
+          "type": "fill_words",
+          "prompt": "La limite qui sépare l’ensemble inférieur plissé de l’ensemble supérieur horizontal s’appelle la surface de ___.",
+          "options": ["discordance","faille","charnière"],
           "correctAnswerIndex": 0,
           "explanation": "Cette surface représente l'ancienne surface terrestre rabotée par le vent, les fleuves et les vagues avant la nouvelle sédimentation."
         },
@@ -3626,29 +3321,19 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch1_p11_discordances_geologiques_surface_erosion_ex6",
-          "type": "mcq",
-          "prompt": "Quel phénomène marin permet en quatrième étape le dépôt de nouvelles couches sédimentaires ?",
-          "options": [
-            "Une transgression marine (la mer revient et recouvre la surface érodée)",
-            "Une régression marine définitive",
-            "La congélation des eaux",
-            "Un courant d'air marin"
-          ],
+          "type": "fill_words",
+          "prompt": "Le retour de la mer, qui recouvre la surface érodée et y dépose de nouvelles couches, s’appelle une ___ marine.",
+          "options": ["transgression","régression","érosion"],
           "correctAnswerIndex": 0,
           "explanation": "La remontée des eaux marines ou l'affaissement du bassin permet à la sédimentation de reprendre pacifiquement à l'horizontale."
         },
         {
           "id": "seconde_c_svt_ch1_p11_discordances_geologiques_surface_erosion_ex7",
-          "type": "mcq",
-          "prompt": "Quelle roche conglomératique trouve-t-on très souvent déposée directement sur la surface de discordance ?",
-          "options": [
-            "Un conglomérat de base (poudingue ou brèche sédimentaire à galets)",
-            "Du sel fin",
-            "Du pétrole liquide",
-            "Du basalte vacuolaire"
-          ],
+          "type": "true_false",
+          "prompt": "On trouve souvent un conglomérat de base (poudingue à galets) déposé directement sur une surface de discordance.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Les galets arrachés à l'ancien socle par les vagues de la mer qui avance sont cimentés pour former le conglomérat de base."
+          "explanation": "Vrai : ces galets proviennent de l’érosion du relief ancien, au moment où la mer revient."
         },
         {
           "id": "seconde_c_svt_ch1_p11_discordances_geologiques_surface_erosion_ex8",
@@ -3707,14 +3392,9 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
           "keyRule": "Discordance = contact anormal où des couches neuves horizontales reposent sur un socle ancien plissé et raboté par l'érosion. Témoin d'un cycle orogénique complet.",
           "exercise": {
             "id": "seconde_c_svt_ch1_p11_discordances_geologiques_surface_erosion_ex2",
-            "type": "mcq",
-            "prompt": "Comment nomme-t-on la limite physique séparant l'ensemble inférieur plissé de l'ensemble supérieur horizontal ?",
-            "options": [
-              "La surface de discordance (ou surface d'érosion)",
-              "Le plan de faille miroir",
-              "La charnière axiale",
-              "Le cratère d'impact"
-            ],
+            "type": "fill_words",
+            "prompt": "La limite qui sépare l’ensemble inférieur plissé de l’ensemble supérieur horizontal s’appelle la surface de ___.",
+            "options": ["discordance","faille","charnière"],
             "correctAnswerIndex": 0,
             "explanation": "Cette surface représente l'ancienne surface terrestre rabotée par le vent, les fleuves et les vagues avant la nouvelle sédimentation."
           }
@@ -3815,14 +3495,9 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
           "keyRule": "Discordance = contact anormal où des couches neuves horizontales reposent sur un socle ancien plissé et raboté par l'érosion. Témoin d'un cycle orogénique complet.",
           "exercise": {
             "id": "seconde_c_svt_ch1_p11_discordances_geologiques_surface_erosion_ex6",
-            "type": "mcq",
-            "prompt": "Quel phénomène marin permet en quatrième étape le dépôt de nouvelles couches sédimentaires ?",
-            "options": [
-              "Une transgression marine (la mer revient et recouvre la surface érodée)",
-              "Une régression marine définitive",
-              "La congélation des eaux",
-              "Un courant d'air marin"
-            ],
+            "type": "fill_words",
+            "prompt": "Le retour de la mer, qui recouvre la surface érodée et y dépose de nouvelles couches, s’appelle une ___ marine.",
+            "options": ["transgression","régression","érosion"],
             "correctAnswerIndex": 0,
             "explanation": "La remontée des eaux marines ou l'affaissement du bassin permet à la sédimentation de reprendre pacifiquement à l'horizontale."
           }
@@ -3842,16 +3517,11 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
           "keyRule": "Discordance = contact anormal où des couches neuves horizontales reposent sur un socle ancien plissé et raboté par l'érosion. Témoin d'un cycle orogénique complet.",
           "exercise": {
             "id": "seconde_c_svt_ch1_p11_discordances_geologiques_surface_erosion_ex7",
-            "type": "mcq",
-            "prompt": "Quelle roche conglomératique trouve-t-on très souvent déposée directement sur la surface de discordance ?",
-            "options": [
-              "Un conglomérat de base (poudingue ou brèche sédimentaire à galets)",
-              "Du sel fin",
-              "Du pétrole liquide",
-              "Du basalte vacuolaire"
-            ],
+            "type": "true_false",
+            "prompt": "On trouve souvent un conglomérat de base (poudingue à galets) déposé directement sur une surface de discordance.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "Les galets arrachés à l'ancien socle par les vagues de la mer qui avance sont cimentés pour former le conglomérat de base."
+            "explanation": "Vrai : ces galets proviennent de l’érosion du relief ancien, au moment où la mer revient."
           }
         },
         {
@@ -3911,14 +3581,9 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_c_svt_ch1_p12_discordances_ivoiriennes_histoire_geologique_ex1",
-          "type": "mcq",
-          "prompt": "Dans quelle localité géologique célèbre de Côte d'Ivoire affleure la discordance de base du Tarkwaïen ?",
-          "options": [
-            "À Kokumbo (dans la région de Toumodi au Centre)",
-            "À San-Pédro",
-            "À Korhogo",
-            "À Grand-Bassam"
-          ],
+          "type": "fill_words",
+          "prompt": "La discordance de base du Tarkwaïen affleure à ___, dans la région de Toumodi.",
+          "options": ["Kokumbo","Korhogo","San-Pédro"],
           "correctAnswerIndex": 0,
           "explanation": "Kokumbo est le site de référence national où l'on observe les conglomérats tarkwaïens reposant en discordance sur le Birrimien."
         },
@@ -3937,14 +3602,9 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch1_p12_discordances_ivoiriennes_histoire_geologique_ex3",
-          "type": "mcq",
-          "prompt": "Comment nomme-t-on la seconde discordance géologique majeure observée dans l'Est ivoirien ?",
-          "options": [
-            "La discordance Abronienne (dans la région de Bondoukou et Bouna)",
-            "La discordance de Danané",
-            "La discordance de Sassandra",
-            "La discordance de Fresco"
-          ],
+          "type": "fill_words",
+          "prompt": "La seconde discordance majeure de l’Est ivoirien (région de Bondoukou et Bouna) est la discordance ___.",
+          "options": ["Abronienne","de Fresco","de Danané"],
           "correctAnswerIndex": 0,
           "explanation": "La discordance Abronienne marque la superposition de séries sédimentaires anciennes sur le socle granito-gneissique de l'Est."
         },
@@ -3963,16 +3623,11 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch1_p12_discordances_ivoiriennes_histoire_geologique_ex5",
-          "type": "mcq",
-          "prompt": "Dans quel ordre chronologique exact se sont mis en place les trois grands ensembles géologiques ivoiriens ?",
-          "options": [
-            "1. Domaine Archéen -> 2. Domaine Protérozoïque -> 3. Bassin sédimentaire côtier",
-            "1. Bassin côtier -> 2. Archéen -> 3. Protérozoïque",
-            "1. Protérozoïque -> 2. Bassin côtier -> 3. Archéen",
-            "Tous les trois se sont formés en même temps"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "L'Archéen s'est formé il y a plus de 2,5 milliards d'années, suivi du Protérozoïque (2,5 à 0,54 Ga), et enfin du bassin côtier (0,135 Ga)."
+          "type": "true_false",
+          "prompt": "Le bassin sédimentaire côtier est le plus ancien des trois grands ensembles géologiques ivoiriens.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : l’ordre est le domaine archéen, puis le domaine protérozoïque, puis le bassin sédimentaire côtier, le plus récent."
         },
         {
           "id": "seconde_c_svt_ch1_p12_discordances_ivoiriennes_histoire_geologique_ex6",
@@ -4030,14 +3685,9 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
           "keyRule": "Discordance de Kokumbo = Tarkwaïen sur Birrimien plissé (au Centre). Discordance Abronienne = Est (Bondoukou). Histoire géologique = Archéen -> Protérozoïque -> Bassin côtier.",
           "exercise": {
             "id": "seconde_c_svt_ch1_p12_discordances_ivoiriennes_histoire_geologique_ex1",
-            "type": "mcq",
-            "prompt": "Dans quelle localité géologique célèbre de Côte d'Ivoire affleure la discordance de base du Tarkwaïen ?",
-            "options": [
-              "À Kokumbo (dans la région de Toumodi au Centre)",
-              "À San-Pédro",
-              "À Korhogo",
-              "À Grand-Bassam"
-            ],
+            "type": "fill_words",
+            "prompt": "La discordance de base du Tarkwaïen affleure à ___, dans la région de Toumodi.",
+            "options": ["Kokumbo","Korhogo","San-Pédro"],
             "correctAnswerIndex": 0,
             "explanation": "Kokumbo est le site de référence national où l'on observe les conglomérats tarkwaïens reposant en discordance sur le Birrimien."
           }
@@ -4084,14 +3734,9 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
           "keyRule": "Discordance de Kokumbo = Tarkwaïen sur Birrimien plissé (au Centre). Discordance Abronienne = Est (Bondoukou). Histoire géologique = Archéen -> Protérozoïque -> Bassin côtier.",
           "exercise": {
             "id": "seconde_c_svt_ch1_p12_discordances_ivoiriennes_histoire_geologique_ex3",
-            "type": "mcq",
-            "prompt": "Comment nomme-t-on la seconde discordance géologique majeure observée dans l'Est ivoirien ?",
-            "options": [
-              "La discordance Abronienne (dans la région de Bondoukou et Bouna)",
-              "La discordance de Danané",
-              "La discordance de Sassandra",
-              "La discordance de Fresco"
-            ],
+            "type": "fill_words",
+            "prompt": "La seconde discordance majeure de l’Est ivoirien (région de Bondoukou et Bouna) est la discordance ___.",
+            "options": ["Abronienne","de Fresco","de Danané"],
             "correctAnswerIndex": 0,
             "explanation": "La discordance Abronienne marque la superposition de séries sédimentaires anciennes sur le socle granito-gneissique de l'Est."
           }
@@ -4138,16 +3783,11 @@ export const svt2deCStructureGeologiqueChapter: CurriculumChapter = {
           "keyRule": "Discordance de Kokumbo = Tarkwaïen sur Birrimien plissé (au Centre). Discordance Abronienne = Est (Bondoukou). Histoire géologique = Archéen -> Protérozoïque -> Bassin côtier.",
           "exercise": {
             "id": "seconde_c_svt_ch1_p12_discordances_ivoiriennes_histoire_geologique_ex5",
-            "type": "mcq",
-            "prompt": "Dans quel ordre chronologique exact se sont mis en place les trois grands ensembles géologiques ivoiriens ?",
-            "options": [
-              "1. Domaine Archéen -> 2. Domaine Protérozoïque -> 3. Bassin sédimentaire côtier",
-              "1. Bassin côtier -> 2. Archéen -> 3. Protérozoïque",
-              "1. Protérozoïque -> 2. Bassin côtier -> 3. Archéen",
-              "Tous les trois se sont formés en même temps"
-            ],
-            "correctAnswerIndex": 0,
-            "explanation": "L'Archéen s'est formé il y a plus de 2,5 milliards d'années, suivi du Protérozoïque (2,5 à 0,54 Ga), et enfin du bassin côtier (0,135 Ga)."
+            "type": "true_false",
+            "prompt": "Le bassin sédimentaire côtier est le plus ancien des trois grands ensembles géologiques ivoiriens.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : l’ordre est le domaine archéen, puis le domaine protérozoïque, puis le bassin sédimentaire côtier, le plus récent."
           }
         },
         {
@@ -4291,29 +3931,19 @@ export const svt2deCAlterationRochesMagmatiquesChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch2_p1_ex2",
-          "type": "mcq",
-          "prompt": "Quel minéral constitutif du granite sain est chimiquement inaltérable par l'eau et donne naissance aux grains de sable ?",
-          "options": [
-            "Le quartz",
-            "Le feldspath potassique",
-            "Le mica blanc",
-            "La biotite (mica noir)"
-          ],
+          "type": "fill_words",
+          "prompt": "Le ___, minéral du granite inaltérable par l’eau, donne naissance aux grains de sable.",
+          "options": ["quartz","feldspath","mica noir"],
           "correctAnswerIndex": 0,
           "explanation": "Le quartz (silice pure SiO₂) est un minéral extrêmement résistant qui ne subit aucune décomposition chimique à l'eau et forme les grains de sable."
         },
         {
           "id": "seconde_c_svt_ch2_p1_ex3",
-          "type": "mcq",
-          "prompt": "En quel nouveau minéral se transforment principalement les feldspaths du granite sous l'action de l'eau acidifiée ?",
-          "options": [
-            "En argile (kaolinite)",
-            "En quartz",
-            "En calcite",
-            "En gypse"
-          ],
+          "type": "true_false",
+          "prompt": "Sous l’action de l’eau acidifiée, les feldspaths du granite se transforment principalement en argile (kaolinite).",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "L'altération des feldspaths détruit leur réseau cristallin pour produire des minéraux argileux néoformés, en particulier la kaolinite."
+          "explanation": "Vrai : c’est l’hydrolyse des feldspaths ; le quartz, lui, reste intact."
         },
         {
           "id": "seconde_c_svt_ch2_p1_ex4",
@@ -4330,14 +3960,9 @@ export const svt2deCAlterationRochesMagmatiquesChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch2_p1_ex5",
-          "type": "mcq",
-          "prompt": "Comment appelle-t-on la roche meuble et friable issue de la décomposition complète d'un massif granitique ?",
-          "options": [
-            "L'arène granitique",
-            "La bauxite",
-            "Le basalte",
-            "Le marbre"
-          ],
+          "type": "fill_words",
+          "prompt": "La roche meuble issue de la décomposition complète d’un massif granitique s’appelle l’___ granitique.",
+          "options": ["arène","andésite","obsidienne"],
           "correctAnswerIndex": 0,
           "explanation": "L'arène granitique est le mélange meuble constitué de grains de quartz résiduels, d'argiles et d'oxydes issu de la désagrégation du granite."
         },
@@ -4440,14 +4065,9 @@ export const svt2deCAlterationRochesMagmatiquesChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch2_p2_ex3",
-          "type": "mcq",
-          "prompt": "Quelle première étape physique précède la destruction chimique proprement dite du feldspath ?",
-          "options": [
-            "L'hydratation (absorption d'eau et gonflement superficiel)",
-            "La fossilisation",
-            "La recristallisation métamorphique",
-            "La fusion magmatique"
-          ],
+          "type": "fill_words",
+          "prompt": "La première étape de l’altération du feldspath est l’___ : il absorbe de l’eau et gonfle en surface.",
+          "options": ["hydratation","oxydation","évaporation"],
           "correctAnswerIndex": 0,
           "explanation": "Avant l'hydrolyse, le feldspath potassique absorbe de l'eau au niveau de ses micropores et se gonfle légèrement : c'est le phénomène d'hydratation."
         },
@@ -4466,16 +4086,11 @@ export const svt2deCAlterationRochesMagmatiquesChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch2_p2_ex5",
-          "type": "mcq",
-          "prompt": "D'où proviennent principalement les ions H⁺ qui attaquent le feldspath dans la nature ?",
-          "options": [
-            "De l'ionisation de l'acide carbonique H₂CO₃ formé par la dissolution du CO₂ dans l'eau de pluie",
-            "D'acide sulfurique industriel uniquement",
-            "De la décomposition directe des grains de quartz",
-            "De la transpiration des racines sans apport d'eau"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "L'eau de pluie dissout le CO₂ atmosphérique et du sol, formant l'acide carbonique qui se dissocie selon H₂CO₃ ⇌ H⁺ + HCO₃⁻, fournissant les protons H⁺ nécessaires à l'hydrolyse."
+          "type": "true_false",
+          "prompt": "Les ions H⁺ qui attaquent le feldspath proviennent surtout de la décomposition des grains de quartz.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : ils viennent de l’acide carbonique (H₂CO₃), formé par la dissolution du CO₂ dans l’eau de pluie."
         },
         {
           "id": "seconde_c_svt_ch2_p2_ex6",
@@ -4505,14 +4120,9 @@ export const svt2deCAlterationRochesMagmatiquesChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch2_p2_ex8",
-          "type": "mcq",
-          "prompt": "Quel type de climat terrestre favorise le plus intensément l'altération chimique des roches magmatiques ?",
-          "options": [
-            "Un climat chaud et humide (tropical ou équatorial avec fortes pluies)",
-            "Un climat polaire très froid et sec",
-            "Un climat désertique aride sans aucune pluie",
-            "Un climat de haute altitude sans atmosphère"
-          ],
+          "type": "fill_words",
+          "prompt": "Un climat chaud et ___ favorise le plus l’altération chimique des roches magmatiques.",
+          "options": ["humide","sec","froid"],
           "correctAnswerIndex": 0,
           "explanation": "L'altération chimique nécessite de l'eau liquide abondante et est grandement accélérée par la chaleur : les climats tropicaux humides chauds (comme en Côte d'Ivoire) sont les plus propices."
         }
@@ -4580,40 +4190,25 @@ export const svt2deCFormationRochesSedimentairesChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch3_p1_ex2",
-          "type": "mcq",
-          "prompt": "Parmi les roches suivantes, laquelle est une roche sédimentaire consolidée d'origine détritique ?",
-          "options": [
-            "Le grès",
-            "Le sable meuble",
-            "Le basalte",
-            "Le granite"
-          ],
+          "type": "fill_words",
+          "prompt": "Le ___ est une roche sédimentaire détritique consolidée.",
+          "options": ["grès","basalte","granite"],
           "correctAnswerIndex": 0,
           "explanation": "Le grès est une roche sédimentaire détritique consolidée, formée par la cimentation de grains de sable quartzeux au cours de la diagénèse."
         },
         {
           "id": "seconde_c_svt_ch3_p1_ex3",
-          "type": "mcq",
-          "prompt": "Lors d'un granoclassement vertical dans une colonne d'eau au repos, quel élément se dépose au fond en premier ?",
-          "options": [
-            "Les graviers (éléments les plus volumineux et les plus lourds)",
-            "Les argiles microscopiques",
-            "Les colloïdes humiques en suspension",
-            "Les débris végétaux légers"
-          ],
+          "type": "true_false",
+          "prompt": "Lors d’un granoclassement dans une eau au repos, les graviers, plus lourds, se déposent au fond en premier.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Sous l'effet de la pesanteur, les particules de plus forte masse et de plus grand diamètre (les graviers) tombent en premier et se concentrent à la base du dépôt."
+          "explanation": "Vrai : viennent ensuite les sables, puis les limons, et enfin les argiles, les plus fines."
         },
         {
           "id": "seconde_c_svt_ch3_p1_ex4",
-          "type": "mcq",
-          "prompt": "Comment se nomme la zone géographique affaissée où s'accumulent les produits d'altération transportés par les eaux ?",
-          "options": [
-            "Un bassin sédimentaire",
-            "Une dorsale océanique",
-            "Un cratère météoritique",
-            "Une faille transformante"
-          ],
+          "type": "fill_words",
+          "prompt": "La zone affaissée où s’accumulent les produits d’altération transportés par les eaux s’appelle un bassin ___.",
+          "options": ["sédimentaire","volcanique","magmatique"],
           "correctAnswerIndex": 0,
           "explanation": "Un bassin sédimentaire est une dépression de la croûte continentale ou océanique dans laquelle les sédiments s'accumulent en couches successives."
         },
@@ -4716,14 +4311,9 @@ export const svt2deCFormationRochesSedimentairesChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch3_p2_ex2",
-          "type": "mcq",
-          "prompt": "Quel est le facteur moteur principal qui provoque le tassement et le rapprochement des grains de sédiments ?",
-          "options": [
-            "La pression lithostatique exercée par le poids des couches de sédiments sus-jacentes",
-            "L'attraction de la Lune lors des grandes marées",
-            "L'acidité des pluies de surface",
-            "La vitesse du vent atmosphérique"
-          ],
+          "type": "fill_words",
+          "prompt": "Le tassement des grains de sédiments est surtout dû à la pression ___, exercée par le poids des couches situées au-dessus.",
+          "options": ["lithostatique","atmosphérique","osmotique"],
           "correctAnswerIndex": 0,
           "explanation": "L'accumulation continue de nouveaux sédiments au-dessus exerce une pression verticale croissante qui tasse et compresse les strates profondes."
         },
@@ -4755,14 +4345,9 @@ export const svt2deCFormationRochesSedimentairesChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch3_p2_ex5",
-          "type": "mcq",
-          "prompt": "Comment appelle-t-on les couches horizontales superposées bien visibles dans une carrière de roche sédimentaire ?",
-          "options": [
-            "Des strates",
-            "Des batholites",
-            "Des filons magmatiques",
-            "Des moraines"
-          ],
+          "type": "fill_words",
+          "prompt": "Les couches horizontales superposées visibles dans une carrière de roche sédimentaire s’appellent des ___.",
+          "options": ["strates","filons","moraines"],
           "correctAnswerIndex": 0,
           "explanation": "Les strates sont les couches élémentaires superposées de sédiments successifs, séparées par des joints de stratification."
         },
@@ -4781,16 +4366,11 @@ export const svt2deCFormationRochesSedimentairesChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch3_p2_ex7",
-          "type": "mcq",
-          "prompt": "Si la cimentation n'a pas lieu après le dépôt et la déshydratation, sous quel état reste la roche sédimentaire ?",
-          "options": [
-            "À l'état meuble (comme le sable d'une dune ou d'une plage)",
-            "À l'état gazeux sous forme de méthane",
-            "À l'état d'un magma volcanique",
-            "À l'état d'un diamant pur"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "Sans cimentation pour souder les grains entre eux, les sédiments restent libres et constituent une roche meuble (ex: sable meuble)."
+          "type": "true_false",
+          "prompt": "Sans cimentation, une roche sédimentaire devient quand même dure et consolidée.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : sans cimentation, elle reste meuble, comme le sable d’une dune ou d’une plage."
         },
         {
           "id": "seconde_c_svt_ch3_p2_ex8",
@@ -4854,27 +4434,17 @@ export const svt2deCFormationRochesMetamorphiquesChapter: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_c_svt_ch4_p1_ex1",
-          "type": "mcq",
-          "prompt": "Quelle condition physique obligatoire caractérise le phénomène de métamorphisme ?",
-          "options": [
-            "La transformation des roches s'effectue obligatoirement à l'état solide sans fusion",
-            "La roche doit fondre complètement en lave liquide",
-            "La roche doit être dissoute dans une nappe d'eau acide",
-            "La roche doit être pulvérisée en poussière par le vent"
-          ],
+          "type": "true_false",
+          "prompt": "Lors du métamorphisme, la roche se transforme à l’état solide, sans fondre.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Par définition géologique, le métamorphisme est une transformation minéralogique et structurale d'une roche à l'état rigoureusement solide sous l'action de la chaleur et de la pression."
+          "explanation": "Vrai : si la roche fond, on passe à l’anatexie et au magmatisme."
         },
         {
           "id": "seconde_c_svt_ch4_p1_ex2",
-          "type": "mcq",
-          "prompt": "Quelle est la structure caractéristique du schiste qui lui permet de se débiter en plaquettes parallèles ?",
-          "options": [
-            "La schistosité",
-            "Le rubanement",
-            "La texture grenue",
-            "La texture microlitique"
-          ],
+          "type": "fill_words",
+          "prompt": "Le schiste se débite en plaquettes parallèles grâce à sa ___.",
+          "options": ["schistosité","porosité","stratification"],
           "correctAnswerIndex": 0,
           "explanation": "La schistosité est la disposition des minéraux en feuillets parallèles très rapprochés, conférant à la roche la propriété de se cliver en plaques fines."
         },
@@ -4932,14 +4502,9 @@ export const svt2deCFormationRochesMetamorphiquesChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch4_p1_ex7",
-          "type": "mcq",
-          "prompt": "Quelle roche métamorphique obtient-on par métamorphisme d'un calcaire sédimentaire pur ?",
-          "options": [
-            "Le marbre",
-            "Le quartzite",
-            "Le basalte",
-            "Le grès"
-          ],
+          "type": "fill_words",
+          "prompt": "Le métamorphisme d’un calcaire pur donne le ___.",
+          "options": ["marbre","quartzite","basalte"],
           "correctAnswerIndex": 0,
           "explanation": "Le calcaire (CaCO₃) soumis à la pression et à la température recristallise pour former une roche métamorphique cristalline dure : le marbre."
         },
@@ -5004,29 +4569,19 @@ export const svt2deCFormationRochesMetamorphiquesChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch4_p2_ex2",
-          "type": "mcq",
-          "prompt": "Dans quelle gamme de température se forme le gneiss lors d'un métamorphisme régional poussé ?",
-          "options": [
-            "Entre 500 °C et 700 °C",
-            "Entre 50 °C et 100 °C",
-            "À plus de 1 500 °C",
-            "À moins de 0 °C"
-          ],
+          "type": "fill_words",
+          "prompt": "Lors d’un métamorphisme régional poussé, le gneiss se forme entre ___.",
+          "options": ["500 et 700 °C","50 et 100 °C","1 500 et 2 000 °C"],
           "correctAnswerIndex": 0,
           "explanation": "Le gneiss est une roche de métamorphisme de haut degré (catazone) qui se forme entre 500 °C et 700 °C à des profondeurs de 4 000 à 7 000 m."
         },
         {
           "id": "seconde_c_svt_ch4_p2_ex3",
-          "type": "mcq",
-          "prompt": "Que se passe-t-il lorsque la température d'un gneiss enfoui en profondeur atteint environ 740 °C en présence d'eau ?",
-          "options": [
-            "La roche commence à fondre partiellement : c'est le début de l'anatexie et la formation des migmatites",
-            "La roche gèle instantanément sous forme de glace",
-            "La roche s'évapore dans le manteau terrestre",
-            "La roche redevient de l'argile sédimentaire"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "À partir de 740 °C (sous forte pression et en présence d'eau), les minéraux du gneiss commencent à fondre : ce début de fusion partielle produit les migmatites."
+          "type": "true_false",
+          "prompt": "Vers 740 °C, en présence d’eau, un gneiss enfoui reste totalement solide.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : il commence à fondre partiellement ; c’est le début de l’anatexie et de la formation des migmatites."
         },
         {
           "id": "seconde_c_svt_ch4_p2_ex4",
@@ -5056,14 +4611,9 @@ export const svt2deCFormationRochesMetamorphiquesChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch4_p2_ex6",
-          "type": "mcq",
-          "prompt": "Quel minéral rouge foncé très dur apparaît fréquemment dans les micaschistes et les gneiss lors d'un métamorphisme moyen à fort ?",
-          "options": [
-            "Le grenat",
-            "Le sel gemme",
-            "Le gypse",
-            "La craie"
-          ],
+          "type": "fill_words",
+          "prompt": "Le ___, minéral rouge foncé très dur, apparaît souvent dans les micaschistes et les gneiss.",
+          "options": ["grenat","gypse","sel gemme"],
           "correctAnswerIndex": 0,
           "explanation": "Le grenat est un nésosilicate caractéristique des roches de métamorphisme moyen à intense (micaschistes à grenat et gneiss)."
         },
@@ -5154,27 +4704,17 @@ export const svt2deCDevenirRochesMetamorphiquesChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch5_p1_ex2",
-          "type": "mcq",
-          "prompt": "Quel produit d'altération meuble obtient-on spécifiquement à partir de la dégradation superficielle d'un schiste ?",
-          "options": [
-            "De l'argile",
-            "Du sable pur de quartz",
-            "Du calcaire dur",
-            "Du basalte"
-          ],
+          "type": "fill_words",
+          "prompt": "L’altération superficielle d’un schiste donne surtout de l’___.",
+          "options": ["argile","ambre","andésite"],
           "correctAnswerIndex": 0,
           "explanation": "Le schiste, riche en séricite et minéraux argileux d'origine, s'altère en surface pour redonner des argiles."
         },
         {
           "id": "seconde_c_svt_ch5_p1_ex3",
-          "type": "mcq",
-          "prompt": "Comment appelle-t-on l'ensemble des roches meubles et résiduelles formées à la surface par l'altération des roches métamorphiques ?",
-          "options": [
-            "Les altérites",
-            "Les granitoïdes",
-            "Les fentes de tension",
-            "Les évaporites"
-          ],
+          "type": "fill_words",
+          "prompt": "Les roches meubles formées en surface par l’altération des roches métamorphiques s’appellent les ___.",
+          "options": ["altérites","évaporites","granitoïdes"],
           "correctAnswerIndex": 0,
           "explanation": "Le terme 'altérites' désigne l'ensemble des matériaux meubles résiduels issus de l'altération des roches à l'affleurement."
         },
@@ -5232,16 +4772,11 @@ export const svt2deCDevenirRochesMetamorphiquesChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch5_p1_ex8",
-          "type": "mcq",
-          "prompt": "Quelle est la condition indispensable pour que la fusion anatectique des gneiss démarre dès 740 °C en profondeur ?",
-          "options": [
-            "La présence d'eau interstitielle sous de fortes pressions",
-            "L'absence totale d'oxygène dans l'air",
-            "La présence de fossiles marins dans la roche",
-            "L'obscurité totale des profondeurs"
-          ],
+          "type": "true_false",
+          "prompt": "En profondeur, la fusion des gneiss peut démarrer dès 740 °C grâce à la présence d’eau sous forte pression.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "La présence d'eau fluide sous forte pression joue un rôle de fondant déterminant qui abaisse le point de fusion des silicates à 740 °C."
+          "explanation": "Vrai : l’eau abaisse la température de fusion des roches."
         }
       ]
     },
@@ -5278,14 +4813,9 @@ export const svt2deCDevenirRochesMetamorphiquesChapter: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_c_svt_ch5_p2_ex1",
-          "type": "mcq",
-          "prompt": "Quel processus permet le passage direct d'un magma liquide à une roche magmatique solide ?",
-          "options": [
-            "La cristallisation (ou solidification par refroidissement)",
-            "La diagénèse",
-            "La sédimentation",
-            "L'érosion fluviale"
-          ],
+          "type": "fill_words",
+          "prompt": "Le passage d’un magma liquide à une roche magmatique solide s’appelle la ___.",
+          "options": ["cristallisation","diagénèse","sédimentation"],
           "correctAnswerIndex": 0,
           "explanation": "La cristallisation est la solidification du magma fondu lors de sa baisse de température, produisant des roches magmatiques."
         },
@@ -5330,29 +4860,19 @@ export const svt2deCDevenirRochesMetamorphiquesChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch5_p2_ex5",
-          "type": "mcq",
-          "prompt": "Quel phénomène marque la transition ultime entre le métamorphisme et le magmatisme à très haute température ?",
-          "options": [
-            "L'anatexie (fusion partielle des roches métamorphiques produisant du magma)",
-            "La compaction par expulsion d'eau",
-            "La fossilisation d'algues calcaires",
-            "L'apparition de fissures de stratification"
-          ],
+          "type": "fill_words",
+          "prompt": "La fusion partielle des roches métamorphiques, qui produit du magma, s’appelle l’___.",
+          "options": ["anatexie","érosion","altération"],
           "correctAnswerIndex": 0,
           "explanation": "L'anatexie est le passage de l'état solide (métamorphisme) à l'état liquide fondu (magma), fermant la boucle du cycle des roches."
         },
         {
           "id": "seconde_c_svt_ch5_p2_ex6",
-          "type": "mcq",
-          "prompt": "Pourquoi dit-on que les roches de la Terre ne sont pas éternelles ?",
-          "options": [
-            "Parce qu'à l'échelle des temps géologiques, elles sont perpétuellement détruites, transformées et recyclées dans le cycle des roches",
-            "Parce qu'elles disparaissent dans l'espace sous l'effet de la gravitation",
-            "Parce que les plantes consument toutes les pierres en quelques années",
-            "Parce que la tectonique des plaques s'est définitivement arrêtée"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "La Terre est géologiquement active : la matière minérale circule en permanence entre fusion, cristallisation, érosion, sédimentation et métamorphisme."
+          "type": "true_false",
+          "prompt": "Les roches de la Terre sont éternelles : une fois formées, elles ne changent plus.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : à l’échelle des temps géologiques, elles sont sans cesse détruites, transformées et recyclées dans le cycle des roches."
         },
         {
           "id": "seconde_c_svt_ch5_p2_ex7",
@@ -5448,16 +4968,11 @@ export const svt2deCRelationsEtresVivantsChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch6_p1_ex2",
-          "type": "mcq",
-          "prompt": "Que signifie conventionnellement la flèche orientée A → B dans la représentation d'une chaîne alimentaire ?",
-          "options": [
-            "A est mangé par B",
-            "A mange B",
-            "A et B coopèrent pacifiquement",
-            "A fournit de l'énergie solaire à B"
-          ],
+          "type": "true_false",
+          "prompt": "Dans une chaîne alimentaire, la flèche A → B signifie « A est mangé par B ».",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Par convention internationale en écologie, la flèche A → B signifie 'A est mangé par B' et indique le sens du transfert de matière et d'énergie."
+          "explanation": "Vrai : la flèche indique le sens du transfert de matière, de l’aliment vers le consommateur."
         },
         {
           "id": "seconde_c_svt_ch6_p1_ex3",
@@ -5513,27 +5028,17 @@ export const svt2deCRelationsEtresVivantsChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch6_p1_ex7",
-          "type": "mcq",
-          "prompt": "Qu'appelle-t-on un réseau trophique par rapport à une chaîne alimentaire simple ?",
-          "options": [
-            "Un ensemble de plusieurs chaînes alimentaires interconnectées partageant des maillons communs",
-            "Une chaîne alimentaire dans laquelle il n'y a aucun carnivore",
-            "Une chaîne alimentaire sous-marine uniquement",
-            "Un regroupement d'arbres d'une même plantation"
-          ],
+          "type": "fill_words",
+          "prompt": "Un ensemble de plusieurs chaînes alimentaires reliées entre elles s’appelle un réseau ___.",
+          "options": ["trophique","hydrographique","nerveux"],
           "correctAnswerIndex": 0,
           "explanation": "Un réseau trophique est le maillage complexe résultant de l'entrecroisement de toutes les chaînes alimentaires d'un même écosystème."
         },
         {
           "id": "seconde_c_svt_ch6_p1_ex8",
-          "type": "mcq",
-          "prompt": "Si un écosystème compte 10 000 producteurs, 1 000 herbivores et 100 rapaces, comment s'appelle le graphique représentant ces effectifs par étage ?",
-          "options": [
-            "La pyramide des nombres",
-            "La pyramide des âges",
-            "Le diagramme ombrothermique",
-            "L'arbre phylogénétique"
-          ],
+          "type": "fill_words",
+          "prompt": "Le graphique qui représente, étage par étage, les effectifs des producteurs, des herbivores et des rapaces s’appelle la pyramide des ___.",
+          "options": ["nombres","âges","températures"],
           "correctAnswerIndex": 0,
           "explanation": "La pyramide des nombres représente le nombre total d'individus recensés à chaque niveau trophique d'un écosystème."
         }
@@ -5585,27 +5090,17 @@ export const svt2deCRelationsEtresVivantsChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch6_p2_ex2",
-          "type": "mcq",
-          "prompt": "Quel est le rôle biologique exclusif du couple royal (roi et reine) au sein d'une termitière ?",
-          "options": [
-            "Assurer la reproduction en produisant des œufs",
-            "Bâtir les murs extérieurs en terre mâchée",
-            "Défendre l'entrée contre les attaques de fourmis",
-            "Rechercher le bois mort dans la forêt"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "Le roi et la reine ont pour unique fonction la reproduction de la colonie (la reine peut pondre plusieurs dizaines de milliers d'œufs par jour)."
+          "type": "true_false",
+          "prompt": "Dans une termitière, le couple royal construit les murs et défend l’entrée.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : le rôle exclusif du roi et de la reine est la reproduction ; la construction revient aux ouvriers et la défense aux soldats."
         },
         {
           "id": "seconde_c_svt_ch6_p2_ex3",
-          "type": "mcq",
-          "prompt": "Comment se nomme le mode de transfert de nourriture prédigérée de bouche à bouche très fréquent chez les insectes sociaux comme les termites ?",
-          "options": [
-            "La trophallaxie",
-            "La photosynthèse",
-            "L'osmose",
-            "La phagocytose"
-          ],
+          "type": "fill_words",
+          "prompt": "Le transfert de nourriture prédigérée de bouche à bouche chez les termites s’appelle la ___.",
+          "options": ["trophallaxie","phagocytose","photosynthèse"],
           "correctAnswerIndex": 0,
           "explanation": "La trophallaxie est l'échange réciproque de nourriture liquide par régurgitation de bouche à bouche entre individus d'une même colonie."
         },
@@ -5624,14 +5119,9 @@ export const svt2deCRelationsEtresVivantsChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch6_p2_ex5",
-          "type": "mcq",
-          "prompt": "Comment appelle-t-on les substances chimiques odorantes émises par un animal qui modifient le comportement de ses congénères ?",
-          "options": [
-            "Les phéromones",
-            "Les anticorps",
-            "Les vitamines",
-            "Les enzymes"
-          ],
+          "type": "fill_words",
+          "prompt": "Les substances odorantes émises par un animal, qui modifient le comportement de ses congénères, sont les ___.",
+          "options": ["phéromones","anticorps","vitamines"],
           "correctAnswerIndex": 0,
           "explanation": "Les phéromones sont des signaux chimiques volatils ou solubles servant de moyen de communication intraspécifique (alarme, attraction sexuelle, marquage de piste)."
         },
@@ -5724,27 +5214,17 @@ export const svt2deCChangementClimatiqueChapter: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_c_svt_ch7_p1_ex1",
-          "type": "mcq",
-          "prompt": "Que serait la température moyenne à la surface de la Terre en l'absence totale d'effet de serre naturel ?",
-          "options": [
-            "Environ −20 °C (la Terre serait un désert de glace inhabitable)",
-            "+15 °C",
-            "+50 °C",
-            "0 °C exactement"
-          ],
+          "type": "true_false",
+          "prompt": "Sans effet de serre naturel, la température moyenne à la surface de la Terre serait d’environ −20 °C.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Sans l'effet de serre naturel assuré par la vapeur d'eau et le CO₂, la Terre renverrait toute sa chaleur vers l'espace et sa température moyenne chuterait à environ −20 °C."
+          "explanation": "Vrai : grâce à l’effet de serre naturel, elle est aujourd’hui d’environ +15 °C."
         },
         {
           "id": "seconde_c_svt_ch7_p1_ex2",
-          "type": "mcq",
-          "prompt": "Quel type de rayonnement émis par la Terre réchauffée est piégé par les gaz à effet de serre ?",
-          "options": [
-            "Le rayonnement infrarouge thermique",
-            "Le rayonnement ultraviolet",
-            "Les rayons X cosmiques",
-            "La lumière visible bleue"
-          ],
+          "type": "fill_words",
+          "prompt": "Les gaz à effet de serre piègent le rayonnement ___ émis par la Terre réchauffée.",
+          "options": ["infrarouge","ultraviolet","gamma"],
           "correctAnswerIndex": 0,
           "explanation": "La Terre absorbe l'énergie solaire et réémet de l'énergie sous forme de rayonnement infrarouge de grande longueur d'onde, qui est absorbé et renvoyé par les molécules de GES."
         },
@@ -5789,14 +5269,9 @@ export const svt2deCChangementClimatiqueChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch7_p1_ex6",
-          "type": "mcq",
-          "prompt": "Quel gaz synthétique utilisé autrefois dans les aérosols et réfrigérateurs détruit la couche d'ozone protectrice ?",
-          "options": [
-            "Les chlorofluorocarbures (CFC)",
-            "Le dioxyde de silicium",
-            "L'hélium",
-            "L'acide chlorhydrique pur"
-          ],
+          "type": "fill_words",
+          "prompt": "Les ___, utilisés autrefois dans les aérosols et les réfrigérateurs, détruisent la couche d’ozone.",
+          "options": ["CFC","sels minéraux","silicates"],
           "correctAnswerIndex": 0,
           "explanation": "Les CFC libèrent dans la stratosphère des atomes de chlore qui catalysent la destruction cyclique des molécules d'ozone (O₃)."
         },
@@ -5875,27 +5350,17 @@ export const svt2deCChangementClimatiqueChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch7_p2_ex2",
-          "type": "mcq",
-          "prompt": "Quelle action sylvicole permet de reconstituer les massifs forestiers détruits et de piéger activement le dioxyde de carbone atmosphérique ?",
-          "options": [
-            "Le reboisement",
-            "L'incinération des sous-bois",
-            "L'abattage des grands arbres centenaires",
-            "Le terrassement minier à ciel ouvert"
-          ],
+          "type": "fill_words",
+          "prompt": "Le ___ reconstitue les forêts détruites et piège le dioxyde de carbone de l’atmosphère.",
+          "options": ["reboisement","défrichement","brûlis"],
           "correctAnswerIndex": 0,
           "explanation": "Le reboisement consiste à planter de nouveaux arbres dont la croissance capture activement le CO₂ de l'air par photosynthèse pour le fixer sous forme de bois."
         },
         {
           "id": "seconde_c_svt_ch7_p2_ex3",
-          "type": "mcq",
-          "prompt": "Parmi les conséquences suivantes, laquelle est un impact direct du réchauffement climatique sur les régions côtières mondiales ?",
-          "options": [
-            "L'élévation du niveau de la mer et l'inondation progressive des rivages",
-            "La baisse générale du niveau de tous les océans",
-            "La disparition totale de l'eau de mer",
-            "La formation d'une banquise permanente sous les tropiques"
-          ],
+          "type": "fill_words",
+          "prompt": "Sur les côtes, le réchauffement climatique provoque l’___ du niveau de la mer.",
+          "options": ["élévation","abaissement","assèchement"],
           "correctAnswerIndex": 0,
           "explanation": "La fonte des glaciers terrestres et la dilatation thermique de l'eau chauffée élèvent le niveau des mers, provoquant l'érosion et la submersion des côtes."
         },
@@ -5940,16 +5405,11 @@ export const svt2deCChangementClimatiqueChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_svt_ch7_p2_ex7",
-          "type": "mcq",
-          "prompt": "Quelle est l'attitude citoyenne recommandée au quotidien pour limiter son empreinte carbone individuelle ?",
-          "options": [
-            "Éviter le gaspillage d'électricité, privilégier la marche ou les transports collectifs et planter des arbres",
-            "Laisser les climatiseurs allumés fenêtres ouvertes",
-            "Brûler ses déchets plastiques dans son jardin",
-            "Utiliser systématiquement une voiture individuelle pour de très courts trajets"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "La sobriété énergétique (éteindre les appareils inutiles, transports doux, gestion propre des déchets et reboisement) réduit efficacement l'empreinte carbone personnelle."
+          "type": "true_false",
+          "prompt": "Prendre sa voiture individuelle pour de très courts trajets permet de réduire son empreinte carbone.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : il vaut mieux marcher ou prendre les transports collectifs, qui rejettent beaucoup moins de CO₂ par personne."
         },
         {
           "id": "seconde_c_svt_ch7_p2_ex8",
@@ -6014,29 +5474,19 @@ export const svt2deCOrganisationCelluleChapter: CurriculumChapter = {
       "exercises": [
         {
           "id": "svt_2c_c8_p1_q1",
-          "prompt": "Quel organite cellulaire est le siège exclusif de la photosynthèse chez les végétaux ?",
-          "options": [
-            "Le chloroplaste",
-            "La mitochondrie",
-            "Le centrosome",
-            "L'appareil de Golgi"
-          ],
+          "prompt": "Chez les végétaux, la photosynthèse se déroule dans le ___.",
+          "options": ["chloroplaste","centrosome","noyau"],
           "correctAnswerIndex": 0,
           "explanation": "Les chloroplastes renferment la chlorophylle et sont les seuls organites où se déroule la photosynthèse chez les cellules végétales autotrophes.",
-          "type": "mcq"
+          "type": "fill_words"
         },
         {
           "id": "svt_2c_c8_p1_q2",
-          "prompt": "Quel constituant cellulaire est présent spécifiquement chez la cellule animale et absent chez la cellule végétale supérieure ?",
-          "options": [
-            "Le centrosome (composé de centrioles)",
-            "L'appareil de Golgi",
-            "Le réticulum endoplasmique lisse",
-            "L'enveloppe nucléaire"
-          ],
+          "prompt": "Le centrosome est présent dans la cellule animale, mais absent de la cellule végétale supérieure.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Le centrosome (formé de deux centrioles perpendiculaires) est spécifique des cellules animales et intervient dans la formation des asters et du fuseau mitotique.",
-          "type": "mcq"
+          "explanation": "Vrai : chez la cellule végétale, ce sont des calottes polaires qui organisent le fuseau de division.",
+          "type": "true_false"
         },
         {
           "id": "svt_2c_c8_p1_q3",
@@ -6079,16 +5529,11 @@ export const svt2deCOrganisationCelluleChapter: CurriculumChapter = {
         },
         {
           "id": "svt_2c_c8_p1_q6",
-          "prompt": "Par où s'effectuent les échanges de macromolécules (comme les ARNm) entre le nucléoplasme et le cytoplasme ?",
-          "options": [
-            "Par les pores nucléaires situés sur l'enveloppe nucléaire",
-            "Par les crêtes mitochondriales",
-            "Par les thylakoïdes des chloroplastes",
-            "Par invagination directe des centrioles"
-          ],
+          "prompt": "Les ARNm passent du nucléoplasme au cytoplasme par les ___ nucléaires.",
+          "options": ["pores","crêtes","thylakoïdes"],
           "correctAnswerIndex": 0,
           "explanation": "L'enveloppe nucléaire est une double membrane percée d'orifices protéiques appelés pores nucléaires qui régulent les flux entre noyau et cytoplasme.",
-          "type": "mcq"
+          "type": "fill_words"
         },
         {
           "id": "svt_2c_c8_p1_q7",
@@ -6169,29 +5614,19 @@ export const svt2deCOrganisationCelluleChapter: CurriculumChapter = {
         },
         {
           "id": "svt_2c_c8_p2_q2",
-          "prompt": "Quelle est la formule chromosomique d'une femme normale ?",
-          "options": [
-            "2n = 44 autosomes + XX",
-            "2n = 44 autosomes + XY",
-            "n = 22 autosomes + XX",
-            "2n = 46 autosomes + XX"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "Une femme possède 22 paires d'autosomes (44 autosomes) et une paire de gonosomes identiques XX, soit 2n = 44A + XX = 46.",
-          "type": "mcq"
+          "prompt": "La formule chromosomique d’une femme normale est 2n = 44 autosomes + XY.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c’est 2n = 44 autosomes + XX ; la formule 44 + XY est celle d’un homme.",
+          "type": "true_false"
         },
         {
           "id": "svt_2c_c8_p2_q3",
-          "prompt": "Comment appelle-t-on les chromosomes qui ne participent pas à la détermination du sexe ?",
-          "options": [
-            "Les autosomes (ou chromosomes non sexuels)",
-            "Les gonosomes (ou hétérosomes)",
-            "Les centrioles",
-            "Les nucléofilaments"
-          ],
+          "prompt": "Les chromosomes qui ne participent pas à la détermination du sexe sont les ___.",
+          "options": ["autosomes","gonosomes","centrioles"],
           "correctAnswerIndex": 0,
           "explanation": "Les autosomes désignent tous les chromosomes non sexuels (les 22 premières paires chez l'humain).",
-          "type": "mcq"
+          "type": "fill_words"
         },
         {
           "id": "svt_2c_c8_p2_q4",
@@ -6247,16 +5682,11 @@ export const svt2deCOrganisationCelluleChapter: CurriculumChapter = {
         },
         {
           "id": "svt_2c_c8_p2_q8",
-          "prompt": "Chez le riz (Oryza sativa), une cellule de racine possède 2n = 24 chromosomes. Combien de chromosomes contient un grain de pollen (gamétophyte mâle haploïde) de cette même plante ?",
-          "options": [
-            "n = 12 chromosomes",
-            "n = 24 chromosomes",
-            "2n = 48 chromosomes",
-            "n = 6 chromosomes"
-          ],
+          "prompt": "Chez le riz, une cellule de racine a 2n = 24 chromosomes ; un grain de pollen, haploïde, en contient n = ___.",
+          "options": ["12","24","48","6"],
           "correctAnswerIndex": 0,
           "explanation": "Les cellules somatiques racinaires sont diploïdes (2n = 24). Les grains de pollen contiennent des cellules haploïdes possédant la moitié des chromosomes, soit n = 24 / 2 = 12.",
-          "type": "mcq"
+          "type": "fill_words"
         }
       ]
     }
@@ -6346,29 +5776,19 @@ export const svt2deCDivisionCellulaireMitoseChapter: CurriculumChapter = {
         },
         {
           "id": "svt_2c_c9_p1_q4",
-          "prompt": "Par quoi est assurée la formation des deux pôles du fuseau de division chez la cellule végétale ?",
-          "options": [
-            "Par les calottes polaires (en l'absence de centrosomes/centrioles)",
-            "Par les asters rayonnants issus des centrioles",
-            "Par les thylakoïdes des chloroplastes",
-            "Par les pores de l'enveloppe nucléaire"
-          ],
+          "prompt": "Chez la cellule végétale, sans centrosomes, les pôles du fuseau de division sont formés par les calottes ___.",
+          "options": ["polaires","nucléaires","stomatiques"],
           "correctAnswerIndex": 0,
           "explanation": "Les cellules des végétaux supérieurs ne possèdent pas de centrosome ni de centrioles ; leur fuseau mitotique s'organise à partir de calottes polaires denses.",
-          "type": "mcq"
+          "type": "fill_words"
         },
         {
           "id": "svt_2c_c9_p1_q5",
-          "prompt": "À quelle phase de la mitose l'enveloppe nucléaire et les nucléoles réapparaissent-ils ?",
-          "options": [
-            "À la télophase",
-            "À la prophase",
-            "À l'anaphase",
-            "À la métaphase"
-          ],
+          "prompt": "L’enveloppe nucléaire et les nucléoles réapparaissent à la ___.",
+          "options": ["télophase","prophase","métaphase"],
           "correctAnswerIndex": 0,
           "explanation": "En télophase, les deux lots de chromosomes se décondensent et une nouvelle enveloppe nucléaire se reforme autour de chaque noyau fils, avec réapparition des nucléoles.",
-          "type": "mcq"
+          "type": "fill_words"
         },
         {
           "id": "svt_2c_c9_p1_q6",
@@ -6398,16 +5818,11 @@ export const svt2deCDivisionCellulaireMitoseChapter: CurriculumChapter = {
         },
         {
           "id": "svt_2c_c9_p1_q8",
-          "prompt": "Lorsqu'une cellule mère humaine diploïde (2n = 46) termine sa mitose, que contiennent chacune des deux cellules filles formées ?",
-          "options": [
-            "46 chromosomes simples à 1 chromatide (2n = 46)",
-            "23 chromosomes simples (n = 23)",
-            "46 chromosomes doubles à 2 chromatides",
-            "92 chromosomes simples"
-          ],
+          "prompt": "Après la mitose d’une cellule humaine (2n = 46), chaque cellule fille contient 46 chromosomes à une chromatide.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "À la fin de la mitose, chaque cellule fille reçoit 46 chromosomes simples à 1 chromatide. La diploïdie (2n = 46) est parfaitement conservée.",
-          "type": "mcq"
+          "explanation": "Vrai : chaque chromosome a été séparé en ses deux chromatides à l’anaphase.",
+          "type": "true_false"
         }
       ]
     },
@@ -6457,16 +5872,11 @@ export const svt2deCDivisionCellulaireMitoseChapter: CurriculumChapter = {
         },
         {
           "id": "svt_2c_c9_p2_q2",
-          "prompt": "Chez les végétaux supérieurs, dans quelles zones spécialisées se déroulent les divisions cellulaires mitotiques assurant la croissance ?",
-          "options": [
-            "Dans les méristèmes situés à l'extrémité des tiges et des racines",
-            "Dans les vaisseaux de bois conducteur de sève brute",
-            "Dans les stomates des feuilles uniquement",
-            "Dans le liber de l'écorce morte"
-          ],
+          "prompt": "Chez les végétaux, les mitoses qui assurent la croissance ont lieu dans les ___, à l’extrémité des tiges et des racines.",
+          "options": ["méristèmes","stomates","vaisseaux"],
           "correctAnswerIndex": 0,
           "explanation": "Les méristèmes apicaux (caulinaires et radiculaires) sont des massifs de cellules indifférenciées douées d'une activité mitotique intense et indéfinie chez la plante.",
-          "type": "mcq"
+          "type": "fill_words"
         },
         {
           "id": "svt_2c_c9_p2_q3",
@@ -6483,29 +5893,19 @@ export const svt2deCDivisionCellulaireMitoseChapter: CurriculumChapter = {
         },
         {
           "id": "svt_2c_c9_p2_q4",
-          "prompt": "Laquelle des fonctions suivantes NE relève PAS de la mitose ?",
-          "options": [
-            "La formation directe des gamètes haploïdes (ovules et spermatozoïdes)",
-            "La cicatrisation d'une plaie cutanée",
-            "La croissance en taille et en masse de l'enfant",
-            "Le renouvellement des cellules de l'épithélium intestinal"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "La formation des gamètes haploïdes (n) à partir de cellules souches germinales fait intervenir la méiose (division réductionnelle), et non la mitose.",
-          "type": "mcq"
+          "prompt": "Les gamètes haploïdes (ovules et spermatozoïdes) sont formés directement par mitose.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : les gamètes haploïdes sont formés par la méiose ; la mitose donne des cellules qui gardent le même nombre de chromosomes.",
+          "type": "true_false"
         },
         {
           "id": "svt_2c_c9_p2_q5",
-          "prompt": "Comment appelle-t-on le processus de réparation des tissus corporels blessés permis par la prolifération mitotique des cellules voisines ?",
-          "options": [
-            "La cicatrisation",
-            "La phagocytose",
-            "La méiose réductionnelle",
-            "L'hémolyse"
-          ],
+          "prompt": "La réparation d’un tissu blessé grâce aux mitoses des cellules voisines s’appelle la ___.",
+          "options": ["cicatrisation","phagocytose","hémolyse"],
           "correctAnswerIndex": 0,
           "explanation": "La cicatrisation résulte de la multiplication active des cellules saines (fibroblastes, kératinocytes) par mitose pour combler la brèche tissulaire.",
-          "type": "mcq"
+          "type": "fill_words"
         },
         {
           "id": "svt_2c_c9_p2_q6",
@@ -6595,16 +5995,11 @@ export const svt2deCEvolutionEquipementChromosomiqueChapter: CurriculumChapter =
       "exercises": [
         {
           "id": "svt_2c_c10_p1_q1",
-          "prompt": "Quelles sont les protéines basiques autour desquelles s'enroule la molécule d'ADN pour former le nucléofilament ?",
-          "options": [
-            "Les histones",
-            "L'actine et la myosine",
-            "L'hémoglobine",
-            "Le collagène"
-          ],
+          "prompt": "L’ADN s’enroule autour de protéines basiques appelées ___ pour former le nucléofilament.",
+          "options": ["histones","hémoglobines","kératines"],
           "correctAnswerIndex": 0,
           "explanation": "Les histones sont des protéines globulaires basiques qui forment le squelette protéique autour duquel l'ADN s'enroule pour constituer les nucléosomes et le nucléofilament de 10 nm.",
-          "type": "mcq"
+          "type": "fill_words"
         },
         {
           "id": "svt_2c_c10_p1_q2",
@@ -6660,16 +6055,11 @@ export const svt2deCEvolutionEquipementChromosomiqueChapter: CurriculumChapter =
         },
         {
           "id": "svt_2c_c10_p1_q6",
-          "prompt": "Qui a établi en 1953 le modèle de la structure en double hélice de l'ADN ?",
-          "options": [
-            "James Watson et Francis Crick",
-            "Gregor Mendel et Charles Darwin",
-            "Louis Pasteur et Robert Koch",
-            "Antonie van Leeuwenhoek"
-          ],
+          "prompt": "En 1953, Watson et ___ ont établi le modèle de l’ADN en double hélice.",
+          "options": ["Crick","Mendel","Pasteur"],
           "correctAnswerIndex": 0,
           "explanation": "James Watson et Francis Crick ont proposé en 1953 le modèle en double hélice bicaténaire antiparallèle de l'ADN (prix Nobel de physiologie ou médecine en 1962).",
-          "type": "mcq"
+          "type": "fill_words"
         },
         {
           "id": "svt_2c_c10_p1_q7",
@@ -6686,16 +6076,11 @@ export const svt2deCEvolutionEquipementChromosomiqueChapter: CurriculumChapter =
         },
         {
           "id": "svt_2c_c10_p1_q8",
-          "prompt": "Un échantillon d'ADN double brin renferme 35 % de Cytosine. Quel est le pourcentage d'Adénine dans cet échantillon ?",
-          "options": [
-            "15 % d'Adénine",
-            "35 % d'Adénine",
-            "30 % d'Adénine",
-            "70 % d'Adénine"
-          ],
+          "prompt": "Un ADN double brin qui contient 35 % de cytosine contient 15 % d’adénine.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Si %C = 35 %, alors %G = 35 % (total G+C = 70 %). Le reste (A+T) représente 100 % - 70 % = 30 %. Comme A = T, on a %A = 30 % / 2 = 15 %.",
-          "type": "mcq"
+          "explanation": "Vrai : C = G = 35 %, donc A + T = 30 %, et A = T = 15 %.",
+          "type": "true_false"
         }
       ]
     },
@@ -6731,29 +6116,19 @@ export const svt2deCEvolutionEquipementChromosomiqueChapter: CurriculumChapter =
       "exercises": [
         {
           "id": "svt_2c_c10_p2_q1",
-          "prompt": "À quel moment précis du cycle cellulaire la quantité d'ADN double-t-elle par réplication ?",
-          "options": [
-            "Pendant la phase S de l'interphase",
-            "Pendant la phase G₁ de l'interphase",
-            "Pendant la métaphase de la mitose",
-            "Pendant la cytodiérèse en télophase"
-          ],
+          "prompt": "La quantité d’ADN double pendant la phase ___ de l’interphase.",
+          "options": ["S","G₁","G₂"],
           "correctAnswerIndex": 0,
           "explanation": "C'est durant la phase S (phase de Synthèse) de l'interphase que la quantité d'ADN double de Q à 2Q grâce à la réplication de l'ADN.",
-          "type": "mcq"
+          "type": "fill_words"
         },
         {
           "id": "svt_2c_c10_p2_q2",
-          "prompt": "Quelle enzyme clé catalyse l'incorporation des nucléotides complémentaires lors de la réplication de l'ADN ?",
-          "options": [
-            "L'ADN polymérase",
-            "L'amylase salivaire",
-            "L'ARN ribosomique",
-            "L'ATP synthase"
-          ],
+          "prompt": "L’enzyme qui incorpore les nucléotides complémentaires lors de la réplication est l’ADN ___.",
+          "options": ["polymérase","amylase","pepsine"],
           "correctAnswerIndex": 0,
           "explanation": "L'ADN polymérase est l'enzyme responsable de la polymérisation des nucléotides complémentaires face à chaque brin matrice lors de la réplication.",
-          "type": "mcq"
+          "type": "fill_words"
         },
         {
           "id": "svt_2c_c10_p2_q3",
@@ -6783,16 +6158,11 @@ export const svt2deCEvolutionEquipementChromosomiqueChapter: CurriculumChapter =
         },
         {
           "id": "svt_2c_c10_p2_q5",
-          "prompt": "Combien de chromatides possède un chromosome pendant la phase G₁ du cycle cellulaire ?",
-          "options": [
-            "1 seule chromatide (chromosome simple)",
-            "2 chromatides sœurs réunies au centromère",
-            "4 chromatides condensées",
-            "Aucune chromatide, l'ADN n'existe pas en G₁"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "En phase G₁, avant la réplication S, chaque chromosome est simple et ne contient qu'une seule molécule d'ADN (1 seule chromatide).",
-          "type": "mcq"
+          "prompt": "Pendant la phase G₁, chaque chromosome possède deux chromatides sœurs.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : en G₁, le chromosome n’a qu’une chromatide ; il en a deux après la réplication de la phase S.",
+          "type": "true_false"
         },
         {
           "id": "svt_2c_c10_p2_q6",
@@ -6921,27 +6291,17 @@ export const svt2deCAbsorptionEauPlanteChapter: CurriculumChapter = {
         },
         {
           "id": "svt_2c_c11_p1_q4",
-          "type": "mcq",
-          "prompt": "Comment appelle-t-on l'état d'une cellule végétale dont la vacuole s'est rétractée et dont la membrane s'est décollée de la paroi après avoir perdu son eau en milieu hypertonique ?",
-          "options": [
-            "La plasmolyse",
-            "La turgescence",
-            "La dialyse facilitée",
-            "La mitose réductrice"
-          ],
+          "type": "fill_words",
+          "prompt": "L’état d’une cellule végétale dont la vacuole s’est rétractée et dont la membrane s’est décollée de la paroi, en milieu hypertonique, s’appelle la ___.",
+          "options": ["plasmolyse","turgescence","mitose"],
           "correctAnswerIndex": 0,
           "explanation": "La plasmolyse correspond à la rétraction de la vacuole et au décollement de la membrane plasmique suite à une perte nette d'eau vers un milieu hypertonique."
         },
         {
           "id": "svt_2c_c11_p1_q5",
-          "type": "mcq",
-          "prompt": "Qu'appelle-t-on les fins prolongements reliant encore le cytoplasme rétracté à la paroi pectocellulosique chez une cellule plasmolysée ?",
-          "options": [
-            "Les tractus cytoplasmiques",
-            "Les dictyosomes",
-            "Les centrioles",
-            "Les thylakoïdes"
-          ],
+          "type": "fill_words",
+          "prompt": "Chez une cellule plasmolysée, les fins prolongements qui relient encore le cytoplasme à la paroi sont les tractus ___.",
+          "options": ["cytoplasmiques","nerveux","digestifs"],
           "correctAnswerIndex": 0,
           "explanation": "Les tractus cytoplasmiques (ou ponts cytoplasmiques) maintiennent l'ancrage ponctuel de la membrane plasmique décollée à la paroi squelettique."
         },
@@ -6960,16 +6320,11 @@ export const svt2deCAbsorptionEauPlanteChapter: CurriculumChapter = {
         },
         {
           "id": "svt_2c_c11_p1_q7",
-          "type": "mcq",
-          "prompt": "Pourquoi une cellule végétale turgescente n'éclate-t-elle pas sous la pression interne de l'eau, contrairement à une hématie animale ?",
-          "options": [
-            "Grâce à la résistance mécanique de sa paroi pectocellulosique rigide externe",
-            "Parce que la membrane plasmique végétale est totalement imperméable à l'eau",
-            "Parce que le noyau absorbe instantanément tout l'excès de liquide",
-            "Parce que les stomates rejettent l'eau directement dans le sol"
-          ],
+          "type": "true_false",
+          "prompt": "Une cellule végétale turgescente n’éclate pas, grâce à la résistance de sa paroi pectocellulosique rigide.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "La paroi pectocellulosique rigide des végétaux s'oppose à la déformation élastique et contrebalance la pression osmotique, empêchant la lyse cellulaire."
+          "explanation": "Vrai : une hématie animale, sans paroi, peut au contraire éclater dans l’eau distillée."
         },
         {
           "id": "svt_2c_c11_p1_q8",
@@ -7019,14 +6374,9 @@ export const svt2deCAbsorptionEauPlanteChapter: CurriculumChapter = {
       "exercises": [
         {
           "id": "svt_2c_c11_p2_q1",
-          "type": "mcq",
-          "prompt": "Quel est le sens spontané de déplacement des molécules d'eau lors du phénomène d'osmose ?",
-          "options": [
-            "Du milieu le moins concentré en soluté (hypotonique) vers le milieu le plus concentré (hypertonique)",
-            "Du milieu le plus concentré en soluté vers le milieu le moins concentré",
-            "De manière unidirectionnelle toujours de haut en bas sous l'effet de la gravité",
-            "Uniquement de la lumière vers l'obscurité"
-          ],
+          "type": "fill_words",
+          "prompt": "Lors de l’osmose, l’eau se déplace spontanément du milieu ___ vers le milieu hypertonique.",
+          "options": ["hypotonique","hypertonique","isotonique"],
           "correctAnswerIndex": 0,
           "explanation": "L'osmose attire l'eau du compartiment le plus dilué (hypotonique) vers le compartiment le plus concentré en soluté (hypertonique)."
         },
@@ -7045,16 +6395,11 @@ export const svt2deCAbsorptionEauPlanteChapter: CurriculumChapter = {
         },
         {
           "id": "svt_2c_c11_p2_q3",
-          "type": "mcq",
-          "prompt": "Quelle est la valeur du coefficient de dissociation ionique n pour le chlorure de sodium (NaCl) en solution aqueuse ?",
-          "options": [
-            "n = 2, car chaque molécule de NaCl se dissocie en un ion Na⁺ et un ion Cl⁻",
-            "n = 1, car le NaCl ne se dissocie pas dans l'eau",
-            "n = 3, car il libère trois particules distinctes",
-            "n = 0, car les ions n'exercent aucune pression osmotique"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "Le chlorure de sodium est un électrolyte fort qui s'ionise totalement en 2 ions : NaCl → Na⁺ + Cl⁻, donc n = 2."
+          "type": "true_false",
+          "prompt": "Pour le chlorure de sodium (NaCl) en solution, le coefficient de dissociation ionique n vaut 1.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : n = 2, car chaque molécule de NaCl se dissocie en un ion Na⁺ et un ion Cl⁻."
         },
         {
           "id": "svt_2c_c11_p2_q4",
@@ -7071,14 +6416,9 @@ export const svt2deCAbsorptionEauPlanteChapter: CurriculumChapter = {
         },
         {
           "id": "svt_2c_c11_p2_q5",
-          "type": "mcq",
-          "prompt": "Comment s'exprime la température absolue T (en Kelvin) à partir de la température ambiante θ en degrés Celsius ?",
-          "options": [
-            "T = θ(°C) + 273",
-            "T = θ(°C) - 273",
-            "T = θ(°C) × 273",
-            "T = θ(°C) / 100"
-          ],
+          "type": "fill_words",
+          "prompt": "La température absolue s’obtient par T = θ(°C) + ___.",
+          "options": ["273","100","373"],
           "correctAnswerIndex": 0,
           "explanation": "Le zéro absolu correspond à -273,15 °C ; on convertit donc la température Celsius en Kelvin en ajoutant 273 : T = θ + 273."
         },
@@ -7170,14 +6510,9 @@ export const svt2deCInfluenceSelsMinerauxCroissanceChapter: CurriculumChapter = 
       "exercises": [
         {
           "id": "svt_2c_c12_p1_q1",
-          "type": "mcq",
-          "prompt": "Comment définit-on la dose optimale d'un ion minéral pour une plante verte ?",
-          "options": [
-            "La plus petite concentration de ce minéral qui permet une croissance maximale de la plante",
-            "La concentration la plus élevée que la plante peut supporter avant de mourir",
-            "La concentration exacte où la production de matière sèche est nulle",
-            "La dose qui divise la taille de la racine par deux"
-          ],
+          "type": "fill_words",
+          "prompt": "La dose ___ d’un ion minéral est la plus petite concentration qui permet une croissance maximale de la plante.",
+          "options": ["optimale","toxique","létale"],
           "correctAnswerIndex": 0,
           "explanation": "La dose optimale est la dose minimale requise pour que la plante exprime 100 % de son potentiel de croissance."
         },
@@ -7248,29 +6583,19 @@ export const svt2deCInfluenceSelsMinerauxCroissanceChapter: CurriculumChapter = 
         },
         {
           "id": "svt_2c_c12_p1_q7",
-          "type": "mcq",
-          "prompt": "Quelle solution nutritive synthétique standardisée est historiquement utilisée au laboratoire pour étudier les besoins minéraux des plantes ?",
-          "options": [
-            "Le liquide de Knop",
-            "L'eau de chaux saturée",
-            "La liqueur de Fehling",
-            "L'eau iodée concentrée"
-          ],
+          "type": "fill_words",
+          "prompt": "La solution nutritive utilisée au laboratoire pour étudier les besoins minéraux des plantes est le liquide de ___.",
+          "options": ["Knop","Fehling","Lugol"],
           "correctAnswerIndex": 0,
           "explanation": "Le liquide de Knop est une solution aqueuse artificielle équilibrée contenant tous les macro-éléments minéraux essentiels à la croissance des plantes vertes."
         },
         {
           "id": "svt_2c_c12_p1_q8",
-          "type": "mcq",
-          "prompt": "Quel est l'effet d'une surdose importante d'engrais minéraux dans le sol sur les racines de la plante ?",
-          "options": [
-            "Le sol devient hypertonique par rapport aux racines, provoquant la plasmolyse des poils absorbants et la brûlure racinaire",
-            "Les racines absorbent dix fois plus d'eau que la normale et éclatent",
-            "La plante commence à produire son propre engrais chimique dans les feuilles",
-            "Les stomates s'ouvrent 24 heures sur 24 sans interruption"
-          ],
+          "type": "true_false",
+          "prompt": "Une forte surdose d’engrais rend le sol hypertonique et peut plasmolyser les poils absorbants.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "L'excès de sels minéraux augmente la pression osmotique du sol au-delà de celle du poil absorbant : l'eau est extraite de la plante (plasmolyse osmotique et brûlure chimique)."
+          "explanation": "Vrai : l’eau sort alors des cellules des racines, ce qui « brûle » la plante."
         }
       ]
     },
@@ -7319,29 +6644,19 @@ export const svt2deCInfluenceSelsMinerauxCroissanceChapter: CurriculumChapter = 
         },
         {
           "id": "svt_2c_c12_p2_q2",
-          "type": "mcq",
-          "prompt": "Comment qualifie-t-on l'interaction entre deux ions minéraux lorsque la présence de l'un stimule et amplifie l'absorption ou l'action bénéfique de l'autre ?",
-          "options": [
-            "Une synergie",
-            "Un antagonisme",
-            "Une carence induite",
-            "Une décomposition aérobie"
-          ],
+          "type": "fill_words",
+          "prompt": "Lorsque la présence d’un ion stimule l’absorption ou l’action d’un autre ion, on parle de ___.",
+          "options": ["synergie","antagonisme","carence"],
           "correctAnswerIndex": 0,
           "explanation": "La synergie est une interaction positive dans laquelle l'effet conjugué de deux éléments dépasse la somme de leurs effets isolés."
         },
         {
           "id": "svt_2c_c12_p2_q3",
-          "type": "mcq",
-          "prompt": "Comment qualifie-t-on l'interaction lorsque l'excès d'un ion minéral freine ou bloque l'absorption d'un autre ion par la racine ?",
-          "options": [
-            "Un antagonisme",
-            "Une synergie",
-            "Une symbiose mutualiste",
-            "Une autotrophie stricte"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "L'antagonisme désigne l'inhibition ou la compétition négative exercée par un ion sur l'absorption ou l'assimilation d'un autre ion."
+          "type": "true_false",
+          "prompt": "Lorsque l’excès d’un ion freine l’absorption d’un autre ion, on parle de synergie.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : on parle d’antagonisme ; la synergie, c’est quand un ion favorise l’absorption ou l’action d’un autre."
         },
         {
           "id": "svt_2c_c12_p2_q4",
@@ -7371,14 +6686,9 @@ export const svt2deCInfluenceSelsMinerauxCroissanceChapter: CurriculumChapter = 
         },
         {
           "id": "svt_2c_c12_p2_q6",
-          "type": "mcq",
-          "prompt": "Quel scientifique a formulé la célèbre 'Loi du minimum' illustrée par la métaphore du tonneau aux douves inégales ?",
-          "options": [
-            "Justus von Liebig",
-            "René Dutrochet",
-            "Charles Darwin",
-            "Louis Pasteur"
-          ],
+          "type": "fill_words",
+          "prompt": "La « loi du minimum », illustrée par le tonneau aux douves inégales, a été formulée par Justus von ___.",
+          "options": ["Liebig","Dutrochet","Knop"],
           "correctAnswerIndex": 0,
           "explanation": "Le chimiste allemand Justus von Liebig a établi la loi du minimum en 1840, montrant qu'un sol ne produit qu'à hauteur de son nutriment le plus rare."
         },
@@ -7457,29 +6767,19 @@ export const svt2deCAbsorptionSelsMinerauxChapter: CurriculumChapter = {
       "exercises": [
         {
           "id": "svt_2c_c13_p1_q1",
-          "type": "mcq",
-          "prompt": "Comment appelle-t-on le déplacement spontané de substances dissoutes (solutés) d'un milieu hypertonique vers un milieu hypotonique à travers une membrane perméable ?",
-          "options": [
-            "La dialyse (ou diffusion de soluté)",
-            "L'osmose",
-            "La photosynthèse",
-            "La turgescence vacuolaire"
-          ],
+          "type": "fill_words",
+          "prompt": "Le déplacement spontané des solutés d’un milieu hypertonique vers un milieu hypotonique, à travers une membrane perméable, s’appelle ___.",
+          "options": ["la dialyse","l’osmose","la turgescence"],
           "correctAnswerIndex": 0,
           "explanation": "La dialyse désigne la diffusion des solutés du milieu le plus concentré vers le moins concentré, alors que l'osmose concerne le déplacement du solvant (eau)."
         },
         {
           "id": "svt_2c_c13_p1_q2",
-          "type": "mcq",
-          "prompt": "De quoi est constituée l'armature de base de la membrane plasmique selon le modèle de la mosaïque fluide ?",
-          "options": [
-            "D'une double couche (bicouche) de phospholipides amphiphiles",
-            "D'une paroi de cellulose rigide et épaisse",
-            "D'un réseau d'acide désoxyribonucléique",
-            "D'une couche uniforme de sels de calcium minéralisés"
-          ],
+          "type": "true_false",
+          "prompt": "Selon le modèle de la mosaïque fluide, l’armature de la membrane plasmique est une double couche de phospholipides.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "La membrane plasmique est formée d'une double couche de phospholipides amphiphiles (têtes hydrophiles vers l'extérieur, queues lipophiles hydrophobes à l'intérieur)."
+          "explanation": "Vrai : des protéines sont insérées dans cette bicouche de phospholipides."
         },
         {
           "id": "svt_2c_c13_p1_q3",
@@ -7548,14 +6848,9 @@ export const svt2deCAbsorptionSelsMinerauxChapter: CurriculumChapter = {
         },
         {
           "id": "svt_2c_c13_p1_q8",
-          "type": "mcq",
-          "prompt": "Qui a formulé en 1972 le modèle de la 'mosaïque fluide' pour décrire la membrane plasmique ?",
-          "options": [
-            "Singer et Nicolson",
-            "Watson et Crick",
-            "Dutrochet et Liebig",
-            "Robert Brown"
-          ],
+          "type": "fill_words",
+          "prompt": "Le modèle de la « mosaïque fluide » de la membrane plasmique a été proposé en 1972 par Singer et ___.",
+          "options": ["Nicolson","Crick","Dutrochet"],
           "correctAnswerIndex": 0,
           "explanation": "S.J. Singer et G.L. Nicolson ont proposé en 1972 le modèle universellement admis de la mosaïque fluide membranaire."
         }
@@ -7593,16 +6888,11 @@ export const svt2deCAbsorptionSelsMinerauxChapter: CurriculumChapter = {
       "exercises": [
         {
           "id": "svt_2c_c13_p2_q1",
-          "type": "mcq",
-          "prompt": "Quelle est la caractéristique distinctive fondamentale du transport actif par rapport au transport passif ?",
-          "options": [
-            "Il transporte les ions contre le gradient de concentration en consommant de l'énergie issue de l'hydrolyse de l'ATP",
-            "Il s'effectue sans aucune intervention de protéines membranaires",
-            "Il ne fonctionne que dans des cellules végétales mortes",
-            "Il fait obligatoirement sortir l'eau de la vacuole"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "Le transport actif nécessite des protéines de transport (pompes) et consomme de l'énergie métabolique (ATP) pour déplacer les solutés contre leur gradient de concentration."
+          "type": "true_false",
+          "prompt": "Le transport actif fait passer les ions dans le sens du gradient de concentration, sans consommer d’énergie.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : le transport actif fait passer les ions contre le gradient de concentration, en consommant l’énergie de l’ATP."
         },
         {
           "id": "svt_2c_c13_p2_q2",
@@ -7619,14 +6909,9 @@ export const svt2deCAbsorptionSelsMinerauxChapter: CurriculumChapter = {
         },
         {
           "id": "svt_2c_c13_p2_q3",
-          "type": "mcq",
-          "prompt": "Comment appelle-t-on le transport passif d'ions minéraux dans le sens du gradient de concentration utilisant des perméases (protéines porteuses) ?",
-          "options": [
-            "La diffusion facilitée",
-            "La diffusion simple directe",
-            "La phagocytose",
-            "L'endocytose"
-          ],
+          "type": "fill_words",
+          "prompt": "Le transport passif d’ions dans le sens du gradient de concentration, à l’aide de perméases, s’appelle la diffusion ___.",
+          "options": ["facilitée","simple","active"],
           "correctAnswerIndex": 0,
           "explanation": "La diffusion facilitée utilise des perméases ou des canaux pour accélérer le passage passif des ions dans le sens de leur gradient sans consommer d'ATP."
         },
@@ -7684,14 +6969,9 @@ export const svt2deCAbsorptionSelsMinerauxChapter: CurriculumChapter = {
         },
         {
           "id": "svt_2c_c13_p2_q8",
-          "type": "mcq",
-          "prompt": "Dans quel compartiment cellulaire l'ATP indispensable au transport actif des racines est-il principalement produit ?",
-          "options": [
-            "Dans les mitochondries, grâce à la respiration cellulaire",
-            "Dans les chloroplastes, par photosynthèse souterraine",
-            "Dans la paroi pectocellulosique externe",
-            "Dans le suc de la vacuole centrale"
-          ],
+          "type": "fill_words",
+          "prompt": "L’ATP nécessaire au transport actif dans les racines est surtout produit dans les ___, grâce à la respiration cellulaire.",
+          "options": ["mitochondries","chloroplastes","vacuoles"],
           "correctAnswerIndex": 0,
           "explanation": "Les cellules des racines (non chlorophylliennes et vivant sous terre) produisent leur ATP par respiration cellulaire au sein de leurs mitochondries."
         }
@@ -7745,14 +7025,9 @@ export const svt2deCDevenirSubstancesAbsorbeesChapter: CurriculumChapter = {
       "exercises": [
         {
           "id": "svt_2c_c14_p1_q1",
-          "type": "mcq",
-          "prompt": "Dans quels vaisseaux conducteurs circule la sève brute (eau et sels minéraux) de bas en haut dans la plante ?",
-          "options": [
-            "Dans les vaisseaux de bois ou xylème",
-            "Dans les tubes criblés du liber ou phloème",
-            "Dans les méristèmes apicaux",
-            "Dans la cuticule externe imperméable"
-          ],
+          "type": "fill_words",
+          "prompt": "La sève brute monte des racines vers les feuilles dans les vaisseaux du ___.",
+          "options": ["xylème","phloème","liber"],
           "correctAnswerIndex": 0,
           "explanation": "La sève brute est acheminée des racines vers les feuilles exclusivement à travers les vaisseaux de bois (xylème)."
         },
@@ -7771,16 +7046,11 @@ export const svt2deCDevenirSubstancesAbsorbeesChapter: CurriculumChapter = {
         },
         {
           "id": "svt_2c_c14_p1_q3",
-          "type": "mcq",
-          "prompt": "Quelles sont les deux forces motrices qui assurent l'ascension continue de la sève brute dans la tige ?",
-          "options": [
-            "La poussée racinaire (à la base) et l'aspiration foliaire due à la transpiration (au sommet)",
-            "La gravité terrestre et la force centrifuge de la Terre",
-            "La fermentation alcoolique et la digestion lysosomiale",
-            "Le battement des centrioles du centrosome"
-          ],
+          "type": "true_false",
+          "prompt": "La sève brute monte grâce à la poussée racinaire, à la base, et à l’aspiration foliaire due à la transpiration, au sommet.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "L'ascension de la sève brute est assurée par la poussée racinaire qui refoule l'eau par le bas et l'aspiration foliaire qui la tire puissamment vers le haut."
+          "explanation": "Vrai : ces deux forces agissent ensemble pour faire monter la sève brute dans le xylème."
         },
         {
           "id": "svt_2c_c14_p1_q4",
@@ -7836,14 +7106,9 @@ export const svt2deCDevenirSubstancesAbsorbeesChapter: CurriculumChapter = {
         },
         {
           "id": "svt_2c_c14_p1_q8",
-          "type": "mcq",
-          "prompt": "Quelle est la principale matière organique soluble transportée par la sève élaborée chez la plupart des végétaux supérieurs ?",
-          "options": [
-            "Le saccharose",
-            "Le glycogène",
-            "L'amidon brut insoluble",
-            "Le chlorure de sodium"
-          ],
+          "type": "fill_words",
+          "prompt": "La principale matière organique soluble transportée par la sève élaborée est le ___.",
+          "options": ["saccharose","glycogène","chlorure de sodium"],
           "correctAnswerIndex": 0,
           "explanation": "Le saccharose est la forme glucidique soluble prépondérante, chimiquement stable et non réductrice, utilisée pour véhiculer l'énergie dans la sève élaborée."
         }
@@ -7894,14 +7159,9 @@ export const svt2deCDevenirSubstancesAbsorbeesChapter: CurriculumChapter = {
         },
         {
           "id": "svt_2c_c14_p2_q2",
-          "type": "mcq",
-          "prompt": "De quoi est constitué un stomate de l'épiderme foliaire ?",
-          "options": [
-            "De deux cellules stomatiques réniformes chlorophylliennes séparées par un pore réglable appelé ostiole",
-            "D'un canal cylindrique rigide percé au milieu d'une cellule morte",
-            "D'une vacuole géante flottant au-dessus de la cuticule",
-            "D'une paire de centrioles ciliés issus du centrosome"
-          ],
+          "type": "fill_words",
+          "prompt": "Les deux cellules stomatiques sont séparées par un pore réglable appelé ___.",
+          "options": ["ostiole","alvéole","lenticelle"],
           "correctAnswerIndex": 0,
           "explanation": "Le stomate comprend deux cellules de garde (cellules stomatiques) en forme de rein délimitant un orifice ajustable nommé ostiole."
         },
@@ -7933,16 +7193,11 @@ export const svt2deCDevenirSubstancesAbsorbeesChapter: CurriculumChapter = {
         },
         {
           "id": "svt_2c_c14_p2_q5",
-          "type": "mcq",
-          "prompt": "Que se passe-t-il au niveau des stomates en cas de sécheresse sévère ou d'atmosphère aride en plein après-midi ?",
-          "options": [
-            "Les cellules stomatiques perdent leur turgescence et l'ostiole se ferme pour limiter les pertes d'eau",
-            "L'ostiole s'ouvre deux fois plus grand pour tenter de capter l'humidité de l'air",
-            "Les stomates se détachent et tombent de la feuille",
-            "Les cellules stomatiques se transforment en cellules racinaires"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "En cas de stress hydrique, la baisse de turgescence referme l'ostiole, protégeant la plante contre le dessèchement létal."
+          "type": "true_false",
+          "prompt": "En cas de sécheresse sévère, l’ostiole des stomates s’ouvre davantage pour capter l’humidité de l’air.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : les cellules stomatiques perdent leur turgescence et l’ostiole se ferme pour limiter les pertes d’eau."
         },
         {
           "id": "svt_2c_c14_p2_q6",
@@ -7959,14 +7214,9 @@ export const svt2deCDevenirSubstancesAbsorbeesChapter: CurriculumChapter = {
         },
         {
           "id": "svt_2c_c14_p2_q7",
-          "type": "mcq",
-          "prompt": "Quel ion minéral joue un rôle moteur fondamental dans les flux d'eau et les variations de turgescence des cellules stomatiques ?",
-          "options": [
-            "L'ion potassium (K⁺)",
-            "L'ion ferrique (Fe³⁺)",
-            "L'ion sulfate (SO₄²⁻)",
-            "L'ion carbonate (CO₃²⁻)"
-          ],
+          "type": "fill_words",
+          "prompt": "L’ion ___ joue un rôle moteur dans les variations de turgescence des cellules stomatiques.",
+          "options": ["potassium (K⁺)","ferrique (Fe³⁺)","sulfate (SO₄²⁻)"],
           "correctAnswerIndex": 0,
           "explanation": "L'entrée active massive des ions K⁺ dans les cellules stomatiques sous l'effet de la lumière est le principal déclencheur de l'appel d'eau osmotique ouvrant l'ostiole."
         },

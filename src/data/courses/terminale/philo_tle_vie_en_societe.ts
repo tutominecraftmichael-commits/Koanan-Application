@@ -66,13 +66,12 @@ export const PHILO_TLE_L04_VIE_EN_SOCIETE: CurriculumChapter = {
           "paragraphText": "• Thèse naturaliste : la société est un fait naturel ; l'homme est naturellement social.\nAristote (La Politique) : « L'homme est par nature un animal politique. »",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p01_q2",
-            "type": "mcq",
-            "prompt": "Selon Aristote, qu'est-ce que l'homme ?",
+            "type": "fill_words",
+            "prompt": "Selon Aristote, l’homme est « par nature un animal ___ ».",
             "options": [
-              "« Par nature un animal politique »",
-              "« Un loup pour l'homme »",
-              "« Condamné à être libre »",
-              "« Un roseau pensant »"
+              "politique",
+              "solitaire",
+              "sauvage"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Pour Aristote, vivre en cité fait partie de la nature humaine."
@@ -87,15 +86,14 @@ export const PHILO_TLE_L04_VIE_EN_SOCIETE: CurriculumChapter = {
           "paragraphText": "• Thèse culturaliste (ou contractualiste) : la société est le produit d'un contrat social, un accord passé entre les hommes.\nPhilosophes du contrat : Hobbes, Locke, Rousseau.",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p01_q3",
-            "type": "mcq",
-            "prompt": "Pour les philosophes du contrat, d'où vient la société ?",
+            "type": "fill_words",
+            "prompt": "Pour les philosophes du contrat, la société vient d’un ___ passé entre les hommes.",
             "options": [
-              "D'une loi de la nature",
-              "D'un ordre de Dieu uniquement",
-              "Du hasard pur",
-              "D'un accord passé entre les hommes"
+              "accord",
+              "combat",
+              "hasard"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Pour Hobbes, Locke et Rousseau, la société naît d'un contrat."
           }
         },
@@ -129,16 +127,14 @@ export const PHILO_TLE_L04_VIE_EN_SOCIETE: CurriculumChapter = {
           "paragraphText": "• Aristote = naturaliste.\n• Hobbes, Locke, Rousseau = contrat social (culturalistes).\nUn piège classique : attribuer le « contrat social » à Aristote.",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p01_q5",
-            "type": "mcq",
-            "prompt": "Lequel de ces philosophes défend la thèse naturaliste ?",
+            "type": "true_false",
+            "prompt": "Aristote défend la thèse naturaliste : la société est naturelle à l’homme.",
             "options": [
-              "Hobbes",
-              "Aristote",
-              "Locke",
-              "Rousseau"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Aristote est naturaliste ; les trois autres sont des philosophes du contrat."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : à l’inverse, Hobbes, Locke et Rousseau voient dans la société une construction issue d’un contrat."
           }
         },
         {
@@ -211,28 +207,26 @@ export const PHILO_TLE_L04_VIE_EN_SOCIETE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p01_q2",
-          "type": "mcq",
-          "prompt": "Selon Aristote, qu'est-ce que l'homme ?",
+          "type": "fill_words",
+          "prompt": "Selon Aristote, l’homme est « par nature un animal ___ ».",
           "options": [
-            "« Par nature un animal politique »",
-            "« Un loup pour l'homme »",
-            "« Condamné à être libre »",
-            "« Un roseau pensant »"
+            "politique",
+            "solitaire",
+            "sauvage"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Pour Aristote, vivre en cité fait partie de la nature humaine."
         },
         {
           "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p01_q3",
-          "type": "mcq",
-          "prompt": "Pour les philosophes du contrat, d'où vient la société ?",
+          "type": "fill_words",
+          "prompt": "Pour les philosophes du contrat, la société vient d’un ___ passé entre les hommes.",
           "options": [
-            "D'une loi de la nature",
-            "D'un ordre de Dieu uniquement",
-            "Du hasard pur",
-            "D'un accord passé entre les hommes"
+            "accord",
+            "combat",
+            "hasard"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Pour Hobbes, Locke et Rousseau, la société naît d'un contrat."
         },
         {
@@ -250,16 +244,14 @@ export const PHILO_TLE_L04_VIE_EN_SOCIETE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p01_q5",
-          "type": "mcq",
-          "prompt": "Lequel de ces philosophes défend la thèse naturaliste ?",
+          "type": "true_false",
+          "prompt": "Aristote défend la thèse naturaliste : la société est naturelle à l’homme.",
           "options": [
-            "Hobbes",
-            "Aristote",
-            "Locke",
-            "Rousseau"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Aristote est naturaliste ; les trois autres sont des philosophes du contrat."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : à l’inverse, Hobbes, Locke et Rousseau voient dans la société une construction issue d’un contrat."
         },
         {
           "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p01_q6",
@@ -328,16 +320,14 @@ export const PHILO_TLE_L04_VIE_EN_SOCIETE: CurriculumChapter = {
           "paragraphText": "• Autrui : l'autre homme, mon semblable, mon prochain ; à la fois semblable à moi et différent de moi.",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p02_q1",
-            "type": "mcq",
-            "prompt": "Qui est « autrui » en philosophie ?",
+            "type": "true_false",
+            "prompt": "En philosophie, « autrui » désigne uniquement Dieu.",
             "options": [
-              "L'autre homme, mon semblable",
-              "Un animal domestique",
-              "Un objet",
-              "Dieu uniquement"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Autrui désigne l'autre personne, semblable et différente de moi."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : autrui, c’est l’autre homme, mon semblable."
           }
         },
         {
@@ -349,15 +339,14 @@ export const PHILO_TLE_L04_VIE_EN_SOCIETE: CurriculumChapter = {
           "paragraphText": "• Solipsisme : idée selon laquelle la conscience existerait seule, sans avoir besoin des autres.\nHegel et Sartre le rejettent : la conscience de soi passe par autrui.",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p02_q2",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que le solipsisme ?",
+            "type": "fill_words",
+            "prompt": "Le ___ est l’idée qu’une conscience peut exister seule, sans les autres.",
             "options": [
-              "L'amour du prochain",
-              "La vie en communauté",
-              "L'idée qu'une conscience peut exister seule, sans les autres",
-              "La croyance en plusieurs dieux"
+              "solipsisme",
+              "stoïcisme",
+              "altruisme"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Solus ipse : « soi seul ». Hegel et Sartre refusent cette solitude de la conscience."
           }
         },
@@ -391,15 +380,14 @@ export const PHILO_TLE_L04_VIE_EN_SOCIETE: CurriculumChapter = {
           "paragraphText": "Ma liberté, mon épanouissement et mon humanisation dépendent du respect et de la considération que les autres m'accordent.\nSeydou Badian (Sous l'orage) : « L'homme n'est rien sans les autres. »",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p02_q4",
-            "type": "mcq",
-            "prompt": "Quel écrivain africain a écrit « L'homme n'est rien sans les autres » ?",
+            "type": "fill_words",
+            "prompt": "« L’homme n’est rien sans les autres » est une phrase de l’écrivain Seydou ___.",
             "options": [
-              "Aimé Césaire",
-              "Léopold Sédar Senghor",
-              "Seydou Badian",
-              "Bernard Dadié"
+              "Badian",
+              "Keïta",
+              "Traoré"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La formule vient du roman Sous l'orage du Malien Seydou Badian."
           }
         },
@@ -481,28 +469,25 @@ export const PHILO_TLE_L04_VIE_EN_SOCIETE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p02_q1",
-          "type": "mcq",
-          "prompt": "Qui est « autrui » en philosophie ?",
+          "type": "true_false",
+          "prompt": "En philosophie, « autrui » désigne uniquement Dieu.",
           "options": [
-            "L'autre homme, mon semblable",
-            "Un animal domestique",
-            "Un objet",
-            "Dieu uniquement"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Autrui désigne l'autre personne, semblable et différente de moi."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : autrui, c’est l’autre homme, mon semblable."
         },
         {
           "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p02_q2",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que le solipsisme ?",
+          "type": "fill_words",
+          "prompt": "Le ___ est l’idée qu’une conscience peut exister seule, sans les autres.",
           "options": [
-            "L'amour du prochain",
-            "La vie en communauté",
-            "L'idée qu'une conscience peut exister seule, sans les autres",
-            "La croyance en plusieurs dieux"
+            "solipsisme",
+            "stoïcisme",
+            "altruisme"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Solus ipse : « soi seul ». Hegel et Sartre refusent cette solitude de la conscience."
         },
         {
@@ -520,15 +505,14 @@ export const PHILO_TLE_L04_VIE_EN_SOCIETE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p02_q4",
-          "type": "mcq",
-          "prompt": "Quel écrivain africain a écrit « L'homme n'est rien sans les autres » ?",
+          "type": "fill_words",
+          "prompt": "« L’homme n’est rien sans les autres » est une phrase de l’écrivain Seydou ___.",
           "options": [
-            "Aimé Césaire",
-            "Léopold Sédar Senghor",
-            "Seydou Badian",
-            "Bernard Dadié"
+            "Badian",
+            "Keïta",
+            "Traoré"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La formule vient du roman Sous l'orage du Malien Seydou Badian."
         },
         {
@@ -653,15 +637,14 @@ export const PHILO_TLE_L04_VIE_EN_SOCIETE: CurriculumChapter = {
           "paragraphText": "Spinoza (Traité théologico-politique) : « La fin de l'État n'est pas de faire passer les hommes de la condition d'êtres raisonnables à celle de bêtes brutes ou d'automates (…). La fin de l'État est donc en réalité la liberté. »",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p03_q3",
-            "type": "mcq",
-            "prompt": "Selon Spinoza, quelle est la fin (le but) de l'État ?",
+            "type": "fill_words",
+            "prompt": "Selon Spinoza, la fin de l’État est la ___.",
             "options": [
-              "La guerre",
-              "La richesse des dirigeants",
-              "La liberté",
-              "L'obéissance aveugle"
+              "liberté",
+              "guerre",
+              "richesse"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Pour Spinoza, l'État existe pour garantir la liberté."
           }
         },
@@ -695,15 +678,14 @@ export const PHILO_TLE_L04_VIE_EN_SOCIETE: CurriculumChapter = {
           "paragraphText": "• Justice : équité, égalité ; vertu qui consiste à donner à chacun ce qui lui revient.\nC'est aussi l'institution qui applique le droit et répare les torts.\nRousseau (Du contrat social) : les lois émanent de la volonté générale, c'est-à-dire de l'ensemble des citoyens.",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p03_q5",
-            "type": "mcq",
-            "prompt": "Selon Rousseau, de quoi émanent les lois ?",
+            "type": "fill_words",
+            "prompt": "Selon Rousseau, les lois émanent de la volonté ___.",
             "options": [
-              "De la volonté du roi",
-              "De la volonté des riches",
-              "De la volonté générale",
-              "Du hasard"
+              "générale",
+              "royale",
+              "divine"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Pour Rousseau, la loi exprime la volonté de l'ensemble des citoyens."
           }
         },
@@ -716,16 +698,14 @@ export const PHILO_TLE_L04_VIE_EN_SOCIETE: CurriculumChapter = {
           "paragraphText": "On croit souvent que les lois s'opposent à la liberté.\nRousseau (Lettres écrites de la montagne) : « Il n'y a point de liberté sans lois. »\nDDHC (1789), article 4 : « La liberté consiste à pouvoir faire tout ce qui ne nuit pas à autrui. »",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p03_q6",
-            "type": "mcq",
-            "prompt": "Selon Rousseau, quel est le rapport entre liberté et lois ?",
+            "type": "true_false",
+            "prompt": "Selon Rousseau, il n’y a point de liberté sans lois.",
             "options": [
-              "Les lois suppriment toujours la liberté",
-              "La liberté n'a pas besoin de lois",
-              "Les lois sont réservées aux esclaves",
-              "Il n'y a point de liberté sans lois"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Les lois protègent la liberté de chacun contre l'arbitraire des autres."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : obéir à la loi qu’on s’est donnée par la volonté générale, c’est être libre."
           }
         },
         {
@@ -790,15 +770,14 @@ export const PHILO_TLE_L04_VIE_EN_SOCIETE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p03_q3",
-          "type": "mcq",
-          "prompt": "Selon Spinoza, quelle est la fin (le but) de l'État ?",
+          "type": "fill_words",
+          "prompt": "Selon Spinoza, la fin de l’État est la ___.",
           "options": [
-            "La guerre",
-            "La richesse des dirigeants",
-            "La liberté",
-            "L'obéissance aveugle"
+            "liberté",
+            "guerre",
+            "richesse"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Pour Spinoza, l'État existe pour garantir la liberté."
         },
         {
@@ -816,29 +795,26 @@ export const PHILO_TLE_L04_VIE_EN_SOCIETE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p03_q5",
-          "type": "mcq",
-          "prompt": "Selon Rousseau, de quoi émanent les lois ?",
+          "type": "fill_words",
+          "prompt": "Selon Rousseau, les lois émanent de la volonté ___.",
           "options": [
-            "De la volonté du roi",
-            "De la volonté des riches",
-            "De la volonté générale",
-            "Du hasard"
+            "générale",
+            "royale",
+            "divine"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Pour Rousseau, la loi exprime la volonté de l'ensemble des citoyens."
         },
         {
           "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p03_q6",
-          "type": "mcq",
-          "prompt": "Selon Rousseau, quel est le rapport entre liberté et lois ?",
+          "type": "true_false",
+          "prompt": "Selon Rousseau, il n’y a point de liberté sans lois.",
           "options": [
-            "Les lois suppriment toujours la liberté",
-            "La liberté n'a pas besoin de lois",
-            "Les lois sont réservées aux esclaves",
-            "Il n'y a point de liberté sans lois"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Les lois protègent la liberté de chacun contre l'arbitraire des autres."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : obéir à la loi qu’on s’est donnée par la volonté générale, c’est être libre."
         },
         {
           "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p03_relier",
@@ -893,16 +869,14 @@ export const PHILO_TLE_L04_VIE_EN_SOCIETE: CurriculumChapter = {
           "paragraphText": "• La nation est une unité spontanée (histoire, culture, conscience commune).\n• L'État est une organisation politique, plus ou moins artificielle.\nUne nation peut survivre partagée entre plusieurs États, et un État peut comprendre plusieurs nations.",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p04_q1",
-            "type": "mcq",
-            "prompt": "Laquelle de ces affirmations est juste ?",
+            "type": "true_false",
+            "prompt": "Nation et État sont exactement la même chose.",
             "options": [
-              "Un État peut comprendre plusieurs nations",
-              "Nation et État sont exactement la même chose",
-              "Une nation ne peut jamais être partagée entre plusieurs États",
-              "L'État est toujours une unité spontanée"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "La nation relève de l'identité commune ; l'État relève de l'organisation politique."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : un État peut comprendre plusieurs nations, et une nation peut être partagée entre plusieurs États."
           }
         },
         {
@@ -914,15 +888,14 @@ export const PHILO_TLE_L04_VIE_EN_SOCIETE: CurriculumChapter = {
           "paragraphText": "La nation suppose des liens objectifs :\n• géographiques ;\n• ethniques ;\n• linguistiques ;\n• politiques ;\n• parfois religieux.",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p04_q2",
-            "type": "mcq",
-            "prompt": "Lequel de ces éléments est une condition objective de la nation ?",
+            "type": "fill_words",
+            "prompt": "Une langue commune est une condition ___ de la nation.",
             "options": [
-              "Le désir de vivre ensemble",
-              "Une langue commune",
-              "La conscience nationale",
-              "La volonté de continuer l'héritage"
+              "objective",
+              "subjective",
+              "inutile"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La langue est un lien objectif ; les autres sont des conditions subjectives."
           }
         },
@@ -935,15 +908,14 @@ export const PHILO_TLE_L04_VIE_EN_SOCIETE: CurriculumChapter = {
           "paragraphText": "Ernest Renan (1823-1892), Qu'est-ce qu'une nation ? : la nation est « une âme, un principe spirituel ».\nCette âme tient à deux choses :\n• dans le passé, « la possession en commun d'un riche legs de souvenirs » ;\n• dans le présent, « le désir de vivre ensemble ».",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p04_q3",
-            "type": "mcq",
-            "prompt": "Selon Renan, qu'est-ce qu'une nation ?",
+            "type": "fill_words",
+            "prompt": "Selon Renan, une nation est « une âme, un principe ___ ».",
             "options": [
-              "« Un animal politique »",
-              "« Une âme, un principe spirituel »",
-              "« Le monopole de la violence légitime »",
-              "« Un immense cimetière »"
+              "spirituel",
+              "militaire",
+              "financier"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Pour Renan, la nation est d'abord un lien spirituel et une volonté commune."
           }
         },
@@ -1046,41 +1018,37 @@ export const PHILO_TLE_L04_VIE_EN_SOCIETE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p04_q1",
-          "type": "mcq",
-          "prompt": "Laquelle de ces affirmations est juste ?",
+          "type": "true_false",
+          "prompt": "Nation et État sont exactement la même chose.",
           "options": [
-            "Un État peut comprendre plusieurs nations",
-            "Nation et État sont exactement la même chose",
-            "Une nation ne peut jamais être partagée entre plusieurs États",
-            "L'État est toujours une unité spontanée"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "La nation relève de l'identité commune ; l'État relève de l'organisation politique."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : un État peut comprendre plusieurs nations, et une nation peut être partagée entre plusieurs États."
         },
         {
           "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p04_q2",
-          "type": "mcq",
-          "prompt": "Lequel de ces éléments est une condition objective de la nation ?",
+          "type": "fill_words",
+          "prompt": "Une langue commune est une condition ___ de la nation.",
           "options": [
-            "Le désir de vivre ensemble",
-            "Une langue commune",
-            "La conscience nationale",
-            "La volonté de continuer l'héritage"
+            "objective",
+            "subjective",
+            "inutile"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La langue est un lien objectif ; les autres sont des conditions subjectives."
         },
         {
           "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p04_q3",
-          "type": "mcq",
-          "prompt": "Selon Renan, qu'est-ce qu'une nation ?",
+          "type": "fill_words",
+          "prompt": "Selon Renan, une nation est « une âme, un principe ___ ».",
           "options": [
-            "« Un animal politique »",
-            "« Une âme, un principe spirituel »",
-            "« Le monopole de la violence légitime »",
-            "« Un immense cimetière »"
+            "spirituel",
+            "militaire",
+            "financier"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Pour Renan, la nation est d'abord un lien spirituel et une volonté commune."
         },
         {
@@ -1197,16 +1165,14 @@ export const PHILO_TLE_L04_VIE_EN_SOCIETE: CurriculumChapter = {
           "paragraphText": "Pour Hegel (Phénoménologie de l'esprit), deux consciences s'affrontent pour être reconnues.\nL'une devient maître, l'autre esclave : c'est la dialectique du maître et de l'esclave.\nLe conflit débouche sur la reconnaissance.",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p05_q2",
-            "type": "mcq",
-            "prompt": "Sur quoi débouche le conflit des consciences chez Hegel ?",
+            "type": "true_false",
+            "prompt": "Chez Hegel, le conflit des consciences débouche sur la reconnaissance mutuelle.",
             "options": [
-              "Sur la reconnaissance mutuelle",
-              "Sur l'indifférence",
-              "Sur la disparition des deux consciences",
-              "Sur le solipsisme"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Chez Hegel, le conflit permet à chaque conscience d'être reconnue."
+            "explanation": "Vrai : chaque conscience a besoin d’être reconnue par l’autre."
           }
         },
         {
@@ -1260,15 +1226,14 @@ export const PHILO_TLE_L04_VIE_EN_SOCIETE: CurriculumChapter = {
           "paragraphText": "Max Weber : l'État moderne détient le monopole de la violence physique légitime.\nSeul l'État peut légalement utiliser la force (police, armée, justice).\nPrécision : la séparation des trois pouvoirs (législatif, exécutif, judiciaire) est une idée de Montesquieu, que le PDF mêle à Weber.",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p05_q5",
-            "type": "mcq",
-            "prompt": "Selon Max Weber, de quoi l'État a-t-il le monopole ?",
+            "type": "fill_words",
+            "prompt": "Selon Max Weber, l’État a le monopole de la violence ___.",
             "options": [
-              "De la richesse",
-              "De la violence légitime",
-              "De la religion",
-              "De la vérité"
+              "légitime",
+              "gratuite",
+              "privée"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Seul l'État a le droit d'utiliser légalement la force."
           }
         },
@@ -1281,15 +1246,14 @@ export const PHILO_TLE_L04_VIE_EN_SOCIETE: CurriculumChapter = {
           "paragraphText": "Louis Althusser distingue :\n• les appareils idéologiques d'État (AIE) : médias, école, religion, culture… ils imposent une vision du monde ;\n• les appareils répressifs d'État (ARE) : police, armée, justice… ils contraignent par la force.",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p05_q6",
-            "type": "mcq",
-            "prompt": "Lequel de ces éléments est un appareil répressif d'État selon Althusser ?",
+            "type": "fill_words",
+            "prompt": "Selon Althusser, la ___ est un appareil répressif d’État.",
             "options": [
-              "L'école",
-              "Les médias",
-              "La religion",
-              "La police"
+              "police",
+              "religion",
+              "famille"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "La police contraint par la force ; l'école, les médias et la religion sont des appareils idéologiques."
           }
         },
@@ -1342,16 +1306,14 @@ export const PHILO_TLE_L04_VIE_EN_SOCIETE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p05_q2",
-          "type": "mcq",
-          "prompt": "Sur quoi débouche le conflit des consciences chez Hegel ?",
+          "type": "true_false",
+          "prompt": "Chez Hegel, le conflit des consciences débouche sur la reconnaissance mutuelle.",
           "options": [
-            "Sur la reconnaissance mutuelle",
-            "Sur l'indifférence",
-            "Sur la disparition des deux consciences",
-            "Sur le solipsisme"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Chez Hegel, le conflit permet à chaque conscience d'être reconnue."
+          "explanation": "Vrai : chaque conscience a besoin d’être reconnue par l’autre."
         },
         {
           "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p05_q3",
@@ -1381,28 +1343,26 @@ export const PHILO_TLE_L04_VIE_EN_SOCIETE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p05_q5",
-          "type": "mcq",
-          "prompt": "Selon Max Weber, de quoi l'État a-t-il le monopole ?",
+          "type": "fill_words",
+          "prompt": "Selon Max Weber, l’État a le monopole de la violence ___.",
           "options": [
-            "De la richesse",
-            "De la violence légitime",
-            "De la religion",
-            "De la vérité"
+            "légitime",
+            "gratuite",
+            "privée"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Seul l'État a le droit d'utiliser légalement la force."
         },
         {
           "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p05_q6",
-          "type": "mcq",
-          "prompt": "Lequel de ces éléments est un appareil répressif d'État selon Althusser ?",
+          "type": "fill_words",
+          "prompt": "Selon Althusser, la ___ est un appareil répressif d’État.",
           "options": [
-            "L'école",
-            "Les médias",
-            "La religion",
-            "La police"
+            "police",
+            "religion",
+            "famille"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "La police contraint par la force ; l'école, les médias et la religion sont des appareils idéologiques."
         },
         {
@@ -1500,15 +1460,14 @@ export const PHILO_TLE_L04_VIE_EN_SOCIETE: CurriculumChapter = {
           "paragraphText": "Axe 1 (anarchistes) : si les hommes sont naturellement bons (Rousseau), ils peuvent vivre en paix sans contrainte.\nBakounine : l'État est « un immense cimetière » où meurt la vie individuelle.",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p06_q3",
-            "type": "mcq",
-            "prompt": "Quel courant pense qu'une société pourrait se passer de l'État et des lois ?",
+            "type": "fill_words",
+            "prompt": "L’___ pense qu’une société pourrait se passer de l’État et des lois.",
             "options": [
-              "Le contractualisme de Hobbes",
-              "Le rationalisme de Kant",
-              "Le stoïcisme",
-              "L'anarchisme"
+              "anarchisme",
+              "absolutisme",
+              "étatisme"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Les anarchistes, comme Bakounine, rejettent l'État et la contrainte des lois."
           }
         },
@@ -1521,15 +1480,14 @@ export const PHILO_TLE_L04_VIE_EN_SOCIETE: CurriculumChapter = {
           "paragraphText": "Axe 2 : sans lois, règne le droit du plus fort.\nHobbes (Léviathan) : sans pouvoir commun, c'est « la guerre de chacun contre chacun ».\nLocke : l'état de nature est « plein de crainte » et « exposé à de continuels dangers ».",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p06_q4",
-            "type": "mcq",
-            "prompt": "Selon Hobbes, que se passe-t-il sans pouvoir commun ?",
+            "type": "fill_words",
+            "prompt": "Selon Hobbes, sans pouvoir commun, c’est la guerre de chacun contre ___.",
             "options": [
-              "La paix éternelle",
-              "Le bonheur de tous",
-              "La guerre de chacun contre chacun",
-              "La fin des conflits"
+              "chacun",
+              "l’État",
+              "personne"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Pour Hobbes, sans État, les hommes vivent dans la peur et la guerre."
           }
         },
@@ -1563,16 +1521,14 @@ export const PHILO_TLE_L04_VIE_EN_SOCIETE: CurriculumChapter = {
           "paragraphText": "Conclusion possible : la vie en société impose des contraintes (autrui, lois, État), mais ce sont aussi les conditions de notre liberté.\nL'homme peut améliorer ces institutions quand elles ne répondent plus à ses aspirations.",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p06_q6",
-            "type": "mcq",
-            "prompt": "Quelle conclusion est la plus nuancée ?",
+            "type": "true_false",
+            "prompt": "Sur la question de la société, la conclusion la plus nuancée est que l’homme serait plus libre seul dans la forêt.",
             "options": [
-              "La société contraint l'homme mais lui permet aussi d'être libre",
-              "La société n'apporte que des malheurs",
-              "La société n'impose aucune contrainte",
-              "L'homme serait plus libre seul dans la forêt"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Une bonne conclusion reconnaît à la fois les contraintes et les bienfaits de la vie sociale."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : la conclusion nuancée est que la société contraint l’homme, mais lui permet aussi d’être libre."
           }
         },
         {
@@ -1637,28 +1593,26 @@ export const PHILO_TLE_L04_VIE_EN_SOCIETE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p06_q3",
-          "type": "mcq",
-          "prompt": "Quel courant pense qu'une société pourrait se passer de l'État et des lois ?",
+          "type": "fill_words",
+          "prompt": "L’___ pense qu’une société pourrait se passer de l’État et des lois.",
           "options": [
-            "Le contractualisme de Hobbes",
-            "Le rationalisme de Kant",
-            "Le stoïcisme",
-            "L'anarchisme"
+            "anarchisme",
+            "absolutisme",
+            "étatisme"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Les anarchistes, comme Bakounine, rejettent l'État et la contrainte des lois."
         },
         {
           "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p06_q4",
-          "type": "mcq",
-          "prompt": "Selon Hobbes, que se passe-t-il sans pouvoir commun ?",
+          "type": "fill_words",
+          "prompt": "Selon Hobbes, sans pouvoir commun, c’est la guerre de chacun contre ___.",
           "options": [
-            "La paix éternelle",
-            "Le bonheur de tous",
-            "La guerre de chacun contre chacun",
-            "La fin des conflits"
+            "chacun",
+            "l’État",
+            "personne"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Pour Hobbes, sans État, les hommes vivent dans la peur et la guerre."
         },
         {
@@ -1676,16 +1630,14 @@ export const PHILO_TLE_L04_VIE_EN_SOCIETE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p06_q6",
-          "type": "mcq",
-          "prompt": "Quelle conclusion est la plus nuancée ?",
+          "type": "true_false",
+          "prompt": "Sur la question de la société, la conclusion la plus nuancée est que l’homme serait plus libre seul dans la forêt.",
           "options": [
-            "La société contraint l'homme mais lui permet aussi d'être libre",
-            "La société n'apporte que des malheurs",
-            "La société n'impose aucune contrainte",
-            "L'homme serait plus libre seul dans la forêt"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Une bonne conclusion reconnaît à la fois les contraintes et les bienfaits de la vie sociale."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : la conclusion nuancée est que la société contraint l’homme, mais lui permet aussi d’être libre."
         },
         {
           "id": "terminale_philo_conditions_liberte_l02_vie_en_societe_p06_relier",

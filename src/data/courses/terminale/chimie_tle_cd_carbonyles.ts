@@ -58,16 +58,15 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
           "paragraphText": "• Groupe carbonyle : le groupe C=O, un atome de carbone lié par une double liaison à un atome d'oxygène.\nUn composé carbonylé est un composé organique oxygéné qui comporte ce groupe.",
           "exercise": {
             "id": "terminale_c_chimie_l02_carbonyles_p01_q1",
-            "type": "mcq",
-            "prompt": "Un composé carbonylé est un composé organique oxygéné qui comporte :",
+            "type": "fill_words",
+            "prompt": "Un composé carbonylé est un composé organique oxygéné qui comporte le groupe ___ C=O.",
             "options": [
-              "Le groupe hydroxyle –OH",
-              "Le groupe carbonyle C=O",
-              "Le groupe carboxyle –COOH",
-              "Le groupe amine –NH₂"
+              "carbonyle",
+              "carboxyle",
+              "hydroxyle"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Par définition, un composé carbonylé possède le groupe carbonyle C=O ; ce groupe caractérise les aldéhydes et les cétones."
+            "correctAnswerIndex": 0,
+            "explanation": "Le groupe carboxyle –COOH est celui des acides."
           }
         },
         {
@@ -121,16 +120,14 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
           "paragraphText": "• Cétone : composé carbonylé dont le groupe carbonyle est lié à deux groupements alkyles R₁ et R₂, différents d'un atome d'hydrogène.\nSa formule générale s'écrit R₁–CO–R₂.",
           "exercise": {
             "id": "terminale_c_chimie_l02_carbonyles_p01_q4",
-            "type": "mcq",
-            "prompt": "Dans une cétone, le groupe carbonyle est lié à :",
+            "type": "true_false",
+            "prompt": "Dans une cétone, le groupe carbonyle est lié à deux groupements alkyles.",
             "options": [
-              "Un atome d'hydrogène et un groupement alkyle",
-              "Un groupe hydroxyle",
-              "Deux atomes d'hydrogène",
-              "Deux groupements alkyles"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La formule générale R₁–CO–R₂ impose deux groupements alkyles, différents de H, de part et d'autre du carbonyle."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : il est donc à l’intérieur de la chaîne, jamais en bout."
           }
         },
         {
@@ -163,16 +160,15 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
           "paragraphText": "Certaines cétones sont d'un emploi courant comme solvants : l'acétone (propan-2-one) et la butan-2-one.\nLes aldéhydes, trop réactifs, ne sont pas utilisés comme solvants.",
           "exercise": {
             "id": "terminale_c_chimie_l02_carbonyles_p01_q6",
-            "type": "mcq",
-            "prompt": "L'acétone, d'un emploi courant au laboratoire et dans les dissolvants, est :",
+            "type": "fill_words",
+            "prompt": "L’acétone, utilisée dans les dissolvants, est la ___.",
             "options": [
-              "Un aldéhyde utilisé comme solvant",
-              "La propan-2-one, une cétone utilisée comme solvant",
-              "Un alcool utilisé comme solvant",
-              "Un acide carboxylique"
+              "propan-2-one",
+              "butan-2-one",
+              "pentan-3-one"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'acétone est la propan-2-one (propanone), une cétone couramment employée comme solvant polaire aprotique."
+            "correctAnswerIndex": 0,
+            "explanation": "CH₃–CO–CH₃, la plus simple des cétones."
           }
         },
         {
@@ -211,16 +207,15 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_chimie_l02_carbonyles_p01_q1",
-          "type": "mcq",
-          "prompt": "Un composé carbonylé est un composé organique oxygéné qui comporte :",
+          "type": "fill_words",
+          "prompt": "Un composé carbonylé est un composé organique oxygéné qui comporte le groupe ___ C=O.",
           "options": [
-            "Le groupe hydroxyle –OH",
-            "Le groupe carbonyle C=O",
-            "Le groupe carboxyle –COOH",
-            "Le groupe amine –NH₂"
+            "carbonyle",
+            "carboxyle",
+            "hydroxyle"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Par définition, un composé carbonylé possède le groupe carbonyle C=O ; ce groupe caractérise les aldéhydes et les cétones."
+          "correctAnswerIndex": 0,
+          "explanation": "Le groupe carboxyle –COOH est celui des acides."
         },
         {
           "id": "terminale_c_chimie_l02_carbonyles_p01_q2",
@@ -250,16 +245,14 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l02_carbonyles_p01_q4",
-          "type": "mcq",
-          "prompt": "Dans une cétone, le groupe carbonyle est lié à :",
+          "type": "true_false",
+          "prompt": "Dans une cétone, le groupe carbonyle est lié à deux groupements alkyles.",
           "options": [
-            "Un atome d'hydrogène et un groupement alkyle",
-            "Un groupe hydroxyle",
-            "Deux atomes d'hydrogène",
-            "Deux groupements alkyles"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La formule générale R₁–CO–R₂ impose deux groupements alkyles, différents de H, de part et d'autre du carbonyle."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : il est donc à l’intérieur de la chaîne, jamais en bout."
         },
         {
           "id": "terminale_c_chimie_l02_carbonyles_p01_q5",
@@ -276,16 +269,15 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l02_carbonyles_p01_q6",
-          "type": "mcq",
-          "prompt": "L'acétone, d'un emploi courant au laboratoire et dans les dissolvants, est :",
+          "type": "fill_words",
+          "prompt": "L’acétone, utilisée dans les dissolvants, est la ___.",
           "options": [
-            "Un aldéhyde utilisé comme solvant",
-            "La propan-2-one, une cétone utilisée comme solvant",
-            "Un alcool utilisé comme solvant",
-            "Un acide carboxylique"
+            "propan-2-one",
+            "butan-2-one",
+            "pentan-3-one"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'acétone est la propan-2-one (propanone), une cétone couramment employée comme solvant polaire aprotique."
+          "correctAnswerIndex": 0,
+          "explanation": "CH₃–CO–CH₃, la plus simple des cétones."
         },
         {
           "id": "terminale_c_chimie_l02_carbonyles_p01_relier",
@@ -383,16 +375,14 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
           "paragraphText": "Piège : chercher l'indice du carbonyle dans le nom d'un aldéhyde.\nLe carbone fonctionnel d'un aldéhyde est toujours le carbone n°1, puisqu'il est en bout de chaîne : aucun indice n'est nécessaire.",
           "exercise": {
             "id": "terminale_c_chimie_l02_carbonyles_p02_q3",
-            "type": "mcq",
-            "prompt": "Dans le nom d'un aldéhyde, l'indice du carbone fonctionnel :",
+            "type": "true_false",
+            "prompt": "Dans le nom d’un aldéhyde, le carbone fonctionnel porte toujours l’indice 2.",
             "options": [
-              "Vaut toujours 1, car le carbonyle est en bout de chaîne",
-              "Doit être le plus grand possible",
-              "Vaut toujours 2",
-              "Se choisit librement"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Le groupe –CHO termine la chaîne : son carbone est nécessairement le carbone n°1."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : il porte toujours l’indice 1, car le carbonyle est en bout de chaîne."
           }
         },
         {
@@ -404,16 +394,15 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
           "paragraphText": "Exemple : le composé (A) de formule H–CHO est l'aldéhyde à un seul carbone.\nOn le nomme : méthanal.",
           "exercise": {
             "id": "terminale_c_chimie_l02_carbonyles_p02_q4",
-            "type": "mcq",
-            "prompt": "Le composé H–CHO se nomme :",
+            "type": "fill_words",
+            "prompt": "Le composé H–CHO se nomme le ___.",
             "options": [
-              "L'éthanal",
-              "Le méthanol",
-              "Le méthanal",
-              "L'acide méthanoïque"
+              "méthanal",
+              "méthanol",
+              "éthanal"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Un seul carbone (méthane → méth-) et un groupe –CHO (suffixe « al ») : c'est le méthanal."
+            "correctAnswerIndex": 0,
+            "explanation": "Un seul carbone et le suffixe « al »."
           }
         },
         {
@@ -446,16 +435,15 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
           "paragraphText": "Pour une cétone, on numérote la chaîne de façon que le carbone fonctionnel reçoive l'indice le plus faible.\nCH₃–CO–CH₂–CH₃ se nomme donc butan-2-one et non butan-3-one.",
           "exercise": {
             "id": "terminale_c_chimie_l02_carbonyles_p02_q6",
-            "type": "mcq",
-            "prompt": "Le composé CH₃–CO–CH₂–CH₃ se nomme :",
+            "type": "fill_words",
+            "prompt": "Le composé CH₃–CO–CH₂–CH₃ se nomme la ___.",
             "options": [
-              "La butan-3-one",
-              "Le butanal",
-              "La butan-2-one",
-              "Le butan-2-ol"
+              "butan-2-one",
+              "butan-3-one",
+              "propanone"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le carbonyle reçoit l'indice le plus faible, ici 2 : c'est la butan-2-one (butanone)."
+            "correctAnswerIndex": 0,
+            "explanation": "4 carbones, C=O en position 2 (le plus petit indice)."
           }
         },
         {
@@ -520,29 +508,26 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l02_carbonyles_p02_q3",
-          "type": "mcq",
-          "prompt": "Dans le nom d'un aldéhyde, l'indice du carbone fonctionnel :",
+          "type": "true_false",
+          "prompt": "Dans le nom d’un aldéhyde, le carbone fonctionnel porte toujours l’indice 2.",
           "options": [
-            "Vaut toujours 1, car le carbonyle est en bout de chaîne",
-            "Doit être le plus grand possible",
-            "Vaut toujours 2",
-            "Se choisit librement"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Le groupe –CHO termine la chaîne : son carbone est nécessairement le carbone n°1."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : il porte toujours l’indice 1, car le carbonyle est en bout de chaîne."
         },
         {
           "id": "terminale_c_chimie_l02_carbonyles_p02_q4",
-          "type": "mcq",
-          "prompt": "Le composé H–CHO se nomme :",
+          "type": "fill_words",
+          "prompt": "Le composé H–CHO se nomme le ___.",
           "options": [
-            "L'éthanal",
-            "Le méthanol",
-            "Le méthanal",
-            "L'acide méthanoïque"
+            "méthanal",
+            "méthanol",
+            "éthanal"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Un seul carbone (méthane → méth-) et un groupe –CHO (suffixe « al ») : c'est le méthanal."
+          "correctAnswerIndex": 0,
+          "explanation": "Un seul carbone et le suffixe « al »."
         },
         {
           "id": "terminale_c_chimie_l02_carbonyles_p02_q5",
@@ -559,16 +544,15 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l02_carbonyles_p02_q6",
-          "type": "mcq",
-          "prompt": "Le composé CH₃–CO–CH₂–CH₃ se nomme :",
+          "type": "fill_words",
+          "prompt": "Le composé CH₃–CO–CH₂–CH₃ se nomme la ___.",
           "options": [
-            "La butan-3-one",
-            "Le butanal",
-            "La butan-2-one",
-            "Le butan-2-ol"
+            "butan-2-one",
+            "butan-3-one",
+            "propanone"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le carbonyle reçoit l'indice le plus faible, ici 2 : c'est la butan-2-one (butanone)."
+          "correctAnswerIndex": 0,
+          "explanation": "4 carbones, C=O en position 2 (le plus petit indice)."
         },
         {
           "id": "terminale_c_chimie_l02_carbonyles_p02_relier",
@@ -624,16 +608,15 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
           "paragraphText": "• 2,4-DNPH : 2,4-dinitrophénylhydrazine, le réactif du test commun aux composés carbonylés.\nC'est la propriété commune des aldéhydes et des cétones : tous deux donnent un précipité jaune-orangé.",
           "exercise": {
             "id": "terminale_c_chimie_l02_carbonyles_p03_q1",
-            "type": "mcq",
-            "prompt": "Quel réactif permet de caractériser l'ensemble des composés carbonylés ?",
+            "type": "fill_words",
+            "prompt": "Le réactif qui caractérise l’ensemble des composés carbonylés est la ___.",
             "options": [
-              "La liqueur de Fehling",
-              "Le réactif de Schiff",
-              "La 2,4-dinitrophénylhydrazine",
-              "Le réactif de Tollens"
+              "2,4-DNPH",
+              "liqueur de Fehling",
+              "soude"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La 2,4-DNPH est le test commun aux aldéhydes et aux cétones ; Fehling, Tollens et Schiff ne réagissent qu'avec les aldéhydes."
+            "correctAnswerIndex": 0,
+            "explanation": "La liqueur de Fehling ne réagit qu’avec les aldéhydes."
           }
         },
         {
@@ -666,16 +649,14 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
           "paragraphText": "Avec la 2,4-DNPH, un aldéhyde comme une cétone donnent le même précipité jaune-orangé.\nC'est pour cela qu'on parle de test commun.",
           "exercise": {
             "id": "terminale_c_chimie_l02_carbonyles_p03_q3",
-            "type": "mcq",
-            "prompt": "Avec la 2,4-DNPH, on observe un précipité jaune-orangé pour :",
+            "type": "true_false",
+            "prompt": "La 2,4-DNPH donne un précipité jaune-orangé avec les aldéhydes et avec les cétones.",
             "options": [
-              "Les aldéhydes uniquement",
-              "Les cétones uniquement",
-              "Les aldéhydes et les cétones",
-              "Les alcools uniquement"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le test est commun aux deux familles de composés carbonylés."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : elle révèle le groupe carbonyle, commun aux deux familles."
           }
         },
         {
@@ -708,16 +689,15 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
           "paragraphText": "Exemple : on veut classer les composés suivants : butanal, CH₃–CH₂–CH₂–OH, CH₃–CH₂–CHO, CH₃–CH₂–COOH, butanone et CH₃–CO–CH₃.\nLes composés carbonylés sont ceux qui ont le groupe C=O seul : le butanal, CH₃–CH₂–CHO, la butanone et CH₃–CO–CH₃. CH₃–CH₂–CH₂–OH est un alcool et CH₃–CH₂–COOH un acide carboxylique.",
           "exercise": {
             "id": "terminale_c_chimie_l02_carbonyles_p03_q5",
-            "type": "mcq",
-            "prompt": "Parmi les composés suivants, lequel n'est pas un composé carbonylé ?",
+            "type": "fill_words",
+            "prompt": "L’acide propanoïque CH₃–CH₂–COOH n’est pas un composé ___.",
             "options": [
-              "Le butanal",
-              "La butanone",
-              "CH₃–CH₂–CHO",
-              "CH₃–CH₂–COOH"
+              "carbonylé",
+              "organique",
+              "oxygéné"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "CH₃–CH₂–COOH est un acide carboxylique (groupe –COOH) ; les trois autres possèdent le groupe carbonyle."
+            "correctAnswerIndex": 0,
+            "explanation": "C’est un acide carboxylique ; il ne donne pas de précipité avec la 2,4-DNPH."
           }
         },
         {
@@ -777,16 +757,15 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_chimie_l02_carbonyles_p03_q1",
-          "type": "mcq",
-          "prompt": "Quel réactif permet de caractériser l'ensemble des composés carbonylés ?",
+          "type": "fill_words",
+          "prompt": "Le réactif qui caractérise l’ensemble des composés carbonylés est la ___.",
           "options": [
-            "La liqueur de Fehling",
-            "Le réactif de Schiff",
-            "La 2,4-dinitrophénylhydrazine",
-            "Le réactif de Tollens"
+            "2,4-DNPH",
+            "liqueur de Fehling",
+            "soude"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La 2,4-DNPH est le test commun aux aldéhydes et aux cétones ; Fehling, Tollens et Schiff ne réagissent qu'avec les aldéhydes."
+          "correctAnswerIndex": 0,
+          "explanation": "La liqueur de Fehling ne réagit qu’avec les aldéhydes."
         },
         {
           "id": "terminale_c_chimie_l02_carbonyles_p03_q2",
@@ -803,16 +782,14 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l02_carbonyles_p03_q3",
-          "type": "mcq",
-          "prompt": "Avec la 2,4-DNPH, on observe un précipité jaune-orangé pour :",
+          "type": "true_false",
+          "prompt": "La 2,4-DNPH donne un précipité jaune-orangé avec les aldéhydes et avec les cétones.",
           "options": [
-            "Les aldéhydes uniquement",
-            "Les cétones uniquement",
-            "Les aldéhydes et les cétones",
-            "Les alcools uniquement"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le test est commun aux deux familles de composés carbonylés."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : elle révèle le groupe carbonyle, commun aux deux familles."
         },
         {
           "id": "terminale_c_chimie_l02_carbonyles_p03_q4",
@@ -829,16 +806,15 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l02_carbonyles_p03_q5",
-          "type": "mcq",
-          "prompt": "Parmi les composés suivants, lequel n'est pas un composé carbonylé ?",
+          "type": "fill_words",
+          "prompt": "L’acide propanoïque CH₃–CH₂–COOH n’est pas un composé ___.",
           "options": [
-            "Le butanal",
-            "La butanone",
-            "CH₃–CH₂–CHO",
-            "CH₃–CH₂–COOH"
+            "carbonylé",
+            "organique",
+            "oxygéné"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "CH₃–CH₂–COOH est un acide carboxylique (groupe –COOH) ; les trois autres possèdent le groupe carbonyle."
+          "correctAnswerIndex": 0,
+          "explanation": "C’est un acide carboxylique ; il ne donne pas de précipité avec la 2,4-DNPH."
         },
         {
           "id": "terminale_c_chimie_l02_carbonyles_p03_q6",
@@ -908,16 +884,15 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
           "paragraphText": "En présence d'un aldéhyde, le réactif de Schiff, qui est incolore, vire au rose.\nEn présence d'une cétone, il ne se passe rien.",
           "exercise": {
             "id": "terminale_c_chimie_l02_carbonyles_p04_q1",
-            "type": "mcq",
-            "prompt": "En présence d'un aldéhyde, le réactif de Schiff :",
+            "type": "fill_words",
+            "prompt": "En présence d’un aldéhyde, le réactif de Schiff vire au ___.",
             "options": [
-              "Donne un précipité jaune-orangé",
-              "Vire au rose",
-              "Donne un miroir d'argent",
-              "Reste incolore"
+              "rose",
+              "bleu",
+              "vert"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le virage au rose du réactif de Schiff est caractéristique des aldéhydes."
+            "correctAnswerIndex": 0,
+            "explanation": "Les cétones ne font pas virer le réactif de Schiff."
           }
         },
         {
@@ -929,16 +904,15 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
           "paragraphText": "Les aldéhydes réduisent le réactif de Tollens : en milieu basique, l'aldéhyde est oxydé en ion carboxylate et l'ion diammine argent [Ag(NH₃)₂]⁺ est réduit en argent métallique.\nL'argent se dépose sur les parois du tube : c'est le miroir d'argent.",
           "exercise": {
             "id": "terminale_c_chimie_l02_carbonyles_p04_q2",
-            "type": "mcq",
-            "prompt": "Le test de Tollens positif se reconnaît à :",
+            "type": "fill_words",
+            "prompt": "Un test de Tollens positif donne un miroir d’___.",
             "options": [
-              "Un précipité rouge brique",
-              "Une coloration rose",
-              "Un miroir d'argent",
-              "Un dégagement gazeux"
+              "argent",
+              "or",
+              "étain"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L'ion diammine argent est réduit en argent métallique, qui forme un miroir sur les parois du tube."
+            "correctAnswerIndex": 0,
+            "explanation": "Les ions argent sont réduits en argent métallique sur la paroi du tube."
           }
         },
         {
@@ -971,16 +945,14 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
           "paragraphText": "Piège : croire qu'une cétone, elle aussi carbonylée, réduit la liqueur de Fehling ou le réactif de Tollens.\nC'est faux : avec une cétone, les trois tests différenciants (Schiff, Tollens, Fehling) ne donnent rien.",
           "exercise": {
             "id": "terminale_c_chimie_l02_carbonyles_p04_q4",
-            "type": "mcq",
-            "prompt": "Une cétone réduit-elle la liqueur de Fehling ?",
+            "type": "true_false",
+            "prompt": "Une cétone réduit la liqueur de Fehling.",
             "options": [
-              "Oui, en donnant un précipité rouge brique",
-              "Oui, en donnant un miroir d'argent",
-              "Oui, en virant au rose",
-              "Non, les cétones ne sont pas réductrices"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Les aldéhydes sont des réducteurs, ce qui n'est pas le cas des cétones : une cétone ne donne pas de précipité rouge brique avec la liqueur de Fehling."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : les cétones ne sont pas réductrices ; seuls les aldéhydes donnent le précipité rouge brique."
           }
         },
         {
@@ -1061,29 +1033,27 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_chimie_l02_carbonyles_p04_q1",
-          "type": "mcq",
-          "prompt": "En présence d'un aldéhyde, le réactif de Schiff :",
+          "type": "fill_words",
+          "prompt": "En présence d’un aldéhyde, le réactif de Schiff vire au ___.",
           "options": [
-            "Donne un précipité jaune-orangé",
-            "Vire au rose",
-            "Donne un miroir d'argent",
-            "Reste incolore"
+            "rose",
+            "bleu",
+            "vert"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le virage au rose du réactif de Schiff est caractéristique des aldéhydes."
+          "correctAnswerIndex": 0,
+          "explanation": "Les cétones ne font pas virer le réactif de Schiff."
         },
         {
           "id": "terminale_c_chimie_l02_carbonyles_p04_q2",
-          "type": "mcq",
-          "prompt": "Le test de Tollens positif se reconnaît à :",
+          "type": "fill_words",
+          "prompt": "Un test de Tollens positif donne un miroir d’___.",
           "options": [
-            "Un précipité rouge brique",
-            "Une coloration rose",
-            "Un miroir d'argent",
-            "Un dégagement gazeux"
+            "argent",
+            "or",
+            "étain"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L'ion diammine argent est réduit en argent métallique, qui forme un miroir sur les parois du tube."
+          "correctAnswerIndex": 0,
+          "explanation": "Les ions argent sont réduits en argent métallique sur la paroi du tube."
         },
         {
           "id": "terminale_c_chimie_l02_carbonyles_p04_q3",
@@ -1100,16 +1070,14 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l02_carbonyles_p04_q4",
-          "type": "mcq",
-          "prompt": "Une cétone réduit-elle la liqueur de Fehling ?",
+          "type": "true_false",
+          "prompt": "Une cétone réduit la liqueur de Fehling.",
           "options": [
-            "Oui, en donnant un précipité rouge brique",
-            "Oui, en donnant un miroir d'argent",
-            "Oui, en virant au rose",
-            "Non, les cétones ne sont pas réductrices"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Les aldéhydes sont des réducteurs, ce qui n'est pas le cas des cétones : une cétone ne donne pas de précipité rouge brique avec la liqueur de Fehling."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : les cétones ne sont pas réductrices ; seuls les aldéhydes donnent le précipité rouge brique."
         },
         {
           "id": "terminale_c_chimie_l02_carbonyles_p04_q5",
@@ -1207,16 +1175,15 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
           "paragraphText": "En milieu basique, l'aldéhyde est oxydé en ion carboxylate : $\\mathrm{R-CHO + 3\\,OH^- \\longrightarrow R-COO^- + 2\\,H_2O + 2\\,e^-}$.\nCette demi-équation est commune aux réactions avec Tollens et avec Fehling.",
           "exercise": {
             "id": "terminale_c_chimie_l02_carbonyles_p05_q1",
-            "type": "mcq",
-            "prompt": "Dans les tests de Tollens et de Fehling, l'aldéhyde est oxydé en :",
+            "type": "fill_words",
+            "prompt": "Dans les tests de Tollens et de Fehling, l’aldéhyde est oxydé en ion ___.",
             "options": [
-              "Ion carboxylate",
-              "Dioxyde de carbone",
-              "Alcool primaire",
-              "Cétone"
+              "carboxylate",
+              "hydroxyde",
+              "ammonium"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La demi-équation d'oxydation transforme R–CHO en ion carboxylate R–COO⁻."
+            "explanation": "R–CHO devient R–COO⁻ en milieu basique."
           }
         },
         {
@@ -1249,16 +1216,15 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
           "paragraphText": "Dans la liqueur de Fehling, les ions cuivre II sont réduits en oxyde de cuivre I : $\\mathrm{2\\,Cu^{2+} + 2\\,OH^- + 2\\,e^- \\longrightarrow Cu_2O + H_2O}$.\nCu₂O est le précipité rouge brique observé.",
           "exercise": {
             "id": "terminale_c_chimie_l02_carbonyles_p05_q3",
-            "type": "mcq",
-            "prompt": "Dans la liqueur de Fehling, les ions cuivre II sont réduits en :",
+            "type": "fill_words",
+            "prompt": "Dans la liqueur de Fehling, les ions cuivre II sont réduits en oxyde de cuivre ___.",
             "options": [
-              "Cuivre métallique",
-              "Oxyde de cuivre II",
-              "Oxyde de cuivre I, Cu₂O",
-              "Ion cuivre I libre"
+              "I",
+              "II",
+              "III"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le produit de la réduction est l'oxyde de cuivre I, Cu₂O, précipité rouge brique."
+            "correctAnswerIndex": 0,
+            "explanation": "Cu₂O, le précipité rouge brique."
           }
         },
         {
@@ -1291,16 +1257,14 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
           "paragraphText": "Piège : écrire ces équations en milieu acide.\nLes réactions de Tollens et de Fehling se déroulent en milieu basique : les ions OH⁻ figurent dans les demi-équations et dans les bilans.",
           "exercise": {
             "id": "terminale_c_chimie_l02_carbonyles_p05_q5",
-            "type": "mcq",
-            "prompt": "Les réactions d'un aldéhyde avec les réactifs de Tollens et de Fehling ont lieu :",
+            "type": "true_false",
+            "prompt": "Les réactions d’un aldéhyde avec les réactifs de Tollens et de Fehling ont lieu en milieu basique.",
             "options": [
-              "En milieu basique",
-              "En milieu acide",
-              "En milieu neutre uniquement",
-              "En présence d'alumine"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Les deux réactions se déroulent en milieu basique : les ions OH⁻ apparaissent dans les équations."
+            "explanation": "Vrai : c’est pourquoi l’aldéhyde donne un ion carboxylate et non un acide."
           }
         },
         {
@@ -1360,16 +1324,15 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_chimie_l02_carbonyles_p05_q1",
-          "type": "mcq",
-          "prompt": "Dans les tests de Tollens et de Fehling, l'aldéhyde est oxydé en :",
+          "type": "fill_words",
+          "prompt": "Dans les tests de Tollens et de Fehling, l’aldéhyde est oxydé en ion ___.",
           "options": [
-            "Ion carboxylate",
-            "Dioxyde de carbone",
-            "Alcool primaire",
-            "Cétone"
+            "carboxylate",
+            "hydroxyde",
+            "ammonium"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La demi-équation d'oxydation transforme R–CHO en ion carboxylate R–COO⁻."
+          "explanation": "R–CHO devient R–COO⁻ en milieu basique."
         },
         {
           "id": "terminale_c_chimie_l02_carbonyles_p05_q2",
@@ -1386,16 +1349,15 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l02_carbonyles_p05_q3",
-          "type": "mcq",
-          "prompt": "Dans la liqueur de Fehling, les ions cuivre II sont réduits en :",
+          "type": "fill_words",
+          "prompt": "Dans la liqueur de Fehling, les ions cuivre II sont réduits en oxyde de cuivre ___.",
           "options": [
-            "Cuivre métallique",
-            "Oxyde de cuivre II",
-            "Oxyde de cuivre I, Cu₂O",
-            "Ion cuivre I libre"
+            "I",
+            "II",
+            "III"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le produit de la réduction est l'oxyde de cuivre I, Cu₂O, précipité rouge brique."
+          "correctAnswerIndex": 0,
+          "explanation": "Cu₂O, le précipité rouge brique."
         },
         {
           "id": "terminale_c_chimie_l02_carbonyles_p05_q4",
@@ -1412,16 +1374,14 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l02_carbonyles_p05_q5",
-          "type": "mcq",
-          "prompt": "Les réactions d'un aldéhyde avec les réactifs de Tollens et de Fehling ont lieu :",
+          "type": "true_false",
+          "prompt": "Les réactions d’un aldéhyde avec les réactifs de Tollens et de Fehling ont lieu en milieu basique.",
           "options": [
-            "En milieu basique",
-            "En milieu acide",
-            "En milieu neutre uniquement",
-            "En présence d'alumine"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Les deux réactions se déroulent en milieu basique : les ions OH⁻ apparaissent dans les équations."
+          "explanation": "Vrai : c’est pourquoi l’aldéhyde donne un ion carboxylate et non un acide."
         },
         {
           "id": "terminale_c_chimie_l02_carbonyles_p05_q6",
@@ -1497,16 +1457,15 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
           "paragraphText": "Pour un composé carbonylé $\\mathrm{C_nH_{2n}O}$, la masse molaire vaut $M = 14n + 16$.\nConnaître M permet donc de calculer n et d'écrire la formule brute.",
           "exercise": {
             "id": "terminale_c_chimie_l02_carbonyles_p06_q1",
-            "type": "mcq",
-            "prompt": "Un composé carbonylé a une masse molaire de $72\\ \\mathrm{g/mol}$. Sa formule brute est :",
+            "type": "fill_words",
+            "prompt": "Un composé carbonylé CₙH₂ₙO de masse molaire 72 g/mol a pour formule brute ___.",
             "options": [
-              "$\\mathrm{C_3H_6O}$",
-              "$\\mathrm{C_4H_8O}$",
-              "$\\mathrm{C_5H_{10}O}$",
-              "$\\mathrm{C_4H_8O_2}$"
+              "C₄H₈O",
+              "C₃H₆O",
+              "C₅H₁₀O"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "On résout $14n + 16 = 72$, soit $n = 4$ : la formule brute est $\\mathrm{C_4H_8O}$."
+            "correctAnswerIndex": 0,
+            "explanation": "14n + 16 = 72, donc n = 4."
           }
         },
         {
@@ -1560,16 +1519,14 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
           "paragraphText": "Exemple : un composé A ($\\mathrm{C_4H_8O}$) réagit avec la 2,4-DNPH mais donne un test négatif avec la liqueur de Fehling.\nOn conclut que A est une cétone : la butanone, CH₃–CO–CH₂–CH₃.",
           "exercise": {
             "id": "terminale_c_chimie_l02_carbonyles_p06_q4",
-            "type": "mcq",
-            "prompt": "Un composé réagit avec la 2,4-DNPH mais pas avec la liqueur de Fehling. C'est :",
+            "type": "true_false",
+            "prompt": "Un composé qui réagit avec la 2,4-DNPH mais pas avec la liqueur de Fehling est un aldéhyde.",
             "options": [
-              "Un aldéhyde",
-              "Un alcool primaire",
-              "Un acide carboxylique",
-              "Une cétone"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Carbonylé (DNPH positif) mais non réducteur (Fehling négatif) : c'est une cétone."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : c’est une cétone, car elle n’est pas réductrice."
           }
         },
         {
@@ -1602,16 +1559,15 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
           "paragraphText": "Exemple : un alcool saturé A ($\\mathrm{C_3H_8O}$) est oxydé en un composé B qui réagit avec la 2,4-DNPH et possède des propriétés réductrices.\nB est donc un aldéhyde, le propanal, et A est le propan-1-ol (alcool primaire).",
           "exercise": {
             "id": "terminale_c_chimie_l02_carbonyles_p06_q6",
-            "type": "mcq",
-            "prompt": "Un composé réagit avec la 2,4-DNPH et possède des propriétés réductrices. C'est :",
+            "type": "fill_words",
+            "prompt": "Un composé qui réagit avec la 2,4-DNPH et possède des propriétés réductrices est un ___.",
             "options": [
-              "Une cétone",
-              "Un aldéhyde",
-              "Un éther-oxyde",
-              "Un alcool tertiaire"
+              "aldéhyde",
+              "alcool",
+              "ester"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Être carbonylé (DNPH) et réducteur est la signature d'un aldéhyde ; les cétones ne sont pas réductrices."
+            "correctAnswerIndex": 0,
+            "explanation": "2,4-DNPH positive = carbonylé ; réducteur = aldéhyde."
           }
         },
         {
@@ -1650,16 +1606,15 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_chimie_l02_carbonyles_p06_q1",
-          "type": "mcq",
-          "prompt": "Un composé carbonylé a une masse molaire de $72\\ \\mathrm{g/mol}$. Sa formule brute est :",
+          "type": "fill_words",
+          "prompt": "Un composé carbonylé CₙH₂ₙO de masse molaire 72 g/mol a pour formule brute ___.",
           "options": [
-            "$\\mathrm{C_3H_6O}$",
-            "$\\mathrm{C_4H_8O}$",
-            "$\\mathrm{C_5H_{10}O}$",
-            "$\\mathrm{C_4H_8O_2}$"
+            "C₄H₈O",
+            "C₃H₆O",
+            "C₅H₁₀O"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "On résout $14n + 16 = 72$, soit $n = 4$ : la formule brute est $\\mathrm{C_4H_8O}$."
+          "correctAnswerIndex": 0,
+          "explanation": "14n + 16 = 72, donc n = 4."
         },
         {
           "id": "terminale_c_chimie_l02_carbonyles_p06_q2",
@@ -1689,16 +1644,14 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l02_carbonyles_p06_q4",
-          "type": "mcq",
-          "prompt": "Un composé réagit avec la 2,4-DNPH mais pas avec la liqueur de Fehling. C'est :",
+          "type": "true_false",
+          "prompt": "Un composé qui réagit avec la 2,4-DNPH mais pas avec la liqueur de Fehling est un aldéhyde.",
           "options": [
-            "Un aldéhyde",
-            "Un alcool primaire",
-            "Un acide carboxylique",
-            "Une cétone"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Carbonylé (DNPH positif) mais non réducteur (Fehling négatif) : c'est une cétone."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c’est une cétone, car elle n’est pas réductrice."
         },
         {
           "id": "terminale_c_chimie_l02_carbonyles_p06_q5",
@@ -1715,16 +1668,15 @@ export const CHIMIE_TLE_CD_L02_CARBONYLES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l02_carbonyles_p06_q6",
-          "type": "mcq",
-          "prompt": "Un composé réagit avec la 2,4-DNPH et possède des propriétés réductrices. C'est :",
+          "type": "fill_words",
+          "prompt": "Un composé qui réagit avec la 2,4-DNPH et possède des propriétés réductrices est un ___.",
           "options": [
-            "Une cétone",
-            "Un aldéhyde",
-            "Un éther-oxyde",
-            "Un alcool tertiaire"
+            "aldéhyde",
+            "alcool",
+            "ester"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Être carbonylé (DNPH) et réducteur est la signature d'un aldéhyde ; les cétones ne sont pas réductrices."
+          "correctAnswerIndex": 0,
+          "explanation": "2,4-DNPH positive = carbonylé ; réducteur = aldéhyde."
         },
         {
           "id": "terminale_c_chimie_l02_carbonyles_p06_relier",

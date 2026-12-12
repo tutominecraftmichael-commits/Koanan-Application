@@ -68,13 +68,12 @@ export const PHILO_TLE_L01_DISSERTATION: CurriculumChapter = {
           "paragraphText": "La phase préparatoire de compréhension du sujet comprend deux étapes :\n1. l'étude parcellaire ;\n2. la reformulation du sujet.",
           "exercise": {
             "id": "terminale_philo_methodologie_l01_dissertation_p01_q2",
-            "type": "mcq",
-            "prompt": "Quelles sont les deux étapes de la compréhension du sujet ?",
+            "type": "fill_words",
+            "prompt": "Les deux étapes de la compréhension du sujet sont l’étude parcellaire et la ___.",
             "options": [
-              "L'étude parcellaire et la reformulation",
-              "L'introduction et la conclusion",
-              "La critique interne et la critique externe",
-              "La thèse et l'antithèse"
+              "reformulation",
+              "conclusion",
+              "citation"
             ],
             "correctAnswerIndex": 0,
             "explanation": "On définit d'abord les mots, puis on reformule le sujet."
@@ -89,15 +88,14 @@ export const PHILO_TLE_L01_DISSERTATION: CurriculumChapter = {
           "paragraphText": "• Étude parcellaire : repérer les mots ou expressions essentiels du sujet et les définir selon le contexte.\nExemple : dans « Doit-on condamner le progrès technique ? », condamner = blâmer, rejeter, désapprouver.",
           "exercise": {
             "id": "terminale_philo_methodologie_l01_dissertation_p01_q3",
-            "type": "mcq",
-            "prompt": "Que fait-on pendant l'étude parcellaire ?",
+            "type": "fill_words",
+            "prompt": "Pendant l’étude parcellaire, on définit les mots essentiels du sujet selon le ___.",
             "options": [
-              "On rédige la conclusion",
-              "On cherche des citations",
-              "On recopie le sujet sans le lire",
-              "On définit les mots essentiels du sujet selon le contexte"
+              "contexte",
+              "hasard",
+              "lecteur"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "L'étude parcellaire découpe le sujet et définit chaque terme important."
           }
         },
@@ -131,16 +129,14 @@ export const PHILO_TLE_L01_DISSERTATION: CurriculumChapter = {
           "paragraphText": "Une reformulation ne doit pas déformer le sujet.\nRemplacer « condamner » par « admirer » inverse le sens : c'est un contresens.\nOn cherche des synonymes, pas des mots opposés.",
           "exercise": {
             "id": "terminale_philo_methodologie_l01_dissertation_p01_q5",
-            "type": "mcq",
-            "prompt": "Laquelle de ces reformulations change le sens du sujet « Doit-on condamner le progrès technique ? » ?",
+            "type": "true_false",
+            "prompt": "Reformuler « Doit-on condamner le progrès technique ? » en « Faut-il admirer le progrès technique ? » change le sens du sujet.",
             "options": [
-              "Faut-il blâmer le progrès technique ?",
-              "Faut-il admirer le progrès technique ?",
-              "A-t-on raison de rejeter les avancées techniques ?",
-              "Est-il juste de désapprouver le progrès technique ?"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "« Admirer » est le contraire de « condamner » : c'est un contresens."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : condamner, c’est blâmer ; admirer dit l’inverse. Une bonne reformulation : « Faut-il blâmer les avancées réalisées par la technique ? »."
           }
         },
         {
@@ -213,28 +209,26 @@ export const PHILO_TLE_L01_DISSERTATION: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_methodologie_l01_dissertation_p01_q2",
-          "type": "mcq",
-          "prompt": "Quelles sont les deux étapes de la compréhension du sujet ?",
+          "type": "fill_words",
+          "prompt": "Les deux étapes de la compréhension du sujet sont l’étude parcellaire et la ___.",
           "options": [
-            "L'étude parcellaire et la reformulation",
-            "L'introduction et la conclusion",
-            "La critique interne et la critique externe",
-            "La thèse et l'antithèse"
+            "reformulation",
+            "conclusion",
+            "citation"
           ],
           "correctAnswerIndex": 0,
           "explanation": "On définit d'abord les mots, puis on reformule le sujet."
         },
         {
           "id": "terminale_philo_methodologie_l01_dissertation_p01_q3",
-          "type": "mcq",
-          "prompt": "Que fait-on pendant l'étude parcellaire ?",
+          "type": "fill_words",
+          "prompt": "Pendant l’étude parcellaire, on définit les mots essentiels du sujet selon le ___.",
           "options": [
-            "On rédige la conclusion",
-            "On cherche des citations",
-            "On recopie le sujet sans le lire",
-            "On définit les mots essentiels du sujet selon le contexte"
+            "contexte",
+            "hasard",
+            "lecteur"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "L'étude parcellaire découpe le sujet et définit chaque terme important."
         },
         {
@@ -252,16 +246,14 @@ export const PHILO_TLE_L01_DISSERTATION: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_methodologie_l01_dissertation_p01_q5",
-          "type": "mcq",
-          "prompt": "Laquelle de ces reformulations change le sens du sujet « Doit-on condamner le progrès technique ? » ?",
+          "type": "true_false",
+          "prompt": "Reformuler « Doit-on condamner le progrès technique ? » en « Faut-il admirer le progrès technique ? » change le sens du sujet.",
           "options": [
-            "Faut-il blâmer le progrès technique ?",
-            "Faut-il admirer le progrès technique ?",
-            "A-t-on raison de rejeter les avancées techniques ?",
-            "Est-il juste de désapprouver le progrès technique ?"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "« Admirer » est le contraire de « condamner » : c'est un contresens."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : condamner, c’est blâmer ; admirer dit l’inverse. Une bonne reformulation : « Faut-il blâmer les avancées réalisées par la technique ? »."
         },
         {
           "id": "terminale_philo_methodologie_l01_dissertation_p01_q6",
@@ -330,13 +322,12 @@ export const PHILO_TLE_L01_DISSERTATION: CurriculumChapter = {
           "paragraphText": "• Problème : difficulté centrale que soulève le sujet.\nIl apparaît à partir d'une contradiction ou d'un paradoxe au cœur du sujet.",
           "exercise": {
             "id": "terminale_philo_methodologie_l01_dissertation_p02_q1",
-            "type": "mcq",
-            "prompt": "D'où naît le problème d'un sujet de dissertation ?",
+            "type": "fill_words",
+            "prompt": "Le problème d’un sujet naît d’une contradiction ou d’un ___ au cœur du sujet.",
             "options": [
-              "D'une contradiction ou d'un paradoxe au cœur du sujet",
-              "D'une citation apprise par cœur",
-              "D'un exemple personnel",
-              "De la longueur du sujet"
+              "paradoxe",
+              "exemple",
+              "résumé"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le problème surgit quand deux idées s'opposent dans le sujet."
@@ -351,15 +342,14 @@ export const PHILO_TLE_L01_DISSERTATION: CurriculumChapter = {
           "paragraphText": "• Aspects du problème : questions que suscite le problème.\nIls annoncent les axes du développement.",
           "exercise": {
             "id": "terminale_philo_methodologie_l01_dissertation_p02_q2",
-            "type": "mcq",
-            "prompt": "À quoi servent les aspects du problème ?",
+            "type": "fill_words",
+            "prompt": "Les aspects du problème annoncent les ___ du développement.",
             "options": [
-              "Ils remplacent la conclusion",
-              "Ils donnent les définitions des mots",
-              "Ils annoncent les axes du développement",
-              "Ils servent d'amorce"
+              "axes",
+              "titres",
+              "exemples"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Chaque aspect deviendra un axe de la réflexion."
           }
         },
@@ -414,16 +404,14 @@ export const PHILO_TLE_L01_DISSERTATION: CurriculumChapter = {
           "paragraphText": "Le thème dit de quoi on parle (la technique) ; le problème pose une question qui fait débat (la technique est-elle nuisible ?).\nUn problème se formule toujours comme une question.",
           "exercise": {
             "id": "terminale_philo_methodologie_l01_dissertation_p02_q5",
-            "type": "mcq",
-            "prompt": "Laquelle de ces formules est un problème, et non un simple thème ?",
+            "type": "true_false",
+            "prompt": "« La technique » est un problème de dissertation.",
             "options": [
-              "La technique",
-              "La technique est-elle nuisible ?",
-              "Le progrès technique au XXe siècle",
-              "Les machines"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Un problème est une question qui oppose plusieurs réponses possibles."
+            "explanation": "Faux : c’est un simple thème ; un problème se formule en question, par exemple « La technique est-elle nuisible ? »."
           }
         },
         {
@@ -483,28 +471,26 @@ export const PHILO_TLE_L01_DISSERTATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_philo_methodologie_l01_dissertation_p02_q1",
-          "type": "mcq",
-          "prompt": "D'où naît le problème d'un sujet de dissertation ?",
+          "type": "fill_words",
+          "prompt": "Le problème d’un sujet naît d’une contradiction ou d’un ___ au cœur du sujet.",
           "options": [
-            "D'une contradiction ou d'un paradoxe au cœur du sujet",
-            "D'une citation apprise par cœur",
-            "D'un exemple personnel",
-            "De la longueur du sujet"
+            "paradoxe",
+            "exemple",
+            "résumé"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le problème surgit quand deux idées s'opposent dans le sujet."
         },
         {
           "id": "terminale_philo_methodologie_l01_dissertation_p02_q2",
-          "type": "mcq",
-          "prompt": "À quoi servent les aspects du problème ?",
+          "type": "fill_words",
+          "prompt": "Les aspects du problème annoncent les ___ du développement.",
           "options": [
-            "Ils remplacent la conclusion",
-            "Ils donnent les définitions des mots",
-            "Ils annoncent les axes du développement",
-            "Ils servent d'amorce"
+            "axes",
+            "titres",
+            "exemples"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Chaque aspect deviendra un axe de la réflexion."
         },
         {
@@ -535,16 +521,14 @@ export const PHILO_TLE_L01_DISSERTATION: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_methodologie_l01_dissertation_p02_q5",
-          "type": "mcq",
-          "prompt": "Laquelle de ces formules est un problème, et non un simple thème ?",
+          "type": "true_false",
+          "prompt": "« La technique » est un problème de dissertation.",
           "options": [
-            "La technique",
-            "La technique est-elle nuisible ?",
-            "Le progrès technique au XXe siècle",
-            "Les machines"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Un problème est une question qui oppose plusieurs réponses possibles."
+          "explanation": "Faux : c’est un simple thème ; un problème se formule en question, par exemple « La technique est-elle nuisible ? »."
         },
         {
           "id": "terminale_philo_methodologie_l01_dissertation_p02_q6",
@@ -634,15 +618,14 @@ export const PHILO_TLE_L01_DISSERTATION: CurriculumChapter = {
           "paragraphText": "• Amorce : première phrase qui amène le sujet, souvent à partir d'un constat général ou d'une observation de la vie courante.\nExemple : « L'expérience quotidienne nous révèle le progrès vertigineux des sciences et techniques. »",
           "exercise": {
             "id": "terminale_philo_methodologie_l01_dissertation_p03_q2",
-            "type": "mcq",
-            "prompt": "Quel est le rôle de l'amorce ?",
+            "type": "fill_words",
+            "prompt": "L’amorce sert à amener ___ le sujet.",
             "options": [
-              "Donner la réponse finale au problème",
-              "Amener progressivement le sujet",
-              "Citer tous les auteurs",
-              "Résumer le développement"
+              "progressivement",
+              "brutalement",
+              "rarement"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "L'amorce introduit le sujet sans encore le traiter."
           }
         },
@@ -655,15 +638,14 @@ export const PHILO_TLE_L01_DISSERTATION: CurriculumChapter = {
           "paragraphText": "Après l'amorce, on montre la difficulté : souvent avec « Malheureusement », « Pourtant », « Cependant ».\nPuis on formule le problème : « Dès lors, doit-on souscrire à l'idée selon laquelle la technique est nuisible ? »",
           "exercise": {
             "id": "terminale_philo_methodologie_l01_dissertation_p03_q3",
-            "type": "mcq",
-            "prompt": "Quel mot sert souvent à faire apparaître le problème après l'amorce ?",
+            "type": "fill_words",
+            "prompt": "Après l’amorce, un mot comme « ___ » sert souvent à faire apparaître le problème.",
             "options": [
-              "« Enfin »",
-              "« Premièrement »",
-              "« Pourtant »",
-              "« En conclusion »"
+              "Pourtant",
+              "Enfin",
+              "Premièrement"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "« Pourtant » ou « Cependant » introduisent la contradiction qui fait naître le problème."
           }
         },
@@ -697,16 +679,14 @@ export const PHILO_TLE_L01_DISSERTATION: CurriculumChapter = {
           "paragraphText": "L'introduction pose le problème ; elle n'y répond pas.\nDonner son avis définitif dès l'introduction est une erreur : la réponse vient dans la conclusion.",
           "exercise": {
             "id": "terminale_philo_methodologie_l01_dissertation_p03_q5",
-            "type": "mcq",
-            "prompt": "Où donne-t-on la réponse au problème dans une dissertation ?",
+            "type": "true_false",
+            "prompt": "Dans une dissertation, la réponse au problème est donnée dans la conclusion.",
             "options": [
-              "Dans l'amorce",
-              "Dans l'étude parcellaire",
-              "Dans la conclusion",
-              "Dans la première phrase de l'introduction"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "On pose le problème au début et on y répond à la fin."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l’introduction pose le problème et ses aspects ; la conclusion fait le bilan et répond clairement."
           }
         },
         {
@@ -779,28 +759,26 @@ export const PHILO_TLE_L01_DISSERTATION: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_methodologie_l01_dissertation_p03_q2",
-          "type": "mcq",
-          "prompt": "Quel est le rôle de l'amorce ?",
+          "type": "fill_words",
+          "prompt": "L’amorce sert à amener ___ le sujet.",
           "options": [
-            "Donner la réponse finale au problème",
-            "Amener progressivement le sujet",
-            "Citer tous les auteurs",
-            "Résumer le développement"
+            "progressivement",
+            "brutalement",
+            "rarement"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "L'amorce introduit le sujet sans encore le traiter."
         },
         {
           "id": "terminale_philo_methodologie_l01_dissertation_p03_q3",
-          "type": "mcq",
-          "prompt": "Quel mot sert souvent à faire apparaître le problème après l'amorce ?",
+          "type": "fill_words",
+          "prompt": "Après l’amorce, un mot comme « ___ » sert souvent à faire apparaître le problème.",
           "options": [
-            "« Enfin »",
-            "« Premièrement »",
-            "« Pourtant »",
-            "« En conclusion »"
+            "Pourtant",
+            "Enfin",
+            "Premièrement"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "« Pourtant » ou « Cependant » introduisent la contradiction qui fait naître le problème."
         },
         {
@@ -818,16 +796,14 @@ export const PHILO_TLE_L01_DISSERTATION: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_methodologie_l01_dissertation_p03_q5",
-          "type": "mcq",
-          "prompt": "Où donne-t-on la réponse au problème dans une dissertation ?",
+          "type": "true_false",
+          "prompt": "Dans une dissertation, la réponse au problème est donnée dans la conclusion.",
           "options": [
-            "Dans l'amorce",
-            "Dans l'étude parcellaire",
-            "Dans la conclusion",
-            "Dans la première phrase de l'introduction"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "On pose le problème au début et on y répond à la fin."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l’introduction pose le problème et ses aspects ; la conclusion fait le bilan et répond clairement."
         },
         {
           "id": "terminale_philo_methodologie_l01_dissertation_p03_q6",
@@ -916,15 +892,14 @@ export const PHILO_TLE_L01_DISSERTATION: CurriculumChapter = {
           "paragraphText": "• Transition : phrase ou connecteur qui fait passer d'un argument ou d'un axe à un autre.\nExemples de connecteurs : « De plus », « Cependant », « Toutefois », « Par ailleurs ».",
           "exercise": {
             "id": "terminale_philo_methodologie_l01_dissertation_p04_q2",
-            "type": "mcq",
-            "prompt": "Quel connecteur marque le passage à un axe opposé ?",
+            "type": "fill_words",
+            "prompt": "Le connecteur « ___ » marque le passage à un axe opposé.",
             "options": [
-              "« De plus »",
-              "« Toutefois »",
-              "« Ainsi »",
-              "« Par exemple »"
+              "Toutefois",
+              "De plus",
+              "Ainsi"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "« Toutefois » introduit une idée qui s'oppose à la précédente."
           }
         },
@@ -937,15 +912,14 @@ export const PHILO_TLE_L01_DISSERTATION: CurriculumChapter = {
           "paragraphText": "Argument : la vie en société n'est pas toujours sûre, à cause de l'agressivité d'autrui.\nRéférences : Hobbes, « L'homme est un loup pour l'homme » ; Sartre, « L'enfer, c'est les autres » (Huis clos).\nPrécision : la formule de Hobbes vient du Du citoyen (De Cive), pas du Léviathan comme l'écrit le PDF.",
           "exercise": {
             "id": "terminale_philo_methodologie_l01_dissertation_p04_q3",
-            "type": "mcq",
-            "prompt": "Quel auteur a écrit « L'enfer, c'est les autres » ?",
+            "type": "fill_words",
+            "prompt": "« L’enfer, c’est les autres » est une formule de Jean-Paul ___.",
             "options": [
-              "Thomas Hobbes",
-              "Jean-Paul Sartre",
-              "Baruch Spinoza",
-              "Roger Garaudy"
+              "Sartre",
+              "Marat",
+              "Richter"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La formule vient de la pièce Huis clos de Sartre."
           }
         },
@@ -1000,16 +974,14 @@ export const PHILO_TLE_L01_DISSERTATION: CurriculumChapter = {
           "paragraphText": "Une citation seule ne suffit pas : elle doit appuyer un argument.\nOn énonce d'abord l'argument, puis on cite l'auteur, puis on explique le lien.",
           "exercise": {
             "id": "terminale_philo_methodologie_l01_dissertation_p04_q6",
-            "type": "mcq",
-            "prompt": "Quelle est la bonne façon d'utiliser une citation ?",
+            "type": "true_false",
+            "prompt": "Pour bien utiliser les citations, il suffit de les aligner sans explication.",
             "options": [
-              "Aligner des citations sans explication",
-              "Placer toutes les citations dans l'introduction",
-              "Énoncer l'argument, citer l'auteur, puis expliquer le lien",
-              "Inventer une citation"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La citation illustre et renforce un argument ; elle ne le remplace pas."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : on énonce l’argument, on cite l’auteur, puis on explique le lien entre la citation et l’argument."
           }
         },
         {
@@ -1061,28 +1033,26 @@ export const PHILO_TLE_L01_DISSERTATION: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_methodologie_l01_dissertation_p04_q2",
-          "type": "mcq",
-          "prompt": "Quel connecteur marque le passage à un axe opposé ?",
+          "type": "fill_words",
+          "prompt": "Le connecteur « ___ » marque le passage à un axe opposé.",
           "options": [
-            "« De plus »",
-            "« Toutefois »",
-            "« Ainsi »",
-            "« Par exemple »"
+            "Toutefois",
+            "De plus",
+            "Ainsi"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "« Toutefois » introduit une idée qui s'oppose à la précédente."
         },
         {
           "id": "terminale_philo_methodologie_l01_dissertation_p04_q3",
-          "type": "mcq",
-          "prompt": "Quel auteur a écrit « L'enfer, c'est les autres » ?",
+          "type": "fill_words",
+          "prompt": "« L’enfer, c’est les autres » est une formule de Jean-Paul ___.",
           "options": [
-            "Thomas Hobbes",
-            "Jean-Paul Sartre",
-            "Baruch Spinoza",
-            "Roger Garaudy"
+            "Sartre",
+            "Marat",
+            "Richter"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La formule vient de la pièce Huis clos de Sartre."
         },
         {
@@ -1113,16 +1083,14 @@ export const PHILO_TLE_L01_DISSERTATION: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_methodologie_l01_dissertation_p04_q6",
-          "type": "mcq",
-          "prompt": "Quelle est la bonne façon d'utiliser une citation ?",
+          "type": "true_false",
+          "prompt": "Pour bien utiliser les citations, il suffit de les aligner sans explication.",
           "options": [
-            "Aligner des citations sans explication",
-            "Placer toutes les citations dans l'introduction",
-            "Énoncer l'argument, citer l'auteur, puis expliquer le lien",
-            "Inventer une citation"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La citation illustre et renforce un argument ; elle ne le remplace pas."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : on énonce l’argument, on cite l’auteur, puis on explique le lien entre la citation et l’argument."
         },
         {
           "id": "terminale_philo_methodologie_l01_dissertation_p04_relier",
@@ -1177,15 +1145,14 @@ export const PHILO_TLE_L01_DISSERTATION: CurriculumChapter = {
           "paragraphText": "• Travail : activité consciente de transformation de la nature et de l'homme, production de biens utiles.\n• Humaniser : rendre humain, donner de la dignité, soustraire l'homme à l'animalité.",
           "exercise": {
             "id": "terminale_philo_methodologie_l01_dissertation_p05_q1",
-            "type": "mcq",
-            "prompt": "Que signifie « humaniser » ?",
+            "type": "fill_words",
+            "prompt": "« Humaniser », c’est rendre humain, donner de la ___.",
             "options": [
-              "Rendre riche",
-              "Rendre fatigué",
-              "Rendre humain, donner de la dignité",
-              "Rendre esclave"
+              "dignité",
+              "richesse",
+              "fatigue"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Humaniser, c'est élever l'homme au-dessus de l'animalité."
           }
         },
@@ -1198,13 +1165,12 @@ export const PHILO_TLE_L01_DISSERTATION: CurriculumChapter = {
           "paragraphText": "Argument : le travail est une activité consciente, propre à l'homme.\nMarx (Le Capital) : en agissant sur la nature, l'homme « modifie sa propre nature ».\nVoltaire (Candide) : « Le travail éloigne de nous trois grands maux : l'ennui, le vice et le besoin. »",
           "exercise": {
             "id": "terminale_philo_methodologie_l01_dissertation_p05_q2",
-            "type": "mcq",
-            "prompt": "Selon Voltaire, quels maux le travail éloigne-t-il ?",
+            "type": "fill_words",
+            "prompt": "Selon Voltaire, le travail éloigne de nous trois grands maux : l’ennui, le vice et le ___.",
             "options": [
-              "L'ennui, le vice et le besoin",
-              "La faim, la soif et le froid",
-              "La guerre, la peste et la famine",
-              "La peur, la colère et la tristesse"
+              "besoin",
+              "repos",
+              "plaisir"
             ],
             "correctAnswerIndex": 0,
             "explanation": "La formule de Candide : l'ennui, le vice et le besoin."
@@ -1219,16 +1185,14 @@ export const PHILO_TLE_L01_DISSERTATION: CurriculumChapter = {
           "paragraphText": "Argument : avec les machines et la division du travail, l'ouvrier perd sa dignité ; il est aliéné.\nMarx (Manuscrits de 1844) : « Le travail produit l'ouvrier en tant que marchandise. »",
           "exercise": {
             "id": "terminale_philo_methodologie_l01_dissertation_p05_q3",
-            "type": "mcq",
-            "prompt": "Selon Marx, que devient l'ouvrier dans le travail moderne ?",
+            "type": "true_false",
+            "prompt": "Selon Marx, dans le travail moderne, l’ouvrier devient une marchandise.",
             "options": [
-              "Un patron",
-              "Un philosophe",
-              "Un artiste libre",
-              "Une marchandise"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Pour Marx, le travail aliéné réduit l'ouvrier à une marchandise."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le travail produit l’ouvrier lui-même en tant que marchandise ; le travail aliène au lieu d’humaniser."
           }
         },
         {
@@ -1330,42 +1294,38 @@ export const PHILO_TLE_L01_DISSERTATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_philo_methodologie_l01_dissertation_p05_q1",
-          "type": "mcq",
-          "prompt": "Que signifie « humaniser » ?",
+          "type": "fill_words",
+          "prompt": "« Humaniser », c’est rendre humain, donner de la ___.",
           "options": [
-            "Rendre riche",
-            "Rendre fatigué",
-            "Rendre humain, donner de la dignité",
-            "Rendre esclave"
+            "dignité",
+            "richesse",
+            "fatigue"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Humaniser, c'est élever l'homme au-dessus de l'animalité."
         },
         {
           "id": "terminale_philo_methodologie_l01_dissertation_p05_q2",
-          "type": "mcq",
-          "prompt": "Selon Voltaire, quels maux le travail éloigne-t-il ?",
+          "type": "fill_words",
+          "prompt": "Selon Voltaire, le travail éloigne de nous trois grands maux : l’ennui, le vice et le ___.",
           "options": [
-            "L'ennui, le vice et le besoin",
-            "La faim, la soif et le froid",
-            "La guerre, la peste et la famine",
-            "La peur, la colère et la tristesse"
+            "besoin",
+            "repos",
+            "plaisir"
           ],
           "correctAnswerIndex": 0,
           "explanation": "La formule de Candide : l'ennui, le vice et le besoin."
         },
         {
           "id": "terminale_philo_methodologie_l01_dissertation_p05_q3",
-          "type": "mcq",
-          "prompt": "Selon Marx, que devient l'ouvrier dans le travail moderne ?",
+          "type": "true_false",
+          "prompt": "Selon Marx, dans le travail moderne, l’ouvrier devient une marchandise.",
           "options": [
-            "Un patron",
-            "Un philosophe",
-            "Un artiste libre",
-            "Une marchandise"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Pour Marx, le travail aliéné réduit l'ouvrier à une marchandise."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le travail produit l’ouvrier lui-même en tant que marchandise ; le travail aliène au lieu d’humaniser."
         },
         {
           "id": "terminale_philo_methodologie_l01_dissertation_p05_q4",

@@ -79,16 +79,11 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
           "paragraphText": "• $(u_n)$ est une suite arithmétique de raison $r$ lorsque pour tout entier $n$, $u_{n+1} - u_n = r$.\nLa différence de deux termes consécutifs est donc constante.\nPar exemple, on applique ce test à la suite définie par $u_n = 5n - 4$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p01_q2",
-            "type": "mcq",
-            "prompt": "Soit $u_n = 5n - 4$ pour tout entier naturel $n$. Que vaut $u_{n+1} - u_n$ ?",
-            "options": [
-              "$-4$",
-              "$5n$",
-              "$5$",
-              "$9$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "On calcule : $u_{n+1} - u_n = 5(n + 1) - 4 - (5n - 4) = 5$. La différence est constante : la suite est arithmétique de raison $5$."
+            "type": "fill_words",
+            "prompt": "Pour $u_n = 5n - 4$, la différence $u_{n+1} - u_n$ vaut ___.",
+            "options": ["$5$","$-4$","$5n$","$9$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$5(n + 1) - 4 - (5n - 4) = 5$ : la suite est arithmétique de raison $5$."
           }
         },
         {
@@ -100,16 +95,11 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
           "paragraphText": "• Avec $u_3 = 2$ et $u_{n+1} = u_n + 7$, on remplace $n$ par $3$ : $u_4 = u_3 + 7 = 2 + 7 = 9$.\nOn remplace ensuite $n$ par $4$ : $u_5 = u_4 + 7 = 9 + 7 = 16$.\nLa suite $(u_n)_{n \\geq 3}$ est arithmétique de raison $7$ et de premier terme $u_3 = 2$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p01_q3",
-            "type": "mcq",
-            "prompt": "Avec $u_3 = 2$ et $u_{n+1} = u_n + 7$, que vaut $u_5$ ?",
-            "options": [
-              "$14$",
-              "$16$",
-              "$9$",
-              "$23$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "On calcule d'abord $u_4 = u_3 + 7 = 9$, puis $u_5 = u_4 + 7 = 16$."
+            "type": "fill_words",
+            "prompt": "Avec $u_3 = 2$ et $u_{n+1} = u_n + 7$, le terme $u_5$ vaut ___.",
+            "options": ["$16$","$14$","$9$","$23$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$u_4 = 9$ puis $u_5 = 16$."
           }
         },
         {
@@ -142,16 +132,11 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
           "paragraphText": "• La suite $(v_n)_{n \\geq 1}$ définie par $v_1 = 1350$ et $v_{n+1} = v_n + 200$ est arithmétique de raison $200$.\nOn obtient $v_n = v_1 + (n - 1) \\times 200 = 1350 + (n - 1) \\times 200 = 1150 + 200n$.\nDonc $v_{21} = 1150 + 200 \\times 21 = 5350$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p01_q5",
-            "type": "mcq",
-            "prompt": "Pour la suite arithmétique de premier terme $v_1 = 1350$ et de raison $200$, que vaut $v_{21}$ ?",
-            "options": [
-              "$5550$",
-              "$5350$",
-              "$1550$",
-              "$4200$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "On part du premier terme $v_1$ : $v_{21} = v_1 + (21 - 1) \\times 200 = 1350 + 4000 = 5350$."
+            "type": "true_false",
+            "prompt": "Pour la suite arithmétique de premier terme $v_1 = 1350$ et de raison $200$, on a $v_{21} = 5350$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $v_{21} = v_1 + 20 \\times 200 = 1350 + 4000 = 5350$."
           }
         },
         {
@@ -224,29 +209,19 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p01_q2",
-          "type": "mcq",
-          "prompt": "Soit $u_n = 5n - 4$ pour tout entier naturel $n$. Que vaut $u_{n+1} - u_n$ ?",
-          "options": [
-            "$-4$",
-            "$5n$",
-            "$5$",
-            "$9$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "On calcule : $u_{n+1} - u_n = 5(n + 1) - 4 - (5n - 4) = 5$. La différence est constante : la suite est arithmétique de raison $5$."
+          "type": "fill_words",
+          "prompt": "Pour $u_n = 5n - 4$, la différence $u_{n+1} - u_n$ vaut ___.",
+          "options": ["$5$","$-4$","$5n$","$9$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$5(n + 1) - 4 - (5n - 4) = 5$ : la suite est arithmétique de raison $5$."
         },
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p01_q3",
-          "type": "mcq",
-          "prompt": "Avec $u_3 = 2$ et $u_{n+1} = u_n + 7$, que vaut $u_5$ ?",
-          "options": [
-            "$14$",
-            "$16$",
-            "$9$",
-            "$23$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "On calcule d'abord $u_4 = u_3 + 7 = 9$, puis $u_5 = u_4 + 7 = 16$."
+          "type": "fill_words",
+          "prompt": "Avec $u_3 = 2$ et $u_{n+1} = u_n + 7$, le terme $u_5$ vaut ___.",
+          "options": ["$16$","$14$","$9$","$23$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$u_4 = 9$ puis $u_5 = 16$."
         },
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p01_q4",
@@ -263,16 +238,11 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p01_q5",
-          "type": "mcq",
-          "prompt": "Pour la suite arithmétique de premier terme $v_1 = 1350$ et de raison $200$, que vaut $v_{21}$ ?",
-          "options": [
-            "$5550$",
-            "$5350$",
-            "$1550$",
-            "$4200$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "On part du premier terme $v_1$ : $v_{21} = v_1 + (21 - 1) \\times 200 = 1350 + 4000 = 5350$."
+          "type": "true_false",
+          "prompt": "Pour la suite arithmétique de premier terme $v_1 = 1350$ et de raison $200$, on a $v_{21} = 5350$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $v_{21} = v_1 + 20 \\times 200 = 1350 + 4000 = 5350$."
         },
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p01_q6",
@@ -351,16 +321,11 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
           "paragraphText": "• Le sens de variation d'une suite arithmétique se lit sur le signe de sa raison $r$, sans calculer les termes.\nSi $r > 0$, chaque terme est plus grand que le précédent ; si $r < 0$, chaque terme est plus petit que le précédent.\nSi $r = 0$, tous les termes sont égaux.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p02_q1",
-            "type": "mcq",
-            "prompt": "Le sens de variation d'une suite arithmétique se détermine à partir :",
-            "options": [
-              "De son premier terme",
-              "Du signe de sa raison",
-              "Du nombre de ses termes",
-              "De la somme de ses termes"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Chaque terme s'obtient en ajoutant la raison $r$ : c'est donc son signe qui décide si la suite monte, descend ou reste constante."
+            "type": "fill_words",
+            "prompt": "Le sens de variation d'une suite arithmétique se détermine à partir du signe de sa ___.",
+            "options": ["raison","somme","longueur"],
+            "correctAnswerIndex": 0,
+            "explanation": "Raison positive : croissante ; négative : décroissante ; nulle : constante."
           }
         },
         {
@@ -372,16 +337,11 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
           "paragraphText": "• Une suite arithmétique est croissante si sa raison est positive.\n• Elle est décroissante si sa raison est négative.\n• Elle est constante si sa raison est nulle.\nTout se lit donc sur le signe de $r$, sans calculer les termes.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p02_q2",
-            "type": "mcq",
-            "prompt": "Une suite arithmétique de raison $r = -2$ est :",
-            "options": [
-              "Croissante",
-              "Constante",
-              "Décroissante",
-              "Ni croissante ni décroissante"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "La raison $-2$ est négative : d'après la propriété, la suite est décroissante."
+            "type": "true_false",
+            "prompt": "Une suite arithmétique de raison $r = -2$ est croissante.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : sa raison est négative, elle est décroissante."
           }
         },
         {
@@ -477,16 +437,11 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
           "paragraphText": "• Piège classique : de $u_p$ à $u_n$, le nombre de termes est $n - p + 1$, et non $n - p$.\nPar exemple, de $u_1$ à $u_{26}$, il y a $26 - 1 + 1 = 26$ termes.\nOublier le « $+1$ » fausse toutes les sommes.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p02_q7",
-            "type": "mcq",
-            "prompt": "De $u_1$ à $u_{26}$, combien y a-t-il de termes consécutifs ?",
-            "options": [
-              "$25$",
-              "$27$",
-              "$24$",
-              "$26$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le nombre de termes de $u_p$ à $u_n$ est $n - p + 1$ : ici $26 - 1 + 1 = 26$ termes."
+            "type": "fill_words",
+            "prompt": "De $u_1$ à $u_{26}$, il y a ___ termes consécutifs.",
+            "options": ["$26$","$25$","$27$","$24$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$26 - 1 + 1 = 26$ termes."
           }
         },
         {
@@ -525,29 +480,19 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p02_q1",
-          "type": "mcq",
-          "prompt": "Le sens de variation d'une suite arithmétique se détermine à partir :",
-          "options": [
-            "De son premier terme",
-            "Du signe de sa raison",
-            "Du nombre de ses termes",
-            "De la somme de ses termes"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Chaque terme s'obtient en ajoutant la raison $r$ : c'est donc son signe qui décide si la suite monte, descend ou reste constante."
+          "type": "fill_words",
+          "prompt": "Le sens de variation d'une suite arithmétique se détermine à partir du signe de sa ___.",
+          "options": ["raison","somme","longueur"],
+          "correctAnswerIndex": 0,
+          "explanation": "Raison positive : croissante ; négative : décroissante ; nulle : constante."
         },
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p02_q2",
-          "type": "mcq",
-          "prompt": "Une suite arithmétique de raison $r = -2$ est :",
-          "options": [
-            "Croissante",
-            "Constante",
-            "Décroissante",
-            "Ni croissante ni décroissante"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "La raison $-2$ est négative : d'après la propriété, la suite est décroissante."
+          "type": "true_false",
+          "prompt": "Une suite arithmétique de raison $r = -2$ est croissante.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : sa raison est négative, elle est décroissante."
         },
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p02_q3",
@@ -603,16 +548,11 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p02_q7",
-          "type": "mcq",
-          "prompt": "De $u_1$ à $u_{26}$, combien y a-t-il de termes consécutifs ?",
-          "options": [
-            "$25$",
-            "$27$",
-            "$24$",
-            "$26$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le nombre de termes de $u_p$ à $u_n$ est $n - p + 1$ : ici $26 - 1 + 1 = 26$ termes."
+          "type": "fill_words",
+          "prompt": "De $u_1$ à $u_{26}$, il y a ___ termes consécutifs.",
+          "options": ["$26$","$25$","$27$","$24$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$26 - 1 + 1 = 26$ termes."
         },
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p02_relier",
@@ -704,16 +644,11 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
           "paragraphText": "• Avec $t_0 = 1000000$ et $t_{n+1} = 0{,}9 t_n$, on obtient $t_1 = 0{,}9 \\times 1000000 = 900000$.\nDe même, $t_2 = 0{,}9 \\times 900000 = 810000$.\nChaque terme se calcule en multipliant le précédent par la raison $0{,}9$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p03_q2",
-            "type": "mcq",
-            "prompt": "Avec $t_0 = 1000000$ et $t_{n+1} = 0{,}9 t_n$, que vaut $t_2$ ?",
-            "options": [
-              "$800000$",
-              "$900000$",
-              "$810000$",
-              "$729000$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "On calcule $t_1 = 0{,}9 \\times 1000000 = 900000$, puis $t_2 = 0{,}9 \\times 900000 = 810000$."
+            "type": "fill_words",
+            "prompt": "Avec $t_0 = 1000000$ et $t_{n+1} = 0{,}9 t_n$, le terme $t_2$ vaut ___.",
+            "options": ["$810000$","$800000$","$900000$","$729000$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$t_1 = 900000$, puis $t_2 = 0{,}9 \\times 900000 = 810000$."
           }
         },
         {
@@ -725,16 +660,11 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
           "paragraphText": "• Si $(v_n)$ est géométrique de premier terme $v_0$ et de raison $q$ non nulle, alors pour tout entier naturel $n$, $v_n = v_0 q^n$.\nEn général, pour tous entiers naturels $n$ et $p$ avec $p \\leq n$, $v_n = v_p \\times q^{n-p}$.\nL'exposant compte le nombre de pas entre le rang connu et le rang cherché.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p03_q3",
-            "type": "mcq",
-            "prompt": "Une suite géométrique de premier terme $v_0$ et de raison $q$ a pour terme général :",
-            "options": [
-              "$v_n = v_0 + nq$",
-              "$v_n = v_0 q^n$",
-              "$v_n = n v_0$",
-              "$v_n = q v_0^n$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "C'est la propriété du terme général : $v_n = v_0 q^n$. La formule $v_0 + nq$ ressemblerait à une suite arithmétique."
+            "type": "true_false",
+            "prompt": "Une suite géométrique de premier terme $v_0$ et de raison $q$ a pour terme général $v_n = v_0 q^n$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : on multiplie $n$ fois par $q$ à partir de $v_0$."
           }
         },
         {
@@ -788,16 +718,11 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
           "paragraphText": "• Piège : pour une suite géométrique, on multiplie par la raison ; pour une suite arithmétique, on l'ajoute.\nPar exemple, si $u_0 = 2$ et $u_{n+1} = \\frac{1}{3} u_n$, la suite est géométrique de raison $\\frac{1}{3}$.\nDonc $u_1 = \\frac{1}{3} \\times 2$, et non $2 + \\frac{1}{3}$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p03_q6",
-            "type": "mcq",
-            "prompt": "Pour la suite géométrique de premier terme $u_0 = 2$ et de raison $\\frac{1}{3}$, que vaut $u_1$ ?",
-            "options": [
-              "$\\frac{7}{3}$",
-              "$6$",
-              "$\\frac{2}{3}$",
-              "$\\frac{1}{6}$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "On multiplie le premier terme par la raison : $u_1 = \\frac{1}{3} \\times 2 = \\frac{2}{3}$. La valeur $\\frac{7}{3}$ correspondrait à une addition, réflexe des suites arithmétiques."
+            "type": "fill_words",
+            "prompt": "Pour la suite géométrique de premier terme $u_0 = 2$ et de raison $\\frac{1}{3}$, le terme $u_1$ vaut ___.",
+            "options": ["$\\frac{2}{3}$","$\\frac{7}{3}$","$6$","$\\frac{1}{6}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$u_1 = \\frac{1}{3} \\times 2 = \\frac{2}{3}$."
           }
         },
         {
@@ -849,29 +774,19 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p03_q2",
-          "type": "mcq",
-          "prompt": "Avec $t_0 = 1000000$ et $t_{n+1} = 0{,}9 t_n$, que vaut $t_2$ ?",
-          "options": [
-            "$800000$",
-            "$900000$",
-            "$810000$",
-            "$729000$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "On calcule $t_1 = 0{,}9 \\times 1000000 = 900000$, puis $t_2 = 0{,}9 \\times 900000 = 810000$."
+          "type": "fill_words",
+          "prompt": "Avec $t_0 = 1000000$ et $t_{n+1} = 0{,}9 t_n$, le terme $t_2$ vaut ___.",
+          "options": ["$810000$","$800000$","$900000$","$729000$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$t_1 = 900000$, puis $t_2 = 0{,}9 \\times 900000 = 810000$."
         },
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p03_q3",
-          "type": "mcq",
-          "prompt": "Une suite géométrique de premier terme $v_0$ et de raison $q$ a pour terme général :",
-          "options": [
-            "$v_n = v_0 + nq$",
-            "$v_n = v_0 q^n$",
-            "$v_n = n v_0$",
-            "$v_n = q v_0^n$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "C'est la propriété du terme général : $v_n = v_0 q^n$. La formule $v_0 + nq$ ressemblerait à une suite arithmétique."
+          "type": "true_false",
+          "prompt": "Une suite géométrique de premier terme $v_0$ et de raison $q$ a pour terme général $v_n = v_0 q^n$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : on multiplie $n$ fois par $q$ à partir de $v_0$."
         },
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p03_q4",
@@ -901,16 +816,11 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p03_q6",
-          "type": "mcq",
-          "prompt": "Pour la suite géométrique de premier terme $u_0 = 2$ et de raison $\\frac{1}{3}$, que vaut $u_1$ ?",
-          "options": [
-            "$\\frac{7}{3}$",
-            "$6$",
-            "$\\frac{2}{3}$",
-            "$\\frac{1}{6}$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "On multiplie le premier terme par la raison : $u_1 = \\frac{1}{3} \\times 2 = \\frac{2}{3}$. La valeur $\\frac{7}{3}$ correspondrait à une addition, réflexe des suites arithmétiques."
+          "type": "fill_words",
+          "prompt": "Pour la suite géométrique de premier terme $u_0 = 2$ et de raison $\\frac{1}{3}$, le terme $u_1$ vaut ___.",
+          "options": ["$\\frac{2}{3}$","$\\frac{7}{3}$","$6$","$\\frac{1}{6}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$u_1 = \\frac{1}{3} \\times 2 = \\frac{2}{3}$."
         },
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p03_relier",
@@ -999,16 +909,11 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
           "paragraphText": "• Pour une suite géométrique à termes positifs de raison $q$ : si $0 < q < 1$, elle est décroissante.\n• Si $q > 1$, elle est croissante.\n• Si $q = 1$, elle est constante.\nLa propriété ne s'applique que pour les suites à termes positifs.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p04_q2",
-            "type": "mcq",
-            "prompt": "Une suite géométrique à termes positifs a pour premier terme $v_0 = 0{,}5$ et pour raison $q = 7$. Elle est :",
-            "options": [
-              "Décroissante",
-              "Croissante",
-              "Constante",
-              "Ni croissante ni décroissante"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le premier terme et la raison sont positifs et $q = 7 > 1$ : d'après la propriété, la suite est croissante."
+            "type": "fill_words",
+            "prompt": "Une suite géométrique à termes positifs, de premier terme $v_0 = 0{,}5$ et de raison $q = 7$, est ___.",
+            "options": ["croissante","décroissante","constante"],
+            "correctAnswerIndex": 0,
+            "explanation": "Termes positifs et $q > 1$ : la suite est croissante."
           }
         },
         {
@@ -1041,16 +946,11 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
           "paragraphText": "• Piège : la propriété de sens de variation suppose une suite à termes positifs.\nSi $(v_n)$ est une suite géométrique de raison un nombre réel négatif, alors elle n'est ni croissante, ni décroissante, ni constante.\nSes termes changent de signe à chaque rang : aucun des trois cas précédents ne s'applique.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p04_q4",
-            "type": "mcq",
-            "prompt": "Une suite géométrique de raison $q = -2$ est :",
-            "options": [
-              "Croissante",
-              "Décroissante",
-              "Constante",
-              "Ni croissante, ni décroissante, ni constante"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "C'est la remarque de la leçon : avec une raison négative, les termes alternent en signe, la suite n'est ni croissante, ni décroissante, ni constante."
+            "type": "true_false",
+            "prompt": "Une suite géométrique de raison $q = -2$ est croissante.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : avec une raison négative, les termes changent de signe à chaque rang ; la suite n'est ni croissante, ni décroissante, ni constante."
           }
         },
         {
@@ -1083,16 +983,11 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
           "paragraphText": "• La suite $(v_n)$ est géométrique de raison $q = \\frac{1}{2}$ et $v_3 = 12$.\nOn écrit $v_3 = v_1 \\times q^{3-1} = v_1 \\times \\left(\\frac{1}{2}\\right)^2 = v_1 \\times \\frac{1}{4}$.\nDonc $v_1 \\times \\frac{1}{4} = 12$, ce qui donne $v_1$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p04_q6",
-            "type": "mcq",
-            "prompt": "Pour la suite géométrique de raison $\\frac{1}{2}$ avec $v_3 = 12$, que vaut $v_1$ ?",
-            "options": [
-              "$3$",
-              "$48$",
-              "$24$",
-              "$6$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "De $v_3 = v_1 \\times \\frac{1}{4} = 12$, on tire $v_1 = 4 \\times 12 = 48$."
+            "type": "fill_words",
+            "prompt": "Pour la suite géométrique de raison $\\frac{1}{2}$ avec $v_3 = 12$, le terme $v_1$ vaut ___.",
+            "options": ["$48$","$3$","$24$","$6$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$v_3 = v_1 \\times \\left(\\frac{1}{2}\\right)^2$, donc $v_1 = 12 \\times 4 = 48$."
           }
         },
         {
@@ -1165,16 +1060,11 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p04_q2",
-          "type": "mcq",
-          "prompt": "Une suite géométrique à termes positifs a pour premier terme $v_0 = 0{,}5$ et pour raison $q = 7$. Elle est :",
-          "options": [
-            "Décroissante",
-            "Croissante",
-            "Constante",
-            "Ni croissante ni décroissante"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le premier terme et la raison sont positifs et $q = 7 > 1$ : d'après la propriété, la suite est croissante."
+          "type": "fill_words",
+          "prompt": "Une suite géométrique à termes positifs, de premier terme $v_0 = 0{,}5$ et de raison $q = 7$, est ___.",
+          "options": ["croissante","décroissante","constante"],
+          "correctAnswerIndex": 0,
+          "explanation": "Termes positifs et $q > 1$ : la suite est croissante."
         },
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p04_q3",
@@ -1191,16 +1081,11 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p04_q4",
-          "type": "mcq",
-          "prompt": "Une suite géométrique de raison $q = -2$ est :",
-          "options": [
-            "Croissante",
-            "Décroissante",
-            "Constante",
-            "Ni croissante, ni décroissante, ni constante"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "C'est la remarque de la leçon : avec une raison négative, les termes alternent en signe, la suite n'est ni croissante, ni décroissante, ni constante."
+          "type": "true_false",
+          "prompt": "Une suite géométrique de raison $q = -2$ est croissante.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : avec une raison négative, les termes changent de signe à chaque rang ; la suite n'est ni croissante, ni décroissante, ni constante."
         },
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p04_q5",
@@ -1217,16 +1102,11 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p04_q6",
-          "type": "mcq",
-          "prompt": "Pour la suite géométrique de raison $\\frac{1}{2}$ avec $v_3 = 12$, que vaut $v_1$ ?",
-          "options": [
-            "$3$",
-            "$48$",
-            "$24$",
-            "$6$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "De $v_3 = v_1 \\times \\frac{1}{4} = 12$, on tire $v_1 = 4 \\times 12 = 48$."
+          "type": "fill_words",
+          "prompt": "Pour la suite géométrique de raison $\\frac{1}{2}$ avec $v_3 = 12$, le terme $v_1$ vaut ___.",
+          "options": ["$48$","$3$","$24$","$6$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$v_3 = v_1 \\times \\left(\\frac{1}{2}\\right)^2$, donc $v_1 = 12 \\times 4 = 48$."
         },
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p04_q7",
@@ -1305,16 +1185,11 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
           "paragraphText": "• Une augmentation d'un montant fixe à chaque étape ajoute toujours la même quantité : elle est modélisée par une suite arithmétique, par exemple un capital qui augmente de $2500$ F CFA par mois.\n• Une augmentation d'un pourcentage fixe multiplie à chaque étape par le même coefficient : elle est modélisée par une suite géométrique, par exemple un capital qui augmente de $5\\%$ par mois.\nDistinguer ces deux modèles est la première étape de tout problème de placement ou de salaire.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p05_q1",
-            "type": "mcq",
-            "prompt": "Un salaire qui augmente de $4{,}5\\%$ chaque année suit le modèle d'une suite :",
-            "options": [
-              "Arithmétique",
-              "Constante",
-              "Géométrique",
-              "Ni arithmétique ni géométrique"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Une augmentation en pourcentage multiplie chaque année par le coefficient $1{,}045$ : c'est une suite géométrique. Un montant fixe ajouté donnerait une suite arithmétique."
+            "type": "fill_words",
+            "prompt": "Un salaire qui augmente de $4{,}5\\%$ chaque année suit le modèle d'une suite ___.",
+            "options": ["géométrique","arithmétique","constante"],
+            "correctAnswerIndex": 0,
+            "explanation": "Augmenter de $4{,}5\\%$, c'est multiplier par $1{,}045$ chaque année."
           }
         },
         {
@@ -1326,16 +1201,11 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
           "paragraphText": "• Si $(u_n)$ est arithmétique, alors pour tout entier non nul $n$, $\\frac{u_{n-1} + u_{n+1}}{2} = u_n$.\nLe terme $u_n$ est la moyenne de ses deux voisins.\nC'est une conséquence directe de $u_{n-1} = u_n - r$ et $u_{n+1} = u_n + r$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p05_q2",
-            "type": "mcq",
-            "prompt": "Pour une suite arithmétique et tout entier non nul $n$, $\\frac{u_{n-1} + u_{n+1}}{2}$ vaut :",
-            "options": [
-              "$u_{n+1}$",
-              "$u_{n-1}$",
-              "$u_n$",
-              "$2u_n$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Dans une suite arithmétique, $u_{n-1} + u_{n+1} = (u_n - r) + (u_n + r) = 2u_n$ : chaque terme est la moyenne de ses deux voisins."
+            "type": "fill_words",
+            "prompt": "Pour une suite arithmétique et tout entier non nul $n$, la moyenne $\\frac{u_{n-1} + u_{n+1}}{2}$ est égale à ___.",
+            "options": ["$u_n$","$u_{n+1}$","$u_{n-1}$","$2u_n$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$u_{n-1} = u_n - r$ et $u_{n+1} = u_n + r$ : leur moyenne vaut $u_n$."
           }
         },
         {
@@ -1389,16 +1259,11 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
           "paragraphText": "• Monsieur Yao est embauché le 1er janvier 2015 avec un salaire mensuel initial de $125000$ F CFA, augmenté de $12000$ F CFA chaque année.\nSes salaires mensuels forment une suite arithmétique : $U_1 = 137000$, $U_2 = 149000$, $U_3 = 161000$.\nLe salaire de janvier 2020 est le terme $U_5$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p05_q5",
-            "type": "mcq",
-            "prompt": "Monsieur Yao est embauché le 1er janvier 2015 avec un salaire mensuel de $125000$ F CFA, augmenté de $12000$ F CFA chaque 1er janvier. Son salaire mensuel au 1er janvier 2020 vaut :",
-            "options": [
-              "$173000$ F CFA",
-              "$161000$ F CFA",
-              "$185000$ F CFA",
-              "$197000$ F CFA"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "$U_5 = U_3 + 2 \\times 12000 = 161000 + 24000 = 185000$ F CFA : on ajoute la raison $12000$ cinq fois au salaire initial."
+            "type": "true_false",
+            "prompt": "Monsieur Yao est embauché le 1er janvier 2015 avec un salaire mensuel de $125000$ F CFA, augmenté de $12000$ F CFA chaque 1er janvier. Au 1er janvier 2020, son salaire mensuel vaut $185000$ F CFA.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $5$ augmentations de 2016 à 2020, soit $125000 + 5 \\times 12000 = 185000$ F CFA."
           }
         },
         {
@@ -1479,29 +1344,19 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p05_q1",
-          "type": "mcq",
-          "prompt": "Un salaire qui augmente de $4{,}5\\%$ chaque année suit le modèle d'une suite :",
-          "options": [
-            "Arithmétique",
-            "Constante",
-            "Géométrique",
-            "Ni arithmétique ni géométrique"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Une augmentation en pourcentage multiplie chaque année par le coefficient $1{,}045$ : c'est une suite géométrique. Un montant fixe ajouté donnerait une suite arithmétique."
+          "type": "fill_words",
+          "prompt": "Un salaire qui augmente de $4{,}5\\%$ chaque année suit le modèle d'une suite ___.",
+          "options": ["géométrique","arithmétique","constante"],
+          "correctAnswerIndex": 0,
+          "explanation": "Augmenter de $4{,}5\\%$, c'est multiplier par $1{,}045$ chaque année."
         },
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p05_q2",
-          "type": "mcq",
-          "prompt": "Pour une suite arithmétique et tout entier non nul $n$, $\\frac{u_{n-1} + u_{n+1}}{2}$ vaut :",
-          "options": [
-            "$u_{n+1}$",
-            "$u_{n-1}$",
-            "$u_n$",
-            "$2u_n$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Dans une suite arithmétique, $u_{n-1} + u_{n+1} = (u_n - r) + (u_n + r) = 2u_n$ : chaque terme est la moyenne de ses deux voisins."
+          "type": "fill_words",
+          "prompt": "Pour une suite arithmétique et tout entier non nul $n$, la moyenne $\\frac{u_{n-1} + u_{n+1}}{2}$ est égale à ___.",
+          "options": ["$u_n$","$u_{n+1}$","$u_{n-1}$","$2u_n$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$u_{n-1} = u_n - r$ et $u_{n+1} = u_n + r$ : leur moyenne vaut $u_n$."
         },
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p05_q3",
@@ -1531,16 +1386,11 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p05_q5",
-          "type": "mcq",
-          "prompt": "Monsieur Yao est embauché le 1er janvier 2015 avec un salaire mensuel de $125000$ F CFA, augmenté de $12000$ F CFA chaque 1er janvier. Son salaire mensuel au 1er janvier 2020 vaut :",
-          "options": [
-            "$173000$ F CFA",
-            "$161000$ F CFA",
-            "$185000$ F CFA",
-            "$197000$ F CFA"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "$U_5 = U_3 + 2 \\times 12000 = 161000 + 24000 = 185000$ F CFA : on ajoute la raison $12000$ cinq fois au salaire initial."
+          "type": "true_false",
+          "prompt": "Monsieur Yao est embauché le 1er janvier 2015 avec un salaire mensuel de $125000$ F CFA, augmenté de $12000$ F CFA chaque 1er janvier. Au 1er janvier 2020, son salaire mensuel vaut $185000$ F CFA.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $5$ augmentations de 2016 à 2020, soit $125000 + 5 \\times 12000 = 185000$ F CFA."
         },
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p05_q6",

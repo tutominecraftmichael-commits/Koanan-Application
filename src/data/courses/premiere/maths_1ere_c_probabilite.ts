@@ -62,16 +62,11 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
           "paragraphText": "• Exemple de la leçon : cinq boules numérotées de $1$ à $5$, indiscernables au toucher, sont dans un carton non transparent.\nChoisir une boule parmi elles est une expérience aléatoire.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l10_probabilite_p01_q2",
-            "type": "mcq",
-            "prompt": "Choisir une boule indiscernable au toucher parmi cinq boules numérotées est :",
-            "options": [
-              "Une expérience aléatoire",
-              "Un événement certain",
-              "Un événement impossible",
-              "Une expérience dont le résultat est connu"
-            ],
+            "type": "true_false",
+            "prompt": "Choisir une boule indiscernable au toucher parmi cinq boules numérotées est une expérience aléatoire.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "On ne sait pas quelle boule sortira, mais les résultats possibles sont connus."
+            "explanation": "Vrai : on connaît les résultats possibles (les cinq numéros) mais pas le résultat d'avance."
           }
         },
         {
@@ -83,16 +78,11 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
           "paragraphText": "• Définitions : chaque résultat possible d’une expérience aléatoire est une éventualité.\nL’ensemble de ces résultats possibles est l’univers des éventualités, noté $U$ ou $\\Omega$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l10_probabilite_p01_q3",
-            "type": "mcq",
-            "prompt": "L’ensemble de tous les résultats possibles d’une expérience aléatoire s’appelle :",
-            "options": [
-              "Un événement élémentaire",
-              "Une probabilité",
-              "Un événement impossible",
-              "L’univers des éventualités"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "L’univers regroupe toutes les éventualités de l’expérience."
+            "type": "fill_words",
+            "prompt": "L'ensemble de tous les résultats possibles d'une expérience aléatoire s'appelle l'___.",
+            "options": ["univers","éventualité","ensemble vide"],
+            "correctAnswerIndex": 0,
+            "explanation": "C'est l'univers des éventualités, souvent noté $U$ ou $\\Omega$."
           }
         },
         {
@@ -125,16 +115,11 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
           "paragraphText": "• Exemple de la leçon : pour une pièce, l’univers est $\\{P ; F\\}$.\nPour deux pièces, l’univers en extension est formé des quatre couples $(P, P)$, $(P, F)$, $(F, P)$ et $(F, F)$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l10_probabilite_p01_q5",
-            "type": "mcq",
-            "prompt": "Combien d’éventualités l’univers du lancer de deux pièces contient-il ?",
-            "options": [
-              "$4$",
-              "$3$",
-              "$2$",
-              "$6$"
-            ],
+            "type": "fill_words",
+            "prompt": "L'univers du lancer de deux pièces contient ___ éventualités.",
+            "options": ["$4$","$2$","$3$","$6$"],
             "correctAnswerIndex": 0,
-            "explanation": "Les quatre couples possibles sont $(P, P)$, $(P, F)$, $(F, P)$ et $(F, F)$."
+            "explanation": "Les éventualités sont $(P, P)$, $(P, F)$, $(F, P)$ et $(F, F)$ : il y en a $4$."
           }
         },
         {
@@ -207,29 +192,19 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l10_probabilite_p01_q2",
-          "type": "mcq",
-          "prompt": "Choisir une boule indiscernable au toucher parmi cinq boules numérotées est :",
-          "options": [
-            "Une expérience aléatoire",
-            "Un événement certain",
-            "Un événement impossible",
-            "Une expérience dont le résultat est connu"
-          ],
+          "type": "true_false",
+          "prompt": "Choisir une boule indiscernable au toucher parmi cinq boules numérotées est une expérience aléatoire.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "On ne sait pas quelle boule sortira, mais les résultats possibles sont connus."
+          "explanation": "Vrai : on connaît les résultats possibles (les cinq numéros) mais pas le résultat d'avance."
         },
         {
           "id": "premiere_c_maths_numerique_l10_probabilite_p01_q3",
-          "type": "mcq",
-          "prompt": "L’ensemble de tous les résultats possibles d’une expérience aléatoire s’appelle :",
-          "options": [
-            "Un événement élémentaire",
-            "Une probabilité",
-            "Un événement impossible",
-            "L’univers des éventualités"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "L’univers regroupe toutes les éventualités de l’expérience."
+          "type": "fill_words",
+          "prompt": "L'ensemble de tous les résultats possibles d'une expérience aléatoire s'appelle l'___.",
+          "options": ["univers","éventualité","ensemble vide"],
+          "correctAnswerIndex": 0,
+          "explanation": "C'est l'univers des éventualités, souvent noté $U$ ou $\\Omega$."
         },
         {
           "id": "premiere_c_maths_numerique_l10_probabilite_p01_q4",
@@ -246,16 +221,11 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l10_probabilite_p01_q5",
-          "type": "mcq",
-          "prompt": "Combien d’éventualités l’univers du lancer de deux pièces contient-il ?",
-          "options": [
-            "$4$",
-            "$3$",
-            "$2$",
-            "$6$"
-          ],
+          "type": "fill_words",
+          "prompt": "L'univers du lancer de deux pièces contient ___ éventualités.",
+          "options": ["$4$","$2$","$3$","$6$"],
           "correctAnswerIndex": 0,
-          "explanation": "Les quatre couples possibles sont $(P, P)$, $(P, F)$, $(F, P)$ et $(F, F)$."
+          "explanation": "Les éventualités sont $(P, P)$, $(P, F)$, $(F, P)$ et $(F, F)$ : il y en a $4$."
         },
         {
           "id": "premiere_c_maths_numerique_l10_probabilite_p01_q6",
@@ -345,16 +315,11 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
           "paragraphText": "• Définition : lorsque l’événement est un singleton, on l’appelle événement élémentaire.\nExemple de la leçon : au lancer d’une pièce, obtenir pile est un événement élémentaire.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l10_probabilite_p02_q2",
-            "type": "mcq",
-            "prompt": "Un événement formé d’une seule éventualité est un événement :",
-            "options": [
-              "Impossible",
-              "Certain",
-              "Contraire",
-              "Élémentaire"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Un singleton de l’univers est un événement élémentaire."
+            "type": "fill_words",
+            "prompt": "Un événement formé d'une seule éventualité est un événement ___.",
+            "options": ["élémentaire","impossible","certain","contraire"],
+            "correctAnswerIndex": 0,
+            "explanation": "Un singleton $\\{e\\}$ est un événement élémentaire."
           }
         },
         {
@@ -366,16 +331,11 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
           "paragraphText": "• Définition : lorsque l’événement est l’ensemble vide, on l’appelle événement impossible.\nExemple de la leçon : obtenir le chiffre $7$ au lancer d’un dé numéroté de $1$ à $6$ est impossible.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l10_probabilite_p02_q3",
-            "type": "mcq",
-            "prompt": "Obtenir le chiffre $7$ au lancer d’un dé numéroté de $1$ à $6$ est un événement :",
-            "options": [
-              "Impossible",
-              "Certain",
-              "Élémentaire",
-              "Composé de six cas"
-            ],
-            "correctAnswerIndex": 0,
-            "explanation": "Le $7$ n’appartient pas à l’univers : l’événement est vide, donc impossible."
+            "type": "true_false",
+            "prompt": "Obtenir le chiffre $7$ au lancer d'un dé numéroté de $1$ à $6$ est un événement élémentaire.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : aucune face ne porte $7$ ; c'est un événement impossible, égal à l'ensemble vide."
           }
         },
         {
@@ -387,16 +347,11 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
           "paragraphText": "• Définition : lorsque l’événement est l’ensemble $U$ tout entier, on l’appelle événement certain.\nExemple de la leçon : pour une femme qui porte une grossesse, accoucher d’un garçon ou d’une fille est présenté comme un événement certain.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l10_probabilite_p02_q4",
-            "type": "mcq",
-            "prompt": "Un événement égal à l’univers $U$ tout entier est un événement :",
-            "options": [
-              "Impossible",
-              "Élémentaire",
-              "Certain",
-              "Incompatible"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "L’événement certain est l’univers lui-même."
+            "type": "fill_words",
+            "prompt": "Un événement égal à l'univers $U$ tout entier est un événement ___.",
+            "options": ["certain","impossible","élémentaire","incompatible"],
+            "correctAnswerIndex": 0,
+            "explanation": "L'univers est toujours réalisé : c'est l'événement certain."
           }
         },
         {
@@ -490,42 +445,27 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l10_probabilite_p02_q2",
-          "type": "mcq",
-          "prompt": "Un événement formé d’une seule éventualité est un événement :",
-          "options": [
-            "Impossible",
-            "Certain",
-            "Contraire",
-            "Élémentaire"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Un singleton de l’univers est un événement élémentaire."
+          "type": "fill_words",
+          "prompt": "Un événement formé d'une seule éventualité est un événement ___.",
+          "options": ["élémentaire","impossible","certain","contraire"],
+          "correctAnswerIndex": 0,
+          "explanation": "Un singleton $\\{e\\}$ est un événement élémentaire."
         },
         {
           "id": "premiere_c_maths_numerique_l10_probabilite_p02_q3",
-          "type": "mcq",
-          "prompt": "Obtenir le chiffre $7$ au lancer d’un dé numéroté de $1$ à $6$ est un événement :",
-          "options": [
-            "Impossible",
-            "Certain",
-            "Élémentaire",
-            "Composé de six cas"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "Le $7$ n’appartient pas à l’univers : l’événement est vide, donc impossible."
+          "type": "true_false",
+          "prompt": "Obtenir le chiffre $7$ au lancer d'un dé numéroté de $1$ à $6$ est un événement élémentaire.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : aucune face ne porte $7$ ; c'est un événement impossible, égal à l'ensemble vide."
         },
         {
           "id": "premiere_c_maths_numerique_l10_probabilite_p02_q4",
-          "type": "mcq",
-          "prompt": "Un événement égal à l’univers $U$ tout entier est un événement :",
-          "options": [
-            "Impossible",
-            "Élémentaire",
-            "Certain",
-            "Incompatible"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "L’événement certain est l’univers lui-même."
+          "type": "fill_words",
+          "prompt": "Un événement égal à l'univers $U$ tout entier est un événement ___.",
+          "options": ["certain","impossible","élémentaire","incompatible"],
+          "correctAnswerIndex": 0,
+          "explanation": "L'univers est toujours réalisé : c'est l'événement certain."
         },
         {
           "id": "premiere_c_maths_numerique_l10_probabilite_p02_q5",
@@ -618,16 +558,11 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
           "paragraphText": "• Définition du tableau : $A \\cap B$ correspond à l’événement « $A$ et $B$ ».\nUne éventualité le réalise lorsqu’elle réalise à la fois $A$ et $B$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l10_probabilite_p03_q1",
-            "type": "mcq",
-            "prompt": "L’événement « $A$ et $B$ » correspond à l’ensemble :",
-            "options": [
-              "$A \\cup B$",
-              "L’ensemble vide",
-              "Le complémentaire de $A$",
-              "$A \\cap B$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "L’intersection regroupe les éventualités communes à $A$ et à $B$."
+            "type": "fill_words",
+            "prompt": "L'événement « $A$ et $B$ » correspond à l'ensemble ___.",
+            "options": ["$A \\cap B$","$A \\cup B$","$\\emptyset$","$U$"],
+            "correctAnswerIndex": 0,
+            "explanation": "« $A$ et $B$ » est réalisé quand les deux le sont : c'est l'intersection $A \\cap B$."
           }
         },
         {
@@ -639,16 +574,11 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
           "paragraphText": "• Définition du tableau : $A \\cup B$ correspond à l’événement « $A$ ou $B$ ».\nUne éventualité le réalise lorsqu’elle réalise $A$ ou réalise $B$, au sens large.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l10_probabilite_p03_q2",
-            "type": "mcq",
-            "prompt": "L’événement « $A$ ou $B$ » correspond à l’ensemble :",
-            "options": [
-              "$A \\cap B$",
-              "Le complémentaire de $B$",
-              "$A \\cup B$",
-              "$\\emptyset$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "La réunion regroupe les éventualités de $A$ et celles de $B$."
+            "type": "fill_words",
+            "prompt": "L'événement « $A$ ou $B$ » correspond à l'ensemble ___.",
+            "options": ["$A \\cup B$","$A \\cap B$","$\\emptyset$","$U$"],
+            "correctAnswerIndex": 0,
+            "explanation": "« $A$ ou $B$ » est réalisé quand au moins l'un des deux l'est : c'est la réunion $A \\cup B$."
           }
         },
         {
@@ -681,16 +611,11 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
           "paragraphText": "• Définition : $A$ et $B$ sont incompatibles, ou disjoints, lorsque $A \\cap B = \\emptyset$.\nL’événement « $A$ et $B$ » est alors impossible.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l10_probabilite_p03_q4",
-            "type": "mcq",
-            "prompt": "Deux événements $A$ et $B$ sont incompatibles lorsque :",
-            "options": [
-              "$A \\cap B = \\emptyset$",
-              "$A \\cup B = \\emptyset$",
-              "$A = B$",
-              "$A \\cap B = U$"
-            ],
+            "type": "true_false",
+            "prompt": "Deux événements $A$ et $B$ sont incompatibles lorsque $A \\cap B = \\emptyset$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "Des événements disjoints n’ont aucune éventualité commune."
+            "explanation": "Vrai : ils ne peuvent pas être réalisés en même temps."
           }
         },
         {
@@ -771,29 +696,19 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_maths_numerique_l10_probabilite_p03_q1",
-          "type": "mcq",
-          "prompt": "L’événement « $A$ et $B$ » correspond à l’ensemble :",
-          "options": [
-            "$A \\cup B$",
-            "L’ensemble vide",
-            "Le complémentaire de $A$",
-            "$A \\cap B$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "L’intersection regroupe les éventualités communes à $A$ et à $B$."
+          "type": "fill_words",
+          "prompt": "L'événement « $A$ et $B$ » correspond à l'ensemble ___.",
+          "options": ["$A \\cap B$","$A \\cup B$","$\\emptyset$","$U$"],
+          "correctAnswerIndex": 0,
+          "explanation": "« $A$ et $B$ » est réalisé quand les deux le sont : c'est l'intersection $A \\cap B$."
         },
         {
           "id": "premiere_c_maths_numerique_l10_probabilite_p03_q2",
-          "type": "mcq",
-          "prompt": "L’événement « $A$ ou $B$ » correspond à l’ensemble :",
-          "options": [
-            "$A \\cap B$",
-            "Le complémentaire de $B$",
-            "$A \\cup B$",
-            "$\\emptyset$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "La réunion regroupe les éventualités de $A$ et celles de $B$."
+          "type": "fill_words",
+          "prompt": "L'événement « $A$ ou $B$ » correspond à l'ensemble ___.",
+          "options": ["$A \\cup B$","$A \\cap B$","$\\emptyset$","$U$"],
+          "correctAnswerIndex": 0,
+          "explanation": "« $A$ ou $B$ » est réalisé quand au moins l'un des deux l'est : c'est la réunion $A \\cup B$."
         },
         {
           "id": "premiere_c_maths_numerique_l10_probabilite_p03_q3",
@@ -810,16 +725,11 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l10_probabilite_p03_q4",
-          "type": "mcq",
-          "prompt": "Deux événements $A$ et $B$ sont incompatibles lorsque :",
-          "options": [
-            "$A \\cap B = \\emptyset$",
-            "$A \\cup B = \\emptyset$",
-            "$A = B$",
-            "$A \\cap B = U$"
-          ],
+          "type": "true_false",
+          "prompt": "Deux événements $A$ et $B$ sont incompatibles lorsque $A \\cap B = \\emptyset$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Des événements disjoints n’ont aucune éventualité commune."
+          "explanation": "Vrai : ils ne peuvent pas être réalisés en même temps."
         },
         {
           "id": "premiere_c_maths_numerique_l10_probabilite_p03_q5",
@@ -931,16 +841,11 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
           "paragraphText": "• Propriétés de la leçon : $P(\\overline{A}) = 1 - P(A)$ et $P(\\emptyset) = 0$.\nPour tout événement $A$, $P(A)$ est la somme des probabilités de ses événements élémentaires.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l10_probabilite_p04_q2",
-            "type": "mcq",
-            "prompt": "Que vaut $P(\\overline{A})$ en fonction de $P(A)$ ?",
-            "options": [
-              "$P(A)$",
-              "$1 - P(A)$",
-              "$1 + P(A)$",
-              "$0$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "L’événement et son contraire se partagent l’univers, de probabilité totale $1$."
+            "type": "fill_words",
+            "prompt": "Pour tout événement $A$, la probabilité de son contraire $\\overline{A}$ vaut ___.",
+            "options": ["$1 - P(A)$","$1 + P(A)$","$P(A)$","$0$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$P(A) + P(\\overline{A}) = 1$, donc $P(\\overline{A}) = 1 - P(A)$."
           }
         },
         {
@@ -973,16 +878,11 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
           "paragraphText": "• Exemple de la leçon : au lancer d’un dé non truqué, $A$ « avoir un nombre pair » vaut $\\{2 ; 4 ; 6\\}$.\nChaque face a la probabilité $\\frac{1}{6}$, donc $P(A)$ vaut trois fois cette valeur, soit $\\frac{1}{2}$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l10_probabilite_p04_q4",
-            "type": "mcq",
-            "prompt": "Pour le dé non truqué, la probabilité d’obtenir un nombre pair vaut :",
-            "options": [
-              "$\\frac{1}{6}$",
-              "$\\frac{1}{3}$",
-              "$\\frac{2}{3}$",
-              "$\\frac{1}{2}$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Trois faces favorables sur six donnent $\\frac{3}{6} = \\frac{1}{2}$."
+            "type": "fill_words",
+            "prompt": "Avec un dé non truqué, la probabilité d'obtenir un nombre pair vaut ___.",
+            "options": ["$\\frac{1}{2}$","$\\frac{1}{6}$","$\\frac{1}{3}$","$\\frac{2}{3}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$3$ faces paires ($2$, $4$, $6$) sur $6$ : $\\frac{3}{6} = \\frac{1}{2}$."
           }
         },
         {
@@ -1015,16 +915,11 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
           "paragraphText": "• Attention : l’égalité $P(A \\cup B) = P(A) + P(B)$ est fausse en général.\nElle devient vraie lorsque $A$ et $B$ sont incompatibles, car alors $P(A \\cap B) = 0$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l10_probabilite_p04_q6",
-            "type": "mcq",
-            "prompt": "L’égalité $P(A \\cup B) = P(A) + P(B)$ est vraie lorsque :",
-            "options": [
-              "$A$ et $B$ sont quelconques",
-              "$A = B$",
-              "$A$ et $B$ sont incompatibles",
-              "$A$ est certain"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Sans cas commun, le terme correctif $P(A \\cap B)$ est nul."
+            "type": "true_false",
+            "prompt": "L'égalité $P(A \\cup B) = P(A) + P(B)$ est vraie pour deux événements $A$ et $B$ quelconques.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle n'est vraie que si $A$ et $B$ sont incompatibles ; en général, $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$."
           }
         },
         {
@@ -1076,16 +971,11 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l10_probabilite_p04_q2",
-          "type": "mcq",
-          "prompt": "Que vaut $P(\\overline{A})$ en fonction de $P(A)$ ?",
-          "options": [
-            "$P(A)$",
-            "$1 - P(A)$",
-            "$1 + P(A)$",
-            "$0$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "L’événement et son contraire se partagent l’univers, de probabilité totale $1$."
+          "type": "fill_words",
+          "prompt": "Pour tout événement $A$, la probabilité de son contraire $\\overline{A}$ vaut ___.",
+          "options": ["$1 - P(A)$","$1 + P(A)$","$P(A)$","$0$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$P(A) + P(\\overline{A}) = 1$, donc $P(\\overline{A}) = 1 - P(A)$."
         },
         {
           "id": "premiere_c_maths_numerique_l10_probabilite_p04_q3",
@@ -1102,16 +992,11 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l10_probabilite_p04_q4",
-          "type": "mcq",
-          "prompt": "Pour le dé non truqué, la probabilité d’obtenir un nombre pair vaut :",
-          "options": [
-            "$\\frac{1}{6}$",
-            "$\\frac{1}{3}$",
-            "$\\frac{2}{3}$",
-            "$\\frac{1}{2}$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Trois faces favorables sur six donnent $\\frac{3}{6} = \\frac{1}{2}$."
+          "type": "fill_words",
+          "prompt": "Avec un dé non truqué, la probabilité d'obtenir un nombre pair vaut ___.",
+          "options": ["$\\frac{1}{2}$","$\\frac{1}{6}$","$\\frac{1}{3}$","$\\frac{2}{3}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$3$ faces paires ($2$, $4$, $6$) sur $6$ : $\\frac{3}{6} = \\frac{1}{2}$."
         },
         {
           "id": "premiere_c_maths_numerique_l10_probabilite_p04_q5",
@@ -1128,16 +1013,11 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l10_probabilite_p04_q6",
-          "type": "mcq",
-          "prompt": "L’égalité $P(A \\cup B) = P(A) + P(B)$ est vraie lorsque :",
-          "options": [
-            "$A$ et $B$ sont quelconques",
-            "$A = B$",
-            "$A$ et $B$ sont incompatibles",
-            "$A$ est certain"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Sans cas commun, le terme correctif $P(A \\cap B)$ est nul."
+          "type": "true_false",
+          "prompt": "L'égalité $P(A \\cup B) = P(A) + P(B)$ est vraie pour deux événements $A$ et $B$ quelconques.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle n'est vraie que si $A$ et $B$ sont incompatibles ; en général, $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$."
         },
         {
           "id": "premiere_c_maths_numerique_l10_probabilite_p04_relier",
@@ -1220,16 +1100,11 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
           "paragraphText": "• Propriété 1 : si le cardinal de $U$ est $n$, chaque événement élémentaire a la probabilité $\\frac{1}{n}$ sous l’hypothèse d’équiprobabilité.\nC’est une conséquence du fait que la somme des probabilités vaut $1$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l10_probabilite_p05_q2",
-            "type": "mcq",
-            "prompt": "Si $U$ compte $n$ éventualités équiprobables, la probabilité d’un événement élémentaire vaut :",
-            "options": [
-              "$n$",
-              "$\\frac{1}{n}$",
-              "$1$",
-              "$\\frac{n}{2}$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les $n$ parts égales se partagent la probabilité totale $1$."
+            "type": "fill_words",
+            "prompt": "Si $U$ compte $n$ éventualités équiprobables, chaque événement élémentaire a pour probabilité ___.",
+            "options": ["$\\frac{1}{n}$","$n$","$1$","$\\frac{n}{2}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Les $n$ probabilités sont égales et leur somme vaut $1$ : chacune vaut $\\frac{1}{n}$."
           }
         },
         {
@@ -1241,16 +1116,11 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
           "paragraphText": "• Exemple : pour un dé parfaitement équilibré, le cardinal de l’univers est $6$.\nChaque face a donc la même probabilité d’apparition, égale à $\\frac{1}{6}$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l10_probabilite_p05_q3",
-            "type": "mcq",
-            "prompt": "Pour un dé parfaitement équilibré, la probabilité d’apparition de chaque face vaut :",
-            "options": [
-              "$\\frac{1}{2}$",
-              "$\\frac{1}{3}$",
-              "$\\frac{1}{6}$",
-              "$1$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "L’univers compte six faces équiprobables."
+            "type": "fill_words",
+            "prompt": "Pour un dé parfaitement équilibré, chaque face a une probabilité égale à ___.",
+            "options": ["$\\frac{1}{6}$","$\\frac{1}{2}$","$\\frac{1}{3}$","$1$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$6$ faces équiprobables : chacune a la probabilité $\\frac{1}{6}$."
           }
         },
         {
@@ -1304,16 +1174,11 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
           "paragraphText": "• Contrôle : en équiprobabilité comme ailleurs, la somme des probabilités de tous les événements élémentaires vaut $P(U) = 1$.\nPour le dé truqué de la leçon, les numérateurs $1$, $3$, $5$, $2$, $3$ et $2$ totalisent bien $16$ sur $16$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l10_probabilite_p05_q6",
-            "type": "mcq",
-            "prompt": "La somme des probabilités de tous les événements élémentaires vaut toujours :",
-            "options": [
-              "$0$",
-              "$\\frac{1}{2}$",
-              "$6$",
-              "$1$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "C’est $P(U)$, et $P(U) = 1$ par définition d’une probabilité."
+            "type": "true_false",
+            "prompt": "La somme des probabilités de tous les événements élémentaires d'un univers vaut toujours $1$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c'est la probabilité de l'événement certain, $P(U) = 1$."
           }
         },
         {
@@ -1365,29 +1230,19 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l10_probabilite_p05_q2",
-          "type": "mcq",
-          "prompt": "Si $U$ compte $n$ éventualités équiprobables, la probabilité d’un événement élémentaire vaut :",
-          "options": [
-            "$n$",
-            "$\\frac{1}{n}$",
-            "$1$",
-            "$\\frac{n}{2}$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les $n$ parts égales se partagent la probabilité totale $1$."
+          "type": "fill_words",
+          "prompt": "Si $U$ compte $n$ éventualités équiprobables, chaque événement élémentaire a pour probabilité ___.",
+          "options": ["$\\frac{1}{n}$","$n$","$1$","$\\frac{n}{2}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Les $n$ probabilités sont égales et leur somme vaut $1$ : chacune vaut $\\frac{1}{n}$."
         },
         {
           "id": "premiere_c_maths_numerique_l10_probabilite_p05_q3",
-          "type": "mcq",
-          "prompt": "Pour un dé parfaitement équilibré, la probabilité d’apparition de chaque face vaut :",
-          "options": [
-            "$\\frac{1}{2}$",
-            "$\\frac{1}{3}$",
-            "$\\frac{1}{6}$",
-            "$1$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "L’univers compte six faces équiprobables."
+          "type": "fill_words",
+          "prompt": "Pour un dé parfaitement équilibré, chaque face a une probabilité égale à ___.",
+          "options": ["$\\frac{1}{6}$","$\\frac{1}{2}$","$\\frac{1}{3}$","$1$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$6$ faces équiprobables : chacune a la probabilité $\\frac{1}{6}$."
         },
         {
           "id": "premiere_c_maths_numerique_l10_probabilite_p05_q4",
@@ -1417,16 +1272,11 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l10_probabilite_p05_q6",
-          "type": "mcq",
-          "prompt": "La somme des probabilités de tous les événements élémentaires vaut toujours :",
-          "options": [
-            "$0$",
-            "$\\frac{1}{2}$",
-            "$6$",
-            "$1$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "C’est $P(U)$, et $P(U) = 1$ par définition d’une probabilité."
+          "type": "true_false",
+          "prompt": "La somme des probabilités de tous les événements élémentaires d'un univers vaut toujours $1$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c'est la probabilité de l'événement certain, $P(U) = 1$."
         },
         {
           "id": "premiere_c_maths_numerique_l10_probabilite_p05_relier",
@@ -1487,16 +1337,11 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
           "paragraphText": "• Propriété 2 : en équiprobabilité, $P(A)$ est le nombre de cas favorables à $A$ divisé par le nombre de cas possibles.\nLa leçon l’écrit avec les cardinaux de $A$ et de $U$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l10_probabilite_p06_q1",
-            "type": "mcq",
-            "prompt": "En équiprobabilité, $P(A)$ vaut :",
-            "options": [
-              "$\\frac{\\mathrm{Card}(U)}{\\mathrm{Card}(A)}$",
-              "$\\frac{\\mathrm{Card}(A)}{\\mathrm{Card}(U)}$",
-              "$\\mathrm{Card}(A)$",
-              "$\\frac{1}{\\mathrm{Card}(A)}$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Cas favorables sur cas possibles : c’est le quotient des cardinaux."
+            "type": "fill_words",
+            "prompt": "En situation d'équiprobabilité, $P(A)$ est égal au quotient de $\\mathrm{Card}(A)$ par ___.",
+            "options": ["$\\mathrm{Card}(U)$","$\\mathrm{Card}(A)$","$P(A)$","$2$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$P(A) = \\frac{\\mathrm{Card}(A)}{\\mathrm{Card}(U)}$ : nombre de cas favorables sur nombre de cas possibles."
           }
         },
         {
@@ -1508,16 +1353,11 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
           "paragraphText": "• Exemple : avec un dé équilibré, l’événement $E$ « on obtient un multiple de $3$ » vaut $\\{3 ; 6\\}$, de cardinal $2$.\nL’univers a pour cardinal $6$, donc $P(E) = \\frac{1}{3}$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l10_probabilite_p06_q2",
-            "type": "mcq",
-            "prompt": "La probabilité d’obtenir un multiple de $3$ avec un dé équilibré vaut :",
-            "options": [
-              "$\\frac{1}{6}$",
-              "$\\frac{1}{2}$",
-              "$\\frac{1}{3}$",
-              "$\\frac{2}{3}$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Deux cas favorables sur six cas possibles donnent $\\frac{2}{6} = \\frac{1}{3}$."
+            "type": "fill_words",
+            "prompt": "Avec un dé équilibré, la probabilité d'obtenir un multiple de $3$ vaut ___.",
+            "options": ["$\\frac{1}{3}$","$\\frac{1}{6}$","$\\frac{1}{2}$","$\\frac{2}{3}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Les multiples de $3$ sont $3$ et $6$ : $\\frac{2}{6} = \\frac{1}{3}$."
           }
         },
         {
@@ -1550,16 +1390,11 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
           "paragraphText": "• Exemple : avec $P(A) = 0{,}33$, $P(B) = 0{,}15$ et $P(A \\cap B) = 0{,}09$, la formule de la réunion donne un résultat précis.\nOn additionne les deux premières valeurs et on retire la troisième.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l10_probabilite_p06_q4",
-            "type": "mcq",
-            "prompt": "Avec $P(A) = 0{,}33$, $P(B) = 0{,}15$ et $P(A \\cap B) = 0{,}09$, $P(A \\cup B)$ vaut :",
-            "options": [
-              "$0{,}48$",
-              "$0{,}57$",
-              "$0{,}39$",
-              "$0{,}09$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "On calcule $0{,}33 + 0{,}15 - 0{,}09 = 0{,}39$."
+            "type": "true_false",
+            "prompt": "Avec $P(A) = 0{,}33$, $P(B) = 0{,}15$ et $P(A \\cap B) = 0{,}09$, on obtient $P(A \\cup B) = 0{,}48$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : $P(A \\cup B) = 0{,}33 + 0{,}15 - 0{,}09 = 0{,}39$."
           }
         },
         {
@@ -1640,29 +1475,19 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_maths_numerique_l10_probabilite_p06_q1",
-          "type": "mcq",
-          "prompt": "En équiprobabilité, $P(A)$ vaut :",
-          "options": [
-            "$\\frac{\\mathrm{Card}(U)}{\\mathrm{Card}(A)}$",
-            "$\\frac{\\mathrm{Card}(A)}{\\mathrm{Card}(U)}$",
-            "$\\mathrm{Card}(A)$",
-            "$\\frac{1}{\\mathrm{Card}(A)}$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Cas favorables sur cas possibles : c’est le quotient des cardinaux."
+          "type": "fill_words",
+          "prompt": "En situation d'équiprobabilité, $P(A)$ est égal au quotient de $\\mathrm{Card}(A)$ par ___.",
+          "options": ["$\\mathrm{Card}(U)$","$\\mathrm{Card}(A)$","$P(A)$","$2$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$P(A) = \\frac{\\mathrm{Card}(A)}{\\mathrm{Card}(U)}$ : nombre de cas favorables sur nombre de cas possibles."
         },
         {
           "id": "premiere_c_maths_numerique_l10_probabilite_p06_q2",
-          "type": "mcq",
-          "prompt": "La probabilité d’obtenir un multiple de $3$ avec un dé équilibré vaut :",
-          "options": [
-            "$\\frac{1}{6}$",
-            "$\\frac{1}{2}$",
-            "$\\frac{1}{3}$",
-            "$\\frac{2}{3}$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Deux cas favorables sur six cas possibles donnent $\\frac{2}{6} = \\frac{1}{3}$."
+          "type": "fill_words",
+          "prompt": "Avec un dé équilibré, la probabilité d'obtenir un multiple de $3$ vaut ___.",
+          "options": ["$\\frac{1}{3}$","$\\frac{1}{6}$","$\\frac{1}{2}$","$\\frac{2}{3}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Les multiples de $3$ sont $3$ et $6$ : $\\frac{2}{6} = \\frac{1}{3}$."
         },
         {
           "id": "premiere_c_maths_numerique_l10_probabilite_p06_q3",
@@ -1679,16 +1504,11 @@ export const MATHS_1ERE_C_L10_PROBABILITE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l10_probabilite_p06_q4",
-          "type": "mcq",
-          "prompt": "Avec $P(A) = 0{,}33$, $P(B) = 0{,}15$ et $P(A \\cap B) = 0{,}09$, $P(A \\cup B)$ vaut :",
-          "options": [
-            "$0{,}48$",
-            "$0{,}57$",
-            "$0{,}39$",
-            "$0{,}09$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "On calcule $0{,}33 + 0{,}15 - 0{,}09 = 0{,}39$."
+          "type": "true_false",
+          "prompt": "Avec $P(A) = 0{,}33$, $P(B) = 0{,}15$ et $P(A \\cap B) = 0{,}09$, on obtient $P(A \\cup B) = 0{,}48$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : $P(A \\cup B) = 0{,}33 + 0{,}15 - 0{,}09 = 0{,}39$."
         },
         {
           "id": "premiere_c_maths_numerique_l10_probabilite_p06_q5",

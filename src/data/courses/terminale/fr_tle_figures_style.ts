@@ -67,15 +67,14 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
           "paragraphText": "• Métaphore : comparaison sans outil de comparaison, dont les termes sont pris au sens figuré.\nExemple : « Cette faucille d'or dans le champ des étoiles », où la faucille désigne la lune et le champ le ciel.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l05_figures_style_p01_q2",
-            "type": "mcq",
-            "prompt": "La métaphore se définit comme :",
+            "type": "fill_words",
+            "prompt": "La métaphore est une comparaison sans ___ de comparaison, au sens figuré.",
             "options": [
-              "Une comparaison avec l'outil comme",
-              "La personnification d'une idée abstraite",
-              "Une comparaison sans outil de comparaison, au sens figuré",
-              "Le remplacement d'un mot par un mot lié logiquement"
+              "outil",
+              "verbe",
+              "adjectif"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La métaphore est une comparaison sans outil de comparaison (pas de « comme »), les termes étant pris au sens figuré."
           }
         },
@@ -109,15 +108,14 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
           "paragraphText": "• Métonymie : figure de substitution qui remplace un mot par un autre mot selon un lien logique.\nExemple : « La table douze s'impatiente », où il faut entendre la personne assise à la table numéro 12, et non la table elle-même.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l05_figures_style_p01_q4",
-            "type": "mcq",
-            "prompt": "Dans « La table douze s'impatiente », la métonymie désigne :",
+            "type": "fill_words",
+            "prompt": "Dans « La table douze s'impatiente », pour désigner la personne assise à cette table, la figure est une ___.",
             "options": [
-              "La table elle-même qui bouge",
-              "Un plat servi à cette table",
-              "Un numéro écrit sur le mur",
-              "La personne assise à la table numéro 12"
+              "métonymie",
+              "hyperbole",
+              "litote"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "C'est la personne assise à la table numéro 12 qui s'impatiente : le mot « table » la remplace par un lien logique."
           }
         },
@@ -151,16 +149,14 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
           "paragraphText": "Piège : confondre métaphore et allégorie dans « Et tes mains, feuilles de l'automne ».\nLes mains sont assimilées à des feuilles sans outil de comparaison : c'est une métaphore, et non une allégorie, car aucune idée abstraite n'est personnifiée avec une majuscule.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l05_figures_style_p01_q6",
-            "type": "mcq",
-            "prompt": "Dans « Et tes mains, feuilles de l'automne », la figure est :",
+            "type": "true_false",
+            "prompt": "Dans « Et tes mains, feuilles de l'automne », la figure est une comparaison.",
             "options": [
-              "Une allégorie",
-              "Une métonymie",
-              "Une métaphore",
-              "Une synecdoque"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Les mains sont comparées à des feuilles de l'automne sans outil de comparaison et au sens figuré : c'est une métaphore."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : c'est une métaphore, car il n'y a pas d'outil de comparaison (comme, tel, pareil à…)."
           }
         },
         {
@@ -233,15 +229,14 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_pl_l05_figures_style_p01_q2",
-          "type": "mcq",
-          "prompt": "La métaphore se définit comme :",
+          "type": "fill_words",
+          "prompt": "La métaphore est une comparaison sans ___ de comparaison, au sens figuré.",
           "options": [
-            "Une comparaison avec l'outil comme",
-            "La personnification d'une idée abstraite",
-            "Une comparaison sans outil de comparaison, au sens figuré",
-            "Le remplacement d'un mot par un mot lié logiquement"
+            "outil",
+            "verbe",
+            "adjectif"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La métaphore est une comparaison sans outil de comparaison (pas de « comme »), les termes étant pris au sens figuré."
         },
         {
@@ -259,15 +254,14 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_pl_l05_figures_style_p01_q4",
-          "type": "mcq",
-          "prompt": "Dans « La table douze s'impatiente », la métonymie désigne :",
+          "type": "fill_words",
+          "prompt": "Dans « La table douze s'impatiente », pour désigner la personne assise à cette table, la figure est une ___.",
           "options": [
-            "La table elle-même qui bouge",
-            "Un plat servi à cette table",
-            "Un numéro écrit sur le mur",
-            "La personne assise à la table numéro 12"
+            "métonymie",
+            "hyperbole",
+            "litote"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "C'est la personne assise à la table numéro 12 qui s'impatiente : le mot « table » la remplace par un lien logique."
         },
         {
@@ -285,16 +279,14 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_pl_l05_figures_style_p01_q6",
-          "type": "mcq",
-          "prompt": "Dans « Et tes mains, feuilles de l'automne », la figure est :",
+          "type": "true_false",
+          "prompt": "Dans « Et tes mains, feuilles de l'automne », la figure est une comparaison.",
           "options": [
-            "Une allégorie",
-            "Une métonymie",
-            "Une métaphore",
-            "Une synecdoque"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Les mains sont comparées à des feuilles de l'automne sans outil de comparaison et au sens figuré : c'est une métaphore."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c'est une métaphore, car il n'y a pas d'outil de comparaison (comme, tel, pareil à…)."
         },
         {
           "id": "terminale_a1_francais_pl_l05_figures_style_p01_q7",
@@ -385,15 +377,14 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
           "paragraphText": "• Hyperbole : figure qui consiste à exagérer une pensée, une idée.\nExemples : « Je suis mort de honte », « Je t'ai appelé mille fois », « Elle a versé un torrent de larmes ».",
           "exercise": {
             "id": "terminale_a1_francais_pl_l05_figures_style_p02_q2",
-            "type": "mcq",
-            "prompt": "L'hyperbole consiste à :",
+            "type": "fill_words",
+            "prompt": "L'hyperbole consiste à ___ une pensée ou une idée.",
             "options": [
-              "Dire le contraire de ce que l'on pense",
-              "Associer deux termes contradictoires",
-              "Exagérer une pensée ou une idée",
-              "Répéter un mot en début de phrase"
+              "exagérer",
+              "atténuer",
+              "adoucir"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "L'hyperbole exagère une pensée ou une idée, pour mettre en valeur, impressionner et émouvoir."
           }
         },
@@ -448,16 +439,14 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
           "paragraphText": "• Litote : atténuation d'une idée pour la rendre plus expressive, par exemple « Ce n'est pas mal » pour dire que c'est très bien.\n• Euphémisme : adoucissement de l'expression d'une réalité grossière ou brutale, par exemple « Il nous a quitté hier » ou « Les non-voyants ».",
           "exercise": {
             "id": "terminale_a1_francais_pl_l05_figures_style_p02_q5",
-            "type": "mcq",
-            "prompt": "L'euphémisme se définit comme :",
+            "type": "true_false",
+            "prompt": "L'euphémisme adoucit l'expression d'une réalité grossière ou brutale.",
             "options": [
-              "Une exagération d'une réalité brutale",
-              "Un adoucissement de l'expression d'une réalité grossière ou brutale",
-              "Une atténuation par la négation du contraire",
-              "Une progression vers un point culminant"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'euphémisme adoucit une réalité grossière ou brutale, pour respecter la bienséance et ne pas choquer."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : par exemple « il nous a quittés » au lieu de « il est mort »."
           }
         },
         {
@@ -469,15 +458,14 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
           "paragraphText": "Piège : « Ce n'est pas mal » n'est pas un euphémisme.\nC'est une litote : on atténue l'idée en niant son contraire, pour la rendre plus expressive. L'euphémisme, lui, adoucit une réalité brutale, comme « Il nous a quitté hier » pour annoncer un décès.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l05_figures_style_p02_q6",
-            "type": "mcq",
-            "prompt": "Dans « Ce n'est pas mal », employé pour dire que c'est très bien, la figure est :",
+            "type": "fill_words",
+            "prompt": "« Ce n'est pas mal », dit pour signifier que c'est très bien, est une ___.",
             "options": [
-              "Un euphémisme",
-              "Une hyperbole",
-              "Une litote",
-              "Une gradation"
+              "litote",
+              "hyperbole",
+              "anaphore"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "« Ce n'est pas mal » nie le contraire de ce que l'on veut dire (« c'est très bien ») : c'est une litote."
           }
         },
@@ -551,15 +539,14 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_pl_l05_figures_style_p02_q2",
-          "type": "mcq",
-          "prompt": "L'hyperbole consiste à :",
+          "type": "fill_words",
+          "prompt": "L'hyperbole consiste à ___ une pensée ou une idée.",
           "options": [
-            "Dire le contraire de ce que l'on pense",
-            "Associer deux termes contradictoires",
-            "Exagérer une pensée ou une idée",
-            "Répéter un mot en début de phrase"
+            "exagérer",
+            "atténuer",
+            "adoucir"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "L'hyperbole exagère une pensée ou une idée, pour mettre en valeur, impressionner et émouvoir."
         },
         {
@@ -590,28 +577,25 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_pl_l05_figures_style_p02_q5",
-          "type": "mcq",
-          "prompt": "L'euphémisme se définit comme :",
+          "type": "true_false",
+          "prompt": "L'euphémisme adoucit l'expression d'une réalité grossière ou brutale.",
           "options": [
-            "Une exagération d'une réalité brutale",
-            "Un adoucissement de l'expression d'une réalité grossière ou brutale",
-            "Une atténuation par la négation du contraire",
-            "Une progression vers un point culminant"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'euphémisme adoucit une réalité grossière ou brutale, pour respecter la bienséance et ne pas choquer."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : par exemple « il nous a quittés » au lieu de « il est mort »."
         },
         {
           "id": "terminale_a1_francais_pl_l05_figures_style_p02_q6",
-          "type": "mcq",
-          "prompt": "Dans « Ce n'est pas mal », employé pour dire que c'est très bien, la figure est :",
+          "type": "fill_words",
+          "prompt": "« Ce n'est pas mal », dit pour signifier que c'est très bien, est une ___.",
           "options": [
-            "Un euphémisme",
-            "Une hyperbole",
-            "Une litote",
-            "Une gradation"
+            "litote",
+            "hyperbole",
+            "anaphore"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "« Ce n'est pas mal » nie le contraire de ce que l'on veut dire (« c'est très bien ») : c'est une litote."
         },
         {
@@ -703,15 +687,14 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
           "paragraphText": "• Oxymore : association de deux termes contradictoires dans une même expression.\nExemples : « Cette obscure clarté qui tombe des étoiles » (Corneille) et « Le soleil noir de la mélancolie » (Nerval).",
           "exercise": {
             "id": "terminale_a1_francais_pl_l05_figures_style_p03_q2",
-            "type": "mcq",
-            "prompt": "L'oxymore consiste à :",
+            "type": "fill_words",
+            "prompt": "L'___ associe deux termes contradictoires dans une même expression.",
             "options": [
-              "Rapprocher deux idées opposées dans plusieurs phrases",
-              "Répéter un mot en début de vers successifs",
-              "Associer deux termes contradictoires dans une même expression",
-              "Exagérer une idée"
+              "oxymore",
+              "anaphore",
+              "allégorie"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "L'oxymore associe deux termes contradictoires, comme obscure et clarté, dans une même expression."
           }
         },
@@ -745,15 +728,14 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
           "paragraphText": "• Anaphore : répétition d'un mot ou d'une expression en début de vers ou de phrases successifs.\nExemple : « Afrique mon Afrique, Afrique des fiers guerriers, Afrique que chante ma grand-mère » (David Diop), insistance sur le continent africain.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l05_figures_style_p03_q4",
-            "type": "mcq",
-            "prompt": "L'anaphore est la répétition d'un mot ou d'une expression :",
+            "type": "fill_words",
+            "prompt": "L'anaphore est la répétition d'un mot ou d'une expression en ___ de vers ou de phrases successifs.",
             "options": [
-              "En fin de chaque phrase uniquement",
-              "Au milieu d'un seul vers",
-              "Dans une même expression contradictoire",
-              "En début de vers ou de phrases successifs"
+              "début",
+              "fin",
+              "milieu"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "L'anaphore répète un mot en début de vers ou de phrases successifs : c'est une forme d'insistance sur l'objet visé."
           }
         },
@@ -808,16 +790,14 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
           "paragraphText": "Exemple : « Paris outragé ! Paris brisé ! Paris martyrisé ! Mais Paris libéré ! » (de Gaulle, 1944).\nLe mot Paris est répété en début de phrases successives pour insister.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l05_figures_style_p03_q7",
-            "type": "mcq",
-            "prompt": "Dans « Paris outragé ! Paris brisé ! Paris martyrisé ! Mais Paris libéré ! », la figure de construction est :",
+            "type": "true_false",
+            "prompt": "Dans « Paris outragé ! Paris brisé ! Paris martyrisé ! Mais Paris libéré ! », la figure de construction est un chiasme.",
             "options": [
-              "Le chiasme",
-              "La litote",
-              "L'anaphore",
-              "La métonymie"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Paris est répété en début de phrases successives : c'est une anaphore."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : c'est une anaphore, le mot « Paris » est répété en tête de chaque phrase."
           }
         },
         {
@@ -869,15 +849,14 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_pl_l05_figures_style_p03_q2",
-          "type": "mcq",
-          "prompt": "L'oxymore consiste à :",
+          "type": "fill_words",
+          "prompt": "L'___ associe deux termes contradictoires dans une même expression.",
           "options": [
-            "Rapprocher deux idées opposées dans plusieurs phrases",
-            "Répéter un mot en début de vers successifs",
-            "Associer deux termes contradictoires dans une même expression",
-            "Exagérer une idée"
+            "oxymore",
+            "anaphore",
+            "allégorie"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "L'oxymore associe deux termes contradictoires, comme obscure et clarté, dans une même expression."
         },
         {
@@ -895,15 +874,14 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_pl_l05_figures_style_p03_q4",
-          "type": "mcq",
-          "prompt": "L'anaphore est la répétition d'un mot ou d'une expression :",
+          "type": "fill_words",
+          "prompt": "L'anaphore est la répétition d'un mot ou d'une expression en ___ de vers ou de phrases successifs.",
           "options": [
-            "En fin de chaque phrase uniquement",
-            "Au milieu d'un seul vers",
-            "Dans une même expression contradictoire",
-            "En début de vers ou de phrases successifs"
+            "début",
+            "fin",
+            "milieu"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "L'anaphore répète un mot en début de vers ou de phrases successifs : c'est une forme d'insistance sur l'objet visé."
         },
         {
@@ -934,16 +912,14 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_pl_l05_figures_style_p03_q7",
-          "type": "mcq",
-          "prompt": "Dans « Paris outragé ! Paris brisé ! Paris martyrisé ! Mais Paris libéré ! », la figure de construction est :",
+          "type": "true_false",
+          "prompt": "Dans « Paris outragé ! Paris brisé ! Paris martyrisé ! Mais Paris libéré ! », la figure de construction est un chiasme.",
           "options": [
-            "Le chiasme",
-            "La litote",
-            "L'anaphore",
-            "La métonymie"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Paris est répété en début de phrases successives : c'est une anaphore."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c'est une anaphore, le mot « Paris » est répété en tête de chaque phrase."
         },
         {
           "id": "terminale_a1_francais_pl_l05_figures_style_p03_relier",
@@ -1000,15 +976,14 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
           "paragraphText": "« Elle a des cheveux de soie » est une métaphore.\nLes cheveux sont assimilés à la soie, sans outil de comparaison et au sens figuré.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l05_figures_style_p04_q1",
-            "type": "mcq",
-            "prompt": "Dans « Elle a des cheveux de soie », la figure est :",
+            "type": "fill_words",
+            "prompt": "« Elle a des cheveux de soie » contient une ___.",
             "options": [
-              "Une allégorie",
-              "Une métaphore",
-              "Une métonymie",
-              "Une litote"
+              "métaphore",
+              "litote",
+              "anaphore"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Les cheveux sont assimilés à la soie sans outil de comparaison : c'est une métaphore."
           }
         },
@@ -1042,13 +1017,12 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
           "paragraphText": "« Rabat organise les festivités à l'occasion de la fête du trône » est une métonymie.\nLa capitale, Rabat, remplace les autorités qui y siègent et qui organisent réellement les festivités.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l05_figures_style_p04_q3",
-            "type": "mcq",
-            "prompt": "Dans « Rabat organise les festivités », la figure est :",
+            "type": "fill_words",
+            "prompt": "Dans « Rabat organise les festivités », le nom de la ville désigne ses autorités : c'est une ___.",
             "options": [
-              "Une métonymie",
-              "Une gradation",
-              "Un oxymore",
-              "Une anaphore"
+              "métonymie",
+              "hyperbole",
+              "gradation"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le lieu (Rabat) remplace les personnes qui y agissent, par un lien logique : c'est une métonymie."
@@ -1126,16 +1100,14 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
           "paragraphText": "« Plus l'offenseur est cher et plus grande est l'offense » (Corneille) est un chiasme.\nLes termes se croisent d'une proposition à l'autre (cher / grande, offenseur / offense), en forme d'insistance.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l05_figures_style_p04_q7",
-            "type": "mcq",
-            "prompt": "Dans « Plus l'offenseur est cher et plus grande est l'offense », la figure est :",
+            "type": "true_false",
+            "prompt": "« Plus l'offenseur est cher et plus grande est l'offense » est un chiasme.",
             "options": [
-              "Une anaphore",
-              "Une métaphore",
-              "Une allégorie",
-              "Un chiasme"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Les termes se répondent en ordre inversé (A B B A) : c'est un chiasme."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : les groupes se répondent en ordre inversé (offenseur / cher, puis grande / offense), selon le schéma A B B A."
           }
         },
         {
@@ -1174,15 +1146,14 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_francais_pl_l05_figures_style_p04_q1",
-          "type": "mcq",
-          "prompt": "Dans « Elle a des cheveux de soie », la figure est :",
+          "type": "fill_words",
+          "prompt": "« Elle a des cheveux de soie » contient une ___.",
           "options": [
-            "Une allégorie",
-            "Une métaphore",
-            "Une métonymie",
-            "Une litote"
+            "métaphore",
+            "litote",
+            "anaphore"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Les cheveux sont assimilés à la soie sans outil de comparaison : c'est une métaphore."
         },
         {
@@ -1200,13 +1171,12 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_pl_l05_figures_style_p04_q3",
-          "type": "mcq",
-          "prompt": "Dans « Rabat organise les festivités », la figure est :",
+          "type": "fill_words",
+          "prompt": "Dans « Rabat organise les festivités », le nom de la ville désigne ses autorités : c'est une ___.",
           "options": [
-            "Une métonymie",
-            "Une gradation",
-            "Un oxymore",
-            "Une anaphore"
+            "métonymie",
+            "hyperbole",
+            "gradation"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le lieu (Rabat) remplace les personnes qui y agissent, par un lien logique : c'est une métonymie."
@@ -1252,16 +1222,14 @@ export const FR_TLE_PL_L05_FIGURES_STYLE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_pl_l05_figures_style_p04_q7",
-          "type": "mcq",
-          "prompt": "Dans « Plus l'offenseur est cher et plus grande est l'offense », la figure est :",
+          "type": "true_false",
+          "prompt": "« Plus l'offenseur est cher et plus grande est l'offense » est un chiasme.",
           "options": [
-            "Une anaphore",
-            "Une métaphore",
-            "Une allégorie",
-            "Un chiasme"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Les termes se répondent en ordre inversé (A B B A) : c'est un chiasme."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : les groupes se répondent en ordre inversé (offenseur / cher, puis grande / offense), selon le schéma A B B A."
         },
         {
           "id": "terminale_a1_francais_pl_l05_figures_style_p04_relier",

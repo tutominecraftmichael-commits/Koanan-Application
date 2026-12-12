@@ -45,15 +45,14 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
           "paragraphText": "• Conclusion du commentaire : dernière partie du devoir.\nElle consiste en une prise de position par rapport à l’intérêt du texte.",
           "exercise": {
             "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p01_q1",
-            "type": "mcq",
-            "prompt": "La conclusion du commentaire de texte philosophique est :",
+            "type": "fill_words",
+            "prompt": "La conclusion du commentaire de texte philosophique est la ___ partie du devoir.",
             "options": [
-              "La première partie du devoir",
-              "La dernière partie du devoir",
-              "L’explication littérale du texte",
-              "La grille de lecture"
+              "dernière",
+              "première",
+              "deuxième"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "C’est la définition d’ouverture de la leçon."
           }
         },
@@ -66,15 +65,14 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
           "paragraphText": "La prise de position par rapport à l’intérêt du texte doit être précédée du bilan du débat engagé au niveau de la critique externe.\nL’ordre est donc imposé : bilan, puis position personnelle.",
           "exercise": {
             "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p01_q2",
-            "type": "mcq",
-            "prompt": "La prise de position de la conclusion doit être précédée par :",
+            "type": "fill_words",
+            "prompt": "Dans la conclusion, la prise de position doit être précédée par le ___ du débat engagé.",
             "options": [
-              "L’annonce du thème",
-              "La définition des mots difficiles",
-              "Le bilan du débat engagé au niveau de la critique externe",
-              "La présentation de l’auteur"
+              "bilan",
+              "thème",
+              "plan"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le bilan du débat de la critique externe précède la prise de position."
           }
         },
@@ -108,16 +106,14 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
           "paragraphText": "Piège : donner directement son opinion sans faire d’abord le bilan du débat engagé dans la critique externe.\nLa leçon exige que la prise de position soit précédée de ce bilan.",
           "exercise": {
             "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p01_q4",
-            "type": "mcq",
-            "prompt": "Quelle rédaction de conclusion est fautive ?",
+            "type": "true_false",
+            "prompt": "Une conclusion qui donne une prise de position sans aucun bilan préalable du débat est correcte.",
             "options": [
-              "Une prise de position donnée sans aucun bilan préalable du débat",
-              "Un bilan suivi d’une position personnelle",
-              "Une conclusion placée à la fin du devoir",
-              "Une conclusion portant sur l’intérêt du texte"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Sans bilan préalable, la conclusion ne respecte pas la construction de la leçon."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : la prise de position personnelle doit être précédée du bilan du débat engagé dans la critique externe."
           }
         },
         {
@@ -177,28 +173,26 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p01_q1",
-          "type": "mcq",
-          "prompt": "La conclusion du commentaire de texte philosophique est :",
+          "type": "fill_words",
+          "prompt": "La conclusion du commentaire de texte philosophique est la ___ partie du devoir.",
           "options": [
-            "La première partie du devoir",
-            "La dernière partie du devoir",
-            "L’explication littérale du texte",
-            "La grille de lecture"
+            "dernière",
+            "première",
+            "deuxième"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "C’est la définition d’ouverture de la leçon."
         },
         {
           "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p01_q2",
-          "type": "mcq",
-          "prompt": "La prise de position de la conclusion doit être précédée par :",
+          "type": "fill_words",
+          "prompt": "Dans la conclusion, la prise de position doit être précédée par le ___ du débat engagé.",
           "options": [
-            "L’annonce du thème",
-            "La définition des mots difficiles",
-            "Le bilan du débat engagé au niveau de la critique externe",
-            "La présentation de l’auteur"
+            "bilan",
+            "thème",
+            "plan"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le bilan du débat de la critique externe précède la prise de position."
         },
         {
@@ -216,16 +210,14 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p01_q4",
-          "type": "mcq",
-          "prompt": "Quelle rédaction de conclusion est fautive ?",
+          "type": "true_false",
+          "prompt": "Une conclusion qui donne une prise de position sans aucun bilan préalable du débat est correcte.",
           "options": [
-            "Une prise de position donnée sans aucun bilan préalable du débat",
-            "Un bilan suivi d’une position personnelle",
-            "Une conclusion placée à la fin du devoir",
-            "Une conclusion portant sur l’intérêt du texte"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Sans bilan préalable, la conclusion ne respecte pas la construction de la leçon."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : la prise de position personnelle doit être précédée du bilan du débat engagé dans la critique externe."
         },
         {
           "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p01_q5",
@@ -295,16 +287,14 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
           "paragraphText": "• Éléments essentiels de la conclusion : le bilan de la discussion et la prise de position personnelle.\nAucun autre élément n’est énuméré dans cette partie de la leçon.",
           "exercise": {
             "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p02_q1",
-            "type": "mcq",
-            "prompt": "Les éléments essentiels de la conclusion sont :",
+            "type": "true_false",
+            "prompt": "Les éléments essentiels de la conclusion sont le bilan de la discussion et la prise de position personnelle.",
             "options": [
-              "Le bilan de la discussion et la prise de position personnelle",
-              "Le thème, le problème et la thèse",
-              "L’intention, l’enjeu et l’antithèse",
-              "Les idées principales et secondaires"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est l’énumération de la première partie de la leçon."
+            "explanation": "Vrai : ni la thèse, ni l’enjeu, ni l’ouverture ne sont des éléments essentiels de la conclusion."
           }
         },
         {
@@ -337,16 +327,15 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
           "paragraphText": "Piège : la proposition « bilan, ouverture du débat » est fausse.\nL’ouverture du débat ne remplace pas la prise de position personnelle parmi les éléments essentiels.",
           "exercise": {
             "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p02_q3",
-            "type": "mcq",
-            "prompt": "Les éléments essentiels de la conclusion sont le bilan et la prise de position personnelle. La proposition « bilan, ouverture du débat » est donc :",
+            "type": "fill_words",
+            "prompt": "La proposition « bilan, ouverture du débat » est fausse pour la conclusion : il y manque la prise de ___ personnelle.",
             "options": [
-              "Vrai",
-              "Vrai uniquement pour Epictète",
-              "Faux",
-              "Sans réponse"
+              "position",
+              "note",
+              "parole"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Il manque la prise de position personnelle : la proposition est fausse."
+            "correctAnswerIndex": 0,
+            "explanation": "Les éléments essentiels de la conclusion sont le bilan de la discussion et la prise de position personnelle."
           }
         },
         {
@@ -358,16 +347,15 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
           "paragraphText": "Autre piège : « rappel du thème et du problème, thèse, bilan » est faux.\nLe rappel du thème, du problème et de la thèse relève du travail de présentation du texte, non des éléments essentiels de la conclusion.",
           "exercise": {
             "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p02_q4",
-            "type": "mcq",
-            "prompt": "La proposition « rappel du thème et du problème, thèse, bilan » est jugée :",
+            "type": "fill_words",
+            "prompt": "Le rappel du thème, du problème et de la thèse appartient à l’___ du commentaire, pas à sa conclusion.",
             "options": [
-              "Vrai",
-              "Partiellement vraie",
-              "Vrai pour la conclusion seulement",
-              "Faux"
+              "introduction",
+              "ouverture",
+              "entretien"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Ce mélange reprend l’introduction et oublie la prise de position : il ne donne pas les éléments de la conclusion."
+            "correctAnswerIndex": 0,
+            "explanation": "L’introduction annonce le thème, pose le problème et expose la thèse ; la conclusion fait le bilan et prend position."
           }
         },
         {
@@ -427,16 +415,14 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p02_q1",
-          "type": "mcq",
-          "prompt": "Les éléments essentiels de la conclusion sont :",
+          "type": "true_false",
+          "prompt": "Les éléments essentiels de la conclusion sont le bilan de la discussion et la prise de position personnelle.",
           "options": [
-            "Le bilan de la discussion et la prise de position personnelle",
-            "Le thème, le problème et la thèse",
-            "L’intention, l’enjeu et l’antithèse",
-            "Les idées principales et secondaires"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est l’énumération de la première partie de la leçon."
+          "explanation": "Vrai : ni la thèse, ni l’enjeu, ni l’ouverture ne sont des éléments essentiels de la conclusion."
         },
         {
           "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p02_q2",
@@ -453,29 +439,27 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p02_q3",
-          "type": "mcq",
-          "prompt": "Les éléments essentiels de la conclusion sont le bilan et la prise de position personnelle. La proposition « bilan, ouverture du débat » est donc :",
+          "type": "fill_words",
+          "prompt": "La proposition « bilan, ouverture du débat » est fausse pour la conclusion : il y manque la prise de ___ personnelle.",
           "options": [
-            "Vrai",
-            "Vrai uniquement pour Epictète",
-            "Faux",
-            "Sans réponse"
+            "position",
+            "note",
+            "parole"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Il manque la prise de position personnelle : la proposition est fausse."
+          "correctAnswerIndex": 0,
+          "explanation": "Les éléments essentiels de la conclusion sont le bilan de la discussion et la prise de position personnelle."
         },
         {
           "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p02_q4",
-          "type": "mcq",
-          "prompt": "La proposition « rappel du thème et du problème, thèse, bilan » est jugée :",
+          "type": "fill_words",
+          "prompt": "Le rappel du thème, du problème et de la thèse appartient à l’___ du commentaire, pas à sa conclusion.",
           "options": [
-            "Vrai",
-            "Partiellement vraie",
-            "Vrai pour la conclusion seulement",
-            "Faux"
+            "introduction",
+            "ouverture",
+            "entretien"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Ce mélange reprend l’introduction et oublie la prise de position : il ne donne pas les éléments de la conclusion."
+          "correctAnswerIndex": 0,
+          "explanation": "L’introduction annonce le thème, pose le problème et expose la thèse ; la conclusion fait le bilan et prend position."
         },
         {
           "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p02_q5",
@@ -544,13 +528,12 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
           "paragraphText": "• Construction de la conclusion : agencer de manière cohérente le bilan de la discussion et la prise de position personnelle.\nC’est le même principe d’agencement cohérent que pour l’introduction.",
           "exercise": {
             "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p03_q1",
-            "type": "mcq",
-            "prompt": "Construire la conclusion consiste à :",
+            "type": "fill_words",
+            "prompt": "Construire la conclusion, c’est agencer de manière ___ le bilan de la discussion et la prise de position personnelle.",
             "options": [
-              "Agencer de manière cohérente le bilan de la discussion et la prise de position personnelle",
-              "Rappeler le thème et la thèse du texte",
-              "Présenter les mouvements du texte",
-              "Définir les termes essentiels"
+              "cohérente",
+              "aléatoire",
+              "rapide"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Agencement cohérent des deux éléments constitutifs : définition de la construction."
@@ -565,15 +548,14 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
           "paragraphText": "Méthode : il est conseillé de commencer la conclusion par des expressions telles que « en définitive », « au terme de notre travail », « en somme ».\nElles indiquent au lecteur que nous sommes à la fin de notre travail.",
           "exercise": {
             "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p03_q2",
-            "type": "mcq",
-            "prompt": "Il est conseillé de commencer la conclusion par une expression comme :",
+            "type": "fill_words",
+            "prompt": "Il est conseillé de commencer la conclusion par une expression comme « en ___ ».",
             "options": [
-              "Il était une fois",
-              "En définitive",
-              "D’abord",
-              "Par exemple"
+              "définitive",
+              "premier lieu",
+              "exemple"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "En définitive, au terme de notre travail, en somme : les expressions conseillées par la leçon."
           }
         },
@@ -628,16 +610,14 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
           "paragraphText": "Piège : enchaîner la conclusion au développement sans expression qui signale la fin du travail.\nLe lecteur doit percevoir que le devoir se termine : c’est le rôle des expressions conseillées.",
           "exercise": {
             "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p03_q5",
-            "type": "mcq",
-            "prompt": "Dans un commentaire de texte philosophique, quel début de conclusion est à éviter ?",
+            "type": "true_false",
+            "prompt": "Il est conseillé de commencer la conclusion directement par un nouvel argument, sans expression annonçant la fin.",
             "options": [
-              "Commencer directement par un nouvel argument, sans expression annonçant la fin",
-              "Commencer par « au terme de notre travail »",
-              "Commencer par « en somme »",
-              "Commencer par « en définitive »"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Sans expression de fin, le conseil de construction n’est pas appliqué."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : on commence par une expression comme « en définitive », « en somme » ou « au terme de notre travail », qui annonce la fin du devoir."
           }
         },
         {
@@ -676,28 +656,26 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p03_q1",
-          "type": "mcq",
-          "prompt": "Construire la conclusion consiste à :",
+          "type": "fill_words",
+          "prompt": "Construire la conclusion, c’est agencer de manière ___ le bilan de la discussion et la prise de position personnelle.",
           "options": [
-            "Agencer de manière cohérente le bilan de la discussion et la prise de position personnelle",
-            "Rappeler le thème et la thèse du texte",
-            "Présenter les mouvements du texte",
-            "Définir les termes essentiels"
+            "cohérente",
+            "aléatoire",
+            "rapide"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Agencement cohérent des deux éléments constitutifs : définition de la construction."
         },
         {
           "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p03_q2",
-          "type": "mcq",
-          "prompt": "Il est conseillé de commencer la conclusion par une expression comme :",
+          "type": "fill_words",
+          "prompt": "Il est conseillé de commencer la conclusion par une expression comme « en ___ ».",
           "options": [
-            "Il était une fois",
-            "En définitive",
-            "D’abord",
-            "Par exemple"
+            "définitive",
+            "premier lieu",
+            "exemple"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "En définitive, au terme de notre travail, en somme : les expressions conseillées par la leçon."
         },
         {
@@ -728,16 +706,14 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p03_q5",
-          "type": "mcq",
-          "prompt": "Dans un commentaire de texte philosophique, quel début de conclusion est à éviter ?",
+          "type": "true_false",
+          "prompt": "Il est conseillé de commencer la conclusion directement par un nouvel argument, sans expression annonçant la fin.",
           "options": [
-            "Commencer directement par un nouvel argument, sans expression annonçant la fin",
-            "Commencer par « au terme de notre travail »",
-            "Commencer par « en somme »",
-            "Commencer par « en définitive »"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Sans expression de fin, le conseil de construction n’est pas appliqué."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : on commence par une expression comme « en définitive », « en somme » ou « au terme de notre travail », qui annonce la fin du devoir."
         },
         {
           "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p03_relier",
@@ -793,15 +769,14 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
           "paragraphText": "Bilan d’une conclusion sur un texte d’Epictète consacré à la propreté du philosophe.\n• Pour Epictète et certains moralistes de l’Antiquité : observer la propreté et la décence pour améliorer le statut social\n• Pour les cyniques : la beauté corporelle est inessentielle pour le philosophe",
           "exercise": {
             "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p04_q1",
-            "type": "mcq",
-            "prompt": "Dans le bilan d’un commentaire sur Epictète, qui prône la propreté et la décence du philosophe, les cyniques soutiennent que :",
+            "type": "fill_words",
+            "prompt": "Face à Epictète, qui prône la propreté et la décence du philosophe, les cyniques soutiennent que la beauté corporelle est ___ pour le philosophe.",
             "options": [
-              "La propreté améliore le statut social",
-              "La beauté corporelle est inessentielle pour le philosophe",
-              "La propreté du corps va de pair avec celle de l’esprit",
-              "Le disciple doit être bien peigné"
+              "inessentielle",
+              "indispensable",
+              "obligatoire"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "C’est le second versant du bilan, opposé à la position d’Epictète."
           }
         },
@@ -856,13 +831,12 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
           "paragraphText": "Bilan d’une conclusion sur un texte de Pascal : la pensée apparaît comme le seul trait distinctif de l’homme.\nMais certaines lacunes de celle-ci ont conduit à l’avènement de la psychanalyse freudienne, qui infirme cette position.",
           "exercise": {
             "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p04_q4",
-            "type": "mcq",
-            "prompt": "Dans le bilan sur Pascal, la position de la pensée comme seul trait distinctif est infirmée par :",
+            "type": "fill_words",
+            "prompt": "L’idée de Pascal selon laquelle la pensée est le seul trait distinctif de l’homme est nuancée par la psychanalyse de ___.",
             "options": [
-              "L’avènement de la psychanalyse freudienne",
-              "Les moralistes de l’Antiquité",
-              "Les cyniques",
-              "La définition de la conscience"
+              "Freud",
+              "Descartes",
+              "Platon"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Les lacunes de la pensée consciente ont conduit à la psychanalyse freudienne, qui infirme cette position."
@@ -898,16 +872,14 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
           "paragraphText": "Piège : présenter la psychanalyse freudienne comme l’opinion personnelle du candidat.\nDans une conclusion sur Pascal, elle relève du bilan de la réflexion ; la position personnelle porte sur la conscience, l’inconscient et l’être pluridimensionnel.",
           "exercise": {
             "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p04_q6",
-            "type": "mcq",
-            "prompt": "Dans une conclusion sur un texte de Pascal, la mention de la psychanalyse freudienne, qui infirme l’idée de la pensée comme seul trait distinctif de l’homme, relève :",
+            "type": "true_false",
+            "prompt": "Dans une conclusion sur Pascal, la mention de la psychanalyse freudienne, qui nuance l’idée de la pensée comme seul trait distinctif de l’homme, relève du bilan de la réflexion.",
             "options": [
-              "De la position personnelle",
-              "De l’ouverture de l’introduction",
-              "Du bilan de la réflexion",
-              "De la structure logique"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Elle fait partie du bilan, avant la position personnelle sur conscience et inconscient."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : elle fait partie du bilan ; la position personnelle vient ensuite (l’homme, être défini par la conscience mais déterminé par l’inconscient)."
           }
         },
         {
@@ -946,15 +918,14 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p04_q1",
-          "type": "mcq",
-          "prompt": "Dans le bilan d’un commentaire sur Epictète, qui prône la propreté et la décence du philosophe, les cyniques soutiennent que :",
+          "type": "fill_words",
+          "prompt": "Face à Epictète, qui prône la propreté et la décence du philosophe, les cyniques soutiennent que la beauté corporelle est ___ pour le philosophe.",
           "options": [
-            "La propreté améliore le statut social",
-            "La beauté corporelle est inessentielle pour le philosophe",
-            "La propreté du corps va de pair avec celle de l’esprit",
-            "Le disciple doit être bien peigné"
+            "inessentielle",
+            "indispensable",
+            "obligatoire"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "C’est le second versant du bilan, opposé à la position d’Epictète."
         },
         {
@@ -985,13 +956,12 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p04_q4",
-          "type": "mcq",
-          "prompt": "Dans le bilan sur Pascal, la position de la pensée comme seul trait distinctif est infirmée par :",
+          "type": "fill_words",
+          "prompt": "L’idée de Pascal selon laquelle la pensée est le seul trait distinctif de l’homme est nuancée par la psychanalyse de ___.",
           "options": [
-            "L’avènement de la psychanalyse freudienne",
-            "Les moralistes de l’Antiquité",
-            "Les cyniques",
-            "La définition de la conscience"
+            "Freud",
+            "Descartes",
+            "Platon"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Les lacunes de la pensée consciente ont conduit à la psychanalyse freudienne, qui infirme cette position."
@@ -1011,16 +981,14 @@ export const PHILO_1ERE_L03_CONCLUSION_COMMENTAIRE: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p04_q6",
-          "type": "mcq",
-          "prompt": "Dans une conclusion sur un texte de Pascal, la mention de la psychanalyse freudienne, qui infirme l’idée de la pensée comme seul trait distinctif de l’homme, relève :",
+          "type": "true_false",
+          "prompt": "Dans une conclusion sur Pascal, la mention de la psychanalyse freudienne, qui nuance l’idée de la pensée comme seul trait distinctif de l’homme, relève du bilan de la réflexion.",
           "options": [
-            "De la position personnelle",
-            "De l’ouverture de l’introduction",
-            "Du bilan de la réflexion",
-            "De la structure logique"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Elle fait partie du bilan, avant la position personnelle sur conscience et inconscient."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : elle fait partie du bilan ; la position personnelle vient ensuite (l’homme, être défini par la conscience mais déterminé par l’inconscient)."
         },
         {
           "id": "premiere_philo_methodologie_l03_conclusion_commentaire_p04_relier",

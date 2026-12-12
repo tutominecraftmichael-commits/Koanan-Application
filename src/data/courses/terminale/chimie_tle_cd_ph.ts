@@ -97,16 +97,15 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
           "paragraphText": "• Autoprotolyse de l'eau : réaction d'auto-ionisation par laquelle deux molécules d'eau donnent un ion hydronium et un ion hydroxyde.\nC'est un équilibre chimique : H₂O + H₂O ⇌ H₃O⁺ + OH⁻.",
           "exercise": {
             "id": "terminale_c_chimie_l06_ph_p01_q3",
-            "type": "mcq",
-            "prompt": "L'équation de l'autoprotolyse de l'eau s'écrit :",
+            "type": "fill_words",
+            "prompt": "L’autoprotolyse de l’eau s’écrit : H₂O + H₂O ⇌ H₃O⁺ + ___.",
             "options": [
-              "H₂O → H⁺ + OH⁻",
-              "H₂O + H₂O → 2 H₂ + O₂",
-              "H₂O + H₂O ⇌ H₃O⁺ + OH⁻",
-              "H₂O ⇌ H₂ + O"
+              "OH⁻",
+              "H₂",
+              "O²⁻"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L'autoprotolyse fait réagir deux molécules d'eau, et c'est un équilibre : on écrit la double flèche ⇌."
+            "correctAnswerIndex": 0,
+            "explanation": "Une molécule d’eau cède un proton à une autre."
           }
         },
         {
@@ -118,16 +117,15 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
           "paragraphText": "• Produit ionique de l'eau : constante Ke égale au produit des concentrations des ions H₃O⁺ et OH⁻.\nKe est sans unité et sa valeur ne dépend que de la température.",
           "exercise": {
             "id": "terminale_c_chimie_l06_ph_p01_q4",
-            "type": "mcq",
-            "prompt": "Le produit ionique de l'eau Ke vaut :",
+            "type": "fill_words",
+            "prompt": "Le produit ionique de l’eau est Ke = [H₃O⁺] ___ [OH⁻].",
             "options": [
-              "[H₃O⁺] + [OH⁻]",
-              "[H₃O⁺] − [OH⁻]",
-              "Le rapport [H₃O⁺] sur [OH⁻]",
-              "[H₃O⁺] × [OH⁻]"
+              "×",
+              "+",
+              "−"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Ke est le produit des deux concentrations : Ke = [H₃O⁺] × [OH⁻]."
+            "correctAnswerIndex": 0,
+            "explanation": "C’est un produit : 10⁻¹⁴ à 25 °C."
           }
         },
         {
@@ -160,16 +158,14 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
           "paragraphText": "Conséquence de l'autoprotolyse : toute solution aqueuse contient des ions H₃O⁺ et des ions OH⁻, en plus des ions du soluté dissous.\nLeur produit reste égal à Ke, à la température de la solution.",
           "exercise": {
             "id": "terminale_c_chimie_l06_ph_p01_q6",
-            "type": "mcq",
-            "prompt": "Une solution aqueuse d'acide chlorhydrique contient, en plus des ions de l'acide :",
+            "type": "true_false",
+            "prompt": "Une solution d’acide chlorhydrique contient aussi des ions H₃O⁺ et OH⁻ provenant de l’eau.",
             "options": [
-              "Aucun autre ion",
-              "Des ions H₃O⁺ et OH⁻ dus à l'eau",
-              "Des molécules d'eau uniquement",
-              "Des ions Na⁺"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Toute solution aqueuse contient H₃O⁺ et OH⁻."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l’autoprotolyse de l’eau a lieu dans toute solution aqueuse."
           }
         },
         {
@@ -234,29 +230,27 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l06_ph_p01_q3",
-          "type": "mcq",
-          "prompt": "L'équation de l'autoprotolyse de l'eau s'écrit :",
+          "type": "fill_words",
+          "prompt": "L’autoprotolyse de l’eau s’écrit : H₂O + H₂O ⇌ H₃O⁺ + ___.",
           "options": [
-            "H₂O → H⁺ + OH⁻",
-            "H₂O + H₂O → 2 H₂ + O₂",
-            "H₂O + H₂O ⇌ H₃O⁺ + OH⁻",
-            "H₂O ⇌ H₂ + O"
+            "OH⁻",
+            "H₂",
+            "O²⁻"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L'autoprotolyse fait réagir deux molécules d'eau, et c'est un équilibre : on écrit la double flèche ⇌."
+          "correctAnswerIndex": 0,
+          "explanation": "Une molécule d’eau cède un proton à une autre."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p01_q4",
-          "type": "mcq",
-          "prompt": "Le produit ionique de l'eau Ke vaut :",
+          "type": "fill_words",
+          "prompt": "Le produit ionique de l’eau est Ke = [H₃O⁺] ___ [OH⁻].",
           "options": [
-            "[H₃O⁺] + [OH⁻]",
-            "[H₃O⁺] − [OH⁻]",
-            "Le rapport [H₃O⁺] sur [OH⁻]",
-            "[H₃O⁺] × [OH⁻]"
+            "×",
+            "+",
+            "−"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Ke est le produit des deux concentrations : Ke = [H₃O⁺] × [OH⁻]."
+          "correctAnswerIndex": 0,
+          "explanation": "C’est un produit : 10⁻¹⁴ à 25 °C."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p01_q5",
@@ -273,16 +267,14 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l06_ph_p01_q6",
-          "type": "mcq",
-          "prompt": "Une solution aqueuse d'acide chlorhydrique contient, en plus des ions de l'acide :",
+          "type": "true_false",
+          "prompt": "Une solution d’acide chlorhydrique contient aussi des ions H₃O⁺ et OH⁻ provenant de l’eau.",
           "options": [
-            "Aucun autre ion",
-            "Des ions H₃O⁺ et OH⁻ dus à l'eau",
-            "Des molécules d'eau uniquement",
-            "Des ions Na⁺"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Toute solution aqueuse contient H₃O⁺ et OH⁻."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l’autoprotolyse de l’eau a lieu dans toute solution aqueuse."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p01_relier",
@@ -353,16 +345,14 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
           "paragraphText": "• Dissociation (ou dislocation) : les molécules d'eau, par leur agitation, rompent les liaisons électrostatiques du cristal ionique et le dissocient.\nLes ions du cristal deviennent libres.",
           "exercise": {
             "id": "terminale_c_chimie_l06_ph_p02_q1",
-            "type": "mcq",
-            "prompt": "La première étape de la dissolution d'un composé ionique dans l'eau est :",
+            "type": "true_false",
+            "prompt": "La première étape de la dissolution d’un composé ionique dans l’eau est l’hydratation des ions.",
             "options": [
-              "La dispersion",
-              "L'hydratation",
-              "La dissociation du cristal",
-              "L'évaporation"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La dissolution se fait en trois étapes : dissociation du cristal, puis solvatation (hydratation), puis dispersion des ions."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : c’est la dissociation du cristal ; viennent ensuite l’hydratation puis la dispersion."
           }
         },
         {
@@ -395,16 +385,15 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
           "paragraphText": "• Dispersion : sous l'effet de l'agitation thermique, les ions hydratés se répartissent progressivement dans toute la solution.\nOn peut agiter mécaniquement pour accélérer cette étape.",
           "exercise": {
             "id": "terminale_c_chimie_l06_ph_p02_q3",
-            "type": "mcq",
-            "prompt": "Grâce à quelle étape les ions hydratés se répartissent-ils dans toute la solution ?",
+            "type": "fill_words",
+            "prompt": "Les ions hydratés se répartissent dans toute la solution grâce à la ___.",
             "options": [
-              "La dissociation",
-              "La dispersion",
-              "La solvatation",
-              "La précipitation"
+              "dispersion",
+              "dissociation",
+              "précipitation"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La dispersion, troisième étape, répartit les ions hydratés dans la solution sous l'effet de l'agitation thermique."
+            "correctAnswerIndex": 0,
+            "explanation": "C’est la troisième étape de la dissolution."
           }
         },
         {
@@ -437,16 +426,15 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
           "paragraphText": "Piège : [X] désigne la concentration d'une espèce précise dans la solution, pas forcément celle du soluté dissous.\nPour CaCl₂ dissous, [Cl⁻] vaut le double de la concentration de la solution, car chaque CaCl₂ libère deux ions Cl⁻.",
           "exercise": {
             "id": "terminale_c_chimie_l06_ph_p02_q5",
-            "type": "mcq",
-            "prompt": "Dans une solution de chlorure de calcium de concentration C, la concentration des ions chlorure vaut :",
+            "type": "fill_words",
+            "prompt": "Dans une solution de chlorure de calcium CaCl₂ de concentration C, [Cl⁻] = ___.",
             "options": [
-              "[Cl⁻] = 2C",
-              "[Cl⁻] = C",
-              "[Cl⁻] = C/2",
-              "[Cl⁻] = 0"
+              "2C",
+              "C",
+              "C/2"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L'équation de dissociation CaCl₂ → Ca²⁺ + 2 Cl⁻ montre deux ions chlorure par unité dissoute : [Cl⁻] = 2C."
+            "explanation": "CaCl₂ → Ca²⁺ + 2 Cl⁻."
           }
         },
         {
@@ -506,16 +494,14 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_chimie_l06_ph_p02_q1",
-          "type": "mcq",
-          "prompt": "La première étape de la dissolution d'un composé ionique dans l'eau est :",
+          "type": "true_false",
+          "prompt": "La première étape de la dissolution d’un composé ionique dans l’eau est l’hydratation des ions.",
           "options": [
-            "La dispersion",
-            "L'hydratation",
-            "La dissociation du cristal",
-            "L'évaporation"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La dissolution se fait en trois étapes : dissociation du cristal, puis solvatation (hydratation), puis dispersion des ions."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c’est la dissociation du cristal ; viennent ensuite l’hydratation puis la dispersion."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p02_q2",
@@ -532,16 +518,15 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l06_ph_p02_q3",
-          "type": "mcq",
-          "prompt": "Grâce à quelle étape les ions hydratés se répartissent-ils dans toute la solution ?",
+          "type": "fill_words",
+          "prompt": "Les ions hydratés se répartissent dans toute la solution grâce à la ___.",
           "options": [
-            "La dissociation",
-            "La dispersion",
-            "La solvatation",
-            "La précipitation"
+            "dispersion",
+            "dissociation",
+            "précipitation"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La dispersion, troisième étape, répartit les ions hydratés dans la solution sous l'effet de l'agitation thermique."
+          "correctAnswerIndex": 0,
+          "explanation": "C’est la troisième étape de la dissolution."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p02_q4",
@@ -558,16 +543,15 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l06_ph_p02_q5",
-          "type": "mcq",
-          "prompt": "Dans une solution de chlorure de calcium de concentration C, la concentration des ions chlorure vaut :",
+          "type": "fill_words",
+          "prompt": "Dans une solution de chlorure de calcium CaCl₂ de concentration C, [Cl⁻] = ___.",
           "options": [
-            "[Cl⁻] = 2C",
-            "[Cl⁻] = C",
-            "[Cl⁻] = C/2",
-            "[Cl⁻] = 0"
+            "2C",
+            "C",
+            "C/2"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L'équation de dissociation CaCl₂ → Ca²⁺ + 2 Cl⁻ montre deux ions chlorure par unité dissoute : [Cl⁻] = 2C."
+          "explanation": "CaCl₂ → Ca²⁺ + 2 Cl⁻."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p02_q6",
@@ -663,16 +647,15 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
           "paragraphText": "Méthode : un ion de charge 2+ comme Ca²⁺ compte double dans le bilan des charges.\nPour une solution de CaCl₂ de concentration C : les charges + valent 2C et les charges − valent [Cl⁻] = 2C : l'égalité est bien vérifiée.",
           "exercise": {
             "id": "terminale_c_chimie_l06_ph_p03_q2",
-            "type": "mcq",
-            "prompt": "Dans le bilan des charges, la concentration d'un ion Ca²⁺ doit être multipliée par :",
+            "type": "fill_words",
+            "prompt": "Dans le bilan des charges d’une solution, la concentration des ions Ca²⁺ est multipliée par ___.",
             "options": [
+              "2",
               "1",
-              "2, car sa charge vaut 2+",
-              "0,5",
-              "Sa masse molaire"
+              "0,5"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Chaque ion Ca²⁺ apporte deux charges positives : sa concentration compte double, par exemple 2[Ca²⁺] + [K⁺] = [Cl⁻]."
+            "correctAnswerIndex": 0,
+            "explanation": "Chaque ion Ca²⁺ porte deux charges positives."
           }
         },
         {
@@ -726,16 +709,14 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
           "paragraphText": "Exemple : on prépare un mélange homogène d'hydroxyde de sodium et d'eau : le mélange est basique.\nMais basique ne veut pas dire chargé : le mélange obtenu est électriquement neutre.",
           "exercise": {
             "id": "terminale_c_chimie_l06_ph_p03_q5",
-            "type": "mcq",
-            "prompt": "Une solution basique de soude est, du point de vue électrique :",
+            "type": "true_false",
+            "prompt": "Une solution basique de soude est électriquement neutre.",
             "options": [
-              "Chargée négativement",
-              "Électriquement neutre",
-              "Chargée positivement",
-              "Sans aucun ion"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les ions Na⁺ compensent exactement les ions OH⁻ : toute solution est électriquement neutre."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : toute solution aqueuse respecte l’électroneutralité."
           }
         },
         {
@@ -747,16 +728,15 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
           "paragraphText": "Mélanger des cristaux (ou une solution) d'hydroxyde de sodium à l'eau en grande quantité est une dissolution.\nL'eau joue alors le rôle de solvant, et l'hydroxyde de sodium celui de soluté.",
           "exercise": {
             "id": "terminale_c_chimie_l06_ph_p03_q6",
-            "type": "mcq",
-            "prompt": "Quand on mélange de l'hydroxyde de sodium à une grande quantité d'eau, l'eau représente :",
+            "type": "fill_words",
+            "prompt": "Quand on dissout de l’hydroxyde de sodium dans une grande quantité d’eau, l’eau est le ___.",
             "options": [
-              "Le soluté",
-              "La solution",
-              "Le solvant",
-              "Le précipité"
+              "solvant",
+              "soluté",
+              "précipité"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L'espèce en grande quantité, ici l'eau, est le solvant ; l'hydroxyde de sodium dissous est le soluté."
+            "correctAnswerIndex": 0,
+            "explanation": "L’hydroxyde de sodium est le soluté."
           }
         },
         {
@@ -808,16 +788,15 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l06_ph_p03_q2",
-          "type": "mcq",
-          "prompt": "Dans le bilan des charges, la concentration d'un ion Ca²⁺ doit être multipliée par :",
+          "type": "fill_words",
+          "prompt": "Dans le bilan des charges d’une solution, la concentration des ions Ca²⁺ est multipliée par ___.",
           "options": [
+            "2",
             "1",
-            "2, car sa charge vaut 2+",
-            "0,5",
-            "Sa masse molaire"
+            "0,5"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Chaque ion Ca²⁺ apporte deux charges positives : sa concentration compte double, par exemple 2[Ca²⁺] + [K⁺] = [Cl⁻]."
+          "correctAnswerIndex": 0,
+          "explanation": "Chaque ion Ca²⁺ porte deux charges positives."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p03_q3",
@@ -847,29 +826,26 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l06_ph_p03_q5",
-          "type": "mcq",
-          "prompt": "Une solution basique de soude est, du point de vue électrique :",
+          "type": "true_false",
+          "prompt": "Une solution basique de soude est électriquement neutre.",
           "options": [
-            "Chargée négativement",
-            "Électriquement neutre",
-            "Chargée positivement",
-            "Sans aucun ion"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les ions Na⁺ compensent exactement les ions OH⁻ : toute solution est électriquement neutre."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : toute solution aqueuse respecte l’électroneutralité."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p03_q6",
-          "type": "mcq",
-          "prompt": "Quand on mélange de l'hydroxyde de sodium à une grande quantité d'eau, l'eau représente :",
+          "type": "fill_words",
+          "prompt": "Quand on dissout de l’hydroxyde de sodium dans une grande quantité d’eau, l’eau est le ___.",
           "options": [
-            "Le soluté",
-            "La solution",
-            "Le solvant",
-            "Le précipité"
+            "solvant",
+            "soluté",
+            "précipité"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L'espèce en grande quantité, ici l'eau, est le solvant ; l'hydroxyde de sodium dissous est le soluté."
+          "correctAnswerIndex": 0,
+          "explanation": "L’hydroxyde de sodium est le soluté."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p03_relier",
@@ -982,16 +958,14 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
           "paragraphText": "À 25 °C, le pH varie de 0 à 14.\nCette échelle est liée à la valeur du produit ionique Ke = 10⁻¹⁴ à cette température.",
           "exercise": {
             "id": "terminale_c_chimie_l06_ph_p04_q3",
-            "type": "mcq",
-            "prompt": "À 25 °C, le pH d'une solution aqueuse varie typiquement :",
+            "type": "true_false",
+            "prompt": "À 25 °C, le pH d’une solution aqueuse varie typiquement de 0 à 7.",
             "options": [
-              "De −7 à +7",
-              "De 1 à 100",
-              "De 0 à 14",
-              "De 0 à 7 seulement"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "À 25 °C, l'échelle de pH va de 0 à 14 (car Ke = 10⁻¹⁴)."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : il varie typiquement de 0 à 14."
           }
         },
         {
@@ -1003,16 +977,15 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
           "paragraphText": "On détermine le pH d'une solution aqueuse avec un papier pH ou avec un pH-mètre.\nLe pH-mètre donne une mesure précise ; le papier pH donne une valeur approchée par comparaison de couleur.",
           "exercise": {
             "id": "terminale_c_chimie_l06_ph_p04_q4",
-            "type": "mcq",
-            "prompt": "Pour mesurer précisément le pH d'une solution, on utilise :",
+            "type": "fill_words",
+            "prompt": "Pour mesurer précisément le pH d’une solution, on utilise un ___.",
             "options": [
-              "Un papier pH",
-              "Un galvanomètre",
-              "Un thermomètre",
-              "Un pH-mètre"
+              "pH-mètre",
+              "galvanomètre",
+              "thermomètre"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le papier pH donne une valeur approchée ; le pH-mètre est l'instrument de mesure précis."
+            "correctAnswerIndex": 0,
+            "explanation": "Le papier pH ne donne qu’une valeur approchée."
           }
         },
         {
@@ -1024,16 +997,15 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
           "paragraphText": "Piège : appliquer pH = −log[OH⁻]. C'est faux : le pH fait intervenir [H₃O⁺].\nPour [OH⁻] = 10⁻⁵ mol/L à 25 °C, on calcule d'abord [H₃O⁺] = Ke/[OH⁻] = 10⁻⁹ mol/L, puis pH = 9.",
           "exercise": {
             "id": "terminale_c_chimie_l06_ph_p04_q5",
-            "type": "mcq",
-            "prompt": "Une solution a $[OH^-] = 10^{-5}$ mol/L à 25 °C. Son pH vaut :",
+            "type": "fill_words",
+            "prompt": "À 25 °C, une solution où [OH⁻] = 10⁻⁵ mol/L a un pH de ___.",
             "options": [
               "9",
               "5",
-              "7",
-              "12"
+              "7"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "On passe par Ke : [H₃O⁺] = Ke/[OH⁻] = 10⁻¹⁴/10⁻⁵ = 10⁻⁹ mol/L, donc pH = 9."
+            "explanation": "[H₃O⁺] = 10⁻¹⁴ / 10⁻⁵ = 10⁻⁹ mol/L, donc pH = 9."
           }
         },
         {
@@ -1119,42 +1091,38 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l06_ph_p04_q3",
-          "type": "mcq",
-          "prompt": "À 25 °C, le pH d'une solution aqueuse varie typiquement :",
+          "type": "true_false",
+          "prompt": "À 25 °C, le pH d’une solution aqueuse varie typiquement de 0 à 7.",
           "options": [
-            "De −7 à +7",
-            "De 1 à 100",
-            "De 0 à 14",
-            "De 0 à 7 seulement"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "À 25 °C, l'échelle de pH va de 0 à 14 (car Ke = 10⁻¹⁴)."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : il varie typiquement de 0 à 14."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p04_q4",
-          "type": "mcq",
-          "prompt": "Pour mesurer précisément le pH d'une solution, on utilise :",
+          "type": "fill_words",
+          "prompt": "Pour mesurer précisément le pH d’une solution, on utilise un ___.",
           "options": [
-            "Un papier pH",
-            "Un galvanomètre",
-            "Un thermomètre",
-            "Un pH-mètre"
+            "pH-mètre",
+            "galvanomètre",
+            "thermomètre"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le papier pH donne une valeur approchée ; le pH-mètre est l'instrument de mesure précis."
+          "correctAnswerIndex": 0,
+          "explanation": "Le papier pH ne donne qu’une valeur approchée."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p04_q5",
-          "type": "mcq",
-          "prompt": "Une solution a $[OH^-] = 10^{-5}$ mol/L à 25 °C. Son pH vaut :",
+          "type": "fill_words",
+          "prompt": "À 25 °C, une solution où [OH⁻] = 10⁻⁵ mol/L a un pH de ___.",
           "options": [
             "9",
             "5",
-            "7",
-            "12"
+            "7"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "On passe par Ke : [H₃O⁺] = Ke/[OH⁻] = 10⁻¹⁴/10⁻⁵ = 10⁻⁹ mol/L, donc pH = 9."
+          "explanation": "[H₃O⁺] = 10⁻¹⁴ / 10⁻⁵ = 10⁻⁹ mol/L, donc pH = 9."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p04_q6",
@@ -1223,16 +1191,15 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
           "paragraphText": "• Solution acide : solution dont le pH est inférieur à 7 à 25 °C.\nDans ce cas, [H₃O⁺] > [OH⁻] : plus le pH diminue vers 0, plus la solution est acide.",
           "exercise": {
             "id": "terminale_c_chimie_l06_ph_p05_q1",
-            "type": "mcq",
-            "prompt": "À 25 °C, une solution de pH = 3 est :",
+            "type": "fill_words",
+            "prompt": "À 25 °C, une solution de pH 3 est ___.",
             "options": [
-              "Acide",
-              "Basique",
-              "Neutre",
-              "Sans ions"
+              "acide",
+              "basique",
+              "neutre"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Un pH inférieur à 7 caractérise une solution acide."
+            "explanation": "pH < 7 à 25 °C : solution acide."
           }
         },
         {
@@ -1244,16 +1211,14 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
           "paragraphText": "• Solution neutre : solution dont le pH vaut 7 à 25 °C.\nDans ce cas, [H₃O⁺] = [OH⁻] : c'est le cas de l'eau pure à 25 °C.",
           "exercise": {
             "id": "terminale_c_chimie_l06_ph_p05_q2",
-            "type": "mcq",
-            "prompt": "Une solution aqueuse est neutre à 25 °C si :",
+            "type": "true_false",
+            "prompt": "À 25 °C, une solution neutre a [H₃O⁺] = [OH⁻] et un pH de 7.",
             "options": [
-              "Elle ne contient aucun ion",
-              "[H₃O⁺] = [OH⁻], avec un pH de 7",
-              "[H₃O⁺] > [OH⁻]",
-              "Son pH vaut 0"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "À 25 °C, la neutralité correspond à pH = 7, où [H₃O⁺] = [OH⁻] = 10⁻⁷ mol/L."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : [H₃O⁺] = [OH⁻] = 10⁻⁷ mol/L."
           }
         },
         {
@@ -1328,16 +1293,15 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
           "paragraphText": "Le pH intervient en chimie, en biologie, en agriculture, en aquaculture et en médecine.\nEn agriculture, on distingue les plantes acidophiles (sols acides), alcalinophiles (sols basiques) et neutrophiles (sols neutres).",
           "exercise": {
             "id": "terminale_c_chimie_l06_ph_p05_q6",
-            "type": "mcq",
-            "prompt": "En agriculture, on classe les plantes selon le pH du sol qui leur convient. Une plante qui se développe mieux sur un sol basique est dite :",
+            "type": "fill_words",
+            "prompt": "Une plante qui se développe mieux sur un sol basique est dite ___.",
             "options": [
-              "Acidophile",
-              "Alcalinophile",
-              "Neutrophile",
-              "Hydrophile"
+              "alcalinophile",
+              "acidophile",
+              "hydrophile"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "On distingue les plantes alcalinophiles, adaptées aux sols basiques, des acidophiles et des neutrophiles."
+            "correctAnswerIndex": 0,
+            "explanation": "Une plante acidophile préfère au contraire les sols acides."
           }
         },
         {
@@ -1376,29 +1340,26 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_chimie_l06_ph_p05_q1",
-          "type": "mcq",
-          "prompt": "À 25 °C, une solution de pH = 3 est :",
+          "type": "fill_words",
+          "prompt": "À 25 °C, une solution de pH 3 est ___.",
           "options": [
-            "Acide",
-            "Basique",
-            "Neutre",
-            "Sans ions"
+            "acide",
+            "basique",
+            "neutre"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Un pH inférieur à 7 caractérise une solution acide."
+          "explanation": "pH < 7 à 25 °C : solution acide."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p05_q2",
-          "type": "mcq",
-          "prompt": "Une solution aqueuse est neutre à 25 °C si :",
+          "type": "true_false",
+          "prompt": "À 25 °C, une solution neutre a [H₃O⁺] = [OH⁻] et un pH de 7.",
           "options": [
-            "Elle ne contient aucun ion",
-            "[H₃O⁺] = [OH⁻], avec un pH de 7",
-            "[H₃O⁺] > [OH⁻]",
-            "Son pH vaut 0"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "À 25 °C, la neutralité correspond à pH = 7, où [H₃O⁺] = [OH⁻] = 10⁻⁷ mol/L."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : [H₃O⁺] = [OH⁻] = 10⁻⁷ mol/L."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p05_q3",
@@ -1441,16 +1402,15 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l06_ph_p05_q6",
-          "type": "mcq",
-          "prompt": "En agriculture, on classe les plantes selon le pH du sol qui leur convient. Une plante qui se développe mieux sur un sol basique est dite :",
+          "type": "fill_words",
+          "prompt": "Une plante qui se développe mieux sur un sol basique est dite ___.",
           "options": [
-            "Acidophile",
-            "Alcalinophile",
-            "Neutrophile",
-            "Hydrophile"
+            "alcalinophile",
+            "acidophile",
+            "hydrophile"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "On distingue les plantes alcalinophiles, adaptées aux sols basiques, des acidophiles et des neutrophiles."
+          "correctAnswerIndex": 0,
+          "explanation": "Une plante acidophile préfère au contraire les sols acides."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p05_relier",
@@ -1518,16 +1478,14 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
           "paragraphText": "Méthode : écrire l'équation de dissociation du composé ionique dans l'eau, en équilibrant les charges.\nPour CaCl₂ : CaCl₂ → Ca²⁺ + 2 Cl⁻ ; pour KCl : KCl → K⁺ + Cl⁻.",
           "exercise": {
             "id": "terminale_c_chimie_l06_ph_p06_q1",
-            "type": "mcq",
-            "prompt": "L'équation de dissociation du chlorure de calcium dans l'eau s'écrit :",
+            "type": "true_false",
+            "prompt": "La dissociation du chlorure de calcium dans l’eau s’écrit CaCl₂ → Ca⁺ + Cl₂⁻.",
             "options": [
-              "CaCl₂ → Ca²⁺ + 2 Cl⁻",
-              "CaCl₂ → Ca⁺ + Cl₂⁻",
-              "CaCl₂ → 2 Ca⁺ + 2 Cl⁻",
-              "CaCl₂ → Ca + Cl₂"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Un ion calcium Ca²⁺ et deux ions chlorure Cl⁻ : les charges sont équilibrées (2+ et 2 × 1−)."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : CaCl₂ → Ca²⁺ + 2 Cl⁻."
           }
         },
         {
@@ -1539,16 +1497,15 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
           "paragraphText": "On calcule d'abord la masse molaire du soluté, puis la quantité de matière $n = \\frac{m}{M}$.\nExemple : M(CaCl₂) = 111 g/mol et n = 10/111 ≈ 0,091 mol pour 10 g dissous.",
           "exercise": {
             "id": "terminale_c_chimie_l06_ph_p06_q2",
-            "type": "mcq",
-            "prompt": "La masse molaire du chlorure de calcium CaCl₂ vaut (M(Ca) = 40 ; M(Cl) = 35,5) :",
+            "type": "fill_words",
+            "prompt": "Avec M(Ca) = 40 g/mol et M(Cl) = 35,5 g/mol, la masse molaire de CaCl₂ vaut ___ g/mol.",
             "options": [
-              "75,5 g/mol",
-              "111 g/mol",
-              "146,5 g/mol",
-              "95 g/mol"
+              "111",
+              "75,5",
+              "146,5"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "M(CaCl₂) = 40 + 2 × 35,5 = 111 g/mol."
+            "correctAnswerIndex": 0,
+            "explanation": "40 + 2 × 35,5 = 111 g/mol."
           }
         },
         {
@@ -1623,16 +1580,15 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
           "paragraphText": "L'équation FeCl₂ → Fe²⁺ + 2 Cl⁻ fixe les proportions.\nPour la solution S₀ de concentration C = 1 mol/L, on a donc [Fe²⁺] = 1 mol/L et [Cl⁻] = 2 mol/L.",
           "exercise": {
             "id": "terminale_c_chimie_l06_ph_p06_q6",
-            "type": "mcq",
-            "prompt": "Dans la solution S₀ de FeCl₂ de concentration C = 1 mol/L, la concentration des ions chlorure vaut :",
+            "type": "fill_words",
+            "prompt": "Dans une solution de FeCl₂ à 1 mol/L, la concentration des ions chlorure vaut ___.",
             "options": [
-              "1 mol/L",
               "2 mol/L",
-              "0,5 mol/L",
-              "3 mol/L"
+              "1 mol/L",
+              "0,5 mol/L"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Chaque FeCl₂ libère deux ions Cl⁻ : [Cl⁻] = 2C = 2 mol/L."
+            "correctAnswerIndex": 0,
+            "explanation": "FeCl₂ → Fe²⁺ + 2 Cl⁻."
           }
         },
         {
@@ -1671,29 +1627,26 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_chimie_l06_ph_p06_q1",
-          "type": "mcq",
-          "prompt": "L'équation de dissociation du chlorure de calcium dans l'eau s'écrit :",
+          "type": "true_false",
+          "prompt": "La dissociation du chlorure de calcium dans l’eau s’écrit CaCl₂ → Ca⁺ + Cl₂⁻.",
           "options": [
-            "CaCl₂ → Ca²⁺ + 2 Cl⁻",
-            "CaCl₂ → Ca⁺ + Cl₂⁻",
-            "CaCl₂ → 2 Ca⁺ + 2 Cl⁻",
-            "CaCl₂ → Ca + Cl₂"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Un ion calcium Ca²⁺ et deux ions chlorure Cl⁻ : les charges sont équilibrées (2+ et 2 × 1−)."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : CaCl₂ → Ca²⁺ + 2 Cl⁻."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p06_q2",
-          "type": "mcq",
-          "prompt": "La masse molaire du chlorure de calcium CaCl₂ vaut (M(Ca) = 40 ; M(Cl) = 35,5) :",
+          "type": "fill_words",
+          "prompt": "Avec M(Ca) = 40 g/mol et M(Cl) = 35,5 g/mol, la masse molaire de CaCl₂ vaut ___ g/mol.",
           "options": [
-            "75,5 g/mol",
-            "111 g/mol",
-            "146,5 g/mol",
-            "95 g/mol"
+            "111",
+            "75,5",
+            "146,5"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "M(CaCl₂) = 40 + 2 × 35,5 = 111 g/mol."
+          "correctAnswerIndex": 0,
+          "explanation": "40 + 2 × 35,5 = 111 g/mol."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p06_q3",
@@ -1736,16 +1689,15 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l06_ph_p06_q6",
-          "type": "mcq",
-          "prompt": "Dans la solution S₀ de FeCl₂ de concentration C = 1 mol/L, la concentration des ions chlorure vaut :",
+          "type": "fill_words",
+          "prompt": "Dans une solution de FeCl₂ à 1 mol/L, la concentration des ions chlorure vaut ___.",
           "options": [
-            "1 mol/L",
             "2 mol/L",
-            "0,5 mol/L",
-            "3 mol/L"
+            "1 mol/L",
+            "0,5 mol/L"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Chaque FeCl₂ libère deux ions Cl⁻ : [Cl⁻] = 2C = 2 mol/L."
+          "correctAnswerIndex": 0,
+          "explanation": "FeCl₂ → Fe²⁺ + 2 Cl⁻."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p06_relier",

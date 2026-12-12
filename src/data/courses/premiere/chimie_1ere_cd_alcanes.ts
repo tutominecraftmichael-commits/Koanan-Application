@@ -75,16 +75,15 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
           "paragraphText": "• Valence d'un atome : nombre de liaisons de covalence que cet atome peut former avec d'autres atomes.\nLe carbone, qui forme 4 liaisons dans le méthane, est tétravalent.",
           "exercise": {
             "id": "premiere_c_chimie_l01_alcanes_p01_q2",
-            "type": "mcq",
-            "prompt": "La valence d'un atome est :",
+            "type": "fill_words",
+            "prompt": "La valence d’un atome est le nombre de liaisons de ___ qu’il peut former.",
             "options": [
-              "Son nombre d'électrons total",
-              "Le nombre de liaisons de covalence qu'il peut former",
-              "Sa masse atomique",
-              "Le nombre de protons de son noyau"
+              "covalence",
+              "fusion",
+              "ionisation"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Par définition, la valence compte les liaisons de covalence qu'un atome peut former."
+            "correctAnswerIndex": 0,
+            "explanation": "Exemple : le carbone est tétravalent, il forme 4 liaisons de covalence."
           }
         },
         {
@@ -117,16 +116,15 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
           "paragraphText": "Dans le méthane, l'atome de carbone est situé au centre d'un tétraèdre régulier dont les sommets sont occupés par les 4 atomes d'hydrogène.\nOn dit que le carbone a une structure tétraédrique.",
           "exercise": {
             "id": "premiere_c_chimie_l01_alcanes_p01_q4",
-            "type": "mcq",
-            "prompt": "Dans la molécule de méthane, l'atome de carbone occupe :",
+            "type": "fill_words",
+            "prompt": "Dans le méthane, l’atome de carbone occupe le centre d’un ___ régulier.",
             "options": [
-              "Un sommet du tétraèdre",
-              "Le centre d'un tétraèdre régulier",
-              "Le milieu d'une arête",
-              "Un plan carré avec les hydrogènes"
+              "tétraèdre",
+              "carré",
+              "triangle"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le carbone est au centre du tétraèdre régulier et les 4 hydrogènes en occupent les sommets."
+            "correctAnswerIndex": 0,
+            "explanation": "Les 4 atomes d’hydrogène sont aux sommets du tétraèdre."
           }
         },
         {
@@ -138,16 +136,14 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
           "paragraphText": "Piège : ne pas confondre les valeurs du méthane avec celles d'autres géométries.\nDans le méthane, la longueur de liaison C–H vaut 109 pm et l'angle de liaison HCH vaut 109°28'.",
           "exercise": {
             "id": "premiere_c_chimie_l01_alcanes_p01_q5",
-            "type": "mcq",
-            "prompt": "L'angle de liaison HCH dans le méthane vaut :",
+            "type": "true_false",
+            "prompt": "Dans le méthane, l’angle de liaison HCH vaut 109°28'.",
             "options": [
-              "90°",
-              "120°",
-              "109°28'",
-              "180°"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L'angle tétraédrique du méthane vaut 109°28' ; 120° concerne le carbone trigonal des alcènes et 180° le carbone digonal des alcynes."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c’est l’angle d’un tétraèdre régulier."
           }
         },
         {
@@ -220,16 +216,15 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l01_alcanes_p01_q2",
-          "type": "mcq",
-          "prompt": "La valence d'un atome est :",
+          "type": "fill_words",
+          "prompt": "La valence d’un atome est le nombre de liaisons de ___ qu’il peut former.",
           "options": [
-            "Son nombre d'électrons total",
-            "Le nombre de liaisons de covalence qu'il peut former",
-            "Sa masse atomique",
-            "Le nombre de protons de son noyau"
+            "covalence",
+            "fusion",
+            "ionisation"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Par définition, la valence compte les liaisons de covalence qu'un atome peut former."
+          "correctAnswerIndex": 0,
+          "explanation": "Exemple : le carbone est tétravalent, il forme 4 liaisons de covalence."
         },
         {
           "id": "premiere_c_chimie_l01_alcanes_p01_q3",
@@ -246,29 +241,26 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l01_alcanes_p01_q4",
-          "type": "mcq",
-          "prompt": "Dans la molécule de méthane, l'atome de carbone occupe :",
+          "type": "fill_words",
+          "prompt": "Dans le méthane, l’atome de carbone occupe le centre d’un ___ régulier.",
           "options": [
-            "Un sommet du tétraèdre",
-            "Le centre d'un tétraèdre régulier",
-            "Le milieu d'une arête",
-            "Un plan carré avec les hydrogènes"
+            "tétraèdre",
+            "carré",
+            "triangle"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le carbone est au centre du tétraèdre régulier et les 4 hydrogènes en occupent les sommets."
+          "correctAnswerIndex": 0,
+          "explanation": "Les 4 atomes d’hydrogène sont aux sommets du tétraèdre."
         },
         {
           "id": "premiere_c_chimie_l01_alcanes_p01_q5",
-          "type": "mcq",
-          "prompt": "L'angle de liaison HCH dans le méthane vaut :",
+          "type": "true_false",
+          "prompt": "Dans le méthane, l’angle de liaison HCH vaut 109°28'.",
           "options": [
-            "90°",
-            "120°",
-            "109°28'",
-            "180°"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L'angle tétraédrique du méthane vaut 109°28' ; 120° concerne le carbone trigonal des alcènes et 180° le carbone digonal des alcynes."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c’est l’angle d’un tétraèdre régulier."
         },
         {
           "id": "premiere_c_chimie_l01_alcanes_p01_q6",
@@ -343,16 +335,15 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
           "paragraphText": "• Chaîne carbonée (ou squelette carboné) : l'enchaînement des atomes de carbone qui constituent une molécule organique.\nC'est elle qui sert de base à la nomenclature.",
           "exercise": {
             "id": "premiere_c_chimie_l01_alcanes_p02_q1",
-            "type": "mcq",
-            "prompt": "On appelle chaîne carbonée :",
+            "type": "fill_words",
+            "prompt": "L’enchaînement des atomes de carbone d’une molécule organique s’appelle la chaîne ___.",
             "options": [
-              "L'enchaînement des atomes de carbone d'une molécule organique",
-              "L'ensemble des atomes d'hydrogène",
-              "La liste des liaisons doubles",
-              "Le groupe fonctionnel d'une molécule"
+              "carbonée",
+              "hydrogénée",
+              "oxygénée"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Par définition, la chaîne carbonée est l'enchaînement des atomes de carbone de la molécule."
+            "explanation": "La chaîne carbonée peut être linéaire, ramifiée ou cyclique."
           }
         },
         {
@@ -364,16 +355,15 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
           "paragraphText": "L'éthane est l'alcane à 2 atomes de carbone, tous deux tétragonaux.\nSa formule brute est $\\mathrm{C_2H_6}$ et sa formule semi-développée est CH₃–CH₃.",
           "exercise": {
             "id": "premiere_c_chimie_l01_alcanes_p02_q2",
-            "type": "mcq",
-            "prompt": "La formule brute de l'éthane est :",
+            "type": "fill_words",
+            "prompt": "La formule brute de l’éthane est ___.",
             "options": [
-              "$\\mathrm{C_2H_4}$",
-              "$\\mathrm{C_2H_6}$",
-              "$\\mathrm{C_2H_2}$",
-              "$\\mathrm{CH_4}$"
+              "C₂H₆",
+              "C₂H₄",
+              "C₂H₂"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Pour $n = 2$, $2n+2 = 6$ : l'éthane est $\\mathrm{C_2H_6}$."
+            "correctAnswerIndex": 0,
+            "explanation": "Alcane : CₙH₂ₙ₊₂, donc pour n = 2 : C₂H₆."
           }
         },
         {
@@ -385,16 +375,14 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
           "paragraphText": "Dans l'éthane, les deux groupes méthyle –CH₃ peuvent tourner l'un par rapport à l'autre.\nL'axe de cette rotation est l'axe de la liaison simple C–C.",
           "exercise": {
             "id": "premiere_c_chimie_l01_alcanes_p02_q3",
-            "type": "mcq",
-            "prompt": "Dans l'éthane, les deux groupes méthyle peuvent tourner autour de :",
+            "type": "true_false",
+            "prompt": "Dans l’éthane, les deux groupes méthyle ne peuvent pas tourner autour de la liaison C–C.",
             "options": [
-              "L'axe d'une liaison C–H",
-              "Un axe extérieur à la molécule",
-              "L'axe de la liaison C–C",
-              "Ils ne peuvent pas tourner"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L'axe de rotation des groupes méthyle est celui de la liaison simple carbone-carbone."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : il y a libre rotation autour de la liaison simple C–C."
           }
         },
         {
@@ -496,42 +484,38 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_chimie_l01_alcanes_p02_q1",
-          "type": "mcq",
-          "prompt": "On appelle chaîne carbonée :",
+          "type": "fill_words",
+          "prompt": "L’enchaînement des atomes de carbone d’une molécule organique s’appelle la chaîne ___.",
           "options": [
-            "L'enchaînement des atomes de carbone d'une molécule organique",
-            "L'ensemble des atomes d'hydrogène",
-            "La liste des liaisons doubles",
-            "Le groupe fonctionnel d'une molécule"
+            "carbonée",
+            "hydrogénée",
+            "oxygénée"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Par définition, la chaîne carbonée est l'enchaînement des atomes de carbone de la molécule."
+          "explanation": "La chaîne carbonée peut être linéaire, ramifiée ou cyclique."
         },
         {
           "id": "premiere_c_chimie_l01_alcanes_p02_q2",
-          "type": "mcq",
-          "prompt": "La formule brute de l'éthane est :",
+          "type": "fill_words",
+          "prompt": "La formule brute de l’éthane est ___.",
           "options": [
-            "$\\mathrm{C_2H_4}$",
-            "$\\mathrm{C_2H_6}$",
-            "$\\mathrm{C_2H_2}$",
-            "$\\mathrm{CH_4}$"
+            "C₂H₆",
+            "C₂H₄",
+            "C₂H₂"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Pour $n = 2$, $2n+2 = 6$ : l'éthane est $\\mathrm{C_2H_6}$."
+          "correctAnswerIndex": 0,
+          "explanation": "Alcane : CₙH₂ₙ₊₂, donc pour n = 2 : C₂H₆."
         },
         {
           "id": "premiere_c_chimie_l01_alcanes_p02_q3",
-          "type": "mcq",
-          "prompt": "Dans l'éthane, les deux groupes méthyle peuvent tourner autour de :",
+          "type": "true_false",
+          "prompt": "Dans l’éthane, les deux groupes méthyle ne peuvent pas tourner autour de la liaison C–C.",
           "options": [
-            "L'axe d'une liaison C–H",
-            "Un axe extérieur à la molécule",
-            "L'axe de la liaison C–C",
-            "Ils ne peuvent pas tourner"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L'axe de rotation des groupes méthyle est celui de la liaison simple carbone-carbone."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : il y a libre rotation autour de la liaison simple C–C."
         },
         {
           "id": "premiere_c_chimie_l01_alcanes_p02_q4",
@@ -637,16 +621,14 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
           "paragraphText": "• Groupe alkyle : groupe qui dérive d'un alcane par la perte d'un atome d'hydrogène.\nOn le nomme en ajoutant le suffixe « -yle » au préfixe indiquant le nombre de carbones.",
           "exercise": {
             "id": "premiere_c_chimie_l01_alcanes_p03_q1",
-            "type": "mcq",
-            "prompt": "Un groupe alkyle s'obtient à partir d'un alcane par :",
+            "type": "true_false",
+            "prompt": "Un groupe alkyle s’obtient en retirant un atome d’hydrogène à un alcane.",
             "options": [
-              "L'ajout d'un atome de carbone",
-              "La perte d'un atome d'hydrogène",
-              "L'ajout d'un groupe hydroxyle",
-              "La perte d'un atome de carbone"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Par définition, un groupe alkyle dérive d'un alcane qui a perdu un atome d'hydrogène."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le méthane CH₄ donne ainsi le groupe méthyle CH₃–."
           }
         },
         {
@@ -658,16 +640,15 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
           "paragraphText": "Pour les alcanes linéaires au-delà de 4 carbones, le nom est formé du préfixe indiquant le nombre de carbones, suivi de « ane ».\nExemple : « hex » pour 6 carbones donne l'hexane.",
           "exercise": {
             "id": "premiere_c_chimie_l01_alcanes_p03_q2",
-            "type": "mcq",
-            "prompt": "L'alcane linéaire à 6 atomes de carbone se nomme :",
+            "type": "fill_words",
+            "prompt": "L’alcane linéaire à 6 atomes de carbone est l’___.",
             "options": [
-              "Le pentane",
-              "L'heptane",
-              "L'hexane",
-              "Le décane"
+              "hexane",
+              "heptane",
+              "octane"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le préfixe « hex » (6 carbones) + « ane » donne l'hexane, $\\mathrm{C_6H_{14}}$."
+            "correctAnswerIndex": 0,
+            "explanation": "Hex = 6 ; hept = 7 ; oct = 8."
           }
         },
         {
@@ -700,16 +681,15 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
           "paragraphText": "Les quatre premiers alcanes ont un nom consacré par l'usage, à connaître par cœur.\nCe sont le méthane, l'éthane, le propane et le butane, pour 1 à 4 carbones.",
           "exercise": {
             "id": "premiere_c_chimie_l01_alcanes_p03_q4",
-            "type": "mcq",
-            "prompt": "L'alcane linéaire à 3 atomes de carbone est :",
+            "type": "fill_words",
+            "prompt": "L’alcane linéaire à 3 atomes de carbone est le ___.",
             "options": [
-              "Le propane",
-              "Le méthane",
-              "Le pentane",
-              "L'éthane"
+              "propane",
+              "butane",
+              "pentane"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Trois carbones correspondent au propane, $\\mathrm{C_3H_8}$, l'un des quatre premiers noms consacrés."
+            "explanation": "Méthane (1), éthane (2), propane (3), butane (4), pentane (5)."
           }
         },
         {
@@ -790,29 +770,26 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_chimie_l01_alcanes_p03_q1",
-          "type": "mcq",
-          "prompt": "Un groupe alkyle s'obtient à partir d'un alcane par :",
+          "type": "true_false",
+          "prompt": "Un groupe alkyle s’obtient en retirant un atome d’hydrogène à un alcane.",
           "options": [
-            "L'ajout d'un atome de carbone",
-            "La perte d'un atome d'hydrogène",
-            "L'ajout d'un groupe hydroxyle",
-            "La perte d'un atome de carbone"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Par définition, un groupe alkyle dérive d'un alcane qui a perdu un atome d'hydrogène."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le méthane CH₄ donne ainsi le groupe méthyle CH₃–."
         },
         {
           "id": "premiere_c_chimie_l01_alcanes_p03_q2",
-          "type": "mcq",
-          "prompt": "L'alcane linéaire à 6 atomes de carbone se nomme :",
+          "type": "fill_words",
+          "prompt": "L’alcane linéaire à 6 atomes de carbone est l’___.",
           "options": [
-            "Le pentane",
-            "L'heptane",
-            "L'hexane",
-            "Le décane"
+            "hexane",
+            "heptane",
+            "octane"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le préfixe « hex » (6 carbones) + « ane » donne l'hexane, $\\mathrm{C_6H_{14}}$."
+          "correctAnswerIndex": 0,
+          "explanation": "Hex = 6 ; hept = 7 ; oct = 8."
         },
         {
           "id": "premiere_c_chimie_l01_alcanes_p03_q3",
@@ -829,16 +806,15 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l01_alcanes_p03_q4",
-          "type": "mcq",
-          "prompt": "L'alcane linéaire à 3 atomes de carbone est :",
+          "type": "fill_words",
+          "prompt": "L’alcane linéaire à 3 atomes de carbone est le ___.",
           "options": [
-            "Le propane",
-            "Le méthane",
-            "Le pentane",
-            "L'éthane"
+            "propane",
+            "butane",
+            "pentane"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Trois carbones correspondent au propane, $\\mathrm{C_3H_8}$, l'un des quatre premiers noms consacrés."
+          "explanation": "Méthane (1), éthane (2), propane (3), butane (4), pentane (5)."
         },
         {
           "id": "premiere_c_chimie_l01_alcanes_p03_q5",
@@ -920,16 +896,15 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
           "paragraphText": "Première étape : rechercher la chaîne la plus longue, appelée chaîne principale.\nSon nombre d'atomes de carbone détermine le nom de base de l'alcane ramifié.",
           "exercise": {
             "id": "premiere_c_chimie_l01_alcanes_p04_q1",
-            "type": "mcq",
-            "prompt": "Dans la nomenclature d'un alcane ramifié, le nom de base est déterminé par :",
+            "type": "fill_words",
+            "prompt": "Le nom de base d’un alcane ramifié est donné par sa chaîne carbonée la plus ___.",
             "options": [
-              "Le nombre total de carbones de la molécule",
-              "La chaîne carbonée la plus longue",
-              "La ramification la plus grosse",
-              "Le nombre de ramifications"
+              "longue",
+              "courte",
+              "ramifiée"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "C'est la longueur de la chaîne principale, la plus longue, qui donne le nom de l'alcane."
+            "correctAnswerIndex": 0,
+            "explanation": "On cherche d’abord la chaîne principale, la plus longue."
           }
         },
         {
@@ -941,16 +916,15 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
           "paragraphText": "Deuxième étape : numéroter la chaîne principale de sorte que les indices de position des groupes alkyles soient les plus petits possibles.\nOn choisit donc le sens de numérotation le plus favorable.",
           "exercise": {
             "id": "premiere_c_chimie_l01_alcanes_p04_q2",
-            "type": "mcq",
-            "prompt": "On numérote la chaîne principale de façon que les indices des ramifications soient :",
+            "type": "fill_words",
+            "prompt": "On numérote la chaîne principale pour que les indices des ramifications soient les plus ___ possible.",
             "options": [
-              "Les plus grands possibles",
-              "Égaux entre eux",
-              "Les plus petits possibles",
-              "Toujours impairs"
+              "petits",
+              "grands",
+              "nombreux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La règle impose les indices de position les plus petits possibles pour les groupes alkyles."
+            "correctAnswerIndex": 0,
+            "explanation": "Règle des plus petits indices."
           }
         },
         {
@@ -962,16 +936,14 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
           "paragraphText": "Le nom de l'alcane cite les ramifications par ordre alphabétique, chacune précédée de son indice de position.\nOn supprime le « e » final du nom de chaque ramification, comme dans 4-éthyl-2-méthylhexane.",
           "exercise": {
             "id": "premiere_c_chimie_l01_alcanes_p04_q3",
-            "type": "mcq",
-            "prompt": "Dans le nom d'un alcane ramifié, les ramifications sont citées :",
+            "type": "true_false",
+            "prompt": "Dans le nom d’un alcane ramifié, les ramifications sont citées par taille croissante.",
             "options": [
-              "Par taille croissante",
-              "Dans l'ordre de leur découverte",
-              "Par ordre alphabétique",
-              "Sans indice de position"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Les ramifications sont citées par ordre alphabétique, avec l'indice de position devant chacune."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elles sont citées par ordre alphabétique (éthyl avant méthyl)."
           }
         },
         {
@@ -1073,42 +1045,38 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_chimie_l01_alcanes_p04_q1",
-          "type": "mcq",
-          "prompt": "Dans la nomenclature d'un alcane ramifié, le nom de base est déterminé par :",
+          "type": "fill_words",
+          "prompt": "Le nom de base d’un alcane ramifié est donné par sa chaîne carbonée la plus ___.",
           "options": [
-            "Le nombre total de carbones de la molécule",
-            "La chaîne carbonée la plus longue",
-            "La ramification la plus grosse",
-            "Le nombre de ramifications"
+            "longue",
+            "courte",
+            "ramifiée"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "C'est la longueur de la chaîne principale, la plus longue, qui donne le nom de l'alcane."
+          "correctAnswerIndex": 0,
+          "explanation": "On cherche d’abord la chaîne principale, la plus longue."
         },
         {
           "id": "premiere_c_chimie_l01_alcanes_p04_q2",
-          "type": "mcq",
-          "prompt": "On numérote la chaîne principale de façon que les indices des ramifications soient :",
+          "type": "fill_words",
+          "prompt": "On numérote la chaîne principale pour que les indices des ramifications soient les plus ___ possible.",
           "options": [
-            "Les plus grands possibles",
-            "Égaux entre eux",
-            "Les plus petits possibles",
-            "Toujours impairs"
+            "petits",
+            "grands",
+            "nombreux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La règle impose les indices de position les plus petits possibles pour les groupes alkyles."
+          "correctAnswerIndex": 0,
+          "explanation": "Règle des plus petits indices."
         },
         {
           "id": "premiere_c_chimie_l01_alcanes_p04_q3",
-          "type": "mcq",
-          "prompt": "Dans le nom d'un alcane ramifié, les ramifications sont citées :",
+          "type": "true_false",
+          "prompt": "Dans le nom d’un alcane ramifié, les ramifications sont citées par taille croissante.",
           "options": [
-            "Par taille croissante",
-            "Dans l'ordre de leur découverte",
-            "Par ordre alphabétique",
-            "Sans indice de position"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Les ramifications sont citées par ordre alphabétique, avec l'indice de position devant chacune."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elles sont citées par ordre alphabétique (éthyl avant méthyl)."
         },
         {
           "id": "premiere_c_chimie_l01_alcanes_p04_q4",
@@ -1251,16 +1219,15 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
           "paragraphText": "Méthode : faire précéder du préfixe « cyclo » le nom de l'alcane linéaire correspondant au nombre de carbones du cycle.\nUn cycle de 5 carbones donne ainsi le cyclopentane.",
           "exercise": {
             "id": "premiere_c_chimie_l01_alcanes_p05_q3",
-            "type": "mcq",
-            "prompt": "Le cycle saturé à 3 atomes de carbone se nomme :",
+            "type": "fill_words",
+            "prompt": "Le cycle saturé formé de 3 atomes de carbone est le ___.",
             "options": [
-              "Le cyclopropane",
-              "Le propane",
-              "Le cyclobutane",
-              "Le propène"
+              "cyclopropane",
+              "cyclobutane",
+              "propène"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Préfixe « cyclo » + propane (3 carbones) = cyclopropane."
+            "explanation": "On ajoute « cyclo » devant le nom de l’alcane qui a le même nombre de carbones."
           }
         },
         {
@@ -1272,16 +1239,14 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
           "paragraphText": "• Isomères de chaîne : composés qui possèdent la même formule brute mais des formules semi-développées différentes.\nLe n-butane et le 2-méthylpropane, tous deux $\\mathrm{C_4H_{10}}$, en sont un exemple.",
           "exercise": {
             "id": "premiere_c_chimie_l01_alcanes_p05_q4",
-            "type": "mcq",
-            "prompt": "Deux isomères de chaîne se distinguent par :",
+            "type": "true_false",
+            "prompt": "Deux isomères de chaîne ont la même formule brute, mais des formules semi-développées différentes.",
             "options": [
-              "Leur formule brute",
-              "Le nombre de leurs atomes d'oxygène",
-              "Leurs formules semi-développées, à formule brute identique",
-              "La présence d'une double liaison"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Par définition, des isomères de chaîne ont la même formule brute et des formules semi-développées différentes."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : exemple, le butane et le 2-méthylpropane (C₄H₁₀)."
           }
         },
         {
@@ -1293,16 +1258,15 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
           "paragraphText": "Piège : appliquer $\\mathrm{C_nH_{2n+2}}$ à un cycle donne deux hydrogènes de trop.\nLa fermeture de la chaîne en cycle impose la formule $\\mathrm{C_nH_{2n}}$ pour les cyclanes.",
           "exercise": {
             "id": "premiere_c_chimie_l01_alcanes_p05_q5",
-            "type": "mcq",
-            "prompt": "Quelle formule brute correspond à un cyclane à 6 carbones ?",
+            "type": "fill_words",
+            "prompt": "Un cyclane à 6 atomes de carbone a pour formule brute ___.",
             "options": [
-              "$\\mathrm{C_6H_{14}}$",
-              "$\\mathrm{C_6H_{12}}$",
-              "$\\mathrm{C_6H_6}$",
-              "$\\mathrm{C_6H_{16}}$"
+              "C₆H₁₂",
+              "C₆H₁₄",
+              "C₆H₆"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Cyclane : $\\mathrm{C_nH_{2n}}$, soit $\\mathrm{C_6H_{12}}$ pour $n = 6$ ; $\\mathrm{C_6H_{14}}$ serait l'hexane acyclique."
+            "correctAnswerIndex": 0,
+            "explanation": "Cyclane : CₙH₂ₙ, donc C₆H₁₂."
           }
         },
         {
@@ -1388,42 +1352,38 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l01_alcanes_p05_q3",
-          "type": "mcq",
-          "prompt": "Le cycle saturé à 3 atomes de carbone se nomme :",
+          "type": "fill_words",
+          "prompt": "Le cycle saturé formé de 3 atomes de carbone est le ___.",
           "options": [
-            "Le cyclopropane",
-            "Le propane",
-            "Le cyclobutane",
-            "Le propène"
+            "cyclopropane",
+            "cyclobutane",
+            "propène"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Préfixe « cyclo » + propane (3 carbones) = cyclopropane."
+          "explanation": "On ajoute « cyclo » devant le nom de l’alcane qui a le même nombre de carbones."
         },
         {
           "id": "premiere_c_chimie_l01_alcanes_p05_q4",
-          "type": "mcq",
-          "prompt": "Deux isomères de chaîne se distinguent par :",
+          "type": "true_false",
+          "prompt": "Deux isomères de chaîne ont la même formule brute, mais des formules semi-développées différentes.",
           "options": [
-            "Leur formule brute",
-            "Le nombre de leurs atomes d'oxygène",
-            "Leurs formules semi-développées, à formule brute identique",
-            "La présence d'une double liaison"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Par définition, des isomères de chaîne ont la même formule brute et des formules semi-développées différentes."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : exemple, le butane et le 2-méthylpropane (C₄H₁₀)."
         },
         {
           "id": "premiere_c_chimie_l01_alcanes_p05_q5",
-          "type": "mcq",
-          "prompt": "Quelle formule brute correspond à un cyclane à 6 carbones ?",
+          "type": "fill_words",
+          "prompt": "Un cyclane à 6 atomes de carbone a pour formule brute ___.",
           "options": [
-            "$\\mathrm{C_6H_{14}}$",
-            "$\\mathrm{C_6H_{12}}$",
-            "$\\mathrm{C_6H_6}$",
-            "$\\mathrm{C_6H_{16}}$"
+            "C₆H₁₂",
+            "C₆H₁₄",
+            "C₆H₆"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Cyclane : $\\mathrm{C_nH_{2n}}$, soit $\\mathrm{C_6H_{12}}$ pour $n = 6$ ; $\\mathrm{C_6H_{14}}$ serait l'hexane acyclique."
+          "correctAnswerIndex": 0,
+          "explanation": "Cyclane : CₙH₂ₙ, donc C₆H₁₂."
         },
         {
           "id": "premiere_c_chimie_l01_alcanes_p05_q6",
@@ -1503,16 +1463,15 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
           "paragraphText": "• Combustion complète : combustion réalisée avec un dioxygène en quantité suffisante.\nPour un alcane, elle produit uniquement du dioxyde de carbone et de l'eau.",
           "exercise": {
             "id": "premiere_c_chimie_l01_alcanes_p06_q1",
-            "type": "mcq",
-            "prompt": "La combustion complète d'un alcane produit :",
+            "type": "fill_words",
+            "prompt": "La combustion complète d’un alcane produit du dioxyde de carbone et de l’___.",
             "options": [
-              "Du dioxyde de carbone et de l'eau",
-              "Du carbone et du monoxyde de carbone",
-              "Un alcène et de l'eau",
-              "Du dihydrogène et du dioxyde de carbone"
+              "eau",
+              "éthane",
+              "hydrogène"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L'équation-bilan générale ne donne que $\\mathrm{CO_2}$ et $\\mathrm{H_2O}$ en produits."
+            "explanation": "Exemple : CH₄ + 2 O₂ → CO₂ + 2 H₂O."
           }
         },
         {
@@ -1566,16 +1525,14 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
           "paragraphText": "• Combustion incomplète : combustion qui se produit lorsque le dioxygène est en défaut.\nSes produits sont l'eau, le dioxyde de carbone, le carbone et le monoxyde de carbone.",
           "exercise": {
             "id": "premiere_c_chimie_l01_alcanes_p06_q4",
-            "type": "mcq",
-            "prompt": "La combustion d'un alcane devient incomplète lorsque :",
+            "type": "true_false",
+            "prompt": "La combustion d’un alcane devient incomplète lorsque le dioxygène est en excès.",
             "options": [
-              "La température est trop élevée",
-              "Le dioxygène est en défaut",
-              "L'alcane est ramifié",
-              "La réaction a lieu à la lumière"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est le défaut de dioxygène qui rend la combustion incomplète."
+            "explanation": "Faux : elle devient incomplète lorsque le dioxygène est en défaut."
           }
         },
         {
@@ -1587,16 +1544,15 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
           "paragraphText": "Piège : croire que la combustion incomplète ne donne que de l'eau et du dioxyde de carbone.\nElle forme aussi du carbone et du monoxyde de carbone CO, un gaz toxique.",
           "exercise": {
             "id": "premiere_c_chimie_l01_alcanes_p06_q5",
-            "type": "mcq",
-            "prompt": "Parmi les produits suivants, lequel n'apparaît que lors d'une combustion incomplète ?",
+            "type": "fill_words",
+            "prompt": "Le monoxyde de carbone n’apparaît que lors d’une combustion ___.",
             "options": [
-              "L'eau",
-              "Le dioxyde de carbone",
-              "Le monoxyde de carbone",
-              "La vapeur d'eau"
+              "incomplète",
+              "complète",
+              "totale"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le monoxyde de carbone, comme le carbone, caractérise la combustion incomplète ; eau et dioxyde de carbone se forment dans les deux cas."
+            "correctAnswerIndex": 0,
+            "explanation": "Une combustion incomplète peut aussi produire du carbone (suie)."
           }
         },
         {
@@ -1656,16 +1612,15 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_chimie_l01_alcanes_p06_q1",
-          "type": "mcq",
-          "prompt": "La combustion complète d'un alcane produit :",
+          "type": "fill_words",
+          "prompt": "La combustion complète d’un alcane produit du dioxyde de carbone et de l’___.",
           "options": [
-            "Du dioxyde de carbone et de l'eau",
-            "Du carbone et du monoxyde de carbone",
-            "Un alcène et de l'eau",
-            "Du dihydrogène et du dioxyde de carbone"
+            "eau",
+            "éthane",
+            "hydrogène"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L'équation-bilan générale ne donne que $\\mathrm{CO_2}$ et $\\mathrm{H_2O}$ en produits."
+          "explanation": "Exemple : CH₄ + 2 O₂ → CO₂ + 2 H₂O."
         },
         {
           "id": "premiere_c_chimie_l01_alcanes_p06_q2",
@@ -1695,29 +1650,26 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l01_alcanes_p06_q4",
-          "type": "mcq",
-          "prompt": "La combustion d'un alcane devient incomplète lorsque :",
+          "type": "true_false",
+          "prompt": "La combustion d’un alcane devient incomplète lorsque le dioxygène est en excès.",
           "options": [
-            "La température est trop élevée",
-            "Le dioxygène est en défaut",
-            "L'alcane est ramifié",
-            "La réaction a lieu à la lumière"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est le défaut de dioxygène qui rend la combustion incomplète."
+          "explanation": "Faux : elle devient incomplète lorsque le dioxygène est en défaut."
         },
         {
           "id": "premiere_c_chimie_l01_alcanes_p06_q5",
-          "type": "mcq",
-          "prompt": "Parmi les produits suivants, lequel n'apparaît que lors d'une combustion incomplète ?",
+          "type": "fill_words",
+          "prompt": "Le monoxyde de carbone n’apparaît que lors d’une combustion ___.",
           "options": [
-            "L'eau",
-            "Le dioxyde de carbone",
-            "Le monoxyde de carbone",
-            "La vapeur d'eau"
+            "incomplète",
+            "complète",
+            "totale"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le monoxyde de carbone, comme le carbone, caractérise la combustion incomplète ; eau et dioxyde de carbone se forment dans les deux cas."
+          "correctAnswerIndex": 0,
+          "explanation": "Une combustion incomplète peut aussi produire du carbone (suie)."
         },
         {
           "id": "premiere_c_chimie_l01_alcanes_p06_q6",
@@ -1797,16 +1749,15 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
           "paragraphText": "• Substitution : réaction au cours de laquelle un atome en remplace un autre dans une molécule.\nDans la chloration du méthane, chaque atome de chlore se substitue à un atome d'hydrogène.",
           "exercise": {
             "id": "premiere_c_chimie_l01_alcanes_p07_q1",
-            "type": "mcq",
-            "prompt": "Dans la chloration du méthane, l'atome de chlore :",
+            "type": "fill_words",
+            "prompt": "La chloration du méthane est une réaction de ___.",
             "options": [
-              "S'additionne à une double liaison",
-              "Se substitue à un atome d'hydrogène",
-              "Remplace l'atome de carbone",
-              "Fait apparaître un groupe hydroxyle"
+              "substitution",
+              "addition",
+              "polymérisation"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le chlore prend la place d'un hydrogène, qui part dans HCl : c'est une substitution."
+            "correctAnswerIndex": 0,
+            "explanation": "Un atome de chlore remplace un atome d’hydrogène."
           }
         },
         {
@@ -1818,16 +1769,14 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
           "paragraphText": "La chloration du méthane se fait en présence de lumière.\nOn dit pour cela que c'est une réaction photochimique.",
           "exercise": {
             "id": "premiere_c_chimie_l01_alcanes_p07_q2",
-            "type": "mcq",
-            "prompt": "La chloration du méthane nécessite :",
+            "type": "true_false",
+            "prompt": "La chloration du méthane nécessite la présence de lumière.",
             "options": [
-              "Un catalyseur au nickel",
-              "De l'acide sulfurique concentré",
-              "La présence de lumière",
-              "Une température de plusieurs centaines de degrés seule"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La chloration du méthane se fait en présence de lumière : c'est une réaction photochimique."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : sans lumière, le méthane et le dichlore ne réagissent pas."
           }
         },
         {
@@ -1839,16 +1788,15 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
           "paragraphText": "Les substitutions se succèdent : monochlorométhane, puis dichlorométhane, puis trichlorométhane, puis tétrachlorométhane.\nChaque étape consomme une molécule de dichlore et libère une molécule de HCl.",
           "exercise": {
             "id": "premiere_c_chimie_l01_alcanes_p07_q3",
-            "type": "mcq",
-            "prompt": "Le dichlorométhane a pour formule :",
+            "type": "fill_words",
+            "prompt": "Le dichlorométhane a pour formule ___.",
             "options": [
-              "$\\mathrm{CH_3Cl}$",
-              "$\\mathrm{CH_2Cl_2}$",
-              "$\\mathrm{CHCl_3}$",
-              "$\\mathrm{CCl_4}$"
+              "CH₂Cl₂",
+              "CH₃Cl",
+              "CHCl₃"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Deux hydrogènes ont été remplacés par deux chlores : $\\mathrm{CH_2Cl_2}$."
+            "correctAnswerIndex": 0,
+            "explanation": "« Di » = deux atomes de chlore remplacent deux atomes d’hydrogène."
           }
         },
         {
@@ -1950,42 +1898,38 @@ export const CHIMIE_1ERE_CD_L01_ALCANES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_chimie_l01_alcanes_p07_q1",
-          "type": "mcq",
-          "prompt": "Dans la chloration du méthane, l'atome de chlore :",
+          "type": "fill_words",
+          "prompt": "La chloration du méthane est une réaction de ___.",
           "options": [
-            "S'additionne à une double liaison",
-            "Se substitue à un atome d'hydrogène",
-            "Remplace l'atome de carbone",
-            "Fait apparaître un groupe hydroxyle"
+            "substitution",
+            "addition",
+            "polymérisation"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le chlore prend la place d'un hydrogène, qui part dans HCl : c'est une substitution."
+          "correctAnswerIndex": 0,
+          "explanation": "Un atome de chlore remplace un atome d’hydrogène."
         },
         {
           "id": "premiere_c_chimie_l01_alcanes_p07_q2",
-          "type": "mcq",
-          "prompt": "La chloration du méthane nécessite :",
+          "type": "true_false",
+          "prompt": "La chloration du méthane nécessite la présence de lumière.",
           "options": [
-            "Un catalyseur au nickel",
-            "De l'acide sulfurique concentré",
-            "La présence de lumière",
-            "Une température de plusieurs centaines de degrés seule"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La chloration du méthane se fait en présence de lumière : c'est une réaction photochimique."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : sans lumière, le méthane et le dichlore ne réagissent pas."
         },
         {
           "id": "premiere_c_chimie_l01_alcanes_p07_q3",
-          "type": "mcq",
-          "prompt": "Le dichlorométhane a pour formule :",
+          "type": "fill_words",
+          "prompt": "Le dichlorométhane a pour formule ___.",
           "options": [
-            "$\\mathrm{CH_3Cl}$",
-            "$\\mathrm{CH_2Cl_2}$",
-            "$\\mathrm{CHCl_3}$",
-            "$\\mathrm{CCl_4}$"
+            "CH₂Cl₂",
+            "CH₃Cl",
+            "CHCl₃"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Deux hydrogènes ont été remplacés par deux chlores : $\\mathrm{CH_2Cl_2}$."
+          "correctAnswerIndex": 0,
+          "explanation": "« Di » = deux atomes de chlore remplacent deux atomes d’hydrogène."
         },
         {
           "id": "premiere_c_chimie_l01_alcanes_p07_q4",

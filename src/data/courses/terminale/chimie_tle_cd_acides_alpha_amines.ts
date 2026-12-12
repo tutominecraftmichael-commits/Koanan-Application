@@ -96,16 +96,15 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
           "paragraphText": "La glycine correspond à R = H : sa formule semi-développée est H₂N–CH₂–COOH.\nSon nom systématique est l'acide 2-aminoéthanoïque et son abréviation est GLY.",
           "exercise": {
             "id": "terminale_c_chimie_l12_acides_alpha_amines_p01_q3",
-            "type": "mcq",
-            "prompt": "Le nom systématique de la glycine est :",
+            "type": "fill_words",
+            "prompt": "La glycine a pour nom systématique acide 2-amino___.",
             "options": [
-              "Acide 2-aminopropanoïque",
-              "Acide aminoéthanoïque en position 1",
-              "Acide 2-aminoéthanoïque",
-              "Acide 2-amino-3-méthylbutanoïque"
+              "éthanoïque",
+              "propanoïque",
+              "butanoïque"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La glycine a une chaîne de 2 carbones (éthanoïque) avec le groupe amine sur le carbone 2 : c'est l'acide 2-aminoéthanoïque."
+            "correctAnswerIndex": 0,
+            "explanation": "H₂N–CH₂–COOH : 2 atomes de carbone."
           }
         },
         {
@@ -117,16 +116,15 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
           "paragraphText": "L'alanine (ALA) est l'acide 2-aminopropanoïque : CH₃–CH(NH₂)–COOH.\nLa valine (VAL) est l'acide 2-amino-3-méthylbutanoïque : sa chaîne est ramifiée, avec un groupe isopropyle sur le carbone α.",
           "exercise": {
             "id": "terminale_c_chimie_l12_acides_alpha_amines_p01_q4",
-            "type": "mcq",
-            "prompt": "L'abréviation ALA et le nom acide 2-aminopropanoïque correspondent à :",
+            "type": "fill_words",
+            "prompt": "L’acide 2-aminopropanoïque, abrégé ALA, est l’___.",
             "options": [
-              "La glycine",
-              "La valine",
-              "Un dipeptide",
-              "L'alanine"
+              "alanine",
+              "arginine",
+              "asparagine"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "CH₃–CH(NH₂)–COOH a une chaîne de 3 carbones (propanoïque) avec l'amine sur le carbone 2 : c'est l'alanine, ALA."
+            "correctAnswerIndex": 0,
+            "explanation": "CH₃–CH(NH₂)–COOH."
           }
         },
         {
@@ -138,16 +136,14 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
           "paragraphText": "Les acides α-aminés sont les constituants des protéines.",
           "exercise": {
             "id": "terminale_c_chimie_l12_acides_alpha_amines_p01_q5",
-            "type": "mcq",
-            "prompt": "Dans les êtres vivants, les acides α-aminés sont les constituants :",
+            "type": "true_false",
+            "prompt": "Dans les êtres vivants, les acides α-aminés sont les constituants des protéines.",
             "options": [
-              "Des protéines",
-              "Des lipides uniquement",
-              "De l'ADN directement",
-              "Des glucides"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Les acides α-aminés s'enchaînent par des liaisons peptidiques pour former les protéines."
+            "explanation": "Vrai : les protéines sont de longues chaînes d’acides α-aminés."
           }
         },
         {
@@ -233,42 +229,38 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l12_acides_alpha_amines_p01_q3",
-          "type": "mcq",
-          "prompt": "Le nom systématique de la glycine est :",
+          "type": "fill_words",
+          "prompt": "La glycine a pour nom systématique acide 2-amino___.",
           "options": [
-            "Acide 2-aminopropanoïque",
-            "Acide aminoéthanoïque en position 1",
-            "Acide 2-aminoéthanoïque",
-            "Acide 2-amino-3-méthylbutanoïque"
+            "éthanoïque",
+            "propanoïque",
+            "butanoïque"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La glycine a une chaîne de 2 carbones (éthanoïque) avec le groupe amine sur le carbone 2 : c'est l'acide 2-aminoéthanoïque."
+          "correctAnswerIndex": 0,
+          "explanation": "H₂N–CH₂–COOH : 2 atomes de carbone."
         },
         {
           "id": "terminale_c_chimie_l12_acides_alpha_amines_p01_q4",
-          "type": "mcq",
-          "prompt": "L'abréviation ALA et le nom acide 2-aminopropanoïque correspondent à :",
+          "type": "fill_words",
+          "prompt": "L’acide 2-aminopropanoïque, abrégé ALA, est l’___.",
           "options": [
-            "La glycine",
-            "La valine",
-            "Un dipeptide",
-            "L'alanine"
+            "alanine",
+            "arginine",
+            "asparagine"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "CH₃–CH(NH₂)–COOH a une chaîne de 3 carbones (propanoïque) avec l'amine sur le carbone 2 : c'est l'alanine, ALA."
+          "correctAnswerIndex": 0,
+          "explanation": "CH₃–CH(NH₂)–COOH."
         },
         {
           "id": "terminale_c_chimie_l12_acides_alpha_amines_p01_q5",
-          "type": "mcq",
-          "prompt": "Dans les êtres vivants, les acides α-aminés sont les constituants :",
+          "type": "true_false",
+          "prompt": "Dans les êtres vivants, les acides α-aminés sont les constituants des protéines.",
           "options": [
-            "Des protéines",
-            "Des lipides uniquement",
-            "De l'ADN directement",
-            "Des glucides"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Les acides α-aminés s'enchaînent par des liaisons peptidiques pour former les protéines."
+          "explanation": "Vrai : les protéines sont de longues chaînes d’acides α-aminés."
         },
         {
           "id": "terminale_c_chimie_l12_acides_alpha_amines_p01_q6",
@@ -347,16 +339,15 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
           "paragraphText": "En solution aqueuse, le groupe –CO₂H a tendance à céder un proton H⁺.\nInversement, le groupe –NH₂ a tendance à capter un proton H⁺ : la molécule est à la fois acide et basique.",
           "exercise": {
             "id": "terminale_c_chimie_l12_acides_alpha_amines_p02_q1",
-            "type": "mcq",
-            "prompt": "Dans un acide α-aminé, le groupe amine –NH₂ a tendance à :",
+            "type": "fill_words",
+            "prompt": "Dans un acide α-aminé, le groupe amine –NH₂ a tendance à ___ un proton H⁺.",
             "options": [
-              "Céder un proton H⁺",
-              "Capter un proton H⁺",
-              "Céder un ion OH⁻",
-              "Se transformer en groupe carboxyle"
+              "capter",
+              "céder",
+              "détruire"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le groupe amine –NH₂ a un caractère basique : il capte un proton H⁺ ; le groupe –CO₂H, lui, tend à céder H⁺."
+            "correctAnswerIndex": 0,
+            "explanation": "Le groupe amine est basique ; le groupe carboxyle, acide, cède un proton."
           }
         },
         {
@@ -389,16 +380,14 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
           "paragraphText": "Piège : on lit parfois qu'un amphion est un ion monopolaire. C'est faux.\nL'amphion porte deux charges opposées (NH₃⁺ et COO⁻) : il est dipolaire, et globalement neutre.",
           "exercise": {
             "id": "terminale_c_chimie_l12_acides_alpha_amines_p02_q3",
-            "type": "mcq",
-            "prompt": "L'affirmation « un amphion ou zwitterion est un ion monopolaire » est :",
+            "type": "true_false",
+            "prompt": "Un amphion, ou zwitterion, est un ion monopolaire.",
             "options": [
-              "Vraie",
-              "Vraie seulement en milieu acide",
-              "Vraie seulement pour la glycine",
-              "Fausse : l'amphion est un ion dipolaire"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le zwitterion porte une charge + (sur NH₃⁺) et une charge − (sur COO⁻) : il est dipolaire."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : c’est un ion dipolaire, qui porte à la fois une charge + et une charge −."
           }
         },
         {
@@ -410,16 +399,15 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
           "paragraphText": "En milieu acide, l'ion dipolaire se comporte comme une base : il capte un proton H⁺ (sur COO⁻).\nLa forme prédominante est alors le cation R–CH(CO₂H)(NH₃⁺).",
           "exercise": {
             "id": "terminale_c_chimie_l12_acides_alpha_amines_p02_q4",
-            "type": "mcq",
-            "prompt": "En milieu très acide, un acide α-aminé existe essentiellement sous forme :",
+            "type": "fill_words",
+            "prompt": "En milieu très acide, un acide α-aminé existe surtout sous forme de ___.",
             "options": [
-              "De cation",
-              "D'anion",
-              "D'amphion inchangé",
-              "De molécule sans azote"
+              "cation",
+              "anion",
+              "dipeptide"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le groupe COO⁻ capte un proton : la molécule ne garde que la charge + de NH₃⁺, c'est un cation."
+            "explanation": "Le groupe –COO⁻ capte un proton : il ne reste que la charge + de –NH₃⁺."
           }
         },
         {
@@ -500,16 +488,15 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_chimie_l12_acides_alpha_amines_p02_q1",
-          "type": "mcq",
-          "prompt": "Dans un acide α-aminé, le groupe amine –NH₂ a tendance à :",
+          "type": "fill_words",
+          "prompt": "Dans un acide α-aminé, le groupe amine –NH₂ a tendance à ___ un proton H⁺.",
           "options": [
-            "Céder un proton H⁺",
-            "Capter un proton H⁺",
-            "Céder un ion OH⁻",
-            "Se transformer en groupe carboxyle"
+            "capter",
+            "céder",
+            "détruire"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le groupe amine –NH₂ a un caractère basique : il capte un proton H⁺ ; le groupe –CO₂H, lui, tend à céder H⁺."
+          "correctAnswerIndex": 0,
+          "explanation": "Le groupe amine est basique ; le groupe carboxyle, acide, cède un proton."
         },
         {
           "id": "terminale_c_chimie_l12_acides_alpha_amines_p02_q2",
@@ -526,29 +513,26 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l12_acides_alpha_amines_p02_q3",
-          "type": "mcq",
-          "prompt": "L'affirmation « un amphion ou zwitterion est un ion monopolaire » est :",
+          "type": "true_false",
+          "prompt": "Un amphion, ou zwitterion, est un ion monopolaire.",
           "options": [
-            "Vraie",
-            "Vraie seulement en milieu acide",
-            "Vraie seulement pour la glycine",
-            "Fausse : l'amphion est un ion dipolaire"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le zwitterion porte une charge + (sur NH₃⁺) et une charge − (sur COO⁻) : il est dipolaire."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c’est un ion dipolaire, qui porte à la fois une charge + et une charge −."
         },
         {
           "id": "terminale_c_chimie_l12_acides_alpha_amines_p02_q4",
-          "type": "mcq",
-          "prompt": "En milieu très acide, un acide α-aminé existe essentiellement sous forme :",
+          "type": "fill_words",
+          "prompt": "En milieu très acide, un acide α-aminé existe surtout sous forme de ___.",
           "options": [
-            "De cation",
-            "D'anion",
-            "D'amphion inchangé",
-            "De molécule sans azote"
+            "cation",
+            "anion",
+            "dipeptide"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le groupe COO⁻ capte un proton : la molécule ne garde que la charge + de NH₃⁺, c'est un cation."
+          "explanation": "Le groupe –COO⁻ capte un proton : il ne reste que la charge + de –NH₃⁺."
         },
         {
           "id": "terminale_c_chimie_l12_acides_alpha_amines_p02_q5",
@@ -657,16 +641,15 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
           "paragraphText": "• Dipeptide : corps obtenu par la condensation de deux molécules d'acide α-aminé.\nLes deux acides aminés sont reliés par une seule liaison peptidique.",
           "exercise": {
             "id": "terminale_c_chimie_l12_acides_alpha_amines_p03_q2",
-            "type": "mcq",
-            "prompt": "Un dipeptide résulte de la réaction de condensation de :",
+            "type": "fill_words",
+            "prompt": "Un dipeptide résulte de la condensation de ___ molécules d’acide α-aminé.",
             "options": [
-              "Deux molécules d'acide α-aminé",
-              "Un acide α-aminé et un acide carboxylique quelconque",
-              "Trois acides α-aminés",
-              "Un acide α-aminé et de l'eau"
+              "deux",
+              "trois",
+              "quatre"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Un dipeptide vient de la condensation de deux acides α-aminés : une liaison peptidique se forme et une molécule d'eau est éliminée."
+            "explanation": "« Di » = deux ; avec trois, on obtient un tripeptide."
           }
         },
         {
@@ -678,16 +661,15 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
           "paragraphText": "Dans le dipeptide ALAGLY, CH₃–CH(NH₂)–CO–NH–CH₂–COOH, le groupe –CO–NH– est la liaison peptidique.\nC'est ce groupe qu'il faut repérer (ou entourer) dans la formule d'un dipeptide.",
           "exercise": {
             "id": "terminale_c_chimie_l12_acides_alpha_amines_p03_q3",
-            "type": "mcq",
-            "prompt": "Le groupe qui constitue la liaison peptidique est :",
+            "type": "fill_words",
+            "prompt": "Le groupe qui constitue la liaison peptidique est ___.",
             "options": [
-              "–COOH",
-              "–NH₂",
               "–CO–NH–",
-              "–CH(NH₂)–"
+              "–COOH",
+              "–NH₂"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le groupe –CO–NH– relie les deux résidus d'un dipeptide : c'est la liaison peptidique."
+            "correctAnswerIndex": 0,
+            "explanation": "Il relie le carboxyle d’un acide aminé à l’amine du suivant."
           }
         },
         {
@@ -699,16 +681,14 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
           "paragraphText": "L'équation de formation d'ALAGLY montre les deux acides aminés à gauche et le dipeptide plus H₂O à droite.\nLa condensation est donc une réaction de déshydratation entre les deux groupes fonctionnels.",
           "exercise": {
             "id": "terminale_c_chimie_l12_acides_alpha_amines_p03_q4",
-            "type": "mcq",
-            "prompt": "Lors de la formation d'un dipeptide, la petite molécule éliminée est :",
+            "type": "true_false",
+            "prompt": "Lors de la formation d’un dipeptide, une molécule d’eau est éliminée.",
             "options": [
-              "Le dioxyde de carbone",
-              "L'ammoniac",
-              "Le dioxygène",
-              "L'eau"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La condensation produit H₂O en plus du dipeptide : OH vient du carboxyle, H vient de l'amine."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c’est une réaction de condensation."
           }
         },
         {
@@ -802,42 +782,38 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l12_acides_alpha_amines_p03_q2",
-          "type": "mcq",
-          "prompt": "Un dipeptide résulte de la réaction de condensation de :",
+          "type": "fill_words",
+          "prompt": "Un dipeptide résulte de la condensation de ___ molécules d’acide α-aminé.",
           "options": [
-            "Deux molécules d'acide α-aminé",
-            "Un acide α-aminé et un acide carboxylique quelconque",
-            "Trois acides α-aminés",
-            "Un acide α-aminé et de l'eau"
+            "deux",
+            "trois",
+            "quatre"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Un dipeptide vient de la condensation de deux acides α-aminés : une liaison peptidique se forme et une molécule d'eau est éliminée."
+          "explanation": "« Di » = deux ; avec trois, on obtient un tripeptide."
         },
         {
           "id": "terminale_c_chimie_l12_acides_alpha_amines_p03_q3",
-          "type": "mcq",
-          "prompt": "Le groupe qui constitue la liaison peptidique est :",
+          "type": "fill_words",
+          "prompt": "Le groupe qui constitue la liaison peptidique est ___.",
           "options": [
-            "–COOH",
-            "–NH₂",
             "–CO–NH–",
-            "–CH(NH₂)–"
+            "–COOH",
+            "–NH₂"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le groupe –CO–NH– relie les deux résidus d'un dipeptide : c'est la liaison peptidique."
+          "correctAnswerIndex": 0,
+          "explanation": "Il relie le carboxyle d’un acide aminé à l’amine du suivant."
         },
         {
           "id": "terminale_c_chimie_l12_acides_alpha_amines_p03_q4",
-          "type": "mcq",
-          "prompt": "Lors de la formation d'un dipeptide, la petite molécule éliminée est :",
+          "type": "true_false",
+          "prompt": "Lors de la formation d’un dipeptide, une molécule d’eau est éliminée.",
           "options": [
-            "Le dioxyde de carbone",
-            "L'ammoniac",
-            "Le dioxygène",
-            "L'eau"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La condensation produit H₂O en plus du dipeptide : OH vient du carboxyle, H vient de l'amine."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c’est une réaction de condensation."
         },
         {
           "id": "terminale_c_chimie_l12_acides_alpha_amines_p03_q5",
@@ -940,16 +916,14 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
           "paragraphText": "Piège : un dipeptide ne contient qu'une seule liaison peptidique.\nIl faut au minimum un tripeptide (deux liaisons) pour que la réaction de Biuret caractérise la liaison peptidique.",
           "exercise": {
             "id": "terminale_c_chimie_l12_acides_alpha_amines_p04_q2",
-            "type": "mcq",
-            "prompt": "La plus petite molécule pouvant donner un test de Biuret positif est :",
+            "type": "true_false",
+            "prompt": "Un dipeptide donne un test de Biuret positif.",
             "options": [
-              "Un acide α-aminé",
-              "Un dipeptide",
-              "Un tripeptide (deux liaisons peptidiques)",
-              "Une protéine uniquement"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le test de Biuret exige au moins deux liaisons peptidiques : un tripeptide en possède exactement deux, un dipeptide une seule."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : il faut au moins deux liaisons peptidiques ; la plus petite molécule qui réagit est un tripeptide."
           }
         },
         {
@@ -1003,16 +977,15 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
           "paragraphText": "Toutes les protéines des êtres vivants connus ne sont constituées que de 22 acides aminés différents, dits protéinogènes.\nUn acide aminé engagé dans une chaîne est appelé résidu d'acide aminé, et leur ordre est la séquence peptidique, déterminée par les gènes via le code génétique.",
           "exercise": {
             "id": "terminale_c_chimie_l12_acides_alpha_amines_p04_q5",
-            "type": "mcq",
-            "prompt": "Les protéines de tous les êtres vivants connus sont constituées de :",
+            "type": "fill_words",
+            "prompt": "Les protéines des êtres vivants connus sont formées de ___ acides aminés protéinogènes différents.",
             "options": [
-              "22 acides aminés protéinogènes différents",
-              "Des centaines d'acides aminés différents",
-              "Seulement la glycine et l'alanine",
-              "4 acides aminés seulement"
+              "22",
+              "4",
+              "100"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Les protéines du vivant n'utilisent que 22 acides aminés différents, dits protéinogènes ; leur ordre dans la chaîne fait la diversité des protéines."
+            "explanation": "Leur ordre d’enchaînement fait la différence entre les protéines."
           }
         },
         {
@@ -1024,16 +997,15 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
           "paragraphText": "Neuf des acides aminés protéinogènes sont dits essentiels pour l'homme : l'organisme ne sait pas les fabriquer.",
           "exercise": {
             "id": "terminale_c_chimie_l12_acides_alpha_amines_p04_q6",
-            "type": "mcq",
-            "prompt": "Un acide aminé est dit essentiel pour l'homme si :",
+            "type": "fill_words",
+            "prompt": "Un acide aminé que l’organisme humain ne peut pas fabriquer est dit ___.",
             "options": [
-              "Il contient du soufre",
-              "Il ne peut pas être produit par le métabolisme humain et doit venir de l'alimentation",
-              "Il est présent dans toutes les protéines",
-              "Il possède deux fonctions acides"
+              "essentiel",
+              "naturel",
+              "rare"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Neuf acides aminés protéinogènes sont essentiels pour l'homme : ils doivent être apportés par l'alimentation."
+            "correctAnswerIndex": 0,
+            "explanation": "Il doit être apporté par l’alimentation."
           }
         },
         {
@@ -1085,16 +1057,14 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l12_acides_alpha_amines_p04_q2",
-          "type": "mcq",
-          "prompt": "La plus petite molécule pouvant donner un test de Biuret positif est :",
+          "type": "true_false",
+          "prompt": "Un dipeptide donne un test de Biuret positif.",
           "options": [
-            "Un acide α-aminé",
-            "Un dipeptide",
-            "Un tripeptide (deux liaisons peptidiques)",
-            "Une protéine uniquement"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le test de Biuret exige au moins deux liaisons peptidiques : un tripeptide en possède exactement deux, un dipeptide une seule."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : il faut au moins deux liaisons peptidiques ; la plus petite molécule qui réagit est un tripeptide."
         },
         {
           "id": "terminale_c_chimie_l12_acides_alpha_amines_p04_q3",
@@ -1124,29 +1094,27 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l12_acides_alpha_amines_p04_q5",
-          "type": "mcq",
-          "prompt": "Les protéines de tous les êtres vivants connus sont constituées de :",
+          "type": "fill_words",
+          "prompt": "Les protéines des êtres vivants connus sont formées de ___ acides aminés protéinogènes différents.",
           "options": [
-            "22 acides aminés protéinogènes différents",
-            "Des centaines d'acides aminés différents",
-            "Seulement la glycine et l'alanine",
-            "4 acides aminés seulement"
+            "22",
+            "4",
+            "100"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Les protéines du vivant n'utilisent que 22 acides aminés différents, dits protéinogènes ; leur ordre dans la chaîne fait la diversité des protéines."
+          "explanation": "Leur ordre d’enchaînement fait la différence entre les protéines."
         },
         {
           "id": "terminale_c_chimie_l12_acides_alpha_amines_p04_q6",
-          "type": "mcq",
-          "prompt": "Un acide aminé est dit essentiel pour l'homme si :",
+          "type": "fill_words",
+          "prompt": "Un acide aminé que l’organisme humain ne peut pas fabriquer est dit ___.",
           "options": [
-            "Il contient du soufre",
-            "Il ne peut pas être produit par le métabolisme humain et doit venir de l'alimentation",
-            "Il est présent dans toutes les protéines",
-            "Il possède deux fonctions acides"
+            "essentiel",
+            "naturel",
+            "rare"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Neuf acides aminés protéinogènes sont essentiels pour l'homme : ils doivent être apportés par l'alimentation."
+          "correctAnswerIndex": 0,
+          "explanation": "Il doit être apporté par l’alimentation."
         },
         {
           "id": "terminale_c_chimie_l12_acides_alpha_amines_p04_relier",
@@ -1208,16 +1176,15 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
           "paragraphText": "Exemple : un acide α-aminé A contient en masse %C = 40,45 ; %H = 7,87 ; %N = 15,72, et deux atomes d'oxygène.\nLe reste du pourcentage (100 % moins la somme) correspond à l'oxygène.",
           "exercise": {
             "id": "terminale_c_chimie_l12_acides_alpha_amines_p05_q1",
-            "type": "mcq",
-            "prompt": "Un acide α-aminé A contient en masse %C = 40,45 ; %H = 7,87 ; %N = 15,72, le reste étant de l'oxygène. Le pourcentage massique d'oxygène de A vaut environ :",
+            "type": "fill_words",
+            "prompt": "Un acide α-aminé contient en masse 40,45 % de C, 7,87 % de H et 15,72 % de N, le reste étant de l’oxygène. Il contient donc ___ % d’oxygène.",
             "options": [
-              "35,96 %",
-              "15,72 %",
-              "64,04 %",
-              "7,87 %"
+              "35,96",
+              "15,72",
+              "64,04"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "100 − (40,45 + 7,87 + 15,72) = 35,96 % : c'est la part des deux atomes d'oxygène."
+            "explanation": "100 − (40,45 + 7,87 + 15,72) = 35,96 %."
           }
         },
         {
@@ -1292,16 +1259,15 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
           "paragraphText": "Exemple : l'alanine et un acide α-aminé A inconnu donnent deux dipeptides de masse molaire 188 g/mol chacun.\nOn relie la masse du dipeptide au nombre n de carbones du radical de A : 89 + M(A) − 18 = 188 donne M(A) = 117 g/mol, puis n = 3, donc un radical isopropyle.",
           "exercise": {
             "id": "terminale_c_chimie_l12_acides_alpha_amines_p05_q5",
-            "type": "mcq",
-            "prompt": "L'alanine (89 g/mol) et un acide α-aminé A inconnu, à radical alkyle ramifié, forment un dipeptide de masse molaire 188 g/mol. L'acide A est :",
+            "type": "fill_words",
+            "prompt": "L’alanine (89 g/mol) et la valine (117 g/mol) forment un dipeptide de 188 g/mol en éliminant une molécule d’___.",
             "options": [
-              "La valine (acide 2-amino-3-méthylbutanoïque)",
-              "La glycine",
-              "L'alanine",
-              "Un acide à chaîne droite de 5 carbones"
+              "eau",
+              "ammoniac",
+              "oxygène"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "M(A) = 188 + 18 − 89 = 117 g/mol, ce qui donne un radical ramifié à 3 carbones (isopropyle) : c'est la valine."
+            "explanation": "89 + 117 − 18 = 188 g/mol."
           }
         },
         {
@@ -1313,16 +1279,14 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
           "paragraphText": "Pour un groupe alkyle saturé CnH₂n₊₁, la masse vaut M(R) = 14n + 1 (en g/mol).\nAvec M(R) = 15 g/mol, on trouve n = 1 : R est le groupe méthyle.",
           "exercise": {
             "id": "terminale_c_chimie_l12_acides_alpha_amines_p05_q6",
-            "type": "mcq",
-            "prompt": "Un groupe alkyle saturé de masse 15 g/mol est :",
+            "type": "true_false",
+            "prompt": "Un groupe alkyle saturé de masse molaire 15 g/mol est le groupe méthyle CH₃–.",
             "options": [
-              "Le groupe éthyle",
-              "Le groupe méthyle CH₃–",
-              "Le groupe isopropyle",
-              "Un groupe à 2 carbones"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "14n + 1 = 15 donne n = 1 : R est le groupe méthyle CH₃–."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : 12 + 3 × 1 = 15 g/mol."
           }
         },
         {
@@ -1361,16 +1325,15 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_chimie_l12_acides_alpha_amines_p05_q1",
-          "type": "mcq",
-          "prompt": "Un acide α-aminé A contient en masse %C = 40,45 ; %H = 7,87 ; %N = 15,72, le reste étant de l'oxygène. Le pourcentage massique d'oxygène de A vaut environ :",
+          "type": "fill_words",
+          "prompt": "Un acide α-aminé contient en masse 40,45 % de C, 7,87 % de H et 15,72 % de N, le reste étant de l’oxygène. Il contient donc ___ % d’oxygène.",
           "options": [
-            "35,96 %",
-            "15,72 %",
-            "64,04 %",
-            "7,87 %"
+            "35,96",
+            "15,72",
+            "64,04"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "100 − (40,45 + 7,87 + 15,72) = 35,96 % : c'est la part des deux atomes d'oxygène."
+          "explanation": "100 − (40,45 + 7,87 + 15,72) = 35,96 %."
         },
         {
           "id": "terminale_c_chimie_l12_acides_alpha_amines_p05_q2",
@@ -1413,29 +1376,26 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l12_acides_alpha_amines_p05_q5",
-          "type": "mcq",
-          "prompt": "L'alanine (89 g/mol) et un acide α-aminé A inconnu, à radical alkyle ramifié, forment un dipeptide de masse molaire 188 g/mol. L'acide A est :",
+          "type": "fill_words",
+          "prompt": "L’alanine (89 g/mol) et la valine (117 g/mol) forment un dipeptide de 188 g/mol en éliminant une molécule d’___.",
           "options": [
-            "La valine (acide 2-amino-3-méthylbutanoïque)",
-            "La glycine",
-            "L'alanine",
-            "Un acide à chaîne droite de 5 carbones"
+            "eau",
+            "ammoniac",
+            "oxygène"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "M(A) = 188 + 18 − 89 = 117 g/mol, ce qui donne un radical ramifié à 3 carbones (isopropyle) : c'est la valine."
+          "explanation": "89 + 117 − 18 = 188 g/mol."
         },
         {
           "id": "terminale_c_chimie_l12_acides_alpha_amines_p05_q6",
-          "type": "mcq",
-          "prompt": "Un groupe alkyle saturé de masse 15 g/mol est :",
+          "type": "true_false",
+          "prompt": "Un groupe alkyle saturé de masse molaire 15 g/mol est le groupe méthyle CH₃–.",
           "options": [
-            "Le groupe éthyle",
-            "Le groupe méthyle CH₃–",
-            "Le groupe isopropyle",
-            "Un groupe à 2 carbones"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "14n + 1 = 15 donne n = 1 : R est le groupe méthyle CH₃–."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : 12 + 3 × 1 = 15 g/mol."
         },
         {
           "id": "terminale_c_chimie_l12_acides_alpha_amines_p05_relier",
@@ -1512,16 +1472,15 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
           "paragraphText": "Pour obtenir uniquement P1 (alanine A1 en N-terminal, glycine A2 en C-terminal), on procède ainsi : blocage de la fonction amine de A1, blocage de la fonction acide de A2, activation de la fonction acide de A1, activation de la fonction amine de A2, condensation, puis déblocages.\nEn résumé : bloquer les groupes des réactions non souhaitées et activer un groupe de la réaction voulue.",
           "exercise": {
             "id": "terminale_c_chimie_l12_acides_alpha_amines_p06_q2",
-            "type": "mcq",
-            "prompt": "Pour obtenir un seul dipeptide déterminé, il faut :",
+            "type": "fill_words",
+            "prompt": "Pour obtenir un seul dipeptide, on bloque les groupes des réactions non souhaitées et on ___ un groupe de la réaction voulue.",
             "options": [
-              "Chauffer fortement le mélange",
-              "Bloquer ou désactiver les groupes des réactions non souhaitées et activer un groupe de la réaction voulue",
-              "Utiliser un seul acide aminé",
-              "Ajouter de l'eau en excès"
+              "active",
+              "détruit",
+              "refroidit"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Sans blocage, toutes les condensations sont possibles et on obtient un mélange. Bloquer les groupes indésirables et activer ceux qui doivent réagir impose un seul dipeptide."
+            "correctAnswerIndex": 0,
+            "explanation": "C’est le principe de la synthèse dirigée."
           }
         },
         {
@@ -1575,16 +1534,15 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
           "paragraphText": "On cherche la formule du dipeptide P2, isomère de P1 (ALAGLY).\nP2 correspond au sens inverse de condensation : la glycine devient l'acide aminé N-terminal et l'alanine le C-terminal.",
           "exercise": {
             "id": "terminale_c_chimie_l12_acides_alpha_amines_p06_q5",
-            "type": "mcq",
-            "prompt": "Le dipeptide P2, isomère de P1 (ALAGLY), est :",
+            "type": "fill_words",
+            "prompt": "Dans le dipeptide GLYALA, l’acide aminé en position N-terminale est la ___.",
             "options": [
-              "GLYALA : la glycine en position N-terminale",
-              "Un tripeptide",
-              "Le même que P1",
-              "Un dipeptide de deux glycines"
+              "glycine",
+              "alanine",
+              "valine"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Inverser le sens de la condensation donne l'isomère GLY–ALA : NH₂–CH₂–CO–NH–CH(CH₃)–CO₂H."
+            "explanation": "On écrit le dipeptide en commençant par l’acide aminé dont l’amine reste libre."
           }
         },
         {
@@ -1596,16 +1554,14 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
           "paragraphText": "Exemple : pour qu'un acide α-aminé A soit N-terminal dans un dipeptide D, on bloque sa fonction amine pendant la synthèse.\nL'acide N-terminal est celui dont la fonction amine reste libre dans le dipeptide (à l'extrémité NH₂).",
           "exercise": {
             "id": "terminale_c_chimie_l12_acides_alpha_amines_p06_q6",
-            "type": "mcq",
-            "prompt": "L'acide α-aminé N-terminal d'un dipeptide est celui :",
+            "type": "true_false",
+            "prompt": "L’acide α-aminé N-terminal d’un dipeptide est celui dont la fonction acide reste libre.",
             "options": [
-              "Dont la fonction acide reste libre",
-              "Dont la fonction amine reste libre (extrémité NH₂)",
-              "Qui a la plus grande masse",
-              "Qui est toujours la glycine"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Dans ALAGLY, l'alanine N-terminale garde son groupe –NH₂ libre ; son groupe –CO₂H a formé la liaison peptidique."
+            "explanation": "Faux : c’est celui dont la fonction amine (–NH₂) reste libre."
           }
         },
         {
@@ -1657,16 +1613,15 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l12_acides_alpha_amines_p06_q2",
-          "type": "mcq",
-          "prompt": "Pour obtenir un seul dipeptide déterminé, il faut :",
+          "type": "fill_words",
+          "prompt": "Pour obtenir un seul dipeptide, on bloque les groupes des réactions non souhaitées et on ___ un groupe de la réaction voulue.",
           "options": [
-            "Chauffer fortement le mélange",
-            "Bloquer ou désactiver les groupes des réactions non souhaitées et activer un groupe de la réaction voulue",
-            "Utiliser un seul acide aminé",
-            "Ajouter de l'eau en excès"
+            "active",
+            "détruit",
+            "refroidit"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Sans blocage, toutes les condensations sont possibles et on obtient un mélange. Bloquer les groupes indésirables et activer ceux qui doivent réagir impose un seul dipeptide."
+          "correctAnswerIndex": 0,
+          "explanation": "C’est le principe de la synthèse dirigée."
         },
         {
           "id": "terminale_c_chimie_l12_acides_alpha_amines_p06_q3",
@@ -1696,29 +1651,26 @@ export const CHIMIE_TLE_CD_L12_ACIDES_ALPHA_AMINES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l12_acides_alpha_amines_p06_q5",
-          "type": "mcq",
-          "prompt": "Le dipeptide P2, isomère de P1 (ALAGLY), est :",
+          "type": "fill_words",
+          "prompt": "Dans le dipeptide GLYALA, l’acide aminé en position N-terminale est la ___.",
           "options": [
-            "GLYALA : la glycine en position N-terminale",
-            "Un tripeptide",
-            "Le même que P1",
-            "Un dipeptide de deux glycines"
+            "glycine",
+            "alanine",
+            "valine"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Inverser le sens de la condensation donne l'isomère GLY–ALA : NH₂–CH₂–CO–NH–CH(CH₃)–CO₂H."
+          "explanation": "On écrit le dipeptide en commençant par l’acide aminé dont l’amine reste libre."
         },
         {
           "id": "terminale_c_chimie_l12_acides_alpha_amines_p06_q6",
-          "type": "mcq",
-          "prompt": "L'acide α-aminé N-terminal d'un dipeptide est celui :",
+          "type": "true_false",
+          "prompt": "L’acide α-aminé N-terminal d’un dipeptide est celui dont la fonction acide reste libre.",
           "options": [
-            "Dont la fonction acide reste libre",
-            "Dont la fonction amine reste libre (extrémité NH₂)",
-            "Qui a la plus grande masse",
-            "Qui est toujours la glycine"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Dans ALAGLY, l'alanine N-terminale garde son groupe –NH₂ libre ; son groupe –CO₂H a formé la liaison peptidique."
+          "explanation": "Faux : c’est celui dont la fonction amine (–NH₂) reste libre."
         },
         {
           "id": "terminale_c_chimie_l12_acides_alpha_amines_p06_relier",

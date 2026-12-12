@@ -77,16 +77,14 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
           "paragraphText": "Les ions $Fe^{2+}$ se transforment en ions $Fe^{3+}$ en libérant un électron chacun.\nPerdre des électrons est une oxydation : $Fe^{2+}$ est donc un réducteur.",
           "exercise": {
             "id": "premiere_c_chimie_l09_couples_dosage_p01_q2",
-            "type": "mcq",
-            "prompt": "La transformation $Fe^{2+} \\rightarrow Fe^{3+} + e^-$ est :",
+            "type": "true_false",
+            "prompt": "La transformation Fe²⁺ → Fe³⁺ + e⁻ est une oxydation.",
             "options": [
-              "Une réduction",
-              "Une oxydation",
-              "Une dilution",
-              "Une neutralisation"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'espèce perd un électron : par définition, elle est oxydée."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l’ion Fe²⁺ perd un électron."
           }
         },
         {
@@ -98,16 +96,15 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
           "paragraphText": "En milieu acide, l'ion permanganate capte 5 électrons selon $MnO_4^- + 8H^+ + 5e^- \\rightarrow Mn^{2+} + 4H_2O$.\nL'ion $Mn^{2+}$ obtenu est incolore.",
           "exercise": {
             "id": "premiere_c_chimie_l09_couples_dosage_p01_q3",
-            "type": "mcq",
-            "prompt": "En milieu acide, l'ion $MnO_4^-$ se réduit en :",
+            "type": "fill_words",
+            "prompt": "En milieu acide, l’ion permanganate MnO₄⁻ se réduit en ion ___, incolore.",
             "options": [
-              "$MnO_2$",
-              "$Mn^{3+}$",
-              "$Mn^{2+}$ incolore",
-              "$Mn$ métallique"
+              "Mn²⁺",
+              "Mn³⁺",
+              "Fe²⁺"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La demi-équation $MnO_4^- + 8H^+ + 5e^- \\rightarrow Mn^{2+} + 4H_2O$ montre que le produit est l'ion $Mn^{2+}$, incolore."
+            "correctAnswerIndex": 0,
+            "explanation": "MnO₄⁻ + 8 H⁺ + 5 e⁻ → Mn²⁺ + 4 H₂O : la couleur violette disparaît."
           }
         },
         {
@@ -161,16 +158,15 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
           "paragraphText": "Les ions $Fe^{3+}$ formés sont mis en évidence avec la soude.\nIls donnent alors un hydroxyde de fer III de couleur jaune orangé.",
           "exercise": {
             "id": "premiere_c_chimie_l09_couples_dosage_p01_q6",
-            "type": "mcq",
-            "prompt": "En présence de soude, les ions $Fe^{3+}$ donnent un hydroxyde de couleur :",
+            "type": "fill_words",
+            "prompt": "En présence de soude, les ions Fe³⁺ donnent un hydroxyde de couleur ___.",
             "options": [
-              "Verte",
-              "Jaune orangé",
-              "Violette",
-              "Bleue"
+              "jaune orangé",
+              "verte",
+              "bleue"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Avec la soude, les ions $Fe^{3+}$ donnent un précipité d'hydroxyde de fer III jaune orangé, alors que $Fe^{2+}$ donne un hydroxyde vert."
+            "correctAnswerIndex": 0,
+            "explanation": "Les ions Fe²⁺ donnent, eux, un hydroxyde vert."
           }
         },
         {
@@ -222,29 +218,26 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p01_q2",
-          "type": "mcq",
-          "prompt": "La transformation $Fe^{2+} \\rightarrow Fe^{3+} + e^-$ est :",
+          "type": "true_false",
+          "prompt": "La transformation Fe²⁺ → Fe³⁺ + e⁻ est une oxydation.",
           "options": [
-            "Une réduction",
-            "Une oxydation",
-            "Une dilution",
-            "Une neutralisation"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'espèce perd un électron : par définition, elle est oxydée."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l’ion Fe²⁺ perd un électron."
         },
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p01_q3",
-          "type": "mcq",
-          "prompt": "En milieu acide, l'ion $MnO_4^-$ se réduit en :",
+          "type": "fill_words",
+          "prompt": "En milieu acide, l’ion permanganate MnO₄⁻ se réduit en ion ___, incolore.",
           "options": [
-            "$MnO_2$",
-            "$Mn^{3+}$",
-            "$Mn^{2+}$ incolore",
-            "$Mn$ métallique"
+            "Mn²⁺",
+            "Mn³⁺",
+            "Fe²⁺"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La demi-équation $MnO_4^- + 8H^+ + 5e^- \\rightarrow Mn^{2+} + 4H_2O$ montre que le produit est l'ion $Mn^{2+}$, incolore."
+          "correctAnswerIndex": 0,
+          "explanation": "MnO₄⁻ + 8 H⁺ + 5 e⁻ → Mn²⁺ + 4 H₂O : la couleur violette disparaît."
         },
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p01_q4",
@@ -274,16 +267,15 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p01_q6",
-          "type": "mcq",
-          "prompt": "En présence de soude, les ions $Fe^{3+}$ donnent un hydroxyde de couleur :",
+          "type": "fill_words",
+          "prompt": "En présence de soude, les ions Fe³⁺ donnent un hydroxyde de couleur ___.",
           "options": [
-            "Verte",
-            "Jaune orangé",
-            "Violette",
-            "Bleue"
+            "jaune orangé",
+            "verte",
+            "bleue"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Avec la soude, les ions $Fe^{3+}$ donnent un précipité d'hydroxyde de fer III jaune orangé, alors que $Fe^{2+}$ donne un hydroxyde vert."
+          "correctAnswerIndex": 0,
+          "explanation": "Les ions Fe²⁺ donnent, eux, un hydroxyde vert."
         },
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p01_relier",
@@ -352,16 +344,15 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
           "paragraphText": "• Couple du dichromate : l'oxydant est $Cr_2O_7^{2-}$ et le réducteur est $Cr^{3+}$.\nSa demi-équation de réduction fait intervenir 14 ions $H^+$ et 6 électrons.",
           "exercise": {
             "id": "premiere_c_chimie_l09_couples_dosage_p02_q1",
-            "type": "mcq",
-            "prompt": "Combien d'électrons un ion dichromate capte-t-il en se réduisant en $Cr^{3+}$ ?",
+            "type": "fill_words",
+            "prompt": "En se réduisant en ions Cr³⁺, un ion dichromate capte ___ électrons.",
             "options": [
-              "6 électrons",
-              "2 électrons",
-              "4 électrons",
-              "14 électrons"
+              "6",
+              "2",
+              "14"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La demi-équation comporte $6e^-$ : 14 est le nombre d'ions $H^+$, pas d'électrons."
+            "explanation": "Cr₂O₇²⁻ + 14 H⁺ + 6 e⁻ → 2 Cr³⁺ + 7 H₂O."
           }
         },
         {
@@ -415,16 +406,15 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
           "paragraphText": "Les forces de l'ordre utilisent l'alcooltest pour contrôler les conducteurs.\nIl repose sur la réaction d'oxydoréduction entre l'éthanol expiré et l'ion dichromate, dont la couleur change.",
           "exercise": {
             "id": "premiere_c_chimie_l09_couples_dosage_p02_q4",
-            "type": "mcq",
-            "prompt": "L'alcooltest repose sur la réaction entre l'éthanol et :",
+            "type": "fill_words",
+            "prompt": "L’alcooltest repose sur la réaction entre l’éthanol et les ions ___.",
             "options": [
-              "Les ions permanganate",
-              "Les ions fer II",
-              "La soude",
-              "Les ions dichromate $Cr_2O_7^{2-}$"
+              "dichromate",
+              "permanganate",
+              "fer II"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "L'éthanol réduit les ions dichromate (orange) en ions chrome III (verts) : ce changement de couleur révèle l'alcool."
+            "correctAnswerIndex": 0,
+            "explanation": "Les ions dichromate (orange) oxydent l’éthanol et deviennent des ions Cr³⁺ (verts)."
           }
         },
         {
@@ -436,16 +426,14 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
           "paragraphText": "Piège : la demi-équation du dichromate consomme des ions $H^+$.\nSans milieu acide, l'équilibrage écrit dans la leçon n'est pas valable et la réduction ne se déroule pas de cette façon.",
           "exercise": {
             "id": "premiere_c_chimie_l09_couples_dosage_p02_q5",
-            "type": "mcq",
-            "prompt": "La réduction des ions dichromate en ions chrome s'écrit $Cr_2O_7^{2-} + 14H^+ + 6e^- \\rightarrow 2Cr^{3+} + 7H_2O$ (principe de l'alcooltest). Dans quel milieu se déroule-t-elle ?",
+            "type": "true_false",
+            "prompt": "La réduction Cr₂O₇²⁻ + 14 H⁺ + 6 e⁻ → 2 Cr³⁺ + 7 H₂O se déroule en milieu basique.",
             "options": [
-              "En milieu basique",
-              "En milieu acide",
-              "Sans eau",
-              "À l'état solide"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La demi-équation fait intervenir $14H^+$ : le milieu est nécessairement acide."
+            "explanation": "Faux : la présence d’ions H⁺ montre qu’elle se déroule en milieu acide."
           }
         },
         {
@@ -505,16 +493,15 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p02_q1",
-          "type": "mcq",
-          "prompt": "Combien d'électrons un ion dichromate capte-t-il en se réduisant en $Cr^{3+}$ ?",
+          "type": "fill_words",
+          "prompt": "En se réduisant en ions Cr³⁺, un ion dichromate capte ___ électrons.",
           "options": [
-            "6 électrons",
-            "2 électrons",
-            "4 électrons",
-            "14 électrons"
+            "6",
+            "2",
+            "14"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La demi-équation comporte $6e^-$ : 14 est le nombre d'ions $H^+$, pas d'électrons."
+          "explanation": "Cr₂O₇²⁻ + 14 H⁺ + 6 e⁻ → 2 Cr³⁺ + 7 H₂O."
         },
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p02_q2",
@@ -544,29 +531,26 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p02_q4",
-          "type": "mcq",
-          "prompt": "L'alcooltest repose sur la réaction entre l'éthanol et :",
+          "type": "fill_words",
+          "prompt": "L’alcooltest repose sur la réaction entre l’éthanol et les ions ___.",
           "options": [
-            "Les ions permanganate",
-            "Les ions fer II",
-            "La soude",
-            "Les ions dichromate $Cr_2O_7^{2-}$"
+            "dichromate",
+            "permanganate",
+            "fer II"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "L'éthanol réduit les ions dichromate (orange) en ions chrome III (verts) : ce changement de couleur révèle l'alcool."
+          "correctAnswerIndex": 0,
+          "explanation": "Les ions dichromate (orange) oxydent l’éthanol et deviennent des ions Cr³⁺ (verts)."
         },
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p02_q5",
-          "type": "mcq",
-          "prompt": "La réduction des ions dichromate en ions chrome s'écrit $Cr_2O_7^{2-} + 14H^+ + 6e^- \\rightarrow 2Cr^{3+} + 7H_2O$ (principe de l'alcooltest). Dans quel milieu se déroule-t-elle ?",
+          "type": "true_false",
+          "prompt": "La réduction Cr₂O₇²⁻ + 14 H⁺ + 6 e⁻ → 2 Cr³⁺ + 7 H₂O se déroule en milieu basique.",
           "options": [
-            "En milieu basique",
-            "En milieu acide",
-            "Sans eau",
-            "À l'état solide"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La demi-équation fait intervenir $14H^+$ : le milieu est nécessairement acide."
+          "explanation": "Faux : la présence d’ions H⁺ montre qu’elle se déroule en milieu acide."
         },
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p02_q6",
@@ -644,16 +628,14 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
           "paragraphText": "• Potentiel normal : valeur $E^\\circ$, en volt, qui caractérise un couple oxydant et réducteur.\nPlus ce potentiel est élevé, plus l'oxydant du couple est fort.",
           "exercise": {
             "id": "premiere_c_chimie_l09_couples_dosage_p03_q1",
-            "type": "mcq",
-            "prompt": "Un couple dont le potentiel normal est le plus élevé possède :",
+            "type": "true_false",
+            "prompt": "Le couple dont le potentiel normal est le plus élevé possède l’oxydant le plus fort.",
             "options": [
-              "Le réducteur le plus fort",
-              "L'oxydant le plus fort",
-              "Aucun oxydant",
-              "Le potentiel le plus faible"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "C'est le sens de la règle du gamma utilisée dans toute la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : plus le potentiel est élevé, plus l’oxydant du couple est fort."
           }
         },
         {
@@ -665,16 +647,15 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
           "paragraphText": "Si le potentiel du premier couple dépasse celui du second, l'oxydant du premier couple oxyde le réducteur du second.\nAvec la règle du gamma (couples rangés par potentiel croissant), on relie l'oxydant le plus fort au réducteur le plus fort.",
           "exercise": {
             "id": "premiere_c_chimie_l09_couples_dosage_p03_q2",
-            "type": "mcq",
-            "prompt": "Selon la règle du gamma, l'oxydant du couple de plus grand potentiel réagit avec :",
+            "type": "fill_words",
+            "prompt": "Selon la règle du gamma, l’oxydant du couple de plus grand potentiel réagit avec le ___ de l’autre couple.",
             "options": [
-              "L'oxydant de l'autre couple",
-              "Son propre réducteur seulement",
-              "Le réducteur de l'autre couple",
-              "L'eau uniquement"
+              "réducteur",
+              "oxydant",
+              "solvant"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La réaction spontanée oppose toujours l'oxydant le plus fort au réducteur le plus fort."
+            "correctAnswerIndex": 0,
+            "explanation": "Oxydant le plus fort + réducteur le plus fort."
           }
         },
         {
@@ -686,16 +667,15 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
           "paragraphText": "Il existe un critère numérique de totalité.\nIl porte sur l'écart entre les deux potentiels normaux, et non sur un seul potentiel.",
           "exercise": {
             "id": "premiere_c_chimie_l09_couples_dosage_p03_q3",
-            "type": "mcq",
-            "prompt": "Une réaction prévue par la règle du gamma peut être considérée comme totale si l'écart des potentiels est :",
+            "type": "fill_words",
+            "prompt": "Une réaction est considérée comme totale si l’écart des potentiels est d’au moins ___ V.",
             "options": [
-              "Inférieur à $0{,}1$ V",
-              "Égal à zéro",
-              "Négatif",
-              "Supérieur ou égal à $0{,}3$ V"
+              "0,3",
+              "0,1",
+              "0"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La réaction est pratiquement totale quand $E_1^\\circ - E_2^\\circ \\geq 0{,}3$ V : par exemple $0{,}54 - 0{,}08 = 0{,}46$ V pour le diiode et le thiosulfate."
+            "correctAnswerIndex": 0,
+            "explanation": "En dessous de 0,3 V, la réaction n’est pas considérée comme totale."
           }
         },
         {
@@ -797,42 +777,38 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p03_q1",
-          "type": "mcq",
-          "prompt": "Un couple dont le potentiel normal est le plus élevé possède :",
+          "type": "true_false",
+          "prompt": "Le couple dont le potentiel normal est le plus élevé possède l’oxydant le plus fort.",
           "options": [
-            "Le réducteur le plus fort",
-            "L'oxydant le plus fort",
-            "Aucun oxydant",
-            "Le potentiel le plus faible"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "C'est le sens de la règle du gamma utilisée dans toute la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : plus le potentiel est élevé, plus l’oxydant du couple est fort."
         },
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p03_q2",
-          "type": "mcq",
-          "prompt": "Selon la règle du gamma, l'oxydant du couple de plus grand potentiel réagit avec :",
+          "type": "fill_words",
+          "prompt": "Selon la règle du gamma, l’oxydant du couple de plus grand potentiel réagit avec le ___ de l’autre couple.",
           "options": [
-            "L'oxydant de l'autre couple",
-            "Son propre réducteur seulement",
-            "Le réducteur de l'autre couple",
-            "L'eau uniquement"
+            "réducteur",
+            "oxydant",
+            "solvant"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La réaction spontanée oppose toujours l'oxydant le plus fort au réducteur le plus fort."
+          "correctAnswerIndex": 0,
+          "explanation": "Oxydant le plus fort + réducteur le plus fort."
         },
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p03_q3",
-          "type": "mcq",
-          "prompt": "Une réaction prévue par la règle du gamma peut être considérée comme totale si l'écart des potentiels est :",
+          "type": "fill_words",
+          "prompt": "Une réaction est considérée comme totale si l’écart des potentiels est d’au moins ___ V.",
           "options": [
-            "Inférieur à $0{,}1$ V",
-            "Égal à zéro",
-            "Négatif",
-            "Supérieur ou égal à $0{,}3$ V"
+            "0,3",
+            "0,1",
+            "0"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La réaction est pratiquement totale quand $E_1^\\circ - E_2^\\circ \\geq 0{,}3$ V : par exemple $0{,}54 - 0{,}08 = 0{,}46$ V pour le diiode et le thiosulfate."
+          "correctAnswerIndex": 0,
+          "explanation": "En dessous de 0,3 V, la réaction n’est pas considérée comme totale."
         },
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p03_q4",
@@ -934,16 +910,15 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
           "paragraphText": "• Dosage : déterminer la concentration molaire d'une espèce chimique dans une solution.\nLa solution à doser a donc une concentration inconnue au départ.",
           "exercise": {
             "id": "premiere_c_chimie_l09_couples_dosage_p04_q1",
-            "type": "mcq",
-            "prompt": "Doser une espèce chimique en solution consiste à déterminer :",
+            "type": "fill_words",
+            "prompt": "Doser une espèce chimique en solution, c’est déterminer sa ___ molaire.",
             "options": [
-              "Sa couleur",
-              "Sa concentration molaire dans la solution",
-              "Sa masse molaire",
-              "Sa température"
+              "concentration",
+              "masse",
+              "couleur"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Doser, c'est déterminer la concentration molaire inconnue d'une espèce chimique dans une solution."
+            "correctAnswerIndex": 0,
+            "explanation": "On cherche le nombre de moles par litre de solution."
           }
         },
         {
@@ -955,16 +930,14 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
           "paragraphText": "La burette contient la solution qui sert à doser.\nSa concentration est connue, et son volume versé se lit sur la graduation.",
           "exercise": {
             "id": "premiere_c_chimie_l09_couples_dosage_p04_q2",
-            "type": "mcq",
-            "prompt": "La solution placée dans la burette est :",
+            "type": "true_false",
+            "prompt": "Dans un dosage, la burette contient la solution à doser, de concentration inconnue.",
             "options": [
-              "La solution à doser, de concentration inconnue",
-              "De l'eau distillée",
-              "La solution qui sert à doser, de concentration connue",
-              "L'indicateur coloré pur"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La burette contient le réactif dosant : sa concentration est connue et on lit le volume versé progressivement sur la graduation."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : la burette contient la solution titrante, de concentration connue ; la solution à doser est dans le bécher."
           }
         },
         {
@@ -1018,16 +991,15 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
           "paragraphText": "L'équivalence est l'état du système pour lequel les réactifs sont introduits dans les proportions stœchiométriques.\nC'est à cet instant précis que le bilan molaire devient exploitable.",
           "exercise": {
             "id": "premiere_c_chimie_l09_couples_dosage_p04_q5",
-            "type": "mcq",
-            "prompt": "À l'équivalence d'un titrage, les réactifs sont introduits :",
+            "type": "fill_words",
+            "prompt": "À l’équivalence, les réactifs ont été introduits dans les proportions ___.",
             "options": [
-              "En très grand excès",
-              "Dans les proportions stœchiométriques",
-              "Sans réagir",
-              "En quantités égales en masse"
+              "stœchiométriques",
+              "égales",
+              "inverses"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "À l'équivalence, les réactifs ont été mélangés dans les proportions stœchiométriques : ni l'un ni l'autre n'est en excès."
+            "correctAnswerIndex": 0,
+            "explanation": "Ils ont été entièrement consommés, selon les coefficients de l’équation."
           }
         },
         {
@@ -1087,29 +1059,26 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p04_q1",
-          "type": "mcq",
-          "prompt": "Doser une espèce chimique en solution consiste à déterminer :",
+          "type": "fill_words",
+          "prompt": "Doser une espèce chimique en solution, c’est déterminer sa ___ molaire.",
           "options": [
-            "Sa couleur",
-            "Sa concentration molaire dans la solution",
-            "Sa masse molaire",
-            "Sa température"
+            "concentration",
+            "masse",
+            "couleur"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Doser, c'est déterminer la concentration molaire inconnue d'une espèce chimique dans une solution."
+          "correctAnswerIndex": 0,
+          "explanation": "On cherche le nombre de moles par litre de solution."
         },
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p04_q2",
-          "type": "mcq",
-          "prompt": "La solution placée dans la burette est :",
+          "type": "true_false",
+          "prompt": "Dans un dosage, la burette contient la solution à doser, de concentration inconnue.",
           "options": [
-            "La solution à doser, de concentration inconnue",
-            "De l'eau distillée",
-            "La solution qui sert à doser, de concentration connue",
-            "L'indicateur coloré pur"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La burette contient le réactif dosant : sa concentration est connue et on lit le volume versé progressivement sur la graduation."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : la burette contient la solution titrante, de concentration connue ; la solution à doser est dans le bécher."
         },
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p04_q3",
@@ -1139,16 +1108,15 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p04_q5",
-          "type": "mcq",
-          "prompt": "À l'équivalence d'un titrage, les réactifs sont introduits :",
+          "type": "fill_words",
+          "prompt": "À l’équivalence, les réactifs ont été introduits dans les proportions ___.",
           "options": [
-            "En très grand excès",
-            "Dans les proportions stœchiométriques",
-            "Sans réagir",
-            "En quantités égales en masse"
+            "stœchiométriques",
+            "égales",
+            "inverses"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "À l'équivalence, les réactifs ont été mélangés dans les proportions stœchiométriques : ni l'un ni l'autre n'est en excès."
+          "correctAnswerIndex": 0,
+          "explanation": "Ils ont été entièrement consommés, selon les coefficients de l’équation."
         },
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p04_q6",
@@ -1227,16 +1195,14 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
           "paragraphText": "Pour ce dosage, aucun indicateur ajouté n'est nécessaire : le permanganate est lui-même coloré.\nÀ l'équivalence, sa teinte violette persiste dans le bécher.",
           "exercise": {
             "id": "premiere_c_chimie_l09_couples_dosage_p05_q1",
-            "type": "mcq",
-            "prompt": "À l'équivalence du dosage du fer II par le permanganate, on observe :",
+            "type": "true_false",
+            "prompt": "À l’équivalence du dosage des ions fer II par le permanganate, une teinte violette persistante apparaît.",
             "options": [
-              "Un dégagement gazeux",
-              "L'apparition d'une teinte violette persistante",
-              "Un précipité noir",
-              "La disparition de toute couleur pour toujours"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Tant que des ions $Fe^{2+}$ restent, le permanganate versé est décoloré ; dès l'équivalence, il n'est plus consommé et sa teinte violette persiste."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : les ions MnO₄⁻ ne sont plus consommés, leur couleur violette reste."
           }
         },
         {
@@ -1248,16 +1214,15 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
           "paragraphText": "D'après l'équation-bilan, 5 ions fer II réagissent avec 1 ion permanganate.\nLe bilan molaire traduit exactement ces coefficients.",
           "exercise": {
             "id": "premiere_c_chimie_l09_couples_dosage_p05_q2",
-            "type": "mcq",
-            "prompt": "À l'équivalence, le bilan molaire s'écrit :",
+            "type": "fill_words",
+            "prompt": "D’après MnO₄⁻ + 5 Fe²⁺ + 8 H⁺ → Mn²⁺ + 5 Fe³⁺ + 4 H₂O, à l’équivalence : n(Fe²⁺) = ___ × n(MnO₄⁻).",
             "options": [
-              "$n(Fe^{2+}) = n(MnO_4^-)$",
-              "$n(Fe^{2+}) = 8 \\times n(MnO_4^-)$",
-              "$n(Fe^{2+}) = 5 \\times n(MnO_4^-)$",
-              "$n(MnO_4^-) = 5 \\times n(Fe^{2+})$"
+              "5",
+              "8",
+              "1"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le coefficient 5 devant $Fe^{2+}$ dans l'équation-bilan impose ce facteur 5."
+            "correctAnswerIndex": 0,
+            "explanation": "Un ion permanganate réagit avec 5 ions fer II."
           }
         },
         {
@@ -1332,16 +1297,15 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
           "paragraphText": "La solution de permanganate utilisée est acidifiée.\nC'est indispensable, car la demi-équation de réduction du permanganate consomme des ions $H^+$.",
           "exercise": {
             "id": "premiere_c_chimie_l09_couples_dosage_p05_q6",
-            "type": "mcq",
-            "prompt": "La solution de permanganate du dosage est utilisée :",
+            "type": "fill_words",
+            "prompt": "Pour doser les ions fer II, la solution de permanganate est utilisée ___.",
             "options": [
-              "Pure et solide",
-              "En milieu basique",
-              "Acidifiée",
-              "Sans eau"
+              "acidifiée",
+              "basique",
+              "solide"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le schéma du montage précise « solution de permanganate de potassium acidifiée »."
+            "correctAnswerIndex": 0,
+            "explanation": "La réduction de MnO₄⁻ en Mn²⁺ nécessite des ions H⁺."
           }
         },
         {
@@ -1380,29 +1344,26 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p05_q1",
-          "type": "mcq",
-          "prompt": "À l'équivalence du dosage du fer II par le permanganate, on observe :",
+          "type": "true_false",
+          "prompt": "À l’équivalence du dosage des ions fer II par le permanganate, une teinte violette persistante apparaît.",
           "options": [
-            "Un dégagement gazeux",
-            "L'apparition d'une teinte violette persistante",
-            "Un précipité noir",
-            "La disparition de toute couleur pour toujours"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Tant que des ions $Fe^{2+}$ restent, le permanganate versé est décoloré ; dès l'équivalence, il n'est plus consommé et sa teinte violette persiste."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : les ions MnO₄⁻ ne sont plus consommés, leur couleur violette reste."
         },
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p05_q2",
-          "type": "mcq",
-          "prompt": "À l'équivalence, le bilan molaire s'écrit :",
+          "type": "fill_words",
+          "prompt": "D’après MnO₄⁻ + 5 Fe²⁺ + 8 H⁺ → Mn²⁺ + 5 Fe³⁺ + 4 H₂O, à l’équivalence : n(Fe²⁺) = ___ × n(MnO₄⁻).",
           "options": [
-            "$n(Fe^{2+}) = n(MnO_4^-)$",
-            "$n(Fe^{2+}) = 8 \\times n(MnO_4^-)$",
-            "$n(Fe^{2+}) = 5 \\times n(MnO_4^-)$",
-            "$n(MnO_4^-) = 5 \\times n(Fe^{2+})$"
+            "5",
+            "8",
+            "1"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le coefficient 5 devant $Fe^{2+}$ dans l'équation-bilan impose ce facteur 5."
+          "correctAnswerIndex": 0,
+          "explanation": "Un ion permanganate réagit avec 5 ions fer II."
         },
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p05_q3",
@@ -1445,16 +1406,15 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p05_q6",
-          "type": "mcq",
-          "prompt": "La solution de permanganate du dosage est utilisée :",
+          "type": "fill_words",
+          "prompt": "Pour doser les ions fer II, la solution de permanganate est utilisée ___.",
           "options": [
-            "Pure et solide",
-            "En milieu basique",
-            "Acidifiée",
-            "Sans eau"
+            "acidifiée",
+            "basique",
+            "solide"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le schéma du montage précise « solution de permanganate de potassium acidifiée »."
+          "correctAnswerIndex": 0,
+          "explanation": "La réduction de MnO₄⁻ en Mn²⁺ nécessite des ions H⁺."
         },
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p05_relier",
@@ -1544,16 +1504,14 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
           "paragraphText": "Après l'ajout d'iodure de potassium en excès, le contenu du bécher prend une couleur brun jaune.\nCette couleur est la signature du diiode formé par oxydation des ions iodure.",
           "exercise": {
             "id": "premiere_c_chimie_l09_couples_dosage_p06_q2",
-            "type": "mcq",
-            "prompt": "On mélange une solution de dichromate avec un excès d'iodure de potassium : le mélange prend une couleur brun jaune. Cette couleur est due :",
+            "type": "true_false",
+            "prompt": "Quand on mélange du dichromate avec un excès d’iodure de potassium, la couleur brun jaune est due aux ions Cr³⁺.",
             "options": [
-              "Aux ions $Cr^{3+}$",
-              "Au diiode $I_2$ formé",
-              "Au thiosulfate",
-              "À la soude"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le dichromate oxyde les ions iodure en diiode $I_2$ ; or le diiode en solution est jaune à brun, d'où la couleur du mélange."
+            "explanation": "Faux : elle est due au diiode I₂ formé."
           }
         },
         {
@@ -1565,16 +1523,15 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
           "paragraphText": "Piège : le coefficient 6 est celui des ions iodure consommés, pas celui du diiode formé.\nLa demi-équation du dichromate est multipliée par 1 et celle de l'iodure par 3 : on obtient 3 molécules de diiode pour 1 ion dichromate.",
           "exercise": {
             "id": "premiere_c_chimie_l09_couples_dosage_p06_q3",
-            "type": "mcq",
-            "prompt": "Dans le bilan dichromate et iodure, le coefficient devant $I_2$ est :",
+            "type": "fill_words",
+            "prompt": "Équilibrez : Cr₂O₇²⁻ + 6 I⁻ + 14 H⁺ → 2 Cr³⁺ + ___ I₂ + 7 H₂O.",
             "options": [
-              "1",
-              "2",
               "3",
-              "6"
+              "6",
+              "2"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Six ions iodure donnent trois molécules de diiode : le coefficient est 3, et 6 est celui de $I^-$."
+            "correctAnswerIndex": 0,
+            "explanation": "6 ions I⁻ donnent 3 molécules I₂."
           }
         },
         {
@@ -1586,16 +1543,15 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
           "paragraphText": "La deuxième expérience réutilise le bilan déjà prévu par la règle du gamma.\nUne molécule de diiode réagit avec deux ions thiosulfate.",
           "exercise": {
             "id": "premiere_c_chimie_l09_couples_dosage_p06_q4",
-            "type": "mcq",
-            "prompt": "Le coefficient devant $S_2O_3^{2-}$ dans le bilan avec $I_2$ est :",
+            "type": "fill_words",
+            "prompt": "Équilibrez : I₂ + ___ S₂O₃²⁻ → 2 I⁻ + S₄O₆²⁻.",
             "options": [
+              "2",
               "1",
-              "3",
-              "6",
-              "2"
+              "3"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le bilan est $I_2 + 2S_2O_3^{2-} \\rightarrow 2I^- + S_4O_6^{2-}$ : le coefficient vaut 2."
+            "correctAnswerIndex": 0,
+            "explanation": "Deux ions thiosulfate donnent un ion S₄O₆²⁻."
           }
         },
         {
@@ -1689,42 +1645,38 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p06_q2",
-          "type": "mcq",
-          "prompt": "On mélange une solution de dichromate avec un excès d'iodure de potassium : le mélange prend une couleur brun jaune. Cette couleur est due :",
+          "type": "true_false",
+          "prompt": "Quand on mélange du dichromate avec un excès d’iodure de potassium, la couleur brun jaune est due aux ions Cr³⁺.",
           "options": [
-            "Aux ions $Cr^{3+}$",
-            "Au diiode $I_2$ formé",
-            "Au thiosulfate",
-            "À la soude"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le dichromate oxyde les ions iodure en diiode $I_2$ ; or le diiode en solution est jaune à brun, d'où la couleur du mélange."
+          "explanation": "Faux : elle est due au diiode I₂ formé."
         },
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p06_q3",
-          "type": "mcq",
-          "prompt": "Dans le bilan dichromate et iodure, le coefficient devant $I_2$ est :",
+          "type": "fill_words",
+          "prompt": "Équilibrez : Cr₂O₇²⁻ + 6 I⁻ + 14 H⁺ → 2 Cr³⁺ + ___ I₂ + 7 H₂O.",
           "options": [
-            "1",
-            "2",
-            "3",
-            "6"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Six ions iodure donnent trois molécules de diiode : le coefficient est 3, et 6 est celui de $I^-$."
-        },
-        {
-          "id": "premiere_c_chimie_l09_couples_dosage_p06_q4",
-          "type": "mcq",
-          "prompt": "Le coefficient devant $S_2O_3^{2-}$ dans le bilan avec $I_2$ est :",
-          "options": [
-            "1",
             "3",
             "6",
             "2"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le bilan est $I_2 + 2S_2O_3^{2-} \\rightarrow 2I^- + S_4O_6^{2-}$ : le coefficient vaut 2."
+          "correctAnswerIndex": 0,
+          "explanation": "6 ions I⁻ donnent 3 molécules I₂."
+        },
+        {
+          "id": "premiere_c_chimie_l09_couples_dosage_p06_q4",
+          "type": "fill_words",
+          "prompt": "Équilibrez : I₂ + ___ S₂O₃²⁻ → 2 I⁻ + S₄O₆²⁻.",
+          "options": [
+            "2",
+            "1",
+            "3"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Deux ions thiosulfate donnent un ion S₄O₆²⁻."
         },
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p06_q5",

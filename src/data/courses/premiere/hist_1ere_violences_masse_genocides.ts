@@ -68,16 +68,14 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
           "paragraphText": "Première caractéristique citée par la leçon : les violences de masse ne sont pas généralement préméditées.\nElles se distinguent en cela du génocide, qui est planifié et coordonné.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p01_q2",
-            "type": "mcq",
-            "prompt": "Selon la leçon, les violences de masse sont :",
+            "type": "true_false",
+            "prompt": "Selon la leçon, les violences de masse sont généralement préméditées.",
             "options": [
-              "Toujours planifiées des années à l’avance",
-              "Généralement pas préméditées",
-              "Toujours ordonnées par un tribunal",
-              "Sans aucun dégât matériel"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La non-préméditation générale est la première caractéristique listée."
+            "explanation": "Faux : les violences de masse ne sont généralement pas préméditées et ne visent pas un groupe précis au préalable ; c'est ce qui les distingue du génocide."
           }
         },
         {
@@ -89,15 +87,15 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
           "paragraphText": "Deuxième caractéristique : les violences de masse ne visent pas un groupe de manière spécifique au préalable.\nElles occasionnent en revanche d’énormes dégâts humains et matériels.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p01_q3",
-            "type": "mcq",
-            "prompt": "Les violences de masse ne visent pas au préalable :",
+            "type": "fill_words",
+            "prompt": "Les violences de masse ne visent pas au préalable un ___ de manière spécifique.",
             "options": [
-              "Un grand nombre de personnes",
-              "Des dégâts matériels",
-              "Un groupe de manière spécifique",
-              "Des civils pendant une guerre"
+              "groupe",
+              "bâtiment",
+              "pays",
+              "chef"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "L’absence de groupe spécifiquement visé au préalable distingue la violence de masse du génocide."
           }
         },
@@ -152,13 +150,13 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
           "paragraphText": "Exemple de violence de masse cité par la leçon : la répression pendant la colonisation en Côte d’Ivoire.\nL’autre exemple est le massacre des civils pendant la Deuxième Guerre mondiale.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p01_q6",
-            "type": "mcq",
-            "prompt": "Parmi les exemples de violences de masse cités figure :",
+            "type": "fill_words",
+            "prompt": "Un exemple de violence de masse cité par la leçon est la répression pendant la ___ en Côte d'Ivoire.",
             "options": [
-              "La répression pendant la colonisation en Côte d’Ivoire",
-              "Le procès de Nuremberg",
-              "La création du mot génocide en 1944",
-              "La condamnation de Ratko Mladic"
+              "colonisation",
+              "Préhistoire",
+              "mondialisation",
+              "scolarisation"
             ],
             "correctAnswerIndex": 0,
             "explanation": "La répression coloniale en Côte d'Ivoire est un exemple de violence de masse, comme le massacre des civils pendant la Deuxième Guerre mondiale."
@@ -213,28 +211,26 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p01_q2",
-          "type": "mcq",
-          "prompt": "Selon la leçon, les violences de masse sont :",
+          "type": "true_false",
+          "prompt": "Selon la leçon, les violences de masse sont généralement préméditées.",
           "options": [
-            "Toujours planifiées des années à l’avance",
-            "Généralement pas préméditées",
-            "Toujours ordonnées par un tribunal",
-            "Sans aucun dégât matériel"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La non-préméditation générale est la première caractéristique listée."
+          "explanation": "Faux : les violences de masse ne sont généralement pas préméditées et ne visent pas un groupe précis au préalable ; c'est ce qui les distingue du génocide."
         },
         {
           "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p01_q3",
-          "type": "mcq",
-          "prompt": "Les violences de masse ne visent pas au préalable :",
+          "type": "fill_words",
+          "prompt": "Les violences de masse ne visent pas au préalable un ___ de manière spécifique.",
           "options": [
-            "Un grand nombre de personnes",
-            "Des dégâts matériels",
-            "Un groupe de manière spécifique",
-            "Des civils pendant une guerre"
+            "groupe",
+            "bâtiment",
+            "pays",
+            "chef"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "L’absence de groupe spécifiquement visé au préalable distingue la violence de masse du génocide."
         },
         {
@@ -265,13 +261,13 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p01_q6",
-          "type": "mcq",
-          "prompt": "Parmi les exemples de violences de masse cités figure :",
+          "type": "fill_words",
+          "prompt": "Un exemple de violence de masse cité par la leçon est la répression pendant la ___ en Côte d'Ivoire.",
           "options": [
-            "La répression pendant la colonisation en Côte d’Ivoire",
-            "Le procès de Nuremberg",
-            "La création du mot génocide en 1944",
-            "La condamnation de Ratko Mladic"
+            "colonisation",
+            "Préhistoire",
+            "mondialisation",
+            "scolarisation"
           ],
           "correctAnswerIndex": 0,
           "explanation": "La répression coloniale en Côte d'Ivoire est un exemple de violence de masse, comme le massacre des civils pendant la Deuxième Guerre mondiale."
@@ -331,15 +327,15 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
           "paragraphText": "• Génocide : mot créé par le Polonais Raphaël Lemkin en 1944.\nIl le fait valoir au tribunal de Nuremberg, puis auprès de l’ONU.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p02_q1",
-            "type": "mcq",
-            "prompt": "Le mot génocide est créé en 1944 par :",
+            "type": "fill_words",
+            "prompt": "Le mot génocide est créé en 1944 par le Polonais Raphaël ___.",
             "options": [
-              "Adolf Hitler",
-              "Le Polonais Raphaël Lemkin",
-              "Efrain Rios Montt",
-              "Ratko Mladic"
+              "Lemkin",
+              "Mladic",
+              "Becquerel",
+              "Princip"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Raphaël Lemkin, Polonais, crée le mot génocide en 1944 selon la leçon."
           }
         },
@@ -352,13 +348,13 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
           "paragraphText": "L’ONU adopta le terme génocide le 9 décembre 1948.\nLe mot entre alors officiellement dans le vocabulaire international.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p02_q2",
-            "type": "mcq",
-            "prompt": "L’ONU adopte officiellement le mot génocide le :",
+            "type": "fill_words",
+            "prompt": "L'ONU adopte officiellement le mot génocide le ___ décembre 1948.",
             "options": [
-              "9 décembre 1948",
-              "10 décembre 1948",
-              "En 1944 à Nuremberg",
-              "En mai 2013"
+              "9",
+              "10",
+              "1",
+              "25"
             ],
             "correctAnswerIndex": 0,
             "explanation": "9 décembre 1948 pour l’adoption par l’ONU ; le 10 décembre 1948 concerne la Déclaration universelle des droits de l’homme citée plus loin."
@@ -373,16 +369,14 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
           "paragraphText": "Selon Lemkin, le génocide est une violence de masse, mais avec en plus l’intentionnalité, la planification et l’organisation.\nL’exemple donné est l’intention d’Hitler d’exterminer totalement les Juifs d’Europe.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p02_q3",
-            "type": "mcq",
-            "prompt": "Ce que Lemkin ajoute à la violence de masse pour définir le génocide, c’est :",
+            "type": "true_false",
+            "prompt": "Pour définir le génocide, Lemkin ajoute à la violence de masse l'intentionnalité, la planification et l'organisation.",
             "options": [
-              "Le hasard et l’improvisation",
-              "L’intentionnalité, la planification et l’organisation",
-              "Uniquement le nombre de victimes",
-              "La création de tribunaux"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Intentionnalité, planification et organisation sont les trois notions mises en exergue par Lemkin."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le génocide est une violence de masse voulue, planifiée et organisée contre un groupe précis."
           }
         },
         {
@@ -484,42 +478,40 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p02_q1",
-          "type": "mcq",
-          "prompt": "Le mot génocide est créé en 1944 par :",
+          "type": "fill_words",
+          "prompt": "Le mot génocide est créé en 1944 par le Polonais Raphaël ___.",
           "options": [
-            "Adolf Hitler",
-            "Le Polonais Raphaël Lemkin",
-            "Efrain Rios Montt",
-            "Ratko Mladic"
+            "Lemkin",
+            "Mladic",
+            "Becquerel",
+            "Princip"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Raphaël Lemkin, Polonais, crée le mot génocide en 1944 selon la leçon."
         },
         {
           "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p02_q2",
-          "type": "mcq",
-          "prompt": "L’ONU adopte officiellement le mot génocide le :",
+          "type": "fill_words",
+          "prompt": "L'ONU adopte officiellement le mot génocide le ___ décembre 1948.",
           "options": [
-            "9 décembre 1948",
-            "10 décembre 1948",
-            "En 1944 à Nuremberg",
-            "En mai 2013"
+            "9",
+            "10",
+            "1",
+            "25"
           ],
           "correctAnswerIndex": 0,
           "explanation": "9 décembre 1948 pour l’adoption par l’ONU ; le 10 décembre 1948 concerne la Déclaration universelle des droits de l’homme citée plus loin."
         },
         {
           "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p02_q3",
-          "type": "mcq",
-          "prompt": "Ce que Lemkin ajoute à la violence de masse pour définir le génocide, c’est :",
+          "type": "true_false",
+          "prompt": "Pour définir le génocide, Lemkin ajoute à la violence de masse l'intentionnalité, la planification et l'organisation.",
           "options": [
-            "Le hasard et l’improvisation",
-            "L’intentionnalité, la planification et l’organisation",
-            "Uniquement le nombre de victimes",
-            "La création de tribunaux"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Intentionnalité, planification et organisation sont les trois notions mises en exergue par Lemkin."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le génocide est une violence de masse voulue, planifiée et organisée contre un groupe précis."
         },
         {
           "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p02_q4",
@@ -656,13 +648,13 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
           "paragraphText": "L’idéologie nazie assimile ces groupes à une race inférieure.\nElle les oppose aux Aryens, le peuple germanique, considérés comme supérieurs.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p03_q3",
-            "type": "mcq",
-            "prompt": "Dans l’idéologie décrite, les Aryens sont :",
+            "type": "fill_words",
+            "prompt": "Dans l'idéologie nazie, les ___ sont le peuple germanique considéré comme supérieur.",
             "options": [
-              "Le peuple germanique considéré comme supérieur",
-              "Un groupe désigné comme ennemi irréductible",
-              "Les victimes des camps d’extermination",
-              "Les créateurs du mot génocide"
+              "Aryens",
+              "Slaves",
+              "Tziganes",
+              "Baltes"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Peuple germanique considéré comme supérieur : c’est la place des Aryens dans ce classement."
@@ -677,15 +669,15 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
           "paragraphText": "Méthode : retenir l’année de départ des mesures contre les groupes désignés.\nSuite au classement idéologique, de nombreuses mesures sont mises en place contre eux, surtout les Juifs, à partir de 1933.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p03_q4",
-            "type": "mcq",
-            "prompt": "Les mesures contre ces groupes, surtout les Juifs, sont mises en place à partir de :",
+            "type": "fill_words",
+            "prompt": "En Allemagne nazie, les mesures contre les Juifs sont mises en place à partir de ___.",
             "options": [
-              "1948",
-              "1944",
               "1933",
-              "2013"
+              "1942",
+              "1944",
+              "1948"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "À partir de 1933 : c’est la date donnée par la leçon."
           }
         },
@@ -719,16 +711,14 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
           "paragraphText": "Exemple de groupe de population désigné par l’idéologie nazie : les handicapés physiques et mentaux.\nIls sont cités aux côtés des homosexuels parmi les groupes assimilés à une race inférieure.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p03_q6",
-            "type": "mcq",
-            "prompt": "Parmi les groupes de populations désignés par l’idéologie nazie figurent :",
+            "type": "true_false",
+            "prompt": "Les handicapés physiques et mentaux étaient épargnés par l'idéologie nazie.",
             "options": [
-              "Les handicapés physiques et mentaux",
-              "Les Polonais créateurs du mot génocide",
-              "Les Américains membres de la SDN",
-              "Les juges de la Cour pénale internationale"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Handicapés physiques et mentaux et homosexuels sont les deux groupes de populations nommés."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : ils figurent parmi les groupes désignés par l'idéologie nazie, avec les Juifs, les Slaves et les Tziganes."
           }
         },
         {
@@ -793,28 +783,28 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p03_q3",
-          "type": "mcq",
-          "prompt": "Dans l’idéologie décrite, les Aryens sont :",
+          "type": "fill_words",
+          "prompt": "Dans l'idéologie nazie, les ___ sont le peuple germanique considéré comme supérieur.",
           "options": [
-            "Le peuple germanique considéré comme supérieur",
-            "Un groupe désigné comme ennemi irréductible",
-            "Les victimes des camps d’extermination",
-            "Les créateurs du mot génocide"
+            "Aryens",
+            "Slaves",
+            "Tziganes",
+            "Baltes"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Peuple germanique considéré comme supérieur : c’est la place des Aryens dans ce classement."
         },
         {
           "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p03_q4",
-          "type": "mcq",
-          "prompt": "Les mesures contre ces groupes, surtout les Juifs, sont mises en place à partir de :",
+          "type": "fill_words",
+          "prompt": "En Allemagne nazie, les mesures contre les Juifs sont mises en place à partir de ___.",
           "options": [
-            "1948",
-            "1944",
             "1933",
-            "2013"
+            "1942",
+            "1944",
+            "1948"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "À partir de 1933 : c’est la date donnée par la leçon."
         },
         {
@@ -832,16 +822,14 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p03_q6",
-          "type": "mcq",
-          "prompt": "Parmi les groupes de populations désignés par l’idéologie nazie figurent :",
+          "type": "true_false",
+          "prompt": "Les handicapés physiques et mentaux étaient épargnés par l'idéologie nazie.",
           "options": [
-            "Les handicapés physiques et mentaux",
-            "Les Polonais créateurs du mot génocide",
-            "Les Américains membres de la SDN",
-            "Les juges de la Cour pénale internationale"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Handicapés physiques et mentaux et homosexuels sont les deux groupes de populations nommés."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : ils figurent parmi les groupes désignés par l'idéologie nazie, avec les Juifs, les Slaves et les Tziganes."
         },
         {
           "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p03_relier",
@@ -898,15 +886,15 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
           "paragraphText": "• Solution finale : nom donné pudiquement à l'extermination des Juifs.\nElle est décidée à la fin de 1941 et prend effet dans les premiers mois de 1942.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p04_q1",
-            "type": "mcq",
-            "prompt": "La solution finale désigne :",
+            "type": "fill_words",
+            "prompt": "La solution ___ désigne l'extermination des Juifs, décidée par les nazis à la fin de 1941.",
             "options": [
-              "La création de tribunaux internationaux",
-              "L’extermination des Juifs, décidée à la fin de 1941",
-              "La fin de la colonisation en Côte d’Ivoire",
-              "Une sanction contre les auteurs de génocide"
+              "finale",
+              "totale",
+              "militaire",
+              "pacifique"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "C’est le nom de l’extermination des Juifs, décidée fin 1941 et effective début 1942."
           }
         },
@@ -919,15 +907,15 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
           "paragraphText": "En 1942 commence la déportation des Juifs dans les camps.\nCes camps avaient été mis en place pour le massacre organisé des populations jugées indésirables, principalement les Juifs.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p04_q2",
-            "type": "mcq",
-            "prompt": "La déportation des Juifs dans les camps commence, selon la leçon, en :",
+            "type": "fill_words",
+            "prompt": "La déportation des Juifs dans les camps commence en ___.",
             "options": [
-              "1933",
-              "1948",
               "1942",
-              "1944"
+              "1933",
+              "1944",
+              "1948"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La déportation des Juifs dans les camps commence en 1942."
           }
         },
@@ -961,16 +949,14 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
           "paragraphText": "Méthode : suivre la capture des populations décrite par la leçon.\nLes hommes, les femmes et les enfants sont capturés pendant des rafles, avec la participation des autorités, qui réagissaient de connivence avec ceux qui capturaient.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p04_q4",
-            "type": "mcq",
-            "prompt": "Pendant les rafles, les populations capturées sont :",
+            "type": "true_false",
+            "prompt": "Pendant les rafles, des hommes, des femmes et des enfants juifs sont capturés, avec la participation des autorités.",
             "options": [
-              "Uniquement des soldats en armes",
-              "Les seuls dirigeants politiques",
-              "Des hommes, des femmes et des enfants, avec la participation des autorités",
-              "Uniquement des personnes épargnées ensuite"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Hommes, femmes et enfants sont capturés, et personne n’est épargné pourvu qu’il soit Juif."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : personne n'était épargné, pourvu que la personne soit juive."
           }
         },
         {
@@ -1051,28 +1037,28 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p04_q1",
-          "type": "mcq",
-          "prompt": "La solution finale désigne :",
+          "type": "fill_words",
+          "prompt": "La solution ___ désigne l'extermination des Juifs, décidée par les nazis à la fin de 1941.",
           "options": [
-            "La création de tribunaux internationaux",
-            "L’extermination des Juifs, décidée à la fin de 1941",
-            "La fin de la colonisation en Côte d’Ivoire",
-            "Une sanction contre les auteurs de génocide"
+            "finale",
+            "totale",
+            "militaire",
+            "pacifique"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "C’est le nom de l’extermination des Juifs, décidée fin 1941 et effective début 1942."
         },
         {
           "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p04_q2",
-          "type": "mcq",
-          "prompt": "La déportation des Juifs dans les camps commence, selon la leçon, en :",
+          "type": "fill_words",
+          "prompt": "La déportation des Juifs dans les camps commence en ___.",
           "options": [
-            "1933",
-            "1948",
             "1942",
-            "1944"
+            "1933",
+            "1944",
+            "1948"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La déportation des Juifs dans les camps commence en 1942."
         },
         {
@@ -1090,16 +1076,14 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p04_q4",
-          "type": "mcq",
-          "prompt": "Pendant les rafles, les populations capturées sont :",
+          "type": "true_false",
+          "prompt": "Pendant les rafles, des hommes, des femmes et des enfants juifs sont capturés, avec la participation des autorités.",
           "options": [
-            "Uniquement des soldats en armes",
-            "Les seuls dirigeants politiques",
-            "Des hommes, des femmes et des enfants, avec la participation des autorités",
-            "Uniquement des personnes épargnées ensuite"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Hommes, femmes et enfants sont capturés, et personne n’est épargné pourvu qu’il soit Juif."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : personne n'était épargné, pourvu que la personne soit juive."
         },
         {
           "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p04_q5",
@@ -1182,15 +1166,15 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
           "paragraphText": "Sur 8 300 000 Juifs vivant en Europe en 1939, 5 978 000 périssent dans les camps.\nCela représente 72 pour cent de la communauté juive, selon la leçon.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p05_q1",
-            "type": "mcq",
-            "prompt": "Le nombre de Juifs qui périssent dans les camps est de :",
+            "type": "fill_words",
+            "prompt": "Sur 8 300 000 Juifs vivant en Europe en 1939, ___ périssent dans les camps.",
             "options": [
-              "8 300 000",
               "5 978 000",
+              "978 000",
               "72 000",
-              "978 000"
+              "8 300 000"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "5 978 000 morts sur 8 300 000 Juifs vivant en Europe en 1939."
           }
         },
@@ -1224,16 +1208,14 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
           "paragraphText": "Localement, les pourcentages de victimes s’élèvent à 85 pour cent en Pologne.\nLa Tchécoslovaquie est à 82 pour cent et les pays baltes à presque 90 pour cent.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p05_q3",
-            "type": "mcq",
-            "prompt": "Le pourcentage de victimes en Pologne s’élève à :",
+            "type": "true_false",
+            "prompt": "En Pologne, la moitié des Juifs (50 pour cent) sont victimes de la Shoah.",
             "options": [
-              "72 pour cent",
-              "82 pour cent",
-              "90 pour cent",
-              "85 pour cent"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "85 pour cent des Juifs de Pologne ont été exterminés."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : en Pologne, 85 pour cent des Juifs sont victimes de la Shoah, bien plus que le taux européen de 72 pour cent."
           }
         },
         {
@@ -1266,15 +1248,15 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
           "paragraphText": "Piège : intervertir les pourcentages de la Pologne et de la Tchécoslovaquie.\nLa leçon donne 85 pour cent en Pologne et 82 pour cent en Tchécoslovaquie.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p05_q5",
-            "type": "mcq",
-            "prompt": "La Tchécoslovaquie présente un pourcentage de victimes de :",
+            "type": "fill_words",
+            "prompt": "En Tchécoslovaquie, ___ pour cent des Juifs sont victimes de la Shoah.",
             "options": [
-              "85 pour cent",
-              "82 pour cent",
-              "72 pour cent",
-              "Presque 90 pour cent"
+              "82",
+              "50",
+              "72",
+              "95"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "82 pour cent en Tchécoslovaquie, contre 85 pour cent en Pologne."
           }
         },
@@ -1335,15 +1317,15 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p05_q1",
-          "type": "mcq",
-          "prompt": "Le nombre de Juifs qui périssent dans les camps est de :",
+          "type": "fill_words",
+          "prompt": "Sur 8 300 000 Juifs vivant en Europe en 1939, ___ périssent dans les camps.",
           "options": [
-            "8 300 000",
             "5 978 000",
+            "978 000",
             "72 000",
-            "978 000"
+            "8 300 000"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "5 978 000 morts sur 8 300 000 Juifs vivant en Europe en 1939."
         },
         {
@@ -1361,16 +1343,14 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p05_q3",
-          "type": "mcq",
-          "prompt": "Le pourcentage de victimes en Pologne s’élève à :",
+          "type": "true_false",
+          "prompt": "En Pologne, la moitié des Juifs (50 pour cent) sont victimes de la Shoah.",
           "options": [
-            "72 pour cent",
-            "82 pour cent",
-            "90 pour cent",
-            "85 pour cent"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "85 pour cent des Juifs de Pologne ont été exterminés."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : en Pologne, 85 pour cent des Juifs sont victimes de la Shoah, bien plus que le taux européen de 72 pour cent."
         },
         {
           "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p05_q4",
@@ -1387,15 +1367,15 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p05_q5",
-          "type": "mcq",
-          "prompt": "La Tchécoslovaquie présente un pourcentage de victimes de :",
+          "type": "fill_words",
+          "prompt": "En Tchécoslovaquie, ___ pour cent des Juifs sont victimes de la Shoah.",
           "options": [
-            "85 pour cent",
-            "82 pour cent",
-            "72 pour cent",
-            "Presque 90 pour cent"
+            "82",
+            "50",
+            "72",
+            "95"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "82 pour cent en Tchécoslovaquie, contre 85 pour cent en Pologne."
         },
         {
@@ -1466,15 +1446,15 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
           "paragraphText": "• Déclaration universelle des droits de l'homme : un des moyens juridiques de lutte contre les génocides.\nElle date du 10 décembre 1948 à Paris, par la résolution 217 A.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p06_q1",
-            "type": "mcq",
-            "prompt": "La Déclaration universelle des droits de l’homme date du :",
+            "type": "fill_words",
+            "prompt": "La Déclaration universelle des droits de l'homme est adoptée le ___ décembre 1948 à Paris.",
             "options": [
-              "9 décembre 1948",
-              "10 décembre 1948 à Paris",
-              "En 1949 à Genève",
-              "En mai 2013"
+              "10",
+              "9",
+              "1",
+              "25"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "10 décembre 1948 à Paris pour la Déclaration ; le 9 décembre 1948 concerne l’adoption du terme génocide par l’ONU."
           }
         },
@@ -1508,13 +1488,13 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
           "paragraphText": "La lutte juridique passe par la création de tribunaux internationaux et nationaux.\nLa leçon cite le procès de Nuremberg, la CPI, le TPIR et le TPIY.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p06_q3",
-            "type": "mcq",
-            "prompt": "Parmi les juridictions citées par la leçon figure :",
+            "type": "fill_words",
+            "prompt": "Parmi les juridictions qui jugent les génocides figure la ___, Cour pénale internationale.",
             "options": [
-              "La CPI, Cour pénale internationale",
-              "La seule SDN",
-              "Le tribunal de Sarajevo de 1914",
-              "Aucun tribunal"
+              "CPI",
+              "SDN",
+              "OUA",
+              "OTAN"
             ],
             "correctAnswerIndex": 0,
             "explanation": "CPI, TPIR, TPIY et procès de Nuremberg sont les juridictions listées."
@@ -1571,16 +1551,14 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
           "paragraphText": "Exemples de sanctions récentes : en mai 2013, Efrain Rios Montt est condamné à 80 ans de prison, dont 50 ans pour génocide.\nLe général Ratko Mladic est condamné à perpétuité pour avoir commandité le massacre des musulmans à Srebrenica.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p06_q6",
-            "type": "mcq",
-            "prompt": "La condamnation d’Efrain Rios Montt en mai 2013 est de :",
+            "type": "true_false",
+            "prompt": "En mai 2013, Efrain Rios Montt est condamné à 80 ans de prison, dont 50 ans pour génocide.",
             "options": [
-              "La peine de mort immédiate",
-              "80 ans de prison, dont 50 ans pour génocide",
-              "10 ans de prison",
-              "La perpétuité pour Srebrenica"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "80 ans de prison dont 50 ans pour génocide pour Rios Montt ; la perpétuité concerne Mladic."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c'est un exemple de sanction contre un auteur de génocide."
           }
         },
         {
@@ -1619,15 +1597,15 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p06_q1",
-          "type": "mcq",
-          "prompt": "La Déclaration universelle des droits de l’homme date du :",
+          "type": "fill_words",
+          "prompt": "La Déclaration universelle des droits de l'homme est adoptée le ___ décembre 1948 à Paris.",
           "options": [
-            "9 décembre 1948",
-            "10 décembre 1948 à Paris",
-            "En 1949 à Genève",
-            "En mai 2013"
+            "10",
+            "9",
+            "1",
+            "25"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "10 décembre 1948 à Paris pour la Déclaration ; le 9 décembre 1948 concerne l’adoption du terme génocide par l’ONU."
         },
         {
@@ -1645,13 +1623,13 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p06_q3",
-          "type": "mcq",
-          "prompt": "Parmi les juridictions citées par la leçon figure :",
+          "type": "fill_words",
+          "prompt": "Parmi les juridictions qui jugent les génocides figure la ___, Cour pénale internationale.",
           "options": [
-            "La CPI, Cour pénale internationale",
-            "La seule SDN",
-            "Le tribunal de Sarajevo de 1914",
-            "Aucun tribunal"
+            "CPI",
+            "SDN",
+            "OUA",
+            "OTAN"
           ],
           "correctAnswerIndex": 0,
           "explanation": "CPI, TPIR, TPIY et procès de Nuremberg sont les juridictions listées."
@@ -1684,16 +1662,14 @@ export const HIST_1ERE_T3_L03_VIOLENCES_MASSE_GENOCIDES: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p06_q6",
-          "type": "mcq",
-          "prompt": "La condamnation d’Efrain Rios Montt en mai 2013 est de :",
+          "type": "true_false",
+          "prompt": "En mai 2013, Efrain Rios Montt est condamné à 80 ans de prison, dont 50 ans pour génocide.",
           "options": [
-            "La peine de mort immédiate",
-            "80 ans de prison, dont 50 ans pour génocide",
-            "10 ans de prison",
-            "La perpétuité pour Srebrenica"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "80 ans de prison dont 50 ans pour génocide pour Rios Montt ; la perpétuité concerne Mladic."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c'est un exemple de sanction contre un auteur de génocide."
         },
         {
           "id": "premiere_hg_histoire_t3_l03_violences_masse_genocides_p06_relier",

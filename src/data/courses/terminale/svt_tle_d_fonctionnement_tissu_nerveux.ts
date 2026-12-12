@@ -63,16 +63,15 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
           "paragraphText": "Le neurone est constitué de trois grandes parties.\n• Le corps cellulaire ou soma ou péricaryon.\n• L’axone ou cylindraxe.\n• L’arborisation terminale.",
           "exercise": {
             "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p01_q2",
-            "type": "mcq",
-            "prompt": "Les trois grandes parties du neurone sont :",
+            "type": "fill_words",
+            "prompt": "Les trois grandes parties du neurone sont le péricaryon, l’axone et l’___ terminale.",
             "options": [
-              "La dendrite, la myéline et le nœud de Ranvier",
-              "Le péricaryon, l’axone et l’arborisation terminale",
-              "L’épinèvre, le périnèvre et l’endonèvre",
-              "La membrane, le cytoplasme et le noyau seulement"
+              "arborisation",
+              "enveloppe",
+              "épine"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon liste le corps cellulaire ou péricaryon, l’axone et l’arborisation terminale."
+            "correctAnswerIndex": 0,
+            "explanation": "L’arborisation terminale, au bout de l’axone, transmet le message à d’autres cellules."
           }
         },
         {
@@ -84,16 +83,14 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
           "paragraphText": "Chaque faisceau de fibres nerveuses est entouré par une membrane appelée périnèvre.\nIl est subdivisé par des endonèvres, tandis que l’épinèvre entoure l’ensemble du nerf.",
           "exercise": {
             "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p01_q3",
-            "type": "mcq",
-            "prompt": "La membrane qui entoure chaque faisceau de fibres nerveuses s’appelle :",
+            "type": "true_false",
+            "prompt": "La membrane qui entoure chaque faisceau de fibres nerveuses s’appelle le périnèvre.",
             "options": [
-              "L’épinèvre",
-              "Le périnèvre",
-              "La myéline",
-              "Le sarcolemme"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le périnèvre entoure chaque faisceau ; l’épinèvre entoure tout le nerf."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l’épinèvre, lui, entoure le nerf entier."
           }
         },
         {
@@ -105,16 +102,15 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
           "paragraphText": "On distingue deux types de fibres nerveuses.\n• Les fibres nerveuses myélinisées, pourvues d’une gaine de myéline.\n• Les fibres nerveuses amyélinisées, sans cette gaine.",
           "exercise": {
             "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p01_q4",
-            "type": "mcq",
-            "prompt": "Quels sont les deux types de fibres nerveuses ?",
+            "type": "fill_words",
+            "prompt": "Les deux types de fibres nerveuses sont les fibres myélinisées et les fibres ___.",
             "options": [
-              "Les fibres sensitives et motrices",
-              "Les fibres myélinisées et les fibres amyélinisées",
-              "Les fibres lentes et très lentes seulement",
-              "Les axones et les dendrites"
+              "amyélinisées",
+              "musculaires",
+              "osseuses"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "On distingue les fibres myélinisées, avec gaine de myéline, et les fibres amyélinisées, sans gaine."
+            "correctAnswerIndex": 0,
+            "explanation": "Les fibres myélinisées possèdent une gaine de myéline interrompue par les nœuds de Ranvier."
           }
         },
         {
@@ -208,42 +204,38 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p01_q2",
-          "type": "mcq",
-          "prompt": "Les trois grandes parties du neurone sont :",
+          "type": "fill_words",
+          "prompt": "Les trois grandes parties du neurone sont le péricaryon, l’axone et l’___ terminale.",
           "options": [
-            "La dendrite, la myéline et le nœud de Ranvier",
-            "Le péricaryon, l’axone et l’arborisation terminale",
-            "L’épinèvre, le périnèvre et l’endonèvre",
-            "La membrane, le cytoplasme et le noyau seulement"
+            "arborisation",
+            "enveloppe",
+            "épine"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon liste le corps cellulaire ou péricaryon, l’axone et l’arborisation terminale."
+          "correctAnswerIndex": 0,
+          "explanation": "L’arborisation terminale, au bout de l’axone, transmet le message à d’autres cellules."
         },
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p01_q3",
-          "type": "mcq",
-          "prompt": "La membrane qui entoure chaque faisceau de fibres nerveuses s’appelle :",
+          "type": "true_false",
+          "prompt": "La membrane qui entoure chaque faisceau de fibres nerveuses s’appelle le périnèvre.",
           "options": [
-            "L’épinèvre",
-            "Le périnèvre",
-            "La myéline",
-            "Le sarcolemme"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le périnèvre entoure chaque faisceau ; l’épinèvre entoure tout le nerf."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l’épinèvre, lui, entoure le nerf entier."
         },
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p01_q4",
-          "type": "mcq",
-          "prompt": "Quels sont les deux types de fibres nerveuses ?",
+          "type": "fill_words",
+          "prompt": "Les deux types de fibres nerveuses sont les fibres myélinisées et les fibres ___.",
           "options": [
-            "Les fibres sensitives et motrices",
-            "Les fibres myélinisées et les fibres amyélinisées",
-            "Les fibres lentes et très lentes seulement",
-            "Les axones et les dendrites"
+            "amyélinisées",
+            "musculaires",
+            "osseuses"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "On distingue les fibres myélinisées, avec gaine de myéline, et les fibres amyélinisées, sans gaine."
+          "correctAnswerIndex": 0,
+          "explanation": "Les fibres myélinisées possèdent une gaine de myéline interrompue par les nœuds de Ranvier."
         },
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p01_q5",
@@ -325,16 +317,15 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
           "paragraphText": "• Potentiel de référence (ou potentiel zéro) : balayage horizontal du spot à 0 millivolt quand les deux électrodes sont à la surface de l’axone.\nLes deux points en surface sont au même potentiel, donc la différence de potentiel est nulle.",
           "exercise": {
             "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p02_q1",
-            "type": "mcq",
-            "prompt": "Quand les deux électrodes réceptrices sont à la surface de l’axone au repos, on enregistre :",
+            "type": "fill_words",
+            "prompt": "Avec deux électrodes posées à la surface de l’axone au repos, on enregistre 0 mV : c’est le potentiel de ___.",
             "options": [
-              "Moins 70 millivolts",
-              "Plus 70 millivolts",
-              "0 millivolt, le potentiel de référence",
-              "Un potentiel d’action complet"
+              "référence",
+              "repos",
+              "action"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Quand les deux électrodes en surface sont au même potentiel, la différence est nulle."
+            "correctAnswerIndex": 0,
+            "explanation": "Le potentiel de repos (−70 mV) ne s’enregistre qu’avec une électrode enfoncée dans l’axone."
           }
         },
         {
@@ -367,16 +358,14 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
           "paragraphText": "Au repos, la surface de l’axone est chargée positivement.\nL’intérieur de l’axone est chargé négativement, ce qui explique le signe négatif du potentiel de repos.",
           "exercise": {
             "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p02_q3",
-            "type": "mcq",
-            "prompt": "Au repos, les charges de la membrane de l’axone sont :",
+            "type": "true_false",
+            "prompt": "Au repos, la surface de l’axone est chargée négativement et son intérieur positivement.",
             "options": [
-              "Surface négative, intérieur positif",
-              "Surface positive, intérieur négatif",
-              "Les deux faces positives",
-              "Les deux faces neutres"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L’électrode interne est plus électronégative que l’électrode de surface : intérieur négatif, surface positive."
+            "explanation": "Faux : c’est l’inverse ; la surface est positive et l’intérieur négatif."
           }
         },
         {
@@ -430,16 +419,15 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
           "paragraphText": "Les expériences de la leçon sont réalisées sur un axone géant de calmar.\nC’est sur cette préparation que les enregistrements à l’oscilloscope cathodique mettent en évidence la nature électrique du message nerveux.",
           "exercise": {
             "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p02_q6",
-            "type": "mcq",
-            "prompt": "Les enregistrements du potentiel de repos et du potentiel d’action sont réalisés sur :",
+            "type": "fill_words",
+            "prompt": "Les potentiels de repos et d’action sont enregistrés sur un axone géant de ___.",
             "options": [
-              "Un nerf entier de grenouille",
-              "Une fibre musculaire",
-              "Un axone géant de calmar",
-              "Un cœur isolé"
+              "calmar",
+              "grenouille",
+              "rat"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Les expériences utilisent l’axone géant de calmar et l’oscilloscope cathodique."
+            "correctAnswerIndex": 0,
+            "explanation": "Son grand diamètre permet d’y enfoncer facilement une électrode."
           }
         },
         {
@@ -478,16 +466,15 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p02_q1",
-          "type": "mcq",
-          "prompt": "Quand les deux électrodes réceptrices sont à la surface de l’axone au repos, on enregistre :",
+          "type": "fill_words",
+          "prompt": "Avec deux électrodes posées à la surface de l’axone au repos, on enregistre 0 mV : c’est le potentiel de ___.",
           "options": [
-            "Moins 70 millivolts",
-            "Plus 70 millivolts",
-            "0 millivolt, le potentiel de référence",
-            "Un potentiel d’action complet"
+            "référence",
+            "repos",
+            "action"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Quand les deux électrodes en surface sont au même potentiel, la différence est nulle."
+          "correctAnswerIndex": 0,
+          "explanation": "Le potentiel de repos (−70 mV) ne s’enregistre qu’avec une électrode enfoncée dans l’axone."
         },
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p02_q2",
@@ -504,16 +491,14 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p02_q3",
-          "type": "mcq",
-          "prompt": "Au repos, les charges de la membrane de l’axone sont :",
+          "type": "true_false",
+          "prompt": "Au repos, la surface de l’axone est chargée négativement et son intérieur positivement.",
           "options": [
-            "Surface négative, intérieur positif",
-            "Surface positive, intérieur négatif",
-            "Les deux faces positives",
-            "Les deux faces neutres"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L’électrode interne est plus électronégative que l’électrode de surface : intérieur négatif, surface positive."
+          "explanation": "Faux : c’est l’inverse ; la surface est positive et l’intérieur négatif."
         },
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p02_q4",
@@ -543,16 +528,15 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p02_q6",
-          "type": "mcq",
-          "prompt": "Les enregistrements du potentiel de repos et du potentiel d’action sont réalisés sur :",
+          "type": "fill_words",
+          "prompt": "Les potentiels de repos et d’action sont enregistrés sur un axone géant de ___.",
           "options": [
-            "Un nerf entier de grenouille",
-            "Une fibre musculaire",
-            "Un axone géant de calmar",
-            "Un cœur isolé"
+            "calmar",
+            "grenouille",
+            "rat"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Les expériences utilisent l’axone géant de calmar et l’oscilloscope cathodique."
+          "correctAnswerIndex": 0,
+          "explanation": "Son grand diamètre permet d’y enfoncer facilement une électrode."
         },
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p02_relier",
@@ -608,16 +592,15 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
           "paragraphText": "• Artéfact de stimulation (A) : marque du moment précis de la stimulation qui donne naissance à l’influx nerveux.\n• Temps de latence (AB) : temps mis par l’influx nerveux pour atteindre la première électrode réceptrice ; les canaux sodium et potassium voltage dépendants restent fermés.",
           "exercise": {
             "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p03_q1",
-            "type": "mcq",
-            "prompt": "Le temps de latence AB correspond au temps mis par l’influx pour :",
+            "type": "fill_words",
+            "prompt": "Le temps de ___ est le temps mis par l’influx pour atteindre la première électrode réceptrice.",
             "options": [
-              "Traverser toute la synapse",
-              "Atteindre la première électrode réceptrice",
-              "Restaurer les concentrations ioniques",
-              "Ouvrir les canaux potassium"
+              "latence",
+              "repos",
+              "réponse"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L’artéfact de stimulation marque l’instant de l’excitation ; le temps de latence est la durée qui sépare cette excitation du début du potentiel d’action."
+            "correctAnswerIndex": 0,
+            "explanation": "Il correspond au segment AB du tracé, avant le début du potentiel d’action."
           }
         },
         {
@@ -692,16 +675,14 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
           "paragraphText": "Piège : le potentiel d’action ne renverse pas durablement la polarité de la membrane.\nLa leçon le définit comme une inversion momentanée de la polarité entre les deux faces de la membrane de l’axone, suivie d’une restauration.",
           "exercise": {
             "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p03_q5",
-            "type": "mcq",
-            "prompt": "Le potentiel d’action correspond à :",
+            "type": "true_false",
+            "prompt": "Le potentiel d’action est une inversion momentanée de la polarité de la membrane.",
             "options": [
-              "Une disparition définitive du potentiel de repos",
-              "Une inversion momentanée de la polarité membranaire",
-              "Un potentiel toujours positif",
-              "Une absence de mouvements d’ions"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Conclusion de l’interprétation : le potentiel d’action est une inversion momentanée de la polarité."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l’intérieur devient brièvement positif, puis la membrane se repolarise."
           }
         },
         {
@@ -713,16 +694,15 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
           "paragraphText": "Pendant la phase EF de restauration, la membrane retrouve son potentiel de repos initial.\nLa pompe sodium-potassium fait sortir les ions sodium entrés et fait entrer les ions potassium sortis, contre leur gradient de concentration, grâce à l’énergie produite par l’hydrolyse de l’ATP.",
           "exercise": {
             "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p03_q6",
-            "type": "mcq",
-            "prompt": "La restauration du potentiel de repos est assurée par la pompe sodium-potassium qui fonctionne :",
+            "type": "fill_words",
+            "prompt": "La pompe sodium-potassium fonctionne contre le gradient de concentration, grâce à l’hydrolyse de l’___.",
             "options": [
-              "Sans aucune énergie",
-              "Grâce à l’énergie de l’hydrolyse de l’ATP, contre le gradient de concentration",
-              "Seulement dans les synapses",
-              "Uniquement au repos complet du nerf"
+              "ATP",
+              "ADN",
+              "eau"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon précise que ce transport actif utilise l’énergie produite par l’hydrolyse de l’ATP."
+            "correctAnswerIndex": 0,
+            "explanation": "C’est un transport actif : il consomme de l’énergie."
           }
         },
         {
@@ -761,16 +741,15 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p03_q1",
-          "type": "mcq",
-          "prompt": "Le temps de latence AB correspond au temps mis par l’influx pour :",
+          "type": "fill_words",
+          "prompt": "Le temps de ___ est le temps mis par l’influx pour atteindre la première électrode réceptrice.",
           "options": [
-            "Traverser toute la synapse",
-            "Atteindre la première électrode réceptrice",
-            "Restaurer les concentrations ioniques",
-            "Ouvrir les canaux potassium"
+            "latence",
+            "repos",
+            "réponse"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L’artéfact de stimulation marque l’instant de l’excitation ; le temps de latence est la durée qui sépare cette excitation du début du potentiel d’action."
+          "correctAnswerIndex": 0,
+          "explanation": "Il correspond au segment AB du tracé, avant le début du potentiel d’action."
         },
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p03_q2",
@@ -813,29 +792,26 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p03_q5",
-          "type": "mcq",
-          "prompt": "Le potentiel d’action correspond à :",
+          "type": "true_false",
+          "prompt": "Le potentiel d’action est une inversion momentanée de la polarité de la membrane.",
           "options": [
-            "Une disparition définitive du potentiel de repos",
-            "Une inversion momentanée de la polarité membranaire",
-            "Un potentiel toujours positif",
-            "Une absence de mouvements d’ions"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Conclusion de l’interprétation : le potentiel d’action est une inversion momentanée de la polarité."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l’intérieur devient brièvement positif, puis la membrane se repolarise."
         },
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p03_q6",
-          "type": "mcq",
-          "prompt": "La restauration du potentiel de repos est assurée par la pompe sodium-potassium qui fonctionne :",
+          "type": "fill_words",
+          "prompt": "La pompe sodium-potassium fonctionne contre le gradient de concentration, grâce à l’hydrolyse de l’___.",
           "options": [
-            "Sans aucune énergie",
-            "Grâce à l’énergie de l’hydrolyse de l’ATP, contre le gradient de concentration",
-            "Seulement dans les synapses",
-            "Uniquement au repos complet du nerf"
+            "ATP",
+            "ADN",
+            "eau"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon précise que ce transport actif utilise l’énergie produite par l’hydrolyse de l’ATP."
+          "correctAnswerIndex": 0,
+          "explanation": "C’est un transport actif : il consomme de l’énergie."
         },
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p03_relier",
@@ -891,16 +867,15 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
           "paragraphText": "• Rhéobase (ou intensité seuil ou intensité liminaire) : plus petite intensité de stimulation qui provoque une réponse.\nDans l’expérience de la leçon, elle vaut 1 volt.",
           "exercise": {
             "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p04_q1",
-            "type": "mcq",
-            "prompt": "La rhéobase est :",
+            "type": "fill_words",
+            "prompt": "La plus petite intensité qui provoque une réponse s’appelle la ___.",
             "options": [
-              "La plus grande intensité supportable",
-              "La plus petite intensité qui provoque une réponse",
-              "Une durée de stimulation",
-              "L’intensité double du seuil"
+              "rhéobase",
+              "chronaxie",
+              "latence"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Définition de la leçon, avec la valeur de 1 volt relevée sur la courbe."
+            "correctAnswerIndex": 0,
+            "explanation": "La chronaxie, elle, est une durée : celle d’une intensité égale au double de la rhéobase."
           }
         },
         {
@@ -933,16 +908,15 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
           "paragraphText": "• Chronaxie : durée d’application de l’intensité double de la rhéobase pour provoquer une réponse.\nElle vaut 0,6 milliseconde pour 2 volts, et plus elle est petite, plus le nerf est excitable.",
           "exercise": {
             "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p04_q3",
-            "type": "mcq",
-            "prompt": "La chronaxie est la durée d’application :",
+            "type": "fill_words",
+            "prompt": "La chronaxie est la durée d’application d’une intensité égale au ___ de la rhéobase.",
             "options": [
-              "De la rhéobase elle-même",
-              "D’une intensité infraliminaire",
-              "De l’intensité double de la rhéobase",
-              "D’une stimulation quelconque"
+              "double",
+              "triple",
+              "tiers"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Définition de la leçon : la chronaxie correspond au double de la rhéobase, ici 2 volts pendant 0,6 milliseconde."
+            "correctAnswerIndex": 0,
+            "explanation": "La chronaxie permet de comparer l’excitabilité des nerfs."
           }
         },
         {
@@ -996,16 +970,14 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
           "paragraphText": "La leçon indique que plus la chronaxie est petite, plus le nerf est excitable.\nLa rhéobase, le temps utile et la chronaxie sont donc les caractéristiques de l’excitabilité du tissu nerveux.",
           "exercise": {
             "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p04_q6",
-            "type": "mcq",
-            "prompt": "Un nerf dont la chronaxie est plus petite qu’un autre est :",
+            "type": "true_false",
+            "prompt": "Un nerf dont la chronaxie est plus petite qu’un autre est moins excitable.",
             "options": [
-              "Moins excitable",
-              "Inexcitable",
-              "Plus excitable",
-              "En période réfractaire définitive"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Phrase de la leçon : plus la chronaxie est petite, plus le nerf est excitable."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : il est plus excitable, car il répond plus vite."
           }
         },
         {
@@ -1044,16 +1016,15 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p04_q1",
-          "type": "mcq",
-          "prompt": "La rhéobase est :",
+          "type": "fill_words",
+          "prompt": "La plus petite intensité qui provoque une réponse s’appelle la ___.",
           "options": [
-            "La plus grande intensité supportable",
-            "La plus petite intensité qui provoque une réponse",
-            "Une durée de stimulation",
-            "L’intensité double du seuil"
+            "rhéobase",
+            "chronaxie",
+            "latence"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Définition de la leçon, avec la valeur de 1 volt relevée sur la courbe."
+          "correctAnswerIndex": 0,
+          "explanation": "La chronaxie, elle, est une durée : celle d’une intensité égale au double de la rhéobase."
         },
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p04_q2",
@@ -1070,16 +1041,15 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p04_q3",
-          "type": "mcq",
-          "prompt": "La chronaxie est la durée d’application :",
+          "type": "fill_words",
+          "prompt": "La chronaxie est la durée d’application d’une intensité égale au ___ de la rhéobase.",
           "options": [
-            "De la rhéobase elle-même",
-            "D’une intensité infraliminaire",
-            "De l’intensité double de la rhéobase",
-            "D’une stimulation quelconque"
+            "double",
+            "triple",
+            "tiers"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Définition de la leçon : la chronaxie correspond au double de la rhéobase, ici 2 volts pendant 0,6 milliseconde."
+          "correctAnswerIndex": 0,
+          "explanation": "La chronaxie permet de comparer l’excitabilité des nerfs."
         },
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p04_q4",
@@ -1109,16 +1079,14 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p04_q6",
-          "type": "mcq",
-          "prompt": "Un nerf dont la chronaxie est plus petite qu’un autre est :",
+          "type": "true_false",
+          "prompt": "Un nerf dont la chronaxie est plus petite qu’un autre est moins excitable.",
           "options": [
-            "Moins excitable",
-            "Inexcitable",
-            "Plus excitable",
-            "En période réfractaire définitive"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Phrase de la leçon : plus la chronaxie est petite, plus le nerf est excitable."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : il est plus excitable, car il répond plus vite."
         },
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p04_relier",
@@ -1174,16 +1142,14 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
           "paragraphText": "• Loi du tout ou rien : lorsque le seuil d’excitabilité est atteint, la fibre nerveuse donne toute sa réponse, d’amplitude d’emblée maximale.\nEn dessous du seuil, elle ne donne aucune réponse.",
           "exercise": {
             "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p05_q1",
-            "type": "mcq",
-            "prompt": "La loi du tout ou rien s’applique à :",
+            "type": "true_false",
+            "prompt": "La loi du tout ou rien s’applique à la fibre nerveuse isolée.",
             "options": [
-              "Au nerf entier",
-              "À la fibre nerveuse isolée",
-              "À la synapse",
-              "Au muscle entier"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Conclusion de la partie B : la fibre nerveuse obéit à la loi du tout ou rien."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le nerf entier, lui, obéit à la loi de sommation."
           }
         },
         {
@@ -1195,16 +1161,15 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
           "paragraphText": "Dans le nerf, de l’intensité seuil à l’intensité maximale, l’amplitude de la réponse augmente progressivement.\nCela montre qu’un nombre croissant de fibres nerveuses, de seuils différents, sont excitées : leurs réponses s’additionnent, c’est la sommation.",
           "exercise": {
             "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p05_q2",
-            "type": "mcq",
-            "prompt": "L’augmentation progressive de la réponse du nerf avec l’intensité s’explique par :",
+            "type": "fill_words",
+            "prompt": "La réponse d’un nerf augmente avec l’intensité, car des fibres de seuils différents sont ___ progressivement.",
             "options": [
-              "Une seule fibre qui répond de plus en plus fort",
-              "Le recrutement progressif de fibres de seuils différents, dont les réponses s’additionnent",
-              "La fatigue du nerf",
-              "L’ouverture des synapses"
+              "recrutées",
+              "détruites",
+              "fatiguées"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Interprétation de la partie B : recrutement progressif des fibres, phénomène de sommation."
+            "correctAnswerIndex": 0,
+            "explanation": "Leurs réponses s’additionnent jusqu’à ce que toutes les fibres soient excitées."
           }
         },
         {
@@ -1216,16 +1181,15 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
           "paragraphText": "• Période réfractaire absolue : période pendant laquelle, après une première réponse, le nerf ne répond pas à une deuxième stimulation efficace, même rapprochée.\nLa pompe sodium-potassium n’a pas encore restauré les concentrations ioniques et les canaux sodium sont fermés.",
           "exercise": {
             "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p05_q3",
-            "type": "mcq",
-            "prompt": "Pendant la période réfractaire absolue, le nerf :",
+            "type": "fill_words",
+            "prompt": "Pendant la période réfractaire ___, le nerf ne répond pas à une deuxième stimulation efficace.",
             "options": [
-              "Répond plus fort à la deuxième stimulation",
-              "Ne répond pas à la deuxième stimulation efficace",
-              "Répond seulement aux stimulations faibles",
-              "Produit deux potentiels d’action à la fois"
+              "absolue",
+              "relative",
+              "partielle"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Définition de la période réfractaire absolue dans la partie C."
+            "correctAnswerIndex": 0,
+            "explanation": "Pendant la période réfractaire relative, la deuxième réponse réapparaît et augmente peu à peu."
           }
         },
         {
@@ -1327,42 +1291,38 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p05_q1",
-          "type": "mcq",
-          "prompt": "La loi du tout ou rien s’applique à :",
+          "type": "true_false",
+          "prompt": "La loi du tout ou rien s’applique à la fibre nerveuse isolée.",
           "options": [
-            "Au nerf entier",
-            "À la fibre nerveuse isolée",
-            "À la synapse",
-            "Au muscle entier"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Conclusion de la partie B : la fibre nerveuse obéit à la loi du tout ou rien."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le nerf entier, lui, obéit à la loi de sommation."
         },
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p05_q2",
-          "type": "mcq",
-          "prompt": "L’augmentation progressive de la réponse du nerf avec l’intensité s’explique par :",
+          "type": "fill_words",
+          "prompt": "La réponse d’un nerf augmente avec l’intensité, car des fibres de seuils différents sont ___ progressivement.",
           "options": [
-            "Une seule fibre qui répond de plus en plus fort",
-            "Le recrutement progressif de fibres de seuils différents, dont les réponses s’additionnent",
-            "La fatigue du nerf",
-            "L’ouverture des synapses"
+            "recrutées",
+            "détruites",
+            "fatiguées"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Interprétation de la partie B : recrutement progressif des fibres, phénomène de sommation."
+          "correctAnswerIndex": 0,
+          "explanation": "Leurs réponses s’additionnent jusqu’à ce que toutes les fibres soient excitées."
         },
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p05_q3",
-          "type": "mcq",
-          "prompt": "Pendant la période réfractaire absolue, le nerf :",
+          "type": "fill_words",
+          "prompt": "Pendant la période réfractaire ___, le nerf ne répond pas à une deuxième stimulation efficace.",
           "options": [
-            "Répond plus fort à la deuxième stimulation",
-            "Ne répond pas à la deuxième stimulation efficace",
-            "Répond seulement aux stimulations faibles",
-            "Produit deux potentiels d’action à la fois"
+            "absolue",
+            "relative",
+            "partielle"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Définition de la période réfractaire absolue dans la partie C."
+          "correctAnswerIndex": 0,
+          "explanation": "Pendant la période réfractaire relative, la deuxième réponse réapparaît et augmente peu à peu."
         },
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p05_q4",
@@ -1478,16 +1438,14 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
           "paragraphText": "Sur une fibre nerveuse isolée, placée hors de l’organisme, on enregistre un potentiel d’action de part et d’autre du lieu d’excitation.\nL’influx s’y déplace donc dans les deux sens.",
           "exercise": {
             "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p06_q2",
-            "type": "mcq",
-            "prompt": "Sur une fibre nerveuse isolée excitée en un point, on enregistre un potentiel d’action :",
+            "type": "true_false",
+            "prompt": "Sur une fibre nerveuse isolée excitée en un point, l’influx ne se propage que d’un seul côté.",
             "options": [
-              "D’un seul côté seulement",
-              "De part et d’autre du lieu d’excitation",
-              "Uniquement au niveau des dendrites",
-              "Aucun enregistrement n’est possible"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Résultat et interprétation de la partie D."
+            "explanation": "Faux : sur une fibre isolée, il se propage de part et d’autre du point excité ; dans l’organisme, il va dans un seul sens."
           }
         },
         {
@@ -1499,16 +1457,15 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
           "paragraphText": "• Conduction saltatoire : propagation de la dépolarisation par sauts d’un nœud de Ranvier à un autre, dans les fibres myélinisées.\nLa gaine de myéline est un isolant interrompu au niveau des nœuds de Ranvier, où se situent les charges électriques.",
           "exercise": {
             "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p06_q3",
-            "type": "mcq",
-            "prompt": "La conduction saltatoire est le mode de conduction propre aux fibres :",
+            "type": "fill_words",
+            "prompt": "Dans les fibres myélinisées, la conduction est ___, d’un nœud de Ranvier à l’autre.",
             "options": [
-              "Amyéliniques, de proche en proche",
-              "Myélinisées, par sauts d’un nœud de Ranvier à un autre",
-              "Musculaires",
-              "Sans membrane"
+              "saltatoire",
+              "continue",
+              "chimique"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Théorie de la conduction saltatoire exposée dans la partie E."
+            "correctAnswerIndex": 0,
+            "explanation": "L’influx « saute » de nœud en nœud : la conduction est plus rapide."
           }
         },
         {
@@ -1520,16 +1477,15 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
           "paragraphText": "Les facteurs influençant la vitesse de propagation sont la nature de la fibre, son diamètre et la température.\nLa vitesse augmente avec le diamètre et avec la température, à nature et conditions égales.",
           "exercise": {
             "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p06_q4",
-            "type": "mcq",
-            "prompt": "Parmi les facteurs suivants, lequel influence la vitesse de conduction d’après la leçon ?",
+            "type": "fill_words",
+            "prompt": "La vitesse de conduction de l’influx dépend notamment du ___ de la fibre.",
             "options": [
-              "La couleur de la fibre",
-              "Le diamètre de la fibre",
-              "Le nombre de synapses seulement",
-              "La taille de l’oscilloscope"
+              "diamètre",
+              "poids",
+              "nombre de noyaux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Analyse de la partie E : nature, diamètre et température sont les trois facteurs cités."
+            "correctAnswerIndex": 0,
+            "explanation": "Plus la fibre est large, plus l’influx est rapide ; la myéline l’accélère aussi."
           }
         },
         {
@@ -1623,42 +1579,38 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p06_q2",
-          "type": "mcq",
-          "prompt": "Sur une fibre nerveuse isolée excitée en un point, on enregistre un potentiel d’action :",
+          "type": "true_false",
+          "prompt": "Sur une fibre nerveuse isolée excitée en un point, l’influx ne se propage que d’un seul côté.",
           "options": [
-            "D’un seul côté seulement",
-            "De part et d’autre du lieu d’excitation",
-            "Uniquement au niveau des dendrites",
-            "Aucun enregistrement n’est possible"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Résultat et interprétation de la partie D."
+          "explanation": "Faux : sur une fibre isolée, il se propage de part et d’autre du point excité ; dans l’organisme, il va dans un seul sens."
         },
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p06_q3",
-          "type": "mcq",
-          "prompt": "La conduction saltatoire est le mode de conduction propre aux fibres :",
+          "type": "fill_words",
+          "prompt": "Dans les fibres myélinisées, la conduction est ___, d’un nœud de Ranvier à l’autre.",
           "options": [
-            "Amyéliniques, de proche en proche",
-            "Myélinisées, par sauts d’un nœud de Ranvier à un autre",
-            "Musculaires",
-            "Sans membrane"
+            "saltatoire",
+            "continue",
+            "chimique"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Théorie de la conduction saltatoire exposée dans la partie E."
+          "correctAnswerIndex": 0,
+          "explanation": "L’influx « saute » de nœud en nœud : la conduction est plus rapide."
         },
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p06_q4",
-          "type": "mcq",
-          "prompt": "Parmi les facteurs suivants, lequel influence la vitesse de conduction d’après la leçon ?",
+          "type": "fill_words",
+          "prompt": "La vitesse de conduction de l’influx dépend notamment du ___ de la fibre.",
           "options": [
-            "La couleur de la fibre",
-            "Le diamètre de la fibre",
-            "Le nombre de synapses seulement",
-            "La taille de l’oscilloscope"
+            "diamètre",
+            "poids",
+            "nombre de noyaux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Analyse de la partie E : nature, diamètre et température sont les trois facteurs cités."
+          "correctAnswerIndex": 0,
+          "explanation": "Plus la fibre est large, plus l’influx est rapide ; la myéline l’accélère aussi."
         },
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p06_q5",
@@ -1783,16 +1735,15 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
           "paragraphText": "La transmission commence par l’arrivée de l’influx nerveux au bouton synaptique.\nElle se poursuit par l’entrée des ions calcium dans le bouton, puis la libération des neurotransmetteurs dans la fente synaptique par exocytose.",
           "exercise": {
             "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p07_q3",
-            "type": "mcq",
-            "prompt": "Juste après l’arrivée de l’influx au bouton synaptique, l’étape suivante est :",
+            "type": "fill_words",
+            "prompt": "Juste après l’arrivée de l’influx au bouton synaptique, des ions ___ entrent dans le bouton.",
             "options": [
-              "L’hydrolyse du neuromédiateur",
-              "L’entrée des ions calcium dans le bouton synaptique",
-              "La recapture du neurotransmetteur",
-              "La contraction définitive du muscle"
+              "calcium",
+              "potassium",
+              "chlorure"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Arrivée de l’influx, entrée du calcium, puis exocytose du neurotransmetteur."
+            "correctAnswerIndex": 0,
+            "explanation": "L’entrée de calcium déclenche la libération du neuromédiateur par exocytose."
           }
         },
         {
@@ -1804,16 +1755,15 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
           "paragraphText": "L’acétylcholine libérée se fixe sur son récepteur spécifique de la membrane postsynaptique.\nCela provoque l’ouverture des canaux sodium chimio-dépendants, l’entrée massive des ions sodium et la dépolarisation, d’où la naissance d’un potentiel d’action musculaire.",
           "exercise": {
             "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p07_q4",
-            "type": "mcq",
-            "prompt": "À la plaque motrice, la fixation de l’acétylcholine sur ses récepteurs provoque :",
+            "type": "fill_words",
+            "prompt": "À la plaque motrice, l’acétylcholine fixée sur ses récepteurs ouvre les canaux à ___.",
             "options": [
-              "Une sortie massive de potassium seulement",
-              "L’ouverture des canaux sodium et la dépolarisation postsynaptique",
-              "Une hyperpolarisation systématique",
-              "La destruction immédiate de la fibre musculaire"
+              "sodium",
+              "calcium",
+              "chlorure"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La fixation de l’acétylcholine ouvre les canaux sodium : la membrane musculaire se dépolarise."
+            "correctAnswerIndex": 0,
+            "explanation": "Le sodium entre et dépolarise la membrane de la fibre musculaire."
           }
         },
         {
@@ -1846,16 +1796,14 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
           "paragraphText": "Si les neurotransmetteurs ouvrent les canaux sodium et dépolarisent la membrane postsynaptique, la synapse est dite excitatrice et le potentiel obtenu est un potentiel postsynaptique excitateur.\nSi les neurotransmetteurs entraînent une sortie de potassium ou une entrée de chlorure avec hyperpolarisation, la synapse est dite inhibitrice et le potentiel est un potentiel postsynaptique inhibiteur, sans potentiel d’action.",
           "exercise": {
             "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p07_q6",
-            "type": "mcq",
-            "prompt": "Une synapse dont le médiateur provoque une hyperpolarisation postsynaptique est une synapse :",
+            "type": "true_false",
+            "prompt": "Une synapse dont le médiateur provoque une hyperpolarisation postsynaptique est une synapse inhibitrice.",
             "options": [
-              "Excitatrice, avec potentiel postsynaptique excitateur",
-              "Inhibitrice, avec potentiel postsynaptique inhibiteur",
-              "Neuro-musculaire dans tous les cas",
-              "Axo-axonique obligatoirement"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Hyperpolarisation postsynaptique : la synapse est inhibitrice, elle donne un PPSI."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : elle produit un potentiel postsynaptique inhibiteur (PPSI)."
           }
         },
         {
@@ -1920,29 +1868,27 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p07_q3",
-          "type": "mcq",
-          "prompt": "Juste après l’arrivée de l’influx au bouton synaptique, l’étape suivante est :",
+          "type": "fill_words",
+          "prompt": "Juste après l’arrivée de l’influx au bouton synaptique, des ions ___ entrent dans le bouton.",
           "options": [
-            "L’hydrolyse du neuromédiateur",
-            "L’entrée des ions calcium dans le bouton synaptique",
-            "La recapture du neurotransmetteur",
-            "La contraction définitive du muscle"
+            "calcium",
+            "potassium",
+            "chlorure"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Arrivée de l’influx, entrée du calcium, puis exocytose du neurotransmetteur."
+          "correctAnswerIndex": 0,
+          "explanation": "L’entrée de calcium déclenche la libération du neuromédiateur par exocytose."
         },
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p07_q4",
-          "type": "mcq",
-          "prompt": "À la plaque motrice, la fixation de l’acétylcholine sur ses récepteurs provoque :",
+          "type": "fill_words",
+          "prompt": "À la plaque motrice, l’acétylcholine fixée sur ses récepteurs ouvre les canaux à ___.",
           "options": [
-            "Une sortie massive de potassium seulement",
-            "L’ouverture des canaux sodium et la dépolarisation postsynaptique",
-            "Une hyperpolarisation systématique",
-            "La destruction immédiate de la fibre musculaire"
+            "sodium",
+            "calcium",
+            "chlorure"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La fixation de l’acétylcholine ouvre les canaux sodium : la membrane musculaire se dépolarise."
+          "correctAnswerIndex": 0,
+          "explanation": "Le sodium entre et dépolarise la membrane de la fibre musculaire."
         },
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p07_q5",
@@ -1959,16 +1905,14 @@ export const SVT_TLE_D_L02_FONCTIONNEMENT_TISSU_NERVEUX: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p07_q6",
-          "type": "mcq",
-          "prompt": "Une synapse dont le médiateur provoque une hyperpolarisation postsynaptique est une synapse :",
+          "type": "true_false",
+          "prompt": "Une synapse dont le médiateur provoque une hyperpolarisation postsynaptique est une synapse inhibitrice.",
           "options": [
-            "Excitatrice, avec potentiel postsynaptique excitateur",
-            "Inhibitrice, avec potentiel postsynaptique inhibiteur",
-            "Neuro-musculaire dans tous les cas",
-            "Axo-axonique obligatoirement"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Hyperpolarisation postsynaptique : la synapse est inhibitrice, elle donne un PPSI."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : elle produit un potentiel postsynaptique inhibiteur (PPSI)."
         },
         {
           "id": "terminale_d_svt_l02_fonctionnement_tissu_nerveux_p07_relier",

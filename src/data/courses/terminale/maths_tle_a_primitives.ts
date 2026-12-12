@@ -70,16 +70,11 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           "paragraphText": "Pour $f(x) = 2x + 5$, la fonction $G(x) = x^2 + 5x - 7$ a pour dérivée $G'(x) = 2x + 5$.\nOn obtient exactement $f(x)$ : $G$ est donc une primitive de $f$ sur $\\mathbb{R}$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p01_q2",
-            "type": "mcq",
-            "prompt": "La dérivée de $G(x) = x^2 + 5x - 7$ est :",
-            "options": [
-              "$2x$",
-              "$2x + 5 - 7$",
-              "$x + 5$",
-              "$2x + 5$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "La dérivée de $x^2$ est $2x$, celle de $5x$ est $5$ et celle de la constante $-7$ est $0$ : $G'(x) = 2x + 5 = f(x)$."
+            "type": "fill_words",
+            "prompt": "La dérivée de $G(x) = x^2 + 5x - 7$ est ___.",
+            "options": ["$2x + 5$","$2x$","$x + 5$","$2x - 2$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$(x^2)' = 2x$, $(5x)' = 5$ et la constante $-7$ a une dérivée nulle."
           }
         },
         {
@@ -91,16 +86,11 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           "paragraphText": "Si $F$ est une primitive de $f$ sur $I$, alors toute primitive de $f$ sur $I$ est de la forme $x \\mapsto F(x) + c$, où $c \\in \\mathbb{R}$.\nC'est pour cela que $G(x) = x^2 + 5x - 7$ et $H(x) = x^2 + 5x$ sont toutes les deux des primitives de la même fonction $f$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p01_q3",
-            "type": "mcq",
-            "prompt": "Si $F$ est une primitive de $f$ sur $I$, les autres primitives de $f$ sont de la forme :",
-            "options": [
-              "$x \\mapsto F(x) \\times c$",
-              "$x \\mapsto c \\times x + F(0)$",
-              "$x \\mapsto F(x + c)$",
-              "$x \\mapsto F(x) + c$, avec $c \\in \\mathbb{R}$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Deux primitives d'une même fonction sur un intervalle diffèrent d'une constante réelle $c$."
+            "type": "fill_words",
+            "prompt": "Si $F$ est une primitive de $f$ sur $I$, les autres primitives de $f$ sont les fonctions $x \\mapsto$ ___, avec $c \\in \\mathbb{R}$.",
+            "options": ["$F(x) + c$","$c \\times F(x)$","$F(x + c)$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Deux primitives d'une même fonction diffèrent d'une constante."
           }
         },
         {
@@ -154,16 +144,11 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           "paragraphText": "Piège : $P(x) = x^2 + 5x + x^3$ ressemble aux bonnes réponses, mais $P'(x) = 2x + 5 + 3x^2$.\nLe terme $3x^2$ en trop fait que $P'(x) \\neq f(x)$ : $P$ n'est pas une primitive de $f$. De même, $F(x) = x^2$ donne $F'(x) = 2x \\neq f(x)$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p01_q6",
-            "type": "mcq",
-            "prompt": "Pourquoi $P(x) = x^2 + 5x + x^3$ n'est-elle pas une primitive de $f(x) = 2x + 5$ ?",
-            "options": [
-              "Parce que $P$ n'est pas dérivable sur $\\mathbb{R}$",
-              "Parce que $P(0) \\neq 0$",
-              "Parce que $P'(x) = 2x + 5 + 3x^2 \\neq f(x)$",
-              "Parce que $f$ n'a pas de primitive"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le terme $x^3$ produit $3x^2$ à la dérivation : la dérivée de $P$ dépasse $f$ et $P$ n'est pas une primitive."
+            "type": "true_false",
+            "prompt": "$P(x) = x^2 + 5x + x^3$ n'est pas une primitive de $f(x) = 2x + 5$, car $P'(x) = 2x + 5 + 3x^2$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $P'(x) \\neq f(x)$ à cause du terme $3x^2$."
           }
         },
         {
@@ -215,29 +200,19 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p01_q2",
-          "type": "mcq",
-          "prompt": "La dérivée de $G(x) = x^2 + 5x - 7$ est :",
-          "options": [
-            "$2x$",
-            "$2x + 5 - 7$",
-            "$x + 5$",
-            "$2x + 5$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "La dérivée de $x^2$ est $2x$, celle de $5x$ est $5$ et celle de la constante $-7$ est $0$ : $G'(x) = 2x + 5 = f(x)$."
+          "type": "fill_words",
+          "prompt": "La dérivée de $G(x) = x^2 + 5x - 7$ est ___.",
+          "options": ["$2x + 5$","$2x$","$x + 5$","$2x - 2$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$(x^2)' = 2x$, $(5x)' = 5$ et la constante $-7$ a une dérivée nulle."
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p01_q3",
-          "type": "mcq",
-          "prompt": "Si $F$ est une primitive de $f$ sur $I$, les autres primitives de $f$ sont de la forme :",
-          "options": [
-            "$x \\mapsto F(x) \\times c$",
-            "$x \\mapsto c \\times x + F(0)$",
-            "$x \\mapsto F(x + c)$",
-            "$x \\mapsto F(x) + c$, avec $c \\in \\mathbb{R}$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Deux primitives d'une même fonction sur un intervalle diffèrent d'une constante réelle $c$."
+          "type": "fill_words",
+          "prompt": "Si $F$ est une primitive de $f$ sur $I$, les autres primitives de $f$ sont les fonctions $x \\mapsto$ ___, avec $c \\in \\mathbb{R}$.",
+          "options": ["$F(x) + c$","$c \\times F(x)$","$F(x + c)$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Deux primitives d'une même fonction diffèrent d'une constante."
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p01_q4",
@@ -267,16 +242,11 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p01_q6",
-          "type": "mcq",
-          "prompt": "Pourquoi $P(x) = x^2 + 5x + x^3$ n'est-elle pas une primitive de $f(x) = 2x + 5$ ?",
-          "options": [
-            "Parce que $P$ n'est pas dérivable sur $\\mathbb{R}$",
-            "Parce que $P(0) \\neq 0$",
-            "Parce que $P'(x) = 2x + 5 + 3x^2 \\neq f(x)$",
-            "Parce que $f$ n'a pas de primitive"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le terme $x^3$ produit $3x^2$ à la dérivation : la dérivée de $P$ dépasse $f$ et $P$ n'est pas une primitive."
+          "type": "true_false",
+          "prompt": "$P(x) = x^2 + 5x + x^3$ n'est pas une primitive de $f(x) = 2x + 5$, car $P'(x) = 2x + 5 + 3x^2$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $P'(x) \\neq f(x)$ à cause du terme $3x^2$."
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p01_relier",
@@ -337,16 +307,11 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           "paragraphText": "• Propriété : pour $x_0 \\in I$ et $y_0 \\in \\mathbb{R}$ donnés, il existe une primitive de $f$ et une seule qui prend la valeur $y_0$ en $x_0$.\nLa condition initiale lève l'indétermination de la constante.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p02_q1",
-            "type": "mcq",
-            "prompt": "Soit $f$ une fonction admettant des primitives sur un intervalle $I$, $x_0$ un élément de $I$ et $y_0$ un réel. Combien existe-t-il de primitives de $f$ prenant la valeur $y_0$ en $x_0$ ?",
-            "options": [
-              "Une seule",
-              "Aucune",
-              "Deux",
-              "Une infinité"
-            ],
+            "type": "fill_words",
+            "prompt": "$f$ admet des primitives sur $I$, $x_0 \\in I$ et $y_0$ est un réel. Le nombre de primitives de $f$ qui prennent la valeur $y_0$ en $x_0$ est ___.",
+            "options": ["$1$","$0$","$2$"],
             "correctAnswerIndex": 0,
-            "explanation": "Il en existe une et une seule : la condition fixe entièrement la constante $c$."
+            "explanation": "La condition $F(x_0) = y_0$ fixe la constante : il y en a une et une seule."
           }
         },
         {
@@ -379,16 +344,11 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           "paragraphText": "On impose la condition $H(-1) = 5$ dans $H(x) = x^2 - x + c$.\nOn obtient $(-1)^2 - (-1) + c = 5$, c'est-à-dire $2 + c = 5$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p02_q3",
-            "type": "mcq",
-            "prompt": "La condition $H(-1) = 5$ donne pour $c$ :",
-            "options": [
-              "$c = 5$",
-              "$c = 2$",
-              "$c = 3$",
-              "$c = -3$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "On calcule $H(-1) = 1 + 1 + c = 2 + c$ ; l'égalité $2 + c = 5$ donne $c = 3$."
+            "type": "fill_words",
+            "prompt": "Les primitives de $g$ s'écrivent $H(x) = x^2 - x + c$. La condition $H(-1) = 5$ donne $c$ = ___.",
+            "options": ["$3$","$5$","$2$","$-3$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$H(-1) = 1 + 1 + c = 2 + c = 5$, donc $c = 3$."
           }
         },
         {
@@ -421,16 +381,11 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           "paragraphText": "Sans condition initiale, chaque valeur réelle de $c$ donne une primitive différente de la même fonction.\nUne fonction qui admet une primitive en admet donc une infinité.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p02_q5",
-            "type": "mcq",
-            "prompt": "Sans condition initiale, une fonction admet :",
-            "options": [
-              "Une seule primitive",
-              "Exactement deux primitives",
-              "Une infinité de primitives",
-              "Aucune primitive en général"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "La forme $F(x) + c$, avec $c$ réel quelconque, donne une infinité de primitives."
+            "type": "true_false",
+            "prompt": "Sans condition initiale, une fonction continue sur un intervalle admet une seule primitive.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle en admet une infinité, qui diffèrent d'une constante."
           }
         },
         {
@@ -490,16 +445,11 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p02_q1",
-          "type": "mcq",
-          "prompt": "Soit $f$ une fonction admettant des primitives sur un intervalle $I$, $x_0$ un élément de $I$ et $y_0$ un réel. Combien existe-t-il de primitives de $f$ prenant la valeur $y_0$ en $x_0$ ?",
-          "options": [
-            "Une seule",
-            "Aucune",
-            "Deux",
-            "Une infinité"
-          ],
+          "type": "fill_words",
+          "prompt": "$f$ admet des primitives sur $I$, $x_0 \\in I$ et $y_0$ est un réel. Le nombre de primitives de $f$ qui prennent la valeur $y_0$ en $x_0$ est ___.",
+          "options": ["$1$","$0$","$2$"],
           "correctAnswerIndex": 0,
-          "explanation": "Il en existe une et une seule : la condition fixe entièrement la constante $c$."
+          "explanation": "La condition $F(x_0) = y_0$ fixe la constante : il y en a une et une seule."
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p02_q2",
@@ -516,16 +466,11 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p02_q3",
-          "type": "mcq",
-          "prompt": "La condition $H(-1) = 5$ donne pour $c$ :",
-          "options": [
-            "$c = 5$",
-            "$c = 2$",
-            "$c = 3$",
-            "$c = -3$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "On calcule $H(-1) = 1 + 1 + c = 2 + c$ ; l'égalité $2 + c = 5$ donne $c = 3$."
+          "type": "fill_words",
+          "prompt": "Les primitives de $g$ s'écrivent $H(x) = x^2 - x + c$. La condition $H(-1) = 5$ donne $c$ = ___.",
+          "options": ["$3$","$5$","$2$","$-3$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$H(-1) = 1 + 1 + c = 2 + c = 5$, donc $c = 3$."
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p02_q4",
@@ -542,16 +487,11 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p02_q5",
-          "type": "mcq",
-          "prompt": "Sans condition initiale, une fonction admet :",
-          "options": [
-            "Une seule primitive",
-            "Exactement deux primitives",
-            "Une infinité de primitives",
-            "Aucune primitive en général"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "La forme $F(x) + c$, avec $c$ réel quelconque, donne une infinité de primitives."
+          "type": "true_false",
+          "prompt": "Sans condition initiale, une fonction continue sur un intervalle admet une seule primitive.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle en admet une infinité, qui diffèrent d'une constante."
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p02_q6",
@@ -637,16 +577,11 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           "paragraphText": "• La fonction constante $x \\mapsto a$ (avec $a \\in \\mathbb{R}$) a pour primitives $x \\mapsto ax + c$ sur $\\mathbb{R}$.\nEn dérivant $ax + c$, on retrouve bien la constante $a$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p03_q1",
-            "type": "mcq",
-            "prompt": "Les primitives sur $\\mathbb{R}$ de la fonction constante $x \\mapsto a$ sont :",
-            "options": [
-              "$x \\mapsto ax + c$",
-              "$x \\mapsto a + c$",
-              "$x \\mapsto \\frac{a}{x} + c$",
-              "$x \\mapsto a^x + c$"
-            ],
+            "type": "fill_words",
+            "prompt": "Les primitives sur $\\mathbb{R}$ de la fonction constante $x \\mapsto a$ sont les fonctions $x \\mapsto$ ___ $+ c$.",
+            "options": ["$ax$","$a$","$\\frac{a}{x}$","$a^x$"],
             "correctAnswerIndex": 0,
-            "explanation": "La dérivée de $ax + c$ est $a$ : les primitives de la constante $a$ sont $x \\mapsto ax + c$."
+            "explanation": "$(ax)' = a$."
           }
         },
         {
@@ -721,16 +656,11 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           "paragraphText": "Piège : la formule $\\frac{x^{r+1}}{r+1}$ exige $r \\neq -1$, car pour $r = -1$ le dénominateur $r + 1$ vaudrait $0$.\nOn exclut donc $r = -1$, de même qu'on exclut $n = 1$ pour la formule en $\\frac{1}{x^n}$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p03_q5",
-            "type": "mcq",
-            "prompt": "Pourquoi la formule des primitives de $x^r$ exclut-elle $r = -1$ ?",
-            "options": [
-              "Parce que $r + 1$ vaudrait $0$, ce qui rend la fraction impossible",
-              "Parce que $x^{-1}$ n'est pas définie en $1$",
-              "Parce que $r$ doit être entier",
-              "Parce que la constante $c$ serait nulle"
-            ],
+            "type": "true_false",
+            "prompt": "La formule des primitives de $x^r$ exclut $r = -1$, car $r + 1$ vaudrait alors $0$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "Pour $r = -1$, on diviserait par $r + 1 = 0$ : la formule ne s'applique pas."
+            "explanation": "Vrai : on ne peut pas diviser par $r + 1 = 0$ ; pour $\\frac{1}{x}$, la primitive est $\\ln x$."
           }
         },
         {
@@ -742,16 +672,11 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           "paragraphText": "Exemple : sur $]0 ; +\\infty[$, la fonction $x \\mapsto x^2$ a pour primitives $x \\mapsto \\frac{1}{3} x^3 + c$.\nLa fonction constante $x \\mapsto -3$ a, elle, pour primitives $x \\mapsto -3x + c$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p03_q6",
-            "type": "mcq",
-            "prompt": "Les primitives sur $]0 ; +\\infty[$ de $f(x) = x^2$ sont :",
-            "options": [
-              "$x \\mapsto 2x + c$",
-              "$x \\mapsto \\frac{1}{2} x^2 + c$",
-              "$x \\mapsto x^3 + c$",
-              "$x \\mapsto \\frac{1}{3} x^3 + c$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Avec $n = 2$ : $\\frac{x^{2+1}}{2+1} + c = \\frac{1}{3} x^3 + c$."
+            "type": "fill_words",
+            "prompt": "Les primitives sur $]0 ; +\\infty[$ de $f(x) = x^2$ sont les fonctions $x \\mapsto$ ___ $+ c$.",
+            "options": ["$\\frac{1}{3} x^3$","$2x$","$\\frac{1}{2} x^2$","$x^3$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\left(\\frac{1}{3} x^3\\right)' = x^2$."
           }
         },
         {
@@ -790,16 +715,11 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p03_q1",
-          "type": "mcq",
-          "prompt": "Les primitives sur $\\mathbb{R}$ de la fonction constante $x \\mapsto a$ sont :",
-          "options": [
-            "$x \\mapsto ax + c$",
-            "$x \\mapsto a + c$",
-            "$x \\mapsto \\frac{a}{x} + c$",
-            "$x \\mapsto a^x + c$"
-          ],
+          "type": "fill_words",
+          "prompt": "Les primitives sur $\\mathbb{R}$ de la fonction constante $x \\mapsto a$ sont les fonctions $x \\mapsto$ ___ $+ c$.",
+          "options": ["$ax$","$a$","$\\frac{a}{x}$","$a^x$"],
           "correctAnswerIndex": 0,
-          "explanation": "La dérivée de $ax + c$ est $a$ : les primitives de la constante $a$ sont $x \\mapsto ax + c$."
+          "explanation": "$(ax)' = a$."
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p03_q2",
@@ -842,29 +762,19 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p03_q5",
-          "type": "mcq",
-          "prompt": "Pourquoi la formule des primitives de $x^r$ exclut-elle $r = -1$ ?",
-          "options": [
-            "Parce que $r + 1$ vaudrait $0$, ce qui rend la fraction impossible",
-            "Parce que $x^{-1}$ n'est pas définie en $1$",
-            "Parce que $r$ doit être entier",
-            "Parce que la constante $c$ serait nulle"
-          ],
+          "type": "true_false",
+          "prompt": "La formule des primitives de $x^r$ exclut $r = -1$, car $r + 1$ vaudrait alors $0$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Pour $r = -1$, on diviserait par $r + 1 = 0$ : la formule ne s'applique pas."
+          "explanation": "Vrai : on ne peut pas diviser par $r + 1 = 0$ ; pour $\\frac{1}{x}$, la primitive est $\\ln x$."
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p03_q6",
-          "type": "mcq",
-          "prompt": "Les primitives sur $]0 ; +\\infty[$ de $f(x) = x^2$ sont :",
-          "options": [
-            "$x \\mapsto 2x + c$",
-            "$x \\mapsto \\frac{1}{2} x^2 + c$",
-            "$x \\mapsto x^3 + c$",
-            "$x \\mapsto \\frac{1}{3} x^3 + c$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Avec $n = 2$ : $\\frac{x^{2+1}}{2+1} + c = \\frac{1}{3} x^3 + c$."
+          "type": "fill_words",
+          "prompt": "Les primitives sur $]0 ; +\\infty[$ de $f(x) = x^2$ sont les fonctions $x \\mapsto$ ___ $+ c$.",
+          "options": ["$\\frac{1}{3} x^3$","$2x$","$\\frac{1}{2} x^2$","$x^3$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\left(\\frac{1}{3} x^3\\right)' = x^2$."
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p03_relier",
@@ -929,16 +839,11 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           "paragraphText": "• Propriété : si $U$ et $V$ sont des primitives respectives de $u$ et de $v$ sur un intervalle $K$, alors $U + V$ est une primitive sur $K$ de $u + v$.\nOn primitive donc une somme terme à terme.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p04_q1",
-            "type": "mcq",
-            "prompt": "Si $U$ est une primitive de $u$ et $V$ une primitive de $v$ sur $K$, une primitive de $u + v$ est :",
-            "options": [
-              "$U + V$",
-              "$U \\times V$",
-              "$U - V$",
-              "$V - U$"
-            ],
+            "type": "fill_words",
+            "prompt": "Si $U$ est une primitive de $u$ et $V$ une primitive de $v$ sur $K$, une primitive de $u + v$ est ___.",
+            "options": ["$U + V$","$U \\times V$","$U - V$"],
             "correctAnswerIndex": 0,
-            "explanation": "La propriété de la leçon : la primitive d'une somme est la somme des primitives, $U + V$."
+            "explanation": "$(U + V)' = u + v$."
           }
         },
         {
@@ -950,16 +855,11 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           "paragraphText": "On primitive chaque terme : $x^4$ donne $\\frac{x^5}{5}$ et $x^3$ donne $\\frac{x^4}{4}$.\nLa somme de ces deux primitives est une primitive de la somme.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p04_q2",
-            "type": "mcq",
-            "prompt": "Une primitive sur $\\mathbb{R}$ de $f(x) = x^4 + x^3$ est :",
-            "options": [
-              "$x \\mapsto 4 x^3 + 3 x^2$",
-              "$x \\mapsto \\frac{x^5}{5} \\times \\frac{x^4}{4}$",
-              "$x \\mapsto \\frac{x^4}{4} + \\frac{x^3}{3}$",
-              "$x \\mapsto \\frac{x^5}{5} + \\frac{x^4}{4}$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Terme à terme : $\\frac{x^5}{5}$ pour $x^4$ et $\\frac{x^4}{4}$ pour $x^3$, puis on additionne."
+            "type": "true_false",
+            "prompt": "Une primitive sur $\\mathbb{R}$ de $f(x) = x^4 + x^3$ est $x \\mapsto 4x^3 + 3x^2$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : $4x^3 + 3x^2$ est la dérivée de $f$ ; une primitive est $\\frac{x^5}{5} + \\frac{x^4}{4}$."
           }
         },
         {
@@ -971,16 +871,11 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           "paragraphText": "Propriété : si $U$ est une primitive de $u$ sur $K$, alors pour tout réel $a$, la fonction $aU$ est une primitive sur $K$ de la fonction $a u$.\nLa constante multiplicative se reporte telle quelle sur la primitive.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p04_q3",
-            "type": "mcq",
-            "prompt": "Si $U$ est une primitive de $u$ sur $K$ et $a \\in \\mathbb{R}$, une primitive de $a u$ est :",
-            "options": [
-              "$U + a$",
-              "$\\frac{U}{a}$",
-              "$aU$",
-              "$U(a x)$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "La propriété de la leçon : $aU$ est une primitive de $a u$."
+            "type": "fill_words",
+            "prompt": "Si $U$ est une primitive de $u$ sur $K$ et $a \\in \\mathbb{R}$, une primitive de $a u$ est ___.",
+            "options": ["$aU$","$U + a$","$\\frac{U}{a}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$(aU)' = aU' = au$."
           }
         },
         {
@@ -1082,42 +977,27 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p04_q1",
-          "type": "mcq",
-          "prompt": "Si $U$ est une primitive de $u$ et $V$ une primitive de $v$ sur $K$, une primitive de $u + v$ est :",
-          "options": [
-            "$U + V$",
-            "$U \\times V$",
-            "$U - V$",
-            "$V - U$"
-          ],
+          "type": "fill_words",
+          "prompt": "Si $U$ est une primitive de $u$ et $V$ une primitive de $v$ sur $K$, une primitive de $u + v$ est ___.",
+          "options": ["$U + V$","$U \\times V$","$U - V$"],
           "correctAnswerIndex": 0,
-          "explanation": "La propriété de la leçon : la primitive d'une somme est la somme des primitives, $U + V$."
+          "explanation": "$(U + V)' = u + v$."
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p04_q2",
-          "type": "mcq",
-          "prompt": "Une primitive sur $\\mathbb{R}$ de $f(x) = x^4 + x^3$ est :",
-          "options": [
-            "$x \\mapsto 4 x^3 + 3 x^2$",
-            "$x \\mapsto \\frac{x^5}{5} \\times \\frac{x^4}{4}$",
-            "$x \\mapsto \\frac{x^4}{4} + \\frac{x^3}{3}$",
-            "$x \\mapsto \\frac{x^5}{5} + \\frac{x^4}{4}$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Terme à terme : $\\frac{x^5}{5}$ pour $x^4$ et $\\frac{x^4}{4}$ pour $x^3$, puis on additionne."
+          "type": "true_false",
+          "prompt": "Une primitive sur $\\mathbb{R}$ de $f(x) = x^4 + x^3$ est $x \\mapsto 4x^3 + 3x^2$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : $4x^3 + 3x^2$ est la dérivée de $f$ ; une primitive est $\\frac{x^5}{5} + \\frac{x^4}{4}$."
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p04_q3",
-          "type": "mcq",
-          "prompt": "Si $U$ est une primitive de $u$ sur $K$ et $a \\in \\mathbb{R}$, une primitive de $a u$ est :",
-          "options": [
-            "$U + a$",
-            "$\\frac{U}{a}$",
-            "$aU$",
-            "$U(a x)$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "La propriété de la leçon : $aU$ est une primitive de $a u$."
+          "type": "fill_words",
+          "prompt": "Si $U$ est une primitive de $u$ sur $K$ et $a \\in \\mathbb{R}$, une primitive de $a u$ est ___.",
+          "options": ["$aU$","$U + a$","$\\frac{U}{a}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$(aU)' = aU' = au$."
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p04_q4",
@@ -1242,16 +1122,11 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           "paragraphText": "Propriété : pour $m \\in \\mathbb{Q} \\setminus \\{-1\\}$ et $u$ dérivable et strictement positive sur $K$, une primitive de $u' u^m$ est $\\frac{u^{m+1}}{m+1}$.\nOn augmente l'exposant de $1$ et on divise par le nouvel exposant, comme pour les puissances ordinaires.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p05_q2",
-            "type": "mcq",
-            "prompt": "Une primitive de $u' u^m$ (avec $m \\neq -1$) est :",
-            "options": [
-              "$\\frac{u^{m+1}}{m+1}$",
-              "$\\frac{u^m}{m}$",
-              "$m u^{m-1}$",
-              "$\\frac{u^{m-1}}{m-1}$"
-            ],
+            "type": "fill_words",
+            "prompt": "Une primitive de $u' u^m$ (avec $m \\neq -1$) est ___.",
+            "options": ["$\\frac{u^{m+1}}{m+1}$","$\\frac{u^m}{m}$","$m u^{m-1}$"],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la propriété de la leçon pour la forme $u' u^m$."
+            "explanation": "$\\left(\\frac{u^{m+1}}{m+1}\\right)' = u' u^m$."
           }
         },
         {
@@ -1263,16 +1138,11 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           "paragraphText": "Avec $u(x) = x^2 + 1$ et $m = 8$, la formule donne $\\frac{u^9}{9}$.\nOn remplace $u$ par son expression pour obtenir la primitive cherchée.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p05_q3",
-            "type": "mcq",
-            "prompt": "Une primitive sur $\\mathbb{R}$ de $f(x) = 2x (x^2 + 1)^8$ est :",
-            "options": [
-              "$x \\mapsto \\frac{(x^2 + 1)^8}{8}$",
-              "$x \\mapsto 9 (x^2 + 1)^9$",
-              "$x \\mapsto \\frac{(x^2 + 1)^9}{9}$",
-              "$x \\mapsto \\frac{(x^2 + 1)^9}{8}$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "La formule $\\frac{u^{m+1}}{m+1}$ avec $m = 8$ donne $\\frac{(x^2 + 1)^9}{9}$."
+            "type": "true_false",
+            "prompt": "Une primitive sur $\\mathbb{R}$ de $f(x) = 2x (x^2 + 1)^8$ est $x \\mapsto \\frac{(x^2 + 1)^9}{9}$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : avec $u = x^2 + 1$ et $u' = 2x$, une primitive de $u' u^8$ est $\\frac{u^9}{9}$."
           }
         },
         {
@@ -1284,16 +1154,11 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           "paragraphText": "• Si $u$ est dérivable et ne s'annule pas sur $K$, la fonction $x \\mapsto \\frac{u'(x)}{u(x)}$ admet pour primitive $x \\mapsto \\ln(u(x))$ là où $u$ est strictement positive.\nCas de base : $\\frac{1}{x}$ sur $]0 ; +\\infty[$, où $u(x) = x$ et $u'(x) = 1$, a pour primitives $x \\mapsto \\ln x + c$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p05_q4",
-            "type": "mcq",
-            "prompt": "Les primitives sur $]0 ; +\\infty[$ de $f(x) = \\frac{1}{x}$ sont :",
-            "options": [
-              "$x \\mapsto -\\frac{1}{x^2} + c$",
-              "$x \\mapsto \\ln x + c$",
-              "$x \\mapsto \\frac{1}{x} + c$",
-              "$x \\mapsto e^x + c$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "$f$ est de la forme $\\frac{u'}{u}$ avec $u(x) = x$, d'où $x \\mapsto \\ln x + c$."
+            "type": "fill_words",
+            "prompt": "Les primitives sur $]0 ; +\\infty[$ de $f(x) = \\frac{1}{x}$ sont les fonctions $x \\mapsto$ ___ $+ c$.",
+            "options": ["$\\ln x$","$-\\frac{1}{x^2}$","$\\frac{1}{x}$","$e^x$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$(\\ln x)' = \\frac{1}{x}$ sur $]0 ; +\\infty[$."
           }
         },
         {
@@ -1387,42 +1252,27 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p05_q2",
-          "type": "mcq",
-          "prompt": "Une primitive de $u' u^m$ (avec $m \\neq -1$) est :",
-          "options": [
-            "$\\frac{u^{m+1}}{m+1}$",
-            "$\\frac{u^m}{m}$",
-            "$m u^{m-1}$",
-            "$\\frac{u^{m-1}}{m-1}$"
-          ],
+          "type": "fill_words",
+          "prompt": "Une primitive de $u' u^m$ (avec $m \\neq -1$) est ___.",
+          "options": ["$\\frac{u^{m+1}}{m+1}$","$\\frac{u^m}{m}$","$m u^{m-1}$"],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la propriété de la leçon pour la forme $u' u^m$."
+          "explanation": "$\\left(\\frac{u^{m+1}}{m+1}\\right)' = u' u^m$."
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p05_q3",
-          "type": "mcq",
-          "prompt": "Une primitive sur $\\mathbb{R}$ de $f(x) = 2x (x^2 + 1)^8$ est :",
-          "options": [
-            "$x \\mapsto \\frac{(x^2 + 1)^8}{8}$",
-            "$x \\mapsto 9 (x^2 + 1)^9$",
-            "$x \\mapsto \\frac{(x^2 + 1)^9}{9}$",
-            "$x \\mapsto \\frac{(x^2 + 1)^9}{8}$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "La formule $\\frac{u^{m+1}}{m+1}$ avec $m = 8$ donne $\\frac{(x^2 + 1)^9}{9}$."
+          "type": "true_false",
+          "prompt": "Une primitive sur $\\mathbb{R}$ de $f(x) = 2x (x^2 + 1)^8$ est $x \\mapsto \\frac{(x^2 + 1)^9}{9}$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : avec $u = x^2 + 1$ et $u' = 2x$, une primitive de $u' u^8$ est $\\frac{u^9}{9}$."
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p05_q4",
-          "type": "mcq",
-          "prompt": "Les primitives sur $]0 ; +\\infty[$ de $f(x) = \\frac{1}{x}$ sont :",
-          "options": [
-            "$x \\mapsto -\\frac{1}{x^2} + c$",
-            "$x \\mapsto \\ln x + c$",
-            "$x \\mapsto \\frac{1}{x} + c$",
-            "$x \\mapsto e^x + c$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "$f$ est de la forme $\\frac{u'}{u}$ avec $u(x) = x$, d'où $x \\mapsto \\ln x + c$."
+          "type": "fill_words",
+          "prompt": "Les primitives sur $]0 ; +\\infty[$ de $f(x) = \\frac{1}{x}$ sont les fonctions $x \\mapsto$ ___ $+ c$.",
+          "options": ["$\\ln x$","$-\\frac{1}{x^2}$","$\\frac{1}{x}$","$e^x$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$(\\ln x)' = \\frac{1}{x}$ sur $]0 ; +\\infty[$."
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p05_q5",
@@ -1509,16 +1359,11 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           "paragraphText": "• La forme $u' e^u$ associe une exponentielle $e^{u(x)}$ et, comme facteur devant elle, la dérivée $u'(x)$ de l'exposant.\nIdentifier d'abord ce qui est dans l'exposant : c'est la fonction $u$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p06_q1",
-            "type": "mcq",
-            "prompt": "Dans $f(x) = (2x + 3) e^{x^2 + 3x - 1}$, la fonction $u$ est :",
-            "options": [
-              "$u(x) = 2x + 3$",
-              "$u(x) = e^{x^2 + 3x - 1}$",
-              "$u(x) = x^2 + 3x - 1$",
-              "$u(x) = x^2 + 3x$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "La fonction $u$ est ce qui figure dans l'exposant : $u(x) = x^2 + 3x - 1$, et son dérivée $2x + 3$ est le facteur devant."
+            "type": "fill_words",
+            "prompt": "On écrit $f(x) = (2x + 3) e^{x^2 + 3x - 1}$ sous la forme $u' e^u$ avec $u(x)$ = ___.",
+            "options": ["$x^2 + 3x - 1$","$2x + 3$","$x^2 + 3x$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$u$ est l'exposant ; sa dérivée $2x + 3$ est bien le facteur devant."
           }
         },
         {
@@ -1572,16 +1417,11 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           "paragraphText": "Pour $f(x) = 4 e^{4x + 5}$, on prend $u(x) = 4x + 5$, dont la dérivée est $u'(x) = 4$.\nLe facteur $4$ devant l'exponentielle est donc exactement $u'$ : la forme $u' e^u$ est complète.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p06_q4",
-            "type": "mcq",
-            "prompt": "Les primitives sur $\\mathbb{R}$ de $f(x) = 4 e^{4x + 5}$ sont :",
-            "options": [
-              "$x \\mapsto 4 e^{4x + 5} + c$",
-              "$x \\mapsto \\frac{1}{4} e^{4x + 5} + c$",
-              "$x \\mapsto e^{4x + 5} + c$",
-              "$x \\mapsto e^{4x} + c$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Comme le facteur $4$ est $u'$, une primitive est $e^{4x + 5}$, d'où $x \\mapsto e^{4x + 5} + c$."
+            "type": "true_false",
+            "prompt": "Les primitives sur $\\mathbb{R}$ de $f(x) = 4 e^{4x + 5}$ sont les fonctions $x \\mapsto \\frac{1}{4} e^{4x + 5} + c$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : $f = u' e^u$ avec $u = 4x + 5$, donc les primitives sont $x \\mapsto e^{4x + 5} + c$."
           }
         },
         {
@@ -1593,16 +1433,11 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           "paragraphText": "Piège : écrire $e^{u(x)}$ sans vérifier le facteur conduirait à des erreurs dès que le facteur diffère de $u'$.\nIci, pour $u(x) = x^2 + 3x - 1$, il faut retrouver exactement $u'(x) = 2x + 3$ devant l'exponentielle.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p06_q5",
-            "type": "mcq",
-            "prompt": "Pour $u(x) = x^2 + 3x - 1$, la dérivée $u'(x)$ vaut :",
-            "options": [
-              "$2x - 1$",
-              "$2x + 3$",
-              "$x + 3$",
-              "$2x + 3x$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "La dérivée de $x^2$ est $2x$, celle de $3x$ est $3$ et celle de $-1$ est $0$ : $u'(x) = 2x + 3$."
+            "type": "fill_words",
+            "prompt": "Pour $u(x) = x^2 + 3x - 1$, la dérivée $u'(x)$ vaut ___.",
+            "options": ["$2x + 3$","$2x - 1$","$x + 3$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$(x^2)' + (3x)' + 0 = 2x + 3$."
           }
         },
         {
@@ -1662,16 +1497,11 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p06_q1",
-          "type": "mcq",
-          "prompt": "Dans $f(x) = (2x + 3) e^{x^2 + 3x - 1}$, la fonction $u$ est :",
-          "options": [
-            "$u(x) = 2x + 3$",
-            "$u(x) = e^{x^2 + 3x - 1}$",
-            "$u(x) = x^2 + 3x - 1$",
-            "$u(x) = x^2 + 3x$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "La fonction $u$ est ce qui figure dans l'exposant : $u(x) = x^2 + 3x - 1$, et son dérivée $2x + 3$ est le facteur devant."
+          "type": "fill_words",
+          "prompt": "On écrit $f(x) = (2x + 3) e^{x^2 + 3x - 1}$ sous la forme $u' e^u$ avec $u(x)$ = ___.",
+          "options": ["$x^2 + 3x - 1$","$2x + 3$","$x^2 + 3x$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$u$ est l'exposant ; sa dérivée $2x + 3$ est bien le facteur devant."
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p06_q2",
@@ -1701,29 +1531,19 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p06_q4",
-          "type": "mcq",
-          "prompt": "Les primitives sur $\\mathbb{R}$ de $f(x) = 4 e^{4x + 5}$ sont :",
-          "options": [
-            "$x \\mapsto 4 e^{4x + 5} + c$",
-            "$x \\mapsto \\frac{1}{4} e^{4x + 5} + c$",
-            "$x \\mapsto e^{4x + 5} + c$",
-            "$x \\mapsto e^{4x} + c$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Comme le facteur $4$ est $u'$, une primitive est $e^{4x + 5}$, d'où $x \\mapsto e^{4x + 5} + c$."
+          "type": "true_false",
+          "prompt": "Les primitives sur $\\mathbb{R}$ de $f(x) = 4 e^{4x + 5}$ sont les fonctions $x \\mapsto \\frac{1}{4} e^{4x + 5} + c$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : $f = u' e^u$ avec $u = 4x + 5$, donc les primitives sont $x \\mapsto e^{4x + 5} + c$."
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p06_q5",
-          "type": "mcq",
-          "prompt": "Pour $u(x) = x^2 + 3x - 1$, la dérivée $u'(x)$ vaut :",
-          "options": [
-            "$2x - 1$",
-            "$2x + 3$",
-            "$x + 3$",
-            "$2x + 3x$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "La dérivée de $x^2$ est $2x$, celle de $3x$ est $3$ et celle de $-1$ est $0$ : $u'(x) = 2x + 3$."
+          "type": "fill_words",
+          "prompt": "Pour $u(x) = x^2 + 3x - 1$, la dérivée $u'(x)$ vaut ___.",
+          "options": ["$2x + 3$","$2x - 1$","$x + 3$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$(x^2)' + (3x)' + 0 = 2x + 3$."
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p06_q6",
@@ -1801,16 +1621,11 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           "paragraphText": "• Soit $f$ continue sur $K$, $a$ et $b$ dans $K$ et $F$ une primitive de $f$ sur $K$.\nLe nombre $F(b) - F(a)$ est appelé intégrale de $a$ à $b$ de $f$, et il ne dépend pas de la primitive choisie.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p07_q1",
-            "type": "mcq",
-            "prompt": "L'intégrale de $a$ à $b$ de $f$ est, par définition :",
-            "options": [
-              "$F(a) - F(b)$",
-              "$F(b) - F(a)$, où $F$ est une primitive de $f$",
-              "$f(b) - f(a)$",
-              "$F(a) \\times F(b)$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Par définition, $\\int_a^b f(x) \\, dx = F(b) - F(a)$ pour toute primitive $F$ de $f$."
+            "type": "fill_words",
+            "prompt": "L'intégrale de $a$ à $b$ de $f$ vaut ___, où $F$ est une primitive de $f$.",
+            "options": ["$F(b) - F(a)$","$F(a) - F(b)$","$F(b) + F(a)$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\int_a^b f(x) \\, dx = [F(x)]_a^b = F(b) - F(a)$."
           }
         },
         {
@@ -1822,16 +1637,11 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           "paragraphText": "Le nombre $F(b) - F(a)$ ne dépend pas de $F$ : deux primitives diffèrent d'une constante $c$, qui s'élimine dans la différence.\nOn peut donc choisir la primitive la plus simple, par exemple celle avec $c = 0$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p07_q2",
-            "type": "mcq",
-            "prompt": "Pourquoi le résultat d'une intégrale ne dépend-il pas de la primitive choisie ?",
-            "options": [
-              "Parce que $f$ est toujours positive",
-              "Parce que la constante $c$ s'élimine dans $F(b) - F(a)$",
-              "Parce que $a$ et $b$ sont toujours égaux",
-              "Parce qu'il n'existe qu'une seule primitive"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Si $G = F + c$, alors $G(b) - G(a) = F(b) - F(a)$ : la constante disparaît dans la soustraction."
+            "type": "true_false",
+            "prompt": "Le résultat d'une intégrale ne dépend pas de la primitive choisie, car la constante $c$ s'élimine dans $F(b) - F(a)$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $(F(b) + c) - (F(a) + c) = F(b) - F(a)$."
           }
         },
         {
@@ -1864,16 +1674,11 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           "paragraphText": "Exemple : on calcule aussi $P = \\int_0^1 z^2 \\, dz$.\nLe résultat est le même que pour $I = \\int_0^1 x^2 \\, dx$ : la lettre utilisée pour la variable ne change pas la valeur de l'intégrale, c'est une variable muette.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p07_q4",
-            "type": "mcq",
-            "prompt": "La valeur de $P = \\int_0^1 z^2 \\, dz$ est :",
-            "options": [
-              "$0$",
-              "$1$",
-              "$\\frac{1}{3}$",
-              "$\\frac{1}{2}$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "$P = I$ car la variable $z$ est muette : $P = \\frac{1}{3}$."
+            "type": "fill_words",
+            "prompt": "La valeur de $\\int_0^1 z^2 \\, dz$ est ___.",
+            "options": ["$\\frac{1}{3}$","$0$","$1$","$\\frac{1}{2}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\left[\\frac{z^3}{3}\\right]_0^1 = \\frac{1}{3}$."
           }
         },
         {
@@ -1954,29 +1759,19 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p07_q1",
-          "type": "mcq",
-          "prompt": "L'intégrale de $a$ à $b$ de $f$ est, par définition :",
-          "options": [
-            "$F(a) - F(b)$",
-            "$F(b) - F(a)$, où $F$ est une primitive de $f$",
-            "$f(b) - f(a)$",
-            "$F(a) \\times F(b)$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Par définition, $\\int_a^b f(x) \\, dx = F(b) - F(a)$ pour toute primitive $F$ de $f$."
+          "type": "fill_words",
+          "prompt": "L'intégrale de $a$ à $b$ de $f$ vaut ___, où $F$ est une primitive de $f$.",
+          "options": ["$F(b) - F(a)$","$F(a) - F(b)$","$F(b) + F(a)$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\int_a^b f(x) \\, dx = [F(x)]_a^b = F(b) - F(a)$."
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p07_q2",
-          "type": "mcq",
-          "prompt": "Pourquoi le résultat d'une intégrale ne dépend-il pas de la primitive choisie ?",
-          "options": [
-            "Parce que $f$ est toujours positive",
-            "Parce que la constante $c$ s'élimine dans $F(b) - F(a)$",
-            "Parce que $a$ et $b$ sont toujours égaux",
-            "Parce qu'il n'existe qu'une seule primitive"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Si $G = F + c$, alors $G(b) - G(a) = F(b) - F(a)$ : la constante disparaît dans la soustraction."
+          "type": "true_false",
+          "prompt": "Le résultat d'une intégrale ne dépend pas de la primitive choisie, car la constante $c$ s'élimine dans $F(b) - F(a)$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $(F(b) + c) - (F(a) + c) = F(b) - F(a)$."
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p07_q3",
@@ -1993,16 +1788,11 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p07_q4",
-          "type": "mcq",
-          "prompt": "La valeur de $P = \\int_0^1 z^2 \\, dz$ est :",
-          "options": [
-            "$0$",
-            "$1$",
-            "$\\frac{1}{3}$",
-            "$\\frac{1}{2}$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "$P = I$ car la variable $z$ est muette : $P = \\frac{1}{3}$."
+          "type": "fill_words",
+          "prompt": "La valeur de $\\int_0^1 z^2 \\, dz$ est ___.",
+          "options": ["$\\frac{1}{3}$","$0$","$1$","$\\frac{1}{2}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\left[\\frac{z^3}{3}\\right]_0^1 = \\frac{1}{3}$."
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p07_q5",
@@ -2118,16 +1908,11 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           "paragraphText": "L'unité d'aire est l'aire du rectangle $OIAJ$ : $1$ u.a. $= OI \\times OJ$.\nAvec $2$ cm sur l'axe des abscisses et $3$ cm sur l'axe des ordonnées, une unité d'aire vaut donc $6$ cm².",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p08_q2",
-            "type": "mcq",
-            "prompt": "Avec des unités de $2$ cm en abscisse et $3$ cm en ordonnée, l'unité d'aire vaut :",
-            "options": [
-              "$5$ cm²",
-              "$6$ cm²",
-              "$1$ cm²",
-              "$12$ cm²"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "On multiplie les deux unités graphiques : $2 \\times 3 = 6$ cm² pour $1$ u.a."
+            "type": "fill_words",
+            "prompt": "Avec des unités de $2$ cm en abscisse et $3$ cm en ordonnée, l'unité d'aire vaut ___ cm².",
+            "options": ["$6$","$5$","$1$","$12$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Unité d'aire $= 2 \\times 3 = 6$ cm²."
           }
         },
         {
@@ -2160,16 +1945,11 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           "paragraphText": "Pour $f(x) = x^2$ entre $x = 1$ et $x = 3$, l'intégrale vaut $\\left[\\frac{1}{3} x^3\\right]_1^3$, c'est-à-dire $9 - \\frac{1}{3}$, donc $\\frac{26}{3}$ u.a.\nLes unités graphiques sont $2$ cm et $4$ cm : l'unité d'aire vaut $8$ cm².",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p08_q4",
-            "type": "mcq",
-            "prompt": "La fonction $f(x) = 2x + 1$ est continue et positive. L'aire sous sa courbe entre $x = 0$ et $x = 5$, avec une unité d'aire de $6$ cm², vaut :",
-            "options": [
-              "$\\frac{208}{3}$ cm²",
-              "$\\frac{26}{3}$ cm²",
-              "$\\frac{104}{3}$ cm²",
-              "$64$ cm²"
-            ],
+            "type": "fill_words",
+            "prompt": "Pour $f(x) = x^2$ entre $x = 1$ et $x = 3$, l'intégrale vaut $\\frac{26}{3}$ u.a. Avec une unité d'aire de $8$ cm², l'aire vaut ___ cm².",
+            "options": ["$\\frac{208}{3}$","$\\frac{26}{3}$","$\\frac{104}{3}$","$64$"],
             "correctAnswerIndex": 0,
-            "explanation": "La solution de la leçon : $8 \\times \\frac{26}{3} = \\frac{208}{3}$ cm²."
+            "explanation": "$8 \\times \\frac{26}{3} = \\frac{208}{3}$ cm²."
           }
         },
         {
@@ -2223,16 +2003,11 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           "paragraphText": "Sur $[-1 ; 2]$, on a $g(x) - f(x) = x^2 - x - 2 = (x + 1)(x - 2) \\leq 0$, donc $f(x) = x + 2$ est au-dessus de $g(x) = x^2$.\nL'intégrale de $f - g$ sur cet intervalle vaut $\\frac{9}{2}$ u.a. et l'unité graphique de $2$ cm donne une unité d'aire de $4$ cm².",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p08_q7",
-            "type": "mcq",
-            "prompt": "L'aire entre les deux courbes dans cet exercice vaut :",
-            "options": [
-              "$\\frac{9}{2}$ cm²",
-              "$9$ cm²",
-              "$36$ cm²",
-              "$18$ cm²"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "La solution de la leçon : $\\frac{9}{2} \\times 4 = 18$ cm²."
+            "type": "true_false",
+            "prompt": "Entre les courbes de $f(x) = x + 2$ et de $g(x) = x^2$ sur $[-1 ; 2]$, l'intégrale de $f - g$ vaut $\\frac{9}{2}$ u.a. Avec une unité d'aire de $4$ cm², l'aire vaut $9$ cm².",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : $4 \\times \\frac{9}{2} = 18$ cm²."
           }
         },
         {
@@ -2284,16 +2059,11 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p08_q2",
-          "type": "mcq",
-          "prompt": "Avec des unités de $2$ cm en abscisse et $3$ cm en ordonnée, l'unité d'aire vaut :",
-          "options": [
-            "$5$ cm²",
-            "$6$ cm²",
-            "$1$ cm²",
-            "$12$ cm²"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "On multiplie les deux unités graphiques : $2 \\times 3 = 6$ cm² pour $1$ u.a."
+          "type": "fill_words",
+          "prompt": "Avec des unités de $2$ cm en abscisse et $3$ cm en ordonnée, l'unité d'aire vaut ___ cm².",
+          "options": ["$6$","$5$","$1$","$12$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Unité d'aire $= 2 \\times 3 = 6$ cm²."
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p08_q3",
@@ -2310,16 +2080,11 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p08_q4",
-          "type": "mcq",
-          "prompt": "La fonction $f(x) = 2x + 1$ est continue et positive. L'aire sous sa courbe entre $x = 0$ et $x = 5$, avec une unité d'aire de $6$ cm², vaut :",
-          "options": [
-            "$\\frac{208}{3}$ cm²",
-            "$\\frac{26}{3}$ cm²",
-            "$\\frac{104}{3}$ cm²",
-            "$64$ cm²"
-          ],
+          "type": "fill_words",
+          "prompt": "Pour $f(x) = x^2$ entre $x = 1$ et $x = 3$, l'intégrale vaut $\\frac{26}{3}$ u.a. Avec une unité d'aire de $8$ cm², l'aire vaut ___ cm².",
+          "options": ["$\\frac{208}{3}$","$\\frac{26}{3}$","$\\frac{104}{3}$","$64$"],
           "correctAnswerIndex": 0,
-          "explanation": "La solution de la leçon : $8 \\times \\frac{26}{3} = \\frac{208}{3}$ cm²."
+          "explanation": "$8 \\times \\frac{26}{3} = \\frac{208}{3}$ cm²."
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p08_q5",
@@ -2349,16 +2114,11 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p08_q7",
-          "type": "mcq",
-          "prompt": "L'aire entre les deux courbes dans cet exercice vaut :",
-          "options": [
-            "$\\frac{9}{2}$ cm²",
-            "$9$ cm²",
-            "$36$ cm²",
-            "$18$ cm²"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "La solution de la leçon : $\\frac{9}{2} \\times 4 = 18$ cm²."
+          "type": "true_false",
+          "prompt": "Entre les courbes de $f(x) = x + 2$ et de $g(x) = x^2$ sur $[-1 ; 2]$, l'intégrale de $f - g$ vaut $\\frac{9}{2}$ u.a. Avec une unité d'aire de $4$ cm², l'aire vaut $9$ cm².",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : $4 \\times \\frac{9}{2} = 18$ cm²."
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p08_relier",

@@ -75,16 +75,11 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
           },
           "exercise": {
             "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p01_q2",
-            "type": "mcq",
-            "prompt": "La condition de colinéarité de $\\vec{u}$ et $\\vec{v}$ s’écrit :",
-            "options": [
-              "Il existe un réel $k$ tel que $\\vec{u} = k\\vec{v}$ ou $\\vec{v} = k\\vec{u}$",
-              "$\\vec{u} + \\vec{v} = \\vec{0}$",
-              "$\\vec{u} \\cdot \\vec{v} = 0$",
-              "$\\|\\vec{u}\\| = \\|\\vec{v}\\|$"
-            ],
+            "type": "true_false",
+            "prompt": "$\\vec{u}$ et $\\vec{v}$ sont colinéaires lorsqu'il existe un réel $k$ tel que $\\vec{u} = k\\vec{v}$ ou $\\vec{v} = k\\vec{u}$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "La colinéarité équivaut à l’existence d’un coefficient réel $k$ reliant les deux vecteurs."
+            "explanation": "Vrai : c'est la condition de colinéarité de deux vecteurs."
           }
         },
         {
@@ -117,16 +112,11 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
           "paragraphText": "• Exemple : $I$ étant le milieu de $[AB]$, le vecteur $\\overrightarrow{AI}$ vaut la moitié du vecteur $\\overrightarrow{AB}$.\nDans un parallélogramme $ABCD$, $\\overrightarrow{AB} = \\overrightarrow{DC}$, donc le coefficient reliant les deux vecteurs est $\\frac{1}{2}$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p01_q4",
-            "type": "mcq",
-            "prompt": "$ABCD$ est un parallélogramme et $I$ le milieu de $[AB]$. Le vecteur $\\overrightarrow{AI}$ s’exprime en fonction de $\\overrightarrow{DC}$ par :",
-            "options": [
-              "$\\overrightarrow{AI} = \\overrightarrow{DC}$",
-              "$\\overrightarrow{AI} = \\frac{1}{2}\\overrightarrow{DC}$",
-              "$\\overrightarrow{AI} = -\\frac{1}{2}\\overrightarrow{DC}$",
-              "$\\overrightarrow{AI} = 2\\overrightarrow{DC}$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "On enchaîne : $\\overrightarrow{AI} = \\frac{1}{2}\\overrightarrow{AB}$ et $\\overrightarrow{AB} = \\overrightarrow{DC}$."
+            "type": "fill_words",
+            "prompt": "$ABCD$ est un parallélogramme et $I$ le milieu de $[AB]$. On a $\\overrightarrow{AI} =$ ___ $\\overrightarrow{DC}$.",
+            "options": ["$\\frac{1}{2}$","$2$","$-\\frac{1}{2}$","$1$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\overrightarrow{AI} = \\frac{1}{2}\\overrightarrow{AB}$ et $\\overrightarrow{AB} = \\overrightarrow{DC}$ dans le parallélogramme, donc $\\overrightarrow{AI} = \\frac{1}{2}\\overrightarrow{DC}$."
           }
         },
         {
@@ -159,16 +149,11 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
           "paragraphText": "• Remarques de la leçon : avec deux points distincts $A$ et $B$, l’ensemble des points $M$ tels que $\\overrightarrow{AM} = k\\overrightarrow{AB}$ est la droite passant par $A$ et $B$ si $k$ parcourt tous les réels.\nSi $k$ est positif ou nul, on obtient la demi-droite d’origine $A$ passant par $B$ ; si $k$ est entre $0$ et $1$, on obtient le segment d’extrémités $A$ et $B$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p01_q6",
-            "type": "mcq",
-            "prompt": "L’ensemble des points $M$ tels que $\\overrightarrow{AM} = k\\overrightarrow{AB}$ avec $k$ entre $0$ et $1$ est :",
-            "options": [
-              "La demi-droite d’origine $A$ passant par $B$",
-              "Le segment d’extrémités $A$ et $B$",
-              "Le plan passant par $A$ et $B$",
-              "La droite passant par $A$ et $B$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Limiter $k$ à l’intervalle fermé de $0$ à $1$ ne garde que les points situés entre $A$ et $B$ : c’est le segment."
+            "type": "fill_words",
+            "prompt": "L'ensemble des points $M$ tels que $\\overrightarrow{AM} = k\\overrightarrow{AB}$, avec $k$ entre $0$ et $1$, est le ___ d'extrémités $A$ et $B$.",
+            "options": ["segment","plan","cercle"],
+            "correctAnswerIndex": 0,
+            "explanation": "Pour $k = 0$ on obtient $A$, pour $k = 1$ on obtient $B$ : $M$ parcourt le segment $[AB]$."
           }
         },
         {
@@ -220,16 +205,11 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p01_q2",
-          "type": "mcq",
-          "prompt": "La condition de colinéarité de $\\vec{u}$ et $\\vec{v}$ s’écrit :",
-          "options": [
-            "Il existe un réel $k$ tel que $\\vec{u} = k\\vec{v}$ ou $\\vec{v} = k\\vec{u}$",
-            "$\\vec{u} + \\vec{v} = \\vec{0}$",
-            "$\\vec{u} \\cdot \\vec{v} = 0$",
-            "$\\|\\vec{u}\\| = \\|\\vec{v}\\|$"
-          ],
+          "type": "true_false",
+          "prompt": "$\\vec{u}$ et $\\vec{v}$ sont colinéaires lorsqu'il existe un réel $k$ tel que $\\vec{u} = k\\vec{v}$ ou $\\vec{v} = k\\vec{u}$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "La colinéarité équivaut à l’existence d’un coefficient réel $k$ reliant les deux vecteurs."
+          "explanation": "Vrai : c'est la condition de colinéarité de deux vecteurs."
         },
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p01_q3",
@@ -246,16 +226,11 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p01_q4",
-          "type": "mcq",
-          "prompt": "$ABCD$ est un parallélogramme et $I$ le milieu de $[AB]$. Le vecteur $\\overrightarrow{AI}$ s’exprime en fonction de $\\overrightarrow{DC}$ par :",
-          "options": [
-            "$\\overrightarrow{AI} = \\overrightarrow{DC}$",
-            "$\\overrightarrow{AI} = \\frac{1}{2}\\overrightarrow{DC}$",
-            "$\\overrightarrow{AI} = -\\frac{1}{2}\\overrightarrow{DC}$",
-            "$\\overrightarrow{AI} = 2\\overrightarrow{DC}$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "On enchaîne : $\\overrightarrow{AI} = \\frac{1}{2}\\overrightarrow{AB}$ et $\\overrightarrow{AB} = \\overrightarrow{DC}$."
+          "type": "fill_words",
+          "prompt": "$ABCD$ est un parallélogramme et $I$ le milieu de $[AB]$. On a $\\overrightarrow{AI} =$ ___ $\\overrightarrow{DC}$.",
+          "options": ["$\\frac{1}{2}$","$2$","$-\\frac{1}{2}$","$1$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\overrightarrow{AI} = \\frac{1}{2}\\overrightarrow{AB}$ et $\\overrightarrow{AB} = \\overrightarrow{DC}$ dans le parallélogramme, donc $\\overrightarrow{AI} = \\frac{1}{2}\\overrightarrow{DC}$."
         },
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p01_q5",
@@ -272,16 +247,11 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p01_q6",
-          "type": "mcq",
-          "prompt": "L’ensemble des points $M$ tels que $\\overrightarrow{AM} = k\\overrightarrow{AB}$ avec $k$ entre $0$ et $1$ est :",
-          "options": [
-            "La demi-droite d’origine $A$ passant par $B$",
-            "Le segment d’extrémités $A$ et $B$",
-            "Le plan passant par $A$ et $B$",
-            "La droite passant par $A$ et $B$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Limiter $k$ à l’intervalle fermé de $0$ à $1$ ne garde que les points situés entre $A$ et $B$ : c’est le segment."
+          "type": "fill_words",
+          "prompt": "L'ensemble des points $M$ tels que $\\overrightarrow{AM} = k\\overrightarrow{AB}$, avec $k$ entre $0$ et $1$, est le ___ d'extrémités $A$ et $B$.",
+          "options": ["segment","plan","cercle"],
+          "correctAnswerIndex": 0,
+          "explanation": "Pour $k = 0$ on obtient $A$, pour $k = 1$ on obtient $B$ : $M$ parcourt le segment $[AB]$."
         },
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p01_relier",
@@ -346,16 +316,11 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
           },
           "exercise": {
             "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p02_q1",
-            "type": "mcq",
-            "prompt": "Deux vecteurs sont orthogonaux lorsque :",
-            "options": [
-              "L’un est nul ou leurs directions sont orthogonales",
-              "Ils ont la même norme",
-              "Ils sont coplanaires",
-              "Ils ont la même direction"
-            ],
+            "type": "fill_words",
+            "prompt": "Deux vecteurs sont orthogonaux lorsque l'un est nul ou que leurs directions sont ___.",
+            "options": ["orthogonales","parallèles","confondues"],
             "correctAnswerIndex": 0,
-            "explanation": "C’est la définition de la leçon, qui prévoit aussi le cas d’un vecteur nul."
+            "explanation": "Deux vecteurs non nuls sont orthogonaux quand leurs directions sont orthogonales."
           }
         },
         {
@@ -430,16 +395,11 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
           "paragraphText": "• Piège : dans l’espace, deux droites orthogonales ne sont pas nécessairement sécantes ; on ne parle de droites perpendiculaires que lorsqu’elles sont orthogonales et sécantes.\nL’orthogonalité de deux vecteurs ne demande donc aucun point de rencontre.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p02_q5",
-            "type": "mcq",
-            "prompt": "Deux vecteurs orthogonaux sont-ils nécessairement portés par des droites sécantes ?",
-            "options": [
-              "Oui, toujours",
-              "Oui, si les vecteurs sont non nuls",
-              "Non, l’orthogonalité porte sur les directions, sans rencontre exigée",
-              "Non, car les vecteurs orthogonaux n’existent pas dans l’espace"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Dans l’espace, l’orthogonalité concerne les directions : les droites peuvent être orthogonales sans se rencontrer."
+            "type": "true_false",
+            "prompt": "Deux vecteurs orthogonaux sont nécessairement portés par des droites sécantes.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : l'orthogonalité concerne les directions ; les droites qui portent les vecteurs peuvent ne pas se rencontrer."
           }
         },
         {
@@ -451,16 +411,11 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
           "paragraphText": "• Exemple de la leçon : dans un cube de côté $1$, les vecteurs portés par trois arêtes issues d’un même sommet sont deux à deux orthogonaux.\nC’est ce qui permettra de parler de base orthogonale puis de base orthonormée.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p02_q6",
-            "type": "mcq",
-            "prompt": "Dans un cube, deux vecteurs portés par deux arêtes issues d’un même sommet et perpendiculaires dans leur face commune sont :",
-            "options": [
-              "Colinéaires",
-              "Égaux",
-              "De normes toujours différentes",
-              "Orthogonaux"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Les arêtes issues d’un sommet du cube ont des directions deux à deux orthogonales."
+            "type": "fill_words",
+            "prompt": "Dans un cube, deux vecteurs portés par deux arêtes issues d'un même sommet et perpendiculaires dans leur face commune sont ___.",
+            "options": ["orthogonaux","colinéaires","égaux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Les arêtes sont perpendiculaires : les vecteurs qu'elles portent sont orthogonaux."
           }
         },
         {
@@ -499,16 +454,11 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p02_q1",
-          "type": "mcq",
-          "prompt": "Deux vecteurs sont orthogonaux lorsque :",
-          "options": [
-            "L’un est nul ou leurs directions sont orthogonales",
-            "Ils ont la même norme",
-            "Ils sont coplanaires",
-            "Ils ont la même direction"
-          ],
+          "type": "fill_words",
+          "prompt": "Deux vecteurs sont orthogonaux lorsque l'un est nul ou que leurs directions sont ___.",
+          "options": ["orthogonales","parallèles","confondues"],
           "correctAnswerIndex": 0,
-          "explanation": "C’est la définition de la leçon, qui prévoit aussi le cas d’un vecteur nul."
+          "explanation": "Deux vecteurs non nuls sont orthogonaux quand leurs directions sont orthogonales."
         },
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p02_q2",
@@ -551,29 +501,19 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p02_q5",
-          "type": "mcq",
-          "prompt": "Deux vecteurs orthogonaux sont-ils nécessairement portés par des droites sécantes ?",
-          "options": [
-            "Oui, toujours",
-            "Oui, si les vecteurs sont non nuls",
-            "Non, l’orthogonalité porte sur les directions, sans rencontre exigée",
-            "Non, car les vecteurs orthogonaux n’existent pas dans l’espace"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Dans l’espace, l’orthogonalité concerne les directions : les droites peuvent être orthogonales sans se rencontrer."
+          "type": "true_false",
+          "prompt": "Deux vecteurs orthogonaux sont nécessairement portés par des droites sécantes.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : l'orthogonalité concerne les directions ; les droites qui portent les vecteurs peuvent ne pas se rencontrer."
         },
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p02_q6",
-          "type": "mcq",
-          "prompt": "Dans un cube, deux vecteurs portés par deux arêtes issues d’un même sommet et perpendiculaires dans leur face commune sont :",
-          "options": [
-            "Colinéaires",
-            "Égaux",
-            "De normes toujours différentes",
-            "Orthogonaux"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Les arêtes issues d’un sommet du cube ont des directions deux à deux orthogonales."
+          "type": "fill_words",
+          "prompt": "Dans un cube, deux vecteurs portés par deux arêtes issues d'un même sommet et perpendiculaires dans leur face commune sont ___.",
+          "options": ["orthogonaux","colinéaires","égaux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Les arêtes sont perpendiculaires : les vecteurs qu'elles portent sont orthogonaux."
         },
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p02_relier",
@@ -642,16 +582,11 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
           },
           "exercise": {
             "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p03_q1",
-            "type": "mcq",
-            "prompt": "Un plan de repère $(A, \\vec{u}, \\vec{v})$ exige que les vecteurs $\\vec{u}$ et $\\vec{v}$ soient :",
-            "options": [
-              "Non colinéaires",
-              "Orthogonaux",
-              "Unitaires",
-              "Colinéaires"
-            ],
+            "type": "fill_words",
+            "prompt": "Un plan de repère $(A, \\vec{u}, \\vec{v})$ exige que $\\vec{u}$ et $\\vec{v}$ soient ___.",
+            "options": ["non colinéaires","colinéaires","unitaires","égaux"],
             "correctAnswerIndex": 0,
-            "explanation": "Deux vecteurs colinéaires ne dirigent qu’une droite ; un plan demande deux vecteurs directeurs non colinéaires."
+            "explanation": "Deux vecteurs non colinéaires suffisent à diriger un plan."
           }
         },
         {
@@ -663,16 +598,11 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
           "paragraphText": "• Remarque de la leçon : un vecteur écrit comme somme d’un multiple de $\\vec{u}$ et d’un multiple de $\\vec{v}$ est une combinaison linéaire des vecteurs $\\vec{u}$ et $\\vec{v}$.\nLes coefficients de la combinaison sont deux nombres réels quelconques.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p03_q2",
-            "type": "mcq",
-            "prompt": "Un vecteur $\\vec{w}$ est une combinaison linéaire de $\\vec{u}$ et $\\vec{v}$ lorsqu’il existe des réels $\\lambda$ et $\\mu$ tels que :",
-            "options": [
-              "$\\vec{w} = \\lambda\\vec{u} \\times \\mu\\vec{v}$",
-              "$\\vec{w} = \\vec{u} + \\vec{v}$ seulement",
-              "$\\vec{w} = \\lambda\\vec{u} + \\mu\\vec{v}$",
-              "$\\vec{w} = \\lambda + \\mu$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "La combinaison linéaire est la somme des deux vecteurs multipliés par des coefficients réels."
+            "type": "fill_words",
+            "prompt": "$\\vec{w}$ est une combinaison linéaire de $\\vec{u}$ et $\\vec{v}$ lorsqu'il existe des réels $\\lambda$ et $\\mu$ tels que $\\vec{w} =$ ___.",
+            "options": ["$\\lambda\\vec{u} + \\mu\\vec{v}$","$\\lambda + \\mu$","$\\lambda\\mu$","$\\vec{0}$ seulement"],
+            "correctAnswerIndex": 0,
+            "explanation": "Une combinaison linéaire de $\\vec{u}$ et $\\vec{v}$ s'écrit $\\lambda\\vec{u} + \\mu\\vec{v}$."
           }
         },
         {
@@ -751,16 +681,11 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
           "paragraphText": "• Remarques de la leçon : deux vecteurs de l’espace sont toujours coplanaires.\nSi deux des trois vecteurs sont colinéaires, alors les trois vecteurs sont nécessairement coplanaires ; et la définition ne dépend pas du choix du point $O$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p03_q6",
-            "type": "mcq",
-            "prompt": "Laquelle de ces affirmations sur la coplanarité des vecteurs de l’espace est vraie ?",
-            "options": [
-              "La coplanarité dépend du point $O$ choisi",
-              "Des vecteurs colinéaires empêchent la coplanarité",
-              "Trois vecteurs ne sont jamais coplanaires",
-              "Deux vecteurs de l’espace sont toujours coplanaires"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Deux vecteurs définissent toujours un plan contenant des représentants de chacun : ils sont toujours coplanaires."
+            "type": "true_false",
+            "prompt": "Deux vecteurs de l'espace sont toujours coplanaires.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : en partant d'un même point, deux vecteurs ont toujours des représentants dans un même plan."
           }
         },
         {
@@ -799,29 +724,19 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p03_q1",
-          "type": "mcq",
-          "prompt": "Un plan de repère $(A, \\vec{u}, \\vec{v})$ exige que les vecteurs $\\vec{u}$ et $\\vec{v}$ soient :",
-          "options": [
-            "Non colinéaires",
-            "Orthogonaux",
-            "Unitaires",
-            "Colinéaires"
-          ],
+          "type": "fill_words",
+          "prompt": "Un plan de repère $(A, \\vec{u}, \\vec{v})$ exige que $\\vec{u}$ et $\\vec{v}$ soient ___.",
+          "options": ["non colinéaires","colinéaires","unitaires","égaux"],
           "correctAnswerIndex": 0,
-          "explanation": "Deux vecteurs colinéaires ne dirigent qu’une droite ; un plan demande deux vecteurs directeurs non colinéaires."
+          "explanation": "Deux vecteurs non colinéaires suffisent à diriger un plan."
         },
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p03_q2",
-          "type": "mcq",
-          "prompt": "Un vecteur $\\vec{w}$ est une combinaison linéaire de $\\vec{u}$ et $\\vec{v}$ lorsqu’il existe des réels $\\lambda$ et $\\mu$ tels que :",
-          "options": [
-            "$\\vec{w} = \\lambda\\vec{u} \\times \\mu\\vec{v}$",
-            "$\\vec{w} = \\vec{u} + \\vec{v}$ seulement",
-            "$\\vec{w} = \\lambda\\vec{u} + \\mu\\vec{v}$",
-            "$\\vec{w} = \\lambda + \\mu$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "La combinaison linéaire est la somme des deux vecteurs multipliés par des coefficients réels."
+          "type": "fill_words",
+          "prompt": "$\\vec{w}$ est une combinaison linéaire de $\\vec{u}$ et $\\vec{v}$ lorsqu'il existe des réels $\\lambda$ et $\\mu$ tels que $\\vec{w} =$ ___.",
+          "options": ["$\\lambda\\vec{u} + \\mu\\vec{v}$","$\\lambda + \\mu$","$\\lambda\\mu$","$\\vec{0}$ seulement"],
+          "correctAnswerIndex": 0,
+          "explanation": "Une combinaison linéaire de $\\vec{u}$ et $\\vec{v}$ s'écrit $\\lambda\\vec{u} + \\mu\\vec{v}$."
         },
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p03_q3",
@@ -864,16 +779,11 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p03_q6",
-          "type": "mcq",
-          "prompt": "Laquelle de ces affirmations sur la coplanarité des vecteurs de l’espace est vraie ?",
-          "options": [
-            "La coplanarité dépend du point $O$ choisi",
-            "Des vecteurs colinéaires empêchent la coplanarité",
-            "Trois vecteurs ne sont jamais coplanaires",
-            "Deux vecteurs de l’espace sont toujours coplanaires"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Deux vecteurs définissent toujours un plan contenant des représentants de chacun : ils sont toujours coplanaires."
+          "type": "true_false",
+          "prompt": "Deux vecteurs de l'espace sont toujours coplanaires.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : en partant d'un même point, deux vecteurs ont toujours des représentants dans un même plan."
         },
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p03_relier",
@@ -963,16 +873,11 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
           "paragraphText": "• Définitions : tout triplet de vecteurs non coplanaires est appelé une base de $W$.\nDans une base, l’unique triplet de réels qui décompose un vecteur est le triplet de ses coordonnées dans cette base.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p04_q2",
-            "type": "mcq",
-            "prompt": "Une base de l’espace $W$ est :",
-            "options": [
-              "Un triplet de vecteurs coplanaires",
-              "Un triplet de vecteurs non colinéaires deux à deux seulement",
-              "Un couple de vecteurs non colinéaires",
-              "Un triplet de vecteurs non coplanaires"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Par définition, une base de $W$ est formée de trois vecteurs non coplanaires."
+            "type": "fill_words",
+            "prompt": "Une base de l'espace est un triplet de vecteurs non ___.",
+            "options": ["coplanaires","colinéaires","nuls","orthogonaux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Il faut trois vecteurs non coplanaires ; « non colinéaires deux à deux » ne suffit pas."
           }
         },
         {
@@ -1030,16 +935,11 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
           "paragraphText": "• Exemple : dans une base, un vecteur $\\vec{u}$ a pour coordonnées $(2 ; -1 ; 3)$ et un vecteur $\\vec{v}$ a pour coordonnées $(1 ; 2 ; -1)$.\nChaque calcul se fait coordonnée par coordonnée.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p04_q5",
-            "type": "mcq",
-            "prompt": "Dans une base, $\\vec{u}(2 ; -1 ; 3)$ et $\\vec{v}(1 ; 2 ; -1)$. Les coordonnées du vecteur $\\vec{u} + \\vec{v}$ sont :",
-            "options": [
-              "Le triplet $(3 ; 1 ; 2)$",
-              "Le triplet $(1 ; 1 ; 2)$",
-              "Le triplet $(3 ; 1 ; 4)$",
-              "Le triplet $(3 ; -1 ; 2)$"
-            ],
+            "type": "fill_words",
+            "prompt": "Dans une base, $\\vec{u}(2 ; -1 ; 3)$ et $\\vec{v}(1 ; 2 ; -1)$. Le vecteur $\\vec{u} + \\vec{v}$ a pour coordonnées ___.",
+            "options": ["$(3 ; 1 ; 2)$","$(1 ; 1 ; 2)$","$(3 ; 1 ; 4)$","$(3 ; -1 ; 2)$"],
             "correctAnswerIndex": 0,
-            "explanation": "On ajoute rang par rang : $2 + 1 = 3$, $-1 + 2 = 1$ et $3 + (-1) = 2$."
+            "explanation": "On ajoute les coordonnées de même rang : $(2 + 1 ; -1 + 2 ; 3 - 1) = (3 ; 1 ; 2)$."
           }
         },
         {
@@ -1051,16 +951,11 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
           "paragraphText": "• Exemple : avec $\\vec{u}(2 ; -1 ; 3)$ et $\\vec{v}(1 ; 2 ; -1)$, on calcule aussi $\\vec{u} - 2\\vec{v}$ et $\\vec{v} + 3\\vec{u}$.\nOn obtient le triplet $(0 ; -5 ; 5)$ pour le premier calcul et le triplet $(7 ; -1 ; 8)$ pour le second.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p04_q6",
-            "type": "mcq",
-            "prompt": "Dans une base, $\\vec{u}(2 ; -1 ; 3)$ et $\\vec{v}(1 ; 2 ; -1)$. Les coordonnées du vecteur $\\vec{v} + 3\\vec{u}$ sont :",
-            "options": [
-              "Le triplet $(1 ; -1 ; 8)$",
-              "Le triplet $(7 ; 0 ; 8)$",
-              "Le triplet $(7 ; -1 ; 8)$",
-              "Le triplet $(7 ; 2 ; 4)$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "On calcule $1 + 3 \\times 2 = 7$, $2 + 3 \\times (-1) = -1$ et $-1 + 3 \\times 3 = 8$."
+            "type": "true_false",
+            "prompt": "Dans une base, $\\vec{u}(2 ; -1 ; 3)$ et $\\vec{v}(1 ; 2 ; -1)$. Le vecteur $\\vec{v} + 3\\vec{u}$ a pour coordonnées $(7 ; 0 ; 8)$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : $(1 + 6 ; 2 - 3 ; -1 + 9) = (7 ; -1 ; 8)$."
           }
         },
         {
@@ -1112,16 +1007,11 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p04_q2",
-          "type": "mcq",
-          "prompt": "Une base de l’espace $W$ est :",
-          "options": [
-            "Un triplet de vecteurs coplanaires",
-            "Un triplet de vecteurs non colinéaires deux à deux seulement",
-            "Un couple de vecteurs non colinéaires",
-            "Un triplet de vecteurs non coplanaires"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Par définition, une base de $W$ est formée de trois vecteurs non coplanaires."
+          "type": "fill_words",
+          "prompt": "Une base de l'espace est un triplet de vecteurs non ___.",
+          "options": ["coplanaires","colinéaires","nuls","orthogonaux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Il faut trois vecteurs non coplanaires ; « non colinéaires deux à deux » ne suffit pas."
         },
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p04_q3",
@@ -1151,29 +1041,19 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p04_q5",
-          "type": "mcq",
-          "prompt": "Dans une base, $\\vec{u}(2 ; -1 ; 3)$ et $\\vec{v}(1 ; 2 ; -1)$. Les coordonnées du vecteur $\\vec{u} + \\vec{v}$ sont :",
-          "options": [
-            "Le triplet $(3 ; 1 ; 2)$",
-            "Le triplet $(1 ; 1 ; 2)$",
-            "Le triplet $(3 ; 1 ; 4)$",
-            "Le triplet $(3 ; -1 ; 2)$"
-          ],
+          "type": "fill_words",
+          "prompt": "Dans une base, $\\vec{u}(2 ; -1 ; 3)$ et $\\vec{v}(1 ; 2 ; -1)$. Le vecteur $\\vec{u} + \\vec{v}$ a pour coordonnées ___.",
+          "options": ["$(3 ; 1 ; 2)$","$(1 ; 1 ; 2)$","$(3 ; 1 ; 4)$","$(3 ; -1 ; 2)$"],
           "correctAnswerIndex": 0,
-          "explanation": "On ajoute rang par rang : $2 + 1 = 3$, $-1 + 2 = 1$ et $3 + (-1) = 2$."
+          "explanation": "On ajoute les coordonnées de même rang : $(2 + 1 ; -1 + 2 ; 3 - 1) = (3 ; 1 ; 2)$."
         },
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p04_q6",
-          "type": "mcq",
-          "prompt": "Dans une base, $\\vec{u}(2 ; -1 ; 3)$ et $\\vec{v}(1 ; 2 ; -1)$. Les coordonnées du vecteur $\\vec{v} + 3\\vec{u}$ sont :",
-          "options": [
-            "Le triplet $(1 ; -1 ; 8)$",
-            "Le triplet $(7 ; 0 ; 8)$",
-            "Le triplet $(7 ; -1 ; 8)$",
-            "Le triplet $(7 ; 2 ; 4)$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "On calcule $1 + 3 \\times 2 = 7$, $2 + 3 \\times (-1) = -1$ et $-1 + 3 \\times 3 = 8$."
+          "type": "true_false",
+          "prompt": "Dans une base, $\\vec{u}(2 ; -1 ; 3)$ et $\\vec{v}(1 ; 2 ; -1)$. Le vecteur $\\vec{v} + 3\\vec{u}$ a pour coordonnées $(7 ; 0 ; 8)$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : $(1 + 6 ; 2 - 3 ; -1 + 9) = (7 ; -1 ; 8)$."
         },
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p04_relier",
@@ -1242,16 +1122,11 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
           },
           "exercise": {
             "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p05_q1",
-            "type": "mcq",
-            "prompt": "Une base orthonormée est une base :",
-            "options": [
-              "Quelconque de l’espace",
-              "Orthogonale et formée de trois vecteurs unitaires",
-              "Formée de trois vecteurs colinéaires",
-              "Orthogonale avec des vecteurs de normes différentes de $1$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "L’orthonormalité ajoute à l’orthogonalité la condition que chaque vecteur soit de norme $1$."
+            "type": "true_false",
+            "prompt": "Une base orthonormée est une base orthogonale formée de trois vecteurs unitaires.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : les trois vecteurs sont deux à deux orthogonaux et de norme $1$."
           }
         },
         {
@@ -1284,16 +1159,11 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
           "paragraphText": "• Définition : on appelle repère de l’espace un quadruplet formé d’un point $O$ et d’une base de $W$.\nLe point $O$ est l’origine du repère ; les coordonnées d’un point $M$ sont celles du vecteur $\\overrightarrow{OM}$ dans la base.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p05_q3",
-            "type": "mcq",
-            "prompt": "Un repère de l’espace est formé :",
-            "options": [
-              "De trois points seulement",
-              "D’un point origine et d’une base de vecteurs",
-              "D’un plan et d’une droite",
-              "De quatre points quelconques"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le repère associe un point origine à une base : c’est un quadruplet formé du point et des trois vecteurs."
+            "type": "fill_words",
+            "prompt": "Un repère de l'espace est formé d'un point origine et d'une ___ de vecteurs.",
+            "options": ["base","droite","paire"],
+            "correctAnswerIndex": 0,
+            "explanation": "Un repère de l'espace, c'est une origine $O$ et une base $(\\vec{i}, \\vec{j}, \\vec{k})$."
           }
         },
         {
@@ -1305,16 +1175,11 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
           "paragraphText": "• Vocabulaire : dans un repère, les coordonnées d’un point $M$ sont l’abscisse, l’ordonnée et la cote de $M$.\nLes droites de repère passant par l’origine dans les directions de la base sont les axes de coordonnées ; le repère est orthogonal ou orthonormé selon que sa base l’est.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p05_q4",
-            "type": "mcq",
-            "prompt": "Dans l’espace, la troisième coordonnée d’un point s’appelle :",
-            "options": [
-              "L’abscisse",
-              "L’ordonnée",
-              "La cote",
-              "La norme"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Après l’abscisse et l’ordonnée, la troisième coordonnée d’un point de l’espace est sa cote."
+            "type": "fill_words",
+            "prompt": "Dans l'espace, la troisième coordonnée d'un point s'appelle la ___.",
+            "options": ["cote","norme","pente"],
+            "correctAnswerIndex": 0,
+            "explanation": "Les coordonnées d'un point sont l'abscisse, l'ordonnée et la cote."
           }
         },
         {
@@ -1399,16 +1264,11 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p05_q1",
-          "type": "mcq",
-          "prompt": "Une base orthonormée est une base :",
-          "options": [
-            "Quelconque de l’espace",
-            "Orthogonale et formée de trois vecteurs unitaires",
-            "Formée de trois vecteurs colinéaires",
-            "Orthogonale avec des vecteurs de normes différentes de $1$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "L’orthonormalité ajoute à l’orthogonalité la condition que chaque vecteur soit de norme $1$."
+          "type": "true_false",
+          "prompt": "Une base orthonormée est une base orthogonale formée de trois vecteurs unitaires.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : les trois vecteurs sont deux à deux orthogonaux et de norme $1$."
         },
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p05_q2",
@@ -1425,29 +1285,19 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p05_q3",
-          "type": "mcq",
-          "prompt": "Un repère de l’espace est formé :",
-          "options": [
-            "De trois points seulement",
-            "D’un point origine et d’une base de vecteurs",
-            "D’un plan et d’une droite",
-            "De quatre points quelconques"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le repère associe un point origine à une base : c’est un quadruplet formé du point et des trois vecteurs."
+          "type": "fill_words",
+          "prompt": "Un repère de l'espace est formé d'un point origine et d'une ___ de vecteurs.",
+          "options": ["base","droite","paire"],
+          "correctAnswerIndex": 0,
+          "explanation": "Un repère de l'espace, c'est une origine $O$ et une base $(\\vec{i}, \\vec{j}, \\vec{k})$."
         },
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p05_q4",
-          "type": "mcq",
-          "prompt": "Dans l’espace, la troisième coordonnée d’un point s’appelle :",
-          "options": [
-            "L’abscisse",
-            "L’ordonnée",
-            "La cote",
-            "La norme"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Après l’abscisse et l’ordonnée, la troisième coordonnée d’un point de l’espace est sa cote."
+          "type": "fill_words",
+          "prompt": "Dans l'espace, la troisième coordonnée d'un point s'appelle la ___.",
+          "options": ["cote","norme","pente"],
+          "correctAnswerIndex": 0,
+          "explanation": "Les coordonnées d'un point sont l'abscisse, l'ordonnée et la cote."
         },
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p05_q5",
@@ -1541,16 +1391,11 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
           },
           "exercise": {
             "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p06_q1",
-            "type": "mcq",
-            "prompt": "Le produit scalaire de deux vecteurs est :",
-            "options": [
-              "Un nombre réel",
-              "Un point de l’espace",
-              "Une base de l’espace",
-              "Un vecteur de l’espace"
-            ],
+            "type": "fill_words",
+            "prompt": "Le produit scalaire de deux vecteurs de l'espace est un ___.",
+            "options": ["nombre réel","vecteur","point","plan"],
             "correctAnswerIndex": 0,
-            "explanation": "Par définition, le produit scalaire est un nombre réel, calculé à partir des normes et de l’angle."
+            "explanation": "Le produit scalaire $\\vec{u} \\cdot \\vec{v}$ est un nombre réel, pas un vecteur."
           }
         },
         {
@@ -1608,16 +1453,11 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
           "paragraphText": "• Exemple : dans le même tétraèdre régulier $ABCD$, le produit scalaire des vecteurs $\\overrightarrow{AB}$ et $\\overrightarrow{BC}$ est négatif, car l’angle correspondant est obtus.\nEt le produit scalaire des vecteurs $\\overrightarrow{AB}$ et $\\overrightarrow{CD}$ est nul : ces arêtes opposées sont orthogonales.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p06_q4",
-            "type": "mcq",
-            "prompt": "Dans un tétraèdre régulier $ABCD$ de côté $a$, le produit scalaire des vecteurs $\\overrightarrow{AB}$ et $\\overrightarrow{CD}$, portés par deux arêtes opposées, vaut :",
-            "options": [
-              "$\\frac{a^2}{2}$",
-              "$-\\frac{a^2}{2}$",
-              "$a^2$",
-              "$0$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "$\\overrightarrow{AB} \\cdot \\overrightarrow{CD} = \\overrightarrow{AB} \\cdot \\overrightarrow{AD} - \\overrightarrow{AB} \\cdot \\overrightarrow{AC} = \\frac{a^2}{2} - \\frac{a^2}{2} = 0$ : les deux directions sont orthogonales."
+            "type": "true_false",
+            "prompt": "Dans un tétraèdre régulier $ABCD$ de côté $a$, le produit scalaire de $\\overrightarrow{AB}$ et $\\overrightarrow{CD}$ vaut $\\frac{a^2}{2}$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : deux arêtes opposées d'un tétraèdre régulier sont orthogonales, donc ce produit scalaire vaut $0$."
           }
         },
         {
@@ -1654,16 +1494,11 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
           "paragraphText": "• Exemple : dans une base orthonormée, un vecteur a pour coordonnées $(1 ; 2 ; -3)$ et un autre $(2 ; -1 ; 2)$.\nLeur produit scalaire se calcule rang par rang, et la norme du second vaut $3$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p06_q6",
-            "type": "mcq",
-            "prompt": "Dans une base orthonormée, le produit scalaire des vecteurs de coordonnées $(1 ; 2 ; -3)$ et $(2 ; -1 ; 2)$ vaut :",
-            "options": [
-              "$6$",
-              "$-6$",
-              "$0$",
-              "$-2$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "On calcule $1 \\times 2 + 2 \\times (-1) + (-3) \\times 2 = 2 - 2 - 6 = -6$."
+            "type": "fill_words",
+            "prompt": "Dans une base orthonormée, le produit scalaire des vecteurs de coordonnées $(1 ; 2 ; -3)$ et $(2 ; -1 ; 2)$ vaut ___.",
+            "options": ["$-6$","$6$","$0$","$-2$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$1 \\times 2 + 2 \\times (-1) + (-3) \\times 2 = 2 - 2 - 6 = -6$."
           }
         },
         {
@@ -1702,16 +1537,11 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p06_q1",
-          "type": "mcq",
-          "prompt": "Le produit scalaire de deux vecteurs est :",
-          "options": [
-            "Un nombre réel",
-            "Un point de l’espace",
-            "Une base de l’espace",
-            "Un vecteur de l’espace"
-          ],
+          "type": "fill_words",
+          "prompt": "Le produit scalaire de deux vecteurs de l'espace est un ___.",
+          "options": ["nombre réel","vecteur","point","plan"],
           "correctAnswerIndex": 0,
-          "explanation": "Par définition, le produit scalaire est un nombre réel, calculé à partir des normes et de l’angle."
+          "explanation": "Le produit scalaire $\\vec{u} \\cdot \\vec{v}$ est un nombre réel, pas un vecteur."
         },
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p06_q2",
@@ -1741,16 +1571,11 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p06_q4",
-          "type": "mcq",
-          "prompt": "Dans un tétraèdre régulier $ABCD$ de côté $a$, le produit scalaire des vecteurs $\\overrightarrow{AB}$ et $\\overrightarrow{CD}$, portés par deux arêtes opposées, vaut :",
-          "options": [
-            "$\\frac{a^2}{2}$",
-            "$-\\frac{a^2}{2}$",
-            "$a^2$",
-            "$0$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "$\\overrightarrow{AB} \\cdot \\overrightarrow{CD} = \\overrightarrow{AB} \\cdot \\overrightarrow{AD} - \\overrightarrow{AB} \\cdot \\overrightarrow{AC} = \\frac{a^2}{2} - \\frac{a^2}{2} = 0$ : les deux directions sont orthogonales."
+          "type": "true_false",
+          "prompt": "Dans un tétraèdre régulier $ABCD$ de côté $a$, le produit scalaire de $\\overrightarrow{AB}$ et $\\overrightarrow{CD}$ vaut $\\frac{a^2}{2}$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : deux arêtes opposées d'un tétraèdre régulier sont orthogonales, donc ce produit scalaire vaut $0$."
         },
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p06_q5",
@@ -1767,16 +1592,11 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p06_q6",
-          "type": "mcq",
-          "prompt": "Dans une base orthonormée, le produit scalaire des vecteurs de coordonnées $(1 ; 2 ; -3)$ et $(2 ; -1 ; 2)$ vaut :",
-          "options": [
-            "$6$",
-            "$-6$",
-            "$0$",
-            "$-2$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "On calcule $1 \\times 2 + 2 \\times (-1) + (-3) \\times 2 = 2 - 2 - 6 = -6$."
+          "type": "fill_words",
+          "prompt": "Dans une base orthonormée, le produit scalaire des vecteurs de coordonnées $(1 ; 2 ; -3)$ et $(2 ; -1 ; 2)$ vaut ___.",
+          "options": ["$-6$","$6$","$0$","$-2$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$1 \\times 2 + 2 \\times (-1) + (-3) \\times 2 = 2 - 2 - 6 = -6$."
         },
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p06_relier",
@@ -1866,16 +1686,11 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
           "paragraphText": "• Exemple : les points de coordonnées $(2 ; 3 ; 1)$ et $(-1 ; 2 ; 1)$ donnent un vecteur de coordonnées $(-3 ; -1 ; 0)$.\nLa somme des carrés vaut $10$, donc la distance est la racine carrée de $10$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p07_q2",
-            "type": "mcq",
-            "prompt": "Dans un repère orthonormé, la distance entre les points $(2 ; 3 ; 1)$ et $(-1 ; 2 ; 1)$ vaut :",
-            "options": [
-              "$10$",
-              "$\\sqrt{10}$",
-              "$4$",
-              "$\\sqrt{12}$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "On calcule la racine carrée de $9 + 1 + 0$, c’est-à-dire la racine carrée de $10$."
+            "type": "fill_words",
+            "prompt": "Dans un repère orthonormé, la distance entre les points $(2 ; 3 ; 1)$ et $(-1 ; 2 ; 1)$ vaut ___.",
+            "options": ["$\\sqrt{10}$","$10$","$4$","$\\sqrt{12}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\sqrt{(-3)^2 + (-1)^2 + 0^2} = \\sqrt{10}$."
           }
         },
         {
@@ -1887,16 +1702,11 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
           "paragraphText": "• Méthode : avec des points de l’espace, on calcule les coordonnées des vecteurs, puis leurs produits scalaires deux à deux, rang par rang.\nPar exemple, pour les vecteurs $(1 ; -2 ; 3)$ et $(-1 ; 1 ; -2)$, on obtient $-1 - 2 - 6 = -9$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p07_q3",
-            "type": "mcq",
-            "prompt": "Dans une base orthonormée, que vaut le produit scalaire des vecteurs de coordonnées $(1 ; -2 ; 3)$ et $(-1 ; 1 ; -2)$ ?",
-            "options": [
-              "$36$",
-              "$-26$",
-              "$-9$",
-              "$9$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "On calcule $1 \\times (-1) + (-2) \\times 1 + 3 \\times (-2) = -1 - 2 - 6 = -9$."
+            "type": "fill_words",
+            "prompt": "Dans une base orthonormée, le produit scalaire des vecteurs de coordonnées $(1 ; -2 ; 3)$ et $(-1 ; 1 ; -2)$ vaut ___.",
+            "options": ["$-9$","$9$","$-26$","$36$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$1 \\times (-1) + (-2) \\times 1 + 3 \\times (-2) = -1 - 2 - 6 = -9$."
           }
         },
         {
@@ -1908,16 +1718,11 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
           "paragraphText": "• Exemple : deux vecteurs de coordonnées $(2 ; 1 ; 0)$ et $(-1 ; 2 ; 4)$ ont des normes respectives la racine carrée de $5$ et la racine carrée de $21$.\nLeur produit scalaire vaut $0$ : c’est le test qui prouve leur orthogonalité.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p07_q4",
-            "type": "mcq",
-            "prompt": "Dans une base orthonormée, le produit scalaire des vecteurs de coordonnées $(2 ; 1 ; 0)$ et $(-1 ; 2 ; 4)$ vaut :",
-            "options": [
-              "$5$, donc ils sont colinéaires",
-              "$-4$, donc ils sont opposés",
-              "$21$, donc ils sont égaux",
-              "$0$, donc ils sont orthogonaux"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "On calcule $2 \\times (-1) + 1 \\times 2 + 0 \\times 4 = 0$ : un produit nul signifie des vecteurs orthogonaux."
+            "type": "true_false",
+            "prompt": "Dans une base orthonormée, les vecteurs de coordonnées $(2 ; 1 ; 0)$ et $(-1 ; 2 ; 4)$ sont orthogonaux.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : leur produit scalaire vaut $2 \\times (-1) + 1 \\times 2 + 0 \\times 4 = 0$."
           }
         },
         {
@@ -2011,42 +1816,27 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p07_q2",
-          "type": "mcq",
-          "prompt": "Dans un repère orthonormé, la distance entre les points $(2 ; 3 ; 1)$ et $(-1 ; 2 ; 1)$ vaut :",
-          "options": [
-            "$10$",
-            "$\\sqrt{10}$",
-            "$4$",
-            "$\\sqrt{12}$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "On calcule la racine carrée de $9 + 1 + 0$, c’est-à-dire la racine carrée de $10$."
+          "type": "fill_words",
+          "prompt": "Dans un repère orthonormé, la distance entre les points $(2 ; 3 ; 1)$ et $(-1 ; 2 ; 1)$ vaut ___.",
+          "options": ["$\\sqrt{10}$","$10$","$4$","$\\sqrt{12}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\sqrt{(-3)^2 + (-1)^2 + 0^2} = \\sqrt{10}$."
         },
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p07_q3",
-          "type": "mcq",
-          "prompt": "Dans une base orthonormée, que vaut le produit scalaire des vecteurs de coordonnées $(1 ; -2 ; 3)$ et $(-1 ; 1 ; -2)$ ?",
-          "options": [
-            "$36$",
-            "$-26$",
-            "$-9$",
-            "$9$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "On calcule $1 \\times (-1) + (-2) \\times 1 + 3 \\times (-2) = -1 - 2 - 6 = -9$."
+          "type": "fill_words",
+          "prompt": "Dans une base orthonormée, le produit scalaire des vecteurs de coordonnées $(1 ; -2 ; 3)$ et $(-1 ; 1 ; -2)$ vaut ___.",
+          "options": ["$-9$","$9$","$-26$","$36$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$1 \\times (-1) + (-2) \\times 1 + 3 \\times (-2) = -1 - 2 - 6 = -9$."
         },
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p07_q4",
-          "type": "mcq",
-          "prompt": "Dans une base orthonormée, le produit scalaire des vecteurs de coordonnées $(2 ; 1 ; 0)$ et $(-1 ; 2 ; 4)$ vaut :",
-          "options": [
-            "$5$, donc ils sont colinéaires",
-            "$-4$, donc ils sont opposés",
-            "$21$, donc ils sont égaux",
-            "$0$, donc ils sont orthogonaux"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "On calcule $2 \\times (-1) + 1 \\times 2 + 0 \\times 4 = 0$ : un produit nul signifie des vecteurs orthogonaux."
+          "type": "true_false",
+          "prompt": "Dans une base orthonormée, les vecteurs de coordonnées $(2 ; 1 ; 0)$ et $(-1 ; 2 ; 4)$ sont orthogonaux.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : leur produit scalaire vaut $2 \\times (-1) + 1 \\times 2 + 0 \\times 4 = 0$."
         },
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p07_q5",

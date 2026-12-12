@@ -44,15 +44,15 @@ export const GEO_2DE_T2_L02_MILIEU_TROPICAL: CurriculumChapter = {
           "paragraphText": "Le milieu tropical occupe le centre et le nord de la Côte d'Ivoire, au-delà du 8e parallèle, jusqu'aux frontières du Mali, du Burkina Faso et de la Guinée.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l02_milieu_tropical_p01_q1",
-            "type": "mcq",
-            "prompt": "Quelle partie du pays le milieu tropical occupe-t-il ?",
+            "type": "fill_words",
+            "prompt": "Le milieu tropical occupe le centre et le ___ de la Côte d'Ivoire.",
             "options": [
-              "Le littoral et le sud-ouest",
-              "Uniquement l'ouest montagneux",
-              "Le centre et le nord",
-              "Uniquement la région d'Abidjan"
+              "nord",
+              "sud",
+              "littoral",
+              "sud-ouest"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le milieu tropical couvre le centre et le nord, au-delà du 8e parallèle."
           }
         },
@@ -86,15 +86,15 @@ export const GEO_2DE_T2_L02_MILIEU_TROPICAL: CurriculumChapter = {
           "paragraphText": "Bouaké, Korhogo, Yamoussoukro, Odienné, Ferkessédougou, Bouna, Katiola, Séguéla sont des villes du milieu tropical.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l02_milieu_tropical_p01_q3",
-            "type": "mcq",
-            "prompt": "Laquelle de ces villes appartient au milieu tropical ?",
+            "type": "fill_words",
+            "prompt": "La ville de ___ appartient au milieu tropical.",
             "options": [
+              "Korhogo",
               "San Pedro",
               "Aboisso",
-              "Grand-Lahou",
-              "Korhogo"
+              "Grand-Lahou"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Korhogo est dans le nord ; les trois autres sont dans le sud."
           }
         },
@@ -107,16 +107,14 @@ export const GEO_2DE_T2_L02_MILIEU_TROPICAL: CurriculumChapter = {
           "paragraphText": "Le relief du milieu tropical est monotone : il est fait de plateaux étagés, qui s'élèvent vers le nord.\nLeurs altitudes vont de 300 à 900 m.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l02_milieu_tropical_p01_q4",
-            "type": "mcq",
-            "prompt": "Quelle forme de relief domine le milieu tropical ?",
+            "type": "true_false",
+            "prompt": "Ce sont les plaines littorales qui dominent le relief du milieu tropical.",
             "options": [
-              "Les plaines littorales",
-              "Les plateaux",
-              "Les hautes montagnes",
-              "Les dunes de sable"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le milieu tropical est un pays de plateaux étagés (300 à 900 m)."
+            "explanation": "Faux : ce sont les plateaux qui dominent, étagés de 300 à 900 m."
           }
         },
         {
@@ -186,15 +184,15 @@ export const GEO_2DE_T2_L02_MILIEU_TROPICAL: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_hg_geographie_t2_l02_milieu_tropical_p01_q1",
-          "type": "mcq",
-          "prompt": "Quelle partie du pays le milieu tropical occupe-t-il ?",
+          "type": "fill_words",
+          "prompt": "Le milieu tropical occupe le centre et le ___ de la Côte d'Ivoire.",
           "options": [
-            "Le littoral et le sud-ouest",
-            "Uniquement l'ouest montagneux",
-            "Le centre et le nord",
-            "Uniquement la région d'Abidjan"
+            "nord",
+            "sud",
+            "littoral",
+            "sud-ouest"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le milieu tropical couvre le centre et le nord, au-delà du 8e parallèle."
         },
         {
@@ -212,29 +210,27 @@ export const GEO_2DE_T2_L02_MILIEU_TROPICAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t2_l02_milieu_tropical_p01_q3",
-          "type": "mcq",
-          "prompt": "Laquelle de ces villes appartient au milieu tropical ?",
+          "type": "fill_words",
+          "prompt": "La ville de ___ appartient au milieu tropical.",
           "options": [
+            "Korhogo",
             "San Pedro",
             "Aboisso",
-            "Grand-Lahou",
-            "Korhogo"
+            "Grand-Lahou"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Korhogo est dans le nord ; les trois autres sont dans le sud."
         },
         {
           "id": "seconde_a_hg_geographie_t2_l02_milieu_tropical_p01_q4",
-          "type": "mcq",
-          "prompt": "Quelle forme de relief domine le milieu tropical ?",
+          "type": "true_false",
+          "prompt": "Ce sont les plaines littorales qui dominent le relief du milieu tropical.",
           "options": [
-            "Les plaines littorales",
-            "Les plateaux",
-            "Les hautes montagnes",
-            "Les dunes de sable"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le milieu tropical est un pays de plateaux étagés (300 à 900 m)."
+          "explanation": "Faux : ce sont les plateaux qui dominent, étagés de 300 à 900 m."
         },
         {
           "id": "seconde_a_hg_geographie_t2_l02_milieu_tropical_p01_q5",
@@ -325,16 +321,16 @@ export const GEO_2DE_T2_L02_MILIEU_TROPICAL: CurriculumChapter = {
           "paragraphText": "• Régime bimodal : deux saisons des pluies dans l'année (Centre, V Baoulé).\n• Régime unimodal : une seule saison des pluies (Nord, Nord-Ouest).",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l02_milieu_tropical_p02_q2",
-            "type": "mcq",
-            "prompt": "Que signifie un régime de pluies « unimodal » ?",
+            "type": "fill_words",
+            "prompt": "Un régime de pluies « ___ » signifie une seule saison des pluies dans l'année.",
             "options": [
-              "Deux saisons des pluies dans l'année",
-              "Il pleut tous les jours de l'année",
-              "Il ne pleut jamais",
-              "Une seule saison des pluies dans l'année"
+              "unimodal",
+              "bimodal",
+              "équatorial",
+              "polaire"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Uni = un : une seule saison des pluies."
+            "correctAnswerIndex": 0,
+            "explanation": "Uni = un : une seule saison des pluies. Bi = deux : deux saisons des pluies."
           }
         },
         {
@@ -367,16 +363,14 @@ export const GEO_2DE_T2_L02_MILIEU_TROPICAL: CurriculumChapter = {
           "paragraphText": "L'harmattan est un vent chaud et sec qui souffle du désert du Sahara vers le sud.\nDans le milieu tropical, il souffle de novembre à février et favorise les feux de brousse.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l02_milieu_tropical_p02_q4",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que l'harmattan ?",
+            "type": "true_false",
+            "prompt": "L'harmattan est un vent chaud et sec venu du Sahara.",
             "options": [
-              "Un vent humide venu de l'océan Atlantique",
-              "Un vent chaud et sec venu du Sahara",
-              "Une pluie abondante de saison chaude",
-              "Un courant marin le long de la côte"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'harmattan est un vent sec du Sahara, de novembre à février."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l'harmattan souffle du Sahara pendant la saison sèche."
           }
         },
         {
@@ -388,13 +382,13 @@ export const GEO_2DE_T2_L02_MILIEU_TROPICAL: CurriculumChapter = {
           "paragraphText": "La végétation est dominée par la savane :\n• au centre, une savane arborée avec des forêts galeries le long des cours d'eau ;\n• au nord, une savane plus claire, avec des forêts claires et des bois sacrés (Korhogo).",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l02_milieu_tropical_p02_q5",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qu'une forêt galerie ?",
+            "type": "fill_words",
+            "prompt": "Une forêt ___ est une bande de forêt qui longe un cours d'eau dans la savane.",
             "options": [
-              "Une bande de forêt qui longe un cours d'eau dans la savane",
-              "Une forêt plantée en rangs par les hommes",
-              "Une forêt dense qui couvre tout le nord du pays",
-              "Une forêt qui pousse au bord de la mer"
+              "galerie",
+              "sempervirente",
+              "classée",
+              "dense"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Dans la savane, la forêt se maintient en galerie le long des cours d'eau, là où il y a de l'eau."
@@ -459,16 +453,16 @@ export const GEO_2DE_T2_L02_MILIEU_TROPICAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t2_l02_milieu_tropical_p02_q2",
-          "type": "mcq",
-          "prompt": "Que signifie un régime de pluies « unimodal » ?",
+          "type": "fill_words",
+          "prompt": "Un régime de pluies « ___ » signifie une seule saison des pluies dans l'année.",
           "options": [
-            "Deux saisons des pluies dans l'année",
-            "Il pleut tous les jours de l'année",
-            "Il ne pleut jamais",
-            "Une seule saison des pluies dans l'année"
+            "unimodal",
+            "bimodal",
+            "équatorial",
+            "polaire"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Uni = un : une seule saison des pluies."
+          "correctAnswerIndex": 0,
+          "explanation": "Uni = un : une seule saison des pluies. Bi = deux : deux saisons des pluies."
         },
         {
           "id": "seconde_a_hg_geographie_t2_l02_milieu_tropical_p02_q3",
@@ -485,26 +479,24 @@ export const GEO_2DE_T2_L02_MILIEU_TROPICAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t2_l02_milieu_tropical_p02_q4",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que l'harmattan ?",
+          "type": "true_false",
+          "prompt": "L'harmattan est un vent chaud et sec venu du Sahara.",
           "options": [
-            "Un vent humide venu de l'océan Atlantique",
-            "Un vent chaud et sec venu du Sahara",
-            "Une pluie abondante de saison chaude",
-            "Un courant marin le long de la côte"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'harmattan est un vent sec du Sahara, de novembre à février."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l'harmattan souffle du Sahara pendant la saison sèche."
         },
         {
           "id": "seconde_a_hg_geographie_t2_l02_milieu_tropical_p02_q5",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qu'une forêt galerie ?",
+          "type": "fill_words",
+          "prompt": "Une forêt ___ est une bande de forêt qui longe un cours d'eau dans la savane.",
           "options": [
-            "Une bande de forêt qui longe un cours d'eau dans la savane",
-            "Une forêt plantée en rangs par les hommes",
-            "Une forêt dense qui couvre tout le nord du pays",
-            "Une forêt qui pousse au bord de la mer"
+            "galerie",
+            "sempervirente",
+            "classée",
+            "dense"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Dans la savane, la forêt se maintient en galerie le long des cours d'eau, là où il y a de l'eau."
@@ -564,15 +556,15 @@ export const GEO_2DE_T2_L02_MILIEU_TROPICAL: CurriculumChapter = {
           "paragraphText": "• Malinké : au Nord-Ouest.\n• Sénoufo : dans les savanes du Nord.\n• Akan : au Centre et au Nord-Est.\n• Lobi : au Nord-Est.\nS'y ajoute une forte population étrangère.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l02_milieu_tropical_p03_q1",
-            "type": "mcq",
-            "prompt": "Quel peuple occupe les savanes du Nord, autour de Korhogo ?",
+            "type": "fill_words",
+            "prompt": "Les ___ occupent les savanes du Nord, autour de Korhogo.",
             "options": [
-              "Les Krou",
-              "Les peuples lagunaires",
-              "Les Sénoufo",
-              "Les Mandé du Sud"
+              "Sénoufo",
+              "Krou",
+              "Akan",
+              "lagunaires"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Les Sénoufo vivent dans les savanes du Nord ; Krou et lagunaires sont au sud."
           }
         },
@@ -606,16 +598,14 @@ export const GEO_2DE_T2_L02_MILIEU_TROPICAL: CurriculumChapter = {
           "paragraphText": "Les contraintes naturelles (sols pauvres, pluies irrégulières) limitent les activités.\nBeaucoup de jeunes migrent vers le sud pour trouver du travail.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l02_milieu_tropical_p03_q3",
-            "type": "mcq",
-            "prompt": "Pourquoi beaucoup de jeunes du nord migrent-ils vers le sud ?",
+            "type": "true_false",
+            "prompt": "Beaucoup de jeunes du nord migrent vers le sud parce que le nord est trop peuplé.",
             "options": [
-              "Parce que le nord est trop peuplé et manque de terres",
-              "Parce que le sud est plus sec et plus frais",
-              "Parce que le sud offre plus d'activités et d'emplois",
-              "Parce que les écoles du nord sont réservées aux adultes"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le sud concentre les activités ; les jeunes y cherchent du travail."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : le nord est faiblement peuplé ; les jeunes partent parce que le sud offre plus d'activités et d'emplois."
           }
         },
         {
@@ -669,15 +659,15 @@ export const GEO_2DE_T2_L02_MILIEU_TROPICAL: CurriculumChapter = {
           "paragraphText": "Le milieu tropical est peu urbanisé, mais compte quelques grandes villes :\n• Bouaké, deuxième ville du pays ;\n• Korhogo ;\n• Yamoussoukro, capitale politique.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l02_milieu_tropical_p03_q6",
-            "type": "mcq",
-            "prompt": "Quelle est la deuxième ville de Côte d'Ivoire ?",
+            "type": "fill_words",
+            "prompt": "La deuxième ville de Côte d'Ivoire est ___.",
             "options": [
-              "Korhogo",
               "Bouaké",
+              "Korhogo",
               "Yamoussoukro",
               "Odienné"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Bouaké, au centre, est la deuxième ville du pays après Abidjan."
           }
         },
@@ -706,15 +696,15 @@ export const GEO_2DE_T2_L02_MILIEU_TROPICAL: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_hg_geographie_t2_l02_milieu_tropical_p03_q1",
-          "type": "mcq",
-          "prompt": "Quel peuple occupe les savanes du Nord, autour de Korhogo ?",
+          "type": "fill_words",
+          "prompt": "Les ___ occupent les savanes du Nord, autour de Korhogo.",
           "options": [
-            "Les Krou",
-            "Les peuples lagunaires",
-            "Les Sénoufo",
-            "Les Mandé du Sud"
+            "Sénoufo",
+            "Krou",
+            "Akan",
+            "lagunaires"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Les Sénoufo vivent dans les savanes du Nord ; Krou et lagunaires sont au sud."
         },
         {
@@ -732,16 +722,14 @@ export const GEO_2DE_T2_L02_MILIEU_TROPICAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t2_l02_milieu_tropical_p03_q3",
-          "type": "mcq",
-          "prompt": "Pourquoi beaucoup de jeunes du nord migrent-ils vers le sud ?",
+          "type": "true_false",
+          "prompt": "Beaucoup de jeunes du nord migrent vers le sud parce que le nord est trop peuplé.",
           "options": [
-            "Parce que le nord est trop peuplé et manque de terres",
-            "Parce que le sud est plus sec et plus frais",
-            "Parce que le sud offre plus d'activités et d'emplois",
-            "Parce que les écoles du nord sont réservées aux adultes"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le sud concentre les activités ; les jeunes y cherchent du travail."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : le nord est faiblement peuplé ; les jeunes partent parce que le sud offre plus d'activités et d'emplois."
         },
         {
           "id": "seconde_a_hg_geographie_t2_l02_milieu_tropical_p03_q4",
@@ -771,15 +759,15 @@ export const GEO_2DE_T2_L02_MILIEU_TROPICAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t2_l02_milieu_tropical_p03_q6",
-          "type": "mcq",
-          "prompt": "Quelle est la deuxième ville de Côte d'Ivoire ?",
+          "type": "fill_words",
+          "prompt": "La deuxième ville de Côte d'Ivoire est ___.",
           "options": [
-            "Korhogo",
             "Bouaké",
+            "Korhogo",
             "Yamoussoukro",
             "Odienné"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Bouaké, au centre, est la deuxième ville du pays après Abidjan."
         },
         {
@@ -845,16 +833,16 @@ export const GEO_2DE_T2_L02_MILIEU_TROPICAL: CurriculumChapter = {
           "paragraphText": "L'agriculture commerciale produit pour vendre et exporter :\ncoton, anacarde (noix de cajou), canne à sucre, tabac.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l02_milieu_tropical_p04_q2",
-            "type": "mcq",
-            "prompt": "Laquelle de ces cultures est une culture commerciale du milieu tropical ?",
+            "type": "fill_words",
+            "prompt": "Le ___ est une culture commerciale du milieu tropical.",
             "options": [
-              "Le fonio",
-              "Le mil",
-              "La patate douce",
-              "Le coton"
+              "coton",
+              "mil",
+              "fonio",
+              "sorgho"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le coton est surtout destiné à la vente et à l'industrie : culture commerciale."
+            "correctAnswerIndex": 0,
+            "explanation": "Le coton est vendu (culture commerciale) ; le mil, le fonio et le sorgho nourrissent la population (cultures vivrières)."
           }
         },
         {
@@ -866,15 +854,15 @@ export const GEO_2DE_T2_L02_MILIEU_TROPICAL: CurriculumChapter = {
           "paragraphText": "Les méthodes agricoles restent rudimentaires :\n• culture sur brûlis, associations de cultures ;\n• outils traditionnels : daba, machette, pioche ;\n• peu de machines, peu d'engrais, peu d'irrigation.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l02_milieu_tropical_p04_q3",
-            "type": "mcq",
-            "prompt": "Lequel de ces éléments caractérise l'agriculture traditionnelle du milieu tropical ?",
+            "type": "fill_words",
+            "prompt": "Dans l'agriculture traditionnelle du milieu tropical, on travaille avec des outils comme la ___.",
             "options": [
-              "L'usage généralisé de tracteurs et d'irrigation",
-              "L'emploi massif d'engrais chimiques",
-              "L'usage d'outils traditionnels comme la daba",
-              "La culture sous serre climatisée"
+              "daba",
+              "moissonneuse",
+              "pompe",
+              "serre"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Les paysans utilisent surtout la daba et la machette ; la mécanisation est faible."
           }
         },
@@ -929,16 +917,14 @@ export const GEO_2DE_T2_L02_MILIEU_TROPICAL: CurriculumChapter = {
           "paragraphText": "L'élevage reste surtout traditionnel.\nPour le moderniser, l'État encadre les éleveurs avec l'ANADER (Agence nationale d'appui au développement rural).",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l02_milieu_tropical_p04_q6",
-            "type": "mcq",
-            "prompt": "Quelle structure de l'État encadre les éleveurs pour moderniser l'élevage ?",
+            "type": "true_false",
+            "prompt": "L'ANADER est la structure de l'État qui encadre les éleveurs pour moderniser l'élevage.",
             "options": [
-              "La SODEFOR",
-              "Le CIAPOL",
-              "La SIR",
-              "L'ANADER"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "L'ANADER appuie le développement rural, dont l'élevage."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l'ANADER (Agence nationale d'appui au développement rural) encadre agriculteurs et éleveurs."
           }
         },
         {
@@ -979,28 +965,28 @@ export const GEO_2DE_T2_L02_MILIEU_TROPICAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t2_l02_milieu_tropical_p04_q2",
-          "type": "mcq",
-          "prompt": "Laquelle de ces cultures est une culture commerciale du milieu tropical ?",
+          "type": "fill_words",
+          "prompt": "Le ___ est une culture commerciale du milieu tropical.",
           "options": [
-            "Le fonio",
-            "Le mil",
-            "La patate douce",
-            "Le coton"
+            "coton",
+            "mil",
+            "fonio",
+            "sorgho"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le coton est surtout destiné à la vente et à l'industrie : culture commerciale."
+          "correctAnswerIndex": 0,
+          "explanation": "Le coton est vendu (culture commerciale) ; le mil, le fonio et le sorgho nourrissent la population (cultures vivrières)."
         },
         {
           "id": "seconde_a_hg_geographie_t2_l02_milieu_tropical_p04_q3",
-          "type": "mcq",
-          "prompt": "Lequel de ces éléments caractérise l'agriculture traditionnelle du milieu tropical ?",
+          "type": "fill_words",
+          "prompt": "Dans l'agriculture traditionnelle du milieu tropical, on travaille avec des outils comme la ___.",
           "options": [
-            "L'usage généralisé de tracteurs et d'irrigation",
-            "L'emploi massif d'engrais chimiques",
-            "L'usage d'outils traditionnels comme la daba",
-            "La culture sous serre climatisée"
+            "daba",
+            "moissonneuse",
+            "pompe",
+            "serre"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Les paysans utilisent surtout la daba et la machette ; la mécanisation est faible."
         },
         {
@@ -1031,16 +1017,14 @@ export const GEO_2DE_T2_L02_MILIEU_TROPICAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t2_l02_milieu_tropical_p04_q6",
-          "type": "mcq",
-          "prompt": "Quelle structure de l'État encadre les éleveurs pour moderniser l'élevage ?",
+          "type": "true_false",
+          "prompt": "L'ANADER est la structure de l'État qui encadre les éleveurs pour moderniser l'élevage.",
           "options": [
-            "La SODEFOR",
-            "Le CIAPOL",
-            "La SIR",
-            "L'ANADER"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "L'ANADER appuie le développement rural, dont l'élevage."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l'ANADER (Agence nationale d'appui au développement rural) encadre agriculteurs et éleveurs."
         },
         {
           "id": "seconde_a_hg_geographie_t2_l02_milieu_tropical_p04_q7",
@@ -1084,15 +1068,15 @@ export const GEO_2DE_T2_L02_MILIEU_TROPICAL: CurriculumChapter = {
           "paragraphText": "L'agro-industrie transforme les produits agricoles sur place :\n• complexes sucriers de Ferkessédougou et de Borotou ;\n• usines d'égrenage du coton (Korhogo, M'Bengué) ;\n• usines de transformation de l'anacarde.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l02_milieu_tropical_p05_q1",
-            "type": "mcq",
-            "prompt": "Quelle est l'activité d'une usine d'égrenage du coton ?",
+            "type": "fill_words",
+            "prompt": "Une usine d'égrenage sépare la fibre de ___ de ses graines.",
             "options": [
-              "Fabriquer du sucre à partir de la canne",
-              "Séparer la fibre de coton de ses graines",
-              "Extraire l'or des roches",
-              "Raffiner le pétrole brut"
+              "coton",
+              "cacao",
+              "canne",
+              "palmier"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Égrener le coton, c'est séparer la fibre des graines."
           }
         },
@@ -1105,16 +1089,14 @@ export const GEO_2DE_T2_L02_MILIEU_TROPICAL: CurriculumChapter = {
           "paragraphText": "Bouaké est l'exception industrielle du milieu tropical, avec une zone industrielle.\nOn y trouve notamment l'usine textile des Établissements Robert Gonfreville (ERG).",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l02_milieu_tropical_p05_q2",
-            "type": "mcq",
-            "prompt": "Quelle ville du milieu tropical possède une véritable zone industrielle ?",
+            "type": "true_false",
+            "prompt": "Bouna est la ville du milieu tropical qui possède une véritable zone industrielle.",
             "options": [
-              "Bouna",
-              "Kong",
-              "Odienné",
-              "Bouaké"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Bouaké fait exception, avec sa zone industrielle et l'usine textile Gonfreville."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : c'est Bouaké qui possède une véritable zone industrielle."
           }
         },
         {
@@ -1210,15 +1192,14 @@ export const GEO_2DE_T2_L02_MILIEU_TROPICAL: CurriculumChapter = {
           "paragraphText": "Rappel :\n• primaire : produire à partir de la nature (agriculture, élevage) ;\n• secondaire : transformer (usines) ;\n• tertiaire : services (commerce, transport, tourisme, artisanat de vente).",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l02_milieu_tropical_p05_q7",
-            "type": "mcq",
-            "prompt": "L'usine textile Gonfreville de Bouaké appartient à quel secteur ?",
+            "type": "fill_words",
+            "prompt": "L'usine textile Gonfreville de Bouaké transforme le coton : elle appartient au secteur ___.",
             "options": [
-              "Le secteur primaire",
-              "Le secteur secondaire",
-              "Le secteur tertiaire",
-              "Le secteur informel"
+              "secondaire",
+              "primaire",
+              "tertiaire"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Une usine textile transforme le coton en tissu : secteur secondaire."
           }
         }
@@ -1226,29 +1207,27 @@ export const GEO_2DE_T2_L02_MILIEU_TROPICAL: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_hg_geographie_t2_l02_milieu_tropical_p05_q1",
-          "type": "mcq",
-          "prompt": "Quelle est l'activité d'une usine d'égrenage du coton ?",
+          "type": "fill_words",
+          "prompt": "Une usine d'égrenage sépare la fibre de ___ de ses graines.",
           "options": [
-            "Fabriquer du sucre à partir de la canne",
-            "Séparer la fibre de coton de ses graines",
-            "Extraire l'or des roches",
-            "Raffiner le pétrole brut"
+            "coton",
+            "cacao",
+            "canne",
+            "palmier"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Égrener le coton, c'est séparer la fibre des graines."
         },
         {
           "id": "seconde_a_hg_geographie_t2_l02_milieu_tropical_p05_q2",
-          "type": "mcq",
-          "prompt": "Quelle ville du milieu tropical possède une véritable zone industrielle ?",
+          "type": "true_false",
+          "prompt": "Bouna est la ville du milieu tropical qui possède une véritable zone industrielle.",
           "options": [
-            "Bouna",
-            "Kong",
-            "Odienné",
-            "Bouaké"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Bouaké fait exception, avec sa zone industrielle et l'usine textile Gonfreville."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c'est Bouaké qui possède une véritable zone industrielle."
         },
         {
           "id": "seconde_a_hg_geographie_t2_l02_milieu_tropical_p05_q3",
@@ -1304,15 +1283,14 @@ export const GEO_2DE_T2_L02_MILIEU_TROPICAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t2_l02_milieu_tropical_p05_q7",
-          "type": "mcq",
-          "prompt": "L'usine textile Gonfreville de Bouaké appartient à quel secteur ?",
+          "type": "fill_words",
+          "prompt": "L'usine textile Gonfreville de Bouaké transforme le coton : elle appartient au secteur ___.",
           "options": [
-            "Le secteur primaire",
-            "Le secteur secondaire",
-            "Le secteur tertiaire",
-            "Le secteur informel"
+            "secondaire",
+            "primaire",
+            "tertiaire"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Une usine textile transforme le coton en tissu : secteur secondaire."
         }
       ]
@@ -1345,13 +1323,13 @@ export const GEO_2DE_T2_L02_MILIEU_TROPICAL: CurriculumChapter = {
           "paragraphText": "Pour redynamiser le nord, l'État mise sur l'agro-industrie et le secteur privé.\nL'objectif : transformer sur place le coton, l'anacarde et le riz.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l02_milieu_tropical_p06_q1",
-            "type": "mcq",
-            "prompt": "Sur quoi l'État mise-t-il pour redynamiser le milieu tropical ?",
+            "type": "fill_words",
+            "prompt": "Pour redynamiser le milieu tropical, l'État mise sur l'___ et la transformation locale des produits agricoles.",
             "options": [
-              "Sur l'agro-industrie et la transformation locale des produits agricoles",
-              "Sur la fermeture des usines et le retour aux outils traditionnels",
-              "Sur l'exploitation du pétrole dans les savanes du nord",
-              "Sur le départ de toute la population vers Abidjan"
+              "agro-industrie",
+              "orpaillage",
+              "exode",
+              "immigration"
             ],
             "correctAnswerIndex": 0,
             "explanation": "L'agro-industrie transforme le coton, l'anacarde et le riz sur place."
@@ -1387,16 +1365,14 @@ export const GEO_2DE_T2_L02_MILIEU_TROPICAL: CurriculumChapter = {
           "paragraphText": "Pour attirer les entreprises dans le nord, l'État leur accorde des allègements fiscaux : elles paient moins d'impôts si elles s'y installent.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l02_milieu_tropical_p06_q3",
-            "type": "mcq",
-            "prompt": "Pourquoi l'État accorde-t-il des allègements fiscaux aux entreprises du nord ?",
+            "type": "true_false",
+            "prompt": "L'État accorde des allègements fiscaux aux entreprises pour les inciter à s'installer dans le milieu tropical.",
             "options": [
-              "Pour les obliger à quitter la région",
-              "Pour les inciter à s'installer dans le milieu tropical",
-              "Pour augmenter le prix des produits agricoles",
-              "Pour financer les entreprises du sud"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Payer moins d'impôts rend l'installation dans le nord plus attractive."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : payer moins d'impôts attire les entreprises dans le nord."
           }
         },
         {
@@ -1450,15 +1426,15 @@ export const GEO_2DE_T2_L02_MILIEU_TROPICAL: CurriculumChapter = {
           "paragraphText": "Les principaux impôts payés sont :\n• l'impôt foncier (sur les terrains et maisons) ;\n• la patente (payée par les commerçants et entreprises) ;\n• l'impôt sur les bénéfices ;\n• les taxes communales ;\n• la TVA (sur la consommation).",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l02_milieu_tropical_p06_q6",
-            "type": "mcq",
-            "prompt": "Quel impôt est payé par les commerçants pour exercer leur activité ?",
+            "type": "fill_words",
+            "prompt": "Les commerçants paient un impôt appelé la ___ pour exercer leur activité.",
             "options": [
-              "L'impôt foncier",
-              "La taxe sur les plages",
-              "La patente",
-              "Le droit de pêche"
+              "patente",
+              "vignette",
+              "redevance",
+              "dîme"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La patente est l'impôt payé par les commerçants et entreprises."
           }
         },
@@ -1487,13 +1463,13 @@ export const GEO_2DE_T2_L02_MILIEU_TROPICAL: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_hg_geographie_t2_l02_milieu_tropical_p06_q1",
-          "type": "mcq",
-          "prompt": "Sur quoi l'État mise-t-il pour redynamiser le milieu tropical ?",
+          "type": "fill_words",
+          "prompt": "Pour redynamiser le milieu tropical, l'État mise sur l'___ et la transformation locale des produits agricoles.",
           "options": [
-            "Sur l'agro-industrie et la transformation locale des produits agricoles",
-            "Sur la fermeture des usines et le retour aux outils traditionnels",
-            "Sur l'exploitation du pétrole dans les savanes du nord",
-            "Sur le départ de toute la population vers Abidjan"
+            "agro-industrie",
+            "orpaillage",
+            "exode",
+            "immigration"
           ],
           "correctAnswerIndex": 0,
           "explanation": "L'agro-industrie transforme le coton, l'anacarde et le riz sur place."
@@ -1513,16 +1489,14 @@ export const GEO_2DE_T2_L02_MILIEU_TROPICAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t2_l02_milieu_tropical_p06_q3",
-          "type": "mcq",
-          "prompt": "Pourquoi l'État accorde-t-il des allègements fiscaux aux entreprises du nord ?",
+          "type": "true_false",
+          "prompt": "L'État accorde des allègements fiscaux aux entreprises pour les inciter à s'installer dans le milieu tropical.",
           "options": [
-            "Pour les obliger à quitter la région",
-            "Pour les inciter à s'installer dans le milieu tropical",
-            "Pour augmenter le prix des produits agricoles",
-            "Pour financer les entreprises du sud"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Payer moins d'impôts rend l'installation dans le nord plus attractive."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : payer moins d'impôts attire les entreprises dans le nord."
         },
         {
           "id": "seconde_a_hg_geographie_t2_l02_milieu_tropical_p06_q4",
@@ -1552,15 +1526,15 @@ export const GEO_2DE_T2_L02_MILIEU_TROPICAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t2_l02_milieu_tropical_p06_q6",
-          "type": "mcq",
-          "prompt": "Quel impôt est payé par les commerçants pour exercer leur activité ?",
+          "type": "fill_words",
+          "prompt": "Les commerçants paient un impôt appelé la ___ pour exercer leur activité.",
           "options": [
-            "L'impôt foncier",
-            "La taxe sur les plages",
-            "La patente",
-            "Le droit de pêche"
+            "patente",
+            "vignette",
+            "redevance",
+            "dîme"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La patente est l'impôt payé par les commerçants et entreprises."
         },
         {

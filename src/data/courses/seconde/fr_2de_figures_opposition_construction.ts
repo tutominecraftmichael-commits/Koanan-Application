@@ -65,13 +65,13 @@ export const FR_2DE_PL_L05C_FIGURES_OPPOSITION_CONSTRUCTION: CurriculumChapter =
           "paragraphText": "L'oxymore associe deux termes de sens contraire dans une même expression, souvent un nom et un adjectif.",
           "exercise": {
             "id": "seconde_a_francais_pl_l05c_figures_opposition_construction_p01_q2",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qu'un oxymore ?",
+            "type": "fill_words",
+            "prompt": "L'oxymore unit deux mots ___ dans une même expression.",
             "options": [
-              "L'union de deux mots contraires dans une même expression",
-              "L'opposition de deux phrases entières",
-              "La répétition d'un mot en début de vers",
-              "Le fait de dire moins pour suggérer plus"
+              "contraires",
+              "synonymes",
+              "identiques",
+              "étrangers"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Les deux contraires sont collés l'un à l'autre."
@@ -107,16 +107,15 @@ export const FR_2DE_PL_L05C_FIGURES_OPPOSITION_CONSTRUCTION: CurriculumChapter =
           "paragraphText": "« Une triste gaieté m'animait. »\nLa tristesse et la gaieté sont réunies : le sentiment est ambigu.",
           "exercise": {
             "id": "seconde_a_francais_pl_l05c_figures_opposition_construction_p01_q4",
-            "type": "mcq",
-            "prompt": "Quelle figure trouve-t-on dans « Une triste gaieté m'animait » ?",
+            "type": "fill_words",
+            "prompt": "« Une triste gaieté m'animait » contient un ___.",
             "options": [
-              "Une gradation",
-              "Un oxymore",
-              "Un euphémisme",
-              "Une anaphore"
+              "oxymore",
+              "euphémisme",
+              "chiasme"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Triste et gaieté sont contraires, dans le même groupe."
+            "correctAnswerIndex": 0,
+            "explanation": "« Triste » et « gaieté » sont des contraires réunis dans la même expression."
           }
         },
         {
@@ -170,16 +169,14 @@ export const FR_2DE_PL_L05C_FIGURES_OPPOSITION_CONSTRUCTION: CurriculumChapter =
           "paragraphText": "Attention : « oxymore » est un nom masculin. On écrit « un oxymore ».",
           "exercise": {
             "id": "seconde_a_francais_pl_l05c_figures_opposition_construction_p01_q7",
-            "type": "mcq",
-            "prompt": "Quelle forme est correcte ?",
+            "type": "true_false",
+            "prompt": "On dit « une oxymore surprenante » : le mot oxymore est féminin.",
             "options": [
-              "Un oxymore surprenant",
-              "Une oxymore surprenante",
-              "Un oxymore surprenante",
-              "Une oxymore surprenant"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Oxymore est masculin."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : oxymore est masculin. On dit « un oxymore surprenant »."
           }
         }
       ],
@@ -199,13 +196,13 @@ export const FR_2DE_PL_L05C_FIGURES_OPPOSITION_CONSTRUCTION: CurriculumChapter =
         },
         {
           "id": "seconde_a_francais_pl_l05c_figures_opposition_construction_p01_q2",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qu'un oxymore ?",
+          "type": "fill_words",
+          "prompt": "L'oxymore unit deux mots ___ dans une même expression.",
           "options": [
-            "L'union de deux mots contraires dans une même expression",
-            "L'opposition de deux phrases entières",
-            "La répétition d'un mot en début de vers",
-            "Le fait de dire moins pour suggérer plus"
+            "contraires",
+            "synonymes",
+            "identiques",
+            "étrangers"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Les deux contraires sont collés l'un à l'autre."
@@ -225,16 +222,15 @@ export const FR_2DE_PL_L05C_FIGURES_OPPOSITION_CONSTRUCTION: CurriculumChapter =
         },
         {
           "id": "seconde_a_francais_pl_l05c_figures_opposition_construction_p01_q4",
-          "type": "mcq",
-          "prompt": "Quelle figure trouve-t-on dans « Une triste gaieté m'animait » ?",
+          "type": "fill_words",
+          "prompt": "« Une triste gaieté m'animait » contient un ___.",
           "options": [
-            "Une gradation",
-            "Un oxymore",
-            "Un euphémisme",
-            "Une anaphore"
+            "oxymore",
+            "euphémisme",
+            "chiasme"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Triste et gaieté sont contraires, dans le même groupe."
+          "correctAnswerIndex": 0,
+          "explanation": "« Triste » et « gaieté » sont des contraires réunis dans la même expression."
         },
         {
           "id": "seconde_a_francais_pl_l05c_figures_opposition_construction_p01_q5",
@@ -264,16 +260,14 @@ export const FR_2DE_PL_L05C_FIGURES_OPPOSITION_CONSTRUCTION: CurriculumChapter =
         },
         {
           "id": "seconde_a_francais_pl_l05c_figures_opposition_construction_p01_q7",
-          "type": "mcq",
-          "prompt": "Quelle forme est correcte ?",
+          "type": "true_false",
+          "prompt": "On dit « une oxymore surprenante » : le mot oxymore est féminin.",
           "options": [
-            "Un oxymore surprenant",
-            "Une oxymore surprenante",
-            "Un oxymore surprenante",
-            "Une oxymore surprenant"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Oxymore est masculin."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : oxymore est masculin. On dit « un oxymore surprenant »."
         }
       ]
     },
@@ -325,15 +319,15 @@ export const FR_2DE_PL_L05C_FIGURES_OPPOSITION_CONSTRUCTION: CurriculumChapter =
           "paragraphText": "« Cocody est tout petit. C'est là sa vraie grandeur. »\nPetit s'oppose à grandeur : la petite taille devient une qualité.",
           "exercise": {
             "id": "seconde_a_francais_pl_l05c_figures_opposition_construction_p02_q2",
-            "type": "mcq",
-            "prompt": "Quels mots s'opposent dans « Cocody est tout petit. C'est là sa vraie grandeur » ?",
+            "type": "fill_words",
+            "prompt": "Dans « Cocody est tout petit. C'est là sa vraie grandeur », le mot « petit » s'oppose au mot « ___ ».",
             "options": [
-              "« Cocody » et « là »",
-              "« est » et « vraie »",
-              "« tout » et « sa »",
-              "« petit » et « grandeur »"
+              "grandeur",
+              "Cocody",
+              "vraie",
+              "tout"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "L'antithèse oppose la taille et la valeur."
           }
         },
@@ -388,13 +382,13 @@ export const FR_2DE_PL_L05C_FIGURES_OPPOSITION_CONSTRUCTION: CurriculumChapter =
           "paragraphText": "L'antithèse souligne un conflit d'idées ou de sentiments et crée un contraste frappant.",
           "exercise": {
             "id": "seconde_a_francais_pl_l05c_figures_opposition_construction_p02_q5",
-            "type": "mcq",
-            "prompt": "Quel est l'effet principal de l'antithèse ?",
+            "type": "fill_words",
+            "prompt": "L'effet principal de l'antithèse est de créer un ___ frappant.",
             "options": [
-              "Créer un contraste frappant",
-              "Adoucir une réalité choquante",
-              "Supprimer des mots inutiles",
-              "Exagérer une quantité"
+              "contraste",
+              "silence",
+              "doute",
+              "résumé"
             ],
             "correctAnswerIndex": 0,
             "explanation": "L'opposition met chaque terme en relief."
@@ -430,16 +424,14 @@ export const FR_2DE_PL_L05C_FIGURES_OPPOSITION_CONSTRUCTION: CurriculumChapter =
           "paragraphText": "• Oxymore : « une obscure clarté » (contraires collés).\n• Antithèse : « petit… grandeur » (contraires séparés).",
           "exercise": {
             "id": "seconde_a_francais_pl_l05c_figures_opposition_construction_p02_q7",
-            "type": "mcq",
-            "prompt": "« Un silence assourdissant. » Antithèse ou oxymore ?",
+            "type": "true_false",
+            "prompt": "« Un silence assourdissant » est un oxymore.",
             "options": [
-              "Une antithèse",
-              "Un oxymore",
-              "Une ironie",
-              "Une inversion"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les contraires sont dans le même groupe nominal."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : « silence » et « assourdissant » sont des contraires collés dans la même expression."
           }
         }
       ],
@@ -459,15 +451,15 @@ export const FR_2DE_PL_L05C_FIGURES_OPPOSITION_CONSTRUCTION: CurriculumChapter =
         },
         {
           "id": "seconde_a_francais_pl_l05c_figures_opposition_construction_p02_q2",
-          "type": "mcq",
-          "prompt": "Quels mots s'opposent dans « Cocody est tout petit. C'est là sa vraie grandeur » ?",
+          "type": "fill_words",
+          "prompt": "Dans « Cocody est tout petit. C'est là sa vraie grandeur », le mot « petit » s'oppose au mot « ___ ».",
           "options": [
-            "« Cocody » et « là »",
-            "« est » et « vraie »",
-            "« tout » et « sa »",
-            "« petit » et « grandeur »"
+            "grandeur",
+            "Cocody",
+            "vraie",
+            "tout"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "L'antithèse oppose la taille et la valeur."
         },
         {
@@ -498,13 +490,13 @@ export const FR_2DE_PL_L05C_FIGURES_OPPOSITION_CONSTRUCTION: CurriculumChapter =
         },
         {
           "id": "seconde_a_francais_pl_l05c_figures_opposition_construction_p02_q5",
-          "type": "mcq",
-          "prompt": "Quel est l'effet principal de l'antithèse ?",
+          "type": "fill_words",
+          "prompt": "L'effet principal de l'antithèse est de créer un ___ frappant.",
           "options": [
-            "Créer un contraste frappant",
-            "Adoucir une réalité choquante",
-            "Supprimer des mots inutiles",
-            "Exagérer une quantité"
+            "contraste",
+            "silence",
+            "doute",
+            "résumé"
           ],
           "correctAnswerIndex": 0,
           "explanation": "L'opposition met chaque terme en relief."
@@ -524,16 +516,14 @@ export const FR_2DE_PL_L05C_FIGURES_OPPOSITION_CONSTRUCTION: CurriculumChapter =
         },
         {
           "id": "seconde_a_francais_pl_l05c_figures_opposition_construction_p02_q7",
-          "type": "mcq",
-          "prompt": "« Un silence assourdissant. » Antithèse ou oxymore ?",
+          "type": "true_false",
+          "prompt": "« Un silence assourdissant » est un oxymore.",
           "options": [
-            "Une antithèse",
-            "Un oxymore",
-            "Une ironie",
-            "Une inversion"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les contraires sont dans le même groupe nominal."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : « silence » et « assourdissant » sont des contraires collés dans la même expression."
         }
       ]
     },
@@ -565,15 +555,15 @@ export const FR_2DE_PL_L05C_FIGURES_OPPOSITION_CONSTRUCTION: CurriculumChapter =
           "paragraphText": "L'ironie consiste à dire le contraire de ce que l'on pense réellement, pour se moquer ou critiquer.",
           "exercise": {
             "id": "seconde_a_francais_pl_l05c_figures_opposition_construction_p03_q1",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que l'ironie ?",
+            "type": "fill_words",
+            "prompt": "L'ironie consiste à dire le ___ de ce qu'on pense pour se moquer.",
             "options": [
-              "Dire exactement ce qu'on pense",
-              "Exagérer une qualité pour la glorifier",
-              "Dire le contraire de ce qu'on pense pour se moquer",
-              "Adoucir une mauvaise nouvelle"
+              "contraire",
+              "double",
+              "résumé",
+              "détail"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "L'ironie repose sur un sens caché."
           }
         },
@@ -628,15 +618,15 @@ export const FR_2DE_PL_L05C_FIGURES_OPPOSITION_CONSTRUCTION: CurriculumChapter =
           "paragraphText": "Pour repérer l'ironie, cherche le décalage entre les mots (souvent positifs) et la situation (négative).\nLe ton et l'exclamation aident aussi.",
           "exercise": {
             "id": "seconde_a_francais_pl_l05c_figures_opposition_construction_p03_q4",
-            "type": "mcq",
-            "prompt": "Quel indice permet de repérer l'ironie ?",
+            "type": "fill_words",
+            "prompt": "On repère l'ironie grâce à un ___ entre les mots et la situation.",
             "options": [
-              "La présence d'un outil de comparaison",
-              "La répétition d'un mot en tête de vers",
-              "Un mot écrit avec une majuscule",
-              "Un décalage entre les mots et la situation"
+              "décalage",
+              "accord parfait",
+              "rapprochement",
+              "lien de cause"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Des éloges dans une situation ridicule signalent l'ironie."
           }
         },
@@ -691,31 +681,29 @@ export const FR_2DE_PL_L05C_FIGURES_OPPOSITION_CONSTRUCTION: CurriculumChapter =
           "paragraphText": "• Ironie : on dit le contraire (« Quelle ponctualité ! » pour un retard).\n• Litote : on dit moins (« Ce n'est pas mauvais » pour « c'est bon »).",
           "exercise": {
             "id": "seconde_a_francais_pl_l05c_figures_opposition_construction_p03_q7",
-            "type": "mcq",
-            "prompt": "Un élève arrive très en retard. « Quelle ponctualité ! » dit le professeur. Quelle figure ?",
+            "type": "true_false",
+            "prompt": "Un élève arrive très en retard et le professeur dit « Quelle ponctualité ! » : c'est un euphémisme.",
             "options": [
-              "Une litote",
-              "Une ironie",
-              "Un euphémisme",
-              "Une gradation"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le professeur dit l'inverse de ce qu'il pense."
+            "explanation": "Faux : c'est une ironie. Le professeur dit le contraire de ce qu'il pense pour se moquer du retard."
           }
         }
       ],
       "exercises": [
         {
           "id": "seconde_a_francais_pl_l05c_figures_opposition_construction_p03_q1",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que l'ironie ?",
+          "type": "fill_words",
+          "prompt": "L'ironie consiste à dire le ___ de ce qu'on pense pour se moquer.",
           "options": [
-            "Dire exactement ce qu'on pense",
-            "Exagérer une qualité pour la glorifier",
-            "Dire le contraire de ce qu'on pense pour se moquer",
-            "Adoucir une mauvaise nouvelle"
+            "contraire",
+            "double",
+            "résumé",
+            "détail"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "L'ironie repose sur un sens caché."
         },
         {
@@ -746,15 +734,15 @@ export const FR_2DE_PL_L05C_FIGURES_OPPOSITION_CONSTRUCTION: CurriculumChapter =
         },
         {
           "id": "seconde_a_francais_pl_l05c_figures_opposition_construction_p03_q4",
-          "type": "mcq",
-          "prompt": "Quel indice permet de repérer l'ironie ?",
+          "type": "fill_words",
+          "prompt": "On repère l'ironie grâce à un ___ entre les mots et la situation.",
           "options": [
-            "La présence d'un outil de comparaison",
-            "La répétition d'un mot en tête de vers",
-            "Un mot écrit avec une majuscule",
-            "Un décalage entre les mots et la situation"
+            "décalage",
+            "accord parfait",
+            "rapprochement",
+            "lien de cause"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Des éloges dans une situation ridicule signalent l'ironie."
         },
         {
@@ -785,16 +773,14 @@ export const FR_2DE_PL_L05C_FIGURES_OPPOSITION_CONSTRUCTION: CurriculumChapter =
         },
         {
           "id": "seconde_a_francais_pl_l05c_figures_opposition_construction_p03_q7",
-          "type": "mcq",
-          "prompt": "Un élève arrive très en retard. « Quelle ponctualité ! » dit le professeur. Quelle figure ?",
+          "type": "true_false",
+          "prompt": "Un élève arrive très en retard et le professeur dit « Quelle ponctualité ! » : c'est un euphémisme.",
           "options": [
-            "Une litote",
-            "Une ironie",
-            "Un euphémisme",
-            "Une gradation"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le professeur dit l'inverse de ce qu'il pense."
+          "explanation": "Faux : c'est une ironie. Le professeur dit le contraire de ce qu'il pense pour se moquer du retard."
         }
       ]
     },
@@ -846,15 +832,15 @@ export const FR_2DE_PL_L05C_FIGURES_OPPOSITION_CONSTRUCTION: CurriculumChapter =
           "paragraphText": "L'ellipse supprime volontairement des mots nécessaires à la construction de la phrase, mais pas à sa compréhension.",
           "exercise": {
             "id": "seconde_a_francais_pl_l05c_figures_opposition_construction_p04_q2",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qu'une ellipse ?",
+            "type": "fill_words",
+            "prompt": "L'ellipse est la ___ de mots que le lecteur peut rétablir.",
             "options": [
-              "L'ajout de mots inutiles",
-              "Le changement de l'ordre des mots",
-              "La répétition d'un même mot",
-              "La suppression de mots que le lecteur peut rétablir"
+              "suppression",
+              "répétition",
+              "inversion",
+              "exagération"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Le sens reste clair malgré les mots manquants."
           }
         },
@@ -867,15 +853,15 @@ export const FR_2DE_PL_L05C_FIGURES_OPPOSITION_CONSTRUCTION: CurriculumChapter =
           "paragraphText": "« J'ouvre la porte : personne. »\nIl manque « il n'y a ».",
           "exercise": {
             "id": "seconde_a_francais_pl_l05c_figures_opposition_construction_p04_q3",
-            "type": "mcq",
-            "prompt": "Quels mots sont sous-entendus dans « J'ouvre la porte : personne » ?",
+            "type": "fill_words",
+            "prompt": "Dans « J'ouvre la porte : personne », les mots sous-entendus sont « ___ ».",
             "options": [
-              "« je suis »",
-              "« elle est »",
-              "« il n'y a »",
-              "« on dirait »"
+              "il n'y a",
+              "je suis",
+              "elle est",
+              "on dirait"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Phrase complète : il n'y a personne."
           }
         },
@@ -909,16 +895,14 @@ export const FR_2DE_PL_L05C_FIGURES_OPPOSITION_CONSTRUCTION: CurriculumChapter =
           "paragraphText": "L'ellipse rend le récit rapide et vivant, crée la surprise ou le suspense.",
           "exercise": {
             "id": "seconde_a_francais_pl_l05c_figures_opposition_construction_p04_q5",
-            "type": "mcq",
-            "prompt": "Quel effet produit souvent l'ellipse dans un récit ?",
+            "type": "true_false",
+            "prompt": "Dans un récit, l'ellipse accélère souvent l'action.",
             "options": [
-              "Elle accélère le récit",
-              "Elle ralentit le récit",
-              "Elle rend le texte plus long",
-              "Elle adoucit une mauvaise nouvelle"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Moins de mots, plus de rapidité."
+            "explanation": "Vrai : en supprimant des mots ou des moments, l'ellipse fait avancer le récit plus vite."
           }
         },
         {
@@ -980,28 +964,28 @@ export const FR_2DE_PL_L05C_FIGURES_OPPOSITION_CONSTRUCTION: CurriculumChapter =
         },
         {
           "id": "seconde_a_francais_pl_l05c_figures_opposition_construction_p04_q2",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qu'une ellipse ?",
+          "type": "fill_words",
+          "prompt": "L'ellipse est la ___ de mots que le lecteur peut rétablir.",
           "options": [
-            "L'ajout de mots inutiles",
-            "Le changement de l'ordre des mots",
-            "La répétition d'un même mot",
-            "La suppression de mots que le lecteur peut rétablir"
+            "suppression",
+            "répétition",
+            "inversion",
+            "exagération"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Le sens reste clair malgré les mots manquants."
         },
         {
           "id": "seconde_a_francais_pl_l05c_figures_opposition_construction_p04_q3",
-          "type": "mcq",
-          "prompt": "Quels mots sont sous-entendus dans « J'ouvre la porte : personne » ?",
+          "type": "fill_words",
+          "prompt": "Dans « J'ouvre la porte : personne », les mots sous-entendus sont « ___ ».",
           "options": [
-            "« je suis »",
-            "« elle est »",
-            "« il n'y a »",
-            "« on dirait »"
+            "il n'y a",
+            "je suis",
+            "elle est",
+            "on dirait"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Phrase complète : il n'y a personne."
         },
         {
@@ -1019,16 +1003,14 @@ export const FR_2DE_PL_L05C_FIGURES_OPPOSITION_CONSTRUCTION: CurriculumChapter =
         },
         {
           "id": "seconde_a_francais_pl_l05c_figures_opposition_construction_p04_q5",
-          "type": "mcq",
-          "prompt": "Quel effet produit souvent l'ellipse dans un récit ?",
+          "type": "true_false",
+          "prompt": "Dans un récit, l'ellipse accélère souvent l'action.",
           "options": [
-            "Elle accélère le récit",
-            "Elle ralentit le récit",
-            "Elle rend le texte plus long",
-            "Elle adoucit une mauvaise nouvelle"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Moins de mots, plus de rapidité."
+          "explanation": "Vrai : en supprimant des mots ou des moments, l'ellipse fait avancer le récit plus vite."
         },
         {
           "id": "seconde_a_francais_pl_l05c_figures_opposition_construction_p04_q6",
@@ -1086,15 +1068,15 @@ export const FR_2DE_PL_L05C_FIGURES_OPPOSITION_CONSTRUCTION: CurriculumChapter =
           "paragraphText": "L'inversion change l'ordre habituel des mots dans la phrase (sujet, verbe, complément).",
           "exercise": {
             "id": "seconde_a_francais_pl_l05c_figures_opposition_construction_p05_q1",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qu'une inversion ?",
+            "type": "fill_words",
+            "prompt": "L'inversion change l'ordre ___ des mots dans la phrase.",
             "options": [
-              "La suppression de certains mots",
-              "Un changement de l'ordre habituel des mots",
-              "L'association de deux contraires",
-              "Une répétition en début de phrase"
+              "habituel",
+              "alphabétique",
+              "chronologique",
+              "numérique"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "On bouleverse l'ordre sujet-verbe-complément."
           }
         },
@@ -1191,15 +1173,15 @@ export const FR_2DE_PL_L05C_FIGURES_OPPOSITION_CONSTRUCTION: CurriculumChapter =
           "paragraphText": "En poésie, l'inversion permet aussi de respecter la rime ou le nombre de syllabes du vers.",
           "exercise": {
             "id": "seconde_a_francais_pl_l05c_figures_opposition_construction_p05_q6",
-            "type": "mcq",
-            "prompt": "Pourquoi les poètes emploient-ils souvent l'inversion ?",
+            "type": "fill_words",
+            "prompt": "Les poètes emploient souvent l'inversion pour respecter la rime ou le ___ du vers.",
             "options": [
-              "Pour faire des fautes de grammaire",
-              "Pour rendre le texte objectif",
-              "Pour respecter la rime ou le rythme du vers",
-              "Pour supprimer les verbes"
+              "rythme",
+              "titre",
+              "sujet",
+              "auteur"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "L'ordre des mots s'adapte aux contraintes du vers."
           }
         },
@@ -1212,31 +1194,29 @@ export const FR_2DE_PL_L05C_FIGURES_OPPOSITION_CONSTRUCTION: CurriculumChapter =
           "paragraphText": "• Ellipse : des mots sont supprimés.\n• Inversion : tous les mots sont là, mais dans un autre ordre.",
           "exercise": {
             "id": "seconde_a_francais_pl_l05c_figures_opposition_construction_p05_q7",
-            "type": "mcq",
-            "prompt": "« Grand fut son étonnement. » Quelle figure ?",
+            "type": "true_false",
+            "prompt": "« Grand fut son étonnement » contient une ellipse.",
             "options": [
-              "Une ellipse",
-              "Une inversion",
-              "Une antithèse",
-              "Une ironie"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Aucun mot ne manque : l'ordre est simplement changé."
+            "explanation": "Faux : c'est une inversion. L'ordre habituel est « Son étonnement fut grand »."
           }
         }
       ],
       "exercises": [
         {
           "id": "seconde_a_francais_pl_l05c_figures_opposition_construction_p05_q1",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qu'une inversion ?",
+          "type": "fill_words",
+          "prompt": "L'inversion change l'ordre ___ des mots dans la phrase.",
           "options": [
-            "La suppression de certains mots",
-            "Un changement de l'ordre habituel des mots",
-            "L'association de deux contraires",
-            "Une répétition en début de phrase"
+            "habituel",
+            "alphabétique",
+            "chronologique",
+            "numérique"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "On bouleverse l'ordre sujet-verbe-complément."
         },
         {
@@ -1293,29 +1273,27 @@ export const FR_2DE_PL_L05C_FIGURES_OPPOSITION_CONSTRUCTION: CurriculumChapter =
         },
         {
           "id": "seconde_a_francais_pl_l05c_figures_opposition_construction_p05_q6",
-          "type": "mcq",
-          "prompt": "Pourquoi les poètes emploient-ils souvent l'inversion ?",
+          "type": "fill_words",
+          "prompt": "Les poètes emploient souvent l'inversion pour respecter la rime ou le ___ du vers.",
           "options": [
-            "Pour faire des fautes de grammaire",
-            "Pour rendre le texte objectif",
-            "Pour respecter la rime ou le rythme du vers",
-            "Pour supprimer les verbes"
+            "rythme",
+            "titre",
+            "sujet",
+            "auteur"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "L'ordre des mots s'adapte aux contraintes du vers."
         },
         {
           "id": "seconde_a_francais_pl_l05c_figures_opposition_construction_p05_q7",
-          "type": "mcq",
-          "prompt": "« Grand fut son étonnement. » Quelle figure ?",
+          "type": "true_false",
+          "prompt": "« Grand fut son étonnement » contient une ellipse.",
           "options": [
-            "Une ellipse",
-            "Une inversion",
-            "Une antithèse",
-            "Une ironie"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Aucun mot ne manque : l'ordre est simplement changé."
+          "explanation": "Faux : c'est une inversion. L'ordre habituel est « Son étonnement fut grand »."
         }
       ]
     },
@@ -1346,13 +1324,13 @@ export const FR_2DE_PL_L05C_FIGURES_OPPOSITION_CONSTRUCTION: CurriculumChapter =
           "paragraphText": "Première question : y a-t-il des termes contraires ? Si oui, c'est un oxymore, une antithèse ou une ironie.",
           "exercise": {
             "id": "seconde_a_francais_pl_l05c_figures_opposition_construction_p06_q1",
-            "type": "mcq",
-            "prompt": "Si une phrase contient deux idées contraires, de quelle famille relève la figure ?",
+            "type": "fill_words",
+            "prompt": "Une figure qui réunit deux idées contraires relève des figures d'___.",
             "options": [
-              "Des figures d'opposition",
-              "Des figures de construction",
-              "Des figures de substitution",
-              "Des figures d'atténuation"
+              "opposition",
+              "analogie",
+              "atténuation",
+              "amplification"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Opposer, c'est mettre en présence des contraires."
@@ -1388,16 +1366,14 @@ export const FR_2DE_PL_L05C_FIGURES_OPPOSITION_CONSTRUCTION: CurriculumChapter =
           "paragraphText": "« Une triste gaieté m'animait » : deux contraires dans le même groupe nominal.",
           "exercise": {
             "id": "seconde_a_francais_pl_l05c_figures_opposition_construction_p06_q3",
-            "type": "mcq",
-            "prompt": "Pourquoi « une triste gaieté » est-il un oxymore et non une antithèse ?",
+            "type": "true_false",
+            "prompt": "« Une triste gaieté » est un oxymore et non une antithèse, car les deux contraires sont dans la même expression.",
             "options": [
-              "Les contraires sont dans deux phrases",
-              "Les contraires sont dans la même expression",
-              "Il n'y a aucun contraire",
-              "L'auteur dit le contraire de sa pensée"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Contraires collés = oxymore."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : dans l'antithèse, les contraires sont dans des parties distinctes de la phrase ; dans l'oxymore, ils sont collés."
           }
         },
         {
@@ -1451,15 +1427,15 @@ export const FR_2DE_PL_L05C_FIGURES_OPPOSITION_CONSTRUCTION: CurriculumChapter =
           "paragraphText": "« Sage et travailleuse est Eunice » : l'inversion met en valeur les qualités placées en tête.",
           "exercise": {
             "id": "seconde_a_francais_pl_l05c_figures_opposition_construction_p06_q6",
-            "type": "mcq",
-            "prompt": "Quel effet est associé à l'inversion ?",
+            "type": "fill_words",
+            "prompt": "L'inversion produit la mise en ___ d'un élément.",
             "options": [
-              "L'adoucissement d'une réalité",
-              "La création d'un contraste",
-              "La mise en relief d'un élément",
-              "La moquerie"
+              "relief",
+              "doute",
+              "sourdine",
+              "attente"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le mot déplacé en tête attire l'attention."
           }
         },
@@ -1488,13 +1464,13 @@ export const FR_2DE_PL_L05C_FIGURES_OPPOSITION_CONSTRUCTION: CurriculumChapter =
       "exercises": [
         {
           "id": "seconde_a_francais_pl_l05c_figures_opposition_construction_p06_q1",
-          "type": "mcq",
-          "prompt": "Si une phrase contient deux idées contraires, de quelle famille relève la figure ?",
+          "type": "fill_words",
+          "prompt": "Une figure qui réunit deux idées contraires relève des figures d'___.",
           "options": [
-            "Des figures d'opposition",
-            "Des figures de construction",
-            "Des figures de substitution",
-            "Des figures d'atténuation"
+            "opposition",
+            "analogie",
+            "atténuation",
+            "amplification"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Opposer, c'est mettre en présence des contraires."
@@ -1514,16 +1490,14 @@ export const FR_2DE_PL_L05C_FIGURES_OPPOSITION_CONSTRUCTION: CurriculumChapter =
         },
         {
           "id": "seconde_a_francais_pl_l05c_figures_opposition_construction_p06_q3",
-          "type": "mcq",
-          "prompt": "Pourquoi « une triste gaieté » est-il un oxymore et non une antithèse ?",
+          "type": "true_false",
+          "prompt": "« Une triste gaieté » est un oxymore et non une antithèse, car les deux contraires sont dans la même expression.",
           "options": [
-            "Les contraires sont dans deux phrases",
-            "Les contraires sont dans la même expression",
-            "Il n'y a aucun contraire",
-            "L'auteur dit le contraire de sa pensée"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Contraires collés = oxymore."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : dans l'antithèse, les contraires sont dans des parties distinctes de la phrase ; dans l'oxymore, ils sont collés."
         },
         {
           "id": "seconde_a_francais_pl_l05c_figures_opposition_construction_p06_q4",
@@ -1553,15 +1527,15 @@ export const FR_2DE_PL_L05C_FIGURES_OPPOSITION_CONSTRUCTION: CurriculumChapter =
         },
         {
           "id": "seconde_a_francais_pl_l05c_figures_opposition_construction_p06_q6",
-          "type": "mcq",
-          "prompt": "Quel effet est associé à l'inversion ?",
+          "type": "fill_words",
+          "prompt": "L'inversion produit la mise en ___ d'un élément.",
           "options": [
-            "L'adoucissement d'une réalité",
-            "La création d'un contraste",
-            "La mise en relief d'un élément",
-            "La moquerie"
+            "relief",
+            "doute",
+            "sourdine",
+            "attente"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le mot déplacé en tête attire l'attention."
         },
         {

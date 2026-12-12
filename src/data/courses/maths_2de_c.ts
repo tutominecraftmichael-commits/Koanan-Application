@@ -89,16 +89,11 @@ export const maths2deCSymetriesTranslationsChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_ch2_p1_ex3",
-          "type": "mcq",
-          "prompt": "Combien de points invariants possède une translation de vecteur u ≠ 0 ?",
-          "options": [
-            "0 (aucun point n’est invariant)",
-            "1 seul point",
-            "Une infinité de points",
-            "2 points"
-          ],
+          "type": "fill_words",
+          "prompt": "Nombre de points invariants d’une translation de vecteur u ≠ 0 : ___.",
+          "options": ["0","1","une infinité"],
           "correctAnswerIndex": 0,
-          "explanation": "Si u ≠ 0, MM’ = u ≠ 0 donc M’ ne peut jamais être confondu avec M : il n’y a aucun point invariant."
+          "explanation": "Tout point M est déplacé de u : M’ ≠ M, donc aucun point n’est invariant."
         },
         {
           "id": "seconde_c_maths_geometrie_ch2_p1_ex4",
@@ -128,29 +123,19 @@ export const maths2deCSymetriesTranslationsChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_ch2_p1_ex6",
-          "type": "mcq",
-          "prompt": "Quel est le point invariant d’une symétrie centrale S_I ?",
-          "options": [
-            "Le centre I uniquement",
-            "Tous les points de la droite passant par I",
-            "Tous les points du plan",
-            "Aucun point"
-          ],
+          "type": "fill_words",
+          "prompt": "Le seul point invariant de la symétrie centrale de centre I est ___.",
+          "options": ["le centre I","l’origine du repère","un point de l’axe"],
           "correctAnswerIndex": 0,
-          "explanation": "Le seul point qui reste fixe lors d’un demi-tour autour du centre I est le centre I lui-même : S_I(I) = I."
+          "explanation": "S_I(I) = I, et tout autre point est envoyé de l’autre côté de I."
         },
         {
           "id": "seconde_c_maths_geometrie_ch2_p1_ex7",
-          "type": "mcq",
-          "prompt": "Quel est l’ensemble des points invariants par une symétrie orthogonale d’axe (D) ?",
-          "options": [
-            "La droite (D) toute entière",
-            "Uniquement le point d’intersection avec l’axe des ordonnées",
-            "Le plan tout entier",
-            "L’ensemble vide"
-          ],
+          "type": "true_false",
+          "prompt": "Les points invariants d’une symétrie orthogonale d’axe (D) forment la droite (D) tout entière.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Tous les points situés sur l’axe de symétrie (D) sont invariants : pour tout point M ∈ (D), S_(D)(M) = M."
+          "explanation": "Vrai : chaque point de l’axe est son propre symétrique."
         },
         {
           "id": "seconde_c_maths_geometrie_ch2_p1_ex8",
@@ -205,16 +190,11 @@ export const maths2deCSymetriesTranslationsChapter: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_c_maths_geometrie_ch2_p2_ex1",
-          "type": "mcq",
-          "prompt": "Pourquoi dit-on que les translations et les symétries sont des isométries du plan ?",
-          "options": [
-            "Parce qu’elles conservent rigoureusement les distances (M’N’ = MN)",
-            "Parce qu’elles augmentent les surfaces des polygones",
-            "Parce qu’elles possèdent toutes au moins deux points fixes",
-            "Parce qu’elles transforment toujours un cercle en une ellipse"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "Une isométrie est par définition une transformation qui conserve les distances entre deux points quelconques : M’N’ = MN."
+          "type": "true_false",
+          "prompt": "Une symétrie centrale double les distances : M’N’ = 2·MN.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : les translations et les symétries sont des isométries, elles conservent les distances (M’N’ = MN)."
         },
         {
           "id": "seconde_c_maths_geometrie_ch2_p2_ex2",
@@ -244,16 +224,11 @@ export const maths2deCSymetriesTranslationsChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_ch2_p2_ex4",
-          "type": "mcq",
-          "prompt": "Si un triangle ABC a une aire de 24 cm², quelle est l’aire de son triangle image A’B’C’ par une symétrie orthogonale ?",
-          "options": [
-            "24 cm² (conservation exacte des aires)",
-            "48 cm²",
-            "12 cm²",
-            "0 cm²"
-          ],
+          "type": "fill_words",
+          "prompt": "Par une symétrie orthogonale, un triangle de 24 cm² a pour image un triangle de ___.",
+          "options": ["24 cm²","48 cm²","12 cm²"],
           "correctAnswerIndex": 0,
-          "explanation": "Les isométries conservent rigoureusement les aires. L’aire du triangle image reste exactement 24 cm²."
+          "explanation": "Une symétrie conserve les distances, donc aussi les aires."
         },
         {
           "id": "seconde_c_maths_geometrie_ch2_p2_ex5",
@@ -296,16 +271,11 @@ export const maths2deCSymetriesTranslationsChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_ch2_p2_ex8",
-          "type": "mcq",
-          "prompt": "La composée de deux symétries centrales de centres distincts I et J, notée S_J ∘ S_I, est :",
-          "options": [
-            "Une translation de vecteur 2 · IJ",
-            "Une symétrie centrale de centre le milieu de [IJ]",
-            "Une symétrie orthogonale d’axe (IJ)",
-            "L’application identique du plan"
-          ],
+          "type": "fill_words",
+          "prompt": "La composée S_J ∘ S_I (centres I ≠ J) est la translation de vecteur ___.",
+          "options": ["2·IJ","IJ","½·IJ","2·JI"],
           "correctAnswerIndex": 0,
-          "explanation": "Pour tout point M, posons M1 = S_I(M) et M’ = S_J(M1). Par la propriété caractéristique : MM’ = MI + IM1 + M1J + JM’ = 2 · IJ. C’est la translation de vecteur 2 · IJ."
+          "explanation": "Composer deux symétries centrales donne la translation de vecteur 2·IJ."
         }
       ]
     }
@@ -358,16 +328,11 @@ export const maths2deCEspaceChapter: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_c_maths_geometrie_ch3_p1_ex1",
-          "type": "mcq",
-          "prompt": "Combien de points non alignés définissent un plan unique dans l’espace ?",
-          "options": [
-            "Exactement 3 points non alignés",
-            "2 points",
-            "4 points",
-            "1 seul point"
-          ],
+          "type": "fill_words",
+          "prompt": "Dans l’espace, un plan unique est défini par ___ points non alignés.",
+          "options": ["3","2","4"],
           "correctAnswerIndex": 0,
-          "explanation": "Par axiome d’incidence de l’espace, par trois points non alignés passe un plan et un seul."
+          "explanation": "Trois points non alignés suffisent à définir un plan, et un seul."
         },
         {
           "id": "seconde_c_maths_geometrie_ch3_p1_ex2",
@@ -397,29 +362,19 @@ export const maths2deCEspaceChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_ch3_p1_ex4",
-          "type": "mcq",
-          "prompt": "Dans un cube ABCDEFGH, les droites (AB) et (CG) sont :",
-          "options": [
-            "Non coplanaires",
-            "Sécantes",
-            "Parallèles",
-            "Confondus"
-          ],
+          "type": "fill_words",
+          "prompt": "Dans un cube ABCDEFGH, les droites (AB) et (CG) sont ___.",
+          "options": ["non coplanaires","sécantes","parallèles"],
           "correctAnswerIndex": 0,
-          "explanation": "(AB) est horizontale dans la face avant/bas et (CG) est verticale dans la face arrière/droite. Elles ne sont pas parallèles et ne se coupent jamais : elles sont non coplanaires."
+          "explanation": "(AB) est dans la face du bas, (CG) est une arête verticale qui ne la rencontre pas : aucun plan ne les contient toutes les deux."
         },
         {
           "id": "seconde_c_maths_geometrie_ch3_p1_ex5",
-          "type": "mcq",
-          "prompt": "Quelle est la nature de l’intersection de deux plans sécants dans l’espace ?",
-          "options": [
-            "Une droite unique",
-            "Un point unique",
-            "Un segment de droite",
-            "Un cercle"
-          ],
+          "type": "true_false",
+          "prompt": "L’intersection de deux plans sécants dans l’espace est une droite.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Deux plans sécants se coupent TOUJOURS suivant une droite et une seule."
+          "explanation": "Vrai : deux plans sécants se coupent selon une droite unique."
         },
         {
           "id": "seconde_c_maths_geometrie_ch3_p1_ex6",
@@ -539,29 +494,19 @@ export const maths2deCEspaceChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_ch3_p2_ex4",
-          "type": "mcq",
-          "prompt": "Si deux plans parallèles (P) et (Q) sont coupés par un troisième plan (R), comment sont leurs droites d’intersection ?",
-          "options": [
-            "Strictement parallèles entre elles",
-            "Perpendiculaires entre elles",
-            "Sécantes en un point",
-            "Non coplanaires"
-          ],
+          "type": "fill_words",
+          "prompt": "Deux plans parallèles coupés par un troisième plan donnent deux droites d’intersection ___.",
+          "options": ["parallèles","perpendiculaires","sécantes"],
           "correctAnswerIndex": 0,
-          "explanation": "L’intersection de deux plans parallèles par un même troisième plan donne toujours deux droites strictement parallèles."
+          "explanation": "Les deux droites sont dans le troisième plan et ne peuvent pas se couper : elles sont parallèles."
         },
         {
           "id": "seconde_c_maths_geometrie_ch3_p2_ex5",
-          "type": "mcq",
-          "prompt": "Quel est le nombre maximal de côtés que peut posséder la section plane d’un cube par un plan ?",
-          "options": [
-            "6 côtés (hexagone)",
-            "4 côtés (quadrilatère)",
-            "8 côtés (octogone)",
-            "3 côtés (triangle)"
-          ],
+          "type": "fill_words",
+          "prompt": "La section plane d’un cube possède au maximum ___ côtés.",
+          "options": ["6","4","8","5"],
           "correctAnswerIndex": 0,
-          "explanation": "Un cube possède 6 faces. Un plan ne peut couper chaque face que selon un segment au maximum. La section plane a donc au plus 6 côtés (hexagone)."
+          "explanation": "Le cube a 6 faces, et chaque côté de la section est sur une face : au plus un hexagone."
         },
         {
           "id": "seconde_c_maths_geometrie_ch3_p2_ex6",
@@ -578,16 +523,11 @@ export const maths2deCEspaceChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_ch3_p2_ex7",
-          "type": "mcq",
-          "prompt": "Dans un tétraèdre ABCD, un plan sécant coupe les arêtes [AB], [AC] et [AD]. Quelle est la nature du polygone de section ?",
-          "options": [
-            "Un triangle",
-            "Un pentagone",
-            "Un carré",
-            "Un hexagone"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "Le plan coupe trois arêtes issues du même sommet A, donc il intersecte exactement 3 faces du tétraèdre : la section est un triangle."
+          "type": "true_false",
+          "prompt": "Un plan qui coupe les arêtes [AB], [AC] et [AD] d’un tétraèdre ABCD donne une section carrée.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : le plan coupe trois faces, la section est un triangle."
         },
         {
           "id": "seconde_c_maths_geometrie_ch3_p2_ex8",
@@ -653,16 +593,11 @@ export const maths2deCAnglesInscritsChapter: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_c_maths_geometrie_ch4_p1_ex1",
-          "type": "mcq",
-          "prompt": "Dans un cercle, si un angle au centre AOB mesure 110°, quelle est la mesure d’un angle inscrit AMB interceptant le même arc majeur ?",
-          "options": [
-            "55° (la moitié de 110°)",
-            "110°",
-            "220°",
-            "70°"
-          ],
+          "type": "fill_words",
+          "prompt": "Si l’angle au centre AOB mesure 110°, l’angle inscrit AMB qui intercepte le même arc mesure ___.",
+          "options": ["55°","110°","220°","70°"],
           "correctAnswerIndex": 0,
-          "explanation": "D’après le théorème de l’angle au centre, l’angle inscrit vaut la moitié de l’angle au centre qui intercepte le même arc : 110° / 2 = 55°."
+          "explanation": "Un angle inscrit mesure la moitié de l’angle au centre qui intercepte le même arc."
         },
         {
           "id": "seconde_c_maths_geometrie_ch4_p1_ex2",
@@ -679,16 +614,11 @@ export const maths2deCAnglesInscritsChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_ch4_p1_ex3",
-          "type": "mcq",
-          "prompt": "Quelle est la mesure de tout angle inscrit qui intercepte un diamètre du cercle ?",
-          "options": [
-            "90° (angle droit)",
-            "45°",
-            "60°",
-            "180°"
-          ],
+          "type": "true_false",
+          "prompt": "Un angle inscrit qui intercepte un diamètre du cercle est un angle droit.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Un diamètre intercepte un angle au centre plat de 180°. L’angle inscrit associé mesure donc 180° / 2 = 90°."
+          "explanation": "Vrai : l’angle au centre vaut 180°, l’angle inscrit vaut donc 90°."
         },
         {
           "id": "seconde_c_maths_geometrie_ch4_p1_ex4",
@@ -718,16 +648,11 @@ export const maths2deCAnglesInscritsChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_ch4_p1_ex6",
-          "type": "mcq",
-          "prompt": "Dans un quadrilatère inscriptible ABCD, si l’angle A mesure 68°, combien mesure l’angle opposé C ?",
-          "options": [
-            "112°",
-            "68°",
-            "22°",
-            "180°"
-          ],
+          "type": "fill_words",
+          "prompt": "Dans un quadrilatère inscriptible ABCD, si l’angle A mesure 68°, l’angle opposé C mesure ___.",
+          "options": ["112°","68°","22°"],
           "correctAnswerIndex": 0,
-          "explanation": "Les angles opposés sont supplémentaires : mes(C) = 180° − mes(A) = 180° − 68° = 112°."
+          "explanation": "Les angles opposés sont supplémentaires : 180° − 68° = 112°."
         },
         {
           "id": "seconde_c_maths_geometrie_ch4_p1_ex7",
@@ -809,42 +734,27 @@ export const maths2deCAnglesInscritsChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_ch4_p2_ex2",
-          "type": "mcq",
-          "prompt": "Dans un triangle ABC, on donne b = 8 cm, c = 10 cm et sin(A) = 0,6. Quelle est l’aire du triangle ?",
-          "options": [
-            "24 cm²",
-            "48 cm²",
-            "40 cm²",
-            "80 cm²"
-          ],
+          "type": "fill_words",
+          "prompt": "Avec b = 8 cm, c = 10 cm et sin(A) = 0,6, l’aire du triangle ABC vaut ___.",
+          "options": ["24 cm²","48 cm²","80 cm²"],
           "correctAnswerIndex": 0,
-          "explanation": "Aire = (1 / 2) × b × c × sin(A) = (1 / 2) × 8 × 10 × 0,6 = 40 × 0,6 = 24 cm²."
+          "explanation": "Aire = (1/2) · 8 · 10 · 0,6 = 24 cm²."
         },
         {
           "id": "seconde_c_maths_geometrie_ch4_p2_ex3",
-          "type": "mcq",
-          "prompt": "D’après le théorème des sinus, à quoi est égal le rapport a / sin(A) dans un triangle de cercle circonscrit de rayon R ?",
-          "options": [
-            "2R (le diamètre du cercle circonscrit)",
-            "R",
-            "R²",
-            "4R"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "Le théorème des sinus établit que a / sin(A) = b / sin(B) = c / sin(C) = 2R, où R est le rayon du cercle circonscrit."
+          "type": "true_false",
+          "prompt": "Dans un triangle ABC de cercle circonscrit de rayon R, on a a / sin(A) = R.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : le théorème des sinus donne a / sin(A) = 2R, le diamètre du cercle circonscrit."
         },
         {
           "id": "seconde_c_maths_geometrie_ch4_p2_ex4",
-          "type": "mcq",
-          "prompt": "Dans un triangle ABC, a = 12 cm et l’angle A mesure 30°. Quel est le rayon R du cercle circonscrit ?",
-          "options": [
-            "12 cm",
-            "6 cm",
-            "24 cm",
-            "3 cm"
-          ],
+          "type": "fill_words",
+          "prompt": "Dans un triangle ABC, a = 12 cm et l’angle A mesure 30° : le rayon du cercle circonscrit est R = ___.",
+          "options": ["12 cm","6 cm","24 cm"],
           "correctAnswerIndex": 0,
-          "explanation": "2R = a / sin(A) = 12 / sin(30°) = 12 / 0,5 = 24 cm. Donc R = 24 / 2 = 12 cm."
+          "explanation": "2R = a / sin(A) = 12 / 0,5 = 24, donc R = 12 cm."
         },
         {
           "id": "seconde_c_maths_geometrie_ch4_p2_ex5",
@@ -951,16 +861,11 @@ export const maths2deCAnglesOrientesTrigoChapter: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_c_maths_geometrie_ch5_p1_ex1",
-          "type": "mcq",
-          "prompt": "Combien vaut en degrés un angle de π / 3 radians ?",
-          "options": [
-            "60°",
-            "30°",
-            "45°",
-            "90°"
-          ],
+          "type": "fill_words",
+          "prompt": "Un angle de π / 3 radians mesure ___.",
+          "options": ["60°","30°","45°","90°"],
           "correctAnswerIndex": 0,
-          "explanation": "Comme π rad = 180°, on a : π / 3 rad = 180° / 3 = 60°."
+          "explanation": "π rad = 180°, donc π / 3 rad = 180° / 3 = 60°."
         },
         {
           "id": "seconde_c_maths_geometrie_ch5_p1_ex2",
@@ -990,29 +895,19 @@ export const maths2deCAnglesOrientesTrigoChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_ch5_p1_ex4",
-          "type": "mcq",
-          "prompt": "Dans quel intervalle se situe obligatoirement la mesure principale d’un angle orienté ?",
-          "options": [
-            "]−π, π]",
-            "[0, 2π[",
-            "[0, π]",
-            "[−2π, 2π]"
-          ],
+          "type": "true_false",
+          "prompt": "La mesure principale d’un angle orienté appartient toujours à l’intervalle ]−π, π].",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Par définition mathématique, la mesure principale d’un angle orienté appartient à l’intervalle semi-ouvert ]−π, π]."
+          "explanation": "Vrai : c’est la définition de la mesure principale."
         },
         {
           "id": "seconde_c_maths_geometrie_ch5_p1_ex5",
-          "type": "mcq",
-          "prompt": "Quelle est la mesure principale de l’angle orienté mesurant 9π / 4 ?",
-          "options": [
-            "π / 4",
-            "−π / 4",
-            "3π / 4",
-            "5π / 4"
-          ],
+          "type": "fill_words",
+          "prompt": "La mesure principale de l’angle orienté 9π / 4 est ___.",
+          "options": ["π / 4","−π / 4","3π / 4"],
           "correctAnswerIndex": 0,
-          "explanation": "On retranche un tour complet (2π = 8π / 4) : 9π / 4 − 8π / 4 = π / 4. Comme π / 4 ∈ ]−π, π], c’est la mesure principale."
+          "explanation": "9π / 4 = 2π + π / 4, et π / 4 est dans ]−π, π]."
         },
         {
           "id": "seconde_c_maths_geometrie_ch5_p1_ex6",
@@ -1120,16 +1015,11 @@ export const maths2deCAnglesOrientesTrigoChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_ch5_p2_ex3",
-          "type": "mcq",
-          "prompt": "Quelle est la valeur remarquable exacte de cos(π / 3) ?",
-          "options": [
-            "1 / 2",
-            "√3 / 2",
-            "√2 / 2",
-            "0"
-          ],
+          "type": "fill_words",
+          "prompt": "Valeur remarquable : cos(π / 3) = ___.",
+          "options": ["1 / 2","√3 / 2","√2 / 2"],
           "correctAnswerIndex": 0,
-          "explanation": "Pour l’angle de 60° (π / 3 rad), la valeur remarquable est cos(π / 3) = 1 / 2 (et sin(π / 3) = √3 / 2)."
+          "explanation": "cos(π / 3) = 1 / 2 et sin(π / 3) = √3 / 2."
         },
         {
           "id": "seconde_c_maths_geometrie_ch5_p2_ex4",
@@ -1146,16 +1036,11 @@ export const maths2deCAnglesOrientesTrigoChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_ch5_p2_ex5",
-          "type": "mcq",
-          "prompt": "D’après la propriété des angles opposés, que vaut cos(−x) ?",
-          "options": [
-            "cos(x)",
-            "−cos(x)",
-            "sin(x)",
-            "−sin(x)"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "La fonction cosinus est paire : les points associés à x et −x ont la même abscisse sur le cercle trigonométrique, donc cos(−x) = cos(x)."
+          "type": "true_false",
+          "prompt": "Pour tout réel x, cos(−x) = −cos(x).",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : cos(−x) = cos(x) ; c’est le sinus qui change de signe, sin(−x) = −sin(x)."
         },
         {
           "id": "seconde_c_maths_geometrie_ch5_p2_ex6",
@@ -1172,16 +1057,11 @@ export const maths2deCAnglesOrientesTrigoChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_ch5_p2_ex7",
-          "type": "mcq",
-          "prompt": "Sachant que x ∈ [0, π / 2] et que cos(x) = 0,8, quelle est la valeur de sin(x) ?",
-          "options": [
-            "0,6",
-            "0,2",
-            "0,4",
-            "1"
-          ],
+          "type": "fill_words",
+          "prompt": "Si x ∈ [0, π / 2] et cos(x) = 0,8, alors sin(x) = ___.",
+          "options": ["0,6","0,2","0,4"],
           "correctAnswerIndex": 0,
-          "explanation": "sin²(x) = 1 − cos²(x) = 1 − 0,8² = 1 − 0,64 = 0,36. Comme x ∈ [0, π / 2], sin(x) > 0, donc sin(x) = √0,36 = 0,6."
+          "explanation": "sin²(x) = 1 − 0,64 = 0,36 et sin(x) ≥ 0, donc sin(x) = 0,6."
         },
         {
           "id": "seconde_c_maths_geometrie_ch5_p2_ex8",

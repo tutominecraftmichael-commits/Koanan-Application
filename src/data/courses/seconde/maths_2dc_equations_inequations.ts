@@ -83,16 +83,15 @@ export const MATHS_2DC_NUM_L11_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "$a$ est solution de $f(x)=g(x)$ si $f(a)=g(a)$.",
           "exercise": {
             "id": "seconde_c_maths_numerique_l11_equations_inequations_p01_q3",
-            "type": "mcq",
-            "prompt": "Lequel de ces nombres est solution de $x^2-1=x+1$ ?",
+            "type": "fill_words",
+            "prompt": "Le nombre ___ est solution de l'équation $x^2-1=x+1$.",
             "options": [
+              "$2$",
               "$1$",
-              "$0$",
-              "$3$",
-              "$2$"
+              "$0$"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "$2^2-1=3$ et $2+1=3$."
+            "correctAnswerIndex": 0,
+            "explanation": "Pour $x=2$ : $2^2-1=3$ et $2+1=3$."
           }
         },
         {
@@ -104,15 +103,14 @@ export const MATHS_2DC_NUM_L11_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "L'ensemble de validité est formé des valeurs pour lesquelles les deux membres existent : $D_f\\cap D_g$.\nPour $\\dfrac1x=2x$ : il faut $x\\neq 0$.",
           "exercise": {
             "id": "seconde_c_maths_numerique_l11_equations_inequations_p01_q4",
-            "type": "mcq",
-            "prompt": "Quel est l'ensemble de validité de l'équation $\\dfrac1x=2x$ ?",
+            "type": "fill_words",
+            "prompt": "L'ensemble de validité de l'équation $\\dfrac1x=2x$ est ___.",
             "options": [
-              "$\\mathbb R\\setminus\\{-1\\,;1\\}$",
               "$\\mathbb R\\setminus\\{0\\}$",
-              "$\\mathbb R\\setminus\\{2\\}$",
-              "$\\mathbb R$"
+              "$\\mathbb R$",
+              "$\\mathbb R\\setminus\\{2\\}$"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "On ne peut pas diviser par $0$."
           }
         },
@@ -146,16 +144,14 @@ export const MATHS_2DC_NUM_L11_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "Si une équation n'a aucune solution, son ensemble de solutions est l'ensemble vide : $S_{\\mathbb R}=\\varnothing$.",
           "exercise": {
             "id": "seconde_c_maths_numerique_l11_equations_inequations_p01_q6",
-            "type": "mcq",
-            "prompt": "Quel est l'ensemble des solutions dans $\\mathbb R$ de $x^2=-4$ ?",
+            "type": "true_false",
+            "prompt": "Dans $\\mathbb R$, l'équation $x^2=-4$ n'a aucune solution.",
             "options": [
-              "$\\{-2\\,;2\\}$",
-              "$\\{2\\}$",
-              "$\\{-2\\}$",
-              "$\\varnothing$"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Un carré n'est jamais négatif."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : un carré est toujours positif ou nul, l'ensemble des solutions est $\\varnothing$."
           }
         },
         {
@@ -209,28 +205,26 @@ export const MATHS_2DC_NUM_L11_EQUATIONS_INEQUATIONS: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_numerique_l11_equations_inequations_p01_q3",
-          "type": "mcq",
-          "prompt": "Lequel de ces nombres est solution de $x^2-1=x+1$ ?",
+          "type": "fill_words",
+          "prompt": "Le nombre ___ est solution de l'équation $x^2-1=x+1$.",
           "options": [
+            "$2$",
             "$1$",
-            "$0$",
-            "$3$",
-            "$2$"
+            "$0$"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "$2^2-1=3$ et $2+1=3$."
+          "correctAnswerIndex": 0,
+          "explanation": "Pour $x=2$ : $2^2-1=3$ et $2+1=3$."
         },
         {
           "id": "seconde_c_maths_numerique_l11_equations_inequations_p01_q4",
-          "type": "mcq",
-          "prompt": "Quel est l'ensemble de validité de l'équation $\\dfrac1x=2x$ ?",
+          "type": "fill_words",
+          "prompt": "L'ensemble de validité de l'équation $\\dfrac1x=2x$ est ___.",
           "options": [
-            "$\\mathbb R\\setminus\\{-1\\,;1\\}$",
             "$\\mathbb R\\setminus\\{0\\}$",
-            "$\\mathbb R\\setminus\\{2\\}$",
-            "$\\mathbb R$"
+            "$\\mathbb R$",
+            "$\\mathbb R\\setminus\\{2\\}$"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "On ne peut pas diviser par $0$."
         },
         {
@@ -248,16 +242,14 @@ export const MATHS_2DC_NUM_L11_EQUATIONS_INEQUATIONS: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_numerique_l11_equations_inequations_p01_q6",
-          "type": "mcq",
-          "prompt": "Quel est l'ensemble des solutions dans $\\mathbb R$ de $x^2=-4$ ?",
+          "type": "true_false",
+          "prompt": "Dans $\\mathbb R$, l'équation $x^2=-4$ n'a aucune solution.",
           "options": [
-            "$\\{-2\\,;2\\}$",
-            "$\\{2\\}$",
-            "$\\{-2\\}$",
-            "$\\varnothing$"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Un carré n'est jamais négatif."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : un carré est toujours positif ou nul, l'ensemble des solutions est $\\varnothing$."
         },
         {
           "id": "seconde_c_maths_numerique_l11_equations_inequations_p01_q7",
@@ -322,16 +314,15 @@ export const MATHS_2DC_NUM_L11_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "$x^2-6x+9=(x-3)^2$.",
           "exercise": {
             "id": "seconde_c_maths_numerique_l11_equations_inequations_p02_q2",
-            "type": "mcq",
-            "prompt": "Quel est l'ensemble des solutions de $x^2-6x+9=0$ ?",
+            "type": "fill_words",
+            "prompt": "L'ensemble des solutions de $x^2-6x+9=0$ est ___.",
             "options": [
+              "$\\{3\\}$",
               "$\\{-3\\}$",
-              "$\\{-3\\,;3\\}$",
-              "$\\varnothing$",
-              "$\\{3\\}$"
+              "$\\{-3\\,;3\\}$"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "$(x-3)^2=0$ ⇔ $x=3$."
+            "correctAnswerIndex": 0,
+            "explanation": "$x^2-6x+9=(x-3)^2$, qui ne s'annule que pour $x=3$."
           }
         },
         {
@@ -343,16 +334,14 @@ export const MATHS_2DC_NUM_L11_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "Un produit est nul si et seulement si l'un au moins de ses facteurs est nul : $AB=0$ ⇔ $A=0$ ou $B=0$.",
           "exercise": {
             "id": "seconde_c_maths_numerique_l11_equations_inequations_p02_q3",
-            "type": "mcq",
-            "prompt": "Quelles sont les solutions de $(x+2)(5-x)=0$ ?",
+            "type": "true_false",
+            "prompt": "Les solutions de $(x+2)(5-x)=0$ sont $2$ et $-5$.",
             "options": [
-              "$2$ et $-5$",
-              "$-2$ seulement",
-              "$-2$ et $5$",
-              "$5$ seulement"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "$x+2=0$ ou $5-x=0$."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : $x+2=0$ donne $-2$ et $5-x=0$ donne $5$."
           }
         },
         {
@@ -385,16 +374,15 @@ export const MATHS_2DC_NUM_L11_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "Forme canonique : $x^2-3x+2=\\left(x-\\frac32\\right)^2-\\frac14$, puis différence de deux carrés.",
           "exercise": {
             "id": "seconde_c_maths_numerique_l11_equations_inequations_p02_q5",
-            "type": "mcq",
-            "prompt": "Quelle est la forme factorisée de $x^2-3x+2$ ?",
+            "type": "fill_words",
+            "prompt": "La forme factorisée de $x^2-3x+2$ est ___.",
             "options": [
               "$(x-1)(x-2)$",
               "$(x+1)(x+2)$",
-              "$(x-1)(x+2)$",
-              "$(x-3)(x+1)$"
+              "$(x-1)(x+2)$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "$\\left(x-\\frac32-\\frac12\\right)\\left(x-\\frac32+\\frac12\\right)=(x-2)(x-1)$."
+            "explanation": "$(x-1)(x-2)=x^2-2x-x+2=x^2-3x+2$."
           }
         },
         {
@@ -456,29 +444,26 @@ export const MATHS_2DC_NUM_L11_EQUATIONS_INEQUATIONS: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_numerique_l11_equations_inequations_p02_q2",
-          "type": "mcq",
-          "prompt": "Quel est l'ensemble des solutions de $x^2-6x+9=0$ ?",
+          "type": "fill_words",
+          "prompt": "L'ensemble des solutions de $x^2-6x+9=0$ est ___.",
           "options": [
+            "$\\{3\\}$",
             "$\\{-3\\}$",
-            "$\\{-3\\,;3\\}$",
-            "$\\varnothing$",
-            "$\\{3\\}$"
+            "$\\{-3\\,;3\\}$"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "$(x-3)^2=0$ ⇔ $x=3$."
+          "correctAnswerIndex": 0,
+          "explanation": "$x^2-6x+9=(x-3)^2$, qui ne s'annule que pour $x=3$."
         },
         {
           "id": "seconde_c_maths_numerique_l11_equations_inequations_p02_q3",
-          "type": "mcq",
-          "prompt": "Quelles sont les solutions de $(x+2)(5-x)=0$ ?",
+          "type": "true_false",
+          "prompt": "Les solutions de $(x+2)(5-x)=0$ sont $2$ et $-5$.",
           "options": [
-            "$2$ et $-5$",
-            "$-2$ seulement",
-            "$-2$ et $5$",
-            "$5$ seulement"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "$x+2=0$ ou $5-x=0$."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : $x+2=0$ donne $-2$ et $5-x=0$ donne $5$."
         },
         {
           "id": "seconde_c_maths_numerique_l11_equations_inequations_p02_q4",
@@ -495,16 +480,15 @@ export const MATHS_2DC_NUM_L11_EQUATIONS_INEQUATIONS: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_numerique_l11_equations_inequations_p02_q5",
-          "type": "mcq",
-          "prompt": "Quelle est la forme factorisée de $x^2-3x+2$ ?",
+          "type": "fill_words",
+          "prompt": "La forme factorisée de $x^2-3x+2$ est ___.",
           "options": [
             "$(x-1)(x-2)$",
             "$(x+1)(x+2)$",
-            "$(x-1)(x+2)$",
-            "$(x-3)(x+1)$"
+            "$(x-1)(x+2)$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "$\\left(x-\\frac32-\\frac12\\right)\\left(x-\\frac32+\\frac12\\right)=(x-2)(x-1)$."
+          "explanation": "$(x-1)(x-2)=x^2-2x-x+2=x^2-3x+2$."
         },
         {
           "id": "seconde_c_maths_numerique_l11_equations_inequations_p02_q6",
@@ -562,16 +546,15 @@ export const MATHS_2DC_NUM_L11_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "Un dénominateur ne doit jamais être nul.\nPour $\\dfrac{3}{x^2-4}$ : $x^2-4\\neq0$, donc $x\\neq-2$ et $x\\neq2$.",
           "exercise": {
             "id": "seconde_c_maths_numerique_l11_equations_inequations_p03_q1",
-            "type": "mcq",
-            "prompt": "Quel est l'ensemble de validité de $\\dfrac{3}{x^2-4}=\\dfrac{1}{x+2}$ ?",
+            "type": "fill_words",
+            "prompt": "L'ensemble de validité de $\\dfrac{3}{x^2-4}=\\dfrac{1}{x+2}$ est $\\mathbb R$ privé de ___.",
             "options": [
-              "$\\mathbb R\\setminus\\{-2\\}$",
-              "$\\mathbb R\\setminus\\{4\\}$",
-              "$\\mathbb R\\setminus\\{-2\\,;2\\}$",
-              "$\\mathbb R$"
+              "$\\{-2\\,;2\\}$",
+              "$\\{-2\\}$",
+              "$\\{4\\}$"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "$x^2-4=0$ pour $x=-2$ ou $x=2$."
+            "correctAnswerIndex": 0,
+            "explanation": "$x^2-4=(x-2)(x+2)$ s'annule en $-2$ et en $2$."
           }
         },
         {
@@ -625,16 +608,15 @@ export const MATHS_2DC_NUM_L11_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "$-2$ annule un dénominateur de l'équation de départ : il faut l'éliminer.",
           "exercise": {
             "id": "seconde_c_maths_numerique_l11_equations_inequations_p03_q4",
-            "type": "mcq",
-            "prompt": "Quel est l'ensemble des solutions de $\\dfrac{3}{x^2-4}=\\dfrac{1}{x+2}$ ?",
+            "type": "fill_words",
+            "prompt": "L'ensemble des solutions de $\\dfrac{3}{x^2-4}=\\dfrac{1}{x+2}$ est ___.",
             "options": [
+              "$\\{5\\}$",
               "$\\{-2\\,;5\\}$",
-              "$\\{-2\\}$",
-              "$\\{2\\,;5\\}$",
-              "$\\{5\\}$"
+              "$\\{2\\,;5\\}$"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "$-2$ est une valeur interdite : seul $5$ convient."
+            "correctAnswerIndex": 0,
+            "explanation": "On trouve $-2$ et $5$, mais $-2$ est interdit."
           }
         },
         {
@@ -688,32 +670,29 @@ export const MATHS_2DC_NUM_L11_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "Ordre à respecter : validité → équation entre polynômes → résolution → on garde les solutions valides.",
           "exercise": {
             "id": "seconde_c_maths_numerique_l11_equations_inequations_p03_q7",
-            "type": "mcq",
-            "prompt": "Quelle est la première étape pour résoudre une équation avec des fractions ?",
+            "type": "true_false",
+            "prompt": "Pour résoudre une équation avec des fractions, on commence par chercher son ensemble de validité.",
             "options": [
-              "Développer tous les numérateurs",
-              "Chercher l'ensemble de validité",
-              "Calculer le discriminant",
-              "Tracer la courbe"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "On repère les valeurs interdites avant tout calcul."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : il faut écarter les valeurs qui annulent un dénominateur."
           }
         }
       ],
       "exercises": [
         {
           "id": "seconde_c_maths_numerique_l11_equations_inequations_p03_q1",
-          "type": "mcq",
-          "prompt": "Quel est l'ensemble de validité de $\\dfrac{3}{x^2-4}=\\dfrac{1}{x+2}$ ?",
+          "type": "fill_words",
+          "prompt": "L'ensemble de validité de $\\dfrac{3}{x^2-4}=\\dfrac{1}{x+2}$ est $\\mathbb R$ privé de ___.",
           "options": [
-            "$\\mathbb R\\setminus\\{-2\\}$",
-            "$\\mathbb R\\setminus\\{4\\}$",
-            "$\\mathbb R\\setminus\\{-2\\,;2\\}$",
-            "$\\mathbb R$"
+            "$\\{-2\\,;2\\}$",
+            "$\\{-2\\}$",
+            "$\\{4\\}$"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "$x^2-4=0$ pour $x=-2$ ou $x=2$."
+          "correctAnswerIndex": 0,
+          "explanation": "$x^2-4=(x-2)(x+2)$ s'annule en $-2$ et en $2$."
         },
         {
           "id": "seconde_c_maths_numerique_l11_equations_inequations_p03_q2",
@@ -743,16 +722,15 @@ export const MATHS_2DC_NUM_L11_EQUATIONS_INEQUATIONS: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_numerique_l11_equations_inequations_p03_q4",
-          "type": "mcq",
-          "prompt": "Quel est l'ensemble des solutions de $\\dfrac{3}{x^2-4}=\\dfrac{1}{x+2}$ ?",
+          "type": "fill_words",
+          "prompt": "L'ensemble des solutions de $\\dfrac{3}{x^2-4}=\\dfrac{1}{x+2}$ est ___.",
           "options": [
+            "$\\{5\\}$",
             "$\\{-2\\,;5\\}$",
-            "$\\{-2\\}$",
-            "$\\{2\\,;5\\}$",
-            "$\\{5\\}$"
+            "$\\{2\\,;5\\}$"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "$-2$ est une valeur interdite : seul $5$ convient."
+          "correctAnswerIndex": 0,
+          "explanation": "On trouve $-2$ et $5$, mais $-2$ est interdit."
         },
         {
           "id": "seconde_c_maths_numerique_l11_equations_inequations_p03_q5",
@@ -782,16 +760,14 @@ export const MATHS_2DC_NUM_L11_EQUATIONS_INEQUATIONS: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_numerique_l11_equations_inequations_p03_q7",
-          "type": "mcq",
-          "prompt": "Quelle est la première étape pour résoudre une équation avec des fractions ?",
+          "type": "true_false",
+          "prompt": "Pour résoudre une équation avec des fractions, on commence par chercher son ensemble de validité.",
           "options": [
-            "Développer tous les numérateurs",
-            "Chercher l'ensemble de validité",
-            "Calculer le discriminant",
-            "Tracer la courbe"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "On repère les valeurs interdites avant tout calcul."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : il faut écarter les valeurs qui annulent un dénominateur."
         }
       ]
     },
@@ -843,16 +819,15 @@ export const MATHS_2DC_NUM_L11_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "$x-1=3x+2$ ⇔ $-2x=3$.",
           "exercise": {
             "id": "seconde_c_maths_numerique_l11_equations_inequations_p04_q2",
-            "type": "mcq",
-            "prompt": "Quelle est la solution de $x-1=3x+2$ ?",
+            "type": "fill_words",
+            "prompt": "La solution de l'équation $x-1=3x+2$ est $x=$ ___.",
             "options": [
+              "$-\\dfrac32$",
               "$\\dfrac32$",
-              "$-\\dfrac14$",
-              "$-3$",
-              "$-\\dfrac32$"
+              "$-\\dfrac14$"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "$x=\\frac{3}{-2}=-\\frac32$."
+            "correctAnswerIndex": 0,
+            "explanation": "$-2x=3$, donc $x=-\\dfrac32$."
           }
         },
         {
@@ -885,16 +860,14 @@ export const MATHS_2DC_NUM_L11_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "Une valeur absolue est toujours positive ou nulle.\nDonc $|x-a|=b$ avec $b<0$ n'a aucune solution.",
           "exercise": {
             "id": "seconde_c_maths_numerique_l11_equations_inequations_p04_q4",
-            "type": "mcq",
-            "prompt": "Quel est l'ensemble des solutions de $|x-4|=-3$ ?",
+            "type": "true_false",
+            "prompt": "L'équation $|x-4|=-3$ a pour solutions $1$ et $7$.",
             "options": [
-              "$\\{1\\}$",
-              "$\\{1\\,;7\\}$",
-              "$\\varnothing$",
-              "$\\{7\\}$"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Une valeur absolue ne peut pas valoir $-3$."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : une valeur absolue n'est jamais négative, il n'y a aucune solution."
           }
         },
         {
@@ -906,16 +879,15 @@ export const MATHS_2DC_NUM_L11_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "Si $b>0$ : $|x-a|=b$ ⇔ $x=a+b$ ou $x=a-b$.",
           "exercise": {
             "id": "seconde_c_maths_numerique_l11_equations_inequations_p04_q5",
-            "type": "mcq",
-            "prompt": "Quelles sont les solutions de $|x-4|=3$ ?",
+            "type": "fill_words",
+            "prompt": "Les solutions de $|x-4|=3$ sont $1$ et ___.",
             "options": [
-              "$1$ et $7$",
-              "$-1$ et $7$",
-              "$1$ seulement",
-              "$-7$ et $7$"
+              "$7$",
+              "$-7$",
+              "$-1$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "$x-4=3$ ou $x-4=-3$."
+            "explanation": "$x-4=3$ ou $x-4=-3$, donc $x=7$ ou $x=1$."
           }
         },
         {
@@ -977,16 +949,15 @@ export const MATHS_2DC_NUM_L11_EQUATIONS_INEQUATIONS: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_numerique_l11_equations_inequations_p04_q2",
-          "type": "mcq",
-          "prompt": "Quelle est la solution de $x-1=3x+2$ ?",
+          "type": "fill_words",
+          "prompt": "La solution de l'équation $x-1=3x+2$ est $x=$ ___.",
           "options": [
+            "$-\\dfrac32$",
             "$\\dfrac32$",
-            "$-\\dfrac14$",
-            "$-3$",
-            "$-\\dfrac32$"
+            "$-\\dfrac14$"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "$x=\\frac{3}{-2}=-\\frac32$."
+          "correctAnswerIndex": 0,
+          "explanation": "$-2x=3$, donc $x=-\\dfrac32$."
         },
         {
           "id": "seconde_c_maths_numerique_l11_equations_inequations_p04_q3",
@@ -1003,29 +974,26 @@ export const MATHS_2DC_NUM_L11_EQUATIONS_INEQUATIONS: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_numerique_l11_equations_inequations_p04_q4",
-          "type": "mcq",
-          "prompt": "Quel est l'ensemble des solutions de $|x-4|=-3$ ?",
+          "type": "true_false",
+          "prompt": "L'équation $|x-4|=-3$ a pour solutions $1$ et $7$.",
           "options": [
-            "$\\{1\\}$",
-            "$\\{1\\,;7\\}$",
-            "$\\varnothing$",
-            "$\\{7\\}$"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Une valeur absolue ne peut pas valoir $-3$."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : une valeur absolue n'est jamais négative, il n'y a aucune solution."
         },
         {
           "id": "seconde_c_maths_numerique_l11_equations_inequations_p04_q5",
-          "type": "mcq",
-          "prompt": "Quelles sont les solutions de $|x-4|=3$ ?",
+          "type": "fill_words",
+          "prompt": "Les solutions de $|x-4|=3$ sont $1$ et ___.",
           "options": [
-            "$1$ et $7$",
-            "$-1$ et $7$",
-            "$1$ seulement",
-            "$-7$ et $7$"
+            "$7$",
+            "$-7$",
+            "$-1$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "$x-4=3$ ou $x-4=-3$."
+          "explanation": "$x-4=3$ ou $x-4=-3$, donc $x=7$ ou $x=1$."
         },
         {
           "id": "seconde_c_maths_numerique_l11_equations_inequations_p04_q6",
@@ -1124,16 +1092,14 @@ export const MATHS_2DC_NUM_L11_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "Quand on multiplie ou divise les deux membres par un nombre négatif, le sens de l'inégalité change.",
           "exercise": {
             "id": "seconde_c_maths_numerique_l11_equations_inequations_p05_q3",
-            "type": "mcq",
-            "prompt": "$-3x<12$ équivaut à :",
+            "type": "true_false",
+            "prompt": "L'inéquation $-3x<12$ équivaut à $x>-4$.",
             "options": [
-              "$x>-4$",
-              "$x<-4$",
-              "$x>4$",
-              "$x<4$"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "On divise par $-3$ : le $<$ devient $>$."
+            "explanation": "Vrai : on divise par $-3$, un nombre négatif, donc le sens change."
           }
         },
         {
@@ -1145,16 +1111,15 @@ export const MATHS_2DC_NUM_L11_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "$n^2>5n-6$ ⇔ $n^2-5n+6>0$.",
           "exercise": {
             "id": "seconde_c_maths_numerique_l11_equations_inequations_p05_q4",
-            "type": "mcq",
-            "prompt": "$n^2>5n-6$ équivaut à :",
+            "type": "fill_words",
+            "prompt": "$n^2>5n-6$ équivaut à $n^2-5n+6$ ___ $0$.",
             "options": [
-              "$n^2-5n-6>0$",
-              "$n^2+5n+6>0$",
-              "$n^2-5n+6>0$",
-              "$n^2-5n+6<0$"
+              "$>$",
+              "$<$",
+              "$=$"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "On soustrait $5n-6$ des deux côtés."
+            "correctAnswerIndex": 0,
+            "explanation": "On passe $5n-6$ dans le premier membre, sans changer le sens."
           }
         },
         {
@@ -1208,16 +1173,15 @@ export const MATHS_2DC_NUM_L11_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "• Inégalité stricte ($<$, $>$) : les racines sont exclues (crochets ouverts).\n• Inégalité large ($\\le$, $\\ge$) : les racines sont incluses.",
           "exercise": {
             "id": "seconde_c_maths_numerique_l11_equations_inequations_p05_q7",
-            "type": "mcq",
-            "prompt": "Quel est l'ensemble des solutions de $(n-2)(n-3)\\le 0$ ?",
+            "type": "fill_words",
+            "prompt": "L'ensemble des solutions de $(n-2)(n-3)\\le 0$ est ___.",
             "options": [
-              "$]2\\,;3[$",
               "$[2\\,;3]$",
-              "$]-\\infty\\,;2]\\cup[3\\,;+\\infty[$",
+              "$]2\\,;3[$",
               "$\\{2\\,;3\\}$"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le produit est négatif entre $2$ et $3$, et nul en $2$ et $3$."
+            "correctAnswerIndex": 0,
+            "explanation": "Le produit est négatif entre les racines, et nul en $2$ et en $3$ (inégalité large)."
           }
         }
       ],
@@ -1250,29 +1214,26 @@ export const MATHS_2DC_NUM_L11_EQUATIONS_INEQUATIONS: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_numerique_l11_equations_inequations_p05_q3",
-          "type": "mcq",
-          "prompt": "$-3x<12$ équivaut à :",
+          "type": "true_false",
+          "prompt": "L'inéquation $-3x<12$ équivaut à $x>-4$.",
           "options": [
-            "$x>-4$",
-            "$x<-4$",
-            "$x>4$",
-            "$x<4$"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "On divise par $-3$ : le $<$ devient $>$."
+          "explanation": "Vrai : on divise par $-3$, un nombre négatif, donc le sens change."
         },
         {
           "id": "seconde_c_maths_numerique_l11_equations_inequations_p05_q4",
-          "type": "mcq",
-          "prompt": "$n^2>5n-6$ équivaut à :",
+          "type": "fill_words",
+          "prompt": "$n^2>5n-6$ équivaut à $n^2-5n+6$ ___ $0$.",
           "options": [
-            "$n^2-5n-6>0$",
-            "$n^2+5n+6>0$",
-            "$n^2-5n+6>0$",
-            "$n^2-5n+6<0$"
+            "$>$",
+            "$<$",
+            "$=$"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "On soustrait $5n-6$ des deux côtés."
+          "correctAnswerIndex": 0,
+          "explanation": "On passe $5n-6$ dans le premier membre, sans changer le sens."
         },
         {
           "id": "seconde_c_maths_numerique_l11_equations_inequations_p05_q5",
@@ -1302,16 +1263,15 @@ export const MATHS_2DC_NUM_L11_EQUATIONS_INEQUATIONS: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_numerique_l11_equations_inequations_p05_q7",
-          "type": "mcq",
-          "prompt": "Quel est l'ensemble des solutions de $(n-2)(n-3)\\le 0$ ?",
+          "type": "fill_words",
+          "prompt": "L'ensemble des solutions de $(n-2)(n-3)\\le 0$ est ___.",
           "options": [
-            "$]2\\,;3[$",
             "$[2\\,;3]$",
-            "$]-\\infty\\,;2]\\cup[3\\,;+\\infty[$",
+            "$]2\\,;3[$",
             "$\\{2\\,;3\\}$"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le produit est négatif entre $2$ et $3$, et nul en $2$ et $3$."
+          "correctAnswerIndex": 0,
+          "explanation": "Le produit est négatif entre les racines, et nul en $2$ et en $3$ (inégalité large)."
         }
       ]
     },
@@ -1363,16 +1323,14 @@ export const MATHS_2DC_NUM_L11_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "Une valeur qui annule le dénominateur n'est jamais solution, même avec $\\ge$ ou $\\le$.",
           "exercise": {
             "id": "seconde_c_maths_numerique_l11_equations_inequations_p06_q2",
-            "type": "mcq",
-            "prompt": "Dans $\\dfrac{3x}{2+x}\\ge 0$, la valeur $-2$ est-elle solution ?",
+            "type": "true_false",
+            "prompt": "Dans l'inéquation $\\dfrac{3x}{2+x}\\ge 0$, la valeur $-2$ est solution, car l'inégalité est large.",
             "options": [
-              "Non, elle annule le dénominateur",
-              "Oui, car l'inégalité est large",
-              "Oui, car $3\\times(-2)$ est négatif",
-              "Seulement si $x>0$"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Le quotient n'existe pas en $x=-2$."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : $-2$ annule le dénominateur, la fraction n'existe pas."
           }
         },
         {
@@ -1405,16 +1363,15 @@ export const MATHS_2DC_NUM_L11_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "On ne multiplie pas les deux membres par $x$ quand on ne connaît pas le signe de $x$ : le sens de l'inégalité pourrait changer.",
           "exercise": {
             "id": "seconde_c_maths_numerique_l11_equations_inequations_p06_q4",
-            "type": "mcq",
-            "prompt": "Pourquoi ne peut-on pas « chasser » le dénominateur $x$ dans une inéquation ?",
+            "type": "fill_words",
+            "prompt": "On ne peut pas « chasser » le dénominateur $x$ d'une inéquation, car le ___ de $x$ est inconnu.",
             "options": [
-              "Parce que $x$ est toujours négatif",
-              "Parce que c'est interdit dans les équations",
-              "Parce que le signe de $x$ est inconnu",
-              "Parce que $x$ est toujours nul"
+              "signe",
+              "carré",
+              "double"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Multiplier par un négatif inverserait l'inégalité."
+            "correctAnswerIndex": 0,
+            "explanation": "Multiplier par un nombre négatif changerait le sens de l'inégalité."
           }
         },
         {
@@ -1426,16 +1383,15 @@ export const MATHS_2DC_NUM_L11_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "15 % pour Claude, $\\frac25$ pour Martial, $\\frac14$ pour Léa, le reste ($600\\,000$ F) pour Dieudonné.\nLes trois premières parts font $0{,}15+0{,}4+0{,}25=0{,}8$ de la somme.",
           "exercise": {
             "id": "seconde_c_maths_numerique_l11_equations_inequations_p06_q5",
-            "type": "mcq",
-            "prompt": "Un père partage la somme $S$ qu'il a placée en banque : 15 % pour Claude, $\\dfrac25$ pour Martial, $\\dfrac14$ pour Léa, et le reste, soit $600\\,000$ F, pour Dieudonné. Quelle somme $S$ a-t-il placée ?",
+            "type": "fill_words",
+            "prompt": "Un père partage une somme $S$ : 15 % à Claude, $\\dfrac25$ à Martial, $\\dfrac14$ à Léa, et le reste, $600\\,000$ F, à Dieudonné. Donc $S=$ ___ F.",
             "options": [
-              "$750\\,000$ F",
-              "$2\\,400\\,000$ F",
-              "$1\\,200\\,000$ F",
-              "$3\\,000\\,000$ F"
+              "$3\\,000\\,000$",
+              "$2\\,400\\,000$",
+              "$750\\,000$"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le reste vaut $0{,}2S=600\\,000$, donc $S=3\\,000\\,000$ F."
+            "correctAnswerIndex": 0,
+            "explanation": "15 % + 40 % + 25 % = 80 % ; le reste, 20 %, vaut $600\\,000$ F, donc $S=3\\,000\\,000$ F."
           }
         },
         {
@@ -1497,16 +1453,14 @@ export const MATHS_2DC_NUM_L11_EQUATIONS_INEQUATIONS: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_numerique_l11_equations_inequations_p06_q2",
-          "type": "mcq",
-          "prompt": "Dans $\\dfrac{3x}{2+x}\\ge 0$, la valeur $-2$ est-elle solution ?",
+          "type": "true_false",
+          "prompt": "Dans l'inéquation $\\dfrac{3x}{2+x}\\ge 0$, la valeur $-2$ est solution, car l'inégalité est large.",
           "options": [
-            "Non, elle annule le dénominateur",
-            "Oui, car l'inégalité est large",
-            "Oui, car $3\\times(-2)$ est négatif",
-            "Seulement si $x>0$"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Le quotient n'existe pas en $x=-2$."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : $-2$ annule le dénominateur, la fraction n'existe pas."
         },
         {
           "id": "seconde_c_maths_numerique_l11_equations_inequations_p06_q3",
@@ -1523,29 +1477,27 @@ export const MATHS_2DC_NUM_L11_EQUATIONS_INEQUATIONS: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_numerique_l11_equations_inequations_p06_q4",
-          "type": "mcq",
-          "prompt": "Pourquoi ne peut-on pas « chasser » le dénominateur $x$ dans une inéquation ?",
+          "type": "fill_words",
+          "prompt": "On ne peut pas « chasser » le dénominateur $x$ d'une inéquation, car le ___ de $x$ est inconnu.",
           "options": [
-            "Parce que $x$ est toujours négatif",
-            "Parce que c'est interdit dans les équations",
-            "Parce que le signe de $x$ est inconnu",
-            "Parce que $x$ est toujours nul"
+            "signe",
+            "carré",
+            "double"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Multiplier par un négatif inverserait l'inégalité."
+          "correctAnswerIndex": 0,
+          "explanation": "Multiplier par un nombre négatif changerait le sens de l'inégalité."
         },
         {
           "id": "seconde_c_maths_numerique_l11_equations_inequations_p06_q5",
-          "type": "mcq",
-          "prompt": "Un père partage la somme $S$ qu'il a placée en banque : 15 % pour Claude, $\\dfrac25$ pour Martial, $\\dfrac14$ pour Léa, et le reste, soit $600\\,000$ F, pour Dieudonné. Quelle somme $S$ a-t-il placée ?",
+          "type": "fill_words",
+          "prompt": "Un père partage une somme $S$ : 15 % à Claude, $\\dfrac25$ à Martial, $\\dfrac14$ à Léa, et le reste, $600\\,000$ F, à Dieudonné. Donc $S=$ ___ F.",
           "options": [
-            "$750\\,000$ F",
-            "$2\\,400\\,000$ F",
-            "$1\\,200\\,000$ F",
-            "$3\\,000\\,000$ F"
+            "$3\\,000\\,000$",
+            "$2\\,400\\,000$",
+            "$750\\,000$"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le reste vaut $0{,}2S=600\\,000$, donc $S=3\\,000\\,000$ F."
+          "correctAnswerIndex": 0,
+          "explanation": "15 % + 40 % + 25 % = 80 % ; le reste, 20 %, vaut $600\\,000$ F, donc $S=3\\,000\\,000$ F."
         },
         {
           "id": "seconde_c_maths_numerique_l11_equations_inequations_p06_q6",

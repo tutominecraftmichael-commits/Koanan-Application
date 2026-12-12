@@ -65,13 +65,13 @@ export const HIST_2DE_L03_METHODOLOGIE_DISSERTATION_COMMENTAIRE: CurriculumChapt
           "paragraphText": "La dissertation comprend trois parties :\n• l'introduction ;\n• le développement (le corps du devoir) ;\n• la conclusion.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l03_methodologie_dissertation_commentaire_p01_q2",
-            "type": "mcq",
-            "prompt": "Quelles sont les trois parties d'une dissertation ?",
+            "type": "fill_words",
+            "prompt": "Une dissertation comporte trois parties : l'introduction, le ___ et la conclusion.",
             "options": [
-              "L'introduction, le développement et la conclusion",
-              "Le titre, le résumé et la bibliographie",
-              "La question, la réponse et la note",
-              "Le brouillon, la copie et la correction"
+              "développement",
+              "résumé",
+              "brouillon",
+              "titre"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Introduction, développement, conclusion : la structure de toute dissertation."
@@ -86,16 +86,14 @@ export const HIST_2DE_L03_METHODOLOGIE_DISSERTATION_COMMENTAIRE: CurriculumChapt
           "paragraphText": "L'introduction comprend trois éléments :\n• la présentation du sujet (le situer dans le temps et l'espace, expliquer les termes) ;\n• la problématique ;\n• l'annonce du plan.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l03_methodologie_dissertation_commentaire_p01_q3",
-            "type": "mcq",
-            "prompt": "Lequel de ces éléments fait partie de l'introduction ?",
+            "type": "true_false",
+            "prompt": "L'annonce du plan fait partie de la conclusion.",
             "options": [
-              "Le bilan",
-              "L'ouverture",
-              "Les transitions",
-              "L'annonce du plan"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "L'annonce du plan termine l'introduction ; bilan et ouverture sont dans la conclusion."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : l'annonce du plan fait partie de l'introduction ; la conclusion contient la réponse à la problématique."
           }
         },
         {
@@ -107,15 +105,15 @@ export const HIST_2DE_L03_METHODOLOGIE_DISSERTATION_COMMENTAIRE: CurriculumChapt
           "paragraphText": "La problématique est la question essentielle soulevée par le sujet : c'est le fil directeur du devoir.\nOn la formule de préférence sous forme interrogative.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l03_methodologie_dissertation_commentaire_p01_q4",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que la problématique d'une dissertation ?",
+            "type": "fill_words",
+            "prompt": "La ___ est la question essentielle soulevée par le sujet, fil directeur du devoir.",
             "options": [
-              "La liste des difficultés rencontrées par l'élève",
-              "La question essentielle soulevée par le sujet, fil directeur du devoir",
-              "Le résumé de la conclusion",
-              "Le titre de la première partie"
+              "problématique",
+              "transition",
+              "conclusion",
+              "consigne"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La problématique est la question à laquelle tout le devoir répond."
           }
         },
@@ -199,41 +197,39 @@ export const HIST_2DE_L03_METHODOLOGIE_DISSERTATION_COMMENTAIRE: CurriculumChapt
         },
         {
           "id": "seconde_a_hg_histoire_l03_methodologie_dissertation_commentaire_p01_q2",
-          "type": "mcq",
-          "prompt": "Quelles sont les trois parties d'une dissertation ?",
+          "type": "fill_words",
+          "prompt": "Une dissertation comporte trois parties : l'introduction, le ___ et la conclusion.",
           "options": [
-            "L'introduction, le développement et la conclusion",
-            "Le titre, le résumé et la bibliographie",
-            "La question, la réponse et la note",
-            "Le brouillon, la copie et la correction"
+            "développement",
+            "résumé",
+            "brouillon",
+            "titre"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Introduction, développement, conclusion : la structure de toute dissertation."
         },
         {
           "id": "seconde_a_hg_histoire_l03_methodologie_dissertation_commentaire_p01_q3",
-          "type": "mcq",
-          "prompt": "Lequel de ces éléments fait partie de l'introduction ?",
+          "type": "true_false",
+          "prompt": "L'annonce du plan fait partie de la conclusion.",
           "options": [
-            "Le bilan",
-            "L'ouverture",
-            "Les transitions",
-            "L'annonce du plan"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "L'annonce du plan termine l'introduction ; bilan et ouverture sont dans la conclusion."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : l'annonce du plan fait partie de l'introduction ; la conclusion contient la réponse à la problématique."
         },
         {
           "id": "seconde_a_hg_histoire_l03_methodologie_dissertation_commentaire_p01_q4",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que la problématique d'une dissertation ?",
+          "type": "fill_words",
+          "prompt": "La ___ est la question essentielle soulevée par le sujet, fil directeur du devoir.",
           "options": [
-            "La liste des difficultés rencontrées par l'élève",
-            "La question essentielle soulevée par le sujet, fil directeur du devoir",
-            "Le résumé de la conclusion",
-            "Le titre de la première partie"
+            "problématique",
+            "transition",
+            "conclusion",
+            "consigne"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La problématique est la question à laquelle tout le devoir répond."
         },
         {
@@ -305,15 +301,15 @@ export const HIST_2DE_L03_METHODOLOGIE_DISSERTATION_COMMENTAIRE: CurriculumChapt
           "paragraphText": "Un sujet comparatif demande de comparer deux réalités.\nPlan : I. Les ressemblances ; II. Les différences.\nExemple : l'organisation des Krou et des Akan lagunaires.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l03_methodologie_dissertation_commentaire_p02_q1",
-            "type": "mcq",
-            "prompt": "Quel plan convient à un sujet comparatif ?",
+            "type": "fill_words",
+            "prompt": "Un sujet comparatif se traite avec le plan : I. Les ressemblances ; II. Les ___.",
             "options": [
-              "I. Les causes ; II. Les conséquences",
-              "I. Le secteur primaire ; II. Le secteur secondaire",
-              "I. Les ressemblances ; II. Les différences",
-              "I. L'espoir ; II. La lutte ; III. La collaboration"
+              "différences",
+              "causes",
+              "conséquences",
+              "limites"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Comparer, c'est chercher les ressemblances et les différences."
           }
         },
@@ -326,16 +322,14 @@ export const HIST_2DE_L03_METHODOLOGIE_DISSERTATION_COMMENTAIRE: CurriculumChapt
           "paragraphText": "Un sujet évolutif (ou chronologique) suit une évolution dans le temps.\nLes parties correspondent à des périodes.\nExemple : la Côte d'Ivoire de 1944 à 1960.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l03_methodologie_dissertation_commentaire_p02_q2",
-            "type": "mcq",
-            "prompt": "« La Côte d'Ivoire de 1944 à 1960 » : quel type de sujet ?",
+            "type": "true_false",
+            "prompt": "« La Côte d'Ivoire de 1944 à 1960 » est un sujet évolutif (chronologique).",
             "options": [
-              "Un sujet comparatif",
-              "Un sujet tableau",
-              "Un sujet inventaire",
-              "Un sujet évolutif (chronologique)"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Deux dates bornent une évolution : on découpe en périodes."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le sujet est borné par deux dates, on suit l'évolution dans le temps."
           }
         },
         {
@@ -389,13 +383,13 @@ export const HIST_2DE_L03_METHODOLOGIE_DISSERTATION_COMMENTAIRE: CurriculumChapt
           "paragraphText": "Un sujet inventaire fait la liste organisée d'éléments.\nExemple : les atouts du développement de la Côte d'Ivoire.\nPlan : I. Atouts naturels ; II. Atouts humains ; III. Atouts politiques.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l03_methodologie_dissertation_commentaire_p02_q5",
-            "type": "mcq",
-            "prompt": "« Les atouts du développement économique de la Côte d'Ivoire » : quel type de sujet ?",
+            "type": "fill_words",
+            "prompt": "« Les atouts du développement économique de la Côte d'Ivoire » est un sujet ___.",
             "options": [
-              "Un sujet inventaire",
-              "Un sujet dialectique",
-              "Un sujet comparatif",
-              "Un sujet chronologique"
+              "inventaire",
+              "dialectique",
+              "comparatif",
+              "chronologique"
             ],
             "correctAnswerIndex": 0,
             "explanation": "On fait l'inventaire des atouts, classés par nature."
@@ -447,29 +441,27 @@ export const HIST_2DE_L03_METHODOLOGIE_DISSERTATION_COMMENTAIRE: CurriculumChapt
       "exercises": [
         {
           "id": "seconde_a_hg_histoire_l03_methodologie_dissertation_commentaire_p02_q1",
-          "type": "mcq",
-          "prompt": "Quel plan convient à un sujet comparatif ?",
+          "type": "fill_words",
+          "prompt": "Un sujet comparatif se traite avec le plan : I. Les ressemblances ; II. Les ___.",
           "options": [
-            "I. Les causes ; II. Les conséquences",
-            "I. Le secteur primaire ; II. Le secteur secondaire",
-            "I. Les ressemblances ; II. Les différences",
-            "I. L'espoir ; II. La lutte ; III. La collaboration"
+            "différences",
+            "causes",
+            "conséquences",
+            "limites"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Comparer, c'est chercher les ressemblances et les différences."
         },
         {
           "id": "seconde_a_hg_histoire_l03_methodologie_dissertation_commentaire_p02_q2",
-          "type": "mcq",
-          "prompt": "« La Côte d'Ivoire de 1944 à 1960 » : quel type de sujet ?",
+          "type": "true_false",
+          "prompt": "« La Côte d'Ivoire de 1944 à 1960 » est un sujet évolutif (chronologique).",
           "options": [
-            "Un sujet comparatif",
-            "Un sujet tableau",
-            "Un sujet inventaire",
-            "Un sujet évolutif (chronologique)"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Deux dates bornent une évolution : on découpe en périodes."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le sujet est borné par deux dates, on suit l'évolution dans le temps."
         },
         {
           "id": "seconde_a_hg_histoire_l03_methodologie_dissertation_commentaire_p02_q3",
@@ -499,13 +491,13 @@ export const HIST_2DE_L03_METHODOLOGIE_DISSERTATION_COMMENTAIRE: CurriculumChapt
         },
         {
           "id": "seconde_a_hg_histoire_l03_methodologie_dissertation_commentaire_p02_q5",
-          "type": "mcq",
-          "prompt": "« Les atouts du développement économique de la Côte d'Ivoire » : quel type de sujet ?",
+          "type": "fill_words",
+          "prompt": "« Les atouts du développement économique de la Côte d'Ivoire » est un sujet ___.",
           "options": [
-            "Un sujet inventaire",
-            "Un sujet dialectique",
-            "Un sujet comparatif",
-            "Un sujet chronologique"
+            "inventaire",
+            "dialectique",
+            "comparatif",
+            "chronologique"
           ],
           "correctAnswerIndex": 0,
           "explanation": "On fait l'inventaire des atouts, classés par nature."
@@ -566,15 +558,15 @@ export const HIST_2DE_L03_METHODOLOGIE_DISSERTATION_COMMENTAIRE: CurriculumChapt
           "paragraphText": "La démarche pour traiter une dissertation comprend trois grandes phases :\n1. la compréhension du sujet ;\n2. l'analyse du sujet ;\n3. la rédaction.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l03_methodologie_dissertation_commentaire_p03_q1",
-            "type": "mcq",
-            "prompt": "Quelle est la première phase du traitement d'une dissertation ?",
+            "type": "fill_words",
+            "prompt": "La première phase du traitement d'une dissertation est la ___ du sujet.",
             "options": [
-              "La rédaction de la conclusion",
-              "L'annonce du plan",
-              "La compréhension du sujet",
-              "La recopie au propre"
+              "compréhension",
+              "rédaction",
+              "recopie",
+              "conclusion"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "On ne peut rien faire avant d'avoir bien compris le sujet."
           }
         },
@@ -650,16 +642,14 @@ export const HIST_2DE_L03_METHODOLOGIE_DISSERTATION_COMMENTAIRE: CurriculumChapt
           "paragraphText": "Au brouillon, on rédige entièrement :\n• l'introduction ;\n• la conclusion.\nCe sont les parties les plus délicates.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l03_methodologie_dissertation_commentaire_p03_q5",
-            "type": "mcq",
-            "prompt": "Quelles parties rédige-t-on entièrement au brouillon ?",
+            "type": "true_false",
+            "prompt": "Au brouillon, on rédige entièrement tout le développement, mot à mot.",
             "options": [
-              "L'introduction et la conclusion",
-              "Tout le développement mot à mot",
-              "Seulement le titre",
-              "Seulement les transitions"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "L'introduction et la conclusion se rédigent au brouillon ; le développement directement sur la copie."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : on rédige entièrement au brouillon l'introduction et la conclusion ; le développement se rédige sur la copie à partir du plan détaillé."
           }
         },
         {
@@ -671,15 +661,15 @@ export const HIST_2DE_L03_METHODOLOGIE_DISSERTATION_COMMENTAIRE: CurriculumChapt
           "paragraphText": "On rédige soigneusement tout le devoir :\n• en respectant les articulations ;\n• en reliant les parties par des transitions ;\n• en aérant le texte.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l03_methodologie_dissertation_commentaire_p03_q6",
-            "type": "mcq",
-            "prompt": "Comment relie-t-on les parties d'une dissertation ?",
+            "type": "fill_words",
+            "prompt": "On relie les parties d'une dissertation par des phrases de ___.",
             "options": [
-              "Par des titres numérotés soulignés",
-              "Par des phrases de transition",
-              "Par des tirets et des flèches",
-              "On ne les relie pas"
+              "transition",
+              "conclusion",
+              "introduction",
+              "citation"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Les transitions assurent la cohérence entre les parties."
           }
         },
@@ -708,15 +698,15 @@ export const HIST_2DE_L03_METHODOLOGIE_DISSERTATION_COMMENTAIRE: CurriculumChapt
       "exercises": [
         {
           "id": "seconde_a_hg_histoire_l03_methodologie_dissertation_commentaire_p03_q1",
-          "type": "mcq",
-          "prompt": "Quelle est la première phase du traitement d'une dissertation ?",
+          "type": "fill_words",
+          "prompt": "La première phase du traitement d'une dissertation est la ___ du sujet.",
           "options": [
-            "La rédaction de la conclusion",
-            "L'annonce du plan",
-            "La compréhension du sujet",
-            "La recopie au propre"
+            "compréhension",
+            "rédaction",
+            "recopie",
+            "conclusion"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "On ne peut rien faire avant d'avoir bien compris le sujet."
         },
         {
@@ -760,28 +750,26 @@ export const HIST_2DE_L03_METHODOLOGIE_DISSERTATION_COMMENTAIRE: CurriculumChapt
         },
         {
           "id": "seconde_a_hg_histoire_l03_methodologie_dissertation_commentaire_p03_q5",
-          "type": "mcq",
-          "prompt": "Quelles parties rédige-t-on entièrement au brouillon ?",
+          "type": "true_false",
+          "prompt": "Au brouillon, on rédige entièrement tout le développement, mot à mot.",
           "options": [
-            "L'introduction et la conclusion",
-            "Tout le développement mot à mot",
-            "Seulement le titre",
-            "Seulement les transitions"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "L'introduction et la conclusion se rédigent au brouillon ; le développement directement sur la copie."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : on rédige entièrement au brouillon l'introduction et la conclusion ; le développement se rédige sur la copie à partir du plan détaillé."
         },
         {
           "id": "seconde_a_hg_histoire_l03_methodologie_dissertation_commentaire_p03_q6",
-          "type": "mcq",
-          "prompt": "Comment relie-t-on les parties d'une dissertation ?",
+          "type": "fill_words",
+          "prompt": "On relie les parties d'une dissertation par des phrases de ___.",
           "options": [
-            "Par des titres numérotés soulignés",
-            "Par des phrases de transition",
-            "Par des tirets et des flèches",
-            "On ne les relie pas"
+            "transition",
+            "conclusion",
+            "introduction",
+            "citation"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Les transitions assurent la cohérence entre les parties."
         },
         {
@@ -827,16 +815,14 @@ export const HIST_2DE_L03_METHODOLOGIE_DISSERTATION_COMMENTAIRE: CurriculumChapt
           "paragraphText": "Le commentaire de document est un exercice dirigé : on exploite un document pour l'expliquer, en répondant directement et précisément aux questions qui l'accompagnent.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l03_methodologie_dissertation_commentaire_p04_q1",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qui distingue le commentaire de document de la dissertation ?",
+            "type": "true_false",
+            "prompt": "Le commentaire de document est guidé par des questions posées sur un document.",
             "options": [
-              "Il est guidé par des questions posées sur un document",
-              "Il est entièrement rédigé sans aucune question",
-              "Il ne porte que sur des sujets de géographie",
-              "Il se fait sans document"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le commentaire est dirigé par des questions ; la dissertation est entièrement construite par l'élève."
+            "explanation": "Vrai : c'est ce qui le distingue de la dissertation, entièrement rédigée sans questions."
           }
         },
         {
@@ -869,15 +855,15 @@ export const HIST_2DE_L03_METHODOLOGIE_DISSERTATION_COMMENTAIRE: CurriculumChapt
           "paragraphText": "Avant de répondre :\n• numéroter les lignes du texte ;\n• lire plusieurs fois le document, crayon en main ;\n• dégager le thème central ;\n• lire attentivement les questions.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l03_methodologie_dissertation_commentaire_p04_q3",
-            "type": "mcq",
-            "prompt": "Que fait-on en premier sur un texte à commenter ?",
+            "type": "fill_words",
+            "prompt": "Sur un texte à commenter, on commence par ___ les lignes, puis on le lit attentivement plusieurs fois.",
             "options": [
-              "On rédige directement la conclusion",
-              "On recopie entièrement le texte",
-              "On numérote les lignes et on le lit attentivement plusieurs fois",
-              "On répond aux questions sans lire le texte"
+              "numéroter",
+              "effacer",
+              "recopier",
+              "colorier"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Numéroter les lignes permet de citer précisément le texte."
           }
         },
@@ -953,15 +939,15 @@ export const HIST_2DE_L03_METHODOLOGIE_DISSERTATION_COMMENTAIRE: CurriculumChapt
           "paragraphText": "L'idée générale est l'idée maîtresse du document.\nElle se formule en une seule phrase.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l03_methodologie_dissertation_commentaire_p04_q7",
-            "type": "mcq",
-            "prompt": "Comment formule-t-on l'idée générale d'un document ?",
+            "type": "fill_words",
+            "prompt": "L'idée générale d'un document se formule en une seule ___.",
             "options": [
-              "En recopiant tout le premier paragraphe",
-              "En une seule phrase qui donne l'idée maîtresse",
-              "En faisant la liste de tous les mots du texte",
-              "En plusieurs paragraphes détaillés"
+              "phrase",
+              "page",
+              "liste",
+              "citation"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Une phrase claire suffit pour l'idée générale."
           }
         }
@@ -969,16 +955,14 @@ export const HIST_2DE_L03_METHODOLOGIE_DISSERTATION_COMMENTAIRE: CurriculumChapt
       "exercises": [
         {
           "id": "seconde_a_hg_histoire_l03_methodologie_dissertation_commentaire_p04_q1",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qui distingue le commentaire de document de la dissertation ?",
+          "type": "true_false",
+          "prompt": "Le commentaire de document est guidé par des questions posées sur un document.",
           "options": [
-            "Il est guidé par des questions posées sur un document",
-            "Il est entièrement rédigé sans aucune question",
-            "Il ne porte que sur des sujets de géographie",
-            "Il se fait sans document"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le commentaire est dirigé par des questions ; la dissertation est entièrement construite par l'élève."
+          "explanation": "Vrai : c'est ce qui le distingue de la dissertation, entièrement rédigée sans questions."
         },
         {
           "id": "seconde_a_hg_histoire_l03_methodologie_dissertation_commentaire_p04_q2",
@@ -995,15 +979,15 @@ export const HIST_2DE_L03_METHODOLOGIE_DISSERTATION_COMMENTAIRE: CurriculumChapt
         },
         {
           "id": "seconde_a_hg_histoire_l03_methodologie_dissertation_commentaire_p04_q3",
-          "type": "mcq",
-          "prompt": "Que fait-on en premier sur un texte à commenter ?",
+          "type": "fill_words",
+          "prompt": "Sur un texte à commenter, on commence par ___ les lignes, puis on le lit attentivement plusieurs fois.",
           "options": [
-            "On rédige directement la conclusion",
-            "On recopie entièrement le texte",
-            "On numérote les lignes et on le lit attentivement plusieurs fois",
-            "On répond aux questions sans lire le texte"
+            "numéroter",
+            "effacer",
+            "recopier",
+            "colorier"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Numéroter les lignes permet de citer précisément le texte."
         },
         {
@@ -1047,15 +1031,15 @@ export const HIST_2DE_L03_METHODOLOGIE_DISSERTATION_COMMENTAIRE: CurriculumChapt
         },
         {
           "id": "seconde_a_hg_histoire_l03_methodologie_dissertation_commentaire_p04_q7",
-          "type": "mcq",
-          "prompt": "Comment formule-t-on l'idée générale d'un document ?",
+          "type": "fill_words",
+          "prompt": "L'idée générale d'un document se formule en une seule ___.",
           "options": [
-            "En recopiant tout le premier paragraphe",
-            "En une seule phrase qui donne l'idée maîtresse",
-            "En faisant la liste de tous les mots du texte",
-            "En plusieurs paragraphes détaillés"
+            "phrase",
+            "page",
+            "liste",
+            "citation"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Une phrase claire suffit pour l'idée générale."
         }
       ]
@@ -1129,13 +1113,13 @@ export const HIST_2DE_L03_METHODOLOGIE_DISSERTATION_COMMENTAIRE: CurriculumChapt
           "paragraphText": "Discuter ou critiquer une idée, c'est l'examiner en étudiant le pour et le contre, ses aspects pertinents et ses limites.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l03_methodologie_dissertation_commentaire_p05_q3",
-            "type": "mcq",
-            "prompt": "Que fait-on quand on « discute » une opinion ?",
+            "type": "fill_words",
+            "prompt": "« Discuter » une opinion, c'est étudier le pour et le ___.",
             "options": [
-              "On étudie le pour et le contre",
-              "On l'approuve sans réserve",
-              "On la rejette sans argument",
-              "On la recopie dans la conclusion"
+              "contre",
+              "plan",
+              "titre",
+              "résumé"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Discuter, c'est peser les arguments dans les deux sens."
@@ -1150,16 +1134,14 @@ export const HIST_2DE_L03_METHODOLOGIE_DISSERTATION_COMMENTAIRE: CurriculumChapt
           "paragraphText": "La question d'ouverture peut porter sur la portée du document : l'impact des faits qu'il rapporte sur la suite de l'histoire.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l03_methodologie_dissertation_commentaire_p05_q4",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que la portée d'un document ?",
+            "type": "true_false",
+            "prompt": "La portée d'un document, c'est le nombre de lignes du document.",
             "options": [
-              "Le nombre de lignes du document",
-              "Le nom de l'éditeur du document",
-              "L'impact des faits rapportés sur la suite de l'histoire",
-              "La date de naissance de l'auteur"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La portée, ce sont les conséquences du document."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : la portée est l'impact des faits rapportés sur la suite de l'histoire."
           }
         },
         {
@@ -1192,15 +1174,15 @@ export const HIST_2DE_L03_METHODOLOGIE_DISSERTATION_COMMENTAIRE: CurriculumChapt
           "paragraphText": "Un graphique, un tableau statistique ou une carte se commente en deux étapes :\n1. la description : ampleur, tendance générale, ruptures ;\n2. l'explication par les événements historiques, géographiques ou économiques.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l03_methodologie_dissertation_commentaire_p05_q6",
-            "type": "mcq",
-            "prompt": "Quelles sont les deux étapes du commentaire d'un graphique ?",
+            "type": "fill_words",
+            "prompt": "Le commentaire d'un graphique se fait en deux étapes : la description, puis l'___.",
             "options": [
-              "L'explication, puis la recopie des chiffres",
-              "Le titre, puis la signature",
-              "La description, puis l'explication",
-              "La conclusion, puis l'introduction"
+              "explication",
+              "addition",
+              "illustration",
+              "impression"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "On décrit d'abord ce qu'on voit, puis on l'explique."
           }
         },
@@ -1255,29 +1237,27 @@ export const HIST_2DE_L03_METHODOLOGIE_DISSERTATION_COMMENTAIRE: CurriculumChapt
         },
         {
           "id": "seconde_a_hg_histoire_l03_methodologie_dissertation_commentaire_p05_q3",
-          "type": "mcq",
-          "prompt": "Que fait-on quand on « discute » une opinion ?",
+          "type": "fill_words",
+          "prompt": "« Discuter » une opinion, c'est étudier le pour et le ___.",
           "options": [
-            "On étudie le pour et le contre",
-            "On l'approuve sans réserve",
-            "On la rejette sans argument",
-            "On la recopie dans la conclusion"
+            "contre",
+            "plan",
+            "titre",
+            "résumé"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Discuter, c'est peser les arguments dans les deux sens."
         },
         {
           "id": "seconde_a_hg_histoire_l03_methodologie_dissertation_commentaire_p05_q4",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que la portée d'un document ?",
+          "type": "true_false",
+          "prompt": "La portée d'un document, c'est le nombre de lignes du document.",
           "options": [
-            "Le nombre de lignes du document",
-            "Le nom de l'éditeur du document",
-            "L'impact des faits rapportés sur la suite de l'histoire",
-            "La date de naissance de l'auteur"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La portée, ce sont les conséquences du document."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : la portée est l'impact des faits rapportés sur la suite de l'histoire."
         },
         {
           "id": "seconde_a_hg_histoire_l03_methodologie_dissertation_commentaire_p05_q5",
@@ -1294,15 +1274,15 @@ export const HIST_2DE_L03_METHODOLOGIE_DISSERTATION_COMMENTAIRE: CurriculumChapt
         },
         {
           "id": "seconde_a_hg_histoire_l03_methodologie_dissertation_commentaire_p05_q6",
-          "type": "mcq",
-          "prompt": "Quelles sont les deux étapes du commentaire d'un graphique ?",
+          "type": "fill_words",
+          "prompt": "Le commentaire d'un graphique se fait en deux étapes : la description, puis l'___.",
           "options": [
-            "L'explication, puis la recopie des chiffres",
-            "Le titre, puis la signature",
-            "La description, puis l'explication",
-            "La conclusion, puis l'introduction"
+            "explication",
+            "addition",
+            "illustration",
+            "impression"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "On décrit d'abord ce qu'on voit, puis on l'explique."
         },
         {

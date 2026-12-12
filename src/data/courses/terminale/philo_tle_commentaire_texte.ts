@@ -67,13 +67,12 @@ export const PHILO_TLE_L02_COMMENTAIRE_TEXTE: CurriculumChapter = {
           "paragraphText": "Le devoir comprend :\n1. l'introduction ;\n2. le développement (étude ordonnée et intérêt philosophique) ;\n3. la conclusion.",
           "exercise": {
             "id": "terminale_philo_methodologie_l02_commentaire_texte_p01_q2",
-            "type": "mcq",
-            "prompt": "Quelles sont les deux parties du développement d'un commentaire ?",
+            "type": "fill_words",
+            "prompt": "Le développement d’un commentaire comprend l’étude ordonnée et l’intérêt ___.",
             "options": [
-              "L'étude ordonnée et l'intérêt philosophique",
-              "L'amorce et le problème",
-              "La thèse et l'antithèse",
-              "Le bilan et l'ouverture"
+              "philosophique",
+              "historique",
+              "financier"
             ],
             "correctAnswerIndex": 0,
             "explanation": "On explique d'abord (étude ordonnée), puis on évalue (intérêt philosophique)."
@@ -88,15 +87,14 @@ export const PHILO_TLE_L02_COMMENTAIRE_TEXTE: CurriculumChapter = {
           "paragraphText": "L'introduction présente le texte avec :\n• le thème ;\n• le problème ;\n• la thèse.\nLa structure logique peut figurer à la fin de l'introduction ou au début du développement.",
           "exercise": {
             "id": "terminale_philo_methodologie_l02_commentaire_texte_p01_q3",
-            "type": "mcq",
-            "prompt": "Quels sont les trois éléments essentiels de l'introduction d'un commentaire ?",
+            "type": "fill_words",
+            "prompt": "Les trois éléments essentiels de l’introduction d’un commentaire sont le thème, le problème et la ___.",
             "options": [
-              "L'amorce, le bilan et l'ouverture",
-              "La critique interne et la critique externe",
-              "Les citations, les exemples et les dates",
-              "Le thème, le problème et la thèse"
+              "thèse",
+              "date",
+              "citation"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Thème, problème et thèse présentent le texte."
           }
         },
@@ -151,16 +149,14 @@ export const PHILO_TLE_L02_COMMENTAIRE_TEXTE: CurriculumChapter = {
           "paragraphText": "Formule type :\n« Ce texte de [auteur], extrait de [œuvre], parle de [thème]. À la question [problème], l'auteur répond que [thèse]. Le texte s'articule autour de [nombre] mouvements. »",
           "exercise": {
             "id": "terminale_philo_methodologie_l02_commentaire_texte_p01_q6",
-            "type": "mcq",
-            "prompt": "Dans la phrase « À la question… l'auteur répond que… », que place-t-on après « répond que » ?",
+            "type": "true_false",
+            "prompt": "Dans la formule « À la question… l’auteur répond que… », on place la thèse après « répond que ».",
             "options": [
-              "Le thème",
-              "L'amorce",
-              "La conclusion",
-              "La thèse"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La réponse de l'auteur au problème, c'est sa thèse."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : après « À la question » vient le problème, après « répond que » vient la thèse, réponse de l’auteur."
           }
         },
         {
@@ -212,28 +208,26 @@ export const PHILO_TLE_L02_COMMENTAIRE_TEXTE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_methodologie_l02_commentaire_texte_p01_q2",
-          "type": "mcq",
-          "prompt": "Quelles sont les deux parties du développement d'un commentaire ?",
+          "type": "fill_words",
+          "prompt": "Le développement d’un commentaire comprend l’étude ordonnée et l’intérêt ___.",
           "options": [
-            "L'étude ordonnée et l'intérêt philosophique",
-            "L'amorce et le problème",
-            "La thèse et l'antithèse",
-            "Le bilan et l'ouverture"
+            "philosophique",
+            "historique",
+            "financier"
           ],
           "correctAnswerIndex": 0,
           "explanation": "On explique d'abord (étude ordonnée), puis on évalue (intérêt philosophique)."
         },
         {
           "id": "terminale_philo_methodologie_l02_commentaire_texte_p01_q3",
-          "type": "mcq",
-          "prompt": "Quels sont les trois éléments essentiels de l'introduction d'un commentaire ?",
+          "type": "fill_words",
+          "prompt": "Les trois éléments essentiels de l’introduction d’un commentaire sont le thème, le problème et la ___.",
           "options": [
-            "L'amorce, le bilan et l'ouverture",
-            "La critique interne et la critique externe",
-            "Les citations, les exemples et les dates",
-            "Le thème, le problème et la thèse"
+            "thèse",
+            "date",
+            "citation"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Thème, problème et thèse présentent le texte."
         },
         {
@@ -264,16 +258,14 @@ export const PHILO_TLE_L02_COMMENTAIRE_TEXTE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_methodologie_l02_commentaire_texte_p01_q6",
-          "type": "mcq",
-          "prompt": "Dans la phrase « À la question… l'auteur répond que… », que place-t-on après « répond que » ?",
+          "type": "true_false",
+          "prompt": "Dans la formule « À la question… l’auteur répond que… », on place la thèse après « répond que ».",
           "options": [
-            "Le thème",
-            "L'amorce",
-            "La conclusion",
-            "La thèse"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La réponse de l'auteur au problème, c'est sa thèse."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : après « À la question » vient le problème, après « répond que » vient la thèse, réponse de l’auteur."
         },
         {
           "id": "terminale_philo_methodologie_l02_commentaire_texte_p01_relier",
@@ -331,13 +323,12 @@ export const PHILO_TLE_L02_COMMENTAIRE_TEXTE: CurriculumChapter = {
           "paragraphText": "• Intention : objectif immédiat de l'auteur dans le texte.\nQuestion à poser : « Que veut faire l'auteur ? »\nExemple (Hountondji) : rejeter l'opinion qui fait de la philosophie un savoir achevé.",
           "exercise": {
             "id": "terminale_philo_methodologie_l02_commentaire_texte_p02_q1",
-            "type": "mcq",
-            "prompt": "À quelle question répond l'intention de l'auteur ?",
+            "type": "fill_words",
+            "prompt": "L’intention répond à la question : quel est l’objectif ___ de l’auteur ?",
             "options": [
-              "Quel est l'objectif immédiat de l'auteur ?",
-              "Quelle est la position de l'auteur ?",
-              "De quoi est-il question dans le texte ?",
-              "Quelles sont les étapes du texte ?"
+              "immédiat",
+              "lointain",
+              "secret"
             ],
             "correctAnswerIndex": 0,
             "explanation": "L'intention, c'est le but que poursuit l'auteur."
@@ -352,16 +343,14 @@ export const PHILO_TLE_L02_COMMENTAIRE_TEXTE: CurriculumChapter = {
           "paragraphText": "• Enjeu : ce qu'il y a à gagner (ou à perdre) dans la résolution du problème.\nExemples : la connaissance (Hountondji), le bonheur (Hume).",
           "exercise": {
             "id": "terminale_philo_methodologie_l02_commentaire_texte_p02_q2",
-            "type": "mcq",
-            "prompt": "À quelle question répond l'enjeu ?",
+            "type": "true_false",
+            "prompt": "L’enjeu répond à la question : quel est l’objectif immédiat de l’auteur ?",
             "options": [
-              "Quel est l'objectif immédiat de l'auteur ?",
-              "Quelle est la position de l'auteur ?",
-              "Qu'y a-t-il à gagner dans la résolution du problème ?",
-              "Combien de lignes compte le texte ?"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L'enjeu mesure ce qui est en jeu derrière le problème."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : cette question est celle de l’intention ; l’enjeu répond à la question « qu’y a-t-il à gagner dans la résolution du problème ? »."
           }
         },
         {
@@ -415,15 +404,14 @@ export const PHILO_TLE_L02_COMMENTAIRE_TEXTE: CurriculumChapter = {
           "paragraphText": "• Thème : la définition de la philosophie.\n• Problème : la philosophie est-elle un système ?\n• Thèse : elle n'est pas un système mais un débat sans cesse rebondissant.\n• Enjeu : la connaissance.",
           "exercise": {
             "id": "terminale_philo_methodologie_l02_commentaire_texte_p02_q5",
-            "type": "mcq",
-            "prompt": "Selon Hountondji, qu'est-ce que la philosophie ?",
+            "type": "fill_words",
+            "prompt": "Selon Hountondji, la philosophie est un débat sans cesse ___.",
             "options": [
-              "Un système de vérités définitives",
-              "Un débat sans cesse rebondissant",
-              "Une religion",
-              "Une science exacte"
+              "rebondissant",
+              "terminé",
+              "interdit"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Pour Hountondji, la philosophie vit dans la discussion et ne s'arrête jamais."
           }
         },
@@ -484,29 +472,26 @@ export const PHILO_TLE_L02_COMMENTAIRE_TEXTE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_philo_methodologie_l02_commentaire_texte_p02_q1",
-          "type": "mcq",
-          "prompt": "À quelle question répond l'intention de l'auteur ?",
+          "type": "fill_words",
+          "prompt": "L’intention répond à la question : quel est l’objectif ___ de l’auteur ?",
           "options": [
-            "Quel est l'objectif immédiat de l'auteur ?",
-            "Quelle est la position de l'auteur ?",
-            "De quoi est-il question dans le texte ?",
-            "Quelles sont les étapes du texte ?"
+            "immédiat",
+            "lointain",
+            "secret"
           ],
           "correctAnswerIndex": 0,
           "explanation": "L'intention, c'est le but que poursuit l'auteur."
         },
         {
           "id": "terminale_philo_methodologie_l02_commentaire_texte_p02_q2",
-          "type": "mcq",
-          "prompt": "À quelle question répond l'enjeu ?",
+          "type": "true_false",
+          "prompt": "L’enjeu répond à la question : quel est l’objectif immédiat de l’auteur ?",
           "options": [
-            "Quel est l'objectif immédiat de l'auteur ?",
-            "Quelle est la position de l'auteur ?",
-            "Qu'y a-t-il à gagner dans la résolution du problème ?",
-            "Combien de lignes compte le texte ?"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L'enjeu mesure ce qui est en jeu derrière le problème."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : cette question est celle de l’intention ; l’enjeu répond à la question « qu’y a-t-il à gagner dans la résolution du problème ? »."
         },
         {
           "id": "terminale_philo_methodologie_l02_commentaire_texte_p02_q3",
@@ -536,15 +521,14 @@ export const PHILO_TLE_L02_COMMENTAIRE_TEXTE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_methodologie_l02_commentaire_texte_p02_q5",
-          "type": "mcq",
-          "prompt": "Selon Hountondji, qu'est-ce que la philosophie ?",
+          "type": "fill_words",
+          "prompt": "Selon Hountondji, la philosophie est un débat sans cesse ___.",
           "options": [
-            "Un système de vérités définitives",
-            "Un débat sans cesse rebondissant",
-            "Une religion",
-            "Une science exacte"
+            "rebondissant",
+            "terminé",
+            "interdit"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Pour Hountondji, la philosophie vit dans la discussion et ne s'arrête jamais."
         },
         {
@@ -614,13 +598,12 @@ export const PHILO_TLE_L02_COMMENTAIRE_TEXTE: CurriculumChapter = {
           "paragraphText": "• Étude ordonnée : explication du texte à partir de sa structure logique, mouvement par mouvement.\nElle montre la démarche de l'auteur, ses arguments, ses concepts, ses exemples, ses figures de style.",
           "exercise": {
             "id": "terminale_philo_methodologie_l02_commentaire_texte_p03_q1",
-            "type": "mcq",
-            "prompt": "Sur quoi s'appuie l'étude ordonnée ?",
+            "type": "fill_words",
+            "prompt": "L’étude ordonnée s’appuie sur la structure ___ du texte.",
             "options": [
-              "Sur la structure logique du texte",
-              "Sur la biographie de l'auteur uniquement",
-              "Sur l'avis personnel de l'élève",
-              "Sur le nombre de mots du texte"
+              "logique",
+              "physique",
+              "graphique"
             ],
             "correctAnswerIndex": 0,
             "explanation": "On suit l'ordre des mouvements du texte."
@@ -656,15 +639,14 @@ export const PHILO_TLE_L02_COMMENTAIRE_TEXTE: CurriculumChapter = {
           "paragraphText": "• Paraphrase : répéter le texte avec d'autres mots, sans l'expliquer.\n• Contresens : comprendre l'inverse de ce que dit l'auteur.\n• Non-sens : écrire une explication qui n'a pas de sens.\nCes trois erreurs sont à éviter.",
           "exercise": {
             "id": "terminale_philo_methodologie_l02_commentaire_texte_p03_q3",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qu'une paraphrase ?",
+            "type": "fill_words",
+            "prompt": "Une ___ répète le texte avec d’autres mots sans l’expliquer.",
             "options": [
-              "Comprendre l'inverse de l'auteur",
-              "Citer un autre philosophe",
-              "Répéter le texte avec d'autres mots sans l'expliquer",
-              "Découper le texte en mouvements"
+              "paraphrase",
+              "transition",
+              "thèse"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Paraphraser, c'est redire sans expliquer : l'étude ordonnée doit éclairer le sens."
           }
         },
@@ -719,16 +701,14 @@ export const PHILO_TLE_L02_COMMENTAIRE_TEXTE: CurriculumChapter = {
           "paragraphText": "Entre deux mouvements, on écrit une transition : une phrase qui résume le mouvement fini et annonce le suivant.\nExemple : « Après avoir montré la nécessité de la décence, l'auteur établit la supériorité de la beauté intérieure. »",
           "exercise": {
             "id": "terminale_philo_methodologie_l02_commentaire_texte_p03_q6",
-            "type": "mcq",
-            "prompt": "À quoi sert une transition dans l'étude ordonnée ?",
+            "type": "true_false",
+            "prompt": "Dans l’étude ordonnée, une transition sert à relier un mouvement au suivant.",
             "options": [
-              "À donner son avis final",
-              "À citer d'autres auteurs",
-              "À définir les mots du sujet",
-              "À relier un mouvement au suivant"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La transition assure la continuité de l'explication."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : elle fait le bilan du mouvement étudié et annonce le suivant."
           }
         },
         {
@@ -767,13 +747,12 @@ export const PHILO_TLE_L02_COMMENTAIRE_TEXTE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_philo_methodologie_l02_commentaire_texte_p03_q1",
-          "type": "mcq",
-          "prompt": "Sur quoi s'appuie l'étude ordonnée ?",
+          "type": "fill_words",
+          "prompt": "L’étude ordonnée s’appuie sur la structure ___ du texte.",
           "options": [
-            "Sur la structure logique du texte",
-            "Sur la biographie de l'auteur uniquement",
-            "Sur l'avis personnel de l'élève",
-            "Sur le nombre de mots du texte"
+            "logique",
+            "physique",
+            "graphique"
           ],
           "correctAnswerIndex": 0,
           "explanation": "On suit l'ordre des mouvements du texte."
@@ -793,15 +772,14 @@ export const PHILO_TLE_L02_COMMENTAIRE_TEXTE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_methodologie_l02_commentaire_texte_p03_q3",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qu'une paraphrase ?",
+          "type": "fill_words",
+          "prompt": "Une ___ répète le texte avec d’autres mots sans l’expliquer.",
           "options": [
-            "Comprendre l'inverse de l'auteur",
-            "Citer un autre philosophe",
-            "Répéter le texte avec d'autres mots sans l'expliquer",
-            "Découper le texte en mouvements"
+            "paraphrase",
+            "transition",
+            "thèse"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Paraphraser, c'est redire sans expliquer : l'étude ordonnée doit éclairer le sens."
         },
         {
@@ -832,16 +810,14 @@ export const PHILO_TLE_L02_COMMENTAIRE_TEXTE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_methodologie_l02_commentaire_texte_p03_q6",
-          "type": "mcq",
-          "prompt": "À quoi sert une transition dans l'étude ordonnée ?",
+          "type": "true_false",
+          "prompt": "Dans l’étude ordonnée, une transition sert à relier un mouvement au suivant.",
           "options": [
-            "À donner son avis final",
-            "À citer d'autres auteurs",
-            "À définir les mots du sujet",
-            "À relier un mouvement au suivant"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La transition assure la continuité de l'explication."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : elle fait le bilan du mouvement étudié et annonce le suivant."
         },
         {
           "id": "terminale_philo_methodologie_l02_commentaire_texte_p03_relier",
@@ -896,13 +872,12 @@ export const PHILO_TLE_L02_COMMENTAIRE_TEXTE: CurriculumChapter = {
           "paragraphText": "• Intérêt philosophique : partie critique du devoir, qui évalue le texte dans la forme et dans le fond.\nIl comporte deux aspects : la critique interne et la critique externe.",
           "exercise": {
             "id": "terminale_philo_methodologie_l02_commentaire_texte_p04_q1",
-            "type": "mcq",
-            "prompt": "Quels sont les deux aspects de l'intérêt philosophique ?",
+            "type": "fill_words",
+            "prompt": "Les deux aspects de l’intérêt philosophique sont la critique interne et la critique ___.",
             "options": [
-              "La critique interne et la critique externe",
-              "L'amorce et le problème",
-              "Le thème et la thèse",
-              "Les mouvements et les transitions"
+              "externe",
+              "finale",
+              "orale"
             ],
             "correctAnswerIndex": 0,
             "explanation": "On évalue d'abord la forme (interne), puis le fond (externe)."
@@ -917,16 +892,14 @@ export const PHILO_TLE_L02_COMMENTAIRE_TEXTE: CurriculumChapter = {
           "paragraphText": "• Critique interne : évaluation de la forme du texte.\nOn montre :\n• la cohérence de l'argumentation ;\n• l'accord (ou non) entre la démarche et l'intention de l'auteur ;\n• les forces et les faiblesses des arguments.",
           "exercise": {
             "id": "terminale_philo_methodologie_l02_commentaire_texte_p04_q2",
-            "type": "mcq",
-            "prompt": "Que juge la critique interne ?",
+            "type": "true_false",
+            "prompt": "La critique interne juge le fond de la thèse en la comparant avec d’autres auteurs.",
             "options": [
-              "Le fond, en comparant avec d'autres auteurs",
-              "La forme : la cohérence et la démarche de l'argumentation",
-              "La biographie de l'auteur",
-              "La longueur du texte"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La critique interne regarde comment l'auteur argumente."
+            "explanation": "Faux : la critique interne juge la forme (cohérence et démarche de l’argumentation) ; la comparaison avec d’autres auteurs relève de la critique externe."
           }
         },
         {
@@ -938,15 +911,14 @@ export const PHILO_TLE_L02_COMMENTAIRE_TEXTE: CurriculumChapter = {
           "paragraphText": "• Critique externe : évaluation du fond, c'est-à-dire de la position de l'auteur.\n1. On justifie la thèse en s'appuyant sur d'autres auteurs.\n2. On la dépasse à l'aide d'autres positions.",
           "exercise": {
             "id": "terminale_philo_methodologie_l02_commentaire_texte_p04_q3",
-            "type": "mcq",
-            "prompt": "Dans quel ordre procède la critique externe ?",
+            "type": "fill_words",
+            "prompt": "La critique externe justifie d’abord la thèse de l’auteur, puis la ___.",
             "options": [
-              "Dépasser la thèse, puis la recopier",
-              "Justifier la thèse, puis la dépasser",
-              "Résumer le texte, puis conclure",
-              "Citer l'auteur, puis s'arrêter"
+              "dépasse",
+              "recopie",
+              "cache"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "On montre d'abord la valeur de la thèse, puis ses limites."
           }
         },
@@ -1049,41 +1021,37 @@ export const PHILO_TLE_L02_COMMENTAIRE_TEXTE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_philo_methodologie_l02_commentaire_texte_p04_q1",
-          "type": "mcq",
-          "prompt": "Quels sont les deux aspects de l'intérêt philosophique ?",
+          "type": "fill_words",
+          "prompt": "Les deux aspects de l’intérêt philosophique sont la critique interne et la critique ___.",
           "options": [
-            "La critique interne et la critique externe",
-            "L'amorce et le problème",
-            "Le thème et la thèse",
-            "Les mouvements et les transitions"
+            "externe",
+            "finale",
+            "orale"
           ],
           "correctAnswerIndex": 0,
           "explanation": "On évalue d'abord la forme (interne), puis le fond (externe)."
         },
         {
           "id": "terminale_philo_methodologie_l02_commentaire_texte_p04_q2",
-          "type": "mcq",
-          "prompt": "Que juge la critique interne ?",
+          "type": "true_false",
+          "prompt": "La critique interne juge le fond de la thèse en la comparant avec d’autres auteurs.",
           "options": [
-            "Le fond, en comparant avec d'autres auteurs",
-            "La forme : la cohérence et la démarche de l'argumentation",
-            "La biographie de l'auteur",
-            "La longueur du texte"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La critique interne regarde comment l'auteur argumente."
+          "explanation": "Faux : la critique interne juge la forme (cohérence et démarche de l’argumentation) ; la comparaison avec d’autres auteurs relève de la critique externe."
         },
         {
           "id": "terminale_philo_methodologie_l02_commentaire_texte_p04_q3",
-          "type": "mcq",
-          "prompt": "Dans quel ordre procède la critique externe ?",
+          "type": "fill_words",
+          "prompt": "La critique externe justifie d’abord la thèse de l’auteur, puis la ___.",
           "options": [
-            "Dépasser la thèse, puis la recopier",
-            "Justifier la thèse, puis la dépasser",
-            "Résumer le texte, puis conclure",
-            "Citer l'auteur, puis s'arrêter"
+            "dépasse",
+            "recopie",
+            "cache"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "On montre d'abord la valeur de la thèse, puis ses limites."
         },
         {
@@ -1180,15 +1148,14 @@ export const PHILO_TLE_L02_COMMENTAIRE_TEXTE: CurriculumChapter = {
           "paragraphText": "Arguments pour la philosophie comme questionnement :\n• Socrate : « Ce que je sais, c'est que je ne sais rien. »\n• Jaspers : « Philosopher, c'est être en route. »\n• Kant : « On n'apprend pas la philosophie, on apprend à philosopher. »",
           "exercise": {
             "id": "terminale_philo_methodologie_l02_commentaire_texte_p05_q1",
-            "type": "mcq",
-            "prompt": "Quel auteur a dit « On n'apprend pas la philosophie, on apprend à philosopher » ?",
+            "type": "fill_words",
+            "prompt": "« On n’apprend pas la philosophie, on apprend à philosopher » est une formule de ___.",
             "options": [
-              "Hegel",
-              "Descartes",
               "Kant",
+              "Hegel",
               "Hume"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Pour Kant, la philosophie est une activité de pensée, pas un savoir à réciter."
           }
         },
@@ -1201,13 +1168,12 @@ export const PHILO_TLE_L02_COMMENTAIRE_TEXTE: CurriculumChapter = {
           "paragraphText": "Arguments pour la philosophie comme système :\n• Hegel : « Une philosophie qui n'est pas un système ne saurait rien avoir de scientifique. »\n• Descartes : la philosophie est un arbre dont les racines sont la métaphysique, le tronc la physique et les branches les autres sciences.\nPrécision : cette image de l'arbre vient des Principes de la philosophie, pas du Discours de la méthode comme l'écrit le PDF.",
           "exercise": {
             "id": "terminale_philo_methodologie_l02_commentaire_texte_p05_q2",
-            "type": "mcq",
-            "prompt": "Quel philosophe compare la philosophie à un arbre ?",
+            "type": "fill_words",
+            "prompt": "Descartes compare la philosophie à un ___.",
             "options": [
-              "Descartes",
-              "Socrate",
-              "Kant",
-              "Hountondji"
+              "arbre",
+              "fleuve",
+              "navire"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Descartes : racines = métaphysique, tronc = physique, branches = autres sciences."
@@ -1243,16 +1209,14 @@ export const PHILO_TLE_L02_COMMENTAIRE_TEXTE: CurriculumChapter = {
           "paragraphText": "Les Dialogues sur la religion naturelle sont un dialogue entre plusieurs personnages.\nLe passage « Mon opinion est que tout homme sent la vérité de la religion… » est prononcé par le personnage de Déméa, pas forcément par Hume lui-même.\nAu BAC, on peut écrire « le texte affirme », ou préciser qu'un personnage parle.",
           "exercise": {
             "id": "terminale_philo_methodologie_l02_commentaire_texte_p05_q4",
-            "type": "mcq",
-            "prompt": "Quelle précaution faut-il prendre avec un texte tiré d'un dialogue philosophique ?",
+            "type": "true_false",
+            "prompt": "Face à un texte tiré d’un dialogue philosophique, il faut vérifier quel personnage parle avant d’attribuer la thèse à l’auteur.",
             "options": [
-              "Supposer que l'auteur pense toujours ce que disent ses personnages",
-              "Vérifier quel personnage parle avant d'attribuer la thèse à l'auteur",
-              "Ne jamais citer un dialogue",
-              "Ignorer les personnages"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Dans un dialogue, l'auteur fait parler des personnages qui ne partagent pas tous ses idées."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l’auteur d’un dialogue ne pense pas toujours ce que disent ses personnages."
           }
         },
         {
@@ -1333,26 +1297,24 @@ export const PHILO_TLE_L02_COMMENTAIRE_TEXTE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_philo_methodologie_l02_commentaire_texte_p05_q1",
-          "type": "mcq",
-          "prompt": "Quel auteur a dit « On n'apprend pas la philosophie, on apprend à philosopher » ?",
+          "type": "fill_words",
+          "prompt": "« On n’apprend pas la philosophie, on apprend à philosopher » est une formule de ___.",
           "options": [
-            "Hegel",
-            "Descartes",
             "Kant",
+            "Hegel",
             "Hume"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Pour Kant, la philosophie est une activité de pensée, pas un savoir à réciter."
         },
         {
           "id": "terminale_philo_methodologie_l02_commentaire_texte_p05_q2",
-          "type": "mcq",
-          "prompt": "Quel philosophe compare la philosophie à un arbre ?",
+          "type": "fill_words",
+          "prompt": "Descartes compare la philosophie à un ___.",
           "options": [
-            "Descartes",
-            "Socrate",
-            "Kant",
-            "Hountondji"
+            "arbre",
+            "fleuve",
+            "navire"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Descartes : racines = métaphysique, tronc = physique, branches = autres sciences."
@@ -1372,16 +1334,14 @@ export const PHILO_TLE_L02_COMMENTAIRE_TEXTE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_methodologie_l02_commentaire_texte_p05_q4",
-          "type": "mcq",
-          "prompt": "Quelle précaution faut-il prendre avec un texte tiré d'un dialogue philosophique ?",
+          "type": "true_false",
+          "prompt": "Face à un texte tiré d’un dialogue philosophique, il faut vérifier quel personnage parle avant d’attribuer la thèse à l’auteur.",
           "options": [
-            "Supposer que l'auteur pense toujours ce que disent ses personnages",
-            "Vérifier quel personnage parle avant d'attribuer la thèse à l'auteur",
-            "Ne jamais citer un dialogue",
-            "Ignorer les personnages"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Dans un dialogue, l'auteur fait parler des personnages qui ne partagent pas tous ses idées."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l’auteur d’un dialogue ne pense pas toujours ce que disent ses personnages."
         },
         {
           "id": "terminale_philo_methodologie_l02_commentaire_texte_p05_q5",

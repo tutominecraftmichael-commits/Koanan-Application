@@ -42,16 +42,15 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
           "paragraphText": "• Dihybridisme : transmission simultanée de deux caractères héréditaires.\nDans l’exemple de la leçon, les deux caractères sont la couleur des graines et l’aspect des graines des pois.",
           "exercise": {
             "id": "terminale_d_svt_l12_transmission_deux_caracteres_p01_q1",
-            "type": "mcq",
-            "prompt": "Le dihybridisme est l’étude de :",
+            "type": "fill_words",
+            "prompt": "Le dihybridisme étudie la transmission simultanée de ___ caractères héréditaires.",
             "options": [
-              "La transmission simultanée de deux caractères héréditaires",
-              "La transmission d’un seul caractère",
-              "La fécondation chez les plantes",
-              "La formation des gamètes"
+              "deux",
+              "trois",
+              "quatre"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La leçon précise que la transmission de deux caractères à la fois est un cas de dihybridisme."
+            "explanation": "« Di » signifie deux ; le monohybridisme étudie un seul caractère."
           }
         },
         {
@@ -84,16 +83,15 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
           "paragraphText": "Au premier croisement, on obtient uniquement des graines lisses et jaunes en F1.\nLes pois croisés sont de phénotypes différents pour chaque caractère et donnent une descendance homogène.",
           "exercise": {
             "id": "terminale_d_svt_l12_transmission_deux_caracteres_p01_q3",
-            "type": "mcq",
-            "prompt": "Au premier croisement, la F1 est composée :",
+            "type": "fill_words",
+            "prompt": "Au premier croisement de pois de race pure, la F1 n’est formée que de graines lisses et ___.",
             "options": [
-              "De graines ridées et vertes uniquement",
-              "D’un mélange de quatre phénotypes",
-              "Uniquement de graines lisses et jaunes",
-              "De graines lisses et vertes uniquement"
+              "jaunes",
+              "vertes",
+              "ridées"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Les résultats du premier croisement donnent uniquement des graines lisses et jaunes."
+            "correctAnswerIndex": 0,
+            "explanation": "Lisse et jaune sont les phénotypes dominants : ils s’expriment seuls en F1."
           }
         },
         {
@@ -105,16 +103,14 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
           "paragraphText": "La descendance F1 est homogène : les parents croisés sont donc de race pure, ou de lignée pure.\nIls sont homozygotes pour chacun des caractères.",
           "exercise": {
             "id": "terminale_d_svt_l12_transmission_deux_caracteres_p01_q4",
-            "type": "mcq",
-            "prompt": "Une F1 homogène permet de déduire que les parents sont :",
+            "type": "true_false",
+            "prompt": "Une F1 homogène permet de déduire que les parents sont de race pure.",
             "options": [
-              "Hétérozygotes pour les deux caractères",
-              "Des hybrides de première génération",
-              "Déjà recombinés",
-              "De race pure, homozygotes pour chaque caractère"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "L’interprétation de la leçon conclut que des parents donnant une descendance homogène sont de race pure, donc homozygotes."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : les parents sont homozygotes pour chacun des deux caractères."
           }
         },
         {
@@ -216,16 +212,15 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_d_svt_l12_transmission_deux_caracteres_p01_q1",
-          "type": "mcq",
-          "prompt": "Le dihybridisme est l’étude de :",
+          "type": "fill_words",
+          "prompt": "Le dihybridisme étudie la transmission simultanée de ___ caractères héréditaires.",
           "options": [
-            "La transmission simultanée de deux caractères héréditaires",
-            "La transmission d’un seul caractère",
-            "La fécondation chez les plantes",
-            "La formation des gamètes"
+            "deux",
+            "trois",
+            "quatre"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La leçon précise que la transmission de deux caractères à la fois est un cas de dihybridisme."
+          "explanation": "« Di » signifie deux ; le monohybridisme étudie un seul caractère."
         },
         {
           "id": "terminale_d_svt_l12_transmission_deux_caracteres_p01_q2",
@@ -242,29 +237,26 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l12_transmission_deux_caracteres_p01_q3",
-          "type": "mcq",
-          "prompt": "Au premier croisement, la F1 est composée :",
+          "type": "fill_words",
+          "prompt": "Au premier croisement de pois de race pure, la F1 n’est formée que de graines lisses et ___.",
           "options": [
-            "De graines ridées et vertes uniquement",
-            "D’un mélange de quatre phénotypes",
-            "Uniquement de graines lisses et jaunes",
-            "De graines lisses et vertes uniquement"
+            "jaunes",
+            "vertes",
+            "ridées"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Les résultats du premier croisement donnent uniquement des graines lisses et jaunes."
+          "correctAnswerIndex": 0,
+          "explanation": "Lisse et jaune sont les phénotypes dominants : ils s’expriment seuls en F1."
         },
         {
           "id": "terminale_d_svt_l12_transmission_deux_caracteres_p01_q4",
-          "type": "mcq",
-          "prompt": "Une F1 homogène permet de déduire que les parents sont :",
+          "type": "true_false",
+          "prompt": "Une F1 homogène permet de déduire que les parents sont de race pure.",
           "options": [
-            "Hétérozygotes pour les deux caractères",
-            "Des hybrides de première génération",
-            "Déjà recombinés",
-            "De race pure, homozygotes pour chaque caractère"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "L’interprétation de la leçon conclut que des parents donnant une descendance homogène sont de race pure, donc homozygotes."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : les parents sont homozygotes pour chacun des deux caractères."
         },
         {
           "id": "terminale_d_svt_l12_transmission_deux_caracteres_p01_q5",
@@ -381,16 +373,15 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
           "paragraphText": "Pour l’aspect des graines, on obtient environ 75 pour cent de lisses et 25 pour cent de ridées, soit 3/4 et 1/4.\nLe même calcul pour la couleur donne environ 75 pour cent de jaunes et 25 pour cent de vertes.",
           "exercise": {
             "id": "terminale_d_svt_l12_transmission_deux_caracteres_p02_q2",
-            "type": "mcq",
-            "prompt": "Pris séparément, chaque caractère donne en F2 une ségrégation phénotypique de :",
+            "type": "fill_words",
+            "prompt": "Pris séparément, chaque caractère des pois donne en F2 3/4 de phénotype dominant et ___ de phénotype récessif.",
             "options": [
-              "1/2 et 1/2",
-              "3/4 de dominant et 1/4 de récessif",
-              "9/16 et 1/16",
-              "100 pour cent de dominant"
+              "1/4",
+              "1/2",
+              "1/16"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L’étude caractère par caractère de la leçon donne, pour chaque caractère, une ségrégation 3/4 et 1/4."
+            "correctAnswerIndex": 0,
+            "explanation": "Chaque caractère suit la ségrégation 3/4 – 1/4 du monohybridisme."
           }
         },
         {
@@ -402,16 +393,15 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
           "paragraphText": "En combinant les deux ségrégations 3/4 et 1/4, on obtient les proportions des quatre phénotypes.\nCe sont 9/16 de [RV], 3/16 de [Rv], 3/16 de [rV] et 1/16 de [rv].",
           "exercise": {
             "id": "terminale_d_svt_l12_transmission_deux_caracteres_p02_q3",
-            "type": "mcq",
-            "prompt": "Sous l’hypothèse d’indépendance, la proportion attendue du double récessif [rv] en F2 est :",
+            "type": "fill_words",
+            "prompt": "Si les deux gènes sont indépendants, le double récessif [rv] représente ___ de la F2.",
             "options": [
-              "9/16",
-              "3/16",
               "1/16",
-              "1/4"
+              "9/16",
+              "3/16"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La combinaison des ségrégations donne 1/16 pour le phénotype réunissant les deux récessifs, [rv]."
+            "correctAnswerIndex": 0,
+            "explanation": "1/4 × 1/4 = 1/16."
           }
         },
         {
@@ -444,16 +434,14 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
           "paragraphText": "Piège : confondre indépendance des gènes et absence de dominance.\nL’indépendance signifie ici que les deux couples d’allèles sont portés par des chromosomes différents, ce qui n’empêche pas la dominance complète dans chaque couple.",
           "exercise": {
             "id": "terminale_d_svt_l12_transmission_deux_caracteres_p02_q5",
-            "type": "mcq",
-            "prompt": "Deux couples d’allèles indépendants sont :",
+            "type": "true_false",
+            "prompt": "Deux couples d’allèles indépendants sont situés sur le même chromosome.",
             "options": [
-              "Situés sur des chromosomes différents",
-              "Situés sur le même chromosome",
-              "Toujours sans dominance",
-              "Transmis uniquement par la mère"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "D’après la conclusion du test, les couples d’allèles indépendants sont situés sur des chromosomes différents."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : des couples d’allèles indépendants sont portés par des chromosomes différents."
           }
         },
         {
@@ -526,29 +514,27 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l12_transmission_deux_caracteres_p02_q2",
-          "type": "mcq",
-          "prompt": "Pris séparément, chaque caractère donne en F2 une ségrégation phénotypique de :",
+          "type": "fill_words",
+          "prompt": "Pris séparément, chaque caractère des pois donne en F2 3/4 de phénotype dominant et ___ de phénotype récessif.",
           "options": [
-            "1/2 et 1/2",
-            "3/4 de dominant et 1/4 de récessif",
-            "9/16 et 1/16",
-            "100 pour cent de dominant"
+            "1/4",
+            "1/2",
+            "1/16"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L’étude caractère par caractère de la leçon donne, pour chaque caractère, une ségrégation 3/4 et 1/4."
+          "correctAnswerIndex": 0,
+          "explanation": "Chaque caractère suit la ségrégation 3/4 – 1/4 du monohybridisme."
         },
         {
           "id": "terminale_d_svt_l12_transmission_deux_caracteres_p02_q3",
-          "type": "mcq",
-          "prompt": "Sous l’hypothèse d’indépendance, la proportion attendue du double récessif [rv] en F2 est :",
+          "type": "fill_words",
+          "prompt": "Si les deux gènes sont indépendants, le double récessif [rv] représente ___ de la F2.",
           "options": [
-            "9/16",
-            "3/16",
             "1/16",
-            "1/4"
+            "9/16",
+            "3/16"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La combinaison des ségrégations donne 1/16 pour le phénotype réunissant les deux récessifs, [rv]."
+          "correctAnswerIndex": 0,
+          "explanation": "1/4 × 1/4 = 1/16."
         },
         {
           "id": "terminale_d_svt_l12_transmission_deux_caracteres_p02_q4",
@@ -565,16 +551,14 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l12_transmission_deux_caracteres_p02_q5",
-          "type": "mcq",
-          "prompt": "Deux couples d’allèles indépendants sont :",
+          "type": "true_false",
+          "prompt": "Deux couples d’allèles indépendants sont situés sur le même chromosome.",
           "options": [
-            "Situés sur des chromosomes différents",
-            "Situés sur le même chromosome",
-            "Toujours sans dominance",
-            "Transmis uniquement par la mère"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "D’après la conclusion du test, les couples d’allèles indépendants sont situés sur des chromosomes différents."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : des couples d’allèles indépendants sont portés par des chromosomes différents."
         },
         {
           "id": "terminale_d_svt_l12_transmission_deux_caracteres_p02_q6",
@@ -644,16 +628,14 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
           "paragraphText": "• Test-cross (ou croisement test) : croisement entre un hétérozygote et un homozygote récessif.\nDans la leçon, la F1 [RV] est croisée avec le parent [rv], double homozygote récessif.",
           "exercise": {
             "id": "terminale_d_svt_l12_transmission_deux_caracteres_p03_q1",
-            "type": "mcq",
-            "prompt": "Un test-cross est le croisement entre :",
+            "type": "true_false",
+            "prompt": "Un test-cross croise un individu hétérozygote avec un homozygote récessif.",
             "options": [
-              "Un hétérozygote et un homozygote récessif",
-              "Deux homozygotes dominants",
-              "Deux hétérozygotes",
-              "Deux races pures différentes"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La leçon définit le troisième croisement comme un test-cross : la F1 hétérozygote est croisée avec l’homozygote récessif."
+            "explanation": "Vrai : le parent récessif ne masque rien, ce qui révèle les gamètes de l’hétérozygote."
           }
         },
         {
@@ -686,16 +668,15 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
           "paragraphText": "En combinant les deux caractères, les quatre phénotypes [RV], [Rv], [rV] et [rv] apparaissent chacun dans la proportion 1/4.\nLes effectifs observés (496 ; 507 ; 496 ; 500) sont proches de l’effectif théorique de 499,75.",
           "exercise": {
             "id": "terminale_d_svt_l12_transmission_deux_caracteres_p03_q3",
-            "type": "mcq",
-            "prompt": "Dans le test-cross, la proportion de chaque phénotype combiné est :",
+            "type": "fill_words",
+            "prompt": "Dans le test-cross des pois, chacun des quatre phénotypes représente ___ de la descendance.",
             "options": [
-              "9/16 pour le double dominant",
-              "3/16 pour les simples récessifs",
-              "1/4 pour chacun des quatre phénotypes",
-              "1/16 pour le double récessif"
+              "1/4",
+              "1/16",
+              "9/16"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le tableau de ségrégation du test-cross donne 1/4 pour chacun des quatre phénotypes."
+            "correctAnswerIndex": 0,
+            "explanation": "Les quatre types de gamètes de la F1 sont équiprobables (25 % chacun)."
           }
         },
         {
@@ -728,16 +709,15 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
           "paragraphText": "Dans un test-cross, le parent récessif ne fournit qu’un seul type de gamète.\nLes phénotypes de la descendance reflètent donc directement, en qualité et en quantité, les gamètes produits par l’hybride testé.",
           "exercise": {
             "id": "terminale_d_svt_l12_transmission_deux_caracteres_p03_q5",
-            "type": "mcq",
-            "prompt": "Dans un test-cross, les phénotypes de la descendance reflètent :",
+            "type": "fill_words",
+            "prompt": "Dans un test-cross, les phénotypes des descendants reflètent les gamètes du parent double ___.",
             "options": [
-              "Les gamètes produits par l’individu double hétérozygote",
-              "Uniquement les gamètes du parent récessif",
-              "La fécondation au hasard sans méiose",
-              "Les chromosomes de la mère seulement"
+              "hétérozygote",
+              "récessif",
+              "dominant"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Comme le parent récessif ne donne qu’un gamète, chaque phénotype de la descendance révèle un gamète de la F1."
+            "explanation": "Le parent double récessif ne donne qu’un seul type de gamète, qui ne masque rien."
           }
         },
         {
@@ -797,16 +777,14 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_d_svt_l12_transmission_deux_caracteres_p03_q1",
-          "type": "mcq",
-          "prompt": "Un test-cross est le croisement entre :",
+          "type": "true_false",
+          "prompt": "Un test-cross croise un individu hétérozygote avec un homozygote récessif.",
           "options": [
-            "Un hétérozygote et un homozygote récessif",
-            "Deux homozygotes dominants",
-            "Deux hétérozygotes",
-            "Deux races pures différentes"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La leçon définit le troisième croisement comme un test-cross : la F1 hétérozygote est croisée avec l’homozygote récessif."
+          "explanation": "Vrai : le parent récessif ne masque rien, ce qui révèle les gamètes de l’hétérozygote."
         },
         {
           "id": "terminale_d_svt_l12_transmission_deux_caracteres_p03_q2",
@@ -823,16 +801,15 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l12_transmission_deux_caracteres_p03_q3",
-          "type": "mcq",
-          "prompt": "Dans le test-cross, la proportion de chaque phénotype combiné est :",
+          "type": "fill_words",
+          "prompt": "Dans le test-cross des pois, chacun des quatre phénotypes représente ___ de la descendance.",
           "options": [
-            "9/16 pour le double dominant",
-            "3/16 pour les simples récessifs",
-            "1/4 pour chacun des quatre phénotypes",
-            "1/16 pour le double récessif"
+            "1/4",
+            "1/16",
+            "9/16"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le tableau de ségrégation du test-cross donne 1/4 pour chacun des quatre phénotypes."
+          "correctAnswerIndex": 0,
+          "explanation": "Les quatre types de gamètes de la F1 sont équiprobables (25 % chacun)."
         },
         {
           "id": "terminale_d_svt_l12_transmission_deux_caracteres_p03_q4",
@@ -849,16 +826,15 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l12_transmission_deux_caracteres_p03_q5",
-          "type": "mcq",
-          "prompt": "Dans un test-cross, les phénotypes de la descendance reflètent :",
+          "type": "fill_words",
+          "prompt": "Dans un test-cross, les phénotypes des descendants reflètent les gamètes du parent double ___.",
           "options": [
-            "Les gamètes produits par l’individu double hétérozygote",
-            "Uniquement les gamètes du parent récessif",
-            "La fécondation au hasard sans méiose",
-            "Les chromosomes de la mère seulement"
+            "hétérozygote",
+            "récessif",
+            "dominant"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Comme le parent récessif ne donne qu’un gamète, chaque phénotype de la descendance révèle un gamète de la F1."
+          "explanation": "Le parent double récessif ne donne qu’un seul type de gamète, qui ne masque rien."
         },
         {
           "id": "terminale_d_svt_l12_transmission_deux_caracteres_p03_q6",
@@ -949,16 +925,15 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
           "paragraphText": "La F1 double hétérozygote à gènes indépendants produit quatre types de gamètes.\nChaque type représente 25 pour cent, soit 1/4, des gamètes.",
           "exercise": {
             "id": "terminale_d_svt_l12_transmission_deux_caracteres_p04_q2",
-            "type": "mcq",
-            "prompt": "Combien de types de gamètes la F1 des pois produit-elle, et en quelles proportions ?",
+            "type": "fill_words",
+            "prompt": "La F1 des pois produit quatre types de gamètes, chacun à ___ pour cent.",
             "options": [
-              "Deux types à 50 pour cent",
-              "Quatre types à 25 pour cent chacun",
-              "Un seul type à 100 pour cent",
-              "Seize types équiprobables"
+              "25",
+              "50",
+              "100"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L’interprétation chromosomique de la leçon donne quatre gamètes à 25 pour cent chacun pour la F1."
+            "correctAnswerIndex": 0,
+            "explanation": "4 types équiprobables : 100 ÷ 4 = 25 %."
           }
         },
         {
@@ -970,16 +945,14 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
           "paragraphText": "Le parent double homozygote récessif [rv] ne peut produire qu’un seul type de gamète, portant les deux allèles récessifs.\nCe gamète est produit à 100 pour cent.",
           "exercise": {
             "id": "terminale_d_svt_l12_transmission_deux_caracteres_p04_q3",
-            "type": "mcq",
-            "prompt": "Dans le test-cross, le parent double récessif produit :",
+            "type": "true_false",
+            "prompt": "Dans le test-cross, le parent double récessif produit quatre types de gamètes.",
             "options": [
-              "Quatre gamètes à 25 pour cent",
-              "Deux gamètes à 50 pour cent",
-              "Un seul type de gamète, à 100 pour cent",
-              "Aucun gamète"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Étant homozygote pour les deux caractères, le parent récessif ne forme qu’un seul type de gamète, à 100 pour cent."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : il ne produit qu’un seul type de gamète (rv), à 100 %."
           }
         },
         {
@@ -991,16 +964,15 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
           "paragraphText": "Méthode : on place les gamètes d’un parent en lignes et ceux de l’autre en colonnes d’un tableau, l’échiquier de croisement.\nChaque case correspond à une fécondation et donne un génotype, puis un phénotype, de la descendance.",
           "exercise": {
             "id": "terminale_d_svt_l12_transmission_deux_caracteres_p04_q4",
-            "type": "mcq",
-            "prompt": "L’échiquier de croisement sert à :",
+            "type": "fill_words",
+            "prompt": "L’échiquier de croisement combine les ___ des deux parents pour prévoir la descendance.",
             "options": [
-              "Compter les chromosomes d’une cellule",
-              "Mesurer la distance génétique directement",
-              "Classer les espèces",
-              "Combiner les gamètes des deux parents pour prévoir la descendance"
+              "gamètes",
+              "phénotypes",
+              "effectifs"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La leçon utilise l’échiquier pour combiner les gamètes et obtenir le bilan phénotypique des croisements."
+            "correctAnswerIndex": 0,
+            "explanation": "Chaque case réunit un gamète mâle et un gamète femelle."
           }
         },
         {
@@ -1094,42 +1066,38 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l12_transmission_deux_caracteres_p04_q2",
-          "type": "mcq",
-          "prompt": "Combien de types de gamètes la F1 des pois produit-elle, et en quelles proportions ?",
+          "type": "fill_words",
+          "prompt": "La F1 des pois produit quatre types de gamètes, chacun à ___ pour cent.",
           "options": [
-            "Deux types à 50 pour cent",
-            "Quatre types à 25 pour cent chacun",
-            "Un seul type à 100 pour cent",
-            "Seize types équiprobables"
+            "25",
+            "50",
+            "100"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L’interprétation chromosomique de la leçon donne quatre gamètes à 25 pour cent chacun pour la F1."
+          "correctAnswerIndex": 0,
+          "explanation": "4 types équiprobables : 100 ÷ 4 = 25 %."
         },
         {
           "id": "terminale_d_svt_l12_transmission_deux_caracteres_p04_q3",
-          "type": "mcq",
-          "prompt": "Dans le test-cross, le parent double récessif produit :",
+          "type": "true_false",
+          "prompt": "Dans le test-cross, le parent double récessif produit quatre types de gamètes.",
           "options": [
-            "Quatre gamètes à 25 pour cent",
-            "Deux gamètes à 50 pour cent",
-            "Un seul type de gamète, à 100 pour cent",
-            "Aucun gamète"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Étant homozygote pour les deux caractères, le parent récessif ne forme qu’un seul type de gamète, à 100 pour cent."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : il ne produit qu’un seul type de gamète (rv), à 100 %."
         },
         {
           "id": "terminale_d_svt_l12_transmission_deux_caracteres_p04_q4",
-          "type": "mcq",
-          "prompt": "L’échiquier de croisement sert à :",
+          "type": "fill_words",
+          "prompt": "L’échiquier de croisement combine les ___ des deux parents pour prévoir la descendance.",
           "options": [
-            "Compter les chromosomes d’une cellule",
-            "Mesurer la distance génétique directement",
-            "Classer les espèces",
-            "Combiner les gamètes des deux parents pour prévoir la descendance"
+            "gamètes",
+            "phénotypes",
+            "effectifs"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La leçon utilise l’échiquier pour combiner les gamètes et obtenir le bilan phénotypique des croisements."
+          "correctAnswerIndex": 0,
+          "explanation": "Chaque case réunit un gamète mâle et un gamète femelle."
         },
         {
           "id": "terminale_d_svt_l12_transmission_deux_caracteres_p04_q5",
@@ -1212,16 +1180,15 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
           "paragraphText": "Les caractères étudiés sont la couleur du corps, gris ou noir, et la longueur des ailes, long ou vestigial.\nLe premier croisement oppose une souche sauvage grise aux ailes longues à une souche mutante noire aux ailes vestigiales.",
           "exercise": {
             "id": "terminale_d_svt_l12_transmission_deux_caracteres_p05_q1",
-            "type": "mcq",
-            "prompt": "Chez la drosophile, les deux caractères étudiés sont :",
+            "type": "fill_words",
+            "prompt": "Chez la drosophile, on étudie la couleur du corps et la ___ des ailes.",
             "options": [
-              "La couleur du corps et la longueur des ailes",
-              "La couleur des yeux et la forme des ailes",
-              "La taille du corps et la couleur des ailes",
-              "La couleur des graines et leur aspect"
+              "longueur",
+              "couleur",
+              "forme"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "D’après l’analyse de la leçon, les caractères sont la couleur du corps (gris, noir) et la longueur des ailes (long, vestigial)."
+            "explanation": "Corps gris ou noir, ailes longues ou vestigiales."
           }
         },
         {
@@ -1233,16 +1200,15 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
           "paragraphText": "Toutes les drosophiles de la F1 ont un corps gris et des ailes longues.\nLes drosophiles croisées sont donc de race pure, et les phénotypes gris et long sont dominants.",
           "exercise": {
             "id": "terminale_d_svt_l12_transmission_deux_caracteres_p05_q2",
-            "type": "mcq",
-            "prompt": "La F1 du premier croisement de drosophiles est :",
+            "type": "fill_words",
+            "prompt": "La F1 du premier croisement de drosophiles est entièrement grise aux ailes ___.",
             "options": [
-              "Noire aux ailes vestigiales",
-              "Entièrement grise aux ailes longues",
-              "Moitié grise, moitié noire",
-              "Grise aux ailes vestigiales"
+              "longues",
+              "vestigiales",
+              "échancrées"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les résultats du premier croisement donnent une F1 entièrement à corps gris et aux ailes longues."
+            "correctAnswerIndex": 0,
+            "explanation": "Gris et ailes longues sont les phénotypes dominants."
           }
         },
         {
@@ -1317,16 +1283,14 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
           "paragraphText": "Piège : conclure à l’indépendance parce que chaque caractère, pris seul, ségrége en 1/2 et 1/2 dans le test-cross.\nC’est l’étude simultanée des deux caractères qui révèle la liaison : les combinaisons parentales sont beaucoup trop nombreuses pour des gènes indépendants.",
           "exercise": {
             "id": "terminale_d_svt_l12_transmission_deux_caracteres_p05_q6",
-            "type": "mcq",
-            "prompt": "La conclusion correcte du test-cross de la drosophile est :",
+            "type": "true_false",
+            "prompt": "Le test-cross de la drosophile montre que les deux couples d’allèles sont liés, portés par le même chromosome.",
             "options": [
-              "Les couples d’allèles sont indépendants",
-              "Les couples d’allèles sont liés, portés par le même chromosome",
-              "Il n’y a pas de dominance",
-              "Le croisement n’est pas un test-cross"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon conclut que les couples d’allèles n+/n et vg+/vg ne sont pas indépendants : ils sont liés, donc sur le même chromosome."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : on obtient 421 et 422 parentaux contre environ 78 et 79 recombinés, et non 250 de chaque."
           }
         },
         {
@@ -1386,29 +1350,27 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_d_svt_l12_transmission_deux_caracteres_p05_q1",
-          "type": "mcq",
-          "prompt": "Chez la drosophile, les deux caractères étudiés sont :",
+          "type": "fill_words",
+          "prompt": "Chez la drosophile, on étudie la couleur du corps et la ___ des ailes.",
           "options": [
-            "La couleur du corps et la longueur des ailes",
-            "La couleur des yeux et la forme des ailes",
-            "La taille du corps et la couleur des ailes",
-            "La couleur des graines et leur aspect"
+            "longueur",
+            "couleur",
+            "forme"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "D’après l’analyse de la leçon, les caractères sont la couleur du corps (gris, noir) et la longueur des ailes (long, vestigial)."
+          "explanation": "Corps gris ou noir, ailes longues ou vestigiales."
         },
         {
           "id": "terminale_d_svt_l12_transmission_deux_caracteres_p05_q2",
-          "type": "mcq",
-          "prompt": "La F1 du premier croisement de drosophiles est :",
+          "type": "fill_words",
+          "prompt": "La F1 du premier croisement de drosophiles est entièrement grise aux ailes ___.",
           "options": [
-            "Noire aux ailes vestigiales",
-            "Entièrement grise aux ailes longues",
-            "Moitié grise, moitié noire",
-            "Grise aux ailes vestigiales"
+            "longues",
+            "vestigiales",
+            "échancrées"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les résultats du premier croisement donnent une F1 entièrement à corps gris et aux ailes longues."
+          "correctAnswerIndex": 0,
+          "explanation": "Gris et ailes longues sont les phénotypes dominants."
         },
         {
           "id": "terminale_d_svt_l12_transmission_deux_caracteres_p05_q3",
@@ -1451,16 +1413,14 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l12_transmission_deux_caracteres_p05_q6",
-          "type": "mcq",
-          "prompt": "La conclusion correcte du test-cross de la drosophile est :",
+          "type": "true_false",
+          "prompt": "Le test-cross de la drosophile montre que les deux couples d’allèles sont liés, portés par le même chromosome.",
           "options": [
-            "Les couples d’allèles sont indépendants",
-            "Les couples d’allèles sont liés, portés par le même chromosome",
-            "Il n’y a pas de dominance",
-            "Le croisement n’est pas un test-cross"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon conclut que les couples d’allèles n+/n et vg+/vg ne sont pas indépendants : ils sont liés, donc sur le même chromosome."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : on obtient 421 et 422 parentaux contre environ 78 et 79 recombinés, et non 250 de chaque."
         },
         {
           "id": "terminale_d_svt_l12_transmission_deux_caracteres_p05_q7",
@@ -1530,16 +1490,15 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
           "paragraphText": "• Distance génétique : distance qui sépare deux couples d’allèles liés sur un chromosome.\nElle s’exprime en unité de recombinaison (UR) ou en centimorgan (cM).",
           "exercise": {
             "id": "terminale_d_svt_l12_transmission_deux_caracteres_p06_q1",
-            "type": "mcq",
-            "prompt": "La distance génétique entre deux gènes liés s’exprime en :",
+            "type": "fill_words",
+            "prompt": "La distance génétique entre deux gènes liés s’exprime en ___ de recombinaison (UR), ou centimorgans.",
             "options": [
-              "Unité de recombinaison (UR) ou centimorgan",
-              "Grammes par tonne",
-              "Pour cent de parents",
-              "Nombre de chromosomes"
+              "unités",
+              "chromosomes",
+              "gamètes"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La leçon définit la distance génétique, exprimée en unité de recombinaison (UR) ou en centimorgan (cM)."
+            "explanation": "1 UR (1 centimorgan) correspond à 1 % de recombinés."
           }
         },
         {
@@ -1551,16 +1510,14 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
           "paragraphText": "Les gamètes parentaux reproduisent les combinaisons d’allèles des parents ; ils sont majoritaires car le crossing-over est un événement rare.\nLes gamètes recombinés, issus d’un crossing-over, portent des combinaisons nouvelles et sont minoritaires.",
           "exercise": {
             "id": "terminale_d_svt_l12_transmission_deux_caracteres_p06_q2",
-            "type": "mcq",
-            "prompt": "Les gamètes recombinés sont minoritaires parce que :",
+            "type": "true_false",
+            "prompt": "Les gamètes recombinés sont majoritaires, car le crossing-over est fréquent.",
             "options": [
-              "La fécondation est rare",
-              "Le crossing-over est un événement rare",
-              "Les parents sont de race pure",
-              "Le test-cross les élimine"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "D’après le texte, le crossing-over étant un événement rare, les gamètes recombinés sont minoritaires dans la descendance du test-cross."
+            "explanation": "Faux : le crossing-over est rare, donc les gamètes recombinés sont minoritaires."
           }
         },
         {
@@ -1572,16 +1529,15 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
           "paragraphText": "Méthode : dans un test-cross, la distance génétique est le pourcentage des gamètes recombinés, donc le pourcentage des phénotypes minoritaires.\nOn additionne les effectifs des deux phénotypes recombinés et on les rapporte à l’effectif total.",
           "exercise": {
             "id": "terminale_d_svt_l12_transmission_deux_caracteres_p06_q3",
-            "type": "mcq",
-            "prompt": "Le pourcentage de recombinés du test-cross de la drosophile vaut :",
+            "type": "fill_words",
+            "prompt": "Un test-cross de drosophiles donne 1000 descendants, dont 843 de phénotype parental. Les recombinés représentent ___ pour cent.",
             "options": [
-              "84,30 pour cent",
-              "50 pour cent",
-              "15,70 pour cent",
-              "7,85 pour cent"
+              "15,7",
+              "84,3",
+              "50"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le calcul de la leçon additionne 78 et 79 recombinés sur 1000 descendants, soit 15,70 pour cent de recombinaison."
+            "correctAnswerIndex": 0,
+            "explanation": "1000 − 843 = 157 recombinés, soit 15,7 % : la distance est d’environ 15,7 UR."
           }
         },
         {
@@ -1683,42 +1639,38 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_d_svt_l12_transmission_deux_caracteres_p06_q1",
-          "type": "mcq",
-          "prompt": "La distance génétique entre deux gènes liés s’exprime en :",
+          "type": "fill_words",
+          "prompt": "La distance génétique entre deux gènes liés s’exprime en ___ de recombinaison (UR), ou centimorgans.",
           "options": [
-            "Unité de recombinaison (UR) ou centimorgan",
-            "Grammes par tonne",
-            "Pour cent de parents",
-            "Nombre de chromosomes"
+            "unités",
+            "chromosomes",
+            "gamètes"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La leçon définit la distance génétique, exprimée en unité de recombinaison (UR) ou en centimorgan (cM)."
+          "explanation": "1 UR (1 centimorgan) correspond à 1 % de recombinés."
         },
         {
           "id": "terminale_d_svt_l12_transmission_deux_caracteres_p06_q2",
-          "type": "mcq",
-          "prompt": "Les gamètes recombinés sont minoritaires parce que :",
+          "type": "true_false",
+          "prompt": "Les gamètes recombinés sont majoritaires, car le crossing-over est fréquent.",
           "options": [
-            "La fécondation est rare",
-            "Le crossing-over est un événement rare",
-            "Les parents sont de race pure",
-            "Le test-cross les élimine"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "D’après le texte, le crossing-over étant un événement rare, les gamètes recombinés sont minoritaires dans la descendance du test-cross."
+          "explanation": "Faux : le crossing-over est rare, donc les gamètes recombinés sont minoritaires."
         },
         {
           "id": "terminale_d_svt_l12_transmission_deux_caracteres_p06_q3",
-          "type": "mcq",
-          "prompt": "Le pourcentage de recombinés du test-cross de la drosophile vaut :",
+          "type": "fill_words",
+          "prompt": "Un test-cross de drosophiles donne 1000 descendants, dont 843 de phénotype parental. Les recombinés représentent ___ pour cent.",
           "options": [
-            "84,30 pour cent",
-            "50 pour cent",
-            "15,70 pour cent",
-            "7,85 pour cent"
+            "15,7",
+            "84,3",
+            "50"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le calcul de la leçon additionne 78 et 79 recombinés sur 1000 descendants, soit 15,70 pour cent de recombinaison."
+          "correctAnswerIndex": 0,
+          "explanation": "1000 − 843 = 157 recombinés, soit 15,7 % : la distance est d’environ 15,7 UR."
         },
         {
           "id": "terminale_d_svt_l12_transmission_deux_caracteres_p06_q4",
@@ -1856,16 +1808,15 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
           "paragraphText": "On pose P la fréquence des gamètes recombinés produits par le double hétérozygote.\nLa fréquence des gamètes parentaux est alors 1 moins P, car la somme des deux fréquences vaut 1.",
           "exercise": {
             "id": "terminale_d_svt_l12_transmission_deux_caracteres_p07_q3",
-            "type": "mcq",
-            "prompt": "Si P est la fréquence des gamètes recombinés, celle des gamètes parentaux est :",
+            "type": "fill_words",
+            "prompt": "Si P est la fréquence des gamètes recombinés, celle des gamètes parentaux est ___.",
             "options": [
-              "P aussi",
-              "2 fois P",
-              "1 moins P",
-              "100 moins P en effectifs"
+              "1 − P",
+              "2P",
+              "P/2"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le texte pose que la fréquence des gamètes recombinés plus celle des gamètes parentaux égale 1, donc les parentaux valent 1 moins P."
+            "correctAnswerIndex": 0,
+            "explanation": "Un gamète est soit parental, soit recombiné : les deux fréquences font 1."
           }
         },
         {
@@ -1877,16 +1828,14 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
           "paragraphText": "À retenir : il n’y a pas de crossing-over chez le mâle de la drosophile.\nLe mâle F1 ne produit donc que des gamètes parentaux, à 50 pour cent chacun.",
           "exercise": {
             "id": "terminale_d_svt_l12_transmission_deux_caracteres_p07_q4",
-            "type": "mcq",
-            "prompt": "Chez le mâle de la drosophile, le crossing-over :",
+            "type": "true_false",
+            "prompt": "Chez le mâle de la drosophile, il n’y a pas de crossing-over.",
             "options": [
-              "Est plus fréquent que chez la femelle",
-              "Produit 15,7 pour cent de recombinés",
-              "Double la distance génétique",
-              "N’a pas lieu"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La leçon précise explicitement : pas de crossing-over chez le mâle de la drosophile."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : seul le mâle n’en fait pas ; c’est pourquoi le double récessif vaut (1 − P)/4 au croisement F1 × F1."
           }
         },
         {
@@ -1940,16 +1889,15 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
           "paragraphText": "La conclusion générale rassemble les deux cas étudiés : pois à gènes indépendants et drosophile à gènes liés.\nLa transmission simultanée de deux caractères héréditaires peut donc se faire par un même chromosome ou par deux chromosomes différents.",
           "exercise": {
             "id": "terminale_d_svt_l12_transmission_deux_caracteres_p07_q7",
-            "type": "mcq",
-            "prompt": "Selon la conclusion générale, la transmission de deux caractères peut se faire :",
+            "type": "fill_words",
+            "prompt": "Deux caractères peuvent être transmis par un même chromosome ou par deux chromosomes ___.",
             "options": [
-              "Uniquement par le même chromosome",
-              "Uniquement par deux chromosomes différents",
-              "Par un même chromosome ou par deux chromosomes différents",
-              "Sans aucun chromosome"
+              "différents",
+              "identiques",
+              "sexuels"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "C’est la conclusion générale de la leçon, après l’étude des pois (indépendance) et de la drosophile (liaison)."
+            "correctAnswerIndex": 0,
+            "explanation": "Gènes indépendants : chromosomes différents ; gènes liés : même chromosome."
           }
         },
         {
@@ -2014,29 +1962,26 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l12_transmission_deux_caracteres_p07_q3",
-          "type": "mcq",
-          "prompt": "Si P est la fréquence des gamètes recombinés, celle des gamètes parentaux est :",
+          "type": "fill_words",
+          "prompt": "Si P est la fréquence des gamètes recombinés, celle des gamètes parentaux est ___.",
           "options": [
-            "P aussi",
-            "2 fois P",
-            "1 moins P",
-            "100 moins P en effectifs"
+            "1 − P",
+            "2P",
+            "P/2"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le texte pose que la fréquence des gamètes recombinés plus celle des gamètes parentaux égale 1, donc les parentaux valent 1 moins P."
+          "correctAnswerIndex": 0,
+          "explanation": "Un gamète est soit parental, soit recombiné : les deux fréquences font 1."
         },
         {
           "id": "terminale_d_svt_l12_transmission_deux_caracteres_p07_q4",
-          "type": "mcq",
-          "prompt": "Chez le mâle de la drosophile, le crossing-over :",
+          "type": "true_false",
+          "prompt": "Chez le mâle de la drosophile, il n’y a pas de crossing-over.",
           "options": [
-            "Est plus fréquent que chez la femelle",
-            "Produit 15,7 pour cent de recombinés",
-            "Double la distance génétique",
-            "N’a pas lieu"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La leçon précise explicitement : pas de crossing-over chez le mâle de la drosophile."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : seul le mâle n’en fait pas ; c’est pourquoi le double récessif vaut (1 − P)/4 au croisement F1 × F1."
         },
         {
           "id": "terminale_d_svt_l12_transmission_deux_caracteres_p07_q5",
@@ -2066,16 +2011,15 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l12_transmission_deux_caracteres_p07_q7",
-          "type": "mcq",
-          "prompt": "Selon la conclusion générale, la transmission de deux caractères peut se faire :",
+          "type": "fill_words",
+          "prompt": "Deux caractères peuvent être transmis par un même chromosome ou par deux chromosomes ___.",
           "options": [
-            "Uniquement par le même chromosome",
-            "Uniquement par deux chromosomes différents",
-            "Par un même chromosome ou par deux chromosomes différents",
-            "Sans aucun chromosome"
+            "différents",
+            "identiques",
+            "sexuels"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "C’est la conclusion générale de la leçon, après l’étude des pois (indépendance) et de la drosophile (liaison)."
+          "correctAnswerIndex": 0,
+          "explanation": "Gènes indépendants : chromosomes différents ; gènes liés : même chromosome."
         },
         {
           "id": "terminale_d_svt_l12_transmission_deux_caracteres_p07_relier",

@@ -43,16 +43,15 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           "paragraphText": "• Fait de départ de l'expérience : on donne directement à manger à un chien affamé porteur d'une fistule.\nAu bout de quelques secondes, la salive commence à couler.",
           "exercise": {
             "id": "premiere_a1_svt_l01_reflexe_conditionnel_p01_q1",
-            "type": "mcq",
-            "prompt": "Au début de l'expérience de Pavlov, la nourriture donnée au chien provoque :",
+            "type": "fill_words",
+            "prompt": "Au début de l’expérience de Pavlov, la nourriture donnée au chien provoque la ___ au bout de quelques secondes.",
             "options": [
-              "Aucune réaction",
-              "La salivation au bout de quelques secondes",
-              "Uniquement des mouvements des oreilles",
-              "La fuite du chien"
+              "salivation",
+              "fuite",
+              "toux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Résultat de la leçon : la nourriture provoque une salivation."
+            "correctAnswerIndex": 0,
+            "explanation": "La nourriture déclenche naturellement la salivation : c’est un réflexe inné."
           }
         },
         {
@@ -106,16 +105,14 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           "paragraphText": "Après quelques répétitions, le bruit du métronome seul suffit à provoquer la salivation et les mouvements correspondants.\nLe son a donc acquis un pouvoir déclencheur qu'il n'avait pas au départ.",
           "exercise": {
             "id": "premiere_a1_svt_l01_reflexe_conditionnel_p01_q4",
-            "type": "mcq",
-            "prompt": "Après plusieurs associations son et nourriture, le son seul :",
+            "type": "true_false",
+            "prompt": "Après plusieurs associations du son et de la nourriture, le son seul provoque la salivation du chien.",
             "options": [
-              "Ne provoque toujours rien",
-              "Provoque uniquement l'écoute attentive",
-              "Provoque la salivation",
-              "Fait fuir le chien"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Résultat de la leçon : son seul provoque la salivation après apprentissage."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le son, d’abord neutre, est devenu un stimulus conditionnel."
           }
         },
         {
@@ -127,15 +124,14 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           "paragraphText": "Quatre jours après, l'animal est à nouveau soumis au son du métronome seul.\nAu bout de quelques essais, la salivation diminue jusqu'à ce que le chien ne salive plus : le réflexe non entretenu disparaît.",
           "exercise": {
             "id": "premiere_a1_svt_l01_reflexe_conditionnel_p01_q5",
-            "type": "mcq",
-            "prompt": "Quatre jours après, le son présenté seul à plusieurs reprises entraîne :",
+            "type": "fill_words",
+            "prompt": "Si le son est ensuite présenté seul plusieurs fois, sans nourriture, la salivation diminue puis ___.",
             "options": [
-              "Une salivation de plus en plus forte",
-              "Une salivation identique",
-              "Une salivation immédiate et définitive",
-              "Une diminution puis la disparition de la salivation"
+              "disparaît",
+              "augmente",
+              "double"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Analyse de la leçon : la salivation diminue progressivement pour s'annuler."
           }
         },
@@ -196,16 +192,15 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_svt_l01_reflexe_conditionnel_p01_q1",
-          "type": "mcq",
-          "prompt": "Au début de l'expérience de Pavlov, la nourriture donnée au chien provoque :",
+          "type": "fill_words",
+          "prompt": "Au début de l’expérience de Pavlov, la nourriture donnée au chien provoque la ___ au bout de quelques secondes.",
           "options": [
-            "Aucune réaction",
-            "La salivation au bout de quelques secondes",
-            "Uniquement des mouvements des oreilles",
-            "La fuite du chien"
+            "salivation",
+            "fuite",
+            "toux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Résultat de la leçon : la nourriture provoque une salivation."
+          "correctAnswerIndex": 0,
+          "explanation": "La nourriture déclenche naturellement la salivation : c’est un réflexe inné."
         },
         {
           "id": "premiere_a1_svt_l01_reflexe_conditionnel_p01_q2",
@@ -235,28 +230,25 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_svt_l01_reflexe_conditionnel_p01_q4",
-          "type": "mcq",
-          "prompt": "Après plusieurs associations son et nourriture, le son seul :",
+          "type": "true_false",
+          "prompt": "Après plusieurs associations du son et de la nourriture, le son seul provoque la salivation du chien.",
           "options": [
-            "Ne provoque toujours rien",
-            "Provoque uniquement l'écoute attentive",
-            "Provoque la salivation",
-            "Fait fuir le chien"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Résultat de la leçon : son seul provoque la salivation après apprentissage."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le son, d’abord neutre, est devenu un stimulus conditionnel."
         },
         {
           "id": "premiere_a1_svt_l01_reflexe_conditionnel_p01_q5",
-          "type": "mcq",
-          "prompt": "Quatre jours après, le son présenté seul à plusieurs reprises entraîne :",
+          "type": "fill_words",
+          "prompt": "Si le son est ensuite présenté seul plusieurs fois, sans nourriture, la salivation diminue puis ___.",
           "options": [
-            "Une salivation de plus en plus forte",
-            "Une salivation identique",
-            "Une salivation immédiate et définitive",
-            "Une diminution puis la disparition de la salivation"
+            "disparaît",
+            "augmente",
+            "double"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Analyse de la leçon : la salivation diminue progressivement pour s'annuler."
         },
         {
@@ -326,15 +318,14 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           "paragraphText": "• Stimulus absolu (ou inconditionnel) : stimulus qui déclenche immédiatement la réaction attendue, sans apprentissage.\nDans l'expérience, c'est la viande, qui déclenche la salivation.",
           "exercise": {
             "id": "premiere_a1_svt_l01_reflexe_conditionnel_p02_q1",
-            "type": "mcq",
-            "prompt": "Dans l'expérience de Pavlov, le stimulus absolu est :",
+            "type": "fill_words",
+            "prompt": "Dans l’expérience de Pavlov, la viande est le stimulus ___.",
             "options": [
-              "Le son du métronome",
-              "La lumière rouge",
-              "La viande (la nourriture)",
-              "La fistule du chien"
+              "absolu",
+              "neutre",
+              "conditionnel"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Interprétation de la leçon : la viande constitue le stimulus absolu."
           }
         },
@@ -389,16 +380,14 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           "paragraphText": "Le réflexe conditionnel résulte d'un apprentissage ou d'une éducation.\nIl varie donc d'un individu à un autre, contrairement au réflexe inné présent dès la naissance.",
           "exercise": {
             "id": "premiere_a1_svt_l01_reflexe_conditionnel_p02_q4",
-            "type": "mcq",
-            "prompt": "Le réflexe conditionnel se distingue du réflexe inné parce qu'il :",
+            "type": "true_false",
+            "prompt": "Le réflexe conditionnel existe dès la naissance chez tous les individus.",
             "options": [
-              "Existe dès la naissance chez tous",
-              "Ne disparaît jamais",
-              "Résulte d'un apprentissage et varie d'un individu à un autre",
-              "Ne nécessite aucun stimulus"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Phrase de l'interprétation de la leçon."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : il résulte d’un apprentissage et varie d’un individu à un autre ; c’est le réflexe inné qui existe dès la naissance."
           }
         },
         {
@@ -410,16 +399,15 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           "paragraphText": "Piège : la mise en place d'un réflexe peut se faire sans apprentissage préalable dans le cas du réflexe inné.\nEn revanche, le réflexe acquis s'obtient uniquement à la suite d'un processus d'apprentissage.",
           "exercise": {
             "id": "premiere_a1_svt_l01_reflexe_conditionnel_p02_q5",
-            "type": "mcq",
-            "prompt": "Le réflexe acquis s'obtient :",
+            "type": "fill_words",
+            "prompt": "Le réflexe acquis s’obtient à la suite d’un processus d’___.",
             "options": [
-              "Dès la naissance, sans apprentissage",
-              "À la suite d'un processus d'apprentissage",
-              "Uniquement par la viande",
-              "Sans aucune répétition"
+              "apprentissage",
+              "hérédité",
+              "évolution"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Conclusion de la première partie de la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "Le réflexe acquis (conditionnel) n’existe pas à la naissance : il s’obtient par apprentissage, en associant plusieurs fois un stimulus neutre au stimulus absolu."
           }
         },
         {
@@ -479,15 +467,14 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_svt_l01_reflexe_conditionnel_p02_q1",
-          "type": "mcq",
-          "prompt": "Dans l'expérience de Pavlov, le stimulus absolu est :",
+          "type": "fill_words",
+          "prompt": "Dans l’expérience de Pavlov, la viande est le stimulus ___.",
           "options": [
-            "Le son du métronome",
-            "La lumière rouge",
-            "La viande (la nourriture)",
-            "La fistule du chien"
+            "absolu",
+            "neutre",
+            "conditionnel"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Interprétation de la leçon : la viande constitue le stimulus absolu."
         },
         {
@@ -518,29 +505,26 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_svt_l01_reflexe_conditionnel_p02_q4",
-          "type": "mcq",
-          "prompt": "Le réflexe conditionnel se distingue du réflexe inné parce qu'il :",
+          "type": "true_false",
+          "prompt": "Le réflexe conditionnel existe dès la naissance chez tous les individus.",
           "options": [
-            "Existe dès la naissance chez tous",
-            "Ne disparaît jamais",
-            "Résulte d'un apprentissage et varie d'un individu à un autre",
-            "Ne nécessite aucun stimulus"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Phrase de l'interprétation de la leçon."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : il résulte d’un apprentissage et varie d’un individu à un autre ; c’est le réflexe inné qui existe dès la naissance."
         },
         {
           "id": "premiere_a1_svt_l01_reflexe_conditionnel_p02_q5",
-          "type": "mcq",
-          "prompt": "Le réflexe acquis s'obtient :",
+          "type": "fill_words",
+          "prompt": "Le réflexe acquis s’obtient à la suite d’un processus d’___.",
           "options": [
-            "Dès la naissance, sans apprentissage",
-            "À la suite d'un processus d'apprentissage",
-            "Uniquement par la viande",
-            "Sans aucune répétition"
+            "apprentissage",
+            "hérédité",
+            "évolution"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Conclusion de la première partie de la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "Le réflexe acquis (conditionnel) n’existe pas à la naissance : il s’obtient par apprentissage, en associant plusieurs fois un stimulus neutre au stimulus absolu."
         },
         {
           "id": "premiere_a1_svt_l01_reflexe_conditionnel_p02_q6",
@@ -630,13 +614,12 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           "paragraphText": "• Organe effecteur : organe qui réalise la réponse.\nPour la salivation, l'effecteur est la glande salivaire, atteinte par la fibre nerveuse efférente (motrice).",
           "exercise": {
             "id": "premiere_a1_svt_l01_reflexe_conditionnel_p03_q2",
-            "type": "mcq",
-            "prompt": "L'organe effecteur du réflexe de salivation est :",
+            "type": "fill_words",
+            "prompt": "L’organe effecteur du réflexe de salivation est la glande ___.",
             "options": [
-              "La glande salivaire",
-              "La langue",
-              "L'oreille",
-              "Le bulbe rachidien"
+              "salivaire",
+              "thyroïde",
+              "surrénale"
             ],
             "correctAnswerIndex": 0,
             "explanation": "La glande salivaire réalise la réponse : c'est l'organe effecteur."
@@ -672,16 +655,14 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           "paragraphText": "Chez un animal privé de cerveau, le réflexe inné de salivation se réalise encore, avec le bulbe rachidien comme centre.\nLe réflexe conditionnel, lui, nécessite la présence du cerveau, où la nouvelle liaison devient fonctionnelle.",
           "exercise": {
             "id": "premiere_a1_svt_l01_reflexe_conditionnel_p03_q4",
-            "type": "mcq",
-            "prompt": "Le circuit du réflexe conditionnel nécessite :",
+            "type": "true_false",
+            "prompt": "Le réflexe conditionnel nécessite la présence du cerveau, où se crée une nouvelle liaison entre l’aire auditive et l’aire gustative.",
             "options": [
-              "Uniquement le bulbe rachidien",
-              "La présence du cerveau, où la nouvelle liaison devient fonctionnelle",
-              "Uniquement la moelle épinière",
-              "Aucun centre nerveux"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Sans cerveau, le réflexe conditionnel disparaît : la nouvelle liaison se forme dans le cerveau."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le réflexe inné de salivation, lui, a pour centre nerveux le bulbe rachidien."
           }
         },
         {
@@ -714,16 +695,15 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           "paragraphText": "Une fois acquis, le réflexe conditionnel doit toujours être entretenu.\nSinon, il y a risque d'extinction, comme le montre la disparition de la salivation au son seul répété sans nourriture.",
           "exercise": {
             "id": "premiere_a1_svt_l01_reflexe_conditionnel_p03_q6",
-            "type": "mcq",
-            "prompt": "Si le réflexe conditionnel n'est pas entretenu, il risque :",
+            "type": "fill_words",
+            "prompt": "Un réflexe conditionnel qui n’est pas entretenu risque l’___.",
             "options": [
-              "De devenir inné",
-              "De se renforcer",
-              "De changer de stimulus",
-              "L'extinction"
+              "extinction",
+              "hérédité",
+              "inflammation"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Dernière condition de maintien listée par la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "S’il n’est plus entretenu (le stimulus conditionnel n’est plus associé au stimulus absolu), le réflexe conditionnel s’affaiblit puis disparaît : c’est l’extinction."
           }
         },
         {
@@ -775,13 +755,12 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_svt_l01_reflexe_conditionnel_p03_q2",
-          "type": "mcq",
-          "prompt": "L'organe effecteur du réflexe de salivation est :",
+          "type": "fill_words",
+          "prompt": "L’organe effecteur du réflexe de salivation est la glande ___.",
           "options": [
-            "La glande salivaire",
-            "La langue",
-            "L'oreille",
-            "Le bulbe rachidien"
+            "salivaire",
+            "thyroïde",
+            "surrénale"
           ],
           "correctAnswerIndex": 0,
           "explanation": "La glande salivaire réalise la réponse : c'est l'organe effecteur."
@@ -801,16 +780,14 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_svt_l01_reflexe_conditionnel_p03_q4",
-          "type": "mcq",
-          "prompt": "Le circuit du réflexe conditionnel nécessite :",
+          "type": "true_false",
+          "prompt": "Le réflexe conditionnel nécessite la présence du cerveau, où se crée une nouvelle liaison entre l’aire auditive et l’aire gustative.",
           "options": [
-            "Uniquement le bulbe rachidien",
-            "La présence du cerveau, où la nouvelle liaison devient fonctionnelle",
-            "Uniquement la moelle épinière",
-            "Aucun centre nerveux"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Sans cerveau, le réflexe conditionnel disparaît : la nouvelle liaison se forme dans le cerveau."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le réflexe inné de salivation, lui, a pour centre nerveux le bulbe rachidien."
         },
         {
           "id": "premiere_a1_svt_l01_reflexe_conditionnel_p03_q5",
@@ -827,16 +804,15 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_svt_l01_reflexe_conditionnel_p03_q6",
-          "type": "mcq",
-          "prompt": "Si le réflexe conditionnel n'est pas entretenu, il risque :",
+          "type": "fill_words",
+          "prompt": "Un réflexe conditionnel qui n’est pas entretenu risque l’___.",
           "options": [
-            "De devenir inné",
-            "De se renforcer",
-            "De changer de stimulus",
-            "L'extinction"
+            "extinction",
+            "hérédité",
+            "inflammation"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Dernière condition de maintien listée par la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "S’il n’est plus entretenu (le stimulus conditionnel n’est plus associé au stimulus absolu), le réflexe conditionnel s’affaiblit puis disparaît : c’est l’extinction."
         },
         {
           "id": "premiere_a1_svt_l01_reflexe_conditionnel_p03_relier",
@@ -892,16 +868,15 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           "paragraphText": "Les réflexes conditionnels acquis au cours de la vie permettent l'adaptation de l'individu au milieu.\nC'est le premier rôle cité par le texte de la partie III.",
           "exercise": {
             "id": "premiere_a1_svt_l01_reflexe_conditionnel_p04_q1",
-            "type": "mcq",
-            "prompt": "Le premier rôle des réflexes conditionnels cité par le texte est :",
+            "type": "fill_words",
+            "prompt": "Le premier rôle des réflexes conditionnels est l’___ de l’individu au milieu.",
             "options": [
-              "L'adaptation de l'individu au milieu",
-              "La production de salive",
-              "La croissance de l'organisme",
-              "La digestion des aliments"
+              "adaptation",
+              "isolement",
+              "opposition"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Texte de la partie III de la leçon."
+            "explanation": "Les réflexes conditionnels permettent à l’individu de s’adapter à son milieu, en réagissant à des signaux qui annoncent un événement."
           }
         },
         {
@@ -913,15 +888,14 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           "paragraphText": "Les réflexes conditionnels donnent naissance à des comportements automatiques.\nLa leçon cite la marche, l'écriture, le langage, la lecture, la natation et la conduite d'une voiture.",
           "exercise": {
             "id": "premiere_a1_svt_l01_reflexe_conditionnel_p04_q2",
-            "type": "mcq",
-            "prompt": "Parmi ces comportements, lequel est cité comme automatisme issu des réflexes conditionnels ?",
+            "type": "fill_words",
+            "prompt": "La ___ est un exemple d’automatisme issu des réflexes conditionnels.",
             "options": [
-              "La respiration au repos",
-              "La croissance des ongles",
-              "La natation",
-              "La circulation du sang"
+              "natation",
+              "respiration",
+              "digestion"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La natation est l'exemple d'automatisme donné dans l'analyse de la leçon."
           }
         },
@@ -997,16 +971,14 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
           "paragraphText": "Méthode : repérer un stimulus d'abord neutre (voyant lumineux), associé régulièrement à un stimulus absolu (nourriture).\nSi le stimulus seul déclenche ensuite la réponse apprise, il s'agit d'un réflexe conditionnel, comme chez le singe des vols spatiaux dès la 4e série.",
           "exercise": {
             "id": "premiere_a1_svt_l01_reflexe_conditionnel_p04_q6",
-            "type": "mcq",
-            "prompt": "Un singe appuie sur une touche quand un voyant s'allume pour obtenir de la nourriture ; dès la 4e série, il n'oublie plus jamais. Ce comportement est :",
+            "type": "true_false",
+            "prompt": "Un singe qui a appris à appuyer sur une touche quand un voyant s’allume, pour obtenir de la nourriture, montre un réflexe inné.",
             "options": [
-              "Un réflexe conditionnel",
-              "Un réflexe inné",
-              "Une extinction",
-              "Un hasard sans apprentissage"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Le voyant, stimulus d'abord neutre, déclenche seul la réponse apprise : c'est un réflexe conditionnel."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : ce comportement a été appris par association ; c’est un réflexe conditionnel."
           }
         },
         {
@@ -1045,28 +1017,26 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_svt_l01_reflexe_conditionnel_p04_q1",
-          "type": "mcq",
-          "prompt": "Le premier rôle des réflexes conditionnels cité par le texte est :",
+          "type": "fill_words",
+          "prompt": "Le premier rôle des réflexes conditionnels est l’___ de l’individu au milieu.",
           "options": [
-            "L'adaptation de l'individu au milieu",
-            "La production de salive",
-            "La croissance de l'organisme",
-            "La digestion des aliments"
+            "adaptation",
+            "isolement",
+            "opposition"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Texte de la partie III de la leçon."
+          "explanation": "Les réflexes conditionnels permettent à l’individu de s’adapter à son milieu, en réagissant à des signaux qui annoncent un événement."
         },
         {
           "id": "premiere_a1_svt_l01_reflexe_conditionnel_p04_q2",
-          "type": "mcq",
-          "prompt": "Parmi ces comportements, lequel est cité comme automatisme issu des réflexes conditionnels ?",
+          "type": "fill_words",
+          "prompt": "La ___ est un exemple d’automatisme issu des réflexes conditionnels.",
           "options": [
-            "La respiration au repos",
-            "La croissance des ongles",
-            "La natation",
-            "La circulation du sang"
+            "natation",
+            "respiration",
+            "digestion"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La natation est l'exemple d'automatisme donné dans l'analyse de la leçon."
         },
         {
@@ -1110,16 +1080,14 @@ export const SVT_1ERE_A_L01_REFLEXE_CONDITIONNEL: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_svt_l01_reflexe_conditionnel_p04_q6",
-          "type": "mcq",
-          "prompt": "Un singe appuie sur une touche quand un voyant s'allume pour obtenir de la nourriture ; dès la 4e série, il n'oublie plus jamais. Ce comportement est :",
+          "type": "true_false",
+          "prompt": "Un singe qui a appris à appuyer sur une touche quand un voyant s’allume, pour obtenir de la nourriture, montre un réflexe inné.",
           "options": [
-            "Un réflexe conditionnel",
-            "Un réflexe inné",
-            "Une extinction",
-            "Un hasard sans apprentissage"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Le voyant, stimulus d'abord neutre, déclenche seul la réponse apprise : c'est un réflexe conditionnel."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : ce comportement a été appris par association ; c’est un réflexe conditionnel."
         },
         {
           "id": "premiere_a1_svt_l01_reflexe_conditionnel_p04_relier",

@@ -54,16 +54,14 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
           "paragraphText": "• Oscillateur mécanique : système mécanique qui effectue un mouvement périodique autour de sa position d'équilibre.\nIl est libre lorsqu'écarté de sa position d'équilibre et abandonné à lui-même, il effectue des oscillations, sans apport d'énergie extérieur.",
           "exercise": {
             "id": "terminale_c_physique_l05_oscillations_p01_q1",
-            "type": "mcq",
-            "prompt": "Un oscillateur mécanique est dit libre lorsque :",
+            "type": "true_false",
+            "prompt": "Un oscillateur mécanique est libre lorsqu’on l’écarte de sa position d’équilibre puis qu’on l’abandonne à lui-même.",
             "options": [
-              "Il est écarté de sa position d'équilibre puis abandonné à lui-même",
-              "Un moteur entretient ses oscillations",
-              "Il ne possède aucune position d'équilibre",
-              "Ses oscillations sont amorties par des frottements"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Un oscillateur libre est écarté de son équilibre puis abandonné à lui-même, sans apport d'énergie extérieur."
+            "explanation": "Vrai : aucun moteur n’entretient ses oscillations."
           }
         },
         {
@@ -117,16 +115,15 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
           "paragraphText": "La pulsation relie la fréquence et la période : ω = 2πN = 2π/T.\nElle s'exprime en radians par seconde et apparaîtra dans l'équation horaire du pendule élastique.",
           "exercise": {
             "id": "terminale_c_physique_l05_oscillations_p01_q4",
-            "type": "mcq",
-            "prompt": "La pulsation d'un oscillateur de période T vaut :",
+            "type": "fill_words",
+            "prompt": "La pulsation d’un oscillateur de période T vaut ω = 2π / ___.",
             "options": [
-              "ω = T/(2π)",
-              "ω = 2π × T",
-              "ω = 1/T seulement",
-              "ω = 2π/T"
+              "T",
+              "N",
+              "2"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "ω = 2πN et N = 1/T donnent ω = 2π/T."
+            "correctAnswerIndex": 0,
+            "explanation": "On a aussi ω = 2π·N."
           }
         },
         {
@@ -159,16 +156,15 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
           "paragraphText": "Piège classique : la période est une durée (en secondes), la fréquence un nombre d'oscillations par seconde (en hertz).\nElles sont inverses l'une de l'autre : si la période double, la fréquence est divisée par deux.",
           "exercise": {
             "id": "terminale_c_physique_l05_oscillations_p01_q6",
-            "type": "mcq",
-            "prompt": "Un oscillateur de période T = 0,05 s a une fréquence de :",
+            "type": "fill_words",
+            "prompt": "Un oscillateur de période 0,05 s a une fréquence de ___ Hz.",
             "options": [
-              "0,05 Hz",
-              "20 Hz",
-              "5 Hz",
-              "200 Hz"
+              "20",
+              "5",
+              "0,05"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "N = 1/T = 1/0,05 = 20 Hz."
+            "correctAnswerIndex": 0,
+            "explanation": "N = 1/T = 1 / 0,05 = 20 Hz."
           }
         },
         {
@@ -207,16 +203,14 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_physique_l05_oscillations_p01_q1",
-          "type": "mcq",
-          "prompt": "Un oscillateur mécanique est dit libre lorsque :",
+          "type": "true_false",
+          "prompt": "Un oscillateur mécanique est libre lorsqu’on l’écarte de sa position d’équilibre puis qu’on l’abandonne à lui-même.",
           "options": [
-            "Il est écarté de sa position d'équilibre puis abandonné à lui-même",
-            "Un moteur entretient ses oscillations",
-            "Il ne possède aucune position d'équilibre",
-            "Ses oscillations sont amorties par des frottements"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Un oscillateur libre est écarté de son équilibre puis abandonné à lui-même, sans apport d'énergie extérieur."
+          "explanation": "Vrai : aucun moteur n’entretient ses oscillations."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p01_q2",
@@ -246,16 +240,15 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p01_q4",
-          "type": "mcq",
-          "prompt": "La pulsation d'un oscillateur de période T vaut :",
+          "type": "fill_words",
+          "prompt": "La pulsation d’un oscillateur de période T vaut ω = 2π / ___.",
           "options": [
-            "ω = T/(2π)",
-            "ω = 2π × T",
-            "ω = 1/T seulement",
-            "ω = 2π/T"
+            "T",
+            "N",
+            "2"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "ω = 2πN et N = 1/T donnent ω = 2π/T."
+          "correctAnswerIndex": 0,
+          "explanation": "On a aussi ω = 2π·N."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p01_q5",
@@ -272,16 +265,15 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p01_q6",
-          "type": "mcq",
-          "prompt": "Un oscillateur de période T = 0,05 s a une fréquence de :",
+          "type": "fill_words",
+          "prompt": "Un oscillateur de période 0,05 s a une fréquence de ___ Hz.",
           "options": [
-            "0,05 Hz",
-            "20 Hz",
-            "5 Hz",
-            "200 Hz"
+            "20",
+            "5",
+            "0,05"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "N = 1/T = 1/0,05 = 20 Hz."
+          "correctAnswerIndex": 0,
+          "explanation": "N = 1/T = 1 / 0,05 = 20 Hz."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p01_relier",
@@ -348,16 +340,15 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
           "paragraphText": "Le pendule élastique horizontal associe un ressort à spires non jointives, de masse négligeable et de raideur k, à un solide de masse m.\nLe solide glisse sans frottement ; son centre d'inertie G est repéré par l'abscisse x comptée depuis la position d'équilibre.",
           "exercise": {
             "id": "terminale_c_physique_l05_oscillations_p02_q1",
-            "type": "mcq",
-            "prompt": "Dans un pendule élastique horizontal, l'abscisse x du solide est comptée à partir :",
+            "type": "fill_words",
+            "prompt": "Dans un pendule élastique horizontal, l’abscisse x du solide est comptée à partir de ___.",
             "options": [
-              "De l'extrémité fixe du ressort",
-              "De la position d'équilibre du centre d'inertie",
-              "De l'extrémité libre au repos allongé",
-              "Du bord du support horizontal"
+              "sa position d’équilibre",
+              "l’extrémité fixe du ressort",
+              "le bord du support"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'origine O est la position du centre d'inertie G à l'équilibre : x est l'élongation comptée depuis cette position."
+            "correctAnswerIndex": 0,
+            "explanation": "Ainsi, x est l’élongation du ressort."
           }
         },
         {
@@ -411,16 +402,15 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
           "paragraphText": "La projection du théorème du centre d'inertie donne −k·x = m·ẍ.\nOn la réécrit m·ẍ + k·x = 0, ou, sous forme réduite, ẍ + (k/m)·x = 0 : c'est l'équation différentielle caractéristique des oscillations libres non amorties.",
           "exercise": {
             "id": "terminale_c_physique_l05_oscillations_p02_q4",
-            "type": "mcq",
-            "prompt": "L'équation différentielle du pendule élastique horizontal non amorti est :",
+            "type": "fill_words",
+            "prompt": "L’équation différentielle du pendule élastique horizontal non amorti s’écrit ẍ + (___)·x = 0.",
             "options": [
-              "ẍ + (k/m)·x = 0",
-              "ẍ + (m/k)·x = 0",
-              "ẍ = k·x/m avec le signe plus",
-              "ẋ + (k/m)·x = 0"
+              "k/m",
+              "m/k",
+              "k·m"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "m·ẍ + k·x = 0 donne, en divisant par m, ẍ + (k/m)·x = 0 : le signe moins de la force de rappel conduit au signe plus devant (k/m)·x."
+            "explanation": "On l’obtient avec m·ẍ = −k·x."
           }
         },
         {
@@ -432,16 +422,14 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
           "paragraphText": "Piège : l'équation ẍ + (k/m)·x = 0 suppose les frottements négligés, comme indiqué dans les énoncés.\nAvec des frottements, un terme dissipatif apparaît et les oscillations sont amorties : l'amplitude diminue.",
           "exercise": {
             "id": "terminale_c_physique_l05_oscillations_p02_q5",
-            "type": "mcq",
-            "prompt": "L'équation différentielle ẍ + (k/m)·x = 0 n'est valable que si :",
+            "type": "true_false",
+            "prompt": "L’équation ẍ + (k/m)·x = 0 reste valable même si le solide subit de forts frottements.",
             "options": [
-              "Le ressort est vertical",
-              "Les frottements sont négligés (oscillateur non amorti)",
-              "La masse est négligeable",
-              "L'amplitude est très grande"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Cette équation décrit les oscillations libres non amorties : elle suppose les frottements négligés."
+            "explanation": "Faux : elle suppose les frottements négligés (oscillateur non amorti)."
           }
         },
         {
@@ -501,16 +489,15 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_physique_l05_oscillations_p02_q1",
-          "type": "mcq",
-          "prompt": "Dans un pendule élastique horizontal, l'abscisse x du solide est comptée à partir :",
+          "type": "fill_words",
+          "prompt": "Dans un pendule élastique horizontal, l’abscisse x du solide est comptée à partir de ___.",
           "options": [
-            "De l'extrémité fixe du ressort",
-            "De la position d'équilibre du centre d'inertie",
-            "De l'extrémité libre au repos allongé",
-            "Du bord du support horizontal"
+            "sa position d’équilibre",
+            "l’extrémité fixe du ressort",
+            "le bord du support"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'origine O est la position du centre d'inertie G à l'équilibre : x est l'élongation comptée depuis cette position."
+          "correctAnswerIndex": 0,
+          "explanation": "Ainsi, x est l’élongation du ressort."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p02_q2",
@@ -540,29 +527,26 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p02_q4",
-          "type": "mcq",
-          "prompt": "L'équation différentielle du pendule élastique horizontal non amorti est :",
+          "type": "fill_words",
+          "prompt": "L’équation différentielle du pendule élastique horizontal non amorti s’écrit ẍ + (___)·x = 0.",
           "options": [
-            "ẍ + (k/m)·x = 0",
-            "ẍ + (m/k)·x = 0",
-            "ẍ = k·x/m avec le signe plus",
-            "ẋ + (k/m)·x = 0"
+            "k/m",
+            "m/k",
+            "k·m"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "m·ẍ + k·x = 0 donne, en divisant par m, ẍ + (k/m)·x = 0 : le signe moins de la force de rappel conduit au signe plus devant (k/m)·x."
+          "explanation": "On l’obtient avec m·ẍ = −k·x."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p02_q5",
-          "type": "mcq",
-          "prompt": "L'équation différentielle ẍ + (k/m)·x = 0 n'est valable que si :",
+          "type": "true_false",
+          "prompt": "L’équation ẍ + (k/m)·x = 0 reste valable même si le solide subit de forts frottements.",
           "options": [
-            "Le ressort est vertical",
-            "Les frottements sont négligés (oscillateur non amorti)",
-            "La masse est négligeable",
-            "L'amplitude est très grande"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Cette équation décrit les oscillations libres non amorties : elle suppose les frottements négligés."
+          "explanation": "Faux : elle suppose les frottements négligés (oscillateur non amorti)."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p02_q6",
@@ -642,16 +626,15 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
           "paragraphText": "En comparant ẍ + (k/m)·x = 0 à la forme ẍ + ω₀²·x = 0, on obtient ω₀² = k/m.\nLa pulsation propre ne dépend que des caractéristiques de l'oscillateur : la raideur k et la masse m.",
           "exercise": {
             "id": "terminale_c_physique_l05_oscillations_p03_q1",
-            "type": "mcq",
-            "prompt": "La pulsation propre d'un pendule élastique vaut :",
+            "type": "fill_words",
+            "prompt": "La pulsation propre d’un pendule élastique vaut ω₀ = √(k / ___).",
             "options": [
-              "$\\omega_0 = \\sqrt{k/m}$",
-              "$\\omega_0 = \\sqrt{m/k}$",
-              "$\\omega_0 = k/m$",
-              "$\\omega_0 = 2\\pi k/m$"
+              "m",
+              "g",
+              "x"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "En identifiant ẍ + (k/m)·x = 0 à ẍ + ω₀²·x = 0, on trouve ω₀² = k/m, donc ω₀ = √(k/m)."
+            "explanation": "Elle dépend du ressort et de la masse, pas de l’amplitude."
           }
         },
         {
@@ -663,16 +646,14 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
           "paragraphText": "De T₀ = 2π/ω₀, on tire T₀ = 2π√(m/k).\nLa période augmente avec la masse et diminue quand le ressort est plus raide ; elle ne dépend pas de l'amplitude des oscillations.",
           "exercise": {
             "id": "terminale_c_physique_l05_oscillations_p03_q2",
-            "type": "mcq",
-            "prompt": "Si on remplace le solide par un solide de masse 4 fois plus grande (même ressort), la période propre devient :",
+            "type": "true_false",
+            "prompt": "Avec le même ressort, une masse 4 fois plus grande rend la période propre 2 fois plus grande.",
             "options": [
-              "4 fois plus grande",
-              "2 fois plus grande",
-              "Inchangée",
-              "2 fois plus petite"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "T₀ varie en √m : multiplier m par 4 multiplie T₀ par 2."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : T₀ = 2π√(m/k) varie comme √m."
           }
         },
         {
@@ -705,16 +686,15 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
           "paragraphText": "Pour x = 2 × 10⁻²·cos(40πt − π/6), l'identification donne une amplitude de 2 cm et une pulsation de 40π rad/s.\nOn en déduit T₀ = 0,05 s, N₀ = 20 Hz et φ = −π/6 rad.",
           "exercise": {
             "id": "terminale_c_physique_l05_oscillations_p03_q4",
-            "type": "mcq",
-            "prompt": "Pour x = 2 × 10⁻²·cos(40πt − π/6), l'amplitude et la fréquence propre valent :",
+            "type": "fill_words",
+            "prompt": "Pour x = 2 × 10⁻²·cos(40πt − π/6), la fréquence propre vaut N₀ = ___ Hz.",
             "options": [
-              "Xm = 40π m et N₀ = 0,05 Hz",
-              "Xm = 2 m et N₀ = 20 Hz",
-              "Xm = π/6 m et N₀ = 40 Hz",
-              "Xm = 2 × 10⁻² m et N₀ = 20 Hz"
+              "20",
+              "40",
+              "0,05"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Xm est le coefficient devant le cosinus : 2 × 10⁻² m ; ω₀ = 40π rad/s donne N₀ = ω₀/(2π) = 20 Hz."
+            "correctAnswerIndex": 0,
+            "explanation": "ω₀ = 40π rad/s, donc N₀ = ω₀ / 2π = 20 Hz."
           }
         },
         {
@@ -795,29 +775,26 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_physique_l05_oscillations_p03_q1",
-          "type": "mcq",
-          "prompt": "La pulsation propre d'un pendule élastique vaut :",
+          "type": "fill_words",
+          "prompt": "La pulsation propre d’un pendule élastique vaut ω₀ = √(k / ___).",
           "options": [
-            "$\\omega_0 = \\sqrt{k/m}$",
-            "$\\omega_0 = \\sqrt{m/k}$",
-            "$\\omega_0 = k/m$",
-            "$\\omega_0 = 2\\pi k/m$"
+            "m",
+            "g",
+            "x"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "En identifiant ẍ + (k/m)·x = 0 à ẍ + ω₀²·x = 0, on trouve ω₀² = k/m, donc ω₀ = √(k/m)."
+          "explanation": "Elle dépend du ressort et de la masse, pas de l’amplitude."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p03_q2",
-          "type": "mcq",
-          "prompt": "Si on remplace le solide par un solide de masse 4 fois plus grande (même ressort), la période propre devient :",
+          "type": "true_false",
+          "prompt": "Avec le même ressort, une masse 4 fois plus grande rend la période propre 2 fois plus grande.",
           "options": [
-            "4 fois plus grande",
-            "2 fois plus grande",
-            "Inchangée",
-            "2 fois plus petite"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "T₀ varie en √m : multiplier m par 4 multiplie T₀ par 2."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : T₀ = 2π√(m/k) varie comme √m."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p03_q3",
@@ -834,16 +811,15 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p03_q4",
-          "type": "mcq",
-          "prompt": "Pour x = 2 × 10⁻²·cos(40πt − π/6), l'amplitude et la fréquence propre valent :",
+          "type": "fill_words",
+          "prompt": "Pour x = 2 × 10⁻²·cos(40πt − π/6), la fréquence propre vaut N₀ = ___ Hz.",
           "options": [
-            "Xm = 40π m et N₀ = 0,05 Hz",
-            "Xm = 2 m et N₀ = 20 Hz",
-            "Xm = π/6 m et N₀ = 40 Hz",
-            "Xm = 2 × 10⁻² m et N₀ = 20 Hz"
+            "20",
+            "40",
+            "0,05"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Xm est le coefficient devant le cosinus : 2 × 10⁻² m ; ω₀ = 40π rad/s donne N₀ = ω₀/(2π) = 20 Hz."
+          "correctAnswerIndex": 0,
+          "explanation": "ω₀ = 40π rad/s, donc N₀ = ω₀ / 2π = 20 Hz."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p03_q5",
@@ -957,16 +933,14 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
           "paragraphText": "L'amplitude de la vitesse est Vm = ω₀·Xm.\nElle est atteinte à chaque passage par la position d'équilibre, là où l'élongation est nulle.",
           "exercise": {
             "id": "terminale_c_physique_l05_oscillations_p04_q2",
-            "type": "mcq",
-            "prompt": "La vitesse d'un oscillateur est maximale lorsque le solide :",
+            "type": "true_false",
+            "prompt": "La vitesse d’un oscillateur est maximale quand le solide est à son élongation maximale.",
             "options": [
-              "Est à l'élongation maximale +Xm",
-              "Passe par la position d'équilibre",
-              "Est à l'élongation minimale −Xm",
-              "S'arrête de bouger"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "À l'équilibre, sin(ω₀t + φ) = ±1 : |v| = Vm = ω₀·Xm ; aux extrémités, v = 0."
+            "explanation": "Faux : elle y est nulle ; elle est maximale au passage par la position d’équilibre."
           }
         },
         {
@@ -999,16 +973,15 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
           "paragraphText": "Exemple : une voiturette (m = 250 g, k = 100 N/m) est lâchée sans vitesse depuis x₀ = −0,15 m ; cela impose sin φ = 0 et cos φ < 0.\nOn retient donc φ = π rad (et non 0), avec Xm = 0,15 m et ω₀ = 20 rad/s.",
           "exercise": {
             "id": "terminale_c_physique_l05_oscillations_p04_q4",
-            "type": "mcq",
-            "prompt": "Pour un oscillateur lâché sans vitesse depuis une élongation négative, la phase initiale vaut :",
+            "type": "fill_words",
+            "prompt": "Un oscillateur lâché sans vitesse depuis une élongation négative a pour phase initiale φ = ___ rad.",
             "options": [
-              "φ = 0 rad",
-              "φ = π/2 rad",
-              "φ = −π/2 rad",
-              "φ = π rad"
+              "π",
+              "0",
+              "π/2"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "v₀ = 0 donne sin φ = 0 ; x₀ < 0 impose cos φ = −1, donc φ = π."
+            "correctAnswerIndex": 0,
+            "explanation": "x₀ = Xm·cos φ = −Xm, donc cos φ = −1."
           }
         },
         {
@@ -1041,16 +1014,15 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
           "paragraphText": "L'équation différentielle s'écrit a = ẍ = −(k/m)·x = −ω₀²·x.\nL'accélération est donc toujours opposée à l'élongation : c'est la signature d'un mouvement oscillatoire harmonique.",
           "exercise": {
             "id": "terminale_c_physique_l05_oscillations_p04_q6",
-            "type": "mcq",
-            "prompt": "Pour l'oscillateur harmonique, l'accélération vérifie :",
+            "type": "fill_words",
+            "prompt": "Pour l’oscillateur harmonique, l’accélération vérifie a = −ω₀² × ___.",
             "options": [
-              "a = ω₀²·x",
-              "a = −ω₀²·x",
-              "a = −ω₀·x",
-              "a = x/ω₀²"
+              "x",
+              "v",
+              "t"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "C'est l'équation différentielle ẍ + ω₀²x = 0 réécrite : a est opposée et proportionnelle à x."
+            "correctAnswerIndex": 0,
+            "explanation": "C’est l’équation différentielle ẍ + ω₀²·x = 0."
           }
         },
         {
@@ -1102,16 +1074,14 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p04_q2",
-          "type": "mcq",
-          "prompt": "La vitesse d'un oscillateur est maximale lorsque le solide :",
+          "type": "true_false",
+          "prompt": "La vitesse d’un oscillateur est maximale quand le solide est à son élongation maximale.",
           "options": [
-            "Est à l'élongation maximale +Xm",
-            "Passe par la position d'équilibre",
-            "Est à l'élongation minimale −Xm",
-            "S'arrête de bouger"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "À l'équilibre, sin(ω₀t + φ) = ±1 : |v| = Vm = ω₀·Xm ; aux extrémités, v = 0."
+          "explanation": "Faux : elle y est nulle ; elle est maximale au passage par la position d’équilibre."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p04_q3",
@@ -1128,16 +1098,15 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p04_q4",
-          "type": "mcq",
-          "prompt": "Pour un oscillateur lâché sans vitesse depuis une élongation négative, la phase initiale vaut :",
+          "type": "fill_words",
+          "prompt": "Un oscillateur lâché sans vitesse depuis une élongation négative a pour phase initiale φ = ___ rad.",
           "options": [
-            "φ = 0 rad",
-            "φ = π/2 rad",
-            "φ = −π/2 rad",
-            "φ = π rad"
+            "π",
+            "0",
+            "π/2"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "v₀ = 0 donne sin φ = 0 ; x₀ < 0 impose cos φ = −1, donc φ = π."
+          "correctAnswerIndex": 0,
+          "explanation": "x₀ = Xm·cos φ = −Xm, donc cos φ = −1."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p04_q5",
@@ -1154,16 +1123,15 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p04_q6",
-          "type": "mcq",
-          "prompt": "Pour l'oscillateur harmonique, l'accélération vérifie :",
+          "type": "fill_words",
+          "prompt": "Pour l’oscillateur harmonique, l’accélération vérifie a = −ω₀² × ___.",
           "options": [
-            "a = ω₀²·x",
-            "a = −ω₀²·x",
-            "a = −ω₀·x",
-            "a = x/ω₀²"
+            "x",
+            "v",
+            "t"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "C'est l'équation différentielle ẍ + ω₀²x = 0 réécrite : a est opposée et proportionnelle à x."
+          "correctAnswerIndex": 0,
+          "explanation": "C’est l’équation différentielle ẍ + ω₀²·x = 0."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p04_relier",
@@ -1230,16 +1198,15 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
           "paragraphText": "• Énergie potentielle élastique : énergie emmagasinée par le ressort déformé, Epe = ½·k·x².\nElle est nulle à la position d'équilibre (référence choisie dans la leçon) et maximale aux élongations extrêmes.",
           "exercise": {
             "id": "terminale_c_physique_l05_oscillations_p05_q1",
-            "type": "mcq",
-            "prompt": "L'énergie potentielle élastique d'un ressort d'élongation x vaut :",
+            "type": "fill_words",
+            "prompt": "L’énergie potentielle élastique d’un ressort de raideur k et d’élongation x vaut Epe = ½·k × ___.",
             "options": [
-              "$E_{pe} = k \\times x$",
-              "$E_{pe} = \\frac{1}{2} k x^2$",
-              "$E_{pe} = \\frac{1}{2} m x^2$",
-              "$E_{pe} = k x^2$"
+              "x²",
+              "x",
+              "m"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'énergie potentielle élastique d'un ressort d'élongation x vaut Epe = ½·k·x²."
+            "correctAnswerIndex": 0,
+            "explanation": "Elle est nulle à l’équilibre (x = 0)."
           }
         },
         {
@@ -1251,16 +1218,14 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
           "paragraphText": "Au cours d'une oscillation, l'énergie passe continûment d'une forme à l'autre.\nÀ l'équilibre, tout est cinétique (Ec = ½·m·Vm²) ; aux extrémités, tout est potentiel élastique (Epe = ½·k·Xm²).",
           "exercise": {
             "id": "terminale_c_physique_l05_oscillations_p05_q2",
-            "type": "mcq",
-            "prompt": "Au passage par la position d'équilibre, l'énergie de l'oscillateur est :",
+            "type": "true_false",
+            "prompt": "Au passage par la position d’équilibre, l’énergie d’un oscillateur élastique est entièrement cinétique.",
             "options": [
-              "Entièrement potentielle élastique",
-              "Nulle",
-              "Entièrement cinétique",
-              "Pour moitié gravitationnelle"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "En x = 0, Epe = 0 et la vitesse est maximale : toute l'énergie mécanique est sous forme cinétique."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : x = 0, l’énergie potentielle élastique est nulle."
           }
         },
         {
@@ -1314,16 +1279,15 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
           "paragraphText": "À la position d'équilibre, toute l'énergie est cinétique : ½·m·V² = Em.\nLa conservation donne V = 0,28 m/s pour l'oscillateur de la situation — sans utiliser l'équation horaire.",
           "exercise": {
             "id": "terminale_c_physique_l05_oscillations_p05_q5",
-            "type": "mcq",
-            "prompt": "Un oscillateur de masse m = 0,1 kg, sans frottement, a une énergie mécanique Em = 4 × 10⁻³ J. Sa vitesse au passage par la position d'équilibre vaut :",
+            "type": "fill_words",
+            "prompt": "Un oscillateur de 0,1 kg, sans frottement, a une énergie mécanique de 4 × 10⁻³ J : il passe à l’équilibre à environ ___ m/s.",
             "options": [
-              "0,20 m/s",
-              "0,28 m/s",
-              "2,8 m/s",
-              "0,028 m/s"
+              "0,28",
+              "0,20",
+              "2,8"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "À l'équilibre, toute l'énergie est cinétique : V = √(2Em/m) = √(2 × 4 × 10⁻³ / 0,1) ≈ 0,28 m/s."
+            "correctAnswerIndex": 0,
+            "explanation": "v = √(2 × 0,004 / 0,1) = √0,08 ≈ 0,28 m/s."
           }
         },
         {
@@ -1383,29 +1347,26 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_physique_l05_oscillations_p05_q1",
-          "type": "mcq",
-          "prompt": "L'énergie potentielle élastique d'un ressort d'élongation x vaut :",
+          "type": "fill_words",
+          "prompt": "L’énergie potentielle élastique d’un ressort de raideur k et d’élongation x vaut Epe = ½·k × ___.",
           "options": [
-            "$E_{pe} = k \\times x$",
-            "$E_{pe} = \\frac{1}{2} k x^2$",
-            "$E_{pe} = \\frac{1}{2} m x^2$",
-            "$E_{pe} = k x^2$"
+            "x²",
+            "x",
+            "m"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'énergie potentielle élastique d'un ressort d'élongation x vaut Epe = ½·k·x²."
+          "correctAnswerIndex": 0,
+          "explanation": "Elle est nulle à l’équilibre (x = 0)."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p05_q2",
-          "type": "mcq",
-          "prompt": "Au passage par la position d'équilibre, l'énergie de l'oscillateur est :",
+          "type": "true_false",
+          "prompt": "Au passage par la position d’équilibre, l’énergie d’un oscillateur élastique est entièrement cinétique.",
           "options": [
-            "Entièrement potentielle élastique",
-            "Nulle",
-            "Entièrement cinétique",
-            "Pour moitié gravitationnelle"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "En x = 0, Epe = 0 et la vitesse est maximale : toute l'énergie mécanique est sous forme cinétique."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : x = 0, l’énergie potentielle élastique est nulle."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p05_q3",
@@ -1435,16 +1396,15 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p05_q5",
-          "type": "mcq",
-          "prompt": "Un oscillateur de masse m = 0,1 kg, sans frottement, a une énergie mécanique Em = 4 × 10⁻³ J. Sa vitesse au passage par la position d'équilibre vaut :",
+          "type": "fill_words",
+          "prompt": "Un oscillateur de 0,1 kg, sans frottement, a une énergie mécanique de 4 × 10⁻³ J : il passe à l’équilibre à environ ___ m/s.",
           "options": [
-            "0,20 m/s",
-            "0,28 m/s",
-            "2,8 m/s",
-            "0,028 m/s"
+            "0,28",
+            "0,20",
+            "2,8"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "À l'équilibre, toute l'énergie est cinétique : V = √(2Em/m) = √(2 × 4 × 10⁻³ / 0,1) ≈ 0,28 m/s."
+          "correctAnswerIndex": 0,
+          "explanation": "v = √(2 × 0,004 / 0,1) = √0,08 ≈ 0,28 m/s."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p05_q6",
@@ -1519,16 +1479,14 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
           "paragraphText": "En présence de forces dissipatives, l'oscillateur perd de l'énergie à chaque oscillation.\nSon énergie mécanique diminue donc progressivement, contrairement au cas idéal non amorti étudié dans les points précédents.",
           "exercise": {
             "id": "terminale_c_physique_l05_oscillations_p06_q1",
-            "type": "mcq",
-            "prompt": "Si les oscillations sont amorties, l'énergie mécanique de l'oscillateur :",
+            "type": "true_false",
+            "prompt": "Quand les oscillations sont amorties, l’énergie mécanique de l’oscillateur reste constante.",
             "options": [
-              "Diminue au cours du temps",
-              "Est constante",
-              "Augmente",
-              "Devient négative"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Les forces dissipatives (frottements) font perdre de l'énergie à chaque oscillation : l'énergie mécanique diminue."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle diminue au cours du temps à cause des frottements."
           }
         },
         {
@@ -1540,16 +1498,15 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
           "paragraphText": "Comme Em = ½·k·Xm², la diminution de l'énergie se traduit par une diminution de l'amplitude.\nLes oscillations amorties finissent par s'éteindre autour de la position d'équilibre.",
           "exercise": {
             "id": "terminale_c_physique_l05_oscillations_p06_q2",
-            "type": "mcq",
-            "prompt": "Dans le cas amorti, la grandeur qui diminue à cause des pertes d'énergie est :",
+            "type": "fill_words",
+            "prompt": "Lorsque les oscillations sont amorties, c’est ___ des oscillations qui diminue.",
             "options": [
-              "La raideur du ressort",
-              "L'amplitude des oscillations",
-              "La masse du solide",
-              "La période propre uniquement"
+              "l’amplitude",
+              "la masse",
+              "la raideur"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Em = ½k·Xm² : quand l'énergie diminue, l'amplitude Xm diminue aussi."
+            "correctAnswerIndex": 0,
+            "explanation": "L’énergie perdue réduit l’élongation maximale."
           }
         },
         {
@@ -1603,16 +1560,15 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
           "paragraphText": "Le ressort seul oscillerait longuement après chaque choc ; il travaille donc de concert avec l'amortisseur.\nL'énergie accumulée dans les roues est progressivement dissipée : l'amortisseur limite les oscillations du ressort.",
           "exercise": {
             "id": "terminale_c_physique_l05_oscillations_p06_q5",
-            "type": "mcq",
-            "prompt": "Dans une suspension automobile, l'amortisseur a pour rôle de :",
+            "type": "fill_words",
+            "prompt": "Dans une suspension automobile, l’amortisseur ___ les oscillations du ressort en dissipant l’énergie.",
             "options": [
-              "Limiter les oscillations du ressort en dissipant l'énergie",
-              "Augmenter l'amplitude des oscillations",
-              "Remplacer le ressort",
-              "Entretenir les oscillations sans perte"
+              "limite",
+              "entretient",
+              "amplifie"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L'amortisseur dissipe l'énergie : il limite les oscillations du ressort, avec lequel il travaille de concert."
+            "explanation": "Sans amortisseur, la voiture rebondirait longtemps."
           }
         },
         {
@@ -1672,29 +1628,26 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_physique_l05_oscillations_p06_q1",
-          "type": "mcq",
-          "prompt": "Si les oscillations sont amorties, l'énergie mécanique de l'oscillateur :",
+          "type": "true_false",
+          "prompt": "Quand les oscillations sont amorties, l’énergie mécanique de l’oscillateur reste constante.",
           "options": [
-            "Diminue au cours du temps",
-            "Est constante",
-            "Augmente",
-            "Devient négative"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Les forces dissipatives (frottements) font perdre de l'énergie à chaque oscillation : l'énergie mécanique diminue."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle diminue au cours du temps à cause des frottements."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p06_q2",
-          "type": "mcq",
-          "prompt": "Dans le cas amorti, la grandeur qui diminue à cause des pertes d'énergie est :",
+          "type": "fill_words",
+          "prompt": "Lorsque les oscillations sont amorties, c’est ___ des oscillations qui diminue.",
           "options": [
-            "La raideur du ressort",
-            "L'amplitude des oscillations",
-            "La masse du solide",
-            "La période propre uniquement"
+            "l’amplitude",
+            "la masse",
+            "la raideur"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Em = ½k·Xm² : quand l'énergie diminue, l'amplitude Xm diminue aussi."
+          "correctAnswerIndex": 0,
+          "explanation": "L’énergie perdue réduit l’élongation maximale."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p06_q3",
@@ -1724,16 +1677,15 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p06_q5",
-          "type": "mcq",
-          "prompt": "Dans une suspension automobile, l'amortisseur a pour rôle de :",
+          "type": "fill_words",
+          "prompt": "Dans une suspension automobile, l’amortisseur ___ les oscillations du ressort en dissipant l’énergie.",
           "options": [
-            "Limiter les oscillations du ressort en dissipant l'énergie",
-            "Augmenter l'amplitude des oscillations",
-            "Remplacer le ressort",
-            "Entretenir les oscillations sans perte"
+            "limite",
+            "entretient",
+            "amplifie"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L'amortisseur dissipe l'énergie : il limite les oscillations du ressort, avec lequel il travaille de concert."
+          "explanation": "Sans amortisseur, la voiture rebondirait longtemps."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p06_q6",

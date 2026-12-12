@@ -67,13 +67,12 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
           "paragraphText": "• Conscience : faculté psychique qui permet de se connaître, de connaître le monde et de juger.\nC'est elle qui distingue l'homme des autres êtres vivants.",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p01_q2",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que la conscience ?",
+            "type": "fill_words",
+            "prompt": "La conscience est la faculté de se connaître, de connaître le monde et de ___.",
             "options": [
-              "La faculté de se connaître, de connaître le monde et de juger",
-              "Une maladie de l'esprit",
-              "Un organe du corps",
-              "La capacité de courir vite"
+              "juger",
+              "courir",
+              "dormir"
             ],
             "correctAnswerIndex": 0,
             "explanation": "La conscience est la faculté de connaissance et de jugement propre à l'homme."
@@ -88,15 +87,14 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
           "paragraphText": "La conscience a deux dimensions :\n• psychologique : se connaître et connaître le monde extérieur ;\n• morale : juger ses actes, distinguer le bien et le mal.",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p01_q3",
-            "type": "mcq",
-            "prompt": "Quelles sont les deux dimensions de la conscience ?",
+            "type": "fill_words",
+            "prompt": "Les deux dimensions de la conscience sont psychologique et ___.",
             "options": [
-              "Biologique et chimique",
-              "Politique et économique",
-              "Physique et sportive",
-              "Psychologique et morale"
+              "morale",
+              "chimique",
+              "sportive"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "La conscience permet de connaître (psychologique) et de juger (morale)."
           }
         },
@@ -130,16 +128,14 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
           "paragraphText": "L'homme partage avec l'animal une dimension biologique.\nMais la conscience réfléchie (se savoir soi-même, juger ses actes) est propre à l'homme selon le cours.",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p01_q5",
-            "type": "mcq",
-            "prompt": "Laquelle de ces affirmations est conforme au cours ?",
+            "type": "true_false",
+            "prompt": "La conscience est une faculté commune à l’homme et à l’animal.",
             "options": [
-              "La conscience est commune à l'homme et à l'animal",
-              "La conscience est une faculté propre à l'homme",
-              "La conscience s'oppose à la mémoire",
-              "La conscience est la seule réalité du psychisme"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le cours fait de la conscience la marque spécifique de l'homme."
+            "explanation": "Faux : la conscience est une faculté propre à l’homme ; elle fait de lui un être pensant (« Je pense, donc je suis »)."
           }
         },
         {
@@ -212,28 +208,26 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p01_q2",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que la conscience ?",
+          "type": "fill_words",
+          "prompt": "La conscience est la faculté de se connaître, de connaître le monde et de ___.",
           "options": [
-            "La faculté de se connaître, de connaître le monde et de juger",
-            "Une maladie de l'esprit",
-            "Un organe du corps",
-            "La capacité de courir vite"
+            "juger",
+            "courir",
+            "dormir"
           ],
           "correctAnswerIndex": 0,
           "explanation": "La conscience est la faculté de connaissance et de jugement propre à l'homme."
         },
         {
           "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p01_q3",
-          "type": "mcq",
-          "prompt": "Quelles sont les deux dimensions de la conscience ?",
+          "type": "fill_words",
+          "prompt": "Les deux dimensions de la conscience sont psychologique et ___.",
           "options": [
-            "Biologique et chimique",
-            "Politique et économique",
-            "Physique et sportive",
-            "Psychologique et morale"
+            "morale",
+            "chimique",
+            "sportive"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "La conscience permet de connaître (psychologique) et de juger (morale)."
         },
         {
@@ -251,16 +245,14 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p01_q5",
-          "type": "mcq",
-          "prompt": "Laquelle de ces affirmations est conforme au cours ?",
+          "type": "true_false",
+          "prompt": "La conscience est une faculté commune à l’homme et à l’animal.",
           "options": [
-            "La conscience est commune à l'homme et à l'animal",
-            "La conscience est une faculté propre à l'homme",
-            "La conscience s'oppose à la mémoire",
-            "La conscience est la seule réalité du psychisme"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le cours fait de la conscience la marque spécifique de l'homme."
+          "explanation": "Faux : la conscience est une faculté propre à l’homme ; elle fait de lui un être pensant (« Je pense, donc je suis »)."
         },
         {
           "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p01_q6",
@@ -350,15 +342,14 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
           "paragraphText": "Jean-Jacques Rousseau (1712-1778), dans Émile ou de l'éducation : « Conscience ! Conscience ! Instinct divin, immortelle et céleste voix (…), juge infaillible du bien et du mal. »",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p02_q2",
-            "type": "mcq",
-            "prompt": "Comment Rousseau appelle-t-il la conscience ?",
+            "type": "fill_words",
+            "prompt": "Rousseau appelle la conscience « juge ___ du bien et du mal ».",
             "options": [
-              "« Un animal redoutable »",
-              "« Une illusion »",
-              "« Juge infaillible du bien et du mal »",
-              "« Un loup pour l'homme »"
+              "infaillible",
+              "incertain",
+              "aveugle"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Pour Rousseau, la conscience est une voix intérieure qui juge sans se tromper."
           }
         },
@@ -392,15 +383,14 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
           "paragraphText": "Henri Bergson (1859-1949), L'énergie spirituelle : « Toute conscience est donc mémoire. »\nPour agir, la conscience choisit dans les souvenirs ce qui est utile.",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p02_q4",
-            "type": "mcq",
-            "prompt": "Quelle formule de Bergson lie conscience et mémoire ?",
+            "type": "fill_words",
+            "prompt": "Bergson écrit : « Toute conscience est donc ___ ».",
             "options": [
-              "« Je pense, donc je suis »",
-              "« La conscience règne mais ne gouverne pas »",
-              "« Toute conscience est donc mémoire »",
-              "« L'homme est condamné à être libre »"
+              "mémoire",
+              "illusion",
+              "oubli"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Pour Bergson, être conscient, c'est retenir le passé pour agir."
           }
         },
@@ -434,16 +424,14 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
           "paragraphText": "Raisonnement à retenir :\n• la conscience retient le passé (mémoire) ;\n• elle choisit ce qui est utile pour agir ;\n• or choisir, c'est être libre.\nDonc la conscience fait de l'homme un être libre.",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p02_q6",
-            "type": "mcq",
-            "prompt": "Pourquoi la conscience fait-elle de l'homme un être libre ?",
+            "type": "true_false",
+            "prompt": "La conscience fait de l’homme un être libre, car elle opère des choix.",
             "options": [
-              "Parce qu'elle opère des choix",
-              "Parce qu'elle oublie tout",
-              "Parce qu'elle obéit à l'inconscient",
-              "Parce qu'elle supprime la mémoire"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Faire des choix, c'est la marque de la liberté."
+            "explanation": "Vrai : consciente, la personne agit en connaissance de cause."
           }
         },
         {
@@ -495,15 +483,14 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p02_q2",
-          "type": "mcq",
-          "prompt": "Comment Rousseau appelle-t-il la conscience ?",
+          "type": "fill_words",
+          "prompt": "Rousseau appelle la conscience « juge ___ du bien et du mal ».",
           "options": [
-            "« Un animal redoutable »",
-            "« Une illusion »",
-            "« Juge infaillible du bien et du mal »",
-            "« Un loup pour l'homme »"
+            "infaillible",
+            "incertain",
+            "aveugle"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Pour Rousseau, la conscience est une voix intérieure qui juge sans se tromper."
         },
         {
@@ -521,15 +508,14 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p02_q4",
-          "type": "mcq",
-          "prompt": "Quelle formule de Bergson lie conscience et mémoire ?",
+          "type": "fill_words",
+          "prompt": "Bergson écrit : « Toute conscience est donc ___ ».",
           "options": [
-            "« Je pense, donc je suis »",
-            "« La conscience règne mais ne gouverne pas »",
-            "« Toute conscience est donc mémoire »",
-            "« L'homme est condamné à être libre »"
+            "mémoire",
+            "illusion",
+            "oubli"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Pour Bergson, être conscient, c'est retenir le passé pour agir."
         },
         {
@@ -547,16 +533,14 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p02_q6",
-          "type": "mcq",
-          "prompt": "Pourquoi la conscience fait-elle de l'homme un être libre ?",
+          "type": "true_false",
+          "prompt": "La conscience fait de l’homme un être libre, car elle opère des choix.",
           "options": [
-            "Parce qu'elle opère des choix",
-            "Parce qu'elle oublie tout",
-            "Parce qu'elle obéit à l'inconscient",
-            "Parce qu'elle supprime la mémoire"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Faire des choix, c'est la marque de la liberté."
+          "explanation": "Vrai : consciente, la personne agit en connaissance de cause."
         },
         {
           "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p02_relier",
@@ -633,15 +617,14 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
           "paragraphText": "Être libre, pour un être conscient, c'est agir de façon responsable.\nL'homme doit assumer ses actes et maîtriser ses opinions.\nC'est le sens de l'expression « agir en toute conscience ».",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p03_q2",
-            "type": "mcq",
-            "prompt": "Que doit faire un homme libre de ses actes ?",
+            "type": "fill_words",
+            "prompt": "Un homme libre doit ___ ses actes.",
             "options": [
-              "Les attribuer aux autres",
-              "Les assumer",
-              "Les oublier",
-              "Les cacher"
+              "assumer",
+              "cacher",
+              "oublier"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Liberté et responsabilité vont ensemble : je réponds de ce que je choisis."
           }
         },
@@ -654,15 +637,14 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
           "paragraphText": "• Responsabilité : fait de répondre de ses actes, de les assumer.\nOn ne peut être tenu responsable que d'un acte accompli librement et consciemment.",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p03_q3",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que la responsabilité ?",
+            "type": "fill_words",
+            "prompt": "La responsabilité est le fait de ___ de ses actes et de les assumer.",
             "options": [
-              "Le fait d'obéir à un chef",
-              "Le fait d'être riche",
-              "Le fait de répondre de ses actes et de les assumer",
-              "Le fait d'oublier ses fautes"
+              "répondre",
+              "rougir",
+              "douter"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Être responsable, c'est pouvoir « répondre » de ce que l'on a fait."
           }
         },
@@ -717,16 +699,14 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
           "paragraphText": "Question critique : sommes-nous toujours maîtres de nous-mêmes ?\nDéjà Leibniz parlait de « petites perceptions » dont nous n'avons pas conscience.\nMais c'est Freud qui découvre vraiment l'inconscient.",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p03_q6",
-            "type": "mcq",
-            "prompt": "Quel philosophe, avant Freud, parle de « petites perceptions » non conscientes ?",
+            "type": "true_false",
+            "prompt": "C’est Descartes qui, avant Freud, parle de « petites perceptions » non conscientes.",
             "options": [
-              "Descartes",
-              "Rousseau",
-              "Sartre",
-              "Leibniz"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Leibniz montre que nous percevons beaucoup sans en avoir conscience."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : c’est Leibniz ; Descartes, lui, définit l’homme par la pensée consciente."
           }
         },
         {
@@ -778,28 +758,26 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p03_q2",
-          "type": "mcq",
-          "prompt": "Que doit faire un homme libre de ses actes ?",
+          "type": "fill_words",
+          "prompt": "Un homme libre doit ___ ses actes.",
           "options": [
-            "Les attribuer aux autres",
-            "Les assumer",
-            "Les oublier",
-            "Les cacher"
+            "assumer",
+            "cacher",
+            "oublier"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Liberté et responsabilité vont ensemble : je réponds de ce que je choisis."
         },
         {
           "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p03_q3",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que la responsabilité ?",
+          "type": "fill_words",
+          "prompt": "La responsabilité est le fait de ___ de ses actes et de les assumer.",
           "options": [
-            "Le fait d'obéir à un chef",
-            "Le fait d'être riche",
-            "Le fait de répondre de ses actes et de les assumer",
-            "Le fait d'oublier ses fautes"
+            "répondre",
+            "rougir",
+            "douter"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Être responsable, c'est pouvoir « répondre » de ce que l'on a fait."
         },
         {
@@ -830,16 +808,14 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p03_q6",
-          "type": "mcq",
-          "prompt": "Quel philosophe, avant Freud, parle de « petites perceptions » non conscientes ?",
+          "type": "true_false",
+          "prompt": "C’est Descartes qui, avant Freud, parle de « petites perceptions » non conscientes.",
           "options": [
-            "Descartes",
-            "Rousseau",
-            "Sartre",
-            "Leibniz"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Leibniz montre que nous percevons beaucoup sans en avoir conscience."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c’est Leibniz ; Descartes, lui, définit l’homme par la pensée consciente."
         },
         {
           "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p03_relier",
@@ -915,15 +891,14 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
           "paragraphText": "• Inconscient : ensemble des désirs refoulés qui échappent à la conscience ; instance psychique où sont stockés les instincts, les pulsions et les désirs refoulés.",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p04_q2",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que l'inconscient selon Freud ?",
+            "type": "fill_words",
+            "prompt": "Selon Freud, l’inconscient est l’ensemble des désirs ___ qui échappent à la conscience.",
             "options": [
-              "La partie la plus raisonnable de l'esprit",
-              "L'ensemble des désirs refoulés qui échappent à la conscience",
-              "Le sommeil profond",
-              "La mémoire des leçons apprises"
+              "refoulés",
+              "réalisés",
+              "avoués"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "L'inconscient contient ce que la conscience a repoussé."
           }
         },
@@ -936,16 +911,14 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
           "paragraphText": "• Refoulement : mécanisme par lequel la conscience repousse dans l'inconscient des désirs jugés inacceptables.\nLes désirs refoulés ne disparaissent pas : ils cherchent à revenir (rêves, lapsus, actes manqués).",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p04_q3",
-            "type": "mcq",
-            "prompt": "Que deviennent les désirs refoulés ?",
+            "type": "true_false",
+            "prompt": "Selon Freud, les désirs refoulés restent dans l’inconscient et cherchent à s’exprimer.",
             "options": [
-              "Ils disparaissent définitivement",
-              "Ils restent dans l'inconscient et cherchent à s'exprimer",
-              "Ils deviennent conscients immédiatement",
-              "Ils se transforment en souvenirs heureux"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Refoulés, les désirs continuent d'agir et ressurgissent sous d'autres formes."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : ils se manifestent notamment par les rêves, les lapsus et les actes manqués."
           }
         },
         {
@@ -999,15 +972,14 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
           "paragraphText": "Pour Freud, il existe « de multiples preuves de l'existence de l'inconscient » (Métapsychologie) :\n• le rêve, « voie royale » vers l'inconscient ;\n• le lapsus (un mot pour un autre) ;\n• l'acte manqué (oubli, geste raté) ;\n• les symptômes névrotiques.",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p04_q6",
-            "type": "mcq",
-            "prompt": "Comment appelle-t-on le fait de dire un mot à la place d'un autre ?",
+            "type": "fill_words",
+            "prompt": "Dire un mot à la place d’un autre s’appelle un ___.",
             "options": [
-              "Un cogito",
-              "Un refoulement",
-              "Un lapsus",
-              "Une phobie"
+              "lapsus",
+              "cogito",
+              "refoulement"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le lapsus est une des manifestations de l'inconscient."
           }
         },
@@ -1060,29 +1032,26 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p04_q2",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que l'inconscient selon Freud ?",
+          "type": "fill_words",
+          "prompt": "Selon Freud, l’inconscient est l’ensemble des désirs ___ qui échappent à la conscience.",
           "options": [
-            "La partie la plus raisonnable de l'esprit",
-            "L'ensemble des désirs refoulés qui échappent à la conscience",
-            "Le sommeil profond",
-            "La mémoire des leçons apprises"
+            "refoulés",
+            "réalisés",
+            "avoués"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "L'inconscient contient ce que la conscience a repoussé."
         },
         {
           "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p04_q3",
-          "type": "mcq",
-          "prompt": "Que deviennent les désirs refoulés ?",
+          "type": "true_false",
+          "prompt": "Selon Freud, les désirs refoulés restent dans l’inconscient et cherchent à s’exprimer.",
           "options": [
-            "Ils disparaissent définitivement",
-            "Ils restent dans l'inconscient et cherchent à s'exprimer",
-            "Ils deviennent conscients immédiatement",
-            "Ils se transforment en souvenirs heureux"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Refoulés, les désirs continuent d'agir et ressurgissent sous d'autres formes."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : ils se manifestent notamment par les rêves, les lapsus et les actes manqués."
         },
         {
           "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p04_q4",
@@ -1112,15 +1081,14 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p04_q6",
-          "type": "mcq",
-          "prompt": "Comment appelle-t-on le fait de dire un mot à la place d'un autre ?",
+          "type": "fill_words",
+          "prompt": "Dire un mot à la place d’un autre s’appelle un ___.",
           "options": [
-            "Un cogito",
-            "Un refoulement",
-            "Un lapsus",
-            "Une phobie"
+            "lapsus",
+            "cogito",
+            "refoulement"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le lapsus est une des manifestations de l'inconscient."
         },
         {
@@ -1198,13 +1166,12 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
           "paragraphText": "• Déterminisme psychologique : idée que nos actes et nos pensées ne viennent pas de nos choix mais de forces psychiques indépendantes de notre volonté (l'inconscient).",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p05_q2",
-            "type": "mcq",
-            "prompt": "Que signifie le déterminisme psychologique ?",
+            "type": "fill_words",
+            "prompt": "Le déterminisme ___ signifie que nos actes sont causés par des forces psychiques qui échappent à notre volonté.",
             "options": [
-              "Nos actes sont causés par des forces psychiques qui échappent à notre volonté",
-              "Nous choisissons librement tous nos actes",
-              "La société décide de tout",
-              "Le hasard gouverne la nature"
+              "psychologique",
+              "géographique",
+              "climatique"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le déterminisme psychologique fait de l'inconscient la vraie cause de nos actes."
@@ -1219,15 +1186,14 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
           "paragraphText": "L'écrivain Paul Valéry (1871-1945) : « La conscience règne mais ne gouverne pas » (Mauvaises pensées et autres).\nLa conscience a l'apparence du pouvoir, mais l'inconscient décide.",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p05_q3",
-            "type": "mcq",
-            "prompt": "Qui a écrit « La conscience règne mais ne gouverne pas » ?",
+            "type": "fill_words",
+            "prompt": "« La conscience règne mais ne gouverne pas » est une formule de Paul ___.",
             "options": [
-              "Sigmund Freud",
-              "Jean-Paul Sartre",
-              "Alain",
-              "Paul Valéry"
+              "Valéry",
+              "Éluard",
+              "Verlaine"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "La formule est de Paul Valéry."
           }
         },
@@ -1240,16 +1206,14 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
           "paragraphText": "Si le moi conscient est manipulé par l'inconscient, sa liberté et sa responsabilité semblent illusoires.\nL'homme ne pourrait plus se prévaloir d'aucune volonté.",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p05_q4",
-            "type": "mcq",
-            "prompt": "Quelle conséquence le déterminisme psychologique a-t-il sur la liberté ?",
+            "type": "true_false",
+            "prompt": "Le déterminisme psychologique renforce la liberté humaine.",
             "options": [
-              "Il la renforce",
-              "Il la rend illusoire",
-              "Il n'a aucun effet",
-              "Il la rend absolue"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Si l'inconscient décide, la liberté consciente n'est qu'une apparence."
+            "explanation": "Faux : si nos actes sont causés par des forces psychiques qui nous échappent, la liberté devient illusoire."
           }
         },
         {
@@ -1343,42 +1307,38 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p05_q2",
-          "type": "mcq",
-          "prompt": "Que signifie le déterminisme psychologique ?",
+          "type": "fill_words",
+          "prompt": "Le déterminisme ___ signifie que nos actes sont causés par des forces psychiques qui échappent à notre volonté.",
           "options": [
-            "Nos actes sont causés par des forces psychiques qui échappent à notre volonté",
-            "Nous choisissons librement tous nos actes",
-            "La société décide de tout",
-            "Le hasard gouverne la nature"
+            "psychologique",
+            "géographique",
+            "climatique"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le déterminisme psychologique fait de l'inconscient la vraie cause de nos actes."
         },
         {
           "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p05_q3",
-          "type": "mcq",
-          "prompt": "Qui a écrit « La conscience règne mais ne gouverne pas » ?",
+          "type": "fill_words",
+          "prompt": "« La conscience règne mais ne gouverne pas » est une formule de Paul ___.",
           "options": [
-            "Sigmund Freud",
-            "Jean-Paul Sartre",
-            "Alain",
-            "Paul Valéry"
+            "Valéry",
+            "Éluard",
+            "Verlaine"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "La formule est de Paul Valéry."
         },
         {
           "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p05_q4",
-          "type": "mcq",
-          "prompt": "Quelle conséquence le déterminisme psychologique a-t-il sur la liberté ?",
+          "type": "true_false",
+          "prompt": "Le déterminisme psychologique renforce la liberté humaine.",
           "options": [
-            "Il la renforce",
-            "Il la rend illusoire",
-            "Il n'a aucun effet",
-            "Il la rend absolue"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Si l'inconscient décide, la liberté consciente n'est qu'une apparence."
+          "explanation": "Faux : si nos actes sont causés par des forces psychiques qui nous échappent, la liberté devient illusoire."
         },
         {
           "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p05_q5",
@@ -1481,16 +1441,14 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
           "paragraphText": "Alain (Émile Chartier) refuse de faire de l'inconscient une réalité toute-puissante :\n« Le freudisme si fameux est un art d'inventer en chaque homme un animal redoutable » (Éléments de philosophie).",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p06_q2",
-            "type": "mcq",
-            "prompt": "Que reproche Alain au freudisme ?",
+            "type": "true_false",
+            "prompt": "Alain reproche au freudisme d’inventer en chaque homme un animal redoutable.",
             "options": [
-              "De surestimer la conscience",
-              "D'ignorer les rêves",
-              "D'inventer en chaque homme un animal redoutable",
-              "De nier la violence"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Pour Alain, Freud exagère et fait de l'inconscient un monstre imaginaire."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : pour Alain, grossir l’inconscient est une faute ; l’homme reste un sujet libre qui assume ses actes."
           }
         },
         {
@@ -1502,15 +1460,14 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
           "paragraphText": "• Mauvaise foi (Sartre) : mensonge à soi-même par lequel on fuit sa liberté et sa responsabilité.\nPour Sartre, invoquer l'inconscient pour excuser ses actes est de la mauvaise foi.",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p06_q3",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que la mauvaise foi selon Sartre ?",
+            "type": "fill_words",
+            "prompt": "Pour Sartre, la mauvaise foi est un ___ à soi-même pour fuir sa responsabilité.",
             "options": [
-              "Une croyance religieuse sincère",
-              "Une maladie mentale",
-              "Une erreur de calcul",
-              "Un mensonge à soi-même pour fuir sa responsabilité"
+              "mensonge",
+              "cadeau",
+              "reproche"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "La mauvaise foi consiste à se cacher sa propre liberté."
           }
         },
@@ -1523,15 +1480,14 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
           "paragraphText": "Jean-Paul Sartre (1905-1980), existentialiste : l'homme est « condamné à être libre ».\nIl ne peut pas ne pas choisir : même refuser de choisir est un choix.",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p06_q4",
-            "type": "mcq",
-            "prompt": "Selon Sartre, l'homme est…",
+            "type": "fill_words",
+            "prompt": "Selon Sartre, l’homme est « condamné à être ___ ».",
             "options": [
-              "« Un loup pour l'homme »",
-              "« Un animal redoutable »",
-              "« Condamné à être libre »",
-              "« Maître dans sa propre maison »"
+              "libre",
+              "heureux",
+              "seul"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Pour Sartre, la liberté est inévitable : on ne peut s'y soustraire."
           }
         },
@@ -1626,41 +1582,37 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p06_q2",
-          "type": "mcq",
-          "prompt": "Que reproche Alain au freudisme ?",
+          "type": "true_false",
+          "prompt": "Alain reproche au freudisme d’inventer en chaque homme un animal redoutable.",
           "options": [
-            "De surestimer la conscience",
-            "D'ignorer les rêves",
-            "D'inventer en chaque homme un animal redoutable",
-            "De nier la violence"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Pour Alain, Freud exagère et fait de l'inconscient un monstre imaginaire."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : pour Alain, grossir l’inconscient est une faute ; l’homme reste un sujet libre qui assume ses actes."
         },
         {
           "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p06_q3",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que la mauvaise foi selon Sartre ?",
+          "type": "fill_words",
+          "prompt": "Pour Sartre, la mauvaise foi est un ___ à soi-même pour fuir sa responsabilité.",
           "options": [
-            "Une croyance religieuse sincère",
-            "Une maladie mentale",
-            "Une erreur de calcul",
-            "Un mensonge à soi-même pour fuir sa responsabilité"
+            "mensonge",
+            "cadeau",
+            "reproche"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "La mauvaise foi consiste à se cacher sa propre liberté."
         },
         {
           "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p06_q4",
-          "type": "mcq",
-          "prompt": "Selon Sartre, l'homme est…",
+          "type": "fill_words",
+          "prompt": "Selon Sartre, l’homme est « condamné à être ___ ».",
           "options": [
-            "« Un loup pour l'homme »",
-            "« Un animal redoutable »",
-            "« Condamné à être libre »",
-            "« Maître dans sa propre maison »"
+            "libre",
+            "heureux",
+            "seul"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Pour Sartre, la liberté est inévitable : on ne peut s'y soustraire."
         },
         {
@@ -1742,13 +1694,12 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
           "paragraphText": "• Inconscient : instance psychique, siège des pulsions et désirs refoulés.\n• Abolir : supprimer, rendre caduc, rendre illusoire.\n• Responsabilité : le fait de répondre de ses actes, de les assumer.",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p07_q1",
-            "type": "mcq",
-            "prompt": "Que signifie « abolir » dans le sujet ?",
+            "type": "fill_words",
+            "prompt": "Dans le sujet « L’inconscient abolit-il la responsabilité humaine ? », le verbe « abolir » signifie ___.",
             "options": [
-              "Supprimer, rendre illusoire",
-              "Renforcer",
-              "Expliquer",
-              "Récompenser"
+              "supprimer",
+              "renforcer",
+              "récompenser"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Abolir la responsabilité, c'est la faire disparaître."
@@ -1784,15 +1735,14 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
           "paragraphText": "L'inconscient détermine des actes au détriment de la conscience.\nRéférences : Freud, « le moi n'est pas maître dans sa propre maison » ; Valéry, « la conscience règne mais ne gouverne pas ».",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p07_q3",
-            "type": "mcq",
-            "prompt": "Quelle référence appuie l'axe « l'inconscient agit sur la responsabilité » ?",
+            "type": "fill_words",
+            "prompt": "Pour montrer que l’inconscient agit sur la responsabilité, on cite Freud : « le moi n’est pas ___ dans sa propre maison ».",
             "options": [
-              "Sartre : « condamné à être libre »",
-              "Alain : « grossir l'inconscient est une faute »",
-              "Freud : « le moi n'est pas maître dans sa propre maison »",
-              "Rousseau : « juge infaillible du bien et du mal »"
+              "maître",
+              "heureux",
+              "seul"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Freud montre que l'inconscient échappe au contrôle du moi."
           }
         },
@@ -1826,16 +1776,14 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
           "paragraphText": "Conclusion possible : l'inconscient explique certains de nos actes, mais il ne nous dispense pas de les assumer.\nConnaître son inconscient permet même de mieux se maîtriser.",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p07_q5",
-            "type": "mcq",
-            "prompt": "Quelle conclusion est la plus nuancée ?",
+            "type": "true_false",
+            "prompt": "Sur le sujet « L’inconscient abolit-il la responsabilité humaine ? », la conclusion la plus nuancée est que l’inconscient excuse tous nos actes.",
             "options": [
-              "L'inconscient excuse tous nos actes",
-              "L'inconscient n'existe pas du tout",
-              "L'inconscient explique certains actes, mais l'homme reste responsable",
-              "La responsabilité est une illusion totale"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Une bonne conclusion tient compte des deux axes."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : la conclusion nuancée est que l’inconscient explique certains actes, mais que l’homme reste responsable."
           }
         },
         {
@@ -1874,13 +1822,12 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p07_q1",
-          "type": "mcq",
-          "prompt": "Que signifie « abolir » dans le sujet ?",
+          "type": "fill_words",
+          "prompt": "Dans le sujet « L’inconscient abolit-il la responsabilité humaine ? », le verbe « abolir » signifie ___.",
           "options": [
-            "Supprimer, rendre illusoire",
-            "Renforcer",
-            "Expliquer",
-            "Récompenser"
+            "supprimer",
+            "renforcer",
+            "récompenser"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Abolir la responsabilité, c'est la faire disparaître."
@@ -1900,15 +1847,14 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p07_q3",
-          "type": "mcq",
-          "prompt": "Quelle référence appuie l'axe « l'inconscient agit sur la responsabilité » ?",
+          "type": "fill_words",
+          "prompt": "Pour montrer que l’inconscient agit sur la responsabilité, on cite Freud : « le moi n’est pas ___ dans sa propre maison ».",
           "options": [
-            "Sartre : « condamné à être libre »",
-            "Alain : « grossir l'inconscient est une faute »",
-            "Freud : « le moi n'est pas maître dans sa propre maison »",
-            "Rousseau : « juge infaillible du bien et du mal »"
+            "maître",
+            "heureux",
+            "seul"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Freud montre que l'inconscient échappe au contrôle du moi."
         },
         {
@@ -1926,16 +1872,14 @@ export const PHILO_TLE_L03_CONNAISSANCE_HOMME: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p07_q5",
-          "type": "mcq",
-          "prompt": "Quelle conclusion est la plus nuancée ?",
+          "type": "true_false",
+          "prompt": "Sur le sujet « L’inconscient abolit-il la responsabilité humaine ? », la conclusion la plus nuancée est que l’inconscient excuse tous nos actes.",
           "options": [
-            "L'inconscient excuse tous nos actes",
-            "L'inconscient n'existe pas du tout",
-            "L'inconscient explique certains actes, mais l'homme reste responsable",
-            "La responsabilité est une illusion totale"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Une bonne conclusion tient compte des deux axes."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : la conclusion nuancée est que l’inconscient explique certains actes, mais que l’homme reste responsable."
         },
         {
           "id": "terminale_philo_conditions_liberte_l01_connaissance_homme_p07_relier",

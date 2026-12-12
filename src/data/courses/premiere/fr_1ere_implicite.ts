@@ -45,15 +45,14 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
           "paragraphText": "• Implicite : information contenue dans un énoncé mais non exprimée de manière explicite.\nC’est le non-dit du message.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l08_implicite_p01_q1",
-            "type": "mcq",
-            "prompt": "L’implicite est :",
+            "type": "fill_words",
+            "prompt": "L’implicite est le ___ : une information contenue dans l’énoncé mais non exprimée.",
             "options": [
-              "Une information exprimée mot pour mot",
-              "Le non-dit : une information contenue dans l’énoncé mais non exprimée explicitement",
-              "Une faute de grammaire",
-              "Le titre d’un texte"
+              "non-dit",
+              "titre",
+              "résumé"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Définition de la leçon : l’implicite est le non-dit contenu dans l’énoncé."
           }
         },
@@ -87,15 +86,14 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
           "paragraphText": "Propriété : l’implicite comprend deux formes étudiées dans la leçon.\n• Le sous-entendu\n• Le présupposé",
           "exercise": {
             "id": "premiere_a1_francais_pl_l08_implicite_p01_q3",
-            "type": "mcq",
-            "prompt": "L’implicite comprend :",
+            "type": "fill_words",
+            "prompt": "L’implicite comprend le sous-entendu et le ___.",
             "options": [
-              "Le titre et la conclusion",
-              "Le sous-entendu et le présupposé",
-              "La rime et la strophe",
-              "Le passé simple et l’imparfait"
+              "présupposé",
+              "refrain",
+              "titre"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Ce sont les deux formes annoncées dès la définition de la leçon."
           }
         },
@@ -129,16 +127,14 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
           "paragraphText": "Exemple : « Merci mon enfant ! »\nAu-delà de la simple appartenance, « mon enfant » est le reflet de l’amour, de l’attachement et de la fierté de celui qui parle.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l08_implicite_p01_q5",
-            "type": "mcq",
-            "prompt": "Dans l’énoncé « Merci mon enfant ! », qu’exprime implicitement l’expression « mon enfant » ?",
+            "type": "true_false",
+            "prompt": "Dans « Merci mon enfant ! », l’expression « mon enfant » exprime implicitement l’amour et la fierté.",
             "options": [
-              "Une simple appartenance administrative",
-              "L’amour, l’attachement et la fierté",
-              "Un ordre de partir",
-              "Une information horaire"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "C’est l’analyse donnée par la leçon elle-même."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : au-delà du lien de parenté, l’expression dit l’attachement et la fierté de celui qui parle."
           }
         },
         {
@@ -177,15 +173,14 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_francais_pl_l08_implicite_p01_q1",
-          "type": "mcq",
-          "prompt": "L’implicite est :",
+          "type": "fill_words",
+          "prompt": "L’implicite est le ___ : une information contenue dans l’énoncé mais non exprimée.",
           "options": [
-            "Une information exprimée mot pour mot",
-            "Le non-dit : une information contenue dans l’énoncé mais non exprimée explicitement",
-            "Une faute de grammaire",
-            "Le titre d’un texte"
+            "non-dit",
+            "titre",
+            "résumé"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Définition de la leçon : l’implicite est le non-dit contenu dans l’énoncé."
         },
         {
@@ -203,15 +198,14 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_pl_l08_implicite_p01_q3",
-          "type": "mcq",
-          "prompt": "L’implicite comprend :",
+          "type": "fill_words",
+          "prompt": "L’implicite comprend le sous-entendu et le ___.",
           "options": [
-            "Le titre et la conclusion",
-            "Le sous-entendu et le présupposé",
-            "La rime et la strophe",
-            "Le passé simple et l’imparfait"
+            "présupposé",
+            "refrain",
+            "titre"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Ce sont les deux formes annoncées dès la définition de la leçon."
         },
         {
@@ -229,16 +223,14 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_pl_l08_implicite_p01_q5",
-          "type": "mcq",
-          "prompt": "Dans l’énoncé « Merci mon enfant ! », qu’exprime implicitement l’expression « mon enfant » ?",
+          "type": "true_false",
+          "prompt": "Dans « Merci mon enfant ! », l’expression « mon enfant » exprime implicitement l’amour et la fierté.",
           "options": [
-            "Une simple appartenance administrative",
-            "L’amour, l’attachement et la fierté",
-            "Un ordre de partir",
-            "Une information horaire"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "C’est l’analyse donnée par la leçon elle-même."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : au-delà du lien de parenté, l’expression dit l’attachement et la fierté de celui qui parle."
         },
         {
           "id": "premiere_a1_francais_pl_l08_implicite_p01_relier",
@@ -294,15 +286,14 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
           "paragraphText": "• Implicite lexical : le mot utilisé cache une autre signification au-delà de son sens apparent ou habituel.\nL’implicite porte ici sur un mot précis de l’énoncé.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l08_implicite_p02_q1",
-            "type": "mcq",
-            "prompt": "L’implicite lexical concerne :",
+            "type": "fill_words",
+            "prompt": "L’implicite ___ concerne un mot qui cache une autre signification au-delà de son sens apparent.",
             "options": [
-              "La ponctuation du texte",
-              "Un mot qui cache une autre signification au-delà de son sens apparent",
-              "La longueur des phrases",
-              "Le nom de l’auteur"
+              "lexical",
+              "grammatical",
+              "horaire"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "C’est la définition du premier type d’implicite de la leçon."
           }
         },
@@ -357,16 +348,14 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
           "paragraphText": "Piège : expliquer le mot uniquement par son sens habituel.\nOn manquerait alors ce que l’émetteur veut vraiment dire : ici, une qualité de relation, pas une filiation.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l08_implicite_p02_q4",
-            "type": "mcq",
-            "prompt": "Expliquer « fils » par « enfant mâle mis au monde » dans cet énoncé est insuffisant car :",
+            "type": "true_false",
+            "prompt": "Dans « Cet enfant de mon ami est un véritable fils pour moi », le mot « fils » désigne l’enfant biologique de celui qui parle.",
             "options": [
-              "Le mot est mal orthographié",
-              "L’émetteur désigne l’enfant de son ami et vise un enfant aimable, gentil et serviable",
-              "La phrase est trop courte",
-              "Le dictionnaire est interdit"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le sens implicite, pour l’émetteur, est affectif et relationnel, pas biologique."
+            "explanation": "Faux : c’est l’enfant d’un ami. « Fils » prend un sens implicite : un enfant aimable, gentil et serviable, aimé comme un fils."
           }
         },
         {
@@ -378,15 +367,14 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
           "paragraphText": "Exemple complet : « Cet enfant de mon ami est un véritable fils pour moi. »\n« Véritable » renforce le déplacement de sens : l’enfant se comporte comme un fils, par son amour filial, sa gentillesse et sa serviabilité.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l08_implicite_p02_q5",
-            "type": "mcq",
-            "prompt": "Dans la phrase « Cet enfant de mon ami est un véritable fils pour moi », comment l’enfant est-il qualifié implicitement ?",
+            "type": "fill_words",
+            "prompt": "Dans « Cet enfant de mon ami est un véritable fils pour moi », l’enfant est implicitement ___, gentil et serviable.",
             "options": [
-              "Distrait et bruyant",
-              "Aimable, plein d’amour filial, gentil, serviable",
-              "Inconnu de l’émetteur",
-              "Fils biologique de l’émetteur"
+              "aimable",
+              "distrait",
+              "bruyant"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "C’est la signification implicite donnée par la leçon pour le mot « fils »."
           }
         },
@@ -426,15 +414,14 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_francais_pl_l08_implicite_p02_q1",
-          "type": "mcq",
-          "prompt": "L’implicite lexical concerne :",
+          "type": "fill_words",
+          "prompt": "L’implicite ___ concerne un mot qui cache une autre signification au-delà de son sens apparent.",
           "options": [
-            "La ponctuation du texte",
-            "Un mot qui cache une autre signification au-delà de son sens apparent",
-            "La longueur des phrases",
-            "Le nom de l’auteur"
+            "lexical",
+            "grammatical",
+            "horaire"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "C’est la définition du premier type d’implicite de la leçon."
         },
         {
@@ -465,28 +452,25 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_pl_l08_implicite_p02_q4",
-          "type": "mcq",
-          "prompt": "Expliquer « fils » par « enfant mâle mis au monde » dans cet énoncé est insuffisant car :",
+          "type": "true_false",
+          "prompt": "Dans « Cet enfant de mon ami est un véritable fils pour moi », le mot « fils » désigne l’enfant biologique de celui qui parle.",
           "options": [
-            "Le mot est mal orthographié",
-            "L’émetteur désigne l’enfant de son ami et vise un enfant aimable, gentil et serviable",
-            "La phrase est trop courte",
-            "Le dictionnaire est interdit"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le sens implicite, pour l’émetteur, est affectif et relationnel, pas biologique."
+          "explanation": "Faux : c’est l’enfant d’un ami. « Fils » prend un sens implicite : un enfant aimable, gentil et serviable, aimé comme un fils."
         },
         {
           "id": "premiere_a1_francais_pl_l08_implicite_p02_q5",
-          "type": "mcq",
-          "prompt": "Dans la phrase « Cet enfant de mon ami est un véritable fils pour moi », comment l’enfant est-il qualifié implicitement ?",
+          "type": "fill_words",
+          "prompt": "Dans « Cet enfant de mon ami est un véritable fils pour moi », l’enfant est implicitement ___, gentil et serviable.",
           "options": [
-            "Distrait et bruyant",
-            "Aimable, plein d’amour filial, gentil, serviable",
-            "Inconnu de l’émetteur",
-            "Fils biologique de l’émetteur"
+            "aimable",
+            "distrait",
+            "bruyant"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "C’est la signification implicite donnée par la leçon pour le mot « fils »."
         },
         {
@@ -543,15 +527,14 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
           "paragraphText": "• Implicite rhétorique ou stylistique : le mot ou l’expression relève d’une figure de style ou de rhétorique.\nLe sens implicite naît alors du travail de la figure.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l08_implicite_p03_q1",
-            "type": "mcq",
-            "prompt": "L’implicite est dit rhétorique ou stylistique quand :",
+            "type": "fill_words",
+            "prompt": "L’implicite est dit rhétorique quand le mot relève d’une ___ de style.",
             "options": [
-              "Il dépend d’un accord grammatical",
-              "Le mot ou l’expression relève d’une figure de style ou de rhétorique",
-              "Il porte sur l’heure",
-              "Il figure dans le titre"
+              "figure",
+              "faute",
+              "règle"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Définition du deuxième type d’implicite de la leçon."
           }
         },
@@ -564,16 +547,15 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
           "paragraphText": "Propriété : la figure fait passer le mot de son sens explicite à une valeur symbolique.\n« Aile » ne désigne plus seulement l’organe du vol : elle devient symbole.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l08_implicite_p03_q2",
-            "type": "mcq",
-            "prompt": "Dans le vers de Victor Hugo « Dans ce bagne terrestre où ne s’ouvre aucune aile », comment le mot « aile » passe-t-il du sens explicite au sens implicite ?",
+            "type": "fill_words",
+            "prompt": "Dans « Dans ce bagne terrestre où ne s’ouvre aucune aile » (Hugo), le mot « aile » symbolise la ___.",
             "options": [
-              "De l’aile organe du vol à l’aile symbole de la liberté et de l’élévation",
-              "De l’aile à l’oiseau domestique",
-              "Du vers à la prose",
-              "Du passé au présent"
+              "liberté",
+              "vitesse",
+              "prison"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La leçon oppose exactement ces deux lectures du mot « aile »."
+            "explanation": "Dans un « bagne », on est enfermé : l’aile, organe du vol, devient le symbole de la liberté et de l’élévation."
           }
         },
         {
@@ -627,16 +609,14 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
           "paragraphText": "Exemple : dans « Le dormeur du val » de Rimbaud, un soldat est décrit couché dans l’herbe : « il dort », « il fait un somme », « Il dort dans le soleil ». Ce champ lexical relève, en sens explicite, du sommeil.\nSa signification implicite est la mort : le dernier vers révèle « deux trous rouges au côté droit ».",
           "exercise": {
             "id": "premiere_a1_francais_pl_l08_implicite_p03_q5",
-            "type": "mcq",
-            "prompt": "Dans « Le dormeur du val » de Rimbaud, un soldat est décrit avec les mots « il dort », « il fait un somme », « Il dort dans le soleil », avant que le dernier vers ne révèle « deux trous rouges au côté droit ». La signification implicite de ce champ lexical du sommeil est :",
+            "type": "true_false",
+            "prompt": "Dans « Le dormeur du Val », le champ lexical du sommeil (« il dort », « il fait un somme ») signifie implicitement la mort, révélée au dernier vers par « deux trous rouges au côté droit ».",
             "options": [
-              "La fatigue après une marche",
-              "La mort",
-              "Le repos mérité du soldat",
-              "La nuit qui tombe"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Sens explicite : le sommeil ; signification implicite : la mort, que confirment les « deux trous rouges » du dernier vers."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le sommeil est une image de la mort ; le dernier vers révèle que le soldat a été tué."
           }
         },
         {
@@ -675,29 +655,27 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_francais_pl_l08_implicite_p03_q1",
-          "type": "mcq",
-          "prompt": "L’implicite est dit rhétorique ou stylistique quand :",
+          "type": "fill_words",
+          "prompt": "L’implicite est dit rhétorique quand le mot relève d’une ___ de style.",
           "options": [
-            "Il dépend d’un accord grammatical",
-            "Le mot ou l’expression relève d’une figure de style ou de rhétorique",
-            "Il porte sur l’heure",
-            "Il figure dans le titre"
+            "figure",
+            "faute",
+            "règle"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Définition du deuxième type d’implicite de la leçon."
         },
         {
           "id": "premiere_a1_francais_pl_l08_implicite_p03_q2",
-          "type": "mcq",
-          "prompt": "Dans le vers de Victor Hugo « Dans ce bagne terrestre où ne s’ouvre aucune aile », comment le mot « aile » passe-t-il du sens explicite au sens implicite ?",
+          "type": "fill_words",
+          "prompt": "Dans « Dans ce bagne terrestre où ne s’ouvre aucune aile » (Hugo), le mot « aile » symbolise la ___.",
           "options": [
-            "De l’aile organe du vol à l’aile symbole de la liberté et de l’élévation",
-            "De l’aile à l’oiseau domestique",
-            "Du vers à la prose",
-            "Du passé au présent"
+            "liberté",
+            "vitesse",
+            "prison"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La leçon oppose exactement ces deux lectures du mot « aile »."
+          "explanation": "Dans un « bagne », on est enfermé : l’aile, organe du vol, devient le symbole de la liberté et de l’élévation."
         },
         {
           "id": "premiere_a1_francais_pl_l08_implicite_p03_q3",
@@ -727,16 +705,14 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_pl_l08_implicite_p03_q5",
-          "type": "mcq",
-          "prompt": "Dans « Le dormeur du val » de Rimbaud, un soldat est décrit avec les mots « il dort », « il fait un somme », « Il dort dans le soleil », avant que le dernier vers ne révèle « deux trous rouges au côté droit ». La signification implicite de ce champ lexical du sommeil est :",
+          "type": "true_false",
+          "prompt": "Dans « Le dormeur du Val », le champ lexical du sommeil (« il dort », « il fait un somme ») signifie implicitement la mort, révélée au dernier vers par « deux trous rouges au côté droit ».",
           "options": [
-            "La fatigue après une marche",
-            "La mort",
-            "Le repos mérité du soldat",
-            "La nuit qui tombe"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Sens explicite : le sommeil ; signification implicite : la mort, que confirment les « deux trous rouges » du dernier vers."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le sommeil est une image de la mort ; le dernier vers révèle que le soldat a été tué."
         },
         {
           "id": "premiere_a1_francais_pl_l08_implicite_p03_relier",
@@ -792,15 +768,14 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
           "paragraphText": "• Implicite grammatical : implication, conséquence implicite, d’une règle grammaticale.\nL’information n’est pas énoncée ; elle est portée par la forme grammaticale elle-même.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l08_implicite_p04_q1",
-            "type": "mcq",
-            "prompt": "L’implicite grammatical est :",
+            "type": "fill_words",
+            "prompt": "L’implicite ___ est l’implication d’une règle de grammaire dans une forme de la phrase.",
             "options": [
-              "Un jeu de mots de l’auteur",
-              "L’implication d’une règle grammaticale dans une forme de la phrase",
-              "Un sous-entendu horaire",
-              "Une figure de style"
+              "grammatical",
+              "lexical",
+              "rhétorique"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Troisième type d’implicite de la leçon : celui de la règle grammaticale."
           }
         },
@@ -834,16 +809,14 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
           "paragraphText": "Méthode : comparer la phrase où le complément suit le verbe et celle où il le précède.\nLa différence de forme du participe — rencontré, rencontrée — rend la règle visible.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l08_implicite_p04_q3",
-            "type": "mcq",
-            "prompt": "Compare « J’ai rencontré cette femme hier » et « Cette femme, je l’ai rencontrée hier ». Que fait apparaître cette comparaison ?",
+            "type": "true_false",
+            "prompt": "Dans « J’ai rencontré cette femme hier », le participe passé « rencontré » s’accorde avec « cette femme ».",
             "options": [
-              "Deux temps différents",
-              "La différence d’accord du participe passé selon la place du complément d’objet direct",
-              "Deux auteurs différents",
-              "Un dialogue"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Seule la place du complément change, et avec elle l’accord du participe."
+            "explanation": "Faux : le complément d’objet direct est placé après le verbe, donc pas d’accord. L’accord se fait dans « Cette femme, je l’ai rencontrée hier »."
           }
         },
         {
@@ -855,15 +828,14 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
           "paragraphText": "Piège : expliquer l’e de « rencontrée » par le sujet « je ».\nAvec l’auxiliaire avoir, l’accord se fait avec le complément d’objet direct placé avant, pas avec le sujet.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l08_implicite_p04_q4",
-            "type": "mcq",
-            "prompt": "Dans « Cette femme, je l’ai rencontrée hier », le participe s’accorde avec :",
+            "type": "fill_words",
+            "prompt": "Dans « Cette femme, je l’ai rencontrée hier », le participe passé s’accorde avec le complément d’objet direct placé ___ le verbe.",
             "options": [
-              "Le sujet je",
-              "Le complément d’objet direct « cette femme », placé avant",
-              "Le mot hier",
-              "L’auxiliaire ai"
+              "avant",
+              "après",
+              "loin de"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "L’accord porte sur le complément d’objet direct antéposé : « cette femme », féminin singulier."
           }
         },
@@ -924,15 +896,14 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_francais_pl_l08_implicite_p04_q1",
-          "type": "mcq",
-          "prompt": "L’implicite grammatical est :",
+          "type": "fill_words",
+          "prompt": "L’implicite ___ est l’implication d’une règle de grammaire dans une forme de la phrase.",
           "options": [
-            "Un jeu de mots de l’auteur",
-            "L’implication d’une règle grammaticale dans une forme de la phrase",
-            "Un sous-entendu horaire",
-            "Une figure de style"
+            "grammatical",
+            "lexical",
+            "rhétorique"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Troisième type d’implicite de la leçon : celui de la règle grammaticale."
         },
         {
@@ -950,28 +921,25 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_pl_l08_implicite_p04_q3",
-          "type": "mcq",
-          "prompt": "Compare « J’ai rencontré cette femme hier » et « Cette femme, je l’ai rencontrée hier ». Que fait apparaître cette comparaison ?",
+          "type": "true_false",
+          "prompt": "Dans « J’ai rencontré cette femme hier », le participe passé « rencontré » s’accorde avec « cette femme ».",
           "options": [
-            "Deux temps différents",
-            "La différence d’accord du participe passé selon la place du complément d’objet direct",
-            "Deux auteurs différents",
-            "Un dialogue"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Seule la place du complément change, et avec elle l’accord du participe."
+          "explanation": "Faux : le complément d’objet direct est placé après le verbe, donc pas d’accord. L’accord se fait dans « Cette femme, je l’ai rencontrée hier »."
         },
         {
           "id": "premiere_a1_francais_pl_l08_implicite_p04_q4",
-          "type": "mcq",
-          "prompt": "Dans « Cette femme, je l’ai rencontrée hier », le participe s’accorde avec :",
+          "type": "fill_words",
+          "prompt": "Dans « Cette femme, je l’ai rencontrée hier », le participe passé s’accorde avec le complément d’objet direct placé ___ le verbe.",
           "options": [
-            "Le sujet je",
-            "Le complément d’objet direct « cette femme », placé avant",
-            "Le mot hier",
-            "L’auxiliaire ai"
+            "avant",
+            "après",
+            "loin de"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "L’accord porte sur le complément d’objet direct antéposé : « cette femme », féminin singulier."
         },
         {
@@ -1041,15 +1009,14 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
           "paragraphText": "• Sous-entendu : énoncé dont le sens doit être déduit à partir du contexte de son expression afin d’être compris.\nHors contexte, son sens reste indécis.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l08_implicite_p05_q1",
-            "type": "mcq",
-            "prompt": "Le sens d’un sous-entendu se déduit :",
+            "type": "fill_words",
+            "prompt": "Le sens d’un sous-entendu se déduit du ___ de son expression.",
             "options": [
-              "Du dictionnaire seul",
-              "Du contexte de son expression",
-              "Du nombre de mots",
-              "De la biographie de l’auteur"
+              "contexte",
+              "dictionnaire",
+              "titre"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Définition de la leçon : le contexte est la clé du sous-entendu."
           }
         },
@@ -1104,16 +1071,14 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
           "paragraphText": "Piège : traiter un sous-entendu comme une vérité inscrite dans l’énoncé.\nLa leçon le précise : le sous-entendu peut être contesté, discuté — l’interlocuteur peut répondre qu’il n’a jamais dit cela.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l08_implicite_p05_q4",
-            "type": "mcq",
-            "prompt": "Selon la leçon, le sous-entendu a pour trait distinctif de pouvoir être :",
+            "type": "true_false",
+            "prompt": "Un sous-entendu peut être contesté, discuté.",
             "options": [
-              "Toujours prouvé par la grammaire",
-              "Contesté, discuté",
-              "Écrit en gras",
-              "Traduit mot à mot"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Contestabilité du sous-entendu : c’est le point de contraste avec le présupposé."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : son sens dépend du contexte ; celui qui parle peut nier l’avoir voulu dire."
           }
         },
         {
@@ -1125,15 +1090,14 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
           "paragraphText": "Exemple : des invités regardent l’horloge et l’hôte dit « Il est huit heures ».\nDans ce contexte de fin de visite, le sous-entendu retenu par la leçon peut être : c’est le moment de partir.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l08_implicite_p05_q5",
-            "type": "mcq",
-            "prompt": "Dans un contexte de fin de visite, « Il est huit heures » sous-entend plutôt :",
+            "type": "fill_words",
+            "prompt": "À la fin d’une visite, « Il est huit heures » sous-entend plutôt : c’est le moment de ___.",
             "options": [
-              "Tu es en avance",
-              "La séance peut commencer",
-              "C’est le moment de partir",
-              "Tu dois relire ton cours"
+              "partir",
+              "commencer",
+              "réviser"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Même énoncé, autre contexte, autre sous-entendu : ici, le signal du départ."
           }
         },
@@ -1173,15 +1137,14 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_francais_pl_l08_implicite_p05_q1",
-          "type": "mcq",
-          "prompt": "Le sens d’un sous-entendu se déduit :",
+          "type": "fill_words",
+          "prompt": "Le sens d’un sous-entendu se déduit du ___ de son expression.",
           "options": [
-            "Du dictionnaire seul",
-            "Du contexte de son expression",
-            "Du nombre de mots",
-            "De la biographie de l’auteur"
+            "contexte",
+            "dictionnaire",
+            "titre"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Définition de la leçon : le contexte est la clé du sous-entendu."
         },
         {
@@ -1212,28 +1175,25 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_pl_l08_implicite_p05_q4",
-          "type": "mcq",
-          "prompt": "Selon la leçon, le sous-entendu a pour trait distinctif de pouvoir être :",
+          "type": "true_false",
+          "prompt": "Un sous-entendu peut être contesté, discuté.",
           "options": [
-            "Toujours prouvé par la grammaire",
-            "Contesté, discuté",
-            "Écrit en gras",
-            "Traduit mot à mot"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Contestabilité du sous-entendu : c’est le point de contraste avec le présupposé."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : son sens dépend du contexte ; celui qui parle peut nier l’avoir voulu dire."
         },
         {
           "id": "premiere_a1_francais_pl_l08_implicite_p05_q5",
-          "type": "mcq",
-          "prompt": "Dans un contexte de fin de visite, « Il est huit heures » sous-entend plutôt :",
+          "type": "fill_words",
+          "prompt": "À la fin d’une visite, « Il est huit heures » sous-entend plutôt : c’est le moment de ___.",
           "options": [
-            "Tu es en avance",
-            "La séance peut commencer",
-            "C’est le moment de partir",
-            "Tu dois relire ton cours"
+            "partir",
+            "commencer",
+            "réviser"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Même énoncé, autre contexte, autre sous-entendu : ici, le signal du départ."
         },
         {
@@ -1311,15 +1271,14 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
           "paragraphText": "Propriété : certains mots installent le présupposé, comme « à présent ».\n« Cette classe est calme à présent » suppose un état antérieur différent : la classe bavardait.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l08_implicite_p06_q2",
-            "type": "mcq",
-            "prompt": "Dans l’énoncé « Cette classe est calme à présent », que présuppose l’expression « à présent » au sujet de la classe ?",
+            "type": "fill_words",
+            "prompt": "« Cette classe est calme à présent » présuppose qu’avant, la classe ___.",
             "options": [
-              "A toujours été calme",
-              "Bavardait avant et a arrêté de bavarder",
-              "Va changer de salle",
-              "Est en vacances"
+              "bavardait",
+              "dormait",
+              "travaillait"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Le calme présent n’a de sens que par contraste avec le bavardage antérieur présupposé."
           }
         },
@@ -1332,15 +1291,14 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
           "paragraphText": "Méthode : demander quel fait passé doit être vrai pour que l’énoncé présent ait un sens.\nPour « Mon frère est revenu de voyage », le fait nécessaire est le départ antérieur du frère.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l08_implicite_p06_q3",
-            "type": "mcq",
-            "prompt": "« Mon frère est revenu de voyage » présuppose nécessairement que :",
+            "type": "fill_words",
+            "prompt": "« Mon frère est revenu de voyage » présuppose que mon frère était ___ en voyage auparavant.",
             "options": [
-              "Mon frère aime voyager",
-              "Mon frère était parti en voyage auparavant",
-              "Mon frère voyagera encore",
-              "Mon frère est rentré en voiture"
+              "parti",
+              "invité",
+              "perdu"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "On ne peut revenir que d’un départ antérieur : c’est le fait présupposé par l’énoncé."
           }
         },
@@ -1353,16 +1311,14 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
           "paragraphText": "Piège : confondre les deux formes d’implicite sur le point de la contestation.\nLe sous-entendu peut être contesté, discuté ; le présupposé, lui, ne souffre d’aucune contestation possible.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l08_implicite_p06_q4",
-            "type": "mcq",
-            "prompt": "Selon la leçon, le présupposé se distingue du sous-entendu car :",
+            "type": "true_false",
+            "prompt": "Comme le sous-entendu, le présupposé peut facilement être contesté.",
             "options": [
-              "Il est toujours plus long",
-              "Il ne souffre d’aucune contestation possible",
-              "Il dépend entièrement du contexte",
-              "Il ne concerne que les poèmes"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est le contraste final de la leçon entre les deux formes d’implicite."
+            "explanation": "Faux : le présupposé est inscrit dans l’énoncé lui-même ; il ne souffre aucune contestation. C’est le sous-entendu qui peut être discuté."
           }
         },
         {
@@ -1435,42 +1391,38 @@ export const FR_1ERE_PL_L08_IMPLICITE: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_pl_l08_implicite_p06_q2",
-          "type": "mcq",
-          "prompt": "Dans l’énoncé « Cette classe est calme à présent », que présuppose l’expression « à présent » au sujet de la classe ?",
+          "type": "fill_words",
+          "prompt": "« Cette classe est calme à présent » présuppose qu’avant, la classe ___.",
           "options": [
-            "A toujours été calme",
-            "Bavardait avant et a arrêté de bavarder",
-            "Va changer de salle",
-            "Est en vacances"
+            "bavardait",
+            "dormait",
+            "travaillait"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Le calme présent n’a de sens que par contraste avec le bavardage antérieur présupposé."
         },
         {
           "id": "premiere_a1_francais_pl_l08_implicite_p06_q3",
-          "type": "mcq",
-          "prompt": "« Mon frère est revenu de voyage » présuppose nécessairement que :",
+          "type": "fill_words",
+          "prompt": "« Mon frère est revenu de voyage » présuppose que mon frère était ___ en voyage auparavant.",
           "options": [
-            "Mon frère aime voyager",
-            "Mon frère était parti en voyage auparavant",
-            "Mon frère voyagera encore",
-            "Mon frère est rentré en voiture"
+            "parti",
+            "invité",
+            "perdu"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "On ne peut revenir que d’un départ antérieur : c’est le fait présupposé par l’énoncé."
         },
         {
           "id": "premiere_a1_francais_pl_l08_implicite_p06_q4",
-          "type": "mcq",
-          "prompt": "Selon la leçon, le présupposé se distingue du sous-entendu car :",
+          "type": "true_false",
+          "prompt": "Comme le sous-entendu, le présupposé peut facilement être contesté.",
           "options": [
-            "Il est toujours plus long",
-            "Il ne souffre d’aucune contestation possible",
-            "Il dépend entièrement du contexte",
-            "Il ne concerne que les poèmes"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est le contraste final de la leçon entre les deux formes d’implicite."
+          "explanation": "Faux : le présupposé est inscrit dans l’énoncé lui-même ; il ne souffre aucune contestation. C’est le sous-entendu qui peut être discuté."
         },
         {
           "id": "premiere_a1_francais_pl_l08_implicite_p06_q5",

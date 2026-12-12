@@ -24,7 +24,6 @@ import {
   Mic,
   HelpCircle,
   Gamepad2,
-  Volume2,
   X
 } from 'lucide-react';
 import type { TutorContext } from '../../services/tutorApi';
@@ -391,8 +390,10 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   const isActiveRecall = pacingMethod === 'active_recall_spaced' || pacingMethod === 'active_recall' || pacingMethod === 'spaced_repetition';
   // Pomodoro : la séance dure le temps prévu au planning (25 min de VRAI travail), puis 5 min de pause.
   // Time Blocking : même principe sur un long bloc d'une seule matière (75 min), puis 15 min de pause.
-  const isPomodoro = pacingMethod === 'pomodoro';
-  const isTimeBlocking = pacingMethod === 'time_blocking' || pacingMethod === 'deep_work';
+  // V2 (mini-leçon de la carte, focusPointId) : le rythme Pomodoro / Time Blocking est tenu par le chrono
+  // de l'appli sur PLUSIEURS mini-leçons (studyChrono.setWorkRhythm), pas par un minuteur dans la leçon
+  const isPomodoro = pacingMethod === 'pomodoro' && !focusPointId;
+  const isTimeBlocking = (pacingMethod === 'time_blocking' || pacingMethod === 'deep_work') && !focusPointId;
   // Pomodoro (2026-12-01) : une séance de 75 min = 25 travail + 5 pause + 25 + 5 + 15 (vraies pauses en cours de
   // séance) ; avant, 75 min d'affilée puis une seule pause à la fin.
   const pomo = isPomodoro ? pomodoroPlan(durationMinutes || 25) : null;
@@ -594,9 +595,15 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
         if (bookmark) saveResumeBookmark(userId, stemSubjectId, gradeLevel, res.subCategory, null);
       }
       if (focused) {
-        // Mini-leçon choisie sur la carte : directement la leçon, la révision espacée reste dans l'EDT
+        // Mini-leçon choisie sur la carte : directement la leçon (pas de révision du jour mélangée au parcours)
         setWarmupItems([]);
         setWarmupIndex(0);
+        if (isTwoMinutes) {
+          // Méthode « 2 minutes » choisie dans l'EDT : on se lance tout de suite, sans écran d'accueil
+          kickDoneRef.current = false;
+          startLearningAt(0, res.payload.itemsToReview[0]?.point, false);
+          return;
+        }
         setPhase('intro');
         setExerciseIndex(0);
         setSelectedOptionIndex(null);
@@ -768,6 +775,9 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   }, [phase, activeStepIndex, pointExercises, warmupItem]);
 
   const isMatchExercise = activeExercise?.type === 'match' && (activeExercise.pairs?.length ?? 0) >= 2;
+  // Phrase à compléter (mots proposés) et Vrai / Faux : mêmes réponses qu'un QCM, autre présentation
+  const isFillWords = activeExercise?.type === 'fill_words' && activeExercise.prompt.includes('___') && (activeExercise.options?.length ?? 0) >= 2;
+  const isTrueFalse = activeExercise?.type === 'true_false' && activeExercise.options?.length === 2;
 
   // Portion du cours progressif associée à l'étape active
   const activeCourseSlice: ProgressiveCourseSlice | null = useMemo(() => {
@@ -2232,7 +2242,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
         <OralStoryCard
           key={`story-${currentPoint.id}`}
           story={storySpec}
-          finishLabel="J'ai écouté l'histoire · Passer aux questions"
+          finishLabel="J'ai lu l'histoire · Passer aux questions"
           onFinishStory={() => {
             markStoryHeard(userId, currentPoint.id);
             setPhase('learning');
@@ -2368,8 +2378,8 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                 }}
                 className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-amber-300/80 dark:border-amber-400/35 bg-amber-50/90 dark:bg-amber-950/30 text-amber-900 dark:text-amber-200 text-xs font-extrabold hover:bg-amber-100 dark:hover:bg-amber-950/50 cursor-pointer"
               >
-                <Volume2 className="w-3.5 h-3.5" />
-                <span>Réécouter l’histoire</span>
+                <BookOpen className="w-3.5 h-3.5" />
+                <span>Relire l’histoire</span>
               </button>
             </div>
           )}
@@ -2511,9 +2521,97 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                 />
               </div>
               <div className="flex-1 min-w-0 px-4 py-3.5 rounded-[18px] rounded-bl-[4px] bg-white dark:bg-slate-900 border border-slate-200 dark:border-white/10 text-[15px] leading-relaxed font-semibold text-slate-900 dark:text-white">
-                <MathRenderer text={activeExercise.prompt} />
+                {isFillWords
+                  ? 'Complète la phrase avec le bon mot.'
+                  : isTrueFalse
+                    ? <><span className="block text-[12px] font-extrabold uppercase tracking-wider text-violet-700 dark:text-violet-300">Vrai ou faux ?</span><MathRenderer text={activeExercise.prompt} /></>
+                    : <MathRenderer text={activeExercise.prompt} />}
               </div>
             </div>
+
+            {/* Phrase à compléter : le mot choisi se place dans le trou ; les mots proposés en étiquettes */}
+            {isFillWords && (() => {
+              const [before, ...rest] = activeExercise.prompt.split('___');
+              const after = rest.join('___');
+              const picked = selectedOptionIndex !== null ? activeExercise.options![selectedOptionIndex] : null;
+              const slotTone = !picked
+                ? 'border-dashed border-slate-300 dark:border-white/25 text-transparent'
+                : isAnswerChecked
+                  ? (isAnswerCorrect ? 'border-emerald-500 bg-emerald-50 text-emerald-800 dark:bg-emerald-400/15 dark:text-emerald-200' : 'border-orange-400 bg-orange-50 text-orange-800 dark:bg-orange-400/15 dark:text-orange-200 line-through')
+                  : 'border-sky-400 bg-sky-50 text-sky-800 dark:bg-sky-400/15 dark:text-sky-200';
+              return (
+                <div className="space-y-4">
+                  <div className="rounded-2xl border border-slate-200 bg-white px-4 py-4 text-[16.5px] font-semibold leading-[2.1] text-slate-900 dark:border-white/10 dark:bg-slate-900 dark:text-white">
+                    <MathRenderer text={before} />
+                    <span className={`mx-1 inline-flex min-w-[96px] items-center justify-center rounded-xl border-2 px-2.5 py-0.5 align-middle text-[15px] font-extrabold leading-snug ${slotTone}`}>
+                      {picked ? <MathRenderer text={picked} /> : '·'}
+                    </span>
+                    <MathRenderer text={after} />
+                  </div>
+                  <div role="radiogroup" aria-label="Mots proposés" className="flex flex-wrap justify-center gap-2.5">
+                    {activeExercise.options!.map((opt, oIdx) => {
+                      const isSelected = selectedOptionIndex === oIdx;
+                      const isRight = isAnswerChecked && oIdx === activeExercise.correctAnswerIndex;
+                      const tone = isRight
+                        ? 'border-emerald-500 bg-emerald-50 text-emerald-900 shadow-[0_3px_0_#047857] dark:bg-emerald-400/15 dark:text-emerald-100'
+                        : isSelected
+                          ? 'border-slate-200 bg-slate-100 text-slate-400 shadow-none dark:border-white/10 dark:bg-slate-800 dark:text-slate-500'
+                          : 'border-slate-200 bg-white text-slate-900 shadow-[0_3px_0_rgba(15,23,42,0.1)] hover:border-sky-300 dark:border-white/15 dark:bg-slate-900 dark:text-white';
+                      return (
+                        <button
+                          key={oIdx}
+                          type="button"
+                          role="radio"
+                          aria-checked={isSelected}
+                          disabled={isAnswerChecked}
+                          onClick={() => handleSelectOption(oIdx)}
+                          className={`rounded-xl border-2 px-4 py-2.5 text-[15px] font-bold transition-all cursor-pointer disabled:cursor-default select-none touch-manipulation active:translate-y-[2px] ${tone} ${isRight ? 'konan-tile-pop' : ''}`}
+                        >
+                          <MathRenderer text={opt} />
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+              );
+            })()}
+
+            {/* Vrai / Faux : deux gros boutons côte à côte */}
+            {isTrueFalse && (
+              <div role="radiogroup" aria-label="Vrai ou faux" className="grid grid-cols-2 gap-3">
+                {activeExercise.options!.map((opt, oIdx) => {
+                  const isSelected = selectedOptionIndex === oIdx;
+                  const isRight = isAnswerChecked && oIdx === activeExercise.correctAnswerIndex;
+                  const isWrongPick = isAnswerChecked && isSelected && !isAnswerCorrect;
+                  const isTrue = /^vrai/i.test(opt);
+                  const tone = isRight
+                    ? 'border-emerald-500 bg-emerald-50 text-emerald-900 shadow-[0_4px_0_#047857] dark:bg-emerald-400/15 dark:text-emerald-100'
+                    : isWrongPick
+                      ? 'border-orange-400 bg-orange-50 text-orange-900 shadow-[0_4px_0_#C2410C] dark:bg-orange-400/15 dark:text-orange-100'
+                      : isAnswerChecked
+                        ? 'border-slate-200 bg-white text-slate-400 opacity-60 dark:border-white/10 dark:bg-slate-900'
+                        : isSelected
+                          ? 'border-sky-400 bg-sky-50 text-sky-900 shadow-[0_4px_0_#0369A1] dark:bg-sky-400/15 dark:text-sky-100'
+                          : 'border-slate-200 bg-white text-slate-900 shadow-[0_4px_0_rgba(15,23,42,0.1)] hover:border-sky-300 dark:border-white/15 dark:bg-slate-900 dark:text-white';
+                  return (
+                    <button
+                      key={oIdx}
+                      type="button"
+                      role="radio"
+                      aria-checked={isSelected}
+                      disabled={isAnswerChecked}
+                      onClick={() => handleSelectOption(oIdx)}
+                      className={`flex flex-col items-center justify-center gap-1.5 rounded-2xl border-2 py-5 text-[17px] font-black transition-all cursor-pointer disabled:cursor-default select-none touch-manipulation active:translate-y-[2px] ${tone} ${isRight ? 'konan-tile-pop' : isWrongPick ? 'konan-tile-nudge' : ''}`}
+                    >
+                      <span className={`flex h-10 w-10 items-center justify-center rounded-full text-[22px] ${isTrue ? 'bg-emerald-100 text-emerald-700 dark:bg-emerald-400/20 dark:text-emerald-300' : 'bg-rose-100 text-rose-700 dark:bg-rose-400/20 dark:text-rose-300'}`} aria-hidden="true">
+                        {isTrue ? '✓' : '✗'}
+                      </span>
+                      {opt}
+                    </button>
+                  );
+                })}
+              </div>
+            )}
 
             {/* Support visuel de la question si présent */}
             {activeExercise.visualSchema && (
@@ -2533,7 +2631,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
             )}
 
             {/* Réponses : grosses tuiles à relief */}
-            {!isMatchExercise && activeExercise.options && activeExercise.options.length > 0 && (
+            {!isMatchExercise && !isFillWords && !isTrueFalse && activeExercise.options && activeExercise.options.length > 0 && (
               <div role="radiogroup" aria-label="Réponses" className="grid gap-2.5">
                 {activeExercise.options.map((opt, oIdx) => {
                   const isSelected = selectedOptionIndex === oIdx;
@@ -2589,7 +2687,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                 }`}
               >
                 {selectedOptionIndex === null
-                  ? 'Choisis une réponse'
+                  ? (isFillWords ? 'Choisis un mot' : 'Choisis une réponse')
                   : (phase === 'learning' && activeStepIndex === totalSteps - 1)
                     ? 'Vérifier · Dernière étape'
                     : 'Vérifier'}

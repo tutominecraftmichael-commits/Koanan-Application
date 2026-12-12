@@ -41,16 +41,14 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
           "paragraphText": "• Villosité intestinale : structure de la paroi de l’intestin contenant des vaisseaux sanguins et un chylifère central, recouverte de cellules épithéliales.\nL’observation distingue l’artériole, la veinule et le chylifère central.",
           "exercise": {
             "id": "premiere_d_svt_l12_absorption_nutriments_p01_q1",
-            "type": "mcq",
-            "prompt": "Dans une villosité intestinale, on observe :",
+            "type": "true_false",
+            "prompt": "Une villosité intestinale contient des vaisseaux sanguins et un chylifère central, sous une couche de cellules épithéliales.",
             "options": [
-              "Des vaisseaux sanguins et un chylifère central, sous une couche de cellules épithéliales",
-              "Uniquement des vaisseaux sanguins",
-              "Uniquement un chylifère central",
-              "Des glandes digestives uniquement"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Une villosité contient une artériole et une veinule (vaisseaux sanguins) et un chylifère central (vaisseau lymphatique)."
+            "explanation": "Vrai : les nutriments traversent l’épithélium, puis passent dans ces vaisseaux."
           }
         },
         {
@@ -125,16 +123,15 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
           "paragraphText": "La paroi de l’intestin présente un grand nombre de villosités et de microvillosités.\nElle constitue ainsi une surface d’échanges très étendue entre le chyle intestinal et le sang.",
           "exercise": {
             "id": "premiere_d_svt_l12_absorption_nutriments_p01_q5",
-            "type": "mcq",
-            "prompt": "Les villosités et microvillosités de la paroi intestinale constituent :",
+            "type": "fill_words",
+            "prompt": "Les villosités et microvillosités forment une surface d’échanges très ___ entre le chyle et le sang.",
             "options": [
-              "Une barrière totalement imperméable",
-              "Une surface de stockage des aliments",
-              "Une surface d’échanges très étendue entre le chyle et le sang",
-              "Une zone sans vaisseaux"
+              "étendue",
+              "réduite",
+              "imperméable"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "C’est la conclusion tirée dans l’interprétation de la partie II de la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "En multipliant les replis, villosités et microvillosités augmentent énormément la surface d’échanges, ce qui facilite l’absorption."
           }
         },
         {
@@ -146,16 +143,15 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
           "paragraphText": "Piège : la villosité contient deux types de vaisseaux, et le chylifère central n’est pas un vaisseau sanguin.\nC’est le vaisseau lymphatique de la villosité, entouré par les capillaires sanguins.",
           "exercise": {
             "id": "premiere_d_svt_l12_absorption_nutriments_p01_q6",
-            "type": "mcq",
-            "prompt": "Le chylifère central de la villosité est :",
+            "type": "fill_words",
+            "prompt": "Le chylifère central de la villosité est un vaisseau ___.",
             "options": [
-              "Un vaisseau lymphatique",
-              "Une artériole",
-              "Une veinule",
-              "Une cellule épithéliale"
+              "lymphatique",
+              "sanguin",
+              "nerveux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La leçon distingue les vaisseaux sanguins, artériole et veinule, et le chylifère central, voie lymphatique."
+            "explanation": "Le chylifère central est un vaisseau lymphatique ; autour de lui, la villosité contient aussi des capillaires sanguins."
           }
         },
         {
@@ -194,16 +190,14 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_svt_l12_absorption_nutriments_p01_q1",
-          "type": "mcq",
-          "prompt": "Dans une villosité intestinale, on observe :",
+          "type": "true_false",
+          "prompt": "Une villosité intestinale contient des vaisseaux sanguins et un chylifère central, sous une couche de cellules épithéliales.",
           "options": [
-            "Des vaisseaux sanguins et un chylifère central, sous une couche de cellules épithéliales",
-            "Uniquement des vaisseaux sanguins",
-            "Uniquement un chylifère central",
-            "Des glandes digestives uniquement"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Une villosité contient une artériole et une veinule (vaisseaux sanguins) et un chylifère central (vaisseau lymphatique)."
+          "explanation": "Vrai : les nutriments traversent l’épithélium, puis passent dans ces vaisseaux."
         },
         {
           "id": "premiere_d_svt_l12_absorption_nutriments_p01_q2",
@@ -246,29 +240,27 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l12_absorption_nutriments_p01_q5",
-          "type": "mcq",
-          "prompt": "Les villosités et microvillosités de la paroi intestinale constituent :",
+          "type": "fill_words",
+          "prompt": "Les villosités et microvillosités forment une surface d’échanges très ___ entre le chyle et le sang.",
           "options": [
-            "Une barrière totalement imperméable",
-            "Une surface de stockage des aliments",
-            "Une surface d’échanges très étendue entre le chyle et le sang",
-            "Une zone sans vaisseaux"
+            "étendue",
+            "réduite",
+            "imperméable"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "C’est la conclusion tirée dans l’interprétation de la partie II de la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "En multipliant les replis, villosités et microvillosités augmentent énormément la surface d’échanges, ce qui facilite l’absorption."
         },
         {
           "id": "premiere_d_svt_l12_absorption_nutriments_p01_q6",
-          "type": "mcq",
-          "prompt": "Le chylifère central de la villosité est :",
+          "type": "fill_words",
+          "prompt": "Le chylifère central de la villosité est un vaisseau ___.",
           "options": [
-            "Un vaisseau lymphatique",
-            "Une artériole",
-            "Une veinule",
-            "Une cellule épithéliale"
+            "lymphatique",
+            "sanguin",
+            "nerveux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La leçon distingue les vaisseaux sanguins, artériole et veinule, et le chylifère central, voie lymphatique."
+          "explanation": "Le chylifère central est un vaisseau lymphatique ; autour de lui, la villosité contient aussi des capillaires sanguins."
         },
         {
           "id": "premiere_d_svt_l12_absorption_nutriments_p01_relier",
@@ -365,16 +357,15 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
           "paragraphText": "Les vitamines hydrosolubles, solubles dans l’eau, passent dans les capillaires sanguins.\nLes vitamines liposolubles, solubles dans les graisses, passent dans le chylifère central avec les produits des lipides.",
           "exercise": {
             "id": "premiere_d_svt_l12_absorption_nutriments_p02_q3",
-            "type": "mcq",
-            "prompt": "Les vitamines liposolubles empruntent :",
+            "type": "fill_words",
+            "prompt": "Les vitamines liposolubles empruntent la voie ___.",
             "options": [
-              "La voie sanguine",
-              "La voie lymphatique",
-              "Aucune voie d’absorption",
-              "La voie sanguine puis la lymphe obligatoirement"
+              "lymphatique",
+              "sanguine",
+              "nerveuse"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon associe les vitamines liposolubles au chylifère central."
+            "correctAnswerIndex": 0,
+            "explanation": "Les acides gras, le glycérol et les vitamines liposolubles passent dans le chylifère central : c’est la voie lymphatique."
           }
         },
         {
@@ -386,16 +377,15 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
           "paragraphText": "Les oses sont les sucres simples issus de la digestion, comme le glucose.\nLe glucose est reçu par les capillaires sanguins : il suit donc la voie sanguine.",
           "exercise": {
             "id": "premiere_d_svt_l12_absorption_nutriments_p02_q4",
-            "type": "mcq",
-            "prompt": "Le glucose absorbé au niveau de l’intestin suit :",
+            "type": "fill_words",
+            "prompt": "Le glucose absorbé au niveau de l’intestin suit la voie ___.",
             "options": [
-              "La voie lymphatique",
-              "Le chylifère central",
-              "Aucune voie, il reste dans le chyle",
-              "La voie sanguine"
+              "sanguine",
+              "lymphatique",
+              "nerveuse"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le glucose fait partie des nutriments reçus par les capillaires sanguins."
+            "correctAnswerIndex": 0,
+            "explanation": "Le glucose, l’eau, les sels minéraux, les acides aminés et les vitamines hydrosolubles passent dans les capillaires sanguins."
           }
         },
         {
@@ -407,16 +397,14 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
           "paragraphText": "Les acides gras proviennent de la digestion des lipides, comme le glycérol.\nComme lui, ils passent dans le chylifère central et empruntent la voie lymphatique.",
           "exercise": {
             "id": "premiere_d_svt_l12_absorption_nutriments_p02_q5",
-            "type": "mcq",
-            "prompt": "Les acides gras issus de la digestion des lipides passent dans :",
+            "type": "true_false",
+            "prompt": "Les acides gras issus de la digestion des lipides passent directement dans les capillaires sanguins.",
             "options": [
-              "Le chylifère central",
-              "Les capillaires sanguins directement",
-              "L’artériole uniquement",
-              "Les cellules épithéliales sans en sortir"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "C’est la voie des acides gras donnée dans l’interprétation de la partie I."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : ils passent dans le chylifère central, par la voie lymphatique."
           }
         },
         {
@@ -502,42 +490,38 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l12_absorption_nutriments_p02_q3",
-          "type": "mcq",
-          "prompt": "Les vitamines liposolubles empruntent :",
+          "type": "fill_words",
+          "prompt": "Les vitamines liposolubles empruntent la voie ___.",
           "options": [
-            "La voie sanguine",
-            "La voie lymphatique",
-            "Aucune voie d’absorption",
-            "La voie sanguine puis la lymphe obligatoirement"
+            "lymphatique",
+            "sanguine",
+            "nerveuse"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon associe les vitamines liposolubles au chylifère central."
+          "correctAnswerIndex": 0,
+          "explanation": "Les acides gras, le glycérol et les vitamines liposolubles passent dans le chylifère central : c’est la voie lymphatique."
         },
         {
           "id": "premiere_d_svt_l12_absorption_nutriments_p02_q4",
-          "type": "mcq",
-          "prompt": "Le glucose absorbé au niveau de l’intestin suit :",
+          "type": "fill_words",
+          "prompt": "Le glucose absorbé au niveau de l’intestin suit la voie ___.",
           "options": [
-            "La voie lymphatique",
-            "Le chylifère central",
-            "Aucune voie, il reste dans le chyle",
-            "La voie sanguine"
+            "sanguine",
+            "lymphatique",
+            "nerveuse"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le glucose fait partie des nutriments reçus par les capillaires sanguins."
+          "correctAnswerIndex": 0,
+          "explanation": "Le glucose, l’eau, les sels minéraux, les acides aminés et les vitamines hydrosolubles passent dans les capillaires sanguins."
         },
         {
           "id": "premiere_d_svt_l12_absorption_nutriments_p02_q5",
-          "type": "mcq",
-          "prompt": "Les acides gras issus de la digestion des lipides passent dans :",
+          "type": "true_false",
+          "prompt": "Les acides gras issus de la digestion des lipides passent directement dans les capillaires sanguins.",
           "options": [
-            "Le chylifère central",
-            "Les capillaires sanguins directement",
-            "L’artériole uniquement",
-            "Les cellules épithéliales sans en sortir"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "C’est la voie des acides gras donnée dans l’interprétation de la partie I."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : ils passent dans le chylifère central, par la voie lymphatique."
         },
         {
           "id": "premiere_d_svt_l12_absorption_nutriments_p02_q6",
@@ -648,16 +632,14 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
           "paragraphText": "Le fructose se déplace du bain vers la solution interne et de la solution interne vers le bain avec la même vitesse.\nCette égalité des vitesses caractérise un comportement de membrane perméable ordinaire.",
           "exercise": {
             "id": "premiere_d_svt_l12_absorption_nutriments_p03_q3",
-            "type": "mcq",
-            "prompt": "La vitesse de passage du fructose à travers la paroi est :",
+            "type": "true_false",
+            "prompt": "La vitesse de passage du fructose à travers la paroi intestinale est la même dans les deux sens.",
             "options": [
-              "Vingt fois plus rapide dans un sens",
-              "La même dans les deux sens",
-              "Nulle dans un sens",
-              "Variable selon l’oxygène présent"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les mesures donnent la même vitesse de 44 unités dans les deux sens pour le fructose."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c’est le signe d’un transport passif ; pour le fructose, la paroi se comporte comme une membrane perméable."
           }
         },
         {
@@ -669,16 +651,15 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
           "paragraphText": "• Dialyse : passage d’une substance à travers une membrane perméable, du compartiment le plus concentré vers le moins concentré.\nC’est un transport passif, comme l’osmose citée dans la conclusion de la partie II.",
           "exercise": {
             "id": "premiere_d_svt_l12_absorption_nutriments_p03_q4",
-            "type": "mcq",
-            "prompt": "Le fructose traverse la paroi intestinale par :",
+            "type": "fill_words",
+            "prompt": "Le fructose traverse la paroi intestinale par ___, un transport passif.",
             "options": [
-              "Transport actif",
-              "Phagocytose",
-              "Sécrétion biliaire",
-              "Dialyse, qui est un transport passif"
+              "dialyse",
+              "phagocytose",
+              "sécrétion"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "C’est l’interprétation donnée pour le passage du fructose."
+            "correctAnswerIndex": 0,
+            "explanation": "Le fructose passe du milieu le plus concentré vers le moins concentré, à la même vitesse dans les deux sens : c’est une dialyse, un transport passif."
           }
         },
         {
@@ -711,16 +692,15 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
           "paragraphText": "Piège : un transport passif laisse bien passer la substance, mais sans consommation d’énergie et dans le sens des concentrations.\nLes transports passifs se font par osmose et par dialyse, et non par évaporation.",
           "exercise": {
             "id": "premiere_d_svt_l12_absorption_nutriments_p03_q6",
-            "type": "mcq",
-            "prompt": "Le transport passif des nutriments se fait par :",
+            "type": "fill_words",
+            "prompt": "Le transport passif des nutriments se fait par osmose et par ___.",
             "options": [
-              "Osmose et dialyse",
-              "Évaporation uniquement",
-              "Transport actif déguisé",
-              "Mastication"
+              "dialyse",
+              "mastication",
+              "évaporation"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Osmose et dialyse sont des transports passifs : ils suivent le sens des concentrations sans dépense d’énergie."
+            "explanation": "L’osmose concerne l’eau ; la dialyse concerne les substances dissoutes, comme le fructose."
           }
         },
         {
@@ -785,29 +765,26 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l12_absorption_nutriments_p03_q3",
-          "type": "mcq",
-          "prompt": "La vitesse de passage du fructose à travers la paroi est :",
+          "type": "true_false",
+          "prompt": "La vitesse de passage du fructose à travers la paroi intestinale est la même dans les deux sens.",
           "options": [
-            "Vingt fois plus rapide dans un sens",
-            "La même dans les deux sens",
-            "Nulle dans un sens",
-            "Variable selon l’oxygène présent"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les mesures donnent la même vitesse de 44 unités dans les deux sens pour le fructose."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c’est le signe d’un transport passif ; pour le fructose, la paroi se comporte comme une membrane perméable."
         },
         {
           "id": "premiere_d_svt_l12_absorption_nutriments_p03_q4",
-          "type": "mcq",
-          "prompt": "Le fructose traverse la paroi intestinale par :",
+          "type": "fill_words",
+          "prompt": "Le fructose traverse la paroi intestinale par ___, un transport passif.",
           "options": [
-            "Transport actif",
-            "Phagocytose",
-            "Sécrétion biliaire",
-            "Dialyse, qui est un transport passif"
+            "dialyse",
+            "phagocytose",
+            "sécrétion"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "C’est l’interprétation donnée pour le passage du fructose."
+          "correctAnswerIndex": 0,
+          "explanation": "Le fructose passe du milieu le plus concentré vers le moins concentré, à la même vitesse dans les deux sens : c’est une dialyse, un transport passif."
         },
         {
           "id": "premiere_d_svt_l12_absorption_nutriments_p03_q5",
@@ -824,16 +801,15 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l12_absorption_nutriments_p03_q6",
-          "type": "mcq",
-          "prompt": "Le transport passif des nutriments se fait par :",
+          "type": "fill_words",
+          "prompt": "Le transport passif des nutriments se fait par osmose et par ___.",
           "options": [
-            "Osmose et dialyse",
-            "Évaporation uniquement",
-            "Transport actif déguisé",
-            "Mastication"
+            "dialyse",
+            "mastication",
+            "évaporation"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Osmose et dialyse sont des transports passifs : ils suivent le sens des concentrations sans dépense d’énergie."
+          "explanation": "L’osmose concerne l’eau ; la dialyse concerne les substances dissoutes, comme le fructose."
         },
         {
           "id": "premiere_d_svt_l12_absorption_nutriments_p03_relier",
@@ -931,16 +907,14 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
           "paragraphText": "Piège : appliquer au glucose le même mécanisme qu’au fructose donne une prédiction contredite par les vitesses mesurées.\nLa leçon conclut que la seule dialyse ne suffit pas à expliquer le passage du glucose.",
           "exercise": {
             "id": "premiere_d_svt_l12_absorption_nutriments_p04_q3",
-            "type": "mcq",
-            "prompt": "Pour expliquer le passage du glucose, la seule dialyse :",
+            "type": "true_false",
+            "prompt": "La seule dialyse suffit à expliquer le passage du glucose à travers la paroi intestinale.",
             "options": [
-              "Suffit largement",
-              "Ne suffit pas",
-              "Est remplacée par l’osmose de l’eau uniquement",
-              "Est interdite par la paroi"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est la conclusion du raisonnement comparant glucose et fructose."
+            "explanation": "Faux : le glucose passe vingt fois plus vite dans un sens que dans l’autre ; c’est un transport actif, qui consomme de l’énergie."
           }
         },
         {
@@ -973,16 +947,15 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
           "paragraphText": "• Transport actif : passage d’une substance à travers une membrane grâce à des protéines transporteuses, en consommant de l’énergie.\nPour le glucose, cette énergie est produite grâce à la consommation d’oxygène par les cellules de la paroi intestinale.",
           "exercise": {
             "id": "premiere_d_svt_l12_absorption_nutriments_p04_q5",
-            "type": "mcq",
-            "prompt": "Le transport actif du glucose nécessite :",
+            "type": "fill_words",
+            "prompt": "Le transport actif du glucose nécessite la consommation de ___, pour produire l’énergie indispensable.",
             "options": [
-              "La consommation d’oxygène pour produire l’énergie indispensable",
-              "Aucune énergie",
-              "La présence d’azote à la place de l’oxygène",
-              "La destruction des protéines de la paroi"
+              "dioxygène",
+              "diazote",
+              "fructose"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est la définition dégagée de l’interprétation de l’expérience 2."
+            "explanation": "Sous azote, sans dioxygène, les concentrations de glucose restent identiques des deux côtés : le transport actif a besoin de l’énergie produite grâce au dioxygène."
           }
         },
         {
@@ -994,16 +967,15 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
           "paragraphText": "Les cellules de la paroi interne de l’intestin possèdent des protéines qui transportent les molécules de glucose.\nElles les font passer de l’intérieur de l’intestin vers l’extérieur, c’est-à-dire vers le milieu intérieur.",
           "exercise": {
             "id": "premiere_d_svt_l12_absorption_nutriments_p04_q6",
-            "type": "mcq",
-            "prompt": "Le transport du glucose de l’intérieur de l’intestin vers l’extérieur est assuré par :",
+            "type": "fill_words",
+            "prompt": "Le passage du glucose à travers la paroi intestinale est assuré par des protéines ___ des cellules de la paroi.",
             "options": [
-              "Les sels biliaires",
-              "Le chylifère central seul",
-              "Des protéines transporteuses des cellules de la paroi",
-              "La simple évaporation de l’eau"
+              "transporteuses",
+              "digestives",
+              "musculaires"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "C’est la conclusion de l’interprétation : des protéines transportent le glucose à travers la paroi."
+            "correctAnswerIndex": 0,
+            "explanation": "Des protéines transporteuses de la membrane des cellules de la paroi font passer le glucose, en utilisant de l’énergie."
           }
         },
         {
@@ -1068,16 +1040,14 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l12_absorption_nutriments_p04_q3",
-          "type": "mcq",
-          "prompt": "Pour expliquer le passage du glucose, la seule dialyse :",
+          "type": "true_false",
+          "prompt": "La seule dialyse suffit à expliquer le passage du glucose à travers la paroi intestinale.",
           "options": [
-            "Suffit largement",
-            "Ne suffit pas",
-            "Est remplacée par l’osmose de l’eau uniquement",
-            "Est interdite par la paroi"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est la conclusion du raisonnement comparant glucose et fructose."
+          "explanation": "Faux : le glucose passe vingt fois plus vite dans un sens que dans l’autre ; c’est un transport actif, qui consomme de l’énergie."
         },
         {
           "id": "premiere_d_svt_l12_absorption_nutriments_p04_q4",
@@ -1094,29 +1064,27 @@ export const SVT_1ERE_D_L12_ABSORPTION: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l12_absorption_nutriments_p04_q5",
-          "type": "mcq",
-          "prompt": "Le transport actif du glucose nécessite :",
+          "type": "fill_words",
+          "prompt": "Le transport actif du glucose nécessite la consommation de ___, pour produire l’énergie indispensable.",
           "options": [
-            "La consommation d’oxygène pour produire l’énergie indispensable",
-            "Aucune énergie",
-            "La présence d’azote à la place de l’oxygène",
-            "La destruction des protéines de la paroi"
+            "dioxygène",
+            "diazote",
+            "fructose"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est la définition dégagée de l’interprétation de l’expérience 2."
+          "explanation": "Sous azote, sans dioxygène, les concentrations de glucose restent identiques des deux côtés : le transport actif a besoin de l’énergie produite grâce au dioxygène."
         },
         {
           "id": "premiere_d_svt_l12_absorption_nutriments_p04_q6",
-          "type": "mcq",
-          "prompt": "Le transport du glucose de l’intérieur de l’intestin vers l’extérieur est assuré par :",
+          "type": "fill_words",
+          "prompt": "Le passage du glucose à travers la paroi intestinale est assuré par des protéines ___ des cellules de la paroi.",
           "options": [
-            "Les sels biliaires",
-            "Le chylifère central seul",
-            "Des protéines transporteuses des cellules de la paroi",
-            "La simple évaporation de l’eau"
+            "transporteuses",
+            "digestives",
+            "musculaires"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "C’est la conclusion de l’interprétation : des protéines transportent le glucose à travers la paroi."
+          "correctAnswerIndex": 0,
+          "explanation": "Des protéines transporteuses de la membrane des cellules de la paroi font passer le glucose, en utilisant de l’énergie."
         },
         {
           "id": "premiere_d_svt_l12_absorption_nutriments_p04_relier",

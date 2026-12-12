@@ -44,15 +44,15 @@ export const HIST_2DE_L01_HISTOIRE_FORMATION_CITOYEN: CurriculumChapter = {
           "paragraphText": "Le mot « histoire » vient du grec « historia », qui signifie « enquête, recherche ».",
           "exercise": {
             "id": "seconde_a_hg_histoire_l01_histoire_formation_citoyen_p01_q1",
-            "type": "mcq",
-            "prompt": "Que signifie le mot grec « historia » ?",
+            "type": "fill_words",
+            "prompt": "Le mot grec « historia » signifie enquête, ___.",
             "options": [
-              "Récit inventé, légende",
-              "Terre, description",
-              "Enquête, recherche",
-              "Souvenir, mémoire"
+              "recherche",
+              "légende",
+              "mémoire",
+              "description"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "« Historia » = enquête, recherche : l'historien enquête sur le passé."
           }
         },
@@ -65,16 +65,14 @@ export const HIST_2DE_L01_HISTOIRE_FORMATION_CITOYEN: CurriculumChapter = {
           "paragraphText": "Vers 444 avant J.-C., le Grec Hérodote enquêtait sur les grandes actions humaines pour qu'elles ne tombent pas dans l'oubli.\nIl est l'un des plus anciens historiens.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l01_histoire_formation_citoyen_p01_q2",
-            "type": "mcq",
-            "prompt": "Quel Grec est l'un des plus anciens historiens, vers 444 avant J.-C. ?",
+            "type": "true_false",
+            "prompt": "Le Grec Hérodote est l'un des plus anciens historiens, vers 444 avant J.-C.",
             "options": [
-              "Hérodote",
-              "Aristote",
-              "Thalès",
-              "Pythagore"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Hérodote, surnommé le « père de l'histoire », enquêtait pour éviter l'oubli des grandes actions."
+            "explanation": "Vrai : Hérodote enquêtait pour que les grandes actions du passé ne tombent pas dans l'oubli."
           }
         },
         {
@@ -149,15 +147,15 @@ export const HIST_2DE_L01_HISTOIRE_FORMATION_CITOYEN: CurriculumChapter = {
           "paragraphText": "La citoyenneté est le fait, pour un individu, d'être membre d'un État auquel il est rattaché.\nLe citoyen a des droits et des devoirs envers cet État.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l01_histoire_formation_citoyen_p01_q6",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que la citoyenneté ?",
+            "type": "fill_words",
+            "prompt": "La ___ est le fait d'être membre d'un État auquel on est rattaché.",
             "options": [
-              "Le fait d'habiter dans une grande ville",
-              "Le fait de connaître l'histoire de son village",
-              "Le fait d'avoir voyagé dans plusieurs pays",
-              "Le fait d'être membre d'un État auquel on est rattaché"
+              "citoyenneté",
+              "généalogie",
+              "tradition",
+              "légende"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Être citoyen, c'est être membre d'un État, avec des droits et des devoirs."
           }
         },
@@ -186,29 +184,27 @@ export const HIST_2DE_L01_HISTOIRE_FORMATION_CITOYEN: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_hg_histoire_l01_histoire_formation_citoyen_p01_q1",
-          "type": "mcq",
-          "prompt": "Que signifie le mot grec « historia » ?",
+          "type": "fill_words",
+          "prompt": "Le mot grec « historia » signifie enquête, ___.",
           "options": [
-            "Récit inventé, légende",
-            "Terre, description",
-            "Enquête, recherche",
-            "Souvenir, mémoire"
+            "recherche",
+            "légende",
+            "mémoire",
+            "description"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "« Historia » = enquête, recherche : l'historien enquête sur le passé."
         },
         {
           "id": "seconde_a_hg_histoire_l01_histoire_formation_citoyen_p01_q2",
-          "type": "mcq",
-          "prompt": "Quel Grec est l'un des plus anciens historiens, vers 444 avant J.-C. ?",
+          "type": "true_false",
+          "prompt": "Le Grec Hérodote est l'un des plus anciens historiens, vers 444 avant J.-C.",
           "options": [
-            "Hérodote",
-            "Aristote",
-            "Thalès",
-            "Pythagore"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Hérodote, surnommé le « père de l'histoire », enquêtait pour éviter l'oubli des grandes actions."
+          "explanation": "Vrai : Hérodote enquêtait pour que les grandes actions du passé ne tombent pas dans l'oubli."
         },
         {
           "id": "seconde_a_hg_histoire_l01_histoire_formation_citoyen_p01_q3",
@@ -251,15 +247,15 @@ export const HIST_2DE_L01_HISTOIRE_FORMATION_CITOYEN: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_l01_histoire_formation_citoyen_p01_q6",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que la citoyenneté ?",
+          "type": "fill_words",
+          "prompt": "La ___ est le fait d'être membre d'un État auquel on est rattaché.",
           "options": [
-            "Le fait d'habiter dans une grande ville",
-            "Le fait de connaître l'histoire de son village",
-            "Le fait d'avoir voyagé dans plusieurs pays",
-            "Le fait d'être membre d'un État auquel on est rattaché"
+            "citoyenneté",
+            "généalogie",
+            "tradition",
+            "légende"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Être citoyen, c'est être membre d'un État, avec des droits et des devoirs."
         },
         {
@@ -305,16 +301,14 @@ export const HIST_2DE_L01_HISTOIRE_FORMATION_CITOYEN: CurriculumChapter = {
           "paragraphText": "L'histoire étudie les faits et les événements qui ont marqué la vie des êtres et des sociétés humaines.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l01_histoire_formation_citoyen_p02_q1",
-            "type": "mcq",
-            "prompt": "Quel est l'objet de l'histoire ?",
+            "type": "true_false",
+            "prompt": "L'objet de l'histoire, ce sont les phénomènes naturels comme le climat et le relief.",
             "options": [
-              "Les phénomènes naturels comme le climat et le relief",
-              "Le fonctionnement du corps humain",
-              "Les faits et événements qui ont marqué la vie des sociétés humaines",
-              "Les mouvements des planètes"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L'historien étudie le passé humain à travers ses faits et événements."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : l'histoire étudie les faits et événements qui ont marqué la vie des sociétés humaines."
           }
         },
         {
@@ -368,15 +362,15 @@ export const HIST_2DE_L01_HISTOIRE_FORMATION_CITOYEN: CurriculumChapter = {
           "paragraphText": "Tous les peuples ont une histoire, même ceux qui n'ont pas connu tôt l'écriture.\nL'Afrique a une riche histoire, reconstituée grâce aux traditions orales, à l'archéologie et aux écrits.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l01_histoire_formation_citoyen_p02_q4",
-            "type": "mcq",
-            "prompt": "« L'Afrique est sans histoire parce que les écrits y sont rares. » Cette affirmation est :",
+            "type": "fill_words",
+            "prompt": "L'histoire de l'Afrique se reconstitue aussi avec les traditions ___ et l'archéologie.",
             "options": [
-              "Vraie, car il n'y a pas d'histoire sans écriture",
-              "Fausse, car l'histoire de l'Afrique se reconstitue aussi avec les traditions orales et l'archéologie",
-              "Vraie, car les Africains n'ont jamais raconté leur passé",
-              "Fausse, car l'Afrique possède plus d'écrits que tous les autres continents"
+              "orales",
+              "imprimées",
+              "étrangères",
+              "numériques"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Tout peuple a un passé ; l'historien utilise toutes les sources disponibles."
           }
         },
@@ -389,13 +383,13 @@ export const HIST_2DE_L01_HISTOIRE_FORMATION_CITOYEN: CurriculumChapter = {
           "paragraphText": "L'histoire permet de situer les événements dans le temps.\nExemple : la proclamation de l'indépendance de la Côte d'Ivoire, le 7 août 1960.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l01_histoire_formation_citoyen_p02_q5",
-            "type": "mcq",
-            "prompt": "À quelle date l'indépendance de la Côte d'Ivoire a-t-elle été proclamée ?",
+            "type": "fill_words",
+            "prompt": "L'indépendance de la Côte d'Ivoire a été proclamée le 7 août ___.",
             "options": [
-              "Le 7 août 1960",
-              "Le 7 décembre 1960",
-              "Le 25 mai 1963",
-              "Le 28 mai 1975"
+              "1960",
+              "1963",
+              "1975",
+              "1944"
             ],
             "correctAnswerIndex": 0,
             "explanation": "La Côte d'Ivoire a proclamé son indépendance le 7 août 1960."
@@ -447,16 +441,14 @@ export const HIST_2DE_L01_HISTOIRE_FORMATION_CITOYEN: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_hg_histoire_l01_histoire_formation_citoyen_p02_q1",
-          "type": "mcq",
-          "prompt": "Quel est l'objet de l'histoire ?",
+          "type": "true_false",
+          "prompt": "L'objet de l'histoire, ce sont les phénomènes naturels comme le climat et le relief.",
           "options": [
-            "Les phénomènes naturels comme le climat et le relief",
-            "Le fonctionnement du corps humain",
-            "Les faits et événements qui ont marqué la vie des sociétés humaines",
-            "Les mouvements des planètes"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L'historien étudie le passé humain à travers ses faits et événements."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : l'histoire étudie les faits et événements qui ont marqué la vie des sociétés humaines."
         },
         {
           "id": "seconde_a_hg_histoire_l01_histoire_formation_citoyen_p02_q2",
@@ -486,26 +478,26 @@ export const HIST_2DE_L01_HISTOIRE_FORMATION_CITOYEN: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_l01_histoire_formation_citoyen_p02_q4",
-          "type": "mcq",
-          "prompt": "« L'Afrique est sans histoire parce que les écrits y sont rares. » Cette affirmation est :",
+          "type": "fill_words",
+          "prompt": "L'histoire de l'Afrique se reconstitue aussi avec les traditions ___ et l'archéologie.",
           "options": [
-            "Vraie, car il n'y a pas d'histoire sans écriture",
-            "Fausse, car l'histoire de l'Afrique se reconstitue aussi avec les traditions orales et l'archéologie",
-            "Vraie, car les Africains n'ont jamais raconté leur passé",
-            "Fausse, car l'Afrique possède plus d'écrits que tous les autres continents"
+            "orales",
+            "imprimées",
+            "étrangères",
+            "numériques"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Tout peuple a un passé ; l'historien utilise toutes les sources disponibles."
         },
         {
           "id": "seconde_a_hg_histoire_l01_histoire_formation_citoyen_p02_q5",
-          "type": "mcq",
-          "prompt": "À quelle date l'indépendance de la Côte d'Ivoire a-t-elle été proclamée ?",
+          "type": "fill_words",
+          "prompt": "L'indépendance de la Côte d'Ivoire a été proclamée le 7 août ___.",
           "options": [
-            "Le 7 août 1960",
-            "Le 7 décembre 1960",
-            "Le 25 mai 1963",
-            "Le 28 mai 1975"
+            "1960",
+            "1963",
+            "1975",
+            "1944"
           ],
           "correctAnswerIndex": 0,
           "explanation": "La Côte d'Ivoire a proclamé son indépendance le 7 août 1960."
@@ -587,15 +579,15 @@ export const HIST_2DE_L01_HISTOIRE_FORMATION_CITOYEN: CurriculumChapter = {
           "paragraphText": "Selon l'historien burkinabè Joseph Ki-Zerbo (1978), l'histoire « crée un capital spirituel qui constituera une source multiforme et permanente d'inspiration ».",
           "exercise": {
             "id": "seconde_a_hg_histoire_l01_histoire_formation_citoyen_p03_q2",
-            "type": "mcq",
-            "prompt": "Selon Joseph Ki-Zerbo, que crée l'histoire ?",
+            "type": "fill_words",
+            "prompt": "Selon Joseph Ki-Zerbo, l'histoire crée un capital ___, source permanente d'inspiration.",
             "options": [
-              "Des biens de consommation vendus sur les marchés",
-              "Des frontières définitives entre les États",
-              "Des machines pour l'industrie",
-              "Un capital spirituel, source permanente d'inspiration"
+              "spirituel",
+              "financier",
+              "militaire",
+              "agricole"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "L'histoire ne produit pas de biens matériels, mais un capital spirituel qui inspire les peuples."
           }
         },
@@ -629,15 +621,15 @@ export const HIST_2DE_L01_HISTOIRE_FORMATION_CITOYEN: CurriculumChapter = {
           "paragraphText": "L'histoire peut conscientiser les peuples sur leur propre valeur et leur spécificité.\nExemple : la Négritude, mouvement qui revalorise les cultures noires, enseigné dans les écoles africaines.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l01_histoire_formation_citoyen_p03_q4",
-            "type": "mcq",
-            "prompt": "Quel mouvement a utilisé l'histoire pour revaloriser les cultures noires ?",
+            "type": "fill_words",
+            "prompt": "La ___ est un mouvement qui a utilisé l'histoire pour revaloriser les cultures noires.",
             "options": [
-              "Le nazisme",
-              "La révolution industrielle",
-              "La Renaissance européenne",
-              "La Négritude"
+              "Négritude",
+              "Renaissance",
+              "Réforme",
+              "colonisation"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "La Négritude a revalorisé l'histoire et les cultures des peuples noirs."
           }
         },
@@ -650,16 +642,14 @@ export const HIST_2DE_L01_HISTOIRE_FORMATION_CITOYEN: CurriculumChapter = {
           "paragraphText": "L'histoire peut aussi devenir une arme de propagande qui exacerbe le nationalisme.\nExemple : l'Allemagne nazie a manipulé l'histoire, ce qui a contribué à plonger le monde dans la Seconde Guerre mondiale.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l01_histoire_formation_citoyen_p03_q5",
-            "type": "mcq",
-            "prompt": "Quel régime a manipulé l'histoire pour exacerber le nationalisme et préparer la guerre ?",
+            "type": "true_false",
+            "prompt": "L'Allemagne nazie a manipulé l'histoire pour exacerber le nationalisme et préparer la guerre.",
             "options": [
-              "L'Allemagne nazie",
-              "Le Japon de l'ère Meiji",
-              "La Côte d'Ivoire indépendante",
-              "La Grèce d'Hérodote"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le régime nazi a déformé l'histoire à des fins de propagande."
+            "explanation": "Vrai : c'est un exemple d'histoire manipulée, utilisée comme arme de propagande."
           }
         },
         {
@@ -721,15 +711,15 @@ export const HIST_2DE_L01_HISTOIRE_FORMATION_CITOYEN: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_l01_histoire_formation_citoyen_p03_q2",
-          "type": "mcq",
-          "prompt": "Selon Joseph Ki-Zerbo, que crée l'histoire ?",
+          "type": "fill_words",
+          "prompt": "Selon Joseph Ki-Zerbo, l'histoire crée un capital ___, source permanente d'inspiration.",
           "options": [
-            "Des biens de consommation vendus sur les marchés",
-            "Des frontières définitives entre les États",
-            "Des machines pour l'industrie",
-            "Un capital spirituel, source permanente d'inspiration"
+            "spirituel",
+            "financier",
+            "militaire",
+            "agricole"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "L'histoire ne produit pas de biens matériels, mais un capital spirituel qui inspire les peuples."
         },
         {
@@ -747,29 +737,27 @@ export const HIST_2DE_L01_HISTOIRE_FORMATION_CITOYEN: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_l01_histoire_formation_citoyen_p03_q4",
-          "type": "mcq",
-          "prompt": "Quel mouvement a utilisé l'histoire pour revaloriser les cultures noires ?",
+          "type": "fill_words",
+          "prompt": "La ___ est un mouvement qui a utilisé l'histoire pour revaloriser les cultures noires.",
           "options": [
-            "Le nazisme",
-            "La révolution industrielle",
-            "La Renaissance européenne",
-            "La Négritude"
+            "Négritude",
+            "Renaissance",
+            "Réforme",
+            "colonisation"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "La Négritude a revalorisé l'histoire et les cultures des peuples noirs."
         },
         {
           "id": "seconde_a_hg_histoire_l01_histoire_formation_citoyen_p03_q5",
-          "type": "mcq",
-          "prompt": "Quel régime a manipulé l'histoire pour exacerber le nationalisme et préparer la guerre ?",
+          "type": "true_false",
+          "prompt": "L'Allemagne nazie a manipulé l'histoire pour exacerber le nationalisme et préparer la guerre.",
           "options": [
-            "L'Allemagne nazie",
-            "Le Japon de l'ère Meiji",
-            "La Côte d'Ivoire indépendante",
-            "La Grèce d'Hérodote"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le régime nazi a déformé l'histoire à des fins de propagande."
+          "explanation": "Vrai : c'est un exemple d'histoire manipulée, utilisée comme arme de propagande."
         },
         {
           "id": "seconde_a_hg_histoire_l01_histoire_formation_citoyen_p03_q6",
@@ -868,16 +856,14 @@ export const HIST_2DE_L01_HISTOIRE_FORMATION_CITOYEN: CurriculumChapter = {
           "paragraphText": "L'impartialité consiste à dire toute la vérité sur le passé sans rien cacher et sans prendre parti.\nLe bon historien est impartial.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l01_histoire_formation_citoyen_p04_q3",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que l'impartialité de l'historien ?",
+            "type": "true_false",
+            "prompt": "L'impartialité de l'historien, c'est raconter seulement les victoires de son propre peuple.",
             "options": [
-              "Raconter seulement les victoires de son propre peuple",
-              "Cacher les faits qui dérangent le pouvoir",
-              "Dire toute la vérité sur le passé sans rien cacher ni prendre parti",
-              "Choisir les faits qui confirment son opinion"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Impartial : ne pas prendre parti, dire toute la vérité."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : être impartial, c'est dire toute la vérité sur le passé, sans rien cacher ni prendre parti."
           }
         },
         {
@@ -889,15 +875,15 @@ export const HIST_2DE_L01_HISTOIRE_FORMATION_CITOYEN: CurriculumChapter = {
           "paragraphText": "En faisant connaître les civilisations et les peuples du passé, l'histoire développe l'esprit de tolérance : le respect des autres et de leurs différences.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l01_histoire_formation_citoyen_p04_q4",
-            "type": "mcq",
-            "prompt": "Laquelle de ces valeurs l'histoire développe-t-elle ?",
+            "type": "fill_words",
+            "prompt": "L'histoire développe des valeurs comme la ___.",
             "options": [
-              "La xénophobie",
-              "Le racisme",
-              "La tolérance",
-              "L'ostracisme"
+              "tolérance",
+              "xénophobie",
+              "haine",
+              "vengeance"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Connaître la diversité des peuples apprend à respecter les différences."
           }
         },
@@ -931,15 +917,15 @@ export const HIST_2DE_L01_HISTOIRE_FORMATION_CITOYEN: CurriculumChapter = {
           "paragraphText": "En formant des citoyens honnêtes, tolérants et solidaires, l'histoire contribue à l'unité nationale.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l01_histoire_formation_citoyen_p04_q6",
-            "type": "mcq",
-            "prompt": "À quoi l'histoire contribue-t-elle au niveau d'un pays ?",
+            "type": "fill_words",
+            "prompt": "Au niveau d'un pays, l'histoire contribue à l'___ nationale.",
             "options": [
-              "À la division des peuples",
-              "À la haine entre les régions",
-              "À l'oubli du passé commun",
-              "À l'unité nationale"
+              "unité",
+              "armée",
+              "économie",
+              "épargne"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Un passé commun connu et partagé renforce l'unité nationale."
           }
         },
@@ -994,28 +980,26 @@ export const HIST_2DE_L01_HISTOIRE_FORMATION_CITOYEN: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_l01_histoire_formation_citoyen_p04_q3",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que l'impartialité de l'historien ?",
+          "type": "true_false",
+          "prompt": "L'impartialité de l'historien, c'est raconter seulement les victoires de son propre peuple.",
           "options": [
-            "Raconter seulement les victoires de son propre peuple",
-            "Cacher les faits qui dérangent le pouvoir",
-            "Dire toute la vérité sur le passé sans rien cacher ni prendre parti",
-            "Choisir les faits qui confirment son opinion"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Impartial : ne pas prendre parti, dire toute la vérité."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : être impartial, c'est dire toute la vérité sur le passé, sans rien cacher ni prendre parti."
         },
         {
           "id": "seconde_a_hg_histoire_l01_histoire_formation_citoyen_p04_q4",
-          "type": "mcq",
-          "prompt": "Laquelle de ces valeurs l'histoire développe-t-elle ?",
+          "type": "fill_words",
+          "prompt": "L'histoire développe des valeurs comme la ___.",
           "options": [
-            "La xénophobie",
-            "Le racisme",
-            "La tolérance",
-            "L'ostracisme"
+            "tolérance",
+            "xénophobie",
+            "haine",
+            "vengeance"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Connaître la diversité des peuples apprend à respecter les différences."
         },
         {
@@ -1033,15 +1017,15 @@ export const HIST_2DE_L01_HISTOIRE_FORMATION_CITOYEN: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_l01_histoire_formation_citoyen_p04_q6",
-          "type": "mcq",
-          "prompt": "À quoi l'histoire contribue-t-elle au niveau d'un pays ?",
+          "type": "fill_words",
+          "prompt": "Au niveau d'un pays, l'histoire contribue à l'___ nationale.",
           "options": [
-            "À la division des peuples",
-            "À la haine entre les régions",
-            "À l'oubli du passé commun",
-            "À l'unité nationale"
+            "unité",
+            "armée",
+            "économie",
+            "épargne"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Un passé commun connu et partagé renforce l'unité nationale."
         },
         {
@@ -1129,13 +1113,13 @@ export const HIST_2DE_L01_HISTOIRE_FORMATION_CITOYEN: CurriculumChapter = {
           "paragraphText": "L'histoire révèle notre identité : elle nous dit d'où nous venons.\nElle fortifie nos racines, aide à comprendre le présent et à envisager l'avenir.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l01_histoire_formation_citoyen_p05_q3",
-            "type": "mcq",
-            "prompt": "En quoi l'histoire révèle-t-elle notre identité ?",
+            "type": "fill_words",
+            "prompt": "L'histoire révèle notre identité : elle nous fait savoir d'où nous venons et fortifie nos ___.",
             "options": [
-              "Elle nous fait savoir d'où nous venons et fortifie nos racines",
-              "Elle nous donne une nouvelle nationalité",
-              "Elle nous fait oublier nos origines",
-              "Elle nous impose de copier les autres peuples"
+              "racines",
+              "muscles",
+              "frontières",
+              "richesses"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Connaître son passé, c'est connaître ses racines et son identité."
@@ -1192,15 +1176,15 @@ export const HIST_2DE_L01_HISTOIRE_FORMATION_CITOYEN: CurriculumChapter = {
           "paragraphText": "On dit que l'histoire est une boussole pour les peuples et la mémoire des collectivités humaines : elle guide les jeunes dans leurs choix d'avenir.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l01_histoire_formation_citoyen_p05_q6",
-            "type": "mcq",
-            "prompt": "« L'histoire est une boussole pour les peuples. » Que signifie cette image ?",
+            "type": "fill_words",
+            "prompt": "« L'histoire est une ___ pour les peuples » : elle les aide à s'orienter et à faire leurs choix d'avenir.",
             "options": [
-              "Elle indique le Nord géographique sur une carte",
-              "Elle permet de voyager sans se perdre en forêt",
-              "Elle aide les peuples à s'orienter et à faire leurs choix d'avenir",
-              "Elle fixe pour toujours le destin des peuples"
+              "boussole",
+              "prison",
+              "chaîne",
+              "montagne"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Comme une boussole oriente le voyageur, l'histoire oriente les peuples."
           }
         },
@@ -1213,16 +1197,14 @@ export const HIST_2DE_L01_HISTOIRE_FORMATION_CITOYEN: CurriculumChapter = {
           "paragraphText": "L'étude de l'histoire au lycée est essentielle à la formation du citoyen.\nNégliger le passé dans la formation des adolescents limite le développement de leurs capacités intellectuelles.",
           "exercise": {
             "id": "seconde_a_hg_histoire_l01_histoire_formation_citoyen_p05_q7",
-            "type": "mcq",
-            "prompt": "« L'étude de l'histoire n'est pas indispensable à la formation du citoyen. » Cette affirmation est :",
+            "type": "true_false",
+            "prompt": "L'étude de l'histoire n'est pas indispensable à la formation du citoyen.",
             "options": [
-              "Vraie, car le citoyen n'a besoin que des mathématiques",
-              "Fausse, car l'histoire forme l'esprit critique, l'identité et les valeurs du citoyen",
-              "Vraie, car le passé n'a aucun lien avec le présent",
-              "Fausse, car l'histoire sert seulement à réussir les examens"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L'histoire est essentielle : elle forme des citoyens éclairés, tolérants et responsables."
+            "explanation": "Faux : l'histoire forme l'esprit critique, l'identité et les valeurs du citoyen."
           }
         }
       ],
@@ -1255,13 +1237,13 @@ export const HIST_2DE_L01_HISTOIRE_FORMATION_CITOYEN: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_l01_histoire_formation_citoyen_p05_q3",
-          "type": "mcq",
-          "prompt": "En quoi l'histoire révèle-t-elle notre identité ?",
+          "type": "fill_words",
+          "prompt": "L'histoire révèle notre identité : elle nous fait savoir d'où nous venons et fortifie nos ___.",
           "options": [
-            "Elle nous fait savoir d'où nous venons et fortifie nos racines",
-            "Elle nous donne une nouvelle nationalité",
-            "Elle nous fait oublier nos origines",
-            "Elle nous impose de copier les autres peuples"
+            "racines",
+            "muscles",
+            "frontières",
+            "richesses"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Connaître son passé, c'est connaître ses racines et son identité."
@@ -1294,29 +1276,27 @@ export const HIST_2DE_L01_HISTOIRE_FORMATION_CITOYEN: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_l01_histoire_formation_citoyen_p05_q6",
-          "type": "mcq",
-          "prompt": "« L'histoire est une boussole pour les peuples. » Que signifie cette image ?",
+          "type": "fill_words",
+          "prompt": "« L'histoire est une ___ pour les peuples » : elle les aide à s'orienter et à faire leurs choix d'avenir.",
           "options": [
-            "Elle indique le Nord géographique sur une carte",
-            "Elle permet de voyager sans se perdre en forêt",
-            "Elle aide les peuples à s'orienter et à faire leurs choix d'avenir",
-            "Elle fixe pour toujours le destin des peuples"
+            "boussole",
+            "prison",
+            "chaîne",
+            "montagne"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Comme une boussole oriente le voyageur, l'histoire oriente les peuples."
         },
         {
           "id": "seconde_a_hg_histoire_l01_histoire_formation_citoyen_p05_q7",
-          "type": "mcq",
-          "prompt": "« L'étude de l'histoire n'est pas indispensable à la formation du citoyen. » Cette affirmation est :",
+          "type": "true_false",
+          "prompt": "L'étude de l'histoire n'est pas indispensable à la formation du citoyen.",
           "options": [
-            "Vraie, car le citoyen n'a besoin que des mathématiques",
-            "Fausse, car l'histoire forme l'esprit critique, l'identité et les valeurs du citoyen",
-            "Vraie, car le passé n'a aucun lien avec le présent",
-            "Fausse, car l'histoire sert seulement à réussir les examens"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L'histoire est essentielle : elle forme des citoyens éclairés, tolérants et responsables."
+          "explanation": "Faux : l'histoire forme l'esprit critique, l'identité et les valeurs du citoyen."
         }
       ]
     }

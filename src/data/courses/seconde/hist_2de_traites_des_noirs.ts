@@ -86,15 +86,15 @@ export const HIST_2DE_T2_L05_TRAITES_DES_NOIRS: CurriculumChapter = {
           "paragraphText": "La traite transsaharienne commence au VIIe siècle et se prolonge jusqu'au début du XXe siècle.\nC'est la plus ancienne et la plus longue des deux traites.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l05_traites_des_noirs_p01_q3",
-            "type": "mcq",
-            "prompt": "À partir de quel siècle la traite transsaharienne se développe-t-elle ?",
+            "type": "fill_words",
+            "prompt": "La traite transsaharienne se développe à partir du ___ siècle.",
             "options": [
-              "Le XVe siècle",
-              "Le XVIIIe siècle",
-              "Le Ier siècle avant J.-C.",
-              "Le VIIe siècle"
+              "VIIe",
+              "XVe",
+              "XVIIIe",
+              "XIXe"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Elle se développe dès le VIIe siècle, bien avant la traite atlantique."
           }
         },
@@ -149,15 +149,15 @@ export const HIST_2DE_T2_L05_TRAITES_DES_NOIRS: CurriculumChapter = {
           "paragraphText": "On appelle négrier :\n• le marchand qui achète et vend des esclaves ;\n• le navire qui les transporte.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l05_traites_des_noirs_p01_q6",
-            "type": "mcq",
-            "prompt": "Que désigne le mot « négrier » ?",
+            "type": "fill_words",
+            "prompt": "Le mot « ___ » désigne le marchand d'esclaves ou son navire.",
             "options": [
-              "Un esclave qui a retrouvé sa liberté",
-              "Un chef africain opposé à la traite",
-              "Un planteur de canne à sucre en Europe",
-              "Le marchand d'esclaves ou son navire"
+              "négrier",
+              "affranchi",
+              "planteur",
+              "comptoir"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Le négrier est le marchand d'esclaves, et par extension son bateau."
           }
         },
@@ -170,16 +170,14 @@ export const HIST_2DE_T2_L05_TRAITES_DES_NOIRS: CurriculumChapter = {
           "paragraphText": "Attention : les deux traites n'ont ni la même route ni la même époque.\n• Transsaharienne : par le désert, vers le nord, dès le VIIe siècle.\n• Atlantique : par la mer, vers l'Amérique, après 1492.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l05_traites_des_noirs_p01_q7",
-            "type": "mcq",
-            "prompt": "Laquelle de ces affirmations est juste ?",
+            "type": "true_false",
+            "prompt": "La traite transsaharienne est plus ancienne que la traite atlantique.",
             "options": [
-              "La traite transsaharienne est plus ancienne que la traite atlantique",
-              "La traite atlantique menait les captifs vers l'Afrique du Nord",
-              "La traite transsaharienne traversait l'océan Atlantique",
-              "Les deux traites commencent toutes les deux en 1492"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La traite transsaharienne commence plusieurs siècles avant la traite atlantique."
+            "explanation": "Vrai : la traite transsaharienne commence au VIIe siècle, la traite atlantique à la fin du XVe siècle."
           }
         }
       ],
@@ -212,15 +210,15 @@ export const HIST_2DE_T2_L05_TRAITES_DES_NOIRS: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l05_traites_des_noirs_p01_q3",
-          "type": "mcq",
-          "prompt": "À partir de quel siècle la traite transsaharienne se développe-t-elle ?",
+          "type": "fill_words",
+          "prompt": "La traite transsaharienne se développe à partir du ___ siècle.",
           "options": [
-            "Le XVe siècle",
-            "Le XVIIIe siècle",
-            "Le Ier siècle avant J.-C.",
-            "Le VIIe siècle"
+            "VIIe",
+            "XVe",
+            "XVIIIe",
+            "XIXe"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Elle se développe dès le VIIe siècle, bien avant la traite atlantique."
         },
         {
@@ -251,29 +249,27 @@ export const HIST_2DE_T2_L05_TRAITES_DES_NOIRS: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l05_traites_des_noirs_p01_q6",
-          "type": "mcq",
-          "prompt": "Que désigne le mot « négrier » ?",
+          "type": "fill_words",
+          "prompt": "Le mot « ___ » désigne le marchand d'esclaves ou son navire.",
           "options": [
-            "Un esclave qui a retrouvé sa liberté",
-            "Un chef africain opposé à la traite",
-            "Un planteur de canne à sucre en Europe",
-            "Le marchand d'esclaves ou son navire"
+            "négrier",
+            "affranchi",
+            "planteur",
+            "comptoir"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Le négrier est le marchand d'esclaves, et par extension son bateau."
         },
         {
           "id": "seconde_a_hg_histoire_t2_l05_traites_des_noirs_p01_q7",
-          "type": "mcq",
-          "prompt": "Laquelle de ces affirmations est juste ?",
+          "type": "true_false",
+          "prompt": "La traite transsaharienne est plus ancienne que la traite atlantique.",
           "options": [
-            "La traite transsaharienne est plus ancienne que la traite atlantique",
-            "La traite atlantique menait les captifs vers l'Afrique du Nord",
-            "La traite transsaharienne traversait l'océan Atlantique",
-            "Les deux traites commencent toutes les deux en 1492"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La traite transsaharienne commence plusieurs siècles avant la traite atlantique."
+          "explanation": "Vrai : la traite transsaharienne commence au VIIe siècle, la traite atlantique à la fin du XVe siècle."
         }
       ]
     },
@@ -304,15 +300,15 @@ export const HIST_2DE_T2_L05_TRAITES_DES_NOIRS: CurriculumChapter = {
           "paragraphText": "Dans le Sahara, des esclaves noirs extrayaient le sel, par exemple à Teghaza.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l05_traites_des_noirs_p02_q1",
-            "type": "mcq",
-            "prompt": "Dans quelles mines travaillaient des esclaves de la traite transsaharienne ?",
+            "type": "fill_words",
+            "prompt": "Des esclaves de la traite transsaharienne travaillaient dans les mines de ___ du Sahara.",
             "options": [
-              "Dans les mines de charbon d'Europe",
-              "Dans les mines d'argent d'Amérique",
-              "Dans les mines de sel du Sahara",
-              "Dans les mines de diamant d'Afrique du Sud"
+              "sel",
+              "charbon",
+              "diamant",
+              "argent"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le sel du Sahara était extrait en partie par des esclaves."
           }
         },
@@ -409,16 +405,14 @@ export const HIST_2DE_T2_L05_TRAITES_DES_NOIRS: CurriculumChapter = {
           "paragraphText": "Les captifs traversaient le désert à pied, avec les caravanes de dromadaires des marchands.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l05_traites_des_noirs_p02_q6",
-            "type": "mcq",
-            "prompt": "Quel moyen de transport utilisait la traite transsaharienne ?",
+            "type": "true_false",
+            "prompt": "La traite transsaharienne utilisait des navires négriers.",
             "options": [
-              "Les caravanes de dromadaires",
-              "Les navires négriers",
-              "Les pirogues sur le fleuve Congo",
-              "Les chariots tirés par des bœufs"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Le dromadaire est l'animal des caravanes du Sahara."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle utilisait des caravanes de dromadaires pour traverser le Sahara."
           }
         },
         {
@@ -430,15 +424,15 @@ export const HIST_2DE_T2_L05_TRAITES_DES_NOIRS: CurriculumChapter = {
           "paragraphText": "La traversée du Sahara est très dure : chaleur, soif, marche forcée.\nBeaucoup de captifs meurent avant d'arriver.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l05_traites_des_noirs_p02_q7",
-            "type": "mcq",
-            "prompt": "Pourquoi beaucoup de captifs mouraient-ils pendant la traite transsaharienne ?",
+            "type": "fill_words",
+            "prompt": "Pendant la traversée du Sahara, beaucoup de captifs mouraient à cause de la chaleur, de la ___ et de la marche forcée.",
             "options": [
-              "À cause des tempêtes sur l'océan Atlantique",
-              "À cause de la chaleur, de la soif et de la marche forcée",
-              "À cause du froid des montagnes d'Europe",
-              "À cause des combats contre les armées européennes"
+              "soif",
+              "neige",
+              "pluie",
+              "mer"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Le désert rendait le voyage très meurtrier."
           }
         }
@@ -446,15 +440,15 @@ export const HIST_2DE_T2_L05_TRAITES_DES_NOIRS: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_hg_histoire_t2_l05_traites_des_noirs_p02_q1",
-          "type": "mcq",
-          "prompt": "Dans quelles mines travaillaient des esclaves de la traite transsaharienne ?",
+          "type": "fill_words",
+          "prompt": "Des esclaves de la traite transsaharienne travaillaient dans les mines de ___ du Sahara.",
           "options": [
-            "Dans les mines de charbon d'Europe",
-            "Dans les mines d'argent d'Amérique",
-            "Dans les mines de sel du Sahara",
-            "Dans les mines de diamant d'Afrique du Sud"
+            "sel",
+            "charbon",
+            "diamant",
+            "argent"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le sel du Sahara était extrait en partie par des esclaves."
         },
         {
@@ -511,28 +505,26 @@ export const HIST_2DE_T2_L05_TRAITES_DES_NOIRS: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l05_traites_des_noirs_p02_q6",
-          "type": "mcq",
-          "prompt": "Quel moyen de transport utilisait la traite transsaharienne ?",
+          "type": "true_false",
+          "prompt": "La traite transsaharienne utilisait des navires négriers.",
           "options": [
-            "Les caravanes de dromadaires",
-            "Les navires négriers",
-            "Les pirogues sur le fleuve Congo",
-            "Les chariots tirés par des bœufs"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Le dromadaire est l'animal des caravanes du Sahara."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle utilisait des caravanes de dromadaires pour traverser le Sahara."
         },
         {
           "id": "seconde_a_hg_histoire_t2_l05_traites_des_noirs_p02_q7",
-          "type": "mcq",
-          "prompt": "Pourquoi beaucoup de captifs mouraient-ils pendant la traite transsaharienne ?",
+          "type": "fill_words",
+          "prompt": "Pendant la traversée du Sahara, beaucoup de captifs mouraient à cause de la chaleur, de la ___ et de la marche forcée.",
           "options": [
-            "À cause des tempêtes sur l'océan Atlantique",
-            "À cause de la chaleur, de la soif et de la marche forcée",
-            "À cause du froid des montagnes d'Europe",
-            "À cause des combats contre les armées européennes"
+            "soif",
+            "neige",
+            "pluie",
+            "mer"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Le désert rendait le voyage très meurtrier."
         }
       ]
@@ -565,15 +557,15 @@ export const HIST_2DE_T2_L05_TRAITES_DES_NOIRS: CurriculumChapter = {
           "paragraphText": "En 1492, Christophe Colomb atteint l'Amérique.\nLes Européens l'appellent le « Nouveau Monde ».",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l05_traites_des_noirs_p03_q1",
-            "type": "mcq",
-            "prompt": "Qui a découvert l'Amérique en 1492 ?",
+            "type": "fill_words",
+            "prompt": "L'Amérique a été découverte en 1492 par ___.",
             "options": [
+              "Christophe Colomb",
               "Vasco de Gama",
               "Ibn Battuta",
-              "Christophe Colomb",
               "Kankou Moussa"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Christophe Colomb atteint l'Amérique en 1492."
           }
         },
@@ -628,15 +620,15 @@ export const HIST_2DE_T2_L05_TRAITES_DES_NOIRS: CurriculumChapter = {
           "paragraphText": "La main-d'œuvre est l'ensemble des travailleurs nécessaires à une activité.\nLes plantations et les mines d'Amérique en demandaient énormément.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l05_traites_des_noirs_p03_q4",
-            "type": "mcq",
-            "prompt": "Que veut dire « main-d'œuvre » ?",
+            "type": "fill_words",
+            "prompt": "La « main-d'œuvre », c'est l'ensemble des ___ nécessaires.",
             "options": [
-              "Une marchandise de peu de valeur",
-              "Un navire chargé d'esclaves",
-              "Un impôt payé par les colons",
-              "L'ensemble des travailleurs nécessaires"
+              "travailleurs",
+              "marchandises",
+              "navires",
+              "impôts"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "La main-d'œuvre, ce sont les bras qui font le travail."
           }
         },
@@ -649,16 +641,14 @@ export const HIST_2DE_T2_L05_TRAITES_DES_NOIRS: CurriculumChapter = {
           "paragraphText": "Les Amérindiens meurent en grand nombre :\n• maladies apportées par les Européens ;\n• guerres ;\n• travail forcé.\nLes Européens cherchent alors des travailleurs ailleurs.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l05_traites_des_noirs_p03_q5",
-            "type": "mcq",
-            "prompt": "Pourquoi les Européens ont-ils fait venir des Africains en Amérique ?",
+            "type": "true_false",
+            "prompt": "Les Africains partaient volontairement travailler dans les plantations d'Amérique.",
             "options": [
-              "Parce que les Amérindiens avaient été décimés",
-              "Parce que les Africains étaient volontaires pour partir",
-              "Parce que l'Europe manquait de sucre à exporter",
-              "Parce que les rois africains l'avaient demandé"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "La disparition massive des Amérindiens a créé un besoin de main-d'œuvre."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : ils étaient capturés et déportés de force ; les Européens les ont fait venir car les Amérindiens avaient été décimés."
           }
         },
         {
@@ -707,15 +697,15 @@ export const HIST_2DE_T2_L05_TRAITES_DES_NOIRS: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_hg_histoire_t2_l05_traites_des_noirs_p03_q1",
-          "type": "mcq",
-          "prompt": "Qui a découvert l'Amérique en 1492 ?",
+          "type": "fill_words",
+          "prompt": "L'Amérique a été découverte en 1492 par ___.",
           "options": [
+            "Christophe Colomb",
             "Vasco de Gama",
             "Ibn Battuta",
-            "Christophe Colomb",
             "Kankou Moussa"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Christophe Colomb atteint l'Amérique en 1492."
         },
         {
@@ -746,29 +736,27 @@ export const HIST_2DE_T2_L05_TRAITES_DES_NOIRS: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l05_traites_des_noirs_p03_q4",
-          "type": "mcq",
-          "prompt": "Que veut dire « main-d'œuvre » ?",
+          "type": "fill_words",
+          "prompt": "La « main-d'œuvre », c'est l'ensemble des ___ nécessaires.",
           "options": [
-            "Une marchandise de peu de valeur",
-            "Un navire chargé d'esclaves",
-            "Un impôt payé par les colons",
-            "L'ensemble des travailleurs nécessaires"
+            "travailleurs",
+            "marchandises",
+            "navires",
+            "impôts"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "La main-d'œuvre, ce sont les bras qui font le travail."
         },
         {
           "id": "seconde_a_hg_histoire_t2_l05_traites_des_noirs_p03_q5",
-          "type": "mcq",
-          "prompt": "Pourquoi les Européens ont-ils fait venir des Africains en Amérique ?",
+          "type": "true_false",
+          "prompt": "Les Africains partaient volontairement travailler dans les plantations d'Amérique.",
           "options": [
-            "Parce que les Amérindiens avaient été décimés",
-            "Parce que les Africains étaient volontaires pour partir",
-            "Parce que l'Europe manquait de sucre à exporter",
-            "Parce que les rois africains l'avaient demandé"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "La disparition massive des Amérindiens a créé un besoin de main-d'œuvre."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : ils étaient capturés et déportés de force ; les Européens les ont fait venir car les Amérindiens avaient été décimés."
         },
         {
           "id": "seconde_a_hg_histoire_t2_l05_traites_des_noirs_p03_q6",
@@ -847,15 +835,15 @@ export const HIST_2DE_T2_L05_TRAITES_DES_NOIRS: CurriculumChapter = {
           "paragraphText": "La pacotille désigne des marchandises de peu de valeur : bijoux de verre, miroirs, tissus, alcool, armes.\nElle servait à acheter des captifs.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l05_traites_des_noirs_p04_q2",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que la pacotille ?",
+            "type": "fill_words",
+            "prompt": "La ___ désigne des marchandises de peu de valeur.",
             "options": [
-              "Des produits tropicaux comme le sucre",
-              "Des pièces d'or venues du Soudan",
-              "Des esclaves vendus en Amérique",
-              "Des marchandises de peu de valeur"
+              "pacotille",
+              "traite",
+              "récolte",
+              "rançon"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "La pacotille était de faible valeur, échangée contre des êtres humains."
           }
         },
@@ -889,16 +877,14 @@ export const HIST_2DE_T2_L05_TRAITES_DES_NOIRS: CurriculumChapter = {
           "paragraphText": "Sur les côtes africaines, la pacotille est échangée contre des captifs.\nLes navires traversent ensuite l'Atlantique vers l'Amérique.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l05_traites_des_noirs_p04_q4",
-            "type": "mcq",
-            "prompt": "Que transportaient les navires entre l'Afrique et l'Amérique ?",
+            "type": "true_false",
+            "prompt": "Dans le commerce triangulaire, les navires transportaient des captifs africains entre l'Afrique et l'Amérique.",
             "options": [
-              "Des pacotilles",
-              "Des produits tropicaux",
-              "Des captifs africains",
-              "Des soldats européens"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Deuxième étape : les captifs sont déportés vers l'Amérique."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : Europe → Afrique : pacotilles ; Afrique → Amérique : captifs ; Amérique → Europe : produits tropicaux."
           }
         },
         {
@@ -931,15 +917,15 @@ export const HIST_2DE_T2_L05_TRAITES_DES_NOIRS: CurriculumChapter = {
           "paragraphText": "Les captifs étaient embarqués dans des comptoirs de la côte africaine : Gorée (Sénégal), Ouidah (Bénin), Elmina (Ghana)...",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l05_traites_des_noirs_p04_q6",
-            "type": "mcq",
-            "prompt": "Lequel de ces lieux était un comptoir de la traite sur la côte africaine ?",
+            "type": "fill_words",
+            "prompt": "Sur la côte africaine, ___ était un comptoir de la traite.",
             "options": [
+              "Gorée",
               "Nantes",
               "La Havane",
-              "Tombouctou",
-              "Gorée"
+              "Tombouctou"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "L'île de Gorée, au Sénégal, est un lieu de mémoire de la traite."
           }
         },
@@ -981,15 +967,15 @@ export const HIST_2DE_T2_L05_TRAITES_DES_NOIRS: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l05_traites_des_noirs_p04_q2",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que la pacotille ?",
+          "type": "fill_words",
+          "prompt": "La ___ désigne des marchandises de peu de valeur.",
           "options": [
-            "Des produits tropicaux comme le sucre",
-            "Des pièces d'or venues du Soudan",
-            "Des esclaves vendus en Amérique",
-            "Des marchandises de peu de valeur"
+            "pacotille",
+            "traite",
+            "récolte",
+            "rançon"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "La pacotille était de faible valeur, échangée contre des êtres humains."
         },
         {
@@ -1007,16 +993,14 @@ export const HIST_2DE_T2_L05_TRAITES_DES_NOIRS: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l05_traites_des_noirs_p04_q4",
-          "type": "mcq",
-          "prompt": "Que transportaient les navires entre l'Afrique et l'Amérique ?",
+          "type": "true_false",
+          "prompt": "Dans le commerce triangulaire, les navires transportaient des captifs africains entre l'Afrique et l'Amérique.",
           "options": [
-            "Des pacotilles",
-            "Des produits tropicaux",
-            "Des captifs africains",
-            "Des soldats européens"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Deuxième étape : les captifs sont déportés vers l'Amérique."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : Europe → Afrique : pacotilles ; Afrique → Amérique : captifs ; Amérique → Europe : produits tropicaux."
         },
         {
           "id": "seconde_a_hg_histoire_t2_l05_traites_des_noirs_p04_q5",
@@ -1033,15 +1017,15 @@ export const HIST_2DE_T2_L05_TRAITES_DES_NOIRS: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l05_traites_des_noirs_p04_q6",
-          "type": "mcq",
-          "prompt": "Lequel de ces lieux était un comptoir de la traite sur la côte africaine ?",
+          "type": "fill_words",
+          "prompt": "Sur la côte africaine, ___ était un comptoir de la traite.",
           "options": [
+            "Gorée",
             "Nantes",
             "La Havane",
-            "Tombouctou",
-            "Gorée"
+            "Tombouctou"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "L'île de Gorée, au Sénégal, est un lieu de mémoire de la traite."
         },
         {
@@ -1086,15 +1070,15 @@ export const HIST_2DE_T2_L05_TRAITES_DES_NOIRS: CurriculumChapter = {
           "paragraphText": "Pendant des siècles, des millions d'Africains ont été arrachés au continent.\nC'est le dépeuplement de l'Afrique.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l05_traites_des_noirs_p05_q1",
-            "type": "mcq",
-            "prompt": "Quelle est la principale conséquence démographique des traites pour l'Afrique ?",
+            "type": "fill_words",
+            "prompt": "La principale conséquence démographique des traites pour l'Afrique est le ___.",
             "options": [
-              "La surpopulation des villes",
-              "Le dépeuplement",
-              "L'arrivée de colons européens",
-              "L'augmentation des naissances"
+              "dépeuplement",
+              "surpeuplement",
+              "développement",
+              "métissage"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Les traites ont vidé l'Afrique d'une partie de sa population."
           }
         },
@@ -1191,16 +1175,14 @@ export const HIST_2DE_T2_L05_TRAITES_DES_NOIRS: CurriculumChapter = {
           "paragraphText": "La traite enrichit les marchands et les ports européens (Nantes, Bordeaux, Liverpool).\nCes capitaux aident au développement de l'industrie.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l05_traites_des_noirs_p05_q6",
-            "type": "mcq",
-            "prompt": "Quelle conséquence la traite a-t-elle eue pour l'Europe ?",
+            "type": "true_false",
+            "prompt": "La traite a ruiné les grandes villes portuaires d'Europe.",
             "options": [
-              "Le dépeuplement de ses campagnes",
-              "La ruine de ses grandes villes portuaires",
-              "L'enrichissement des marchands et des ports",
-              "La perte de ses colonies d'Amérique"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L'Europe a accumulé des capitaux grâce à la traite."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle a enrichi les marchands et les ports européens."
           }
         },
         {
@@ -1212,15 +1194,15 @@ export const HIST_2DE_T2_L05_TRAITES_DES_NOIRS: CurriculumChapter = {
           "paragraphText": "Les trois continents sont concernés, mais pas de la même façon :\n• l'Afrique est la grande perdante ;\n• l'Europe et les planteurs d'Amérique en tirent profit.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l05_traites_des_noirs_p05_q7",
-            "type": "mcq",
-            "prompt": "Quel continent est le grand perdant des traites ?",
+            "type": "fill_words",
+            "prompt": "Le grand perdant des traites est le continent ___.",
             "options": [
-              "L'Europe",
-              "L'Afrique",
-              "L'Amérique du Nord",
-              "L'Asie"
+              "africain",
+              "européen",
+              "américain",
+              "asiatique"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "L'Afrique a perdu des millions d'hommes et de femmes."
           }
         }
@@ -1228,15 +1210,15 @@ export const HIST_2DE_T2_L05_TRAITES_DES_NOIRS: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_hg_histoire_t2_l05_traites_des_noirs_p05_q1",
-          "type": "mcq",
-          "prompt": "Quelle est la principale conséquence démographique des traites pour l'Afrique ?",
+          "type": "fill_words",
+          "prompt": "La principale conséquence démographique des traites pour l'Afrique est le ___.",
           "options": [
-            "La surpopulation des villes",
-            "Le dépeuplement",
-            "L'arrivée de colons européens",
-            "L'augmentation des naissances"
+            "dépeuplement",
+            "surpeuplement",
+            "développement",
+            "métissage"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Les traites ont vidé l'Afrique d'une partie de sa population."
         },
         {
@@ -1293,28 +1275,26 @@ export const HIST_2DE_T2_L05_TRAITES_DES_NOIRS: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l05_traites_des_noirs_p05_q6",
-          "type": "mcq",
-          "prompt": "Quelle conséquence la traite a-t-elle eue pour l'Europe ?",
+          "type": "true_false",
+          "prompt": "La traite a ruiné les grandes villes portuaires d'Europe.",
           "options": [
-            "Le dépeuplement de ses campagnes",
-            "La ruine de ses grandes villes portuaires",
-            "L'enrichissement des marchands et des ports",
-            "La perte de ses colonies d'Amérique"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L'Europe a accumulé des capitaux grâce à la traite."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle a enrichi les marchands et les ports européens."
         },
         {
           "id": "seconde_a_hg_histoire_t2_l05_traites_des_noirs_p05_q7",
-          "type": "mcq",
-          "prompt": "Quel continent est le grand perdant des traites ?",
+          "type": "fill_words",
+          "prompt": "Le grand perdant des traites est le continent ___.",
           "options": [
-            "L'Europe",
-            "L'Afrique",
-            "L'Amérique du Nord",
-            "L'Asie"
+            "africain",
+            "européen",
+            "américain",
+            "asiatique"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "L'Afrique a perdu des millions d'hommes et de femmes."
         }
       ]
@@ -1389,15 +1369,15 @@ export const HIST_2DE_T2_L05_TRAITES_DES_NOIRS: CurriculumChapter = {
           "paragraphText": "Des associations luttent pour l'abolition :\n• en Angleterre, la Société pour l'abolition de la traite (1787) ;\n• en France, la Société des amis des Noirs (1788).",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l05_traites_des_noirs_p06_q3",
-            "type": "mcq",
-            "prompt": "Quelle association antiesclavagiste est créée en France en 1788 ?",
+            "type": "fill_words",
+            "prompt": "En 1788, la Société des amis des ___ est créée en France pour lutter contre l'esclavage.",
             "options": [
-              "La Compagnie des Indes",
-              "La Société des amis des Noirs",
-              "La Ligue arabe",
-              "La Société des Nations"
+              "Noirs",
+              "colons",
+              "planteurs",
+              "rois"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La Société des amis des Noirs est fondée à Paris en 1788."
           }
         },
@@ -1410,16 +1390,14 @@ export const HIST_2DE_T2_L05_TRAITES_DES_NOIRS: CurriculumChapter = {
           "paragraphText": "Les esclaves ont aussi lutté : révoltes, fuites (marronnage).\nÀ Saint-Domingue, leur révolution conduit à l'indépendance d'Haïti en 1804.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l05_traites_des_noirs_p06_q4",
-            "type": "mcq",
-            "prompt": "Quel pays naît d'une révolution d'esclaves en 1804 ?",
+            "type": "true_false",
+            "prompt": "Haïti est né d'une révolution d'esclaves en 1804.",
             "options": [
-              "Le Brésil",
-              "Le Libéria",
-              "Haïti",
-              "Cuba"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Haïti est le premier État fondé par d'anciens esclaves."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : les esclaves de Saint-Domingue se sont libérés et ont fondé Haïti en 1804."
           }
         },
         {
@@ -1452,15 +1430,15 @@ export const HIST_2DE_T2_L05_TRAITES_DES_NOIRS: CurriculumChapter = {
           "paragraphText": "L'esclavage est aboli :\n• en France en 1848 ;\n• aux États-Unis en 1865 ;\n• au Brésil en 1888.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l05_traites_des_noirs_p06_q6",
-            "type": "mcq",
-            "prompt": "En quelle année la France abolit-elle définitivement l'esclavage ?",
+            "type": "fill_words",
+            "prompt": "La France abolit définitivement l'esclavage en ___.",
             "options": [
-              "1888",
-              "1807",
               "1848",
+              "1807",
+              "1888",
               "1492"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La France abolit l'esclavage en 1848 ; 1888 est la date du Brésil."
           }
         },
@@ -1515,29 +1493,27 @@ export const HIST_2DE_T2_L05_TRAITES_DES_NOIRS: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l05_traites_des_noirs_p06_q3",
-          "type": "mcq",
-          "prompt": "Quelle association antiesclavagiste est créée en France en 1788 ?",
+          "type": "fill_words",
+          "prompt": "En 1788, la Société des amis des ___ est créée en France pour lutter contre l'esclavage.",
           "options": [
-            "La Compagnie des Indes",
-            "La Société des amis des Noirs",
-            "La Ligue arabe",
-            "La Société des Nations"
+            "Noirs",
+            "colons",
+            "planteurs",
+            "rois"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La Société des amis des Noirs est fondée à Paris en 1788."
         },
         {
           "id": "seconde_a_hg_histoire_t2_l05_traites_des_noirs_p06_q4",
-          "type": "mcq",
-          "prompt": "Quel pays naît d'une révolution d'esclaves en 1804 ?",
+          "type": "true_false",
+          "prompt": "Haïti est né d'une révolution d'esclaves en 1804.",
           "options": [
-            "Le Brésil",
-            "Le Libéria",
-            "Haïti",
-            "Cuba"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Haïti est le premier État fondé par d'anciens esclaves."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : les esclaves de Saint-Domingue se sont libérés et ont fondé Haïti en 1804."
         },
         {
           "id": "seconde_a_hg_histoire_t2_l05_traites_des_noirs_p06_q5",
@@ -1554,15 +1530,15 @@ export const HIST_2DE_T2_L05_TRAITES_DES_NOIRS: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l05_traites_des_noirs_p06_q6",
-          "type": "mcq",
-          "prompt": "En quelle année la France abolit-elle définitivement l'esclavage ?",
+          "type": "fill_words",
+          "prompt": "La France abolit définitivement l'esclavage en ___.",
           "options": [
-            "1888",
-            "1807",
             "1848",
+            "1807",
+            "1888",
             "1492"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La France abolit l'esclavage en 1848 ; 1888 est la date du Brésil."
         },
         {

@@ -38,6 +38,21 @@ export function questTarget(percent: number): number {
   return Math.max(QUEST_MIN_LESSONS, QUEST_MAX_LESSONS - Math.floor(p / 25));
 }
 
+/**
+ * Taille d'une quête de révision (fondateur, 2026-12-12 : « c'est toujours 7 mini-leçons, c'est basé sur quoi ? »).
+ * Avant : seulement la maîtrise → un élève qui débute (0 %) avait 7 partout, tous les jours.
+ * Maintenant :
+ * - la maîtrise de la matière donne la base (0-24 % → 7 … 75 % et + → 4) ;
+ * - élève qui reprend (moins de 30 min de travail ces 7 jours) : 6 au plus, pour qu'il puisse finir ;
+ * - chaque jour et chaque matière, la quête peut être allégée de 0, 1 ou 2 mini-leçons (tirage fixe pour la journée).
+ * Toujours entre 4 et 7 (le serveur refuse le coffre en dessous de 4).
+ */
+export function revisionTarget(percent: number, weekMinutes: number, tieHash: number): number {
+  let base = questTarget(percent);
+  if (weekMinutes < 30) base = Math.min(base, QUEST_MAX_LESSONS - 1);
+  return Math.max(QUEST_MIN_LESSONS, Math.min(QUEST_MAX_LESSONS, base - (tieHash % 3)));
+}
+
 /** Samedi ou dimanche ? */
 export function isWeekend(ymd: string): boolean {
   return weekdayOf(ymd) >= 5;
@@ -62,6 +77,8 @@ export interface QuestDay {
   quests: DailyQuest[];
   /** Quêtes tirées de l'emploi du temps (sinon : matières les moins travaillées). */
   fromTimetable: boolean;
+  /** Classe + matières + emploi du temps au moment du calcul : s'ils changent, les quêtes sont recalculées. */
+  context?: string;
 }
 
 export interface QuestProgress extends DailyQuest {
@@ -181,6 +198,7 @@ export function buildDailyQuests(input: QuestInput): QuestDay {
     }
   }
 
+  const weekMinutes = Object.values(input.minutes7).reduce((a, v) => a + (Number(v) || 0), 0);
   return {
     ymd: today,
     fromTimetable: hasTimetable,
@@ -190,7 +208,7 @@ export function buildDailyQuests(input: QuestInput): QuestDay {
       title: card.title,
       color: card.color,
       glyph: card.glyph,
-      target: questTarget(card.percent),
+      target: revisionTarget(card.percent, weekMinutes, hash(`size|${seed}|${today}|${card.key}`)),
       reason,
     }))],
   };
@@ -233,25 +251,47 @@ export function getDailyQuests(
     setTimeout(() => pruneHomeworkOutsideTimetable(uid, keep), 0);
   }
   const homework = homeworkInput(uid, Object.keys(classDays).length ? cards.filter((c) => classDays[c.key]?.length) : cards, today);
+  const context = questContext(cards, classDays, timetable.grade);
   const saved = readJson<QuestDay>(DAY_KEY(uid));
-  if (saved && saved.ymd === today && Array.isArray(saved.quests) && saved.quests.length) {
+  const savedToday = saved && saved.ymd === today && Array.isArray(saved.quests) && saved.quests.length ? saved : null;
+  // Fondateur, 2026-12-12 : nouvel emploi du temps, matière ajoutée ou retirée, autre classe (lycée → LMD) :
+  // les quêtes du jour sont recalculées tout de suite (avant : figées jusqu'au lendemain).
+  if (savedToday && (savedToday.context === context || !cards.length)) {
     // Devoir noté dans la journée : sa quête remplace tout de suite une quête de révision pas encore commencée
-    const updated = withNewHomework(uid, saved, cards, homework, today);
-    if (updated !== saved) writeJson(DAY_KEY(uid), updated);
+    const updated = withNewHomework(uid, savedToday, cards, homework, today);
+    if (updated !== savedToday) writeJson(DAY_KEY(uid), updated);
     return updated;
   }
   if (!cards.length) return null;
-  const day = buildDailyQuests({
-    today,
-    cards,
-    classDays,
-    minutes7: getMinutesBySubject(uid, 7, today),
-    minutes14: getMinutesBySubject(uid, 14, today),
-    seed: uid,
-    homework,
-  });
+  const day: QuestDay = {
+    ...buildDailyQuests({
+      today,
+      cards,
+      classDays,
+      minutes7: getMinutesBySubject(uid, 7, today),
+      minutes14: getMinutesBySubject(uid, 14, today),
+      seed: uid,
+      homework,
+    }),
+    context,
+  };
+  // Quête déjà commencée ou coffre ouvert dans une matière qui reste : même taille qu'avant (la barre ne recule pas)
+  if (savedToday) {
+    const chests = openedQuestChests(uid, today);
+    day.quests = day.quests.map((q) => {
+      const old = savedToday.quests.find((o) => o.subjectKey === q.subjectKey);
+      return old && (chests[q.subjectKey] || questLessons(uid, q.subjectKey, today) > 0) ? { ...q, target: old.target } : q;
+    });
+  }
   if (day.quests.length) writeJson(DAY_KEY(uid), day);
   return day;
+}
+
+/** Empreinte de la classe, des matières et de l'emploi du temps (jours de cours de chaque matière). */
+function questContext(cards: SubjectCardModel[], classDays: Record<string, number[]>, grade: CurriculumGradeLevel | null): string {
+  const keys = cards.map((c) => c.key).sort().join(',');
+  const days = Object.keys(classDays).sort().map((k) => `${k}:${[...classDays[k]].sort().join('')}`).join(',');
+  return `${grade || ''}|${keys}|${days}`;
 }
 
 /** Devoirs de J-7 à J-1 avec la préparation de leurs chapitres (pour la taille de la quête). */

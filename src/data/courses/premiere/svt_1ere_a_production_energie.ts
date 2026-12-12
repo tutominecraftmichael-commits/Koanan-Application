@@ -42,15 +42,14 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
           "paragraphText": "• Voie aérobie : voie de production d'énergie par la cellule en présence de dioxygène.\nEn milieu oxygéné, la levure respire normalement et oxyde le glucose prélevé dans le milieu.",
           "exercise": {
             "id": "premiere_a1_svt_l08_production_energie_cellule_p01_q1",
-            "type": "mcq",
-            "prompt": "La voie de production d'énergie en présence de dioxygène est :",
+            "type": "fill_words",
+            "prompt": "En présence de dioxygène, la cellule produit son énergie par la ___.",
             "options": [
-              "La fermentation alcoolique",
-              "La voie anaérobie",
-              "La voie aérobie, c'est-à-dire la respiration",
-              "La mise en réserve"
+              "respiration",
+              "fermentation",
+              "photosynthèse"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "En présence de dioxygène, la levure respire : c'est la voie aérobie."
           }
         },
@@ -84,16 +83,14 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
           "paragraphText": "En milieu oxygéné, la dégradation du glucose est totale et produit beaucoup d'énergie, utilisée pour les synthèses, d'où le développement des levures.\nEn milieu non oxygéné, le glucose est partiellement dégradé, ce qui produit de l'éthanol et du dioxyde de carbone.",
           "exercise": {
             "id": "premiere_a1_svt_l08_production_energie_cellule_p01_q3",
-            "type": "mcq",
-            "prompt": "En milieu non oxygéné, le glucose est :",
+            "type": "true_false",
+            "prompt": "En milieu non oxygéné, le glucose est partiellement dégradé, avec production d’éthanol et de dioxyde de carbone.",
             "options": [
-              "Totalement dégradé en eau uniquement",
-              "Non dégradé",
-              "Transformé en glycogène",
-              "Partiellement dégradé, avec production d'éthanol et de dioxyde de carbone"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "En présence de dioxygène, la levure respire : c'est la voie aérobie."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c’est la fermentation alcoolique, qui libère beaucoup moins d’énergie que la respiration."
           }
         },
         {
@@ -147,15 +144,14 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
           "paragraphText": "La leçon donne la valeur énergétique de chaque catégorie de composés.\n1 gramme de glucide fournit 17 KJ, 1 gramme de protide fournit 17 KJ, mais 1 gramme de lipide fournit 38 KJ.",
           "exercise": {
             "id": "premiere_a1_svt_l08_production_energie_cellule_p01_q6",
-            "type": "mcq",
-            "prompt": "Le composé qui fournit le plus d'énergie pour 1 gramme est :",
+            "type": "fill_words",
+            "prompt": "Le composé qui fournit le plus d’énergie, 38 kJ pour 1 gramme, est le ___.",
             "options": [
-              "Le glucide, avec 17 KJ",
-              "Le protide, avec 17 KJ",
-              "Le glucose pur, selon la leçon",
-              "Le lipide, avec 38 KJ"
+              "lipide",
+              "glucide",
+              "protide"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "1 gramme de lipide fournit 38 KJ, contre 17 KJ pour 1 gramme de glucide ou de protide."
           }
         },
@@ -195,15 +191,14 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_svt_l08_production_energie_cellule_p01_q1",
-          "type": "mcq",
-          "prompt": "La voie de production d'énergie en présence de dioxygène est :",
+          "type": "fill_words",
+          "prompt": "En présence de dioxygène, la cellule produit son énergie par la ___.",
           "options": [
-            "La fermentation alcoolique",
-            "La voie anaérobie",
-            "La voie aérobie, c'est-à-dire la respiration",
-            "La mise en réserve"
+            "respiration",
+            "fermentation",
+            "photosynthèse"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "En présence de dioxygène, la levure respire : c'est la voie aérobie."
         },
         {
@@ -221,16 +216,14 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_svt_l08_production_energie_cellule_p01_q3",
-          "type": "mcq",
-          "prompt": "En milieu non oxygéné, le glucose est :",
+          "type": "true_false",
+          "prompt": "En milieu non oxygéné, le glucose est partiellement dégradé, avec production d’éthanol et de dioxyde de carbone.",
           "options": [
-            "Totalement dégradé en eau uniquement",
-            "Non dégradé",
-            "Transformé en glycogène",
-            "Partiellement dégradé, avec production d'éthanol et de dioxyde de carbone"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "En présence de dioxygène, la levure respire : c'est la voie aérobie."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c’est la fermentation alcoolique, qui libère beaucoup moins d’énergie que la respiration."
         },
         {
           "id": "premiere_a1_svt_l08_production_energie_cellule_p01_q4",
@@ -260,15 +253,14 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_svt_l08_production_energie_cellule_p01_q6",
-          "type": "mcq",
-          "prompt": "Le composé qui fournit le plus d'énergie pour 1 gramme est :",
+          "type": "fill_words",
+          "prompt": "Le composé qui fournit le plus d’énergie, 38 kJ pour 1 gramme, est le ___.",
           "options": [
-            "Le glucide, avec 17 KJ",
-            "Le protide, avec 17 KJ",
-            "Le glucose pur, selon la leçon",
-            "Le lipide, avec 38 KJ"
+            "lipide",
+            "glucide",
+            "protide"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "1 gramme de lipide fournit 38 KJ, contre 17 KJ pour 1 gramme de glucide ou de protide."
         },
         {
@@ -324,13 +316,12 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
           "paragraphText": "Dans la cellule, le glucose subit une première dégradation dans le cytoplasme.\nIl se transforme alors en acide pyruvique, qui pénètre ensuite dans la mitochondrie.",
           "exercise": {
             "id": "premiere_a1_svt_l08_production_energie_cellule_p02_q1",
-            "type": "mcq",
-            "prompt": "La première dégradation du glucose a lieu :",
+            "type": "fill_words",
+            "prompt": "Dans le cytoplasme, la première dégradation transforme le glucose en acide ___.",
             "options": [
-              "Dans le cytoplasme, où le glucose devient acide pyruvique",
-              "Dans la mitochondrie uniquement",
-              "Dans le sang",
-              "Dans l'intestin uniquement"
+              "pyruvique",
+              "chlorhydrique",
+              "aminé"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le glucose est d'abord dégradé dans le cytoplasme en acide pyruvique, qui entre ensuite dans la mitochondrie."
@@ -345,16 +336,14 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
           "paragraphText": "L'acide pyruvique pénètre dans la mitochondrie et y est dégradé.\nLes acides gras et les acides aminés sont eux aussi dégradés dans la mitochondrie, avec production d'ATP.",
           "exercise": {
             "id": "premiere_a1_svt_l08_production_energie_cellule_p02_q2",
-            "type": "mcq",
-            "prompt": "Les acides gras et les acides aminés sont dégradés :",
+            "type": "true_false",
+            "prompt": "Les acides gras et les acides aminés sont dégradés uniquement dans le hyaloplasme.",
             "options": [
-              "Dans le hyaloplasme uniquement",
-              "Dans le noyau uniquement",
-              "Dans la mitochondrie",
-              "Hors de la cellule"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le glucose est d'abord dégradé dans le cytoplasme en acide pyruvique, qui entre ensuite dans la mitochondrie."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : ils sont dégradés dans la mitochondrie."
           }
         },
         {
@@ -366,15 +355,14 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
           "paragraphText": "• ATP (adénosine triphosphate) : forme chimique sous laquelle l'énergie libérée par la dégradation des nutriments est stockée.\nLa dégradation du glucose, des acides gras et des acides aminés libère de l'énergie stockée sous forme d'ATP.",
           "exercise": {
             "id": "premiere_a1_svt_l08_production_energie_cellule_p02_q3",
-            "type": "mcq",
-            "prompt": "L'énergie libérée par la dégradation des nutriments est stockée sous forme :",
+            "type": "fill_words",
+            "prompt": "L’énergie libérée par la dégradation des nutriments est stockée sous forme d’___.",
             "options": [
-              "De glycogène uniquement",
-              "D'éthanol",
-              "De dioxyde de carbone",
-              "D'ATP (adénosine triphosphate)"
+              "ATP",
+              "éthanol",
+              "amidon"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "L'énergie libérée par la dégradation des nutriments est stockée sous forme d'ATP."
           }
         },
@@ -477,41 +465,37 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_svt_l08_production_energie_cellule_p02_q1",
-          "type": "mcq",
-          "prompt": "La première dégradation du glucose a lieu :",
+          "type": "fill_words",
+          "prompt": "Dans le cytoplasme, la première dégradation transforme le glucose en acide ___.",
           "options": [
-            "Dans le cytoplasme, où le glucose devient acide pyruvique",
-            "Dans la mitochondrie uniquement",
-            "Dans le sang",
-            "Dans l'intestin uniquement"
+            "pyruvique",
+            "chlorhydrique",
+            "aminé"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le glucose est d'abord dégradé dans le cytoplasme en acide pyruvique, qui entre ensuite dans la mitochondrie."
         },
         {
           "id": "premiere_a1_svt_l08_production_energie_cellule_p02_q2",
-          "type": "mcq",
-          "prompt": "Les acides gras et les acides aminés sont dégradés :",
+          "type": "true_false",
+          "prompt": "Les acides gras et les acides aminés sont dégradés uniquement dans le hyaloplasme.",
           "options": [
-            "Dans le hyaloplasme uniquement",
-            "Dans le noyau uniquement",
-            "Dans la mitochondrie",
-            "Hors de la cellule"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le glucose est d'abord dégradé dans le cytoplasme en acide pyruvique, qui entre ensuite dans la mitochondrie."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : ils sont dégradés dans la mitochondrie."
         },
         {
           "id": "premiere_a1_svt_l08_production_energie_cellule_p02_q3",
-          "type": "mcq",
-          "prompt": "L'énergie libérée par la dégradation des nutriments est stockée sous forme :",
+          "type": "fill_words",
+          "prompt": "L’énergie libérée par la dégradation des nutriments est stockée sous forme d’___.",
           "options": [
-            "De glycogène uniquement",
-            "D'éthanol",
-            "De dioxyde de carbone",
-            "D'ATP (adénosine triphosphate)"
+            "ATP",
+            "éthanol",
+            "amidon"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "L'énergie libérée par la dégradation des nutriments est stockée sous forme d'ATP."
         },
         {
@@ -612,16 +596,15 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
           "paragraphText": "• Glycolyse : dégradation du glucose en deux molécules d'acide pyruvique, dans le hyaloplasme.\nElle s'accompagne de phénomènes d'oxydoréduction et produit 2 ATP ; la respiration et la fermentation débutent toutes deux par la glycolyse.",
           "exercise": {
             "id": "premiere_a1_svt_l08_production_energie_cellule_p03_q1",
-            "type": "mcq",
-            "prompt": "La glycolyse est :",
+            "type": "fill_words",
+            "prompt": "La ___ dégrade le glucose en deux molécules d’acide pyruvique, dans le hyaloplasme.",
             "options": [
-              "La dégradation du glucose en deux molécules d'acide pyruvique, dans le hyaloplasme",
-              "La formation du glucose à partir de l'acide pyruvique",
-              "Une étape propre à la mitochondrie uniquement",
-              "La production d'éthanol"
+              "glycolyse",
+              "phosphorylation",
+              "diagénèse"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Interprétation de la partie II, étape du hyaloplasme."
+            "explanation": "La glycolyse, première étape de la respiration, se déroule dans le hyaloplasme : une molécule de glucose y donne deux molécules d’acide pyruvique."
           }
         },
         {
@@ -633,16 +616,15 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
           "paragraphText": "Dans la matrice mitochondriale, l'acide pyruvique subit des décarboxylations oxydatives sous l'action d'enzymes.\nCes réactions produisent de l'ATP et des composés réduits et libèrent du dioxyde de carbone : c'est le cycle de Krebs.",
           "exercise": {
             "id": "premiere_a1_svt_l08_production_energie_cellule_p03_q2",
-            "type": "mcq",
-            "prompt": "Le cycle de Krebs se déroule :",
+            "type": "fill_words",
+            "prompt": "Le cycle de Krebs se déroule dans la ___ mitochondriale.",
             "options": [
-              "Dans le hyaloplasme",
-              "Dans le sang",
-              "Dans la matrice mitochondriale, par décarboxylations oxydatives de l'acide pyruvique",
-              "Uniquement en absence d'oxygène"
+              "matrice",
+              "membrane externe",
+              "paroi"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Interprétation de la partie II, étape de la matrice."
+            "correctAnswerIndex": 0,
+            "explanation": "L’acide pyruvique entre dans la mitochondrie : le cycle de Krebs se déroule dans sa matrice, par des décarboxylations oxydatives."
           }
         },
         {
@@ -675,16 +657,14 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
           "paragraphText": "La respiration cellulaire conduit à la formation de 38 molécules d'ATP par mole de glucose.\nCe bilan se décompose en 2 ATP issus de la glycolyse et 36 ATP issus des oxydations respiratoires.",
           "exercise": {
             "id": "premiere_a1_svt_l08_production_energie_cellule_p03_q4",
-            "type": "mcq",
-            "prompt": "Le bilan en ATP de la respiration d'une mole de glucose est de :",
+            "type": "true_false",
+            "prompt": "La respiration d’une molécule de glucose produit 38 ATP, dont 2 viennent de la glycolyse.",
             "options": [
-              "2 ATP au total",
-              "36 ATP, sans aucun ATP de glycolyse",
-              "167 ATP",
-              "38 ATP, dont 2 de la glycolyse et 36 des oxydations respiratoires"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Bilan énergétique donné dans l'interprétation de la partie II."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : les 36 autres ATP proviennent des oxydations respiratoires dans la mitochondrie."
           }
         },
         {
@@ -765,29 +745,27 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_svt_l08_production_energie_cellule_p03_q1",
-          "type": "mcq",
-          "prompt": "La glycolyse est :",
+          "type": "fill_words",
+          "prompt": "La ___ dégrade le glucose en deux molécules d’acide pyruvique, dans le hyaloplasme.",
           "options": [
-            "La dégradation du glucose en deux molécules d'acide pyruvique, dans le hyaloplasme",
-            "La formation du glucose à partir de l'acide pyruvique",
-            "Une étape propre à la mitochondrie uniquement",
-            "La production d'éthanol"
+            "glycolyse",
+            "phosphorylation",
+            "diagénèse"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Interprétation de la partie II, étape du hyaloplasme."
+          "explanation": "La glycolyse, première étape de la respiration, se déroule dans le hyaloplasme : une molécule de glucose y donne deux molécules d’acide pyruvique."
         },
         {
           "id": "premiere_a1_svt_l08_production_energie_cellule_p03_q2",
-          "type": "mcq",
-          "prompt": "Le cycle de Krebs se déroule :",
+          "type": "fill_words",
+          "prompt": "Le cycle de Krebs se déroule dans la ___ mitochondriale.",
           "options": [
-            "Dans le hyaloplasme",
-            "Dans le sang",
-            "Dans la matrice mitochondriale, par décarboxylations oxydatives de l'acide pyruvique",
-            "Uniquement en absence d'oxygène"
+            "matrice",
+            "membrane externe",
+            "paroi"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Interprétation de la partie II, étape de la matrice."
+          "correctAnswerIndex": 0,
+          "explanation": "L’acide pyruvique entre dans la mitochondrie : le cycle de Krebs se déroule dans sa matrice, par des décarboxylations oxydatives."
         },
         {
           "id": "premiere_a1_svt_l08_production_energie_cellule_p03_q3",
@@ -804,16 +782,14 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_svt_l08_production_energie_cellule_p03_q4",
-          "type": "mcq",
-          "prompt": "Le bilan en ATP de la respiration d'une mole de glucose est de :",
+          "type": "true_false",
+          "prompt": "La respiration d’une molécule de glucose produit 38 ATP, dont 2 viennent de la glycolyse.",
           "options": [
-            "2 ATP au total",
-            "36 ATP, sans aucun ATP de glycolyse",
-            "167 ATP",
-            "38 ATP, dont 2 de la glycolyse et 36 des oxydations respiratoires"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Bilan énergétique donné dans l'interprétation de la partie II."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : les 36 autres ATP proviennent des oxydations respiratoires dans la mitochondrie."
         },
         {
           "id": "premiere_a1_svt_l08_production_energie_cellule_p03_q5",
@@ -921,16 +897,15 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
           "paragraphText": "Une molécule de glucose ne produit au total que 2 ATP au cours de la fermentation.\nCe sont les 2 ATP de la glycolyse, puisque la fermentation s'achève dans le hyaloplasme.",
           "exercise": {
             "id": "premiere_a1_svt_l08_production_energie_cellule_p04_q2",
-            "type": "mcq",
-            "prompt": "Le bilan en ATP de la fermentation d'une molécule de glucose est de :",
+            "type": "fill_words",
+            "prompt": "La fermentation d’une molécule de glucose ne produit que ___ ATP.",
             "options": [
-              "38 ATP",
-              "2 ATP",
-              "36 ATP",
-              "Aucun ATP"
+              "2",
+              "38",
+              "36"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Fin de l'interprétation sur la fermentation."
+            "correctAnswerIndex": 0,
+            "explanation": "La fermentation ne produit que les 2 ATP de la glycolyse, contre 38 ATP pour la respiration."
           }
         },
         {
@@ -942,15 +917,14 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
           "paragraphText": "La respiration et la fermentation débutent toutes deux par la glycolyse dans le hyaloplasme.\nIl est donc faux de dire que leur phase initiale commune est la dégradation du pyruvate : la phase commune est la glycolyse, qui produit le pyruvate.",
           "exercise": {
             "id": "premiere_a1_svt_l08_production_energie_cellule_p04_q3",
-            "type": "mcq",
-            "prompt": "La phase initiale commune à la respiration et à la fermentation est :",
+            "type": "fill_words",
+            "prompt": "La phase initiale commune à la respiration et à la fermentation est la ___.",
             "options": [
-              "Le cycle de Krebs",
-              "La glycolyse, qui transforme le glucose en acide pyruvique",
-              "La phosphorylation oxydative",
-              "La formation d'éthanol"
+              "glycolyse",
+              "décarboxylation",
+              "phosphorylation oxydative"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La glycolyse, qui transforme le glucose en acide pyruvique, est la phase commune aux deux voies."
           }
         },
@@ -1005,16 +979,14 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
           "paragraphText": "La respiration est une réaction complète, en milieu aérobie.\nLa fermentation est une réaction incomplète, en milieu anaérobie, car le glucose n'y est que partiellement dégradé et l'éthanol conserve une partie de l'énergie.",
           "exercise": {
             "id": "premiere_a1_svt_l08_production_energie_cellule_p04_q6",
-            "type": "mcq",
-            "prompt": "La fermentation est qualifiée de réaction incomplète parce qu'elle :",
+            "type": "true_false",
+            "prompt": "La fermentation dégrade totalement le glucose, en présence de dioxygène.",
             "options": [
-              "Ne commence jamais",
-              "Produit plus d'ATP que la respiration",
-              "Ne dégrade que partiellement le glucose, en milieu anaérobie",
-              "Consomme du dioxygène"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Conclusion de la partie II."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle ne dégrade que partiellement le glucose, en milieu anaérobie (sans dioxygène)."
           }
         },
         {
@@ -1066,28 +1038,26 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_svt_l08_production_energie_cellule_p04_q2",
-          "type": "mcq",
-          "prompt": "Le bilan en ATP de la fermentation d'une molécule de glucose est de :",
+          "type": "fill_words",
+          "prompt": "La fermentation d’une molécule de glucose ne produit que ___ ATP.",
           "options": [
-            "38 ATP",
-            "2 ATP",
-            "36 ATP",
-            "Aucun ATP"
+            "2",
+            "38",
+            "36"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Fin de l'interprétation sur la fermentation."
+          "correctAnswerIndex": 0,
+          "explanation": "La fermentation ne produit que les 2 ATP de la glycolyse, contre 38 ATP pour la respiration."
         },
         {
           "id": "premiere_a1_svt_l08_production_energie_cellule_p04_q3",
-          "type": "mcq",
-          "prompt": "La phase initiale commune à la respiration et à la fermentation est :",
+          "type": "fill_words",
+          "prompt": "La phase initiale commune à la respiration et à la fermentation est la ___.",
           "options": [
-            "Le cycle de Krebs",
-            "La glycolyse, qui transforme le glucose en acide pyruvique",
-            "La phosphorylation oxydative",
-            "La formation d'éthanol"
+            "glycolyse",
+            "décarboxylation",
+            "phosphorylation oxydative"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La glycolyse, qui transforme le glucose en acide pyruvique, est la phase commune aux deux voies."
         },
         {
@@ -1118,16 +1088,14 @@ export const SVT_1ERE_A_L08_PRODUCTION_ENERGIE: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_svt_l08_production_energie_cellule_p04_q6",
-          "type": "mcq",
-          "prompt": "La fermentation est qualifiée de réaction incomplète parce qu'elle :",
+          "type": "true_false",
+          "prompt": "La fermentation dégrade totalement le glucose, en présence de dioxygène.",
           "options": [
-            "Ne commence jamais",
-            "Produit plus d'ATP que la respiration",
-            "Ne dégrade que partiellement le glucose, en milieu anaérobie",
-            "Consomme du dioxygène"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Conclusion de la partie II."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle ne dégrade que partiellement le glucose, en milieu anaérobie (sans dioxygène)."
         },
         {
           "id": "premiere_a1_svt_l08_production_energie_cellule_p04_relier",

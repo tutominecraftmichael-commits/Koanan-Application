@@ -54,30 +54,20 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "explanation": "Une fonction de E vers ℝ est une relation qui associe à chaque élément x de E au plus une image y dans ℝ."
             },
             {
-                "id": "seconde_c_maths_numerique_ch1_p1_ex2",
-                "type": "mcq",
-                "prompt": "Soit f(x) = 3x − 8. Quelle est l'image de 5 par la fonction f ?",
-                "options": [
-                    "7",
-                    "15",
-                    "−8",
-                    "1"
-                ],
-                "correctAnswerIndex": 0,
-                "explanation": "On remplace x par 5 : f(5) = 3(5) − 8 = 15 − 8 = 7."
+              "id": "seconde_c_maths_numerique_ch1_p1_ex2",
+              "type": "fill_words",
+              "prompt": "Si f(x) = 3x − 8, l’image de 5 par f est ___.",
+              "options": ["7","15","−8","1"],
+              "correctAnswerIndex": 0,
+              "explanation": "f(5) = 3 × 5 − 8 = 15 − 8 = 7."
             },
             {
-                "id": "seconde_c_maths_numerique_ch1_p1_ex3",
-                "type": "mcq",
-                "prompt": "Soit g(x) = x² + 4. Combien d'antécédents réels le nombre −5 admet-il par g ?",
-                "options": [
-                    "0 (aucun antécédent réel)",
-                    "1 antécédent unique",
-                    "2 antécédents distincts",
-                    "Une infinité"
-                ],
-                "correctAnswerIndex": 0,
-                "explanation": "g(x) = −5 ⇔ x² + 4 = −5 ⇔ x² = −9. Un carré réel étant toujours positif ou nul, cette équation n'a aucune solution réelle."
+              "id": "seconde_c_maths_numerique_ch1_p1_ex3",
+              "type": "true_false",
+              "prompt": "Le nombre −5 n’a aucun antécédent réel par g(x) = x² + 4.",
+              "options": ["Vrai","Faux"],
+              "correctAnswerIndex": 0,
+              "explanation": "Vrai : x² + 4 ≥ 4 pour tout réel x, donc g(x) ne vaut jamais −5."
             },
             {
                 "id": "seconde_c_maths_numerique_ch1_p1_ex4",
@@ -106,17 +96,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "explanation": "f est le nom de la fonction, f(x) est le nombre réel obtenu par l'évaluation de f au point x."
             },
             {
-                "id": "seconde_c_maths_numerique_ch1_p1_ex6",
-                "type": "mcq",
-                "prompt": "Soit f(x) = 7 − 4x. Quel est l'antécédent de −9 par f ?",
-                "options": [
-                    "4",
-                    "−4",
-                    "−16",
-                    "2"
-                ],
-                "correctAnswerIndex": 0,
-                "explanation": "7 − 4x = −9 ⇔ −4x = −16 ⇔ x = 4."
+              "id": "seconde_c_maths_numerique_ch1_p1_ex6",
+              "type": "fill_words",
+              "prompt": "Si f(x) = 7 − 4x, l’antécédent de −9 par f est ___.",
+              "options": ["4","−4","−16"],
+              "correctAnswerIndex": 0,
+              "explanation": "7 − 4x = −9 donne −4x = −16, donc x = 4."
             },
             {
                 "id": "seconde_c_maths_numerique_ch1_p1_ex7",
@@ -194,17 +179,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "konanTip": "L'Astuce du Professeur Konan : On remplace x par 5 : f(5) = 3(5) − 8 = 15 − 8 = 7 !",
                 "keyRule": "Chaque réel x admet au plus UNE SEULE image par f. En revanche, un nombre y peut avoir plusieurs antécédents !",
                 "exercise": {
-                    "id": "seconde_c_maths_numerique_ch1_p1_ex2",
-                    "type": "mcq",
-                    "prompt": "Soit f(x) = 3x − 8. Quelle est l'image de 5 par la fonction f ?",
-                    "options": [
-                        "7",
-                        "15",
-                        "−8",
-                        "1"
-                    ],
-                    "correctAnswerIndex": 0,
-                    "explanation": "On remplace x par 5 : f(5) = 3(5) − 8 = 15 − 8 = 7."
+                  "id": "seconde_c_maths_numerique_ch1_p1_ex2",
+                  "type": "fill_words",
+                  "prompt": "Si f(x) = 3x − 8, l’image de 5 par f est ___.",
+                  "options": ["7","15","−8","1"],
+                  "correctAnswerIndex": 0,
+                  "explanation": "f(5) = 3 × 5 − 8 = 15 − 8 = 7."
                 }
             },
             {
@@ -221,17 +201,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "konanTip": "L'Astuce du Professeur Konan : g(x) = −5 ⇔ x² + 4 = −5 ⇔ x² = −9 !",
                 "keyRule": "Chaque réel x admet au plus UNE SEULE image par f. En revanche, un nombre y peut avoir plusieurs antécédents !",
                 "exercise": {
-                    "id": "seconde_c_maths_numerique_ch1_p1_ex3",
-                    "type": "mcq",
-                    "prompt": "Soit g(x) = x² + 4. Combien d'antécédents réels le nombre −5 admet-il par g ?",
-                    "options": [
-                        "0 (aucun antécédent réel)",
-                        "1 antécédent unique",
-                        "2 antécédents distincts",
-                        "Une infinité"
-                    ],
-                    "correctAnswerIndex": 0,
-                    "explanation": "g(x) = −5 ⇔ x² + 4 = −5 ⇔ x² = −9. Un carré réel étant toujours positif ou nul, cette équation n'a aucune solution réelle."
+                  "id": "seconde_c_maths_numerique_ch1_p1_ex3",
+                  "type": "true_false",
+                  "prompt": "Le nombre −5 n’a aucun antécédent réel par g(x) = x² + 4.",
+                  "options": ["Vrai","Faux"],
+                  "correctAnswerIndex": 0,
+                  "explanation": "Vrai : x² + 4 ≥ 4 pour tout réel x, donc g(x) ne vaut jamais −5."
                 }
             },
             {
@@ -302,17 +277,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "konanTip": "L'Astuce du Professeur Konan : 7 − 4x = −9 ⇔ −4x = −16 ⇔ x = 4 !",
                 "keyRule": "Chaque réel x admet au plus UNE SEULE image par f. En revanche, un nombre y peut avoir plusieurs antécédents !",
                 "exercise": {
-                    "id": "seconde_c_maths_numerique_ch1_p1_ex6",
-                    "type": "mcq",
-                    "prompt": "Soit f(x) = 7 − 4x. Quel est l'antécédent de −9 par f ?",
-                    "options": [
-                        "4",
-                        "−4",
-                        "−16",
-                        "2"
-                    ],
-                    "correctAnswerIndex": 0,
-                    "explanation": "7 − 4x = −9 ⇔ −4x = −16 ⇔ x = 4."
+                  "id": "seconde_c_maths_numerique_ch1_p1_ex6",
+                  "type": "fill_words",
+                  "prompt": "Si f(x) = 7 − 4x, l’antécédent de −9 par f est ___.",
+                  "options": ["4","−4","−16"],
+                  "correctAnswerIndex": 0,
+                  "explanation": "7 − 4x = −9 donne −4x = −16, donc x = 4."
                 }
             },
             {
@@ -395,17 +365,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
         },
         "exercises": [
             {
-                "id": "seconde_c_maths_numerique_ch1_p2_ex1",
-                "type": "mcq",
-                "prompt": "Quel est l'ensemble de définition de la fonction f(x) = 5x⁴ − 2x² + 9 ?",
-                "options": [
-                    "Df = ℝ",
-                    "Df = ℝ \\ {0}",
-                    "Df = [0 ; +∞[",
-                    "Df = ℝ \\ {2 ; 5}"
-                ],
-                "correctAnswerIndex": 0,
-                "explanation": "f est une fonction polynôme du 4e degré. Elle est définie sur ℝ tout entier sans restriction."
+              "id": "seconde_c_maths_numerique_ch1_p2_ex1",
+              "type": "fill_words",
+              "prompt": "L’ensemble de définition de f(x) = 5x⁴ − 2x² + 9 est Df = ___.",
+              "options": ["ℝ","ℝ \\ {0}","[0 ; +∞["],
+              "correctAnswerIndex": 0,
+              "explanation": "Une fonction polynôme est définie sur ℝ tout entier."
             },
             {
                 "id": "seconde_c_maths_numerique_ch1_p2_ex2",
@@ -434,17 +399,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "explanation": "La variable x n'est pas au dénominateur : g est un polynôme de degré 1, donc Dg = ℝ."
             },
             {
-                "id": "seconde_c_maths_numerique_ch1_p2_ex4",
-                "type": "mcq",
-                "prompt": "Soit la fonction constante h(x) = −14. Quel est son ensemble de définition ?",
-                "options": [
-                    "Dh = ℝ",
-                    "Dh = {−14}",
-                    "Dh = ℝ \\ {−14}",
-                    "Dh = ∅"
-                ],
-                "correctAnswerIndex": 0,
-                "explanation": "Une fonction constante est un polynôme de degré 0, définie pour tout réel x ∈ ℝ."
+              "id": "seconde_c_maths_numerique_ch1_p2_ex4",
+              "type": "true_false",
+              "prompt": "La fonction constante h(x) = −14 a pour ensemble de définition {−14}.",
+              "options": ["Vrai","Faux"],
+              "correctAnswerIndex": 1,
+              "explanation": "Faux : on peut calculer h(x) pour tout réel x, donc Dh = ℝ."
             },
             {
                 "id": "seconde_c_maths_numerique_ch1_p2_ex5",
@@ -486,17 +446,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "explanation": "Le dénominateur 5 est une constante non nulle. f(x) = (1/5)x³ − 8/5 est un polynôme, donc Df = ℝ."
             },
             {
-                "id": "seconde_c_maths_numerique_ch1_p2_ex8",
-                "type": "mcq",
-                "prompt": "Quelle écriture sous forme d'intervalle correspond exactement à Df = ℝ ?",
-                "options": [
-                    "]−∞ ; +∞[",
-                    "[−∞ ; +∞]",
-                    "]0 ; +∞[",
-                    "[0 ; +∞["
-                ],
-                "correctAnswerIndex": 0,
-                "explanation": "L'ensemble ℝ s'écrit sous forme d'intervalle ouvert aux infinis : ]−∞ ; +∞[."
+              "id": "seconde_c_maths_numerique_ch1_p2_ex8",
+              "type": "fill_words",
+              "prompt": "Sous forme d’intervalle, Df = ℝ s’écrit ___.",
+              "options": ["]−∞ ; +∞[","[−∞ ; +∞]","]0 ; +∞["],
+              "correctAnswerIndex": 0,
+              "explanation": "Les infinis ne sont jamais atteints : les crochets sont toujours ouverts de leur côté."
             }
         ],
         "formulas": [
@@ -521,17 +476,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "konanTip": "L'Astuce du Professeur Konan : f est une fonction polynôme du 4e degré !",
                 "keyRule": "Toute fonction polynôme (constante, affine, second degré, degré n) est définie sur ℝ tout entier !",
                 "exercise": {
-                    "id": "seconde_c_maths_numerique_ch1_p2_ex1",
-                    "type": "mcq",
-                    "prompt": "Quel est l'ensemble de définition de la fonction f(x) = 5x⁴ − 2x² + 9 ?",
-                    "options": [
-                        "Df = ℝ",
-                        "Df = ℝ \\ {0}",
-                        "Df = [0 ; +∞[",
-                        "Df = ℝ \\ {2 ; 5}"
-                    ],
-                    "correctAnswerIndex": 0,
-                    "explanation": "f est une fonction polynôme du 4e degré. Elle est définie sur ℝ tout entier sans restriction."
+                  "id": "seconde_c_maths_numerique_ch1_p2_ex1",
+                  "type": "fill_words",
+                  "prompt": "L’ensemble de définition de f(x) = 5x⁴ − 2x² + 9 est Df = ___.",
+                  "options": ["ℝ","ℝ \\ {0}","[0 ; +∞["],
+                  "correctAnswerIndex": 0,
+                  "explanation": "Une fonction polynôme est définie sur ℝ tout entier."
                 }
             },
             {
@@ -602,17 +552,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "konanTip": "L'Astuce du Professeur Konan : Une fonction constante est un polynôme de degré 0, définie pour tout réel x ∈ ℝ !",
                 "keyRule": "Toute fonction polynôme (constante, affine, second degré, degré n) est définie sur ℝ tout entier !",
                 "exercise": {
-                    "id": "seconde_c_maths_numerique_ch1_p2_ex4",
-                    "type": "mcq",
-                    "prompt": "Soit la fonction constante h(x) = −14. Quel est son ensemble de définition ?",
-                    "options": [
-                        "Dh = ℝ",
-                        "Dh = {−14}",
-                        "Dh = ℝ \\ {−14}",
-                        "Dh = ∅"
-                    ],
-                    "correctAnswerIndex": 0,
-                    "explanation": "Une fonction constante est un polynôme de degré 0, définie pour tout réel x ∈ ℝ."
+                  "id": "seconde_c_maths_numerique_ch1_p2_ex4",
+                  "type": "true_false",
+                  "prompt": "La fonction constante h(x) = −14 a pour ensemble de définition {−14}.",
+                  "options": ["Vrai","Faux"],
+                  "correctAnswerIndex": 1,
+                  "explanation": "Faux : on peut calculer h(x) pour tout réel x, donc Dh = ℝ."
                 }
             },
             {
@@ -710,17 +655,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "konanTip": "L'Astuce du Professeur Konan : L'ensemble ℝ s'écrit sous forme d'intervalle ouvert aux infinis : ]−∞ ; +∞[ !",
                 "keyRule": "Toute fonction polynôme (constante, affine, second degré, degré n) est définie sur ℝ tout entier !",
                 "exercise": {
-                    "id": "seconde_c_maths_numerique_ch1_p2_ex8",
-                    "type": "mcq",
-                    "prompt": "Quelle écriture sous forme d'intervalle correspond exactement à Df = ℝ ?",
-                    "options": [
-                        "]−∞ ; +∞[",
-                        "[−∞ ; +∞]",
-                        "]0 ; +∞[",
-                        "[0 ; +∞["
-                    ],
-                    "correctAnswerIndex": 0,
-                    "explanation": "L'ensemble ℝ s'écrit sous forme d'intervalle ouvert aux infinis : ]−∞ ; +∞[."
+                  "id": "seconde_c_maths_numerique_ch1_p2_ex8",
+                  "type": "fill_words",
+                  "prompt": "Sous forme d’intervalle, Df = ℝ s’écrit ___.",
+                  "options": ["]−∞ ; +∞[","[−∞ ; +∞]","]0 ; +∞["],
+                  "correctAnswerIndex": 0,
+                  "explanation": "Les infinis ne sont jamais atteints : les crochets sont toujours ouverts de leur côté."
                 }
             }
         ]
@@ -762,17 +702,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "explanation": "La fonction existe si x − 4 ≠ 0, soit x ≠ 4. Donc Df = ℝ \\ {4}."
             },
             {
-                "id": "seconde_c_maths_numerique_ch1_p3_ex2",
-                "type": "mcq",
-                "prompt": "Quel est l'ensemble de définition de g(x) = 1 / (3x + 9) ?",
-                "options": [
-                    "Dg = ℝ \\ {−3}",
-                    "Dg = ℝ \\ {3}",
-                    "Dg = ]−3 ; +∞[",
-                    "Dg = ℝ \\ {0}"
-                ],
-                "correctAnswerIndex": 0,
-                "explanation": "3x + 9 = 0 ⇔ 3x = −9 ⇔ x = −3. D'où Dg = ℝ \\ {−3}."
+              "id": "seconde_c_maths_numerique_ch1_p3_ex2",
+              "type": "fill_words",
+              "prompt": "L’ensemble de définition de g(x) = 1 / (3x + 9) est Dg = ___.",
+              "options": ["ℝ \\ {−3}","ℝ \\ {3}","ℝ \\ {0}"],
+              "correctAnswerIndex": 0,
+              "explanation": "3x + 9 = 0 pour x = −3 : c’est la seule valeur interdite."
             },
             {
                 "id": "seconde_c_maths_numerique_ch1_p3_ex3",
@@ -801,30 +736,20 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "explanation": "Pour tout x ∈ ℝ, x² ≥ 0 donc x² + 4 ≥ 4 > 0. Le dénominateur ne s'annule jamais dans ℝ : Dk = ℝ."
             },
             {
-                "id": "seconde_c_maths_numerique_ch1_p3_ex5",
-                "type": "mcq",
-                "prompt": "Soit f(x) = (x² − 4) / (x − 2). Quel est l'ensemble de définition Df ?",
-                "options": [
-                    "Df = ℝ \\ {2}",
-                    "Df = ℝ (car on peut simplifier par x − 2)",
-                    "Df = ℝ \\ {−2 ; 2}",
-                    "Df = [2 ; +∞["
-                ],
-                "correctAnswerIndex": 0,
-                "explanation": "L'ensemble de définition se détermine TOUJOURS avant toute simplification algébrique. Le dénominateur x − 2 s'annule en 2, donc Df = ℝ \\ {2}."
+              "id": "seconde_c_maths_numerique_ch1_p3_ex5",
+              "type": "true_false",
+              "prompt": "Pour f(x) = (x² − 4) / (x − 2), on a Df = ℝ \\ {2}, même si l’expression se simplifie.",
+              "options": ["Vrai","Faux"],
+              "correctAnswerIndex": 0,
+              "explanation": "Vrai : on cherche le domaine sur l’expression de départ, où x − 2 ne doit pas valoir 0."
             },
             {
-                "id": "seconde_c_maths_numerique_ch1_p3_ex6",
-                "type": "mcq",
-                "prompt": "Soit g(x) = (4x + 1) / (x(x − 5)). Quelles sont les valeurs interdites ?",
-                "options": [
-                    "0 et 5",
-                    "5 uniquement",
-                    "0 et −5",
-                    "−1/4"
-                ],
-                "correctAnswerIndex": 0,
-                "explanation": "x(x − 5) = 0 ⇔ x = 0 ou x = 5. Les deux valeurs interdites sont 0 et 5."
+              "id": "seconde_c_maths_numerique_ch1_p3_ex6",
+              "type": "fill_words",
+              "prompt": "Les valeurs interdites de g(x) = (4x + 1) / (x(x − 5)) sont ___.",
+              "options": ["0 et 5","5 uniquement","0 et −5"],
+              "correctAnswerIndex": 0,
+              "explanation": "Le dénominateur x(x − 5) s’annule pour x = 0 et pour x = 5."
             },
             {
                 "id": "seconde_c_maths_numerique_ch1_p3_ex7",
@@ -902,17 +827,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "konanTip": "L'Astuce du Professeur Konan : 3x + 9 = 0 ⇔ 3x = −9 ⇔ x = −3 !",
                 "keyRule": "Une fraction rationnelle existe si et seulement si son dénominateur est différent de 0 : Q(x) ≠ 0 !",
                 "exercise": {
-                    "id": "seconde_c_maths_numerique_ch1_p3_ex2",
-                    "type": "mcq",
-                    "prompt": "Quel est l'ensemble de définition de g(x) = 1 / (3x + 9) ?",
-                    "options": [
-                        "Dg = ℝ \\ {−3}",
-                        "Dg = ℝ \\ {3}",
-                        "Dg = ]−3 ; +∞[",
-                        "Dg = ℝ \\ {0}"
-                    ],
-                    "correctAnswerIndex": 0,
-                    "explanation": "3x + 9 = 0 ⇔ 3x = −9 ⇔ x = −3. D'où Dg = ℝ \\ {−3}."
+                  "id": "seconde_c_maths_numerique_ch1_p3_ex2",
+                  "type": "fill_words",
+                  "prompt": "L’ensemble de définition de g(x) = 1 / (3x + 9) est Dg = ___.",
+                  "options": ["ℝ \\ {−3}","ℝ \\ {3}","ℝ \\ {0}"],
+                  "correctAnswerIndex": 0,
+                  "explanation": "3x + 9 = 0 pour x = −3 : c’est la seule valeur interdite."
                 }
             },
             {
@@ -983,17 +903,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "konanTip": "L'Astuce du Professeur Konan : L'ensemble de définition se détermine TOUJOURS avant toute simplification algébrique !",
                 "keyRule": "Une fraction rationnelle existe si et seulement si son dénominateur est différent de 0 : Q(x) ≠ 0 !",
                 "exercise": {
-                    "id": "seconde_c_maths_numerique_ch1_p3_ex5",
-                    "type": "mcq",
-                    "prompt": "Soit f(x) = (x² − 4) / (x − 2). Quel est l'ensemble de définition Df ?",
-                    "options": [
-                        "Df = ℝ \\ {2}",
-                        "Df = ℝ (car on peut simplifier par x − 2)",
-                        "Df = ℝ \\ {−2 ; 2}",
-                        "Df = [2 ; +∞["
-                    ],
-                    "correctAnswerIndex": 0,
-                    "explanation": "L'ensemble de définition se détermine TOUJOURS avant toute simplification algébrique. Le dénominateur x − 2 s'annule en 2, donc Df = ℝ \\ {2}."
+                  "id": "seconde_c_maths_numerique_ch1_p3_ex5",
+                  "type": "true_false",
+                  "prompt": "Pour f(x) = (x² − 4) / (x − 2), on a Df = ℝ \\ {2}, même si l’expression se simplifie.",
+                  "options": ["Vrai","Faux"],
+                  "correctAnswerIndex": 0,
+                  "explanation": "Vrai : on cherche le domaine sur l’expression de départ, où x − 2 ne doit pas valoir 0."
                 }
             },
             {
@@ -1010,17 +925,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "konanTip": "L'Astuce du Professeur Konan : x(x − 5) = 0 ⇔ x = 0 ou x = 5 !",
                 "keyRule": "Une fraction rationnelle existe si et seulement si son dénominateur est différent de 0 : Q(x) ≠ 0 !",
                 "exercise": {
-                    "id": "seconde_c_maths_numerique_ch1_p3_ex6",
-                    "type": "mcq",
-                    "prompt": "Soit g(x) = (4x + 1) / (x(x − 5)). Quelles sont les valeurs interdites ?",
-                    "options": [
-                        "0 et 5",
-                        "5 uniquement",
-                        "0 et −5",
-                        "−1/4"
-                    ],
-                    "correctAnswerIndex": 0,
-                    "explanation": "x(x − 5) = 0 ⇔ x = 0 ou x = 5. Les deux valeurs interdites sont 0 et 5."
+                  "id": "seconde_c_maths_numerique_ch1_p3_ex6",
+                  "type": "fill_words",
+                  "prompt": "Les valeurs interdites de g(x) = (4x + 1) / (x(x − 5)) sont ___.",
+                  "options": ["0 et 5","5 uniquement","0 et −5"],
+                  "correctAnswerIndex": 0,
+                  "explanation": "Le dénominateur x(x − 5) s’annule pour x = 0 et pour x = 5."
                 }
             },
             {
@@ -1103,17 +1013,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
         },
         "exercises": [
             {
-                "id": "seconde_c_maths_numerique_ch1_p4_ex1",
-                "type": "mcq",
-                "prompt": "Quel est l'ensemble de définition de la fonction f(x) = √(3x − 6) ?",
-                "options": [
-                    "Df = [2 ; +∞[",
-                    "Df = ]2 ; +∞[",
-                    "Df = ]−∞ ; 2]",
-                    "Df = ℝ \\ {2}"
-                ],
-                "correctAnswerIndex": 0,
-                "explanation": "3x − 6 ≥ 0 ⇔ 3x ≥ 6 ⇔ x ≥ 2. D'où Df = [2 ; +∞[ (crochet fermé en 2 car √0 = 0 existe)."
+              "id": "seconde_c_maths_numerique_ch1_p4_ex1",
+              "type": "fill_words",
+              "prompt": "L’ensemble de définition de f(x) = √(3x − 6) est Df = ___.",
+              "options": ["[2 ; +∞[","]2 ; +∞[","]−∞ ; 2]"],
+              "correctAnswerIndex": 0,
+              "explanation": "3x − 6 ≥ 0 donne x ≥ 2 ; la borne 2 est incluse car √0 = 0."
             },
             {
                 "id": "seconde_c_maths_numerique_ch1_p4_ex2",
@@ -1142,17 +1047,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "explanation": "x² − 16 ≥ 0 ⇔ (x − 4)(x + 4) ≥ 0. Le trinôme est positif à l'extérieur des racines : Dh = ]−∞ ; −4] ∪ [4 ; +∞[."
             },
             {
-                "id": "seconde_c_maths_numerique_ch1_p4_ex4",
-                "type": "mcq",
-                "prompt": "Quel est l'ensemble de définition de k(x) = √(9 − x²) ?",
-                "options": [
-                    "Dk = [−3 ; 3]",
-                    "Dk = ]−∞ ; −3] ∪ [3 ; +∞[",
-                    "Dk = [0 ; 3]",
-                    "Dk = [3 ; +∞["
-                ],
-                "correctAnswerIndex": 0,
-                "explanation": "9 − x² ≥ 0 ⇔ (3 − x)(3 + x) ≥ 0. Le coefficient de x² étant négatif (−1), l'expression est positive à l'intérieur des racines : Dk = [−3 ; 3]."
+              "id": "seconde_c_maths_numerique_ch1_p4_ex4",
+              "type": "true_false",
+              "prompt": "L’ensemble de définition de k(x) = √(9 − x²) est ]−∞ ; −3] ∪ [3 ; +∞[.",
+              "options": ["Vrai","Faux"],
+              "correctAnswerIndex": 1,
+              "explanation": "Faux : il faut 9 − x² ≥ 0, soit x² ≤ 9, donc Dk = [−3 ; 3]."
             },
             {
                 "id": "seconde_c_maths_numerique_ch1_p4_ex5",
@@ -1181,17 +1081,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "explanation": "Pour tout x ∈ ℝ, x² ≥ 0, donc x² + 9 ≥ 9 > 0. L'expression sous la racine est toujours strictement positive, donc Df = ℝ."
             },
             {
-                "id": "seconde_c_maths_numerique_ch1_p4_ex7",
-                "type": "mcq",
-                "prompt": "Quel est l'ensemble de définition de g(x) = √(4x + 12) ?",
-                "options": [
-                    "Dg = [−3 ; +∞[",
-                    "Dg = ]−3 ; +∞[",
-                    "Dg = [3 ; +∞[",
-                    "Dg = ]−∞ ; −3]"
-                ],
-                "correctAnswerIndex": 0,
-                "explanation": "4x + 12 ≥ 0 ⇔ 4x ≥ −12 ⇔ x ≥ −3. Dg = [−3 ; +∞[."
+              "id": "seconde_c_maths_numerique_ch1_p4_ex7",
+              "type": "fill_words",
+              "prompt": "L’ensemble de définition de g(x) = √(4x + 12) est Dg = ___.",
+              "options": ["[−3 ; +∞[","]−3 ; +∞[","[3 ; +∞["],
+              "correctAnswerIndex": 0,
+              "explanation": "4x + 12 ≥ 0 donne x ≥ −3, borne incluse."
             },
             {
                 "id": "seconde_c_maths_numerique_ch1_p4_ex8",
@@ -1229,17 +1124,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "konanTip": "L'Astuce du Professeur Konan : 3x − 6 ≥ 0 ⇔ 3x ≥ 6 ⇔ x ≥ 2 !",
                 "keyRule": "L'expression située sous une racine carrée doit obligatoirement être supérieure ou égale à zéro : U(x) ≥ 0 !",
                 "exercise": {
-                    "id": "seconde_c_maths_numerique_ch1_p4_ex1",
-                    "type": "mcq",
-                    "prompt": "Quel est l'ensemble de définition de la fonction f(x) = √(3x − 6) ?",
-                    "options": [
-                        "Df = [2 ; +∞[",
-                        "Df = ]2 ; +∞[",
-                        "Df = ]−∞ ; 2]",
-                        "Df = ℝ \\ {2}"
-                    ],
-                    "correctAnswerIndex": 0,
-                    "explanation": "3x − 6 ≥ 0 ⇔ 3x ≥ 6 ⇔ x ≥ 2. D'où Df = [2 ; +∞[ (crochet fermé en 2 car √0 = 0 existe)."
+                  "id": "seconde_c_maths_numerique_ch1_p4_ex1",
+                  "type": "fill_words",
+                  "prompt": "L’ensemble de définition de f(x) = √(3x − 6) est Df = ___.",
+                  "options": ["[2 ; +∞[","]2 ; +∞[","]−∞ ; 2]"],
+                  "correctAnswerIndex": 0,
+                  "explanation": "3x − 6 ≥ 0 donne x ≥ 2 ; la borne 2 est incluse car √0 = 0."
                 }
             },
             {
@@ -1310,17 +1200,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "konanTip": "L'Astuce du Professeur Konan : 9 − x² ≥ 0 ⇔ (3 − x)(3 + x) ≥ 0 !",
                 "keyRule": "L'expression située sous une racine carrée doit obligatoirement être supérieure ou égale à zéro : U(x) ≥ 0 !",
                 "exercise": {
-                    "id": "seconde_c_maths_numerique_ch1_p4_ex4",
-                    "type": "mcq",
-                    "prompt": "Quel est l'ensemble de définition de k(x) = √(9 − x²) ?",
-                    "options": [
-                        "Dk = [−3 ; 3]",
-                        "Dk = ]−∞ ; −3] ∪ [3 ; +∞[",
-                        "Dk = [0 ; 3]",
-                        "Dk = [3 ; +∞["
-                    ],
-                    "correctAnswerIndex": 0,
-                    "explanation": "9 − x² ≥ 0 ⇔ (3 − x)(3 + x) ≥ 0. Le coefficient de x² étant négatif (−1), l'expression est positive à l'intérieur des racines : Dk = [−3 ; 3]."
+                  "id": "seconde_c_maths_numerique_ch1_p4_ex4",
+                  "type": "true_false",
+                  "prompt": "L’ensemble de définition de k(x) = √(9 − x²) est ]−∞ ; −3] ∪ [3 ; +∞[.",
+                  "options": ["Vrai","Faux"],
+                  "correctAnswerIndex": 1,
+                  "explanation": "Faux : il faut 9 − x² ≥ 0, soit x² ≤ 9, donc Dk = [−3 ; 3]."
                 }
             },
             {
@@ -1391,17 +1276,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "konanTip": "L'Astuce du Professeur Konan : 4x + 12 ≥ 0 ⇔ 4x ≥ −12 ⇔ x ≥ −3 !",
                 "keyRule": "L'expression située sous une racine carrée doit obligatoirement être supérieure ou égale à zéro : U(x) ≥ 0 !",
                 "exercise": {
-                    "id": "seconde_c_maths_numerique_ch1_p4_ex7",
-                    "type": "mcq",
-                    "prompt": "Quel est l'ensemble de définition de g(x) = √(4x + 12) ?",
-                    "options": [
-                        "Dg = [−3 ; +∞[",
-                        "Dg = ]−3 ; +∞[",
-                        "Dg = [3 ; +∞[",
-                        "Dg = ]−∞ ; −3]"
-                    ],
-                    "correctAnswerIndex": 0,
-                    "explanation": "4x + 12 ≥ 0 ⇔ 4x ≥ −12 ⇔ x ≥ −3. Dg = [−3 ; +∞[."
+                  "id": "seconde_c_maths_numerique_ch1_p4_ex7",
+                  "type": "fill_words",
+                  "prompt": "L’ensemble de définition de g(x) = √(4x + 12) est Dg = ___.",
+                  "options": ["[−3 ; +∞[","]−3 ; +∞[","[3 ; +∞["],
+                  "correctAnswerIndex": 0,
+                  "explanation": "4x + 12 ≥ 0 donne x ≥ −3, borne incluse."
                 }
             },
             {
@@ -1457,17 +1337,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
         },
         "exercises": [
             {
-                "id": "seconde_c_maths_numerique_ch1_p5_ex1",
-                "type": "mcq",
-                "prompt": "Quel est l'ensemble de définition de la fonction f(x) = 1 / √(x − 3) ?",
-                "options": [
-                    "Df = ]3 ; +∞[",
-                    "Df = [3 ; +∞[",
-                    "Df = ℝ \\ {3}",
-                    "Df = ]−∞ ; 3["
-                ],
-                "correctAnswerIndex": 0,
-                "explanation": "La racine est au dénominateur, donc x − 3 > 0 ⇔ x > 3. Df = ]3 ; +∞[ (crochet ouvert en 3)."
+              "id": "seconde_c_maths_numerique_ch1_p5_ex1",
+              "type": "fill_words",
+              "prompt": "L’ensemble de définition de f(x) = 1 / √(x − 3) est Df = ___.",
+              "options": ["]3 ; +∞[","[3 ; +∞[","ℝ \\ {3}"],
+              "correctAnswerIndex": 0,
+              "explanation": "Il faut x − 3 > 0 (strictement, car la racine est au dénominateur), donc x > 3."
             },
             {
                 "id": "seconde_c_maths_numerique_ch1_p5_ex2",
@@ -1509,30 +1384,20 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "explanation": "x² − 25 > 0 ⇔ (x − 5)(x + 5) > 0. Inégalité stricte à l'extérieur des racines : Dk = ]−∞ ; −5[ ∪ ]5 ; +∞[."
             },
             {
-                "id": "seconde_c_maths_numerique_ch1_p5_ex5",
-                "type": "mcq",
-                "prompt": "Pourquoi la borne 2 est-elle exclue dans le domaine de f(x) = 1 / √(2x − 4) ?",
-                "options": [
-                    "Parce que pour x = 2, le dénominateur vaut √(0) = 0, et la division par zéro est impossible dans ℝ",
-                    "Parce que 2 est un nombre négatif",
-                    "Parce que la racine carrée de 2 n'existe pas",
-                    "Par convention sans justification"
-                ],
-                "correctAnswerIndex": 0,
-                "explanation": "Pour x = 2, le dénominateur s'annule, ce qui est strictement interdit dans ℝ."
+              "id": "seconde_c_maths_numerique_ch1_p5_ex5",
+              "type": "true_false",
+              "prompt": "Pour f(x) = 1 / √(2x − 4), la borne 2 est exclue car le dénominateur vaudrait √0 = 0.",
+              "options": ["Vrai","Faux"],
+              "correctAnswerIndex": 0,
+              "explanation": "Vrai : la division par zéro est impossible, donc x = 2 est interdit."
             },
             {
-                "id": "seconde_c_maths_numerique_ch1_p5_ex6",
-                "type": "mcq",
-                "prompt": "Soit f(x) = 5 / √(4 − x²). Quel est l'ensemble de définition Df ?",
-                "options": [
-                    "Df = ]−2 ; 2[",
-                    "Df = [−2 ; 2]",
-                    "Df = ]−∞ ; −2[ ∪ ]2 ; +∞[",
-                    "Df = ℝ \\ {−2 ; 2}"
-                ],
-                "correctAnswerIndex": 0,
-                "explanation": "4 − x² > 0 ⇔ (2 − x)(2 + x) > 0. Le coefficient de x² étant négatif, l'inégalité stricte est vérifiée à l'intérieur des racines : Df = ]−2 ; 2[."
+              "id": "seconde_c_maths_numerique_ch1_p5_ex6",
+              "type": "fill_words",
+              "prompt": "L’ensemble de définition de f(x) = 5 / √(4 − x²) est Df = ___.",
+              "options": ["]−2 ; 2[","[−2 ; 2]","ℝ \\ {−2 ; 2}"],
+              "correctAnswerIndex": 0,
+              "explanation": "Il faut 4 − x² > 0, soit −2 < x < 2."
             },
             {
                 "id": "seconde_c_maths_numerique_ch1_p5_ex7",
@@ -1583,17 +1448,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "konanTip": "L'Astuce du Professeur Konan : La racine est au dénominateur, donc x − 3 > 0 ⇔ x > 3 !",
                 "keyRule": "Quand la racine est au dénominateur, la condition devient STRICTEMENT SUPÉRIEURE À ZÉRO : Q(x) > 0 !",
                 "exercise": {
-                    "id": "seconde_c_maths_numerique_ch1_p5_ex1",
-                    "type": "mcq",
-                    "prompt": "Quel est l'ensemble de définition de la fonction f(x) = 1 / √(x − 3) ?",
-                    "options": [
-                        "Df = ]3 ; +∞[",
-                        "Df = [3 ; +∞[",
-                        "Df = ℝ \\ {3}",
-                        "Df = ]−∞ ; 3["
-                    ],
-                    "correctAnswerIndex": 0,
-                    "explanation": "La racine est au dénominateur, donc x − 3 > 0 ⇔ x > 3. Df = ]3 ; +∞[ (crochet ouvert en 3)."
+                  "id": "seconde_c_maths_numerique_ch1_p5_ex1",
+                  "type": "fill_words",
+                  "prompt": "L’ensemble de définition de f(x) = 1 / √(x − 3) est Df = ___.",
+                  "options": ["]3 ; +∞[","[3 ; +∞[","ℝ \\ {3}"],
+                  "correctAnswerIndex": 0,
+                  "explanation": "Il faut x − 3 > 0 (strictement, car la racine est au dénominateur), donc x > 3."
                 }
             },
             {
@@ -1691,17 +1551,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "konanTip": "L'Astuce du Professeur Konan : Pour x = 2, le dénominateur s'annule, ce qui est strictement interdit dans ℝ !",
                 "keyRule": "Quand la racine est au dénominateur, la condition devient STRICTEMENT SUPÉRIEURE À ZÉRO : Q(x) > 0 !",
                 "exercise": {
-                    "id": "seconde_c_maths_numerique_ch1_p5_ex5",
-                    "type": "mcq",
-                    "prompt": "Pourquoi la borne 2 est-elle exclue dans le domaine de f(x) = 1 / √(2x − 4) ?",
-                    "options": [
-                        "Parce que pour x = 2, le dénominateur vaut √(0) = 0, et la division par zéro est impossible dans ℝ",
-                        "Parce que 2 est un nombre négatif",
-                        "Parce que la racine carrée de 2 n'existe pas",
-                        "Par convention sans justification"
-                    ],
-                    "correctAnswerIndex": 0,
-                    "explanation": "Pour x = 2, le dénominateur s'annule, ce qui est strictement interdit dans ℝ."
+                  "id": "seconde_c_maths_numerique_ch1_p5_ex5",
+                  "type": "true_false",
+                  "prompt": "Pour f(x) = 1 / √(2x − 4), la borne 2 est exclue car le dénominateur vaudrait √0 = 0.",
+                  "options": ["Vrai","Faux"],
+                  "correctAnswerIndex": 0,
+                  "explanation": "Vrai : la division par zéro est impossible, donc x = 2 est interdit."
                 }
             },
             {
@@ -1718,17 +1573,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "konanTip": "L'Astuce du Professeur Konan : 4 − x² > 0 ⇔ (2 − x)(2 + x) > 0 !",
                 "keyRule": "Quand la racine est au dénominateur, la condition devient STRICTEMENT SUPÉRIEURE À ZÉRO : Q(x) > 0 !",
                 "exercise": {
-                    "id": "seconde_c_maths_numerique_ch1_p5_ex6",
-                    "type": "mcq",
-                    "prompt": "Soit f(x) = 5 / √(4 − x²). Quel est l'ensemble de définition Df ?",
-                    "options": [
-                        "Df = ]−2 ; 2[",
-                        "Df = [−2 ; 2]",
-                        "Df = ]−∞ ; −2[ ∪ ]2 ; +∞[",
-                        "Df = ℝ \\ {−2 ; 2}"
-                    ],
-                    "correctAnswerIndex": 0,
-                    "explanation": "4 − x² > 0 ⇔ (2 − x)(2 + x) > 0. Le coefficient de x² étant négatif, l'inégalité stricte est vérifiée à l'intérieur des racines : Df = ]−2 ; 2[."
+                  "id": "seconde_c_maths_numerique_ch1_p5_ex6",
+                  "type": "fill_words",
+                  "prompt": "L’ensemble de définition de f(x) = 5 / √(4 − x²) est Df = ___.",
+                  "options": ["]−2 ; 2[","[−2 ; 2]","ℝ \\ {−2 ; 2}"],
+                  "correctAnswerIndex": 0,
+                  "explanation": "Il faut 4 − x² > 0, soit −2 < x < 2."
                 }
             },
             {
@@ -1811,17 +1661,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
         },
         "exercises": [
             {
-                "id": "seconde_c_maths_numerique_ch1_p6_ex1",
-                "type": "mcq",
-                "prompt": "Soit f(x) = 3x² − 4x + 1. Quelle est l'image de −3 par f ?",
-                "options": [
-                    "40",
-                    "16",
-                    "−14",
-                    "−38"
-                ],
-                "correctAnswerIndex": 0,
-                "explanation": "f(−3) = 3(−3)² − 4(−3) + 1 = 3(9) + 12 + 1 = 27 + 12 + 1 = 40."
+              "id": "seconde_c_maths_numerique_ch1_p6_ex1",
+              "type": "fill_words",
+              "prompt": "Si f(x) = 3x² − 4x + 1, alors f(−3) = ___.",
+              "options": ["40","16","−14"],
+              "correctAnswerIndex": 0,
+              "explanation": "f(−3) = 3 × 9 + 12 + 1 = 40."
             },
             {
                 "id": "seconde_c_maths_numerique_ch1_p6_ex2",
@@ -1837,17 +1682,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "explanation": "g(−1) = (2(−1) − 1) / (−1 + 3) = (−2 − 1) / 2 = −3/2."
             },
             {
-                "id": "seconde_c_maths_numerique_ch1_p6_ex3",
-                "type": "mcq",
-                "prompt": "Soit h(x) = x³ − 2x² + 5. Quelle est l'image de 2 par h ?",
-                "options": [
-                    "5",
-                    "13",
-                    "0",
-                    "9"
-                ],
-                "correctAnswerIndex": 0,
-                "explanation": "h(2) = (2)³ − 2(2)² + 5 = 8 − 8 + 5 = 5."
+              "id": "seconde_c_maths_numerique_ch1_p6_ex3",
+              "type": "fill_words",
+              "prompt": "Si h(x) = x³ − 2x² + 5, alors h(2) = ___.",
+              "options": ["5","13","9"],
+              "correctAnswerIndex": 0,
+              "explanation": "h(2) = 8 − 8 + 5 = 5."
             },
             {
                 "id": "seconde_c_maths_numerique_ch1_p6_ex4",
@@ -1863,17 +1703,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "explanation": "f(8) = √(2(8) + 9) = √(16 + 9) = √25 = 5."
             },
             {
-                "id": "seconde_c_maths_numerique_ch1_p6_ex5",
-                "type": "mcq",
-                "prompt": "Quelle erreur fréquente commettent les élèves lors du calcul de f(−4) pour f(x) = x² ?",
-                "options": [
-                    "Écrire −4² = −16 au lieu de (−4)² = 16",
-                    "Calculer −4 × 2 = −8",
-                    "Inverser l'ordre des termes",
-                    "Oublier d'additionner 1"
-                ],
-                "correctAnswerIndex": 0,
-                "explanation": "Remplacer x par −4 exige (−4)² = (−4) × (−4) = +16, alors que la calculatrice sans parenthèses donne −4² = −16."
+              "id": "seconde_c_maths_numerique_ch1_p6_ex5",
+              "type": "true_false",
+              "prompt": "Pour f(x) = x², on a f(−4) = −4² = −16.",
+              "options": ["Vrai","Faux"],
+              "correctAnswerIndex": 1,
+              "explanation": "Faux : il faut des parenthèses, f(−4) = (−4)² = 16."
             },
             {
                 "id": "seconde_c_maths_numerique_ch1_p6_ex6",
@@ -1937,17 +1772,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "konanTip": "L'Astuce du Professeur Konan : f(−3) = 3(−3)² − 4(−3) + 1 = 3(9) + 12 + 1 = 27 + 12 + 1 = 40 !",
                 "keyRule": "Quand tu remplaces x par un nombre négatif, entoure-le toujours de parenthèses : (−a)² = +a² !",
                 "exercise": {
-                    "id": "seconde_c_maths_numerique_ch1_p6_ex1",
-                    "type": "mcq",
-                    "prompt": "Soit f(x) = 3x² − 4x + 1. Quelle est l'image de −3 par f ?",
-                    "options": [
-                        "40",
-                        "16",
-                        "−14",
-                        "−38"
-                    ],
-                    "correctAnswerIndex": 0,
-                    "explanation": "f(−3) = 3(−3)² − 4(−3) + 1 = 3(9) + 12 + 1 = 27 + 12 + 1 = 40."
+                  "id": "seconde_c_maths_numerique_ch1_p6_ex1",
+                  "type": "fill_words",
+                  "prompt": "Si f(x) = 3x² − 4x + 1, alors f(−3) = ___.",
+                  "options": ["40","16","−14"],
+                  "correctAnswerIndex": 0,
+                  "explanation": "f(−3) = 3 × 9 + 12 + 1 = 40."
                 }
             },
             {
@@ -1991,17 +1821,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "konanTip": "L'Astuce du Professeur Konan : h(2) = (2)³ − 2(2)² + 5 = 8 − 8 + 5 = 5 !",
                 "keyRule": "Quand tu remplaces x par un nombre négatif, entoure-le toujours de parenthèses : (−a)² = +a² !",
                 "exercise": {
-                    "id": "seconde_c_maths_numerique_ch1_p6_ex3",
-                    "type": "mcq",
-                    "prompt": "Soit h(x) = x³ − 2x² + 5. Quelle est l'image de 2 par h ?",
-                    "options": [
-                        "5",
-                        "13",
-                        "0",
-                        "9"
-                    ],
-                    "correctAnswerIndex": 0,
-                    "explanation": "h(2) = (2)³ − 2(2)² + 5 = 8 − 8 + 5 = 5."
+                  "id": "seconde_c_maths_numerique_ch1_p6_ex3",
+                  "type": "fill_words",
+                  "prompt": "Si h(x) = x³ − 2x² + 5, alors h(2) = ___.",
+                  "options": ["5","13","9"],
+                  "correctAnswerIndex": 0,
+                  "explanation": "h(2) = 8 − 8 + 5 = 5."
                 }
             },
             {
@@ -2045,17 +1870,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "konanTip": "L'Astuce du Professeur Konan : Remplacer x par −4 exige (−4)² = (−4) × (−4) = +16, alors que la calculatrice sans parenthèses donne −4² = −16 !",
                 "keyRule": "Quand tu remplaces x par un nombre négatif, entoure-le toujours de parenthèses : (−a)² = +a² !",
                 "exercise": {
-                    "id": "seconde_c_maths_numerique_ch1_p6_ex5",
-                    "type": "mcq",
-                    "prompt": "Quelle erreur fréquente commettent les élèves lors du calcul de f(−4) pour f(x) = x² ?",
-                    "options": [
-                        "Écrire −4² = −16 au lieu de (−4)² = 16",
-                        "Calculer −4 × 2 = −8",
-                        "Inverser l'ordre des termes",
-                        "Oublier d'additionner 1"
-                    ],
-                    "correctAnswerIndex": 0,
-                    "explanation": "Remplacer x par −4 exige (−4)² = (−4) × (−4) = +16, alors que la calculatrice sans parenthèses donne −4² = −16."
+                  "id": "seconde_c_maths_numerique_ch1_p6_ex5",
+                  "type": "true_false",
+                  "prompt": "Pour f(x) = x², on a f(−4) = −4² = −16.",
+                  "options": ["Vrai","Faux"],
+                  "correctAnswerIndex": 1,
+                  "explanation": "Faux : il faut des parenthèses, f(−4) = (−4)² = 16."
                 }
             },
             {
@@ -2165,17 +1985,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
         },
         "exercises": [
             {
-                "id": "seconde_c_maths_numerique_ch1_p7_ex1",
-                "type": "mcq",
-                "prompt": "Soit f(x) = 4x − 11. Quel est l'antécédent de 9 par f ?",
-                "options": [
-                    "5",
-                    "−5",
-                    "20",
-                    "2"
-                ],
-                "correctAnswerIndex": 0,
-                "explanation": "4x − 11 = 9 ⇔ 4x = 20 ⇔ x = 5."
+              "id": "seconde_c_maths_numerique_ch1_p7_ex1",
+              "type": "fill_words",
+              "prompt": "Si f(x) = 4x − 11, l’antécédent de 9 par f est ___.",
+              "options": ["5","−5","20"],
+              "correctAnswerIndex": 0,
+              "explanation": "4x − 11 = 9 donne 4x = 20, donc x = 5."
             },
             {
                 "id": "seconde_c_maths_numerique_ch1_p7_ex2",
@@ -2204,30 +2019,20 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "explanation": "(3x + 2) / (x − 4) = 2 ⇔ 3x + 2 = 2(x − 4) = 2x − 8 ⇔ x = −10. Comme −10 ≠ 4, −10 est l'unique antécédent."
             },
             {
-                "id": "seconde_c_maths_numerique_ch1_p7_ex4",
-                "type": "mcq",
-                "prompt": "Soit f(x) = x² + 7. Combien d'antécédents réels le nombre 3 admet-il par f ?",
-                "options": [
-                    "0 (aucun antécédent réel)",
-                    "1",
-                    "2",
-                    "4"
-                ],
-                "correctAnswerIndex": 0,
-                "explanation": "x² + 7 = 3 ⇔ x² = −4. Impossible dans ℝ, donc aucun antécédent."
+              "id": "seconde_c_maths_numerique_ch1_p7_ex4",
+              "type": "true_false",
+              "prompt": "Le nombre 3 n’a aucun antécédent réel par f(x) = x² + 7.",
+              "options": ["Vrai","Faux"],
+              "correctAnswerIndex": 0,
+              "explanation": "Vrai : x² + 7 = 3 donnerait x² = −4, impossible dans ℝ."
             },
             {
-                "id": "seconde_c_maths_numerique_ch1_p7_ex5",
-                "type": "mcq",
-                "prompt": "Soit k(x) = √(2x + 1). Quel est l'antécédent de 5 par k ?",
-                "options": [
-                    "12",
-                    "2",
-                    "24",
-                    "10"
-                ],
-                "correctAnswerIndex": 0,
-                "explanation": "√(2x + 1) = 5 ⇔ 2x + 1 = 25 ⇔ 2x = 24 ⇔ x = 12."
+              "id": "seconde_c_maths_numerique_ch1_p7_ex5",
+              "type": "fill_words",
+              "prompt": "Si k(x) = √(2x + 1), l’antécédent de 5 par k est ___.",
+              "options": ["12","2","24"],
+              "correctAnswerIndex": 0,
+              "explanation": "√(2x + 1) = 5 donne 2x + 1 = 25, donc x = 12."
             },
             {
                 "id": "seconde_c_maths_numerique_ch1_p7_ex6",
@@ -2291,17 +2096,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "konanTip": "L'Astuce du Professeur Konan : 4x − 11 = 9 ⇔ 4x = 20 ⇔ x = 5 !",
                 "keyRule": "Chercher les antécédents de b revient à résoudre l'équation f(x) = b dans Df !",
                 "exercise": {
-                    "id": "seconde_c_maths_numerique_ch1_p7_ex1",
-                    "type": "mcq",
-                    "prompt": "Soit f(x) = 4x − 11. Quel est l'antécédent de 9 par f ?",
-                    "options": [
-                        "5",
-                        "−5",
-                        "20",
-                        "2"
-                    ],
-                    "correctAnswerIndex": 0,
-                    "explanation": "4x − 11 = 9 ⇔ 4x = 20 ⇔ x = 5."
+                  "id": "seconde_c_maths_numerique_ch1_p7_ex1",
+                  "type": "fill_words",
+                  "prompt": "Si f(x) = 4x − 11, l’antécédent de 9 par f est ___.",
+                  "options": ["5","−5","20"],
+                  "correctAnswerIndex": 0,
+                  "explanation": "4x − 11 = 9 donne 4x = 20, donc x = 5."
                 }
             },
             {
@@ -2372,17 +2172,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "konanTip": "L'Astuce du Professeur Konan : x² + 7 = 3 ⇔ x² = −4 !",
                 "keyRule": "Chercher les antécédents de b revient à résoudre l'équation f(x) = b dans Df !",
                 "exercise": {
-                    "id": "seconde_c_maths_numerique_ch1_p7_ex4",
-                    "type": "mcq",
-                    "prompt": "Soit f(x) = x² + 7. Combien d'antécédents réels le nombre 3 admet-il par f ?",
-                    "options": [
-                        "0 (aucun antécédent réel)",
-                        "1",
-                        "2",
-                        "4"
-                    ],
-                    "correctAnswerIndex": 0,
-                    "explanation": "x² + 7 = 3 ⇔ x² = −4. Impossible dans ℝ, donc aucun antécédent."
+                  "id": "seconde_c_maths_numerique_ch1_p7_ex4",
+                  "type": "true_false",
+                  "prompt": "Le nombre 3 n’a aucun antécédent réel par f(x) = x² + 7.",
+                  "options": ["Vrai","Faux"],
+                  "correctAnswerIndex": 0,
+                  "explanation": "Vrai : x² + 7 = 3 donnerait x² = −4, impossible dans ℝ."
                 }
             },
             {
@@ -2399,17 +2194,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "konanTip": "L'Astuce du Professeur Konan : √(2x + 1) = 5 ⇔ 2x + 1 = 25 ⇔ 2x = 24 ⇔ x = 12 !",
                 "keyRule": "Chercher les antécédents de b revient à résoudre l'équation f(x) = b dans Df !",
                 "exercise": {
-                    "id": "seconde_c_maths_numerique_ch1_p7_ex5",
-                    "type": "mcq",
-                    "prompt": "Soit k(x) = √(2x + 1). Quel est l'antécédent de 5 par k ?",
-                    "options": [
-                        "12",
-                        "2",
-                        "24",
-                        "10"
-                    ],
-                    "correctAnswerIndex": 0,
-                    "explanation": "√(2x + 1) = 5 ⇔ 2x + 1 = 25 ⇔ 2x = 24 ⇔ x = 12."
+                  "id": "seconde_c_maths_numerique_ch1_p7_ex5",
+                  "type": "fill_words",
+                  "prompt": "Si k(x) = √(2x + 1), l’antécédent de 5 par k est ___.",
+                  "options": ["12","2","24"],
+                  "correctAnswerIndex": 0,
+                  "explanation": "√(2x + 1) = 5 donne 2x + 1 = 25, donc x = 12."
                 }
             },
             {
@@ -2519,30 +2309,20 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
         },
         "exercises": [
             {
-                "id": "seconde_c_maths_numerique_ch1_p8_ex1",
-                "type": "mcq",
-                "prompt": "Quel est le critère géométrique pour qu'une courbe représente une fonction ?",
-                "options": [
-                    "Toute droite verticale coupe la courbe en au plus un point",
-                    "Toute droite horizontale coupe la courbe en un point unique",
-                    "La courbe doit obligatoirement être continue sans lever le crayon",
-                    "La courbe doit passer par le point O(0 ; 0)"
-                ],
-                "correctAnswerIndex": 0,
-                "explanation": "Chaque abscisse x ne pouvant avoir qu'au plus une image f(x), une droite verticale x = k rencontre la courbe en 0 ou 1 point."
+              "id": "seconde_c_maths_numerique_ch1_p8_ex1",
+              "type": "fill_words",
+              "prompt": "Une courbe représente une fonction si toute droite ___ la coupe en au plus un point.",
+              "options": ["verticale","horizontale","oblique"],
+              "correctAnswerIndex": 0,
+              "explanation": "Une droite verticale x = a correspond à une seule abscisse : elle ne peut avoir qu’une image."
             },
             {
-                "id": "seconde_c_maths_numerique_ch1_p8_ex2",
-                "type": "mcq",
-                "prompt": "Un cercle complet tracé dans un repère orthonormé représente-t-il une fonction ?",
-                "options": [
-                    "Non, car certaines droites verticales coupent le cercle en deux points distincts",
-                    "Oui, c'est la fonction circulaire",
-                    "Oui, car le cercle est parfaitement symétrique",
-                    "Non, seulement si son rayon est supérieur à 1"
-                ],
-                "correctAnswerIndex": 0,
-                "explanation": "Toute droite verticale passant par l'intérieur du cercle coupe le cercle en deux points (deux ordonnées opposées pour une même abscisse)."
+              "id": "seconde_c_maths_numerique_ch1_p8_ex2",
+              "type": "true_false",
+              "prompt": "Un cercle complet tracé dans un repère représente une fonction.",
+              "options": ["Vrai","Faux"],
+              "correctAnswerIndex": 1,
+              "explanation": "Faux : certaines droites verticales coupent le cercle en deux points, donc une abscisse aurait deux images."
             },
             {
                 "id": "seconde_c_maths_numerique_ch1_p8_ex3",
@@ -2558,17 +2338,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "explanation": "Une droite verticale a une seule abscisse associée à une infinité d'images, ce qui viole la définition d'une fonction."
             },
             {
-                "id": "seconde_c_maths_numerique_ch1_p8_ex4",
-                "type": "mcq",
-                "prompt": "Une droite horizontale d'équation y = 3 représente-t-elle une fonction ?",
-                "options": [
-                    "Oui, c'est la fonction constante f(x) = 3",
-                    "Non, car toute droite horizontale est interdite",
-                    "Oui, mais son domaine est réduit à {3}",
-                    "Non, car elle ne coupe jamais l'axe des ordonnées"
-                ],
-                "correctAnswerIndex": 0,
-                "explanation": "Toute droite verticale x = k coupe la droite horizontale y = 3 en exactement un point (k ; 3) : c'est la fonction constante f(x) = 3."
+              "id": "seconde_c_maths_numerique_ch1_p8_ex4",
+              "type": "fill_words",
+              "prompt": "La droite d’équation y = 3 représente la fonction ___.",
+              "options": ["constante f(x) = 3","linéaire f(x) = 3x","affine f(x) = x + 3"],
+              "correctAnswerIndex": 0,
+              "explanation": "Chaque abscisse x a pour ordonnée 3 : c’est la fonction constante égale à 3."
             },
             {
                 "id": "seconde_c_maths_numerique_ch1_p8_ex5",
@@ -2645,17 +2420,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "konanTip": "L'Astuce du Professeur Konan : Chaque abscisse x ne pouvant avoir qu'au plus une image f(x), une droite verticale x = k rencontre la courbe en 0 ou 1 point !",
                 "keyRule": "Une droite verticale ne doit JAMAIS couper la courbe en plus d'un point !",
                 "exercise": {
-                    "id": "seconde_c_maths_numerique_ch1_p8_ex1",
-                    "type": "mcq",
-                    "prompt": "Quel est le critère géométrique pour qu'une courbe représente une fonction ?",
-                    "options": [
-                        "Toute droite verticale coupe la courbe en au plus un point",
-                        "Toute droite horizontale coupe la courbe en un point unique",
-                        "La courbe doit obligatoirement être continue sans lever le crayon",
-                        "La courbe doit passer par le point O(0 ; 0)"
-                    ],
-                    "correctAnswerIndex": 0,
-                    "explanation": "Chaque abscisse x ne pouvant avoir qu'au plus une image f(x), une droite verticale x = k rencontre la courbe en 0 ou 1 point."
+                  "id": "seconde_c_maths_numerique_ch1_p8_ex1",
+                  "type": "fill_words",
+                  "prompt": "Une courbe représente une fonction si toute droite ___ la coupe en au plus un point.",
+                  "options": ["verticale","horizontale","oblique"],
+                  "correctAnswerIndex": 0,
+                  "explanation": "Une droite verticale x = a correspond à une seule abscisse : elle ne peut avoir qu’une image."
                 }
             },
             {
@@ -2672,17 +2442,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "konanTip": "L'Astuce du Professeur Konan : Toute droite verticale passant par l'intérieur du cercle coupe le cercle en deux points (deux ordonnées opposées pour une même abscisse) !",
                 "keyRule": "Une droite verticale ne doit JAMAIS couper la courbe en plus d'un point !",
                 "exercise": {
-                    "id": "seconde_c_maths_numerique_ch1_p8_ex2",
-                    "type": "mcq",
-                    "prompt": "Un cercle complet tracé dans un repère orthonormé représente-t-il une fonction ?",
-                    "options": [
-                        "Non, car certaines droites verticales coupent le cercle en deux points distincts",
-                        "Oui, c'est la fonction circulaire",
-                        "Oui, car le cercle est parfaitement symétrique",
-                        "Non, seulement si son rayon est supérieur à 1"
-                    ],
-                    "correctAnswerIndex": 0,
-                    "explanation": "Toute droite verticale passant par l'intérieur du cercle coupe le cercle en deux points (deux ordonnées opposées pour une même abscisse)."
+                  "id": "seconde_c_maths_numerique_ch1_p8_ex2",
+                  "type": "true_false",
+                  "prompt": "Un cercle complet tracé dans un repère représente une fonction.",
+                  "options": ["Vrai","Faux"],
+                  "correctAnswerIndex": 1,
+                  "explanation": "Faux : certaines droites verticales coupent le cercle en deux points, donc une abscisse aurait deux images."
                 }
             },
             {
@@ -2726,17 +2491,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "konanTip": "L'Astuce du Professeur Konan : Toute droite verticale x = k coupe la droite horizontale y = 3 en exactement un point (k ; 3) : c'est la fonction constante f(x) = 3 !",
                 "keyRule": "Une droite verticale ne doit JAMAIS couper la courbe en plus d'un point !",
                 "exercise": {
-                    "id": "seconde_c_maths_numerique_ch1_p8_ex4",
-                    "type": "mcq",
-                    "prompt": "Une droite horizontale d'équation y = 3 représente-t-elle une fonction ?",
-                    "options": [
-                        "Oui, c'est la fonction constante f(x) = 3",
-                        "Non, car toute droite horizontale est interdite",
-                        "Oui, mais son domaine est réduit à {3}",
-                        "Non, car elle ne coupe jamais l'axe des ordonnées"
-                    ],
-                    "correctAnswerIndex": 0,
-                    "explanation": "Toute droite verticale x = k coupe la droite horizontale y = 3 en exactement un point (k ; 3) : c'est la fonction constante f(x) = 3."
+                  "id": "seconde_c_maths_numerique_ch1_p8_ex4",
+                  "type": "fill_words",
+                  "prompt": "La droite d’équation y = 3 représente la fonction ___.",
+                  "options": ["constante f(x) = 3","linéaire f(x) = 3x","affine f(x) = x + 3"],
+                  "correctAnswerIndex": 0,
+                  "explanation": "Chaque abscisse x a pour ordonnée 3 : c’est la fonction constante égale à 3."
                 }
             },
             {
@@ -2886,43 +2646,28 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "explanation": "On part de l'abscisse x = a sur l'axe (Ox), on rejoint la courbe verticalement, puis on projette sur l'axe (Oy)."
             },
             {
-                "id": "seconde_c_maths_numerique_ch1_p9_ex2",
-                "type": "mcq",
-                "prompt": "Comment résout-on graphiquement l'équation f(x) = k d'inconnue x ?",
-                "options": [
-                    "On lit les abscisses des points d'intersection de la courbe (Cf) avec la droite horizontale y = k",
-                    "On lit les ordonnées des points d'intersection avec la droite verticale x = k",
-                    "On multiplie k par la valeur de l'abscisse à l'origine",
-                    "On calcule la pente de la droite passant par k"
-                ],
-                "correctAnswerIndex": 0,
-                "explanation": "Les antécédents de k sont les abscisses des points où la droite horizontale y = k rencontre la courbe."
+              "id": "seconde_c_maths_numerique_ch1_p9_ex2",
+              "type": "fill_words",
+              "prompt": "Pour résoudre graphiquement f(x) = k, on lit les ___ des points d’intersection de (Cf) avec la droite y = k.",
+              "options": ["abscisses","ordonnées","pentes"],
+              "correctAnswerIndex": 0,
+              "explanation": "Les solutions sont des valeurs de x : on lit donc les abscisses."
             },
             {
-                "id": "seconde_c_maths_numerique_ch1_p9_ex3",
-                "type": "mcq",
-                "prompt": "La courbe (Cf) coupe l'axe des ordonnées en un point unique d'ordonnée −4. Quelle valeur cela donne-t-il ?",
-                "options": [
-                    "f(0) = −4",
-                    "f(−4) = 0",
-                    "Df = ℝ \\ {−4}",
-                    "L'antécédent de −4 est 1"
-                ],
-                "correctAnswerIndex": 0,
-                "explanation": "L'axe des ordonnées a pour équation x = 0. Le point d'intersection est (0 ; f(0)), d'où f(0) = −4."
+              "id": "seconde_c_maths_numerique_ch1_p9_ex3",
+              "type": "true_false",
+              "prompt": "Si la courbe (Cf) coupe l’axe des ordonnées au point d’ordonnée −4, alors f(0) = −4.",
+              "options": ["Vrai","Faux"],
+              "correctAnswerIndex": 0,
+              "explanation": "Vrai : sur l’axe des ordonnées, x = 0, et l’ordonnée du point est f(0)."
             },
             {
-                "id": "seconde_c_maths_numerique_ch1_p9_ex4",
-                "type": "mcq",
-                "prompt": "La courbe coupe l'axe des abscisses aux points d'abscisses −2 et 5. Quelles sont les solutions de f(x) = 0 ?",
-                "options": [
-                    "S = {−2 ; 5}",
-                    "S = {0}",
-                    "S = [−2 ; 5]",
-                    "S = {−10}"
-                ],
-                "correctAnswerIndex": 0,
-                "explanation": "L'axe des abscisses a pour équation y = 0. Les points d'intersection correspondent aux solutions de f(x) = 0."
+              "id": "seconde_c_maths_numerique_ch1_p9_ex4",
+              "type": "fill_words",
+              "prompt": "Si la courbe de f coupe l’axe des abscisses en −2 et en 5, les solutions de f(x) = 0 sont S = ___.",
+              "options": ["{−2 ; 5}","[−2 ; 5]","{0}"],
+              "correctAnswerIndex": 0,
+              "explanation": "f(x) = 0 aux points de la courbe situés sur l’axe des abscisses : x = −2 et x = 5."
             },
             {
                 "id": "seconde_c_maths_numerique_ch1_p9_ex5",
@@ -3026,17 +2771,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "konanTip": "L'Astuce du Professeur Konan : Les antécédents de k sont les abscisses des points où la droite horizontale y = k rencontre la courbe !",
                 "keyRule": "Pour lire l'image de a, on part de l'axe horizontal (Ox). Pour chercher les antécédents de k, on part de l'axe vertical (Oy) !",
                 "exercise": {
-                    "id": "seconde_c_maths_numerique_ch1_p9_ex2",
-                    "type": "mcq",
-                    "prompt": "Comment résout-on graphiquement l'équation f(x) = k d'inconnue x ?",
-                    "options": [
-                        "On lit les abscisses des points d'intersection de la courbe (Cf) avec la droite horizontale y = k",
-                        "On lit les ordonnées des points d'intersection avec la droite verticale x = k",
-                        "On multiplie k par la valeur de l'abscisse à l'origine",
-                        "On calcule la pente de la droite passant par k"
-                    ],
-                    "correctAnswerIndex": 0,
-                    "explanation": "Les antécédents de k sont les abscisses des points où la droite horizontale y = k rencontre la courbe."
+                  "id": "seconde_c_maths_numerique_ch1_p9_ex2",
+                  "type": "fill_words",
+                  "prompt": "Pour résoudre graphiquement f(x) = k, on lit les ___ des points d’intersection de (Cf) avec la droite y = k.",
+                  "options": ["abscisses","ordonnées","pentes"],
+                  "correctAnswerIndex": 0,
+                  "explanation": "Les solutions sont des valeurs de x : on lit donc les abscisses."
                 }
             },
             {
@@ -3053,17 +2793,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "konanTip": "L'Astuce du Professeur Konan : L'axe des ordonnées a pour équation x = 0 !",
                 "keyRule": "Pour lire l'image de a, on part de l'axe horizontal (Ox). Pour chercher les antécédents de k, on part de l'axe vertical (Oy) !",
                 "exercise": {
-                    "id": "seconde_c_maths_numerique_ch1_p9_ex3",
-                    "type": "mcq",
-                    "prompt": "La courbe (Cf) coupe l'axe des ordonnées en un point unique d'ordonnée −4. Quelle valeur cela donne-t-il ?",
-                    "options": [
-                        "f(0) = −4",
-                        "f(−4) = 0",
-                        "Df = ℝ \\ {−4}",
-                        "L'antécédent de −4 est 1"
-                    ],
-                    "correctAnswerIndex": 0,
-                    "explanation": "L'axe des ordonnées a pour équation x = 0. Le point d'intersection est (0 ; f(0)), d'où f(0) = −4."
+                  "id": "seconde_c_maths_numerique_ch1_p9_ex3",
+                  "type": "true_false",
+                  "prompt": "Si la courbe (Cf) coupe l’axe des ordonnées au point d’ordonnée −4, alors f(0) = −4.",
+                  "options": ["Vrai","Faux"],
+                  "correctAnswerIndex": 0,
+                  "explanation": "Vrai : sur l’axe des ordonnées, x = 0, et l’ordonnée du point est f(0)."
                 }
             },
             {
@@ -3080,17 +2815,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "konanTip": "L'Astuce du Professeur Konan : L'axe des abscisses a pour équation y = 0 !",
                 "keyRule": "Pour lire l'image de a, on part de l'axe horizontal (Ox). Pour chercher les antécédents de k, on part de l'axe vertical (Oy) !",
                 "exercise": {
-                    "id": "seconde_c_maths_numerique_ch1_p9_ex4",
-                    "type": "mcq",
-                    "prompt": "La courbe coupe l'axe des abscisses aux points d'abscisses −2 et 5. Quelles sont les solutions de f(x) = 0 ?",
-                    "options": [
-                        "S = {−2 ; 5}",
-                        "S = {0}",
-                        "S = [−2 ; 5]",
-                        "S = {−10}"
-                    ],
-                    "correctAnswerIndex": 0,
-                    "explanation": "L'axe des abscisses a pour équation y = 0. Les points d'intersection correspondent aux solutions de f(x) = 0."
+                  "id": "seconde_c_maths_numerique_ch1_p9_ex4",
+                  "type": "fill_words",
+                  "prompt": "Si la courbe de f coupe l’axe des abscisses en −2 et en 5, les solutions de f(x) = 0 sont S = ___.",
+                  "options": ["{−2 ; 5}","[−2 ; 5]","{0}"],
+                  "correctAnswerIndex": 0,
+                  "explanation": "f(x) = 0 aux points de la courbe situés sur l’axe des abscisses : x = −2 et x = 5."
                 }
             },
             {
@@ -3228,17 +2958,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
         },
         "exercises": [
             {
-                "id": "seconde_c_maths_numerique_ch1_p10_ex1",
-                "type": "mcq",
-                "prompt": "Soit f(x) = 3x − 2, fonction strictement croissante. Quelle est l'image directe f([1 ; 4]) ?",
-                "options": [
-                    "[1 ; 10]",
-                    "[−2 ; 10]",
-                    "[1 ; 4]",
-                    "[3 ; 12]"
-                ],
-                "correctAnswerIndex": 0,
-                "explanation": "Comme f est croissante, f([1 ; 4]) = [f(1) ; f(4)]. f(1) = 3(1) − 2 = 1 et f(4) = 3(4) − 2 = 10. D'où [1 ; 10]."
+              "id": "seconde_c_maths_numerique_ch1_p10_ex1",
+              "type": "fill_words",
+              "prompt": "Pour f(x) = 3x − 2, strictement croissante, f([1 ; 4]) = ___.",
+              "options": ["[1 ; 10]","[−2 ; 10]","[3 ; 12]"],
+              "correctAnswerIndex": 0,
+              "explanation": "f(1) = 1 et f(4) = 10 ; f croissante conserve l’ordre, donc f([1 ; 4]) = [1 ; 10]."
             },
             {
                 "id": "seconde_c_maths_numerique_ch1_p10_ex2",
@@ -3267,17 +2992,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "explanation": "f⁻¹(B) est par définition {x ∈ Df | f(x) ∈ B} (l'ensemble des antécédents des éléments de B)."
             },
             {
-                "id": "seconde_c_maths_numerique_ch1_p10_ex4",
-                "type": "mcq",
-                "prompt": "Soit f(x) = x² définie sur ℝ. Quelle est l'image directe f([−2 ; 3]) ?",
-                "options": [
-                    "[0 ; 9]",
-                    "[4 ; 9]",
-                    "[−4 ; 9]",
-                    "[−2 ; 3]"
-                ],
-                "correctAnswerIndex": 0,
-                "explanation": "Sur [−2 ; 3], x passe par 0 où x² atteint son minimum 0. Le maximum est atteint en 3 où 3² = 9. Donc f([−2 ; 3]) = [0 ; 9]."
+              "id": "seconde_c_maths_numerique_ch1_p10_ex4",
+              "type": "true_false",
+              "prompt": "Pour f(x) = x², l’image directe f([−2 ; 3]) est [4 ; 9].",
+              "options": ["Vrai","Faux"],
+              "correctAnswerIndex": 1,
+              "explanation": "Faux : 0 ∈ [−2 ; 3] et f(0) = 0, donc f([−2 ; 3]) = [0 ; 9]."
             },
             {
                 "id": "seconde_c_maths_numerique_ch1_p10_ex5",
@@ -3293,17 +3013,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "explanation": "x² ∈ [4 ; 9] ⇔ 4 ≤ x² ≤ 9 ⇔ x ∈ [2 ; 3] ou x ∈ [−3 ; −2]."
             },
             {
-                "id": "seconde_c_maths_numerique_ch1_p10_ex6",
-                "type": "mcq",
-                "prompt": "Soit f(x) = x² sur ℝ. Quelle est l'image réciproque de l'intervalle B = ]−∞ ; −1] ?",
-                "options": [
-                    "∅ (ensemble vide)",
-                    "[−1 ; 0]",
-                    "]−∞ ; −1]",
-                    "ℝ"
-                ],
-                "correctAnswerIndex": 0,
-                "explanation": "Un carré dans ℝ ne peut jamais être strictement négatif : aucun réel x n'a son carré dans ]−∞ ; −1], donc f⁻¹(B) = ∅."
+              "id": "seconde_c_maths_numerique_ch1_p10_ex6",
+              "type": "fill_words",
+              "prompt": "Pour f(x) = x² sur ℝ, l’image réciproque de ]−∞ ; −1] est ___.",
+              "options": ["∅","[−1 ; 0]","ℝ"],
+              "correctAnswerIndex": 0,
+              "explanation": "Un carré n’est jamais négatif : aucun réel x ne vérifie x² ≤ −1."
             },
             {
                 "id": "seconde_c_maths_numerique_ch1_p10_ex7",
@@ -3354,17 +3069,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "konanTip": "L'Astuce du Professeur Konan : Comme f est croissante, f([1 ; 4]) = [f(1) ; f(4)] !",
                 "keyRule": "L'image directe f(A) est un ensemble d'ordonnées, l'image réciproque f⁻¹(B) est un ensemble d'abscisses !",
                 "exercise": {
-                    "id": "seconde_c_maths_numerique_ch1_p10_ex1",
-                    "type": "mcq",
-                    "prompt": "Soit f(x) = 3x − 2, fonction strictement croissante. Quelle est l'image directe f([1 ; 4]) ?",
-                    "options": [
-                        "[1 ; 10]",
-                        "[−2 ; 10]",
-                        "[1 ; 4]",
-                        "[3 ; 12]"
-                    ],
-                    "correctAnswerIndex": 0,
-                    "explanation": "Comme f est croissante, f([1 ; 4]) = [f(1) ; f(4)]. f(1) = 3(1) − 2 = 1 et f(4) = 3(4) − 2 = 10. D'où [1 ; 10]."
+                  "id": "seconde_c_maths_numerique_ch1_p10_ex1",
+                  "type": "fill_words",
+                  "prompt": "Pour f(x) = 3x − 2, strictement croissante, f([1 ; 4]) = ___.",
+                  "options": ["[1 ; 10]","[−2 ; 10]","[3 ; 12]"],
+                  "correctAnswerIndex": 0,
+                  "explanation": "f(1) = 1 et f(4) = 10 ; f croissante conserve l’ordre, donc f([1 ; 4]) = [1 ; 10]."
                 }
             },
             {
@@ -3435,17 +3145,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "konanTip": "L'Astuce du Professeur Konan : Sur [−2 ; 3], x passe par 0 où x² atteint son minimum 0 !",
                 "keyRule": "L'image directe f(A) est un ensemble d'ordonnées, l'image réciproque f⁻¹(B) est un ensemble d'abscisses !",
                 "exercise": {
-                    "id": "seconde_c_maths_numerique_ch1_p10_ex4",
-                    "type": "mcq",
-                    "prompt": "Soit f(x) = x² définie sur ℝ. Quelle est l'image directe f([−2 ; 3]) ?",
-                    "options": [
-                        "[0 ; 9]",
-                        "[4 ; 9]",
-                        "[−4 ; 9]",
-                        "[−2 ; 3]"
-                    ],
-                    "correctAnswerIndex": 0,
-                    "explanation": "Sur [−2 ; 3], x passe par 0 où x² atteint son minimum 0. Le maximum est atteint en 3 où 3² = 9. Donc f([−2 ; 3]) = [0 ; 9]."
+                  "id": "seconde_c_maths_numerique_ch1_p10_ex4",
+                  "type": "true_false",
+                  "prompt": "Pour f(x) = x², l’image directe f([−2 ; 3]) est [4 ; 9].",
+                  "options": ["Vrai","Faux"],
+                  "correctAnswerIndex": 1,
+                  "explanation": "Faux : 0 ∈ [−2 ; 3] et f(0) = 0, donc f([−2 ; 3]) = [0 ; 9]."
                 }
             },
             {
@@ -3489,17 +3194,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "konanTip": "L'Astuce du Professeur Konan : Un carré dans ℝ ne peut jamais être strictement négatif : aucun réel x n'a son carré dans ]−∞ ; −1], donc f⁻¹(B) = ∅ !",
                 "keyRule": "L'image directe f(A) est un ensemble d'ordonnées, l'image réciproque f⁻¹(B) est un ensemble d'abscisses !",
                 "exercise": {
-                    "id": "seconde_c_maths_numerique_ch1_p10_ex6",
-                    "type": "mcq",
-                    "prompt": "Soit f(x) = x² sur ℝ. Quelle est l'image réciproque de l'intervalle B = ]−∞ ; −1] ?",
-                    "options": [
-                        "∅ (ensemble vide)",
-                        "[−1 ; 0]",
-                        "]−∞ ; −1]",
-                        "ℝ"
-                    ],
-                    "correctAnswerIndex": 0,
-                    "explanation": "Un carré dans ℝ ne peut jamais être strictement négatif : aucun réel x n'a son carré dans ]−∞ ; −1], donc f⁻¹(B) = ∅."
+                  "id": "seconde_c_maths_numerique_ch1_p10_ex6",
+                  "type": "fill_words",
+                  "prompt": "Pour f(x) = x² sur ℝ, l’image réciproque de ]−∞ ; −1] est ___.",
+                  "options": ["∅","[−1 ; 0]","ℝ"],
+                  "correctAnswerIndex": 0,
+                  "explanation": "Un carré n’est jamais négatif : aucun réel x ne vérifie x² ≤ −1."
                 }
             },
             {
@@ -3596,17 +3296,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "explanation": "L'égalité de deux fonctions impose l'égalité stricte de leurs domaines ET l'égalité de leurs valeurs en tout point."
             },
             {
-                "id": "seconde_c_maths_numerique_ch1_p11_ex2",
-                "type": "mcq",
-                "prompt": "Soit f(x) = (x² − 4) / (x − 2) et g(x) = x + 2. Ces deux fonctions sont-elles égales ?",
-                "options": [
-                    "Non, car Df = ℝ \\ {2} alors que Dg = ℝ",
-                    "Oui, car (x² − 4)/(x − 2) se simplifie en x + 2",
-                    "Oui, pour tout réel x",
-                    "Non, car leurs graphes n'ont aucun point commun"
-                ],
-                "correctAnswerIndex": 0,
-                "explanation": "f(2) n'existe pas alors que g(2) = 4. Ayant des domaines différents, les deux fonctions ne sont pas égales."
+              "id": "seconde_c_maths_numerique_ch1_p11_ex2",
+              "type": "true_false",
+              "prompt": "f(x) = (x² − 4) / (x − 2) et g(x) = x + 2 ne sont pas égales, car Df = ℝ \\ {2} et Dg = ℝ.",
+              "options": ["Vrai","Faux"],
+              "correctAnswerIndex": 0,
+              "explanation": "Vrai : deux fonctions égales doivent avoir le même ensemble de définition."
             },
             {
                 "id": "seconde_c_maths_numerique_ch1_p11_ex3",
@@ -3635,30 +3330,20 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "explanation": "Pour x = −3, √( (−3)² ) = √9 = 3 ≠ −3. √(x²) = |x|, donc f n'est pas égale à g sur ℝ (elles ne sont égales que sur [0 ; +∞[)."
             },
             {
-                "id": "seconde_c_maths_numerique_ch1_p11_ex5",
-                "type": "mcq",
-                "prompt": "Soit f(x) = √(x²) et g(x) = |x|. Ces deux fonctions sont-elles égales sur ℝ ?",
-                "options": [
-                    "Oui, car Df = Dg = ℝ et pour tout x ∈ ℝ, √(x²) = |x|",
-                    "Non, car f comporte une racine carrée",
-                    "Non, car la valeur absolue n'est pas une fonction",
-                    "Oui, mais uniquement pour x > 0"
-                ],
-                "correctAnswerIndex": 0,
-                "explanation": "Par définition de la racine carrée d'un carré réel, √(x²) = |x| pour tout x ∈ ℝ, et les deux domaines valent ℝ."
+              "id": "seconde_c_maths_numerique_ch1_p11_ex5",
+              "type": "fill_words",
+              "prompt": "Pour tout réel x, √(x²) = ___.",
+              "options": ["|x|","x","−x"],
+              "correctAnswerIndex": 0,
+              "explanation": "√(x²) est toujours positif ou nul : c’est |x| (par exemple √((−3)²) = 3)."
             },
             {
-                "id": "seconde_c_maths_numerique_ch1_p11_ex6",
-                "type": "mcq",
-                "prompt": "Soit f(x) = (√x)² et g(x) = x. Sont-elles égales sur ℝ ?",
-                "options": [
-                    "Non, car Df = [0 ; +∞[ alors que Dg = ℝ",
-                    "Oui, car (√x)² = x pour tout réel",
-                    "Oui, sans restriction",
-                    "Non, car (√x)² est toujours négatif"
-                ],
-                "correctAnswerIndex": 0,
-                "explanation": "f n'est définie que sur [0 ; +∞[ (la racine est calculée en premier), alors que g est définie sur ℝ. Leurs domaines étant différents, f ≠ g."
+              "id": "seconde_c_maths_numerique_ch1_p11_ex6",
+              "type": "fill_words",
+              "prompt": "f(x) = (√x)² et g(x) = x ne sont pas égales sur ℝ, car Df = ___.",
+              "options": ["[0 ; +∞[","ℝ","]0 ; +∞["],
+              "correctAnswerIndex": 0,
+              "explanation": "√x n’existe que pour x ≥ 0, alors que Dg = ℝ."
             },
             {
                 "id": "seconde_c_maths_numerique_ch1_p11_ex7",
@@ -3736,17 +3421,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "konanTip": "L'Astuce du Professeur Konan : f(2) n'existe pas alors que g(2) = 4 !",
                 "keyRule": "Pour que deux fonctions soient égales, elles doivent impérativement avoir LE MÊME DOMAINE DE DÉFINITION : Df = Dg !",
                 "exercise": {
-                    "id": "seconde_c_maths_numerique_ch1_p11_ex2",
-                    "type": "mcq",
-                    "prompt": "Soit f(x) = (x² − 4) / (x − 2) et g(x) = x + 2. Ces deux fonctions sont-elles égales ?",
-                    "options": [
-                        "Non, car Df = ℝ \\ {2} alors que Dg = ℝ",
-                        "Oui, car (x² − 4)/(x − 2) se simplifie en x + 2",
-                        "Oui, pour tout réel x",
-                        "Non, car leurs graphes n'ont aucun point commun"
-                    ],
-                    "correctAnswerIndex": 0,
-                    "explanation": "f(2) n'existe pas alors que g(2) = 4. Ayant des domaines différents, les deux fonctions ne sont pas égales."
+                  "id": "seconde_c_maths_numerique_ch1_p11_ex2",
+                  "type": "true_false",
+                  "prompt": "f(x) = (x² − 4) / (x − 2) et g(x) = x + 2 ne sont pas égales, car Df = ℝ \\ {2} et Dg = ℝ.",
+                  "options": ["Vrai","Faux"],
+                  "correctAnswerIndex": 0,
+                  "explanation": "Vrai : deux fonctions égales doivent avoir le même ensemble de définition."
                 }
             },
             {
@@ -3817,17 +3497,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "konanTip": "L'Astuce du Professeur Konan : Par définition de la racine carrée d'un carré réel, √(x²) = |x| pour tout x ∈ ℝ, et les deux domaines valent ℝ !",
                 "keyRule": "Pour que deux fonctions soient égales, elles doivent impérativement avoir LE MÊME DOMAINE DE DÉFINITION : Df = Dg !",
                 "exercise": {
-                    "id": "seconde_c_maths_numerique_ch1_p11_ex5",
-                    "type": "mcq",
-                    "prompt": "Soit f(x) = √(x²) et g(x) = |x|. Ces deux fonctions sont-elles égales sur ℝ ?",
-                    "options": [
-                        "Oui, car Df = Dg = ℝ et pour tout x ∈ ℝ, √(x²) = |x|",
-                        "Non, car f comporte une racine carrée",
-                        "Non, car la valeur absolue n'est pas une fonction",
-                        "Oui, mais uniquement pour x > 0"
-                    ],
-                    "correctAnswerIndex": 0,
-                    "explanation": "Par définition de la racine carrée d'un carré réel, √(x²) = |x| pour tout x ∈ ℝ, et les deux domaines valent ℝ."
+                  "id": "seconde_c_maths_numerique_ch1_p11_ex5",
+                  "type": "fill_words",
+                  "prompt": "Pour tout réel x, √(x²) = ___.",
+                  "options": ["|x|","x","−x"],
+                  "correctAnswerIndex": 0,
+                  "explanation": "√(x²) est toujours positif ou nul : c’est |x| (par exemple √((−3)²) = 3)."
                 }
             },
             {
@@ -3844,17 +3519,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "konanTip": "L'Astuce du Professeur Konan : f n'est définie que sur [0 ; +∞[ (la racine est calculée en premier), alors que g est définie sur ℝ !",
                 "keyRule": "Pour que deux fonctions soient égales, elles doivent impérativement avoir LE MÊME DOMAINE DE DÉFINITION : Df = Dg !",
                 "exercise": {
-                    "id": "seconde_c_maths_numerique_ch1_p11_ex6",
-                    "type": "mcq",
-                    "prompt": "Soit f(x) = (√x)² et g(x) = x. Sont-elles égales sur ℝ ?",
-                    "options": [
-                        "Non, car Df = [0 ; +∞[ alors que Dg = ℝ",
-                        "Oui, car (√x)² = x pour tout réel",
-                        "Oui, sans restriction",
-                        "Non, car (√x)² est toujours négatif"
-                    ],
-                    "correctAnswerIndex": 0,
-                    "explanation": "f n'est définie que sur [0 ; +∞[ (la racine est calculée en premier), alors que g est définie sur ℝ. Leurs domaines étant différents, f ≠ g."
+                  "id": "seconde_c_maths_numerique_ch1_p11_ex6",
+                  "type": "fill_words",
+                  "prompt": "f(x) = (√x)² et g(x) = x ne sont pas égales sur ℝ, car Df = ___.",
+                  "options": ["[0 ; +∞[","ℝ","]0 ; +∞["],
+                  "correctAnswerIndex": 0,
+                  "explanation": "√x n’existe que pour x ≥ 0, alors que Dg = ℝ."
                 }
             },
             {
@@ -3952,17 +3622,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "explanation": "Une fonction croissante conserve l'ordre : les images sont classées dans le même ordre que les antécédents."
             },
             {
-                "id": "seconde_c_maths_numerique_ch1_p12_ex2",
-                "type": "mcq",
-                "prompt": "Si f est strictement décroissante sur [−2 ; 5] et que −1 < 3, quelle relation est vraie ?",
-                "options": [
-                    "f(−1) > f(3)",
-                    "f(−1) < f(3)",
-                    "f(−1) = f(3)",
-                    "On ne peut pas comparer sans l'expression"
-                ],
-                "correctAnswerIndex": 0,
-                "explanation": "Une fonction décroissante inverse obligatoirement le sens des inégalités : comme −1 < 3, f(−1) > f(3)."
+              "id": "seconde_c_maths_numerique_ch1_p12_ex2",
+              "type": "fill_words",
+              "prompt": "Si f est strictement décroissante sur [−2 ; 5], alors f(−1) ___ f(3).",
+              "options": [">","<","="],
+              "correctAnswerIndex": 0,
+              "explanation": "Une fonction décroissante inverse l’ordre : −1 < 3 donne f(−1) > f(3)."
             },
             {
                 "id": "seconde_c_maths_numerique_ch1_p12_ex3",
@@ -3978,17 +3643,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "explanation": "Pour a < b ≤ 0, a² > b² (les carrés de négatifs sont rangés dans l'ordre inverse) : la fonction carrée est décroissante sur ]−∞ ; 0]."
             },
             {
-                "id": "seconde_c_maths_numerique_ch1_p12_ex4",
-                "type": "mcq",
-                "prompt": "Soit la fonction g(x) = −(x − 3)² + 7 définie sur ℝ. Quel est son extremum ?",
-                "options": [
-                    "Un maximum égal à 7, atteint en x = 3",
-                    "Un minimum égal à 7, atteint en x = 3",
-                    "Un maximum égal à 3, atteint en x = 7",
-                    "Elle n'admet aucun extremum"
-                ],
-                "correctAnswerIndex": 0,
-                "explanation": "Pour tout x ∈ ℝ, −(x − 3)² ≤ 0, donc g(x) ≤ 7. De plus g(3) = 7. 7 est donc le maximum absolu de g sur ℝ, atteint en x = 3."
+              "id": "seconde_c_maths_numerique_ch1_p12_ex4",
+              "type": "true_false",
+              "prompt": "La fonction g(x) = −(x − 3)² + 7 admet un minimum égal à 7, atteint en x = 3.",
+              "options": ["Vrai","Faux"],
+              "correctAnswerIndex": 1,
+              "explanation": "Faux : −(x − 3)² ≤ 0, donc g(x) ≤ 7 : c’est un maximum égal à 7, atteint en x = 3."
             },
             {
                 "id": "seconde_c_maths_numerique_ch1_p12_ex5",
@@ -4030,17 +3690,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "explanation": "Le maximum M est la plus grande ordonnée y atteinte par les points de la courbe."
             },
             {
-                "id": "seconde_c_maths_numerique_ch1_p12_ex8",
-                "type": "mcq",
-                "prompt": "Soit f une fonction croissante sur [0 ; 4]. Si f(0) = −2 et f(4) = 5, quel est l'encadrement de f(x) pour x ∈ [0 ; 4] ?",
-                "options": [
-                    "−2 ≤ f(x) ≤ 5",
-                    "0 ≤ f(x) ≤ 4",
-                    "f(x) ≥ 5",
-                    "f(x) ≤ −2"
-                ],
-                "correctAnswerIndex": 0,
-                "explanation": "Comme f est croissante sur [0 ; 4], pour tout x ∈ [0 ; 4], f(0) ≤ f(x) ≤ f(4), soit −2 ≤ f(x) ≤ 5."
+              "id": "seconde_c_maths_numerique_ch1_p12_ex8",
+              "type": "fill_words",
+              "prompt": "Si f est croissante sur [0 ; 4] avec f(0) = −2 et f(4) = 5, alors pour x ∈ [0 ; 4] : ___.",
+              "options": ["−2 ≤ f(x) ≤ 5","0 ≤ f(x) ≤ 4","f(x) ≥ 5"],
+              "correctAnswerIndex": 0,
+              "explanation": "0 ≤ x ≤ 4 et f croissante donnent f(0) ≤ f(x) ≤ f(4)."
             }
         ],
         "formulas": [
@@ -4092,17 +3747,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "konanTip": "L'Astuce du Professeur Konan : Une fonction décroissante inverse obligatoirement le sens des inégalités : comme −1 < 3, f(−1) > f(3) !",
                 "keyRule": "Une fonction croissante CONSERVE le sens des inégalités. Une fonction décroissante INVERSE le sens des inégalités !",
                 "exercise": {
-                    "id": "seconde_c_maths_numerique_ch1_p12_ex2",
-                    "type": "mcq",
-                    "prompt": "Si f est strictement décroissante sur [−2 ; 5] et que −1 < 3, quelle relation est vraie ?",
-                    "options": [
-                        "f(−1) > f(3)",
-                        "f(−1) < f(3)",
-                        "f(−1) = f(3)",
-                        "On ne peut pas comparer sans l'expression"
-                    ],
-                    "correctAnswerIndex": 0,
-                    "explanation": "Une fonction décroissante inverse obligatoirement le sens des inégalités : comme −1 < 3, f(−1) > f(3)."
+                  "id": "seconde_c_maths_numerique_ch1_p12_ex2",
+                  "type": "fill_words",
+                  "prompt": "Si f est strictement décroissante sur [−2 ; 5], alors f(−1) ___ f(3).",
+                  "options": [">","<","="],
+                  "correctAnswerIndex": 0,
+                  "explanation": "Une fonction décroissante inverse l’ordre : −1 < 3 donne f(−1) > f(3)."
                 }
             },
             {
@@ -4146,17 +3796,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "konanTip": "L'Astuce du Professeur Konan : Pour tout x ∈ ℝ, −(x − 3)² ≤ 0, donc g(x) ≤ 7 !",
                 "keyRule": "Une fonction croissante CONSERVE le sens des inégalités. Une fonction décroissante INVERSE le sens des inégalités !",
                 "exercise": {
-                    "id": "seconde_c_maths_numerique_ch1_p12_ex4",
-                    "type": "mcq",
-                    "prompt": "Soit la fonction g(x) = −(x − 3)² + 7 définie sur ℝ. Quel est son extremum ?",
-                    "options": [
-                        "Un maximum égal à 7, atteint en x = 3",
-                        "Un minimum égal à 7, atteint en x = 3",
-                        "Un maximum égal à 3, atteint en x = 7",
-                        "Elle n'admet aucun extremum"
-                    ],
-                    "correctAnswerIndex": 0,
-                    "explanation": "Pour tout x ∈ ℝ, −(x − 3)² ≤ 0, donc g(x) ≤ 7. De plus g(3) = 7. 7 est donc le maximum absolu de g sur ℝ, atteint en x = 3."
+                  "id": "seconde_c_maths_numerique_ch1_p12_ex4",
+                  "type": "true_false",
+                  "prompt": "La fonction g(x) = −(x − 3)² + 7 admet un minimum égal à 7, atteint en x = 3.",
+                  "options": ["Vrai","Faux"],
+                  "correctAnswerIndex": 1,
+                  "explanation": "Faux : −(x − 3)² ≤ 0, donc g(x) ≤ 7 : c’est un maximum égal à 7, atteint en x = 3."
                 }
             },
             {
@@ -4254,17 +3899,12 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "konanTip": "L'Astuce du Professeur Konan : Comme f est croissante sur [0 ; 4], pour tout x ∈ [0 ; 4], f(0) ≤ f(x) ≤ f(4), soit −2 ≤ f(x) ≤ 5 !",
                 "keyRule": "Une fonction croissante CONSERVE le sens des inégalités. Une fonction décroissante INVERSE le sens des inégalités !",
                 "exercise": {
-                    "id": "seconde_c_maths_numerique_ch1_p12_ex8",
-                    "type": "mcq",
-                    "prompt": "Soit f une fonction croissante sur [0 ; 4]. Si f(0) = −2 et f(4) = 5, quel est l'encadrement de f(x) pour x ∈ [0 ; 4] ?",
-                    "options": [
-                        "−2 ≤ f(x) ≤ 5",
-                        "0 ≤ f(x) ≤ 4",
-                        "f(x) ≥ 5",
-                        "f(x) ≤ −2"
-                    ],
-                    "correctAnswerIndex": 0,
-                    "explanation": "Comme f est croissante sur [0 ; 4], pour tout x ∈ [0 ; 4], f(0) ≤ f(x) ≤ f(4), soit −2 ≤ f(x) ≤ 5."
+                  "id": "seconde_c_maths_numerique_ch1_p12_ex8",
+                  "type": "fill_words",
+                  "prompt": "Si f est croissante sur [0 ; 4] avec f(0) = −2 et f(4) = 5, alors pour x ∈ [0 ; 4] : ___.",
+                  "options": ["−2 ≤ f(x) ≤ 5","0 ≤ f(x) ≤ 4","f(x) ≥ 5"],
+                  "correctAnswerIndex": 0,
+                  "explanation": "0 ≤ x ≤ 4 et f croissante donnent f(0) ≤ f(x) ≤ f(4)."
                 }
             }
         ]
@@ -4322,16 +3962,11 @@ export const maths2deCPolynomesRationnellesChapter: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_c_maths_numerique_ch2_p1_ex1",
-          "type": "mcq",
-          "prompt": "Quel est le degré du polynôme P(x) = 4x⁵ − 7x³ + 2x − 9 ?",
-          "options": [
-            "5",
-            "4",
-            "3",
-            "−9"
-          ],
+          "type": "fill_words",
+          "prompt": "Le degré du polynôme P(x) = 4x⁵ − 7x³ + 2x − 9 est ___.",
+          "options": ["5","4","3"],
           "correctAnswerIndex": 0,
-          "explanation": "Le terme de plus haut degré est 4x⁵. La puissance la plus élevée de x avec un coefficient non nul est 5, donc d°(P) = 5."
+          "explanation": "Le degré est la plus grande puissance de x : 5."
         },
         {
           "id": "seconde_c_maths_numerique_ch2_p1_ex2",
@@ -4348,29 +3983,19 @@ export const maths2deCPolynomesRationnellesChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_numerique_ch2_p1_ex3",
-          "type": "mcq",
-          "prompt": "Quelle est la valeur du discriminant Δ pour le trinôme T(x) = 3x² − 5x + 2 ?",
-          "options": [
-            "1",
-            "−1",
-            "49",
-            "25"
-          ],
+          "type": "true_false",
+          "prompt": "Le discriminant du trinôme T(x) = 3x² − 5x + 2 vaut Δ = 1.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "a = 3, b = −5, c = 2. Δ = b² − 4ac = (−5)² − 4(3)(2) = 25 − 24 = 1."
+          "explanation": "Vrai : Δ = (−5)² − 4 × 3 × 2 = 25 − 24 = 1."
         },
         {
           "id": "seconde_c_maths_numerique_ch2_p1_ex4",
-          "type": "mcq",
-          "prompt": "Quelle est la forme canonique du trinôme f(x) = x² − 6x + 11 ?",
-          "options": [
-            "(x − 3)² + 2",
-            "(x − 3)² − 2",
-            "(x − 6)² + 11",
-            "(x + 3)² + 2"
-          ],
+          "type": "fill_words",
+          "prompt": "La forme canonique de f(x) = x² − 6x + 11 est ___.",
+          "options": ["(x − 3)² + 2","(x − 3)² − 2","(x + 3)² + 2"],
           "correctAnswerIndex": 0,
-          "explanation": "x² − 6x = (x − 3)² − 9. Donc x² − 6x + 11 = (x − 3)² − 9 + 11 = (x − 3)² + 2."
+          "explanation": "(x − 3)² = x² − 6x + 9, et 11 − 9 = 2."
         },
         {
           "id": "seconde_c_maths_numerique_ch2_p1_ex5",
@@ -4471,29 +4096,19 @@ export const maths2deCPolynomesRationnellesChapter: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_c_maths_numerique_ch2_p2_ex1",
-          "type": "mcq",
-          "prompt": "Soit P(x) = 2x³ − 3x² − 8x − 3. Quel nombre parmi les suivants est une racine évidente de P(x) ?",
-          "options": [
-            "−1",
-            "1",
-            "2",
-            "0"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "Calculons P(−1) : 2(−1)³ − 3(−1)² − 8(−1) − 3 = −2 − 3 + 8 − 3 = 0. Donc −1 est racine de P(x)."
+          "type": "true_false",
+          "prompt": "Le nombre 1 est une racine évidente de P(x) = 2x³ − 3x² − 8x − 3.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : P(1) = 2 − 3 − 8 − 3 = −12. C’est −1 qui est racine : P(−1) = −2 − 3 + 8 − 3 = 0."
         },
         {
           "id": "seconde_c_maths_numerique_ch2_p2_ex2",
-          "type": "mcq",
-          "prompt": "Si le nombre 2 est racine d'un polynôme P(x) de degré 3, par quel facteur du premier degré P(x) est-il nécessairement divisible ?",
-          "options": [
-            "x − 2",
-            "x + 2",
-            "2x",
-            "x² − 4"
-          ],
+          "type": "fill_words",
+          "prompt": "Si le nombre 2 est racine d’un polynôme P(x), alors P(x) est divisible par ___.",
+          "options": ["x − 2","x + 2","x² − 4"],
           "correctAnswerIndex": 0,
-          "explanation": "D'après le théorème fondamental, P(α) = 0 équivaut à la divisibilité de P(x) par (x − α). Ici α = 2, donc par (x − 2)."
+          "explanation": "α racine de P signifie que P(x) se factorise par (x − α)."
         },
         {
           "id": "seconde_c_maths_numerique_ch2_p2_ex3",
@@ -4562,16 +4177,11 @@ export const maths2deCPolynomesRationnellesChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_numerique_ch2_p2_ex8",
-          "type": "mcq",
-          "prompt": "Si le reste de la division euclidienne de P(x) par (x − 3) vaut 5, que vaut P(3) ?",
-          "options": [
-            "5",
-            "0",
-            "−5",
-            "3"
-          ],
+          "type": "fill_words",
+          "prompt": "Si le reste de la division euclidienne de P(x) par (x − 3) vaut 5, alors P(3) = ___.",
+          "options": ["5","0","−5"],
           "correctAnswerIndex": 0,
-          "explanation": "L'égalité euclidienne s'écrit P(x) = (x − 3)Q(x) + R. Comme R est une constante (degré < 1), en évaluant en x = 3 on a P(3) = (0)Q(3) + R = R = 5."
+          "explanation": "P(x) = (x − 3)Q(x) + 5, donc P(3) = 0 + 5 = 5."
         }
       ]
     }
@@ -4643,16 +4253,11 @@ export const maths2deCStatistiqueChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_numerique_ch4_p1_ex2",
-          "type": "mcq",
-          "prompt": "Pour une population de 50 individus, à quelle ordonnée sur le polygone des effectifs cumulés croissants (ECC) lit-on la médiane ?",
-          "options": [
-            "25",
-            "50",
-            "10",
-            "12,5"
-          ],
+          "type": "fill_words",
+          "prompt": "Pour une population de 50 individus, on lit la médiane sur le polygone des ECC à l’ordonnée ___.",
+          "options": ["25","50","12,5"],
           "correctAnswerIndex": 0,
-          "explanation": "La médiane partage la population en deux moitiés égales. L'ordonnée correspondante est N / 2 = 50 / 2 = 25."
+          "explanation": "La médiane partage l’effectif en deux : 50 / 2 = 25."
         },
         {
           "id": "seconde_c_maths_numerique_ch4_p1_ex3",
@@ -4669,16 +4274,11 @@ export const maths2deCStatistiqueChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_numerique_ch4_p1_ex4",
-          "type": "mcq",
-          "prompt": "Quelle est la signification de l'abscisse du point d'intersection du polygone des ECC et du polygone des ECD ?",
-          "options": [
-            "C'est la médiane de la série",
-            "C'est la moyenne arithmétique",
-            "C'est le mode de la série",
-            "C'est l'étendue"
-          ],
+          "type": "true_false",
+          "prompt": "L’abscisse du point d’intersection des polygones des ECC et des ECD est la médiane de la série.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Au point d'intersection, ECC = ECD = N / 2. L'abscisse correspondante est rigoureusement la médiane Me de la distribution."
+          "explanation": "Vrai : en ce point, il y a autant d’individus avant qu’après."
         },
         {
           "id": "seconde_c_maths_numerique_ch4_p1_ex5",
@@ -4708,16 +4308,11 @@ export const maths2deCStatistiqueChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_numerique_ch4_p1_ex7",
-          "type": "mcq",
-          "prompt": "Une classe a pour bornes [10 ; 14[. Quel est son centre cᵢ et son amplitude aᵢ ?",
-          "options": [
-            "Centre = 12 et amplitude = 4",
-            "Centre = 12 et amplitude = 2",
-            "Centre = 4 et amplitude = 12",
-            "Centre = 14 et amplitude = 10"
-          ],
+          "type": "fill_words",
+          "prompt": "La classe [10 ; 14[ a pour centre 12 et pour amplitude ___.",
+          "options": ["4","2","14"],
           "correctAnswerIndex": 0,
-          "explanation": "Le centre est le milieu cᵢ = (10 + 14) / 2 = 24 / 2 = 12. L'amplitude est la largeur aᵢ = 14 − 10 = 4."
+          "explanation": "Amplitude = 14 − 10 = 4 ; centre = (10 + 14) / 2 = 12."
         },
         {
           "id": "seconde_c_maths_numerique_ch4_p1_ex8",
@@ -4792,29 +4387,19 @@ export const maths2deCStatistiqueChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_numerique_ch4_p2_ex2",
-          "type": "mcq",
-          "prompt": "Soit la série discrète ordonnée : 3, 5, 7, 9, 11, 13, 17 (7 valeurs). Quelle est sa médiane ?",
-          "options": [
-            "9",
-            "7",
-            "10",
-            "11"
-          ],
+          "type": "fill_words",
+          "prompt": "La médiane de la série ordonnée 3, 5, 7, 9, 11, 13, 17 est ___.",
+          "options": ["9","7","11"],
           "correctAnswerIndex": 0,
-          "explanation": "N = 7 est impair. La médiane est la valeur de rang (7 + 1) / 2 = 4e valeur. La 4e valeur est 9, donc Me = 9."
+          "explanation": "7 valeurs : la médiane est la 4e, soit 9."
         },
         {
           "id": "seconde_c_maths_numerique_ch4_p2_ex3",
-          "type": "mcq",
-          "prompt": "Soit la série discrète ordonnée : 4, 6, 8, 12, 14, 18 (6 valeurs). Quelle est sa médiane ?",
-          "options": [
-            "10",
-            "8",
-            "12",
-            "11"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "N = 6 est pair. La médiane est la moyenne des 3e et 4e valeurs : (8 + 12) / 2 = 20 / 2 = 10."
+          "type": "true_false",
+          "prompt": "La médiane de la série ordonnée 4, 6, 8, 12, 14, 18 est 8.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : 6 valeurs, la médiane est la moyenne des 3e et 4e : (8 + 12) / 2 = 10."
         },
         {
           "id": "seconde_c_maths_numerique_ch4_p2_ex4",
@@ -4870,16 +4455,11 @@ export const maths2deCStatistiqueChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_numerique_ch4_p2_ex8",
-          "type": "mcq",
-          "prompt": "Une série a pour valeurs : 2, 4, 4, 7, 7, 7, 9, 9. Quel est son mode ?",
-          "options": [
-            "7",
-            "4",
-            "9",
-            "6"
-          ],
+          "type": "fill_words",
+          "prompt": "Le mode de la série 2, 4, 4, 7, 7, 7, 9, 9 est ___.",
+          "options": ["7","4","9"],
           "correctAnswerIndex": 0,
-          "explanation": "La valeur 7 apparaît 3 fois (effectif le plus grand). C'est le mode unique de la série : Mo = 7."
+          "explanation": "Le mode est la valeur la plus fréquente : 7 apparaît 3 fois."
         }
       ]
     },
@@ -4927,29 +4507,19 @@ export const maths2deCStatistiqueChapter: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_c_maths_numerique_ch4_p3_ex1",
-          "type": "mcq",
-          "prompt": "Quelle est l'étendue de la série de notes : 6, 9, 11, 14, 18 ?",
-          "options": [
-            "12",
-            "18",
-            "6",
-            "11"
-          ],
+          "type": "fill_words",
+          "prompt": "L’étendue de la série de notes 6, 9, 11, 14, 18 est ___.",
+          "options": ["12","18","6"],
           "correctAnswerIndex": 0,
-          "explanation": "L'étendue est e = xₘₐₓ − xₘᵢₙ = 18 − 6 = 12."
+          "explanation": "Étendue = plus grande valeur − plus petite = 18 − 6 = 12."
         },
         {
           "id": "seconde_c_maths_numerique_ch4_p3_ex2",
-          "type": "mcq",
-          "prompt": "Une série de données a une variance V = 16. Que vaut son écart-type σ ?",
-          "options": [
-            "4",
-            "256",
-            "8",
-            "2"
-          ],
+          "type": "fill_words",
+          "prompt": "Si une série a pour variance V = 16, son écart-type vaut σ = ___.",
+          "options": ["4","256","8"],
           "correctAnswerIndex": 0,
-          "explanation": "L'écart-type est la racine carrée de la variance : σ = √V = √16 = 4."
+          "explanation": "σ = √V = √16 = 4."
         },
         {
           "id": "seconde_c_maths_numerique_ch4_p3_ex3",
@@ -5018,16 +4588,11 @@ export const maths2deCStatistiqueChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_numerique_ch4_p3_ex8",
-          "type": "mcq",
-          "prompt": "Si on ajoute 5 points à toutes les notes d'une classe, que devient l'écart-type σ ?",
-          "options": [
-            "Il reste inchangé",
-            "Il augmente de 5 points",
-            "Il est multiplié par 5",
-            "Il est divisé par 5"
-          ],
+          "type": "true_false",
+          "prompt": "Si on ajoute 5 points à toutes les notes d’une classe, l’écart-type reste inchangé.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Ajouter une constante translate toutes les notes sans modifier l'écartement relatif entre elles. La dispersion et l'écart-type restent donc strictement identiques."
+          "explanation": "Vrai : toutes les notes se décalent ensemble, les écarts à la moyenne ne changent pas."
         }
       ]
     }

@@ -70,16 +70,14 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
           "paragraphText": "La réaction de saponification est lente et totale.\n« Totale » signifie que l'ester est entièrement transformé, contrairement à l'hydrolyse qui atteint un équilibre limité.",
           "exercise": {
             "id": "terminale_c_chimie_l05_savon_p01_q2",
-            "type": "mcq",
-            "prompt": "Les caractéristiques de la réaction de saponification sont :",
+            "type": "true_false",
+            "prompt": "La saponification d’un ester est une réaction lente et totale.",
             "options": [
-              "Rapide et limitée",
-              "Lente et totale",
-              "Rapide et totale",
-              "Lente et limitée"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La saponification est lente (il faut chauffer longtemps) et totale (tout l'ester est transformé, sans équilibre)."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c’est pourquoi on chauffe, mais la réaction va jusqu’au bout."
           }
         },
         {
@@ -91,16 +89,15 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
           "paragraphText": "L'équation générale R–COOR' + OH⁻ → R–COO⁻ + R'–OH montre les deux produits.\nL'ion carboxylate, associé à Na⁺, est un savon lorsque R est une longue chaîne d'acide gras.",
           "exercise": {
             "id": "terminale_c_chimie_l05_savon_p01_q3",
-            "type": "mcq",
-            "prompt": "Les produits de la saponification d'un ester sont :",
+            "type": "fill_words",
+            "prompt": "La saponification d’un ester donne un ion ___ et un alcool.",
             "options": [
-              "Un acide carboxylique et un alcool",
-              "Un ester et de l'eau",
-              "Un ion carboxylate et un alcool",
-              "Un amide et un alcool"
+              "carboxylate",
+              "ammonium",
+              "hydronium"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "En milieu basique, le produit est l'ion carboxylate (et non l'acide), accompagné de l'alcool R'–OH."
+            "correctAnswerIndex": 0,
+            "explanation": "L’hydrolyse, elle, donne l’acide carboxylique."
           }
         },
         {
@@ -133,16 +130,15 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
           "paragraphText": "Au laboratoire, la base forte utilisée est la soude, solution d'hydroxyde de sodium (Na⁺ + OH⁻).\nLes carboxylates obtenus sont alors des carboxylates de sodium : ce sont les savons durs.",
           "exercise": {
             "id": "terminale_c_chimie_l05_savon_p01_q5",
-            "type": "mcq",
-            "prompt": "Dans la fabrication d'un savon au laboratoire, les ions OH⁻ sont apportés par :",
+            "type": "fill_words",
+            "prompt": "Pour fabriquer un savon au laboratoire, les ions OH⁻ sont apportés par la ___.",
             "options": [
-              "La soude, solution d'hydroxyde de sodium",
-              "L'acide chlorhydrique",
-              "Le chlorure de sodium",
-              "L'éthanol"
+              "soude",
+              "glycérine",
+              "paraffine"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Au laboratoire, la base forte utilisée pour la saponification est la soude (Na⁺ + OH⁻) : c'est elle qui apporte les ions OH⁻."
+            "explanation": "La soude est une solution d’hydroxyde de sodium."
           }
         },
         {
@@ -215,29 +211,26 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l05_savon_p01_q2",
-          "type": "mcq",
-          "prompt": "Les caractéristiques de la réaction de saponification sont :",
+          "type": "true_false",
+          "prompt": "La saponification d’un ester est une réaction lente et totale.",
           "options": [
-            "Rapide et limitée",
-            "Lente et totale",
-            "Rapide et totale",
-            "Lente et limitée"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La saponification est lente (il faut chauffer longtemps) et totale (tout l'ester est transformé, sans équilibre)."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c’est pourquoi on chauffe, mais la réaction va jusqu’au bout."
         },
         {
           "id": "terminale_c_chimie_l05_savon_p01_q3",
-          "type": "mcq",
-          "prompt": "Les produits de la saponification d'un ester sont :",
+          "type": "fill_words",
+          "prompt": "La saponification d’un ester donne un ion ___ et un alcool.",
           "options": [
-            "Un acide carboxylique et un alcool",
-            "Un ester et de l'eau",
-            "Un ion carboxylate et un alcool",
-            "Un amide et un alcool"
+            "carboxylate",
+            "ammonium",
+            "hydronium"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "En milieu basique, le produit est l'ion carboxylate (et non l'acide), accompagné de l'alcool R'–OH."
+          "correctAnswerIndex": 0,
+          "explanation": "L’hydrolyse, elle, donne l’acide carboxylique."
         },
         {
           "id": "terminale_c_chimie_l05_savon_p01_q4",
@@ -254,16 +247,15 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l05_savon_p01_q5",
-          "type": "mcq",
-          "prompt": "Dans la fabrication d'un savon au laboratoire, les ions OH⁻ sont apportés par :",
+          "type": "fill_words",
+          "prompt": "Pour fabriquer un savon au laboratoire, les ions OH⁻ sont apportés par la ___.",
           "options": [
-            "La soude, solution d'hydroxyde de sodium",
-            "L'acide chlorhydrique",
-            "Le chlorure de sodium",
-            "L'éthanol"
+            "soude",
+            "glycérine",
+            "paraffine"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Au laboratoire, la base forte utilisée pour la saponification est la soude (Na⁺ + OH⁻) : c'est elle qui apporte les ions OH⁻."
+          "explanation": "La soude est une solution d’hydroxyde de sodium."
         },
         {
           "id": "terminale_c_chimie_l05_savon_p01_q6",
@@ -385,16 +377,14 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
           "paragraphText": "Le glycérol possède trois groupes –OH : chacun peut former une liaison ester avec un acide gras.\nUn triglycéride contient donc trois fonctions ester, d'où le préfixe « tri ».",
           "exercise": {
             "id": "terminale_c_chimie_l05_savon_p02_q3",
-            "type": "mcq",
-            "prompt": "Un triglycéride contient combien de fonctions ester ?",
+            "type": "true_false",
+            "prompt": "Un triglycéride contient deux fonctions ester.",
             "options": [
-              "Une seule",
-              "Deux",
-              "Trois",
-              "Quatre"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le glycérol est un trialcool : ses trois groupes –OH sont estérifiés par trois acides gras."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : il en contient trois, une par acide gras lié au glycérol."
           }
         },
         {
@@ -406,16 +396,15 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
           "paragraphText": "Piège : confondre les noms des triglycérides.\nLa butyrine vient de l'acide butyrique et la palmitine de l'acide palmitique ; dans les deux cas, l'alcool est le glycérol.",
           "exercise": {
             "id": "terminale_c_chimie_l05_savon_p02_q4",
-            "type": "mcq",
-            "prompt": "La palmitine est le triglycéride formé à partir :",
+            "type": "fill_words",
+            "prompt": "La palmitine est le triglycéride formé à partir de l’acide palmitique et du ___.",
             "options": [
-              "De l'acide butyrique et de l'éthanol",
-              "De l'acide palmitique et du méthanol",
-              "De l'acide stéarique et du glycérol",
-              "De l'acide palmitique et du glycérol"
+              "glycérol",
+              "méthanol",
+              "éthanol"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Tous les triglycérides dérivent du glycérol ; la palmitine dérive de l'acide palmitique."
+            "correctAnswerIndex": 0,
+            "explanation": "Le glycérol est un trialcool : il forme trois liaisons ester."
           }
         },
         {
@@ -427,16 +416,15 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
           "paragraphText": "Prenons l'exemple de l'huile de palme, qui contient la palmitine.\nSa saponification donne le palmitate de sodium, de formule (C₁₅H₃₁COO⁻ ; Na⁺).",
           "exercise": {
             "id": "terminale_c_chimie_l05_savon_p02_q5",
-            "type": "mcq",
-            "prompt": "Le savon obtenu à partir de l'huile de palme est :",
+            "type": "fill_words",
+            "prompt": "Le savon obtenu à partir de l’huile de palme est le ___ de sodium.",
             "options": [
-              "Le palmitate de sodium",
-              "Le butanoate de sodium",
-              "Le stéarate de potassium",
-              "L'acétate de sodium"
+              "palmitate",
+              "stéarate",
+              "butanoate"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L'huile de palme contient la palmitine, dont la partie acide devient le palmitate de sodium."
+            "explanation": "Il provient de l’acide palmitique CH₃(CH₂)₁₄COOH."
           }
         },
         {
@@ -522,42 +510,38 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l05_savon_p02_q3",
-          "type": "mcq",
-          "prompt": "Un triglycéride contient combien de fonctions ester ?",
+          "type": "true_false",
+          "prompt": "Un triglycéride contient deux fonctions ester.",
           "options": [
-            "Une seule",
-            "Deux",
-            "Trois",
-            "Quatre"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le glycérol est un trialcool : ses trois groupes –OH sont estérifiés par trois acides gras."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : il en contient trois, une par acide gras lié au glycérol."
         },
         {
           "id": "terminale_c_chimie_l05_savon_p02_q4",
-          "type": "mcq",
-          "prompt": "La palmitine est le triglycéride formé à partir :",
+          "type": "fill_words",
+          "prompt": "La palmitine est le triglycéride formé à partir de l’acide palmitique et du ___.",
           "options": [
-            "De l'acide butyrique et de l'éthanol",
-            "De l'acide palmitique et du méthanol",
-            "De l'acide stéarique et du glycérol",
-            "De l'acide palmitique et du glycérol"
+            "glycérol",
+            "méthanol",
+            "éthanol"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Tous les triglycérides dérivent du glycérol ; la palmitine dérive de l'acide palmitique."
+          "correctAnswerIndex": 0,
+          "explanation": "Le glycérol est un trialcool : il forme trois liaisons ester."
         },
         {
           "id": "terminale_c_chimie_l05_savon_p02_q5",
-          "type": "mcq",
-          "prompt": "Le savon obtenu à partir de l'huile de palme est :",
+          "type": "fill_words",
+          "prompt": "Le savon obtenu à partir de l’huile de palme est le ___ de sodium.",
           "options": [
-            "Le palmitate de sodium",
-            "Le butanoate de sodium",
-            "Le stéarate de potassium",
-            "L'acétate de sodium"
+            "palmitate",
+            "stéarate",
+            "butanoate"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L'huile de palme contient la palmitine, dont la partie acide devient le palmitate de sodium."
+          "explanation": "Il provient de l’acide palmitique CH₃(CH₂)₁₄COOH."
         },
         {
           "id": "terminale_c_chimie_l05_savon_p02_q6",
@@ -632,16 +616,15 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
           "paragraphText": "L'équation-bilan de la saponification d'un triglycéride fait intervenir 3 (Na⁺ + OH⁻) pour un triglycéride.\nChaque fonction ester consomme un ion hydroxyde, et il y en a trois.",
           "exercise": {
             "id": "terminale_c_chimie_l05_savon_p03_q1",
-            "type": "mcq",
-            "prompt": "La saponification d'une mole de triglycéride consomme :",
+            "type": "fill_words",
+            "prompt": "La saponification d’une mole de triglycéride consomme ___ moles d’ions OH⁻.",
             "options": [
-              "Une mole d'ions OH⁻",
-              "Deux moles d'ions OH⁻",
-              "Trois moles d'ions OH⁻",
-              "Six moles d'ions OH⁻"
+              "trois",
+              "deux",
+              "six"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le triglycéride a trois fonctions ester : il faut 3 (Na⁺ + OH⁻) dans l'équation-bilan."
+            "correctAnswerIndex": 0,
+            "explanation": "Une mole d’ions OH⁻ par fonction ester."
           }
         },
         {
@@ -695,16 +678,14 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
           "paragraphText": "Piège : dans l'équation de saponification, le glycérol est du côté des produits.\nLes réactifs sont le triglycéride et la soude ; le glycérol est l'alcool libéré par la coupure des esters.",
           "exercise": {
             "id": "terminale_c_chimie_l05_savon_p03_q4",
-            "type": "mcq",
-            "prompt": "Dans la saponification d'un triglycéride, le glycérol est :",
+            "type": "true_false",
+            "prompt": "Dans la saponification d’un triglycéride, le glycérol est un produit de la réaction.",
             "options": [
-              "Le réactif basique",
-              "Le catalyseur",
-              "Le solvant",
-              "Un produit de la réaction"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le glycérol est le polyalcool libéré : il figure parmi les produits, avec le savon."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : on obtient trois moles de savon et une mole de glycérol."
           }
         },
         {
@@ -716,16 +697,15 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
           "paragraphText": "L'équation-bilan donne les relations : 3n(huile) = n(savon) et n(huile) = n(glycérol).\nCe sont elles qui permettent de calculer les masses de savon et de glycérol obtenues à partir d'une masse d'huile.",
           "exercise": {
             "id": "terminale_c_chimie_l05_savon_p03_q5",
-            "type": "mcq",
-            "prompt": "Si on saponifie 0,10 mol de triglycéride, la quantité de savon obtenue est :",
+            "type": "fill_words",
+            "prompt": "En saponifiant 0,10 mol de triglycéride, on obtient ___ mol de savon.",
             "options": [
-              "0,30 mol",
-              "0,10 mol",
-              "0,033 mol",
-              "0,60 mol"
+              "0,30",
+              "0,10",
+              "0,033"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "D'après la relation 3n(huile) = n(savon), on obtient 3 × 0,10 = 0,30 mol de savon."
+            "explanation": "Trois moles de savon par mole de triglycéride."
           }
         },
         {
@@ -785,16 +765,15 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_chimie_l05_savon_p03_q1",
-          "type": "mcq",
-          "prompt": "La saponification d'une mole de triglycéride consomme :",
+          "type": "fill_words",
+          "prompt": "La saponification d’une mole de triglycéride consomme ___ moles d’ions OH⁻.",
           "options": [
-            "Une mole d'ions OH⁻",
-            "Deux moles d'ions OH⁻",
-            "Trois moles d'ions OH⁻",
-            "Six moles d'ions OH⁻"
+            "trois",
+            "deux",
+            "six"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le triglycéride a trois fonctions ester : il faut 3 (Na⁺ + OH⁻) dans l'équation-bilan."
+          "correctAnswerIndex": 0,
+          "explanation": "Une mole d’ions OH⁻ par fonction ester."
         },
         {
           "id": "terminale_c_chimie_l05_savon_p03_q2",
@@ -824,29 +803,26 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l05_savon_p03_q4",
-          "type": "mcq",
-          "prompt": "Dans la saponification d'un triglycéride, le glycérol est :",
+          "type": "true_false",
+          "prompt": "Dans la saponification d’un triglycéride, le glycérol est un produit de la réaction.",
           "options": [
-            "Le réactif basique",
-            "Le catalyseur",
-            "Le solvant",
-            "Un produit de la réaction"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le glycérol est le polyalcool libéré : il figure parmi les produits, avec le savon."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : on obtient trois moles de savon et une mole de glycérol."
         },
         {
           "id": "terminale_c_chimie_l05_savon_p03_q5",
-          "type": "mcq",
-          "prompt": "Si on saponifie 0,10 mol de triglycéride, la quantité de savon obtenue est :",
+          "type": "fill_words",
+          "prompt": "En saponifiant 0,10 mol de triglycéride, on obtient ___ mol de savon.",
           "options": [
-            "0,30 mol",
-            "0,10 mol",
-            "0,033 mol",
-            "0,60 mol"
+            "0,30",
+            "0,10",
+            "0,033"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "D'après la relation 3n(huile) = n(savon), on obtient 3 × 0,10 = 0,30 mol de savon."
+          "explanation": "Trois moles de savon par mole de triglycéride."
         },
         {
           "id": "terminale_c_chimie_l05_savon_p03_q6",
@@ -936,16 +912,15 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
           "paragraphText": "La soude est introduite en solution dans de l'alcool : cela favorise le contact entre l'huile (corps gras) et la solution basique.\nLe mélange réactionnel devient ainsi plus homogène pendant le chauffage.",
           "exercise": {
             "id": "terminale_c_chimie_l05_savon_p04_q2",
-            "type": "mcq",
-            "prompt": "Dans la préparation d'un savon au laboratoire, la soude est utilisée :",
+            "type": "fill_words",
+            "prompt": "Pour préparer un savon au laboratoire, la soude est utilisée en solution dans de l’___.",
             "options": [
-              "En poudre sèche",
-              "En solution dans de l'alcool",
-              "En solution dans l'huile",
-              "En solution dans l'acide"
+              "alcool",
+              "huile",
+              "acide"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'huile est additionnée de soude en solution dans de l'alcool, ce qui favorise le contact entre l'huile et la base."
+            "correctAnswerIndex": 0,
+            "explanation": "L’alcool dissout à la fois la soude et l’huile."
           }
         },
         {
@@ -957,16 +932,15 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
           "paragraphText": "À la fin du chauffage, le mélange est versé dans une solution concentrée de chlorure de sodium.\nLe savon, très peu soluble dans ces conditions, précipite : c'est le relargage.",
           "exercise": {
             "id": "terminale_c_chimie_l05_savon_p04_q3",
-            "type": "mcq",
-            "prompt": "Le mélange réactionnel est versé dans une solution concentrée de chlorure de sodium pour :",
+            "type": "fill_words",
+            "prompt": "On verse le mélange dans une solution concentrée de chlorure de sodium pour faire ___ le savon.",
             "options": [
-              "Accélérer la réaction",
-              "Neutraliser la soude",
-              "Faire précipiter le savon, peu soluble dans l'eau salée",
-              "Dissoudre le savon"
+              "précipiter",
+              "dissoudre",
+              "bouillir"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le savon est très peu soluble dans l'eau salée concentrée : il y précipite, ce qui permet de le récupérer."
+            "correctAnswerIndex": 0,
+            "explanation": "Le savon est peu soluble dans l’eau salée : c’est le relargage."
           }
         },
         {
@@ -999,16 +973,14 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
           "paragraphText": "Piège : une réaction totale n'est pas forcément rapide.\nLa saponification est totale mais lente : le chauffage à reflux sert à l'accélérer, pas à la rendre possible.",
           "exercise": {
             "id": "terminale_c_chimie_l05_savon_p04_q5",
-            "type": "mcq",
-            "prompt": "On chauffe à reflux lors de la saponification parce que la réaction est :",
+            "type": "true_false",
+            "prompt": "On chauffe à reflux lors de la saponification parce que la réaction est impossible à froid.",
             "options": [
-              "Lente, bien que totale",
-              "Impossible à froid",
-              "Endothermique",
-              "Réversible"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "La saponification est lente et totale ; le chauffage augmente sa vitesse."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : on chauffe parce qu’elle est lente, bien que totale."
           }
         },
         {
@@ -1081,29 +1053,27 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l05_savon_p04_q2",
-          "type": "mcq",
-          "prompt": "Dans la préparation d'un savon au laboratoire, la soude est utilisée :",
+          "type": "fill_words",
+          "prompt": "Pour préparer un savon au laboratoire, la soude est utilisée en solution dans de l’___.",
           "options": [
-            "En poudre sèche",
-            "En solution dans de l'alcool",
-            "En solution dans l'huile",
-            "En solution dans l'acide"
+            "alcool",
+            "huile",
+            "acide"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'huile est additionnée de soude en solution dans de l'alcool, ce qui favorise le contact entre l'huile et la base."
+          "correctAnswerIndex": 0,
+          "explanation": "L’alcool dissout à la fois la soude et l’huile."
         },
         {
           "id": "terminale_c_chimie_l05_savon_p04_q3",
-          "type": "mcq",
-          "prompt": "Le mélange réactionnel est versé dans une solution concentrée de chlorure de sodium pour :",
+          "type": "fill_words",
+          "prompt": "On verse le mélange dans une solution concentrée de chlorure de sodium pour faire ___ le savon.",
           "options": [
-            "Accélérer la réaction",
-            "Neutraliser la soude",
-            "Faire précipiter le savon, peu soluble dans l'eau salée",
-            "Dissoudre le savon"
+            "précipiter",
+            "dissoudre",
+            "bouillir"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le savon est très peu soluble dans l'eau salée concentrée : il y précipite, ce qui permet de le récupérer."
+          "correctAnswerIndex": 0,
+          "explanation": "Le savon est peu soluble dans l’eau salée : c’est le relargage."
         },
         {
           "id": "terminale_c_chimie_l05_savon_p04_q4",
@@ -1120,16 +1090,14 @@ export const CHIMIE_TLE_CD_L05_SAVON: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l05_savon_p04_q5",
-          "type": "mcq",
-          "prompt": "On chauffe à reflux lors de la saponification parce que la réaction est :",
+          "type": "true_false",
+          "prompt": "On chauffe à reflux lors de la saponification parce que la réaction est impossible à froid.",
           "options": [
-            "Lente, bien que totale",
-            "Impossible à froid",
-            "Endothermique",
-            "Réversible"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "La saponification est lente et totale ; le chauffage augmente sa vitesse."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : on chauffe parce qu’elle est lente, bien que totale."
         },
         {
           "id": "terminale_c_chimie_l05_savon_p04_q6",

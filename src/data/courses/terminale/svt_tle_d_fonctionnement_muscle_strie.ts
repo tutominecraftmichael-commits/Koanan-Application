@@ -62,16 +62,15 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
           "paragraphText": "• Fibre musculaire : cellule géante allongée comportant plusieurs noyaux, des fibrilles et des striations transversales.\nSon contenu, le sarcoplasme, est entouré d’une membrane, le sarcolemme.",
           "exercise": {
             "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p01_q2",
-            "type": "mcq",
-            "prompt": "La fibre musculaire est une cellule qui comporte :",
+            "type": "fill_words",
+            "prompt": "La fibre musculaire comporte plusieurs noyaux et des ___ transversales.",
             "options": [
-              "Un seul noyau et aucune striation",
-              "Plusieurs noyaux et des striations transversales",
-              "Uniquement du sarcoplasme sans membrane",
-              "Des filaments sans fibrilles"
+              "striations",
+              "vacuoles",
+              "ramifications"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Description de la fibre observée au microscope dans la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "Ces striations, alternance de bandes claires et sombres, donnent son nom au muscle strié."
           }
         },
         {
@@ -104,16 +103,14 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
           "paragraphText": "Dans le texte de la leçon, la bande sombre est appelée bande B et la bande claire bande A.\nLa bande sombre est traversée par la zone H, alors que la bande claire est traversée par la strie Z.",
           "exercise": {
             "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p01_q4",
-            "type": "mcq",
-            "prompt": "À fort grossissement, une fibre musculaire présente une alternance de bandes sombres et de bandes claires, traversées par la zone H ou par la strie Z. Quelle bande la zone H traverse-t-elle ?",
+            "type": "true_false",
+            "prompt": "Dans le sarcomère, la zone H traverse la bande sombre.",
             "options": [
-              "La bande claire",
-              "La bande sombre",
-              "La strie Z elle-même",
-              "Le sarcolemme"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le texte précise que la bande sombre est traversée par la zone H et la bande claire par la strie Z."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : la zone H coupe la bande sombre en deux ; la strie Z, elle, coupe la bande claire."
           }
         },
         {
@@ -125,16 +122,15 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
           "paragraphText": "Piège : réduire les filaments fins à la seule actine.\nLa leçon précise qu’ils sont constitués d’un agencement de trois protéines : la troponine, la tropomyosine et l’actine G, tandis que les filaments épais sont constitués uniquement de molécules de myosine.",
           "exercise": {
             "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p01_q5",
-            "type": "mcq",
-            "prompt": "Les filaments fins d’actine sont constitués de :",
+            "type": "fill_words",
+            "prompt": "Les filaments fins sont constitués de troponine, de tropomyosine et d’actine ___.",
             "options": [
-              "Myosine uniquement",
-              "Troponine, tropomyosine et actine G",
-              "Actine G uniquement, sans autre protéine",
-              "Calcium et ATP"
+              "G",
+              "Z",
+              "H"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Composition des filaments fins donnée dans l’analyse de la structure."
+            "correctAnswerIndex": 0,
+            "explanation": "Z et H désignent des zones du sarcomère, pas des protéines."
           }
         },
         {
@@ -207,16 +203,15 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p01_q2",
-          "type": "mcq",
-          "prompt": "La fibre musculaire est une cellule qui comporte :",
+          "type": "fill_words",
+          "prompt": "La fibre musculaire comporte plusieurs noyaux et des ___ transversales.",
           "options": [
-            "Un seul noyau et aucune striation",
-            "Plusieurs noyaux et des striations transversales",
-            "Uniquement du sarcoplasme sans membrane",
-            "Des filaments sans fibrilles"
+            "striations",
+            "vacuoles",
+            "ramifications"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Description de la fibre observée au microscope dans la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "Ces striations, alternance de bandes claires et sombres, donnent son nom au muscle strié."
         },
         {
           "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p01_q3",
@@ -233,29 +228,26 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p01_q4",
-          "type": "mcq",
-          "prompt": "À fort grossissement, une fibre musculaire présente une alternance de bandes sombres et de bandes claires, traversées par la zone H ou par la strie Z. Quelle bande la zone H traverse-t-elle ?",
+          "type": "true_false",
+          "prompt": "Dans le sarcomère, la zone H traverse la bande sombre.",
           "options": [
-            "La bande claire",
-            "La bande sombre",
-            "La strie Z elle-même",
-            "Le sarcolemme"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le texte précise que la bande sombre est traversée par la zone H et la bande claire par la strie Z."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : la zone H coupe la bande sombre en deux ; la strie Z, elle, coupe la bande claire."
         },
         {
           "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p01_q5",
-          "type": "mcq",
-          "prompt": "Les filaments fins d’actine sont constitués de :",
+          "type": "fill_words",
+          "prompt": "Les filaments fins sont constitués de troponine, de tropomyosine et d’actine ___.",
           "options": [
-            "Myosine uniquement",
-            "Troponine, tropomyosine et actine G",
-            "Actine G uniquement, sans autre protéine",
-            "Calcium et ATP"
+            "G",
+            "Z",
+            "H"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Composition des filaments fins donnée dans l’analyse de la structure."
+          "correctAnswerIndex": 0,
+          "explanation": "Z et H désignent des zones du sarcomère, pas des protéines."
         },
         {
           "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p01_q6",
@@ -346,16 +338,14 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
           "paragraphText": "La leçon insiste : la longueur de l’actine et de la myosine ne change pas pendant la contraction.\nLe raccourcissement du sarcomère vient du glissement des filaments les uns par rapport aux autres, pas de leur contraction propre.",
           "exercise": {
             "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p02_q2",
-            "type": "mcq",
-            "prompt": "Pendant la contraction du sarcomère, la longueur des filaments d’actine et de myosine :",
+            "type": "true_false",
+            "prompt": "Pendant la contraction, les filaments d’actine et de myosine raccourcissent.",
             "options": [
-              "Diminue de moitié",
-              "Augmente",
-              "Ne change pas",
-              "Devient nulle dans la zone H"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Dernière modification listée dans l’analyse : la longueur de l’actine et de la myosine ne change pas."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : leur longueur ne change pas ; ils glissent les uns entre les autres."
           }
         },
         {
@@ -409,16 +399,15 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
           "paragraphText": "Piège : croire qu’au repos l’actine et la myosine sont déjà liées et prêtes à glisser.\nAu repos, la tropomyosine masque les sites d’attachement actomyosine et les deux filaments ne sont pas liés.",
           "exercise": {
             "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p02_q5",
-            "type": "mcq",
-            "prompt": "Au repos, les sites d’attachement actomyosine sont :",
+            "type": "fill_words",
+            "prompt": "Au repos, les sites d’attachement de l’actine à la myosine sont masqués par la ___.",
             "options": [
-              "Démasqués par les ions calcium",
-              "Masqués par la tropomyosine",
-              "Occupés par l’ATP hydrolysé",
-              "Détruits"
+              "tropomyosine",
+              "myéline",
+              "kératine"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Première phrase de l’interprétation du mécanisme : au repos, la tropomyosine masque les sites."
+            "correctAnswerIndex": 0,
+            "explanation": "Les ions calcium déplacent la tropomyosine et démasquent les sites : l’attachement devient possible."
           }
         },
         {
@@ -430,16 +419,15 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
           "paragraphText": "Une nouvelle molécule d’ATP se fixe sur la tête de myosine et la liaison actomyosine se rompt : c’est le détachement.\nLes ions calcium sont ensuite réabsorbés et le muscle se relâche.",
           "exercise": {
             "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p02_q6",
-            "type": "mcq",
-            "prompt": "Le détachement de l’actine et de la myosine est provoqué par :",
+            "type": "fill_words",
+            "prompt": "Le détachement de l’actine et de la myosine est provoqué par la fixation d’une nouvelle molécule d’___.",
             "options": [
-              "La fixation d’une nouvelle molécule d’ATP sur la tête de myosine",
-              "L’hydrolyse du calcium",
-              "L’arrivée d’un nouvel influx sans ATP",
-              "La disparition de la troponine"
+              "ATP",
+              "ADN",
+              "eau"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Interprétation de la phase de détachement dans la leçon."
+            "explanation": "Sans nouvel ATP, la myosine reste accrochée à l’actine : c’est la rigidité cadavérique."
           }
         },
         {
@@ -491,16 +479,14 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p02_q2",
-          "type": "mcq",
-          "prompt": "Pendant la contraction du sarcomère, la longueur des filaments d’actine et de myosine :",
+          "type": "true_false",
+          "prompt": "Pendant la contraction, les filaments d’actine et de myosine raccourcissent.",
           "options": [
-            "Diminue de moitié",
-            "Augmente",
-            "Ne change pas",
-            "Devient nulle dans la zone H"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Dernière modification listée dans l’analyse : la longueur de l’actine et de la myosine ne change pas."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : leur longueur ne change pas ; ils glissent les uns entre les autres."
         },
         {
           "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p02_q3",
@@ -530,29 +516,27 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p02_q5",
-          "type": "mcq",
-          "prompt": "Au repos, les sites d’attachement actomyosine sont :",
+          "type": "fill_words",
+          "prompt": "Au repos, les sites d’attachement de l’actine à la myosine sont masqués par la ___.",
           "options": [
-            "Démasqués par les ions calcium",
-            "Masqués par la tropomyosine",
-            "Occupés par l’ATP hydrolysé",
-            "Détruits"
+            "tropomyosine",
+            "myéline",
+            "kératine"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Première phrase de l’interprétation du mécanisme : au repos, la tropomyosine masque les sites."
+          "correctAnswerIndex": 0,
+          "explanation": "Les ions calcium déplacent la tropomyosine et démasquent les sites : l’attachement devient possible."
         },
         {
           "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p02_q6",
-          "type": "mcq",
-          "prompt": "Le détachement de l’actine et de la myosine est provoqué par :",
+          "type": "fill_words",
+          "prompt": "Le détachement de l’actine et de la myosine est provoqué par la fixation d’une nouvelle molécule d’___.",
           "options": [
-            "La fixation d’une nouvelle molécule d’ATP sur la tête de myosine",
-            "L’hydrolyse du calcium",
-            "L’arrivée d’un nouvel influx sans ATP",
-            "La disparition de la troponine"
+            "ATP",
+            "ADN",
+            "eau"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Interprétation de la phase de détachement dans la leçon."
+          "explanation": "Sans nouvel ATP, la myosine reste accrochée à l’actine : c’est la rigidité cadavérique."
         },
         {
           "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p02_relier",
@@ -608,16 +592,15 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
           "paragraphText": "• Potentiel de repos musculaire : valeur du potentiel de membrane de la fibre musculaire au repos.\nLa leçon donne une valeur de moins 85 millivolts, qui varie de moins 85 à moins 20 millivolts lors de l’activité selon le texte.",
           "exercise": {
             "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p03_q1",
-            "type": "mcq",
-            "prompt": "Le potentiel de repos musculaire vaut, d’après la leçon :",
+            "type": "fill_words",
+            "prompt": "D’après la leçon, le potentiel de repos de la fibre musculaire vaut moins ___ millivolts.",
             "options": [
-              "Moins 70 millivolts",
-              "Moins 85 millivolts",
-              "0 millivolt",
-              "Plus 85 millivolts"
+              "85",
+              "70",
+              "30"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Analyse des résultats de l’expérience comparant les aspects mécanique et électrique."
+            "correctAnswerIndex": 0,
+            "explanation": "−85 mV pour la fibre musculaire ; −70 mV, c’est la valeur donnée pour l’axone."
           }
         },
         {
@@ -629,16 +612,15 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
           "paragraphText": "• Électromyogramme : enregistrement du potentiel d’action musculaire, aspect électrique de la contraction.\n• Myogramme : enregistrement mécanique de la secousse, obtenu grâce au myographe.",
           "exercise": {
             "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p03_q2",
-            "type": "mcq",
-            "prompt": "Le myogramme est obtenu grâce à un dispositif appelé :",
+            "type": "fill_words",
+            "prompt": "Le myogramme est enregistré grâce à un ___.",
             "options": [
-              "L’oscilloscope",
-              "Le cardiographe",
-              "Le myographe",
-              "L’électrocardiographe"
+              "myographe",
+              "cardiographe",
+              "sismographe"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La leçon précise que le myogramme est obtenu grâce au myographe."
+            "correctAnswerIndex": 0,
+            "explanation": "Le myographe enregistre les contractions du muscle."
           }
         },
         {
@@ -692,16 +674,14 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
           "paragraphText": "Piège : inverser la cause et l’effet entre phénomène électrique et phénomène mécanique.\nLa leçon dit que le potentiel d’action précède le myogramme car c’est lui qui déclenche la contraction musculaire.",
           "exercise": {
             "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p03_q5",
-            "type": "mcq",
-            "prompt": "Le potentiel d’action précède le myogramme parce que :",
+            "type": "true_false",
+            "prompt": "Le potentiel d’action musculaire précède le myogramme, car c’est lui qui déclenche la contraction.",
             "options": [
-              "La contraction produit d’abord le potentiel",
-              "C’est lui qui déclenche la contraction musculaire",
-              "Le myographe est plus lent que l’électrode sans raison",
-              "La secousse crée les ions calcium"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Dernière phrase de l’interprétation des résultats électriques."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : il se situe dans le temps de latence de la secousse."
           }
         },
         {
@@ -761,29 +741,27 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p03_q1",
-          "type": "mcq",
-          "prompt": "Le potentiel de repos musculaire vaut, d’après la leçon :",
+          "type": "fill_words",
+          "prompt": "D’après la leçon, le potentiel de repos de la fibre musculaire vaut moins ___ millivolts.",
           "options": [
-            "Moins 70 millivolts",
-            "Moins 85 millivolts",
-            "0 millivolt",
-            "Plus 85 millivolts"
+            "85",
+            "70",
+            "30"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Analyse des résultats de l’expérience comparant les aspects mécanique et électrique."
+          "correctAnswerIndex": 0,
+          "explanation": "−85 mV pour la fibre musculaire ; −70 mV, c’est la valeur donnée pour l’axone."
         },
         {
           "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p03_q2",
-          "type": "mcq",
-          "prompt": "Le myogramme est obtenu grâce à un dispositif appelé :",
+          "type": "fill_words",
+          "prompt": "Le myogramme est enregistré grâce à un ___.",
           "options": [
-            "L’oscilloscope",
-            "Le cardiographe",
-            "Le myographe",
-            "L’électrocardiographe"
+            "myographe",
+            "cardiographe",
+            "sismographe"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La leçon précise que le myogramme est obtenu grâce au myographe."
+          "correctAnswerIndex": 0,
+          "explanation": "Le myographe enregistre les contractions du muscle."
         },
         {
           "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p03_q3",
@@ -813,16 +791,14 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p03_q5",
-          "type": "mcq",
-          "prompt": "Le potentiel d’action précède le myogramme parce que :",
+          "type": "true_false",
+          "prompt": "Le potentiel d’action musculaire précède le myogramme, car c’est lui qui déclenche la contraction.",
           "options": [
-            "La contraction produit d’abord le potentiel",
-            "C’est lui qui déclenche la contraction musculaire",
-            "Le myographe est plus lent que l’électrode sans raison",
-            "La secousse crée les ions calcium"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Dernière phrase de l’interprétation des résultats électriques."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : il se situe dans le temps de latence de la secousse."
         },
         {
           "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p03_q6",
@@ -912,16 +888,15 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
           "paragraphText": "Lorsque la deuxième stimulation intervient pendant la phase de relâchement de la secousse précédente, la réponse se superpose à la fin de la première.\nOn obtient une deuxième secousse d’amplitude plus grande que la précédente.",
           "exercise": {
             "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p04_q2",
-            "type": "mcq",
-            "prompt": "Une stimulation pendant la phase de relâchement donne une deuxième secousse :",
+            "type": "fill_words",
+            "prompt": "Une stimulation pendant la phase de relâchement donne une deuxième secousse d’amplitude plus ___.",
             "options": [
-              "D’amplitude plus grande que la précédente",
-              "D’amplitude nulle",
-              "Identique mais retardée d’une minute",
-              "Sans aucune superposition"
+              "grande",
+              "petite",
+              "courte"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Analyse des réponses à deux stimulations successives."
+            "explanation": "Les deux secousses s’additionnent : c’est le début de la fusion qui mène au tétanos."
           }
         },
         {
@@ -954,16 +929,14 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
           "paragraphText": "• Tétanos parfait : courbe sous forme de plateau obtenue quand les stimulations sont portées pendant la phase de contraction des secousses précédentes.\nIl correspond à une fusion complète des réponses des fibres musculaires.",
           "exercise": {
             "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p04_q4",
-            "type": "mcq",
-            "prompt": "Le tétanos parfait se reconnaît à :",
+            "type": "true_false",
+            "prompt": "Le tétanos parfait se reconnaît à une courbe en dents de scie.",
             "options": [
-              "Une courbe en dents de scie",
-              "Une seule secousse isolée",
-              "Une courbe sous forme de plateau, fusion complète des réponses",
-              "Une amplitude qui tombe à zéro"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Interprétation des réponses à plusieurs stimulations successives."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : le tétanos parfait forme un plateau ; la courbe en dents de scie correspond au tétanos imparfait."
           }
         },
         {
@@ -975,16 +948,15 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
           "paragraphText": "Piège : attribuer la loi du tout ou rien au muscle entier.\nLa conclusion de la partie stimulations dit que le muscle obéit à la loi de sommation, alors que la fibre musculaire obéit à la loi du tout ou rien.",
           "exercise": {
             "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p04_q5",
-            "type": "mcq",
-            "prompt": "La fibre musculaire obéit à la loi du tout ou rien. À quelle loi obéit le muscle entier ?",
+            "type": "fill_words",
+            "prompt": "La fibre musculaire obéit à la loi du tout ou rien ; le muscle entier obéit à la loi de ___.",
             "options": [
-              "Tout ou rien",
-              "Sommation",
-              "Markovnikov",
-              "L’extinction"
+              "sommation",
+              "Mendel",
+              "Ohm"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Conclusion de la partie sur les stimulations successives."
+            "correctAnswerIndex": 0,
+            "explanation": "Plus la stimulation est forte, plus le nombre de fibres qui répondent augmente."
           }
         },
         {
@@ -1057,16 +1029,15 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p04_q2",
-          "type": "mcq",
-          "prompt": "Une stimulation pendant la phase de relâchement donne une deuxième secousse :",
+          "type": "fill_words",
+          "prompt": "Une stimulation pendant la phase de relâchement donne une deuxième secousse d’amplitude plus ___.",
           "options": [
-            "D’amplitude plus grande que la précédente",
-            "D’amplitude nulle",
-            "Identique mais retardée d’une minute",
-            "Sans aucune superposition"
+            "grande",
+            "petite",
+            "courte"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Analyse des réponses à deux stimulations successives."
+          "explanation": "Les deux secousses s’additionnent : c’est le début de la fusion qui mène au tétanos."
         },
         {
           "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p04_q3",
@@ -1083,29 +1054,26 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p04_q4",
-          "type": "mcq",
-          "prompt": "Le tétanos parfait se reconnaît à :",
+          "type": "true_false",
+          "prompt": "Le tétanos parfait se reconnaît à une courbe en dents de scie.",
           "options": [
-            "Une courbe en dents de scie",
-            "Une seule secousse isolée",
-            "Une courbe sous forme de plateau, fusion complète des réponses",
-            "Une amplitude qui tombe à zéro"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Interprétation des réponses à plusieurs stimulations successives."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : le tétanos parfait forme un plateau ; la courbe en dents de scie correspond au tétanos imparfait."
         },
         {
           "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p04_q5",
-          "type": "mcq",
-          "prompt": "La fibre musculaire obéit à la loi du tout ou rien. À quelle loi obéit le muscle entier ?",
+          "type": "fill_words",
+          "prompt": "La fibre musculaire obéit à la loi du tout ou rien ; le muscle entier obéit à la loi de ___.",
           "options": [
-            "Tout ou rien",
-            "Sommation",
-            "Markovnikov",
-            "L’extinction"
+            "sommation",
+            "Mendel",
+            "Ohm"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Conclusion de la partie sur les stimulations successives."
+          "correctAnswerIndex": 0,
+          "explanation": "Plus la stimulation est forte, plus le nombre de fibres qui répondent augmente."
         },
         {
           "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p04_q6",
@@ -1174,16 +1142,14 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
           "paragraphText": "L’ATP mesuré vaut 4 à 6 milligrammes par gramme de muscle frais, au repos comme en activité.\nCette constance s’explique par la régénération permanente de l’ATP.",
           "exercise": {
             "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p05_q1",
-            "type": "mcq",
-            "prompt": "La quantité d’ATP du muscle en activité, par rapport au repos, est :",
+            "type": "true_false",
+            "prompt": "En activité, la quantité d’ATP du muscle reste constante, car l’ATP est régénéré au fur et à mesure.",
             "options": [
-              "Beaucoup plus élevée",
-              "Nulle",
-              "Constante, car l’ATP est régénérée",
-              "Toujours en diminution définitive"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Analyse du tableau et interprétation : l’ATP reste constante parce qu’elle est renouvelée."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l’ATP consommé est aussitôt reconstitué par différentes voies."
           }
         },
         {
@@ -1216,16 +1182,15 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
           "paragraphText": "En activité, la quantité de glycogène diminue.\nLa leçon explique cette diminution par la décomposition du glycogène en molécules de glucose pour la production d’énergie.",
           "exercise": {
             "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p05_q3",
-            "type": "mcq",
-            "prompt": "La diminution du glycogène en activité est due à :",
+            "type": "fill_words",
+            "prompt": "En activité, le glycogène du muscle diminue, car il est décomposé en ___.",
             "options": [
-              "Sa transformation en protides",
-              "Sa décomposition en glucose pour produire de l’énergie",
-              "Son élimination dans l’urine",
-              "Sa conversion en acide lactique sans glucose"
+              "glucose",
+              "protides",
+              "urée"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Interprétation du tableau des constituants du muscle."
+            "correctAnswerIndex": 0,
+            "explanation": "Le glucose libéré est ensuite dégradé pour produire de l’ATP."
           }
         },
         {
@@ -1258,16 +1223,15 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
           "paragraphText": "Piège : attribuer la phosphocréatine à la myokinase.\nLa phosphocréatine intervient dans la voie de la phosphocréatinase, où ADP plus phosphocréatine donnent ATP plus créatine.",
           "exercise": {
             "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p05_q5",
-            "type": "mcq",
-            "prompt": "Dans la voie de la phosphocréatinase, l’ADP se combine avec :",
+            "type": "fill_words",
+            "prompt": "Dans la voie de la phosphocréatinase, l’ADP et la phosphocréatine donnent de l’ATP et de la ___.",
             "options": [
-              "L’AMP",
-              "La phosphocréatine, pour donner ATP plus créatine",
-              "Le glycogène directement",
-              "L’acide pyruvique"
+              "créatine",
+              "créatinine",
+              "caféine"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Équation de la voie de la phosphocréatinase donnée dans la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "La phosphocréatine cède son phosphate : il reste la créatine."
           }
         },
         {
@@ -1327,16 +1291,14 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p05_q1",
-          "type": "mcq",
-          "prompt": "La quantité d’ATP du muscle en activité, par rapport au repos, est :",
+          "type": "true_false",
+          "prompt": "En activité, la quantité d’ATP du muscle reste constante, car l’ATP est régénéré au fur et à mesure.",
           "options": [
-            "Beaucoup plus élevée",
-            "Nulle",
-            "Constante, car l’ATP est régénérée",
-            "Toujours en diminution définitive"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Analyse du tableau et interprétation : l’ATP reste constante parce qu’elle est renouvelée."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l’ATP consommé est aussitôt reconstitué par différentes voies."
         },
         {
           "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p05_q2",
@@ -1353,16 +1315,15 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p05_q3",
-          "type": "mcq",
-          "prompt": "La diminution du glycogène en activité est due à :",
+          "type": "fill_words",
+          "prompt": "En activité, le glycogène du muscle diminue, car il est décomposé en ___.",
           "options": [
-            "Sa transformation en protides",
-            "Sa décomposition en glucose pour produire de l’énergie",
-            "Son élimination dans l’urine",
-            "Sa conversion en acide lactique sans glucose"
+            "glucose",
+            "protides",
+            "urée"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Interprétation du tableau des constituants du muscle."
+          "correctAnswerIndex": 0,
+          "explanation": "Le glucose libéré est ensuite dégradé pour produire de l’ATP."
         },
         {
           "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p05_q4",
@@ -1379,16 +1340,15 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p05_q5",
-          "type": "mcq",
-          "prompt": "Dans la voie de la phosphocréatinase, l’ADP se combine avec :",
+          "type": "fill_words",
+          "prompt": "Dans la voie de la phosphocréatinase, l’ADP et la phosphocréatine donnent de l’ATP et de la ___.",
           "options": [
-            "L’AMP",
-            "La phosphocréatine, pour donner ATP plus créatine",
-            "Le glycogène directement",
-            "L’acide pyruvique"
+            "créatine",
+            "créatinine",
+            "caféine"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Équation de la voie de la phosphocréatinase donnée dans la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "La phosphocréatine cède son phosphate : il reste la créatine."
         },
         {
           "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p05_q6",
@@ -1478,16 +1438,14 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
           "paragraphText": "• Fermentation lactique (ou voie anaérobie) : devenir des acides pyruviques restés dans le hyaloplasme, en absence d’oxygène.\nLe texte indique que cette voie produit 2 ATP selon le calcul qu’il écrit.",
           "exercise": {
             "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p06_q2",
-            "type": "mcq",
-            "prompt": "La fermentation lactique se déroule :",
+            "type": "true_false",
+            "prompt": "La fermentation lactique se déroule dans la mitochondrie, en présence de dioxygène.",
             "options": [
-              "Dans la mitochondrie, avec dioxygène",
-              "Dans le hyaloplasme, en absence d’oxygène",
-              "Dans le réticulum sarcoplasmique",
-              "Uniquement au repos"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La leçon oppose la voie anaérobie du hyaloplasme à la voie aérobie de la mitochondrie."
+            "explanation": "Faux : elle se déroule dans le hyaloplasme, en absence d’oxygène."
           }
         },
         {
@@ -1520,16 +1478,15 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
           "paragraphText": "Chaque acide pyruvique produit 15 molécules d’ATP dans la voie aérobie.\nPour les deux acides pyruviques issus d’un glucose, le nombre produit est donc de 30 ATP.",
           "exercise": {
             "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p06_q4",
-            "type": "mcq",
-            "prompt": "Pour deux acides pyruviques, la production d’ATP dans la mitochondrie vaut :",
+            "type": "fill_words",
+            "prompt": "D’après la leçon, dans la mitochondrie, deux acides pyruviques produisent ___ ATP.",
             "options": [
-              "15 ATP au total",
-              "8 ATP",
-              "30 ATP",
-              "2 ATP"
+              "30",
+              "8",
+              "2"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Calcul du texte : 15 ATP fois 2 égale 30 ATP."
+            "correctAnswerIndex": 0,
+            "explanation": "8 ATP pour la glycolyse + 30 ATP dans la mitochondrie = 38 ATP."
           }
         },
         {
@@ -1562,16 +1519,15 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
           "paragraphText": "La leçon écrit la dégradation d’une molécule de glucose par la respiration cellulaire avec du dioxygène.\nLes produits formés sont le dioxyde de carbone, l’eau et 38 ATP.",
           "exercise": {
             "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p06_q6",
-            "type": "mcq",
-            "prompt": "Quels sont les produits de la respiration cellulaire d’une molécule de glucose en présence de dioxygène ?",
+            "type": "fill_words",
+            "prompt": "La respiration d’une molécule de glucose produit du dioxyde de carbone, de l’eau et ___ ATP.",
             "options": [
-              "De l’acide lactique et 2 ATP seulement",
-              "Du dioxyde de carbone, de l’eau et 38 ATP",
-              "De la créatine et de l’AMP",
-              "Uniquement de la chaleur"
+              "38",
+              "2",
+              "8"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Équation bilan donnée à la fin de la partie sur les voies lentes."
+            "correctAnswerIndex": 0,
+            "explanation": "La fermentation lactique, elle, ne produit que 2 ATP."
           }
         },
         {
@@ -1623,16 +1579,14 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p06_q2",
-          "type": "mcq",
-          "prompt": "La fermentation lactique se déroule :",
+          "type": "true_false",
+          "prompt": "La fermentation lactique se déroule dans la mitochondrie, en présence de dioxygène.",
           "options": [
-            "Dans la mitochondrie, avec dioxygène",
-            "Dans le hyaloplasme, en absence d’oxygène",
-            "Dans le réticulum sarcoplasmique",
-            "Uniquement au repos"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La leçon oppose la voie anaérobie du hyaloplasme à la voie aérobie de la mitochondrie."
+          "explanation": "Faux : elle se déroule dans le hyaloplasme, en absence d’oxygène."
         },
         {
           "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p06_q3",
@@ -1649,16 +1603,15 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p06_q4",
-          "type": "mcq",
-          "prompt": "Pour deux acides pyruviques, la production d’ATP dans la mitochondrie vaut :",
+          "type": "fill_words",
+          "prompt": "D’après la leçon, dans la mitochondrie, deux acides pyruviques produisent ___ ATP.",
           "options": [
-            "15 ATP au total",
-            "8 ATP",
-            "30 ATP",
-            "2 ATP"
+            "30",
+            "8",
+            "2"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Calcul du texte : 15 ATP fois 2 égale 30 ATP."
+          "correctAnswerIndex": 0,
+          "explanation": "8 ATP pour la glycolyse + 30 ATP dans la mitochondrie = 38 ATP."
         },
         {
           "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p06_q5",
@@ -1675,16 +1628,15 @@ export const SVT_TLE_D_L03_FONCTIONNEMENT_MUSCLE_STRIE: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p06_q6",
-          "type": "mcq",
-          "prompt": "Quels sont les produits de la respiration cellulaire d’une molécule de glucose en présence de dioxygène ?",
+          "type": "fill_words",
+          "prompt": "La respiration d’une molécule de glucose produit du dioxyde de carbone, de l’eau et ___ ATP.",
           "options": [
-            "De l’acide lactique et 2 ATP seulement",
-            "Du dioxyde de carbone, de l’eau et 38 ATP",
-            "De la créatine et de l’AMP",
-            "Uniquement de la chaleur"
+            "38",
+            "2",
+            "8"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Équation bilan donnée à la fin de la partie sur les voies lentes."
+          "correctAnswerIndex": 0,
+          "explanation": "La fermentation lactique, elle, ne produit que 2 ATP."
         },
         {
           "id": "terminale_d_svt_l03_fonctionnement_muscle_strie_p06_relier",

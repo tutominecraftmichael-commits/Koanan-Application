@@ -43,15 +43,15 @@ export const GEO_2DE_L02_PLANETE_TERRE: CurriculumChapter = {
           "paragraphText": "Le système solaire est l'ensemble formé par le Soleil et les planètes qui gravitent autour de lui.\nLe Soleil en est le centre.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l02_planete_terre_p01_q1",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que le système solaire ?",
+            "type": "fill_words",
+            "prompt": "Le système solaire est l'ensemble formé par le ___ et les planètes qui gravitent autour de lui.",
             "options": [
-              "L'ensemble des étoiles visibles la nuit depuis la Terre",
-              "L'ensemble formé par la Terre et la Lune uniquement",
-              "L'ensemble formé par le Soleil et les planètes qui gravitent autour de lui",
-              "L'ensemble des galaxies qui composent l'univers"
+              "Soleil",
+              "noyau",
+              "pôle",
+              "Mars"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le système solaire = le Soleil + les planètes qui tournent autour de lui."
           }
         },
@@ -85,16 +85,14 @@ export const GEO_2DE_L02_PLANETE_TERRE: CurriculumChapter = {
           "paragraphText": "• La Terre est à environ 150 millions de km du Soleil.\n• Son satellite naturel est la Lune.\n• Le Soleil est environ 109 fois plus grand que la Terre.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l02_planete_terre_p01_q3",
-            "type": "mcq",
-            "prompt": "Quel est le satellite naturel de la Terre ?",
+            "type": "true_false",
+            "prompt": "La Lune est le satellite naturel de la Terre.",
             "options": [
-              "Le Soleil",
-              "Mars",
-              "Vénus",
-              "La Lune"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La Lune est le satellite naturel de la Terre."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : la Lune tourne autour de la Terre, c'est son satellite naturel."
           }
         },
         {
@@ -127,16 +125,16 @@ export const GEO_2DE_L02_PLANETE_TERRE: CurriculumChapter = {
           "paragraphText": "Le géocentrisme : de l'Antiquité à la fin du XVIe siècle, Aristote, Ptolémée et d'autres savants pensaient que la Terre, immobile, était au centre de l'univers.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l02_planete_terre_p01_q5",
-            "type": "mcq",
-            "prompt": "Que soutient la théorie du géocentrisme ?",
+            "type": "fill_words",
+            "prompt": "Le ___ soutient que la Terre, immobile, est au centre de l'univers.",
             "options": [
-              "Le Soleil est au centre et la Terre tourne autour",
-              "La Terre, immobile, est au centre de l'univers",
-              "La Lune est au centre du système solaire",
-              "Les planètes ne tournent autour d'aucun astre"
+              "géocentrisme",
+              "héliocentrisme",
+              "volcanisme",
+              "tropique"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Géo = Terre : le géocentrisme place la Terre au centre."
+            "correctAnswerIndex": 0,
+            "explanation": "Le géocentrisme met la Terre au centre ; l'héliocentrisme, démontré par Copernic, met le Soleil au centre."
           }
         },
         {
@@ -185,15 +183,15 @@ export const GEO_2DE_L02_PLANETE_TERRE: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_hg_geographie_l02_planete_terre_p01_q1",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que le système solaire ?",
+          "type": "fill_words",
+          "prompt": "Le système solaire est l'ensemble formé par le ___ et les planètes qui gravitent autour de lui.",
           "options": [
-            "L'ensemble des étoiles visibles la nuit depuis la Terre",
-            "L'ensemble formé par la Terre et la Lune uniquement",
-            "L'ensemble formé par le Soleil et les planètes qui gravitent autour de lui",
-            "L'ensemble des galaxies qui composent l'univers"
+            "Soleil",
+            "noyau",
+            "pôle",
+            "Mars"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le système solaire = le Soleil + les planètes qui tournent autour de lui."
         },
         {
@@ -211,16 +209,14 @@ export const GEO_2DE_L02_PLANETE_TERRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_l02_planete_terre_p01_q3",
-          "type": "mcq",
-          "prompt": "Quel est le satellite naturel de la Terre ?",
+          "type": "true_false",
+          "prompt": "La Lune est le satellite naturel de la Terre.",
           "options": [
-            "Le Soleil",
-            "Mars",
-            "Vénus",
-            "La Lune"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La Lune est le satellite naturel de la Terre."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : la Lune tourne autour de la Terre, c'est son satellite naturel."
         },
         {
           "id": "seconde_a_hg_geographie_l02_planete_terre_p01_q4",
@@ -237,16 +233,16 @@ export const GEO_2DE_L02_PLANETE_TERRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_l02_planete_terre_p01_q5",
-          "type": "mcq",
-          "prompt": "Que soutient la théorie du géocentrisme ?",
+          "type": "fill_words",
+          "prompt": "Le ___ soutient que la Terre, immobile, est au centre de l'univers.",
           "options": [
-            "Le Soleil est au centre et la Terre tourne autour",
-            "La Terre, immobile, est au centre de l'univers",
-            "La Lune est au centre du système solaire",
-            "Les planètes ne tournent autour d'aucun astre"
+            "géocentrisme",
+            "héliocentrisme",
+            "volcanisme",
+            "tropique"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Géo = Terre : le géocentrisme place la Terre au centre."
+          "correctAnswerIndex": 0,
+          "explanation": "Le géocentrisme met la Terre au centre ; l'héliocentrisme, démontré par Copernic, met le Soleil au centre."
         },
         {
           "id": "seconde_a_hg_geographie_l02_planete_terre_p01_q6",
@@ -303,15 +299,15 @@ export const GEO_2DE_L02_PLANETE_TERRE: CurriculumChapter = {
           "paragraphText": "La Terre réunit les conditions de la vie :\n• une atmosphère avec de l'oxygène, de l'azote et du gaz carbonique ;\n• une température moyenne d'environ 15 °C ;\n• une couche d'ozone qui arrête les rayons ultraviolets.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l02_planete_terre_p02_q1",
-            "type": "mcq",
-            "prompt": "Quel est le rôle de la couche d'ozone ?",
+            "type": "fill_words",
+            "prompt": "La couche d'___ protège la Terre des rayons ultraviolets du Soleil.",
             "options": [
-              "Fournir l'oxygène que respirent les êtres vivants",
-              "Retenir l'eau des océans à la surface de la Terre",
-              "Protéger la Terre des rayons ultraviolets du Soleil",
-              "Réchauffer la Terre en produisant de la chaleur"
+              "ozone",
+              "azote",
+              "oxygène",
+              "hélium"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La couche d'ozone filtre les rayons ultraviolets du Soleil."
           }
         },
@@ -324,16 +320,14 @@ export const GEO_2DE_L02_PLANETE_TERRE: CurriculumChapter = {
           "paragraphText": "La température moyenne à la surface de la Terre est d'environ 15 °C : elle permet la vie animale et végétale.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l02_planete_terre_p02_q2",
-            "type": "mcq",
-            "prompt": "Quelle est la température moyenne à la surface de la Terre ?",
+            "type": "true_false",
+            "prompt": "La température moyenne à la surface de la Terre est d'environ 50 °C.",
             "options": [
-              "Environ 50 °C",
-              "Environ 0 °C",
-              "Environ −20 °C",
-              "Environ 15 °C"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Environ 15 °C, une température favorable à la vie."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle est d'environ 15 °C, ce qui permet la vie."
           }
         },
         {
@@ -387,16 +381,16 @@ export const GEO_2DE_L02_PLANETE_TERRE: CurriculumChapter = {
           "paragraphText": "Thalès de Milet fut le premier à se poser la question de la forme de la Terre.\nIl pensait que la Terre était un disque plat posé sur une vaste étendue d'eau : c'est la théorie de la platitude.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l02_planete_terre_p02_q5",
-            "type": "mcq",
-            "prompt": "Quelle théorie Thalès de Milet défendait-il ?",
+            "type": "fill_words",
+            "prompt": "Thalès de Milet pensait que la Terre était un disque ___ posé sur l'eau.",
             "options": [
-              "La théorie de la platitude (un disque plat sur l'eau)",
-              "La théorie de la rotondité (une Terre ronde)",
-              "La théorie de l'héliocentrisme (le Soleil au centre)",
-              "La théorie de la dérive des continents"
+              "plat",
+              "sphérique",
+              "creux",
+              "brûlant"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Thalès : disque plat (platitude). Aristote : rotondité."
+            "explanation": "C'est la théorie de la platitude : pour Thalès, la Terre était un disque plat posé sur l'eau."
           }
         },
         {
@@ -445,29 +439,27 @@ export const GEO_2DE_L02_PLANETE_TERRE: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_hg_geographie_l02_planete_terre_p02_q1",
-          "type": "mcq",
-          "prompt": "Quel est le rôle de la couche d'ozone ?",
+          "type": "fill_words",
+          "prompt": "La couche d'___ protège la Terre des rayons ultraviolets du Soleil.",
           "options": [
-            "Fournir l'oxygène que respirent les êtres vivants",
-            "Retenir l'eau des océans à la surface de la Terre",
-            "Protéger la Terre des rayons ultraviolets du Soleil",
-            "Réchauffer la Terre en produisant de la chaleur"
+            "ozone",
+            "azote",
+            "oxygène",
+            "hélium"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La couche d'ozone filtre les rayons ultraviolets du Soleil."
         },
         {
           "id": "seconde_a_hg_geographie_l02_planete_terre_p02_q2",
-          "type": "mcq",
-          "prompt": "Quelle est la température moyenne à la surface de la Terre ?",
+          "type": "true_false",
+          "prompt": "La température moyenne à la surface de la Terre est d'environ 50 °C.",
           "options": [
-            "Environ 50 °C",
-            "Environ 0 °C",
-            "Environ −20 °C",
-            "Environ 15 °C"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Environ 15 °C, une température favorable à la vie."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle est d'environ 15 °C, ce qui permet la vie."
         },
         {
           "id": "seconde_a_hg_geographie_l02_planete_terre_p02_q3",
@@ -497,16 +489,16 @@ export const GEO_2DE_L02_PLANETE_TERRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_l02_planete_terre_p02_q5",
-          "type": "mcq",
-          "prompt": "Quelle théorie Thalès de Milet défendait-il ?",
+          "type": "fill_words",
+          "prompt": "Thalès de Milet pensait que la Terre était un disque ___ posé sur l'eau.",
           "options": [
-            "La théorie de la platitude (un disque plat sur l'eau)",
-            "La théorie de la rotondité (une Terre ronde)",
-            "La théorie de l'héliocentrisme (le Soleil au centre)",
-            "La théorie de la dérive des continents"
+            "plat",
+            "sphérique",
+            "creux",
+            "brûlant"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Thalès : disque plat (platitude). Aristote : rotondité."
+          "explanation": "C'est la théorie de la platitude : pour Thalès, la Terre était un disque plat posé sur l'eau."
         },
         {
           "id": "seconde_a_hg_geographie_l02_planete_terre_p02_q6",
@@ -605,15 +597,15 @@ export const GEO_2DE_L02_PLANETE_TERRE: CurriculumChapter = {
           "paragraphText": "L'équateur, ligne imaginaire, partage la Terre en deux hémisphères.\n• Hémisphère Nord : la plus grande partie des terres émergées.\n• Hémisphère Sud : surtout couvert par les océans.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l02_planete_terre_p03_q3",
-            "type": "mcq",
-            "prompt": "Dans quel hémisphère se trouve la plus grande partie des terres émergées ?",
+            "type": "fill_words",
+            "prompt": "La plus grande partie des terres émergées se trouve dans l'hémisphère ___.",
             "options": [
-              "L'hémisphère Sud",
-              "Elles sont réparties à égalité",
-              "L'hémisphère Nord",
-              "Elles se trouvent toutes sur l'équateur"
+              "Nord",
+              "Sud",
+              "Est",
+              "Ouest"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Les terres émergées sont surtout dans l'hémisphère Nord ; l'hémisphère Sud est surtout océanique."
           }
         },
@@ -626,16 +618,14 @@ export const GEO_2DE_L02_PLANETE_TERRE: CurriculumChapter = {
           "paragraphText": "L'écorce terrestre est la couche superficielle ; sa surface est le sol.\n• Épaisseur : de 10 à 70 km.\n• Riche en silicium et en aluminium : SIAL.\n• Croûte continentale épaisse, croûte océanique mince.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l02_planete_terre_p03_q4",
-            "type": "mcq",
-            "prompt": "Pourquoi l'écorce terrestre est-elle appelée SIAL ?",
+            "type": "true_false",
+            "prompt": "L'écorce terrestre est appelée SIAL parce qu'elle est riche en silicium et en aluminium.",
             "options": [
-              "Parce qu'elle est riche en silicium et en magnésium",
-              "Parce qu'elle est faite de nickel et de fer",
-              "Parce qu'elle est entièrement liquide et brûlante",
-              "Parce qu'elle est riche en silicium et en aluminium"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "SI = silicium, AL = aluminium."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : SI pour silicium, AL pour aluminium."
           }
         },
         {
@@ -668,15 +658,15 @@ export const GEO_2DE_L02_PLANETE_TERRE: CurriculumChapter = {
           "paragraphText": "Le noyau est au centre de la Terre ; il est fait de nickel et de fer (NIFE).\n• Noyau externe : liquide.\n• Noyau interne, ou graine : solide.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l02_planete_terre_p03_q6",
-            "type": "mcq",
-            "prompt": "De quoi le noyau terrestre est-il essentiellement constitué ?",
+            "type": "fill_words",
+            "prompt": "Le noyau terrestre est essentiellement constitué de nickel et de ___.",
             "options": [
-              "De silicium et d'aluminium",
-              "De nickel et de fer",
-              "De silicium et de magnésium",
-              "D'eau et de gaz carbonique"
+              "fer",
+              "silicium",
+              "aluminium",
+              "magnésium"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "NI = nickel, FE = fer : le noyau est appelé NIFE."
           }
         },
@@ -731,29 +721,27 @@ export const GEO_2DE_L02_PLANETE_TERRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_l02_planete_terre_p03_q3",
-          "type": "mcq",
-          "prompt": "Dans quel hémisphère se trouve la plus grande partie des terres émergées ?",
+          "type": "fill_words",
+          "prompt": "La plus grande partie des terres émergées se trouve dans l'hémisphère ___.",
           "options": [
-            "L'hémisphère Sud",
-            "Elles sont réparties à égalité",
-            "L'hémisphère Nord",
-            "Elles se trouvent toutes sur l'équateur"
+            "Nord",
+            "Sud",
+            "Est",
+            "Ouest"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Les terres émergées sont surtout dans l'hémisphère Nord ; l'hémisphère Sud est surtout océanique."
         },
         {
           "id": "seconde_a_hg_geographie_l02_planete_terre_p03_q4",
-          "type": "mcq",
-          "prompt": "Pourquoi l'écorce terrestre est-elle appelée SIAL ?",
+          "type": "true_false",
+          "prompt": "L'écorce terrestre est appelée SIAL parce qu'elle est riche en silicium et en aluminium.",
           "options": [
-            "Parce qu'elle est riche en silicium et en magnésium",
-            "Parce qu'elle est faite de nickel et de fer",
-            "Parce qu'elle est entièrement liquide et brûlante",
-            "Parce qu'elle est riche en silicium et en aluminium"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "SI = silicium, AL = aluminium."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : SI pour silicium, AL pour aluminium."
         },
         {
           "id": "seconde_a_hg_geographie_l02_planete_terre_p03_q5",
@@ -770,15 +758,15 @@ export const GEO_2DE_L02_PLANETE_TERRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_l02_planete_terre_p03_q6",
-          "type": "mcq",
-          "prompt": "De quoi le noyau terrestre est-il essentiellement constitué ?",
+          "type": "fill_words",
+          "prompt": "Le noyau terrestre est essentiellement constitué de nickel et de ___.",
           "options": [
-            "De silicium et d'aluminium",
-            "De nickel et de fer",
-            "De silicium et de magnésium",
-            "D'eau et de gaz carbonique"
+            "fer",
+            "silicium",
+            "aluminium",
+            "magnésium"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "NI = nickel, FE = fer : le noyau est appelé NIFE."
         },
         {
@@ -825,16 +813,14 @@ export const GEO_2DE_L02_PLANETE_TERRE: CurriculumChapter = {
           "paragraphText": "La rotation est le mouvement de la Terre sur elle-même, autour de l'axe des pôles.\nElle se fait d'ouest en est, en 23 h 56 min 4 s, soit environ 24 heures.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l02_planete_terre_p04_q1",
-            "type": "mcq",
-            "prompt": "En combien de temps la Terre fait-elle un tour sur elle-même ?",
+            "type": "true_false",
+            "prompt": "La Terre fait un tour sur elle-même en environ 365 jours.",
             "options": [
-              "Environ 24 heures (23 h 56 min 4 s)",
-              "Environ 365 jours et 6 heures",
-              "Environ 12 heures",
-              "Environ 29 jours"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Une rotation dure 23 h 56 min 4 s, environ un jour."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : la rotation dure environ 24 heures (23 h 56 min 4 s) ; 365 jours et 6 heures, c'est la révolution autour du Soleil."
           }
         },
         {
@@ -867,16 +853,16 @@ export const GEO_2DE_L02_PLANETE_TERRE: CurriculumChapter = {
           "paragraphText": "La Terre est divisée en 24 fuseaux horaires de 15° chacun (360° / 24 = 15°).\n• 15° de longitude = 1 heure.\n• Dans un même fuseau, on a la même heure.\n• L'heure du méridien de Greenwich est l'heure universelle (GMT).",
           "exercise": {
             "id": "seconde_a_hg_geographie_l02_planete_terre_p04_q3",
-            "type": "mcq",
-            "prompt": "Combien de degrés de longitude correspondent à une heure de décalage ?",
+            "type": "fill_words",
+            "prompt": "Une heure de décalage horaire correspond à ___ degrés de longitude.",
             "options": [
-              "24°",
-              "30°",
-              "15°",
-              "1°"
+              "15",
+              "30",
+              "24",
+              "1"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "360° / 24 h = 15° par heure."
+            "correctAnswerIndex": 0,
+            "explanation": "La Terre fait 360° en 24 heures : 360 ÷ 24 = 15° par heure."
           }
         },
         {
@@ -930,15 +916,15 @@ export const GEO_2DE_L02_PLANETE_TERRE: CurriculumChapter = {
           "paragraphText": "Selon Gustave Coriolis, la rotation de la Terre dévie les corps en mouvement (vents, cours d'eau) :\n• vers la droite dans l'hémisphère Nord ;\n• vers la gauche dans l'hémisphère Sud.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l02_planete_terre_p04_q6",
-            "type": "mcq",
-            "prompt": "Dans l'hémisphère Nord, de quel côté la rotation de la Terre dévie-t-elle les vents ?",
+            "type": "fill_words",
+            "prompt": "Dans l'hémisphère Nord, la rotation de la Terre dévie les vents vers la ___.",
             "options": [
-              "Vers la gauche",
-              "Vers le haut",
-              "Elle ne les dévie pas",
-              "Vers la droite"
+              "droite",
+              "gauche",
+              "mer",
+              "Lune"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Hémisphère Nord : vers la droite ; hémisphère Sud : vers la gauche."
           }
         },
@@ -967,16 +953,14 @@ export const GEO_2DE_L02_PLANETE_TERRE: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_hg_geographie_l02_planete_terre_p04_q1",
-          "type": "mcq",
-          "prompt": "En combien de temps la Terre fait-elle un tour sur elle-même ?",
+          "type": "true_false",
+          "prompt": "La Terre fait un tour sur elle-même en environ 365 jours.",
           "options": [
-            "Environ 24 heures (23 h 56 min 4 s)",
-            "Environ 365 jours et 6 heures",
-            "Environ 12 heures",
-            "Environ 29 jours"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Une rotation dure 23 h 56 min 4 s, environ un jour."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : la rotation dure environ 24 heures (23 h 56 min 4 s) ; 365 jours et 6 heures, c'est la révolution autour du Soleil."
         },
         {
           "id": "seconde_a_hg_geographie_l02_planete_terre_p04_q2",
@@ -993,16 +977,16 @@ export const GEO_2DE_L02_PLANETE_TERRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_l02_planete_terre_p04_q3",
-          "type": "mcq",
-          "prompt": "Combien de degrés de longitude correspondent à une heure de décalage ?",
+          "type": "fill_words",
+          "prompt": "Une heure de décalage horaire correspond à ___ degrés de longitude.",
           "options": [
-            "24°",
-            "30°",
-            "15°",
-            "1°"
+            "15",
+            "30",
+            "24",
+            "1"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "360° / 24 h = 15° par heure."
+          "correctAnswerIndex": 0,
+          "explanation": "La Terre fait 360° en 24 heures : 360 ÷ 24 = 15° par heure."
         },
         {
           "id": "seconde_a_hg_geographie_l02_planete_terre_p04_q4",
@@ -1032,15 +1016,15 @@ export const GEO_2DE_L02_PLANETE_TERRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_l02_planete_terre_p04_q6",
-          "type": "mcq",
-          "prompt": "Dans l'hémisphère Nord, de quel côté la rotation de la Terre dévie-t-elle les vents ?",
+          "type": "fill_words",
+          "prompt": "Dans l'hémisphère Nord, la rotation de la Terre dévie les vents vers la ___.",
           "options": [
-            "Vers la gauche",
-            "Vers le haut",
-            "Elle ne les dévie pas",
-            "Vers la droite"
+            "droite",
+            "gauche",
+            "mer",
+            "Lune"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Hémisphère Nord : vers la droite ; hémisphère Sud : vers la gauche."
         },
         {
@@ -1086,16 +1070,16 @@ export const GEO_2DE_L02_PLANETE_TERRE: CurriculumChapter = {
           "paragraphText": "La révolution est le mouvement de la Terre autour du Soleil.\nElle dure 365 jours et 6 heures et suit une ellipse appelée orbite terrestre.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l02_planete_terre_p05_q1",
-            "type": "mcq",
-            "prompt": "Combien de temps dure la révolution de la Terre autour du Soleil ?",
+            "type": "fill_words",
+            "prompt": "La révolution de la Terre autour du Soleil dure 365 jours et ___ heures.",
             "options": [
-              "23 heures 56 minutes",
-              "365 jours et 6 heures",
-              "366 jours exactement",
-              "29 jours et demi"
+              "6",
+              "12",
+              "24",
+              "4"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La révolution dure 365 jours et 6 heures."
+            "correctAnswerIndex": 0,
+            "explanation": "365 jours et 6 heures : ces 6 heures font un jour de plus tous les 4 ans (année bissextile)."
           }
         },
         {
@@ -1149,16 +1133,14 @@ export const GEO_2DE_L02_PLANETE_TERRE: CurriculumChapter = {
           "paragraphText": "Au solstice d'hiver, le 21 décembre :\n• le Soleil est au-dessus du tropique du Capricorne ;\n• l'hémisphère Sud est le plus éclairé : ses jours sont plus longs ;\n• dans les régions polaires du Nord, c'est la nuit polaire.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l02_planete_terre_p05_q4",
-            "type": "mcq",
-            "prompt": "Le 21 décembre, quel hémisphère a les jours les plus longs ?",
+            "type": "true_false",
+            "prompt": "Le 21 décembre, ce sont les jours de l'hémisphère Sud qui sont les plus longs.",
             "options": [
-              "L'hémisphère Nord",
-              "Les deux à égalité",
-              "L'hémisphère Sud",
-              "Aucun, il fait nuit partout"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le 21 décembre, le Soleil est au-dessus du tropique du Capricorne : l'hémisphère Sud est le plus éclairé."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le 21 décembre, le Soleil est au-dessus du tropique du Capricorne, l'hémisphère Sud est le plus éclairé."
           }
         },
         {
@@ -1212,32 +1194,32 @@ export const GEO_2DE_L02_PLANETE_TERRE: CurriculumChapter = {
           "paragraphText": "• Zones tempérées et froides : quatre saisons (été, automne, hiver, printemps), inversées dans l'hémisphère Sud.\n• Zone chaude (comme la Côte d'Ivoire) : c'est la pluie qui fait les saisons : saison des pluies et saison sèche.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l02_planete_terre_p05_q7",
-            "type": "mcq",
-            "prompt": "En zone chaude, comme en Côte d'Ivoire, qu'est-ce qui détermine les saisons ?",
+            "type": "fill_words",
+            "prompt": "En zone chaude, comme en Côte d'Ivoire, les saisons sont déterminées par la ___.",
             "options": [
-              "La température (été, automne, hiver, printemps)",
-              "La pluie (saison des pluies et saison sèche)",
-              "La durée du jour, qui change beaucoup dans l'année",
-              "La position de la Lune autour de la Terre"
+              "pluie",
+              "température",
+              "neige",
+              "Lune"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Dans la zone chaude, on distingue les saisons par la pluie."
+            "correctAnswerIndex": 0,
+            "explanation": "En zone chaude, on distingue la saison des pluies et la saison sèche."
           }
         }
       ],
       "exercises": [
         {
           "id": "seconde_a_hg_geographie_l02_planete_terre_p05_q1",
-          "type": "mcq",
-          "prompt": "Combien de temps dure la révolution de la Terre autour du Soleil ?",
+          "type": "fill_words",
+          "prompt": "La révolution de la Terre autour du Soleil dure 365 jours et ___ heures.",
           "options": [
-            "23 heures 56 minutes",
-            "365 jours et 6 heures",
-            "366 jours exactement",
-            "29 jours et demi"
+            "6",
+            "12",
+            "24",
+            "4"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La révolution dure 365 jours et 6 heures."
+          "correctAnswerIndex": 0,
+          "explanation": "365 jours et 6 heures : ces 6 heures font un jour de plus tous les 4 ans (année bissextile)."
         },
         {
           "id": "seconde_a_hg_geographie_l02_planete_terre_p05_q2",
@@ -1267,16 +1249,14 @@ export const GEO_2DE_L02_PLANETE_TERRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_l02_planete_terre_p05_q4",
-          "type": "mcq",
-          "prompt": "Le 21 décembre, quel hémisphère a les jours les plus longs ?",
+          "type": "true_false",
+          "prompt": "Le 21 décembre, ce sont les jours de l'hémisphère Sud qui sont les plus longs.",
           "options": [
-            "L'hémisphère Nord",
-            "Les deux à égalité",
-            "L'hémisphère Sud",
-            "Aucun, il fait nuit partout"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le 21 décembre, le Soleil est au-dessus du tropique du Capricorne : l'hémisphère Sud est le plus éclairé."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le 21 décembre, le Soleil est au-dessus du tropique du Capricorne, l'hémisphère Sud est le plus éclairé."
         },
         {
           "id": "seconde_a_hg_geographie_l02_planete_terre_p05_q5",
@@ -1306,16 +1286,16 @@ export const GEO_2DE_L02_PLANETE_TERRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_l02_planete_terre_p05_q7",
-          "type": "mcq",
-          "prompt": "En zone chaude, comme en Côte d'Ivoire, qu'est-ce qui détermine les saisons ?",
+          "type": "fill_words",
+          "prompt": "En zone chaude, comme en Côte d'Ivoire, les saisons sont déterminées par la ___.",
           "options": [
-            "La température (été, automne, hiver, printemps)",
-            "La pluie (saison des pluies et saison sèche)",
-            "La durée du jour, qui change beaucoup dans l'année",
-            "La position de la Lune autour de la Terre"
+            "pluie",
+            "température",
+            "neige",
+            "Lune"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Dans la zone chaude, on distingue les saisons par la pluie."
+          "correctAnswerIndex": 0,
+          "explanation": "En zone chaude, on distingue la saison des pluies et la saison sèche."
         }
       ]
     },
@@ -1368,13 +1348,13 @@ export const GEO_2DE_L02_PLANETE_TERRE: CurriculumChapter = {
           "paragraphText": "Selon Wegener, il y a plus de 200 millions d'années, tous les continents étaient soudés en un seul continent : la Pangée.\nElle s'est ensuite fragmentée pour donner les continents actuels.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l02_planete_terre_p06_q2",
-            "type": "mcq",
-            "prompt": "Comment s'appelait le continent unique d'il y a plus de 200 millions d'années ?",
+            "type": "fill_words",
+            "prompt": "Il y a plus de 200 millions d'années, les terres formaient un continent unique : la ___.",
             "options": [
-              "La Pangée",
-              "La Laurasie",
-              "L'Atlantide",
-              "Le Gondwana"
+              "Pangée",
+              "Laurasie",
+              "Atlantide",
+              "Gondwana"
             ],
             "correctAnswerIndex": 0,
             "explanation": "La Pangée était le continent unique qui s'est ensuite fragmenté."
@@ -1431,16 +1411,14 @@ export const GEO_2DE_L02_PLANETE_TERRE: CurriculumChapter = {
           "paragraphText": "Mouvement de convergence (collision ou subduction) : les plaques se rapprochent.\nIl fait naître des chaînes de montagnes et des volcans.\nExemples : la Cordillère des Andes, les Rocheuses.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l02_planete_terre_p06_q5",
-            "type": "mcq",
-            "prompt": "Quelle est la conséquence de la convergence de deux plaques ?",
+            "type": "true_false",
+            "prompt": "La convergence de deux plaques provoque la naissance d'océans et de fossés.",
             "options": [
-              "La formation de nouveaux océans et de fossés",
-              "La disparition des saisons",
-              "L'arrêt de la rotation de la Terre",
-              "La formation de chaînes de montagnes et de volcans"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Convergence : montagnes et volcans (Andes, Rocheuses)."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : la convergence forme des chaînes de montagnes et des volcans ; c'est l'éloignement des plaques qui fait naître océans, mers et fossés."
           }
         },
         {
@@ -1473,15 +1451,15 @@ export const GEO_2DE_L02_PLANETE_TERRE: CurriculumChapter = {
           "paragraphText": "Les frottements entre les plaques provoquent les tremblements de terre (séismes) et les éruptions volcaniques.\nIls ne sont donc pas dus au hasard.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l02_planete_terre_p06_q7",
-            "type": "mcq",
-            "prompt": "Quelle est l'origine des séismes ?",
+            "type": "fill_words",
+            "prompt": "Les séismes sont dus aux ___ entre les plaques tectoniques.",
             "options": [
-              "La rotation de la Terre sur elle-même",
-              "L'attraction de la Lune sur les océans",
-              "Les variations de la température de l'air",
-              "Les frottements entre les plaques tectoniques"
+              "frottements",
+              "pluies",
+              "marées",
+              "vents"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Les séismes naissent des mouvements et frottements des plaques."
           }
         }
@@ -1502,13 +1480,13 @@ export const GEO_2DE_L02_PLANETE_TERRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_l02_planete_terre_p06_q2",
-          "type": "mcq",
-          "prompt": "Comment s'appelait le continent unique d'il y a plus de 200 millions d'années ?",
+          "type": "fill_words",
+          "prompt": "Il y a plus de 200 millions d'années, les terres formaient un continent unique : la ___.",
           "options": [
-            "La Pangée",
-            "La Laurasie",
-            "L'Atlantide",
-            "Le Gondwana"
+            "Pangée",
+            "Laurasie",
+            "Atlantide",
+            "Gondwana"
           ],
           "correctAnswerIndex": 0,
           "explanation": "La Pangée était le continent unique qui s'est ensuite fragmenté."
@@ -1541,16 +1519,14 @@ export const GEO_2DE_L02_PLANETE_TERRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_l02_planete_terre_p06_q5",
-          "type": "mcq",
-          "prompt": "Quelle est la conséquence de la convergence de deux plaques ?",
+          "type": "true_false",
+          "prompt": "La convergence de deux plaques provoque la naissance d'océans et de fossés.",
           "options": [
-            "La formation de nouveaux océans et de fossés",
-            "La disparition des saisons",
-            "L'arrêt de la rotation de la Terre",
-            "La formation de chaînes de montagnes et de volcans"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Convergence : montagnes et volcans (Andes, Rocheuses)."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : la convergence forme des chaînes de montagnes et des volcans ; c'est l'éloignement des plaques qui fait naître océans, mers et fossés."
         },
         {
           "id": "seconde_a_hg_geographie_l02_planete_terre_p06_q6",
@@ -1567,15 +1543,15 @@ export const GEO_2DE_L02_PLANETE_TERRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_l02_planete_terre_p06_q7",
-          "type": "mcq",
-          "prompt": "Quelle est l'origine des séismes ?",
+          "type": "fill_words",
+          "prompt": "Les séismes sont dus aux ___ entre les plaques tectoniques.",
           "options": [
-            "La rotation de la Terre sur elle-même",
-            "L'attraction de la Lune sur les océans",
-            "Les variations de la température de l'air",
-            "Les frottements entre les plaques tectoniques"
+            "frottements",
+            "pluies",
+            "marées",
+            "vents"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Les séismes naissent des mouvements et frottements des plaques."
         }
       ]

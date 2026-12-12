@@ -41,16 +41,15 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
           "paragraphText": "• Migration du gamète femelle : trajet de l’ovocyte II, capté par le pavillon de la trompe et poussé par les cils vibratiles jusqu’à l’ampoule.\nC’est dans l’ampoule qu’a lieu l’attente d’un éventuel spermatozoïde.",
           "exercise": {
             "id": "premiere_c_svt_l05_fecondation_mammiferes_p01_q1",
-            "type": "mcq",
-            "prompt": "L’ovocyte II attend un éventuel spermatozoïde dans :",
+            "type": "fill_words",
+            "prompt": "L’ovocyte II attend un éventuel spermatozoïde dans l’___ de la trompe.",
             "options": [
-              "L’ampoule de la trompe",
-              "Le vagin",
-              "Le col de l’utérus",
-              "L’ovaire"
+              "ampoule",
+              "ovaire",
+              "utérus"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L’ovocyte II, capté par le pavillon et poussé par les cils vibratiles, attend dans l’ampoule de la trompe."
+            "explanation": "Après l’ovulation, l’ovocyte II est recueilli par le pavillon puis gagne l’ampoule de la trompe, lieu de la fécondation."
           }
         },
         {
@@ -62,16 +61,14 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
           "paragraphText": "Les spermatozoïdes remontent les voies génitales grâce à leur flagelle.\nIls traversent successivement le vagin, le col de l’utérus, l’utérus puis les trompes.",
           "exercise": {
             "id": "premiere_c_svt_l05_fecondation_mammiferes_p01_q2",
-            "type": "mcq",
-            "prompt": "Les spermatozoïdes se déplacent dans les voies génitales grâce à :",
+            "type": "true_false",
+            "prompt": "Les spermatozoïdes se déplacent dans les voies génitales femelles grâce à leur flagelle.",
             "options": [
-              "La glaire cervicale",
-              "Des cellules phagocytaires",
-              "Leur flagelle",
-              "Des cils vibratiles de la trompe"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Les spermatozoïdes remontent les voies génitales grâce à leur flagelle."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : pendant ce trajet, beaucoup sont éliminés (par la glaire cervicale, puis par les cellules phagocytaires de l’utérus)."
           }
         },
         {
@@ -83,16 +80,15 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
           "paragraphText": "• Capacitation : acquisition du pouvoir fécondant par les spermatozoïdes rescapés au cours de leur migration.\nElle accompagne la réduction importante de leur nombre.",
           "exercise": {
             "id": "premiere_c_svt_l05_fecondation_mammiferes_p01_q3",
-            "type": "mcq",
-            "prompt": "La capacitation du spermatozoïde est :",
+            "type": "fill_words",
+            "prompt": "L’acquisition du pouvoir fécondant par le spermatozoïde s’appelle la ___.",
             "options": [
-              "L’achèvement de la méiose",
-              "L’acquisition du pouvoir fécondant",
-              "La fusion des noyaux",
-              "L’entrée de plusieurs spermatozoïdes"
+              "capacitation",
+              "caryogamie",
+              "polyspermie"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le tableau des phénomènes associe capacitation à acquisition du pouvoir fécondant."
+            "correctAnswerIndex": 0,
+            "explanation": "La capacitation se produit pendant la migration des spermatozoïdes dans les voies génitales femelles."
           }
         },
         {
@@ -194,42 +190,38 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_svt_l05_fecondation_mammiferes_p01_q1",
-          "type": "mcq",
-          "prompt": "L’ovocyte II attend un éventuel spermatozoïde dans :",
+          "type": "fill_words",
+          "prompt": "L’ovocyte II attend un éventuel spermatozoïde dans l’___ de la trompe.",
           "options": [
-            "L’ampoule de la trompe",
-            "Le vagin",
-            "Le col de l’utérus",
-            "L’ovaire"
+            "ampoule",
+            "ovaire",
+            "utérus"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L’ovocyte II, capté par le pavillon et poussé par les cils vibratiles, attend dans l’ampoule de la trompe."
+          "explanation": "Après l’ovulation, l’ovocyte II est recueilli par le pavillon puis gagne l’ampoule de la trompe, lieu de la fécondation."
         },
         {
           "id": "premiere_c_svt_l05_fecondation_mammiferes_p01_q2",
-          "type": "mcq",
-          "prompt": "Les spermatozoïdes se déplacent dans les voies génitales grâce à :",
+          "type": "true_false",
+          "prompt": "Les spermatozoïdes se déplacent dans les voies génitales femelles grâce à leur flagelle.",
           "options": [
-            "La glaire cervicale",
-            "Des cellules phagocytaires",
-            "Leur flagelle",
-            "Des cils vibratiles de la trompe"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Les spermatozoïdes remontent les voies génitales grâce à leur flagelle."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : pendant ce trajet, beaucoup sont éliminés (par la glaire cervicale, puis par les cellules phagocytaires de l’utérus)."
         },
         {
           "id": "premiere_c_svt_l05_fecondation_mammiferes_p01_q3",
-          "type": "mcq",
-          "prompt": "La capacitation du spermatozoïde est :",
+          "type": "fill_words",
+          "prompt": "L’acquisition du pouvoir fécondant par le spermatozoïde s’appelle la ___.",
           "options": [
-            "L’achèvement de la méiose",
-            "L’acquisition du pouvoir fécondant",
-            "La fusion des noyaux",
-            "L’entrée de plusieurs spermatozoïdes"
+            "capacitation",
+            "caryogamie",
+            "polyspermie"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le tableau des phénomènes associe capacitation à acquisition du pouvoir fécondant."
+          "correctAnswerIndex": 0,
+          "explanation": "La capacitation se produit pendant la migration des spermatozoïdes dans les voies génitales femelles."
         },
         {
           "id": "premiere_c_svt_l05_fecondation_mammiferes_p01_q4",
@@ -345,16 +337,15 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
           "paragraphText": "Autour de l’ovocyte II, les cellules folliculaires constituent la corona radiata.\nElles se rétractent, amenant les spermatozoïdes dans la zone pellucide, avant la reconnaissance des gamètes.",
           "exercise": {
             "id": "premiere_c_svt_l05_fecondation_mammiferes_p02_q2",
-            "type": "mcq",
-            "prompt": "Les cellules folliculaires autour de l’ovocyte II forment :",
+            "type": "fill_words",
+            "prompt": "Les cellules folliculaires qui entourent l’ovocyte II forment la ___.",
             "options": [
-              "La membrane de fécondation",
-              "La corona radiata",
-              "Le pronucléus",
-              "La zone pellucide"
+              "corona radiata",
+              "zone pellucide",
+              "membrane de fécondation"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les cellules folliculaires qui entourent l’ovocyte II forment la corona radiata."
+            "correctAnswerIndex": 0,
+            "explanation": "La corona radiata est la couronne de cellules folliculaires qui entoure l’ovocyte II et sa zone pellucide."
           }
         },
         {
@@ -366,16 +357,15 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
           "paragraphText": "Après la reconnaissance, le spermatozoïde perfore la zone pellucide et digère la membrane de l’ovocyte II.\nCette action est due aux enzymes de l’acrosome.",
           "exercise": {
             "id": "premiere_c_svt_l05_fecondation_mammiferes_p02_q3",
-            "type": "mcq",
-            "prompt": "La pénétration est rendue possible par les enzymes :",
+            "type": "fill_words",
+            "prompt": "La pénétration du spermatozoïde dans l’ovocyte II est rendue possible par les enzymes de l’___.",
             "options": [
-              "De l’acrosome",
-              "De la glaire cervicale",
-              "Des granules corticaux",
-              "Du flagelle"
+              "acrosome",
+              "ovaire",
+              "utérus"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Les enzymes de l’acrosome perforent la zone pellucide et digèrent la membrane de l’ovocyte II."
+            "explanation": "L’acrosome, à l’avant de la tête du spermatozoïde, libère des enzymes qui digèrent les enveloppes de l’ovocyte II."
           }
         },
         {
@@ -408,16 +398,14 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
           "paragraphText": "Piège : plusieurs spermatozoïdes arrivent au contact, mais un seul pénètre.\nLes granules corticaux forment la membrane de fécondation, imperméable aux autres spermatozoïdes : la polyspermie, entrée de plusieurs spermatozoïdes, est empêchée.",
           "exercise": {
             "id": "premiere_c_svt_l05_fecondation_mammiferes_p02_q5",
-            "type": "mcq",
-            "prompt": "La polyspermie est :",
+            "type": "true_false",
+            "prompt": "La membrane de fécondation favorise la polyspermie, c’est-à-dire l’entrée de plusieurs spermatozoïdes dans l’ovocyte II.",
             "options": [
-              "L’achèvement de la méiose",
-              "L’entrée de plusieurs spermatozoïdes dans l’ovocyte II, empêchée par la membrane de fécondation",
-              "La capacitation",
-              "La fusion des noyaux"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le tableau définit la polyspermie comme l’entrée de plusieurs spermatozoïdes, et le cours précise qu’elle est empêchée."
+            "explanation": "Faux : la membrane de fécondation, formée après l’entrée d’un premier spermatozoïde, empêche la polyspermie."
           }
         },
         {
@@ -490,29 +478,27 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
         },
         {
           "id": "premiere_c_svt_l05_fecondation_mammiferes_p02_q2",
-          "type": "mcq",
-          "prompt": "Les cellules folliculaires autour de l’ovocyte II forment :",
+          "type": "fill_words",
+          "prompt": "Les cellules folliculaires qui entourent l’ovocyte II forment la ___.",
           "options": [
-            "La membrane de fécondation",
-            "La corona radiata",
-            "Le pronucléus",
-            "La zone pellucide"
+            "corona radiata",
+            "zone pellucide",
+            "membrane de fécondation"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les cellules folliculaires qui entourent l’ovocyte II forment la corona radiata."
+          "correctAnswerIndex": 0,
+          "explanation": "La corona radiata est la couronne de cellules folliculaires qui entoure l’ovocyte II et sa zone pellucide."
         },
         {
           "id": "premiere_c_svt_l05_fecondation_mammiferes_p02_q3",
-          "type": "mcq",
-          "prompt": "La pénétration est rendue possible par les enzymes :",
+          "type": "fill_words",
+          "prompt": "La pénétration du spermatozoïde dans l’ovocyte II est rendue possible par les enzymes de l’___.",
           "options": [
-            "De l’acrosome",
-            "De la glaire cervicale",
-            "Des granules corticaux",
-            "Du flagelle"
+            "acrosome",
+            "ovaire",
+            "utérus"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Les enzymes de l’acrosome perforent la zone pellucide et digèrent la membrane de l’ovocyte II."
+          "explanation": "L’acrosome, à l’avant de la tête du spermatozoïde, libère des enzymes qui digèrent les enveloppes de l’ovocyte II."
         },
         {
           "id": "premiere_c_svt_l05_fecondation_mammiferes_p02_q4",
@@ -529,16 +515,14 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
         },
         {
           "id": "premiere_c_svt_l05_fecondation_mammiferes_p02_q5",
-          "type": "mcq",
-          "prompt": "La polyspermie est :",
+          "type": "true_false",
+          "prompt": "La membrane de fécondation favorise la polyspermie, c’est-à-dire l’entrée de plusieurs spermatozoïdes dans l’ovocyte II.",
           "options": [
-            "L’achèvement de la méiose",
-            "L’entrée de plusieurs spermatozoïdes dans l’ovocyte II, empêchée par la membrane de fécondation",
-            "La capacitation",
-            "La fusion des noyaux"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le tableau définit la polyspermie comme l’entrée de plusieurs spermatozoïdes, et le cours précise qu’elle est empêchée."
+          "explanation": "Faux : la membrane de fécondation, formée après l’entrée d’un premier spermatozoïde, empêche la polyspermie."
         },
         {
           "id": "premiere_c_svt_l05_fecondation_mammiferes_p02_q6",
@@ -607,16 +591,15 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
           "paragraphText": "• Prornucléus femelle et pronucléus mâle : noyaux gonflés de l’ovule et du spermatozoïde après la pénétration.\nChacun est haploïde.",
           "exercise": {
             "id": "premiere_c_svt_l05_fecondation_mammiferes_p03_q1",
-            "type": "mcq",
-            "prompt": "Après la pénétration, le noyau du spermatozoïde devient :",
+            "type": "fill_words",
+            "prompt": "Après la pénétration, le noyau du spermatozoïde devient le pronucléus ___, haploïde.",
             "options": [
-              "Un globule polaire",
-              "Un zygote diploïde",
-              "Le pronucléus mâle haploïde",
-              "Une cellule folliculaire"
+              "mâle",
+              "femelle",
+              "polaire"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Après la pénétration, le noyau du spermatozoïde gonfle et devient le pronucléus mâle haploïde."
+            "correctAnswerIndex": 0,
+            "explanation": "Le noyau du spermatozoïde gonfle et devient le pronucléus mâle ; celui de l’ovule devient le pronucléus femelle."
           }
         },
         {
@@ -628,16 +611,15 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
           "paragraphText": "• Caryogamie : fusion des noyaux des gamètes mâle et femelle.\nLes deux pronucléi se rapprochent puis fusionnent.",
           "exercise": {
             "id": "premiere_c_svt_l05_fecondation_mammiferes_p03_q2",
-            "type": "mcq",
-            "prompt": "La caryogamie est :",
+            "type": "fill_words",
+            "prompt": "La fusion des noyaux des gamètes mâle et femelle s’appelle la ___.",
             "options": [
-              "La fusion des noyaux des gamètes mâles et femelles",
-              "L’acquisition du pouvoir fécondant",
-              "La reprise de la méiose",
-              "L’entrée de plusieurs spermatozoïdes"
+              "caryogamie",
+              "capacitation",
+              "polyspermie"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le tableau des phénomènes associe caryogamie à fusion des noyaux des gamètes."
+            "explanation": "Lors de la caryogamie, les pronucléus mâle et femelle fusionnent : on obtient la cellule œuf."
           }
         },
         {
@@ -649,16 +631,14 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
           "paragraphText": "De la fusion des pronucléi naît une cellule œuf diploïde.\nLe nombre diploïde de chromosomes, caractéristique de l’espèce, est ainsi rétabli.",
           "exercise": {
             "id": "premiere_c_svt_l05_fecondation_mammiferes_p03_q3",
-            "type": "mcq",
-            "prompt": "La cellule œuf issue de la caryogamie est :",
+            "type": "true_false",
+            "prompt": "La cellule œuf issue de la caryogamie est diploïde.",
             "options": [
-              "Un globule polaire",
-              "Haploïde",
-              "Sans noyau",
-              "Diploïde"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La fusion des deux pronucléi haploïdes donne un zygote diploïde."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : elle réunit les chromosomes de deux gamètes haploïdes."
           }
         },
         {
@@ -760,42 +740,38 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_svt_l05_fecondation_mammiferes_p03_q1",
-          "type": "mcq",
-          "prompt": "Après la pénétration, le noyau du spermatozoïde devient :",
+          "type": "fill_words",
+          "prompt": "Après la pénétration, le noyau du spermatozoïde devient le pronucléus ___, haploïde.",
           "options": [
-            "Un globule polaire",
-            "Un zygote diploïde",
-            "Le pronucléus mâle haploïde",
-            "Une cellule folliculaire"
+            "mâle",
+            "femelle",
+            "polaire"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Après la pénétration, le noyau du spermatozoïde gonfle et devient le pronucléus mâle haploïde."
+          "correctAnswerIndex": 0,
+          "explanation": "Le noyau du spermatozoïde gonfle et devient le pronucléus mâle ; celui de l’ovule devient le pronucléus femelle."
         },
         {
           "id": "premiere_c_svt_l05_fecondation_mammiferes_p03_q2",
-          "type": "mcq",
-          "prompt": "La caryogamie est :",
+          "type": "fill_words",
+          "prompt": "La fusion des noyaux des gamètes mâle et femelle s’appelle la ___.",
           "options": [
-            "La fusion des noyaux des gamètes mâles et femelles",
-            "L’acquisition du pouvoir fécondant",
-            "La reprise de la méiose",
-            "L’entrée de plusieurs spermatozoïdes"
+            "caryogamie",
+            "capacitation",
+            "polyspermie"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le tableau des phénomènes associe caryogamie à fusion des noyaux des gamètes."
+          "explanation": "Lors de la caryogamie, les pronucléus mâle et femelle fusionnent : on obtient la cellule œuf."
         },
         {
           "id": "premiere_c_svt_l05_fecondation_mammiferes_p03_q3",
-          "type": "mcq",
-          "prompt": "La cellule œuf issue de la caryogamie est :",
+          "type": "true_false",
+          "prompt": "La cellule œuf issue de la caryogamie est diploïde.",
           "options": [
-            "Un globule polaire",
-            "Haploïde",
-            "Sans noyau",
-            "Diploïde"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La fusion des deux pronucléi haploïdes donne un zygote diploïde."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : elle réunit les chromosomes de deux gamètes haploïdes."
         },
         {
           "id": "premiere_c_svt_l05_fecondation_mammiferes_p03_q4",
@@ -890,16 +866,14 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
           "paragraphText": "• Rétablissement de la diploïdie : réunion, dans le noyau du zygote, des chromosomes de chaque gamète.\nLe nombre diploïde caractéristique de l’espèce est retrouvé.",
           "exercise": {
             "id": "premiere_c_svt_l05_fecondation_mammiferes_p04_q1",
-            "type": "mcq",
-            "prompt": "Le rétablissement de la diploïdie résulte de :",
+            "type": "true_false",
+            "prompt": "Le rétablissement de la diploïdie dans le zygote résulte de la seule méiose.",
             "options": [
-              "La seule méiose",
-              "La réunion des chromosomes de chaque gamète dans le zygote",
-              "La migration des spermatozoïdes",
-              "La formation des globules polaires"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est le premier rôle cité dans le texte de la partie II."
+            "explanation": "Faux : il résulte de la fécondation, qui réunit dans le zygote les chromosomes des deux gamètes haploïdes."
           }
         },
         {
@@ -911,16 +885,15 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
           "paragraphText": "Méiose et fécondation sont les phénomènes fondamentaux de la reproduction sexuée.\nIls assurent la conservation et la permanence du caryotype de génération en génération.",
           "exercise": {
             "id": "premiere_c_svt_l05_fecondation_mammiferes_p04_q2",
-            "type": "mcq",
-            "prompt": "La permanence du caryotype de génération en génération est assurée par :",
+            "type": "fill_words",
+            "prompt": "La permanence du caryotype de génération en génération est assurée par la méiose et la ___.",
             "options": [
-              "La glaire cervicale",
-              "La polyspermie",
-              "La seule capacitation",
-              "La méiose et la fécondation"
+              "fécondation",
+              "capacitation",
+              "glaire cervicale"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le texte adapté attribue ce rôle au couple méiose et fécondation."
+            "correctAnswerIndex": 0,
+            "explanation": "La méiose divise par deux le nombre de chromosomes et la fécondation le rétablit : le caryotype reste le même d’une génération à l’autre."
           }
         },
         {
@@ -932,16 +905,15 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
           "paragraphText": "• Polymorphisme : fait que les individus d’une génération sont différents de leurs parents et les uns des autres.\nIl vient notamment du hasard de la rencontre des gamètes.",
           "exercise": {
             "id": "premiere_c_svt_l05_fecondation_mammiferes_p04_q3",
-            "type": "mcq",
-            "prompt": "Le polymorphisme signifie que les individus d’une génération sont :",
+            "type": "fill_words",
+            "prompt": "Le ___ signifie que les individus d’une génération sont différents de leurs parents et les uns des autres.",
             "options": [
-              "Sans chromosomes",
-              "Tous identiques à leurs parents",
-              "Différents de leurs parents et les uns des autres",
-              "Tous du même sexe"
+              "polymorphisme",
+              "caryotype",
+              "clonage"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le texte explique le polymorphisme par ces différences entre individus."
+            "correctAnswerIndex": 0,
+            "explanation": "Grâce aux brassages de la méiose et à la fécondation, chaque individu est génétiquement unique : c’est le polymorphisme."
           }
         },
         {
@@ -1043,42 +1015,38 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_svt_l05_fecondation_mammiferes_p04_q1",
-          "type": "mcq",
-          "prompt": "Le rétablissement de la diploïdie résulte de :",
+          "type": "true_false",
+          "prompt": "Le rétablissement de la diploïdie dans le zygote résulte de la seule méiose.",
           "options": [
-            "La seule méiose",
-            "La réunion des chromosomes de chaque gamète dans le zygote",
-            "La migration des spermatozoïdes",
-            "La formation des globules polaires"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est le premier rôle cité dans le texte de la partie II."
+          "explanation": "Faux : il résulte de la fécondation, qui réunit dans le zygote les chromosomes des deux gamètes haploïdes."
         },
         {
           "id": "premiere_c_svt_l05_fecondation_mammiferes_p04_q2",
-          "type": "mcq",
-          "prompt": "La permanence du caryotype de génération en génération est assurée par :",
+          "type": "fill_words",
+          "prompt": "La permanence du caryotype de génération en génération est assurée par la méiose et la ___.",
           "options": [
-            "La glaire cervicale",
-            "La polyspermie",
-            "La seule capacitation",
-            "La méiose et la fécondation"
+            "fécondation",
+            "capacitation",
+            "glaire cervicale"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le texte adapté attribue ce rôle au couple méiose et fécondation."
+          "correctAnswerIndex": 0,
+          "explanation": "La méiose divise par deux le nombre de chromosomes et la fécondation le rétablit : le caryotype reste le même d’une génération à l’autre."
         },
         {
           "id": "premiere_c_svt_l05_fecondation_mammiferes_p04_q3",
-          "type": "mcq",
-          "prompt": "Le polymorphisme signifie que les individus d’une génération sont :",
+          "type": "fill_words",
+          "prompt": "Le ___ signifie que les individus d’une génération sont différents de leurs parents et les uns des autres.",
           "options": [
-            "Sans chromosomes",
-            "Tous identiques à leurs parents",
-            "Différents de leurs parents et les uns des autres",
-            "Tous du même sexe"
+            "polymorphisme",
+            "caryotype",
+            "clonage"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le texte explique le polymorphisme par ces différences entre individus."
+          "correctAnswerIndex": 0,
+          "explanation": "Grâce aux brassages de la méiose et à la fécondation, chaque individu est génétiquement unique : c’est le polymorphisme."
         },
         {
           "id": "premiere_c_svt_l05_fecondation_mammiferes_p04_q4",
@@ -1194,16 +1162,15 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
           "paragraphText": "La contamination de la mère à l’enfant se fait par voie sanguine.\nElle peut survenir avant, pendant ou après la naissance.",
           "exercise": {
             "id": "premiere_c_svt_l05_fecondation_mammiferes_p05_q2",
-            "type": "mcq",
-            "prompt": "La transmission du VIH de la mère à l’enfant se fait par voie :",
+            "type": "fill_words",
+            "prompt": "La transmission du VIH de la mère à l’enfant se fait par voie ___.",
             "options": [
-              "Cutanée simple",
-              "Digestive chez l’adulte",
-              "Sanguine",
-              "Aérienne"
+              "sanguine",
+              "aérienne",
+              "cutanée"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le virus passe de la mère à l’enfant par voie sanguine."
+            "correctAnswerIndex": 0,
+            "explanation": "Le VIH passe par le sang (et par le lait maternel), pendant la grossesse, l’accouchement ou l’allaitement."
           }
         },
         {
@@ -1236,16 +1203,14 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
           "paragraphText": "Piège : la naissance n’est pas la fin du risque.\nLa contamination peut également se faire au cours de l’allaitement.",
           "exercise": {
             "id": "premiere_c_svt_l05_fecondation_mammiferes_p05_q4",
-            "type": "mcq",
-            "prompt": "La transmission du VIH de la mère à l’enfant peut aussi se faire au cours de :",
+            "type": "true_false",
+            "prompt": "La transmission du VIH de la mère à l’enfant peut aussi se faire au cours de l’allaitement.",
             "options": [
-              "La migration des gamètes",
-              "La rencontre des gamètes",
-              "La caryogamie",
-              "L’allaitement"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le risque continue après la naissance : l’allaitement est aussi un moment de contamination possible."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : elle peut aussi avoir lieu pendant la grossesse, le travail et l’accouchement."
           }
         },
         {
@@ -1278,16 +1243,15 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
           "paragraphText": "Exemple : une image de spermatozoïdes en route dans les voies génitales, avant réduction de leur nombre, illustre la migration des gamètes.\nCette phase précède la rencontre dans l’ampoule.",
           "exercise": {
             "id": "premiere_c_svt_l05_fecondation_mammiferes_p05_q6",
-            "type": "mcq",
-            "prompt": "La phase où le nombre de spermatozoïdes se réduit fortement est :",
+            "type": "fill_words",
+            "prompt": "Le nombre de spermatozoïdes se réduit fortement pendant la ___ des gamètes.",
             "options": [
-              "La migration des gamètes",
-              "Le stade deux cellules",
-              "La caryogamie",
-              "La formation des pronucléi"
+              "migration",
+              "caryogamie",
+              "fusion"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Pendant la migration, l’acidité du vagin, la glaire et les phagocytes éliminent la plupart des spermatozoïdes."
+            "explanation": "Pendant leur migration dans les voies génitales femelles, la plupart des spermatozoïdes sont éliminés : seuls quelques-uns atteignent l’ovocyte II."
           }
         },
         {
@@ -1339,16 +1303,15 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
         },
         {
           "id": "premiere_c_svt_l05_fecondation_mammiferes_p05_q2",
-          "type": "mcq",
-          "prompt": "La transmission du VIH de la mère à l’enfant se fait par voie :",
+          "type": "fill_words",
+          "prompt": "La transmission du VIH de la mère à l’enfant se fait par voie ___.",
           "options": [
-            "Cutanée simple",
-            "Digestive chez l’adulte",
-            "Sanguine",
-            "Aérienne"
+            "sanguine",
+            "aérienne",
+            "cutanée"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le virus passe de la mère à l’enfant par voie sanguine."
+          "correctAnswerIndex": 0,
+          "explanation": "Le VIH passe par le sang (et par le lait maternel), pendant la grossesse, l’accouchement ou l’allaitement."
         },
         {
           "id": "premiere_c_svt_l05_fecondation_mammiferes_p05_q3",
@@ -1365,16 +1328,14 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
         },
         {
           "id": "premiere_c_svt_l05_fecondation_mammiferes_p05_q4",
-          "type": "mcq",
-          "prompt": "La transmission du VIH de la mère à l’enfant peut aussi se faire au cours de :",
+          "type": "true_false",
+          "prompt": "La transmission du VIH de la mère à l’enfant peut aussi se faire au cours de l’allaitement.",
           "options": [
-            "La migration des gamètes",
-            "La rencontre des gamètes",
-            "La caryogamie",
-            "L’allaitement"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le risque continue après la naissance : l’allaitement est aussi un moment de contamination possible."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : elle peut aussi avoir lieu pendant la grossesse, le travail et l’accouchement."
         },
         {
           "id": "premiere_c_svt_l05_fecondation_mammiferes_p05_q5",
@@ -1391,16 +1352,15 @@ export const SVT_1ERE_C_L05_FECONDATION: CurriculumChapter = {
         },
         {
           "id": "premiere_c_svt_l05_fecondation_mammiferes_p05_q6",
-          "type": "mcq",
-          "prompt": "La phase où le nombre de spermatozoïdes se réduit fortement est :",
+          "type": "fill_words",
+          "prompt": "Le nombre de spermatozoïdes se réduit fortement pendant la ___ des gamètes.",
           "options": [
-            "La migration des gamètes",
-            "Le stade deux cellules",
-            "La caryogamie",
-            "La formation des pronucléi"
+            "migration",
+            "caryogamie",
+            "fusion"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Pendant la migration, l’acidité du vagin, la glaire et les phagocytes éliminent la plupart des spermatozoïdes."
+          "explanation": "Pendant leur migration dans les voies génitales femelles, la plupart des spermatozoïdes sont éliminés : seuls quelques-uns atteignent l’ovocyte II."
         },
         {
           "id": "premiere_c_svt_l05_fecondation_mammiferes_p05_relier",

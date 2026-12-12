@@ -64,13 +64,13 @@ export const GEO_2DE_T3_L01_MILIEUX_BIOGEOGRAPHIQUES: CurriculumChapter = {
           "paragraphText": "La zone chaude, ou zone intertropicale, est située entre le tropique du Cancer (nord) et le tropique du Capricorne (sud).",
           "exercise": {
             "id": "seconde_a_hg_geographie_t3_l01_milieux_biogeographiques_p01_q2",
-            "type": "mcq",
-            "prompt": "Entre quelles lignes se situe la zone intertropicale ?",
+            "type": "fill_words",
+            "prompt": "La zone intertropicale se situe entre le tropique du Cancer et le tropique du ___.",
             "options": [
-              "Entre le tropique du Cancer et le tropique du Capricorne",
-              "Entre les cercles polaires et les pôles",
-              "Entre l'équateur et le cercle polaire arctique",
-              "Entre les tropiques et les cercles polaires"
+              "Capricorne",
+              "Nord",
+              "Bélier",
+              "Sud"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Intertropical = entre les tropiques."
@@ -106,16 +106,14 @@ export const GEO_2DE_T3_L01_MILIEUX_BIOGEOGRAPHIQUES: CurriculumChapter = {
           "paragraphText": "Les zones froides, ou polaires, sont situées entre les cercles polaires et les pôles.\nIl y fait froid toute l'année.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t3_l01_milieux_biogeographiques_p01_q4",
-            "type": "mcq",
-            "prompt": "Où se situent les zones froides ?",
+            "type": "true_false",
+            "prompt": "Les zones froides se situent entre les tropiques et les cercles polaires.",
             "options": [
-              "Entre les deux tropiques",
-              "Entre les cercles polaires et les pôles",
-              "Entre les tropiques et les cercles polaires",
-              "Sur l'équateur, en altitude"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Les zones polaires entourent les pôles Nord et Sud."
+            "explanation": "Faux : les zones froides sont entre les cercles polaires et les pôles ; entre les tropiques et les cercles polaires, ce sont les zones tempérées."
           }
         },
         {
@@ -148,15 +146,15 @@ export const GEO_2DE_T3_L01_MILIEUX_BIOGEOGRAPHIQUES: CurriculumChapter = {
           "paragraphText": "La nuit de six mois n'existe qu'aux pôles.\nPlus près du cercle polaire, la nuit polaire est plus courte : quelques jours ou quelques semaines.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t3_l01_milieux_biogeographiques_p01_q6",
-            "type": "mcq",
-            "prompt": "Où la nuit dure-t-elle environ six mois ?",
+            "type": "fill_words",
+            "prompt": "Aux pôles, la nuit dure environ six ___.",
             "options": [
-              "Sur tout le cercle polaire",
-              "Sur l'équateur",
-              "Sur les tropiques",
-              "Aux pôles"
+              "mois",
+              "jours",
+              "heures",
+              "semaines"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Six mois de nuit, puis six mois de jour : c'est la situation au pôle même."
           }
         },
@@ -198,13 +196,13 @@ export const GEO_2DE_T3_L01_MILIEUX_BIOGEOGRAPHIQUES: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t3_l01_milieux_biogeographiques_p01_q2",
-          "type": "mcq",
-          "prompt": "Entre quelles lignes se situe la zone intertropicale ?",
+          "type": "fill_words",
+          "prompt": "La zone intertropicale se situe entre le tropique du Cancer et le tropique du ___.",
           "options": [
-            "Entre le tropique du Cancer et le tropique du Capricorne",
-            "Entre les cercles polaires et les pôles",
-            "Entre l'équateur et le cercle polaire arctique",
-            "Entre les tropiques et les cercles polaires"
+            "Capricorne",
+            "Nord",
+            "Bélier",
+            "Sud"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Intertropical = entre les tropiques."
@@ -224,16 +222,14 @@ export const GEO_2DE_T3_L01_MILIEUX_BIOGEOGRAPHIQUES: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t3_l01_milieux_biogeographiques_p01_q4",
-          "type": "mcq",
-          "prompt": "Où se situent les zones froides ?",
+          "type": "true_false",
+          "prompt": "Les zones froides se situent entre les tropiques et les cercles polaires.",
           "options": [
-            "Entre les deux tropiques",
-            "Entre les cercles polaires et les pôles",
-            "Entre les tropiques et les cercles polaires",
-            "Sur l'équateur, en altitude"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Les zones polaires entourent les pôles Nord et Sud."
+          "explanation": "Faux : les zones froides sont entre les cercles polaires et les pôles ; entre les tropiques et les cercles polaires, ce sont les zones tempérées."
         },
         {
           "id": "seconde_a_hg_geographie_t3_l01_milieux_biogeographiques_p01_q5",
@@ -250,15 +246,15 @@ export const GEO_2DE_T3_L01_MILIEUX_BIOGEOGRAPHIQUES: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t3_l01_milieux_biogeographiques_p01_q6",
-          "type": "mcq",
-          "prompt": "Où la nuit dure-t-elle environ six mois ?",
+          "type": "fill_words",
+          "prompt": "Aux pôles, la nuit dure environ six ___.",
           "options": [
-            "Sur tout le cercle polaire",
-            "Sur l'équateur",
-            "Sur les tropiques",
-            "Aux pôles"
+            "mois",
+            "jours",
+            "heures",
+            "semaines"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Six mois de nuit, puis six mois de jour : c'est la situation au pôle même."
         },
         {
@@ -324,15 +320,15 @@ export const GEO_2DE_T3_L01_MILIEUX_BIOGEOGRAPHIQUES: CurriculumChapter = {
           "paragraphText": "Le climat équatorial règne près de l'équateur.\nIl est chaud et humide toute l'année, avec des pluies abondantes (souvent plus de 1 500 à 2 000 mm par an).",
           "exercise": {
             "id": "seconde_a_hg_geographie_t3_l01_milieux_biogeographiques_p02_q2",
-            "type": "mcq",
-            "prompt": "Comment est le climat équatorial ?",
+            "type": "fill_words",
+            "prompt": "Le climat équatorial est chaud et ___ toute l'année.",
             "options": [
-              "Froid et sec toute l'année",
-              "Chaud et sec presque sans pluie",
-              "Doux en hiver et sec en été",
-              "Chaud et humide toute l'année"
+              "humide",
+              "sec",
+              "venteux",
+              "neigeux"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Près de l'équateur, il fait chaud et il pleut beaucoup."
           }
         },
@@ -387,16 +383,14 @@ export const GEO_2DE_T3_L01_MILIEUX_BIOGEOGRAPHIQUES: CurriculumChapter = {
           "paragraphText": "Plus on s'éloigne de l'équateur vers les déserts, plus les pluies diminuent et plus la saison sèche s'allonge.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t3_l01_milieux_biogeographiques_p02_q5",
-            "type": "mcq",
-            "prompt": "Que se passe-t-il quand on s'éloigne de l'équateur vers le désert ?",
+            "type": "true_false",
+            "prompt": "Quand on s'éloigne de l'équateur vers le désert, la saison sèche s'allonge.",
             "options": [
-              "La saison sèche s'allonge",
-              "Les pluies deviennent plus abondantes",
-              "La forêt dense devient plus épaisse",
-              "Les températures deviennent glaciales"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Les pluies diminuent de l'équateur vers les tropiques."
+            "explanation": "Vrai : plus on va vers le désert, moins il pleut et plus la saison sèche dure longtemps."
           }
         },
         {
@@ -408,13 +402,13 @@ export const GEO_2DE_T3_L01_MILIEUX_BIOGEOGRAPHIQUES: CurriculumChapter = {
           "paragraphText": "Le climat désertique reçoit moins de 250 mm de pluie par an.\nLes pluies tombent sur une période très courte.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t3_l01_milieux_biogeographiques_p02_q6",
-            "type": "mcq",
-            "prompt": "Combien de pluie reçoit en moyenne un désert chaud par an ?",
+            "type": "fill_words",
+            "prompt": "Un désert chaud reçoit en moyenne moins de ___ mm de pluie par an.",
             "options": [
-              "Moins de 250 mm",
-              "Plus de 2 000 mm",
-              "Entre 1 000 et 1 500 mm",
-              "Exactement 1 000 mm"
+              "250",
+              "1 000",
+              "1 500",
+              "2 000"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Moins de 250 mm par an : c'est l'aridité."
@@ -458,15 +452,15 @@ export const GEO_2DE_T3_L01_MILIEUX_BIOGEOGRAPHIQUES: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t3_l01_milieux_biogeographiques_p02_q2",
-          "type": "mcq",
-          "prompt": "Comment est le climat équatorial ?",
+          "type": "fill_words",
+          "prompt": "Le climat équatorial est chaud et ___ toute l'année.",
           "options": [
-            "Froid et sec toute l'année",
-            "Chaud et sec presque sans pluie",
-            "Doux en hiver et sec en été",
-            "Chaud et humide toute l'année"
+            "humide",
+            "sec",
+            "venteux",
+            "neigeux"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Près de l'équateur, il fait chaud et il pleut beaucoup."
         },
         {
@@ -497,26 +491,24 @@ export const GEO_2DE_T3_L01_MILIEUX_BIOGEOGRAPHIQUES: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t3_l01_milieux_biogeographiques_p02_q5",
-          "type": "mcq",
-          "prompt": "Que se passe-t-il quand on s'éloigne de l'équateur vers le désert ?",
+          "type": "true_false",
+          "prompt": "Quand on s'éloigne de l'équateur vers le désert, la saison sèche s'allonge.",
           "options": [
-            "La saison sèche s'allonge",
-            "Les pluies deviennent plus abondantes",
-            "La forêt dense devient plus épaisse",
-            "Les températures deviennent glaciales"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Les pluies diminuent de l'équateur vers les tropiques."
+          "explanation": "Vrai : plus on va vers le désert, moins il pleut et plus la saison sèche dure longtemps."
         },
         {
           "id": "seconde_a_hg_geographie_t3_l01_milieux_biogeographiques_p02_q6",
-          "type": "mcq",
-          "prompt": "Combien de pluie reçoit en moyenne un désert chaud par an ?",
+          "type": "fill_words",
+          "prompt": "Un désert chaud reçoit en moyenne moins de ___ mm de pluie par an.",
           "options": [
-            "Moins de 250 mm",
-            "Plus de 2 000 mm",
-            "Entre 1 000 et 1 500 mm",
-            "Exactement 1 000 mm"
+            "250",
+            "1 000",
+            "1 500",
+            "2 000"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Moins de 250 mm par an : c'est l'aridité."
@@ -585,15 +577,15 @@ export const GEO_2DE_T3_L01_MILIEUX_BIOGEOGRAPHIQUES: CurriculumChapter = {
           "paragraphText": "Le climat océanique règne sur la façade ouest des continents.\nIl pleut souvent toute l'année ; les hivers sont doux et les étés frais.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t3_l01_milieux_biogeographiques_p03_q2",
-            "type": "mcq",
-            "prompt": "Où trouve-t-on le climat océanique ?",
+            "type": "fill_words",
+            "prompt": "Le climat océanique se trouve sur la façade ___ des continents.",
             "options": [
-              "Au centre des grands continents",
-              "Autour des pôles",
-              "Entre les deux tropiques",
-              "Sur la façade ouest des continents"
+              "ouest",
+              "est",
+              "nord",
+              "sud"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Les vents d'ouest venus de l'océan apportent douceur et pluie."
           }
         },
@@ -606,16 +598,14 @@ export const GEO_2DE_T3_L01_MILIEUX_BIOGEOGRAPHIQUES: CurriculumChapter = {
           "paragraphText": "Le climat continental règne au centre et à l'est des continents.\nLes hivers sont très froids, avec beaucoup de jours de gel ; les étés sont chauds.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t3_l01_milieux_biogeographiques_p03_q3",
-            "type": "mcq",
-            "prompt": "Comment sont les hivers en climat continental ?",
+            "type": "true_false",
+            "prompt": "En climat continental, les hivers sont doux et très pluvieux, sans gel.",
             "options": [
-              "Doux et très pluvieux, sans gel",
-              "Chauds et secs, sans aucune pluie",
-              "Très froids, avec de nombreux jours de gel",
-              "Inexistants : l'été dure toute l'année"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Loin de l'océan, les hivers sont rudes."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : en climat continental, les hivers sont très froids, avec de nombreux jours de gel."
           }
         },
         {
@@ -669,15 +659,15 @@ export const GEO_2DE_T3_L01_MILIEUX_BIOGEOGRAPHIQUES: CurriculumChapter = {
           "paragraphText": "Le climat polaire règne dans les zones froides : il fait froid toute l'année, jusqu'à -40 °C et moins.\nDes vents violents soufflent : le blizzard.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t3_l01_milieux_biogeographiques_p03_q6",
-            "type": "mcq",
-            "prompt": "Comment s'appelle le vent violent et glacé des régions polaires ?",
+            "type": "fill_words",
+            "prompt": "Le vent violent et glacé des régions polaires s'appelle le ___.",
             "options": [
-              "L'harmattan",
-              "Le blizzard",
-              "La mousson",
-              "L'alizé"
+              "blizzard",
+              "harmattan",
+              "sirocco",
+              "zéphyr"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "L'harmattan est un vent sec du Sahara ; le blizzard souffle dans les régions polaires."
           }
         },
@@ -719,29 +709,27 @@ export const GEO_2DE_T3_L01_MILIEUX_BIOGEOGRAPHIQUES: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t3_l01_milieux_biogeographiques_p03_q2",
-          "type": "mcq",
-          "prompt": "Où trouve-t-on le climat océanique ?",
+          "type": "fill_words",
+          "prompt": "Le climat océanique se trouve sur la façade ___ des continents.",
           "options": [
-            "Au centre des grands continents",
-            "Autour des pôles",
-            "Entre les deux tropiques",
-            "Sur la façade ouest des continents"
+            "ouest",
+            "est",
+            "nord",
+            "sud"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Les vents d'ouest venus de l'océan apportent douceur et pluie."
         },
         {
           "id": "seconde_a_hg_geographie_t3_l01_milieux_biogeographiques_p03_q3",
-          "type": "mcq",
-          "prompt": "Comment sont les hivers en climat continental ?",
+          "type": "true_false",
+          "prompt": "En climat continental, les hivers sont doux et très pluvieux, sans gel.",
           "options": [
-            "Doux et très pluvieux, sans gel",
-            "Chauds et secs, sans aucune pluie",
-            "Très froids, avec de nombreux jours de gel",
-            "Inexistants : l'été dure toute l'année"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Loin de l'océan, les hivers sont rudes."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : en climat continental, les hivers sont très froids, avec de nombreux jours de gel."
         },
         {
           "id": "seconde_a_hg_geographie_t3_l01_milieux_biogeographiques_p03_q4",
@@ -771,15 +759,15 @@ export const GEO_2DE_T3_L01_MILIEUX_BIOGEOGRAPHIQUES: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t3_l01_milieux_biogeographiques_p03_q6",
-          "type": "mcq",
-          "prompt": "Comment s'appelle le vent violent et glacé des régions polaires ?",
+          "type": "fill_words",
+          "prompt": "Le vent violent et glacé des régions polaires s'appelle le ___.",
           "options": [
-            "L'harmattan",
-            "Le blizzard",
-            "La mousson",
-            "L'alizé"
+            "blizzard",
+            "harmattan",
+            "sirocco",
+            "zéphyr"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "L'harmattan est un vent sec du Sahara ; le blizzard souffle dans les régions polaires."
         },
         {
@@ -846,16 +834,14 @@ export const GEO_2DE_T3_L01_MILIEUX_BIOGEOGRAPHIQUES: CurriculumChapter = {
           "paragraphText": "Les fortes pluies entraînent les éléments nutritifs du sol vers le bas : c'est le lessivage.\nIl rend les sols de la zone chaude fragiles.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t3_l01_milieux_biogeographiques_p04_q2",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que le lessivage d'un sol ?",
+            "type": "true_false",
+            "prompt": "Le lessivage d'un sol, c'est l'entraînement des éléments nutritifs vers le bas par la pluie.",
             "options": [
-              "L'arrosage d'un champ avec un tuyau",
-              "Le labour d'un sol avec un tracteur",
-              "Le gel de l'eau contenue dans le sol",
-              "L'entraînement des éléments nutritifs vers le bas par la pluie"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le lessivage appauvrit le sol en surface."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : les fortes pluies de la zone chaude entraînent les éléments nutritifs en profondeur, ce qui appauvrit le sol."
           }
         },
         {
@@ -888,15 +874,15 @@ export const GEO_2DE_T3_L01_MILIEUX_BIOGEOGRAPHIQUES: CurriculumChapter = {
           "paragraphText": "La savane est une formation végétale dominée par les hautes herbes, avec des arbres dispersés.\nElle domine les régions tropicales.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t3_l01_milieux_biogeographiques_p04_q4",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qui domine dans la savane ?",
+            "type": "fill_words",
+            "prompt": "Dans la savane, ce sont les hautes ___ qui dominent.",
             "options": [
-              "Les grands arbres serrés",
-              "Les conifères",
-              "Les hautes herbes",
-              "Les mousses et les lichens"
+              "herbes",
+              "forêts",
+              "dunes",
+              "mousses"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La savane est le domaine de l'herbe ; la forêt est celui de l'arbre."
           }
         },
@@ -909,16 +895,16 @@ export const GEO_2DE_T3_L01_MILIEUX_BIOGEOGRAPHIQUES: CurriculumChapter = {
           "paragraphText": "Dans le Sahara :\n• l'erg est un grand massif de dunes de sable ;\n• le reg est une plaine couverte de cailloux ;\n• la hamada est un plateau pierreux.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t3_l01_milieux_biogeographiques_p04_q5",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qu'un erg ?",
+            "type": "fill_words",
+            "prompt": "Un grand massif de dunes de sable s'appelle un ___.",
             "options": [
-              "Un grand massif de dunes de sable",
-              "Une plaine couverte de cailloux",
-              "Un plateau pierreux et sec",
-              "Une oasis autour d'un puits"
+              "erg",
+              "reg",
+              "fjord",
+              "delta"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Erg = sable ; reg = cailloux ; hamada = plateau rocheux."
+            "explanation": "L'erg est un massif de dunes de sable ; le reg est une plaine couverte de cailloux."
           }
         },
         {
@@ -980,16 +966,14 @@ export const GEO_2DE_T3_L01_MILIEUX_BIOGEOGRAPHIQUES: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t3_l01_milieux_biogeographiques_p04_q2",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que le lessivage d'un sol ?",
+          "type": "true_false",
+          "prompt": "Le lessivage d'un sol, c'est l'entraînement des éléments nutritifs vers le bas par la pluie.",
           "options": [
-            "L'arrosage d'un champ avec un tuyau",
-            "Le labour d'un sol avec un tracteur",
-            "Le gel de l'eau contenue dans le sol",
-            "L'entraînement des éléments nutritifs vers le bas par la pluie"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le lessivage appauvrit le sol en surface."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : les fortes pluies de la zone chaude entraînent les éléments nutritifs en profondeur, ce qui appauvrit le sol."
         },
         {
           "id": "seconde_a_hg_geographie_t3_l01_milieux_biogeographiques_p04_q3",
@@ -1006,29 +990,29 @@ export const GEO_2DE_T3_L01_MILIEUX_BIOGEOGRAPHIQUES: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t3_l01_milieux_biogeographiques_p04_q4",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qui domine dans la savane ?",
+          "type": "fill_words",
+          "prompt": "Dans la savane, ce sont les hautes ___ qui dominent.",
           "options": [
-            "Les grands arbres serrés",
-            "Les conifères",
-            "Les hautes herbes",
-            "Les mousses et les lichens"
+            "herbes",
+            "forêts",
+            "dunes",
+            "mousses"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La savane est le domaine de l'herbe ; la forêt est celui de l'arbre."
         },
         {
           "id": "seconde_a_hg_geographie_t3_l01_milieux_biogeographiques_p04_q5",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qu'un erg ?",
+          "type": "fill_words",
+          "prompt": "Un grand massif de dunes de sable s'appelle un ___.",
           "options": [
-            "Un grand massif de dunes de sable",
-            "Une plaine couverte de cailloux",
-            "Un plateau pierreux et sec",
-            "Une oasis autour d'un puits"
+            "erg",
+            "reg",
+            "fjord",
+            "delta"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Erg = sable ; reg = cailloux ; hamada = plateau rocheux."
+          "explanation": "L'erg est un massif de dunes de sable ; le reg est une plaine couverte de cailloux."
         },
         {
           "id": "seconde_a_hg_geographie_t3_l01_milieux_biogeographiques_p04_q6",
@@ -1085,15 +1069,15 @@ export const GEO_2DE_T3_L01_MILIEUX_BIOGEOGRAPHIQUES: CurriculumChapter = {
           "paragraphText": "Le tchernoziom, ou « terre noire », est un sol très fertile de la zone tempérée.\nIl porte la prairie et convient très bien à la culture du blé.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t3_l01_milieux_biogeographiques_p05_q1",
-            "type": "mcq",
-            "prompt": "Quelle culture convient très bien au tchernoziom ?",
+            "type": "fill_words",
+            "prompt": "Le tchernoziom est un sol très fertile qui convient très bien à la culture du ___.",
             "options": [
-              "Le cacao",
-              "Le blé",
-              "L'hévéa",
-              "Le café"
+              "blé",
+              "cacao",
+              "café",
+              "coton"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Les grandes plaines à blé reposent sur le tchernoziom."
           }
         },
@@ -1127,16 +1111,14 @@ export const GEO_2DE_T3_L01_MILIEUX_BIOGEOGRAPHIQUES: CurriculumChapter = {
           "paragraphText": "Un arbre à feuilles caduques perd ses feuilles en automne.\nExemples : le chêne, le hêtre.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t3_l01_milieux_biogeographiques_p05_q3",
-            "type": "mcq",
-            "prompt": "Que signifie « feuilles caduques » ?",
+            "type": "true_false",
+            "prompt": "Des feuilles caduques sont des feuilles qui restent vertes toute l'année.",
             "options": [
-              "Des feuilles qui tombent en automne",
-              "Des feuilles toujours vertes",
-              "Des feuilles en forme d'aiguilles",
-              "Des feuilles qui poussent sous l'eau"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Les feuillus des forêts tempérées sont nus en hiver."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : les feuilles caduques tombent en automne."
           }
         },
         {
@@ -1211,15 +1193,15 @@ export const GEO_2DE_T3_L01_MILIEUX_BIOGEOGRAPHIQUES: CurriculumChapter = {
           "paragraphText": "Un fjord est une vallée creusée par un glacier, puis envahie par la mer.\nOn en trouve en Norvège, au Groenland, au Canada.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t3_l01_milieux_biogeographiques_p05_q7",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qu'un fjord ?",
+            "type": "fill_words",
+            "prompt": "Un fjord est une vallée ___ envahie par la mer.",
             "options": [
-              "Une dune de sable en croissant",
-              "Une vallée glaciaire envahie par la mer",
-              "Une colline laissée par un volcan",
-              "Un lac au milieu du désert"
+              "glaciaire",
+              "volcanique",
+              "désertique",
+              "fluviale"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Les glaciers ont creusé ces vallées profondes."
           }
         }
@@ -1227,15 +1209,15 @@ export const GEO_2DE_T3_L01_MILIEUX_BIOGEOGRAPHIQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_hg_geographie_t3_l01_milieux_biogeographiques_p05_q1",
-          "type": "mcq",
-          "prompt": "Quelle culture convient très bien au tchernoziom ?",
+          "type": "fill_words",
+          "prompt": "Le tchernoziom est un sol très fertile qui convient très bien à la culture du ___.",
           "options": [
-            "Le cacao",
-            "Le blé",
-            "L'hévéa",
-            "Le café"
+            "blé",
+            "cacao",
+            "café",
+            "coton"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Les grandes plaines à blé reposent sur le tchernoziom."
         },
         {
@@ -1253,16 +1235,14 @@ export const GEO_2DE_T3_L01_MILIEUX_BIOGEOGRAPHIQUES: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t3_l01_milieux_biogeographiques_p05_q3",
-          "type": "mcq",
-          "prompt": "Que signifie « feuilles caduques » ?",
+          "type": "true_false",
+          "prompt": "Des feuilles caduques sont des feuilles qui restent vertes toute l'année.",
           "options": [
-            "Des feuilles qui tombent en automne",
-            "Des feuilles toujours vertes",
-            "Des feuilles en forme d'aiguilles",
-            "Des feuilles qui poussent sous l'eau"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Les feuillus des forêts tempérées sont nus en hiver."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : les feuilles caduques tombent en automne."
         },
         {
           "id": "seconde_a_hg_geographie_t3_l01_milieux_biogeographiques_p05_q4",
@@ -1305,15 +1285,15 @@ export const GEO_2DE_T3_L01_MILIEUX_BIOGEOGRAPHIQUES: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t3_l01_milieux_biogeographiques_p05_q7",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qu'un fjord ?",
+          "type": "fill_words",
+          "prompt": "Un fjord est une vallée ___ envahie par la mer.",
           "options": [
-            "Une dune de sable en croissant",
-            "Une vallée glaciaire envahie par la mer",
-            "Une colline laissée par un volcan",
-            "Un lac au milieu du désert"
+            "glaciaire",
+            "volcanique",
+            "désertique",
+            "fluviale"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Les glaciers ont creusé ces vallées profondes."
         }
       ]
@@ -1346,16 +1326,14 @@ export const GEO_2DE_T3_L01_MILIEUX_BIOGEOGRAPHIQUES: CurriculumChapter = {
           "paragraphText": "Dans la zone chaude, l'agriculture est surtout extensive : on cultive de grandes surfaces avec peu de machines et peu d'engrais, et les rendements sont faibles.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t3_l01_milieux_biogeographiques_p06_q1",
-            "type": "mcq",
-            "prompt": "Quel type d'agriculture domine dans la zone chaude ?",
+            "type": "true_false",
+            "prompt": "Dans la zone chaude, l'agriculture est surtout intensive et très mécanisée.",
             "options": [
-              "Une agriculture extensive et peu mécanisée",
-              "Une agriculture intensive et très mécanisée",
-              "Une agriculture uniquement sous serre",
-              "Aucune agriculture n'y est possible"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Peu de machines, peu d'engrais : c'est l'agriculture extensive."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : dans la zone chaude, l'agriculture est surtout extensive et peu mécanisée."
           }
         },
         {
@@ -1388,15 +1366,15 @@ export const GEO_2DE_T3_L01_MILIEUX_BIOGEOGRAPHIQUES: CurriculumChapter = {
           "paragraphText": "Dans la zone tempérée, l'agriculture est intensive : tracteurs, engrais, sélection des semences, rendements élevés.\nOn cultive le blé, la vigne, les fruits et légumes.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t3_l01_milieux_biogeographiques_p06_q3",
-            "type": "mcq",
-            "prompt": "Lesquelles de ces cultures sont typiques de la zone tempérée ?",
+            "type": "fill_words",
+            "prompt": "Le blé et la ___ sont des cultures typiques de la zone tempérée.",
             "options": [
-              "Le cacao et l'hévéa",
-              "Le blé et la vigne",
-              "Le café et la banane",
-              "L'igname et le manioc"
+              "vigne",
+              "banane",
+              "canne à sucre",
+              "mangue"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Le blé et la vigne sont des cultures des régions tempérées."
           }
         },
@@ -1409,15 +1387,15 @@ export const GEO_2DE_T3_L01_MILIEUX_BIOGEOGRAPHIQUES: CurriculumChapter = {
           "paragraphText": "L'agro-industrie transforme sur place les produits agricoles : farine, conserves, produits laitiers...\nElle est très développée dans la zone tempérée.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t3_l01_milieux_biogeographiques_p06_q4",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que l'agro-industrie ?",
+            "type": "fill_words",
+            "prompt": "L'agro-industrie est la ___ industrielle des produits agricoles.",
             "options": [
-              "La culture des plantes sans aucune machine",
-              "L'extraction de l'or et du diamant",
-              "La transformation industrielle des produits agricoles",
-              "La pêche artisanale en pirogue"
+              "transformation",
+              "culture",
+              "cueillette",
+              "vente"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Agro (champ) + industrie (usine)."
           }
         },
@@ -1488,16 +1466,14 @@ export const GEO_2DE_T3_L01_MILIEUX_BIOGEOGRAPHIQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_hg_geographie_t3_l01_milieux_biogeographiques_p06_q1",
-          "type": "mcq",
-          "prompt": "Quel type d'agriculture domine dans la zone chaude ?",
+          "type": "true_false",
+          "prompt": "Dans la zone chaude, l'agriculture est surtout intensive et très mécanisée.",
           "options": [
-            "Une agriculture extensive et peu mécanisée",
-            "Une agriculture intensive et très mécanisée",
-            "Une agriculture uniquement sous serre",
-            "Aucune agriculture n'y est possible"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Peu de machines, peu d'engrais : c'est l'agriculture extensive."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : dans la zone chaude, l'agriculture est surtout extensive et peu mécanisée."
         },
         {
           "id": "seconde_a_hg_geographie_t3_l01_milieux_biogeographiques_p06_q2",
@@ -1514,28 +1490,28 @@ export const GEO_2DE_T3_L01_MILIEUX_BIOGEOGRAPHIQUES: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t3_l01_milieux_biogeographiques_p06_q3",
-          "type": "mcq",
-          "prompt": "Lesquelles de ces cultures sont typiques de la zone tempérée ?",
+          "type": "fill_words",
+          "prompt": "Le blé et la ___ sont des cultures typiques de la zone tempérée.",
           "options": [
-            "Le cacao et l'hévéa",
-            "Le blé et la vigne",
-            "Le café et la banane",
-            "L'igname et le manioc"
+            "vigne",
+            "banane",
+            "canne à sucre",
+            "mangue"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Le blé et la vigne sont des cultures des régions tempérées."
         },
         {
           "id": "seconde_a_hg_geographie_t3_l01_milieux_biogeographiques_p06_q4",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que l'agro-industrie ?",
+          "type": "fill_words",
+          "prompt": "L'agro-industrie est la ___ industrielle des produits agricoles.",
           "options": [
-            "La culture des plantes sans aucune machine",
-            "L'extraction de l'or et du diamant",
-            "La transformation industrielle des produits agricoles",
-            "La pêche artisanale en pirogue"
+            "transformation",
+            "culture",
+            "cueillette",
+            "vente"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Agro (champ) + industrie (usine)."
         },
         {

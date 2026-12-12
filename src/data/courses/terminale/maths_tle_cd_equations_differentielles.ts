@@ -75,16 +75,11 @@ export const MATHS_TLE_CD_L12_EQUATIONS_DIFFERENTIELLES: CurriculumChapter = {
           "paragraphText": "• $(E_1) : -2f' + 5f = 0$ fait intervenir la dérivée première de $f$ : c'est une équation différentielle du premier ordre.\n$(E_2) : f'' - 25f = 2x + 1$ fait intervenir la dérivée seconde de $f$ : c'est une équation différentielle du second ordre.\nLes deux ont pour inconnue la fonction $f$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l12_equations_differentielles_p01_q2",
-            "type": "mcq",
-            "prompt": "Parmi $(E_1) : -2f' + 5f = 0$ et $(E_2) : f'' - 25f = 2x + 1$, lesquelles sont des équations différentielles ?",
-            "options": [
-              "Les deux",
-              "$(E_1)$ seulement",
-              "$(E_2)$ seulement",
-              "Aucune des deux"
-            ],
+            "type": "true_false",
+            "prompt": "$-2f' + 5f = 0$ et $f'' - 25f = 2x + 1$ sont toutes deux des équations différentielles.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "(E₁) fait intervenir f' et (E₂) fait intervenir f'' : les deux sont des équations différentielles d'inconnue f."
+            "explanation": "Vrai : l'inconnue est une fonction $f$ et ses dérivées apparaissent dans chaque équation."
           }
         },
         {
@@ -138,16 +133,11 @@ export const MATHS_TLE_CD_L12_EQUATIONS_DIFFERENTIELLES: CurriculumChapter = {
           "paragraphText": "• Résoudre une équation différentielle sur un intervalle $K$, c'est déterminer l'ensemble des fonctions définies sur $K$ qui sont solutions de cette équation différentielle.\nOn cherche donc toutes les fonctions qui vérifient l'équation, et pas une seule.\nPar exemple, les solutions de $y' + 2y = 0$ sur $\\mathbb{R}$ sont toutes les fonctions $x \\mapsto ke^{-2x}$, $k \\in \\mathbb{R}$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l12_equations_differentielles_p01_q5",
-            "type": "mcq",
-            "prompt": "Que signifie « résoudre une équation différentielle sur un intervalle K » ?",
-            "options": [
-              "Déterminer l'ensemble des fonctions définies sur K qui en sont solutions",
-              "Trouver une seule fonction qui en est solution",
-              "Calculer une intégrale",
-              "Trouver le nombre $y_0$"
-            ],
+            "type": "fill_words",
+            "prompt": "Résoudre une équation différentielle sur un intervalle $K$, c'est déterminer ___ définies sur $K$ qui en sont solutions.",
+            "options": ["toutes les fonctions","une seule des fonctions","la dérivée des fonctions"],
             "correctAnswerIndex": 0,
-            "explanation": "Résoudre une équation différentielle sur K, c'est déterminer l'ensemble des fonctions définies sur K qui sont solutions de cette équation."
+            "explanation": "On cherche l'ensemble de toutes les solutions, pas une seule."
           }
         },
         {
@@ -159,16 +149,11 @@ export const MATHS_TLE_CD_L12_EQUATIONS_DIFFERENTIELLES: CurriculumChapter = {
           "paragraphText": "• L'équation $y' = 3y$ est du type $y' + ay = 0$ avec $a = -3$ : ses solutions sont $x \\mapsto ke^{-ax} = ke^{3x}$, $k \\in \\mathbb{R}$.\nOn peut le vérifier : si $y(x) = ke^{3x}$, alors $y'(x) = 3ke^{3x} = 3y(x)$.\nLes autres formes proposées ne vérifient pas l'équation : par exemple, $ke^{-3x}$ donne $y' = -3y$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l12_equations_differentielles_p01_q6",
-            "type": "mcq",
-            "prompt": "L'équation différentielle $y' = 3y$ a pour solution la fonction :",
-            "options": [
-              "$x \\mapsto ke^{3x}$ ; $k \\in \\mathbb{R}$",
-              "$x \\mapsto ke^{-3x}$ ; $k \\in \\mathbb{R}$",
-              "$x \\mapsto 3e^{kx}$ ; $k \\in \\mathbb{R}$",
-              "$x \\mapsto 3e^{-kx}$ ; $k \\in \\mathbb{R}$"
-            ],
+            "type": "fill_words",
+            "prompt": "Les solutions de $y' = 3y$ sont les fonctions $x \\mapsto$ ___, avec $k \\in \\mathbb{R}$.",
+            "options": ["$ke^{3x}$","$ke^{-3x}$","$3e^{kx}$","$3e^{-kx}$"],
             "correctAnswerIndex": 0,
-            "explanation": "y' = 3y est du type y' + ay = 0 avec a = −3 : ses solutions sont x ↦ ke^{−ax} = ke^{3x}, k ∈ ℝ."
+            "explanation": "$(ke^{3x})' = 3ke^{3x}$ : la dérivée vaut bien $3$ fois la fonction."
           }
         },
         {
@@ -220,16 +205,11 @@ export const MATHS_TLE_CD_L12_EQUATIONS_DIFFERENTIELLES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l12_equations_differentielles_p01_q2",
-          "type": "mcq",
-          "prompt": "Parmi $(E_1) : -2f' + 5f = 0$ et $(E_2) : f'' - 25f = 2x + 1$, lesquelles sont des équations différentielles ?",
-          "options": [
-            "Les deux",
-            "$(E_1)$ seulement",
-            "$(E_2)$ seulement",
-            "Aucune des deux"
-          ],
+          "type": "true_false",
+          "prompt": "$-2f' + 5f = 0$ et $f'' - 25f = 2x + 1$ sont toutes deux des équations différentielles.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "(E₁) fait intervenir f' et (E₂) fait intervenir f'' : les deux sont des équations différentielles d'inconnue f."
+          "explanation": "Vrai : l'inconnue est une fonction $f$ et ses dérivées apparaissent dans chaque équation."
         },
         {
           "id": "terminale_c_maths_numerique_l12_equations_differentielles_p01_q3",
@@ -259,29 +239,19 @@ export const MATHS_TLE_CD_L12_EQUATIONS_DIFFERENTIELLES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l12_equations_differentielles_p01_q5",
-          "type": "mcq",
-          "prompt": "Que signifie « résoudre une équation différentielle sur un intervalle K » ?",
-          "options": [
-            "Déterminer l'ensemble des fonctions définies sur K qui en sont solutions",
-            "Trouver une seule fonction qui en est solution",
-            "Calculer une intégrale",
-            "Trouver le nombre $y_0$"
-          ],
+          "type": "fill_words",
+          "prompt": "Résoudre une équation différentielle sur un intervalle $K$, c'est déterminer ___ définies sur $K$ qui en sont solutions.",
+          "options": ["toutes les fonctions","une seule des fonctions","la dérivée des fonctions"],
           "correctAnswerIndex": 0,
-          "explanation": "Résoudre une équation différentielle sur K, c'est déterminer l'ensemble des fonctions définies sur K qui sont solutions de cette équation."
+          "explanation": "On cherche l'ensemble de toutes les solutions, pas une seule."
         },
         {
           "id": "terminale_c_maths_numerique_l12_equations_differentielles_p01_q6",
-          "type": "mcq",
-          "prompt": "L'équation différentielle $y' = 3y$ a pour solution la fonction :",
-          "options": [
-            "$x \\mapsto ke^{3x}$ ; $k \\in \\mathbb{R}$",
-            "$x \\mapsto ke^{-3x}$ ; $k \\in \\mathbb{R}$",
-            "$x \\mapsto 3e^{kx}$ ; $k \\in \\mathbb{R}$",
-            "$x \\mapsto 3e^{-kx}$ ; $k \\in \\mathbb{R}$"
-          ],
+          "type": "fill_words",
+          "prompt": "Les solutions de $y' = 3y$ sont les fonctions $x \\mapsto$ ___, avec $k \\in \\mathbb{R}$.",
+          "options": ["$ke^{3x}$","$ke^{-3x}$","$3e^{kx}$","$3e^{-kx}$"],
           "correctAnswerIndex": 0,
-          "explanation": "y' = 3y est du type y' + ay = 0 avec a = −3 : ses solutions sont x ↦ ke^{−ax} = ke^{3x}, k ∈ ℝ."
+          "explanation": "$(ke^{3x})' = 3ke^{3x}$ : la dérivée vaut bien $3$ fois la fonction."
         },
         {
           "id": "terminale_c_maths_numerique_l12_equations_differentielles_p01_relier",
@@ -374,16 +344,11 @@ export const MATHS_TLE_CD_L12_EQUATIONS_DIFFERENTIELLES: CurriculumChapter = {
           "paragraphText": "• L'équation $y' + 2y = 0$ est du type $y' + ay = 0$ avec $a = 2$.\nSes solutions sont donc $x \\mapsto ke^{-2x}$, $k \\in \\mathbb{R}$.\nOn vérifie : si $y(x) = ke^{-2x}$, alors $y'(x) = -2ke^{-2x} = -2y(x)$, donc $y' + 2y = 0$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l12_equations_differentielles_p02_q2",
-            "type": "mcq",
-            "prompt": "Quelles sont les solutions sur $\\mathbb{R}$ de l'équation $y' + 2y = 0$ ?",
-            "options": [
-              "$x \\mapsto ke^{-2x}$ ; $k \\in \\mathbb{R}$",
-              "$x \\mapsto ke^{2x}$ ; $k \\in \\mathbb{R}$",
-              "$x \\mapsto 2e^{-kx}$ ; $k \\in \\mathbb{R}$",
-              "$x \\mapsto ke^{-x}$ ; $k \\in \\mathbb{R}$"
-            ],
+            "type": "fill_words",
+            "prompt": "Les solutions sur $\\mathbb{R}$ de $y' + 2y = 0$ sont les fonctions $x \\mapsto$ ___, avec $k \\in \\mathbb{R}$.",
+            "options": ["$ke^{-2x}$","$ke^{2x}$","$2e^{-kx}$","$ke^{-x}$"],
             "correctAnswerIndex": 0,
-            "explanation": "Avec a = 2, les solutions de y' + 2y = 0 sont x ↦ ke^{−2x}, k ∈ ℝ."
+            "explanation": "$y' + ay = 0$ a pour solutions $x \\mapsto ke^{-ax}$, ici $a = 2$."
           }
         },
         {
@@ -395,16 +360,11 @@ export const MATHS_TLE_CD_L12_EQUATIONS_DIFFERENTIELLES: CurriculumChapter = {
           "paragraphText": "• L'équation $7y' = 3y$ s'écrit $y' = \\frac{3}{7}y$, soit $y' - \\frac{3}{7}y = 0$ : c'est du type $y' + ay = 0$ avec $a = -\\frac{3}{7}$.\nSes solutions sont donc $x \\mapsto ke^{-ax} = ke^{\\frac{3}{7}x}$, $k \\in \\mathbb{R}$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l12_equations_differentielles_p02_q3",
-            "type": "mcq",
-            "prompt": "Quelles sont les solutions sur $\\mathbb{R}$ de l'équation $7y' = 3y$ ?",
-            "options": [
-              "$x \\mapsto ke^{\\frac{3}{7}x}$ ; $k \\in \\mathbb{R}$",
-              "$x \\mapsto ke^{-\\frac{3}{7}x}$ ; $k \\in \\mathbb{R}$",
-              "$x \\mapsto ke^{\\frac{7}{3}x}$ ; $k \\in \\mathbb{R}$",
-              "$x \\mapsto ke^{3x}$ ; $k \\in \\mathbb{R}$"
-            ],
-            "correctAnswerIndex": 0,
-            "explanation": "7y' = 3y donne y' = (3/7)y, soit a = −3/7 : les solutions sont x ↦ ke^{(3/7)x}, k ∈ ℝ."
+            "type": "true_false",
+            "prompt": "Les solutions de $7y' = 3y$ sont les fonctions $x \\mapsto ke^{\\frac{7}{3}x}$, avec $k \\in \\mathbb{R}$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : $7y' = 3y$ s'écrit $y' = \\frac{3}{7}y$, d'où $x \\mapsto ke^{\\frac{3}{7}x}$."
           }
         },
         {
@@ -416,16 +376,11 @@ export const MATHS_TLE_CD_L12_EQUATIONS_DIFFERENTIELLES: CurriculumChapter = {
           "paragraphText": "• L'équation $y' + 2y = 6$ est du type $y' + ay = b$ avec $a = 2$ et $b = 6$.\nSes solutions sont $x \\mapsto ke^{-ax} + \\frac{b}{a} = ke^{-2x} + \\frac{6}{2}$, $k \\in \\mathbb{R}$.\nSoit $x \\mapsto ke^{-2x} + 3$, $k \\in \\mathbb{R}$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l12_equations_differentielles_p02_q4",
-            "type": "mcq",
-            "prompt": "Quelles sont les solutions sur $\\mathbb{R}$ de l'équation $y' + 2y = 6$ ?",
-            "options": [
-              "$x \\mapsto ke^{-2x} + 3$ ; $k \\in \\mathbb{R}$",
-              "$x \\mapsto ke^{-2x} - 3$ ; $k \\in \\mathbb{R}$",
-              "$x \\mapsto ke^{2x} + 3$ ; $k \\in \\mathbb{R}$",
-              "$x \\mapsto ke^{2x} - 3$ ; $k \\in \\mathbb{R}$"
-            ],
+            "type": "fill_words",
+            "prompt": "Les solutions sur $\\mathbb{R}$ de $y' + 2y = 6$ sont les fonctions $x \\mapsto$ ___, avec $k \\in \\mathbb{R}$.",
+            "options": ["$ke^{-2x} + 3$","$ke^{-2x} - 3$","$ke^{2x} + 3$","$ke^{2x} - 3$"],
             "correctAnswerIndex": 0,
-            "explanation": "Avec a = 2 et b = 6, les solutions sont x ↦ ke^{−2x} + 6/2 = ke^{−2x} + 3, k ∈ ℝ."
+            "explanation": "Solution constante : $2y = 6$, soit $y = 3$ ; on ajoute les solutions $ke^{-2x}$ de $y' + 2y = 0$."
           }
         },
         {
@@ -519,42 +474,27 @@ export const MATHS_TLE_CD_L12_EQUATIONS_DIFFERENTIELLES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l12_equations_differentielles_p02_q2",
-          "type": "mcq",
-          "prompt": "Quelles sont les solutions sur $\\mathbb{R}$ de l'équation $y' + 2y = 0$ ?",
-          "options": [
-            "$x \\mapsto ke^{-2x}$ ; $k \\in \\mathbb{R}$",
-            "$x \\mapsto ke^{2x}$ ; $k \\in \\mathbb{R}$",
-            "$x \\mapsto 2e^{-kx}$ ; $k \\in \\mathbb{R}$",
-            "$x \\mapsto ke^{-x}$ ; $k \\in \\mathbb{R}$"
-          ],
+          "type": "fill_words",
+          "prompt": "Les solutions sur $\\mathbb{R}$ de $y' + 2y = 0$ sont les fonctions $x \\mapsto$ ___, avec $k \\in \\mathbb{R}$.",
+          "options": ["$ke^{-2x}$","$ke^{2x}$","$2e^{-kx}$","$ke^{-x}$"],
           "correctAnswerIndex": 0,
-          "explanation": "Avec a = 2, les solutions de y' + 2y = 0 sont x ↦ ke^{−2x}, k ∈ ℝ."
+          "explanation": "$y' + ay = 0$ a pour solutions $x \\mapsto ke^{-ax}$, ici $a = 2$."
         },
         {
           "id": "terminale_c_maths_numerique_l12_equations_differentielles_p02_q3",
-          "type": "mcq",
-          "prompt": "Quelles sont les solutions sur $\\mathbb{R}$ de l'équation $7y' = 3y$ ?",
-          "options": [
-            "$x \\mapsto ke^{\\frac{3}{7}x}$ ; $k \\in \\mathbb{R}$",
-            "$x \\mapsto ke^{-\\frac{3}{7}x}$ ; $k \\in \\mathbb{R}$",
-            "$x \\mapsto ke^{\\frac{7}{3}x}$ ; $k \\in \\mathbb{R}$",
-            "$x \\mapsto ke^{3x}$ ; $k \\in \\mathbb{R}$"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "7y' = 3y donne y' = (3/7)y, soit a = −3/7 : les solutions sont x ↦ ke^{(3/7)x}, k ∈ ℝ."
+          "type": "true_false",
+          "prompt": "Les solutions de $7y' = 3y$ sont les fonctions $x \\mapsto ke^{\\frac{7}{3}x}$, avec $k \\in \\mathbb{R}$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : $7y' = 3y$ s'écrit $y' = \\frac{3}{7}y$, d'où $x \\mapsto ke^{\\frac{3}{7}x}$."
         },
         {
           "id": "terminale_c_maths_numerique_l12_equations_differentielles_p02_q4",
-          "type": "mcq",
-          "prompt": "Quelles sont les solutions sur $\\mathbb{R}$ de l'équation $y' + 2y = 6$ ?",
-          "options": [
-            "$x \\mapsto ke^{-2x} + 3$ ; $k \\in \\mathbb{R}$",
-            "$x \\mapsto ke^{-2x} - 3$ ; $k \\in \\mathbb{R}$",
-            "$x \\mapsto ke^{2x} + 3$ ; $k \\in \\mathbb{R}$",
-            "$x \\mapsto ke^{2x} - 3$ ; $k \\in \\mathbb{R}$"
-          ],
+          "type": "fill_words",
+          "prompt": "Les solutions sur $\\mathbb{R}$ de $y' + 2y = 6$ sont les fonctions $x \\mapsto$ ___, avec $k \\in \\mathbb{R}$.",
+          "options": ["$ke^{-2x} + 3$","$ke^{-2x} - 3$","$ke^{2x} + 3$","$ke^{2x} - 3$"],
           "correctAnswerIndex": 0,
-          "explanation": "Avec a = 2 et b = 6, les solutions sont x ↦ ke^{−2x} + 6/2 = ke^{−2x} + 3, k ∈ ℝ."
+          "explanation": "Solution constante : $2y = 6$, soit $y = 3$ ; on ajoute les solutions $ke^{-2x}$ de $y' + 2y = 0$."
         },
         {
           "id": "terminale_c_maths_numerique_l12_equations_differentielles_p02_q5",
@@ -668,16 +608,11 @@ export const MATHS_TLE_CD_L12_EQUATIONS_DIFFERENTIELLES: CurriculumChapter = {
           "paragraphText": "• Les solutions de $(E) : y' - 3y = 7$ sont $x \\mapsto ce^{3x} - \\frac{7}{3}$, $c \\in \\mathbb{R}$.\nLa condition $f(0) = 1$ donne $c - \\frac{7}{3} = 1$, soit $c = \\frac{10}{3}$.\nDonc $f(x) = \\frac{10}{3}e^{3x} - \\frac{7}{3}$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l12_equations_differentielles_p03_q2",
-            "type": "mcq",
-            "prompt": "On donne $(E) : y' - 3y = 7$. Quelle est la solution $f$ de $(E)$ qui vérifie $f(0) = 1$ ?",
-            "options": [
-              "$f(x) = \\frac{10}{3}e^{3x} - \\frac{7}{3}$",
-              "$f(x) = \\frac{10}{3}e^{3x} + \\frac{7}{3}$",
-              "$f(x) = \\frac{7}{3}e^{3x} - \\frac{10}{3}$",
-              "$f(x) = e^{3x} - \\frac{7}{3}$"
-            ],
+            "type": "true_false",
+            "prompt": "La solution de $y' - 3y = 7$ qui vérifie $f(0) = 1$ est $f(x) = \\frac{10}{3}e^{3x} - \\frac{7}{3}$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "Les solutions sont x ↦ ce^{3x} − 7/3 ; f(0) = 1 donne c = 10/3, donc f(x) = (10/3)e^{3x} − 7/3."
+            "explanation": "Vrai : $f(0) = \\frac{10}{3} - \\frac{7}{3} = 1$ et $f'(x) - 3f(x) = 10e^{3x} - 10e^{3x} + 7 = 7$."
           }
         },
         {
@@ -689,16 +624,11 @@ export const MATHS_TLE_CD_L12_EQUATIONS_DIFFERENTIELLES: CurriculumChapter = {
           "paragraphText": "• Les solutions de $y' = -2y$ sont les fonctions $f(x) = ke^{-2x}$, $k \\in \\mathbb{R}$.\nLa condition $f(0) = 1$ donne $k \\times e^0 = 1$, soit $k = 1$.\nDonc la solution cherchée est $f(x) = e^{-2x}$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l12_equations_differentielles_p03_q3",
-            "type": "mcq",
-            "prompt": "Quelle est la solution de $y' = -2y$ qui vérifie $f(0) = 1$ ?",
-            "options": [
-              "$f(x) = e^{-2x}$",
-              "$f(x) = e^{2x}$",
-              "$f(x) = \\frac{1}{2}e^{-2x}$",
-              "$f(x) = 2e^{-2x}$"
-            ],
+            "type": "fill_words",
+            "prompt": "La solution de $y' = -2y$ qui vérifie $f(0) = 1$ est $f(x)$ = ___.",
+            "options": ["$e^{-2x}$","$e^{2x}$","$2e^{-2x}$","$\\frac{1}{2}e^{-2x}$"],
             "correctAnswerIndex": 0,
-            "explanation": "Les solutions sont f(x) = ke^{−2x} ; f(0) = 1 donne k = 1, donc f(x) = e^{−2x}."
+            "explanation": "$f(x) = ke^{-2x}$ et $f(0) = k = 1$."
           }
         },
         {
@@ -731,16 +661,11 @@ export const MATHS_TLE_CD_L12_EQUATIONS_DIFFERENTIELLES: CurriculumChapter = {
           "paragraphText": "• Si $a = 0$, l'équation $y' + ay = b$ devient $y' = b$.\nSes solutions sont les primitives sur $\\mathbb{R}$ de la fonction $x \\mapsto b$.\nCe sont donc les fonctions $x \\mapsto bx + c$, $c \\in \\mathbb{R}$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l12_equations_differentielles_p03_q5",
-            "type": "mcq",
-            "prompt": "Quelles sont les solutions sur $\\mathbb{R}$ de l'équation $y' = b$ (cas $a = 0$) ?",
-            "options": [
-              "$x \\mapsto bx + c$ ; $c \\in \\mathbb{R}$",
-              "$x \\mapsto ke^{bx}$ ; $k \\in \\mathbb{R}$",
-              "$x \\mapsto \\frac{b}{x}$ ; $x \\neq 0$",
-              "$x \\mapsto b$"
-            ],
+            "type": "fill_words",
+            "prompt": "Les solutions sur $\\mathbb{R}$ de $y' = b$ sont les fonctions $x \\mapsto$ ___, avec $c \\in \\mathbb{R}$.",
+            "options": ["$bx + c$","$ce^{bx}$","$\\frac{b}{x} + c$"],
             "correctAnswerIndex": 0,
-            "explanation": "y' = b : les solutions sont les primitives de la fonction constante b, soit x ↦ bx + c, c ∈ ℝ."
+            "explanation": "Ce sont les primitives de la constante $b$."
           }
         },
         {
@@ -813,29 +738,19 @@ export const MATHS_TLE_CD_L12_EQUATIONS_DIFFERENTIELLES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l12_equations_differentielles_p03_q2",
-          "type": "mcq",
-          "prompt": "On donne $(E) : y' - 3y = 7$. Quelle est la solution $f$ de $(E)$ qui vérifie $f(0) = 1$ ?",
-          "options": [
-            "$f(x) = \\frac{10}{3}e^{3x} - \\frac{7}{3}$",
-            "$f(x) = \\frac{10}{3}e^{3x} + \\frac{7}{3}$",
-            "$f(x) = \\frac{7}{3}e^{3x} - \\frac{10}{3}$",
-            "$f(x) = e^{3x} - \\frac{7}{3}$"
-          ],
+          "type": "true_false",
+          "prompt": "La solution de $y' - 3y = 7$ qui vérifie $f(0) = 1$ est $f(x) = \\frac{10}{3}e^{3x} - \\frac{7}{3}$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Les solutions sont x ↦ ce^{3x} − 7/3 ; f(0) = 1 donne c = 10/3, donc f(x) = (10/3)e^{3x} − 7/3."
+          "explanation": "Vrai : $f(0) = \\frac{10}{3} - \\frac{7}{3} = 1$ et $f'(x) - 3f(x) = 10e^{3x} - 10e^{3x} + 7 = 7$."
         },
         {
           "id": "terminale_c_maths_numerique_l12_equations_differentielles_p03_q3",
-          "type": "mcq",
-          "prompt": "Quelle est la solution de $y' = -2y$ qui vérifie $f(0) = 1$ ?",
-          "options": [
-            "$f(x) = e^{-2x}$",
-            "$f(x) = e^{2x}$",
-            "$f(x) = \\frac{1}{2}e^{-2x}$",
-            "$f(x) = 2e^{-2x}$"
-          ],
+          "type": "fill_words",
+          "prompt": "La solution de $y' = -2y$ qui vérifie $f(0) = 1$ est $f(x)$ = ___.",
+          "options": ["$e^{-2x}$","$e^{2x}$","$2e^{-2x}$","$\\frac{1}{2}e^{-2x}$"],
           "correctAnswerIndex": 0,
-          "explanation": "Les solutions sont f(x) = ke^{−2x} ; f(0) = 1 donne k = 1, donc f(x) = e^{−2x}."
+          "explanation": "$f(x) = ke^{-2x}$ et $f(0) = k = 1$."
         },
         {
           "id": "terminale_c_maths_numerique_l12_equations_differentielles_p03_q4",
@@ -852,16 +767,11 @@ export const MATHS_TLE_CD_L12_EQUATIONS_DIFFERENTIELLES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l12_equations_differentielles_p03_q5",
-          "type": "mcq",
-          "prompt": "Quelles sont les solutions sur $\\mathbb{R}$ de l'équation $y' = b$ (cas $a = 0$) ?",
-          "options": [
-            "$x \\mapsto bx + c$ ; $c \\in \\mathbb{R}$",
-            "$x \\mapsto ke^{bx}$ ; $k \\in \\mathbb{R}$",
-            "$x \\mapsto \\frac{b}{x}$ ; $x \\neq 0$",
-            "$x \\mapsto b$"
-          ],
+          "type": "fill_words",
+          "prompt": "Les solutions sur $\\mathbb{R}$ de $y' = b$ sont les fonctions $x \\mapsto$ ___, avec $c \\in \\mathbb{R}$.",
+          "options": ["$bx + c$","$ce^{bx}$","$\\frac{b}{x} + c$"],
           "correctAnswerIndex": 0,
-          "explanation": "y' = b : les solutions sont les primitives de la fonction constante b, soit x ↦ bx + c, c ∈ ℝ."
+          "explanation": "Ce sont les primitives de la constante $b$."
         },
         {
           "id": "terminale_c_maths_numerique_l12_equations_differentielles_p03_q6",
@@ -946,16 +856,11 @@ export const MATHS_TLE_CD_L12_EQUATIONS_DIFFERENTIELLES: CurriculumChapter = {
           "paragraphText": "• Si $m = 0$, l'équation $y'' + my = 0$ devient $y'' = 0$.\nSes solutions sur $\\mathbb{R}$ sont les fonctions $x \\mapsto ax + b$, $a \\in \\mathbb{R}$, $b \\in \\mathbb{R}$.\nCe sont les fonctions affines : leur dérivée seconde est nulle.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l12_equations_differentielles_p04_q1",
-            "type": "mcq",
-            "prompt": "Quelles sont les solutions sur $\\mathbb{R}$ de l'équation $y'' = 0$ ?",
-            "options": [
-              "$x \\mapsto ax + b$ ; $a, b \\in \\mathbb{R}$",
-              "$x \\mapsto ae^{\\omega x} + be^{-\\omega x}$ ; $a, b \\in \\mathbb{R}$",
-              "$x \\mapsto a\\cos(\\omega x) + b\\sin(\\omega x)$ ; $a, b \\in \\mathbb{R}$",
-              "$x \\mapsto ke^{\\omega x}$ ; $k \\in \\mathbb{R}$"
-            ],
+            "type": "fill_words",
+            "prompt": "Les solutions sur $\\mathbb{R}$ de $y'' = 0$ sont les fonctions $x \\mapsto$ ___, avec $a, b \\in \\mathbb{R}$.",
+            "options": ["$ax + b$","$ae^{x} + b$","$a\\cos x + b$"],
             "correctAnswerIndex": 0,
-            "explanation": "Les solutions de y'' = 0 sont les fonctions affines x ↦ ax + b, a, b ∈ ℝ."
+            "explanation": "$y'' = 0$ donne $y' = a$, puis $y = ax + b$."
           }
         },
         {
@@ -1009,16 +914,11 @@ export const MATHS_TLE_CD_L12_EQUATIONS_DIFFERENTIELLES: CurriculumChapter = {
           "paragraphText": "• L'équation $y'' - 4y = 0$ est du type $y'' - \\omega^2 y = 0$ avec $\\omega^2 = 4$, soit $\\omega = 2$.\nSes solutions sont donc $x \\mapsto ae^{-2x} + be^{2x}$, $a \\in \\mathbb{R}$, $b \\in \\mathbb{R}$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l12_equations_differentielles_p04_q4",
-            "type": "mcq",
-            "prompt": "Quelles sont les solutions sur $\\mathbb{R}$ de l'équation $y'' - 4y = 0$ ?",
-            "options": [
-              "$x \\mapsto ae^{-2x} + be^{2x}$ ; $a, b \\in \\mathbb{R}$",
-              "$x \\mapsto a\\cos 2x + b\\sin 2x$ ; $a, b \\in \\mathbb{R}$",
-              "$x \\mapsto ae^{2x} + be^{2x}$ ; $a, b \\in \\mathbb{R}$",
-              "$x \\mapsto ax + b$ ; $a, b \\in \\mathbb{R}$"
-            ],
-            "correctAnswerIndex": 0,
-            "explanation": "Avec ω² = 4, soit ω = 2, les solutions de y'' − 4y = 0 sont x ↦ ae^{−2x} + be^{2x}, a, b ∈ ℝ."
+            "type": "true_false",
+            "prompt": "Les solutions de $y'' - 4y = 0$ sont les fonctions $x \\mapsto a\\cos 2x + b\\sin 2x$, avec $a, b \\in \\mathbb{R}$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : $y'' - \\omega^2 y = 0$ avec $\\omega = 2$ donne $x \\mapsto ae^{-2x} + be^{2x}$ ; les cosinus et sinus correspondent à $y'' + 4y = 0$."
           }
         },
         {
@@ -1030,16 +930,11 @@ export const MATHS_TLE_CD_L12_EQUATIONS_DIFFERENTIELLES: CurriculumChapter = {
           "paragraphText": "• L'équation $y'' + 4y = 0$ est du type $y'' + \\omega^2 y = 0$ avec $\\omega^2 = 4$, soit $\\omega = 2$.\nSes solutions sont donc $x \\mapsto a\\cos 2x + b\\sin 2x$, $a \\in \\mathbb{R}$, $b \\in \\mathbb{R}$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l12_equations_differentielles_p04_q5",
-            "type": "mcq",
-            "prompt": "Quelles sont les solutions sur $\\mathbb{R}$ de l'équation $y'' + 4y = 0$ ?",
-            "options": [
-              "$x \\mapsto a\\cos 2x + b\\sin 2x$ ; $a, b \\in \\mathbb{R}$",
-              "$x \\mapsto ae^{-2x} + be^{2x}$ ; $a, b \\in \\mathbb{R}$",
-              "$x \\mapsto a\\cos 2x$ ; $a \\in \\mathbb{R}$",
-              "$x \\mapsto ax + b$ ; $a, b \\in \\mathbb{R}$"
-            ],
+            "type": "fill_words",
+            "prompt": "Les solutions sur $\\mathbb{R}$ de $y'' + 4y = 0$ sont les fonctions $x \\mapsto$ ___, avec $a, b \\in \\mathbb{R}$.",
+            "options": ["$a\\cos 2x + b\\sin 2x$","$ae^{-2x} + be^{2x}$","$a\\cos 2x$","$ax + b$"],
             "correctAnswerIndex": 0,
-            "explanation": "Avec ω² = 4, soit ω = 2, les solutions de y'' + 4y = 0 sont x ↦ a cos 2x + b sin 2x, a, b ∈ ℝ."
+            "explanation": "$y'' + \\omega^2 y = 0$ avec $\\omega = 2$."
           }
         },
         {
@@ -1099,16 +994,11 @@ export const MATHS_TLE_CD_L12_EQUATIONS_DIFFERENTIELLES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_numerique_l12_equations_differentielles_p04_q1",
-          "type": "mcq",
-          "prompt": "Quelles sont les solutions sur $\\mathbb{R}$ de l'équation $y'' = 0$ ?",
-          "options": [
-            "$x \\mapsto ax + b$ ; $a, b \\in \\mathbb{R}$",
-            "$x \\mapsto ae^{\\omega x} + be^{-\\omega x}$ ; $a, b \\in \\mathbb{R}$",
-            "$x \\mapsto a\\cos(\\omega x) + b\\sin(\\omega x)$ ; $a, b \\in \\mathbb{R}$",
-            "$x \\mapsto ke^{\\omega x}$ ; $k \\in \\mathbb{R}$"
-          ],
+          "type": "fill_words",
+          "prompt": "Les solutions sur $\\mathbb{R}$ de $y'' = 0$ sont les fonctions $x \\mapsto$ ___, avec $a, b \\in \\mathbb{R}$.",
+          "options": ["$ax + b$","$ae^{x} + b$","$a\\cos x + b$"],
           "correctAnswerIndex": 0,
-          "explanation": "Les solutions de y'' = 0 sont les fonctions affines x ↦ ax + b, a, b ∈ ℝ."
+          "explanation": "$y'' = 0$ donne $y' = a$, puis $y = ax + b$."
         },
         {
           "id": "terminale_c_maths_numerique_l12_equations_differentielles_p04_q2",
@@ -1138,29 +1028,19 @@ export const MATHS_TLE_CD_L12_EQUATIONS_DIFFERENTIELLES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l12_equations_differentielles_p04_q4",
-          "type": "mcq",
-          "prompt": "Quelles sont les solutions sur $\\mathbb{R}$ de l'équation $y'' - 4y = 0$ ?",
-          "options": [
-            "$x \\mapsto ae^{-2x} + be^{2x}$ ; $a, b \\in \\mathbb{R}$",
-            "$x \\mapsto a\\cos 2x + b\\sin 2x$ ; $a, b \\in \\mathbb{R}$",
-            "$x \\mapsto ae^{2x} + be^{2x}$ ; $a, b \\in \\mathbb{R}$",
-            "$x \\mapsto ax + b$ ; $a, b \\in \\mathbb{R}$"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "Avec ω² = 4, soit ω = 2, les solutions de y'' − 4y = 0 sont x ↦ ae^{−2x} + be^{2x}, a, b ∈ ℝ."
+          "type": "true_false",
+          "prompt": "Les solutions de $y'' - 4y = 0$ sont les fonctions $x \\mapsto a\\cos 2x + b\\sin 2x$, avec $a, b \\in \\mathbb{R}$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : $y'' - \\omega^2 y = 0$ avec $\\omega = 2$ donne $x \\mapsto ae^{-2x} + be^{2x}$ ; les cosinus et sinus correspondent à $y'' + 4y = 0$."
         },
         {
           "id": "terminale_c_maths_numerique_l12_equations_differentielles_p04_q5",
-          "type": "mcq",
-          "prompt": "Quelles sont les solutions sur $\\mathbb{R}$ de l'équation $y'' + 4y = 0$ ?",
-          "options": [
-            "$x \\mapsto a\\cos 2x + b\\sin 2x$ ; $a, b \\in \\mathbb{R}$",
-            "$x \\mapsto ae^{-2x} + be^{2x}$ ; $a, b \\in \\mathbb{R}$",
-            "$x \\mapsto a\\cos 2x$ ; $a \\in \\mathbb{R}$",
-            "$x \\mapsto ax + b$ ; $a, b \\in \\mathbb{R}$"
-          ],
+          "type": "fill_words",
+          "prompt": "Les solutions sur $\\mathbb{R}$ de $y'' + 4y = 0$ sont les fonctions $x \\mapsto$ ___, avec $a, b \\in \\mathbb{R}$.",
+          "options": ["$a\\cos 2x + b\\sin 2x$","$ae^{-2x} + be^{2x}$","$a\\cos 2x$","$ax + b$"],
           "correctAnswerIndex": 0,
-          "explanation": "Avec ω² = 4, soit ω = 2, les solutions de y'' + 4y = 0 sont x ↦ a cos 2x + b sin 2x, a, b ∈ ℝ."
+          "explanation": "$y'' + \\omega^2 y = 0$ avec $\\omega = 2$."
         },
         {
           "id": "terminale_c_maths_numerique_l12_equations_differentielles_p04_q6",
@@ -1236,16 +1116,11 @@ export const MATHS_TLE_CD_L12_EQUATIONS_DIFFERENTIELLES: CurriculumChapter = {
           "paragraphText": "• Pour tout triplet $(x_0 ; y_0 ; z_0)$ de nombres réels, l'équation $y'' + my = 0$ admet une unique solution sur $\\mathbb{R}$ telle que $y(x_0) = y_0$ et $y'(x_0) = z_0$.\nDeux conditions sont nécessaires : la valeur de la fonction et celle de sa dérivée au point $x_0$.\nElles fixent les deux constantes $a$ et $b$ de la solution générale.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l12_equations_differentielles_p05_q1",
-            "type": "mcq",
-            "prompt": "Pour l'équation $y'' + my = 0$, combien de solutions vérifient les conditions $y(x_0) = y_0$ et $y'(x_0) = z_0$ données ?",
-            "options": [
-              "Une unique solution",
-              "Une infinité de solutions",
-              "Aucune solution",
-              "Deux solutions"
-            ],
+            "type": "fill_words",
+            "prompt": "Pour $y'' + my = 0$, le nombre de solutions qui vérifient à la fois $y(x_0) = y_0$ et $y'(x_0) = z_0$ est ___.",
+            "options": ["$1$","$0$","$2$"],
             "correctAnswerIndex": 0,
-            "explanation": "Pour tout triplet (x₀ ; y₀ ; z₀), l'équation y'' + my = 0 admet une unique solution vérifiant y(x₀) = y₀ et y'(x₀) = z₀."
+            "explanation": "Les deux conditions fixent les deux constantes $a$ et $b$ : la solution est unique."
           }
         },
         {
@@ -1257,16 +1132,11 @@ export const MATHS_TLE_CD_L12_EQUATIONS_DIFFERENTIELLES: CurriculumChapter = {
           "paragraphText": "• Les solutions de $y'' + 25y = 0$ sont $x \\mapsto a\\cos(5x) + b\\sin(5x)$.\nLa condition $f(0) = 1$ donne $a = 1$.\nAvec $f'(x) = -5a\\sin(5x) + 5b\\cos(5x)$, la condition $f'\\left(\\frac{\\pi}{5}\\right) = -2$ donne $-5b = -2$, soit $b = \\frac{2}{5}$.\nDonc $f(x) = \\cos(5x) + \\frac{2}{5}\\sin(5x)$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l12_equations_differentielles_p05_q2",
-            "type": "mcq",
-            "prompt": "Quelle est la solution de $y'' + 25y = 0$ qui vérifie $f(0) = 1$ et $f'\\left(\\frac{\\pi}{5}\\right) = -2$ ?",
-            "options": [
-              "$f(x) = \\cos(5x) + \\frac{2}{5}\\sin(5x)$",
-              "$f(x) = \\cos(5x) - \\frac{2}{5}\\sin(5x)$",
-              "$f(x) = \\frac{2}{5}\\cos(5x) + \\sin(5x)$",
-              "$f(x) = \\cos(5x) + 2\\sin(5x)$"
-            ],
+            "type": "true_false",
+            "prompt": "La solution de $y'' + 25y = 0$ qui vérifie $f(0) = 1$ et $f'\\left(\\frac{\\pi}{5}\\right) = -2$ est $f(x) = \\cos(5x) + \\frac{2}{5}\\sin(5x)$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "f(0) = 1 donne a = 1 ; f'(π/5) = −2 donne −5b = −2, soit b = 2/5 : f(x) = cos(5x) + (2/5)sin(5x)."
+            "explanation": "Vrai : $f(0) = 1$ et $f'(x) = -5\\sin(5x) + 2\\cos(5x)$, donc $f'\\left(\\frac{\\pi}{5}\\right) = 2\\cos\\pi = -2$."
           }
         },
         {
@@ -1299,16 +1169,11 @@ export const MATHS_TLE_CD_L12_EQUATIONS_DIFFERENTIELLES: CurriculumChapter = {
           "paragraphText": "• Les solutions de $y'' = 0$ sont $x \\mapsto ax + b$, de dérivée $x \\mapsto a$.\nLa condition $y'(1) = 1$ donne $a = 1$ ; la condition $y(1) = 0$ donne $1 + b = 0$, soit $b = -1$.\nDonc la solution est $x \\mapsto x - 1$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l12_equations_differentielles_p05_q4",
-            "type": "mcq",
-            "prompt": "Quelle est la solution de $y'' = 0$ qui vérifie $y(1) = 0$ et $y'(1) = 1$ ?",
-            "options": [
-              "$x \\mapsto x - 1$",
-              "$x \\mapsto \\frac{1}{4}e^{2x} - \\frac{1}{4}e^{-2x}$",
-              "$x \\mapsto \\frac{1}{2}e^{x} - \\frac{1}{2}e^{-x}$",
-              "$x \\mapsto x + 1$"
-            ],
+            "type": "fill_words",
+            "prompt": "La solution de $y'' = 0$ qui vérifie $y(1) = 0$ et $y'(1) = 1$ est $x \\mapsto$ ___.",
+            "options": ["$x - 1$","$x + 1$","$x$","$1 - x$"],
             "correctAnswerIndex": 0,
-            "explanation": "y'(1) = 1 donne a = 1 et y(1) = 0 donne b = −1 : la solution est x ↦ x − 1."
+            "explanation": "$y = ax + b$ avec $y' = a = 1$, puis $y(1) = 1 + b = 0$, donc $b = -1$."
           }
         },
         {
@@ -1390,29 +1255,19 @@ export const MATHS_TLE_CD_L12_EQUATIONS_DIFFERENTIELLES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_numerique_l12_equations_differentielles_p05_q1",
-          "type": "mcq",
-          "prompt": "Pour l'équation $y'' + my = 0$, combien de solutions vérifient les conditions $y(x_0) = y_0$ et $y'(x_0) = z_0$ données ?",
-          "options": [
-            "Une unique solution",
-            "Une infinité de solutions",
-            "Aucune solution",
-            "Deux solutions"
-          ],
+          "type": "fill_words",
+          "prompt": "Pour $y'' + my = 0$, le nombre de solutions qui vérifient à la fois $y(x_0) = y_0$ et $y'(x_0) = z_0$ est ___.",
+          "options": ["$1$","$0$","$2$"],
           "correctAnswerIndex": 0,
-          "explanation": "Pour tout triplet (x₀ ; y₀ ; z₀), l'équation y'' + my = 0 admet une unique solution vérifiant y(x₀) = y₀ et y'(x₀) = z₀."
+          "explanation": "Les deux conditions fixent les deux constantes $a$ et $b$ : la solution est unique."
         },
         {
           "id": "terminale_c_maths_numerique_l12_equations_differentielles_p05_q2",
-          "type": "mcq",
-          "prompt": "Quelle est la solution de $y'' + 25y = 0$ qui vérifie $f(0) = 1$ et $f'\\left(\\frac{\\pi}{5}\\right) = -2$ ?",
-          "options": [
-            "$f(x) = \\cos(5x) + \\frac{2}{5}\\sin(5x)$",
-            "$f(x) = \\cos(5x) - \\frac{2}{5}\\sin(5x)$",
-            "$f(x) = \\frac{2}{5}\\cos(5x) + \\sin(5x)$",
-            "$f(x) = \\cos(5x) + 2\\sin(5x)$"
-          ],
+          "type": "true_false",
+          "prompt": "La solution de $y'' + 25y = 0$ qui vérifie $f(0) = 1$ et $f'\\left(\\frac{\\pi}{5}\\right) = -2$ est $f(x) = \\cos(5x) + \\frac{2}{5}\\sin(5x)$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "f(0) = 1 donne a = 1 ; f'(π/5) = −2 donne −5b = −2, soit b = 2/5 : f(x) = cos(5x) + (2/5)sin(5x)."
+          "explanation": "Vrai : $f(0) = 1$ et $f'(x) = -5\\sin(5x) + 2\\cos(5x)$, donc $f'\\left(\\frac{\\pi}{5}\\right) = 2\\cos\\pi = -2$."
         },
         {
           "id": "terminale_c_maths_numerique_l12_equations_differentielles_p05_q3",
@@ -1429,16 +1284,11 @@ export const MATHS_TLE_CD_L12_EQUATIONS_DIFFERENTIELLES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l12_equations_differentielles_p05_q4",
-          "type": "mcq",
-          "prompt": "Quelle est la solution de $y'' = 0$ qui vérifie $y(1) = 0$ et $y'(1) = 1$ ?",
-          "options": [
-            "$x \\mapsto x - 1$",
-            "$x \\mapsto \\frac{1}{4}e^{2x} - \\frac{1}{4}e^{-2x}$",
-            "$x \\mapsto \\frac{1}{2}e^{x} - \\frac{1}{2}e^{-x}$",
-            "$x \\mapsto x + 1$"
-          ],
+          "type": "fill_words",
+          "prompt": "La solution de $y'' = 0$ qui vérifie $y(1) = 0$ et $y'(1) = 1$ est $x \\mapsto$ ___.",
+          "options": ["$x - 1$","$x + 1$","$x$","$1 - x$"],
           "correctAnswerIndex": 0,
-          "explanation": "y'(1) = 1 donne a = 1 et y(1) = 0 donne b = −1 : la solution est x ↦ x − 1."
+          "explanation": "$y = ax + b$ avec $y' = a = 1$, puis $y(1) = 1 + b = 0$, donc $b = -1$."
         },
         {
           "id": "terminale_c_maths_numerique_l12_equations_differentielles_p05_q5",
@@ -1532,16 +1382,11 @@ export const MATHS_TLE_CD_L12_EQUATIONS_DIFFERENTIELLES: CurriculumChapter = {
           "paragraphText": "• On considère $(E) : y' + 2y = e^{-2x}$ et $g(x) = (x + 1)e^{-2x}$.\nOn a $g'(x) = e^{-2x} - 2(x + 1)e^{-2x} = (-2x - 1)e^{-2x}$.\nDonc $g'(x) + 2g(x) = (-2x - 1)e^{-2x} + 2(x + 1)e^{-2x} = e^{-2x}$ : $g$ est bien une solution de $(E)$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l12_equations_differentielles_p06_q1",
-            "type": "mcq",
-            "prompt": "On considère $(E) : y' + 2y = e^{-2x}$ et $g(x) = (x + 1)e^{-2x}$. Que vaut $g'(x) + 2g(x)$ ?",
-            "options": [
-              "$e^{-2x}$ : $g$ est solution de $(E)$",
-              "$0$",
-              "$2e^{-2x}$",
-              "$(x + 1)e^{-2x}$"
-            ],
+            "type": "fill_words",
+            "prompt": "Pour $g(x) = (x + 1)e^{-2x}$, l'expression $g'(x) + 2g(x)$ vaut ___.",
+            "options": ["$e^{-2x}$","$0$","$2e^{-2x}$","$(x + 1)e^{-2x}$"],
             "correctAnswerIndex": 0,
-            "explanation": "g'(x) = (−2x−1)e^{−2x} et 2g(x) = 2(x+1)e^{−2x} : g'(x) + 2g(x) = e^{−2x}, donc g est solution de (E)."
+            "explanation": "$g'(x) = e^{-2x} - 2(x + 1)e^{-2x}$ ; en ajoutant $2g(x)$, il reste $e^{-2x}$."
           }
         },
         {
@@ -1575,16 +1420,11 @@ export const MATHS_TLE_CD_L12_EQUATIONS_DIFFERENTIELLES: CurriculumChapter = {
           "konanTip": "Ne confonds pas avec la condition f(0) = 1, qui donnerait k = 0 : ici f(0) = −2 impose k + 1 = −2, donc k = −3.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l12_equations_differentielles_p06_q3",
-            "type": "mcq",
-            "prompt": "Quelle est la solution de $y' + 2y = e^{-2x}$ qui vérifie $f(0) = -2$ ?",
-            "options": [
-              "$k = -3$ et $f(x) = (x - 2)e^{-2x}$",
-              "$k = 0$ et $f(x) = (x + 1)e^{-2x}$",
-              "$k = 1$ et $f(x) = (x + 2)e^{-2x}$",
-              "$k = -2$ et $f(x) = (x - 1)e^{-2x}$"
-            ],
-            "correctAnswerIndex": 0,
-            "explanation": "f(0) = k + 1 = −2 donne k = −3 : la solution est f(x) = (x − 2)e^{−2x}."
+            "type": "true_false",
+            "prompt": "La solution de $y' + 2y = e^{-2x}$ qui vérifie $f(0) = -2$ est $f(x) = (x + 1)e^{-2x}$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : ici $f(0) = 1$. Les solutions sont $(k + x + 1)e^{-2x}$ et $f(0) = k + 1 = -2$ donne $f(x) = (x - 2)e^{-2x}$."
           }
         },
         {
@@ -1596,16 +1436,11 @@ export const MATHS_TLE_CD_L12_EQUATIONS_DIFFERENTIELLES: CurriculumChapter = {
           "paragraphText": "• Soit $h(x) = me^{-x}$ : on a $h'(x) = -me^{-x}$.\n$h$ est solution de $y' + 3y = 2e^{-x}$ si et seulement si $h'(x) + 3h(x) = 2e^{-x}$, soit $-me^{-x} + 3me^{-x} = 2e^{-x}$.\nDonc $2m = 2$, soit $m = 1$ : la fonction $h(x) = e^{-x}$ est solution de $(E)$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l12_equations_differentielles_p06_q4",
-            "type": "mcq",
-            "prompt": "Détermine le réel $m$ pour que $h(x) = me^{-x}$ soit solution de $y' + 3y = 2e^{-x}$.",
-            "options": [
-              "$m = 1$",
-              "$m = 2$",
-              "$m = -1$",
-              "$m = 3$"
-            ],
+            "type": "fill_words",
+            "prompt": "Pour que $h(x) = me^{-x}$ soit solution de $y' + 3y = 2e^{-x}$, il faut $m$ = ___.",
+            "options": ["$1$","$2$","$-1$","$3$"],
             "correctAnswerIndex": 0,
-            "explanation": "h' + 3h = −me^{−x} + 3me^{−x} = 2me^{−x} : pour que ce soit 2e^{−x}, il faut m = 1."
+            "explanation": "$h' + 3h = -me^{-x} + 3me^{-x} = 2me^{-x}$, et $2m = 2$ donne $m = 1$."
           }
         },
         {
@@ -1687,16 +1522,11 @@ export const MATHS_TLE_CD_L12_EQUATIONS_DIFFERENTIELLES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_numerique_l12_equations_differentielles_p06_q1",
-          "type": "mcq",
-          "prompt": "On considère $(E) : y' + 2y = e^{-2x}$ et $g(x) = (x + 1)e^{-2x}$. Que vaut $g'(x) + 2g(x)$ ?",
-          "options": [
-            "$e^{-2x}$ : $g$ est solution de $(E)$",
-            "$0$",
-            "$2e^{-2x}$",
-            "$(x + 1)e^{-2x}$"
-          ],
+          "type": "fill_words",
+          "prompt": "Pour $g(x) = (x + 1)e^{-2x}$, l'expression $g'(x) + 2g(x)$ vaut ___.",
+          "options": ["$e^{-2x}$","$0$","$2e^{-2x}$","$(x + 1)e^{-2x}$"],
           "correctAnswerIndex": 0,
-          "explanation": "g'(x) = (−2x−1)e^{−2x} et 2g(x) = 2(x+1)e^{−2x} : g'(x) + 2g(x) = e^{−2x}, donc g est solution de (E)."
+          "explanation": "$g'(x) = e^{-2x} - 2(x + 1)e^{-2x}$ ; en ajoutant $2g(x)$, il reste $e^{-2x}$."
         },
         {
           "id": "terminale_c_maths_numerique_l12_equations_differentielles_p06_q2",
@@ -1713,29 +1543,19 @@ export const MATHS_TLE_CD_L12_EQUATIONS_DIFFERENTIELLES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l12_equations_differentielles_p06_q3",
-          "type": "mcq",
-          "prompt": "Quelle est la solution de $y' + 2y = e^{-2x}$ qui vérifie $f(0) = -2$ ?",
-          "options": [
-            "$k = -3$ et $f(x) = (x - 2)e^{-2x}$",
-            "$k = 0$ et $f(x) = (x + 1)e^{-2x}$",
-            "$k = 1$ et $f(x) = (x + 2)e^{-2x}$",
-            "$k = -2$ et $f(x) = (x - 1)e^{-2x}$"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "f(0) = k + 1 = −2 donne k = −3 : la solution est f(x) = (x − 2)e^{−2x}."
+          "type": "true_false",
+          "prompt": "La solution de $y' + 2y = e^{-2x}$ qui vérifie $f(0) = -2$ est $f(x) = (x + 1)e^{-2x}$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : ici $f(0) = 1$. Les solutions sont $(k + x + 1)e^{-2x}$ et $f(0) = k + 1 = -2$ donne $f(x) = (x - 2)e^{-2x}$."
         },
         {
           "id": "terminale_c_maths_numerique_l12_equations_differentielles_p06_q4",
-          "type": "mcq",
-          "prompt": "Détermine le réel $m$ pour que $h(x) = me^{-x}$ soit solution de $y' + 3y = 2e^{-x}$.",
-          "options": [
-            "$m = 1$",
-            "$m = 2$",
-            "$m = -1$",
-            "$m = 3$"
-          ],
+          "type": "fill_words",
+          "prompt": "Pour que $h(x) = me^{-x}$ soit solution de $y' + 3y = 2e^{-x}$, il faut $m$ = ___.",
+          "options": ["$1$","$2$","$-1$","$3$"],
           "correctAnswerIndex": 0,
-          "explanation": "h' + 3h = −me^{−x} + 3me^{−x} = 2me^{−x} : pour que ce soit 2e^{−x}, il faut m = 1."
+          "explanation": "$h' + 3h = -me^{-x} + 3me^{-x} = 2me^{-x}$, et $2m = 2$ donne $m = 1$."
         },
         {
           "id": "terminale_c_maths_numerique_l12_equations_differentielles_p06_q5",

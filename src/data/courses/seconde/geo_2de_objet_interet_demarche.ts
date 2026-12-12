@@ -65,13 +65,13 @@ export const GEO_2DE_L01_OBJET_INTERET_DEMARCHE: CurriculumChapter = {
           "paragraphText": "La seconde partie du mot, « graphein », signifie décrire ou dessiner.\nC'est pourquoi on dit que la géographie est, à l'origine, le « dessin de la terre ».",
           "exercise": {
             "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p01_q2",
-            "type": "mcq",
-            "prompt": "Que signifie « graphein » ?",
+            "type": "fill_words",
+            "prompt": "Le mot grec « graphein » signifie ___ ou dessiner.",
             "options": [
-              "Décrire ou dessiner",
-              "Mesurer ou calculer",
-              "Raconter le passé",
-              "Voyager ou explorer"
+              "décrire",
+              "mesurer",
+              "raconter",
+              "voyager"
             ],
             "correctAnswerIndex": 0,
             "explanation": "« Graphein » veut dire décrire, dessiner : la géographie décrit la terre."
@@ -107,16 +107,14 @@ export const GEO_2DE_L01_OBJET_INTERET_DEMARCHE: CurriculumChapter = {
           "paragraphText": "L'objet d'étude de la géographie est l'Homme dans son milieu de vie, c'est-à-dire dans son espace.\nLe géographe étudie comment les hommes occupent, aménagent et utilisent l'espace.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p01_q4",
-            "type": "mcq",
-            "prompt": "Quel est l'objet d'étude de la géographie ?",
+            "type": "true_false",
+            "prompt": "L'objet d'étude de la géographie est l'Homme dans son milieu de vie.",
             "options": [
-              "Les événements passés de l'humanité",
-              "L'Homme dans son milieu de vie (son espace)",
-              "Les êtres vivants microscopiques",
-              "Les astres et les étoiles de l'univers"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La géographie étudie l'Homme dans son milieu de vie, son espace."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : la géographie étudie l'Homme dans son espace, c'est-à-dire son milieu de vie."
           }
         },
         {
@@ -149,16 +147,16 @@ export const GEO_2DE_L01_OBJET_INTERET_DEMARCHE: CurriculumChapter = {
           "paragraphText": "La géographie a beaucoup évolué depuis sa naissance.\nSimple description de la terre au départ, elle est devenue une science moderne qui explique les phénomènes grâce à une démarche rigoureuse.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p01_q6",
-            "type": "mcq",
-            "prompt": "Quelle phrase résume l'évolution de la géographie ?",
+            "type": "fill_words",
+            "prompt": "Simple description de la terre au départ, la géographie est devenue une science qui ___ les phénomènes.",
             "options": [
-              "Elle est passée de l'explication des phénomènes à la simple description de la terre",
-              "Elle n'a jamais changé depuis l'Antiquité grecque",
-              "Elle a abandonné l'étude des hommes pour n'étudier que la nature",
-              "Elle est passée de la simple description de la terre à l'explication des phénomènes"
+              "explique",
+              "ignore",
+              "invente",
+              "efface"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "D'abord description de la terre, la géographie est devenue une science qui décrit ET explique."
+            "correctAnswerIndex": 0,
+            "explanation": "La géographie est passée de la simple description de la terre à l'explication des phénomènes."
           }
         },
         {
@@ -199,13 +197,13 @@ export const GEO_2DE_L01_OBJET_INTERET_DEMARCHE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p01_q2",
-          "type": "mcq",
-          "prompt": "Que signifie « graphein » ?",
+          "type": "fill_words",
+          "prompt": "Le mot grec « graphein » signifie ___ ou dessiner.",
           "options": [
-            "Décrire ou dessiner",
-            "Mesurer ou calculer",
-            "Raconter le passé",
-            "Voyager ou explorer"
+            "décrire",
+            "mesurer",
+            "raconter",
+            "voyager"
           ],
           "correctAnswerIndex": 0,
           "explanation": "« Graphein » veut dire décrire, dessiner : la géographie décrit la terre."
@@ -225,16 +223,14 @@ export const GEO_2DE_L01_OBJET_INTERET_DEMARCHE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p01_q4",
-          "type": "mcq",
-          "prompt": "Quel est l'objet d'étude de la géographie ?",
+          "type": "true_false",
+          "prompt": "L'objet d'étude de la géographie est l'Homme dans son milieu de vie.",
           "options": [
-            "Les événements passés de l'humanité",
-            "L'Homme dans son milieu de vie (son espace)",
-            "Les êtres vivants microscopiques",
-            "Les astres et les étoiles de l'univers"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La géographie étudie l'Homme dans son milieu de vie, son espace."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : la géographie étudie l'Homme dans son espace, c'est-à-dire son milieu de vie."
         },
         {
           "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p01_q5",
@@ -251,16 +247,16 @@ export const GEO_2DE_L01_OBJET_INTERET_DEMARCHE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p01_q6",
-          "type": "mcq",
-          "prompt": "Quelle phrase résume l'évolution de la géographie ?",
+          "type": "fill_words",
+          "prompt": "Simple description de la terre au départ, la géographie est devenue une science qui ___ les phénomènes.",
           "options": [
-            "Elle est passée de l'explication des phénomènes à la simple description de la terre",
-            "Elle n'a jamais changé depuis l'Antiquité grecque",
-            "Elle a abandonné l'étude des hommes pour n'étudier que la nature",
-            "Elle est passée de la simple description de la terre à l'explication des phénomènes"
+            "explique",
+            "ignore",
+            "invente",
+            "efface"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "D'abord description de la terre, la géographie est devenue une science qui décrit ET explique."
+          "correctAnswerIndex": 0,
+          "explanation": "La géographie est passée de la simple description de la terre à l'explication des phénomènes."
         },
         {
           "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p01_q7",
@@ -305,16 +301,14 @@ export const GEO_2DE_L01_OBJET_INTERET_DEMARCHE: CurriculumChapter = {
           "paragraphText": "La géographie a trois grands domaines d'étude :\n• la géographie physique ;\n• la géographie humaine ;\n• la géographie économique.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p02_q1",
-            "type": "mcq",
-            "prompt": "Quels sont les trois grands domaines de la géographie ?",
+            "type": "true_false",
+            "prompt": "La géographie a trois grands domaines : la géographie physique, la géographie humaine et la géographie économique.",
             "options": [
-              "Physique, historique et politique",
-              "Humaine, religieuse et culturelle",
-              "Physique, humaine et économique",
-              "Économique, militaire et sportive"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Les trois domaines sont la géographie physique, humaine et économique."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : physique, humaine et économique sont les trois grands domaines de la géographie."
           }
         },
         {
@@ -347,15 +341,15 @@ export const GEO_2DE_L01_OBJET_INTERET_DEMARCHE: CurriculumChapter = {
           "paragraphText": "La géomorphologie étudie le relief : les plaines, les plateaux et les montagnes.\nExemple : l'étude des monts de la région de Man.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p02_q3",
-            "type": "mcq",
-            "prompt": "Quelle branche étudie le relief (plaines, plateaux, montagnes) ?",
+            "type": "fill_words",
+            "prompt": "La branche qui étudie le relief (plaines, plateaux, montagnes) s'appelle la ___.",
             "options": [
-              "La biogéographie",
-              "La climatologie",
-              "La géomorphologie",
-              "La démographie"
+              "géomorphologie",
+              "démographie",
+              "climatologie",
+              "biogéographie"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le relief est l'objet de la géomorphologie."
           }
         },
@@ -410,16 +404,16 @@ export const GEO_2DE_L01_OBJET_INTERET_DEMARCHE: CurriculumChapter = {
           "paragraphText": "L'hydrographie étudie les cours d'eau (fleuves, rivières, lacs).\nL'océanographie étudie les mers et les océans.\nToutes deux étudient les eaux.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p02_q6",
-            "type": "mcq",
-            "prompt": "Quelle branche étudie les mers et les océans ?",
+            "type": "fill_words",
+            "prompt": "L'étude des mers et des océans s'appelle l'___.",
             "options": [
-              "L'océanographie",
-              "La biogéographie",
-              "La climatologie",
-              "La géomorphologie"
+              "océanographie",
+              "hydrographie",
+              "orographie",
+              "ethnographie"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L'océanographie étudie les mers et les océans ; l'hydrographie, les cours d'eau."
+            "explanation": "L'océanographie étudie les mers et les océans ; l'hydrographie étudie les cours d'eau (fleuves, rivières, lacs)."
           }
         },
         {
@@ -447,16 +441,14 @@ export const GEO_2DE_L01_OBJET_INTERET_DEMARCHE: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p02_q1",
-          "type": "mcq",
-          "prompt": "Quels sont les trois grands domaines de la géographie ?",
+          "type": "true_false",
+          "prompt": "La géographie a trois grands domaines : la géographie physique, la géographie humaine et la géographie économique.",
           "options": [
-            "Physique, historique et politique",
-            "Humaine, religieuse et culturelle",
-            "Physique, humaine et économique",
-            "Économique, militaire et sportive"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Les trois domaines sont la géographie physique, humaine et économique."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : physique, humaine et économique sont les trois grands domaines de la géographie."
         },
         {
           "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p02_q2",
@@ -473,15 +465,15 @@ export const GEO_2DE_L01_OBJET_INTERET_DEMARCHE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p02_q3",
-          "type": "mcq",
-          "prompt": "Quelle branche étudie le relief (plaines, plateaux, montagnes) ?",
+          "type": "fill_words",
+          "prompt": "La branche qui étudie le relief (plaines, plateaux, montagnes) s'appelle la ___.",
           "options": [
-            "La biogéographie",
-            "La climatologie",
-            "La géomorphologie",
-            "La démographie"
+            "géomorphologie",
+            "démographie",
+            "climatologie",
+            "biogéographie"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le relief est l'objet de la géomorphologie."
         },
         {
@@ -512,16 +504,16 @@ export const GEO_2DE_L01_OBJET_INTERET_DEMARCHE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p02_q6",
-          "type": "mcq",
-          "prompt": "Quelle branche étudie les mers et les océans ?",
+          "type": "fill_words",
+          "prompt": "L'étude des mers et des océans s'appelle l'___.",
           "options": [
-            "L'océanographie",
-            "La biogéographie",
-            "La climatologie",
-            "La géomorphologie"
+            "océanographie",
+            "hydrographie",
+            "orographie",
+            "ethnographie"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L'océanographie étudie les mers et les océans ; l'hydrographie, les cours d'eau."
+          "explanation": "L'océanographie étudie les mers et les océans ; l'hydrographie étudie les cours d'eau (fleuves, rivières, lacs)."
         },
         {
           "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p02_q7",
@@ -587,15 +579,15 @@ export const GEO_2DE_L01_OBJET_INTERET_DEMARCHE: CurriculumChapter = {
           "paragraphText": "La démographie est l'étude de la population : son nombre, sa croissance, sa natalité, sa mortalité.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p03_q2",
-            "type": "mcq",
-            "prompt": "Quelle branche étudie la population, sa natalité et sa mortalité ?",
+            "type": "fill_words",
+            "prompt": "La ___ étudie la population : son nombre, sa croissance, sa natalité et sa mortalité.",
             "options": [
-              "La biogéographie",
-              "La géomorphologie",
-              "L'océanographie",
-              "La démographie"
+              "démographie",
+              "géomorphologie",
+              "climatologie",
+              "biogéographie"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "La démographie est l'étude de la population."
           }
         },
@@ -629,15 +621,15 @@ export const GEO_2DE_L01_OBJET_INTERET_DEMARCHE: CurriculumChapter = {
           "paragraphText": "La géographie humaine s'intéresse aussi :\n• aux grands foyers de peuplement (régions très peuplées) ;\n• aux espaces vides (régions presque sans habitants) ;\n• aux très grandes villes, appelées mégalopoles.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p03_q4",
-            "type": "mcq",
-            "prompt": "Comment appelle-t-on une très grande ville ou un ensemble de très grandes villes ?",
+            "type": "fill_words",
+            "prompt": "Une très grande ville, ou un ensemble de très grandes villes, s'appelle une ___.",
             "options": [
-              "Un foyer rural",
-              "Un espace vide",
-              "Un bassin versant",
-              "Une mégalopole"
+              "mégalopole",
+              "savane",
+              "plaine",
+              "commune"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Les très grandes villes sont appelées mégalopoles."
           }
         },
@@ -692,16 +684,14 @@ export const GEO_2DE_L01_OBJET_INTERET_DEMARCHE: CurriculumChapter = {
           "paragraphText": "Attention : l'industrie, le commerce et les transports sont des activités économiques.\nIls relèvent donc de la géographie économique, pas de la géographie humaine.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p03_q7",
-            "type": "mcq",
-            "prompt": "Dans quel domaine classe-t-on l'industrie ?",
+            "type": "true_false",
+            "prompt": "L'industrie, le commerce et les transports relèvent de la géographie humaine.",
             "options": [
-              "La géographie humaine",
-              "La géographie économique",
-              "La géographie physique",
-              "La géographie urbaine"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L'industrie est une activité de production : géographie économique."
+            "explanation": "Faux : ce sont des activités économiques, elles relèvent de la géographie économique."
           }
         }
       ],
@@ -721,15 +711,15 @@ export const GEO_2DE_L01_OBJET_INTERET_DEMARCHE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p03_q2",
-          "type": "mcq",
-          "prompt": "Quelle branche étudie la population, sa natalité et sa mortalité ?",
+          "type": "fill_words",
+          "prompt": "La ___ étudie la population : son nombre, sa croissance, sa natalité et sa mortalité.",
           "options": [
-            "La biogéographie",
-            "La géomorphologie",
-            "L'océanographie",
-            "La démographie"
+            "démographie",
+            "géomorphologie",
+            "climatologie",
+            "biogéographie"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "La démographie est l'étude de la population."
         },
         {
@@ -747,15 +737,15 @@ export const GEO_2DE_L01_OBJET_INTERET_DEMARCHE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p03_q4",
-          "type": "mcq",
-          "prompt": "Comment appelle-t-on une très grande ville ou un ensemble de très grandes villes ?",
+          "type": "fill_words",
+          "prompt": "Une très grande ville, ou un ensemble de très grandes villes, s'appelle une ___.",
           "options": [
-            "Un foyer rural",
-            "Un espace vide",
-            "Un bassin versant",
-            "Une mégalopole"
+            "mégalopole",
+            "savane",
+            "plaine",
+            "commune"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Les très grandes villes sont appelées mégalopoles."
         },
         {
@@ -786,16 +776,14 @@ export const GEO_2DE_L01_OBJET_INTERET_DEMARCHE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p03_q7",
-          "type": "mcq",
-          "prompt": "Dans quel domaine classe-t-on l'industrie ?",
+          "type": "true_false",
+          "prompt": "L'industrie, le commerce et les transports relèvent de la géographie humaine.",
           "options": [
-            "La géographie humaine",
-            "La géographie économique",
-            "La géographie physique",
-            "La géographie urbaine"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L'industrie est une activité de production : géographie économique."
+          "explanation": "Faux : ce sont des activités économiques, elles relèvent de la géographie économique."
         }
       ]
     },
@@ -827,16 +815,14 @@ export const GEO_2DE_L01_OBJET_INTERET_DEMARCHE: CurriculumChapter = {
           "paragraphText": "La géographie est interdisciplinaire : elle s'appuie sur les résultats d'autres sciences pour ses analyses.\nLe géographe a recours aux travaux des sciences exactes et des autres sciences humaines.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p04_q1",
-            "type": "mcq",
-            "prompt": "Que signifie « la géographie est une science interdisciplinaire » ?",
+            "type": "true_false",
+            "prompt": "La géographie est interdisciplinaire : elle s'appuie sur les résultats d'autres sciences.",
             "options": [
-              "Elle s'appuie sur les résultats d'autres sciences",
-              "Elle refuse d'utiliser les travaux des autres sciences",
-              "Elle n'étudie qu'un seul type de phénomène",
-              "Elle remplace toutes les autres sciences humaines"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Interdisciplinaire : elle travaille avec d'autres disciplines et utilise leurs résultats."
+            "explanation": "Vrai : le géographe utilise les travaux des sciences exactes et des autres sciences humaines."
           }
         },
         {
@@ -869,15 +855,15 @@ export const GEO_2DE_L01_OBJET_INTERET_DEMARCHE: CurriculumChapter = {
           "paragraphText": "La géographie est étroitement liée aux autres sciences humaines, qui se complètent.\nElle est même jumelée à l'histoire : c'est le binôme histoire-géographie.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p04_q3",
-            "type": "mcq",
-            "prompt": "Avec quelle discipline la géographie forme-t-elle un binôme à l'école ?",
+            "type": "fill_words",
+            "prompt": "À l'école, la géographie forme un binôme avec l'___.",
             "options": [
-              "La physique",
-              "La philosophie",
-              "L'histoire",
-              "Les mathématiques"
+              "histoire",
+              "algèbre",
+              "anglais",
+              "éducation physique"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Histoire et géographie forment le binôme histoire-géographie."
           }
         },
@@ -911,16 +897,16 @@ export const GEO_2DE_L01_OBJET_INTERET_DEMARCHE: CurriculumChapter = {
           "paragraphText": "Parmi les moyens modernes de la géographie :\n• la photographie aérienne (prise d'un avion ou d'un ballon) ;\n• la photographie satellitaire (prise d'un satellite) ;\n• l'analyse systémique.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p04_q5",
-            "type": "mcq",
-            "prompt": "Lequel de ces outils est un moyen moderne de la géographie ?",
+            "type": "fill_words",
+            "prompt": "Une photographie de la terre prise depuis un satellite s'appelle une photographie ___.",
             "options": [
-              "La photographie satellitaire",
-              "Le cadran solaire",
-              "La boussole en bois",
-              "Le parchemin manuscrit"
+              "satellitaire",
+              "aérienne",
+              "manuscrite",
+              "solaire"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Les images prises par satellite sont un outil moderne de la géographie."
+            "explanation": "Prise d'un satellite : photographie satellitaire ; prise d'un avion ou d'un ballon : photographie aérienne. Ce sont deux moyens modernes de la géographie."
           }
         },
         {
@@ -969,16 +955,14 @@ export const GEO_2DE_L01_OBJET_INTERET_DEMARCHE: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p04_q1",
-          "type": "mcq",
-          "prompt": "Que signifie « la géographie est une science interdisciplinaire » ?",
+          "type": "true_false",
+          "prompt": "La géographie est interdisciplinaire : elle s'appuie sur les résultats d'autres sciences.",
           "options": [
-            "Elle s'appuie sur les résultats d'autres sciences",
-            "Elle refuse d'utiliser les travaux des autres sciences",
-            "Elle n'étudie qu'un seul type de phénomène",
-            "Elle remplace toutes les autres sciences humaines"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Interdisciplinaire : elle travaille avec d'autres disciplines et utilise leurs résultats."
+          "explanation": "Vrai : le géographe utilise les travaux des sciences exactes et des autres sciences humaines."
         },
         {
           "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p04_q2",
@@ -995,15 +979,15 @@ export const GEO_2DE_L01_OBJET_INTERET_DEMARCHE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p04_q3",
-          "type": "mcq",
-          "prompt": "Avec quelle discipline la géographie forme-t-elle un binôme à l'école ?",
+          "type": "fill_words",
+          "prompt": "À l'école, la géographie forme un binôme avec l'___.",
           "options": [
-            "La physique",
-            "La philosophie",
-            "L'histoire",
-            "Les mathématiques"
+            "histoire",
+            "algèbre",
+            "anglais",
+            "éducation physique"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Histoire et géographie forment le binôme histoire-géographie."
         },
         {
@@ -1021,16 +1005,16 @@ export const GEO_2DE_L01_OBJET_INTERET_DEMARCHE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p04_q5",
-          "type": "mcq",
-          "prompt": "Lequel de ces outils est un moyen moderne de la géographie ?",
+          "type": "fill_words",
+          "prompt": "Une photographie de la terre prise depuis un satellite s'appelle une photographie ___.",
           "options": [
-            "La photographie satellitaire",
-            "Le cadran solaire",
-            "La boussole en bois",
-            "Le parchemin manuscrit"
+            "satellitaire",
+            "aérienne",
+            "manuscrite",
+            "solaire"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Les images prises par satellite sont un outil moderne de la géographie."
+          "explanation": "Prise d'un satellite : photographie satellitaire ; prise d'un avion ou d'un ballon : photographie aérienne. Ce sont deux moyens modernes de la géographie."
         },
         {
           "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p04_q6",
@@ -1111,16 +1095,14 @@ export const GEO_2DE_L01_OBJET_INTERET_DEMARCHE: CurriculumChapter = {
           "paragraphText": "L'observation consiste à découvrir le phénomène à étudier.\n• Directe : au contact du terrain.\n• Indirecte : à travers des photos, des cartes.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p05_q2",
-            "type": "mcq",
-            "prompt": "Un élève étudie une plantation de cacao à partir d'une photographie. Quel type d'observation fait-il ?",
+            "type": "true_false",
+            "prompt": "Étudier une plantation de cacao à partir d'une photographie, c'est faire une observation directe.",
             "options": [
-              "Une observation directe",
-              "Une localisation",
-              "Une comparaison",
-              "Une observation indirecte"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Passer par une photo ou une carte, c'est une observation indirecte."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : à travers une photo, l'observation est indirecte ; l'observation directe se fait au contact du terrain."
           }
         },
         {
@@ -1153,15 +1135,15 @@ export const GEO_2DE_L01_OBJET_INTERET_DEMARCHE: CurriculumChapter = {
           "paragraphText": "• Décrire : dire comment se présente le phénomène.\n• Expliquer : rechercher ses causes, faire comprendre ses origines et son évolution.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p05_q4",
-            "type": "mcq",
-            "prompt": "Quelle étape consiste à rechercher les causes d'un phénomène ?",
+            "type": "fill_words",
+            "prompt": "Rechercher les causes d'un phénomène, c'est l'étape de ___.",
             "options": [
-              "La description",
-              "La localisation",
-              "L'explication",
-              "L'observation"
+              "l'explication",
+              "la description",
+              "la localisation",
+              "l'observation"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Expliquer, c'est chercher le « pourquoi » : les causes et les origines."
           }
         },
@@ -1195,16 +1177,16 @@ export const GEO_2DE_L01_OBJET_INTERET_DEMARCHE: CurriculumChapter = {
           "paragraphText": "Depuis le XIXe siècle, les cinq étapes sont regroupées en deux phases :\n• phase descriptive : observation, localisation, description ;\n• phase analytique : explication, comparaison.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p05_q6",
-            "type": "mcq",
-            "prompt": "Quelles étapes forment la phase analytique ?",
+            "type": "fill_words",
+            "prompt": "L'explication et la comparaison forment la phase ___ de la démarche géographique.",
             "options": [
-              "L'observation et la localisation",
-              "La localisation et la description",
-              "L'explication et la comparaison",
-              "L'observation et la comparaison"
+              "analytique",
+              "descriptive",
+              "pratique",
+              "historique"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La phase analytique regroupe l'explication et la comparaison."
+            "correctAnswerIndex": 0,
+            "explanation": "Phase descriptive : observation, localisation, description. Phase analytique : explication, comparaison."
           }
         },
         {
@@ -1245,16 +1227,14 @@ export const GEO_2DE_L01_OBJET_INTERET_DEMARCHE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p05_q2",
-          "type": "mcq",
-          "prompt": "Un élève étudie une plantation de cacao à partir d'une photographie. Quel type d'observation fait-il ?",
+          "type": "true_false",
+          "prompt": "Étudier une plantation de cacao à partir d'une photographie, c'est faire une observation directe.",
           "options": [
-            "Une observation directe",
-            "Une localisation",
-            "Une comparaison",
-            "Une observation indirecte"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Passer par une photo ou une carte, c'est une observation indirecte."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : à travers une photo, l'observation est indirecte ; l'observation directe se fait au contact du terrain."
         },
         {
           "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p05_q3",
@@ -1271,15 +1251,15 @@ export const GEO_2DE_L01_OBJET_INTERET_DEMARCHE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p05_q4",
-          "type": "mcq",
-          "prompt": "Quelle étape consiste à rechercher les causes d'un phénomène ?",
+          "type": "fill_words",
+          "prompt": "Rechercher les causes d'un phénomène, c'est l'étape de ___.",
           "options": [
-            "La description",
-            "La localisation",
-            "L'explication",
-            "L'observation"
+            "l'explication",
+            "la description",
+            "la localisation",
+            "l'observation"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Expliquer, c'est chercher le « pourquoi » : les causes et les origines."
         },
         {
@@ -1297,16 +1277,16 @@ export const GEO_2DE_L01_OBJET_INTERET_DEMARCHE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p05_q6",
-          "type": "mcq",
-          "prompt": "Quelles étapes forment la phase analytique ?",
+          "type": "fill_words",
+          "prompt": "L'explication et la comparaison forment la phase ___ de la démarche géographique.",
           "options": [
-            "L'observation et la localisation",
-            "La localisation et la description",
-            "L'explication et la comparaison",
-            "L'observation et la comparaison"
+            "analytique",
+            "descriptive",
+            "pratique",
+            "historique"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La phase analytique regroupe l'explication et la comparaison."
+          "correctAnswerIndex": 0,
+          "explanation": "Phase descriptive : observation, localisation, description. Phase analytique : explication, comparaison."
         },
         {
           "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p05_q7",
@@ -1371,13 +1351,13 @@ export const GEO_2DE_L01_OBJET_INTERET_DEMARCHE: CurriculumChapter = {
           "paragraphText": "Connaître son milieu permet d'éviter les milieux contraignants : zones inondables, pentes instables, sols trop pauvres.\nExemple : ne pas construire dans un bas-fond inondable.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p06_q2",
-            "type": "mcq",
-            "prompt": "Pourquoi un maire consulte-t-il un géographe avant d'ouvrir un nouveau quartier ?",
+            "type": "fill_words",
+            "prompt": "Pour éviter les inondations, on ne construit pas un quartier dans un ___ inondable.",
             "options": [
-              "Pour éviter les zones à risque comme les bas-fonds inondables",
-              "Pour connaître l'histoire des premiers habitants de la ville",
-              "Pour choisir les couleurs des façades des maisons",
-              "Pour calculer le prix des terrains à la place des notaires"
+              "bas-fond",
+              "plateau",
+              "sommet",
+              "désert"
             ],
             "correctAnswerIndex": 0,
             "explanation": "La géographie aide à connaître le milieu et à éviter les milieux contraignants."
@@ -1434,16 +1414,16 @@ export const GEO_2DE_L01_OBJET_INTERET_DEMARCHE: CurriculumChapter = {
           "paragraphText": "La géographie prépare à des métiers :\n• aménagement et développement du territoire ;\n• gestion de l'environnement ;\n• enseignement secondaire et universitaire ;\n• recherche.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p06_q5",
-            "type": "mcq",
-            "prompt": "Lequel de ces métiers est un débouché de la géographie ?",
+            "type": "fill_words",
+            "prompt": "La géographie prépare notamment au métier d'aménagiste du ___.",
             "options": [
-              "Chirurgien dentiste",
-              "Pilote de ligne",
-              "Avocat d'affaires",
-              "Aménagiste du territoire"
+              "territoire",
+              "cinéma",
+              "sport",
+              "corps"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "L'aménagement du territoire est un débouché direct de la géographie."
+            "correctAnswerIndex": 0,
+            "explanation": "Débouchés de la géographie : aménagement et développement du territoire, gestion de l'environnement, enseignement, recherche."
           }
         },
         {
@@ -1455,16 +1435,14 @@ export const GEO_2DE_L01_OBJET_INTERET_DEMARCHE: CurriculumChapter = {
           "paragraphText": "Attention : la géographie ne donne pas d'informations sur le passé de l'homme.\nC'est l'histoire qui étudie le passé.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p06_q6",
-            "type": "mcq",
-            "prompt": "« La géographie donne des informations sur le passé de l'homme. » Cette affirmation est :",
+            "type": "true_false",
+            "prompt": "La géographie donne des informations sur le passé de l'homme.",
             "options": [
-              "Vraie, car la géographie étudie toutes les époques",
-              "Vraie, car l'espace garde toujours la trace du passé",
-              "Fausse, c'est l'histoire qui étudie le passé de l'homme",
-              "Fausse, car la géographie n'étudie pas l'homme"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La géographie étudie l'Homme dans son espace ; le passé relève de l'histoire."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : c'est l'histoire qui étudie le passé de l'homme ; la géographie étudie l'Homme dans son espace."
           }
         },
         {
@@ -1505,13 +1483,13 @@ export const GEO_2DE_L01_OBJET_INTERET_DEMARCHE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p06_q2",
-          "type": "mcq",
-          "prompt": "Pourquoi un maire consulte-t-il un géographe avant d'ouvrir un nouveau quartier ?",
+          "type": "fill_words",
+          "prompt": "Pour éviter les inondations, on ne construit pas un quartier dans un ___ inondable.",
           "options": [
-            "Pour éviter les zones à risque comme les bas-fonds inondables",
-            "Pour connaître l'histoire des premiers habitants de la ville",
-            "Pour choisir les couleurs des façades des maisons",
-            "Pour calculer le prix des terrains à la place des notaires"
+            "bas-fond",
+            "plateau",
+            "sommet",
+            "désert"
           ],
           "correctAnswerIndex": 0,
           "explanation": "La géographie aide à connaître le milieu et à éviter les milieux contraignants."
@@ -1544,29 +1522,27 @@ export const GEO_2DE_L01_OBJET_INTERET_DEMARCHE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p06_q5",
-          "type": "mcq",
-          "prompt": "Lequel de ces métiers est un débouché de la géographie ?",
+          "type": "fill_words",
+          "prompt": "La géographie prépare notamment au métier d'aménagiste du ___.",
           "options": [
-            "Chirurgien dentiste",
-            "Pilote de ligne",
-            "Avocat d'affaires",
-            "Aménagiste du territoire"
+            "territoire",
+            "cinéma",
+            "sport",
+            "corps"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "L'aménagement du territoire est un débouché direct de la géographie."
+          "correctAnswerIndex": 0,
+          "explanation": "Débouchés de la géographie : aménagement et développement du territoire, gestion de l'environnement, enseignement, recherche."
         },
         {
           "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p06_q6",
-          "type": "mcq",
-          "prompt": "« La géographie donne des informations sur le passé de l'homme. » Cette affirmation est :",
+          "type": "true_false",
+          "prompt": "La géographie donne des informations sur le passé de l'homme.",
           "options": [
-            "Vraie, car la géographie étudie toutes les époques",
-            "Vraie, car l'espace garde toujours la trace du passé",
-            "Fausse, c'est l'histoire qui étudie le passé de l'homme",
-            "Fausse, car la géographie n'étudie pas l'homme"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La géographie étudie l'Homme dans son espace ; le passé relève de l'histoire."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c'est l'histoire qui étudie le passé de l'homme ; la géographie étudie l'Homme dans son espace."
         },
         {
           "id": "seconde_a_hg_geographie_l01_objet_interet_demarche_p06_q7",

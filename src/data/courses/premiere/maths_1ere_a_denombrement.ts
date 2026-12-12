@@ -49,16 +49,11 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Définition : on appelle cardinal d'un ensemble fini $E$ le nombre d'éléments de cet ensemble ; on le note $Card(E)$.\nExemple de la leçon : pour $A = \\{a ; b ; c ; d ; e ; f\\}$ et $B = \\{0 ; 1\\}$, on a $Card(A) = 6$ et $Card(B) = 2$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l02_denombrement_p01_q1",
-            "type": "mcq",
-            "prompt": "Que vaut $Card(A)$ pour $A = \\{a ; b ; c ; d ; e ; f\\}$ ?",
-            "options": [
-              "$2$",
-              "$5$",
-              "$6$",
-              "$26$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "L'ensemble $A$ contient six éléments : son cardinal est $6$."
+            "type": "true_false",
+            "prompt": "Pour $A = \\{a ; b ; c ; d ; e ; f\\}$, on a $Card(A) = 6$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l'ensemble $A$ contient 6 éléments."
           }
         },
         {
@@ -91,16 +86,11 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Propriété : si $A$ est une partie d'un ensemble fini $E$, alors $Card(\\bar{A}) = Card(E) - Card(A)$.\nOn peut donc obtenir le cardinal du complémentaire sans lister ses éléments.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l02_denombrement_p01_q3",
-            "type": "mcq",
-            "prompt": "Si $Card(E) = 10$ et $Card(A) = 6$, que vaut le cardinal du complémentaire de $A$ dans $E$ ?",
-            "options": [
-              "$16$",
-              "$6$",
-              "$10$",
-              "$4$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "On applique la propriété : $10 - 6 = 4$."
+            "type": "fill_words",
+            "prompt": "Si $Card(E) = 10$ et $Card(A) = 6$, le complémentaire de $A$ dans $E$ a ___ éléments.",
+            "options": ["$4$","$16$","$6$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Le complémentaire contient les éléments de $E$ qui ne sont pas dans $A$ : $10 - 6 = 4$."
           }
         },
         {
@@ -133,16 +123,11 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Piège : le cardinal compte les éléments distincts de l'ensemble, chacun une seule fois.\nDans l'exemple de la leçon, $B = \\{0 ; 1\\}$ a pour cardinal $2$, et non le nombre de notations possibles de ses éléments.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l02_denombrement_p01_q5",
-            "type": "mcq",
-            "prompt": "Que vaut $Card(B)$ pour $B = \\{0 ; 1\\}$ ?",
-            "options": [
-              "$2$",
-              "$0$",
-              "$1$",
-              "$10$"
-            ],
+            "type": "fill_words",
+            "prompt": "Pour $B = \\{0 ; 1\\}$, le cardinal de $B$ vaut ___.",
+            "options": ["$2$","$0$","$1$"],
             "correctAnswerIndex": 0,
-            "explanation": "L'ensemble $B$ contient exactement deux éléments, $0$ et $1$."
+            "explanation": "$B$ contient deux éléments, $0$ et $1$ : $Card(B) = 2$."
           }
         },
         {
@@ -202,16 +187,11 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_maths_numerique_l02_denombrement_p01_q1",
-          "type": "mcq",
-          "prompt": "Que vaut $Card(A)$ pour $A = \\{a ; b ; c ; d ; e ; f\\}$ ?",
-          "options": [
-            "$2$",
-            "$5$",
-            "$6$",
-            "$26$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "L'ensemble $A$ contient six éléments : son cardinal est $6$."
+          "type": "true_false",
+          "prompt": "Pour $A = \\{a ; b ; c ; d ; e ; f\\}$, on a $Card(A) = 6$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l'ensemble $A$ contient 6 éléments."
         },
         {
           "id": "premiere_a1_maths_numerique_l02_denombrement_p01_q2",
@@ -228,16 +208,11 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l02_denombrement_p01_q3",
-          "type": "mcq",
-          "prompt": "Si $Card(E) = 10$ et $Card(A) = 6$, que vaut le cardinal du complémentaire de $A$ dans $E$ ?",
-          "options": [
-            "$16$",
-            "$6$",
-            "$10$",
-            "$4$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "On applique la propriété : $10 - 6 = 4$."
+          "type": "fill_words",
+          "prompt": "Si $Card(E) = 10$ et $Card(A) = 6$, le complémentaire de $A$ dans $E$ a ___ éléments.",
+          "options": ["$4$","$16$","$6$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Le complémentaire contient les éléments de $E$ qui ne sont pas dans $A$ : $10 - 6 = 4$."
         },
         {
           "id": "premiere_a1_maths_numerique_l02_denombrement_p01_q4",
@@ -254,16 +229,11 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l02_denombrement_p01_q5",
-          "type": "mcq",
-          "prompt": "Que vaut $Card(B)$ pour $B = \\{0 ; 1\\}$ ?",
-          "options": [
-            "$2$",
-            "$0$",
-            "$1$",
-            "$10$"
-          ],
+          "type": "fill_words",
+          "prompt": "Pour $B = \\{0 ; 1\\}$, le cardinal de $B$ vaut ___.",
+          "options": ["$2$","$0$","$1$"],
           "correctAnswerIndex": 0,
-          "explanation": "L'ensemble $B$ contient exactement deux éléments, $0$ et $1$."
+          "explanation": "$B$ contient deux éléments, $0$ et $1$ : $Card(B) = 2$."
         },
         {
           "id": "premiere_a1_maths_numerique_l02_denombrement_p01_q6",
@@ -338,16 +308,11 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Définition : $A$ et $B$ étant deux ensembles finis non vides, le produit cartésien de $A$ par $B$ est l'ensemble des couples $(a ; b)$ tels que $a \\in A$ et $b \\in B$.\nOn le note $A \\times B$, qui se lit « $A$ croix $B$ ».",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l02_denombrement_p02_q1",
-            "type": "mcq",
-            "prompt": "Un élément du produit cartésien $A \\times B$ est toujours :",
-            "options": [
-              "Un nombre réel",
-              "Un couple $(a ; b)$ avec $a \\in A$ et $b \\in B$",
-              "Un sous-ensemble de $A$",
-              "Une liste sans ordre"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Par définition, $A \\times B$ est l'ensemble des couples formés d'un élément de $A$ et d'un élément de $B$."
+            "type": "fill_words",
+            "prompt": "Un élément du produit cartésien $A \\times B$ est un ___ $(a ; b)$ avec $a \\in A$ et $b \\in B$.",
+            "options": ["couple","ensemble","nombre réel"],
+            "correctAnswerIndex": 0,
+            "explanation": "$A \\times B$ est l'ensemble des couples $(a ; b)$, le premier élément pris dans $A$, le second dans $B$."
           }
         },
         {
@@ -359,16 +324,11 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Remarque de la leçon : dans un couple, l'ordre des éléments est très important.\nAinsi, $(a ; b) \\neq (b ; a)$ en général : ce sont deux couples différents.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l02_denombrement_p02_q2",
-            "type": "mcq",
-            "prompt": "Les couples $(a ; b)$ et $(b ; a)$ sont-ils égaux en général ?",
-            "options": [
-              "Oui, toujours",
-              "Oui, si $a = b$ seulement ils peuvent différer",
-              "Oui, car un couple est un ensemble",
-              "Non, l'ordre des éléments compte"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "La leçon insiste : dans un couple, l'ordre est important, donc $(a ; b)$ et $(b ; a)$ sont différents en général."
+            "type": "true_false",
+            "prompt": "En général, les couples $(a ; b)$ et $(b ; a)$ sont égaux.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : dans un couple, l'ordre compte ; $(a ; b) = (b ; a)$ seulement si $a = b$."
           }
         },
         {
@@ -380,16 +340,11 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Propriété : $Card(A \\times B) = Card(A) \\times Card(B)$.\nPour $A = \\{1 ; 2 ; 3\\}$ et $B = \\{a ; b ; c ; d\\}$, on obtient un produit de cardinaux simple à calculer.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l02_denombrement_p02_q3",
-            "type": "mcq",
-            "prompt": "Pour $A = \\{1 ; 2 ; 3\\}$ et $B = \\{a ; b ; c ; d\\}$, que vaut $Card(A \\times B)$ ?",
-            "options": [
-              "$7$",
-              "$34$",
-              "$12$",
-              "$3$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "On applique la propriété : $3 \\times 4 = 12$."
+            "type": "fill_words",
+            "prompt": "Pour $A = \\{1 ; 2 ; 3\\}$ et $B = \\{a ; b ; c ; d\\}$, $Card(A \\times B)$ vaut ___.",
+            "options": ["$12$","$7$","$34$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$Card(A \\times B) = Card(A) \\times Card(B) = 3 \\times 4 = 12$."
           }
         },
         {
@@ -491,42 +446,27 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_maths_numerique_l02_denombrement_p02_q1",
-          "type": "mcq",
-          "prompt": "Un élément du produit cartésien $A \\times B$ est toujours :",
-          "options": [
-            "Un nombre réel",
-            "Un couple $(a ; b)$ avec $a \\in A$ et $b \\in B$",
-            "Un sous-ensemble de $A$",
-            "Une liste sans ordre"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Par définition, $A \\times B$ est l'ensemble des couples formés d'un élément de $A$ et d'un élément de $B$."
+          "type": "fill_words",
+          "prompt": "Un élément du produit cartésien $A \\times B$ est un ___ $(a ; b)$ avec $a \\in A$ et $b \\in B$.",
+          "options": ["couple","ensemble","nombre réel"],
+          "correctAnswerIndex": 0,
+          "explanation": "$A \\times B$ est l'ensemble des couples $(a ; b)$, le premier élément pris dans $A$, le second dans $B$."
         },
         {
           "id": "premiere_a1_maths_numerique_l02_denombrement_p02_q2",
-          "type": "mcq",
-          "prompt": "Les couples $(a ; b)$ et $(b ; a)$ sont-ils égaux en général ?",
-          "options": [
-            "Oui, toujours",
-            "Oui, si $a = b$ seulement ils peuvent différer",
-            "Oui, car un couple est un ensemble",
-            "Non, l'ordre des éléments compte"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "La leçon insiste : dans un couple, l'ordre est important, donc $(a ; b)$ et $(b ; a)$ sont différents en général."
+          "type": "true_false",
+          "prompt": "En général, les couples $(a ; b)$ et $(b ; a)$ sont égaux.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : dans un couple, l'ordre compte ; $(a ; b) = (b ; a)$ seulement si $a = b$."
         },
         {
           "id": "premiere_a1_maths_numerique_l02_denombrement_p02_q3",
-          "type": "mcq",
-          "prompt": "Pour $A = \\{1 ; 2 ; 3\\}$ et $B = \\{a ; b ; c ; d\\}$, que vaut $Card(A \\times B)$ ?",
-          "options": [
-            "$7$",
-            "$34$",
-            "$12$",
-            "$3$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "On applique la propriété : $3 \\times 4 = 12$."
+          "type": "fill_words",
+          "prompt": "Pour $A = \\{1 ; 2 ; 3\\}$ et $B = \\{a ; b ; c ; d\\}$, $Card(A \\times B)$ vaut ___.",
+          "options": ["$12$","$7$","$34$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$Card(A \\times B) = Card(A) \\times Card(B) = 3 \\times 4 = 12$."
         },
         {
           "id": "premiere_a1_maths_numerique_l02_denombrement_p02_q4",
@@ -648,16 +588,11 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Propriété : le nombre de $p$-listes d'un ensemble à $n$ éléments est $n^p$.\nChaque position de la liste offre $n$ choix, et les répétitions sont permises.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l02_denombrement_p03_q2",
-            "type": "mcq",
-            "prompt": "Combien un ensemble à $n$ éléments possède-t-il de $p$-listes ?",
-            "options": [
-              "$n \\times p$",
-              "$n + p$",
-              "$n^p$",
-              "$p^n$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "La propriété de la leçon donne $n^p$ listes : $n$ choix à chacune des $p$ positions."
+            "type": "fill_words",
+            "prompt": "Un ensemble à $n$ éléments possède ___ $p$-listes.",
+            "options": ["$n^p$","$p^n$","$n \\times p$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Chacune des $p$ places peut recevoir $n$ éléments : $n \\times n \\times \\dots \\times n = n^p$."
           }
         },
         {
@@ -669,16 +604,11 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Exemple : pour un ensemble $E$ avec $Card(E) = 6$, le cardinal de $E^3$ se calcule comme un produit de trois cardinaux égaux.\nOn obtient $6 \\times 6 \\times 6$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l02_denombrement_p03_q3",
-            "type": "mcq",
-            "prompt": "Si $Card(E) = 6$, que vaut $Card(E^3)$ ?",
-            "options": [
-              "$18$",
-              "$216$",
-              "$36$",
-              "$720$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "On calcule $6^3 = 216$ : il y a $216$ listes de $3$ éléments."
+            "type": "true_false",
+            "prompt": "Si $Card(E) = 6$, alors $Card(E^3) = 216$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $Card(E^3) = 6^3 = 216$."
           }
         },
         {
@@ -690,16 +620,11 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Exemple : un nombre de trois chiffres formé avec les éléments de $A = \\{2 ; 3 ; 5 ; 7 ; 8 ; 9\\}$ est un élément de $A^3$, comme $357$.\nLe nombre de ces nombres est donc $Card(A^3)$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l02_denombrement_p03_q4",
-            "type": "mcq",
-            "prompt": "Combien de nombres de trois chiffres peut-on former avec les éléments de $A = \\{2 ; 3 ; 5 ; 7 ; 8 ; 9\\}$ ?",
-            "options": [
-              "$120$",
-              "$20$",
-              "$18$",
-              "$216$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Ce sont les $3$-listes de $A$, qui a $6$ éléments : $6^3 = 216$."
+            "type": "fill_words",
+            "prompt": "Avec les chiffres de $A = \\{2 ; 3 ; 5 ; 7 ; 8 ; 9\\}$, répétitions permises, on forme ___ nombres de trois chiffres.",
+            "options": ["$216$","$120$","$18$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Ce sont des 3-listes d'un ensemble à 6 éléments : $6^3 = 216$."
           }
         },
         {
@@ -793,42 +718,27 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l02_denombrement_p03_q2",
-          "type": "mcq",
-          "prompt": "Combien un ensemble à $n$ éléments possède-t-il de $p$-listes ?",
-          "options": [
-            "$n \\times p$",
-            "$n + p$",
-            "$n^p$",
-            "$p^n$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "La propriété de la leçon donne $n^p$ listes : $n$ choix à chacune des $p$ positions."
+          "type": "fill_words",
+          "prompt": "Un ensemble à $n$ éléments possède ___ $p$-listes.",
+          "options": ["$n^p$","$p^n$","$n \\times p$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Chacune des $p$ places peut recevoir $n$ éléments : $n \\times n \\times \\dots \\times n = n^p$."
         },
         {
           "id": "premiere_a1_maths_numerique_l02_denombrement_p03_q3",
-          "type": "mcq",
-          "prompt": "Si $Card(E) = 6$, que vaut $Card(E^3)$ ?",
-          "options": [
-            "$18$",
-            "$216$",
-            "$36$",
-            "$720$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "On calcule $6^3 = 216$ : il y a $216$ listes de $3$ éléments."
+          "type": "true_false",
+          "prompt": "Si $Card(E) = 6$, alors $Card(E^3) = 216$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $Card(E^3) = 6^3 = 216$."
         },
         {
           "id": "premiere_a1_maths_numerique_l02_denombrement_p03_q4",
-          "type": "mcq",
-          "prompt": "Combien de nombres de trois chiffres peut-on former avec les éléments de $A = \\{2 ; 3 ; 5 ; 7 ; 8 ; 9\\}$ ?",
-          "options": [
-            "$120$",
-            "$20$",
-            "$18$",
-            "$216$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Ce sont les $3$-listes de $A$, qui a $6$ éléments : $6^3 = 216$."
+          "type": "fill_words",
+          "prompt": "Avec les chiffres de $A = \\{2 ; 3 ; 5 ; 7 ; 8 ; 9\\}$, répétitions permises, on forme ___ nombres de trois chiffres.",
+          "options": ["$216$","$120$","$18$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Ce sont des 3-listes d'un ensemble à 6 éléments : $6^3 = 216$."
         },
         {
           "id": "premiere_a1_maths_numerique_l02_denombrement_p03_q5",
@@ -916,16 +826,11 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Définition : soit $E$ un ensemble à $n$ éléments et $p$ un entier naturel tel que $p \\leq n$ ; un arrangement de $p$ éléments de $E$ est un $p$-uplet de $E$ dont les éléments sont deux à deux distincts.\nExemple : pour $E = \\{0 ; 1 ; 3 ; 4\\}$, $(0 ; 3)$ est un arrangement de deux éléments de $E$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l02_denombrement_p04_q1",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qui distingue un arrangement d'une simple $p$-liste ?",
-            "options": [
-              "L'ordre ne compte pas",
-              "Les répétitions sont obligatoires",
-              "On a toujours $p = n$",
-              "Les éléments sont deux à deux distincts"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Un arrangement est un $p$-uplet dont les éléments sont deux à deux distincts : aucune répétition."
+            "type": "fill_words",
+            "prompt": "Dans un arrangement, les éléments sont deux à deux ___.",
+            "options": ["distincts","égaux","rangés dans l'ordre croissant"],
+            "correctAnswerIndex": 0,
+            "explanation": "Un arrangement est une $p$-liste sans répétition : ses éléments sont deux à deux distincts."
           }
         },
         {
@@ -1000,16 +905,11 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Un arrangement de $p$ éléments suppose $p \\leq n$ : on ne peut pas choisir $p$ éléments distincts dans un ensemble qui en contient moins.\nC'est une différence avec les $p$-listes, où les répétitions rendaient tout $p$ possible.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l02_denombrement_p04_q5",
-            "type": "mcq",
-            "prompt": "Peut-on former un arrangement de $5$ éléments dans un ensemble à $4$ éléments ?",
-            "options": [
-              "Oui, avec des répétitions",
-              "Non, car il faut $p \\leq n$",
-              "Oui, si l'ordre compte",
-              "Oui, en utilisant le complémentaire"
-            ],
+            "type": "true_false",
+            "prompt": "On peut former un arrangement de $5$ éléments dans un ensemble à $4$ éléments.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "Un arrangement exige des éléments deux à deux distincts : il faut au moins $p$ éléments disponibles."
+            "explanation": "Faux : les éléments doivent être distincts, il faut donc $p \\leq n$."
           }
         },
         {
@@ -1021,16 +921,11 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Exemple de la leçon : dans $E = \\{0 ; 1 ; 3 ; 4\\}$, $(0 ; 3)$ est un arrangement de deux éléments.\nL'ordre compte toujours : $(3 ; 0)$ est un autre arrangement de deux éléments.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l02_denombrement_p04_q6",
-            "type": "mcq",
-            "prompt": "Avec $E = \\{0 ; 1 ; 3 ; 4\\}$, combien y a-t-il d'arrangements de $2$ éléments de $E$ ?",
-            "options": [
-              "$8$",
-              "$16$",
-              "$6$",
-              "$12$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "On calcule $A_4^2 = 4 \\times 3 = 12$ arrangements de deux éléments."
+            "type": "fill_words",
+            "prompt": "Avec $E = \\{0 ; 1 ; 3 ; 4\\}$, il y a ___ arrangements de $2$ éléments de $E$.",
+            "options": ["$12$","$16$","$6$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$A_4^2 = 4 \\times 3 = 12$."
           }
         },
         {
@@ -1069,16 +964,11 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_maths_numerique_l02_denombrement_p04_q1",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qui distingue un arrangement d'une simple $p$-liste ?",
-          "options": [
-            "L'ordre ne compte pas",
-            "Les répétitions sont obligatoires",
-            "On a toujours $p = n$",
-            "Les éléments sont deux à deux distincts"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Un arrangement est un $p$-uplet dont les éléments sont deux à deux distincts : aucune répétition."
+          "type": "fill_words",
+          "prompt": "Dans un arrangement, les éléments sont deux à deux ___.",
+          "options": ["distincts","égaux","rangés dans l'ordre croissant"],
+          "correctAnswerIndex": 0,
+          "explanation": "Un arrangement est une $p$-liste sans répétition : ses éléments sont deux à deux distincts."
         },
         {
           "id": "premiere_a1_maths_numerique_l02_denombrement_p04_q2",
@@ -1121,29 +1011,19 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l02_denombrement_p04_q5",
-          "type": "mcq",
-          "prompt": "Peut-on former un arrangement de $5$ éléments dans un ensemble à $4$ éléments ?",
-          "options": [
-            "Oui, avec des répétitions",
-            "Non, car il faut $p \\leq n$",
-            "Oui, si l'ordre compte",
-            "Oui, en utilisant le complémentaire"
-          ],
+          "type": "true_false",
+          "prompt": "On peut former un arrangement de $5$ éléments dans un ensemble à $4$ éléments.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "Un arrangement exige des éléments deux à deux distincts : il faut au moins $p$ éléments disponibles."
+          "explanation": "Faux : les éléments doivent être distincts, il faut donc $p \\leq n$."
         },
         {
           "id": "premiere_a1_maths_numerique_l02_denombrement_p04_q6",
-          "type": "mcq",
-          "prompt": "Avec $E = \\{0 ; 1 ; 3 ; 4\\}$, combien y a-t-il d'arrangements de $2$ éléments de $E$ ?",
-          "options": [
-            "$8$",
-            "$16$",
-            "$6$",
-            "$12$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "On calcule $A_4^2 = 4 \\times 3 = 12$ arrangements de deux éléments."
+          "type": "fill_words",
+          "prompt": "Avec $E = \\{0 ; 1 ; 3 ; 4\\}$, il y a ___ arrangements de $2$ éléments de $E$.",
+          "options": ["$12$","$16$","$6$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$A_4^2 = 4 \\times 3 = 12$."
         },
         {
           "id": "premiere_a1_maths_numerique_l02_denombrement_p04_relier",
@@ -1209,16 +1089,11 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Définition : pour un entier naturel non nul $n$, on appelle factorielle $n$ le produit $n \\times (n - 1) \\times (n - 2) \\times \\ldots \\times 3 \\times 2 \\times 1$ ; on le note $n!$.\nOn admet que $0! = 1$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l02_denombrement_p05_q1",
-            "type": "mcq",
-            "prompt": "Que vaut $6!$ ?",
-            "options": [
-              "$120$",
-              "$36$",
-              "$720$",
-              "$60$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "On calcule $6 \\times 5 \\times 4 \\times 3 \\times 2 \\times 1 = 720$."
+            "type": "fill_words",
+            "prompt": "La factorielle $6!$ vaut ___.",
+            "options": ["$720$","$120$","$36$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$6! = 6 \\times 5 \\times 4 \\times 3 \\times 2 \\times 1 = 720$."
           }
         },
         {
@@ -1230,16 +1105,11 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Exemple de la leçon : le quotient $\\frac{8!}{5!}$ se simplifie en ne gardant que les facteurs au-dessus de $5$.\nIl reste le produit $8 \\times 7 \\times 6$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l02_denombrement_p05_q2",
-            "type": "mcq",
-            "prompt": "Que vaut le quotient $\\frac{8!}{5!}$ ?",
-            "options": [
-              "$336$",
-              "$40$",
-              "$56$",
-              "$6720$"
-            ],
+            "type": "fill_words",
+            "prompt": "Le quotient $\\frac{8!}{5!}$ vaut ___.",
+            "options": ["$336$","$40$","$56$"],
             "correctAnswerIndex": 0,
-            "explanation": "Après simplification par $5!$, il reste $8 \\times 7 \\times 6 = 336$."
+            "explanation": "$\\frac{8!}{5!} = 8 \\times 7 \\times 6 = 336$."
           }
         },
         {
@@ -1293,16 +1163,11 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Définition : une permutation des $n$ éléments d'un ensemble $E$ est un arrangement des $n$ éléments de $E$.\nLe nombre de permutations des $n$ éléments de $E$ est $A_n^n$, et on a $A_n^n = n!$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l02_denombrement_p05_q5",
-            "type": "mcq",
-            "prompt": "Le nombre de permutations d'un ensemble à $n$ éléments est égal à :",
-            "options": [
-              "$n!$",
-              "$n^2$",
-              "$2n$",
-              "$n \\times (n - 1)$"
-            ],
+            "type": "true_false",
+            "prompt": "Le nombre de permutations d'un ensemble à $n$ éléments est $n!$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "Une permutation est un arrangement de tous les éléments : leur nombre est $A_n^n = n!$."
+            "explanation": "Vrai : une permutation est un arrangement des $n$ éléments, soit $A_n^n = n!$."
           }
         },
         {
@@ -1362,29 +1227,19 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_maths_numerique_l02_denombrement_p05_q1",
-          "type": "mcq",
-          "prompt": "Que vaut $6!$ ?",
-          "options": [
-            "$120$",
-            "$36$",
-            "$720$",
-            "$60$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "On calcule $6 \\times 5 \\times 4 \\times 3 \\times 2 \\times 1 = 720$."
+          "type": "fill_words",
+          "prompt": "La factorielle $6!$ vaut ___.",
+          "options": ["$720$","$120$","$36$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$6! = 6 \\times 5 \\times 4 \\times 3 \\times 2 \\times 1 = 720$."
         },
         {
           "id": "premiere_a1_maths_numerique_l02_denombrement_p05_q2",
-          "type": "mcq",
-          "prompt": "Que vaut le quotient $\\frac{8!}{5!}$ ?",
-          "options": [
-            "$336$",
-            "$40$",
-            "$56$",
-            "$6720$"
-          ],
+          "type": "fill_words",
+          "prompt": "Le quotient $\\frac{8!}{5!}$ vaut ___.",
+          "options": ["$336$","$40$","$56$"],
           "correctAnswerIndex": 0,
-          "explanation": "Après simplification par $5!$, il reste $8 \\times 7 \\times 6 = 336$."
+          "explanation": "$\\frac{8!}{5!} = 8 \\times 7 \\times 6 = 336$."
         },
         {
           "id": "premiere_a1_maths_numerique_l02_denombrement_p05_q3",
@@ -1414,16 +1269,11 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l02_denombrement_p05_q5",
-          "type": "mcq",
-          "prompt": "Le nombre de permutations d'un ensemble à $n$ éléments est égal à :",
-          "options": [
-            "$n!$",
-            "$n^2$",
-            "$2n$",
-            "$n \\times (n - 1)$"
-          ],
+          "type": "true_false",
+          "prompt": "Le nombre de permutations d'un ensemble à $n$ éléments est $n!$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Une permutation est un arrangement de tous les éléments : leur nombre est $A_n^n = n!$."
+          "explanation": "Vrai : une permutation est un arrangement des $n$ éléments, soit $A_n^n = n!$."
         },
         {
           "id": "premiere_a1_maths_numerique_l02_denombrement_p05_q6",
@@ -1498,16 +1348,11 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Définition : soit $E$ un ensemble à $n$ éléments et $p \\leq n$ ; une combinaison de $p$ éléments de $E$ est un sous-ensemble de $E$ ayant $p$ éléments.\nExemple : pour $A = \\{1 ; 3 ; 0 ; 2\\}$, $\\{1 ; 0 ; 2\\}$ et $\\{3 ; 0 ; 2\\}$ sont deux combinaisons de $3$ éléments de $A$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l02_denombrement_p06_q1",
-            "type": "mcq",
-            "prompt": "Une combinaison de $p$ éléments d'un ensemble $E$ est :",
-            "options": [
-              "Un uplet ordonné",
-              "Un sous-ensemble de $E$ ayant $p$ éléments",
-              "Une liste avec répétitions",
-              "Le complémentaire d'une partie"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Par définition, une combinaison est un sous-ensemble : l'ordre n'y compte pas."
+            "type": "fill_words",
+            "prompt": "Une combinaison de $p$ éléments de $E$ est un ___ de $E$ ayant $p$ éléments.",
+            "options": ["sous-ensemble","uplet ordonné","arrangement"],
+            "correctAnswerIndex": 0,
+            "explanation": "Dans une combinaison, l'ordre ne compte pas : c'est une partie de $E$."
           }
         },
         {
@@ -1540,16 +1385,11 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Propriété : $C_n^p = \\frac{A_n^p}{p!} = \\frac{n!}{p!(n - p)!}$.\nRemarques de la leçon : $C_n^n = 1$, $C_n^1 = n$ et $C_n^0 = 1$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l02_denombrement_p06_q3",
-            "type": "mcq",
-            "prompt": "Que vaut $C_5^2$ ?",
-            "options": [
-              "$20$",
-              "$25$",
-              "$10$",
-              "$5$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "On calcule $\\frac{5!}{2! \\times 3!} = \\frac{5 \\times 4}{2} = 10$."
+            "type": "fill_words",
+            "prompt": "Le nombre de combinaisons $C_5^2$ vaut ___.",
+            "options": ["$10$","$20$","$25$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$C_5^2 = \\frac{5 \\times 4}{2} = 10$."
           }
         },
         {
@@ -1561,16 +1401,11 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Piège : $\\{1 ; 0 ; 2\\}$ et $\\{0 ; 1 ; 2\\}$ sont une seule et même combinaison, car ce sont les mêmes éléments.\nC'est la différence essentielle avec un arrangement, où l'ordre crée des cas différents.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l02_denombrement_p06_q4",
-            "type": "mcq",
-            "prompt": "Les écritures $\\{1 ; 0 ; 2\\}$ et $\\{0 ; 1 ; 2\\}$ désignent-elles deux combinaisons différentes ?",
-            "options": [
-              "Non, c'est le même sous-ensemble",
-              "Oui, l'ordre change tout",
-              "Oui, car $0$ change de place",
-              "Non, mais elles comptent double"
-            ],
-            "correctAnswerIndex": 0,
-            "explanation": "Une combinaison est un sous-ensemble : changer l'ordre d'écriture ne change pas la combinaison."
+            "type": "true_false",
+            "prompt": "Les écritures $\\{1 ; 0 ; 2\\}$ et $\\{0 ; 1 ; 2\\}$ désignent deux combinaisons différentes.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : c'est le même sous-ensemble, l'ordre d'écriture ne compte pas."
           }
         },
         {
@@ -1651,16 +1486,11 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_maths_numerique_l02_denombrement_p06_q1",
-          "type": "mcq",
-          "prompt": "Une combinaison de $p$ éléments d'un ensemble $E$ est :",
-          "options": [
-            "Un uplet ordonné",
-            "Un sous-ensemble de $E$ ayant $p$ éléments",
-            "Une liste avec répétitions",
-            "Le complémentaire d'une partie"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Par définition, une combinaison est un sous-ensemble : l'ordre n'y compte pas."
+          "type": "fill_words",
+          "prompt": "Une combinaison de $p$ éléments de $E$ est un ___ de $E$ ayant $p$ éléments.",
+          "options": ["sous-ensemble","uplet ordonné","arrangement"],
+          "correctAnswerIndex": 0,
+          "explanation": "Dans une combinaison, l'ordre ne compte pas : c'est une partie de $E$."
         },
         {
           "id": "premiere_a1_maths_numerique_l02_denombrement_p06_q2",
@@ -1677,29 +1507,19 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l02_denombrement_p06_q3",
-          "type": "mcq",
-          "prompt": "Que vaut $C_5^2$ ?",
-          "options": [
-            "$20$",
-            "$25$",
-            "$10$",
-            "$5$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "On calcule $\\frac{5!}{2! \\times 3!} = \\frac{5 \\times 4}{2} = 10$."
+          "type": "fill_words",
+          "prompt": "Le nombre de combinaisons $C_5^2$ vaut ___.",
+          "options": ["$10$","$20$","$25$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$C_5^2 = \\frac{5 \\times 4}{2} = 10$."
         },
         {
           "id": "premiere_a1_maths_numerique_l02_denombrement_p06_q4",
-          "type": "mcq",
-          "prompt": "Les écritures $\\{1 ; 0 ; 2\\}$ et $\\{0 ; 1 ; 2\\}$ désignent-elles deux combinaisons différentes ?",
-          "options": [
-            "Non, c'est le même sous-ensemble",
-            "Oui, l'ordre change tout",
-            "Oui, car $0$ change de place",
-            "Non, mais elles comptent double"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "Une combinaison est un sous-ensemble : changer l'ordre d'écriture ne change pas la combinaison."
+          "type": "true_false",
+          "prompt": "Les écritures $\\{1 ; 0 ; 2\\}$ et $\\{0 ; 1 ; 2\\}$ désignent deux combinaisons différentes.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c'est le même sous-ensemble, l'ordre d'écriture ne compte pas."
         },
         {
           "id": "premiere_a1_maths_numerique_l02_denombrement_p06_q5",
@@ -1818,16 +1638,11 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Pour un tirage simultané de $p$ boules, l'outil est la combinaison : le nombre de tirages est $C_n^p$.\nL'ordre d'arrivée des boules n'a en effet aucune importance.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l02_denombrement_p07_q2",
-            "type": "mcq",
-            "prompt": "Quel outil utilise-t-on pour un tirage simultané de $p$ boules parmi $n$ ?",
-            "options": [
-              "Le $p$-uplet",
-              "L'arrangement",
-              "La combinaison",
-              "La permutation"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Un tirage simultané forme un sous-ensemble de boules : on le compte par une combinaison."
+            "type": "fill_words",
+            "prompt": "Pour un tirage simultané de $p$ boules parmi $n$, on utilise ___.",
+            "options": ["les combinaisons","les arrangements","les $p$-uplets"],
+            "correctAnswerIndex": 0,
+            "explanation": "Les boules sont prises en même temps : pas d'ordre, pas de répétition, donc $C_n^p$."
           }
         },
         {
@@ -1860,16 +1675,11 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Pour un tirage successif sans remise, l'outil est l'arrangement : le nombre de tirages est $A_n^p$.\nSans remise, une même boule ne peut pas revenir, et l'ordre des tirages compte.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l02_denombrement_p07_q4",
-            "type": "mcq",
-            "prompt": "Quel outil utilise-t-on pour un tirage successif sans remise de $p$ boules parmi $n$ ?",
-            "options": [
-              "La combinaison",
-              "Le $p$-uplet",
-              "La factorielle",
-              "L'arrangement"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Sans remise et avec ordre, les tirages sont des arrangements : leur nombre est $A_n^p$."
+            "type": "true_false",
+            "prompt": "Pour un tirage successif sans remise de $p$ boules parmi $n$, on utilise les arrangements.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l'ordre compte et une boule ne peut pas sortir deux fois, donc $A_n^p$."
           }
         },
         {
@@ -1902,16 +1712,11 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Exemple : une urne contient $10$ boules au total et on tire successivement $3$ boules avec remise.\nLe nombre de tirages possibles est celui des $3$-uplets d'un ensemble à $10$ éléments.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l02_denombrement_p07_q6",
-            "type": "mcq",
-            "prompt": "Une urne contient $10$ boules ; on tire successivement $3$ boules avec remise. Combien de tirages sont possibles ?",
-            "options": [
-              "$1000$",
-              "$720$",
-              "$120$",
-              "$30$"
-            ],
+            "type": "fill_words",
+            "prompt": "Une urne contient $10$ boules ; en tirant successivement $3$ boules avec remise, on a ___ tirages possibles.",
+            "options": ["$1000$","$720$","$120$"],
             "correctAnswerIndex": 0,
-            "explanation": "Tirage successif avec remise : on compte les $3$-uplets, soit $10^3 = 1000$ tirages."
+            "explanation": "Avec remise, c'est une 3-liste : $10^3 = 1000$."
           }
         },
         {
@@ -1963,16 +1768,11 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l02_denombrement_p07_q2",
-          "type": "mcq",
-          "prompt": "Quel outil utilise-t-on pour un tirage simultané de $p$ boules parmi $n$ ?",
-          "options": [
-            "Le $p$-uplet",
-            "L'arrangement",
-            "La combinaison",
-            "La permutation"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Un tirage simultané forme un sous-ensemble de boules : on le compte par une combinaison."
+          "type": "fill_words",
+          "prompt": "Pour un tirage simultané de $p$ boules parmi $n$, on utilise ___.",
+          "options": ["les combinaisons","les arrangements","les $p$-uplets"],
+          "correctAnswerIndex": 0,
+          "explanation": "Les boules sont prises en même temps : pas d'ordre, pas de répétition, donc $C_n^p$."
         },
         {
           "id": "premiere_a1_maths_numerique_l02_denombrement_p07_q3",
@@ -1989,16 +1789,11 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l02_denombrement_p07_q4",
-          "type": "mcq",
-          "prompt": "Quel outil utilise-t-on pour un tirage successif sans remise de $p$ boules parmi $n$ ?",
-          "options": [
-            "La combinaison",
-            "Le $p$-uplet",
-            "La factorielle",
-            "L'arrangement"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Sans remise et avec ordre, les tirages sont des arrangements : leur nombre est $A_n^p$."
+          "type": "true_false",
+          "prompt": "Pour un tirage successif sans remise de $p$ boules parmi $n$, on utilise les arrangements.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l'ordre compte et une boule ne peut pas sortir deux fois, donc $A_n^p$."
         },
         {
           "id": "premiere_a1_maths_numerique_l02_denombrement_p07_q5",
@@ -2015,16 +1810,11 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l02_denombrement_p07_q6",
-          "type": "mcq",
-          "prompt": "Une urne contient $10$ boules ; on tire successivement $3$ boules avec remise. Combien de tirages sont possibles ?",
-          "options": [
-            "$1000$",
-            "$720$",
-            "$120$",
-            "$30$"
-          ],
+          "type": "fill_words",
+          "prompt": "Une urne contient $10$ boules ; en tirant successivement $3$ boules avec remise, on a ___ tirages possibles.",
+          "options": ["$1000$","$720$","$120$"],
           "correctAnswerIndex": 0,
-          "explanation": "Tirage successif avec remise : on compte les $3$-uplets, soit $10^3 = 1000$ tirages."
+          "explanation": "Avec remise, c'est une 3-liste : $10^3 = 1000$."
         },
         {
           "id": "premiere_a1_maths_numerique_l02_denombrement_p07_relier",

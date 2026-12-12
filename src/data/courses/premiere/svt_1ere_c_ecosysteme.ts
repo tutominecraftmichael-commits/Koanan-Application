@@ -41,16 +41,14 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
           "paragraphText": "• Écosystème naturel : milieu non exploité présentant biodiversité, plusieurs strates et tous les niveaux trophiques, comme la forêt.\nSon cycle de la matière est fermé.",
           "exercise": {
             "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p01_q1",
-            "type": "mcq",
-            "prompt": "La forêt naturelle est caractérisée par :",
+            "type": "true_false",
+            "prompt": "La forêt naturelle présente une grande biodiversité, plusieurs strates et tous les niveaux trophiques.",
             "options": [
-              "Une biodiversité, plusieurs strates et tous les niveaux trophiques",
-              "Une monoculture et une seule strate",
-              "Des consommateurs éliminés",
-              "Un cycle de la matière ouvert"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La forêt naturelle présente biodiversité, plusieurs strates et tous les niveaux trophiques."
+            "explanation": "Vrai : le champ de maïs, lui, est une monoculture à une seule strate, où les consommateurs sont éliminés."
           }
         },
         {
@@ -62,16 +60,15 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
           "paragraphText": "• Agrosystème ou écosystème agro-industriel : milieu exploité par l’homme, comme le champ de maïs en monoculture.\nIl présente une seule strate et des producteurs prédominants.",
           "exercise": {
             "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p01_q2",
-            "type": "mcq",
-            "prompt": "Le champ de maïs est :",
+            "type": "fill_words",
+            "prompt": "Le champ de maïs, milieu exploité en monoculture, est un ___.",
             "options": [
-              "Une forêt galerie",
-              "Un milieu sans producteurs",
-              "Un agrosystème, milieu exploité en monoculture",
-              "Un écosystème naturel non exploité"
+              "agrosystème",
+              "écosystème naturel",
+              "biotope sauvage"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L’analyse qualifie le champ de maïs d’agrosystème ou écosystème agro-industriel."
+            "correctAnswerIndex": 0,
+            "explanation": "Un agrosystème est un milieu aménagé et exploité par l’Homme, souvent en monoculture, comme un champ de maïs."
           }
         },
         {
@@ -83,16 +80,15 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
           "paragraphText": "Dans la forêt, le cycle de la matière reste toujours fermé.\nDans le champ de maïs, il demeure ouvert car la matière est en partie exportée, avec des apports d’engrais et d’eau.",
           "exercise": {
             "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p01_q3",
-            "type": "mcq",
-            "prompt": "Le cycle de la matière est fermé dans :",
+            "type": "fill_words",
+            "prompt": "Le cycle de la matière est fermé dans la ___ naturelle.",
             "options": [
-              "Les deux également",
-              "La forêt naturelle",
-              "Le champ de maïs",
-              "Aucun des deux"
+              "forêt",
+              "palmeraie",
+              "plantation"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L’analyse oppose cycle fermé de la forêt et cycle ouvert du champ."
+            "correctAnswerIndex": 0,
+            "explanation": "Dans la forêt naturelle, rien n’est exporté : la matière produite est recyclée sur place par les décomposeurs."
           }
         },
         {
@@ -194,42 +190,38 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p01_q1",
-          "type": "mcq",
-          "prompt": "La forêt naturelle est caractérisée par :",
+          "type": "true_false",
+          "prompt": "La forêt naturelle présente une grande biodiversité, plusieurs strates et tous les niveaux trophiques.",
           "options": [
-            "Une biodiversité, plusieurs strates et tous les niveaux trophiques",
-            "Une monoculture et une seule strate",
-            "Des consommateurs éliminés",
-            "Un cycle de la matière ouvert"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La forêt naturelle présente biodiversité, plusieurs strates et tous les niveaux trophiques."
+          "explanation": "Vrai : le champ de maïs, lui, est une monoculture à une seule strate, où les consommateurs sont éliminés."
         },
         {
           "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p01_q2",
-          "type": "mcq",
-          "prompt": "Le champ de maïs est :",
+          "type": "fill_words",
+          "prompt": "Le champ de maïs, milieu exploité en monoculture, est un ___.",
           "options": [
-            "Une forêt galerie",
-            "Un milieu sans producteurs",
-            "Un agrosystème, milieu exploité en monoculture",
-            "Un écosystème naturel non exploité"
+            "agrosystème",
+            "écosystème naturel",
+            "biotope sauvage"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L’analyse qualifie le champ de maïs d’agrosystème ou écosystème agro-industriel."
+          "correctAnswerIndex": 0,
+          "explanation": "Un agrosystème est un milieu aménagé et exploité par l’Homme, souvent en monoculture, comme un champ de maïs."
         },
         {
           "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p01_q3",
-          "type": "mcq",
-          "prompt": "Le cycle de la matière est fermé dans :",
+          "type": "fill_words",
+          "prompt": "Le cycle de la matière est fermé dans la ___ naturelle.",
           "options": [
-            "Les deux également",
-            "La forêt naturelle",
-            "Le champ de maïs",
-            "Aucun des deux"
+            "forêt",
+            "palmeraie",
+            "plantation"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L’analyse oppose cycle fermé de la forêt et cycle ouvert du champ."
+          "correctAnswerIndex": 0,
+          "explanation": "Dans la forêt naturelle, rien n’est exporté : la matière produite est recyclée sur place par les décomposeurs."
         },
         {
           "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p01_q4",
@@ -366,16 +358,14 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
           "paragraphText": "Dans les deux écosystèmes, l’énergie diminue d’un niveau trophique inférieur à un niveau trophique supérieur.\nLa diminution est plus importante dans l’écosystème naturel, à chaîne longue.",
           "exercise": {
             "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p02_q3",
-            "type": "mcq",
-            "prompt": "L’énergie, d’un niveau trophique au niveau supérieur :",
+            "type": "true_false",
+            "prompt": "L’énergie augmente quand on passe d’un niveau trophique au niveau supérieur.",
             "options": [
-              "Diminue",
-              "Disparaît dès les producteurs",
-              "Augmente",
-              "Reste toujours égale"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "C’est l’analyse du tableau des biomasses et énergies."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : l’énergie diminue d’un niveau à l’autre, car une grande partie est perdue par la respiration et les déchets."
           }
         },
         {
@@ -408,16 +398,15 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
           "paragraphText": "Exemple du tableau : dans les deux écosystèmes, les producteurs ont la biomasse la plus élevée des niveaux trophiques.\nLes consommateurs de deuxième ordre ont la plus faible.",
           "exercise": {
             "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p02_q5",
-            "type": "mcq",
-            "prompt": "Le niveau trophique à la biomasse la plus élevée est celui des :",
+            "type": "fill_words",
+            "prompt": "Le niveau trophique à la biomasse la plus élevée est celui des ___.",
             "options": [
-              "Décomposeurs",
-              "Producteurs",
-              "Consommateurs de premier ordre",
-              "Consommateurs de deuxième ordre"
+              "producteurs",
+              "décomposeurs",
+              "carnivores"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les valeurs du tableau placent les producteurs largement en tête dans les deux écosystèmes."
+            "correctAnswerIndex": 0,
+            "explanation": "Les producteurs (végétaux chlorophylliens) forment la base de la pyramide : leur biomasse est la plus élevée."
           }
         },
         {
@@ -429,16 +418,15 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
           "paragraphText": "Exemple de la situation de consolidation : du niveau des producteurs au niveau des consommateurs de deuxième ordre, les pertes énergétiques augmentent.\nLa conclusion dit que, dans un écosystème, les chaînes alimentaires les plus courtes sont plus rentables que les plus longues.",
           "exercise": {
             "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p02_q6",
-            "type": "mcq",
-            "prompt": "Selon la conclusion de la situation, les chaînes alimentaires les plus rentables sont :",
+            "type": "fill_words",
+            "prompt": "Les chaînes alimentaires les plus rentables sont les plus ___.",
             "options": [
-              "Celles sans décomposeurs",
-              "Les plus longues",
-              "Celles sans producteurs",
-              "Les plus courtes"
+              "courtes",
+              "longues",
+              "anciennes"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "D’un niveau à l’autre, l’énergie se perd : moins il y a de maillons, plus la chaîne est rentable."
+            "correctAnswerIndex": 0,
+            "explanation": "À chaque niveau trophique, une partie de l’énergie est perdue : moins il y a de maillons, moins il y a de pertes."
           }
         },
         {
@@ -503,16 +491,14 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
         },
         {
           "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p02_q3",
-          "type": "mcq",
-          "prompt": "L’énergie, d’un niveau trophique au niveau supérieur :",
+          "type": "true_false",
+          "prompt": "L’énergie augmente quand on passe d’un niveau trophique au niveau supérieur.",
           "options": [
-            "Diminue",
-            "Disparaît dès les producteurs",
-            "Augmente",
-            "Reste toujours égale"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "C’est l’analyse du tableau des biomasses et énergies."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : l’énergie diminue d’un niveau à l’autre, car une grande partie est perdue par la respiration et les déchets."
         },
         {
           "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p02_q4",
@@ -529,29 +515,27 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
         },
         {
           "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p02_q5",
-          "type": "mcq",
-          "prompt": "Le niveau trophique à la biomasse la plus élevée est celui des :",
+          "type": "fill_words",
+          "prompt": "Le niveau trophique à la biomasse la plus élevée est celui des ___.",
           "options": [
-            "Décomposeurs",
-            "Producteurs",
-            "Consommateurs de premier ordre",
-            "Consommateurs de deuxième ordre"
+            "producteurs",
+            "décomposeurs",
+            "carnivores"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les valeurs du tableau placent les producteurs largement en tête dans les deux écosystèmes."
+          "correctAnswerIndex": 0,
+          "explanation": "Les producteurs (végétaux chlorophylliens) forment la base de la pyramide : leur biomasse est la plus élevée."
         },
         {
           "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p02_q6",
-          "type": "mcq",
-          "prompt": "Selon la conclusion de la situation, les chaînes alimentaires les plus rentables sont :",
+          "type": "fill_words",
+          "prompt": "Les chaînes alimentaires les plus rentables sont les plus ___.",
           "options": [
-            "Celles sans décomposeurs",
-            "Les plus longues",
-            "Celles sans producteurs",
-            "Les plus courtes"
+            "courtes",
+            "longues",
+            "anciennes"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "D’un niveau à l’autre, l’énergie se perd : moins il y a de maillons, plus la chaîne est rentable."
+          "correctAnswerIndex": 0,
+          "explanation": "À chaque niveau trophique, une partie de l’énergie est perdue : moins il y a de maillons, moins il y a de pertes."
         },
         {
           "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p02_relier",
@@ -607,16 +591,15 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
           "paragraphText": "• Productivité : vitesse de production de la biomasse végétale, production ramenée à l’unité de temps et à l’unité de surface.\nLa production primaire est la quantité de matière organique produite par les végétaux.",
           "exercise": {
             "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p03_q1",
-            "type": "mcq",
-            "prompt": "La productivité est :",
+            "type": "fill_words",
+            "prompt": "La productivité est la ___ de production de la biomasse végétale.",
             "options": [
-              "La biomasse totale sans référence au temps",
-              "Le nombre de consommateurs",
-              "La vitesse de production de la biomasse végétale",
-              "L’énergie solaire reçue"
+              "vitesse",
+              "couleur",
+              "durée"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L’interprétation de la partie III donne cette définition."
+            "correctAnswerIndex": 0,
+            "explanation": "La productivité exprime une quantité de biomasse produite par unité de temps (et de surface) : c’est une vitesse de production."
           }
         },
         {
@@ -649,16 +632,15 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
           "paragraphText": "• Production primaire nette : quantité de matière mise à la disposition des consommateurs de premier ordre, les herbivores.\nElle correspond à ce qui reste après la respiration des végétaux.",
           "exercise": {
             "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p03_q3",
-            "type": "mcq",
-            "prompt": "La production primaire nette est la matière mise à la disposition des :",
+            "type": "fill_words",
+            "prompt": "La production primaire nette est mise à la disposition des consommateurs de ___ ordre, les herbivores.",
             "options": [
-              "Machines agricoles",
-              "Producteurs eux-mêmes uniquement",
-              "Décomposeurs seulement",
-              "Consommateurs de premier ordre, les herbivores"
+              "premier",
+              "deuxième",
+              "troisième"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La production primaire nette est ce qui reste, après la respiration des végétaux, pour les herbivores."
+            "correctAnswerIndex": 0,
+            "explanation": "La production primaire nette, ce qui reste après la respiration des végétaux, sert de nourriture aux herbivores, consommateurs de premier ordre."
           }
         },
         {
@@ -691,16 +673,14 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
           "paragraphText": "La productivité primaire nette de l’écosystème naturel est inférieure à celle de l’agrosystème.\nC’est le constat inverse de celui sur la brute.",
           "exercise": {
             "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p03_q5",
-            "type": "mcq",
-            "prompt": "La productivité primaire nette la plus élevée est celle de :",
+            "type": "true_false",
+            "prompt": "La productivité primaire nette de l’agrosystème est plus élevée que celle de l’écosystème naturel.",
             "options": [
-              "L’agrosystème",
-              "Ni l’un ni l’autre",
-              "Des décomposeurs seuls",
-              "L’écosystème naturel"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L’analyse du tableau donne la nette inférieure pour l’écosystème naturel, donc supérieure pour l’agrosystème."
+            "explanation": "Vrai : en revanche, la productivité primaire brute la plus élevée est celle de l’écosystème naturel."
           }
         },
         {
@@ -760,16 +740,15 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p03_q1",
-          "type": "mcq",
-          "prompt": "La productivité est :",
+          "type": "fill_words",
+          "prompt": "La productivité est la ___ de production de la biomasse végétale.",
           "options": [
-            "La biomasse totale sans référence au temps",
-            "Le nombre de consommateurs",
-            "La vitesse de production de la biomasse végétale",
-            "L’énergie solaire reçue"
+            "vitesse",
+            "couleur",
+            "durée"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L’interprétation de la partie III donne cette définition."
+          "correctAnswerIndex": 0,
+          "explanation": "La productivité exprime une quantité de biomasse produite par unité de temps (et de surface) : c’est une vitesse de production."
         },
         {
           "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p03_q2",
@@ -786,16 +765,15 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
         },
         {
           "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p03_q3",
-          "type": "mcq",
-          "prompt": "La production primaire nette est la matière mise à la disposition des :",
+          "type": "fill_words",
+          "prompt": "La production primaire nette est mise à la disposition des consommateurs de ___ ordre, les herbivores.",
           "options": [
-            "Machines agricoles",
-            "Producteurs eux-mêmes uniquement",
-            "Décomposeurs seulement",
-            "Consommateurs de premier ordre, les herbivores"
+            "premier",
+            "deuxième",
+            "troisième"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La production primaire nette est ce qui reste, après la respiration des végétaux, pour les herbivores."
+          "correctAnswerIndex": 0,
+          "explanation": "La production primaire nette, ce qui reste après la respiration des végétaux, sert de nourriture aux herbivores, consommateurs de premier ordre."
         },
         {
           "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p03_q4",
@@ -812,16 +790,14 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
         },
         {
           "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p03_q5",
-          "type": "mcq",
-          "prompt": "La productivité primaire nette la plus élevée est celle de :",
+          "type": "true_false",
+          "prompt": "La productivité primaire nette de l’agrosystème est plus élevée que celle de l’écosystème naturel.",
           "options": [
-            "L’agrosystème",
-            "Ni l’un ni l’autre",
-            "Des décomposeurs seuls",
-            "L’écosystème naturel"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L’analyse du tableau donne la nette inférieure pour l’écosystème naturel, donc supérieure pour l’agrosystème."
+          "explanation": "Vrai : en revanche, la productivité primaire brute la plus élevée est celle de l’écosystème naturel."
         },
         {
           "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p03_q6",
@@ -901,16 +877,15 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
           "paragraphText": "• Rendement théorique : rapport en pourcentage entre l’énergie produite et l’énergie solaire reçue.\nC’est la première formule donnée dans la partie III.",
           "exercise": {
             "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p04_q1",
-            "type": "mcq",
-            "prompt": "Le rendement théorique compare l’énergie produite à :",
+            "type": "fill_words",
+            "prompt": "Le rendement théorique compare l’énergie produite à l’énergie ___ reçue.",
             "options": [
-              "L’énergie ingérée",
-              "L’énergie solaire reçue",
-              "La biomasse des décomposeurs",
-              "L’énergie des herbivores"
+              "solaire",
+              "ingérée",
+              "exportée"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le rendement théorique a l’énergie solaire reçue au dénominateur."
+            "correctAnswerIndex": 0,
+            "explanation": "Le rendement théorique rapporte l’énergie produite à l’énergie solaire reçue ; le rendement réel la rapporte à l’énergie ingérée."
           }
         },
         {
@@ -985,16 +960,14 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
           "paragraphText": "Piège : une récolte exportée nulle ne signifie pas une production nulle.\nLa production primaire de l’écosystème naturel est utilisée en interne par les êtres vivants, à travers le cycle de la matière fermé.",
           "exercise": {
             "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p04_q5",
-            "type": "mcq",
-            "prompt": "La récolte exportée nulle de l’écosystème naturel s’explique car :",
+            "type": "true_false",
+            "prompt": "La récolte exportée d’un écosystème naturel est très importante.",
             "options": [
-              "Tout est exporté en secret",
-              "Il reçoit des engrais",
-              "Il ne produit rien",
-              "Sa production est utilisée en interne, cycle de la matière fermé"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Rien n’est exporté : la production de l’écosystème naturel est utilisée sur place, le cycle de la matière est fermé."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle est nulle, car sa production est utilisée sur place ; son cycle de la matière est fermé."
           }
         },
         {
@@ -1006,16 +979,15 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
           "paragraphText": "Exemple de déduction : malgré ses apports coûteux, l’agrosystème produit une biomasse importante et exportable en récolte.\nC’est donc un écosystème productif.",
           "exercise": {
             "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p04_q6",
-            "type": "mcq",
-            "prompt": "Un agrosystème reçoit engrais, semences et irrigation, et produit une biomasse importante exportée en récolte. Son intérêt est d’être un écosystème :",
+            "type": "fill_words",
+            "prompt": "Un agrosystème qui reçoit engrais, semences et irrigation, et produit une biomasse importante exportée en récolte, est un écosystème ___.",
             "options": [
-              "Sans aucun apport",
-              "Productif",
-              "Improductif",
-              "Naturel sans intervention"
+              "productif",
+              "improductif",
+              "naturel"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Grâce aux apports extérieurs, l’agrosystème fournit une récolte importante : il est productif."
+            "correctAnswerIndex": 0,
+            "explanation": "Grâce aux apports de l’Homme, l’agrosystème produit beaucoup de biomasse, exportée en récolte : c’est un écosystème productif."
           }
         },
         {
@@ -1054,16 +1026,15 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p04_q1",
-          "type": "mcq",
-          "prompt": "Le rendement théorique compare l’énergie produite à :",
+          "type": "fill_words",
+          "prompt": "Le rendement théorique compare l’énergie produite à l’énergie ___ reçue.",
           "options": [
-            "L’énergie ingérée",
-            "L’énergie solaire reçue",
-            "La biomasse des décomposeurs",
-            "L’énergie des herbivores"
+            "solaire",
+            "ingérée",
+            "exportée"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le rendement théorique a l’énergie solaire reçue au dénominateur."
+          "correctAnswerIndex": 0,
+          "explanation": "Le rendement théorique rapporte l’énergie produite à l’énergie solaire reçue ; le rendement réel la rapporte à l’énergie ingérée."
         },
         {
           "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p04_q2",
@@ -1106,29 +1077,26 @@ export const SVT_1ERE_C_L09_ECOSYSTEME: CurriculumChapter = {
         },
         {
           "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p04_q5",
-          "type": "mcq",
-          "prompt": "La récolte exportée nulle de l’écosystème naturel s’explique car :",
+          "type": "true_false",
+          "prompt": "La récolte exportée d’un écosystème naturel est très importante.",
           "options": [
-            "Tout est exporté en secret",
-            "Il reçoit des engrais",
-            "Il ne produit rien",
-            "Sa production est utilisée en interne, cycle de la matière fermé"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Rien n’est exporté : la production de l’écosystème naturel est utilisée sur place, le cycle de la matière est fermé."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle est nulle, car sa production est utilisée sur place ; son cycle de la matière est fermé."
         },
         {
           "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p04_q6",
-          "type": "mcq",
-          "prompt": "Un agrosystème reçoit engrais, semences et irrigation, et produit une biomasse importante exportée en récolte. Son intérêt est d’être un écosystème :",
+          "type": "fill_words",
+          "prompt": "Un agrosystème qui reçoit engrais, semences et irrigation, et produit une biomasse importante exportée en récolte, est un écosystème ___.",
           "options": [
-            "Sans aucun apport",
-            "Productif",
-            "Improductif",
-            "Naturel sans intervention"
+            "productif",
+            "improductif",
+            "naturel"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Grâce aux apports extérieurs, l’agrosystème fournit une récolte importante : il est productif."
+          "correctAnswerIndex": 0,
+          "explanation": "Grâce aux apports de l’Homme, l’agrosystème produit beaucoup de biomasse, exportée en récolte : c’est un écosystème productif."
         },
         {
           "id": "premiere_c_svt_l09_ecosysteme_naturel_agrosysteme_p04_relier",

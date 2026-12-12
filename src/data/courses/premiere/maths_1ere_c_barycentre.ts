@@ -72,16 +72,11 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
           "paragraphText": "• Propriété : $A$ et $B$ étant deux points du plan, et $a$ et $b$ deux réels tels que $a + b \\neq 0$, il existe un point $G$ et un seul tel que $a\\overrightarrow{GA} + b\\overrightarrow{GB} = \\vec{0}$.\nCe point $G$ est le barycentre des points pondérés $(A, a)$ et $(B, b)$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l02_barycentre_p01_q2",
-            "type": "mcq",
-            "prompt": "Quelle condition sur $a$ et $b$ garantit l'existence du barycentre de $(A, a)$ et $(B, b)$ ?",
-            "options": [
-              "$a = b$",
-              "$a \\times b \\neq 0$",
-              "$a + b \\neq 0$",
-              "$a - b \\neq 0$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "La condition d'existence et d'unicité est $a + b \\neq 0$."
+            "type": "fill_words",
+            "prompt": "Le barycentre de $(A, a)$ et $(B, b)$ existe si et seulement si ___.",
+            "options": ["$a + b \\neq 0$","$a = b$","$a - b \\neq 0$"],
+            "correctAnswerIndex": 0,
+            "explanation": "On divise par la somme des coefficients : elle ne doit pas être nulle."
           }
         },
         {
@@ -114,16 +109,11 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
           "paragraphText": "• Conséquence : $\\overrightarrow{AG} = \\frac{b}{a + b}\\overrightarrow{AB}$.\nExemple de la leçon : pour $G = \\mathrm{bar}\\{(A, 2) ; (B, -3)\\}$, on a $\\overrightarrow{AG} = \\frac{-3}{2 + (-3)}\\overrightarrow{AB} = 3\\overrightarrow{AB}$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l02_barycentre_p01_q4",
-            "type": "mcq",
-            "prompt": "Pour $G = \\mathrm{bar}\\{(A, 3) ; (B, 2)\\}$, que vaut $\\overrightarrow{AG}$ ?",
-            "options": [
-              "$\\frac{3}{5}\\overrightarrow{AB}$",
-              "$\\frac{2}{5}\\overrightarrow{AB}$",
-              "$\\frac{5}{2}\\overrightarrow{AB}$",
-              "$\\frac{2}{3}\\overrightarrow{AB}$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "On applique la conséquence : $\\overrightarrow{AG} = \\frac{b}{a + b}\\overrightarrow{AB} = \\frac{2}{5}\\overrightarrow{AB}$."
+            "type": "fill_words",
+            "prompt": "Pour $G = \\mathrm{bar}\\{(A, 3) ; (B, 2)\\}$, on a $\\overrightarrow{AG} =$ ___.",
+            "options": ["$\\frac{2}{5}\\overrightarrow{AB}$","$\\frac{3}{5}\\overrightarrow{AB}$","$\\frac{2}{3}\\overrightarrow{AB}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\overrightarrow{AG} = \\frac{b}{a + b}\\overrightarrow{AB} = \\frac{2}{5}\\overrightarrow{AB}$."
           }
         },
         {
@@ -135,16 +125,11 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
           "paragraphText": "• Piège : si $a + b = 0$, il n'existe pas de barycentre des points pondérés $(A, a)$ et $(B, b)$.\nPar exemple, le système $(A, 2)$ et $(B, -2)$ n'a pas de barycentre, car $2 + (-2) = 0$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l02_barycentre_p01_q5",
-            "type": "mcq",
-            "prompt": "Le système de points pondérés $(A, 2)$ et $(B, -2)$ admet-il un barycentre ?",
-            "options": [
-              "Oui, le milieu de $[AB]$",
-              "Oui, le point $A$",
-              "Non, car la somme des coefficients est nulle",
-              "Oui, le point $B$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "La somme des coefficients vaut $0$ : la condition $a + b \\neq 0$ n'est pas remplie, donc pas de barycentre."
+            "type": "true_false",
+            "prompt": "Le système de points pondérés $(A, 2)$ et $(B, -2)$ n’admet pas de barycentre.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : la somme des coefficients est $2 - 2 = 0$."
           }
         },
         {
@@ -217,16 +202,11 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_geometrie_l02_barycentre_p01_q2",
-          "type": "mcq",
-          "prompt": "Quelle condition sur $a$ et $b$ garantit l'existence du barycentre de $(A, a)$ et $(B, b)$ ?",
-          "options": [
-            "$a = b$",
-            "$a \\times b \\neq 0$",
-            "$a + b \\neq 0$",
-            "$a - b \\neq 0$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "La condition d'existence et d'unicité est $a + b \\neq 0$."
+          "type": "fill_words",
+          "prompt": "Le barycentre de $(A, a)$ et $(B, b)$ existe si et seulement si ___.",
+          "options": ["$a + b \\neq 0$","$a = b$","$a - b \\neq 0$"],
+          "correctAnswerIndex": 0,
+          "explanation": "On divise par la somme des coefficients : elle ne doit pas être nulle."
         },
         {
           "id": "premiere_c_maths_geometrie_l02_barycentre_p01_q3",
@@ -243,29 +223,19 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_geometrie_l02_barycentre_p01_q4",
-          "type": "mcq",
-          "prompt": "Pour $G = \\mathrm{bar}\\{(A, 3) ; (B, 2)\\}$, que vaut $\\overrightarrow{AG}$ ?",
-          "options": [
-            "$\\frac{3}{5}\\overrightarrow{AB}$",
-            "$\\frac{2}{5}\\overrightarrow{AB}$",
-            "$\\frac{5}{2}\\overrightarrow{AB}$",
-            "$\\frac{2}{3}\\overrightarrow{AB}$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "On applique la conséquence : $\\overrightarrow{AG} = \\frac{b}{a + b}\\overrightarrow{AB} = \\frac{2}{5}\\overrightarrow{AB}$."
+          "type": "fill_words",
+          "prompt": "Pour $G = \\mathrm{bar}\\{(A, 3) ; (B, 2)\\}$, on a $\\overrightarrow{AG} =$ ___.",
+          "options": ["$\\frac{2}{5}\\overrightarrow{AB}$","$\\frac{3}{5}\\overrightarrow{AB}$","$\\frac{2}{3}\\overrightarrow{AB}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\overrightarrow{AG} = \\frac{b}{a + b}\\overrightarrow{AB} = \\frac{2}{5}\\overrightarrow{AB}$."
         },
         {
           "id": "premiere_c_maths_geometrie_l02_barycentre_p01_q5",
-          "type": "mcq",
-          "prompt": "Le système de points pondérés $(A, 2)$ et $(B, -2)$ admet-il un barycentre ?",
-          "options": [
-            "Oui, le milieu de $[AB]$",
-            "Oui, le point $A$",
-            "Non, car la somme des coefficients est nulle",
-            "Oui, le point $B$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "La somme des coefficients vaut $0$ : la condition $a + b \\neq 0$ n'est pas remplie, donc pas de barycentre."
+          "type": "true_false",
+          "prompt": "Le système de points pondérés $(A, 2)$ et $(B, -2)$ n’admet pas de barycentre.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : la somme des coefficients est $2 - 2 = 0$."
         },
         {
           "id": "premiere_c_maths_geometrie_l02_barycentre_p01_q6",
@@ -360,16 +330,11 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
           "paragraphText": "• Définition : le barycentre des points pondérés $(A, \\alpha)$ et $(B, \\alpha)$, où $\\alpha \\neq 0$, est appelé l'isobarycentre des points $A$ et $B$.\nC'est le milieu du segment $[AB]$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l02_barycentre_p02_q2",
-            "type": "mcq",
-            "prompt": "L'isobarycentre des points $A$ et $B$ est :",
-            "options": [
-              "Le point $A$",
-              "Le milieu du segment $[AB]$",
-              "Un point extérieur à $(AB)$",
-              "Le point $B$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Deux coefficients égaux donnent le milieu du segment $[AB]$."
+            "type": "fill_words",
+            "prompt": "L’isobarycentre des points $A$ et $B$ est ___ du segment $[AB]$.",
+            "options": ["le milieu","une extrémité","le tiers"],
+            "correctAnswerIndex": 0,
+            "explanation": "Mêmes coefficients : $G$ est à égale distance de $A$ et de $B$."
           }
         },
         {
@@ -402,16 +367,11 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
           "paragraphText": "• Méthode : on repère le facteur $k$ qui fait passer d'un ancien coefficient au nouveau, puis on l'applique à l'autre coefficient.\nExemple : pour passer de $(B, 7)$ à $(B, 21)$, $21 = 3 \\times 7$ donne $k = 3$, appliqué ensuite au coefficient de $A$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l02_barycentre_p02_q4",
-            "type": "mcq",
-            "prompt": "On donne $G = \\mathrm{bar}\\{(A, 2) ; (B, 7)\\}$. Quel coefficient faut-il affecter à $A$ pour écrire $G$ avec le coefficient $21$ pour $B$ ?",
-            "options": [
-              "$14$",
-              "$6$",
-              "$21$",
-              "$42$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le coefficient de $B$ est multiplié par $3$ (de $7$ à $21$), donc celui de $A$ passe de $2$ à $2 \\times 3 = 6$."
+            "type": "fill_words",
+            "prompt": "$G = \\mathrm{bar}\\{(A, 2) ; (B, 7)\\}$ : pour écrire $G$ avec le coefficient $21$ pour $B$, on affecte ___ à $A$.",
+            "options": ["$6$","$14$","$21$"],
+            "correctAnswerIndex": 0,
+            "explanation": "On multiplie les deux coefficients par $3$ : $2 \\times 3 = 6$ et $7 \\times 3 = 21$."
           }
         },
         {
@@ -423,16 +383,11 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
           "paragraphText": "• Piège : l'homogénéité exige un facteur $k$ non nul, appliqué aux deux coefficients à la fois.\nMultiplier un seul des deux coefficients, ou multiplier par $0$, change le point ou détruit le système.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l02_barycentre_p02_q5",
-            "type": "mcq",
-            "prompt": "Laquelle de ces transformations conserve le barycentre de $(A, 2)$ et $(B, 7)$ ?",
-            "options": [
-              "Multiplier le coefficient de $A$ par $3$ seulement",
-              "Multiplier les deux coefficients par $0$",
-              "Multiplier les deux coefficients par $3$",
-              "Ajouter $3$ aux deux coefficients"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Seule la multiplication des deux coefficients par un même nombre non nul conserve le barycentre."
+            "type": "true_false",
+            "prompt": "Ajouter $3$ aux deux coefficients conserve le barycentre de $(A, 2)$ et $(B, 7)$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : seule la multiplication des coefficients par un même réel non nul conserve le barycentre (homogénéité)."
           }
         },
         {
@@ -505,16 +460,11 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_geometrie_l02_barycentre_p02_q2",
-          "type": "mcq",
-          "prompt": "L'isobarycentre des points $A$ et $B$ est :",
-          "options": [
-            "Le point $A$",
-            "Le milieu du segment $[AB]$",
-            "Un point extérieur à $(AB)$",
-            "Le point $B$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Deux coefficients égaux donnent le milieu du segment $[AB]$."
+          "type": "fill_words",
+          "prompt": "L’isobarycentre des points $A$ et $B$ est ___ du segment $[AB]$.",
+          "options": ["le milieu","une extrémité","le tiers"],
+          "correctAnswerIndex": 0,
+          "explanation": "Mêmes coefficients : $G$ est à égale distance de $A$ et de $B$."
         },
         {
           "id": "premiere_c_maths_geometrie_l02_barycentre_p02_q3",
@@ -531,29 +481,19 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_geometrie_l02_barycentre_p02_q4",
-          "type": "mcq",
-          "prompt": "On donne $G = \\mathrm{bar}\\{(A, 2) ; (B, 7)\\}$. Quel coefficient faut-il affecter à $A$ pour écrire $G$ avec le coefficient $21$ pour $B$ ?",
-          "options": [
-            "$14$",
-            "$6$",
-            "$21$",
-            "$42$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le coefficient de $B$ est multiplié par $3$ (de $7$ à $21$), donc celui de $A$ passe de $2$ à $2 \\times 3 = 6$."
+          "type": "fill_words",
+          "prompt": "$G = \\mathrm{bar}\\{(A, 2) ; (B, 7)\\}$ : pour écrire $G$ avec le coefficient $21$ pour $B$, on affecte ___ à $A$.",
+          "options": ["$6$","$14$","$21$"],
+          "correctAnswerIndex": 0,
+          "explanation": "On multiplie les deux coefficients par $3$ : $2 \\times 3 = 6$ et $7 \\times 3 = 21$."
         },
         {
           "id": "premiere_c_maths_geometrie_l02_barycentre_p02_q5",
-          "type": "mcq",
-          "prompt": "Laquelle de ces transformations conserve le barycentre de $(A, 2)$ et $(B, 7)$ ?",
-          "options": [
-            "Multiplier le coefficient de $A$ par $3$ seulement",
-            "Multiplier les deux coefficients par $0$",
-            "Multiplier les deux coefficients par $3$",
-            "Ajouter $3$ aux deux coefficients"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Seule la multiplication des deux coefficients par un même nombre non nul conserve le barycentre."
+          "type": "true_false",
+          "prompt": "Ajouter $3$ aux deux coefficients conserve le barycentre de $(A, 2)$ et $(B, 7)$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : seule la multiplication des coefficients par un même réel non nul conserve le barycentre (homogénéité)."
         },
         {
           "id": "premiere_c_maths_geometrie_l02_barycentre_p02_q6",
@@ -631,16 +571,11 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
           "paragraphText": "• Propriété : si $G$ est le barycentre de $(A, a)$ et $(B, b)$ avec $a + b \\neq 0$, alors pour tout point $M$ du plan, $a\\overrightarrow{MA} + b\\overrightarrow{MB} = (a + b)\\overrightarrow{MG}$.\nToute la somme se ramène au seul vecteur $\\overrightarrow{MG}$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l02_barycentre_p03_q1",
-            "type": "mcq",
-            "prompt": "Si $G$ est le barycentre de $(A, a)$ et $(B, b)$, alors $a\\overrightarrow{MA} + b\\overrightarrow{MB}$ est égal à :",
-            "options": [
-              "$(a - b)\\overrightarrow{MG}$",
-              "$(a + b)\\overrightarrow{MG}$",
-              "$\\overrightarrow{AB}$",
-              "$\\vec{0}$ pour tout $M$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le coefficient de la réduction est la somme $a + b$ des coefficients."
+            "type": "fill_words",
+            "prompt": "Si $G = \\mathrm{bar}\\{(A, a) ; (B, b)\\}$, alors pour tout point $M$, $a\\overrightarrow{MA} + b\\overrightarrow{MB} =$ ___.",
+            "options": ["$(a + b)\\overrightarrow{MG}$","$(a - b)\\overrightarrow{MG}$","$\\overrightarrow{AB}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "C’est la réduction de la somme vectorielle, obtenue avec Chasles en passant par $G$."
           }
         },
         {
@@ -694,16 +629,11 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
           "paragraphText": "• Méthode : l'abscisse de $G$ est la moyenne pondérée des abscisses, $x_G = \\frac{a x_A + b x_B}{a + b}$.\nExemple : $A(1 ; 2)$, $B(-1 ; 3)$ et les coefficients $-1$ et $2$ donnent $x_G = -3$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l02_barycentre_p03_q4",
-            "type": "mcq",
-            "prompt": "Pour $A(1 ; 2)$, $B(-1 ; 3)$ et le système $\\{(A, -1) ; (B, 2)\\}$, l'abscisse du barycentre est :",
-            "options": [
-              "$3$",
-              "$-1$",
-              "$1$",
-              "$-3$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "On calcule $\\frac{-1 \\times 1 + 2 \\times (-1)}{-1 + 2} = \\frac{-3}{1} = -3$."
+            "type": "fill_words",
+            "prompt": "Pour $A(1 ; 2)$, $B(-1 ; 3)$ et le système $\\{(A, -1) ; (B, 2)\\}$, l’abscisse du barycentre est ___.",
+            "options": ["$-3$","$3$","$-1$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$x_G = \\frac{-1 \\times 1 + 2 \\times (-1)}{-1 + 2} = \\frac{-3}{1} = -3$."
           }
         },
         {
@@ -736,16 +666,11 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
           "paragraphText": "• Piège : les coordonnées du barycentre sont des moyennes pondérées ; il faut diviser par la somme des coefficients.\nOublier cette division donne un point différent dès que la somme n'est pas égale à $1$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l02_barycentre_p03_q6",
-            "type": "mcq",
-            "prompt": "Pour calculer $x_G$, par quoi divise-t-on $a x_A + b x_B$ ?",
-            "options": [
-              "Par $a \\times b$",
-              "Par $a + b$",
-              "Par $a - b$",
-              "Par $2$ dans tous les cas"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "La formule divise par la somme des coefficients $a + b$."
+            "type": "true_false",
+            "prompt": "Pour calculer $x_G$, on divise $a x_A + b x_B$ par $a + b$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $x_G = \\frac{a x_A + b x_B}{a + b}$."
           }
         },
         {
@@ -784,16 +709,11 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_maths_geometrie_l02_barycentre_p03_q1",
-          "type": "mcq",
-          "prompt": "Si $G$ est le barycentre de $(A, a)$ et $(B, b)$, alors $a\\overrightarrow{MA} + b\\overrightarrow{MB}$ est égal à :",
-          "options": [
-            "$(a - b)\\overrightarrow{MG}$",
-            "$(a + b)\\overrightarrow{MG}$",
-            "$\\overrightarrow{AB}$",
-            "$\\vec{0}$ pour tout $M$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le coefficient de la réduction est la somme $a + b$ des coefficients."
+          "type": "fill_words",
+          "prompt": "Si $G = \\mathrm{bar}\\{(A, a) ; (B, b)\\}$, alors pour tout point $M$, $a\\overrightarrow{MA} + b\\overrightarrow{MB} =$ ___.",
+          "options": ["$(a + b)\\overrightarrow{MG}$","$(a - b)\\overrightarrow{MG}$","$\\overrightarrow{AB}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "C’est la réduction de la somme vectorielle, obtenue avec Chasles en passant par $G$."
         },
         {
           "id": "premiere_c_maths_geometrie_l02_barycentre_p03_q2",
@@ -823,16 +743,11 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_geometrie_l02_barycentre_p03_q4",
-          "type": "mcq",
-          "prompt": "Pour $A(1 ; 2)$, $B(-1 ; 3)$ et le système $\\{(A, -1) ; (B, 2)\\}$, l'abscisse du barycentre est :",
-          "options": [
-            "$3$",
-            "$-1$",
-            "$1$",
-            "$-3$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "On calcule $\\frac{-1 \\times 1 + 2 \\times (-1)}{-1 + 2} = \\frac{-3}{1} = -3$."
+          "type": "fill_words",
+          "prompt": "Pour $A(1 ; 2)$, $B(-1 ; 3)$ et le système $\\{(A, -1) ; (B, 2)\\}$, l’abscisse du barycentre est ___.",
+          "options": ["$-3$","$3$","$-1$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$x_G = \\frac{-1 \\times 1 + 2 \\times (-1)}{-1 + 2} = \\frac{-3}{1} = -3$."
         },
         {
           "id": "premiere_c_maths_geometrie_l02_barycentre_p03_q5",
@@ -849,16 +764,11 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_geometrie_l02_barycentre_p03_q6",
-          "type": "mcq",
-          "prompt": "Pour calculer $x_G$, par quoi divise-t-on $a x_A + b x_B$ ?",
-          "options": [
-            "Par $a \\times b$",
-            "Par $a + b$",
-            "Par $a - b$",
-            "Par $2$ dans tous les cas"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "La formule divise par la somme des coefficients $a + b$."
+          "type": "true_false",
+          "prompt": "Pour calculer $x_G$, on divise $a x_A + b x_B$ par $a + b$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $x_G = \\frac{a x_A + b x_B}{a + b}$."
         },
         {
           "id": "premiere_c_maths_geometrie_l02_barycentre_p03_relier",
@@ -919,16 +829,11 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
           "paragraphText": "• Définition : si $a + b + c \\neq 0$, il existe un unique point $G$ tel que $a\\overrightarrow{GA} + b\\overrightarrow{GB} + c\\overrightarrow{GC} = \\vec{0}$.\nCe point est le barycentre des points pondérés $(A, a)$, $(B, b)$ et $(C, c)$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l02_barycentre_p04_q1",
-            "type": "mcq",
-            "prompt": "Quelle condition assure l'existence du barycentre de trois points pondérés $(A, a)$, $(B, b)$, $(C, c)$ ?",
-            "options": [
-              "$a + b + c \\neq 0$",
-              "$a = b = c$",
-              "$a \\times b \\times c \\neq 0$",
-              "$a + b \\neq 0$ seulement"
-            ],
+            "type": "fill_words",
+            "prompt": "Le barycentre de $(A, a)$, $(B, b)$ et $(C, c)$ existe si et seulement si ___.",
+            "options": ["$a + b + c \\neq 0$","$a = b = c$","$a + b \\neq 0$"],
             "correctAnswerIndex": 0,
-            "explanation": "La condition porte sur la somme des trois coefficients : $a + b + c \\neq 0$."
+            "explanation": "Comme pour deux points, la somme de tous les coefficients ne doit pas être nulle."
           }
         },
         {
@@ -1003,16 +908,11 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
           "paragraphText": "• Définition : le barycentre des points pondérés $(A, \\alpha)$, $(B, \\alpha)$ et $(C, \\alpha)$, où $\\alpha \\neq 0$, est l'isobarycentre des trois points $A$, $B$ et $C$.\nRemarque de la leçon : pour trois points non alignés, c'est le centre de gravité du triangle $ABC$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l02_barycentre_p04_q5",
-            "type": "mcq",
-            "prompt": "L'isobarycentre de trois points non alignés $A$, $B$ et $C$ est :",
-            "options": [
-              "Le milieu de $[BC]$",
-              "Le centre de gravité du triangle $ABC$",
-              "Le point $A$",
-              "Un point de la droite $(BC)$"
-            ],
+            "type": "true_false",
+            "prompt": "L’isobarycentre de trois points non alignés $A$, $B$ et $C$ est le milieu de $[BC]$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la remarque de la leçon : l'isobarycentre est le centre de gravité du triangle."
+            "explanation": "Faux : c’est le centre de gravité du triangle $ABC$."
           }
         },
         {
@@ -1024,16 +924,11 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
           "paragraphText": "• Piège : $\\overrightarrow{AG}$ et $\\overrightarrow{GA}$ sont opposés, de même que $\\overrightarrow{BG}$ et $\\overrightarrow{GB}$.\nOublier ce changement de signe fausse tous les coefficients lus dans une égalité vectorielle.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l02_barycentre_p04_q6",
-            "type": "mcq",
-            "prompt": "Le vecteur $\\overrightarrow{AG}$ est égal à :",
-            "options": [
-              "$\\overrightarrow{GA}$",
-              "$-\\overrightarrow{GA}$",
-              "$2\\overrightarrow{GA}$",
-              "$\\vec{0}$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Deux vecteurs de même support, de même longueur et de sens contraires sont opposés : $\\overrightarrow{AG} = -\\overrightarrow{GA}$."
+            "type": "fill_words",
+            "prompt": "Le vecteur $\\overrightarrow{AG}$ est égal à ___.",
+            "options": ["$-\\overrightarrow{GA}$","$\\overrightarrow{GA}$","$2\\overrightarrow{GA}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Inverser l’origine et l’extrémité donne le vecteur opposé."
           }
         },
         {
@@ -1072,16 +967,11 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_maths_geometrie_l02_barycentre_p04_q1",
-          "type": "mcq",
-          "prompt": "Quelle condition assure l'existence du barycentre de trois points pondérés $(A, a)$, $(B, b)$, $(C, c)$ ?",
-          "options": [
-            "$a + b + c \\neq 0$",
-            "$a = b = c$",
-            "$a \\times b \\times c \\neq 0$",
-            "$a + b \\neq 0$ seulement"
-          ],
+          "type": "fill_words",
+          "prompt": "Le barycentre de $(A, a)$, $(B, b)$ et $(C, c)$ existe si et seulement si ___.",
+          "options": ["$a + b + c \\neq 0$","$a = b = c$","$a + b \\neq 0$"],
           "correctAnswerIndex": 0,
-          "explanation": "La condition porte sur la somme des trois coefficients : $a + b + c \\neq 0$."
+          "explanation": "Comme pour deux points, la somme de tous les coefficients ne doit pas être nulle."
         },
         {
           "id": "premiere_c_maths_geometrie_l02_barycentre_p04_q2",
@@ -1124,29 +1014,19 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_geometrie_l02_barycentre_p04_q5",
-          "type": "mcq",
-          "prompt": "L'isobarycentre de trois points non alignés $A$, $B$ et $C$ est :",
-          "options": [
-            "Le milieu de $[BC]$",
-            "Le centre de gravité du triangle $ABC$",
-            "Le point $A$",
-            "Un point de la droite $(BC)$"
-          ],
+          "type": "true_false",
+          "prompt": "L’isobarycentre de trois points non alignés $A$, $B$ et $C$ est le milieu de $[BC]$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la remarque de la leçon : l'isobarycentre est le centre de gravité du triangle."
+          "explanation": "Faux : c’est le centre de gravité du triangle $ABC$."
         },
         {
           "id": "premiere_c_maths_geometrie_l02_barycentre_p04_q6",
-          "type": "mcq",
-          "prompt": "Le vecteur $\\overrightarrow{AG}$ est égal à :",
-          "options": [
-            "$\\overrightarrow{GA}$",
-            "$-\\overrightarrow{GA}$",
-            "$2\\overrightarrow{GA}$",
-            "$\\vec{0}$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Deux vecteurs de même support, de même longueur et de sens contraires sont opposés : $\\overrightarrow{AG} = -\\overrightarrow{GA}$."
+          "type": "fill_words",
+          "prompt": "Le vecteur $\\overrightarrow{AG}$ est égal à ___.",
+          "options": ["$-\\overrightarrow{GA}$","$\\overrightarrow{GA}$","$2\\overrightarrow{GA}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Inverser l’origine et l’extrémité donne le vecteur opposé."
         },
         {
           "id": "premiere_c_maths_geometrie_l02_barycentre_p04_relier",
@@ -1232,16 +1112,11 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
           "paragraphText": "• Méthode : chaque coordonnée de $G$ est la moyenne pondérée des coordonnées correspondantes des trois points.\nExemple : avec $A(1 ; 2)$, $B(-1 ; 3)$, $C(0 ; -2)$ et le système $\\{(A, -1) ; (B, 2) ; (C, 3)\\}$, la somme des coefficients est $4$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l02_barycentre_p05_q2",
-            "type": "mcq",
-            "prompt": "Avec $A(1 ; 2)$, $B(-1 ; 3)$ et $C(0 ; -2)$, l'abscisse du barycentre du système $\\{(A, -1) ; (B, 2) ; (C, 3)\\}$ est :",
-            "options": [
-              "$-3$",
-              "$\\frac{3}{4}$",
-              "$-\\frac{3}{4}$",
-              "$\\frac{1}{4}$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "On calcule $\\frac{-1 \\times 1 + 2 \\times (-1) + 3 \\times 0}{-1 + 2 + 3} = \\frac{-3}{4}$."
+            "type": "fill_words",
+            "prompt": "Avec $A(1 ; 2)$, $B(-1 ; 3)$, $C(0 ; -2)$, l’abscisse du barycentre de $\\{(A, -1) ; (B, 2) ; (C, 3)\\}$ est ___.",
+            "options": ["$-\\frac{3}{4}$","$\\frac{3}{4}$","$-3$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$x_G = \\frac{-1 - 2 + 0}{-1 + 2 + 3} = -\\frac{3}{4}$."
           }
         },
         {
@@ -1253,16 +1128,11 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
           "paragraphText": "• Définition : $H$, barycentre de deux des trois points pondérés, est appelé barycentre partiel de ces deux points.\nLe barycentre total s'obtient ensuite avec $H$ affecté de la somme des deux coefficients et le troisième point.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l02_barycentre_p05_q3",
-            "type": "mcq",
-            "prompt": "Dans le système $\\{(A, 1) ; (B, 2) ; (C, 3)\\}$, si $H = \\mathrm{bar}\\{(A, 1) ; (B, 2)\\}$, alors $G$ est le barycentre de :",
-            "options": [
-              "$(H, 2)$ et $(C, 3)$",
-              "$(H, 3)$ et $(C, 3)$",
-              "$(H, 1)$ et $(C, 3)$",
-              "$(H, 6)$ et $(C, 3)$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le coefficient de $H$ est la somme $1 + 2 = 3$ : $G = \\mathrm{bar}\\{(H, 3) ; (C, 3)\\}$, isobarycentre de $H$ et $C$."
+            "type": "fill_words",
+            "prompt": "Dans $\\{(A, 1) ; (B, 2) ; (C, 3)\\}$, avec $H = \\mathrm{bar}\\{(A, 1) ; (B, 2)\\}$, $G$ est le barycentre de $(C, 3)$ et de ___.",
+            "options": ["$(H, 3)$","$(H, 2)$","$(H, 6)$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Barycentre partiel : $H$ reçoit la somme des coefficients qu’il remplace, $1 + 2 = 3$."
           }
         },
         {
@@ -1295,16 +1165,11 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
           "paragraphText": "• Remarque de la leçon : lorsque $a + b + c = 0$, la somme $a\\overrightarrow{MA} + b\\overrightarrow{MB} + c\\overrightarrow{MC}$ est indépendante du point $M$.\nElle ne se réduit donc pas en un multiple de $\\overrightarrow{MG}$, qui n'existe pas dans ce cas.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l02_barycentre_p05_q5",
-            "type": "mcq",
-            "prompt": "Si $a + b + c = 0$, la somme pondérée des vecteurs d'origine $M$ est :",
-            "options": [
-              "Toujours nulle",
-              "Indépendante du point $M$",
-              "Égale à $\\overrightarrow{MG}$",
-              "Égale à $\\overrightarrow{AB}$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "La remarque de la leçon dit que cette somme ne dépend plus du point $M$ choisi."
+            "type": "true_false",
+            "prompt": "Si $a + b + c = 0$, la somme $a\\overrightarrow{MA} + b\\overrightarrow{MB} + c\\overrightarrow{MC}$ ne dépend pas du point $M$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : il n’y a pas de barycentre, et la somme est un vecteur constant."
           }
         },
         {
@@ -1377,29 +1242,19 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_geometrie_l02_barycentre_p05_q2",
-          "type": "mcq",
-          "prompt": "Avec $A(1 ; 2)$, $B(-1 ; 3)$ et $C(0 ; -2)$, l'abscisse du barycentre du système $\\{(A, -1) ; (B, 2) ; (C, 3)\\}$ est :",
-          "options": [
-            "$-3$",
-            "$\\frac{3}{4}$",
-            "$-\\frac{3}{4}$",
-            "$\\frac{1}{4}$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "On calcule $\\frac{-1 \\times 1 + 2 \\times (-1) + 3 \\times 0}{-1 + 2 + 3} = \\frac{-3}{4}$."
+          "type": "fill_words",
+          "prompt": "Avec $A(1 ; 2)$, $B(-1 ; 3)$, $C(0 ; -2)$, l’abscisse du barycentre de $\\{(A, -1) ; (B, 2) ; (C, 3)\\}$ est ___.",
+          "options": ["$-\\frac{3}{4}$","$\\frac{3}{4}$","$-3$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$x_G = \\frac{-1 - 2 + 0}{-1 + 2 + 3} = -\\frac{3}{4}$."
         },
         {
           "id": "premiere_c_maths_geometrie_l02_barycentre_p05_q3",
-          "type": "mcq",
-          "prompt": "Dans le système $\\{(A, 1) ; (B, 2) ; (C, 3)\\}$, si $H = \\mathrm{bar}\\{(A, 1) ; (B, 2)\\}$, alors $G$ est le barycentre de :",
-          "options": [
-            "$(H, 2)$ et $(C, 3)$",
-            "$(H, 3)$ et $(C, 3)$",
-            "$(H, 1)$ et $(C, 3)$",
-            "$(H, 6)$ et $(C, 3)$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le coefficient de $H$ est la somme $1 + 2 = 3$ : $G = \\mathrm{bar}\\{(H, 3) ; (C, 3)\\}$, isobarycentre de $H$ et $C$."
+          "type": "fill_words",
+          "prompt": "Dans $\\{(A, 1) ; (B, 2) ; (C, 3)\\}$, avec $H = \\mathrm{bar}\\{(A, 1) ; (B, 2)\\}$, $G$ est le barycentre de $(C, 3)$ et de ___.",
+          "options": ["$(H, 3)$","$(H, 2)$","$(H, 6)$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Barycentre partiel : $H$ reçoit la somme des coefficients qu’il remplace, $1 + 2 = 3$."
         },
         {
           "id": "premiere_c_maths_geometrie_l02_barycentre_p05_q4",
@@ -1416,16 +1271,11 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_geometrie_l02_barycentre_p05_q5",
-          "type": "mcq",
-          "prompt": "Si $a + b + c = 0$, la somme pondérée des vecteurs d'origine $M$ est :",
-          "options": [
-            "Toujours nulle",
-            "Indépendante du point $M$",
-            "Égale à $\\overrightarrow{MG}$",
-            "Égale à $\\overrightarrow{AB}$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "La remarque de la leçon dit que cette somme ne dépend plus du point $M$ choisi."
+          "type": "true_false",
+          "prompt": "Si $a + b + c = 0$, la somme $a\\overrightarrow{MA} + b\\overrightarrow{MB} + c\\overrightarrow{MC}$ ne dépend pas du point $M$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : il n’y a pas de barycentre, et la somme est un vecteur constant."
         },
         {
           "id": "premiere_c_maths_geometrie_l02_barycentre_p05_q6",
@@ -1562,16 +1412,11 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
           "paragraphText": "• Remarque de la leçon : l'isobarycentre des sommets d'un parallélogramme est le centre de ce parallélogramme.\nLes quatre sommets y ont des coefficients égaux.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l02_barycentre_p06_q4",
-            "type": "mcq",
-            "prompt": "L'isobarycentre des quatre sommets d'un parallélogramme est :",
-            "options": [
-              "Un des sommets",
-              "Le milieu d'un côté",
-              "Le centre du parallélogramme",
-              "Un point extérieur"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "C'est la remarque de la leçon sur les quatre points pondérés."
+            "type": "fill_words",
+            "prompt": "L’isobarycentre des quatre sommets d’un parallélogramme est ___.",
+            "options": ["son centre","un de ses sommets","le milieu d’un côté"],
+            "correctAnswerIndex": 0,
+            "explanation": "C’est le point d’intersection des diagonales, milieu de chacune d’elles."
           }
         },
         {
@@ -1583,16 +1428,11 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
           "paragraphText": "• Méthode : avant d'affirmer qu'un point est le barycentre lu dans une égalité, on additionne les quatre coefficients.\nSi la somme est non nulle, le point existe et l'égalité le caractérise.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l02_barycentre_p06_q5",
-            "type": "mcq",
-            "prompt": "Pour le système de coefficients $1$, $-1$, $4$ et $-2$, la somme des coefficients vaut :",
-            "options": [
-              "$0$",
-              "$2$",
-              "$-2$",
-              "$8$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "On calcule $1 - 1 + 4 - 2 = 2$, qui est non nul : le barycentre existe."
+            "type": "fill_words",
+            "prompt": "La somme des coefficients $1$, $-1$, $4$ et $-2$ vaut ___.",
+            "options": ["$2$","$0$","$8$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$1 - 1 + 4 - 2 = 2$ : le barycentre existe."
           }
         },
         {
@@ -1604,16 +1444,11 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
           "paragraphText": "• Piège : quatre coefficients peuvent être tous non nuls sans que le barycentre existe.\nSeule compte leur somme : si elle est nulle, il n'y a pas de barycentre.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l02_barycentre_p06_q6",
-            "type": "mcq",
-            "prompt": "Le système $(A, 1)$, $(B, 2)$, $(C, -1)$, $(D, -2)$ admet-il un barycentre ?",
-            "options": [
-              "Oui, car tous les coefficients sont non nuls",
-              "Oui, le centre du quadrilatère",
-              "Non, car la somme des coefficients est nulle",
-              "Oui, car il y a quatre points"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "La somme $1 + 2 - 1 - 2$ vaut $0$ : pas de barycentre."
+            "type": "true_false",
+            "prompt": "Le système $(A, 1)$, $(B, 2)$, $(C, -1)$, $(D, -2)$ admet un barycentre.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : $1 + 2 - 1 - 2 = 0$, la somme des coefficients est nulle."
           }
         },
         {
@@ -1691,42 +1526,27 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_geometrie_l02_barycentre_p06_q4",
-          "type": "mcq",
-          "prompt": "L'isobarycentre des quatre sommets d'un parallélogramme est :",
-          "options": [
-            "Un des sommets",
-            "Le milieu d'un côté",
-            "Le centre du parallélogramme",
-            "Un point extérieur"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "C'est la remarque de la leçon sur les quatre points pondérés."
+          "type": "fill_words",
+          "prompt": "L’isobarycentre des quatre sommets d’un parallélogramme est ___.",
+          "options": ["son centre","un de ses sommets","le milieu d’un côté"],
+          "correctAnswerIndex": 0,
+          "explanation": "C’est le point d’intersection des diagonales, milieu de chacune d’elles."
         },
         {
           "id": "premiere_c_maths_geometrie_l02_barycentre_p06_q5",
-          "type": "mcq",
-          "prompt": "Pour le système de coefficients $1$, $-1$, $4$ et $-2$, la somme des coefficients vaut :",
-          "options": [
-            "$0$",
-            "$2$",
-            "$-2$",
-            "$8$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "On calcule $1 - 1 + 4 - 2 = 2$, qui est non nul : le barycentre existe."
+          "type": "fill_words",
+          "prompt": "La somme des coefficients $1$, $-1$, $4$ et $-2$ vaut ___.",
+          "options": ["$2$","$0$","$8$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$1 - 1 + 4 - 2 = 2$ : le barycentre existe."
         },
         {
           "id": "premiere_c_maths_geometrie_l02_barycentre_p06_q6",
-          "type": "mcq",
-          "prompt": "Le système $(A, 1)$, $(B, 2)$, $(C, -1)$, $(D, -2)$ admet-il un barycentre ?",
-          "options": [
-            "Oui, car tous les coefficients sont non nuls",
-            "Oui, le centre du quadrilatère",
-            "Non, car la somme des coefficients est nulle",
-            "Oui, car il y a quatre points"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "La somme $1 + 2 - 1 - 2$ vaut $0$ : pas de barycentre."
+          "type": "true_false",
+          "prompt": "Le système $(A, 1)$, $(B, 2)$, $(C, -1)$, $(D, -2)$ admet un barycentre.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : $1 + 2 - 1 - 2 = 0$, la somme des coefficients est nulle."
         },
         {
           "id": "premiere_c_maths_geometrie_l02_barycentre_p06_relier",
@@ -1787,16 +1607,11 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
           "paragraphText": "• Définition : la ligne de niveau $k$ d'une application $f$ du plan dans $\\mathbb{R}$ est l'ensemble des points $M$ tels que $f(M) = k$.\n$k$ est un nombre réel fixé à l'avance.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l02_barycentre_p07_q1",
-            "type": "mcq",
-            "prompt": "La ligne de niveau $k$ de $f$ est l'ensemble des points $M$ tels que :",
-            "options": [
-              "$f(M) = 0$",
-              "$M = k$",
-              "$f(M) = k$",
-              "$f(k) = M$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Par définition, on cherche tous les points dont l'image par $f$ vaut exactement $k$."
+            "type": "fill_words",
+            "prompt": "La ligne de niveau $k$ de $f$ est l’ensemble des points $M$ tels que ___.",
+            "options": ["$f(M) = k$","$f(M) = 0$","$f(k) = M$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Ce sont les points où $f$ prend la valeur $k$."
           }
         },
         {
@@ -1808,16 +1623,11 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
           "paragraphText": "• Exemple de la leçon : si $f$ associe à $M$ la distance $OM$, la ligne de niveau $3$ regroupe les points à distance $3$ de $O$.\nC'est le cercle de centre $O$ et de rayon $3$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l02_barycentre_p07_q2",
-            "type": "mcq",
-            "prompt": "La ligne de niveau $3$ de l'application $M \\mapsto OM$ est :",
-            "options": [
-              "La droite passant par $O$",
-              "Le cercle de centre $O$ et de rayon $3$",
-              "Le point $O$",
-              "Le disque de rayon $3$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les points à distance fixe $3$ d'un point $O$ forment le cercle de centre $O$ et de rayon $3$."
+            "type": "true_false",
+            "prompt": "La ligne de niveau $3$ de l’application $M \\mapsto OM$ est le cercle de centre $O$ et de rayon $3$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : ce sont les points situés à la distance $3$ de $O$."
           }
         },
         {
@@ -1871,16 +1681,11 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
           "paragraphText": "• Propriété : pour $f(M) = \\frac{MA}{MB}$, la ligne de niveau $k$ est la médiatrice de $[AB]$ si $k = 1$.\nSi $k \\neq 1$, c'est un cercle de centre un barycentre $G$ associé.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l02_barycentre_p07_q5",
-            "type": "mcq",
-            "prompt": "Pour l'application $M \\mapsto \\frac{MA}{MB}$, la ligne de niveau $1$ est :",
-            "options": [
-              "Un cercle de centre $A$",
-              "La médiatrice du segment $[AB]$",
-              "La droite $(AB)$",
-              "Le point $B$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le cas $k = 1$ correspond à $MA = MB$ : c'est la médiatrice de $[AB]$."
+            "type": "fill_words",
+            "prompt": "Pour l’application $M \\mapsto \\frac{MA}{MB}$, la ligne de niveau $1$ est ___ du segment $[AB]$.",
+            "options": ["la médiatrice","le cercle de diamètre","la droite support"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\frac{MA}{MB} = 1$ signifie $MA = MB$ : $M$ est sur la médiatrice de $[AB]$."
           }
         },
         {
@@ -1940,29 +1745,19 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_maths_geometrie_l02_barycentre_p07_q1",
-          "type": "mcq",
-          "prompt": "La ligne de niveau $k$ de $f$ est l'ensemble des points $M$ tels que :",
-          "options": [
-            "$f(M) = 0$",
-            "$M = k$",
-            "$f(M) = k$",
-            "$f(k) = M$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Par définition, on cherche tous les points dont l'image par $f$ vaut exactement $k$."
+          "type": "fill_words",
+          "prompt": "La ligne de niveau $k$ de $f$ est l’ensemble des points $M$ tels que ___.",
+          "options": ["$f(M) = k$","$f(M) = 0$","$f(k) = M$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Ce sont les points où $f$ prend la valeur $k$."
         },
         {
           "id": "premiere_c_maths_geometrie_l02_barycentre_p07_q2",
-          "type": "mcq",
-          "prompt": "La ligne de niveau $3$ de l'application $M \\mapsto OM$ est :",
-          "options": [
-            "La droite passant par $O$",
-            "Le cercle de centre $O$ et de rayon $3$",
-            "Le point $O$",
-            "Le disque de rayon $3$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les points à distance fixe $3$ d'un point $O$ forment le cercle de centre $O$ et de rayon $3$."
+          "type": "true_false",
+          "prompt": "La ligne de niveau $3$ de l’application $M \\mapsto OM$ est le cercle de centre $O$ et de rayon $3$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : ce sont les points situés à la distance $3$ de $O$."
         },
         {
           "id": "premiere_c_maths_geometrie_l02_barycentre_p07_q3",
@@ -1992,16 +1787,11 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_geometrie_l02_barycentre_p07_q5",
-          "type": "mcq",
-          "prompt": "Pour l'application $M \\mapsto \\frac{MA}{MB}$, la ligne de niveau $1$ est :",
-          "options": [
-            "Un cercle de centre $A$",
-            "La médiatrice du segment $[AB]$",
-            "La droite $(AB)$",
-            "Le point $B$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le cas $k = 1$ correspond à $MA = MB$ : c'est la médiatrice de $[AB]$."
+          "type": "fill_words",
+          "prompt": "Pour l’application $M \\mapsto \\frac{MA}{MB}$, la ligne de niveau $1$ est ___ du segment $[AB]$.",
+          "options": ["la médiatrice","le cercle de diamètre","la droite support"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\frac{MA}{MB} = 1$ signifie $MA = MB$ : $M$ est sur la médiatrice de $[AB]$."
         },
         {
           "id": "premiere_c_maths_geometrie_l02_barycentre_p07_q6",

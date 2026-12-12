@@ -47,15 +47,14 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "paragraphText": "• Épreuve orale de français : évaluation en rapport avec l'étude de l'œuvre intégrale et le groupement de textes.\nCet exposé oral vise à évaluer l'aptitude du candidat à communiquer à l'oral et à vérifier son niveau de maîtrise de la lecture méthodique.",
           "exercise": {
             "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p01_q1",
-            "type": "mcq",
-            "prompt": "L'épreuve orale de français vise notamment à vérifier :",
+            "type": "fill_words",
+            "prompt": "L'épreuve orale de français vise notamment à vérifier le niveau de maîtrise de la lecture ___.",
             "options": [
-              "La vitesse d'écriture du candidat",
-              "Le niveau de maîtrise de la lecture méthodique",
-              "La mémoire des dates de l'histoire littéraire uniquement",
-              "La capacité à réciter un texte par cœur"
+              "méthodique",
+              "rapide",
+              "silencieuse"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "L'épreuve a deux visées : l'aptitude à communiquer à l'oral et la maîtrise de la lecture méthodique."
           }
         },
@@ -89,16 +88,14 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "paragraphText": "Les candidats libres retirent la liste des textes à la DRENETFP (ou DREN) où ils ont été inscrits.\nLe jour de l'épreuve, ils ne portent pas l'uniforme scolaire, mais ils sont priés de porter une tenue décente.",
           "exercise": {
             "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p01_q3",
-            "type": "mcq",
-            "prompt": "Pour un candidat libre, le jour de l'épreuve :",
+            "type": "true_false",
+            "prompt": "Pour un candidat libre, une tenue décente est demandée le jour de l'épreuve.",
             "options": [
-              "L'uniforme scolaire est exigé",
-              "Une tenue décente est demandée",
-              "Aucune tenue n'est précisée",
-              "Il retire sa liste dans la salle d'examen"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'uniforme est exigé pour les candidats officiels ; les candidats libres portent une tenue décente."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l'uniforme ne lui est pas exigé, mais une tenue décente est demandée."
           }
         },
         {
@@ -152,15 +149,14 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "paragraphText": "L'attitude fait partie des dispositions : le candidat adopte une attitude courtoise et respectueuse dès son entrée dans la salle.\nCette courtoisie vaut pour toute l'épreuve, exposé et entretien compris.",
           "exercise": {
             "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p01_q6",
-            "type": "mcq",
-            "prompt": "Quelle attitude le candidat doit-il adopter dans la salle ?",
+            "type": "fill_words",
+            "prompt": "Dans la salle d'examen, le candidat adopte une attitude courtoise et ___.",
             "options": [
-              "Une attitude indifférente",
-              "Une attitude courtoise et respectueuse",
-              "Une attitude familière avec l'examinateur",
-              "Le silence complet jusqu'à l'exposé"
+              "respectueuse",
+              "familière",
+              "indifférente"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon demande une attitude courtoise et respectueuse, dès la présentation des pièces."
           }
         },
@@ -200,15 +196,14 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p01_q1",
-          "type": "mcq",
-          "prompt": "L'épreuve orale de français vise notamment à vérifier :",
+          "type": "fill_words",
+          "prompt": "L'épreuve orale de français vise notamment à vérifier le niveau de maîtrise de la lecture ___.",
           "options": [
-            "La vitesse d'écriture du candidat",
-            "Le niveau de maîtrise de la lecture méthodique",
-            "La mémoire des dates de l'histoire littéraire uniquement",
-            "La capacité à réciter un texte par cœur"
+            "méthodique",
+            "rapide",
+            "silencieuse"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "L'épreuve a deux visées : l'aptitude à communiquer à l'oral et la maîtrise de la lecture méthodique."
         },
         {
@@ -226,16 +221,14 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p01_q3",
-          "type": "mcq",
-          "prompt": "Pour un candidat libre, le jour de l'épreuve :",
+          "type": "true_false",
+          "prompt": "Pour un candidat libre, une tenue décente est demandée le jour de l'épreuve.",
           "options": [
-            "L'uniforme scolaire est exigé",
-            "Une tenue décente est demandée",
-            "Aucune tenue n'est précisée",
-            "Il retire sa liste dans la salle d'examen"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'uniforme est exigé pour les candidats officiels ; les candidats libres portent une tenue décente."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l'uniforme ne lui est pas exigé, mais une tenue décente est demandée."
         },
         {
           "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p01_q4",
@@ -265,15 +258,14 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p01_q6",
-          "type": "mcq",
-          "prompt": "Quelle attitude le candidat doit-il adopter dans la salle ?",
+          "type": "fill_words",
+          "prompt": "Dans la salle d'examen, le candidat adopte une attitude courtoise et ___.",
           "options": [
-            "Une attitude indifférente",
-            "Une attitude courtoise et respectueuse",
-            "Une attitude familière avec l'examinateur",
-            "Le silence complet jusqu'à l'exposé"
+            "respectueuse",
+            "familière",
+            "indifférente"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon demande une attitude courtoise et respectueuse, dès la présentation des pièces."
         },
         {
@@ -331,15 +323,14 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "paragraphText": "• Temps de préparation : quinze minutes accordées au candidat après le choix du texte, parmi ceux étudiés en classe.\nLe candidat intervient sur un extrait d'un des passages étudiés en classe.",
           "exercise": {
             "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p02_q1",
-            "type": "mcq",
-            "prompt": "Le candidat a droit, après le choix du texte, à :",
+            "type": "fill_words",
+            "prompt": "Après le choix du texte, le candidat a droit à ___ minutes de préparation.",
             "options": [
-              "Cinq minutes de préparation",
-              "Trente minutes de préparation",
-              "Quinze minutes de préparation",
-              "Aucune préparation"
+              "quinze",
+              "cinq",
+              "trente"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "On dispose de quinze minutes de préparation après le choix du texte."
           }
         },
@@ -373,15 +364,14 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "paragraphText": "Méthode : pendant la préparation, noter de façon synthétique et bien lisible les informations qui permettront de dérouler aisément la présentation.\nCes notes sont un appui pour parler, pas un texte à lire mot à mot.",
           "exercise": {
             "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p02_q3",
-            "type": "mcq",
-            "prompt": "Pendant la préparation, les notes du candidat doivent être :",
+            "type": "fill_words",
+            "prompt": "Pendant la préparation, les notes du candidat doivent être synthétiques et bien ___.",
             "options": [
-              "Une copie intégrale du cours",
-              "Synthétiques et bien lisibles",
-              "Écrites uniquement au crayon",
-              "Limitées à la première page du texte"
+              "lisibles",
+              "longues",
+              "colorées"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon demande des notes synthétiques et bien lisibles, qui permettent de dérouler aisément la présentation."
           }
         },
@@ -394,16 +384,14 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "paragraphText": "Piège : vouloir reprendre mot à mot l'étude du texte telle que faite en classe.\nLa leçon le déconseille explicitement : l'exposé est une présentation personnelle construite pendant la préparation, pas une récitation du cours.",
           "exercise": {
             "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p02_q4",
-            "type": "mcq",
-            "prompt": "Pendant sa préparation, le candidat doit éviter :",
+            "type": "true_false",
+            "prompt": "Pendant sa préparation, le candidat doit reprendre mot à mot l'étude du texte faite en classe.",
             "options": [
-              "De dégager les grandes lignes de son exposé",
-              "De suivre la démarche de la lecture méthodique",
-              "De noter ses informations de façon lisible",
-              "De reprendre mot à mot l'étude du texte faite en classe"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "C'est la mise en garde exacte de la leçon : éviter de vouloir reprendre mot à mot l'étude faite en classe."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : il doit l'éviter ; il dégage les grandes lignes de son exposé en suivant la démarche de la lecture méthodique."
           }
         },
         {
@@ -484,15 +472,14 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p02_q1",
-          "type": "mcq",
-          "prompt": "Le candidat a droit, après le choix du texte, à :",
+          "type": "fill_words",
+          "prompt": "Après le choix du texte, le candidat a droit à ___ minutes de préparation.",
           "options": [
-            "Cinq minutes de préparation",
-            "Trente minutes de préparation",
-            "Quinze minutes de préparation",
-            "Aucune préparation"
+            "quinze",
+            "cinq",
+            "trente"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "On dispose de quinze minutes de préparation après le choix du texte."
         },
         {
@@ -510,29 +497,26 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p02_q3",
-          "type": "mcq",
-          "prompt": "Pendant la préparation, les notes du candidat doivent être :",
+          "type": "fill_words",
+          "prompt": "Pendant la préparation, les notes du candidat doivent être synthétiques et bien ___.",
           "options": [
-            "Une copie intégrale du cours",
-            "Synthétiques et bien lisibles",
-            "Écrites uniquement au crayon",
-            "Limitées à la première page du texte"
+            "lisibles",
+            "longues",
+            "colorées"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon demande des notes synthétiques et bien lisibles, qui permettent de dérouler aisément la présentation."
         },
         {
           "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p02_q4",
-          "type": "mcq",
-          "prompt": "Pendant sa préparation, le candidat doit éviter :",
+          "type": "true_false",
+          "prompt": "Pendant sa préparation, le candidat doit reprendre mot à mot l'étude du texte faite en classe.",
           "options": [
-            "De dégager les grandes lignes de son exposé",
-            "De suivre la démarche de la lecture méthodique",
-            "De noter ses informations de façon lisible",
-            "De reprendre mot à mot l'étude du texte faite en classe"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "C'est la mise en garde exacte de la leçon : éviter de vouloir reprendre mot à mot l'étude faite en classe."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : il doit l'éviter ; il dégage les grandes lignes de son exposé en suivant la démarche de la lecture méthodique."
         },
         {
           "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p02_q5",
@@ -615,15 +599,14 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "paragraphText": "• Situation du texte : première étape de la lecture méthodique, qui présente le passage à étudier.\nElle s'appuie sur les informations du paratexte, sur les faits qui précèdent le passage et sur le rappel de l'axe d'étude.",
           "exercise": {
             "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p03_q1",
-            "type": "mcq",
-            "prompt": "La situation du texte est :",
+            "type": "fill_words",
+            "prompt": "La situation du texte est la ___ étape de la lecture méthodique.",
             "options": [
-              "La dernière étape de l'exposé",
-              "La première étape de la lecture méthodique",
-              "Une partie de l'entretien",
-              "Le bilan final de l'étude"
+              "première",
+              "dernière",
+              "troisième"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La situation ouvre la lecture méthodique, avant la lecture expressive et l'hypothèse générale."
           }
         },
@@ -636,15 +619,14 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "paragraphText": "• Paratexte : ensemble des informations qui accompagnent le texte, comme le nom de l'auteur, le titre du recueil et la date.\nPour le poème « L'Ennemi », le paratexte donne : Charles Baudelaire, Les Fleurs du mal, poème X, 1857.",
           "exercise": {
             "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p03_q2",
-            "type": "mcq",
-            "prompt": "Le paratexte du poème « L'Ennemi » indique :",
+            "type": "fill_words",
+            "prompt": "« L'Ennemi » est un poème de Charles Baudelaire, tiré des ___ du mal (1857).",
             "options": [
-              "Seydou Badian, Sous l'orage, 1963",
-              "Jean Giono, Les Vraies richesses, 1937",
-              "Charles Baudelaire, Les Fleurs du mal, 1857",
-              "Un auteur anonyme, sans date"
+              "Fleurs",
+              "Pigments",
+              "Châtiments"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "« L'Ennemi » est signé : Charles Baudelaire, Les Fleurs du mal, poème X, 1857."
           }
         },
@@ -678,16 +660,14 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "paragraphText": "La lecture expressive est une bonne lecture, caractérisée par une bonne diction.\nElle épouse le texte par le respect du rythme des énoncés, le respect du sens du texte et de sa tonalité.",
           "exercise": {
             "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p03_q4",
-            "type": "mcq",
-            "prompt": "Une lecture expressive se caractérise par :",
+            "type": "true_false",
+            "prompt": "Une lecture expressive demande une bonne diction et le respect du rythme, du sens et de la tonalité du texte.",
             "options": [
-              "Une lecture rapide et monotone",
-              "Une bonne diction et le respect du rythme, du sens et de la tonalité du texte",
-              "Une lecture silencieuse du passage",
-              "La suppression des passages difficiles"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "C'est la définition de la leçon : bonne diction, respect du rythme des énoncés, du sens et de la tonalité."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : une lecture rapide et monotone, au contraire, est à éviter."
           }
         },
         {
@@ -768,28 +748,26 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p03_q1",
-          "type": "mcq",
-          "prompt": "La situation du texte est :",
+          "type": "fill_words",
+          "prompt": "La situation du texte est la ___ étape de la lecture méthodique.",
           "options": [
-            "La dernière étape de l'exposé",
-            "La première étape de la lecture méthodique",
-            "Une partie de l'entretien",
-            "Le bilan final de l'étude"
+            "première",
+            "dernière",
+            "troisième"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La situation ouvre la lecture méthodique, avant la lecture expressive et l'hypothèse générale."
         },
         {
           "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p03_q2",
-          "type": "mcq",
-          "prompt": "Le paratexte du poème « L'Ennemi » indique :",
+          "type": "fill_words",
+          "prompt": "« L'Ennemi » est un poème de Charles Baudelaire, tiré des ___ du mal (1857).",
           "options": [
-            "Seydou Badian, Sous l'orage, 1963",
-            "Jean Giono, Les Vraies richesses, 1937",
-            "Charles Baudelaire, Les Fleurs du mal, 1857",
-            "Un auteur anonyme, sans date"
+            "Fleurs",
+            "Pigments",
+            "Châtiments"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "« L'Ennemi » est signé : Charles Baudelaire, Les Fleurs du mal, poème X, 1857."
         },
         {
@@ -807,16 +785,14 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p03_q4",
-          "type": "mcq",
-          "prompt": "Une lecture expressive se caractérise par :",
+          "type": "true_false",
+          "prompt": "Une lecture expressive demande une bonne diction et le respect du rythme, du sens et de la tonalité du texte.",
           "options": [
-            "Une lecture rapide et monotone",
-            "Une bonne diction et le respect du rythme, du sens et de la tonalité du texte",
-            "Une lecture silencieuse du passage",
-            "La suppression des passages difficiles"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "C'est la définition de la leçon : bonne diction, respect du rythme des énoncés, du sens et de la tonalité."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : une lecture rapide et monotone, au contraire, est à éviter."
         },
         {
           "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p03_q5",
@@ -921,15 +897,14 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "paragraphText": "• Tonalité : impression générale qui se dégage du texte.\nLa leçon cite par exemple les tonalités comique, lyrique, épique et réaliste.",
           "exercise": {
             "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p04_q2",
-            "type": "mcq",
-            "prompt": "La tonalité d'un texte désigne :",
+            "type": "fill_words",
+            "prompt": "La tonalité d'un texte désigne l'impression ___ qui se dégage du texte.",
             "options": [
-              "Le nombre de vers du poème",
-              "Le sujet abordé par le texte",
-              "L'impression générale qui se dégage du texte",
-              "La partie du recueil où il figure"
+              "générale",
+              "visuelle",
+              "fausse"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La tonalité est définie dans la leçon comme l'impression générale qui se dégage du texte."
           }
         },
@@ -984,16 +959,15 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "paragraphText": "Piège : prendre le sujet du texte pour son type.\nLa typologie dit ce qu'est le texte (récit, poème, portrait, dialogue) ; la thématique dit de quoi il parle. Les deux entrent dans l'hypothèse générale, mais ce ne sont pas les mêmes éléments.",
           "exercise": {
             "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p04_q5",
-            "type": "mcq",
-            "prompt": "« Un sonnet » relève, dans l'hypothèse générale, de :",
+            "type": "fill_words",
+            "prompt": "Dans l'hypothèse générale « un sonnet lyrique qui dédramatise la mort », les mots « un sonnet » relèvent de la ___ du texte.",
             "options": [
-              "La thématique",
-              "La tonalité",
-              "L'axe d'étude",
-              "La typologie du texte"
+              "typologie",
+              "tonalité",
+              "thématique"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le sonnet est un type de poème : c'est l'élément de typologie de l'exemple, comme le récit, le portrait ou le dialogue cités dans la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "« Sonnet » dit quel type de texte c'est (typologie) ; « lyrique » donne la tonalité, « dédramatise la mort » la thématique."
           }
         },
         {
@@ -1005,16 +979,14 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "paragraphText": "Par exemple, l'hypothèse générale peut retenir la tonalité lyrique.\nLe poème est alors présenté comme un sonnet lyrique, avant la vérification par les axes.",
           "exercise": {
             "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p04_q6",
-            "type": "mcq",
-            "prompt": "Un sonnet où le poète exprime ses sentiments personnels avec émotion a pour tonalité :",
+            "type": "true_false",
+            "prompt": "Un sonnet où le poète exprime ses sentiments personnels avec émotion a une tonalité épique.",
             "options": [
-              "Comique",
-              "Épique",
-              "Lyrique",
-              "Réaliste"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L'exemple associe le sonnet à la tonalité lyrique : axe n°1, un sonnet lyrique."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : l'expression des sentiments personnels du poète donne une tonalité lyrique."
           }
         },
         {
@@ -1066,15 +1038,14 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p04_q2",
-          "type": "mcq",
-          "prompt": "La tonalité d'un texte désigne :",
+          "type": "fill_words",
+          "prompt": "La tonalité d'un texte désigne l'impression ___ qui se dégage du texte.",
           "options": [
-            "Le nombre de vers du poème",
-            "Le sujet abordé par le texte",
-            "L'impression générale qui se dégage du texte",
-            "La partie du recueil où il figure"
+            "générale",
+            "visuelle",
+            "fausse"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La tonalité est définie dans la leçon comme l'impression générale qui se dégage du texte."
         },
         {
@@ -1105,29 +1076,26 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p04_q5",
-          "type": "mcq",
-          "prompt": "« Un sonnet » relève, dans l'hypothèse générale, de :",
+          "type": "fill_words",
+          "prompt": "Dans l'hypothèse générale « un sonnet lyrique qui dédramatise la mort », les mots « un sonnet » relèvent de la ___ du texte.",
           "options": [
-            "La thématique",
-            "La tonalité",
-            "L'axe d'étude",
-            "La typologie du texte"
+            "typologie",
+            "tonalité",
+            "thématique"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le sonnet est un type de poème : c'est l'élément de typologie de l'exemple, comme le récit, le portrait ou le dialogue cités dans la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "« Sonnet » dit quel type de texte c'est (typologie) ; « lyrique » donne la tonalité, « dédramatise la mort » la thématique."
         },
         {
           "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p04_q6",
-          "type": "mcq",
-          "prompt": "Un sonnet où le poète exprime ses sentiments personnels avec émotion a pour tonalité :",
+          "type": "true_false",
+          "prompt": "Un sonnet où le poète exprime ses sentiments personnels avec émotion a une tonalité épique.",
           "options": [
-            "Comique",
-            "Épique",
-            "Lyrique",
-            "Réaliste"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L'exemple associe le sonnet à la tonalité lyrique : axe n°1, un sonnet lyrique."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : l'expression des sentiments personnels du poète donne une tonalité lyrique."
         },
         {
           "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p04_relier",
@@ -1205,15 +1173,14 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "paragraphText": "• Tableau de vérification : présentation de l'étude de chaque axe en quatre colonnes.\nCes colonnes sont : entrées, indices, analyses, interprétations.",
           "exercise": {
             "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p05_q2",
-            "type": "mcq",
-            "prompt": "Le tableau de vérification d'une lecture méthodique comporte les colonnes :",
+            "type": "fill_words",
+            "prompt": "Le tableau de vérification d'une lecture méthodique comporte les colonnes entrées, indices, analyses et ___.",
             "options": [
-              "Auteur, titre, date, résumé",
-              "Entrées, indices, analyses, interprétations",
-              "Questions, réponses, notes, bilan",
-              "Introduction, développement, conclusion"
+              "interprétations",
+              "résumés",
+              "notes"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Ce sont les quatre colonnes du tableau de vérification : entrées, indices, analyses, interprétations."
           }
         },
@@ -1226,15 +1193,14 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "paragraphText": "Méthode : pour l'entrée « la structure du texte », relever la répartition des vers du poème.\nV1 à V4 et V5 à V8 forment deux quatrains ; V9 à V11 et V12 à V14 forment deux tercets.",
           "exercise": {
             "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p05_q3",
-            "type": "mcq",
-            "prompt": "Un poème de 14 vers est réparti en V1 à V4, V5 à V8, V9 à V11 et V12 à V14. Que forment les vers V9 à V11 et V12 à V14 ?",
+            "type": "fill_words",
+            "prompt": "Dans un sonnet de 14 vers, les vers 9 à 11 et 12 à 14 forment deux ___.",
             "options": [
-              "Deux quatrains",
-              "Un distique et un quatrain",
-              "Deux tercets",
-              "Une strophe unique"
+              "tercets",
+              "quatrains",
+              "distiques"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "L'analyse du tableau relève deux quatrains (V1-V8) et deux tercets (V9-V14), structure du sonnet."
           }
         },
@@ -1268,16 +1234,14 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "paragraphText": "Piège : relever des indices sans les analyser ni les interpréter.\nLa grille d'évaluation demande l'exploitation et l'interprétation cohérente des entrées en relation avec l'axe de lecture : un relevé brut ne vérifie rien.",
           "exercise": {
             "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p05_q5",
-            "type": "mcq",
-            "prompt": "Pour que la vérification soit complète, les indices doivent être :",
+            "type": "true_false",
+            "prompt": "Pour que la vérification de l'hypothèse soit complète, les indices doivent être analysés et interprétés en relation avec l'axe de lecture.",
             "options": [
-              "Seulement relevés dans le texte",
-              "Recopiés sans commentaire",
-              "Analysés et interprétés en relation avec l'axe de lecture",
-              "Classés par ordre alphabétique"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La grille exige le choix des entrées, puis leur exploitation et leur interprétation cohérente en relation avec l'axe."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : relever ou recopier les indices sans commentaire ne suffit pas."
           }
         },
         {
@@ -1350,28 +1314,26 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p05_q2",
-          "type": "mcq",
-          "prompt": "Le tableau de vérification d'une lecture méthodique comporte les colonnes :",
+          "type": "fill_words",
+          "prompt": "Le tableau de vérification d'une lecture méthodique comporte les colonnes entrées, indices, analyses et ___.",
           "options": [
-            "Auteur, titre, date, résumé",
-            "Entrées, indices, analyses, interprétations",
-            "Questions, réponses, notes, bilan",
-            "Introduction, développement, conclusion"
+            "interprétations",
+            "résumés",
+            "notes"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Ce sont les quatre colonnes du tableau de vérification : entrées, indices, analyses, interprétations."
         },
         {
           "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p05_q3",
-          "type": "mcq",
-          "prompt": "Un poème de 14 vers est réparti en V1 à V4, V5 à V8, V9 à V11 et V12 à V14. Que forment les vers V9 à V11 et V12 à V14 ?",
+          "type": "fill_words",
+          "prompt": "Dans un sonnet de 14 vers, les vers 9 à 11 et 12 à 14 forment deux ___.",
           "options": [
-            "Deux quatrains",
-            "Un distique et un quatrain",
-            "Deux tercets",
-            "Une strophe unique"
+            "tercets",
+            "quatrains",
+            "distiques"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "L'analyse du tableau relève deux quatrains (V1-V8) et deux tercets (V9-V14), structure du sonnet."
         },
         {
@@ -1389,16 +1351,14 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p05_q5",
-          "type": "mcq",
-          "prompt": "Pour que la vérification soit complète, les indices doivent être :",
+          "type": "true_false",
+          "prompt": "Pour que la vérification de l'hypothèse soit complète, les indices doivent être analysés et interprétés en relation avec l'axe de lecture.",
           "options": [
-            "Seulement relevés dans le texte",
-            "Recopiés sans commentaire",
-            "Analysés et interprétés en relation avec l'axe de lecture",
-            "Classés par ordre alphabétique"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La grille exige le choix des entrées, puis leur exploitation et leur interprétation cohérente en relation avec l'axe."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : relever ou recopier les indices sans commentaire ne suffit pas."
         },
         {
           "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p05_q6",
@@ -1467,16 +1427,14 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "paragraphText": "• Entretien : seconde partie de l'épreuve, après l'exposé, pendant laquelle le professeur interrogateur pose des questions au candidat.\nLe texte présenté sert de prétexte à des questions sur tout ce que le candidat a étudié en français au secondaire.",
           "exercise": {
             "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p06_q1",
-            "type": "mcq",
-            "prompt": "Pendant l'entretien, les questions peuvent porter sur :",
+            "type": "true_false",
+            "prompt": "Pendant l'entretien, les questions portent uniquement sur le passage présenté.",
             "options": [
-              "Uniquement le passage présenté",
-              "Tout ce que le candidat a étudié en français au secondaire",
-              "Les autres matières de la classe de terminale",
-              "La vie personnelle du candidat"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le texte présenté est un prétexte pour interroger le candidat sur tout son programme de français du secondaire."
+            "explanation": "Faux : elles peuvent porter sur tout ce que le candidat a étudié en français au secondaire."
           }
         },
         {
@@ -1488,15 +1446,14 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "paragraphText": "La grille d'évaluation partage l'épreuve en deux parties notées séparément.\nLa lecture méthodique est notée sur 12 et l'entretien sur 8.",
           "exercise": {
             "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p06_q2",
-            "type": "mcq",
-            "prompt": "Selon la grille, la lecture méthodique et l'entretien sont notés respectivement :",
+            "type": "fill_words",
+            "prompt": "Selon la grille d'évaluation de l'oral, la lecture méthodique est notée sur 12 et l'entretien sur ___.",
             "options": [
-              "Sur 10 et sur 10",
-              "Sur 8 et sur 12",
-              "Sur 12 et sur 8",
-              "Sur 20 et sur 20"
+              "8",
+              "10",
+              "12"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Lecture méthodique sur 12, entretien sur 8 : c'est le partage indiqué par la grille d'évaluation de la leçon."
           }
         },
@@ -1509,15 +1466,14 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
           "paragraphText": "Dans la lecture méthodique, la vérification de l'hypothèse générale est notée sur 4.\nElle couvre la détermination des axes de lecture, le choix des entrées et l'exploitation et l'interprétation cohérente des entrées en relation avec l'axe de lecture.",
           "exercise": {
             "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p06_q3",
-            "type": "mcq",
-            "prompt": "L'élément de l'exposé noté sur 4 est :",
+            "type": "fill_words",
+            "prompt": "Selon la grille d'évaluation de l'oral, la vérification de l'hypothèse générale est notée sur ___.",
             "options": [
-              "La présentation du texte",
-              "La lecture expressive",
-              "La formulation de l'hypothèse générale",
-              "La vérification de l'hypothèse générale"
+              "4",
+              "2",
+              "8"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Présentation, lecture et hypothèse valent 2 points chacune ; la vérification de l'hypothèse vaut 4 points."
           }
         },
@@ -1620,41 +1576,37 @@ export const FR_TLE_SF_L12_PREPARATION_ORAL_BAC: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p06_q1",
-          "type": "mcq",
-          "prompt": "Pendant l'entretien, les questions peuvent porter sur :",
+          "type": "true_false",
+          "prompt": "Pendant l'entretien, les questions portent uniquement sur le passage présenté.",
           "options": [
-            "Uniquement le passage présenté",
-            "Tout ce que le candidat a étudié en français au secondaire",
-            "Les autres matières de la classe de terminale",
-            "La vie personnelle du candidat"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le texte présenté est un prétexte pour interroger le candidat sur tout son programme de français du secondaire."
+          "explanation": "Faux : elles peuvent porter sur tout ce que le candidat a étudié en français au secondaire."
         },
         {
           "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p06_q2",
-          "type": "mcq",
-          "prompt": "Selon la grille, la lecture méthodique et l'entretien sont notés respectivement :",
+          "type": "fill_words",
+          "prompt": "Selon la grille d'évaluation de l'oral, la lecture méthodique est notée sur 12 et l'entretien sur ___.",
           "options": [
-            "Sur 10 et sur 10",
-            "Sur 8 et sur 12",
-            "Sur 12 et sur 8",
-            "Sur 20 et sur 20"
+            "8",
+            "10",
+            "12"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Lecture méthodique sur 12, entretien sur 8 : c'est le partage indiqué par la grille d'évaluation de la leçon."
         },
         {
           "id": "terminale_a1_francais_sf_l12_preparation_oral_bac_p06_q3",
-          "type": "mcq",
-          "prompt": "L'élément de l'exposé noté sur 4 est :",
+          "type": "fill_words",
+          "prompt": "Selon la grille d'évaluation de l'oral, la vérification de l'hypothèse générale est notée sur ___.",
           "options": [
-            "La présentation du texte",
-            "La lecture expressive",
-            "La formulation de l'hypothèse générale",
-            "La vérification de l'hypothèse générale"
+            "4",
+            "2",
+            "8"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Présentation, lecture et hypothèse valent 2 points chacune ; la vérification de l'hypothèse vaut 4 points."
         },
         {

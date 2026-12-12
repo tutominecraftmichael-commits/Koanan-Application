@@ -68,15 +68,14 @@ export const FR_TLE_PL_L08_TONALITES: CurriculumChapter = {
           "paragraphText": "• Tonalité tragique : tonalité qui vise à inspirer la terreur et la pitié.\nElle met en valeur une fatalité qui pousse inévitablement l'homme à l'échec, au malheur et/ou à la mort, et elle est très souvent liée au genre théâtral.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l08_tonalites_litteraires_p01_q2",
-            "type": "mcq",
-            "prompt": "La tonalité tragique vise à inspirer :",
+            "type": "fill_words",
+            "prompt": "La tonalité tragique vise à inspirer la terreur et la ___.",
             "options": [
-              "L'amusement et le rire",
-              "L'exaltation amoureuse uniquement",
-              "La terreur et la pitié",
-              "L'indifférence du lecteur"
+              "pitié",
+              "joie",
+              "moquerie"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La tonalité tragique inspire la terreur et la pitié, par une fatalité qui mène à l'échec, au malheur ou à la mort."
           }
         },
@@ -110,15 +109,14 @@ export const FR_TLE_PL_L08_TONALITES: CurriculumChapter = {
           "paragraphText": "Le tragique met en scène des forces implacables d'ordre passionnel, politique, juridique, social ou moral.\nDans Le Dernier Jour d'un condamné de Hugo, la force est juridique : « Je suis condamné », « J'admets que je sois justement puni ».",
           "exercise": {
             "id": "terminale_a1_francais_pl_l08_tonalites_litteraires_p01_q4",
-            "type": "mcq",
-            "prompt": "Dans Le Dernier Jour d'un condamné de Victor Hugo, le narrateur écrit : « Je suis condamné » et « J'admets que je sois justement puni ». La force implacable qui l'écrase est d'ordre :",
+            "type": "fill_words",
+            "prompt": "Dans Le Dernier Jour d'un condamné de Victor Hugo, la force implacable qui écrase le narrateur, condamné à mort, est d'ordre ___.",
             "options": [
-              "Naturel uniquement",
-              "Comique",
-              "Juridique, par la condamnation à mort",
-              "Sportif"
+              "juridique",
+              "comique",
+              "sportif"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le condamné est écrasé par la condamnation à mort prononcée par la justice : la force implacable est juridique."
           }
         },
@@ -152,16 +150,14 @@ export const FR_TLE_PL_L08_TONALITES: CurriculumChapter = {
           "paragraphText": "Exemple de procédé rhétorique du tragique, tiré du Dernier Jour d'un condamné de Hugo : la répétition avec énumération « Je laisse une mère, je laisse une femme, je laisse un enfant ».\nElle précède le constat : trois orphelines de différente espèce, trois veuves du fait de la loi.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l08_tonalites_litteraires_p01_q6",
-            "type": "mcq",
-            "prompt": "Le procédé relevé dans « Je laisse une mère, je laisse une femme, je laisse un enfant » est :",
+            "type": "true_false",
+            "prompt": "La phrase « Je laisse une mère, je laisse une femme, je laisse un enfant » associe la répétition et l'énumération.",
             "options": [
-              "La comparaison amusante",
-              "Le jeu de sonorité",
-              "Le comique de situation",
-              "La répétition avec énumération"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "« Je laisse » est répété et suivi d'une liste (une mère, une femme, un enfant) : c'est une répétition avec énumération."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : « je laisse » est répété devant une énumération des proches, ce qui renforce le tragique."
           }
         },
         {
@@ -213,15 +209,14 @@ export const FR_TLE_PL_L08_TONALITES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_pl_l08_tonalites_litteraires_p01_q2",
-          "type": "mcq",
-          "prompt": "La tonalité tragique vise à inspirer :",
+          "type": "fill_words",
+          "prompt": "La tonalité tragique vise à inspirer la terreur et la ___.",
           "options": [
-            "L'amusement et le rire",
-            "L'exaltation amoureuse uniquement",
-            "La terreur et la pitié",
-            "L'indifférence du lecteur"
+            "pitié",
+            "joie",
+            "moquerie"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La tonalité tragique inspire la terreur et la pitié, par une fatalité qui mène à l'échec, au malheur ou à la mort."
         },
         {
@@ -239,15 +234,14 @@ export const FR_TLE_PL_L08_TONALITES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_pl_l08_tonalites_litteraires_p01_q4",
-          "type": "mcq",
-          "prompt": "Dans Le Dernier Jour d'un condamné de Victor Hugo, le narrateur écrit : « Je suis condamné » et « J'admets que je sois justement puni ». La force implacable qui l'écrase est d'ordre :",
+          "type": "fill_words",
+          "prompt": "Dans Le Dernier Jour d'un condamné de Victor Hugo, la force implacable qui écrase le narrateur, condamné à mort, est d'ordre ___.",
           "options": [
-            "Naturel uniquement",
-            "Comique",
-            "Juridique, par la condamnation à mort",
-            "Sportif"
+            "juridique",
+            "comique",
+            "sportif"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le condamné est écrasé par la condamnation à mort prononcée par la justice : la force implacable est juridique."
         },
         {
@@ -265,16 +259,14 @@ export const FR_TLE_PL_L08_TONALITES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_pl_l08_tonalites_litteraires_p01_q6",
-          "type": "mcq",
-          "prompt": "Le procédé relevé dans « Je laisse une mère, je laisse une femme, je laisse un enfant » est :",
+          "type": "true_false",
+          "prompt": "La phrase « Je laisse une mère, je laisse une femme, je laisse un enfant » associe la répétition et l'énumération.",
           "options": [
-            "La comparaison amusante",
-            "Le jeu de sonorité",
-            "Le comique de situation",
-            "La répétition avec énumération"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "« Je laisse » est répété et suivi d'une liste (une mère, une femme, un enfant) : c'est une répétition avec énumération."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : « je laisse » est répété devant une énumération des proches, ce qui renforce le tragique."
         },
         {
           "id": "terminale_a1_francais_pl_l08_tonalites_litteraires_p01_relier",
@@ -352,13 +344,12 @@ export const FR_TLE_PL_L08_TONALITES: CurriculumChapter = {
           "paragraphText": "Première caractéristique du lyrisme : la présence de la première personne du singulier.\nDans Le Dernier Jour d'un condamné de Hugo, on la voit avec « je », « mon » et « ma » dans la bouche du condamné.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l08_tonalites_litteraires_p02_q2",
-            "type": "mcq",
-            "prompt": "La première caractéristique de la tonalité lyrique est :",
+            "type": "fill_words",
+            "prompt": "La première caractéristique de la tonalité lyrique est la présence de la ___ personne du singulier.",
             "options": [
-              "La présence de la première personne du singulier",
-              "La présence d'un avare ridicule",
-              "La présence d'une condamnation juridique",
-              "La présence d'un chiasme"
+              "première",
+              "troisième",
+              "deuxième"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Je, mon, ma : le locuteur est présent dans son texte et exprime ses sentiments."
@@ -415,16 +406,14 @@ export const FR_TLE_PL_L08_TONALITES: CurriculumChapter = {
           "paragraphText": "Piège : Le Dernier Jour d'un condamné de Hugo est tragique dans son ensemble, ce qui n'empêche pas des passages lyriques.\nOn y relève des indices lyriques : première personne, énumération sur sa fille Marie et hyperbole sur la guillotine. Les tonalités peuvent donc coexister dans un texte.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l08_tonalites_litteraires_p02_q5",
-            "type": "mcq",
-            "prompt": "Dans Le Dernier Jour d'un condamné, texte à dominante tragique, on relève aussi la première personne, une énumération sur sa fille Marie et une hyperbole. Cela montre que :",
+            "type": "true_false",
+            "prompt": "Un texte à dominante tragique ne peut contenir aucun indice lyrique.",
             "options": [
-              "Un texte ne peut avoir qu'une seule tonalité, sans exception",
-              "La tonalité lyrique est absente du texte",
-              "Des indices lyriques peuvent être relevés dans un texte à dominante tragique",
-              "Le lyrisme exige un poème en vers"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Des indices lyriques (énumération, comparaison, hyperbole) peuvent apparaître dans un texte à dominante tragique."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : Le Dernier Jour d'un condamné, texte tragique, contient aussi la première personne, une énumération et une hyperbole, indices lyriques."
           }
         },
         {
@@ -436,15 +425,14 @@ export const FR_TLE_PL_L08_TONALITES: CurriculumChapter = {
           "paragraphText": "Exemple de comparaison dans la tonalité lyrique, tiré du Dernier Jour d'un condamné de Hugo : « Elle dort, elle est comme morte », à propos de la femme du condamné devenue folle.\nLa comparaison sert ici l'expression de l'émotion du locuteur sur celle qu'il aime.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l08_tonalites_litteraires_p02_q6",
-            "type": "mcq",
-            "prompt": "La figure employée dans « Elle dort, elle est comme morte » est :",
+            "type": "fill_words",
+            "prompt": "Dans « Elle dort, elle est comme morte », la figure employée est une ___.",
             "options": [
-              "L'énumération",
-              "L'hyperbole",
-              "La comparaison",
-              "Le comique verbal"
+              "comparaison",
+              "litote",
+              "énumération"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "L'outil « comme » rapproche le sommeil de la mort : c'est une comparaison, au service de l'émotion lyrique."
           }
         },
@@ -497,13 +485,12 @@ export const FR_TLE_PL_L08_TONALITES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_pl_l08_tonalites_litteraires_p02_q2",
-          "type": "mcq",
-          "prompt": "La première caractéristique de la tonalité lyrique est :",
+          "type": "fill_words",
+          "prompt": "La première caractéristique de la tonalité lyrique est la présence de la ___ personne du singulier.",
           "options": [
-            "La présence de la première personne du singulier",
-            "La présence d'un avare ridicule",
-            "La présence d'une condamnation juridique",
-            "La présence d'un chiasme"
+            "première",
+            "troisième",
+            "deuxième"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Je, mon, ma : le locuteur est présent dans son texte et exprime ses sentiments."
@@ -536,28 +523,25 @@ export const FR_TLE_PL_L08_TONALITES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_pl_l08_tonalites_litteraires_p02_q5",
-          "type": "mcq",
-          "prompt": "Dans Le Dernier Jour d'un condamné, texte à dominante tragique, on relève aussi la première personne, une énumération sur sa fille Marie et une hyperbole. Cela montre que :",
+          "type": "true_false",
+          "prompt": "Un texte à dominante tragique ne peut contenir aucun indice lyrique.",
           "options": [
-            "Un texte ne peut avoir qu'une seule tonalité, sans exception",
-            "La tonalité lyrique est absente du texte",
-            "Des indices lyriques peuvent être relevés dans un texte à dominante tragique",
-            "Le lyrisme exige un poème en vers"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Des indices lyriques (énumération, comparaison, hyperbole) peuvent apparaître dans un texte à dominante tragique."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : Le Dernier Jour d'un condamné, texte tragique, contient aussi la première personne, une énumération et une hyperbole, indices lyriques."
         },
         {
           "id": "terminale_a1_francais_pl_l08_tonalites_litteraires_p02_q6",
-          "type": "mcq",
-          "prompt": "La figure employée dans « Elle dort, elle est comme morte » est :",
+          "type": "fill_words",
+          "prompt": "Dans « Elle dort, elle est comme morte », la figure employée est une ___.",
           "options": [
-            "L'énumération",
-            "L'hyperbole",
-            "La comparaison",
-            "Le comique verbal"
+            "comparaison",
+            "litote",
+            "énumération"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "L'outil « comme » rapproche le sommeil de la mort : c'est une comparaison, au service de l'émotion lyrique."
         },
         {
@@ -616,15 +600,14 @@ export const FR_TLE_PL_L08_TONALITES: CurriculumChapter = {
           "paragraphText": "• Tonalité comique : tonalité qui provoque l'amusement et le rire.\nElle se trouve surtout dans les comédies, comme L'Avare de Molière.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l08_tonalites_litteraires_p03_q1",
-            "type": "mcq",
-            "prompt": "La tonalité comique provoque :",
+            "type": "fill_words",
+            "prompt": "La tonalité comique provoque l'amusement et le ___.",
             "options": [
-              "La terreur et la pitié",
-              "L'amusement et le rire",
-              "La méditation sur la fuite du temps",
-              "L'effroi devant la fatalité"
+              "rire",
+              "deuil",
+              "silence"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Le comique provoque l'amusement et le rire, à l'opposé de la terreur et de la pitié du tragique."
           }
         },
@@ -637,16 +620,14 @@ export const FR_TLE_PL_L08_TONALITES: CurriculumChapter = {
           "paragraphText": "Les formes du comique jouent sur la fantaisie verbale, la caricature (peinture grossière des personnes ou des choses), les effets de surprise ou le raisonnement par l'absurde.\nL'absurde est ce qui ne répond pas à une logique.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l08_tonalites_litteraires_p03_q2",
-            "type": "mcq",
-            "prompt": "Parmi les formes du comique, on trouve :",
+            "type": "true_false",
+            "prompt": "La caricature et le raisonnement par l'absurde sont des formes du comique.",
             "options": [
-              "La fatalité implacable",
-              "Le champ lexical de la mort",
-              "La caricature et le raisonnement par l'absurde",
-              "La ponctuation forte du lyrisme"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Les formes du comique sont la fantaisie verbale, la caricature, les effets de surprise et le raisonnement par l'absurde."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : comme les jeux de mots ou les noms déformés, ils servent à faire rire."
           }
         },
         {
@@ -658,13 +639,12 @@ export const FR_TLE_PL_L08_TONALITES: CurriculumChapter = {
           "paragraphText": "Exemple de comique de situation, dans L'Avare de Molière : Harpagon, qui vient de se faire voler sa cassette, se prend lui-même le bras.\nIl crie « Arrête. Rends-moi mon argent, coquin... » en se saisissant comme s'il tenait le voleur.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l08_tonalites_litteraires_p03_q3",
-            "type": "mcq",
-            "prompt": "Le geste d'Harpagon qui se prend lui-même le bras relève :",
+            "type": "fill_words",
+            "prompt": "Dans L'Avare de Molière, Harpagon se prend lui-même le bras en croyant attraper le voleur : c'est un comique de ___.",
             "options": [
-              "Du comique de situation",
-              "De la tonalité tragique",
-              "De la tonalité lyrique",
-              "Du champ lexical de la souffrance"
+              "situation",
+              "mots",
+              "répétition"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le personnage se saisit lui-même comme s'il tenait le voleur : c'est la situation qui fait rire, c'est un comique de situation."
@@ -769,39 +749,35 @@ export const FR_TLE_PL_L08_TONALITES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_francais_pl_l08_tonalites_litteraires_p03_q1",
-          "type": "mcq",
-          "prompt": "La tonalité comique provoque :",
+          "type": "fill_words",
+          "prompt": "La tonalité comique provoque l'amusement et le ___.",
           "options": [
-            "La terreur et la pitié",
-            "L'amusement et le rire",
-            "La méditation sur la fuite du temps",
-            "L'effroi devant la fatalité"
+            "rire",
+            "deuil",
+            "silence"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Le comique provoque l'amusement et le rire, à l'opposé de la terreur et de la pitié du tragique."
         },
         {
           "id": "terminale_a1_francais_pl_l08_tonalites_litteraires_p03_q2",
-          "type": "mcq",
-          "prompt": "Parmi les formes du comique, on trouve :",
+          "type": "true_false",
+          "prompt": "La caricature et le raisonnement par l'absurde sont des formes du comique.",
           "options": [
-            "La fatalité implacable",
-            "Le champ lexical de la mort",
-            "La caricature et le raisonnement par l'absurde",
-            "La ponctuation forte du lyrisme"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Les formes du comique sont la fantaisie verbale, la caricature, les effets de surprise et le raisonnement par l'absurde."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : comme les jeux de mots ou les noms déformés, ils servent à faire rire."
         },
         {
           "id": "terminale_a1_francais_pl_l08_tonalites_litteraires_p03_q3",
-          "type": "mcq",
-          "prompt": "Le geste d'Harpagon qui se prend lui-même le bras relève :",
+          "type": "fill_words",
+          "prompt": "Dans L'Avare de Molière, Harpagon se prend lui-même le bras en croyant attraper le voleur : c'est un comique de ___.",
           "options": [
-            "Du comique de situation",
-            "De la tonalité tragique",
-            "De la tonalité lyrique",
-            "Du champ lexical de la souffrance"
+            "situation",
+            "mots",
+            "répétition"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le personnage se saisit lui-même comme s'il tenait le voleur : c'est la situation qui fait rire, c'est un comique de situation."
@@ -900,13 +876,12 @@ export const FR_TLE_PL_L08_TONALITES: CurriculumChapter = {
           "paragraphText": "Méthode : commence par l'effet que le texte cherche à produire sur le lecteur.\nTerreur, effroi et pitié pour le tragique ; expression des sentiments du locuteur pour le lyrique ; amusement et rire pour le comique.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l08_tonalites_litteraires_p04_q1",
-            "type": "mcq",
-            "prompt": "Pour identifier la tonalité dominante d'un texte, le premier repère est :",
+            "type": "fill_words",
+            "prompt": "Pour identifier la tonalité dominante d'un texte, le premier repère est l'effet visé sur le ___.",
             "options": [
-              "L'effet visé sur le lecteur",
-              "Le nombre de personnages",
-              "La date de naissance de l'auteur",
-              "La longueur des phrases"
+              "lecteur",
+              "titre",
+              "éditeur"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Chaque tonalité se définit par l'effet qu'elle produit : inspirer la pitié, traduire une émotion, provoquer le rire."
@@ -921,16 +896,14 @@ export const FR_TLE_PL_L08_TONALITES: CurriculumChapter = {
           "paragraphText": "La mort figure parmi les thèmes principaux du tragique, avec la souffrance et la fatalité.\nElle figure aussi parmi les thèmes du lyrisme, avec l'amour, la vie, la nature, la solitude et la fuite du temps.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l08_tonalites_litteraires_p04_q2",
-            "type": "mcq",
-            "prompt": "Le thème de la mort apparaît :",
+            "type": "true_false",
+            "prompt": "Le thème de la mort n'apparaît que dans la tonalité comique.",
             "options": [
-              "Uniquement dans la tonalité comique",
-              "Dans la tonalité tragique et aussi parmi les thèmes lyriques",
-              "Dans aucune des trois tonalités",
-              "Uniquement dans les comédies"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Un même thème ne suffit donc pas à trancher : il faut croiser thème, indices et effet dominant."
+            "explanation": "Faux : la mort apparaît dans la tonalité tragique et figure aussi parmi les thèmes lyriques."
           }
         },
         {
@@ -984,15 +957,14 @@ export const FR_TLE_PL_L08_TONALITES: CurriculumChapter = {
           "paragraphText": "Le tragique est très souvent associé au genre théâtral, et le comique surtout aux comédies.\nLe lyrisme, lui, se retrouve aussi bien dans la poésie, le roman et le théâtre : une tonalité n'est donc pas enfermée dans un seul genre.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l08_tonalites_litteraires_p04_q5",
-            "type": "mcq",
-            "prompt": "La tonalité lyrique se retrouve :",
+            "type": "fill_words",
+            "prompt": "La tonalité lyrique se retrouve dans la poésie, le roman et le ___.",
             "options": [
-              "Uniquement dans les comédies",
-              "Uniquement dans les tragédies",
-              "Dans la poésie, le roman et le théâtre",
-              "Dans aucun texte en prose"
+              "théâtre",
+              "dictionnaire",
+              "annuaire"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le lyrisme existe en poésie, mais aussi dans le roman et le théâtre (par exemple dans un roman comme Le Dernier Jour d'un condamné)."
           }
         },
@@ -1053,29 +1025,26 @@ export const FR_TLE_PL_L08_TONALITES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_francais_pl_l08_tonalites_litteraires_p04_q1",
-          "type": "mcq",
-          "prompt": "Pour identifier la tonalité dominante d'un texte, le premier repère est :",
+          "type": "fill_words",
+          "prompt": "Pour identifier la tonalité dominante d'un texte, le premier repère est l'effet visé sur le ___.",
           "options": [
-            "L'effet visé sur le lecteur",
-            "Le nombre de personnages",
-            "La date de naissance de l'auteur",
-            "La longueur des phrases"
+            "lecteur",
+            "titre",
+            "éditeur"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Chaque tonalité se définit par l'effet qu'elle produit : inspirer la pitié, traduire une émotion, provoquer le rire."
         },
         {
           "id": "terminale_a1_francais_pl_l08_tonalites_litteraires_p04_q2",
-          "type": "mcq",
-          "prompt": "Le thème de la mort apparaît :",
+          "type": "true_false",
+          "prompt": "Le thème de la mort n'apparaît que dans la tonalité comique.",
           "options": [
-            "Uniquement dans la tonalité comique",
-            "Dans la tonalité tragique et aussi parmi les thèmes lyriques",
-            "Dans aucune des trois tonalités",
-            "Uniquement dans les comédies"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Un même thème ne suffit donc pas à trancher : il faut croiser thème, indices et effet dominant."
+          "explanation": "Faux : la mort apparaît dans la tonalité tragique et figure aussi parmi les thèmes lyriques."
         },
         {
           "id": "terminale_a1_francais_pl_l08_tonalites_litteraires_p04_q3",
@@ -1105,15 +1074,14 @@ export const FR_TLE_PL_L08_TONALITES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_pl_l08_tonalites_litteraires_p04_q5",
-          "type": "mcq",
-          "prompt": "La tonalité lyrique se retrouve :",
+          "type": "fill_words",
+          "prompt": "La tonalité lyrique se retrouve dans la poésie, le roman et le ___.",
           "options": [
-            "Uniquement dans les comédies",
-            "Uniquement dans les tragédies",
-            "Dans la poésie, le roman et le théâtre",
-            "Dans aucun texte en prose"
+            "théâtre",
+            "dictionnaire",
+            "annuaire"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le lyrisme existe en poésie, mais aussi dans le roman et le théâtre (par exemple dans un roman comme Le Dernier Jour d'un condamné)."
         },
         {

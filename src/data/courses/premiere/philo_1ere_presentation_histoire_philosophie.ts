@@ -66,15 +66,14 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
           "paragraphText": "L'histoire de la philosophie se subdivise en quatre grandes périodes.\n• La période antique ou antiquité\n• Le Moyen Âge et la Renaissance\n• La période moderne\n• La période contemporaine",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p01_q2",
-            "type": "mcq",
-            "prompt": "Combien de grandes périodes compte l'histoire de la philosophie selon la leçon ?",
+            "type": "fill_words",
+            "prompt": "L’histoire de la philosophie compte ___ grandes périodes.",
             "options": [
-              "Trois périodes",
-              "Cinq périodes",
-              "Quatre périodes",
-              "Deux périodes"
+              "quatre",
+              "trois",
+              "cinq"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Antiquité, Moyen Âge et Renaissance, période moderne, période contemporaine : quatre grandes périodes."
           }
         },
@@ -108,13 +107,12 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
           "paragraphText": "Du point de vue philosophique, l'Antiquité se subdivise en trois sous-périodes.\n• La période présocratique, avant Socrate\n• La période socratique\n• La période post-socratique, après Socrate, Platon et Aristote",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p01_q4",
-            "type": "mcq",
-            "prompt": "Quelle sous-période vient avant Socrate dans l'Antiquité ?",
+            "type": "fill_words",
+            "prompt": "Dans l’Antiquité, la période qui vient avant Socrate est la période ___.",
             "options": [
-              "La période présocratique",
-              "La période post-socratique",
-              "La période moderne",
-              "La Renaissance"
+              "présocratique",
+              "post-socratique",
+              "moderne"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Les présocratiques sont les courants de pensée avant Socrate (470-399 avant J.-C.)."
@@ -150,16 +148,14 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
           "paragraphText": "Exemple : un élève dit Platon moderne, ses camarades le disent antique.\nLa recherche sur les auteurs de la période antique et leurs conceptions permet de trancher en faveur des camarades.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p01_q6",
-            "type": "mcq",
-            "prompt": "Dans l'histoire de la philosophie, Platon, élève de Socrate, doit être rangé :",
+            "type": "true_false",
+            "prompt": "Platon, élève de Socrate, appartient à la période moderne de l’histoire de la philosophie.",
             "options": [
-              "Dans la période contemporaine",
-              "Dans la période antique",
-              "Dans la période moderne",
-              "Au Moyen Âge"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Platon fait partie des penseurs socratiques de l'Antiquité, élève de Socrate."
+            "explanation": "Faux : Platon appartient à l’Antiquité (du VIe siècle avant J.-C. au Ve siècle après J.-C.)."
           }
         },
         {
@@ -211,15 +207,14 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
         },
         {
           "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p01_q2",
-          "type": "mcq",
-          "prompt": "Combien de grandes périodes compte l'histoire de la philosophie selon la leçon ?",
+          "type": "fill_words",
+          "prompt": "L’histoire de la philosophie compte ___ grandes périodes.",
           "options": [
-            "Trois périodes",
-            "Cinq périodes",
-            "Quatre périodes",
-            "Deux périodes"
+            "quatre",
+            "trois",
+            "cinq"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Antiquité, Moyen Âge et Renaissance, période moderne, période contemporaine : quatre grandes périodes."
         },
         {
@@ -237,13 +232,12 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
         },
         {
           "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p01_q4",
-          "type": "mcq",
-          "prompt": "Quelle sous-période vient avant Socrate dans l'Antiquité ?",
+          "type": "fill_words",
+          "prompt": "Dans l’Antiquité, la période qui vient avant Socrate est la période ___.",
           "options": [
-            "La période présocratique",
-            "La période post-socratique",
-            "La période moderne",
-            "La Renaissance"
+            "présocratique",
+            "post-socratique",
+            "moderne"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Les présocratiques sont les courants de pensée avant Socrate (470-399 avant J.-C.)."
@@ -263,16 +257,14 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
         },
         {
           "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p01_q6",
-          "type": "mcq",
-          "prompt": "Dans l'histoire de la philosophie, Platon, élève de Socrate, doit être rangé :",
+          "type": "true_false",
+          "prompt": "Platon, élève de Socrate, appartient à la période moderne de l’histoire de la philosophie.",
           "options": [
-            "Dans la période contemporaine",
-            "Dans la période antique",
-            "Dans la période moderne",
-            "Au Moyen Âge"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Platon fait partie des penseurs socratiques de l'Antiquité, élève de Socrate."
+          "explanation": "Faux : Platon appartient à l’Antiquité (du VIe siècle avant J.-C. au Ve siècle après J.-C.)."
         },
         {
           "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p01_relier",
@@ -328,13 +320,12 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
           "paragraphText": "• Ontologie : science qui s'interroge sur la signification de l'Être.\nLa question ontologique est le thème majeur de la période présocratique, époque des courants de pensée avant Socrate.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p02_q1",
-            "type": "mcq",
-            "prompt": "L'ontologie se définit comme :",
+            "type": "fill_words",
+            "prompt": "L’ontologie est la science qui s’interroge sur la signification de l’___.",
             "options": [
-              "La science qui s'interroge sur la signification de l'Être",
-              "L'art de soutenir une thèse et son contraire",
-              "La recherche du bonheur",
-              "L'étude des cités et des lois"
+              "Être",
+              "art",
+              "univers"
             ],
             "correctAnswerIndex": 0,
             "explanation": "C'est la définition de la leçon : l'ontologie interroge la signification de l'Être."
@@ -349,15 +340,14 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
           "paragraphText": "Héraclite, philosophe présocratique grec né vers 540 avant J.-C. à Éphèse et mort vers 470 avant J.-C., est surnommé « l'obscur » à cause de la nature énigmatique de ses écrits.\nSes œuvres nous sont parvenues sous forme de fragments.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p02_q2",
-            "type": "mcq",
-            "prompt": "Pourquoi Héraclite est-il surnommé « l'obscur » ?",
+            "type": "fill_words",
+            "prompt": "Héraclite est surnommé « l’___ » à cause de la nature énigmatique de ses écrits.",
             "options": [
-              "Parce qu'il n'a rien écrit",
-              "Parce qu'il vivait caché",
-              "À cause de la nature énigmatique de ses écrits",
-              "Parce qu'il était esclave"
+              "obscur",
+              "éclairé",
+              "aveugle"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le surnom vient de la nature énigmatique de ses écrits, parvenus sous forme de fragments."
           }
         },
@@ -391,16 +381,14 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
           "paragraphText": "Exemple, chez Héraclite : « On ne peut pas descendre deux fois dans le même fleuve. »\nCette phrase traduit l'écoulement, l'instabilité, le mouvement, le changement perpétuel de la matière qui, sans commencer ni finir, naît et meurt.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p02_q4",
-            "type": "mcq",
-            "prompt": "La phrase du fleuve chez Héraclite traduit :",
+            "type": "true_false",
+            "prompt": "Chez Héraclite, l’image du fleuve traduit l’écoulement et le changement perpétuel des choses.",
             "options": [
-              "La permanence de l'Être",
-              "L'immobilité du monde",
-              "La certitude absolue",
-              "L'écoulement et le changement perpétuel"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le fleuve toujours différent illustre l'instabilité et le mouvement qui caractérisent l'Être chez Héraclite."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : on ne se baigne jamais deux fois dans le même fleuve ; pour Héraclite, l’Être est devenir."
           }
         },
         {
@@ -481,28 +469,26 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
       "exercises": [
         {
           "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p02_q1",
-          "type": "mcq",
-          "prompt": "L'ontologie se définit comme :",
+          "type": "fill_words",
+          "prompt": "L’ontologie est la science qui s’interroge sur la signification de l’___.",
           "options": [
-            "La science qui s'interroge sur la signification de l'Être",
-            "L'art de soutenir une thèse et son contraire",
-            "La recherche du bonheur",
-            "L'étude des cités et des lois"
+            "Être",
+            "art",
+            "univers"
           ],
           "correctAnswerIndex": 0,
           "explanation": "C'est la définition de la leçon : l'ontologie interroge la signification de l'Être."
         },
         {
           "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p02_q2",
-          "type": "mcq",
-          "prompt": "Pourquoi Héraclite est-il surnommé « l'obscur » ?",
+          "type": "fill_words",
+          "prompt": "Héraclite est surnommé « l’___ » à cause de la nature énigmatique de ses écrits.",
           "options": [
-            "Parce qu'il n'a rien écrit",
-            "Parce qu'il vivait caché",
-            "À cause de la nature énigmatique de ses écrits",
-            "Parce qu'il était esclave"
+            "obscur",
+            "éclairé",
+            "aveugle"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le surnom vient de la nature énigmatique de ses écrits, parvenus sous forme de fragments."
         },
         {
@@ -520,16 +506,14 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
         },
         {
           "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p02_q4",
-          "type": "mcq",
-          "prompt": "La phrase du fleuve chez Héraclite traduit :",
+          "type": "true_false",
+          "prompt": "Chez Héraclite, l’image du fleuve traduit l’écoulement et le changement perpétuel des choses.",
           "options": [
-            "La permanence de l'Être",
-            "L'immobilité du monde",
-            "La certitude absolue",
-            "L'écoulement et le changement perpétuel"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le fleuve toujours différent illustre l'instabilité et le mouvement qui caractérisent l'Être chez Héraclite."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : on ne se baigne jamais deux fois dans le même fleuve ; pour Héraclite, l’Être est devenir."
         },
         {
           "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p02_q5",
@@ -612,15 +596,14 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
           "paragraphText": "Parménide (vers 544 à vers 450 avant J.-C.), contemporain d'Héraclite, a pour courant philosophique l'immobilisme.\nIl est considéré comme le père de l'ontologie éléatique.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p03_q1",
-            "type": "mcq",
-            "prompt": "Parménide est considéré comme :",
+            "type": "fill_words",
+            "prompt": "Parménide est considéré comme le père de l’ontologie ___.",
             "options": [
-              "Le fondateur de l'école sceptique",
-              "Le père de l'ontologie éléatique",
-              "Le fondateur de l'épicurisme",
-              "Un maître de la rhétorique"
+              "éléatique",
+              "sceptique",
+              "chrétienne"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La présentation de l'auteur le dit : père de l'ontologie éléatique, son courant est l'immobilisme."
           }
         },
@@ -654,13 +637,12 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
           "paragraphText": "• Incréé : qui existe sans avoir été créé.\n• Impérissable : qui ne disparaît pas, qui ne prend pas fin.\n• Immobile : qui n'est pas en mouvement.\n• Éternel : qui dure toujours, qui est permanent.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p03_q3",
-            "type": "mcq",
-            "prompt": "Les caractères de l'Être chez Parménide sont :",
+            "type": "fill_words",
+            "prompt": "Chez Parménide, l’Être est incréé, impérissable, ___ et éternel.",
             "options": [
-              "Incréé, impérissable, immobile et éternel",
-              "Changeant, mobile et périssable",
-              "Multiple, discontinu et temporaire",
-              "Relatif à chaque individu"
+              "immobile",
+              "changeant",
+              "multiple"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le texte accumule les signes : l'Être est incréé, impérissable, immobile, éternel, un et continu."
@@ -675,16 +657,14 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
           "paragraphText": "Piège : traiter le Non-Être comme une chose pensable chez Parménide.\nOn ne peut saisir par l'esprit le Non-Être, puisqu'il est hors de notre portée, ni l'exprimer par des paroles : c'est la même chose que penser et être.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p03_q4",
-            "type": "mcq",
-            "prompt": "Pourquoi le Non-Être est-il rejeté par Parménide ?",
+            "type": "true_false",
+            "prompt": "Parménide accepte le Non-Être, car on peut le saisir par l’esprit et l’exprimer par des paroles.",
             "options": [
-              "Parce qu'il est trop difficile à imaginer",
-              "Parce qu'il est caché dans la caverne",
-              "Parce qu'on ne peut ni le saisir par l'esprit ni l'exprimer par des paroles",
-              "Parce qu'il dépend des sensations"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le Non-Être n'est rien : impensable et inexprimable, il faut dire et penser que l'Être est."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : il le rejette justement parce qu’on ne peut ni le saisir par l’esprit ni l’exprimer par des paroles."
           }
         },
         {
@@ -765,15 +745,14 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
       "exercises": [
         {
           "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p03_q1",
-          "type": "mcq",
-          "prompt": "Parménide est considéré comme :",
+          "type": "fill_words",
+          "prompt": "Parménide est considéré comme le père de l’ontologie ___.",
           "options": [
-            "Le fondateur de l'école sceptique",
-            "Le père de l'ontologie éléatique",
-            "Le fondateur de l'épicurisme",
-            "Un maître de la rhétorique"
+            "éléatique",
+            "sceptique",
+            "chrétienne"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La présentation de l'auteur le dit : père de l'ontologie éléatique, son courant est l'immobilisme."
         },
         {
@@ -791,29 +770,26 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
         },
         {
           "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p03_q3",
-          "type": "mcq",
-          "prompt": "Les caractères de l'Être chez Parménide sont :",
+          "type": "fill_words",
+          "prompt": "Chez Parménide, l’Être est incréé, impérissable, ___ et éternel.",
           "options": [
-            "Incréé, impérissable, immobile et éternel",
-            "Changeant, mobile et périssable",
-            "Multiple, discontinu et temporaire",
-            "Relatif à chaque individu"
+            "immobile",
+            "changeant",
+            "multiple"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le texte accumule les signes : l'Être est incréé, impérissable, immobile, éternel, un et continu."
         },
         {
           "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p03_q4",
-          "type": "mcq",
-          "prompt": "Pourquoi le Non-Être est-il rejeté par Parménide ?",
+          "type": "true_false",
+          "prompt": "Parménide accepte le Non-Être, car on peut le saisir par l’esprit et l’exprimer par des paroles.",
           "options": [
-            "Parce qu'il est trop difficile à imaginer",
-            "Parce qu'il est caché dans la caverne",
-            "Parce qu'on ne peut ni le saisir par l'esprit ni l'exprimer par des paroles",
-            "Parce qu'il dépend des sensations"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le Non-Être n'est rien : impensable et inexprimable, il faut dire et penser que l'Être est."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : il le rejette justement parce qu’on ne peut ni le saisir par l’esprit ni l’exprimer par des paroles."
         },
         {
           "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p03_q5",
@@ -896,16 +872,14 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
           "paragraphText": "• Sophistes : maîtres de la rhétorique, professeurs d'éloquence, du discours flatteur et séduisant.\nMarchands du savoir, ils apprennent à leurs élèves la dialectique, l'art de soutenir une thèse et son contraire.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p04_q1",
-            "type": "mcq",
-            "prompt": "Contemporains de Socrate, comment définit-on les sophistes ?",
+            "type": "true_false",
+            "prompt": "Les sophistes, contemporains de Socrate, étaient des maîtres de la rhétorique, marchands du savoir.",
             "options": [
-              "Des fondateurs d'écoles sceptiques",
-              "Des maîtres de la rhétorique, marchands du savoir",
-              "Des Pères de l'Église",
-              "Des élèves d'Aristote au Lycée"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Maîtres de la rhétorique et marchands du savoir : c'est la présentation des sophistes dans la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : ils enseignaient l’art de persuader contre rémunération."
           }
         },
         {
@@ -917,15 +891,14 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
           "paragraphText": "Les sophistes font la promotion de l'homme, unique source de toutes les valeurs.\nDu coup, la vérité, c'est-à-dire la connaissance, devient relative à chaque individu.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p04_q2",
-            "type": "mcq",
-            "prompt": "Chez les sophistes, la vérité devient :",
+            "type": "fill_words",
+            "prompt": "Chez les sophistes, la vérité devient ___ à chaque individu.",
             "options": [
-              "Universelle et absolue",
-              "Intelligible et éternelle",
-              "Relative à chaque individu",
-              "Impossible à distinguer de la science"
+              "relative",
+              "étrangère",
+              "inutile"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "L'homme étant l'unique source de toutes les valeurs, la vérité est relative à chaque individu."
           }
         },
@@ -959,13 +932,12 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
           "paragraphText": "Exemple : dans le Gorgias de Platon, Calliclès soutient que la nature montre, chez les animaux comme dans les cités, qu'il est juste que le plus fort commande au plus faible et l'emporte sur lui.\nLes lois, au contraire, sont établies par les faibles et la multitude, à leur profit.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p04_q4",
-            "type": "mcq",
-            "prompt": "Selon Calliclès, les lois sont établies par :",
+            "type": "fill_words",
+            "prompt": "Selon Calliclès, les lois sont établies par les faibles et la ___, à leur profit.",
             "options": [
-              "Les faibles et la multitude, à leur profit",
-              "Les plus forts et les plus capables",
-              "Les philosophes désintéressés",
-              "Les dieux de la cité"
+              "multitude",
+              "noblesse",
+              "royauté"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Pour Calliclès, les faibles établissent les lois pour se protéger et brider les plus forts."
@@ -1049,28 +1021,25 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
       "exercises": [
         {
           "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p04_q1",
-          "type": "mcq",
-          "prompt": "Contemporains de Socrate, comment définit-on les sophistes ?",
+          "type": "true_false",
+          "prompt": "Les sophistes, contemporains de Socrate, étaient des maîtres de la rhétorique, marchands du savoir.",
           "options": [
-            "Des fondateurs d'écoles sceptiques",
-            "Des maîtres de la rhétorique, marchands du savoir",
-            "Des Pères de l'Église",
-            "Des élèves d'Aristote au Lycée"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Maîtres de la rhétorique et marchands du savoir : c'est la présentation des sophistes dans la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : ils enseignaient l’art de persuader contre rémunération."
         },
         {
           "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p04_q2",
-          "type": "mcq",
-          "prompt": "Chez les sophistes, la vérité devient :",
+          "type": "fill_words",
+          "prompt": "Chez les sophistes, la vérité devient ___ à chaque individu.",
           "options": [
-            "Universelle et absolue",
-            "Intelligible et éternelle",
-            "Relative à chaque individu",
-            "Impossible à distinguer de la science"
+            "relative",
+            "étrangère",
+            "inutile"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "L'homme étant l'unique source de toutes les valeurs, la vérité est relative à chaque individu."
         },
         {
@@ -1088,13 +1057,12 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
         },
         {
           "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p04_q4",
-          "type": "mcq",
-          "prompt": "Selon Calliclès, les lois sont établies par :",
+          "type": "fill_words",
+          "prompt": "Selon Calliclès, les lois sont établies par les faibles et la ___, à leur profit.",
           "options": [
-            "Les faibles et la multitude, à leur profit",
-            "Les plus forts et les plus capables",
-            "Les philosophes désintéressés",
-            "Les dieux de la cité"
+            "multitude",
+            "noblesse",
+            "royauté"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Pour Calliclès, les faibles établissent les lois pour se protéger et brider les plus forts."
@@ -1180,15 +1148,14 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
           "paragraphText": "Platon (427-347 avant J.-C.), citoyen athénien, rencontre Socrate à vingt ans et reste son élève huit ans.\nÀ quarante ans, il fonde à Athènes son école philosophique appelée Académie ; ses dialogues restituent les enseignements de Socrate.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p05_q1",
-            "type": "mcq",
-            "prompt": "L'école philosophique fondée par Platon à Athènes s'appelle :",
+            "type": "fill_words",
+            "prompt": "L’école philosophique fondée par Platon à Athènes s’appelle l’___.",
             "options": [
-              "Le Lycée",
-              "L'Académie",
-              "Le Jardin",
-              "L'école sceptique"
+              "Académie",
+              "Agora",
+              "Arène"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Platon fonde l'Académie à quarante ans ; le Lycée est l'école d'Aristote."
           }
         },
@@ -1201,15 +1168,14 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
           "paragraphText": "Exemple : des hommes enchaînés depuis l'enfance dans une caverne ne voient que les ombres projetées par un feu sur la paroi.\nDe tels hommes n'attribueront de réalité qu'aux ombres des objets fabriqués.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p05_q2",
-            "type": "mcq",
-            "prompt": "Les prisonniers de la caverne prennent pour réels :",
+            "type": "fill_words",
+            "prompt": "Dans l’allégorie de la caverne de Platon, les prisonniers prennent pour réelles les ___ projetées sur la paroi.",
             "options": [
-              "Les objets portés le long du mur",
-              "Le soleil hors de la caverne",
-              "Les ombres projetées sur la paroi",
-              "Les Idées intelligibles"
+              "ombres",
+              "statues",
+              "flammes"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Enchaînés la tête immobile, ils n'ont jamais vu autre chose que les ombres et les prennent pour des objets réels."
           }
         },
@@ -1264,16 +1230,14 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
           "paragraphText": "Piège : croire que percevoir suffit à connaître scientifiquement chez Aristote.\nLa sensation porte nécessairement sur l'individuel, tandis que la science consiste dans la connaissance universelle : l'universel, ce qui est toujours et partout, ne peut pas être perçu.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p05_q5",
-            "type": "mcq",
-            "prompt": "Pourquoi n'y a-t-il pas de science par la sensation seule, chez Aristote ?",
+            "type": "true_false",
+            "prompt": "Pour Aristote, la sensation seule suffit à produire la science.",
             "options": [
-              "Parce que les sens sont toujours faux",
-              "Parce que la sensation porte sur l'individuel alors que la science est connaissance de l'universel",
-              "Parce que la démonstration est impossible",
-              "Parce que l'universel est une opinion"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Même percevoir un triangle ne donne pas la science : il faudrait encore la démonstration de l'universel."
+            "explanation": "Faux : la sensation porte sur l’individuel, alors que la science est connaissance de l’universel."
           }
         },
         {
@@ -1333,28 +1297,26 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
       "exercises": [
         {
           "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p05_q1",
-          "type": "mcq",
-          "prompt": "L'école philosophique fondée par Platon à Athènes s'appelle :",
+          "type": "fill_words",
+          "prompt": "L’école philosophique fondée par Platon à Athènes s’appelle l’___.",
           "options": [
-            "Le Lycée",
-            "L'Académie",
-            "Le Jardin",
-            "L'école sceptique"
+            "Académie",
+            "Agora",
+            "Arène"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Platon fonde l'Académie à quarante ans ; le Lycée est l'école d'Aristote."
         },
         {
           "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p05_q2",
-          "type": "mcq",
-          "prompt": "Les prisonniers de la caverne prennent pour réels :",
+          "type": "fill_words",
+          "prompt": "Dans l’allégorie de la caverne de Platon, les prisonniers prennent pour réelles les ___ projetées sur la paroi.",
           "options": [
-            "Les objets portés le long du mur",
-            "Le soleil hors de la caverne",
-            "Les ombres projetées sur la paroi",
-            "Les Idées intelligibles"
+            "ombres",
+            "statues",
+            "flammes"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Enchaînés la tête immobile, ils n'ont jamais vu autre chose que les ombres et les prennent pour des objets réels."
         },
         {
@@ -1385,16 +1347,14 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
         },
         {
           "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p05_q5",
-          "type": "mcq",
-          "prompt": "Pourquoi n'y a-t-il pas de science par la sensation seule, chez Aristote ?",
+          "type": "true_false",
+          "prompt": "Pour Aristote, la sensation seule suffit à produire la science.",
           "options": [
-            "Parce que les sens sont toujours faux",
-            "Parce que la sensation porte sur l'individuel alors que la science est connaissance de l'universel",
-            "Parce que la démonstration est impossible",
-            "Parce que l'universel est une opinion"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Même percevoir un triangle ne donne pas la science : il faudrait encore la démonstration de l'universel."
+          "explanation": "Faux : la sensation porte sur l’individuel, alors que la science est connaissance de l’universel."
         },
         {
           "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p05_q6",
@@ -1527,13 +1487,12 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
           "paragraphText": "Démarche du sceptique : philosopher sur les jugements, tomber dans des contradictions d'égale force, se trouver incapable de juger.\nIl suspend alors son jugement, et à cette suspension fait suite la quiétude en matière d'opinions.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p06_q4",
-            "type": "mcq",
-            "prompt": "Chez le sceptique, la quiétude survient après :",
+            "type": "fill_words",
+            "prompt": "Chez le sceptique, la quiétude survient après la ___ du jugement.",
             "options": [
-              "La suspension du jugement",
-              "L'affirmation d'une vérité absolue",
-              "La poursuite des biens extérieurs",
-              "La démonstration universelle"
+              "suspension",
+              "certitude",
+              "affirmation"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Les contradictions d'égale force conduisent à suspendre le jugement, et la quiétude suit heureusement."
@@ -1548,16 +1507,14 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
           "paragraphText": "Piège : chercher le bonheur en poursuivant ce qu'on croit un bien par nature.\nCelui qui croit qu'une chose est par nature bonne ou mauvaise se trouble à tout propos : il craint de perdre le bien et poursuit sans mesure ce qu'il croit être un bienfait.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p06_q5",
-            "type": "mcq",
-            "prompt": "Selon le texte, celui qui croit une chose par nature bonne ou mauvaise :",
+            "type": "true_false",
+            "prompt": "Pour les sceptiques, celui qui croit une chose bonne ou mauvaise par nature se trouble à tout propos.",
             "options": [
-              "Atteint immédiatement la quiétude",
-              "Se trouble à tout propos et craint de perdre son bien",
-              "Devient indifférent à tout",
-              "Suspend son jugement"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "C'est le trouble décrit par Sextus Empiricus, à l'opposé de la quiétude du sceptique."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : il craint sans cesse de perdre son bien ; le sceptique, lui, suspend son jugement et trouve la quiétude."
           }
         },
         {
@@ -1569,15 +1526,14 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
           "paragraphText": "• Épochè : suspension du jugement.\n• Aphasie : silence absolu.\nPour l'auteur, la vérité n'existe pas car l'esprit humain est incapable de l'atteindre ; épochè et aphasie conduisent à la quiétude, synonyme de bonheur.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p06_q6",
-            "type": "mcq",
-            "prompt": "L'épochè désigne, dans la position sceptique :",
+            "type": "fill_words",
+            "prompt": "Dans la position sceptique, l’___ désigne la suspension du jugement.",
             "options": [
-              "La démonstration par l'universel",
-              "L'amour de Dieu",
-              "La suspension du jugement",
-              "La satisfaction des désirs naturels"
+              "épochè",
+              "ataraxie",
+              "idée"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Épochè (suspension du jugement) et aphasie (silence absolu) sont requises pour la vie équilibrée du sceptique."
           }
         },
@@ -1656,41 +1612,37 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
         },
         {
           "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p06_q4",
-          "type": "mcq",
-          "prompt": "Chez le sceptique, la quiétude survient après :",
+          "type": "fill_words",
+          "prompt": "Chez le sceptique, la quiétude survient après la ___ du jugement.",
           "options": [
-            "La suspension du jugement",
-            "L'affirmation d'une vérité absolue",
-            "La poursuite des biens extérieurs",
-            "La démonstration universelle"
+            "suspension",
+            "certitude",
+            "affirmation"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Les contradictions d'égale force conduisent à suspendre le jugement, et la quiétude suit heureusement."
         },
         {
           "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p06_q5",
-          "type": "mcq",
-          "prompt": "Selon le texte, celui qui croit une chose par nature bonne ou mauvaise :",
+          "type": "true_false",
+          "prompt": "Pour les sceptiques, celui qui croit une chose bonne ou mauvaise par nature se trouble à tout propos.",
           "options": [
-            "Atteint immédiatement la quiétude",
-            "Se trouble à tout propos et craint de perdre son bien",
-            "Devient indifférent à tout",
-            "Suspend son jugement"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "C'est le trouble décrit par Sextus Empiricus, à l'opposé de la quiétude du sceptique."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : il craint sans cesse de perdre son bien ; le sceptique, lui, suspend son jugement et trouve la quiétude."
         },
         {
           "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p06_q6",
-          "type": "mcq",
-          "prompt": "L'épochè désigne, dans la position sceptique :",
+          "type": "fill_words",
+          "prompt": "Dans la position sceptique, l’___ désigne la suspension du jugement.",
           "options": [
-            "La démonstration par l'universel",
-            "L'amour de Dieu",
-            "La suspension du jugement",
-            "La satisfaction des désirs naturels"
+            "épochè",
+            "ataraxie",
+            "idée"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Épochè (suspension du jugement) et aphasie (silence absolu) sont requises pour la vie équilibrée du sceptique."
         },
         {
@@ -1789,15 +1741,14 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
           "paragraphText": "Exemple de la Lettre à Ménécée : les mets simples donnent un plaisir égal à celui d'un régime somptueux, une fois supprimée la douleur du besoin.\nDu pain d'orge et de l'eau donnent le plaisir extrême lorsqu'on les porte à sa bouche dans le besoin.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p07_q3",
-            "type": "mcq",
-            "prompt": "L'exemple du pain d'orge et de l'eau montre que :",
+            "type": "fill_words",
+            "prompt": "Pour Épicure, le pain d’orge et l’eau donnent un plaisir égal à un régime ___ quand le besoin est supprimé.",
             "options": [
-              "Le plaisir exige un régime somptueux",
-              "Il faut poursuivre les désirs vains",
-              "Les mets simples donnent un plaisir égal au régime somptueux quand le besoin est supprimé",
-              "La sensation est sans rapport avec le bonheur"
+              "somptueux",
+              "pauvre",
+              "malade"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le plaisir épicurien est simple et mesuré : ce qui est naturel est facile à se procurer, ce qui est vain est difficile à obtenir."
           }
         },
@@ -1810,15 +1761,14 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
           "paragraphText": "• Ce qui dépend de nous : nos jugements, nos tendances, nos désirs, nos aversions, en un mot tout ce qui est opération de notre âme.\n• Ce qui ne dépend pas de nous : le corps, la fortune, les témoignages de considération, les charges publiques.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p07_q4",
-            "type": "mcq",
-            "prompt": "Selon Épictète, lequel de ces éléments dépend de nous ?",
+            "type": "fill_words",
+            "prompt": "Selon Épictète, nos jugements et nos ___ dépendent de nous.",
             "options": [
-              "La fortune",
-              "Le corps",
-              "Les charges publiques",
-              "Nos jugements et nos désirs"
+              "désirs",
+              "richesses",
+              "charges publiques"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Jugements, tendances, désirs et aversions sont opérations de notre âme : ils dépendent de nous et sont libres par nature."
           }
         },
@@ -1852,16 +1802,14 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
           "paragraphText": "L'homme libre et heureux, dans la position stoïcienne rapportée par la leçon, se conforme à la nature et suit la raison.\nIl se détache des biens extérieurs et fait preuve d'une indifférence totale à l'égard des opinions. Zénon de Cittium est le fondateur du stoïcisme.",
           "exercise": {
             "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p07_q6",
-            "type": "mcq",
-            "prompt": "L'homme stoïcien libre et heureux est celui qui :",
+            "type": "true_false",
+            "prompt": "L’homme stoïcien libre et heureux donne libre cours à toutes ses passions.",
             "options": [
-              "Donne libre cours à toutes ses passions",
-              "Se conforme à la nature, suit la raison et se détache des biens extérieurs",
-              "Recherche la gloire auprès des hommes",
-              "Satisfait ses désirs vains"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Conformité à la nature, raison, détachement des biens extérieurs et indifférence aux opinions : c'est la position stoïcienne de la leçon."
+            "explanation": "Faux : il se conforme à la nature, suit la raison et se détache des biens extérieurs."
           }
         },
         {
@@ -1926,28 +1874,26 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
         },
         {
           "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p07_q3",
-          "type": "mcq",
-          "prompt": "L'exemple du pain d'orge et de l'eau montre que :",
+          "type": "fill_words",
+          "prompt": "Pour Épicure, le pain d’orge et l’eau donnent un plaisir égal à un régime ___ quand le besoin est supprimé.",
           "options": [
-            "Le plaisir exige un régime somptueux",
-            "Il faut poursuivre les désirs vains",
-            "Les mets simples donnent un plaisir égal au régime somptueux quand le besoin est supprimé",
-            "La sensation est sans rapport avec le bonheur"
+            "somptueux",
+            "pauvre",
+            "malade"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le plaisir épicurien est simple et mesuré : ce qui est naturel est facile à se procurer, ce qui est vain est difficile à obtenir."
         },
         {
           "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p07_q4",
-          "type": "mcq",
-          "prompt": "Selon Épictète, lequel de ces éléments dépend de nous ?",
+          "type": "fill_words",
+          "prompt": "Selon Épictète, nos jugements et nos ___ dépendent de nous.",
           "options": [
-            "La fortune",
-            "Le corps",
-            "Les charges publiques",
-            "Nos jugements et nos désirs"
+            "désirs",
+            "richesses",
+            "charges publiques"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Jugements, tendances, désirs et aversions sont opérations de notre âme : ils dépendent de nous et sont libres par nature."
         },
         {
@@ -1965,16 +1911,14 @@ export const PHILO_1ERE_L06_PRESENTATION_HISTOIRE_PHILOSOPHIE: CurriculumChapter
         },
         {
           "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p07_q6",
-          "type": "mcq",
-          "prompt": "L'homme stoïcien libre et heureux est celui qui :",
+          "type": "true_false",
+          "prompt": "L’homme stoïcien libre et heureux donne libre cours à toutes ses passions.",
           "options": [
-            "Donne libre cours à toutes ses passions",
-            "Se conforme à la nature, suit la raison et se détache des biens extérieurs",
-            "Recherche la gloire auprès des hommes",
-            "Satisfait ses désirs vains"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Conformité à la nature, raison, détachement des biens extérieurs et indifférence aux opinions : c'est la position stoïcienne de la leçon."
+          "explanation": "Faux : il se conforme à la nature, suit la raison et se détache des biens extérieurs."
         },
         {
           "id": "premiere_philo_histoire_philosophie_l06_presentation_histoire_philosophie_p07_relier",

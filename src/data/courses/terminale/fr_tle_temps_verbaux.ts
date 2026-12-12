@@ -88,15 +88,14 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
           "paragraphText": "• Passé simple : temps qui présente l'action comme achevée, comme ponctuelle.\nIl marque une action brève dans le passé qui ne dure pas, comme dans cette phrase de Cheikh Hamidou Kane : « Il répéta la phrase sans broncher ».",
           "exercise": {
             "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p01_q3",
-            "type": "mcq",
-            "prompt": "Le passé simple présente l'action comme :",
+            "type": "fill_words",
+            "prompt": "Le passé simple présente l'action comme achevée et ___, brève dans le passé.",
             "options": [
-              "Durable et descriptive",
-              "Future et proche",
-              "Achevée et ponctuelle, brève dans le passé",
-              "Incertaine et souhaitée"
+              "ponctuelle",
+              "durable",
+              "répétée"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le passé simple présente une action achevée, ponctuelle, brève, qui ne dure pas."
           }
         },
@@ -109,16 +108,14 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
           "paragraphText": "• Imparfait : temps qui présente une action qui dure dans le passé.\nIl a une valeur descriptive et itérative (de répétition), comme dans cette phrase de Diégou Bailly : « Pendant que sa Mercedes avalait des kilomètres, madame Tressia se laissait emporter par la rêverie ».",
           "exercise": {
             "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p01_q4",
-            "type": "mcq",
-            "prompt": "L'imparfait a pour valeurs :",
+            "type": "true_false",
+            "prompt": "L'imparfait présente l'action comme brève et ponctuelle.",
             "options": [
-              "L'ordre et l'interdiction",
-              "Le futur proche uniquement",
-              "L'action brève et ponctuelle",
-              "La durée dans le passé, la description et la répétition"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "L'imparfait présente une action qui dure dans le passé : il a une valeur descriptive et itérative."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : l'imparfait exprime la durée dans le passé, la description et la répétition ; l'action brève relève du passé simple."
           }
         },
         {
@@ -130,13 +127,12 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
           "paragraphText": "Piège : dans « Hier, je sors faire des courses », le présent ne situe pas l'action au moment où l'on parle.\nL'indice « Hier » montre qu'il s'agit de faits passés rendus vivants : c'est un présent de narration, dans le système du récit.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p01_q5",
-            "type": "mcq",
-            "prompt": "Dans « Hier, je sors faire des courses et qu'est-ce que je vois ? », le présent est :",
+            "type": "fill_words",
+            "prompt": "Dans « Hier, je sors faire des courses et qu'est-ce que je vois ? », le présent est un présent de ___.",
             "options": [
-              "Un présent de narration qui rend des faits passés plus vivants",
-              "Un présent de vérité générale",
-              "Un présent de futur proche",
-              "Un présent d'énonciation ordinaire du discours"
+              "narration",
+              "vérité générale",
+              "futur proche"
             ],
             "correctAnswerIndex": 0,
             "explanation": "« Hier » situe les faits dans le passé : le présent les rend plus vivants, c'est un présent de narration."
@@ -225,39 +221,35 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p01_q3",
-          "type": "mcq",
-          "prompt": "Le passé simple présente l'action comme :",
+          "type": "fill_words",
+          "prompt": "Le passé simple présente l'action comme achevée et ___, brève dans le passé.",
           "options": [
-            "Durable et descriptive",
-            "Future et proche",
-            "Achevée et ponctuelle, brève dans le passé",
-            "Incertaine et souhaitée"
+            "ponctuelle",
+            "durable",
+            "répétée"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le passé simple présente une action achevée, ponctuelle, brève, qui ne dure pas."
         },
         {
           "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p01_q4",
-          "type": "mcq",
-          "prompt": "L'imparfait a pour valeurs :",
+          "type": "true_false",
+          "prompt": "L'imparfait présente l'action comme brève et ponctuelle.",
           "options": [
-            "L'ordre et l'interdiction",
-            "Le futur proche uniquement",
-            "L'action brève et ponctuelle",
-            "La durée dans le passé, la description et la répétition"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "L'imparfait présente une action qui dure dans le passé : il a une valeur descriptive et itérative."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : l'imparfait exprime la durée dans le passé, la description et la répétition ; l'action brève relève du passé simple."
         },
         {
           "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p01_q5",
-          "type": "mcq",
-          "prompt": "Dans « Hier, je sors faire des courses et qu'est-ce que je vois ? », le présent est :",
+          "type": "fill_words",
+          "prompt": "Dans « Hier, je sors faire des courses et qu'est-ce que je vois ? », le présent est un présent de ___.",
           "options": [
-            "Un présent de narration qui rend des faits passés plus vivants",
-            "Un présent de vérité générale",
-            "Un présent de futur proche",
-            "Un présent d'énonciation ordinaire du discours"
+            "narration",
+            "vérité générale",
+            "futur proche"
           ],
           "correctAnswerIndex": 0,
           "explanation": "« Hier » situe les faits dans le passé : le présent les rend plus vivants, c'est un présent de narration."
@@ -330,15 +322,14 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
           "paragraphText": "• Plus-que-parfait : temps qui indique une action passée à un moment indéterminé avant une autre action passée.\nIl marque l'antériorité par rapport à l'imparfait, comme dans l'exemple de Kourouma : « Les soleils des indépendances s'étaient annoncés comme un orage lointain ».",
           "exercise": {
             "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p02_q1",
-            "type": "mcq",
-            "prompt": "Le plus-que-parfait marque :",
+            "type": "fill_words",
+            "prompt": "Le plus-que-parfait marque l'antériorité par rapport à l'___, à un moment indéterminé.",
             "options": [
-              "Une action au moment où l'on parle",
-              "L'antériorité par rapport à l'imparfait, à un moment indéterminé",
-              "Un ordre donné au lecteur",
-              "Un futur proche"
+              "imparfait",
+              "impératif",
+              "infinitif"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Le plus-que-parfait exprime une action passée antérieure à une autre action passée, le plus souvent à l'imparfait."
           }
         },
@@ -393,16 +384,14 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
           "paragraphText": "Les temps du récit s'utilisent le plus souvent par couples.\nCes couples sont : présent et passé composé, imparfait et passé simple, imparfait et plus-que-parfait, passé simple et passé antérieur.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p02_q4",
-            "type": "mcq",
-            "prompt": "Les temps du récit s'utilisent souvent par couples. Parmi ces couples, on trouve :",
+            "type": "true_false",
+            "prompt": "Dans le récit, l'imparfait et le plus-que-parfait s'emploient souvent en couple.",
             "options": [
-              "Présent et futur simple uniquement",
-              "Subjonctif et impératif",
-              "Imparfait et plus-que-parfait",
-              "Passé antérieur et futur proche"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Les quatre couples sont : présent / passé composé, imparfait / passé simple, imparfait / plus-que-parfait, passé simple / passé antérieur."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le plus-que-parfait exprime ce qui s'est passé avant l'action à l'imparfait."
           }
         },
         {
@@ -435,15 +424,14 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
           "paragraphText": "Exemple de plus-que-parfait, tiré d'Ahmadou Kourouma : « Les soleils des indépendances s'étaient annoncés comme un orage lointain ».\nLe verbe s'étaient annoncés situe l'annonce avant un autre moment passé du récit.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p02_q6",
-            "type": "mcq",
-            "prompt": "Dans « Les soleils des indépendances s'étaient annoncés comme un orage lointain » (Kourouma), le verbe « s'étaient annoncés » est :",
+            "type": "fill_words",
+            "prompt": "Dans « Les soleils des indépendances s'étaient annoncés comme un orage lointain », le verbe « s'étaient annoncés » est au ___.",
             "options": [
-              "Au passé simple",
-              "A l'imparfait",
-              "Au présent de narration",
-              "Au plus-que-parfait"
+              "plus-que-parfait",
+              "passé simple",
+              "passé antérieur"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Auxiliaire être à l'imparfait (« s'étaient ») et participe passé (« annoncés ») : c'est un plus-que-parfait, marque d'antériorité."
           }
         },
@@ -483,15 +471,14 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p02_q1",
-          "type": "mcq",
-          "prompt": "Le plus-que-parfait marque :",
+          "type": "fill_words",
+          "prompt": "Le plus-que-parfait marque l'antériorité par rapport à l'___, à un moment indéterminé.",
           "options": [
-            "Une action au moment où l'on parle",
-            "L'antériorité par rapport à l'imparfait, à un moment indéterminé",
-            "Un ordre donné au lecteur",
-            "Un futur proche"
+            "imparfait",
+            "impératif",
+            "infinitif"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Le plus-que-parfait exprime une action passée antérieure à une autre action passée, le plus souvent à l'imparfait."
         },
         {
@@ -522,16 +509,14 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p02_q4",
-          "type": "mcq",
-          "prompt": "Les temps du récit s'utilisent souvent par couples. Parmi ces couples, on trouve :",
+          "type": "true_false",
+          "prompt": "Dans le récit, l'imparfait et le plus-que-parfait s'emploient souvent en couple.",
           "options": [
-            "Présent et futur simple uniquement",
-            "Subjonctif et impératif",
-            "Imparfait et plus-que-parfait",
-            "Passé antérieur et futur proche"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Les quatre couples sont : présent / passé composé, imparfait / passé simple, imparfait / plus-que-parfait, passé simple / passé antérieur."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le plus-que-parfait exprime ce qui s'est passé avant l'action à l'imparfait."
         },
         {
           "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p02_q5",
@@ -548,15 +533,14 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p02_q6",
-          "type": "mcq",
-          "prompt": "Dans « Les soleils des indépendances s'étaient annoncés comme un orage lointain » (Kourouma), le verbe « s'étaient annoncés » est :",
+          "type": "fill_words",
+          "prompt": "Dans « Les soleils des indépendances s'étaient annoncés comme un orage lointain », le verbe « s'étaient annoncés » est au ___.",
           "options": [
-            "Au passé simple",
-            "A l'imparfait",
-            "Au présent de narration",
-            "Au plus-que-parfait"
+            "plus-que-parfait",
+            "passé simple",
+            "passé antérieur"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Auxiliaire être à l'imparfait (« s'étaient ») et participe passé (« annoncés ») : c'est un plus-que-parfait, marque d'antériorité."
         },
         {
@@ -677,15 +661,14 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
           "paragraphText": "• Le présent peut aussi exprimer une vérité générale : « La terre tourne autour du soleil ».\n• Il peut également exprimer un futur proche : « Je pars dans une semaine ».",
           "exercise": {
             "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p03_q4",
-            "type": "mcq",
-            "prompt": "Dans « La terre tourne autour du soleil », le présent exprime :",
+            "type": "fill_words",
+            "prompt": "Dans « La terre tourne autour du soleil », le présent exprime une vérité ___.",
             "options": [
-              "Une action ponctuelle achevée",
-              "Un ordre",
-              "Une antériorité",
-              "Une vérité générale"
+              "générale",
+              "passée",
+              "incertaine"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Ce fait est vrai en tout temps : c'est un présent de vérité générale."
           }
         },
@@ -698,16 +681,14 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
           "paragraphText": "Piège : croire qu'un temps du récit ne peut jamais apparaître dans le discours.\nLes temps étudiés dans le récit peuvent se retrouver dans le discours, comme l'imparfait dans « Il y a deux ans, j'avais une voiture ».",
           "exercise": {
             "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p03_q5",
-            "type": "mcq",
-            "prompt": "Les temps du récit, employés dans le discours :",
+            "type": "true_false",
+            "prompt": "Les temps du récit, comme l'imparfait, ne peuvent jamais apparaître dans le discours.",
             "options": [
-              "Sont impossibles",
-              "Peuvent s'y retrouver, comme l'imparfait ou le passé composé",
-              "Transforment le texte en roman",
-              "Doivent toujours être évités"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Par exemple l'imparfait dans « Il y a deux ans, j'avais une voiture » ou le passé composé dans « Ma mère s'est levée ce matin de bonne humeur »."
+            "explanation": "Faux : ils peuvent s'y retrouver, par exemple l'imparfait pour évoquer un souvenir."
           }
         },
         {
@@ -719,13 +700,12 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
           "paragraphText": "Exemple : « Je pars dans une semaine ».\nLe verbe est au présent, mais l'action de partir est située dans un futur proche par rapport au moment de l'énonciation.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p03_q6",
-            "type": "mcq",
-            "prompt": "Dans « Je pars dans une semaine », le présent exprime :",
+            "type": "fill_words",
+            "prompt": "Dans « Je pars dans une semaine », le présent exprime un ___ proche.",
             "options": [
-              "Un futur proche",
-              "Une vérité générale",
-              "Une action passée achevée",
-              "Une description durable"
+              "futur",
+              "passé",
+              "souvenir"
             ],
             "correctAnswerIndex": 0,
             "explanation": "« Dans une semaine » situe le départ dans l'avenir : le présent a ici une valeur de futur proche."
@@ -806,39 +786,35 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p03_q4",
-          "type": "mcq",
-          "prompt": "Dans « La terre tourne autour du soleil », le présent exprime :",
+          "type": "fill_words",
+          "prompt": "Dans « La terre tourne autour du soleil », le présent exprime une vérité ___.",
           "options": [
-            "Une action ponctuelle achevée",
-            "Un ordre",
-            "Une antériorité",
-            "Une vérité générale"
+            "générale",
+            "passée",
+            "incertaine"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Ce fait est vrai en tout temps : c'est un présent de vérité générale."
         },
         {
           "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p03_q5",
-          "type": "mcq",
-          "prompt": "Les temps du récit, employés dans le discours :",
+          "type": "true_false",
+          "prompt": "Les temps du récit, comme l'imparfait, ne peuvent jamais apparaître dans le discours.",
           "options": [
-            "Sont impossibles",
-            "Peuvent s'y retrouver, comme l'imparfait ou le passé composé",
-            "Transforment le texte en roman",
-            "Doivent toujours être évités"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Par exemple l'imparfait dans « Il y a deux ans, j'avais une voiture » ou le passé composé dans « Ma mère s'est levée ce matin de bonne humeur »."
+          "explanation": "Faux : ils peuvent s'y retrouver, par exemple l'imparfait pour évoquer un souvenir."
         },
         {
           "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p03_q6",
-          "type": "mcq",
-          "prompt": "Dans « Je pars dans une semaine », le présent exprime :",
+          "type": "fill_words",
+          "prompt": "Dans « Je pars dans une semaine », le présent exprime un ___ proche.",
           "options": [
-            "Un futur proche",
-            "Une vérité générale",
-            "Une action passée achevée",
-            "Une description durable"
+            "futur",
+            "passé",
+            "souvenir"
           ],
           "correctAnswerIndex": 0,
           "explanation": "« Dans une semaine » situe le départ dans l'avenir : le présent a ici une valeur de futur proche."
@@ -919,15 +895,14 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
           "paragraphText": "Exemple : « Il désire que je sorte ».\nAprès le verbe de volonté désirer, la subordonnée introduite par que est au subjonctif présent : sorte.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p04_q2",
-            "type": "mcq",
-            "prompt": "Dans « Il désire que je sorte », le verbe « sorte » est :",
+            "type": "fill_words",
+            "prompt": "Dans « Il désire que je sorte », le verbe « sorte » est au ___ présent.",
             "options": [
-              "A l'impératif",
-              "Au conditionnel présent",
-              "Au subjonctif présent",
-              "Au passé simple"
+              "subjonctif",
+              "conditionnel",
+              "indicatif"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Après le verbe de volonté « désirer » et la conjonction « que », le verbe est au subjonctif présent."
           }
         },
@@ -961,16 +936,14 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
           "paragraphText": "• Impératif : mode employé dans les phrases de type injonctif.\nIl sert à exprimer un ordre, un conseil, une demande ou une interdiction, comme « Ecoutez les conseils de vos parents », à valeur de conseil.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p04_q4",
-            "type": "mcq",
-            "prompt": "L'impératif sert à exprimer :",
+            "type": "true_false",
+            "prompt": "L'impératif sert à exprimer un ordre, un conseil, une demande ou une interdiction.",
             "options": [
-              "Un souhait incertain",
-              "Une antériorité dans le passé",
-              "Une description durable",
-              "Un ordre, un conseil, une demande ou une interdiction"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "L'impératif, mode des phrases injonctives, exprime un ordre, un conseil, une demande ou une interdiction."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : par exemple « Révise tes leçons ! » ou « Ne sors pas ! »."
           }
         },
         {
@@ -982,15 +955,14 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
           "paragraphText": "Piège : « je réussirais » n'est pas un futur simple, malgré sa ressemblance.\nDans « Si je révisais mes leçons, je réussirais », la réussite dépend de la condition « si je révisais » : c'est un conditionnel présent, fait possible soumis à condition.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p04_q5",
-            "type": "mcq",
-            "prompt": "Dans « Si je révisais mes leçons, je réussirais », le verbe « réussirais » est :",
+            "type": "fill_words",
+            "prompt": "Dans « Si je révisais mes leçons, je réussirais », le verbe « réussirais » est au ___ présent.",
             "options": [
-              "Au futur simple de l'indicatif",
-              "Au conditionnel présent",
-              "Au subjonctif présent",
-              "A l'impératif"
+              "conditionnel",
+              "subjonctif",
+              "indicatif"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La terminaison -rais et la condition « si + imparfait » signalent le conditionnel présent (le futur serait « réussirai »)."
           }
         },
@@ -1064,15 +1036,14 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p04_q2",
-          "type": "mcq",
-          "prompt": "Dans « Il désire que je sorte », le verbe « sorte » est :",
+          "type": "fill_words",
+          "prompt": "Dans « Il désire que je sorte », le verbe « sorte » est au ___ présent.",
           "options": [
-            "A l'impératif",
-            "Au conditionnel présent",
-            "Au subjonctif présent",
-            "Au passé simple"
+            "subjonctif",
+            "conditionnel",
+            "indicatif"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Après le verbe de volonté « désirer » et la conjonction « que », le verbe est au subjonctif présent."
         },
         {
@@ -1090,28 +1061,25 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p04_q4",
-          "type": "mcq",
-          "prompt": "L'impératif sert à exprimer :",
+          "type": "true_false",
+          "prompt": "L'impératif sert à exprimer un ordre, un conseil, une demande ou une interdiction.",
           "options": [
-            "Un souhait incertain",
-            "Une antériorité dans le passé",
-            "Une description durable",
-            "Un ordre, un conseil, une demande ou une interdiction"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "L'impératif, mode des phrases injonctives, exprime un ordre, un conseil, une demande ou une interdiction."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : par exemple « Révise tes leçons ! » ou « Ne sors pas ! »."
         },
         {
           "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p04_q5",
-          "type": "mcq",
-          "prompt": "Dans « Si je révisais mes leçons, je réussirais », le verbe « réussirais » est :",
+          "type": "fill_words",
+          "prompt": "Dans « Si je révisais mes leçons, je réussirais », le verbe « réussirais » est au ___ présent.",
           "options": [
-            "Au futur simple de l'indicatif",
-            "Au conditionnel présent",
-            "Au subjonctif présent",
-            "A l'impératif"
+            "conditionnel",
+            "subjonctif",
+            "indicatif"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La terminaison -rais et la condition « si + imparfait » signalent le conditionnel présent (le futur serait « réussirai »)."
         },
         {
@@ -1182,15 +1150,14 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
           "paragraphText": "Dans un extrait d'Une ténébreuse affaire de Balzac, le passé simple apparaît avec « siffla » et « accourut ».\nCe sont les actions ponctuelles qui déclenchent la scène autour de l'étang.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p05_q1",
-            "type": "mcq",
-            "prompt": "Dans un récit de Balzac, « siffla » et « accourut » sont :",
+            "type": "fill_words",
+            "prompt": "Dans un récit de Balzac, les verbes « siffla » et « accourut » sont au passé ___.",
             "options": [
-              "Des présents du discours",
-              "Des passés simples du récit",
-              "Des subjonctifs présents",
-              "Des impératifs"
+              "simple",
+              "composé",
+              "antérieur"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Ils relèvent du récit, au passé simple, temps de l'action brève et achevée."
           }
         },
@@ -1245,13 +1212,12 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
           "paragraphText": "Piège : « demanda » introduit le dialogue (« Le petit est là ? demanda Michu à sa femme »).\nOn pourrait le croire au discours, puisqu'il accompagne les paroles ; c'est pourtant un passé simple de narration qui encadre la prise de parole.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p05_q4",
-            "type": "mcq",
-            "prompt": "Dans « Le petit est là ? demanda Michu à sa femme », le verbe « demanda » est :",
+            "type": "fill_words",
+            "prompt": "Dans « Le petit est là ? demanda Michu à sa femme », « demanda » est un passé simple de ___ qui introduit la parole.",
             "options": [
-              "Un passé simple de narration qui introduit la parole",
-              "A l'imparfait descriptif",
-              "Au plus-que-parfait d'antériorité",
-              "Au conditionnel de condition"
+              "narration",
+              "description",
+              "condition"
             ],
             "correctAnswerIndex": 0,
             "explanation": "« Demanda » est dit par le narrateur, pas par le personnage : c'est un passé simple du récit qui encadre la réplique."
@@ -1266,16 +1232,14 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
           "paragraphText": "L'extrait de Balzac combine narration et dialogue dans la même page.\nLa narration relève du récit avec le passé simple et l'imparfait ; les paroles des personnages relèvent du discours avec le présent d'énonciation.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p05_q5",
-            "type": "mcq",
-            "prompt": "L'extrait d'Une ténébreuse affaire montre que récit et discours :",
+            "type": "true_false",
+            "prompt": "Dans un même texte, le récit et le discours s'excluent totalement.",
             "options": [
-              "S'excluent totalement dans un texte",
-              "Peuvent coexister, narration d'un côté et dialogue de l'autre",
-              "Utilisent toujours les mêmes temps",
-              "Ne se distinguent jamais"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Dans le même extrait, la narration emploie les temps du récit et les répliques ceux du discours."
+            "explanation": "Faux : ils peuvent coexister, la narration d'un côté (passé simple, imparfait) et le dialogue de l'autre (présent du discours)."
           }
         },
         {
@@ -1335,15 +1299,14 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p05_q1",
-          "type": "mcq",
-          "prompt": "Dans un récit de Balzac, « siffla » et « accourut » sont :",
+          "type": "fill_words",
+          "prompt": "Dans un récit de Balzac, les verbes « siffla » et « accourut » sont au passé ___.",
           "options": [
-            "Des présents du discours",
-            "Des passés simples du récit",
-            "Des subjonctifs présents",
-            "Des impératifs"
+            "simple",
+            "composé",
+            "antérieur"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Ils relèvent du récit, au passé simple, temps de l'action brève et achevée."
         },
         {
@@ -1374,29 +1337,26 @@ export const FR_TLE_PL_L07_TEMPS_VERBAUX: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p05_q4",
-          "type": "mcq",
-          "prompt": "Dans « Le petit est là ? demanda Michu à sa femme », le verbe « demanda » est :",
+          "type": "fill_words",
+          "prompt": "Dans « Le petit est là ? demanda Michu à sa femme », « demanda » est un passé simple de ___ qui introduit la parole.",
           "options": [
-            "Un passé simple de narration qui introduit la parole",
-            "A l'imparfait descriptif",
-            "Au plus-que-parfait d'antériorité",
-            "Au conditionnel de condition"
+            "narration",
+            "description",
+            "condition"
           ],
           "correctAnswerIndex": 0,
           "explanation": "« Demanda » est dit par le narrateur, pas par le personnage : c'est un passé simple du récit qui encadre la réplique."
         },
         {
           "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p05_q5",
-          "type": "mcq",
-          "prompt": "L'extrait d'Une ténébreuse affaire montre que récit et discours :",
+          "type": "true_false",
+          "prompt": "Dans un même texte, le récit et le discours s'excluent totalement.",
           "options": [
-            "S'excluent totalement dans un texte",
-            "Peuvent coexister, narration d'un côté et dialogue de l'autre",
-            "Utilisent toujours les mêmes temps",
-            "Ne se distinguent jamais"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Dans le même extrait, la narration emploie les temps du récit et les répliques ceux du discours."
+          "explanation": "Faux : ils peuvent coexister, la narration d'un côté (passé simple, imparfait) et le dialogue de l'autre (présent du discours)."
         },
         {
           "id": "terminale_a1_francais_pl_l07_valeurs_temps_verbaux_p05_q6",

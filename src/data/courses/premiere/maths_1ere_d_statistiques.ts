@@ -76,16 +76,11 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Amplitude : l’amplitude de la classe $[x_i ; x_{i+1}[$ est $x_{i+1} - x_i$.\nDans l’exemple des coopératives de cacao, la classe $[45 ; 70[$ a pour amplitude $25$, et la classe $[70 ; 80[$ a pour amplitude $10$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l15_statistiques_p01_q2",
-            "type": "mcq",
-            "prompt": "L’amplitude de la classe $[45 ; 70[$ est :",
-            "options": [
-              "$115$",
-              "$45$",
-              "$25$",
-              "$70$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "On calcule $70 - 45 = 25$ : l’amplitude est la différence des deux bornes de la classe."
+            "type": "fill_words",
+            "prompt": "L'amplitude de la classe $[45 ; 70[$ vaut ___.",
+            "options": ["$25$","$115$","$45$","$70$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Amplitude = borne supérieure − borne inférieure = $70 - 45 = 25$."
           }
         },
         {
@@ -97,16 +92,11 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Centre : le centre de la classe $[x_i ; x_{i+1}[$ est la moyenne de ses deux bornes.\nDans l’exemple du cacao, le centre de $[30 ; 45[$ est $37{,}5$ et celui de $[80 ; 100[$ est $90$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l15_statistiques_p01_q3",
-            "type": "mcq",
-            "prompt": "Le centre de la classe $[30 ; 45[$ est :",
-            "options": [
-              "$45$",
-              "$30$",
-              "$15$",
-              "$37{,}5$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le centre est la demi-somme des bornes : on obtient $37{,}5$."
+            "type": "fill_words",
+            "prompt": "Le centre de la classe $[30 ; 45[$ vaut ___.",
+            "options": ["$37{,}5$","$45$","$30$","$15$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\frac{30 + 45}{2} = 37{,}5$."
           }
         },
         {
@@ -139,16 +129,11 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "Pour la série des coopératives de cacao (classes $[0 ; 30[$, $[30 ; 45[$, $[45 ; 70[$, $[70 ; 80[$, $[80 ; 100[$ et effectifs $13$, $20$, $25$, $15$, $17$), les densités sont $0{,}43$, $1{,}33$, $1$, $1{,}5$ et $0{,}85$.\nPar exemple, la densité de la classe $[0 ; 30[$ est obtenue à partir de l’effectif $13$ et de l’amplitude $30$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l15_statistiques_p01_q5",
-            "type": "mcq",
-            "prompt": "La densité de la classe $[70 ; 80[$ des coopératives (effectif $15$, amplitude $10$) est :",
-            "options": [
-              "$0{,}85$",
-              "$1{,}5$",
-              "$1{,}33$",
-              "$0{,}43$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le quotient de l’effectif par l’amplitude donne $1{,}5$ : c’est la plus forte densité de la série."
+            "type": "true_false",
+            "prompt": "Une classe d'effectif $15$ et d'amplitude $10$ a une densité de $1{,}5$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : densité $= \\frac{15}{10} = 1{,}5$."
           }
         },
         {
@@ -189,29 +174,19 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_numerique_l15_statistiques_p01_q2",
-          "type": "mcq",
-          "prompt": "L’amplitude de la classe $[45 ; 70[$ est :",
-          "options": [
-            "$115$",
-            "$45$",
-            "$25$",
-            "$70$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "On calcule $70 - 45 = 25$ : l’amplitude est la différence des deux bornes de la classe."
+          "type": "fill_words",
+          "prompt": "L'amplitude de la classe $[45 ; 70[$ vaut ___.",
+          "options": ["$25$","$115$","$45$","$70$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Amplitude = borne supérieure − borne inférieure = $70 - 45 = 25$."
         },
         {
           "id": "premiere_d_maths_numerique_l15_statistiques_p01_q3",
-          "type": "mcq",
-          "prompt": "Le centre de la classe $[30 ; 45[$ est :",
-          "options": [
-            "$45$",
-            "$30$",
-            "$15$",
-            "$37{,}5$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le centre est la demi-somme des bornes : on obtient $37{,}5$."
+          "type": "fill_words",
+          "prompt": "Le centre de la classe $[30 ; 45[$ vaut ___.",
+          "options": ["$37{,}5$","$45$","$30$","$15$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\frac{30 + 45}{2} = 37{,}5$."
         },
         {
           "id": "premiere_d_maths_numerique_l15_statistiques_p01_q4",
@@ -228,16 +203,11 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_numerique_l15_statistiques_p01_q5",
-          "type": "mcq",
-          "prompt": "La densité de la classe $[70 ; 80[$ des coopératives (effectif $15$, amplitude $10$) est :",
-          "options": [
-            "$0{,}85$",
-            "$1{,}5$",
-            "$1{,}33$",
-            "$0{,}43$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le quotient de l’effectif par l’amplitude donne $1{,}5$ : c’est la plus forte densité de la série."
+          "type": "true_false",
+          "prompt": "Une classe d'effectif $15$ et d'amplitude $10$ a une densité de $1{,}5$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : densité $= \\frac{15}{10} = 1{,}5$."
         },
         {
           "id": "premiere_d_maths_numerique_l15_statistiques_p01_q6",
@@ -291,16 +261,11 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Classe modale : on appelle classe modale toute classe dont la densité est maximale.\nDans l’exemple du cacao, la densité maximale est $1{,}5$, atteinte par la classe $[70 ; 80[$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l15_statistiques_p02_q1",
-            "type": "mcq",
-            "prompt": "La classe modale d’une série regroupée en classes est une classe dont :",
-            "options": [
-              "L’effectif est nul",
-              "La densité est maximale",
-              "Le centre est le plus grand",
-              "L’amplitude est la plus grande"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Par définition, la classe modale est celle de densité maximale."
+            "type": "fill_words",
+            "prompt": "La classe modale d'une série regroupée en classes est une classe dont la ___ est maximale.",
+            "options": ["densité","amplitude","borne supérieure"],
+            "correctAnswerIndex": 0,
+            "explanation": "Avec des amplitudes inégales, on compare les densités."
           }
         },
         {
@@ -333,16 +298,11 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Cas particulier de la leçon : si toutes les classes ont la même amplitude, alors une classe modale est une classe dont l’effectif est maximal.\nLes densités sont alors proportionnelles aux effectifs, donc les deux critères coïncident.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l15_statistiques_p02_q3",
-            "type": "mcq",
-            "prompt": "Si toutes les classes ont la même amplitude, une classe modale est une classe dont :",
-            "options": [
-              "Le centre est maximal",
-              "La densité est minimale",
-              "La fréquence est nulle",
-              "L’effectif est maximal"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "À amplitudes égales, la densité maximale correspond à l’effectif maximal."
+            "type": "true_false",
+            "prompt": "Si toutes les classes ont la même amplitude, une classe modale est une classe d'effectif minimal.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : c'est une classe d'effectif maximal."
           }
         },
         {
@@ -354,16 +314,11 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Moyenne : pour une série regroupée en classes, on remplace chaque classe par son centre $c_i$.\nLa moyenne est la somme des produits $n_i c_i$ divisée par l’effectif total $N$ ; avec les fréquences, elle est la somme des produits $f_i c_i$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l15_statistiques_p02_q4",
-            "type": "mcq",
-            "prompt": "Pour calculer la moyenne d’une série regroupée en classes, chaque classe est représentée par :",
-            "options": [
-              "Son centre",
-              "Sa borne inférieure",
-              "Son amplitude",
-              "Sa densité"
-            ],
+            "type": "fill_words",
+            "prompt": "Pour calculer la moyenne d'une série regroupée en classes, chaque classe est représentée par son ___.",
+            "options": ["centre","amplitude","effectif cumulé"],
             "correctAnswerIndex": 0,
-            "explanation": "Tous les calculs de position et de dispersion utilisent les centres $c_i$ des classes."
+            "explanation": "On utilise les centres des classes, pondérés par les effectifs."
           }
         },
         {
@@ -412,16 +367,11 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_maths_numerique_l15_statistiques_p02_q1",
-          "type": "mcq",
-          "prompt": "La classe modale d’une série regroupée en classes est une classe dont :",
-          "options": [
-            "L’effectif est nul",
-            "La densité est maximale",
-            "Le centre est le plus grand",
-            "L’amplitude est la plus grande"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Par définition, la classe modale est celle de densité maximale."
+          "type": "fill_words",
+          "prompt": "La classe modale d'une série regroupée en classes est une classe dont la ___ est maximale.",
+          "options": ["densité","amplitude","borne supérieure"],
+          "correctAnswerIndex": 0,
+          "explanation": "Avec des amplitudes inégales, on compare les densités."
         },
         {
           "id": "premiere_d_maths_numerique_l15_statistiques_p02_q2",
@@ -438,29 +388,19 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_numerique_l15_statistiques_p02_q3",
-          "type": "mcq",
-          "prompt": "Si toutes les classes ont la même amplitude, une classe modale est une classe dont :",
-          "options": [
-            "Le centre est maximal",
-            "La densité est minimale",
-            "La fréquence est nulle",
-            "L’effectif est maximal"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "À amplitudes égales, la densité maximale correspond à l’effectif maximal."
+          "type": "true_false",
+          "prompt": "Si toutes les classes ont la même amplitude, une classe modale est une classe d'effectif minimal.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c'est une classe d'effectif maximal."
         },
         {
           "id": "premiere_d_maths_numerique_l15_statistiques_p02_q4",
-          "type": "mcq",
-          "prompt": "Pour calculer la moyenne d’une série regroupée en classes, chaque classe est représentée par :",
-          "options": [
-            "Son centre",
-            "Sa borne inférieure",
-            "Son amplitude",
-            "Sa densité"
-          ],
+          "type": "fill_words",
+          "prompt": "Pour calculer la moyenne d'une série regroupée en classes, chaque classe est représentée par son ___.",
+          "options": ["centre","amplitude","effectif cumulé"],
           "correctAnswerIndex": 0,
-          "explanation": "Tous les calculs de position et de dispersion utilisent les centres $c_i$ des classes."
+          "explanation": "On utilise les centres des classes, pondérés par les effectifs."
         },
         {
           "id": "premiere_d_maths_numerique_l15_statistiques_p02_q5",
@@ -518,16 +458,11 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Médiane : la médiane d’une série statistique continue est un nombre qui sépare les valeurs ordonnées de la série en deux familles de même effectif.\nAutrement dit, c’est un nombre $M$ tel qu’au moins la moitié des individus aient une valeur du caractère supérieure ou égale à $M$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l15_statistiques_p03_q1",
-            "type": "mcq",
-            "prompt": "La médiane d’une série statistique continue est un nombre qui :",
-            "options": [
-              "Sépare les valeurs ordonnées en deux familles de même effectif",
-              "Est toujours la plus grande valeur",
-              "Est la valeur la plus fréquente",
-              "Vaut la somme des valeurs"
-            ],
+            "type": "true_false",
+            "prompt": "La médiane d'une série statistique continue sépare les valeurs ordonnées en deux familles de même effectif.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "La médiane partage la série ordonnée en deux moitiés de même effectif."
+            "explanation": "Vrai : c'est la définition de la médiane."
           }
         },
         {
@@ -539,16 +474,11 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Détermination graphique : la médiane est l’abscisse du point de la courbe cumulative des effectifs dont l’ordonnée est la moitié de l’effectif total.\nAvec les fréquences cumulées, on cherche l’abscisse correspondant à l’ordonnée $0{,}5$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l15_statistiques_p03_q2",
-            "type": "mcq",
-            "prompt": "Graphiquement, la médiane est l’abscisse du point de la courbe cumulative dont l’ordonnée est :",
-            "options": [
-              "L’effectif total",
-              "Le quart de l’effectif total",
-              "La moitié de l’effectif total",
-              "Le double de l’effectif total"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "On se place à la moitié de l’effectif total sur l’axe des ordonnées, puis on lit l’abscisse."
+            "type": "fill_words",
+            "prompt": "Graphiquement, la médiane est l'abscisse du point de la courbe cumulative dont l'ordonnée est la ___ de l'effectif total.",
+            "options": ["moitié","quart","totalité"],
+            "correctAnswerIndex": 0,
+            "explanation": "La médiane correspond à l'ordonnée $\\frac{N}{2}$."
           }
         },
         {
@@ -560,16 +490,11 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "Pour les heures d’absence des élèves de 1ère C (classes $[1 ; 5[$, $[5 ; 8[$, $[8 ; 13[$, $[13 ; 14[$, $[14 ; 21[$, effectifs $12$, $28$, $32$, $24$, $8$ et effectifs cumulés croissants $12$, $40$, $72$, $96$, $104$), l’effectif total est $104$ et sa moitié vaut $52$.\nLa lecture du polygone des effectifs cumulés croissants donne une médiane environ égale à $9$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l15_statistiques_p03_q3",
-            "type": "mcq",
-            "prompt": "Pour la série des absences (effectif total $104$), l’ordonnée à utiliser pour lire la médiane est :",
-            "options": [
-              "$104$",
-              "$52$",
-              "$40$",
-              "$26$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "La moitié de $104$ vaut $52$ : c’est l’ordonnée du point dont l’abscisse est la médiane."
+            "type": "fill_words",
+            "prompt": "Pour une série d'effectif total $104$, on lit la médiane à l'ordonnée ___.",
+            "options": ["$52$","$104$","$26$","$40$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\frac{104}{2} = 52$."
           }
         },
         {
@@ -639,42 +564,27 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_maths_numerique_l15_statistiques_p03_q1",
-          "type": "mcq",
-          "prompt": "La médiane d’une série statistique continue est un nombre qui :",
-          "options": [
-            "Sépare les valeurs ordonnées en deux familles de même effectif",
-            "Est toujours la plus grande valeur",
-            "Est la valeur la plus fréquente",
-            "Vaut la somme des valeurs"
-          ],
+          "type": "true_false",
+          "prompt": "La médiane d'une série statistique continue sépare les valeurs ordonnées en deux familles de même effectif.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "La médiane partage la série ordonnée en deux moitiés de même effectif."
+          "explanation": "Vrai : c'est la définition de la médiane."
         },
         {
           "id": "premiere_d_maths_numerique_l15_statistiques_p03_q2",
-          "type": "mcq",
-          "prompt": "Graphiquement, la médiane est l’abscisse du point de la courbe cumulative dont l’ordonnée est :",
-          "options": [
-            "L’effectif total",
-            "Le quart de l’effectif total",
-            "La moitié de l’effectif total",
-            "Le double de l’effectif total"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "On se place à la moitié de l’effectif total sur l’axe des ordonnées, puis on lit l’abscisse."
+          "type": "fill_words",
+          "prompt": "Graphiquement, la médiane est l'abscisse du point de la courbe cumulative dont l'ordonnée est la ___ de l'effectif total.",
+          "options": ["moitié","quart","totalité"],
+          "correctAnswerIndex": 0,
+          "explanation": "La médiane correspond à l'ordonnée $\\frac{N}{2}$."
         },
         {
           "id": "premiere_d_maths_numerique_l15_statistiques_p03_q3",
-          "type": "mcq",
-          "prompt": "Pour la série des absences (effectif total $104$), l’ordonnée à utiliser pour lire la médiane est :",
-          "options": [
-            "$104$",
-            "$52$",
-            "$40$",
-            "$26$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "La moitié de $104$ vaut $52$ : c’est l’ordonnée du point dont l’abscisse est la médiane."
+          "type": "fill_words",
+          "prompt": "Pour une série d'effectif total $104$, on lit la médiane à l'ordonnée ___.",
+          "options": ["$52$","$104$","$26$","$40$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\frac{104}{2} = 52$."
         },
         {
           "id": "premiere_d_maths_numerique_l15_statistiques_p03_q4",
@@ -756,16 +666,11 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Premier quartile : les valeurs de la série étant ordonnées, le premier quartile $Q_1$ est la valeur telle que $25$ % des valeurs sont inférieures ou égales à $Q_1$ et $75$ % lui sont supérieures.\nIl correspond à $25$ % de l’effectif sur le polygone des effectifs cumulés croissants.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l15_statistiques_p04_q1",
-            "type": "mcq",
-            "prompt": "Le premier quartile $Q_1$ est la valeur telle que :",
-            "options": [
-              "La moitié des valeurs lui sont inférieures ou égales",
-              "25 % des valeurs sont inférieures ou égales à $Q_1$",
-              "75 % des valeurs sont inférieures ou égales à $Q_1$",
-              "Toutes les valeurs lui sont supérieures"
-            ],
+            "type": "true_false",
+            "prompt": "Le premier quartile $Q_1$ est la valeur telle que $75$ % des valeurs lui sont inférieures ou égales.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "Par définition, $Q_1$ laisse un quart des valeurs en dessous de lui et trois quarts au-dessus."
+            "explanation": "Faux : pour $Q_1$, c'est $25$ % des valeurs ; $75$ % correspond au troisième quartile $Q_3$."
           }
         },
         {
@@ -777,16 +682,11 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Deuxième quartile : le deuxième quartile $Q_2$ est la médiane.\n• Troisième quartile : $Q_3$ est la valeur telle que $75$ % des valeurs sont inférieures ou égales à $Q_3$ et $25$ % lui sont supérieures ; il correspond à $75$ % de l’effectif sur le polygone cumulatif.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l15_statistiques_p04_q2",
-            "type": "mcq",
-            "prompt": "Le deuxième quartile $Q_2$ est :",
-            "options": [
-              "Le premier quartile",
-              "La moyenne",
-              "La médiane",
-              "L’écart interquartile"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "La leçon identifie $Q_2$ à la médiane de la série."
+            "type": "fill_words",
+            "prompt": "Le deuxième quartile $Q_2$ d'une série est la ___.",
+            "options": ["médiane","moyenne","variance"],
+            "correctAnswerIndex": 0,
+            "explanation": "$Q_2$ partage la série en deux moitiés : c'est la médiane."
           }
         },
         {
@@ -798,16 +698,11 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "Pour les absences (classes $[1 ; 5[$, $[5 ; 8[$, $[8 ; 13[$, $[13 ; 14[$, $[14 ; 21[$, effectifs $12$, $28$, $32$, $24$, $8$ et effectifs cumulés croissants $12$, $40$, $72$, $96$, $104$), le quart de l’effectif total vaut $26$ et les trois quarts valent $78$.\n$Q_1$ se cherche donc autour du rang $26$ et $Q_3$ autour du rang $78$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l15_statistiques_p04_q3",
-            "type": "mcq",
-            "prompt": "Pour un effectif total de $104$, le rang associé au troisième quartile est :",
-            "options": [
-              "$26$",
-              "$52$",
-              "$104$",
-              "$78$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Les trois quarts de $104$ valent $78$ : $Q_3$ correspond au cumul $78$."
+            "type": "fill_words",
+            "prompt": "Pour un effectif total de $104$, le rang associé au troisième quartile est ___.",
+            "options": ["$78$","$26$","$52$","$104$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\frac{3}{4} \\times 104 = 78$."
           }
         },
         {
@@ -877,42 +772,27 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_maths_numerique_l15_statistiques_p04_q1",
-          "type": "mcq",
-          "prompt": "Le premier quartile $Q_1$ est la valeur telle que :",
-          "options": [
-            "La moitié des valeurs lui sont inférieures ou égales",
-            "25 % des valeurs sont inférieures ou égales à $Q_1$",
-            "75 % des valeurs sont inférieures ou égales à $Q_1$",
-            "Toutes les valeurs lui sont supérieures"
-          ],
+          "type": "true_false",
+          "prompt": "Le premier quartile $Q_1$ est la valeur telle que $75$ % des valeurs lui sont inférieures ou égales.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "Par définition, $Q_1$ laisse un quart des valeurs en dessous de lui et trois quarts au-dessus."
+          "explanation": "Faux : pour $Q_1$, c'est $25$ % des valeurs ; $75$ % correspond au troisième quartile $Q_3$."
         },
         {
           "id": "premiere_d_maths_numerique_l15_statistiques_p04_q2",
-          "type": "mcq",
-          "prompt": "Le deuxième quartile $Q_2$ est :",
-          "options": [
-            "Le premier quartile",
-            "La moyenne",
-            "La médiane",
-            "L’écart interquartile"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "La leçon identifie $Q_2$ à la médiane de la série."
+          "type": "fill_words",
+          "prompt": "Le deuxième quartile $Q_2$ d'une série est la ___.",
+          "options": ["médiane","moyenne","variance"],
+          "correctAnswerIndex": 0,
+          "explanation": "$Q_2$ partage la série en deux moitiés : c'est la médiane."
         },
         {
           "id": "premiere_d_maths_numerique_l15_statistiques_p04_q3",
-          "type": "mcq",
-          "prompt": "Pour un effectif total de $104$, le rang associé au troisième quartile est :",
-          "options": [
-            "$26$",
-            "$52$",
-            "$104$",
-            "$78$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Les trois quarts de $104$ valent $78$ : $Q_3$ correspond au cumul $78$."
+          "type": "fill_words",
+          "prompt": "Pour un effectif total de $104$, le rang associé au troisième quartile est ___.",
+          "options": ["$78$","$26$","$52$","$104$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\frac{3}{4} \\times 104 = 78$."
         },
         {
           "id": "premiere_d_maths_numerique_l15_statistiques_p04_q4",
@@ -1004,16 +884,11 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "Les largeurs des rectangles sont proportionnelles aux amplitudes des classes.\nLes hauteurs des rectangles sont proportionnelles aux densités des classes : c’est ce qui rend l’histogramme correct même avec des amplitudes inégales.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l15_statistiques_p05_q2",
-            "type": "mcq",
-            "prompt": "Dans un histogramme, les hauteurs des rectangles sont proportionnelles :",
-            "options": [
-              "Aux effectifs cumulés",
-              "Aux densités des classes",
-              "Aux centres des classes",
-              "Aux fréquences cumulées"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Hauteur proportionnelle à la densité : ainsi l’aire du rectangle reste proportionnelle à l’effectif."
+            "type": "fill_words",
+            "prompt": "Les hauteurs des rectangles d'un histogramme sont proportionnelles aux ___ des classes.",
+            "options": ["densités","centres","effectifs cumulés"],
+            "correctAnswerIndex": 0,
+            "explanation": "Ce sont les aires qui représentent les effectifs ; les hauteurs représentent donc les densités."
           }
         },
         {
@@ -1025,16 +900,11 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "Pour les classes $[2 ; 3[$, $[3 ; 4{,}5[$, $[4{,}5 ; 5{,}5[$, $[5{,}5 ; 6[$, $[6 ; 8[$ de fréquences $0{,}15$, $0{,}35$, $0{,}25$, $0{,}1$, $0{,}15$, les amplitudes sont $1$, $1{,}5$, $1$, $0{,}5$, $2$.\nLes centres sont $2{,}5$, $3{,}75$, $5$, $5{,}75$, $7$ et les densités des fréquences environ $0{,}15$, $0{,}23$, $0{,}25$, $0{,}2$, $0{,}075$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l15_statistiques_p05_q3",
-            "type": "mcq",
-            "prompt": "La densité de fréquence de la classe $[5{,}5 ; 6[$, de fréquence $0{,}1$ et d’amplitude $0{,}5$, est :",
-            "options": [
-              "$0{,}05$",
-              "$0{,}1$",
-              "$0{,}6$",
-              "$0{,}2$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "La densité est le quotient de la fréquence par l’amplitude : $\\frac{0{,}1}{0{,}5} = 0{,}2$."
+            "type": "fill_words",
+            "prompt": "La classe $[5{,}5 ; 6[$, de fréquence $0{,}1$ et d'amplitude $0{,}5$, a une densité de fréquence égale à ___.",
+            "options": ["$0{,}2$","$0{,}05$","$0{,}1$","$0{,}6$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\frac{0{,}1}{0{,}5} = 0{,}2$."
           }
         },
         {
@@ -1067,16 +937,11 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Courbe cumulative : la courbe cumulative des effectifs représente la fonction qui, sur chaque intervalle de classe, coïncide avec la fonction affine reliant les effectifs cumulés croissants aux bornes.\nElle vaut $0$ avant la première classe et $N$ après la dernière ; la courbe des fréquences suit le même principe entre $0$ et $1$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l15_statistiques_p05_q5",
-            "type": "mcq",
-            "prompt": "Après la dernière classe, la courbe cumulative des fréquences vaut :",
-            "options": [
-              "$0$",
-              "$1$",
-              "$N$",
-              "$0{,}5$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Toutes les fréquences sont cumulées après la dernière classe : le cumul atteint $1$."
+            "type": "true_false",
+            "prompt": "Après la dernière classe, la courbe cumulative croissante des fréquences vaut $1$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : toutes les valeurs ont alors été comptées, soit $100$ %."
           }
         },
         {
@@ -1117,29 +982,19 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_numerique_l15_statistiques_p05_q2",
-          "type": "mcq",
-          "prompt": "Dans un histogramme, les hauteurs des rectangles sont proportionnelles :",
-          "options": [
-            "Aux effectifs cumulés",
-            "Aux densités des classes",
-            "Aux centres des classes",
-            "Aux fréquences cumulées"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Hauteur proportionnelle à la densité : ainsi l’aire du rectangle reste proportionnelle à l’effectif."
+          "type": "fill_words",
+          "prompt": "Les hauteurs des rectangles d'un histogramme sont proportionnelles aux ___ des classes.",
+          "options": ["densités","centres","effectifs cumulés"],
+          "correctAnswerIndex": 0,
+          "explanation": "Ce sont les aires qui représentent les effectifs ; les hauteurs représentent donc les densités."
         },
         {
           "id": "premiere_d_maths_numerique_l15_statistiques_p05_q3",
-          "type": "mcq",
-          "prompt": "La densité de fréquence de la classe $[5{,}5 ; 6[$, de fréquence $0{,}1$ et d’amplitude $0{,}5$, est :",
-          "options": [
-            "$0{,}05$",
-            "$0{,}1$",
-            "$0{,}6$",
-            "$0{,}2$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "La densité est le quotient de la fréquence par l’amplitude : $\\frac{0{,}1}{0{,}5} = 0{,}2$."
+          "type": "fill_words",
+          "prompt": "La classe $[5{,}5 ; 6[$, de fréquence $0{,}1$ et d'amplitude $0{,}5$, a une densité de fréquence égale à ___.",
+          "options": ["$0{,}2$","$0{,}05$","$0{,}1$","$0{,}6$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\frac{0{,}1}{0{,}5} = 0{,}2$."
         },
         {
           "id": "premiere_d_maths_numerique_l15_statistiques_p05_q4",
@@ -1156,16 +1011,11 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_numerique_l15_statistiques_p05_q5",
-          "type": "mcq",
-          "prompt": "Après la dernière classe, la courbe cumulative des fréquences vaut :",
-          "options": [
-            "$0$",
-            "$1$",
-            "$N$",
-            "$0{,}5$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Toutes les fréquences sont cumulées après la dernière classe : le cumul atteint $1$."
+          "type": "true_false",
+          "prompt": "Après la dernière classe, la courbe cumulative croissante des fréquences vaut $1$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : toutes les valeurs ont alors été comptées, soit $100$ %."
         },
         {
           "id": "premiere_d_maths_numerique_l15_statistiques_p05_q6",
@@ -1219,16 +1069,11 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Variance : la variance d’une série regroupée en classes, notée $V$, mesure la dispersion des valeurs autour de la moyenne.\nElle se calcule à partir des écarts entre les centres $c_i$ et la moyenne, pondérés par les effectifs.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l15_statistiques_p06_q1",
-            "type": "mcq",
-            "prompt": "La variance d’une série statistique mesure :",
-            "options": [
-              "La valeur la plus fréquente",
-              "La dispersion des valeurs autour de la moyenne",
-              "La moitié de l’effectif",
-              "La plus grande amplitude"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Variance et écart type sont les caractéristiques de dispersion autour de la moyenne."
+            "type": "fill_words",
+            "prompt": "La variance d'une série statistique mesure la ___ des valeurs autour de la moyenne.",
+            "options": ["dispersion","somme","fréquence"],
+            "correctAnswerIndex": 0,
+            "explanation": "Plus la variance est grande, plus les valeurs sont éloignées de la moyenne."
           }
         },
         {
@@ -1303,16 +1148,11 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Écart type : l’écart type d’une série statistique, noté $\\sigma$, est la racine carrée de la variance.\nPour le temps de sport, il vaut environ $31{,}44$ minutes.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l15_statistiques_p06_q5",
-            "type": "mcq",
-            "prompt": "L’écart type est égal à :",
-            "options": [
-              "La variance au carré",
-              "La racine carrée de la variance",
-              "La variance divisée par la moyenne",
-              "La moitié de la variance"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Par définition, l’écart type est la racine carrée de la variance : il s’exprime dans la même unité que les valeurs."
+            "type": "fill_words",
+            "prompt": "L'écart type est égal à la ___ de la variance.",
+            "options": ["racine carrée","moitié","valeur absolue"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\sigma = \\sqrt{V}$."
           }
         },
         {
@@ -1324,32 +1164,22 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Interprétation de la leçon : plus l’écart type est élevé, plus la dispersion des valeurs autour de la moyenne est élevée.\nIci, $31{,}44$ est élevé : le temps de sport hebdomadaire de la majorité des élèves n’est pas proche de la moyenne $39{,}84$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l15_statistiques_p06_q6",
-            "type": "mcq",
-            "prompt": "Un écart type élevé signifie que :",
-            "options": [
-              "Les valeurs sont très regroupées autour de la moyenne",
-              "La moyenne est fausse",
-              "La dispersion des valeurs autour de la moyenne est élevée",
-              "L’effectif est grand"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "C’est l’interprétation donnée par la leçon : grand écart type égale forte dispersion."
+            "type": "true_false",
+            "prompt": "Un écart type élevé signifie que les valeurs sont très regroupées autour de la moyenne.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : un écart type élevé traduit une forte dispersion des valeurs autour de la moyenne."
           }
         }
       ],
       "exercises": [
         {
           "id": "premiere_d_maths_numerique_l15_statistiques_p06_q1",
-          "type": "mcq",
-          "prompt": "La variance d’une série statistique mesure :",
-          "options": [
-            "La valeur la plus fréquente",
-            "La dispersion des valeurs autour de la moyenne",
-            "La moitié de l’effectif",
-            "La plus grande amplitude"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Variance et écart type sont les caractéristiques de dispersion autour de la moyenne."
+          "type": "fill_words",
+          "prompt": "La variance d'une série statistique mesure la ___ des valeurs autour de la moyenne.",
+          "options": ["dispersion","somme","fréquence"],
+          "correctAnswerIndex": 0,
+          "explanation": "Plus la variance est grande, plus les valeurs sont éloignées de la moyenne."
         },
         {
           "id": "premiere_d_maths_numerique_l15_statistiques_p06_q2",
@@ -1392,29 +1222,19 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_numerique_l15_statistiques_p06_q5",
-          "type": "mcq",
-          "prompt": "L’écart type est égal à :",
-          "options": [
-            "La variance au carré",
-            "La racine carrée de la variance",
-            "La variance divisée par la moyenne",
-            "La moitié de la variance"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Par définition, l’écart type est la racine carrée de la variance : il s’exprime dans la même unité que les valeurs."
+          "type": "fill_words",
+          "prompt": "L'écart type est égal à la ___ de la variance.",
+          "options": ["racine carrée","moitié","valeur absolue"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\sigma = \\sqrt{V}$."
         },
         {
           "id": "premiere_d_maths_numerique_l15_statistiques_p06_q6",
-          "type": "mcq",
-          "prompt": "Un écart type élevé signifie que :",
-          "options": [
-            "Les valeurs sont très regroupées autour de la moyenne",
-            "La moyenne est fausse",
-            "La dispersion des valeurs autour de la moyenne est élevée",
-            "L’effectif est grand"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "C’est l’interprétation donnée par la leçon : grand écart type égale forte dispersion."
+          "type": "true_false",
+          "prompt": "Un écart type élevé signifie que les valeurs sont très regroupées autour de la moyenne.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : un écart type élevé traduit une forte dispersion des valeurs autour de la moyenne."
         }
       ]
     },
@@ -1455,16 +1275,11 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Écart absolu moyen : noté $e_m$, c’est la moyenne des écarts absolus entre les centres des classes et la moyenne, pondérés par les effectifs.\nInterprétation de la leçon : il indique la distance moyenne entre la moyenne et les valeurs de la série.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l15_statistiques_p07_q1",
-            "type": "mcq",
-            "prompt": "L’écart absolu moyen indique :",
-            "options": [
-              "La distance moyenne entre la moyenne et les valeurs de la série",
-              "La plus grande valeur de la série",
-              "La différence entre les quartiles",
-              "La valeur centrale de la série"
-            ],
+            "type": "true_false",
+            "prompt": "L'écart absolu moyen indique la distance moyenne entre la moyenne et les valeurs de la série.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "C’est la moyenne des distances des centres à la moyenne, comptées positivement."
+            "explanation": "Vrai : on fait la moyenne pondérée des écarts $|x_i - \\bar{x}|$."
           }
         },
         {
@@ -1476,16 +1291,11 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "Avec la moyenne $39{,}84$, les écarts absolus des centres $10$, $30$, $50$, $80$, $120$, $170$ sont $29{,}84$, $9{,}84$, $10{,}16$, $40{,}16$, $80{,}16$, $130{,}16$.\nLes produits par les effectifs totalisent $2895{,}68$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l15_statistiques_p07_q2",
-            "type": "mcq",
-            "prompt": "L’écart absolu du centre $50$ par rapport à la moyenne $39{,}84$ est :",
-            "options": [
-              "$89{,}84$",
-              "$10{,}16$",
-              "$-10{,}16$",
-              "$39{,}84$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "La valeur absolue de la différence entre $50$ et $39{,}84$ vaut $10{,}16$ : un écart absolu est toujours positif ou nul."
+            "type": "fill_words",
+            "prompt": "L'écart absolu du centre $50$ par rapport à la moyenne $39{,}84$ vaut ___.",
+            "options": ["$10{,}16$","$89{,}84$","$-10{,}16$","$39{,}84$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$|50 - 39{,}84| = 10{,}16$ ; une valeur absolue n'est jamais négative."
           }
         },
         {
@@ -1518,16 +1328,11 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Écart interquartile : c’est la différence entre le troisième et le premier quartile.\nInterprétation de la leçon : $50$ % des valeurs sont comprises entre le premier quartile et le troisième quartile.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l15_statistiques_p07_q4",
-            "type": "mcq",
-            "prompt": "L’écart interquartile est égal à :",
-            "options": [
-              "$Q_3 + Q_1$",
-              "$Q_2 - Q_1$",
-              "La médiane",
-              "$Q_3 - Q_1$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Par définition, l’écart interquartile est la différence entre le troisième et le premier quartile."
+            "type": "fill_words",
+            "prompt": "L'écart interquartile est égal à $Q_3$ moins ___.",
+            "options": ["$Q_1$","$Q_2$","la moyenne"],
+            "correctAnswerIndex": 0,
+            "explanation": "Écart interquartile $= Q_3 - Q_1$."
           }
         },
         {
@@ -1576,29 +1381,19 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_maths_numerique_l15_statistiques_p07_q1",
-          "type": "mcq",
-          "prompt": "L’écart absolu moyen indique :",
-          "options": [
-            "La distance moyenne entre la moyenne et les valeurs de la série",
-            "La plus grande valeur de la série",
-            "La différence entre les quartiles",
-            "La valeur centrale de la série"
-          ],
+          "type": "true_false",
+          "prompt": "L'écart absolu moyen indique la distance moyenne entre la moyenne et les valeurs de la série.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "C’est la moyenne des distances des centres à la moyenne, comptées positivement."
+          "explanation": "Vrai : on fait la moyenne pondérée des écarts $|x_i - \\bar{x}|$."
         },
         {
           "id": "premiere_d_maths_numerique_l15_statistiques_p07_q2",
-          "type": "mcq",
-          "prompt": "L’écart absolu du centre $50$ par rapport à la moyenne $39{,}84$ est :",
-          "options": [
-            "$89{,}84$",
-            "$10{,}16$",
-            "$-10{,}16$",
-            "$39{,}84$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "La valeur absolue de la différence entre $50$ et $39{,}84$ vaut $10{,}16$ : un écart absolu est toujours positif ou nul."
+          "type": "fill_words",
+          "prompt": "L'écart absolu du centre $50$ par rapport à la moyenne $39{,}84$ vaut ___.",
+          "options": ["$10{,}16$","$89{,}84$","$-10{,}16$","$39{,}84$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$|50 - 39{,}84| = 10{,}16$ ; une valeur absolue n'est jamais négative."
         },
         {
           "id": "premiere_d_maths_numerique_l15_statistiques_p07_q3",
@@ -1615,16 +1410,11 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_numerique_l15_statistiques_p07_q4",
-          "type": "mcq",
-          "prompt": "L’écart interquartile est égal à :",
-          "options": [
-            "$Q_3 + Q_1$",
-            "$Q_2 - Q_1$",
-            "La médiane",
-            "$Q_3 - Q_1$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Par définition, l’écart interquartile est la différence entre le troisième et le premier quartile."
+          "type": "fill_words",
+          "prompt": "L'écart interquartile est égal à $Q_3$ moins ___.",
+          "options": ["$Q_1$","$Q_2$","la moyenne"],
+          "correctAnswerIndex": 0,
+          "explanation": "Écart interquartile $= Q_3 - Q_1$."
         },
         {
           "id": "premiere_d_maths_numerique_l15_statistiques_p07_q5",

@@ -48,16 +48,11 @@ export const MATHS_TLE_C_L16_SIMILITUDES: CurriculumChapter = {
           "paragraphText": "• Une similitude directe est la composée d'une homothétie et d'un déplacement.\n• Tout déplacement et toute homothétie est une similitude directe. Une similitude indirecte (homothétie + antidéplacement) est hors programme.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l16_similitudes_p01_q1",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qu'une similitude directe ?",
-            "options": [
-              "La composée d'une homothétie et d'un déplacement",
-              "La composée d'une homothétie et d'un antidéplacement",
-              "La composée de deux symétries orthogonales",
-              "La composée de deux translations"
-            ],
+            "type": "fill_words",
+            "prompt": "Une similitude directe est la composée d'une homothétie et d'un ___.",
+            "options": ["déplacement","antidéplacement","vecteur"],
             "correctAnswerIndex": 0,
-            "explanation": "Une similitude directe est la composée d'une homothétie et d'un déplacement. (Homothétie + antidéplacement donnerait une similitude indirecte, hors programme.)"
+            "explanation": "Elle conserve donc les angles orientés et multiplie les distances par son rapport."
           }
         },
         {
@@ -111,16 +106,11 @@ export const MATHS_TLE_C_L16_SIMILITUDES: CurriculumChapter = {
           "paragraphText": "• Piège : une homothétie de rapport $k < 0$ est une similitude directe de rapport $-k$ et d'angle $\\pi$.\n• Le rapport d'une similitude directe est toujours strictement positif : on prend la valeur absolue du rapport de l'homothétie, et le signe négatif devient un angle de $\\pi$.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l16_similitudes_p01_q4",
-            "type": "mcq",
-            "prompt": "Une homothétie de rapport $-3$ est une similitude directe de rapport et d'angle :",
-            "options": [
-              "Rapport $-3$ et angle $0$",
-              "Rapport $3$ et angle $\\pi$",
-              "Rapport $3$ et angle $0$",
-              "Rapport $-3$ et angle $\\pi$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le rapport d'une similitude directe est toujours positif : une homothétie de rapport −3 donne une similitude directe de rapport 3 et d'angle π."
+            "type": "fill_words",
+            "prompt": "Une homothétie de rapport $-3$ est une similitude directe de rapport $3$ et d'angle ___.",
+            "options": ["$\\pi$","$0$","$\\frac{\\pi}{2}$","$-\\frac{\\pi}{2}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$h(O, -3) = h(O, 3) \\circ s_O$, et la symétrie centrale $s_O$ est la rotation d'angle $\\pi$."
           }
         },
         {
@@ -153,16 +143,11 @@ export const MATHS_TLE_C_L16_SIMILITUDES: CurriculumChapter = {
           "paragraphText": "• Le rapport $k$ d'une similitude directe est toujours strictement positif : $k > 0$.\n• L'angle $\\theta$ est une mesure principale : $\\theta \\in ]-\\pi ; \\pi]$.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l16_similitudes_p01_q6",
-            "type": "mcq",
-            "prompt": "Le rapport $k$ d'une similitude directe est :",
-            "options": [
-              "Toujours négatif",
-              "Toujours strictement positif",
-              "Toujours égal à $1$",
-              "Toujours un entier"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le rapport d'une similitude directe est toujours strictement positif : k > 0."
+            "type": "true_false",
+            "prompt": "Le rapport $k$ d'une similitude directe est toujours strictement positif.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c'est un rapport de distances, $M'N' = k \\times MN$ avec $k > 0$."
           }
         },
         {
@@ -201,16 +186,11 @@ export const MATHS_TLE_C_L16_SIMILITUDES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_geometrie_l16_similitudes_p01_q1",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qu'une similitude directe ?",
-          "options": [
-            "La composée d'une homothétie et d'un déplacement",
-            "La composée d'une homothétie et d'un antidéplacement",
-            "La composée de deux symétries orthogonales",
-            "La composée de deux translations"
-          ],
+          "type": "fill_words",
+          "prompt": "Une similitude directe est la composée d'une homothétie et d'un ___.",
+          "options": ["déplacement","antidéplacement","vecteur"],
           "correctAnswerIndex": 0,
-          "explanation": "Une similitude directe est la composée d'une homothétie et d'un déplacement. (Homothétie + antidéplacement donnerait une similitude indirecte, hors programme.)"
+          "explanation": "Elle conserve donc les angles orientés et multiplie les distances par son rapport."
         },
         {
           "id": "terminale_c_maths_geometrie_l16_similitudes_p01_q2",
@@ -240,16 +220,11 @@ export const MATHS_TLE_C_L16_SIMILITUDES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_geometrie_l16_similitudes_p01_q4",
-          "type": "mcq",
-          "prompt": "Une homothétie de rapport $-3$ est une similitude directe de rapport et d'angle :",
-          "options": [
-            "Rapport $-3$ et angle $0$",
-            "Rapport $3$ et angle $\\pi$",
-            "Rapport $3$ et angle $0$",
-            "Rapport $-3$ et angle $\\pi$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le rapport d'une similitude directe est toujours positif : une homothétie de rapport −3 donne une similitude directe de rapport 3 et d'angle π."
+          "type": "fill_words",
+          "prompt": "Une homothétie de rapport $-3$ est une similitude directe de rapport $3$ et d'angle ___.",
+          "options": ["$\\pi$","$0$","$\\frac{\\pi}{2}$","$-\\frac{\\pi}{2}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$h(O, -3) = h(O, 3) \\circ s_O$, et la symétrie centrale $s_O$ est la rotation d'angle $\\pi$."
         },
         {
           "id": "terminale_c_maths_geometrie_l16_similitudes_p01_q5",
@@ -266,16 +241,11 @@ export const MATHS_TLE_C_L16_SIMILITUDES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_geometrie_l16_similitudes_p01_q6",
-          "type": "mcq",
-          "prompt": "Le rapport $k$ d'une similitude directe est :",
-          "options": [
-            "Toujours négatif",
-            "Toujours strictement positif",
-            "Toujours égal à $1$",
-            "Toujours un entier"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le rapport d'une similitude directe est toujours strictement positif : k > 0."
+          "type": "true_false",
+          "prompt": "Le rapport $k$ d'une similitude directe est toujours strictement positif.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c'est un rapport de distances, $M'N' = k \\times MN$ avec $k > 0$."
         },
         {
           "id": "terminale_c_maths_geometrie_l16_similitudes_p01_relier",
@@ -342,16 +312,11 @@ export const MATHS_TLE_C_L16_SIMILITUDES: CurriculumChapter = {
           "paragraphText": "• La composée de deux similitudes directes est une similitude directe.\n• Son rapport est le produit des rapports : $k = k_1 k_2$. Son angle est la somme des angles : $\\theta = \\theta_1 + \\theta_2$.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l16_similitudes_p02_q1",
-            "type": "mcq",
-            "prompt": "La composée de deux similitudes directes de rapports $k_1$ et $k_2$ a pour rapport :",
-            "options": [
-              "$k_1 + k_2$",
-              "$k_1 k_2$",
-              "$\\frac{k_1}{k_2}$",
-              "$|k_1 - k_2|$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le rapport de la composée est le produit des rapports : k = k1k2."
+            "type": "fill_words",
+            "prompt": "La composée de deux similitudes directes de rapports $k_1$ et $k_2$ a pour rapport ___.",
+            "options": ["$k_1 k_2$","$k_1 + k_2$","$\\frac{k_1}{k_2}$","$|k_1 - k_2|$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Les rapports se multiplient et les angles s'ajoutent."
           }
         },
         {
@@ -363,16 +328,11 @@ export const MATHS_TLE_C_L16_SIMILITUDES: CurriculumChapter = {
           "paragraphText": "• La réciproque d'une similitude directe de rapport $k$ et d'angle $\\theta$ est une similitude directe de rapport $\\frac{1}{k}$ et d'angle $-\\theta$.\n• Exemple : si $g$ a pour rapport $\\frac{\\sqrt{2}}{2}$ et pour angle $-\\frac{2\\pi}{3}$, alors $g^{-1}$ a pour rapport $\\sqrt{2}$ et pour angle $\\frac{2\\pi}{3}$.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l16_similitudes_p02_q2",
-            "type": "mcq",
-            "prompt": "La réciproque d'une similitude directe de rapport $2$ et d'angle $\\frac{\\pi}{3}$ a pour rapport et pour angle :",
-            "options": [
-              "Rapport $2$ et angle $\\frac{\\pi}{3}$",
-              "Rapport $\\frac{1}{2}$ et angle $-\\frac{\\pi}{3}$",
-              "Rapport $\\frac{1}{2}$ et angle $\\frac{\\pi}{3}$",
-              "Rapport $2$ et angle $-\\frac{\\pi}{3}$"
-            ],
+            "type": "true_false",
+            "prompt": "La réciproque d'une similitude directe de rapport $2$ et d'angle $\\frac{\\pi}{3}$ a pour rapport $2$ et pour angle $-\\frac{\\pi}{3}$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "La réciproque a pour rapport 1/k = 1/2 et pour angle −θ = −π/3."
+            "explanation": "Faux : son rapport est $\\frac{1}{2}$ et son angle $-\\frac{\\pi}{3}$."
           }
         },
         {
@@ -384,16 +344,11 @@ export const MATHS_TLE_C_L16_SIMILITUDES: CurriculumChapter = {
           "paragraphText": "• Exemple de la leçon : $f$ de rapport $3$ et d'angle $\\frac{\\pi}{2}$, $g$ de rapport $\\frac{\\sqrt{2}}{2}$ et d'angle $-\\frac{2\\pi}{3}$.\n• $f \\circ g$ et $g \\circ f$ ont pour rapport $\\frac{3\\sqrt{2}}{2}$ et pour angle $-\\frac{\\pi}{6}$.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l16_similitudes_p02_q3",
-            "type": "mcq",
-            "prompt": "Soient $f$ de rapport $3$ et d'angle $\\frac{\\pi}{2}$, et $g$ de rapport $\\frac{\\sqrt{2}}{2}$ et d'angle $-\\frac{2\\pi}{3}$. Quel est l'angle de $f \\circ g$ ?",
-            "options": [
-              "$\\frac{\\pi}{6}$",
-              "$-\\frac{\\pi}{6}$",
-              "$\\frac{7\\pi}{6}$",
-              "$-\\frac{7\\pi}{6}$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'angle de la composée est la somme des angles : π/2 − 2π/3 = −π/6."
+            "type": "fill_words",
+            "prompt": "$f$ a pour rapport $3$ et pour angle $\\frac{\\pi}{2}$ ; $g$ a pour rapport $\\frac{\\sqrt{2}}{2}$ et pour angle $-\\frac{2\\pi}{3}$. L'angle de $f \\circ g$ est ___.",
+            "options": ["$-\\frac{\\pi}{6}$","$\\frac{\\pi}{6}$","$\\frac{7\\pi}{6}$","$-\\frac{7\\pi}{6}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\frac{\\pi}{2} - \\frac{2\\pi}{3} = \\frac{3\\pi - 4\\pi}{6} = -\\frac{\\pi}{6}$."
           }
         },
         {
@@ -495,42 +450,27 @@ export const MATHS_TLE_C_L16_SIMILITUDES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_geometrie_l16_similitudes_p02_q1",
-          "type": "mcq",
-          "prompt": "La composée de deux similitudes directes de rapports $k_1$ et $k_2$ a pour rapport :",
-          "options": [
-            "$k_1 + k_2$",
-            "$k_1 k_2$",
-            "$\\frac{k_1}{k_2}$",
-            "$|k_1 - k_2|$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le rapport de la composée est le produit des rapports : k = k1k2."
+          "type": "fill_words",
+          "prompt": "La composée de deux similitudes directes de rapports $k_1$ et $k_2$ a pour rapport ___.",
+          "options": ["$k_1 k_2$","$k_1 + k_2$","$\\frac{k_1}{k_2}$","$|k_1 - k_2|$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Les rapports se multiplient et les angles s'ajoutent."
         },
         {
           "id": "terminale_c_maths_geometrie_l16_similitudes_p02_q2",
-          "type": "mcq",
-          "prompt": "La réciproque d'une similitude directe de rapport $2$ et d'angle $\\frac{\\pi}{3}$ a pour rapport et pour angle :",
-          "options": [
-            "Rapport $2$ et angle $\\frac{\\pi}{3}$",
-            "Rapport $\\frac{1}{2}$ et angle $-\\frac{\\pi}{3}$",
-            "Rapport $\\frac{1}{2}$ et angle $\\frac{\\pi}{3}$",
-            "Rapport $2$ et angle $-\\frac{\\pi}{3}$"
-          ],
+          "type": "true_false",
+          "prompt": "La réciproque d'une similitude directe de rapport $2$ et d'angle $\\frac{\\pi}{3}$ a pour rapport $2$ et pour angle $-\\frac{\\pi}{3}$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "La réciproque a pour rapport 1/k = 1/2 et pour angle −θ = −π/3."
+          "explanation": "Faux : son rapport est $\\frac{1}{2}$ et son angle $-\\frac{\\pi}{3}$."
         },
         {
           "id": "terminale_c_maths_geometrie_l16_similitudes_p02_q3",
-          "type": "mcq",
-          "prompt": "Soient $f$ de rapport $3$ et d'angle $\\frac{\\pi}{2}$, et $g$ de rapport $\\frac{\\sqrt{2}}{2}$ et d'angle $-\\frac{2\\pi}{3}$. Quel est l'angle de $f \\circ g$ ?",
-          "options": [
-            "$\\frac{\\pi}{6}$",
-            "$-\\frac{\\pi}{6}$",
-            "$\\frac{7\\pi}{6}$",
-            "$-\\frac{7\\pi}{6}$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'angle de la composée est la somme des angles : π/2 − 2π/3 = −π/6."
+          "type": "fill_words",
+          "prompt": "$f$ a pour rapport $3$ et pour angle $\\frac{\\pi}{2}$ ; $g$ a pour rapport $\\frac{\\sqrt{2}}{2}$ et pour angle $-\\frac{2\\pi}{3}$. L'angle de $f \\circ g$ est ___.",
+          "options": ["$-\\frac{\\pi}{6}$","$\\frac{\\pi}{6}$","$\\frac{7\\pi}{6}$","$-\\frac{7\\pi}{6}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\frac{\\pi}{2} - \\frac{2\\pi}{3} = \\frac{3\\pi - 4\\pi}{6} = -\\frac{\\pi}{6}$."
         },
         {
           "id": "terminale_c_maths_geometrie_l16_similitudes_p02_q4",
@@ -636,16 +576,11 @@ export const MATHS_TLE_C_L16_SIMILITUDES: CurriculumChapter = {
           "paragraphText": "• Une similitude directe conserve l'alignement, le parallélisme, l'orthogonalité, le contact, le barycentre, les angles orientés et les rapports de distances.\n• Elle transforme une droite en une droite, un segment en un segment et un cercle en un cercle.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l16_similitudes_p03_q1",
-            "type": "mcq",
-            "prompt": "Parmi ces propriétés, laquelle une similitude directe ne conserve-t-elle PAS ?",
-            "options": [
-              "Le barycentre",
-              "Les angles orientés",
-              "Les distances",
-              "Le parallélisme"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Une similitude directe conserve le barycentre, les angles orientés et le parallélisme, mais pas les distances : elle les multiplie par son rapport k."
+            "type": "true_false",
+            "prompt": "Une similitude directe conserve les angles orientés.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : elle conserve aussi le parallélisme et le barycentre, mais pas les distances (sauf si $k = 1$)."
           }
         },
         {
@@ -657,16 +592,11 @@ export const MATHS_TLE_C_L16_SIMILITUDES: CurriculumChapter = {
           "paragraphText": "• Le rapport $k$ multiplie les distances par $k$ et les aires par $k^2$.\n• Exemple : une similitude de rapport $2$ multiplie les aires par $4$ ; une similitude de rapport $\\frac{\\sqrt{2}}{2}$ multiplie les aires par $\\frac{1}{2}$.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l16_similitudes_p03_q2",
-            "type": "mcq",
-            "prompt": "Une similitude directe de rapport $3$ multiplie les aires par :",
-            "options": [
-              "$3$",
-              "$6$",
-              "$9$",
-              "$\\sqrt{3}$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Les aires sont multipliées par k² : ici 3² = 9."
+            "type": "fill_words",
+            "prompt": "Une similitude directe de rapport $3$ multiplie les aires par ___.",
+            "options": ["$9$","$3$","$6$","$\\sqrt{3}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Les aires sont multipliées par $k^2 = 3^2 = 9$."
           }
         },
         {
@@ -720,16 +650,11 @@ export const MATHS_TLE_C_L16_SIMILITUDES: CurriculumChapter = {
           "paragraphText": "• Piège : une similitude directe de rapport $k$ multiplie les aires par $k^2$, pas par $k$.\n• Exemple : pour $k = \\frac{\\sqrt{2}}{2}$, les aires sont multipliées par $\\frac{1}{2}$ (et non par $\\frac{\\sqrt{2}}{2}$).",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l16_similitudes_p03_q5",
-            "type": "mcq",
-            "prompt": "Une similitude directe de rapport $\\frac{\\sqrt{2}}{2}$ multiplie les aires par :",
-            "options": [
-              "$\\frac{\\sqrt{2}}{2}$",
-              "$\\frac{1}{2}$",
-              "$2$",
-              "$\\sqrt{2}$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les aires sont multipliées par k² : (√2/2)² = 1/2."
+            "type": "fill_words",
+            "prompt": "Une similitude directe de rapport $\\frac{\\sqrt{2}}{2}$ multiplie les aires par ___.",
+            "options": ["$\\frac{1}{2}$","$\\frac{\\sqrt{2}}{2}$","$2$","$\\sqrt{2}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$k^2 = \\left(\\frac{\\sqrt{2}}{2}\\right)^2 = \\frac{2}{4} = \\frac{1}{2}$."
           }
         },
         {
@@ -789,29 +714,19 @@ export const MATHS_TLE_C_L16_SIMILITUDES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_geometrie_l16_similitudes_p03_q1",
-          "type": "mcq",
-          "prompt": "Parmi ces propriétés, laquelle une similitude directe ne conserve-t-elle PAS ?",
-          "options": [
-            "Le barycentre",
-            "Les angles orientés",
-            "Les distances",
-            "Le parallélisme"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Une similitude directe conserve le barycentre, les angles orientés et le parallélisme, mais pas les distances : elle les multiplie par son rapport k."
+          "type": "true_false",
+          "prompt": "Une similitude directe conserve les angles orientés.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : elle conserve aussi le parallélisme et le barycentre, mais pas les distances (sauf si $k = 1$)."
         },
         {
           "id": "terminale_c_maths_geometrie_l16_similitudes_p03_q2",
-          "type": "mcq",
-          "prompt": "Une similitude directe de rapport $3$ multiplie les aires par :",
-          "options": [
-            "$3$",
-            "$6$",
-            "$9$",
-            "$\\sqrt{3}$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Les aires sont multipliées par k² : ici 3² = 9."
+          "type": "fill_words",
+          "prompt": "Une similitude directe de rapport $3$ multiplie les aires par ___.",
+          "options": ["$9$","$3$","$6$","$\\sqrt{3}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Les aires sont multipliées par $k^2 = 3^2 = 9$."
         },
         {
           "id": "terminale_c_maths_geometrie_l16_similitudes_p03_q3",
@@ -841,16 +756,11 @@ export const MATHS_TLE_C_L16_SIMILITUDES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_geometrie_l16_similitudes_p03_q5",
-          "type": "mcq",
-          "prompt": "Une similitude directe de rapport $\\frac{\\sqrt{2}}{2}$ multiplie les aires par :",
-          "options": [
-            "$\\frac{\\sqrt{2}}{2}$",
-            "$\\frac{1}{2}$",
-            "$2$",
-            "$\\sqrt{2}$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les aires sont multipliées par k² : (√2/2)² = 1/2."
+          "type": "fill_words",
+          "prompt": "Une similitude directe de rapport $\\frac{\\sqrt{2}}{2}$ multiplie les aires par ___.",
+          "options": ["$\\frac{1}{2}$","$\\frac{\\sqrt{2}}{2}$","$2$","$\\sqrt{2}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$k^2 = \\left(\\frac{\\sqrt{2}}{2}\\right)^2 = \\frac{2}{4} = \\frac{1}{2}$."
         },
         {
           "id": "terminale_c_maths_geometrie_l16_similitudes_p03_q6",
@@ -972,16 +882,11 @@ export const MATHS_TLE_C_L16_SIMILITUDES: CurriculumChapter = {
           "paragraphText": "• Méthode : on lit $a$ et $b$ dans $z' = az + b$, puis $k = |a|$, $\\theta = \\text{Arg}(a)$ et $z_\\Omega = \\frac{b}{1 - a}$.\n• Exemple de la leçon : pour $z' = (1 - i)z - 3 + 2i$, on trouve $k = \\sqrt{2}$, $\\theta = -\\frac{\\pi}{4}$ et $\\Omega$ d'affixe $2 + 3i$.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l16_similitudes_p04_q3",
-            "type": "mcq",
-            "prompt": "Quel est le centre de la similitude directe $z' = (1 - i)z - 3 + 2i$ ?",
-            "options": [
-              "$\\Omega$ d'affixe $-3 + 2i$",
-              "$\\Omega$ d'affixe $2 + 3i$",
-              "$\\Omega$ d'affixe $1 - i$",
-              "$\\Omega$ d'affixe $-2 - 3i$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le centre a pour affixe b/(1−a) = (−3+2i)/i = 2+3i."
+            "type": "fill_words",
+            "prompt": "Le centre de la similitude directe $z' = (1 - i)z - 3 + 2i$ a pour affixe ___.",
+            "options": ["$2 + 3i$","$-3 + 2i$","$1 - i$","$-2 - 3i$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$z = (1 - i)z - 3 + 2i$ donne $iz = -3 + 2i$, donc $z = \\frac{-3 + 2i}{i} = 2 + 3i$."
           }
         },
         {
@@ -993,16 +898,11 @@ export const MATHS_TLE_C_L16_SIMILITUDES: CurriculumChapter = {
           "paragraphText": "• Exemple de la leçon : $z' = 5z + 2i$ est une homothétie de rapport $5$ et de centre $\\Omega$ d'affixe $-\\frac{i}{2}$.\n• $z' = z + 1 + 3i$ est une translation de vecteur $1 + 3i$.\n• $z' = (\\frac{1}{2} + \\frac{\\sqrt{3}}{2}i)z + \\frac{1}{2} - \\frac{\\sqrt{3}}{2}i$ est une rotation d'angle $\\frac{\\pi}{3}$ et de centre $A(1)$.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l16_similitudes_p04_q4",
-            "type": "mcq",
-            "prompt": "Quelle est la nature de la transformation $z' = z + 1 + 3i$ ?",
-            "options": [
-              "Une rotation",
-              "Une homothétie",
-              "Une translation de vecteur $1 + 3i$",
-              "Une similitude directe de rapport $2$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Ici a = 1 : c'est une translation de vecteur b = 1 + 3i."
+            "type": "fill_words",
+            "prompt": "La transformation $z' = z + 1 + 3i$ est une ___ de vecteur d'affixe $1 + 3i$.",
+            "options": ["translation","rotation","homothétie"],
+            "correctAnswerIndex": 0,
+            "explanation": "Pour $a = 1$, $z' = z + b$ : c'est la translation de vecteur d'affixe $b$."
           }
         },
         {
@@ -1015,16 +915,11 @@ export const MATHS_TLE_C_L16_SIMILITUDES: CurriculumChapter = {
           "konanTip": "Dans z' = az + b, tout vient de a (rapport et angle) ; b ne sert qu'au centre.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l16_similitudes_p04_q5",
-            "type": "mcq",
-            "prompt": "L'affirmation « pour $z' = az + b$, on a $k = |a|$ et $\\theta = \\text{Arg}(b)$ » est-elle vraie ?",
-            "options": [
-              "Vrai",
-              "Faux : $\\theta = \\text{Arg}(a)$",
-              "Faux : $k = |b|$",
-              "Faux : $\\theta = \\text{Arg}(a + b)$"
-            ],
+            "type": "true_false",
+            "prompt": "Pour la similitude directe $z' = az + b$ ($a \\neq 0$), le rapport est $|a|$ et l'angle est $\\text{Arg}(b)$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "L'angle est θ = Arg(a). L'option du livre (θ = Arg(b)) est fausse."
+            "explanation": "Faux : le rapport est $|a|$ et l'angle est $\\text{Arg}(a)$ ; $b$ ne sert qu'à placer le centre."
           }
         },
         {
@@ -1110,42 +1005,27 @@ export const MATHS_TLE_C_L16_SIMILITUDES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_geometrie_l16_similitudes_p04_q3",
-          "type": "mcq",
-          "prompt": "Quel est le centre de la similitude directe $z' = (1 - i)z - 3 + 2i$ ?",
-          "options": [
-            "$\\Omega$ d'affixe $-3 + 2i$",
-            "$\\Omega$ d'affixe $2 + 3i$",
-            "$\\Omega$ d'affixe $1 - i$",
-            "$\\Omega$ d'affixe $-2 - 3i$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le centre a pour affixe b/(1−a) = (−3+2i)/i = 2+3i."
+          "type": "fill_words",
+          "prompt": "Le centre de la similitude directe $z' = (1 - i)z - 3 + 2i$ a pour affixe ___.",
+          "options": ["$2 + 3i$","$-3 + 2i$","$1 - i$","$-2 - 3i$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$z = (1 - i)z - 3 + 2i$ donne $iz = -3 + 2i$, donc $z = \\frac{-3 + 2i}{i} = 2 + 3i$."
         },
         {
           "id": "terminale_c_maths_geometrie_l16_similitudes_p04_q4",
-          "type": "mcq",
-          "prompt": "Quelle est la nature de la transformation $z' = z + 1 + 3i$ ?",
-          "options": [
-            "Une rotation",
-            "Une homothétie",
-            "Une translation de vecteur $1 + 3i$",
-            "Une similitude directe de rapport $2$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Ici a = 1 : c'est une translation de vecteur b = 1 + 3i."
+          "type": "fill_words",
+          "prompt": "La transformation $z' = z + 1 + 3i$ est une ___ de vecteur d'affixe $1 + 3i$.",
+          "options": ["translation","rotation","homothétie"],
+          "correctAnswerIndex": 0,
+          "explanation": "Pour $a = 1$, $z' = z + b$ : c'est la translation de vecteur d'affixe $b$."
         },
         {
           "id": "terminale_c_maths_geometrie_l16_similitudes_p04_q5",
-          "type": "mcq",
-          "prompt": "L'affirmation « pour $z' = az + b$, on a $k = |a|$ et $\\theta = \\text{Arg}(b)$ » est-elle vraie ?",
-          "options": [
-            "Vrai",
-            "Faux : $\\theta = \\text{Arg}(a)$",
-            "Faux : $k = |b|$",
-            "Faux : $\\theta = \\text{Arg}(a + b)$"
-          ],
+          "type": "true_false",
+          "prompt": "Pour la similitude directe $z' = az + b$ ($a \\neq 0$), le rapport est $|a|$ et l'angle est $\\text{Arg}(b)$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "L'angle est θ = Arg(a). L'option du livre (θ = Arg(b)) est fausse."
+          "explanation": "Faux : le rapport est $|a|$ et l'angle est $\\text{Arg}(a)$ ; $b$ ne sert qu'à placer le centre."
         },
         {
           "id": "terminale_c_maths_geometrie_l16_similitudes_p04_q6",
@@ -1267,16 +1147,11 @@ export const MATHS_TLE_C_L16_SIMILITUDES: CurriculumChapter = {
           "paragraphText": "• Méthode : il existe une unique similitude directe qui envoie $A$ sur $C$ et $B$ sur $D$ dès que $A \\neq B$ et $C \\neq D$.\n• Son rapport est $\\frac{CD}{AB}$ et son angle est $\\text{Mes}(\\overrightarrow{AB}, \\overrightarrow{CD})$.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l16_similitudes_p05_q3",
-            "type": "mcq",
-            "prompt": "Combien de similitudes directes envoient $A$ sur $C$ et $B$ sur $D$ quand $A \\neq B$ et $C \\neq D$ ?",
-            "options": [
-              "Aucune",
-              "Une seule",
-              "Deux",
-              "Une infinité"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Il existe une unique similitude directe qui envoie A sur C et B sur D dès que A ≠ B et C ≠ D."
+            "type": "fill_words",
+            "prompt": "Avec $A \\neq B$ et $C \\neq D$, le nombre de similitudes directes qui envoient $A$ sur $C$ et $B$ sur $D$ est ___.",
+            "options": ["$1$","$0$","$2$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Une similitude directe est déterminée par les images de deux points distincts."
           }
         },
         {
@@ -1309,16 +1184,11 @@ export const MATHS_TLE_C_L16_SIMILITUDES: CurriculumChapter = {
           "paragraphText": "• Piège : la similitude directe unique $A \\to C$ et $B \\to D$ exige $A \\neq B$ ET $C \\neq D$.\n• Si $C = D$, aucune similitude directe ne peut envoyer deux points distincts sur le même point : une similitude est une bijection.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l16_similitudes_p05_q5",
-            "type": "mcq",
-            "prompt": "Peut-on trouver une similitude directe qui envoie $A$ sur $C$ et $B$ sur $C$ avec $A \\neq B$ ?",
-            "options": [
-              "Oui, toujours",
-              "Non : une similitude est une bijection, deux points distincts ne peuvent pas avoir la même image",
-              "Oui, si $C$ est le centre",
-              "Non : il faudrait $A = B$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Une similitude directe est une bijection : deux points distincts A et B ne peuvent pas avoir la même image C."
+            "type": "true_false",
+            "prompt": "Aucune similitude directe ne peut envoyer deux points distincts $A$ et $B$ sur un même point $C$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : une similitude est une bijection, et $A'B' = k \\times AB \\neq 0$."
           }
         },
         {
@@ -1330,16 +1200,11 @@ export const MATHS_TLE_C_L16_SIMILITUDES: CurriculumChapter = {
           "paragraphText": "• Deux triangles $ABC$ et $A'B'C'$ de même sens sont directement semblables s'il existe une similitude directe qui transforme l'un en l'autre.\n• Cela revient à : $\\text{mes}(\\widehat{A}) = \\text{mes}(\\widehat{A'})$ et $\\frac{A'B'}{AB} = \\frac{A'C'}{AC}$.\n• Exemple du livre : deux triangles directement semblables de rapport $2$ vérifient $\\frac{DE}{AB} = \\frac{EF}{BC} = \\frac{DF}{AC} = 2$.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l16_similitudes_p05_q6",
-            "type": "mcq",
-            "prompt": "Deux triangles $ABC$ et $DEF$ directement semblables de rapport $2$ vérifient :",
-            "options": [
-              "$\\frac{DE}{AB} = \\frac{EF}{BC} = \\frac{DF}{AC} = 2$",
-              "$\\frac{DE}{AB} = \\frac{EF}{BC} = \\frac{DF}{AC} = \\frac{1}{2}$",
-              "$DE = AB$ et $EF = BC$",
-              "$\\frac{DE}{AB} = 4$"
-            ],
+            "type": "fill_words",
+            "prompt": "Si les triangles $ABC$ et $DEF$ sont directement semblables de rapport $2$, alors $\\frac{DE}{AB}$ vaut ___.",
+            "options": ["$2$","$\\frac{1}{2}$","$4$","$1$"],
             "correctAnswerIndex": 0,
-            "explanation": "Pour des triangles directement semblables de rapport 2, les côtés homologues sont dans le rapport 2 : DE/AB = EF/BC = DF/AC = 2."
+            "explanation": "Chaque côté de $DEF$ mesure le double du côté correspondant de $ABC$."
           }
         },
         {
@@ -1404,16 +1269,11 @@ export const MATHS_TLE_C_L16_SIMILITUDES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_geometrie_l16_similitudes_p05_q3",
-          "type": "mcq",
-          "prompt": "Combien de similitudes directes envoient $A$ sur $C$ et $B$ sur $D$ quand $A \\neq B$ et $C \\neq D$ ?",
-          "options": [
-            "Aucune",
-            "Une seule",
-            "Deux",
-            "Une infinité"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Il existe une unique similitude directe qui envoie A sur C et B sur D dès que A ≠ B et C ≠ D."
+          "type": "fill_words",
+          "prompt": "Avec $A \\neq B$ et $C \\neq D$, le nombre de similitudes directes qui envoient $A$ sur $C$ et $B$ sur $D$ est ___.",
+          "options": ["$1$","$0$","$2$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Une similitude directe est déterminée par les images de deux points distincts."
         },
         {
           "id": "terminale_c_maths_geometrie_l16_similitudes_p05_q4",
@@ -1430,29 +1290,19 @@ export const MATHS_TLE_C_L16_SIMILITUDES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_geometrie_l16_similitudes_p05_q5",
-          "type": "mcq",
-          "prompt": "Peut-on trouver une similitude directe qui envoie $A$ sur $C$ et $B$ sur $C$ avec $A \\neq B$ ?",
-          "options": [
-            "Oui, toujours",
-            "Non : une similitude est une bijection, deux points distincts ne peuvent pas avoir la même image",
-            "Oui, si $C$ est le centre",
-            "Non : il faudrait $A = B$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Une similitude directe est une bijection : deux points distincts A et B ne peuvent pas avoir la même image C."
+          "type": "true_false",
+          "prompt": "Aucune similitude directe ne peut envoyer deux points distincts $A$ et $B$ sur un même point $C$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : une similitude est une bijection, et $A'B' = k \\times AB \\neq 0$."
         },
         {
           "id": "terminale_c_maths_geometrie_l16_similitudes_p05_q6",
-          "type": "mcq",
-          "prompt": "Deux triangles $ABC$ et $DEF$ directement semblables de rapport $2$ vérifient :",
-          "options": [
-            "$\\frac{DE}{AB} = \\frac{EF}{BC} = \\frac{DF}{AC} = 2$",
-            "$\\frac{DE}{AB} = \\frac{EF}{BC} = \\frac{DF}{AC} = \\frac{1}{2}$",
-            "$DE = AB$ et $EF = BC$",
-            "$\\frac{DE}{AB} = 4$"
-          ],
+          "type": "fill_words",
+          "prompt": "Si les triangles $ABC$ et $DEF$ sont directement semblables de rapport $2$, alors $\\frac{DE}{AB}$ vaut ___.",
+          "options": ["$2$","$\\frac{1}{2}$","$4$","$1$"],
           "correctAnswerIndex": 0,
-          "explanation": "Pour des triangles directement semblables de rapport 2, les côtés homologues sont dans le rapport 2 : DE/AB = EF/BC = DF/AC = 2."
+          "explanation": "Chaque côté de $DEF$ mesure le double du côté correspondant de $ABC$."
         },
         {
           "id": "terminale_c_maths_geometrie_l16_similitudes_p05_relier",
@@ -1577,16 +1427,11 @@ export const MATHS_TLE_C_L16_SIMILITUDES: CurriculumChapter = {
           "paragraphText": "• Attention : le triangle $AKB$ est rectangle isocèle en $B$ de sens INDIRECT : la similitude $s$ a pour angle $-\\frac{\\pi}{4}$, pas $\\frac{\\pi}{4}$.\n• Le sens du triangle (direct ou indirect) donne le signe de l'angle de la similitude.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l16_similitudes_p06_q4",
-            "type": "mcq",
-            "prompt": "Le triangle $AKB$ est rectangle isocèle en $B$ de sens indirect. Quel est l'angle de la similitude $s$ de centre $A$ qui envoie $K$ sur $B$ ?",
-            "options": [
-              "$\\frac{\\pi}{4}$",
-              "$-\\frac{\\pi}{4}$",
-              "$\\frac{\\pi}{2}$",
-              "$-\\frac{\\pi}{2}$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le sens indirect donne un angle négatif : −π/4 (le rapport est √2/2)."
+            "type": "fill_words",
+            "prompt": "Le triangle $AKB$ est rectangle isocèle en $B$ de sens indirect. La similitude de centre $A$ qui envoie $K$ sur $B$ a pour angle ___.",
+            "options": ["$-\\frac{\\pi}{4}$","$\\frac{\\pi}{4}$","$\\frac{\\pi}{2}$","$-\\frac{\\pi}{2}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "L'angle en $A$ d'un triangle rectangle isocèle vaut $\\frac{\\pi}{4}$ ; le sens indirect donne $-\\frac{\\pi}{4}$."
           }
         },
         {
@@ -1619,16 +1464,11 @@ export const MATHS_TLE_C_L16_SIMILITUDES: CurriculumChapter = {
           "paragraphText": "• Une similitude directe est la composée d'une homothétie et d'un déplacement : elle a un rapport $k > 0$ et un angle $\\theta$.\n• Elle est déterminée par son centre, son rapport et son angle, ou par l'image de deux points distincts.\n• Elle sert à prouver des propriétés, à construire des figures et à trouver des lieux.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l16_similitudes_p06_q6",
-            "type": "mcq",
-            "prompt": "Parmi ces affirmations sur les similitudes directes, laquelle est fausse ?",
-            "options": [
-              "Elles conservent les angles orientés",
-              "Elles multiplient les aires par $k^2$",
-              "Elles sont déterminées par l'image de deux points distincts",
-              "Elles conservent les distances"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Une similitude directe multiplie les distances par son rapport k : elle ne les conserve que si k = 1."
+            "type": "true_false",
+            "prompt": "Une similitude directe de rapport $k \\neq 1$ conserve les distances.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle multiplie les distances par $k$ ; seules les similitudes de rapport $1$ (les déplacements) les conservent."
           }
         },
         {
@@ -1706,16 +1546,11 @@ export const MATHS_TLE_C_L16_SIMILITUDES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_geometrie_l16_similitudes_p06_q4",
-          "type": "mcq",
-          "prompt": "Le triangle $AKB$ est rectangle isocèle en $B$ de sens indirect. Quel est l'angle de la similitude $s$ de centre $A$ qui envoie $K$ sur $B$ ?",
-          "options": [
-            "$\\frac{\\pi}{4}$",
-            "$-\\frac{\\pi}{4}$",
-            "$\\frac{\\pi}{2}$",
-            "$-\\frac{\\pi}{2}$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le sens indirect donne un angle négatif : −π/4 (le rapport est √2/2)."
+          "type": "fill_words",
+          "prompt": "Le triangle $AKB$ est rectangle isocèle en $B$ de sens indirect. La similitude de centre $A$ qui envoie $K$ sur $B$ a pour angle ___.",
+          "options": ["$-\\frac{\\pi}{4}$","$\\frac{\\pi}{4}$","$\\frac{\\pi}{2}$","$-\\frac{\\pi}{2}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "L'angle en $A$ d'un triangle rectangle isocèle vaut $\\frac{\\pi}{4}$ ; le sens indirect donne $-\\frac{\\pi}{4}$."
         },
         {
           "id": "terminale_c_maths_geometrie_l16_similitudes_p06_q5",
@@ -1732,16 +1567,11 @@ export const MATHS_TLE_C_L16_SIMILITUDES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_geometrie_l16_similitudes_p06_q6",
-          "type": "mcq",
-          "prompt": "Parmi ces affirmations sur les similitudes directes, laquelle est fausse ?",
-          "options": [
-            "Elles conservent les angles orientés",
-            "Elles multiplient les aires par $k^2$",
-            "Elles sont déterminées par l'image de deux points distincts",
-            "Elles conservent les distances"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Une similitude directe multiplie les distances par son rapport k : elle ne les conserve que si k = 1."
+          "type": "true_false",
+          "prompt": "Une similitude directe de rapport $k \\neq 1$ conserve les distances.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle multiplie les distances par $k$ ; seules les similitudes de rapport $1$ (les déplacements) les conservent."
         },
         {
           "id": "terminale_c_maths_geometrie_l16_similitudes_p06_relier",

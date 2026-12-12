@@ -71,16 +71,11 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           "paragraphText": "• Exemple de la leçon : pour $P(x) = 3x^2 + 2x - 4$, on a $a = 3$, $b = 2$ et $c = -4$.\nSon discriminant vaut $\\Delta = 52$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p01_q2",
-            "type": "mcq",
-            "prompt": "Pour $P(x) = 3x^2 + 2x - 4$, le discriminant vaut :",
-            "options": [
-              "$-44$",
-              "$44$",
-              "$52$",
-              "$-52$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "On calcule $2^2 - 4 \\times 3 \\times (-4) = 4 + 48 = 52$."
+            "type": "fill_words",
+            "prompt": "Pour $P(x) = 3x^2 + 2x - 4$, le discriminant vaut ___.",
+            "options": ["$52$","$-44$","$44$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\Delta = 2^2 - 4 \\times 3 \\times (-4) = 4 + 48 = 52$."
           }
         },
         {
@@ -92,16 +87,11 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           "paragraphText": "• Propriété : si $\\Delta > 0$, $P$ admet deux zéros distincts $x_1$ et $x_2$.\nLa forme factorisée est alors $P(x) = a(x - x_1)(x - x_2)$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p01_q3",
-            "type": "mcq",
-            "prompt": "Si $\\Delta > 0$, le polynôme $P$ admet :",
-            "options": [
-              "Un zéro double",
-              "Aucun zéro",
-              "Deux zéros égaux",
-              "Deux zéros distincts"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Un discriminant strictement positif donne deux zéros distincts."
+            "type": "fill_words",
+            "prompt": "Si $\\Delta > 0$, le polynôme du second degré $P$ admet ___ zéros distincts.",
+            "options": ["deux","trois","quatre"],
+            "correctAnswerIndex": 0,
+            "explanation": "$x_1 = \\frac{-b - \\sqrt{\\Delta}}{2a}$ et $x_2 = \\frac{-b + \\sqrt{\\Delta}}{2a}$."
           }
         },
         {
@@ -113,16 +103,11 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           "paragraphText": "• Si $\\Delta = 0$, $P$ admet un zéro double $x_0 = \\frac{-b}{2a}$ et $P(x) = a(x - x_0)^2$.\n• Si $\\Delta < 0$, $P$ n'admet pas de zéro et n'est pas factorisable.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p01_q4",
-            "type": "mcq",
-            "prompt": "Si $\\Delta = 0$, le polynôme $P$ admet :",
-            "options": [
-              "Un zéro double",
-              "Deux zéros distincts",
-              "Aucun zéro",
-              "Trois zéros"
-            ],
+            "type": "true_false",
+            "prompt": "Si $\\Delta = 0$, le polynôme $P$ admet un zéro double.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "Un discriminant nul donne un unique zéro, dit double."
+            "explanation": "Vrai : ce zéro double vaut $-\\frac{b}{2a}$."
           }
         },
         {
@@ -216,42 +201,27 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
         },
         {
           "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p01_q2",
-          "type": "mcq",
-          "prompt": "Pour $P(x) = 3x^2 + 2x - 4$, le discriminant vaut :",
-          "options": [
-            "$-44$",
-            "$44$",
-            "$52$",
-            "$-52$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "On calcule $2^2 - 4 \\times 3 \\times (-4) = 4 + 48 = 52$."
+          "type": "fill_words",
+          "prompt": "Pour $P(x) = 3x^2 + 2x - 4$, le discriminant vaut ___.",
+          "options": ["$52$","$-44$","$44$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\Delta = 2^2 - 4 \\times 3 \\times (-4) = 4 + 48 = 52$."
         },
         {
           "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p01_q3",
-          "type": "mcq",
-          "prompt": "Si $\\Delta > 0$, le polynôme $P$ admet :",
-          "options": [
-            "Un zéro double",
-            "Aucun zéro",
-            "Deux zéros égaux",
-            "Deux zéros distincts"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Un discriminant strictement positif donne deux zéros distincts."
+          "type": "fill_words",
+          "prompt": "Si $\\Delta > 0$, le polynôme du second degré $P$ admet ___ zéros distincts.",
+          "options": ["deux","trois","quatre"],
+          "correctAnswerIndex": 0,
+          "explanation": "$x_1 = \\frac{-b - \\sqrt{\\Delta}}{2a}$ et $x_2 = \\frac{-b + \\sqrt{\\Delta}}{2a}$."
         },
         {
           "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p01_q4",
-          "type": "mcq",
-          "prompt": "Si $\\Delta = 0$, le polynôme $P$ admet :",
-          "options": [
-            "Un zéro double",
-            "Deux zéros distincts",
-            "Aucun zéro",
-            "Trois zéros"
-          ],
+          "type": "true_false",
+          "prompt": "Si $\\Delta = 0$, le polynôme $P$ admet un zéro double.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Un discriminant nul donne un unique zéro, dit double."
+          "explanation": "Vrai : ce zéro double vaut $-\\frac{b}{2a}$."
         },
         {
           "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p01_q5",
@@ -379,16 +349,11 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           "paragraphText": "• Exemple : pour $-x^2 + x + 2 = 0$, le discriminant vaut $9$.\nL'équation admet deux solutions distinctes, $-1$ et $2$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p02_q3",
-            "type": "mcq",
-            "prompt": "L'ensemble des solutions de $-x^2 + x + 2 = 0$ est :",
-            "options": [
-              "$\\{1 ; 2\\}$",
-              "$\\{-2 ; 1\\}$",
-              "$\\{-1 ; 2\\}$",
-              "$\\emptyset$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Avec $\\Delta = 9$, les solutions sont $-1$ et $2$, que l'on vérifie en remplaçant dans l'équation."
+            "type": "fill_words",
+            "prompt": "L'ensemble des solutions de $-x^2 + x + 2 = 0$ est ___.",
+            "options": ["$\\{-1 ; 2\\}$","$\\{1 ; 2\\}$","$\\{-2 ; 1\\}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\Delta = 1 + 8 = 9$, donc $x = \\frac{-1 \\pm 3}{-2}$ : $-1$ ou $2$."
           }
         },
         {
@@ -421,16 +386,11 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           "paragraphText": "• Remarque de la leçon : si $a$ et $c$ sont de signes contraires, le discriminant est positif.\nL'équation admet alors deux solutions distinctes, sans calcul supplémentaire.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p02_q5",
-            "type": "mcq",
-            "prompt": "Si $a$ et $c$ sont de signes contraires dans $ax^2 + bx + c = 0$, alors l'équation admet :",
-            "options": [
-              "Aucune solution",
-              "Deux solutions distinctes",
-              "Une solution double",
-              "Une infinité de solutions"
-            ],
+            "type": "true_false",
+            "prompt": "Si $a$ et $c$ sont de signes contraires, l'équation $ax^2 + bx + c = 0$ n'a aucune solution.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "Le produit $ac$ est négatif, donc $-4ac$ est positif et $\\Delta = b^2 - 4ac > 0$."
+            "explanation": "Faux : alors $-4ac > 0$, donc $\\Delta = b^2 - 4ac > 0$ : il y a deux solutions distinctes."
           }
         },
         {
@@ -442,16 +402,11 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           "paragraphText": "• Piège : un zéro d'un polynôme est une valeur de $x$ qui annule le polynôme.\nCe n'est ni le coefficient $c$, ni la valeur du discriminant : il faut résoudre l'équation associée.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p02_q6",
-            "type": "mcq",
-            "prompt": "Un zéro du polynôme $P$ est un réel $x$ tel que :",
-            "options": [
-              "$P(x) = 1$",
-              "$\\Delta = 0$",
-              "$P(x) = 0$",
-              "$a = 0$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Par définition, $x$ est un zéro de $P$ lorsque $P(x) = 0$."
+            "type": "fill_words",
+            "prompt": "Un zéro du polynôme $P$ est un réel $x$ tel que ___.",
+            "options": ["$P(x) = 0$","$P(x) = 1$","$\\Delta = 0$"],
+            "correctAnswerIndex": 0,
+            "explanation": "C'est une solution de l'équation $P(x) = 0$."
           }
         },
         {
@@ -516,16 +471,11 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
         },
         {
           "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p02_q3",
-          "type": "mcq",
-          "prompt": "L'ensemble des solutions de $-x^2 + x + 2 = 0$ est :",
-          "options": [
-            "$\\{1 ; 2\\}$",
-            "$\\{-2 ; 1\\}$",
-            "$\\{-1 ; 2\\}$",
-            "$\\emptyset$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Avec $\\Delta = 9$, les solutions sont $-1$ et $2$, que l'on vérifie en remplaçant dans l'équation."
+          "type": "fill_words",
+          "prompt": "L'ensemble des solutions de $-x^2 + x + 2 = 0$ est ___.",
+          "options": ["$\\{-1 ; 2\\}$","$\\{1 ; 2\\}$","$\\{-2 ; 1\\}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\Delta = 1 + 8 = 9$, donc $x = \\frac{-1 \\pm 3}{-2}$ : $-1$ ou $2$."
         },
         {
           "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p02_q4",
@@ -542,29 +492,19 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
         },
         {
           "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p02_q5",
-          "type": "mcq",
-          "prompt": "Si $a$ et $c$ sont de signes contraires dans $ax^2 + bx + c = 0$, alors l'équation admet :",
-          "options": [
-            "Aucune solution",
-            "Deux solutions distinctes",
-            "Une solution double",
-            "Une infinité de solutions"
-          ],
+          "type": "true_false",
+          "prompt": "Si $a$ et $c$ sont de signes contraires, l'équation $ax^2 + bx + c = 0$ n'a aucune solution.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "Le produit $ac$ est négatif, donc $-4ac$ est positif et $\\Delta = b^2 - 4ac > 0$."
+          "explanation": "Faux : alors $-4ac > 0$, donc $\\Delta = b^2 - 4ac > 0$ : il y a deux solutions distinctes."
         },
         {
           "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p02_q6",
-          "type": "mcq",
-          "prompt": "Un zéro du polynôme $P$ est un réel $x$ tel que :",
-          "options": [
-            "$P(x) = 1$",
-            "$\\Delta = 0$",
-            "$P(x) = 0$",
-            "$a = 0$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Par définition, $x$ est un zéro de $P$ lorsque $P(x) = 0$."
+          "type": "fill_words",
+          "prompt": "Un zéro du polynôme $P$ est un réel $x$ tel que ___.",
+          "options": ["$P(x) = 0$","$P(x) = 1$","$\\Delta = 0$"],
+          "correctAnswerIndex": 0,
+          "explanation": "C'est une solution de l'équation $P(x) = 0$."
         },
         {
           "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p02_relier",
@@ -628,16 +568,11 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           "paragraphText": "• Propriété : les deux solutions $x_1$ et $x_2$ de $ax^2 + bx + c = 0$ vérifient $x_1 + x_2 = -\\frac{b}{a}$.\nC'est la première des deux relations de somme et de produit.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p03_q1",
-            "type": "mcq",
-            "prompt": "La somme des solutions de $ax^2 + bx + c = 0$ est :",
-            "options": [
-              "$\\frac{b}{a}$",
-              "$\\frac{c}{a}$",
-              "$-\\frac{b}{a}$",
-              "$-\\frac{c}{a}$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "La somme vaut $-\\frac{b}{a}$ ; le produit, lui, vaut $\\frac{c}{a}$."
+            "type": "fill_words",
+            "prompt": "La somme des solutions de $ax^2 + bx + c = 0$ est ___.",
+            "options": ["$-\\frac{b}{a}$","$\\frac{b}{a}$","$\\frac{c}{a}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$x_1 + x_2 = -\\frac{b}{a}$ et $x_1 x_2 = \\frac{c}{a}$."
           }
         },
         {
@@ -649,16 +584,11 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           "paragraphText": "• Propriété : les deux solutions vérifient aussi $x_1 x_2 = \\frac{c}{a}$.\nCes deux relations restent vraies si les deux solutions sont confondues.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p03_q2",
-            "type": "mcq",
-            "prompt": "Le produit des solutions de $ax^2 + bx + c = 0$ est :",
-            "options": [
-              "$\\frac{c}{a}$",
-              "$-\\frac{b}{a}$",
-              "$\\frac{b}{c}$",
-              "$ac$"
-            ],
+            "type": "true_false",
+            "prompt": "Le produit des solutions de $ax^2 + bx + c = 0$ est $\\frac{c}{a}$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "Le produit des solutions est $\\frac{c}{a}$."
+            "explanation": "Vrai : $x_1 x_2 = \\frac{c}{a}$."
           }
         },
         {
@@ -670,16 +600,11 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           "paragraphText": "• Exemple : pour $x^2 + 5x + 4 = 0$, la somme des solutions vaut $-5$.\nSi l'une des solutions est $-1$, l'autre s'obtient par $-1 + x_2 = -5$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p03_q3",
-            "type": "mcq",
-            "prompt": "L'équation $x^2 + 5x + 4 = 0$ a pour solution $-1$. Sachant que la somme des solutions vaut $-5$, l'autre solution est :",
-            "options": [
-              "$-5$",
-              "$4$",
-              "$-1$",
-              "$-4$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "De $-1 + x_2 = -5$, on tire $x_2 = -5 + 1 = -4$."
+            "type": "fill_words",
+            "prompt": "$x^2 + 5x + 4 = 0$ a pour solution $-1$, et la somme des solutions vaut $-5$ : l'autre solution est ___.",
+            "options": ["$-4$","$4$","$-5$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$-1 + x_2 = -5$, donc $x_2 = -4$ (et le produit $(-1)(-4) = 4$ vérifie bien $\\frac{c}{a}$)."
           }
         },
         {
@@ -781,42 +706,27 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
       "exercises": [
         {
           "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p03_q1",
-          "type": "mcq",
-          "prompt": "La somme des solutions de $ax^2 + bx + c = 0$ est :",
-          "options": [
-            "$\\frac{b}{a}$",
-            "$\\frac{c}{a}$",
-            "$-\\frac{b}{a}$",
-            "$-\\frac{c}{a}$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "La somme vaut $-\\frac{b}{a}$ ; le produit, lui, vaut $\\frac{c}{a}$."
+          "type": "fill_words",
+          "prompt": "La somme des solutions de $ax^2 + bx + c = 0$ est ___.",
+          "options": ["$-\\frac{b}{a}$","$\\frac{b}{a}$","$\\frac{c}{a}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$x_1 + x_2 = -\\frac{b}{a}$ et $x_1 x_2 = \\frac{c}{a}$."
         },
         {
           "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p03_q2",
-          "type": "mcq",
-          "prompt": "Le produit des solutions de $ax^2 + bx + c = 0$ est :",
-          "options": [
-            "$\\frac{c}{a}$",
-            "$-\\frac{b}{a}$",
-            "$\\frac{b}{c}$",
-            "$ac$"
-          ],
+          "type": "true_false",
+          "prompt": "Le produit des solutions de $ax^2 + bx + c = 0$ est $\\frac{c}{a}$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Le produit des solutions est $\\frac{c}{a}$."
+          "explanation": "Vrai : $x_1 x_2 = \\frac{c}{a}$."
         },
         {
           "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p03_q3",
-          "type": "mcq",
-          "prompt": "L'équation $x^2 + 5x + 4 = 0$ a pour solution $-1$. Sachant que la somme des solutions vaut $-5$, l'autre solution est :",
-          "options": [
-            "$-5$",
-            "$4$",
-            "$-1$",
-            "$-4$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "De $-1 + x_2 = -5$, on tire $x_2 = -5 + 1 = -4$."
+          "type": "fill_words",
+          "prompt": "$x^2 + 5x + 4 = 0$ a pour solution $-1$, et la somme des solutions vaut $-5$ : l'autre solution est ___.",
+          "options": ["$-4$","$4$","$-5$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$-1 + x_2 = -5$, donc $x_2 = -4$ (et le produit $(-1)(-4) = 4$ vérifie bien $\\frac{c}{a}$)."
         },
         {
           "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p03_q4",
@@ -916,16 +826,11 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           "paragraphText": "• Propriété : si $\\Delta > 0$, avec $x_1 < x_2$, $P(x)$ est du signe de $a$ à l'extérieur des zéros.\nEntre les zéros, $P(x)$ est du signe contraire de $a$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p04_q1",
-            "type": "mcq",
-            "prompt": "Si $\\Delta > 0$, entre les deux zéros, $P(x)$ est :",
-            "options": [
-              "Du signe de $a$",
-              "Nul partout",
-              "Du signe contraire de $a$",
-              "Sans signe constant"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Entre les zéros, le signe est celui, contraire, de $-a$."
+            "type": "fill_words",
+            "prompt": "Si $\\Delta > 0$, $P(x)$ est du signe contraire de $a$ ___ les deux zéros.",
+            "options": ["entre","à l'extérieur de","au-delà de"],
+            "correctAnswerIndex": 0,
+            "explanation": "À l'extérieur des zéros, $P(x)$ a le signe de $a$ ; entre eux, le signe contraire."
           }
         },
         {
@@ -958,16 +863,11 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           "paragraphText": "• Propriété : si $\\Delta < 0$, $P$ n'a pas de zéro.\n$P(x)$ est alors du signe de $a$ pour tout réel $x$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p04_q3",
-            "type": "mcq",
-            "prompt": "Si $\\Delta < 0$ et $a < 0$, alors pour tout réel $x$ :",
-            "options": [
-              "$P(x) > 0$",
-              "$P(x) < 0$",
-              "$P(x) = 0$",
-              "Le signe de $P(x)$ change"
-            ],
+            "type": "true_false",
+            "prompt": "Si $\\Delta < 0$ et $a < 0$, alors $P(x) > 0$ pour tout réel $x$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "Sans zéro et avec $a < 0$, le polynôme reste strictement négatif."
+            "explanation": "Faux : sans zéro, $P(x)$ garde le signe de $a$ : ici $P(x) < 0$ pour tout $x$."
           }
         },
         {
@@ -979,16 +879,11 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           "paragraphText": "• Exemple de la leçon : $P(x) = 2x^2 - 8x + 6$ a pour zéros $1$ et $3$, avec $a = 2 > 0$.\n$P(x)$ est strictement négatif entre $1$ et $3$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p04_q4",
-            "type": "mcq",
-            "prompt": "Pour $P(x) = 2x^2 - 8x + 6$, sur l'intervalle ouvert entre $1$ et $3$, $P(x)$ est :",
-            "options": [
-              "Positif",
-              "Nul",
-              "Négatif",
-              "Égal à $2$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "À l'intérieur des zéros, le signe est contraire à celui de $a$, donc négatif ici."
+            "type": "fill_words",
+            "prompt": "Pour $P(x) = 2x^2 - 8x + 6$, sur l'intervalle $]1 ; 3[$, $P(x)$ est ___.",
+            "options": ["négatif","positif","nul"],
+            "correctAnswerIndex": 0,
+            "explanation": "Les zéros sont $1$ et $3$ ; entre eux, $P(x)$ est du signe contraire de $a = 2$."
           }
         },
         {
@@ -1069,16 +964,11 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
       "exercises": [
         {
           "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p04_q1",
-          "type": "mcq",
-          "prompt": "Si $\\Delta > 0$, entre les deux zéros, $P(x)$ est :",
-          "options": [
-            "Du signe de $a$",
-            "Nul partout",
-            "Du signe contraire de $a$",
-            "Sans signe constant"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Entre les zéros, le signe est celui, contraire, de $-a$."
+          "type": "fill_words",
+          "prompt": "Si $\\Delta > 0$, $P(x)$ est du signe contraire de $a$ ___ les deux zéros.",
+          "options": ["entre","à l'extérieur de","au-delà de"],
+          "correctAnswerIndex": 0,
+          "explanation": "À l'extérieur des zéros, $P(x)$ a le signe de $a$ ; entre eux, le signe contraire."
         },
         {
           "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p04_q2",
@@ -1095,29 +985,19 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
         },
         {
           "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p04_q3",
-          "type": "mcq",
-          "prompt": "Si $\\Delta < 0$ et $a < 0$, alors pour tout réel $x$ :",
-          "options": [
-            "$P(x) > 0$",
-            "$P(x) < 0$",
-            "$P(x) = 0$",
-            "Le signe de $P(x)$ change"
-          ],
+          "type": "true_false",
+          "prompt": "Si $\\Delta < 0$ et $a < 0$, alors $P(x) > 0$ pour tout réel $x$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "Sans zéro et avec $a < 0$, le polynôme reste strictement négatif."
+          "explanation": "Faux : sans zéro, $P(x)$ garde le signe de $a$ : ici $P(x) < 0$ pour tout $x$."
         },
         {
           "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p04_q4",
-          "type": "mcq",
-          "prompt": "Pour $P(x) = 2x^2 - 8x + 6$, sur l'intervalle ouvert entre $1$ et $3$, $P(x)$ est :",
-          "options": [
-            "Positif",
-            "Nul",
-            "Négatif",
-            "Égal à $2$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "À l'intérieur des zéros, le signe est contraire à celui de $a$, donc négatif ici."
+          "type": "fill_words",
+          "prompt": "Pour $P(x) = 2x^2 - 8x + 6$, sur l'intervalle $]1 ; 3[$, $P(x)$ est ___.",
+          "options": ["négatif","positif","nul"],
+          "correctAnswerIndex": 0,
+          "explanation": "Les zéros sont $1$ et $3$ ; entre eux, $P(x)$ est du signe contraire de $a = 2$."
         },
         {
           "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p04_q5",
@@ -1246,16 +1126,11 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           "paragraphText": "• Exemple : $2x^2 - 5x + 3 < 0$ a pour discriminant $1$ et pour zéros $1$ et $\\frac{3}{2}$.\nLe polynôme est négatif entre ses zéros.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p05_q3",
-            "type": "mcq",
-            "prompt": "L'ensemble des solutions de $2x^2 - 5x + 3 < 0$ est l'intervalle ouvert de bornes :",
-            "options": [
-              "$0$ et $1$",
-              "$1$ et $\\frac{3}{2}$",
-              "$\\frac{3}{2}$ et $3$",
-              "$-1$ et $1$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le polynôme est strictement négatif entre ses zéros $1$ et $\\frac{3}{2}$."
+            "type": "fill_words",
+            "prompt": "L'ensemble des solutions de $2x^2 - 5x + 3 < 0$ est ___.",
+            "options": ["$]1 ; \\frac{3}{2}[$","$[1 ; \\frac{3}{2}]$","$]0 ; 1[$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Zéros $1$ et $\\frac{3}{2}$ ; $P(x) < 0$ entre eux (signe contraire de $a = 2$), bornes exclues."
           }
         },
         {
@@ -1267,16 +1142,11 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           "paragraphText": "• Exemple : $-x^2 - 4x - 4 \\geq 0$ a un discriminant nul et un zéro double $-2$.\nLe polynôme est négatif partout ailleurs, donc seule la valeur $-2$ convient.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p05_q4",
-            "type": "mcq",
-            "prompt": "L'ensemble des solutions de $-x^2 - 4x - 4 \\geq 0$ est :",
-            "options": [
-              "$\\mathbb{R}$",
-              "$\\emptyset$",
-              "$\\{-2\\}$",
-              "$\\{2\\}$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le polynôme ne s'annule qu'en $-2$ et est négatif ailleurs : seule $-2$ rend l'inégalité large vraie."
+            "type": "fill_words",
+            "prompt": "L'ensemble des solutions de $-x^2 - 4x - 4 \\geq 0$ est ___.",
+            "options": ["$\\{-2\\}$","$\\mathbb{R}$","$\\emptyset$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$-x^2 - 4x - 4 = -(x + 2)^2$ est négatif, et nul seulement en $-2$."
           }
         },
         {
@@ -1288,16 +1158,11 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           "paragraphText": "• Exemple : $x^2 + x + 2 > 0$ a pour discriminant $-7$.\nLe polynôme, de coefficient dominant positif, est strictement positif pour tout réel.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p05_q5",
-            "type": "mcq",
-            "prompt": "L'ensemble des solutions de $x^2 + x + 2 > 0$ est :",
-            "options": [
-              "$\\emptyset$",
-              "$\\mathbb{R}$",
-              "$\\{2\\}$",
-              "L'intervalle de bornes $-1$ et $2$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Sans zéro et avec $a > 0$, le polynôme est toujours strictement positif : tout réel est solution."
+            "type": "true_false",
+            "prompt": "L'ensemble des solutions de $x^2 + x + 2 > 0$ est $\\mathbb{R}$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $\\Delta = 1 - 8 < 0$ et $a = 1 > 0$, donc $x^2 + x + 2 > 0$ pour tout $x$."
           }
         },
         {
@@ -1383,42 +1248,27 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
         },
         {
           "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p05_q3",
-          "type": "mcq",
-          "prompt": "L'ensemble des solutions de $2x^2 - 5x + 3 < 0$ est l'intervalle ouvert de bornes :",
-          "options": [
-            "$0$ et $1$",
-            "$1$ et $\\frac{3}{2}$",
-            "$\\frac{3}{2}$ et $3$",
-            "$-1$ et $1$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le polynôme est strictement négatif entre ses zéros $1$ et $\\frac{3}{2}$."
+          "type": "fill_words",
+          "prompt": "L'ensemble des solutions de $2x^2 - 5x + 3 < 0$ est ___.",
+          "options": ["$]1 ; \\frac{3}{2}[$","$[1 ; \\frac{3}{2}]$","$]0 ; 1[$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Zéros $1$ et $\\frac{3}{2}$ ; $P(x) < 0$ entre eux (signe contraire de $a = 2$), bornes exclues."
         },
         {
           "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p05_q4",
-          "type": "mcq",
-          "prompt": "L'ensemble des solutions de $-x^2 - 4x - 4 \\geq 0$ est :",
-          "options": [
-            "$\\mathbb{R}$",
-            "$\\emptyset$",
-            "$\\{-2\\}$",
-            "$\\{2\\}$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le polynôme ne s'annule qu'en $-2$ et est négatif ailleurs : seule $-2$ rend l'inégalité large vraie."
+          "type": "fill_words",
+          "prompt": "L'ensemble des solutions de $-x^2 - 4x - 4 \\geq 0$ est ___.",
+          "options": ["$\\{-2\\}$","$\\mathbb{R}$","$\\emptyset$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$-x^2 - 4x - 4 = -(x + 2)^2$ est négatif, et nul seulement en $-2$."
         },
         {
           "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p05_q5",
-          "type": "mcq",
-          "prompt": "L'ensemble des solutions de $x^2 + x + 2 > 0$ est :",
-          "options": [
-            "$\\emptyset$",
-            "$\\mathbb{R}$",
-            "$\\{2\\}$",
-            "L'intervalle de bornes $-1$ et $2$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Sans zéro et avec $a > 0$, le polynôme est toujours strictement positif : tout réel est solution."
+          "type": "true_false",
+          "prompt": "L'ensemble des solutions de $x^2 + x + 2 > 0$ est $\\mathbb{R}$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $\\Delta = 1 - 8 < 0$ et $a = 1 > 0$, donc $x^2 + x + 2 > 0$ pour tout $x$."
         },
         {
           "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p05_q6",
@@ -1517,16 +1367,11 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           "paragraphText": "• Point méthode : on pose $X = x^2$ pour obtenir une équation du second degré en $X$.\nOn résout ensuite, pour chaque valeur de $X$ retenue, l'équation $x^2 = X$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p06_q2",
-            "type": "mcq",
-            "prompt": "Dans la méthode de résolution d'une bicarrée, on pose :",
-            "options": [
-              "$X = x^4$",
-              "$X = 2x$",
-              "$X = x^2$",
-              "$X = -x$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le changement d'inconnue de la leçon est $X = x^2$."
+            "type": "fill_words",
+            "prompt": "Pour résoudre une équation bicarrée, on pose $X =$ ___.",
+            "options": ["$x^2$","$x^4$","$2x$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$ax^4 + bx^2 + c = 0$ devient $aX^2 + bX + c = 0$."
           }
         },
         {
@@ -1538,16 +1383,11 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           "paragraphText": "• Propriété : $X = x^2$ est toujours positif ou nul.\nUn $X$ strictement négatif, solution de l'équation en $X$, ne donne aucune valeur réelle de $x$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p06_q3",
-            "type": "mcq",
-            "prompt": "Si l'équation en $X$ donne $X = -4$, alors l'équation $x^2 = X$ admet :",
-            "options": [
-              "Deux solutions",
-              "Une solution double",
-              "Aucune solution réelle",
-              "Quatre solutions"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Un carré réel ne peut pas valoir $-4$ : aucune solution réelle."
+            "type": "true_false",
+            "prompt": "Si l'équation en $X$ donne $X = -4$, l'équation $x^2 = X$ a deux solutions réelles.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : un carré n'est jamais négatif, $x^2 = -4$ n'a aucune solution réelle."
           }
         },
         {
@@ -1559,16 +1399,11 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           "paragraphText": "• Exemple : $2x^4 - 3x^2 + 1 = 0$ devient, en posant $X = x^2$, $2X^2 - 3X + 1 = 0$, de discriminant $1$.\nLes solutions en $X$ sont $\\frac{1}{2}$ et $1$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p06_q4",
-            "type": "mcq",
-            "prompt": "Pour $2X^2 - 3X + 1 = 0$, les solutions sont :",
-            "options": [
-              "$1$ et $2$",
-              "$\\frac{1}{2}$ et $1$",
-              "$-1$ et $\\frac{1}{2}$",
-              "$2$ et $3$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Avec $\\Delta = 1$, les solutions sont $\\frac{3 - 1}{4} = \\frac{1}{2}$ et $\\frac{3 + 1}{4} = 1$."
+            "type": "fill_words",
+            "prompt": "Les solutions de $2X^2 - 3X + 1 = 0$ sont ___.",
+            "options": ["$\\frac{1}{2}$ et $1$","$1$ et $2$","$-1$ et $\\frac{1}{2}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\Delta = 9 - 8 = 1$, donc $X = \\frac{3 \\pm 1}{4}$ : $1$ ou $\\frac{1}{2}$."
           }
         },
         {
@@ -1662,42 +1497,27 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
         },
         {
           "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p06_q2",
-          "type": "mcq",
-          "prompt": "Dans la méthode de résolution d'une bicarrée, on pose :",
-          "options": [
-            "$X = x^4$",
-            "$X = 2x$",
-            "$X = x^2$",
-            "$X = -x$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le changement d'inconnue de la leçon est $X = x^2$."
+          "type": "fill_words",
+          "prompt": "Pour résoudre une équation bicarrée, on pose $X =$ ___.",
+          "options": ["$x^2$","$x^4$","$2x$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$ax^4 + bx^2 + c = 0$ devient $aX^2 + bX + c = 0$."
         },
         {
           "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p06_q3",
-          "type": "mcq",
-          "prompt": "Si l'équation en $X$ donne $X = -4$, alors l'équation $x^2 = X$ admet :",
-          "options": [
-            "Deux solutions",
-            "Une solution double",
-            "Aucune solution réelle",
-            "Quatre solutions"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Un carré réel ne peut pas valoir $-4$ : aucune solution réelle."
+          "type": "true_false",
+          "prompt": "Si l'équation en $X$ donne $X = -4$, l'équation $x^2 = X$ a deux solutions réelles.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : un carré n'est jamais négatif, $x^2 = -4$ n'a aucune solution réelle."
         },
         {
           "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p06_q4",
-          "type": "mcq",
-          "prompt": "Pour $2X^2 - 3X + 1 = 0$, les solutions sont :",
-          "options": [
-            "$1$ et $2$",
-            "$\\frac{1}{2}$ et $1$",
-            "$-1$ et $\\frac{1}{2}$",
-            "$2$ et $3$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Avec $\\Delta = 1$, les solutions sont $\\frac{3 - 1}{4} = \\frac{1}{2}$ et $\\frac{3 + 1}{4} = 1$."
+          "type": "fill_words",
+          "prompt": "Les solutions de $2X^2 - 3X + 1 = 0$ sont ___.",
+          "options": ["$\\frac{1}{2}$ et $1$","$1$ et $2$","$-1$ et $\\frac{1}{2}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\Delta = 9 - 8 = 1$, donc $X = \\frac{3 \\pm 1}{4}$ : $1$ ou $\\frac{1}{2}$."
         },
         {
           "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p06_q5",
@@ -1784,16 +1604,11 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           "paragraphText": "• Point méthode : $\\sqrt{P(x)} = Q(x)$ équivaut au système formé par $Q(x) \\geq 0$ et $P(x) = (Q(x))^2$.\nLes deux conditions doivent être vérifiées en même temps.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p07_q1",
-            "type": "mcq",
-            "prompt": "Résoudre $\\sqrt{P(x)} = Q(x)$ équivaut à résoudre le système :",
-            "options": [
-              "$Q(x) \\leq 0$ et $P(x) = Q(x)$",
-              "$Q(x) \\geq 0$ et $P(x) = (Q(x))^2$",
-              "$P(x) \\geq 0$ seulement",
-              "$P(x) = (Q(x))^2$ seulement"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'équivalence de la leçon associe la condition $Q(x) \\geq 0$ à l'égalité des carrés."
+            "type": "fill_words",
+            "prompt": "Résoudre $\\sqrt{P(x)} = Q(x)$ équivaut à : $Q(x) \\geq 0$ et ___.",
+            "options": ["$P(x) = (Q(x))^2$","$P(x) = Q(x)$","$P(x) \\leq 0$"],
+            "correctAnswerIndex": 0,
+            "explanation": "On élève au carré, ce qui est permis quand les deux membres sont positifs."
           }
         },
         {
@@ -1805,16 +1620,11 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           "paragraphText": "• Exemple : $\\sqrt{x^2 - 1} = x + 2$ conduit, après élévation au carré, à $x^2 - 1 = x^2 + 4x + 4$, soit $x = -\\frac{5}{4}$.\nCette valeur vérifie bien la condition $x + 2 \\geq 0$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p07_q2",
-            "type": "mcq",
-            "prompt": "L'ensemble des solutions de $\\sqrt{x^2 - 1} = x + 2$ est :",
-            "options": [
-              "$\\left\\{-\\frac{5}{4}\\right\\}$",
-              "$\\left\\{\\frac{5}{4}\\right\\}$",
-              "$\\{-2\\}$",
-              "$\\emptyset$"
-            ],
+            "type": "fill_words",
+            "prompt": "L'ensemble des solutions de $\\sqrt{x^2 - 1} = x + 2$ est ___.",
+            "options": ["$\\{-\\frac{5}{4}\\}$","$\\{\\frac{5}{4}\\}$","$\\{-2\\}$"],
             "correctAnswerIndex": 0,
-            "explanation": "La seule valeur obtenue, $-\\frac{5}{4}$, respecte la condition de signe et est donc solution."
+            "explanation": "$x^2 - 1 = x^2 + 4x + 4$ donne $x = -\\frac{5}{4}$, et $x + 2 = \\frac{3}{4} \\geq 0$."
           }
         },
         {
@@ -1889,16 +1699,11 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           "paragraphText": "• Piège : élever au carré sans la condition de signe peut introduire des valeurs qui ne sont pas solutions.\nC'est pour cela que la leçon donne des équivalences, avec les conditions, et pas seulement l'égalité des carrés.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p07_q6",
-            "type": "mcq",
-            "prompt": "Pourquoi la condition $Q(x) \\geq 0$ est-elle indispensable pour $\\sqrt{P(x)} = Q(x)$ ?",
-            "options": [
-              "Parce qu'une racine carrée est toujours positive ou nulle",
-              "Parce que $P$ doit être un polynôme",
-              "Parce que le discriminant doit être positif",
-              "Parce que $x$ doit être entier"
-            ],
+            "type": "true_false",
+            "prompt": "La condition $Q(x) \\geq 0$ est indispensable pour $\\sqrt{P(x)} = Q(x)$, car une racine carrée est toujours positive ou nulle.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "Une racine carrée ne peut pas égaler un nombre strictement négatif : $Q(x)$ doit être positif ou nul."
+            "explanation": "Vrai : sans cette condition, on garderait des solutions parasites après l'élévation au carré."
           }
         },
         {
@@ -1937,29 +1742,19 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
       "exercises": [
         {
           "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p07_q1",
-          "type": "mcq",
-          "prompt": "Résoudre $\\sqrt{P(x)} = Q(x)$ équivaut à résoudre le système :",
-          "options": [
-            "$Q(x) \\leq 0$ et $P(x) = Q(x)$",
-            "$Q(x) \\geq 0$ et $P(x) = (Q(x))^2$",
-            "$P(x) \\geq 0$ seulement",
-            "$P(x) = (Q(x))^2$ seulement"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'équivalence de la leçon associe la condition $Q(x) \\geq 0$ à l'égalité des carrés."
+          "type": "fill_words",
+          "prompt": "Résoudre $\\sqrt{P(x)} = Q(x)$ équivaut à : $Q(x) \\geq 0$ et ___.",
+          "options": ["$P(x) = (Q(x))^2$","$P(x) = Q(x)$","$P(x) \\leq 0$"],
+          "correctAnswerIndex": 0,
+          "explanation": "On élève au carré, ce qui est permis quand les deux membres sont positifs."
         },
         {
           "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p07_q2",
-          "type": "mcq",
-          "prompt": "L'ensemble des solutions de $\\sqrt{x^2 - 1} = x + 2$ est :",
-          "options": [
-            "$\\left\\{-\\frac{5}{4}\\right\\}$",
-            "$\\left\\{\\frac{5}{4}\\right\\}$",
-            "$\\{-2\\}$",
-            "$\\emptyset$"
-          ],
+          "type": "fill_words",
+          "prompt": "L'ensemble des solutions de $\\sqrt{x^2 - 1} = x + 2$ est ___.",
+          "options": ["$\\{-\\frac{5}{4}\\}$","$\\{\\frac{5}{4}\\}$","$\\{-2\\}$"],
           "correctAnswerIndex": 0,
-          "explanation": "La seule valeur obtenue, $-\\frac{5}{4}$, respecte la condition de signe et est donc solution."
+          "explanation": "$x^2 - 1 = x^2 + 4x + 4$ donne $x = -\\frac{5}{4}$, et $x + 2 = \\frac{3}{4} \\geq 0$."
         },
         {
           "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p07_q3",
@@ -2002,16 +1797,11 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
         },
         {
           "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p07_q6",
-          "type": "mcq",
-          "prompt": "Pourquoi la condition $Q(x) \\geq 0$ est-elle indispensable pour $\\sqrt{P(x)} = Q(x)$ ?",
-          "options": [
-            "Parce qu'une racine carrée est toujours positive ou nulle",
-            "Parce que $P$ doit être un polynôme",
-            "Parce que le discriminant doit être positif",
-            "Parce que $x$ doit être entier"
-          ],
+          "type": "true_false",
+          "prompt": "La condition $Q(x) \\geq 0$ est indispensable pour $\\sqrt{P(x)} = Q(x)$, car une racine carrée est toujours positive ou nulle.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Une racine carrée ne peut pas égaler un nombre strictement négatif : $Q(x)$ doit être positif ou nul."
+          "explanation": "Vrai : sans cette condition, on garderait des solutions parasites après l'élévation au carré."
         },
         {
           "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p07_relier",

@@ -44,15 +44,14 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
           "paragraphText": "• Roman : genre d’imagination en prose qui présente des faits, des êtres, des lieux et des temps donnés.\nIl se distingue donc du poème en vers et du texte de théâtre dialogué.",
           "exercise": {
             "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p01_q1",
-            "type": "mcq",
-            "prompt": "Comment définit-on le roman, en tant que genre littéraire ?",
+            "type": "fill_words",
+            "prompt": "Le roman est un genre d’imagination en ___ qui présente des faits, des êtres, des lieux et des temps.",
             "options": [
-              "Un genre théâtral en vers",
-              "Un genre d’imagination en prose présentant des faits, des êtres, des lieux et des temps",
-              "Un document administratif",
-              "Un recueil de proverbes"
+              "prose",
+              "vers",
+              "chansons"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Imagination et prose : ce sont les deux traits de la définition du roman."
           }
         },
@@ -107,16 +106,14 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
           "paragraphText": "Piège : lire le roman comme un reportage exact des faits.\nLe roman imite la réalité, mais il reste un genre d’imagination : ses faits et ses êtres sont présentés par l’invention du romancier.",
           "exercise": {
             "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p01_q4",
-            "type": "mcq",
-            "prompt": "Lire un roman comme un reportage exact serait une erreur car :",
+            "type": "true_false",
+            "prompt": "Un roman doit se lire comme un reportage exact sur la réalité.",
             "options": [
-              "Les romans sont toujours très courts",
-              "Le roman est un genre d’imagination qui imite la réalité sans être la réalité",
-              "Les romanciers ne connaissent pas leur société",
-              "Les personnages portent toujours de vrais noms"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Imitation n’est pas identité : le roman témoigne de la réalité à travers l’imagination."
+            "explanation": "Faux : le roman est un genre d’imagination ; il imite la réalité sans être la réalité."
           }
         },
         {
@@ -128,13 +125,12 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
           "paragraphText": "Exemple de plan de la séance : le roman se construit à partir de plusieurs éléments fondamentaux.\n• Le personnage\n• L’espace\n• Le temps\n• Les modes de narration",
           "exercise": {
             "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p01_q5",
-            "type": "mcq",
-            "prompt": "Parmi ces éléments, lequel est un élément fondamental du roman selon la séance ?",
+            "type": "fill_words",
+            "prompt": "Le ___ est un élément fondamental du roman.",
             "options": [
-              "Le personnage",
-              "La rime riche",
-              "Le rideau de scène",
-              "Le refrain chanté"
+              "personnage",
+              "refrain",
+              "décor de scène"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Personnage, espace, temps et modes de narration : les éléments étudiés dans la séance."
@@ -176,15 +172,14 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
       "exercises": [
         {
           "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p01_q1",
-          "type": "mcq",
-          "prompt": "Comment définit-on le roman, en tant que genre littéraire ?",
+          "type": "fill_words",
+          "prompt": "Le roman est un genre d’imagination en ___ qui présente des faits, des êtres, des lieux et des temps.",
           "options": [
-            "Un genre théâtral en vers",
-            "Un genre d’imagination en prose présentant des faits, des êtres, des lieux et des temps",
-            "Un document administratif",
-            "Un recueil de proverbes"
+            "prose",
+            "vers",
+            "chansons"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Imagination et prose : ce sont les deux traits de la définition du roman."
         },
         {
@@ -215,26 +210,23 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
         },
         {
           "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p01_q4",
-          "type": "mcq",
-          "prompt": "Lire un roman comme un reportage exact serait une erreur car :",
+          "type": "true_false",
+          "prompt": "Un roman doit se lire comme un reportage exact sur la réalité.",
           "options": [
-            "Les romans sont toujours très courts",
-            "Le roman est un genre d’imagination qui imite la réalité sans être la réalité",
-            "Les romanciers ne connaissent pas leur société",
-            "Les personnages portent toujours de vrais noms"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Imitation n’est pas identité : le roman témoigne de la réalité à travers l’imagination."
+          "explanation": "Faux : le roman est un genre d’imagination ; il imite la réalité sans être la réalité."
         },
         {
           "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p01_q5",
-          "type": "mcq",
-          "prompt": "Parmi ces éléments, lequel est un élément fondamental du roman selon la séance ?",
+          "type": "fill_words",
+          "prompt": "Le ___ est un élément fondamental du roman.",
           "options": [
-            "Le personnage",
-            "La rime riche",
-            "Le rideau de scène",
-            "Le refrain chanté"
+            "personnage",
+            "refrain",
+            "décor de scène"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Personnage, espace, temps et modes de narration : les éléments étudiés dans la séance."
@@ -293,15 +285,14 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
           "paragraphText": "• Personnage romanesque : être de papier, être fictif provenant de l’esprit créatif du romancier.\nIl n’a aucune identité dans la vie réelle.",
           "exercise": {
             "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p02_q1",
-            "type": "mcq",
-            "prompt": "Selon la leçon, les personnages de roman sont d’abord :",
+            "type": "fill_words",
+            "prompt": "Les personnages de roman sont d’abord des êtres de ___, fictifs.",
             "options": [
-              "Des personnes filmées par l’auteur",
-              "Des êtres de papier, fictifs, sans identité dans la vie réelle",
-              "Toujours les membres de la famille du romancier",
-              "Des personnages historiques uniquement"
+              "papier",
+              "chair",
+              "pierre"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Êtres de papier : la formule de la leçon pour le personnage fictif."
           }
         },
@@ -356,16 +347,14 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
           "paragraphText": "Piège : affirmer qu’aucun personnage de roman ne peut être réel.\nLa leçon prévoit deux exceptions : le roman autobiographique, où l’auteur raconte sa propre vie, et le roman historique, qui accueille des personnages réels.",
           "exercise": {
             "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p02_q4",
-            "type": "mcq",
-            "prompt": "Dans quel cas le personnage peut-il être réel, selon la leçon ?",
+            "type": "true_false",
+            "prompt": "Dans L’Enfant noir, Camara Laye raconte sa propre vie : le personnage principal est une personne réelle.",
             "options": [
-              "Dans un roman de science-fiction",
-              "Quand l’auteur raconte sa propre vie, comme dans L’Enfant noir de Camara Laye",
-              "Quand le roman est très long",
-              "Quand le personnage parle à la troisième personne"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L’autobiographie est l’exception explicitement donnée par la séance."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : quand l’auteur raconte sa propre vie, le personnage peut être réel."
           }
         },
         {
@@ -377,16 +366,15 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
           "paragraphText": "Exemple : la leçon illustre le personnage fictif par deux noms.\nIbrahima Bakayoko, dans Les Bouts de bois de Dieu de Sembène Ousmane ; Toto Ama Fleury, dans Pour le bonheur des miens de Macaire Etty.",
           "exercise": {
             "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p02_q5",
-            "type": "mcq",
-            "prompt": "Ibrahima Bakayoko est un personnage de :",
+            "type": "fill_words",
+            "prompt": "Ibrahima Bakayoko est un personnage des Bouts de bois de Dieu de ___.",
             "options": [
-              "L’Enfant noir de Camara Laye",
-              "Soundjata ou l’épopée mandingue de Niane",
-              "Les Bouts de bois de Dieu de Sembène Ousmane",
-              "Pour le bonheur des miens de Macaire Etty"
+              "Sembène Ousmane",
+              "Camara Laye",
+              "Tierno Monénembo"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "C’est le premier exemple de personnage donné par la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "Bakayoko est un personnage des Bouts de bois de Dieu, le roman de Sembène Ousmane sur la grève des cheminots."
           }
         },
         {
@@ -425,15 +413,14 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
       "exercises": [
         {
           "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p02_q1",
-          "type": "mcq",
-          "prompt": "Selon la leçon, les personnages de roman sont d’abord :",
+          "type": "fill_words",
+          "prompt": "Les personnages de roman sont d’abord des êtres de ___, fictifs.",
           "options": [
-            "Des personnes filmées par l’auteur",
-            "Des êtres de papier, fictifs, sans identité dans la vie réelle",
-            "Toujours les membres de la famille du romancier",
-            "Des personnages historiques uniquement"
+            "papier",
+            "chair",
+            "pierre"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Êtres de papier : la formule de la leçon pour le personnage fictif."
         },
         {
@@ -464,29 +451,26 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
         },
         {
           "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p02_q4",
-          "type": "mcq",
-          "prompt": "Dans quel cas le personnage peut-il être réel, selon la leçon ?",
+          "type": "true_false",
+          "prompt": "Dans L’Enfant noir, Camara Laye raconte sa propre vie : le personnage principal est une personne réelle.",
           "options": [
-            "Dans un roman de science-fiction",
-            "Quand l’auteur raconte sa propre vie, comme dans L’Enfant noir de Camara Laye",
-            "Quand le roman est très long",
-            "Quand le personnage parle à la troisième personne"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L’autobiographie est l’exception explicitement donnée par la séance."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : quand l’auteur raconte sa propre vie, le personnage peut être réel."
         },
         {
           "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p02_q5",
-          "type": "mcq",
-          "prompt": "Ibrahima Bakayoko est un personnage de :",
+          "type": "fill_words",
+          "prompt": "Ibrahima Bakayoko est un personnage des Bouts de bois de Dieu de ___.",
           "options": [
-            "L’Enfant noir de Camara Laye",
-            "Soundjata ou l’épopée mandingue de Niane",
-            "Les Bouts de bois de Dieu de Sembène Ousmane",
-            "Pour le bonheur des miens de Macaire Etty"
+            "Sembène Ousmane",
+            "Camara Laye",
+            "Tierno Monénembo"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "C’est le premier exemple de personnage donné par la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "Bakayoko est un personnage des Bouts de bois de Dieu, le roman de Sembène Ousmane sur la grève des cheminots."
         },
         {
           "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p02_relier",
@@ -542,15 +526,14 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
           "paragraphText": "• Espace romanesque : univers imaginaire, fictif où évoluent les personnages.\nLe romancier le décrit pour ancrer le récit dans le réel et donner l’illusion du réel.",
           "exercise": {
             "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p03_q1",
-            "type": "mcq",
-            "prompt": "L’espace romanesque est défini comme :",
+            "type": "fill_words",
+            "prompt": "L’espace romanesque est l’univers imaginaire où évoluent les ___.",
             "options": [
-              "La salle où le lecteur lit",
-              "L’univers imaginaire et fictif où évoluent les personnages",
-              "Uniquement des lieux réels photographiés",
-              "Le bureau du romancier"
+              "personnages",
+              "lecteurs",
+              "éditeurs"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Univers fictif des personnages : définition de la séance."
           }
         },
@@ -584,15 +567,14 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
           "paragraphText": "• Temps romanesque : temps malléable, réversible, raccourci.\nLe romancier peut donc compresser ou dilater la durée des faits qu’il raconte.",
           "exercise": {
             "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p03_q3",
-            "type": "mcq",
-            "prompt": "Comment caractérise-t-on le temps romanesque, que le romancier peut compresser ou dilater ?",
+            "type": "fill_words",
+            "prompt": "Le temps romanesque est ___ : le romancier peut le compresser ou le dilater.",
             "options": [
-              "Fixe et mesuré au chronomètre",
-              "Malléable, réversible, raccourci",
-              "Toujours égal au temps de lecture",
-              "Inexistant dans le roman"
+              "malléable",
+              "fixe",
+              "chronométré"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Malléable, réversible, raccourci : les trois adjectifs de la leçon."
           }
         },
@@ -626,16 +608,14 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
           "paragraphText": "Exemple : chez Tierno Monénembo, on relève « avant le chant du coq », « vers l’est », « sept jours », « sept nuits ».\nCes indicateurs temporels et spatiaux permettent d’ancrer le récit dans le réel, malgré la malléabilité du temps romanesque.",
           "exercise": {
             "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p03_q5",
-            "type": "mcq",
-            "prompt": "Dans un texte de Tierno Monénembo, Samba marche « avant le chant du coq », « vers l’est », pendant « sept jours » et « sept nuits ». Ces indicateurs temporels servent à :",
+            "type": "true_false",
+            "prompt": "Dans un texte de Tierno Monénembo, les indicateurs « avant le chant du coq », « sept jours » et « sept nuits » suppriment l’illusion du réel.",
             "options": [
-              "Supprimer l’illusion du réel",
-              "Ancrer le récit dans le réel",
-              "Remplacer les personnages",
-              "Indiquer les chapitres"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Des repères précis de moment, de durée et de lieu donnent au lecteur l’impression que les faits ont vraiment eu lieu : ils ancrent le récit dans le réel."
+            "explanation": "Faux : ces indicateurs temporels ancrent le récit dans le réel."
           }
         },
         {
@@ -674,15 +654,14 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
       "exercises": [
         {
           "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p03_q1",
-          "type": "mcq",
-          "prompt": "L’espace romanesque est défini comme :",
+          "type": "fill_words",
+          "prompt": "L’espace romanesque est l’univers imaginaire où évoluent les ___.",
           "options": [
-            "La salle où le lecteur lit",
-            "L’univers imaginaire et fictif où évoluent les personnages",
-            "Uniquement des lieux réels photographiés",
-            "Le bureau du romancier"
+            "personnages",
+            "lecteurs",
+            "éditeurs"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Univers fictif des personnages : définition de la séance."
         },
         {
@@ -700,15 +679,14 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
         },
         {
           "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p03_q3",
-          "type": "mcq",
-          "prompt": "Comment caractérise-t-on le temps romanesque, que le romancier peut compresser ou dilater ?",
+          "type": "fill_words",
+          "prompt": "Le temps romanesque est ___ : le romancier peut le compresser ou le dilater.",
           "options": [
-            "Fixe et mesuré au chronomètre",
-            "Malléable, réversible, raccourci",
-            "Toujours égal au temps de lecture",
-            "Inexistant dans le roman"
+            "malléable",
+            "fixe",
+            "chronométré"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Malléable, réversible, raccourci : les trois adjectifs de la leçon."
         },
         {
@@ -726,16 +704,14 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
         },
         {
           "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p03_q5",
-          "type": "mcq",
-          "prompt": "Dans un texte de Tierno Monénembo, Samba marche « avant le chant du coq », « vers l’est », pendant « sept jours » et « sept nuits ». Ces indicateurs temporels servent à :",
+          "type": "true_false",
+          "prompt": "Dans un texte de Tierno Monénembo, les indicateurs « avant le chant du coq », « sept jours » et « sept nuits » suppriment l’illusion du réel.",
           "options": [
-            "Supprimer l’illusion du réel",
-            "Ancrer le récit dans le réel",
-            "Remplacer les personnages",
-            "Indiquer les chapitres"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Des repères précis de moment, de durée et de lieu donnent au lecteur l’impression que les faits ont vraiment eu lieu : ils ancrent le récit dans le réel."
+          "explanation": "Faux : ces indicateurs temporels ancrent le récit dans le réel."
         },
         {
           "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p03_relier",
@@ -791,16 +767,14 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
           "paragraphText": "• Narrateur : être fictif qui raconte l’histoire.\nIl se différencie de l’auteur, personne réelle qui a écrit le livre.",
           "exercise": {
             "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p04_q1",
-            "type": "mcq",
-            "prompt": "Le narrateur se distingue de l’auteur car :",
+            "type": "true_false",
+            "prompt": "Le narrateur est un être fictif ; l’auteur est la personne réelle qui a écrit le livre.",
             "options": [
-              "L’auteur est fictif et le narrateur réel",
-              "Le narrateur est un être fictif, l’auteur est la personne réelle qui a écrit le livre",
-              "Ils portent toujours le même nom",
-              "Le narrateur écrit à la place de l’auteur"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "C’est la distinction posée par la séance avant l’étude de la focalisation."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : on ne confond pas celui qui raconte dans le texte et celui qui a écrit le livre."
           }
         },
         {
@@ -833,15 +807,14 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
           "paragraphText": "• Focalisation interne : le narrateur a la même vision, les mêmes sensations et les mêmes sentiments que son personnage ; sa position est égale.\n• Focalisation externe : le narrateur est extérieur à l’action, en position de témoin neutre.",
           "exercise": {
             "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p04_q3",
-            "type": "mcq",
-            "prompt": "Dans la focalisation interne, la position du narrateur est :",
+            "type": "fill_words",
+            "prompt": "En focalisation interne, le narrateur partage la vision et les sentiments de son ___.",
             "options": [
-              "Supérieure à celle du personnage",
-              "Égale à celle de son personnage, dont il partage vision et sentiments",
-              "Extérieure, en témoin neutre",
-              "Celle de l’auteur réel"
+              "personnage",
+              "lecteur",
+              "éditeur"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Égalité de vision et de sentiments avec le personnage : focalisation interne."
           }
         },
@@ -854,15 +827,14 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
           "paragraphText": "Piège : appeler zéro toute narration à la troisième personne.\nCe qui décide, c’est le savoir du narrateur : tout savoir relève du zéro ; rester témoin neutre, sans entrer dans les pensées, relève de l’externe.",
           "exercise": {
             "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p04_q4",
-            "type": "mcq",
-            "prompt": "Un narrateur extérieur à l’action, en témoin neutre, relève de la focalisation :",
+            "type": "fill_words",
+            "prompt": "Un narrateur extérieur à l’action, en témoin neutre, relève de la focalisation ___.",
             "options": [
-              "Zéro",
-              "Interne",
-              "Externe",
-              "Autobiographique"
+              "externe",
+              "interne",
+              "zéro"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Témoin neutre et extérieur : c’est la définition de la focalisation externe."
           }
         },
@@ -923,16 +895,14 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
       "exercises": [
         {
           "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p04_q1",
-          "type": "mcq",
-          "prompt": "Le narrateur se distingue de l’auteur car :",
+          "type": "true_false",
+          "prompt": "Le narrateur est un être fictif ; l’auteur est la personne réelle qui a écrit le livre.",
           "options": [
-            "L’auteur est fictif et le narrateur réel",
-            "Le narrateur est un être fictif, l’auteur est la personne réelle qui a écrit le livre",
-            "Ils portent toujours le même nom",
-            "Le narrateur écrit à la place de l’auteur"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "C’est la distinction posée par la séance avant l’étude de la focalisation."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : on ne confond pas celui qui raconte dans le texte et celui qui a écrit le livre."
         },
         {
           "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p04_q2",
@@ -949,28 +919,26 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
         },
         {
           "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p04_q3",
-          "type": "mcq",
-          "prompt": "Dans la focalisation interne, la position du narrateur est :",
+          "type": "fill_words",
+          "prompt": "En focalisation interne, le narrateur partage la vision et les sentiments de son ___.",
           "options": [
-            "Supérieure à celle du personnage",
-            "Égale à celle de son personnage, dont il partage vision et sentiments",
-            "Extérieure, en témoin neutre",
-            "Celle de l’auteur réel"
+            "personnage",
+            "lecteur",
+            "éditeur"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Égalité de vision et de sentiments avec le personnage : focalisation interne."
         },
         {
           "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p04_q4",
-          "type": "mcq",
-          "prompt": "Un narrateur extérieur à l’action, en témoin neutre, relève de la focalisation :",
+          "type": "fill_words",
+          "prompt": "Un narrateur extérieur à l’action, en témoin neutre, relève de la focalisation ___.",
           "options": [
-            "Zéro",
-            "Interne",
-            "Externe",
-            "Autobiographique"
+            "externe",
+            "interne",
+            "zéro"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Témoin neutre et extérieur : c’est la définition de la focalisation externe."
         },
         {
@@ -1040,13 +1008,12 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
           "paragraphText": "• Roman historique : type de roman, apparu dans la deuxième moitié du XVIIe siècle, qui emprunte son sujet au passé historique.\nSon style est réaliste, selon la séance.",
           "exercise": {
             "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p05_q1",
-            "type": "mcq",
-            "prompt": "Le roman historique se définit par :",
+            "type": "fill_words",
+            "prompt": "Le roman historique emprunte son sujet au ___ historique.",
             "options": [
-              "Un sujet emprunté au passé historique",
-              "Une intrigue située dans le futur",
-              "L’absence totale de personnages",
-              "Un récit à la première personne obligatoire"
+              "passé",
+              "futur",
+              "présent"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Sujet pris au passé historique : c’est le critère du sous-genre."
@@ -1082,15 +1049,14 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
           "paragraphText": "Exemples de romans historiques cités : La Princesse de Clèves de Madame de Lafayette.\nPour l’Afrique : Soundjata Kéita ou l’épopée mandingue de Djibril Tamsir Niane, et Le Crépuscule des temps anciens de Nazi Boni.",
           "exercise": {
             "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p05_q3",
-            "type": "mcq",
-            "prompt": "La Princesse de Clèves de Madame de Lafayette est citée comme exemple de :",
+            "type": "fill_words",
+            "prompt": "La Princesse de Clèves de Madame de Lafayette est un roman ___.",
             "options": [
-              "Nouveau roman",
-              "Roman d’analyse des mœurs",
-              "Roman historique",
-              "Roman autobiographique"
+              "historique",
+              "autobiographique",
+              "policier"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La Princesse de Clèves est l’exemple occidental de roman historique ; Soundjata et Le Crépuscule des temps anciens en sont des exemples africains."
           }
         },
@@ -1103,16 +1069,14 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
           "paragraphText": "• Roman autobiographique : roman qui retrace la vie individuelle de l’auteur ou d’une personne réelle.\nExemple de référence de la leçon : L’Enfant noir de Camara Laye.",
           "exercise": {
             "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p05_q4",
-            "type": "mcq",
-            "prompt": "Le roman autobiographique retrace :",
+            "type": "true_false",
+            "prompt": "Le roman autobiographique retrace la vie d’un peuple entier, sans personnages.",
             "options": [
-              "La vie d’un peuple entier sans personnages",
-              "La vie individuelle de l’auteur ou d’une personne réelle",
-              "Uniquement des batailles historiques",
-              "La vie d’un personnage anonyme sans nom"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Vie individuelle de l’auteur ou d’une personne réelle : définition de la séance."
+            "explanation": "Faux : il retrace la vie individuelle de l’auteur ou d’une personne réelle."
           }
         },
         {
@@ -1172,13 +1136,12 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
       "exercises": [
         {
           "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p05_q1",
-          "type": "mcq",
-          "prompt": "Le roman historique se définit par :",
+          "type": "fill_words",
+          "prompt": "Le roman historique emprunte son sujet au ___ historique.",
           "options": [
-            "Un sujet emprunté au passé historique",
-            "Une intrigue située dans le futur",
-            "L’absence totale de personnages",
-            "Un récit à la première personne obligatoire"
+            "passé",
+            "futur",
+            "présent"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Sujet pris au passé historique : c’est le critère du sous-genre."
@@ -1198,29 +1161,26 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
         },
         {
           "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p05_q3",
-          "type": "mcq",
-          "prompt": "La Princesse de Clèves de Madame de Lafayette est citée comme exemple de :",
+          "type": "fill_words",
+          "prompt": "La Princesse de Clèves de Madame de Lafayette est un roman ___.",
           "options": [
-            "Nouveau roman",
-            "Roman d’analyse des mœurs",
-            "Roman historique",
-            "Roman autobiographique"
+            "historique",
+            "autobiographique",
+            "policier"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La Princesse de Clèves est l’exemple occidental de roman historique ; Soundjata et Le Crépuscule des temps anciens en sont des exemples africains."
         },
         {
           "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p05_q4",
-          "type": "mcq",
-          "prompt": "Le roman autobiographique retrace :",
+          "type": "true_false",
+          "prompt": "Le roman autobiographique retrace la vie d’un peuple entier, sans personnages.",
           "options": [
-            "La vie d’un peuple entier sans personnages",
-            "La vie individuelle de l’auteur ou d’une personne réelle",
-            "Uniquement des batailles historiques",
-            "La vie d’un personnage anonyme sans nom"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Vie individuelle de l’auteur ou d’une personne réelle : définition de la séance."
+          "explanation": "Faux : il retrace la vie individuelle de l’auteur ou d’une personne réelle."
         },
         {
           "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p05_q5",
@@ -1310,15 +1270,14 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
           "paragraphText": "• Roman d’analyse des mœurs : il s’attache à décrire les modes de vie d’une société.\nIl décrit aussi les comportements des hommes de cette société.",
           "exercise": {
             "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p06_q2",
-            "type": "mcq",
-            "prompt": "Le roman d’analyse des mœurs s’attache à décrire :",
+            "type": "fill_words",
+            "prompt": "Le roman d’analyse des mœurs décrit les modes de vie et les ___ des hommes d’une société.",
             "options": [
-              "Uniquement les pensées secrètes d’un héros",
-              "Les modes de vie et les comportements des hommes d’une société",
-              "Les exploits des héros du passé",
-              "La vie de l’auteur à la première personne"
+              "comportements",
+              "rêves secrets",
+              "exploits"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Société et comportements : l’objet de la seconde branche du roman d’analyse."
           }
         },
@@ -1331,15 +1290,14 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
           "paragraphText": "Exemples de la séance : L’Aventure ambiguë de Cheikh Hamidou Kane illustre l’analyse psychologique.\nRebelle de Fatou Kéita et Le Glas de l’infortune de Regina Yaou illustrent l’analyse des mœurs.",
           "exercise": {
             "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p06_q3",
-            "type": "mcq",
-            "prompt": "Rebelle de Fatou Kéita est cité comme exemple de :",
+            "type": "fill_words",
+            "prompt": "Rebelle de Fatou Kéita est un roman d’analyse des ___.",
             "options": [
-              "Roman historique",
-              "Nouveau roman",
-              "Roman autobiographique",
-              "Roman d’analyse des mœurs"
+              "mœurs",
+              "rêves",
+              "batailles"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Rebelle figure dans la liste des romans d’analyse des mœurs de la séance."
           }
         },
@@ -1373,16 +1331,14 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
           "paragraphText": "Propriété : le roman d’analyse fait deux sortes d’analyses, psychologique et des mœurs.\nCe sont les deux branches d’un même sous-genre romanesque.",
           "exercise": {
             "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p06_q5",
-            "type": "mcq",
-            "prompt": "Le roman d’analyse comprend exactement :",
+            "type": "true_false",
+            "prompt": "Le roman d’analyse comprend deux branches : l’analyse psychologique et l’analyse des mœurs.",
             "options": [
-              "Trois branches : historique, psychologique, mœurs",
-              "Une seule branche indifférenciée",
-              "Deux branches : l’analyse psychologique et l’analyse des mœurs",
-              "Quatre branches saisonnières"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Deux sortes d’analyses : l’analyse psychologique et l’analyse des mœurs."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l’une explore l’âme des personnages, l’autre les modes de vie d’une société."
           }
         },
         {
@@ -1434,28 +1390,26 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
         },
         {
           "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p06_q2",
-          "type": "mcq",
-          "prompt": "Le roman d’analyse des mœurs s’attache à décrire :",
+          "type": "fill_words",
+          "prompt": "Le roman d’analyse des mœurs décrit les modes de vie et les ___ des hommes d’une société.",
           "options": [
-            "Uniquement les pensées secrètes d’un héros",
-            "Les modes de vie et les comportements des hommes d’une société",
-            "Les exploits des héros du passé",
-            "La vie de l’auteur à la première personne"
+            "comportements",
+            "rêves secrets",
+            "exploits"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Société et comportements : l’objet de la seconde branche du roman d’analyse."
         },
         {
           "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p06_q3",
-          "type": "mcq",
-          "prompt": "Rebelle de Fatou Kéita est cité comme exemple de :",
+          "type": "fill_words",
+          "prompt": "Rebelle de Fatou Kéita est un roman d’analyse des ___.",
           "options": [
-            "Roman historique",
-            "Nouveau roman",
-            "Roman autobiographique",
-            "Roman d’analyse des mœurs"
+            "mœurs",
+            "rêves",
+            "batailles"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Rebelle figure dans la liste des romans d’analyse des mœurs de la séance."
         },
         {
@@ -1473,16 +1427,14 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
         },
         {
           "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p06_q5",
-          "type": "mcq",
-          "prompt": "Le roman d’analyse comprend exactement :",
+          "type": "true_false",
+          "prompt": "Le roman d’analyse comprend deux branches : l’analyse psychologique et l’analyse des mœurs.",
           "options": [
-            "Trois branches : historique, psychologique, mœurs",
-            "Une seule branche indifférenciée",
-            "Deux branches : l’analyse psychologique et l’analyse des mœurs",
-            "Quatre branches saisonnières"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Deux sortes d’analyses : l’analyse psychologique et l’analyse des mœurs."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l’une explore l’âme des personnages, l’autre les modes de vie d’une société."
         },
         {
           "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p06_relier",
@@ -1538,15 +1490,14 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
           "paragraphText": "• Nouveau roman : né dans les années 1950-1960 en Occident.\nIl remet en cause le roman traditionnel et la notion de héros, l’omniscience de l’écrivain, la cohérence psychologique des personnages et la vraisemblance.",
           "exercise": {
             "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p07_q1",
-            "type": "mcq",
-            "prompt": "Le nouveau roman est né :",
+            "type": "fill_words",
+            "prompt": "Le nouveau roman est né dans les années 1950-1960 en ___.",
             "options": [
-              "Aux XIe et XIIe siècles",
-              "Dans la deuxième moitié du XVIIe siècle",
-              "Dans les années 1950-1960 en Occident",
-              "En Afrique dans les années 2000"
+              "Occident",
+              "Afrique",
+              "Asie"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le nouveau roman naît en Occident dans les années 1950-1960."
           }
         },
@@ -1559,15 +1510,14 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
           "paragraphText": "Propriété : ce qui compte pour les écrivains du nouveau roman, c’est le travail de l’écriture.\nLeurs personnages sont anonymes, sans caractère prononcé, sans apparence physique, souvent même sans nom.",
           "exercise": {
             "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p07_q2",
-            "type": "mcq",
-            "prompt": "Pour les écrivains du nouveau roman, ce qui compte avant tout est :",
+            "type": "fill_words",
+            "prompt": "Pour les écrivains du nouveau roman, ce qui compte avant tout est le travail de l’___.",
             "options": [
-              "La gloire des héros",
-              "Le travail de l’écriture",
-              "L’exactitude historique",
-              "La morale de la société"
+              "écriture",
+              "histoire",
+              "intrigue"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Primat de l’écriture : le principe énoncé par la séance."
           }
         },
@@ -1601,16 +1551,14 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
           "paragraphText": "Piège : analyser un nouveau roman comme un roman traditionnel, en cherchant un héros cohérent et omniscient.\nLe sous-genre remet précisément en cause la notion de héros et l’omniscience de l’écrivain.",
           "exercise": {
             "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p07_q4",
-            "type": "mcq",
-            "prompt": "Analyser un nouveau roman en cherchant un héros traditionnel est un contresens car :",
+            "type": "true_false",
+            "prompt": "Pour analyser un nouveau roman, il faut y chercher un héros traditionnel.",
             "options": [
-              "Les nouveaux romans sont toujours très courts",
-              "Le nouveau roman remet en cause la notion même de héros",
-              "Les personnages y portent toujours des noms historiques",
-              "L’action y est toujours héroïque"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La remise en cause du héros est au principe du sous-genre."
+            "explanation": "Faux : le nouveau roman remet en cause la notion même de héros."
           }
         },
         {
@@ -1670,28 +1618,26 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
       "exercises": [
         {
           "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p07_q1",
-          "type": "mcq",
-          "prompt": "Le nouveau roman est né :",
+          "type": "fill_words",
+          "prompt": "Le nouveau roman est né dans les années 1950-1960 en ___.",
           "options": [
-            "Aux XIe et XIIe siècles",
-            "Dans la deuxième moitié du XVIIe siècle",
-            "Dans les années 1950-1960 en Occident",
-            "En Afrique dans les années 2000"
+            "Occident",
+            "Afrique",
+            "Asie"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le nouveau roman naît en Occident dans les années 1950-1960."
         },
         {
           "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p07_q2",
-          "type": "mcq",
-          "prompt": "Pour les écrivains du nouveau roman, ce qui compte avant tout est :",
+          "type": "fill_words",
+          "prompt": "Pour les écrivains du nouveau roman, ce qui compte avant tout est le travail de l’___.",
           "options": [
-            "La gloire des héros",
-            "Le travail de l’écriture",
-            "L’exactitude historique",
-            "La morale de la société"
+            "écriture",
+            "histoire",
+            "intrigue"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Primat de l’écriture : le principe énoncé par la séance."
         },
         {
@@ -1709,16 +1655,14 @@ export const FR_1ERE_EOI_L11_GROUPEMENT_TEXTES_ROMANESQUES: CurriculumChapter = 
         },
         {
           "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p07_q4",
-          "type": "mcq",
-          "prompt": "Analyser un nouveau roman en cherchant un héros traditionnel est un contresens car :",
+          "type": "true_false",
+          "prompt": "Pour analyser un nouveau roman, il faut y chercher un héros traditionnel.",
           "options": [
-            "Les nouveaux romans sont toujours très courts",
-            "Le nouveau roman remet en cause la notion même de héros",
-            "Les personnages y portent toujours des noms historiques",
-            "L’action y est toujours héroïque"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La remise en cause du héros est au principe du sous-genre."
+          "explanation": "Faux : le nouveau roman remet en cause la notion même de héros."
         },
         {
           "id": "premiere_a1_francais_eoi_l11_groupement_textes_romanesques_p07_q5",

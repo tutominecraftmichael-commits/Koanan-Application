@@ -50,16 +50,11 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "paragraphText": "• Limite composée : si $\\lim_{x \\to a} f(x) = b$ et $\\lim_{x \\to b} g(x) = \\ell$, alors $\\lim_{x \\to a} g \\circ f(x) = \\ell$.\n$a$, $b$ et $\\ell$ peuvent être des nombres réels, $+\\infty$ ou $-\\infty$.\nOn procède toujours dans le même ordre : d'abord la limite de la fonction intérieure $f$, puis celle de la fonction extérieure $g$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p01_q1",
-            "type": "mcq",
-            "prompt": "On sait que $\\lim_{x \\to 0} f(x) = 3$ et $\\lim_{x \\to 3} g(x) = 7$. Que vaut $\\lim_{x \\to 0} g \\circ f(x)$ ?",
-            "options": [
-              "$0$",
-              "$3$",
-              "$7$",
-              "$10$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "On compose les limites : $f$ tend vers $3$ en $0$, puis $g$ tend vers $7$ en $3$. Donc $g \\circ f$ tend vers $7$ en $0$."
+            "type": "fill_words",
+            "prompt": "Si $\\lim_{x \\to 0} f(x) = 3$ et $\\lim_{x \\to 3} g(x) = 7$, alors $\\lim_{x \\to 0} g \\circ f(x)$ vaut ___.",
+            "options": ["$7$","$3$","$0$","$10$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$f(x)$ tend vers $3$, et $g$ tend vers $7$ quand sa variable tend vers $3$."
           }
         },
         {
@@ -113,16 +108,11 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "paragraphText": "• Troisième étape : calculer la limite de $g$ en la valeur trouvée.\nPour $g(x) = \\sqrt{x}$, on a $\\lim_{x \\to 4} g(x) = 2$.\nPour $u(x) = 2 \\times \\frac{\\sin x}{x}$, on a $\\lim_{x \\to 0} u(x) = 2 \\times 1 = 2$, car $\\lim_{x \\to 0} \\frac{\\sin x}{x} = 1$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p01_q4",
-            "type": "mcq",
-            "prompt": "Que vaut $\\lim_{x \\to +\\infty} \\sqrt{4 + \\frac{2}{x^2+1}}$ ?",
-            "options": [
-              "$0$",
-              "$2$",
-              "$4$",
-              "$+\\infty$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "La fonction intérieure tend vers $4$ et $\\sqrt{4} = 2$ : par composition, la limite est $2$."
+            "type": "true_false",
+            "prompt": "On a $\\lim_{x \\to +\\infty} \\sqrt{4 + \\frac{2}{x^2+1}} = 2$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l'intérieur tend vers $4$ et $\\sqrt{4} = 2$."
           }
         },
         {
@@ -134,16 +124,11 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "paragraphText": "• On écrit $\\frac{\\sin(2x)}{x} = 2 \\times \\frac{\\sin(2x)}{2x}$ : c'est la composée de $v(x) = 2x$ et de $u(x) = 2 \\times \\frac{\\sin x}{x}$.\n$\\lim_{x \\to 0} v(x) = 0$ et $\\lim_{x \\to 0} u(x) = 2 \\times 1 = 2$.\nDonc $\\lim_{x \\to 0} \\frac{\\sin(2x)}{x} = 2$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p01_q5",
-            "type": "mcq",
-            "prompt": "Que vaut $\\lim_{x \\to 0} \\frac{\\sin(2x)}{x}$ ?",
-            "options": [
-              "$0$",
-              "$1$",
-              "$2$",
-              "$+\\infty$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "On écrit $\\frac{\\sin(2x)}{x} = 2 \\times \\frac{\\sin(2x)}{2x}$ ; quand $x$ tend vers $0$, $2x$ tend vers $0$ et $\\frac{\\sin(2x)}{2x}$ tend vers $1$, donc la limite vaut $2$."
+            "type": "fill_words",
+            "prompt": "La limite de $\\frac{\\sin(2x)}{x}$ quand $x$ tend vers $0$ vaut ___.",
+            "options": ["$2$","$1$","$0$","$+\\infty$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\frac{\\sin(2x)}{x} = 2 \\times \\frac{\\sin(2x)}{2x}$ et $\\frac{\\sin u}{u} \\to 1$."
           }
         },
         {
@@ -203,16 +188,11 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p01_q1",
-          "type": "mcq",
-          "prompt": "On sait que $\\lim_{x \\to 0} f(x) = 3$ et $\\lim_{x \\to 3} g(x) = 7$. Que vaut $\\lim_{x \\to 0} g \\circ f(x)$ ?",
-          "options": [
-            "$0$",
-            "$3$",
-            "$7$",
-            "$10$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "On compose les limites : $f$ tend vers $3$ en $0$, puis $g$ tend vers $7$ en $3$. Donc $g \\circ f$ tend vers $7$ en $0$."
+          "type": "fill_words",
+          "prompt": "Si $\\lim_{x \\to 0} f(x) = 3$ et $\\lim_{x \\to 3} g(x) = 7$, alors $\\lim_{x \\to 0} g \\circ f(x)$ vaut ___.",
+          "options": ["$7$","$3$","$0$","$10$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$f(x)$ tend vers $3$, et $g$ tend vers $7$ quand sa variable tend vers $3$."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p01_q2",
@@ -242,29 +222,19 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p01_q4",
-          "type": "mcq",
-          "prompt": "Que vaut $\\lim_{x \\to +\\infty} \\sqrt{4 + \\frac{2}{x^2+1}}$ ?",
-          "options": [
-            "$0$",
-            "$2$",
-            "$4$",
-            "$+\\infty$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "La fonction intérieure tend vers $4$ et $\\sqrt{4} = 2$ : par composition, la limite est $2$."
+          "type": "true_false",
+          "prompt": "On a $\\lim_{x \\to +\\infty} \\sqrt{4 + \\frac{2}{x^2+1}} = 2$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l'intérieur tend vers $4$ et $\\sqrt{4} = 2$."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p01_q5",
-          "type": "mcq",
-          "prompt": "Que vaut $\\lim_{x \\to 0} \\frac{\\sin(2x)}{x}$ ?",
-          "options": [
-            "$0$",
-            "$1$",
-            "$2$",
-            "$+\\infty$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "On écrit $\\frac{\\sin(2x)}{x} = 2 \\times \\frac{\\sin(2x)}{2x}$ ; quand $x$ tend vers $0$, $2x$ tend vers $0$ et $\\frac{\\sin(2x)}{2x}$ tend vers $1$, donc la limite vaut $2$."
+          "type": "fill_words",
+          "prompt": "La limite de $\\frac{\\sin(2x)}{x}$ quand $x$ tend vers $0$ vaut ___.",
+          "options": ["$2$","$1$","$0$","$+\\infty$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\frac{\\sin(2x)}{x} = 2 \\times \\frac{\\sin(2x)}{2x}$ et $\\frac{\\sin u}{u} \\to 1$."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p01_q6",
@@ -350,16 +320,11 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "paragraphText": "• Si $f$ est croissante et majorée par un nombre réel $M$ sur $]a ; b[$, alors $f$ admet une limite finie $\\ell$ en $b$, et $\\ell \\leq M$.\n« Croissante » donne le sens, « majorée » empêche la fonction de partir vers $+\\infty$ : la limite existe et est finie.\nSans majorant, une fonction croissante peut tendre vers $+\\infty$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p02_q1",
-            "type": "mcq",
-            "prompt": "Une fonction croissante et majorée par $5$ sur $]0 ; +\\infty[$ admet en $+\\infty$ une limite $\\ell$. Que peut-on affirmer ?",
-            "options": [
-              "$\\ell = 5$",
-              "$\\ell$ est finie et $\\ell \\leq 5$",
-              "$\\ell = +\\infty$",
-              "$\\ell \\geq 5$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Une fonction croissante et majorée admet une limite finie $\\ell$ en $+\\infty$, et $\\ell \\leq M = 5$."
+            "type": "fill_words",
+            "prompt": "Une fonction croissante et majorée par $5$ sur $]0 ; +\\infty[$ admet en $+\\infty$ une limite ___.",
+            "options": ["finie, au plus égale à $5$","égale à $+\\infty$","finie, au moins égale à $5$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Croissante et majorée : la limite est finie et ne dépasse pas le majorant."
           }
         },
         {
@@ -434,16 +399,11 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "paragraphText": "• Pour $g(x) = 2x^2 - 2x$, on a $\\lim_{x \\to +\\infty} g(x) = +\\infty$ et $\\lim_{x \\to +\\infty} \\frac{g(x)}{x} = \\lim_{x \\to +\\infty} (2x - 2) = +\\infty$.\nDonc $(C_g)$ admet en $+\\infty$ une branche parabolique de direction $(OJ)$.\nLa courbe se redresse vers la verticale.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p02_q5",
-            "type": "mcq",
-            "prompt": "Pour $g(x) = 2x^2 - 2x$, que vaut $\\lim_{x \\to +\\infty} \\frac{g(x)}{x}$ et quelle est la direction de la branche ?",
-            "options": [
-              "$0$ et direction $(OI)$",
-              "$+\\infty$ et direction $(OJ)$",
-              "$2$ et asymptote oblique",
-              "$-\\infty$ et direction $(OJ)$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "$\\frac{g(x)}{x} = 2x - 2$ tend vers $+\\infty$ : la courbe admet en $+\\infty$ une branche parabolique de direction $(OJ)$."
+            "type": "fill_words",
+            "prompt": "Pour $g(x) = 2x^2 - 2x$, la courbe admet en $+\\infty$ une branche parabolique de direction ___.",
+            "options": ["$(OJ)$","$(OI)$","$y = 2x$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\frac{g(x)}{x} = 2x - 2 \\to +\\infty$ : direction de l'axe des ordonnées."
           }
         },
         {
@@ -455,16 +415,11 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "paragraphText": "• Pour $h(x) = \\frac{2x-1}{\\sqrt{x}}$ sur $]0 ; +\\infty[$, on a $\\lim_{x \\to +\\infty} h(x) = +\\infty$.\nOr $\\frac{h(x)}{x} = \\frac{2x-1}{x\\sqrt{x}} = \\frac{2}{\\sqrt{x}} - \\frac{1}{x\\sqrt{x}}$, qui tend vers $0$ en $+\\infty$.\nDonc $(C_h)$ admet en $+\\infty$ une branche parabolique de direction $(OI)$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p02_q6",
-            "type": "mcq",
-            "prompt": "Pour $h(x) = \\frac{2x-1}{\\sqrt{x}}$, que vaut $\\lim_{x \\to +\\infty} \\frac{h(x)}{x}$ et quelle est la direction de la branche ?",
-            "options": [
-              "$+\\infty$ et direction $(OJ)$",
-              "$0$ et direction $(OI)$",
-              "$2$ et asymptote oblique",
-              "$1$ et direction $(OI)$"
-            ],
+            "type": "true_false",
+            "prompt": "Pour $h(x) = \\frac{2x - 1}{\\sqrt{x}}$, la courbe admet en $+\\infty$ une branche parabolique de direction $(OJ)$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "$\\frac{h(x)}{x} = \\frac{2}{\\sqrt{x}} - \\frac{1}{x\\sqrt{x}}$ tend vers $0$ : la courbe admet en $+\\infty$ une branche parabolique de direction $(OI)$."
+            "explanation": "Faux : $\\frac{h(x)}{x} = \\frac{2x - 1}{x\\sqrt{x}} \\to 0$, donc la direction est $(OI)$."
           }
         },
         {
@@ -503,16 +458,11 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p02_q1",
-          "type": "mcq",
-          "prompt": "Une fonction croissante et majorée par $5$ sur $]0 ; +\\infty[$ admet en $+\\infty$ une limite $\\ell$. Que peut-on affirmer ?",
-          "options": [
-            "$\\ell = 5$",
-            "$\\ell$ est finie et $\\ell \\leq 5$",
-            "$\\ell = +\\infty$",
-            "$\\ell \\geq 5$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Une fonction croissante et majorée admet une limite finie $\\ell$ en $+\\infty$, et $\\ell \\leq M = 5$."
+          "type": "fill_words",
+          "prompt": "Une fonction croissante et majorée par $5$ sur $]0 ; +\\infty[$ admet en $+\\infty$ une limite ___.",
+          "options": ["finie, au plus égale à $5$","égale à $+\\infty$","finie, au moins égale à $5$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Croissante et majorée : la limite est finie et ne dépasse pas le majorant."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p02_q2",
@@ -555,29 +505,19 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p02_q5",
-          "type": "mcq",
-          "prompt": "Pour $g(x) = 2x^2 - 2x$, que vaut $\\lim_{x \\to +\\infty} \\frac{g(x)}{x}$ et quelle est la direction de la branche ?",
-          "options": [
-            "$0$ et direction $(OI)$",
-            "$+\\infty$ et direction $(OJ)$",
-            "$2$ et asymptote oblique",
-            "$-\\infty$ et direction $(OJ)$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "$\\frac{g(x)}{x} = 2x - 2$ tend vers $+\\infty$ : la courbe admet en $+\\infty$ une branche parabolique de direction $(OJ)$."
+          "type": "fill_words",
+          "prompt": "Pour $g(x) = 2x^2 - 2x$, la courbe admet en $+\\infty$ une branche parabolique de direction ___.",
+          "options": ["$(OJ)$","$(OI)$","$y = 2x$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\frac{g(x)}{x} = 2x - 2 \\to +\\infty$ : direction de l'axe des ordonnées."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p02_q6",
-          "type": "mcq",
-          "prompt": "Pour $h(x) = \\frac{2x-1}{\\sqrt{x}}$, que vaut $\\lim_{x \\to +\\infty} \\frac{h(x)}{x}$ et quelle est la direction de la branche ?",
-          "options": [
-            "$+\\infty$ et direction $(OJ)$",
-            "$0$ et direction $(OI)$",
-            "$2$ et asymptote oblique",
-            "$1$ et direction $(OI)$"
-          ],
+          "type": "true_false",
+          "prompt": "Pour $h(x) = \\frac{2x - 1}{\\sqrt{x}}$, la courbe admet en $+\\infty$ une branche parabolique de direction $(OJ)$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "$\\frac{h(x)}{x} = \\frac{2}{\\sqrt{x}} - \\frac{1}{x\\sqrt{x}}$ tend vers $0$ : la courbe admet en $+\\infty$ une branche parabolique de direction $(OI)$."
+          "explanation": "Faux : $\\frac{h(x)}{x} = \\frac{2x - 1}{x\\sqrt{x}} \\to 0$, donc la direction est $(OI)$."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p02_relier",
@@ -661,16 +601,11 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "paragraphText": "• Soit $a$ un réel qui n'appartient pas à $D_f$. Si $f$ admet une limite finie $\\ell$ en $a$, alors $f$ est prolongeable par continuité en $a$.\nLe prolongement $g$ est défini par $g(x) = f(x)$ pour $x \\in D_f$ et $g(a) = \\ell$ : il « bouche le trou » en $a$.\nExemple : $f(x) = \\frac{\\sin x}{x}$ a pour limite $1$ en $0$ ; son prolongement $g$ vérifie $g(0) = 1$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p03_q2",
-            "type": "mcq",
-            "prompt": "La fonction $f(x) = \\frac{\\sin x}{x}$ ($x \\neq 0$) a pour limite $1$ en $0$. Que vaut son prolongement par continuité $g$ en $0$ ?",
-            "options": [
-              "$g(0) = 0$",
-              "$g(0) = 1$",
-              "$g(0) = -1$",
-              "Elle n'est pas prolongeable"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "La limite en $0$ est finie et vaut $1$ : le prolongement par continuité $g$ est défini par $g(0) = 1$."
+            "type": "fill_words",
+            "prompt": "$f(x) = \\frac{\\sin x}{x}$ ($x \\neq 0$) a pour limite $1$ en $0$. Son prolongement par continuité $g$ vérifie $g(0)$ = ___.",
+            "options": ["$1$","$0$","$-1$"],
+            "correctAnswerIndex": 0,
+            "explanation": "On pose $g(0)$ égal à la limite de $f$ en $0$."
           }
         },
         {
@@ -682,16 +617,11 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "paragraphText": "• Pour lever une forme indéterminée avec une racine, on multiplie par la quantité conjuguée.\nPour $f(x) = \\frac{x-9}{\\sqrt{x-5}-2}$, on obtient $f(x) = \\sqrt{x-5} + 2$ sur $D_f$.\nDonc $\\lim_{x \\to 9} f(x) = 4$ et le prolongement $\\varphi$ vérifie $\\varphi(9) = 4$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p03_q3",
-            "type": "mcq",
-            "prompt": "Pour $f(x) = \\frac{x-9}{\\sqrt{x-5}-2}$, que vaut $\\lim_{x \\to 9} f(x)$ ?",
-            "options": [
-              "$0$",
-              "$2$",
-              "$4$",
-              "$9$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "En multipliant par la quantité conjuguée, $f(x) = \\sqrt{x-5} + 2$ sur $D_f$, donc la limite en $9$ vaut $\\sqrt{4} + 2 = 4$."
+            "type": "fill_words",
+            "prompt": "Pour $f(x) = \\frac{x - 9}{\\sqrt{x - 5} - 2}$, la limite de $f$ en $9$ vaut ___.",
+            "options": ["$4$","$0$","$2$","$9$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Avec la quantité conjuguée, $f(x) = \\sqrt{x - 5} + 2$, qui tend vers $2 + 2 = 4$."
           }
         },
         {
@@ -724,16 +654,11 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "paragraphText": "• Si $f$ et $g$ sont continues sur un intervalle $I$, alors $f+g$, $fg$, $f^n$ et $|f|$ sont continues sur $I$.\nSi $g$ ne s'annule pas sur $I$, alors $\\frac{f}{g}$ est continue sur $I$ ; si $f$ est positive sur $I$, alors $\\sqrt{f}$ est continue sur $I$.\nExemple : $g(x) = x^3 + \\sin x$ est continue sur $\\mathbb{R}$ comme somme de deux fonctions continues sur $\\mathbb{R}$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p03_q5",
-            "type": "mcq",
-            "prompt": "Pourquoi la fonction $g(x) = x^3 + \\sin x$ est-elle continue sur $\\mathbb{R}$ ?",
-            "options": [
-              "Parce qu'elle est dérivable",
-              "Parce que c'est la somme de deux fonctions continues sur $\\mathbb{R}$",
-              "Parce qu'elle est paire",
-              "Parce qu'elle est bornée"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "La somme de deux fonctions continues sur un intervalle est continue sur cet intervalle : $x \\mapsto x^3$ et $x \\mapsto \\sin x$ sont continues sur $\\mathbb{R}$."
+            "type": "true_false",
+            "prompt": "La fonction $g(x) = x^3 + \\sin x$ est continue sur $\\mathbb{R}$, comme somme de deux fonctions continues sur $\\mathbb{R}$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $x \\mapsto x^3$ et $\\sin$ sont continues sur $\\mathbb{R}$."
           }
         },
         {
@@ -806,29 +731,19 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p03_q2",
-          "type": "mcq",
-          "prompt": "La fonction $f(x) = \\frac{\\sin x}{x}$ ($x \\neq 0$) a pour limite $1$ en $0$. Que vaut son prolongement par continuité $g$ en $0$ ?",
-          "options": [
-            "$g(0) = 0$",
-            "$g(0) = 1$",
-            "$g(0) = -1$",
-            "Elle n'est pas prolongeable"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "La limite en $0$ est finie et vaut $1$ : le prolongement par continuité $g$ est défini par $g(0) = 1$."
+          "type": "fill_words",
+          "prompt": "$f(x) = \\frac{\\sin x}{x}$ ($x \\neq 0$) a pour limite $1$ en $0$. Son prolongement par continuité $g$ vérifie $g(0)$ = ___.",
+          "options": ["$1$","$0$","$-1$"],
+          "correctAnswerIndex": 0,
+          "explanation": "On pose $g(0)$ égal à la limite de $f$ en $0$."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p03_q3",
-          "type": "mcq",
-          "prompt": "Pour $f(x) = \\frac{x-9}{\\sqrt{x-5}-2}$, que vaut $\\lim_{x \\to 9} f(x)$ ?",
-          "options": [
-            "$0$",
-            "$2$",
-            "$4$",
-            "$9$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "En multipliant par la quantité conjuguée, $f(x) = \\sqrt{x-5} + 2$ sur $D_f$, donc la limite en $9$ vaut $\\sqrt{4} + 2 = 4$."
+          "type": "fill_words",
+          "prompt": "Pour $f(x) = \\frac{x - 9}{\\sqrt{x - 5} - 2}$, la limite de $f$ en $9$ vaut ___.",
+          "options": ["$4$","$0$","$2$","$9$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Avec la quantité conjuguée, $f(x) = \\sqrt{x - 5} + 2$, qui tend vers $2 + 2 = 4$."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p03_q4",
@@ -845,16 +760,11 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p03_q5",
-          "type": "mcq",
-          "prompt": "Pourquoi la fonction $g(x) = x^3 + \\sin x$ est-elle continue sur $\\mathbb{R}$ ?",
-          "options": [
-            "Parce qu'elle est dérivable",
-            "Parce que c'est la somme de deux fonctions continues sur $\\mathbb{R}$",
-            "Parce qu'elle est paire",
-            "Parce qu'elle est bornée"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "La somme de deux fonctions continues sur un intervalle est continue sur cet intervalle : $x \\mapsto x^3$ et $x \\mapsto \\sin x$ sont continues sur $\\mathbb{R}$."
+          "type": "true_false",
+          "prompt": "La fonction $g(x) = x^3 + \\sin x$ est continue sur $\\mathbb{R}$, comme somme de deux fonctions continues sur $\\mathbb{R}$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $x \\mapsto x^3$ et $\\sin$ sont continues sur $\\mathbb{R}$."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p03_q6",
@@ -951,16 +861,11 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "paragraphText": "• Si $f$ est continue et strictement croissante sur $[a ; b]$, alors $f([a ; b]) = [f(a) ; f(b)]$.\nLes bornes fermées donnent des bornes fermées : les valeurs $f(a)$ et $f(b)$ sont atteintes.\nSi $f$ est strictement décroissante, $f([a ; b]) = [f(b) ; f(a)]$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p04_q2",
-            "type": "mcq",
-            "prompt": "Soit $f$ continue et strictement croissante sur $[1 ; 3]$, avec $f(1) = 2$ et $f(3) = 7$. Que vaut $f([1 ; 3])$ ?",
-            "options": [
-              "$[2 ; 7]$",
-              "$[7 ; 2]$",
-              "$]2 ; 7[$",
-              "$[1 ; 3]$"
-            ],
+            "type": "fill_words",
+            "prompt": "$f$ est continue et strictement croissante sur $[1 ; 3]$, avec $f(1) = 2$ et $f(3) = 7$. Alors $f([1 ; 3])$ = ___.",
+            "options": ["$[2 ; 7]$","$]2 ; 7[$","$[1 ; 3]$","$[2 ; 7[$"],
             "correctAnswerIndex": 0,
-            "explanation": "Pour une fonction croissante, $f([a ; b]) = [f(a) ; f(b)]$ : ici $[f(1) ; f(3)] = [2 ; 7]$."
+            "explanation": "L'image d'un segment par une fonction continue croissante est $[f(1) ; f(3)]$."
           }
         },
         {
@@ -972,16 +877,11 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "paragraphText": "• Une borne ouverte du domaine donne une borne ouverte dans l'image, égale à la limite en ce point.\nExemple : si $f$ est strictement croissante sur $[a ; b[$, alors $f([a ; b[) = [f(a) ; \\lim_{x \\to b^-} f(x)[$.\nExemple du cours : $f$ continue et strictement croissante sur $]-\\infty ; -1]$ donne $f(]-\\infty ; -1]) = ]\\lim_{x \\to -\\infty} f(x) ; f(-1)] = ]-2 ; 5]$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p04_q3",
-            "type": "mcq",
-            "prompt": "Une fonction $f$ est continue et strictement croissante sur $]-\\infty ; -1]$, avec $\\lim_{x \\to -\\infty} f(x) = -2$ et $f(-1) = 5$. Que vaut $f(]-\\infty ; -1])$ ?",
-            "options": [
-              "$[-2 ; 5]$",
-              "$]-2 ; 5]$",
-              "$]-2 ; 5[$",
-              "$[-2 ; 5[$"
-            ],
+            "type": "true_false",
+            "prompt": "$f$ est continue et strictement croissante sur $]-\\infty ; -1]$, avec $\\lim_{x \\to -\\infty} f(x) = -2$ et $f(-1) = 5$. Alors $f(]-\\infty ; -1]) = [-2 ; 5]$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "La borne $-\\infty$ est ouverte : l'image est ouverte en $-2$. La borne $-1$ est fermée : l'image est fermée en $5$. Donc $]-2 ; 5]$."
+            "explanation": "Faux : $-2$ est une limite, jamais atteinte ; l'image est $]-2 ; 5]$."
           }
         },
         {
@@ -993,16 +893,11 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "paragraphText": "• Exemple du cours : $f$ est continue et strictement décroissante sur $]0 ; +\\infty[$, avec $\\lim_{x \\to 0^+} f(x) = +\\infty$ et $\\lim_{x \\to +\\infty} f(x) = 1$.\nDonc $f(]0 ; +\\infty[) = ]\\lim_{x \\to +\\infty} f(x) ; \\lim_{x \\to 0^+} f(x)[ = ]1 ; +\\infty[$.\nPour une fonction décroissante, les bornes sont échangées : la limite en $+\\infty$ devient la borne inférieure.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p04_q4",
-            "type": "mcq",
-            "prompt": "Une fonction $f$ est continue et strictement décroissante sur $]0 ; +\\infty[$, avec $\\lim_{x \\to 0^+} f(x) = +\\infty$ et $\\lim_{x \\to +\\infty} f(x) = 1$. Que vaut $f(]0 ; +\\infty[)$ ?",
-            "options": [
-              "$]1 ; +\\infty[$",
-              "$]-\\infty ; 1[$",
-              "$[1 ; +\\infty[$",
-              "$]0 ; 1[$"
-            ],
+            "type": "fill_words",
+            "prompt": "$f$ est continue et strictement décroissante sur $]0 ; +\\infty[$, avec $\\lim_{x \\to 0^+} f(x) = +\\infty$ et $\\lim_{x \\to +\\infty} f(x) = 1$. Alors $f(]0 ; +\\infty[)$ = ___.",
+            "options": ["$]1 ; +\\infty[$","$[1 ; +\\infty[$","$]-\\infty ; 1[$","$]0 ; 1[$"],
             "correctAnswerIndex": 0,
-            "explanation": "Pour une fonction décroissante, $f(]0 ; +\\infty[) = ]\\lim_{x \\to +\\infty} f(x) ; \\lim_{x \\to 0^+} f(x)[ = ]1 ; +\\infty[$."
+            "explanation": "Les deux bornes sont des limites non atteintes : l'intervalle est ouvert."
           }
         },
         {
@@ -1096,42 +991,27 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p04_q2",
-          "type": "mcq",
-          "prompt": "Soit $f$ continue et strictement croissante sur $[1 ; 3]$, avec $f(1) = 2$ et $f(3) = 7$. Que vaut $f([1 ; 3])$ ?",
-          "options": [
-            "$[2 ; 7]$",
-            "$[7 ; 2]$",
-            "$]2 ; 7[$",
-            "$[1 ; 3]$"
-          ],
+          "type": "fill_words",
+          "prompt": "$f$ est continue et strictement croissante sur $[1 ; 3]$, avec $f(1) = 2$ et $f(3) = 7$. Alors $f([1 ; 3])$ = ___.",
+          "options": ["$[2 ; 7]$","$]2 ; 7[$","$[1 ; 3]$","$[2 ; 7[$"],
           "correctAnswerIndex": 0,
-          "explanation": "Pour une fonction croissante, $f([a ; b]) = [f(a) ; f(b)]$ : ici $[f(1) ; f(3)] = [2 ; 7]$."
+          "explanation": "L'image d'un segment par une fonction continue croissante est $[f(1) ; f(3)]$."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p04_q3",
-          "type": "mcq",
-          "prompt": "Une fonction $f$ est continue et strictement croissante sur $]-\\infty ; -1]$, avec $\\lim_{x \\to -\\infty} f(x) = -2$ et $f(-1) = 5$. Que vaut $f(]-\\infty ; -1])$ ?",
-          "options": [
-            "$[-2 ; 5]$",
-            "$]-2 ; 5]$",
-            "$]-2 ; 5[$",
-            "$[-2 ; 5[$"
-          ],
+          "type": "true_false",
+          "prompt": "$f$ est continue et strictement croissante sur $]-\\infty ; -1]$, avec $\\lim_{x \\to -\\infty} f(x) = -2$ et $f(-1) = 5$. Alors $f(]-\\infty ; -1]) = [-2 ; 5]$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "La borne $-\\infty$ est ouverte : l'image est ouverte en $-2$. La borne $-1$ est fermée : l'image est fermée en $5$. Donc $]-2 ; 5]$."
+          "explanation": "Faux : $-2$ est une limite, jamais atteinte ; l'image est $]-2 ; 5]$."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p04_q4",
-          "type": "mcq",
-          "prompt": "Une fonction $f$ est continue et strictement décroissante sur $]0 ; +\\infty[$, avec $\\lim_{x \\to 0^+} f(x) = +\\infty$ et $\\lim_{x \\to +\\infty} f(x) = 1$. Que vaut $f(]0 ; +\\infty[)$ ?",
-          "options": [
-            "$]1 ; +\\infty[$",
-            "$]-\\infty ; 1[$",
-            "$[1 ; +\\infty[$",
-            "$]0 ; 1[$"
-          ],
+          "type": "fill_words",
+          "prompt": "$f$ est continue et strictement décroissante sur $]0 ; +\\infty[$, avec $\\lim_{x \\to 0^+} f(x) = +\\infty$ et $\\lim_{x \\to +\\infty} f(x) = 1$. Alors $f(]0 ; +\\infty[)$ = ___.",
+          "options": ["$]1 ; +\\infty[$","$[1 ; +\\infty[$","$]-\\infty ; 1[$","$]0 ; 1[$"],
           "correctAnswerIndex": 0,
-          "explanation": "Pour une fonction décroissante, $f(]0 ; +\\infty[) = ]\\lim_{x \\to +\\infty} f(x) ; \\lim_{x \\to 0^+} f(x)[ = ]1 ; +\\infty[$."
+          "explanation": "Les deux bornes sont des limites non atteintes : l'intervalle est ouvert."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p04_q5",
@@ -1288,16 +1168,11 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "paragraphText": "• Si $f$ est continue et strictement monotone sur $I$, l'équation $f(x) = m$ admet une unique solution entre $a$ et $b$.\nCorollaire : si $f$ est continue et strictement monotone sur $[a ; b]$ et $f(a) \\times f(b) < 0$, alors $f(x) = 0$ admet une solution unique dans $]a ; b[$.\nExemple du cours : $f$ continue et strictement décroissante sur $[-1 ; +\\infty[$, $f([-1 ; +\\infty[) = ]-\\infty ; 5]$ : l'équation $f(x) = -10$ admet une unique solution, mais $f(x) = 13$ n'en admet aucune car $13 \\notin ]-\\infty ; 5]$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p05_q4",
-            "type": "mcq",
-            "prompt": "Une fonction $f$ est continue et strictement décroissante sur $[-1 ; +\\infty[$ et $f([-1 ; +\\infty[) = ]-\\infty ; 5]$. L'équation $f(x) = 13$ admet-elle une solution ?",
-            "options": [
-              "Oui, une unique solution",
-              "Oui, deux solutions",
-              "Non, car $13 \\notin ]-\\infty ; 5]$",
-              "Non, car $f$ est décroissante"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le TVI ne s'applique que pour les valeurs de l'image : $13$ n'appartient pas à $]-\\infty ; 5]$, donc l'équation $f(x) = 13$ n'a pas de solution."
+            "type": "true_false",
+            "prompt": "$f$ est continue et strictement décroissante sur $[-1 ; +\\infty[$, avec $f([-1 ; +\\infty[) = ]-\\infty ; 5]$. L'équation $f(x) = 13$ n'a aucune solution.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $13$ n'appartient pas à l'image $]-\\infty ; 5]$."
           }
         },
         {
@@ -1309,16 +1184,11 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "paragraphText": "• Méthode : on pose $f(x)$ le membre de gauche, on montre que $f$ est continue et strictement monotone, puis que $f(a) \\times f(b) < 0$.\nExemple : $f(x) = 2x^3 + 3x - 1$ sur $[0 ; 1]$ : $f'(x) = 6x^2 + 3 > 0$ donc $f$ est strictement croissante ; $f(0) = -1$ et $f(1) = 4$ donc $f(0) \\times f(1) < 0$.\nConclusion : l'équation $2x^3 + 3x - 1 = 0$ admet une unique solution $\\alpha$ dans $]0 ; 1[$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p05_q5",
-            "type": "mcq",
-            "prompt": "Pour $f(x) = 2x^3 + 3x - 1$ sur $[0 ; 1]$, on a $f(0) = -1$ et $f(1) = 4$, et $f$ est strictement croissante. Que conclut-on ?",
-            "options": [
-              "L'équation $f(x) = 0$ n'a pas de solution",
-              "L'équation $f(x) = 0$ admet une unique solution dans $]0 ; 1[$",
-              "L'équation $f(x) = 0$ admet deux solutions",
-              "On ne peut rien conclure"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "$f$ est continue et strictement monotone sur $[0 ; 1]$ et $f(0) \\times f(1) = -4 < 0$ : par le corollaire du TVI, l'équation admet une unique solution dans $]0 ; 1[$."
+            "type": "fill_words",
+            "prompt": "$f(x) = 2x^3 + 3x - 1$ est continue et strictement croissante sur $[0 ; 1]$, avec $f(0) = -1$ et $f(1) = 4$. Dans $]0 ; 1[$, le nombre de solutions de $f(x) = 0$ est ___.",
+            "options": ["$1$","$0$","$2$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$0$ est entre $-1$ et $4$ (valeurs intermédiaires), et la stricte monotonie donne l'unicité."
           }
         },
         {
@@ -1330,16 +1200,11 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "paragraphText": "• Méthode de balayage : on teste les valeurs avec un pas fixe (ici $0{,}1$) jusqu'à trouver deux valeurs consécutives dont les images sont de signes contraires.\nPour $f(x) = 2x^3 + 3x - 1$ : $f(0{,}3) \\approx -0{,}05$ et $f(0{,}4) \\approx 0{,}3$ sont de signes contraires, donc $0{,}3 < \\alpha < 0{,}4$.\nMéthode de dichotomie : on partage l'intervalle en deux à chaque étape en gardant le sous-intervalle où les images sont de signes contraires ; on obtient le même encadrement $0{,}3 < \\alpha < 0{,}4$.\nUne valeur approchée de $\\alpha$ à $10^{-1}$ près est donc $0{,}3$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p05_q6",
-            "type": "mcq",
-            "prompt": "Pour $f(x) = 2x^3 + 3x - 1$, on a $f(0{,}3) \\approx -0{,}05$ et $f(0{,}4) \\approx 0{,}3$. Quelle valeur approchée de $\\alpha$ à $10^{-1}$ près obtient-on ?",
-            "options": [
-              "$0{,}2$",
-              "$0{,}3$",
-              "$0{,}4$",
-              "$0{,}5$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "$f(0{,}3)$ et $f(0{,}4)$ sont de signes contraires, donc $0{,}3 < \\alpha < 0{,}4$ : une valeur approchée de $\\alpha$ à $10^{-1}$ près est $0{,}3$."
+            "type": "fill_words",
+            "prompt": "Pour $f(x) = 2x^3 + 3x - 1$, $f(0{,}3) \\approx -0{,}05$ et $f(0{,}4) \\approx 0{,}3$. La solution $\\alpha$ de $f(x) = 0$ vaut environ ___ à $10^{-1}$ près.",
+            "options": ["$0{,}3$","$0{,}2$","$0{,}4$","$0{,}5$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$f$ change de signe entre $0{,}3$ et $0{,}4$, donc $0{,}3 < \\alpha < 0{,}4$."
           }
         },
         {
@@ -1417,42 +1282,27 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p05_q4",
-          "type": "mcq",
-          "prompt": "Une fonction $f$ est continue et strictement décroissante sur $[-1 ; +\\infty[$ et $f([-1 ; +\\infty[) = ]-\\infty ; 5]$. L'équation $f(x) = 13$ admet-elle une solution ?",
-          "options": [
-            "Oui, une unique solution",
-            "Oui, deux solutions",
-            "Non, car $13 \\notin ]-\\infty ; 5]$",
-            "Non, car $f$ est décroissante"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le TVI ne s'applique que pour les valeurs de l'image : $13$ n'appartient pas à $]-\\infty ; 5]$, donc l'équation $f(x) = 13$ n'a pas de solution."
+          "type": "true_false",
+          "prompt": "$f$ est continue et strictement décroissante sur $[-1 ; +\\infty[$, avec $f([-1 ; +\\infty[) = ]-\\infty ; 5]$. L'équation $f(x) = 13$ n'a aucune solution.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $13$ n'appartient pas à l'image $]-\\infty ; 5]$."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p05_q5",
-          "type": "mcq",
-          "prompt": "Pour $f(x) = 2x^3 + 3x - 1$ sur $[0 ; 1]$, on a $f(0) = -1$ et $f(1) = 4$, et $f$ est strictement croissante. Que conclut-on ?",
-          "options": [
-            "L'équation $f(x) = 0$ n'a pas de solution",
-            "L'équation $f(x) = 0$ admet une unique solution dans $]0 ; 1[$",
-            "L'équation $f(x) = 0$ admet deux solutions",
-            "On ne peut rien conclure"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "$f$ est continue et strictement monotone sur $[0 ; 1]$ et $f(0) \\times f(1) = -4 < 0$ : par le corollaire du TVI, l'équation admet une unique solution dans $]0 ; 1[$."
+          "type": "fill_words",
+          "prompt": "$f(x) = 2x^3 + 3x - 1$ est continue et strictement croissante sur $[0 ; 1]$, avec $f(0) = -1$ et $f(1) = 4$. Dans $]0 ; 1[$, le nombre de solutions de $f(x) = 0$ est ___.",
+          "options": ["$1$","$0$","$2$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$0$ est entre $-1$ et $4$ (valeurs intermédiaires), et la stricte monotonie donne l'unicité."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p05_q6",
-          "type": "mcq",
-          "prompt": "Pour $f(x) = 2x^3 + 3x - 1$, on a $f(0{,}3) \\approx -0{,}05$ et $f(0{,}4) \\approx 0{,}3$. Quelle valeur approchée de $\\alpha$ à $10^{-1}$ près obtient-on ?",
-          "options": [
-            "$0{,}2$",
-            "$0{,}3$",
-            "$0{,}4$",
-            "$0{,}5$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "$f(0{,}3)$ et $f(0{,}4)$ sont de signes contraires, donc $0{,}3 < \\alpha < 0{,}4$ : une valeur approchée de $\\alpha$ à $10^{-1}$ près est $0{,}3$."
+          "type": "fill_words",
+          "prompt": "Pour $f(x) = 2x^3 + 3x - 1$, $f(0{,}3) \\approx -0{,}05$ et $f(0{,}4) \\approx 0{,}3$. La solution $\\alpha$ de $f(x) = 0$ vaut environ ___ à $10^{-1}$ près.",
+          "options": ["$0{,}3$","$0{,}2$","$0{,}4$","$0{,}5$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$f$ change de signe entre $0{,}3$ et $0{,}4$, donc $0{,}3 < \\alpha < 0{,}4$."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p05_relier",
@@ -1525,16 +1375,11 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "paragraphText": "• Soit $n \\geq 2$ un entier naturel. La fonction racine nième est la bijection réciproque de la fonction $x \\mapsto x^n$ de $[0 ; +\\infty[$ dans $[0 ; +\\infty[$.\nLa racine nième de $x \\geq 0$ se note $\\sqrt[n]{x}$ ou $x^{\\frac{1}{n}}$.\nPour $x \\geq 0$ et $y \\geq 0$ : $y = \\sqrt[n]{x}$ si et seulement si $x = y^n$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p06_q1",
-            "type": "mcq",
-            "prompt": "Que vaut $\\sqrt[4]{16}$ ?",
-            "options": [
-              "$2$",
-              "$4$",
-              "$8$",
-              "$16$"
-            ],
+            "type": "fill_words",
+            "prompt": "La racine quatrième $\\sqrt[4]{16}$ vaut ___.",
+            "options": ["$2$","$4$","$8$","$16$"],
             "correctAnswerIndex": 0,
-            "explanation": "$\\sqrt[4]{16} = 2$ car $2^4 = 16$ : la racine quatrième est la réciproque de la puissance quatrième."
+            "explanation": "$2^4 = 16$."
           }
         },
         {
@@ -1567,16 +1412,11 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "paragraphText": "• Soit $p$ un entier relatif non nul et $q \\geq 2$ un entier naturel. Pour $a > 0$, on pose $a^{\\frac{p}{q}} = (\\sqrt[q]{a})^p = \\sqrt[q]{a^p}$.\nAutrement dit, une puissance d'exposant rationnel est une racine suivie d'une puissance entière (ou l'inverse).\nExemple : $\\sqrt{\\sqrt{\\sqrt{a}}} = a^{\\frac{1}{8}}$ car on applique trois fois la racine carrée, soit l'exposant $\\frac{1}{2} \\times \\frac{1}{2} \\times \\frac{1}{2} = \\frac{1}{8}$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p06_q3",
-            "type": "mcq",
-            "prompt": "Pour $a > 0$, que vaut $\\sqrt{\\sqrt{\\sqrt{a}}}$ sous la forme $a^{\\alpha}$ ?",
-            "options": [
-              "$a^{\\frac{1}{2}}$",
-              "$a^{\\frac{1}{4}}$",
-              "$a^{\\frac{1}{8}}$",
-              "$a^{\\frac{1}{6}}$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Trois racines carrées successives : l'exposant est $\\frac{1}{2} \\times \\frac{1}{2} \\times \\frac{1}{2} = \\frac{1}{8}$, donc $\\sqrt{\\sqrt{\\sqrt{a}}} = a^{\\frac{1}{8}}$."
+            "type": "true_false",
+            "prompt": "Pour $a > 0$, on a $\\sqrt{\\sqrt{\\sqrt{a}}} = a^{\\frac{1}{6}}$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : chaque racine carrée divise l'exposant par $2$, d'où $a^{\\frac{1}{8}}$."
           }
         },
         {
@@ -1588,16 +1428,11 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "paragraphText": "• Pour $r$ et $r'$ rationnels non nuls et $a, b > 0$ : $a^r \\times a^{r'} = a^{r+r'}$ ; $\\frac{1}{a^r} = a^{-r}$ ; $\\frac{a^r}{a^{r'}} = a^{r-r'}$ ; $(a^r)^{r'} = a^{rr'}$ ; $a^r \\times b^r = (ab)^r$ ; $\\frac{a^r}{b^r} = (\\frac{a}{b})^r$.\nCe sont exactement les mêmes règles que pour les exposants entiers.\nExemple : $\\sqrt[3]{a} \\times \\sqrt[4]{a} = a^{\\frac{1}{3}} \\times a^{\\frac{1}{4}} = a^{\\frac{7}{12}}$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p06_q4",
-            "type": "mcq",
-            "prompt": "Pour $a > 0$, que vaut $\\sqrt[3]{a} \\times \\sqrt[4]{a}$ sous la forme $a^{\\alpha}$ ?",
-            "options": [
-              "$a^{\\frac{1}{12}}$",
-              "$a^{\\frac{7}{12}}$",
-              "$a^{\\frac{1}{7}}$",
-              "$a^{\\frac{5}{12}}$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "$\\sqrt[3]{a} \\times \\sqrt[4]{a} = a^{\\frac{1}{3}} \\times a^{\\frac{1}{4}} = a^{\\frac{1}{3} + \\frac{1}{4}} = a^{\\frac{7}{12}}$."
+            "type": "fill_words",
+            "prompt": "Pour $a > 0$, le produit $\\sqrt[3]{a} \\times \\sqrt[4]{a}$ s'écrit ___.",
+            "options": ["$a^{\\frac{7}{12}}$","$a^{\\frac{1}{12}}$","$a^{\\frac{1}{7}}$","$a^{\\frac{5}{12}}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$a^{\\frac{1}{3}} \\times a^{\\frac{1}{4}} = a^{\\frac{4}{12} + \\frac{3}{12}} = a^{\\frac{7}{12}}$."
           }
         },
         {
@@ -1678,16 +1513,11 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p06_q1",
-          "type": "mcq",
-          "prompt": "Que vaut $\\sqrt[4]{16}$ ?",
-          "options": [
-            "$2$",
-            "$4$",
-            "$8$",
-            "$16$"
-          ],
+          "type": "fill_words",
+          "prompt": "La racine quatrième $\\sqrt[4]{16}$ vaut ___.",
+          "options": ["$2$","$4$","$8$","$16$"],
           "correctAnswerIndex": 0,
-          "explanation": "$\\sqrt[4]{16} = 2$ car $2^4 = 16$ : la racine quatrième est la réciproque de la puissance quatrième."
+          "explanation": "$2^4 = 16$."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p06_q2",
@@ -1704,29 +1534,19 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p06_q3",
-          "type": "mcq",
-          "prompt": "Pour $a > 0$, que vaut $\\sqrt{\\sqrt{\\sqrt{a}}}$ sous la forme $a^{\\alpha}$ ?",
-          "options": [
-            "$a^{\\frac{1}{2}}$",
-            "$a^{\\frac{1}{4}}$",
-            "$a^{\\frac{1}{8}}$",
-            "$a^{\\frac{1}{6}}$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Trois racines carrées successives : l'exposant est $\\frac{1}{2} \\times \\frac{1}{2} \\times \\frac{1}{2} = \\frac{1}{8}$, donc $\\sqrt{\\sqrt{\\sqrt{a}}} = a^{\\frac{1}{8}}$."
+          "type": "true_false",
+          "prompt": "Pour $a > 0$, on a $\\sqrt{\\sqrt{\\sqrt{a}}} = a^{\\frac{1}{6}}$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : chaque racine carrée divise l'exposant par $2$, d'où $a^{\\frac{1}{8}}$."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p06_q4",
-          "type": "mcq",
-          "prompt": "Pour $a > 0$, que vaut $\\sqrt[3]{a} \\times \\sqrt[4]{a}$ sous la forme $a^{\\alpha}$ ?",
-          "options": [
-            "$a^{\\frac{1}{12}}$",
-            "$a^{\\frac{7}{12}}$",
-            "$a^{\\frac{1}{7}}$",
-            "$a^{\\frac{5}{12}}$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "$\\sqrt[3]{a} \\times \\sqrt[4]{a} = a^{\\frac{1}{3}} \\times a^{\\frac{1}{4}} = a^{\\frac{1}{3} + \\frac{1}{4}} = a^{\\frac{7}{12}}$."
+          "type": "fill_words",
+          "prompt": "Pour $a > 0$, le produit $\\sqrt[3]{a} \\times \\sqrt[4]{a}$ s'écrit ___.",
+          "options": ["$a^{\\frac{7}{12}}$","$a^{\\frac{1}{12}}$","$a^{\\frac{1}{7}}$","$a^{\\frac{5}{12}}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$a^{\\frac{1}{3}} \\times a^{\\frac{1}{4}} = a^{\\frac{4}{12} + \\frac{3}{12}} = a^{\\frac{7}{12}}$."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p06_q5",

@@ -74,16 +74,15 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
           "konanTip": "HCl pur = gaz. HCl dissous dans l'eau = acide chlorhydrique.",
           "exercise": {
             "id": "terminale_c_chimie_l07_acide_fort_base_forte_p01_q2",
-            "type": "mcq",
-            "prompt": "Dans les conditions ordinaires, le chlorure d'hydrogène pur est :",
+            "type": "fill_words",
+            "prompt": "Dans les conditions ordinaires, le chlorure d’hydrogène pur est un ___.",
             "options": [
-              "un gaz",
-              "un liquide",
-              "un solide blanc",
-              "une solution aqueuse"
+              "gaz",
+              "liquide",
+              "solide"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le chlorure d'hydrogène HCl est un gaz. C'est sa solution dans l'eau, l'acide chlorhydrique, qui est une solution aqueuse."
+            "explanation": "Dissous dans l’eau, il donne l’acide chlorhydrique."
           }
         },
         {
@@ -96,16 +95,14 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
           "konanTip": "Exo = vers l'extérieur : la chaleur sort du système.",
           "exercise": {
             "id": "terminale_c_chimie_l07_acide_fort_base_forte_p01_q3",
-            "type": "mcq",
-            "prompt": "Pendant la dissolution du chlorure d'hydrogène dans l'eau, que constate-t-on en touchant le récipient ?",
+            "type": "true_false",
+            "prompt": "La dissolution du chlorure d’hydrogène dans l’eau échauffe le récipient.",
             "options": [
-              "Il se refroidit",
-              "Sa température ne change pas",
-              "Il gèle",
-              "Il s'échauffe"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La dissolution de HCl est exothermique : elle libère de la chaleur, donc le récipient s'échauffe."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : la réaction est exothermique."
           }
         },
         {
@@ -139,16 +136,15 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
           "konanTip": "Écris toujours H₃O⁺ et non H⁺ dans les équations du cours.",
           "exercise": {
             "id": "terminale_c_chimie_l07_acide_fort_base_forte_p01_q5",
-            "type": "mcq",
-            "prompt": "Quels ions l'acide chlorhydrique contient-il majoritairement ?",
+            "type": "fill_words",
+            "prompt": "L’acide chlorhydrique contient surtout des ions H₃O⁺ et des ions ___.",
             "options": [
-              "H⁺ et Cl₂",
-              "OH⁻ et Cl⁻",
-              "H₃O⁺ et Cl⁻",
-              "Na⁺ et Cl⁻"
+              "Cl⁻",
+              "OH⁻",
+              "Na⁺"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La réaction de HCl avec l'eau produit des ions hydronium H₃O⁺ et des ions chlorure Cl⁻. Na⁺ et OH⁻ viennent de la soude, et Cl₂ est le dichlore, une molécule."
+            "correctAnswerIndex": 0,
+            "explanation": "HCl + H₂O → H₃O⁺ + Cl⁻."
           }
         },
         {
@@ -248,29 +244,26 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l07_acide_fort_base_forte_p01_q2",
-          "type": "mcq",
-          "prompt": "Dans les conditions ordinaires, le chlorure d'hydrogène pur est :",
+          "type": "fill_words",
+          "prompt": "Dans les conditions ordinaires, le chlorure d’hydrogène pur est un ___.",
           "options": [
-            "un gaz",
-            "un liquide",
-            "un solide blanc",
-            "une solution aqueuse"
+            "gaz",
+            "liquide",
+            "solide"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le chlorure d'hydrogène HCl est un gaz. C'est sa solution dans l'eau, l'acide chlorhydrique, qui est une solution aqueuse."
+          "explanation": "Dissous dans l’eau, il donne l’acide chlorhydrique."
         },
         {
           "id": "terminale_c_chimie_l07_acide_fort_base_forte_p01_q3",
-          "type": "mcq",
-          "prompt": "Pendant la dissolution du chlorure d'hydrogène dans l'eau, que constate-t-on en touchant le récipient ?",
+          "type": "true_false",
+          "prompt": "La dissolution du chlorure d’hydrogène dans l’eau échauffe le récipient.",
           "options": [
-            "Il se refroidit",
-            "Sa température ne change pas",
-            "Il gèle",
-            "Il s'échauffe"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La dissolution de HCl est exothermique : elle libère de la chaleur, donc le récipient s'échauffe."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : la réaction est exothermique."
         },
         {
           "id": "terminale_c_chimie_l07_acide_fort_base_forte_p01_q4",
@@ -287,16 +280,15 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l07_acide_fort_base_forte_p01_q5",
-          "type": "mcq",
-          "prompt": "Quels ions l'acide chlorhydrique contient-il majoritairement ?",
+          "type": "fill_words",
+          "prompt": "L’acide chlorhydrique contient surtout des ions H₃O⁺ et des ions ___.",
           "options": [
-            "H⁺ et Cl₂",
-            "OH⁻ et Cl⁻",
-            "H₃O⁺ et Cl⁻",
-            "Na⁺ et Cl⁻"
+            "Cl⁻",
+            "OH⁻",
+            "Na⁺"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La réaction de HCl avec l'eau produit des ions hydronium H₃O⁺ et des ions chlorure Cl⁻. Na⁺ et OH⁻ viennent de la soude, et Cl₂ est le dichlore, une molécule."
+          "correctAnswerIndex": 0,
+          "explanation": "HCl + H₂O → H₃O⁺ + Cl⁻."
         },
         {
           "id": "terminale_c_chimie_l07_acide_fort_base_forte_p01_q6",
@@ -392,16 +384,15 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
           "konanTip": "« Fort » ne veut pas dire « concentré » : c'est la réaction avec l'eau qui est totale.",
           "exercise": {
             "id": "terminale_c_chimie_l07_acide_fort_base_forte_p02_q1",
-            "type": "mcq",
-            "prompt": "Quelle est la définition correcte d'un acide fort ?",
+            "type": "fill_words",
+            "prompt": "Un acide fort réagit ___ avec l’eau.",
             "options": [
-              "Un acide très concentré",
-              "Un acide qui réagit totalement avec l'eau",
-              "Un acide dont le pH vaut toujours 1",
-              "Un acide qui réagit partiellement avec l'eau"
+              "totalement",
+              "partiellement",
+              "lentement"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Un acide HA est fort si sa réaction avec l'eau est totale. La force d'un acide ne dépend ni de sa concentration ni d'une valeur fixe du pH ; une réaction partielle correspond à un acide faible."
+            "correctAnswerIndex": 0,
+            "explanation": "Un acide fort n’est pas forcément concentré."
           }
         },
         {
@@ -480,16 +471,14 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
           "konanTip": "Dans la famille HF, HCl, HBr, HI, seul HF est faible.",
           "exercise": {
             "id": "terminale_c_chimie_l07_acide_fort_base_forte_p02_q5",
-            "type": "mcq",
-            "prompt": "Lequel de ces acides n'est PAS un acide fort ?",
+            "type": "true_false",
+            "prompt": "L’acide fluorhydrique HF est un acide fort.",
             "options": [
-              "HCl",
-              "HF",
-              "HBr",
-              "HI"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "HF, l'acide fluorhydrique, réagit de façon limitée avec l'eau (pKa ≈ 3,2) : c'est un acide faible. HCl, HBr et HI réagissent totalement avec l'eau."
+            "explanation": "Faux : HF est un acide faible, contrairement à HCl, HBr et HI."
           }
         },
         {
@@ -502,16 +491,15 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
           "konanTip": "Mono = un proton cédé ; di = deux protons cédés.",
           "exercise": {
             "id": "terminale_c_chimie_l07_acide_fort_base_forte_p02_q6",
-            "type": "mcq",
-            "prompt": "Comment classe-t-on l'acide sulfurique H₂SO₄ ?",
+            "type": "fill_words",
+            "prompt": "L’acide sulfurique H₂SO₄ est un ___ fort.",
             "options": [
-              "Diacide fort",
-              "Monoacide fort",
-              "Acide faible",
-              "Base forte"
+              "diacide",
+              "monoacide",
+              "triacide"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L'acide sulfurique H₂SO₄ peut céder deux protons H⁺ : c'est le diacide fort du programme. Ce n'est ni un monoacide, ni un acide faible, ni une base."
+            "explanation": "Il peut céder deux protons."
           }
         },
         {
@@ -572,16 +560,15 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_chimie_l07_acide_fort_base_forte_p02_q1",
-          "type": "mcq",
-          "prompt": "Quelle est la définition correcte d'un acide fort ?",
+          "type": "fill_words",
+          "prompt": "Un acide fort réagit ___ avec l’eau.",
           "options": [
-            "Un acide très concentré",
-            "Un acide qui réagit totalement avec l'eau",
-            "Un acide dont le pH vaut toujours 1",
-            "Un acide qui réagit partiellement avec l'eau"
+            "totalement",
+            "partiellement",
+            "lentement"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Un acide HA est fort si sa réaction avec l'eau est totale. La force d'un acide ne dépend ni de sa concentration ni d'une valeur fixe du pH ; une réaction partielle correspond à un acide faible."
+          "correctAnswerIndex": 0,
+          "explanation": "Un acide fort n’est pas forcément concentré."
         },
         {
           "id": "terminale_c_chimie_l07_acide_fort_base_forte_p02_q2",
@@ -624,29 +611,26 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l07_acide_fort_base_forte_p02_q5",
-          "type": "mcq",
-          "prompt": "Lequel de ces acides n'est PAS un acide fort ?",
+          "type": "true_false",
+          "prompt": "L’acide fluorhydrique HF est un acide fort.",
           "options": [
-            "HCl",
-            "HF",
-            "HBr",
-            "HI"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "HF, l'acide fluorhydrique, réagit de façon limitée avec l'eau (pKa ≈ 3,2) : c'est un acide faible. HCl, HBr et HI réagissent totalement avec l'eau."
+          "explanation": "Faux : HF est un acide faible, contrairement à HCl, HBr et HI."
         },
         {
           "id": "terminale_c_chimie_l07_acide_fort_base_forte_p02_q6",
-          "type": "mcq",
-          "prompt": "Comment classe-t-on l'acide sulfurique H₂SO₄ ?",
+          "type": "fill_words",
+          "prompt": "L’acide sulfurique H₂SO₄ est un ___ fort.",
           "options": [
-            "Diacide fort",
-            "Monoacide fort",
-            "Acide faible",
-            "Base forte"
+            "diacide",
+            "monoacide",
+            "triacide"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L'acide sulfurique H₂SO₄ peut céder deux protons H⁺ : c'est le diacide fort du programme. Ce n'est ni un monoacide, ni un acide faible, ni une base."
+          "explanation": "Il peut céder deux protons."
         },
         {
           "id": "terminale_c_chimie_l07_acide_fort_base_forte_p02_q7",
@@ -739,16 +723,15 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
           "konanTip": "$C_a = 10^{-n}$ donne directement pH = n.",
           "exercise": {
             "id": "terminale_c_chimie_l07_acide_fort_base_forte_p03_q1",
-            "type": "mcq",
-            "prompt": "Quel est le pH d'une solution d'acide chlorhydrique de concentration $C_a = 10^{-3}$ mol·L⁻¹, à 25 °C ?",
+            "type": "fill_words",
+            "prompt": "À 25 °C, une solution d’acide chlorhydrique à 10⁻³ mol/L a un pH de ___.",
             "options": [
-              "pH = -3",
-              "pH = 3",
-              "pH = 11",
-              "pH = 0,001"
+              "3",
+              "11",
+              "−3"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'acide chlorhydrique est un acide fort : $pH = -\\log C_a = -\\log(10^{-3}) = 3$. Le pH 11 serait celui d'une base, et 0,001 est la concentration, pas le pH."
+            "correctAnswerIndex": 0,
+            "explanation": "pH = −log Ca = −log 10⁻³ = 3."
           }
         },
         {
@@ -808,16 +791,14 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
           "paragraphText": "• Étape 1 : on calcule $-\\log C$ avec la concentration de l'acide.\n• Étape 2 : on compare le résultat au pH mesuré.\n• Étape 3 : si $pH = -\\log C$, l'acide est fort.\nExemple : HBr à $C = 10^{-2}$ mol·L⁻¹ a un pH = 2.",
           "exercise": {
             "id": "terminale_c_chimie_l07_acide_fort_base_forte_p03_q4",
-            "type": "mcq",
-            "prompt": "Une solution de bromure d'hydrogène HBr de concentration $C = 10^{-2}$ mol·L⁻¹ a un pH = 2 à 25 °C. Quelle conclusion faut-il tirer ?",
+            "type": "true_false",
+            "prompt": "Une solution de HBr à 10⁻² mol/L a un pH de 2 : HBr est donc un acide fort.",
             "options": [
-              "HBr est un acide faible, car son pH est inférieur à 7",
-              "On ne peut pas conclure sans connaître le volume de la solution",
-              "HBr est une base forte",
-              "HBr est un acide fort, car $pH = -\\log C = 2$"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "$-\\log C = -\\log(10^{-2}) = 2$, ce qui est égal au pH mesuré. Le pH et la concentration vérifient $pH = -\\log C$ : HBr est un acide fort. Le volume n'intervient pas dans le pH."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : pH = −log C, l’acide est totalement dissocié."
           }
         },
         {
@@ -834,16 +815,15 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
           },
           "exercise": {
             "id": "terminale_c_chimie_l07_acide_fort_base_forte_p03_q5",
-            "type": "mcq",
-            "prompt": "Dans une solution de HBr de pH = 2 à 25 °C, que vaut la concentration des ions hydroxyde OH⁻ ?",
+            "type": "fill_words",
+            "prompt": "À 25 °C, une solution de pH 2 contient [OH⁻] = ___ mol/L.",
             "options": [
-              "[OH⁻] = $10^{-2}$ mol·L⁻¹",
-              "[OH⁻] = $10^{-12}$ mol·L⁻¹",
-              "[OH⁻] = $10^{12}$ mol·L⁻¹",
-              "[OH⁻] = $10^{-14}$ mol·L⁻¹"
+              "10⁻¹²",
+              "10⁻²",
+              "10⁻¹⁴"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "[H₃O⁺] = $10^{-2}$ mol·L⁻¹, donc [OH⁻] = $\\frac{10^{-14}}{10^{-2}} = 10^{-12}$ mol·L⁻¹. On divise les puissances de 10 : on soustrait les exposants, $-14 - (-2) = -12$."
+            "correctAnswerIndex": 0,
+            "explanation": "[OH⁻] = 10⁻¹⁴ / 10⁻² = 10⁻¹² mol/L."
           }
         },
         {
@@ -930,16 +910,15 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_chimie_l07_acide_fort_base_forte_p03_q1",
-          "type": "mcq",
-          "prompt": "Quel est le pH d'une solution d'acide chlorhydrique de concentration $C_a = 10^{-3}$ mol·L⁻¹, à 25 °C ?",
+          "type": "fill_words",
+          "prompt": "À 25 °C, une solution d’acide chlorhydrique à 10⁻³ mol/L a un pH de ___.",
           "options": [
-            "pH = -3",
-            "pH = 3",
-            "pH = 11",
-            "pH = 0,001"
+            "3",
+            "11",
+            "−3"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'acide chlorhydrique est un acide fort : $pH = -\\log C_a = -\\log(10^{-3}) = 3$. Le pH 11 serait celui d'une base, et 0,001 est la concentration, pas le pH."
+          "correctAnswerIndex": 0,
+          "explanation": "pH = −log Ca = −log 10⁻³ = 3."
         },
         {
           "id": "terminale_c_chimie_l07_acide_fort_base_forte_p03_q2",
@@ -969,29 +948,26 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l07_acide_fort_base_forte_p03_q4",
-          "type": "mcq",
-          "prompt": "Une solution de bromure d'hydrogène HBr de concentration $C = 10^{-2}$ mol·L⁻¹ a un pH = 2 à 25 °C. Quelle conclusion faut-il tirer ?",
+          "type": "true_false",
+          "prompt": "Une solution de HBr à 10⁻² mol/L a un pH de 2 : HBr est donc un acide fort.",
           "options": [
-            "HBr est un acide faible, car son pH est inférieur à 7",
-            "On ne peut pas conclure sans connaître le volume de la solution",
-            "HBr est une base forte",
-            "HBr est un acide fort, car $pH = -\\log C = 2$"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "$-\\log C = -\\log(10^{-2}) = 2$, ce qui est égal au pH mesuré. Le pH et la concentration vérifient $pH = -\\log C$ : HBr est un acide fort. Le volume n'intervient pas dans le pH."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : pH = −log C, l’acide est totalement dissocié."
         },
         {
           "id": "terminale_c_chimie_l07_acide_fort_base_forte_p03_q5",
-          "type": "mcq",
-          "prompt": "Dans une solution de HBr de pH = 2 à 25 °C, que vaut la concentration des ions hydroxyde OH⁻ ?",
+          "type": "fill_words",
+          "prompt": "À 25 °C, une solution de pH 2 contient [OH⁻] = ___ mol/L.",
           "options": [
-            "[OH⁻] = $10^{-2}$ mol·L⁻¹",
-            "[OH⁻] = $10^{-12}$ mol·L⁻¹",
-            "[OH⁻] = $10^{12}$ mol·L⁻¹",
-            "[OH⁻] = $10^{-14}$ mol·L⁻¹"
+            "10⁻¹²",
+            "10⁻²",
+            "10⁻¹⁴"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "[H₃O⁺] = $10^{-2}$ mol·L⁻¹, donc [OH⁻] = $\\frac{10^{-14}}{10^{-2}} = 10^{-12}$ mol·L⁻¹. On divise les puissances de 10 : on soustrait les exposants, $-14 - (-2) = -12$."
+          "correctAnswerIndex": 0,
+          "explanation": "[OH⁻] = 10⁻¹⁴ / 10⁻² = 10⁻¹² mol/L."
         },
         {
           "id": "terminale_c_chimie_l07_acide_fort_base_forte_p03_q6",
@@ -1086,16 +1062,15 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
           "konanTip": "La soude est corrosive : on la manipule avec des gants et des lunettes.",
           "exercise": {
             "id": "terminale_c_chimie_l07_acide_fort_base_forte_p04_q1",
-            "type": "mcq",
-            "prompt": "Quel est l'aspect de l'hydroxyde de sodium NaOH pur ?",
+            "type": "fill_words",
+            "prompt": "L’hydroxyde de sodium NaOH pur est un solide ___.",
             "options": [
-              "Un gaz incolore",
-              "Un liquide jaune",
-              "Un solide blanc",
-              "Un solide bleu"
+              "blanc",
+              "bleu",
+              "jaune"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L'hydroxyde de sodium pur est un solide blanc, très soluble dans l'eau. Sa dissolution dégage de la chaleur."
+            "correctAnswerIndex": 0,
+            "explanation": "Sa solution aqueuse est la soude."
           }
         },
         {
@@ -1186,16 +1161,14 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
           },
           "exercise": {
             "id": "terminale_c_chimie_l07_acide_fort_base_forte_p04_q5",
-            "type": "mcq",
-            "prompt": "Laquelle de ces espèces est une dibase forte ?",
+            "type": "true_false",
+            "prompt": "L’hydroxyde de potassium KOH est une dibase forte.",
             "options": [
-              "KOH",
-              "NaOH",
-              "Ca(OH)₂",
-              "C₂H₅O⁻"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Ca(OH)₂ → Ca²⁺ + 2 OH⁻ : une entité libère deux ions OH⁻, c'est une dibase. KOH, NaOH et C₂H₅O⁻ ne libèrent qu'un seul OH⁻ : ce sont des monobases."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : KOH libère un seul ion OH⁻ ; une dibase forte est par exemple Ca(OH)₂."
           }
         },
         {
@@ -1230,16 +1203,15 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
           "konanTip": "Base → OH⁻ ; Acide → H₃O⁺. Na⁺ et K⁺ sont seulement des ions spectateurs.",
           "exercise": {
             "id": "terminale_c_chimie_l07_acide_fort_base_forte_p04_q7",
-            "type": "mcq",
-            "prompt": "Quel ion rend la lessive de soude basique ?",
+            "type": "fill_words",
+            "prompt": "La lessive de soude est basique à cause des ions ___.",
             "options": [
-              "H₃O⁺",
               "OH⁻",
               "Na⁺",
-              "H⁺"
+              "H₃O⁺"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La soude se dissocie en Na⁺ et OH⁻. C'est l'ion hydroxyde OH⁻ qui donne le caractère basique ; Na⁺ est spectateur, et H₃O⁺ (ou H⁺) caractérise les acides."
+            "correctAnswerIndex": 0,
+            "explanation": "Les ions Na⁺ sont spectateurs."
           }
         },
         {
@@ -1278,16 +1250,15 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_chimie_l07_acide_fort_base_forte_p04_q1",
-          "type": "mcq",
-          "prompt": "Quel est l'aspect de l'hydroxyde de sodium NaOH pur ?",
+          "type": "fill_words",
+          "prompt": "L’hydroxyde de sodium NaOH pur est un solide ___.",
           "options": [
-            "Un gaz incolore",
-            "Un liquide jaune",
-            "Un solide blanc",
-            "Un solide bleu"
+            "blanc",
+            "bleu",
+            "jaune"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L'hydroxyde de sodium pur est un solide blanc, très soluble dans l'eau. Sa dissolution dégage de la chaleur."
+          "correctAnswerIndex": 0,
+          "explanation": "Sa solution aqueuse est la soude."
         },
         {
           "id": "terminale_c_chimie_l07_acide_fort_base_forte_p04_q2",
@@ -1330,16 +1301,14 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l07_acide_fort_base_forte_p04_q5",
-          "type": "mcq",
-          "prompt": "Laquelle de ces espèces est une dibase forte ?",
+          "type": "true_false",
+          "prompt": "L’hydroxyde de potassium KOH est une dibase forte.",
           "options": [
-            "KOH",
-            "NaOH",
-            "Ca(OH)₂",
-            "C₂H₅O⁻"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Ca(OH)₂ → Ca²⁺ + 2 OH⁻ : une entité libère deux ions OH⁻, c'est une dibase. KOH, NaOH et C₂H₅O⁻ ne libèrent qu'un seul OH⁻ : ce sont des monobases."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : KOH libère un seul ion OH⁻ ; une dibase forte est par exemple Ca(OH)₂."
         },
         {
           "id": "terminale_c_chimie_l07_acide_fort_base_forte_p04_q6",
@@ -1356,16 +1325,15 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l07_acide_fort_base_forte_p04_q7",
-          "type": "mcq",
-          "prompt": "Quel ion rend la lessive de soude basique ?",
+          "type": "fill_words",
+          "prompt": "La lessive de soude est basique à cause des ions ___.",
           "options": [
-            "H₃O⁺",
             "OH⁻",
             "Na⁺",
-            "H⁺"
+            "H₃O⁺"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La soude se dissocie en Na⁺ et OH⁻. C'est l'ion hydroxyde OH⁻ qui donne le caractère basique ; Na⁺ est spectateur, et H₃O⁺ (ou H⁺) caractérise les acides."
+          "correctAnswerIndex": 0,
+          "explanation": "Les ions Na⁺ sont spectateurs."
         },
         {
           "id": "terminale_c_chimie_l07_acide_fort_base_forte_p04_relier",
@@ -1444,16 +1412,15 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
           "konanTip": "Pour un acide fort on écrit $-\\log C_a$ ; pour une base forte, on écrit $14 + \\log C_b$.",
           "exercise": {
             "id": "terminale_c_chimie_l07_acide_fort_base_forte_p05_q1",
-            "type": "mcq",
-            "prompt": "À 25 °C, quel est le pH d'une solution d'hydroxyde de sodium de concentration $C_b = 10^{-3}$ mol·L⁻¹ ?",
+            "type": "fill_words",
+            "prompt": "À 25 °C, une solution d’hydroxyde de sodium à 10⁻³ mol/L a un pH de ___.",
             "options": [
-              "3",
               "11",
-              "-11",
+              "3",
               "17"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "NaOH est une base forte : $pH = 14 + \\log(10^{-3}) = 14 - 3 = 11$. La valeur 3 serait le pH d'un acide fort de même concentration."
+            "correctAnswerIndex": 0,
+            "explanation": "pH = 14 + log Cb = 14 − 3 = 11."
           }
         },
         {
@@ -1470,16 +1437,15 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
           },
           "exercise": {
             "id": "terminale_c_chimie_l07_acide_fort_base_forte_p05_q2",
-            "type": "mcq",
-            "prompt": "Une solution de potasse (KOH, base forte) a un pH égal à 12 à 25 °C. Que vaut sa concentration $C_b$ ?",
+            "type": "fill_words",
+            "prompt": "Une solution de potasse (base forte) de pH 12 a une concentration de ___ mol/L.",
             "options": [
-              "$10^{2}$ mol·L⁻¹",
-              "$10^{-12}$ mol·L⁻¹",
-              "$10^{-14}$ mol·L⁻¹",
-              "$10^{-2}$ mol·L⁻¹"
+              "10⁻²",
+              "10⁻¹²",
+              "10²"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "$C_b = 10^{pH-14} = 10^{12-14} = 10^{-2}$ mol·L⁻¹. La réponse $10^{2}$ vient de la formule fausse $10^{14-pH}$, et $10^{-12}$ mol·L⁻¹ est [H₃O⁺], pas $C_b$."
+            "correctAnswerIndex": 0,
+            "explanation": "Cb = 10^(pH − 14) = 10⁻² mol/L."
           }
         },
         {
@@ -1562,16 +1528,14 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
           "konanTip": "Avant d'appliquer une formule de pH, vérifie que la concentration est dans le domaine de validité.",
           "exercise": {
             "id": "terminale_c_chimie_l07_acide_fort_base_forte_p05_q6",
-            "type": "mcq",
-            "prompt": "Pour une soude de concentration $10^{-8}$ mol·L⁻¹, un élève écrit $pH = 14 + \\log(10^{-8}) = 6$. Pourquoi ce résultat est-il impossible ?",
+            "type": "true_false",
+            "prompt": "Une solution de base, même très diluée, ne peut pas être acide.",
             "options": [
-              "Le calcul est juste, le pH vaut bien 6",
-              "Il fallait trouver pH = 8",
-              "$K_e$ change pour les solutions diluées",
-              "Une base ne peut pas donner une solution acide"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "pH = 6 signifie une solution acide, ce qui est impossible en ajoutant une base à l'eau. La concentration $10^{-8}$ mol·L⁻¹ est hors du domaine de validité, donc la formule ne s'applique pas."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : très diluée, son pH se rapproche de 7 sans descendre en dessous."
           }
         },
         {
@@ -1636,29 +1600,27 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_chimie_l07_acide_fort_base_forte_p05_q1",
-          "type": "mcq",
-          "prompt": "À 25 °C, quel est le pH d'une solution d'hydroxyde de sodium de concentration $C_b = 10^{-3}$ mol·L⁻¹ ?",
+          "type": "fill_words",
+          "prompt": "À 25 °C, une solution d’hydroxyde de sodium à 10⁻³ mol/L a un pH de ___.",
           "options": [
-            "3",
             "11",
-            "-11",
+            "3",
             "17"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "NaOH est une base forte : $pH = 14 + \\log(10^{-3}) = 14 - 3 = 11$. La valeur 3 serait le pH d'un acide fort de même concentration."
+          "correctAnswerIndex": 0,
+          "explanation": "pH = 14 + log Cb = 14 − 3 = 11."
         },
         {
           "id": "terminale_c_chimie_l07_acide_fort_base_forte_p05_q2",
-          "type": "mcq",
-          "prompt": "Une solution de potasse (KOH, base forte) a un pH égal à 12 à 25 °C. Que vaut sa concentration $C_b$ ?",
+          "type": "fill_words",
+          "prompt": "Une solution de potasse (base forte) de pH 12 a une concentration de ___ mol/L.",
           "options": [
-            "$10^{2}$ mol·L⁻¹",
-            "$10^{-12}$ mol·L⁻¹",
-            "$10^{-14}$ mol·L⁻¹",
-            "$10^{-2}$ mol·L⁻¹"
+            "10⁻²",
+            "10⁻¹²",
+            "10²"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "$C_b = 10^{pH-14} = 10^{12-14} = 10^{-2}$ mol·L⁻¹. La réponse $10^{2}$ vient de la formule fausse $10^{14-pH}$, et $10^{-12}$ mol·L⁻¹ est [H₃O⁺], pas $C_b$."
+          "correctAnswerIndex": 0,
+          "explanation": "Cb = 10^(pH − 14) = 10⁻² mol/L."
         },
         {
           "id": "terminale_c_chimie_l07_acide_fort_base_forte_p05_q3",
@@ -1701,16 +1663,14 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l07_acide_fort_base_forte_p05_q6",
-          "type": "mcq",
-          "prompt": "Pour une soude de concentration $10^{-8}$ mol·L⁻¹, un élève écrit $pH = 14 + \\log(10^{-8}) = 6$. Pourquoi ce résultat est-il impossible ?",
+          "type": "true_false",
+          "prompt": "Une solution de base, même très diluée, ne peut pas être acide.",
           "options": [
-            "Le calcul est juste, le pH vaut bien 6",
-            "Il fallait trouver pH = 8",
-            "$K_e$ change pour les solutions diluées",
-            "Une base ne peut pas donner une solution acide"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "pH = 6 signifie une solution acide, ce qui est impossible en ajoutant une base à l'eau. La concentration $10^{-8}$ mol·L⁻¹ est hors du domaine de validité, donc la formule ne s'applique pas."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : très diluée, son pH se rapproche de 7 sans descendre en dessous."
         },
         {
           "id": "terminale_c_chimie_l07_acide_fort_base_forte_p05_q7",
@@ -1804,16 +1764,14 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
           "konanTip": "Diluer 10 fois un acide fort fait monter son pH de 1, tant que la concentration reste au-dessus de 10⁻⁶ mol·L⁻¹.",
           "exercise": {
             "id": "terminale_c_chimie_l07_acide_fort_base_forte_p06_q1",
-            "type": "mcq",
-            "prompt": "On dilue 10 fois une solution d'acide chlorhydrique de pH = 2, à 25 °C. Quel est le pH de la solution obtenue ?",
+            "type": "true_false",
+            "prompt": "Si on dilue 10 fois une solution d’acide chlorhydrique de pH 2, son pH devient 1.",
             "options": [
-              "pH = 20",
-              "pH = 3",
-              "pH = 1",
-              "pH = 2,1"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Avant : $C_1 = 10^{-2}$ mol·L⁻¹. Après une dilution par 10 : $C_2 = 10^{-3}$ mol·L⁻¹, donc $pH = -\\log(10^{-3}) = 3$. La solution est moins acide : son pH augmente, mais il ne se multiplie pas par 10."
+            "explanation": "Faux : la concentration est divisée par 10, donc le pH augmente d’une unité : pH = 3."
           }
         },
         {
@@ -1830,16 +1788,15 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
           },
           "exercise": {
             "id": "terminale_c_chimie_l07_acide_fort_base_forte_p06_q2",
-            "type": "mcq",
-            "prompt": "On veut obtenir une solution de pH = 11 à partir de $V_1 = 20$ mL de potasse KOH à $2 \\times 10^{-3}$ mol·L⁻¹. Quel volume d'eau faut-il ajouter ?",
+            "type": "fill_words",
+            "prompt": "Pour obtenir un pH de 11 à partir de 20 mL de potasse à 2 × 10⁻³ mol/L, on ajoute ___ mL d’eau.",
             "options": [
-              "20 mL",
-              "40 mL",
-              "10 mL",
-              "200 mL"
+              "20",
+              "40",
+              "10"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "$C_2 = 10^{11-14} = 10^{-3}$ mol·L⁻¹, donc $V_2 = \\frac{2 \\times 10^{-3} \\times 20}{10^{-3}} = 40$ mL. On ajoute $V_e = 40 - 20 = 20$ mL d'eau. 40 mL est le volume final, pas le volume d'eau ajouté."
+            "explanation": "Il faut passer à 10⁻³ mol/L, donc doubler le volume : 40 mL au total."
           }
         },
         {
@@ -1856,16 +1813,15 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
           },
           "exercise": {
             "id": "terminale_c_chimie_l07_acide_fort_base_forte_p06_q3",
-            "type": "mcq",
-            "prompt": "On mélange un volume $V_1$ d'un acide fort de concentration $C_1$ et un volume $V_2$ d'un autre acide fort de concentration $C_2$. Quelle expression donne [H₃O⁺] dans le mélange ?",
+            "type": "fill_words",
+            "prompt": "Pour un mélange de deux acides forts : [H₃O⁺] = (C₁V₁ + C₂V₂) / (___).",
             "options": [
-              "[H₃O⁺] = $C_1 + C_2$",
-              "[H₃O⁺] = $\\frac{C_1 + C_2}{2}$",
-              "[H₃O⁺] = $\\frac{C_1V_1 + C_2V_2}{V_1 + V_2}$",
-              "[H₃O⁺] = $\\frac{C_1V_1 + C_2V_2}{V_1}$"
+              "V₁ + V₂",
+              "V₁",
+              "2"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "On additionne les quantités de matière $C_1V_1 + C_2V_2$, puis on divise par le volume total $V_1 + V_2$. Additionner les concentrations ou en faire la moyenne simple ne tient pas compte des volumes."
+            "correctAnswerIndex": 0,
+            "explanation": "On divise la quantité totale d’ions H₃O⁺ par le volume total."
           }
         },
         {
@@ -1996,42 +1952,38 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_chimie_l07_acide_fort_base_forte_p06_q1",
-          "type": "mcq",
-          "prompt": "On dilue 10 fois une solution d'acide chlorhydrique de pH = 2, à 25 °C. Quel est le pH de la solution obtenue ?",
+          "type": "true_false",
+          "prompt": "Si on dilue 10 fois une solution d’acide chlorhydrique de pH 2, son pH devient 1.",
           "options": [
-            "pH = 20",
-            "pH = 3",
-            "pH = 1",
-            "pH = 2,1"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Avant : $C_1 = 10^{-2}$ mol·L⁻¹. Après une dilution par 10 : $C_2 = 10^{-3}$ mol·L⁻¹, donc $pH = -\\log(10^{-3}) = 3$. La solution est moins acide : son pH augmente, mais il ne se multiplie pas par 10."
+          "explanation": "Faux : la concentration est divisée par 10, donc le pH augmente d’une unité : pH = 3."
         },
         {
           "id": "terminale_c_chimie_l07_acide_fort_base_forte_p06_q2",
-          "type": "mcq",
-          "prompt": "On veut obtenir une solution de pH = 11 à partir de $V_1 = 20$ mL de potasse KOH à $2 \\times 10^{-3}$ mol·L⁻¹. Quel volume d'eau faut-il ajouter ?",
+          "type": "fill_words",
+          "prompt": "Pour obtenir un pH de 11 à partir de 20 mL de potasse à 2 × 10⁻³ mol/L, on ajoute ___ mL d’eau.",
           "options": [
-            "20 mL",
-            "40 mL",
-            "10 mL",
-            "200 mL"
+            "20",
+            "40",
+            "10"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "$C_2 = 10^{11-14} = 10^{-3}$ mol·L⁻¹, donc $V_2 = \\frac{2 \\times 10^{-3} \\times 20}{10^{-3}} = 40$ mL. On ajoute $V_e = 40 - 20 = 20$ mL d'eau. 40 mL est le volume final, pas le volume d'eau ajouté."
+          "explanation": "Il faut passer à 10⁻³ mol/L, donc doubler le volume : 40 mL au total."
         },
         {
           "id": "terminale_c_chimie_l07_acide_fort_base_forte_p06_q3",
-          "type": "mcq",
-          "prompt": "On mélange un volume $V_1$ d'un acide fort de concentration $C_1$ et un volume $V_2$ d'un autre acide fort de concentration $C_2$. Quelle expression donne [H₃O⁺] dans le mélange ?",
+          "type": "fill_words",
+          "prompt": "Pour un mélange de deux acides forts : [H₃O⁺] = (C₁V₁ + C₂V₂) / (___).",
           "options": [
-            "[H₃O⁺] = $C_1 + C_2$",
-            "[H₃O⁺] = $\\frac{C_1 + C_2}{2}$",
-            "[H₃O⁺] = $\\frac{C_1V_1 + C_2V_2}{V_1 + V_2}$",
-            "[H₃O⁺] = $\\frac{C_1V_1 + C_2V_2}{V_1}$"
+            "V₁ + V₂",
+            "V₁",
+            "2"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "On additionne les quantités de matière $C_1V_1 + C_2V_2$, puis on divise par le volume total $V_1 + V_2$. Additionner les concentrations ou en faire la moyenne simple ne tient pas compte des volumes."
+          "correctAnswerIndex": 0,
+          "explanation": "On divise la quantité totale d’ions H₃O⁺ par le volume total."
         },
         {
           "id": "terminale_c_chimie_l07_acide_fort_base_forte_p06_q4",
@@ -2163,16 +2115,15 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
           "konanTip": "Avant tout calcul, mets v et V_m dans la même unité.",
           "exercise": {
             "id": "terminale_c_chimie_l07_acide_fort_base_forte_p07_q1",
-            "type": "mcq",
-            "prompt": "On dissout 0,6 mL de HBr gazeux ($V_m = 24$ L·mol⁻¹). Quelle est la quantité de matière de HBr ?",
+            "type": "fill_words",
+            "prompt": "0,6 mL de HBr gazeux (volume molaire 24 L/mol) représentent ___ mol.",
             "options": [
-              "$2,5 \\times 10^{-2}$ mol",
-              "14,4 mol",
-              "$2,5 \\times 10^{-5}$ mol",
-              "$4 \\times 10^{-4}$ mol"
+              "2,5 × 10⁻⁵",
+              "2,5 × 10⁻²",
+              "14,4"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "$n = v/V_m = 0,6 \\times 10^{-3}/24 = 2,5 \\times 10^{-5}$ mol. Avec v laissé en mL, on trouverait $2,5 \\times 10^{-2}$ mol, mille fois trop."
+            "correctAnswerIndex": 0,
+            "explanation": "n = 0,6 × 10⁻³ / 24 = 2,5 × 10⁻⁵ mol."
           }
         },
         {
@@ -2185,16 +2136,15 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
           "konanTip": "Liste tous les liquides versés, et seulement eux.",
           "exercise": {
             "id": "terminale_c_chimie_l07_acide_fort_base_forte_p07_q2",
-            "type": "mcq",
-            "prompt": "S₁ contient 50 mL de HCl, 75 mL de HNO₃, 0,6 mL de HBr gazeux et 75 mL d'eau. Quel est le volume de S₁ ?",
+            "type": "fill_words",
+            "prompt": "Une solution contient 50 mL de HCl, 75 mL de HNO₃, 0,6 mL de HBr gazeux dissous et 75 mL d’eau : son volume est de ___ mL.",
             "options": [
-              "200 mL",
-              "200,6 mL",
-              "125 mL",
-              "275 mL"
+              "200",
+              "200,6",
+              "275"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le gaz dissous n'ajoute pas de volume : V = 50 + 75 + 75 = 200 mL. Oublier l'eau donne 125 mL, compter le gaz donne 200,6 mL."
+            "explanation": "Le gaz dissous ne compte pas dans le volume : 50 + 75 + 75 = 200 mL."
           }
         },
         {
@@ -2325,16 +2275,14 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
           "konanTip": "Pour diluer, on verse toujours l'acide dans l'eau, jamais l'inverse.",
           "exercise": {
             "id": "terminale_c_chimie_l07_acide_fort_base_forte_p07_q8",
-            "type": "mcq",
-            "prompt": "Quelle précaution est indispensable pour manipuler de l'acide chlorhydrique concentré ?",
+            "type": "true_false",
+            "prompt": "Pour manipuler de l’acide chlorhydrique concentré, il faut porter des gants et des lunettes.",
             "options": [
-              "Le sentir pour l'identifier",
-              "Porter des gants et des lunettes",
-              "Le chauffer avant de l'utiliser",
-              "Verser l'eau dans l'acide concentré"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Un acide fort est corrosif et sa réaction avec une base forte est exothermique, avec un risque de projections. Gants et lunettes protègent la peau et les yeux."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : il est corrosif pour la peau et les yeux."
           }
         },
         {
@@ -2373,29 +2321,27 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_chimie_l07_acide_fort_base_forte_p07_q1",
-          "type": "mcq",
-          "prompt": "On dissout 0,6 mL de HBr gazeux ($V_m = 24$ L·mol⁻¹). Quelle est la quantité de matière de HBr ?",
+          "type": "fill_words",
+          "prompt": "0,6 mL de HBr gazeux (volume molaire 24 L/mol) représentent ___ mol.",
           "options": [
-            "$2,5 \\times 10^{-2}$ mol",
-            "14,4 mol",
-            "$2,5 \\times 10^{-5}$ mol",
-            "$4 \\times 10^{-4}$ mol"
+            "2,5 × 10⁻⁵",
+            "2,5 × 10⁻²",
+            "14,4"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "$n = v/V_m = 0,6 \\times 10^{-3}/24 = 2,5 \\times 10^{-5}$ mol. Avec v laissé en mL, on trouverait $2,5 \\times 10^{-2}$ mol, mille fois trop."
+          "correctAnswerIndex": 0,
+          "explanation": "n = 0,6 × 10⁻³ / 24 = 2,5 × 10⁻⁵ mol."
         },
         {
           "id": "terminale_c_chimie_l07_acide_fort_base_forte_p07_q2",
-          "type": "mcq",
-          "prompt": "S₁ contient 50 mL de HCl, 75 mL de HNO₃, 0,6 mL de HBr gazeux et 75 mL d'eau. Quel est le volume de S₁ ?",
+          "type": "fill_words",
+          "prompt": "Une solution contient 50 mL de HCl, 75 mL de HNO₃, 0,6 mL de HBr gazeux dissous et 75 mL d’eau : son volume est de ___ mL.",
           "options": [
-            "200 mL",
-            "200,6 mL",
-            "125 mL",
-            "275 mL"
+            "200",
+            "200,6",
+            "275"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le gaz dissous n'ajoute pas de volume : V = 50 + 75 + 75 = 200 mL. Oublier l'eau donne 125 mL, compter le gaz donne 200,6 mL."
+          "explanation": "Le gaz dissous ne compte pas dans le volume : 50 + 75 + 75 = 200 mL."
         },
         {
           "id": "terminale_c_chimie_l07_acide_fort_base_forte_p07_q3",
@@ -2464,16 +2410,14 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l07_acide_fort_base_forte_p07_q8",
-          "type": "mcq",
-          "prompt": "Quelle précaution est indispensable pour manipuler de l'acide chlorhydrique concentré ?",
+          "type": "true_false",
+          "prompt": "Pour manipuler de l’acide chlorhydrique concentré, il faut porter des gants et des lunettes.",
           "options": [
-            "Le sentir pour l'identifier",
-            "Porter des gants et des lunettes",
-            "Le chauffer avant de l'utiliser",
-            "Verser l'eau dans l'acide concentré"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Un acide fort est corrosif et sa réaction avec une base forte est exothermique, avec un risque de projections. Gants et lunettes protègent la peau et les yeux."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : il est corrosif pour la peau et les yeux."
         },
         {
           "id": "terminale_c_chimie_l07_acide_fort_base_forte_p07_relier",

@@ -48,16 +48,14 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
           "paragraphText": "À la fermeture de K, la lampe L1, en série avec la résistance, s'allume instantanément.\nLa lampe L2, en série avec la bobine, s'allume progressivement : le courant dans sa branche met un certain temps à s'établir.",
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p01_q1",
-            "type": "mcq",
-            "prompt": "À la fermeture de l'interrupteur, la lampe en série avec la bobine s'allume :",
+            "type": "true_false",
+            "prompt": "À la fermeture de l’interrupteur, la lampe en série avec la bobine s’allume progressivement, après celle en série avec la résistance.",
             "options": [
-              "Progressivement, alors que celle en série avec la résistance s'allume instantanément",
-              "Instantanément, avant l'autre",
-              "Jamais",
-              "En clignotant"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "À la fermeture, la bobine s'oppose à l'établissement du courant : la lampe en série avec elle s'allume progressivement, l'autre instantanément."
+            "explanation": "Vrai : la bobine s’oppose à l’installation du courant."
           }
         },
         {
@@ -111,16 +109,15 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
           "paragraphText": "Le régime au cours duquel l'intensité varie (croît ou décroît) est appelé régime transitoire.\nLe régime où i est devenu constant, égal à Imax, est appelé régime permanent : l'auto-induction n'y joue plus aucun rôle.",
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p01_q4",
-            "type": "mcq",
-            "prompt": "Le régime au cours duquel l'intensité du courant varie est appelé :",
+            "type": "fill_words",
+            "prompt": "Le régime pendant lequel l’intensité du courant varie est appelé régime ___.",
             "options": [
-              "Régime permanent",
-              "Régime continu",
-              "Régime établi",
-              "Régime transitoire"
+              "transitoire",
+              "permanent",
+              "continu"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Pendant le régime transitoire, l'intensité varie ; en régime permanent, i = Imax est constant."
+            "correctAnswerIndex": 0,
+            "explanation": "Une fois le courant constant, on est en régime permanent."
           }
         },
         {
@@ -153,16 +150,15 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
           "paragraphText": "Piège : l'auto-induction n'est pas due à un champ extérieur, comme l'induction classique.\nElle résulte de la variation du flux magnétique à travers la bobine, flux créé par la bobine elle-même.",
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p01_q6",
-            "type": "mcq",
-            "prompt": "L'auto-induction dans une bobine résulte :",
+            "type": "fill_words",
+            "prompt": "L’auto-induction est due à la variation du flux ___ créé par la bobine à travers elle-même.",
             "options": [
-              "D'un aimant extérieur mobile",
-              "De la variation du flux magnétique créé par la bobine à travers elle-même",
-              "Du champ magnétique terrestre",
-              "De la chaleur du conducteur"
+              "magnétique",
+              "lumineux",
+              "thermique"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le flux qui varie est le flux propre : il est créé par le courant de la bobine elle-même, pas par un aimant extérieur."
+            "correctAnswerIndex": 0,
+            "explanation": "Aucun aimant extérieur n’est nécessaire."
           }
         },
         {
@@ -201,16 +197,14 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_physique_l10_auto_induction_p01_q1",
-          "type": "mcq",
-          "prompt": "À la fermeture de l'interrupteur, la lampe en série avec la bobine s'allume :",
+          "type": "true_false",
+          "prompt": "À la fermeture de l’interrupteur, la lampe en série avec la bobine s’allume progressivement, après celle en série avec la résistance.",
           "options": [
-            "Progressivement, alors que celle en série avec la résistance s'allume instantanément",
-            "Instantanément, avant l'autre",
-            "Jamais",
-            "En clignotant"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "À la fermeture, la bobine s'oppose à l'établissement du courant : la lampe en série avec elle s'allume progressivement, l'autre instantanément."
+          "explanation": "Vrai : la bobine s’oppose à l’installation du courant."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p01_q2",
@@ -240,16 +234,15 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p01_q4",
-          "type": "mcq",
-          "prompt": "Le régime au cours duquel l'intensité du courant varie est appelé :",
+          "type": "fill_words",
+          "prompt": "Le régime pendant lequel l’intensité du courant varie est appelé régime ___.",
           "options": [
-            "Régime permanent",
-            "Régime continu",
-            "Régime établi",
-            "Régime transitoire"
+            "transitoire",
+            "permanent",
+            "continu"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Pendant le régime transitoire, l'intensité varie ; en régime permanent, i = Imax est constant."
+          "correctAnswerIndex": 0,
+          "explanation": "Une fois le courant constant, on est en régime permanent."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p01_q5",
@@ -266,16 +259,15 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p01_q6",
-          "type": "mcq",
-          "prompt": "L'auto-induction dans une bobine résulte :",
+          "type": "fill_words",
+          "prompt": "L’auto-induction est due à la variation du flux ___ créé par la bobine à travers elle-même.",
           "options": [
-            "D'un aimant extérieur mobile",
-            "De la variation du flux magnétique créé par la bobine à travers elle-même",
-            "Du champ magnétique terrestre",
-            "De la chaleur du conducteur"
+            "magnétique",
+            "lumineux",
+            "thermique"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le flux qui varie est le flux propre : il est créé par le courant de la bobine elle-même, pas par un aimant extérieur."
+          "correctAnswerIndex": 0,
+          "explanation": "Aucun aimant extérieur n’est nécessaire."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p01_relier",
@@ -384,16 +376,15 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
           "paragraphText": "• Inductance : quotient du flux propre par l'intensité du courant qui traverse la bobine, L = Φp/I.\nElle s'exprime en henrys (H) et ne dépend que de la géométrie de la bobine (et de son noyau éventuel).",
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p02_q3",
-            "type": "mcq",
-            "prompt": "L'inductance d'une bobine est définie par :",
+            "type": "fill_words",
+            "prompt": "L’inductance d’une bobine, L = Φp / I, s’exprime en ___.",
             "options": [
-              "L = Φp × I",
-              "L = I/Φp",
-              "L = Φp/I, exprimée en henrys",
-              "L = Φp − I"
+              "henrys",
+              "webers",
+              "teslas"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L est le coefficient de proportionnalité entre le flux propre et l'intensité : L = Φp/I, en henrys."
+            "correctAnswerIndex": 0,
+            "explanation": "Le flux s’exprime en webers et le champ en teslas."
           }
         },
         {
@@ -405,16 +396,15 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
           "paragraphText": "En combinant Φp = μ₀·(N²/ℓ)·S·I et L = Φp/I, on obtient l'inductance du solénoïde.\nElle croît avec le carré du nombre de spires et avec la section, et diminue quand la bobine s'allonge.",
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p02_q4",
-            "type": "mcq",
-            "prompt": "L'inductance d'un solénoïde de N spires, de longueur ℓ et de section S vaut :",
+            "type": "fill_words",
+            "prompt": "Un solénoïde de N spires, de longueur ℓ et de section S a pour inductance L = μ₀ × ___ × S / ℓ.",
             "options": [
-              "$L = \\mu_0 N S/\\ell$",
-              "$L = \\mu_0 N^2 S/\\ell$",
-              "$L = \\mu_0 N^2 \\ell/S$",
-              "$L = N^2 S/(\\mu_0 \\ell)$"
+              "N²",
+              "N",
+              "√N"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le N² vient du double rôle des spires : elles créent le champ (B proportionnel à N) et elles sont traversées par le flux (Φp proportionnel à N)."
+            "correctAnswerIndex": 0,
+            "explanation": "Le champ est proportionnel à N, et le flux traverse N spires."
           }
         },
         {
@@ -447,16 +437,14 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
           "paragraphText": "Piège : doubler le courant double le flux propre, mais leur rapport L reste inchangé.\nL'inductance est une propriété de la bobine (spires, longueur, section), pas du régime de fonctionnement.",
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p02_q6",
-            "type": "mcq",
-            "prompt": "Si le courant dans une bobine double, son inductance :",
+            "type": "true_false",
+            "prompt": "Si le courant qui traverse une bobine double, son inductance double aussi.",
             "options": [
-              "Double",
-              "Est divisée par deux",
-              "Ne change pas : Φp double aussi, et L = Φp/I reste constant",
-              "Devient nulle"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L = Φp/I ne dépend que de la géométrie de la bobine : si I double, Φp double aussi et le rapport ne change pas."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : Φp double aussi, donc L = Φp / I ne change pas."
           }
         },
         {
@@ -521,29 +509,27 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p02_q3",
-          "type": "mcq",
-          "prompt": "L'inductance d'une bobine est définie par :",
+          "type": "fill_words",
+          "prompt": "L’inductance d’une bobine, L = Φp / I, s’exprime en ___.",
           "options": [
-            "L = Φp × I",
-            "L = I/Φp",
-            "L = Φp/I, exprimée en henrys",
-            "L = Φp − I"
+            "henrys",
+            "webers",
+            "teslas"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L est le coefficient de proportionnalité entre le flux propre et l'intensité : L = Φp/I, en henrys."
+          "correctAnswerIndex": 0,
+          "explanation": "Le flux s’exprime en webers et le champ en teslas."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p02_q4",
-          "type": "mcq",
-          "prompt": "L'inductance d'un solénoïde de N spires, de longueur ℓ et de section S vaut :",
+          "type": "fill_words",
+          "prompt": "Un solénoïde de N spires, de longueur ℓ et de section S a pour inductance L = μ₀ × ___ × S / ℓ.",
           "options": [
-            "$L = \\mu_0 N S/\\ell$",
-            "$L = \\mu_0 N^2 S/\\ell$",
-            "$L = \\mu_0 N^2 \\ell/S$",
-            "$L = N^2 S/(\\mu_0 \\ell)$"
+            "N²",
+            "N",
+            "√N"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le N² vient du double rôle des spires : elles créent le champ (B proportionnel à N) et elles sont traversées par le flux (Φp proportionnel à N)."
+          "correctAnswerIndex": 0,
+          "explanation": "Le champ est proportionnel à N, et le flux traverse N spires."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p02_q5",
@@ -560,16 +546,14 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p02_q6",
-          "type": "mcq",
-          "prompt": "Si le courant dans une bobine double, son inductance :",
+          "type": "true_false",
+          "prompt": "Si le courant qui traverse une bobine double, son inductance double aussi.",
           "options": [
-            "Double",
-            "Est divisée par deux",
-            "Ne change pas : Φp double aussi, et L = Φp/I reste constant",
-            "Devient nulle"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L = Φp/I ne dépend que de la géométrie de la bobine : si I double, Φp double aussi et le rapport ne change pas."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : Φp double aussi, donc L = Φp / I ne change pas."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p02_relier",
@@ -673,16 +657,14 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
           "paragraphText": "Piège : une bobine parcourue par un courant constant, même intense, ne présente aucune f.é.m. d'auto-induction.\nSeule la variation compte : sur les paliers des graphes i(t), e s'annule systématiquement.",
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p03_q3",
-            "type": "mcq",
-            "prompt": "Une bobine traversée par un courant constant de 10 A a une f.é.m. d'auto-induction :",
+            "type": "true_false",
+            "prompt": "Une bobine parcourue par un courant constant de 10 A a une f.é.m. d’auto-induction nulle.",
             "options": [
-              "Très grande",
-              "Égale à 10 V",
-              "Nulle, car di/dt = 0",
-              "Égale à L × 10"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Courant constant : di/dt = 0, donc e = −L × 0 = 0, quelle que soit l'intensité."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : di/dt = 0, donc e = −L·di/dt = 0."
           }
         },
         {
@@ -694,16 +676,15 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
           "paragraphText": "Pour L = 12 mH : la croissance à 4 A/s donne e = −48 mV ; le palier donne 0.\nLa décroissance à −6 A/s donne e = +72 mV : remarquez que la valeur absolue est plus grande car la pente est plus forte.",
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p03_q4",
-            "type": "mcq",
-            "prompt": "Une bobine de 12 mH, de résistance négligeable, est parcourue par un courant qui décroît à −6 A/s. La f.é.m. d'auto-induction vaut :",
+            "type": "fill_words",
+            "prompt": "Une bobine de 12 mH est parcourue par un courant qui décroît à −6 A/s : sa f.é.m. d’auto-induction vaut ___.",
             "options": [
-              "−48 mV",
+              "+72 mV",
               "−72 mV",
-              "0 V",
-              "+72 mV"
+              "−48 mV"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "e = −L·(di/dt) = −0,012 × (−6) = +0,072 V = +72 mV : di/dt négatif donne un e positif."
+            "correctAnswerIndex": 0,
+            "explanation": "e = −L·di/dt = −0,012 × (−6) = +0,072 V."
           }
         },
         {
@@ -736,16 +717,15 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
           "paragraphText": "La f.é.m. est proportionnelle à la pente di/dt : une rupture brusque du courant la rend très grande.\nC'est l'origine de l'étincelle de rupture qu'on observe en débranchant un appareil à bobines.",
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p03_q6",
-            "type": "mcq",
-            "prompt": "La f.é.m. d'auto-induction est d'autant plus grande que :",
+            "type": "fill_words",
+            "prompt": "La f.é.m. d’auto-induction est d’autant plus grande que la variation du courant est ___.",
             "options": [
-              "Le courant est intense et constant",
-              "La variation du courant est rapide (forte pente di/dt)",
-              "La résistance est faible",
-              "Le circuit est ouvert depuis longtemps"
+              "rapide",
+              "lente",
+              "nulle"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "e = −L·di/dt : seule la rapidité de la variation compte, pas la valeur du courant."
+            "correctAnswerIndex": 0,
+            "explanation": "Elle est proportionnelle à la pente di/dt."
           }
         },
         {
@@ -810,29 +790,26 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p03_q3",
-          "type": "mcq",
-          "prompt": "Une bobine traversée par un courant constant de 10 A a une f.é.m. d'auto-induction :",
+          "type": "true_false",
+          "prompt": "Une bobine parcourue par un courant constant de 10 A a une f.é.m. d’auto-induction nulle.",
           "options": [
-            "Très grande",
-            "Égale à 10 V",
-            "Nulle, car di/dt = 0",
-            "Égale à L × 10"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Courant constant : di/dt = 0, donc e = −L × 0 = 0, quelle que soit l'intensité."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : di/dt = 0, donc e = −L·di/dt = 0."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p03_q4",
-          "type": "mcq",
-          "prompt": "Une bobine de 12 mH, de résistance négligeable, est parcourue par un courant qui décroît à −6 A/s. La f.é.m. d'auto-induction vaut :",
+          "type": "fill_words",
+          "prompt": "Une bobine de 12 mH est parcourue par un courant qui décroît à −6 A/s : sa f.é.m. d’auto-induction vaut ___.",
           "options": [
-            "−48 mV",
+            "+72 mV",
             "−72 mV",
-            "0 V",
-            "+72 mV"
+            "−48 mV"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "e = −L·(di/dt) = −0,012 × (−6) = +0,072 V = +72 mV : di/dt négatif donne un e positif."
+          "correctAnswerIndex": 0,
+          "explanation": "e = −L·di/dt = −0,012 × (−6) = +0,072 V."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p03_q5",
@@ -849,16 +826,15 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p03_q6",
-          "type": "mcq",
-          "prompt": "La f.é.m. d'auto-induction est d'autant plus grande que :",
+          "type": "fill_words",
+          "prompt": "La f.é.m. d’auto-induction est d’autant plus grande que la variation du courant est ___.",
           "options": [
-            "Le courant est intense et constant",
-            "La variation du courant est rapide (forte pente di/dt)",
-            "La résistance est faible",
-            "Le circuit est ouvert depuis longtemps"
+            "rapide",
+            "lente",
+            "nulle"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "e = −L·di/dt : seule la rapidité de la variation compte, pas la valeur du courant."
+          "correctAnswerIndex": 0,
+          "explanation": "Elle est proportionnelle à la pente di/dt."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p03_relier",
@@ -941,16 +917,15 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
           "paragraphText": "Si la résistance interne est nulle ou négligeable, la bobine est une inductance pure.\nOn a alors uAB = −e, c'est-à-dire uAB = L·(di/dt).",
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p04_q2",
-            "type": "mcq",
-            "prompt": "Pour une bobine de résistance négligeable, la tension à ses bornes vaut :",
+            "type": "fill_words",
+            "prompt": "Pour une bobine de résistance négligeable, la tension à ses bornes vaut u = L × ___.",
             "options": [
-              "u = 0",
-              "u = L·di/dt, c'est-à-dire −e",
-              "u = r·i",
-              "u = L·i"
+              "di/dt",
+              "i",
+              "i²"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Avec r = 0, il ne reste que le terme d'auto-induction : u = L·di/dt = −e."
+            "correctAnswerIndex": 0,
+            "explanation": "Le terme r·i disparaît : u = L·di/dt = −e."
           }
         },
         {
@@ -962,16 +937,14 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
           "paragraphText": "En régime continu ou permanent, l'intensité est constante : le terme L·di/dt est nul.\nLa bobine se comporte alors comme une résistance pure : UAB = r·I.",
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p04_q3",
-            "type": "mcq",
-            "prompt": "En régime permanent (courant constant), une bobine réelle se comporte comme :",
+            "type": "true_false",
+            "prompt": "En régime permanent, une bobine réelle se comporte comme un circuit ouvert.",
             "options": [
-              "Un circuit ouvert",
-              "Un générateur",
-              "Une résistance pure : UAB = r·I",
-              "Un court-circuit dans tous les cas"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "En régime permanent, di/dt = 0 : il reste u = r·I, la bobine se comporte comme une résistance pure. Si de plus r = 0, elle devient un court-circuit."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle se comporte comme une résistance pure, avec U = r·I."
           }
         },
         {
@@ -983,16 +956,15 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
           "paragraphText": "Pour une bobine d'inductance L = 0,5 H et de résistance r = 8 Ω parcourue par i = 5 − 2,5t, la tension u = r·i + L·di/dt vaut u = 38,75 − 20t.\nÀ la date t = 1 s, elle vaut donc u = 18,75 V.",
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p04_q4",
-            "type": "mcq",
-            "prompt": "La tension aux bornes d'une bobine (L = 0,5 H ; r = 8 Ω) parcourue par i = 5 − 2,5t, à t = 1 s, vaut :",
+            "type": "fill_words",
+            "prompt": "Une bobine (L = 0,5 H ; r = 8 Ω) est parcourue par i = 5 − 2,5t. À t = 1 s, la tension à ses bornes vaut ___.",
             "options": [
+              "18,75 V",
               "38,75 V",
-              "20 V",
-              "2,5 V",
-              "18,75 V"
+              "20 V"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "u = 8(5 − 2,5t) + 0,5 × (−2,5) = 38,75 − 20t ; à t = 1 s, u = 18,75 V."
+            "correctAnswerIndex": 0,
+            "explanation": "u = r·i + L·di/dt = 8 × 2,5 + 0,5 × (−2,5) = 18,75 V."
           }
         },
         {
@@ -1086,42 +1058,38 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p04_q2",
-          "type": "mcq",
-          "prompt": "Pour une bobine de résistance négligeable, la tension à ses bornes vaut :",
+          "type": "fill_words",
+          "prompt": "Pour une bobine de résistance négligeable, la tension à ses bornes vaut u = L × ___.",
           "options": [
-            "u = 0",
-            "u = L·di/dt, c'est-à-dire −e",
-            "u = r·i",
-            "u = L·i"
+            "di/dt",
+            "i",
+            "i²"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Avec r = 0, il ne reste que le terme d'auto-induction : u = L·di/dt = −e."
+          "correctAnswerIndex": 0,
+          "explanation": "Le terme r·i disparaît : u = L·di/dt = −e."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p04_q3",
-          "type": "mcq",
-          "prompt": "En régime permanent (courant constant), une bobine réelle se comporte comme :",
+          "type": "true_false",
+          "prompt": "En régime permanent, une bobine réelle se comporte comme un circuit ouvert.",
           "options": [
-            "Un circuit ouvert",
-            "Un générateur",
-            "Une résistance pure : UAB = r·I",
-            "Un court-circuit dans tous les cas"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "En régime permanent, di/dt = 0 : il reste u = r·I, la bobine se comporte comme une résistance pure. Si de plus r = 0, elle devient un court-circuit."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle se comporte comme une résistance pure, avec U = r·I."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p04_q4",
-          "type": "mcq",
-          "prompt": "La tension aux bornes d'une bobine (L = 0,5 H ; r = 8 Ω) parcourue par i = 5 − 2,5t, à t = 1 s, vaut :",
+          "type": "fill_words",
+          "prompt": "Une bobine (L = 0,5 H ; r = 8 Ω) est parcourue par i = 5 − 2,5t. À t = 1 s, la tension à ses bornes vaut ___.",
           "options": [
+            "18,75 V",
             "38,75 V",
-            "20 V",
-            "2,5 V",
-            "18,75 V"
+            "20 V"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "u = 8(5 − 2,5t) + 0,5 × (−2,5) = 38,75 − 20t ; à t = 1 s, u = 18,75 V."
+          "correctAnswerIndex": 0,
+          "explanation": "u = r·i + L·di/dt = 8 × 2,5 + 0,5 × (−2,5) = 18,75 V."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p04_q5",
@@ -1256,16 +1224,15 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
           "paragraphText": "L'énergie varie comme le carré de l'intensité.\nSi le courant est multiplié par 2, l'énergie stockée est multipliée par 4 ; par 3, elle est multipliée par 9.",
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p05_q3",
-            "type": "mcq",
-            "prompt": "Si l'intensité du courant dans une bobine double, son énergie emmagasinée est multipliée par :",
+            "type": "fill_words",
+            "prompt": "Si l’intensité du courant dans une bobine double, son énergie emmagasinée est multipliée par ___.",
             "options": [
-              "2",
-              "8",
               "4",
-              "Elle ne change pas"
+              "2",
+              "8"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "E = ½·L·i² : si i devient 2i, E devient ½·L·(2i)² = 4 × ½·L·i²."
+            "correctAnswerIndex": 0,
+            "explanation": "E = ½·L·i² : elle varie comme le carré de i."
           }
         },
         {
@@ -1277,15 +1244,14 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
           "paragraphText": "Pour une inductance de 1,5 H et un courant de 2 A, l'énergie stockée est déjà de quelques joules.\nOn calcule E = ½ × 1,5 × 2² = 3 J : c'est l'énergie que la bobine restituera si le courant s'annule.",
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p05_q4",
-            "type": "mcq",
-            "prompt": "L'énergie emmagasinée dans une bobine d'inductance L = 1,5 H parcourue par un courant I = 2 A vaut :",
+            "type": "fill_words",
+            "prompt": "Une bobine d’inductance 1,5 H parcourue par un courant de 2 A emmagasine une énergie de ___ J.",
             "options": [
-              "1,5 J",
-              "6 J",
-              "0,75 J",
-              "3 J"
+              "3",
+              "6",
+              "1,5"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "E = ½ × 1,5 × 2² = 3 J."
           }
         },
@@ -1319,16 +1285,14 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
           "paragraphText": "Piège : l'énergie magnétique n'est pas perdue ; elle est stockée tant que le courant circule.\nQuand le courant s'annule, la bobine la restitue au circuit — d'où les étincelles possibles à l'ouverture si la restitution est brutale.",
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p05_q6",
-            "type": "mcq",
-            "prompt": "Lorsque le courant s'annule dans une bobine, son énergie emmagasinée :",
+            "type": "true_false",
+            "prompt": "Quand le courant s’annule dans une bobine, l’énergie qu’elle avait emmagasinée est restituée au circuit.",
             "options": [
-              "Disparaît sans effet",
-              "Est restituée au circuit (elle peut produire une étincelle à la rupture)",
-              "Se transforme en masse",
-              "Reste stockée indéfiniment"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'énergie stockée est rendue au circuit quand le courant s'annule : c'est elle qui entretient brièvement le courant après l'ouverture et peut produire une étincelle de rupture."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : elle peut même produire une étincelle à la rupture."
           }
         },
         {
@@ -1393,28 +1357,26 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p05_q3",
-          "type": "mcq",
-          "prompt": "Si l'intensité du courant dans une bobine double, son énergie emmagasinée est multipliée par :",
+          "type": "fill_words",
+          "prompt": "Si l’intensité du courant dans une bobine double, son énergie emmagasinée est multipliée par ___.",
           "options": [
-            "2",
-            "8",
             "4",
-            "Elle ne change pas"
+            "2",
+            "8"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "E = ½·L·i² : si i devient 2i, E devient ½·L·(2i)² = 4 × ½·L·i²."
+          "correctAnswerIndex": 0,
+          "explanation": "E = ½·L·i² : elle varie comme le carré de i."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p05_q4",
-          "type": "mcq",
-          "prompt": "L'énergie emmagasinée dans une bobine d'inductance L = 1,5 H parcourue par un courant I = 2 A vaut :",
+          "type": "fill_words",
+          "prompt": "Une bobine d’inductance 1,5 H parcourue par un courant de 2 A emmagasine une énergie de ___ J.",
           "options": [
-            "1,5 J",
-            "6 J",
-            "0,75 J",
-            "3 J"
+            "3",
+            "6",
+            "1,5"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "E = ½ × 1,5 × 2² = 3 J."
         },
         {
@@ -1432,16 +1394,14 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p05_q6",
-          "type": "mcq",
-          "prompt": "Lorsque le courant s'annule dans une bobine, son énergie emmagasinée :",
+          "type": "true_false",
+          "prompt": "Quand le courant s’annule dans une bobine, l’énergie qu’elle avait emmagasinée est restituée au circuit.",
           "options": [
-            "Disparaît sans effet",
-            "Est restituée au circuit (elle peut produire une étincelle à la rupture)",
-            "Se transforme en masse",
-            "Reste stockée indéfiniment"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'énergie stockée est rendue au circuit quand le courant s'annule : c'est elle qui entretient brièvement le courant après l'ouverture et peut produire une étincelle de rupture."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : elle peut même produire une étincelle à la rupture."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p05_relier",
@@ -1508,13 +1468,12 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
           "paragraphText": "Exemple : une bobine sans noyau a une inductance de 5 mH.\nParcourue par 0,2 A, son flux propre vaut Φp = L·i = 10⁻³ Wb.",
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p06_q1",
-            "type": "mcq",
-            "prompt": "Le flux propre d'une bobine d'inductance L = 5 mH parcourue par i = 0,2 A vaut :",
+            "type": "fill_words",
+            "prompt": "Une bobine d’inductance 5 mH parcourue par un courant de 0,2 A a un flux propre de ___ Wb.",
             "options": [
-              "10⁻³ Wb",
-              "1 Wb",
-              "25 × 10⁻³ Wb",
-              "0,2 Wb"
+              "10⁻³",
+              "1",
+              "0,2"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Φp = L·i = 5 × 10⁻³ × 0,2 = 10⁻³ Wb."
@@ -1550,16 +1509,15 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
           "paragraphText": "La résistance du solénoïde étant négligeable, uAC = L·di/dt : la tension suit la pente du courant.\nAvec L = 10⁻³ H : montée à 50 A/s ⇒ u = 0,05 V ; descente à −200 A/s ⇒ u = −0,2 V.",
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p06_q3",
-            "type": "mcq",
-            "prompt": "Une bobine d'inductance L = 10⁻³ H, de résistance négligeable, est parcourue par un courant qui décroît rapidement à −200 A/s. La tension à ses bornes vaut :",
+            "type": "fill_words",
+            "prompt": "Une bobine de 10⁻³ H, de résistance négligeable, est parcourue par un courant qui décroît à −200 A/s : u = ___.",
             "options": [
-              "+0,05 V",
-              "0 V",
               "−0,2 V",
-              "+0,2 V"
+              "+0,2 V",
+              "0 V"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "u = L·di/dt = 10⁻³ × (−200) = −0,2 V dans la correction ; +0,05 V correspond à la montée."
+            "correctAnswerIndex": 0,
+            "explanation": "u = L·di/dt = 10⁻³ × (−200) = −0,2 V."
           }
         },
         {
@@ -1571,16 +1529,14 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
           "paragraphText": "• Étincelle de rupture : forte étincelle qui apparaît lorsqu'on débranche brusquement des appareils comportant des moteurs, donc des bobines.\nElle provient de la très grande f.é.m. d'auto-induction créée par l'annulation rapide du courant.",
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p06_q4",
-            "type": "mcq",
-            "prompt": "L'étincelle de rupture observée en débranchant un appareil à moteur est due :",
+            "type": "true_false",
+            "prompt": "L’étincelle qui apparaît quand on débranche un appareil à moteur est due à un défaut de la prise.",
             "options": [
-              "Au champ magnétique terrestre",
-              "À un défaut de la prise",
-              "À la foudre",
-              "À la forte f.é.m. d'auto-induction des bobines lors de l'annulation brusque du courant"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "En débranchant brusquement l'appareil, le courant s'annule très vite : di/dt est énorme, donc la f.é.m. d'auto-induction des bobines aussi, ce qui crée l'étincelle."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle est due à la forte f.é.m. d’auto-induction des bobines lors de l’annulation brusque du courant."
           }
         },
         {
@@ -1661,13 +1617,12 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_physique_l10_auto_induction_p06_q1",
-          "type": "mcq",
-          "prompt": "Le flux propre d'une bobine d'inductance L = 5 mH parcourue par i = 0,2 A vaut :",
+          "type": "fill_words",
+          "prompt": "Une bobine d’inductance 5 mH parcourue par un courant de 0,2 A a un flux propre de ___ Wb.",
           "options": [
-            "10⁻³ Wb",
-            "1 Wb",
-            "25 × 10⁻³ Wb",
-            "0,2 Wb"
+            "10⁻³",
+            "1",
+            "0,2"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Φp = L·i = 5 × 10⁻³ × 0,2 = 10⁻³ Wb."
@@ -1687,29 +1642,26 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p06_q3",
-          "type": "mcq",
-          "prompt": "Une bobine d'inductance L = 10⁻³ H, de résistance négligeable, est parcourue par un courant qui décroît rapidement à −200 A/s. La tension à ses bornes vaut :",
+          "type": "fill_words",
+          "prompt": "Une bobine de 10⁻³ H, de résistance négligeable, est parcourue par un courant qui décroît à −200 A/s : u = ___.",
           "options": [
-            "+0,05 V",
-            "0 V",
             "−0,2 V",
-            "+0,2 V"
+            "+0,2 V",
+            "0 V"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "u = L·di/dt = 10⁻³ × (−200) = −0,2 V dans la correction ; +0,05 V correspond à la montée."
+          "correctAnswerIndex": 0,
+          "explanation": "u = L·di/dt = 10⁻³ × (−200) = −0,2 V."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p06_q4",
-          "type": "mcq",
-          "prompt": "L'étincelle de rupture observée en débranchant un appareil à moteur est due :",
+          "type": "true_false",
+          "prompt": "L’étincelle qui apparaît quand on débranche un appareil à moteur est due à un défaut de la prise.",
           "options": [
-            "Au champ magnétique terrestre",
-            "À un défaut de la prise",
-            "À la foudre",
-            "À la forte f.é.m. d'auto-induction des bobines lors de l'annulation brusque du courant"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "En débranchant brusquement l'appareil, le courant s'annule très vite : di/dt est énorme, donc la f.é.m. d'auto-induction des bobines aussi, ce qui crée l'étincelle."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle est due à la forte f.é.m. d’auto-induction des bobines lors de l’annulation brusque du courant."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p06_q5",

@@ -66,13 +66,13 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
           "paragraphText": "La Côte d'Ivoire a dans l'ensemble un relief plat.\nCe relief facilite la mise en culture et la circulation des produits.\nLe climat et les sols permettent des cultures variées du sud au nord.",
           "exercise": {
             "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p01_q2",
-            "type": "mcq",
-            "prompt": "Quel élément naturel facilite la pratique de l'agriculture en Côte d'Ivoire ?",
+            "type": "fill_words",
+            "prompt": "Le relief de la Côte d'Ivoire, dans l'ensemble ___, facilite la pratique de l'agriculture.",
             "options": [
-              "Un relief dans l'ensemble plat",
-              "De hautes montagnes sur tout le territoire",
-              "Un climat désertique",
-              "L'absence de cours d'eau"
+              "plat",
+              "montagneux",
+              "désertique",
+              "volcanique"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le relief plat facilite le travail de la terre. Le pays n'est ni montagneux ni désertique."
@@ -129,15 +129,15 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
           "paragraphText": "Des structures encadraient les planteurs par région :\n• CIDT au nord, SATMACI au centre, SODEPALM au sud.\nDepuis 1993, elles ont laissé la place à deux organes : l'ANADER et le PNASA.",
           "exercise": {
             "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p01_q5",
-            "type": "mcq",
-            "prompt": "Depuis 1993, quelle structure assure l'encadrement des agriculteurs ?",
+            "type": "fill_words",
+            "prompt": "Depuis 1993, l'encadrement des agriculteurs ivoiriens est assuré par l'___.",
             "options": [
-              "La SATMACI",
-              "L'ANADER",
-              "La CIDT",
-              "L'IRHO"
+              "ANADER",
+              "IRHO",
+              "IRCA",
+              "IRCC"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "L'ANADER (avec le PNASA) a remplacé la CIDT, la SATMACI et la SODEPALM en 1993. L'IRHO est un institut de recherche."
           }
         },
@@ -150,16 +150,14 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
           "paragraphText": "L'État a garanti les prix du café et du cacao, avec la création de la BCC.\nUn prix garanti rassure le planteur : il sait ce que sa récolte lui rapportera.\nCes moyens financiers, matériels et techniques visent de meilleures performances agricoles.",
           "exercise": {
             "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p01_q6",
-            "type": "mcq",
-            "prompt": "Pourquoi l'État garantit-il le prix du café et du cacao ?",
+            "type": "true_false",
+            "prompt": "L'État ivoirien garantit le prix du café et du cacao pour sécuriser le revenu des planteurs et encourager la production.",
             "options": [
-              "Pour interdire l'exportation du cacao",
-              "Pour remplacer les cultures vivrières",
-              "Pour réduire le nombre de planteurs",
-              "Pour sécuriser le revenu des planteurs et encourager la production"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Un prix garanti protège le planteur contre la chute des cours et l'incite à produire."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : un prix garanti protège les planteurs des chutes des cours et les pousse à produire."
           }
         },
         {
@@ -233,13 +231,13 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p01_q2",
-          "type": "mcq",
-          "prompt": "Quel élément naturel facilite la pratique de l'agriculture en Côte d'Ivoire ?",
+          "type": "fill_words",
+          "prompt": "Le relief de la Côte d'Ivoire, dans l'ensemble ___, facilite la pratique de l'agriculture.",
           "options": [
-            "Un relief dans l'ensemble plat",
-            "De hautes montagnes sur tout le territoire",
-            "Un climat désertique",
-            "L'absence de cours d'eau"
+            "plat",
+            "montagneux",
+            "désertique",
+            "volcanique"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le relief plat facilite le travail de la terre. Le pays n'est ni montagneux ni désertique."
@@ -272,29 +270,27 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p01_q5",
-          "type": "mcq",
-          "prompt": "Depuis 1993, quelle structure assure l'encadrement des agriculteurs ?",
+          "type": "fill_words",
+          "prompt": "Depuis 1993, l'encadrement des agriculteurs ivoiriens est assuré par l'___.",
           "options": [
-            "La SATMACI",
-            "L'ANADER",
-            "La CIDT",
-            "L'IRHO"
+            "ANADER",
+            "IRHO",
+            "IRCA",
+            "IRCC"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "L'ANADER (avec le PNASA) a remplacé la CIDT, la SATMACI et la SODEPALM en 1993. L'IRHO est un institut de recherche."
         },
         {
           "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p01_q6",
-          "type": "mcq",
-          "prompt": "Pourquoi l'État garantit-il le prix du café et du cacao ?",
+          "type": "true_false",
+          "prompt": "L'État ivoirien garantit le prix du café et du cacao pour sécuriser le revenu des planteurs et encourager la production.",
           "options": [
-            "Pour interdire l'exportation du cacao",
-            "Pour remplacer les cultures vivrières",
-            "Pour réduire le nombre de planteurs",
-            "Pour sécuriser le revenu des planteurs et encourager la production"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Un prix garanti protège le planteur contre la chute des cours et l'incite à produire."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : un prix garanti protège les planteurs des chutes des cours et les pousse à produire."
         },
         {
           "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p01_q7",
@@ -383,15 +379,15 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
           "paragraphText": "• Cultures arborées : cultures d'arbres ou d'arbustes, comme le cacao, le café, l'hévéa et le palmier à huile.\nElles sont pratiquées dans la région forestière du sud.",
           "exercise": {
             "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p02_q2",
-            "type": "mcq",
-            "prompt": "Quelle culture est typique de la région forestière du sud ?",
+            "type": "fill_words",
+            "prompt": "Le ___ est une culture typique de la région forestière du sud ivoirien.",
             "options": [
-              "Le mil",
-              "Le sorgho",
-              "Le soja",
-              "Le cacao"
+              "cacao",
+              "mil",
+              "sorgho",
+              "soja"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Le cacao est une culture arborée du sud forestier. Le mil, le sorgho et le soja sont des cultures herbacées du nord."
           }
         },
@@ -426,16 +422,14 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
           "konanTip": "Arbre ne veut pas dire forcément sud : pense à l'anacardier et au karité.",
           "exercise": {
             "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p02_q4",
-            "type": "mcq",
-            "prompt": "Dans quelle région se trouve surtout l'anacardier ?",
+            "type": "true_false",
+            "prompt": "En Côte d'Ivoire, l'anacardier se trouve surtout au sud, dans la région forestière.",
             "options": [
-              "Au sud, dans la région forestière",
-              "Au nord, dans la région des savanes",
-              "Uniquement sur le littoral",
-              "Dans les lagunes"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L'anacardier est un arbre des savanes du nord, comme le karité et le manguier."
+            "explanation": "Faux : l'anacardier se trouve surtout au nord, dans la région des savanes, avec le coton, le maïs et l'arachide."
           }
         },
         {
@@ -447,13 +441,13 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
           "paragraphText": "• Cultures vivrières : cultures destinées surtout à nourrir la population.\nExemples : igname, manioc, banane plantain, riz, maïs.\nElles occupent aussi une place dans le commerce intérieur.",
           "exercise": {
             "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p02_q5",
-            "type": "mcq",
-            "prompt": "À quoi servent d'abord les cultures vivrières ?",
+            "type": "fill_words",
+            "prompt": "Les cultures ___ servent d'abord à nourrir la population.",
             "options": [
-              "À nourrir la population",
-              "À être exportées en Europe",
-              "À fabriquer du caoutchouc",
-              "À produire de l'huile pour l'industrie uniquement"
+              "vivrières",
+              "industrielles",
+              "d'exportation",
+              "ornementales"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Les cultures vivrières constituent l'essentiel de l'alimentation des Ivoiriens."
@@ -550,15 +544,15 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p02_q2",
-          "type": "mcq",
-          "prompt": "Quelle culture est typique de la région forestière du sud ?",
+          "type": "fill_words",
+          "prompt": "Le ___ est une culture typique de la région forestière du sud ivoirien.",
           "options": [
-            "Le mil",
-            "Le sorgho",
-            "Le soja",
-            "Le cacao"
+            "cacao",
+            "mil",
+            "sorgho",
+            "soja"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Le cacao est une culture arborée du sud forestier. Le mil, le sorgho et le soja sont des cultures herbacées du nord."
         },
         {
@@ -576,26 +570,24 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p02_q4",
-          "type": "mcq",
-          "prompt": "Dans quelle région se trouve surtout l'anacardier ?",
+          "type": "true_false",
+          "prompt": "En Côte d'Ivoire, l'anacardier se trouve surtout au sud, dans la région forestière.",
           "options": [
-            "Au sud, dans la région forestière",
-            "Au nord, dans la région des savanes",
-            "Uniquement sur le littoral",
-            "Dans les lagunes"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L'anacardier est un arbre des savanes du nord, comme le karité et le manguier."
+          "explanation": "Faux : l'anacardier se trouve surtout au nord, dans la région des savanes, avec le coton, le maïs et l'arachide."
         },
         {
           "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p02_q5",
-          "type": "mcq",
-          "prompt": "À quoi servent d'abord les cultures vivrières ?",
+          "type": "fill_words",
+          "prompt": "Les cultures ___ servent d'abord à nourrir la population.",
           "options": [
-            "À nourrir la population",
-            "À être exportées en Europe",
-            "À fabriquer du caoutchouc",
-            "À produire de l'huile pour l'industrie uniquement"
+            "vivrières",
+            "industrielles",
+            "d'exportation",
+            "ornementales"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Les cultures vivrières constituent l'essentiel de l'alimentation des Ivoiriens."
@@ -680,15 +672,15 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
           "paragraphText": "La Côte d'Ivoire est le 1er producteur mondial de cacao.\nLe PDF donne 1 400 000 tonnes, soit environ 40 % de la production mondiale.",
           "exercise": {
             "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p03_q1",
-            "type": "mcq",
-            "prompt": "Quel rang la Côte d'Ivoire occupe-t-elle dans la production mondiale de cacao ?",
+            "type": "fill_words",
+            "prompt": "La Côte d'Ivoire est le ___ producteur mondial de cacao.",
             "options": [
-              "3e producteur africain",
-              "15e producteur mondial",
-              "1er producteur mondial",
-              "1er producteur africain seulement"
+              "1er",
+              "3e",
+              "5e",
+              "15e"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La Côte d'Ivoire est le premier producteur mondial de cacao, avec environ 40 % de la production."
           }
         },
@@ -744,15 +736,15 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
           "paragraphText": "L'agriculture occupe environ 66 % de la population active.\nElle fait vivre la majorité des ménages ruraux.\nC'est le premier employeur du pays.",
           "exercise": {
             "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p03_q4",
-            "type": "mcq",
-            "prompt": "Environ quelle part de la population active l'agriculture occupe-t-elle ?",
+            "type": "fill_words",
+            "prompt": "L'agriculture occupe environ ___ % de la population active ivoirienne.",
             "options": [
-              "14 %",
-              "40 %",
-              "90 %",
-              "66 %"
+              "66",
+              "14",
+              "40",
+              "90"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Environ deux actifs sur trois travaillent dans l'agriculture (66 %)."
           }
         },
@@ -786,16 +778,14 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
           "paragraphText": "• DUS (droits uniques de sortie) : taxes prélevées par l'État sur certains produits exportés, comme le café, le cacao et le bois.\nLes agriculteurs paient aussi l'impôt foncier.\nL'agriculture alimente ainsi directement le budget de l'État.",
           "exercise": {
             "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p03_q6",
-            "type": "mcq",
-            "prompt": "Sur quoi les droits uniques de sortie (DUS) sont-ils prélevés ?",
+            "type": "true_false",
+            "prompt": "En Côte d'Ivoire, les droits uniques de sortie (DUS) sont prélevés sur les exportations de café, de cacao et de bois.",
             "options": [
-              "Sur les importations de voitures",
-              "Sur les exportations de café, de cacao et de bois",
-              "Sur les salaires des fonctionnaires",
-              "Sur les billets d'avion"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les DUS sont des taxes à l'exportation sur le café, le cacao et le bois."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : ces taxes à l'exportation montrent le rôle de l'agriculture dans le budget de l'État."
           }
         },
         {
@@ -855,15 +845,15 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p03_q1",
-          "type": "mcq",
-          "prompt": "Quel rang la Côte d'Ivoire occupe-t-elle dans la production mondiale de cacao ?",
+          "type": "fill_words",
+          "prompt": "La Côte d'Ivoire est le ___ producteur mondial de cacao.",
           "options": [
-            "3e producteur africain",
-            "15e producteur mondial",
-            "1er producteur mondial",
-            "1er producteur africain seulement"
+            "1er",
+            "3e",
+            "5e",
+            "15e"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La Côte d'Ivoire est le premier producteur mondial de cacao, avec environ 40 % de la production."
         },
         {
@@ -894,15 +884,15 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p03_q4",
-          "type": "mcq",
-          "prompt": "Environ quelle part de la population active l'agriculture occupe-t-elle ?",
+          "type": "fill_words",
+          "prompt": "L'agriculture occupe environ ___ % de la population active ivoirienne.",
           "options": [
-            "14 %",
-            "40 %",
-            "90 %",
-            "66 %"
+            "66",
+            "14",
+            "40",
+            "90"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Environ deux actifs sur trois travaillent dans l'agriculture (66 %)."
         },
         {
@@ -920,16 +910,14 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p03_q6",
-          "type": "mcq",
-          "prompt": "Sur quoi les droits uniques de sortie (DUS) sont-ils prélevés ?",
+          "type": "true_false",
+          "prompt": "En Côte d'Ivoire, les droits uniques de sortie (DUS) sont prélevés sur les exportations de café, de cacao et de bois.",
           "options": [
-            "Sur les importations de voitures",
-            "Sur les exportations de café, de cacao et de bois",
-            "Sur les salaires des fonctionnaires",
-            "Sur les billets d'avion"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les DUS sont des taxes à l'exportation sur le café, le cacao et le bois."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : ces taxes à l'exportation montrent le rôle de l'agriculture dans le budget de l'État."
         },
         {
           "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p03_q7",
@@ -997,13 +985,13 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
           "paragraphText": "La région nord est la plus favorable à l'élevage.\nAu sud, un élevage sous palmeraies se développe.\nL'élevage est pratiqué de façon traditionnelle ou moderne.",
           "exercise": {
             "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p04_q1",
-            "type": "mcq",
-            "prompt": "Quelle région de la Côte d'Ivoire est la plus favorable à l'élevage ?",
+            "type": "fill_words",
+            "prompt": "En Côte d'Ivoire, la région la plus favorable à l'élevage est le ___.",
             "options": [
-              "Le nord",
-              "Le littoral",
-              "La forêt du sud-ouest",
-              "Les lagunes"
+              "nord",
+              "littoral",
+              "sud-ouest",
+              "sud-est"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Les savanes du nord sont les plus favorables à l'élevage. Au sud, il se développe surtout sous palmeraies."
@@ -1039,16 +1027,14 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
           "paragraphText": "Les productions de l'élevage ne couvrent pas la consommation nationale.\nPour la viande et le lait, la Côte d'Ivoire reste déficitaire.\nElle doit donc importer.",
           "exercise": {
             "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p04_q3",
-            "type": "mcq",
-            "prompt": "La production animale ivoirienne couvre-t-elle la consommation nationale ?",
+            "type": "true_false",
+            "prompt": "La production animale ivoirienne couvre largement la consommation nationale.",
             "options": [
-              "Oui, elle est largement excédentaire",
-              "Oui, grâce aux bovins du sud",
-              "Non, le pays reste déficitaire et doit importer",
-              "Oui, sauf pour la volaille"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L'élevage ne couvre pas les besoins : le pays importe viande et produits laitiers."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : le pays reste déficitaire et doit importer de la viande."
           }
         },
         {
@@ -1102,15 +1088,15 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
           "paragraphText": "L'exploitation du bois a longtemps soutenu l'économie.\nElle a favorisé des scieries à San-Pedro, Gagnoa, Guiglo, Adzopé, Agnibilékrou.\nEssences exploitées : makoré, sipo, tiama, niangon, samba, iroko…\nPrès de 70 % du bois est exporté.",
           "exercise": {
             "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p04_q6",
-            "type": "mcq",
-            "prompt": "Quelle part de la production de bois est destinée à l'exportation ?",
+            "type": "fill_words",
+            "prompt": "Près de ___ % de la production ivoirienne de bois est destinée à l'exportation.",
             "options": [
-              "Près de 7 %",
-              "Moins de 20 %",
-              "La totalité",
-              "Près de 70 %"
+              "70",
+              "7",
+              "20",
+              "100"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Près de 70 % du bois produit est exporté sur les marchés internationaux."
           }
         },
@@ -1171,13 +1157,13 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p04_q1",
-          "type": "mcq",
-          "prompt": "Quelle région de la Côte d'Ivoire est la plus favorable à l'élevage ?",
+          "type": "fill_words",
+          "prompt": "En Côte d'Ivoire, la région la plus favorable à l'élevage est le ___.",
           "options": [
-            "Le nord",
-            "Le littoral",
-            "La forêt du sud-ouest",
-            "Les lagunes"
+            "nord",
+            "littoral",
+            "sud-ouest",
+            "sud-est"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Les savanes du nord sont les plus favorables à l'élevage. Au sud, il se développe surtout sous palmeraies."
@@ -1197,16 +1183,14 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p04_q3",
-          "type": "mcq",
-          "prompt": "La production animale ivoirienne couvre-t-elle la consommation nationale ?",
+          "type": "true_false",
+          "prompt": "La production animale ivoirienne couvre largement la consommation nationale.",
           "options": [
-            "Oui, elle est largement excédentaire",
-            "Oui, grâce aux bovins du sud",
-            "Non, le pays reste déficitaire et doit importer",
-            "Oui, sauf pour la volaille"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L'élevage ne couvre pas les besoins : le pays importe viande et produits laitiers."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : le pays reste déficitaire et doit importer de la viande."
         },
         {
           "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p04_q4",
@@ -1236,15 +1220,15 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p04_q6",
-          "type": "mcq",
-          "prompt": "Quelle part de la production de bois est destinée à l'exportation ?",
+          "type": "fill_words",
+          "prompt": "Près de ___ % de la production ivoirienne de bois est destinée à l'exportation.",
           "options": [
-            "Près de 7 %",
-            "Moins de 20 %",
-            "La totalité",
-            "Près de 70 %"
+            "70",
+            "7",
+            "20",
+            "100"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Près de 70 % du bois produit est exporté sur les marchés internationaux."
         },
         {
@@ -1355,13 +1339,13 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
           "paragraphText": "La stagnation dure de 1980 à 1994.\nEn 1994, le franc CFA est dévalué : cela marque le début de la reprise.\nNe place pas la reprise en 1980 : 1980 marque au contraire le début de la crise.",
           "exercise": {
             "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p05_q3",
-            "type": "mcq",
-            "prompt": "Quel événement de 1994 marque la fin de la stagnation industrielle ?",
+            "type": "fill_words",
+            "prompt": "En 1994, la ___ du franc CFA marque la fin de la stagnation industrielle.",
             "options": [
-              "La dévaluation du franc CFA",
-              "L'indépendance du pays",
-              "La création de la SODEPALM",
-              "La crise post-électorale"
+              "dévaluation",
+              "création",
+              "suppression",
+              "réévaluation"
             ],
             "correctAnswerIndex": 0,
             "explanation": "La dévaluation du franc CFA en 1994 ouvre la phase de reprise et de diversification."
@@ -1397,15 +1381,15 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
           "paragraphText": "Les premières industries ont été textiles : filature, tissage, confection, sacherie.\nExemples : GONFREVILLE (Bouaké), FILTISAC et UNIWAX (Abidjan).",
           "exercise": {
             "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p05_q5",
-            "type": "mcq",
-            "prompt": "Où se trouve l'usine textile GONFREVILLE ?",
+            "type": "fill_words",
+            "prompt": "L'usine textile GONFREVILLE se trouve à ___.",
             "options": [
-              "À San-Pedro",
-              "À Korhogo",
-              "À Grand-Bassam",
-              "À Bouaké"
+              "Bouaké",
+              "San-Pedro",
+              "Korhogo",
+              "Grand-Bassam"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "GONFREVILLE est l'usine textile historique de Bouaké."
           }
         },
@@ -1418,16 +1402,14 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
           "paragraphText": "• Chimie, métallurgie, bâtiment : engrais, produits phytosanitaires, peinture (exemples : Seigneurie, SOTACI).\n• Extraction : exploitation des ressources minières et énergétiques (exemples : SODEMI, PETROCI).",
           "exercise": {
             "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p05_q6",
-            "type": "mcq",
-            "prompt": "À quel type d'industrie appartient la PETROCI ?",
+            "type": "true_false",
+            "prompt": "La PETROCI appartient aux industries d'extraction.",
             "options": [
-              "Les industries agroalimentaires",
-              "Les industries textiles",
-              "Les industries d'extraction",
-              "Le commerce de détail"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La PETROCI exploite des ressources énergétiques (pétrole, gaz) : c'est une industrie d'extraction."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : la PETROCI exploite le pétrole et le gaz, ce sont des industries d'extraction."
           }
         },
         {
@@ -1513,13 +1495,13 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p05_q3",
-          "type": "mcq",
-          "prompt": "Quel événement de 1994 marque la fin de la stagnation industrielle ?",
+          "type": "fill_words",
+          "prompt": "En 1994, la ___ du franc CFA marque la fin de la stagnation industrielle.",
           "options": [
-            "La dévaluation du franc CFA",
-            "L'indépendance du pays",
-            "La création de la SODEPALM",
-            "La crise post-électorale"
+            "dévaluation",
+            "création",
+            "suppression",
+            "réévaluation"
           ],
           "correctAnswerIndex": 0,
           "explanation": "La dévaluation du franc CFA en 1994 ouvre la phase de reprise et de diversification."
@@ -1539,29 +1521,27 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p05_q5",
-          "type": "mcq",
-          "prompt": "Où se trouve l'usine textile GONFREVILLE ?",
+          "type": "fill_words",
+          "prompt": "L'usine textile GONFREVILLE se trouve à ___.",
           "options": [
-            "À San-Pedro",
-            "À Korhogo",
-            "À Grand-Bassam",
-            "À Bouaké"
+            "Bouaké",
+            "San-Pedro",
+            "Korhogo",
+            "Grand-Bassam"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "GONFREVILLE est l'usine textile historique de Bouaké."
         },
         {
           "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p05_q6",
-          "type": "mcq",
-          "prompt": "À quel type d'industrie appartient la PETROCI ?",
+          "type": "true_false",
+          "prompt": "La PETROCI appartient aux industries d'extraction.",
           "options": [
-            "Les industries agroalimentaires",
-            "Les industries textiles",
-            "Les industries d'extraction",
-            "Le commerce de détail"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La PETROCI exploite des ressources énergétiques (pétrole, gaz) : c'est une industrie d'extraction."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : la PETROCI exploite le pétrole et le gaz, ce sont des industries d'extraction."
         },
         {
           "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p05_q7",
@@ -1629,13 +1609,13 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
           "paragraphText": "La plupart des industries se concentrent dans le District d'Abidjan : environ 70 %.\nD'autres foyers : Grand-Bassam et Bonoua (Sud-Comoé), Yamoussoukro, Bouaké, Korhogo, San-Pedro.",
           "exercise": {
             "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p06_q1",
-            "type": "mcq",
-            "prompt": "Quelle part des industries ivoiriennes se trouve dans le District d'Abidjan ?",
+            "type": "fill_words",
+            "prompt": "Environ ___ % des industries ivoiriennes se trouvent dans le District d'Abidjan.",
             "options": [
-              "Environ 70 %",
-              "Environ 10 %",
-              "Environ 30 %",
-              "La totalité"
+              "70",
+              "10",
+              "30",
+              "50"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Environ 70 % des industries sont à Abidjan : la répartition est très inégale."
@@ -1671,16 +1651,14 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
           "paragraphText": "• Industrie légère : transforme des produits pour la consommation (boissons, textile, huile).\n• Industrie lourde : sidérurgie, machines, grandes usines de base.\nLa Côte d'Ivoire a surtout des industries légères ; l'industrie lourde y est presque absente.",
           "exercise": {
             "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p06_q3",
-            "type": "mcq",
-            "prompt": "Laquelle de ces usines est une industrie légère ?",
+            "type": "true_false",
+            "prompt": "Une aciérie est un exemple d'industrie légère.",
             "options": [
-              "Une aciérie",
-              "Une brasserie",
-              "Une usine de locomotives",
-              "Un haut-fourneau"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La brasserie fabrique un produit de consommation : c'est une industrie légère. Les trois autres relèvent de l'industrie lourde."
+            "explanation": "Faux : une aciérie est une industrie lourde ; une brasserie, elle, est une industrie légère."
           }
         },
         {
@@ -1692,15 +1670,15 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
           "paragraphText": "L'industrie emploie 14 % de la population active.\nSelon la Banque mondiale, elle produit environ 30 % du PIB (2018).\nElle est en pleine croissance depuis la sortie de la crise de 2010-2011.",
           "exercise": {
             "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p06_q4",
-            "type": "mcq",
-            "prompt": "Quelle part de la population active l'industrie emploie-t-elle ?",
+            "type": "fill_words",
+            "prompt": "L'industrie emploie environ ___ % de la population active ivoirienne.",
             "options": [
-              "66 %",
-              "70 %",
-              "14 %",
-              "40 %"
+              "14",
+              "66",
+              "70",
+              "40"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "L'industrie emploie 14 % des actifs, bien moins que l'agriculture (environ 66 %)."
           }
         },
@@ -1803,13 +1781,13 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p06_q1",
-          "type": "mcq",
-          "prompt": "Quelle part des industries ivoiriennes se trouve dans le District d'Abidjan ?",
+          "type": "fill_words",
+          "prompt": "Environ ___ % des industries ivoiriennes se trouvent dans le District d'Abidjan.",
           "options": [
-            "Environ 70 %",
-            "Environ 10 %",
-            "Environ 30 %",
-            "La totalité"
+            "70",
+            "10",
+            "30",
+            "50"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Environ 70 % des industries sont à Abidjan : la répartition est très inégale."
@@ -1829,28 +1807,26 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p06_q3",
-          "type": "mcq",
-          "prompt": "Laquelle de ces usines est une industrie légère ?",
+          "type": "true_false",
+          "prompt": "Une aciérie est un exemple d'industrie légère.",
           "options": [
-            "Une aciérie",
-            "Une brasserie",
-            "Une usine de locomotives",
-            "Un haut-fourneau"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La brasserie fabrique un produit de consommation : c'est une industrie légère. Les trois autres relèvent de l'industrie lourde."
+          "explanation": "Faux : une aciérie est une industrie lourde ; une brasserie, elle, est une industrie légère."
         },
         {
           "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p06_q4",
-          "type": "mcq",
-          "prompt": "Quelle part de la population active l'industrie emploie-t-elle ?",
+          "type": "fill_words",
+          "prompt": "L'industrie emploie environ ___ % de la population active ivoirienne.",
           "options": [
-            "66 %",
-            "70 %",
-            "14 %",
-            "40 %"
+            "14",
+            "66",
+            "70",
+            "40"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "L'industrie emploie 14 % des actifs, bien moins que l'agriculture (environ 66 %)."
         },
         {
@@ -1966,15 +1942,15 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
           "paragraphText": "• Commerce extérieur : échanges avec les autres pays.\n• Exportations : ventes à l'étranger.\n• Importations : achats à l'étranger.\nIl s'évalue grâce à la balance commerciale.",
           "exercise": {
             "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p07_q2",
-            "type": "mcq",
-            "prompt": "Que sont les importations ?",
+            "type": "fill_words",
+            "prompt": "Les ___ sont les produits achetés à l'étranger.",
             "options": [
-              "Les produits vendus à l'étranger",
-              "Les produits achetés à l'étranger",
-              "Les produits vendus sur les marchés locaux",
-              "Les impôts sur les entreprises"
+              "importations",
+              "exportations",
+              "taxes",
+              "subventions"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Importer, c'est acheter à l'étranger ; exporter, c'est vendre à l'étranger."
           }
         },
@@ -2008,16 +1984,14 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
           "paragraphText": "• Balance commerciale : différence entre la valeur des exportations et celle des importations.\nSi elle est positive, elle est excédentaire.\nSi elle est négative, elle est déficitaire.",
           "exercise": {
             "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p07_q4",
-            "type": "mcq",
-            "prompt": "Une balance commerciale excédentaire signifie que…",
+            "type": "true_false",
+            "prompt": "Une balance commerciale excédentaire signifie que les exportations dépassent les importations.",
             "options": [
-              "les exportations dépassent les importations",
-              "les importations dépassent les exportations",
-              "le pays n'exporte rien",
-              "le pays n'a pas de partenaires"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Excédent : on vend à l'étranger pour une valeur supérieure à ce qu'on achète."
+            "explanation": "Vrai : balance = exportations − importations ; si le résultat est positif, elle est excédentaire."
           }
         },
         {
@@ -2072,15 +2046,15 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
           "paragraphText": "Le commerce extérieur fait entrer des devises.\nLes importations approvisionnent le marché national.\nLes taxes sur les produits exportés et importés alimentent le budget de l'État.",
           "exercise": {
             "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p07_q7",
-            "type": "mcq",
-            "prompt": "Comment le commerce extérieur alimente-t-il le budget de l'État ?",
+            "type": "fill_words",
+            "prompt": "Le commerce extérieur alimente le budget de l'État par les ___ sur les produits exportés et importés.",
             "options": [
-              "Par l'impôt foncier",
-              "Par les salaires des enseignants",
-              "Par les taxes sur les produits exportés et importés",
-              "Il ne rapporte rien à l'État"
+              "taxes",
+              "salaires",
+              "dons",
+              "loyers"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Les droits et taxes perçus à l'entrée et à la sortie des marchandises sont des recettes de l'État."
           }
         },
@@ -2133,15 +2107,15 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p07_q2",
-          "type": "mcq",
-          "prompt": "Que sont les importations ?",
+          "type": "fill_words",
+          "prompt": "Les ___ sont les produits achetés à l'étranger.",
           "options": [
-            "Les produits vendus à l'étranger",
-            "Les produits achetés à l'étranger",
-            "Les produits vendus sur les marchés locaux",
-            "Les impôts sur les entreprises"
+            "importations",
+            "exportations",
+            "taxes",
+            "subventions"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Importer, c'est acheter à l'étranger ; exporter, c'est vendre à l'étranger."
         },
         {
@@ -2159,16 +2133,14 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p07_q4",
-          "type": "mcq",
-          "prompt": "Une balance commerciale excédentaire signifie que…",
+          "type": "true_false",
+          "prompt": "Une balance commerciale excédentaire signifie que les exportations dépassent les importations.",
           "options": [
-            "les exportations dépassent les importations",
-            "les importations dépassent les exportations",
-            "le pays n'exporte rien",
-            "le pays n'a pas de partenaires"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Excédent : on vend à l'étranger pour une valeur supérieure à ce qu'on achète."
+          "explanation": "Vrai : balance = exportations − importations ; si le résultat est positif, elle est excédentaire."
         },
         {
           "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p07_q5",
@@ -2198,15 +2170,15 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p07_q7",
-          "type": "mcq",
-          "prompt": "Comment le commerce extérieur alimente-t-il le budget de l'État ?",
+          "type": "fill_words",
+          "prompt": "Le commerce extérieur alimente le budget de l'État par les ___ sur les produits exportés et importés.",
           "options": [
-            "Par l'impôt foncier",
-            "Par les salaires des enseignants",
-            "Par les taxes sur les produits exportés et importés",
-            "Il ne rapporte rien à l'État"
+            "taxes",
+            "salaires",
+            "dons",
+            "loyers"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Les droits et taxes perçus à l'entrée et à la sortie des marchandises sont des recettes de l'État."
         },
         {
@@ -2262,16 +2234,16 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
           "paragraphText": "• Plages de sable fin, criques et lagunes : lagune Ébrié, lagune Aby.\n• Parcs nationaux et réserves : parc national de Taï, forêt du Banco, Azagny, mont Péko.",
           "exercise": {
             "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p08_q1",
-            "type": "mcq",
-            "prompt": "Lequel de ces sites est un parc national ivoirien ?",
+            "type": "fill_words",
+            "prompt": "Le parc national de ___ est un site touristique naturel de Côte d'Ivoire.",
             "options": [
               "Taï",
-              "La basilique de Yamoussoukro",
-              "La mosquée de Kong",
-              "Le port d'Abidjan"
+              "Kong",
+              "Yamoussoukro",
+              "Daloa"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le parc national de Taï est un atout naturel. La basilique et la mosquée sont des monuments ; le port est une infrastructure."
+            "explanation": "Le parc national de Taï, dans le sud-ouest, est un atout touristique naturel de la Côte d'Ivoire."
           }
         },
         {
@@ -2304,16 +2276,14 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
           "paragraphText": "En 2016, le tourisme a contribué à environ 7,5 % du PIB.\nIl est soumis à des impôts et taxes (TVA, taxe de développement touristique).\nIl fait donc entrer des recettes dans les caisses de l'État.",
           "exercise": {
             "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p08_q3",
-            "type": "mcq",
-            "prompt": "Quelle part du PIB le tourisme représentait-il en 2016 ?",
+            "type": "true_false",
+            "prompt": "En 2016, le tourisme représentait environ 75 % du PIB ivoirien.",
             "options": [
-              "Environ 75 %",
-              "Environ 7,5 %",
-              "Environ 40 %",
-              "Moins de 1 %"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le tourisme représentait environ 7,5 % du PIB en 2016."
+            "explanation": "Faux : il représentait environ 7,5 % du PIB."
           }
         },
         {
@@ -2325,15 +2295,15 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
           "paragraphText": "Le réseau routier est l'un des plus performants d'Afrique de l'Ouest (environ 68 000 km, dont 6 000 km bitumés).\nLa voie ferrée relie Abidjan à Ouagadougou ; elle est gérée par la SITARAIL.",
           "exercise": {
             "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p08_q4",
-            "type": "mcq",
-            "prompt": "Quelle société gère le chemin de fer Abidjan-Ouagadougou ?",
+            "type": "fill_words",
+            "prompt": "La ___ gère le chemin de fer Abidjan-Ouagadougou.",
             "options": [
-              "La SOTRA",
-              "La SITARAIL",
-              "AIR CÔTE D'IVOIRE",
-              "La SODEMI"
+              "SITARAIL",
+              "SOTRA",
+              "SODEMI",
+              "PETROCI"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La SITARAIL gère la voie ferrée. La SOTRA gère les bus et bateaux-bus d'Abidjan ; la SODEMI est une société minière."
           }
         },
@@ -2436,16 +2406,16 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p08_q1",
-          "type": "mcq",
-          "prompt": "Lequel de ces sites est un parc national ivoirien ?",
+          "type": "fill_words",
+          "prompt": "Le parc national de ___ est un site touristique naturel de Côte d'Ivoire.",
           "options": [
             "Taï",
-            "La basilique de Yamoussoukro",
-            "La mosquée de Kong",
-            "Le port d'Abidjan"
+            "Kong",
+            "Yamoussoukro",
+            "Daloa"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le parc national de Taï est un atout naturel. La basilique et la mosquée sont des monuments ; le port est une infrastructure."
+          "explanation": "Le parc national de Taï, dans le sud-ouest, est un atout touristique naturel de la Côte d'Ivoire."
         },
         {
           "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p08_q2",
@@ -2462,28 +2432,26 @@ export const GEO_TLE_L02_SECTEURS_ACTIVITES_CI: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p08_q3",
-          "type": "mcq",
-          "prompt": "Quelle part du PIB le tourisme représentait-il en 2016 ?",
+          "type": "true_false",
+          "prompt": "En 2016, le tourisme représentait environ 75 % du PIB ivoirien.",
           "options": [
-            "Environ 75 %",
-            "Environ 7,5 %",
-            "Environ 40 %",
-            "Moins de 1 %"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le tourisme représentait environ 7,5 % du PIB en 2016."
+          "explanation": "Faux : il représentait environ 7,5 % du PIB."
         },
         {
           "id": "terminale_hg_geographie_l02_secteurs_activites_economiques_p08_q4",
-          "type": "mcq",
-          "prompt": "Quelle société gère le chemin de fer Abidjan-Ouagadougou ?",
+          "type": "fill_words",
+          "prompt": "La ___ gère le chemin de fer Abidjan-Ouagadougou.",
           "options": [
-            "La SOTRA",
-            "La SITARAIL",
-            "AIR CÔTE D'IVOIRE",
-            "La SODEMI"
+            "SITARAIL",
+            "SOTRA",
+            "SODEMI",
+            "PETROCI"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La SITARAIL gère la voie ferrée. La SOTRA gère les bus et bateaux-bus d'Abidjan ; la SODEMI est une société minière."
         },
         {

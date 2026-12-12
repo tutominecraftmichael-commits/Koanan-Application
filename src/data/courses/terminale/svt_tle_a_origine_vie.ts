@@ -64,16 +64,15 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
           "paragraphText": "• Fer rubané : formation sédimentaire faite d'une alternance de strates blanches et de strates rouges.\nLes couches claires correspondent au fer ferreux déposé en atmosphère réductrice ; les oxydes de fer des autres couches témoignent de la présence d'oxygène.",
           "exercise": {
             "id": "terminale_a1_svt_l03_origine_vie_p01_q2",
-            "type": "mcq",
-            "prompt": "Le fer rubané doit son nom à :",
+            "type": "fill_words",
+            "prompt": "Le fer rubané doit son nom à l’alternance de strates blanches et de strates ___.",
             "options": [
-              "Sa forme de ruban métallique",
-              "L'alternance de strates blanches et de strates rouges qui le constituent",
-              "La présence de pechblende",
-              "Des fossiles en forme de ruban"
+              "rouges",
+              "vertes",
+              "noires"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le fer rubané est formé d'une alternance de strates blanches et de strates rouges, d'où son nom."
+            "correctAnswerIndex": 0,
+            "explanation": "Les strates rouges sont des oxydes de fer déposés pendant des périodes légèrement oxydantes."
           }
         },
         {
@@ -127,16 +126,14 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
           "paragraphText": "Piège : projeter l'atmosphère actuelle sur la Terre primitive.\nAu début de la vie, l'atmosphère était très pauvre en dioxygène ; elle s'est enrichie progressivement, avec l'apparition des algues qui l'enrichissent encore.",
           "exercise": {
             "id": "terminale_a1_svt_l03_origine_vie_p01_q5",
-            "type": "mcq",
-            "prompt": "Au début de la vie, l'atmosphère était :",
+            "type": "true_false",
+            "prompt": "Au début de la vie, l’atmosphère terrestre était très pauvre en dioxygène.",
             "options": [
-              "Aussi riche en dioxygène qu'aujourd'hui",
-              "Très pauvre en dioxygène",
-              "Sans aucun gaz",
-              "Composée uniquement d'ozone"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les sables anciens riches en pechblende montrent qu'au début de la vie l'atmosphère était très pauvre en dioxygène."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : la pechblende des sables anciens et les fers rubanés en témoignent."
           }
         },
         {
@@ -148,16 +145,15 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
           "paragraphText": "Au fur et à mesure que l'on s'élève dans le temps, l'atmosphère s'enrichit progressivement en dioxygène avec l'apparition des algues.\nLeur activité photosynthétique est la source de cet enrichissement.",
           "exercise": {
             "id": "terminale_a1_svt_l03_origine_vie_p01_q6",
-            "type": "mcq",
-            "prompt": "L'enrichissement progressif de l'atmosphère en dioxygène est lié à :",
+            "type": "fill_words",
+            "prompt": "L’atmosphère s’est enrichie en dioxygène grâce à l’apparition des ___ et à leur photosynthèse.",
             "options": [
-              "La pechblende",
-              "L'apparition des algues et à leur photosynthèse",
-              "La formation des sables fluviatiles",
-              "La disparition du fer"
+              "algues",
+              "volcans",
+              "météorites"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'analyse des résultats attribue l'enrichissement en dioxygène à l'apparition des algues."
+            "correctAnswerIndex": 0,
+            "explanation": "La photosynthèse des algues libère du dioxygène, qui s’est accumulé peu à peu dans l’atmosphère."
           }
         },
         {
@@ -209,16 +205,15 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l03_origine_vie_p01_q2",
-          "type": "mcq",
-          "prompt": "Le fer rubané doit son nom à :",
+          "type": "fill_words",
+          "prompt": "Le fer rubané doit son nom à l’alternance de strates blanches et de strates ___.",
           "options": [
-            "Sa forme de ruban métallique",
-            "L'alternance de strates blanches et de strates rouges qui le constituent",
-            "La présence de pechblende",
-            "Des fossiles en forme de ruban"
+            "rouges",
+            "vertes",
+            "noires"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le fer rubané est formé d'une alternance de strates blanches et de strates rouges, d'où son nom."
+          "correctAnswerIndex": 0,
+          "explanation": "Les strates rouges sont des oxydes de fer déposés pendant des périodes légèrement oxydantes."
         },
         {
           "id": "terminale_a1_svt_l03_origine_vie_p01_q3",
@@ -248,29 +243,26 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l03_origine_vie_p01_q5",
-          "type": "mcq",
-          "prompt": "Au début de la vie, l'atmosphère était :",
+          "type": "true_false",
+          "prompt": "Au début de la vie, l’atmosphère terrestre était très pauvre en dioxygène.",
           "options": [
-            "Aussi riche en dioxygène qu'aujourd'hui",
-            "Très pauvre en dioxygène",
-            "Sans aucun gaz",
-            "Composée uniquement d'ozone"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les sables anciens riches en pechblende montrent qu'au début de la vie l'atmosphère était très pauvre en dioxygène."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : la pechblende des sables anciens et les fers rubanés en témoignent."
         },
         {
           "id": "terminale_a1_svt_l03_origine_vie_p01_q6",
-          "type": "mcq",
-          "prompt": "L'enrichissement progressif de l'atmosphère en dioxygène est lié à :",
+          "type": "fill_words",
+          "prompt": "L’atmosphère s’est enrichie en dioxygène grâce à l’apparition des ___ et à leur photosynthèse.",
           "options": [
-            "La pechblende",
-            "L'apparition des algues et à leur photosynthèse",
-            "La formation des sables fluviatiles",
-            "La disparition du fer"
+            "algues",
+            "volcans",
+            "météorites"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'analyse des résultats attribue l'enrichissement en dioxygène à l'apparition des algues."
+          "correctAnswerIndex": 0,
+          "explanation": "La photosynthèse des algues libère du dioxygène, qui s’est accumulé peu à peu dans l’atmosphère."
         },
         {
           "id": "terminale_a1_svt_l03_origine_vie_p01_relier",
@@ -347,16 +339,14 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
           "paragraphText": "La teneur en oxygène attestée par les couches rouges est voisine de 1 % de sa valeur actuelle.\nElle reste donc très inférieure à la teneur d'aujourd'hui, mais elle est devenue constante.",
           "exercise": {
             "id": "terminale_a1_svt_l03_origine_vie_p02_q2",
-            "type": "mcq",
-            "prompt": "La teneur en oxygène de l'époque des couches rouges est estimée à environ :",
+            "type": "true_false",
+            "prompt": "À l’époque des couches rouges, l’atmosphère contenait déjà autant d’oxygène qu’aujourd’hui.",
             "options": [
-              "La même que la valeur actuelle",
-              "La moitié de la valeur actuelle",
-              "1 % de sa valeur actuelle",
-              "10 fois la valeur actuelle"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le texte précise : une teneur voisine de 1 % de sa valeur actuelle."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : la teneur en oxygène est estimée à environ 1 % de sa valeur actuelle."
           }
         },
         {
@@ -368,16 +358,15 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
           "paragraphText": "Le dioxygène libéré par photosynthèse, n'étant plus mobilisé par des réactions chimiques, a envahi l'atmosphère.\nIl a formé la couche d'ozone, capable de protéger les êtres vivants des radiations solaires ultraviolettes.",
           "exercise": {
             "id": "terminale_a1_svt_l03_origine_vie_p02_q3",
-            "type": "mcq",
-            "prompt": "La couche d'ozone protège les êtres vivants :",
+            "type": "fill_words",
+            "prompt": "La couche d’ozone protège les êtres vivants des radiations ___ du Soleil.",
             "options": [
-              "Du froid des profondeurs marines",
-              "Des radiations solaires ultraviolettes",
-              "Des sulfures des dorsales",
-              "De la déshydratation uniquement"
+              "ultraviolettes",
+              "sonores",
+              "magnétiques"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'ozone formé à partir du dioxygène filtre les radiations solaires ultraviolettes."
+            "correctAnswerIndex": 0,
+            "explanation": "Formée à partir du dioxygène, la couche d’ozone filtre les ultraviolets et a permis la vie hors de l’eau."
           }
         },
         {
@@ -410,16 +399,15 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
           "paragraphText": "Piège : imaginer les premières formes de vie comme des cellules complètes avec noyau.\nLes premières formes de vie connues sont des cellules isolées ou regroupées en filaments, dépourvues de noyaux caractérisés : les procaryotes.",
           "exercise": {
             "id": "terminale_a1_svt_l03_origine_vie_p02_q5",
-            "type": "mcq",
-            "prompt": "Les premières formes de vie connues sont :",
+            "type": "fill_words",
+            "prompt": "Les premières formes de vie connues sont des ___, cellules sans noyau bien formé.",
             "options": [
-              "Des vertébrés aquatiques",
-              "Des procaryotes, cellules dépourvues de noyaux caractérisés",
-              "Des algues pluricellulaires",
-              "Des eucaryotes à noyau bien formé"
+              "procaryotes",
+              "eucaryotes",
+              "vertébrés"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Conclusion générale : l'apparition de la vie est l'apparition des premières cellules, les procaryotes."
+            "correctAnswerIndex": 0,
+            "explanation": "On passe ensuite des procaryotes aux eucaryotes, puis aux êtres pluricellulaires."
           }
         },
         {
@@ -492,29 +480,26 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l03_origine_vie_p02_q2",
-          "type": "mcq",
-          "prompt": "La teneur en oxygène de l'époque des couches rouges est estimée à environ :",
+          "type": "true_false",
+          "prompt": "À l’époque des couches rouges, l’atmosphère contenait déjà autant d’oxygène qu’aujourd’hui.",
           "options": [
-            "La même que la valeur actuelle",
-            "La moitié de la valeur actuelle",
-            "1 % de sa valeur actuelle",
-            "10 fois la valeur actuelle"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le texte précise : une teneur voisine de 1 % de sa valeur actuelle."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : la teneur en oxygène est estimée à environ 1 % de sa valeur actuelle."
         },
         {
           "id": "terminale_a1_svt_l03_origine_vie_p02_q3",
-          "type": "mcq",
-          "prompt": "La couche d'ozone protège les êtres vivants :",
+          "type": "fill_words",
+          "prompt": "La couche d’ozone protège les êtres vivants des radiations ___ du Soleil.",
           "options": [
-            "Du froid des profondeurs marines",
-            "Des radiations solaires ultraviolettes",
-            "Des sulfures des dorsales",
-            "De la déshydratation uniquement"
+            "ultraviolettes",
+            "sonores",
+            "magnétiques"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'ozone formé à partir du dioxygène filtre les radiations solaires ultraviolettes."
+          "correctAnswerIndex": 0,
+          "explanation": "Formée à partir du dioxygène, la couche d’ozone filtre les ultraviolets et a permis la vie hors de l’eau."
         },
         {
           "id": "terminale_a1_svt_l03_origine_vie_p02_q4",
@@ -531,16 +516,15 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l03_origine_vie_p02_q5",
-          "type": "mcq",
-          "prompt": "Les premières formes de vie connues sont :",
+          "type": "fill_words",
+          "prompt": "Les premières formes de vie connues sont des ___, cellules sans noyau bien formé.",
           "options": [
-            "Des vertébrés aquatiques",
-            "Des procaryotes, cellules dépourvues de noyaux caractérisés",
-            "Des algues pluricellulaires",
-            "Des eucaryotes à noyau bien formé"
+            "procaryotes",
+            "eucaryotes",
+            "vertébrés"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Conclusion générale : l'apparition de la vie est l'apparition des premières cellules, les procaryotes."
+          "correctAnswerIndex": 0,
+          "explanation": "On passe ensuite des procaryotes aux eucaryotes, puis aux êtres pluricellulaires."
         },
         {
           "id": "terminale_a1_svt_l03_origine_vie_p02_q6",
@@ -609,16 +593,15 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
           "paragraphText": "• Bactéries des geysers de Yellowstone : bactéries du genre Sulfolobus, vivant dans les eaux chaudes (90 degrés) et acides (pH 1) des geysers du Wyoming.\nLeur diamètre varie de 1 à 2 micromètres.",
           "exercise": {
             "id": "terminale_a1_svt_l03_origine_vie_p03_q1",
-            "type": "mcq",
-            "prompt": "Les bactéries de Yellowstone vivent dans des eaux :",
+            "type": "fill_words",
+            "prompt": "Les bactéries de Yellowstone vivent dans des eaux chaudes et ___, à 90 degrés et pH 1.",
             "options": [
-              "Froides et alcalines",
-              "Chaudes et acides, à 90 degrés et pH 1",
-              "Douces et tempérées",
-              "Sans aucun sulfure, à 20 degrés"
+              "acides",
+              "alcalines",
+              "sucrées"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Ces bactéries vivent dans des eaux à 90 degrés et de pH 1, donc chaudes et très acides."
+            "correctAnswerIndex": 0,
+            "explanation": "Un pH de 1 est très acide : ces bactéries supportent des conditions extrêmes."
           }
         },
         {
@@ -630,16 +613,14 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
           "paragraphText": "Les fumeurs des dorsales océaniques rejettent des eaux à 350 degrés, riches en sulfures.\nOn y a trouvé des organismes très proches des premières bactéries.",
           "exercise": {
             "id": "terminale_a1_svt_l03_origine_vie_p03_q2",
-            "type": "mcq",
-            "prompt": "Les eaux rejetées par les fumeurs des dorsales sont :",
+            "type": "true_false",
+            "prompt": "Les fumeurs des dorsales océaniques rejettent des eaux à 350 degrés, riches en sulfures, où vivent des organismes.",
             "options": [
-              "À 350 degrés et riches en sulfures",
-              "À 10 degrés et pauvres en minéraux",
-              "Identiques à l'eau des geysers",
-              "Sans organismes vivants"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Les fumeurs rejettent des eaux à 350 degrés, riches en sulfures, où vivent des organismes proches des premières bactéries."
+            "explanation": "Vrai : ces organismes sont très proches des premières bactéries."
           }
         },
         {
@@ -672,16 +653,15 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
           "paragraphText": "L'analyse des résultats décrit l'océan primitif comme un milieu à température élevée, acide ou riche en sulfures.\nC'est dans ces conditions hostiles que les premiers êtres vivants sont apparus.",
           "exercise": {
             "id": "terminale_a1_svt_l03_origine_vie_p03_q4",
-            "type": "mcq",
-            "prompt": "L'océan primitif est décrit comme :",
+            "type": "fill_words",
+            "prompt": "La vie a pu apparaître dans l’océan ___, chaud et acide ou riche en sulfures.",
             "options": [
-              "Froid et riche en oxygène",
-              "À température élevée, acide ou riche en sulfures",
-              "Identique aux océans actuels",
-              "Sans eau liquide"
+              "primitif",
+              "actuel",
+              "glacé"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Ce sont les trois traits retenus dans l'analyse des résultats."
+            "correctAnswerIndex": 0,
+            "explanation": "Des bactéries vivent aujourd’hui dans des milieux semblables : la vie a pu naître dans ces conditions hostiles."
           }
         },
         {
@@ -762,29 +742,26 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_svt_l03_origine_vie_p03_q1",
-          "type": "mcq",
-          "prompt": "Les bactéries de Yellowstone vivent dans des eaux :",
+          "type": "fill_words",
+          "prompt": "Les bactéries de Yellowstone vivent dans des eaux chaudes et ___, à 90 degrés et pH 1.",
           "options": [
-            "Froides et alcalines",
-            "Chaudes et acides, à 90 degrés et pH 1",
-            "Douces et tempérées",
-            "Sans aucun sulfure, à 20 degrés"
+            "acides",
+            "alcalines",
+            "sucrées"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Ces bactéries vivent dans des eaux à 90 degrés et de pH 1, donc chaudes et très acides."
+          "correctAnswerIndex": 0,
+          "explanation": "Un pH de 1 est très acide : ces bactéries supportent des conditions extrêmes."
         },
         {
           "id": "terminale_a1_svt_l03_origine_vie_p03_q2",
-          "type": "mcq",
-          "prompt": "Les eaux rejetées par les fumeurs des dorsales sont :",
+          "type": "true_false",
+          "prompt": "Les fumeurs des dorsales océaniques rejettent des eaux à 350 degrés, riches en sulfures, où vivent des organismes.",
           "options": [
-            "À 350 degrés et riches en sulfures",
-            "À 10 degrés et pauvres en minéraux",
-            "Identiques à l'eau des geysers",
-            "Sans organismes vivants"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Les fumeurs rejettent des eaux à 350 degrés, riches en sulfures, où vivent des organismes proches des premières bactéries."
+          "explanation": "Vrai : ces organismes sont très proches des premières bactéries."
         },
         {
           "id": "terminale_a1_svt_l03_origine_vie_p03_q3",
@@ -801,16 +778,15 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l03_origine_vie_p03_q4",
-          "type": "mcq",
-          "prompt": "L'océan primitif est décrit comme :",
+          "type": "fill_words",
+          "prompt": "La vie a pu apparaître dans l’océan ___, chaud et acide ou riche en sulfures.",
           "options": [
-            "Froid et riche en oxygène",
-            "À température élevée, acide ou riche en sulfures",
-            "Identique aux océans actuels",
-            "Sans eau liquide"
+            "primitif",
+            "actuel",
+            "glacé"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Ce sont les trois traits retenus dans l'analyse des résultats."
+          "correctAnswerIndex": 0,
+          "explanation": "Des bactéries vivent aujourd’hui dans des milieux semblables : la vie a pu naître dans ces conditions hostiles."
         },
         {
           "id": "terminale_a1_svt_l03_origine_vie_p03_q5",
@@ -914,16 +890,15 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
           "paragraphText": "L'hypothèse de la soupe primitive est émise en 1920.\nElle est attribuée à Oparin et à Haldane (parfois orthographié Aldane).",
           "exercise": {
             "id": "terminale_a1_svt_l03_origine_vie_p04_q2",
-            "type": "mcq",
-            "prompt": "L'hypothèse de la soupe primitive date de :",
+            "type": "fill_words",
+            "prompt": "L’hypothèse de la soupe primitive, d’Oparin et Haldane, date de ___.",
             "options": [
-              "1953",
-              "1960",
               "1920",
+              "1953",
               "1989"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "1920 pour l'hypothèse ; 1953 pour l'expérience de Miller et Urey ; 1960 pour les nouvelles analyses des météorites."
+            "correctAnswerIndex": 0,
+            "explanation": "1920 : hypothèse de la soupe primitive ; 1953 : expérience de Miller et Urey."
           }
         },
         {
@@ -935,16 +910,15 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
           "paragraphText": "Miller et Urey provoquent des étincelles électriques dans le bouillon originel reconstitué en vase clos.\nIls reproduisent ainsi une source d'énergie agissant sur la mer et l'atmosphère primitives.",
           "exercise": {
             "id": "terminale_a1_svt_l03_origine_vie_p04_q3",
-            "type": "mcq",
-            "prompt": "Dans leur expérience, Miller et Urey provoquent :",
+            "type": "fill_words",
+            "prompt": "Miller et Urey provoquent des ___ électriques dans un bouillon qui imite l’atmosphère primitive.",
             "options": [
-              "Une baisse de température à 0 degré",
-              "Des étincelles électriques dans le bouillon originel",
-              "Une photosynthèse d'algues",
-              "Une fermentation"
+              "étincelles",
+              "coupures",
+              "pannes"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "C'est le geste expérimental central décrit dans le texte."
+            "correctAnswerIndex": 0,
+            "explanation": "Les étincelles imitent les éclairs des orages primitifs ; elles fournissent l’énergie des réactions."
           }
         },
         {
@@ -956,16 +930,14 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
           "paragraphText": "L'expérience de 1953 produit des acides aminés précis, nommés dans le texte.\nIl s'agit de la glycine et de l'alanine, obtenues à partir d'éléments minéraux.",
           "exercise": {
             "id": "terminale_a1_svt_l03_origine_vie_p04_q4",
-            "type": "mcq",
-            "prompt": "Les acides aminés obtenus par Miller et Urey sont :",
+            "type": "true_false",
+            "prompt": "Les acides aminés obtenus par Miller et Urey sont la leucine et la glutamine.",
             "options": [
-              "La leucine et la glutamine",
-              "La méthionine et l'isoleucine",
-              "La glycine et l'alanine",
-              "Aucun, l'expérience a échoué"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le texte nomme la glycine et l'alanine."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : ils ont obtenu de la glycine et de l’alanine."
           }
         },
         {
@@ -1059,42 +1031,38 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l03_origine_vie_p04_q2",
-          "type": "mcq",
-          "prompt": "L'hypothèse de la soupe primitive date de :",
+          "type": "fill_words",
+          "prompt": "L’hypothèse de la soupe primitive, d’Oparin et Haldane, date de ___.",
           "options": [
-            "1953",
-            "1960",
             "1920",
+            "1953",
             "1989"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "1920 pour l'hypothèse ; 1953 pour l'expérience de Miller et Urey ; 1960 pour les nouvelles analyses des météorites."
+          "correctAnswerIndex": 0,
+          "explanation": "1920 : hypothèse de la soupe primitive ; 1953 : expérience de Miller et Urey."
         },
         {
           "id": "terminale_a1_svt_l03_origine_vie_p04_q3",
-          "type": "mcq",
-          "prompt": "Dans leur expérience, Miller et Urey provoquent :",
+          "type": "fill_words",
+          "prompt": "Miller et Urey provoquent des ___ électriques dans un bouillon qui imite l’atmosphère primitive.",
           "options": [
-            "Une baisse de température à 0 degré",
-            "Des étincelles électriques dans le bouillon originel",
-            "Une photosynthèse d'algues",
-            "Une fermentation"
+            "étincelles",
+            "coupures",
+            "pannes"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "C'est le geste expérimental central décrit dans le texte."
+          "correctAnswerIndex": 0,
+          "explanation": "Les étincelles imitent les éclairs des orages primitifs ; elles fournissent l’énergie des réactions."
         },
         {
           "id": "terminale_a1_svt_l03_origine_vie_p04_q4",
-          "type": "mcq",
-          "prompt": "Les acides aminés obtenus par Miller et Urey sont :",
+          "type": "true_false",
+          "prompt": "Les acides aminés obtenus par Miller et Urey sont la leucine et la glutamine.",
           "options": [
-            "La leucine et la glutamine",
-            "La méthionine et l'isoleucine",
-            "La glycine et l'alanine",
-            "Aucun, l'expérience a échoué"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le texte nomme la glycine et l'alanine."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : ils ont obtenu de la glycine et de l’alanine."
         },
         {
           "id": "terminale_a1_svt_l03_origine_vie_p04_q5",
@@ -1198,16 +1166,15 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
           "paragraphText": "Depuis 1960, l'analyse des météorites a montré que l'atmosphère initiale était moins riche en méthane et en ammoniac qu'on ne le pensait.\nElle était en revanche plus riche en dioxyde de carbone, et la synthèse de molécules organiques reste possible dans ces conditions.",
           "exercise": {
             "id": "terminale_a1_svt_l03_origine_vie_p05_q2",
-            "type": "mcq",
-            "prompt": "Depuis 1960, on sait que l'atmosphère initiale était :",
+            "type": "fill_words",
+            "prompt": "Depuis 1960, on pense que l’atmosphère initiale était moins riche en méthane et en ammoniac, mais plus riche en dioxyde de ___.",
             "options": [
-              "Plus riche en méthane et en ammoniac",
-              "Moins riche en méthane et en ammoniac, mais plus riche en dioxyde de carbone",
-              "Identique à l'atmosphère actuelle",
-              "Sans dioxyde de carbone"
+              "carbone",
+              "soufre",
+              "silicium"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "C'est la révision rapportée dans le texte, à partir de l'analyse des météorites."
+            "correctAnswerIndex": 0,
+            "explanation": "Les nouvelles expériences, comme celle de Tokyo, tiennent compte de cette atmosphère riche en dioxyde de carbone."
           }
         },
         {
@@ -1240,16 +1207,15 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
           "paragraphText": "Méthode expérimentale rappelée dans l'interprétation : on peut obtenir des macromolécules par polymérisation en laboratoire.\nC'est ainsi que les expériences enchaînent les petites molécules organiques en structures plus grandes.",
           "exercise": {
             "id": "terminale_a1_svt_l03_origine_vie_p05_q4",
-            "type": "mcq",
-            "prompt": "En laboratoire, les macromolécules sont obtenues expérimentalement par :",
+            "type": "fill_words",
+            "prompt": "En laboratoire, les macromolécules sont obtenues par ___.",
             "options": [
-              "Photosynthèse",
-              "Fermentation",
-              "Polymérisation",
-              "Sédimentation"
+              "polymérisation",
+              "photosynthèse",
+              "fermentation"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le texte parle d'obtention expérimentale de macromolécules par polymérisation."
+            "correctAnswerIndex": 0,
+            "explanation": "La polymérisation enchaîne de petites molécules (comme les acides aminés) en grosses molécules."
           }
         },
         {
@@ -1261,16 +1227,14 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
           "paragraphText": "Piège majeur : aucun produit expérimental n'a manifesté une propriété fondamentale des êtres vivants.\nNi autorégulation ni reproduction n'ont été obtenues, et le passage de la molécule inerte à la cellule vivante reste totalement inconnu.",
           "exercise": {
             "id": "terminale_a1_svt_l03_origine_vie_p05_q5",
-            "type": "mcq",
-            "prompt": "Les produits obtenus expérimentalement n'ont jamais manifesté :",
+            "type": "true_false",
+            "prompt": "Les produits obtenus en laboratoire n’ont jamais montré l’autorégulation ni la reproduction, propriétés fondamentales des êtres vivants.",
             "options": [
-              "Aucune réaction chimique",
-              "Les propriétés fondamentales des êtres vivants, autorégulation et reproduction",
-              "Aucune forme observable au microscope",
-              "Aucun acide aminé"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Ni autorégulation ni reproduction n'ont été obtenues : le passage de la matière inerte au vivant reste inexpliqué."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c’est la limite des faits expérimentaux ; on n’a jamais fabriqué la vie."
           }
         },
         {
@@ -1343,16 +1307,15 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l03_origine_vie_p05_q2",
-          "type": "mcq",
-          "prompt": "Depuis 1960, on sait que l'atmosphère initiale était :",
+          "type": "fill_words",
+          "prompt": "Depuis 1960, on pense que l’atmosphère initiale était moins riche en méthane et en ammoniac, mais plus riche en dioxyde de ___.",
           "options": [
-            "Plus riche en méthane et en ammoniac",
-            "Moins riche en méthane et en ammoniac, mais plus riche en dioxyde de carbone",
-            "Identique à l'atmosphère actuelle",
-            "Sans dioxyde de carbone"
+            "carbone",
+            "soufre",
+            "silicium"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "C'est la révision rapportée dans le texte, à partir de l'analyse des météorites."
+          "correctAnswerIndex": 0,
+          "explanation": "Les nouvelles expériences, comme celle de Tokyo, tiennent compte de cette atmosphère riche en dioxyde de carbone."
         },
         {
           "id": "terminale_a1_svt_l03_origine_vie_p05_q3",
@@ -1369,29 +1332,26 @@ export const SVT_TLE_A_L03_ORIGINE_VIE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_svt_l03_origine_vie_p05_q4",
-          "type": "mcq",
-          "prompt": "En laboratoire, les macromolécules sont obtenues expérimentalement par :",
+          "type": "fill_words",
+          "prompt": "En laboratoire, les macromolécules sont obtenues par ___.",
           "options": [
-            "Photosynthèse",
-            "Fermentation",
-            "Polymérisation",
-            "Sédimentation"
+            "polymérisation",
+            "photosynthèse",
+            "fermentation"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le texte parle d'obtention expérimentale de macromolécules par polymérisation."
+          "correctAnswerIndex": 0,
+          "explanation": "La polymérisation enchaîne de petites molécules (comme les acides aminés) en grosses molécules."
         },
         {
           "id": "terminale_a1_svt_l03_origine_vie_p05_q5",
-          "type": "mcq",
-          "prompt": "Les produits obtenus expérimentalement n'ont jamais manifesté :",
+          "type": "true_false",
+          "prompt": "Les produits obtenus en laboratoire n’ont jamais montré l’autorégulation ni la reproduction, propriétés fondamentales des êtres vivants.",
           "options": [
-            "Aucune réaction chimique",
-            "Les propriétés fondamentales des êtres vivants, autorégulation et reproduction",
-            "Aucune forme observable au microscope",
-            "Aucun acide aminé"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Ni autorégulation ni reproduction n'ont été obtenues : le passage de la matière inerte au vivant reste inexpliqué."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c’est la limite des faits expérimentaux ; on n’a jamais fabriqué la vie."
         },
         {
           "id": "terminale_a1_svt_l03_origine_vie_p05_q6",

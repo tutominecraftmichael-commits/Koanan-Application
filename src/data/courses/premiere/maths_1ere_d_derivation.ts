@@ -48,16 +48,11 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "paragraphText": "• Définition : $f$ est dérivable en $x_0$ si son taux d’accroissement entre $x_0$ et $x$ admet une limite finie en $x_0$.\nCette limite finie est le nombre dérivé de $f$ en $x_0$, noté $f'(x_0)$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p01_q1",
-            "type": "mcq",
-            "prompt": "$f$ est dérivable en $x_0$ lorsque :",
-            "options": [
-              "Son taux d’accroissement admet une limite finie en $x_0$",
-              "Son taux d’accroissement tend vers $+\\infty$ en $x_0$",
-              "Elle est définie en $x_0$",
-              "Sa courbe admet une tangente verticale en $x_0$"
-            ],
+            "type": "true_false",
+            "prompt": "$f$ est dérivable en $x_0$ lorsque son taux d'accroissement admet une limite finie en $x_0$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "La définition exige une limite finie du taux d’accroissement : cette limite est $f'(x_0)$."
+            "explanation": "Vrai : cette limite finie est le nombre dérivé $f'(x_0)$."
           }
         },
         {
@@ -69,16 +64,11 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "paragraphText": "• Exemple 1 de la leçon : le taux de $f(x) = x^2 - 2$ en $3$ se simplifie en $x + 3$.\nSa limite en $3$ est $6$, un nombre réel.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p01_q2",
-            "type": "mcq",
-            "prompt": "Que vaut le nombre dérivé de $f(x) = x^2 - 2$ en $3$ ?",
-            "options": [
-              "$7$",
-              "$3$",
-              "$6$",
-              "$9$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Après simplification, le taux vaut $x + 3$, qui tend vers $6$ : $f'(3) = 6$."
+            "type": "fill_words",
+            "prompt": "Le nombre dérivé de $f(x) = x^2 - 2$ en $3$ vaut ___.",
+            "options": ["$6$","$7$","$3$","$9$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Le taux d'accroissement vaut $x + 3$, qui tend vers $6$ quand $x$ tend vers $3$."
           }
         },
         {
@@ -153,16 +143,11 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "paragraphText": "• Exemple : pour $f(x) = x^2 + 2x - 3$, le taux en $-1$ se simplifie en $x + 1$.\nSa limite en $-1$ vaut $0$ : le nombre dérivé en $-1$ est nul, sans que la fonction soit constante.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p01_q6",
-            "type": "mcq",
-            "prompt": "Pour $f(x) = x^2 + 2x - 3$, que vaut $f'(-1)$ ?",
-            "options": [
-              "$-1$",
-              "$1$",
-              "$0$",
-              "$-4$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le taux simplifié $x + 1$ tend vers $0$ en $-1$ : $f'(-1) = 0$."
+            "type": "fill_words",
+            "prompt": "Pour $f(x) = x^2 + 2x - 3$, le nombre $f'(-1)$ vaut ___.",
+            "options": ["$0$","$-1$","$1$","$-4$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$f'(x) = 2x + 2$, donc $f'(-1) = -2 + 2 = 0$."
           }
         },
         {
@@ -201,29 +186,19 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p01_q1",
-          "type": "mcq",
-          "prompt": "$f$ est dérivable en $x_0$ lorsque :",
-          "options": [
-            "Son taux d’accroissement admet une limite finie en $x_0$",
-            "Son taux d’accroissement tend vers $+\\infty$ en $x_0$",
-            "Elle est définie en $x_0$",
-            "Sa courbe admet une tangente verticale en $x_0$"
-          ],
+          "type": "true_false",
+          "prompt": "$f$ est dérivable en $x_0$ lorsque son taux d'accroissement admet une limite finie en $x_0$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "La définition exige une limite finie du taux d’accroissement : cette limite est $f'(x_0)$."
+          "explanation": "Vrai : cette limite finie est le nombre dérivé $f'(x_0)$."
         },
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p01_q2",
-          "type": "mcq",
-          "prompt": "Que vaut le nombre dérivé de $f(x) = x^2 - 2$ en $3$ ?",
-          "options": [
-            "$7$",
-            "$3$",
-            "$6$",
-            "$9$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Après simplification, le taux vaut $x + 3$, qui tend vers $6$ : $f'(3) = 6$."
+          "type": "fill_words",
+          "prompt": "Le nombre dérivé de $f(x) = x^2 - 2$ en $3$ vaut ___.",
+          "options": ["$6$","$7$","$3$","$9$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Le taux d'accroissement vaut $x + 3$, qui tend vers $6$ quand $x$ tend vers $3$."
         },
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p01_q3",
@@ -266,16 +241,11 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p01_q6",
-          "type": "mcq",
-          "prompt": "Pour $f(x) = x^2 + 2x - 3$, que vaut $f'(-1)$ ?",
-          "options": [
-            "$-1$",
-            "$1$",
-            "$0$",
-            "$-4$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le taux simplifié $x + 1$ tend vers $0$ en $-1$ : $f'(-1) = 0$."
+          "type": "fill_words",
+          "prompt": "Pour $f(x) = x^2 + 2x - 3$, le nombre $f'(-1)$ vaut ___.",
+          "options": ["$0$","$-1$","$1$","$-4$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$f'(x) = 2x + 2$, donc $f'(-1) = -2 + 2 = 0$."
         },
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p01_relier",
@@ -336,16 +306,11 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "paragraphText": "• Propriété : si $f$ est dérivable en $x_0$, sa courbe admet au point d’abscisse $x_0$ une tangente de coefficient directeur $f'(x_0)$.\nLe nombre dérivé se lit donc graphiquement comme une pente.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p02_q1",
-            "type": "mcq",
-            "prompt": "Le coefficient directeur de la tangente à la courbe de $f$ au point d’abscisse $x_0$ est :",
-            "options": [
-              "$f(x_0)$",
-              "$x_0$",
-              "$f'(x_0)$",
-              "Le produit de $f(x_0)$ par $x_0$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "C’est la propriété d’interprétation graphique du nombre dérivé."
+            "type": "fill_words",
+            "prompt": "Le coefficient directeur de la tangente à la courbe de $f$ au point d'abscisse $x_0$ est ___.",
+            "options": ["$f'(x_0)$","$f(x_0)$","$x_0$","$0$"],
+            "correctAnswerIndex": 0,
+            "explanation": "La pente de la tangente est le nombre dérivé $f'(x_0)$."
           }
         },
         {
@@ -378,16 +343,11 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "paragraphText": "• Exemple : avec $f(2) = -4$ et $f'(2) = -3$, l’équation $y = -3(x - 2) - 4$ se développe en $y = -3x + 2$.\nLa tangente est donc une droite de coefficient directeur $-3$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p02_q3",
-            "type": "mcq",
-            "prompt": "Avec $f(2) = -4$ et $f'(2) = -3$, la tangente au point d’abscisse $2$ a pour équation :",
-            "options": [
-              "$y = -3x - 4$",
-              "$y = 3x + 2$",
-              "$y = -3x + 2$",
-              "$y = -4x - 3$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "On calcule $-3(x - 2) - 4 = -3x + 6 - 4 = -3x + 2$."
+            "type": "true_false",
+            "prompt": "Avec $f(2) = -4$ et $f'(2) = -3$, la tangente au point d'abscisse $2$ a pour équation $y = -3x - 4$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : $y = -3(x - 2) + (-4) = -3x + 2$."
           }
         },
         {
@@ -420,16 +380,11 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "paragraphText": "• Piège : l’affirmation « si $f'(a) = 0$, alors la courbe de $f$ admet une tangente verticale au point d’abscisse $a$ » est fausse.\nUn coefficient directeur nul correspond à une droite horizontale.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p02_q5",
-            "type": "mcq",
-            "prompt": "Si $f'(a) = 0$, la tangente à la courbe de $f$ au point d’abscisse $a$ est :",
-            "options": [
-              "Verticale",
-              "Horizontale",
-              "Inexistante",
-              "Confondue avec la courbe"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le coefficient directeur vaut $0$ : la tangente est horizontale, jamais verticale."
+            "type": "fill_words",
+            "prompt": "Si $f'(a) = 0$, la tangente à la courbe de $f$ au point d'abscisse $a$ est ___.",
+            "options": ["horizontale","verticale","inexistante"],
+            "correctAnswerIndex": 0,
+            "explanation": "Son coefficient directeur est nul : la tangente est horizontale."
           }
         },
         {
@@ -489,16 +444,11 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p02_q1",
-          "type": "mcq",
-          "prompt": "Le coefficient directeur de la tangente à la courbe de $f$ au point d’abscisse $x_0$ est :",
-          "options": [
-            "$f(x_0)$",
-            "$x_0$",
-            "$f'(x_0)$",
-            "Le produit de $f(x_0)$ par $x_0$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "C’est la propriété d’interprétation graphique du nombre dérivé."
+          "type": "fill_words",
+          "prompt": "Le coefficient directeur de la tangente à la courbe de $f$ au point d'abscisse $x_0$ est ___.",
+          "options": ["$f'(x_0)$","$f(x_0)$","$x_0$","$0$"],
+          "correctAnswerIndex": 0,
+          "explanation": "La pente de la tangente est le nombre dérivé $f'(x_0)$."
         },
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p02_q2",
@@ -515,16 +465,11 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p02_q3",
-          "type": "mcq",
-          "prompt": "Avec $f(2) = -4$ et $f'(2) = -3$, la tangente au point d’abscisse $2$ a pour équation :",
-          "options": [
-            "$y = -3x - 4$",
-            "$y = 3x + 2$",
-            "$y = -3x + 2$",
-            "$y = -4x - 3$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "On calcule $-3(x - 2) - 4 = -3x + 6 - 4 = -3x + 2$."
+          "type": "true_false",
+          "prompt": "Avec $f(2) = -4$ et $f'(2) = -3$, la tangente au point d'abscisse $2$ a pour équation $y = -3x - 4$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : $y = -3(x - 2) + (-4) = -3x + 2$."
         },
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p02_q4",
@@ -541,16 +486,11 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p02_q5",
-          "type": "mcq",
-          "prompt": "Si $f'(a) = 0$, la tangente à la courbe de $f$ au point d’abscisse $a$ est :",
-          "options": [
-            "Verticale",
-            "Horizontale",
-            "Inexistante",
-            "Confondue avec la courbe"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le coefficient directeur vaut $0$ : la tangente est horizontale, jamais verticale."
+          "type": "fill_words",
+          "prompt": "Si $f'(a) = 0$, la tangente à la courbe de $f$ au point d'abscisse $a$ est ___.",
+          "options": ["horizontale","verticale","inexistante"],
+          "correctAnswerIndex": 0,
+          "explanation": "Son coefficient directeur est nul : la tangente est horizontale."
         },
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p02_q6",
@@ -624,16 +564,11 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "paragraphText": "• Propriété : si une fonction $f$ est dérivable en $x_0$, alors $f$ est continue en $x_0$.\nL’affirmation « toute fonction dérivable en $x_0$ est continue en $x_0$ » est donc vraie.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p03_q1",
-            "type": "mcq",
-            "prompt": "Si $f$ est dérivable en $x_0$, alors nécessairement :",
-            "options": [
-              "$f$ est continue en $x_0$",
-              "$f'(x_0) = 0$",
-              "$f$ est constante au voisinage de $x_0$",
-              "$f$ n’est pas continue en $x_0$"
-            ],
+            "type": "fill_words",
+            "prompt": "Si $f$ est dérivable en $x_0$, alors $f$ est nécessairement ___ en $x_0$.",
+            "options": ["continue","nulle","constante"],
             "correctAnswerIndex": 0,
-            "explanation": "C’est la propriété de la leçon : la dérivabilité en un point entraîne la continuité en ce point."
+            "explanation": "Toute fonction dérivable en $x_0$ est continue en $x_0$."
           }
         },
         {
@@ -666,16 +601,11 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "paragraphText": "• Exemple de la remarque : la fonction $g(x) = \\sqrt{x}$ est continue en $0$.\nPourtant son taux d’accroissement en $0$ tend vers $+\\infty$ : elle n’est pas dérivable en $0$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p03_q3",
-            "type": "mcq",
-            "prompt": "Pour $g(x) = \\sqrt{x}$ en $0$, on a :",
-            "options": [
-              "Continue et dérivable",
-              "Ni continue ni dérivable",
-              "Continue mais pas dérivable",
-              "Dérivable mais pas continue"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "C’est le contre-exemple officiel de la leçon à la réciproque de la propriété."
+            "type": "fill_words",
+            "prompt": "En $0$, la fonction $g(x) = \\sqrt{x}$ est continue mais pas ___.",
+            "options": ["dérivable","définie","positive"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\sqrt{0} = 0$ et $g$ est continue en $0$, mais son taux d'accroissement $\\frac{1}{\\sqrt{x}}$ tend vers $+\\infty$."
           }
         },
         {
@@ -708,16 +638,11 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "paragraphText": "• Bilan : Faux pour « continue implique dérivable », Vrai pour « non continue implique non dérivable », Vrai pour « dérivable implique continue ».\nLes deux dernières affirmations disent la même chose, sous deux formes équivalentes.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p03_q5",
-            "type": "mcq",
-            "prompt": "L’affirmation « toute fonction dérivable en $x_0$ est continue en $x_0$ » est :",
-            "options": [
-              "Vraie",
-              "Fausse",
-              "Vraie seulement en $0$",
-              "Impossible à juger"
-            ],
+            "type": "true_false",
+            "prompt": "Toute fonction dérivable en $x_0$ est continue en $x_0$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "C’est exactement la propriété : la dérivabilité en un point entraîne la continuité en ce point."
+            "explanation": "Vrai ; en revanche, la réciproque est fausse (exemple : $\\sqrt{x}$ en $0$)."
           }
         },
         {
@@ -777,16 +702,11 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p03_q1",
-          "type": "mcq",
-          "prompt": "Si $f$ est dérivable en $x_0$, alors nécessairement :",
-          "options": [
-            "$f$ est continue en $x_0$",
-            "$f'(x_0) = 0$",
-            "$f$ est constante au voisinage de $x_0$",
-            "$f$ n’est pas continue en $x_0$"
-          ],
+          "type": "fill_words",
+          "prompt": "Si $f$ est dérivable en $x_0$, alors $f$ est nécessairement ___ en $x_0$.",
+          "options": ["continue","nulle","constante"],
           "correctAnswerIndex": 0,
-          "explanation": "C’est la propriété de la leçon : la dérivabilité en un point entraîne la continuité en ce point."
+          "explanation": "Toute fonction dérivable en $x_0$ est continue en $x_0$."
         },
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p03_q2",
@@ -803,16 +723,11 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p03_q3",
-          "type": "mcq",
-          "prompt": "Pour $g(x) = \\sqrt{x}$ en $0$, on a :",
-          "options": [
-            "Continue et dérivable",
-            "Ni continue ni dérivable",
-            "Continue mais pas dérivable",
-            "Dérivable mais pas continue"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "C’est le contre-exemple officiel de la leçon à la réciproque de la propriété."
+          "type": "fill_words",
+          "prompt": "En $0$, la fonction $g(x) = \\sqrt{x}$ est continue mais pas ___.",
+          "options": ["dérivable","définie","positive"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\sqrt{0} = 0$ et $g$ est continue en $0$, mais son taux d'accroissement $\\frac{1}{\\sqrt{x}}$ tend vers $+\\infty$."
         },
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p03_q4",
@@ -829,16 +744,11 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p03_q5",
-          "type": "mcq",
-          "prompt": "L’affirmation « toute fonction dérivable en $x_0$ est continue en $x_0$ » est :",
-          "options": [
-            "Vraie",
-            "Fausse",
-            "Vraie seulement en $0$",
-            "Impossible à juger"
-          ],
+          "type": "true_false",
+          "prompt": "Toute fonction dérivable en $x_0$ est continue en $x_0$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "C’est exactement la propriété : la dérivabilité en un point entraîne la continuité en ce point."
+          "explanation": "Vrai ; en revanche, la réciproque est fausse (exemple : $\\sqrt{x}$ en $0$)."
         },
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p03_q6",
@@ -944,16 +854,11 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "paragraphText": "• Exemple de la leçon : pour $g(x) = x^3$, le taux en $x_0$ se factorise et tend vers trois fois le carré de $x_0$.\nDonc $g'(x_0)$ vaut cette limite, pour tout réel $x_0$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p04_q2",
-            "type": "mcq",
-            "prompt": "Pour $g(x) = x^3$, que vaut $g'(x_0)$ pour un réel $x_0$ quelconque ?",
-            "options": [
-              "$x_0^3$",
-              "$3x_0$",
-              "$3x_0^2$",
-              "$x_0^2$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "La limite du taux est trois fois le carré de $x_0$ : la fonction dérivée de $g$ est $x \\mapsto 3x^2$."
+            "type": "fill_words",
+            "prompt": "Pour $g(x) = x^3$, on a $g'(x_0) =$ ___ pour tout réel $x_0$.",
+            "options": ["$3x_0^2$","$x_0^3$","$3x_0$","$x_0^2$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$(x^n)' = nx^{n-1}$, donc $(x^3)' = 3x^2$."
           }
         },
         {
@@ -965,16 +870,11 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "paragraphText": "• Formule de référence : la fonction $x \\mapsto x^n$, pour $n$ entier naturel non nul, a pour dérivée la fonction $x \\mapsto n x^{n - 1}$, sur $\\mathbb{R}$.\nPour $n = 4$, on obtient la dérivée de $x^4$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p04_q3",
-            "type": "mcq",
-            "prompt": "Quelle est la fonction dérivée de $x \\mapsto x^4$ ?",
-            "options": [
-              "$4x^3$",
-              "$x^3$",
-              "$4x^4$",
-              "$3x^4$"
-            ],
+            "type": "fill_words",
+            "prompt": "La fonction dérivée de $x \\mapsto x^4$ est $x \\mapsto$ ___.",
+            "options": ["$4x^3$","$x^3$","$4x^4$","$3x^4$"],
             "correctAnswerIndex": 0,
-            "explanation": "On applique la formule avec $n = 4$ : $4 \\times x^{4 - 1} = 4x^3$."
+            "explanation": "$(x^4)' = 4x^3$."
           }
         },
         {
@@ -1007,16 +907,11 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "paragraphText": "• Formules de référence : le sinus a pour dérivée le cosinus, et le cosinus a pour dérivée l’opposé du sinus, sur $\\mathbb{R}$.\nAttention au signe moins, qui n’apparaît que pour la dérivée du cosinus.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p04_q5",
-            "type": "mcq",
-            "prompt": "Quelle est la fonction dérivée du cosinus ?",
-            "options": [
-              "Le sinus",
-              "L’opposé du sinus",
-              "Le cosinus",
-              "L’opposé du cosinus"
-            ],
+            "type": "true_false",
+            "prompt": "La fonction dérivée du cosinus est le sinus.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "Le tableau de référence donne : la dérivée de $\\cos x$ est $-\\sin x$."
+            "explanation": "Faux : $(\\cos x)' = -\\sin x$, l'opposé du sinus."
           }
         },
         {
@@ -1089,29 +984,19 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p04_q2",
-          "type": "mcq",
-          "prompt": "Pour $g(x) = x^3$, que vaut $g'(x_0)$ pour un réel $x_0$ quelconque ?",
-          "options": [
-            "$x_0^3$",
-            "$3x_0$",
-            "$3x_0^2$",
-            "$x_0^2$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "La limite du taux est trois fois le carré de $x_0$ : la fonction dérivée de $g$ est $x \\mapsto 3x^2$."
+          "type": "fill_words",
+          "prompt": "Pour $g(x) = x^3$, on a $g'(x_0) =$ ___ pour tout réel $x_0$.",
+          "options": ["$3x_0^2$","$x_0^3$","$3x_0$","$x_0^2$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$(x^n)' = nx^{n-1}$, donc $(x^3)' = 3x^2$."
         },
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p04_q3",
-          "type": "mcq",
-          "prompt": "Quelle est la fonction dérivée de $x \\mapsto x^4$ ?",
-          "options": [
-            "$4x^3$",
-            "$x^3$",
-            "$4x^4$",
-            "$3x^4$"
-          ],
+          "type": "fill_words",
+          "prompt": "La fonction dérivée de $x \\mapsto x^4$ est $x \\mapsto$ ___.",
+          "options": ["$4x^3$","$x^3$","$4x^4$","$3x^4$"],
           "correctAnswerIndex": 0,
-          "explanation": "On applique la formule avec $n = 4$ : $4 \\times x^{4 - 1} = 4x^3$."
+          "explanation": "$(x^4)' = 4x^3$."
         },
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p04_q4",
@@ -1128,16 +1013,11 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p04_q5",
-          "type": "mcq",
-          "prompt": "Quelle est la fonction dérivée du cosinus ?",
-          "options": [
-            "Le sinus",
-            "L’opposé du sinus",
-            "Le cosinus",
-            "L’opposé du cosinus"
-          ],
+          "type": "true_false",
+          "prompt": "La fonction dérivée du cosinus est le sinus.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "Le tableau de référence donne : la dérivée de $\\cos x$ est $-\\sin x$."
+          "explanation": "Faux : $(\\cos x)' = -\\sin x$, l'opposé du sinus."
         },
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p04_q6",
@@ -1221,16 +1101,11 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "paragraphText": "• Propriété : la dérivée de $u + v$ est $u' + v'$ et celle de $au$ est $a$ fois $u'$.\nC’est ce qui permet de dériver terme à terme une fonction comme $x^3 + \\frac{1}{x} + \\cos x$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p05_q1",
-            "type": "mcq",
-            "prompt": "La dérivée de la fonction $u + v$ est :",
-            "options": [
-              "$u' + v'$",
-              "$u'v'$",
-              "$uv'$ seulement",
-              "$u' - v'$"
-            ],
+            "type": "fill_words",
+            "prompt": "La dérivée de la fonction $u + v$ est ___.",
+            "options": ["$u' + v'$","$u'v'$","$u' - v'$","$uv'$"],
             "correctAnswerIndex": 0,
-            "explanation": "La dérivée d’une somme est la somme des dérivées."
+            "explanation": "La dérivée d'une somme est la somme des dérivées."
           }
         },
         {
@@ -1242,16 +1117,11 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "paragraphText": "• Propriété : la dérivée du produit $uv$ est $u'v + uv'$.\nChaque facteur est dérivé à tour de rôle, l’autre restant inchangé.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p05_q2",
-            "type": "mcq",
-            "prompt": "La dérivée du produit $uv$ est :",
-            "options": [
-              "$u'v'$",
-              "$u'v + uv'$",
-              "$u'v - uv'$",
-              "$uv$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "C’est la formule du tableau des opérations : $(uv)' = u'v + uv'$."
+            "type": "fill_words",
+            "prompt": "La dérivée du produit $uv$ est ___.",
+            "options": ["$u'v + uv'$","$u'v'$","$u'v - uv'$","$uv$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$(uv)' = u'v + uv'$ ; ce n'est pas le produit des dérivées."
           }
         },
         {
@@ -1305,16 +1175,11 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "paragraphText": "• Exemple : $f(x) = x^3 + \\frac{1}{x} + \\cos(x)$ est dérivable sur $\\mathbb{R}^*$ et, pour tout $x$ de cet ensemble, $f'(x) = 3x^2 - \\frac{1}{x^2} - \\sin(x)$.\nOn y reconnaît les dérivées de $x^3$, de l’inverse de $x$ et du cosinus.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p05_q5",
-            "type": "mcq",
-            "prompt": "Pour $f(x) = x^3 + \\frac{1}{x} + \\cos(x)$, $f'(x)$ vaut :",
-            "options": [
-              "$3x^2 - \\frac{1}{x^2} - \\sin(x)$",
-              "$3x^2 + \\frac{1}{x^2} + \\sin(x)$",
-              "$3x^2 - \\frac{1}{x^2} + \\sin(x)$",
-              "$x^2 - \\frac{1}{x} - \\sin(x)$"
-            ],
+            "type": "true_false",
+            "prompt": "Pour $f(x) = x^3 + \\frac{1}{x} + \\cos(x)$, on a $f'(x) = 3x^2 - \\frac{1}{x^2} - \\sin(x)$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "Terme à terme : $3x^2$ pour le cube, moins l’inverse de $x^2$ pour l’inverse, moins le sinus pour le cosinus."
+            "explanation": "Vrai : $(x^3)' = 3x^2$, $\\left(\\frac{1}{x}\\right)' = -\\frac{1}{x^2}$ et $(\\cos x)' = -\\sin x$."
           }
         },
         {
@@ -1374,29 +1239,19 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p05_q1",
-          "type": "mcq",
-          "prompt": "La dérivée de la fonction $u + v$ est :",
-          "options": [
-            "$u' + v'$",
-            "$u'v'$",
-            "$uv'$ seulement",
-            "$u' - v'$"
-          ],
+          "type": "fill_words",
+          "prompt": "La dérivée de la fonction $u + v$ est ___.",
+          "options": ["$u' + v'$","$u'v'$","$u' - v'$","$uv'$"],
           "correctAnswerIndex": 0,
-          "explanation": "La dérivée d’une somme est la somme des dérivées."
+          "explanation": "La dérivée d'une somme est la somme des dérivées."
         },
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p05_q2",
-          "type": "mcq",
-          "prompt": "La dérivée du produit $uv$ est :",
-          "options": [
-            "$u'v'$",
-            "$u'v + uv'$",
-            "$u'v - uv'$",
-            "$uv$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "C’est la formule du tableau des opérations : $(uv)' = u'v + uv'$."
+          "type": "fill_words",
+          "prompt": "La dérivée du produit $uv$ est ___.",
+          "options": ["$u'v + uv'$","$u'v'$","$u'v - uv'$","$uv$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$(uv)' = u'v + uv'$ ; ce n'est pas le produit des dérivées."
         },
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p05_q3",
@@ -1426,16 +1281,11 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p05_q5",
-          "type": "mcq",
-          "prompt": "Pour $f(x) = x^3 + \\frac{1}{x} + \\cos(x)$, $f'(x)$ vaut :",
-          "options": [
-            "$3x^2 - \\frac{1}{x^2} - \\sin(x)$",
-            "$3x^2 + \\frac{1}{x^2} + \\sin(x)$",
-            "$3x^2 - \\frac{1}{x^2} + \\sin(x)$",
-            "$x^2 - \\frac{1}{x} - \\sin(x)$"
-          ],
+          "type": "true_false",
+          "prompt": "Pour $f(x) = x^3 + \\frac{1}{x} + \\cos(x)$, on a $f'(x) = 3x^2 - \\frac{1}{x^2} - \\sin(x)$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Terme à terme : $3x^2$ pour le cube, moins l’inverse de $x^2$ pour l’inverse, moins le sinus pour le cosinus."
+          "explanation": "Vrai : $(x^3)' = 3x^2$, $\\left(\\frac{1}{x}\\right)' = -\\frac{1}{x^2}$ et $(\\cos x)' = -\\sin x$."
         },
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p05_q6",
@@ -1509,16 +1359,11 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "paragraphText": "• Propriété 1 : $f$ est croissante sur $K$ si et seulement si $f'$ est positive sur $K$, et décroissante sur $K$ si et seulement si $f'$ est négative sur $K$.\nSi $f'$ est nulle sur $K$, alors $f$ est constante sur $K$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p06_q1",
-            "type": "mcq",
-            "prompt": "Si $f'$ est positive sur l’intervalle $K$, alors $f$ est :",
-            "options": [
-              "Décroissante sur $K$",
-              "Constante sur $K$",
-              "Croissante sur $K$",
-              "Positive sur $K$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "C’est la propriété 1 : le signe positif de la dérivée donne la croissance de la fonction."
+            "type": "fill_words",
+            "prompt": "Si $f'$ est positive sur l'intervalle $K$, alors $f$ est ___ sur $K$.",
+            "options": ["croissante","décroissante","constante","positive"],
+            "correctAnswerIndex": 0,
+            "explanation": "Le signe de la dérivée donne le sens de variation : $f' \\geq 0$ donne $f$ croissante."
           }
         },
         {
@@ -1572,16 +1417,11 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "paragraphText": "• Étude de signe : pour $f(x) = x^3 - 3x$, $f'(x) = 3(x + 1)(x - 1)$ s’annule en $-1$ et en $1$ et est négatif entre ces deux valeurs.\nUne dérivée strictement négative sur un intervalle rend la fonction strictement décroissante sur cet intervalle.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p06_q4",
-            "type": "mcq",
-            "prompt": "Sur quel intervalle la fonction $f(x) = x^3 - 3x$ est-elle strictement décroissante ?",
-            "options": [
-              "$]-\\infty ; -1[$",
-              "$]1 ; +\\infty[$",
-              "$\\mathbb{R}$ tout entier",
-              "$]-1 ; 1[$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "La dérivée y est strictement négative : $f$ est strictement décroissante sur $]-1 ; 1[$."
+            "type": "fill_words",
+            "prompt": "La fonction $f(x) = x^3 - 3x$, de dérivée $3(x + 1)(x - 1)$, est strictement décroissante sur ___.",
+            "options": ["$]-1 ; 1[$","$]1 ; +\\infty[$","$]-\\infty ; -1[$","$\\mathbb{R}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$3(x + 1)(x - 1) < 0$ entre les racines $-1$ et $1$."
           }
         },
         {
@@ -1614,16 +1454,11 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "paragraphText": "• Piège : l’affirmation « si la fonction $f$ est positive sur un intervalle $K$, alors $f$ est croissante sur $K$ » est fausse.\nC’est le signe de la dérivée, et non celui de la fonction, qui décide des variations.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p06_q6",
-            "type": "mcq",
-            "prompt": "L’affirmation « si $f$ est positive sur $K$, alors $f$ est croissante sur $K$ » est :",
-            "options": [
-              "Vraie",
-              "Fausse, ce sont les variations que donne le signe de $f'$",
-              "Vraie si $K$ est borné",
-              "Non traitée dans la leçon"
-            ],
+            "type": "true_false",
+            "prompt": "Si une fonction $f$ est positive sur un intervalle $K$, alors $f$ est croissante sur $K$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "Faux : la positivité de $f$ ne dit rien de ses variations ; par exemple $\\frac{1}{x}$ est positive et décroissante sur $]0 ; +\\infty[$."
+            "explanation": "Faux : c'est le signe de la dérivée $f'$ qui donne les variations, pas le signe de $f$."
           }
         },
         {
@@ -1662,16 +1497,11 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p06_q1",
-          "type": "mcq",
-          "prompt": "Si $f'$ est positive sur l’intervalle $K$, alors $f$ est :",
-          "options": [
-            "Décroissante sur $K$",
-            "Constante sur $K$",
-            "Croissante sur $K$",
-            "Positive sur $K$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "C’est la propriété 1 : le signe positif de la dérivée donne la croissance de la fonction."
+          "type": "fill_words",
+          "prompt": "Si $f'$ est positive sur l'intervalle $K$, alors $f$ est ___ sur $K$.",
+          "options": ["croissante","décroissante","constante","positive"],
+          "correctAnswerIndex": 0,
+          "explanation": "Le signe de la dérivée donne le sens de variation : $f' \\geq 0$ donne $f$ croissante."
         },
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p06_q2",
@@ -1701,16 +1531,11 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p06_q4",
-          "type": "mcq",
-          "prompt": "Sur quel intervalle la fonction $f(x) = x^3 - 3x$ est-elle strictement décroissante ?",
-          "options": [
-            "$]-\\infty ; -1[$",
-            "$]1 ; +\\infty[$",
-            "$\\mathbb{R}$ tout entier",
-            "$]-1 ; 1[$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "La dérivée y est strictement négative : $f$ est strictement décroissante sur $]-1 ; 1[$."
+          "type": "fill_words",
+          "prompt": "La fonction $f(x) = x^3 - 3x$, de dérivée $3(x + 1)(x - 1)$, est strictement décroissante sur ___.",
+          "options": ["$]-1 ; 1[$","$]1 ; +\\infty[$","$]-\\infty ; -1[$","$\\mathbb{R}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$3(x + 1)(x - 1) < 0$ entre les racines $-1$ et $1$."
         },
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p06_q5",
@@ -1727,16 +1552,11 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p06_q6",
-          "type": "mcq",
-          "prompt": "L’affirmation « si $f$ est positive sur $K$, alors $f$ est croissante sur $K$ » est :",
-          "options": [
-            "Vraie",
-            "Fausse, ce sont les variations que donne le signe de $f'$",
-            "Vraie si $K$ est borné",
-            "Non traitée dans la leçon"
-          ],
+          "type": "true_false",
+          "prompt": "Si une fonction $f$ est positive sur un intervalle $K$, alors $f$ est croissante sur $K$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "Faux : la positivité de $f$ ne dit rien de ses variations ; par exemple $\\frac{1}{x}$ est positive et décroissante sur $]0 ; +\\infty[$."
+          "explanation": "Faux : c'est le signe de la dérivée $f'$ qui donne les variations, pas le signe de $f$."
         },
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p06_relier",
@@ -1820,16 +1640,11 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "paragraphText": "• Tableau de la propriété : si la dérivée est positive avant $x_0$, nulle en $x_0$ et négative après, la fonction monte puis descend.\nLa valeur $f(x_0)$ est alors un maximum relatif.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p07_q2",
-            "type": "mcq",
-            "prompt": "Si $f'$ passe du signe plus au signe moins en $x_0$ en s’annulant, alors $f(x_0)$ est :",
-            "options": [
-              "Un minimum relatif",
-              "Ni un maximum ni un minimum",
-              "Un maximum relatif",
-              "La valeur de la dérivée"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Monter puis descendre donne un maximum relatif en $x_0$."
+            "type": "fill_words",
+            "prompt": "Si $f'$ s'annule en $x_0$ en passant du signe plus au signe moins, alors $f(x_0)$ est un ___ relatif.",
+            "options": ["maximum","minimum","zéro"],
+            "correctAnswerIndex": 0,
+            "explanation": "$f$ croît puis décroît : $f(x_0)$ est un maximum relatif."
           }
         },
         {
@@ -1841,16 +1656,11 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "paragraphText": "• Tableau de la propriété : si la dérivée est négative avant $x_0$, nulle en $x_0$ et positive après, la fonction descend puis monte.\nLa valeur $f(x_0)$ est alors un minimum relatif.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p07_q3",
-            "type": "mcq",
-            "prompt": "Si $f'$ passe du signe moins au signe plus en $x_0$ en s’annulant, alors $f(x_0)$ est :",
-            "options": [
-              "Un maximum relatif",
-              "Un minimum relatif",
-              "Toujours nul",
-              "La pente de la tangente"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Descendre puis monter donne un minimum relatif en $x_0$."
+            "type": "fill_words",
+            "prompt": "Si $f'$ s'annule en $x_0$ en passant du signe moins au signe plus, alors $f(x_0)$ est un ___ relatif.",
+            "options": ["minimum","maximum","zéro"],
+            "correctAnswerIndex": 0,
+            "explanation": "$f$ décroît puis croît : $f(x_0)$ est un minimum relatif."
           }
         },
         {
@@ -1883,16 +1693,11 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "paragraphText": "• Exemple : la fonction $h(x) = \\frac{1}{3}x^3 - x^2 - 3x + 2$ a pour dérivée $(x + 1)(x - 3)$ ; elle croît, puis décroît, puis croît.\nSon maximum relatif est atteint en $-1$ et son minimum relatif en $3$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p07_q5",
-            "type": "mcq",
-            "prompt": "Que vaut le maximum relatif de la fonction $h(x) = \\frac{1}{3}x^3 - x^2 - 3x + 2$, de dérivée $(x + 1)(x - 3)$ ?",
-            "options": [
-              "Onze tiers, atteint en $-1$",
-              "Moins sept, atteint en $3$",
-              "Deux, atteint en $0$",
-              "Onze tiers, atteint en $3$"
-            ],
+            "type": "true_false",
+            "prompt": "La fonction $h(x) = \\frac{1}{3}x^3 - x^2 - 3x + 2$, de dérivée $(x + 1)(x - 3)$, admet en $-1$ un maximum relatif égal à $\\frac{11}{3}$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "Le tableau de variation donne un maximum relatif de onze tiers en $-1$, et un minimum relatif de moins sept en $3$."
+            "explanation": "Vrai : $h'$ passe de $+$ à $-$ en $-1$, et $h(-1) = -\\frac{1}{3} - 1 + 3 + 2 = \\frac{11}{3}$."
           }
         },
         {
@@ -1965,29 +1770,19 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p07_q2",
-          "type": "mcq",
-          "prompt": "Si $f'$ passe du signe plus au signe moins en $x_0$ en s’annulant, alors $f(x_0)$ est :",
-          "options": [
-            "Un minimum relatif",
-            "Ni un maximum ni un minimum",
-            "Un maximum relatif",
-            "La valeur de la dérivée"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Monter puis descendre donne un maximum relatif en $x_0$."
+          "type": "fill_words",
+          "prompt": "Si $f'$ s'annule en $x_0$ en passant du signe plus au signe moins, alors $f(x_0)$ est un ___ relatif.",
+          "options": ["maximum","minimum","zéro"],
+          "correctAnswerIndex": 0,
+          "explanation": "$f$ croît puis décroît : $f(x_0)$ est un maximum relatif."
         },
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p07_q3",
-          "type": "mcq",
-          "prompt": "Si $f'$ passe du signe moins au signe plus en $x_0$ en s’annulant, alors $f(x_0)$ est :",
-          "options": [
-            "Un maximum relatif",
-            "Un minimum relatif",
-            "Toujours nul",
-            "La pente de la tangente"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Descendre puis monter donne un minimum relatif en $x_0$."
+          "type": "fill_words",
+          "prompt": "Si $f'$ s'annule en $x_0$ en passant du signe moins au signe plus, alors $f(x_0)$ est un ___ relatif.",
+          "options": ["minimum","maximum","zéro"],
+          "correctAnswerIndex": 0,
+          "explanation": "$f$ décroît puis croît : $f(x_0)$ est un minimum relatif."
         },
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p07_q4",
@@ -2004,16 +1799,11 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p07_q5",
-          "type": "mcq",
-          "prompt": "Que vaut le maximum relatif de la fonction $h(x) = \\frac{1}{3}x^3 - x^2 - 3x + 2$, de dérivée $(x + 1)(x - 3)$ ?",
-          "options": [
-            "Onze tiers, atteint en $-1$",
-            "Moins sept, atteint en $3$",
-            "Deux, atteint en $0$",
-            "Onze tiers, atteint en $3$"
-          ],
+          "type": "true_false",
+          "prompt": "La fonction $h(x) = \\frac{1}{3}x^3 - x^2 - 3x + 2$, de dérivée $(x + 1)(x - 3)$, admet en $-1$ un maximum relatif égal à $\\frac{11}{3}$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Le tableau de variation donne un maximum relatif de onze tiers en $-1$, et un minimum relatif de moins sept en $3$."
+          "explanation": "Vrai : $h'$ passe de $+$ à $-$ en $-1$, et $h(-1) = -\\frac{1}{3} - 1 + 3 + 2 = \\frac{11}{3}$."
         },
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p07_q6",

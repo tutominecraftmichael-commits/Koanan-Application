@@ -67,15 +67,15 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
           "paragraphText": "La population mondiale est passée de 1 milliard d'habitants en 1800 à 2,5 milliards en 1950.\nElle a franchi le cap des 8 milliards d'habitants en 2022.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p01_q2",
-            "type": "mcq",
-            "prompt": "La population mondiale en 1950 est de :",
+            "type": "fill_words",
+            "prompt": "En 1950, la population mondiale est de ___ milliards d'habitants.",
             "options": [
-              "1 milliard d'habitants",
-              "2,5 milliards d'habitants",
-              "8 milliards d'habitants",
-              "5 milliards d'habitants"
+              "2,5",
+              "1",
+              "5",
+              "8"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "1 milliard en 1800, 2,5 milliards en 1950, plus de 8 milliards depuis 2022."
           }
         },
@@ -130,16 +130,14 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
           "paragraphText": "Piège : la croissance n'a pas toujours été forte, et elle n'est pas la même partout.\nElle est très lente avant 1800, et la suite de la leçon montre une croissance à double vitesse selon les pays.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p01_q5",
-            "type": "mcq",
-            "prompt": "Quelle affirmation est fausse ?",
+            "type": "true_false",
+            "prompt": "La croissance démographique mondiale a toujours été rapide.",
             "options": [
-              "Avant 1800, la croissance est très lente",
-              "La croissance démographique a toujours été rapide",
-              "La population mondiale dépasse 8 milliards depuis 2022",
-              "La croissance s'accélère au XXe siècle"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Avant 1800, la croissance est très lente : elle n'a donc pas toujours été rapide."
+            "explanation": "Faux : avant 1800, elle est très lente ; elle s'accélère au XXe siècle."
           }
         },
         {
@@ -151,15 +149,15 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
           "paragraphText": "Exemple de repère récent du tableau : la population mondiale atteint 7 milliards d'habitants en 2012, puis 7,6 milliards en 2017.\nCes chiffres illustrent le rythme actuel de l'explosion démographique.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p01_q6",
-            "type": "mcq",
-            "prompt": "Quel repère récent correspond à la population mondiale en 2012 ?",
+            "type": "fill_words",
+            "prompt": "En 2012, la population mondiale atteint ___ milliards d'habitants.",
             "options": [
-              "5 milliards",
-              "6 milliards",
-              "7 milliards",
-              "7,6 milliards"
+              "7",
+              "5",
+              "6",
+              "7,6"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "7 milliards en 2012, puis 7,6 milliards en 2017."
           }
         },
@@ -212,15 +210,15 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
         },
         {
           "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p01_q2",
-          "type": "mcq",
-          "prompt": "La population mondiale en 1950 est de :",
+          "type": "fill_words",
+          "prompt": "En 1950, la population mondiale est de ___ milliards d'habitants.",
           "options": [
-            "1 milliard d'habitants",
-            "2,5 milliards d'habitants",
-            "8 milliards d'habitants",
-            "5 milliards d'habitants"
+            "2,5",
+            "1",
+            "5",
+            "8"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "1 milliard en 1800, 2,5 milliards en 1950, plus de 8 milliards depuis 2022."
         },
         {
@@ -251,28 +249,26 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
         },
         {
           "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p01_q5",
-          "type": "mcq",
-          "prompt": "Quelle affirmation est fausse ?",
+          "type": "true_false",
+          "prompt": "La croissance démographique mondiale a toujours été rapide.",
           "options": [
-            "Avant 1800, la croissance est très lente",
-            "La croissance démographique a toujours été rapide",
-            "La population mondiale dépasse 8 milliards depuis 2022",
-            "La croissance s'accélère au XXe siècle"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Avant 1800, la croissance est très lente : elle n'a donc pas toujours été rapide."
+          "explanation": "Faux : avant 1800, elle est très lente ; elle s'accélère au XXe siècle."
         },
         {
           "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p01_q6",
-          "type": "mcq",
-          "prompt": "Quel repère récent correspond à la population mondiale en 2012 ?",
+          "type": "fill_words",
+          "prompt": "En 2012, la population mondiale atteint ___ milliards d'habitants.",
           "options": [
-            "5 milliards",
-            "6 milliards",
-            "7 milliards",
-            "7,6 milliards"
+            "7",
+            "5",
+            "6",
+            "7,6"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "7 milliards en 2012, puis 7,6 milliards en 2017."
         },
         {
@@ -351,15 +347,15 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
           "paragraphText": "Première raison donnée par la leçon : l'impact du développement économique.\nIl se traduit par des coûts élevés de la vie et de l'éducation des enfants, l'émancipation de la femme et le changement des mentalités.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p02_q2",
-            "type": "mcq",
-            "prompt": "Lequel de ces éléments relève de l'impact du développement économique ?",
+            "type": "fill_words",
+            "prompt": "Dans les pays développés, les coûts élevés de la vie et de l'___ des enfants freinent la natalité.",
             "options": [
-              "Les mariages précoces",
-              "Les coûts élevés de la vie et de l'éducation des enfants",
-              "Le rejet des contraceptifs",
-              "Les pratiques religieuses natalistes"
+              "éducation",
+              "adoption",
+              "élection",
+              "émigration"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Coût de la vie, coût de l'éducation, émancipation de la femme et mentalités nouvelles freinent les naissances dans les pays développés."
           }
         },
@@ -372,15 +368,15 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
           "paragraphText": "Les pays développés adoptent des politiques antinatalistes.\nElles reposent sur l'utilisation de méthodes contraceptives et sur le planning familial.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p02_q3",
-            "type": "mcq",
-            "prompt": "Les politiques antinatalistes des pays développés reposent sur :",
+            "type": "fill_words",
+            "prompt": "Les politiques antinatalistes des pays développés reposent sur les méthodes contraceptives et le ___ familial.",
             "options": [
-              "L'interdiction de la contraception",
-              "L'encouragement des mariages précoces",
-              "L'utilisation de méthodes contraceptives et le planning familial",
-              "La réduction des allocations familiales"
+              "planning",
+              "budget",
+              "repas",
+              "jardin"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Contraceptifs et planning familial : ce sont les instruments cités par la leçon."
           }
         },
@@ -414,16 +410,14 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
           "paragraphText": "Piège : attribuer l'explosion démographique aux pays développés.\nLa leçon oppose une croissance lente dans les pays développés à une explosion démographique dans les pays en développement.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p02_q5",
-            "type": "mcq",
-            "prompt": "Dans quels pays la croissance démographique est-elle lente ?",
+            "type": "true_false",
+            "prompt": "La croissance démographique est lente dans les pays développés.",
             "options": [
-              "Dans les pays en développement",
-              "Dans les pays développés",
-              "Dans les pays du tiers-monde",
-              "En Afrique de l'Ouest"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Croissance lente dans les pays développés, explosion dans les pays en développement : c'est la double vitesse de la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : leur transition démographique est achevée, la natalité et la mortalité sont basses."
           }
         },
         {
@@ -496,28 +490,28 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
         },
         {
           "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p02_q2",
-          "type": "mcq",
-          "prompt": "Lequel de ces éléments relève de l'impact du développement économique ?",
+          "type": "fill_words",
+          "prompt": "Dans les pays développés, les coûts élevés de la vie et de l'___ des enfants freinent la natalité.",
           "options": [
-            "Les mariages précoces",
-            "Les coûts élevés de la vie et de l'éducation des enfants",
-            "Le rejet des contraceptifs",
-            "Les pratiques religieuses natalistes"
+            "éducation",
+            "adoption",
+            "élection",
+            "émigration"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Coût de la vie, coût de l'éducation, émancipation de la femme et mentalités nouvelles freinent les naissances dans les pays développés."
         },
         {
           "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p02_q3",
-          "type": "mcq",
-          "prompt": "Les politiques antinatalistes des pays développés reposent sur :",
+          "type": "fill_words",
+          "prompt": "Les politiques antinatalistes des pays développés reposent sur les méthodes contraceptives et le ___ familial.",
           "options": [
-            "L'interdiction de la contraception",
-            "L'encouragement des mariages précoces",
-            "L'utilisation de méthodes contraceptives et le planning familial",
-            "La réduction des allocations familiales"
+            "planning",
+            "budget",
+            "repas",
+            "jardin"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Contraceptifs et planning familial : ce sont les instruments cités par la leçon."
         },
         {
@@ -535,16 +529,14 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
         },
         {
           "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p02_q5",
-          "type": "mcq",
-          "prompt": "Dans quels pays la croissance démographique est-elle lente ?",
+          "type": "true_false",
+          "prompt": "La croissance démographique est lente dans les pays développés.",
           "options": [
-            "Dans les pays en développement",
-            "Dans les pays développés",
-            "Dans les pays du tiers-monde",
-            "En Afrique de l'Ouest"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Croissance lente dans les pays développés, explosion dans les pays en développement : c'est la double vitesse de la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : leur transition démographique est achevée, la natalité et la mortalité sont basses."
         },
         {
           "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p02_q6",
@@ -614,13 +606,13 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
           "paragraphText": "• Explosion démographique : croissance très rapide de la population, caractéristique des pays en développement.\nElle résulte d'une mortalité en baisse et d'une natalité toujours élevée.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p03_q1",
-            "type": "mcq",
-            "prompt": "L'explosion démographique désigne :",
+            "type": "fill_words",
+            "prompt": "Une croissance très rapide de la population s'appelle une ___ démographique.",
             "options": [
-              "Une croissance très rapide de la population",
-              "Une baisse de la population",
-              "Un vieillissement accéléré",
-              "Une répartition égale de la population"
+              "explosion",
+              "transition",
+              "pyramide",
+              "baisse"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Explosion égale croissance accélérée, comme celle des pays en développement."
@@ -635,15 +627,15 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
           "paragraphText": "Le taux de mortalité est descendu à 8,4 décès pour 1000 habitants.\nLe taux de natalité reste élevé : 28,2 pour 1000 habitants en 2020.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p03_q2",
-            "type": "mcq",
-            "prompt": "En 2020, le taux de natalité dans les pays en développement est de :",
+            "type": "fill_words",
+            "prompt": "En 2020, le taux de natalité dans les pays en développement est de ___ pour 1000 habitants.",
             "options": [
-              "8,4 pour 1000 habitants",
-              "28,2 pour 1000 habitants",
-              "0,07 pour 1000 habitants",
-              "56 pour 1000 habitants"
+              "28,2",
+              "8,4",
+              "0,07",
+              "56"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "28,2 naissances pour 1000 habitants, contre 8,4 décès : l'écart explique l'explosion."
           }
         },
@@ -677,16 +669,14 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
           "paragraphText": "Les pratiques culturelles et religieuses rejettent l'utilisation de méthodes contraceptives dans les pays en développement.\nAvec les mariages précoces, elles entretiennent un taux de natalité toujours élevé.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p03_q4",
-            "type": "mcq",
-            "prompt": "Les pratiques culturelles et religieuses, dans les pays en développement :",
+            "type": "true_false",
+            "prompt": "Dans les pays en développement, les pratiques culturelles et religieuses encouragent le planning familial.",
             "options": [
-              "Encouragent le planning familial",
-              "Imposent l'enfant unique",
-              "Retardent l'âge du mariage",
-              "Rejettent l'utilisation de méthodes contraceptives"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Ce rejet des contraceptifs maintient la natalité à un niveau élevé."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elles rejettent souvent l'utilisation de méthodes contraceptives."
           }
         },
         {
@@ -767,28 +757,28 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
       "exercises": [
         {
           "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p03_q1",
-          "type": "mcq",
-          "prompt": "L'explosion démographique désigne :",
+          "type": "fill_words",
+          "prompt": "Une croissance très rapide de la population s'appelle une ___ démographique.",
           "options": [
-            "Une croissance très rapide de la population",
-            "Une baisse de la population",
-            "Un vieillissement accéléré",
-            "Une répartition égale de la population"
+            "explosion",
+            "transition",
+            "pyramide",
+            "baisse"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Explosion égale croissance accélérée, comme celle des pays en développement."
         },
         {
           "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p03_q2",
-          "type": "mcq",
-          "prompt": "En 2020, le taux de natalité dans les pays en développement est de :",
+          "type": "fill_words",
+          "prompt": "En 2020, le taux de natalité dans les pays en développement est de ___ pour 1000 habitants.",
           "options": [
-            "8,4 pour 1000 habitants",
-            "28,2 pour 1000 habitants",
-            "0,07 pour 1000 habitants",
-            "56 pour 1000 habitants"
+            "28,2",
+            "8,4",
+            "0,07",
+            "56"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "28,2 naissances pour 1000 habitants, contre 8,4 décès : l'écart explique l'explosion."
         },
         {
@@ -806,16 +796,14 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
         },
         {
           "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p03_q4",
-          "type": "mcq",
-          "prompt": "Les pratiques culturelles et religieuses, dans les pays en développement :",
+          "type": "true_false",
+          "prompt": "Dans les pays en développement, les pratiques culturelles et religieuses encouragent le planning familial.",
           "options": [
-            "Encouragent le planning familial",
-            "Imposent l'enfant unique",
-            "Retardent l'âge du mariage",
-            "Rejettent l'utilisation de méthodes contraceptives"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Ce rejet des contraceptifs maintient la natalité à un niveau élevé."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elles rejettent souvent l'utilisation de méthodes contraceptives."
         },
         {
           "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p03_q5",
@@ -898,13 +886,13 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
           "paragraphText": "• Forme en parasol (ou triangulaire) : forme de la pyramide des âges des pays en développement.\nBase large, flancs concaves, sommet effilé.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p04_q1",
-            "type": "mcq",
-            "prompt": "La pyramide des âges des pays en développement a une forme :",
+            "type": "fill_words",
+            "prompt": "La pyramide des âges des pays en développement a une forme ___ ou en parasol.",
             "options": [
-              "Triangulaire ou en parasol",
-              "D'as de pique",
-              "En urne",
-              "En ogive"
+              "triangulaire",
+              "carrée",
+              "ronde",
+              "d'urne"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Triangulaire ou en parasol : ce sont les pays en développement ; ogive, as de pique et urne concernent les pays développés."
@@ -919,16 +907,14 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
           "paragraphText": "La base large des pyramides des pays en développement indique une jeunesse nombreuse.\nElle résulte d'un taux de natalité et d'une fécondité élevés : 4 à 6 enfants par femme.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p04_q2",
-            "type": "mcq",
-            "prompt": "La fécondité dans les pays en développement est de :",
+            "type": "true_false",
+            "prompt": "Dans les pays en développement, la fécondité est de 1 à 2 enfants par femme.",
             "options": [
-              "1 à 2 enfants par femme",
-              "4 à 6 enfants par femme",
-              "Moins d'un enfant par femme",
-              "10 enfants par femme"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "4 à 6 enfants par femme : d'où la base large et la jeunesse nombreuse."
+            "explanation": "Faux : elle est de 4 à 6 enfants par femme."
           }
         },
         {
@@ -1003,15 +989,15 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
           "paragraphText": "Exemple d'affirmation des exercices : le sommet de la pyramide des âges des pays développés est élargi.\nElle est juste, contrairement à ce qui se passe dans les pays en développement, où le sommet est effilé.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p04_q6",
-            "type": "mcq",
-            "prompt": "Le sommet de la pyramide des âges des pays développés est :",
+            "type": "fill_words",
+            "prompt": "Le sommet de la pyramide des âges des pays développés est ___, car les vieillards dépassent 10 % de la population.",
             "options": [
-              "Effilé",
-              "Inexistant",
-              "Élargi (écrasé)",
-              "Pointu"
+              "élargi",
+              "effilé",
+              "pointu",
+              "absent"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Sommet écrasé ou élargi dans les pays développés ; sommet effilé dans les pays en développement."
           }
         },
@@ -1051,29 +1037,27 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
       "exercises": [
         {
           "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p04_q1",
-          "type": "mcq",
-          "prompt": "La pyramide des âges des pays en développement a une forme :",
+          "type": "fill_words",
+          "prompt": "La pyramide des âges des pays en développement a une forme ___ ou en parasol.",
           "options": [
-            "Triangulaire ou en parasol",
-            "D'as de pique",
-            "En urne",
-            "En ogive"
+            "triangulaire",
+            "carrée",
+            "ronde",
+            "d'urne"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Triangulaire ou en parasol : ce sont les pays en développement ; ogive, as de pique et urne concernent les pays développés."
         },
         {
           "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p04_q2",
-          "type": "mcq",
-          "prompt": "La fécondité dans les pays en développement est de :",
+          "type": "true_false",
+          "prompt": "Dans les pays en développement, la fécondité est de 1 à 2 enfants par femme.",
           "options": [
-            "1 à 2 enfants par femme",
-            "4 à 6 enfants par femme",
-            "Moins d'un enfant par femme",
-            "10 enfants par femme"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "4 à 6 enfants par femme : d'où la base large et la jeunesse nombreuse."
+          "explanation": "Faux : elle est de 4 à 6 enfants par femme."
         },
         {
           "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p04_q3",
@@ -1116,15 +1100,15 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
         },
         {
           "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p04_q6",
-          "type": "mcq",
-          "prompt": "Le sommet de la pyramide des âges des pays développés est :",
+          "type": "fill_words",
+          "prompt": "Le sommet de la pyramide des âges des pays développés est ___, car les vieillards dépassent 10 % de la population.",
           "options": [
-            "Effilé",
-            "Inexistant",
-            "Élargi (écrasé)",
-            "Pointu"
+            "élargi",
+            "effilé",
+            "pointu",
+            "absent"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Sommet écrasé ou élargi dans les pays développés ; sommet effilé dans les pays en développement."
         },
         {
@@ -1182,13 +1166,13 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
           "paragraphText": "• Foyer de peuplement : espace qui concentre de nombreux individus.\nLes trois principaux foyers regroupent 4,75 milliards d'habitants, soit 61 % de la population mondiale.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p05_q1",
-            "type": "mcq",
-            "prompt": "Les trois principaux foyers de peuplement regroupent :",
+            "type": "fill_words",
+            "prompt": "Les trois principaux foyers de peuplement regroupent ___ % de la population mondiale.",
             "options": [
-              "61 % de la population mondiale",
-              "10 % de la population mondiale",
-              "La totalité de la population mondiale",
-              "25 % de la population mondiale"
+              "61",
+              "10",
+              "25",
+              "100"
             ],
             "correctAnswerIndex": 0,
             "explanation": "4,75 milliards d'habitants, soit 61 % de l'humanité."
@@ -1266,16 +1250,14 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
           "paragraphText": "Piège : les régions faiblement peuplées sont les régions froides et polaires, les déserts chauds et les forêts denses.\nLa répartition s'explique principalement par des contraintes naturelles : froid extrême, montagnes, déserts chauds et arides, forêts denses.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p05_q5",
-            "type": "mcq",
-            "prompt": "Lequel de ces espaces est faiblement peuplé ?",
+            "type": "true_false",
+            "prompt": "Les déserts chauds sont des espaces faiblement peuplés.",
             "options": [
-              "Le littoral, où vit plus de la moitié de l'humanité",
-              "Les déserts chauds",
-              "L'Asie du Sud",
-              "L'Europe"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Déserts chauds, régions polaires et forêts denses sont les espaces vides ou presque vides."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : la chaleur et le manque d'eau limitent fortement le peuplement."
           }
         },
         {
@@ -1287,15 +1269,15 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
           "paragraphText": "La répartition inégale s'explique principalement par des contraintes naturelles.\nLa leçon cite le froid extrême, les montagnes, les déserts chauds et arides et les forêts denses.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p05_q6",
-            "type": "mcq",
-            "prompt": "La répartition inégale de la population mondiale s'explique principalement par :",
+            "type": "fill_words",
+            "prompt": "La répartition inégale de la population mondiale s'explique principalement par les contraintes ___.",
             "options": [
-              "Les politiques démographiques",
-              "Le planning familial",
-              "Les contraintes naturelles",
-              "La macrocéphalie urbaine"
+              "naturelles",
+              "politiques",
+              "familiales",
+              "religieuses"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Froid extrême, montagnes, déserts et forêts denses repoussent le peuplement."
           }
         },
@@ -1335,13 +1317,13 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
       "exercises": [
         {
           "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p05_q1",
-          "type": "mcq",
-          "prompt": "Les trois principaux foyers de peuplement regroupent :",
+          "type": "fill_words",
+          "prompt": "Les trois principaux foyers de peuplement regroupent ___ % de la population mondiale.",
           "options": [
-            "61 % de la population mondiale",
-            "10 % de la population mondiale",
-            "La totalité de la population mondiale",
-            "25 % de la population mondiale"
+            "61",
+            "10",
+            "25",
+            "100"
           ],
           "correctAnswerIndex": 0,
           "explanation": "4,75 milliards d'habitants, soit 61 % de l'humanité."
@@ -1387,28 +1369,26 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
         },
         {
           "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p05_q5",
-          "type": "mcq",
-          "prompt": "Lequel de ces espaces est faiblement peuplé ?",
+          "type": "true_false",
+          "prompt": "Les déserts chauds sont des espaces faiblement peuplés.",
           "options": [
-            "Le littoral, où vit plus de la moitié de l'humanité",
-            "Les déserts chauds",
-            "L'Asie du Sud",
-            "L'Europe"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Déserts chauds, régions polaires et forêts denses sont les espaces vides ou presque vides."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : la chaleur et le manque d'eau limitent fortement le peuplement."
         },
         {
           "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p05_q6",
-          "type": "mcq",
-          "prompt": "La répartition inégale de la population mondiale s'explique principalement par :",
+          "type": "fill_words",
+          "prompt": "La répartition inégale de la population mondiale s'explique principalement par les contraintes ___.",
           "options": [
-            "Les politiques démographiques",
-            "Le planning familial",
-            "Les contraintes naturelles",
-            "La macrocéphalie urbaine"
+            "naturelles",
+            "politiques",
+            "familiales",
+            "religieuses"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Froid extrême, montagnes, déserts et forêts denses repoussent le peuplement."
         },
         {
@@ -1487,15 +1467,15 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
           "paragraphText": "La leçon cite l'insuffisance des infrastructures socio-économiques de base.\nElle précise entre parenthèses : eau, électricité, école, hôpitaux, logement en milieu urbain, emplois.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p06_q2",
-            "type": "mcq",
-            "prompt": "Dans les pays en développement, la croissance démographique accélérée crée une insuffisance des infrastructures socio-économiques de base. Laquelle de ces infrastructures en fait partie ?",
+            "type": "fill_words",
+            "prompt": "La croissance démographique accélérée crée une insuffisance d'infrastructures de base, comme l'eau et l'___.",
             "options": [
-              "Les aéroports",
-              "L'eau et l'électricité",
-              "Les stades",
-              "Les ports"
+              "électricité",
+              "aéroport",
+              "autoroute",
+              "opéra"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Eau, électricité, école, hôpitaux, logement et emplois : ce sont les infrastructures de base insuffisantes."
           }
         },
@@ -1529,16 +1509,14 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
           "paragraphText": "Exemple de problème environnemental : la désertification.\nLa leçon cite aussi la pollution, l'insalubrité, la disparition du couvert végétal et la disparition des espèces animales et végétales.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p06_q4",
-            "type": "mcq",
-            "prompt": "Lequel de ces faits est un problème environnemental ?",
+            "type": "true_false",
+            "prompt": "La désertification est un problème socio-économique.",
             "options": [
-              "La famine",
-              "L'exode rural",
-              "Le chômage",
-              "La désertification"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La désertification dégrade le milieu naturel ; famine, chômage et exode rural sont socio-économiques."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : la désertification est un problème environnemental ; la famine, le chômage ou l'exode rural sont des problèmes socio-économiques."
           }
         },
         {
@@ -1571,15 +1549,15 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
           "paragraphText": "Parmi les problèmes socio-économiques, la leçon place la pauvreté généralisée, la famine et la sous-alimentation.\nElles frappent des populations qui croissent plus vite que les ressources.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p06_q6",
-            "type": "mcq",
-            "prompt": "La famine et la sous-alimentation sont rangées par la leçon parmi :",
+            "type": "fill_words",
+            "prompt": "La famine et la sous-alimentation sont des problèmes ___.",
             "options": [
-              "Les problèmes environnementaux",
-              "Les solutions démographiques",
-              "Les problèmes socio-économiques",
-              "Les politiques antinatalistes"
+              "socio-économiques",
+              "environnementaux",
+              "juridiques",
+              "religieux"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Famine et sous-alimentation accompagnent la pauvreté généralisée : ce sont des problèmes socio-économiques."
           }
         },
@@ -1632,15 +1610,15 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
         },
         {
           "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p06_q2",
-          "type": "mcq",
-          "prompt": "Dans les pays en développement, la croissance démographique accélérée crée une insuffisance des infrastructures socio-économiques de base. Laquelle de ces infrastructures en fait partie ?",
+          "type": "fill_words",
+          "prompt": "La croissance démographique accélérée crée une insuffisance d'infrastructures de base, comme l'eau et l'___.",
           "options": [
-            "Les aéroports",
-            "L'eau et l'électricité",
-            "Les stades",
-            "Les ports"
+            "électricité",
+            "aéroport",
+            "autoroute",
+            "opéra"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Eau, électricité, école, hôpitaux, logement et emplois : ce sont les infrastructures de base insuffisantes."
         },
         {
@@ -1658,16 +1636,14 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
         },
         {
           "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p06_q4",
-          "type": "mcq",
-          "prompt": "Lequel de ces faits est un problème environnemental ?",
+          "type": "true_false",
+          "prompt": "La désertification est un problème socio-économique.",
           "options": [
-            "La famine",
-            "L'exode rural",
-            "Le chômage",
-            "La désertification"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La désertification dégrade le milieu naturel ; famine, chômage et exode rural sont socio-économiques."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : la désertification est un problème environnemental ; la famine, le chômage ou l'exode rural sont des problèmes socio-économiques."
         },
         {
           "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p06_q5",
@@ -1684,15 +1660,15 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
         },
         {
           "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p06_q6",
-          "type": "mcq",
-          "prompt": "La famine et la sous-alimentation sont rangées par la leçon parmi :",
+          "type": "fill_words",
+          "prompt": "La famine et la sous-alimentation sont des problèmes ___.",
           "options": [
-            "Les problèmes environnementaux",
-            "Les solutions démographiques",
-            "Les problèmes socio-économiques",
-            "Les politiques antinatalistes"
+            "socio-économiques",
+            "environnementaux",
+            "juridiques",
+            "religieux"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Famine et sous-alimentation accompagnent la pauvreté généralisée : ce sont des problèmes socio-économiques."
         },
         {
@@ -1771,15 +1747,15 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
           "paragraphText": "Malthus suggère trois conduites : l'espacement des naissances, le recul de l'âge de mariage et l'abstinence sexuelle.\nCe sont des restrictions volontaires des naissances.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p07_q2",
-            "type": "mcq",
-            "prompt": "Lequel de ces remèdes est suggéré par Malthus ?",
+            "type": "fill_words",
+            "prompt": "Pour freiner la croissance de la population, Malthus suggère l'___ des naissances.",
             "options": [
-              "L'augmentation des allocations familiales",
-              "L'espacement des naissances",
-              "Les congés de maternité prolongés",
-              "L'enfant unique imposé par l'État"
+              "espacement",
+              "augmentation",
+              "encouragement",
+              "enregistrement"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Espacement des naissances, recul de l'âge de mariage et abstinence : ce sont les trois suggestions de Malthus."
           }
         },
@@ -1834,16 +1810,14 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
           "paragraphText": "Exemple de mesure radicale : la réduction du nombre d'enfants par famille, 1 par famille en Chine.\nLes autres mesures radicales sont le retard de l'âge de mariage, la stérilisation des couples ayant 3 enfants et l'augmentation des impôts pour les familles nombreuses.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p07_q5",
-            "type": "mcq",
-            "prompt": "La politique radicale en Chine impose :",
+            "type": "true_false",
+            "prompt": "En Chine, la politique radicale impose au moins deux enfants par famille.",
             "options": [
-              "Trois enfants par famille",
-              "Un enfant par famille",
-              "Aucune limite d'enfants",
-              "Deux enfants par famille au minimum"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Un enfant par famille en Chine : c'est la mesure emblématique de la forme radicale."
+            "explanation": "Faux : elle impose un seul enfant par famille."
           }
         },
         {
@@ -1855,15 +1829,15 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
           "paragraphText": "Piège : la forme radicale donne des résultats nets, une baisse de la croissance démographique, mais pas sans dommage.\nLa leçon signale des crises dans certains pays, comme en Inde, et l'infanticide en Chine.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p07_q6",
-            "type": "mcq",
-            "prompt": "Quelle conséquence malheureuse de la forme radicale est citée pour la Chine ?",
+            "type": "fill_words",
+            "prompt": "En Chine, la forme radicale de la politique antinataliste a eu une conséquence malheureuse : l'___.",
             "options": [
-              "Le vieillissement",
-              "L'exode rural",
-              "L'infanticide",
-              "La désertification"
+              "infanticide",
+              "exode",
+              "inondation",
+              "émigration"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "L'infanticide en Chine et des crises en Inde : ce sont les dérives signalées par la leçon."
           }
         },
@@ -1916,15 +1890,15 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
         },
         {
           "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p07_q2",
-          "type": "mcq",
-          "prompt": "Lequel de ces remèdes est suggéré par Malthus ?",
+          "type": "fill_words",
+          "prompt": "Pour freiner la croissance de la population, Malthus suggère l'___ des naissances.",
           "options": [
-            "L'augmentation des allocations familiales",
-            "L'espacement des naissances",
-            "Les congés de maternité prolongés",
-            "L'enfant unique imposé par l'État"
+            "espacement",
+            "augmentation",
+            "encouragement",
+            "enregistrement"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Espacement des naissances, recul de l'âge de mariage et abstinence : ce sont les trois suggestions de Malthus."
         },
         {
@@ -1955,28 +1929,26 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
         },
         {
           "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p07_q5",
-          "type": "mcq",
-          "prompt": "La politique radicale en Chine impose :",
+          "type": "true_false",
+          "prompt": "En Chine, la politique radicale impose au moins deux enfants par famille.",
           "options": [
-            "Trois enfants par famille",
-            "Un enfant par famille",
-            "Aucune limite d'enfants",
-            "Deux enfants par famille au minimum"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Un enfant par famille en Chine : c'est la mesure emblématique de la forme radicale."
+          "explanation": "Faux : elle impose un seul enfant par famille."
         },
         {
           "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p07_q6",
-          "type": "mcq",
-          "prompt": "Quelle conséquence malheureuse de la forme radicale est citée pour la Chine ?",
+          "type": "fill_words",
+          "prompt": "En Chine, la forme radicale de la politique antinataliste a eu une conséquence malheureuse : l'___.",
           "options": [
-            "Le vieillissement",
-            "L'exode rural",
-            "L'infanticide",
-            "La désertification"
+            "infanticide",
+            "exode",
+            "inondation",
+            "émigration"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "L'infanticide en Chine et des crises en Inde : ce sont les dérives signalées par la leçon."
         },
         {
@@ -2076,15 +2048,15 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
           "paragraphText": "Exemple de problème cité : le solde de croissance de la population est de plus en plus négatif en Europe.\nCela signifie qu'il y a plus de décès que de naissances.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p08_q3",
-            "type": "mcq",
-            "prompt": "Un solde de croissance négatif en Europe signifie :",
+            "type": "fill_words",
+            "prompt": "Un solde de croissance négatif signifie qu'il y a plus de ___ que de naissances.",
             "options": [
-              "Plus de naissances que de décès",
-              "Autant de naissances que de décès",
-              "Plus de décès que de naissances",
-              "Une forte immigration"
+              "décès",
+              "mariages",
+              "immigrés",
+              "divorces"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La parenthèse de la leçon le dit : plus de décès que de naissances."
           }
         },
@@ -2097,16 +2069,14 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
           "paragraphText": "Raisons des anti-malthusiens : les populations nombreuses constituent une main-d'œuvre importante et un marché dynamique.\nIls ajoutent que les puissances démographiques comme la Chine, l'Inde et l'Indonésie sont des puissances économiques, et que la solution est l'accroissement des ressources économiques, non la limitation des naissances.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p08_q4",
-            "type": "mcq",
-            "prompt": "Pour les anti-malthusiens, une population nombreuse est :",
+            "type": "true_false",
+            "prompt": "Pour les anti-malthusiens, une population nombreuse est une main-d'œuvre importante et un marché dynamique.",
             "options": [
-              "Uniquement un danger de famine",
-              "Un obstacle à tout développement",
-              "Une cause de vieillissement",
-              "Une main-d'œuvre importante et un marché dynamique"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Main-d'œuvre et marché dynamique : c'est le premier argument des anti-malthusiens."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : ils voient la population comme une richesse, pas seulement comme une menace."
           }
         },
         {
@@ -2118,16 +2088,16 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
           "paragraphText": "Mesures proposées pour encourager la natalité : subvention des frais de scolarité, augmentation des allocations familiales, facilitation de l'accès au logement, allongement des congés de maternité, réduction des impôts.\nElles visent les familles nombreuses.",
           "exercise": {
             "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p08_q5",
-            "type": "mcq",
-            "prompt": "Laquelle de ces mesures encourage la natalité ?",
+            "type": "fill_words",
+            "prompt": "L'allongement des congés de ___ encourage la natalité.",
             "options": [
-              "L'augmentation des impôts pour les familles nombreuses",
-              "L'allongement des congés de maternité",
-              "La stérilisation des couples ayant 3 enfants",
-              "Le recul imposé de l'âge de mariage"
+              "maternité",
+              "vacances",
+              "maladie",
+              "retraite"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Congés de maternité allongés, allocations augmentées : ce sont des encouragements ; les autres sont des mesures radicales antinatalistes."
+            "correctAnswerIndex": 0,
+            "explanation": "Allonger les congés de maternité aide les mères à avoir des enfants : c'est une mesure nataliste."
           }
         },
         {
@@ -2213,42 +2183,40 @@ export const GEO_1ERE_T1_L02_CROISSANCE_DEMOGRAPHIQUE_MONDIALE: CurriculumChapte
         },
         {
           "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p08_q3",
-          "type": "mcq",
-          "prompt": "Un solde de croissance négatif en Europe signifie :",
+          "type": "fill_words",
+          "prompt": "Un solde de croissance négatif signifie qu'il y a plus de ___ que de naissances.",
           "options": [
-            "Plus de naissances que de décès",
-            "Autant de naissances que de décès",
-            "Plus de décès que de naissances",
-            "Une forte immigration"
+            "décès",
+            "mariages",
+            "immigrés",
+            "divorces"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La parenthèse de la leçon le dit : plus de décès que de naissances."
         },
         {
           "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p08_q4",
-          "type": "mcq",
-          "prompt": "Pour les anti-malthusiens, une population nombreuse est :",
+          "type": "true_false",
+          "prompt": "Pour les anti-malthusiens, une population nombreuse est une main-d'œuvre importante et un marché dynamique.",
           "options": [
-            "Uniquement un danger de famine",
-            "Un obstacle à tout développement",
-            "Une cause de vieillissement",
-            "Une main-d'œuvre importante et un marché dynamique"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Main-d'œuvre et marché dynamique : c'est le premier argument des anti-malthusiens."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : ils voient la population comme une richesse, pas seulement comme une menace."
         },
         {
           "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p08_q5",
-          "type": "mcq",
-          "prompt": "Laquelle de ces mesures encourage la natalité ?",
+          "type": "fill_words",
+          "prompt": "L'allongement des congés de ___ encourage la natalité.",
           "options": [
-            "L'augmentation des impôts pour les familles nombreuses",
-            "L'allongement des congés de maternité",
-            "La stérilisation des couples ayant 3 enfants",
-            "Le recul imposé de l'âge de mariage"
+            "maternité",
+            "vacances",
+            "maladie",
+            "retraite"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Congés de maternité allongés, allocations augmentées : ce sont des encouragements ; les autres sont des mesures radicales antinatalistes."
+          "correctAnswerIndex": 0,
+          "explanation": "Allonger les congés de maternité aide les mères à avoir des enfants : c'est une mesure nataliste."
         },
         {
           "id": "premiere_hg_geographie_t1_l02_croissance_demographique_mondiale_p08_q6",

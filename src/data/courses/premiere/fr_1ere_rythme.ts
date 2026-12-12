@@ -46,15 +46,14 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
           "paragraphText": "• Syllabe accentuée ou tonique : syllabe plus marquée que les autres dans un mot.\n• Syllabe atone : syllabe non accentuée.\nExemples de la leçon : « lycée », « fenêtre », où certaines syllabes sont en gras ou en rouge.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l04_rythme_p01_q1",
-            "type": "mcq",
-            "prompt": "Dans un mot, la syllabe accentuée est aussi appelée :",
+            "type": "fill_words",
+            "prompt": "La syllabe accentuée d’un mot s’appelle la syllabe ___.",
             "options": [
-              "Syllabe atone",
-              "Syllabe tonique",
-              "Syllabe muette",
-              "Syllabe finale dans tous les cas"
+              "tonique",
+              "atone",
+              "muette"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon appelle syllabes accentuées ou toniques les syllabes plus marquées ; les autres sont atones."
           }
         },
@@ -88,15 +87,14 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
           "paragraphText": "Propriété : dans les autres cas, l’accent tonique porte sur la dernière syllabe.\nCes mots sont appelés à terminaison masculine. Exemples : « désespoir », « travaux ».",
           "exercise": {
             "id": "premiere_a1_francais_pl_l04_rythme_p01_q3",
-            "type": "mcq",
-            "prompt": "Dans « désespoir », mot à terminaison masculine, l’accent tonique porte sur :",
+            "type": "fill_words",
+            "prompt": "Dans « désespoir », mot à terminaison masculine, l’accent tonique porte sur la ___ syllabe.",
             "options": [
-              "La première syllabe",
-              "L’avant-dernière syllabe",
-              "La dernière syllabe",
-              "Aucune syllabe"
+              "dernière",
+              "première",
+              "deuxième"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Pour la terminaison masculine, la règle place l’accent sur la dernière syllabe, comme dans « désespoir » et « travaux »."
           }
         },
@@ -130,16 +128,14 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
           "paragraphText": "Piège : appeler toniques toutes les syllabes ou placer l’accent sans tenir compte du « e » muet final.\nPour « ennemie », l’accent ne porte pas sur la syllabe du « e » muet, mais sur l’avant-dernière syllabe.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l04_rythme_p01_q5",
-            "type": "mcq",
-            "prompt": "Pour le mot « infamie », à terminaison féminine, l’accent tonique porte sur :",
+            "type": "true_false",
+            "prompt": "Dans « infamie », mot à terminaison féminine, l’accent tonique porte sur le « e » muet final.",
             "options": [
-              "La syllabe du « e » muet final",
-              "L’avant-dernière syllabe",
-              "La première syllabe uniquement",
-              "Toutes les syllabes également"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "« Infamie » est donné comme exemple de terminaison féminine : accent sur l’avant-dernière syllabe."
+            "explanation": "Faux : le « e » muet ne porte jamais l’accent ; l’accent tonique tombe sur l’avant-dernière syllabe (« -mi- »)."
           }
         },
         {
@@ -199,15 +195,14 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_francais_pl_l04_rythme_p01_q1",
-          "type": "mcq",
-          "prompt": "Dans un mot, la syllabe accentuée est aussi appelée :",
+          "type": "fill_words",
+          "prompt": "La syllabe accentuée d’un mot s’appelle la syllabe ___.",
           "options": [
-            "Syllabe atone",
-            "Syllabe tonique",
-            "Syllabe muette",
-            "Syllabe finale dans tous les cas"
+            "tonique",
+            "atone",
+            "muette"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon appelle syllabes accentuées ou toniques les syllabes plus marquées ; les autres sont atones."
         },
         {
@@ -225,15 +220,14 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_pl_l04_rythme_p01_q3",
-          "type": "mcq",
-          "prompt": "Dans « désespoir », mot à terminaison masculine, l’accent tonique porte sur :",
+          "type": "fill_words",
+          "prompt": "Dans « désespoir », mot à terminaison masculine, l’accent tonique porte sur la ___ syllabe.",
           "options": [
-            "La première syllabe",
-            "L’avant-dernière syllabe",
-            "La dernière syllabe",
-            "Aucune syllabe"
+            "dernière",
+            "première",
+            "deuxième"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Pour la terminaison masculine, la règle place l’accent sur la dernière syllabe, comme dans « désespoir » et « travaux »."
         },
         {
@@ -251,16 +245,14 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_pl_l04_rythme_p01_q5",
-          "type": "mcq",
-          "prompt": "Pour le mot « infamie », à terminaison féminine, l’accent tonique porte sur :",
+          "type": "true_false",
+          "prompt": "Dans « infamie », mot à terminaison féminine, l’accent tonique porte sur le « e » muet final.",
           "options": [
-            "La syllabe du « e » muet final",
-            "L’avant-dernière syllabe",
-            "La première syllabe uniquement",
-            "Toutes les syllabes également"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "« Infamie » est donné comme exemple de terminaison féminine : accent sur l’avant-dernière syllabe."
+          "explanation": "Faux : le « e » muet ne porte jamais l’accent ; l’accent tonique tombe sur l’avant-dernière syllabe (« -mi- »)."
         },
         {
           "id": "premiere_a1_francais_pl_l04_rythme_p01_q6",
@@ -331,16 +323,14 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
           "paragraphText": "• Coupe : marque placée immédiatement après la syllabe accentuée.\nExemple : « Ô ra/ge ! Ô désespoir / ! Ô vieilles/se enne/mie ! »",
           "exercise": {
             "id": "premiere_a1_francais_pl_l04_rythme_p02_q1",
-            "type": "mcq",
-            "prompt": "La coupe se place :",
+            "type": "true_false",
+            "prompt": "Dans un vers, la coupe se place immédiatement après la syllabe accentuée.",
             "options": [
-              "Avant la syllabe accentuée",
-              "Au début du vers seulement",
-              "Immédiatement après la syllabe accentuée",
-              "À la fin de la strophe"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La leçon définit la place de la coupe : immédiatement après la syllabe accentuée."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : la coupe suit chaque syllabe accentuée et découpe le vers en mesures."
           }
         },
         {
@@ -352,15 +342,14 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
           "paragraphText": "• Césure : coupe qui partage un alexandrin en deux parties égales.\nL’alexandrin est un vers de douze syllabes.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l04_rythme_p02_q2",
-            "type": "mcq",
-            "prompt": "La césure est la coupe qui :",
+            "type": "fill_words",
+            "prompt": "La césure partage l’___ en deux parties égales.",
             "options": [
-              "Sépare deux strophes",
-              "Partage un alexandrin en deux parties égales",
-              "Marque la fin d’un poème",
-              "Remplace la rime"
+              "alexandrin",
+              "octosyllabe",
+              "hexasyllabe"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "C’est la définition donnée : la césure partage l’alexandrin (douze syllabes) en deux parties égales."
           }
         },
@@ -373,15 +362,14 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
           "paragraphText": "• Hémistiche : chacune des deux parties de l’alexandrin séparées par la césure.\nDans l’exemple, « N’ai-je donc tant vécu » est le premier hémistiche et « que pour cette infamie ? » le second.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l04_rythme_p02_q3",
-            "type": "mcq",
-            "prompt": "Les deux parties égales de l’alexandrin sont appelées :",
+            "type": "fill_words",
+            "prompt": "Les deux parties égales de l’alexandrin s’appellent des ___.",
             "options": [
-              "Des strophes",
-              "Des rimes",
-              "Des enjambements",
-              "Des hémistiches"
+              "hémistiches",
+              "strophes",
+              "rimes"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Les deux parties séparées par la césure sont les hémistiches."
           }
         },
@@ -484,41 +472,37 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_francais_pl_l04_rythme_p02_q1",
-          "type": "mcq",
-          "prompt": "La coupe se place :",
+          "type": "true_false",
+          "prompt": "Dans un vers, la coupe se place immédiatement après la syllabe accentuée.",
           "options": [
-            "Avant la syllabe accentuée",
-            "Au début du vers seulement",
-            "Immédiatement après la syllabe accentuée",
-            "À la fin de la strophe"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La leçon définit la place de la coupe : immédiatement après la syllabe accentuée."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : la coupe suit chaque syllabe accentuée et découpe le vers en mesures."
         },
         {
           "id": "premiere_a1_francais_pl_l04_rythme_p02_q2",
-          "type": "mcq",
-          "prompt": "La césure est la coupe qui :",
+          "type": "fill_words",
+          "prompt": "La césure partage l’___ en deux parties égales.",
           "options": [
-            "Sépare deux strophes",
-            "Partage un alexandrin en deux parties égales",
-            "Marque la fin d’un poème",
-            "Remplace la rime"
+            "alexandrin",
+            "octosyllabe",
+            "hexasyllabe"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "C’est la définition donnée : la césure partage l’alexandrin (douze syllabes) en deux parties égales."
         },
         {
           "id": "premiere_a1_francais_pl_l04_rythme_p02_q3",
-          "type": "mcq",
-          "prompt": "Les deux parties égales de l’alexandrin sont appelées :",
+          "type": "fill_words",
+          "prompt": "Les deux parties égales de l’alexandrin s’appellent des ___.",
           "options": [
-            "Des strophes",
-            "Des rimes",
-            "Des enjambements",
-            "Des hémistiches"
+            "hémistiches",
+            "strophes",
+            "rimes"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Les deux parties séparées par la césure sont les hémistiches."
         },
         {
@@ -636,15 +620,14 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
           "paragraphText": "Propriété : l’enjambement traduit souvent un mouvement qui s’amplifie, une durée qui se prolonge.\nExemple : « Les pieds dans les glaïeuls, il dort – souriant comme sourirait un enfant malade… »",
           "exercise": {
             "id": "premiere_a1_francais_pl_l04_rythme_p03_q2",
-            "type": "mcq",
-            "prompt": "L’enjambement traduit souvent :",
+            "type": "fill_words",
+            "prompt": "L’enjambement traduit souvent un mouvement qui s’amplifie, une durée qui se ___.",
             "options": [
-              "Un arrêt brutal",
-              "Une rime riche",
-              "Un mouvement qui s’amplifie, une durée qui se prolonge",
-              "Une faute de syntaxe"
+              "prolonge",
+              "brise",
+              "répète"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon associe l’enjambement à l’amplification du mouvement et à la prolongation de la durée."
           }
         },
@@ -657,13 +640,12 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
           "paragraphText": "• Rejet : un élément court d’un vers est rejeté au vers suivant.\nIl permet la mise en relief d’un mot clé.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l04_rythme_p03_q3",
-            "type": "mcq",
-            "prompt": "On parle de rejet lorsqu’ :",
+            "type": "fill_words",
+            "prompt": "Le ___ renvoie un élément court d’un vers au début du vers suivant.",
             "options": [
-              "Un élément court d’un vers est rejeté au vers suivant",
-              "Un vers répète le précédent",
-              "La césure disparaît",
-              "Deux rimes se suivent"
+              "rejet",
+              "contre-rejet",
+              "refrain"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Définition de la leçon : l’élément court rejeté au vers suivant forme le rejet."
@@ -678,16 +660,14 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
           "paragraphText": "Exemple : « Même il m’est arrivé quelquefois de manger / Le berger. » (Jean de La Fontaine).\nLe rejet de « Le berger » au vers suivant met en évidence le verbe « manger ».",
           "exercise": {
             "id": "premiere_a1_francais_pl_l04_rythme_p03_q4",
-            "type": "mcq",
-            "prompt": "Dans les vers de Jean de La Fontaine « Même il m’est arrivé quelquefois de manger / Le berger. », que met en évidence le rejet de « Le berger » ?",
+            "type": "true_false",
+            "prompt": "Dans « Même il m’est arrivé quelquefois de manger / Le berger. » (La Fontaine), le rejet de « Le berger » enlève toute force au verbe « manger ».",
             "options": [
-              "Le mot « berger » seul, sans lien avec le vers précédent",
-              "Le verbe « manger », mis en relief par le rejet de son complément",
-              "Le nom de l’auteur",
-              "La césure du vers"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La leçon précise que le verbe « manger » est mis en évidence grâce au rejet de « Le berger »."
+            "explanation": "Faux : le rejet met en relief le complément, et donc le verbe « manger » : l’aveu devient frappant."
           }
         },
         {
@@ -781,42 +761,38 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_pl_l04_rythme_p03_q2",
-          "type": "mcq",
-          "prompt": "L’enjambement traduit souvent :",
+          "type": "fill_words",
+          "prompt": "L’enjambement traduit souvent un mouvement qui s’amplifie, une durée qui se ___.",
           "options": [
-            "Un arrêt brutal",
-            "Une rime riche",
-            "Un mouvement qui s’amplifie, une durée qui se prolonge",
-            "Une faute de syntaxe"
+            "prolonge",
+            "brise",
+            "répète"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon associe l’enjambement à l’amplification du mouvement et à la prolongation de la durée."
         },
         {
           "id": "premiere_a1_francais_pl_l04_rythme_p03_q3",
-          "type": "mcq",
-          "prompt": "On parle de rejet lorsqu’ :",
+          "type": "fill_words",
+          "prompt": "Le ___ renvoie un élément court d’un vers au début du vers suivant.",
           "options": [
-            "Un élément court d’un vers est rejeté au vers suivant",
-            "Un vers répète le précédent",
-            "La césure disparaît",
-            "Deux rimes se suivent"
+            "rejet",
+            "contre-rejet",
+            "refrain"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Définition de la leçon : l’élément court rejeté au vers suivant forme le rejet."
         },
         {
           "id": "premiere_a1_francais_pl_l04_rythme_p03_q4",
-          "type": "mcq",
-          "prompt": "Dans les vers de Jean de La Fontaine « Même il m’est arrivé quelquefois de manger / Le berger. », que met en évidence le rejet de « Le berger » ?",
+          "type": "true_false",
+          "prompt": "Dans « Même il m’est arrivé quelquefois de manger / Le berger. » (La Fontaine), le rejet de « Le berger » enlève toute force au verbe « manger ».",
           "options": [
-            "Le mot « berger » seul, sans lien avec le vers précédent",
-            "Le verbe « manger », mis en relief par le rejet de son complément",
-            "Le nom de l’auteur",
-            "La césure du vers"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La leçon précise que le verbe « manger » est mis en évidence grâce au rejet de « Le berger »."
+          "explanation": "Faux : le rejet met en relief le complément, et donc le verbe « manger » : l’aveu devient frappant."
         },
         {
           "id": "premiere_a1_francais_pl_l04_rythme_p03_q5",
@@ -920,15 +896,14 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
           "paragraphText": "• Assonance : répétition d’un même son-voyelle ou de sons vocaliques voisins.\nExemple : « Tout m’afflige et me nuit, et conspire à me nuire. »",
           "exercise": {
             "id": "premiere_a1_francais_pl_l04_rythme_p04_q2",
-            "type": "mcq",
-            "prompt": "L’assonance est la répétition :",
+            "type": "fill_words",
+            "prompt": "L’assonance est la répétition d’un même son-___.",
             "options": [
-              "D’un même son-consonne",
-              "De la même rime en fin de vers",
-              "D’un même son-voyelle ou de sons vocaliques voisins",
-              "Du même mot à chaque vers"
+              "voyelle",
+              "consonne",
+              "rime"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Assonance porte sur les voyelles : répétition d’un son-voyelle ou de sons vocaliques voisins."
           }
         },
@@ -941,15 +916,14 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
           "paragraphText": "Exemple : dans « Tout m’afflige et me nuit, et conspire à me nuire », le son « i » se répète.\nLa leçon interprète : cette assonance révèle la douleur.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l04_rythme_p04_q3",
-            "type": "mcq",
-            "prompt": "Dans le vers « Tout m’afflige et me nuit, et conspire à me nuire », que révèle l’assonance en « i » ?",
+            "type": "fill_words",
+            "prompt": "Dans « Tout m’afflige et me nuit, et conspire à me nuire », l’assonance en « i » révèle la ___.",
             "options": [
-              "La joie",
-              "Le bruit du souffle",
-              "La douleur",
-              "La vitesse"
+              "douleur",
+              "joie",
+              "vitesse"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "C’est l’interprétation donnée : l’assonance en « i » révèle la douleur."
           }
         },
@@ -962,16 +936,14 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
           "paragraphText": "• Allitération : répétition d’un même son-consonne ou de sons consonantiques voisins.\nExemple : « Les souffles de la nuit flottaient Galgala. »",
           "exercise": {
             "id": "premiere_a1_francais_pl_l04_rythme_p04_q4",
-            "type": "mcq",
-            "prompt": "L’allitération est la répétition :",
+            "type": "true_false",
+            "prompt": "L’allitération est la répétition d’un même son-consonne.",
             "options": [
-              "D’un même son-consonne ou de sons consonantiques voisins",
-              "D’un même son-voyelle uniquement",
-              "D’une même phrase",
-              "D’un même vers entier"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Allitération porte sur les consonnes : répétition d’un son-consonne ou de sons consonantiques voisins."
+            "explanation": "Vrai : l’allitération répète une consonne, l’assonance une voyelle."
           }
         },
         {
@@ -1065,42 +1037,38 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_pl_l04_rythme_p04_q2",
-          "type": "mcq",
-          "prompt": "L’assonance est la répétition :",
+          "type": "fill_words",
+          "prompt": "L’assonance est la répétition d’un même son-___.",
           "options": [
-            "D’un même son-consonne",
-            "De la même rime en fin de vers",
-            "D’un même son-voyelle ou de sons vocaliques voisins",
-            "Du même mot à chaque vers"
+            "voyelle",
+            "consonne",
+            "rime"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Assonance porte sur les voyelles : répétition d’un son-voyelle ou de sons vocaliques voisins."
         },
         {
           "id": "premiere_a1_francais_pl_l04_rythme_p04_q3",
-          "type": "mcq",
-          "prompt": "Dans le vers « Tout m’afflige et me nuit, et conspire à me nuire », que révèle l’assonance en « i » ?",
+          "type": "fill_words",
+          "prompt": "Dans « Tout m’afflige et me nuit, et conspire à me nuire », l’assonance en « i » révèle la ___.",
           "options": [
-            "La joie",
-            "Le bruit du souffle",
-            "La douleur",
-            "La vitesse"
+            "douleur",
+            "joie",
+            "vitesse"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "C’est l’interprétation donnée : l’assonance en « i » révèle la douleur."
         },
         {
           "id": "premiere_a1_francais_pl_l04_rythme_p04_q4",
-          "type": "mcq",
-          "prompt": "L’allitération est la répétition :",
+          "type": "true_false",
+          "prompt": "L’allitération est la répétition d’un même son-consonne.",
           "options": [
-            "D’un même son-consonne ou de sons consonantiques voisins",
-            "D’un même son-voyelle uniquement",
-            "D’une même phrase",
-            "D’un même vers entier"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Allitération porte sur les consonnes : répétition d’un son-consonne ou de sons consonantiques voisins."
+          "explanation": "Vrai : l’allitération répète une consonne, l’assonance une voyelle."
         },
         {
           "id": "premiere_a1_francais_pl_l04_rythme_p04_q5",
@@ -1204,15 +1172,14 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
           "paragraphText": "• Rimes plates ou suivies : disposition A A B B.\nExemple : dans Le Cid de Corneille, « ennemie » rime avec « infamie », puis « guerriers » avec « lauriers ».",
           "exercise": {
             "id": "premiere_a1_francais_pl_l04_rythme_p05_q2",
-            "type": "mcq",
-            "prompt": "Le schéma A A B B correspond aux rimes :",
+            "type": "fill_words",
+            "prompt": "Le schéma A A B B correspond aux rimes ___.",
             "options": [
-              "Croisées ou alternées",
-              "Embrassées",
-              "Plates ou suivies",
-              "Libres sans disposition"
+              "plates",
+              "croisées",
+              "embrassées"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "AABB : les rimes se suivent deux à deux, ce sont les rimes plates ou suivies."
           }
         },
@@ -1267,15 +1234,14 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
           "paragraphText": "Exemple de rimes embrassées donné par la leçon : Charles Baudelaire, « L’Horloge », avec « le temps est un joueur avide » et « la clepsydre se vide » en A.\nLes vers en B sont « c’est la loi » et « souviens-toi ».",
           "exercise": {
             "id": "premiere_a1_francais_pl_l04_rythme_p05_q5",
-            "type": "mcq",
-            "prompt": "Les rimes embrassées (A B B A) sont illustrées par un poème où « avide » et « vide » encadrent « loi » et « souviens-toi ». De quel poème s’agit-il ?",
+            "type": "fill_words",
+            "prompt": "Dans « L’Horloge » de ___, « avide » et « vide » encadrent « loi » et « souviens-toi ».",
             "options": [
-              "Le Cid de Corneille",
-              "« Les Nuits » de Musset",
-              "« L’Horloge » de Charles Baudelaire",
-              "Une fable de La Fontaine"
+              "Baudelaire",
+              "Corneille",
+              "Musset"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon illustre les rimes embrassées par « L’Horloge » de Charles Baudelaire."
           }
         },
@@ -1288,16 +1254,14 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
           "paragraphText": "Piège : nommer la disposition sans écrire le schéma lettre par lettre, dans l’ordre des vers.\nÉcris d’abord A pour la première sonorité, B pour la nouvelle sonorité, puis suis l’ordre réel : AA BB, ABAB ou ABBA décident du nom.",
           "exercise": {
             "id": "premiere_a1_francais_pl_l04_rythme_p05_q6",
-            "type": "mcq",
-            "prompt": "Un quatrain présente l’ordre de rimes A B B A. Le nommer « rimes croisées » est :",
+            "type": "true_false",
+            "prompt": "Un quatrain aux rimes A B B A présente des rimes croisées.",
             "options": [
-              "Exact, car les rimes se croisent toujours ainsi",
-              "Fautif : A B B A désigne les rimes embrassées",
-              "Exact seulement chez Baudelaire",
-              "Impossible à déterminer"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "ABBA est le schéma des rimes embrassées ; les rimes croisées suivent le schéma ABAB."
+            "explanation": "Faux : A B B A désigne les rimes embrassées ; les rimes croisées suivent le schéma A B A B."
           }
         },
         {
@@ -1349,15 +1313,14 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_pl_l04_rythme_p05_q2",
-          "type": "mcq",
-          "prompt": "Le schéma A A B B correspond aux rimes :",
+          "type": "fill_words",
+          "prompt": "Le schéma A A B B correspond aux rimes ___.",
           "options": [
-            "Croisées ou alternées",
-            "Embrassées",
-            "Plates ou suivies",
-            "Libres sans disposition"
+            "plates",
+            "croisées",
+            "embrassées"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "AABB : les rimes se suivent deux à deux, ce sont les rimes plates ou suivies."
         },
         {
@@ -1388,29 +1351,26 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_pl_l04_rythme_p05_q5",
-          "type": "mcq",
-          "prompt": "Les rimes embrassées (A B B A) sont illustrées par un poème où « avide » et « vide » encadrent « loi » et « souviens-toi ». De quel poème s’agit-il ?",
+          "type": "fill_words",
+          "prompt": "Dans « L’Horloge » de ___, « avide » et « vide » encadrent « loi » et « souviens-toi ».",
           "options": [
-            "Le Cid de Corneille",
-            "« Les Nuits » de Musset",
-            "« L’Horloge » de Charles Baudelaire",
-            "Une fable de La Fontaine"
+            "Baudelaire",
+            "Corneille",
+            "Musset"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon illustre les rimes embrassées par « L’Horloge » de Charles Baudelaire."
         },
         {
           "id": "premiere_a1_francais_pl_l04_rythme_p05_q6",
-          "type": "mcq",
-          "prompt": "Un quatrain présente l’ordre de rimes A B B A. Le nommer « rimes croisées » est :",
+          "type": "true_false",
+          "prompt": "Un quatrain aux rimes A B B A présente des rimes croisées.",
           "options": [
-            "Exact, car les rimes se croisent toujours ainsi",
-            "Fautif : A B B A désigne les rimes embrassées",
-            "Exact seulement chez Baudelaire",
-            "Impossible à déterminer"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "ABBA est le schéma des rimes embrassées ; les rimes croisées suivent le schéma ABAB."
+          "explanation": "Faux : A B B A désigne les rimes embrassées ; les rimes croisées suivent le schéma A B A B."
         },
         {
           "id": "premiere_a1_francais_pl_l04_rythme_p05_relier",
@@ -1509,13 +1469,12 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
           "paragraphText": "• Rythme binaire : les deux propositions de la phrase ont la même construction.\nOn obtient une symétrie qui permet le parallélisme ou l’opposition des idées. Exemple : « Elle a vu ta blessure / et n’a pas pu la fermer. »",
           "exercise": {
             "id": "premiere_a1_francais_pl_l04_rythme_p06_q3",
-            "type": "mcq",
-            "prompt": "Le rythme binaire repose sur :",
+            "type": "fill_words",
+            "prompt": "Le rythme ___ repose sur deux propositions de même construction, en symétrie.",
             "options": [
-              "Deux propositions de même construction, en symétrie",
-              "Trois propositions de même construction",
-              "Des propositions de plus en plus longues",
-              "L’absence totale de pause"
+              "binaire",
+              "ternaire",
+              "croissant"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Deux propositions de même construction : c’est le rythme binaire, avec parallélisme ou opposition."
@@ -1530,16 +1489,14 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
           "paragraphText": "• Rythme ternaire : les trois propositions de la phrase ont la même construction.\nOn obtient un effet de parallélisme ou de simultanéité. Exemple : « Je n’ai plus rien à apprendre, / j’ai marché plus vite qu’un autre, / et j’ai fait le tour de ma vie. »",
           "exercise": {
             "id": "premiere_a1_francais_pl_l04_rythme_p06_q4",
-            "type": "mcq",
-            "prompt": "Le rythme ternaire repose sur :",
+            "type": "true_false",
+            "prompt": "Le rythme ternaire repose sur trois propositions de même construction.",
             "options": [
-              "Deux temps opposés",
-              "Des groupes de plus en plus courts",
-              "Une seule proposition très longue",
-              "Trois propositions de même construction"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Trois propositions de même construction produisent le rythme ternaire, effet de parallélisme ou de simultanéité."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : trois temps semblables, comme « je laisse une mère, je laisse une femme, je laisse un enfant »."
           }
         },
         {
@@ -1551,15 +1508,14 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
           "paragraphText": "• Rythme croissant : les propositions, d’abord courtes, deviennent de plus en plus longues — effet d’amplitude. Exemple : « Va-t’en, chétif insecte, excrément de la terre. »\n• Rythme décroissant : les groupes de mots deviennent de plus en plus courts. Exemple : « Vous aviez demandé à me voir, / vous m’avez vu, / je m’en vais, / adieu. »",
           "exercise": {
             "id": "premiere_a1_francais_pl_l04_rythme_p06_q5",
-            "type": "mcq",
-            "prompt": "Dans « Va-t’en, chétif insecte, excrément de la terre », les propositions deviennent de plus en plus longues : c’est un rythme :",
+            "type": "fill_words",
+            "prompt": "Dans « Va-t’en, chétif insecte, excrément de la terre », les groupes s’allongent : c’est un rythme ___.",
             "options": [
-              "Décroissant",
-              "Croissant, avec effet d’amplitude",
-              "Binaire",
-              "Ternaire"
+              "croissant",
+              "décroissant",
+              "binaire"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Les groupes grandissent de « Va-t’en » à « excrément de la terre » : rythme croissant, effet d’amplitude."
           }
         },
@@ -1646,41 +1602,37 @@ export const FR_1ERE_PL_L04_RYTHME: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_francais_pl_l04_rythme_p06_q3",
-          "type": "mcq",
-          "prompt": "Le rythme binaire repose sur :",
+          "type": "fill_words",
+          "prompt": "Le rythme ___ repose sur deux propositions de même construction, en symétrie.",
           "options": [
-            "Deux propositions de même construction, en symétrie",
-            "Trois propositions de même construction",
-            "Des propositions de plus en plus longues",
-            "L’absence totale de pause"
+            "binaire",
+            "ternaire",
+            "croissant"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Deux propositions de même construction : c’est le rythme binaire, avec parallélisme ou opposition."
         },
         {
           "id": "premiere_a1_francais_pl_l04_rythme_p06_q4",
-          "type": "mcq",
-          "prompt": "Le rythme ternaire repose sur :",
+          "type": "true_false",
+          "prompt": "Le rythme ternaire repose sur trois propositions de même construction.",
           "options": [
-            "Deux temps opposés",
-            "Des groupes de plus en plus courts",
-            "Une seule proposition très longue",
-            "Trois propositions de même construction"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Trois propositions de même construction produisent le rythme ternaire, effet de parallélisme ou de simultanéité."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : trois temps semblables, comme « je laisse une mère, je laisse une femme, je laisse un enfant »."
         },
         {
           "id": "premiere_a1_francais_pl_l04_rythme_p06_q5",
-          "type": "mcq",
-          "prompt": "Dans « Va-t’en, chétif insecte, excrément de la terre », les propositions deviennent de plus en plus longues : c’est un rythme :",
+          "type": "fill_words",
+          "prompt": "Dans « Va-t’en, chétif insecte, excrément de la terre », les groupes s’allongent : c’est un rythme ___.",
           "options": [
-            "Décroissant",
-            "Croissant, avec effet d’amplitude",
-            "Binaire",
-            "Ternaire"
+            "croissant",
+            "décroissant",
+            "binaire"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Les groupes grandissent de « Va-t’en » à « excrément de la terre » : rythme croissant, effet d’amplitude."
         },
         {

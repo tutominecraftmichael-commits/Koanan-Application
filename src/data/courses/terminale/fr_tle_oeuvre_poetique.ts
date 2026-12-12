@@ -67,13 +67,12 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
           "paragraphText": "• Poésie lyrique : poésie qui exprime les émotions, les sentiments, les passions et les espoirs.\nLa leçon la nomme la poésie du cœur ; exemple : Victor Hugo, Les Contemplations.",
           "exercise": {
             "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p01_q2",
-            "type": "mcq",
-            "prompt": "La poésie lyrique est appelée :",
+            "type": "fill_words",
+            "prompt": "La poésie lyrique est appelée la poésie du ___.",
             "options": [
-              "La poésie du cœur",
-              "La poésie de la guerre uniquement",
-              "La poésie de l'enseignement scolaire",
-              "La poésie impersonnelle"
+              "cœur",
+              "combat",
+              "savoir"
             ],
             "correctAnswerIndex": 0,
             "explanation": "La séance présente la poésie lyrique comme la poésie du cœur, expression des émotions et des sentiments."
@@ -88,16 +87,14 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
           "paragraphText": "Les thèmes abordés par la poésie lyrique sont l'amour, la mort, la nostalgie et la fuite du temps.\nLa leçon ajoute la communion avec la nature, le destin et le sacré.",
           "exercise": {
             "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p01_q3",
-            "type": "mcq",
-            "prompt": "Parmi ces thèmes, lequel est un thème lyrique selon la leçon ?",
+            "type": "true_false",
+            "prompt": "La fuite du temps est un thème lyrique.",
             "options": [
-              "La fuite du temps",
-              "La technique agricole",
-              "Le commerce maritime",
-              "Les règles du football"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La fuite du temps figure dans la liste des thèmes lyriques, avec l'amour, la mort, la nostalgie, la nature, le destin et le sacré."
+            "explanation": "Vrai : comme l'amour, la nostalgie ou la mort, la fuite du temps touche les sentiments du poète."
           }
         },
         {
@@ -109,15 +106,14 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
           "paragraphText": "Les marques lyriques comprennent l'emploi de la première personne du singulier (je, moi, me) et les apostrophes.\nS'y ajoutent le vocabulaire des émotions, une ponctuation expressive, les adverbes d'intensité et les figures de style comme l'hyperbole.",
           "exercise": {
             "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p01_q4",
-            "type": "mcq",
-            "prompt": "Une marque caractéristique de la poésie lyrique est :",
+            "type": "fill_words",
+            "prompt": "Une marque de la poésie lyrique est l'emploi de la ___ personne du singulier.",
             "options": [
-              "L'emploi prédominant de la troisième personne sans émotion",
-              "L'emploi de la première personne du singulier",
-              "L'absence de toute figure de style",
-              "Un style cérémonial et grandiloquent"
+              "première",
+              "troisième",
+              "deuxième"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La première personne du singulier est la première marque listée pour la poésie lyrique."
           }
         },
@@ -212,41 +208,37 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p01_q2",
-          "type": "mcq",
-          "prompt": "La poésie lyrique est appelée :",
+          "type": "fill_words",
+          "prompt": "La poésie lyrique est appelée la poésie du ___.",
           "options": [
-            "La poésie du cœur",
-            "La poésie de la guerre uniquement",
-            "La poésie de l'enseignement scolaire",
-            "La poésie impersonnelle"
+            "cœur",
+            "combat",
+            "savoir"
           ],
           "correctAnswerIndex": 0,
           "explanation": "La séance présente la poésie lyrique comme la poésie du cœur, expression des émotions et des sentiments."
         },
         {
           "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p01_q3",
-          "type": "mcq",
-          "prompt": "Parmi ces thèmes, lequel est un thème lyrique selon la leçon ?",
+          "type": "true_false",
+          "prompt": "La fuite du temps est un thème lyrique.",
           "options": [
-            "La fuite du temps",
-            "La technique agricole",
-            "Le commerce maritime",
-            "Les règles du football"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La fuite du temps figure dans la liste des thèmes lyriques, avec l'amour, la mort, la nostalgie, la nature, le destin et le sacré."
+          "explanation": "Vrai : comme l'amour, la nostalgie ou la mort, la fuite du temps touche les sentiments du poète."
         },
         {
           "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p01_q4",
-          "type": "mcq",
-          "prompt": "Une marque caractéristique de la poésie lyrique est :",
+          "type": "fill_words",
+          "prompt": "Une marque de la poésie lyrique est l'emploi de la ___ personne du singulier.",
           "options": [
-            "L'emploi prédominant de la troisième personne sans émotion",
-            "L'emploi de la première personne du singulier",
-            "L'absence de toute figure de style",
-            "Un style cérémonial et grandiloquent"
+            "première",
+            "troisième",
+            "deuxième"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La première personne du singulier est la première marque listée pour la poésie lyrique."
         },
         {
@@ -330,15 +322,14 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
           "paragraphText": "• Poésie épique : long poème narratif et descriptif portant sur des événements de temps lointains, au-delà de la mémoire humaine.\nSon but est de célébrer les hauts faits héroïques d'hommes et de femmes extraordinaires.",
           "exercise": {
             "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p02_q1",
-            "type": "mcq",
-            "prompt": "Le but de la poésie épique est de :",
+            "type": "fill_words",
+            "prompt": "La poésie épique célèbre les hauts faits ___ d'hommes et de femmes extraordinaires.",
             "options": [
-              "Critiquer les vices des hommes",
-              "Célébrer les hauts faits héroïques d'hommes et de femmes extraordinaires",
-              "Exprimer uniquement les sentiments du poète",
-              "Donner une leçon de morale domestique"
+              "héroïques",
+              "ordinaires",
+              "comiques"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "C'est le but énoncé dans la définition de la poésie épique."
           }
         },
@@ -351,15 +342,14 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
           "paragraphText": "• Poésie didactique : poésie dont l'auteur a l'intention bien précise et bien déclarée de faire apprendre quelque chose à son lecteur.\nElle vise à apporter un enseignement, à instruire ; exemple : les Fables de La Fontaine.",
           "exercise": {
             "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p02_q2",
-            "type": "mcq",
-            "prompt": "La poésie didactique vise à :",
+            "type": "fill_words",
+            "prompt": "La poésie didactique vise à apporter un ___, à instruire.",
             "options": [
-              "Célébrer des héros anciens",
-              "Exprimer la nostalgie",
-              "Apporter un enseignement, instruire",
-              "Rejeter le moi pour la seule beauté"
+              "enseignement",
+              "rire",
+              "frisson"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La définition insiste sur l'intention déclarée d'instruire le lecteur."
           }
         },
@@ -435,16 +425,14 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
           "paragraphText": "Exemple du corpus : Les Lusiades de Luis de Camoès célèbrent des héros portugais, leurs conquêtes et leur courage.\nLa leçon cite aussi l'Iliade et l'Odyssée d'Homère comme exemples de poésie épique.",
           "exercise": {
             "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p02_q6",
-            "type": "mcq",
-            "prompt": "L'Iliade et l'Odyssée d'Homère sont les exemples donnés pour :",
+            "type": "true_false",
+            "prompt": "L'Iliade et l'Odyssée d'Homère sont des exemples de poésie didactique.",
             "options": [
-              "La poésie satirique",
-              "La poésie didactique",
-              "La poésie épique",
-              "La poésie parnassienne"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Ces deux œuvres d'Homère sont citées comme exemples dans la partie sur la poésie épique."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : ce sont des exemples de poésie épique, qui célèbre les exploits des héros."
           }
         },
         {
@@ -483,28 +471,26 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p02_q1",
-          "type": "mcq",
-          "prompt": "Le but de la poésie épique est de :",
+          "type": "fill_words",
+          "prompt": "La poésie épique célèbre les hauts faits ___ d'hommes et de femmes extraordinaires.",
           "options": [
-            "Critiquer les vices des hommes",
-            "Célébrer les hauts faits héroïques d'hommes et de femmes extraordinaires",
-            "Exprimer uniquement les sentiments du poète",
-            "Donner une leçon de morale domestique"
+            "héroïques",
+            "ordinaires",
+            "comiques"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "C'est le but énoncé dans la définition de la poésie épique."
         },
         {
           "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p02_q2",
-          "type": "mcq",
-          "prompt": "La poésie didactique vise à :",
+          "type": "fill_words",
+          "prompt": "La poésie didactique vise à apporter un ___, à instruire.",
           "options": [
-            "Célébrer des héros anciens",
-            "Exprimer la nostalgie",
-            "Apporter un enseignement, instruire",
-            "Rejeter le moi pour la seule beauté"
+            "enseignement",
+            "rire",
+            "frisson"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La définition insiste sur l'intention déclarée d'instruire le lecteur."
         },
         {
@@ -548,16 +534,14 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p02_q6",
-          "type": "mcq",
-          "prompt": "L'Iliade et l'Odyssée d'Homère sont les exemples donnés pour :",
+          "type": "true_false",
+          "prompt": "L'Iliade et l'Odyssée d'Homère sont des exemples de poésie didactique.",
           "options": [
-            "La poésie satirique",
-            "La poésie didactique",
-            "La poésie épique",
-            "La poésie parnassienne"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Ces deux œuvres d'Homère sont citées comme exemples dans la partie sur la poésie épique."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : ce sont des exemples de poésie épique, qui célèbre les exploits des héros."
         },
         {
           "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p02_relier",
@@ -614,15 +598,14 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
           "paragraphText": "• Poème satirique : poème qui critique les vices et les ridicules des hommes, individus, groupes sociaux ou société entière.\nIl permet de dévaloriser l'adversaire, souvent en le caricaturant, en ayant recours à l'exagération.",
           "exercise": {
             "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p03_q1",
-            "type": "mcq",
-            "prompt": "Le poème satirique critique principalement :",
+            "type": "fill_words",
+            "prompt": "Le poème satirique critique les vices et les ___ des hommes.",
             "options": [
-              "La fuite du temps",
-              "Les vices et les ridicules des hommes",
-              "La beauté de la nature",
-              "Les héros de l'Antiquité"
+              "ridicules",
+              "exploits",
+              "qualités"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "C'est la définition d'ouverture de la partie sur la poésie satirique."
           }
         },
@@ -635,15 +618,14 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
           "paragraphText": "Le texte satirique dévalorise l'adversaire, souvent en le caricaturant.\nIl a pour cela recours à l'exagération.",
           "exercise": {
             "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p03_q2",
-            "type": "mcq",
-            "prompt": "Pour dévaloriser l'adversaire, le texte satirique recourt souvent :",
+            "type": "fill_words",
+            "prompt": "Pour dévaloriser l'adversaire, le texte satirique recourt à la caricature et à l'___.",
             "options": [
-              "À la discrétion et à la mesure",
-              "À la caricature et à l'exagération",
-              "Au silence",
-              "À la description scientifique neutre"
+              "exagération",
+              "admiration",
+              "éloge"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La définition précise que la dévalorisation passe souvent par la caricature et l'exagération."
           }
         },
@@ -698,16 +680,14 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
           "paragraphText": "Piège : prendre « Ô sauveur, ô héros » pour un éloge sincère dans Les Châtiments.\nDans ce poème satirique, ces apostrophes dévalorisent l'adversaire dénoncé pour le supplice des infortunés et la guillotine.",
           "exercise": {
             "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p03_q5",
-            "type": "mcq",
-            "prompt": "Dans Les Châtiments, les mots « sauveur » et « héros » adressés à César servent, dans ce poème satirique, à :",
+            "type": "true_false",
+            "prompt": "Dans Les Châtiments, Victor Hugo appelle César « sauveur » et « héros » pour le dévaloriser, par ironie.",
             "options": [
-              "Célébrer sincèrement un héros épique",
-              "Dévaloriser l'adversaire dénoncé",
-              "Instruire les enfants au travail",
-              "Exprimer la nostalgie du poète"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le poème est satirique : il critique et dévalorise celui qu'il feint de louer, auteur des supplices dénoncés."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : dans ce poème satirique, ces éloges ironiques servent à dénoncer l'adversaire."
           }
         },
         {
@@ -767,28 +747,26 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p03_q1",
-          "type": "mcq",
-          "prompt": "Le poème satirique critique principalement :",
+          "type": "fill_words",
+          "prompt": "Le poème satirique critique les vices et les ___ des hommes.",
           "options": [
-            "La fuite du temps",
-            "Les vices et les ridicules des hommes",
-            "La beauté de la nature",
-            "Les héros de l'Antiquité"
+            "ridicules",
+            "exploits",
+            "qualités"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "C'est la définition d'ouverture de la partie sur la poésie satirique."
         },
         {
           "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p03_q2",
-          "type": "mcq",
-          "prompt": "Pour dévaloriser l'adversaire, le texte satirique recourt souvent :",
+          "type": "fill_words",
+          "prompt": "Pour dévaloriser l'adversaire, le texte satirique recourt à la caricature et à l'___.",
           "options": [
-            "À la discrétion et à la mesure",
-            "À la caricature et à l'exagération",
-            "Au silence",
-            "À la description scientifique neutre"
+            "exagération",
+            "admiration",
+            "éloge"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La définition précise que la dévalorisation passe souvent par la caricature et l'exagération."
         },
         {
@@ -819,16 +797,14 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p03_q5",
-          "type": "mcq",
-          "prompt": "Dans Les Châtiments, les mots « sauveur » et « héros » adressés à César servent, dans ce poème satirique, à :",
+          "type": "true_false",
+          "prompt": "Dans Les Châtiments, Victor Hugo appelle César « sauveur » et « héros » pour le dévaloriser, par ironie.",
           "options": [
-            "Célébrer sincèrement un héros épique",
-            "Dévaloriser l'adversaire dénoncé",
-            "Instruire les enfants au travail",
-            "Exprimer la nostalgie du poète"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le poème est satirique : il critique et dévalorise celui qu'il feint de louer, auteur des supplices dénoncés."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : dans ce poème satirique, ces éloges ironiques servent à dénoncer l'adversaire."
         },
         {
           "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p03_q6",
@@ -897,13 +873,12 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
           "paragraphText": "• Poésie parnassienne : réaction contre le romantisme, qui rejette le « moi » pour une poésie impersonnelle.\nSon but serait uniquement la beauté, et son slogan est « L'art pour l'art ».",
           "exercise": {
             "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p04_q1",
-            "type": "mcq",
-            "prompt": "Le slogan de la poésie parnassienne est :",
+            "type": "fill_words",
+            "prompt": "Le slogan de la poésie parnassienne est « l'art pour l'___ ».",
             "options": [
-              "L'art pour l'art",
-              "Le travail est un trésor",
-              "La poésie du cœur",
-              "Défendre une cause à tout prix"
+              "art",
+              "homme",
+              "argent"
             ],
             "correctAnswerIndex": 0,
             "explanation": "« L'art pour l'art » est le slogan du Parnasse, voué à la seule beauté."
@@ -918,16 +893,14 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
           "paragraphText": "• Poésie engagée : poésie qui cherche, par le pouvoir des mots et la musicalité de la langue, à défendre un point de vue, à réfuter une thèse, à combattre ou à soutenir une cause.\nSon registre est le plus souvent pathétique ou épique.",
           "exercise": {
             "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p04_q2",
-            "type": "mcq",
-            "prompt": "La poésie engagée cherche à :",
+            "type": "true_false",
+            "prompt": "La poésie engagée reste impersonnelle et ne défend aucune cause.",
             "options": [
-              "Rejeter toute cause",
-              "Être impersonnelle et sans opinion",
-              "Défendre un point de vue, réfuter une thèse, combattre ou soutenir une cause",
-              "Décrire uniquement des mythes antiques"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La poésie engagée défend un point de vue, réfute une thèse, combat ou soutient une cause."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle défend un point de vue, réfute une thèse, combat ou soutient une cause, comme le Cahier d'un retour au pays natal de Césaire."
           }
         },
         {
@@ -981,15 +954,14 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
           "paragraphText": "Piège : confondre poésie parnassienne et poésie lyrique parce que toutes deux sont des poésies.\nLa poésie parnassienne rejette le « moi » fortement présent dans la poésie romantique, alors que la poésie lyrique emploie la première personne pour exprimer les sentiments.",
           "exercise": {
             "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p04_q5",
-            "type": "mcq",
-            "prompt": "La poésie parnassienne se distingue de la poésie romantique parce qu'elle :",
+            "type": "fill_words",
+            "prompt": "La poésie parnassienne rejette le ___ pour une poésie impersonnelle.",
             "options": [
-              "Exprime fortement le moi",
-              "Rejette le moi pour une poésie impersonnelle",
-              "Défend une cause politique",
-              "Critique les vices par la caricature"
+              "moi",
+              "rythme",
+              "vers"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La définition du Parnasse insiste sur ce rejet du moi au profit d'une poésie impersonnelle."
           }
         },
@@ -1050,29 +1022,26 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p04_q1",
-          "type": "mcq",
-          "prompt": "Le slogan de la poésie parnassienne est :",
+          "type": "fill_words",
+          "prompt": "Le slogan de la poésie parnassienne est « l'art pour l'___ ».",
           "options": [
-            "L'art pour l'art",
-            "Le travail est un trésor",
-            "La poésie du cœur",
-            "Défendre une cause à tout prix"
+            "art",
+            "homme",
+            "argent"
           ],
           "correctAnswerIndex": 0,
           "explanation": "« L'art pour l'art » est le slogan du Parnasse, voué à la seule beauté."
         },
         {
           "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p04_q2",
-          "type": "mcq",
-          "prompt": "La poésie engagée cherche à :",
+          "type": "true_false",
+          "prompt": "La poésie engagée reste impersonnelle et ne défend aucune cause.",
           "options": [
-            "Rejeter toute cause",
-            "Être impersonnelle et sans opinion",
-            "Défendre un point de vue, réfuter une thèse, combattre ou soutenir une cause",
-            "Décrire uniquement des mythes antiques"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La poésie engagée défend un point de vue, réfute une thèse, combat ou soutient une cause."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle défend un point de vue, réfute une thèse, combat ou soutient une cause, comme le Cahier d'un retour au pays natal de Césaire."
         },
         {
           "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p04_q3",
@@ -1102,15 +1071,14 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p04_q5",
-          "type": "mcq",
-          "prompt": "La poésie parnassienne se distingue de la poésie romantique parce qu'elle :",
+          "type": "fill_words",
+          "prompt": "La poésie parnassienne rejette le ___ pour une poésie impersonnelle.",
           "options": [
-            "Exprime fortement le moi",
-            "Rejette le moi pour une poésie impersonnelle",
-            "Défend une cause politique",
-            "Critique les vices par la caricature"
+            "moi",
+            "rythme",
+            "vers"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La définition du Parnasse insiste sur ce rejet du moi au profit d'une poésie impersonnelle."
         },
         {
@@ -1201,15 +1169,14 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
           "paragraphText": "En littérature africaine, la séance cite Léopold Sédar Senghor, avec Ethiopiques, et Maxime N'Debeka, avec L'Oseille, les citrons.\nEthiopiques est aussi le recueil du texte CHAKA étudié dans le groupement de textes théâtraux.",
           "exercise": {
             "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p05_q2",
-            "type": "mcq",
-            "prompt": "Ethiopiques est l'œuvre citée pour :",
+            "type": "fill_words",
+            "prompt": "Ethiopiques est un recueil de Léopold Sédar ___.",
             "options": [
-              "Amoy Fatho",
-              "Victor Hugo",
-              "Léopold Sédar Senghor",
-              "Paul Verlaine"
+              "Senghor",
+              "Césaire",
+              "Damas"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La présentation des poètes associe Ethiopiques à Léopold Sédar Senghor, en littérature africaine."
           }
         },
@@ -1222,15 +1189,14 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
           "paragraphText": "En littérature étrangère, la séance cite Léon Gontran Damas, avec Pigments, et Victor Hugo, avec Les Contemplations.\nLes Contemplations sont aussi l'exemple de la poésie lyrique.",
           "exercise": {
             "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p05_q3",
-            "type": "mcq",
-            "prompt": "Pigments est l'œuvre citée pour :",
+            "type": "fill_words",
+            "prompt": "Pigments est l'œuvre de Léon Gontran ___.",
             "options": [
-              "Bernard Dadié",
-              "Léon Gontran Damas",
-              "Aimé Césaire",
-              "Leconte de Lisle"
+              "Damas",
+              "Senghor",
+              "Césaire"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La rubrique de la littérature étrangère associe Pigments à Léon Gontran Damas."
           }
         },
@@ -1285,16 +1251,14 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
           "paragraphText": "Exemple récapitulatif : les Fables de La Fontaine illustrent la poésie didactique.\nLe Laboureur et ses enfants, fable du corpus, se termine sur l'enseignement que le travail est un trésor.",
           "exercise": {
             "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p05_q6",
-            "type": "mcq",
-            "prompt": "Les Fables de La Fontaine sont l'exemple de référence pour :",
+            "type": "true_false",
+            "prompt": "Les Fables de La Fontaine sont un exemple de poésie didactique.",
             "options": [
-              "La poésie engagée",
-              "La poésie épique",
-              "La poésie parnassienne",
-              "La poésie didactique"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La leçon donne les Fables comme exemple de la poésie didactique, qui vise à instruire."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : chaque fable apporte un enseignement, souvent résumé dans une morale."
           }
         },
         {
@@ -1346,28 +1310,26 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p05_q2",
-          "type": "mcq",
-          "prompt": "Ethiopiques est l'œuvre citée pour :",
+          "type": "fill_words",
+          "prompt": "Ethiopiques est un recueil de Léopold Sédar ___.",
           "options": [
-            "Amoy Fatho",
-            "Victor Hugo",
-            "Léopold Sédar Senghor",
-            "Paul Verlaine"
+            "Senghor",
+            "Césaire",
+            "Damas"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La présentation des poètes associe Ethiopiques à Léopold Sédar Senghor, en littérature africaine."
         },
         {
           "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p05_q3",
-          "type": "mcq",
-          "prompt": "Pigments est l'œuvre citée pour :",
+          "type": "fill_words",
+          "prompt": "Pigments est l'œuvre de Léon Gontran ___.",
           "options": [
-            "Bernard Dadié",
-            "Léon Gontran Damas",
-            "Aimé Césaire",
-            "Leconte de Lisle"
+            "Damas",
+            "Senghor",
+            "Césaire"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La rubrique de la littérature étrangère associe Pigments à Léon Gontran Damas."
         },
         {
@@ -1398,16 +1360,14 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p05_q6",
-          "type": "mcq",
-          "prompt": "Les Fables de La Fontaine sont l'exemple de référence pour :",
+          "type": "true_false",
+          "prompt": "Les Fables de La Fontaine sont un exemple de poésie didactique.",
           "options": [
-            "La poésie engagée",
-            "La poésie épique",
-            "La poésie parnassienne",
-            "La poésie didactique"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La leçon donne les Fables comme exemple de la poésie didactique, qui vise à instruire."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : chaque fable apporte un enseignement, souvent résumé dans une morale."
         },
         {
           "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p05_relier",
@@ -1506,15 +1466,14 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
           "paragraphText": "Les Fleurs du mal paraît en 1857 avec cinq sections, puis compte six sections en 1861.\nLes parties sont : Spleen et idéal, Tableau parisien, Le Vin, Les Fleurs du mal, Révolte et La Mort.",
           "exercise": {
             "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p06_q3",
-            "type": "mcq",
-            "prompt": "Parmi ces titres, lequel est une section des Fleurs du mal ?",
+            "type": "fill_words",
+            "prompt": "« Spleen et ___ » est une section des Fleurs du mal.",
             "options": [
-              "Les Contemplations",
-              "Pigments",
-              "Spleen et idéal",
-              "Poèmes antiques"
+              "idéal",
+              "victoire",
+              "raison"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Spleen et idéal est la première des six sections listées dans la présentation de l'œuvre."
           }
         },
@@ -1548,16 +1507,14 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
           "paragraphText": "Piège : confondre œuvre poétique et œuvre narrative.\nLes Fleurs du mal est un recueil de poèmes de Charles Baudelaire, publié en 1857 : c'est une œuvre intégrale poétique, pas un roman.",
           "exercise": {
             "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p06_q5",
-            "type": "mcq",
-            "prompt": "Les Fleurs du mal de Charles Baudelaire est :",
+            "type": "true_false",
+            "prompt": "Les Fleurs du mal de Charles Baudelaire est un roman en prose.",
             "options": [
-              "Un roman en prose de Kourouma",
-              "Une pièce de théâtre de Hugo",
-              "Un recueil de poèmes",
-              "Une fable de La Fontaine"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La présentation de l'œuvre dit que Les Fleurs du mal est un recueil de poèmes publié en 1857."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : c'est un recueil de poèmes."
           }
         },
         {
@@ -1569,15 +1526,14 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
           "paragraphText": "Exemple d'axe d'étude : la quête de l'ailleurs dans Les Fleurs du mal de Charles Baudelaire.\nCe goût de l'ailleurs fait écho, dans la biographie, aux voyages de Baudelaire en Orient, qui influencent son goût pour l'exotisme.",
           "exercise": {
             "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p06_q6",
-            "type": "mcq",
-            "prompt": "L'axe d'étude retenu pour Les Fleurs du mal est :",
+            "type": "fill_words",
+            "prompt": "L'axe d'étude retenu pour Les Fleurs du mal est la quête de l'___.",
             "options": [
-              "La satire des indépendances en Afrique",
-              "La représentation du héros épique",
-              "La déchéance d'un prince malinké",
-              "La quête de l'ailleurs"
+              "ailleurs",
+              "argent",
+              "honneur"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "C'est l'axe formulé à la fin de l'introduction à l'étude de l'œuvre poétique."
           }
         },
@@ -1643,15 +1599,14 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p06_q3",
-          "type": "mcq",
-          "prompt": "Parmi ces titres, lequel est une section des Fleurs du mal ?",
+          "type": "fill_words",
+          "prompt": "« Spleen et ___ » est une section des Fleurs du mal.",
           "options": [
-            "Les Contemplations",
-            "Pigments",
-            "Spleen et idéal",
-            "Poèmes antiques"
+            "idéal",
+            "victoire",
+            "raison"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Spleen et idéal est la première des six sections listées dans la présentation de l'œuvre."
         },
         {
@@ -1669,28 +1624,25 @@ export const FR_TLE_EOI_L11_OEUVRE_POETIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p06_q5",
-          "type": "mcq",
-          "prompt": "Les Fleurs du mal de Charles Baudelaire est :",
+          "type": "true_false",
+          "prompt": "Les Fleurs du mal de Charles Baudelaire est un roman en prose.",
           "options": [
-            "Un roman en prose de Kourouma",
-            "Une pièce de théâtre de Hugo",
-            "Un recueil de poèmes",
-            "Une fable de La Fontaine"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La présentation de l'œuvre dit que Les Fleurs du mal est un recueil de poèmes publié en 1857."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c'est un recueil de poèmes."
         },
         {
           "id": "terminale_a1_francais_eoi_l11_oeuvre_integrale_poetique_p06_q6",
-          "type": "mcq",
-          "prompt": "L'axe d'étude retenu pour Les Fleurs du mal est :",
+          "type": "fill_words",
+          "prompt": "L'axe d'étude retenu pour Les Fleurs du mal est la quête de l'___.",
           "options": [
-            "La satire des indépendances en Afrique",
-            "La représentation du héros épique",
-            "La déchéance d'un prince malinké",
-            "La quête de l'ailleurs"
+            "ailleurs",
+            "argent",
+            "honneur"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "C'est l'axe formulé à la fin de l'introduction à l'étude de l'œuvre poétique."
         },
         {

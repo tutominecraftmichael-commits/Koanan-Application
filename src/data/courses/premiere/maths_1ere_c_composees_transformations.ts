@@ -17,8 +17,8 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
       "id": "premiere_c_maths_geometrie_l08_composees_transformations_p01",
       "order": 1,
       "title": "Composée de deux translations",
-      "summary": "Reconnaître une translation par la conservation des longueurs, composer deux translations et utiliser l’expression analytique.",
-      "conceptExplanation": "Propriété caractéristique : une application $f$ du plan dans le plan est une translation si et seulement si, pour tous points $M$ et $N$ d’images respectives $M'$ et $N'$, on a $MN = M'N'$. Exemple : pour un parallélogramme $ABCD$, une application telle que $f(A) = C$ et $f(D) = B$ n’est pas une translation car $AD$ diffère de $CB$.\nComposée : la composée des translations de vecteurs $\\vec{u}$ et $\\vec{v}$ est la translation de vecteur $\\vec{u} + \\vec{v}$. La composée de deux translations est commutative, et la réciproque de la translation de vecteur $\\vec{u}$ est la translation de vecteur opposé ; toute translation est une transformation (bijection) du plan.\nExpression analytique : dans un repère, pour un vecteur de coordonnées $(a ; b)$, l’image de $M(x ; y)$ est $M'(x + a ; y + b)$.",
+      "summary": "Reconnaître une translation par la conservation des vecteurs, composer deux translations et utiliser l’expression analytique.",
+      "conceptExplanation": "Propriété caractéristique : une application $f$ du plan dans le plan est une translation si et seulement si, pour tous points $M$ et $N$ d’images respectives $M'$ et $N'$, on a $\\overrightarrow{M'N'} = \\overrightarrow{MN}$ (conserver seulement les longueurs ne suffit pas). Exemple : pour un parallélogramme $ABCD$, une application telle que $f(A) = C$ et $f(D) = B$ n’est pas une translation car $\\overrightarrow{CB} = -\\overrightarrow{AD}$, différent de $\\overrightarrow{AD}$.\nComposée : la composée des translations de vecteurs $\\vec{u}$ et $\\vec{v}$ est la translation de vecteur $\\vec{u} + \\vec{v}$. La composée de deux translations est commutative, et la réciproque de la translation de vecteur $\\vec{u}$ est la translation de vecteur opposé ; toute translation est une transformation (bijection) du plan.\nExpression analytique : dans un repère, pour un vecteur de coordonnées $(a ; b)$, l’image de $M(x ; y)$ est $M'(x + a ; y + b)$.",
       "keyRule": "Deux translations composées donnent une translation dont le vecteur est la somme des deux vecteurs.",
       "formulas": [
         {
@@ -46,19 +46,14 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
           "stepTitle": "La propriété caractéristique de la translation",
           "stepTheme": "La propriété caractéristique de la translation",
           "stepBadge": "La propriété caractéristique de la translation",
-          "paragraphText": "• Propriété : une application $f$ du plan dans le plan est une translation si et seulement si, pour tous points $M$ et $N$ d’images respectives $M'$ et $N'$, les longueurs $MN$ et $M'N'$ sont égales.\nIl suffit donc d’une paire de points dont la longueur n’est pas conservée pour prouver qu’une application n’est pas une translation.",
+          "paragraphText": "• Propriété : une application $f$ du plan dans le plan est une translation si et seulement si, pour tous points $M$ et $N$ d’images respectives $M'$ et $N'$, les vecteurs $\\overrightarrow{MN}$ et $\\overrightarrow{M'N'}$ sont égaux.\nIl suffit donc d’une paire de points dont le vecteur n’est pas conservé pour prouver qu’une application n’est pas une translation.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l08_composees_transformations_p01_q1",
-            "type": "mcq",
-            "prompt": "Une application $f$ est une translation si et seulement si :",
-            "options": [
-              "Elle conserve les angles seulement",
-              "Pour tous points $M$ et $N$, la longueur $MN$ égale la longueur de l’image $M'N'$",
-              "Elle fixe tous les points",
-              "Elle échange deux points"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "C’est la propriété caractéristique énoncée au début de la leçon."
+            "type": "fill_words",
+            "prompt": "Une application $f$ est une translation si et seulement si, pour tous points $M$ et $N$ d’images $M'$ et $N'$, le vecteur $\\overrightarrow{M'N'}$ ___ $\\overrightarrow{MN}$.",
+            "options": ["est égal à","est opposé à","est orthogonal à"],
+            "correctAnswerIndex": 0,
+            "explanation": "C’est la caractérisation d’une translation : $\\overrightarrow{M'N'} = \\overrightarrow{MN}$. Conserver seulement les longueurs ($M'N' = MN$) ne suffit pas : une rotation le fait aussi."
           }
         },
         {
@@ -67,19 +62,19 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
           "stepTitle": "Tester une application sur un parallélogramme",
           "stepTheme": "Tester une application sur un parallélogramme",
           "stepBadge": "Tester une application sur un parallélogramme",
-          "paragraphText": "• Exemple : $ABCD$ est un parallélogramme.\nSi $f(A) = C$ et $f(D) = B$, les longueurs $AD$ et $CB$ sont différentes, donc $f$ n’est pas une translation ; en revanche, les cas $f(A) = B$ et $f(D) = C$, puis $f(C) = B$ et $f(D) = A$, conservent les longueurs testées.",
+          "paragraphText": "• Exemple : $ABCD$ est un parallélogramme.\nSi $f(A) = C$ et $f(D) = B$, le vecteur $\\overrightarrow{AD}$ a pour image $\\overrightarrow{CB} = -\\overrightarrow{AD}$, donc $f$ n’est pas une translation ; en revanche, les cas $f(A) = B$ et $f(D) = C$, puis $f(C) = B$ et $f(D) = A$, conservent les vecteurs testés ($\\overrightarrow{BC} = \\overrightarrow{AD}$ et $\\overrightarrow{BA} = \\overrightarrow{CD}$).",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l08_composees_transformations_p01_q2",
             "type": "mcq",
-            "prompt": "$ABCD$ est un parallélogramme et $f$ une application du plan telle que $f(A) = C$ et $f(D) = B$, avec $AD$ différente de $CB$. On peut conclure :",
+            "prompt": "$ABCD$ est un parallélogramme et $f$ une application du plan telle que $f(A) = C$ et $f(D) = B$ ; on sait que $\\overrightarrow{CB} = -\\overrightarrow{AD}$. On peut conclure :",
             "options": [
-              "Une translation, car $AD$ égale $CB$",
+              "Une translation, car $\\overrightarrow{CB} = \\overrightarrow{AD}$",
               "Une rotation",
-              "Pas une translation, car $AD$ est différente de $CB$",
+              "Pas une translation, car $\\overrightarrow{CB} \\neq \\overrightarrow{AD}$",
               "Une homothétie"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "La longueur $AD$ n’est pas conservée par $f$ : ce n’est pas une translation."
+            "explanation": "Le vecteur $\\overrightarrow{AD}$ n’est pas conservé par $f$ (son image est $\\overrightarrow{CB} = -\\overrightarrow{AD}$) : ce n’est pas une translation."
           }
         },
         {
@@ -91,16 +86,11 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
           "paragraphText": "• Propriété : la composée de la translation de vecteur $\\vec{v}$ suivie de celle de vecteur $\\vec{u}$ est la translation de vecteur $\\vec{u} + \\vec{v}$.\nRemarques : la composée est commutative, et la transformation réciproque de la translation de vecteur $\\vec{u}$ est la translation de vecteur opposé.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l08_composees_transformations_p01_q3",
-            "type": "mcq",
-            "prompt": "La composée $t_{\\vec{u}} \\circ t_{\\vec{v}}$ est :",
-            "options": [
-              "La translation de vecteur $\\vec{u} + \\vec{v}$",
-              "La translation de vecteur $\\vec{u} - \\vec{v}$",
-              "Une rotation",
-              "La translation de vecteur $\\vec{u}$ seulement"
-            ],
+            "type": "true_false",
+            "prompt": "La composée $t_{\\vec{u}} \\circ t_{\\vec{v}}$ est la translation de vecteur $\\vec{u} + \\vec{v}$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "On additionne les deux vecteurs : c’est la propriété de la composée de deux translations."
+            "explanation": "Vrai : on se déplace de $\\vec{v}$ puis de $\\vec{u}$, soit au total de $\\vec{u} + \\vec{v}$."
           }
         },
         {
@@ -154,16 +144,11 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
           "paragraphText": "• Exemple : le point $A$ a pour coordonnées $(-1 ; 4)$ et le vecteur a pour coordonnées $(2 ; 3)$.\nOn applique l’expression analytique : l’abscisse devient $-1 + 2$ et l’ordonnée devient $4 + 3$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l08_composees_transformations_p01_q6",
-            "type": "mcq",
-            "prompt": "Le point $A(-1 ; 4)$ a pour image $A'$ par la translation de vecteur $(2 ; 3)$. $A'$ a pour coordonnées :",
-            "options": [
-              "$(-3 ; 1)$",
-              "$(1 ; 7)$",
-              "$(2 ; 3)$",
-              "$(-1 ; 4)$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "On obtient $A'(-1 + 2 ; 4 + 3)$, soit $A'(1 ; 7)$."
+            "type": "fill_words",
+            "prompt": "L’image de $A(-1 ; 4)$ par la translation de vecteur $(2 ; 3)$ a pour coordonnées ___.",
+            "options": ["$(1 ; 7)$","$(-3 ; 1)$","$(2 ; 3)$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$x' = -1 + 2 = 1$ et $y' = 4 + 3 = 7$."
           }
         },
         {
@@ -202,42 +187,32 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_maths_geometrie_l08_composees_transformations_p01_q1",
-          "type": "mcq",
-          "prompt": "Une application $f$ est une translation si et seulement si :",
-          "options": [
-            "Elle conserve les angles seulement",
-            "Pour tous points $M$ et $N$, la longueur $MN$ égale la longueur de l’image $M'N'$",
-            "Elle fixe tous les points",
-            "Elle échange deux points"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "C’est la propriété caractéristique énoncée au début de la leçon."
+          "type": "fill_words",
+          "prompt": "Une application $f$ est une translation si et seulement si, pour tous points $M$ et $N$ d’images $M'$ et $N'$, le vecteur $\\overrightarrow{M'N'}$ ___ $\\overrightarrow{MN}$.",
+          "options": ["est égal à","est opposé à","est orthogonal à"],
+          "correctAnswerIndex": 0,
+          "explanation": "C’est la caractérisation d’une translation : $\\overrightarrow{M'N'} = \\overrightarrow{MN}$. Conserver seulement les longueurs ($M'N' = MN$) ne suffit pas : une rotation le fait aussi."
         },
         {
           "id": "premiere_c_maths_geometrie_l08_composees_transformations_p01_q2",
           "type": "mcq",
-          "prompt": "$ABCD$ est un parallélogramme et $f$ une application du plan telle que $f(A) = C$ et $f(D) = B$, avec $AD$ différente de $CB$. On peut conclure :",
+          "prompt": "$ABCD$ est un parallélogramme et $f$ une application du plan telle que $f(A) = C$ et $f(D) = B$ ; on sait que $\\overrightarrow{CB} = -\\overrightarrow{AD}$. On peut conclure :",
           "options": [
-            "Une translation, car $AD$ égale $CB$",
+            "Une translation, car $\\overrightarrow{CB} = \\overrightarrow{AD}$",
             "Une rotation",
-            "Pas une translation, car $AD$ est différente de $CB$",
+            "Pas une translation, car $\\overrightarrow{CB} \\neq \\overrightarrow{AD}$",
             "Une homothétie"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "La longueur $AD$ n’est pas conservée par $f$ : ce n’est pas une translation."
+          "explanation": "Le vecteur $\\overrightarrow{AD}$ n’est pas conservé par $f$ (son image est $\\overrightarrow{CB} = -\\overrightarrow{AD}$) : ce n’est pas une translation."
         },
         {
           "id": "premiere_c_maths_geometrie_l08_composees_transformations_p01_q3",
-          "type": "mcq",
-          "prompt": "La composée $t_{\\vec{u}} \\circ t_{\\vec{v}}$ est :",
-          "options": [
-            "La translation de vecteur $\\vec{u} + \\vec{v}$",
-            "La translation de vecteur $\\vec{u} - \\vec{v}$",
-            "Une rotation",
-            "La translation de vecteur $\\vec{u}$ seulement"
-          ],
+          "type": "true_false",
+          "prompt": "La composée $t_{\\vec{u}} \\circ t_{\\vec{v}}$ est la translation de vecteur $\\vec{u} + \\vec{v}$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "On additionne les deux vecteurs : c’est la propriété de la composée de deux translations."
+          "explanation": "Vrai : on se déplace de $\\vec{v}$ puis de $\\vec{u}$, soit au total de $\\vec{u} + \\vec{v}$."
         },
         {
           "id": "premiere_c_maths_geometrie_l08_composees_transformations_p01_q4",
@@ -267,16 +242,11 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_geometrie_l08_composees_transformations_p01_q6",
-          "type": "mcq",
-          "prompt": "Le point $A(-1 ; 4)$ a pour image $A'$ par la translation de vecteur $(2 ; 3)$. $A'$ a pour coordonnées :",
-          "options": [
-            "$(-3 ; 1)$",
-            "$(1 ; 7)$",
-            "$(2 ; 3)$",
-            "$(-1 ; 4)$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "On obtient $A'(-1 + 2 ; 4 + 3)$, soit $A'(1 ; 7)$."
+          "type": "fill_words",
+          "prompt": "L’image de $A(-1 ; 4)$ par la translation de vecteur $(2 ; 3)$ a pour coordonnées ___.",
+          "options": ["$(1 ; 7)$","$(-3 ; 1)$","$(2 ; 3)$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$x' = -1 + 2 = 1$ et $y' = 4 + 3 = 7$."
         },
         {
           "id": "premiere_c_maths_geometrie_l08_composees_transformations_p01_relier",
@@ -336,16 +306,11 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
           "paragraphText": "• Propriété : soient deux rotations de même centre $O$ et d’angles respectifs $\\alpha$ et $\\theta$.\nLeur composée est la rotation de centre $O$ et d’angle la somme des deux angles.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l08_composees_transformations_p02_q1",
-            "type": "mcq",
-            "prompt": "La composée de deux rotations de même centre $O$, d’angles $\\alpha$ et $\\theta$, est :",
-            "options": [
-              "Une translation",
-              "Une homothétie de centre $O$",
-              "La rotation de centre $O$ et d’angle $\\alpha - \\theta$",
-              "La rotation de centre $O$ et d’angle $\\alpha + \\theta$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Même centre : les angles s’ajoutent, d’après la propriété de la leçon."
+            "type": "fill_words",
+            "prompt": "La composée de deux rotations de centre $O$, d’angles $\\alpha$ et $\\theta$, est la rotation de centre $O$ et d’angle ___.",
+            "options": ["$\\alpha + \\theta$","$\\alpha - \\theta$","$\\alpha \\times \\theta$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Les angles de rotations de même centre s’additionnent."
           }
         },
         {
@@ -378,16 +343,11 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
           "paragraphText": "• Remarque de la leçon : toute rotation est une transformation (bijection) du plan.\nLa transformation réciproque de la rotation de centre $O$ et d’angle $\\alpha$ est la rotation de même centre et d’angle opposé.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l08_composees_transformations_p02_q3",
-            "type": "mcq",
-            "prompt": "La réciproque de la rotation $r(O, \\alpha)$ est :",
-            "options": [
-              "$r(O, -\\alpha)$",
-              "$r(O, \\alpha)$",
-              "Une translation",
-              "$r(O, 2\\alpha)$"
-            ],
+            "type": "fill_words",
+            "prompt": "La réciproque de la rotation $r(O, \\alpha)$ est ___.",
+            "options": ["$r(O, -\\alpha)$","$r(O, 2\\alpha)$","$r(O, \\alpha)$"],
             "correctAnswerIndex": 0,
-            "explanation": "On tourne du même centre dans le sens opposé : l’angle change de signe."
+            "explanation": "Pour revenir au point de départ, on tourne du même angle dans l’autre sens."
           }
         },
         {
@@ -399,16 +359,11 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
           "paragraphText": "• Remarque de la leçon : étant donné deux rotations de même centre, leur composée ne dépend pas de l’ordre.\nOn peut donc composer dans l’ordre que l’on veut quand le centre est le même.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l08_composees_transformations_p02_q4",
-            "type": "mcq",
-            "prompt": "Pour deux rotations $r$ et $r'$ de même centre, on a :",
-            "options": [
-              "$r \\circ r'$ n’existe pas",
-              "$r \\circ r'$ toujours différente de $r' \\circ r$",
-              "$r \\circ r'$ est une translation",
-              "$r \\circ r' = r' \\circ r$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "C’est la première remarque qui suit la propriété."
+            "type": "true_false",
+            "prompt": "Pour deux rotations $r$ et $r'$ de même centre, $r \\circ r'$ est toujours différente de $r' \\circ r$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : avec le même centre, $r \\circ r' = r' \\circ r$, car $\\alpha + \\theta = \\theta + \\alpha$."
           }
         },
         {
@@ -468,16 +423,11 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_maths_geometrie_l08_composees_transformations_p02_q1",
-          "type": "mcq",
-          "prompt": "La composée de deux rotations de même centre $O$, d’angles $\\alpha$ et $\\theta$, est :",
-          "options": [
-            "Une translation",
-            "Une homothétie de centre $O$",
-            "La rotation de centre $O$ et d’angle $\\alpha - \\theta$",
-            "La rotation de centre $O$ et d’angle $\\alpha + \\theta$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Même centre : les angles s’ajoutent, d’après la propriété de la leçon."
+          "type": "fill_words",
+          "prompt": "La composée de deux rotations de centre $O$, d’angles $\\alpha$ et $\\theta$, est la rotation de centre $O$ et d’angle ___.",
+          "options": ["$\\alpha + \\theta$","$\\alpha - \\theta$","$\\alpha \\times \\theta$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Les angles de rotations de même centre s’additionnent."
         },
         {
           "id": "premiere_c_maths_geometrie_l08_composees_transformations_p02_q2",
@@ -494,29 +444,19 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_geometrie_l08_composees_transformations_p02_q3",
-          "type": "mcq",
-          "prompt": "La réciproque de la rotation $r(O, \\alpha)$ est :",
-          "options": [
-            "$r(O, -\\alpha)$",
-            "$r(O, \\alpha)$",
-            "Une translation",
-            "$r(O, 2\\alpha)$"
-          ],
+          "type": "fill_words",
+          "prompt": "La réciproque de la rotation $r(O, \\alpha)$ est ___.",
+          "options": ["$r(O, -\\alpha)$","$r(O, 2\\alpha)$","$r(O, \\alpha)$"],
           "correctAnswerIndex": 0,
-          "explanation": "On tourne du même centre dans le sens opposé : l’angle change de signe."
+          "explanation": "Pour revenir au point de départ, on tourne du même angle dans l’autre sens."
         },
         {
           "id": "premiere_c_maths_geometrie_l08_composees_transformations_p02_q4",
-          "type": "mcq",
-          "prompt": "Pour deux rotations $r$ et $r'$ de même centre, on a :",
-          "options": [
-            "$r \\circ r'$ n’existe pas",
-            "$r \\circ r'$ toujours différente de $r' \\circ r$",
-            "$r \\circ r'$ est une translation",
-            "$r \\circ r' = r' \\circ r$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "C’est la première remarque qui suit la propriété."
+          "type": "true_false",
+          "prompt": "Pour deux rotations $r$ et $r'$ de même centre, $r \\circ r'$ est toujours différente de $r' \\circ r$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : avec le même centre, $r \\circ r' = r' \\circ r$, car $\\alpha + \\theta = \\theta + \\alpha$."
         },
         {
           "id": "premiere_c_maths_geometrie_l08_composees_transformations_p02_q5",
@@ -594,16 +534,11 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
           "paragraphText": "• Propriété : soient deux rotations de centres distincts et d’angles respectifs $\\alpha$ et $\\theta$.\nSi la somme des angles orientés est l’angle nul, la composée est une translation ; sinon, la composée est une rotation d’angle la somme des deux angles.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l08_composees_transformations_p03_q1",
-            "type": "mcq",
-            "prompt": "Si la somme des angles de deux rotations de centres distincts est l’angle nul, leur composée est :",
-            "options": [
-              "Une rotation",
-              "Une translation",
-              "Une homothétie",
-              "Une symétrie centrale"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "C’est le premier cas de la propriété sur les centres distincts."
+            "type": "fill_words",
+            "prompt": "Si la somme des angles de deux rotations de centres distincts est l’angle nul, leur composée est une ___.",
+            "options": ["translation","rotation","homothétie"],
+            "correctAnswerIndex": 0,
+            "explanation": "Angle total nul et centres distincts : la composée est une translation."
           }
         },
         {
@@ -615,16 +550,11 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
           "paragraphText": "• Exemple : $r$ est de centre $A$ et $r'$ de centre $B$.\nDans le premier cas, les angles sont $\\frac{2\\pi}{3}$ et $\\frac{4\\pi}{3}$ : leur somme est un tour complet, donc l’angle nul. Dans le second cas, les angles sont $\\frac{\\pi}{3}$ et $-\\frac{\\pi}{2}$ : leur somme vaut $-\\frac{\\pi}{6}$, différente de l’angle nul.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l08_composees_transformations_p03_q2",
-            "type": "mcq",
-            "prompt": "$r$ est la rotation de centre $A$ et d’angle $\\frac{2\\pi}{3}$, $r'$ celle de centre $B$ (distinct de $A$) et d’angle $\\frac{4\\pi}{3}$. La composée $r \\circ r'$ est :",
-            "options": [
-              "Une rotation d’angle $-\\frac{\\pi}{6}$",
-              "Une homothétie",
-              "La rotation de centre $A$",
-              "Une translation"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "La somme $\\frac{2\\pi}{3} + \\frac{4\\pi}{3} = 2\\pi$ est l’angle nul : la composée est une translation."
+            "type": "true_false",
+            "prompt": "La composée $r(A, \\frac{2\\pi}{3}) \\circ r(B, \\frac{4\\pi}{3})$, avec $A \\neq B$, est une translation.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $\\frac{2\\pi}{3} + \\frac{4\\pi}{3} = 2\\pi$, c’est l’angle nul."
           }
         },
         {
@@ -636,16 +566,11 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
           "paragraphText": "• Remarque de la leçon : si la composée de la rotation de centre $A$ puis de celle de centre $B$ est une translation, son vecteur joint le point $B$ à son image par la rotation de centre $A$.\nOn construit donc d’abord l’image de $B$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l08_composees_transformations_p03_q3",
-            "type": "mcq",
-            "prompt": "Si $r(A, \\alpha) \\circ r(B, \\theta)$ est une translation, son vecteur est :",
-            "options": [
-              "Le vecteur joignant $B$ à son image $B'$ par $r(A, \\alpha)$",
-              "Le vecteur joignant $A$ à son image par $r(B, \\theta)$",
-              "Le vecteur joignant $A$ à $B$",
-              "Toujours le vecteur nul"
-            ],
+            "type": "fill_words",
+            "prompt": "Si $r(A, \\alpha) \\circ r(B, \\theta)$ est une translation, son vecteur joint $B$ à son image par ___.",
+            "options": ["$r(A, \\alpha)$","$r(B, \\theta)$","la symétrie de centre $A$"],
             "correctAnswerIndex": 0,
-            "explanation": "C’est la première remarque qui suit la propriété des centres distincts."
+            "explanation": "$r(B, \\theta)$ laisse $B$ fixe, puis $r(A, \\alpha)$ l’envoie en $B'$ : le vecteur est $\\overrightarrow{BB'}$."
           }
         },
         {
@@ -747,42 +672,27 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_maths_geometrie_l08_composees_transformations_p03_q1",
-          "type": "mcq",
-          "prompt": "Si la somme des angles de deux rotations de centres distincts est l’angle nul, leur composée est :",
-          "options": [
-            "Une rotation",
-            "Une translation",
-            "Une homothétie",
-            "Une symétrie centrale"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "C’est le premier cas de la propriété sur les centres distincts."
+          "type": "fill_words",
+          "prompt": "Si la somme des angles de deux rotations de centres distincts est l’angle nul, leur composée est une ___.",
+          "options": ["translation","rotation","homothétie"],
+          "correctAnswerIndex": 0,
+          "explanation": "Angle total nul et centres distincts : la composée est une translation."
         },
         {
           "id": "premiere_c_maths_geometrie_l08_composees_transformations_p03_q2",
-          "type": "mcq",
-          "prompt": "$r$ est la rotation de centre $A$ et d’angle $\\frac{2\\pi}{3}$, $r'$ celle de centre $B$ (distinct de $A$) et d’angle $\\frac{4\\pi}{3}$. La composée $r \\circ r'$ est :",
-          "options": [
-            "Une rotation d’angle $-\\frac{\\pi}{6}$",
-            "Une homothétie",
-            "La rotation de centre $A$",
-            "Une translation"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "La somme $\\frac{2\\pi}{3} + \\frac{4\\pi}{3} = 2\\pi$ est l’angle nul : la composée est une translation."
+          "type": "true_false",
+          "prompt": "La composée $r(A, \\frac{2\\pi}{3}) \\circ r(B, \\frac{4\\pi}{3})$, avec $A \\neq B$, est une translation.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $\\frac{2\\pi}{3} + \\frac{4\\pi}{3} = 2\\pi$, c’est l’angle nul."
         },
         {
           "id": "premiere_c_maths_geometrie_l08_composees_transformations_p03_q3",
-          "type": "mcq",
-          "prompt": "Si $r(A, \\alpha) \\circ r(B, \\theta)$ est une translation, son vecteur est :",
-          "options": [
-            "Le vecteur joignant $B$ à son image $B'$ par $r(A, \\alpha)$",
-            "Le vecteur joignant $A$ à son image par $r(B, \\theta)$",
-            "Le vecteur joignant $A$ à $B$",
-            "Toujours le vecteur nul"
-          ],
+          "type": "fill_words",
+          "prompt": "Si $r(A, \\alpha) \\circ r(B, \\theta)$ est une translation, son vecteur joint $B$ à son image par ___.",
+          "options": ["$r(A, \\alpha)$","$r(B, \\theta)$","la symétrie de centre $A$"],
           "correctAnswerIndex": 0,
-          "explanation": "C’est la première remarque qui suit la propriété des centres distincts."
+          "explanation": "$r(B, \\theta)$ laisse $B$ fixe, puis $r(A, \\alpha)$ l’envoie en $B'$ : le vecteur est $\\overrightarrow{BB'}$."
         },
         {
           "id": "premiere_c_maths_geometrie_l08_composees_transformations_p03_q4",
@@ -881,16 +791,11 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
           "paragraphText": "• Propriété : soient deux homothéties de centre $O$ et de rapports respectifs $k$ et $k'$.\nLeur composée est l’homothétie de centre $O$ et de rapport le produit des deux rapports.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l08_composees_transformations_p04_q1",
-            "type": "mcq",
-            "prompt": "La composée de deux homothéties de centre $O$ et de rapports $k$ et $k'$ est :",
-            "options": [
-              "L’homothétie de centre $O$ et de rapport $k + k'$",
-              "Une rotation de centre $O$",
-              "L’homothétie de centre $O$ et de rapport $k \\times k'$",
-              "L’homothétie de centre $O$ et de rapport $k$ seulement"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Même centre : les rapports se multiplient, d’après la propriété."
+            "type": "fill_words",
+            "prompt": "La composée de deux homothéties de centre $O$ et de rapports $k$ et $k'$ a pour rapport ___.",
+            "options": ["$k \\times k'$","$k + k'$","$k - k'$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Les rapports se multiplient : $\\overrightarrow{OM''} = k'\\overrightarrow{OM'} = k'k\\overrightarrow{OM}$."
           }
         },
         {
@@ -923,16 +828,11 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
           "paragraphText": "• Exemple : $I$ est un point du plan et l’on compose les homothéties de centre $I$ et de rapports $\\frac{1}{2}$ et $-\\frac{2}{3}$.\nLe centre reste $I$ et le rapport est le produit, qui est négatif.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l08_composees_transformations_p04_q3",
-            "type": "mcq",
-            "prompt": "La composée des homothéties de centre $I$ et de rapports $\\frac{1}{2}$ et $-\\frac{2}{3}$ est l’homothétie :",
-            "options": [
-              "De centre $I$ et de rapport $-\\frac{1}{3}$",
-              "De centre $I$ et de rapport $\\frac{1}{3}$",
-              "De centre $I$ et de rapport $-\\frac{2}{3}$",
-              "De centre $I$ et de rapport $\\frac{1}{6}$"
-            ],
+            "type": "fill_words",
+            "prompt": "La composée des homothéties de centre $I$ et de rapports $\\frac{1}{2}$ et $-\\frac{2}{3}$ a pour rapport ___.",
+            "options": ["$-\\frac{1}{3}$","$\\frac{1}{3}$","$\\frac{1}{6}$"],
             "correctAnswerIndex": 0,
-            "explanation": "On calcule le produit de $\\frac{1}{2}$ par $-\\frac{2}{3}$, soit $-\\frac{1}{3}$."
+            "explanation": "$\\frac{1}{2} \\times (-\\frac{2}{3}) = -\\frac{1}{3}$."
           }
         },
         {
@@ -965,16 +865,11 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
           "paragraphText": "• Piège : le rapport de la composée est le produit des rapports, jamais leur somme.\nPour les rapports $\\frac{1}{3}$ et $\\sqrt{2}$, la réponse qui additionne les rapports est donc fausse.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l08_composees_transformations_p04_q5",
-            "type": "mcq",
-            "prompt": "Un élève affirme que le rapport de la composée de deux homothéties de même centre est la somme des rapports. C’est :",
-            "options": [
-              "Vrai",
-              "Faux, c’est le produit des rapports",
-              "Vrai seulement si les rapports sont positifs",
-              "Faux, c’est leur quotient"
-            ],
+            "type": "true_false",
+            "prompt": "Le rapport de la composée de deux homothéties de même centre est la somme des rapports.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "La propriété impose le produit des rapports."
+            "explanation": "Faux : c’est le produit des rapports."
           }
         },
         {
@@ -1013,16 +908,11 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_maths_geometrie_l08_composees_transformations_p04_q1",
-          "type": "mcq",
-          "prompt": "La composée de deux homothéties de centre $O$ et de rapports $k$ et $k'$ est :",
-          "options": [
-            "L’homothétie de centre $O$ et de rapport $k + k'$",
-            "Une rotation de centre $O$",
-            "L’homothétie de centre $O$ et de rapport $k \\times k'$",
-            "L’homothétie de centre $O$ et de rapport $k$ seulement"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Même centre : les rapports se multiplient, d’après la propriété."
+          "type": "fill_words",
+          "prompt": "La composée de deux homothéties de centre $O$ et de rapports $k$ et $k'$ a pour rapport ___.",
+          "options": ["$k \\times k'$","$k + k'$","$k - k'$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Les rapports se multiplient : $\\overrightarrow{OM''} = k'\\overrightarrow{OM'} = k'k\\overrightarrow{OM}$."
         },
         {
           "id": "premiere_c_maths_geometrie_l08_composees_transformations_p04_q2",
@@ -1039,16 +929,11 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_geometrie_l08_composees_transformations_p04_q3",
-          "type": "mcq",
-          "prompt": "La composée des homothéties de centre $I$ et de rapports $\\frac{1}{2}$ et $-\\frac{2}{3}$ est l’homothétie :",
-          "options": [
-            "De centre $I$ et de rapport $-\\frac{1}{3}$",
-            "De centre $I$ et de rapport $\\frac{1}{3}$",
-            "De centre $I$ et de rapport $-\\frac{2}{3}$",
-            "De centre $I$ et de rapport $\\frac{1}{6}$"
-          ],
+          "type": "fill_words",
+          "prompt": "La composée des homothéties de centre $I$ et de rapports $\\frac{1}{2}$ et $-\\frac{2}{3}$ a pour rapport ___.",
+          "options": ["$-\\frac{1}{3}$","$\\frac{1}{3}$","$\\frac{1}{6}$"],
           "correctAnswerIndex": 0,
-          "explanation": "On calcule le produit de $\\frac{1}{2}$ par $-\\frac{2}{3}$, soit $-\\frac{1}{3}$."
+          "explanation": "$\\frac{1}{2} \\times (-\\frac{2}{3}) = -\\frac{1}{3}$."
         },
         {
           "id": "premiere_c_maths_geometrie_l08_composees_transformations_p04_q4",
@@ -1065,16 +950,11 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_geometrie_l08_composees_transformations_p04_q5",
-          "type": "mcq",
-          "prompt": "Un élève affirme que le rapport de la composée de deux homothéties de même centre est la somme des rapports. C’est :",
-          "options": [
-            "Vrai",
-            "Faux, c’est le produit des rapports",
-            "Vrai seulement si les rapports sont positifs",
-            "Faux, c’est leur quotient"
-          ],
+          "type": "true_false",
+          "prompt": "Le rapport de la composée de deux homothéties de même centre est la somme des rapports.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "La propriété impose le produit des rapports."
+          "explanation": "Faux : c’est le produit des rapports."
         },
         {
           "id": "premiere_c_maths_geometrie_l08_composees_transformations_p04_relier",
@@ -1139,16 +1019,11 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
           "paragraphText": "• Propriété : soient deux homothéties de centres différents $A$ et $B$, de rapports $k$ et $k'$.\nSi le produit des rapports vaut $1$, leur composée est une translation.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l08_composees_transformations_p05_q1",
-            "type": "mcq",
-            "prompt": "Si $k \\times k' = 1$ pour deux homothéties de centres différents, leur composée est :",
-            "options": [
-              "Une homothétie de rapport $1$",
-              "Une symétrie centrale",
-              "Une rotation",
-              "Une translation"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "C’est le premier cas de la propriété sur les centres différents."
+            "type": "fill_words",
+            "prompt": "Si $k \\times k' = 1$ pour deux homothéties de centres différents, leur composée est une ___.",
+            "options": ["translation","rotation","symétrie centrale"],
+            "correctAnswerIndex": 0,
+            "explanation": "Produit des rapports égal à $1$ et centres distincts : on obtient une translation."
           }
         },
         {
@@ -1181,16 +1056,11 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
           "paragraphText": "• Exemple : $O$ et $O'$ sont deux points distincts et l’on compose les homothéties de centres $O$ et $O'$ et de rapports $-2$ et $4$.\nLe produit des rapports vaut $-8$, différent de $1$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l08_composees_transformations_p05_q3",
-            "type": "mcq",
-            "prompt": "$O$ et $O'$ sont deux points distincts. La composée des homothéties de centres $O$ et $O'$ et de rapports $-2$ et $4$ est :",
-            "options": [
-              "Une homothétie de rapport $-8$",
-              "Une translation",
-              "Une rotation",
-              "Une homothétie de rapport $2$"
-            ],
+            "type": "true_false",
+            "prompt": "La composée des homothéties de centres distincts $O$ et $O'$ et de rapports $-2$ et $4$ est une homothétie de rapport $-8$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "Le produit de $-2$ par $4$ vaut $-8$, différent de $1$ : c’est une homothétie de rapport $-8$."
+            "explanation": "Vrai : $-2 \\times 4 = -8 \\neq 1$, c’est donc une homothétie de rapport $-8$."
           }
         },
         {
@@ -1223,16 +1093,11 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
           "paragraphText": "• Exemple : $ABC$ est un triangle, avec deux homothéties de centres respectifs $B$ et $C$ et de rapports respectifs $2$ et $\\frac{3}{5}$.\nOn compare le produit des rapports à $1$ pour conclure.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l08_composees_transformations_p05_q5",
-            "type": "mcq",
-            "prompt": "$ABC$ est un triangle. La composée des homothéties de centre $B$ et de rapport $2$ et de centre $C$ et de rapport $\\frac{3}{5}$ est :",
-            "options": [
-              "Une translation, car le produit vaut $1$",
-              "Une homothétie de rapport $\\frac{6}{5}$",
-              "Une homothétie de rapport $\\frac{5}{6}$",
-              "Une rotation"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le produit de $2$ par $\\frac{3}{5}$ vaut $\\frac{6}{5}$, différent de $1$ : c’est une homothétie de rapport $\\frac{6}{5}$."
+            "type": "fill_words",
+            "prompt": "La composée des homothéties de centre $B$ et de rapport $2$, et de centre $C$ et de rapport $\\frac{3}{5}$, a pour rapport ___.",
+            "options": ["$\\frac{6}{5}$","$\\frac{5}{6}$","$\\frac{13}{5}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$2 \\times \\frac{3}{5} = \\frac{6}{5} \\neq 1$ : c’est une homothétie de rapport $\\frac{6}{5}$."
           }
         },
         {
@@ -1292,16 +1157,11 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_maths_geometrie_l08_composees_transformations_p05_q1",
-          "type": "mcq",
-          "prompt": "Si $k \\times k' = 1$ pour deux homothéties de centres différents, leur composée est :",
-          "options": [
-            "Une homothétie de rapport $1$",
-            "Une symétrie centrale",
-            "Une rotation",
-            "Une translation"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "C’est le premier cas de la propriété sur les centres différents."
+          "type": "fill_words",
+          "prompt": "Si $k \\times k' = 1$ pour deux homothéties de centres différents, leur composée est une ___.",
+          "options": ["translation","rotation","symétrie centrale"],
+          "correctAnswerIndex": 0,
+          "explanation": "Produit des rapports égal à $1$ et centres distincts : on obtient une translation."
         },
         {
           "id": "premiere_c_maths_geometrie_l08_composees_transformations_p05_q2",
@@ -1318,16 +1178,11 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_geometrie_l08_composees_transformations_p05_q3",
-          "type": "mcq",
-          "prompt": "$O$ et $O'$ sont deux points distincts. La composée des homothéties de centres $O$ et $O'$ et de rapports $-2$ et $4$ est :",
-          "options": [
-            "Une homothétie de rapport $-8$",
-            "Une translation",
-            "Une rotation",
-            "Une homothétie de rapport $2$"
-          ],
+          "type": "true_false",
+          "prompt": "La composée des homothéties de centres distincts $O$ et $O'$ et de rapports $-2$ et $4$ est une homothétie de rapport $-8$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Le produit de $-2$ par $4$ vaut $-8$, différent de $1$ : c’est une homothétie de rapport $-8$."
+          "explanation": "Vrai : $-2 \\times 4 = -8 \\neq 1$, c’est donc une homothétie de rapport $-8$."
         },
         {
           "id": "premiere_c_maths_geometrie_l08_composees_transformations_p05_q4",
@@ -1344,16 +1199,11 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_geometrie_l08_composees_transformations_p05_q5",
-          "type": "mcq",
-          "prompt": "$ABC$ est un triangle. La composée des homothéties de centre $B$ et de rapport $2$ et de centre $C$ et de rapport $\\frac{3}{5}$ est :",
-          "options": [
-            "Une translation, car le produit vaut $1$",
-            "Une homothétie de rapport $\\frac{6}{5}$",
-            "Une homothétie de rapport $\\frac{5}{6}$",
-            "Une rotation"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le produit de $2$ par $\\frac{3}{5}$ vaut $\\frac{6}{5}$, différent de $1$ : c’est une homothétie de rapport $\\frac{6}{5}$."
+          "type": "fill_words",
+          "prompt": "La composée des homothéties de centre $B$ et de rapport $2$, et de centre $C$ et de rapport $\\frac{3}{5}$, a pour rapport ___.",
+          "options": ["$\\frac{6}{5}$","$\\frac{5}{6}$","$\\frac{13}{5}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$2 \\times \\frac{3}{5} = \\frac{6}{5} \\neq 1$ : c’est une homothétie de rapport $\\frac{6}{5}$."
         },
         {
           "id": "premiere_c_maths_geometrie_l08_composees_transformations_p05_q6",
@@ -1427,16 +1277,11 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
           "paragraphText": "• Propriété : soient deux droites parallèles $(D)$ et $(D')$ et les symétries orthogonales d’axes respectifs $(D)$ et $(D')$.\nLeur composée est la translation de vecteur le double du vecteur joignant un point $O$ de $(D)$ à son projeté orthogonal $O'$ sur $(D')$. On dit que la composée de deux symétries orthogonales d’axes parallèles est une translation.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l08_composees_transformations_p06_q1",
-            "type": "mcq",
-            "prompt": "La composée de deux symétries orthogonales d’axes parallèles est :",
-            "options": [
-              "Une rotation",
-              "Une symétrie centrale",
-              "Une homothétie",
-              "Une translation"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "C’est la conclusion de la propriété sur les axes parallèles."
+            "type": "fill_words",
+            "prompt": "La composée de deux symétries orthogonales d’axes parallèles est une ___.",
+            "options": ["translation","rotation","homothétie"],
+            "correctAnswerIndex": 0,
+            "explanation": "Son vecteur est perpendiculaire aux axes, de longueur le double de leur distance."
           }
         },
         {
@@ -1469,16 +1314,11 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
           "paragraphText": "• Exemple : $ABCD$ est un rectangle.\nLes axes $(AB)$ et $(CD)$ sont parallèles ; en appliquant d’abord la symétrie d’axe $(CD)$ puis celle d’axe $(AB)$, le point $C$ se projette en $B$ sur $(AB)$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l08_composees_transformations_p06_q3",
-            "type": "mcq",
-            "prompt": "$ABCD$ est un rectangle. La composée $S_{(AB)} \\circ S_{(CD)}$ est la translation de vecteur :",
-            "options": [
-              "Le double du vecteur $\\overrightarrow{BC}$",
-              "$\\overrightarrow{CB}$",
-              "Le double du vecteur $\\overrightarrow{CB}$",
-              "Le double du vecteur $\\overrightarrow{BA}$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Pour deux axes parallèles, le vecteur est le double du vecteur qui va du premier axe $(CD)$ au second $(AB)$ : ici le double de $\\overrightarrow{CB}$."
+            "type": "fill_words",
+            "prompt": "Pour un rectangle $ABCD$, $S_{(AB)} \\circ S_{(CD)}$ est la translation de vecteur ___.",
+            "options": ["$2\\overrightarrow{CB}$","$2\\overrightarrow{BC}$","$\\overrightarrow{CB}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "On applique d’abord $S_{(CD)}$ puis $S_{(AB)}$ : le vecteur va de $(CD)$ vers $(AB)$, et vaut le double de $\\overrightarrow{CB}$."
           }
         },
         {
@@ -1532,16 +1372,11 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
           "paragraphText": "• Piège : pour des axes parallèles, inverser l’ordre des deux symétries remplace le vecteur de la translation par son opposé.\nLes deux composées du rectangle, de vecteurs doubles de $\\overrightarrow{CB}$ et de $\\overrightarrow{BC}$, en sont l’illustration.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l08_composees_transformations_p06_q6",
-            "type": "mcq",
-            "prompt": "Les composées $S_{(AB)} \\circ S_{(CD)}$ et $S_{(CD)} \\circ S_{(AB)}$ sont :",
-            "options": [
-              "La même translation",
-              "Deux rotations",
-              "Deux translations de vecteurs opposés",
-              "Deux homothéties"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Les vecteurs obtenus, doubles de $\\overrightarrow{CB}$ et de $\\overrightarrow{BC}$, sont opposés l’un à l’autre."
+            "type": "true_false",
+            "prompt": "Pour un rectangle $ABCD$, $S_{(AB)} \\circ S_{(CD)}$ et $S_{(CD)} \\circ S_{(AB)}$ sont la même translation.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : ce sont deux translations de vecteurs opposés, $2\\overrightarrow{CB}$ et $2\\overrightarrow{BC}$."
           }
         },
         {
@@ -1580,16 +1415,11 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_maths_geometrie_l08_composees_transformations_p06_q1",
-          "type": "mcq",
-          "prompt": "La composée de deux symétries orthogonales d’axes parallèles est :",
-          "options": [
-            "Une rotation",
-            "Une symétrie centrale",
-            "Une homothétie",
-            "Une translation"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "C’est la conclusion de la propriété sur les axes parallèles."
+          "type": "fill_words",
+          "prompt": "La composée de deux symétries orthogonales d’axes parallèles est une ___.",
+          "options": ["translation","rotation","homothétie"],
+          "correctAnswerIndex": 0,
+          "explanation": "Son vecteur est perpendiculaire aux axes, de longueur le double de leur distance."
         },
         {
           "id": "premiere_c_maths_geometrie_l08_composees_transformations_p06_q2",
@@ -1606,16 +1436,11 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_geometrie_l08_composees_transformations_p06_q3",
-          "type": "mcq",
-          "prompt": "$ABCD$ est un rectangle. La composée $S_{(AB)} \\circ S_{(CD)}$ est la translation de vecteur :",
-          "options": [
-            "Le double du vecteur $\\overrightarrow{BC}$",
-            "$\\overrightarrow{CB}$",
-            "Le double du vecteur $\\overrightarrow{CB}$",
-            "Le double du vecteur $\\overrightarrow{BA}$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Pour deux axes parallèles, le vecteur est le double du vecteur qui va du premier axe $(CD)$ au second $(AB)$ : ici le double de $\\overrightarrow{CB}$."
+          "type": "fill_words",
+          "prompt": "Pour un rectangle $ABCD$, $S_{(AB)} \\circ S_{(CD)}$ est la translation de vecteur ___.",
+          "options": ["$2\\overrightarrow{CB}$","$2\\overrightarrow{BC}$","$\\overrightarrow{CB}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "On applique d’abord $S_{(CD)}$ puis $S_{(AB)}$ : le vecteur va de $(CD)$ vers $(AB)$, et vaut le double de $\\overrightarrow{CB}$."
         },
         {
           "id": "premiere_c_maths_geometrie_l08_composees_transformations_p06_q4",
@@ -1645,16 +1470,11 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_geometrie_l08_composees_transformations_p06_q6",
-          "type": "mcq",
-          "prompt": "Les composées $S_{(AB)} \\circ S_{(CD)}$ et $S_{(CD)} \\circ S_{(AB)}$ sont :",
-          "options": [
-            "La même translation",
-            "Deux rotations",
-            "Deux translations de vecteurs opposés",
-            "Deux homothéties"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Les vecteurs obtenus, doubles de $\\overrightarrow{CB}$ et de $\\overrightarrow{BC}$, sont opposés l’un à l’autre."
+          "type": "true_false",
+          "prompt": "Pour un rectangle $ABCD$, $S_{(AB)} \\circ S_{(CD)}$ et $S_{(CD)} \\circ S_{(AB)}$ sont la même translation.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : ce sont deux translations de vecteurs opposés, $2\\overrightarrow{CB}$ et $2\\overrightarrow{BC}$."
         },
         {
           "id": "premiere_c_maths_geometrie_l08_composees_transformations_p06_relier",
@@ -1714,16 +1534,11 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
           "paragraphText": "• Propriété : soient deux droites sécantes en un point $O$, de vecteurs directeurs respectifs $\\vec{u}$ et $\\vec{v}$.\nLa composée des symétries orthogonales de ces axes est la rotation de centre $O$ et d’angle le double de l’angle de $\\vec{u}$ vers $\\vec{v}$. On dit que la composée de deux symétries orthogonales d’axes sécants est une rotation.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l08_composees_transformations_p07_q1",
-            "type": "mcq",
-            "prompt": "La composée de deux symétries orthogonales d’axes sécants en $O$ est :",
-            "options": [
-              "La rotation de centre $O$ et d’angle le double de l’angle des axes",
-              "Une translation",
-              "Une homothétie de centre $O$",
-              "Une symétrie orthogonale"
-            ],
+            "type": "true_false",
+            "prompt": "La composée de deux symétries orthogonales d’axes sécants en $O$ est une rotation de centre $O$, d’angle le double de l’angle des axes.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "C’est la conclusion de la propriété sur les axes sécants."
+            "explanation": "Vrai : c’est le résultat du cours."
           }
         },
         {
@@ -1735,16 +1550,11 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
           "paragraphText": "• Cas particulier : lorsque les deux axes sont perpendiculaires en $O$, l’angle de la rotation est l’angle plat.\nLa composée est alors la symétrie centrale de centre $O$, et les deux ordres donnent le même résultat.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l08_composees_transformations_p07_q2",
-            "type": "mcq",
-            "prompt": "Si les axes $(D)$ et $(D')$ sont perpendiculaires en $O$, alors $S_{(D')} \\circ S_{(D)}$ est :",
-            "options": [
-              "La symétrie centrale de centre $O$",
-              "La translation de vecteur nul seulement",
-              "Une rotation d’angle $\\frac{\\pi}{2}$",
-              "Une homothétie de centre $O$"
-            ],
+            "type": "fill_words",
+            "prompt": "Si les axes $(D)$ et $(D')$ sont perpendiculaires en $O$, $S_{(D')} \\circ S_{(D)}$ est la symétrie ___ de centre $O$.",
+            "options": ["centrale","orthogonale","glissée"],
             "correctAnswerIndex": 0,
-            "explanation": "L’angle double vaut l’angle plat : la rotation obtenue est la symétrie centrale de centre $O$."
+            "explanation": "L’angle de la rotation vaut $2 \\times \\frac{\\pi}{2} = \\pi$ : c’est un demi-tour, la symétrie centrale."
           }
         },
         {
@@ -1819,16 +1629,11 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
           "paragraphText": "• Exemple : dans un carré $ABCD$ de centre $O$, les droites $(AC)$ et $(AB)$ sont sécantes en $A$.\nL’angle de $\\overrightarrow{AB}$ vers $\\overrightarrow{AC}$ a pour mesure $\\frac{\\pi}{4}$ dans le carré de sens direct, donc son double vaut $\\frac{\\pi}{2}$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l08_composees_transformations_p07_q6",
-            "type": "mcq",
-            "prompt": "$ABCD$ est un carré de sens direct. La composée $S_{(AC)} \\circ S_{(AB)}$ est la rotation de centre $A$ et d’angle :",
-            "options": [
-              "$\\frac{\\pi}{4}$",
-              "$\\pi$",
-              "$\\frac{\\pi}{2}$",
-              "$2\\pi$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "On double la mesure $\\frac{\\pi}{4}$ de l’angle des deux axes : on obtient $\\frac{\\pi}{2}$."
+            "type": "fill_words",
+            "prompt": "Pour un carré direct $ABCD$, $S_{(AC)} \\circ S_{(AB)}$ est la rotation de centre $A$ et d’angle ___.",
+            "options": ["$\\frac{\\pi}{2}$","$\\frac{\\pi}{4}$","$\\pi$"],
+            "correctAnswerIndex": 0,
+            "explanation": "L’angle de $(AB)$ à $(AC)$ vaut $\\frac{\\pi}{4}$ ; la rotation a pour angle le double, $\\frac{\\pi}{2}$."
           }
         },
         {
@@ -1867,29 +1672,19 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_maths_geometrie_l08_composees_transformations_p07_q1",
-          "type": "mcq",
-          "prompt": "La composée de deux symétries orthogonales d’axes sécants en $O$ est :",
-          "options": [
-            "La rotation de centre $O$ et d’angle le double de l’angle des axes",
-            "Une translation",
-            "Une homothétie de centre $O$",
-            "Une symétrie orthogonale"
-          ],
+          "type": "true_false",
+          "prompt": "La composée de deux symétries orthogonales d’axes sécants en $O$ est une rotation de centre $O$, d’angle le double de l’angle des axes.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "C’est la conclusion de la propriété sur les axes sécants."
+          "explanation": "Vrai : c’est le résultat du cours."
         },
         {
           "id": "premiere_c_maths_geometrie_l08_composees_transformations_p07_q2",
-          "type": "mcq",
-          "prompt": "Si les axes $(D)$ et $(D')$ sont perpendiculaires en $O$, alors $S_{(D')} \\circ S_{(D)}$ est :",
-          "options": [
-            "La symétrie centrale de centre $O$",
-            "La translation de vecteur nul seulement",
-            "Une rotation d’angle $\\frac{\\pi}{2}$",
-            "Une homothétie de centre $O$"
-          ],
+          "type": "fill_words",
+          "prompt": "Si les axes $(D)$ et $(D')$ sont perpendiculaires en $O$, $S_{(D')} \\circ S_{(D)}$ est la symétrie ___ de centre $O$.",
+          "options": ["centrale","orthogonale","glissée"],
           "correctAnswerIndex": 0,
-          "explanation": "L’angle double vaut l’angle plat : la rotation obtenue est la symétrie centrale de centre $O$."
+          "explanation": "L’angle de la rotation vaut $2 \\times \\frac{\\pi}{2} = \\pi$ : c’est un demi-tour, la symétrie centrale."
         },
         {
           "id": "premiere_c_maths_geometrie_l08_composees_transformations_p07_q3",
@@ -1932,16 +1727,11 @@ export const MATHS_1ERE_C_L08_COMPOSEES_TRANSFORMATIONS: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_geometrie_l08_composees_transformations_p07_q6",
-          "type": "mcq",
-          "prompt": "$ABCD$ est un carré de sens direct. La composée $S_{(AC)} \\circ S_{(AB)}$ est la rotation de centre $A$ et d’angle :",
-          "options": [
-            "$\\frac{\\pi}{4}$",
-            "$\\pi$",
-            "$\\frac{\\pi}{2}$",
-            "$2\\pi$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "On double la mesure $\\frac{\\pi}{4}$ de l’angle des deux axes : on obtient $\\frac{\\pi}{2}$."
+          "type": "fill_words",
+          "prompt": "Pour un carré direct $ABCD$, $S_{(AC)} \\circ S_{(AB)}$ est la rotation de centre $A$ et d’angle ___.",
+          "options": ["$\\frac{\\pi}{2}$","$\\frac{\\pi}{4}$","$\\pi$"],
+          "correctAnswerIndex": 0,
+          "explanation": "L’angle de $(AB)$ à $(AC)$ vaut $\\frac{\\pi}{4}$ ; la rotation a pour angle le double, $\\frac{\\pi}{2}$."
         },
         {
           "id": "premiere_c_maths_geometrie_l08_composees_transformations_p07_relier",

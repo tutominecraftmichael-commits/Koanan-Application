@@ -43,15 +43,15 @@ export const FR_2DE_PL_L03_SEMANTIQUE: CurriculumChapter = {
           "paragraphText": "La sémantique est l'étude du sens des mots : leurs significations et leurs emplois.",
           "exercise": {
             "id": "seconde_a_francais_pl_l03_semantique_p01_q1",
-            "type": "mcq",
-            "prompt": "Qu'étudie la sémantique ?",
+            "type": "fill_words",
+            "prompt": "La sémantique étudie le ___ des mots.",
             "options": [
-              "La prononciation des sons",
-              "L'orthographe des accords",
-              "Le sens des mots",
-              "La conjugaison des verbes"
+              "sens",
+              "son",
+              "genre",
+              "accord"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Sémantique vient du grec sêma, le signe."
           }
         },
@@ -85,16 +85,14 @@ export const FR_2DE_PL_L03_SEMANTIQUE: CurriculumChapter = {
           "paragraphText": "Un mot polysémique a plusieurs sens, liés entre eux.\nLa plupart des mots courants sont polysémiques.",
           "exercise": {
             "id": "seconde_a_francais_pl_l03_semantique_p01_q3",
-            "type": "mcq",
-            "prompt": "Que signifie « polysémie » ?",
+            "type": "true_false",
+            "prompt": "La polysémie, c'est le fait qu'un mot ait plusieurs sens.",
             "options": [
-              "Le fait qu'un mot ait un seul sens",
-              "Le fait que deux mots aient le même sens",
-              "Le fait qu'un mot ait plusieurs orthographes",
-              "Le fait qu'un mot ait plusieurs sens"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Poly = plusieurs ; sêma = sens."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : « tête » est polysémique (partie du corps, première place…)."
           }
         },
         {
@@ -148,15 +146,15 @@ export const FR_2DE_PL_L03_SEMANTIQUE: CurriculumChapter = {
           "paragraphText": "Pour un mot polysémique, c'est le contexte (la phrase, la situation) qui indique le bon sens.",
           "exercise": {
             "id": "seconde_a_francais_pl_l03_semantique_p01_q6",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qui permet de choisir le bon sens d'un mot polysémique ?",
+            "type": "fill_words",
+            "prompt": "Le bon sens d'un mot polysémique se choisit grâce au ___ de la phrase.",
             "options": [
-              "La longueur du mot",
-              "La première lettre du mot",
-              "Le nombre de syllabes",
-              "Le contexte de la phrase"
+              "contexte",
+              "nombre de mots",
+              "titre",
+              "premier mot"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Le sens dépend de l'emploi du mot."
           }
         },
@@ -185,15 +183,15 @@ export const FR_2DE_PL_L03_SEMANTIQUE: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_francais_pl_l03_semantique_p01_q1",
-          "type": "mcq",
-          "prompt": "Qu'étudie la sémantique ?",
+          "type": "fill_words",
+          "prompt": "La sémantique étudie le ___ des mots.",
           "options": [
-            "La prononciation des sons",
-            "L'orthographe des accords",
-            "Le sens des mots",
-            "La conjugaison des verbes"
+            "sens",
+            "son",
+            "genre",
+            "accord"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Sémantique vient du grec sêma, le signe."
         },
         {
@@ -211,16 +209,14 @@ export const FR_2DE_PL_L03_SEMANTIQUE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l03_semantique_p01_q3",
-          "type": "mcq",
-          "prompt": "Que signifie « polysémie » ?",
+          "type": "true_false",
+          "prompt": "La polysémie, c'est le fait qu'un mot ait plusieurs sens.",
           "options": [
-            "Le fait qu'un mot ait un seul sens",
-            "Le fait que deux mots aient le même sens",
-            "Le fait qu'un mot ait plusieurs orthographes",
-            "Le fait qu'un mot ait plusieurs sens"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Poly = plusieurs ; sêma = sens."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : « tête » est polysémique (partie du corps, première place…)."
         },
         {
           "id": "seconde_a_francais_pl_l03_semantique_p01_q4",
@@ -250,15 +246,15 @@ export const FR_2DE_PL_L03_SEMANTIQUE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l03_semantique_p01_q6",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qui permet de choisir le bon sens d'un mot polysémique ?",
+          "type": "fill_words",
+          "prompt": "Le bon sens d'un mot polysémique se choisit grâce au ___ de la phrase.",
           "options": [
-            "La longueur du mot",
-            "La première lettre du mot",
-            "Le nombre de syllabes",
-            "Le contexte de la phrase"
+            "contexte",
+            "nombre de mots",
+            "titre",
+            "premier mot"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Le sens dépend de l'emploi du mot."
         },
         {
@@ -324,15 +320,15 @@ export const FR_2DE_PL_L03_SEMANTIQUE: CurriculumChapter = {
           "paragraphText": "Certains homonymes s'écrivent différemment : ce sont des homophones.\n« vert, verre, ver, vers » ; « mer, mère, maire ».",
           "exercise": {
             "id": "seconde_a_francais_pl_l03_semantique_p02_q2",
-            "type": "mcq",
-            "prompt": "Lequel de ces mots est un homophone de « mer » ?",
+            "type": "fill_words",
+            "prompt": "« Mère » est un homophone de « ___ ».",
             "options": [
-              "Mare",
-              "Mur",
-              "Miel",
-              "Mère"
+              "mer",
+              "mare",
+              "mur",
+              "miel"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Mer, mère et maire se prononcent de la même façon."
           }
         },
@@ -366,15 +362,15 @@ export const FR_2DE_PL_L03_SEMANTIQUE: CurriculumChapter = {
           "paragraphText": "Certaines expressions familières donnent un sens figuré :\n• « avoir la pêche » = être en forme ;\n• « flanquer une pêche » = donner un coup de poing.",
           "exercise": {
             "id": "seconde_a_francais_pl_l03_semantique_p02_q4",
-            "type": "mcq",
-            "prompt": "Que signifie « avoir la pêche » ?",
+            "type": "fill_words",
+            "prompt": "« Avoir la pêche » signifie être en ___.",
             "options": [
-              "Aimer les fruits",
-              "Être en forme",
-              "Savoir pêcher",
-              "Être en colère"
+              "forme",
+              "colère",
+              "retard",
+              "vacances"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "C'est une expression familière."
           }
         },
@@ -408,16 +404,14 @@ export const FR_2DE_PL_L03_SEMANTIQUE: CurriculumChapter = {
           "paragraphText": "Pour distinguer :\n• polysémie : un seul article, plusieurs sens numérotés ;\n• homonymie : deux articles séparés dans le dictionnaire.",
           "exercise": {
             "id": "seconde_a_francais_pl_l03_semantique_p02_q6",
-            "type": "mcq",
-            "prompt": "Dans le dictionnaire, comment reconnaît-on deux homonymes ?",
+            "type": "true_false",
+            "prompt": "Dans le dictionnaire, deux homonymes sont présentés dans le même article.",
             "options": [
-              "Ils ont deux articles séparés",
-              "Ils sont dans le même article",
-              "Ils sont écrits en majuscules",
-              "Ils n'ont aucune définition"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Deux mots différents = deux articles."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : les homonymes ont deux articles séparés ; un mot polysémique, lui, a un seul article avec plusieurs sens."
           }
         },
         {
@@ -458,15 +452,15 @@ export const FR_2DE_PL_L03_SEMANTIQUE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l03_semantique_p02_q2",
-          "type": "mcq",
-          "prompt": "Lequel de ces mots est un homophone de « mer » ?",
+          "type": "fill_words",
+          "prompt": "« Mère » est un homophone de « ___ ».",
           "options": [
-            "Mare",
-            "Mur",
-            "Miel",
-            "Mère"
+            "mer",
+            "mare",
+            "mur",
+            "miel"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Mer, mère et maire se prononcent de la même façon."
         },
         {
@@ -484,15 +478,15 @@ export const FR_2DE_PL_L03_SEMANTIQUE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l03_semantique_p02_q4",
-          "type": "mcq",
-          "prompt": "Que signifie « avoir la pêche » ?",
+          "type": "fill_words",
+          "prompt": "« Avoir la pêche » signifie être en ___.",
           "options": [
-            "Aimer les fruits",
-            "Être en forme",
-            "Savoir pêcher",
-            "Être en colère"
+            "forme",
+            "colère",
+            "retard",
+            "vacances"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "C'est une expression familière."
         },
         {
@@ -510,16 +504,14 @@ export const FR_2DE_PL_L03_SEMANTIQUE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l03_semantique_p02_q6",
-          "type": "mcq",
-          "prompt": "Dans le dictionnaire, comment reconnaît-on deux homonymes ?",
+          "type": "true_false",
+          "prompt": "Dans le dictionnaire, deux homonymes sont présentés dans le même article.",
           "options": [
-            "Ils ont deux articles séparés",
-            "Ils sont dans le même article",
-            "Ils sont écrits en majuscules",
-            "Ils n'ont aucune définition"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Deux mots différents = deux articles."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : les homonymes ont deux articles séparés ; un mot polysémique, lui, a un seul article avec plusieurs sens."
         },
         {
           "id": "seconde_a_francais_pl_l03_semantique_p02_q7",
@@ -563,15 +555,15 @@ export const FR_2DE_PL_L03_SEMANTIQUE: CurriculumChapter = {
           "paragraphText": "Le sens lexical est le sens qu'un mot a dans le dictionnaire, hors de toute phrase.",
           "exercise": {
             "id": "seconde_a_francais_pl_l03_semantique_p03_q1",
-            "type": "mcq",
-            "prompt": "Où trouve-t-on le sens lexical d'un mot ?",
+            "type": "fill_words",
+            "prompt": "Le sens lexical d'un mot se trouve dans le ___.",
             "options": [
-              "Dans la situation de la phrase",
-              "Dans la ponctuation du texte",
-              "Dans le dictionnaire",
-              "Dans le titre de l'œuvre"
+              "dictionnaire",
+              "contexte",
+              "titre de l'œuvre",
+              "sommaire"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le sens lexical est celui des définitions du dictionnaire."
           }
         },
@@ -626,15 +618,15 @@ export const FR_2DE_PL_L03_SEMANTIQUE: CurriculumChapter = {
           "paragraphText": "« Ce footballeur est un maître du dribble. »\nIci, « maître » signifie quelqu'un qui excelle dans un domaine.",
           "exercise": {
             "id": "seconde_a_francais_pl_l03_semantique_p03_q4",
-            "type": "mcq",
-            "prompt": "Que signifie « maître » dans « un maître du dribble » ?",
+            "type": "fill_words",
+            "prompt": "Dans « un maître du dribble », « maître » signifie un ___.",
             "options": [
-              "Un enseignant de sport",
-              "Un arbitre de football",
-              "Le propriétaire du ballon",
-              "Un expert, un champion"
+              "expert",
+              "arbitre",
+              "enseignant",
+              "propriétaire"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Il excelle dans le dribble."
           }
         },
@@ -689,31 +681,29 @@ export const FR_2DE_PL_L03_SEMANTIQUE: CurriculumChapter = {
           "paragraphText": "Recopier la première définition du dictionnaire est une erreur fréquente : elle ne correspond pas toujours au sens du mot dans le texte.",
           "exercise": {
             "id": "seconde_a_francais_pl_l03_semantique_p03_q7",
-            "type": "mcq",
-            "prompt": "« Il a une plume élégante. » Quel sens convient pour « plume » ?",
+            "type": "true_false",
+            "prompt": "Dans « Il a une plume élégante », le mot « plume » désigne sa manière d'écrire.",
             "options": [
-              "Le duvet d'un oiseau",
-              "Sa manière d'écrire",
-              "Un stylo en métal",
-              "Un oreiller en plumes"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Ici, la « plume » désigne le style de l'écrivain."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le contexte (« élégante ») montre qu'on parle du style de l'écrivain, pas d'un objet."
           }
         }
       ],
       "exercises": [
         {
           "id": "seconde_a_francais_pl_l03_semantique_p03_q1",
-          "type": "mcq",
-          "prompt": "Où trouve-t-on le sens lexical d'un mot ?",
+          "type": "fill_words",
+          "prompt": "Le sens lexical d'un mot se trouve dans le ___.",
           "options": [
-            "Dans la situation de la phrase",
-            "Dans la ponctuation du texte",
-            "Dans le dictionnaire",
-            "Dans le titre de l'œuvre"
+            "dictionnaire",
+            "contexte",
+            "titre de l'œuvre",
+            "sommaire"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le sens lexical est celui des définitions du dictionnaire."
         },
         {
@@ -744,15 +734,15 @@ export const FR_2DE_PL_L03_SEMANTIQUE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l03_semantique_p03_q4",
-          "type": "mcq",
-          "prompt": "Que signifie « maître » dans « un maître du dribble » ?",
+          "type": "fill_words",
+          "prompt": "Dans « un maître du dribble », « maître » signifie un ___.",
           "options": [
-            "Un enseignant de sport",
-            "Un arbitre de football",
-            "Le propriétaire du ballon",
-            "Un expert, un champion"
+            "expert",
+            "arbitre",
+            "enseignant",
+            "propriétaire"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Il excelle dans le dribble."
         },
         {
@@ -783,16 +773,14 @@ export const FR_2DE_PL_L03_SEMANTIQUE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l03_semantique_p03_q7",
-          "type": "mcq",
-          "prompt": "« Il a une plume élégante. » Quel sens convient pour « plume » ?",
+          "type": "true_false",
+          "prompt": "Dans « Il a une plume élégante », le mot « plume » désigne sa manière d'écrire.",
           "options": [
-            "Le duvet d'un oiseau",
-            "Sa manière d'écrire",
-            "Un stylo en métal",
-            "Un oreiller en plumes"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Ici, la « plume » désigne le style de l'écrivain."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le contexte (« élégante ») montre qu'on parle du style de l'écrivain, pas d'un objet."
         }
       ]
     },
@@ -824,13 +812,13 @@ export const FR_2DE_PL_L03_SEMANTIQUE: CurriculumChapter = {
           "paragraphText": "Le sens propre est le sens premier, concret, le plus courant d'un mot.\n« Un chemin » = une voie, une route.",
           "exercise": {
             "id": "seconde_a_francais_pl_l03_semantique_p04_q1",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que le sens propre d'un mot ?",
+            "type": "fill_words",
+            "prompt": "Le sens propre d'un mot est son sens premier et ___.",
             "options": [
-              "Son sens premier et concret",
-              "Son sens imagé et poétique",
-              "Son sens dans une autre langue",
-              "Son sens contraire"
+              "concret",
+              "imagé",
+              "poétique",
+              "contraire"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le sens propre est le sens de base."
@@ -887,15 +875,15 @@ export const FR_2DE_PL_L03_SEMANTIQUE: CurriculumChapter = {
           "paragraphText": "« Il a un cœur de pierre. »\nLa pierre est dure et froide : la personne est insensible.",
           "exercise": {
             "id": "seconde_a_francais_pl_l03_semantique_p04_q4",
-            "type": "mcq",
-            "prompt": "Que signifie « avoir un cœur de pierre » ?",
+            "type": "fill_words",
+            "prompt": "« Avoir un cœur de pierre », c'est être ___.",
             "options": [
-              "Être malade du cœur",
-              "Être très fort physiquement",
-              "Être insensible",
-              "Être sculpteur"
+              "insensible",
+              "malade",
+              "très fort",
+              "sculpteur"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La dureté de la pierre devient l'insensibilité."
           }
         },
@@ -929,16 +917,14 @@ export const FR_2DE_PL_L03_SEMANTIQUE: CurriculumChapter = {
           "paragraphText": "Le sens figuré sert souvent à exprimer les émotions : « brûler d'impatience », « être glacé de peur », « avoir le cœur lourd ».",
           "exercise": {
             "id": "seconde_a_francais_pl_l03_semantique_p04_q6",
-            "type": "mcq",
-            "prompt": "Dans « être glacé de peur », à quel sens est employé « glacé » ?",
+            "type": "true_false",
+            "prompt": "Dans « être glacé de peur », le mot « glacé » est employé au sens propre.",
             "options": [
-              "Au sens propre",
-              "Au sens technique",
-              "Au sens chimique",
-              "Au sens figuré"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "On n'est pas réellement transformé en glace."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : il est au sens figuré. Personne n'est couvert de glace : la peur paralyse."
           }
         },
         {
@@ -966,13 +952,13 @@ export const FR_2DE_PL_L03_SEMANTIQUE: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_francais_pl_l03_semantique_p04_q1",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que le sens propre d'un mot ?",
+          "type": "fill_words",
+          "prompt": "Le sens propre d'un mot est son sens premier et ___.",
           "options": [
-            "Son sens premier et concret",
-            "Son sens imagé et poétique",
-            "Son sens dans une autre langue",
-            "Son sens contraire"
+            "concret",
+            "imagé",
+            "poétique",
+            "contraire"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le sens propre est le sens de base."
@@ -1005,15 +991,15 @@ export const FR_2DE_PL_L03_SEMANTIQUE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l03_semantique_p04_q4",
-          "type": "mcq",
-          "prompt": "Que signifie « avoir un cœur de pierre » ?",
+          "type": "fill_words",
+          "prompt": "« Avoir un cœur de pierre », c'est être ___.",
           "options": [
-            "Être malade du cœur",
-            "Être très fort physiquement",
-            "Être insensible",
-            "Être sculpteur"
+            "insensible",
+            "malade",
+            "très fort",
+            "sculpteur"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La dureté de la pierre devient l'insensibilité."
         },
         {
@@ -1031,16 +1017,14 @@ export const FR_2DE_PL_L03_SEMANTIQUE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l03_semantique_p04_q6",
-          "type": "mcq",
-          "prompt": "Dans « être glacé de peur », à quel sens est employé « glacé » ?",
+          "type": "true_false",
+          "prompt": "Dans « être glacé de peur », le mot « glacé » est employé au sens propre.",
           "options": [
-            "Au sens propre",
-            "Au sens technique",
-            "Au sens chimique",
-            "Au sens figuré"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "On n'est pas réellement transformé en glace."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : il est au sens figuré. Personne n'est couvert de glace : la peur paralyse."
         },
         {
           "id": "seconde_a_francais_pl_l03_semantique_p04_q7",
@@ -1085,15 +1069,15 @@ export const FR_2DE_PL_L03_SEMANTIQUE: CurriculumChapter = {
           "paragraphText": "La dénotation est le sens objectif d'un mot : la réalité qu'il désigne, comprise de la même façon par tous.",
           "exercise": {
             "id": "seconde_a_francais_pl_l03_semantique_p05_q1",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que la dénotation d'un mot ?",
+            "type": "fill_words",
+            "prompt": "La dénotation est le sens ___ d'un mot, la réalité qu'il désigne.",
             "options": [
-              "Les émotions qu'il suggère",
-              "Son sens objectif, la réalité désignée",
-              "Son sens contraire",
-              "Sa prononciation"
+              "objectif",
+              "imagé",
+              "affectif",
+              "caché"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Dénoter = désigner objectivement."
           }
         },
@@ -1148,15 +1132,15 @@ export const FR_2DE_PL_L03_SEMANTIQUE: CurriculumChapter = {
           "paragraphText": "La colombe dénote un oiseau.\nDans notre culture, elle connote la paix.",
           "exercise": {
             "id": "seconde_a_francais_pl_l03_semantique_p05_q4",
-            "type": "mcq",
-            "prompt": "Que connote généralement la colombe ?",
+            "type": "fill_words",
+            "prompt": "La colombe connote généralement la ___.",
             "options": [
-              "La guerre",
-              "La richesse",
-              "La paix",
-              "La maladie"
+              "paix",
+              "guerre",
+              "richesse",
+              "maladie"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La colombe est le symbole de la paix."
           }
         },
@@ -1190,16 +1174,14 @@ export const FR_2DE_PL_L03_SEMANTIQUE: CurriculumChapter = {
           "paragraphText": "Une connotation peut être méliorative (positive) ou péjorative (négative).\n« Un renard » connote la ruse : c'est péjoratif dans « C'est un vieux renard ».",
           "exercise": {
             "id": "seconde_a_francais_pl_l03_semantique_p05_q6",
-            "type": "mcq",
-            "prompt": "Dans « C'est un vieux renard », quelle idée suggère « renard » ?",
+            "type": "true_false",
+            "prompt": "Dans « C'est un vieux renard », le mot « renard » suggère la ruse.",
             "options": [
-              "La gentillesse",
-              "La naïveté",
-              "La ruse",
-              "La lenteur"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le renard symbolise la ruse."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : par connotation, le renard évoque la ruse et la malice."
           }
         },
         {
@@ -1227,15 +1209,15 @@ export const FR_2DE_PL_L03_SEMANTIQUE: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_francais_pl_l03_semantique_p05_q1",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que la dénotation d'un mot ?",
+          "type": "fill_words",
+          "prompt": "La dénotation est le sens ___ d'un mot, la réalité qu'il désigne.",
           "options": [
-            "Les émotions qu'il suggère",
-            "Son sens objectif, la réalité désignée",
-            "Son sens contraire",
-            "Sa prononciation"
+            "objectif",
+            "imagé",
+            "affectif",
+            "caché"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Dénoter = désigner objectivement."
         },
         {
@@ -1266,15 +1248,15 @@ export const FR_2DE_PL_L03_SEMANTIQUE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l03_semantique_p05_q4",
-          "type": "mcq",
-          "prompt": "Que connote généralement la colombe ?",
+          "type": "fill_words",
+          "prompt": "La colombe connote généralement la ___.",
           "options": [
-            "La guerre",
-            "La richesse",
-            "La paix",
-            "La maladie"
+            "paix",
+            "guerre",
+            "richesse",
+            "maladie"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La colombe est le symbole de la paix."
         },
         {
@@ -1292,16 +1274,14 @@ export const FR_2DE_PL_L03_SEMANTIQUE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l03_semantique_p05_q6",
-          "type": "mcq",
-          "prompt": "Dans « C'est un vieux renard », quelle idée suggère « renard » ?",
+          "type": "true_false",
+          "prompt": "Dans « C'est un vieux renard », le mot « renard » suggère la ruse.",
           "options": [
-            "La gentillesse",
-            "La naïveté",
-            "La ruse",
-            "La lenteur"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le renard symbolise la ruse."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : par connotation, le renard évoque la ruse et la malice."
         },
         {
           "id": "seconde_a_francais_pl_l03_semantique_p05_q7",
@@ -1367,16 +1347,14 @@ export const FR_2DE_PL_L03_SEMANTIQUE: CurriculumChapter = {
           "paragraphText": "« La ville dormait sous un manteau blanc. »\n• « dormait » : la ville était calme, silencieuse ;\n• « manteau blanc » : la brume ou la neige qui la couvre.",
           "exercise": {
             "id": "seconde_a_francais_pl_l03_semantique_p06_q2",
-            "type": "mcq",
-            "prompt": "Dans « La ville dormait », à quel sens est employé « dormait » ?",
+            "type": "true_false",
+            "prompt": "Dans « La ville dormait », le verbe « dormait » est employé au sens propre.",
             "options": [
-              "Au sens figuré : la ville était calme",
-              "Au sens propre : la ville avait sommeil",
-              "Au sens technique : la ville était fermée",
-              "Au sens lexical : la ville était malade"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Une ville ne dort pas vraiment : c'est une image."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : il est au sens figuré. La ville ne dort pas vraiment : elle était calme et silencieuse."
           }
         },
         {
@@ -1409,15 +1387,15 @@ export const FR_2DE_PL_L03_SEMANTIQUE: CurriculumChapter = {
           "paragraphText": "Confondre deux homonymes ou prendre au sens propre un mot employé au sens figuré conduit à un contresens.",
           "exercise": {
             "id": "seconde_a_francais_pl_l03_semantique_p06_q4",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qu'un contresens ?",
+            "type": "fill_words",
+            "prompt": "Une erreur sur le sens d'un mot ou d'un texte s'appelle un ___.",
             "options": [
-              "Un mot qui a plusieurs sens",
-              "Une figure de style",
-              "Une erreur sur le sens d'un mot ou d'un texte",
-              "Un mot de sens contraire"
+              "contresens",
+              "synonyme",
+              "homonyme",
+              "néologisme"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le contresens donne au texte un sens qu'il n'a pas."
           }
         },
@@ -1451,15 +1429,15 @@ export const FR_2DE_PL_L03_SEMANTIQUE: CurriculumChapter = {
           "paragraphText": "« Ses paroles étaient du miel. »\nLe miel est doux et agréable : ses paroles étaient douces et flatteuses.",
           "exercise": {
             "id": "seconde_a_francais_pl_l03_semantique_p06_q6",
-            "type": "mcq",
-            "prompt": "Que signifie « Ses paroles étaient du miel » ?",
+            "type": "fill_words",
+            "prompt": "« Ses paroles étaient du miel » signifie que ses paroles étaient ___.",
             "options": [
-              "Il parlait la bouche pleine de miel",
-              "Il vendait du miel au marché",
-              "Ses paroles étaient douces et agréables",
-              "Ses paroles étaient collantes"
+              "douces et agréables",
+              "collantes",
+              "amères",
+              "bruyantes"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La douceur du miel est transférée aux paroles."
           }
         },
@@ -1501,16 +1479,14 @@ export const FR_2DE_PL_L03_SEMANTIQUE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l03_semantique_p06_q2",
-          "type": "mcq",
-          "prompt": "Dans « La ville dormait », à quel sens est employé « dormait » ?",
+          "type": "true_false",
+          "prompt": "Dans « La ville dormait », le verbe « dormait » est employé au sens propre.",
           "options": [
-            "Au sens figuré : la ville était calme",
-            "Au sens propre : la ville avait sommeil",
-            "Au sens technique : la ville était fermée",
-            "Au sens lexical : la ville était malade"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Une ville ne dort pas vraiment : c'est une image."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : il est au sens figuré. La ville ne dort pas vraiment : elle était calme et silencieuse."
         },
         {
           "id": "seconde_a_francais_pl_l03_semantique_p06_q3",
@@ -1527,15 +1503,15 @@ export const FR_2DE_PL_L03_SEMANTIQUE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l03_semantique_p06_q4",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qu'un contresens ?",
+          "type": "fill_words",
+          "prompt": "Une erreur sur le sens d'un mot ou d'un texte s'appelle un ___.",
           "options": [
-            "Un mot qui a plusieurs sens",
-            "Une figure de style",
-            "Une erreur sur le sens d'un mot ou d'un texte",
-            "Un mot de sens contraire"
+            "contresens",
+            "synonyme",
+            "homonyme",
+            "néologisme"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le contresens donne au texte un sens qu'il n'a pas."
         },
         {
@@ -1553,15 +1529,15 @@ export const FR_2DE_PL_L03_SEMANTIQUE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l03_semantique_p06_q6",
-          "type": "mcq",
-          "prompt": "Que signifie « Ses paroles étaient du miel » ?",
+          "type": "fill_words",
+          "prompt": "« Ses paroles étaient du miel » signifie que ses paroles étaient ___.",
           "options": [
-            "Il parlait la bouche pleine de miel",
-            "Il vendait du miel au marché",
-            "Ses paroles étaient douces et agréables",
-            "Ses paroles étaient collantes"
+            "douces et agréables",
+            "collantes",
+            "amères",
+            "bruyantes"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La douceur du miel est transférée aux paroles."
         },
         {

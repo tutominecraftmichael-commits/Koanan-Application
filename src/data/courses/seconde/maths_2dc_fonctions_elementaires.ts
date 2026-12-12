@@ -83,16 +83,15 @@ export const MATHS_2DC_NUM_L13_FONCTIONS_ELEMENTAIRES: CurriculumChapter = {
           "paragraphText": "Chaque morceau affine donne un bout de droite.",
           "exercise": {
             "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p01_q3",
-            "type": "mcq",
-            "prompt": "La courbe d'une fonction affine par intervalles est formée de :",
+            "type": "fill_words",
+            "prompt": "La courbe d'une fonction affine par intervalles est formée de segments et de ___.",
             "options": [
-              "arcs de parabole",
-              "branches d'hyperbole",
-              "arcs de cercle",
-              "segments et demi-droites"
+              "demi-droites",
+              "paraboles",
+              "cercles"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Une fonction affine se représente par une droite ; on n'en garde qu'un morceau."
+            "correctAnswerIndex": 0,
+            "explanation": "Sur chaque intervalle, la courbe est un morceau de droite."
           }
         },
         {
@@ -125,16 +124,15 @@ export const MATHS_2DC_NUM_L13_FONCTIONS_ELEMENTAIRES: CurriculumChapter = {
           "paragraphText": "Pour $x\\le2$, $3x-6\\le0$ : $|3x-6|=-(3x-6)$.",
           "exercise": {
             "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p01_q5",
-            "type": "mcq",
-            "prompt": "Pour $x\\le2$, $|3x-6|$ est égal à :",
+            "type": "fill_words",
+            "prompt": "Pour $x\\le2$, on a $|3x-6|=$ ___.",
             "options": [
-              "$3x-6$",
               "$-3x+6$",
-              "$3x+6$",
-              "$-3x-6$"
+              "$3x-6$",
+              "$3x+6$"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La valeur absolue d'un nombre négatif est son opposé."
+            "correctAnswerIndex": 0,
+            "explanation": "Pour $x\\le2$, $3x-6\\le0$, donc $|3x-6|=-(3x-6)$."
           }
         },
         {
@@ -167,16 +165,14 @@ export const MATHS_2DC_NUM_L13_FONCTIONS_ELEMENTAIRES: CurriculumChapter = {
           "paragraphText": "$i(x)=|7x+11|$ vaut $7x+11$ quand $7x+11\\ge0$, et $-7x-11$ sinon.",
           "exercise": {
             "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p01_q7",
-            "type": "mcq",
-            "prompt": "La fonction $i(x)=|7x+11|$ est-elle affine par intervalles ?",
+            "type": "true_false",
+            "prompt": "La fonction $i(x)=|7x+11|$ est affine par intervalles.",
             "options": [
-              "Oui : $7x+11$ ou $-7x-11$ selon l'intervalle",
-              "Non : une valeur absolue n'est jamais affine",
-              "Non : elle n'existe que sur $\\mathbb R_+$",
-              "Oui, mais seulement pour $x>0$"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "On découpe en $x=-\\frac{11}{7}$ : deux morceaux affines."
+            "explanation": "Vrai : elle vaut $7x+11$ ou $-7x-11$ selon l'intervalle."
           }
         }
       ],
@@ -209,16 +205,15 @@ export const MATHS_2DC_NUM_L13_FONCTIONS_ELEMENTAIRES: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p01_q3",
-          "type": "mcq",
-          "prompt": "La courbe d'une fonction affine par intervalles est formée de :",
+          "type": "fill_words",
+          "prompt": "La courbe d'une fonction affine par intervalles est formée de segments et de ___.",
           "options": [
-            "arcs de parabole",
-            "branches d'hyperbole",
-            "arcs de cercle",
-            "segments et demi-droites"
+            "demi-droites",
+            "paraboles",
+            "cercles"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Une fonction affine se représente par une droite ; on n'en garde qu'un morceau."
+          "correctAnswerIndex": 0,
+          "explanation": "Sur chaque intervalle, la courbe est un morceau de droite."
         },
         {
           "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p01_q4",
@@ -235,16 +230,15 @@ export const MATHS_2DC_NUM_L13_FONCTIONS_ELEMENTAIRES: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p01_q5",
-          "type": "mcq",
-          "prompt": "Pour $x\\le2$, $|3x-6|$ est égal à :",
+          "type": "fill_words",
+          "prompt": "Pour $x\\le2$, on a $|3x-6|=$ ___.",
           "options": [
-            "$3x-6$",
             "$-3x+6$",
-            "$3x+6$",
-            "$-3x-6$"
+            "$3x-6$",
+            "$3x+6$"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La valeur absolue d'un nombre négatif est son opposé."
+          "correctAnswerIndex": 0,
+          "explanation": "Pour $x\\le2$, $3x-6\\le0$, donc $|3x-6|=-(3x-6)$."
         },
         {
           "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p01_q6",
@@ -261,16 +255,14 @@ export const MATHS_2DC_NUM_L13_FONCTIONS_ELEMENTAIRES: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p01_q7",
-          "type": "mcq",
-          "prompt": "La fonction $i(x)=|7x+11|$ est-elle affine par intervalles ?",
+          "type": "true_false",
+          "prompt": "La fonction $i(x)=|7x+11|$ est affine par intervalles.",
           "options": [
-            "Oui : $7x+11$ ou $-7x-11$ selon l'intervalle",
-            "Non : une valeur absolue n'est jamais affine",
-            "Non : elle n'existe que sur $\\mathbb R_+$",
-            "Oui, mais seulement pour $x>0$"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "On découpe en $x=-\\frac{11}{7}$ : deux morceaux affines."
+          "explanation": "Vrai : elle vaut $7x+11$ ou $-7x-11$ selon l'intervalle."
         }
       ]
     },
@@ -344,16 +336,15 @@ export const MATHS_2DC_NUM_L13_FONCTIONS_ELEMENTAIRES: CurriculumChapter = {
           "paragraphText": "$f(3)=3-5$.",
           "exercise": {
             "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p02_q3",
-            "type": "mcq",
-            "prompt": "$f(x)=-x-5$ sur $]-\\infty;0]$, $f(x)=\\dfrac32x+1$ sur $]0;2[$ et $f(x)=x-5$ sur $[2;+\\infty[$. Combien vaut $f(3)$ ?",
+            "type": "fill_words",
+            "prompt": "$f(x)=-x-5$ sur $]-\\infty;0]$, $f(x)=\\dfrac32x+1$ sur $]0;2[$, $f(x)=x-5$ sur $[2;+\\infty[$. Alors $f(3)=$ ___.",
             "options": [
-              "$5{,}5$",
-              "$-8$",
               "$-2$",
-              "$2$"
+              "$5{,}5$",
+              "$-8$"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "$3-5=-2$."
+            "correctAnswerIndex": 0,
+            "explanation": "$3\\in[2;+\\infty[$, donc $f(3)=3-5=-2$."
           }
         },
         {
@@ -365,16 +356,15 @@ export const MATHS_2DC_NUM_L13_FONCTIONS_ELEMENTAIRES: CurriculumChapter = {
           "paragraphText": "$0$ appartient à $]-\\infty;0]$ (crochet fermé), pas à $]0;2[$ (crochet ouvert).",
           "exercise": {
             "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p02_q4",
-            "type": "mcq",
-            "prompt": "$f(x)=-x-5$ sur $]-\\infty;0]$, $f(x)=\\dfrac32x+1$ sur $]0;2[$ et $f(x)=x-5$ sur $[2;+\\infty[$. Combien vaut $f(0)$ ?",
+            "type": "fill_words",
+            "prompt": "$f(x)=-x-5$ sur $]-\\infty;0]$, $f(x)=\\dfrac32x+1$ sur $]0;2[$, $f(x)=x-5$ sur $[2;+\\infty[$. Alors $f(0)=$ ___.",
             "options": [
-              "$1$",
               "$-5$",
-              "$0$",
-              "$5$"
+              "$1$",
+              "$0$"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "On utilise $-x-5$ : $f(0)=-5$."
+            "correctAnswerIndex": 0,
+            "explanation": "$0\\in]-\\infty;0]$, donc $f(0)=-0-5=-5$."
           }
         },
         {
@@ -407,16 +397,14 @@ export const MATHS_2DC_NUM_L13_FONCTIONS_ELEMENTAIRES: CurriculumChapter = {
           "paragraphText": "Sur $]0;2[$ : $\\frac32x+1=0$ ⇔ $x=-\\frac23$.",
           "exercise": {
             "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p02_q6",
-            "type": "mcq",
-            "prompt": "Sur $]0;2[$, $f(x)=\\dfrac32x+1$, et l'équation $\\dfrac32x+1=0$ donne $x=-\\dfrac23$. Que conclure pour l'équation $f(x)=0$ sur l'intervalle $]0;2[$ ?",
+            "type": "true_false",
+            "prompt": "Sur $]0;2[$, $f(x)=\\dfrac32x+1$ ; comme $\\dfrac32x+1=0$ donne $x=-\\dfrac23$, ce nombre est solution de $f(x)=0$ sur $]0;2[$.",
             "options": [
-              "Pas de solution sur cet intervalle",
-              "$-\\frac23$ est solution de $f(x)=0$",
-              "$f$ n'est pas définie en $-\\frac23$",
-              "Il y a une infinité de solutions"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "$-\\frac23\\notin]0;2[$ : on le rejette."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : $-\\dfrac23$ n'appartient pas à $]0;2[$, il n'y a pas de solution sur cet intervalle."
           }
         },
         {
@@ -470,29 +458,27 @@ export const MATHS_2DC_NUM_L13_FONCTIONS_ELEMENTAIRES: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p02_q3",
-          "type": "mcq",
-          "prompt": "$f(x)=-x-5$ sur $]-\\infty;0]$, $f(x)=\\dfrac32x+1$ sur $]0;2[$ et $f(x)=x-5$ sur $[2;+\\infty[$. Combien vaut $f(3)$ ?",
+          "type": "fill_words",
+          "prompt": "$f(x)=-x-5$ sur $]-\\infty;0]$, $f(x)=\\dfrac32x+1$ sur $]0;2[$, $f(x)=x-5$ sur $[2;+\\infty[$. Alors $f(3)=$ ___.",
           "options": [
-            "$5{,}5$",
-            "$-8$",
             "$-2$",
-            "$2$"
+            "$5{,}5$",
+            "$-8$"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "$3-5=-2$."
+          "correctAnswerIndex": 0,
+          "explanation": "$3\\in[2;+\\infty[$, donc $f(3)=3-5=-2$."
         },
         {
           "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p02_q4",
-          "type": "mcq",
-          "prompt": "$f(x)=-x-5$ sur $]-\\infty;0]$, $f(x)=\\dfrac32x+1$ sur $]0;2[$ et $f(x)=x-5$ sur $[2;+\\infty[$. Combien vaut $f(0)$ ?",
+          "type": "fill_words",
+          "prompt": "$f(x)=-x-5$ sur $]-\\infty;0]$, $f(x)=\\dfrac32x+1$ sur $]0;2[$, $f(x)=x-5$ sur $[2;+\\infty[$. Alors $f(0)=$ ___.",
           "options": [
-            "$1$",
             "$-5$",
-            "$0$",
-            "$5$"
+            "$1$",
+            "$0$"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "On utilise $-x-5$ : $f(0)=-5$."
+          "correctAnswerIndex": 0,
+          "explanation": "$0\\in]-\\infty;0]$, donc $f(0)=-0-5=-5$."
         },
         {
           "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p02_q5",
@@ -509,16 +495,14 @@ export const MATHS_2DC_NUM_L13_FONCTIONS_ELEMENTAIRES: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p02_q6",
-          "type": "mcq",
-          "prompt": "Sur $]0;2[$, $f(x)=\\dfrac32x+1$, et l'équation $\\dfrac32x+1=0$ donne $x=-\\dfrac23$. Que conclure pour l'équation $f(x)=0$ sur l'intervalle $]0;2[$ ?",
+          "type": "true_false",
+          "prompt": "Sur $]0;2[$, $f(x)=\\dfrac32x+1$ ; comme $\\dfrac32x+1=0$ donne $x=-\\dfrac23$, ce nombre est solution de $f(x)=0$ sur $]0;2[$.",
           "options": [
-            "Pas de solution sur cet intervalle",
-            "$-\\frac23$ est solution de $f(x)=0$",
-            "$f$ n'est pas définie en $-\\frac23$",
-            "Il y a une infinité de solutions"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "$-\\frac23\\notin]0;2[$ : on le rejette."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : $-\\dfrac23$ n'appartient pas à $]0;2[$, il n'y a pas de solution sur cet intervalle."
         },
         {
           "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p02_q7",
@@ -604,16 +588,15 @@ export const MATHS_2DC_NUM_L13_FONCTIONS_ELEMENTAIRES: CurriculumChapter = {
           "paragraphText": "$-5\\le-4{,}02<-4$ : l'entier « en dessous » de $-4{,}02$ est $-5$.",
           "exercise": {
             "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p03_q3",
-            "type": "mcq",
-            "prompt": "$E(x)$ désigne la partie entière de $x$ (le plus grand entier inférieur ou égal à $x$). Combien vaut $E(-4{,}02)$ ?",
+            "type": "fill_words",
+            "prompt": "$E(x)$ est le plus grand entier inférieur ou égal à $x$. Donc $E(-4{,}02)=$ ___.",
             "options": [
-              "$-4$",
-              "$4$",
               "$-5$",
-              "$5$"
+              "$-4$",
+              "$4$"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "$-4$ est plus grand que $-4{,}02$ : il ne convient pas."
+            "correctAnswerIndex": 0,
+            "explanation": "$-5\\le-4{,}02<-4$."
           }
         },
         {
@@ -646,16 +629,15 @@ export const MATHS_2DC_NUM_L13_FONCTIONS_ELEMENTAIRES: CurriculumChapter = {
           "paragraphText": "$E(x)=z$ ⇔ $z\\le x<z+1$.",
           "exercise": {
             "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p03_q5",
-            "type": "mcq",
-            "prompt": "Si $E(x)=3$, alors :",
+            "type": "fill_words",
+            "prompt": "$E(x)$ désigne la partie entière de $x$. Si $E(x)=3$, alors $3\\le x<$ ___.",
             "options": [
-              "$3\\le x<4$",
-              "$3<x\\le4$",
-              "$2<x\\le3$",
-              "$x=3$ exactement"
+              "$4$",
+              "$5$",
+              "$3{,}9$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Tous les réels de $[3\\,;4[$ ont pour partie entière $3$."
+            "explanation": "Tous les réels de $[3;4[$ ont pour partie entière $3$."
           }
         },
         {
@@ -667,16 +649,14 @@ export const MATHS_2DC_NUM_L13_FONCTIONS_ELEMENTAIRES: CurriculumChapter = {
           "paragraphText": "Sur $[n\\,;n+1[$, $E(x)=n$ : la marche commence par un point plein et finit par un point vide.",
           "exercise": {
             "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p03_q6",
-            "type": "mcq",
-            "prompt": "La courbe de $E$ est formée de marches :",
+            "type": "true_false",
+            "prompt": "La courbe de la partie entière $E$ est formée de marches fermées à gauche et ouvertes à droite.",
             "options": [
-              "ouvertes à gauche, fermées à droite",
-              "fermées à gauche, ouvertes à droite",
-              "fermées des deux côtés",
-              "ouvertes des deux côtés"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "$E(n)=n$ (point plein), mais en $n+1$ on passe à la marche suivante (point vide)."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : par exemple, $E(3)=3$ mais $E(4)=4$."
           }
         },
         {
@@ -730,16 +710,15 @@ export const MATHS_2DC_NUM_L13_FONCTIONS_ELEMENTAIRES: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p03_q3",
-          "type": "mcq",
-          "prompt": "$E(x)$ désigne la partie entière de $x$ (le plus grand entier inférieur ou égal à $x$). Combien vaut $E(-4{,}02)$ ?",
+          "type": "fill_words",
+          "prompt": "$E(x)$ est le plus grand entier inférieur ou égal à $x$. Donc $E(-4{,}02)=$ ___.",
           "options": [
-            "$-4$",
-            "$4$",
             "$-5$",
-            "$5$"
+            "$-4$",
+            "$4$"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "$-4$ est plus grand que $-4{,}02$ : il ne convient pas."
+          "correctAnswerIndex": 0,
+          "explanation": "$-5\\le-4{,}02<-4$."
         },
         {
           "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p03_q4",
@@ -756,29 +735,26 @@ export const MATHS_2DC_NUM_L13_FONCTIONS_ELEMENTAIRES: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p03_q5",
-          "type": "mcq",
-          "prompt": "Si $E(x)=3$, alors :",
+          "type": "fill_words",
+          "prompt": "$E(x)$ désigne la partie entière de $x$. Si $E(x)=3$, alors $3\\le x<$ ___.",
           "options": [
-            "$3\\le x<4$",
-            "$3<x\\le4$",
-            "$2<x\\le3$",
-            "$x=3$ exactement"
+            "$4$",
+            "$5$",
+            "$3{,}9$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Tous les réels de $[3\\,;4[$ ont pour partie entière $3$."
+          "explanation": "Tous les réels de $[3;4[$ ont pour partie entière $3$."
         },
         {
           "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p03_q6",
-          "type": "mcq",
-          "prompt": "La courbe de $E$ est formée de marches :",
+          "type": "true_false",
+          "prompt": "La courbe de la partie entière $E$ est formée de marches fermées à gauche et ouvertes à droite.",
           "options": [
-            "ouvertes à gauche, fermées à droite",
-            "fermées à gauche, ouvertes à droite",
-            "fermées des deux côtés",
-            "ouvertes des deux côtés"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "$E(n)=n$ (point plein), mais en $n+1$ on passe à la marche suivante (point vide)."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : par exemple, $E(3)=3$ mais $E(4)=4$."
         },
         {
           "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p03_q7",
@@ -843,16 +819,14 @@ export const MATHS_2DC_NUM_L13_FONCTIONS_ELEMENTAIRES: CurriculumChapter = {
           "paragraphText": "$x\\mapsto x^2$ est strictement décroissante sur $]-\\infty;0]$, puis strictement croissante sur $[0;+\\infty[$.",
           "exercise": {
             "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p04_q2",
-            "type": "mcq",
-            "prompt": "Sur $]-\\infty;0]$, la fonction carré est :",
+            "type": "true_false",
+            "prompt": "Sur $]-\\infty;0]$, la fonction carré est strictement croissante.",
             "options": [
-              "strictement croissante",
-              "constante",
-              "négative",
-              "strictement décroissante"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Par exemple $(-3)^2=9$ et $(-1)^2=1$ : elle descend vers $0$."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle y est strictement décroissante ; par exemple $-3<-2$ mais $9>4$."
           }
         },
         {
@@ -885,16 +859,15 @@ export const MATHS_2DC_NUM_L13_FONCTIONS_ELEMENTAIRES: CurriculumChapter = {
           "paragraphText": "Un carré est toujours positif ou nul, et $0^2=0$.",
           "exercise": {
             "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p04_q4",
-            "type": "mcq",
-            "prompt": "Quel est le minimum de $x\\mapsto x^2$ sur $\\mathbb R$ ?",
+            "type": "fill_words",
+            "prompt": "Le minimum de la fonction $x\\mapsto x^2$ sur $\\mathbb R$ vaut ___.",
             "options": [
-              "$1$, atteint en $x=1$",
-              "Il n'y a pas de minimum",
-              "$0$, atteint en $x=0$",
-              "$-1$, atteint en $x=-1$"
+              "$0$",
+              "$1$",
+              "$-1$"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "$x^2\\ge0=0^2$ pour tout $x$."
+            "correctAnswerIndex": 0,
+            "explanation": "Il est atteint en $x=0$ : un carré est toujours positif ou nul."
           }
         },
         {
@@ -927,16 +900,15 @@ export const MATHS_2DC_NUM_L13_FONCTIONS_ELEMENTAIRES: CurriculumChapter = {
           "paragraphText": "$|x|=-x$ pour $x\\le0$ et $|x|=x$ pour $x\\ge0$ : deux demi-droites.",
           "exercise": {
             "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p04_q6",
-            "type": "mcq",
-            "prompt": "Quelle est la forme de la courbe de $x\\mapsto|x|$ ?",
+            "type": "fill_words",
+            "prompt": "La courbe de $x\\mapsto|x|$ est un V dont le sommet est ___.",
             "options": [
-              "Une parabole",
-              "Une seule droite",
-              "Deux branches d'hyperbole",
-              "Un V de sommet $O$"
+              "l'origine $O$",
+              "le point $(1\\,;1)$",
+              "le point $(0\\,;1)$"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Deux demi-droites qui partent de l'origine."
+            "correctAnswerIndex": 0,
+            "explanation": "$|0|=0$ : le sommet est le point $(0\\,;0)$."
           }
         },
         {
@@ -977,16 +949,14 @@ export const MATHS_2DC_NUM_L13_FONCTIONS_ELEMENTAIRES: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p04_q2",
-          "type": "mcq",
-          "prompt": "Sur $]-\\infty;0]$, la fonction carré est :",
+          "type": "true_false",
+          "prompt": "Sur $]-\\infty;0]$, la fonction carré est strictement croissante.",
           "options": [
-            "strictement croissante",
-            "constante",
-            "négative",
-            "strictement décroissante"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Par exemple $(-3)^2=9$ et $(-1)^2=1$ : elle descend vers $0$."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle y est strictement décroissante ; par exemple $-3<-2$ mais $9>4$."
         },
         {
           "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p04_q3",
@@ -1003,16 +973,15 @@ export const MATHS_2DC_NUM_L13_FONCTIONS_ELEMENTAIRES: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p04_q4",
-          "type": "mcq",
-          "prompt": "Quel est le minimum de $x\\mapsto x^2$ sur $\\mathbb R$ ?",
+          "type": "fill_words",
+          "prompt": "Le minimum de la fonction $x\\mapsto x^2$ sur $\\mathbb R$ vaut ___.",
           "options": [
-            "$1$, atteint en $x=1$",
-            "Il n'y a pas de minimum",
-            "$0$, atteint en $x=0$",
-            "$-1$, atteint en $x=-1$"
+            "$0$",
+            "$1$",
+            "$-1$"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "$x^2\\ge0=0^2$ pour tout $x$."
+          "correctAnswerIndex": 0,
+          "explanation": "Il est atteint en $x=0$ : un carré est toujours positif ou nul."
         },
         {
           "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p04_q5",
@@ -1029,16 +998,15 @@ export const MATHS_2DC_NUM_L13_FONCTIONS_ELEMENTAIRES: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p04_q6",
-          "type": "mcq",
-          "prompt": "Quelle est la forme de la courbe de $x\\mapsto|x|$ ?",
+          "type": "fill_words",
+          "prompt": "La courbe de $x\\mapsto|x|$ est un V dont le sommet est ___.",
           "options": [
-            "Une parabole",
-            "Une seule droite",
-            "Deux branches d'hyperbole",
-            "Un V de sommet $O$"
+            "l'origine $O$",
+            "le point $(1\\,;1)$",
+            "le point $(0\\,;1)$"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Deux demi-droites qui partent de l'origine."
+          "correctAnswerIndex": 0,
+          "explanation": "$|0|=0$ : le sommet est le point $(0\\,;0)$."
         },
         {
           "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p04_q7",
@@ -1082,16 +1050,15 @@ export const MATHS_2DC_NUM_L13_FONCTIONS_ELEMENTAIRES: CurriculumChapter = {
           "paragraphText": "$\\sqrt x$ n'existe que si $x\\ge0$.",
           "exercise": {
             "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p05_q1",
-            "type": "mcq",
-            "prompt": "Quel est l'ensemble de définition de $x\\mapsto\\sqrt x$ ?",
+            "type": "fill_words",
+            "prompt": "L'ensemble de définition de la fonction $x\\mapsto\\sqrt x$ est ___.",
             "options": [
-              "$\\mathbb R$",
               "$[0;+\\infty[$",
-              "$]0;+\\infty[$",
-              "$\\mathbb R^*$"
+              "$\\mathbb R$",
+              "$]0;+\\infty[$"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "$\\sqrt0=0$ existe : $0$ est inclus."
+            "correctAnswerIndex": 0,
+            "explanation": "La racine carrée existe pour tout réel positif ou nul, et $\\sqrt0=0$."
           }
         },
         {
@@ -1166,16 +1133,14 @@ export const MATHS_2DC_NUM_L13_FONCTIONS_ELEMENTAIRES: CurriculumChapter = {
           "paragraphText": "Sur $]0;+\\infty[$, la fonction inverse renverse l'ordre.",
           "exercise": {
             "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p05_q5",
-            "type": "mcq",
-            "prompt": "On a $2<3$. Comment se comparent $\\dfrac12$ et $\\dfrac13$ ?",
+            "type": "true_false",
+            "prompt": "On a $2<3$, donc $\\dfrac12>\\dfrac13$.",
             "options": [
-              "$\\dfrac12<\\dfrac13$",
-              "Ils sont égaux",
-              "On ne peut pas savoir",
-              "$\\dfrac12>\\dfrac13$"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "$0{,}5>0{,}33$ : l'ordre est renversé."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : la fonction inverse est décroissante sur $]0;+\\infty[$."
           }
         },
         {
@@ -1208,32 +1173,30 @@ export const MATHS_2DC_NUM_L13_FONCTIONS_ELEMENTAIRES: CurriculumChapter = {
           "paragraphText": "$x\\mapsto x^3$ est définie sur $\\mathbb R$ et strictement croissante : $(-2)^3=-8$, $0^3=0$, $2^3=8$.",
           "exercise": {
             "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p05_q7",
-            "type": "mcq",
-            "prompt": "Comment varie la fonction $x\\mapsto x^3$ ?",
+            "type": "fill_words",
+            "prompt": "La fonction $x\\mapsto x^3$ est strictement ___ sur $\\mathbb R$.",
             "options": [
-              "Décroissante, puis croissante",
-              "Strictement croissante sur $\\mathbb R$",
-              "Strictement décroissante sur $\\mathbb R$",
-              "Définie seulement sur $\\mathbb R_+$"
+              "croissante",
+              "décroissante",
+              "négative"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Contrairement au carré, le cube conserve le signe et l'ordre."
+            "correctAnswerIndex": 0,
+            "explanation": "Si $a<b$, alors $a^3<b^3$."
           }
         }
       ],
       "exercises": [
         {
           "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p05_q1",
-          "type": "mcq",
-          "prompt": "Quel est l'ensemble de définition de $x\\mapsto\\sqrt x$ ?",
+          "type": "fill_words",
+          "prompt": "L'ensemble de définition de la fonction $x\\mapsto\\sqrt x$ est ___.",
           "options": [
-            "$\\mathbb R$",
             "$[0;+\\infty[$",
-            "$]0;+\\infty[$",
-            "$\\mathbb R^*$"
+            "$\\mathbb R$",
+            "$]0;+\\infty[$"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "$\\sqrt0=0$ existe : $0$ est inclus."
+          "correctAnswerIndex": 0,
+          "explanation": "La racine carrée existe pour tout réel positif ou nul, et $\\sqrt0=0$."
         },
         {
           "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p05_q2",
@@ -1276,16 +1239,14 @@ export const MATHS_2DC_NUM_L13_FONCTIONS_ELEMENTAIRES: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p05_q5",
-          "type": "mcq",
-          "prompt": "On a $2<3$. Comment se comparent $\\dfrac12$ et $\\dfrac13$ ?",
+          "type": "true_false",
+          "prompt": "On a $2<3$, donc $\\dfrac12>\\dfrac13$.",
           "options": [
-            "$\\dfrac12<\\dfrac13$",
-            "Ils sont égaux",
-            "On ne peut pas savoir",
-            "$\\dfrac12>\\dfrac13$"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "$0{,}5>0{,}33$ : l'ordre est renversé."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : la fonction inverse est décroissante sur $]0;+\\infty[$."
         },
         {
           "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p05_q6",
@@ -1302,16 +1263,15 @@ export const MATHS_2DC_NUM_L13_FONCTIONS_ELEMENTAIRES: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p05_q7",
-          "type": "mcq",
-          "prompt": "Comment varie la fonction $x\\mapsto x^3$ ?",
+          "type": "fill_words",
+          "prompt": "La fonction $x\\mapsto x^3$ est strictement ___ sur $\\mathbb R$.",
           "options": [
-            "Décroissante, puis croissante",
-            "Strictement croissante sur $\\mathbb R$",
-            "Strictement décroissante sur $\\mathbb R$",
-            "Définie seulement sur $\\mathbb R_+$"
+            "croissante",
+            "décroissante",
+            "négative"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Contrairement au carré, le cube conserve le signe et l'ordre."
+          "correctAnswerIndex": 0,
+          "explanation": "Si $a<b$, alors $a^3<b^3$."
         }
       ]
     },
@@ -1342,16 +1302,15 @@ export const MATHS_2DC_NUM_L13_FONCTIONS_ELEMENTAIRES: CurriculumChapter = {
           "paragraphText": "$-5\\in[-6;-4]$, donc $f(-5)=3\\times(-5)+8$.",
           "exercise": {
             "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p06_q1",
-            "type": "mcq",
-            "prompt": "$f(x)=3x+8$ sur $[-6;-4]$ ; $f(x)=-\\dfrac87x+\\dfrac{10}{7}$ sur $]-4;3[$ ; $f(x)=-1$ sur $[3;4]$ ; $f(x)=2{,}5x-12$ sur $]4;8]$. Que vaut $f(-5)$ ?",
+            "type": "fill_words",
+            "prompt": "Sur $[-6;-4]$, $f(x)=3x+8$. Donc $f(-5)=$ ___.",
             "options": [
               "$-7$",
-              "$23$",
-              "$-5$",
-              "$7$"
+              "$7$",
+              "$23$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "$-15+8=-7$."
+            "explanation": "$3\\times(-5)+8=-15+8=-7$."
           }
         },
         {
@@ -1363,16 +1322,15 @@ export const MATHS_2DC_NUM_L13_FONCTIONS_ELEMENTAIRES: CurriculumChapter = {
           "paragraphText": "$7\\in]4;8]$, donc $f(7)=2{,}5\\times7-12$.",
           "exercise": {
             "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p06_q2",
-            "type": "mcq",
-            "prompt": "$f(x)=3x+8$ sur $[-6;-4]$ ; $f(x)=-\\dfrac87x+\\dfrac{10}{7}$ sur $]-4;3[$ ; $f(x)=-1$ sur $[3;4]$ ; $f(x)=2{,}5x-12$ sur $]4;8]$. Combien vaut $f(7)$ ?",
+            "type": "fill_words",
+            "prompt": "Sur $]4;8]$, $f(x)=2{,}5x-12$. Donc $f(7)=$ ___.",
             "options": [
               "$5{,}5$",
               "$17{,}5$",
-              "$-1$",
-              "$8$"
+              "$-1$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "$17{,}5-12=5{,}5$."
+            "explanation": "$2{,}5\\times7-12=17{,}5-12=5{,}5$."
           }
         },
         {
@@ -1384,16 +1342,14 @@ export const MATHS_2DC_NUM_L13_FONCTIONS_ELEMENTAIRES: CurriculumChapter = {
           "paragraphText": "Sur un intervalle, $x\\mapsto ax+b$ est croissante si $a>0$, décroissante si $a<0$.",
           "exercise": {
             "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p06_q3",
-            "type": "mcq",
-            "prompt": "Sur $]-4;3[$, $f(x)=-\\frac87x+\\frac{10}{7}$. Comment varie $f$ ?",
+            "type": "true_false",
+            "prompt": "Sur $]-4;3[$, la fonction $f(x)=-\\dfrac87x+\\dfrac{10}{7}$ est strictement croissante.",
             "options": [
-              "Strictement croissante",
-              "Strictement décroissante",
-              "Constante",
-              "Croissante puis décroissante"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le coefficient $-\\frac87$ est négatif."
+            "explanation": "Faux : son coefficient $-\\dfrac87$ est négatif, elle est strictement décroissante."
           }
         },
         {
@@ -1484,42 +1440,38 @@ export const MATHS_2DC_NUM_L13_FONCTIONS_ELEMENTAIRES: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p06_q1",
-          "type": "mcq",
-          "prompt": "$f(x)=3x+8$ sur $[-6;-4]$ ; $f(x)=-\\dfrac87x+\\dfrac{10}{7}$ sur $]-4;3[$ ; $f(x)=-1$ sur $[3;4]$ ; $f(x)=2{,}5x-12$ sur $]4;8]$. Que vaut $f(-5)$ ?",
+          "type": "fill_words",
+          "prompt": "Sur $[-6;-4]$, $f(x)=3x+8$. Donc $f(-5)=$ ___.",
           "options": [
             "$-7$",
-            "$23$",
-            "$-5$",
-            "$7$"
+            "$7$",
+            "$23$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "$-15+8=-7$."
+          "explanation": "$3\\times(-5)+8=-15+8=-7$."
         },
         {
           "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p06_q2",
-          "type": "mcq",
-          "prompt": "$f(x)=3x+8$ sur $[-6;-4]$ ; $f(x)=-\\dfrac87x+\\dfrac{10}{7}$ sur $]-4;3[$ ; $f(x)=-1$ sur $[3;4]$ ; $f(x)=2{,}5x-12$ sur $]4;8]$. Combien vaut $f(7)$ ?",
+          "type": "fill_words",
+          "prompt": "Sur $]4;8]$, $f(x)=2{,}5x-12$. Donc $f(7)=$ ___.",
           "options": [
             "$5{,}5$",
             "$17{,}5$",
-            "$-1$",
-            "$8$"
+            "$-1$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "$17{,}5-12=5{,}5$."
+          "explanation": "$2{,}5\\times7-12=17{,}5-12=5{,}5$."
         },
         {
           "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p06_q3",
-          "type": "mcq",
-          "prompt": "Sur $]-4;3[$, $f(x)=-\\frac87x+\\frac{10}{7}$. Comment varie $f$ ?",
+          "type": "true_false",
+          "prompt": "Sur $]-4;3[$, la fonction $f(x)=-\\dfrac87x+\\dfrac{10}{7}$ est strictement croissante.",
           "options": [
-            "Strictement croissante",
-            "Strictement décroissante",
-            "Constante",
-            "Croissante puis décroissante"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le coefficient $-\\frac87$ est négatif."
+          "explanation": "Faux : son coefficient $-\\dfrac87$ est négatif, elle est strictement décroissante."
         },
         {
           "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p06_q4",

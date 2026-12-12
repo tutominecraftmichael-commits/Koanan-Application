@@ -74,16 +74,11 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
           "paragraphText": "• Les multiples de $4$ sont $4, 8, 12, 16, \\ldots$ ; ceux de $6$ sont $6, 12, 18, \\ldots$\n• Le plus petit multiple commun strictement positif est $12$ : $\\text{PPCM}(4 ; 6) = 12$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p01_q2",
-            "type": "mcq",
-            "prompt": "Quel est le PPCM de $4$ et $6$ ?",
-            "options": [
-              "$2$",
-              "$6$",
-              "$12$",
-              "$24$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Les multiples communs à 4 et 6 sont 12, 24, 36, … : le plus petit strictement positif est 12."
+            "type": "fill_words",
+            "prompt": "Le PPCM de $4$ et $6$ est ___.",
+            "options": ["$12$","$2$","$6$","$24$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Multiples de $6$ : $6$, $12$… ; $12$ est le premier qui est aussi multiple de $4$."
           }
         },
         {
@@ -116,16 +111,11 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
           "paragraphText": "• Pour tout entier $k \\neq 0$ : $\\text{PPCM}(ka ; kb) = |k| \\times \\text{PPCM}(a ; b)$.\n• Exemple : $\\text{PPCM}(40 ; 60) = 20 \\times \\text{PPCM}(2 ; 3) = 20 \\times 6 = 120$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p01_q4",
-            "type": "mcq",
-            "prompt": "Quel est le PPCM de $160$ et $200$ ?",
-            "options": [
-              "$400$",
-              "$800$",
-              "$1600$",
-              "$32000$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "$160 = 2^5 \\times 5$ et $200 = 2^3 \\times 5^2$ : le PPCM prend les plus grands exposants, $2^5 \\times 5^2 = 800$."
+            "type": "fill_words",
+            "prompt": "Avec $160 = 2^5 \\times 5$ et $200 = 2^3 \\times 5^2$, le PPCM de $160$ et $200$ est ___.",
+            "options": ["$800$","$400$","$1600$","$32000$"],
+            "correctAnswerIndex": 0,
+            "explanation": "On prend chaque facteur avec son plus grand exposant : $2^5 \\times 5^2 = 800$."
           }
         },
         {
@@ -137,16 +127,11 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
           "paragraphText": "• Piège : le PPCM est défini comme le plus petit élément STRICTEMENT POSITIF de $a\\mathbb{Z} \\cap b\\mathbb{Z}$ : il est toujours positif, même si $a$ ou $b$ est négatif.\n• Exemple : $\\text{PPCM}(-3 ; 8) = 24$ (et non $-24$) et $\\text{PPCM}(-18 ; 20) = 180$ (et non $-180$).",
           "exercise": {
             "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p01_q5",
-            "type": "mcq",
-            "prompt": "Quel est le PPCM de $-18$ et $20$ ?",
-            "options": [
-              "$-180$",
-              "$180$",
-              "$320$",
-              "$360$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le PPCM est toujours strictement positif : $\\text{PPCM}(-18 ; 20) = \\text{PPCM}(18 ; 20) = 180$."
+            "type": "true_false",
+            "prompt": "Le PPCM de $-18$ et $20$ est $180$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $18 = 2 \\times 3^2$ et $20 = 2^2 \\times 5$, donc $\\text{PPCM} = 2^2 \\times 3^2 \\times 5 = 180$ (un PPCM est toujours positif)."
           }
         },
         {
@@ -219,16 +204,11 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p01_q2",
-          "type": "mcq",
-          "prompt": "Quel est le PPCM de $4$ et $6$ ?",
-          "options": [
-            "$2$",
-            "$6$",
-            "$12$",
-            "$24$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Les multiples communs à 4 et 6 sont 12, 24, 36, … : le plus petit strictement positif est 12."
+          "type": "fill_words",
+          "prompt": "Le PPCM de $4$ et $6$ est ___.",
+          "options": ["$12$","$2$","$6$","$24$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Multiples de $6$ : $6$, $12$… ; $12$ est le premier qui est aussi multiple de $4$."
         },
         {
           "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p01_q3",
@@ -245,29 +225,19 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p01_q4",
-          "type": "mcq",
-          "prompt": "Quel est le PPCM de $160$ et $200$ ?",
-          "options": [
-            "$400$",
-            "$800$",
-            "$1600$",
-            "$32000$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "$160 = 2^5 \\times 5$ et $200 = 2^3 \\times 5^2$ : le PPCM prend les plus grands exposants, $2^5 \\times 5^2 = 800$."
+          "type": "fill_words",
+          "prompt": "Avec $160 = 2^5 \\times 5$ et $200 = 2^3 \\times 5^2$, le PPCM de $160$ et $200$ est ___.",
+          "options": ["$800$","$400$","$1600$","$32000$"],
+          "correctAnswerIndex": 0,
+          "explanation": "On prend chaque facteur avec son plus grand exposant : $2^5 \\times 5^2 = 800$."
         },
         {
           "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p01_q5",
-          "type": "mcq",
-          "prompt": "Quel est le PPCM de $-18$ et $20$ ?",
-          "options": [
-            "$-180$",
-            "$180$",
-            "$320$",
-            "$360$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le PPCM est toujours strictement positif : $\\text{PPCM}(-18 ; 20) = \\text{PPCM}(18 ; 20) = 180$."
+          "type": "true_false",
+          "prompt": "Le PPCM de $-18$ et $20$ est $180$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $18 = 2 \\times 3^2$ et $20 = 2^2 \\times 5$, donc $\\text{PPCM} = 2^2 \\times 3^2 \\times 5 = 180$ (un PPCM est toujours positif)."
         },
         {
           "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p01_q6",
@@ -349,16 +319,11 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
           "paragraphText": "• Le PGCD de $a$ et $b$ est le plus grand diviseur commun à $a$ et $b$.\n• Par exemple $\\text{PGCD}(18 ; 15) = 3$ : les diviseurs de $18$ sont $1, 2, 3, 6, 9, 18$ et ceux de $15$ sont $1, 3, 5, 15$ ; le plus grand commun est $3$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p02_q1",
-            "type": "mcq",
-            "prompt": "Quel est le PGCD de $18$ et $15$ ?",
-            "options": [
-              "$1$",
-              "$3$",
-              "$5$",
-              "$6$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les diviseurs communs à 18 et 15 sont 1 et 3 : le plus grand est 3."
+            "type": "fill_words",
+            "prompt": "Le PGCD de $18$ et $15$ est ___.",
+            "options": ["$3$","$1$","$5$","$6$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$18 = 2 \\times 3^2$ et $15 = 3 \\times 5$ : seul $3$ est commun."
           }
         },
         {
@@ -413,16 +378,11 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
           "konanTip": "Quand un exercice mélange deux nombres (368 au lieu de 360), refais le calcul toi-même : le PGCD de 2070 et 360 est 90, pas 46.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p02_q4",
-            "type": "mcq",
-            "prompt": "L'affirmation « PGCD(2070 ; 360) = 46 » est-elle vraie ?",
-            "options": [
-              "Vrai",
-              "Faux : PGCD(2070 ; 360) = 90",
-              "Faux : PGCD(2070 ; 360) = 46 est le PPCM",
-              "Faux : PGCD(2070 ; 360) = 180"
-            ],
+            "type": "true_false",
+            "prompt": "On a $\\text{PGCD}(2070 ; 360) = 46$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "L'algorithme d'Euclide donne : 2070 = 5×360 + 270, 360 = 1×270 + 90, 270 = 3×90 + 0. Le PGCD est 90. Le livre a écrit 368 au lieu de 360."
+            "explanation": "Faux : $2070 = 2 \\times 3^2 \\times 5 \\times 23$ et $360 = 2^3 \\times 3^2 \\times 5$, donc le PGCD vaut $90$."
           }
         },
         {
@@ -434,16 +394,11 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
           "paragraphText": "• Pour tout entier $k \\neq 0$ : $\\text{PGCD}(ka ; kb) = |k| \\times \\text{PGCD}(a ; b)$.\n• Exemple : $\\text{PGCD}(36 ; 30) = 6 \\times \\text{PGCD}(6 ; 5) = 6 \\times 1 = 6$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p02_q5",
-            "type": "mcq",
-            "prompt": "Quel est le PGCD de $132$ et $-96$ ?",
-            "options": [
-              "$6$",
-              "$12$",
-              "$24$",
-              "$48$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "$132 = 2^2 \\times 3 \\times 11$ et $96 = 2^5 \\times 3$ : le PGCD est $2^2 \\times 3 = 12$."
+            "type": "fill_words",
+            "prompt": "Le PGCD de $132$ et $-96$ est ___.",
+            "options": ["$12$","$6$","$24$","$48$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$132 = 2^2 \\times 3 \\times 11$ et $96 = 2^5 \\times 3$ : $\\text{PGCD} = 2^2 \\times 3 = 12$."
           }
         },
         {
@@ -503,16 +458,11 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p02_q1",
-          "type": "mcq",
-          "prompt": "Quel est le PGCD de $18$ et $15$ ?",
-          "options": [
-            "$1$",
-            "$3$",
-            "$5$",
-            "$6$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les diviseurs communs à 18 et 15 sont 1 et 3 : le plus grand est 3."
+          "type": "fill_words",
+          "prompt": "Le PGCD de $18$ et $15$ est ___.",
+          "options": ["$3$","$1$","$5$","$6$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$18 = 2 \\times 3^2$ et $15 = 3 \\times 5$ : seul $3$ est commun."
         },
         {
           "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p02_q2",
@@ -542,29 +492,19 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p02_q4",
-          "type": "mcq",
-          "prompt": "L'affirmation « PGCD(2070 ; 360) = 46 » est-elle vraie ?",
-          "options": [
-            "Vrai",
-            "Faux : PGCD(2070 ; 360) = 90",
-            "Faux : PGCD(2070 ; 360) = 46 est le PPCM",
-            "Faux : PGCD(2070 ; 360) = 180"
-          ],
+          "type": "true_false",
+          "prompt": "On a $\\text{PGCD}(2070 ; 360) = 46$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "L'algorithme d'Euclide donne : 2070 = 5×360 + 270, 360 = 1×270 + 90, 270 = 3×90 + 0. Le PGCD est 90. Le livre a écrit 368 au lieu de 360."
+          "explanation": "Faux : $2070 = 2 \\times 3^2 \\times 5 \\times 23$ et $360 = 2^3 \\times 3^2 \\times 5$, donc le PGCD vaut $90$."
         },
         {
           "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p02_q5",
-          "type": "mcq",
-          "prompt": "Quel est le PGCD de $132$ et $-96$ ?",
-          "options": [
-            "$6$",
-            "$12$",
-            "$24$",
-            "$48$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "$132 = 2^2 \\times 3 \\times 11$ et $96 = 2^5 \\times 3$ : le PGCD est $2^2 \\times 3 = 12$."
+          "type": "fill_words",
+          "prompt": "Le PGCD de $132$ et $-96$ est ___.",
+          "options": ["$12$","$6$","$24$","$48$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$132 = 2^2 \\times 3 \\times 11$ et $96 = 2^5 \\times 3$ : $\\text{PGCD} = 2^2 \\times 3 = 12$."
         },
         {
           "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p02_q6",
@@ -644,16 +584,11 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
           "paragraphText": "• Deux entiers $a$ et $b$ sont premiers entre eux si $\\text{PGCD}(a ; b) = 1$.\n• Exemple : $25$ et $7$ sont premiers entre eux. En revanche, $15$ et $-25$ ne le sont pas : leur PGCD est $5$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p03_q1",
-            "type": "mcq",
-            "prompt": "Quand deux entiers $a$ et $b$ sont-ils premiers entre eux ?",
-            "options": [
-              "Quand $\\text{PPCM}(a ; b) = 1$",
-              "Quand $\\text{PGCD}(a ; b) = 1$",
-              "Quand $a$ et $b$ sont premiers",
-              "Quand $a$ divise $b$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Deux entiers sont premiers entre eux si leur PGCD vaut 1."
+            "type": "true_false",
+            "prompt": "Deux entiers $a$ et $b$ sont premiers entre eux lorsque $\\text{PGCD}(a ; b) = 1$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : leur seul diviseur commun positif est $1$."
           }
         },
         {
@@ -707,16 +642,11 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
           "paragraphText": "• Si $a$ et $b$ sont premiers entre eux et strictement positifs, alors $\\text{PPCM}(a ; b) = ab$.\n• Exemple : $\\text{PPCM}(4 ; 3) = 12 = 4 \\times 3$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p03_q4",
-            "type": "mcq",
-            "prompt": "Si $a$ et $b$ sont premiers entre eux et strictement positifs, que vaut $\\text{PPCM}(a ; b)$ ?",
-            "options": [
-              "$1$",
-              "$a + b$",
-              "$ab$",
-              "$\\text{PGCD}(a ; b)$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Pour a et b premiers entre eux et strictement positifs, PPCM(a ; b) = ab."
+            "type": "fill_words",
+            "prompt": "Si $a$ et $b$ sont strictement positifs et premiers entre eux, $\\text{PPCM}(a ; b)$ vaut ___.",
+            "options": ["$ab$","$1$","$a + b$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\text{PPCM} \\times \\text{PGCD} = ab$ avec $\\text{PGCD} = 1$."
           }
         },
         {
@@ -728,16 +658,11 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
           "paragraphText": "• Piège : deux nombres premiers entre eux ne sont pas forcément premiers : $25$ et $7$ sont premiers entre eux, mais $25$ n'est pas premier.\n• À l'inverse, deux nombres premiers distincts sont toujours premiers entre eux, mais la réciproque est fausse.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p03_q5",
-            "type": "mcq",
-            "prompt": "Parmi ces couples, lequel est formé de deux nombres premiers entre eux ?",
-            "options": [
-              "$(15 ; -25)$",
-              "$(-12 ; -25)$",
-              "$(-12 ; 18)$",
-              "$(27 ; 32)$ et $(-12 ; -25)$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "PGCD(-12 ; -25) = 1 et PGCD(27 ; 32) = 1 : ces deux couples sont premiers entre eux. En revanche PGCD(15 ; -25) = 5 et PGCD(-12 ; 18) = 6."
+            "type": "fill_words",
+            "prompt": "Parmi $(15 ; -25)$, $(-12 ; 18)$ et $(27 ; 32)$, le couple d'entiers premiers entre eux est ___.",
+            "options": ["$(27 ; 32)$","$(15 ; -25)$","$(-12 ; 18)$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$27 = 3^3$ et $32 = 2^5$ n'ont aucun facteur commun ; $15$ et $-25$ ont $5$ en commun, $-12$ et $18$ ont $6$."
           }
         },
         {
@@ -797,16 +722,11 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p03_q1",
-          "type": "mcq",
-          "prompt": "Quand deux entiers $a$ et $b$ sont-ils premiers entre eux ?",
-          "options": [
-            "Quand $\\text{PPCM}(a ; b) = 1$",
-            "Quand $\\text{PGCD}(a ; b) = 1$",
-            "Quand $a$ et $b$ sont premiers",
-            "Quand $a$ divise $b$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Deux entiers sont premiers entre eux si leur PGCD vaut 1."
+          "type": "true_false",
+          "prompt": "Deux entiers $a$ et $b$ sont premiers entre eux lorsque $\\text{PGCD}(a ; b) = 1$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : leur seul diviseur commun positif est $1$."
         },
         {
           "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p03_q2",
@@ -836,29 +756,19 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p03_q4",
-          "type": "mcq",
-          "prompt": "Si $a$ et $b$ sont premiers entre eux et strictement positifs, que vaut $\\text{PPCM}(a ; b)$ ?",
-          "options": [
-            "$1$",
-            "$a + b$",
-            "$ab$",
-            "$\\text{PGCD}(a ; b)$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Pour a et b premiers entre eux et strictement positifs, PPCM(a ; b) = ab."
+          "type": "fill_words",
+          "prompt": "Si $a$ et $b$ sont strictement positifs et premiers entre eux, $\\text{PPCM}(a ; b)$ vaut ___.",
+          "options": ["$ab$","$1$","$a + b$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\text{PPCM} \\times \\text{PGCD} = ab$ avec $\\text{PGCD} = 1$."
         },
         {
           "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p03_q5",
-          "type": "mcq",
-          "prompt": "Parmi ces couples, lequel est formé de deux nombres premiers entre eux ?",
-          "options": [
-            "$(15 ; -25)$",
-            "$(-12 ; -25)$",
-            "$(-12 ; 18)$",
-            "$(27 ; 32)$ et $(-12 ; -25)$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "PGCD(-12 ; -25) = 1 et PGCD(27 ; 32) = 1 : ces deux couples sont premiers entre eux. En revanche PGCD(15 ; -25) = 5 et PGCD(-12 ; 18) = 6."
+          "type": "fill_words",
+          "prompt": "Parmi $(15 ; -25)$, $(-12 ; 18)$ et $(27 ; 32)$, le couple d'entiers premiers entre eux est ___.",
+          "options": ["$(27 ; 32)$","$(15 ; -25)$","$(-12 ; 18)$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$27 = 3^3$ et $32 = 2^5$ n'ont aucun facteur commun ; $15$ et $-25$ ont $5$ en commun, $-12$ et $18$ ont $6$."
         },
         {
           "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p03_q6",
@@ -959,16 +869,11 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
           "paragraphText": "• On connaît $\\text{PGCD}(18 ; 15) = 3$ : la relation donne $\\text{PPCM}(18 ; 15) = \\frac{18 \\times 15}{3} = \\frac{270}{3} = 90$.\n• On peut aussi le vérifier : $90$ est bien le plus petit multiple commun de $18$ et $15$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p04_q2",
-            "type": "mcq",
-            "prompt": "Quel est le PPCM de $18$ et $15$ ?",
-            "options": [
-              "$45$",
-              "$90$",
-              "$270$",
-              "$30$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "PPCM(18 ; 15) × PGCD(18 ; 15) = 270 et PGCD(18 ; 15) = 3, donc PPCM(18 ; 15) = 270/3 = 90."
+            "type": "fill_words",
+            "prompt": "Le PPCM de $18$ et $15$ est ___.",
+            "options": ["$90$","$45$","$270$","$30$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\text{PPCM} = \\frac{18 \\times 15}{\\text{PGCD}(18 ; 15)} = \\frac{270}{3} = 90$."
           }
         },
         {
@@ -980,16 +885,11 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
           "paragraphText": "• L'équation $ax + by = c$ admet des solutions entières si et seulement si $d = \\text{PGCD}(a ; b)$ divise $c$.\n• Si $d$ ne divise pas $c$, il n'y a aucune solution.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p04_q3",
-            "type": "mcq",
-            "prompt": "L'équation $4x - 6y = 1$ a-t-elle des solutions dans $\\mathbb{Z} \\times \\mathbb{Z}$ ?",
-            "options": [
-              "Oui, une infinité",
-              "Non, car PGCD(4 ; 6) = 2 ne divise pas 1",
-              "Oui, une seule",
-              "Non, car PGCD(4 ; 6) = 1"
-            ],
+            "type": "true_false",
+            "prompt": "L'équation $4x - 6y = 1$ a une infinité de solutions dans $\\mathbb{Z} \\times \\mathbb{Z}$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "PGCD(4 ; 6) = 2 ne divise pas 1 : l'équation 4x − 6y = 1 n'a aucune solution entière."
+            "explanation": "Faux : $\\text{PGCD}(4 ; 6) = 2$ ne divise pas $1$, donc elle n'a aucune solution."
           }
         },
         {
@@ -1043,16 +943,11 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
           "paragraphText": "• L'équation homogène $ax + by = 0$ admet toujours des solutions : ce sont les couples $(\\frac{b}{d}k ; -\\frac{a}{d}k)$ avec $k \\in \\mathbb{Z}$, où $d = \\text{PGCD}(a ; b)$.\n• Exemple : $3x - 5y = 0$ a pour solutions $\\{(5k ; 3k), k \\in \\mathbb{Z}\\}$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p04_q6",
-            "type": "mcq",
-            "prompt": "Quelles sont les solutions de $3x - 5y = 0$ dans $\\mathbb{Z} \\times \\mathbb{Z}$ ?",
-            "options": [
-              "$\\{(3k ; 5k), k \\in \\mathbb{Z}\\}$",
-              "$\\{(5k ; 3k), k \\in \\mathbb{Z}\\}$",
-              "$\\{(8k ; 3k), k \\in \\mathbb{Z}\\}$",
-              "$\\{(-15k ; 2k), k \\in \\mathbb{Z}\\}$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "3x = 5y : par Gauss, 3 divise y et 5 divise x, donc x = 5k et y = 3k. Les solutions sont (5k ; 3k)."
+            "type": "fill_words",
+            "prompt": "Dans $\\mathbb{Z} \\times \\mathbb{Z}$, les solutions de $3x - 5y = 0$ sont les couples ___, avec $k \\in \\mathbb{Z}$.",
+            "options": ["$(5k ; 3k)$","$(3k ; 5k)$","$(8k ; 3k)$","$(-15k ; 2k)$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$3x = 5y$ avec $3$ et $5$ premiers entre eux : $5$ divise $x$, donc $x = 5k$ et $y = 3k$."
           }
         },
         {
@@ -1104,29 +999,19 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p04_q2",
-          "type": "mcq",
-          "prompt": "Quel est le PPCM de $18$ et $15$ ?",
-          "options": [
-            "$45$",
-            "$90$",
-            "$270$",
-            "$30$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "PPCM(18 ; 15) × PGCD(18 ; 15) = 270 et PGCD(18 ; 15) = 3, donc PPCM(18 ; 15) = 270/3 = 90."
+          "type": "fill_words",
+          "prompt": "Le PPCM de $18$ et $15$ est ___.",
+          "options": ["$90$","$45$","$270$","$30$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\text{PPCM} = \\frac{18 \\times 15}{\\text{PGCD}(18 ; 15)} = \\frac{270}{3} = 90$."
         },
         {
           "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p04_q3",
-          "type": "mcq",
-          "prompt": "L'équation $4x - 6y = 1$ a-t-elle des solutions dans $\\mathbb{Z} \\times \\mathbb{Z}$ ?",
-          "options": [
-            "Oui, une infinité",
-            "Non, car PGCD(4 ; 6) = 2 ne divise pas 1",
-            "Oui, une seule",
-            "Non, car PGCD(4 ; 6) = 1"
-          ],
+          "type": "true_false",
+          "prompt": "L'équation $4x - 6y = 1$ a une infinité de solutions dans $\\mathbb{Z} \\times \\mathbb{Z}$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "PGCD(4 ; 6) = 2 ne divise pas 1 : l'équation 4x − 6y = 1 n'a aucune solution entière."
+          "explanation": "Faux : $\\text{PGCD}(4 ; 6) = 2$ ne divise pas $1$, donc elle n'a aucune solution."
         },
         {
           "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p04_q4",
@@ -1156,16 +1041,11 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p04_q6",
-          "type": "mcq",
-          "prompt": "Quelles sont les solutions de $3x - 5y = 0$ dans $\\mathbb{Z} \\times \\mathbb{Z}$ ?",
-          "options": [
-            "$\\{(3k ; 5k), k \\in \\mathbb{Z}\\}$",
-            "$\\{(5k ; 3k), k \\in \\mathbb{Z}\\}$",
-            "$\\{(8k ; 3k), k \\in \\mathbb{Z}\\}$",
-            "$\\{(-15k ; 2k), k \\in \\mathbb{Z}\\}$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "3x = 5y : par Gauss, 3 divise y et 5 divise x, donc x = 5k et y = 3k. Les solutions sont (5k ; 3k)."
+          "type": "fill_words",
+          "prompt": "Dans $\\mathbb{Z} \\times \\mathbb{Z}$, les solutions de $3x - 5y = 0$ sont les couples ___, avec $k \\in \\mathbb{Z}$.",
+          "options": ["$(5k ; 3k)$","$(3k ; 5k)$","$(8k ; 3k)$","$(-15k ; 2k)$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$3x = 5y$ avec $3$ et $5$ premiers entre eux : $5$ divise $x$, donc $x = 5k$ et $y = 3k$."
         },
         {
           "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p04_relier",
@@ -1248,16 +1128,11 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
           "paragraphText": "• Exemple de la leçon : $2x \\equiv 3 \\pmod 5$ donne $x \\equiv 4 \\pmod 5$.\n• Vérification : $2 \\times 4 = 8 \\equiv 3 \\pmod 5$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p05_q2",
-            "type": "mcq",
-            "prompt": "Quelles sont les solutions de $2x \\equiv 3 \\pmod 5$ ?",
-            "options": [
-              "$x \\equiv 3 \\pmod 5$",
-              "$x \\equiv 4 \\pmod 5$",
-              "$x \\equiv 1 \\pmod 5$",
-              "$x \\equiv 2 \\pmod 5$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'inverse de 2 modulo 5 est 3 : x ≡ 3×3 = 9 ≡ 4 (mod 5). Vérification : 2×4 = 8 ≡ 3 (mod 5)."
+            "type": "fill_words",
+            "prompt": "Les solutions de $2x \\equiv 3 \\pmod 5$ vérifient ___.",
+            "options": ["$x \\equiv 4 \\pmod 5$","$x \\equiv 3 \\pmod 5$","$x \\equiv 1 \\pmod 5$","$x \\equiv 2 \\pmod 5$"],
+            "correctAnswerIndex": 0,
+            "explanation": "On multiplie par $3$, inverse de $2$ modulo $5$ : $x \\equiv 9 \\equiv 4 \\pmod 5$."
           }
         },
         {
@@ -1269,16 +1144,11 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
           "paragraphText": "• Piège : $8x \\equiv 1 \\pmod 4$ n'a pas de solution car $\\text{PGCD}(8 ; 4) = 4$ ne divise pas $1$.\n• En effet, $8x$ est toujours un multiple de $4$, donc $8x \\equiv 0 \\pmod 4$ : il ne peut pas être congru à $1$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p05_q3",
-            "type": "mcq",
-            "prompt": "L'équation $8x \\equiv 1 \\pmod 4$ a-t-elle des solutions ?",
-            "options": [
-              "Oui : $x \\equiv 1 \\pmod 4$",
-              "Non : PGCD(8 ; 4) = 4 ne divise pas 1",
-              "Oui : $x \\equiv 0 \\pmod 4$",
-              "Non : PGCD(8 ; 4) = 1"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "PGCD(8 ; 4) = 4 ne divise pas 1 : l'équation n'a aucune solution. De plus, 8x est toujours multiple de 4."
+            "type": "true_false",
+            "prompt": "L'équation $8x \\equiv 1 \\pmod 4$ n'a aucune solution, car $\\text{PGCD}(8 ; 4) = 4$ ne divise pas $1$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $8x$ est toujours multiple de $4$, donc $8x \\equiv 0 \\pmod 4$."
           }
         },
         {
@@ -1290,16 +1160,11 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
           "paragraphText": "• Méthode : quand $a$ et $n$ sont premiers entre eux, on trouve l'inverse de $a$ modulo $n$ avec le théorème de Bézout : on cherche $u$ tel que $au + nv = 1$, alors $au \\equiv 1 \\pmod n$.\n• On multiplie ensuite l'équation par $u$ pour isoler $x$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p05_q4",
-            "type": "mcq",
-            "prompt": "Quel est l'inverse de $2$ modulo $5$ ?",
-            "options": [
-              "$2$",
-              "$3$",
-              "$4$",
-              "$1$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "$2 \\times 3 = 6 \\equiv 1 \\pmod 5$ : l'inverse de 2 modulo 5 est 3."
+            "type": "fill_words",
+            "prompt": "L'inverse de $2$ modulo $5$ est ___.",
+            "options": ["$3$","$2$","$4$","$1$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$2 \\times 3 = 6 \\equiv 1 \\pmod 5$."
           }
         },
         {
@@ -1393,42 +1258,27 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p05_q2",
-          "type": "mcq",
-          "prompt": "Quelles sont les solutions de $2x \\equiv 3 \\pmod 5$ ?",
-          "options": [
-            "$x \\equiv 3 \\pmod 5$",
-            "$x \\equiv 4 \\pmod 5$",
-            "$x \\equiv 1 \\pmod 5$",
-            "$x \\equiv 2 \\pmod 5$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'inverse de 2 modulo 5 est 3 : x ≡ 3×3 = 9 ≡ 4 (mod 5). Vérification : 2×4 = 8 ≡ 3 (mod 5)."
+          "type": "fill_words",
+          "prompt": "Les solutions de $2x \\equiv 3 \\pmod 5$ vérifient ___.",
+          "options": ["$x \\equiv 4 \\pmod 5$","$x \\equiv 3 \\pmod 5$","$x \\equiv 1 \\pmod 5$","$x \\equiv 2 \\pmod 5$"],
+          "correctAnswerIndex": 0,
+          "explanation": "On multiplie par $3$, inverse de $2$ modulo $5$ : $x \\equiv 9 \\equiv 4 \\pmod 5$."
         },
         {
           "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p05_q3",
-          "type": "mcq",
-          "prompt": "L'équation $8x \\equiv 1 \\pmod 4$ a-t-elle des solutions ?",
-          "options": [
-            "Oui : $x \\equiv 1 \\pmod 4$",
-            "Non : PGCD(8 ; 4) = 4 ne divise pas 1",
-            "Oui : $x \\equiv 0 \\pmod 4$",
-            "Non : PGCD(8 ; 4) = 1"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "PGCD(8 ; 4) = 4 ne divise pas 1 : l'équation n'a aucune solution. De plus, 8x est toujours multiple de 4."
+          "type": "true_false",
+          "prompt": "L'équation $8x \\equiv 1 \\pmod 4$ n'a aucune solution, car $\\text{PGCD}(8 ; 4) = 4$ ne divise pas $1$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $8x$ est toujours multiple de $4$, donc $8x \\equiv 0 \\pmod 4$."
         },
         {
           "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p05_q4",
-          "type": "mcq",
-          "prompt": "Quel est l'inverse de $2$ modulo $5$ ?",
-          "options": [
-            "$2$",
-            "$3$",
-            "$4$",
-            "$1$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "$2 \\times 3 = 6 \\equiv 1 \\pmod 5$ : l'inverse de 2 modulo 5 est 3."
+          "type": "fill_words",
+          "prompt": "L'inverse de $2$ modulo $5$ est ___.",
+          "options": ["$3$","$2$","$4$","$1$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$2 \\times 3 = 6 \\equiv 1 \\pmod 5$."
         },
         {
           "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p05_q5",
@@ -1521,16 +1371,11 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
           "paragraphText": "• On numérote les lettres : $A = 0$, $B = 1$, $\\ldots$, $Z = 25$.\n• Le codage est la fonction affine $f(x) \\equiv 29x + 13 \\pmod{26}$ : chaque lettre $x$ est remplacée par la lettre numéro $f(x)$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p06_q1",
-            "type": "mcq",
-            "prompt": "Pour coder un message, on numérote les lettres de l'alphabet : $A = 0$, $B = 1$, $\\ldots$, $Z = 25$. Quel numéro correspond à la lettre N ?",
-            "options": [
-              "$11$",
-              "$13$",
-              "$15$",
-              "$22$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "On numérote A = 0, B = 1, … : N est la 14e lettre, donc son numéro est 13."
+            "type": "fill_words",
+            "prompt": "Avec $A = 0$, $B = 1$, …, $Z = 25$, la lettre N a pour numéro ___.",
+            "options": ["$13$","$11$","$15$","$22$"],
+            "correctAnswerIndex": 0,
+            "explanation": "N est la $14^{e}$ lettre de l'alphabet ; on commence à $0$, donc N $= 13$."
           }
         },
         {
@@ -1542,16 +1387,11 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
           "paragraphText": "• Méthode : pour décoder, il faut l'inverse $u$ de $29$ modulo $26$, c'est-à-dire $u$ tel que $29u \\equiv 1 \\pmod{26}$.\n• L'algorithme d'Euclide donne $\\text{PGCD}(29 ; 26) = 1$ et $1 = 29 \\times 9 - 26 \\times 10$, donc $u = 9$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p06_q2",
-            "type": "mcq",
-            "prompt": "Quel est l'inverse de $29$ modulo $26$ ?",
-            "options": [
-              "$9$",
-              "$13$",
-              "$26$",
-              "$29$"
-            ],
+            "type": "fill_words",
+            "prompt": "L'inverse de $29$ modulo $26$ est ___.",
+            "options": ["$9$","$13$","$3$","$29$"],
             "correctAnswerIndex": 0,
-            "explanation": "29×9 = 261 = 10×26 + 1, donc 29×9 ≡ 1 [26] : l'inverse de 29 modulo 26 est 9."
+            "explanation": "$29 \\equiv 3 \\pmod{26}$ et $3 \\times 9 = 27 \\equiv 1 \\pmod{26}$."
           }
         },
         {
@@ -1585,16 +1425,11 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
           "konanTip": "Modulo 26, −13 et 13 sont congrus (leur différence vaut 26) : l'étape du PDF est donc juste, mais elle mérite d'être vérifiée.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p06_q4",
-            "type": "mcq",
-            "prompt": "Modulo $26$, les nombres $-13$ et $13$ sont-ils congrus ?",
-            "options": [
-              "Non, car ils sont opposés",
-              "Oui, car leur différence $13 - (-13) = 26$ est un multiple de 26",
-              "Non, car $13$ n'est pas multiple de $26$",
-              "Oui, car ils sont égaux"
-            ],
+            "type": "true_false",
+            "prompt": "Modulo $26$, les nombres $-13$ et $13$ ne sont pas congrus, car ils sont opposés.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "Deux nombres sont congrus modulo 26 si leur différence est un multiple de 26 : 13 − (−13) = 26, donc −13 ≡ 13 [26]."
+            "explanation": "Faux : $13 - (-13) = 26$ est un multiple de $26$, donc $-13 \\equiv 13 \\pmod{26}$."
           }
         },
         {
@@ -1675,29 +1510,19 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p06_q1",
-          "type": "mcq",
-          "prompt": "Pour coder un message, on numérote les lettres de l'alphabet : $A = 0$, $B = 1$, $\\ldots$, $Z = 25$. Quel numéro correspond à la lettre N ?",
-          "options": [
-            "$11$",
-            "$13$",
-            "$15$",
-            "$22$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "On numérote A = 0, B = 1, … : N est la 14e lettre, donc son numéro est 13."
+          "type": "fill_words",
+          "prompt": "Avec $A = 0$, $B = 1$, …, $Z = 25$, la lettre N a pour numéro ___.",
+          "options": ["$13$","$11$","$15$","$22$"],
+          "correctAnswerIndex": 0,
+          "explanation": "N est la $14^{e}$ lettre de l'alphabet ; on commence à $0$, donc N $= 13$."
         },
         {
           "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p06_q2",
-          "type": "mcq",
-          "prompt": "Quel est l'inverse de $29$ modulo $26$ ?",
-          "options": [
-            "$9$",
-            "$13$",
-            "$26$",
-            "$29$"
-          ],
+          "type": "fill_words",
+          "prompt": "L'inverse de $29$ modulo $26$ est ___.",
+          "options": ["$9$","$13$","$3$","$29$"],
           "correctAnswerIndex": 0,
-          "explanation": "29×9 = 261 = 10×26 + 1, donc 29×9 ≡ 1 [26] : l'inverse de 29 modulo 26 est 9."
+          "explanation": "$29 \\equiv 3 \\pmod{26}$ et $3 \\times 9 = 27 \\equiv 1 \\pmod{26}$."
         },
         {
           "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p06_q3",
@@ -1714,16 +1539,11 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p06_q4",
-          "type": "mcq",
-          "prompt": "Modulo $26$, les nombres $-13$ et $13$ sont-ils congrus ?",
-          "options": [
-            "Non, car ils sont opposés",
-            "Oui, car leur différence $13 - (-13) = 26$ est un multiple de 26",
-            "Non, car $13$ n'est pas multiple de $26$",
-            "Oui, car ils sont égaux"
-          ],
+          "type": "true_false",
+          "prompt": "Modulo $26$, les nombres $-13$ et $13$ ne sont pas congrus, car ils sont opposés.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "Deux nombres sont congrus modulo 26 si leur différence est un multiple de 26 : 13 − (−13) = 26, donc −13 ≡ 13 [26]."
+          "explanation": "Faux : $13 - (-13) = 26$ est un multiple de $26$, donc $-13 \\equiv 13 \\pmod{26}$."
         },
         {
           "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p06_q5",

@@ -95,16 +95,11 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "paragraphText": "• Pour tous réels $a$ et $b$ et tout rationnel $r$ : $e^a \\times e^b = e^{a+b}$ ; $e^{-b} = \\frac{1}{e^b}$ ; $\\frac{e^a}{e^b} = e^{a-b}$ ; $(e^a)^r = e^{a \\times r}$.\nL'exponentielle transforme les sommes en produits : c'est le miroir des propriétés du logarithme.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p01_q3",
-            "type": "mcq",
-            "prompt": "Que vaut $e^a \\times e^b$ ?",
-            "options": [
-              "$e^{a+b}$",
-              "$e^{a-b}$",
-              "$e^{ab}$",
-              "$e^a + e^b$"
-            ],
+            "type": "fill_words",
+            "prompt": "Pour tous réels $a$ et $b$, le produit $e^a \\times e^b$ est égal à ___.",
+            "options": ["$e^{a+b}$","$e^{ab}$","$e^{a-b}$","$e^a + e^b$"],
             "correctAnswerIndex": 0,
-            "explanation": "$e^a \\times e^b = e^{a+b}$ : l'exponentielle transforme les sommes en produits."
+            "explanation": "L'exponentielle transforme les sommes en produits."
           }
         },
         {
@@ -116,16 +111,11 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "paragraphText": "• $e^{x + \\ln 3} = e^x \\times e^{\\ln 3} = 3e^x$.\n• $\\frac{e^{2x}}{e^x} = e^{2x - x} = e^x$.\n• $\\ln(\\sqrt{e}) = \\ln(e^{\\frac{1}{2}}) = \\frac{1}{2}$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p01_q4",
-            "type": "mcq",
-            "prompt": "Que vaut $e^{x + \\ln 3}$ ?",
-            "options": [
-              "$3e^x$",
-              "$e^{3x}$",
-              "$e^x + 3$",
-              "$3 + e^x$"
-            ],
+            "type": "fill_words",
+            "prompt": "Comme $e^{\\ln 3} = 3$, l'expression $e^{x + \\ln 3}$ est égale à ___.",
+            "options": ["$3e^x$","$e^{3x}$","$e^x + 3$"],
             "correctAnswerIndex": 0,
-            "explanation": "$e^{x + \\ln 3} = e^x \\times e^{\\ln 3} = e^x \\times 3 = 3e^x$."
+            "explanation": "$e^{x + \\ln 3} = e^x \\times e^{\\ln 3} = 3e^x$."
           }
         },
         {
@@ -137,16 +127,11 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "paragraphText": "• La fonction exponentielle est strictement croissante sur $\\mathbb{R}$.\nPour tous réels $a$ et $b$ : $e^a < e^b \\iff a < b$ et $e^a = e^b \\iff a = b$.\nC'est la réciproque d'une fonction strictement croissante : elle conserve l'ordre.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p01_q5",
-            "type": "mcq",
-            "prompt": "Pour tous réels $a$ et $b$, à quoi équivaut $e^a < e^b$ ?",
-            "options": [
-              "$a < b$",
-              "$a > b$",
-              "$a = b$",
-              "$ab < 0$"
-            ],
+            "type": "true_false",
+            "prompt": "Pour tous réels $a$ et $b$, l'inégalité $e^a < e^b$ équivaut à $a < b$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "Comme $\\exp$ est strictement croissante, $e^a < e^b \\iff a < b$."
+            "explanation": "Vrai : la fonction exponentielle est strictement croissante sur $\\mathbb{R}$."
           }
         },
         {
@@ -232,42 +217,27 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p01_q3",
-          "type": "mcq",
-          "prompt": "Que vaut $e^a \\times e^b$ ?",
-          "options": [
-            "$e^{a+b}$",
-            "$e^{a-b}$",
-            "$e^{ab}$",
-            "$e^a + e^b$"
-          ],
+          "type": "fill_words",
+          "prompt": "Pour tous réels $a$ et $b$, le produit $e^a \\times e^b$ est égal à ___.",
+          "options": ["$e^{a+b}$","$e^{ab}$","$e^{a-b}$","$e^a + e^b$"],
           "correctAnswerIndex": 0,
-          "explanation": "$e^a \\times e^b = e^{a+b}$ : l'exponentielle transforme les sommes en produits."
+          "explanation": "L'exponentielle transforme les sommes en produits."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p01_q4",
-          "type": "mcq",
-          "prompt": "Que vaut $e^{x + \\ln 3}$ ?",
-          "options": [
-            "$3e^x$",
-            "$e^{3x}$",
-            "$e^x + 3$",
-            "$3 + e^x$"
-          ],
+          "type": "fill_words",
+          "prompt": "Comme $e^{\\ln 3} = 3$, l'expression $e^{x + \\ln 3}$ est égale à ___.",
+          "options": ["$3e^x$","$e^{3x}$","$e^x + 3$"],
           "correctAnswerIndex": 0,
-          "explanation": "$e^{x + \\ln 3} = e^x \\times e^{\\ln 3} = e^x \\times 3 = 3e^x$."
+          "explanation": "$e^{x + \\ln 3} = e^x \\times e^{\\ln 3} = 3e^x$."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p01_q5",
-          "type": "mcq",
-          "prompt": "Pour tous réels $a$ et $b$, à quoi équivaut $e^a < e^b$ ?",
-          "options": [
-            "$a < b$",
-            "$a > b$",
-            "$a = b$",
-            "$ab < 0$"
-          ],
+          "type": "true_false",
+          "prompt": "Pour tous réels $a$ et $b$, l'inégalité $e^a < e^b$ équivaut à $a < b$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Comme $\\exp$ est strictement croissante, $e^a < e^b \\iff a < b$."
+          "explanation": "Vrai : la fonction exponentielle est strictement croissante sur $\\mathbb{R}$."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p01_q6",
@@ -343,16 +313,11 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "paragraphText": "• Pour résoudre $e^{2x-1} = e^{x+5}$, on compare les exposants : $2x - 1 = x + 5$, donc $x = 6$.\nL'ensemble de validité est $\\mathbb{R}$ (l'exponentielle est définie partout) : $S_{\\mathbb{R}} = \\{6\\}$.\nDe même, $e^{3-x} = 1$ donne $3 - x = \\ln 1 = 0$, donc $x = 3$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p02_q1",
-            "type": "mcq",
-            "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $e^{2x-1} = e^{x+5}$ ?",
-            "options": [
-              "$\\{6\\}$",
-              "$\\{4\\}$",
-              "$\\{-6\\}$",
-              "$\\{5\\}$"
-            ],
+            "type": "fill_words",
+            "prompt": "L'équation $e^{2x-1} = e^{x+5}$ a pour unique solution $x$ = ___.",
+            "options": ["$6$","$4$","$-6$","$5$"],
             "correctAnswerIndex": 0,
-            "explanation": "$e^{2x-1} = e^{x+5} \\iff 2x - 1 = x + 5 \\iff x = 6$."
+            "explanation": "$e^a = e^b \\iff a = b$ : $2x - 1 = x + 5$, donc $x = 6$."
           }
         },
         {
@@ -364,16 +329,11 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "paragraphText": "• $e^{x-2} = 5$ équivaut à $e^{x-2} = e^{\\ln 5}$, donc à $x - 2 = \\ln 5$.\nDonc $x = 2 + \\ln 5$ et $S_{\\mathbb{R}} = \\{2 + \\ln 5\\}$.\nMéthode : on écrit le second membre sous la forme $e^{\\ln(\\ldots)}$ puis on compare les exposants.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p02_q2",
-            "type": "mcq",
-            "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $e^{x-2} = 5$ ?",
-            "options": [
-              "$\\{2 + \\ln 5\\}$",
-              "$\\{\\ln 5\\}$",
-              "$\\{2\\ln 5\\}$",
-              "$\\{5\\}$"
-            ],
+            "type": "fill_words",
+            "prompt": "L'équation $e^{x-2} = 5$ a pour solution $x$ = ___.",
+            "options": ["$2 + \\ln 5$","$\\ln 5$","$2\\ln 5$","$5$"],
             "correctAnswerIndex": 0,
-            "explanation": "$e^{x-2} = 5 = e^{\\ln 5} \\iff x - 2 = \\ln 5 \\iff x = 2 + \\ln 5$."
+            "explanation": "$x - 2 = \\ln 5$, donc $x = 2 + \\ln 5$."
           }
         },
         {
@@ -385,16 +345,11 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "paragraphText": "• Pour $e^{2x} + e^x - 6 = 0$, on pose $X = e^x$ (donc $X > 0$) : l'équation devient $X^2 + X - 6 = 0$.\nLes solutions sont $X = -3$ (impossible car $X > 0$) et $X = 2$.\n$X = 2 \\iff e^x = 2 \\iff x = \\ln 2$ : $S_{\\mathbb{R}} = \\{\\ln 2\\}$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p02_q3",
-            "type": "mcq",
-            "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $e^{2x} + e^x - 6 = 0$ ?",
-            "options": [
-              "$\\{\\ln 2\\}$",
-              "$\\{\\ln 2 ; \\ln 3\\}$",
-              "$\\{2\\}$",
-              "$\\{\\ln 6\\}$"
-            ],
-            "correctAnswerIndex": 0,
-            "explanation": "En posant $X = e^x$, on obtient $X^2 + X - 6 = 0$ : $X = 2$ (la solution $X = -3$ est rejetée car $X > 0$), donc $x = \\ln 2$."
+            "type": "true_false",
+            "prompt": "L'équation $e^{2x} + e^x - 6 = 0$ a deux solutions réelles : $\\ln 2$ et $\\ln 3$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : avec $X = e^x$, $X^2 + X - 6 = (X - 2)(X + 3)$ ; $X = -3$ est impossible, il reste seulement $x = \\ln 2$."
           }
         },
         {
@@ -496,42 +451,27 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p02_q1",
-          "type": "mcq",
-          "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $e^{2x-1} = e^{x+5}$ ?",
-          "options": [
-            "$\\{6\\}$",
-            "$\\{4\\}$",
-            "$\\{-6\\}$",
-            "$\\{5\\}$"
-          ],
+          "type": "fill_words",
+          "prompt": "L'équation $e^{2x-1} = e^{x+5}$ a pour unique solution $x$ = ___.",
+          "options": ["$6$","$4$","$-6$","$5$"],
           "correctAnswerIndex": 0,
-          "explanation": "$e^{2x-1} = e^{x+5} \\iff 2x - 1 = x + 5 \\iff x = 6$."
+          "explanation": "$e^a = e^b \\iff a = b$ : $2x - 1 = x + 5$, donc $x = 6$."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p02_q2",
-          "type": "mcq",
-          "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $e^{x-2} = 5$ ?",
-          "options": [
-            "$\\{2 + \\ln 5\\}$",
-            "$\\{\\ln 5\\}$",
-            "$\\{2\\ln 5\\}$",
-            "$\\{5\\}$"
-          ],
+          "type": "fill_words",
+          "prompt": "L'équation $e^{x-2} = 5$ a pour solution $x$ = ___.",
+          "options": ["$2 + \\ln 5$","$\\ln 5$","$2\\ln 5$","$5$"],
           "correctAnswerIndex": 0,
-          "explanation": "$e^{x-2} = 5 = e^{\\ln 5} \\iff x - 2 = \\ln 5 \\iff x = 2 + \\ln 5$."
+          "explanation": "$x - 2 = \\ln 5$, donc $x = 2 + \\ln 5$."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p02_q3",
-          "type": "mcq",
-          "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $e^{2x} + e^x - 6 = 0$ ?",
-          "options": [
-            "$\\{\\ln 2\\}$",
-            "$\\{\\ln 2 ; \\ln 3\\}$",
-            "$\\{2\\}$",
-            "$\\{\\ln 6\\}$"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "En posant $X = e^x$, on obtient $X^2 + X - 6 = 0$ : $X = 2$ (la solution $X = -3$ est rejetée car $X > 0$), donc $x = \\ln 2$."
+          "type": "true_false",
+          "prompt": "L'équation $e^{2x} + e^x - 6 = 0$ a deux solutions réelles : $\\ln 2$ et $\\ln 3$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : avec $X = e^x$, $X^2 + X - 6 = (X - 2)(X + 3)$ ; $X = -3$ est impossible, il reste seulement $x = \\ln 2$."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p02_q4",
@@ -679,16 +619,11 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "paragraphText": "• $\\lim_{x \\to -\\infty} (x + 1)e^x = \\lim_{x \\to -\\infty} (xe^x + e^x) = 0$ car $\\lim_{x \\to -\\infty} xe^x = 0$ et $\\lim_{x \\to -\\infty} e^x = 0$.\nC'est une forme indéterminée $\\infty \\times 0$ levée par la limite de référence $\\lim_{x \\to -\\infty} xe^x = 0$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p03_q3",
-            "type": "mcq",
-            "prompt": "Que vaut $\\lim_{x \\to -\\infty} (x + 1)e^x$ ?",
-            "options": [
-              "$0$",
-              "$-\\infty$",
-              "$+\\infty$",
-              "$1$"
-            ],
+            "type": "fill_words",
+            "prompt": "La limite de $(x + 1)e^x$ quand $x$ tend vers $-\\infty$ vaut ___.",
+            "options": ["$0$","$-\\infty$","$+\\infty$","$1$"],
             "correctAnswerIndex": 0,
-            "explanation": "$(x + 1)e^x = xe^x + e^x$ : les deux termes tendent vers $0$ en $-\\infty$."
+            "explanation": "$xe^x \\to 0$ et $e^x \\to 0$ en $-\\infty$ : l'exponentielle l'emporte."
           }
         },
         {
@@ -721,16 +656,11 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "paragraphText": "• Soit $f(x) = (x - 2)e^x$ sur $\\mathbb{R}$. $\\lim_{x \\to +\\infty} f(x) = +\\infty$ et $\\lim_{x \\to -\\infty} f(x) = 0$ (car $xe^x \\to 0$ et $e^x \\to 0$).\n$f'(x) = e^x + (x - 2)e^x = (x - 1)e^x$ : $f'(x) < 0$ sur $]-\\infty ; 1[$ et $f'(x) > 0$ sur $]1 ; +\\infty[$.\nDonc $f$ est strictement décroissante sur $]-\\infty ; 1]$ et strictement croissante sur $[1 ; +\\infty[$, avec un minimum $f(1) = -e$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p03_q5",
-            "type": "mcq",
-            "prompt": "Pour $f(x) = (x - 2)e^x$, que vaut $f'(x)$ ?",
-            "options": [
-              "$(x - 1)e^x$",
-              "$(x - 2)e^x$",
-              "$(x - 3)e^x$",
-              "$xe^x$"
-            ],
+            "type": "fill_words",
+            "prompt": "Pour $f(x) = (x - 2)e^x$, la dérivée $f'(x)$ vaut ___.",
+            "options": ["$(x - 1)e^x$","$(x - 2)e^x$","$(x - 3)e^x$","$xe^x$"],
             "correctAnswerIndex": 0,
-            "explanation": "$f'(x) = e^x + (x - 2)e^x = (x - 1)e^x$."
+            "explanation": "$f'(x) = 1 \\times e^x + (x - 2)e^x = (x - 1)e^x$."
           }
         },
         {
@@ -742,16 +672,11 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "paragraphText": "• $f'(x) = (x - 1)e^x$ s'annule en $x = 1$ : $f'(x) < 0$ sur $]-\\infty ; 1[$ et $f'(x) > 0$ sur $]1 ; +\\infty[$.\nDonc $f$ est strictement décroissante sur $]-\\infty ; 1]$ puis strictement croissante sur $[1 ; +\\infty[$.\nLe minimum de $f$ est $f(1) = (1 - 2)e^1 = -e$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p03_q6",
-            "type": "mcq",
-            "prompt": "Quel est le minimum de $f(x) = (x - 2)e^x$ sur $\\mathbb{R}$ ?",
-            "options": [
-              "$-e$, atteint en $x = 1$",
-              "$-1$, atteint en $x = 0$",
-              "$0$, atteint en $x = 2$",
-              "$e$, atteint en $x = 1$"
-            ],
+            "type": "true_false",
+            "prompt": "La fonction $f(x) = (x - 2)e^x$ admet sur $\\mathbb{R}$ un minimum égal à $-e$, atteint en $x = 1$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "$f'(x) = (x - 1)e^x$ s'annule en $1$ en changeant de signe de $-$ vers $+$ : le minimum est $f(1) = -e$."
+            "explanation": "Vrai : $f'(x) = (x - 1)e^x$ change de signe en $1$ (négatif puis positif) et $f(1) = -e$."
           }
         },
         {
@@ -816,16 +741,11 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p03_q3",
-          "type": "mcq",
-          "prompt": "Que vaut $\\lim_{x \\to -\\infty} (x + 1)e^x$ ?",
-          "options": [
-            "$0$",
-            "$-\\infty$",
-            "$+\\infty$",
-            "$1$"
-          ],
+          "type": "fill_words",
+          "prompt": "La limite de $(x + 1)e^x$ quand $x$ tend vers $-\\infty$ vaut ___.",
+          "options": ["$0$","$-\\infty$","$+\\infty$","$1$"],
           "correctAnswerIndex": 0,
-          "explanation": "$(x + 1)e^x = xe^x + e^x$ : les deux termes tendent vers $0$ en $-\\infty$."
+          "explanation": "$xe^x \\to 0$ et $e^x \\to 0$ en $-\\infty$ : l'exponentielle l'emporte."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p03_q4",
@@ -842,29 +762,19 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p03_q5",
-          "type": "mcq",
-          "prompt": "Pour $f(x) = (x - 2)e^x$, que vaut $f'(x)$ ?",
-          "options": [
-            "$(x - 1)e^x$",
-            "$(x - 2)e^x$",
-            "$(x - 3)e^x$",
-            "$xe^x$"
-          ],
+          "type": "fill_words",
+          "prompt": "Pour $f(x) = (x - 2)e^x$, la dérivée $f'(x)$ vaut ___.",
+          "options": ["$(x - 1)e^x$","$(x - 2)e^x$","$(x - 3)e^x$","$xe^x$"],
           "correctAnswerIndex": 0,
-          "explanation": "$f'(x) = e^x + (x - 2)e^x = (x - 1)e^x$."
+          "explanation": "$f'(x) = 1 \\times e^x + (x - 2)e^x = (x - 1)e^x$."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p03_q6",
-          "type": "mcq",
-          "prompt": "Quel est le minimum de $f(x) = (x - 2)e^x$ sur $\\mathbb{R}$ ?",
-          "options": [
-            "$-e$, atteint en $x = 1$",
-            "$-1$, atteint en $x = 0$",
-            "$0$, atteint en $x = 2$",
-            "$e$, atteint en $x = 1$"
-          ],
+          "type": "true_false",
+          "prompt": "La fonction $f(x) = (x - 2)e^x$ admet sur $\\mathbb{R}$ un minimum égal à $-e$, atteint en $x = 1$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "$f'(x) = (x - 1)e^x$ s'annule en $1$ en changeant de signe de $-$ vers $+$ : le minimum est $f(1) = -e$."
+          "explanation": "Vrai : $f'(x) = (x - 1)e^x$ change de signe en $1$ (négatif puis positif) et $f(1) = -e$."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p03_relier",
@@ -951,16 +861,11 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "paragraphText": "• Pour $f(x) = e^{2\\cos x}$ : on pose $u(x) = 2\\cos x$, donc $u'(x) = -2\\sin x$.\nPar la formule, $f'(x) = (-2\\sin x)e^{2\\cos x}$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p04_q2",
-            "type": "mcq",
-            "prompt": "Que vaut la dérivée de $f(x) = e^{2\\cos x}$ sur $\\mathbb{R}$ ?",
-            "options": [
-              "$(-2\\sin x)e^{2\\cos x}$",
-              "$(2\\sin x)e^{2\\cos x}$",
-              "$(-2\\cos x)e^{2\\cos x}$",
-              "$e^{2\\cos x}$"
-            ],
+            "type": "fill_words",
+            "prompt": "Sur $\\mathbb{R}$, la dérivée de $f(x) = e^{2\\cos x}$ est $f'(x)$ = ___.",
+            "options": ["$(-2\\sin x)e^{2\\cos x}$","$(2\\sin x)e^{2\\cos x}$","$(-2\\cos x)e^{2\\cos x}$","$e^{2\\cos x}$"],
             "correctAnswerIndex": 0,
-            "explanation": "Avec $u(x) = 2\\cos x$, $u'(x) = -2\\sin x$ : $f'(x) = u'e^u = (-2\\sin x)e^{2\\cos x}$."
+            "explanation": "$(e^u)' = u'e^u$ avec $u = 2\\cos x$ et $u' = -2\\sin x$."
           }
         },
         {
@@ -972,16 +877,11 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "paragraphText": "• Pour $g(x) = e^{x^3 - 4x - 1}$ : on pose $u(x) = x^3 - 4x - 1$, donc $u'(x) = 3x^2 - 4$.\nPar la formule, $g'(x) = (3x^2 - 4)e^{x^3 - 4x - 1}$.\nAttention : la dérivée de $x^3$ est $3x^2$ (et non $-3x^2$) : le signe est positif.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p04_q3",
-            "type": "mcq",
-            "prompt": "Que vaut la dérivée de $g(x) = e^{x^3 - 4x - 1}$ sur $\\mathbb{R}$ ?",
-            "options": [
-              "$(3x^2 - 4)e^{x^3 - 4x - 1}$",
-              "$(-3x^2 - 4)e^{x^3 - 4x - 1}$",
-              "$(3x^2 + 4)e^{x^3 - 4x - 1}$",
-              "$e^{x^3 - 4x - 1}$"
-            ],
+            "type": "fill_words",
+            "prompt": "Sur $\\mathbb{R}$, la dérivée de $g(x) = e^{x^3 - 4x - 1}$ est $g'(x)$ = ___.",
+            "options": ["$(3x^2 - 4)e^{x^3 - 4x - 1}$","$(3x^2 + 4)e^{x^3 - 4x - 1}$","$e^{x^3 - 4x - 1}$"],
             "correctAnswerIndex": 0,
-            "explanation": "Avec $u(x) = x^3 - 4x - 1$, $u'(x) = 3x^2 - 4$ : $g'(x) = (3x^2 - 4)e^{x^3 - 4x - 1}$."
+            "explanation": "$(e^u)' = u'e^u$ avec $u' = 3x^2 - 4$."
           }
         },
         {
@@ -1014,16 +914,11 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "paragraphText": "• Pour $f(x) = xe^{x^2}$ sur $\\mathbb{R}$ : on pose $u(x) = x^2$, donc $u'(x) = 2x$ et $f(x) = \\frac{1}{2}u'(x)e^{u(x)}$.\nLes primitives de $f$ sont $F(x) = \\frac{1}{2}e^{x^2} + \\alpha$, où $\\alpha \\in \\mathbb{R}$.\nDe même, les primitives de $f(x) = e^x$ sont $F(x) = e^x + \\alpha$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p04_q5",
-            "type": "mcq",
-            "prompt": "Quelles sont les primitives sur $\\mathbb{R}$ de $f(x) = xe^{x^2}$ ?",
-            "options": [
-              "$F(x) = \\frac{1}{2}e^{x^2} + \\alpha$, où $\\alpha \\in \\mathbb{R}$",
-              "$F(x) = e^{x^2} + \\alpha$, où $\\alpha \\in \\mathbb{R}$",
-              "$F(x) = 2e^{x^2} + \\alpha$, où $\\alpha \\in \\mathbb{R}$",
-              "$F(x) = xe^{x^2} + \\alpha$, où $\\alpha \\in \\mathbb{R}$"
-            ],
-            "correctAnswerIndex": 0,
-            "explanation": "Avec $u(x) = x^2$, $u'(x) = 2x$ : $f = \\frac{1}{2}u'e^u$, une primitive est $\\frac{1}{2}e^{x^2}$."
+            "type": "true_false",
+            "prompt": "Les primitives sur $\\mathbb{R}$ de $f(x) = xe^{x^2}$ sont les fonctions $F(x) = e^{x^2} + \\alpha$, $\\alpha \\in \\mathbb{R}$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : $(e^{x^2})' = 2xe^{x^2}$ ; il faut $F(x) = \\frac{1}{2}e^{x^2} + \\alpha$."
           }
         },
         {
@@ -1096,29 +991,19 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p04_q2",
-          "type": "mcq",
-          "prompt": "Que vaut la dérivée de $f(x) = e^{2\\cos x}$ sur $\\mathbb{R}$ ?",
-          "options": [
-            "$(-2\\sin x)e^{2\\cos x}$",
-            "$(2\\sin x)e^{2\\cos x}$",
-            "$(-2\\cos x)e^{2\\cos x}$",
-            "$e^{2\\cos x}$"
-          ],
+          "type": "fill_words",
+          "prompt": "Sur $\\mathbb{R}$, la dérivée de $f(x) = e^{2\\cos x}$ est $f'(x)$ = ___.",
+          "options": ["$(-2\\sin x)e^{2\\cos x}$","$(2\\sin x)e^{2\\cos x}$","$(-2\\cos x)e^{2\\cos x}$","$e^{2\\cos x}$"],
           "correctAnswerIndex": 0,
-          "explanation": "Avec $u(x) = 2\\cos x$, $u'(x) = -2\\sin x$ : $f'(x) = u'e^u = (-2\\sin x)e^{2\\cos x}$."
+          "explanation": "$(e^u)' = u'e^u$ avec $u = 2\\cos x$ et $u' = -2\\sin x$."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p04_q3",
-          "type": "mcq",
-          "prompt": "Que vaut la dérivée de $g(x) = e^{x^3 - 4x - 1}$ sur $\\mathbb{R}$ ?",
-          "options": [
-            "$(3x^2 - 4)e^{x^3 - 4x - 1}$",
-            "$(-3x^2 - 4)e^{x^3 - 4x - 1}$",
-            "$(3x^2 + 4)e^{x^3 - 4x - 1}$",
-            "$e^{x^3 - 4x - 1}$"
-          ],
+          "type": "fill_words",
+          "prompt": "Sur $\\mathbb{R}$, la dérivée de $g(x) = e^{x^3 - 4x - 1}$ est $g'(x)$ = ___.",
+          "options": ["$(3x^2 - 4)e^{x^3 - 4x - 1}$","$(3x^2 + 4)e^{x^3 - 4x - 1}$","$e^{x^3 - 4x - 1}$"],
           "correctAnswerIndex": 0,
-          "explanation": "Avec $u(x) = x^3 - 4x - 1$, $u'(x) = 3x^2 - 4$ : $g'(x) = (3x^2 - 4)e^{x^3 - 4x - 1}$."
+          "explanation": "$(e^u)' = u'e^u$ avec $u' = 3x^2 - 4$."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p04_q4",
@@ -1135,16 +1020,11 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p04_q5",
-          "type": "mcq",
-          "prompt": "Quelles sont les primitives sur $\\mathbb{R}$ de $f(x) = xe^{x^2}$ ?",
-          "options": [
-            "$F(x) = \\frac{1}{2}e^{x^2} + \\alpha$, où $\\alpha \\in \\mathbb{R}$",
-            "$F(x) = e^{x^2} + \\alpha$, où $\\alpha \\in \\mathbb{R}$",
-            "$F(x) = 2e^{x^2} + \\alpha$, où $\\alpha \\in \\mathbb{R}$",
-            "$F(x) = xe^{x^2} + \\alpha$, où $\\alpha \\in \\mathbb{R}$"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "Avec $u(x) = x^2$, $u'(x) = 2x$ : $f = \\frac{1}{2}u'e^u$, une primitive est $\\frac{1}{2}e^{x^2}$."
+          "type": "true_false",
+          "prompt": "Les primitives sur $\\mathbb{R}$ de $f(x) = xe^{x^2}$ sont les fonctions $F(x) = e^{x^2} + \\alpha$, $\\alpha \\in \\mathbb{R}$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : $(e^{x^2})' = 2xe^{x^2}$ ; il faut $F(x) = \\frac{1}{2}e^{x^2} + \\alpha$."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p04_q6",
@@ -1224,16 +1104,11 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "paragraphText": "• Soit $a > 0$. On appelle fonction exponentielle de base $a$ la fonction $x \\mapsto a^x$ définie sur $\\mathbb{R}$ par $a^x = e^{x\\ln a}$.\nExemples : $5^x = e^{x\\ln 5}$ et $12^x = e^{x\\ln 12}$.\nPour tout réel $x$, $a^x > 0$ ; la fonction de base $1$ est constante égale à $1$ ; celle de base $e$ est l'exponentielle népérienne.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p05_q1",
-            "type": "mcq",
-            "prompt": "Comment s'écrit $5^x$ à l'aide de l'exponentielle népérienne ?",
-            "options": [
-              "$5^x = e^{x\\ln 5}$",
-              "$5^x = e^{5\\ln x}$",
-              "$5^x = \\ln(5x)$",
-              "$5^x = e^{\\ln 5}$"
-            ],
+            "type": "fill_words",
+            "prompt": "À l'aide de l'exponentielle népérienne, le nombre $5^x$ s'écrit ___.",
+            "options": ["$e^{x\\ln 5}$","$e^{5\\ln x}$","$\\ln(5x)$","$e^{\\ln 5}$"],
             "correctAnswerIndex": 0,
-            "explanation": "Par définition, $a^x = e^{x\\ln a}$ : $5^x = e^{x\\ln 5}$."
+            "explanation": "Pour $a > 0$, $a^x = e^{x\\ln a}$."
           }
         },
         {
@@ -1266,16 +1141,11 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "paragraphText": "• $2^{x-9} = 8^{3x+1} \\iff 2^{x-9} = 2^{3(3x+1)} \\iff x - 9 = 3(3x + 1)$.\nOn résout : $x - 9 = 9x + 3$, donc $-8x = 12$ et $x = -\\frac{3}{2}$.\nDonc $S_{\\mathbb{R}} = \\{-\\frac{3}{2}\\}$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p05_q3",
-            "type": "mcq",
-            "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $2^{x-9} = 8^{3x+1}$ ?",
-            "options": [
-              "$\\{-\\frac{3}{2}\\}$",
-              "$\\{\\frac{3}{2}\\}$",
-              "$\\{-3\\}$",
-              "$\\{3\\}$"
-            ],
+            "type": "fill_words",
+            "prompt": "L'équation $2^{x-9} = 8^{3x+1}$ a pour solution $x$ = ___.",
+            "options": ["$-\\frac{3}{2}$","$\\frac{3}{2}$","$-3$","$3$"],
             "correctAnswerIndex": 0,
-            "explanation": "$8^{3x+1} = 2^{3(3x+1)}$ : $x - 9 = 9x + 3$ donne $x = -\\frac{3}{2}$."
+            "explanation": "$8^{3x+1} = 2^{9x+3}$, donc $x - 9 = 9x + 3$ et $x = -\\frac{12}{8} = -\\frac{3}{2}$."
           }
         },
         {
@@ -1329,16 +1199,11 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "paragraphText": "• Pour $\\alpha > 0$ : $\\lim_{x \\to +\\infty} \\frac{\\ln x}{x^\\alpha} = 0$ ; $\\lim_{x \\to 0^+} x^\\alpha\\ln x = 0$ ; $\\lim_{x \\to +\\infty} \\frac{e^x}{x^\\alpha} = +\\infty$ ; $\\lim_{x \\to +\\infty} x^\\alpha e^{-x} = 0$.\nExemples : $\\lim_{x \\to +\\infty} \\frac{\\ln x}{x^5} = 0$ ; $\\lim_{x \\to 0^+} x^2\\ln x = 0$ ; $\\lim_{x \\to +\\infty} \\frac{e^x}{x^3} = +\\infty$ ; $\\lim_{x \\to +\\infty} x^8 e^{-x} = 0$.\nL'exponentielle l'emporte sur toute puissance, qui l'emporte sur le logarithme.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p05_q6",
-            "type": "mcq",
-            "prompt": "Que vaut $\\lim_{x \\to +\\infty} \\frac{e^x}{x^3}$ ?",
-            "options": [
-              "$0$",
-              "$1$",
-              "$+\\infty$",
-              "$e$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "L'exponentielle croît plus vite que toute puissance : $\\lim_{x \\to +\\infty} \\frac{e^x}{x^3} = +\\infty$."
+            "type": "true_false",
+            "prompt": "On a $\\lim_{x \\to +\\infty} \\frac{e^x}{x^3} = +\\infty$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : en $+\\infty$, l'exponentielle l'emporte sur toute puissance de $x$."
           }
         },
         {
@@ -1377,16 +1242,11 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p05_q1",
-          "type": "mcq",
-          "prompt": "Comment s'écrit $5^x$ à l'aide de l'exponentielle népérienne ?",
-          "options": [
-            "$5^x = e^{x\\ln 5}$",
-            "$5^x = e^{5\\ln x}$",
-            "$5^x = \\ln(5x)$",
-            "$5^x = e^{\\ln 5}$"
-          ],
+          "type": "fill_words",
+          "prompt": "À l'aide de l'exponentielle népérienne, le nombre $5^x$ s'écrit ___.",
+          "options": ["$e^{x\\ln 5}$","$e^{5\\ln x}$","$\\ln(5x)$","$e^{\\ln 5}$"],
           "correctAnswerIndex": 0,
-          "explanation": "Par définition, $a^x = e^{x\\ln a}$ : $5^x = e^{x\\ln 5}$."
+          "explanation": "Pour $a > 0$, $a^x = e^{x\\ln a}$."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p05_q2",
@@ -1403,16 +1263,11 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p05_q3",
-          "type": "mcq",
-          "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $2^{x-9} = 8^{3x+1}$ ?",
-          "options": [
-            "$\\{-\\frac{3}{2}\\}$",
-            "$\\{\\frac{3}{2}\\}$",
-            "$\\{-3\\}$",
-            "$\\{3\\}$"
-          ],
+          "type": "fill_words",
+          "prompt": "L'équation $2^{x-9} = 8^{3x+1}$ a pour solution $x$ = ___.",
+          "options": ["$-\\frac{3}{2}$","$\\frac{3}{2}$","$-3$","$3$"],
           "correctAnswerIndex": 0,
-          "explanation": "$8^{3x+1} = 2^{3(3x+1)}$ : $x - 9 = 9x + 3$ donne $x = -\\frac{3}{2}$."
+          "explanation": "$8^{3x+1} = 2^{9x+3}$, donc $x - 9 = 9x + 3$ et $x = -\\frac{12}{8} = -\\frac{3}{2}$."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p05_q4",
@@ -1442,16 +1297,11 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p05_q6",
-          "type": "mcq",
-          "prompt": "Que vaut $\\lim_{x \\to +\\infty} \\frac{e^x}{x^3}$ ?",
-          "options": [
-            "$0$",
-            "$1$",
-            "$+\\infty$",
-            "$e$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "L'exponentielle croît plus vite que toute puissance : $\\lim_{x \\to +\\infty} \\frac{e^x}{x^3} = +\\infty$."
+          "type": "true_false",
+          "prompt": "On a $\\lim_{x \\to +\\infty} \\frac{e^x}{x^3} = +\\infty$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : en $+\\infty$, l'exponentielle l'emporte sur toute puissance de $x$."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p05_relier",
@@ -1508,16 +1358,11 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "paragraphText": "• La masse de médicament encore présente dans le sang $t$ heures après la prise est $M(t) = 50e^{-0{,}75t}$ (en mg).\nLa prochaine prise se fera quand le taux est en dessous de $20\\%$ de la dose initiale, soit $M(t) < 10$.\n$50e^{-0{,}75t} < 10$ donne $e^{-0{,}75t} < 0{,}2$, soit $-0{,}75t < \\ln(0{,}2)$ et $t > \\frac{\\ln(0{,}2)}{-0{,}75} \\approx 2{,}15$ heures.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p06_q1",
-            "type": "mcq",
-            "prompt": "Avec $M(t) = 50e^{-0{,}75t}$, au bout de combien d'heures la masse de médicament passe-t-elle en dessous de $10$ mg ?",
-            "options": [
-              "Environ $2{,}15$ heures",
-              "Environ $0{,}75$ heure",
-              "Environ $20$ heures",
-              "Environ $1$ heure"
-            ],
+            "type": "fill_words",
+            "prompt": "Avec $M(t) = 50e^{-0{,}75t}$, la masse de médicament passe sous $10$ mg au bout d'environ ___ heures.",
+            "options": ["$2{,}15$","$0{,}75$","$20$","$1$"],
             "correctAnswerIndex": 0,
-            "explanation": "$50e^{-0{,}75t} < 10$ donne $t > \\frac{\\ln(0{,}2)}{-0{,}75} \\approx 2{,}15$ heures."
+            "explanation": "$e^{-0{,}75t} < 0{,}2$ donne $t > \\frac{\\ln 5}{0{,}75} \\approx 2{,}15$."
           }
         },
         {
@@ -1529,16 +1374,11 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "paragraphText": "• La proportion de la population au courant des offres après $t$ jours est $P(t) = 1 - e^{-0{,}21t}$.\nOn veut $P(t) \\geq 0{,}9$ : $e^{-0{,}21t} \\leq 0{,}1$, soit $t \\geq \\frac{\\ln(0{,}1)}{-0{,}21} \\approx 10{,}96$.\nIl faut donc $11$ jours de publicité.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p06_q2",
-            "type": "mcq",
-            "prompt": "Combien de jours de publicité faut-il pour que $90\\%$ de la population soit au courant, avec $P(t) = 1 - e^{-0{,}21t}$ ?",
-            "options": [
-              "$7$ jours",
-              "$11$ jours",
-              "$21$ jours",
-              "$90$ jours"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "$P(t) \\geq 0{,}9$ donne $t \\geq \\frac{\\ln(0{,}1)}{-0{,}21} \\approx 10{,}96$ : il faut $11$ jours."
+            "type": "fill_words",
+            "prompt": "Avec $P(t) = 1 - e^{-0{,}21t}$, pour que $90\\%$ de la population soit au courant, il faut ___ jours de publicité.",
+            "options": ["$11$","$7$","$21$","$90$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$e^{-0{,}21t} \\leq 0{,}1$ donne $t \\geq \\frac{\\ln 10}{0{,}21} \\approx 10{,}96$, soit $11$ jours."
           }
         },
         {
@@ -1550,16 +1390,11 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "paragraphText": "• Un camarade affirme que la publicité n'excédera pas une semaine ($7$ jours).\nOr il faut $11$ jours pour atteindre $90\\%$ de la population : $11 > 7$, donc l'affirmation est fausse.\nC'est l'intérêt de la modélisation : trancher une affirmation par le calcul.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p06_q3",
-            "type": "mcq",
-            "prompt": "L'affirmation « la publicité n'excédera pas une semaine » est-elle vraie ?",
-            "options": [
-              "Oui, car $7$ jours suffisent",
-              "Non, car il faut $11$ jours",
-              "Oui, car $P(7) \\geq 0{,}9$",
-              "Non, car il faut $21$ jours"
-            ],
+            "type": "true_false",
+            "prompt": "Avec $P(t) = 1 - e^{-0{,}21t}$, une semaine de publicité suffit pour que $90\\%$ de la population soit au courant.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "Il faut $11$ jours pour atteindre $90\\%$ de la population : $11 > 7$, l'affirmation est fausse."
+            "explanation": "Faux : $P(7) = 1 - e^{-1{,}47} \\approx 0{,}77$ ; il faut $11$ jours."
           }
         },
         {
@@ -1661,42 +1496,27 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p06_q1",
-          "type": "mcq",
-          "prompt": "Avec $M(t) = 50e^{-0{,}75t}$, au bout de combien d'heures la masse de médicament passe-t-elle en dessous de $10$ mg ?",
-          "options": [
-            "Environ $2{,}15$ heures",
-            "Environ $0{,}75$ heure",
-            "Environ $20$ heures",
-            "Environ $1$ heure"
-          ],
+          "type": "fill_words",
+          "prompt": "Avec $M(t) = 50e^{-0{,}75t}$, la masse de médicament passe sous $10$ mg au bout d'environ ___ heures.",
+          "options": ["$2{,}15$","$0{,}75$","$20$","$1$"],
           "correctAnswerIndex": 0,
-          "explanation": "$50e^{-0{,}75t} < 10$ donne $t > \\frac{\\ln(0{,}2)}{-0{,}75} \\approx 2{,}15$ heures."
+          "explanation": "$e^{-0{,}75t} < 0{,}2$ donne $t > \\frac{\\ln 5}{0{,}75} \\approx 2{,}15$."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p06_q2",
-          "type": "mcq",
-          "prompt": "Combien de jours de publicité faut-il pour que $90\\%$ de la population soit au courant, avec $P(t) = 1 - e^{-0{,}21t}$ ?",
-          "options": [
-            "$7$ jours",
-            "$11$ jours",
-            "$21$ jours",
-            "$90$ jours"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "$P(t) \\geq 0{,}9$ donne $t \\geq \\frac{\\ln(0{,}1)}{-0{,}21} \\approx 10{,}96$ : il faut $11$ jours."
+          "type": "fill_words",
+          "prompt": "Avec $P(t) = 1 - e^{-0{,}21t}$, pour que $90\\%$ de la population soit au courant, il faut ___ jours de publicité.",
+          "options": ["$11$","$7$","$21$","$90$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$e^{-0{,}21t} \\leq 0{,}1$ donne $t \\geq \\frac{\\ln 10}{0{,}21} \\approx 10{,}96$, soit $11$ jours."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p06_q3",
-          "type": "mcq",
-          "prompt": "L'affirmation « la publicité n'excédera pas une semaine » est-elle vraie ?",
-          "options": [
-            "Oui, car $7$ jours suffisent",
-            "Non, car il faut $11$ jours",
-            "Oui, car $P(7) \\geq 0{,}9$",
-            "Non, car il faut $21$ jours"
-          ],
+          "type": "true_false",
+          "prompt": "Avec $P(t) = 1 - e^{-0{,}21t}$, une semaine de publicité suffit pour que $90\\%$ de la population soit au courant.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "Il faut $11$ jours pour atteindre $90\\%$ de la population : $11 > 7$, l'affirmation est fausse."
+          "explanation": "Faux : $P(7) = 1 - e^{-1{,}47} \\approx 0{,}77$ ; il faut $11$ jours."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p06_q4",

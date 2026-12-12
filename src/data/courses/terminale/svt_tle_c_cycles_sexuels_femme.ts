@@ -83,16 +83,15 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
           "paragraphText": "Parmi les follicules en maturation, un seul, le plus souvent, achève sa croissance.\nIl parvient alors au stade de follicule mûr, appelé follicule de De Graaf.",
           "exercise": {
             "id": "terminale_c_svt_l07_cycles_sexuels_femme_p01_q3",
-            "type": "mcq",
-            "prompt": "Le follicule de De Graaf est :",
+            "type": "fill_words",
+            "prompt": "Le follicule qui a achevé sa croissance et atteint sa maturité est le follicule de ___.",
             "options": [
-              "Un follicule qui a dégénéré",
-              "Le follicule qui a achevé sa croissance et est parvenu à maturité",
-              "Le follicule transformé en corps jaune",
-              "Un follicule sans ovocyte"
+              "De Graaf",
+              "Leydig",
+              "Sertoli"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon précise qu'un follicule achève sa croissance pour parvenir au stade de follicule de De Graaf."
+            "correctAnswerIndex": 0,
+            "explanation": "Leydig et Sertoli sont des cellules du testicule, pas de l’ovaire."
           }
         },
         {
@@ -104,16 +103,15 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
           "paragraphText": "• Atrésie : la dégénérescence des follicules qui n'achèvent pas leur croissance.\nPendant que le follicule dominant mûrit, les autres follicules dégénèrent.",
           "exercise": {
             "id": "terminale_c_svt_l07_cycles_sexuels_femme_p01_q4",
-            "type": "mcq",
-            "prompt": "L'atrésie désigne :",
+            "type": "fill_words",
+            "prompt": "La dégénérescence des follicules qui n’achèvent pas leur croissance s’appelle l’___.",
             "options": [
-              "La libération de l'ovocyte II",
-              "La cicatrisation du follicule rompu",
-              "La dégénérescence des follicules qui n'achèvent pas leur croissance",
-              "La sécrétion d'œstrogènes"
+              "atrésie",
+              "ovulation",
+              "implantation"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le texte met l'atrésie entre parenthèses après l'énoncé de la dégénérescence des autres follicules."
+            "correctAnswerIndex": 0,
+            "explanation": "Plusieurs follicules démarrent, mais la plupart dégénèrent : c’est l’atrésie."
           }
         },
         {
@@ -125,16 +123,14 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
           "paragraphText": "Piège : croire que chaque follicule mûrissant libérera un ovocyte.\nEn réalité, le plus souvent un seul follicule parvient au stade de De Graaf ; les autres sont éliminés par atrésie.",
           "exercise": {
             "id": "terminale_c_svt_l07_cycles_sexuels_femme_p01_q5",
-            "type": "mcq",
-            "prompt": "Au cours d'une phase folliculaire, le nombre de follicules parvenant au stade de De Graaf est le plus souvent de :",
+            "type": "true_false",
+            "prompt": "Au cours d’une phase folliculaire, le plus souvent un seul follicule atteint le stade de De Graaf.",
             "options": [
-              "Tous les follicules engagés",
-              "Un seul",
-              "Une dizaine",
-              "Zéro, ils dégénèrent tous"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon dit que le plus souvent un de ces follicules achève sa croissance jusqu'au stade de follicule de De Graaf."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : les autres follicules engagés dégénèrent par atrésie."
           }
         },
         {
@@ -220,42 +216,38 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
         },
         {
           "id": "terminale_c_svt_l07_cycles_sexuels_femme_p01_q3",
-          "type": "mcq",
-          "prompt": "Le follicule de De Graaf est :",
+          "type": "fill_words",
+          "prompt": "Le follicule qui a achevé sa croissance et atteint sa maturité est le follicule de ___.",
           "options": [
-            "Un follicule qui a dégénéré",
-            "Le follicule qui a achevé sa croissance et est parvenu à maturité",
-            "Le follicule transformé en corps jaune",
-            "Un follicule sans ovocyte"
+            "De Graaf",
+            "Leydig",
+            "Sertoli"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon précise qu'un follicule achève sa croissance pour parvenir au stade de follicule de De Graaf."
+          "correctAnswerIndex": 0,
+          "explanation": "Leydig et Sertoli sont des cellules du testicule, pas de l’ovaire."
         },
         {
           "id": "terminale_c_svt_l07_cycles_sexuels_femme_p01_q4",
-          "type": "mcq",
-          "prompt": "L'atrésie désigne :",
+          "type": "fill_words",
+          "prompt": "La dégénérescence des follicules qui n’achèvent pas leur croissance s’appelle l’___.",
           "options": [
-            "La libération de l'ovocyte II",
-            "La cicatrisation du follicule rompu",
-            "La dégénérescence des follicules qui n'achèvent pas leur croissance",
-            "La sécrétion d'œstrogènes"
+            "atrésie",
+            "ovulation",
+            "implantation"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le texte met l'atrésie entre parenthèses après l'énoncé de la dégénérescence des autres follicules."
+          "correctAnswerIndex": 0,
+          "explanation": "Plusieurs follicules démarrent, mais la plupart dégénèrent : c’est l’atrésie."
         },
         {
           "id": "terminale_c_svt_l07_cycles_sexuels_femme_p01_q5",
-          "type": "mcq",
-          "prompt": "Au cours d'une phase folliculaire, le nombre de follicules parvenant au stade de De Graaf est le plus souvent de :",
+          "type": "true_false",
+          "prompt": "Au cours d’une phase folliculaire, le plus souvent un seul follicule atteint le stade de De Graaf.",
           "options": [
-            "Tous les follicules engagés",
-            "Un seul",
-            "Une dizaine",
-            "Zéro, ils dégénèrent tous"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon dit que le plus souvent un de ces follicules achève sa croissance jusqu'au stade de follicule de De Graaf."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : les autres follicules engagés dégénèrent par atrésie."
         },
         {
           "id": "terminale_c_svt_l07_cycles_sexuels_femme_p01_q6",
@@ -324,16 +316,15 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
           "paragraphText": "• Ovulation (ponte ovulaire) : la libération d'un ovocyte II par le follicule mûr.\nElle survient vers le 14e jour du cycle et marque la fin de la phase folliculaire.",
           "exercise": {
             "id": "terminale_c_svt_l07_cycles_sexuels_femme_p02_q1",
-            "type": "mcq",
-            "prompt": "L'ovulation correspond à :",
+            "type": "fill_words",
+            "prompt": "L’ovulation est la libération d’un ___ II par le follicule mûr.",
             "options": [
-              "La libération d'un ovocyte II par le follicule mûr",
-              "La dégénérescence des follicules",
-              "La formation du corps jaune",
-              "L'élimination de l'endomètre"
+              "ovocyte",
+              "spermatocyte",
+              "corps jaune"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La définition de la leçon est la libération d'un ovocyte II par le follicule mûr, vers le 14e jour."
+            "explanation": "Le follicule de De Graaf se rompt et libère l’ovocyte II."
           }
         },
         {
@@ -345,16 +336,14 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
           "paragraphText": "L'ovulation a lieu vers le 14e jour du cycle.\nElle marque la frontière entre la phase folliculaire et la phase lutéinique.",
           "exercise": {
             "id": "terminale_c_svt_l07_cycles_sexuels_femme_p02_q2",
-            "type": "mcq",
-            "prompt": "Vers quel jour du cycle l'ovulation survient-elle ?",
+            "type": "true_false",
+            "prompt": "Dans un cycle de 28 jours, l’ovulation survient vers le 7e jour.",
             "options": [
-              "Vers le 1er jour",
-              "Vers le 7e jour",
-              "Vers le 14e jour",
-              "Vers le 28e jour uniquement"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le texte situe la libération de l'ovocyte II vers le 14e jour et précise que l'ovulation marque la fin de la phase folliculaire."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle survient vers le 14e jour ; elle sépare la phase folliculaire de la phase lutéale."
           }
         },
         {
@@ -387,16 +376,15 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
           "paragraphText": "Le corps jaune a un rôle fonctionnel pendant quelques jours.\nEn cas de non fécondation de l'ovocyte II, il régresse rapidement vers la fin de la phase lutéale, et un nouveau cycle recommence.",
           "exercise": {
             "id": "terminale_c_svt_l07_cycles_sexuels_femme_p02_q4",
-            "type": "mcq",
-            "prompt": "Sans fécondation de l'ovocyte II, le corps jaune :",
+            "type": "fill_words",
+            "prompt": "Sans fécondation de l’ovocyte II, le corps jaune ___ vers la fin de la phase lutéale.",
             "options": [
-              "Persiste indéfiniment",
-              "Régresse rapidement vers la fin de la phase lutéale",
-              "Se transforme en nouveau follicule de De Graaf",
-              "Libère un second ovocyte"
+              "régresse",
+              "persiste",
+              "grossit"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon indique que le corps jaune régresse rapidement en fin de phase lutéale en cas de non fécondation."
+            "correctAnswerIndex": 0,
+            "explanation": "S’il y a fécondation, au contraire, le corps jaune persiste."
           }
         },
         {
@@ -477,29 +465,26 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_svt_l07_cycles_sexuels_femme_p02_q1",
-          "type": "mcq",
-          "prompt": "L'ovulation correspond à :",
+          "type": "fill_words",
+          "prompt": "L’ovulation est la libération d’un ___ II par le follicule mûr.",
           "options": [
-            "La libération d'un ovocyte II par le follicule mûr",
-            "La dégénérescence des follicules",
-            "La formation du corps jaune",
-            "L'élimination de l'endomètre"
+            "ovocyte",
+            "spermatocyte",
+            "corps jaune"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La définition de la leçon est la libération d'un ovocyte II par le follicule mûr, vers le 14e jour."
+          "explanation": "Le follicule de De Graaf se rompt et libère l’ovocyte II."
         },
         {
           "id": "terminale_c_svt_l07_cycles_sexuels_femme_p02_q2",
-          "type": "mcq",
-          "prompt": "Vers quel jour du cycle l'ovulation survient-elle ?",
+          "type": "true_false",
+          "prompt": "Dans un cycle de 28 jours, l’ovulation survient vers le 7e jour.",
           "options": [
-            "Vers le 1er jour",
-            "Vers le 7e jour",
-            "Vers le 14e jour",
-            "Vers le 28e jour uniquement"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le texte situe la libération de l'ovocyte II vers le 14e jour et précise que l'ovulation marque la fin de la phase folliculaire."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle survient vers le 14e jour ; elle sépare la phase folliculaire de la phase lutéale."
         },
         {
           "id": "terminale_c_svt_l07_cycles_sexuels_femme_p02_q3",
@@ -516,16 +501,15 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
         },
         {
           "id": "terminale_c_svt_l07_cycles_sexuels_femme_p02_q4",
-          "type": "mcq",
-          "prompt": "Sans fécondation de l'ovocyte II, le corps jaune :",
+          "type": "fill_words",
+          "prompt": "Sans fécondation de l’ovocyte II, le corps jaune ___ vers la fin de la phase lutéale.",
           "options": [
-            "Persiste indéfiniment",
-            "Régresse rapidement vers la fin de la phase lutéale",
-            "Se transforme en nouveau follicule de De Graaf",
-            "Libère un second ovocyte"
+            "régresse",
+            "persiste",
+            "grossit"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon indique que le corps jaune régresse rapidement en fin de phase lutéale en cas de non fécondation."
+          "correctAnswerIndex": 0,
+          "explanation": "S’il y a fécondation, au contraire, le corps jaune persiste."
         },
         {
           "id": "terminale_c_svt_l07_cycles_sexuels_femme_p02_q5",
@@ -607,16 +591,14 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
           "paragraphText": "• Desquamation : l'élimination progressive de la partie supérieure de l'endomètre, au début de la phase folliculaire.\nElle s'accompagne de saignements dus à l'altération des vaisseaux sanguins : ce sont les menstrues, ou règles.",
           "exercise": {
             "id": "terminale_c_svt_l07_cycles_sexuels_femme_p03_q1",
-            "type": "mcq",
-            "prompt": "Les menstrues correspondent à :",
+            "type": "true_false",
+            "prompt": "Les menstrues correspondent à l’élimination de la partie supérieure de l’endomètre, avec saignement.",
             "options": [
-              "La libération de l'ovocyte II",
-              "L'élimination de la partie supérieure de l'endomètre avec saignement",
-              "La formation du corps jaune",
-              "L'épaississement maximal de l'endomètre"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon identifie les menstrues à la desquamation de l'endomètre, accompagnée de saignements."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : elles marquent le début d’un nouveau cycle utérin."
           }
         },
         {
@@ -628,16 +610,15 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
           "paragraphText": "Après les menstrues, l'endomètre qui a atteint sa plus faible épaisseur se reconstitue.\nSon épaisseur augmente, les glandes utérines s'allongent, les artères se reconstituent et un nouveau réseau sanguin se crée : c'est la phase de prolifération.",
           "exercise": {
             "id": "terminale_c_svt_l07_cycles_sexuels_femme_p03_q2",
-            "type": "mcq",
-            "prompt": "Pendant la phase de prolifération de l'endomètre :",
+            "type": "fill_words",
+            "prompt": "Pendant la phase de prolifération, l’épaisseur de l’___ augmente et les glandes utérines s’allongent.",
             "options": [
-              "L'endomètre est éliminé",
-              "L'épaisseur de l'endomètre augmente et les glandes utérines s'allongent",
-              "Les glandes deviennent sinueuses et remplies de sécrétion",
-              "Le corps jaune régresse"
+              "endomètre",
+              "ovaire",
+              "ovocyte"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La prolifération est la reconstitution progressive de l'endomètre : épaississement, allongement des glandes et nouveau réseau sanguin."
+            "correctAnswerIndex": 0,
+            "explanation": "L’endomètre est la muqueuse qui tapisse l’intérieur de l’utérus."
           }
         },
         {
@@ -649,16 +630,15 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
           "paragraphText": "• Dentelle utérine : l'aspect pris par l'endomètre quand son épaississement atteint son maximum, à l'ovulation et lors de la phase lutéinique.\nLes glandes y sont de plus en plus sinueuses, irrégulières et remplies de sécrétion.",
           "exercise": {
             "id": "terminale_c_svt_l07_cycles_sexuels_femme_p03_q3",
-            "type": "mcq",
-            "prompt": "La dentelle utérine désigne :",
+            "type": "fill_words",
+            "prompt": "L’endomètre à épaisseur maximale, aux glandes sinueuses remplies de sécrétion, forme la ___ utérine.",
             "options": [
-              "L'aspect de l'endomètre à épaisseur maximale, aux glandes sinueuses remplies de sécrétion",
-              "L'endomètre éliminé pendant les règles",
-              "Le follicule mûr dans l'ovaire",
-              "Le corps jaune en régression"
+              "dentelle",
+              "trompe",
+              "glaire"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L'aspect de dentelle apparaît quand l'épaississement de l'endomètre est maximal et que les glandes sont sinueuses et pleines de sécrétion."
+            "explanation": "La dentelle utérine apparaît à l’ovulation et pendant la phase lutéale ; elle est prête à accueillir un embryon."
           }
         },
         {
@@ -760,42 +740,38 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_svt_l07_cycles_sexuels_femme_p03_q1",
-          "type": "mcq",
-          "prompt": "Les menstrues correspondent à :",
+          "type": "true_false",
+          "prompt": "Les menstrues correspondent à l’élimination de la partie supérieure de l’endomètre, avec saignement.",
           "options": [
-            "La libération de l'ovocyte II",
-            "L'élimination de la partie supérieure de l'endomètre avec saignement",
-            "La formation du corps jaune",
-            "L'épaississement maximal de l'endomètre"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon identifie les menstrues à la desquamation de l'endomètre, accompagnée de saignements."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : elles marquent le début d’un nouveau cycle utérin."
         },
         {
           "id": "terminale_c_svt_l07_cycles_sexuels_femme_p03_q2",
-          "type": "mcq",
-          "prompt": "Pendant la phase de prolifération de l'endomètre :",
+          "type": "fill_words",
+          "prompt": "Pendant la phase de prolifération, l’épaisseur de l’___ augmente et les glandes utérines s’allongent.",
           "options": [
-            "L'endomètre est éliminé",
-            "L'épaisseur de l'endomètre augmente et les glandes utérines s'allongent",
-            "Les glandes deviennent sinueuses et remplies de sécrétion",
-            "Le corps jaune régresse"
+            "endomètre",
+            "ovaire",
+            "ovocyte"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La prolifération est la reconstitution progressive de l'endomètre : épaississement, allongement des glandes et nouveau réseau sanguin."
+          "correctAnswerIndex": 0,
+          "explanation": "L’endomètre est la muqueuse qui tapisse l’intérieur de l’utérus."
         },
         {
           "id": "terminale_c_svt_l07_cycles_sexuels_femme_p03_q3",
-          "type": "mcq",
-          "prompt": "La dentelle utérine désigne :",
+          "type": "fill_words",
+          "prompt": "L’endomètre à épaisseur maximale, aux glandes sinueuses remplies de sécrétion, forme la ___ utérine.",
           "options": [
-            "L'aspect de l'endomètre à épaisseur maximale, aux glandes sinueuses remplies de sécrétion",
-            "L'endomètre éliminé pendant les règles",
-            "Le follicule mûr dans l'ovaire",
-            "Le corps jaune en régression"
+            "dentelle",
+            "trompe",
+            "glaire"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L'aspect de dentelle apparaît quand l'épaississement de l'endomètre est maximal et que les glandes sont sinueuses et pleines de sécrétion."
+          "explanation": "La dentelle utérine apparaît à l’ovulation et pendant la phase lutéale ; elle est prête à accueillir un embryon."
         },
         {
           "id": "terminale_c_svt_l07_cycles_sexuels_femme_p03_q4",
@@ -911,16 +887,14 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
           "paragraphText": "L'ablation de l'hypophyse le 3e jour du cycle entraîne l'atrophie des ovaires.\nLe taux des œstrogènes dans le sang devient alors inférieur à la normale et on ne décèle jamais de progestérone.",
           "exercise": {
             "id": "terminale_c_svt_l07_cycles_sexuels_femme_p04_q2",
-            "type": "mcq",
-            "prompt": "Après l'ablation de l'hypophyse, on observe :",
+            "type": "true_false",
+            "prompt": "Après l’ablation de l’hypophyse, les ovaires sécrètent davantage d’œstrogènes.",
             "options": [
-              "Une hypersécrétion des hormones ovariennes",
-              "L'atrophie des ovaires et un taux d'œstrogènes inférieur à la normale",
-              "Une ovulation immédiate",
-              "Une augmentation de la progestérone"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Les résultats de l'expérience 1 sont l'atrophie des ovaires, des œstrogènes sous la normale et aucune progestérone décelée."
+            "explanation": "Faux : les ovaires s’atrophient et le taux d’œstrogènes devient inférieur à la normale."
           }
         },
         {
@@ -932,16 +906,15 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
           "paragraphText": "Méthode expérimentale : on pratique l'ablation, on observe les effets, puis une greffe d'hypophyse quelques jours plus tard.\nLa correction des effets de l'ablation par la greffe confirme que ces effets venaient bien de l'absence d'hypophyse.",
           "exercise": {
             "id": "terminale_c_svt_l07_cycles_sexuels_femme_p04_q3",
-            "type": "mcq",
-            "prompt": "Quel est le rôle de la greffe d'hypophyse dans l'expérience 1 ?",
+            "type": "fill_words",
+            "prompt": "Chez un animal privé d’hypophyse, une greffe d’hypophyse ___ les effets de l’ablation.",
             "options": [
-              "Elle provoque l'atrésie des follicules",
-              "Elle corrige les effets de l'ablation de l'hypophyse",
-              "Elle remplace les ovaires",
-              "Elle déclenche les menstrues"
+              "corrige",
+              "aggrave",
+              "double"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les résultats indiquent la correction des effets de l'ablation de l'hypophyse après la greffe."
+            "correctAnswerIndex": 0,
+            "explanation": "L’hypophyse greffée sécrète de nouveau ses hormones : les ovaires refonctionnent."
           }
         },
         {
@@ -953,16 +926,15 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
           "paragraphText": "Dans l'expérience 3, on stimule électriquement l'hypothalamus, de façon régulière et localisée, chez des femelles non castrées.\nLe résultat est une hypersécrétion des hormones hypophysaires.",
           "exercise": {
             "id": "terminale_c_svt_l07_cycles_sexuels_femme_p04_q4",
-            "type": "mcq",
-            "prompt": "La stimulation électrique de l'hypothalamus provoque :",
+            "type": "fill_words",
+            "prompt": "La stimulation électrique de l’hypothalamus provoque une ___ des hormones hypophysaires.",
             "options": [
-              "L'atrophie des ovaires",
-              "L'arrêt des sécrétions hypophysaires",
-              "Une hypersécrétion des hormones hypophysaires",
-              "La desquamation de l'endomètre"
+              "hypersécrétion",
+              "hyposécrétion",
+              "destruction"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le résultat de l'expérience 3 est l'hypersécrétion des hormones hypophysaires : l'hypothalamus stimule donc l'hypophyse."
+            "correctAnswerIndex": 0,
+            "explanation": "L’hypothalamus commande l’hypophyse : stimulé, il augmente ses sécrétions."
           }
         },
         {
@@ -1056,42 +1028,38 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
         },
         {
           "id": "terminale_c_svt_l07_cycles_sexuels_femme_p04_q2",
-          "type": "mcq",
-          "prompt": "Après l'ablation de l'hypophyse, on observe :",
+          "type": "true_false",
+          "prompt": "Après l’ablation de l’hypophyse, les ovaires sécrètent davantage d’œstrogènes.",
           "options": [
-            "Une hypersécrétion des hormones ovariennes",
-            "L'atrophie des ovaires et un taux d'œstrogènes inférieur à la normale",
-            "Une ovulation immédiate",
-            "Une augmentation de la progestérone"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Les résultats de l'expérience 1 sont l'atrophie des ovaires, des œstrogènes sous la normale et aucune progestérone décelée."
+          "explanation": "Faux : les ovaires s’atrophient et le taux d’œstrogènes devient inférieur à la normale."
         },
         {
           "id": "terminale_c_svt_l07_cycles_sexuels_femme_p04_q3",
-          "type": "mcq",
-          "prompt": "Quel est le rôle de la greffe d'hypophyse dans l'expérience 1 ?",
+          "type": "fill_words",
+          "prompt": "Chez un animal privé d’hypophyse, une greffe d’hypophyse ___ les effets de l’ablation.",
           "options": [
-            "Elle provoque l'atrésie des follicules",
-            "Elle corrige les effets de l'ablation de l'hypophyse",
-            "Elle remplace les ovaires",
-            "Elle déclenche les menstrues"
+            "corrige",
+            "aggrave",
+            "double"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les résultats indiquent la correction des effets de l'ablation de l'hypophyse après la greffe."
+          "correctAnswerIndex": 0,
+          "explanation": "L’hypophyse greffée sécrète de nouveau ses hormones : les ovaires refonctionnent."
         },
         {
           "id": "terminale_c_svt_l07_cycles_sexuels_femme_p04_q4",
-          "type": "mcq",
-          "prompt": "La stimulation électrique de l'hypothalamus provoque :",
+          "type": "fill_words",
+          "prompt": "La stimulation électrique de l’hypothalamus provoque une ___ des hormones hypophysaires.",
           "options": [
-            "L'atrophie des ovaires",
-            "L'arrêt des sécrétions hypophysaires",
-            "Une hypersécrétion des hormones hypophysaires",
-            "La desquamation de l'endomètre"
+            "hypersécrétion",
+            "hyposécrétion",
+            "destruction"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le résultat de l'expérience 3 est l'hypersécrétion des hormones hypophysaires : l'hypothalamus stimule donc l'hypophyse."
+          "correctAnswerIndex": 0,
+          "explanation": "L’hypothalamus commande l’hypophyse : stimulé, il augmente ses sécrétions."
         },
         {
           "id": "terminale_c_svt_l07_cycles_sexuels_femme_p04_q5",
@@ -1173,16 +1141,15 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
           "paragraphText": "• GnRH : l'hormone par laquelle l'hypothalamus agit sur l'antéhypophyse.\n• Gonadostimulines : les hormones hypophysaires FSH et LH, dont la GnRH stimule la sécrétion.",
           "exercise": {
             "id": "terminale_c_svt_l07_cycles_sexuels_femme_p05_q1",
-            "type": "mcq",
-            "prompt": "Par l'intermédiaire de quelle hormone l'hypothalamus stimule-t-il la sécrétion des gonadostimulines ?",
+            "type": "fill_words",
+            "prompt": "L’hypothalamus stimule la sécrétion des gonadostimulines par l’intermédiaire de la ___.",
             "options": [
-              "La progestérone",
-              "La GnRH",
-              "L'œstradiol",
-              "La testostérone"
+              "GnRH",
+              "progestérone",
+              "testostérone"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'interprétation indique que l'hypothalamus, par l'intermédiaire de la GnRH, stimule la sécrétion des gonadostimulines FSH et LH."
+            "correctAnswerIndex": 0,
+            "explanation": "La GnRH de l’hypothalamus agit sur l’antéhypophyse, qui libère la FSH et la LH."
           }
         },
         {
@@ -1194,16 +1161,15 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
           "paragraphText": "Pendant la phase folliculaire, il y a développement des follicules ovariens sous l'influence de la FSH.\nLa maturation du follicule dominant se fait sous l'action de la LH.",
           "exercise": {
             "id": "terminale_c_svt_l07_cycles_sexuels_femme_p05_q2",
-            "type": "mcq",
-            "prompt": "Pendant la phase folliculaire, le développement des follicules se fait sous l'influence de :",
+            "type": "fill_words",
+            "prompt": "Pendant la phase folliculaire, les follicules se développent sous l’influence de la ___.",
             "options": [
-              "La progestérone",
-              "La GnRH directement",
-              "La FSH",
-              "L'œstradiol seul"
+              "FSH",
+              "progestérone",
+              "GnRH"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La leçon attribue le développement folliculaire à la FSH et la maturation du follicule dominant à la LH."
+            "correctAnswerIndex": 0,
+            "explanation": "FSH veut dire « hormone folliculo-stimulante »."
           }
         },
         {
@@ -1236,16 +1202,14 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
           "paragraphText": "Vers le 14e jour du cycle, les œstrogènes exercent un rétrocontrôle positif sur le complexe hypothalamo-hypophysaire.\nLa production de LH connaît alors un pic qui déclenche l'ovulation environ 37 heures plus tard.",
           "exercise": {
             "id": "terminale_c_svt_l07_cycles_sexuels_femme_p05_q4",
-            "type": "mcq",
-            "prompt": "Le pic de LH vers le 14e jour déclenche :",
+            "type": "true_false",
+            "prompt": "Le pic de LH, vers le 14e jour, déclenche l’ovulation environ 37 heures plus tard.",
             "options": [
-              "Les menstrues",
-              "L'ovulation, environ 37 heures plus tard",
-              "L'atrésie de tous les follicules",
-              "La régression du corps jaune"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'interprétation précise que le pic de LH déclenche l'ovulation environ 37 heures plus tard."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : ce pic est provoqué par le rétrocontrôle positif des œstrogènes."
           }
         },
         {
@@ -1326,29 +1290,27 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_svt_l07_cycles_sexuels_femme_p05_q1",
-          "type": "mcq",
-          "prompt": "Par l'intermédiaire de quelle hormone l'hypothalamus stimule-t-il la sécrétion des gonadostimulines ?",
+          "type": "fill_words",
+          "prompt": "L’hypothalamus stimule la sécrétion des gonadostimulines par l’intermédiaire de la ___.",
           "options": [
-            "La progestérone",
-            "La GnRH",
-            "L'œstradiol",
-            "La testostérone"
+            "GnRH",
+            "progestérone",
+            "testostérone"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'interprétation indique que l'hypothalamus, par l'intermédiaire de la GnRH, stimule la sécrétion des gonadostimulines FSH et LH."
+          "correctAnswerIndex": 0,
+          "explanation": "La GnRH de l’hypothalamus agit sur l’antéhypophyse, qui libère la FSH et la LH."
         },
         {
           "id": "terminale_c_svt_l07_cycles_sexuels_femme_p05_q2",
-          "type": "mcq",
-          "prompt": "Pendant la phase folliculaire, le développement des follicules se fait sous l'influence de :",
+          "type": "fill_words",
+          "prompt": "Pendant la phase folliculaire, les follicules se développent sous l’influence de la ___.",
           "options": [
-            "La progestérone",
-            "La GnRH directement",
-            "La FSH",
-            "L'œstradiol seul"
+            "FSH",
+            "progestérone",
+            "GnRH"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La leçon attribue le développement folliculaire à la FSH et la maturation du follicule dominant à la LH."
+          "correctAnswerIndex": 0,
+          "explanation": "FSH veut dire « hormone folliculo-stimulante »."
         },
         {
           "id": "terminale_c_svt_l07_cycles_sexuels_femme_p05_q3",
@@ -1365,16 +1327,14 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
         },
         {
           "id": "terminale_c_svt_l07_cycles_sexuels_femme_p05_q4",
-          "type": "mcq",
-          "prompt": "Le pic de LH vers le 14e jour déclenche :",
+          "type": "true_false",
+          "prompt": "Le pic de LH, vers le 14e jour, déclenche l’ovulation environ 37 heures plus tard.",
           "options": [
-            "Les menstrues",
-            "L'ovulation, environ 37 heures plus tard",
-            "L'atrésie de tous les follicules",
-            "La régression du corps jaune"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'interprétation précise que le pic de LH déclenche l'ovulation environ 37 heures plus tard."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : ce pic est provoqué par le rétrocontrôle positif des œstrogènes."
         },
         {
           "id": "terminale_c_svt_l07_cycles_sexuels_femme_p05_q5",
@@ -1456,16 +1416,15 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
           "paragraphText": "• Hormones hypophysaires du cycle : la FSH et la LH, les gonadostimulines sécrétées par l'antéhypophyse.\nLa leçon présente leurs courbes au cours du cycle, avec le pic de LH avant l'ovulation.",
           "exercise": {
             "id": "terminale_c_svt_l07_cycles_sexuels_femme_p06_q1",
-            "type": "mcq",
-            "prompt": "Les gonadostimulines sécrétées par l'antéhypophyse sont :",
+            "type": "fill_words",
+            "prompt": "Les gonadostimulines sécrétées par l’antéhypophyse sont la FSH et la ___.",
             "options": [
-              "La GnRH et la progestérone",
-              "La FSH et la LH",
-              "Les œstrogènes et l'œstradiol",
-              "La GnRH uniquement"
+              "LH",
+              "GnRH",
+              "progestérone"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'interprétation nomme les gonadostimulines : FSH et LH, sécrétées sous l'action de la GnRH hypothalamique."
+            "correctAnswerIndex": 0,
+            "explanation": "La GnRH vient de l’hypothalamus ; la progestérone vient du corps jaune."
           }
         },
         {
@@ -1477,16 +1436,14 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
           "paragraphText": "Les follicules ovariens en développement sécrètent des œstrogènes.\nAprès l'ovulation, le corps jaune sécrète l'œstradiol mais surtout la progestérone : ce sont les hormones ovariennes dont la leçon donne les courbes.",
           "exercise": {
             "id": "terminale_c_svt_l07_cycles_sexuels_femme_p06_q2",
-            "type": "mcq",
-            "prompt": "Le corps jaune sécrète surtout :",
+            "type": "true_false",
+            "prompt": "Le corps jaune sécrète surtout de la FSH.",
             "options": [
-              "La FSH",
-              "La GnRH",
-              "La progestérone",
-              "La LH"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La leçon précise que le corps jaune, maintenu par la LH, sécrète l'œstradiol mais surtout la progestérone."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : le corps jaune sécrète surtout de la progestérone ; la FSH vient de l’antéhypophyse."
           }
         },
         {
@@ -1540,16 +1497,15 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
           "paragraphText": "Piège : placer les œstrogènes en tête de la régulation.\nCe sont la GnRH puis FSH et LH qui commandent l'ovaire ; les œstrogènes et la progestérone n'interviennent qu'en retour, par rétrocontrôle.",
           "exercise": {
             "id": "terminale_c_svt_l07_cycles_sexuels_femme_p06_q5",
-            "type": "mcq",
-            "prompt": "Dans la régulation du cycle, les œstrogènes interviennent principalement :",
+            "type": "fill_words",
+            "prompt": "Les œstrogènes agissent en retour sur le complexe hypothalamo-hypophysaire : c’est un ___.",
             "options": [
-              "En commandant directement l'hypothalamus comme première hormone",
-              "En retour, par rétrocontrôle sur le complexe hypothalamo-hypophysaire",
-              "Sans aucun lien avec l'hypophyse",
-              "Uniquement sur le corps jaune"
+              "rétrocontrôle",
+              "réflexe",
+              "codon"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les œstrogènes agissent sur la paroi utérine et, en retour, sur le complexe hypothalamo-hypophysaire : c'est le rétrocontrôle."
+            "correctAnswerIndex": 0,
+            "explanation": "Ce rétrocontrôle est négatif au début du cycle et devient positif vers le 14e jour."
           }
         },
         {
@@ -1609,29 +1565,26 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_svt_l07_cycles_sexuels_femme_p06_q1",
-          "type": "mcq",
-          "prompt": "Les gonadostimulines sécrétées par l'antéhypophyse sont :",
+          "type": "fill_words",
+          "prompt": "Les gonadostimulines sécrétées par l’antéhypophyse sont la FSH et la ___.",
           "options": [
-            "La GnRH et la progestérone",
-            "La FSH et la LH",
-            "Les œstrogènes et l'œstradiol",
-            "La GnRH uniquement"
+            "LH",
+            "GnRH",
+            "progestérone"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'interprétation nomme les gonadostimulines : FSH et LH, sécrétées sous l'action de la GnRH hypothalamique."
+          "correctAnswerIndex": 0,
+          "explanation": "La GnRH vient de l’hypothalamus ; la progestérone vient du corps jaune."
         },
         {
           "id": "terminale_c_svt_l07_cycles_sexuels_femme_p06_q2",
-          "type": "mcq",
-          "prompt": "Le corps jaune sécrète surtout :",
+          "type": "true_false",
+          "prompt": "Le corps jaune sécrète surtout de la FSH.",
           "options": [
-            "La FSH",
-            "La GnRH",
-            "La progestérone",
-            "La LH"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La leçon précise que le corps jaune, maintenu par la LH, sécrète l'œstradiol mais surtout la progestérone."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : le corps jaune sécrète surtout de la progestérone ; la FSH vient de l’antéhypophyse."
         },
         {
           "id": "terminale_c_svt_l07_cycles_sexuels_femme_p06_q3",
@@ -1661,16 +1614,15 @@ export const SVT_TLE_C_L07_CYCLES_SEXUELS_FEMME: CurriculumChapter = {
         },
         {
           "id": "terminale_c_svt_l07_cycles_sexuels_femme_p06_q5",
-          "type": "mcq",
-          "prompt": "Dans la régulation du cycle, les œstrogènes interviennent principalement :",
+          "type": "fill_words",
+          "prompt": "Les œstrogènes agissent en retour sur le complexe hypothalamo-hypophysaire : c’est un ___.",
           "options": [
-            "En commandant directement l'hypothalamus comme première hormone",
-            "En retour, par rétrocontrôle sur le complexe hypothalamo-hypophysaire",
-            "Sans aucun lien avec l'hypophyse",
-            "Uniquement sur le corps jaune"
+            "rétrocontrôle",
+            "réflexe",
+            "codon"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les œstrogènes agissent sur la paroi utérine et, en retour, sur le complexe hypothalamo-hypophysaire : c'est le rétrocontrôle."
+          "correctAnswerIndex": 0,
+          "explanation": "Ce rétrocontrôle est négatif au début du cycle et devient positif vers le 14e jour."
         },
         {
           "id": "terminale_c_svt_l07_cycles_sexuels_femme_p06_q6",

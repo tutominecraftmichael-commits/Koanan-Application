@@ -67,15 +67,14 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
           "paragraphText": "La méthode comprend quatre étapes.\n• L’explication littérale\n• La problématique du texte\n• L’explication méthodique du texte\n• La critique du texte",
           "exercise": {
             "id": "premiere_philo_methodologie_l01_lecture_texte_p01_q2",
-            "type": "mcq",
-            "prompt": "Combien d’étapes comprend la méthode de lecture de texte ?",
+            "type": "fill_words",
+            "prompt": "La méthode de lecture de texte comprend ___ étapes.",
             "options": [
-              "Deux étapes",
-              "Trois étapes",
-              "Quatre étapes",
-              "Cinq étapes"
+              "quatre",
+              "deux",
+              "cinq"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Explication littérale, problématique, explication méthodique et critique : quatre étapes."
           }
         },
@@ -88,15 +87,14 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
           "paragraphText": "Méthode : suivre l’ordre des étapes, de l’explication littérale à la critique.\nOn ne peut critiquer un texte dont on n’a pas d’abord dégagé le sens par les étapes précédentes.",
           "exercise": {
             "id": "premiere_philo_methodologie_l01_lecture_texte_p01_q3",
-            "type": "mcq",
-            "prompt": "Quelle est la première étape de la méthode ?",
+            "type": "fill_words",
+            "prompt": "La première étape de la méthode de lecture de texte est l’explication ___.",
             "options": [
-              "La critique du texte",
-              "L’explication méthodique",
-              "La problématique",
-              "L’explication littérale"
+              "littérale",
+              "méthodique",
+              "critique"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "L’explication littérale vient en premier, avant la problématique, l’explication méthodique et la critique."
           }
         },
@@ -130,16 +128,14 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
           "paragraphText": "Piège : croire que lire le texte une fois suffit.\nL’explication littérale elle-même suppose, selon la leçon, d’avoir numéroté les lignes et procédé à la lecture du texte à plusieurs reprises.",
           "exercise": {
             "id": "premiere_philo_methodologie_l01_lecture_texte_p01_q5",
-            "type": "mcq",
-            "prompt": "Selon la leçon, avant l’explication littérale, il faut :",
+            "type": "true_false",
+            "prompt": "Avant l’explication littérale, il faut numéroter les lignes du texte et le lire à plusieurs reprises.",
             "options": [
-              "Rédiger la conclusion du commentaire",
-              "Numéroter les lignes du texte et le lire à plusieurs reprises",
-              "Confronter l’auteur à d’autres auteurs",
-              "Formuler son opinion personnelle"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Numérotation des lignes et lectures répétées préparent l’explication littérale."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : ces lectures préparent le repérage des mots essentiels et des connecteurs."
           }
         },
         {
@@ -212,28 +208,26 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_methodologie_l01_lecture_texte_p01_q2",
-          "type": "mcq",
-          "prompt": "Combien d’étapes comprend la méthode de lecture de texte ?",
+          "type": "fill_words",
+          "prompt": "La méthode de lecture de texte comprend ___ étapes.",
           "options": [
-            "Deux étapes",
-            "Trois étapes",
-            "Quatre étapes",
-            "Cinq étapes"
+            "quatre",
+            "deux",
+            "cinq"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Explication littérale, problématique, explication méthodique et critique : quatre étapes."
         },
         {
           "id": "premiere_philo_methodologie_l01_lecture_texte_p01_q3",
-          "type": "mcq",
-          "prompt": "Quelle est la première étape de la méthode ?",
+          "type": "fill_words",
+          "prompt": "La première étape de la méthode de lecture de texte est l’explication ___.",
           "options": [
-            "La critique du texte",
-            "L’explication méthodique",
-            "La problématique",
-            "L’explication littérale"
+            "littérale",
+            "méthodique",
+            "critique"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "L’explication littérale vient en premier, avant la problématique, l’explication méthodique et la critique."
         },
         {
@@ -251,16 +245,14 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_methodologie_l01_lecture_texte_p01_q5",
-          "type": "mcq",
-          "prompt": "Selon la leçon, avant l’explication littérale, il faut :",
+          "type": "true_false",
+          "prompt": "Avant l’explication littérale, il faut numéroter les lignes du texte et le lire à plusieurs reprises.",
           "options": [
-            "Rédiger la conclusion du commentaire",
-            "Numéroter les lignes du texte et le lire à plusieurs reprises",
-            "Confronter l’auteur à d’autres auteurs",
-            "Formuler son opinion personnelle"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Numérotation des lignes et lectures répétées préparent l’explication littérale."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : ces lectures préparent le repérage des mots essentiels et des connecteurs."
         },
         {
           "id": "premiere_philo_methodologie_l01_lecture_texte_p01_q6",
@@ -331,15 +323,14 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
           "paragraphText": "• Mot difficile : terme qui, dans un texte, exige des efforts de compréhension de la part de celui qui le lit.\n• Mot essentiel : terme indispensable à la compréhension du texte.\nLes mêmes définitions valent pour les expressions, groupes de mots.",
           "exercise": {
             "id": "premiere_philo_methodologie_l01_lecture_texte_p02_q1",
-            "type": "mcq",
-            "prompt": "Un mot essentiel est :",
+            "type": "fill_words",
+            "prompt": "Un mot ___ est un terme indispensable à la compréhension du texte.",
             "options": [
-              "Un terme qui exige des efforts de compréhension",
-              "Un groupe de mots difficile",
-              "Un terme indispensable à la compréhension du texte",
-              "Un connecteur logique"
+              "essentiel",
+              "difficile",
+              "rare"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Essentiel signifie indispensable à la compréhension ; difficile signifie exigeant des efforts de compréhension."
           }
         },
@@ -373,13 +364,12 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
           "paragraphText": "Méthode : tous les mots et expressions doivent toujours être définis selon le contexte.\nUn même mot peut donc recevoir une définition ajustée au texte étudié.",
           "exercise": {
             "id": "premiere_philo_methodologie_l01_lecture_texte_p02_q3",
-            "type": "mcq",
-            "prompt": "Selon la leçon, les mots et expressions doivent toujours être définis :",
+            "type": "fill_words",
+            "prompt": "Les mots et expressions d’un texte doivent toujours être définis selon le ___.",
             "options": [
-              "Selon le contexte",
-              "Selon le dictionnaire uniquement, sans tenir compte du texte",
-              "Selon l’opinion du lecteur",
-              "Selon leur premier sens venu à l’esprit"
+              "contexte",
+              "lecteur",
+              "hasard"
             ],
             "correctAnswerIndex": 0,
             "explanation": "La règle est explicite : définir toujours selon le contexte."
@@ -415,16 +405,14 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
           "paragraphText": "Piège : traiter « difficile » et « essentiel » comme synonymes.\nDifficile renvoie à l’effort de compréhension du lecteur ; essentiel renvoie au caractère indispensable pour comprendre le texte.",
           "exercise": {
             "id": "premiere_philo_methodologie_l01_lecture_texte_p02_q5",
-            "type": "mcq",
-            "prompt": "Quelle confusion faut-il éviter ?",
+            "type": "true_false",
+            "prompt": "Un mot difficile et un mot essentiel, c’est la même chose.",
             "options": [
-              "Confondre un mot difficile, qui exige un effort de compréhension, avec un mot essentiel, indispensable à la compréhension",
-              "Définir les mots selon le contexte",
-              "Numéroter les lignes du texte",
-              "Recenser les connecteurs logiques"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Les deux notions sont distinctes dans les définitions de la leçon."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : un mot difficile exige un effort de compréhension ; un mot essentiel est indispensable à la compréhension du texte."
           }
         },
         {
@@ -484,15 +472,14 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_philo_methodologie_l01_lecture_texte_p02_q1",
-          "type": "mcq",
-          "prompt": "Un mot essentiel est :",
+          "type": "fill_words",
+          "prompt": "Un mot ___ est un terme indispensable à la compréhension du texte.",
           "options": [
-            "Un terme qui exige des efforts de compréhension",
-            "Un groupe de mots difficile",
-            "Un terme indispensable à la compréhension du texte",
-            "Un connecteur logique"
+            "essentiel",
+            "difficile",
+            "rare"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Essentiel signifie indispensable à la compréhension ; difficile signifie exigeant des efforts de compréhension."
         },
         {
@@ -510,13 +497,12 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_methodologie_l01_lecture_texte_p02_q3",
-          "type": "mcq",
-          "prompt": "Selon la leçon, les mots et expressions doivent toujours être définis :",
+          "type": "fill_words",
+          "prompt": "Les mots et expressions d’un texte doivent toujours être définis selon le ___.",
           "options": [
-            "Selon le contexte",
-            "Selon le dictionnaire uniquement, sans tenir compte du texte",
-            "Selon l’opinion du lecteur",
-            "Selon leur premier sens venu à l’esprit"
+            "contexte",
+            "lecteur",
+            "hasard"
           ],
           "correctAnswerIndex": 0,
           "explanation": "La règle est explicite : définir toujours selon le contexte."
@@ -536,16 +522,14 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_methodologie_l01_lecture_texte_p02_q5",
-          "type": "mcq",
-          "prompt": "Quelle confusion faut-il éviter ?",
+          "type": "true_false",
+          "prompt": "Un mot difficile et un mot essentiel, c’est la même chose.",
           "options": [
-            "Confondre un mot difficile, qui exige un effort de compréhension, avec un mot essentiel, indispensable à la compréhension",
-            "Définir les mots selon le contexte",
-            "Numéroter les lignes du texte",
-            "Recenser les connecteurs logiques"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Les deux notions sont distinctes dans les définitions de la leçon."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : un mot difficile exige un effort de compréhension ; un mot essentiel est indispensable à la compréhension du texte."
         },
         {
           "id": "premiere_philo_methodologie_l01_lecture_texte_p02_q6",
@@ -659,15 +643,14 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
           "paragraphText": "Connecteurs relevés dans un texte d’Epictète.\n• Si : supposition\n• Donc : conséquence\n• Car : justification",
           "exercise": {
             "id": "premiere_philo_methodologie_l01_lecture_texte_p03_q3",
-            "type": "mcq",
-            "prompt": "Dans le texte d’Epictète, « car » a pour fonction :",
+            "type": "fill_words",
+            "prompt": "Dans un texte argumentatif, le connecteur « car » a pour fonction la ___.",
             "options": [
-              "La comparaison",
-              "La restriction",
-              "La conséquence",
-              "La justification"
+              "justification",
+              "restriction",
+              "comparaison"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "« Car » introduit une raison : il marque la justification."
           }
         },
@@ -680,16 +663,14 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
           "paragraphText": "Autres connecteurs du même texte.\n• Comme : comparaison\n• Et : addition, énumération\n• Ne… que : restriction",
           "exercise": {
             "id": "premiere_philo_methodologie_l01_lecture_texte_p03_q4",
-            "type": "mcq",
-            "prompt": "Dans le texte d’Epictète, « ne… que » marque :",
+            "type": "true_false",
+            "prompt": "La tournure « ne… que » marque la restriction.",
             "options": [
-              "La restriction",
-              "L’addition",
-              "La supposition",
-              "La cause"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "« Ne… que » limite la portée de l’affirmation : il marque la restriction."
+            "explanation": "Vrai : « ne… que » signifie « seulement » ; elle limite ce qui est dit."
           }
         },
         {
@@ -722,15 +703,14 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
           "paragraphText": "Piège : attribuer à un connecteur une fonction qu’il n’a pas dans le texte.\nDans le texte d’Epictète, « donc » marque la conséquence et non la cause ; « comme » marque la comparaison.",
           "exercise": {
             "id": "premiere_philo_methodologie_l01_lecture_texte_p03_q6",
-            "type": "mcq",
-            "prompt": "Dans le texte d’Epictète, « donc » marque :",
+            "type": "fill_words",
+            "prompt": "Le connecteur « donc » marque la ___.",
             "options": [
-              "La cause",
-              "La comparaison",
-              "La conséquence",
-              "La concession"
+              "conséquence",
+              "cause",
+              "concession"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "« Donc » introduit ce qui découle de ce qui précède : il marque la conséquence."
           }
         },
@@ -796,29 +776,26 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_methodologie_l01_lecture_texte_p03_q3",
-          "type": "mcq",
-          "prompt": "Dans le texte d’Epictète, « car » a pour fonction :",
+          "type": "fill_words",
+          "prompt": "Dans un texte argumentatif, le connecteur « car » a pour fonction la ___.",
           "options": [
-            "La comparaison",
-            "La restriction",
-            "La conséquence",
-            "La justification"
+            "justification",
+            "restriction",
+            "comparaison"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "« Car » introduit une raison : il marque la justification."
         },
         {
           "id": "premiere_philo_methodologie_l01_lecture_texte_p03_q4",
-          "type": "mcq",
-          "prompt": "Dans le texte d’Epictète, « ne… que » marque :",
+          "type": "true_false",
+          "prompt": "La tournure « ne… que » marque la restriction.",
           "options": [
-            "La restriction",
-            "L’addition",
-            "La supposition",
-            "La cause"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "« Ne… que » limite la portée de l’affirmation : il marque la restriction."
+          "explanation": "Vrai : « ne… que » signifie « seulement » ; elle limite ce qui est dit."
         },
         {
           "id": "premiere_philo_methodologie_l01_lecture_texte_p03_q5",
@@ -835,15 +812,14 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_methodologie_l01_lecture_texte_p03_q6",
-          "type": "mcq",
-          "prompt": "Dans le texte d’Epictète, « donc » marque :",
+          "type": "fill_words",
+          "prompt": "Le connecteur « donc » marque la ___.",
           "options": [
-            "La cause",
-            "La comparaison",
-            "La conséquence",
-            "La concession"
+            "conséquence",
+            "cause",
+            "concession"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "« Donc » introduit ce qui découle de ce qui précède : il marque la conséquence."
         },
         {
@@ -901,16 +877,14 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
           "paragraphText": "• Problématique : ensemble constitué des items de la grille de lecture.\n• Grille de lecture : questionnaire permettant de dégager les items : thème, problème, thèse, antithèse, intention, enjeu, structure logique.",
           "exercise": {
             "id": "premiere_philo_methodologie_l01_lecture_texte_p04_q1",
-            "type": "mcq",
-            "prompt": "La problématique est :",
+            "type": "true_false",
+            "prompt": "La problématique est la question à laquelle répond l’auteur.",
             "options": [
-              "La question à laquelle répond l’auteur",
-              "L’ensemble constitué des items de la grille de lecture",
-              "La position de l’auteur",
-              "L’objectif lointain de l’auteur"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La problématique rassemble tous les items de la grille de lecture."
+            "explanation": "Faux : la question est le problème ; la problématique est l’ensemble des items de la grille de lecture (thème, problème, thèse, antithèse, intention, enjeu, structure)."
           }
         },
         {
@@ -922,15 +896,14 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
           "paragraphText": "• Thème : ce dont parle le texte. Question : de quoi parle le texte ?\n• Problème : question à laquelle l’auteur apporte une réponse. Question : à quelle question répond l’auteur ?",
           "exercise": {
             "id": "premiere_philo_methodologie_l01_lecture_texte_p04_q2",
-            "type": "mcq",
-            "prompt": "Le problème, dans la grille de lecture, est :",
+            "type": "fill_words",
+            "prompt": "Dans la grille de lecture, le problème est la question à laquelle l’auteur apporte une ___.",
             "options": [
-              "Ce dont parle le texte",
-              "La position de l’auteur",
-              "La question à laquelle l’auteur apporte une réponse",
-              "Le point de vue opposé à celui de l’auteur"
+              "réponse",
+              "citation",
+              "date"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le problème est la question à laquelle l’auteur répond ; la réponse est la thèse."
           }
         },
@@ -943,15 +916,14 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
           "paragraphText": "• Thèse : position de l’auteur, réponse qu’il apporte au problème.\n• Antithèse : point de vue opposé ou différent de celui de l’auteur.",
           "exercise": {
             "id": "premiere_philo_methodologie_l01_lecture_texte_p04_q3",
-            "type": "mcq",
-            "prompt": "L’antithèse est :",
+            "type": "fill_words",
+            "prompt": "L’___ est le point de vue opposé ou différent de celui de l’auteur.",
             "options": [
-              "La réponse de l’auteur au problème",
-              "L’objectif immédiat de l’auteur",
-              "La valeur du texte",
-              "Le point de vue opposé ou différent de celui de l’auteur"
+              "antithèse",
+              "intention",
+              "enjeu"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "L’antithèse est la position contraire à celle de l’auteur."
           }
         },
@@ -1054,41 +1026,37 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_philo_methodologie_l01_lecture_texte_p04_q1",
-          "type": "mcq",
-          "prompt": "La problématique est :",
+          "type": "true_false",
+          "prompt": "La problématique est la question à laquelle répond l’auteur.",
           "options": [
-            "La question à laquelle répond l’auteur",
-            "L’ensemble constitué des items de la grille de lecture",
-            "La position de l’auteur",
-            "L’objectif lointain de l’auteur"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La problématique rassemble tous les items de la grille de lecture."
+          "explanation": "Faux : la question est le problème ; la problématique est l’ensemble des items de la grille de lecture (thème, problème, thèse, antithèse, intention, enjeu, structure)."
         },
         {
           "id": "premiere_philo_methodologie_l01_lecture_texte_p04_q2",
-          "type": "mcq",
-          "prompt": "Le problème, dans la grille de lecture, est :",
+          "type": "fill_words",
+          "prompt": "Dans la grille de lecture, le problème est la question à laquelle l’auteur apporte une ___.",
           "options": [
-            "Ce dont parle le texte",
-            "La position de l’auteur",
-            "La question à laquelle l’auteur apporte une réponse",
-            "Le point de vue opposé à celui de l’auteur"
+            "réponse",
+            "citation",
+            "date"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le problème est la question à laquelle l’auteur répond ; la réponse est la thèse."
         },
         {
           "id": "premiere_philo_methodologie_l01_lecture_texte_p04_q3",
-          "type": "mcq",
-          "prompt": "L’antithèse est :",
+          "type": "fill_words",
+          "prompt": "L’___ est le point de vue opposé ou différent de celui de l’auteur.",
           "options": [
-            "La réponse de l’auteur au problème",
-            "L’objectif immédiat de l’auteur",
-            "La valeur du texte",
-            "Le point de vue opposé ou différent de celui de l’auteur"
+            "antithèse",
+            "intention",
+            "enjeu"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "L’antithèse est la position contraire à celle de l’auteur."
         },
         {
@@ -1185,15 +1153,14 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
           "paragraphText": "• Intention : objectif immédiat, manifeste de l’auteur.\nQuestion de la grille : quel est l’objectif immédiat de l’auteur ?",
           "exercise": {
             "id": "premiere_philo_methodologie_l01_lecture_texte_p05_q1",
-            "type": "mcq",
-            "prompt": "L’intention est :",
+            "type": "fill_words",
+            "prompt": "L’intention est l’objectif ___, manifeste de l’auteur.",
             "options": [
-              "L’objectif lointain de l’auteur",
-              "L’objectif immédiat, manifeste de l’auteur",
-              "Une articulation du texte",
-              "La position contraire à celle de l’auteur"
+              "immédiat",
+              "lointain",
+              "caché"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Immédiat et manifeste : c’est l’intention ; lointain : c’est l’enjeu."
           }
         },
@@ -1206,15 +1173,14 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
           "paragraphText": "• Enjeu : objectif lointain de l’auteur, valeur ou intérêt suscité par le texte.\nQuestion de la grille : quel est l’intérêt du texte ?",
           "exercise": {
             "id": "premiere_philo_methodologie_l01_lecture_texte_p05_q2",
-            "type": "mcq",
-            "prompt": "L’enjeu désigne :",
+            "type": "fill_words",
+            "prompt": "L’enjeu est l’objectif ___ de l’auteur, la valeur ou l’intérêt du texte.",
             "options": [
-              "Ce dont parle le texte",
-              "La réponse de l’auteur au problème",
-              "L’objectif lointain de l’auteur, la valeur ou l’intérêt du texte",
-              "Les mouvements du texte"
+              "lointain",
+              "immédiat",
+              "secret"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "L’enjeu est l’objectif lointain, la valeur ou l’intérêt suscité par le texte."
           }
         },
@@ -1227,16 +1193,14 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
           "paragraphText": "• Structure logique : identifier les différents mouvements du texte et énoncer leurs idées principales.\nQuestion de la grille : quelles sont les différentes articulations du texte ?",
           "exercise": {
             "id": "premiere_philo_methodologie_l01_lecture_texte_p05_q3",
-            "type": "mcq",
-            "prompt": "Dégager la structure logique, c’est :",
+            "type": "true_false",
+            "prompt": "Dégager la structure logique, c’est identifier les mouvements du texte et énoncer leurs idées principales.",
             "options": [
-              "Définir les mots difficiles",
-              "Apprécier la cohérence interne du texte",
-              "Confronter l’auteur à d’autres auteurs",
-              "Identifier les mouvements du texte et énoncer leurs idées principales"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La structure logique découpe le texte en mouvements avec leurs idées principales."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : chaque mouvement est délimité et résumé par son idée principale."
           }
         },
         {
@@ -1338,42 +1302,38 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_philo_methodologie_l01_lecture_texte_p05_q1",
-          "type": "mcq",
-          "prompt": "L’intention est :",
+          "type": "fill_words",
+          "prompt": "L’intention est l’objectif ___, manifeste de l’auteur.",
           "options": [
-            "L’objectif lointain de l’auteur",
-            "L’objectif immédiat, manifeste de l’auteur",
-            "Une articulation du texte",
-            "La position contraire à celle de l’auteur"
+            "immédiat",
+            "lointain",
+            "caché"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Immédiat et manifeste : c’est l’intention ; lointain : c’est l’enjeu."
         },
         {
           "id": "premiere_philo_methodologie_l01_lecture_texte_p05_q2",
-          "type": "mcq",
-          "prompt": "L’enjeu désigne :",
+          "type": "fill_words",
+          "prompt": "L’enjeu est l’objectif ___ de l’auteur, la valeur ou l’intérêt du texte.",
           "options": [
-            "Ce dont parle le texte",
-            "La réponse de l’auteur au problème",
-            "L’objectif lointain de l’auteur, la valeur ou l’intérêt du texte",
-            "Les mouvements du texte"
+            "lointain",
+            "immédiat",
+            "secret"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "L’enjeu est l’objectif lointain, la valeur ou l’intérêt suscité par le texte."
         },
         {
           "id": "premiere_philo_methodologie_l01_lecture_texte_p05_q3",
-          "type": "mcq",
-          "prompt": "Dégager la structure logique, c’est :",
+          "type": "true_false",
+          "prompt": "Dégager la structure logique, c’est identifier les mouvements du texte et énoncer leurs idées principales.",
           "options": [
-            "Définir les mots difficiles",
-            "Apprécier la cohérence interne du texte",
-            "Confronter l’auteur à d’autres auteurs",
-            "Identifier les mouvements du texte et énoncer leurs idées principales"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La structure logique découpe le texte en mouvements avec leurs idées principales."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : chaque mouvement est délimité et résumé par son idée principale."
         },
         {
           "id": "premiere_philo_methodologie_l01_lecture_texte_p05_q4",
@@ -1511,15 +1471,14 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
           "paragraphText": "• Illustrations : exemples, références ou données par lesquels l’auteur met en évidence son idée.\n• Concepts : termes qui renvoient à une ou plusieurs idées de l’auteur.\n• Allusions : sous-entendus, présupposés relatifs à une personne ou à une chose sans être explicitement formulés.",
           "exercise": {
             "id": "premiere_philo_methodologie_l01_lecture_texte_p06_q3",
-            "type": "mcq",
-            "prompt": "Les allusions sont :",
+            "type": "fill_words",
+            "prompt": "Les allusions sont des sous-entendus, des ___ non explicitement formulés.",
             "options": [
-              "Les idées essentielles des mouvements",
-              "Les termes qui renvoient aux idées de l’auteur",
-              "Les exemples de l’auteur",
-              "Des sous-entendus, des présupposés non explicitement formulés"
+              "présupposés",
+              "exemples",
+              "titres"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Allusion : sous-entendu ou présupposé qui n’est pas explicitement formulé."
           }
         },
@@ -1532,13 +1491,12 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
           "paragraphText": "• Critique du texte : évaluation de l’intérêt du texte.\nElle comporte deux parties : la critique interne et la critique externe.",
           "exercise": {
             "id": "premiere_philo_methodologie_l01_lecture_texte_p06_q4",
-            "type": "mcq",
-            "prompt": "La critique du texte est :",
+            "type": "fill_words",
+            "prompt": "La critique du texte est l’évaluation de l’___ du texte.",
             "options": [
-              "L’évaluation de l’intérêt du texte",
-              "La clarification des idées du texte",
-              "Le recensement des connecteurs",
-              "La dégagée de la problématique"
+              "intérêt",
+              "orthographe",
+              "auteur"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Critiquer, ici, c’est évaluer l’intérêt du texte, en deux parties."
@@ -1574,16 +1532,14 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
           "paragraphText": "Piège : confronter l’auteur à d’autres auteurs en parlant de critique interne.\nLa confrontation à d’autres auteurs et au vécu relève de la critique externe ; la cohérence interne relève de la critique interne.",
           "exercise": {
             "id": "premiere_philo_methodologie_l01_lecture_texte_p06_q6",
-            "type": "mcq",
-            "prompt": "Examiner la congruence entre le mode d’argumentation et l’intention de l’auteur relève de :",
+            "type": "true_false",
+            "prompt": "Examiner la congruence entre le mode d’argumentation et l’intention de l’auteur relève de la critique externe.",
             "options": [
-              "La critique externe",
-              "L’explication littérale",
-              "La critique interne",
-              "L’explication méthodique"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La congruence argumentation et intention fait partie de la critique interne, définie dans la leçon."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : cela relève de la critique interne ; la critique externe confronte la position de l’auteur à celle d’autres auteurs et au vécu."
           }
         },
         {
@@ -1669,26 +1625,24 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_methodologie_l01_lecture_texte_p06_q3",
-          "type": "mcq",
-          "prompt": "Les allusions sont :",
+          "type": "fill_words",
+          "prompt": "Les allusions sont des sous-entendus, des ___ non explicitement formulés.",
           "options": [
-            "Les idées essentielles des mouvements",
-            "Les termes qui renvoient aux idées de l’auteur",
-            "Les exemples de l’auteur",
-            "Des sous-entendus, des présupposés non explicitement formulés"
+            "présupposés",
+            "exemples",
+            "titres"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Allusion : sous-entendu ou présupposé qui n’est pas explicitement formulé."
         },
         {
           "id": "premiere_philo_methodologie_l01_lecture_texte_p06_q4",
-          "type": "mcq",
-          "prompt": "La critique du texte est :",
+          "type": "fill_words",
+          "prompt": "La critique du texte est l’évaluation de l’___ du texte.",
           "options": [
-            "L’évaluation de l’intérêt du texte",
-            "La clarification des idées du texte",
-            "Le recensement des connecteurs",
-            "La dégagée de la problématique"
+            "intérêt",
+            "orthographe",
+            "auteur"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Critiquer, ici, c’est évaluer l’intérêt du texte, en deux parties."
@@ -1708,16 +1662,14 @@ export const PHILO_1ERE_L01_LECTURE_TEXTE: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_methodologie_l01_lecture_texte_p06_q6",
-          "type": "mcq",
-          "prompt": "Examiner la congruence entre le mode d’argumentation et l’intention de l’auteur relève de :",
+          "type": "true_false",
+          "prompt": "Examiner la congruence entre le mode d’argumentation et l’intention de l’auteur relève de la critique externe.",
           "options": [
-            "La critique externe",
-            "L’explication littérale",
-            "La critique interne",
-            "L’explication méthodique"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La congruence argumentation et intention fait partie de la critique interne, définie dans la leçon."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : cela relève de la critique interne ; la critique externe confronte la position de l’auteur à celle d’autres auteurs et au vécu."
         },
         {
           "id": "premiere_philo_methodologie_l01_lecture_texte_p06_q7",

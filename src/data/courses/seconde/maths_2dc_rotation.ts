@@ -62,16 +62,15 @@ export const MATHS_2DC_GEO_L14_ROTATION: CurriculumChapter = {
           "paragraphText": "Le centre ne bouge pas : $r(O)=O$.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l14_rotation_p01_q2",
-            "type": "mcq",
-            "prompt": "Quelle est l'image du centre $O$ par $r(O;\\alpha)$ ?",
+            "type": "fill_words",
+            "prompt": "Par la rotation $r(O;\\alpha)$, l'image du centre $O$ est ___.",
             "options": [
               "$O$ lui-même",
-              "Le symétrique de $O$",
-              "Aucun point",
-              "Un point à la distance $\\alpha$ de $O$"
+              "le symétrique de $O$",
+              "aucun point"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Par définition, si $M=O$ alors $M'=O$."
+            "explanation": "Le centre d'une rotation est invariant."
           }
         },
         {
@@ -104,16 +103,14 @@ export const MATHS_2DC_GEO_L14_ROTATION: CurriculumChapter = {
           "paragraphText": "Une rotation d'angle $\\pi$ envoie $M$ de l'autre côté de $O$, à la même distance.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l14_rotation_p01_q4",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que la rotation $r(O;\\pi)$ ?",
+            "type": "true_false",
+            "prompt": "La rotation $r(O;\\pi)$ est la symétrie de centre $O$.",
             "options": [
-              "Le quart de tour direct",
-              "La symétrie de centre $O$",
-              "L'identité du plan",
-              "Une homothétie de rapport $2$"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "$O$ est le milieu de $[MM']$."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c'est le demi-tour de centre $O$."
           }
         },
         {
@@ -125,16 +122,15 @@ export const MATHS_2DC_GEO_L14_ROTATION: CurriculumChapter = {
           "paragraphText": "• $\\frac{\\pi}{2}$ : quart de tour direct.\n• $-\\frac{\\pi}{2}$ : quart de tour indirect.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l14_rotation_p01_q5",
-            "type": "mcq",
-            "prompt": "Comment appelle-t-on la rotation d'angle $-\\dfrac{\\pi}{2}$ ?",
+            "type": "fill_words",
+            "prompt": "La rotation d'angle $-\\dfrac{\\pi}{2}$ s'appelle le quart de tour ___.",
             "options": [
-              "Le quart de tour direct",
-              "Le quart de tour indirect",
-              "Le demi-tour",
-              "La symétrie axiale"
+              "indirect",
+              "direct",
+              "complet"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le signe moins indique le sens des aiguilles d'une montre."
+            "correctAnswerIndex": 0,
+            "explanation": "Angle négatif : sens des aiguilles d'une montre."
           }
         },
         {
@@ -196,16 +192,15 @@ export const MATHS_2DC_GEO_L14_ROTATION: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_l14_rotation_p01_q2",
-          "type": "mcq",
-          "prompt": "Quelle est l'image du centre $O$ par $r(O;\\alpha)$ ?",
+          "type": "fill_words",
+          "prompt": "Par la rotation $r(O;\\alpha)$, l'image du centre $O$ est ___.",
           "options": [
             "$O$ lui-même",
-            "Le symétrique de $O$",
-            "Aucun point",
-            "Un point à la distance $\\alpha$ de $O$"
+            "le symétrique de $O$",
+            "aucun point"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Par définition, si $M=O$ alors $M'=O$."
+          "explanation": "Le centre d'une rotation est invariant."
         },
         {
           "id": "seconde_c_maths_geometrie_l14_rotation_p01_q3",
@@ -222,29 +217,26 @@ export const MATHS_2DC_GEO_L14_ROTATION: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_l14_rotation_p01_q4",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que la rotation $r(O;\\pi)$ ?",
+          "type": "true_false",
+          "prompt": "La rotation $r(O;\\pi)$ est la symétrie de centre $O$.",
           "options": [
-            "Le quart de tour direct",
-            "La symétrie de centre $O$",
-            "L'identité du plan",
-            "Une homothétie de rapport $2$"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "$O$ est le milieu de $[MM']$."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c'est le demi-tour de centre $O$."
         },
         {
           "id": "seconde_c_maths_geometrie_l14_rotation_p01_q5",
-          "type": "mcq",
-          "prompt": "Comment appelle-t-on la rotation d'angle $-\\dfrac{\\pi}{2}$ ?",
+          "type": "fill_words",
+          "prompt": "La rotation d'angle $-\\dfrac{\\pi}{2}$ s'appelle le quart de tour ___.",
           "options": [
-            "Le quart de tour direct",
-            "Le quart de tour indirect",
-            "Le demi-tour",
-            "La symétrie axiale"
+            "indirect",
+            "direct",
+            "complet"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le signe moins indique le sens des aiguilles d'une montre."
+          "correctAnswerIndex": 0,
+          "explanation": "Angle négatif : sens des aiguilles d'une montre."
         },
         {
           "id": "seconde_c_maths_geometrie_l14_rotation_p01_q6",
@@ -301,16 +293,15 @@ export const MATHS_2DC_GEO_L14_ROTATION: CurriculumChapter = {
           "paragraphText": "Si $r(A)=B$, alors $OA=OB$ : $O$ est à égale distance de $A$ et de $B$.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l14_rotation_p02_q1",
-            "type": "mcq",
-            "prompt": "Si $r$, de centre $O$, transforme $A$ en $B\\neq A$, où se trouve $O$ ?",
+            "type": "fill_words",
+            "prompt": "Si une rotation de centre $O$ transforme $A$ en $B\\neq A$, alors $O$ est sur la ___ de $[AB]$.",
             "options": [
-              "Au milieu de $[AB]$, toujours",
-              "Sur la droite $(AB)$",
-              "Sur la médiatrice de $[AB]$",
-              "Sur le cercle de diamètre $[AB]$"
+              "médiatrice",
+              "diagonale",
+              "tangente"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Un point équidistant de $A$ et $B$ est sur la médiatrice de $[AB]$."
+            "correctAnswerIndex": 0,
+            "explanation": "$OA=OB$ : $O$ est équidistant de $A$ et de $B$."
           }
         },
         {
@@ -343,16 +334,15 @@ export const MATHS_2DC_GEO_L14_ROTATION: CurriculumChapter = {
           "paragraphText": "$\\pi$ radians correspondent à $180°$.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l14_rotation_p02_q3",
-            "type": "mcq",
-            "prompt": "Combien de degrés mesure un angle de $\\dfrac{2\\pi}{3}$ ?",
+            "type": "fill_words",
+            "prompt": "Un angle de $\\dfrac{2\\pi}{3}$ radians mesure ___.",
             "options": [
-              "$60°$",
-              "$90°$",
               "$120°$",
+              "$60°$",
               "$150°$"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "$\\frac23\\times180°=120°$."
+            "correctAnswerIndex": 0,
+            "explanation": "$\\pi$ rad $=180°$, donc $\\dfrac{2\\pi}{3}=\\dfrac{2\\times180°}{3}=120°$."
           }
         },
         {
@@ -364,16 +354,14 @@ export const MATHS_2DC_GEO_L14_ROTATION: CurriculumChapter = {
           "paragraphText": "Toute rotation d'angle non nul a un unique point invariant : son centre.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l14_rotation_p02_q4",
-            "type": "mcq",
-            "prompt": "Combien de points invariants a une rotation d'angle non nul ?",
+            "type": "true_false",
+            "prompt": "Une rotation d'angle non nul a une infinité de points invariants.",
             "options": [
-              "Aucun",
-              "Un seul : son centre",
-              "Deux",
-              "Une infinité"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Tout autre point tourne autour du centre."
+            "explanation": "Faux : son seul point invariant est son centre."
           }
         },
         {
@@ -443,16 +431,15 @@ export const MATHS_2DC_GEO_L14_ROTATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_c_maths_geometrie_l14_rotation_p02_q1",
-          "type": "mcq",
-          "prompt": "Si $r$, de centre $O$, transforme $A$ en $B\\neq A$, où se trouve $O$ ?",
+          "type": "fill_words",
+          "prompt": "Si une rotation de centre $O$ transforme $A$ en $B\\neq A$, alors $O$ est sur la ___ de $[AB]$.",
           "options": [
-            "Au milieu de $[AB]$, toujours",
-            "Sur la droite $(AB)$",
-            "Sur la médiatrice de $[AB]$",
-            "Sur le cercle de diamètre $[AB]$"
+            "médiatrice",
+            "diagonale",
+            "tangente"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Un point équidistant de $A$ et $B$ est sur la médiatrice de $[AB]$."
+          "correctAnswerIndex": 0,
+          "explanation": "$OA=OB$ : $O$ est équidistant de $A$ et de $B$."
         },
         {
           "id": "seconde_c_maths_geometrie_l14_rotation_p02_q2",
@@ -469,29 +456,26 @@ export const MATHS_2DC_GEO_L14_ROTATION: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_l14_rotation_p02_q3",
-          "type": "mcq",
-          "prompt": "Combien de degrés mesure un angle de $\\dfrac{2\\pi}{3}$ ?",
+          "type": "fill_words",
+          "prompt": "Un angle de $\\dfrac{2\\pi}{3}$ radians mesure ___.",
           "options": [
-            "$60°$",
-            "$90°$",
             "$120°$",
+            "$60°$",
             "$150°$"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "$\\frac23\\times180°=120°$."
+          "correctAnswerIndex": 0,
+          "explanation": "$\\pi$ rad $=180°$, donc $\\dfrac{2\\pi}{3}=\\dfrac{2\\times180°}{3}=120°$."
         },
         {
           "id": "seconde_c_maths_geometrie_l14_rotation_p02_q4",
-          "type": "mcq",
-          "prompt": "Combien de points invariants a une rotation d'angle non nul ?",
+          "type": "true_false",
+          "prompt": "Une rotation d'angle non nul a une infinité de points invariants.",
           "options": [
-            "Aucun",
-            "Un seul : son centre",
-            "Deux",
-            "Une infinité"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Tout autre point tourne autour du centre."
+          "explanation": "Faux : son seul point invariant est son centre."
         },
         {
           "id": "seconde_c_maths_geometrie_l14_rotation_p02_q5",
@@ -561,16 +545,15 @@ export const MATHS_2DC_GEO_L14_ROTATION: CurriculumChapter = {
           "paragraphText": "Une rotation conserve les distances : $M'N'=MN$.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l14_rotation_p03_q1",
-            "type": "mcq",
-            "prompt": "Si $r(M)=M'$ et $r(N)=N'$, alors :",
+            "type": "fill_words",
+            "prompt": "Si une rotation transforme $M$ en $M'$ et $N$ en $N'$, alors $M'N'=$ ___.",
             "options": [
-              "$M'N'=\\alpha\\,MN$",
-              "$M'N'=2\\,MN$",
-              "$M'N'=MN$",
-              "$M'N'=MN+\\alpha$"
+              "$MN$",
+              "$2\\,MN$",
+              "$\\alpha\\,MN$"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Une rotation ne déforme pas les figures."
+            "correctAnswerIndex": 0,
+            "explanation": "Une rotation conserve les distances."
           }
         },
         {
@@ -582,16 +565,14 @@ export const MATHS_2DC_GEO_L14_ROTATION: CurriculumChapter = {
           "paragraphText": "Le vecteur $\\overrightarrow{MN}$ tourne de $\\alpha$ pour devenir $\\overrightarrow{M'N'}$.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l14_rotation_p03_q2",
-            "type": "mcq",
-            "prompt": "Pour une rotation d'angle $\\alpha$, que vaut $\\mathrm{Mes}(\\overrightarrow{MN};\\overrightarrow{M'N'})$ ?",
+            "type": "true_false",
+            "prompt": "Pour une rotation d'angle $\\alpha$ qui transforme $M$ en $M'$ et $N$ en $N'$, on a $\\mathrm{Mes}(\\overrightarrow{MN};\\overrightarrow{M'N'})=\\alpha$.",
             "options": [
-              "$-\\alpha$",
-              "$0$",
-              "$2\\alpha$",
-              "$\\alpha$"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Tous les vecteurs tournent du même angle."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : tout vecteur tourne de l'angle de la rotation."
           }
         },
         {
@@ -703,29 +684,26 @@ export const MATHS_2DC_GEO_L14_ROTATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_c_maths_geometrie_l14_rotation_p03_q1",
-          "type": "mcq",
-          "prompt": "Si $r(M)=M'$ et $r(N)=N'$, alors :",
+          "type": "fill_words",
+          "prompt": "Si une rotation transforme $M$ en $M'$ et $N$ en $N'$, alors $M'N'=$ ___.",
           "options": [
-            "$M'N'=\\alpha\\,MN$",
-            "$M'N'=2\\,MN$",
-            "$M'N'=MN$",
-            "$M'N'=MN+\\alpha$"
+            "$MN$",
+            "$2\\,MN$",
+            "$\\alpha\\,MN$"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Une rotation ne déforme pas les figures."
+          "correctAnswerIndex": 0,
+          "explanation": "Une rotation conserve les distances."
         },
         {
           "id": "seconde_c_maths_geometrie_l14_rotation_p03_q2",
-          "type": "mcq",
-          "prompt": "Pour une rotation d'angle $\\alpha$, que vaut $\\mathrm{Mes}(\\overrightarrow{MN};\\overrightarrow{M'N'})$ ?",
+          "type": "true_false",
+          "prompt": "Pour une rotation d'angle $\\alpha$ qui transforme $M$ en $M'$ et $N$ en $N'$, on a $\\mathrm{Mes}(\\overrightarrow{MN};\\overrightarrow{M'N'})=\\alpha$.",
           "options": [
-            "$-\\alpha$",
-            "$0$",
-            "$2\\alpha$",
-            "$\\alpha$"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Tous les vecteurs tournent du même angle."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : tout vecteur tourne de l'angle de la rotation."
         },
         {
           "id": "seconde_c_maths_geometrie_l14_rotation_p03_q3",
@@ -842,16 +820,15 @@ export const MATHS_2DC_GEO_L14_ROTATION: CurriculumChapter = {
           "paragraphText": "Une droite est déterminée par deux de ses points.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l14_rotation_p04_q2",
-            "type": "mcq",
-            "prompt": "Combien d'images de points faut-il construire pour obtenir l'image d'une droite ?",
+            "type": "fill_words",
+            "prompt": "Pour construire l'image d'une droite par une rotation, il suffit de construire les images de ___ de ses points.",
             "options": [
-              "Un seul",
-              "Trois",
-              "Une infinité",
-              "Deux"
+              "deux",
+              "trois",
+              "tous"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "On construit $A'$ et $B'$, puis on trace $(A'B')$."
+            "correctAnswerIndex": 0,
+            "explanation": "L'image d'une droite est une droite, déterminée par deux points."
           }
         },
         {
@@ -863,16 +840,14 @@ export const MATHS_2DC_GEO_L14_ROTATION: CurriculumChapter = {
           "paragraphText": "L'image de $[AB]$ est $[A'B']$, de même longueur.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l14_rotation_p04_q3",
-            "type": "mcq",
-            "prompt": "$AB=5$ cm. Quelle est la longueur de l'image de $[AB]$ par une rotation ?",
+            "type": "true_false",
+            "prompt": "$AB=5$ cm. Par une rotation, la longueur de l'image de $[AB]$ dépend de l'angle de la rotation.",
             "options": [
-              "$10$ cm",
-              "$2{,}5$ cm",
-              "$5$ cm",
-              "Elle dépend de l'angle"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Une rotation conserve les distances."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle vaut toujours $5$ cm, une rotation conserve les longueurs."
           }
         },
         {
@@ -884,16 +859,15 @@ export const MATHS_2DC_GEO_L14_ROTATION: CurriculumChapter = {
           "paragraphText": "L'image du cercle de centre $O$ et de rayon $R$ est le cercle de centre $r(O)$ et de rayon $R$.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l14_rotation_p04_q4",
-            "type": "mcq",
-            "prompt": "Quel est le rayon de l'image d'un cercle de rayon $3$ cm ?",
+            "type": "fill_words",
+            "prompt": "Par une rotation, l'image d'un cercle de rayon $3$ cm est un cercle de rayon ___.",
             "options": [
-              "$6$ cm",
-              "$1{,}5$ cm",
               "$3$ cm",
-              "$9$ cm"
+              "$6$ cm",
+              "$1{,}5$ cm"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le rayon ne change pas."
+            "correctAnswerIndex": 0,
+            "explanation": "Son centre est l'image du centre, et le rayon est conservé."
           }
         },
         {
@@ -976,42 +950,38 @@ export const MATHS_2DC_GEO_L14_ROTATION: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_l14_rotation_p04_q2",
-          "type": "mcq",
-          "prompt": "Combien d'images de points faut-il construire pour obtenir l'image d'une droite ?",
+          "type": "fill_words",
+          "prompt": "Pour construire l'image d'une droite par une rotation, il suffit de construire les images de ___ de ses points.",
           "options": [
-            "Un seul",
-            "Trois",
-            "Une infinité",
-            "Deux"
+            "deux",
+            "trois",
+            "tous"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "On construit $A'$ et $B'$, puis on trace $(A'B')$."
+          "correctAnswerIndex": 0,
+          "explanation": "L'image d'une droite est une droite, déterminée par deux points."
         },
         {
           "id": "seconde_c_maths_geometrie_l14_rotation_p04_q3",
-          "type": "mcq",
-          "prompt": "$AB=5$ cm. Quelle est la longueur de l'image de $[AB]$ par une rotation ?",
+          "type": "true_false",
+          "prompt": "$AB=5$ cm. Par une rotation, la longueur de l'image de $[AB]$ dépend de l'angle de la rotation.",
           "options": [
-            "$10$ cm",
-            "$2{,}5$ cm",
-            "$5$ cm",
-            "Elle dépend de l'angle"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Une rotation conserve les distances."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle vaut toujours $5$ cm, une rotation conserve les longueurs."
         },
         {
           "id": "seconde_c_maths_geometrie_l14_rotation_p04_q4",
-          "type": "mcq",
-          "prompt": "Quel est le rayon de l'image d'un cercle de rayon $3$ cm ?",
+          "type": "fill_words",
+          "prompt": "Par une rotation, l'image d'un cercle de rayon $3$ cm est un cercle de rayon ___.",
           "options": [
-            "$6$ cm",
-            "$1{,}5$ cm",
             "$3$ cm",
-            "$9$ cm"
+            "$6$ cm",
+            "$1{,}5$ cm"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le rayon ne change pas."
+          "correctAnswerIndex": 0,
+          "explanation": "Son centre est l'image du centre, et le rayon est conservé."
         },
         {
           "id": "seconde_c_maths_geometrie_l14_rotation_p04_q5",
@@ -1081,16 +1051,15 @@ export const MATHS_2DC_GEO_L14_ROTATION: CurriculumChapter = {
           "paragraphText": "Une rotation conserve les distances, les angles orientés, le milieu, l'alignement, le parallélisme, l'orthogonalité et le contact.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l14_rotation_p05_q1",
-            "type": "mcq",
-            "prompt": "Laquelle de ces propriétés une rotation conserve-t-elle ?",
+            "type": "fill_words",
+            "prompt": "Une rotation conserve le ___ d'un segment.",
             "options": [
-              "La direction des droites",
-              "Le milieu d'un segment",
-              "La position de chaque point",
-              "Le sens des vecteurs"
+              "milieu",
+              "support",
+              "sens"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les directions tournent, mais le milieu va sur le milieu."
+            "correctAnswerIndex": 0,
+            "explanation": "Elle conserve aussi les longueurs, les angles et les aires."
           }
         },
         {
@@ -1102,16 +1071,14 @@ export const MATHS_2DC_GEO_L14_ROTATION: CurriculumChapter = {
           "paragraphText": "Comme les distances sont conservées, les figures gardent leur taille.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l14_rotation_p05_q2",
-            "type": "mcq",
-            "prompt": "Un triangle d'aire $12$ cm² tourne autour d'un point. Quelle est l'aire de son image ?",
+            "type": "true_false",
+            "prompt": "Par une rotation, un triangle d'aire $12$ cm² a pour image un triangle d'aire $12$ cm².",
             "options": [
-              "$24$ cm²",
-              "$6$ cm²",
-              "Elle dépend de l'angle",
-              "$12$ cm²"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Contrairement à l'homothétie, rien n'est agrandi."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : une rotation conserve les aires."
           }
         },
         {
@@ -1207,45 +1174,41 @@ export const MATHS_2DC_GEO_L14_ROTATION: CurriculumChapter = {
           "paragraphText": "Pour une homothétie, l'image d'une droite lui est parallèle. Pour une rotation d'angle $\\alpha$, l'image fait un angle $\\alpha$ avec la droite.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l14_rotation_p05_q7",
-            "type": "mcq",
-            "prompt": "Par $r\\left(O;\\frac{\\pi}{2}\\right)$, l'image d'une droite $(D)$ est :",
+            "type": "fill_words",
+            "prompt": "Par la rotation $r\\left(O;\\frac{\\pi}{2}\\right)$, l'image d'une droite $(D)$ est ___ à $(D)$.",
             "options": [
-              "parallèle à $(D)$",
-              "perpendiculaire à $(D)$",
-              "confondue avec $(D)$",
-              "un cercle de centre $O$"
+              "perpendiculaire",
+              "parallèle",
+              "tangente"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les vecteurs directeurs tournent d'un quart de tour."
+            "correctAnswerIndex": 0,
+            "explanation": "Tout vecteur directeur tourne d'un quart de tour."
           }
         }
       ],
       "exercises": [
         {
           "id": "seconde_c_maths_geometrie_l14_rotation_p05_q1",
-          "type": "mcq",
-          "prompt": "Laquelle de ces propriétés une rotation conserve-t-elle ?",
+          "type": "fill_words",
+          "prompt": "Une rotation conserve le ___ d'un segment.",
           "options": [
-            "La direction des droites",
-            "Le milieu d'un segment",
-            "La position de chaque point",
-            "Le sens des vecteurs"
+            "milieu",
+            "support",
+            "sens"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les directions tournent, mais le milieu va sur le milieu."
+          "correctAnswerIndex": 0,
+          "explanation": "Elle conserve aussi les longueurs, les angles et les aires."
         },
         {
           "id": "seconde_c_maths_geometrie_l14_rotation_p05_q2",
-          "type": "mcq",
-          "prompt": "Un triangle d'aire $12$ cm² tourne autour d'un point. Quelle est l'aire de son image ?",
+          "type": "true_false",
+          "prompt": "Par une rotation, un triangle d'aire $12$ cm² a pour image un triangle d'aire $12$ cm².",
           "options": [
-            "$24$ cm²",
-            "$6$ cm²",
-            "Elle dépend de l'angle",
-            "$12$ cm²"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Contrairement à l'homothétie, rien n'est agrandi."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : une rotation conserve les aires."
         },
         {
           "id": "seconde_c_maths_geometrie_l14_rotation_p05_q3",
@@ -1301,16 +1264,15 @@ export const MATHS_2DC_GEO_L14_ROTATION: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_l14_rotation_p05_q7",
-          "type": "mcq",
-          "prompt": "Par $r\\left(O;\\frac{\\pi}{2}\\right)$, l'image d'une droite $(D)$ est :",
+          "type": "fill_words",
+          "prompt": "Par la rotation $r\\left(O;\\frac{\\pi}{2}\\right)$, l'image d'une droite $(D)$ est ___ à $(D)$.",
           "options": [
-            "parallèle à $(D)$",
-            "perpendiculaire à $(D)$",
-            "confondue avec $(D)$",
-            "un cercle de centre $O$"
+            "perpendiculaire",
+            "parallèle",
+            "tangente"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les vecteurs directeurs tournent d'un quart de tour."
+          "correctAnswerIndex": 0,
+          "explanation": "Tout vecteur directeur tourne d'un quart de tour."
         }
       ]
     },
@@ -1362,13 +1324,12 @@ export const MATHS_2DC_GEO_L14_ROTATION: CurriculumChapter = {
           "paragraphText": "Pour qu'une rotation de centre $A$ envoie $B$ sur $C$, il faut $AB=AC$.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l14_rotation_p06_q2",
-            "type": "mcq",
-            "prompt": "Quelle condition faut-il pour qu'une rotation de centre $A$ envoie $B$ sur $C$ ?",
+            "type": "fill_words",
+            "prompt": "Une rotation de centre $A$ ne peut envoyer $B$ sur $C$ que si $AB=$ ___.",
             "options": [
-              "$AB=AC$",
-              "$AB=BC$",
-              "$(AB)\\perp(AC)$",
-              "$A$ milieu de $[BC]$"
+              "$AC$",
+              "$BC$",
+              "$2\\,AC$"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Une rotation conserve la distance au centre."
@@ -1404,16 +1365,15 @@ export const MATHS_2DC_GEO_L14_ROTATION: CurriculumChapter = {
           "paragraphText": "$r(B)=A$ et $r(I)=J$ : le centre est sur les médiatrices de $[AB]$ et de $[IJ]$, qui sont des médianes de $ABC$.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l14_rotation_p06_q4",
-            "type": "mcq",
-            "prompt": "$ABC$ est un triangle équilatéral direct ; $I$ et $J$ sont les milieux de $[AB]$ et $[AC]$. Une rotation $r$ vérifie $r(B)=A$ et $r(I)=J$. Quel est le centre de cette rotation ?",
+            "type": "fill_words",
+            "prompt": "$ABC$ est équilatéral direct, $I$ et $J$ sont les milieux de $[AB]$ et $[AC]$. Si $r(B)=A$ et $r(I)=J$, le centre de $r$ est ___ de $ABC$.",
             "options": [
-              "Le milieu de $[BC]$",
-              "Le sommet $A$",
-              "Le centre de gravité de $ABC$",
-              "Le milieu de $[IJ]$"
+              "le centre de gravité",
+              "le milieu de $[BC]$",
+              "le sommet $A$"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Dans un triangle équilatéral, médiatrices et médianes sont confondues."
+            "correctAnswerIndex": 0,
+            "explanation": "Ce point est sur les médiatrices de $[BA]$ et de $[IJ]$."
           }
         },
         {
@@ -1446,16 +1406,14 @@ export const MATHS_2DC_GEO_L14_ROTATION: CurriculumChapter = {
           "paragraphText": "Condition : $MN=M'N'$ et $\\overrightarrow{MN}\\neq\\overrightarrow{M'N'}$.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l14_rotation_p06_q6",
-            "type": "mcq",
-            "prompt": "On a $MN=M'N'$, mais aussi $\\overrightarrow{M'N'}=\\overrightarrow{MN}$ avec $M'\\neq M$. Peut-on trouver une rotation qui envoie $M$ sur $M'$ et $N$ sur $N'$ ?",
+            "type": "true_false",
+            "prompt": "Si $\\overrightarrow{M'N'}=\\overrightarrow{MN}$ avec $M'\\neq M$, une rotation d'angle $\\pi$ envoie $M$ sur $M'$ et $N$ sur $N'$.",
             "options": [
-              "Oui, une rotation d'angle $\\pi$",
-              "Oui, une rotation d'angle $\\frac{\\pi}{2}$",
-              "Non, c'est une translation",
-              "Oui, une rotation d'angle $0$"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Tous les points glissent du même vecteur $\\overrightarrow{MM'}$."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : c'est une translation, pas une rotation."
           }
         },
         {
@@ -1496,13 +1454,12 @@ export const MATHS_2DC_GEO_L14_ROTATION: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_l14_rotation_p06_q2",
-          "type": "mcq",
-          "prompt": "Quelle condition faut-il pour qu'une rotation de centre $A$ envoie $B$ sur $C$ ?",
+          "type": "fill_words",
+          "prompt": "Une rotation de centre $A$ ne peut envoyer $B$ sur $C$ que si $AB=$ ___.",
           "options": [
-            "$AB=AC$",
-            "$AB=BC$",
-            "$(AB)\\perp(AC)$",
-            "$A$ milieu de $[BC]$"
+            "$AC$",
+            "$BC$",
+            "$2\\,AC$"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Une rotation conserve la distance au centre."
@@ -1522,16 +1479,15 @@ export const MATHS_2DC_GEO_L14_ROTATION: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_l14_rotation_p06_q4",
-          "type": "mcq",
-          "prompt": "$ABC$ est un triangle équilatéral direct ; $I$ et $J$ sont les milieux de $[AB]$ et $[AC]$. Une rotation $r$ vérifie $r(B)=A$ et $r(I)=J$. Quel est le centre de cette rotation ?",
+          "type": "fill_words",
+          "prompt": "$ABC$ est équilatéral direct, $I$ et $J$ sont les milieux de $[AB]$ et $[AC]$. Si $r(B)=A$ et $r(I)=J$, le centre de $r$ est ___ de $ABC$.",
           "options": [
-            "Le milieu de $[BC]$",
-            "Le sommet $A$",
-            "Le centre de gravité de $ABC$",
-            "Le milieu de $[IJ]$"
+            "le centre de gravité",
+            "le milieu de $[BC]$",
+            "le sommet $A$"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Dans un triangle équilatéral, médiatrices et médianes sont confondues."
+          "correctAnswerIndex": 0,
+          "explanation": "Ce point est sur les médiatrices de $[BA]$ et de $[IJ]$."
         },
         {
           "id": "seconde_c_maths_geometrie_l14_rotation_p06_q5",
@@ -1548,16 +1504,14 @@ export const MATHS_2DC_GEO_L14_ROTATION: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_l14_rotation_p06_q6",
-          "type": "mcq",
-          "prompt": "On a $MN=M'N'$, mais aussi $\\overrightarrow{M'N'}=\\overrightarrow{MN}$ avec $M'\\neq M$. Peut-on trouver une rotation qui envoie $M$ sur $M'$ et $N$ sur $N'$ ?",
+          "type": "true_false",
+          "prompt": "Si $\\overrightarrow{M'N'}=\\overrightarrow{MN}$ avec $M'\\neq M$, une rotation d'angle $\\pi$ envoie $M$ sur $M'$ et $N$ sur $N'$.",
           "options": [
-            "Oui, une rotation d'angle $\\pi$",
-            "Oui, une rotation d'angle $\\frac{\\pi}{2}$",
-            "Non, c'est une translation",
-            "Oui, une rotation d'angle $0$"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Tous les points glissent du même vecteur $\\overrightarrow{MM'}$."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c'est une translation, pas une rotation."
         },
         {
           "id": "seconde_c_maths_geometrie_l14_rotation_p06_q7",

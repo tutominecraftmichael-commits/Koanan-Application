@@ -67,15 +67,14 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
           "paragraphText": "Les soleils des indépendances a été publié en 1968.\nLa leçon le présente comme un roman particulier, original, avec son caractère révolutionnaire.",
           "exercise": {
             "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p01_q2",
-            "type": "mcq",
-            "prompt": "Les soleils des indépendances a été publié en :",
+            "type": "fill_words",
+            "prompt": "Les soleils des indépendances d'Ahmadou Kourouma a été publié en ___.",
             "options": [
-              "1945",
-              "1956",
               "1968",
+              "1945",
               "2000"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "C'est la date donnée dans la présentation de l'œuvre. L'année 2000 correspond à Allah n'est pas obligé."
           }
         },
@@ -88,16 +87,14 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
           "paragraphText": "Le style du roman se manifeste par la transcription du Malinké.\nC'est un des traits qui font son originalité selon la présentation de l'œuvre.",
           "exercise": {
             "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p01_q3",
-            "type": "mcq",
-            "prompt": "Le style de Les soleils des indépendances se manifeste par :",
+            "type": "true_false",
+            "prompt": "Le style des Soleils des indépendances se manifeste par la transcription du malinké dans le français.",
             "options": [
-              "La transcription du Malinké",
-              "Le respect des règles classiques",
-              "L'absence de tout personnage",
-              "Des vers réguliers uniquement"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La présentation de l'œuvre attribue son style à la transcription du Malinké."
+            "explanation": "Vrai : Kourouma fait passer les tournures et images du malinké dans sa langue romanesque."
           }
         },
         {
@@ -130,15 +127,14 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
           "paragraphText": "Piège : attribuer à Les soleils des indépendances la date d'une autre œuvre de Kourouma.\nAllah n'est pas obligé date de 2000, Monnê, outrage et défi de 1990, En attendant le vote des bêtes sauvages de 1998 et Quand on refuse on dit non de 2004.",
           "exercise": {
             "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p01_q5",
-            "type": "mcq",
-            "prompt": "Parmi ces œuvres de Kourouma, laquelle date de 2000 ?",
+            "type": "fill_words",
+            "prompt": "Allah n'est pas obligé, roman d'Ahmadou Kourouma, date de ___.",
             "options": [
-              "Les soleils des indépendances",
-              "Allah n'est pas obligé",
-              "Monnê, outrage et défi",
-              "Quand on refuse on dit non"
+              "2000",
+              "1968",
+              "1956"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La liste des œuvres de l'auteur donne Allah n'est pas obligé (2000)."
           }
         },
@@ -212,29 +208,26 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p01_q2",
-          "type": "mcq",
-          "prompt": "Les soleils des indépendances a été publié en :",
+          "type": "fill_words",
+          "prompt": "Les soleils des indépendances d'Ahmadou Kourouma a été publié en ___.",
           "options": [
-            "1945",
-            "1956",
             "1968",
+            "1945",
             "2000"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "C'est la date donnée dans la présentation de l'œuvre. L'année 2000 correspond à Allah n'est pas obligé."
         },
         {
           "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p01_q3",
-          "type": "mcq",
-          "prompt": "Le style de Les soleils des indépendances se manifeste par :",
+          "type": "true_false",
+          "prompt": "Le style des Soleils des indépendances se manifeste par la transcription du malinké dans le français.",
           "options": [
-            "La transcription du Malinké",
-            "Le respect des règles classiques",
-            "L'absence de tout personnage",
-            "Des vers réguliers uniquement"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La présentation de l'œuvre attribue son style à la transcription du Malinké."
+          "explanation": "Vrai : Kourouma fait passer les tournures et images du malinké dans sa langue romanesque."
         },
         {
           "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p01_q4",
@@ -251,15 +244,14 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p01_q5",
-          "type": "mcq",
-          "prompt": "Parmi ces œuvres de Kourouma, laquelle date de 2000 ?",
+          "type": "fill_words",
+          "prompt": "Allah n'est pas obligé, roman d'Ahmadou Kourouma, date de ___.",
           "options": [
-            "Les soleils des indépendances",
-            "Allah n'est pas obligé",
-            "Monnê, outrage et défi",
-            "Quand on refuse on dit non"
+            "2000",
+            "1968",
+            "1956"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La liste des œuvres de l'auteur donne Allah n'est pas obligé (2000)."
         },
         {
@@ -351,15 +343,14 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
           "paragraphText": "Dès l'annonce des indépendances, les Africains luttent pour leur émancipation et leur épanouissement.\nLes indépendances étaient perçues comme espoir d'une vie de plénitude, de liberté.",
           "exercise": {
             "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p02_q2",
-            "type": "mcq",
-            "prompt": "Avant leur acquisition, les indépendances étaient perçues comme :",
+            "type": "fill_words",
+            "prompt": "Avant leur acquisition, les indépendances étaient perçues comme l'espoir d'une vie de plénitude et de ___.",
             "options": [
-              "Une menace sans espoir",
-              "Un simple changement de drapeau",
-              "L'espoir d'une vie de plénitude et de liberté",
-              "La fin de toute lutte"
+              "liberté",
+              "misère",
+              "guerre"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "C'est la perception décrite dans le contexte historique de la leçon."
           }
         },
@@ -393,15 +384,14 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
           "paragraphText": "Méthode : l'axe d'étude annonce l'angle sous lequel toute l'œuvre sera lue.\nIci, toutes les lectures méthodiques et dirigées seront menées selon l'axe de la satire des indépendances en Afrique.",
           "exercise": {
             "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p02_q4",
-            "type": "mcq",
-            "prompt": "L'axe d'étude retenu pour Les soleils des indépendances est :",
+            "type": "fill_words",
+            "prompt": "L'axe d'étude retenu pour Les soleils des indépendances est la ___ des indépendances en Afrique.",
             "options": [
-              "La représentation du héros épique",
-              "La quête de l'ailleurs",
-              "La satire des indépendances en Afrique",
-              "La célébration sans critique des indépendances"
+              "satire",
+              "célébration",
+              "naissance"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "C'est l'axe formulé à la fin de l'introduction et repris dans chaque lecture du roman."
           }
         },
@@ -414,16 +404,14 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
           "paragraphText": "Piège : lire Les soleils des indépendances comme une célébration des indépendances.\nLe roman naît dans le but de dénoncer le néocolonialisme et suscite le constat d'une déception générale.",
           "exercise": {
             "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p02_q5",
-            "type": "mcq",
-            "prompt": "Le roman Les soleils des indépendances naît dans le but de :",
+            "type": "true_false",
+            "prompt": "Le roman Les soleils des indépendances célèbre le nouveau pouvoir sans réserve.",
             "options": [
-              "Célébrer le nouveau pouvoir sans réserve",
-              "Dénoncer le néocolonialisme",
-              "Raconter uniquement la colonisation ancienne",
-              "Enseigner la grammaire malinké"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le contexte conclut que le roman naît pour dénoncer cette nouvelle forme de colonisation."
+            "explanation": "Faux : le roman naît pour dénoncer le néocolonialisme et les déceptions nées des indépendances."
           }
         },
         {
@@ -496,15 +484,14 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p02_q2",
-          "type": "mcq",
-          "prompt": "Avant leur acquisition, les indépendances étaient perçues comme :",
+          "type": "fill_words",
+          "prompt": "Avant leur acquisition, les indépendances étaient perçues comme l'espoir d'une vie de plénitude et de ___.",
           "options": [
-            "Une menace sans espoir",
-            "Un simple changement de drapeau",
-            "L'espoir d'une vie de plénitude et de liberté",
-            "La fin de toute lutte"
+            "liberté",
+            "misère",
+            "guerre"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "C'est la perception décrite dans le contexte historique de la leçon."
         },
         {
@@ -522,29 +509,26 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p02_q4",
-          "type": "mcq",
-          "prompt": "L'axe d'étude retenu pour Les soleils des indépendances est :",
+          "type": "fill_words",
+          "prompt": "L'axe d'étude retenu pour Les soleils des indépendances est la ___ des indépendances en Afrique.",
           "options": [
-            "La représentation du héros épique",
-            "La quête de l'ailleurs",
-            "La satire des indépendances en Afrique",
-            "La célébration sans critique des indépendances"
+            "satire",
+            "célébration",
+            "naissance"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "C'est l'axe formulé à la fin de l'introduction et repris dans chaque lecture du roman."
         },
         {
           "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p02_q5",
-          "type": "mcq",
-          "prompt": "Le roman Les soleils des indépendances naît dans le but de :",
+          "type": "true_false",
+          "prompt": "Le roman Les soleils des indépendances célèbre le nouveau pouvoir sans réserve.",
           "options": [
-            "Célébrer le nouveau pouvoir sans réserve",
-            "Dénoncer le néocolonialisme",
-            "Raconter uniquement la colonisation ancienne",
-            "Enseigner la grammaire malinké"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le contexte conclut que le roman naît pour dénoncer cette nouvelle forme de colonisation."
+          "explanation": "Faux : le roman naît pour dénoncer le néocolonialisme et les déceptions nées des indépendances."
         },
         {
           "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p02_q6",
@@ -634,15 +618,14 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
           "paragraphText": "• Personnage : élément essentiel de la narration, être de papier et être fictif provenant de l'esprit créatif du romancier.\nIl n'a aucune identité dans la vie réelle, mais les procédés de portrait font croire qu'il est une véritable personne.",
           "exercise": {
             "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p03_q2",
-            "type": "mcq",
-            "prompt": "Selon la leçon, le personnage romanesque est en principe :",
+            "type": "fill_words",
+            "prompt": "Le personnage romanesque est en principe un être de ___, fictif, créé par le romancier.",
             "options": [
-              "Une personne réelle toujours identifiable",
-              "Un être de papier, fictif, créé par le romancier",
-              "Le narrateur lui-même dans tous les cas",
-              "Un simple décor du récit"
+              "papier",
+              "chair",
+              "pierre"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon définit les personnages comme des êtres de papier, fictifs, sans identité dans la vie réelle."
           }
         },
@@ -655,15 +638,14 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
           "paragraphText": "La leçon distingue le personnage principal, les personnages secondaires et les personnages comparses.\nTous orientent l'intrigue et lui donnent un sens par leurs actions.",
           "exercise": {
             "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p03_q3",
-            "type": "mcq",
-            "prompt": "Les personnages orientent l'intrigue et lui donnent un sens par :",
+            "type": "fill_words",
+            "prompt": "Les personnages orientent l'intrigue et lui donnent un sens par leurs ___.",
             "options": [
-              "Leur silence total",
-              "Leurs actions",
-              "Leur absence du récit",
-              "Le portrait de l'auteur"
+              "actions",
+              "silences",
+              "absences"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon attribue ce rôle aux actions des personnages."
           }
         },
@@ -697,16 +679,14 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
           "paragraphText": "Piège : affirmer que tout personnage romanesque est toujours fictif.\nLe personnage peut être réel lorsque l'auteur raconte sa propre vie, comme dans L'enfant noir de Camara Laye, ou dans les romans historiques, comme Soundjata ou l'épopée mandingue.",
           "exercise": {
             "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p03_q5",
-            "type": "mcq",
-            "prompt": "Le personnage de L'enfant noir de Camara Laye est réel parce que :",
+            "type": "true_false",
+            "prompt": "L'enfant noir de Camara Laye est un roman autobiographique : son personnage principal est réel.",
             "options": [
-              "Le roman est un roman autobiographique où l'auteur raconte sa propre vie",
-              "Le personnage est un héros de théâtre",
-              "Le récit se passe dans un lieu fictif",
-              "Le narrateur est extérieur à l'action"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La leçon explique la réalité du personnage par le caractère autobiographique du roman."
+            "explanation": "Vrai : l'auteur y raconte sa propre vie, d'où un personnage réel et non un simple être de papier."
           }
         },
         {
@@ -779,28 +759,26 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p03_q2",
-          "type": "mcq",
-          "prompt": "Selon la leçon, le personnage romanesque est en principe :",
+          "type": "fill_words",
+          "prompt": "Le personnage romanesque est en principe un être de ___, fictif, créé par le romancier.",
           "options": [
-            "Une personne réelle toujours identifiable",
-            "Un être de papier, fictif, créé par le romancier",
-            "Le narrateur lui-même dans tous les cas",
-            "Un simple décor du récit"
+            "papier",
+            "chair",
+            "pierre"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon définit les personnages comme des êtres de papier, fictifs, sans identité dans la vie réelle."
         },
         {
           "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p03_q3",
-          "type": "mcq",
-          "prompt": "Les personnages orientent l'intrigue et lui donnent un sens par :",
+          "type": "fill_words",
+          "prompt": "Les personnages orientent l'intrigue et lui donnent un sens par leurs ___.",
           "options": [
-            "Leur silence total",
-            "Leurs actions",
-            "Leur absence du récit",
-            "Le portrait de l'auteur"
+            "actions",
+            "silences",
+            "absences"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon attribue ce rôle aux actions des personnages."
         },
         {
@@ -818,16 +796,14 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p03_q5",
-          "type": "mcq",
-          "prompt": "Le personnage de L'enfant noir de Camara Laye est réel parce que :",
+          "type": "true_false",
+          "prompt": "L'enfant noir de Camara Laye est un roman autobiographique : son personnage principal est réel.",
           "options": [
-            "Le roman est un roman autobiographique où l'auteur raconte sa propre vie",
-            "Le personnage est un héros de théâtre",
-            "Le récit se passe dans un lieu fictif",
-            "Le narrateur est extérieur à l'action"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La leçon explique la réalité du personnage par le caractère autobiographique du roman."
+          "explanation": "Vrai : l'auteur y raconte sa propre vie, d'où un personnage réel et non un simple être de papier."
         },
         {
           "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p03_q6",
@@ -897,15 +873,14 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
           "paragraphText": "• Espace romanesque : univers imaginaire, fictif où évoluent les personnages.\nLe romancier décrit ces espaces pour ancrer le récit dans le réel et donner l'illusion du réel, mais certains romans évoquent des espaces réels comme Thiès.",
           "exercise": {
             "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p04_q1",
-            "type": "mcq",
-            "prompt": "L'espace romanesque est :",
+            "type": "fill_words",
+            "prompt": "L'espace romanesque est l'univers ___, fictif, où évoluent les personnages.",
             "options": [
-              "Toujours un lieu réel photographié",
-              "L'univers imaginaire, fictif où évoluent les personnages",
-              "Uniquement la scène de théâtre",
-              "Le temps du récit"
+              "imaginaire",
+              "scientifique",
+              "théâtral"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "C'est la définition donnée dans la partie sur l'espace dans un roman."
           }
         },
@@ -960,15 +935,14 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
           "paragraphText": "En focalisation interne, le narrateur a la même vision, les mêmes sensations et les mêmes sentiments que son personnage.\nEn focalisation externe, le narrateur est extérieur à l'action, en position de témoin neutre.",
           "exercise": {
             "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p04_q4",
-            "type": "mcq",
-            "prompt": "Le narrateur en position de témoin neutre, extérieur à l'action, correspond à la focalisation :",
+            "type": "fill_words",
+            "prompt": "Un narrateur témoin neutre, extérieur à l'action, correspond à la focalisation ___.",
             "options": [
-              "Zéro",
-              "Interne",
-              "Externe",
-              "Romantique"
+              "externe",
+              "zéro",
+              "interne"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon nomme focalisation externe cette position de témoin neutre."
           }
         },
@@ -981,16 +955,14 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
           "paragraphText": "Piège : confondre le narrateur et l'auteur.\nLe narrateur est un être fictif, tandis que l'auteur est la personne réelle qui a écrit le livre.",
           "exercise": {
             "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p04_q5",
-            "type": "mcq",
-            "prompt": "Selon la leçon, le narrateur se différencie de l'auteur parce que le narrateur est :",
+            "type": "true_false",
+            "prompt": "Le narrateur d'un roman est toujours la personne réelle qui a écrit le livre.",
             "options": [
-              "La personne réelle qui a écrit le livre",
-              "Un être fictif",
-              "Toujours un personnage secondaire",
-              "Le lecteur du roman"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La partie sur les modes de narration oppose le narrateur, être fictif, à l'auteur, personne réelle."
+            "explanation": "Faux : le narrateur est un être fictif, à distinguer de l'auteur, personne réelle."
           }
         },
         {
@@ -1050,15 +1022,14 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p04_q1",
-          "type": "mcq",
-          "prompt": "L'espace romanesque est :",
+          "type": "fill_words",
+          "prompt": "L'espace romanesque est l'univers ___, fictif, où évoluent les personnages.",
           "options": [
-            "Toujours un lieu réel photographié",
-            "L'univers imaginaire, fictif où évoluent les personnages",
-            "Uniquement la scène de théâtre",
-            "Le temps du récit"
+            "imaginaire",
+            "scientifique",
+            "théâtral"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "C'est la définition donnée dans la partie sur l'espace dans un roman."
         },
         {
@@ -1089,29 +1060,26 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p04_q4",
-          "type": "mcq",
-          "prompt": "Le narrateur en position de témoin neutre, extérieur à l'action, correspond à la focalisation :",
+          "type": "fill_words",
+          "prompt": "Un narrateur témoin neutre, extérieur à l'action, correspond à la focalisation ___.",
           "options": [
-            "Zéro",
-            "Interne",
-            "Externe",
-            "Romantique"
+            "externe",
+            "zéro",
+            "interne"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon nomme focalisation externe cette position de témoin neutre."
         },
         {
           "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p04_q5",
-          "type": "mcq",
-          "prompt": "Selon la leçon, le narrateur se différencie de l'auteur parce que le narrateur est :",
+          "type": "true_false",
+          "prompt": "Le narrateur d'un roman est toujours la personne réelle qui a écrit le livre.",
           "options": [
-            "La personne réelle qui a écrit le livre",
-            "Un être fictif",
-            "Toujours un personnage secondaire",
-            "Le lecteur du roman"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La partie sur les modes de narration oppose le narrateur, être fictif, à l'auteur, personne réelle."
+          "explanation": "Faux : le narrateur est un être fictif, à distinguer de l'auteur, personne réelle."
         },
         {
           "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p04_q6",
@@ -1223,15 +1191,14 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
           "paragraphText": "Les groupes nominaux « les vautours », « bande d'hyènes » et « un charognard » ont une valeur péjorative, dépréciative.\nL'auteur critique ainsi cette nouvelle race de mendiants occasionnée par l'avènement des indépendances.",
           "exercise": {
             "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p05_q3",
-            "type": "mcq",
-            "prompt": "Les expressions « les vautours » et « bande d'hyènes » ont une valeur :",
+            "type": "fill_words",
+            "prompt": "Employées pour désigner des hommes, les expressions « les vautours » et « bande d'hyènes » ont une valeur ___.",
             "options": [
-              "Méliorative et admirative",
-              "Neutre et scientifique",
-              "Péjorative et dépréciative",
-              "Uniquement temporelle"
+              "péjorative",
+              "méliorative",
+              "neutre"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "L'analyse du lexique qualifie ces groupes nominaux de péjoratifs et dépréciatifs."
           }
         },
@@ -1244,15 +1211,14 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
           "paragraphText": "Méthode : la situation précise l'œuvre, l'emplacement et l'axe.\nCe passage se situe au chapitre 1 de la première partie, pages 11 à 12, et Fama s'y rend aux funérailles de Koné Ibrahima.",
           "exercise": {
             "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p05_q4",
-            "type": "mcq",
-            "prompt": "Dans le passage étudié, Fama se rend :",
+            "type": "fill_words",
+            "prompt": "Au début des Soleils des indépendances, Fama se rend aux ___ de Koné Ibrahima.",
             "options": [
-              "À son mariage à Togobala",
-              "Aux funérailles de Koné Ibrahima",
-              "À Paris pour ses études",
-              "À la recherche d'une fleur rare"
+              "funérailles",
+              "noces",
+              "examens"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La situation de la lecture méthodique indique que Fama se rend aux funérailles de Koné Ibrahima."
           }
         },
@@ -1286,16 +1252,14 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
           "paragraphText": "Exemple de figure relevée : « Il fallait bousculer, menacer, injurier pour marcher ».\nLa leçon l'analyse comme une gradation, qui traduit avec les métaphores l'ampleur de la déchéance de Fama.",
           "exercise": {
             "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p05_q6",
-            "type": "mcq",
-            "prompt": "Le relevé « bousculer, menacer, injurier pour marcher » est analysé comme :",
+            "type": "true_false",
+            "prompt": "La suite de verbes « bousculer, menacer, injurier » forme une gradation.",
             "options": [
-              "Une focalisation externe",
-              "Un présent de narration",
-              "Une gradation",
-              "Un espace romanesque"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "« Bousculer, menacer, injurier » : une succession de verbes d'intensité croissante, c'est une gradation."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : les verbes de même nature progressent vers une violence de plus en plus forte."
           }
         },
         {
@@ -1360,28 +1324,26 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p05_q3",
-          "type": "mcq",
-          "prompt": "Les expressions « les vautours » et « bande d'hyènes » ont une valeur :",
+          "type": "fill_words",
+          "prompt": "Employées pour désigner des hommes, les expressions « les vautours » et « bande d'hyènes » ont une valeur ___.",
           "options": [
-            "Méliorative et admirative",
-            "Neutre et scientifique",
-            "Péjorative et dépréciative",
-            "Uniquement temporelle"
+            "péjorative",
+            "méliorative",
+            "neutre"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "L'analyse du lexique qualifie ces groupes nominaux de péjoratifs et dépréciatifs."
         },
         {
           "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p05_q4",
-          "type": "mcq",
-          "prompt": "Dans le passage étudié, Fama se rend :",
+          "type": "fill_words",
+          "prompt": "Au début des Soleils des indépendances, Fama se rend aux ___ de Koné Ibrahima.",
           "options": [
-            "À son mariage à Togobala",
-            "Aux funérailles de Koné Ibrahima",
-            "À Paris pour ses études",
-            "À la recherche d'une fleur rare"
+            "funérailles",
+            "noces",
+            "examens"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La situation de la lecture méthodique indique que Fama se rend aux funérailles de Koné Ibrahima."
         },
         {
@@ -1399,16 +1361,14 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p05_q6",
-          "type": "mcq",
-          "prompt": "Le relevé « bousculer, menacer, injurier pour marcher » est analysé comme :",
+          "type": "true_false",
+          "prompt": "La suite de verbes « bousculer, menacer, injurier » forme une gradation.",
           "options": [
-            "Une focalisation externe",
-            "Un présent de narration",
-            "Une gradation",
-            "Un espace romanesque"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "« Bousculer, menacer, injurier » : une succession de verbes d'intensité croissante, c'est une gradation."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : les verbes de même nature progressent vers une violence de plus en plus forte."
         },
         {
           "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p05_relier",
@@ -1528,15 +1488,14 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
           "paragraphText": "Méthode : donner un titre au fragment, relever les indices textuels en rapport avec ce titre, les analyser, puis en faire une interprétation.\nPour le fragment des pages 126-127, le titre retenu est la pauvreté de Fama.",
           "exercise": {
             "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p06_q4",
-            "type": "mcq",
-            "prompt": "Pour construire le sens d'un fragment de roman, la première tâche est de :",
+            "type": "fill_words",
+            "prompt": "Pour construire le sens d'un fragment de roman, la première tâche est de lui donner un ___.",
             "options": [
-              "Résumer tout le roman",
-              "Donner un titre au fragment",
-              "Changer l'axe d'étude",
-              "Présenter l'auteur"
+              "titre",
+              "prix",
+              "numéro"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "On commence par donner un titre au fragment ; les indices relevés ensuite doivent s'y rapporter."
           }
         },
@@ -1549,15 +1508,14 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
           "paragraphText": "Piège : réduire la déchéance de Fama à sa seule pauvreté d'argent.\nLe bilan de la lecture dirigée la situe à plusieurs niveaux : matériel, humain et financier.",
           "exercise": {
             "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p06_q5",
-            "type": "mcq",
-            "prompt": "Selon le bilan de la lecture dirigée, la déchéance de Fama se situe aux niveaux :",
+            "type": "fill_words",
+            "prompt": "Dans Les soleils des indépendances, la déchéance de Fama se situe aux niveaux matériel, humain et ___.",
             "options": [
-              "Uniquement financier",
-              "Matériel, humain et financier",
-              "Uniquement politique étranger",
-              "Aucun niveau, elle est imaginaire"
+              "financier",
+              "militaire",
+              "sportif"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Le bilan énumère les niveaux matériel, humain et financier."
           }
         },
@@ -1570,16 +1528,14 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
           "paragraphText": "La conclusion générale parle d'une vision pessimiste des indépendances africaines.\nÀ travers l'analyse de certains personnages, de l'espace et du temps, les indépendances constituent un échec total en Afrique, et l'inéluctable mort de Fama, cherchant à reconstruire sa dignité et son humanité perdue, en est l'illustration.",
           "exercise": {
             "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p06_q6",
-            "type": "mcq",
-            "prompt": "Selon la conclusion générale, les indépendances constituent en Afrique :",
+            "type": "true_false",
+            "prompt": "Dans Les soleils des indépendances, les indépendances apparaissent comme une réussite totale en Afrique.",
             "options": [
-              "Une réussite totale sans réserve",
-              "Un simple décor du roman",
-              "Un échec total",
-              "Un thème absent de l'œuvre"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La conclusion générale conclut à un échec total des indépendances en Afrique, illustré par la mort de Fama."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : à travers la déchéance de Fama, le roman présente les indépendances comme un échec total."
           }
         },
         {
@@ -1657,42 +1613,38 @@ export const FR_TLE_EOI_L10_OEUVRE_NARRATIVE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p06_q4",
-          "type": "mcq",
-          "prompt": "Pour construire le sens d'un fragment de roman, la première tâche est de :",
+          "type": "fill_words",
+          "prompt": "Pour construire le sens d'un fragment de roman, la première tâche est de lui donner un ___.",
           "options": [
-            "Résumer tout le roman",
-            "Donner un titre au fragment",
-            "Changer l'axe d'étude",
-            "Présenter l'auteur"
+            "titre",
+            "prix",
+            "numéro"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "On commence par donner un titre au fragment ; les indices relevés ensuite doivent s'y rapporter."
         },
         {
           "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p06_q5",
-          "type": "mcq",
-          "prompt": "Selon le bilan de la lecture dirigée, la déchéance de Fama se situe aux niveaux :",
+          "type": "fill_words",
+          "prompt": "Dans Les soleils des indépendances, la déchéance de Fama se situe aux niveaux matériel, humain et ___.",
           "options": [
-            "Uniquement financier",
-            "Matériel, humain et financier",
-            "Uniquement politique étranger",
-            "Aucun niveau, elle est imaginaire"
+            "financier",
+            "militaire",
+            "sportif"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Le bilan énumère les niveaux matériel, humain et financier."
         },
         {
           "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p06_q6",
-          "type": "mcq",
-          "prompt": "Selon la conclusion générale, les indépendances constituent en Afrique :",
+          "type": "true_false",
+          "prompt": "Dans Les soleils des indépendances, les indépendances apparaissent comme une réussite totale en Afrique.",
           "options": [
-            "Une réussite totale sans réserve",
-            "Un simple décor du roman",
-            "Un échec total",
-            "Un thème absent de l'œuvre"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La conclusion générale conclut à un échec total des indépendances en Afrique, illustré par la mort de Fama."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : à travers la déchéance de Fama, le roman présente les indépendances comme un échec total."
         },
         {
           "id": "terminale_a1_francais_eoi_l10_oeuvre_integrale_narrative_p06_relier",

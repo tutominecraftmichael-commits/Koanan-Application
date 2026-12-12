@@ -112,16 +112,14 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "paragraphText": "Deuxième loi de Descartes pour la réflexion (loi des angles) : l'angle d'incidence et l'angle de réflexion ont la même mesure.\nAffirmer que « l'angle d'incidence est supérieur à l'angle de réflexion » est donc faux.",
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p01_q4",
-            "type": "mcq",
-            "prompt": "La deuxième loi de Descartes pour la réflexion s'énonce :",
+            "type": "true_false",
+            "prompt": "D’après la deuxième loi de Descartes pour la réflexion, l’angle d’incidence et l’angle de réflexion ont la même mesure.",
             "options": [
-              "L'angle de réflexion est le double de l'angle d'incidence",
-              "L'angle de réflexion est nul",
-              "L'angle de réflexion est inférieur à l'angle d'incidence",
-              "L'angle d'incidence et l'angle de réflexion ont la même mesure"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "C'est la loi des angles : $i = r$, ce que vérifient toutes les mesures faites sur le miroir plan ($30°$ donne $30°$, $50°$ donne $50°$…)."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : i = r, mesurés par rapport à la normale."
           }
         },
         {
@@ -133,16 +131,15 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "paragraphText": "Exemple : un rayon arrive sur un miroir plan vertical avec un angle de $45°$ par rapport à la normale.\nLe rayon réfléchi repart donc avec un angle de $45°$ de l'autre côté de la normale, dans le même plan : la construction se fait entièrement en mots et en angles, sans autre donnée.",
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p01_q5",
-            "type": "mcq",
-            "prompt": "Un rayon arrive sur un miroir plan avec un angle d'incidence de $45°$ ; son angle de réflexion vaut :",
+            "type": "fill_words",
+            "prompt": "Un rayon arrive sur un miroir plan avec une incidence de 45° : l’angle de réflexion vaut ___°.",
             "options": [
-              "$45°$",
-              "$90°$",
-              "$0°$",
-              "$22{,}5°$"
+              "45",
+              "90",
+              "0"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "D'après la deuxième loi de la réflexion, l'angle de réflexion égale l'angle d'incidence : $r = i = 45°$."
+            "explanation": "L’angle de réflexion est égal à l’angle d’incidence."
           }
         },
         {
@@ -154,16 +151,15 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "paragraphText": "Piège : l'angle d'incidence est l'angle entre le rayon incident et la normale à la surface, pas entre le rayon et la surface.\nExemple : un rayon fait un angle de $30°$ avec la surface de l'eau ; l'angle d'incidence vaut donc $90° - 30° = 60°$.",
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p01_q6",
-            "type": "mcq",
-            "prompt": "Un rayon fait un angle de $30°$ avec la surface d'un miroir ; son angle d'incidence vaut :",
+            "type": "fill_words",
+            "prompt": "Un rayon fait un angle de 30° avec la surface d’un miroir : son angle d’incidence vaut ___°.",
             "options": [
-              "$30°$",
-              "$60°$",
-              "$90°$",
-              "$45°$"
+              "60",
+              "30",
+              "90"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les angles d'incidence et de réflexion se comptent depuis la normale, perpendiculaire à la surface : $i = 90° - 30° = 60°$."
+            "correctAnswerIndex": 0,
+            "explanation": "L’incidence se mesure par rapport à la normale : 90° − 30° = 60°."
           }
         },
         {
@@ -241,42 +237,38 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p01_q4",
-          "type": "mcq",
-          "prompt": "La deuxième loi de Descartes pour la réflexion s'énonce :",
+          "type": "true_false",
+          "prompt": "D’après la deuxième loi de Descartes pour la réflexion, l’angle d’incidence et l’angle de réflexion ont la même mesure.",
           "options": [
-            "L'angle de réflexion est le double de l'angle d'incidence",
-            "L'angle de réflexion est nul",
-            "L'angle de réflexion est inférieur à l'angle d'incidence",
-            "L'angle d'incidence et l'angle de réflexion ont la même mesure"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "C'est la loi des angles : $i = r$, ce que vérifient toutes les mesures faites sur le miroir plan ($30°$ donne $30°$, $50°$ donne $50°$…)."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : i = r, mesurés par rapport à la normale."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p01_q5",
-          "type": "mcq",
-          "prompt": "Un rayon arrive sur un miroir plan avec un angle d'incidence de $45°$ ; son angle de réflexion vaut :",
+          "type": "fill_words",
+          "prompt": "Un rayon arrive sur un miroir plan avec une incidence de 45° : l’angle de réflexion vaut ___°.",
           "options": [
-            "$45°$",
-            "$90°$",
-            "$0°$",
-            "$22{,}5°$"
+            "45",
+            "90",
+            "0"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "D'après la deuxième loi de la réflexion, l'angle de réflexion égale l'angle d'incidence : $r = i = 45°$."
+          "explanation": "L’angle de réflexion est égal à l’angle d’incidence."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p01_q6",
-          "type": "mcq",
-          "prompt": "Un rayon fait un angle de $30°$ avec la surface d'un miroir ; son angle d'incidence vaut :",
+          "type": "fill_words",
+          "prompt": "Un rayon fait un angle de 30° avec la surface d’un miroir : son angle d’incidence vaut ___°.",
           "options": [
-            "$30°$",
-            "$60°$",
-            "$90°$",
-            "$45°$"
+            "60",
+            "30",
+            "90"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les angles d'incidence et de réflexion se comptent depuis la normale, perpendiculaire à la surface : $i = 90° - 30° = 60°$."
+          "correctAnswerIndex": 0,
+          "explanation": "L’incidence se mesure par rapport à la normale : 90° − 30° = 60°."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p01_relier",
@@ -338,16 +330,15 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "paragraphText": "• Réfraction de la lumière : changement de la direction de propagation de la lumière lorsqu'elle traverse la surface de séparation de deux milieux homogènes et transparents distincts.\nExemples : la surface libre d'un liquide (air-liquide) et la surface d'un verre (air-verre).",
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p02_q1",
-            "type": "mcq",
-            "prompt": "La réfraction de la lumière est le changement de direction de la lumière :",
+            "type": "fill_words",
+            "prompt": "Le changement de direction de la lumière à la traversée de la surface entre deux milieux transparents s’appelle la ___.",
             "options": [
-              "À la traversée de la surface de séparation entre deux milieux transparents",
-              "Sur un miroir, sans changer de milieu",
-              "Quand elle rencontre un obstacle opaque",
-              "Quand la source s'éteint"
+              "réfraction",
+              "réflexion",
+              "diffusion"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le critère est la traversée de la surface de séparation : la lumière passe d'un milieu transparent à un autre en changeant de direction."
+            "explanation": "Dans la réflexion, la lumière reste dans le même milieu."
           }
         },
         {
@@ -380,16 +371,15 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "paragraphText": "L'exploitation des mesures montre d'abord que le rayon incident (SI) et le rayon réfracté sont contenus dans le même plan.\nL'affirmation « le rayon réfracté est contenu dans le plan d'incidence » est donc vraie.",
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p02_q3",
-            "type": "mcq",
-            "prompt": "D'après l'étude expérimentale, le rayon réfracté se trouve :",
+            "type": "fill_words",
+            "prompt": "Le rayon réfracté est dans le même plan que le rayon incident : le plan d’___.",
             "options": [
-              "Dans un plan perpendiculaire au plan d'incidence",
-              "Dans le même plan que le rayon incident, le plan d'incidence",
-              "Uniquement dans le premier milieu",
-              "Hors de tout plan"
+              "incidence",
+              "équilibre",
+              "ombre"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'expérience montre d'abord que le rayon incident et le rayon réfracté sont dans le même plan, le plan d'incidence ; on étudie ensuite le rapport des sinus."
+            "correctAnswerIndex": 0,
+            "explanation": "C’est la première loi de Snell-Descartes."
           }
         },
         {
@@ -443,16 +433,14 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "paragraphText": "Piège : si le rayon arrive perpendiculairement à la surface ($i_1 = 0°$), il n'est pas dévié.\nLa première ligne du tableau le montre : $i_1 = 0°$ donne $i_2 = 0°$, avec des sinus nuls ; il y a traversée, mais pas de changement de direction.",
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p02_q6",
-            "type": "mcq",
-            "prompt": "Un rayon qui arrive perpendiculairement à la surface de séparation ($i_1 = 0°$) ressort avec un angle de réfraction de :",
+            "type": "true_false",
+            "prompt": "Un rayon qui arrive perpendiculairement à la surface de séparation de deux milieux est dévié.",
             "options": [
-              "$45°$",
-              "$0°$ : il n'est pas dévié",
-              "$90°$",
-              "$19{,}5°$"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la première ligne du tableau expérimental : incidence nulle, réfraction nulle."
+            "explanation": "Faux : pour une incidence de 0°, l’angle de réfraction vaut 0° ; le rayon n’est pas dévié."
           }
         },
         {
@@ -491,16 +479,15 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p02_q1",
-          "type": "mcq",
-          "prompt": "La réfraction de la lumière est le changement de direction de la lumière :",
+          "type": "fill_words",
+          "prompt": "Le changement de direction de la lumière à la traversée de la surface entre deux milieux transparents s’appelle la ___.",
           "options": [
-            "À la traversée de la surface de séparation entre deux milieux transparents",
-            "Sur un miroir, sans changer de milieu",
-            "Quand elle rencontre un obstacle opaque",
-            "Quand la source s'éteint"
+            "réfraction",
+            "réflexion",
+            "diffusion"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le critère est la traversée de la surface de séparation : la lumière passe d'un milieu transparent à un autre en changeant de direction."
+          "explanation": "Dans la réflexion, la lumière reste dans le même milieu."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p02_q2",
@@ -517,16 +504,15 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p02_q3",
-          "type": "mcq",
-          "prompt": "D'après l'étude expérimentale, le rayon réfracté se trouve :",
+          "type": "fill_words",
+          "prompt": "Le rayon réfracté est dans le même plan que le rayon incident : le plan d’___.",
           "options": [
-            "Dans un plan perpendiculaire au plan d'incidence",
-            "Dans le même plan que le rayon incident, le plan d'incidence",
-            "Uniquement dans le premier milieu",
-            "Hors de tout plan"
+            "incidence",
+            "équilibre",
+            "ombre"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'expérience montre d'abord que le rayon incident et le rayon réfracté sont dans le même plan, le plan d'incidence ; on étudie ensuite le rapport des sinus."
+          "correctAnswerIndex": 0,
+          "explanation": "C’est la première loi de Snell-Descartes."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p02_q4",
@@ -556,16 +542,14 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p02_q6",
-          "type": "mcq",
-          "prompt": "Un rayon qui arrive perpendiculairement à la surface de séparation ($i_1 = 0°$) ressort avec un angle de réfraction de :",
+          "type": "true_false",
+          "prompt": "Un rayon qui arrive perpendiculairement à la surface de séparation de deux milieux est dévié.",
           "options": [
-            "$45°$",
-            "$0°$ : il n'est pas dévié",
-            "$90°$",
-            "$19{,}5°$"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la première ligne du tableau expérimental : incidence nulle, réfraction nulle."
+          "explanation": "Faux : pour une incidence de 0°, l’angle de réfraction vaut 0° ; le rayon n’est pas dévié."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p02_relier",
@@ -648,16 +632,15 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "paragraphText": "Deuxième loi de Descartes-Snell : l'angle de réfraction $i_2$ et l'angle d'incidence $i_1$ sont liés par la relation $n_2 \\sin i_2 = n_1 \\sin i_1$.\nC'est la forme calculable du rapport constant observé dans l'expérience air-verre.",
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p03_q2",
-            "type": "mcq",
-            "prompt": "La deuxième loi de Snell-Descartes pour la réfraction s'écrit :",
+            "type": "fill_words",
+            "prompt": "La deuxième loi de Snell-Descartes pour la réfraction s’écrit n1 × sin i1 = n2 × ___.",
             "options": [
-              "$n_1 \\times i_1 = n_2 \\times i_2$",
-              "$n_1 \\sin i_1 = n_2 \\sin i_2$",
-              "$i_1 = i_2$ dans tous les cas",
-              "$\\sin i_1 = \\sin i_2$"
+              "sin i2",
+              "i2",
+              "sin i1"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La relation lie les sinus des angles, pas les angles eux-mêmes : $n_1 \\sin i_1 = n_2 \\sin i_2$. Les angles ne sont pas proportionnels."
+            "correctAnswerIndex": 0,
+            "explanation": "Ce sont les sinus des angles qui interviennent, pas les angles eux-mêmes."
           }
         },
         {
@@ -669,16 +652,14 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "paragraphText": "Lorsque le rayon passe d'un milieu 1 d'indice $n_1$ à un milieu 2 d'indice $n_2$ avec $n_1 < n_2$, on dit que le milieu 2 est plus réfringent que le milieu 1.\nDans ce cas, $i_1 > i_2$ : par exemple, l'eau ($1{,}33$) est plus réfringente que l'air ($1$).",
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p03_q3",
-            "type": "mcq",
-            "prompt": "Un milieu est dit plus réfringent qu'un autre lorsque :",
+            "type": "true_false",
+            "prompt": "Un milieu est plus réfringent qu’un autre lorsque son indice de réfraction est plus grand.",
             "options": [
-              "Son indice de réfraction est plus petit",
-              "Il est plus chaud",
-              "Son indice de réfraction est plus grand",
-              "Il est nécessairement liquide"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Plus réfringent signifie indice plus grand ; quand la lumière entre dans un milieu plus réfringent, le rayon se rapproche de la normale."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l’eau (1,33) est plus réfringente que l’air (1)."
           }
         },
         {
@@ -732,16 +713,15 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "paragraphText": "Exemple : un rayon passe de l'air dans un verre d'indice $n_2 = 1{,}5$ sous une incidence de $30°$ ; l'expérience donne un angle de réfraction de $19{,}5°$.\nLa loi donne le même résultat : $\\sin i_2 = \\frac{\\sin 30°}{1{,}5}$, soit $i_2 \\approx 19{,}5°$ ; le rayon se rapproche nettement de la normale.",
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p03_q6",
-            "type": "mcq",
-            "prompt": "Un rayon passant de l'air dans un verre d'indice $1{,}5$ sous une incidence de $30°$ a un angle de réfraction d'environ :",
+            "type": "fill_words",
+            "prompt": "Un rayon passe de l’air dans un verre d’indice 1,5 sous une incidence de 30° : l’angle de réfraction vaut environ ___°.",
             "options": [
-              "$30°$",
-              "$19{,}5°$",
-              "$45°$",
-              "$48{,}8°$"
+              "19,5",
+              "30",
+              "45"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "$\\sin i_2 = \\frac{\\sin 30°}{1{,}5} \\approx 0{,}333$, donc $i_2 \\approx 19{,}5°$, ce que confirme la mesure expérimentale."
+            "correctAnswerIndex": 0,
+            "explanation": "sin i2 = sin 30° / 1,5 ≈ 0,333, donc i2 ≈ 19,5°."
           }
         },
         {
@@ -793,29 +773,26 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p03_q2",
-          "type": "mcq",
-          "prompt": "La deuxième loi de Snell-Descartes pour la réfraction s'écrit :",
+          "type": "fill_words",
+          "prompt": "La deuxième loi de Snell-Descartes pour la réfraction s’écrit n1 × sin i1 = n2 × ___.",
           "options": [
-            "$n_1 \\times i_1 = n_2 \\times i_2$",
-            "$n_1 \\sin i_1 = n_2 \\sin i_2$",
-            "$i_1 = i_2$ dans tous les cas",
-            "$\\sin i_1 = \\sin i_2$"
+            "sin i2",
+            "i2",
+            "sin i1"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La relation lie les sinus des angles, pas les angles eux-mêmes : $n_1 \\sin i_1 = n_2 \\sin i_2$. Les angles ne sont pas proportionnels."
+          "correctAnswerIndex": 0,
+          "explanation": "Ce sont les sinus des angles qui interviennent, pas les angles eux-mêmes."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p03_q3",
-          "type": "mcq",
-          "prompt": "Un milieu est dit plus réfringent qu'un autre lorsque :",
+          "type": "true_false",
+          "prompt": "Un milieu est plus réfringent qu’un autre lorsque son indice de réfraction est plus grand.",
           "options": [
-            "Son indice de réfraction est plus petit",
-            "Il est plus chaud",
-            "Son indice de réfraction est plus grand",
-            "Il est nécessairement liquide"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Plus réfringent signifie indice plus grand ; quand la lumière entre dans un milieu plus réfringent, le rayon se rapproche de la normale."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l’eau (1,33) est plus réfringente que l’air (1)."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p03_q4",
@@ -845,16 +822,15 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p03_q6",
-          "type": "mcq",
-          "prompt": "Un rayon passant de l'air dans un verre d'indice $1{,}5$ sous une incidence de $30°$ a un angle de réfraction d'environ :",
+          "type": "fill_words",
+          "prompt": "Un rayon passe de l’air dans un verre d’indice 1,5 sous une incidence de 30° : l’angle de réfraction vaut environ ___°.",
           "options": [
-            "$30°$",
-            "$19{,}5°$",
-            "$45°$",
-            "$48{,}8°$"
+            "19,5",
+            "30",
+            "45"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "$\\sin i_2 = \\frac{\\sin 30°}{1{,}5} \\approx 0{,}333$, donc $i_2 \\approx 19{,}5°$, ce que confirme la mesure expérimentale."
+          "correctAnswerIndex": 0,
+          "explanation": "sin i2 = sin 30° / 1,5 ≈ 0,333, donc i2 ≈ 19,5°."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p03_relier",
@@ -916,16 +892,15 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "paragraphText": "• Angle limite de réfraction $L$ : valeur maximale que peut atteindre l'angle de réfraction quand le rayon vient du milieu le moins réfringent.\nIl est atteint pour l'incidence extrême $i_1 = 90°$, c'est-à-dire un rayon incident rasant la surface.",
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p04_q1",
-            "type": "mcq",
-            "prompt": "L'angle limite de réfraction est atteint lorsque l'angle d'incidence vaut :",
+            "type": "fill_words",
+            "prompt": "L’angle limite de réfraction est atteint quand l’angle d’incidence vaut ___°.",
             "options": [
-              "$0°$",
-              "$45°$",
-              "$90°$",
-              "Il ne dépend d'aucune incidence"
+              "90",
+              "45",
+              "0"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Pour $i_1 = 90°$ (rayon rasant), $\\sin i_1 = 1$ est maximal, donc $i_2$ atteint sa valeur maximale $L$."
+            "correctAnswerIndex": 0,
+            "explanation": "C’est l’incidence rasante."
           }
         },
         {
@@ -958,16 +933,15 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "paragraphText": "Pour l'air ($n_1 = 1$) et l'eau ($n_2 = 1{,}33$) : $\\sin L = \\frac{1}{1{,}33} \\approx 0{,}752$.\nL'arcsinus donne $L \\approx 48{,}8°$ ; vérifie que ta calculatrice est en degrés : $\\arcsin(0{,}752)$ vaut bien environ $48{,}8°$.",
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p04_q3",
-            "type": "mcq",
-            "prompt": "L'angle limite de réfraction pour le passage de l'air à l'eau ($n_2 = 1{,}33$) vaut environ :",
+            "type": "fill_words",
+            "prompt": "Pour le passage de l’air (n = 1) à l’eau (n = 1,33), l’angle limite de réfraction vaut environ ___°.",
             "options": [
-              "$76{,}2°$",
-              "$48{,}8°$",
-              "$32{,}1°$",
-              "$90°$"
+              "48,8",
+              "76,2",
+              "32,1"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "On calcule $\\sin L = \\frac{1}{1{,}33} \\approx 0{,}752$, puis $L = \\arcsin(0{,}752) \\approx 48{,}8°$ ; la valeur $76{,}2°$ ne correspond pas à ce sinus."
+            "correctAnswerIndex": 0,
+            "explanation": "sin L = 1 / 1,33 ≈ 0,752, donc L ≈ 48,8°."
           }
         },
         {
@@ -1021,16 +995,14 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "paragraphText": "Pour tracer le rayon réfracté d'un rayon arrivant sur l'eau à $45°$ : on trace la normale à la surface de l'eau au point d'incidence, puis le rayon incident à $45°$ de cette normale.\nDans l'eau, on trace le rayon réfracté du même côté du plan d'incidence, plus proche de la normale, à $32{,}1°$ de celle-ci, puisque l'eau est plus réfringente que l'air.",
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p04_q6",
-            "type": "mcq",
-            "prompt": "En passant de l'air à l'eau, le rayon réfracté se trace :",
+            "type": "true_false",
+            "prompt": "En passant de l’air à l’eau, le rayon réfracté s’écarte de la normale.",
             "options": [
-              "Plus écarté de la normale que le rayon incident",
-              "Plus proche de la normale que le rayon incident, car l'eau est plus réfringente",
-              "Le long de la surface de l'eau",
-              "Du côté opposé au plan d'incidence"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L'eau étant plus réfringente ($n_2 > n_1$), $i_2 < i_1$ : le rayon se rapproche de la normale, dans le même plan d'incidence."
+            "explanation": "Faux : il se rapproche de la normale, car l’eau est plus réfringente que l’air."
           }
         },
         {
@@ -1069,16 +1041,15 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p04_q1",
-          "type": "mcq",
-          "prompt": "L'angle limite de réfraction est atteint lorsque l'angle d'incidence vaut :",
+          "type": "fill_words",
+          "prompt": "L’angle limite de réfraction est atteint quand l’angle d’incidence vaut ___°.",
           "options": [
-            "$0°$",
-            "$45°$",
-            "$90°$",
-            "Il ne dépend d'aucune incidence"
+            "90",
+            "45",
+            "0"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Pour $i_1 = 90°$ (rayon rasant), $\\sin i_1 = 1$ est maximal, donc $i_2$ atteint sa valeur maximale $L$."
+          "correctAnswerIndex": 0,
+          "explanation": "C’est l’incidence rasante."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p04_q2",
@@ -1095,16 +1066,15 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p04_q3",
-          "type": "mcq",
-          "prompt": "L'angle limite de réfraction pour le passage de l'air à l'eau ($n_2 = 1{,}33$) vaut environ :",
+          "type": "fill_words",
+          "prompt": "Pour le passage de l’air (n = 1) à l’eau (n = 1,33), l’angle limite de réfraction vaut environ ___°.",
           "options": [
-            "$76{,}2°$",
-            "$48{,}8°$",
-            "$32{,}1°$",
-            "$90°$"
+            "48,8",
+            "76,2",
+            "32,1"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "On calcule $\\sin L = \\frac{1}{1{,}33} \\approx 0{,}752$, puis $L = \\arcsin(0{,}752) \\approx 48{,}8°$ ; la valeur $76{,}2°$ ne correspond pas à ce sinus."
+          "correctAnswerIndex": 0,
+          "explanation": "sin L = 1 / 1,33 ≈ 0,752, donc L ≈ 48,8°."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p04_q4",
@@ -1134,16 +1104,14 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p04_q6",
-          "type": "mcq",
-          "prompt": "En passant de l'air à l'eau, le rayon réfracté se trace :",
+          "type": "true_false",
+          "prompt": "En passant de l’air à l’eau, le rayon réfracté s’écarte de la normale.",
           "options": [
-            "Plus écarté de la normale que le rayon incident",
-            "Plus proche de la normale que le rayon incident, car l'eau est plus réfringente",
-            "Le long de la surface de l'eau",
-            "Du côté opposé au plan d'incidence"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L'eau étant plus réfringente ($n_2 > n_1$), $i_2 < i_1$ : le rayon se rapproche de la normale, dans le même plan d'incidence."
+          "explanation": "Faux : il se rapproche de la normale, car l’eau est plus réfringente que l’air."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p04_relier",
@@ -1226,16 +1194,14 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "paragraphText": "La réflexion totale n'est possible que si le rayon va du milieu le plus réfringent vers le milieu le moins réfringent.\nCela s'écrit $n_1 > n_2$ : alors $i_1 < i_2$, le rayon réfracté s'écarte de la normale et peut atteindre $90°$.",
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p05_q2",
-            "type": "mcq",
-            "prompt": "La réflexion totale n'est possible que pour un passage :",
+            "type": "true_false",
+            "prompt": "La réflexion totale n’est possible que pour un passage d’un milieu plus réfringent vers un milieu moins réfringent.",
             "options": [
-              "De l'air vers l'eau",
-              "D'un milieu moins réfringent vers un milieu plus réfringent",
-              "D'un milieu plus réfringent vers un milieu moins réfringent ($n_1 > n_2$)",
-              "Entre deux milieux de même indice"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "C'est la condition d'ouverture du paragraphe : $n_1 > n_2$, le milieu 1 est le plus réfringent."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : par exemple, de l’eau vers l’air (n1 > n2)."
           }
         },
         {
@@ -1289,16 +1255,15 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "paragraphText": "Depuis l'eau vers l'air, l'incidence limite vaut $48{,}8°$.\nUne incidence de $60°$, supérieure à cette limite, ne donne donc aucun rayon réfracté dans l'air : la surface agit comme un miroir et le rayon repart dans l'eau par réflexion totale.",
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p05_q5",
-            "type": "mcq",
-            "prompt": "Un rayon dans l'eau arrive à la surface sous $60°$, alors que l'incidence limite vaut $48{,}8°$ ; on observe :",
+            "type": "fill_words",
+            "prompt": "Dans l’eau, un rayon arrive à la surface sous 60°, alors que l’incidence limite vaut 48,8° : il subit une réflexion ___.",
             "options": [
-              "Un rayon réfracté à $60°$ dans l'air",
-              "Un rayon réfracté à $90°$",
-              "Un rayon réfracté à $48{,}8°$",
-              "Une réflexion totale : aucun rayon réfracté"
+              "totale",
+              "partielle",
+              "nulle"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Comme $i_1 = 60° > L = 48{,}8°$, c'est la réflexion totale : la surface se comporte comme un miroir parfait pour ce rayon."
+            "correctAnswerIndex": 0,
+            "explanation": "L’incidence dépasse l’angle limite : aucun rayon ne passe dans l’air."
           }
         },
         {
@@ -1310,16 +1275,15 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "paragraphText": "La fibre optique a de nombreuses applications industrielles.\nOn l'utilise en télécommunications (liaisons urbaines, inter-urbaines et sous-marines), en médecine (endoscopie, chirurgie au laser) et en éclairage ; le guidage de la lumière dans la fibre repose sur la réflexion totale.",
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p05_q6",
-            "type": "mcq",
-            "prompt": "La fibre optique, qui guide la lumière par réflexion totale, est utilisée notamment :",
+            "type": "fill_words",
+            "prompt": "La fibre optique, qui guide la lumière par réflexion totale, est utilisée en télécommunications et en ___.",
             "options": [
-              "En télécommunications et en médecine (endoscopie)",
-              "Uniquement pour fabriquer des miroirs",
-              "Pour produire de la lumière",
-              "Uniquement en astronomie ancienne"
+              "médecine",
+              "cuisine",
+              "agriculture"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La fibre optique sert en télécommunications, en audiovisuel, en médecine (endoscopie, chirurgie au laser), en éclairage et en signalisation."
+            "explanation": "Exemple : l’endoscopie, pour voir à l’intérieur du corps."
           }
         },
         {
@@ -1371,16 +1335,14 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p05_q2",
-          "type": "mcq",
-          "prompt": "La réflexion totale n'est possible que pour un passage :",
+          "type": "true_false",
+          "prompt": "La réflexion totale n’est possible que pour un passage d’un milieu plus réfringent vers un milieu moins réfringent.",
           "options": [
-            "De l'air vers l'eau",
-            "D'un milieu moins réfringent vers un milieu plus réfringent",
-            "D'un milieu plus réfringent vers un milieu moins réfringent ($n_1 > n_2$)",
-            "Entre deux milieux de même indice"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "C'est la condition d'ouverture du paragraphe : $n_1 > n_2$, le milieu 1 est le plus réfringent."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : par exemple, de l’eau vers l’air (n1 > n2)."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p05_q3",
@@ -1410,29 +1372,27 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p05_q5",
-          "type": "mcq",
-          "prompt": "Un rayon dans l'eau arrive à la surface sous $60°$, alors que l'incidence limite vaut $48{,}8°$ ; on observe :",
+          "type": "fill_words",
+          "prompt": "Dans l’eau, un rayon arrive à la surface sous 60°, alors que l’incidence limite vaut 48,8° : il subit une réflexion ___.",
           "options": [
-            "Un rayon réfracté à $60°$ dans l'air",
-            "Un rayon réfracté à $90°$",
-            "Un rayon réfracté à $48{,}8°$",
-            "Une réflexion totale : aucun rayon réfracté"
+            "totale",
+            "partielle",
+            "nulle"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Comme $i_1 = 60° > L = 48{,}8°$, c'est la réflexion totale : la surface se comporte comme un miroir parfait pour ce rayon."
+          "correctAnswerIndex": 0,
+          "explanation": "L’incidence dépasse l’angle limite : aucun rayon ne passe dans l’air."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p05_q6",
-          "type": "mcq",
-          "prompt": "La fibre optique, qui guide la lumière par réflexion totale, est utilisée notamment :",
+          "type": "fill_words",
+          "prompt": "La fibre optique, qui guide la lumière par réflexion totale, est utilisée en télécommunications et en ___.",
           "options": [
-            "En télécommunications et en médecine (endoscopie)",
-            "Uniquement pour fabriquer des miroirs",
-            "Pour produire de la lumière",
-            "Uniquement en astronomie ancienne"
+            "médecine",
+            "cuisine",
+            "agriculture"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La fibre optique sert en télécommunications, en audiovisuel, en médecine (endoscopie, chirurgie au laser), en éclairage et en signalisation."
+          "explanation": "Exemple : l’endoscopie, pour voir à l’intérieur du corps."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p05_relier",
@@ -1495,16 +1455,14 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "paragraphText": "• Milieu le plus réfringent : celui des deux milieux qui possède le plus grand indice de réfraction.\nAvant tout calcul, on compare donc les indices : l'eau ($n_2 = 1{,}33$) a un indice plus grand que l'air ($n_1 = 1$) ; l'eau est le milieu le plus réfringent, et le rayon réfracté à l'entrée sera plus proche de la normale que le rayon incident.",
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p06_q1",
-            "type": "mcq",
-            "prompt": "Un rayon laser passe de l'air ($n_1 = 1$) dans l'eau d'une cuve ($n_2 = 1{,}33$). Le milieu le plus réfringent est :",
+            "type": "true_false",
+            "prompt": "Pour un rayon passant de l’air (n = 1) dans l’eau (n = 1,33), le milieu le plus réfringent est l’air.",
             "options": [
-              "L'eau, car son indice $1{,}33$ est supérieur à celui de l'air",
-              "L'air, car le rayon y va plus vite",
-              "Le miroir du fond",
-              "Aucun : les indices écrits dans l'énoncé sont égaux et utilisables tels quels"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "On compare les indices : $1{,}33 > 1$, donc l'eau est plus réfringente que l'air ; si les deux indices étaient égaux, le rayon ne serait pas dévié."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : c’est l’eau, dont l’indice 1,33 est le plus grand."
           }
         },
         {
@@ -1537,16 +1495,15 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "paragraphText": "Le rayon réfracté arrive sur le miroir plan du fond avec un angle d'environ $40{,}6°$ par rapport à la normale au miroir.\nPar la deuxième loi de la réflexion, l'angle réfléchi vaut lui aussi environ $40{,}6°$ : le rayon repart symétriquement vers la surface.",
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p06_q3",
-            "type": "mcq",
-            "prompt": "Un rayon réfracté arrive sur un miroir plan au fond de l'eau avec un angle d'environ $40{,}6°$ par rapport à la normale. L'angle du rayon réfléchi, par rapport à la normale, vaut environ :",
+            "type": "fill_words",
+            "prompt": "Un rayon arrive sur un miroir plan avec un angle de 40,6° par rapport à la normale : il est réfléchi à ___° de la normale.",
             "options": [
-              "$60°$",
-              "$0°$",
-              "$40{,}6°$, égal à l'angle d'arrivée sur le miroir",
-              "$90°$"
+              "40,6",
+              "60",
+              "0"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Sur un miroir plan, angle réfléchi égal à l'angle incident, ici l'angle du rayon réfracté."
+            "correctAnswerIndex": 0,
+            "explanation": "Angle de réflexion = angle d’incidence."
           }
         },
         {
@@ -1600,16 +1557,15 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "paragraphText": "Piège : à la sortie, le rayon repasse du verre à l'air ; une réponse comme $40{,}8°$ est incompatible avec les données.\nPar retour inverse, avec le même angle dans le verre ($19{,}2°$) et les mêmes indices, le rayon ressort sous l'angle de départ : $30°$.",
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p06_q6",
-            "type": "mcq",
-            "prompt": "Un rayon entre dans un prisme en verre d'indice $1{,}52$ sous $30°$ et s'y propage à $19{,}2°$ de la normale ; il repasse ensuite dans l'air en arrivant sur la surface avec ce même angle de $19{,}2°$. Il ressort sous un angle de :",
+            "type": "fill_words",
+            "prompt": "Un rayon entre dans un prisme sous 30° et s’y propage à 19,2° de la normale. S’il arrive sur la face de sortie avec ce même angle de 19,2°, il ressort sous ___°.",
             "options": [
-              "$19{,}2°$",
-              "$30°$, l'angle d'incidence initial, par retour inverse",
-              "$40{,}8°$",
-              "$60°$"
+              "30",
+              "19,2",
+              "60"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "On vérifie : $\\sin \\theta_3 = 1{,}52 \\times \\sin 19{,}2° \\approx 0{,}5$, donc $\\theta_3 = 30°$ ; la valeur $40{,}8°$ ne correspond pas à ce calcul."
+            "correctAnswerIndex": 0,
+            "explanation": "Principe du retour inverse de la lumière."
           }
         },
         {
@@ -1648,16 +1604,14 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p06_q1",
-          "type": "mcq",
-          "prompt": "Un rayon laser passe de l'air ($n_1 = 1$) dans l'eau d'une cuve ($n_2 = 1{,}33$). Le milieu le plus réfringent est :",
+          "type": "true_false",
+          "prompt": "Pour un rayon passant de l’air (n = 1) dans l’eau (n = 1,33), le milieu le plus réfringent est l’air.",
           "options": [
-            "L'eau, car son indice $1{,}33$ est supérieur à celui de l'air",
-            "L'air, car le rayon y va plus vite",
-            "Le miroir du fond",
-            "Aucun : les indices écrits dans l'énoncé sont égaux et utilisables tels quels"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "On compare les indices : $1{,}33 > 1$, donc l'eau est plus réfringente que l'air ; si les deux indices étaient égaux, le rayon ne serait pas dévié."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c’est l’eau, dont l’indice 1,33 est le plus grand."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p06_q2",
@@ -1674,16 +1628,15 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p06_q3",
-          "type": "mcq",
-          "prompt": "Un rayon réfracté arrive sur un miroir plan au fond de l'eau avec un angle d'environ $40{,}6°$ par rapport à la normale. L'angle du rayon réfléchi, par rapport à la normale, vaut environ :",
+          "type": "fill_words",
+          "prompt": "Un rayon arrive sur un miroir plan avec un angle de 40,6° par rapport à la normale : il est réfléchi à ___° de la normale.",
           "options": [
-            "$60°$",
-            "$0°$",
-            "$40{,}6°$, égal à l'angle d'arrivée sur le miroir",
-            "$90°$"
+            "40,6",
+            "60",
+            "0"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Sur un miroir plan, angle réfléchi égal à l'angle incident, ici l'angle du rayon réfracté."
+          "correctAnswerIndex": 0,
+          "explanation": "Angle de réflexion = angle d’incidence."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p06_q4",
@@ -1713,16 +1666,15 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p06_q6",
-          "type": "mcq",
-          "prompt": "Un rayon entre dans un prisme en verre d'indice $1{,}52$ sous $30°$ et s'y propage à $19{,}2°$ de la normale ; il repasse ensuite dans l'air en arrivant sur la surface avec ce même angle de $19{,}2°$. Il ressort sous un angle de :",
+          "type": "fill_words",
+          "prompt": "Un rayon entre dans un prisme sous 30° et s’y propage à 19,2° de la normale. S’il arrive sur la face de sortie avec ce même angle de 19,2°, il ressort sous ___°.",
           "options": [
-            "$19{,}2°$",
-            "$30°$, l'angle d'incidence initial, par retour inverse",
-            "$40{,}8°$",
-            "$60°$"
+            "30",
+            "19,2",
+            "60"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "On vérifie : $\\sin \\theta_3 = 1{,}52 \\times \\sin 19{,}2° \\approx 0{,}5$, donc $\\theta_3 = 30°$ ; la valeur $40{,}8°$ ne correspond pas à ce calcul."
+          "correctAnswerIndex": 0,
+          "explanation": "Principe du retour inverse de la lumière."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p06_relier",

@@ -85,16 +85,15 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
           "paragraphText": "Au 14e jour, on observe la rupture de la paroi du follicule mûr.\nL'ovocyte II est alors expulsé : c'est l'ovulation, qui sépare les deux phases de chaque cycle.",
           "exercise": {
             "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p01_q3",
-            "type": "mcq",
-            "prompt": "L'ovulation correspond à :",
+            "type": "fill_words",
+            "prompt": "L’ovulation, au 14e jour, correspond à la rupture du follicule mûr et à l’expulsion de l’___.",
             "options": [
-              "La rupture du follicule mûr et l'expulsion de l'ovocyte II, au 14e jour",
-              "La formation du corps jaune",
-              "La desquamation de l'endomètre",
-              "L'apparition des menstrues"
+              "ovocyte II",
+              "endomètre",
+              "utérus"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Analyse du cycle ovarien."
+            "explanation": "Au 14e jour d’un cycle de 28 jours, le follicule mûr se rompt et libère l’ovocyte II : c’est l’ovulation."
           }
         },
         {
@@ -127,16 +126,14 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
           "paragraphText": "Piège : le devenir du corps jaune dépend de la fécondation.\nSans fécondation, il dégénère vers la fin du cycle en corps blanc ; lorsqu'il y a fécondation, le corps jaune persiste.",
           "exercise": {
             "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p01_q5",
-            "type": "mcq",
-            "prompt": "Sans fécondation, le corps jaune :",
+            "type": "true_false",
+            "prompt": "Sans fécondation, le corps jaune dégénère vers la fin du cycle pour donner un corps blanc.",
             "options": [
-              "Persiste indéfiniment",
-              "Se transforme en follicule mûr",
-              "Expulse un second ovocyte",
-              "Dégénère vers la fin du cycle pour donner un corps blanc"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Analyse du cycle ovarien, phase lutéinique."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le corps jaune, formé après l’ovulation, ne persiste pas s’il n’y a pas de fécondation."
           }
         },
         {
@@ -148,16 +145,16 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
           "paragraphText": "Pour un cycle régulier de 28 jours, la phase folliculaire dure 14 jours.\nL'ovulation au 14e jour marque donc le milieu du cycle et le début de la phase lutéinique.",
           "exercise": {
             "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p01_q6",
-            "type": "mcq",
-            "prompt": "Pour un cycle régulier de 28 jours, la phase folliculaire dure :",
+            "type": "fill_words",
+            "prompt": "Pour un cycle régulier de 28 jours, la phase folliculaire dure ___ jours.",
             "options": [
-              "28 jours",
-              "14 jours",
-              "7 jours",
-              "21 jours"
+              "14",
+              "28",
+              "7",
+              "21"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Analyse du cycle ovarien."
+            "correctAnswerIndex": 0,
+            "explanation": "Dans un cycle de 28 jours, la phase folliculaire va du 1er au 14e jour (ovulation) ; la phase lutéinique occupe les 14 derniers jours."
           }
         },
         {
@@ -222,16 +219,15 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p01_q3",
-          "type": "mcq",
-          "prompt": "L'ovulation correspond à :",
+          "type": "fill_words",
+          "prompt": "L’ovulation, au 14e jour, correspond à la rupture du follicule mûr et à l’expulsion de l’___.",
           "options": [
-            "La rupture du follicule mûr et l'expulsion de l'ovocyte II, au 14e jour",
-            "La formation du corps jaune",
-            "La desquamation de l'endomètre",
-            "L'apparition des menstrues"
+            "ovocyte II",
+            "endomètre",
+            "utérus"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Analyse du cycle ovarien."
+          "explanation": "Au 14e jour d’un cycle de 28 jours, le follicule mûr se rompt et libère l’ovocyte II : c’est l’ovulation."
         },
         {
           "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p01_q4",
@@ -248,29 +244,27 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p01_q5",
-          "type": "mcq",
-          "prompt": "Sans fécondation, le corps jaune :",
+          "type": "true_false",
+          "prompt": "Sans fécondation, le corps jaune dégénère vers la fin du cycle pour donner un corps blanc.",
           "options": [
-            "Persiste indéfiniment",
-            "Se transforme en follicule mûr",
-            "Expulse un second ovocyte",
-            "Dégénère vers la fin du cycle pour donner un corps blanc"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Analyse du cycle ovarien, phase lutéinique."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le corps jaune, formé après l’ovulation, ne persiste pas s’il n’y a pas de fécondation."
         },
         {
           "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p01_q6",
-          "type": "mcq",
-          "prompt": "Pour un cycle régulier de 28 jours, la phase folliculaire dure :",
+          "type": "fill_words",
+          "prompt": "Pour un cycle régulier de 28 jours, la phase folliculaire dure ___ jours.",
           "options": [
-            "28 jours",
-            "14 jours",
-            "7 jours",
-            "21 jours"
+            "14",
+            "28",
+            "7",
+            "21"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Analyse du cycle ovarien."
+          "correctAnswerIndex": 0,
+          "explanation": "Dans un cycle de 28 jours, la phase folliculaire va du 1er au 14e jour (ovulation) ; la phase lutéinique occupe les 14 derniers jours."
         },
         {
           "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p01_relier",
@@ -325,16 +319,14 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
           "paragraphText": "Pendant la phase folliculaire, l'endomètre se desquame : c'est la desquamation ou décapage.\nElle s'accompagne d'un écoulement de sang : ce sont les menstrues, manifestation extérieure du fonctionnement de l'appareil reproducteur femelle.",
           "exercise": {
             "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p02_q1",
-            "type": "mcq",
-            "prompt": "Les menstrues correspondent à :",
+            "type": "true_false",
+            "prompt": "Les menstrues correspondent à l’expulsion de l’ovocyte II.",
             "options": [
-              "L'expulsion de l'ovocyte II",
-              "La formation du corps jaune",
-              "La desquamation de l'endomètre accompagnée d'un écoulement de sang",
-              "La sécrétion de GnRH"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Les menstrues correspondent à la desquamation de l'endomètre, avec écoulement de sang."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : les menstrues correspondent à la desquamation de l’endomètre, avec un écoulement de sang ; l’expulsion de l’ovocyte II, c’est l’ovulation."
           }
         },
         {
@@ -346,16 +338,15 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
           "paragraphText": "L'écoulement de sang des menstrues a une durée moyenne précisée par la leçon.\nElle est de 3 à 5 jours en moyenne.",
           "exercise": {
             "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p02_q2",
-            "type": "mcq",
-            "prompt": "Les menstrues durent en moyenne :",
+            "type": "fill_words",
+            "prompt": "Les menstrues durent en moyenne ___ jours.",
             "options": [
-              "3 à 5 jours",
-              "1 à 2 jours",
-              "10 à 12 jours",
-              "14 jours"
+              "3 à 5",
+              "1 à 2",
+              "10 à 12"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Analyse du cycle utérin, phase folliculaire."
+            "explanation": "Les menstrues, qui marquent le début du cycle, durent en moyenne 3 à 5 jours."
           }
         },
         {
@@ -430,15 +421,14 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
           "paragraphText": "On classe les événements du cycle menstruel par phase.\nLa desquamation relève des menstrues, la formation du corps jaune de la phase lutéinique et l'expulsion de l'ovocyte II de la phase ovulatoire.",
           "exercise": {
             "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p02_q6",
-            "type": "mcq",
-            "prompt": "La formation du corps jaune se situe dans :",
+            "type": "fill_words",
+            "prompt": "La formation du corps jaune se situe dans la phase ___.",
             "options": [
-              "Les menstrues",
-              "La phase folliculaire",
-              "Aucune phase du cycle",
-              "La phase lutéinique"
+              "lutéinique",
+              "folliculaire",
+              "menstruelle"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Le corps jaune se forme après l'ovulation, donc en phase lutéinique."
           }
         },
@@ -478,29 +468,26 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p02_q1",
-          "type": "mcq",
-          "prompt": "Les menstrues correspondent à :",
+          "type": "true_false",
+          "prompt": "Les menstrues correspondent à l’expulsion de l’ovocyte II.",
           "options": [
-            "L'expulsion de l'ovocyte II",
-            "La formation du corps jaune",
-            "La desquamation de l'endomètre accompagnée d'un écoulement de sang",
-            "La sécrétion de GnRH"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Les menstrues correspondent à la desquamation de l'endomètre, avec écoulement de sang."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : les menstrues correspondent à la desquamation de l’endomètre, avec un écoulement de sang ; l’expulsion de l’ovocyte II, c’est l’ovulation."
         },
         {
           "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p02_q2",
-          "type": "mcq",
-          "prompt": "Les menstrues durent en moyenne :",
+          "type": "fill_words",
+          "prompt": "Les menstrues durent en moyenne ___ jours.",
           "options": [
-            "3 à 5 jours",
-            "1 à 2 jours",
-            "10 à 12 jours",
-            "14 jours"
+            "3 à 5",
+            "1 à 2",
+            "10 à 12"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Analyse du cycle utérin, phase folliculaire."
+          "explanation": "Les menstrues, qui marquent le début du cycle, durent en moyenne 3 à 5 jours."
         },
         {
           "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p02_q3",
@@ -543,15 +530,14 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p02_q6",
-          "type": "mcq",
-          "prompt": "La formation du corps jaune se situe dans :",
+          "type": "fill_words",
+          "prompt": "La formation du corps jaune se situe dans la phase ___.",
           "options": [
-            "Les menstrues",
-            "La phase folliculaire",
-            "Aucune phase du cycle",
-            "La phase lutéinique"
+            "lutéinique",
+            "folliculaire",
+            "menstruelle"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Le corps jaune se forme après l'ovulation, donc en phase lutéinique."
         },
         {
@@ -608,16 +594,14 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
           "paragraphText": "Les hormones ovariennes sont sécrétées par les ovaires.\nCe sont l'œstradiol et la progestérone, dont les taux varient au cours du cycle.",
           "exercise": {
             "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p03_q1",
-            "type": "mcq",
-            "prompt": "Les hormones ovariennes sont :",
+            "type": "true_false",
+            "prompt": "Les hormones ovariennes sont l’œstradiol et la progestérone.",
             "options": [
-              "La FSH et la LH",
-              "La GnRH et la FSH",
-              "L'œstradiol et la progestérone",
-              "Uniquement la LH"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Présentation du cycle hormonal dans la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : la FSH et la LH, elles, sont sécrétées par l’antéhypophyse."
           }
         },
         {
@@ -671,15 +655,14 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
           "paragraphText": "La FSH est l'Hormone de Stimulation Folliculaire, une hormone hypophysaire.\nElle permet la maturation des follicules ; son taux atteint un pic vers le 10e jour, puis un second pic au 13e jour.",
           "exercise": {
             "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p03_q4",
-            "type": "mcq",
-            "prompt": "La FSH permet :",
+            "type": "fill_words",
+            "prompt": "La ___ permet la maturation des follicules.",
             "options": [
-              "La desquamation de l'endomètre",
-              "La maturation des follicules",
-              "La formation de la dentelle à elle seule",
-              "La sécrétion de GnRH"
+              "FSH",
+              "progestérone",
+              "ocytocine"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La FSH, hormone de stimulation folliculaire, fait mûrir les follicules."
           }
         },
@@ -692,15 +675,14 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
           "paragraphText": "Le taux de LH augmente brusquement pour atteindre un pic avant l'ovulation, au 13e jour du cycle.\nCe pic de LH, supérieur à celui de la FSH, déclenche l'ovulation.",
           "exercise": {
             "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p03_q5",
-            "type": "mcq",
-            "prompt": "Le pic de LH, au 13e jour, a pour rôle de :",
+            "type": "fill_words",
+            "prompt": "Au 13e jour, le pic de ___ déclenche l’ovulation.",
             "options": [
-              "Provoquer les menstrues",
-              "Déclencher l'ovulation",
-              "Former le corps blanc",
-              "Bloquer la maturation des follicules"
+              "LH",
+              "progestérone",
+              "GnRH"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Le pic de LH, au 13e jour, déclenche l'ovulation."
           }
         },
@@ -761,16 +743,14 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p03_q1",
-          "type": "mcq",
-          "prompt": "Les hormones ovariennes sont :",
+          "type": "true_false",
+          "prompt": "Les hormones ovariennes sont l’œstradiol et la progestérone.",
           "options": [
-            "La FSH et la LH",
-            "La GnRH et la FSH",
-            "L'œstradiol et la progestérone",
-            "Uniquement la LH"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Présentation du cycle hormonal dans la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : la FSH et la LH, elles, sont sécrétées par l’antéhypophyse."
         },
         {
           "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p03_q2",
@@ -800,28 +780,26 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p03_q4",
-          "type": "mcq",
-          "prompt": "La FSH permet :",
+          "type": "fill_words",
+          "prompt": "La ___ permet la maturation des follicules.",
           "options": [
-            "La desquamation de l'endomètre",
-            "La maturation des follicules",
-            "La formation de la dentelle à elle seule",
-            "La sécrétion de GnRH"
+            "FSH",
+            "progestérone",
+            "ocytocine"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La FSH, hormone de stimulation folliculaire, fait mûrir les follicules."
         },
         {
           "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p03_q5",
-          "type": "mcq",
-          "prompt": "Le pic de LH, au 13e jour, a pour rôle de :",
+          "type": "fill_words",
+          "prompt": "Au 13e jour, le pic de ___ déclenche l’ovulation.",
           "options": [
-            "Provoquer les menstrues",
-            "Déclencher l'ovulation",
-            "Former le corps blanc",
-            "Bloquer la maturation des follicules"
+            "LH",
+            "progestérone",
+            "GnRH"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Le pic de LH, au 13e jour, déclenche l'ovulation."
         },
         {
@@ -891,16 +869,15 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
           "paragraphText": "• GnRH : Hormone de libération des gonadotrophines, sécrétée par l'hypothalamus.\nVéhiculée par le sang, elle agit sur l'antéhypophyse, qui libère à son tour la FSH et la LH.",
           "exercise": {
             "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p04_q1",
-            "type": "mcq",
-            "prompt": "La GnRH est sécrétée par :",
+            "type": "fill_words",
+            "prompt": "La GnRH est sécrétée par l’___ et agit sur l’antéhypophyse.",
             "options": [
-              "L'hypothalamus, et elle agit sur l'antéhypophyse",
-              "Les ovaires",
-              "Le corps jaune",
-              "L'endomètre"
+              "hypothalamus",
+              "ovaire",
+              "endomètre"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Interprétation de l'expérience 3 et schéma fonctionnel de la régulation."
+            "explanation": "La GnRH, sécrétée par l’hypothalamus, stimule l’antéhypophyse, qui libère alors la FSH et la LH."
           }
         },
         {
@@ -912,16 +889,15 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
           "paragraphText": "L'ablation de l'antéhypophyse entraîne l'atrophie des ovaires et l'arrêt du cycle ovarien.\nSa greffe après ablation entraîne la reprise du cycle : le contrôle se fait par voie sanguine, grâce à la FSH et à la LH, les gonadostimulines.",
           "exercise": {
             "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p04_q2",
-            "type": "mcq",
-            "prompt": "La greffe d'antéhypophyse après ablation entraîne :",
+            "type": "fill_words",
+            "prompt": "Après ablation de l’antéhypophyse, sa greffe fait reprendre le cycle ovarien : la preuve d’un contrôle par voie ___.",
             "options": [
-              "L'arrêt définitif du cycle",
-              "Uniquement des menstrues",
-              "La reprise du cycle ovarien, preuve d'un contrôle par voie sanguine",
-              "L'atrophie des ovaires"
+              "sanguine",
+              "nerveuse",
+              "digestive"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Expériences 1 et 2 et leur interprétation."
+            "correctAnswerIndex": 0,
+            "explanation": "La greffe n’est reliée à aucun nerf : si le cycle reprend, c’est que l’antéhypophyse agit sur les ovaires par des hormones transportées par le sang."
           }
         },
         {
@@ -954,16 +930,14 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
           "paragraphText": "L'injection de fortes quantités d'œstradiol et de progestérone donne une faible sécrétion de FSH et de LH : le feed-back est négatif.\nL'injection de fortes quantités d'œstradiol seul donne une sécrétion importante de FSH et de LH : les œstrogènes agissent donc aussi par rétrocontrôle positif.",
           "exercise": {
             "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p04_q4",
-            "type": "mcq",
-            "prompt": "On injecte de fortes quantités d'œstradiol seul. Cette injection entraîne :",
+            "type": "true_false",
+            "prompt": "L’injection de fortes quantités d’œstradiol seul fait chuter la sécrétion de FSH et de LH.",
             "options": [
-              "Une faible sécrétion de FSH et de LH",
-              "Une sécrétion importante de FSH et de LH, donc un rétrocontrôle positif",
-              "L'arrêt de la GnRH uniquement",
-              "Aucun effet"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Une forte dose d'œstradiol seul stimule la sécrétion de FSH et de LH : c'est un rétrocontrôle positif."
+            "explanation": "Faux : elle entraîne une sécrétion importante de FSH et de LH : c’est un rétrocontrôle positif."
           }
         },
         {
@@ -1044,29 +1018,27 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p04_q1",
-          "type": "mcq",
-          "prompt": "La GnRH est sécrétée par :",
+          "type": "fill_words",
+          "prompt": "La GnRH est sécrétée par l’___ et agit sur l’antéhypophyse.",
           "options": [
-            "L'hypothalamus, et elle agit sur l'antéhypophyse",
-            "Les ovaires",
-            "Le corps jaune",
-            "L'endomètre"
+            "hypothalamus",
+            "ovaire",
+            "endomètre"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Interprétation de l'expérience 3 et schéma fonctionnel de la régulation."
+          "explanation": "La GnRH, sécrétée par l’hypothalamus, stimule l’antéhypophyse, qui libère alors la FSH et la LH."
         },
         {
           "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p04_q2",
-          "type": "mcq",
-          "prompt": "La greffe d'antéhypophyse après ablation entraîne :",
+          "type": "fill_words",
+          "prompt": "Après ablation de l’antéhypophyse, sa greffe fait reprendre le cycle ovarien : la preuve d’un contrôle par voie ___.",
           "options": [
-            "L'arrêt définitif du cycle",
-            "Uniquement des menstrues",
-            "La reprise du cycle ovarien, preuve d'un contrôle par voie sanguine",
-            "L'atrophie des ovaires"
+            "sanguine",
+            "nerveuse",
+            "digestive"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Expériences 1 et 2 et leur interprétation."
+          "correctAnswerIndex": 0,
+          "explanation": "La greffe n’est reliée à aucun nerf : si le cycle reprend, c’est que l’antéhypophyse agit sur les ovaires par des hormones transportées par le sang."
         },
         {
           "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p04_q3",
@@ -1083,16 +1055,14 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p04_q4",
-          "type": "mcq",
-          "prompt": "On injecte de fortes quantités d'œstradiol seul. Cette injection entraîne :",
+          "type": "true_false",
+          "prompt": "L’injection de fortes quantités d’œstradiol seul fait chuter la sécrétion de FSH et de LH.",
           "options": [
-            "Une faible sécrétion de FSH et de LH",
-            "Une sécrétion importante de FSH et de LH, donc un rétrocontrôle positif",
-            "L'arrêt de la GnRH uniquement",
-            "Aucun effet"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Une forte dose d'œstradiol seul stimule la sécrétion de FSH et de LH : c'est un rétrocontrôle positif."
+          "explanation": "Faux : elle entraîne une sécrétion importante de FSH et de LH : c’est un rétrocontrôle positif."
         },
         {
           "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p04_q5",

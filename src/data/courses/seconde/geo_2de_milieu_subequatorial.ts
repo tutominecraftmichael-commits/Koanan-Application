@@ -64,13 +64,13 @@ export const GEO_2DE_T2_L01_MILIEU_SUBEQUATORIAL: CurriculumChapter = {
           "paragraphText": "Le milieu subéquatorial s'étend :\n• au sud : de l'océan Atlantique (550 km de côte) ;\n• au nord : jusqu'au 8e degré de latitude Nord, l'axe Séguéla-Bondoukou ;\n• sans le « V » Baoulé, qui appartient au milieu tropical.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l01_milieu_subequatorial_p01_q2",
-            "type": "mcq",
-            "prompt": "Quelle est la limite nord du milieu subéquatorial ?",
+            "type": "fill_words",
+            "prompt": "La limite nord du milieu subéquatorial est le ___ degré de latitude Nord, sur l'axe Séguéla-Bondoukou.",
             "options": [
-              "Le 8e degré de latitude Nord (axe Séguéla-Bondoukou)",
-              "Le 10e degré de latitude Nord (frontière du Mali)",
-              "L'équateur, qui traverse le sud du pays",
-              "Le 5e degré de latitude Nord (le littoral)"
+              "8e",
+              "5e",
+              "10e",
+              "12e"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Il va de la côte jusqu'au 8e parallèle, l'axe Séguéla-Bondoukou."
@@ -85,16 +85,14 @@ export const GEO_2DE_T2_L01_MILIEU_SUBEQUATORIAL: CurriculumChapter = {
           "paragraphText": "Au sud, le milieu subéquatorial s'ouvre sur l'océan Atlantique par une façade littorale d'environ 550 km.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l01_milieu_subequatorial_p01_q3",
-            "type": "mcq",
-            "prompt": "Quelle est la longueur de la façade littorale ivoirienne ?",
+            "type": "true_false",
+            "prompt": "La façade littorale ivoirienne mesure environ 550 km.",
             "options": [
-              "Environ 55 km",
-              "Environ 1 550 km",
-              "Environ 150 km",
-              "Environ 550 km"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La côte ivoirienne mesure environ 550 km."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : environ 550 km de côte, bordée de lagunes."
           }
         },
         {
@@ -148,16 +146,16 @@ export const GEO_2DE_T2_L01_MILIEU_SUBEQUATORIAL: CurriculumChapter = {
           "paragraphText": "Abidjan, San Pedro, Daloa, Gagnoa, Man, Abengourou, Aboisso ou Dabou sont des villes du milieu subéquatorial.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l01_milieu_subequatorial_p01_q6",
-            "type": "mcq",
-            "prompt": "Laquelle de ces villes se trouve dans le milieu subéquatorial ?",
+            "type": "fill_words",
+            "prompt": "La ville de ___ se trouve dans le milieu subéquatorial.",
             "options": [
+              "San Pedro",
               "Korhogo",
               "Odienné",
-              "Ferkessédougou",
-              "San Pedro"
+              "Ferkessédougou"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "San Pedro est un port du sud-ouest ; les trois autres villes sont dans le nord."
+            "correctAnswerIndex": 0,
+            "explanation": "San Pedro est au sud-ouest, sur la côte ; Korhogo, Odienné et Ferkessédougou sont dans le nord (milieu tropical)."
           }
         },
         {
@@ -198,29 +196,27 @@ export const GEO_2DE_T2_L01_MILIEU_SUBEQUATORIAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t2_l01_milieu_subequatorial_p01_q2",
-          "type": "mcq",
-          "prompt": "Quelle est la limite nord du milieu subéquatorial ?",
+          "type": "fill_words",
+          "prompt": "La limite nord du milieu subéquatorial est le ___ degré de latitude Nord, sur l'axe Séguéla-Bondoukou.",
           "options": [
-            "Le 8e degré de latitude Nord (axe Séguéla-Bondoukou)",
-            "Le 10e degré de latitude Nord (frontière du Mali)",
-            "L'équateur, qui traverse le sud du pays",
-            "Le 5e degré de latitude Nord (le littoral)"
+            "8e",
+            "5e",
+            "10e",
+            "12e"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Il va de la côte jusqu'au 8e parallèle, l'axe Séguéla-Bondoukou."
         },
         {
           "id": "seconde_a_hg_geographie_t2_l01_milieu_subequatorial_p01_q3",
-          "type": "mcq",
-          "prompt": "Quelle est la longueur de la façade littorale ivoirienne ?",
+          "type": "true_false",
+          "prompt": "La façade littorale ivoirienne mesure environ 550 km.",
           "options": [
-            "Environ 55 km",
-            "Environ 1 550 km",
-            "Environ 150 km",
-            "Environ 550 km"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La côte ivoirienne mesure environ 550 km."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : environ 550 km de côte, bordée de lagunes."
         },
         {
           "id": "seconde_a_hg_geographie_t2_l01_milieu_subequatorial_p01_q4",
@@ -250,16 +246,16 @@ export const GEO_2DE_T2_L01_MILIEU_SUBEQUATORIAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t2_l01_milieu_subequatorial_p01_q6",
-          "type": "mcq",
-          "prompt": "Laquelle de ces villes se trouve dans le milieu subéquatorial ?",
+          "type": "fill_words",
+          "prompt": "La ville de ___ se trouve dans le milieu subéquatorial.",
           "options": [
+            "San Pedro",
             "Korhogo",
             "Odienné",
-            "Ferkessédougou",
-            "San Pedro"
+            "Ferkessédougou"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "San Pedro est un port du sud-ouest ; les trois autres villes sont dans le nord."
+          "correctAnswerIndex": 0,
+          "explanation": "San Pedro est au sud-ouest, sur la côte ; Korhogo, Odienné et Ferkessédougou sont dans le nord (milieu tropical)."
         },
         {
           "id": "seconde_a_hg_geographie_t2_l01_milieu_subequatorial_p01_q7",
@@ -303,15 +299,15 @@ export const GEO_2DE_T2_L01_MILIEU_SUBEQUATORIAL: CurriculumChapter = {
           "paragraphText": "Deux types de plaines :\n• les plaines littorales, le long des côtes, de 0 à 100 m, souvent marécageuses ;\n• les plaines alluviales, le long des cours d'eau, de 100 à 300 m.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l01_milieu_subequatorial_p02_q1",
-            "type": "mcq",
-            "prompt": "Où se trouvent les plaines littorales ?",
+            "type": "fill_words",
+            "prompt": "Les plaines littorales se trouvent le long des côtes, entre 0 et ___ m d'altitude.",
             "options": [
-              "Le long des cours d'eau, de 100 à 300 m",
-              "Au centre du pays, de 300 à 500 m",
-              "Le long des côtes, de 0 à 100 m d'altitude",
-              "Dans l'ouest montagneux, au-delà de 700 m"
+              "100",
+              "500",
+              "900",
+              "1 000"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Littorales = le long du littoral, la côte."
           }
         },
@@ -345,16 +341,14 @@ export const GEO_2DE_T2_L01_MILIEU_SUBEQUATORIAL: CurriculumChapter = {
           "paragraphText": "Les montagnes se trouvent à l'Ouest (plus de 700 m).\nElles prolongent la dorsale guinéenne.\nLe mont Nimba (environ 1 750 m) est le plus haut sommet du pays.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l01_milieu_subequatorial_p02_q3",
-            "type": "mcq",
-            "prompt": "Quel est le plus haut sommet de la Côte d'Ivoire ?",
+            "type": "true_false",
+            "prompt": "Le mont Tonkoui est le plus haut sommet de la Côte d'Ivoire.",
             "options": [
-              "Le mont Tonkoui",
-              "Le mont Péko",
-              "Le mont Nimba",
-              "Le mont Korhogo"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le mont Nimba, à l'ouest, culmine à environ 1 750 m."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : le plus haut sommet de la Côte d'Ivoire est le mont Nimba."
           }
         },
         {
@@ -408,13 +402,13 @@ export const GEO_2DE_T2_L01_MILIEU_SUBEQUATORIAL: CurriculumChapter = {
           "paragraphText": "Le climat subéquatorial est :\n• très pluvieux : environ 2 000 mm par an ;\n• chaud avec de faibles écarts : 25 à 30 °C ;\n• très humide : 80 à 90 % d'humidité.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l01_milieu_subequatorial_p02_q6",
-            "type": "mcq",
-            "prompt": "Quelle quantité de pluie tombe environ chaque année dans le climat subéquatorial ?",
+            "type": "fill_words",
+            "prompt": "Le climat subéquatorial reçoit environ ___ mm de pluie par an.",
             "options": [
-              "Environ 2 000 mm",
-              "Environ 200 mm",
-              "Environ 900 mm",
-              "Environ 5 000 mm"
+              "2 000",
+              "200",
+              "900",
+              "5 000"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Les précipitations avoisinent 2 000 mm par an."
@@ -445,15 +439,15 @@ export const GEO_2DE_T2_L01_MILIEU_SUBEQUATORIAL: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_hg_geographie_t2_l01_milieu_subequatorial_p02_q1",
-          "type": "mcq",
-          "prompt": "Où se trouvent les plaines littorales ?",
+          "type": "fill_words",
+          "prompt": "Les plaines littorales se trouvent le long des côtes, entre 0 et ___ m d'altitude.",
           "options": [
-            "Le long des cours d'eau, de 100 à 300 m",
-            "Au centre du pays, de 300 à 500 m",
-            "Le long des côtes, de 0 à 100 m d'altitude",
-            "Dans l'ouest montagneux, au-delà de 700 m"
+            "100",
+            "500",
+            "900",
+            "1 000"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Littorales = le long du littoral, la côte."
         },
         {
@@ -471,16 +465,14 @@ export const GEO_2DE_T2_L01_MILIEU_SUBEQUATORIAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t2_l01_milieu_subequatorial_p02_q3",
-          "type": "mcq",
-          "prompt": "Quel est le plus haut sommet de la Côte d'Ivoire ?",
+          "type": "true_false",
+          "prompt": "Le mont Tonkoui est le plus haut sommet de la Côte d'Ivoire.",
           "options": [
-            "Le mont Tonkoui",
-            "Le mont Péko",
-            "Le mont Nimba",
-            "Le mont Korhogo"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le mont Nimba, à l'ouest, culmine à environ 1 750 m."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : le plus haut sommet de la Côte d'Ivoire est le mont Nimba."
         },
         {
           "id": "seconde_a_hg_geographie_t2_l01_milieu_subequatorial_p02_q4",
@@ -510,13 +502,13 @@ export const GEO_2DE_T2_L01_MILIEU_SUBEQUATORIAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t2_l01_milieu_subequatorial_p02_q6",
-          "type": "mcq",
-          "prompt": "Quelle quantité de pluie tombe environ chaque année dans le climat subéquatorial ?",
+          "type": "fill_words",
+          "prompt": "Le climat subéquatorial reçoit environ ___ mm de pluie par an.",
           "options": [
-            "Environ 2 000 mm",
-            "Environ 200 mm",
-            "Environ 900 mm",
-            "Environ 5 000 mm"
+            "2 000",
+            "200",
+            "900",
+            "5 000"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Les précipitations avoisinent 2 000 mm par an."
@@ -564,15 +556,15 @@ export const GEO_2DE_T2_L01_MILIEU_SUBEQUATORIAL: CurriculumChapter = {
           "paragraphText": "La forêt sempervirente (ou ombrophile) :\n• grands arbres (jusqu'à 50 m), toujours verts ;\n• beaucoup de lianes, peu d'herbes en sous-bois ;\n• le soleil n'y pénètre pas.\nOn la trouve au sud-ouest (Taï, Grabo, Tabou).",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l01_milieu_subequatorial_p03_q1",
-            "type": "mcq",
-            "prompt": "Quelle est la caractéristique de la forêt sempervirente ?",
+            "type": "fill_words",
+            "prompt": "Dans la forêt ___, les arbres restent verts toute l'année.",
             "options": [
-              "Ses arbres perdent tous leurs feuilles en saison sèche",
-              "Elle pousse au bord des lagunes, dans l'eau salée",
-              "Ses arbres restent verts toute l'année",
-              "Elle est formée de hautes herbes et d'arbustes"
+              "sempervirente",
+              "claire",
+              "sèche",
+              "décidue"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Semper virens = toujours vert : la forêt garde ses feuilles toute l'année."
           }
         },
@@ -627,16 +619,14 @@ export const GEO_2DE_T2_L01_MILIEU_SUBEQUATORIAL: CurriculumChapter = {
           "paragraphText": "Le sol hydromorphe est gorgé d'eau.\nOn le trouve près des cours d'eau, dans les marais, les vallées humides et les régions côtières.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l01_milieu_subequatorial_p03_q4",
-            "type": "mcq",
-            "prompt": "Où rencontre-t-on le sol hydromorphe ?",
+            "type": "true_false",
+            "prompt": "Le sol hydromorphe se rencontre surtout sur les plateaux secs du Centre.",
             "options": [
-              "Sur les plateaux secs du Centre",
-              "Sur les sommets des montagnes",
-              "Dans les savanes du Nord",
-              "Près des cours d'eau et dans les zones marécageuses"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Hydromorphe = marqué par l'eau : zones humides et marécageuses."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : le sol hydromorphe (hydro = eau) se rencontre près des cours d'eau et dans les zones marécageuses."
           }
         },
         {
@@ -690,15 +680,15 @@ export const GEO_2DE_T2_L01_MILIEU_SUBEQUATORIAL: CurriculumChapter = {
           "paragraphText": "Les nombreux plans d'eau servent :\n• à l'irrigation des cultures ;\n• à la pêche et au transport ;\n• au tourisme balnéaire ;\n• aux barrages hydroélectriques.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l01_milieu_subequatorial_p03_q7",
-            "type": "mcq",
-            "prompt": "Quelle utilisation des fleuves permet de produire de l'électricité ?",
+            "type": "fill_words",
+            "prompt": "Les barrages ___ utilisent les fleuves pour produire de l'électricité.",
             "options": [
-              "Le tourisme balnéaire",
-              "Les barrages hydroélectriques",
-              "La pêche artisanale",
-              "Le transport par pirogue"
+              "hydroélectriques",
+              "routiers",
+              "portuaires",
+              "agricoles"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Les barrages transforment la force de l'eau en électricité."
           }
         }
@@ -706,15 +696,15 @@ export const GEO_2DE_T2_L01_MILIEU_SUBEQUATORIAL: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_hg_geographie_t2_l01_milieu_subequatorial_p03_q1",
-          "type": "mcq",
-          "prompt": "Quelle est la caractéristique de la forêt sempervirente ?",
+          "type": "fill_words",
+          "prompt": "Dans la forêt ___, les arbres restent verts toute l'année.",
           "options": [
-            "Ses arbres perdent tous leurs feuilles en saison sèche",
-            "Elle pousse au bord des lagunes, dans l'eau salée",
-            "Ses arbres restent verts toute l'année",
-            "Elle est formée de hautes herbes et d'arbustes"
+            "sempervirente",
+            "claire",
+            "sèche",
+            "décidue"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Semper virens = toujours vert : la forêt garde ses feuilles toute l'année."
         },
         {
@@ -745,16 +735,14 @@ export const GEO_2DE_T2_L01_MILIEU_SUBEQUATORIAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t2_l01_milieu_subequatorial_p03_q4",
-          "type": "mcq",
-          "prompt": "Où rencontre-t-on le sol hydromorphe ?",
+          "type": "true_false",
+          "prompt": "Le sol hydromorphe se rencontre surtout sur les plateaux secs du Centre.",
           "options": [
-            "Sur les plateaux secs du Centre",
-            "Sur les sommets des montagnes",
-            "Dans les savanes du Nord",
-            "Près des cours d'eau et dans les zones marécageuses"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Hydromorphe = marqué par l'eau : zones humides et marécageuses."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : le sol hydromorphe (hydro = eau) se rencontre près des cours d'eau et dans les zones marécageuses."
         },
         {
           "id": "seconde_a_hg_geographie_t2_l01_milieu_subequatorial_p03_q5",
@@ -784,15 +772,15 @@ export const GEO_2DE_T2_L01_MILIEU_SUBEQUATORIAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t2_l01_milieu_subequatorial_p03_q7",
-          "type": "mcq",
-          "prompt": "Quelle utilisation des fleuves permet de produire de l'électricité ?",
+          "type": "fill_words",
+          "prompt": "Les barrages ___ utilisent les fleuves pour produire de l'électricité.",
           "options": [
-            "Le tourisme balnéaire",
-            "Les barrages hydroélectriques",
-            "La pêche artisanale",
-            "Le transport par pirogue"
+            "hydroélectriques",
+            "routiers",
+            "portuaires",
+            "agricoles"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Les barrages transforment la force de l'eau en électricité."
         }
       ]
@@ -846,16 +834,14 @@ export const GEO_2DE_T2_L01_MILIEU_SUBEQUATORIAL: CurriculumChapter = {
           "paragraphText": "Une population nombreuse fournit :\n• une main-d'œuvre abondante pour mettre en valeur la région ;\n• un vaste marché de consommation pour les produits.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l01_milieu_subequatorial_p04_q2",
-            "type": "mcq",
-            "prompt": "Pourquoi une population nombreuse est-elle un atout économique ?",
+            "type": "true_false",
+            "prompt": "Une population nombreuse est un atout : elle fournit une main-d'œuvre abondante et un vaste marché de consommation.",
             "options": [
-              "Elle réduit le nombre d'entreprises et de commerces",
-              "Elle oblige l'État à fermer les écoles et les hôpitaux",
-              "Elle empêche toute activité agricole",
-              "Elle fournit une main-d'œuvre abondante et un vaste marché de consommation"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Plus d'habitants, c'est plus de travailleurs et plus de consommateurs."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : beaucoup de bras pour travailler et beaucoup de clients pour acheter."
           }
         },
         {
@@ -888,15 +874,15 @@ export const GEO_2DE_T2_L01_MILIEU_SUBEQUATORIAL: CurriculumChapter = {
           "paragraphText": "La population est composite (diversifiée) :\n• autochtones : peuples lagunaires, Krou, Akan, Mandé du Sud ;\n• allogènes venus des autres régions et de l'étranger.\nCette diversité apporte des savoir-faire variés.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l01_milieu_subequatorial_p04_q4",
-            "type": "mcq",
-            "prompt": "Que signifie « une population composite » ?",
+            "type": "fill_words",
+            "prompt": "Une population formée de peuples d'origines différentes est dite ___.",
             "options": [
-              "Une population formée uniquement de jeunes de moins de 20 ans",
-              "Une population qui vit seulement dans les villes",
-              "Une population formée de peuples d'origines différentes",
-              "Une population qui ne cesse de diminuer"
+              "composite",
+              "jeune",
+              "urbaine",
+              "rurale"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Composite = composée d'éléments variés : autochtones et allogènes."
           }
         },
@@ -951,15 +937,15 @@ export const GEO_2DE_T2_L01_MILIEU_SUBEQUATORIAL: CurriculumChapter = {
           "paragraphText": "Les actions de l'État ne sont pas gratuites : elles sont financées par les impôts et les taxes payés par la population et les entreprises.\nPayer l'impôt, c'est participer au développement.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l01_milieu_subequatorial_p04_q7",
-            "type": "mcq",
-            "prompt": "Comment l'État finance-t-il ses actions de développement dans le milieu subéquatorial ?",
+            "type": "fill_words",
+            "prompt": "L'État finance ses actions de développement grâce aux ___ et taxes payés par la population et les entreprises.",
             "options": [
-              "Uniquement grâce aux dons des pays étrangers",
-              "Grâce aux impôts et taxes payés par la population et les entreprises",
-              "Grâce à la vente des forêts classées aux particuliers",
-              "Il ne finance rien, les populations font tout seules"
+              "impôts",
+              "dons",
+              "salaires",
+              "prêts"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "L'impôt finance les routes, les écoles, l'encadrement agricole..."
           }
         }
@@ -980,16 +966,14 @@ export const GEO_2DE_T2_L01_MILIEU_SUBEQUATORIAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t2_l01_milieu_subequatorial_p04_q2",
-          "type": "mcq",
-          "prompt": "Pourquoi une population nombreuse est-elle un atout économique ?",
+          "type": "true_false",
+          "prompt": "Une population nombreuse est un atout : elle fournit une main-d'œuvre abondante et un vaste marché de consommation.",
           "options": [
-            "Elle réduit le nombre d'entreprises et de commerces",
-            "Elle oblige l'État à fermer les écoles et les hôpitaux",
-            "Elle empêche toute activité agricole",
-            "Elle fournit une main-d'œuvre abondante et un vaste marché de consommation"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Plus d'habitants, c'est plus de travailleurs et plus de consommateurs."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : beaucoup de bras pour travailler et beaucoup de clients pour acheter."
         },
         {
           "id": "seconde_a_hg_geographie_t2_l01_milieu_subequatorial_p04_q3",
@@ -1006,15 +990,15 @@ export const GEO_2DE_T2_L01_MILIEU_SUBEQUATORIAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t2_l01_milieu_subequatorial_p04_q4",
-          "type": "mcq",
-          "prompt": "Que signifie « une population composite » ?",
+          "type": "fill_words",
+          "prompt": "Une population formée de peuples d'origines différentes est dite ___.",
           "options": [
-            "Une population formée uniquement de jeunes de moins de 20 ans",
-            "Une population qui vit seulement dans les villes",
-            "Une population formée de peuples d'origines différentes",
-            "Une population qui ne cesse de diminuer"
+            "composite",
+            "jeune",
+            "urbaine",
+            "rurale"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Composite = composée d'éléments variés : autochtones et allogènes."
         },
         {
@@ -1045,15 +1029,15 @@ export const GEO_2DE_T2_L01_MILIEU_SUBEQUATORIAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t2_l01_milieu_subequatorial_p04_q7",
-          "type": "mcq",
-          "prompt": "Comment l'État finance-t-il ses actions de développement dans le milieu subéquatorial ?",
+          "type": "fill_words",
+          "prompt": "L'État finance ses actions de développement grâce aux ___ et taxes payés par la population et les entreprises.",
           "options": [
-            "Uniquement grâce aux dons des pays étrangers",
-            "Grâce aux impôts et taxes payés par la population et les entreprises",
-            "Grâce à la vente des forêts classées aux particuliers",
-            "Il ne finance rien, les populations font tout seules"
+            "impôts",
+            "dons",
+            "salaires",
+            "prêts"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "L'impôt finance les routes, les écoles, l'encadrement agricole..."
         }
       ]
@@ -1127,13 +1111,13 @@ export const GEO_2DE_T2_L01_MILIEU_SUBEQUATORIAL: CurriculumChapter = {
           "paragraphText": "Les deux ports du pays sont dans le sud : Abidjan et San Pedro.\nPar eux passent les exportations (cacao, café, caoutchouc) et les importations : ce sont les poumons du commerce extérieur.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l01_milieu_subequatorial_p05_q3",
-            "type": "mcq",
-            "prompt": "Quels sont les deux ports de la Côte d'Ivoire ?",
+            "type": "fill_words",
+            "prompt": "Les deux ports de la Côte d'Ivoire sont Abidjan et ___.",
             "options": [
-              "Abidjan et San Pedro",
-              "Abidjan et Bouaké",
-              "San Pedro et Yamoussoukro",
-              "Grand-Bassam et Korhogo"
+              "San Pedro",
+              "Bouaké",
+              "Korhogo",
+              "Yamoussoukro"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Les deux ports maritimes sont Abidjan et San Pedro."
@@ -1190,16 +1174,14 @@ export const GEO_2DE_T2_L01_MILIEU_SUBEQUATORIAL: CurriculumChapter = {
           "paragraphText": "Le sud abrite des industries variées :\n• agroalimentaires (huileries, brasseries) ;\n• métallurgiques ;\n• chimiques et pétrochimiques, comme la SIR (Société ivoirienne de raffinage).",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l01_milieu_subequatorial_p05_q6",
-            "type": "mcq",
-            "prompt": "Quelle est l'activité de la SIR ?",
+            "type": "true_false",
+            "prompt": "La SIR est une usine de fabrication de tissus.",
             "options": [
-              "La production de cacao",
-              "La fabrication de tissus",
-              "Le raffinage du pétrole",
-              "La pêche au thon"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La SIR est la Société ivoirienne de raffinage : elle transforme le pétrole brut."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : la SIR (Société Ivoirienne de Raffinage) raffine le pétrole."
           }
         },
         {
@@ -1211,15 +1193,15 @@ export const GEO_2DE_T2_L01_MILIEU_SUBEQUATORIAL: CurriculumChapter = {
           "paragraphText": "Cette concentration d'infrastructures dans le sud crée un déséquilibre avec le nord, moins équipé.\nC'est pourquoi l'État cherche aussi à développer le milieu tropical.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l01_milieu_subequatorial_p05_q7",
-            "type": "mcq",
-            "prompt": "Quelle est une conséquence de la concentration des infrastructures dans le sud ?",
+            "type": "fill_words",
+            "prompt": "La concentration des infrastructures dans le sud crée un ___ de développement entre le sud et le nord.",
             "options": [
-              "Une égalité parfaite entre toutes les régions",
-              "Un déséquilibre de développement entre le sud et le nord",
-              "Le départ des habitants du sud vers le nord",
-              "La disparition des villes du sud"
+              "déséquilibre",
+              "équilibre",
+              "échange",
+              "accord"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Le sud est bien plus équipé que le nord : le développement est déséquilibré."
           }
         }
@@ -1253,13 +1235,13 @@ export const GEO_2DE_T2_L01_MILIEU_SUBEQUATORIAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t2_l01_milieu_subequatorial_p05_q3",
-          "type": "mcq",
-          "prompt": "Quels sont les deux ports de la Côte d'Ivoire ?",
+          "type": "fill_words",
+          "prompt": "Les deux ports de la Côte d'Ivoire sont Abidjan et ___.",
           "options": [
-            "Abidjan et San Pedro",
-            "Abidjan et Bouaké",
-            "San Pedro et Yamoussoukro",
-            "Grand-Bassam et Korhogo"
+            "San Pedro",
+            "Bouaké",
+            "Korhogo",
+            "Yamoussoukro"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Les deux ports maritimes sont Abidjan et San Pedro."
@@ -1292,28 +1274,26 @@ export const GEO_2DE_T2_L01_MILIEU_SUBEQUATORIAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t2_l01_milieu_subequatorial_p05_q6",
-          "type": "mcq",
-          "prompt": "Quelle est l'activité de la SIR ?",
+          "type": "true_false",
+          "prompt": "La SIR est une usine de fabrication de tissus.",
           "options": [
-            "La production de cacao",
-            "La fabrication de tissus",
-            "Le raffinage du pétrole",
-            "La pêche au thon"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La SIR est la Société ivoirienne de raffinage : elle transforme le pétrole brut."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : la SIR (Société Ivoirienne de Raffinage) raffine le pétrole."
         },
         {
           "id": "seconde_a_hg_geographie_t2_l01_milieu_subequatorial_p05_q7",
-          "type": "mcq",
-          "prompt": "Quelle est une conséquence de la concentration des infrastructures dans le sud ?",
+          "type": "fill_words",
+          "prompt": "La concentration des infrastructures dans le sud crée un ___ de développement entre le sud et le nord.",
           "options": [
-            "Une égalité parfaite entre toutes les régions",
-            "Un déséquilibre de développement entre le sud et le nord",
-            "Le départ des habitants du sud vers le nord",
-            "La disparition des villes du sud"
+            "déséquilibre",
+            "équilibre",
+            "échange",
+            "accord"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Le sud est bien plus équipé que le nord : le développement est déséquilibré."
         }
       ]
@@ -1367,16 +1347,14 @@ export const GEO_2DE_T2_L01_MILIEU_SUBEQUATORIAL: CurriculumChapter = {
           "paragraphText": "La Côte d'Ivoire est le premier producteur mondial de cacao, avec environ 2,1 millions de tonnes en 2020.\nLe cacao est cultivé dans le milieu subéquatorial.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l01_milieu_subequatorial_p06_q2",
-            "type": "mcq",
-            "prompt": "Quelle place la Côte d'Ivoire occupe-t-elle dans la production mondiale de cacao ?",
+            "type": "true_false",
+            "prompt": "La Côte d'Ivoire est le premier producteur mondial de cacao.",
             "options": [
-              "La première place",
-              "La deuxième place, derrière le Ghana",
-              "La dixième place",
-              "Elle ne produit pas de cacao"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La Côte d'Ivoire est le premier producteur mondial de cacao."
+            "explanation": "Vrai : la Côte d'Ivoire occupe la première place mondiale pour le cacao."
           }
         },
         {
@@ -1388,15 +1366,15 @@ export const GEO_2DE_T2_L01_MILIEU_SUBEQUATORIAL: CurriculumChapter = {
           "paragraphText": "La pêche est artisanale et industrielle, en mer et dans les eaux intérieures.\nAbidjan est le premier port thonier d'Afrique : le thon alimente des conserveries.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l01_milieu_subequatorial_p06_q3",
-            "type": "mcq",
-            "prompt": "Pour quel type de pêche le port d'Abidjan est-il le premier d'Afrique ?",
+            "type": "fill_words",
+            "prompt": "Le port d'Abidjan est le premier d'Afrique pour la pêche au ___.",
             "options": [
-              "La pêche à la crevette d'eau douce",
-              "La pêche au thon",
-              "La pêche à la baleine",
-              "La pêche au saumon"
+              "thon",
+              "saumon",
+              "requin",
+              "homard"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Abidjan est le premier port thonier d'Afrique."
           }
         },
@@ -1430,16 +1408,15 @@ export const GEO_2DE_T2_L01_MILIEU_SUBEQUATORIAL: CurriculumChapter = {
           "paragraphText": "Le secteur tertiaire regroupe les services : transport, commerce, éducation, banques, télécommunications, tourisme.\nC'est un secteur d'avenir, en plein essor dans le sud.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l01_milieu_subequatorial_p06_q5",
-            "type": "mcq",
-            "prompt": "Laquelle de ces activités appartient au secteur tertiaire ?",
+            "type": "fill_words",
+            "prompt": "La microfinance appartient au secteur ___.",
             "options": [
-              "La culture du café",
-              "La pétrochimie",
-              "L'élevage de volailles",
-              "La microfinance"
+              "tertiaire",
+              "primaire",
+              "secondaire"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La microfinance est un service financier : secteur tertiaire."
+            "correctAnswerIndex": 0,
+            "explanation": "La microfinance est un service (prêts, épargne) : secteur tertiaire."
           }
         },
         {
@@ -1501,28 +1478,26 @@ export const GEO_2DE_T2_L01_MILIEU_SUBEQUATORIAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t2_l01_milieu_subequatorial_p06_q2",
-          "type": "mcq",
-          "prompt": "Quelle place la Côte d'Ivoire occupe-t-elle dans la production mondiale de cacao ?",
+          "type": "true_false",
+          "prompt": "La Côte d'Ivoire est le premier producteur mondial de cacao.",
           "options": [
-            "La première place",
-            "La deuxième place, derrière le Ghana",
-            "La dixième place",
-            "Elle ne produit pas de cacao"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La Côte d'Ivoire est le premier producteur mondial de cacao."
+          "explanation": "Vrai : la Côte d'Ivoire occupe la première place mondiale pour le cacao."
         },
         {
           "id": "seconde_a_hg_geographie_t2_l01_milieu_subequatorial_p06_q3",
-          "type": "mcq",
-          "prompt": "Pour quel type de pêche le port d'Abidjan est-il le premier d'Afrique ?",
+          "type": "fill_words",
+          "prompt": "Le port d'Abidjan est le premier d'Afrique pour la pêche au ___.",
           "options": [
-            "La pêche à la crevette d'eau douce",
-            "La pêche au thon",
-            "La pêche à la baleine",
-            "La pêche au saumon"
+            "thon",
+            "saumon",
+            "requin",
+            "homard"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Abidjan est le premier port thonier d'Afrique."
         },
         {
@@ -1540,16 +1515,15 @@ export const GEO_2DE_T2_L01_MILIEU_SUBEQUATORIAL: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t2_l01_milieu_subequatorial_p06_q5",
-          "type": "mcq",
-          "prompt": "Laquelle de ces activités appartient au secteur tertiaire ?",
+          "type": "fill_words",
+          "prompt": "La microfinance appartient au secteur ___.",
           "options": [
-            "La culture du café",
-            "La pétrochimie",
-            "L'élevage de volailles",
-            "La microfinance"
+            "tertiaire",
+            "primaire",
+            "secondaire"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La microfinance est un service financier : secteur tertiaire."
+          "correctAnswerIndex": 0,
+          "explanation": "La microfinance est un service (prêts, épargne) : secteur tertiaire."
         },
         {
           "id": "seconde_a_hg_geographie_t2_l01_milieu_subequatorial_p06_q6",

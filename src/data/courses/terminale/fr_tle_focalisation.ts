@@ -46,13 +46,12 @@ export const FR_TLE_PL_L06_FOCALISATION: CurriculumChapter = {
           "paragraphText": "• Focalisation : façon dont le narrateur raconte l'histoire, appelée aussi point de vue.\nOn en distingue trois : le point de vue omniscient ou focalisation zéro, le point de vue externe et le point de vue interne.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l06_focalisation_p01_q1",
-            "type": "mcq",
-            "prompt": "Les trois points de vue que peut adopter le narrateur sont :",
+            "type": "fill_words",
+            "prompt": "Les trois points de vue que peut adopter le narrateur sont omniscient, externe et ___.",
             "options": [
-              "Omniscient, externe et interne",
-              "Lyrique, tragique et comique",
-              "Présent, passé et futur",
-              "Direct, indirect et indirect libre"
+              "interne",
+              "lyrique",
+              "direct"
             ],
             "correctAnswerIndex": 0,
             "explanation": "On distingue le point de vue omniscient (focalisation zéro), le point de vue externe et le point de vue interne."
@@ -67,15 +66,14 @@ export const FR_TLE_PL_L06_FOCALISATION: CurriculumChapter = {
           "paragraphText": "• Narrateur omniscient : narrateur qui sait tout des personnages, des lieux et des temps de l'action.\nIl voit tout et sait tout ; il connaît les pensées de tous les personnages, leur passé, présent et avenir.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l06_focalisation_p01_q2",
-            "type": "mcq",
-            "prompt": "Le narrateur omniscient se reconnaît parce qu'il :",
+            "type": "fill_words",
+            "prompt": "Le narrateur ___ sait tout et connaît les pensées, le passé et l'avenir des personnages.",
             "options": [
-              "Ne raconte que ce qu'il voit comme un témoin",
-              "Ne connaît les pensées d'aucun personnage",
-              "Sait tout et connaît les pensées, le passé, le présent et l'avenir des personnages",
-              "Raconte uniquement à la première personne"
+              "omniscient",
+              "externe",
+              "témoin"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "En focalisation zéro, le narrateur voit tout et sait tout, y compris les pensées et l'avenir des personnages."
           }
         },
@@ -109,16 +107,14 @@ export const FR_TLE_PL_L06_FOCALISATION: CurriculumChapter = {
           "paragraphText": "Les trois façons de raconter ne sont pas exclusives.\nIl n'est pas rare d'en trouver plusieurs dans une même narration : un roman peut donc changer de focalisation d'un passage à l'autre.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l06_focalisation_p01_q4",
-            "type": "mcq",
-            "prompt": "Les trois focalisations sont :",
+            "type": "true_false",
+            "prompt": "Dans un même récit, le narrateur ne peut employer qu'une seule focalisation.",
             "options": [
-              "Strictement exclusives dans un même récit",
-              "Réservées chacune à un genre différent",
-              "Toujours à la première personne",
-              "Non exclusives : plusieurs peuvent coexister dans une narration"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Les focalisations ne sont pas exclusives : on en trouve souvent plusieurs dans une même narration."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : les trois focalisations ne sont pas exclusives, plusieurs peuvent coexister dans une narration."
           }
         },
         {
@@ -199,28 +195,26 @@ export const FR_TLE_PL_L06_FOCALISATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_francais_pl_l06_focalisation_p01_q1",
-          "type": "mcq",
-          "prompt": "Les trois points de vue que peut adopter le narrateur sont :",
+          "type": "fill_words",
+          "prompt": "Les trois points de vue que peut adopter le narrateur sont omniscient, externe et ___.",
           "options": [
-            "Omniscient, externe et interne",
-            "Lyrique, tragique et comique",
-            "Présent, passé et futur",
-            "Direct, indirect et indirect libre"
+            "interne",
+            "lyrique",
+            "direct"
           ],
           "correctAnswerIndex": 0,
           "explanation": "On distingue le point de vue omniscient (focalisation zéro), le point de vue externe et le point de vue interne."
         },
         {
           "id": "terminale_a1_francais_pl_l06_focalisation_p01_q2",
-          "type": "mcq",
-          "prompt": "Le narrateur omniscient se reconnaît parce qu'il :",
+          "type": "fill_words",
+          "prompt": "Le narrateur ___ sait tout et connaît les pensées, le passé et l'avenir des personnages.",
           "options": [
-            "Ne raconte que ce qu'il voit comme un témoin",
-            "Ne connaît les pensées d'aucun personnage",
-            "Sait tout et connaît les pensées, le passé, le présent et l'avenir des personnages",
-            "Raconte uniquement à la première personne"
+            "omniscient",
+            "externe",
+            "témoin"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "En focalisation zéro, le narrateur voit tout et sait tout, y compris les pensées et l'avenir des personnages."
         },
         {
@@ -238,16 +232,14 @@ export const FR_TLE_PL_L06_FOCALISATION: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_pl_l06_focalisation_p01_q4",
-          "type": "mcq",
-          "prompt": "Les trois focalisations sont :",
+          "type": "true_false",
+          "prompt": "Dans un même récit, le narrateur ne peut employer qu'une seule focalisation.",
           "options": [
-            "Strictement exclusives dans un même récit",
-            "Réservées chacune à un genre différent",
-            "Toujours à la première personne",
-            "Non exclusives : plusieurs peuvent coexister dans une narration"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Les focalisations ne sont pas exclusives : on en trouve souvent plusieurs dans une même narration."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : les trois focalisations ne sont pas exclusives, plusieurs peuvent coexister dans une narration."
         },
         {
           "id": "terminale_a1_francais_pl_l06_focalisation_p01_q5",
@@ -331,15 +323,14 @@ export const FR_TLE_PL_L06_FOCALISATION: CurriculumChapter = {
           "paragraphText": "• Point de vue externe : le narrateur n'est qu'un témoin de l'action.\nIl ne peut raconter que ce qu'il voit et ne s'implique pas dans l'action, où il ne prend aucune part.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l06_focalisation_p02_q1",
-            "type": "mcq",
-            "prompt": "Dans le point de vue externe, le narrateur :",
+            "type": "fill_words",
+            "prompt": "Dans le point de vue externe, le narrateur n'est qu'un ___ qui raconte ce qu'il voit.",
             "options": [
-              "Sait tout des personnages",
-              "N'est qu'un témoin qui raconte ce qu'il voit",
-              "Raconte ce que ressent un personnage de l'intérieur",
-              "Intervient pour expliquer les pensées de tous"
+              "témoin",
+              "juge",
+              "héros"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "En focalisation externe, le narrateur est un simple témoin : il raconte ce qu'il voit, sans prendre part à l'action."
           }
         },
@@ -352,15 +343,14 @@ export const FR_TLE_PL_L06_FOCALISATION: CurriculumChapter = {
           "paragraphText": "Le narrateur externe ne peut formuler que des suppositions sur le caractère des personnages ou leur histoire passée.\nIl ne connaît ni leurs pensées ni leur psychologie.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l06_focalisation_p02_q2",
-            "type": "mcq",
-            "prompt": "Sur le caractère des personnages, le narrateur externe peut seulement :",
+            "type": "fill_words",
+            "prompt": "Sur le caractère des personnages, le narrateur externe peut seulement formuler des ___.",
             "options": [
-              "Tout affirmer avec certitude",
-              "Connaître leur passé en détail",
-              "Lire leurs pensées",
-              "Formuler des suppositions"
+              "suppositions",
+              "certitudes",
+              "ordres"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Le narrateur externe ne connaît pas les pensées : il ne peut que faire des suppositions sur le caractère et le passé des personnages."
           }
         },
@@ -373,16 +363,14 @@ export const FR_TLE_PL_L06_FOCALISATION: CurriculumChapter = {
           "paragraphText": "La semi-ignorance du narrateur externe transparaît dans ses descriptions.\nElles sont sommaires et superficielles, puisque les pensées et la psychologie des personnages lui échappent.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l06_focalisation_p02_q3",
-            "type": "mcq",
-            "prompt": "Les descriptions en focalisation externe sont :",
+            "type": "true_false",
+            "prompt": "En focalisation externe, les descriptions sont sommaires et superficielles.",
             "options": [
-              "Sommaires et superficielles",
-              "Centrées sur les pensées intimes",
-              "Toujours à la première personne",
-              "Pleines d'indications sur l'avenir"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le narrateur témoin ne connaît pas l'intérieur des personnages : ses descriptions sont sommaires et superficielles."
+            "explanation": "Vrai : le narrateur ne montre que ce qu'un témoin verrait, sans accès aux pensées."
           }
         },
         {
@@ -484,42 +472,38 @@ export const FR_TLE_PL_L06_FOCALISATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_francais_pl_l06_focalisation_p02_q1",
-          "type": "mcq",
-          "prompt": "Dans le point de vue externe, le narrateur :",
+          "type": "fill_words",
+          "prompt": "Dans le point de vue externe, le narrateur n'est qu'un ___ qui raconte ce qu'il voit.",
           "options": [
-            "Sait tout des personnages",
-            "N'est qu'un témoin qui raconte ce qu'il voit",
-            "Raconte ce que ressent un personnage de l'intérieur",
-            "Intervient pour expliquer les pensées de tous"
+            "témoin",
+            "juge",
+            "héros"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "En focalisation externe, le narrateur est un simple témoin : il raconte ce qu'il voit, sans prendre part à l'action."
         },
         {
           "id": "terminale_a1_francais_pl_l06_focalisation_p02_q2",
-          "type": "mcq",
-          "prompt": "Sur le caractère des personnages, le narrateur externe peut seulement :",
+          "type": "fill_words",
+          "prompt": "Sur le caractère des personnages, le narrateur externe peut seulement formuler des ___.",
           "options": [
-            "Tout affirmer avec certitude",
-            "Connaître leur passé en détail",
-            "Lire leurs pensées",
-            "Formuler des suppositions"
+            "suppositions",
+            "certitudes",
+            "ordres"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Le narrateur externe ne connaît pas les pensées : il ne peut que faire des suppositions sur le caractère et le passé des personnages."
         },
         {
           "id": "terminale_a1_francais_pl_l06_focalisation_p02_q3",
-          "type": "mcq",
-          "prompt": "Les descriptions en focalisation externe sont :",
+          "type": "true_false",
+          "prompt": "En focalisation externe, les descriptions sont sommaires et superficielles.",
           "options": [
-            "Sommaires et superficielles",
-            "Centrées sur les pensées intimes",
-            "Toujours à la première personne",
-            "Pleines d'indications sur l'avenir"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le narrateur témoin ne connaît pas l'intérieur des personnages : ses descriptions sont sommaires et superficielles."
+          "explanation": "Vrai : le narrateur ne montre que ce qu'un témoin verrait, sans accès aux pensées."
         },
         {
           "id": "terminale_a1_francais_pl_l06_focalisation_p02_q4",
@@ -615,15 +599,14 @@ export const FR_TLE_PL_L06_FOCALISATION: CurriculumChapter = {
           "paragraphText": "• Point de vue interne : le narrateur ne raconte que ce que voit et ressent un personnage.\nIl peut évoquer ses sensations, ses réactions et ses pensées.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l06_focalisation_p03_q1",
-            "type": "mcq",
-            "prompt": "Dans le point de vue interne, le narrateur raconte :",
+            "type": "fill_words",
+            "prompt": "Dans le point de vue interne, le narrateur raconte ce que voit et ___ un personnage.",
             "options": [
-              "Tout ce que savent tous les personnages",
-              "Uniquement ce qui se voit de l'extérieur",
-              "Ce que voit et ressent un personnage",
-              "Les événements sans aucun personnage"
+              "ressent",
+              "ignore",
+              "cache"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "En focalisation interne, le récit se limite à ce que voit et ressent un personnage."
           }
         },
@@ -657,16 +640,14 @@ export const FR_TLE_PL_L06_FOCALISATION: CurriculumChapter = {
           "paragraphText": "Le point de vue interne est celui des narrations à la première personne (je) ou à la deuxième personne (tu).\nMais on le trouve aussi dans les narrations à la troisième personne (il), comme dans L'Education sentimentale, avec Frédéric.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l06_focalisation_p03_q3",
-            "type": "mcq",
-            "prompt": "Le point de vue interne se trouve :",
+            "type": "true_false",
+            "prompt": "Le point de vue interne ne se trouve que dans les récits écrits à la première personne.",
             "options": [
-              "Uniquement dans les récits en je",
-              "En je et en tu, mais aussi en il",
-              "Uniquement dans les dialogues",
-              "Jamais dans un roman à la troisième personne"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le point de vue interne existe en je et en tu, mais aussi en il."
+            "explanation": "Faux : on le trouve en je et en tu, mais aussi en il, comme dans L'Éducation sentimentale, où la scène est vue par Frédéric."
           }
         },
         {
@@ -699,13 +680,12 @@ export const FR_TLE_PL_L06_FOCALISATION: CurriculumChapter = {
           "paragraphText": "Exemple tiré de L'Education sentimentale : le médaillon de lapis-lazuli, attaché par une chaînette d'or au poignet de la femme, sonnait de temps à autre contre l'assiette.\nCe détail sonore n'est retenu que parce que Frédéric l'entend : c'est une sensation auditive du personnage.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l06_focalisation_p03_q5",
-            "type": "mcq",
-            "prompt": "Dans L'Education sentimentale, Frédéric, assis en face d'elle, entend le médaillon de la femme sonner de temps à autre contre l'assiette. Ce détail relève :",
+            "type": "fill_words",
+            "prompt": "Dans L'Éducation sentimentale, Frédéric entend le médaillon d'une femme sonner contre l'assiette : c'est une sensation ___.",
             "options": [
-              "D'une sensation auditive perçue par Frédéric",
-              "D'un savoir omniscient sur l'avenir",
-              "D'une description sommaire de témoin",
-              "D'une supposition sur le caractère"
+              "auditive",
+              "visuelle",
+              "olfactive"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le son du médaillon est perçu par Frédéric : c'est une sensation auditive du personnage focal."
@@ -768,15 +748,14 @@ export const FR_TLE_PL_L06_FOCALISATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_francais_pl_l06_focalisation_p03_q1",
-          "type": "mcq",
-          "prompt": "Dans le point de vue interne, le narrateur raconte :",
+          "type": "fill_words",
+          "prompt": "Dans le point de vue interne, le narrateur raconte ce que voit et ___ un personnage.",
           "options": [
-            "Tout ce que savent tous les personnages",
-            "Uniquement ce qui se voit de l'extérieur",
-            "Ce que voit et ressent un personnage",
-            "Les événements sans aucun personnage"
+            "ressent",
+            "ignore",
+            "cache"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "En focalisation interne, le récit se limite à ce que voit et ressent un personnage."
         },
         {
@@ -794,16 +773,14 @@ export const FR_TLE_PL_L06_FOCALISATION: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_pl_l06_focalisation_p03_q3",
-          "type": "mcq",
-          "prompt": "Le point de vue interne se trouve :",
+          "type": "true_false",
+          "prompt": "Le point de vue interne ne se trouve que dans les récits écrits à la première personne.",
           "options": [
-            "Uniquement dans les récits en je",
-            "En je et en tu, mais aussi en il",
-            "Uniquement dans les dialogues",
-            "Jamais dans un roman à la troisième personne"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le point de vue interne existe en je et en tu, mais aussi en il."
+          "explanation": "Faux : on le trouve en je et en tu, mais aussi en il, comme dans L'Éducation sentimentale, où la scène est vue par Frédéric."
         },
         {
           "id": "terminale_a1_francais_pl_l06_focalisation_p03_q4",
@@ -820,13 +797,12 @@ export const FR_TLE_PL_L06_FOCALISATION: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_pl_l06_focalisation_p03_q5",
-          "type": "mcq",
-          "prompt": "Dans L'Education sentimentale, Frédéric, assis en face d'elle, entend le médaillon de la femme sonner de temps à autre contre l'assiette. Ce détail relève :",
+          "type": "fill_words",
+          "prompt": "Dans L'Éducation sentimentale, Frédéric entend le médaillon d'une femme sonner contre l'assiette : c'est une sensation ___.",
           "options": [
-            "D'une sensation auditive perçue par Frédéric",
-            "D'un savoir omniscient sur l'avenir",
-            "D'une description sommaire de témoin",
-            "D'une supposition sur le caractère"
+            "auditive",
+            "visuelle",
+            "olfactive"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le son du médaillon est perçu par Frédéric : c'est une sensation auditive du personnage focal."
@@ -899,16 +875,14 @@ export const FR_TLE_PL_L06_FOCALISATION: CurriculumChapter = {
           "paragraphText": "Un extrait de Louis Lambert de Balzac est en focalisation zéro.\nLe narrateur y sait tout du personnage : date et lieu de naissance, et l'intention de son père de faire de lui son successeur.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l06_focalisation_p04_q1",
-            "type": "mcq",
-            "prompt": "Un extrait de Louis Lambert de Balzac donne la date et le lieu de naissance du héros, ainsi que l'intention de son père de faire de lui son successeur. Il est en focalisation zéro parce que le narrateur :",
+            "type": "true_false",
+            "prompt": "Un narrateur qui donne la date et le lieu de naissance du héros, ainsi que l'intention secrète de son père, est en focalisation zéro.",
             "options": [
-              "Décrit sans précision ce qu'il voit",
-              "Partage le regard de Fabrice",
-              "Sait tout de Louis Lambert, y compris l'intention de son père",
-              "Ignore la naissance du personnage"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le narrateur sait tout de Louis Lambert : date et lieu de naissance, et projet de son père."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : il sait tout du personnage, même les intentions des autres ; c'est le narrateur omniscient, comme dans Louis Lambert de Balzac."
           }
         },
         {
@@ -941,15 +915,14 @@ export const FR_TLE_PL_L06_FOCALISATION: CurriculumChapter = {
           "paragraphText": "Les trois focalisations se distinguent par l'étendue du savoir du narrateur.\nTotal en focalisation zéro, limité au visible en externe, limité à la perception d'un personnage en interne.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l06_focalisation_p04_q3",
-            "type": "mcq",
-            "prompt": "Le critère qui distingue les trois focalisations est :",
+            "type": "fill_words",
+            "prompt": "Le critère qui distingue les trois focalisations est l'étendue du ___ du narrateur.",
             "options": [
-              "La longueur du texte",
-              "Le nombre de dialogues",
-              "L'étendue du savoir du narrateur",
-              "L'époque de publication"
+              "savoir",
+              "texte",
+              "vocabulaire"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Savoir total, savoir du témoin ou savoir d'un personnage : c'est l'étendue du savoir du narrateur qui distingue les focalisations."
           }
         },
@@ -983,15 +956,14 @@ export const FR_TLE_PL_L06_FOCALISATION: CurriculumChapter = {
           "paragraphText": "Méthode : identifier la focalisation puis justifier par un indice du texte.\nNaissance et intention connues pour la zéro, description sans précision pour l'externe, regard partagé pour l'interne.",
           "exercise": {
             "id": "terminale_a1_francais_pl_l06_focalisation_p04_q5",
-            "type": "mcq",
-            "prompt": "Une justification correcte de focalisation doit s'appuyer sur :",
+            "type": "fill_words",
+            "prompt": "Une justification de focalisation doit s'appuyer sur un ___ précis du texte.",
             "options": [
-              "Une impression générale sans indice",
-              "Le nom de l'auteur seulement",
-              "Un indice précis du texte, comme un savoir, une description ou un regard partagé",
-              "La longueur du passage"
+              "indice",
+              "titre",
+              "résumé"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Chaque réponse se justifie par un élément précis du texte : un savoir, une description ou un regard partagé."
           }
         },
@@ -1052,16 +1024,14 @@ export const FR_TLE_PL_L06_FOCALISATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_francais_pl_l06_focalisation_p04_q1",
-          "type": "mcq",
-          "prompt": "Un extrait de Louis Lambert de Balzac donne la date et le lieu de naissance du héros, ainsi que l'intention de son père de faire de lui son successeur. Il est en focalisation zéro parce que le narrateur :",
+          "type": "true_false",
+          "prompt": "Un narrateur qui donne la date et le lieu de naissance du héros, ainsi que l'intention secrète de son père, est en focalisation zéro.",
           "options": [
-            "Décrit sans précision ce qu'il voit",
-            "Partage le regard de Fabrice",
-            "Sait tout de Louis Lambert, y compris l'intention de son père",
-            "Ignore la naissance du personnage"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le narrateur sait tout de Louis Lambert : date et lieu de naissance, et projet de son père."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : il sait tout du personnage, même les intentions des autres ; c'est le narrateur omniscient, comme dans Louis Lambert de Balzac."
         },
         {
           "id": "terminale_a1_francais_pl_l06_focalisation_p04_q2",
@@ -1078,15 +1048,14 @@ export const FR_TLE_PL_L06_FOCALISATION: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_pl_l06_focalisation_p04_q3",
-          "type": "mcq",
-          "prompt": "Le critère qui distingue les trois focalisations est :",
+          "type": "fill_words",
+          "prompt": "Le critère qui distingue les trois focalisations est l'étendue du ___ du narrateur.",
           "options": [
-            "La longueur du texte",
-            "Le nombre de dialogues",
-            "L'étendue du savoir du narrateur",
-            "L'époque de publication"
+            "savoir",
+            "texte",
+            "vocabulaire"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Savoir total, savoir du témoin ou savoir d'un personnage : c'est l'étendue du savoir du narrateur qui distingue les focalisations."
         },
         {
@@ -1104,15 +1073,14 @@ export const FR_TLE_PL_L06_FOCALISATION: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_pl_l06_focalisation_p04_q5",
-          "type": "mcq",
-          "prompt": "Une justification correcte de focalisation doit s'appuyer sur :",
+          "type": "fill_words",
+          "prompt": "Une justification de focalisation doit s'appuyer sur un ___ précis du texte.",
           "options": [
-            "Une impression générale sans indice",
-            "Le nom de l'auteur seulement",
-            "Un indice précis du texte, comme un savoir, une description ou un regard partagé",
-            "La longueur du passage"
+            "indice",
+            "titre",
+            "résumé"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Chaque réponse se justifie par un élément précis du texte : un savoir, une description ou un regard partagé."
         },
         {

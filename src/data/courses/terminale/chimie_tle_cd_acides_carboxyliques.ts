@@ -101,16 +101,15 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
           "paragraphText": "Règle : le nom s'obtient en faisant suivre le mot « acide » du nom de l'hydrocarbure correspondant, le « e » final étant remplacé par « oïque ».\nExemples : CH₃–CH₂–COOH est l'acide propanoïque ; CH₃–CH₂–CH₂–COOH l'acide butanoïque.",
           "exercise": {
             "id": "terminale_c_chimie_l04_acides_carboxyliques_p01_q3",
-            "type": "mcq",
-            "prompt": "Le composé CH₃–CH₂–COOH se nomme :",
+            "type": "fill_words",
+            "prompt": "Le composé CH₃–CH₂–COOH se nomme l’acide ___.",
             "options": [
-              "L'acide propanoïque",
-              "L'acide éthanoïque",
-              "Le propanal",
-              "Le propanoate de méthyle"
+              "propanoïque",
+              "éthanoïque",
+              "butanoïque"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Trois carbones et un groupe –COOH : c'est l'acide propanoïque."
+            "explanation": "3 atomes de carbone, groupe carboxyle compris."
           }
         },
         {
@@ -122,16 +121,14 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
           "paragraphText": "Les acides carboxyliques sont des acides faibles.\nLeur réaction avec l'eau est réversible : R–COOH + H₂O ⇌ H₃O⁺ + R–COO⁻ ; la dissociation est donc partielle.",
           "exercise": {
             "id": "terminale_c_chimie_l04_acides_carboxyliques_p01_q4",
-            "type": "mcq",
-            "prompt": "Dans l'eau, l'acide méthanoïque est :",
+            "type": "true_false",
+            "prompt": "Dans l’eau, l’acide méthanoïque est partiellement dissocié.",
             "options": [
-              "Totalement dissocié",
-              "Insoluble",
-              "Partiellement dissocié",
-              "Transformé en ester"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L'acide méthanoïque est un acide faible : sa réaction avec l'eau est réversible, il est donc partiellement dissocié dans l'eau."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c’est un acide faible."
           }
         },
         {
@@ -164,16 +161,15 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
           "paragraphText": "Le vinaigre contient un acide carboxylique.\nIl s'agit de l'acide éthanoïque, l'un des plus importants intermédiaires organiques, fabriqué à raison de 5 millions de tonnes par an dans le monde.",
           "exercise": {
             "id": "terminale_c_chimie_l04_acides_carboxyliques_p01_q6",
-            "type": "mcq",
-            "prompt": "L'acide carboxylique présent dans le vinaigre est :",
+            "type": "fill_words",
+            "prompt": "Le vinaigre contient de l’acide ___.",
             "options": [
-              "L'acide méthanoïque",
-              "L'acide éthanoïque",
-              "L'acide propanoïque",
-              "L'acide benzoïque"
+              "éthanoïque",
+              "méthanoïque",
+              "benzoïque"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le vinaigre contient de l'acide éthanoïque (acide acétique), CH₃–COOH."
+            "correctAnswerIndex": 0,
+            "explanation": "CH₃–COOH, aussi appelé acide acétique."
           }
         },
         {
@@ -238,29 +234,26 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p01_q3",
-          "type": "mcq",
-          "prompt": "Le composé CH₃–CH₂–COOH se nomme :",
+          "type": "fill_words",
+          "prompt": "Le composé CH₃–CH₂–COOH se nomme l’acide ___.",
           "options": [
-            "L'acide propanoïque",
-            "L'acide éthanoïque",
-            "Le propanal",
-            "Le propanoate de méthyle"
+            "propanoïque",
+            "éthanoïque",
+            "butanoïque"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Trois carbones et un groupe –COOH : c'est l'acide propanoïque."
+          "explanation": "3 atomes de carbone, groupe carboxyle compris."
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p01_q4",
-          "type": "mcq",
-          "prompt": "Dans l'eau, l'acide méthanoïque est :",
+          "type": "true_false",
+          "prompt": "Dans l’eau, l’acide méthanoïque est partiellement dissocié.",
           "options": [
-            "Totalement dissocié",
-            "Insoluble",
-            "Partiellement dissocié",
-            "Transformé en ester"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L'acide méthanoïque est un acide faible : sa réaction avec l'eau est réversible, il est donc partiellement dissocié dans l'eau."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c’est un acide faible."
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p01_q5",
@@ -277,16 +270,15 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p01_q6",
-          "type": "mcq",
-          "prompt": "L'acide carboxylique présent dans le vinaigre est :",
+          "type": "fill_words",
+          "prompt": "Le vinaigre contient de l’acide ___.",
           "options": [
-            "L'acide méthanoïque",
-            "L'acide éthanoïque",
-            "L'acide propanoïque",
-            "L'acide benzoïque"
+            "éthanoïque",
+            "méthanoïque",
+            "benzoïque"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le vinaigre contient de l'acide éthanoïque (acide acétique), CH₃–COOH."
+          "correctAnswerIndex": 0,
+          "explanation": "CH₃–COOH, aussi appelé acide acétique."
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p01_relier",
@@ -353,16 +345,14 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
           "paragraphText": "Les dérivés d'acides ont la formule générale R–CO–Z.\nPour les chlorures d'acyle, Z est un atome de chlore : la formule est R–COCl.",
           "exercise": {
             "id": "terminale_c_chimie_l04_acides_carboxyliques_p02_q1",
-            "type": "mcq",
-            "prompt": "Dans un chlorure d'acyle R–CO–Z, le groupe Z est :",
+            "type": "true_false",
+            "prompt": "Dans un chlorure d’acyle R–CO–Z, le groupe Z est un groupe –NH₂.",
             "options": [
-              "Un atome de chlore",
-              "Un groupe –O–R'",
-              "Un groupe –NH₂",
-              "Un groupe –COO–R'"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Pour les chlorures d'acyle, Z est un atome de chlore : R–CO–Cl."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : Z est un atome de chlore ; avec –NH₂, on aurait un amide."
           }
         },
         {
@@ -395,16 +385,15 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
           "paragraphText": "Avec le pentachlorure de phosphore PCl₅, on obtient aussi le chlorure d'acyle, accompagné de trichlorure de phosphoryle POCl₃ et de HCl.\nÉquation : R–COOH + PCl₅ → R–COCl + POCl₃ + HCl.",
           "exercise": {
             "id": "terminale_c_chimie_l04_acides_carboxyliques_p02_q3",
-            "type": "mcq",
-            "prompt": "Quel réactif peut aussi transformer un acide carboxylique en chlorure d'acyle ?",
+            "type": "fill_words",
+            "prompt": "Le pentachlorure de ___ (PCl₅) transforme aussi un acide carboxylique en chlorure d’acyle.",
             "options": [
-              "L'eau distillée",
-              "L'ammoniac",
-              "Le pentachlorure de phosphore PCl₅",
-              "Un alcool"
+              "phosphore",
+              "potassium",
+              "plomb"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Deux réactifs transforment un acide carboxylique en chlorure d'acyle : le chlorure de thionyle SOCl₂ et le pentachlorure de phosphore PCl₅."
+            "correctAnswerIndex": 0,
+            "explanation": "Comme le chlorure de thionyle SOCl₂."
           }
         },
         {
@@ -416,16 +405,15 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
           "paragraphText": "Règle : on remplace « acide » par « chlorure de » et la terminaison « oïque » par « oyle ».\nExemple : l'acide éthanoïque correspond au chlorure d'éthanoyle, CH₃–COCl.",
           "exercise": {
             "id": "terminale_c_chimie_l04_acides_carboxyliques_p02_q4",
-            "type": "mcq",
-            "prompt": "Le chlorure d'acyle dérivant de l'acide éthanoïque se nomme :",
+            "type": "fill_words",
+            "prompt": "Le chlorure d’acyle dérivé de l’acide éthanoïque est le chlorure d’___.",
             "options": [
-              "Le chlorure d'éthanoate",
-              "Le chlorure d'acétyle",
-              "Le chlorure de méthanoyle",
-              "Le chlorure d'éthanoyle"
+              "éthanoyle",
+              "éthanoate",
+              "éthyle"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "« Acide éthanoïque » devient « chlorure d'éthanoyle » : « acide » → « chlorure de » et « oïque » → « oyle »."
+            "correctAnswerIndex": 0,
+            "explanation": "On remplace « acide …oïque » par « chlorure de …oyle »."
           }
         },
         {
@@ -506,16 +494,14 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p02_q1",
-          "type": "mcq",
-          "prompt": "Dans un chlorure d'acyle R–CO–Z, le groupe Z est :",
+          "type": "true_false",
+          "prompt": "Dans un chlorure d’acyle R–CO–Z, le groupe Z est un groupe –NH₂.",
           "options": [
-            "Un atome de chlore",
-            "Un groupe –O–R'",
-            "Un groupe –NH₂",
-            "Un groupe –COO–R'"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Pour les chlorures d'acyle, Z est un atome de chlore : R–CO–Cl."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : Z est un atome de chlore ; avec –NH₂, on aurait un amide."
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p02_q2",
@@ -532,29 +518,27 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p02_q3",
-          "type": "mcq",
-          "prompt": "Quel réactif peut aussi transformer un acide carboxylique en chlorure d'acyle ?",
+          "type": "fill_words",
+          "prompt": "Le pentachlorure de ___ (PCl₅) transforme aussi un acide carboxylique en chlorure d’acyle.",
           "options": [
-            "L'eau distillée",
-            "L'ammoniac",
-            "Le pentachlorure de phosphore PCl₅",
-            "Un alcool"
+            "phosphore",
+            "potassium",
+            "plomb"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Deux réactifs transforment un acide carboxylique en chlorure d'acyle : le chlorure de thionyle SOCl₂ et le pentachlorure de phosphore PCl₅."
+          "correctAnswerIndex": 0,
+          "explanation": "Comme le chlorure de thionyle SOCl₂."
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p02_q4",
-          "type": "mcq",
-          "prompt": "Le chlorure d'acyle dérivant de l'acide éthanoïque se nomme :",
+          "type": "fill_words",
+          "prompt": "Le chlorure d’acyle dérivé de l’acide éthanoïque est le chlorure d’___.",
           "options": [
-            "Le chlorure d'éthanoate",
-            "Le chlorure d'acétyle",
-            "Le chlorure de méthanoyle",
-            "Le chlorure d'éthanoyle"
+            "éthanoyle",
+            "éthanoate",
+            "éthyle"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "« Acide éthanoïque » devient « chlorure d'éthanoyle » : « acide » → « chlorure de » et « oïque » → « oyle »."
+          "correctAnswerIndex": 0,
+          "explanation": "On remplace « acide …oïque » par « chlorure de …oyle »."
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p02_q5",
@@ -641,16 +625,14 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
           "paragraphText": "• Anhydride d'acide : dérivé résultant de l'élimination d'une molécule d'eau entre deux molécules d'acides carboxyliques.\nSa structure contient le motif –CO–O–CO–.",
           "exercise": {
             "id": "terminale_c_chimie_l04_acides_carboxyliques_p03_q1",
-            "type": "mcq",
-            "prompt": "Un anhydride d'acide résulte :",
+            "type": "true_false",
+            "prompt": "Un anhydride d’acide résulte de l’élimination d’une molécule d’eau entre deux molécules d’acide.",
             "options": [
-              "De l'élimination d'une molécule d'eau entre deux molécules d'acide",
-              "De l'addition d'eau sur un acide",
-              "De la réaction d'un acide avec un alcool",
-              "De la chloration d'un acide"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Un anhydride d'acide résulte d'une déshydratation intermoléculaire : une molécule d'eau est éliminée entre deux molécules d'acide."
+            "explanation": "Vrai : d’où son nom, « an-hydride » = sans eau."
           }
         },
         {
@@ -683,16 +665,15 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
           "paragraphText": "Règle : on remplace le mot « acide » par le mot « anhydride » dans le nom de l'acide.\nSi les deux acides sont différents, on cite les deux : anhydride éthanoïque et propanoïque pour CH₃–CO–O–CO–CH₂–CH₃.",
           "exercise": {
             "id": "terminale_c_chimie_l04_acides_carboxyliques_p03_q3",
-            "type": "mcq",
-            "prompt": "L'anhydride obtenu à partir de deux molécules d'acide éthanoïque se nomme :",
+            "type": "fill_words",
+            "prompt": "Deux molécules d’acide éthanoïque donnent l’anhydride ___.",
             "options": [
-              "L'anhydride méthanoïque",
-              "L'acide éthanoïque anhydre",
-              "L'anhydride éthanoïque",
-              "L'éthanoate d'éthyle"
+              "éthanoïque",
+              "méthanoïque",
+              "propanoïque"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "On remplace « acide » par « anhydride » : anhydride éthanoïque."
+            "correctAnswerIndex": 0,
+            "explanation": "CH₃–CO–O–CO–CH₃."
           }
         },
         {
@@ -725,16 +706,15 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
           "paragraphText": "Avec un alcool, un anhydride donne un ester et un acide carboxylique.\nCette estérification indirecte est totale, rapide et exothermique, contrairement à l'estérification directe.",
           "exercise": {
             "id": "terminale_c_chimie_l04_acides_carboxyliques_p03_q5",
-            "type": "mcq",
-            "prompt": "La réaction d'un anhydride d'acide avec un alcool donne :",
+            "type": "fill_words",
+            "prompt": "Un anhydride d’acide réagit avec un alcool en donnant un ester et un ___.",
             "options": [
-              "Un ester et un acide carboxylique",
-              "Un amide et de l'eau",
-              "Deux esters",
-              "Un chlorure d'acyle et de l'eau"
+              "acide carboxylique",
+              "amide",
+              "chlorure d’acyle"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Avec un alcool, un anhydride donne un ester et un acide carboxylique : c'est une estérification indirecte."
+            "explanation": "Cette estérification est totale."
           }
         },
         {
@@ -794,16 +774,14 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p03_q1",
-          "type": "mcq",
-          "prompt": "Un anhydride d'acide résulte :",
+          "type": "true_false",
+          "prompt": "Un anhydride d’acide résulte de l’élimination d’une molécule d’eau entre deux molécules d’acide.",
           "options": [
-            "De l'élimination d'une molécule d'eau entre deux molécules d'acide",
-            "De l'addition d'eau sur un acide",
-            "De la réaction d'un acide avec un alcool",
-            "De la chloration d'un acide"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Un anhydride d'acide résulte d'une déshydratation intermoléculaire : une molécule d'eau est éliminée entre deux molécules d'acide."
+          "explanation": "Vrai : d’où son nom, « an-hydride » = sans eau."
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p03_q2",
@@ -820,16 +798,15 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p03_q3",
-          "type": "mcq",
-          "prompt": "L'anhydride obtenu à partir de deux molécules d'acide éthanoïque se nomme :",
+          "type": "fill_words",
+          "prompt": "Deux molécules d’acide éthanoïque donnent l’anhydride ___.",
           "options": [
-            "L'anhydride méthanoïque",
-            "L'acide éthanoïque anhydre",
-            "L'anhydride éthanoïque",
-            "L'éthanoate d'éthyle"
+            "éthanoïque",
+            "méthanoïque",
+            "propanoïque"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "On remplace « acide » par « anhydride » : anhydride éthanoïque."
+          "correctAnswerIndex": 0,
+          "explanation": "CH₃–CO–O–CO–CH₃."
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p03_q4",
@@ -846,16 +823,15 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p03_q5",
-          "type": "mcq",
-          "prompt": "La réaction d'un anhydride d'acide avec un alcool donne :",
+          "type": "fill_words",
+          "prompt": "Un anhydride d’acide réagit avec un alcool en donnant un ester et un ___.",
           "options": [
-            "Un ester et un acide carboxylique",
-            "Un amide et de l'eau",
-            "Deux esters",
-            "Un chlorure d'acyle et de l'eau"
+            "acide carboxylique",
+            "amide",
+            "chlorure d’acyle"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Avec un alcool, un anhydride donne un ester et un acide carboxylique : c'est une estérification indirecte."
+          "explanation": "Cette estérification est totale."
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p03_q6",
@@ -961,16 +937,15 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
           "paragraphText": "À partir de l'acide, la première étape est une simple réaction acide-base avec l'ammoniac.\nElle aboutit à la formation d'un carboxylate d'ammonium : R–COOH + NH₃ → R–COO⁻ + NH₄⁺.",
           "exercise": {
             "id": "terminale_c_chimie_l04_acides_carboxyliques_p04_q2",
-            "type": "mcq",
-            "prompt": "La réaction d'un acide carboxylique avec l'ammoniac donne d'abord :",
+            "type": "fill_words",
+            "prompt": "Un acide carboxylique et l’ammoniac donnent d’abord un carboxylate d’___.",
             "options": [
-              "Un amide directement",
-              "Un carboxylate d'ammonium",
-              "Un ester",
-              "Un chlorure d'acyle"
+              "ammonium",
+              "éthyle",
+              "acyle"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La première étape est une réaction acide-base : R–COOH + NH₃ → R–COO⁻ + NH₄⁺, qui donne le carboxylate d'ammonium."
+            "correctAnswerIndex": 0,
+            "explanation": "Il faut ensuite chauffer ce sel pour le déshydrater en amide."
           }
         },
         {
@@ -1003,16 +978,14 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
           "paragraphText": "Piège : décrire la formation d'un amide à partir d'un chlorure d'acyle comme une réaction en deux étapes.\nEn réalité, elle est rapide, totale et se déroule en une seule étape.",
           "exercise": {
             "id": "terminale_c_chimie_l04_acides_carboxyliques_p04_q4",
-            "type": "mcq",
-            "prompt": "La réaction d'un chlorure d'acyle avec l'ammoniac est :",
+            "type": "true_false",
+            "prompt": "La réaction d’un chlorure d’acyle avec l’ammoniac est lente et limitée.",
             "options": [
-              "Lente et limitée",
-              "En deux étapes",
-              "Réversible et athermique",
-              "Rapide, totale et en une seule étape"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La voie « acide » passe par deux étapes (sel d'ammonium puis déshydratation) ; la voie « chlorure d'acyle » se fait en une seule étape, rapide et totale."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle est rapide, totale et se fait en une seule étape."
           }
         },
         {
@@ -1045,16 +1018,15 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
           "paragraphText": "Remarque : avec les amines primaires et secondaires à la place de l'ammoniac, on obtient des amides secondaires et tertiaires.\nExemple : le N-éthylpropanamide, CH₃–CH₂–CO–NH–C₂H₅.",
           "exercise": {
             "id": "terminale_c_chimie_l04_acides_carboxyliques_p04_q6",
-            "type": "mcq",
-            "prompt": "En faisant réagir un chlorure d'acyle avec une amine primaire, on obtient :",
+            "type": "fill_words",
+            "prompt": "Un chlorure d’acyle et une amine primaire donnent un amide ___.",
             "options": [
-              "Un amide primaire",
-              "Un amide secondaire",
-              "Un ester",
-              "Un anhydride"
+              "secondaire",
+              "primaire",
+              "tertiaire"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'azote de l'amide garde un substituant carboné venu de l'amine : l'amide obtenu est secondaire."
+            "correctAnswerIndex": 0,
+            "explanation": "L’azote de l’amide porte alors un groupe alkyle (exemple : N-méthyléthanamide)."
           }
         },
         {
@@ -1106,16 +1078,15 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p04_q2",
-          "type": "mcq",
-          "prompt": "La réaction d'un acide carboxylique avec l'ammoniac donne d'abord :",
+          "type": "fill_words",
+          "prompt": "Un acide carboxylique et l’ammoniac donnent d’abord un carboxylate d’___.",
           "options": [
-            "Un amide directement",
-            "Un carboxylate d'ammonium",
-            "Un ester",
-            "Un chlorure d'acyle"
+            "ammonium",
+            "éthyle",
+            "acyle"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La première étape est une réaction acide-base : R–COOH + NH₃ → R–COO⁻ + NH₄⁺, qui donne le carboxylate d'ammonium."
+          "correctAnswerIndex": 0,
+          "explanation": "Il faut ensuite chauffer ce sel pour le déshydrater en amide."
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p04_q3",
@@ -1132,16 +1103,14 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p04_q4",
-          "type": "mcq",
-          "prompt": "La réaction d'un chlorure d'acyle avec l'ammoniac est :",
+          "type": "true_false",
+          "prompt": "La réaction d’un chlorure d’acyle avec l’ammoniac est lente et limitée.",
           "options": [
-            "Lente et limitée",
-            "En deux étapes",
-            "Réversible et athermique",
-            "Rapide, totale et en une seule étape"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La voie « acide » passe par deux étapes (sel d'ammonium puis déshydratation) ; la voie « chlorure d'acyle » se fait en une seule étape, rapide et totale."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle est rapide, totale et se fait en une seule étape."
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p04_q5",
@@ -1158,16 +1127,15 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p04_q6",
-          "type": "mcq",
-          "prompt": "En faisant réagir un chlorure d'acyle avec une amine primaire, on obtient :",
+          "type": "fill_words",
+          "prompt": "Un chlorure d’acyle et une amine primaire donnent un amide ___.",
           "options": [
-            "Un amide primaire",
-            "Un amide secondaire",
-            "Un ester",
-            "Un anhydride"
+            "secondaire",
+            "primaire",
+            "tertiaire"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'azote de l'amide garde un substituant carboné venu de l'amine : l'amide obtenu est secondaire."
+          "correctAnswerIndex": 0,
+          "explanation": "L’azote de l’amide porte alors un groupe alkyle (exemple : N-méthyléthanamide)."
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p04_relier",
@@ -1275,16 +1243,15 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
           "paragraphText": "• Hydrolyse d'un ester : réaction inverse de l'estérification directe, entre un ester et l'eau.\nElle redonne l'acide carboxylique et l'alcool, et possède les mêmes caractéristiques que l'estérification directe.",
           "exercise": {
             "id": "terminale_c_chimie_l04_acides_carboxyliques_p05_q3",
-            "type": "mcq",
-            "prompt": "L'hydrolyse d'un ester donne :",
+            "type": "fill_words",
+            "prompt": "L’hydrolyse d’un ester donne un acide carboxylique et un ___.",
             "options": [
-              "Un chlorure d'acyle et un alcool",
-              "Un amide et de l'eau",
-              "Un acide carboxylique et un alcool",
-              "Deux acides carboxyliques"
+              "alcool",
+              "amide",
+              "aldéhyde"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L'hydrolyse est l'inverse de l'estérification : elle régénère l'acide et l'alcool de départ."
+            "correctAnswerIndex": 0,
+            "explanation": "C’est la réaction inverse de l’estérification directe."
           }
         },
         {
@@ -1296,16 +1263,14 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
           "paragraphText": "L'estérification indirecte fait réagir un dérivé d'acide (chlorure d'acyle ou anhydride) avec un alcool.\nElle est totale, rapide et exothermique : c'est la voie efficace pour préparer un ester en laboratoire.",
           "exercise": {
             "id": "terminale_c_chimie_l04_acides_carboxyliques_p05_q4",
-            "type": "mcq",
-            "prompt": "L'estérification indirecte est une réaction :",
+            "type": "true_false",
+            "prompt": "L’estérification indirecte est totale, rapide et exothermique.",
             "options": [
-              "Lente et limitée",
-              "Athermique et réversible",
-              "Qui exige un chauffage prolongé",
-              "Totale, rapide et exothermique"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "L'estérification indirecte est totale, rapide et exothermique, alors que l'estérification directe est lente, athermique et limitée."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : elle utilise un chlorure d’acyle ou un anhydride à la place de l’acide."
           }
         },
         {
@@ -1317,16 +1282,15 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
           "paragraphText": "Piège classique : attribuer à la réaction acide + alcool les propriétés de la réaction chlorure + alcool.\nAcide + alcool : lente et limitée ; chlorure d'acyle + alcool : rapide et totale, avec dégagement de HCl.",
           "exercise": {
             "id": "terminale_c_chimie_l04_acides_carboxyliques_p05_q5",
-            "type": "mcq",
-            "prompt": "La réaction entre un chlorure d'acyle et un alcool dégage, en plus de l'ester :",
+            "type": "fill_words",
+            "prompt": "Un chlorure d’acyle réagit avec un alcool en donnant un ester et du chlorure d’___.",
             "options": [
-              "Du chlorure d'hydrogène HCl",
-              "De l'eau uniquement",
-              "Du dioxyde de carbone",
-              "De l'ammoniac"
+              "hydrogène",
+              "ammonium",
+              "éthanoyle"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L'équation R–COCl + R'–OH → R–COO–R' + HCl montre HCl comme coproduit de l'estérification indirecte à partir d'un chlorure d'acyle."
+            "explanation": "Il se dégage du HCl."
           }
         },
         {
@@ -1412,42 +1376,38 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p05_q3",
-          "type": "mcq",
-          "prompt": "L'hydrolyse d'un ester donne :",
+          "type": "fill_words",
+          "prompt": "L’hydrolyse d’un ester donne un acide carboxylique et un ___.",
           "options": [
-            "Un chlorure d'acyle et un alcool",
-            "Un amide et de l'eau",
-            "Un acide carboxylique et un alcool",
-            "Deux acides carboxyliques"
+            "alcool",
+            "amide",
+            "aldéhyde"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L'hydrolyse est l'inverse de l'estérification : elle régénère l'acide et l'alcool de départ."
+          "correctAnswerIndex": 0,
+          "explanation": "C’est la réaction inverse de l’estérification directe."
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p05_q4",
-          "type": "mcq",
-          "prompt": "L'estérification indirecte est une réaction :",
+          "type": "true_false",
+          "prompt": "L’estérification indirecte est totale, rapide et exothermique.",
           "options": [
-            "Lente et limitée",
-            "Athermique et réversible",
-            "Qui exige un chauffage prolongé",
-            "Totale, rapide et exothermique"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "L'estérification indirecte est totale, rapide et exothermique, alors que l'estérification directe est lente, athermique et limitée."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : elle utilise un chlorure d’acyle ou un anhydride à la place de l’acide."
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p05_q5",
-          "type": "mcq",
-          "prompt": "La réaction entre un chlorure d'acyle et un alcool dégage, en plus de l'ester :",
+          "type": "fill_words",
+          "prompt": "Un chlorure d’acyle réagit avec un alcool en donnant un ester et du chlorure d’___.",
           "options": [
-            "Du chlorure d'hydrogène HCl",
-            "De l'eau uniquement",
-            "Du dioxyde de carbone",
-            "De l'ammoniac"
+            "hydrogène",
+            "ammonium",
+            "éthanoyle"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L'équation R–COCl + R'–OH → R–COO–R' + HCl montre HCl comme coproduit de l'estérification indirecte à partir d'un chlorure d'acyle."
+          "explanation": "Il se dégage du HCl."
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p05_q6",
@@ -1543,16 +1503,14 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
           "paragraphText": "Le composé A, produit d'hydrolyse, est soluble dans l'eau, sa solution conduit le courant et le bleu de bromothymol y vire au jaune.\nCe sont les signes d'un acide carboxylique ; avec 2 carbones, c'est l'acide éthanoïque.",
           "exercise": {
             "id": "terminale_c_chimie_l04_acides_carboxyliques_p06_q2",
-            "type": "mcq",
-            "prompt": "Le bleu de bromothymol vire au jaune dans la solution du composé A. A est donc :",
+            "type": "true_false",
+            "prompt": "Le bleu de bromothymol vire au jaune dans la solution d’un composé A : A est une base.",
             "options": [
-              "Une base",
-              "Un alcool",
-              "Un acide carboxylique",
-              "Un ester"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le virage au jaune du BBT traduit le caractère acide : A est donc l'acide éthanoïque."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : le BBT jaune indique un milieu acide ; A est un acide carboxylique."
           }
         },
         {
@@ -1564,16 +1522,15 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
           "paragraphText": "L'oxydation ménagée de B donne D, qui réagit avec la 2,4-DNPH mais pas avec la liqueur de Fehling : D est une cétone.\nB est donc un alcool secondaire ; obtenu par hydratation du propène, c'est le propan-2-ol, et D est la propanone.",
           "exercise": {
             "id": "terminale_c_chimie_l04_acides_carboxyliques_p06_q3",
-            "type": "mcq",
-            "prompt": "Le composé B s'oxyde en une cétone. B est donc :",
+            "type": "fill_words",
+            "prompt": "Un alcool qui s’oxyde en cétone est un alcool ___.",
             "options": [
-              "Un alcool primaire",
-              "Un alcool tertiaire",
-              "Un aldéhyde",
-              "Un alcool secondaire"
+              "secondaire",
+              "primaire",
+              "tertiaire"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Seuls les alcools secondaires s'oxydent en cétones : B est le propan-2-ol."
+            "correctAnswerIndex": 0,
+            "explanation": "Un alcool primaire donne un aldéhyde ; un tertiaire ne s’oxyde pas de façon ménagée."
           }
         },
         {
@@ -1606,16 +1563,15 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
           "paragraphText": "A est l'acide éthanoïque et B le propan-2-ol : l'ester E est formé des deux parties reliées par –COO–.\nLa résolution le nomme éthanoate de méthyl-éthyle, ou éthanoate d'isopropyle.",
           "exercise": {
             "id": "terminale_c_chimie_l04_acides_carboxyliques_p06_q5",
-            "type": "mcq",
-            "prompt": "L'ester E formé à partir de l'acide éthanoïque et du propan-2-ol se nomme :",
+            "type": "fill_words",
+            "prompt": "L’ester formé à partir d’acide éthanoïque et de propan-2-ol est l’éthanoate d’___.",
             "options": [
-              "Le propanoate d'éthyle",
-              "L'éthanoate d'isopropyle",
-              "L'éthanoate d'éthyle",
-              "Le propanoate de propyle"
+              "isopropyle",
+              "éthyle",
+              "octyle"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Partie acide : éthanoate ; partie alcool : isopropyle (le groupe du propan-2-ol). L'ester est donc l'éthanoate d'isopropyle."
+            "correctAnswerIndex": 0,
+            "explanation": "Le propan-2-ol donne le groupe isopropyle."
           }
         },
         {
@@ -1688,29 +1644,26 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p06_q2",
-          "type": "mcq",
-          "prompt": "Le bleu de bromothymol vire au jaune dans la solution du composé A. A est donc :",
+          "type": "true_false",
+          "prompt": "Le bleu de bromothymol vire au jaune dans la solution d’un composé A : A est une base.",
           "options": [
-            "Une base",
-            "Un alcool",
-            "Un acide carboxylique",
-            "Un ester"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le virage au jaune du BBT traduit le caractère acide : A est donc l'acide éthanoïque."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : le BBT jaune indique un milieu acide ; A est un acide carboxylique."
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p06_q3",
-          "type": "mcq",
-          "prompt": "Le composé B s'oxyde en une cétone. B est donc :",
+          "type": "fill_words",
+          "prompt": "Un alcool qui s’oxyde en cétone est un alcool ___.",
           "options": [
-            "Un alcool primaire",
-            "Un alcool tertiaire",
-            "Un aldéhyde",
-            "Un alcool secondaire"
+            "secondaire",
+            "primaire",
+            "tertiaire"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Seuls les alcools secondaires s'oxydent en cétones : B est le propan-2-ol."
+          "correctAnswerIndex": 0,
+          "explanation": "Un alcool primaire donne un aldéhyde ; un tertiaire ne s’oxyde pas de façon ménagée."
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p06_q4",
@@ -1727,16 +1680,15 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p06_q5",
-          "type": "mcq",
-          "prompt": "L'ester E formé à partir de l'acide éthanoïque et du propan-2-ol se nomme :",
+          "type": "fill_words",
+          "prompt": "L’ester formé à partir d’acide éthanoïque et de propan-2-ol est l’éthanoate d’___.",
           "options": [
-            "Le propanoate d'éthyle",
-            "L'éthanoate d'isopropyle",
-            "L'éthanoate d'éthyle",
-            "Le propanoate de propyle"
+            "isopropyle",
+            "éthyle",
+            "octyle"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Partie acide : éthanoate ; partie alcool : isopropyle (le groupe du propan-2-ol). L'ester est donc l'éthanoate d'isopropyle."
+          "correctAnswerIndex": 0,
+          "explanation": "Le propan-2-ol donne le groupe isopropyle."
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p06_q6",

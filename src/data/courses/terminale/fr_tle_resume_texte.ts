@@ -87,15 +87,14 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
           "paragraphText": "• Visée argumentative : effet que l'auteur cherche à produire sur son lecteur ou sur les personnes qu'il interpelle.\nDans le texte d'IMANI Ghana, l'auteur interpelle les gouvernants à mettre en place les conditions de maintien de la jeunesse par la création d'emplois.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p01_q3",
-            "type": "mcq",
-            "prompt": "IMANI Ghana s'adresse aux gouvernants africains et leur demande de créer des emplois pour que les jeunes restent au pays. Quelle est sa visée argumentative ?",
+            "type": "fill_words",
+            "prompt": "IMANI Ghana demande aux gouvernants africains de créer des emplois pour que les jeunes restent au pays : sa visée est d'___ les gouvernants.",
             "options": [
-              "Divertir les lecteurs par un récit de voyage",
-              "Interpeller les gouvernants à créer les conditions de maintien de la jeunesse par la création d'emplois",
-              "Décrire les paysages de l'océan Atlantique",
-              "Encourager les jeunes à émigrer"
+              "interpeller",
+              "ignorer",
+              "amuser"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "L'auteur cherche à agir sur les gouvernants : qu'ils retiennent la jeunesse en créant des emplois."
           }
         },
@@ -129,15 +128,14 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
           "paragraphText": "Piège : répondre à la question du thème par une phrase entière, ou à la question de la thèse par un seul mot.\nLe thème est un sujet général en quelques mots (l'immigration clandestine) ; la thèse est une affirmation complète que l'auteur défend.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p01_q5",
-            "type": "mcq",
-            "prompt": "« L'immigration clandestine », pris seul, correspond à :",
+            "type": "fill_words",
+            "prompt": "Dans un texte sur l'immigration clandestine, « l'immigration clandestine », pris seul, correspond au ___ du texte.",
             "options": [
-              "La thèse de l'auteur",
-              "La visée argumentative",
-              "La conclusion du résumé",
-              "Le thème du texte"
+              "thème",
+              "titre",
+              "plan"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Un sujet général en quelques mots, c'est le thème. La thèse serait la phrase complète défendue par l'auteur sur ce thème."
           }
         },
@@ -150,16 +148,14 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
           "paragraphText": "Dans le texte de Clément WINSAVI, le thème est la dépigmentation et la thèse est que les utilisateurs des produits pour la dépigmentation exposent leur vie et doivent prendre conscience de cela.\nLa structure du texte se dégage ainsi : paragraphes 1 et 2, la généralisation de la dépigmentation ; paragraphes 3, 4 et 5, les effets néfastes de la dépigmentation.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p01_q6",
-            "type": "mcq",
-            "prompt": "Clément WINSAVI décrit les dangers des produits éclaircissants et affirme que leurs utilisateurs exposent leur vie. Quelle est la visée argumentative de son texte ?",
+            "type": "true_false",
+            "prompt": "Clément WINSAVI décrit les dangers des produits éclaircissants pour la peau : sa visée est de promouvoir ces produits.",
             "options": [
-              "Convaincre les femmes et les hommes de conserver leur teint naturel",
-              "Promouvoir les produits éclaircissants",
-              "Présenter les métiers de la cosmétique",
-              "Décrire les régions d'Afrique"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Clément WINSAVI a écrit ce texte pour convaincre les femmes et les hommes de conserver leur teint naturel."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : il veut convaincre les femmes et les hommes de conserver leur teint naturel."
           }
         },
         {
@@ -224,15 +220,14 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p01_q3",
-          "type": "mcq",
-          "prompt": "IMANI Ghana s'adresse aux gouvernants africains et leur demande de créer des emplois pour que les jeunes restent au pays. Quelle est sa visée argumentative ?",
+          "type": "fill_words",
+          "prompt": "IMANI Ghana demande aux gouvernants africains de créer des emplois pour que les jeunes restent au pays : sa visée est d'___ les gouvernants.",
           "options": [
-            "Divertir les lecteurs par un récit de voyage",
-            "Interpeller les gouvernants à créer les conditions de maintien de la jeunesse par la création d'emplois",
-            "Décrire les paysages de l'océan Atlantique",
-            "Encourager les jeunes à émigrer"
+            "interpeller",
+            "ignorer",
+            "amuser"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "L'auteur cherche à agir sur les gouvernants : qu'ils retiennent la jeunesse en créant des emplois."
         },
         {
@@ -250,29 +245,26 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p01_q5",
-          "type": "mcq",
-          "prompt": "« L'immigration clandestine », pris seul, correspond à :",
+          "type": "fill_words",
+          "prompt": "Dans un texte sur l'immigration clandestine, « l'immigration clandestine », pris seul, correspond au ___ du texte.",
           "options": [
-            "La thèse de l'auteur",
-            "La visée argumentative",
-            "La conclusion du résumé",
-            "Le thème du texte"
+            "thème",
+            "titre",
+            "plan"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Un sujet général en quelques mots, c'est le thème. La thèse serait la phrase complète défendue par l'auteur sur ce thème."
         },
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p01_q6",
-          "type": "mcq",
-          "prompt": "Clément WINSAVI décrit les dangers des produits éclaircissants et affirme que leurs utilisateurs exposent leur vie. Quelle est la visée argumentative de son texte ?",
+          "type": "true_false",
+          "prompt": "Clément WINSAVI décrit les dangers des produits éclaircissants pour la peau : sa visée est de promouvoir ces produits.",
           "options": [
-            "Convaincre les femmes et les hommes de conserver leur teint naturel",
-            "Promouvoir les produits éclaircissants",
-            "Présenter les métiers de la cosmétique",
-            "Décrire les régions d'Afrique"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Clément WINSAVI a écrit ce texte pour convaincre les femmes et les hommes de conserver leur teint naturel."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : il veut convaincre les femmes et les hommes de conserver leur teint naturel."
         },
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p01_relier",
@@ -329,15 +321,14 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
           "paragraphText": "• Situation d'argumentation : ensemble formé par le thème du texte, la thèse de l'auteur et sa visée argumentative.\nL'identifier est la première partie du travail, avant l'étude de la stratégie argumentative.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p02_q1",
-            "type": "mcq",
-            "prompt": "Identifier la situation d'argumentation d'un texte, c'est relever :",
+            "type": "fill_words",
+            "prompt": "Identifier la situation d'argumentation d'un texte, c'est relever son thème, la thèse de l'auteur et sa ___ argumentative.",
             "options": [
-              "Son nombre de mots et sa date de publication",
-              "Son thème, la thèse de l'auteur et sa visée argumentative",
-              "Uniquement ses exemples",
-              "Ses paragraphes sans les lire"
+              "visée",
+              "longueur",
+              "date"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "On commence par la compréhension du texte : thème, thèse et visée argumentative."
           }
         },
@@ -350,16 +341,14 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
           "paragraphText": "• Stratégie argumentative : ensemble des procédés d'écriture utilisé par l'auteur pour soutenir son point de vue ou réfuter un point de vue.\nElle inclut le mode de raisonnement de l'auteur et s'observe notamment dans les indices d'énonciation, les connecteurs logiques et les modalisateurs.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p02_q2",
-            "type": "mcq",
-            "prompt": "La stratégie argumentative d'un auteur, c'est :",
+            "type": "true_false",
+            "prompt": "La stratégie argumentative d'un auteur est l'ensemble des procédés d'écriture qu'il utilise pour soutenir son point de vue ou réfuter un autre point de vue.",
             "options": [
-              "Le résumé de son texte",
-              "Le titre de son texte",
-              "L'ensemble des procédés d'écriture utilisés pour soutenir son point de vue ou réfuter un point de vue",
-              "La liste de ses exemples uniquement"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La stratégie argumentative regroupe les procédés d'écriture qui servent à défendre ou à réfuter un point de vue."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : ce n'est ni le résumé ni le titre du texte, mais ses procédés d'écriture."
           }
         },
         {
@@ -413,15 +402,14 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
           "paragraphText": "Piège : attribuer la même valeur à tous les connecteurs logiques.\nPar exemple : « mais » et « or » expriment l'opposition, une rupture d'une logique ; « aussi » et « de plus » expriment l'addition ; « parce que » la cause ; « donc » la conséquence ; « si même » marque une concession.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p02_q5",
-            "type": "mcq",
-            "prompt": "Quelle valeur exprime le connecteur « or » dans un texte argumentatif ?",
+            "type": "fill_words",
+            "prompt": "Dans un texte argumentatif, le connecteur « or » exprime l'___.",
             "options": [
-              "L'addition",
-              "La cause",
-              "La conséquence",
-              "L'opposition"
+              "opposition",
+              "addition",
+              "explication"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "« Mais » et « or » sont rangés dans la leçon parmi les connecteurs d'opposition. L'addition est marquée par « aussi » et « de plus »."
           }
         },
@@ -482,29 +470,26 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p02_q1",
-          "type": "mcq",
-          "prompt": "Identifier la situation d'argumentation d'un texte, c'est relever :",
+          "type": "fill_words",
+          "prompt": "Identifier la situation d'argumentation d'un texte, c'est relever son thème, la thèse de l'auteur et sa ___ argumentative.",
           "options": [
-            "Son nombre de mots et sa date de publication",
-            "Son thème, la thèse de l'auteur et sa visée argumentative",
-            "Uniquement ses exemples",
-            "Ses paragraphes sans les lire"
+            "visée",
+            "longueur",
+            "date"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "On commence par la compréhension du texte : thème, thèse et visée argumentative."
         },
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p02_q2",
-          "type": "mcq",
-          "prompt": "La stratégie argumentative d'un auteur, c'est :",
+          "type": "true_false",
+          "prompt": "La stratégie argumentative d'un auteur est l'ensemble des procédés d'écriture qu'il utilise pour soutenir son point de vue ou réfuter un autre point de vue.",
           "options": [
-            "Le résumé de son texte",
-            "Le titre de son texte",
-            "L'ensemble des procédés d'écriture utilisés pour soutenir son point de vue ou réfuter un point de vue",
-            "La liste de ses exemples uniquement"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La stratégie argumentative regroupe les procédés d'écriture qui servent à défendre ou à réfuter un point de vue."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : ce n'est ni le résumé ni le titre du texte, mais ses procédés d'écriture."
         },
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p02_q3",
@@ -534,15 +519,14 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p02_q5",
-          "type": "mcq",
-          "prompt": "Quelle valeur exprime le connecteur « or » dans un texte argumentatif ?",
+          "type": "fill_words",
+          "prompt": "Dans un texte argumentatif, le connecteur « or » exprime l'___.",
           "options": [
-            "L'addition",
-            "La cause",
-            "La conséquence",
-            "L'opposition"
+            "opposition",
+            "addition",
+            "explication"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "« Mais » et « or » sont rangés dans la leçon parmi les connecteurs d'opposition. L'addition est marquée par « aussi » et « de plus »."
         },
         {
@@ -613,15 +597,14 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
           "paragraphText": "• Sélection des idées essentielles : opération qui consiste à supprimer les arguments illustratifs et à conserver les idées essentielles de chaque séquence argumentative.\nC'est l'étape qui prépare la reformulation puis la rédaction du résumé.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p03_q1",
-            "type": "mcq",
-            "prompt": "Sélectionner les idées essentielles d'un texte consiste à :",
+            "type": "fill_words",
+            "prompt": "Sélectionner les idées essentielles d'un texte, c'est supprimer les arguments ___ et conserver l'essentiel.",
             "options": [
-              "Tout recopier sans rien enlever",
-              "Supprimer les arguments illustratifs et conserver les idées essentielles",
-              "Ne garder que les exemples",
-              "Réécrire le texte avec ses propres idées"
+              "illustratifs",
+              "essentiels",
+              "logiques"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Sélectionner, c'est supprimer les arguments illustratifs et ne garder que les idées essentielles."
           }
         },
@@ -676,15 +659,14 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
           "paragraphText": "Après la sélection, chaque idée essentielle est reliée à la suivante par un connecteur logique approprié.\nDans la leçon : avant l'idée de la thèse, on place « par conséquent » ; l'addition se marque par « de plus » ou « en outre » ; l'opposition par « toutefois » ou « cependant ».",
           "exercise": {
             "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p03_q4",
-            "type": "mcq",
-            "prompt": "Dans l'enchaînement logique des idées essentielles d'un texte sur l'immigration, quel connecteur introduit la thèse, présentée comme la conclusion du raisonnement ?",
+            "type": "fill_words",
+            "prompt": "Dans l'enchaînement des idées d'un texte, le connecteur « par ___ » peut introduire la thèse, présentée comme la conclusion du raisonnement.",
             "options": [
-              "Depuis",
-              "Par conséquent",
-              "De plus",
-              "Même si"
+              "conséquence",
+              "exemple",
+              "ailleurs"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "« Par conséquent » introduit une conclusion : il convient pour amener la thèse, « réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine »."
           }
         },
@@ -697,16 +679,14 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
           "paragraphText": "Piège : conserver les exemples, les citations et les répétitions au moment de la sélection.\nLe résumé doit tenir au quart du volume du texte : garder l'accessoire rend la longueur impossible à respecter et noie les idées essentielles.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p03_q5",
-            "type": "mcq",
-            "prompt": "Que se passe-t-il si l'on conserve les exemples illustratifs et les citations dans sa sélection ?",
+            "type": "true_false",
+            "prompt": "Garder les exemples illustratifs et les citations dans sa sélection rend le résumé plus fidèle.",
             "options": [
-              "Le résumé devient plus fidèle",
-              "Le résumé respecte mieux le quart du volume",
-              "Le résumé gonfle et les idées essentielles sont noyées",
-              "Le résumé devient plus personnel"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La sélection sert précisément à éliminer l'accessoire pour ne garder que les idées essentielles, en vue d'un résumé au quart du volume."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : le résumé gonfle et les idées essentielles sont noyées."
           }
         },
         {
@@ -766,15 +746,14 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p03_q1",
-          "type": "mcq",
-          "prompt": "Sélectionner les idées essentielles d'un texte consiste à :",
+          "type": "fill_words",
+          "prompt": "Sélectionner les idées essentielles d'un texte, c'est supprimer les arguments ___ et conserver l'essentiel.",
           "options": [
-            "Tout recopier sans rien enlever",
-            "Supprimer les arguments illustratifs et conserver les idées essentielles",
-            "Ne garder que les exemples",
-            "Réécrire le texte avec ses propres idées"
+            "illustratifs",
+            "essentiels",
+            "logiques"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Sélectionner, c'est supprimer les arguments illustratifs et ne garder que les idées essentielles."
         },
         {
@@ -805,29 +784,26 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p03_q4",
-          "type": "mcq",
-          "prompt": "Dans l'enchaînement logique des idées essentielles d'un texte sur l'immigration, quel connecteur introduit la thèse, présentée comme la conclusion du raisonnement ?",
+          "type": "fill_words",
+          "prompt": "Dans l'enchaînement des idées d'un texte, le connecteur « par ___ » peut introduire la thèse, présentée comme la conclusion du raisonnement.",
           "options": [
-            "Depuis",
-            "Par conséquent",
-            "De plus",
-            "Même si"
+            "conséquence",
+            "exemple",
+            "ailleurs"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "« Par conséquent » introduit une conclusion : il convient pour amener la thèse, « réduire la pauvreté en Afrique est le moyen le plus efficace pour lutter contre l'immigration clandestine »."
         },
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p03_q5",
-          "type": "mcq",
-          "prompt": "Que se passe-t-il si l'on conserve les exemples illustratifs et les citations dans sa sélection ?",
+          "type": "true_false",
+          "prompt": "Garder les exemples illustratifs et les citations dans sa sélection rend le résumé plus fidèle.",
           "options": [
-            "Le résumé devient plus fidèle",
-            "Le résumé respecte mieux le quart du volume",
-            "Le résumé gonfle et les idées essentielles sont noyées",
-            "Le résumé devient plus personnel"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La sélection sert précisément à éliminer l'accessoire pour ne garder que les idées essentielles, en vue d'un résumé au quart du volume."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : le résumé gonfle et les idées essentielles sont noyées."
         },
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p03_q6",
@@ -897,15 +873,14 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
           "paragraphText": "• Reformuler : reprendre une idée essentielle dans une expression personnelle sans en altérer le sens.\nC'est l'étape qui se situe entre la sélection des idées et la rédaction du résumé.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p04_q1",
-            "type": "mcq",
-            "prompt": "Reformuler une idée essentielle, c'est :",
+            "type": "fill_words",
+            "prompt": "Reformuler une idée essentielle, c'est la reprendre dans une expression ___ sans en altérer le sens.",
             "options": [
-              "La recopier mot pour mot",
-              "La reprendre dans une expression personnelle sans en altérer le sens",
-              "La remplacer par son opinion personnelle",
-              "La raccourcir en supprimant son sens"
+              "personnelle",
+              "identique",
+              "étrangère"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Reformuler, c'est reprendre l'idée avec ses propres mots, sans en changer le sens."
           }
         },
@@ -939,15 +914,14 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
           "paragraphText": "Deuxième procédé : utiliser des mots englobants ou génériques pour les énumérations.\nAu lieu d'énumérer longuement, la reformulation regroupe : les droits humains, la démocratie, le syndicalisme et la protection de l'environnement deviennent la création d'un climat favorable sur les plans politique, social et économique.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p04_q3",
-            "type": "mcq",
-            "prompt": "À quoi servent les mots englobants ou génériques dans une reformulation ?",
+            "type": "fill_words",
+            "prompt": "Un mot englobant remplace une ___ par un terme qui la regroupe.",
             "options": [
-              "À citer le texte exactement",
-              "À remplacer les énumérations par un terme qui les regroupe",
-              "À allonger le texte",
-              "À changer le sens des idées"
+              "énumération",
+              "citation",
+              "négation"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Un mot englobant remplace toute une énumération par un terme générique qui la résume."
           }
         },
@@ -960,16 +934,14 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
           "paragraphText": "Deux transformations de phrases sont possibles.\n• Transformer des phrases complexes en phrases simples.\n• Transformer des phrases interrogatives directes en phrases interrogatives indirectes.\nAinsi, la question « si même le risque de mort ne dissuade pas les clandestins, comment agir ? » devient, une fois reformulée, l'idée qu'il faut envisager des solutions au phénomène de l'immigration clandestine.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p04_q4",
-            "type": "mcq",
-            "prompt": "Quelle transformation peut-on appliquer aux phrases interrogatives directes quand on reformule ?",
+            "type": "true_false",
+            "prompt": "En reformulant, on peut transformer une phrase interrogative directe en interrogative indirecte.",
             "options": [
-              "Les supprimer",
-              "Les garder telles quelles entre guillemets",
-              "Les transformer en phrases interrogatives indirectes",
-              "Les mettre en style télégraphique"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "On transforme les interrogatives directes en interrogatives indirectes ; on peut aussi simplifier les phrases complexes."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c'est un procédé de reformulation, comme les synonymes et les mots englobants."
           }
         },
         {
@@ -1050,15 +1022,14 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p04_q1",
-          "type": "mcq",
-          "prompt": "Reformuler une idée essentielle, c'est :",
+          "type": "fill_words",
+          "prompt": "Reformuler une idée essentielle, c'est la reprendre dans une expression ___ sans en altérer le sens.",
           "options": [
-            "La recopier mot pour mot",
-            "La reprendre dans une expression personnelle sans en altérer le sens",
-            "La remplacer par son opinion personnelle",
-            "La raccourcir en supprimant son sens"
+            "personnelle",
+            "identique",
+            "étrangère"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Reformuler, c'est reprendre l'idée avec ses propres mots, sans en changer le sens."
         },
         {
@@ -1076,29 +1047,26 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p04_q3",
-          "type": "mcq",
-          "prompt": "À quoi servent les mots englobants ou génériques dans une reformulation ?",
+          "type": "fill_words",
+          "prompt": "Un mot englobant remplace une ___ par un terme qui la regroupe.",
           "options": [
-            "À citer le texte exactement",
-            "À remplacer les énumérations par un terme qui les regroupe",
-            "À allonger le texte",
-            "À changer le sens des idées"
+            "énumération",
+            "citation",
+            "négation"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Un mot englobant remplace toute une énumération par un terme générique qui la résume."
         },
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p04_q4",
-          "type": "mcq",
-          "prompt": "Quelle transformation peut-on appliquer aux phrases interrogatives directes quand on reformule ?",
+          "type": "true_false",
+          "prompt": "En reformulant, on peut transformer une phrase interrogative directe en interrogative indirecte.",
           "options": [
-            "Les supprimer",
-            "Les garder telles quelles entre guillemets",
-            "Les transformer en phrases interrogatives indirectes",
-            "Les mettre en style télégraphique"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "On transforme les interrogatives directes en interrogatives indirectes ; on peut aussi simplifier les phrases complexes."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c'est un procédé de reformulation, comme les synonymes et les mots englobants."
         },
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p04_q5",
@@ -1181,15 +1149,14 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
           "paragraphText": "Première opération : avant de rédiger, calculer le nombre de mots que la production doit comporter.\nPour un texte de 801 mots, la réduction au quart revient à 200 mots.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p05_q1",
-            "type": "mcq",
-            "prompt": "Un texte argumentatif compte 801 mots. Combien de mots sa réduction au quart doit-elle comporter ?",
+            "type": "fill_words",
+            "prompt": "Un texte de 801 mots réduit au quart doit compter environ ___ mots.",
             "options": [
-              "100 mots",
-              "200 mots",
-              "400 mots",
-              "801 mots"
+              "200",
+              "100",
+              "400"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "801 divisé par 4 ≈ 200 mots."
           }
         },
@@ -1244,15 +1211,14 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
           "paragraphText": "Parmi les contraintes du résumé, il faut éviter le style télégraphique.\nOn rédige en phrases complètes et liées, dans une expression personnelle, et non en notes abrégées.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p05_q4",
-            "type": "mcq",
-            "prompt": "Que faut-il éviter dans la rédaction du résumé ?",
+            "type": "fill_words",
+            "prompt": "Dans la rédaction du résumé, il faut éviter le style ___.",
             "options": [
-              "Les phrases complètes",
-              "Les connecteurs logiques",
-              "Le style télégraphique",
-              "L'expression personnelle"
+              "télégraphique",
+              "personnel",
+              "soutenu"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "On écrit des phrases complètes et liées : le style télégraphique (notes abrégées) est à éviter."
           }
         },
@@ -1265,16 +1231,14 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
           "paragraphText": "Dernière contrainte de présentation : présenter sa production en un bloc, c'est-à-dire sans faire des paragraphes.\nUn seul bloc de texte, du début à la fin.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p05_q5",
-            "type": "mcq",
-            "prompt": "Comment le résumé doit-il être présenté ?",
+            "type": "true_false",
+            "prompt": "Le résumé se présente en plusieurs paragraphes numérotés.",
             "options": [
-              "En plusieurs paragraphes numérotés",
-              "En un bloc, sans faire des paragraphes",
-              "En liste de phrases numérotées",
-              "En tableau de deux colonnes"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La consigne est explicite : la production se présente en un seul bloc, sans paragraphes."
+            "explanation": "Faux : le résumé se présente en un seul bloc, sans paragraphes."
           }
         },
         {
@@ -1334,15 +1298,14 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p05_q1",
-          "type": "mcq",
-          "prompt": "Un texte argumentatif compte 801 mots. Combien de mots sa réduction au quart doit-elle comporter ?",
+          "type": "fill_words",
+          "prompt": "Un texte de 801 mots réduit au quart doit compter environ ___ mots.",
           "options": [
-            "100 mots",
-            "200 mots",
-            "400 mots",
-            "801 mots"
+            "200",
+            "100",
+            "400"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "801 divisé par 4 ≈ 200 mots."
         },
         {
@@ -1373,29 +1336,26 @@ export const FR_TLE_EE_L03_RESUME_TEXTE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p05_q4",
-          "type": "mcq",
-          "prompt": "Que faut-il éviter dans la rédaction du résumé ?",
+          "type": "fill_words",
+          "prompt": "Dans la rédaction du résumé, il faut éviter le style ___.",
           "options": [
-            "Les phrases complètes",
-            "Les connecteurs logiques",
-            "Le style télégraphique",
-            "L'expression personnelle"
+            "télégraphique",
+            "personnel",
+            "soutenu"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "On écrit des phrases complètes et liées : le style télégraphique (notes abrégées) est à éviter."
         },
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p05_q5",
-          "type": "mcq",
-          "prompt": "Comment le résumé doit-il être présenté ?",
+          "type": "true_false",
+          "prompt": "Le résumé se présente en plusieurs paragraphes numérotés.",
           "options": [
-            "En plusieurs paragraphes numérotés",
-            "En un bloc, sans faire des paragraphes",
-            "En liste de phrases numérotées",
-            "En tableau de deux colonnes"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La consigne est explicite : la production se présente en un seul bloc, sans paragraphes."
+          "explanation": "Faux : le résumé se présente en un seul bloc, sans paragraphes."
         },
         {
           "id": "terminale_a1_francais_ee_l03_resume_texte_argumentatif_p05_q6",

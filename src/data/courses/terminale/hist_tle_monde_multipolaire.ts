@@ -45,16 +45,14 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
           "paragraphText": "• Après la disparition de l'URSS en 1991, les États-Unis restent la seule superpuissance.\n• Ils se donnent pour objectif de « façonner et de déterminer les structures de la politique économique globale ».\n• Leur influence s'exerce aussi par le « Soft Power », la puissance douce de la culture et des valeurs américaines.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p01_q1",
-            "type": "mcq",
-            "prompt": "Que signifie l'hyperpuissance américaine ?",
+            "type": "true_false",
+            "prompt": "L'hyperpuissance américaine désigne les États-Unis et l'URSS, deux superpuissances rivales.",
             "options": [
-              "Les États-Unis, seule superpuissance après la disparition de l'URSS en 1991",
-              "Les États-Unis et l'URSS, deux superpuissances rivales",
-              "L'Union européenne, première puissance mondiale",
-              "La Chine, deuxième puissance économique mondiale"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Après la disparition de l'URSS en 1991, les États-Unis restent la seule superpuissance : c'est l'hyperpuissance américaine."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle désigne les États-Unis, restés seule superpuissance après la disparition de l'URSS en 1991."
           }
         },
         {
@@ -66,13 +64,12 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
           "paragraphText": "• Les États-Unis sont la première puissance nucléaire et disposent de l'armée la mieux équipée.\n• Le budget du Pentagone est de 740 milliards de dollars en 2021.\n• Ils ont une présence militaire mondiale, assurent la surveillance militaire mondiale et le commandement de l'OTAN, et interviennent dans la plupart des grands conflits.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p01_q2",
-            "type": "mcq",
-            "prompt": "Quel est le budget du Pentagone en 2021, selon le cours ?",
+            "type": "fill_words",
+            "prompt": "Selon le cours, le budget du Pentagone est de 740 ___ de dollars en 2021.",
             "options": [
-              "740 milliards de dollars",
-              "740 millions de dollars",
-              "74 milliards de dollars",
-              "7 400 milliards de dollars"
+              "milliards",
+              "millions",
+              "milliers"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le cours donne un budget du Pentagone de 740 milliards de dollars en 2021."
@@ -87,13 +84,13 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
           "paragraphText": "• Les États-Unis sont la première puissance économique et financière, avec la suprématie du dollar.\n• Wall Street est la place boursière de la planète et les sièges du FMI et de la Banque mondiale sont américains.\n• Les multinationales américaines du numérique dominent le monde : sur les 500 premières multinationales dans le monde, 239 sont américaines.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p01_q3",
-            "type": "mcq",
-            "prompt": "Quelle monnaie domine l'économie mondiale ?",
+            "type": "fill_words",
+            "prompt": "La monnaie qui domine l'économie mondiale est le ___.",
             "options": [
-              "Le dollar",
-              "L'euro",
-              "Le yuan",
-              "Le yen"
+              "dollar",
+              "yuan",
+              "yen",
+              "rouble"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le cours donne la suprématie du dollar dans l'économie mondiale."
@@ -198,39 +195,36 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p01_q1",
-          "type": "mcq",
-          "prompt": "Que signifie l'hyperpuissance américaine ?",
+          "type": "true_false",
+          "prompt": "L'hyperpuissance américaine désigne les États-Unis et l'URSS, deux superpuissances rivales.",
           "options": [
-            "Les États-Unis, seule superpuissance après la disparition de l'URSS en 1991",
-            "Les États-Unis et l'URSS, deux superpuissances rivales",
-            "L'Union européenne, première puissance mondiale",
-            "La Chine, deuxième puissance économique mondiale"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Après la disparition de l'URSS en 1991, les États-Unis restent la seule superpuissance : c'est l'hyperpuissance américaine."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle désigne les États-Unis, restés seule superpuissance après la disparition de l'URSS en 1991."
         },
         {
           "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p01_q2",
-          "type": "mcq",
-          "prompt": "Quel est le budget du Pentagone en 2021, selon le cours ?",
+          "type": "fill_words",
+          "prompt": "Selon le cours, le budget du Pentagone est de 740 ___ de dollars en 2021.",
           "options": [
-            "740 milliards de dollars",
-            "740 millions de dollars",
-            "74 milliards de dollars",
-            "7 400 milliards de dollars"
+            "milliards",
+            "millions",
+            "milliers"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le cours donne un budget du Pentagone de 740 milliards de dollars en 2021."
         },
         {
           "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p01_q3",
-          "type": "mcq",
-          "prompt": "Quelle monnaie domine l'économie mondiale ?",
+          "type": "fill_words",
+          "prompt": "La monnaie qui domine l'économie mondiale est le ___.",
           "options": [
-            "Le dollar",
-            "L'euro",
-            "Le yuan",
-            "Le yen"
+            "dollar",
+            "yuan",
+            "yen",
+            "rouble"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le cours donne la suprématie du dollar dans l'économie mondiale."
@@ -351,13 +345,13 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
           "paragraphText": "• La guerre du Golfe en 1991 suit l'occupation du Koweït par l'Irak.\n• L'opération Tempête du désert est menée à la demande de l'ONU.\n• C'est la première grande intervention américaine de l'après-guerre froide.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p02_q2",
-            "type": "mcq",
-            "prompt": "Quelle opération les États-Unis mènent-ils en 1991 au Koweït ?",
+            "type": "fill_words",
+            "prompt": "En 1991, les États-Unis mènent au Koweït l'opération Tempête du ___.",
             "options": [
-              "L'opération Tempête du désert",
-              "L'opération Restore Hope",
-              "L'opération Uphold Democracy",
-              "L'opération Joint Guardian"
+              "désert",
+              "siècle",
+              "monde",
+              "Nord"
             ],
             "correctAnswerIndex": 0,
             "explanation": "En 1991, après l'occupation du Koweït par l'Irak, les États-Unis mènent l'opération Tempête du désert, à la demande de l'ONU."
@@ -393,16 +387,14 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
           "paragraphText": "• En 1995, l'intervention en Bosnie-Herzégovine (ex-Yougoslavie), sous l'OTAN, aboutit aux accords de Dayton du 21 novembre 1995.\n• En 1999, les États-Unis interviennent au Kosovo contre la Serbie.\n• Ces interventions montrent que les États-Unis commandent l'OTAN et interviennent dans la plupart des grands conflits.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p02_q4",
-            "type": "mcq",
-            "prompt": "Quand les accords de Dayton sont-ils signés ?",
+            "type": "true_false",
+            "prompt": "Les accords de Dayton sont signés le 21 novembre 1995.",
             "options": [
-              "Le 21 novembre 1995",
-              "Le 21 novembre 1999",
-              "Le 11 septembre 2001",
-              "Le 4 avril 1949"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Les accords de Dayton, qui suivent l'intervention en Bosnie-Herzégovine, sont signés le 21 novembre 1995."
+            "explanation": "Vrai : ces accords, obtenus sous pression américaine, mettent fin à la guerre en Bosnie-Herzégovine."
           }
         },
         {
@@ -435,13 +427,13 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
           "paragraphText": "• Le sentiment anti-américain grandit, surtout dans les États arabes du Proche et du Moyen-Orient.\n• Il prépare le terrain de la contestation du leadership américain après 2001.\n• Les interventions unilatérales des États-Unis alimentent ce sentiment.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p02_q6",
-            "type": "mcq",
-            "prompt": "Où le sentiment anti-américain grandit-il surtout ?",
+            "type": "fill_words",
+            "prompt": "Le sentiment anti-américain grandit surtout dans les États ___ du Proche et du Moyen-Orient.",
             "options": [
-              "Dans les États arabes du Proche et du Moyen-Orient",
-              "En Europe occidentale",
-              "En Amérique latine",
-              "En Asie du Sud-Est"
+              "arabes",
+              "européens",
+              "asiatiques",
+              "africains"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le cours indique que le sentiment anti-américain grandit surtout dans les États arabes du Proche et du Moyen-Orient."
@@ -496,13 +488,13 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p02_q2",
-          "type": "mcq",
-          "prompt": "Quelle opération les États-Unis mènent-ils en 1991 au Koweït ?",
+          "type": "fill_words",
+          "prompt": "En 1991, les États-Unis mènent au Koweït l'opération Tempête du ___.",
           "options": [
-            "L'opération Tempête du désert",
-            "L'opération Restore Hope",
-            "L'opération Uphold Democracy",
-            "L'opération Joint Guardian"
+            "désert",
+            "siècle",
+            "monde",
+            "Nord"
           ],
           "correctAnswerIndex": 0,
           "explanation": "En 1991, après l'occupation du Koweït par l'Irak, les États-Unis mènent l'opération Tempête du désert, à la demande de l'ONU."
@@ -522,16 +514,14 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p02_q4",
-          "type": "mcq",
-          "prompt": "Quand les accords de Dayton sont-ils signés ?",
+          "type": "true_false",
+          "prompt": "Les accords de Dayton sont signés le 21 novembre 1995.",
           "options": [
-            "Le 21 novembre 1995",
-            "Le 21 novembre 1999",
-            "Le 11 septembre 2001",
-            "Le 4 avril 1949"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Les accords de Dayton, qui suivent l'intervention en Bosnie-Herzégovine, sont signés le 21 novembre 1995."
+          "explanation": "Vrai : ces accords, obtenus sous pression américaine, mettent fin à la guerre en Bosnie-Herzégovine."
         },
         {
           "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p02_q5",
@@ -548,13 +538,13 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p02_q6",
-          "type": "mcq",
-          "prompt": "Où le sentiment anti-américain grandit-il surtout ?",
+          "type": "fill_words",
+          "prompt": "Le sentiment anti-américain grandit surtout dans les États ___ du Proche et du Moyen-Orient.",
           "options": [
-            "Dans les États arabes du Proche et du Moyen-Orient",
-            "En Europe occidentale",
-            "En Amérique latine",
-            "En Asie du Sud-Est"
+            "arabes",
+            "européens",
+            "asiatiques",
+            "africains"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le cours indique que le sentiment anti-américain grandit surtout dans les États arabes du Proche et du Moyen-Orient."
@@ -614,13 +604,13 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
           "konanTip": "Le cours écrit « le 11 septembre 2011 » dans un exercice : coquille, la date retenue ici est le 11 septembre 2001.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p03_q1",
-            "type": "mcq",
-            "prompt": "Qui mène les attentats du 11 septembre 2001, selon le cours ?",
+            "type": "fill_words",
+            "prompt": "Selon le cours, les attentats du 11 septembre 2001 sont menés par Oussama Ben Laden et ___.",
             "options": [
-              "Oussama Ben Laden et Al-Qaïda",
-              "Saddam Hussein et l'Irak",
-              "Le régime taliban d'Afghanistan",
-              "Le général Mohamed Aidid"
+              "Al-Qaïda",
+              "le Hezbollah",
+              "Boko Haram",
+              "l'OLP"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le cours attribue les attentats du 11 septembre 2001 à Oussama Ben Laden et à Al-Qaïda."
@@ -677,13 +667,13 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
           "paragraphText": "• Le contrôle des libertés civiles, fondement de la démocratie américaine, est mis sous menace terroriste permanente.\n• Les guerres en Afghanistan et en Irak s'enlisent.\n• Les mensonges ayant justifié la guerre d'Irak, les crises financières récurrentes et le refus de l'unilatéralité affaiblissent encore le leadership américain.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p03_q4",
-            "type": "mcq",
-            "prompt": "Lequel de ces éléments affaiblit le leadership américain après 2001 ?",
+            "type": "fill_words",
+            "prompt": "Après 2001, l'enlisement des guerres en Afghanistan et en ___ affaiblit le leadership américain.",
             "options": [
-              "L'enlisement des guerres en Afghanistan et en Irak",
-              "La création de l'Union européenne",
-              "La signature des accords de Dayton",
-              "L'admission de la Chine à l'ONU"
+              "Irak",
+              "Iran",
+              "Égypte",
+              "Libye"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le cours cite l'enlisement des guerres en Afghanistan et en Irak parmi les signes de l'affaiblissement du leadership américain après 2001."
@@ -698,16 +688,14 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
           "paragraphText": "• Le monde unipolaire commence en 1991 et prend fin en 2001, avec les attentats du 11 septembre.\n• Le monde multipolaire commence après 2001 : plusieurs pôles d'influence émergent et contestent le leadership américain.\n• Piège d'examen : le livre propose l'affirmation « Le monde unipolaire commence en 1991 et prend fin en 1999 » — elle est fausse, il prend fin en 2001.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p03_q5",
-            "type": "mcq",
-            "prompt": "Quand le monde unipolaire prend-il fin ?",
+            "type": "true_false",
+            "prompt": "Selon le cours, le monde unipolaire prend fin en 1991, avec la disparition de l'URSS.",
             "options": [
-              "En 2001, avec les attentats du 11 septembre",
-              "En 1999, avec la guerre du Kosovo",
-              "En 1991, avec la disparition de l'URSS",
-              "En 1989, avec la chute du mur de Berlin"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Le monde unipolaire commence en 1991 et prend fin en 2001, avec les attentats du 11 septembre."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : 1991 marque le début du monde unipolaire ; il prend fin en 2001, avec les attentats du 11 septembre."
           }
         },
         {
@@ -767,13 +755,13 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p03_q1",
-          "type": "mcq",
-          "prompt": "Qui mène les attentats du 11 septembre 2001, selon le cours ?",
+          "type": "fill_words",
+          "prompt": "Selon le cours, les attentats du 11 septembre 2001 sont menés par Oussama Ben Laden et ___.",
           "options": [
-            "Oussama Ben Laden et Al-Qaïda",
-            "Saddam Hussein et l'Irak",
-            "Le régime taliban d'Afghanistan",
-            "Le général Mohamed Aidid"
+            "Al-Qaïda",
+            "le Hezbollah",
+            "Boko Haram",
+            "l'OLP"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le cours attribue les attentats du 11 septembre 2001 à Oussama Ben Laden et à Al-Qaïda."
@@ -806,29 +794,27 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p03_q4",
-          "type": "mcq",
-          "prompt": "Lequel de ces éléments affaiblit le leadership américain après 2001 ?",
+          "type": "fill_words",
+          "prompt": "Après 2001, l'enlisement des guerres en Afghanistan et en ___ affaiblit le leadership américain.",
           "options": [
-            "L'enlisement des guerres en Afghanistan et en Irak",
-            "La création de l'Union européenne",
-            "La signature des accords de Dayton",
-            "L'admission de la Chine à l'ONU"
+            "Irak",
+            "Iran",
+            "Égypte",
+            "Libye"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le cours cite l'enlisement des guerres en Afghanistan et en Irak parmi les signes de l'affaiblissement du leadership américain après 2001."
         },
         {
           "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p03_q5",
-          "type": "mcq",
-          "prompt": "Quand le monde unipolaire prend-il fin ?",
+          "type": "true_false",
+          "prompt": "Selon le cours, le monde unipolaire prend fin en 1991, avec la disparition de l'URSS.",
           "options": [
-            "En 2001, avec les attentats du 11 septembre",
-            "En 1999, avec la guerre du Kosovo",
-            "En 1991, avec la disparition de l'URSS",
-            "En 1989, avec la chute du mur de Berlin"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Le monde unipolaire commence en 1991 et prend fin en 2001, avec les attentats du 11 septembre."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : 1991 marque le début du monde unipolaire ; il prend fin en 2001, avec les attentats du 11 septembre."
         },
         {
           "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p03_q6",
@@ -920,13 +906,13 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
           "paragraphText": "• Les BRICS regroupent le Brésil, la Russie, la Chine, l'Inde et l'Afrique du Sud.\n• Ce sont de nouveaux pays émergents.\n• Le groupe est créé en 2006.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p04_q2",
-            "type": "mcq",
-            "prompt": "Quels pays composent les BRICS ?",
+            "type": "fill_words",
+            "prompt": "Les BRICS sont le Brésil, la Russie, l'Inde, la Chine et l'___.",
             "options": [
-              "Le Brésil, la Russie, l'Inde, la Chine et l'Afrique du Sud",
-              "La Belgique, la Russie, l'Inde, le Canada et la Suède",
-              "Le Brésil, la Russie, l'Indonésie, le Canada et la Slovénie",
-              "Les États-Unis, l'Union européenne et le Japon"
+              "Afrique du Sud",
+              "Australie",
+              "Allemagne",
+              "Angleterre"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Les BRICS regroupent le Brésil, la Russie, l'Inde, la Chine et l'Afrique du Sud."
@@ -962,8 +948,8 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
           "paragraphText": "• L'Organisation de coopération de Shanghai (OCS) : 2001.\n• L'Union européenne : 1992 (traité de Maastricht).\n• L'ASEAN Plus Trois : 1997.\n• Les BRICS : 2006.\n• Le Mercosur : 1991.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p04_q4",
-            "type": "mcq",
-            "prompt": "En quelle année le Mercosur est-il créé, selon le cours ?",
+            "type": "fill_words",
+            "prompt": "Selon le cours, le Mercosur est créé en ___.",
             "options": [
               "1991",
               "1992",
@@ -983,16 +969,14 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
           "paragraphText": "• L'Union européenne dispose d'une Politique européenne de sécurité et de défense (PESD).\n• Mais sa défense extérieure dépend toujours de l'OTAN.\n• Piège d'examen : l'Union européenne n'est pas une puissance complète — le livre propose l'affirmation « L'UE est une puissance complète car sa souveraineté se manifeste dans tous les domaines » et elle est fausse, justement parce que sa défense dépend des États-Unis.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p04_q5",
-            "type": "mcq",
-            "prompt": "De quoi la défense extérieure de l'Union européenne dépend-elle toujours ?",
+            "type": "true_false",
+            "prompt": "La défense extérieure de l'Union européenne dépend toujours de l'OTAN.",
             "options": [
-              "De l'OTAN",
-              "De la Russie",
-              "De la Chine",
-              "Des BRICS"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La défense extérieure de l'Union européenne dépend toujours de l'OTAN."
+            "explanation": "Vrai : l'UE est une grande puissance économique, mais sa défense dépend encore de l'OTAN, donc des États-Unis."
           }
         },
         {
@@ -1065,13 +1049,13 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p04_q2",
-          "type": "mcq",
-          "prompt": "Quels pays composent les BRICS ?",
+          "type": "fill_words",
+          "prompt": "Les BRICS sont le Brésil, la Russie, l'Inde, la Chine et l'___.",
           "options": [
-            "Le Brésil, la Russie, l'Inde, la Chine et l'Afrique du Sud",
-            "La Belgique, la Russie, l'Inde, le Canada et la Suède",
-            "Le Brésil, la Russie, l'Indonésie, le Canada et la Slovénie",
-            "Les États-Unis, l'Union européenne et le Japon"
+            "Afrique du Sud",
+            "Australie",
+            "Allemagne",
+            "Angleterre"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Les BRICS regroupent le Brésil, la Russie, l'Inde, la Chine et l'Afrique du Sud."
@@ -1091,8 +1075,8 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p04_q4",
-          "type": "mcq",
-          "prompt": "En quelle année le Mercosur est-il créé, selon le cours ?",
+          "type": "fill_words",
+          "prompt": "Selon le cours, le Mercosur est créé en ___.",
           "options": [
             "1991",
             "1992",
@@ -1104,16 +1088,14 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p04_q5",
-          "type": "mcq",
-          "prompt": "De quoi la défense extérieure de l'Union européenne dépend-elle toujours ?",
+          "type": "true_false",
+          "prompt": "La défense extérieure de l'Union européenne dépend toujours de l'OTAN.",
           "options": [
-            "De l'OTAN",
-            "De la Russie",
-            "De la Chine",
-            "Des BRICS"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La défense extérieure de l'Union européenne dépend toujours de l'OTAN."
+          "explanation": "Vrai : l'UE est une grande puissance économique, mais sa défense dépend encore de l'OTAN, donc des États-Unis."
         },
         {
           "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p04_q6",
@@ -1182,13 +1164,13 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
           "paragraphText": "• La Russie est l'héritière de la superpuissance soviétique.\n• Elle est le deuxième exportateur mondial d'armes (23 %) et le premier exportateur d'énergie (environ 30 % des réserves de gaz).\n• Elle utilise les exportations de défense et d'énergie pour son influence.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p05_q1",
-            "type": "mcq",
-            "prompt": "Quelle part des exportations mondiales d'armes la Russie détient-elle, selon le cours ?",
+            "type": "fill_words",
+            "prompt": "Selon le cours, la Russie détient ___ % des exportations mondiales d'armes, au 2e rang mondial.",
             "options": [
-              "23 % (2e exportateur mondial)",
-              "30 % (1er exportateur mondial)",
-              "16 % (3e exportateur mondial)",
-              "40 % (1er exportateur mondial)"
+              "23",
+              "30",
+              "16",
+              "40"
             ],
             "correctAnswerIndex": 0,
             "explanation": "La Russie est le deuxième exportateur mondial d'armes avec 23 % (30 % est la part des réserves de gaz qu'elle détient comme premier exportateur d'énergie)."
@@ -1203,16 +1185,14 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
           "paragraphText": "• Avec la Chine, la Russie coopère depuis 2001 au sein de l'Organisation de coopération de Shanghai (OCS).\n• L'OCS regroupe aussi le Kazakhstan, le Kirghizistan, le Tadjikistan et l'Ouzbékistan.\n• La Russie est impliquée dans les Balkans, s'oppose au Kosovo et intervient dans les conflits du Proche et du Moyen-Orient.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p05_q2",
-            "type": "mcq",
-            "prompt": "Depuis quand la Russie coopère-t-elle avec la Chine au sein de l'OCS ?",
+            "type": "true_false",
+            "prompt": "La Russie coopère avec la Chine au sein de l'OCS depuis 1991.",
             "options": [
-              "Depuis 2001",
-              "Depuis 1991",
-              "Depuis 1997",
-              "Depuis 2006"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "La Russie coopère avec la Chine au sein de l'Organisation de coopération de Shanghai depuis 2001."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : cette coopération au sein de l'OCS date de 2001."
           }
         },
         {
@@ -1287,13 +1267,13 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
           "paragraphText": "• Dans la mise en place de l'ordre mondial multipolaire, les deux principaux rivaux des États-Unis sont la Chine et la Russie.\n• La Russie rivalise par ses armes et son énergie, la Chine par son économie et ses marchés.\n• Les deux pays coopèrent depuis 2001 au sein de l'Organisation de coopération de Shanghai.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p05_q6",
-            "type": "mcq",
-            "prompt": "Quels sont les deux principaux rivaux des États-Unis dans le monde multipolaire, selon le cours ?",
+            "type": "fill_words",
+            "prompt": "Selon le cours, les deux principaux rivaux des États-Unis dans le monde multipolaire sont la Chine et la ___.",
             "options": [
-              "La Chine et la Russie",
-              "L'Union européenne et la Russie",
-              "L'Inde et l'Union européenne",
-              "Le Brésil et l'Afrique du Sud"
+              "Russie",
+              "France",
+              "Turquie",
+              "Corée du Sud"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le cours donne la Chine et la Russie comme les deux principaux rivaux des États-Unis dans le monde multipolaire."
@@ -1335,29 +1315,27 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p05_q1",
-          "type": "mcq",
-          "prompt": "Quelle part des exportations mondiales d'armes la Russie détient-elle, selon le cours ?",
+          "type": "fill_words",
+          "prompt": "Selon le cours, la Russie détient ___ % des exportations mondiales d'armes, au 2e rang mondial.",
           "options": [
-            "23 % (2e exportateur mondial)",
-            "30 % (1er exportateur mondial)",
-            "16 % (3e exportateur mondial)",
-            "40 % (1er exportateur mondial)"
+            "23",
+            "30",
+            "16",
+            "40"
           ],
           "correctAnswerIndex": 0,
           "explanation": "La Russie est le deuxième exportateur mondial d'armes avec 23 % (30 % est la part des réserves de gaz qu'elle détient comme premier exportateur d'énergie)."
         },
         {
           "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p05_q2",
-          "type": "mcq",
-          "prompt": "Depuis quand la Russie coopère-t-elle avec la Chine au sein de l'OCS ?",
+          "type": "true_false",
+          "prompt": "La Russie coopère avec la Chine au sein de l'OCS depuis 1991.",
           "options": [
-            "Depuis 2001",
-            "Depuis 1991",
-            "Depuis 1997",
-            "Depuis 2006"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "La Russie coopère avec la Chine au sein de l'Organisation de coopération de Shanghai depuis 2001."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : cette coopération au sein de l'OCS date de 2001."
         },
         {
           "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p05_q3",
@@ -1400,13 +1378,13 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p05_q6",
-          "type": "mcq",
-          "prompt": "Quels sont les deux principaux rivaux des États-Unis dans le monde multipolaire, selon le cours ?",
+          "type": "fill_words",
+          "prompt": "Selon le cours, les deux principaux rivaux des États-Unis dans le monde multipolaire sont la Chine et la ___.",
           "options": [
-            "La Chine et la Russie",
-            "L'Union européenne et la Russie",
-            "L'Inde et l'Union européenne",
-            "Le Brésil et l'Afrique du Sud"
+            "Russie",
+            "France",
+            "Turquie",
+            "Corée du Sud"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le cours donne la Chine et la Russie comme les deux principaux rivaux des États-Unis dans le monde multipolaire."
@@ -1486,13 +1464,13 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
           "paragraphText": "• Le Brésil exerce son influence par la mission MINUSTAH en Haïti, en 2004.\n• Il prédomine dans le MERCOSUR, créé en 1991.\n• Il fait partie des BRICS, avec la Russie, l'Inde, la Chine et l'Afrique du Sud.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p06_q2",
-            "type": "mcq",
-            "prompt": "Quelle mission le Brésil mène-t-il en Haïti en 2004 ?",
+            "type": "fill_words",
+            "prompt": "En 2004, le Brésil mène en Haïti la mission ___.",
             "options": [
-              "La mission MINUSTAH",
-              "L'opération Tempête du désert",
-              "L'opération Restore Hope",
-              "L'opération Uphold Democracy"
+              "MINUSTAH",
+              "MINUSMA",
+              "MONUSCO",
+              "ONUCI"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le Brésil mène la mission MINUSTAH en Haïti en 2004."
@@ -1507,13 +1485,13 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
           "paragraphText": "• Les puissances émergentes du Moyen-Orient sont Israël, l'Iran, la Turquie et l'Arabie Saoudite.\n• Leurs oppositions religieuses structurent la région : Israël (judaïsme et christianisme), la Palestine (islamisme), l'Iran (islam chiite), l'Arabie Saoudite (islam sunnite).\n• La montée du fondamentalisme religieux et les enjeux territoriaux, sécuritaires et pétroliers font du Moyen-Orient la région la plus instable et la « poudrière de la planète ».",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p06_q3",
-            "type": "mcq",
-            "prompt": "Quelles puissances émergentes du Moyen-Orient le cours cite-t-il ?",
+            "type": "fill_words",
+            "prompt": "Parmi les puissances émergentes du Moyen-Orient, le cours cite Israël, l'Iran, l'Arabie Saoudite et la ___.",
             "options": [
-              "Israël, l'Iran, la Turquie et l'Arabie Saoudite",
-              "L'Irak, la Syrie et le Liban",
-              "L'Égypte, la Libye et le Soudan",
-              "Israël, l'Iran et l'Irak"
+              "Turquie",
+              "Syrie",
+              "Libye",
+              "Jordanie"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le cours cite Israël, l'Iran, la Turquie et l'Arabie Saoudite comme puissances émergentes du Moyen-Orient."
@@ -1528,16 +1506,14 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
           "paragraphText": "• Les oppositions religieuses : judaïsme et christianisme en Israël, islamisme en Palestine, islam chiite en Iran, islam sunnite en Arabie Saoudite.\n• La montée du fondamentalisme religieux.\n• Les enjeux territoriaux, sécuritaires et pétroliers.",
           "exercise": {
             "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p06_q4",
-            "type": "mcq",
-            "prompt": "Pourquoi le Moyen-Orient est-il la région la plus instable de la planète, selon le cours ?",
+            "type": "true_false",
+            "prompt": "Selon le cours, le Moyen-Orient est la région la plus instable de la planète, à cause des oppositions religieuses, du fondamentalisme et des enjeux territoriaux, sécuritaires et pétroliers.",
             "options": [
-              "À cause des oppositions religieuses, du fondamentalisme et des enjeux territoriaux, sécuritaires et pétroliers",
-              "À cause de l'absence de pétrole",
-              "À cause de l'absence de religions",
-              "À cause de sa faible population"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le cours cite les oppositions religieuses, la montée du fondamentalisme religieux et les enjeux territoriaux, sécuritaires et pétroliers."
+            "explanation": "Vrai : ces tensions multiples font du Moyen-Orient la région la plus instable du monde."
           }
         },
         {
@@ -1631,42 +1607,40 @@ export const HIST_TLE_T1_L03_MONDE_MULTIPOLAIRE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p06_q2",
-          "type": "mcq",
-          "prompt": "Quelle mission le Brésil mène-t-il en Haïti en 2004 ?",
+          "type": "fill_words",
+          "prompt": "En 2004, le Brésil mène en Haïti la mission ___.",
           "options": [
-            "La mission MINUSTAH",
-            "L'opération Tempête du désert",
-            "L'opération Restore Hope",
-            "L'opération Uphold Democracy"
+            "MINUSTAH",
+            "MINUSMA",
+            "MONUSCO",
+            "ONUCI"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le Brésil mène la mission MINUSTAH en Haïti en 2004."
         },
         {
           "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p06_q3",
-          "type": "mcq",
-          "prompt": "Quelles puissances émergentes du Moyen-Orient le cours cite-t-il ?",
+          "type": "fill_words",
+          "prompt": "Parmi les puissances émergentes du Moyen-Orient, le cours cite Israël, l'Iran, l'Arabie Saoudite et la ___.",
           "options": [
-            "Israël, l'Iran, la Turquie et l'Arabie Saoudite",
-            "L'Irak, la Syrie et le Liban",
-            "L'Égypte, la Libye et le Soudan",
-            "Israël, l'Iran et l'Irak"
+            "Turquie",
+            "Syrie",
+            "Libye",
+            "Jordanie"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le cours cite Israël, l'Iran, la Turquie et l'Arabie Saoudite comme puissances émergentes du Moyen-Orient."
         },
         {
           "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p06_q4",
-          "type": "mcq",
-          "prompt": "Pourquoi le Moyen-Orient est-il la région la plus instable de la planète, selon le cours ?",
+          "type": "true_false",
+          "prompt": "Selon le cours, le Moyen-Orient est la région la plus instable de la planète, à cause des oppositions religieuses, du fondamentalisme et des enjeux territoriaux, sécuritaires et pétroliers.",
           "options": [
-            "À cause des oppositions religieuses, du fondamentalisme et des enjeux territoriaux, sécuritaires et pétroliers",
-            "À cause de l'absence de pétrole",
-            "À cause de l'absence de religions",
-            "À cause de sa faible population"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le cours cite les oppositions religieuses, la montée du fondamentalisme religieux et les enjeux territoriaux, sécuritaires et pétroliers."
+          "explanation": "Vrai : ces tensions multiples font du Moyen-Orient la région la plus instable du monde."
         },
         {
           "id": "terminale_hg_histoire_t1_l03_monde_multipolaire_p06_q5",

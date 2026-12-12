@@ -47,16 +47,11 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Définition : on appelle cardinal d’un ensemble fini $E$ le nombre d’éléments de $E$ ; on le note $Card(E)$.\nExemple de la leçon : pour $A = \\{0 ; 1 ; 2 ; 3\\}$, on a $Card(A) = 4$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l02_denombrement_p01_q1",
-            "type": "mcq",
-            "prompt": "Que vaut $Card(A)$ pour $A = \\{0 ; 1 ; 2 ; 3\\}$ ?",
-            "options": [
-              "$3$",
-              "$4$",
-              "$0$",
-              "$10$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "L’ensemble $A$ contient quatre éléments : son cardinal est $4$."
+            "type": "fill_words",
+            "prompt": "Pour $A = \\{0 ; 1 ; 2 ; 3\\}$, le cardinal de $A$ vaut ___.",
+            "options": ["$4$","$3$","$0$","$10$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$A$ contient quatre éléments : $0$, $1$, $2$ et $3$."
           }
         },
         {
@@ -89,16 +84,11 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Propriété : $Card(A \\cup B) = Card(A) + Card(B) - Card(A \\cap B)$.\nOn retire l’intersection car ses éléments sont comptés dans chacun des deux cardinaux.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l02_denombrement_p01_q3",
-            "type": "mcq",
-            "prompt": "Connaissant $Card(A)$, $Card(B)$ et $Card(A \\cap B)$, comment obtient-on $Card(A \\cup B)$ ?",
-            "options": [
-              "$Card(A) + Card(B) + Card(A \\cap B)$",
-              "$Card(A) + Card(B) - Card(A \\cap B)$",
-              "$Card(A) \\times Card(B)$",
-              "$Card(A) - Card(B)$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "On additionne les deux cardinaux et on retire celui de l’intersection."
+            "type": "true_false",
+            "prompt": "Pour tous ensembles finis $A$ et $B$, $Card(A \\cup B) = Card(A) + Card(B) - Card(A \\cap B)$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : on retire $Card(A \\cap B)$ car ces éléments sont comptés deux fois."
           }
         },
         {
@@ -110,16 +100,11 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Situation de la leçon : sur $25$ élèves, $15$ jouent au handball, $10$ au basketball et $5$ pratiquent les deux sports.\nLe cardinal de la réunion vaut $15 + 10 - 5 = 20$ : vingt élèves pratiquent au moins un sport.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l02_denombrement_p01_q4",
-            "type": "mcq",
-            "prompt": "Sur $25$ élèves, $15$ jouent au handball, $10$ au basketball et $5$ pratiquent les deux sports. Combien d’élèves pratiquent au moins un des deux sports ?",
-            "options": [
-              "$25$",
-              "$20$",
-              "$30$",
-              "$15$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "On calcule $15 + 10 - 5 = 20$."
+            "type": "fill_words",
+            "prompt": "Sur $25$ élèves, $15$ jouent au handball, $10$ au basketball et $5$ pratiquent les deux sports. Le nombre d'élèves pratiquant au moins un des deux sports est ___.",
+            "options": ["$20$","$25$","$30$","$15$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$15 + 10 - 5 = 20$ élèves."
           }
         },
         {
@@ -200,16 +185,11 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p01_q1",
-          "type": "mcq",
-          "prompt": "Que vaut $Card(A)$ pour $A = \\{0 ; 1 ; 2 ; 3\\}$ ?",
-          "options": [
-            "$3$",
-            "$4$",
-            "$0$",
-            "$10$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "L’ensemble $A$ contient quatre éléments : son cardinal est $4$."
+          "type": "fill_words",
+          "prompt": "Pour $A = \\{0 ; 1 ; 2 ; 3\\}$, le cardinal de $A$ vaut ___.",
+          "options": ["$4$","$3$","$0$","$10$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$A$ contient quatre éléments : $0$, $1$, $2$ et $3$."
         },
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p01_q2",
@@ -226,29 +206,19 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p01_q3",
-          "type": "mcq",
-          "prompt": "Connaissant $Card(A)$, $Card(B)$ et $Card(A \\cap B)$, comment obtient-on $Card(A \\cup B)$ ?",
-          "options": [
-            "$Card(A) + Card(B) + Card(A \\cap B)$",
-            "$Card(A) + Card(B) - Card(A \\cap B)$",
-            "$Card(A) \\times Card(B)$",
-            "$Card(A) - Card(B)$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "On additionne les deux cardinaux et on retire celui de l’intersection."
+          "type": "true_false",
+          "prompt": "Pour tous ensembles finis $A$ et $B$, $Card(A \\cup B) = Card(A) + Card(B) - Card(A \\cap B)$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : on retire $Card(A \\cap B)$ car ces éléments sont comptés deux fois."
         },
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p01_q4",
-          "type": "mcq",
-          "prompt": "Sur $25$ élèves, $15$ jouent au handball, $10$ au basketball et $5$ pratiquent les deux sports. Combien d’élèves pratiquent au moins un des deux sports ?",
-          "options": [
-            "$25$",
-            "$20$",
-            "$30$",
-            "$15$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "On calcule $15 + 10 - 5 = 20$."
+          "type": "fill_words",
+          "prompt": "Sur $25$ élèves, $15$ jouent au handball, $10$ au basketball et $5$ pratiquent les deux sports. Le nombre d'élèves pratiquant au moins un des deux sports est ___.",
+          "options": ["$20$","$25$","$30$","$15$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$15 + 10 - 5 = 20$ élèves."
         },
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p01_q5",
@@ -357,16 +327,11 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Propriétés de la leçon : $A \\cup \\bar{A} = E$ et $A \\cap \\bar{A} = \\emptyset$.\nUn élément de $E$ est donc soit dans $A$, soit dans son complémentaire, jamais dans les deux.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l02_denombrement_p02_q2",
-            "type": "mcq",
-            "prompt": "Que vaut $A \\cap \\bar{A}$ ?",
-            "options": [
-              "$E$",
-              "$A$",
-              "$\\emptyset$",
-              "$\\bar{A}$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Un élément ne peut pas être à la fois dans $A$ et hors de $A$."
+            "type": "fill_words",
+            "prompt": "Pour tout ensemble $A$ de complémentaire $\\bar{A}$ dans $E$, l'intersection $A \\cap \\bar{A}$ est égale à ___.",
+            "options": ["$\\emptyset$","$E$","$A$","$\\bar{A}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Aucun élément n'est à la fois dans $A$ et hors de $A$ : l'intersection est vide."
           }
         },
         {
@@ -399,16 +364,11 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Propriété de la leçon : $Card(E) = Card(A) + Card(\\bar{A})$.\nOn en déduit le cardinal du complémentaire par une simple soustraction.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l02_denombrement_p02_q4",
-            "type": "mcq",
-            "prompt": "Si $Card(E) = 12$ et $Card(A) = 3$, que vaut le cardinal du complémentaire de $A$ ?",
-            "options": [
-              "$15$",
-              "$9$",
-              "$12$",
-              "$4$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "On calcule $12 - 3 = 9$."
+            "type": "fill_words",
+            "prompt": "Si $Card(E) = 12$ et $Card(A) = 3$, le cardinal du complémentaire de $A$ dans $E$ vaut ___.",
+            "options": ["$9$","$15$","$12$","$4$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$Card(\\bar{A}) = Card(E) - Card(A) = 12 - 3 = 9$."
           }
         },
         {
@@ -441,16 +401,11 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Piège : le complémentaire de $A$ n’a de sens que par rapport à un ensemble $E$ donné.\nLe même ensemble $A$ n’a pas le même complémentaire si l’ensemble de référence $E$ change.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l02_denombrement_p02_q6",
-            "type": "mcq",
-            "prompt": "Le complémentaire de $A$ dépend :",
-            "options": [
-              "Uniquement de $A$",
-              "De l’ensemble $E$ dans lequel on se place",
-              "Du nombre d’éléments de $A$ seulement",
-              "De l’ordre des éléments"
-            ],
+            "type": "true_false",
+            "prompt": "Le complémentaire d'un ensemble $A$ dépend uniquement de $A$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "Le complémentaire est défini « dans $E$ » : changer $E$ change le complémentaire."
+            "explanation": "Faux : il dépend aussi de l'ensemble $E$ dans lequel on se place."
           }
         },
         {
@@ -502,16 +457,11 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p02_q2",
-          "type": "mcq",
-          "prompt": "Que vaut $A \\cap \\bar{A}$ ?",
-          "options": [
-            "$E$",
-            "$A$",
-            "$\\emptyset$",
-            "$\\bar{A}$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Un élément ne peut pas être à la fois dans $A$ et hors de $A$."
+          "type": "fill_words",
+          "prompt": "Pour tout ensemble $A$ de complémentaire $\\bar{A}$ dans $E$, l'intersection $A \\cap \\bar{A}$ est égale à ___.",
+          "options": ["$\\emptyset$","$E$","$A$","$\\bar{A}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Aucun élément n'est à la fois dans $A$ et hors de $A$ : l'intersection est vide."
         },
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p02_q3",
@@ -528,16 +478,11 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p02_q4",
-          "type": "mcq",
-          "prompt": "Si $Card(E) = 12$ et $Card(A) = 3$, que vaut le cardinal du complémentaire de $A$ ?",
-          "options": [
-            "$15$",
-            "$9$",
-            "$12$",
-            "$4$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "On calcule $12 - 3 = 9$."
+          "type": "fill_words",
+          "prompt": "Si $Card(E) = 12$ et $Card(A) = 3$, le cardinal du complémentaire de $A$ dans $E$ vaut ___.",
+          "options": ["$9$","$15$","$12$","$4$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$Card(\\bar{A}) = Card(E) - Card(A) = 12 - 3 = 9$."
         },
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p02_q5",
@@ -554,16 +499,11 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p02_q6",
-          "type": "mcq",
-          "prompt": "Le complémentaire de $A$ dépend :",
-          "options": [
-            "Uniquement de $A$",
-            "De l’ensemble $E$ dans lequel on se place",
-            "Du nombre d’éléments de $A$ seulement",
-            "De l’ordre des éléments"
-          ],
+          "type": "true_false",
+          "prompt": "Le complémentaire d'un ensemble $A$ dépend uniquement de $A$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "Le complémentaire est défini « dans $E$ » : changer $E$ change le complémentaire."
+          "explanation": "Faux : il dépend aussi de l'ensemble $E$ dans lequel on se place."
         },
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p02_relier",
@@ -672,16 +612,11 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Propriété : $Card(A \\times B) = Card(A) \\times Card(B)$.\nExemple de la leçon : pour $A = \\{1 ; 2 ; 3\\}$ et $B = \\{a ; b ; c ; d\\}$, le produit contient $12$ couples.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l02_denombrement_p03_q3",
-            "type": "mcq",
-            "prompt": "Pour $A = \\{1 ; 2 ; 3\\}$ et $B = \\{a ; b ; c ; d\\}$, que vaut $Card(A \\times B)$ ?",
-            "options": [
-              "$7$",
-              "$12$",
-              "$34$",
-              "$3$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "On applique la propriété : $3 \\times 4 = 12$."
+            "type": "fill_words",
+            "prompt": "Pour $A = \\{1 ; 2 ; 3\\}$ et $B = \\{a ; b ; c ; d\\}$, le cardinal de $A \\times B$ vaut ___.",
+            "options": ["$12$","$7$","$34$","$3$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$Card(A \\times B) = Card(A) \\times Card(B) = 3 \\times 4 = 12$."
           }
         },
         {
@@ -693,16 +628,11 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Méthode de la leçon : on liste les couples de $A \\times B$ avec un arbre de choix ou un tableau à double entrée.\nPour $A = \\{1 ; 2 ; 3\\}$ et $B = \\{a ; b ; c ; d\\}$, le tableau donne les $12$ couples, de $(1 ; a)$ à $(3 ; d)$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l02_denombrement_p03_q4",
-            "type": "mcq",
-            "prompt": "Le couple $(2 ; c)$ appartient-il à $A \\times B$ avec $A = \\{1 ; 2 ; 3\\}$ et $B = \\{a ; b ; c ; d\\}$ ?",
-            "options": [
-              "Non, car $c$ est une lettre",
-              "Non, car $2$ n’est pas dans $B$",
-              "Oui, car $2 \\in A$ et $c \\in B$",
-              "Oui, seulement dans $B \\times A$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le premier élément est dans $A$ et le second dans $B$ : le couple est bien dans $A \\times B$."
+            "type": "true_false",
+            "prompt": "Avec $A = \\{1 ; 2 ; 3\\}$ et $B = \\{a ; b ; c ; d\\}$, le couple $(2 ; c)$ appartient à $A \\times B$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $2 \\in A$ et $c \\in B$."
           }
         },
         {
@@ -714,16 +644,11 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Exemple : pour deux ensembles de cardinaux $5$ et $8$, le cardinal du produit cartésien se calcule directement.\nOn multiplie les deux cardinaux, sans lister les couples.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l02_denombrement_p03_q5",
-            "type": "mcq",
-            "prompt": "Si $Card(E) = 5$ et $Card(F) = 8$, que vaut $Card(E \\times F)$ ?",
-            "options": [
-              "$13$",
-              "$40$",
-              "$58$",
-              "$85$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "On calcule $5 \\times 8 = 40$."
+            "type": "fill_words",
+            "prompt": "Si $Card(E) = 5$ et $Card(F) = 8$, alors $Card(E \\times F)$ vaut ___.",
+            "options": ["$40$","$13$","$58$","$85$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$5 \\times 8 = 40$."
           }
         },
         {
@@ -809,42 +734,27 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p03_q3",
-          "type": "mcq",
-          "prompt": "Pour $A = \\{1 ; 2 ; 3\\}$ et $B = \\{a ; b ; c ; d\\}$, que vaut $Card(A \\times B)$ ?",
-          "options": [
-            "$7$",
-            "$12$",
-            "$34$",
-            "$3$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "On applique la propriété : $3 \\times 4 = 12$."
+          "type": "fill_words",
+          "prompt": "Pour $A = \\{1 ; 2 ; 3\\}$ et $B = \\{a ; b ; c ; d\\}$, le cardinal de $A \\times B$ vaut ___.",
+          "options": ["$12$","$7$","$34$","$3$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$Card(A \\times B) = Card(A) \\times Card(B) = 3 \\times 4 = 12$."
         },
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p03_q4",
-          "type": "mcq",
-          "prompt": "Le couple $(2 ; c)$ appartient-il à $A \\times B$ avec $A = \\{1 ; 2 ; 3\\}$ et $B = \\{a ; b ; c ; d\\}$ ?",
-          "options": [
-            "Non, car $c$ est une lettre",
-            "Non, car $2$ n’est pas dans $B$",
-            "Oui, car $2 \\in A$ et $c \\in B$",
-            "Oui, seulement dans $B \\times A$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le premier élément est dans $A$ et le second dans $B$ : le couple est bien dans $A \\times B$."
+          "type": "true_false",
+          "prompt": "Avec $A = \\{1 ; 2 ; 3\\}$ et $B = \\{a ; b ; c ; d\\}$, le couple $(2 ; c)$ appartient à $A \\times B$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $2 \\in A$ et $c \\in B$."
         },
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p03_q5",
-          "type": "mcq",
-          "prompt": "Si $Card(E) = 5$ et $Card(F) = 8$, que vaut $Card(E \\times F)$ ?",
-          "options": [
-            "$13$",
-            "$40$",
-            "$58$",
-            "$85$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "On calcule $5 \\times 8 = 40$."
+          "type": "fill_words",
+          "prompt": "Si $Card(E) = 5$ et $Card(F) = 8$, alors $Card(E \\times F)$ vaut ___.",
+          "options": ["$40$","$13$","$58$","$85$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$5 \\times 8 = 40$."
         },
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p03_q6",
@@ -919,16 +829,11 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Définition : un $p$-uplet de $E$ est un élément de $E^p$, le produit cartésien de $p$ ensembles égaux à $E$.\nPour $p = 2$, on parle de couple ; pour $p = 3$, de triplet ; pour $p = 4$, de quadruplet.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l02_denombrement_p04_q1",
-            "type": "mcq",
-            "prompt": "Comment appelle-t-on un $3$-uplet ?",
-            "options": [
-              "Un couple",
-              "Un triplet",
-              "Un quadruplet",
-              "Une combinaison"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Pour $p = 3$, la leçon parle de triplet."
+            "type": "fill_words",
+            "prompt": "Un $3$-uplet s'appelle aussi un ___.",
+            "options": ["triplet","couple","quadruplet"],
+            "correctAnswerIndex": 0,
+            "explanation": "$2$-uplet = couple, $3$-uplet = triplet, $4$-uplet = quadruplet."
           }
         },
         {
@@ -940,16 +845,11 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Propriété : le nombre de $p$-uplets d’un ensemble à $n$ éléments est $n^p$.\nChaque position offre $n$ choix, et les choix se multiplient.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l02_denombrement_p04_q2",
-            "type": "mcq",
-            "prompt": "Combien un ensemble à $n$ éléments possède-t-il de $p$-uplets ?",
-            "options": [
-              "$n \\times p$",
-              "$p^n$",
-              "$n^p$",
-              "$n + p$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "La propriété donne $n^p$ uplets."
+            "type": "fill_words",
+            "prompt": "Un ensemble à $n$ éléments possède ___ $p$-uplets.",
+            "options": ["$n^p$","$p^n$","$n \\times p$","$n + p$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Chacune des $p$ places peut recevoir $n$ éléments : $n^p$."
           }
         },
         {
@@ -982,16 +882,11 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Remarque de la leçon : dans un $p$-uplet, l’ordre des éléments est important et un élément peut apparaître plusieurs fois.\nAinsi, $(4 ; 4 ; 0)$ peut être un $3$-uplet valide si toutes ses composantes sont dans l’ensemble de départ.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l02_denombrement_p04_q4",
-            "type": "mcq",
-            "prompt": "Dans un $p$-uplet, un même élément peut-il apparaître plusieurs fois ?",
-            "options": [
-              "Non, jamais",
-              "Oui, la répétition est possible",
-              "Oui, mais seulement deux fois",
-              "Seulement si l’ordre ne compte pas"
-            ],
+            "type": "true_false",
+            "prompt": "Dans un $p$-uplet, un même élément ne peut jamais apparaître plusieurs fois.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "La leçon le dit explicitement : répétition possible dans les $p$-uplets."
+            "explanation": "Faux : la répétition est possible dans un $p$-uplet ; ce sont les arrangements qui l'interdisent."
           }
         },
         {
@@ -1072,29 +967,19 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p04_q1",
-          "type": "mcq",
-          "prompt": "Comment appelle-t-on un $3$-uplet ?",
-          "options": [
-            "Un couple",
-            "Un triplet",
-            "Un quadruplet",
-            "Une combinaison"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Pour $p = 3$, la leçon parle de triplet."
+          "type": "fill_words",
+          "prompt": "Un $3$-uplet s'appelle aussi un ___.",
+          "options": ["triplet","couple","quadruplet"],
+          "correctAnswerIndex": 0,
+          "explanation": "$2$-uplet = couple, $3$-uplet = triplet, $4$-uplet = quadruplet."
         },
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p04_q2",
-          "type": "mcq",
-          "prompt": "Combien un ensemble à $n$ éléments possède-t-il de $p$-uplets ?",
-          "options": [
-            "$n \\times p$",
-            "$p^n$",
-            "$n^p$",
-            "$n + p$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "La propriété donne $n^p$ uplets."
+          "type": "fill_words",
+          "prompt": "Un ensemble à $n$ éléments possède ___ $p$-uplets.",
+          "options": ["$n^p$","$p^n$","$n \\times p$","$n + p$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Chacune des $p$ places peut recevoir $n$ éléments : $n^p$."
         },
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p04_q3",
@@ -1111,16 +996,11 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p04_q4",
-          "type": "mcq",
-          "prompt": "Dans un $p$-uplet, un même élément peut-il apparaître plusieurs fois ?",
-          "options": [
-            "Non, jamais",
-            "Oui, la répétition est possible",
-            "Oui, mais seulement deux fois",
-            "Seulement si l’ordre ne compte pas"
-          ],
+          "type": "true_false",
+          "prompt": "Dans un $p$-uplet, un même élément ne peut jamais apparaître plusieurs fois.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "La leçon le dit explicitement : répétition possible dans les $p$-uplets."
+          "explanation": "Faux : la répétition est possible dans un $p$-uplet ; ce sont les arrangements qui l'interdisent."
         },
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p04_q5",
@@ -1208,16 +1088,11 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Définition : un arrangement de $p$ éléments de $E$ est un $p$-uplet dont les éléments sont deux à deux distincts, avec $1 \\leq p \\leq n$.\nExemple de la leçon : $(1 ; a ; 4 ; 9)$ est un arrangement de $4$ éléments de $E = \\{a ; 1 ; 4 ; b ; 9 ; c\\}$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l02_denombrement_p05_q1",
-            "type": "mcq",
-            "prompt": "Qu’est-ce qui distingue un arrangement d’un simple $p$-uplet ?",
-            "options": [
-              "L’ordre ne compte pas",
-              "Les éléments sont deux à deux distincts",
-              "Les répétitions sont obligatoires",
-              "On a toujours $p = 1$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Un arrangement est un $p$-uplet sans aucune répétition."
+            "type": "fill_words",
+            "prompt": "Un arrangement est un $p$-uplet dont les éléments sont deux à deux ___.",
+            "options": ["distincts","égaux","répétés"],
+            "correctAnswerIndex": 0,
+            "explanation": "Dans un arrangement, aucun élément n'est répété."
           }
         },
         {
@@ -1271,16 +1146,11 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Exemple : $A_{10}^4$ est le produit de $4$ entiers consécutifs dont le plus grand est $10$.\nOn écrit donc $10 \\times 9 \\times 8 \\times 7$, ce qui donne $5040$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l02_denombrement_p05_q4",
-            "type": "mcq",
-            "prompt": "Que vaut $A_{10}^4$ ?",
-            "options": [
-              "$5040$",
-              "$2880$",
-              "$10000$",
-              "$720$"
-            ],
+            "type": "fill_words",
+            "prompt": "La valeur de $A_{10}^4$ est ___.",
+            "options": ["$5040$","$2880$","$10000$","$720$"],
             "correctAnswerIndex": 0,
-            "explanation": "On calcule $A_{10}^4 = 10 \\times 9 \\times 8 \\times 7 = 5040$."
+            "explanation": "$A_{10}^4 = 10 \\times 9 \\times 8 \\times 7 = 5040$."
           }
         },
         {
@@ -1313,16 +1183,11 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Cas particuliers donnés par la leçon : $A_n^1 = n$ et, par convention, $A_n^0 = 1$.\nUn arrangement d’un seul élément se confond avec le choix de cet élément.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l02_denombrement_p05_q6",
-            "type": "mcq",
-            "prompt": "Que vaut $A_n^1$ ?",
-            "options": [
-              "$1$",
-              "$0$",
-              "$n$",
-              "$n!$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Choisir un arrangement d’un élément parmi $n$ revient à choisir cet élément : $n$ possibilités."
+            "type": "true_false",
+            "prompt": "Pour tout entier $n \\geq 1$, on a $A_n^1 = n$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : il y a $n$ façons de choisir un seul élément parmi $n$."
           }
         },
         {
@@ -1361,16 +1226,11 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p05_q1",
-          "type": "mcq",
-          "prompt": "Qu’est-ce qui distingue un arrangement d’un simple $p$-uplet ?",
-          "options": [
-            "L’ordre ne compte pas",
-            "Les éléments sont deux à deux distincts",
-            "Les répétitions sont obligatoires",
-            "On a toujours $p = 1$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Un arrangement est un $p$-uplet sans aucune répétition."
+          "type": "fill_words",
+          "prompt": "Un arrangement est un $p$-uplet dont les éléments sont deux à deux ___.",
+          "options": ["distincts","égaux","répétés"],
+          "correctAnswerIndex": 0,
+          "explanation": "Dans un arrangement, aucun élément n'est répété."
         },
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p05_q2",
@@ -1400,16 +1260,11 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p05_q4",
-          "type": "mcq",
-          "prompt": "Que vaut $A_{10}^4$ ?",
-          "options": [
-            "$5040$",
-            "$2880$",
-            "$10000$",
-            "$720$"
-          ],
+          "type": "fill_words",
+          "prompt": "La valeur de $A_{10}^4$ est ___.",
+          "options": ["$5040$","$2880$","$10000$","$720$"],
           "correctAnswerIndex": 0,
-          "explanation": "On calcule $A_{10}^4 = 10 \\times 9 \\times 8 \\times 7 = 5040$."
+          "explanation": "$A_{10}^4 = 10 \\times 9 \\times 8 \\times 7 = 5040$."
         },
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p05_q5",
@@ -1426,16 +1281,11 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p05_q6",
-          "type": "mcq",
-          "prompt": "Que vaut $A_n^1$ ?",
-          "options": [
-            "$1$",
-            "$0$",
-            "$n$",
-            "$n!$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Choisir un arrangement d’un élément parmi $n$ revient à choisir cet élément : $n$ possibilités."
+          "type": "true_false",
+          "prompt": "Pour tout entier $n \\geq 1$, on a $A_n^1 = n$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : il y a $n$ façons de choisir un seul élément parmi $n$."
         },
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p05_relier",
@@ -1523,16 +1373,11 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Notation de la leçon : le produit $n \\times (n - 1) \\times (n - 2) \\times \\ldots \\times 2 \\times 1$ se note $n!$ et se lit « factorielle $n$ ».\nExemple : $7! = 7 \\times 6 \\times 5 \\times 4 \\times 3 \\times 2 \\times 1$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l02_denombrement_p06_q2",
-            "type": "mcq",
-            "prompt": "Comment se note le produit $n \\times (n - 1) \\times \\ldots \\times 2 \\times 1$ ?",
-            "options": [
-              "$n^p$",
-              "$C_n^p$",
-              "$n!$",
-              "$A_1^n$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Ce produit est la factorielle de $n$, notée $n!$."
+            "type": "fill_words",
+            "prompt": "Le produit $n \\times (n - 1) \\times \\ldots \\times 2 \\times 1$ se note ___.",
+            "options": ["$n!$","$n^p$","$C_n^p$","$A_1^n$"],
+            "correctAnswerIndex": 0,
+            "explanation": "C'est la factorielle de $n$, notée $n!$."
           }
         },
         {
@@ -1544,16 +1389,11 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Exemple de la leçon : former un mot avec les $6$ lettres distinctes de KENDAL est une permutation de ces lettres.\nLeur nombre est $6! = 720$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l02_denombrement_p06_q3",
-            "type": "mcq",
-            "prompt": "Combien de mots peut-on former avec les lettres du nom KENDAL ?",
-            "options": [
-              "$120$",
-              "$36$",
-              "$720$",
-              "$46656$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "C’est une permutation de $6$ lettres : $6! = 720$."
+            "type": "fill_words",
+            "prompt": "Avec les six lettres distinctes du nom KENDAL, on peut former ___ mots.",
+            "options": ["$720$","$120$","$36$","$46656$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Ce sont les permutations des $6$ lettres : $6! = 720$."
           }
         },
         {
@@ -1565,16 +1405,11 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Propriété de la leçon : pour $1 \\leq p \\leq n$, $A_n^p = \\frac{n!}{(n - p)!}$.\nEn particulier, $n! = A_n^n$ : la factorielle compte les permutations.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l02_denombrement_p06_q4",
-            "type": "mcq",
-            "prompt": "Quelle formule donne $A_n^p$ avec les factorielles ?",
-            "options": [
-              "$A_n^p = \\frac{n!}{p!}$",
-              "$A_n^p = \\frac{n!}{(n - p)!}$",
-              "$A_n^p = n! \\times (n - p)!$",
-              "$A_n^p = \\frac{(n - p)!}{n!}$"
-            ],
+            "type": "true_false",
+            "prompt": "Le nombre d'arrangements vérifie $A_n^p = \\frac{n!}{p!}$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "La leçon donne $A_n^p = \\frac{n!}{(n - p)!}$."
+            "explanation": "Faux : $A_n^p = \\frac{n!}{(n - p)!}$."
           }
         },
         {
@@ -1668,42 +1503,27 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p06_q2",
-          "type": "mcq",
-          "prompt": "Comment se note le produit $n \\times (n - 1) \\times \\ldots \\times 2 \\times 1$ ?",
-          "options": [
-            "$n^p$",
-            "$C_n^p$",
-            "$n!$",
-            "$A_1^n$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Ce produit est la factorielle de $n$, notée $n!$."
+          "type": "fill_words",
+          "prompt": "Le produit $n \\times (n - 1) \\times \\ldots \\times 2 \\times 1$ se note ___.",
+          "options": ["$n!$","$n^p$","$C_n^p$","$A_1^n$"],
+          "correctAnswerIndex": 0,
+          "explanation": "C'est la factorielle de $n$, notée $n!$."
         },
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p06_q3",
-          "type": "mcq",
-          "prompt": "Combien de mots peut-on former avec les lettres du nom KENDAL ?",
-          "options": [
-            "$120$",
-            "$36$",
-            "$720$",
-            "$46656$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "C’est une permutation de $6$ lettres : $6! = 720$."
+          "type": "fill_words",
+          "prompt": "Avec les six lettres distinctes du nom KENDAL, on peut former ___ mots.",
+          "options": ["$720$","$120$","$36$","$46656$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Ce sont les permutations des $6$ lettres : $6! = 720$."
         },
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p06_q4",
-          "type": "mcq",
-          "prompt": "Quelle formule donne $A_n^p$ avec les factorielles ?",
-          "options": [
-            "$A_n^p = \\frac{n!}{p!}$",
-            "$A_n^p = \\frac{n!}{(n - p)!}$",
-            "$A_n^p = n! \\times (n - p)!$",
-            "$A_n^p = \\frac{(n - p)!}{n!}$"
-          ],
+          "type": "true_false",
+          "prompt": "Le nombre d'arrangements vérifie $A_n^p = \\frac{n!}{p!}$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "La leçon donne $A_n^p = \\frac{n!}{(n - p)!}$."
+          "explanation": "Faux : $A_n^p = \\frac{n!}{(n - p)!}$."
         },
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p06_q5",
@@ -1796,16 +1616,11 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Définition : une combinaison de $p$ éléments d’un ensemble $E$ à $n$ éléments est un sous-ensemble de $E$ ayant $p$ éléments, avec $p \\leq n$.\nExemple de la leçon : $\\{0 ; e ; u\\}$ et $\\{v ; e\\}$ sont des combinaisons de $A = \\{0 ; 1 ; e ; v ; u\\}$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l02_denombrement_p07_q1",
-            "type": "mcq",
-            "prompt": "Une combinaison de $p$ éléments de $E$ est :",
-            "options": [
-              "Un $p$-uplet ordonné",
-              "Un arrangement de $p$ éléments",
-              "Un sous-ensemble de $E$ ayant $p$ éléments",
-              "Un couple de $E$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Une combinaison est un sous-ensemble : ni ordre, ni répétition."
+            "type": "fill_words",
+            "prompt": "Une combinaison de $p$ éléments de $E$ est un ___ de $E$ ayant $p$ éléments.",
+            "options": ["sous-ensemble","couple","arrangement"],
+            "correctAnswerIndex": 0,
+            "explanation": "Dans une combinaison, l'ordre ne compte pas : c'est une partie de $E$."
           }
         },
         {
@@ -1817,16 +1632,11 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Remarque de la leçon : les ensembles $\\{d ; a ; c\\}$ et $\\{a ; d ; c\\}$ ont les mêmes éléments, ils sont donc égaux.\nDans une combinaison, l’ordre d’écriture n’a pas d’importance et chaque élément apparaît au plus une fois.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l02_denombrement_p07_q2",
-            "type": "mcq",
-            "prompt": "Les ensembles $\\{d ; a ; c\\}$ et $\\{a ; d ; c\\}$ sont :",
-            "options": [
-              "Différents, car l’ordre change",
-              "Égaux, car ils ont les mêmes éléments",
-              "Deux arrangements distincts",
-              "Deux combinaisons différentes"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Un ensemble est déterminé par ses éléments, pas par leur ordre d’écriture."
+            "type": "true_false",
+            "prompt": "Les ensembles $\\{d ; a ; c\\}$ et $\\{a ; d ; c\\}$ sont égaux.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : ils ont les mêmes éléments ; dans un ensemble, l'ordre ne compte pas."
           }
         },
         {
@@ -1859,16 +1669,11 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Exemple : $C_{11}^5 = \\frac{11!}{5! \\times 6!}$ se simplifie en un quotient de produits.\nLe calcul donne $462$ combinaisons.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l02_denombrement_p07_q4",
-            "type": "mcq",
-            "prompt": "Que vaut $C_{11}^5$ ?",
-            "options": [
-              "$462$",
-              "$231$",
-              "$55440$",
-              "$120$"
-            ],
+            "type": "fill_words",
+            "prompt": "La valeur de $C_{11}^5$ est ___.",
+            "options": ["$462$","$231$","$55440$","$120$"],
             "correctAnswerIndex": 0,
-            "explanation": "On calcule $\\frac{11 \\times 10 \\times 9 \\times 8 \\times 7}{120} = 462$."
+            "explanation": "$C_{11}^5 = \\frac{11!}{5! \\times 6!} = 462$."
           }
         },
         {
@@ -1949,29 +1754,19 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p07_q1",
-          "type": "mcq",
-          "prompt": "Une combinaison de $p$ éléments de $E$ est :",
-          "options": [
-            "Un $p$-uplet ordonné",
-            "Un arrangement de $p$ éléments",
-            "Un sous-ensemble de $E$ ayant $p$ éléments",
-            "Un couple de $E$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Une combinaison est un sous-ensemble : ni ordre, ni répétition."
+          "type": "fill_words",
+          "prompt": "Une combinaison de $p$ éléments de $E$ est un ___ de $E$ ayant $p$ éléments.",
+          "options": ["sous-ensemble","couple","arrangement"],
+          "correctAnswerIndex": 0,
+          "explanation": "Dans une combinaison, l'ordre ne compte pas : c'est une partie de $E$."
         },
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p07_q2",
-          "type": "mcq",
-          "prompt": "Les ensembles $\\{d ; a ; c\\}$ et $\\{a ; d ; c\\}$ sont :",
-          "options": [
-            "Différents, car l’ordre change",
-            "Égaux, car ils ont les mêmes éléments",
-            "Deux arrangements distincts",
-            "Deux combinaisons différentes"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Un ensemble est déterminé par ses éléments, pas par leur ordre d’écriture."
+          "type": "true_false",
+          "prompt": "Les ensembles $\\{d ; a ; c\\}$ et $\\{a ; d ; c\\}$ sont égaux.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : ils ont les mêmes éléments ; dans un ensemble, l'ordre ne compte pas."
         },
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p07_q3",
@@ -1988,16 +1783,11 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p07_q4",
-          "type": "mcq",
-          "prompt": "Que vaut $C_{11}^5$ ?",
-          "options": [
-            "$462$",
-            "$231$",
-            "$55440$",
-            "$120$"
-          ],
+          "type": "fill_words",
+          "prompt": "La valeur de $C_{11}^5$ est ___.",
+          "options": ["$462$","$231$","$55440$","$120$"],
           "correctAnswerIndex": 0,
-          "explanation": "On calcule $\\frac{11 \\times 10 \\times 9 \\times 8 \\times 7}{120} = 462$."
+          "explanation": "$C_{11}^5 = \\frac{11!}{5! \\times 6!} = 462$."
         },
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p07_q5",
@@ -2085,16 +1875,11 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Tableau de la leçon : tirer simultanément $p$ éléments parmi $n$, c’est les prendre en une seule fois, sans ordre.\nLe modèle est la combinaison : le nombre de tirages est $C_n^p$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l02_denombrement_p08_q1",
-            "type": "mcq",
-            "prompt": "On tire simultanément $3$ boules parmi $5$ indiscernables. Combien de tirages sont possibles ?",
-            "options": [
-              "$60$",
-              "$10$",
-              "$125$",
-              "$20$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Tirage simultané : $C_5^3 = \\frac{5 \\times 4 \\times 3}{3 \\times 2 \\times 1} = 10$."
+            "type": "fill_words",
+            "prompt": "On tire simultanément $3$ boules parmi $5$. Le nombre de tirages possibles est ___.",
+            "options": ["$10$","$60$","$125$","$20$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Tirage simultané : $C_5^3 = 10$."
           }
         },
         {
@@ -2127,16 +1912,11 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Tableau de la leçon : tirer successivement avec remise, en remettant l’élément à chaque fois, donne un $p$-uplet.\nLe nombre de tirages de $p$ éléments parmi $n$ est $n^p$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l02_denombrement_p08_q3",
-            "type": "mcq",
-            "prompt": "On tire successivement avec remise $2$ cartons parmi $4$. Combien de résultats sont possibles ?",
-            "options": [
-              "$12$",
-              "$6$",
-              "$8$",
-              "$16$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Avec remise : $4^2 = 16$ résultats."
+            "type": "fill_words",
+            "prompt": "On tire successivement avec remise $2$ cartons parmi $4$. Le nombre de résultats possibles est ___.",
+            "options": ["$16$","$12$","$6$","$8$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Avec remise, ce sont des couples : $4^2 = 16$."
           }
         },
         {
@@ -2148,16 +1928,11 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           "paragraphText": "• Vocabulaire de la leçon : tirer au moins $k$ éléments, c’est en tirer un nombre supérieur ou égal à $k$ ; son complémentaire est tirer au plus $k - 1$ éléments.\nTirer au plus $k$ éléments signifie en tirer un nombre inférieur ou égal à $k$ ; son complémentaire est tirer au moins $k + 1$ éléments.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l02_denombrement_p08_q4",
-            "type": "mcq",
-            "prompt": "Quel est le complémentaire de « tirer au moins $3$ éléments » ?",
-            "options": [
-              "Tirer au plus $3$ éléments",
-              "Tirer au plus $2$ éléments",
-              "Tirer exactement $3$ éléments",
-              "Tirer au moins $4$ éléments"
-            ],
+            "type": "true_false",
+            "prompt": "Le complémentaire de « tirer au moins $3$ éléments » est « tirer au plus $3$ éléments ».",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "Le complémentaire de « au moins $k$ » est « au plus $k - 1$ », ici au plus $2$."
+            "explanation": "Faux : c'est « tirer au plus $2$ éléments »."
           }
         },
         {
@@ -2259,16 +2034,11 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p08_q1",
-          "type": "mcq",
-          "prompt": "On tire simultanément $3$ boules parmi $5$ indiscernables. Combien de tirages sont possibles ?",
-          "options": [
-            "$60$",
-            "$10$",
-            "$125$",
-            "$20$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Tirage simultané : $C_5^3 = \\frac{5 \\times 4 \\times 3}{3 \\times 2 \\times 1} = 10$."
+          "type": "fill_words",
+          "prompt": "On tire simultanément $3$ boules parmi $5$. Le nombre de tirages possibles est ___.",
+          "options": ["$10$","$60$","$125$","$20$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Tirage simultané : $C_5^3 = 10$."
         },
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p08_q2",
@@ -2285,29 +2055,19 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p08_q3",
-          "type": "mcq",
-          "prompt": "On tire successivement avec remise $2$ cartons parmi $4$. Combien de résultats sont possibles ?",
-          "options": [
-            "$12$",
-            "$6$",
-            "$8$",
-            "$16$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Avec remise : $4^2 = 16$ résultats."
+          "type": "fill_words",
+          "prompt": "On tire successivement avec remise $2$ cartons parmi $4$. Le nombre de résultats possibles est ___.",
+          "options": ["$16$","$12$","$6$","$8$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Avec remise, ce sont des couples : $4^2 = 16$."
         },
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p08_q4",
-          "type": "mcq",
-          "prompt": "Quel est le complémentaire de « tirer au moins $3$ éléments » ?",
-          "options": [
-            "Tirer au plus $3$ éléments",
-            "Tirer au plus $2$ éléments",
-            "Tirer exactement $3$ éléments",
-            "Tirer au moins $4$ éléments"
-          ],
+          "type": "true_false",
+          "prompt": "Le complémentaire de « tirer au moins $3$ éléments » est « tirer au plus $3$ éléments ».",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "Le complémentaire de « au moins $k$ » est « au plus $k - 1$ », ici au plus $2$."
+          "explanation": "Faux : c'est « tirer au plus $2$ éléments »."
         },
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p08_q5",

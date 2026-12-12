@@ -42,16 +42,15 @@ export const SVT_1ERE_D_L01_REFLEXES_INNES: CurriculumChapter = {
           "paragraphText": "• Mouvement réflexe inné : réaction musculaire brusque, automatique, inéluctable et stéréotypée.\nIl est encore appelé acte réflexe.",
           "exercise": {
             "id": "premiere_d_svt_l01_reflexes_innes_p01_q1",
-            "type": "mcq",
-            "prompt": "Un mouvement réflexe inné est :",
+            "type": "fill_words",
+            "prompt": "Un réflexe inné est une réaction musculaire brusque, automatique, inéluctable et ___.",
             "options": [
-              "Un mouvement lent et volontaire",
-              "Une réaction musculaire brusque, automatique, inéluctable et stéréotypée",
-              "Un comportement appris par l’éducation",
-              "Un mouvement décidé par le cerveau"
+              "stéréotypée",
+              "volontaire",
+              "apprise"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon définit le réflexe inné comme une réaction brusque, automatique, inéluctable et stéréotypée."
+            "correctAnswerIndex": 0,
+            "explanation": "Stéréotypée : elle se produit de manière identique chez tous les individus de la même espèce, avec le même excitant."
           }
         },
         {
@@ -84,16 +83,15 @@ export const SVT_1ERE_D_L01_REFLEXES_INNES: CurriculumChapter = {
           "paragraphText": "L’excitant qui permet la mise en place du réflexe inné est un stimulus absolu.\nC’est lui qui déclenche la réponse réflexe.",
           "exercise": {
             "id": "premiere_d_svt_l01_reflexes_innes_p01_q3",
-            "type": "mcq",
-            "prompt": "L’excitant qui déclenche un réflexe inné est appelé :",
+            "type": "fill_words",
+            "prompt": "L’excitant qui déclenche un réflexe inné est appelé stimulus ___.",
             "options": [
-              "Stimulus neutre",
-              "Stimulus conditionnel",
-              "Stimulus absolu",
-              "Stimulus appris"
+              "absolu",
+              "conditionnel",
+              "neutre"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "D’après la leçon, le stimulus du réflexe inné est un stimulus absolu."
+            "correctAnswerIndex": 0,
+            "explanation": "Le stimulus absolu déclenche le réflexe inné ; le stimulus conditionnel n’intervient que dans le réflexe acquis."
           }
         },
         {
@@ -105,16 +103,14 @@ export const SVT_1ERE_D_L01_REFLEXES_INNES: CurriculumChapter = {
           "paragraphText": "Le mouvement réflexe inné apparaît dès la naissance sans apprentissage chez tous les individus de la même espèce.\nIl se fait sans l’intervention du cerveau.",
           "exercise": {
             "id": "premiere_d_svt_l01_reflexes_innes_p01_q4",
-            "type": "mcq",
-            "prompt": "Le réflexe inné apparaît :",
+            "type": "true_false",
+            "prompt": "Le réflexe inné apparaît dès la naissance, sans apprentissage.",
             "options": [
-              "Après un long apprentissage",
-              "Seulement chez l’adulte",
-              "Grâce au cerveau",
-              "Dès la naissance, sans apprentissage et sans intervention du cerveau"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La leçon indique que le réflexe inné apparaît dès la naissance, sans apprentissage, sans intervention du cerveau."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : il se met en place sans apprentissage et sans intervention du cerveau."
           }
         },
         {
@@ -174,16 +170,15 @@ export const SVT_1ERE_D_L01_REFLEXES_INNES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_svt_l01_reflexes_innes_p01_q1",
-          "type": "mcq",
-          "prompt": "Un mouvement réflexe inné est :",
+          "type": "fill_words",
+          "prompt": "Un réflexe inné est une réaction musculaire brusque, automatique, inéluctable et ___.",
           "options": [
-            "Un mouvement lent et volontaire",
-            "Une réaction musculaire brusque, automatique, inéluctable et stéréotypée",
-            "Un comportement appris par l’éducation",
-            "Un mouvement décidé par le cerveau"
+            "stéréotypée",
+            "volontaire",
+            "apprise"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon définit le réflexe inné comme une réaction brusque, automatique, inéluctable et stéréotypée."
+          "correctAnswerIndex": 0,
+          "explanation": "Stéréotypée : elle se produit de manière identique chez tous les individus de la même espèce, avec le même excitant."
         },
         {
           "id": "premiere_d_svt_l01_reflexes_innes_p01_q2",
@@ -200,29 +195,26 @@ export const SVT_1ERE_D_L01_REFLEXES_INNES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l01_reflexes_innes_p01_q3",
-          "type": "mcq",
-          "prompt": "L’excitant qui déclenche un réflexe inné est appelé :",
+          "type": "fill_words",
+          "prompt": "L’excitant qui déclenche un réflexe inné est appelé stimulus ___.",
           "options": [
-            "Stimulus neutre",
-            "Stimulus conditionnel",
-            "Stimulus absolu",
-            "Stimulus appris"
+            "absolu",
+            "conditionnel",
+            "neutre"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "D’après la leçon, le stimulus du réflexe inné est un stimulus absolu."
+          "correctAnswerIndex": 0,
+          "explanation": "Le stimulus absolu déclenche le réflexe inné ; le stimulus conditionnel n’intervient que dans le réflexe acquis."
         },
         {
           "id": "premiere_d_svt_l01_reflexes_innes_p01_q4",
-          "type": "mcq",
-          "prompt": "Le réflexe inné apparaît :",
+          "type": "true_false",
+          "prompt": "Le réflexe inné apparaît dès la naissance, sans apprentissage.",
           "options": [
-            "Après un long apprentissage",
-            "Seulement chez l’adulte",
-            "Grâce au cerveau",
-            "Dès la naissance, sans apprentissage et sans intervention du cerveau"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La leçon indique que le réflexe inné apparaît dès la naissance, sans apprentissage, sans intervention du cerveau."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : il se met en place sans apprentissage et sans intervention du cerveau."
         },
         {
           "id": "premiere_d_svt_l01_reflexes_innes_p01_q5",
@@ -292,16 +284,15 @@ export const SVT_1ERE_D_L01_REFLEXES_INNES: CurriculumChapter = {
           "paragraphText": "• Grenouille spinale : grenouille dont l’encéphale a été détruit mais la moelle épinière laissée intacte.\nElle est suspendue par la mâchoire inférieure à une potence.",
           "exercise": {
             "id": "premiere_d_svt_l01_reflexes_innes_p02_q1",
-            "type": "mcq",
-            "prompt": "Une grenouille spinale est une grenouille :",
+            "type": "fill_words",
+            "prompt": "Une grenouille spinale est une grenouille dont l’___ est détruit, mais dont la moelle épinière est intacte.",
             "options": [
-              "Sans moelle épinière",
-              "Dont l’encéphale est détruit mais la moelle épinière intacte",
-              "Entièrement anesthésiée",
-              "Sans pattes postérieures"
+              "encéphale",
+              "estomac",
+              "œil"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon définit la grenouille spinale par la destruction de l’encéphale et la conservation de la moelle épinière."
+            "correctAnswerIndex": 0,
+            "explanation": "Sans encéphale, la grenouille ne fait plus de mouvements volontaires : seuls les réflexes commandés par la moelle épinière subsistent."
           }
         },
         {
@@ -313,16 +304,15 @@ export const SVT_1ERE_D_L01_REFLEXES_INNES: CurriculumChapter = {
           "paragraphText": "On trempe l’extrémité du pied gauche dans une solution acidulée de concentration croissante.\nOn observe les réactions de l’animal à chaque concentration.",
           "exercise": {
             "id": "premiere_d_svt_l01_reflexes_innes_p02_q2",
-            "type": "mcq",
-            "prompt": "Dans l’expérience, on fait varier :",
+            "type": "fill_words",
+            "prompt": "Dans l’expérience de la grenouille spinale, on fait varier la ___ de la solution acidulée, de façon croissante.",
             "options": [
-              "La température de la solution",
-              "La concentration de la solution acidulée, de façon croissante",
-              "La patte utilisée à chaque essai",
-              "La durée de suspension"
+              "concentration",
+              "couleur",
+              "température"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le protocole utilise une solution acidulée de concentration croissante."
+            "correctAnswerIndex": 0,
+            "explanation": "On augmente peu à peu la concentration de l’acide pour voir à partir de quand la patte se retire."
           }
         },
         {
@@ -334,16 +324,14 @@ export const SVT_1ERE_D_L01_REFLEXES_INNES: CurriculumChapter = {
           "paragraphText": "Pour une solution acidulée peu concentrée, la grenouille ne retire pas sa patte.\nPour des solutions de plus en plus concentrées, elle retire son pied gauche puis fléchit sa patte postérieure gauche.",
           "exercise": {
             "id": "premiere_d_svt_l01_reflexes_innes_p02_q3",
-            "type": "mcq",
-            "prompt": "Avec une solution peu concentrée, la grenouille :",
+            "type": "true_false",
+            "prompt": "Avec une solution acidulée très peu concentrée, la grenouille spinale retire vivement sa patte.",
             "options": [
-              "Fléchit violemment les deux pattes",
-              "Ne retire pas sa patte",
-              "Saute hors de la potence",
-              "Retire la patte droite"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La leçon indique qu’à faible concentration, la grenouille ne retire pas sa patte."
+            "explanation": "Faux : avec une solution peu concentrée, l’excitation est insuffisante et la grenouille ne retire pas sa patte."
           }
         },
         {
@@ -424,42 +412,38 @@ export const SVT_1ERE_D_L01_REFLEXES_INNES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_svt_l01_reflexes_innes_p02_q1",
-          "type": "mcq",
-          "prompt": "Une grenouille spinale est une grenouille :",
+          "type": "fill_words",
+          "prompt": "Une grenouille spinale est une grenouille dont l’___ est détruit, mais dont la moelle épinière est intacte.",
           "options": [
-            "Sans moelle épinière",
-            "Dont l’encéphale est détruit mais la moelle épinière intacte",
-            "Entièrement anesthésiée",
-            "Sans pattes postérieures"
+            "encéphale",
+            "estomac",
+            "œil"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon définit la grenouille spinale par la destruction de l’encéphale et la conservation de la moelle épinière."
+          "correctAnswerIndex": 0,
+          "explanation": "Sans encéphale, la grenouille ne fait plus de mouvements volontaires : seuls les réflexes commandés par la moelle épinière subsistent."
         },
         {
           "id": "premiere_d_svt_l01_reflexes_innes_p02_q2",
-          "type": "mcq",
-          "prompt": "Dans l’expérience, on fait varier :",
+          "type": "fill_words",
+          "prompt": "Dans l’expérience de la grenouille spinale, on fait varier la ___ de la solution acidulée, de façon croissante.",
           "options": [
-            "La température de la solution",
-            "La concentration de la solution acidulée, de façon croissante",
-            "La patte utilisée à chaque essai",
-            "La durée de suspension"
+            "concentration",
+            "couleur",
+            "température"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le protocole utilise une solution acidulée de concentration croissante."
+          "correctAnswerIndex": 0,
+          "explanation": "On augmente peu à peu la concentration de l’acide pour voir à partir de quand la patte se retire."
         },
         {
           "id": "premiere_d_svt_l01_reflexes_innes_p02_q3",
-          "type": "mcq",
-          "prompt": "Avec une solution peu concentrée, la grenouille :",
+          "type": "true_false",
+          "prompt": "Avec une solution acidulée très peu concentrée, la grenouille spinale retire vivement sa patte.",
           "options": [
-            "Fléchit violemment les deux pattes",
-            "Ne retire pas sa patte",
-            "Saute hors de la potence",
-            "Retire la patte droite"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La leçon indique qu’à faible concentration, la grenouille ne retire pas sa patte."
+          "explanation": "Faux : avec une solution peu concentrée, l’excitation est insuffisante et la grenouille ne retire pas sa patte."
         },
         {
           "id": "premiere_d_svt_l01_reflexes_innes_p02_q4",
@@ -563,16 +547,14 @@ export const SVT_1ERE_D_L01_REFLEXES_INNES: CurriculumChapter = {
           "paragraphText": "Quinze minutes après, la grenouille retire sa patte lorsqu’elle est excitée.\nLa peau redevient sensible car l’effet de l’éther disparaît.",
           "exercise": {
             "id": "premiere_d_svt_l01_reflexes_innes_p03_q2",
-            "type": "mcq",
-            "prompt": "Le retrait réapparaît après un quart d’heure parce que :",
+            "type": "true_false",
+            "prompt": "Après application d’éther sur la patte, le retrait réapparaît au bout d’un quart d’heure, quand la peau redevient sensible.",
             "options": [
-              "Le nerf repousse",
-              "La moelle se régénère",
-              "L’effet de l’éther disparaît et la peau redevient sensible",
-              "Le muscle se répare"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La leçon explique le retour du retrait par la disparition de l’effet de l’éther."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l’éther avait rendu insensibles les terminaisons nerveuses de la peau, c’est-à-dire le récepteur."
           }
         },
         {
@@ -584,16 +566,15 @@ export const SVT_1ERE_D_L01_REFLEXES_INNES: CurriculumChapter = {
           "paragraphText": "On sectionne le nerf sciatique droit puis on trempe l’extrémité de la patte dans l’acide acétique.\nLa grenouille ne retire pas sa patte, et ceci de façon définitive : la section empêche la transmission du message nerveux.",
           "exercise": {
             "id": "premiere_d_svt_l01_reflexes_innes_p03_q3",
-            "type": "mcq",
-            "prompt": "La section du nerf sciatique empêche le retrait parce que le nerf est :",
+            "type": "fill_words",
+            "prompt": "La section du nerf sciatique empêche le retrait de la patte, car ce nerf est un ___ du message nerveux.",
             "options": [
-              "Un récepteur",
-              "Un effecteur",
-              "Un centre nerveux",
-              "Un conducteur du message nerveux"
+              "conducteur",
+              "récepteur",
+              "effecteur"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La leçon conclut que le nerf sciatique est un conducteur : sa section bloque la transmission."
+            "correctAnswerIndex": 0,
+            "explanation": "Le nerf sciatique conduit le message nerveux entre la patte et la moelle épinière ; coupé, il ne transmet plus rien."
           }
         },
         {
@@ -626,16 +607,15 @@ export const SVT_1ERE_D_L01_REFLEXES_INNES: CurriculumChapter = {
           "paragraphText": "Le retrait de la patte signifie que le message nerveux est arrivé aux muscles qui se contractent.\nLe muscle est donc un effecteur, et les récepteurs cités sont la peau, l’œil, l’oreille, le nez et la langue.",
           "exercise": {
             "id": "premiere_d_svt_l01_reflexes_innes_p03_q5",
-            "type": "mcq",
-            "prompt": "Dans le réflexe inné, l’effecteur est :",
+            "type": "fill_words",
+            "prompt": "Dans le réflexe inné, l’effecteur est le ___, qui se contracte.",
             "options": [
-              "La peau",
-              "Le nerf sensitif",
-              "La moelle épinière",
-              "Le muscle, qui se contracte"
+              "muscle",
+              "nerf sensitif",
+              "récepteur cutané"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le muscle se contracte quand le message arrive : c’est l’effecteur du réflexe."
+            "correctAnswerIndex": 0,
+            "explanation": "Le muscle reçoit le message moteur et répond en se contractant."
           }
         },
         {
@@ -687,29 +667,26 @@ export const SVT_1ERE_D_L01_REFLEXES_INNES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l01_reflexes_innes_p03_q2",
-          "type": "mcq",
-          "prompt": "Le retrait réapparaît après un quart d’heure parce que :",
+          "type": "true_false",
+          "prompt": "Après application d’éther sur la patte, le retrait réapparaît au bout d’un quart d’heure, quand la peau redevient sensible.",
           "options": [
-            "Le nerf repousse",
-            "La moelle se régénère",
-            "L’effet de l’éther disparaît et la peau redevient sensible",
-            "Le muscle se répare"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La leçon explique le retour du retrait par la disparition de l’effet de l’éther."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l’éther avait rendu insensibles les terminaisons nerveuses de la peau, c’est-à-dire le récepteur."
         },
         {
           "id": "premiere_d_svt_l01_reflexes_innes_p03_q3",
-          "type": "mcq",
-          "prompt": "La section du nerf sciatique empêche le retrait parce que le nerf est :",
+          "type": "fill_words",
+          "prompt": "La section du nerf sciatique empêche le retrait de la patte, car ce nerf est un ___ du message nerveux.",
           "options": [
-            "Un récepteur",
-            "Un effecteur",
-            "Un centre nerveux",
-            "Un conducteur du message nerveux"
+            "conducteur",
+            "récepteur",
+            "effecteur"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La leçon conclut que le nerf sciatique est un conducteur : sa section bloque la transmission."
+          "correctAnswerIndex": 0,
+          "explanation": "Le nerf sciatique conduit le message nerveux entre la patte et la moelle épinière ; coupé, il ne transmet plus rien."
         },
         {
           "id": "premiere_d_svt_l01_reflexes_innes_p03_q4",
@@ -726,16 +703,15 @@ export const SVT_1ERE_D_L01_REFLEXES_INNES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l01_reflexes_innes_p03_q5",
-          "type": "mcq",
-          "prompt": "Dans le réflexe inné, l’effecteur est :",
+          "type": "fill_words",
+          "prompt": "Dans le réflexe inné, l’effecteur est le ___, qui se contracte.",
           "options": [
-            "La peau",
-            "Le nerf sensitif",
-            "La moelle épinière",
-            "Le muscle, qui se contracte"
+            "muscle",
+            "nerf sensitif",
+            "récepteur cutané"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le muscle se contracte quand le message arrive : c’est l’effecteur du réflexe."
+          "correctAnswerIndex": 0,
+          "explanation": "Le muscle reçoit le message moteur et répond en se contractant."
         },
         {
           "id": "premiere_d_svt_l01_reflexes_innes_p03_relier",
@@ -792,16 +768,15 @@ export const SVT_1ERE_D_L01_REFLEXES_INNES: CurriculumChapter = {
           "paragraphText": "• Influx nerveux : message nerveux, signal électrique parcourant les neurones ou cellules nerveuses à la suite d’une excitation.\nIl naît au niveau des terminaisons nerveuses des organes sensoriels quand la stimulation est efficace.",
           "exercise": {
             "id": "premiere_d_svt_l01_reflexes_innes_p04_q1",
-            "type": "mcq",
-            "prompt": "L’influx nerveux naît :",
+            "type": "fill_words",
+            "prompt": "L’influx nerveux naît au niveau du ___, à la suite d’une excitation efficace.",
             "options": [
-              "Dans le muscle",
-              "Au niveau des terminaisons nerveuses du récepteur, à la suite d’une excitation efficace",
-              "Dans le nerf moteur",
-              "Après la contraction"
+              "récepteur",
+              "muscle",
+              "nerf moteur"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon situe la naissance de l’influx au niveau des terminaisons nerveuses des organes sensoriels."
+            "correctAnswerIndex": 0,
+            "explanation": "Ce sont les terminaisons nerveuses du récepteur (la peau) qui transforment l’excitation en influx nerveux."
           }
         },
         {
@@ -813,16 +788,14 @@ export const SVT_1ERE_D_L01_REFLEXES_INNES: CurriculumChapter = {
           "paragraphText": "Le nerf sensitif transmet le message nerveux du récepteur au centre nerveux.\nIl conduit donc l’influx sensitif vers la moelle épinière.",
           "exercise": {
             "id": "premiere_d_svt_l01_reflexes_innes_p04_q2",
-            "type": "mcq",
-            "prompt": "Le nerf sensitif transmet le message :",
+            "type": "true_false",
+            "prompt": "Le nerf sensitif transmet le message du centre nerveux vers le muscle.",
             "options": [
-              "Du centre nerveux à l’effecteur",
-              "Du muscle au récepteur",
-              "Du récepteur au centre nerveux",
-              "De l’effecteur au récepteur"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le nerf sensitif va du récepteur au centre nerveux, d’après la leçon."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : le nerf sensitif va du récepteur au centre nerveux ; c’est le nerf moteur qui va du centre nerveux au muscle."
           }
         },
         {
@@ -855,16 +828,15 @@ export const SVT_1ERE_D_L01_REFLEXES_INNES: CurriculumChapter = {
           "paragraphText": "• Arc réflexe : trajet suivi par l’influx nerveux — récepteur, conducteur sensitif, centre nerveux, conducteur moteur, effecteur.\nC’est le parcours complet du message dans un mouvement réflexe inné.",
           "exercise": {
             "id": "premiere_d_svt_l01_reflexes_innes_p04_q4",
-            "type": "mcq",
-            "prompt": "L’arc réflexe est :",
+            "type": "fill_words",
+            "prompt": "Le trajet de l’influx nerveux, du récepteur jusqu’à l’effecteur, s’appelle l’arc ___.",
             "options": [
-              "Le trajet de l’influx : récepteur, conducteur sensitif, centre nerveux, conducteur moteur, effecteur",
-              "Un muscle de la patte",
-              "Une partie du cerveau",
-              "Un type de récepteur"
+              "réflexe",
+              "électrique",
+              "musculaire"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La leçon définit l’arc réflexe comme le trajet complet de l’influx, du récepteur à l’effecteur."
+            "explanation": "L’arc réflexe : récepteur, nerf sensitif, centre nerveux, nerf moteur, effecteur."
           }
         },
         {
@@ -924,29 +896,26 @@ export const SVT_1ERE_D_L01_REFLEXES_INNES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_svt_l01_reflexes_innes_p04_q1",
-          "type": "mcq",
-          "prompt": "L’influx nerveux naît :",
+          "type": "fill_words",
+          "prompt": "L’influx nerveux naît au niveau du ___, à la suite d’une excitation efficace.",
           "options": [
-            "Dans le muscle",
-            "Au niveau des terminaisons nerveuses du récepteur, à la suite d’une excitation efficace",
-            "Dans le nerf moteur",
-            "Après la contraction"
+            "récepteur",
+            "muscle",
+            "nerf moteur"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon situe la naissance de l’influx au niveau des terminaisons nerveuses des organes sensoriels."
+          "correctAnswerIndex": 0,
+          "explanation": "Ce sont les terminaisons nerveuses du récepteur (la peau) qui transforment l’excitation en influx nerveux."
         },
         {
           "id": "premiere_d_svt_l01_reflexes_innes_p04_q2",
-          "type": "mcq",
-          "prompt": "Le nerf sensitif transmet le message :",
+          "type": "true_false",
+          "prompt": "Le nerf sensitif transmet le message du centre nerveux vers le muscle.",
           "options": [
-            "Du centre nerveux à l’effecteur",
-            "Du muscle au récepteur",
-            "Du récepteur au centre nerveux",
-            "De l’effecteur au récepteur"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le nerf sensitif va du récepteur au centre nerveux, d’après la leçon."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : le nerf sensitif va du récepteur au centre nerveux ; c’est le nerf moteur qui va du centre nerveux au muscle."
         },
         {
           "id": "premiere_d_svt_l01_reflexes_innes_p04_q3",
@@ -963,16 +932,15 @@ export const SVT_1ERE_D_L01_REFLEXES_INNES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l01_reflexes_innes_p04_q4",
-          "type": "mcq",
-          "prompt": "L’arc réflexe est :",
+          "type": "fill_words",
+          "prompt": "Le trajet de l’influx nerveux, du récepteur jusqu’à l’effecteur, s’appelle l’arc ___.",
           "options": [
-            "Le trajet de l’influx : récepteur, conducteur sensitif, centre nerveux, conducteur moteur, effecteur",
-            "Un muscle de la patte",
-            "Une partie du cerveau",
-            "Un type de récepteur"
+            "réflexe",
+            "électrique",
+            "musculaire"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La leçon définit l’arc réflexe comme le trajet complet de l’influx, du récepteur à l’effecteur."
+          "explanation": "L’arc réflexe : récepteur, nerf sensitif, centre nerveux, nerf moteur, effecteur."
         },
         {
           "id": "premiere_d_svt_l01_reflexes_innes_p04_q5",
@@ -1042,16 +1010,14 @@ export const SVT_1ERE_D_L01_REFLEXES_INNES: CurriculumChapter = {
           "paragraphText": "À l’aide d’un marteau, le médecin applique un choc sous la rotule d’un élève assis sur une table.\nLa jambe de l’élève est projetée en avant : c’est un mouvement réflexe inné.",
           "exercise": {
             "id": "premiere_d_svt_l01_reflexes_innes_p05_q1",
-            "type": "mcq",
-            "prompt": "La projection de la jambe après le choc sous la rotule est :",
+            "type": "true_false",
+            "prompt": "La projection de la jambe après un petit choc sous la rotule est un réflexe inné.",
             "options": [
-              "Un mouvement volontaire",
-              "Un réflexe inné",
-              "Un réflexe conditionnel appris",
-              "Une décision du cerveau"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La jambe est projetée en avant de façon involontaire et toujours identique après le choc : c’est un mouvement réflexe inné."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c’est le réflexe rotulien, involontaire et toujours le même après le choc."
           }
         },
         {
@@ -1063,16 +1029,15 @@ export const SVT_1ERE_D_L01_REFLEXES_INNES: CurriculumChapter = {
           "paragraphText": "Le réflexe inné se définit comme une réponse involontaire à un stimulus particulier.\nCette réponse est toujours la même à la suite du stimulus qui la déclenche.",
           "exercise": {
             "id": "premiere_d_svt_l01_reflexes_innes_p05_q2",
-            "type": "mcq",
-            "prompt": "Le réflexe inné est une réponse :",
+            "type": "fill_words",
+            "prompt": "Le réflexe inné est une réponse ___, toujours la même à la suite du stimulus qui la déclenche.",
             "options": [
-              "Volontaire et variable",
-              "Involontaire, toujours la même à la suite du stimulus qui la déclenche",
-              "Apprise par répétition",
-              "Réservée aux animaux"
+              "involontaire",
+              "volontaire",
+              "apprise"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La définition donnée est celle d’une réponse involontaire et stéréotypée."
+            "correctAnswerIndex": 0,
+            "explanation": "Le réflexe inné ne dépend pas de la volonté et ne s’apprend pas."
           }
         },
         {
@@ -1105,16 +1070,15 @@ export const SVT_1ERE_D_L01_REFLEXES_INNES: CurriculumChapter = {
           "paragraphText": "Les organes du réflexe inné sont les récepteurs, les conducteurs sensitif et moteur, le centre nerveux et les effecteurs.\nOn les retrouve dans le retrait de la main, le retrait de la patte et le réflexe rotulien.",
           "exercise": {
             "id": "premiere_d_svt_l01_reflexes_innes_p05_q4",
-            "type": "mcq",
-            "prompt": "Quel ensemble correspond aux organes d’un réflexe inné ?",
+            "type": "fill_words",
+            "prompt": "Les organes d’un réflexe inné sont : le récepteur, le nerf sensitif, la ___, le nerf moteur et le muscle.",
             "options": [
-              "Récepteur, nerf sensitif, moelle épinière, nerf moteur, muscle",
-              "Cerveau, œil, langue, sang, os",
-              "Peau seule et muscle seul",
-              "Nerf moteur, cerveau, cœur, muscle"
+              "moelle épinière",
+              "rétine",
+              "langue"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La leçon liste récepteurs, conducteurs, moelle épinière comme centre et muscles comme effecteurs."
+            "explanation": "La moelle épinière est le centre nerveux du réflexe inné : elle transforme le message sensitif en message moteur."
           }
         },
         {
@@ -1174,29 +1138,26 @@ export const SVT_1ERE_D_L01_REFLEXES_INNES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_svt_l01_reflexes_innes_p05_q1",
-          "type": "mcq",
-          "prompt": "La projection de la jambe après le choc sous la rotule est :",
+          "type": "true_false",
+          "prompt": "La projection de la jambe après un petit choc sous la rotule est un réflexe inné.",
           "options": [
-            "Un mouvement volontaire",
-            "Un réflexe inné",
-            "Un réflexe conditionnel appris",
-            "Une décision du cerveau"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La jambe est projetée en avant de façon involontaire et toujours identique après le choc : c’est un mouvement réflexe inné."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c’est le réflexe rotulien, involontaire et toujours le même après le choc."
         },
         {
           "id": "premiere_d_svt_l01_reflexes_innes_p05_q2",
-          "type": "mcq",
-          "prompt": "Le réflexe inné est une réponse :",
+          "type": "fill_words",
+          "prompt": "Le réflexe inné est une réponse ___, toujours la même à la suite du stimulus qui la déclenche.",
           "options": [
-            "Volontaire et variable",
-            "Involontaire, toujours la même à la suite du stimulus qui la déclenche",
-            "Apprise par répétition",
-            "Réservée aux animaux"
+            "involontaire",
+            "volontaire",
+            "apprise"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La définition donnée est celle d’une réponse involontaire et stéréotypée."
+          "correctAnswerIndex": 0,
+          "explanation": "Le réflexe inné ne dépend pas de la volonté et ne s’apprend pas."
         },
         {
           "id": "premiere_d_svt_l01_reflexes_innes_p05_q3",
@@ -1213,16 +1174,15 @@ export const SVT_1ERE_D_L01_REFLEXES_INNES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l01_reflexes_innes_p05_q4",
-          "type": "mcq",
-          "prompt": "Quel ensemble correspond aux organes d’un réflexe inné ?",
+          "type": "fill_words",
+          "prompt": "Les organes d’un réflexe inné sont : le récepteur, le nerf sensitif, la ___, le nerf moteur et le muscle.",
           "options": [
-            "Récepteur, nerf sensitif, moelle épinière, nerf moteur, muscle",
-            "Cerveau, œil, langue, sang, os",
-            "Peau seule et muscle seul",
-            "Nerf moteur, cerveau, cœur, muscle"
+            "moelle épinière",
+            "rétine",
+            "langue"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La leçon liste récepteurs, conducteurs, moelle épinière comme centre et muscles comme effecteurs."
+          "explanation": "La moelle épinière est le centre nerveux du réflexe inné : elle transforme le message sensitif en message moteur."
         },
         {
           "id": "premiere_d_svt_l01_reflexes_innes_p05_q5",

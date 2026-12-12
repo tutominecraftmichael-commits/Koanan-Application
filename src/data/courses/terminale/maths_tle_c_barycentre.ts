@@ -74,16 +74,11 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
           "paragraphText": "• Le barycentre existe si et seulement si la somme des coefficients est différente de $0$.\n• Si $\\sum \\alpha_i = 0$, il n'y a pas de barycentre : la somme pondérée $\\sum \\alpha_i \\overrightarrow{MA_i}$ ne dépend alors pas de $M$ et ne peut pas s'annuler en un point unique.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l02_barycentre_p01_q2",
-            "type": "mcq",
-            "prompt": "Les points pondérés $(A ; -1)$, $(B ; 1)$, $(C ; 1)$ et $(D ; 4)$ ont-ils un barycentre ?",
-            "options": [
-              "Non, car la somme des coefficients est nulle",
-              "Oui, car la somme des coefficients vaut $5 \\neq 0$",
-              "Non, car il y a quatre points",
-              "Oui, car tous les coefficients sont non nuls"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "La somme des coefficients vaut $-1 + 1 + 1 + 4 = 5 \\neq 0$ : le barycentre existe et il est unique."
+            "type": "true_false",
+            "prompt": "Les points pondérés $(A ; -1)$, $(B ; 1)$, $(C ; 1)$ et $(D ; 4)$ ont un barycentre, car la somme des coefficients vaut $5 \\neq 0$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $-1 + 1 + 1 + 4 = 5 \\neq 0$, condition d'existence du barycentre."
           }
         },
         {
@@ -95,16 +90,11 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
           "paragraphText": "• Pour tout point $M$ : $\\sum \\alpha_i \\overrightarrow{MA_i} = (\\sum \\alpha_i) \\overrightarrow{MG}$.\n• Cette relation sert à tout : elle permet de calculer $\\overrightarrow{MG}$ en fonction des $\\overrightarrow{MA_i}$, ou de placer $G$ en choisissant $M$ parmi les points $A_i$.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l02_barycentre_p01_q3",
-            "type": "mcq",
-            "prompt": "Soit $G$ le barycentre de $(A ; 2)$ et $(B ; 3)$. Que vaut $2\\overrightarrow{MA} + 3\\overrightarrow{MB}$ pour un point $M$ quelconque ?",
-            "options": [
-              "$\\overrightarrow{0}$",
-              "$5\\overrightarrow{MG}$",
-              "$\\overrightarrow{MG}$",
-              "$2\\overrightarrow{MG} + 3\\overrightarrow{MG}$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "D'après la relation fondamentale, $2\\overrightarrow{MA} + 3\\overrightarrow{MB} = (2 + 3)\\overrightarrow{MG} = 5\\overrightarrow{MG}$."
+            "type": "fill_words",
+            "prompt": "$G$ est le barycentre de $(A ; 2)$ et $(B ; 3)$. Pour tout point $M$, $2\\overrightarrow{MA} + 3\\overrightarrow{MB}$ = ___.",
+            "options": ["$5\\overrightarrow{MG}$","$\\overrightarrow{0}$","$\\overrightarrow{MG}$","$6\\overrightarrow{MG}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Réduction : $\\sum \\alpha_i \\overrightarrow{MA_i} = (\\sum \\alpha_i) \\overrightarrow{MG}$, ici $(2 + 3)\\overrightarrow{MG}$."
           }
         },
         {
@@ -158,16 +148,11 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
           "paragraphText": "• Pour deux points $(A ; \\alpha)$ et $(B ; \\beta)$ avec $\\alpha + \\beta \\neq 0$, le barycentre $G$ est sur la droite $(AB)$ et $\\overrightarrow{AG} = \\frac{\\beta}{\\alpha + \\beta}\\overrightarrow{AB}$.\n• Exemple : pour $(A ; 1)$ et $(B ; 3)$, $\\overrightarrow{AG} = \\frac{3}{4}\\overrightarrow{AB}$ : $G$ est aux trois quarts de $[AB]$ en partant de $A$.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l02_barycentre_p01_q6",
-            "type": "mcq",
-            "prompt": "Soit $G$ le barycentre de $(A ; 1)$ et $(B ; 3)$. Que vaut $\\overrightarrow{AG}$ ?",
-            "options": [
-              "$\\frac{1}{4}\\overrightarrow{AB}$",
-              "$\\frac{1}{3}\\overrightarrow{AB}$",
-              "$\\overrightarrow{AB}$",
-              "$\\frac{3}{4}\\overrightarrow{AB}$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Pour deux points, $\\overrightarrow{AG} = \\frac{\\beta}{\\alpha + \\beta}\\overrightarrow{AB} = \\frac{3}{1 + 3}\\overrightarrow{AB} = \\frac{3}{4}\\overrightarrow{AB}$."
+            "type": "fill_words",
+            "prompt": "Si $G$ est le barycentre de $(A ; 1)$ et $(B ; 3)$, alors $\\overrightarrow{AG}$ = ___.",
+            "options": ["$\\frac{3}{4}\\overrightarrow{AB}$","$\\frac{1}{4}\\overrightarrow{AB}$","$\\frac{1}{3}\\overrightarrow{AB}$","$\\overrightarrow{AB}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\overrightarrow{AG} = \\frac{3}{1 + 3}\\overrightarrow{AB} = \\frac{3}{4}\\overrightarrow{AB}$."
           }
         },
         {
@@ -219,29 +204,19 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_geometrie_l02_barycentre_p01_q2",
-          "type": "mcq",
-          "prompt": "Les points pondérés $(A ; -1)$, $(B ; 1)$, $(C ; 1)$ et $(D ; 4)$ ont-ils un barycentre ?",
-          "options": [
-            "Non, car la somme des coefficients est nulle",
-            "Oui, car la somme des coefficients vaut $5 \\neq 0$",
-            "Non, car il y a quatre points",
-            "Oui, car tous les coefficients sont non nuls"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "La somme des coefficients vaut $-1 + 1 + 1 + 4 = 5 \\neq 0$ : le barycentre existe et il est unique."
+          "type": "true_false",
+          "prompt": "Les points pondérés $(A ; -1)$, $(B ; 1)$, $(C ; 1)$ et $(D ; 4)$ ont un barycentre, car la somme des coefficients vaut $5 \\neq 0$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $-1 + 1 + 1 + 4 = 5 \\neq 0$, condition d'existence du barycentre."
         },
         {
           "id": "terminale_c_maths_geometrie_l02_barycentre_p01_q3",
-          "type": "mcq",
-          "prompt": "Soit $G$ le barycentre de $(A ; 2)$ et $(B ; 3)$. Que vaut $2\\overrightarrow{MA} + 3\\overrightarrow{MB}$ pour un point $M$ quelconque ?",
-          "options": [
-            "$\\overrightarrow{0}$",
-            "$5\\overrightarrow{MG}$",
-            "$\\overrightarrow{MG}$",
-            "$2\\overrightarrow{MG} + 3\\overrightarrow{MG}$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "D'après la relation fondamentale, $2\\overrightarrow{MA} + 3\\overrightarrow{MB} = (2 + 3)\\overrightarrow{MG} = 5\\overrightarrow{MG}$."
+          "type": "fill_words",
+          "prompt": "$G$ est le barycentre de $(A ; 2)$ et $(B ; 3)$. Pour tout point $M$, $2\\overrightarrow{MA} + 3\\overrightarrow{MB}$ = ___.",
+          "options": ["$5\\overrightarrow{MG}$","$\\overrightarrow{0}$","$\\overrightarrow{MG}$","$6\\overrightarrow{MG}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Réduction : $\\sum \\alpha_i \\overrightarrow{MA_i} = (\\sum \\alpha_i) \\overrightarrow{MG}$, ici $(2 + 3)\\overrightarrow{MG}$."
         },
         {
           "id": "terminale_c_maths_geometrie_l02_barycentre_p01_q4",
@@ -271,16 +246,11 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_geometrie_l02_barycentre_p01_q6",
-          "type": "mcq",
-          "prompt": "Soit $G$ le barycentre de $(A ; 1)$ et $(B ; 3)$. Que vaut $\\overrightarrow{AG}$ ?",
-          "options": [
-            "$\\frac{1}{4}\\overrightarrow{AB}$",
-            "$\\frac{1}{3}\\overrightarrow{AB}$",
-            "$\\overrightarrow{AB}$",
-            "$\\frac{3}{4}\\overrightarrow{AB}$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Pour deux points, $\\overrightarrow{AG} = \\frac{\\beta}{\\alpha + \\beta}\\overrightarrow{AB} = \\frac{3}{1 + 3}\\overrightarrow{AB} = \\frac{3}{4}\\overrightarrow{AB}$."
+          "type": "fill_words",
+          "prompt": "Si $G$ est le barycentre de $(A ; 1)$ et $(B ; 3)$, alors $\\overrightarrow{AG}$ = ___.",
+          "options": ["$\\frac{3}{4}\\overrightarrow{AB}$","$\\frac{1}{4}\\overrightarrow{AB}$","$\\frac{1}{3}\\overrightarrow{AB}$","$\\overrightarrow{AB}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\overrightarrow{AG} = \\frac{3}{1 + 3}\\overrightarrow{AB} = \\frac{3}{4}\\overrightarrow{AB}$."
         },
         {
           "id": "terminale_c_maths_geometrie_l02_barycentre_p01_relier",
@@ -411,16 +381,11 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
           "paragraphText": "• Le centre de gravité $K$ d'un triangle $ABC$ est l'isobarycentre des trois sommets : $\\overrightarrow{KA} + \\overrightarrow{KB} + \\overrightarrow{KC} = \\overrightarrow{0}$.\n• Si $P$ est le milieu de $[AB]$, alors $K$ est sur la médiane $[CP]$ et $CK = \\frac{2}{3} CP$.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l02_barycentre_p02_q4",
-            "type": "mcq",
-            "prompt": "Soit $K$ le centre de gravité du triangle $ABC$ et $P$ le milieu de $[AB]$. Que vaut $\\overrightarrow{CK}$ ?",
-            "options": [
-              "$\\frac{1}{3}\\overrightarrow{CP}$",
-              "$\\frac{2}{3}\\overrightarrow{CP}$",
-              "$\\overrightarrow{CP}$",
-              "$\\frac{3}{2}\\overrightarrow{CP}$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le centre de gravité est aux deux tiers de chaque médiane en partant du sommet : $\\overrightarrow{CK} = \\frac{2}{3}\\overrightarrow{CP}$."
+            "type": "fill_words",
+            "prompt": "$K$ est le centre de gravité du triangle $ABC$ et $P$ le milieu de $[AB]$. Alors $\\overrightarrow{CK}$ = ___.",
+            "options": ["$\\frac{2}{3}\\overrightarrow{CP}$","$\\frac{1}{3}\\overrightarrow{CP}$","$\\frac{3}{2}\\overrightarrow{CP}$","$\\overrightarrow{CP}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Le centre de gravité est situé aux deux tiers de chaque médiane en partant du sommet."
           }
         },
         {
@@ -432,16 +397,11 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
           "paragraphText": "• Piège : le milieu de $[AB]$ est l'isobarycentre de $A$ et $B$ (coefficients égaux), mais le barycentre de $(A ; 1)$ et $(B ; 3)$ n'est pas le milieu : il est plus proche de $B$.\n• Avec des coefficients différents, le barycentre se rapproche du point au plus gros coefficient.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l02_barycentre_p02_q5",
-            "type": "mcq",
-            "prompt": "Soit $G$ le barycentre de $(A ; 1)$ et $(B ; 3)$. Où se trouve $G$ sur la droite $(AB)$ ?",
-            "options": [
-              "Au milieu de $[AB]$",
-              "Plus proche de $A$ que de $B$",
-              "Plus proche de $B$ que de $A$",
-              "En dehors du segment $[AB]$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le coefficient de $B$ ($3$) est plus grand que celui de $A$ ($1$) : $\\overrightarrow{AG} = \\frac{3}{4}\\overrightarrow{AB}$, donc $G$ est aux trois quarts de $[AB]$, plus proche de $B$."
+            "type": "true_false",
+            "prompt": "Le barycentre $G$ de $(A ; 1)$ et $(B ; 3)$ est plus proche de $A$ que de $B$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : $G$ est plus proche du point de plus grand coefficient, ici $B$ ($\\overrightarrow{AG} = \\frac{3}{4}\\overrightarrow{AB}$)."
           }
         },
         {
@@ -453,16 +413,11 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
           "paragraphText": "• Dans l'espace, l'isobarycentre de quatre points $A$, $B$, $C$, $D$ est le point $G$ tel que $\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} + \\overrightarrow{GD} = \\overrightarrow{0}$.\n• Dans le repère $(A ; \\overrightarrow{AB}, \\overrightarrow{AC}, \\overrightarrow{AD})$, ses coordonnées sont $(\\frac{1}{4} ; \\frac{1}{4} ; \\frac{1}{4})$.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l02_barycentre_p02_q6",
-            "type": "mcq",
-            "prompt": "Soit $G$ l'isobarycentre du tétraèdre $ABCD$. Que vaut $\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} + \\overrightarrow{GD}$ ?",
-            "options": [
-              "$\\overrightarrow{AG}$",
-              "$4\\overrightarrow{AG}$",
-              "$\\overrightarrow{0}$",
-              "$\\overrightarrow{AB} + \\overrightarrow{AC} + \\overrightarrow{AD}$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Par définition de l'isobarycentre (coefficients tous égaux à $1$), la somme des vecteurs $\\overrightarrow{GA}$, $\\overrightarrow{GB}$, $\\overrightarrow{GC}$ et $\\overrightarrow{GD}$ est nulle."
+            "type": "fill_words",
+            "prompt": "Si $G$ est l'isobarycentre du tétraèdre $ABCD$, alors $\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} + \\overrightarrow{GD}$ = ___.",
+            "options": ["$\\overrightarrow{0}$","$4\\overrightarrow{AG}$","$\\overrightarrow{AG}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "C'est la définition du barycentre, avec des coefficients tous égaux à $1$."
           }
         },
         {
@@ -540,42 +495,27 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_geometrie_l02_barycentre_p02_q4",
-          "type": "mcq",
-          "prompt": "Soit $K$ le centre de gravité du triangle $ABC$ et $P$ le milieu de $[AB]$. Que vaut $\\overrightarrow{CK}$ ?",
-          "options": [
-            "$\\frac{1}{3}\\overrightarrow{CP}$",
-            "$\\frac{2}{3}\\overrightarrow{CP}$",
-            "$\\overrightarrow{CP}$",
-            "$\\frac{3}{2}\\overrightarrow{CP}$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le centre de gravité est aux deux tiers de chaque médiane en partant du sommet : $\\overrightarrow{CK} = \\frac{2}{3}\\overrightarrow{CP}$."
+          "type": "fill_words",
+          "prompt": "$K$ est le centre de gravité du triangle $ABC$ et $P$ le milieu de $[AB]$. Alors $\\overrightarrow{CK}$ = ___.",
+          "options": ["$\\frac{2}{3}\\overrightarrow{CP}$","$\\frac{1}{3}\\overrightarrow{CP}$","$\\frac{3}{2}\\overrightarrow{CP}$","$\\overrightarrow{CP}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Le centre de gravité est situé aux deux tiers de chaque médiane en partant du sommet."
         },
         {
           "id": "terminale_c_maths_geometrie_l02_barycentre_p02_q5",
-          "type": "mcq",
-          "prompt": "Soit $G$ le barycentre de $(A ; 1)$ et $(B ; 3)$. Où se trouve $G$ sur la droite $(AB)$ ?",
-          "options": [
-            "Au milieu de $[AB]$",
-            "Plus proche de $A$ que de $B$",
-            "Plus proche de $B$ que de $A$",
-            "En dehors du segment $[AB]$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le coefficient de $B$ ($3$) est plus grand que celui de $A$ ($1$) : $\\overrightarrow{AG} = \\frac{3}{4}\\overrightarrow{AB}$, donc $G$ est aux trois quarts de $[AB]$, plus proche de $B$."
+          "type": "true_false",
+          "prompt": "Le barycentre $G$ de $(A ; 1)$ et $(B ; 3)$ est plus proche de $A$ que de $B$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : $G$ est plus proche du point de plus grand coefficient, ici $B$ ($\\overrightarrow{AG} = \\frac{3}{4}\\overrightarrow{AB}$)."
         },
         {
           "id": "terminale_c_maths_geometrie_l02_barycentre_p02_q6",
-          "type": "mcq",
-          "prompt": "Soit $G$ l'isobarycentre du tétraèdre $ABCD$. Que vaut $\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} + \\overrightarrow{GD}$ ?",
-          "options": [
-            "$\\overrightarrow{AG}$",
-            "$4\\overrightarrow{AG}$",
-            "$\\overrightarrow{0}$",
-            "$\\overrightarrow{AB} + \\overrightarrow{AC} + \\overrightarrow{AD}$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Par définition de l'isobarycentre (coefficients tous égaux à $1$), la somme des vecteurs $\\overrightarrow{GA}$, $\\overrightarrow{GB}$, $\\overrightarrow{GC}$ et $\\overrightarrow{GD}$ est nulle."
+          "type": "fill_words",
+          "prompt": "Si $G$ est l'isobarycentre du tétraèdre $ABCD$, alors $\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} + \\overrightarrow{GD}$ = ___.",
+          "options": ["$\\overrightarrow{0}$","$4\\overrightarrow{AG}$","$\\overrightarrow{AG}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "C'est la définition du barycentre, avec des coefficients tous égaux à $1$."
         },
         {
           "id": "terminale_c_maths_geometrie_l02_barycentre_p02_relier",
@@ -643,16 +583,11 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
           "paragraphText": "• Dans un repère $(O ; \\vec{i}, \\vec{j})$, si $G = \\text{bar}\\{(A ; \\alpha), (B ; \\beta)\\}$ alors $x_G = \\frac{\\alpha x_A + \\beta x_B}{\\alpha + \\beta}$ et $y_G = \\frac{\\alpha y_A + \\beta y_B}{\\alpha + \\beta}$.\n• Chaque coordonnée de $G$ est la moyenne pondérée des coordonnées des points.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l02_barycentre_p03_q1",
-            "type": "mcq",
-            "prompt": "Dans un repère, $A(1 ; 2)$ et $B(4 ; 6)$. Que vaut l'abscisse de $G = \\text{bar}\\{(A ; 2), (B ; 3)\\}$ ?",
-            "options": [
-              "$\\frac{14}{5}$",
-              "$\\frac{5}{2}$",
-              "$3$",
-              "$\\frac{11}{5}$"
-            ],
+            "type": "fill_words",
+            "prompt": "Avec $A(1 ; 2)$ et $B(4 ; 6)$, l'abscisse de $G = \\text{bar}\\{(A ; 2), (B ; 3)\\}$ est ___.",
+            "options": ["$\\frac{14}{5}$","$\\frac{5}{2}$","$3$","$\\frac{11}{5}$"],
             "correctAnswerIndex": 0,
-            "explanation": "$x_G = \\frac{2 \\times 1 + 3 \\times 4}{2 + 3} = \\frac{14}{5}$."
+            "explanation": "$x_G = \\frac{2 \\times 1 + 3 \\times 4}{5} = \\frac{14}{5}$."
           }
         },
         {
@@ -727,16 +662,11 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
           "paragraphText": "• Piège : les coordonnées du barycentre sont des moyennes pondérées, pas des sommes pondérées : il faut diviser par la somme des coefficients.\n• Oublier cette division donne un point faux : $2x_A + 3x_B$ n'est pas l'abscisse de $G$.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l02_barycentre_p03_q5",
-            "type": "mcq",
-            "prompt": "Soit $G = \\text{bar}\\{(A ; 1), (B ; 1)\\}$ avec $A(2 ; 0)$ et $B(6 ; 4)$. Quelles sont les coordonnées de $G$ ?",
-            "options": [
-              "$(8 ; 4)$",
-              "$(4 ; 2)$",
-              "$(3 ; 2)$",
-              "$(2 ; 1)$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "C'est l'isobarycentre, donc le milieu de $[AB]$ : $G(\\frac{2 + 6}{2} ; \\frac{0 + 4}{2}) = (4 ; 2)$. Sans diviser par $2$, on obtiendrait le point faux $(8 ; 4)$."
+            "type": "fill_words",
+            "prompt": "Avec $A(2 ; 0)$ et $B(6 ; 4)$, le point $G = \\text{bar}\\{(A ; 1), (B ; 1)\\}$ a pour coordonnées ___.",
+            "options": ["$(4 ; 2)$","$(8 ; 4)$","$(3 ; 2)$","$(2 ; 1)$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Coefficients égaux : $G$ est le milieu de $[AB]$, soit $(\\frac{2 + 6}{2} ; \\frac{0 + 4}{2})$."
           }
         },
         {
@@ -748,16 +678,11 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
           "paragraphText": "• Le barycentre partiel sert aussi à prouver des alignements : si $K$ est le barycentre partiel de deux points d'un système, alors $K$, le barycentre total $G$ et le barycentre partiel des autres points sont alignés.\n• C'est la méthode utilisée dans les exercices d'alignement de la leçon (milieux et barycentres partiels).",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l02_barycentre_p03_q6",
-            "type": "mcq",
-            "prompt": "Soit $G = \\text{bar}\\{(A ; 2), (B ; 3), (C ; 1)\\}$ et $G_{AB} = \\text{bar}\\{(A ; 2), (B ; 3)\\}$. Que peut-on dire des points $C$, $G$ et $G_{AB}$ ?",
-            "options": [
-              "Ils forment un triangle",
-              "Ils sont alignés",
-              "Ils sont confondus",
-              "Ils forment un angle droit en $G$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Par le barycentre partiel, $G = \\text{bar}\\{(G_{AB} ; 5), (C ; 1)\\}$ : $G$ est sur la droite $(CG_{AB})$, donc $C$, $G$ et $G_{AB}$ sont alignés."
+            "type": "true_false",
+            "prompt": "Si $G = \\text{bar}\\{(A ; 2), (B ; 3), (C ; 1)\\}$ et $G_{AB} = \\text{bar}\\{(A ; 2), (B ; 3)\\}$, alors $C$, $G$ et $G_{AB}$ sont alignés.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : par le barycentre partiel, $G = \\text{bar}\\{(G_{AB} ; 5), (C ; 1)\\}$, donc $G \\in (G_{AB}C)$."
           }
         },
         {
@@ -796,16 +721,11 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_geometrie_l02_barycentre_p03_q1",
-          "type": "mcq",
-          "prompt": "Dans un repère, $A(1 ; 2)$ et $B(4 ; 6)$. Que vaut l'abscisse de $G = \\text{bar}\\{(A ; 2), (B ; 3)\\}$ ?",
-          "options": [
-            "$\\frac{14}{5}$",
-            "$\\frac{5}{2}$",
-            "$3$",
-            "$\\frac{11}{5}$"
-          ],
+          "type": "fill_words",
+          "prompt": "Avec $A(1 ; 2)$ et $B(4 ; 6)$, l'abscisse de $G = \\text{bar}\\{(A ; 2), (B ; 3)\\}$ est ___.",
+          "options": ["$\\frac{14}{5}$","$\\frac{5}{2}$","$3$","$\\frac{11}{5}$"],
           "correctAnswerIndex": 0,
-          "explanation": "$x_G = \\frac{2 \\times 1 + 3 \\times 4}{2 + 3} = \\frac{14}{5}$."
+          "explanation": "$x_G = \\frac{2 \\times 1 + 3 \\times 4}{5} = \\frac{14}{5}$."
         },
         {
           "id": "terminale_c_maths_geometrie_l02_barycentre_p03_q2",
@@ -848,29 +768,19 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_geometrie_l02_barycentre_p03_q5",
-          "type": "mcq",
-          "prompt": "Soit $G = \\text{bar}\\{(A ; 1), (B ; 1)\\}$ avec $A(2 ; 0)$ et $B(6 ; 4)$. Quelles sont les coordonnées de $G$ ?",
-          "options": [
-            "$(8 ; 4)$",
-            "$(4 ; 2)$",
-            "$(3 ; 2)$",
-            "$(2 ; 1)$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "C'est l'isobarycentre, donc le milieu de $[AB]$ : $G(\\frac{2 + 6}{2} ; \\frac{0 + 4}{2}) = (4 ; 2)$. Sans diviser par $2$, on obtiendrait le point faux $(8 ; 4)$."
+          "type": "fill_words",
+          "prompt": "Avec $A(2 ; 0)$ et $B(6 ; 4)$, le point $G = \\text{bar}\\{(A ; 1), (B ; 1)\\}$ a pour coordonnées ___.",
+          "options": ["$(4 ; 2)$","$(8 ; 4)$","$(3 ; 2)$","$(2 ; 1)$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Coefficients égaux : $G$ est le milieu de $[AB]$, soit $(\\frac{2 + 6}{2} ; \\frac{0 + 4}{2})$."
         },
         {
           "id": "terminale_c_maths_geometrie_l02_barycentre_p03_q6",
-          "type": "mcq",
-          "prompt": "Soit $G = \\text{bar}\\{(A ; 2), (B ; 3), (C ; 1)\\}$ et $G_{AB} = \\text{bar}\\{(A ; 2), (B ; 3)\\}$. Que peut-on dire des points $C$, $G$ et $G_{AB}$ ?",
-          "options": [
-            "Ils forment un triangle",
-            "Ils sont alignés",
-            "Ils sont confondus",
-            "Ils forment un angle droit en $G$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Par le barycentre partiel, $G = \\text{bar}\\{(G_{AB} ; 5), (C ; 1)\\}$ : $G$ est sur la droite $(CG_{AB})$, donc $C$, $G$ et $G_{AB}$ sont alignés."
+          "type": "true_false",
+          "prompt": "Si $G = \\text{bar}\\{(A ; 2), (B ; 3), (C ; 1)\\}$ et $G_{AB} = \\text{bar}\\{(A ; 2), (B ; 3)\\}$, alors $C$, $G$ et $G_{AB}$ sont alignés.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : par le barycentre partiel, $G = \\text{bar}\\{(G_{AB} ; 5), (C ; 1)\\}$, donc $G \\in (G_{AB}C)$."
         },
         {
           "id": "terminale_c_maths_geometrie_l02_barycentre_p03_relier",
@@ -956,16 +866,11 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
           "paragraphText": "• Si $\\sum \\alpha_i \\neq 0$ et $G$ est le barycentre, alors $\\sum \\alpha_i MA_i^2 = (\\sum \\alpha_i) MG^2 + \\sum \\alpha_i GA_i^2$.\n• Le terme $\\sum \\alpha_i GA_i^2$ est une constante : tout dépend donc de $MG^2$.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l02_barycentre_p04_q2",
-            "type": "mcq",
-            "prompt": "Soit $G$ le barycentre de $(A ; 3)$, $(B ; 1)$, $(C ; -2)$. Que vaut $3MA^2 + MB^2 - 2MC^2$ en fonction de $MG$ ?",
-            "options": [
-              "$2MG^2 + 3GA^2 + GB^2 - 2GC^2$",
-              "$MG^2 + 3GA^2 + GB^2 - 2GC^2$",
-              "$2MG^2$",
-              "$3GA^2 + GB^2 - 2GC^2$"
-            ],
-            "correctAnswerIndex": 0,
-            "explanation": "La somme des coefficients vaut $2$, donc $3MA^2 + MB^2 - 2MC^2 = 2MG^2 + 3GA^2 + GB^2 - 2GC^2$."
+            "type": "true_false",
+            "prompt": "Si $G$ est le barycentre de $(A ; 3)$, $(B ; 1)$, $(C ; -2)$, alors $3MA^2 + MB^2 - 2MC^2 = MG^2 + 3GA^2 + GB^2 - 2GC^2$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : le coefficient de $MG^2$ est la somme $3 + 1 - 2 = 2$, d'où $2MG^2 + 3GA^2 + GB^2 - 2GC^2$."
           }
         },
         {
@@ -977,16 +882,11 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
           "paragraphText": "• Méthode : après réduction, on obtient $(\\sum \\alpha_i) MG^2 = k - \\sum \\alpha_i GA_i^2$.\n• Si le second membre est du signe de $\\sum \\alpha_i$ et non nul : cercle de centre $G$. S'il est nul : le point $G$ seul. Sinon : ensemble vide.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l02_barycentre_p04_q3",
-            "type": "mcq",
-            "prompt": "Après réduction, on obtient $2MG^2 = -6$. Quel est l'ensemble des points $M$ ?",
-            "options": [
-              "Le cercle de centre $G$ et de rayon $\\sqrt{3}$",
-              "Le point $G$ seul",
-              "L'ensemble vide",
-              "La droite passant par $G$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "$MG^2 = -3$ est impossible : un carré est toujours positif ou nul. L'ensemble est vide."
+            "type": "fill_words",
+            "prompt": "Après réduction, on obtient $2MG^2 = -6$. L'ensemble des points $M$ est alors ___.",
+            "options": ["l'ensemble vide","le point $G$ seul","un cercle de centre $G$","une droite"],
+            "correctAnswerIndex": 0,
+            "explanation": "Un carré ne peut pas être négatif : aucun point ne convient."
           }
         },
         {
@@ -998,16 +898,11 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
           "paragraphText": "• Si $\\sum \\alpha_i = 0$, la réduction ne donne plus de terme en $MG^2$ : l'expression devient affine en $M$.\n• L'ensemble est alors une droite dans le plan (ou un plan dans l'espace), ou l'ensemble vide.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l02_barycentre_p04_q4",
-            "type": "mcq",
-            "prompt": "On étudie $MA^2 - MB^2 = k$ dans le plan. Quelle est la nature de l'ensemble des points $M$ ?",
-            "options": [
-              "Un cercle",
-              "Une droite (ou l'ensemble vide)",
-              "Un point",
-              "Un arc de cercle"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Ici $\\sum \\alpha_i = 1 - 1 = 0$ : la réduction donne une équation affine en $M$, donc une droite (ou l'ensemble vide si l'équation est impossible)."
+            "type": "fill_words",
+            "prompt": "Dans le plan, l'ensemble des points $M$ tels que $MA^2 - MB^2 = k$ (avec $A \\neq B$) est ___.",
+            "options": ["une droite","un cercle","un point","un arc de cercle"],
+            "correctAnswerIndex": 0,
+            "explanation": "La somme des coefficients est nulle : on obtient une droite perpendiculaire à $(AB)$."
           }
         },
         {
@@ -1101,42 +996,27 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_geometrie_l02_barycentre_p04_q2",
-          "type": "mcq",
-          "prompt": "Soit $G$ le barycentre de $(A ; 3)$, $(B ; 1)$, $(C ; -2)$. Que vaut $3MA^2 + MB^2 - 2MC^2$ en fonction de $MG$ ?",
-          "options": [
-            "$2MG^2 + 3GA^2 + GB^2 - 2GC^2$",
-            "$MG^2 + 3GA^2 + GB^2 - 2GC^2$",
-            "$2MG^2$",
-            "$3GA^2 + GB^2 - 2GC^2$"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "La somme des coefficients vaut $2$, donc $3MA^2 + MB^2 - 2MC^2 = 2MG^2 + 3GA^2 + GB^2 - 2GC^2$."
+          "type": "true_false",
+          "prompt": "Si $G$ est le barycentre de $(A ; 3)$, $(B ; 1)$, $(C ; -2)$, alors $3MA^2 + MB^2 - 2MC^2 = MG^2 + 3GA^2 + GB^2 - 2GC^2$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : le coefficient de $MG^2$ est la somme $3 + 1 - 2 = 2$, d'où $2MG^2 + 3GA^2 + GB^2 - 2GC^2$."
         },
         {
           "id": "terminale_c_maths_geometrie_l02_barycentre_p04_q3",
-          "type": "mcq",
-          "prompt": "Après réduction, on obtient $2MG^2 = -6$. Quel est l'ensemble des points $M$ ?",
-          "options": [
-            "Le cercle de centre $G$ et de rayon $\\sqrt{3}$",
-            "Le point $G$ seul",
-            "L'ensemble vide",
-            "La droite passant par $G$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "$MG^2 = -3$ est impossible : un carré est toujours positif ou nul. L'ensemble est vide."
+          "type": "fill_words",
+          "prompt": "Après réduction, on obtient $2MG^2 = -6$. L'ensemble des points $M$ est alors ___.",
+          "options": ["l'ensemble vide","le point $G$ seul","un cercle de centre $G$","une droite"],
+          "correctAnswerIndex": 0,
+          "explanation": "Un carré ne peut pas être négatif : aucun point ne convient."
         },
         {
           "id": "terminale_c_maths_geometrie_l02_barycentre_p04_q4",
-          "type": "mcq",
-          "prompt": "On étudie $MA^2 - MB^2 = k$ dans le plan. Quelle est la nature de l'ensemble des points $M$ ?",
-          "options": [
-            "Un cercle",
-            "Une droite (ou l'ensemble vide)",
-            "Un point",
-            "Un arc de cercle"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Ici $\\sum \\alpha_i = 1 - 1 = 0$ : la réduction donne une équation affine en $M$, donc une droite (ou l'ensemble vide si l'équation est impossible)."
+          "type": "fill_words",
+          "prompt": "Dans le plan, l'ensemble des points $M$ tels que $MA^2 - MB^2 = k$ (avec $A \\neq B$) est ___.",
+          "options": ["une droite","un cercle","un point","un arc de cercle"],
+          "correctAnswerIndex": 0,
+          "explanation": "La somme des coefficients est nulle : on obtient une droite perpendiculaire à $(AB)$."
         },
         {
           "id": "terminale_c_maths_geometrie_l02_barycentre_p04_q5",
@@ -1230,16 +1110,11 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
           "paragraphText": "• On cherche l'ensemble des points $M$ tels que $\\frac{MA}{MB} = k$ avec $k > 0$.\n• La nature de l'ensemble dépend de $k$ : médiatrice si $k = 1$, cercle si $k \\neq 1$.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l02_barycentre_p05_q1",
-            "type": "mcq",
-            "prompt": "Soient $A$ et $B$ deux points distincts. Quel est l'ensemble des points $M$ tels que $MA = MB$ ?",
-            "options": [
-              "Le cercle de diamètre $[AB]$",
-              "La médiatrice du segment $[AB]$",
-              "Le segment $[AB]$",
-              "La droite $(AB)$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "$MA = MB$ correspond à $k = 1$ : l'ensemble est la médiatrice du segment $[AB]$."
+            "type": "fill_words",
+            "prompt": "Pour $A \\neq B$, l'ensemble des points $M$ tels que $MA = MB$ est ___ du segment $[AB]$.",
+            "options": ["la médiatrice","le milieu","la longueur"],
+            "correctAnswerIndex": 0,
+            "explanation": "Les points équidistants de $A$ et $B$ forment la médiatrice de $[AB]$."
           }
         },
         {
@@ -1272,16 +1147,11 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
           "paragraphText": "• Si $\\text{Mes}(\\overrightarrow{MA}, \\overrightarrow{MB}) = 0$, l'ensemble est la droite $(AB)$ privée du segment $[AB]$.\n• Si la mesure vaut $\\pi$, l'ensemble est le segment $[AB]$ privé de $A$ et $B$.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l02_barycentre_p05_q3",
-            "type": "mcq",
-            "prompt": "Soient $A$ et $B$ deux points distincts. Quel est l'ensemble des points $M$ tels que $\\text{Mes}(\\overrightarrow{MA}, \\overrightarrow{MB}) = \\pi$ ?",
-            "options": [
-              "La droite $(AB)$ privée de $[AB]$",
-              "Le segment $[AB]$ privé de $A$ et $B$",
-              "Le cercle de diamètre $[AB]$",
-              "La médiatrice de $[AB]$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Une mesure de $\\pi$ signifie que $M$ est entre $A$ et $B$ sur la droite $(AB)$ : c'est le segment $[AB]$ privé de $A$ et $B$."
+            "type": "true_false",
+            "prompt": "Pour $A \\neq B$, l'ensemble des points $M$ tels que $\\text{Mes}(\\overrightarrow{MA}, \\overrightarrow{MB}) = \\pi$ est le segment $[AB]$ privé de $A$ et $B$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $\\overrightarrow{MA}$ et $\\overrightarrow{MB}$ sont de sens contraires exactement quand $M$ est strictement entre $A$ et $B$."
           }
         },
         {
@@ -1293,16 +1163,11 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
           "paragraphText": "• Si $\\text{Mes}(\\overrightarrow{MA}, \\overrightarrow{MB}) = \\alpha$ avec $\\alpha \\in ]-\\pi ; 0[ \\cup ]0 ; \\pi[$, l'ensemble est un arc de cercle d'extrémités $A$ et $B$, privé de $A$ et $B$.\n• Exemple de la leçon : dans un losange, $\\text{Mes}(\\overrightarrow{MA}, \\overrightarrow{MC}) = \\frac{\\pi}{6}$ donne un arc de cercle.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l02_barycentre_p05_q4",
-            "type": "mcq",
-            "prompt": "Soient $A$ et $B$ deux points distincts. Quel est l'ensemble des points $M$ tels que $\\text{Mes}(\\overrightarrow{MA}, \\overrightarrow{MB}) = \\frac{\\pi}{6}$ ?",
-            "options": [
-              "Un cercle entier",
-              "Un arc de cercle d'extrémités $A$ et $B$, privé de $A$ et $B$",
-              "Le segment $[AB]$",
-              "La médiatrice de $[AB]$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Une mesure constante $\\alpha = \\frac{\\pi}{6}$ (différente de $0$ et de $\\pi$) donne un arc de cercle d'extrémités $A$ et $B$, privé de $A$ et $B$."
+            "type": "fill_words",
+            "prompt": "Pour $A \\neq B$, l'ensemble des points $M$ tels que $\\text{Mes}(\\overrightarrow{MA}, \\overrightarrow{MB}) = \\frac{\\pi}{6}$ est un ___ d'extrémités $A$ et $B$, privé de $A$ et $B$.",
+            "options": ["arc de cercle","segment","cercle entier","demi-plan"],
+            "correctAnswerIndex": 0,
+            "explanation": "Une mesure d'angle orienté fixée, différente de $0$ et de $\\pi$, donne un arc de cercle."
           }
         },
         {
@@ -1383,16 +1248,11 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_geometrie_l02_barycentre_p05_q1",
-          "type": "mcq",
-          "prompt": "Soient $A$ et $B$ deux points distincts. Quel est l'ensemble des points $M$ tels que $MA = MB$ ?",
-          "options": [
-            "Le cercle de diamètre $[AB]$",
-            "La médiatrice du segment $[AB]$",
-            "Le segment $[AB]$",
-            "La droite $(AB)$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "$MA = MB$ correspond à $k = 1$ : l'ensemble est la médiatrice du segment $[AB]$."
+          "type": "fill_words",
+          "prompt": "Pour $A \\neq B$, l'ensemble des points $M$ tels que $MA = MB$ est ___ du segment $[AB]$.",
+          "options": ["la médiatrice","le milieu","la longueur"],
+          "correctAnswerIndex": 0,
+          "explanation": "Les points équidistants de $A$ et $B$ forment la médiatrice de $[AB]$."
         },
         {
           "id": "terminale_c_maths_geometrie_l02_barycentre_p05_q2",
@@ -1409,29 +1269,19 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_geometrie_l02_barycentre_p05_q3",
-          "type": "mcq",
-          "prompt": "Soient $A$ et $B$ deux points distincts. Quel est l'ensemble des points $M$ tels que $\\text{Mes}(\\overrightarrow{MA}, \\overrightarrow{MB}) = \\pi$ ?",
-          "options": [
-            "La droite $(AB)$ privée de $[AB]$",
-            "Le segment $[AB]$ privé de $A$ et $B$",
-            "Le cercle de diamètre $[AB]$",
-            "La médiatrice de $[AB]$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Une mesure de $\\pi$ signifie que $M$ est entre $A$ et $B$ sur la droite $(AB)$ : c'est le segment $[AB]$ privé de $A$ et $B$."
+          "type": "true_false",
+          "prompt": "Pour $A \\neq B$, l'ensemble des points $M$ tels que $\\text{Mes}(\\overrightarrow{MA}, \\overrightarrow{MB}) = \\pi$ est le segment $[AB]$ privé de $A$ et $B$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $\\overrightarrow{MA}$ et $\\overrightarrow{MB}$ sont de sens contraires exactement quand $M$ est strictement entre $A$ et $B$."
         },
         {
           "id": "terminale_c_maths_geometrie_l02_barycentre_p05_q4",
-          "type": "mcq",
-          "prompt": "Soient $A$ et $B$ deux points distincts. Quel est l'ensemble des points $M$ tels que $\\text{Mes}(\\overrightarrow{MA}, \\overrightarrow{MB}) = \\frac{\\pi}{6}$ ?",
-          "options": [
-            "Un cercle entier",
-            "Un arc de cercle d'extrémités $A$ et $B$, privé de $A$ et $B$",
-            "Le segment $[AB]$",
-            "La médiatrice de $[AB]$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Une mesure constante $\\alpha = \\frac{\\pi}{6}$ (différente de $0$ et de $\\pi$) donne un arc de cercle d'extrémités $A$ et $B$, privé de $A$ et $B$."
+          "type": "fill_words",
+          "prompt": "Pour $A \\neq B$, l'ensemble des points $M$ tels que $\\text{Mes}(\\overrightarrow{MA}, \\overrightarrow{MB}) = \\frac{\\pi}{6}$ est un ___ d'extrémités $A$ et $B$, privé de $A$ et $B$.",
+          "options": ["arc de cercle","segment","cercle entier","demi-plan"],
+          "correctAnswerIndex": 0,
+          "explanation": "Une mesure d'angle orienté fixée, différente de $0$ et de $\\pi$, donne un arc de cercle."
         },
         {
           "id": "terminale_c_maths_geometrie_l02_barycentre_p05_q5",
@@ -1520,16 +1370,11 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
           "paragraphText": "• Centre de gravité : pour un solide homogène, c'est le point $G$ tel que le solide est en équilibre quand on le suspend en $G$.\n• Mathématiquement, $G$ est l'isobarycentre de tous les points du solide.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l02_barycentre_p06_q1",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que le centre de gravité d'un solide homogène ?",
-            "options": [
-              "Le centre de sa plus grande face",
-              "L'isobarycentre de tous les points du solide",
-              "Le milieu de sa plus longue diagonale, toujours",
-              "Le point le plus lourd du solide"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le centre de gravité d'un solide homogène est l'isobarycentre de tous ses points."
+            "type": "fill_words",
+            "prompt": "Le centre de gravité d'un solide homogène est ___ de tous les points du solide.",
+            "options": ["l'isobarycentre","le point le plus lourd","le milieu"],
+            "correctAnswerIndex": 0,
+            "explanation": "Dans un solide homogène, tous les points ont le même « poids »."
           }
         },
         {
@@ -1584,16 +1429,11 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
           "paragraphText": "• Dans la situation complexe, le point $G$ cherché se trouve sur la diagonale $[OD]$ du cube.\n• C'est la symétrie du cube qui l'impose : le centre de gravité est sur toutes les diagonales, donc à leur intersection.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l02_barycentre_p06_q4",
-            "type": "mcq",
-            "prompt": "On cherche le centre de gravité $G$ d'un cube homogène. $O$ et $D$ sont deux sommets opposés du cube, reliés par la diagonale $[OD]$. Où se trouve $G$ ?",
-            "options": [
-              "Sur une arête du cube",
-              "Sur la diagonale $[OD]$ du cube",
-              "En dehors du cube",
-              "Au milieu d'une face du cube"
-            ],
+            "type": "true_false",
+            "prompt": "Le centre de gravité d'un cube homogène se trouve sur une arête du cube.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "Par symétrie, le centre de gravité du cube est sur toutes ses diagonales : il est donc sur la diagonale $[OD]$."
+            "explanation": "Faux : il est au centre du cube, sur la diagonale qui relie deux sommets opposés."
           }
         },
         {
@@ -1605,16 +1445,11 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
           "paragraphText": "• Somme des carrés des distances : cercle (ou point, ou vide) si $\\sum \\alpha_i \\neq 0$, droite sinon.\n• Rapport de distances : médiatrice si $k = 1$, cercle de diamètre $[G_1G_2]$ sinon.\n• Mesure d'angle : droite privée du segment si $0$, segment privé de $A$ et $B$ si $\\pi$, arc de cercle sinon.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l02_barycentre_p06_q5",
-            "type": "mcq",
-            "prompt": "Quel ensemble obtient-on pour $\\frac{MA}{MB} = 1$ ?",
-            "options": [
-              "Un cercle",
-              "La médiatrice de $[AB]$",
-              "Un arc de cercle",
-              "Le segment $[AB]$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Pour $k = 1$, l'ensemble $\\frac{MA}{MB} = 1$ est la médiatrice du segment $[AB]$."
+            "type": "fill_words",
+            "prompt": "Pour $A \\neq B$, la ligne de niveau $\\frac{MA}{MB} = 1$ est ___.",
+            "options": ["la médiatrice de $[AB]$","un cercle de centre $A$","un arc de cercle","le segment $[AB]$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\frac{MA}{MB} = 1$ équivaut à $MA = MB$."
           }
         },
         {
@@ -1674,16 +1509,11 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_geometrie_l02_barycentre_p06_q1",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que le centre de gravité d'un solide homogène ?",
-          "options": [
-            "Le centre de sa plus grande face",
-            "L'isobarycentre de tous les points du solide",
-            "Le milieu de sa plus longue diagonale, toujours",
-            "Le point le plus lourd du solide"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le centre de gravité d'un solide homogène est l'isobarycentre de tous ses points."
+          "type": "fill_words",
+          "prompt": "Le centre de gravité d'un solide homogène est ___ de tous les points du solide.",
+          "options": ["l'isobarycentre","le point le plus lourd","le milieu"],
+          "correctAnswerIndex": 0,
+          "explanation": "Dans un solide homogène, tous les points ont le même « poids »."
         },
         {
           "id": "terminale_c_maths_geometrie_l02_barycentre_p06_q2",
@@ -1713,29 +1543,19 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_geometrie_l02_barycentre_p06_q4",
-          "type": "mcq",
-          "prompt": "On cherche le centre de gravité $G$ d'un cube homogène. $O$ et $D$ sont deux sommets opposés du cube, reliés par la diagonale $[OD]$. Où se trouve $G$ ?",
-          "options": [
-            "Sur une arête du cube",
-            "Sur la diagonale $[OD]$ du cube",
-            "En dehors du cube",
-            "Au milieu d'une face du cube"
-          ],
+          "type": "true_false",
+          "prompt": "Le centre de gravité d'un cube homogène se trouve sur une arête du cube.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "Par symétrie, le centre de gravité du cube est sur toutes ses diagonales : il est donc sur la diagonale $[OD]$."
+          "explanation": "Faux : il est au centre du cube, sur la diagonale qui relie deux sommets opposés."
         },
         {
           "id": "terminale_c_maths_geometrie_l02_barycentre_p06_q5",
-          "type": "mcq",
-          "prompt": "Quel ensemble obtient-on pour $\\frac{MA}{MB} = 1$ ?",
-          "options": [
-            "Un cercle",
-            "La médiatrice de $[AB]$",
-            "Un arc de cercle",
-            "Le segment $[AB]$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Pour $k = 1$, l'ensemble $\\frac{MA}{MB} = 1$ est la médiatrice du segment $[AB]$."
+          "type": "fill_words",
+          "prompt": "Pour $A \\neq B$, la ligne de niveau $\\frac{MA}{MB} = 1$ est ___.",
+          "options": ["la médiatrice de $[AB]$","un cercle de centre $A$","un arc de cercle","le segment $[AB]$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\frac{MA}{MB} = 1$ équivaut à $MA = MB$."
         },
         {
           "id": "terminale_c_maths_geometrie_l02_barycentre_p06_q6",

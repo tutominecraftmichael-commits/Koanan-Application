@@ -100,15 +100,15 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
           "paragraphText": "Le système d'administration indirecte est mis au point par Lord Frédéric Lugard.\nEn 1900, il commandait le Nigeria du Nord, où il s'entendit avec les émirs peuls ; il fut ensuite gouverneur du Nigeria de 1912 à 1919.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p01_q2",
-            "type": "mcq",
-            "prompt": "L'indirect rule est inventé par :",
+            "type": "fill_words",
+            "prompt": "L'indirect rule a été inventé par Lord Frédéric ___.",
             "options": [
-              "Le gouverneur Angoulvant",
-              "Lord Frédéric Lugard",
-              "Savorgnan de Brazza",
-              "Otto von Bismarck"
+              "Lugard",
+              "Brazza",
+              "Bismarck",
+              "Angoulvant"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon attribue l'invention du système à Lord Frédéric Lugard."
           }
         },
@@ -142,16 +142,14 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
           "paragraphText": "Exemple donné par la leçon : la Gold Coast est une colonie anglaise.\nC'est là, comme dans les autres colonies britanniques, que s'applique l'administration indirecte.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p01_q4",
-            "type": "mcq",
-            "prompt": "La Gold Coast est citée comme exemple de :",
+            "type": "true_false",
+            "prompt": "La Gold Coast est un exemple de colonie anglaise en administration indirecte.",
             "options": [
-              "Colonie française administrée directement",
-              "Colonie anglaise en administration indirecte",
-              "Colonie portugaise du Cabinda",
-              "Colonie belge du Congo"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon donne la Gold Coast comme exemple de colonie anglaise, donc soumise à l'indirect rule."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : les Anglais y gouvernaient en s'appuyant sur les autorités traditionnelles."
           }
         },
         {
@@ -184,15 +182,15 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
           "paragraphText": "Piège tiré des exercices : l'affirmation « la France a utilisé l'indirect rule comme système d'administration en Côte d'Ivoire » est fausse.\nLa France applique l'administration directe ; l'indirect rule est anglais.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p01_q6",
-            "type": "mcq",
-            "prompt": "L'indirect rule est le mode d'administration mis en place par :",
+            "type": "fill_words",
+            "prompt": "L'indirect rule est le mode d'administration mis en place par les ___.",
             "options": [
-              "Les Français",
-              "Les Portugais",
-              "Les Anglais",
-              "Les Belges"
+              "Anglais",
+              "Français",
+              "Portugais",
+              "Belges"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "L'indirect rule est le système d'administration des Anglais."
           }
         },
@@ -245,15 +243,15 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p01_q2",
-          "type": "mcq",
-          "prompt": "L'indirect rule est inventé par :",
+          "type": "fill_words",
+          "prompt": "L'indirect rule a été inventé par Lord Frédéric ___.",
           "options": [
-            "Le gouverneur Angoulvant",
-            "Lord Frédéric Lugard",
-            "Savorgnan de Brazza",
-            "Otto von Bismarck"
+            "Lugard",
+            "Brazza",
+            "Bismarck",
+            "Angoulvant"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon attribue l'invention du système à Lord Frédéric Lugard."
         },
         {
@@ -271,16 +269,14 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p01_q4",
-          "type": "mcq",
-          "prompt": "La Gold Coast est citée comme exemple de :",
+          "type": "true_false",
+          "prompt": "La Gold Coast est un exemple de colonie anglaise en administration indirecte.",
           "options": [
-            "Colonie française administrée directement",
-            "Colonie anglaise en administration indirecte",
-            "Colonie portugaise du Cabinda",
-            "Colonie belge du Congo"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon donne la Gold Coast comme exemple de colonie anglaise, donc soumise à l'indirect rule."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : les Anglais y gouvernaient en s'appuyant sur les autorités traditionnelles."
         },
         {
           "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p01_q5",
@@ -297,15 +293,15 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p01_q6",
-          "type": "mcq",
-          "prompt": "L'indirect rule est le mode d'administration mis en place par :",
+          "type": "fill_words",
+          "prompt": "L'indirect rule est le mode d'administration mis en place par les ___.",
           "options": [
-            "Les Français",
-            "Les Portugais",
-            "Les Anglais",
-            "Les Belges"
+            "Anglais",
+            "Français",
+            "Portugais",
+            "Belges"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "L'indirect rule est le système d'administration des Anglais."
         },
         {
@@ -383,16 +379,14 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
           "paragraphText": "L'administration française avait une forme pyramidale : le sommet était occupé par les Français et la base par les sujets français appelés indigènes.\nLa France gérait ses colonies depuis la métropole, avec une administration centralisée.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p02_q2",
-            "type": "mcq",
-            "prompt": "Dans la pyramide administrative française, la base est occupée par :",
+            "type": "true_false",
+            "prompt": "Dans la pyramide administrative française, la base est occupée par le Gouverneur Général.",
             "options": [
-              "Le Ministère des colonies",
-              "Le Gouverneur Général",
-              "Les sujets français appelés indigènes",
-              "Les fonctionnaires de la métropole"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La leçon place les Français au sommet et les indigènes à la base de la pyramide."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : la base est occupée par les sujets français appelés indigènes ; le Gouverneur Général est tout en haut, sous le Ministère des colonies."
           }
         },
         {
@@ -425,15 +419,15 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
           "paragraphText": "Dans l'organigramme français, le Commandant de cercle est l'homme clé du système.\nIl dirige toutes les forces militaires ; il est à la fois ingénieur, agent de police, chef militaire et inspecteur, et il commande et décide de tout.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p02_q4",
-            "type": "mcq",
-            "prompt": "Dans l'organigramme de l'administration coloniale française, l'homme clé du système est :",
+            "type": "fill_words",
+            "prompt": "Dans l'administration coloniale française, l'homme clé du système est le commandant de ___.",
             "options": [
-              "Le Chef de village",
-              "Le Chef de canton",
-              "Le Commandant de cercle",
-              "Le Chef de subdivision"
+              "cercle",
+              "canton",
+              "village",
+              "bord"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon désigne ainsi le Commandant de cercle, au-dessus du Chef de subdivision qui dépend de lui."
           }
         },
@@ -467,15 +461,15 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
           "paragraphText": "Exemple de structure : les colonies françaises se composent de colonies, de cercles, de subdivisions et de cantons.\nChaque niveau dépend du niveau supérieur, du Ministère des colonies jusqu'au Chef de village.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p02_q6",
-            "type": "mcq",
-            "prompt": "La structure administrative des colonies françaises se compose de :",
+            "type": "fill_words",
+            "prompt": "Les colonies françaises sont divisées en cercles, subdivisions et ___.",
             "options": [
-              "Provinces, districts et émirats",
-              "Colonies, cercles, subdivisions et cantons",
-              "Uniquement de comptoirs",
-              "Royaumes et chefferies indépendantes"
+              "cantons",
+              "émirats",
+              "provinces",
+              "comtés"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Ce sont les quatre échelons nommés par la leçon."
           }
         },
@@ -528,16 +522,14 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p02_q2",
-          "type": "mcq",
-          "prompt": "Dans la pyramide administrative française, la base est occupée par :",
+          "type": "true_false",
+          "prompt": "Dans la pyramide administrative française, la base est occupée par le Gouverneur Général.",
           "options": [
-            "Le Ministère des colonies",
-            "Le Gouverneur Général",
-            "Les sujets français appelés indigènes",
-            "Les fonctionnaires de la métropole"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La leçon place les Français au sommet et les indigènes à la base de la pyramide."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : la base est occupée par les sujets français appelés indigènes ; le Gouverneur Général est tout en haut, sous le Ministère des colonies."
         },
         {
           "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p02_q3",
@@ -554,15 +546,15 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p02_q4",
-          "type": "mcq",
-          "prompt": "Dans l'organigramme de l'administration coloniale française, l'homme clé du système est :",
+          "type": "fill_words",
+          "prompt": "Dans l'administration coloniale française, l'homme clé du système est le commandant de ___.",
           "options": [
-            "Le Chef de village",
-            "Le Chef de canton",
-            "Le Commandant de cercle",
-            "Le Chef de subdivision"
+            "cercle",
+            "canton",
+            "village",
+            "bord"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon désigne ainsi le Commandant de cercle, au-dessus du Chef de subdivision qui dépend de lui."
         },
         {
@@ -580,15 +572,15 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p02_q6",
-          "type": "mcq",
-          "prompt": "La structure administrative des colonies françaises se compose de :",
+          "type": "fill_words",
+          "prompt": "Les colonies françaises sont divisées en cercles, subdivisions et ___.",
           "options": [
-            "Provinces, districts et émirats",
-            "Colonies, cercles, subdivisions et cantons",
-            "Uniquement de comptoirs",
-            "Royaumes et chefferies indépendantes"
+            "cantons",
+            "émirats",
+            "provinces",
+            "comtés"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Ce sont les quatre échelons nommés par la leçon."
         },
         {
@@ -666,16 +658,16 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
           "paragraphText": "• Impôt de capitation : contribution obligatoire versée par les peuples colonisés auprès du colonisateur.\nAvec les taxes douanières et les emprunts, il forme les ressources financières des colonies.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p03_q2",
-            "type": "mcq",
-            "prompt": "L'impôt de capitation est :",
+            "type": "fill_words",
+            "prompt": "L'impôt de ___ est une contribution obligatoire versée par les peuples colonisés au colonisateur.",
             "options": [
-              "Un don volontaire des villages",
-              "Une contribution obligatoire versée par les peuples colonisés au colonisateur",
-              "Un salaire versé aux travailleurs",
-              "Une taxe payée par la métropole"
+              "capitation",
+              "solidarité",
+              "luxe",
+              "succession"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon le définit comme un moyen financier de la mise en valeur, et les exercices confirment son rôle."
+            "correctAnswerIndex": 0,
+            "explanation": "L'impôt de capitation est payé par chaque colonisé (par tête) : il finance la mise en valeur de la colonie."
           }
         },
         {
@@ -708,16 +700,14 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
           "paragraphText": "• Travaux forcés : ensemble de prestations obligatoires et gratuites de 0 à 12 jours de travail par le colonisé et par an.\nAvec les corvées, c'est par la force que les Français se procurent la main-d'œuvre.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p03_q4",
-            "type": "mcq",
-            "prompt": "Les travaux forcés sont des prestations :",
+            "type": "true_false",
+            "prompt": "Les travaux forcés étaient des prestations volontaires et payées.",
             "options": [
-              "Volontaires et payées au prix du marché",
-              "Obligatoires et gratuites, de 0 à 12 jours de travail par colonisé et par an",
-              "Réservées aux fonctionnaires français",
-              "Limitées aux seuls chefs de canton"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la définition chiffrée de la leçon : jusqu'à 12 jours gratuits et obligatoires par an."
+            "explanation": "Faux : c'étaient des prestations obligatoires et gratuites, de 0 à 12 jours de travail par colonisé et par an."
           }
         },
         {
@@ -750,15 +740,15 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
           "paragraphText": "Piège : la mise en valeur n'est pas financée par la métropole.\nLa stratégie est l'autofinancement : la colonie paie avec l'impôt de capitation, les taxes douanières et les emprunts, et la métropole n'intervient qu'en cas de nécessité.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p03_q6",
-            "type": "mcq",
-            "prompt": "Qui finance en principe la mise en valeur de la colonie ?",
+            "type": "fill_words",
+            "prompt": "En principe, la mise en valeur de la colonie est financée par la ___ elle-même, grâce à ses ressources propres.",
             "options": [
-              "La métropole, dans tous les cas",
-              "La colonie elle-même, par ses ressources propres",
-              "Les royaumes africains voisins",
-              "Les sociétés anglaises"
+              "colonie",
+              "métropole",
+              "banque",
+              "chefferie"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "C'est le principe de l'autofinancement rappelé par la leçon."
           }
         },
@@ -811,16 +801,16 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p03_q2",
-          "type": "mcq",
-          "prompt": "L'impôt de capitation est :",
+          "type": "fill_words",
+          "prompt": "L'impôt de ___ est une contribution obligatoire versée par les peuples colonisés au colonisateur.",
           "options": [
-            "Un don volontaire des villages",
-            "Une contribution obligatoire versée par les peuples colonisés au colonisateur",
-            "Un salaire versé aux travailleurs",
-            "Une taxe payée par la métropole"
+            "capitation",
+            "solidarité",
+            "luxe",
+            "succession"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon le définit comme un moyen financier de la mise en valeur, et les exercices confirment son rôle."
+          "correctAnswerIndex": 0,
+          "explanation": "L'impôt de capitation est payé par chaque colonisé (par tête) : il finance la mise en valeur de la colonie."
         },
         {
           "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p03_q3",
@@ -837,16 +827,14 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p03_q4",
-          "type": "mcq",
-          "prompt": "Les travaux forcés sont des prestations :",
+          "type": "true_false",
+          "prompt": "Les travaux forcés étaient des prestations volontaires et payées.",
           "options": [
-            "Volontaires et payées au prix du marché",
-            "Obligatoires et gratuites, de 0 à 12 jours de travail par colonisé et par an",
-            "Réservées aux fonctionnaires français",
-            "Limitées aux seuls chefs de canton"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la définition chiffrée de la leçon : jusqu'à 12 jours gratuits et obligatoires par an."
+          "explanation": "Faux : c'étaient des prestations obligatoires et gratuites, de 0 à 12 jours de travail par colonisé et par an."
         },
         {
           "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p03_q5",
@@ -863,15 +851,15 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p03_q6",
-          "type": "mcq",
-          "prompt": "Qui finance en principe la mise en valeur de la colonie ?",
+          "type": "fill_words",
+          "prompt": "En principe, la mise en valeur de la colonie est financée par la ___ elle-même, grâce à ses ressources propres.",
           "options": [
-            "La métropole, dans tous les cas",
-            "La colonie elle-même, par ses ressources propres",
-            "Les royaumes africains voisins",
-            "Les sociétés anglaises"
+            "colonie",
+            "métropole",
+            "banque",
+            "chefferie"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "C'est le principe de l'autofinancement rappelé par la leçon."
         },
         {
@@ -949,15 +937,15 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
           "paragraphText": "Les nouvelles cultures de plantation sont introduites à des dates précises : le café en 1881 et le cacao en 1882.\nLa banane douce suit en 1930 ; ce sont des cultures d'exportation imposées par le colon vers la métropole.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p04_q2",
-            "type": "mcq",
-            "prompt": "Le cacao est introduit comme culture de plantation en :",
+            "type": "fill_words",
+            "prompt": "Le cacao est introduit comme culture de plantation en ___.",
             "options": [
-              "1881",
               "1882",
-              "1930",
-              "1893"
+              "1881",
+              "1893",
+              "1930"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon date le café de 1881, le cacao de 1882 et la banane douce de 1930."
           }
         },
@@ -1012,16 +1000,14 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
           "paragraphText": "Le domaine industriel se limite à une industrie de type artisanal.\nLa leçon cite la création de savonneries, d'huileries et du textile, avec les Établissements Robert Gonfreville et Blohorn.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p04_q5",
-            "type": "mcq",
-            "prompt": "L'industrie coloniale en Côte d'Ivoire est décrite comme :",
+            "type": "true_false",
+            "prompt": "L'industrie coloniale en Côte d'Ivoire est une grande industrie lourde d'acier.",
             "options": [
-              "Une grande industrie lourde d'acier",
-              "Une industrie de type artisanal : savonneries, huileries et textile",
-              "Une industrie automobile développée",
-              "Une industrie uniquement minière"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La leçon insiste sur le caractère artisanal de cette industrie, avec ses exemples de savonneries, d'huileries et de textile."
+            "explanation": "Faux : c'est une industrie de type artisanal : savonneries, huileries et textile."
           }
         },
         {
@@ -1033,15 +1019,15 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
           "paragraphText": "Piège : le café, le cacao et la banane douce ne sont pas des cultures vivrières choisies par les populations.\nLa leçon précise que ce sont des cultures d'exportation imposées par le colon, en vue d'une exportation vers la métropole.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p04_q6",
-            "type": "mcq",
-            "prompt": "Les cultures de plantation sont :",
+            "type": "fill_words",
+            "prompt": "Les cultures de plantation sont des cultures d'___ imposées par le colon.",
             "options": [
-              "Des cultures vivrières pour nourrir les villages",
-              "Des cultures d'exportation imposées par le colon vers la métropole",
-              "Des cultures interdites par l'administration",
-              "Des cultures réservées aux chefs de canton"
+              "exportation",
+              "autoconsommation",
+              "ornement",
+              "irrigation"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "C'est la caractérisation de la leçon : des cultures imposées et tournées vers l'exportation."
           }
         },
@@ -1094,15 +1080,15 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p04_q2",
-          "type": "mcq",
-          "prompt": "Le cacao est introduit comme culture de plantation en :",
+          "type": "fill_words",
+          "prompt": "Le cacao est introduit comme culture de plantation en ___.",
           "options": [
-            "1881",
             "1882",
-            "1930",
-            "1893"
+            "1881",
+            "1893",
+            "1930"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon date le café de 1881, le cacao de 1882 et la banane douce de 1930."
         },
         {
@@ -1133,28 +1119,26 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p04_q5",
-          "type": "mcq",
-          "prompt": "L'industrie coloniale en Côte d'Ivoire est décrite comme :",
+          "type": "true_false",
+          "prompt": "L'industrie coloniale en Côte d'Ivoire est une grande industrie lourde d'acier.",
           "options": [
-            "Une grande industrie lourde d'acier",
-            "Une industrie de type artisanal : savonneries, huileries et textile",
-            "Une industrie automobile développée",
-            "Une industrie uniquement minière"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La leçon insiste sur le caractère artisanal de cette industrie, avec ses exemples de savonneries, d'huileries et de textile."
+          "explanation": "Faux : c'est une industrie de type artisanal : savonneries, huileries et textile."
         },
         {
           "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p04_q6",
-          "type": "mcq",
-          "prompt": "Les cultures de plantation sont :",
+          "type": "fill_words",
+          "prompt": "Les cultures de plantation sont des cultures d'___ imposées par le colon.",
           "options": [
-            "Des cultures vivrières pour nourrir les villages",
-            "Des cultures d'exportation imposées par le colon vers la métropole",
-            "Des cultures interdites par l'administration",
-            "Des cultures réservées aux chefs de canton"
+            "exportation",
+            "autoconsommation",
+            "ornement",
+            "irrigation"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "C'est la caractérisation de la leçon : des cultures imposées et tournées vers l'exportation."
         },
         {
@@ -1232,15 +1216,15 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
           "paragraphText": "Les actions de désobéissance comprennent le boycott des produits européens.\nElles comprennent aussi le refus de vendre les produits agricoles aux Européens et les grèves sur les chantiers des grands travaux.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p05_q2",
-            "type": "mcq",
-            "prompt": "Le boycott, comme forme de résistance, consiste à :",
+            "type": "fill_words",
+            "prompt": "Le ___ consiste à refuser les produits européens, par désobéissance aux pratiques coloniales.",
             "options": [
-              "Acheter davantage de produits européens",
-              "Refuser les produits européens, par désobéissance aux pratiques coloniales",
-              "Détruire les voies ferrées uniquement",
-              "Payer l'impôt de capitation en avance"
+              "boycott",
+              "troc",
+              "recensement",
+              "travail forcé"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Le boycott figure dans la liste des désobéissances de la leçon, avec le refus de vendre les produits agricoles."
           }
         },
@@ -1253,16 +1237,14 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
           "paragraphText": "Exemple de désobéissance originale : le refus d'utiliser la monnaie au profit des cauris.\nLa leçon cite aussi les journées de marche contre les pratiques coloniales et la destruction des voies ferroviaires.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p05_q3",
-            "type": "mcq",
-            "prompt": "Le refus d'utiliser la monnaie au profit des cauris est :",
+            "type": "true_false",
+            "prompt": "Refuser la monnaie coloniale et utiliser les cauris était une action de désobéissance des populations colonisées.",
             "options": [
-              "Une mesure de l'administration coloniale",
-              "Une action de désobéissance des populations colonisées",
-              "Une règle de l'indirect rule anglais",
-              "Une conséquence économique de la bourse"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon range ce refus parmi les actions de désobéissance suscitées par les abus coloniaux."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c'était une forme de résistance passive à la colonisation."
           }
         },
         {
@@ -1316,15 +1298,15 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
           "paragraphText": "Piège tiré des exercices : la Côte d'Ivoire n'a pas été colonisée par l'Angleterre et la colonisation n'a pas débuté en 1993.\nLe territoire ivoirien a été déclaré colonie française en 1893, précisément le 10 mars 1893.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p05_q6",
-            "type": "mcq",
-            "prompt": "Le territoire ivoirien a été déclaré colonie française :",
+            "type": "fill_words",
+            "prompt": "Le territoire ivoirien a été déclaré colonie française en ___.",
             "options": [
-              "En 1993",
-              "En 1900",
-              "En 1895",
-              "En 1893"
+              "1893",
+              "1895",
+              "1900",
+              "1960"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Le territoire ivoirien a été déclaré colonie française en 1893, le 10 mars 1893 précisément."
           }
         },
@@ -1377,29 +1359,27 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p05_q2",
-          "type": "mcq",
-          "prompt": "Le boycott, comme forme de résistance, consiste à :",
+          "type": "fill_words",
+          "prompt": "Le ___ consiste à refuser les produits européens, par désobéissance aux pratiques coloniales.",
           "options": [
-            "Acheter davantage de produits européens",
-            "Refuser les produits européens, par désobéissance aux pratiques coloniales",
-            "Détruire les voies ferrées uniquement",
-            "Payer l'impôt de capitation en avance"
+            "boycott",
+            "troc",
+            "recensement",
+            "travail forcé"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Le boycott figure dans la liste des désobéissances de la leçon, avec le refus de vendre les produits agricoles."
         },
         {
           "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p05_q3",
-          "type": "mcq",
-          "prompt": "Le refus d'utiliser la monnaie au profit des cauris est :",
+          "type": "true_false",
+          "prompt": "Refuser la monnaie coloniale et utiliser les cauris était une action de désobéissance des populations colonisées.",
           "options": [
-            "Une mesure de l'administration coloniale",
-            "Une action de désobéissance des populations colonisées",
-            "Une règle de l'indirect rule anglais",
-            "Une conséquence économique de la bourse"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon range ce refus parmi les actions de désobéissance suscitées par les abus coloniaux."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c'était une forme de résistance passive à la colonisation."
         },
         {
           "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p05_q4",
@@ -1429,15 +1409,15 @@ export const HIST_1ERE_T2_L03_COLONISATION_RESISTANCES_CI: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t2_l03_colonisation_resistances_ci_p05_q6",
-          "type": "mcq",
-          "prompt": "Le territoire ivoirien a été déclaré colonie française :",
+          "type": "fill_words",
+          "prompt": "Le territoire ivoirien a été déclaré colonie française en ___.",
           "options": [
-            "En 1993",
-            "En 1900",
-            "En 1895",
-            "En 1893"
+            "1893",
+            "1895",
+            "1900",
+            "1960"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Le territoire ivoirien a été déclaré colonie française en 1893, le 10 mars 1893 précisément."
         },
         {

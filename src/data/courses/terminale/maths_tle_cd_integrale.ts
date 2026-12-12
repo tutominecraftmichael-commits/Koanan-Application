@@ -81,16 +81,11 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
           "paragraphText": "• Une primitive de $f(x) = x^2$ sur $[0 ; 1]$ est $F(x) = \\frac{1}{3}x^3$.\nDonc $I = \\int_0^1 x^2 dx = \\left[\\frac{1}{3}x^3\\right]_0^1 = \\frac{1}{3} \\times 1^3 - 0 = \\frac{1}{3}$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l10_integrale_p01_q2",
-            "type": "mcq",
-            "prompt": "Que vaut $I = \\int_0^1 x^2 dx$ ?",
-            "options": [
-              "$\\frac{1}{3}$",
-              "$1$",
-              "$3$",
-              "$\\frac{1}{2}$"
-            ],
+            "type": "fill_words",
+            "prompt": "L'intégrale $I = \\int_0^1 x^2 dx$ vaut ___.",
+            "options": ["$\\frac{1}{3}$","$1$","$3$","$\\frac{1}{2}$"],
             "correctAnswerIndex": 0,
-            "explanation": "Une primitive de x² est (1/3)x³ : I = [(1/3)x³]₀¹ = 1/3."
+            "explanation": "$\\left[\\frac{x^3}{3}\\right]_0^1 = \\frac{1}{3} - 0$."
           }
         },
         {
@@ -123,16 +118,11 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
           "paragraphText": "• Une primitive de $t \\mapsto 1 - \\frac{1}{t}$ est $t \\mapsto t - \\ln t$.\nDonc $J = [t - \\ln t]_3^1 = (1 - \\ln 1) - (3 - \\ln 3) = 1 - 3 + \\ln 3$.\nSoit $J = -2 + \\ln 3$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l10_integrale_p01_q4",
-            "type": "mcq",
-            "prompt": "Que vaut $J = \\int_3^1 \\left(1 - \\frac{1}{t}\\right)dt$ ?",
-            "options": [
-              "$-2 + \\ln 3$",
-              "$2 - \\ln 3$",
-              "$-2 - \\ln 3$",
-              "$2 + \\ln 3$"
-            ],
+            "type": "fill_words",
+            "prompt": "L'intégrale $J = \\int_3^1 \\left(1 - \\frac{1}{t}\\right)dt$ vaut ___.",
+            "options": ["$-2 + \\ln 3$","$2 - \\ln 3$","$-2 - \\ln 3$","$2 + \\ln 3$"],
             "correctAnswerIndex": 0,
-            "explanation": "Une primitive de 1 − 1/t est t − ln t : J = [t − ln t]₃¹ = (1 − 0) − (3 − ln 3) = −2 + ln 3."
+            "explanation": "$[t - \\ln t]_3^1 = (1 - 0) - (3 - \\ln 3) = -2 + \\ln 3$."
           }
         },
         {
@@ -144,16 +134,11 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
           "paragraphText": "• $H = \\int_{-12}^{-12} x\\sqrt{3 - x}dx$ : les bornes de l'intégrale sont identiques.\nOr $\\int_a^a f(x)dx = 0$ pour toute fonction continue $f$.\nDonc $H = 0$, sans aucun calcul de primitive.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l10_integrale_p01_q5",
-            "type": "mcq",
-            "prompt": "Que vaut $H = \\int_{-12}^{-12} x\\sqrt{3 - x}dx$ ?",
-            "options": [
-              "$0$",
-              "$1$",
-              "$-12$",
-              "$12$"
-            ],
+            "type": "true_false",
+            "prompt": "On a $\\int_{-12}^{-12} x\\sqrt{3 - x}\\,dx = 0$, car les deux bornes sont égales.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "Les bornes sont identiques : ∫_a^a f(x)dx = 0, donc H = 0."
+            "explanation": "Vrai : $\\int_a^a f(x)dx = F(a) - F(a) = 0$."
           }
         },
         {
@@ -226,16 +211,11 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l10_integrale_p01_q2",
-          "type": "mcq",
-          "prompt": "Que vaut $I = \\int_0^1 x^2 dx$ ?",
-          "options": [
-            "$\\frac{1}{3}$",
-            "$1$",
-            "$3$",
-            "$\\frac{1}{2}$"
-          ],
+          "type": "fill_words",
+          "prompt": "L'intégrale $I = \\int_0^1 x^2 dx$ vaut ___.",
+          "options": ["$\\frac{1}{3}$","$1$","$3$","$\\frac{1}{2}$"],
           "correctAnswerIndex": 0,
-          "explanation": "Une primitive de x² est (1/3)x³ : I = [(1/3)x³]₀¹ = 1/3."
+          "explanation": "$\\left[\\frac{x^3}{3}\\right]_0^1 = \\frac{1}{3} - 0$."
         },
         {
           "id": "terminale_c_maths_numerique_l10_integrale_p01_q3",
@@ -252,29 +232,19 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l10_integrale_p01_q4",
-          "type": "mcq",
-          "prompt": "Que vaut $J = \\int_3^1 \\left(1 - \\frac{1}{t}\\right)dt$ ?",
-          "options": [
-            "$-2 + \\ln 3$",
-            "$2 - \\ln 3$",
-            "$-2 - \\ln 3$",
-            "$2 + \\ln 3$"
-          ],
+          "type": "fill_words",
+          "prompt": "L'intégrale $J = \\int_3^1 \\left(1 - \\frac{1}{t}\\right)dt$ vaut ___.",
+          "options": ["$-2 + \\ln 3$","$2 - \\ln 3$","$-2 - \\ln 3$","$2 + \\ln 3$"],
           "correctAnswerIndex": 0,
-          "explanation": "Une primitive de 1 − 1/t est t − ln t : J = [t − ln t]₃¹ = (1 − 0) − (3 − ln 3) = −2 + ln 3."
+          "explanation": "$[t - \\ln t]_3^1 = (1 - 0) - (3 - \\ln 3) = -2 + \\ln 3$."
         },
         {
           "id": "terminale_c_maths_numerique_l10_integrale_p01_q5",
-          "type": "mcq",
-          "prompt": "Que vaut $H = \\int_{-12}^{-12} x\\sqrt{3 - x}dx$ ?",
-          "options": [
-            "$0$",
-            "$1$",
-            "$-12$",
-            "$12$"
-          ],
+          "type": "true_false",
+          "prompt": "On a $\\int_{-12}^{-12} x\\sqrt{3 - x}\\,dx = 0$, car les deux bornes sont égales.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Les bornes sont identiques : ∫_a^a f(x)dx = 0, donc H = 0."
+          "explanation": "Vrai : $\\int_a^a f(x)dx = F(a) - F(a) = 0$."
         },
         {
           "id": "terminale_c_maths_numerique_l10_integrale_p01_q6",
@@ -380,16 +350,11 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
           "paragraphText": "• Soit $f(x) = 2x - 1$ si $x \\leq 1$ et $f(x) = \\frac{1}{x}$ si $x > 1$.\nPar Chasles : $A = \\int_0^1 (2x - 1)dx + \\int_1^e \\frac{1}{x}dx$.\n$\\int_0^1 (2x - 1)dx = [x^2 - x]_0^1 = 0$ et $\\int_1^e \\frac{1}{x}dx = [\\ln x]_1^e = 1$ : donc $A = 1$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l10_integrale_p02_q2",
-            "type": "mcq",
-            "prompt": "Soit $f(x) = 2x - 1$ si $x \\leq 1$ et $f(x) = \\frac{1}{x}$ si $x > 1$. Que vaut $A = \\int_0^e f(x)dx$ ?",
-            "options": [
-              "$1$",
-              "$0$",
-              "$e$",
-              "$2$"
-            ],
+            "type": "fill_words",
+            "prompt": "Pour $f(x) = 2x - 1$ si $x \\leq 1$ et $f(x) = \\frac{1}{x}$ si $x > 1$, l'intégrale $\\int_0^e f(x)dx$ vaut ___.",
+            "options": ["$1$","$0$","$e$","$2$"],
             "correctAnswerIndex": 0,
-            "explanation": "Par Chasles, A = ∫₀¹ (2x−1)dx + ∫₁^e (1/x)dx = [x²−x]₀¹ + [ln x]₁^e = 0 + 1 = 1."
+            "explanation": "Chasles : $[x^2 - x]_0^1 + [\\ln x]_1^e = 0 + 1 = 1$."
           }
         },
         {
@@ -401,16 +366,11 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
           "paragraphText": "• Par linéarité, $\\int_a^b [f(t) - 2g(t)]dt = \\int_a^b f(t)dt - 2\\int_a^b g(t)dt$.\nOn distribue l'intégrale sur la somme et on sort la constante $2$.\nPlus généralement, $\\int_a^b [\\alpha f(t) - \\beta g(t)]dt = \\alpha\\int_a^b f(t)dt - \\beta\\int_a^b g(t)dt$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l10_integrale_p02_q3",
-            "type": "mcq",
-            "prompt": "Que vaut $\\int_a^b [f(t) - 2g(t)]dt$ pour $f$ et $g$ continues sur $[a ; b]$ ?",
-            "options": [
-              "$\\int_a^b f(t)dt - 2\\int_a^b g(t)dt$",
-              "$\\int_a^b f(t)dt + 2\\int_a^b g(t)dt$",
-              "$2\\int_a^b f(t)dt - \\int_a^b g(t)dt$",
-              "$\\int_a^b f(t)dt - \\int_a^b g(t)dt$"
-            ],
-            "correctAnswerIndex": 0,
-            "explanation": "Par linéarité, ∫_a^b (f − 2g) = ∫_a^b f − 2∫_a^b g."
+            "type": "true_false",
+            "prompt": "Pour $f$ et $g$ continues sur $[a ; b]$, on a $\\int_a^b [f(t) - 2g(t)]dt = \\int_a^b f(t)dt - \\int_a^b g(t)dt$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : par linéarité, le coefficient reste : $\\int_a^b f(t)dt - 2\\int_a^b g(t)dt$."
           }
         },
         {
@@ -443,16 +403,11 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
           "paragraphText": "• Par linéarité : $\\int_0^{2\\pi} (-3\\cos x + 2\\sin x)dx = -3\\int_0^{2\\pi} \\cos x dx + 2\\int_0^{2\\pi} \\sin x dx$.\nOr $\\int_0^{2\\pi} \\cos x dx = [\\sin x]_0^{2\\pi} = 0$ et $\\int_0^{2\\pi} \\sin x dx = [-\\cos x]_0^{2\\pi} = -1 + 1 = 0$.\nDonc l'intégrale vaut $-3 \\times 0 + 2 \\times 0 = 0$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l10_integrale_p02_q5",
-            "type": "mcq",
-            "prompt": "Que vaut $\\int_0^{2\\pi} (-3\\cos x + 2\\sin x)dx$ ?",
-            "options": [
-              "$0$",
-              "$1$",
-              "$-3$",
-              "$2$"
-            ],
+            "type": "fill_words",
+            "prompt": "L'intégrale $\\int_0^{2\\pi} (-3\\cos x + 2\\sin x)dx$ vaut ___.",
+            "options": ["$0$","$1$","$-3$","$2$"],
             "correctAnswerIndex": 0,
-            "explanation": "Par linéarité, l'intégrale vaut −3[sin x]₀^{2π} + 2[−cos x]₀^{2π} = −3×0 + 2×0 = 0."
+            "explanation": "$[-3\\sin x - 2\\cos x]_0^{2\\pi} = (0 - 2) - (0 - 2) = 0$."
           }
         },
         {
@@ -525,29 +480,19 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l10_integrale_p02_q2",
-          "type": "mcq",
-          "prompt": "Soit $f(x) = 2x - 1$ si $x \\leq 1$ et $f(x) = \\frac{1}{x}$ si $x > 1$. Que vaut $A = \\int_0^e f(x)dx$ ?",
-          "options": [
-            "$1$",
-            "$0$",
-            "$e$",
-            "$2$"
-          ],
+          "type": "fill_words",
+          "prompt": "Pour $f(x) = 2x - 1$ si $x \\leq 1$ et $f(x) = \\frac{1}{x}$ si $x > 1$, l'intégrale $\\int_0^e f(x)dx$ vaut ___.",
+          "options": ["$1$","$0$","$e$","$2$"],
           "correctAnswerIndex": 0,
-          "explanation": "Par Chasles, A = ∫₀¹ (2x−1)dx + ∫₁^e (1/x)dx = [x²−x]₀¹ + [ln x]₁^e = 0 + 1 = 1."
+          "explanation": "Chasles : $[x^2 - x]_0^1 + [\\ln x]_1^e = 0 + 1 = 1$."
         },
         {
           "id": "terminale_c_maths_numerique_l10_integrale_p02_q3",
-          "type": "mcq",
-          "prompt": "Que vaut $\\int_a^b [f(t) - 2g(t)]dt$ pour $f$ et $g$ continues sur $[a ; b]$ ?",
-          "options": [
-            "$\\int_a^b f(t)dt - 2\\int_a^b g(t)dt$",
-            "$\\int_a^b f(t)dt + 2\\int_a^b g(t)dt$",
-            "$2\\int_a^b f(t)dt - \\int_a^b g(t)dt$",
-            "$\\int_a^b f(t)dt - \\int_a^b g(t)dt$"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "Par linéarité, ∫_a^b (f − 2g) = ∫_a^b f − 2∫_a^b g."
+          "type": "true_false",
+          "prompt": "Pour $f$ et $g$ continues sur $[a ; b]$, on a $\\int_a^b [f(t) - 2g(t)]dt = \\int_a^b f(t)dt - \\int_a^b g(t)dt$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : par linéarité, le coefficient reste : $\\int_a^b f(t)dt - 2\\int_a^b g(t)dt$."
         },
         {
           "id": "terminale_c_maths_numerique_l10_integrale_p02_q4",
@@ -564,16 +509,11 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l10_integrale_p02_q5",
-          "type": "mcq",
-          "prompt": "Que vaut $\\int_0^{2\\pi} (-3\\cos x + 2\\sin x)dx$ ?",
-          "options": [
-            "$0$",
-            "$1$",
-            "$-3$",
-            "$2$"
-          ],
+          "type": "fill_words",
+          "prompt": "L'intégrale $\\int_0^{2\\pi} (-3\\cos x + 2\\sin x)dx$ vaut ___.",
+          "options": ["$0$","$1$","$-3$","$2$"],
           "correctAnswerIndex": 0,
-          "explanation": "Par linéarité, l'intégrale vaut −3[sin x]₀^{2π} + 2[−cos x]₀^{2π} = −3×0 + 2×0 = 0."
+          "explanation": "$[-3\\sin x - 2\\cos x]_0^{2\\pi} = (0 - 2) - (0 - 2) = 0$."
         },
         {
           "id": "terminale_c_maths_numerique_l10_integrale_p02_q6",
@@ -663,16 +603,11 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
           "paragraphText": "• Si $f \\geq 0$ sur $[a ; b]$, alors $\\int_a^b f(x)dx \\geq 0$.\nPour $f(x) = x^2$, on a $x^2 \\geq 0$ pour tout $x$ de $[-2 ; 7]$.\nDonc $\\int_{-2}^7 x^2 dx \\geq 0$, sans aucun calcul.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l10_integrale_p03_q1",
-            "type": "mcq",
-            "prompt": "On considère $f(x) = x^2$. Que peut-on dire de $\\int_{-2}^7 f(x)dx$ sans le calculer ?",
-            "options": [
-              "Il est positif ou nul, car $x^2 \\geq 0$ sur $[-2 ; 7]$",
-              "Il est négatif ou nul",
-              "Il est nul",
-              "Il est strictement positif"
-            ],
+            "type": "fill_words",
+            "prompt": "Sans la calculer, l'intégrale $\\int_{-2}^{7} x^2 dx$ est ___, car $x^2 \\geq 0$ sur $[-2 ; 7]$.",
+            "options": ["positive ou nulle","négative ou nulle","nulle"],
             "correctAnswerIndex": 0,
-            "explanation": "Pour tout x de [−2 ; 7], x² ≥ 0 : par positivité de l'intégrale, ∫_{−2}^7 x² dx ≥ 0."
+            "explanation": "Positivité : si $f \\geq 0$ sur $[a ; b]$ avec $a \\leq b$, alors $\\int_a^b f \\geq 0$."
           }
         },
         {
@@ -684,16 +619,11 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
           "paragraphText": "• Si $f \\leq g$ sur $[a ; b]$, alors $\\int_a^b f(x)dx \\leq \\int_a^b g(x)dx$.\nPour tout $x$ de $[0 ; 1]$, $(x - 1)^2 \\geq 0$, donc $x^2 + 1 \\geq 2x$.\nPar comparaison, $\\int_0^1 (x^2 + 1)dx \\geq \\int_0^1 2x dx$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l10_integrale_p03_q2",
-            "type": "mcq",
-            "prompt": "Démontre que $\\int_0^1 (x^2 + 1)dx \\geq \\int_0^1 2x dx$. Quelle inégalité utilise-t-on ?",
-            "options": [
-              "$x^2 + 1 \\geq 2x$ sur $[0 ; 1]$, car $(x - 1)^2 \\geq 0$",
-              "$x^2 + 1 \\leq 2x$ sur $[0 ; 1]$",
-              "$x^2 + 1 = 2x$ sur $[0 ; 1]$",
-              "On ne peut pas comparer ces deux intégrales"
-            ],
+            "type": "true_false",
+            "prompt": "Sur $[0 ; 1]$, $x^2 + 1 \\geq 2x$ car $(x - 1)^2 \\geq 0$ ; donc $\\int_0^1 (x^2 + 1)dx \\geq \\int_0^1 2x\\,dx$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "Pour tout x, (x − 1)² ≥ 0 donc x² + 1 ≥ 2x : par comparaison des intégrales, ∫₀¹ (x²+1)dx ≥ ∫₀¹ 2x dx."
+            "explanation": "Vrai : l'intégrale conserve l'ordre quand $a \\leq b$."
           }
         },
         {
@@ -768,16 +698,11 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
           "paragraphText": "• Soit $f(x) = x - \\sin x$ sur $[0 ; \\pi]$ : $\\mu = \\frac{1}{\\pi}\\int_0^\\pi (x - \\sin x)dx$.\nUne primitive de $x - \\sin x$ est $\\frac{1}{2}x^2 + \\cos x$ : $\\int_0^\\pi (x - \\sin x)dx = \\left[\\frac{1}{2}x^2 + \\cos x\\right]_0^\\pi = \\frac{\\pi^2}{2} - 2$.\nDonc $\\mu = \\frac{1}{\\pi}\\left(\\frac{\\pi^2}{2} - 2\\right) = \\frac{\\pi^2 - 4}{2\\pi}$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l10_integrale_p03_q6",
-            "type": "mcq",
-            "prompt": "Soit $f(x) = x - \\sin x$. Quelle est la valeur moyenne de $f$ sur $[0 ; \\pi]$ ?",
-            "options": [
-              "$\\frac{\\pi^2 - 4}{2\\pi}$",
-              "$\\frac{\\pi^2 + 4}{2\\pi}$",
-              "$\\frac{\\pi}{2}$",
-              "$\\frac{\\pi^2 - 4}{\\pi}$"
-            ],
+            "type": "fill_words",
+            "prompt": "La valeur moyenne de $f(x) = x - \\sin x$ sur $[0 ; \\pi]$ est ___.",
+            "options": ["$\\frac{\\pi^2 - 4}{2\\pi}$","$\\frac{\\pi^2 + 4}{2\\pi}$","$\\frac{\\pi}{2}$","$\\frac{\\pi^2 - 4}{\\pi}$"],
             "correctAnswerIndex": 0,
-            "explanation": "μ = (1/π)∫₀^π (x − sin x)dx = (1/π)[(1/2)x² + cos x]₀^π = (1/π)(π²/2 − 2) = (π² − 4)/(2π)."
+            "explanation": "$\\frac{1}{\\pi}\\left[\\frac{x^2}{2} + \\cos x\\right]_0^{\\pi} = \\frac{1}{\\pi}\\left(\\frac{\\pi^2}{2} - 2\\right)$."
           }
         },
         {
@@ -816,29 +741,19 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_numerique_l10_integrale_p03_q1",
-          "type": "mcq",
-          "prompt": "On considère $f(x) = x^2$. Que peut-on dire de $\\int_{-2}^7 f(x)dx$ sans le calculer ?",
-          "options": [
-            "Il est positif ou nul, car $x^2 \\geq 0$ sur $[-2 ; 7]$",
-            "Il est négatif ou nul",
-            "Il est nul",
-            "Il est strictement positif"
-          ],
+          "type": "fill_words",
+          "prompt": "Sans la calculer, l'intégrale $\\int_{-2}^{7} x^2 dx$ est ___, car $x^2 \\geq 0$ sur $[-2 ; 7]$.",
+          "options": ["positive ou nulle","négative ou nulle","nulle"],
           "correctAnswerIndex": 0,
-          "explanation": "Pour tout x de [−2 ; 7], x² ≥ 0 : par positivité de l'intégrale, ∫_{−2}^7 x² dx ≥ 0."
+          "explanation": "Positivité : si $f \\geq 0$ sur $[a ; b]$ avec $a \\leq b$, alors $\\int_a^b f \\geq 0$."
         },
         {
           "id": "terminale_c_maths_numerique_l10_integrale_p03_q2",
-          "type": "mcq",
-          "prompt": "Démontre que $\\int_0^1 (x^2 + 1)dx \\geq \\int_0^1 2x dx$. Quelle inégalité utilise-t-on ?",
-          "options": [
-            "$x^2 + 1 \\geq 2x$ sur $[0 ; 1]$, car $(x - 1)^2 \\geq 0$",
-            "$x^2 + 1 \\leq 2x$ sur $[0 ; 1]$",
-            "$x^2 + 1 = 2x$ sur $[0 ; 1]$",
-            "On ne peut pas comparer ces deux intégrales"
-          ],
+          "type": "true_false",
+          "prompt": "Sur $[0 ; 1]$, $x^2 + 1 \\geq 2x$ car $(x - 1)^2 \\geq 0$ ; donc $\\int_0^1 (x^2 + 1)dx \\geq \\int_0^1 2x\\,dx$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Pour tout x, (x − 1)² ≥ 0 donc x² + 1 ≥ 2x : par comparaison des intégrales, ∫₀¹ (x²+1)dx ≥ ∫₀¹ 2x dx."
+          "explanation": "Vrai : l'intégrale conserve l'ordre quand $a \\leq b$."
         },
         {
           "id": "terminale_c_maths_numerique_l10_integrale_p03_q3",
@@ -881,16 +796,11 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l10_integrale_p03_q6",
-          "type": "mcq",
-          "prompt": "Soit $f(x) = x - \\sin x$. Quelle est la valeur moyenne de $f$ sur $[0 ; \\pi]$ ?",
-          "options": [
-            "$\\frac{\\pi^2 - 4}{2\\pi}$",
-            "$\\frac{\\pi^2 + 4}{2\\pi}$",
-            "$\\frac{\\pi}{2}$",
-            "$\\frac{\\pi^2 - 4}{\\pi}$"
-          ],
+          "type": "fill_words",
+          "prompt": "La valeur moyenne de $f(x) = x - \\sin x$ sur $[0 ; \\pi]$ est ___.",
+          "options": ["$\\frac{\\pi^2 - 4}{2\\pi}$","$\\frac{\\pi^2 + 4}{2\\pi}$","$\\frac{\\pi}{2}$","$\\frac{\\pi^2 - 4}{\\pi}$"],
           "correctAnswerIndex": 0,
-          "explanation": "μ = (1/π)∫₀^π (x − sin x)dx = (1/π)[(1/2)x² + cos x]₀^π = (1/π)(π²/2 − 2) = (π² − 4)/(2π)."
+          "explanation": "$\\frac{1}{\\pi}\\left[\\frac{x^2}{2} + \\cos x\\right]_0^{\\pi} = \\frac{1}{\\pi}\\left(\\frac{\\pi^2}{2} - 2\\right)$."
         },
         {
           "id": "terminale_c_maths_numerique_l10_integrale_p03_relier",
@@ -983,16 +893,11 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
           "paragraphText": "• On pose $u(x) = x^2$ : $x e^{x^2} = \\frac{1}{2}u'(x)e^{u(x)}$.\nUne primitive de $x \\mapsto x e^{x^2}$ est donc $x \\mapsto \\frac{1}{2}e^{x^2}$.\n$J = \\left[\\frac{1}{2}e^{x^2}\\right]_0^1 = \\frac{1}{2}(e - 1) = \\frac{e - 1}{2}$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l10_integrale_p04_q2",
-            "type": "mcq",
-            "prompt": "Que vaut $J = \\int_0^1 x e^{x^2}dx$ ?",
-            "options": [
-              "$\\frac{e - 1}{2}$",
-              "$\\frac{e + 1}{2}$",
-              "$e - 1$",
-              "$\\frac{1}{2}$"
-            ],
+            "type": "fill_words",
+            "prompt": "L'intégrale $J = \\int_0^1 x e^{x^2}dx$ vaut ___.",
+            "options": ["$\\frac{e - 1}{2}$","$\\frac{e + 1}{2}$","$e - 1$","$\\frac{1}{2}$"],
             "correctAnswerIndex": 0,
-            "explanation": "Avec u(x) = x², x·e^{x²} = (1/2)u'e^u : une primitive est (1/2)e^{x²}, donc J = (1/2)(e − 1)."
+            "explanation": "Une primitive est $\\frac{1}{2}e^{x^2}$ : $\\frac{1}{2}(e - 1)$."
           }
         },
         {
@@ -1025,16 +930,11 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
           "paragraphText": "• Si $u$ et $v$ sont dérivables sur $[a ; b]$ et si $u'$ et $v'$ sont continues, alors $\\int_a^b u(x)v'(x)dx = [u(x)v(x)]_a^b - \\int_a^b u'(x)v(x)dx$.\nOn dérive $u$ et on « primitive » $v'$ : le terme tout intégré $[u(x)v(x)]_a^b$ apparaît, moins l'intégrale de $u'v$.\nAttention : dans le second membre, c'est $u'$ qui multiplie $v$, et non $u$ ou $v'$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l10_integrale_p04_q4",
-            "type": "mcq",
-            "prompt": "Soient $u$ et $v$ dérivables sur $[a ; b]$, $u'$ et $v'$ continues. Que vaut $\\int_a^b u(x)v'(x)dx$ ?",
-            "options": [
-              "$[u(x)v(x)]_a^b - \\int_a^b u'(x)v(x)dx$",
-              "$[u(x)v(x)]_a^b - \\int_a^b u(x)v'(x)dx$",
-              "$[u'(x)v(x)]_a^b - \\int_a^b u'(x)v(x)dx$",
-              "$[u(x)v(x)]_a^b - \\int_a^b u'(x)v'(x)dx$"
-            ],
-            "correctAnswerIndex": 0,
-            "explanation": "La formule d'intégration par parties : ∫_a^b u·v' = [u·v]_a^b − ∫_a^b u'·v."
+            "type": "true_false",
+            "prompt": "La formule d'intégration par parties s'écrit $\\int_a^b u(x)v'(x)dx = [u(x)v(x)]_a^b - \\int_a^b u(x)v'(x)dx$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : la dernière intégrale est celle de $u'(x)v(x)$, pas de $u(x)v'(x)$."
           }
         },
         {
@@ -1067,16 +967,11 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
           "paragraphText": "• On pose $t = 2x + 3$ : $dt = 2dx$, donc $dx = \\frac{1}{2}dt$ ; $x = -1$ donne $t = 1$ et $x = 0$ donne $t = 3$.\nDonc $P = \\int_1^3 \\frac{1}{\\sqrt{t}} \\times \\frac{1}{2}dt = \\int_1^3 \\frac{1}{2\\sqrt{t}}dt$.\n$P = [\\sqrt{t}]_1^3 = \\sqrt{3} - 1$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l10_integrale_p04_q6",
-            "type": "mcq",
-            "prompt": "Que vaut $P = \\int_{-1}^0 \\frac{1}{\\sqrt{2x + 3}}dx$ ?",
-            "options": [
-              "$\\sqrt{3} - 1$",
-              "$\\sqrt{3} + 1$",
-              "$1 - \\sqrt{3}$",
-              "$2\\sqrt{3} - 1$"
-            ],
+            "type": "fill_words",
+            "prompt": "L'intégrale $P = \\int_{-1}^0 \\frac{1}{\\sqrt{2x + 3}}dx$ vaut ___.",
+            "options": ["$\\sqrt{3} - 1$","$\\sqrt{3} + 1$","$1 - \\sqrt{3}$","$2\\sqrt{3} - 1$"],
             "correctAnswerIndex": 0,
-            "explanation": "Avec t = 2x + 3, dx = dt/2, les bornes deviennent 1 et 3 : P = ∫₁³ dt/(2√t) = [√t]₁³ = √3 − 1."
+            "explanation": "Une primitive est $\\sqrt{2x + 3}$ : $\\sqrt{3} - \\sqrt{1}$."
           }
         },
         {
@@ -1128,16 +1023,11 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l10_integrale_p04_q2",
-          "type": "mcq",
-          "prompt": "Que vaut $J = \\int_0^1 x e^{x^2}dx$ ?",
-          "options": [
-            "$\\frac{e - 1}{2}$",
-            "$\\frac{e + 1}{2}$",
-            "$e - 1$",
-            "$\\frac{1}{2}$"
-          ],
+          "type": "fill_words",
+          "prompt": "L'intégrale $J = \\int_0^1 x e^{x^2}dx$ vaut ___.",
+          "options": ["$\\frac{e - 1}{2}$","$\\frac{e + 1}{2}$","$e - 1$","$\\frac{1}{2}$"],
           "correctAnswerIndex": 0,
-          "explanation": "Avec u(x) = x², x·e^{x²} = (1/2)u'e^u : une primitive est (1/2)e^{x²}, donc J = (1/2)(e − 1)."
+          "explanation": "Une primitive est $\\frac{1}{2}e^{x^2}$ : $\\frac{1}{2}(e - 1)$."
         },
         {
           "id": "terminale_c_maths_numerique_l10_integrale_p04_q3",
@@ -1154,16 +1044,11 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l10_integrale_p04_q4",
-          "type": "mcq",
-          "prompt": "Soient $u$ et $v$ dérivables sur $[a ; b]$, $u'$ et $v'$ continues. Que vaut $\\int_a^b u(x)v'(x)dx$ ?",
-          "options": [
-            "$[u(x)v(x)]_a^b - \\int_a^b u'(x)v(x)dx$",
-            "$[u(x)v(x)]_a^b - \\int_a^b u(x)v'(x)dx$",
-            "$[u'(x)v(x)]_a^b - \\int_a^b u'(x)v(x)dx$",
-            "$[u(x)v(x)]_a^b - \\int_a^b u'(x)v'(x)dx$"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "La formule d'intégration par parties : ∫_a^b u·v' = [u·v]_a^b − ∫_a^b u'·v."
+          "type": "true_false",
+          "prompt": "La formule d'intégration par parties s'écrit $\\int_a^b u(x)v'(x)dx = [u(x)v(x)]_a^b - \\int_a^b u(x)v'(x)dx$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : la dernière intégrale est celle de $u'(x)v(x)$, pas de $u(x)v'(x)$."
         },
         {
           "id": "terminale_c_maths_numerique_l10_integrale_p04_q5",
@@ -1180,16 +1065,11 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l10_integrale_p04_q6",
-          "type": "mcq",
-          "prompt": "Que vaut $P = \\int_{-1}^0 \\frac{1}{\\sqrt{2x + 3}}dx$ ?",
-          "options": [
-            "$\\sqrt{3} - 1$",
-            "$\\sqrt{3} + 1$",
-            "$1 - \\sqrt{3}$",
-            "$2\\sqrt{3} - 1$"
-          ],
+          "type": "fill_words",
+          "prompt": "L'intégrale $P = \\int_{-1}^0 \\frac{1}{\\sqrt{2x + 3}}dx$ vaut ___.",
+          "options": ["$\\sqrt{3} - 1$","$\\sqrt{3} + 1$","$1 - \\sqrt{3}$","$2\\sqrt{3} - 1$"],
           "correctAnswerIndex": 0,
-          "explanation": "Avec t = 2x + 3, dx = dt/2, les bornes deviennent 1 et 3 : P = ∫₁³ dt/(2√t) = [√t]₁³ = √3 − 1."
+          "explanation": "Une primitive est $\\sqrt{2x + 3}$ : $\\sqrt{3} - \\sqrt{1}$."
         },
         {
           "id": "terminale_c_maths_numerique_l10_integrale_p04_relier",
@@ -1266,16 +1146,11 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
           "paragraphText": "• La fonction $x \\mapsto \\cos 2x$ est paire et continue sur $\\left[-\\frac{\\pi}{4} ; \\frac{\\pi}{4}\\right]$.\nDonc $\\int_{-\\pi/4}^{\\pi/4} \\cos 2x dx = 2\\int_0^{\\pi/4} \\cos 2x dx = \\int_0^{\\pi/4} 2\\cos 2x dx$.\nOn obtient $[\\sin 2x]_0^{\\pi/4} = 1 - 0 = 1$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l10_integrale_p05_q1",
-            "type": "mcq",
-            "prompt": "Que vaut $\\int_{-\\pi/4}^{\\pi/4} \\cos 2x dx$ ?",
-            "options": [
-              "$1$",
-              "$0$",
-              "$2$",
-              "$\\frac{\\pi}{4}$"
-            ],
+            "type": "fill_words",
+            "prompt": "L'intégrale $\\int_{-\\pi/4}^{\\pi/4} \\cos 2x\\,dx$ vaut ___.",
+            "options": ["$1$","$0$","$2$","$\\frac{\\pi}{4}$"],
             "correctAnswerIndex": 0,
-            "explanation": "cos 2x est paire : l'intégrale vaut 2∫₀^{π/4} cos 2x dx = [sin 2x]₀^{π/4} = 1."
+            "explanation": "$\\left[\\frac{1}{2}\\sin 2x\\right]_{-\\pi/4}^{\\pi/4} = \\frac{1}{2} + \\frac{1}{2} = 1$."
           }
         },
         {
@@ -1287,16 +1162,11 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
           "paragraphText": "• La fonction $x \\mapsto \\sin 2x$ est impaire et continue sur $\\left[-\\frac{\\pi}{4} ; \\frac{\\pi}{4}\\right]$.\nPour une fonction impaire, l'intégrale sur un intervalle symétrique par rapport à $0$ est nulle.\nDonc $\\int_{-\\pi/4}^{\\pi/4} \\sin 2x dx = 0$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l10_integrale_p05_q2",
-            "type": "mcq",
-            "prompt": "Que vaut $\\int_{-\\pi/4}^{\\pi/4} \\sin 2x dx$ ?",
-            "options": [
-              "$0$",
-              "$1$",
-              "$2$",
-              "$-1$"
-            ],
+            "type": "fill_words",
+            "prompt": "La fonction $x \\mapsto \\sin 2x$ est impaire, donc $\\int_{-\\pi/4}^{\\pi/4} \\sin 2x\\,dx$ vaut ___.",
+            "options": ["$0$","$1$","$2$","$-1$"],
             "correctAnswerIndex": 0,
-            "explanation": "sin 2x est impaire : son intégrale sur l'intervalle symétrique [−π/4 ; π/4] est nulle."
+            "explanation": "L'intégrale d'une fonction impaire sur un intervalle centré en $0$ est nulle."
           }
         },
         {
@@ -1350,16 +1220,11 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
           "paragraphText": "• $f(x) = x^3$ est continue, négative sur $[-1 ; 0]$ et positive sur $[0 ; 1]$ : on subdivise l'intervalle.\n$\\mathcal{A} = -\\int_{-1}^0 x^3 dx + \\int_0^1 x^3 dx = \\frac{1}{4} + \\frac{1}{4} = \\frac{1}{2}$ u.a.\nAvec une unité graphique de $2$ cm, l'unité d'aire vaut $4$ cm² : $\\mathcal{A} = \\frac{1}{2} \\times 4 = 2$ cm².",
           "exercise": {
             "id": "terminale_c_maths_numerique_l10_integrale_p05_q5",
-            "type": "mcq",
-            "prompt": "Soit $f(x) = x^3$ dans un repère orthonormé d'unité graphique $2$ cm. Quelle est, en cm², l'aire limitée par $(C_f)$, l'axe des abscisses et les droites $x = -1$ et $x = 1$ ?",
-            "options": [
-              "$2$ cm²",
-              "$\\frac{1}{2}$ cm²",
-              "$0$ cm²",
-              "$1$ cm²"
-            ],
+            "type": "true_false",
+            "prompt": "Pour $f(x) = x^3$ dans un repère orthonormé d'unité $2$ cm, l'aire limitée par la courbe, l'axe des abscisses et les droites $x = -1$ et $x = 1$ vaut $2$ cm².",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "f est négative sur [−1 ; 0] et positive sur [0 ; 1] : A = −∫_{−1}⁰ x³ dx + ∫₀¹ x³ dx = 1/4 + 1/4 = 1/2 u.a. ; l'unité d'aire est 4 cm², donc A = 2 cm²."
+            "explanation": "Vrai : par symétrie, l'aire vaut $2\\int_0^1 x^3 dx = \\frac{1}{2}$ u.a., et $1$ u.a. $= 4$ cm²."
           }
         },
         {
@@ -1420,29 +1285,19 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_numerique_l10_integrale_p05_q1",
-          "type": "mcq",
-          "prompt": "Que vaut $\\int_{-\\pi/4}^{\\pi/4} \\cos 2x dx$ ?",
-          "options": [
-            "$1$",
-            "$0$",
-            "$2$",
-            "$\\frac{\\pi}{4}$"
-          ],
+          "type": "fill_words",
+          "prompt": "L'intégrale $\\int_{-\\pi/4}^{\\pi/4} \\cos 2x\\,dx$ vaut ___.",
+          "options": ["$1$","$0$","$2$","$\\frac{\\pi}{4}$"],
           "correctAnswerIndex": 0,
-          "explanation": "cos 2x est paire : l'intégrale vaut 2∫₀^{π/4} cos 2x dx = [sin 2x]₀^{π/4} = 1."
+          "explanation": "$\\left[\\frac{1}{2}\\sin 2x\\right]_{-\\pi/4}^{\\pi/4} = \\frac{1}{2} + \\frac{1}{2} = 1$."
         },
         {
           "id": "terminale_c_maths_numerique_l10_integrale_p05_q2",
-          "type": "mcq",
-          "prompt": "Que vaut $\\int_{-\\pi/4}^{\\pi/4} \\sin 2x dx$ ?",
-          "options": [
-            "$0$",
-            "$1$",
-            "$2$",
-            "$-1$"
-          ],
+          "type": "fill_words",
+          "prompt": "La fonction $x \\mapsto \\sin 2x$ est impaire, donc $\\int_{-\\pi/4}^{\\pi/4} \\sin 2x\\,dx$ vaut ___.",
+          "options": ["$0$","$1$","$2$","$-1$"],
           "correctAnswerIndex": 0,
-          "explanation": "sin 2x est impaire : son intégrale sur l'intervalle symétrique [−π/4 ; π/4] est nulle."
+          "explanation": "L'intégrale d'une fonction impaire sur un intervalle centré en $0$ est nulle."
         },
         {
           "id": "terminale_c_maths_numerique_l10_integrale_p05_q3",
@@ -1472,16 +1327,11 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l10_integrale_p05_q5",
-          "type": "mcq",
-          "prompt": "Soit $f(x) = x^3$ dans un repère orthonormé d'unité graphique $2$ cm. Quelle est, en cm², l'aire limitée par $(C_f)$, l'axe des abscisses et les droites $x = -1$ et $x = 1$ ?",
-          "options": [
-            "$2$ cm²",
-            "$\\frac{1}{2}$ cm²",
-            "$0$ cm²",
-            "$1$ cm²"
-          ],
+          "type": "true_false",
+          "prompt": "Pour $f(x) = x^3$ dans un repère orthonormé d'unité $2$ cm, l'aire limitée par la courbe, l'axe des abscisses et les droites $x = -1$ et $x = 1$ vaut $2$ cm².",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "f est négative sur [−1 ; 0] et positive sur [0 ; 1] : A = −∫_{−1}⁰ x³ dx + ∫₀¹ x³ dx = 1/4 + 1/4 = 1/2 u.a. ; l'unité d'aire est 4 cm², donc A = 2 cm²."
+          "explanation": "Vrai : par symétrie, l'aire vaut $2\\int_0^1 x^3 dx = \\frac{1}{2}$ u.a., et $1$ u.a. $= 4$ cm²."
         },
         {
           "id": "terminale_c_maths_numerique_l10_integrale_p05_q6",
@@ -1587,16 +1437,11 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
           "paragraphText": "• Si $F(x) = \\int_a^x f(t)dt$ avec $f$ continue, alors $F$ est dérivable et $F'(x) = f(x)$ pour tout $x$.\nC'est la conséquence directe du fait que $F$ est une primitive de $f$.\nPar exemple, si $F(x) = \\int_1^x \\frac{1}{t}dt$, alors $F'(x) = \\frac{1}{x}$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l10_integrale_p06_q2",
-            "type": "mcq",
-            "prompt": "Soit $F(x) = \\int_a^x f(t)dt$ avec $f$ continue. Que vaut $F'(x)$ ?",
-            "options": [
-              "$f(x)$",
-              "$\\int_a^x f(t)dt$",
-              "$f'(x)$",
-              "$0$"
-            ],
+            "type": "fill_words",
+            "prompt": "Pour $f$ continue et $F(x) = \\int_a^x f(t)dt$, la dérivée $F'(x)$ vaut ___.",
+            "options": ["$f(x)$","$f'(x)$","$0$"],
             "correctAnswerIndex": 0,
-            "explanation": "F est une primitive de f, donc F'(x) = f(x) pour tout x."
+            "explanation": "$F$ est la primitive de $f$ qui s'annule en $a$."
           }
         },
         {
@@ -1608,16 +1453,11 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
           "paragraphText": "• La fonction $\\ln$ est l'unique primitive sur $]0 ; +\\infty[$ de la fonction $x \\mapsto \\frac{1}{x}$ qui s'annule en $1$.\nOr la fonction $F(x) = \\int_1^x \\frac{1}{t}dt$ est, elle aussi, la primitive de $x \\mapsto \\frac{1}{x}$ qui s'annule en $1$.\nOn en déduit que $\\ln(x) = \\int_1^x \\frac{1}{t}dt$ pour tout $x > 0$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l10_integrale_p06_q3",
-            "type": "mcq",
-            "prompt": "Quelle intégrale définit le logarithme népérien $\\ln(x)$ pour $x > 0$ ?",
-            "options": [
-              "$\\ln(x) = \\int_1^x \\frac{1}{t}dt$",
-              "$\\ln(x) = \\int_0^x \\frac{1}{t}dt$",
-              "$\\ln(x) = \\int_1^x t dt$",
-              "$\\ln(x) = \\int_1^x \\ln t dt$"
-            ],
+            "type": "fill_words",
+            "prompt": "Pour $x > 0$, $\\ln(x)$ est l'intégrale de $t \\mapsto \\frac{1}{t}$ entre ___ et $x$.",
+            "options": ["$1$","$0$","$e$"],
             "correctAnswerIndex": 0,
-            "explanation": "ln est l'unique primitive de x ↦ 1/x qui s'annule en 1 : ln(x) = ∫₁^x (1/t)dt."
+            "explanation": "$\\ln(x) = \\int_1^x \\frac{1}{t}dt$, primitive de $\\frac{1}{x}$ qui s'annule en $1$."
           }
         },
         {
@@ -1629,16 +1469,11 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
           "paragraphText": "• Soit $f(x) = 2x + 1$, continue et positive sur $[0 ; +\\infty[$.\n$\\int_0^5 f(x)dx$ représente l'aire de la partie du plan délimitée par la courbe de $f$, l'axe des abscisses et les droites $x = 0$ et $x = 5$.\nOn a $\\int_0^5 (2x + 1)dx = [x^2 + x]_0^5 = 30$ u.a. ; avec $2$ cm sur l'axe des abscisses et $3$ cm sur l'axe des ordonnées, l'unité d'aire vaut $6$ cm², soit $180$ cm².",
           "exercise": {
             "id": "terminale_c_maths_numerique_l10_integrale_p06_q4",
-            "type": "mcq",
-            "prompt": "Unités : $2$ cm sur l'axe des abscisses et $3$ cm sur l'axe des ordonnées. Que vaut, en cm², l'aire représentée par $\\int_0^5 (2x + 1)dx$ ?",
-            "options": [
-              "$180$ cm²",
-              "$30$ cm²",
-              "$60$ cm²",
-              "$90$ cm²"
-            ],
-            "correctAnswerIndex": 0,
-            "explanation": "∫₀⁵ (2x+1)dx = [x²+x]₀⁵ = 30 u.a. ; l'unité d'aire vaut 2×3 = 6 cm², donc l'aire est 30×6 = 180 cm²."
+            "type": "true_false",
+            "prompt": "Avec des unités de $2$ cm en abscisse et $3$ cm en ordonnée, l'aire représentée par $\\int_0^5 (2x + 1)dx$ vaut $30$ cm².",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : l'intégrale vaut $[x^2 + x]_0^5 = 30$ u.a., et $1$ u.a. $= 6$ cm², d'où $180$ cm²."
           }
         },
         {
@@ -1732,42 +1567,27 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l10_integrale_p06_q2",
-          "type": "mcq",
-          "prompt": "Soit $F(x) = \\int_a^x f(t)dt$ avec $f$ continue. Que vaut $F'(x)$ ?",
-          "options": [
-            "$f(x)$",
-            "$\\int_a^x f(t)dt$",
-            "$f'(x)$",
-            "$0$"
-          ],
+          "type": "fill_words",
+          "prompt": "Pour $f$ continue et $F(x) = \\int_a^x f(t)dt$, la dérivée $F'(x)$ vaut ___.",
+          "options": ["$f(x)$","$f'(x)$","$0$"],
           "correctAnswerIndex": 0,
-          "explanation": "F est une primitive de f, donc F'(x) = f(x) pour tout x."
+          "explanation": "$F$ est la primitive de $f$ qui s'annule en $a$."
         },
         {
           "id": "terminale_c_maths_numerique_l10_integrale_p06_q3",
-          "type": "mcq",
-          "prompt": "Quelle intégrale définit le logarithme népérien $\\ln(x)$ pour $x > 0$ ?",
-          "options": [
-            "$\\ln(x) = \\int_1^x \\frac{1}{t}dt$",
-            "$\\ln(x) = \\int_0^x \\frac{1}{t}dt$",
-            "$\\ln(x) = \\int_1^x t dt$",
-            "$\\ln(x) = \\int_1^x \\ln t dt$"
-          ],
+          "type": "fill_words",
+          "prompt": "Pour $x > 0$, $\\ln(x)$ est l'intégrale de $t \\mapsto \\frac{1}{t}$ entre ___ et $x$.",
+          "options": ["$1$","$0$","$e$"],
           "correctAnswerIndex": 0,
-          "explanation": "ln est l'unique primitive de x ↦ 1/x qui s'annule en 1 : ln(x) = ∫₁^x (1/t)dt."
+          "explanation": "$\\ln(x) = \\int_1^x \\frac{1}{t}dt$, primitive de $\\frac{1}{x}$ qui s'annule en $1$."
         },
         {
           "id": "terminale_c_maths_numerique_l10_integrale_p06_q4",
-          "type": "mcq",
-          "prompt": "Unités : $2$ cm sur l'axe des abscisses et $3$ cm sur l'axe des ordonnées. Que vaut, en cm², l'aire représentée par $\\int_0^5 (2x + 1)dx$ ?",
-          "options": [
-            "$180$ cm²",
-            "$30$ cm²",
-            "$60$ cm²",
-            "$90$ cm²"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "∫₀⁵ (2x+1)dx = [x²+x]₀⁵ = 30 u.a. ; l'unité d'aire vaut 2×3 = 6 cm², donc l'aire est 30×6 = 180 cm²."
+          "type": "true_false",
+          "prompt": "Avec des unités de $2$ cm en abscisse et $3$ cm en ordonnée, l'aire représentée par $\\int_0^5 (2x + 1)dx$ vaut $30$ cm².",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : l'intégrale vaut $[x^2 + x]_0^5 = 30$ u.a., et $1$ u.a. $= 6$ cm², d'où $180$ cm²."
         },
         {
           "id": "terminale_c_maths_numerique_l10_integrale_p06_q5",

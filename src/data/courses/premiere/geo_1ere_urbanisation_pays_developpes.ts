@@ -46,16 +46,14 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
           "paragraphText": "• Fait urbain ancien : en France, les premières villes datent de la période antique.\nContrairement aux pays en développement, l'urbanisation dans les pays développés est un phénomène ancien, amplifié par la révolution industrielle.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p01_q1",
-            "type": "mcq",
-            "prompt": "L'urbanisation française est-elle un phénomène récent ?",
+            "type": "true_false",
+            "prompt": "L'urbanisation française est un phénomène récent, qui date de l'après-guerre.",
             "options": [
-              "Non, elle est très ancienne et remonte à l'Antiquité",
-              "Oui, elle date de l'après-guerre",
-              "Oui, elle date de 1960",
-              "La leçon ne le précise pas"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Les exercices de la leçon classent comme fausse l'affirmation d'une urbanisation française récente en Europe."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : l'urbanisation française est très ancienne, elle remonte à l'Antiquité."
           }
         },
         {
@@ -67,15 +65,15 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
           "paragraphText": "Aujourd'hui, la société française est presque entièrement urbanisée.\nLe taux d'urbanisation se situe autour de 80 %, pour une population d'environ 67 millions d'habitants en 2021.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p01_q2",
-            "type": "mcq",
-            "prompt": "Le taux d'urbanisation de la France se situe aujourd'hui autour de :",
+            "type": "fill_words",
+            "prompt": "Le taux d'urbanisation de la France se situe aujourd'hui autour de ___ %.",
             "options": [
-              "55 %",
-              "80 %",
-              "31,5 %",
-              "50 %"
+              "80",
+              "55",
+              "31,5",
+              "50"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Autour de 80 % : la France est presque entièrement urbanisée."
           }
         },
@@ -88,15 +86,14 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
           "paragraphText": "Exemple de villes créées pendant la période antique : Marseille, Aix-en-Provence, Toulouse, Narbonne, Lyon, Paris, Poitiers, Angers, Nîmes, Arras.\nElles se caractérisent par l'activité commerciale.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p01_q3",
-            "type": "mcq",
-            "prompt": "Laquelle de ces villes est une création de la période antique ?",
+            "type": "fill_words",
+            "prompt": "La ville de ___ est une création de la période antique.",
             "options": [
-              "Troyes",
-              "Vitré",
               "Marseille",
-              "Metz"
+              "Troyes",
+              "Vitré"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Marseille est antique ; Troyes, Vitré et Metz appartiennent à la vague médiévale."
           }
         },
@@ -199,41 +196,38 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p01_q1",
-          "type": "mcq",
-          "prompt": "L'urbanisation française est-elle un phénomène récent ?",
+          "type": "true_false",
+          "prompt": "L'urbanisation française est un phénomène récent, qui date de l'après-guerre.",
           "options": [
-            "Non, elle est très ancienne et remonte à l'Antiquité",
-            "Oui, elle date de l'après-guerre",
-            "Oui, elle date de 1960",
-            "La leçon ne le précise pas"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Les exercices de la leçon classent comme fausse l'affirmation d'une urbanisation française récente en Europe."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : l'urbanisation française est très ancienne, elle remonte à l'Antiquité."
         },
         {
           "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p01_q2",
-          "type": "mcq",
-          "prompt": "Le taux d'urbanisation de la France se situe aujourd'hui autour de :",
+          "type": "fill_words",
+          "prompt": "Le taux d'urbanisation de la France se situe aujourd'hui autour de ___ %.",
           "options": [
-            "55 %",
-            "80 %",
-            "31,5 %",
-            "50 %"
+            "80",
+            "55",
+            "31,5",
+            "50"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Autour de 80 % : la France est presque entièrement urbanisée."
         },
         {
           "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p01_q3",
-          "type": "mcq",
-          "prompt": "Laquelle de ces villes est une création de la période antique ?",
+          "type": "fill_words",
+          "prompt": "La ville de ___ est une création de la période antique.",
           "options": [
-            "Troyes",
-            "Vitré",
             "Marseille",
-            "Metz"
+            "Troyes",
+            "Vitré"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Marseille est antique ; Troyes, Vitré et Metz appartiennent à la vague médiévale."
         },
         {
@@ -351,15 +345,15 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
           "paragraphText": "C'est à partir de la révolution industrielle que le phénomène urbain s'accélère en France.\nLes ruraux quittent les campagnes pour les localités industrielles, afin d'améliorer leur condition de vie et de travail.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p02_q2",
-            "type": "mcq",
-            "prompt": "Le phénomène urbain s'accélère en France à partir :",
+            "type": "fill_words",
+            "prompt": "Le phénomène urbain s'accélère en France à partir de la révolution ___.",
             "options": [
-              "De l'Antiquité",
-              "De la révolution industrielle",
-              "Du Moyen Âge",
-              "Des années 1975"
+              "industrielle",
+              "française",
+              "agricole",
+              "numérique"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La révolution industrielle est le tournant : les unités industrielles attirent les ruraux."
           }
         },
@@ -372,16 +366,14 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
           "paragraphText": "Repère : déjà en 1930, environ 50 % de la population française était urbaine.\nC'est au recensement de 1931 que les urbains dépassent pour la première fois les ruraux.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p02_q3",
-            "type": "mcq",
-            "prompt": "En 1930, la part de la population urbaine en France est de :",
+            "type": "true_false",
+            "prompt": "En 1930, la moitié de la population française vit en ville.",
             "options": [
-              "25 %",
-              "79 %",
-              "50 %",
-              "80 %"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "50 % en 1930, puis 79 % en 1999 : la progression se lit dans ces deux repères."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : en 1930, la part de la population urbaine atteint 50 %."
           }
         },
         {
@@ -435,15 +427,15 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
           "paragraphText": "Repère : l'accélération de l'urbanisation en France débute avec la deuxième révolution industrielle, vers 1850.\nAu XIXe siècle, l'amélioration des conditions de vie dans les villes donne un autre élan à l'urbanisation.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p02_q6",
-            "type": "mcq",
-            "prompt": "L'accélération urbaine débute avec la deuxième révolution industrielle en :",
+            "type": "fill_words",
+            "prompt": "L'accélération urbaine débute avec la deuxième révolution industrielle, vers ___.",
             "options": [
+              "1850",
               "1492",
               "1789",
-              "1850",
               "1945"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "1850 : c'est la date repère donnée par la leçon pour la deuxième révolution industrielle."
           }
         },
@@ -496,29 +488,27 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p02_q2",
-          "type": "mcq",
-          "prompt": "Le phénomène urbain s'accélère en France à partir :",
+          "type": "fill_words",
+          "prompt": "Le phénomène urbain s'accélère en France à partir de la révolution ___.",
           "options": [
-            "De l'Antiquité",
-            "De la révolution industrielle",
-            "Du Moyen Âge",
-            "Des années 1975"
+            "industrielle",
+            "française",
+            "agricole",
+            "numérique"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La révolution industrielle est le tournant : les unités industrielles attirent les ruraux."
         },
         {
           "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p02_q3",
-          "type": "mcq",
-          "prompt": "En 1930, la part de la population urbaine en France est de :",
+          "type": "true_false",
+          "prompt": "En 1930, la moitié de la population française vit en ville.",
           "options": [
-            "25 %",
-            "79 %",
-            "50 %",
-            "80 %"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "50 % en 1930, puis 79 % en 1999 : la progression se lit dans ces deux repères."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : en 1930, la part de la population urbaine atteint 50 %."
         },
         {
           "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p02_q4",
@@ -548,15 +538,15 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p02_q6",
-          "type": "mcq",
-          "prompt": "L'accélération urbaine débute avec la deuxième révolution industrielle en :",
+          "type": "fill_words",
+          "prompt": "L'accélération urbaine débute avec la deuxième révolution industrielle, vers ___.",
           "options": [
+            "1850",
             "1492",
             "1789",
-            "1850",
             "1945"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "1850 : c'est la date repère donnée par la leçon pour la deuxième révolution industrielle."
         },
         {
@@ -614,13 +604,13 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
           "paragraphText": "• Trente Glorieuses : période de 1945 à 1975 pendant laquelle la croissance urbaine est très accélérée.\nLe baby-boom des années 1960 et la croissance économique alimentent l'augmentation du nombre de citadins.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p03_q1",
-            "type": "mcq",
-            "prompt": "Les Trente Glorieuses couvrent la période :",
+            "type": "fill_words",
+            "prompt": "Les Trente Glorieuses couvrent la période 1945-___.",
             "options": [
-              "1945-1975",
-              "1850-1900",
-              "1975-2000",
-              "1492-1789"
+              "1975",
+              "1960",
+              "1990",
+              "2000"
             ],
             "correctAnswerIndex": 0,
             "explanation": "De l'après-guerre à 1975 : c'est la deuxième phase du processus, celle de l'explosion urbaine."
@@ -677,15 +667,15 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
           "paragraphText": "• Espaces périurbains : communes rurales situées en périphérie des grandes agglomérations.\nIls accueillent des gens qui quittent les banlieues ou le centre-ville, mais travaillent à la ville.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p03_q4",
-            "type": "mcq",
-            "prompt": "Les espaces périurbains sont :",
+            "type": "fill_words",
+            "prompt": "Les espaces ___ sont des communes rurales situées en périphérie des grandes agglomérations.",
             "options": [
-              "Le centre des grandes villes",
-              "Des quartiers anciens classés",
-              "Des déserts faiblement peuplés",
-              "Des communes rurales situées en périphérie des grandes agglomérations"
+              "périurbains",
+              "centraux",
+              "désertiques",
+              "portuaires"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Habiter une commune rurale de périphérie en travaillant en ville : voilà le périurbain."
           }
         },
@@ -698,16 +688,14 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
           "paragraphText": "Exemple de basculement signalé par la leçon : depuis 1982, les communes urbaines perdent des habitants au profit des communes rurales.\nC'est le signe du développement du périurbain dans tout le pays.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p03_q5",
-            "type": "mcq",
-            "prompt": "Depuis 1982, selon les recensements cités :",
+            "type": "true_false",
+            "prompt": "Depuis 1982, les communes rurales perdent des habitants au profit des communes urbaines.",
             "options": [
-              "Les campagnes perdent tous leurs habitants",
-              "Les communes urbaines perdent des habitants au profit des communes rurales",
-              "L'immigration étrangère explose",
-              "La fécondité augmente fortement"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Renversement historique : après des siècles d'exode rural, ce sont les communes urbaines qui perdent des habitants."
+            "explanation": "Faux : c'est l'inverse ; les communes urbaines perdent des habitants au profit des communes rurales (périurbanisation)."
           }
         },
         {
@@ -767,13 +755,13 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p03_q1",
-          "type": "mcq",
-          "prompt": "Les Trente Glorieuses couvrent la période :",
+          "type": "fill_words",
+          "prompt": "Les Trente Glorieuses couvrent la période 1945-___.",
           "options": [
-            "1945-1975",
-            "1850-1900",
-            "1975-2000",
-            "1492-1789"
+            "1975",
+            "1960",
+            "1990",
+            "2000"
           ],
           "correctAnswerIndex": 0,
           "explanation": "De l'après-guerre à 1975 : c'est la deuxième phase du processus, celle de l'explosion urbaine."
@@ -806,29 +794,27 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p03_q4",
-          "type": "mcq",
-          "prompt": "Les espaces périurbains sont :",
+          "type": "fill_words",
+          "prompt": "Les espaces ___ sont des communes rurales situées en périphérie des grandes agglomérations.",
           "options": [
-            "Le centre des grandes villes",
-            "Des quartiers anciens classés",
-            "Des déserts faiblement peuplés",
-            "Des communes rurales situées en périphérie des grandes agglomérations"
+            "périurbains",
+            "centraux",
+            "désertiques",
+            "portuaires"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Habiter une commune rurale de périphérie en travaillant en ville : voilà le périurbain."
         },
         {
           "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p03_q5",
-          "type": "mcq",
-          "prompt": "Depuis 1982, selon les recensements cités :",
+          "type": "true_false",
+          "prompt": "Depuis 1982, les communes rurales perdent des habitants au profit des communes urbaines.",
           "options": [
-            "Les campagnes perdent tous leurs habitants",
-            "Les communes urbaines perdent des habitants au profit des communes rurales",
-            "L'immigration étrangère explose",
-            "La fécondité augmente fortement"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Renversement historique : après des siècles d'exode rural, ce sont les communes urbaines qui perdent des habitants."
+          "explanation": "Faux : c'est l'inverse ; les communes urbaines perdent des habitants au profit des communes rurales (périurbanisation)."
         },
         {
           "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p03_q6",
@@ -919,15 +905,15 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
           "paragraphText": "• Macrocéphalie urbaine : suprématie d'une ville, ici Paris, par sa taille exceptionnelle par rapport aux autres villes du réseau urbain.\nParis domine largement toutes les autres villes françaises.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p04_q2",
-            "type": "mcq",
-            "prompt": "La macrocéphalie urbaine désigne :",
+            "type": "fill_words",
+            "prompt": "La ___ urbaine désigne la suprématie de Paris, due à sa taille exceptionnelle.",
             "options": [
-              "L'équilibre entre les villes françaises",
-              "La suprématie parisienne par sa taille exceptionnelle",
-              "La répartition égale des métropoles",
-              "Le déclin de Paris"
+              "macrocéphalie",
+              "transition",
+              "dissymétrie",
+              "périurbanisation"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Les géographes appellent macrocéphalie urbaine la suprématie de Paris par sa taille exceptionnelle."
           }
         },
@@ -961,15 +947,15 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
           "paragraphText": "Exemple chiffré de la leçon : Paris s'étend sur 105,40 km², avec 2 141 000 habitants en 2019 et 20 arrondissements.\nC'est la cinquième ville de l'Union européenne.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p04_q4",
-            "type": "mcq",
-            "prompt": "Combien d'arrondissements compte Paris, selon la leçon ?",
+            "type": "fill_words",
+            "prompt": "Selon la leçon, Paris compte ___ arrondissements.",
             "options": [
+              "20",
               "10",
               "12",
-              "105",
-              "20"
+              "105"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "20 arrondissements (quartiers) composent la ville de Paris."
           }
         },
@@ -982,16 +968,14 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
           "paragraphText": "Les deux autres grandes villes citées sont Lyon, avec 1,8 million d'habitants, et Marseille, avec 1,6 million.\nL'écart avec l'aire urbaine parisienne (12 475 808 habitants en 2014) illustre la macrocéphalie.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p04_q5",
-            "type": "mcq",
-            "prompt": "Après Paris, les deux grandes villes citées par la leçon sont :",
+            "type": "true_false",
+            "prompt": "Après Paris, les deux grandes villes citées par la leçon sont Lille et Bordeaux.",
             "options": [
-              "Lille et Bordeaux",
-              "Lyon (1,8 million) et Marseille (1,6 million)",
-              "Toulouse et Rennes",
-              "Nantes et Strasbourg"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Lyon puis Marseille : leurs effectifs restent très inférieurs à ceux de Paris."
+            "explanation": "Faux : ce sont Lyon (1,8 million d'habitants) et Marseille (1,6 million)."
           }
         },
         {
@@ -1064,15 +1048,15 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p04_q2",
-          "type": "mcq",
-          "prompt": "La macrocéphalie urbaine désigne :",
+          "type": "fill_words",
+          "prompt": "La ___ urbaine désigne la suprématie de Paris, due à sa taille exceptionnelle.",
           "options": [
-            "L'équilibre entre les villes françaises",
-            "La suprématie parisienne par sa taille exceptionnelle",
-            "La répartition égale des métropoles",
-            "Le déclin de Paris"
+            "macrocéphalie",
+            "transition",
+            "dissymétrie",
+            "périurbanisation"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Les géographes appellent macrocéphalie urbaine la suprématie de Paris par sa taille exceptionnelle."
         },
         {
@@ -1090,29 +1074,27 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p04_q4",
-          "type": "mcq",
-          "prompt": "Combien d'arrondissements compte Paris, selon la leçon ?",
+          "type": "fill_words",
+          "prompt": "Selon la leçon, Paris compte ___ arrondissements.",
           "options": [
+            "20",
             "10",
             "12",
-            "105",
-            "20"
+            "105"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "20 arrondissements (quartiers) composent la ville de Paris."
         },
         {
           "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p04_q5",
-          "type": "mcq",
-          "prompt": "Après Paris, les deux grandes villes citées par la leçon sont :",
+          "type": "true_false",
+          "prompt": "Après Paris, les deux grandes villes citées par la leçon sont Lille et Bordeaux.",
           "options": [
-            "Lille et Bordeaux",
-            "Lyon (1,8 million) et Marseille (1,6 million)",
-            "Toulouse et Rennes",
-            "Nantes et Strasbourg"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Lyon puis Marseille : leurs effectifs restent très inférieurs à ceux de Paris."
+          "explanation": "Faux : ce sont Lyon (1,8 million d'habitants) et Marseille (1,6 million)."
         },
         {
           "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p04_q6",
@@ -1182,16 +1164,14 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
           "paragraphText": "• Dissymétrie Est-Ouest : déséquilibre du réseau urbain français entre un Est très urbanisé et un Ouest plus rural.\nElle n'existait pas au XVIIIe siècle et s'est renforcée au cours du XIXe siècle.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p05_q1",
-            "type": "mcq",
-            "prompt": "La dissymétrie Est-Ouest désigne :",
+            "type": "true_false",
+            "prompt": "La dissymétrie Est-Ouest oppose un Est urbain à un Ouest resté plus rural.",
             "options": [
-              "Le contraste entre un Est urbain et un Ouest resté plus rural",
-              "L'égalité parfaite entre les deux moitiés du pays",
-              "La suprématie de Bordeaux sur Paris",
-              "La disparition des villes de l'Est"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "France urbaine à l'Est, France plus rurale à l'Ouest : c'est le contraste décrit par la leçon."
+            "explanation": "Vrai : l'Est s'est industrialisé et urbanisé au XIXe siècle, l'Ouest est resté plus rural."
           }
         },
         {
@@ -1203,15 +1183,15 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
           "paragraphText": "Sur les 116 villes de plus de 50 000 habitants, 76 se trouvent dans la partie orientale du territoire.\nSur les 15 plus grandes agglomérations, 12 sont situées dans la portion Est.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p05_q2",
-            "type": "mcq",
-            "prompt": "Sur 116 villes de plus de 50 000 habitants, combien sont à l'Est ?",
+            "type": "fill_words",
+            "prompt": "Sur 116 villes françaises de plus de 50 000 habitants, ___ sont à l'Est.",
             "options": [
-              "12",
               "76",
+              "12",
               "40",
               "95"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "76 villes sur 116 : la majorité des grandes villes est orientale."
           }
         },
@@ -1224,15 +1204,15 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
           "paragraphText": "Seuls Bordeaux et Toulouse parviennent à se développer dans la partie Ouest.\nToutes les autres grandes métropoles se trouvent à l'Est.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p05_q3",
-            "type": "mcq",
-            "prompt": "Les deux grandes villes qui se développent dans l'Ouest sont :",
+            "type": "fill_words",
+            "prompt": "Dans l'Ouest, les deux grandes villes qui se développent sont Bordeaux et ___.",
             "options": [
-              "Lyon et Rennes",
-              "Lille et Marseille",
-              "Bordeaux et Toulouse",
-              "Nantes et Limoges"
+              "Toulouse",
+              "Lyon",
+              "Lille",
+              "Marseille"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Bordeaux et Toulouse sont les exceptions occidentales citées par la leçon."
           }
         },
@@ -1335,41 +1315,39 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p05_q1",
-          "type": "mcq",
-          "prompt": "La dissymétrie Est-Ouest désigne :",
+          "type": "true_false",
+          "prompt": "La dissymétrie Est-Ouest oppose un Est urbain à un Ouest resté plus rural.",
           "options": [
-            "Le contraste entre un Est urbain et un Ouest resté plus rural",
-            "L'égalité parfaite entre les deux moitiés du pays",
-            "La suprématie de Bordeaux sur Paris",
-            "La disparition des villes de l'Est"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "France urbaine à l'Est, France plus rurale à l'Ouest : c'est le contraste décrit par la leçon."
+          "explanation": "Vrai : l'Est s'est industrialisé et urbanisé au XIXe siècle, l'Ouest est resté plus rural."
         },
         {
           "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p05_q2",
-          "type": "mcq",
-          "prompt": "Sur 116 villes de plus de 50 000 habitants, combien sont à l'Est ?",
+          "type": "fill_words",
+          "prompt": "Sur 116 villes françaises de plus de 50 000 habitants, ___ sont à l'Est.",
           "options": [
-            "12",
             "76",
+            "12",
             "40",
             "95"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "76 villes sur 116 : la majorité des grandes villes est orientale."
         },
         {
           "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p05_q3",
-          "type": "mcq",
-          "prompt": "Les deux grandes villes qui se développent dans l'Ouest sont :",
+          "type": "fill_words",
+          "prompt": "Dans l'Ouest, les deux grandes villes qui se développent sont Bordeaux et ___.",
           "options": [
-            "Lyon et Rennes",
-            "Lille et Marseille",
-            "Bordeaux et Toulouse",
-            "Nantes et Limoges"
+            "Toulouse",
+            "Lyon",
+            "Lille",
+            "Marseille"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Bordeaux et Toulouse sont les exceptions occidentales citées par la leçon."
         },
         {
@@ -1466,13 +1444,13 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
           "paragraphText": "• Aire urbaine : ensemble continu formé par un pôle urbain et par sa couronne périurbaine.\nLe pôle urbain est une unité urbaine offrant plus de 5 000 emplois.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p06_q1",
-            "type": "mcq",
-            "prompt": "Une aire urbaine est formée :",
+            "type": "fill_words",
+            "prompt": "Une aire urbaine est formée d'un pôle urbain et de sa couronne ___.",
             "options": [
-              "D'un pôle urbain et de sa couronne périurbaine",
-              "D'un village et de ses hameaux",
-              "De deux capitales rivales",
-              "D'une seule commune rurale"
+              "périurbaine",
+              "royale",
+              "littorale",
+              "forestière"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Pôle plus couronne : c'est la définition exacte de la leçon."
@@ -1529,16 +1507,14 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
           "paragraphText": "Exemple chiffré : parmi les 354 aires urbaines, on distingue 12 aires métropolitaines.\nElles ont au moins 500 000 habitants et concentrent au moins 20 000 cadres des fonctions métropolitaines.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p06_q4",
-            "type": "mcq",
-            "prompt": "Une aire métropolitaine compte au minimum :",
+            "type": "true_false",
+            "prompt": "Une aire métropolitaine compte au minimum 50 000 habitants.",
             "options": [
-              "200 000 habitants",
-              "50 000 habitants",
-              "5 000 emplois",
-              "500 000 habitants et 20 000 cadres des fonctions métropolitaines"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "500 000 habitants et 20 000 cadres : ce sont les deux seuils des aires métropolitaines."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : il faut au moins 500 000 habitants et 20 000 cadres des fonctions métropolitaines."
           }
         },
         {
@@ -1571,15 +1547,15 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
           "paragraphText": "Piège : le pôle urbain se définit par l'emploi (plus de 5 000 emplois), l'aire métropolitaine par la population et les cadres (500 000 habitants, 20 000 cadres).\nCe sont deux seuils différents, pour deux notions différentes.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p06_q6",
-            "type": "mcq",
-            "prompt": "Le pôle urbain est une unité urbaine offrant :",
+            "type": "fill_words",
+            "prompt": "Le pôle urbain est une unité urbaine offrant plus de ___ emplois.",
             "options": [
-              "Au moins 20 000 cadres",
-              "Au moins 500 000 habitants",
-              "Plus de 5 000 emplois",
-              "Plus de 50 000 habitants"
+              "5 000",
+              "500",
+              "50 000",
+              "500 000"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Plus de 5 000 emplois pour le pôle ; 500 000 habitants pour l'aire métropolitaine : ne pas confondre."
           }
         },
@@ -1619,13 +1595,13 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p06_q1",
-          "type": "mcq",
-          "prompt": "Une aire urbaine est formée :",
+          "type": "fill_words",
+          "prompt": "Une aire urbaine est formée d'un pôle urbain et de sa couronne ___.",
           "options": [
-            "D'un pôle urbain et de sa couronne périurbaine",
-            "D'un village et de ses hameaux",
-            "De deux capitales rivales",
-            "D'une seule commune rurale"
+            "périurbaine",
+            "royale",
+            "littorale",
+            "forestière"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Pôle plus couronne : c'est la définition exacte de la leçon."
@@ -1658,16 +1634,14 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p06_q4",
-          "type": "mcq",
-          "prompt": "Une aire métropolitaine compte au minimum :",
+          "type": "true_false",
+          "prompt": "Une aire métropolitaine compte au minimum 50 000 habitants.",
           "options": [
-            "200 000 habitants",
-            "50 000 habitants",
-            "5 000 emplois",
-            "500 000 habitants et 20 000 cadres des fonctions métropolitaines"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "500 000 habitants et 20 000 cadres : ce sont les deux seuils des aires métropolitaines."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : il faut au moins 500 000 habitants et 20 000 cadres des fonctions métropolitaines."
         },
         {
           "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p06_q5",
@@ -1684,15 +1658,15 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p06_q6",
-          "type": "mcq",
-          "prompt": "Le pôle urbain est une unité urbaine offrant :",
+          "type": "fill_words",
+          "prompt": "Le pôle urbain est une unité urbaine offrant plus de ___ emplois.",
           "options": [
-            "Au moins 20 000 cadres",
-            "Au moins 500 000 habitants",
-            "Plus de 5 000 emplois",
-            "Plus de 50 000 habitants"
+            "5 000",
+            "500",
+            "50 000",
+            "500 000"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Plus de 5 000 emplois pour le pôle ; 500 000 habitants pour l'aire métropolitaine : ne pas confondre."
         },
         {
@@ -1771,15 +1745,15 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
           "paragraphText": "Parmi les problèmes socio-économiques : la pénurie de logements et le caractère inadéquat d'une partie de ceux qui sont disponibles.\nS'y ajoutent le taux élevé de chômage et l'insuffisance des services sociaux de base.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p07_q2",
-            "type": "mcq",
-            "prompt": "La pénurie de logements est classée par la leçon parmi :",
+            "type": "fill_words",
+            "prompt": "La pénurie de logements est un problème ___.",
             "options": [
-              "Les disparités entre les villes",
-              "Les problèmes socio-économiques",
-              "Les phénomènes de pollution",
-              "Les solutions aux problèmes urbains"
+              "socio-économique",
+              "environnemental",
+              "climatique",
+              "religieux"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Logements, eau, chômage, services sociaux : c'est la rubrique socio-économique."
           }
         },
@@ -1792,15 +1766,15 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
           "paragraphText": "Exemple daté donné par la leçon : dès 1979, à Vaulx-en-Velin, ont lieu les premiers affrontements entre forces de l'ordre et groupes de jeunes.\nC'est l'apparition de la violence urbaine en France, avec ses conséquences sociales et politiques.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p07_q3",
-            "type": "mcq",
-            "prompt": "Les premiers affrontements de la violence urbaine en France ont lieu :",
+            "type": "fill_words",
+            "prompt": "Les premiers affrontements de la violence urbaine en France ont lieu à Vaulx-en-Velin dès ___.",
             "options": [
-              "À Paris en 2010",
-              "À Marseille en 2021",
-              "À Vaulx-en-Velin dès 1979",
-              "À Lyon en 1960"
+              "1979",
+              "1960",
+              "2010",
+              "2021"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Vaulx-en-Velin, 1979 : c'est le repère de l'apparition de la violence urbaine."
           }
         },
@@ -1855,16 +1829,14 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
           "paragraphText": "Piège : les exercices demandent de juger l'affirmation « la France connaît un taux de criminalité accru ».\nLa leçon cite bien la montée de la criminalité et le phénomène du terrorisme parmi les problèmes socio-économiques.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p07_q6",
-            "type": "mcq",
-            "prompt": "La montée de la criminalité fait-elle partie des problèmes urbains français selon la leçon ?",
+            "type": "true_false",
+            "prompt": "Selon la leçon, la montée de la criminalité, avec le phénomène du terrorisme, fait partie des problèmes urbains en France.",
             "options": [
-              "Non, la leçon n'en parle pas",
-              "Non, elle diminue partout",
-              "Oui, avec le phénomène du terrorisme",
-              "Oui, mais uniquement à la campagne"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Montée de la criminalité et terrorisme figurent dans la liste des problèmes socio-économiques."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : la leçon range la criminalité et le terrorisme parmi les problèmes urbains."
           }
         },
         {
@@ -1916,28 +1888,28 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p07_q2",
-          "type": "mcq",
-          "prompt": "La pénurie de logements est classée par la leçon parmi :",
+          "type": "fill_words",
+          "prompt": "La pénurie de logements est un problème ___.",
           "options": [
-            "Les disparités entre les villes",
-            "Les problèmes socio-économiques",
-            "Les phénomènes de pollution",
-            "Les solutions aux problèmes urbains"
+            "socio-économique",
+            "environnemental",
+            "climatique",
+            "religieux"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Logements, eau, chômage, services sociaux : c'est la rubrique socio-économique."
         },
         {
           "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p07_q3",
-          "type": "mcq",
-          "prompt": "Les premiers affrontements de la violence urbaine en France ont lieu :",
+          "type": "fill_words",
+          "prompt": "Les premiers affrontements de la violence urbaine en France ont lieu à Vaulx-en-Velin dès ___.",
           "options": [
-            "À Paris en 2010",
-            "À Marseille en 2021",
-            "À Vaulx-en-Velin dès 1979",
-            "À Lyon en 1960"
+            "1979",
+            "1960",
+            "2010",
+            "2021"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Vaulx-en-Velin, 1979 : c'est le repère de l'apparition de la violence urbaine."
         },
         {
@@ -1968,16 +1940,14 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p07_q6",
-          "type": "mcq",
-          "prompt": "La montée de la criminalité fait-elle partie des problèmes urbains français selon la leçon ?",
+          "type": "true_false",
+          "prompt": "Selon la leçon, la montée de la criminalité, avec le phénomène du terrorisme, fait partie des problèmes urbains en France.",
           "options": [
-            "Non, la leçon n'en parle pas",
-            "Non, elle diminue partout",
-            "Oui, avec le phénomène du terrorisme",
-            "Oui, mais uniquement à la campagne"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Montée de la criminalité et terrorisme figurent dans la liste des problèmes socio-économiques."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : la leçon range la criminalité et le terrorisme parmi les problèmes urbains."
         },
         {
           "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p07_relier",
@@ -2076,15 +2046,15 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
           "paragraphText": "Exemple de dispositif : la création de « zones franches » bénéficiant d'aides à la création d'emplois.\nElles visent les quartiers en difficulté ciblés par les politiques de la ville.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p08_q3",
-            "type": "mcq",
-            "prompt": "Les zones franches bénéficient :",
+            "type": "fill_words",
+            "prompt": "Les zones franches bénéficient d'aides à la création d'___.",
             "options": [
-              "D'exonérations pour les pollueurs",
-              "D'aides à la délocalisation",
-              "D'aides à la création d'emplois",
-              "D'aides à la spéculation"
+              "emplois",
+              "embouteillages",
+              "impôts",
+              "amendes"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Aides à la création d'emplois : c'est le contenu du dispositif cité."
           }
         },
@@ -2118,16 +2088,14 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
           "paragraphText": "Solutions à la pollution urbaine : la réglementation du chauffage et du trafic routier.\nIl faut aussi agir sur les sources de la pollution agricole et industrielle et lutter contre le réchauffement climatique pour diminuer les gaz à effet de serre.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p08_q5",
-            "type": "mcq",
-            "prompt": "Laquelle de ces actions lutte contre la pollution urbaine ?",
+            "type": "true_false",
+            "prompt": "Développer le chauffage au bois sans contrôle aide à lutter contre la pollution urbaine.",
             "options": [
-              "L'augmentation du trafic routier",
-              "La réglementation du chauffage et du trafic routier",
-              "La suppression des transports en commun",
-              "L'extension du chauffage au bois sans contrôle"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Réglementer chauffage et trafic répond directement aux sources de particules fines citées dans les problèmes."
+            "explanation": "Faux : le chauffage au bois émet des particules fines ; on lutte contre la pollution en réglementant le chauffage et le trafic routier."
           }
         },
         {
@@ -2139,15 +2107,15 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
           "paragraphText": "Piège : les politiques de la ville existent depuis la fin des années 1970.\nElles ont été élaborées en particulier pour les quartiers en difficulté, qu'elles classent en Zones urbaines sensibles.",
           "exercise": {
             "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p08_q6",
-            "type": "mcq",
-            "prompt": "Les politiques de la ville sont élaborées :",
+            "type": "fill_words",
+            "prompt": "Les politiques de la ville sont élaborées depuis la fin des années ___, pour les quartiers en difficulté.",
             "options": [
-              "Uniquement pour les centres-villes riches",
-              "Depuis 2020 seulement",
-              "Depuis la fin des années 1970, pour les quartiers en difficulté",
-              "Sans aucun classement de quartiers"
+              "1970",
+              "1940",
+              "1990",
+              "2010"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Fin des années 1970 et quartiers en difficulté : ce sont la date et la cible de la leçon."
           }
         },
@@ -2213,15 +2181,15 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p08_q3",
-          "type": "mcq",
-          "prompt": "Les zones franches bénéficient :",
+          "type": "fill_words",
+          "prompt": "Les zones franches bénéficient d'aides à la création d'___.",
           "options": [
-            "D'exonérations pour les pollueurs",
-            "D'aides à la délocalisation",
-            "D'aides à la création d'emplois",
-            "D'aides à la spéculation"
+            "emplois",
+            "embouteillages",
+            "impôts",
+            "amendes"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Aides à la création d'emplois : c'est le contenu du dispositif cité."
         },
         {
@@ -2239,28 +2207,26 @@ export const GEO_1ERE_T2_L02_URBANISATION_PAYS_DEVELOPPES: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p08_q5",
-          "type": "mcq",
-          "prompt": "Laquelle de ces actions lutte contre la pollution urbaine ?",
+          "type": "true_false",
+          "prompt": "Développer le chauffage au bois sans contrôle aide à lutter contre la pollution urbaine.",
           "options": [
-            "L'augmentation du trafic routier",
-            "La réglementation du chauffage et du trafic routier",
-            "La suppression des transports en commun",
-            "L'extension du chauffage au bois sans contrôle"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Réglementer chauffage et trafic répond directement aux sources de particules fines citées dans les problèmes."
+          "explanation": "Faux : le chauffage au bois émet des particules fines ; on lutte contre la pollution en réglementant le chauffage et le trafic routier."
         },
         {
           "id": "premiere_hg_geographie_t2_l02_urbanisation_pays_developpes_p08_q6",
-          "type": "mcq",
-          "prompt": "Les politiques de la ville sont élaborées :",
+          "type": "fill_words",
+          "prompt": "Les politiques de la ville sont élaborées depuis la fin des années ___, pour les quartiers en difficulté.",
           "options": [
-            "Uniquement pour les centres-villes riches",
-            "Depuis 2020 seulement",
-            "Depuis la fin des années 1970, pour les quartiers en difficulté",
-            "Sans aucun classement de quartiers"
+            "1970",
+            "1940",
+            "1990",
+            "2010"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Fin des années 1970 et quartiers en difficulté : ce sont la date et la cible de la leçon."
         },
         {

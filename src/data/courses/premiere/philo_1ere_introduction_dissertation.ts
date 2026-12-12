@@ -45,15 +45,14 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
           "paragraphText": "• Introduction de la dissertation : étape initiale de la rédaction de la dissertation philosophique.\nElle consiste à poser clairement le problème du sujet.",
           "exercise": {
             "id": "premiere_philo_methodologie_l05_introduction_dissertation_p01_q1",
-            "type": "mcq",
-            "prompt": "L’introduction de la dissertation philosophique est :",
+            "type": "fill_words",
+            "prompt": "L’introduction est l’étape ___ de la rédaction de la dissertation philosophique.",
             "options": [
-              "La dernière partie de la dissertation",
-              "L’étape initiale de la rédaction de la dissertation philosophique",
-              "La phase préparatoire du sujet",
-              "Le bilan de la discussion"
+              "initiale",
+              "finale",
+              "facultative"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Étape initiale de la rédaction : définition de la leçon."
           }
         },
@@ -66,15 +65,14 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
           "paragraphText": "L’introduction consiste à poser clairement le problème du sujet.\nLe problème est la difficulté intellectuelle à surmonter, dont la résolution va susciter une argumentation.",
           "exercise": {
             "id": "premiere_philo_methodologie_l05_introduction_dissertation_p01_q2",
-            "type": "mcq",
-            "prompt": "L’introduction consiste à :",
+            "type": "fill_words",
+            "prompt": "L’introduction de la dissertation consiste à poser clairement le ___ du sujet.",
             "options": [
-              "Prendre position sur l’intérêt du texte",
-              "Développer les axes d’analyse",
-              "Poser clairement le problème du sujet",
-              "Conclure le débat engagé"
+              "problème",
+              "bilan",
+              "verdict"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Poser clairement le problème : fonction de l’introduction selon la leçon."
           }
         },
@@ -129,16 +127,14 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
           "paragraphText": "Exemple : des élèves de Première viennent d’étudier l’essai de problématisation.\nIls s’informent maintenant sur les éléments constitutifs de l’introduction, la manière de les agencer et de construire celle-ci.",
           "exercise": {
             "id": "premiere_philo_methodologie_l05_introduction_dissertation_p01_q5",
-            "type": "mcq",
-            "prompt": "Pour rédiger l’introduction de la dissertation philosophique, on s’appuie sur une étape préparatoire déjà étudiée :",
+            "type": "true_false",
+            "prompt": "Pour rédiger l’introduction de la dissertation, on s’appuie sur l’essai de problématisation.",
             "options": [
-              "La conclusion du commentaire",
-              "L’essai de problématisation",
-              "La méthode de lecture de texte",
-              "La critique du texte"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L’essai de problématisation prépare la dissertation : il fournit le problème et ses aspects."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l’essai de problématisation, phase préparatoire, fournit le problème et ses aspects repris dans l’introduction."
           }
         },
         {
@@ -177,28 +173,26 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_philo_methodologie_l05_introduction_dissertation_p01_q1",
-          "type": "mcq",
-          "prompt": "L’introduction de la dissertation philosophique est :",
+          "type": "fill_words",
+          "prompt": "L’introduction est l’étape ___ de la rédaction de la dissertation philosophique.",
           "options": [
-            "La dernière partie de la dissertation",
-            "L’étape initiale de la rédaction de la dissertation philosophique",
-            "La phase préparatoire du sujet",
-            "Le bilan de la discussion"
+            "initiale",
+            "finale",
+            "facultative"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Étape initiale de la rédaction : définition de la leçon."
         },
         {
           "id": "premiere_philo_methodologie_l05_introduction_dissertation_p01_q2",
-          "type": "mcq",
-          "prompt": "L’introduction consiste à :",
+          "type": "fill_words",
+          "prompt": "L’introduction de la dissertation consiste à poser clairement le ___ du sujet.",
           "options": [
-            "Prendre position sur l’intérêt du texte",
-            "Développer les axes d’analyse",
-            "Poser clairement le problème du sujet",
-            "Conclure le débat engagé"
+            "problème",
+            "bilan",
+            "verdict"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Poser clairement le problème : fonction de l’introduction selon la leçon."
         },
         {
@@ -229,16 +223,14 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_methodologie_l05_introduction_dissertation_p01_q5",
-          "type": "mcq",
-          "prompt": "Pour rédiger l’introduction de la dissertation philosophique, on s’appuie sur une étape préparatoire déjà étudiée :",
+          "type": "true_false",
+          "prompt": "Pour rédiger l’introduction de la dissertation, on s’appuie sur l’essai de problématisation.",
           "options": [
-            "La conclusion du commentaire",
-            "L’essai de problématisation",
-            "La méthode de lecture de texte",
-            "La critique du texte"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L’essai de problématisation prépare la dissertation : il fournit le problème et ses aspects."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l’essai de problématisation, phase préparatoire, fournit le problème et ses aspects repris dans l’introduction."
         },
         {
           "id": "premiere_philo_methodologie_l05_introduction_dissertation_p01_relier",
@@ -315,15 +307,14 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
           "paragraphText": "La leçon intitule cette partie « L’amorce ou la généralité ».\nLes deux termes désignent donc le même premier élément de l’introduction.",
           "exercise": {
             "id": "premiere_philo_methodologie_l05_introduction_dissertation_p02_q2",
-            "type": "mcq",
-            "prompt": "Dans l’introduction d’une dissertation philosophique, que désigne la « généralité » ?",
+            "type": "fill_words",
+            "prompt": "Dans l’introduction d’une dissertation, la généralité est aussi appelée l’___.",
             "options": [
-              "Les aspects du problème",
-              "L’amorce",
-              "Le problème du sujet",
-              "La structuration des axes"
+              "amorce",
+              "antithèse",
+              "ouverture"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Amorce ou généralité : le titre de la partie les donne comme équivalents."
           }
         },
@@ -357,15 +348,14 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
           "paragraphText": "Piège : ouvrir par une idée générale sans lien avec le sujet.\nL’amorce doit situer le sujet : pour le progrès technique, le constat sur les sciences et techniques conduit directement au problème de la technique nuisible.",
           "exercise": {
             "id": "premiere_philo_methodologie_l05_introduction_dissertation_p02_q4",
-            "type": "mcq",
-            "prompt": "Une bonne amorce, selon la leçon, doit :",
+            "type": "fill_words",
+            "prompt": "Une bonne amorce doit ___ le sujet.",
             "options": [
-              "Prendre position sur le sujet",
-              "Annoncer les axes d’analyse",
-              "Résumer le développement",
-              "Situer le sujet"
+              "situer",
+              "résoudre",
+              "conclure"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Situer le sujet est la fonction définissant l’amorce."
           }
         },
@@ -378,16 +368,14 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
           "paragraphText": "Méthode : pour ouvrir l’introduction, choisir l’une des formes prévues par la leçon.\nUne idée, un constat, une définition ou des idées opposées, à condition qu’elle situe le sujet traité.",
           "exercise": {
             "id": "premiere_philo_methodologie_l05_introduction_dissertation_p02_q5",
-            "type": "mcq",
-            "prompt": "Quelle forme ne figure pas parmi les amorces prévues par la leçon ?",
+            "type": "true_false",
+            "prompt": "Une citation du bilan de la discussion est une bonne amorce pour l’introduction.",
             "options": [
-              "Une citation du bilan de la discussion",
-              "Une idée qui situe le sujet",
-              "Un constat qui situe le sujet",
-              "Des idées opposées qui situent le sujet"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Idée, constat, définition et idées opposées sont les quatre formes prévues ; le bilan relève de la conclusion."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : l’amorce est une idée, un constat, une définition ou des idées opposées qui situent le sujet ; le bilan appartient à la conclusion."
           }
         },
         {
@@ -439,15 +427,14 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_methodologie_l05_introduction_dissertation_p02_q2",
-          "type": "mcq",
-          "prompt": "Dans l’introduction d’une dissertation philosophique, que désigne la « généralité » ?",
+          "type": "fill_words",
+          "prompt": "Dans l’introduction d’une dissertation, la généralité est aussi appelée l’___.",
           "options": [
-            "Les aspects du problème",
-            "L’amorce",
-            "Le problème du sujet",
-            "La structuration des axes"
+            "amorce",
+            "antithèse",
+            "ouverture"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Amorce ou généralité : le titre de la partie les donne comme équivalents."
         },
         {
@@ -465,29 +452,26 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_methodologie_l05_introduction_dissertation_p02_q4",
-          "type": "mcq",
-          "prompt": "Une bonne amorce, selon la leçon, doit :",
+          "type": "fill_words",
+          "prompt": "Une bonne amorce doit ___ le sujet.",
           "options": [
-            "Prendre position sur le sujet",
-            "Annoncer les axes d’analyse",
-            "Résumer le développement",
-            "Situer le sujet"
+            "situer",
+            "résoudre",
+            "conclure"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Situer le sujet est la fonction définissant l’amorce."
         },
         {
           "id": "premiere_philo_methodologie_l05_introduction_dissertation_p02_q5",
-          "type": "mcq",
-          "prompt": "Quelle forme ne figure pas parmi les amorces prévues par la leçon ?",
+          "type": "true_false",
+          "prompt": "Une citation du bilan de la discussion est une bonne amorce pour l’introduction.",
           "options": [
-            "Une citation du bilan de la discussion",
-            "Une idée qui situe le sujet",
-            "Un constat qui situe le sujet",
-            "Des idées opposées qui situent le sujet"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Idée, constat, définition et idées opposées sont les quatre formes prévues ; le bilan relève de la conclusion."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : l’amorce est une idée, un constat, une définition ou des idées opposées qui situent le sujet ; le bilan appartient à la conclusion."
         },
         {
           "id": "premiere_philo_methodologie_l05_introduction_dissertation_p02_relier",
@@ -543,15 +527,14 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
           "paragraphText": "• Problème : difficulté intellectuelle liée au sujet, dont la résolution va susciter une argumentation.\nDans l’introduction, il est annoncé par l’amorce.",
           "exercise": {
             "id": "premiere_philo_methodologie_l05_introduction_dissertation_p03_q1",
-            "type": "mcq",
-            "prompt": "Le problème, dans l’introduction de la dissertation, est :",
+            "type": "fill_words",
+            "prompt": "Le problème est la difficulté intellectuelle liée au sujet, dont la résolution suscite une ___.",
             "options": [
-              "Une question qui annonce un axe",
-              "La difficulté intellectuelle liée au sujet, dont la résolution suscite une argumentation",
-              "Un constat qui situe le sujet",
-              "La prise de position personnelle"
+              "argumentation",
+              "récitation",
+              "traduction"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Difficulté intellectuelle à résoudre par l’argumentation : définition reprise de la problématisation."
           }
         },
@@ -564,16 +547,14 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
           "paragraphText": "La leçon précise que le problème est annoncé par l’amorce.\nL’amorce situe le sujet, puis conduit à l’énoncé du problème.",
           "exercise": {
             "id": "premiere_philo_methodologie_l05_introduction_dissertation_p03_q2",
-            "type": "mcq",
-            "prompt": "Le problème est annoncé par :",
+            "type": "true_false",
+            "prompt": "Dans l’introduction de la dissertation, le problème est annoncé par l’amorce.",
             "options": [
-              "Les aspects du problème",
-              "La conclusion",
-              "L’amorce",
-              "Les axes d’analyse"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L’amorce annonce le problème : ordre des éléments dans l’introduction."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l’amorce situe le sujet et conduit à l’énoncé du problème, suivi de ses aspects."
           }
         },
         {
@@ -606,13 +587,12 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
           "paragraphText": "Étude parcellaire du sujet « L’autre est-il absolument mon ennemi ? ».\n• L’autre : le semblable, le prochain\n• Absolument : forcément, toujours\n• Ennemi : celui qui cherche à me nuire, me détruire",
           "exercise": {
             "id": "premiere_philo_methodologie_l05_introduction_dissertation_p03_q4",
-            "type": "mcq",
-            "prompt": "Dans le sujet « L’autre est-il absolument mon ennemi ? », le mot « absolument » se définit, selon le contexte, par :",
+            "type": "fill_words",
+            "prompt": "Dans le sujet « L’autre est-il absolument mon ennemi ? », le mot « absolument » signifie forcément, ___.",
             "options": [
-              "Forcément, toujours",
-              "Le semblable, le prochain",
-              "Celui qui cherche à me nuire",
-              "Un facteur de développement"
+              "toujours",
+              "jamais",
+              "parfois"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Absolument : forcément, toujours."
@@ -696,29 +676,26 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_philo_methodologie_l05_introduction_dissertation_p03_q1",
-          "type": "mcq",
-          "prompt": "Le problème, dans l’introduction de la dissertation, est :",
+          "type": "fill_words",
+          "prompt": "Le problème est la difficulté intellectuelle liée au sujet, dont la résolution suscite une ___.",
           "options": [
-            "Une question qui annonce un axe",
-            "La difficulté intellectuelle liée au sujet, dont la résolution suscite une argumentation",
-            "Un constat qui situe le sujet",
-            "La prise de position personnelle"
+            "argumentation",
+            "récitation",
+            "traduction"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Difficulté intellectuelle à résoudre par l’argumentation : définition reprise de la problématisation."
         },
         {
           "id": "premiere_philo_methodologie_l05_introduction_dissertation_p03_q2",
-          "type": "mcq",
-          "prompt": "Le problème est annoncé par :",
+          "type": "true_false",
+          "prompt": "Dans l’introduction de la dissertation, le problème est annoncé par l’amorce.",
           "options": [
-            "Les aspects du problème",
-            "La conclusion",
-            "L’amorce",
-            "Les axes d’analyse"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L’amorce annonce le problème : ordre des éléments dans l’introduction."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l’amorce situe le sujet et conduit à l’énoncé du problème, suivi de ses aspects."
         },
         {
           "id": "premiere_philo_methodologie_l05_introduction_dissertation_p03_q3",
@@ -735,13 +712,12 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_methodologie_l05_introduction_dissertation_p03_q4",
-          "type": "mcq",
-          "prompt": "Dans le sujet « L’autre est-il absolument mon ennemi ? », le mot « absolument » se définit, selon le contexte, par :",
+          "type": "fill_words",
+          "prompt": "Dans le sujet « L’autre est-il absolument mon ennemi ? », le mot « absolument » signifie forcément, ___.",
           "options": [
-            "Forcément, toujours",
-            "Le semblable, le prochain",
-            "Celui qui cherche à me nuire",
-            "Un facteur de développement"
+            "toujours",
+            "jamais",
+            "parfois"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Absolument : forcément, toujours."
@@ -848,15 +824,14 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
           "paragraphText": "Méthode : mettre en ordre les aspects du problème, le problème et l’amorce.\nL’ordre de rédaction est : amorce, puis problème, puis aspects du problème.",
           "exercise": {
             "id": "premiere_philo_methodologie_l05_introduction_dissertation_p04_q2",
-            "type": "mcq",
-            "prompt": "L’ordre correct des éléments dans l’introduction est :",
+            "type": "fill_words",
+            "prompt": "Dans l’introduction de la dissertation, on présente d’abord l’___, puis le problème, puis ses aspects.",
             "options": [
-              "Problème, aspects, amorce",
-              "Amorce, problème, aspects du problème",
-              "Aspects, amorce, problème",
-              "Problème, amorce, aspects"
+              "amorce",
+              "antithèse",
+              "enjeu"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Amorce d’abord, problème ensuite, aspects enfin."
           }
         },
@@ -869,15 +844,14 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
           "paragraphText": "Dans une introduction sur le progrès technique, l’amorce se termine sur un renversement.\n« Malheureusement, cette évolution de la technoscience s’accompagne souvent d’une réelle menace pour l’humanité entière. » Cette phrase conduit à l’énoncé du problème.",
           "exercise": {
             "id": "premiere_philo_methodologie_l05_introduction_dissertation_p04_q3",
-            "type": "mcq",
-            "prompt": "Après le constat du progrès vertigineux des techniques, l’introduction ajoute : « Malheureusement, cette évolution de la technoscience s’accompagne souvent d’une réelle menace pour l’humanité entière. » Cette phrase sert à :",
+            "type": "fill_words",
+            "prompt": "Après un constat sur le progrès des techniques, la phrase « Malheureusement, cette évolution s’accompagne d’une réelle menace pour l’humanité » fait passer de l’amorce à l’énoncé du ___.",
             "options": [
-              "Conclure la dissertation",
-              "Annoncer un axe développé",
-              "Passer de l’amorce à l’énoncé du problème",
-              "Définir la technoscience"
+              "problème",
+              "bilan",
+              "développement"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Elle fait la transition entre le constat de l’amorce et la question du problème."
           }
         },
@@ -911,16 +885,14 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
           "paragraphText": "Piège : développer dès l’introduction les arguments des axes d’analyse.\nL’introduction annonce les axes par les aspects en questions ; leur développement appartient au corps de la dissertation.",
           "exercise": {
             "id": "premiere_philo_methodologie_l05_introduction_dissertation_p04_q5",
-            "type": "mcq",
-            "prompt": "Que faut-il éviter dans la rédaction de l’introduction ?",
+            "type": "true_false",
+            "prompt": "Dans l’introduction, il faut développer les arguments des axes plutôt que les annoncer par des questions.",
             "options": [
-              "Développer les arguments des axes au lieu de les annoncer par des questions",
-              "Commencer par une amorce",
-              "Énoncer le problème du sujet",
-              "Formuler les aspects en questions"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Annoncer par les aspects, oui ; développer les axes, non."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : l’introduction annonce les axes par des questions (les aspects du problème) ; les arguments sont développés ensuite."
           }
         },
         {
@@ -993,28 +965,26 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_methodologie_l05_introduction_dissertation_p04_q2",
-          "type": "mcq",
-          "prompt": "L’ordre correct des éléments dans l’introduction est :",
+          "type": "fill_words",
+          "prompt": "Dans l’introduction de la dissertation, on présente d’abord l’___, puis le problème, puis ses aspects.",
           "options": [
-            "Problème, aspects, amorce",
-            "Amorce, problème, aspects du problème",
-            "Aspects, amorce, problème",
-            "Problème, amorce, aspects"
+            "amorce",
+            "antithèse",
+            "enjeu"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Amorce d’abord, problème ensuite, aspects enfin."
         },
         {
           "id": "premiere_philo_methodologie_l05_introduction_dissertation_p04_q3",
-          "type": "mcq",
-          "prompt": "Après le constat du progrès vertigineux des techniques, l’introduction ajoute : « Malheureusement, cette évolution de la technoscience s’accompagne souvent d’une réelle menace pour l’humanité entière. » Cette phrase sert à :",
+          "type": "fill_words",
+          "prompt": "Après un constat sur le progrès des techniques, la phrase « Malheureusement, cette évolution s’accompagne d’une réelle menace pour l’humanité » fait passer de l’amorce à l’énoncé du ___.",
           "options": [
-            "Conclure la dissertation",
-            "Annoncer un axe développé",
-            "Passer de l’amorce à l’énoncé du problème",
-            "Définir la technoscience"
+            "problème",
+            "bilan",
+            "développement"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Elle fait la transition entre le constat de l’amorce et la question du problème."
         },
         {
@@ -1032,16 +1002,14 @@ export const PHILO_1ERE_L05_INTRODUCTION_DISSERTATION: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_methodologie_l05_introduction_dissertation_p04_q5",
-          "type": "mcq",
-          "prompt": "Que faut-il éviter dans la rédaction de l’introduction ?",
+          "type": "true_false",
+          "prompt": "Dans l’introduction, il faut développer les arguments des axes plutôt que les annoncer par des questions.",
           "options": [
-            "Développer les arguments des axes au lieu de les annoncer par des questions",
-            "Commencer par une amorce",
-            "Énoncer le problème du sujet",
-            "Formuler les aspects en questions"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Annoncer par les aspects, oui ; développer les axes, non."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : l’introduction annonce les axes par des questions (les aspects du problème) ; les arguments sont développés ensuite."
         },
         {
           "id": "premiere_philo_methodologie_l05_introduction_dissertation_p04_q6",

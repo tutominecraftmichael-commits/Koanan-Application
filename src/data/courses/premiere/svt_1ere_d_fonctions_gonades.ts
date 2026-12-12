@@ -62,16 +62,14 @@ export const SVT_1ERE_D_L02_FONCTIONS_GONADES: CurriculumChapter = {
           "paragraphText": "Résultats : le lot castré est stérile, avec régression des caractères sexuels primaires et secondaires.\nLe lot aux spermiductes ligaturés est lui aussi stérile, mais ses caractères sexuels sont maintenus.",
           "exercise": {
             "id": "premiere_d_svt_l02_fonctions_gonades_p01_q2",
-            "type": "mcq",
-            "prompt": "La castration et la ligature des spermiductes ont en commun de provoquer :",
+            "type": "true_false",
+            "prompt": "La castration et la ligature des spermiductes provoquent toutes deux la stérilité.",
             "options": [
-              "La disparition des testicules",
-              "La stérilité",
-              "La régression des caractères sexuels dans les deux cas",
-              "Une production accrue de gamètes"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Analyse de la leçon : la castration et la ligature des spermiductes entraînent la stérilité chez le rat pubère."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : mais après une ligature, les testicules continuent à sécréter la testostérone, et les caractères sexuels se maintiennent."
           }
         },
         {
@@ -83,16 +81,15 @@ export const SVT_1ERE_D_L02_FONCTIONS_GONADES: CurriculumChapter = {
           "paragraphText": "• Rôle exocrine des testicules : production des gamètes mâles.\nCes gamètes sont véhiculés par les spermiductes, d’où la stérilité quand ils sont ligaturés ou quand les testicules sont retirés.",
           "exercise": {
             "id": "premiere_d_svt_l02_fonctions_gonades_p01_q3",
-            "type": "mcq",
-            "prompt": "Le rôle exocrine des testicules est :",
+            "type": "fill_words",
+            "prompt": "La production des gamètes mâles, véhiculés par les spermiductes, est le rôle ___ des testicules.",
             "options": [
-              "La sécrétion de testostérone dans le sang",
-              "La production des gamètes mâles, véhiculés par les spermiductes",
-              "Le maintien des caractères sexuels",
-              "La gestation"
+              "exocrine",
+              "endocrine",
+              "digestif"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L’interprétation de la leçon : les testicules produisent les gamètes mâles — c’est leur rôle exocrine."
+            "correctAnswerIndex": 0,
+            "explanation": "Rôle exocrine : production des gamètes, évacués par des conduits ; rôle endocrine : sécrétion de testostérone dans le sang."
           }
         },
         {
@@ -104,16 +101,15 @@ export const SVT_1ERE_D_L02_FONCTIONS_GONADES: CurriculumChapter = {
           "paragraphText": "Les extraits testiculaires maintiennent les caractères sexuels car ils contiennent une hormone appelée testostérone.\nLa testostérone est sécrétée par les cellules de Leydig des testicules.",
           "exercise": {
             "id": "premiere_d_svt_l02_fonctions_gonades_p01_q4",
-            "type": "mcq",
-            "prompt": "La testostérone est sécrétée par :",
+            "type": "fill_words",
+            "prompt": "La testostérone est sécrétée par les cellules de ___.",
             "options": [
-              "Les cellules de Sertoli",
-              "Les vésicules séminales",
-              "Les cellules de Leydig",
-              "Les spermatogonies"
+              "Leydig",
+              "Sertoli",
+              "Langerhans"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La testostérone est produite par les cellules de Leydig, ou cellules interstitielles, situées entre les tubes séminifères."
+            "correctAnswerIndex": 0,
+            "explanation": "Les cellules de Leydig, situées entre les tubes séminifères, sécrètent la testostérone."
           }
         },
         {
@@ -186,42 +182,38 @@ export const SVT_1ERE_D_L02_FONCTIONS_GONADES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l02_fonctions_gonades_p01_q2",
-          "type": "mcq",
-          "prompt": "La castration et la ligature des spermiductes ont en commun de provoquer :",
+          "type": "true_false",
+          "prompt": "La castration et la ligature des spermiductes provoquent toutes deux la stérilité.",
           "options": [
-            "La disparition des testicules",
-            "La stérilité",
-            "La régression des caractères sexuels dans les deux cas",
-            "Une production accrue de gamètes"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Analyse de la leçon : la castration et la ligature des spermiductes entraînent la stérilité chez le rat pubère."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : mais après une ligature, les testicules continuent à sécréter la testostérone, et les caractères sexuels se maintiennent."
         },
         {
           "id": "premiere_d_svt_l02_fonctions_gonades_p01_q3",
-          "type": "mcq",
-          "prompt": "Le rôle exocrine des testicules est :",
+          "type": "fill_words",
+          "prompt": "La production des gamètes mâles, véhiculés par les spermiductes, est le rôle ___ des testicules.",
           "options": [
-            "La sécrétion de testostérone dans le sang",
-            "La production des gamètes mâles, véhiculés par les spermiductes",
-            "Le maintien des caractères sexuels",
-            "La gestation"
+            "exocrine",
+            "endocrine",
+            "digestif"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L’interprétation de la leçon : les testicules produisent les gamètes mâles — c’est leur rôle exocrine."
+          "correctAnswerIndex": 0,
+          "explanation": "Rôle exocrine : production des gamètes, évacués par des conduits ; rôle endocrine : sécrétion de testostérone dans le sang."
         },
         {
           "id": "premiere_d_svt_l02_fonctions_gonades_p01_q4",
-          "type": "mcq",
-          "prompt": "La testostérone est sécrétée par :",
+          "type": "fill_words",
+          "prompt": "La testostérone est sécrétée par les cellules de ___.",
           "options": [
-            "Les cellules de Sertoli",
-            "Les vésicules séminales",
-            "Les cellules de Leydig",
-            "Les spermatogonies"
+            "Leydig",
+            "Sertoli",
+            "Langerhans"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La testostérone est produite par les cellules de Leydig, ou cellules interstitielles, situées entre les tubes séminifères."
+          "correctAnswerIndex": 0,
+          "explanation": "Les cellules de Leydig, situées entre les tubes séminifères, sécrètent la testostérone."
         },
         {
           "id": "premiere_d_svt_l02_fonctions_gonades_p01_q5",
@@ -311,16 +303,15 @@ export const SVT_1ERE_D_L02_FONCTIONS_GONADES: CurriculumChapter = {
           "paragraphText": "• Glande endocrine : glande dont le produit de sécrétion est déversé dans le sang.\n• Glande exocrine : glande dont le produit de sécrétion est excrété.",
           "exercise": {
             "id": "premiere_d_svt_l02_fonctions_gonades_p02_q2",
-            "type": "mcq",
-            "prompt": "Une glande endocrine déverse son produit :",
+            "type": "fill_words",
+            "prompt": "Une glande endocrine déverse son produit dans le ___.",
             "options": [
-              "Dans un canal excréteur",
-              "À l’extérieur du corps",
-              "Dans le sang",
-              "Dans les trompes"
+              "sang",
+              "canal excréteur",
+              "milieu extérieur"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La leçon définit la glande endocrine par le déversement de sa sécrétion dans le sang."
+            "correctAnswerIndex": 0,
+            "explanation": "Une glande endocrine libère ses hormones directement dans le sang ; une glande exocrine déverse son produit dans un canal."
           }
         },
         {
@@ -353,16 +344,15 @@ export const SVT_1ERE_D_L02_FONCTIONS_GONADES: CurriculumChapter = {
           "paragraphText": "• Caractères sexuels secondaires : ensemble des traits visibles qui permettent de distinguer le mâle de la femelle chez les animaux.",
           "exercise": {
             "id": "premiere_d_svt_l02_fonctions_gonades_p02_q4",
-            "type": "mcq",
-            "prompt": "Les caractères sexuels secondaires sont :",
+            "type": "fill_words",
+            "prompt": "Les traits visibles qui distinguent le mâle de la femelle sont les caractères sexuels ___.",
             "options": [
-              "Les voies génitales",
-              "Les gonades elles-mêmes",
-              "L’ensemble des traits visibles qui distinguent le mâle de la femelle",
-              "Les gamètes mâles et femelles"
+              "secondaires",
+              "primaires",
+              "tertiaires"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La leçon les définit comme les traits visibles qui distinguent le mâle de la femelle."
+            "correctAnswerIndex": 0,
+            "explanation": "Les caractères sexuels primaires sont les voies génitales ; les secondaires sont les traits visibles (pilosité, voix, crête…)."
           }
         },
         {
@@ -374,16 +364,14 @@ export const SVT_1ERE_D_L02_FONCTIONS_GONADES: CurriculumChapter = {
           "paragraphText": "Chez le rat impubère castré, la leçon observe la régression des caractères sexuels primaires et la non-apparition des caractères sexuels secondaires.\nSans hormone, les caractères secondaires ne se développent donc jamais.",
           "exercise": {
             "id": "premiere_d_svt_l02_fonctions_gonades_p02_q5",
-            "type": "mcq",
-            "prompt": "Chez le rat impubère castré, les caractères sexuels secondaires :",
+            "type": "true_false",
+            "prompt": "Chez le rat impubère castré, les caractères sexuels secondaires apparaissent normalement.",
             "options": [
-              "Apparaissent normalement",
-              "N’apparaissent pas",
-              "Apparaissent puis doublent",
-              "Sont remplacés par les caractères primaires"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Résultat du lot impubère castré : non-apparition des caractères sexuels secondaires."
+            "explanation": "Faux : ils n’apparaissent pas, car la testostérone sécrétée par les testicules est nécessaire à leur développement."
           }
         },
         {
@@ -435,16 +423,15 @@ export const SVT_1ERE_D_L02_FONCTIONS_GONADES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l02_fonctions_gonades_p02_q2",
-          "type": "mcq",
-          "prompt": "Une glande endocrine déverse son produit :",
+          "type": "fill_words",
+          "prompt": "Une glande endocrine déverse son produit dans le ___.",
           "options": [
-            "Dans un canal excréteur",
-            "À l’extérieur du corps",
-            "Dans le sang",
-            "Dans les trompes"
+            "sang",
+            "canal excréteur",
+            "milieu extérieur"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La leçon définit la glande endocrine par le déversement de sa sécrétion dans le sang."
+          "correctAnswerIndex": 0,
+          "explanation": "Une glande endocrine libère ses hormones directement dans le sang ; une glande exocrine déverse son produit dans un canal."
         },
         {
           "id": "premiere_d_svt_l02_fonctions_gonades_p02_q3",
@@ -461,29 +448,26 @@ export const SVT_1ERE_D_L02_FONCTIONS_GONADES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l02_fonctions_gonades_p02_q4",
-          "type": "mcq",
-          "prompt": "Les caractères sexuels secondaires sont :",
+          "type": "fill_words",
+          "prompt": "Les traits visibles qui distinguent le mâle de la femelle sont les caractères sexuels ___.",
           "options": [
-            "Les voies génitales",
-            "Les gonades elles-mêmes",
-            "L’ensemble des traits visibles qui distinguent le mâle de la femelle",
-            "Les gamètes mâles et femelles"
+            "secondaires",
+            "primaires",
+            "tertiaires"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La leçon les définit comme les traits visibles qui distinguent le mâle de la femelle."
+          "correctAnswerIndex": 0,
+          "explanation": "Les caractères sexuels primaires sont les voies génitales ; les secondaires sont les traits visibles (pilosité, voix, crête…)."
         },
         {
           "id": "premiere_d_svt_l02_fonctions_gonades_p02_q5",
-          "type": "mcq",
-          "prompt": "Chez le rat impubère castré, les caractères sexuels secondaires :",
+          "type": "true_false",
+          "prompt": "Chez le rat impubère castré, les caractères sexuels secondaires apparaissent normalement.",
           "options": [
-            "Apparaissent normalement",
-            "N’apparaissent pas",
-            "Apparaissent puis doublent",
-            "Sont remplacés par les caractères primaires"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Résultat du lot impubère castré : non-apparition des caractères sexuels secondaires."
+          "explanation": "Faux : ils n’apparaissent pas, car la testostérone sécrétée par les testicules est nécessaire à leur développement."
         },
         {
           "id": "premiere_d_svt_l02_fonctions_gonades_p02_relier",
@@ -560,16 +544,15 @@ export const SVT_1ERE_D_L02_FONCTIONS_GONADES: CurriculumChapter = {
           "paragraphText": "Résultat du lot de rates gravides castrées : avortement quinze jours plus tard.\nAvec des extraits ovariens injectés, au contraire, la gestation se poursuit normalement.",
           "exercise": {
             "id": "premiere_d_svt_l02_fonctions_gonades_p03_q2",
-            "type": "mcq",
-            "prompt": "La castration d’une rate gravide provoque :",
+            "type": "fill_words",
+            "prompt": "La castration d’une rate gravide provoque un ___.",
             "options": [
-              "Une gestation plus longue",
-              "La naissance de petits plus nombreux",
-              "Un avortement",
-              "Aucun effet"
+              "avortement",
+              "allongement de la gestation",
+              "doublement des petits"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Résultat de la leçon : les rates gravides castrées avortent, faute d’hormones ovariennes."
+            "correctAnswerIndex": 0,
+            "explanation": "Sans ovaires, la progestérone n’est plus sécrétée : la gestation ne peut pas se maintenir."
           }
         },
         {
@@ -581,16 +564,15 @@ export const SVT_1ERE_D_L02_FONCTIONS_GONADES: CurriculumChapter = {
           "paragraphText": "Les hormones produites par les ovaires sont les œstrogènes et la progestérone.\nLes œstrogènes sont produits par les follicules et la progestérone est sécrétée par le corps jaune.",
           "exercise": {
             "id": "premiere_d_svt_l02_fonctions_gonades_p03_q3",
-            "type": "mcq",
-            "prompt": "La progestérone est sécrétée par :",
+            "type": "fill_words",
+            "prompt": "Dans l’ovaire, la progestérone est sécrétée par le corps ___.",
             "options": [
-              "Les follicules",
-              "Le corps jaune",
-              "Les trompes",
-              "Les cellules de Leydig"
+              "jaune",
+              "blanc",
+              "strié"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon attribue les œstrogènes aux follicules et la progestérone au corps jaune."
+            "correctAnswerIndex": 0,
+            "explanation": "Après l’ovulation, le follicule rompu devient le corps jaune, qui sécrète la progestérone, hormone du maintien de la gestation."
           }
         },
         {
@@ -602,16 +584,14 @@ export const SVT_1ERE_D_L02_FONCTIONS_GONADES: CurriculumChapter = {
           "paragraphText": "Les extraits ovariens maintiennent les caractères sexuels et permettent la poursuite de la gestation parce qu’ils contiennent des hormones produites par les ovaires.\nAgir ainsi par des substances déversées dans le sang, c’est le rôle endocrine des ovaires.",
           "exercise": {
             "id": "premiere_d_svt_l02_fonctions_gonades_p03_q4",
-            "type": "mcq",
-            "prompt": "Le maintien de la gestation par les extraits ovariens illustre :",
+            "type": "true_false",
+            "prompt": "Chez une rate gravide castrée, le maintien de la gestation par des extraits ovariens illustre le rôle endocrine des ovaires.",
             "options": [
-              "Le rôle exocrine des ovaires",
-              "Le rôle endocrine des ovaires",
-              "Un effet mécanique des trompes",
-              "La production de gamètes"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les hormones des extraits agissent par le sang sur la gestation : rôle endocrine."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : les ovaires agissent par des hormones transportées par le sang."
           }
         },
         {
@@ -684,42 +664,38 @@ export const SVT_1ERE_D_L02_FONCTIONS_GONADES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l02_fonctions_gonades_p03_q2",
-          "type": "mcq",
-          "prompt": "La castration d’une rate gravide provoque :",
+          "type": "fill_words",
+          "prompt": "La castration d’une rate gravide provoque un ___.",
           "options": [
-            "Une gestation plus longue",
-            "La naissance de petits plus nombreux",
-            "Un avortement",
-            "Aucun effet"
+            "avortement",
+            "allongement de la gestation",
+            "doublement des petits"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Résultat de la leçon : les rates gravides castrées avortent, faute d’hormones ovariennes."
+          "correctAnswerIndex": 0,
+          "explanation": "Sans ovaires, la progestérone n’est plus sécrétée : la gestation ne peut pas se maintenir."
         },
         {
           "id": "premiere_d_svt_l02_fonctions_gonades_p03_q3",
-          "type": "mcq",
-          "prompt": "La progestérone est sécrétée par :",
+          "type": "fill_words",
+          "prompt": "Dans l’ovaire, la progestérone est sécrétée par le corps ___.",
           "options": [
-            "Les follicules",
-            "Le corps jaune",
-            "Les trompes",
-            "Les cellules de Leydig"
+            "jaune",
+            "blanc",
+            "strié"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon attribue les œstrogènes aux follicules et la progestérone au corps jaune."
+          "correctAnswerIndex": 0,
+          "explanation": "Après l’ovulation, le follicule rompu devient le corps jaune, qui sécrète la progestérone, hormone du maintien de la gestation."
         },
         {
           "id": "premiere_d_svt_l02_fonctions_gonades_p03_q4",
-          "type": "mcq",
-          "prompt": "Le maintien de la gestation par les extraits ovariens illustre :",
+          "type": "true_false",
+          "prompt": "Chez une rate gravide castrée, le maintien de la gestation par des extraits ovariens illustre le rôle endocrine des ovaires.",
           "options": [
-            "Le rôle exocrine des ovaires",
-            "Le rôle endocrine des ovaires",
-            "Un effet mécanique des trompes",
-            "La production de gamètes"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les hormones des extraits agissent par le sang sur la gestation : rôle endocrine."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : les ovaires agissent par des hormones transportées par le sang."
         },
         {
           "id": "premiere_d_svt_l02_fonctions_gonades_p03_q5",
@@ -809,16 +785,14 @@ export const SVT_1ERE_D_L02_FONCTIONS_GONADES: CurriculumChapter = {
           "paragraphText": "Chaque tube séminifère possède une paroi et une lumière.\nDe la paroi vers la lumière, on trouve des successions de cellules germinales à différents stades de développement : spermatogonies, spermatocytes, spermatides, spermatozoïdes.",
           "exercise": {
             "id": "premiere_d_svt_l02_fonctions_gonades_p04_q2",
-            "type": "mcq",
-            "prompt": "En allant de la paroi vers la lumière d’un tube séminifère, on rencontre dans l’ordre :",
+            "type": "true_false",
+            "prompt": "De la paroi vers la lumière d’un tube séminifère, on rencontre d’abord les spermatozoïdes, puis les spermatogonies.",
             "options": [
-              "Spermatozoïdes puis spermatogonies",
-              "Spermatogonies, spermatocytes, spermatides, puis spermatozoïdes",
-              "Cellules de Leydig uniquement",
-              "Follicules puis corps jaune"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La leçon décrit les stades germinaux de la paroi vers la lumière, jusqu’aux spermatozoïdes."
+            "explanation": "Faux : c’est l’inverse ; les spermatogonies sont contre la paroi, puis viennent les spermatocytes, les spermatides, et les spermatozoïdes dans la lumière."
           }
         },
         {
@@ -830,16 +804,15 @@ export const SVT_1ERE_D_L02_FONCTIONS_GONADES: CurriculumChapter = {
           "paragraphText": "Les amas de cellules germinales sont séparés par des cellules de Sertoli, à l’extrémité desquelles sont accolés des spermatozoïdes.\nDes cellules de Leydig et des vaisseaux sanguins se trouvent entre les tubes séminifères.",
           "exercise": {
             "id": "premiere_d_svt_l02_fonctions_gonades_p04_q3",
-            "type": "mcq",
-            "prompt": "Les cellules de Leydig se trouvent :",
+            "type": "fill_words",
+            "prompt": "Les cellules de Leydig se trouvent ___ les tubes séminifères, avec des vaisseaux sanguins.",
             "options": [
-              "Dans la lumière du tube",
-              "Sur l’ovaire",
-              "Entre les tubes séminifères, avec des vaisseaux sanguins",
-              "Dans l’épididyme"
+              "entre",
+              "dans la lumière de",
+              "à l’intérieur de"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La leçon situe les cellules de Leydig entre les tubes séminifères."
+            "correctAnswerIndex": 0,
+            "explanation": "Les cellules de Leydig occupent le tissu situé entre les tubes séminifères, près des vaisseaux sanguins dans lesquels elles déversent la testostérone."
           }
         },
         {
@@ -851,16 +824,15 @@ export const SVT_1ERE_D_L02_FONCTIONS_GONADES: CurriculumChapter = {
           "paragraphText": "Le testicule est surmonté par l’épididyme, qui contient le cône efférent, suivi par le canal épididymaire, lui-même suivi par le canal déférent.\nC’est la voie de sortie des gamètes formés dans les tubes.",
           "exercise": {
             "id": "premiere_d_svt_l02_fonctions_gonades_p04_q4",
-            "type": "mcq",
-            "prompt": "Après les tubes séminifères et le réseau de Haller, les gamètes passent par :",
+            "type": "fill_words",
+            "prompt": "Après les tubes séminifères et le réseau de Haller, les gamètes passent par l’___, puis par le canal déférent.",
             "options": [
-              "Le corps jaune",
-              "L’épididyme, puis le canal épididymaire et le canal déférent",
-              "Les trompes",
-              "Les follicules"
+              "épididyme",
+              "ovaire",
+              "utérus"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon décrit l’épididyme surmontant le testicule, suivi du canal épididymaire et du canal déférent."
+            "correctAnswerIndex": 0,
+            "explanation": "Les spermatozoïdes gagnent l’épididyme, où ils sont stockés, puis le canal déférent."
           }
         },
         {
@@ -933,42 +905,38 @@ export const SVT_1ERE_D_L02_FONCTIONS_GONADES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l02_fonctions_gonades_p04_q2",
-          "type": "mcq",
-          "prompt": "En allant de la paroi vers la lumière d’un tube séminifère, on rencontre dans l’ordre :",
+          "type": "true_false",
+          "prompt": "De la paroi vers la lumière d’un tube séminifère, on rencontre d’abord les spermatozoïdes, puis les spermatogonies.",
           "options": [
-            "Spermatozoïdes puis spermatogonies",
-            "Spermatogonies, spermatocytes, spermatides, puis spermatozoïdes",
-            "Cellules de Leydig uniquement",
-            "Follicules puis corps jaune"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La leçon décrit les stades germinaux de la paroi vers la lumière, jusqu’aux spermatozoïdes."
+          "explanation": "Faux : c’est l’inverse ; les spermatogonies sont contre la paroi, puis viennent les spermatocytes, les spermatides, et les spermatozoïdes dans la lumière."
         },
         {
           "id": "premiere_d_svt_l02_fonctions_gonades_p04_q3",
-          "type": "mcq",
-          "prompt": "Les cellules de Leydig se trouvent :",
+          "type": "fill_words",
+          "prompt": "Les cellules de Leydig se trouvent ___ les tubes séminifères, avec des vaisseaux sanguins.",
           "options": [
-            "Dans la lumière du tube",
-            "Sur l’ovaire",
-            "Entre les tubes séminifères, avec des vaisseaux sanguins",
-            "Dans l’épididyme"
+            "entre",
+            "dans la lumière de",
+            "à l’intérieur de"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La leçon situe les cellules de Leydig entre les tubes séminifères."
+          "correctAnswerIndex": 0,
+          "explanation": "Les cellules de Leydig occupent le tissu situé entre les tubes séminifères, près des vaisseaux sanguins dans lesquels elles déversent la testostérone."
         },
         {
           "id": "premiere_d_svt_l02_fonctions_gonades_p04_q4",
-          "type": "mcq",
-          "prompt": "Après les tubes séminifères et le réseau de Haller, les gamètes passent par :",
+          "type": "fill_words",
+          "prompt": "Après les tubes séminifères et le réseau de Haller, les gamètes passent par l’___, puis par le canal déférent.",
           "options": [
-            "Le corps jaune",
-            "L’épididyme, puis le canal épididymaire et le canal déférent",
-            "Les trompes",
-            "Les follicules"
+            "épididyme",
+            "ovaire",
+            "utérus"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon décrit l’épididyme surmontant le testicule, suivi du canal épididymaire et du canal déférent."
+          "correctAnswerIndex": 0,
+          "explanation": "Les spermatozoïdes gagnent l’épididyme, où ils sont stockés, puis le canal déférent."
         },
         {
           "id": "premiere_d_svt_l02_fonctions_gonades_p04_q5",
@@ -1037,16 +1005,15 @@ export const SVT_1ERE_D_L02_FONCTIONS_GONADES: CurriculumChapter = {
           "paragraphText": "L’ovaire renferme des follicules à différents stades de développement, entourés de tissu conjonctif dense.\nChaque follicule contient un ovocyte, futur gamète femelle.",
           "exercise": {
             "id": "premiere_d_svt_l02_fonctions_gonades_p05_q1",
-            "type": "mcq",
-            "prompt": "Chaque follicule de l’ovaire contient :",
+            "type": "fill_words",
+            "prompt": "Chaque follicule de l’ovaire contient un ___, futur gamète femelle.",
             "options": [
-              "Un spermatozoïde",
-              "Un ovocyte, futur gamète femelle",
-              "Une cellule de Leydig",
-              "Un tube séminifère"
+              "ovocyte",
+              "spermatozoïde",
+              "corps jaune"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon précise que chaque follicule contient un ovocyte."
+            "correctAnswerIndex": 0,
+            "explanation": "Chaque follicule abrite un ovocyte ; le follicule grandit avec lui jusqu’à l’ovulation."
           }
         },
         {
@@ -1079,16 +1046,15 @@ export const SVT_1ERE_D_L02_FONCTIONS_GONADES: CurriculumChapter = {
           "paragraphText": "Le follicule mûr est caractérisé par la présence d’une cavité en forme de croissant autour de l’ovocyte.\nC’est le follicule de De Graaf, stade final avant la libération de l’ovocyte.",
           "exercise": {
             "id": "premiere_d_svt_l02_fonctions_gonades_p05_q3",
-            "type": "mcq",
-            "prompt": "Le follicule mûr se reconnaît à :",
+            "type": "fill_words",
+            "prompt": "Le follicule mûr se reconnaît à une cavité en forme de ___ autour de l’ovocyte.",
             "options": [
-              "L’absence d’ovocyte",
-              "Une cavité en forme de croissant autour de l’ovocyte",
-              "La présence de spermatozoïdes",
-              "Un tissu musculaire épais"
+              "croissant",
+              "cube",
+              "spirale"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La cavité en forme de croissant caractérise le follicule mûr d’après la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "Dans le follicule mûr, une grande cavité remplie de liquide entoure presque complètement l’ovocyte."
           }
         },
         {
@@ -1100,16 +1066,14 @@ export const SVT_1ERE_D_L02_FONCTIONS_GONADES: CurriculumChapter = {
           "paragraphText": "Le follicule mûr libère l’ovocyte et se transforme en corps jaune.\nLe corps jaune sécrète ensuite la progestérone.",
           "exercise": {
             "id": "premiere_d_svt_l02_fonctions_gonades_p05_q4",
-            "type": "mcq",
-            "prompt": "Après avoir libéré l’ovocyte, le follicule mûr :",
+            "type": "true_false",
+            "prompt": "Après avoir libéré l’ovocyte, le follicule mûr se transforme en corps jaune.",
             "options": [
-              "Disparaît sans trace",
-              "Devient un tube séminifère",
-              "Se transforme en corps jaune",
-              "Se divise en deux ovaires"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La leçon indique que le follicule mûr libère l’ovocyte et se transforme en corps jaune."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le corps jaune sécrète alors la progestérone."
           }
         },
         {
@@ -1169,16 +1133,15 @@ export const SVT_1ERE_D_L02_FONCTIONS_GONADES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_svt_l02_fonctions_gonades_p05_q1",
-          "type": "mcq",
-          "prompt": "Chaque follicule de l’ovaire contient :",
+          "type": "fill_words",
+          "prompt": "Chaque follicule de l’ovaire contient un ___, futur gamète femelle.",
           "options": [
-            "Un spermatozoïde",
-            "Un ovocyte, futur gamète femelle",
-            "Une cellule de Leydig",
-            "Un tube séminifère"
+            "ovocyte",
+            "spermatozoïde",
+            "corps jaune"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon précise que chaque follicule contient un ovocyte."
+          "correctAnswerIndex": 0,
+          "explanation": "Chaque follicule abrite un ovocyte ; le follicule grandit avec lui jusqu’à l’ovulation."
         },
         {
           "id": "premiere_d_svt_l02_fonctions_gonades_p05_q2",
@@ -1195,29 +1158,26 @@ export const SVT_1ERE_D_L02_FONCTIONS_GONADES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l02_fonctions_gonades_p05_q3",
-          "type": "mcq",
-          "prompt": "Le follicule mûr se reconnaît à :",
+          "type": "fill_words",
+          "prompt": "Le follicule mûr se reconnaît à une cavité en forme de ___ autour de l’ovocyte.",
           "options": [
-            "L’absence d’ovocyte",
-            "Une cavité en forme de croissant autour de l’ovocyte",
-            "La présence de spermatozoïdes",
-            "Un tissu musculaire épais"
+            "croissant",
+            "cube",
+            "spirale"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La cavité en forme de croissant caractérise le follicule mûr d’après la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "Dans le follicule mûr, une grande cavité remplie de liquide entoure presque complètement l’ovocyte."
         },
         {
           "id": "premiere_d_svt_l02_fonctions_gonades_p05_q4",
-          "type": "mcq",
-          "prompt": "Après avoir libéré l’ovocyte, le follicule mûr :",
+          "type": "true_false",
+          "prompt": "Après avoir libéré l’ovocyte, le follicule mûr se transforme en corps jaune.",
           "options": [
-            "Disparaît sans trace",
-            "Devient un tube séminifère",
-            "Se transforme en corps jaune",
-            "Se divise en deux ovaires"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La leçon indique que le follicule mûr libère l’ovocyte et se transforme en corps jaune."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le corps jaune sécrète alors la progestérone."
         },
         {
           "id": "premiere_d_svt_l02_fonctions_gonades_p05_q5",

@@ -83,16 +83,15 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "L’ARN est constitué d’acide phosphorique, de sucre et de bases azotées, comme l’ADN.\nMais son sucre est le ribose, l’uracile remplace la thymine et il est monocaténaire.",
           "exercise": {
             "id": "premiere_c_svt_l06_synthese_proteines_p01_q3",
-            "type": "mcq",
-            "prompt": "Dans l’ARN, la thymine est remplacée par :",
+            "type": "fill_words",
+            "prompt": "Dans l’ARN, la thymine est remplacée par l’___.",
             "options": [
-              "La cytosine",
-              "L’uracile",
-              "L’adénine",
-              "La guanine"
+              "uracile",
+              "adénine",
+              "insuline"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Dans l’ARN, l’uracile remplace la thymine."
+            "correctAnswerIndex": 0,
+            "explanation": "L’ARN contient les bases A, U, C et G : l’uracile (U) y remplace la thymine (T) de l’ADN."
           }
         },
         {
@@ -104,16 +103,15 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "• ARN de transfert : ARN qui permet le transport des acides aminés.\nIl place chaque acide aminé à l’endroit qui convient et porte l’acide aminé correspondant à un codon précis de l’ARNm.",
           "exercise": {
             "id": "premiere_c_svt_l06_synthese_proteines_p01_q4",
-            "type": "mcq",
-            "prompt": "L’ARN de transfert assure :",
+            "type": "fill_words",
+            "prompt": "L’ARN de ___ transporte les acides aminés à la bonne place.",
             "options": [
-              "La lecture de l’ARNm",
-              "La copie de l’ADN",
-              "La formation du noyau",
-              "Le transport des acides aminés à la bonne place"
+              "transfert",
+              "réserve",
+              "protection"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "C’est le rôle décrit dans l’analyse de la partie I et confirmé par les activités."
+            "correctAnswerIndex": 0,
+            "explanation": "L’ARN de transfert (ARNt) porte un acide aminé et un anticodon qui reconnaît le codon correspondant de l’ARNm."
           }
         },
         {
@@ -125,16 +123,14 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "Les ribosomes sont de petits granules cytoplasmiques qui se déplacent le long de l’ARN.\nIls jouent le rôle d’ateliers de fabrication des protéines et assurent la lecture de l’ARNm.",
           "exercise": {
             "id": "premiere_c_svt_l06_synthese_proteines_p01_q5",
-            "type": "mcq",
-            "prompt": "Le ribosome assure :",
+            "type": "true_false",
+            "prompt": "Le ribosome assure la lecture de l’ARN messager.",
             "options": [
-              "La copie de l’information dans le noyau",
-              "La fourniture du code génétique",
-              "La lecture de l’ARNm",
-              "Le transport des acides aminés seuls"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le ribosome se déplace le long de l’ARNm et en assure la lecture."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : il avance de codon en codon et assemble les acides aminés apportés par les ARNt."
           }
         },
         {
@@ -220,42 +216,38 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_svt_l06_synthese_proteines_p01_q3",
-          "type": "mcq",
-          "prompt": "Dans l’ARN, la thymine est remplacée par :",
+          "type": "fill_words",
+          "prompt": "Dans l’ARN, la thymine est remplacée par l’___.",
           "options": [
-            "La cytosine",
-            "L’uracile",
-            "L’adénine",
-            "La guanine"
+            "uracile",
+            "adénine",
+            "insuline"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Dans l’ARN, l’uracile remplace la thymine."
+          "correctAnswerIndex": 0,
+          "explanation": "L’ARN contient les bases A, U, C et G : l’uracile (U) y remplace la thymine (T) de l’ADN."
         },
         {
           "id": "premiere_c_svt_l06_synthese_proteines_p01_q4",
-          "type": "mcq",
-          "prompt": "L’ARN de transfert assure :",
+          "type": "fill_words",
+          "prompt": "L’ARN de ___ transporte les acides aminés à la bonne place.",
           "options": [
-            "La lecture de l’ARNm",
-            "La copie de l’ADN",
-            "La formation du noyau",
-            "Le transport des acides aminés à la bonne place"
+            "transfert",
+            "réserve",
+            "protection"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "C’est le rôle décrit dans l’analyse de la partie I et confirmé par les activités."
+          "correctAnswerIndex": 0,
+          "explanation": "L’ARN de transfert (ARNt) porte un acide aminé et un anticodon qui reconnaît le codon correspondant de l’ARNm."
         },
         {
           "id": "premiere_c_svt_l06_synthese_proteines_p01_q5",
-          "type": "mcq",
-          "prompt": "Le ribosome assure :",
+          "type": "true_false",
+          "prompt": "Le ribosome assure la lecture de l’ARN messager.",
           "options": [
-            "La copie de l’information dans le noyau",
-            "La fourniture du code génétique",
-            "La lecture de l’ARNm",
-            "Le transport des acides aminés seuls"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le ribosome se déplace le long de l’ARNm et en assure la lecture."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : il avance de codon en codon et assemble les acides aminés apportés par les ARNt."
         },
         {
           "id": "premiere_c_svt_l06_synthese_proteines_p01_q6",
@@ -345,16 +337,15 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "Le code génétique comprend 64 triplets de nucléotides.\nIl ne désigne qu’une vingtaine d’acides aminés, soit 20 acides aminés spécifiques.",
           "exercise": {
             "id": "premiere_c_svt_l06_synthese_proteines_p02_q2",
-            "type": "mcq",
-            "prompt": "Le nombre de triplets du code génétique est de :",
+            "type": "fill_words",
+            "prompt": "Le code génétique compte ___ triplets.",
             "options": [
-              "3",
               "64",
-              "4",
-              "20"
+              "20",
+              "4"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les résultats de la partie II donnent 64 triplets et une vingtaine d’acides aminés."
+            "correctAnswerIndex": 0,
+            "explanation": "Avec 4 bases prises 3 par 3, on obtient 4 × 4 × 4 = 64 codons."
           }
         },
         {
@@ -366,16 +357,15 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "• Codon initiateur : codon AUG qui débute toute synthèse protéique.\nIl désigne la méthionine.",
           "exercise": {
             "id": "premiere_c_svt_l06_synthese_proteines_p02_q3",
-            "type": "mcq",
-            "prompt": "Le codon initiateur est :",
+            "type": "fill_words",
+            "prompt": "Le codon initiateur est ___, qui désigne la méthionine.",
             "options": [
-              "AUG, désignant la méthionine",
-              "UAG",
+              "AUG",
               "UAA",
               "UGA"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Toute synthèse protéique débute par AUG, codon de la méthionine."
+            "explanation": "AUG marque le début de la traduction ; UAA, UAG et UGA sont des codons stop."
           }
         },
         {
@@ -408,16 +398,14 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "La majorité des acides aminés est désignée par plusieurs codons.\nOn dit que le code génétique est redondant, avec des codons synonymes.",
           "exercise": {
             "id": "premiere_c_svt_l06_synthese_proteines_p02_q5",
-            "type": "mcq",
-            "prompt": "Le code est dit redondant car :",
+            "type": "true_false",
+            "prompt": "Le code génétique est dit redondant, car chaque acide aminé n’a qu’un seul codon.",
             "options": [
-              "Aucun codon ne désigne d’acide aminé",
-              "Il existe plusieurs codons pour un même acide aminé",
-              "Les codons stop sont nombreux",
-              "Chaque acide aminé a un seul codon"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La définition du code redondant dans les activités est l’existence de codons synonymes."
+            "explanation": "Faux : il est redondant parce que plusieurs codons peuvent désigner le même acide aminé."
           }
         },
         {
@@ -490,29 +478,27 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_svt_l06_synthese_proteines_p02_q2",
-          "type": "mcq",
-          "prompt": "Le nombre de triplets du code génétique est de :",
+          "type": "fill_words",
+          "prompt": "Le code génétique compte ___ triplets.",
           "options": [
-            "3",
             "64",
-            "4",
-            "20"
+            "20",
+            "4"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les résultats de la partie II donnent 64 triplets et une vingtaine d’acides aminés."
+          "correctAnswerIndex": 0,
+          "explanation": "Avec 4 bases prises 3 par 3, on obtient 4 × 4 × 4 = 64 codons."
         },
         {
           "id": "premiere_c_svt_l06_synthese_proteines_p02_q3",
-          "type": "mcq",
-          "prompt": "Le codon initiateur est :",
+          "type": "fill_words",
+          "prompt": "Le codon initiateur est ___, qui désigne la méthionine.",
           "options": [
-            "AUG, désignant la méthionine",
-            "UAG",
+            "AUG",
             "UAA",
             "UGA"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Toute synthèse protéique débute par AUG, codon de la méthionine."
+          "explanation": "AUG marque le début de la traduction ; UAA, UAG et UGA sont des codons stop."
         },
         {
           "id": "premiere_c_svt_l06_synthese_proteines_p02_q4",
@@ -529,16 +515,14 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_svt_l06_synthese_proteines_p02_q5",
-          "type": "mcq",
-          "prompt": "Le code est dit redondant car :",
+          "type": "true_false",
+          "prompt": "Le code génétique est dit redondant, car chaque acide aminé n’a qu’un seul codon.",
           "options": [
-            "Aucun codon ne désigne d’acide aminé",
-            "Il existe plusieurs codons pour un même acide aminé",
-            "Les codons stop sont nombreux",
-            "Chaque acide aminé a un seul codon"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La définition du code redondant dans les activités est l’existence de codons synonymes."
+          "explanation": "Faux : il est redondant parce que plusieurs codons peuvent désigner le même acide aminé."
         },
         {
           "id": "premiere_c_svt_l06_synthese_proteines_p02_q6",
@@ -628,16 +612,15 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "L’ARN polymérase se déplace le long du brin matrice en incorporant les nucléotides libres par complémentarité.\nC’est l’enzyme de la transcription.",
           "exercise": {
             "id": "premiere_c_svt_l06_synthese_proteines_p03_q2",
-            "type": "mcq",
-            "prompt": "La transcription est catalysée par :",
+            "type": "fill_words",
+            "prompt": "La transcription est catalysée par l’ARN ___.",
             "options": [
-              "L’ARN polymérase",
-              "Le ribosome",
-              "L’anticodon",
-              "La peptidase seule"
+              "polymérase",
+              "messager",
+              "de transfert"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L’activité lacunaire et l’interprétation nomment l’ARN polymérase comme enzyme de la transcription."
+            "explanation": "L’ARN polymérase lit un brin de l’ADN et assemble les nucléotides complémentaires de l’ARNm."
           }
         },
         {
@@ -649,16 +632,14 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "La molécule d’ADN s’ouvre localement, seulement au niveau de la portion d’information dont la cellule a besoin.\nUn seul brin sert de matrice.",
           "exercise": {
             "id": "premiere_c_svt_l06_synthese_proteines_p03_q3",
-            "type": "mcq",
-            "prompt": "Pendant la transcription, l’ADN :",
+            "type": "true_false",
+            "prompt": "Pendant la transcription, l’ADN s’ouvre localement et un seul de ses brins sert de matrice.",
             "options": [
-              "Se transforme en protéine",
-              "Se copie entièrement en deux ADN",
-              "Disparaît du noyau",
-              "S’ouvre localement et un seul brin sert de matrice"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "L’interprétation précise l’ouverture locale et le brin unique matrice."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l’ARNm est fabriqué par complémentarité avec ce brin."
           }
         },
         {
@@ -712,16 +693,15 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "Exemple d’enchaînement : après sa synthèse dans le noyau, l’ARNm sort du noyau.\nLa synthèse de la protéine se fera ensuite dans le cytoplasme, au niveau du ribosome.",
           "exercise": {
             "id": "premiere_c_svt_l06_synthese_proteines_p03_q6",
-            "type": "mcq",
-            "prompt": "Après la transcription, l’ARNm :",
+            "type": "fill_words",
+            "prompt": "Après la transcription, l’ARNm sort du ___ vers le cytoplasme.",
             "options": [
-              "Détruit les ribosomes",
-              "Reste définitivement dans le noyau",
-              "Sort du noyau vers le cytoplasme",
-              "Se retransforme en ADN"
+              "noyau",
+              "ribosome",
+              "chloroplaste"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Les résultats listent la sortie de l’ARNm du noyau comme deuxième événement."
+            "correctAnswerIndex": 0,
+            "explanation": "L’ARNm est fabriqué dans le noyau, puis il en sort par les pores nucléaires pour être traduit dans le cytoplasme."
           }
         },
         {
@@ -773,29 +753,26 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_svt_l06_synthese_proteines_p03_q2",
-          "type": "mcq",
-          "prompt": "La transcription est catalysée par :",
+          "type": "fill_words",
+          "prompt": "La transcription est catalysée par l’ARN ___.",
           "options": [
-            "L’ARN polymérase",
-            "Le ribosome",
-            "L’anticodon",
-            "La peptidase seule"
+            "polymérase",
+            "messager",
+            "de transfert"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L’activité lacunaire et l’interprétation nomment l’ARN polymérase comme enzyme de la transcription."
+          "explanation": "L’ARN polymérase lit un brin de l’ADN et assemble les nucléotides complémentaires de l’ARNm."
         },
         {
           "id": "premiere_c_svt_l06_synthese_proteines_p03_q3",
-          "type": "mcq",
-          "prompt": "Pendant la transcription, l’ADN :",
+          "type": "true_false",
+          "prompt": "Pendant la transcription, l’ADN s’ouvre localement et un seul de ses brins sert de matrice.",
           "options": [
-            "Se transforme en protéine",
-            "Se copie entièrement en deux ADN",
-            "Disparaît du noyau",
-            "S’ouvre localement et un seul brin sert de matrice"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "L’interprétation précise l’ouverture locale et le brin unique matrice."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l’ARNm est fabriqué par complémentarité avec ce brin."
         },
         {
           "id": "premiere_c_svt_l06_synthese_proteines_p03_q4",
@@ -825,16 +802,15 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_svt_l06_synthese_proteines_p03_q6",
-          "type": "mcq",
-          "prompt": "Après la transcription, l’ARNm :",
+          "type": "fill_words",
+          "prompt": "Après la transcription, l’ARNm sort du ___ vers le cytoplasme.",
           "options": [
-            "Détruit les ribosomes",
-            "Reste définitivement dans le noyau",
-            "Sort du noyau vers le cytoplasme",
-            "Se retransforme en ADN"
+            "noyau",
+            "ribosome",
+            "chloroplaste"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Les résultats listent la sortie de l’ARNm du noyau comme deuxième événement."
+          "correctAnswerIndex": 0,
+          "explanation": "L’ARNm est fabriqué dans le noyau, puis il en sort par les pores nucléaires pour être traduit dans le cytoplasme."
         },
         {
           "id": "premiere_c_svt_l06_synthese_proteines_p03_relier",
@@ -932,16 +908,15 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "• Liaison peptidique : liaison qui s’établit entre les deux acides aminés voisins pendant l’élongation.\nElle construit progressivement la chaîne polypeptidique.",
           "exercise": {
             "id": "premiere_c_svt_l06_synthese_proteines_p04_q3",
-            "type": "mcq",
-            "prompt": "Entre les acides aminés qui se succèdent, il s’établit une liaison :",
+            "type": "fill_words",
+            "prompt": "Entre les acides aminés qui se succèdent dans la chaîne, il s’établit une liaison ___.",
             "options": [
-              "Phosphorée du sol",
-              "Hydrogène du sol",
-              "Peptidique",
-              "Calcique"
+              "peptidique",
+              "ionique",
+              "calcique"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Les acides aminés voisins sont unis par une liaison peptidique."
+            "correctAnswerIndex": 0,
+            "explanation": "La liaison peptidique relie deux acides aminés voisins de la chaîne protéique."
           }
         },
         {
@@ -974,16 +949,14 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "Piège : la traduction ne s’arrête pas à un codon quelconque.\nElle s’arrête lorsque le ribosome rencontre un codon non-sens ou codon stop, ne correspondant à aucun acide aminé.",
           "exercise": {
             "id": "premiere_c_svt_l06_synthese_proteines_p04_q5",
-            "type": "mcq",
-            "prompt": "La terminaison se produit quand le ribosome rencontre :",
+            "type": "true_false",
+            "prompt": "La traduction s’arrête quand le ribosome rencontre le codon AUG.",
             "options": [
-              "Un deuxième ribosome",
-              "La fin de l’ADN",
-              "Le codon initiateur AUG",
-              "Un codon stop, sans acide aminé correspondant"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La traduction s’arrête au codon stop : l’ARNm et la chaîne polypeptidique se dissocient."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : AUG est le codon initiateur ; la traduction s’arrête sur un codon stop (UAA, UAG ou UGA), qui ne correspond à aucun acide aminé."
           }
         },
         {
@@ -995,16 +968,15 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "Exemple : la formation de polysome se range du côté de la traduction.\nLa lecture de l’ARN messager et l’utilisation du code génétique en font aussi partie.",
           "exercise": {
             "id": "premiere_c_svt_l06_synthese_proteines_p04_q6",
-            "type": "mcq",
-            "prompt": "La formation de polysome est classée dans :",
+            "type": "fill_words",
+            "prompt": "La formation de polysomes appartient à l’étape de ___.",
             "options": [
-              "Aucune étape",
-              "La traduction",
-              "La transcription",
-              "La réplication"
+              "traduction",
+              "transcription",
+              "réplication"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Plusieurs ribosomes lisent en même temps le même ARNm : le polysome appartient à la traduction."
+            "correctAnswerIndex": 0,
+            "explanation": "Un polysome est un ARNm lu en même temps par plusieurs ribosomes : cela se passe pendant la traduction, dans le cytoplasme."
           }
         },
         {
@@ -1069,16 +1041,15 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_svt_l06_synthese_proteines_p04_q3",
-          "type": "mcq",
-          "prompt": "Entre les acides aminés qui se succèdent, il s’établit une liaison :",
+          "type": "fill_words",
+          "prompt": "Entre les acides aminés qui se succèdent dans la chaîne, il s’établit une liaison ___.",
           "options": [
-            "Phosphorée du sol",
-            "Hydrogène du sol",
-            "Peptidique",
-            "Calcique"
+            "peptidique",
+            "ionique",
+            "calcique"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Les acides aminés voisins sont unis par une liaison peptidique."
+          "correctAnswerIndex": 0,
+          "explanation": "La liaison peptidique relie deux acides aminés voisins de la chaîne protéique."
         },
         {
           "id": "premiere_c_svt_l06_synthese_proteines_p04_q4",
@@ -1095,29 +1066,26 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_svt_l06_synthese_proteines_p04_q5",
-          "type": "mcq",
-          "prompt": "La terminaison se produit quand le ribosome rencontre :",
+          "type": "true_false",
+          "prompt": "La traduction s’arrête quand le ribosome rencontre le codon AUG.",
           "options": [
-            "Un deuxième ribosome",
-            "La fin de l’ADN",
-            "Le codon initiateur AUG",
-            "Un codon stop, sans acide aminé correspondant"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La traduction s’arrête au codon stop : l’ARNm et la chaîne polypeptidique se dissocient."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : AUG est le codon initiateur ; la traduction s’arrête sur un codon stop (UAA, UAG ou UGA), qui ne correspond à aucun acide aminé."
         },
         {
           "id": "premiere_c_svt_l06_synthese_proteines_p04_q6",
-          "type": "mcq",
-          "prompt": "La formation de polysome est classée dans :",
+          "type": "fill_words",
+          "prompt": "La formation de polysomes appartient à l’étape de ___.",
           "options": [
-            "Aucune étape",
-            "La traduction",
-            "La transcription",
-            "La réplication"
+            "traduction",
+            "transcription",
+            "réplication"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Plusieurs ribosomes lisent en même temps le même ARNm : le polysome appartient à la traduction."
+          "correctAnswerIndex": 0,
+          "explanation": "Un polysome est un ARNm lu en même temps par plusieurs ribosomes : cela se passe pendant la traduction, dans le cytoplasme."
         },
         {
           "id": "premiere_c_svt_l06_synthese_proteines_p04_relier",
@@ -1215,16 +1183,15 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "Dans la vasopressine, le troisième codon donne la phénylalanine.\nC’est la première différence avec l’ocytocine.",
           "exercise": {
             "id": "premiere_c_svt_l06_synthese_proteines_p05_q3",
-            "type": "mcq",
-            "prompt": "Dans la vasopressine, l’isoleucine de l’ocytocine est remplacée par :",
+            "type": "fill_words",
+            "prompt": "Dans la vasopressine, l’isoleucine de l’ocytocine est remplacée par la ___.",
             "options": [
-              "La glycine",
-              "La phénylalanine",
-              "La leucine",
-              "La proline"
+              "phénylalanine",
+              "glycine",
+              "proline"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "En troisième position, la phénylalanine de la vasopressine remplace l’isoleucine de l’ocytocine."
+            "correctAnswerIndex": 0,
+            "explanation": "Au 3e acide aminé, la vasopressine porte la phénylalanine là où l’ocytocine porte l’isoleucine."
           }
         },
         {
@@ -1257,16 +1224,14 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "Piège : les deux hormones sont très proches, pas entièrement différentes.\nElles ne diffèrent que par deux positions, la troisième et la huitième.",
           "exercise": {
             "id": "premiere_c_svt_l06_synthese_proteines_p05_q5",
-            "type": "mcq",
-            "prompt": "L’ocytocine et la vasopressine, deux hormones de 9 acides aminés, diffèrent au niveau :",
+            "type": "true_false",
+            "prompt": "L’ocytocine et la vasopressine, deux hormones de 9 acides aminés, diffèrent au niveau du 3e et du 8e acides aminés.",
             "options": [
-              "Uniquement du premier acide aminé",
-              "D’aucune position",
-              "Du troisième et du huitième acides aminés",
-              "De toutes leurs positions"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Seules les positions 3 et 8 diffèrent : les deux hormones sont très proches."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : la phénylalanine remplace l’isoleucine en 3e position, et l’arginine remplace la leucine en 8e position."
           }
         },
         {
@@ -1278,16 +1243,15 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
           "paragraphText": "Exemple : la chaîne bêta anormale de l’hémoglobine S diffère de la normale au sixième acide aminé, où la valine remplace l’acide glutamique.\nL’origine se situe au niveau de la dix-septième base azotée, où la thymine de l’ADN normal est remplacée par l’adénine dans l’ADN anormal.",
           "exercise": {
             "id": "premiere_c_svt_l06_synthese_proteines_p05_q6",
-            "type": "mcq",
-            "prompt": "Dans l’hémoglobine S, au sixième acide aminé, la valine remplace :",
+            "type": "fill_words",
+            "prompt": "Dans l’hémoglobine S, au sixième acide aminé, la valine remplace l’acide ___.",
             "options": [
-              "L’acide glutamique",
-              "L’histidine",
-              "La leucine",
-              "La proline"
+              "glutamique",
+              "pyruvique",
+              "lactique"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Une seule base changée dans l’ADN fait remplacer l’acide glutamique par la valine en sixième position."
+            "explanation": "Dans l’hémoglobine S de la drépanocytose, la valine remplace l’acide glutamique en 6e position."
           }
         },
         {
@@ -1352,16 +1316,15 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_svt_l06_synthese_proteines_p05_q3",
-          "type": "mcq",
-          "prompt": "Dans la vasopressine, l’isoleucine de l’ocytocine est remplacée par :",
+          "type": "fill_words",
+          "prompt": "Dans la vasopressine, l’isoleucine de l’ocytocine est remplacée par la ___.",
           "options": [
-            "La glycine",
-            "La phénylalanine",
-            "La leucine",
-            "La proline"
+            "phénylalanine",
+            "glycine",
+            "proline"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "En troisième position, la phénylalanine de la vasopressine remplace l’isoleucine de l’ocytocine."
+          "correctAnswerIndex": 0,
+          "explanation": "Au 3e acide aminé, la vasopressine porte la phénylalanine là où l’ocytocine porte l’isoleucine."
         },
         {
           "id": "premiere_c_svt_l06_synthese_proteines_p05_q4",
@@ -1378,29 +1341,26 @@ export const SVT_1ERE_C_L06_SYNTHESE_PROTEINES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_svt_l06_synthese_proteines_p05_q5",
-          "type": "mcq",
-          "prompt": "L’ocytocine et la vasopressine, deux hormones de 9 acides aminés, diffèrent au niveau :",
+          "type": "true_false",
+          "prompt": "L’ocytocine et la vasopressine, deux hormones de 9 acides aminés, diffèrent au niveau du 3e et du 8e acides aminés.",
           "options": [
-            "Uniquement du premier acide aminé",
-            "D’aucune position",
-            "Du troisième et du huitième acides aminés",
-            "De toutes leurs positions"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Seules les positions 3 et 8 diffèrent : les deux hormones sont très proches."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : la phénylalanine remplace l’isoleucine en 3e position, et l’arginine remplace la leucine en 8e position."
         },
         {
           "id": "premiere_c_svt_l06_synthese_proteines_p05_q6",
-          "type": "mcq",
-          "prompt": "Dans l’hémoglobine S, au sixième acide aminé, la valine remplace :",
+          "type": "fill_words",
+          "prompt": "Dans l’hémoglobine S, au sixième acide aminé, la valine remplace l’acide ___.",
           "options": [
-            "L’acide glutamique",
-            "L’histidine",
-            "La leucine",
-            "La proline"
+            "glutamique",
+            "pyruvique",
+            "lactique"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Une seule base changée dans l’ADN fait remplacer l’acide glutamique par la valine en sixième position."
+          "explanation": "Dans l’hémoglobine S de la drépanocytose, la valine remplace l’acide glutamique en 6e position."
         },
         {
           "id": "premiere_c_svt_l06_synthese_proteines_p05_relier",

@@ -45,16 +45,16 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
           "paragraphText": "• Aménagement du territoire : transformation du territoire en vue de la réalisation d'infrastructures économiques et sociales au bénéfice de la population.\nAu lendemain de l'indépendance, il fallait améliorer les conditions de vie des citoyens et impulser le développement.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p01_q1",
-            "type": "mcq",
-            "prompt": "Aménager le territoire consiste à :",
+            "type": "fill_words",
+            "prompt": "Aménager le territoire, c'est ___ le territoire pour réaliser des infrastructures économiques et sociales au bénéfice de la population.",
             "options": [
-              "Découper le pays en circonscriptions",
-              "Transformer le territoire pour réaliser des infrastructures économiques et sociales au bénéfice de la population",
-              "Nommer les préfets et sous-préfets",
-              "Organiser les élections locales"
+              "transformer",
+              "découper",
+              "quitter",
+              "vendre"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition donnée en introduction de la leçon."
+            "explanation": "Aménager, c'est transformer le territoire ; découper le pays en circonscriptions, c'est l'organisation administrative, pas l'aménagement."
           }
         },
         {
@@ -129,16 +129,14 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
           "paragraphText": "Piège : l'aménagement du territoire n'est pas le découpage administratif.\nAménager, c'est transformer et équiper le territoire au bénéfice de la population.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p01_q5",
-            "type": "mcq",
-            "prompt": "Quelle affirmation est fausse selon la leçon ?",
+            "type": "true_false",
+            "prompt": "L'aménagement du territoire, c'est le découpage administratif du pays.",
             "options": [
-              "L'aménagement vise à réduire les disparités régionales",
-              "L'aménagement transforme le territoire au bénéfice de la population",
-              "L'aménagement du territoire, c'est le découpage administratif",
-              "L'aménagement réalise des infrastructures économiques et sociales"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L'aménagement transforme et équipe le territoire ; le découpage administratif est autre chose."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : aménager, c'est transformer le territoire pour réaliser des infrastructures économiques et sociales au bénéfice de la population."
           }
         },
         {
@@ -150,15 +148,15 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
           "paragraphText": "Exemple : le port de San-Pedro a été créé dans le cadre du projet ARSO, aménagement de la région du sud-ouest.\nC'est une réalisation concrète d'aménagement du territoire.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p01_q6",
-            "type": "mcq",
-            "prompt": "Le port de San-Pedro a été créé dans le cadre :",
+            "type": "fill_words",
+            "prompt": "Le port de San-Pedro a été créé dans le cadre du projet ___ d'aménagement du sud-ouest.",
             "options": [
-              "De l'AVB",
-              "Du plan sucrier du Nord",
-              "Du projet ARSO d'aménagement du sud-ouest",
-              "Des fêtes tournantes"
+              "ARSO",
+              "AVB",
+              "PSN",
+              "CIDT"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le port de San-Pedro est une réalisation du projet ARSO, l'aménagement de la région du sud-ouest."
           }
         },
@@ -198,16 +196,16 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
       "exercises": [
         {
           "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p01_q1",
-          "type": "mcq",
-          "prompt": "Aménager le territoire consiste à :",
+          "type": "fill_words",
+          "prompt": "Aménager le territoire, c'est ___ le territoire pour réaliser des infrastructures économiques et sociales au bénéfice de la population.",
           "options": [
-            "Découper le pays en circonscriptions",
-            "Transformer le territoire pour réaliser des infrastructures économiques et sociales au bénéfice de la population",
-            "Nommer les préfets et sous-préfets",
-            "Organiser les élections locales"
+            "transformer",
+            "découper",
+            "quitter",
+            "vendre"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition donnée en introduction de la leçon."
+          "explanation": "Aménager, c'est transformer le territoire ; découper le pays en circonscriptions, c'est l'organisation administrative, pas l'aménagement."
         },
         {
           "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p01_q2",
@@ -250,28 +248,26 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
         },
         {
           "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p01_q5",
-          "type": "mcq",
-          "prompt": "Quelle affirmation est fausse selon la leçon ?",
+          "type": "true_false",
+          "prompt": "L'aménagement du territoire, c'est le découpage administratif du pays.",
           "options": [
-            "L'aménagement vise à réduire les disparités régionales",
-            "L'aménagement transforme le territoire au bénéfice de la population",
-            "L'aménagement du territoire, c'est le découpage administratif",
-            "L'aménagement réalise des infrastructures économiques et sociales"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L'aménagement transforme et équipe le territoire ; le découpage administratif est autre chose."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : aménager, c'est transformer le territoire pour réaliser des infrastructures économiques et sociales au bénéfice de la population."
         },
         {
           "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p01_q6",
-          "type": "mcq",
-          "prompt": "Le port de San-Pedro a été créé dans le cadre :",
+          "type": "fill_words",
+          "prompt": "Le port de San-Pedro a été créé dans le cadre du projet ___ d'aménagement du sud-ouest.",
           "options": [
-            "De l'AVB",
-            "Du plan sucrier du Nord",
-            "Du projet ARSO d'aménagement du sud-ouest",
-            "Des fêtes tournantes"
+            "ARSO",
+            "AVB",
+            "PSN",
+            "CIDT"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le port de San-Pedro est une réalisation du projet ARSO, l'aménagement de la région du sud-ouest."
         },
         {
@@ -328,16 +324,16 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
           "paragraphText": "• Premier objectif social cité : lutter contre la pauvreté.\nIl donne à l'aménagement une finalité directement tournée vers les populations.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p02_q1",
-            "type": "mcq",
-            "prompt": "La lutte contre la pauvreté est un objectif :",
+            "type": "fill_words",
+            "prompt": "La lutte contre la pauvreté est un objectif ___ de l'aménagement du territoire.",
             "options": [
-              "Politique",
-              "Social",
-              "Économique",
-              "Administratif"
+              "social",
+              "politique",
+              "économique",
+              "administratif"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Elle ouvre la liste des objectifs sociaux de la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "Lutter contre la pauvreté améliore les conditions de vie de la population : c'est un objectif social."
           }
         },
         {
@@ -349,16 +345,14 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
           "paragraphText": "Corriger les déséquilibres régionaux sert le développement intégré des zones défavorisées.\nL'aménagement vise donc à éviter que le développement reste concentré sur quelques régions.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p02_q2",
-            "type": "mcq",
-            "prompt": "Corriger les déséquilibres régionaux vise :",
+            "type": "true_false",
+            "prompt": "Corriger les déséquilibres régionaux, c'est concentrer les investissements à Abidjan.",
             "options": [
-              "Le développement intégré des zones défavorisées",
-              "La concentration des investissements à Abidjan",
-              "La suppression des régions",
-              "L'arrêt des plantations paysannes"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "C'est la finalité attachée à cet objectif social dans le texte."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : c'est assurer le développement intégré des zones défavorisées."
           }
         },
         {
@@ -433,16 +427,16 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
           "paragraphText": "Exemple : dans les régions du Nord, autour des complexes sucriers et des centres de la CIDT, des infrastructures d'intérêt général ont accompagné la transformation de nombreux villages et villes.\nC'est un effet social concret de l'aménagement, décrit dans la partie sur l'impact.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p02_q6",
-            "type": "mcq",
-            "prompt": "Autour des complexes sucriers du Nord, la leçon signale :",
+            "type": "fill_words",
+            "prompt": "Autour des complexes sucriers du Nord, de nombreux villages et villes ont été transformés par des infrastructures d'intérêt ___.",
             "options": [
-              "La disparition des villages",
-              "La transformation de nombreux villages et villes par des infrastructures d'intérêt général",
-              "L'abandon des cultures nouvelles",
-              "La fin de l'impôt"
+              "général",
+              "privé",
+              "militaire",
+              "touristique"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "C'est l'un des impacts de l'aménagement énumérés dans la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "Routes, écoles, dispensaires construits autour des complexes servent à tous : ce sont des infrastructures d'intérêt général."
           }
         },
         {
@@ -481,29 +475,27 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
       "exercises": [
         {
           "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p02_q1",
-          "type": "mcq",
-          "prompt": "La lutte contre la pauvreté est un objectif :",
+          "type": "fill_words",
+          "prompt": "La lutte contre la pauvreté est un objectif ___ de l'aménagement du territoire.",
           "options": [
-            "Politique",
-            "Social",
-            "Économique",
-            "Administratif"
+            "social",
+            "politique",
+            "économique",
+            "administratif"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Elle ouvre la liste des objectifs sociaux de la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "Lutter contre la pauvreté améliore les conditions de vie de la population : c'est un objectif social."
         },
         {
           "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p02_q2",
-          "type": "mcq",
-          "prompt": "Corriger les déséquilibres régionaux vise :",
+          "type": "true_false",
+          "prompt": "Corriger les déséquilibres régionaux, c'est concentrer les investissements à Abidjan.",
           "options": [
-            "Le développement intégré des zones défavorisées",
-            "La concentration des investissements à Abidjan",
-            "La suppression des régions",
-            "L'arrêt des plantations paysannes"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "C'est la finalité attachée à cet objectif social dans le texte."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c'est assurer le développement intégré des zones défavorisées."
         },
         {
           "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p02_q3",
@@ -546,16 +538,16 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
         },
         {
           "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p02_q6",
-          "type": "mcq",
-          "prompt": "Autour des complexes sucriers du Nord, la leçon signale :",
+          "type": "fill_words",
+          "prompt": "Autour des complexes sucriers du Nord, de nombreux villages et villes ont été transformés par des infrastructures d'intérêt ___.",
           "options": [
-            "La disparition des villages",
-            "La transformation de nombreux villages et villes par des infrastructures d'intérêt général",
-            "L'abandon des cultures nouvelles",
-            "La fin de l'impôt"
+            "général",
+            "privé",
+            "militaire",
+            "touristique"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "C'est l'un des impacts de l'aménagement énumérés dans la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "Routes, écoles, dispensaires construits autour des complexes servent à tous : ce sont des infrastructures d'intérêt général."
         },
         {
           "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p02_relier",
@@ -653,15 +645,15 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
           "paragraphText": "Dès 1971, le plan sucrier développe plantations de canne à sucre et complexes sucriers.\nLe Plan Sucrier du Nord (PSN) démarre à partir de 1974, dans la phase d'aménagement des savanes.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p03_q3",
-            "type": "mcq",
-            "prompt": "Le Plan Sucrier du Nord est lancé à partir de :",
+            "type": "fill_words",
+            "prompt": "Le Plan Sucrier du Nord est lancé à partir de ___.",
             "options": [
+              "1974",
               "1960",
               "1969",
-              "1974",
               "1981"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le plan sucrier date de 1971 et le Plan Sucrier du Nord de 1974 selon la leçon."
           }
         },
@@ -674,16 +666,14 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
           "paragraphText": "• CIDT : Compagnie Ivoirienne pour le Développement du Textile.\nElle assure l'encadrement technique et commercial qui permet l'intensification de la culture paysanne du coton.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p03_q4",
-            "type": "mcq",
-            "prompt": "L'encadrement technique et commercial du coton paysan est assuré par :",
+            "type": "true_false",
+            "prompt": "L'encadrement technique et commercial du coton paysan est assuré par la CIDT.",
             "options": [
-              "L'ARSO",
-              "L'AVB",
-              "Le PSN",
-              "La CIDT"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La leçon attribue ce rôle à la Compagnie Ivoirienne pour le Développement du Textile."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : la CIDT encadre la culture du coton par les paysans."
           }
         },
         {
@@ -716,15 +706,15 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
           "paragraphText": "Exemple : l'intensification de la riziculture irriguée a Odienné pour centre pilote.\nLa même période voit aussi le développement du plan anacarde dans les savanes.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p03_q6",
-            "type": "mcq",
-            "prompt": "Le centre pilote de la riziculture irriguée est :",
+            "type": "fill_words",
+            "prompt": "Le centre pilote de la riziculture irriguée se trouve à ___.",
             "options": [
-              "San-Pedro",
               "Odienné",
+              "San-Pedro",
               "Sakassou",
               "Daloa"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon désigne Odienné comme centre pilote de la riziculture irriguée."
           }
         },
@@ -790,29 +780,27 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
         },
         {
           "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p03_q3",
-          "type": "mcq",
-          "prompt": "Le Plan Sucrier du Nord est lancé à partir de :",
+          "type": "fill_words",
+          "prompt": "Le Plan Sucrier du Nord est lancé à partir de ___.",
           "options": [
+            "1974",
             "1960",
             "1969",
-            "1974",
             "1981"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le plan sucrier date de 1971 et le Plan Sucrier du Nord de 1974 selon la leçon."
         },
         {
           "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p03_q4",
-          "type": "mcq",
-          "prompt": "L'encadrement technique et commercial du coton paysan est assuré par :",
+          "type": "true_false",
+          "prompt": "L'encadrement technique et commercial du coton paysan est assuré par la CIDT.",
           "options": [
-            "L'ARSO",
-            "L'AVB",
-            "Le PSN",
-            "La CIDT"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La leçon attribue ce rôle à la Compagnie Ivoirienne pour le Développement du Textile."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : la CIDT encadre la culture du coton par les paysans."
         },
         {
           "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p03_q5",
@@ -829,15 +817,15 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
         },
         {
           "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p03_q6",
-          "type": "mcq",
-          "prompt": "Le centre pilote de la riziculture irriguée est :",
+          "type": "fill_words",
+          "prompt": "Le centre pilote de la riziculture irriguée se trouve à ___.",
           "options": [
-            "San-Pedro",
             "Odienné",
+            "San-Pedro",
             "Sakassou",
             "Daloa"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon désigne Odienné comme centre pilote de la riziculture irriguée."
         },
         {
@@ -916,15 +904,15 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
           "paragraphText": "Les fêtes tournantes sont interrompues à partir de 1981.\nLa cause donnée par la leçon est la crise économique qu'a connue la Côte d'Ivoire en 1980.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p04_q2",
-            "type": "mcq",
-            "prompt": "Les fêtes tournantes ont été interrompues à partir de 1981 à cause :",
+            "type": "fill_words",
+            "prompt": "Les fêtes tournantes ont été interrompues à partir de 1981 à cause de la crise ___ de 1980.",
             "options": [
-              "De la dissolution de l'ARSO",
-              "De la crise économique de 1980",
-              "Du plan sucrier",
-              "De la création de l'AVB"
+              "économique",
+              "politique",
+              "sanitaire",
+              "militaire"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon rattache l'interruption à la crise économique de 1980."
           }
         },
@@ -979,16 +967,14 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
           "paragraphText": "Piège : attribuer à l'ARSO la vallée du Bandama ou à l'AVB le port de San-Pedro.\nARSO égale Sud-ouest et San-Pedro ; AVB égale Centre et vallée du Bandama.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p04_q5",
-            "type": "mcq",
-            "prompt": "Quelle association est correcte ?",
+            "type": "true_false",
+            "prompt": "C'est l'AVB qui est chargée d'aménager le Sud-ouest, avec le port de San-Pedro.",
             "options": [
-              "ARSO et vallée du Bandama",
-              "AVB et port de San-Pedro",
-              "ARSO et Sud-ouest, avec San-Pedro",
-              "AVB et littoral de Tabou"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L'ARSO couvre le Sud-ouest, dont San-Pedro et Sassandra."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : c'est l'ARSO qui aménage le Sud-ouest ; l'AVB aménage la vallée du Bandama, au Centre."
           }
         },
         {
@@ -1000,15 +986,15 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
           "paragraphText": "Exemple de couverture territoriale : outre San-Pedro et Sassandra, l'ARSO couvre les localités limitrophes de Taï, Guiglo, Grand-Béréby, Tabou et Fresco.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p04_q6",
-            "type": "mcq",
-            "prompt": "Laquelle de ces localités est couverte par l'ARSO ?",
+            "type": "fill_words",
+            "prompt": "La localité de ___ est couverte par l'ARSO.",
             "options": [
-              "Odienné",
               "Taï",
+              "Odienné",
               "Katiola",
               "Ferkessédougou"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Taï figure parmi les localités limitrophes couvertes, avec Guiglo, Grand-Béréby, Tabou et Fresco."
           }
         },
@@ -1061,15 +1047,15 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
         },
         {
           "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p04_q2",
-          "type": "mcq",
-          "prompt": "Les fêtes tournantes ont été interrompues à partir de 1981 à cause :",
+          "type": "fill_words",
+          "prompt": "Les fêtes tournantes ont été interrompues à partir de 1981 à cause de la crise ___ de 1980.",
           "options": [
-            "De la dissolution de l'ARSO",
-            "De la crise économique de 1980",
-            "Du plan sucrier",
-            "De la création de l'AVB"
+            "économique",
+            "politique",
+            "sanitaire",
+            "militaire"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon rattache l'interruption à la crise économique de 1980."
         },
         {
@@ -1100,28 +1086,26 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
         },
         {
           "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p04_q5",
-          "type": "mcq",
-          "prompt": "Quelle association est correcte ?",
+          "type": "true_false",
+          "prompt": "C'est l'AVB qui est chargée d'aménager le Sud-ouest, avec le port de San-Pedro.",
           "options": [
-            "ARSO et vallée du Bandama",
-            "AVB et port de San-Pedro",
-            "ARSO et Sud-ouest, avec San-Pedro",
-            "AVB et littoral de Tabou"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L'ARSO couvre le Sud-ouest, dont San-Pedro et Sassandra."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c'est l'ARSO qui aménage le Sud-ouest ; l'AVB aménage la vallée du Bandama, au Centre."
         },
         {
           "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p04_q6",
-          "type": "mcq",
-          "prompt": "Laquelle de ces localités est couverte par l'ARSO ?",
+          "type": "fill_words",
+          "prompt": "La localité de ___ est couverte par l'ARSO.",
           "options": [
-            "Odienné",
             "Taï",
+            "Odienné",
             "Katiola",
             "Ferkessédougou"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Taï figure parmi les localités limitrophes couvertes, avec Guiglo, Grand-Béréby, Tabou et Fresco."
         },
         {
@@ -1178,16 +1162,16 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
           "paragraphText": "• AVB : Aménagement de la Vallée du Bandama, société d'État créée le 8 juillet 1969.\nElle est dissoute au début des années 80.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p05_q1",
-            "type": "mcq",
-            "prompt": "L'AVB a été créée :",
+            "type": "fill_words",
+            "prompt": "L'AVB a été créée le 8 ___ 1969.",
             "options": [
-              "Le 22 décembre 1969",
-              "Le 8 juillet 1969",
-              "En 1974",
-              "En 1981"
+              "juillet",
+              "décembre",
+              "janvier",
+              "août"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'AVB a été créée le 8 juillet 1969."
+            "correctAnswerIndex": 0,
+            "explanation": "AVB : 8 juillet 1969 ; ARSO : 22 décembre 1969."
           }
         },
         {
@@ -1241,16 +1225,14 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
           "paragraphText": "Méthode du tableau de synthèse : ARSO pour le Sud-ouest, AVB pour la vallée du Bandama et le Centre, PSN pour les complexes sucriers des savanes.\nChaque opération se reconnaît à sa région et à ses réalisations propres.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p05_q4",
-            "type": "mcq",
-            "prompt": "Les barrages hydroélectriques sont la réalisation caractéristique de :",
+            "type": "true_false",
+            "prompt": "Les barrages hydroélectriques sont la réalisation caractéristique de l'ARSO.",
             "options": [
-              "L'ARSO",
-              "Le PSN",
-              "L'AVB",
-              "La CIDT"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Les barrages hydroélectriques se rattachent à l'AVB et à la vallée du Bandama."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : les barrages hydroélectriques sont la réalisation caractéristique de l'AVB, dans la vallée du Bandama."
           }
         },
         {
@@ -1283,15 +1265,15 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
           "paragraphText": "Exemple : un barrage de pêche à Sakassou, réalisé par l'État pour aider les populations.\nIl illustre, dans le Centre, le volet pêche de la stratégie de l'AVB.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p05_q6",
-            "type": "mcq",
-            "prompt": "Le barrage de pêche réalisé par l'État pour aider les populations se trouve à :",
+            "type": "fill_words",
+            "prompt": "Le barrage de pêche réalisé par l'État pour aider les populations se trouve à ___.",
             "options": [
+              "Sakassou",
               "San-Pedro",
               "Odienné",
-              "Tabou",
-              "Sakassou"
+              "Tabou"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Le barrage de pêche réalisé par l'État se trouve à Sakassou, dans le Centre."
           }
         },
@@ -1331,16 +1313,16 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
       "exercises": [
         {
           "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p05_q1",
-          "type": "mcq",
-          "prompt": "L'AVB a été créée :",
+          "type": "fill_words",
+          "prompt": "L'AVB a été créée le 8 ___ 1969.",
           "options": [
-            "Le 22 décembre 1969",
-            "Le 8 juillet 1969",
-            "En 1974",
-            "En 1981"
+            "juillet",
+            "décembre",
+            "janvier",
+            "août"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'AVB a été créée le 8 juillet 1969."
+          "correctAnswerIndex": 0,
+          "explanation": "AVB : 8 juillet 1969 ; ARSO : 22 décembre 1969."
         },
         {
           "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p05_q2",
@@ -1370,16 +1352,14 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
         },
         {
           "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p05_q4",
-          "type": "mcq",
-          "prompt": "Les barrages hydroélectriques sont la réalisation caractéristique de :",
+          "type": "true_false",
+          "prompt": "Les barrages hydroélectriques sont la réalisation caractéristique de l'ARSO.",
           "options": [
-            "L'ARSO",
-            "Le PSN",
-            "L'AVB",
-            "La CIDT"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Les barrages hydroélectriques se rattachent à l'AVB et à la vallée du Bandama."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : les barrages hydroélectriques sont la réalisation caractéristique de l'AVB, dans la vallée du Bandama."
         },
         {
           "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p05_q5",
@@ -1396,15 +1376,15 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
         },
         {
           "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p05_q6",
-          "type": "mcq",
-          "prompt": "Le barrage de pêche réalisé par l'État pour aider les populations se trouve à :",
+          "type": "fill_words",
+          "prompt": "Le barrage de pêche réalisé par l'État pour aider les populations se trouve à ___.",
           "options": [
+            "Sakassou",
             "San-Pedro",
             "Odienné",
-            "Tabou",
-            "Sakassou"
+            "Tabou"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Le barrage de pêche réalisé par l'État se trouve à Sakassou, dans le Centre."
         },
         {
@@ -1462,15 +1442,15 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
           "paragraphText": "La TVA, taxe sur la valeur ajoutée, représente 12 % des impôts selon la leçon.\nElle participe, avec les autres impôts, au financement des projets d'aménagement.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p06_q1",
-            "type": "mcq",
-            "prompt": "La TVA représente, selon la leçon :",
+            "type": "fill_words",
+            "prompt": "Selon la leçon, la TVA représente ___ % des impôts.",
             "options": [
-              "10,2 % des impôts",
-              "12 % des impôts",
-              "15,2 % des impôts",
-              "La totalité des impôts"
+              "12",
+              "10,2",
+              "15,2",
+              "45"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon donne 12 % pour la TVA, 15,2 % pour les revenus et salaires et 10,2 % pour les entreprises."
           }
         },
@@ -1546,16 +1526,14 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
           "paragraphText": "Piège : affirmer que l'impôt n'intervient pas dans l'aménagement du territoire.\nC'est faux : la fiscalité est la source principale du financement.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p06_q5",
-            "type": "mcq",
-            "prompt": "Quelle affirmation est fausse ?",
+            "type": "true_false",
+            "prompt": "L'impôt n'intervient pas dans le financement de l'aménagement du territoire.",
             "options": [
-              "L'impôt intervient dans le financement de l'aménagement",
-              "L'État ne finance pas tout seul l'aménagement",
-              "Les cultures nouvelles diversifient les revenus paysans",
-              "L'impôt n'intervient pas dans l'aménagement du territoire"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Cette dernière affirmation est contredite par toute la partie sur le rôle de l'impôt."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : l'impôt finance l'aménagement, avec l'appui des capitaux privés étrangers."
           }
         },
         {
@@ -1567,13 +1545,13 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
           "paragraphText": "Exemple d'impact : la construction d'équipements collectifs comme les écoles, les dispensaires, les marchés, les terrains de sport et les routes.\nS'y ajoutent des habitats modernes pour ouvriers et cadres de l'administration.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p06_q6",
-            "type": "mcq",
-            "prompt": "Parmi ces réalisations, laquelle est un équipement collectif cité par la leçon ?",
+            "type": "fill_words",
+            "prompt": "Les écoles et les ___ sont des équipements collectifs cités par la leçon.",
             "options": [
-              "Les écoles et les dispensaires",
-              "Les complexes sucriers uniquement",
-              "Les sièges des sociétés d'État",
-              "Les plantations géantes"
+              "dispensaires",
+              "plantations",
+              "usines",
+              "banques"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Écoles, dispensaires, marchés, terrains de sport et routes sont les équipements collectifs énumérés."
@@ -1615,15 +1593,15 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
       "exercises": [
         {
           "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p06_q1",
-          "type": "mcq",
-          "prompt": "La TVA représente, selon la leçon :",
+          "type": "fill_words",
+          "prompt": "Selon la leçon, la TVA représente ___ % des impôts.",
           "options": [
-            "10,2 % des impôts",
-            "12 % des impôts",
-            "15,2 % des impôts",
-            "La totalité des impôts"
+            "12",
+            "10,2",
+            "15,2",
+            "45"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon donne 12 % pour la TVA, 15,2 % pour les revenus et salaires et 10,2 % pour les entreprises."
         },
         {
@@ -1667,26 +1645,24 @@ export const GEO_1ERE_T3_L02_AMENAGEMENT_TERRITOIRE_IVOIRIEN: CurriculumChapter 
         },
         {
           "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p06_q5",
-          "type": "mcq",
-          "prompt": "Quelle affirmation est fausse ?",
+          "type": "true_false",
+          "prompt": "L'impôt n'intervient pas dans le financement de l'aménagement du territoire.",
           "options": [
-            "L'impôt intervient dans le financement de l'aménagement",
-            "L'État ne finance pas tout seul l'aménagement",
-            "Les cultures nouvelles diversifient les revenus paysans",
-            "L'impôt n'intervient pas dans l'aménagement du territoire"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Cette dernière affirmation est contredite par toute la partie sur le rôle de l'impôt."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : l'impôt finance l'aménagement, avec l'appui des capitaux privés étrangers."
         },
         {
           "id": "premiere_hg_geographie_t3_l02_amenagement_territoire_ivoirien_p06_q6",
-          "type": "mcq",
-          "prompt": "Parmi ces réalisations, laquelle est un équipement collectif cité par la leçon ?",
+          "type": "fill_words",
+          "prompt": "Les écoles et les ___ sont des équipements collectifs cités par la leçon.",
           "options": [
-            "Les écoles et les dispensaires",
-            "Les complexes sucriers uniquement",
-            "Les sièges des sociétés d'État",
-            "Les plantations géantes"
+            "dispensaires",
+            "plantations",
+            "usines",
+            "banques"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Écoles, dispensaires, marchés, terrains de sport et routes sont les équipements collectifs énumérés."

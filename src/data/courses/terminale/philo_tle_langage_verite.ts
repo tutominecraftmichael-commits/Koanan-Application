@@ -66,13 +66,12 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
           "paragraphText": "Karl von Frisch, zoologiste autrichien (prix Nobel 1973), a étudié les abeilles (Vie et mœurs des abeilles).\nL'abeille qui a trouvé du nectar exécute une danse en forme de huit qui indique la direction et la distance du butin.",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p01_q2",
-            "type": "mcq",
-            "prompt": "Que permet la danse en huit des abeilles selon von Frisch ?",
+            "type": "fill_words",
+            "prompt": "Selon von Frisch, la danse en huit des abeilles indique la direction et la ___ du butin.",
             "options": [
-              "Indiquer la direction et la distance du butin",
-              "Raconter une histoire",
-              "Poser une question",
-              "Exprimer une opinion"
+              "distance",
+              "couleur",
+              "taille"
             ],
             "correctAnswerIndex": 0,
             "explanation": "La danse transmet une information précise sur la nourriture."
@@ -87,15 +86,14 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
           "paragraphText": "Benveniste (« Communication animale et langage humain ») : la communication des abeilles n'est pas un langage mais un « code de signaux ».\nIl est fixe, invariable, instinctif, et ne permet ni dialogue ni réponse.",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p01_q3",
-            "type": "mcq",
-            "prompt": "Comment Benveniste qualifie-t-il la communication des abeilles ?",
+            "type": "fill_words",
+            "prompt": "Benveniste qualifie la communication des abeilles de code de ___.",
             "options": [
-              "Un langage complet",
-              "Une langue écrite",
-              "Un dialogue",
-              "Un code de signaux"
+              "signaux",
+              "dialogues",
+              "phrases"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Les signaux transmettent un message, mais sans échange."
           }
         },
@@ -150,16 +148,14 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
           "paragraphText": "Erreur fréquente : croire que la communication animale est identique au langage humain.\nLes animaux communiquent, mais leur code est fermé, sans création ni dialogue.",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p01_q6",
-            "type": "mcq",
-            "prompt": "L'affirmation « La communication animale est un code de signaux identique au langage humain » est…",
+            "type": "true_false",
+            "prompt": "La communication animale est un code de signaux identique au langage humain.",
             "options": [
-              "Vraie",
-              "Vraie seulement pour les abeilles",
-              "Vraie seulement pour les chiens",
-              "Fausse"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "C'est un code de signaux, mais justement pas identique au langage humain."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : le code animal est fixe et instinctif ; le langage humain est un dialogue qui appelle une réponse."
           }
         },
         {
@@ -211,28 +207,26 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p01_q2",
-          "type": "mcq",
-          "prompt": "Que permet la danse en huit des abeilles selon von Frisch ?",
+          "type": "fill_words",
+          "prompt": "Selon von Frisch, la danse en huit des abeilles indique la direction et la ___ du butin.",
           "options": [
-            "Indiquer la direction et la distance du butin",
-            "Raconter une histoire",
-            "Poser une question",
-            "Exprimer une opinion"
+            "distance",
+            "couleur",
+            "taille"
           ],
           "correctAnswerIndex": 0,
           "explanation": "La danse transmet une information précise sur la nourriture."
         },
         {
           "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p01_q3",
-          "type": "mcq",
-          "prompt": "Comment Benveniste qualifie-t-il la communication des abeilles ?",
+          "type": "fill_words",
+          "prompt": "Benveniste qualifie la communication des abeilles de code de ___.",
           "options": [
-            "Un langage complet",
-            "Une langue écrite",
-            "Un dialogue",
-            "Un code de signaux"
+            "signaux",
+            "dialogues",
+            "phrases"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Les signaux transmettent un message, mais sans échange."
         },
         {
@@ -263,16 +257,14 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p01_q6",
-          "type": "mcq",
-          "prompt": "L'affirmation « La communication animale est un code de signaux identique au langage humain » est…",
+          "type": "true_false",
+          "prompt": "La communication animale est un code de signaux identique au langage humain.",
           "options": [
-            "Vraie",
-            "Vraie seulement pour les abeilles",
-            "Vraie seulement pour les chiens",
-            "Fausse"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "C'est un code de signaux, mais justement pas identique au langage humain."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : le code animal est fixe et instinctif ; le langage humain est un dialogue qui appelle une réponse."
         },
         {
           "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p01_relier",
@@ -327,13 +319,12 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
           "paragraphText": "Saussure (Cours de linguistique générale) :\n• signifiant : la forme du signe (les sons, les lettres) ;\n• signifié : le concept, l'idée associée.\nLe signe linguistique unit les deux.",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p02_q1",
-            "type": "mcq",
-            "prompt": "Dans le mot « arbre », qu'est-ce que le signifié ?",
+            "type": "fill_words",
+            "prompt": "Dans le mot « arbre », le ___ est le concept d’arbre.",
             "options": [
-              "Le concept d'arbre",
-              "Les sons du mot",
-              "Les lettres a-r-b-r-e",
-              "L'arbre réel dans la cour"
+              "signifié",
+              "signifiant",
+              "référent"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le signifié est l'idée ; le signifiant est la forme."
@@ -369,15 +360,14 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
           "paragraphText": "Le langage ne sert pas qu'à communiquer :\n• fonction expressive : exprimer ses émotions ;\n• fonction conative : agir sur autrui (ordonner, convaincre) ;\n• fonction esthétique : la beauté de la poésie ;\n• fonction magique : les mots semblent agir sur les choses.\nGeorges Mounin (Clefs pour la linguistique) souligne cette distinction des fonctions.",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p02_q3",
-            "type": "mcq",
-            "prompt": "Quand un professeur dit « Fermez vos cahiers ! », quelle fonction du langage domine ?",
+            "type": "fill_words",
+            "prompt": "Quand un professeur dit « Fermez vos cahiers ! », la fonction ___ du langage domine.",
             "options": [
-              "La fonction esthétique",
-              "La fonction magique",
-              "La fonction expressive",
-              "La fonction conative"
+              "conative",
+              "expressive",
+              "esthétique"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Conative : on cherche à agir sur l'interlocuteur."
           }
         },
@@ -390,16 +380,14 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
           "paragraphText": "Les enfants sauvages étudiés par Lucien Malson (Les enfants sauvages), grandis hors de la société, ne parlent pas.\nLe langage n'est donc pas inné : il s'acquiert dans un groupe culturel.\nHenry Duméry : « Tout le passé culturel est inhérent à l'acquis linguistique d'un peuple ».",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p02_q4",
-            "type": "mcq",
-            "prompt": "Que montre l'exemple des enfants sauvages ?",
+            "type": "true_false",
+            "prompt": "L’exemple des enfants sauvages montre que le langage s’acquiert en société.",
             "options": [
-              "Le langage est inné",
-              "Les animaux apprennent à parler",
-              "Le langage s'acquiert en société",
-              "Le langage ne sert à rien"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Sans société, pas de langage."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : privés de contacts humains, ces enfants n’ont pas appris à parler ; le langage n’est pas inné."
           }
         },
         {
@@ -480,13 +468,12 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p02_q1",
-          "type": "mcq",
-          "prompt": "Dans le mot « arbre », qu'est-ce que le signifié ?",
+          "type": "fill_words",
+          "prompt": "Dans le mot « arbre », le ___ est le concept d’arbre.",
           "options": [
-            "Le concept d'arbre",
-            "Les sons du mot",
-            "Les lettres a-r-b-r-e",
-            "L'arbre réel dans la cour"
+            "signifié",
+            "signifiant",
+            "référent"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le signifié est l'idée ; le signifiant est la forme."
@@ -506,29 +493,26 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p02_q3",
-          "type": "mcq",
-          "prompt": "Quand un professeur dit « Fermez vos cahiers ! », quelle fonction du langage domine ?",
+          "type": "fill_words",
+          "prompt": "Quand un professeur dit « Fermez vos cahiers ! », la fonction ___ du langage domine.",
           "options": [
-            "La fonction esthétique",
-            "La fonction magique",
-            "La fonction expressive",
-            "La fonction conative"
+            "conative",
+            "expressive",
+            "esthétique"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Conative : on cherche à agir sur l'interlocuteur."
         },
         {
           "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p02_q4",
-          "type": "mcq",
-          "prompt": "Que montre l'exemple des enfants sauvages ?",
+          "type": "true_false",
+          "prompt": "L’exemple des enfants sauvages montre que le langage s’acquiert en société.",
           "options": [
-            "Le langage est inné",
-            "Les animaux apprennent à parler",
-            "Le langage s'acquiert en société",
-            "Le langage ne sert à rien"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Sans société, pas de langage."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : privés de contacts humains, ces enfants n’ont pas appris à parler ; le langage n’est pas inné."
         },
         {
           "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p02_q5",
@@ -609,16 +593,14 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
           "paragraphText": "Pour Descartes (Discours de la méthode, Ve partie), les animaux ne parlent pas parce qu'ils n'ont pas de pensée, et non parce qu'ils manquent d'organes.\nLa parole est le signe extérieur de la pensée.",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p03_q1",
-            "type": "mcq",
-            "prompt": "Selon Descartes, pourquoi les animaux ne parlent-ils pas ?",
+            "type": "true_false",
+            "prompt": "Selon Descartes, les animaux ne parlent pas parce qu’ils n’ont pas de bouche.",
             "options": [
-              "Parce qu'ils n'ont pas de pensée",
-              "Parce qu'ils n'ont pas de bouche",
-              "Parce qu'ils ne veulent pas",
-              "Parce qu'ils n'ont pas de culture"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Les perroquets profèrent des mots sans penser ce qu'ils disent."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : selon Descartes, les animaux ne parlent pas parce qu’ils n’ont pas de pensée."
           }
         },
         {
@@ -672,15 +654,14 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
           "paragraphText": "Boileau (Art poétique, chant I) : « Ce que l'on conçoit bien s'énonce clairement, et les mots pour le dire arrivent aisément ».\nSi l'on n'arrive pas à dire, c'est souvent qu'on a mal pensé.",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p03_q4",
-            "type": "mcq",
-            "prompt": "Qui a écrit : « Ce que l'on conçoit bien s'énonce clairement » ?",
+            "type": "fill_words",
+            "prompt": "« Ce que l’on conçoit bien s’énonce clairement » est une formule de ___.",
             "options": [
+              "Boileau",
               "Hegel",
-              "Hobbes",
-              "Platon",
-              "Boileau"
+              "Hobbes"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Vers de l'Art poétique, chant I."
           }
         },
@@ -693,15 +674,14 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
           "paragraphText": "Merleau-Ponty (Signes) : « Il n'y a pas de pensée extérieure au langage ».\nDéjà Platon (Théétète, Sophiste) définissait la pensée comme un dialogue intérieur et silencieux de l'âme avec elle-même.",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p03_q5",
-            "type": "mcq",
-            "prompt": "Comment Platon définit-il la pensée ?",
+            "type": "fill_words",
+            "prompt": "Platon définit la pensée comme un dialogue ___ de l’âme avec elle-même.",
             "options": [
-              "Un code de signaux",
-              "Une simple sensation",
-              "Un dialogue intérieur de l'âme avec elle-même",
-              "Un calcul de machine"
+              "intérieur",
+              "public",
+              "écrit"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Penser, c'est se parler à soi-même."
           }
         },
@@ -762,16 +742,14 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p03_q1",
-          "type": "mcq",
-          "prompt": "Selon Descartes, pourquoi les animaux ne parlent-ils pas ?",
+          "type": "true_false",
+          "prompt": "Selon Descartes, les animaux ne parlent pas parce qu’ils n’ont pas de bouche.",
           "options": [
-            "Parce qu'ils n'ont pas de pensée",
-            "Parce qu'ils n'ont pas de bouche",
-            "Parce qu'ils ne veulent pas",
-            "Parce qu'ils n'ont pas de culture"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Les perroquets profèrent des mots sans penser ce qu'ils disent."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : selon Descartes, les animaux ne parlent pas parce qu’ils n’ont pas de pensée."
         },
         {
           "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p03_q2",
@@ -801,28 +779,26 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p03_q4",
-          "type": "mcq",
-          "prompt": "Qui a écrit : « Ce que l'on conçoit bien s'énonce clairement » ?",
+          "type": "fill_words",
+          "prompt": "« Ce que l’on conçoit bien s’énonce clairement » est une formule de ___.",
           "options": [
+            "Boileau",
             "Hegel",
-            "Hobbes",
-            "Platon",
-            "Boileau"
+            "Hobbes"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Vers de l'Art poétique, chant I."
         },
         {
           "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p03_q5",
-          "type": "mcq",
-          "prompt": "Comment Platon définit-il la pensée ?",
+          "type": "fill_words",
+          "prompt": "Platon définit la pensée comme un dialogue ___ de l’âme avec elle-même.",
           "options": [
-            "Un code de signaux",
-            "Une simple sensation",
-            "Un dialogue intérieur de l'âme avec elle-même",
-            "Un calcul de machine"
+            "intérieur",
+            "public",
+            "écrit"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Penser, c'est se parler à soi-même."
         },
         {
@@ -891,13 +867,12 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
           "paragraphText": "• Vérité : accord de la pensée (ou du discours) avec la réalité.\nThomas d'Aquin : adéquation de l'intelligence et de la chose.\nKant (Critique de la raison pure) admet la « définition nominale » de la vérité : « l'accord de la connaissance avec son objet ».",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p04_q1",
-            "type": "mcq",
-            "prompt": "Quelle définition de la vérité Kant admet-il ?",
+            "type": "fill_words",
+            "prompt": "Kant admet la définition de la vérité comme l’accord de la connaissance avec son ___.",
             "options": [
-              "L'accord de la connaissance avec son objet",
-              "Ce que tout le monde pense",
-              "Ce qui est utile",
-              "Ce qui est ancien"
+              "objet",
+              "auteur",
+              "époque"
             ],
             "correctAnswerIndex": 0,
             "explanation": "C'est la vérité-correspondance."
@@ -933,16 +908,14 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
           "paragraphText": "Pour le sens commun, ce que tout le monde admet est vrai : « tout le monde ne peut pas se tromper ».\nMais ce critère conduit au conformisme et au suivisme : l'opinion majoritaire peut se tromper (on a longtemps cru que le Soleil tournait autour de la Terre).",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p04_q3",
-            "type": "mcq",
-            "prompt": "Pourquoi l'unanimité est-elle un critère fragile ?",
+            "type": "true_false",
+            "prompt": "L’unanimité est un critère de vérité fragile, car tout le monde peut se tromper en même temps.",
             "options": [
-              "Parce que personne n'est jamais d'accord",
-              "Parce que tout le monde peut se tromper en même temps",
-              "Parce qu'elle est démontrée",
-              "Parce qu'elle est toujours scientifique"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'accord de tous ne prouve pas le vrai."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l’accord de tous ne prouve pas qu’une idée est vraie."
           }
         },
         {
@@ -975,15 +948,14 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
           "paragraphText": "Dans les sciences formelles (logique, mathématiques), le vrai dépend de la cohérence : l'accord de la pensée avec elle-même.\nPour William James (Le pragmatisme), le vrai est « ce qui est avantageux pour notre pensée » : ce qui réussit, ce qui « paie ».",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p04_q5",
-            "type": "mcq",
-            "prompt": "Pour William James, qu'est-ce que le vrai ?",
+            "type": "fill_words",
+            "prompt": "Pour William James, le vrai est ce qui est avantageux pour notre pensée, ce qui ___.",
             "options": [
-              "Ce qui est évident",
-              "Ce que tous admettent",
-              "Ce qui est arbitraire",
-              "Ce qui est avantageux pour notre pensée, ce qui réussit"
+              "réussit",
+              "plaît",
+              "dure"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "C'est le critère pragmatique."
           }
         },
@@ -1044,13 +1016,12 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p04_q1",
-          "type": "mcq",
-          "prompt": "Quelle définition de la vérité Kant admet-il ?",
+          "type": "fill_words",
+          "prompt": "Kant admet la définition de la vérité comme l’accord de la connaissance avec son ___.",
           "options": [
-            "L'accord de la connaissance avec son objet",
-            "Ce que tout le monde pense",
-            "Ce qui est utile",
-            "Ce qui est ancien"
+            "objet",
+            "auteur",
+            "époque"
           ],
           "correctAnswerIndex": 0,
           "explanation": "C'est la vérité-correspondance."
@@ -1070,16 +1041,14 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p04_q3",
-          "type": "mcq",
-          "prompt": "Pourquoi l'unanimité est-elle un critère fragile ?",
+          "type": "true_false",
+          "prompt": "L’unanimité est un critère de vérité fragile, car tout le monde peut se tromper en même temps.",
           "options": [
-            "Parce que personne n'est jamais d'accord",
-            "Parce que tout le monde peut se tromper en même temps",
-            "Parce qu'elle est démontrée",
-            "Parce qu'elle est toujours scientifique"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'accord de tous ne prouve pas le vrai."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l’accord de tous ne prouve pas qu’une idée est vraie."
         },
         {
           "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p04_q4",
@@ -1096,15 +1065,14 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p04_q5",
-          "type": "mcq",
-          "prompt": "Pour William James, qu'est-ce que le vrai ?",
+          "type": "fill_words",
+          "prompt": "Pour William James, le vrai est ce qui est avantageux pour notre pensée, ce qui ___.",
           "options": [
-            "Ce qui est évident",
-            "Ce que tous admettent",
-            "Ce qui est arbitraire",
-            "Ce qui est avantageux pour notre pensée, ce qui réussit"
+            "réussit",
+            "plaît",
+            "dure"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "C'est le critère pragmatique."
         },
         {
@@ -1173,16 +1141,14 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
           "paragraphText": "Protagoras d'Abdère, sophiste du Ve siècle av. J.-C. : « L'homme est la mesure de toutes choses ».\nLa vérité dépend de chacun : ce qui me paraît vrai est vrai pour moi.",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p05_q1",
-            "type": "mcq",
-            "prompt": "Que signifie la formule de Protagoras « L'homme est la mesure de toutes choses » ?",
+            "type": "true_false",
+            "prompt": "Pour Protagoras, « l’homme est la mesure de toutes choses » signifie que la vérité est la même pour tous.",
             "options": [
-              "L'homme mesure les objets avec une règle",
-              "La vérité est la même pour tous",
-              "La vérité dépend de chaque homme",
-              "Seul Dieu connaît la vérité"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "C'est le relativisme : chacun sa vérité."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : la formule signifie que la vérité dépend de chaque homme ; elle est relative."
           }
         },
         {
@@ -1194,13 +1160,12 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
           "paragraphText": "• Scepticisme : doctrine selon laquelle il n'existe pas de vérité objective certaine.\nPyrrhon d'Élis (IVe-IIIe siècle av. J.-C.) doute de tout et pratique l'épochè : la suspension du jugement.",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p05_q2",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que l'épochè des sceptiques ?",
+            "type": "fill_words",
+            "prompt": "Chez les sceptiques, l’___ désigne la suspension du jugement.",
             "options": [
-              "La suspension du jugement",
-              "L'évidence claire et distincte",
-              "Le juste milieu",
-              "La danse des abeilles"
+              "épochè",
+              "évidence",
+              "ataraxie"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le sceptique ne dit ni oui ni non."
@@ -1257,15 +1222,14 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
           "paragraphText": "Pour Claude Bernard (Introduction à l'étude de la médecine expérimentale), l'hypothèse est une réponse anticipée : une idée du savant que l'expérience doit confirmer ou infirmer.\nLe sujet intervient donc dans la construction du vrai.",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p05_q5",
-            "type": "mcq",
-            "prompt": "Selon Claude Bernard, qu'est-ce que l'hypothèse ?",
+            "type": "fill_words",
+            "prompt": "Selon Claude Bernard, l’hypothèse est une réponse ___ que l’expérience doit vérifier.",
             "options": [
-              "Une vérité définitive",
-              "Une réponse anticipée que l'expérience doit vérifier",
-              "Une croyance religieuse",
-              "Un mythe"
+              "anticipée",
+              "définitive",
+              "religieuse"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "L'hypothèse précède l'expérience et doit être vérifiée."
           }
         },
@@ -1326,26 +1290,23 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p05_q1",
-          "type": "mcq",
-          "prompt": "Que signifie la formule de Protagoras « L'homme est la mesure de toutes choses » ?",
+          "type": "true_false",
+          "prompt": "Pour Protagoras, « l’homme est la mesure de toutes choses » signifie que la vérité est la même pour tous.",
           "options": [
-            "L'homme mesure les objets avec une règle",
-            "La vérité est la même pour tous",
-            "La vérité dépend de chaque homme",
-            "Seul Dieu connaît la vérité"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "C'est le relativisme : chacun sa vérité."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : la formule signifie que la vérité dépend de chaque homme ; elle est relative."
         },
         {
           "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p05_q2",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que l'épochè des sceptiques ?",
+          "type": "fill_words",
+          "prompt": "Chez les sceptiques, l’___ désigne la suspension du jugement.",
           "options": [
-            "La suspension du jugement",
-            "L'évidence claire et distincte",
-            "Le juste milieu",
-            "La danse des abeilles"
+            "épochè",
+            "évidence",
+            "ataraxie"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le sceptique ne dit ni oui ni non."
@@ -1378,15 +1339,14 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p05_q5",
-          "type": "mcq",
-          "prompt": "Selon Claude Bernard, qu'est-ce que l'hypothèse ?",
+          "type": "fill_words",
+          "prompt": "Selon Claude Bernard, l’hypothèse est une réponse ___ que l’expérience doit vérifier.",
           "options": [
-            "Une vérité définitive",
-            "Une réponse anticipée que l'expérience doit vérifier",
-            "Une croyance religieuse",
-            "Un mythe"
+            "anticipée",
+            "définitive",
+            "religieuse"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "L'hypothèse précède l'expérience et doit être vérifiée."
         },
         {
@@ -1455,13 +1415,12 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
           "paragraphText": "Hobbes (Léviathan, chapitre 4) : « Là où il n'y a pas de langage, il n'y a ni vérité ni fausseté ».\nLe vrai et le faux sont des propriétés de nos énoncés, pas des choses.",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p06_q1",
-            "type": "mcq",
-            "prompt": "Qui a écrit : « Là où il n'y a pas de langage, il n'y a ni vérité ni fausseté » ?",
+            "type": "fill_words",
+            "prompt": "« Là où il n’y a pas de langage, il n’y a ni vérité ni fausseté » est une formule de ___.",
             "options": [
               "Hobbes",
               "Bergson",
-              "Locke",
-              "Wittgenstein"
+              "Locke"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Pour Hobbes, la vérité est un attribut du discours."
@@ -1476,15 +1435,14 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
           "paragraphText": "Louis Lavelle (La Parole et l'Écriture) : « Le langage n'est pas, comme on le croit souvent, le simple vêtement de la pensée, il en est le corps véritable ».\nUne pensée inexprimée est une pensée indéterminée.",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p06_q2",
-            "type": "mcq",
-            "prompt": "Pour Lavelle, qu'est-ce que le langage pour la pensée ?",
+            "type": "fill_words",
+            "prompt": "Pour Lavelle, le langage est le ___ véritable de la pensée.",
             "options": [
-              "Un simple vêtement",
-              "Un obstacle",
-              "Son corps véritable",
-              "Un code de signaux"
+              "corps",
+              "vêtement",
+              "obstacle"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "On ne peut pas séparer la pensée de son expression."
           }
         },
@@ -1497,16 +1455,14 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
           "paragraphText": "Bergson (Essai sur les données immédiates de la conscience) : « Nous échouons à traduire entièrement ce que notre âme ressent : la pensée demeure incommensurable avec le langage ».\nLes mots sont généraux et impersonnels ; nos sentiments sont uniques et continus.",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p06_q3",
-            "type": "mcq",
-            "prompt": "Pourquoi, selon Bergson, le langage échoue-t-il à dire nos sentiments ?",
+            "type": "true_false",
+            "prompt": "Selon Bergson, le langage échoue à dire nos sentiments, car les mots sont généraux alors que nos sentiments sont uniques.",
             "options": [
-              "Parce que nous n'avons pas de sentiments",
-              "Parce que les mots sont trop précis",
-              "Parce que la pensée est plus petite que le langage",
-              "Parce que les mots sont généraux alors que nos sentiments sont uniques"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La pensée est « incommensurable » avec le langage."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le mot fixe ce qu’il y a de commun et laisse échapper ce que la sensation a de personnel."
           }
         },
         {
@@ -1608,42 +1564,38 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p06_q1",
-          "type": "mcq",
-          "prompt": "Qui a écrit : « Là où il n'y a pas de langage, il n'y a ni vérité ni fausseté » ?",
+          "type": "fill_words",
+          "prompt": "« Là où il n’y a pas de langage, il n’y a ni vérité ni fausseté » est une formule de ___.",
           "options": [
             "Hobbes",
             "Bergson",
-            "Locke",
-            "Wittgenstein"
+            "Locke"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Pour Hobbes, la vérité est un attribut du discours."
         },
         {
           "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p06_q2",
-          "type": "mcq",
-          "prompt": "Pour Lavelle, qu'est-ce que le langage pour la pensée ?",
+          "type": "fill_words",
+          "prompt": "Pour Lavelle, le langage est le ___ véritable de la pensée.",
           "options": [
-            "Un simple vêtement",
-            "Un obstacle",
-            "Son corps véritable",
-            "Un code de signaux"
+            "corps",
+            "vêtement",
+            "obstacle"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "On ne peut pas séparer la pensée de son expression."
         },
         {
           "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p06_q3",
-          "type": "mcq",
-          "prompt": "Pourquoi, selon Bergson, le langage échoue-t-il à dire nos sentiments ?",
+          "type": "true_false",
+          "prompt": "Selon Bergson, le langage échoue à dire nos sentiments, car les mots sont généraux alors que nos sentiments sont uniques.",
           "options": [
-            "Parce que nous n'avons pas de sentiments",
-            "Parce que les mots sont trop précis",
-            "Parce que la pensée est plus petite que le langage",
-            "Parce que les mots sont généraux alors que nos sentiments sont uniques"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La pensée est « incommensurable » avec le langage."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le mot fixe ce qu’il y a de commun et laisse échapper ce que la sensation a de personnel."
         },
         {
           "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p06_q4",
@@ -1758,15 +1710,14 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
           "paragraphText": "Axe 1 : le langage exprime le vrai. On pense dans les mots (Hegel) ; les mots donnent sens aux choses.\nAxe 2 : la parole est lacunaire. Elle échoue à tout dire (Bergson) et peut tromper (rhétorique des sophistes, lapsus chez Freud).",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p07_q2",
-            "type": "mcq",
-            "prompt": "Quelle référence convient à l'axe « la parole peut tromper » ?",
+            "type": "fill_words",
+            "prompt": "Pour soutenir que la parole peut tromper, on peut citer la rhétorique des ___.",
             "options": [
-              "Hegel : c'est dans les mots que nous pensons",
-              "La rhétorique des sophistes",
-              "Boileau : ce que l'on conçoit bien s'énonce clairement",
-              "Hobbes : pas de vérité sans langage"
+              "sophistes",
+              "stoïciens",
+              "géomètres"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Les sophistes défendaient le faux avec habileté."
           }
         },
@@ -1800,16 +1751,14 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
           "paragraphText": "Une pensée cohérente est une pensée sans contradiction, logique (Arnauld et Nicole, Logique de Port-Royal : « l'art de bien conduire sa raison »).\nElle garantit la vérité formelle (accord de la pensée avec elle-même), pas la vérité matérielle (accord avec le réel).",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p07_q4",
-            "type": "mcq",
-            "prompt": "Que garantit la cohérence d'un raisonnement ?",
+            "type": "true_false",
+            "prompt": "La cohérence d’un raisonnement garantit la vérité absolue de sa conclusion.",
             "options": [
-              "La vérité absolue de sa conclusion",
-              "Rien du tout",
-              "L'accord de tous les hommes",
-              "Sa vérité formelle, pas forcément la vérité de son contenu"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Un syllogisme valide peut partir de prémisses fausses."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle garantit sa vérité formelle, pas forcément la vérité de son contenu."
           }
         },
         {
@@ -1842,15 +1791,14 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
           "paragraphText": "Antithèse : pour les empiristes (Locke, Hume), toute connaissance vient de l'expérience ; pour les rationalistes (Descartes), la raison en est la source.\nKant dépasse l'opposition : sensibilité et entendement sont les deux sources de la connaissance.",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p07_q6",
-            "type": "mcq",
-            "prompt": "Qui pense que toute connaissance vient exclusivement de l'expérience ?",
+            "type": "fill_words",
+            "prompt": "Les ___ pensent que toute connaissance vient exclusivement de l’expérience.",
             "options": [
-              "Les rationalistes",
-              "Kant",
-              "Les sceptiques",
-              "Les empiristes"
+              "empiristes",
+              "rationalistes",
+              "sceptiques"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Kant répond aux empiristes : l'expérience ne suffit pas."
           }
         },
@@ -1903,15 +1851,14 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p07_q2",
-          "type": "mcq",
-          "prompt": "Quelle référence convient à l'axe « la parole peut tromper » ?",
+          "type": "fill_words",
+          "prompt": "Pour soutenir que la parole peut tromper, on peut citer la rhétorique des ___.",
           "options": [
-            "Hegel : c'est dans les mots que nous pensons",
-            "La rhétorique des sophistes",
-            "Boileau : ce que l'on conçoit bien s'énonce clairement",
-            "Hobbes : pas de vérité sans langage"
+            "sophistes",
+            "stoïciens",
+            "géomètres"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Les sophistes défendaient le faux avec habileté."
         },
         {
@@ -1929,16 +1876,14 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p07_q4",
-          "type": "mcq",
-          "prompt": "Que garantit la cohérence d'un raisonnement ?",
+          "type": "true_false",
+          "prompt": "La cohérence d’un raisonnement garantit la vérité absolue de sa conclusion.",
           "options": [
-            "La vérité absolue de sa conclusion",
-            "Rien du tout",
-            "L'accord de tous les hommes",
-            "Sa vérité formelle, pas forcément la vérité de son contenu"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Un syllogisme valide peut partir de prémisses fausses."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle garantit sa vérité formelle, pas forcément la vérité de son contenu."
         },
         {
           "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p07_q5",
@@ -1955,15 +1900,14 @@ export const PHILO_TLE_L09_LANGAGE_VERITE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_connaissance_l01_langage_verite_p07_q6",
-          "type": "mcq",
-          "prompt": "Qui pense que toute connaissance vient exclusivement de l'expérience ?",
+          "type": "fill_words",
+          "prompt": "Les ___ pensent que toute connaissance vient exclusivement de l’expérience.",
           "options": [
-            "Les rationalistes",
-            "Kant",
-            "Les sceptiques",
-            "Les empiristes"
+            "empiristes",
+            "rationalistes",
+            "sceptiques"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Kant répond aux empiristes : l'expérience ne suffit pas."
         },
         {

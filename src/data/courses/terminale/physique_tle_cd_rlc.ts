@@ -96,16 +96,15 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           "paragraphText": "Pour un signal sinusoïdal, la valeur efficace est la valeur maximale divisée par √2.\nAinsi 311 V d'amplitude correspondent à 220 V efficaces : c'est le couple de valeurs du secteur.",
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p01_q3",
-            "type": "mcq",
-            "prompt": "Une tension sinusoïdale d'amplitude 311 V a une valeur efficace de :",
+            "type": "fill_words",
+            "prompt": "Une tension sinusoïdale d’amplitude 311 V a une valeur efficace de ___ V.",
             "options": [
-              "311 V",
-              "622 V",
-              "220 V",
-              "110 V"
+              "220",
+              "311",
+              "622"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "U = Um/√2 = 311/1,414 ≈ 220 V."
+            "correctAnswerIndex": 0,
+            "explanation": "U = Um / √2 = 311 / 1,414 ≈ 220 V."
           }
         },
         {
@@ -117,16 +116,15 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           "paragraphText": "Les valeurs efficaces I et U se mesurent respectivement à l'ampèremètre et au voltmètre (ou au multimètre).\nLa valeur maximale d'une tension, elle, se mesure à l'oscilloscope, en lisant l'amplitude de la courbe.",
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p01_q4",
-            "type": "mcq",
-            "prompt": "La valeur maximale d'une tension alternative se mesure à l'aide :",
+            "type": "fill_words",
+            "prompt": "La valeur maximale d’une tension alternative se mesure avec un ___.",
             "options": [
-              "D'un ampèremètre",
-              "D'un voltmètre seul",
-              "D'un ohmmètre",
-              "D'un oscilloscope"
+              "oscilloscope",
+              "ampèremètre",
+              "ohmmètre"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La valeur maximale se lit sur l'oscilloscope ; le multimètre (voltmètre, ampèremètre) donne la valeur efficace."
+            "correctAnswerIndex": 0,
+            "explanation": "Le voltmètre, lui, donne la valeur efficace."
           }
         },
         {
@@ -159,16 +157,14 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           "paragraphText": "Lorsqu'on dit que la tension du secteur est de 220 V, il s'agit d'une valeur efficace.\nLa tension réelle oscille entre −311 V et +311 V, avec une fréquence de 50 Hz.",
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p01_q6",
-            "type": "mcq",
-            "prompt": "La tension du secteur annoncée à 220 V est une valeur :",
+            "type": "true_false",
+            "prompt": "La tension du secteur annoncée à 220 V est une valeur efficace.",
             "options": [
-              "Maximale",
-              "Efficace",
-              "Moyenne",
-              "Instantanée"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les 220 V du secteur sont une valeur efficace ; la valeur maximale correspondante est 220 × √2 ≈ 311 V."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : sa valeur maximale est d’environ 311 V."
           }
         },
         {
@@ -233,29 +229,27 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l13_rlc_p01_q3",
-          "type": "mcq",
-          "prompt": "Une tension sinusoïdale d'amplitude 311 V a une valeur efficace de :",
+          "type": "fill_words",
+          "prompt": "Une tension sinusoïdale d’amplitude 311 V a une valeur efficace de ___ V.",
           "options": [
-            "311 V",
-            "622 V",
-            "220 V",
-            "110 V"
+            "220",
+            "311",
+            "622"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "U = Um/√2 = 311/1,414 ≈ 220 V."
+          "correctAnswerIndex": 0,
+          "explanation": "U = Um / √2 = 311 / 1,414 ≈ 220 V."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p01_q4",
-          "type": "mcq",
-          "prompt": "La valeur maximale d'une tension alternative se mesure à l'aide :",
+          "type": "fill_words",
+          "prompt": "La valeur maximale d’une tension alternative se mesure avec un ___.",
           "options": [
-            "D'un ampèremètre",
-            "D'un voltmètre seul",
-            "D'un ohmmètre",
-            "D'un oscilloscope"
+            "oscilloscope",
+            "ampèremètre",
+            "ohmmètre"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La valeur maximale se lit sur l'oscilloscope ; le multimètre (voltmètre, ampèremètre) donne la valeur efficace."
+          "correctAnswerIndex": 0,
+          "explanation": "Le voltmètre, lui, donne la valeur efficace."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p01_q5",
@@ -272,16 +266,14 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l13_rlc_p01_q6",
-          "type": "mcq",
-          "prompt": "La tension du secteur annoncée à 220 V est une valeur :",
+          "type": "true_false",
+          "prompt": "La tension du secteur annoncée à 220 V est une valeur efficace.",
           "options": [
-            "Maximale",
-            "Efficace",
-            "Moyenne",
-            "Instantanée"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les 220 V du secteur sont une valeur efficace ; la valeur maximale correspondante est 220 × √2 ≈ 311 V."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : sa valeur maximale est d’environ 311 V."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p01_relier",
@@ -348,16 +340,15 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           "paragraphText": "• Impédance Z : coefficient de proportionnalité entre la tension efficace et l'intensité efficace d'un dipôle en régime sinusoïdal, Z = U/I.\nElle généralise la notion de résistance au courant alternatif et s'exprime en ohms.",
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p02_q1",
-            "type": "mcq",
-            "prompt": "L'impédance d'un dipôle en régime sinusoïdal est définie par :",
+            "type": "fill_words",
+            "prompt": "En régime sinusoïdal, l’impédance d’un dipôle vaut Z = U / ___, avec les valeurs efficaces.",
             "options": [
-              "Z = U/I, rapport des valeurs efficaces",
-              "Z = U × I",
-              "Z = I/U",
-              "Z = Um − Im"
+              "I",
+              "R",
+              "ω"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L'impédance est le rapport des valeurs efficaces Z = U/I : c'est la pente de la droite U = f(I)."
+            "explanation": "Elle s’exprime en ohms."
           }
         },
         {
@@ -369,16 +360,14 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           "paragraphText": "Des mesures à 100 Hz et à 700 Hz donnent deux droites de pentes différentes pour le même circuit.\nEn courant alternatif sinusoïdal, l'impédance du dipôle dépend donc de la pulsation du courant.",
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p02_q2",
-            "type": "mcq",
-            "prompt": "Pour un même circuit RLC, l'impédance mesurée à 100 Hz puis à 700 Hz est :",
+            "type": "true_false",
+            "prompt": "Pour un même circuit RLC, l’impédance mesurée à 100 Hz est la même qu’à 700 Hz.",
             "options": [
-              "Toujours identique",
-              "Différente : Z dépend de la fréquence (de la pulsation)",
-              "Nulle à 700 Hz",
-              "Infinie à 100 Hz"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Les droites U = f(I) obtenues à 100 Hz et à 700 Hz n'ont pas la même pente : Z dépend de la fréquence."
+            "explanation": "Faux : Z dépend de la fréquence, à cause de la bobine et du condensateur."
           }
         },
         {
@@ -411,16 +400,15 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           "paragraphText": "En régime établi, le courant dans le circuit RLC a la même période que la tension du générateur.\nLe circuit est le siège d'oscillations forcées : le générateur impose sa fréquence, différente en général de la fréquence propre du circuit.",
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p02_q4",
-            "type": "mcq",
-            "prompt": "On parle d'oscillations forcées pour un circuit RLC série parce que :",
+            "type": "fill_words",
+            "prompt": "Un circuit RLC série est en oscillations forcées car le ___ lui impose sa fréquence.",
             "options": [
-              "Le condensateur force la charge",
-              "La résistance impose sa valeur",
-              "Le courant est continu",
-              "Le générateur impose sa fréquence au circuit"
+              "générateur",
+              "condensateur",
+              "résistor"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "u et i ont la période du générateur (GBF) : c'est lui qui impose sa fréquence, d'où le nom d'oscillations forcées."
+            "correctAnswerIndex": 0,
+            "explanation": "Le circuit oscille à la fréquence du générateur, pas à sa fréquence propre."
           }
         },
         {
@@ -501,29 +489,26 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_physique_l13_rlc_p02_q1",
-          "type": "mcq",
-          "prompt": "L'impédance d'un dipôle en régime sinusoïdal est définie par :",
+          "type": "fill_words",
+          "prompt": "En régime sinusoïdal, l’impédance d’un dipôle vaut Z = U / ___, avec les valeurs efficaces.",
           "options": [
-            "Z = U/I, rapport des valeurs efficaces",
-            "Z = U × I",
-            "Z = I/U",
-            "Z = Um − Im"
+            "I",
+            "R",
+            "ω"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L'impédance est le rapport des valeurs efficaces Z = U/I : c'est la pente de la droite U = f(I)."
+          "explanation": "Elle s’exprime en ohms."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p02_q2",
-          "type": "mcq",
-          "prompt": "Pour un même circuit RLC, l'impédance mesurée à 100 Hz puis à 700 Hz est :",
+          "type": "true_false",
+          "prompt": "Pour un même circuit RLC, l’impédance mesurée à 100 Hz est la même qu’à 700 Hz.",
           "options": [
-            "Toujours identique",
-            "Différente : Z dépend de la fréquence (de la pulsation)",
-            "Nulle à 700 Hz",
-            "Infinie à 100 Hz"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Les droites U = f(I) obtenues à 100 Hz et à 700 Hz n'ont pas la même pente : Z dépend de la fréquence."
+          "explanation": "Faux : Z dépend de la fréquence, à cause de la bobine et du condensateur."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p02_q3",
@@ -540,16 +525,15 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l13_rlc_p02_q4",
-          "type": "mcq",
-          "prompt": "On parle d'oscillations forcées pour un circuit RLC série parce que :",
+          "type": "fill_words",
+          "prompt": "Un circuit RLC série est en oscillations forcées car le ___ lui impose sa fréquence.",
           "options": [
-            "Le condensateur force la charge",
-            "La résistance impose sa valeur",
-            "Le courant est continu",
-            "Le générateur impose sa fréquence au circuit"
+            "générateur",
+            "condensateur",
+            "résistor"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "u et i ont la période du générateur (GBF) : c'est lui qui impose sa fréquence, d'où le nom d'oscillations forcées."
+          "correctAnswerIndex": 0,
+          "explanation": "Le circuit oscille à la fréquence du générateur, pas à sa fréquence propre."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p02_q5",
@@ -684,16 +668,14 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           "paragraphText": "Pour un conducteur ohmique, uR = R·i à chaque instant : les deux grandeurs varient ensemble.\nLe vecteur de Fresnel de uR, de norme R·I, fait donc un angle de 0° avec le vecteur intensité.",
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p03_q3",
-            "type": "mcq",
-            "prompt": "Le déphasage de la tension aux bornes d'un résistor par rapport au courant est :",
+            "type": "true_false",
+            "prompt": "La tension aux bornes d’un résistor est en phase avec le courant qui le traverse.",
             "options": [
-              "+π/2 rad",
-              "−π/2 rad",
-              "0 : uR et i sont en phase",
-              "π rad"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "uR = R·i : la tension et le courant varient ensemble, le déphasage est nul."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : uR = R·i."
           }
         },
         {
@@ -705,16 +687,15 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           "paragraphText": "Pour une bobine pure, uL = L·di/dt : la dérivation avance la phase d'un quart de période.\nLe vecteur de uL, de norme L·ω·I, est donc tourné de +π/2 par rapport au vecteur intensité.",
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p03_q4",
-            "type": "mcq",
-            "prompt": "La tension aux bornes d'une bobine pure est, par rapport au courant :",
+            "type": "fill_words",
+            "prompt": "La tension aux bornes d’une bobine pure est en ___ de π/2 sur le courant.",
             "options": [
-              "En retard de π/2",
-              "En phase",
-              "En opposition de phase",
-              "En avance de π/2"
+              "avance",
+              "retard",
+              "opposition"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "uL = L·di/dt = LωIm·cos(ωt + π/2) : la tension est en avance de π/2 sur le courant."
+            "correctAnswerIndex": 0,
+            "explanation": "uL = L·di/dt : la dérivée d’un cosinus est en avance de π/2."
           }
         },
         {
@@ -726,16 +707,15 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           "paragraphText": "Pour un condensateur, uC = q/C avec i = dq/dt : la tension est l'intégrale du courant, en retard d'un quart de période.\nSon vecteur de Fresnel, de norme I/(C·ω), est tourné de −π/2 par rapport au vecteur intensité.",
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p03_q5",
-            "type": "mcq",
-            "prompt": "La tension aux bornes d'un condensateur est, par rapport au courant :",
+            "type": "fill_words",
+            "prompt": "La tension aux bornes d’un condensateur est en ___ de π/2 sur le courant.",
             "options": [
-              "En retard de π/2",
-              "En avance de π/2",
-              "En phase",
-              "En avance de π"
+              "retard",
+              "avance",
+              "opposition"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "uC = (Im/(Cω))·cos(ωt − π/2) : la tension est en retard de π/2 sur le courant."
+            "explanation": "uC = q/C et q est une primitive de i."
           }
         },
         {
@@ -821,42 +801,38 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l13_rlc_p03_q3",
-          "type": "mcq",
-          "prompt": "Le déphasage de la tension aux bornes d'un résistor par rapport au courant est :",
+          "type": "true_false",
+          "prompt": "La tension aux bornes d’un résistor est en phase avec le courant qui le traverse.",
           "options": [
-            "+π/2 rad",
-            "−π/2 rad",
-            "0 : uR et i sont en phase",
-            "π rad"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "uR = R·i : la tension et le courant varient ensemble, le déphasage est nul."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : uR = R·i."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p03_q4",
-          "type": "mcq",
-          "prompt": "La tension aux bornes d'une bobine pure est, par rapport au courant :",
+          "type": "fill_words",
+          "prompt": "La tension aux bornes d’une bobine pure est en ___ de π/2 sur le courant.",
           "options": [
-            "En retard de π/2",
-            "En phase",
-            "En opposition de phase",
-            "En avance de π/2"
+            "avance",
+            "retard",
+            "opposition"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "uL = L·di/dt = LωIm·cos(ωt + π/2) : la tension est en avance de π/2 sur le courant."
+          "correctAnswerIndex": 0,
+          "explanation": "uL = L·di/dt : la dérivée d’un cosinus est en avance de π/2."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p03_q5",
-          "type": "mcq",
-          "prompt": "La tension aux bornes d'un condensateur est, par rapport au courant :",
+          "type": "fill_words",
+          "prompt": "La tension aux bornes d’un condensateur est en ___ de π/2 sur le courant.",
           "options": [
-            "En retard de π/2",
-            "En avance de π/2",
-            "En phase",
-            "En avance de π"
+            "retard",
+            "avance",
+            "opposition"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "uC = (Im/(Cω))·cos(ωt − π/2) : la tension est en retard de π/2 sur le courant."
+          "explanation": "uC = q/C et q est une primitive de i."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p03_q6",
@@ -999,16 +975,15 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           "paragraphText": "Pour un condensateur seul, Z = 1/(Cω) : elle vaut 3183 Ω à 100π rad/s pour 1 µF.\nÀ pulsation double, elle serait deux fois plus faible : le condensateur « laisse passer » d'autant mieux que la fréquence est élevée.",
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p04_q4",
-            "type": "mcq",
-            "prompt": "L'impédance d'un condensateur de capacité C à la pulsation ω est :",
+            "type": "fill_words",
+            "prompt": "À la pulsation ω, l’impédance d’un condensateur de capacité C vaut Z = 1 / (C × ___).",
             "options": [
-              "Z = C·ω",
-              "Z = C/ω",
-              "Z = ω/C",
-              "Z = 1/(C·ω)"
+              "ω",
+              "L",
+              "R"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Pour un condensateur, Uc = I/(Cω), donc Z = Uc/I = 1/(Cω)."
+            "correctAnswerIndex": 0,
+            "explanation": "Elle diminue quand la fréquence augmente."
           }
         },
         {
@@ -1020,16 +995,15 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           "paragraphText": "Pour une bobine pure, Z = L·ω : elle vaut seulement 0,63 Ω pour 2 mH à 100π rad/s.\nÀ l'inverse du condensateur, la bobine s'oppose d'autant plus que la fréquence est élevée.",
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p04_q5",
-            "type": "mcq",
-            "prompt": "L'impédance d'une bobine pure d'inductance L à la pulsation ω est :",
+            "type": "fill_words",
+            "prompt": "À la pulsation ω, l’impédance d’une bobine pure d’inductance L vaut Z = L × ___.",
             "options": [
-              "Z = L·ω",
-              "Z = 1/(L·ω)",
-              "Z = L/ω",
-              "Z = L²·ω"
+              "ω",
+              "C",
+              "R"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Pour une bobine pure, UL = LωI, donc Z = UL/I = Lω."
+            "explanation": "Elle augmente avec la fréquence."
           }
         },
         {
@@ -1041,16 +1015,14 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           "paragraphText": "Piège : le terme sous la racine est une somme de carrés, donc Z ≥ R dans tous les cas.\nL'impédance ne peut pas être réduite par la bobine ou le condensateur en dessous de la résistance du circuit.",
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p04_q6",
-            "type": "mcq",
-            "prompt": "L'impédance d'un dipôle RLC série, comparée à sa résistance R, est :",
+            "type": "true_false",
+            "prompt": "L’impédance d’un dipôle RLC série peut être inférieure à sa résistance R.",
             "options": [
-              "Toujours inférieure à R",
-              "Toujours supérieure ou égale à R",
-              "Toujours égale à R",
-              "Parfois négative"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Z = √(R² + X²) ≥ R ; l'égalité a lieu quand X = 0, c'est-à-dire à la résonance (leçon suivante)."
+            "explanation": "Faux : Z = √(R² + (Lω − 1/(Cω))²) est toujours supérieure ou égale à R."
           }
         },
         {
@@ -1128,42 +1100,38 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l13_rlc_p04_q4",
-          "type": "mcq",
-          "prompt": "L'impédance d'un condensateur de capacité C à la pulsation ω est :",
+          "type": "fill_words",
+          "prompt": "À la pulsation ω, l’impédance d’un condensateur de capacité C vaut Z = 1 / (C × ___).",
           "options": [
-            "Z = C·ω",
-            "Z = C/ω",
-            "Z = ω/C",
-            "Z = 1/(C·ω)"
+            "ω",
+            "L",
+            "R"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Pour un condensateur, Uc = I/(Cω), donc Z = Uc/I = 1/(Cω)."
+          "correctAnswerIndex": 0,
+          "explanation": "Elle diminue quand la fréquence augmente."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p04_q5",
-          "type": "mcq",
-          "prompt": "L'impédance d'une bobine pure d'inductance L à la pulsation ω est :",
+          "type": "fill_words",
+          "prompt": "À la pulsation ω, l’impédance d’une bobine pure d’inductance L vaut Z = L × ___.",
           "options": [
-            "Z = L·ω",
-            "Z = 1/(L·ω)",
-            "Z = L/ω",
-            "Z = L²·ω"
+            "ω",
+            "C",
+            "R"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Pour une bobine pure, UL = LωI, donc Z = UL/I = Lω."
+          "explanation": "Elle augmente avec la fréquence."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p04_q6",
-          "type": "mcq",
-          "prompt": "L'impédance d'un dipôle RLC série, comparée à sa résistance R, est :",
+          "type": "true_false",
+          "prompt": "L’impédance d’un dipôle RLC série peut être inférieure à sa résistance R.",
           "options": [
-            "Toujours inférieure à R",
-            "Toujours supérieure ou égale à R",
-            "Toujours égale à R",
-            "Parfois négative"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Z = √(R² + X²) ≥ R ; l'égalité a lieu quand X = 0, c'est-à-dire à la résonance (leçon suivante)."
+          "explanation": "Faux : Z = √(R² + (Lω − 1/(Cω))²) est toujours supérieure ou égale à R."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p04_relier",
@@ -1225,16 +1193,15 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           "paragraphText": "Quand Lω dépasse 1/(Cω), le vecteur résultant des tensions réactives pointe vers le haut du diagramme.\nLa tension totale est alors en avance sur le courant : φ > 0 et le circuit est dit inductif.",
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p05_q1",
-            "type": "mcq",
-            "prompt": "Un circuit RLC série est inductif lorsque :",
+            "type": "fill_words",
+            "prompt": "Un circuit RLC série est inductif quand Lω est ___ à 1/(Cω).",
             "options": [
-              "Lω > 1/(Cω), u en avance sur i (φ > 0)",
-              "Lω < 1/(Cω), u en retard",
-              "R = 0",
-              "Lω = 1/(Cω)"
+              "supérieur",
+              "inférieur",
+              "égal"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Lω > 1/(Cω) donne φ > 0 : la tension est en avance sur le courant, le circuit est inductif."
+            "explanation": "u est alors en avance sur i (φ > 0)."
           }
         },
         {
@@ -1267,16 +1234,14 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           "paragraphText": "Lorsque Lω₀ = 1/(Cω₀), les effets de la bobine et du condensateur se compensent exactement : u et i sont en phase.\nC'est la résonance d'intensité : le circuit est dit résistif, et Z se réduit à R.",
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p05_q3",
-            "type": "mcq",
-            "prompt": "À la résonance d'intensité d'un circuit RLC série :",
+            "type": "true_false",
+            "prompt": "À la résonance d’intensité d’un RLC série, u et i sont en phase et l’impédance vaut R.",
             "options": [
-              "Le courant est nul",
-              "Z est infinie",
-              "u et i sont en phase (φ = 0) et Z = R",
-              "Le circuit est toujours capacitif"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Si Lω₀ = 1/(Cω₀), le terme réactif s'annule : φ = 0 et Z = R. C'est la résonance d'intensité."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : Lω = 1/(Cω), le terme réactif s’annule."
           }
         },
         {
@@ -1288,16 +1253,15 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           "paragraphText": "Exemple : avec R = 1000 Ω et un écart réactif Lω − 1/(Cω) = 1411 Ω, l'impédance dépasse largement R.\nOn obtient Z = √(1000² + 1411²) = 1729 Ω, puis I = U/Z = 5,8 mA pour U = 10 V.",
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p05_q4",
-            "type": "mcq",
-            "prompt": "Un circuit RLC série a pour résistance R = 1000 Ω et pour écart réactif Lω − 1/(Cω) = 1411 Ω ; il est alimenté sous U = 10 V efficaces. L'impédance et l'intensité efficace valent :",
+            "type": "fill_words",
+            "prompt": "Un RLC série a R = 1 000 Ω et Lω − 1/(Cω) = 1 411 Ω : son impédance vaut environ ___ Ω.",
             "options": [
-              "Z = 1000 Ω et I = 10 mA",
-              "Z = 1411 Ω et I = 7,1 mA",
-              "Z = 2570 Ω et I = 3,9 mA",
-              "Z = 1729 Ω et I = 5,8 mA"
+              "1 729",
+              "2 411",
+              "1 411"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Z = √(1000² + 1411²) = 1729 Ω et I = 10/1729 ≈ 5,8 mA."
+            "correctAnswerIndex": 0,
+            "explanation": "Z = √(1 000² + 1 411²) ≈ 1 729 Ω."
           }
         },
         {
@@ -1378,16 +1342,15 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_physique_l13_rlc_p05_q1",
-          "type": "mcq",
-          "prompt": "Un circuit RLC série est inductif lorsque :",
+          "type": "fill_words",
+          "prompt": "Un circuit RLC série est inductif quand Lω est ___ à 1/(Cω).",
           "options": [
-            "Lω > 1/(Cω), u en avance sur i (φ > 0)",
-            "Lω < 1/(Cω), u en retard",
-            "R = 0",
-            "Lω = 1/(Cω)"
+            "supérieur",
+            "inférieur",
+            "égal"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Lω > 1/(Cω) donne φ > 0 : la tension est en avance sur le courant, le circuit est inductif."
+          "explanation": "u est alors en avance sur i (φ > 0)."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p05_q2",
@@ -1404,29 +1367,26 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l13_rlc_p05_q3",
-          "type": "mcq",
-          "prompt": "À la résonance d'intensité d'un circuit RLC série :",
+          "type": "true_false",
+          "prompt": "À la résonance d’intensité d’un RLC série, u et i sont en phase et l’impédance vaut R.",
           "options": [
-            "Le courant est nul",
-            "Z est infinie",
-            "u et i sont en phase (φ = 0) et Z = R",
-            "Le circuit est toujours capacitif"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Si Lω₀ = 1/(Cω₀), le terme réactif s'annule : φ = 0 et Z = R. C'est la résonance d'intensité."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : Lω = 1/(Cω), le terme réactif s’annule."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p05_q4",
-          "type": "mcq",
-          "prompt": "Un circuit RLC série a pour résistance R = 1000 Ω et pour écart réactif Lω − 1/(Cω) = 1411 Ω ; il est alimenté sous U = 10 V efficaces. L'impédance et l'intensité efficace valent :",
+          "type": "fill_words",
+          "prompt": "Un RLC série a R = 1 000 Ω et Lω − 1/(Cω) = 1 411 Ω : son impédance vaut environ ___ Ω.",
           "options": [
-            "Z = 1000 Ω et I = 10 mA",
-            "Z = 1411 Ω et I = 7,1 mA",
-            "Z = 2570 Ω et I = 3,9 mA",
-            "Z = 1729 Ω et I = 5,8 mA"
+            "1 729",
+            "2 411",
+            "1 411"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Z = √(1000² + 1411²) = 1729 Ω et I = 10/1729 ≈ 5,8 mA."
+          "correctAnswerIndex": 0,
+          "explanation": "Z = √(1 000² + 1 411²) ≈ 1 729 Ω."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p05_q5",
@@ -1540,16 +1500,15 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           "paragraphText": "Les amplitudes se lisent en divisions verticales multipliées par la sensibilité de chaque voie.\nExemple : Um = 3 div × 1 V/div = 3 V, et la tension aux bornes de R1 atteint U1m = 2 div × 1 V/div = 2 V.",
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p06_q2",
-            "type": "mcq",
-            "prompt": "Une courbe culmine à 3 divisions avec une sensibilité de 1,0 V/div : sa valeur maximale est :",
+            "type": "fill_words",
+            "prompt": "Une courbe culmine à 3 divisions avec une sensibilité de 1,0 V/div : sa valeur maximale vaut ___ V.",
             "options": [
-              "0,33 V",
-              "3 V",
-              "30 V",
-              "1 V"
+              "3",
+              "0,33",
+              "30"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Amplitude = nombre de divisions × sensibilité verticale = 3 × 1,0 = 3 V."
+            "correctAnswerIndex": 0,
+            "explanation": "3 div × 1,0 V/div = 3 V."
           }
         },
         {
@@ -1561,16 +1520,15 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           "paragraphText": "On ne visualise pas directement un courant : on utilise la tension aux bornes d'un résistor connu du circuit série.\nComme u1 = R1·i, on en déduit Im = U1m/R1, par exemple 2 V / 40 Ω = 0,05 A.",
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p06_q3",
-            "type": "mcq",
-            "prompt": "La tension maximale aux bornes de R1 = 40 Ω vaut 2 V : l'intensité maximale du courant série est :",
+            "type": "fill_words",
+            "prompt": "La tension maximale aux bornes d’un résistor de 40 Ω vaut 2 V : l’intensité maximale vaut ___ A.",
             "options": [
-              "80 A",
-              "0,5 A",
-              "0,05 A",
-              "20 A"
+              "0,05",
+              "0,5",
+              "80"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Im = U1m/R1 = 2/40 = 0,05 A."
+            "correctAnswerIndex": 0,
+            "explanation": "Im = 2 / 40 = 0,05 A."
           }
         },
         {
@@ -1582,16 +1540,14 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           "paragraphText": "Exemple : la sinusoïde de la tension atteint son maximum avant celle du courant : u est en avance sur i.\nLe déphasage est donc positif, par exemple φ = +π/5, et le courant s'écrit avec un retard : i = Im·cos(ωt − φ).",
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p06_q4",
-            "type": "mcq",
-            "prompt": "Si la tension u atteint son maximum avant le courant i, alors :",
+            "type": "true_false",
+            "prompt": "Si la tension u atteint son maximum avant le courant i, le circuit est capacitif.",
             "options": [
-              "φ < 0 : u est en retard",
-              "φ = 0",
-              "Le circuit est capacitif",
-              "φ > 0 : u est en avance sur i"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Si u atteint son maximum en premier, u est en avance sur i : φ > 0."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : u est en avance sur i (φ > 0), le circuit est inductif."
           }
         },
         {
@@ -1685,42 +1641,38 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l13_rlc_p06_q2",
-          "type": "mcq",
-          "prompt": "Une courbe culmine à 3 divisions avec une sensibilité de 1,0 V/div : sa valeur maximale est :",
+          "type": "fill_words",
+          "prompt": "Une courbe culmine à 3 divisions avec une sensibilité de 1,0 V/div : sa valeur maximale vaut ___ V.",
           "options": [
-            "0,33 V",
-            "3 V",
-            "30 V",
-            "1 V"
+            "3",
+            "0,33",
+            "30"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Amplitude = nombre de divisions × sensibilité verticale = 3 × 1,0 = 3 V."
+          "correctAnswerIndex": 0,
+          "explanation": "3 div × 1,0 V/div = 3 V."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p06_q3",
-          "type": "mcq",
-          "prompt": "La tension maximale aux bornes de R1 = 40 Ω vaut 2 V : l'intensité maximale du courant série est :",
+          "type": "fill_words",
+          "prompt": "La tension maximale aux bornes d’un résistor de 40 Ω vaut 2 V : l’intensité maximale vaut ___ A.",
           "options": [
-            "80 A",
-            "0,5 A",
-            "0,05 A",
-            "20 A"
+            "0,05",
+            "0,5",
+            "80"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Im = U1m/R1 = 2/40 = 0,05 A."
+          "correctAnswerIndex": 0,
+          "explanation": "Im = 2 / 40 = 0,05 A."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p06_q4",
-          "type": "mcq",
-          "prompt": "Si la tension u atteint son maximum avant le courant i, alors :",
+          "type": "true_false",
+          "prompt": "Si la tension u atteint son maximum avant le courant i, le circuit est capacitif.",
           "options": [
-            "φ < 0 : u est en retard",
-            "φ = 0",
-            "Le circuit est capacitif",
-            "φ > 0 : u est en avance sur i"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Si u atteint son maximum en premier, u est en avance sur i : φ > 0."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : u est en avance sur i (φ > 0), le circuit est inductif."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p06_q5",

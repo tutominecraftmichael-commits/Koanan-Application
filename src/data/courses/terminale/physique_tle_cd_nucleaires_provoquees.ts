@@ -91,16 +91,15 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
           "paragraphText": "Avec 92 protons et 143 neutrons, la somme des masses séparées dépasse la masse du noyau de près de 2 unités de masse atomique.\nC'est ce défaut, converti en énergie, qui donnera l'énergie de liaison de 1743,58 MeV du point suivant.",
           "exercise": {
             "id": "terminale_c_physique_l19_nucleaires_provoquees_p01_q3",
-            "type": "mcq",
-            "prompt": "Le noyau d'uranium 235 (92 protons, 143 neutrons) a pour masse 235,0439 u, avec mp = 1,0073 u et mn = 1,0087 u. Son défaut de masse vaut :",
+            "type": "fill_words",
+            "prompt": "Uranium 235 : 92 protons, 143 neutrons, masse 235,0439 u ; mp = 1,0073 u, mn = 1,0087 u. Son défaut de masse vaut ___ u.",
             "options": [
-              "0,18898 u",
-              "235,0439 u",
-              "1,8718 u",
-              "7,4195 u"
+              "1,8718",
+              "0,18898",
+              "7,4195"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Δm = 92 × 1,0073 + 143 × 1,0087 − 235,0439 = 1,8718 u ; 235,0439 u est la masse du noyau."
+            "correctAnswerIndex": 0,
+            "explanation": "92 × 1,0073 + 143 × 1,0087 − 235,0439 = 1,8718 u."
           }
         },
         {
@@ -112,16 +111,14 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
           "paragraphText": "C'est un fait expérimental : la masse d'un noyau est inférieure à la somme des masses de ses nucléons libres.\nPlus le noyau est fortement lié, plus ce défaut est grand relativement à A.",
           "exercise": {
             "id": "terminale_c_physique_l19_nucleaires_provoquees_p01_q4",
-            "type": "mcq",
-            "prompt": "La masse d'un noyau assemblé est, par rapport à la somme des masses de ses nucléons séparés :",
+            "type": "true_false",
+            "prompt": "La masse d’un noyau est toujours inférieure à la somme des masses de ses nucléons séparés.",
             "options": [
-              "Toujours égale",
-              "Toujours supérieure",
-              "Parfois supérieure, parfois inférieure",
-              "Toujours inférieure"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Expérimentalement, un noyau est toujours plus léger que la somme de ses nucléons séparés."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c’est le défaut de masse, sans qu’aucun nucléon ne manque."
           }
         },
         {
@@ -133,16 +130,15 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
           "paragraphText": "Le réflexe préalable à tout calcul de défaut de masse : obtenir le nombre de neutrons par N = A − Z.\nExemple : ¹²₅B a 7 neutrons, ¹²₆C en a 6 et ¹²₇N en a 5.",
           "exercise": {
             "id": "terminale_c_physique_l19_nucleaires_provoquees_p01_q5",
-            "type": "mcq",
-            "prompt": "Les noyaux ¹²₅B, ¹²₆C et ¹²₇N contiennent respectivement :",
+            "type": "fill_words",
+            "prompt": "Le noyau de bore ¹²₅B contient ___ neutrons.",
             "options": [
-              "7, 6 et 5 neutrons",
-              "5, 6 et 7 neutrons",
-              "12 neutrons chacun",
-              "6 neutrons chacun"
+              "7",
+              "5",
+              "12"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "N = A − Z : 12 − 5 = 7, 12 − 6 = 6 et 12 − 7 = 5."
+            "explanation": "N = A − Z = 12 − 5 = 7."
           }
         },
         {
@@ -228,42 +224,38 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l19_nucleaires_provoquees_p01_q3",
-          "type": "mcq",
-          "prompt": "Le noyau d'uranium 235 (92 protons, 143 neutrons) a pour masse 235,0439 u, avec mp = 1,0073 u et mn = 1,0087 u. Son défaut de masse vaut :",
+          "type": "fill_words",
+          "prompt": "Uranium 235 : 92 protons, 143 neutrons, masse 235,0439 u ; mp = 1,0073 u, mn = 1,0087 u. Son défaut de masse vaut ___ u.",
           "options": [
-            "0,18898 u",
-            "235,0439 u",
-            "1,8718 u",
-            "7,4195 u"
+            "1,8718",
+            "0,18898",
+            "7,4195"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Δm = 92 × 1,0073 + 143 × 1,0087 − 235,0439 = 1,8718 u ; 235,0439 u est la masse du noyau."
+          "correctAnswerIndex": 0,
+          "explanation": "92 × 1,0073 + 143 × 1,0087 − 235,0439 = 1,8718 u."
         },
         {
           "id": "terminale_c_physique_l19_nucleaires_provoquees_p01_q4",
-          "type": "mcq",
-          "prompt": "La masse d'un noyau assemblé est, par rapport à la somme des masses de ses nucléons séparés :",
+          "type": "true_false",
+          "prompt": "La masse d’un noyau est toujours inférieure à la somme des masses de ses nucléons séparés.",
           "options": [
-            "Toujours égale",
-            "Toujours supérieure",
-            "Parfois supérieure, parfois inférieure",
-            "Toujours inférieure"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Expérimentalement, un noyau est toujours plus léger que la somme de ses nucléons séparés."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c’est le défaut de masse, sans qu’aucun nucléon ne manque."
         },
         {
           "id": "terminale_c_physique_l19_nucleaires_provoquees_p01_q5",
-          "type": "mcq",
-          "prompt": "Les noyaux ¹²₅B, ¹²₆C et ¹²₇N contiennent respectivement :",
+          "type": "fill_words",
+          "prompt": "Le noyau de bore ¹²₅B contient ___ neutrons.",
           "options": [
-            "7, 6 et 5 neutrons",
-            "5, 6 et 7 neutrons",
-            "12 neutrons chacun",
-            "6 neutrons chacun"
+            "7",
+            "5",
+            "12"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "N = A − Z : 12 − 5 = 7, 12 − 6 = 6 et 12 − 7 = 5."
+          "explanation": "N = A − Z = 12 − 5 = 7."
         },
         {
           "id": "terminale_c_physique_l19_nucleaires_provoquees_p01_q6",
@@ -348,7 +340,7 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
             "options": [
               "Qu'il faut fournir pour dissocier le noyau en ses nucléons séparés au repos",
               "Que le noyau libère en se formant spontanément dans le vide",
-              "C'nétique des nucléons dans le noyau",
+              "Cinétique des nucléons dans le noyau",
               "Des électrons autour du noyau"
             ],
             "correctAnswerIndex": 0,
@@ -364,16 +356,15 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
           "paragraphText": "L'équivalence masse-énergie d'Einstein relie directement le défaut de masse à l'énergie de liaison.\nAvec des masses en unités atomiques, on utilise 1 u = 931,5 MeV/c² pour obtenir EL directement en MeV.",
           "exercise": {
             "id": "terminale_c_physique_l19_nucleaires_provoquees_p02_q2",
-            "type": "mcq",
-            "prompt": "L'énergie de liaison d'un noyau se calcule par :",
+            "type": "fill_words",
+            "prompt": "L’énergie de liaison d’un noyau se calcule par EL = Δm × ___.",
             "options": [
-              "EL = Δm/c²",
-              "EL = Δm·c²",
-              "EL = Δm × A",
-              "EL = c²/Δm"
+              "c²",
+              "c",
+              "A"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Par l'équivalence masse-énergie d'Einstein : EL = Δm·c², avec c = 3,00 × 10⁸ m/s."
+            "correctAnswerIndex": 0,
+            "explanation": "C’est la relation d’équivalence masse-énergie d’Einstein."
           }
         },
         {
@@ -385,16 +376,15 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
           "paragraphText": "Le joule est inadapté à l'échelle d'un noyau : on exprime les énergies en MeV (1 MeV = 1,60 × 10⁻¹³ J).\nSymétriquement, exprimer les masses en MeV/c² rend le produit Δm·c² immédiat.",
           "exercise": {
             "id": "terminale_c_physique_l19_nucleaires_provoquees_p02_q3",
-            "type": "mcq",
-            "prompt": "En physique nucléaire, une unité de masse atomique équivaut à :",
+            "type": "fill_words",
+            "prompt": "En physique nucléaire, une unité de masse atomique équivaut à ___ MeV/c².",
             "options": [
-              "931,5 J",
-              "1,60 × 10⁻¹³ MeV",
-              "931,5 MeV/c²",
-              "1 MeV/c²"
+              "931,5",
+              "1",
+              "1,6"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "1 u = 931,5 MeV/c², et 1 MeV = 1,60 × 10⁻¹³ J."
+            "correctAnswerIndex": 0,
+            "explanation": "1 u = 931,5 MeV/c²."
           }
         },
         {
@@ -448,16 +438,14 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
           "paragraphText": "Piège classique : l'uranium a une énergie de liaison totale énorme (1743,58 MeV) parce qu'il a 235 nucléons, pas parce qu'il est très stable.\nSon énergie par nucléon (7,42 MeV) est au contraire inférieure à celle des noyaux moyens, ce qui rend sa fission énergétiquement favorable (point 5).",
           "exercise": {
             "id": "terminale_c_physique_l19_nucleaires_provoquees_p02_q6",
-            "type": "mcq",
-            "prompt": "Pour comparer la stabilité de deux noyaux de tailles différentes, il faut comparer :",
+            "type": "true_false",
+            "prompt": "Pour comparer la stabilité de deux noyaux de tailles différentes, on compare leurs énergies de liaison totales.",
             "options": [
-              "Leurs énergies de liaison totales",
-              "Leurs énergies de liaison par nucléon",
-              "Leurs défauts de masse",
-              "Leurs nombres de masse"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "EL augmente avec le nombre de nucléons ; seule l'énergie par nucléon EL/A permet de comparer des noyaux de tailles différentes."
+            "explanation": "Faux : on compare leurs énergies de liaison par nucléon, EL/A."
           }
         },
         {
@@ -501,7 +489,7 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
           "options": [
             "Qu'il faut fournir pour dissocier le noyau en ses nucléons séparés au repos",
             "Que le noyau libère en se formant spontanément dans le vide",
-            "C'nétique des nucléons dans le noyau",
+            "Cinétique des nucléons dans le noyau",
             "Des électrons autour du noyau"
           ],
           "correctAnswerIndex": 0,
@@ -509,29 +497,27 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l19_nucleaires_provoquees_p02_q2",
-          "type": "mcq",
-          "prompt": "L'énergie de liaison d'un noyau se calcule par :",
+          "type": "fill_words",
+          "prompt": "L’énergie de liaison d’un noyau se calcule par EL = Δm × ___.",
           "options": [
-            "EL = Δm/c²",
-            "EL = Δm·c²",
-            "EL = Δm × A",
-            "EL = c²/Δm"
+            "c²",
+            "c",
+            "A"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Par l'équivalence masse-énergie d'Einstein : EL = Δm·c², avec c = 3,00 × 10⁸ m/s."
+          "correctAnswerIndex": 0,
+          "explanation": "C’est la relation d’équivalence masse-énergie d’Einstein."
         },
         {
           "id": "terminale_c_physique_l19_nucleaires_provoquees_p02_q3",
-          "type": "mcq",
-          "prompt": "En physique nucléaire, une unité de masse atomique équivaut à :",
+          "type": "fill_words",
+          "prompt": "En physique nucléaire, une unité de masse atomique équivaut à ___ MeV/c².",
           "options": [
-            "931,5 J",
-            "1,60 × 10⁻¹³ MeV",
-            "931,5 MeV/c²",
-            "1 MeV/c²"
+            "931,5",
+            "1",
+            "1,6"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "1 u = 931,5 MeV/c², et 1 MeV = 1,60 × 10⁻¹³ J."
+          "correctAnswerIndex": 0,
+          "explanation": "1 u = 931,5 MeV/c²."
         },
         {
           "id": "terminale_c_physique_l19_nucleaires_provoquees_p02_q4",
@@ -561,16 +547,14 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l19_nucleaires_provoquees_p02_q6",
-          "type": "mcq",
-          "prompt": "Pour comparer la stabilité de deux noyaux de tailles différentes, il faut comparer :",
+          "type": "true_false",
+          "prompt": "Pour comparer la stabilité de deux noyaux de tailles différentes, on compare leurs énergies de liaison totales.",
           "options": [
-            "Leurs énergies de liaison totales",
-            "Leurs énergies de liaison par nucléon",
-            "Leurs défauts de masse",
-            "Leurs nombres de masse"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "EL augmente avec le nombre de nucléons ; seule l'énergie par nucléon EL/A permet de comparer des noyaux de tailles différentes."
+          "explanation": "Faux : on compare leurs énergies de liaison par nucléon, EL/A."
         },
         {
           "id": "terminale_c_physique_l19_nucleaires_provoquees_p02_relier",
@@ -647,16 +631,15 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
           "paragraphText": "Le noyau susceptible de se scinder ainsi est dit fissile : c'est le cas de l'uranium 235 et du plutonium 239.\nLe neutron qui le brise est un neutron « lent », bien plus efficace qu'un neutron rapide.",
           "exercise": {
             "id": "terminale_c_physique_l19_nucleaires_provoquees_p03_q2",
-            "type": "mcq",
-            "prompt": "Un noyau capable de se scinder sous l'impact d'un neutron est dit :",
+            "type": "fill_words",
+            "prompt": "Un noyau capable de se scinder sous l’impact d’un neutron est dit ___.",
             "options": [
-              "Fertile",
-              "Fissile",
-              "Stable",
-              "Radioactif β⁺"
+              "fissile",
+              "fertile",
+              "stable"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Un noyau qui se scinde sous l'impact d'un neutron est fissile ; « fertile » désigne au contraire un noyau comme l'uranium 238, qui donne un noyau fissile après capture d'un neutron."
+            "correctAnswerIndex": 0,
+            "explanation": "Un noyau fertile, lui, peut devenir fissile après capture d’un neutron."
           }
         },
         {
@@ -689,16 +672,14 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
           "paragraphText": "Chaque fission libère 2 ou 3 neutrons ; chacun peut fissionner un autre noyau, qui en libère d'autres.\nSi rien ne contrôle ce processus, le nombre de fissions croît exponentiellement : c'est la réaction en chaîne.",
           "exercise": {
             "id": "terminale_c_physique_l19_nucleaires_provoquees_p03_q4",
-            "type": "mcq",
-            "prompt": "La réaction en chaîne de fission est possible parce que chaque fission :",
+            "type": "true_false",
+            "prompt": "La réaction en chaîne est possible car chaque fission libère des neutrons qui peuvent provoquer d’autres fissions.",
             "options": [
-              "Consomme tous les neutrons",
-              "Émet un rayonnement γ",
-              "Refroidit le combustible",
-              "Libère des neutrons susceptibles de provoquer de nouvelles fissions"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Chaque fission libère 2 ou 3 neutrons, qui peuvent provoquer d'autres fissions : c'est la réaction en chaîne."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : dans un réacteur, on contrôle le nombre de ces neutrons."
           }
         },
         {
@@ -731,16 +712,15 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
           "paragraphText": "Piège : contrairement aux radioactivités naturelles, qui sont spontanées, la fission exige un projectile — le neutron incident.\nC'est pour cela qu'elle appartient aux réactions nucléaires provoquées : sans neutron lent, l'uranium 235 attend (sa radioactivité α propre est extrêmement lente).",
           "exercise": {
             "id": "terminale_c_physique_l19_nucleaires_provoquees_p03_q6",
-            "type": "mcq",
-            "prompt": "La fission de l'uranium 235 est une réaction provoquée car elle nécessite :",
+            "type": "fill_words",
+            "prompt": "La fission de l’uranium 235 est provoquée par l’impact d’un ___ sur le noyau.",
             "options": [
-              "Un apport de chaleur",
-              "L'impact d'un neutron sur le noyau",
-              "Un champ magnétique",
-              "Une pression énorme"
+              "neutron",
+              "électron",
+              "photon"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le neutron incident est indispensable : sans lui, la fission ne se produit pas, c'est une réaction provoquée."
+            "correctAnswerIndex": 0,
+            "explanation": "Le neutron, sans charge, n’est pas repoussé par le noyau."
           }
         },
         {
@@ -792,16 +772,15 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l19_nucleaires_provoquees_p03_q2",
-          "type": "mcq",
-          "prompt": "Un noyau capable de se scinder sous l'impact d'un neutron est dit :",
+          "type": "fill_words",
+          "prompt": "Un noyau capable de se scinder sous l’impact d’un neutron est dit ___.",
           "options": [
-            "Fertile",
-            "Fissile",
-            "Stable",
-            "Radioactif β⁺"
+            "fissile",
+            "fertile",
+            "stable"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Un noyau qui se scinde sous l'impact d'un neutron est fissile ; « fertile » désigne au contraire un noyau comme l'uranium 238, qui donne un noyau fissile après capture d'un neutron."
+          "correctAnswerIndex": 0,
+          "explanation": "Un noyau fertile, lui, peut devenir fissile après capture d’un neutron."
         },
         {
           "id": "terminale_c_physique_l19_nucleaires_provoquees_p03_q3",
@@ -818,16 +797,14 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l19_nucleaires_provoquees_p03_q4",
-          "type": "mcq",
-          "prompt": "La réaction en chaîne de fission est possible parce que chaque fission :",
+          "type": "true_false",
+          "prompt": "La réaction en chaîne est possible car chaque fission libère des neutrons qui peuvent provoquer d’autres fissions.",
           "options": [
-            "Consomme tous les neutrons",
-            "Émet un rayonnement γ",
-            "Refroidit le combustible",
-            "Libère des neutrons susceptibles de provoquer de nouvelles fissions"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Chaque fission libère 2 ou 3 neutrons, qui peuvent provoquer d'autres fissions : c'est la réaction en chaîne."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : dans un réacteur, on contrôle le nombre de ces neutrons."
         },
         {
           "id": "terminale_c_physique_l19_nucleaires_provoquees_p03_q5",
@@ -844,16 +821,15 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l19_nucleaires_provoquees_p03_q6",
-          "type": "mcq",
-          "prompt": "La fission de l'uranium 235 est une réaction provoquée car elle nécessite :",
+          "type": "fill_words",
+          "prompt": "La fission de l’uranium 235 est provoquée par l’impact d’un ___ sur le noyau.",
           "options": [
-            "Un apport de chaleur",
-            "L'impact d'un neutron sur le noyau",
-            "Un champ magnétique",
-            "Une pression énorme"
+            "neutron",
+            "électron",
+            "photon"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le neutron incident est indispensable : sans lui, la fission ne se produit pas, c'est une réaction provoquée."
+          "correctAnswerIndex": 0,
+          "explanation": "Le neutron, sans charge, n’est pas repoussé par le noyau."
         },
         {
           "id": "terminale_c_physique_l19_nucleaires_provoquees_p03_relier",
@@ -909,16 +885,15 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
           "paragraphText": "• Fusion nucléaire : deux noyaux légers s'unissent pour former un noyau lourd.\nC'est l'exact inverse, en schéma, de la fission.",
           "exercise": {
             "id": "terminale_c_physique_l19_nucleaires_provoquees_p04_q1",
-            "type": "mcq",
-            "prompt": "Une réaction de fusion nucléaire est :",
+            "type": "fill_words",
+            "prompt": "La fusion nucléaire est l’union de deux noyaux ___ pour former un noyau plus lourd.",
             "options": [
-              "L'union de deux noyaux légers pour former un noyau lourd",
-              "La scission d'un noyau lourd",
-              "L'émission d'un électron par un noyau",
-              "La capture d'un neutron par un noyau lourd"
+              "légers",
+              "lourds",
+              "fissiles"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La fusion est l'union de deux noyaux légers pour former un noyau plus lourd."
+            "explanation": "La scission d’un noyau lourd, c’est la fission."
           }
         },
         {
@@ -972,16 +947,15 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
           "paragraphText": "Les réactions thermonucléaires ont une très grande importance dans l'univers.\nElles se produisent dans le Soleil et les étoiles et sont à l'origine de l'énergie rayonnée par les astres.",
           "exercise": {
             "id": "terminale_c_physique_l19_nucleaires_provoquees_p04_q4",
-            "type": "mcq",
-            "prompt": "L'énergie rayonnée par le Soleil et les étoiles provient :",
+            "type": "fill_words",
+            "prompt": "L’énergie rayonnée par le Soleil provient de réactions de ___ en son cœur.",
             "options": [
-              "De la fission de l'uranium",
-              "De combustions chimiques",
-              "De la radioactivité α",
-              "De réactions de fusion thermonucléaires en leur cœur"
+              "fusion",
+              "fission",
+              "combustion"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "L'énergie des étoiles vient de la fusion thermonucléaire de noyaux légers en leur cœur."
+            "correctAnswerIndex": 0,
+            "explanation": "Des réactions thermonucléaires, à des températures énormes."
           }
         },
         {
@@ -993,16 +967,14 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
           "paragraphText": "Contrairement à la fission, la fusion contrôlée pour produire de l'énergie n'est pas encore industrialisée.\nSon application à la production d'énergie est encore au stade de la recherche, alors que la version incontrôlée existe — la bombe thermonucléaire ou bombe H.",
           "exercise": {
             "id": "terminale_c_physique_l19_nucleaires_provoquees_p04_q5",
-            "type": "mcq",
-            "prompt": "La fusion nucléaire contrôlée pour la production d'énergie en est :",
+            "type": "true_false",
+            "prompt": "La fusion nucléaire contrôlée est déjà utilisée dans toutes les centrales nucléaires actuelles.",
             "options": [
-              "Encore au stade de la recherche",
-              "Largement industrialisée depuis un siècle",
-              "Interdite par la physique",
-              "Utilisée dans toutes les centrales actuelles"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "La fusion contrôlée est encore au stade de la recherche ; les centrales actuelles utilisent la fission."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle en est encore au stade de la recherche ; les centrales utilisent la fission."
           }
         },
         {
@@ -1062,16 +1034,15 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_physique_l19_nucleaires_provoquees_p04_q1",
-          "type": "mcq",
-          "prompt": "Une réaction de fusion nucléaire est :",
+          "type": "fill_words",
+          "prompt": "La fusion nucléaire est l’union de deux noyaux ___ pour former un noyau plus lourd.",
           "options": [
-            "L'union de deux noyaux légers pour former un noyau lourd",
-            "La scission d'un noyau lourd",
-            "L'émission d'un électron par un noyau",
-            "La capture d'un neutron par un noyau lourd"
+            "légers",
+            "lourds",
+            "fissiles"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La fusion est l'union de deux noyaux légers pour former un noyau plus lourd."
+          "explanation": "La scission d’un noyau lourd, c’est la fission."
         },
         {
           "id": "terminale_c_physique_l19_nucleaires_provoquees_p04_q2",
@@ -1101,29 +1072,26 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l19_nucleaires_provoquees_p04_q4",
-          "type": "mcq",
-          "prompt": "L'énergie rayonnée par le Soleil et les étoiles provient :",
+          "type": "fill_words",
+          "prompt": "L’énergie rayonnée par le Soleil provient de réactions de ___ en son cœur.",
           "options": [
-            "De la fission de l'uranium",
-            "De combustions chimiques",
-            "De la radioactivité α",
-            "De réactions de fusion thermonucléaires en leur cœur"
+            "fusion",
+            "fission",
+            "combustion"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "L'énergie des étoiles vient de la fusion thermonucléaire de noyaux légers en leur cœur."
+          "correctAnswerIndex": 0,
+          "explanation": "Des réactions thermonucléaires, à des températures énormes."
         },
         {
           "id": "terminale_c_physique_l19_nucleaires_provoquees_p04_q5",
-          "type": "mcq",
-          "prompt": "La fusion nucléaire contrôlée pour la production d'énergie en est :",
+          "type": "true_false",
+          "prompt": "La fusion nucléaire contrôlée est déjà utilisée dans toutes les centrales nucléaires actuelles.",
           "options": [
-            "Encore au stade de la recherche",
-            "Largement industrialisée depuis un siècle",
-            "Interdite par la physique",
-            "Utilisée dans toutes les centrales actuelles"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "La fusion contrôlée est encore au stade de la recherche ; les centrales actuelles utilisent la fission."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle en est encore au stade de la recherche ; les centrales utilisent la fission."
         },
         {
           "id": "terminale_c_physique_l19_nucleaires_provoquees_p04_q6",
@@ -1198,16 +1166,15 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
           "paragraphText": "La présence de particules β⁻ parmi les produits (les noyaux formés, instables, se désintègrent par radioactivité β⁻) ajoute leur charge au bilan.\nOn applique donc les deux conservations en comptant toutes les particules écrites, y compris les 6 électrons.",
           "exercise": {
             "id": "terminale_c_physique_l19_nucleaires_provoquees_p05_q1",
-            "type": "mcq",
-            "prompt": "Dans la fission ²³⁵₉₂U + ¹₀n → ⁹¹_bZr + ᵃ₅₈Ce + 3 ¹₀n + 6 ⁰₋₁e, les valeurs qui complètent l'équation sont :",
+            "type": "fill_words",
+            "prompt": "Dans la fission ²³⁵₉₂U + ¹₀n → ⁹¹_bZr + ¹⁴²₅₈Ce + 3 ¹₀n + 6 ⁰₋₁e, la conservation de la charge donne b = ___.",
             "options": [
-              "a = 142 et b = 40",
-              "a = 140 et b = 38",
-              "a = 142 et b = 46",
-              "a = 91 et b = 58"
+              "40",
+              "38",
+              "46"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Conservation de A : 236 = 91 + a + 3, donc a = 142 ; conservation de Z en comptant les 6 β⁻ : 92 = b + 58 − 6, donc b = 40."
+            "explanation": "92 = b + 58 − 6, donc b = 40."
           }
         },
         {
@@ -1261,16 +1228,14 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
           "paragraphText": "Les données indiquent 8,7 MeV par nucléon pour le zirconium 91 et 8,37 pour le cérium 142, contre 7,59 pour l'uranium 235.\nCe gain d'environ 1 MeV par nucléon, multiplié par 235 nucléons, est la source de l'énergie de fission.",
           "exercise": {
             "id": "terminale_c_physique_l19_nucleaires_provoquees_p05_q4",
-            "type": "mcq",
-            "prompt": "La fission de l'uranium libère de l'énergie parce que les noyaux produits (8,7 et 8,37 MeV/nucléon) sont :",
+            "type": "true_false",
+            "prompt": "La fission de l’uranium (7,59 MeV/nucléon) libère de l’énergie car les noyaux produits (8,7 et 8,37 MeV/nucléon) sont plus liés par nucléon.",
             "options": [
-              "Plus légers que l'uranium",
-              "Chargés négativement",
-              "Non radioactifs",
-              "Plus liés par nucléon que l'uranium (7,59 MeV/nucléon)"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "8,7 et 8,37 MeV par nucléon contre 7,59 : les produits sont plus liés par nucléon que l'uranium."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : les produits sont plus stables que le noyau de départ."
           }
         },
         {
@@ -1282,16 +1247,15 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
           "paragraphText": "On multiplie l'énergie d'une fission (perte de masse 0,215 u, soit environ 200 MeV) par le nombre de noyaux contenus dans un kilogramme d'uranium, obtenu avec la constante d'Avogadro.\nLe résultat, 8,23 × 10¹³ J en valeur absolue, équivaut à l'énergie de milliers de tonnes de combustible fossile.",
           "exercise": {
             "id": "terminale_c_physique_l19_nucleaires_provoquees_p05_q5",
-            "type": "mcq",
-            "prompt": "Une fission d'uranium 235 libère environ 3,2 × 10⁻¹¹ J, et un kilogramme d'uranium 235 contient environ 2,56 × 10²⁴ noyaux. L'énergie libérée par la fission complète d'un kilogramme est de l'ordre de :",
+            "type": "fill_words",
+            "prompt": "Une fission d’uranium 235 libère 3,2 × 10⁻¹¹ J et 1 kg d’uranium 235 contient 2,56 × 10²⁴ noyaux : la fission de 1 kg libère environ ___ J.",
             "options": [
-              "8,23 × 10¹³ J",
-              "3,15 × 10⁻¹¹ J",
-              "196,59 J",
-              "1,6 × 10⁻¹³ J"
+              "8,2 × 10¹³",
+              "8,2 × 10¹⁰",
+              "3,2 × 10¹³"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "3,15 × 10⁻¹¹ J est l'énergie d'une seule fission ; le kilogramme en contient un nombre d'Avogadro d'atomes."
+            "explanation": "3,2 × 10⁻¹¹ × 2,56 × 10²⁴ ≈ 8,2 × 10¹³ J."
           }
         },
         {
@@ -1351,16 +1315,15 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_physique_l19_nucleaires_provoquees_p05_q1",
-          "type": "mcq",
-          "prompt": "Dans la fission ²³⁵₉₂U + ¹₀n → ⁹¹_bZr + ᵃ₅₈Ce + 3 ¹₀n + 6 ⁰₋₁e, les valeurs qui complètent l'équation sont :",
+          "type": "fill_words",
+          "prompt": "Dans la fission ²³⁵₉₂U + ¹₀n → ⁹¹_bZr + ¹⁴²₅₈Ce + 3 ¹₀n + 6 ⁰₋₁e, la conservation de la charge donne b = ___.",
           "options": [
-            "a = 142 et b = 40",
-            "a = 140 et b = 38",
-            "a = 142 et b = 46",
-            "a = 91 et b = 58"
+            "40",
+            "38",
+            "46"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Conservation de A : 236 = 91 + a + 3, donc a = 142 ; conservation de Z en comptant les 6 β⁻ : 92 = b + 58 − 6, donc b = 40."
+          "explanation": "92 = b + 58 − 6, donc b = 40."
         },
         {
           "id": "terminale_c_physique_l19_nucleaires_provoquees_p05_q2",
@@ -1390,29 +1353,26 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l19_nucleaires_provoquees_p05_q4",
-          "type": "mcq",
-          "prompt": "La fission de l'uranium libère de l'énergie parce que les noyaux produits (8,7 et 8,37 MeV/nucléon) sont :",
+          "type": "true_false",
+          "prompt": "La fission de l’uranium (7,59 MeV/nucléon) libère de l’énergie car les noyaux produits (8,7 et 8,37 MeV/nucléon) sont plus liés par nucléon.",
           "options": [
-            "Plus légers que l'uranium",
-            "Chargés négativement",
-            "Non radioactifs",
-            "Plus liés par nucléon que l'uranium (7,59 MeV/nucléon)"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "8,7 et 8,37 MeV par nucléon contre 7,59 : les produits sont plus liés par nucléon que l'uranium."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : les produits sont plus stables que le noyau de départ."
         },
         {
           "id": "terminale_c_physique_l19_nucleaires_provoquees_p05_q5",
-          "type": "mcq",
-          "prompt": "Une fission d'uranium 235 libère environ 3,2 × 10⁻¹¹ J, et un kilogramme d'uranium 235 contient environ 2,56 × 10²⁴ noyaux. L'énergie libérée par la fission complète d'un kilogramme est de l'ordre de :",
+          "type": "fill_words",
+          "prompt": "Une fission d’uranium 235 libère 3,2 × 10⁻¹¹ J et 1 kg d’uranium 235 contient 2,56 × 10²⁴ noyaux : la fission de 1 kg libère environ ___ J.",
           "options": [
-            "8,23 × 10¹³ J",
-            "3,15 × 10⁻¹¹ J",
-            "196,59 J",
-            "1,6 × 10⁻¹³ J"
+            "8,2 × 10¹³",
+            "8,2 × 10¹⁰",
+            "3,2 × 10¹³"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "3,15 × 10⁻¹¹ J est l'énergie d'une seule fission ; le kilogramme en contient un nombre d'Avogadro d'atomes."
+          "explanation": "3,2 × 10⁻¹¹ × 2,56 × 10²⁴ ≈ 8,2 × 10¹³ J."
         },
         {
           "id": "terminale_c_physique_l19_nucleaires_provoquees_p05_q6",
@@ -1502,16 +1462,15 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
           "paragraphText": "Dans l'industrie, les rayonnements contrôlent l'épaisseur des matériaux et la qualité des soudures sans les détruire.\nEn agronomie, ils permettent des modifications génétiques pour obtenir des semences améliorées ; s'y ajoute la datation au carbone 14 des vestiges.",
           "exercise": {
             "id": "terminale_c_physique_l19_nucleaires_provoquees_p06_q2",
-            "type": "mcq",
-            "prompt": "Dans l'industrie, la radioactivité permet notamment :",
+            "type": "fill_words",
+            "prompt": "Dans l’industrie, la radioactivité sert notamment au contrôle des épaisseurs et des ___.",
             "options": [
-              "De souder les métaux",
-              "Les contrôles d'épaisseur et de soudures",
-              "De refroidir les réacteurs",
-              "De produire des rayons X domestiques"
+              "soudures",
+              "peintures",
+              "prix"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Applications industrielles : contrôles non destructifs d'épaisseur et de soudures."
+            "correctAnswerIndex": 0,
+            "explanation": "Le rayonnement traverse plus ou moins la matière selon son épaisseur."
           }
         },
         {
@@ -1523,16 +1482,15 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
           "paragraphText": "Le danger principal : exposé à des déchets radioactifs et à des réactions nucléaires incontrôlées, on risque d'être irradié.\nL'accident de Fukushima illustre la perte de contrôle d'un réacteur et les fuites de produits radioactifs.",
           "exercise": {
             "id": "terminale_c_physique_l19_nucleaires_provoquees_p06_q3",
-            "type": "mcq",
-            "prompt": "Le risque sanitaire lié aux déchets radioactifs et aux réactions incontrôlées est :",
+            "type": "fill_words",
+            "prompt": "Le risque sanitaire des déchets radioactifs est l’___ des personnes exposées.",
             "options": [
-              "L'électrocution",
-              "L'explosion chimique",
-              "L'irradiation des personnes exposées",
-              "La pollution sonore"
+              "irradiation",
+              "électrocution",
+              "insolation"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le danger sanitaire est l'irradiation, comme lors des fuites de la centrale de Fukushima."
+            "correctAnswerIndex": 0,
+            "explanation": "Les rayonnements ionisants abîment les cellules."
           }
         },
         {
@@ -1565,16 +1523,14 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
           "paragraphText": "Enchaînement : capture d'un neutron par ²³⁸U → ²³⁹U ; désintégration β⁻ → ²³⁹Np ; nouvelle désintégration β⁻ → ²³⁹Pu, fissile.\nL'uranium 238, inutilisable directement comme combustible de fission, est donc « fertile » : il engendre un noyau fissile.",
           "exercise": {
             "id": "terminale_c_physique_l19_nucleaires_provoquees_p06_q5",
-            "type": "mcq",
-            "prompt": "L'uranium 238 est dit fertile parce qu'après capture d'un neutron, deux désintégrations β⁻ le transforment en :",
+            "type": "true_false",
+            "prompt": "L’uranium 238 est dit fertile car, après capture d’un neutron et deux désintégrations β⁻, il devient du plomb 206 stable.",
             "options": [
-              "Plutonium 239, qui est fissile",
-              "Uranium 235 directement",
-              "Thorium 232",
-              "Plomb 206 stable"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "²³⁸U + n → ²³⁹U, puis deux désintégrations β⁻ : ²³⁹U → ²³⁹Np → ²³⁹Pu, fissile."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : il devient du plutonium 239, qui est fissile."
           }
         },
         {
@@ -1647,29 +1603,27 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l19_nucleaires_provoquees_p06_q2",
-          "type": "mcq",
-          "prompt": "Dans l'industrie, la radioactivité permet notamment :",
+          "type": "fill_words",
+          "prompt": "Dans l’industrie, la radioactivité sert notamment au contrôle des épaisseurs et des ___.",
           "options": [
-            "De souder les métaux",
-            "Les contrôles d'épaisseur et de soudures",
-            "De refroidir les réacteurs",
-            "De produire des rayons X domestiques"
+            "soudures",
+            "peintures",
+            "prix"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Applications industrielles : contrôles non destructifs d'épaisseur et de soudures."
+          "correctAnswerIndex": 0,
+          "explanation": "Le rayonnement traverse plus ou moins la matière selon son épaisseur."
         },
         {
           "id": "terminale_c_physique_l19_nucleaires_provoquees_p06_q3",
-          "type": "mcq",
-          "prompt": "Le risque sanitaire lié aux déchets radioactifs et aux réactions incontrôlées est :",
+          "type": "fill_words",
+          "prompt": "Le risque sanitaire des déchets radioactifs est l’___ des personnes exposées.",
           "options": [
-            "L'électrocution",
-            "L'explosion chimique",
-            "L'irradiation des personnes exposées",
-            "La pollution sonore"
+            "irradiation",
+            "électrocution",
+            "insolation"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le danger sanitaire est l'irradiation, comme lors des fuites de la centrale de Fukushima."
+          "correctAnswerIndex": 0,
+          "explanation": "Les rayonnements ionisants abîment les cellules."
         },
         {
           "id": "terminale_c_physique_l19_nucleaires_provoquees_p06_q4",
@@ -1686,16 +1640,14 @@ export const PHYSIQUE_TLE_CD_L19_NUCLEAIRES_PROVOQUEES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l19_nucleaires_provoquees_p06_q5",
-          "type": "mcq",
-          "prompt": "L'uranium 238 est dit fertile parce qu'après capture d'un neutron, deux désintégrations β⁻ le transforment en :",
+          "type": "true_false",
+          "prompt": "L’uranium 238 est dit fertile car, après capture d’un neutron et deux désintégrations β⁻, il devient du plomb 206 stable.",
           "options": [
-            "Plutonium 239, qui est fissile",
-            "Uranium 235 directement",
-            "Thorium 232",
-            "Plomb 206 stable"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "²³⁸U + n → ²³⁹U, puis deux désintégrations β⁻ : ²³⁹U → ²³⁹Np → ²³⁹Pu, fissile."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : il devient du plutonium 239, qui est fissile."
         },
         {
           "id": "terminale_c_physique_l19_nucleaires_provoquees_p06_q6",

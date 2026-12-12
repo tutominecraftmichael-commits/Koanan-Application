@@ -63,16 +63,15 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
           "paragraphText": "Chaque cellule mère des grains de pollen, diploïde (2n), subit une première division de méiose pour donner deux cellules filles haploïdes.\nCelles-ci subissent immédiatement la deuxième division de méiose.",
           "exercise": {
             "id": "terminale_d_svt_l10_reproduction_spermaphytes_p01_q2",
-            "type": "mcq",
-            "prompt": "La cellule mère des grains de pollen est :",
+            "type": "fill_words",
+            "prompt": "La cellule mère des grains de pollen est ___.",
             "options": [
-              "Haploïde (n)",
-              "Triploïde (3n)",
-              "Diploïde (2n)",
-              "Sans noyau"
+              "diploïde",
+              "haploïde",
+              "triploïde"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La leçon précise que chaque cellule mère des grains de pollen est diploïde (2n) avant de subir la méiose."
+            "correctAnswerIndex": 0,
+            "explanation": "Elle possède 2n chromosomes ; sa méiose donne des cellules haploïdes."
           }
         },
         {
@@ -84,16 +83,15 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
           "paragraphText": "• Tétrade : ensemble des quatre cellules haploïdes, ou microspores, issues de la méiose d’une cellule mère du pollen.\nCes quatre cellules restent enfermées dans la paroi cellulosique de la cellule mère.",
           "exercise": {
             "id": "terminale_d_svt_l10_reproduction_spermaphytes_p01_q3",
-            "type": "mcq",
-            "prompt": "La tétrade est formée de :",
+            "type": "fill_words",
+            "prompt": "La tétrade est formée de quatre cellules ___, enfermées dans la paroi de la cellule mère.",
             "options": [
-              "Deux cellules diploïdes",
-              "Quatre cellules haploïdes enfermées dans la paroi de la cellule mère",
-              "Deux cellules inégales emboîtées",
-              "Huit noyaux"
+              "haploïdes",
+              "diploïdes",
+              "triploïdes"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Selon le texte, la méiose donne quatre cellules haploïdes ou microspores enfermées dans la paroi de la cellule mère : c’est la tétrade."
+            "correctAnswerIndex": 0,
+            "explanation": "Ces quatre microspores se séparent puis deviennent chacune un grain de pollen."
           }
         },
         {
@@ -126,16 +124,14 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
           "paragraphText": "Piège : inverser les deux divisions de la formation du pollen.\nC’est d’abord la méiose qui réduit le nombre de chromosomes (2n devient n) et forme la tétrade ; la mitose intervient ensuite, dans chaque microspore.",
           "exercise": {
             "id": "terminale_d_svt_l10_reproduction_spermaphytes_p01_q5",
-            "type": "mcq",
-            "prompt": "La première division subie par la cellule mère du pollen est :",
+            "type": "true_false",
+            "prompt": "La première division subie par la cellule mère du pollen est une méiose.",
             "options": [
-              "Une méiose, qui donne des cellules haploïdes",
-              "Une mitose, qui donne deux cellules inégales",
-              "Une fécondation",
-              "Une germination"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le texte décrit d’abord la méiose de la cellule mère diploïde, puis la mitose de chaque microspore."
+            "explanation": "Vrai : elle donne quatre cellules haploïdes ; une mitose suit ensuite dans chaque microspore."
           }
         },
         {
@@ -208,29 +204,27 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l10_reproduction_spermaphytes_p01_q2",
-          "type": "mcq",
-          "prompt": "La cellule mère des grains de pollen est :",
+          "type": "fill_words",
+          "prompt": "La cellule mère des grains de pollen est ___.",
           "options": [
-            "Haploïde (n)",
-            "Triploïde (3n)",
-            "Diploïde (2n)",
-            "Sans noyau"
+            "diploïde",
+            "haploïde",
+            "triploïde"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La leçon précise que chaque cellule mère des grains de pollen est diploïde (2n) avant de subir la méiose."
+          "correctAnswerIndex": 0,
+          "explanation": "Elle possède 2n chromosomes ; sa méiose donne des cellules haploïdes."
         },
         {
           "id": "terminale_d_svt_l10_reproduction_spermaphytes_p01_q3",
-          "type": "mcq",
-          "prompt": "La tétrade est formée de :",
+          "type": "fill_words",
+          "prompt": "La tétrade est formée de quatre cellules ___, enfermées dans la paroi de la cellule mère.",
           "options": [
-            "Deux cellules diploïdes",
-            "Quatre cellules haploïdes enfermées dans la paroi de la cellule mère",
-            "Deux cellules inégales emboîtées",
-            "Huit noyaux"
+            "haploïdes",
+            "diploïdes",
+            "triploïdes"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Selon le texte, la méiose donne quatre cellules haploïdes ou microspores enfermées dans la paroi de la cellule mère : c’est la tétrade."
+          "correctAnswerIndex": 0,
+          "explanation": "Ces quatre microspores se séparent puis deviennent chacune un grain de pollen."
         },
         {
           "id": "terminale_d_svt_l10_reproduction_spermaphytes_p01_q4",
@@ -247,16 +241,14 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l10_reproduction_spermaphytes_p01_q5",
-          "type": "mcq",
-          "prompt": "La première division subie par la cellule mère du pollen est :",
+          "type": "true_false",
+          "prompt": "La première division subie par la cellule mère du pollen est une méiose.",
           "options": [
-            "Une méiose, qui donne des cellules haploïdes",
-            "Une mitose, qui donne deux cellules inégales",
-            "Une fécondation",
-            "Une germination"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le texte décrit d’abord la méiose de la cellule mère diploïde, puis la mitose de chaque microspore."
+          "explanation": "Vrai : elle donne quatre cellules haploïdes ; une mitose suit ensuite dans chaque microspore."
         },
         {
           "id": "terminale_d_svt_l10_reproduction_spermaphytes_p01_q6",
@@ -326,16 +318,14 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
           "paragraphText": "Un grain de pollen est constitué de deux cellules de tailles très inégales.\nLa grosse cellule est la cellule végétative ; la petite cellule est la cellule reproductrice.",
           "exercise": {
             "id": "terminale_d_svt_l10_reproduction_spermaphytes_p02_q1",
-            "type": "mcq",
-            "prompt": "La grosse cellule du grain de pollen est :",
+            "type": "true_false",
+            "prompt": "La grosse cellule du grain de pollen est la cellule reproductrice.",
             "options": [
-              "La cellule végétative",
-              "La cellule reproductrice",
-              "L’oosphère",
-              "La microspore"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "D’après la leçon, la grosse cellule est la cellule végétative et la petite cellule est la cellule reproductrice."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : la grosse cellule est la cellule végétative ; la cellule reproductrice est la plus petite."
           }
         },
         {
@@ -347,16 +337,15 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
           "paragraphText": "• Exine : membrane externe du grain de pollen.\nElle est épaisse, garnie d’épines et percée de pores.",
           "exercise": {
             "id": "terminale_d_svt_l10_reproduction_spermaphytes_p02_q2",
-            "type": "mcq",
-            "prompt": "L’exine est la membrane :",
+            "type": "fill_words",
+            "prompt": "L’___ est la membrane externe du grain de pollen, épaisse, garnie d’épines et percée de pores.",
             "options": [
-              "Interne et mince",
-              "Externe, épaisse, garnie d’épines et percée de pores",
-              "Qui entoure le sac embryonnaire",
-              "De la cellule mère du pollen"
+              "exine",
+              "intine",
+              "assise"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le texte décrit l’exine comme la membrane externe, épaisse, garnie d’épines et percée de pores."
+            "correctAnswerIndex": 0,
+            "explanation": "Exine : externe ; intine : interne et mince."
           }
         },
         {
@@ -431,16 +420,15 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
           "paragraphText": "La conclusion de la première étude de la leçon le résume : le grain de pollen renferme un noyau reproducteur et un noyau végétatif.\nC’est ce qui fait sa structure particulière, au sein de l’anthère où il se forme.",
           "exercise": {
             "id": "terminale_d_svt_l10_reproduction_spermaphytes_p02_q6",
-            "type": "mcq",
-            "prompt": "Le grain de pollen renferme :",
+            "type": "fill_words",
+            "prompt": "Le grain de pollen renferme un noyau reproducteur et un noyau ___.",
             "options": [
-              "Une oosphère et des antipodes",
-              "Un noyau reproducteur et un noyau végétatif",
-              "Huit noyaux en sept cellules",
-              "Un seul noyau diploïde"
+              "végétatif",
+              "accessoire",
+              "triploïde"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La conclusion partielle de la leçon énonce que le grain de pollen renferme un noyau reproducteur et un noyau végétatif."
+            "correctAnswerIndex": 0,
+            "explanation": "Le noyau reproducteur donnera les deux anthérozoïdes ; le noyau végétatif dirige la croissance du tube pollinique."
           }
         },
         {
@@ -479,29 +467,26 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_d_svt_l10_reproduction_spermaphytes_p02_q1",
-          "type": "mcq",
-          "prompt": "La grosse cellule du grain de pollen est :",
+          "type": "true_false",
+          "prompt": "La grosse cellule du grain de pollen est la cellule reproductrice.",
           "options": [
-            "La cellule végétative",
-            "La cellule reproductrice",
-            "L’oosphère",
-            "La microspore"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "D’après la leçon, la grosse cellule est la cellule végétative et la petite cellule est la cellule reproductrice."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : la grosse cellule est la cellule végétative ; la cellule reproductrice est la plus petite."
         },
         {
           "id": "terminale_d_svt_l10_reproduction_spermaphytes_p02_q2",
-          "type": "mcq",
-          "prompt": "L’exine est la membrane :",
+          "type": "fill_words",
+          "prompt": "L’___ est la membrane externe du grain de pollen, épaisse, garnie d’épines et percée de pores.",
           "options": [
-            "Interne et mince",
-            "Externe, épaisse, garnie d’épines et percée de pores",
-            "Qui entoure le sac embryonnaire",
-            "De la cellule mère du pollen"
+            "exine",
+            "intine",
+            "assise"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le texte décrit l’exine comme la membrane externe, épaisse, garnie d’épines et percée de pores."
+          "correctAnswerIndex": 0,
+          "explanation": "Exine : externe ; intine : interne et mince."
         },
         {
           "id": "terminale_d_svt_l10_reproduction_spermaphytes_p02_q3",
@@ -544,16 +529,15 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l10_reproduction_spermaphytes_p02_q6",
-          "type": "mcq",
-          "prompt": "Le grain de pollen renferme :",
+          "type": "fill_words",
+          "prompt": "Le grain de pollen renferme un noyau reproducteur et un noyau ___.",
           "options": [
-            "Une oosphère et des antipodes",
-            "Un noyau reproducteur et un noyau végétatif",
-            "Huit noyaux en sept cellules",
-            "Un seul noyau diploïde"
+            "végétatif",
+            "accessoire",
+            "triploïde"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La conclusion partielle de la leçon énonce que le grain de pollen renferme un noyau reproducteur et un noyau végétatif."
+          "correctAnswerIndex": 0,
+          "explanation": "Le noyau reproducteur donnera les deux anthérozoïdes ; le noyau végétatif dirige la croissance du tube pollinique."
         },
         {
           "id": "terminale_d_svt_l10_reproduction_spermaphytes_p02_relier",
@@ -630,16 +614,15 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
           "paragraphText": "• Funicule (ou pédicelle) : petit pied qui relie l’ovule au placenta.\nL’ovule comporte aussi un hile et la chalaze.",
           "exercise": {
             "id": "terminale_d_svt_l10_reproduction_spermaphytes_p03_q2",
-            "type": "mcq",
-            "prompt": "Le funicule de l’ovule est aussi appelé :",
+            "type": "fill_words",
+            "prompt": "Le funicule de l’ovule est aussi appelé le ___.",
             "options": [
-              "Le raphé",
-              "Le pédicelle",
-              "Le micropyle",
-              "La primine"
+              "pédicelle",
+              "raphé",
+              "micropyle"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le texte présente le funicule comme le pédicelle de l’ovule."
+            "correctAnswerIndex": 0,
+            "explanation": "Le funicule (pédicelle) relie l’ovule au placenta de l’ovaire."
           }
         },
         {
@@ -651,16 +634,15 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
           "paragraphText": "Les téguments de l’ovule sont la primine et la secondine.\nIls entourent le nucelle et sont interrompus au niveau du micropyle.",
           "exercise": {
             "id": "terminale_d_svt_l10_reproduction_spermaphytes_p03_q3",
-            "type": "mcq",
-            "prompt": "Les téguments entourent le nucelle et sont interrompus au niveau :",
+            "type": "fill_words",
+            "prompt": "Les téguments de l’ovule entourent le nucelle et sont interrompus au niveau du ___.",
             "options": [
-              "De la chalaze",
-              "Du hile",
-              "Du micropyle",
-              "Du raphé"
+              "micropyle",
+              "hile",
+              "raphé"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Selon la leçon, les téguments (primine et secondine) entourent le nucelle et sont interrompus au niveau du micropyle."
+            "correctAnswerIndex": 0,
+            "explanation": "C’est par le micropyle que le tube pollinique pénètre dans l’ovule."
           }
         },
         {
@@ -714,16 +696,14 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
           "paragraphText": "À retenir : les ovules se trouvent dans l’ovaire du pistil.\nLe sac embryonnaire se forme ensuite dans l’ovule, à partir d’une cellule mère.",
           "exercise": {
             "id": "terminale_d_svt_l10_reproduction_spermaphytes_p03_q6",
-            "type": "mcq",
-            "prompt": "Les ovules se trouvent :",
+            "type": "true_false",
+            "prompt": "Les ovules se trouvent dans l’ovaire du pistil.",
             "options": [
-              "Dans les sacs polliniques",
-              "Dans l’ovaire du pistil",
-              "Dans le tube pollinique",
-              "Dans la graine"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les ovules sont dans l’ovaire du pistil, portés par les placentas des carpelles."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : ils sont portés par les placentas des carpelles."
           }
         },
         {
@@ -775,29 +755,27 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l10_reproduction_spermaphytes_p03_q2",
-          "type": "mcq",
-          "prompt": "Le funicule de l’ovule est aussi appelé :",
+          "type": "fill_words",
+          "prompt": "Le funicule de l’ovule est aussi appelé le ___.",
           "options": [
-            "Le raphé",
-            "Le pédicelle",
-            "Le micropyle",
-            "La primine"
+            "pédicelle",
+            "raphé",
+            "micropyle"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le texte présente le funicule comme le pédicelle de l’ovule."
+          "correctAnswerIndex": 0,
+          "explanation": "Le funicule (pédicelle) relie l’ovule au placenta de l’ovaire."
         },
         {
           "id": "terminale_d_svt_l10_reproduction_spermaphytes_p03_q3",
-          "type": "mcq",
-          "prompt": "Les téguments entourent le nucelle et sont interrompus au niveau :",
+          "type": "fill_words",
+          "prompt": "Les téguments de l’ovule entourent le nucelle et sont interrompus au niveau du ___.",
           "options": [
-            "De la chalaze",
-            "Du hile",
-            "Du micropyle",
-            "Du raphé"
+            "micropyle",
+            "hile",
+            "raphé"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Selon la leçon, les téguments (primine et secondine) entourent le nucelle et sont interrompus au niveau du micropyle."
+          "correctAnswerIndex": 0,
+          "explanation": "C’est par le micropyle que le tube pollinique pénètre dans l’ovule."
         },
         {
           "id": "terminale_d_svt_l10_reproduction_spermaphytes_p03_q4",
@@ -827,16 +805,14 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l10_reproduction_spermaphytes_p03_q6",
-          "type": "mcq",
-          "prompt": "Les ovules se trouvent :",
+          "type": "true_false",
+          "prompt": "Les ovules se trouvent dans l’ovaire du pistil.",
           "options": [
-            "Dans les sacs polliniques",
-            "Dans l’ovaire du pistil",
-            "Dans le tube pollinique",
-            "Dans la graine"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les ovules sont dans l’ovaire du pistil, portés par les placentas des carpelles."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : ils sont portés par les placentas des carpelles."
         },
         {
           "id": "terminale_d_svt_l10_reproduction_spermaphytes_p03_relier",
@@ -914,16 +890,14 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
           "paragraphText": "La méiose de la cellule mère du sac donne quatre cellules haploïdes.\nTrois de ces quatre cellules dégénèrent ; la cellule restante devient la mégaspore.",
           "exercise": {
             "id": "terminale_d_svt_l10_reproduction_spermaphytes_p04_q2",
-            "type": "mcq",
-            "prompt": "Après la méiose de la cellule mère du sac :",
+            "type": "true_false",
+            "prompt": "Après la méiose de la cellule mère du sac embryonnaire, les quatre cellules obtenues deviennent toutes des mégaspores.",
             "options": [
-              "Les quatre cellules deviennent des synergides",
-              "Trois cellules dégénèrent et la restante devient la mégaspore",
-              "Les quatre cellules fusionnent",
-              "Chaque cellule donne un sac embryonnaire"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "D’après le texte, les trois des quatre cellules haploïdes dégénèrent et la restante devient la mégaspore."
+            "explanation": "Faux : trois cellules dégénèrent ; seule la quatrième devient la mégaspore."
           }
         },
         {
@@ -935,16 +909,15 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
           "paragraphText": "• Mégaspore (ou macrospore) : cellule haploïde restante après dégénérescence des trois autres.\nElle subit trois mitoses successives, ce qui donne huit noyaux fils.",
           "exercise": {
             "id": "terminale_d_svt_l10_reproduction_spermaphytes_p04_q3",
-            "type": "mcq",
-            "prompt": "La mégaspore donne huit noyaux par :",
+            "type": "fill_words",
+            "prompt": "La mégaspore donne huit noyaux par ___ mitoses successives.",
             "options": [
-              "Une méiose supplémentaire",
-              "La fécondation",
-              "Trois mitoses successives",
-              "La germination"
+              "trois",
+              "deux",
+              "huit"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La leçon indique que la mégaspore subit trois mitoses successives pour donner huit noyaux fils."
+            "correctAnswerIndex": 0,
+            "explanation": "1 → 2 → 4 → 8 noyaux : trois mitoses."
           }
         },
         {
@@ -977,16 +950,15 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
           "paragraphText": "Au pôle chalazien se trouvent trois cellules haploïdes de même taille : les antipodes.\nAu centre du sac, la cellule principale contient deux noyaux haploïdes : les noyaux centraux ou noyaux du sac.",
           "exercise": {
             "id": "terminale_d_svt_l10_reproduction_spermaphytes_p04_q5",
-            "type": "mcq",
-            "prompt": "Les antipodes sont situées :",
+            "type": "fill_words",
+            "prompt": "Les antipodes sont situées au pôle ___ du sac embryonnaire.",
             "options": [
-              "Au pôle chalazien",
-              "Au pôle micropylaire",
-              "Au centre du sac",
-              "Dans l’anthère"
+              "chalazien",
+              "micropylaire",
+              "apical"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le texte place les trois antipodes au pôle chalazien, à l’opposé de l’oosphère située au pôle micropylaire."
+            "explanation": "Au pôle micropylaire se trouvent l’oosphère et les deux synergides."
           }
         },
         {
@@ -1080,29 +1052,26 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l10_reproduction_spermaphytes_p04_q2",
-          "type": "mcq",
-          "prompt": "Après la méiose de la cellule mère du sac :",
+          "type": "true_false",
+          "prompt": "Après la méiose de la cellule mère du sac embryonnaire, les quatre cellules obtenues deviennent toutes des mégaspores.",
           "options": [
-            "Les quatre cellules deviennent des synergides",
-            "Trois cellules dégénèrent et la restante devient la mégaspore",
-            "Les quatre cellules fusionnent",
-            "Chaque cellule donne un sac embryonnaire"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "D’après le texte, les trois des quatre cellules haploïdes dégénèrent et la restante devient la mégaspore."
+          "explanation": "Faux : trois cellules dégénèrent ; seule la quatrième devient la mégaspore."
         },
         {
           "id": "terminale_d_svt_l10_reproduction_spermaphytes_p04_q3",
-          "type": "mcq",
-          "prompt": "La mégaspore donne huit noyaux par :",
+          "type": "fill_words",
+          "prompt": "La mégaspore donne huit noyaux par ___ mitoses successives.",
           "options": [
-            "Une méiose supplémentaire",
-            "La fécondation",
-            "Trois mitoses successives",
-            "La germination"
+            "trois",
+            "deux",
+            "huit"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La leçon indique que la mégaspore subit trois mitoses successives pour donner huit noyaux fils."
+          "correctAnswerIndex": 0,
+          "explanation": "1 → 2 → 4 → 8 noyaux : trois mitoses."
         },
         {
           "id": "terminale_d_svt_l10_reproduction_spermaphytes_p04_q4",
@@ -1119,16 +1088,15 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l10_reproduction_spermaphytes_p04_q5",
-          "type": "mcq",
-          "prompt": "Les antipodes sont situées :",
+          "type": "fill_words",
+          "prompt": "Les antipodes sont situées au pôle ___ du sac embryonnaire.",
           "options": [
-            "Au pôle chalazien",
-            "Au pôle micropylaire",
-            "Au centre du sac",
-            "Dans l’anthère"
+            "chalazien",
+            "micropylaire",
+            "apical"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le texte place les trois antipodes au pôle chalazien, à l’opposé de l’oosphère située au pôle micropylaire."
+          "explanation": "Au pôle micropylaire se trouvent l’oosphère et les deux synergides."
         },
         {
           "id": "terminale_d_svt_l10_reproduction_spermaphytes_p04_q6",
@@ -1210,16 +1178,15 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
           "paragraphText": "Le début de la germination est caractérisé par la sortie d’un petit tube pollinique.\nLe noyau végétatif se place à l’extrémité du tube, et le noyau reproducteur en arrière de celui-ci.",
           "exercise": {
             "id": "terminale_d_svt_l10_reproduction_spermaphytes_p05_q1",
-            "type": "mcq",
-            "prompt": "Au début de la germination, le grain de pollen émet :",
+            "type": "fill_words",
+            "prompt": "Au début de la germination, le grain de pollen émet un petit tube ___.",
             "options": [
-              "Un petit tube pollinique",
-              "Une tétrade",
-              "Un sac embryonnaire",
-              "Des antipodes"
+              "pollinique",
+              "digestif",
+              "séminifère"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Lorsque le grain de pollen germe sur le stigmate, il émet d’abord un petit tube pollinique, qui s’allonge ensuite dans le style."
+            "explanation": "Le tube pollinique conduit les anthérozoïdes jusqu’à l’ovule."
           }
         },
         {
@@ -1252,16 +1219,15 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
           "paragraphText": "À la fin de la croissance du tube pollinique, le noyau végétatif dégénère.\nSeuls les deux anthérozoïdes assurent alors la fécondation.",
           "exercise": {
             "id": "terminale_d_svt_l10_reproduction_spermaphytes_p05_q3",
-            "type": "mcq",
-            "prompt": "À la fin de la croissance du tube pollinique, le noyau végétatif :",
+            "type": "fill_words",
+            "prompt": "À la fin de la croissance du tube pollinique, le noyau végétatif ___.",
             "options": [
-              "Féconde l’oosphère",
-              "Forme l’albumen",
-              "Dégénère",
-              "Devient un anthérozoïde"
+              "dégénère",
+              "se divise",
+              "féconde l’oosphère"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le noyau végétatif guide la croissance du tube pollinique ; à la fin de cette croissance, il dégénère et seuls les deux anthérozoïdes interviennent dans la fécondation."
+            "correctAnswerIndex": 0,
+            "explanation": "Ce sont les deux anthérozoïdes, issus du noyau reproducteur, qui réalisent la double fécondation."
           }
         },
         {
@@ -1273,16 +1239,14 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
           "paragraphText": "• Œuf principal (ou œuf embryon) : œuf diploïde formé par l’union d’un anthérozoïde avec l’oosphère.\nC’est la première des deux unions de la double fécondation.",
           "exercise": {
             "id": "terminale_d_svt_l10_reproduction_spermaphytes_p05_q4",
-            "type": "mcq",
-            "prompt": "L’œuf principal est formé par l’union :",
+            "type": "true_false",
+            "prompt": "L’œuf principal est formé par l’union d’un anthérozoïde et de l’oosphère.",
             "options": [
-              "D’un anthérozoïde avec les noyaux du sac",
-              "Du noyau végétatif avec l’oosphère",
-              "De deux anthérozoïdes entre eux",
-              "D’un anthérozoïde avec l’oosphère"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "D’après la leçon, l’un des anthérozoïdes s’unit avec l’oosphère pour donner l’œuf principal, diploïde."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le second anthérozoïde s’unit aux deux noyaux du sac pour former l’œuf accessoire."
           }
         },
         {
@@ -1384,16 +1348,15 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_d_svt_l10_reproduction_spermaphytes_p05_q1",
-          "type": "mcq",
-          "prompt": "Au début de la germination, le grain de pollen émet :",
+          "type": "fill_words",
+          "prompt": "Au début de la germination, le grain de pollen émet un petit tube ___.",
           "options": [
-            "Un petit tube pollinique",
-            "Une tétrade",
-            "Un sac embryonnaire",
-            "Des antipodes"
+            "pollinique",
+            "digestif",
+            "séminifère"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Lorsque le grain de pollen germe sur le stigmate, il émet d’abord un petit tube pollinique, qui s’allonge ensuite dans le style."
+          "explanation": "Le tube pollinique conduit les anthérozoïdes jusqu’à l’ovule."
         },
         {
           "id": "terminale_d_svt_l10_reproduction_spermaphytes_p05_q2",
@@ -1410,29 +1373,26 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l10_reproduction_spermaphytes_p05_q3",
-          "type": "mcq",
-          "prompt": "À la fin de la croissance du tube pollinique, le noyau végétatif :",
+          "type": "fill_words",
+          "prompt": "À la fin de la croissance du tube pollinique, le noyau végétatif ___.",
           "options": [
-            "Féconde l’oosphère",
-            "Forme l’albumen",
-            "Dégénère",
-            "Devient un anthérozoïde"
+            "dégénère",
+            "se divise",
+            "féconde l’oosphère"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le noyau végétatif guide la croissance du tube pollinique ; à la fin de cette croissance, il dégénère et seuls les deux anthérozoïdes interviennent dans la fécondation."
+          "correctAnswerIndex": 0,
+          "explanation": "Ce sont les deux anthérozoïdes, issus du noyau reproducteur, qui réalisent la double fécondation."
         },
         {
           "id": "terminale_d_svt_l10_reproduction_spermaphytes_p05_q4",
-          "type": "mcq",
-          "prompt": "L’œuf principal est formé par l’union :",
+          "type": "true_false",
+          "prompt": "L’œuf principal est formé par l’union d’un anthérozoïde et de l’oosphère.",
           "options": [
-            "D’un anthérozoïde avec les noyaux du sac",
-            "Du noyau végétatif avec l’oosphère",
-            "De deux anthérozoïdes entre eux",
-            "D’un anthérozoïde avec l’oosphère"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "D’après la leçon, l’un des anthérozoïdes s’unit avec l’oosphère pour donner l’œuf principal, diploïde."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le second anthérozoïde s’unit aux deux noyaux du sac pour former l’œuf accessoire."
         },
         {
           "id": "terminale_d_svt_l10_reproduction_spermaphytes_p05_q5",
@@ -1549,16 +1509,15 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
           "paragraphText": "L’œuf accessoire, issu de l’union du second anthérozoïde avec les noyaux du sac, se transforme en albumen.\nL’albumen constitue les réserves de la graine.",
           "exercise": {
             "id": "terminale_d_svt_l10_reproduction_spermaphytes_p06_q2",
-            "type": "mcq",
-            "prompt": "L’œuf accessoire se transforme en :",
+            "type": "fill_words",
+            "prompt": "L’œuf accessoire, triploïde, se transforme en ___.",
             "options": [
-              "Embryon",
-              "Albumen",
-              "Ovaire",
-              "Funicule"
+              "albumen",
+              "embryon",
+              "fruit"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le texte indique que l’œuf accessoire se transforme en albumen."
+            "correctAnswerIndex": 0,
+            "explanation": "L’albumen est le tissu de réserve de la graine ; l’œuf principal, lui, donne l’embryon."
           }
         },
         {
@@ -1570,16 +1529,15 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
           "paragraphText": "L’ovule contenant l’œuf principal et l’œuf accessoire se transforme en une graine.\nLa graine renferme donc l’embryon et l’albumen.",
           "exercise": {
             "id": "terminale_d_svt_l10_reproduction_spermaphytes_p06_q3",
-            "type": "mcq",
-            "prompt": "La graine provient de la transformation :",
+            "type": "fill_words",
+            "prompt": "La graine provient de la transformation de l’___ fécondé.",
             "options": [
-              "De l’ovaire",
-              "De l’anthère",
-              "De l’ovule fécondé",
-              "Du grain de pollen"
+              "ovule",
+              "ovaire",
+              "embryon"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Selon la leçon, c’est l’ovule contenant les deux œufs qui se transforme en graine."
+            "correctAnswerIndex": 0,
+            "explanation": "L’ovule fécondé devient la graine ; l’ovaire devient le fruit."
           }
         },
         {
@@ -1612,16 +1570,14 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
           "paragraphText": "Piège classique : dire que l’ovaire devient la graine.\nL’ovule devient la graine, et c’est l’ovaire tout entier qui devient le fruit.",
           "exercise": {
             "id": "terminale_d_svt_l10_reproduction_spermaphytes_p06_q5",
-            "type": "mcq",
-            "prompt": "Après la fécondation, l’ovaire devient :",
+            "type": "true_false",
+            "prompt": "Après la fécondation, l’ovaire devient la graine.",
             "options": [
-              "Le fruit",
-              "La graine",
-              "L’albumen",
-              "L’embryon"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "La conclusion de la leçon est claire : l’ovule devient une graine et l’ovaire devient un fruit."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : l’ovaire devient le fruit ; c’est l’ovule qui devient la graine."
           }
         },
         {
@@ -1694,29 +1650,27 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l10_reproduction_spermaphytes_p06_q2",
-          "type": "mcq",
-          "prompt": "L’œuf accessoire se transforme en :",
+          "type": "fill_words",
+          "prompt": "L’œuf accessoire, triploïde, se transforme en ___.",
           "options": [
-            "Embryon",
-            "Albumen",
-            "Ovaire",
-            "Funicule"
+            "albumen",
+            "embryon",
+            "fruit"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le texte indique que l’œuf accessoire se transforme en albumen."
+          "correctAnswerIndex": 0,
+          "explanation": "L’albumen est le tissu de réserve de la graine ; l’œuf principal, lui, donne l’embryon."
         },
         {
           "id": "terminale_d_svt_l10_reproduction_spermaphytes_p06_q3",
-          "type": "mcq",
-          "prompt": "La graine provient de la transformation :",
+          "type": "fill_words",
+          "prompt": "La graine provient de la transformation de l’___ fécondé.",
           "options": [
-            "De l’ovaire",
-            "De l’anthère",
-            "De l’ovule fécondé",
-            "Du grain de pollen"
+            "ovule",
+            "ovaire",
+            "embryon"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Selon la leçon, c’est l’ovule contenant les deux œufs qui se transforme en graine."
+          "correctAnswerIndex": 0,
+          "explanation": "L’ovule fécondé devient la graine ; l’ovaire devient le fruit."
         },
         {
           "id": "terminale_d_svt_l10_reproduction_spermaphytes_p06_q4",
@@ -1733,16 +1687,14 @@ export const SVT_TLE_D_L10_REPRODUCTION_SPERMAPHYTES: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l10_reproduction_spermaphytes_p06_q5",
-          "type": "mcq",
-          "prompt": "Après la fécondation, l’ovaire devient :",
+          "type": "true_false",
+          "prompt": "Après la fécondation, l’ovaire devient la graine.",
           "options": [
-            "Le fruit",
-            "La graine",
-            "L’albumen",
-            "L’embryon"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "La conclusion de la leçon est claire : l’ovule devient une graine et l’ovaire devient un fruit."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : l’ovaire devient le fruit ; c’est l’ovule qui devient la graine."
         },
         {
           "id": "terminale_d_svt_l10_reproduction_spermaphytes_p06_q6",

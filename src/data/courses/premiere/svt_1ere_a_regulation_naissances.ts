@@ -86,15 +86,14 @@ export const SVT_1ERE_A_L05_REGULATION_NAISSANCES: CurriculumChapter = {
           "paragraphText": "• Principe d'Ogino-Knaus : l'ovulation se situe toujours 14 jours avant la fin du cycle (période lutéale), quelle que soit la durée du cycle.\nLa méthode est donc basée sur la connaissance de la durée du cycle et de la période de fécondité.",
           "exercise": {
             "id": "premiere_a1_svt_l05_regulation_naissances_p01_q3",
-            "type": "mcq",
-            "prompt": "Selon la méthode d'Ogino-Knaus, l'ovulation se situe :",
+            "type": "fill_words",
+            "prompt": "Selon la méthode d’Ogino-Knaus, l’ovulation a lieu ___ jours avant la fin du cycle, quelle que soit sa durée.",
             "options": [
-              "Toujours au 1er jour du cycle",
-              "Uniquement pour les cycles de 28 jours",
-              "Toujours 14 jours avant la fin du cycle, quelle que soit sa durée",
-              "Après les prochaines menstrues"
+              "14",
+              "7",
+              "21"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Pour Ogino-Knaus, l'ovulation a lieu 14 jours avant la fin du cycle, quelle que soit la durée de celui-ci."
           }
         },
@@ -107,16 +106,15 @@ export const SVT_1ERE_A_L05_REGULATION_NAISSANCES: CurriculumChapter = {
           "paragraphText": "Pour un cycle moyen de 28 jours, la date de l'ovulation est le 14e jour.\nL'intervalle de fécondité oscille entre le 11e et le 17e jour, soit 3 jours avant et 3 jours après l'ovulation.",
           "exercise": {
             "id": "premiere_a1_svt_l05_regulation_naissances_p01_q4",
-            "type": "mcq",
-            "prompt": "Pour un cycle de 28 jours, la période de fécondité va :",
+            "type": "fill_words",
+            "prompt": "Pour un cycle de 28 jours, la période de fécondité va du 11e au ___ jour.",
             "options": [
-              "Du 11e au 17e jour",
-              "Du 1er au 7e jour",
-              "Du 20e au 28e jour",
-              "Uniquement le 14e jour"
+              "17e",
+              "14e",
+              "28e"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Calcul d'Ogino-Knaus pour les cycles moyens."
+            "explanation": "Pour un cycle de 28 jours, l’ovulation a lieu au 14e jour ; en tenant compte de la survie des gamètes, la période féconde va du 11e au 17e jour."
           }
         },
         {
@@ -128,16 +126,14 @@ export const SVT_1ERE_A_L05_REGULATION_NAISSANCES: CurriculumChapter = {
           "paragraphText": "La méthode de Billings permet de détecter l'ovulation grâce à la glaire cervicale.\nJuste avant l'ovulation, la glaire est abondante, fluide et perméable aux spermatozoïdes ; en dehors de cette période, elle est peu abondante, épaisse et imperméable.",
           "exercise": {
             "id": "premiere_a1_svt_l05_regulation_naissances_p01_q5",
-            "type": "mcq",
-            "prompt": "Juste avant l'ovulation, la glaire cervicale est :",
+            "type": "true_false",
+            "prompt": "Juste avant l’ovulation, la glaire cervicale est abondante, fluide et perméable aux spermatozoïdes.",
             "options": [
-              "Abondante, fluide et perméable aux spermatozoïdes",
-              "Peu abondante et épaisse",
-              "Absente",
-              "Imperméable aux spermatozoïdes"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Analyse de la méthode de Billings dans la leçon."
+            "explanation": "Vrai : c’est un des signes qui permettent de repérer la période féconde."
           }
         },
         {
@@ -223,42 +219,38 @@ export const SVT_1ERE_A_L05_REGULATION_NAISSANCES: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_svt_l05_regulation_naissances_p01_q3",
-          "type": "mcq",
-          "prompt": "Selon la méthode d'Ogino-Knaus, l'ovulation se situe :",
+          "type": "fill_words",
+          "prompt": "Selon la méthode d’Ogino-Knaus, l’ovulation a lieu ___ jours avant la fin du cycle, quelle que soit sa durée.",
           "options": [
-            "Toujours au 1er jour du cycle",
-            "Uniquement pour les cycles de 28 jours",
-            "Toujours 14 jours avant la fin du cycle, quelle que soit sa durée",
-            "Après les prochaines menstrues"
+            "14",
+            "7",
+            "21"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Pour Ogino-Knaus, l'ovulation a lieu 14 jours avant la fin du cycle, quelle que soit la durée de celui-ci."
         },
         {
           "id": "premiere_a1_svt_l05_regulation_naissances_p01_q4",
-          "type": "mcq",
-          "prompt": "Pour un cycle de 28 jours, la période de fécondité va :",
+          "type": "fill_words",
+          "prompt": "Pour un cycle de 28 jours, la période de fécondité va du 11e au ___ jour.",
           "options": [
-            "Du 11e au 17e jour",
-            "Du 1er au 7e jour",
-            "Du 20e au 28e jour",
-            "Uniquement le 14e jour"
+            "17e",
+            "14e",
+            "28e"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Calcul d'Ogino-Knaus pour les cycles moyens."
+          "explanation": "Pour un cycle de 28 jours, l’ovulation a lieu au 14e jour ; en tenant compte de la survie des gamètes, la période féconde va du 11e au 17e jour."
         },
         {
           "id": "premiere_a1_svt_l05_regulation_naissances_p01_q5",
-          "type": "mcq",
-          "prompt": "Juste avant l'ovulation, la glaire cervicale est :",
+          "type": "true_false",
+          "prompt": "Juste avant l’ovulation, la glaire cervicale est abondante, fluide et perméable aux spermatozoïdes.",
           "options": [
-            "Abondante, fluide et perméable aux spermatozoïdes",
-            "Peu abondante et épaisse",
-            "Absente",
-            "Imperméable aux spermatozoïdes"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Analyse de la méthode de Billings dans la leçon."
+          "explanation": "Vrai : c’est un des signes qui permettent de repérer la période féconde."
         },
         {
           "id": "premiere_a1_svt_l05_regulation_naissances_p01_q6",
@@ -326,16 +318,15 @@ export const SVT_1ERE_A_L05_REGULATION_NAISSANCES: CurriculumChapter = {
           "paragraphText": "• Stérilet : petit objet en plastique ou en cuivre de 3 à 5 cm de long, placé dans l'utérus.\nIl y reste de 1 à 10 ans et empêche la nidation du zygote.",
           "exercise": {
             "id": "premiere_a1_svt_l05_regulation_naissances_p02_q1",
-            "type": "mcq",
-            "prompt": "Le stérilet empêche une grossesse en :",
+            "type": "fill_words",
+            "prompt": "Le stérilet, placé dans l’utérus, empêche la ___ du zygote.",
             "options": [
-              "Bloquant l'ovulation par les hormones",
-              "Empêchant la nidation du zygote dans l'utérus où il est placé",
-              "Détruisant les spermatozoïdes dans le vagin",
-              "Fermant définitivement les trompes"
+              "nidation",
+              "digestion",
+              "respiration"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Analyse des méthodes mécaniques, partie I-B."
+            "correctAnswerIndex": 0,
+            "explanation": "Le stérilet est placé dans l’utérus : il empêche le zygote de s’y implanter, c’est-à-dire la nidation."
           }
         },
         {
@@ -347,16 +338,14 @@ export const SVT_1ERE_A_L05_REGULATION_NAISSANCES: CurriculumChapter = {
           "paragraphText": "Le préservatif masculin est un étui en caoutchouc très mince qui recouvre le pénis pendant le coït.\nIl recueille le sperme pour éviter la fécondation.",
           "exercise": {
             "id": "premiere_a1_svt_l05_regulation_naissances_p02_q2",
-            "type": "mcq",
-            "prompt": "Le préservatif masculin agit en :",
+            "type": "true_false",
+            "prompt": "Le préservatif masculin agit en bloquant la sécrétion de FSH.",
             "options": [
-              "Empêchant la nidation dans l'utérus",
-              "Bloquant la sécrétion de FSH",
-              "Recouvrant le col de l'utérus",
-              "Recouvrant le pénis et recueillant le sperme pour éviter la fécondation"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Analyse des méthodes mécaniques, partie I-B."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : il recouvre le pénis et recueille le sperme, ce qui empêche la fécondation."
           }
         },
         {
@@ -368,15 +357,14 @@ export const SVT_1ERE_A_L05_REGULATION_NAISSANCES: CurriculumChapter = {
           "paragraphText": "Le diaphragme est une petite coupe de caoutchouc convexe de 60 à 90 mm de diamètre.\nRecouvert de spermicide, il recouvre le col de l'utérus et empêche la rencontre des spermatozoïdes avec l'ovule.",
           "exercise": {
             "id": "premiere_a1_svt_l05_regulation_naissances_p02_q3",
-            "type": "mcq",
-            "prompt": "Le diaphragme empêche :",
+            "type": "fill_words",
+            "prompt": "Le diaphragme empêche la rencontre des spermatozoïdes avec l’ovule en recouvrant le ___ de l’utérus.",
             "options": [
-              "La nidation du zygote",
-              "L'ovulation",
-              "La rencontre des spermatozoïdes avec l'ovule, en recouvrant le col de l'utérus",
-              "La sécrétion de progestérone"
+              "col",
+              "fond",
+              "corps"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le diaphragme recouvre le col de l'utérus : c'est une barrière mécanique qui empêche les spermatozoïdes d'atteindre l'ovule."
           }
         },
@@ -479,41 +467,37 @@ export const SVT_1ERE_A_L05_REGULATION_NAISSANCES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_svt_l05_regulation_naissances_p02_q1",
-          "type": "mcq",
-          "prompt": "Le stérilet empêche une grossesse en :",
+          "type": "fill_words",
+          "prompt": "Le stérilet, placé dans l’utérus, empêche la ___ du zygote.",
           "options": [
-            "Bloquant l'ovulation par les hormones",
-            "Empêchant la nidation du zygote dans l'utérus où il est placé",
-            "Détruisant les spermatozoïdes dans le vagin",
-            "Fermant définitivement les trompes"
+            "nidation",
+            "digestion",
+            "respiration"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Analyse des méthodes mécaniques, partie I-B."
+          "correctAnswerIndex": 0,
+          "explanation": "Le stérilet est placé dans l’utérus : il empêche le zygote de s’y implanter, c’est-à-dire la nidation."
         },
         {
           "id": "premiere_a1_svt_l05_regulation_naissances_p02_q2",
-          "type": "mcq",
-          "prompt": "Le préservatif masculin agit en :",
+          "type": "true_false",
+          "prompt": "Le préservatif masculin agit en bloquant la sécrétion de FSH.",
           "options": [
-            "Empêchant la nidation dans l'utérus",
-            "Bloquant la sécrétion de FSH",
-            "Recouvrant le col de l'utérus",
-            "Recouvrant le pénis et recueillant le sperme pour éviter la fécondation"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Analyse des méthodes mécaniques, partie I-B."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : il recouvre le pénis et recueille le sperme, ce qui empêche la fécondation."
         },
         {
           "id": "premiere_a1_svt_l05_regulation_naissances_p02_q3",
-          "type": "mcq",
-          "prompt": "Le diaphragme empêche :",
+          "type": "fill_words",
+          "prompt": "Le diaphragme empêche la rencontre des spermatozoïdes avec l’ovule en recouvrant le ___ de l’utérus.",
           "options": [
-            "La nidation du zygote",
-            "L'ovulation",
-            "La rencontre des spermatozoïdes avec l'ovule, en recouvrant le col de l'utérus",
-            "La sécrétion de progestérone"
+            "col",
+            "fond",
+            "corps"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le diaphragme recouvre le col de l'utérus : c'est une barrière mécanique qui empêche les spermatozoïdes d'atteindre l'ovule."
         },
         {
@@ -609,16 +593,15 @@ export const SVT_1ERE_A_L05_REGULATION_NAISSANCES: CurriculumChapter = {
           "paragraphText": "• Pilule combinée : comprimé contenant à la fois les œstrogènes et la progestérone, hormones ovariennes de synthèse.\nSa prise est quotidienne et régulière pendant le cycle contraceptif.",
           "exercise": {
             "id": "premiere_a1_svt_l05_regulation_naissances_p03_q1",
-            "type": "mcq",
-            "prompt": "La pilule combinée contient :",
+            "type": "fill_words",
+            "prompt": "La pilule combinée contient à la fois des œstrogènes et de la ___ de synthèse.",
             "options": [
-              "Uniquement de la progestérone naturelle",
-              "À la fois les œstrogènes et la progestérone de synthèse",
-              "De la FSH et de la LH",
-              "Aucune hormone"
+              "progestérone",
+              "FSH",
+              "LH"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Interprétation de l'expérience de la partie I-C."
+            "correctAnswerIndex": 0,
+            "explanation": "La pilule combinée associe deux hormones de synthèse : des œstrogènes et de la progestérone."
           }
         },
         {
@@ -651,16 +634,15 @@ export const SVT_1ERE_A_L05_REGULATION_NAISSANCES: CurriculumChapter = {
           "paragraphText": "Le taux élevé d'hormones ovariennes apportées par la pilule exerce un rétrocontrôle négatif sur la production de FSH et de LH.\nConséquence : le taux faible de FSH ne permet plus la maturation des follicules ovariens.",
           "exercise": {
             "id": "premiere_a1_svt_l05_regulation_naissances_p03_q3",
-            "type": "mcq",
-            "prompt": "Au niveau du complexe hypothalamo-hypophysaire, la pilule agit par :",
+            "type": "fill_words",
+            "prompt": "Sous pilule, le complexe hypothalamo-hypophysaire subit un rétrocontrôle ___ qui fait chuter la FSH et la LH.",
             "options": [
-              "Un rétrocontrôle négatif qui fait chuter la production de FSH et de LH",
-              "Un rétrocontrôle positif qui augmente la FSH",
-              "Une action directe sur l'endomètre uniquement",
-              "Une stimulation de la GnRH"
+              "négatif",
+              "positif",
+              "nul"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Interprétation, premier niveau d'action de la pilule."
+            "explanation": "Les hormones de la pilule exercent un rétrocontrôle négatif sur le complexe hypothalamo-hypophysaire : la FSH et la LH chutent et leurs pics disparaissent."
           }
         },
         {
@@ -672,16 +654,14 @@ export const SVT_1ERE_A_L05_REGULATION_NAISSANCES: CurriculumChapter = {
           "paragraphText": "L'absence du pic de LH ne permet aucune ovulation.\nSans ovulation, il n'y a pas formation de corps jaune, donc plus de production de progestérone par les ovaires.",
           "exercise": {
             "id": "premiere_a1_svt_l05_regulation_naissances_p03_q4",
-            "type": "mcq",
-            "prompt": "Sans pic de LH sous pilule, il en résulte :",
+            "type": "true_false",
+            "prompt": "Sous pilule, sans pic de LH, il n’y a ni ovulation ni formation de corps jaune.",
             "options": [
-              "Une double ovulation",
-              "Un corps jaune persistant",
-              "Aucune ovulation et pas de formation de corps jaune",
-              "Une production accrue de progestérone"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Interprétation, deuxième niveau d'action (ovaires)."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : la pilule agit aussi sur l’utérus, en rendant la dentelle impropre à la nidation."
           }
         },
         {
@@ -762,16 +742,15 @@ export const SVT_1ERE_A_L05_REGULATION_NAISSANCES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_svt_l05_regulation_naissances_p03_q1",
-          "type": "mcq",
-          "prompt": "La pilule combinée contient :",
+          "type": "fill_words",
+          "prompt": "La pilule combinée contient à la fois des œstrogènes et de la ___ de synthèse.",
           "options": [
-            "Uniquement de la progestérone naturelle",
-            "À la fois les œstrogènes et la progestérone de synthèse",
-            "De la FSH et de la LH",
-            "Aucune hormone"
+            "progestérone",
+            "FSH",
+            "LH"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Interprétation de l'expérience de la partie I-C."
+          "correctAnswerIndex": 0,
+          "explanation": "La pilule combinée associe deux hormones de synthèse : des œstrogènes et de la progestérone."
         },
         {
           "id": "premiere_a1_svt_l05_regulation_naissances_p03_q2",
@@ -788,29 +767,26 @@ export const SVT_1ERE_A_L05_REGULATION_NAISSANCES: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_svt_l05_regulation_naissances_p03_q3",
-          "type": "mcq",
-          "prompt": "Au niveau du complexe hypothalamo-hypophysaire, la pilule agit par :",
+          "type": "fill_words",
+          "prompt": "Sous pilule, le complexe hypothalamo-hypophysaire subit un rétrocontrôle ___ qui fait chuter la FSH et la LH.",
           "options": [
-            "Un rétrocontrôle négatif qui fait chuter la production de FSH et de LH",
-            "Un rétrocontrôle positif qui augmente la FSH",
-            "Une action directe sur l'endomètre uniquement",
-            "Une stimulation de la GnRH"
+            "négatif",
+            "positif",
+            "nul"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Interprétation, premier niveau d'action de la pilule."
+          "explanation": "Les hormones de la pilule exercent un rétrocontrôle négatif sur le complexe hypothalamo-hypophysaire : la FSH et la LH chutent et leurs pics disparaissent."
         },
         {
           "id": "premiere_a1_svt_l05_regulation_naissances_p03_q4",
-          "type": "mcq",
-          "prompt": "Sans pic de LH sous pilule, il en résulte :",
+          "type": "true_false",
+          "prompt": "Sous pilule, sans pic de LH, il n’y a ni ovulation ni formation de corps jaune.",
           "options": [
-            "Une double ovulation",
-            "Un corps jaune persistant",
-            "Aucune ovulation et pas de formation de corps jaune",
-            "Une production accrue de progestérone"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Interprétation, deuxième niveau d'action (ovaires)."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : la pilule agit aussi sur l’utérus, en rendant la dentelle impropre à la nidation."
         },
         {
           "id": "premiere_a1_svt_l05_regulation_naissances_p03_q5",
@@ -912,16 +888,15 @@ export const SVT_1ERE_A_L05_REGULATION_NAISSANCES: CurriculumChapter = {
           "paragraphText": "Les écarts entre les accouchements aident les mères à revenir à la santé normale.\nElles restaurent ainsi les nutriments perdus pendant la période de grossesse.",
           "exercise": {
             "id": "premiere_a1_svt_l05_regulation_naissances_p04_q2",
-            "type": "mcq",
-            "prompt": "Les écarts entre les accouchements aident la mère à :",
+            "type": "fill_words",
+            "prompt": "Les écarts entre les accouchements aident la mère à restaurer les ___ perdus pendant la grossesse.",
             "options": [
-              "Revenir à la santé normale et restaurer les nutriments perdus pendant la grossesse",
-              "Perdre définitivement ses nutriments",
-              "Éviter tout suivi médical",
-              "Arrêter l'allaitement dans tous les cas"
+              "nutriments",
+              "chromosomes",
+              "gamètes"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Texte sur les avantages du planning familial."
+            "explanation": "Espacer les grossesses laisse à la mère le temps de retrouver une bonne santé et de restaurer les nutriments perdus pendant la grossesse."
           }
         },
         {
@@ -933,16 +908,14 @@ export const SVT_1ERE_A_L05_REGULATION_NAISSANCES: CurriculumChapter = {
           "paragraphText": "Selon l'OMS, garder un écart entre deux enfants a un effet mesurable sur le nouveau-né.\nCet écart réduit le risque de décès prématuré du nouveau-né.",
           "exercise": {
             "id": "premiere_a1_svt_l05_regulation_naissances_p04_q3",
-            "type": "mcq",
-            "prompt": "Selon l'OMS cité par la leçon, garder un écart entre deux enfants :",
+            "type": "true_false",
+            "prompt": "Garder un écart entre deux enfants augmente le risque de décès prématuré du nouveau-né.",
             "options": [
-              "Réduit le risque de décès prématuré du nouveau-né",
-              "Augmente le risque de décès prématuré",
-              "N'a aucun effet sur l'enfant",
-              "Concerne uniquement la mère"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Dernière phrase du texte de la partie II."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : selon l’OMS, cet écart réduit le risque de décès prématuré du nouveau-né."
           }
         },
         {
@@ -996,16 +969,15 @@ export const SVT_1ERE_A_L05_REGULATION_NAISSANCES: CurriculumChapter = {
           "paragraphText": "La conclusion générale fixe les qualités d'une méthode contraceptive.\nElle doit être temporaire, réversible et inoffensive pour le couple et pour les futurs enfants.",
           "exercise": {
             "id": "premiere_a1_svt_l05_regulation_naissances_p04_q6",
-            "type": "mcq",
-            "prompt": "Une méthode contraceptive doit être :",
+            "type": "fill_words",
+            "prompt": "Une méthode contraceptive doit être temporaire, ___ et inoffensive pour le couple et les futurs enfants.",
             "options": [
-              "Définitive et irréversible",
-              "Réservée aux femmes uniquement dans tous les cas",
-              "Efficace mais dangereuse pour les futurs enfants",
-              "Temporaire, réversible et inoffensive pour le couple et les futurs enfants"
+              "réversible",
+              "définitive",
+              "dangereuse"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Conclusion générale de la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "Une bonne méthode contraceptive est temporaire et réversible (on peut avoir un enfant quand on l’arrête) et sans danger pour le couple et les futurs enfants."
           }
         },
         {
@@ -1057,29 +1029,26 @@ export const SVT_1ERE_A_L05_REGULATION_NAISSANCES: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_svt_l05_regulation_naissances_p04_q2",
-          "type": "mcq",
-          "prompt": "Les écarts entre les accouchements aident la mère à :",
+          "type": "fill_words",
+          "prompt": "Les écarts entre les accouchements aident la mère à restaurer les ___ perdus pendant la grossesse.",
           "options": [
-            "Revenir à la santé normale et restaurer les nutriments perdus pendant la grossesse",
-            "Perdre définitivement ses nutriments",
-            "Éviter tout suivi médical",
-            "Arrêter l'allaitement dans tous les cas"
+            "nutriments",
+            "chromosomes",
+            "gamètes"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Texte sur les avantages du planning familial."
+          "explanation": "Espacer les grossesses laisse à la mère le temps de retrouver une bonne santé et de restaurer les nutriments perdus pendant la grossesse."
         },
         {
           "id": "premiere_a1_svt_l05_regulation_naissances_p04_q3",
-          "type": "mcq",
-          "prompt": "Selon l'OMS cité par la leçon, garder un écart entre deux enfants :",
+          "type": "true_false",
+          "prompt": "Garder un écart entre deux enfants augmente le risque de décès prématuré du nouveau-né.",
           "options": [
-            "Réduit le risque de décès prématuré du nouveau-né",
-            "Augmente le risque de décès prématuré",
-            "N'a aucun effet sur l'enfant",
-            "Concerne uniquement la mère"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Dernière phrase du texte de la partie II."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : selon l’OMS, cet écart réduit le risque de décès prématuré du nouveau-né."
         },
         {
           "id": "premiere_a1_svt_l05_regulation_naissances_p04_q4",
@@ -1109,16 +1078,15 @@ export const SVT_1ERE_A_L05_REGULATION_NAISSANCES: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_svt_l05_regulation_naissances_p04_q6",
-          "type": "mcq",
-          "prompt": "Une méthode contraceptive doit être :",
+          "type": "fill_words",
+          "prompt": "Une méthode contraceptive doit être temporaire, ___ et inoffensive pour le couple et les futurs enfants.",
           "options": [
-            "Définitive et irréversible",
-            "Réservée aux femmes uniquement dans tous les cas",
-            "Efficace mais dangereuse pour les futurs enfants",
-            "Temporaire, réversible et inoffensive pour le couple et les futurs enfants"
+            "réversible",
+            "définitive",
+            "dangereuse"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Conclusion générale de la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "Une bonne méthode contraceptive est temporaire et réversible (on peut avoir un enfant quand on l’arrête) et sans danger pour le couple et les futurs enfants."
         },
         {
           "id": "premiere_a1_svt_l05_regulation_naissances_p04_relier",

@@ -47,8 +47,8 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
           "paragraphText": "• L'Algérie est conquise par la France en 1830.\n• La conquête ouvre une longue période de colonisation, qui durera plus d'un siècle.\n• L'Algérie devient ensuite une colonie de peuplement française.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l03_algerie_independance_p01_q1",
-            "type": "mcq",
-            "prompt": "En quelle année la France conquiert-elle l'Algérie ?",
+            "type": "fill_words",
+            "prompt": "La France conquiert l'Algérie en ___.",
             "options": [
               "1830",
               "1848",
@@ -68,13 +68,13 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
           "paragraphText": "• Le 9 décembre 1848, l'Algérie devient partie intégrante de la France.\n• Elle est divisée en trois départements : Alger, Oran et Constantine.\n• Les Algériens vivent alors sous le régime du code de l'indigénat.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l03_algerie_independance_p01_q2",
-            "type": "mcq",
-            "prompt": "Quels sont les trois départements de l'Algérie française ?",
+            "type": "fill_words",
+            "prompt": "Les trois départements de l'Algérie française sont Alger, Oran et ___.",
             "options": [
-              "Alger, Oran et Constantine",
-              "Alger, Sétif et Oran",
-              "Alger, Constantine et Annaba",
-              "Oran, Constantine et Sétif"
+              "Constantine",
+              "Sétif",
+              "Annaba",
+              "Tlemcen"
             ],
             "correctAnswerIndex": 0,
             "explanation": "L'Algérie française est divisée en trois départements : Alger, Oran et Constantine."
@@ -110,16 +110,14 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
           "paragraphText": "• L'Algérie est une colonie de peuplement : des Français s'y installent en nombre, les « Pieds-noirs ».\n• On compte environ un million de Pieds-noirs.\n• Piège d'examen : l'affirmation « L'Algérie était une colonie d'exploitation » est fausse — c'est une colonie de peuplement.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l03_algerie_independance_p01_q4",
-            "type": "mcq",
-            "prompt": "Quel type de colonie l'Algérie était-elle ?",
+            "type": "true_false",
+            "prompt": "L'Algérie était une colonie de peuplement.",
             "options": [
-              "Une colonie de peuplement",
-              "Une colonie d'exploitation",
-              "Un protectorat",
-              "Une colonie de plantation"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L'Algérie était une colonie de peuplement (les « Pieds-noirs » s'y installent) ; l'affirmation « colonie d'exploitation » est fausse."
+            "explanation": "Vrai : environ un million de Français (les Pieds-noirs) s'y étaient installés."
           }
         },
         {
@@ -200,8 +198,8 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_histoire_t2_l03_algerie_independance_p01_q1",
-          "type": "mcq",
-          "prompt": "En quelle année la France conquiert-elle l'Algérie ?",
+          "type": "fill_words",
+          "prompt": "La France conquiert l'Algérie en ___.",
           "options": [
             "1830",
             "1848",
@@ -213,13 +211,13 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l03_algerie_independance_p01_q2",
-          "type": "mcq",
-          "prompt": "Quels sont les trois départements de l'Algérie française ?",
+          "type": "fill_words",
+          "prompt": "Les trois départements de l'Algérie française sont Alger, Oran et ___.",
           "options": [
-            "Alger, Oran et Constantine",
-            "Alger, Sétif et Oran",
-            "Alger, Constantine et Annaba",
-            "Oran, Constantine et Sétif"
+            "Constantine",
+            "Sétif",
+            "Annaba",
+            "Tlemcen"
           ],
           "correctAnswerIndex": 0,
           "explanation": "L'Algérie française est divisée en trois départements : Alger, Oran et Constantine."
@@ -239,16 +237,14 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l03_algerie_independance_p01_q4",
-          "type": "mcq",
-          "prompt": "Quel type de colonie l'Algérie était-elle ?",
+          "type": "true_false",
+          "prompt": "L'Algérie était une colonie de peuplement.",
           "options": [
-            "Une colonie de peuplement",
-            "Une colonie d'exploitation",
-            "Un protectorat",
-            "Une colonie de plantation"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L'Algérie était une colonie de peuplement (les « Pieds-noirs » s'y installent) ; l'affirmation « colonie d'exploitation » est fausse."
+          "explanation": "Vrai : environ un million de Français (les Pieds-noirs) s'y étaient installés."
         },
         {
           "id": "terminale_hg_histoire_t2_l03_algerie_independance_p01_q5",
@@ -331,13 +327,13 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
           "paragraphText": "• Les musulmans autochtones sont plus de huit millions en Algérie.\n• Ils vivent dans la misère, victimes de l'exploitation coloniale.\n• Ils ne possèdent que les terres les moins fertiles.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l03_algerie_independance_p02_q1",
-            "type": "mcq",
-            "prompt": "Combien les musulmans autochtones sont-ils en Algérie, selon le cours ?",
+            "type": "fill_words",
+            "prompt": "Selon le cours, les musulmans autochtones sont plus de ___ millions en Algérie.",
             "options": [
-              "Plus de huit millions",
-              "Environ un million",
-              "Environ trois millions",
-              "Environ cinq millions"
+              "huit",
+              "trois",
+              "cinq",
+              "deux"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le cours donne plus de huit millions de musulmans autochtones en Algérie."
@@ -352,16 +348,14 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
           "paragraphText": "• Les colons possèdent les terres les plus fertiles et les meilleures.\n• Les musulmans n'ont que les terres les moins fertiles.\n• Cette inégalité foncière est l'une des causes du nationalisme algérien.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l03_algerie_independance_p02_q2",
-            "type": "mcq",
-            "prompt": "Qui possède les terres les plus fertiles en Algérie ?",
+            "type": "true_false",
+            "prompt": "En Algérie coloniale, les terres les plus fertiles appartiennent aux musulmans autochtones.",
             "options": [
-              "Les colons",
-              "Les musulmans autochtones",
-              "Les commerçants arabes",
-              "Les anciens combattants"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Les colons possèdent les terres les plus fertiles ; les musulmans n'ont que les terres les moins fertiles."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : les colons possèdent les terres les plus fertiles ; les musulmans ont les moins fertiles."
           }
         },
         {
@@ -415,13 +409,13 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
           "paragraphText": "• La conscience nationale naît parmi les commerçants, les intellectuels, les ouvriers et les anciens combattants.\n• Ces groupes sociaux sont les premiers à prendre conscience de l'injustice coloniale.\n• Les anciens combattants, révoltés contre le système colonial, jouent un rôle important.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l03_algerie_independance_p02_q5",
-            "type": "mcq",
-            "prompt": "Parmi quels groupes la conscience nationale algérienne naît-elle ?",
+            "type": "fill_words",
+            "prompt": "La conscience nationale algérienne naît parmi les commerçants, les intellectuels, les ouvriers et les anciens ___.",
             "options": [
-              "Les commerçants, les intellectuels, les ouvriers et les anciens combattants",
-              "Les colons et les administrateurs français",
-              "Les missionnaires et les prêtres",
-              "Les chefs de tribu et les notables"
+              "combattants",
+              "colons",
+              "missionnaires",
+              "administrateurs"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le cours situe la naissance de la conscience nationale parmi les commerçants, les intellectuels, les ouvriers et les anciens combattants."
@@ -484,29 +478,27 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_histoire_t2_l03_algerie_independance_p02_q1",
-          "type": "mcq",
-          "prompt": "Combien les musulmans autochtones sont-ils en Algérie, selon le cours ?",
+          "type": "fill_words",
+          "prompt": "Selon le cours, les musulmans autochtones sont plus de ___ millions en Algérie.",
           "options": [
-            "Plus de huit millions",
-            "Environ un million",
-            "Environ trois millions",
-            "Environ cinq millions"
+            "huit",
+            "trois",
+            "cinq",
+            "deux"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le cours donne plus de huit millions de musulmans autochtones en Algérie."
         },
         {
           "id": "terminale_hg_histoire_t2_l03_algerie_independance_p02_q2",
-          "type": "mcq",
-          "prompt": "Qui possède les terres les plus fertiles en Algérie ?",
+          "type": "true_false",
+          "prompt": "En Algérie coloniale, les terres les plus fertiles appartiennent aux musulmans autochtones.",
           "options": [
-            "Les colons",
-            "Les musulmans autochtones",
-            "Les commerçants arabes",
-            "Les anciens combattants"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Les colons possèdent les terres les plus fertiles ; les musulmans n'ont que les terres les moins fertiles."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : les colons possèdent les terres les plus fertiles ; les musulmans ont les moins fertiles."
         },
         {
           "id": "terminale_hg_histoire_t2_l03_algerie_independance_p02_q3",
@@ -536,13 +528,13 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l03_algerie_independance_p02_q5",
-          "type": "mcq",
-          "prompt": "Parmi quels groupes la conscience nationale algérienne naît-elle ?",
+          "type": "fill_words",
+          "prompt": "La conscience nationale algérienne naît parmi les commerçants, les intellectuels, les ouvriers et les anciens ___.",
           "options": [
-            "Les commerçants, les intellectuels, les ouvriers et les anciens combattants",
-            "Les colons et les administrateurs français",
-            "Les missionnaires et les prêtres",
-            "Les chefs de tribu et les notables"
+            "combattants",
+            "colons",
+            "missionnaires",
+            "administrateurs"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le cours situe la naissance de la conscience nationale parmi les commerçants, les intellectuels, les ouvriers et les anciens combattants."
@@ -614,13 +606,13 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
           "paragraphText": "• Les Ouléma sont une tendance du nationalisme algérien, avec Cheikh Abdelhamid Ben Badis.\n• L'Association des Ouléma est créée en 1931.\n• Leur devise est : « L'Islam est ma religion, l'Arabe est ma langue et l'Algérie est ma patrie ».",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l03_algerie_independance_p03_q1",
-            "type": "mcq",
-            "prompt": "Qui dirige les Ouléma et quand leur association est-elle créée ?",
+            "type": "fill_words",
+            "prompt": "L'association des Ouléma, créée en 1931, est dirigée par le cheikh Abdelhamid Ben ___.",
             "options": [
-              "Cheikh Abdelhamid Ben Badis, en 1931",
-              "Messali Hadj, en 1927",
-              "Ferhat Abbas, en 1946",
-              "Belkacem Krim, en 1954"
+              "Badis",
+              "Bella",
+              "Boulaïd",
+              "M'Hidi"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Les Ouléma sont dirigés par Cheikh Abdelhamid Ben Badis ; l'Association des Ouléma est créée en 1931."
@@ -656,16 +648,14 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
           "paragraphText": "• Messali Hadj fonde l'Étoile Nord-africaine en 1927.\n• Il crée ensuite le PPA (Parti du Peuple Algérien) en 1939.\n• Il revendique l'indépendance de l'Algérie, « avec le concours de la France », tel qu'écrit dans le livre.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l03_algerie_independance_p03_q3",
-            "type": "mcq",
-            "prompt": "Quelles organisations Messali Hadj fonde-t-il ?",
+            "type": "true_false",
+            "prompt": "Messali Hadj fonde l'Étoile Nord-africaine en 1927, puis le PPA en 1939.",
             "options": [
-              "L'Étoile Nord-africaine en 1927, puis le PPA en 1939",
-              "L'Association des Ouléma en 1931",
-              "La Fédération des Élus Indigènes en 1927",
-              "L'UDMA en 1946"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Messali Hadj fonde l'Étoile Nord-africaine en 1927, puis le PPA en 1939."
+            "explanation": "Vrai : Messali Hadj incarne la tendance indépendantiste ; il crée ensuite le MTLD en 1946."
           }
         },
         {
@@ -698,13 +688,13 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
           "paragraphText": "• Ferhat Abbas fonde la Fédération des Élus Indigènes en 1927.\n• Il revendique d'abord l'assimilation et l'égalité complète.\n• Il crée l'UDMA (Union Démocratique du Manifeste Algérien) en 1946.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l03_algerie_independance_p03_q5",
-            "type": "mcq",
-            "prompt": "Que revendique d'abord Ferhat Abbas ?",
+            "type": "fill_words",
+            "prompt": "Ferhat Abbas revendique d'abord l'___ et l'égalité complète.",
             "options": [
-              "L'assimilation et l'égalité complète",
-              "L'indépendance immédiate",
-              "La création d'un État islamique",
-              "Le rattachement à l'Égypte"
+              "assimilation",
+              "indépendance",
+              "islamisation",
+              "arabisation"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Ferhat Abbas revendique d'abord l'assimilation et l'égalité complète ; il crée l'UDMA en 1946."
@@ -767,13 +757,13 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_histoire_t2_l03_algerie_independance_p03_q1",
-          "type": "mcq",
-          "prompt": "Qui dirige les Ouléma et quand leur association est-elle créée ?",
+          "type": "fill_words",
+          "prompt": "L'association des Ouléma, créée en 1931, est dirigée par le cheikh Abdelhamid Ben ___.",
           "options": [
-            "Cheikh Abdelhamid Ben Badis, en 1931",
-            "Messali Hadj, en 1927",
-            "Ferhat Abbas, en 1946",
-            "Belkacem Krim, en 1954"
+            "Badis",
+            "Bella",
+            "Boulaïd",
+            "M'Hidi"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Les Ouléma sont dirigés par Cheikh Abdelhamid Ben Badis ; l'Association des Ouléma est créée en 1931."
@@ -793,16 +783,14 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l03_algerie_independance_p03_q3",
-          "type": "mcq",
-          "prompt": "Quelles organisations Messali Hadj fonde-t-il ?",
+          "type": "true_false",
+          "prompt": "Messali Hadj fonde l'Étoile Nord-africaine en 1927, puis le PPA en 1939.",
           "options": [
-            "L'Étoile Nord-africaine en 1927, puis le PPA en 1939",
-            "L'Association des Ouléma en 1931",
-            "La Fédération des Élus Indigènes en 1927",
-            "L'UDMA en 1946"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Messali Hadj fonde l'Étoile Nord-africaine en 1927, puis le PPA en 1939."
+          "explanation": "Vrai : Messali Hadj incarne la tendance indépendantiste ; il crée ensuite le MTLD en 1946."
         },
         {
           "id": "terminale_hg_histoire_t2_l03_algerie_independance_p03_q4",
@@ -819,13 +807,13 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l03_algerie_independance_p03_q5",
-          "type": "mcq",
-          "prompt": "Que revendique d'abord Ferhat Abbas ?",
+          "type": "fill_words",
+          "prompt": "Ferhat Abbas revendique d'abord l'___ et l'égalité complète.",
           "options": [
-            "L'assimilation et l'égalité complète",
-            "L'indépendance immédiate",
-            "La création d'un État islamique",
-            "Le rattachement à l'Égypte"
+            "assimilation",
+            "indépendance",
+            "islamisation",
+            "arabisation"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Ferhat Abbas revendique d'abord l'assimilation et l'égalité complète ; il crée l'UDMA en 1946."
@@ -898,13 +886,13 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
           "paragraphText": "• Le 8 mai 1945, les manifestations algériennes de Sétif sont violemment réprimées.\n• Une centaine de Français sont tués.\n• Plus de 8 000 Algériens sont massacrés selon l'administration coloniale, 15 000 selon les nationalistes.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l03_algerie_independance_p04_q1",
-            "type": "mcq",
-            "prompt": "Quand les manifestations de Sétif ont-elles lieu ?",
+            "type": "fill_words",
+            "prompt": "Les manifestations de Sétif ont lieu le 8 mai ___.",
             "options": [
-              "Le 8 mai 1945",
-              "Le 1er novembre 1954",
-              "Le 13 mai 1958",
-              "Le 3 juillet 1962"
+              "1945",
+              "1954",
+              "1958",
+              "1962"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Les manifestations de Sétif ont lieu le 8 mai 1945."
@@ -961,16 +949,14 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
           "paragraphText": "• L'UDMA (Union Démocratique du Manifeste Algérien) et le MTLD (Mouvement pour le Triomphe des Libertés Démocratiques) sont créés en 1946.\n• L'UDMA est le parti de Ferhat Abbas, le MTLD celui de Messali Hadj.\n• Les deux partis marquent la radicalisation du nationalisme algérien après Sétif.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l03_algerie_independance_p04_q4",
-            "type": "mcq",
-            "prompt": "En quelle année l'UDMA et le MTLD sont-ils créés ?",
+            "type": "true_false",
+            "prompt": "L'UDMA et le MTLD sont créés en 1954.",
             "options": [
-              "1946",
-              "1943",
-              "1947",
-              "1954"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "L'UDMA et le MTLD sont créés en 1946, après les massacres de Sétif."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : ils sont créés en 1946 ; 1954 est l'année de la création du CRUA puis du FLN."
           }
         },
         {
@@ -1003,13 +989,13 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
           "paragraphText": "• Le FLN (Front de Libération Nationale) est le mouvement politique de la lutte pour l'indépendance.\n• L'ALN (Armée de Libération Nationale) est son bras armé.\n• Le FLN et l'ALN naissent du CRUA, créé en mars 1954.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l03_algerie_independance_p04_q6",
-            "type": "mcq",
-            "prompt": "Que signifient les sigles FLN et ALN ?",
+            "type": "fill_words",
+            "prompt": "En Algérie, le FLN est le Front de ___ Nationale.",
             "options": [
-              "Front de Libération Nationale et Armée de Libération Nationale",
-              "Front de Lutte Nationale et Armée de Libération Nationale",
-              "Front de Libération Nationale et Alliance de Libération Nationale",
-              "Fédération de Libération Nationale et Armée de Libération Nationale"
+              "Libération",
+              "Lutte",
+              "Défense",
+              "Résistance"
             ],
             "correctAnswerIndex": 0,
             "explanation": "FLN signifie Front de Libération Nationale et ALN Armée de Libération Nationale."
@@ -1051,13 +1037,13 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_histoire_t2_l03_algerie_independance_p04_q1",
-          "type": "mcq",
-          "prompt": "Quand les manifestations de Sétif ont-elles lieu ?",
+          "type": "fill_words",
+          "prompt": "Les manifestations de Sétif ont lieu le 8 mai ___.",
           "options": [
-            "Le 8 mai 1945",
-            "Le 1er novembre 1954",
-            "Le 13 mai 1958",
-            "Le 3 juillet 1962"
+            "1945",
+            "1954",
+            "1958",
+            "1962"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Les manifestations de Sétif ont lieu le 8 mai 1945."
@@ -1090,16 +1076,14 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l03_algerie_independance_p04_q4",
-          "type": "mcq",
-          "prompt": "En quelle année l'UDMA et le MTLD sont-ils créés ?",
+          "type": "true_false",
+          "prompt": "L'UDMA et le MTLD sont créés en 1954.",
           "options": [
-            "1946",
-            "1943",
-            "1947",
-            "1954"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "L'UDMA et le MTLD sont créés en 1946, après les massacres de Sétif."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : ils sont créés en 1946 ; 1954 est l'année de la création du CRUA puis du FLN."
         },
         {
           "id": "terminale_hg_histoire_t2_l03_algerie_independance_p04_q5",
@@ -1116,13 +1100,13 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l03_algerie_independance_p04_q6",
-          "type": "mcq",
-          "prompt": "Que signifient les sigles FLN et ALN ?",
+          "type": "fill_words",
+          "prompt": "En Algérie, le FLN est le Front de ___ Nationale.",
           "options": [
-            "Front de Libération Nationale et Armée de Libération Nationale",
-            "Front de Lutte Nationale et Armée de Libération Nationale",
-            "Front de Libération Nationale et Alliance de Libération Nationale",
-            "Fédération de Libération Nationale et Armée de Libération Nationale"
+            "Libération",
+            "Lutte",
+            "Défense",
+            "Résistance"
           ],
           "correctAnswerIndex": 0,
           "explanation": "FLN signifie Front de Libération Nationale et ALN Armée de Libération Nationale."
@@ -1202,13 +1186,13 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
           "paragraphText": "• Le conflit dure près de huit ans, de 1954 à 1962.\n• C'est une guerre de libération nationale menée par le FLN et l'ALN.\n• La guerre se termine par les accords d'Évian et l'indépendance de l'Algérie.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l03_algerie_independance_p05_q2",
-            "type": "mcq",
-            "prompt": "Combien de temps la guerre d'Algérie dure-t-elle ?",
+            "type": "fill_words",
+            "prompt": "La guerre d'Algérie dure près de ___ ans.",
             "options": [
-              "Près de huit ans",
-              "Près de deux ans",
-              "Près de quatre ans",
-              "Près de douze ans"
+              "huit",
+              "deux",
+              "quatre",
+              "douze"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le cours donne une durée de près de huit ans pour la guerre d'Algérie (1954-1962)."
@@ -1223,13 +1207,13 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
           "paragraphText": "• Les maquisards de l'ALN sont soutenus par les montagnes et les campagnes.\n• Le FLN s'approvisionne depuis le Maroc, la Tunisie et l'Égypte.\n• Ces soutiens extérieurs permettent au FLN de tenir face à l'armée française.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l03_algerie_independance_p05_q3",
-            "type": "mcq",
-            "prompt": "Depuis quels pays le FLN s'approvisionne-t-il ?",
+            "type": "fill_words",
+            "prompt": "Pendant la guerre d'Algérie, le FLN s'approvisionne depuis le Maroc, la Tunisie et l'___.",
             "options": [
-              "Le Maroc, la Tunisie et l'Égypte",
-              "Le Mali, le Sénégal et la Guinée",
-              "La Libye, le Soudan et l'Éthiopie",
-              "L'Italie, l'Espagne et le Portugal"
+              "Égypte",
+              "Italie",
+              "Espagne",
+              "Éthiopie"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le FLN s'approvisionne depuis le Maroc, la Tunisie et l'Égypte."
@@ -1265,16 +1249,14 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
           "paragraphText": "• Le 13 mai 1958, le Comité de Salut Public est créé à Alger.\n• Il appelle le général De Gaulle.\n• De Gaulle revient au pouvoir en France et prononce à Alger : « Algériens, je vous ai compris ! » le 4 juin 1958.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l03_algerie_independance_p05_q5",
-            "type": "mcq",
-            "prompt": "Que se passe-t-il le 13 mai 1958 à Alger ?",
+            "type": "true_false",
+            "prompt": "Le 13 mai 1958 à Alger, un Comité de Salut Public est créé et appelle le général De Gaulle.",
             "options": [
-              "Le Comité de Salut Public est créé et appelle le général De Gaulle",
-              "Les accords d'Évian sont signés",
-              "L'indépendance de l'Algérie est proclamée",
-              "Le FLN dépose les armes"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le 13 mai 1958, le Comité de Salut Public est créé à Alger et appelle le général De Gaulle."
+            "explanation": "Vrai : cette crise ramène De Gaulle au pouvoir en France."
           }
         },
         {
@@ -1347,26 +1329,26 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l03_algerie_independance_p05_q2",
-          "type": "mcq",
-          "prompt": "Combien de temps la guerre d'Algérie dure-t-elle ?",
+          "type": "fill_words",
+          "prompt": "La guerre d'Algérie dure près de ___ ans.",
           "options": [
-            "Près de huit ans",
-            "Près de deux ans",
-            "Près de quatre ans",
-            "Près de douze ans"
+            "huit",
+            "deux",
+            "quatre",
+            "douze"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le cours donne une durée de près de huit ans pour la guerre d'Algérie (1954-1962)."
         },
         {
           "id": "terminale_hg_histoire_t2_l03_algerie_independance_p05_q3",
-          "type": "mcq",
-          "prompt": "Depuis quels pays le FLN s'approvisionne-t-il ?",
+          "type": "fill_words",
+          "prompt": "Pendant la guerre d'Algérie, le FLN s'approvisionne depuis le Maroc, la Tunisie et l'___.",
           "options": [
-            "Le Maroc, la Tunisie et l'Égypte",
-            "Le Mali, le Sénégal et la Guinée",
-            "La Libye, le Soudan et l'Éthiopie",
-            "L'Italie, l'Espagne et le Portugal"
+            "Égypte",
+            "Italie",
+            "Espagne",
+            "Éthiopie"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le FLN s'approvisionne depuis le Maroc, la Tunisie et l'Égypte."
@@ -1386,16 +1368,14 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l03_algerie_independance_p05_q5",
-          "type": "mcq",
-          "prompt": "Que se passe-t-il le 13 mai 1958 à Alger ?",
+          "type": "true_false",
+          "prompt": "Le 13 mai 1958 à Alger, un Comité de Salut Public est créé et appelle le général De Gaulle.",
           "options": [
-            "Le Comité de Salut Public est créé et appelle le général De Gaulle",
-            "Les accords d'Évian sont signés",
-            "L'indépendance de l'Algérie est proclamée",
-            "Le FLN dépose les armes"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le 13 mai 1958, le Comité de Salut Public est créé à Alger et appelle le général De Gaulle."
+          "explanation": "Vrai : cette crise ramène De Gaulle au pouvoir en France."
         },
         {
           "id": "terminale_hg_histoire_t2_l03_algerie_independance_p05_q6",
@@ -1466,13 +1446,13 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
           "paragraphText": "• Le 4 juin 1958, à Alger, le général De Gaulle prononce : « Algériens, je vous ai compris ! ».\n• De Gaulle est revenu au pouvoir après l'appel du Comité de Salut Public du 13 mai 1958.\n• Ses intentions restent ambiguës : il ouvre ensuite la voie à l'autodétermination.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l03_algerie_independance_p06_q1",
-            "type": "mcq",
-            "prompt": "Quand et où De Gaulle prononce-t-il « Algériens, je vous ai compris ! » ?",
+            "type": "fill_words",
+            "prompt": "De Gaulle prononce « Algériens, je vous ai compris ! » le 4 juin 1958 à ___.",
             "options": [
-              "Le 4 juin 1958, à Alger",
-              "Le 13 mai 1958, à Paris",
-              "Le 18 mars 1962, à Évian",
-              "Le 3 juillet 1962, à Alger"
+              "Alger",
+              "Paris",
+              "Évian",
+              "Oran"
             ],
             "correctAnswerIndex": 0,
             "explanation": "De Gaulle prononce « Algériens, je vous ai compris ! » le 4 juin 1958, à Alger."
@@ -1508,16 +1488,14 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
           "paragraphText": "• La semaine des barricades, du 24 au 31 janvier 1960, s'oppose à l'autodétermination.\n• L'OAS (Organisation Armée Secrète) et le putsch d'avril 1961 s'opposent aussi à l'indépendance.\n• Ces oppositions n'empêchent pas les négociations d'aboutir.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l03_algerie_independance_p06_q3",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que l'OAS ?",
+            "type": "true_false",
+            "prompt": "L'OAS est une organisation favorable à l'indépendance de l'Algérie.",
             "options": [
-              "L'Organisation Armée Secrète, opposée à l'indépendance de l'Algérie",
-              "L'Organisation Africaine de Solidarité",
-              "L'Office Algérien de la Santé",
-              "L'Organisation des Armées Secrètes du FLN"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "L'OAS est l'Organisation Armée Secrète, qui s'oppose à l'indépendance de l'Algérie."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : l'OAS (Organisation Armée Secrète) est opposée à l'indépendance de l'Algérie."
           }
         },
         {
@@ -1529,13 +1507,13 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
           "paragraphText": "• Côté français : Louis Joxe, R. Rubon [sic] et J. de Broglie.\n• Côté algérien : Belkacem Krim, L. Ben Tobbal, S. Dahleb et M. Yazid.\n• Les accords d'Évian sont signés le 18 mars 1962.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l03_algerie_independance_p06_q4",
-            "type": "mcq",
-            "prompt": "Quand les accords d'Évian sont-ils signés ?",
+            "type": "fill_words",
+            "prompt": "Les accords d'Évian sont signés le 18 mars ___.",
             "options": [
-              "Le 18 mars 1962",
-              "Le 8 avril 1962",
-              "Le 1er juillet 1962",
-              "Le 3 juillet 1962"
+              "1962",
+              "1958",
+              "1954",
+              "1960"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Les accords d'Évian sont signés le 18 mars 1962."
@@ -1619,13 +1597,13 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_histoire_t2_l03_algerie_independance_p06_q1",
-          "type": "mcq",
-          "prompt": "Quand et où De Gaulle prononce-t-il « Algériens, je vous ai compris ! » ?",
+          "type": "fill_words",
+          "prompt": "De Gaulle prononce « Algériens, je vous ai compris ! » le 4 juin 1958 à ___.",
           "options": [
-            "Le 4 juin 1958, à Alger",
-            "Le 13 mai 1958, à Paris",
-            "Le 18 mars 1962, à Évian",
-            "Le 3 juillet 1962, à Alger"
+            "Alger",
+            "Paris",
+            "Évian",
+            "Oran"
           ],
           "correctAnswerIndex": 0,
           "explanation": "De Gaulle prononce « Algériens, je vous ai compris ! » le 4 juin 1958, à Alger."
@@ -1645,26 +1623,24 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l03_algerie_independance_p06_q3",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que l'OAS ?",
+          "type": "true_false",
+          "prompt": "L'OAS est une organisation favorable à l'indépendance de l'Algérie.",
           "options": [
-            "L'Organisation Armée Secrète, opposée à l'indépendance de l'Algérie",
-            "L'Organisation Africaine de Solidarité",
-            "L'Office Algérien de la Santé",
-            "L'Organisation des Armées Secrètes du FLN"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "L'OAS est l'Organisation Armée Secrète, qui s'oppose à l'indépendance de l'Algérie."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : l'OAS (Organisation Armée Secrète) est opposée à l'indépendance de l'Algérie."
         },
         {
           "id": "terminale_hg_histoire_t2_l03_algerie_independance_p06_q4",
-          "type": "mcq",
-          "prompt": "Quand les accords d'Évian sont-ils signés ?",
+          "type": "fill_words",
+          "prompt": "Les accords d'Évian sont signés le 18 mars ___.",
           "options": [
-            "Le 18 mars 1962",
-            "Le 8 avril 1962",
-            "Le 1er juillet 1962",
-            "Le 3 juillet 1962"
+            "1962",
+            "1958",
+            "1954",
+            "1960"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Les accords d'Évian sont signés le 18 mars 1962."
@@ -1751,13 +1727,12 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
           "paragraphText": "• La guerre d'Algérie a coûté environ un million de morts algériens.\n• Ce bilan montre le prix payé pour l'indépendance.\n• La guerre a duré près de huit ans, de 1954 à 1962.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l03_algerie_independance_p07_q1",
-            "type": "mcq",
-            "prompt": "Combien la guerre d'Algérie a-t-elle coûté de morts algériens, selon le cours ?",
+            "type": "fill_words",
+            "prompt": "Selon le cours, la guerre d'Algérie a coûté environ un ___ de morts algériens.",
             "options": [
-              "Environ un million",
-              "Environ 100 000",
-              "Environ 10 000",
-              "Environ 5 millions"
+              "million",
+              "millier",
+              "milliard"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le cours donne environ un million de morts algériens pour la guerre d'Algérie."
@@ -1772,13 +1747,13 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
           "paragraphText": "• Le Manifeste du peuple algérien du 10 février 1943 réclame la liberté et l'égalité absolue.\n• Il réclame aussi l'instruction gratuite et obligatoire.\n• L'instruction est donc une revendication ancienne du nationalisme algérien.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l03_algerie_independance_p07_q2",
-            "type": "mcq",
-            "prompt": "Que réclame le Manifeste de 1943 en matière d'instruction ?",
+            "type": "fill_words",
+            "prompt": "Le Manifeste de 1943 réclame l'instruction gratuite et ___.",
             "options": [
-              "L'instruction gratuite et obligatoire",
-              "L'instruction réservée aux Français",
-              "L'instruction en arabe seulement",
-              "L'instruction en français seulement"
+              "obligatoire",
+              "payante",
+              "facultative",
+              "réservée"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le Manifeste du peuple algérien de 1943 réclame l'instruction gratuite et obligatoire."
@@ -1856,16 +1831,14 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
           "paragraphText": "• La conclusion du cours est claire : ce sont les nationalistes algériens qui ont conquis l'indépendance.\n• L'indépendance n'a pas été octroyée par la France, elle a été conquise par la lutte.\n• Le premier président de l'Algérie indépendante est Ahmed Ben Bella.",
           "exercise": {
             "id": "terminale_hg_histoire_t2_l03_algerie_independance_p07_q6",
-            "type": "mcq",
-            "prompt": "De Sétif (1945) aux accords d'Évian (18 mars 1962) puis au 3 juillet 1962, l'Algérie a accédé à l'indépendance après une longue guerre. Quelle conclusion faut-il en tirer ?",
+            "type": "true_false",
+            "prompt": "De Sétif (1945) aux accords d'Évian (1962), ce sont les nationalistes algériens qui ont conquis l'indépendance, après une longue guerre.",
             "options": [
-              "Ce sont les nationalistes algériens qui ont conquis l'indépendance",
-              "L'indépendance a été octroyée par la France",
-              "L'indépendance a été décidée par l'ONU seule",
-              "L'indépendance a été accordée sans lutte"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La conclusion du cours est que ce sont les nationalistes algériens qui ont conquis l'indépendance."
+            "explanation": "Vrai : l'indépendance n'a pas été octroyée ; elle a été conquise par la lutte du peuple algérien."
           }
         },
         {
@@ -1904,26 +1877,25 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_histoire_t2_l03_algerie_independance_p07_q1",
-          "type": "mcq",
-          "prompt": "Combien la guerre d'Algérie a-t-elle coûté de morts algériens, selon le cours ?",
+          "type": "fill_words",
+          "prompt": "Selon le cours, la guerre d'Algérie a coûté environ un ___ de morts algériens.",
           "options": [
-            "Environ un million",
-            "Environ 100 000",
-            "Environ 10 000",
-            "Environ 5 millions"
+            "million",
+            "millier",
+            "milliard"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le cours donne environ un million de morts algériens pour la guerre d'Algérie."
         },
         {
           "id": "terminale_hg_histoire_t2_l03_algerie_independance_p07_q2",
-          "type": "mcq",
-          "prompt": "Que réclame le Manifeste de 1943 en matière d'instruction ?",
+          "type": "fill_words",
+          "prompt": "Le Manifeste de 1943 réclame l'instruction gratuite et ___.",
           "options": [
-            "L'instruction gratuite et obligatoire",
-            "L'instruction réservée aux Français",
-            "L'instruction en arabe seulement",
-            "L'instruction en français seulement"
+            "obligatoire",
+            "payante",
+            "facultative",
+            "réservée"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le Manifeste du peuple algérien de 1943 réclame l'instruction gratuite et obligatoire."
@@ -1969,16 +1941,14 @@ export const HIST_TLE_T2_L03_ALGERIE_INDEPENDANCE: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_histoire_t2_l03_algerie_independance_p07_q6",
-          "type": "mcq",
-          "prompt": "De Sétif (1945) aux accords d'Évian (18 mars 1962) puis au 3 juillet 1962, l'Algérie a accédé à l'indépendance après une longue guerre. Quelle conclusion faut-il en tirer ?",
+          "type": "true_false",
+          "prompt": "De Sétif (1945) aux accords d'Évian (1962), ce sont les nationalistes algériens qui ont conquis l'indépendance, après une longue guerre.",
           "options": [
-            "Ce sont les nationalistes algériens qui ont conquis l'indépendance",
-            "L'indépendance a été octroyée par la France",
-            "L'indépendance a été décidée par l'ONU seule",
-            "L'indépendance a été accordée sans lutte"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La conclusion du cours est que ce sont les nationalistes algériens qui ont conquis l'indépendance."
+          "explanation": "Vrai : l'indépendance n'a pas été octroyée ; elle a été conquise par la lutte du peuple algérien."
         },
         {
           "id": "terminale_hg_histoire_t2_l03_algerie_independance_p07_relier",

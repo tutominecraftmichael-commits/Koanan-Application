@@ -47,15 +47,14 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "paragraphText": "• Information : partie du libellé qui donne l'orientation de l'étude du texte.\nDans le libellé du « Palais hanté », l'information est « la gloire ambiante du palais et les déboires qu'il subit ».",
           "exercise": {
             "id": "terminale_a1_francais_ee_l02_commentaire_compose_p01_q1",
-            "type": "mcq",
-            "prompt": "Dans un libellé de commentaire composé, l'information contient :",
+            "type": "fill_words",
+            "prompt": "Dans un libellé de commentaire composé, l'___ donne l'orientation de l'étude, d'où l'on tire les centres d'intérêt.",
             "options": [
-              "L'exercice à réaliser",
-              "L'orientation de l'étude, d'où l'on tire les centres d'intérêt",
-              "Le nom de l'auteur du texte",
-              "La conclusion du commentaire"
+              "information",
+              "introduction",
+              "ouverture"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Les centres d'intérêt sont à chercher dans l'information : elle donne l'orientation de l'étude."
           }
         },
@@ -110,15 +109,14 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "paragraphText": "Méthode : une fois identifié, chaque centre d'intérêt doit être expliqué.\nLa gloire ambiante du palais : le rayonnement qui se dégageait du palais, son rayonnement passé. Les déboires du palais : les difficultés, la décadence, le déclin du palais.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l02_commentaire_compose_p01_q4",
-            "type": "mcq",
-            "prompt": "Expliquer le centre « les déboires du palais », c'est le définir comme :",
+            "type": "fill_words",
+            "prompt": "Expliquer le centre « les déboires du palais », c'est le définir comme les difficultés, la ___ du palais.",
             "options": [
-              "Le rayonnement passé du palais",
-              "La beauté éclatante du palais",
-              "Les difficultés, la décadence, le déclin du palais",
-              "La qualité de ses habitants"
+              "décadence",
+              "beauté",
+              "richesse"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Déboires signifie ici difficultés, décadence et déclin : c'est l'explication donnée dans l'analyse du libellé."
           }
         },
@@ -152,16 +150,14 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "paragraphText": "Exemple d'application : pour « Ma Bohème » d'Arthur Rimbaud, le libellé demande de montrer d'une part la misère du poète et, d'autre part, les étonnants pouvoirs de la poésie.\nLes centres identifiés sont donc : centre 1, la misère du poète ; centre 2, les étonnants pouvoirs de la poésie.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l02_commentaire_compose_p01_q6",
-            "type": "mcq",
-            "prompt": "Pour « Ma Bohème » d'Arthur Rimbaud, le libellé demande de montrer d'une part la misère du poète et, d'autre part, les étonnants pouvoirs de la poésie. Le premier centre d'intérêt est :",
+            "type": "true_false",
+            "prompt": "Pour « Ma Bohème » de Rimbaud, le libellé demande de montrer d'une part la misère du poète et, d'autre part, les pouvoirs de la poésie : le premier centre d'intérêt est la misère du poète.",
             "options": [
-              "Les étonnants pouvoirs de la poésie",
-              "La misère du poète",
-              "La guerre franco-prussienne",
-              "La vie de Rimbaud à Paris"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le libellé donne l'ordre : centre 1, la misère du poète ; centre 2, les étonnants pouvoirs de la poésie."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : les centres d'intérêt se prennent dans l'information du libellé, dans l'ordre où elle les donne."
           }
         },
         {
@@ -200,15 +196,14 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_francais_ee_l02_commentaire_compose_p01_q1",
-          "type": "mcq",
-          "prompt": "Dans un libellé de commentaire composé, l'information contient :",
+          "type": "fill_words",
+          "prompt": "Dans un libellé de commentaire composé, l'___ donne l'orientation de l'étude, d'où l'on tire les centres d'intérêt.",
           "options": [
-            "L'exercice à réaliser",
-            "L'orientation de l'étude, d'où l'on tire les centres d'intérêt",
-            "Le nom de l'auteur du texte",
-            "La conclusion du commentaire"
+            "information",
+            "introduction",
+            "ouverture"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Les centres d'intérêt sont à chercher dans l'information : elle donne l'orientation de l'étude."
         },
         {
@@ -239,15 +234,14 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_ee_l02_commentaire_compose_p01_q4",
-          "type": "mcq",
-          "prompt": "Expliquer le centre « les déboires du palais », c'est le définir comme :",
+          "type": "fill_words",
+          "prompt": "Expliquer le centre « les déboires du palais », c'est le définir comme les difficultés, la ___ du palais.",
           "options": [
-            "Le rayonnement passé du palais",
-            "La beauté éclatante du palais",
-            "Les difficultés, la décadence, le déclin du palais",
-            "La qualité de ses habitants"
+            "décadence",
+            "beauté",
+            "richesse"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Déboires signifie ici difficultés, décadence et déclin : c'est l'explication donnée dans l'analyse du libellé."
         },
         {
@@ -265,16 +259,14 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_ee_l02_commentaire_compose_p01_q6",
-          "type": "mcq",
-          "prompt": "Pour « Ma Bohème » d'Arthur Rimbaud, le libellé demande de montrer d'une part la misère du poète et, d'autre part, les étonnants pouvoirs de la poésie. Le premier centre d'intérêt est :",
+          "type": "true_false",
+          "prompt": "Pour « Ma Bohème » de Rimbaud, le libellé demande de montrer d'une part la misère du poète et, d'autre part, les pouvoirs de la poésie : le premier centre d'intérêt est la misère du poète.",
           "options": [
-            "Les étonnants pouvoirs de la poésie",
-            "La misère du poète",
-            "La guerre franco-prussienne",
-            "La vie de Rimbaud à Paris"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le libellé donne l'ordre : centre 1, la misère du poète ; centre 2, les étonnants pouvoirs de la poésie."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : les centres d'intérêt se prennent dans l'information du libellé, dans l'ordre où elle les donne."
         },
         {
           "id": "terminale_a1_francais_ee_l02_commentaire_compose_p01_relier",
@@ -353,15 +345,14 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "paragraphText": "Méthode : organiser chaque centre en trois colonnes.\n• Indices textuels : les mots et passages relevés dans le texte\n• Procédés d'écriture : le fait de langue ou la figure qui porte l'indice\n• Interprétations : l'effet de sens dégagé",
           "exercise": {
             "id": "terminale_a1_francais_ee_l02_commentaire_compose_p02_q2",
-            "type": "mcq",
-            "prompt": "Dans l'organisation d'un centre d'intérêt, la deuxième colonne du tableau porte sur :",
+            "type": "fill_words",
+            "prompt": "Dans le tableau d'organisation d'un centre d'intérêt, la deuxième colonne porte sur les ___ d'écriture.",
             "options": [
-              "Les indices textuels",
-              "Les thèmes directeurs",
-              "Les procédés d'écriture",
-              "Les interprétations"
+              "procédés",
+              "thèmes",
+              "titres"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "L'ordre des colonnes du tableau d'analyse est : indices textuels, procédés d'écriture, interprétations."
           }
         },
@@ -395,15 +386,14 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "paragraphText": "Exemple d'organisation : les indices « gloire », « rayonnant », « dorées », « lumineuses » et « s'empourprait » forment le champ lexical du flamboiement.\nInterprétation : la beauté éclatante du palais ; le palais brille, étincelle et frappe la vue.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l02_commentaire_compose_p02_q4",
-            "type": "mcq",
-            "prompt": "Dans le poème « Le palais hanté », les mots « gloire », « rayonnant », « dorées », « lumineuses » et « s'empourprait » montrent la beauté éclatante du palais. De quel champ lexical relèvent « rayonnant », « dorées » et « lumineuses » ?",
+            "type": "fill_words",
+            "prompt": "Dans « Le palais hanté », les mots « rayonnant », « dorées » et « lumineuses » relèvent du champ lexical du ___.",
             "options": [
-              "Champ lexical de la mort",
-              "Champ lexical de la réminiscence",
-              "Vocabulaire péjoratif",
-              "Champ lexical du flamboiement"
+              "flamboiement",
+              "deuil",
+              "silence"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Ces indices lumineux forment le champ lexical du flamboiement et fondent l'interprétation : un palais qui brille et frappe la vue."
           }
         },
@@ -416,16 +406,14 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "paragraphText": "Piège : relever des citations et s'arrêter là.\nUn indice ne vaut que par le procédé qui le porte et par l'interprétation qu'il autorise ; sans ces deux étapes, le centre d'intérêt n'est pas construit.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l02_commentaire_compose_p02_q5",
-            "type": "mcq",
-            "prompt": "Quelle démarche est insuffisante pour organiser un centre d'intérêt ?",
+            "type": "true_false",
+            "prompt": "Pour organiser un centre d'intérêt, il suffit de lister des citations, sans procédé ni interprétation.",
             "options": [
-              "Associer chaque indice à un procédé",
-              "Regrouper les indices en thèmes directeurs",
-              "Lister des citations sans procédé ni interprétation",
-              "Dégager l'effet de sens des indices"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La liste de citations brute ne construit rien : il faut le procédé et l'interprétation pour chaque indice."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : chaque indice est associé à un procédé puis interprété, et les indices sont regroupés en thèmes directeurs."
           }
         },
         {
@@ -498,15 +486,14 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_ee_l02_commentaire_compose_p02_q2",
-          "type": "mcq",
-          "prompt": "Dans l'organisation d'un centre d'intérêt, la deuxième colonne du tableau porte sur :",
+          "type": "fill_words",
+          "prompt": "Dans le tableau d'organisation d'un centre d'intérêt, la deuxième colonne porte sur les ___ d'écriture.",
           "options": [
-            "Les indices textuels",
-            "Les thèmes directeurs",
-            "Les procédés d'écriture",
-            "Les interprétations"
+            "procédés",
+            "thèmes",
+            "titres"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "L'ordre des colonnes du tableau d'analyse est : indices textuels, procédés d'écriture, interprétations."
         },
         {
@@ -524,29 +511,26 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_ee_l02_commentaire_compose_p02_q4",
-          "type": "mcq",
-          "prompt": "Dans le poème « Le palais hanté », les mots « gloire », « rayonnant », « dorées », « lumineuses » et « s'empourprait » montrent la beauté éclatante du palais. De quel champ lexical relèvent « rayonnant », « dorées » et « lumineuses » ?",
+          "type": "fill_words",
+          "prompt": "Dans « Le palais hanté », les mots « rayonnant », « dorées » et « lumineuses » relèvent du champ lexical du ___.",
           "options": [
-            "Champ lexical de la mort",
-            "Champ lexical de la réminiscence",
-            "Vocabulaire péjoratif",
-            "Champ lexical du flamboiement"
+            "flamboiement",
+            "deuil",
+            "silence"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Ces indices lumineux forment le champ lexical du flamboiement et fondent l'interprétation : un palais qui brille et frappe la vue."
         },
         {
           "id": "terminale_a1_francais_ee_l02_commentaire_compose_p02_q5",
-          "type": "mcq",
-          "prompt": "Quelle démarche est insuffisante pour organiser un centre d'intérêt ?",
+          "type": "true_false",
+          "prompt": "Pour organiser un centre d'intérêt, il suffit de lister des citations, sans procédé ni interprétation.",
           "options": [
-            "Associer chaque indice à un procédé",
-            "Regrouper les indices en thèmes directeurs",
-            "Lister des citations sans procédé ni interprétation",
-            "Dégager l'effet de sens des indices"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La liste de citations brute ne construit rien : il faut le procédé et l'interprétation pour chaque indice."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : chaque indice est associé à un procédé puis interprété, et les indices sont regroupés en thèmes directeurs."
         },
         {
           "id": "terminale_a1_francais_ee_l02_commentaire_compose_p02_q6",
@@ -637,15 +621,14 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "paragraphText": "Méthode : chaque développement de la rédaction reprend le tableau du centre.\nOn cite l'indice entre guillemets, on nomme le procédé, puis on donne l'interprétation, en liant les phrases entre elles.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l02_commentaire_compose_p03_q2",
-            "type": "mcq",
-            "prompt": "Dans la rédaction d'un centre, un indice cité doit être accompagné :",
+            "type": "fill_words",
+            "prompt": "Dans la rédaction d'un centre, un indice cité est accompagné du ___ qui le porte et de son interprétation.",
             "options": [
-              "Uniquement de sa référence de vers",
-              "D'une remarque biographique",
-              "Du procédé qui le porte et de son interprétation",
-              "D'une nouvelle citation sans commentaire"
+              "procédé",
+              "titre",
+              "vers suivant"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Indice, procédé, interprétation : la rédaction conserve les trois temps de l'organisation du centre."
           }
         },
@@ -679,15 +662,14 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "paragraphText": "Exemple de rédaction : le palais se caractérise aussi par son aura.\nLe poète mobilise le vocabulaire relatif aux sens — l'odorat (« un parfum ailé »), l'ouïe (« un luth bien accordé »), la vue (« un rayonnant palais »), le toucher (« douce brise ») — et la personnification « dressait son front » : le palais est admiré et fréquenté par des hommes et par des êtres célestes.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l02_commentaire_compose_p03_q4",
-            "type": "mcq",
-            "prompt": "La personnification relevée dans la rédaction du centre 1 est :",
+            "type": "fill_words",
+            "prompt": "Dans « Le palais hanté », l'expression « dressait son front », dite du palais, est une ___.",
             "options": [
-              "« Une hideuse multitude »",
-              "« Les fenêtres rougeâtres »",
-              "« Une musique discordante »",
-              "« Dressait son front »"
+              "personnification",
+              "comparaison",
+              "litote"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "« Dressait son front » attribue au palais un geste humain : c'est la personnification citée pour le palais plein d'aura. Les autres indices relèvent du centre 2."
           }
         },
@@ -721,16 +703,14 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "paragraphText": "Piège : livrer le tableau indices, procédés, interprétations tel quel, ou aligner les citations sans phrases de liaison.\nLa rédaction est un texte suivi et argumenté : chaque aspect est annoncé, développé et relié aux autres.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l02_commentaire_compose_p03_q6",
-            "type": "mcq",
-            "prompt": "Quel défaut la rédaction d'un centre doit-elle éviter ?",
+            "type": "true_false",
+            "prompt": "La rédaction d'un centre d'intérêt doit éviter d'aligner des citations sans rédaction ni liaison entre elles.",
             "options": [
-              "Annoncer les aspects du centre",
-              "Nommer les procédés des indices cités",
-              "Conclure le centre par un bilan",
-              "Aligner des citations sans rédaction ni liaison entre elles"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Sans phrases construites ni liaisons, il n'y a pas de rédaction : le tableau est un outil de préparation, pas le devoir."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : les citations s'insèrent dans des phrases rédigées qui les analysent et les relient."
           }
         },
         {
@@ -782,15 +762,14 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_ee_l02_commentaire_compose_p03_q2",
-          "type": "mcq",
-          "prompt": "Dans la rédaction d'un centre, un indice cité doit être accompagné :",
+          "type": "fill_words",
+          "prompt": "Dans la rédaction d'un centre, un indice cité est accompagné du ___ qui le porte et de son interprétation.",
           "options": [
-            "Uniquement de sa référence de vers",
-            "D'une remarque biographique",
-            "Du procédé qui le porte et de son interprétation",
-            "D'une nouvelle citation sans commentaire"
+            "procédé",
+            "titre",
+            "vers suivant"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Indice, procédé, interprétation : la rédaction conserve les trois temps de l'organisation du centre."
         },
         {
@@ -808,15 +787,14 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_ee_l02_commentaire_compose_p03_q4",
-          "type": "mcq",
-          "prompt": "La personnification relevée dans la rédaction du centre 1 est :",
+          "type": "fill_words",
+          "prompt": "Dans « Le palais hanté », l'expression « dressait son front », dite du palais, est une ___.",
           "options": [
-            "« Une hideuse multitude »",
-            "« Les fenêtres rougeâtres »",
-            "« Une musique discordante »",
-            "« Dressait son front »"
+            "personnification",
+            "comparaison",
+            "litote"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "« Dressait son front » attribue au palais un geste humain : c'est la personnification citée pour le palais plein d'aura. Les autres indices relèvent du centre 2."
         },
         {
@@ -834,16 +812,14 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_ee_l02_commentaire_compose_p03_q6",
-          "type": "mcq",
-          "prompt": "Quel défaut la rédaction d'un centre doit-elle éviter ?",
+          "type": "true_false",
+          "prompt": "La rédaction d'un centre d'intérêt doit éviter d'aligner des citations sans rédaction ni liaison entre elles.",
           "options": [
-            "Annoncer les aspects du centre",
-            "Nommer les procédés des indices cités",
-            "Conclure le centre par un bilan",
-            "Aligner des citations sans rédaction ni liaison entre elles"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Sans phrases construites ni liaisons, il n'y a pas de rédaction : le tableau est un outil de préparation, pas le devoir."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : les citations s'insèrent dans des phrases rédigées qui les analysent et les relient."
         },
         {
           "id": "terminale_a1_francais_ee_l02_commentaire_compose_p03_relier",
@@ -901,15 +877,14 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "paragraphText": "Méthode : l'introduction commence par une généralité en rapport avec le texte.\nPour « Le palais hanté », la leçon ouvre sur le fantastique, courant littéraire caractérisé par l'intervention du merveilleux et du surnaturel.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l02_commentaire_compose_p04_q1",
-            "type": "mcq",
-            "prompt": "L'introduction du « Palais hanté » s'ouvre sur une généralité portant sur :",
+            "type": "fill_words",
+            "prompt": "L'introduction du commentaire du « Palais hanté » s'ouvre sur une généralité sur le ___, courant marqué par le merveilleux et le surnaturel.",
             "options": [
-              "La misère en France en 1870",
-              "Le fantastique, courant marqué par le merveilleux et le surnaturel",
-              "La vie d'Edgar Allan Poe aux États-Unis",
-              "Les pouvoirs de la poésie"
+              "fantastique",
+              "réalisme",
+              "classicisme"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La généralité de l'exemple porte sur le fantastique, courant qui a inspiré plusieurs écrivains dont Poe."
           }
         },
@@ -964,15 +939,14 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "paragraphText": "• Conclusion du commentaire : dernier texte du devoir, en trois temps.\n• Le bilan des centres étudiés\n• La portée du texte : ce qu'il exprime et sa richesse\n• L'ouverture : un rapprochement avec un autre texte",
           "exercise": {
             "id": "terminale_a1_francais_ee_l02_commentaire_compose_p04_q4",
-            "type": "mcq",
-            "prompt": "Le premier temps de la conclusion du commentaire est :",
+            "type": "fill_words",
+            "prompt": "Le premier temps de la conclusion d'un commentaire composé est le ___ des centres étudiés.",
             "options": [
-              "L'annonce des centres d'intérêt",
-              "Une généralité sur un courant littéraire",
-              "Le bilan des centres étudiés",
-              "La présentation du texte"
+              "bilan",
+              "titre",
+              "choix"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La conclusion commence par le bilan : pour Poe, la notoriété du palais, ternie par les êtres maléfiques."
           }
         },
@@ -1006,16 +980,14 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "paragraphText": "Piège : présenter le texte et s'arrêter avant l'annonce, ou annoncer un plan différent des centres du libellé.\nSans annonce fidèle aux centres, le lecteur ne sait pas quelle étude va suivre et le développement paraît sans cap.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l02_commentaire_compose_p04_q6",
-            "type": "mcq",
-            "prompt": "Quelle introduction est fautive ?",
+            "type": "true_false",
+            "prompt": "Une introduction de commentaire composé qui oublie d'annoncer les centres d'intérêt à la fin est correcte.",
             "options": [
-              "Celle qui annonce les centres dans l'ordre du libellé",
-              "Celle qui présente le titre et l'œuvre d'origine du texte",
-              "Celle qui oublie d'annoncer les centres d'intérêt à la fin",
-              "Celle qui s'ouvre par une généralité liée au texte"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L'annonce des centres clôt obligatoirement l'introduction : l'omettre laisse le commentaire sans plan annoncé."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : l'introduction se termine par l'annonce des centres d'intérêt, dans l'ordre du libellé."
           }
         },
         {
@@ -1054,15 +1026,14 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_francais_ee_l02_commentaire_compose_p04_q1",
-          "type": "mcq",
-          "prompt": "L'introduction du « Palais hanté » s'ouvre sur une généralité portant sur :",
+          "type": "fill_words",
+          "prompt": "L'introduction du commentaire du « Palais hanté » s'ouvre sur une généralité sur le ___, courant marqué par le merveilleux et le surnaturel.",
           "options": [
-            "La misère en France en 1870",
-            "Le fantastique, courant marqué par le merveilleux et le surnaturel",
-            "La vie d'Edgar Allan Poe aux États-Unis",
-            "Les pouvoirs de la poésie"
+            "fantastique",
+            "réalisme",
+            "classicisme"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La généralité de l'exemple porte sur le fantastique, courant qui a inspiré plusieurs écrivains dont Poe."
         },
         {
@@ -1093,15 +1064,14 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_ee_l02_commentaire_compose_p04_q4",
-          "type": "mcq",
-          "prompt": "Le premier temps de la conclusion du commentaire est :",
+          "type": "fill_words",
+          "prompt": "Le premier temps de la conclusion d'un commentaire composé est le ___ des centres étudiés.",
           "options": [
-            "L'annonce des centres d'intérêt",
-            "Une généralité sur un courant littéraire",
-            "Le bilan des centres étudiés",
-            "La présentation du texte"
+            "bilan",
+            "titre",
+            "choix"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La conclusion commence par le bilan : pour Poe, la notoriété du palais, ternie par les êtres maléfiques."
         },
         {
@@ -1119,16 +1089,14 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_ee_l02_commentaire_compose_p04_q6",
-          "type": "mcq",
-          "prompt": "Quelle introduction est fautive ?",
+          "type": "true_false",
+          "prompt": "Une introduction de commentaire composé qui oublie d'annoncer les centres d'intérêt à la fin est correcte.",
           "options": [
-            "Celle qui annonce les centres dans l'ordre du libellé",
-            "Celle qui présente le titre et l'œuvre d'origine du texte",
-            "Celle qui oublie d'annoncer les centres d'intérêt à la fin",
-            "Celle qui s'ouvre par une généralité liée au texte"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L'annonce des centres clôt obligatoirement l'introduction : l'omettre laisse le commentaire sans plan annoncé."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : l'introduction se termine par l'annonce des centres d'intérêt, dans l'ordre du libellé."
         },
         {
           "id": "terminale_a1_francais_ee_l02_commentaire_compose_p04_relier",
@@ -1187,15 +1155,14 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "paragraphText": "• Commentaire composé complet : introduction, développement en centres d'intérêt, conclusion.\nL'introduction annonce les centres ; le développement les traite par indices, procédés et interprétations ; la conclusion fait le bilan, juge et ouvre.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l02_commentaire_compose_p05_q1",
-            "type": "mcq",
-            "prompt": "Un commentaire composé complet enchaîne, dans l'ordre :",
+            "type": "fill_words",
+            "prompt": "Un commentaire composé complet enchaîne l'introduction, les centres d'___, puis la conclusion.",
             "options": [
-              "Conclusion, centres, introduction",
-              "Introduction, centres d'intérêt, conclusion",
-              "Étude linéaire vers par vers, sans centres",
-              "Résumé du texte, puis opinion libre"
+              "intérêt",
+              "analyse",
+              "étude"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Un commentaire complet suit toujours cet ordre : introduction, centres d'intérêt, conclusion."
           }
         },
@@ -1229,15 +1196,14 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "paragraphText": "Exemple d'analyse du centre 1 : le poète est au centre de son propre discours.\nIndices : pronoms personnels et adjectifs possessifs (« je », « moi », « mon », « ma »), groupes nominaux du champ lexical des sentiments (« mon âme », « les angoisses », « se plaindre et soupirer ») : une conscience tournée sur elle-même.",
           "exercise": {
             "id": "terminale_a1_francais_ee_l02_commentaire_compose_p05_q3",
-            "type": "mcq",
-            "prompt": "Dans le centre 1 du poème de Lamartine, la fréquence de « je », « mon » et « ma » montre :",
+            "type": "fill_words",
+            "prompt": "Dans le poème de Lamartine, la fréquence de « je », « mon » et « ma » montre une conscience tournée sur ___.",
             "options": [
-              "L'ouverture du poète à la foule",
-              "Une conscience tournée sur elle-même, au centre de son discours",
-              "La vocation sociale du poète",
-              "La rupture avec le passé"
+              "elle-même",
+              "la foule",
+              "le monde"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Ces marques de la première personne fondent l'interprétation du plan : le poète parle de sa propre vie, replié sur ses sentiments."
           }
         },
@@ -1292,16 +1258,14 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
           "paragraphText": "Piège majeur : dissocier le fond de la forme, ou faire une étude linéaire du texte.\nLe correcteur sanctionne ces copies : le commentaire composé étudie des centres d'intérêt, en liant toujours le sens (le fond) et les procédés (la forme).",
           "exercise": {
             "id": "terminale_a1_francais_ee_l02_commentaire_compose_p05_q6",
-            "type": "mcq",
-            "prompt": "Quelle pratique le correcteur sanctionne-t-il dans un commentaire composé ?",
+            "type": "true_false",
+            "prompt": "Le correcteur sanctionne un commentaire composé qui sépare le fond de la forme ou qui étudie le texte vers par vers.",
             "options": [
-              "Identifier la nature du texte dans l'introduction",
-              "Dissocier le fond de la forme ou faire une étude linéaire du texte",
-              "Valoriser les indices par leurs procédés",
-              "Rapprocher le texte d'un autre auteur en ouverture"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Toute copie qui dissocie le fond de la forme ou fait une étude linéaire est sanctionnée : le commentaire composé lie toujours le sens et les procédés."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le commentaire composé est organisé en centres d'intérêt, où fond et forme sont étudiés ensemble."
           }
         },
         {
@@ -1340,15 +1304,14 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_francais_ee_l02_commentaire_compose_p05_q1",
-          "type": "mcq",
-          "prompt": "Un commentaire composé complet enchaîne, dans l'ordre :",
+          "type": "fill_words",
+          "prompt": "Un commentaire composé complet enchaîne l'introduction, les centres d'___, puis la conclusion.",
           "options": [
-            "Conclusion, centres, introduction",
-            "Introduction, centres d'intérêt, conclusion",
-            "Étude linéaire vers par vers, sans centres",
-            "Résumé du texte, puis opinion libre"
+            "intérêt",
+            "analyse",
+            "étude"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Un commentaire complet suit toujours cet ordre : introduction, centres d'intérêt, conclusion."
         },
         {
@@ -1366,15 +1329,14 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_ee_l02_commentaire_compose_p05_q3",
-          "type": "mcq",
-          "prompt": "Dans le centre 1 du poème de Lamartine, la fréquence de « je », « mon » et « ma » montre :",
+          "type": "fill_words",
+          "prompt": "Dans le poème de Lamartine, la fréquence de « je », « mon » et « ma » montre une conscience tournée sur ___.",
           "options": [
-            "L'ouverture du poète à la foule",
-            "Une conscience tournée sur elle-même, au centre de son discours",
-            "La vocation sociale du poète",
-            "La rupture avec le passé"
+            "elle-même",
+            "la foule",
+            "le monde"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Ces marques de la première personne fondent l'interprétation du plan : le poète parle de sa propre vie, replié sur ses sentiments."
         },
         {
@@ -1405,16 +1367,14 @@ export const FR_TLE_EE_L02_COMMENTAIRE_COMPOSE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_ee_l02_commentaire_compose_p05_q6",
-          "type": "mcq",
-          "prompt": "Quelle pratique le correcteur sanctionne-t-il dans un commentaire composé ?",
+          "type": "true_false",
+          "prompt": "Le correcteur sanctionne un commentaire composé qui sépare le fond de la forme ou qui étudie le texte vers par vers.",
           "options": [
-            "Identifier la nature du texte dans l'introduction",
-            "Dissocier le fond de la forme ou faire une étude linéaire du texte",
-            "Valoriser les indices par leurs procédés",
-            "Rapprocher le texte d'un autre auteur en ouverture"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Toute copie qui dissocie le fond de la forme ou fait une étude linéaire est sanctionnée : le commentaire composé lie toujours le sens et les procédés."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le commentaire composé est organisé en centres d'intérêt, où fond et forme sont étudiés ensemble."
         },
         {
           "id": "terminale_a1_francais_ee_l02_commentaire_compose_p05_relier",

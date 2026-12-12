@@ -54,16 +54,15 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
           "paragraphText": "• Énergie potentielle de pesanteur : énergie qu’un solide possède du fait de sa position par rapport à la Terre.\nUn camion chargé qui dévale une côte convertit cette énergie en vitesse.",
           "exercise": {
             "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p01_q1",
-            "type": "mcq",
-            "prompt": "L’énergie potentielle de pesanteur d’un solide est l’énergie qu’il possède :",
+            "type": "fill_words",
+            "prompt": "L’énergie potentielle de pesanteur est l’énergie qu’un solide possède du fait de sa ___ par rapport à la Terre.",
             "options": [
-              "Du fait de sa vitesse",
-              "Du fait de sa position par rapport à la Terre",
-              "Du fait de son allongement",
-              "Du fait de sa charge électrique"
+              "position",
+              "vitesse",
+              "charge"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Par définition, l’énergie potentielle de pesanteur est liée à la position du solide par rapport à la Terre (son altitude), alors que l’énergie cinétique est liée à la vitesse."
+            "correctAnswerIndex": 0,
+            "explanation": "L’énergie liée à la vitesse est l’énergie cinétique."
           }
         },
         {
@@ -138,16 +137,15 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
           "paragraphText": "Exemple : un objet de masse 500 g est lancé vers le haut et atteint un point M d’altitude 20 m (g = 10 N/kg).\nPar rapport au sol, $E_p = m g z = 0{,}5 \\times 10 \\times 20$ = 100 J.",
           "exercise": {
             "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p01_q5",
-            "type": "mcq",
-            "prompt": "L’énergie potentielle de pesanteur de l’objet de 500 g à 20 m d’altitude, par rapport au sol (g = 10 N/kg), vaut :",
+            "type": "fill_words",
+            "prompt": "Un objet de 500 g situé à 20 m d’altitude (g = 10 N/kg, référence au sol) a une énergie potentielle de ___ J.",
             "options": [
-              "10 J",
-              "50 J",
-              "200 J",
-              "100 J"
+              "100",
+              "10",
+              "200"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "$E_p = m g z = 0{,}5 \\times 10 \\times 20 = 100$ J, avec m convertie en kilogrammes."
+            "correctAnswerIndex": 0,
+            "explanation": "Ep = m g z = 0,5 × 10 × 20 = 100 J."
           }
         },
         {
@@ -159,16 +157,14 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
           "paragraphText": "L’affirmation « plus un solide de masse m s’éloigne de la Terre, plus son énergie potentielle est grande » est vraie.\nC’est la conséquence directe du terme $m g z$ : à masse constante, $E_p$ augmente avec l’altitude.",
           "exercise": {
             "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p01_q6",
-            "type": "mcq",
-            "prompt": "Pour un solide de masse donnée, quand son altitude augmente, son énergie potentielle de pesanteur :",
+            "type": "true_false",
+            "prompt": "Pour un solide de masse donnée, quand son altitude augmente, son énergie potentielle de pesanteur augmente.",
             "options": [
-              "Augmente",
-              "Diminue",
-              "Reste constante",
-              "Devient nulle"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Dans $E_p = m g z + C$, m, g et C sont fixes : $E_p$ croît quand z augmente."
+            "explanation": "Vrai : Ep = m g z + C augmente avec z."
           }
         },
         {
@@ -207,16 +203,15 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
       "exercises": [
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p01_q1",
-          "type": "mcq",
-          "prompt": "L’énergie potentielle de pesanteur d’un solide est l’énergie qu’il possède :",
+          "type": "fill_words",
+          "prompt": "L’énergie potentielle de pesanteur est l’énergie qu’un solide possède du fait de sa ___ par rapport à la Terre.",
           "options": [
-            "Du fait de sa vitesse",
-            "Du fait de sa position par rapport à la Terre",
-            "Du fait de son allongement",
-            "Du fait de sa charge électrique"
+            "position",
+            "vitesse",
+            "charge"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Par définition, l’énergie potentielle de pesanteur est liée à la position du solide par rapport à la Terre (son altitude), alors que l’énergie cinétique est liée à la vitesse."
+          "correctAnswerIndex": 0,
+          "explanation": "L’énergie liée à la vitesse est l’énergie cinétique."
         },
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p01_q2",
@@ -259,29 +254,26 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
         },
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p01_q5",
-          "type": "mcq",
-          "prompt": "L’énergie potentielle de pesanteur de l’objet de 500 g à 20 m d’altitude, par rapport au sol (g = 10 N/kg), vaut :",
+          "type": "fill_words",
+          "prompt": "Un objet de 500 g situé à 20 m d’altitude (g = 10 N/kg, référence au sol) a une énergie potentielle de ___ J.",
           "options": [
-            "10 J",
-            "50 J",
-            "200 J",
-            "100 J"
+            "100",
+            "10",
+            "200"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "$E_p = m g z = 0{,}5 \\times 10 \\times 20 = 100$ J, avec m convertie en kilogrammes."
+          "correctAnswerIndex": 0,
+          "explanation": "Ep = m g z = 0,5 × 10 × 20 = 100 J."
         },
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p01_q6",
-          "type": "mcq",
-          "prompt": "Pour un solide de masse donnée, quand son altitude augmente, son énergie potentielle de pesanteur :",
+          "type": "true_false",
+          "prompt": "Pour un solide de masse donnée, quand son altitude augmente, son énergie potentielle de pesanteur augmente.",
           "options": [
-            "Augmente",
-            "Diminue",
-            "Reste constante",
-            "Devient nulle"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Dans $E_p = m g z + C$, m, g et C sont fixes : $E_p$ croît quand z augmente."
+          "explanation": "Vrai : Ep = m g z + C augmente avec z."
         },
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p01_relier",
@@ -348,16 +340,15 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
           "paragraphText": "• Position de référence : position du solide pour laquelle l’énergie potentielle de pesanteur est considérée comme nulle.\nSa cote est notée $z_0$, et c’est le choix de cette position qui fixe la constante C.",
           "exercise": {
             "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p02_q1",
-            "type": "mcq",
-            "prompt": "La position de référence d’un solide est la position pour laquelle :",
+            "type": "fill_words",
+            "prompt": "La position de référence est celle où l’énergie potentielle de pesanteur est considérée comme ___.",
             "options": [
-              "Son énergie cinétique est nulle",
-              "Son énergie potentielle de pesanteur est considérée comme nulle",
-              "Sa masse est nulle",
-              "Sa vitesse est maximale"
+              "nulle",
+              "maximale",
+              "négative"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Par définition, la position de référence est celle où l’on choisit $E_p = 0$ ; sa cote est notée $z_0$."
+            "correctAnswerIndex": 0,
+            "explanation": "On choisit librement cette position (le sol, une table…)."
           }
         },
         {
@@ -390,16 +381,14 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
           "paragraphText": "Le signe de l’énergie potentielle dépend de la position par rapport à la référence.\n• Si l’altitude z est inférieure à $z_0$, alors $E_p(z)$ est négative.\n• Si l’altitude z est supérieure à $z_0$, alors $E_p(z)$ est positive.",
           "exercise": {
             "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p02_q3",
-            "type": "mcq",
-            "prompt": "Un solide situé en dessous de la position de référence (z inférieure à $z_0$) a une énergie potentielle de pesanteur :",
+            "type": "true_false",
+            "prompt": "Un solide situé sous la position de référence a une énergie potentielle de pesanteur positive.",
             "options": [
-              "Positive",
-              "Nulle",
-              "Infinie",
-              "Négative"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "$E_p(z) = m g (z - z_0)$ : si z est en dessous de $z_0$, alors $z - z_0 < 0$ et $E_p$ est négative."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle est négative, car z est inférieure à z0."
           }
         },
         {
@@ -453,16 +442,15 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
           "paragraphText": "Si la référence est le point M lui-même, alors l’altitude du point égale celle de la référence.\nOn obtient donc $E_p = m g (z - z_0) = 0$ J, car la différence d’altitude est nulle.",
           "exercise": {
             "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p02_q6",
-            "type": "mcq",
-            "prompt": "Un objet de 500 g se trouve en un point M à 20 m d’altitude. Son énergie potentielle de pesanteur, calculée en prenant M comme référence, vaut :",
+            "type": "fill_words",
+            "prompt": "Un objet de 500 g est au point M, à 20 m d’altitude. En prenant M comme référence, son énergie potentielle vaut ___ J.",
             "options": [
-              "100 J",
-              "150 J",
-              "0 J",
-              "20 J"
+              "0",
+              "100",
+              "20"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Quand $z$ égale $z_0$, la différence est nulle : $E_p = 0$ J."
+            "correctAnswerIndex": 0,
+            "explanation": "À la position de référence, Ep = 0 par définition."
           }
         },
         {
@@ -501,16 +489,15 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
       "exercises": [
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p02_q1",
-          "type": "mcq",
-          "prompt": "La position de référence d’un solide est la position pour laquelle :",
+          "type": "fill_words",
+          "prompt": "La position de référence est celle où l’énergie potentielle de pesanteur est considérée comme ___.",
           "options": [
-            "Son énergie cinétique est nulle",
-            "Son énergie potentielle de pesanteur est considérée comme nulle",
-            "Sa masse est nulle",
-            "Sa vitesse est maximale"
+            "nulle",
+            "maximale",
+            "négative"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Par définition, la position de référence est celle où l’on choisit $E_p = 0$ ; sa cote est notée $z_0$."
+          "correctAnswerIndex": 0,
+          "explanation": "On choisit librement cette position (le sol, une table…)."
         },
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p02_q2",
@@ -527,16 +514,14 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
         },
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p02_q3",
-          "type": "mcq",
-          "prompt": "Un solide situé en dessous de la position de référence (z inférieure à $z_0$) a une énergie potentielle de pesanteur :",
+          "type": "true_false",
+          "prompt": "Un solide situé sous la position de référence a une énergie potentielle de pesanteur positive.",
           "options": [
-            "Positive",
-            "Nulle",
-            "Infinie",
-            "Négative"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "$E_p(z) = m g (z - z_0)$ : si z est en dessous de $z_0$, alors $z - z_0 < 0$ et $E_p$ est négative."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle est négative, car z est inférieure à z0."
         },
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p02_q4",
@@ -566,16 +551,15 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
         },
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p02_q6",
-          "type": "mcq",
-          "prompt": "Un objet de 500 g se trouve en un point M à 20 m d’altitude. Son énergie potentielle de pesanteur, calculée en prenant M comme référence, vaut :",
+          "type": "fill_words",
+          "prompt": "Un objet de 500 g est au point M, à 20 m d’altitude. En prenant M comme référence, son énergie potentielle vaut ___ J.",
           "options": [
-            "100 J",
-            "150 J",
-            "0 J",
-            "20 J"
+            "0",
+            "100",
+            "20"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Quand $z$ égale $z_0$, la différence est nulle : $E_p = 0$ J."
+          "correctAnswerIndex": 0,
+          "explanation": "À la position de référence, Ep = 0 par définition."
         },
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p02_relier",
@@ -664,16 +648,15 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
           "paragraphText": "La relation centrale du paragraphe est $\\Delta E_p = -W(\\vec{P})$.\nQuand le solide monte, le travail du poids est négatif et l’énergie potentielle augmente ; quand il descend, c’est l’inverse.",
           "exercise": {
             "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p03_q2",
-            "type": "mcq",
-            "prompt": "La variation de l’énergie potentielle de pesanteur est égale :",
+            "type": "fill_words",
+            "prompt": "La variation de l’énergie potentielle de pesanteur est égale ___ du travail du poids.",
             "options": [
-              "Au travail du poids",
-              "À l’opposé du travail du poids",
-              "Au double du travail du poids",
-              "Au travail de la réaction du plan"
+              "à l’opposé",
+              "au double",
+              "au tiers"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "$\\Delta E_p = m g (z_2 - z_1)$ et $W(\\vec{P}) = m g (z_1 - z_2)$ : ce sont deux nombres opposés, donc $\\Delta E_p = -W(\\vec{P})$."
+            "correctAnswerIndex": 0,
+            "explanation": "ΔEp = −W(P)."
           }
         },
         {
@@ -685,16 +668,15 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
           "paragraphText": "Exemple : un objet de 500 g s’élève de 20 m par rapport au sol (g = 10 N/kg) : sa variation d’énergie potentielle vaut 100 J.\nLe travail du poids sur le même trajet vaut $-100$ J : on retrouve $\\Delta E_p = -W(\\vec{P})$.",
           "exercise": {
             "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p03_q3",
-            "type": "mcq",
-            "prompt": "Un objet de 500 g s’élève de 20 m au-dessus du sol (g = 10 N/kg). Pendant cette montée, le travail de son poids vaut :",
+            "type": "fill_words",
+            "prompt": "Un objet de 500 g s’élève de 20 m (g = 10 N/kg) : le travail de son poids vaut ___ J.",
             "options": [
-              "100 J",
-              "0 J",
-              "$-100$ J",
-              "150 J"
+              "−100",
+              "100",
+              "0"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "$W(\\vec{P}) = m g (0 - z) = 0{,}5 \\times 10 \\times (0 - 20) = -100$ J, opposé de la variation d’énergie potentielle."
+            "correctAnswerIndex": 0,
+            "explanation": "Le poids s’oppose à la montée : son travail est résistant, −0,5 × 10 × 20 = −100 J."
           }
         },
         {
@@ -706,16 +688,14 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
           "paragraphText": "L’affirmation « la variation d’énergie potentielle d’un système ne dépend jamais du choix de l’état de référence » est vraie.\nSeules les valeurs de $E_p$ dépendent de la référence ; leur différence reste la même, comme le montre l’exemple du touriste qui gravit le mont Nimba.",
           "exercise": {
             "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p03_q4",
-            "type": "mcq",
-            "prompt": "La variation d’énergie potentielle de pesanteur entre deux positions dépend :",
+            "type": "true_false",
+            "prompt": "La variation d’énergie potentielle de pesanteur entre deux positions ne dépend pas de l’état de référence choisi.",
             "options": [
-              "Du choix de l’état de référence",
-              "Uniquement de la référence au sol",
-              "De la trajectoire suivie",
-              "Des altitudes des deux positions, pas de la référence"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Dans $\\Delta E_p = E_{p2} - E_{p1}$, la constante liée à la référence s’élimine : la variation ne dépend que des deux altitudes."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : elle ne dépend que des altitudes des deux positions."
           }
         },
         {
@@ -809,42 +789,38 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
         },
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p03_q2",
-          "type": "mcq",
-          "prompt": "La variation de l’énergie potentielle de pesanteur est égale :",
+          "type": "fill_words",
+          "prompt": "La variation de l’énergie potentielle de pesanteur est égale ___ du travail du poids.",
           "options": [
-            "Au travail du poids",
-            "À l’opposé du travail du poids",
-            "Au double du travail du poids",
-            "Au travail de la réaction du plan"
+            "à l’opposé",
+            "au double",
+            "au tiers"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "$\\Delta E_p = m g (z_2 - z_1)$ et $W(\\vec{P}) = m g (z_1 - z_2)$ : ce sont deux nombres opposés, donc $\\Delta E_p = -W(\\vec{P})$."
+          "correctAnswerIndex": 0,
+          "explanation": "ΔEp = −W(P)."
         },
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p03_q3",
-          "type": "mcq",
-          "prompt": "Un objet de 500 g s’élève de 20 m au-dessus du sol (g = 10 N/kg). Pendant cette montée, le travail de son poids vaut :",
+          "type": "fill_words",
+          "prompt": "Un objet de 500 g s’élève de 20 m (g = 10 N/kg) : le travail de son poids vaut ___ J.",
           "options": [
-            "100 J",
-            "0 J",
-            "$-100$ J",
-            "150 J"
+            "−100",
+            "100",
+            "0"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "$W(\\vec{P}) = m g (0 - z) = 0{,}5 \\times 10 \\times (0 - 20) = -100$ J, opposé de la variation d’énergie potentielle."
+          "correctAnswerIndex": 0,
+          "explanation": "Le poids s’oppose à la montée : son travail est résistant, −0,5 × 10 × 20 = −100 J."
         },
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p03_q4",
-          "type": "mcq",
-          "prompt": "La variation d’énergie potentielle de pesanteur entre deux positions dépend :",
+          "type": "true_false",
+          "prompt": "La variation d’énergie potentielle de pesanteur entre deux positions ne dépend pas de l’état de référence choisi.",
           "options": [
-            "Du choix de l’état de référence",
-            "Uniquement de la référence au sol",
-            "De la trajectoire suivie",
-            "Des altitudes des deux positions, pas de la référence"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Dans $\\Delta E_p = E_{p2} - E_{p1}$, la constante liée à la référence s’élimine : la variation ne dépend que des deux altitudes."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : elle ne dépend que des altitudes des deux positions."
         },
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p03_q5",
@@ -938,16 +914,15 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
           "paragraphText": "• Énergie potentielle élastique : énergie que possède un ressort du fait de son allongement x.\nExemple : un pendule élastique, c’est-à-dire un solide accroché à un ressort, tiré puis lâché, qui se déplace sans frottement sur un plan horizontal.",
           "exercise": {
             "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p04_q1",
-            "type": "mcq",
-            "prompt": "L’énergie potentielle élastique d’un ressort est l’énergie qu’il possède du fait :",
+            "type": "fill_words",
+            "prompt": "L’énergie potentielle élastique d’un ressort est due à sa ___.",
             "options": [
-              "De sa déformation (allongement ou raccourcissement)",
-              "De sa position par rapport à la Terre",
-              "De sa vitesse",
-              "De sa masse"
+              "déformation",
+              "vitesse",
+              "couleur"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Par définition, l’énergie potentielle élastique dépend de la déformation x du ressort (allongement ou raccourcissement), pas de son altitude."
+            "explanation": "Allongement ou raccourcissement par rapport à sa longueur à vide."
           }
         },
         {
@@ -980,16 +955,14 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
           "paragraphText": "L’énergie potentielle élastique est considérée nulle dans la position d’équilibre.\nCela correspond à une déformation x nulle : le ressort est alors à sa longueur à vide, ni allongé ni raccourci.",
           "exercise": {
             "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p04_q3",
-            "type": "mcq",
-            "prompt": "L’énergie potentielle élastique d’un ressort est considérée nulle :",
+            "type": "true_false",
+            "prompt": "L’énergie potentielle élastique d’un ressort est nulle quand il est comprimé au maximum.",
             "options": [
-              "Quand il est comprimé au maximum",
-              "Quand il est allongé au maximum",
-              "Dans la position d’équilibre, pour une déformation nulle",
-              "Quand sa raideur est nulle"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Pour x = 0, $E_{pe} = \\frac{1}{2} k \\times 0^2 = 0$ : la référence est la position d’équilibre."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle est nulle à la position d’équilibre, quand la déformation est nulle."
           }
         },
         {
@@ -1022,16 +995,15 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
           "paragraphText": "Un ressort de longueur à vide 20 cm et de raideur 20 N/m est comprimé à moitié, soit une déformation de $0{,}1$ m.\nSon énergie potentielle élastique vaut alors $0{,}1$ J.",
           "exercise": {
             "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p04_q5",
-            "type": "mcq",
-            "prompt": "L’énergie potentielle élastique d’un ressort de raideur k = 20 N/m comprimé de $0{,}1$ m vaut :",
+            "type": "fill_words",
+            "prompt": "Un ressort de raideur 20 N/m comprimé de 0,1 m a une énergie potentielle élastique de ___ J.",
             "options": [
-              "$0{,}1$ J",
-              "$0{,}2$ J",
-              "$1$ J",
-              "$2$ J"
+              "0,1",
+              "0,2",
+              "2"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "$E_{pe} = \\frac{1}{2} \\times 20 \\times (0{,}1)^2 = 0{,}1$ J."
+            "explanation": "Epe = ½ × 20 × 0,1² = 0,1 J."
           }
         },
         {
@@ -1091,16 +1063,15 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
       "exercises": [
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p04_q1",
-          "type": "mcq",
-          "prompt": "L’énergie potentielle élastique d’un ressort est l’énergie qu’il possède du fait :",
+          "type": "fill_words",
+          "prompt": "L’énergie potentielle élastique d’un ressort est due à sa ___.",
           "options": [
-            "De sa déformation (allongement ou raccourcissement)",
-            "De sa position par rapport à la Terre",
-            "De sa vitesse",
-            "De sa masse"
+            "déformation",
+            "vitesse",
+            "couleur"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Par définition, l’énergie potentielle élastique dépend de la déformation x du ressort (allongement ou raccourcissement), pas de son altitude."
+          "explanation": "Allongement ou raccourcissement par rapport à sa longueur à vide."
         },
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p04_q2",
@@ -1117,16 +1088,14 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
         },
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p04_q3",
-          "type": "mcq",
-          "prompt": "L’énergie potentielle élastique d’un ressort est considérée nulle :",
+          "type": "true_false",
+          "prompt": "L’énergie potentielle élastique d’un ressort est nulle quand il est comprimé au maximum.",
           "options": [
-            "Quand il est comprimé au maximum",
-            "Quand il est allongé au maximum",
-            "Dans la position d’équilibre, pour une déformation nulle",
-            "Quand sa raideur est nulle"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Pour x = 0, $E_{pe} = \\frac{1}{2} k \\times 0^2 = 0$ : la référence est la position d’équilibre."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle est nulle à la position d’équilibre, quand la déformation est nulle."
         },
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p04_q4",
@@ -1143,16 +1112,15 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
         },
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p04_q5",
-          "type": "mcq",
-          "prompt": "L’énergie potentielle élastique d’un ressort de raideur k = 20 N/m comprimé de $0{,}1$ m vaut :",
+          "type": "fill_words",
+          "prompt": "Un ressort de raideur 20 N/m comprimé de 0,1 m a une énergie potentielle élastique de ___ J.",
           "options": [
-            "$0{,}1$ J",
-            "$0{,}2$ J",
-            "$1$ J",
-            "$2$ J"
+            "0,1",
+            "0,2",
+            "2"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "$E_{pe} = \\frac{1}{2} \\times 20 \\times (0{,}1)^2 = 0{,}1$ J."
+          "explanation": "Epe = ½ × 20 × 0,1² = 0,1 J."
         },
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p04_q6",
@@ -1249,16 +1217,15 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
           "paragraphText": "Exemple : avec le sol comme référence et g = 10 N/kg, on calcule $E_p = m g z$ pour un touriste de 80 kg aux trois stations.\nElles valent $4 \\times 10^{5}$ J à 500 m, $6{,}8 \\times 10^{5}$ J à 850 m et $1{,}2 \\times 10^{6}$ J à 1 500 m.",
           "exercise": {
             "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p05_q2",
-            "type": "mcq",
-            "prompt": "Un touriste de 80 kg gravit une montagne (g = 10 N/kg). Avec le sol comme référence, son énergie potentielle au sommet (1 500 m) vaut :",
+            "type": "fill_words",
+            "prompt": "Un touriste de 80 kg au sommet d’une montagne de 1 500 m (g = 10 N/kg, référence au sol) a une énergie potentielle de ___ J.",
             "options": [
-              "$4 \\times 10^{5}$ J",
-              "$6{,}8 \\times 10^{5}$ J",
-              "$1{,}2 \\times 10^{6}$ J",
-              "$5{,}2 \\times 10^{5}$ J"
+              "1,2 × 10⁶",
+              "6,8 × 10⁵",
+              "4 × 10⁵"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "$E_p = m g z = 80 \\times 10 \\times 1500 = 1{,}2 \\times 10^{6}$ J."
+            "correctAnswerIndex": 0,
+            "explanation": "Ep = 80 × 10 × 1 500 = 1,2 × 10⁶ J."
           }
         },
         {
@@ -1270,16 +1237,15 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
           "paragraphText": "Avec la seconde station (850 m) comme référence, la première station, située en dessous, a une énergie potentielle négative.\nPour un touriste de 80 kg ($g = 10$ N/kg), on obtient $-2{,}8 \\times 10^{5}$ J à 500 m et 0 J à la station de référence elle-même.",
           "exercise": {
             "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p05_q3",
-            "type": "mcq",
-            "prompt": "Un touriste de 80 kg ($g = 10$ N/kg) se trouve à la station de 500 m d’altitude. Avec la station de 850 m comme référence, son énergie potentielle vaut :",
+            "type": "fill_words",
+            "prompt": "Un touriste de 80 kg est à 500 m d’altitude. Avec la référence à 850 m (g = 10 N/kg), son énergie potentielle vaut ___ J.",
             "options": [
-              "$4 \\times 10^{5}$ J",
-              "0 J",
-              "$2{,}8 \\times 10^{5}$ J",
-              "$-2{,}8 \\times 10^{5}$ J"
+              "−2,8 × 10⁵",
+              "2,8 × 10⁵",
+              "0"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "$E_p = 80 \\times 10 \\times (500 - 850) = -2{,}8 \\times 10^{5}$ J : négative car la station est sous la référence."
+            "correctAnswerIndex": 0,
+            "explanation": "Ep = 80 × 10 × (500 − 850) = −2,8 × 10⁵ J."
           }
         },
         {
@@ -1333,16 +1299,14 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
           "paragraphText": "L’affirmation « les forces de frottement sont des forces non conservatrices » est vraie.\nContrairement au poids, leur travail dépend du chemin suivi et on ne peut pas leur associer une énergie potentielle de la même façon.",
           "exercise": {
             "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p05_q6",
-            "type": "mcq",
-            "prompt": "Les forces de frottement sont des forces :",
+            "type": "true_false",
+            "prompt": "Les forces de frottement ne sont pas des forces conservatives.",
             "options": [
-              "Conservatives",
-              "Non conservatrices",
-              "Toujours nulles",
-              "Égales au poids"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le travail des frottements dépend du chemin suivi (il est d’autant plus résistant que le trajet est long) : on ne peut pas lui associer une énergie potentielle, ce sont des forces non conservatrices."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : elles font perdre de l’énergie mécanique au système."
           }
         },
         {
@@ -1394,29 +1358,27 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
         },
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p05_q2",
-          "type": "mcq",
-          "prompt": "Un touriste de 80 kg gravit une montagne (g = 10 N/kg). Avec le sol comme référence, son énergie potentielle au sommet (1 500 m) vaut :",
+          "type": "fill_words",
+          "prompt": "Un touriste de 80 kg au sommet d’une montagne de 1 500 m (g = 10 N/kg, référence au sol) a une énergie potentielle de ___ J.",
           "options": [
-            "$4 \\times 10^{5}$ J",
-            "$6{,}8 \\times 10^{5}$ J",
-            "$1{,}2 \\times 10^{6}$ J",
-            "$5{,}2 \\times 10^{5}$ J"
+            "1,2 × 10⁶",
+            "6,8 × 10⁵",
+            "4 × 10⁵"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "$E_p = m g z = 80 \\times 10 \\times 1500 = 1{,}2 \\times 10^{6}$ J."
+          "correctAnswerIndex": 0,
+          "explanation": "Ep = 80 × 10 × 1 500 = 1,2 × 10⁶ J."
         },
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p05_q3",
-          "type": "mcq",
-          "prompt": "Un touriste de 80 kg ($g = 10$ N/kg) se trouve à la station de 500 m d’altitude. Avec la station de 850 m comme référence, son énergie potentielle vaut :",
+          "type": "fill_words",
+          "prompt": "Un touriste de 80 kg est à 500 m d’altitude. Avec la référence à 850 m (g = 10 N/kg), son énergie potentielle vaut ___ J.",
           "options": [
-            "$4 \\times 10^{5}$ J",
-            "0 J",
-            "$2{,}8 \\times 10^{5}$ J",
-            "$-2{,}8 \\times 10^{5}$ J"
+            "−2,8 × 10⁵",
+            "2,8 × 10⁵",
+            "0"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "$E_p = 80 \\times 10 \\times (500 - 850) = -2{,}8 \\times 10^{5}$ J : négative car la station est sous la référence."
+          "correctAnswerIndex": 0,
+          "explanation": "Ep = 80 × 10 × (500 − 850) = −2,8 × 10⁵ J."
         },
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p05_q4",
@@ -1446,16 +1408,14 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
         },
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p05_q6",
-          "type": "mcq",
-          "prompt": "Les forces de frottement sont des forces :",
+          "type": "true_false",
+          "prompt": "Les forces de frottement ne sont pas des forces conservatives.",
           "options": [
-            "Conservatives",
-            "Non conservatrices",
-            "Toujours nulles",
-            "Égales au poids"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le travail des frottements dépend du chemin suivi (il est d’autant plus résistant que le trajet est long) : on ne peut pas lui associer une énergie potentielle, ce sont des forces non conservatrices."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : elles font perdre de l’énergie mécanique au système."
         },
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p05_relier",

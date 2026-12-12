@@ -62,16 +62,14 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
           "paragraphText": "Dans le tube B, contenant de l’empois d’amidon et de la salive fraîche, on observe un précipité rouge brique abondant.\nLa salive a donc transformé l’amidon en sucre réducteur, détecté par la liqueur de Fehling.",
           "exercise": {
             "id": "premiere_d_svt_l11_digestion_aliments_p01_q2",
-            "type": "mcq",
-            "prompt": "Le précipité rouge brique abondant du tube B révèle la formation :",
+            "type": "true_false",
+            "prompt": "Un précipité rouge brique abondant à la liqueur de Fehling révèle la présence d’un sucre réducteur.",
             "options": [
-              "D’acides aminés",
-              "D’acides gras",
-              "D’un sucre réducteur à partir de l’amidon",
-              "De glycérol"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La liqueur de Fehling révèle les sucres réducteurs formés par l’action de la salive."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : ici, ce sucre réducteur provient de l’hydrolyse de l’amidon par l’amylase salivaire."
           }
         },
         {
@@ -104,16 +102,15 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
           "paragraphText": "• Hydrolyse : réaction de décomposition d’un aliment, ici l’amidon, qui le transforme en molécules plus simples.\nL’action successive des amylases conduit au maltose, puis à un sucre encore plus simple, le glucose.",
           "exercise": {
             "id": "premiere_d_svt_l11_digestion_aliments_p01_q4",
-            "type": "mcq",
-            "prompt": "La réaction qui permet la décomposition de l’amidon est :",
+            "type": "fill_words",
+            "prompt": "La réaction qui permet la décomposition de l’amidon est l’___.",
             "options": [
-              "La condensation",
-              "La photolyse",
-              "L’oxydation complète",
-              "L’hydrolyse"
+              "hydrolyse",
+              "oxydation",
+              "évaporation"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "C’est le terme donné dans l’interprétation de la digestion de l’amidon."
+            "correctAnswerIndex": 0,
+            "explanation": "L’hydrolyse coupe les grosses molécules, comme l’amidon, en petites molécules, grâce à l’eau."
           }
         },
         {
@@ -125,16 +122,15 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
           "paragraphText": "• Amylase salivaire : enzyme de la salive qui commence la digestion de l’amidon dans la bouche, pendant la mastication.\nC’est un catalyseur biologique, alors que l’acide chlorhydrique est un catalyseur chimique de la même réaction.",
           "exercise": {
             "id": "premiere_d_svt_l11_digestion_aliments_p01_q5",
-            "type": "mcq",
-            "prompt": "L’amylase salivaire est :",
+            "type": "fill_words",
+            "prompt": "L’amylase salivaire est une enzyme, c’est-à-dire un catalyseur ___.",
             "options": [
-              "Un catalyseur chimique",
-              "Un sucre réducteur",
-              "Une enzyme de la salive, catalyseur biologique",
-              "Un produit de la digestion"
+              "biologique",
+              "minéral",
+              "métallique"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L’interprétation oppose l’amylase, catalyseur biologique, à l’acide chlorhydrique, catalyseur chimique."
+            "correctAnswerIndex": 0,
+            "explanation": "L’amylase salivaire est une protéine produite par l’organisme : c’est un catalyseur biologique, plus efficace que l’acide chlorhydrique."
           }
         },
         {
@@ -207,16 +203,14 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l11_digestion_aliments_p01_q2",
-          "type": "mcq",
-          "prompt": "Le précipité rouge brique abondant du tube B révèle la formation :",
+          "type": "true_false",
+          "prompt": "Un précipité rouge brique abondant à la liqueur de Fehling révèle la présence d’un sucre réducteur.",
           "options": [
-            "D’acides aminés",
-            "D’acides gras",
-            "D’un sucre réducteur à partir de l’amidon",
-            "De glycérol"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La liqueur de Fehling révèle les sucres réducteurs formés par l’action de la salive."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : ici, ce sucre réducteur provient de l’hydrolyse de l’amidon par l’amylase salivaire."
         },
         {
           "id": "premiere_d_svt_l11_digestion_aliments_p01_q3",
@@ -233,29 +227,27 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l11_digestion_aliments_p01_q4",
-          "type": "mcq",
-          "prompt": "La réaction qui permet la décomposition de l’amidon est :",
+          "type": "fill_words",
+          "prompt": "La réaction qui permet la décomposition de l’amidon est l’___.",
           "options": [
-            "La condensation",
-            "La photolyse",
-            "L’oxydation complète",
-            "L’hydrolyse"
+            "hydrolyse",
+            "oxydation",
+            "évaporation"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "C’est le terme donné dans l’interprétation de la digestion de l’amidon."
+          "correctAnswerIndex": 0,
+          "explanation": "L’hydrolyse coupe les grosses molécules, comme l’amidon, en petites molécules, grâce à l’eau."
         },
         {
           "id": "premiere_d_svt_l11_digestion_aliments_p01_q5",
-          "type": "mcq",
-          "prompt": "L’amylase salivaire est :",
+          "type": "fill_words",
+          "prompt": "L’amylase salivaire est une enzyme, c’est-à-dire un catalyseur ___.",
           "options": [
-            "Un catalyseur chimique",
-            "Un sucre réducteur",
-            "Une enzyme de la salive, catalyseur biologique",
-            "Un produit de la digestion"
+            "biologique",
+            "minéral",
+            "métallique"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L’interprétation oppose l’amylase, catalyseur biologique, à l’acide chlorhydrique, catalyseur chimique."
+          "correctAnswerIndex": 0,
+          "explanation": "L’amylase salivaire est une protéine produite par l’organisme : c’est un catalyseur biologique, plus efficace que l’acide chlorhydrique."
         },
         {
           "id": "premiere_d_svt_l11_digestion_aliments_p01_q6",
@@ -345,16 +337,15 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
           "paragraphText": "Les protéines sont digérées dans l’estomac et l’intestin grêle par des enzymes spécifiques.\nLa leçon cite principalement la pepsine dans l’estomac et la trypsine dans l’intestin, ainsi que d’autres peptidases.",
           "exercise": {
             "id": "premiere_d_svt_l11_digestion_aliments_p02_q2",
-            "type": "mcq",
-            "prompt": "Dans l’estomac, la principale enzyme de la digestion des protéines citée est :",
+            "type": "fill_words",
+            "prompt": "Dans l’estomac, la principale enzyme de la digestion des protéines est la ___.",
             "options": [
-              "La trypsine",
-              "La pepsine",
-              "La lipase",
-              "L’amylase salivaire"
+              "pepsine",
+              "lipase",
+              "amylase"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La pepsine agit dans l’estomac et la trypsine dans l’intestin, selon l’interprétation."
+            "correctAnswerIndex": 0,
+            "explanation": "La pepsine agit en milieu acide, dans l’estomac, et commence la digestion des protéines."
           }
         },
         {
@@ -366,16 +357,14 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
           "paragraphText": "La digestion des protéines donne des acides aminés libres et des oligopeptides.\nCes petites molécules sont les nutriments issus de la simplification moléculaire des protéines.",
           "exercise": {
             "id": "premiere_d_svt_l11_digestion_aliments_p02_q3",
-            "type": "mcq",
-            "prompt": "La digestion des protéines produit principalement :",
+            "type": "true_false",
+            "prompt": "La digestion des protéines produit principalement du glucose et du maltose.",
             "options": [
-              "Du glucose et du maltose",
-              "Des acides aminés libres et des oligopeptides",
-              "Du glycérol uniquement",
-              "Des sels biliaires"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "C’est le résultat de l’action des enzymes protéolytiques donné dans la leçon."
+            "explanation": "Faux : elle produit des acides aminés et des oligopeptides ; le glucose et le maltose viennent de la digestion de l’amidon."
           }
         },
         {
@@ -408,16 +397,15 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
           "paragraphText": "Sous l’action de la lipase, les lipides sont transformés en acides gras et en glycérol, dans une émulsion où les particules sont réduites.\nLa bile, qui aide cette action, est produite dans le foie mais stockée dans la vésicule biliaire, et la décomposition se poursuit dans le duodénum.",
           "exercise": {
             "id": "premiere_d_svt_l11_digestion_aliments_p02_q5",
-            "type": "mcq",
-            "prompt": "La sécrétion biliaire utilisée pour la digestion des lipides est produite dans :",
+            "type": "fill_words",
+            "prompt": "La bile, utilisée pour la digestion des lipides, est produite dans le ___, puis stockée dans la vésicule biliaire.",
             "options": [
-              "Le foie, puis stockée dans la vésicule biliaire",
-              "La vésicule biliaire",
-              "Le pancréas uniquement",
-              "L’estomac"
+              "foie",
+              "pancréas",
+              "rein"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La leçon précise que la bile est produite dans le foie et stockée dans la vésicule biliaire."
+            "explanation": "La bile est fabriquée par le foie ; la vésicule biliaire ne fait que la stocker."
           }
         },
         {
@@ -490,29 +478,26 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l11_digestion_aliments_p02_q2",
-          "type": "mcq",
-          "prompt": "Dans l’estomac, la principale enzyme de la digestion des protéines citée est :",
+          "type": "fill_words",
+          "prompt": "Dans l’estomac, la principale enzyme de la digestion des protéines est la ___.",
           "options": [
-            "La trypsine",
-            "La pepsine",
-            "La lipase",
-            "L’amylase salivaire"
+            "pepsine",
+            "lipase",
+            "amylase"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La pepsine agit dans l’estomac et la trypsine dans l’intestin, selon l’interprétation."
+          "correctAnswerIndex": 0,
+          "explanation": "La pepsine agit en milieu acide, dans l’estomac, et commence la digestion des protéines."
         },
         {
           "id": "premiere_d_svt_l11_digestion_aliments_p02_q3",
-          "type": "mcq",
-          "prompt": "La digestion des protéines produit principalement :",
+          "type": "true_false",
+          "prompt": "La digestion des protéines produit principalement du glucose et du maltose.",
           "options": [
-            "Du glucose et du maltose",
-            "Des acides aminés libres et des oligopeptides",
-            "Du glycérol uniquement",
-            "Des sels biliaires"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "C’est le résultat de l’action des enzymes protéolytiques donné dans la leçon."
+          "explanation": "Faux : elle produit des acides aminés et des oligopeptides ; le glucose et le maltose viennent de la digestion de l’amidon."
         },
         {
           "id": "premiere_d_svt_l11_digestion_aliments_p02_q4",
@@ -529,16 +514,15 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l11_digestion_aliments_p02_q5",
-          "type": "mcq",
-          "prompt": "La sécrétion biliaire utilisée pour la digestion des lipides est produite dans :",
+          "type": "fill_words",
+          "prompt": "La bile, utilisée pour la digestion des lipides, est produite dans le ___, puis stockée dans la vésicule biliaire.",
           "options": [
-            "Le foie, puis stockée dans la vésicule biliaire",
-            "La vésicule biliaire",
-            "Le pancréas uniquement",
-            "L’estomac"
+            "foie",
+            "pancréas",
+            "rein"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La leçon précise que la bile est produite dans le foie et stockée dans la vésicule biliaire."
+          "explanation": "La bile est fabriquée par le foie ; la vésicule biliaire ne fait que la stocker."
         },
         {
           "id": "premiere_d_svt_l11_digestion_aliments_p02_q6",
@@ -649,16 +633,14 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
           "paragraphText": "Pour le pH basique, obtenu avec la soude, il n’y a pas de précipité rouge brique.\nL’amylase est incapable d’agir à un pH basique dans les conditions de l’expérience.",
           "exercise": {
             "id": "premiere_d_svt_l11_digestion_aliments_p03_q3",
-            "type": "mcq",
-            "prompt": "À pH basique, le test à la liqueur de Fehling donne :",
+            "type": "true_false",
+            "prompt": "Placée en milieu basique, l’amylase salivaire ne donne pas de précipité rouge brique à la liqueur de Fehling.",
             "options": [
-              "Un précipité immédiat",
-              "Pas de précipité rouge brique",
-              "Un faible précipité après une minute",
-              "Une coloration violette"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "À pH basique, l’amylase n’agit pas : aucun précipité rouge brique n’apparaît."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : en milieu basique, elle ne digère pas l’amidon ; son pH optimal est neutre."
           }
         },
         {
@@ -670,16 +652,15 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
           "paragraphText": "• pH optimal : pH auquel l’activité d’une enzyme est maximale ; pour l’amylase salivaire, c’est le pH neutre.\nLa leçon explique que le pH neutre est le pH optimal de l’amylase car elle a elle-même un pH neutre.",
           "exercise": {
             "id": "premiere_d_svt_l11_digestion_aliments_p03_q4",
-            "type": "mcq",
-            "prompt": "Le pH optimal de l’activité de l’amylase salivaire est :",
+            "type": "fill_words",
+            "prompt": "Le pH optimal de l’activité de l’amylase salivaire est un pH ___.",
             "options": [
-              "Un pH très acide",
-              "Un pH très basique",
-              "N’importe quel pH",
-              "Un pH neutre"
+              "neutre",
+              "très acide",
+              "très basique"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "C’est la conclusion de l’analyse de la première série d’expériences."
+            "correctAnswerIndex": 0,
+            "explanation": "À pH neutre, le précipité apparaît en une minute : c’est là que l’amylase salivaire est la plus active."
           }
         },
         {
@@ -691,16 +672,15 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
           "paragraphText": "Piège : une enzyme gastrique comme la pepsine n’a pas le même pH optimal que l’amylase salivaire.\nL’amylase salivaire ne peut pas agir dans un milieu acide, alors que la pepsine n’agit que dans un milieu acide.",
           "exercise": {
             "id": "premiere_d_svt_l11_digestion_aliments_p03_q5",
-            "type": "mcq",
-            "prompt": "La pepsine, enzyme de l’estomac, agit :",
+            "type": "fill_words",
+            "prompt": "La pepsine, enzyme de l’estomac, agit uniquement en milieu ___.",
             "options": [
-              "Uniquement dans un milieu neutre",
-              "Uniquement dans un milieu basique",
-              "Uniquement dans un milieu acide",
-              "Dans tous les milieux également"
+              "acide",
+              "neutre",
+              "basique"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L’amylase salivaire est inactive en milieu acide, alors que la pepsine n’agit qu’en milieu acide, comme celui de l’estomac."
+            "correctAnswerIndex": 0,
+            "explanation": "L’estomac est très acide (acide chlorhydrique) : la pepsine est adaptée à ce milieu."
           }
         },
         {
@@ -786,42 +766,38 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l11_digestion_aliments_p03_q3",
-          "type": "mcq",
-          "prompt": "À pH basique, le test à la liqueur de Fehling donne :",
+          "type": "true_false",
+          "prompt": "Placée en milieu basique, l’amylase salivaire ne donne pas de précipité rouge brique à la liqueur de Fehling.",
           "options": [
-            "Un précipité immédiat",
-            "Pas de précipité rouge brique",
-            "Un faible précipité après une minute",
-            "Une coloration violette"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "À pH basique, l’amylase n’agit pas : aucun précipité rouge brique n’apparaît."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : en milieu basique, elle ne digère pas l’amidon ; son pH optimal est neutre."
         },
         {
           "id": "premiere_d_svt_l11_digestion_aliments_p03_q4",
-          "type": "mcq",
-          "prompt": "Le pH optimal de l’activité de l’amylase salivaire est :",
+          "type": "fill_words",
+          "prompt": "Le pH optimal de l’activité de l’amylase salivaire est un pH ___.",
           "options": [
-            "Un pH très acide",
-            "Un pH très basique",
-            "N’importe quel pH",
-            "Un pH neutre"
+            "neutre",
+            "très acide",
+            "très basique"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "C’est la conclusion de l’analyse de la première série d’expériences."
+          "correctAnswerIndex": 0,
+          "explanation": "À pH neutre, le précipité apparaît en une minute : c’est là que l’amylase salivaire est la plus active."
         },
         {
           "id": "premiere_d_svt_l11_digestion_aliments_p03_q5",
-          "type": "mcq",
-          "prompt": "La pepsine, enzyme de l’estomac, agit :",
+          "type": "fill_words",
+          "prompt": "La pepsine, enzyme de l’estomac, agit uniquement en milieu ___.",
           "options": [
-            "Uniquement dans un milieu neutre",
-            "Uniquement dans un milieu basique",
-            "Uniquement dans un milieu acide",
-            "Dans tous les milieux également"
+            "acide",
+            "neutre",
+            "basique"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L’amylase salivaire est inactive en milieu acide, alors que la pepsine n’agit qu’en milieu acide, comme celui de l’estomac."
+          "correctAnswerIndex": 0,
+          "explanation": "L’estomac est très acide (acide chlorhydrique) : la pepsine est adaptée à ce milieu."
         },
         {
           "id": "premiere_d_svt_l11_digestion_aliments_p03_q6",
@@ -953,16 +929,15 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
           "paragraphText": "• Température optimale : température à laquelle l’activité de l’enzyme est maximale ; pour l’amylase, elle est d’environ la température corporelle normale.\nLa leçon juge normal cet optimum, du fait que la température corporelle normale est de cet ordre.",
           "exercise": {
             "id": "premiere_d_svt_l11_digestion_aliments_p04_q4",
-            "type": "mcq",
-            "prompt": "La température optimale de l’amylase correspond environ à :",
+            "type": "fill_words",
+            "prompt": "La température optimale de l’amylase salivaire correspond à la température ___ normale.",
             "options": [
-              "La température de congélation",
-              "La température d’ébullition",
-              "La température ambiante la plus basse",
-              "La température corporelle normale"
+              "corporelle",
+              "d’ébullition",
+              "de congélation"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "C’est l’interprétation donnée pour la deuxième série d’expériences."
+            "correctAnswerIndex": 0,
+            "explanation": "L’activité est la plus rapide vers 37 °C, la température du corps."
           }
         },
         {
@@ -974,16 +949,15 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
           "paragraphText": "Les températures basses inactivent les enzymes, sans les détruire définitivement.\nLes températures élevées, au contraire, dénaturent ou détruisent les enzymes.",
           "exercise": {
             "id": "premiere_d_svt_l11_digestion_aliments_p04_q5",
-            "type": "mcq",
-            "prompt": "Les températures élevées agissent sur les enzymes en les :",
+            "type": "fill_words",
+            "prompt": "Les températures élevées ___ les enzymes.",
             "options": [
-              "Dénaturant ou en les détruisant",
-              "Inactivant temporairement seulement",
-              "Activant indéfiniment",
-              "Transformant en substrats"
+              "dénaturent",
+              "activent",
+              "multiplient"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est la distinction faite dans l’interprétation : inactivation par le froid, dénaturation par la chaleur."
+            "explanation": "La chaleur détruit la structure des enzymes : elles sont dénaturées, et cette perte d’activité est définitive."
           }
         },
         {
@@ -995,16 +969,14 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
           "paragraphText": "Piège : un tube contenant de l’amylase bouillie, replacé ensuite à température optimale, garde un test à l’eau iodée positif et une liqueur de Fehling négative.\nUne fois dénaturée par ébullition, l’enzyme ne digère plus l’amidon, contrairement à une enzyme seulement inactivée par le froid puis réchauffée.",
           "exercise": {
             "id": "premiere_d_svt_l11_digestion_aliments_p04_q6",
-            "type": "mcq",
-            "prompt": "Après ébullition puis retour à la température optimale, l’amylase bouillie :",
+            "type": "true_false",
+            "prompt": "Après ébullition puis retour à 37 °C, l’amylase salivaire retrouve toute son activité.",
             "options": [
-              "Retrouve toute son activité",
-              "Digère deux fois plus vite",
-              "Ne digère plus l’amidon, car elle est dénaturée",
-              "Se transforme en glucose"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L’amidon persiste avec une amylase bouillie : la chaleur l’a dénaturée de façon définitive."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle ne digère plus l’amidon, car l’ébullition l’a dénaturée de façon définitive."
           }
         },
         {
@@ -1082,42 +1054,38 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l11_digestion_aliments_p04_q4",
-          "type": "mcq",
-          "prompt": "La température optimale de l’amylase correspond environ à :",
+          "type": "fill_words",
+          "prompt": "La température optimale de l’amylase salivaire correspond à la température ___ normale.",
           "options": [
-            "La température de congélation",
-            "La température d’ébullition",
-            "La température ambiante la plus basse",
-            "La température corporelle normale"
+            "corporelle",
+            "d’ébullition",
+            "de congélation"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "C’est l’interprétation donnée pour la deuxième série d’expériences."
+          "correctAnswerIndex": 0,
+          "explanation": "L’activité est la plus rapide vers 37 °C, la température du corps."
         },
         {
           "id": "premiere_d_svt_l11_digestion_aliments_p04_q5",
-          "type": "mcq",
-          "prompt": "Les températures élevées agissent sur les enzymes en les :",
+          "type": "fill_words",
+          "prompt": "Les températures élevées ___ les enzymes.",
           "options": [
-            "Dénaturant ou en les détruisant",
-            "Inactivant temporairement seulement",
-            "Activant indéfiniment",
-            "Transformant en substrats"
+            "dénaturent",
+            "activent",
+            "multiplient"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est la distinction faite dans l’interprétation : inactivation par le froid, dénaturation par la chaleur."
+          "explanation": "La chaleur détruit la structure des enzymes : elles sont dénaturées, et cette perte d’activité est définitive."
         },
         {
           "id": "premiere_d_svt_l11_digestion_aliments_p04_q6",
-          "type": "mcq",
-          "prompt": "Après ébullition puis retour à la température optimale, l’amylase bouillie :",
+          "type": "true_false",
+          "prompt": "Après ébullition puis retour à 37 °C, l’amylase salivaire retrouve toute son activité.",
           "options": [
-            "Retrouve toute son activité",
-            "Digère deux fois plus vite",
-            "Ne digère plus l’amidon, car elle est dénaturée",
-            "Se transforme en glucose"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L’amidon persiste avec une amylase bouillie : la chaleur l’a dénaturée de façon définitive."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle ne digère plus l’amidon, car l’ébullition l’a dénaturée de façon définitive."
         },
         {
           "id": "premiere_d_svt_l11_digestion_aliments_p04_relier",
@@ -1194,16 +1162,15 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
           "paragraphText": "• Spécificité de substrat : chaque enzyme n’hydrolyse qu’un seul type d’aliment, son substrat.\nL’amylase, par exemple, n’agit que sur l’amidon cuit.",
           "exercise": {
             "id": "premiere_d_svt_l11_digestion_aliments_p05_q2",
-            "type": "mcq",
-            "prompt": "La spécificité de substrat signifie que l’amylase :",
+            "type": "fill_words",
+            "prompt": "La spécificité de substrat signifie que l’amylase n’agit que sur l’___ cuit.",
             "options": [
-              "Agit sur tous les aliments",
-              "N’agit que sur les protéines",
-              "N’agit que sur l’amidon cuit",
-              "Agit sans substrat"
+              "amidon",
+              "œuf",
+              "huile"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "C’est l’exemple donné dans l’interprétation et repris dans la conclusion générale."
+            "correctAnswerIndex": 0,
+            "explanation": "Chaque enzyme n’agit que sur un substrat précis : l’amylase agit sur l’amidon cuit, pas sur les protéines ni sur les lipides."
           }
         },
         {
@@ -1236,16 +1203,14 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
           "paragraphText": "Les enzymes agissent dans les conditions du vivant : en présence d’eau et dans des conditions de température et de pH très douces.\nLeurs optima de température et de pH sont situés dans ces conditions, et leur action dépend aussi de la nature de l’aliment.",
           "exercise": {
             "id": "premiere_d_svt_l11_digestion_aliments_p05_q4",
-            "type": "mcq",
-            "prompt": "Les enzymes agissent dans des conditions :",
+            "type": "true_false",
+            "prompt": "Les enzymes agissent dans des conditions douces de température et de pH, en présence d’eau.",
             "options": [
-              "Extrêmes de température et de pH",
-              "Sans eau obligatoirement",
-              "Uniquement à l’ébullition",
-              "Douces de température et de pH, en présence d’eau"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Ce sont les conditions du vivant listées dans l’interprétation."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : ce sont les conditions du milieu intérieur de l’organisme."
           }
         },
         {
@@ -1257,16 +1222,15 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
           "paragraphText": "La catalyse enzymatique commence par la formation d’un complexe enzyme-substrat.\nLe substrat se fixe sur un site de l’enzyme dont les caractéristiques le reconnaissent, puis l’enzyme le découpe en produits plus petits.",
           "exercise": {
             "id": "premiere_d_svt_l11_digestion_aliments_p05_q5",
-            "type": "mcq",
-            "prompt": "La catalyse enzymatique commence par la formation :",
+            "type": "fill_words",
+            "prompt": "La catalyse enzymatique commence par la formation d’un complexe enzyme-___.",
             "options": [
-              "D’un précipité rouge brique",
-              "D’une émulsion de lipides",
-              "D’un complexe enzyme-substrat",
-              "D’un sucre réducteur"
+              "substrat",
+              "produit",
+              "sucre"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La catalyse commence par la fixation du substrat sur le site actif : c’est le complexe enzyme-substrat."
+            "correctAnswerIndex": 0,
+            "explanation": "L’enzyme se fixe d’abord sur son substrat : il se forme un complexe enzyme-substrat, puis le substrat est transformé."
           }
         },
         {
@@ -1339,16 +1303,15 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l11_digestion_aliments_p05_q2",
-          "type": "mcq",
-          "prompt": "La spécificité de substrat signifie que l’amylase :",
+          "type": "fill_words",
+          "prompt": "La spécificité de substrat signifie que l’amylase n’agit que sur l’___ cuit.",
           "options": [
-            "Agit sur tous les aliments",
-            "N’agit que sur les protéines",
-            "N’agit que sur l’amidon cuit",
-            "Agit sans substrat"
+            "amidon",
+            "œuf",
+            "huile"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "C’est l’exemple donné dans l’interprétation et repris dans la conclusion générale."
+          "correctAnswerIndex": 0,
+          "explanation": "Chaque enzyme n’agit que sur un substrat précis : l’amylase agit sur l’amidon cuit, pas sur les protéines ni sur les lipides."
         },
         {
           "id": "premiere_d_svt_l11_digestion_aliments_p05_q3",
@@ -1365,29 +1328,26 @@ export const SVT_1ERE_D_L11_DIGESTION: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l11_digestion_aliments_p05_q4",
-          "type": "mcq",
-          "prompt": "Les enzymes agissent dans des conditions :",
+          "type": "true_false",
+          "prompt": "Les enzymes agissent dans des conditions douces de température et de pH, en présence d’eau.",
           "options": [
-            "Extrêmes de température et de pH",
-            "Sans eau obligatoirement",
-            "Uniquement à l’ébullition",
-            "Douces de température et de pH, en présence d’eau"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Ce sont les conditions du vivant listées dans l’interprétation."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : ce sont les conditions du milieu intérieur de l’organisme."
         },
         {
           "id": "premiere_d_svt_l11_digestion_aliments_p05_q5",
-          "type": "mcq",
-          "prompt": "La catalyse enzymatique commence par la formation :",
+          "type": "fill_words",
+          "prompt": "La catalyse enzymatique commence par la formation d’un complexe enzyme-___.",
           "options": [
-            "D’un précipité rouge brique",
-            "D’une émulsion de lipides",
-            "D’un complexe enzyme-substrat",
-            "D’un sucre réducteur"
+            "substrat",
+            "produit",
+            "sucre"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La catalyse commence par la fixation du substrat sur le site actif : c’est le complexe enzyme-substrat."
+          "correctAnswerIndex": 0,
+          "explanation": "L’enzyme se fixe d’abord sur son substrat : il se forme un complexe enzyme-substrat, puis le substrat est transformé."
         },
         {
           "id": "premiere_d_svt_l11_digestion_aliments_p05_q6",

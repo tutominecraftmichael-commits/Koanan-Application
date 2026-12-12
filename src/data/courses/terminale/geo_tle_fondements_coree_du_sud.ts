@@ -45,15 +45,15 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
           "paragraphText": "• Péninsule : terre entourée d'eau de trois côtés.\nLa Corée du Sud occupe la moitié sud de la péninsule coréenne.\nLa moitié nord est occupée par la Corée du Nord.\nCapitale : Séoul.",
           "exercise": {
             "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p01_q1",
-            "type": "mcq",
-            "prompt": "Quelle est la capitale de la Corée du Sud ?",
+            "type": "fill_words",
+            "prompt": "La capitale de la Corée du Sud est ___.",
             "options": [
+              "Séoul",
               "Pyongyang",
               "Busan",
-              "Séoul",
               "Tokyo"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Séoul est la capitale de la Corée du Sud. Pyongyang est celle de la Corée du Nord ; Busan est un grand port sud-coréen."
           }
         },
@@ -108,15 +108,15 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
           "paragraphText": "Les montagnes couvrent 70 % du territoire.\nLa chaîne du Taebaek longe toute la côte est ; le mont Seorak y est un site touristique protégé (réserve de biosphère de l'UNESCO).\nDes chaînes secondaires (Sobaek) s'allongent vers le sud-ouest.",
           "exercise": {
             "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p01_q4",
-            "type": "mcq",
-            "prompt": "Quelle part du territoire sud-coréen les montagnes occupent-elles ?",
+            "type": "fill_words",
+            "prompt": "Les montagnes occupent environ ___ % du territoire sud-coréen.",
             "options": [
-              "20 %",
-              "70 %",
-              "5 %",
-              "100 %"
+              "70",
+              "20",
+              "5",
+              "50"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La Corée du Sud est montagneuse à 70 %."
           }
         },
@@ -171,16 +171,14 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
           "paragraphText": "Le relief sud-coréen est très accidenté : 70 % de montagnes.\nC'est l'inverse de la Côte d'Ivoire, au relief plutôt plat.\nCe relief limite les terres cultivables : c'est une contrainte pour le développement.",
           "exercise": {
             "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p01_q7",
-            "type": "mcq",
-            "prompt": "Laquelle de ces affirmations sur le relief sud-coréen est vraie ?",
+            "type": "true_false",
+            "prompt": "Le relief sud-coréen est très accidenté, ce qui limite les terres cultivables.",
             "options": [
-              "Il est très accidenté et limite les terres cultivables",
-              "Il est très peu accidenté",
-              "Il est entièrement formé de plaines",
-              "Il ressemble au relief plat de la Côte d'Ivoire"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Avec 70 % de montagnes, le relief est une contrainte : les terres cultivables sont rares."
+            "explanation": "Vrai : les montagnes couvrent environ 70 % du territoire ; plaines et population se concentrent le long des côtes ouest et sud."
           }
         },
         {
@@ -219,15 +217,15 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p01_q1",
-          "type": "mcq",
-          "prompt": "Quelle est la capitale de la Corée du Sud ?",
+          "type": "fill_words",
+          "prompt": "La capitale de la Corée du Sud est ___.",
           "options": [
+            "Séoul",
             "Pyongyang",
             "Busan",
-            "Séoul",
             "Tokyo"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Séoul est la capitale de la Corée du Sud. Pyongyang est celle de la Corée du Nord ; Busan est un grand port sud-coréen."
         },
         {
@@ -258,15 +256,15 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p01_q4",
-          "type": "mcq",
-          "prompt": "Quelle part du territoire sud-coréen les montagnes occupent-elles ?",
+          "type": "fill_words",
+          "prompt": "Les montagnes occupent environ ___ % du territoire sud-coréen.",
           "options": [
-            "20 %",
-            "70 %",
-            "5 %",
-            "100 %"
+            "70",
+            "20",
+            "5",
+            "50"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La Corée du Sud est montagneuse à 70 %."
         },
         {
@@ -297,16 +295,14 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p01_q7",
-          "type": "mcq",
-          "prompt": "Laquelle de ces affirmations sur le relief sud-coréen est vraie ?",
+          "type": "true_false",
+          "prompt": "Le relief sud-coréen est très accidenté, ce qui limite les terres cultivables.",
           "options": [
-            "Il est très accidenté et limite les terres cultivables",
-            "Il est très peu accidenté",
-            "Il est entièrement formé de plaines",
-            "Il ressemble au relief plat de la Côte d'Ivoire"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Avec 70 % de montagnes, le relief est une contrainte : les terres cultivables sont rares."
+          "explanation": "Vrai : les montagnes couvrent environ 70 % du territoire ; plaines et population se concentrent le long des côtes ouest et sud."
         },
         {
           "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p01_relier",
@@ -361,15 +357,15 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
           "paragraphText": "• Climat continental : climat aux saisons très contrastées, avec des hivers froids et des étés chauds.\nC'est le climat principal de la Corée du Sud.\nL'été et l'hiver sont rudes ; le printemps et l'automne sont plus doux.",
           "exercise": {
             "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p02_q1",
-            "type": "mcq",
-            "prompt": "Quel est le climat principal de la Corée du Sud ?",
+            "type": "fill_words",
+            "prompt": "Le climat principal de la Corée du Sud est un climat ___.",
             "options": [
-              "Un climat équatorial",
-              "Un climat désertique",
-              "Un climat continental",
-              "Un climat tropical humide sans hiver"
+              "continental",
+              "équatorial",
+              "désertique",
+              "méditerranéen"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La Corée du Sud a surtout un climat continental, aux saisons très contrastées."
           }
         },
@@ -382,16 +378,14 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
           "paragraphText": "• Hiver (de décembre à mars) : froid et sec, de −5 °C à 5 °C.\n• Été (de juin à septembre) : chaud (20 °C à 26 °C) avec d'abondantes pluies de mousson.",
           "exercise": {
             "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p02_q2",
-            "type": "mcq",
-            "prompt": "Pourquoi l'été sud-coréen est-il très pluvieux ?",
+            "type": "true_false",
+            "prompt": "L'été sud-coréen est très pluvieux à cause des vents du désert.",
             "options": [
-              "À cause de la neige",
-              "À cause des vents du désert",
-              "À cause de l'altitude des plaines",
-              "À cause de la mousson"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La mousson apporte d'abondantes précipitations en été."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : l'été est très pluvieux à cause de la mousson."
           }
         },
         {
@@ -424,15 +418,15 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
           "paragraphText": "• Conifères : arbres à aiguilles, comme les pins et les sapins.\n• Arbres à feuilles caduques : arbres qui perdent leurs feuilles en hiver (chênes, érables, peupliers).\nDans les hautes montagnes dominent les conifères ; les plaines du sud portent bambous, lauriers et chênes verts.",
           "exercise": {
             "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p02_q4",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qu'un arbre à feuilles caduques ?",
+            "type": "fill_words",
+            "prompt": "Un arbre à feuilles ___ perd ses feuilles en hiver.",
             "options": [
-              "Un arbre qui garde ses aiguilles toute l'année",
-              "Un arbre qui perd ses feuilles en hiver",
-              "Un arbre qui ne pousse qu'en zone équatoriale",
-              "Un arbre sans racines"
+              "caduques",
+              "persistantes",
+              "épineuses",
+              "argentées"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "« Caduc » signifie qui tombe : ces arbres perdent leurs feuilles à la saison froide."
           }
         },
@@ -514,29 +508,27 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p02_q1",
-          "type": "mcq",
-          "prompt": "Quel est le climat principal de la Corée du Sud ?",
+          "type": "fill_words",
+          "prompt": "Le climat principal de la Corée du Sud est un climat ___.",
           "options": [
-            "Un climat équatorial",
-            "Un climat désertique",
-            "Un climat continental",
-            "Un climat tropical humide sans hiver"
+            "continental",
+            "équatorial",
+            "désertique",
+            "méditerranéen"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La Corée du Sud a surtout un climat continental, aux saisons très contrastées."
         },
         {
           "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p02_q2",
-          "type": "mcq",
-          "prompt": "Pourquoi l'été sud-coréen est-il très pluvieux ?",
+          "type": "true_false",
+          "prompt": "L'été sud-coréen est très pluvieux à cause des vents du désert.",
           "options": [
-            "À cause de la neige",
-            "À cause des vents du désert",
-            "À cause de l'altitude des plaines",
-            "À cause de la mousson"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La mousson apporte d'abondantes précipitations en été."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : l'été est très pluvieux à cause de la mousson."
         },
         {
           "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p02_q3",
@@ -553,15 +545,15 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p02_q4",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qu'un arbre à feuilles caduques ?",
+          "type": "fill_words",
+          "prompt": "Un arbre à feuilles ___ perd ses feuilles en hiver.",
           "options": [
-            "Un arbre qui garde ses aiguilles toute l'année",
-            "Un arbre qui perd ses feuilles en hiver",
-            "Un arbre qui ne pousse qu'en zone équatoriale",
-            "Un arbre sans racines"
+            "caduques",
+            "persistantes",
+            "épineuses",
+            "argentées"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "« Caduc » signifie qui tombe : ces arbres perdent leurs feuilles à la saison froide."
         },
         {
@@ -643,15 +635,15 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
           "paragraphText": "La Corée du Sud possède quelques gisements : houille, argent, zinc, tungstène, fer, kaolin.\nLeur poids économique est négligeable.\nLe pays ne peut donc pas fonder son développement sur ses mines.",
           "exercise": {
             "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p03_q1",
-            "type": "mcq",
-            "prompt": "Quelle est l'importance économique des ressources minières sud-coréennes ?",
+            "type": "fill_words",
+            "prompt": "L'importance économique des ressources minières sud-coréennes est ___.",
             "options": [
-              "Elles sont la première richesse du pays",
-              "Négligeable",
-              "Elles font de la Corée le 1er producteur mondial de fer",
-              "Elles financent tout le développement"
+              "négligeable",
+              "essentielle",
+              "considérable",
+              "mondiale"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Les gisements existent mais pèsent très peu : le sous-sol est pauvre."
           }
         },
@@ -685,15 +677,15 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
           "paragraphText": "Les fleuves naissent dans les hautes montagnes.\n• Le Nakdong, le plus long (521 km selon le PDF), coule du nord au sud.\n• Le Han (environ 500 km) traverse Séoul.\n• Puis le Geum, à l'ouest, et le Yeongsan, au sud-ouest.",
           "exercise": {
             "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p03_q3",
-            "type": "mcq",
-            "prompt": "Quel fleuve traverse la capitale Séoul ?",
+            "type": "fill_words",
+            "prompt": "Le fleuve ___ traverse Séoul, la capitale de la Corée du Sud.",
             "options": [
-              "Le Nakdong",
-              "Le Geum",
-              "Le Yeongsan",
-              "Le Han"
+              "Han",
+              "Nakdong",
+              "Geum",
+              "Yeongsan"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Le fleuve Han coupe Séoul en deux. Le Nakdong est le plus long fleuve du pays."
           }
         },
@@ -727,16 +719,14 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
           "paragraphText": "L'eau renforce le potentiel de développement :\n• activités portuaires et navigation ;\n• hydroélectricité ;\n• pêche industrielle ;\n• agriculture irriguée ;\n• loisirs.",
           "exercise": {
             "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p03_q5",
-            "type": "mcq",
-            "prompt": "Laquelle de ces activités utilise directement les fleuves pour produire de l'énergie ?",
+            "type": "true_false",
+            "prompt": "L'hydroélectricité utilise directement les fleuves pour produire de l'énergie.",
             "options": [
-              "L'extraction du kaolin",
-              "La sidérurgie",
-              "Le tourisme de montagne",
-              "L'hydroélectricité"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "L'hydroélectricité transforme la force de l'eau en électricité."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : les fleuves sud-coréens servent à produire de l'électricité grâce aux barrages."
           }
         },
         {
@@ -796,15 +786,15 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p03_q1",
-          "type": "mcq",
-          "prompt": "Quelle est l'importance économique des ressources minières sud-coréennes ?",
+          "type": "fill_words",
+          "prompt": "L'importance économique des ressources minières sud-coréennes est ___.",
           "options": [
-            "Elles sont la première richesse du pays",
-            "Négligeable",
-            "Elles font de la Corée le 1er producteur mondial de fer",
-            "Elles financent tout le développement"
+            "négligeable",
+            "essentielle",
+            "considérable",
+            "mondiale"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Les gisements existent mais pèsent très peu : le sous-sol est pauvre."
         },
         {
@@ -822,15 +812,15 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p03_q3",
-          "type": "mcq",
-          "prompt": "Quel fleuve traverse la capitale Séoul ?",
+          "type": "fill_words",
+          "prompt": "Le fleuve ___ traverse Séoul, la capitale de la Corée du Sud.",
           "options": [
-            "Le Nakdong",
-            "Le Geum",
-            "Le Yeongsan",
-            "Le Han"
+            "Han",
+            "Nakdong",
+            "Geum",
+            "Yeongsan"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Le fleuve Han coupe Séoul en deux. Le Nakdong est le plus long fleuve du pays."
         },
         {
@@ -848,16 +838,14 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p03_q5",
-          "type": "mcq",
-          "prompt": "Laquelle de ces activités utilise directement les fleuves pour produire de l'énergie ?",
+          "type": "true_false",
+          "prompt": "L'hydroélectricité utilise directement les fleuves pour produire de l'énergie.",
           "options": [
-            "L'extraction du kaolin",
-            "La sidérurgie",
-            "Le tourisme de montagne",
-            "L'hydroélectricité"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "L'hydroélectricité transforme la force de l'eau en électricité."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : les fleuves sud-coréens servent à produire de l'électricité grâce aux barrages."
         },
         {
           "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p03_q6",
@@ -925,15 +913,15 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
           "paragraphText": "• Capital humain : ensemble des connaissances, compétences et qualités de la population, qui la rendent productive.\nIl se développe surtout par l'éducation et la formation.",
           "exercise": {
             "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p04_q1",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que le capital humain ?",
+            "type": "fill_words",
+            "prompt": "Le capital ___ désigne les connaissances et les compétences de la population.",
             "options": [
-              "L'argent placé dans les banques",
-              "Les connaissances et compétences de la population",
-              "Les ressources du sous-sol",
-              "Le nombre d'usines d'un pays"
+              "humain",
+              "financier",
+              "naturel",
+              "foncier"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Le capital humain désigne le savoir et les compétences des hommes, développés par l'éducation."
           }
         },
@@ -946,16 +934,14 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
           "paragraphText": "Les indicateurs sociaux sont excellents : espérance de vie de 82 ans, alphabétisation de 100 % (2020).\nMais la natalité est très faible : la croissance démographique recule.\nLe vieillissement de la main-d'œuvre commence à peser sur l'activité économique.",
           "exercise": {
             "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p04_q2",
-            "type": "mcq",
-            "prompt": "Quel problème démographique la Corée du Sud connaît-elle ?",
+            "type": "true_false",
+            "prompt": "La Corée du Sud connaît une natalité trop forte.",
             "options": [
-              "Une natalité trop forte",
-              "Le vieillissement de sa population",
-              "Une population trop jeune",
-              "Une mortalité infantile très élevée"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La natalité est très basse : la population vieillit et la main-d'œuvre aussi."
+            "explanation": "Faux : son problème démographique est le vieillissement de sa population."
           }
         },
         {
@@ -1009,15 +995,15 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
           "paragraphText": "Elle commence dès la libération, en 1945, avec l'appui des États-Unis.\nElle est portée par les présidents Syngman Rhee (1948-1960) et Park Chung-hee (1963-1979).\nRésultat : l'alphabétisation passe de 22 % en 1945 à près de 88 % en 1970.",
           "exercise": {
             "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p04_q5",
-            "type": "mcq",
-            "prompt": "Comment évolue le taux d'alphabétisation entre 1945 et 1970 ?",
+            "type": "fill_words",
+            "prompt": "En Corée du Sud, entre 1945 et 1970, le taux d'alphabétisation passe de 22 % à près de ___ %.",
             "options": [
-              "De 88 % à 22 %",
-              "De 4,5 % à 45 %",
-              "De 22 % à près de 88 %",
-              "Il reste stable à 50 %"
+              "88",
+              "45",
+              "50",
+              "30"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "L'alphabétisation passe de 22 % à près de 88 % en 25 ans grâce à la révolution éducative."
           }
         },
@@ -1099,29 +1085,27 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p04_q1",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que le capital humain ?",
+          "type": "fill_words",
+          "prompt": "Le capital ___ désigne les connaissances et les compétences de la population.",
           "options": [
-            "L'argent placé dans les banques",
-            "Les connaissances et compétences de la population",
-            "Les ressources du sous-sol",
-            "Le nombre d'usines d'un pays"
+            "humain",
+            "financier",
+            "naturel",
+            "foncier"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Le capital humain désigne le savoir et les compétences des hommes, développés par l'éducation."
         },
         {
           "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p04_q2",
-          "type": "mcq",
-          "prompt": "Quel problème démographique la Corée du Sud connaît-elle ?",
+          "type": "true_false",
+          "prompt": "La Corée du Sud connaît une natalité trop forte.",
           "options": [
-            "Une natalité trop forte",
-            "Le vieillissement de sa population",
-            "Une population trop jeune",
-            "Une mortalité infantile très élevée"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La natalité est très basse : la population vieillit et la main-d'œuvre aussi."
+          "explanation": "Faux : son problème démographique est le vieillissement de sa population."
         },
         {
           "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p04_q3",
@@ -1151,15 +1135,15 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p04_q5",
-          "type": "mcq",
-          "prompt": "Comment évolue le taux d'alphabétisation entre 1945 et 1970 ?",
+          "type": "fill_words",
+          "prompt": "En Corée du Sud, entre 1945 et 1970, le taux d'alphabétisation passe de 22 % à près de ___ %.",
           "options": [
-            "De 88 % à 22 %",
-            "De 4,5 % à 45 %",
-            "De 22 % à près de 88 %",
-            "Il reste stable à 50 %"
+            "88",
+            "45",
+            "50",
+            "30"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "L'alphabétisation passe de 22 % à près de 88 % en 25 ans grâce à la révolution éducative."
         },
         {
@@ -1241,15 +1225,15 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
           "paragraphText": "La Corée a été colonisée par le Japon de 1910 à août 1945.\nLa libération du 15 août 1945 est fêtée chaque année.\nCette période a laissé une forêt dégradée, mais aussi une première expérience scolaire et industrielle.",
           "exercise": {
             "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p05_q1",
-            "type": "mcq",
-            "prompt": "Pendant quelle période la Corée a-t-elle été colonisée par le Japon ?",
+            "type": "fill_words",
+            "prompt": "La Corée a été colonisée par le Japon de 1910 à ___.",
             "options": [
-              "De 1953 à 1961",
-              "De 1963 à 1979",
-              "De 1945 à 1953",
-              "De 1910 à 1945"
+              "1945",
+              "1953",
+              "1961",
+              "1979"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "La colonisation japonaise dure de 1910 à août 1945."
           }
         },
@@ -1262,16 +1246,14 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
           "paragraphText": "Dans le contexte de la guerre froide et de la lutte contre le communisme, les États-Unis deviennent le principal allié de la Corée du Sud.\nIls lui assurent une protection militaire et un soutien économique massif (dons et prêts).",
           "exercise": {
             "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p05_q2",
-            "type": "mcq",
-            "prompt": "Pourquoi les États-Unis ont-ils soutenu la Corée du Sud ?",
+            "type": "true_false",
+            "prompt": "Les États-Unis ont soutenu la Corée du Sud pour lutter contre le communisme pendant la guerre froide.",
             "options": [
-              "Pour coloniser la péninsule",
-              "Pour lutter contre le communisme pendant la guerre froide",
-              "Pour acheter son pétrole",
-              "Parce que la Corée du Sud était communiste"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Face à la Corée du Nord communiste, la Corée du Sud est un allié clé des États-Unis."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : entre 1953 et 1961, l'aide américaine finance même 70 % des importations sud-coréennes."
           }
         },
         {
@@ -1367,15 +1349,15 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
           "paragraphText": "• Chaebol : grand conglomérat sud-coréen qui regroupe des entreprises de domaines variés, puissant au niveau national et international.\nExemple : Samsung (électronique).\nL'État facilite la structuration de l'économie autour de ces groupes.",
           "exercise": {
             "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p05_q7",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qu'un chaebol ?",
+            "type": "fill_words",
+            "prompt": "En Corée du Sud, un ___ est un grand conglomérat d'entreprises de domaines variés.",
             "options": [
-              "Un petit atelier artisanal",
-              "Un ministère chargé des exportations",
-              "Une coopérative agricole",
-              "Un grand conglomérat d'entreprises de domaines variés"
+              "chaebol",
+              "kolkhoze",
+              "kibboutz",
+              "sovkhoze"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Les chaebols sont de grands groupes diversifiés, comme Samsung."
           }
         },
@@ -1415,29 +1397,27 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p05_q1",
-          "type": "mcq",
-          "prompt": "Pendant quelle période la Corée a-t-elle été colonisée par le Japon ?",
+          "type": "fill_words",
+          "prompt": "La Corée a été colonisée par le Japon de 1910 à ___.",
           "options": [
-            "De 1953 à 1961",
-            "De 1963 à 1979",
-            "De 1945 à 1953",
-            "De 1910 à 1945"
+            "1945",
+            "1953",
+            "1961",
+            "1979"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "La colonisation japonaise dure de 1910 à août 1945."
         },
         {
           "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p05_q2",
-          "type": "mcq",
-          "prompt": "Pourquoi les États-Unis ont-ils soutenu la Corée du Sud ?",
+          "type": "true_false",
+          "prompt": "Les États-Unis ont soutenu la Corée du Sud pour lutter contre le communisme pendant la guerre froide.",
           "options": [
-            "Pour coloniser la péninsule",
-            "Pour lutter contre le communisme pendant la guerre froide",
-            "Pour acheter son pétrole",
-            "Parce que la Corée du Sud était communiste"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Face à la Corée du Nord communiste, la Corée du Sud est un allié clé des États-Unis."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : entre 1953 et 1961, l'aide américaine finance même 70 % des importations sud-coréennes."
         },
         {
           "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p05_q3",
@@ -1493,15 +1473,15 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p05_q7",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qu'un chaebol ?",
+          "type": "fill_words",
+          "prompt": "En Corée du Sud, un ___ est un grand conglomérat d'entreprises de domaines variés.",
           "options": [
-            "Un petit atelier artisanal",
-            "Un ministère chargé des exportations",
-            "Une coopérative agricole",
-            "Un grand conglomérat d'entreprises de domaines variés"
+            "chaebol",
+            "kolkhoze",
+            "kibboutz",
+            "sovkhoze"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Les chaebols sont de grands groupes diversifiés, comme Samsung."
         },
         {
@@ -1557,16 +1537,14 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
           "paragraphText": "• Substitution aux importations : produire sur place ce qu'on importait.\nDe 1953 à 1961, Syngman Rhee reconstruit le pays après la guerre.\nOn développe des industries légères, à main-d'œuvre peu qualifiée.",
           "exercise": {
             "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p06_q1",
-            "type": "mcq",
-            "prompt": "Quelle phase correspond aux années 1953-1961 ?",
+            "type": "true_false",
+            "prompt": "En Corée du Sud, les années 1953-1961 correspondent à la phase des industries lourdes.",
             "options": [
-              "L'exportation audacieuse",
-              "Les industries lourdes",
-              "La substitution aux importations",
-              "L'électronique grand public"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Après l'armistice de 1953, on remplace d'abord les importations par une production locale."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : 1953-1961 est la phase de substitution aux importations (les « trois blancs ») ; les industries lourdes viennent à la 3e phase."
           }
         },
         {
@@ -1578,15 +1556,15 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
           "paragraphText": "Pendant la première phase, l'agriculture développe les « trois blancs » : le coton, le sucre et la farine.\nLa pêche et l'agroalimentaire progressent aussi.\nPuis viennent la confection, le tissage et la production de fils.",
           "exercise": {
             "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p06_q2",
-            "type": "mcq",
-            "prompt": "Quels sont les « trois blancs » de la première phase ?",
+            "type": "fill_words",
+            "prompt": "Les « trois blancs » de la première phase sud-coréenne sont le coton, le sucre et la ___.",
             "options": [
-              "Le riz, le sel et le lait",
-              "Le coton, le sucre et la farine",
-              "L'acier, le ciment et le verre",
-              "Le coton, le riz et le sel"
+              "farine",
+              "soie",
+              "laine",
+              "chaux"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Les « trois blancs » sont le coton, le sucre et la farine."
           }
         },
@@ -1641,15 +1619,15 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
           "paragraphText": "Le PDF cite Samsung (électronique) et POSCO (sidérurgie) comme des chaebols.\nPrécision : Samsung est bien un chaebol privé, mais POSCO a été créée en 1968 comme entreprise publique, puis privatisée en 2000.\nLes deux illustrent l'étroite coopération entre l'État et les grandes entreprises.",
           "exercise": {
             "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p06_q5",
-            "type": "mcq",
-            "prompt": "Dans quel secteur la POSCO est-elle spécialisée ?",
+            "type": "fill_words",
+            "prompt": "L'entreprise sud-coréenne POSCO est spécialisée dans la ___.",
             "options": [
-              "L'électronique grand public",
-              "La sidérurgie",
-              "Le textile",
-              "La pêche industrielle"
+              "sidérurgie",
+              "pêche",
+              "confection",
+              "chimie"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "POSCO (Pohang Iron and Steel Company) produit de l'acier : c'est la sidérurgie."
           }
         },
@@ -1731,28 +1709,26 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p06_q1",
-          "type": "mcq",
-          "prompt": "Quelle phase correspond aux années 1953-1961 ?",
+          "type": "true_false",
+          "prompt": "En Corée du Sud, les années 1953-1961 correspondent à la phase des industries lourdes.",
           "options": [
-            "L'exportation audacieuse",
-            "Les industries lourdes",
-            "La substitution aux importations",
-            "L'électronique grand public"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Après l'armistice de 1953, on remplace d'abord les importations par une production locale."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : 1953-1961 est la phase de substitution aux importations (les « trois blancs ») ; les industries lourdes viennent à la 3e phase."
         },
         {
           "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p06_q2",
-          "type": "mcq",
-          "prompt": "Quels sont les « trois blancs » de la première phase ?",
+          "type": "fill_words",
+          "prompt": "Les « trois blancs » de la première phase sud-coréenne sont le coton, le sucre et la ___.",
           "options": [
-            "Le riz, le sel et le lait",
-            "Le coton, le sucre et la farine",
-            "L'acier, le ciment et le verre",
-            "Le coton, le riz et le sel"
+            "farine",
+            "soie",
+            "laine",
+            "chaux"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Les « trois blancs » sont le coton, le sucre et la farine."
         },
         {
@@ -1783,15 +1759,15 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p06_q5",
-          "type": "mcq",
-          "prompt": "Dans quel secteur la POSCO est-elle spécialisée ?",
+          "type": "fill_words",
+          "prompt": "L'entreprise sud-coréenne POSCO est spécialisée dans la ___.",
           "options": [
-            "L'électronique grand public",
-            "La sidérurgie",
-            "Le textile",
-            "La pêche industrielle"
+            "sidérurgie",
+            "pêche",
+            "confection",
+            "chimie"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "POSCO (Pohang Iron and Steel Company) produit de l'acier : c'est la sidérurgie."
         },
         {
@@ -1894,16 +1870,16 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
           "paragraphText": "« Qualité de vie très élevée ; cependant, recul démographique. »\n• Qualité de vie : espérance de vie de 82 ans, alphabétisation de 100 %, chômage de 4,9 %.\n• Recul : natalité de 0,59 % à peine supérieure à la mortalité de 0,57 % ; croissance de −0,24 % par an.",
           "exercise": {
             "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p07_q2",
-            "type": "mcq",
-            "prompt": "Des données sur la Corée du Sud indiquent : espérance de vie de 82 ans, alphabétisation de 100 %, chômage de 4,9 % et croissance démographique de −0,24 % par an. Quel chiffre montre le recul démographique ?",
+            "type": "fill_words",
+            "prompt": "En Corée du Sud, une croissance démographique de −0,24 % par an est le signe d'un ___ démographique.",
             "options": [
-              "Une espérance de vie de 82 ans",
-              "Un taux d'alphabétisation de 100 %",
-              "Un taux de chômage de 4,9 %",
-              "Une croissance démographique de −0,24 % par an"
+              "recul",
+              "essor",
+              "boom",
+              "équilibre"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Une croissance négative signifie que la population diminue. Les autres chiffres montrent la qualité de vie."
+            "correctAnswerIndex": 0,
+            "explanation": "Une croissance négative signifie que la population diminue : c'est un recul démographique."
           }
         },
         {
@@ -1978,13 +1954,13 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
           "paragraphText": "Pour montrer que le modèle s'est construit par étapes, cite les trois phases avec leurs dates :\n• 1953-1961 : substitution aux importations ;\n• 1961-1973 : exportation audacieuse ;\n• 1973-1980 : industries lourdes.",
           "exercise": {
             "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p07_q6",
-            "type": "mcq",
-            "prompt": "Quel argument prouve que le modèle sud-coréen s'est construit « par étapes successives » ?",
+            "type": "fill_words",
+            "prompt": "Le modèle sud-coréen s'est construit par étapes : substitution aux importations, exportation, puis industries ___.",
             "options": [
-              "La succession de trois phases : substitution, exportation, industries lourdes",
-              "La création de Séoul comme capitale",
-              "L'existence de deux mers",
-              "Le climat continental"
+              "lourdes",
+              "légères",
+              "artisanales",
+              "agricoles"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Les trois phases datées montrent une construction progressive du modèle."
@@ -1999,16 +1975,14 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
           "paragraphText": "L'État sud-coréen entretient une étroite collaboration avec les grandes entreprises.\nIl planifie, finance et oriente leurs investissements.\nCette politique interventionniste a été décisive dans l'ascension du pays.",
           "exercise": {
             "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p07_q7",
-            "type": "mcq",
-            "prompt": "Laquelle de ces affirmations sur le rôle de l'État est vraie ?",
+            "type": "true_false",
+            "prompt": "L'État sud-coréen a étroitement collaboré avec les grandes entreprises.",
             "options": [
-              "L'État sud-coréen n'est jamais intervenu dans l'économie",
-              "Les chaebols sont des petites entreprises artisanales",
-              "La politique des « trois blancs » date de la 3e phase",
-              "L'État a étroitement collaboré avec les grandes entreprises"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La collaboration entre l'État et les chaebols est un pilier du modèle sud-coréen."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c'est un État-développeur, qui oriente l'économie et soutient les chaebols."
           }
         },
         {
@@ -2060,16 +2034,16 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p07_q2",
-          "type": "mcq",
-          "prompt": "Des données sur la Corée du Sud indiquent : espérance de vie de 82 ans, alphabétisation de 100 %, chômage de 4,9 % et croissance démographique de −0,24 % par an. Quel chiffre montre le recul démographique ?",
+          "type": "fill_words",
+          "prompt": "En Corée du Sud, une croissance démographique de −0,24 % par an est le signe d'un ___ démographique.",
           "options": [
-            "Une espérance de vie de 82 ans",
-            "Un taux d'alphabétisation de 100 %",
-            "Un taux de chômage de 4,9 %",
-            "Une croissance démographique de −0,24 % par an"
+            "recul",
+            "essor",
+            "boom",
+            "équilibre"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Une croissance négative signifie que la population diminue. Les autres chiffres montrent la qualité de vie."
+          "correctAnswerIndex": 0,
+          "explanation": "Une croissance négative signifie que la population diminue : c'est un recul démographique."
         },
         {
           "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p07_q3",
@@ -2112,29 +2086,27 @@ export const GEO_TLE_T2_L01_FONDEMENTS_COREE_DU_SUD: CurriculumChapter = {
         },
         {
           "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p07_q6",
-          "type": "mcq",
-          "prompt": "Quel argument prouve que le modèle sud-coréen s'est construit « par étapes successives » ?",
+          "type": "fill_words",
+          "prompt": "Le modèle sud-coréen s'est construit par étapes : substitution aux importations, exportation, puis industries ___.",
           "options": [
-            "La succession de trois phases : substitution, exportation, industries lourdes",
-            "La création de Séoul comme capitale",
-            "L'existence de deux mers",
-            "Le climat continental"
+            "lourdes",
+            "légères",
+            "artisanales",
+            "agricoles"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Les trois phases datées montrent une construction progressive du modèle."
         },
         {
           "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p07_q7",
-          "type": "mcq",
-          "prompt": "Laquelle de ces affirmations sur le rôle de l'État est vraie ?",
+          "type": "true_false",
+          "prompt": "L'État sud-coréen a étroitement collaboré avec les grandes entreprises.",
           "options": [
-            "L'État sud-coréen n'est jamais intervenu dans l'économie",
-            "Les chaebols sont des petites entreprises artisanales",
-            "La politique des « trois blancs » date de la 3e phase",
-            "L'État a étroitement collaboré avec les grandes entreprises"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La collaboration entre l'État et les chaebols est un pilier du modèle sud-coréen."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c'est un État-développeur, qui oriente l'économie et soutient les chaebols."
         },
         {
           "id": "terminale_hg_geographie_t2_l01_fondements_developpement_coree_du_sud_p07_relier",

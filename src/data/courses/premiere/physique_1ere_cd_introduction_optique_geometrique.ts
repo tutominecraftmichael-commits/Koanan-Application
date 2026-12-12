@@ -43,16 +43,14 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           "paragraphText": "• Source primaire de lumière : source qui produit la lumière qu'elle émet.\nExemples : le Soleil et la lampe électrique allumée ; dans les deux cas, la lumière est fabriquée par la source elle-même.",
           "exercise": {
             "id": "premiere_c_physique_l11_introduction_optique_geometrique_p01_q1",
-            "type": "mcq",
-            "prompt": "Une source primaire de lumière est une source qui :",
+            "type": "true_false",
+            "prompt": "Une source primaire de lumière produit la lumière qu’elle émet.",
             "options": [
-              "Produit la lumière qu'elle émet",
-              "Diffuse la lumière reçue",
-              "Est sensible à la lumière",
-              "Réfléchit toute la lumière reçue"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Une source primaire produit elle-même sa lumière, comme le Soleil ou une lampe allumée."
+            "explanation": "Vrai : exemples, le Soleil, une bougie, une lampe allumée."
           }
         },
         {
@@ -64,16 +62,15 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           "paragraphText": "• Source secondaire de lumière : source qui diffuse la lumière qu'elle reçoit d'une source primaire.\nExemples : la Lune et une chaise ; éclairées par le Soleil, elles renvoient une partie de cette lumière vers nos yeux.",
           "exercise": {
             "id": "premiere_c_physique_l11_introduction_optique_geometrique_p01_q2",
-            "type": "mcq",
-            "prompt": "La Lune est une source secondaire de lumière parce qu'elle :",
+            "type": "fill_words",
+            "prompt": "La Lune est une source ___ de lumière.",
             "options": [
-              "Produit sa propre lumière",
-              "Diffuse la lumière qu'elle reçoit du Soleil",
-              "Est un récepteur photosensible",
-              "Émet des rayons ultraviolets"
+              "secondaire",
+              "primaire",
+              "artificielle"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La Lune ne produit pas de lumière : elle diffuse celle du Soleil. Dire que « la Lune est une source primaire » est donc faux."
+            "correctAnswerIndex": 0,
+            "explanation": "Elle diffuse la lumière qu’elle reçoit du Soleil."
           }
         },
         {
@@ -106,16 +103,15 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           "paragraphText": "Exemples de récepteurs : l'œil, la chlorophylle, le capteur d'une caméra et la photorésistance.\nQuand on voit l'éclair d'un orage, le récepteur mis en jeu est l'œil de l'observateur.",
           "exercise": {
             "id": "premiere_c_physique_l11_introduction_optique_geometrique_p01_q4",
-            "type": "mcq",
-            "prompt": "Lequel de ces objets est un récepteur de lumière ?",
+            "type": "fill_words",
+            "prompt": "La ___ est un récepteur de lumière.",
             "options": [
-              "La Lune",
-              "Un miroir",
-              "Une chaise éclairée",
-              "La photorésistance"
+              "photorésistance",
+              "Lune",
+              "bougie"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La photorésistance voit sa résistance changer sous l'éclairement : c'est un récepteur. Les trois autres sont des sources secondaires."
+            "correctAnswerIndex": 0,
+            "explanation": "Sa résistance change sous l’action de la lumière."
           }
         },
         {
@@ -196,29 +192,26 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
       "exercises": [
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p01_q1",
-          "type": "mcq",
-          "prompt": "Une source primaire de lumière est une source qui :",
+          "type": "true_false",
+          "prompt": "Une source primaire de lumière produit la lumière qu’elle émet.",
           "options": [
-            "Produit la lumière qu'elle émet",
-            "Diffuse la lumière reçue",
-            "Est sensible à la lumière",
-            "Réfléchit toute la lumière reçue"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Une source primaire produit elle-même sa lumière, comme le Soleil ou une lampe allumée."
+          "explanation": "Vrai : exemples, le Soleil, une bougie, une lampe allumée."
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p01_q2",
-          "type": "mcq",
-          "prompt": "La Lune est une source secondaire de lumière parce qu'elle :",
+          "type": "fill_words",
+          "prompt": "La Lune est une source ___ de lumière.",
           "options": [
-            "Produit sa propre lumière",
-            "Diffuse la lumière qu'elle reçoit du Soleil",
-            "Est un récepteur photosensible",
-            "Émet des rayons ultraviolets"
+            "secondaire",
+            "primaire",
+            "artificielle"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La Lune ne produit pas de lumière : elle diffuse celle du Soleil. Dire que « la Lune est une source primaire » est donc faux."
+          "correctAnswerIndex": 0,
+          "explanation": "Elle diffuse la lumière qu’elle reçoit du Soleil."
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p01_q3",
@@ -235,16 +228,15 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p01_q4",
-          "type": "mcq",
-          "prompt": "Lequel de ces objets est un récepteur de lumière ?",
+          "type": "fill_words",
+          "prompt": "La ___ est un récepteur de lumière.",
           "options": [
-            "La Lune",
-            "Un miroir",
-            "Une chaise éclairée",
-            "La photorésistance"
+            "photorésistance",
+            "Lune",
+            "bougie"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La photorésistance voit sa résistance changer sous l'éclairement : c'est un récepteur. Les trois autres sont des sources secondaires."
+          "correctAnswerIndex": 0,
+          "explanation": "Sa résistance change sous l’action de la lumière."
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p01_q5",
@@ -353,16 +345,15 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           "paragraphText": "Tout milieu de propagation est caractérisé par son indice de réfraction, noté $n$.\nValeurs usuelles : air $1{,}00$ ; eau $1{,}33$ ; alcool $1{,}36$ ; verre entre $1{,}50$ et $1{,}70$.",
           "exercise": {
             "id": "premiere_c_physique_l11_introduction_optique_geometrique_p02_q2",
-            "type": "mcq",
-            "prompt": "L'indice de réfraction de l'eau vaut :",
+            "type": "fill_words",
+            "prompt": "L’indice de réfraction de l’eau vaut ___.",
             "options": [
-              "$1{,}00$",
-              "$1{,}50$",
-              "$1{,}33$",
-              "$1{,}36$"
+              "1,33",
+              "1,50",
+              "1,00"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L'eau a pour indice $n = 1{,}33$ ; $1{,}36$ est l'indice de l'alcool et $1{,}00$ celui de l'air."
+            "correctAnswerIndex": 0,
+            "explanation": "Le verre a un indice d’environ 1,5 et l’air d’environ 1,00."
           }
         },
         {
@@ -395,16 +386,15 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           "paragraphText": "La relation à retenir est $n = \\frac{c}{v}$ : l'indice est le rapport de la célérité dans le vide à la célérité dans le milieu.\nOn en tire, selon la grandeur cherchée, $v = \\frac{c}{n}$ ou $c = n \\times v$.",
           "exercise": {
             "id": "premiere_c_physique_l11_introduction_optique_geometrique_p02_q4",
-            "type": "mcq",
-            "prompt": "L'indice de réfraction d'un milieu est lié aux célérités par la relation :",
+            "type": "fill_words",
+            "prompt": "L’indice de réfraction d’un milieu vaut n = c ___ v.",
             "options": [
-              "$n = \\frac{v}{c}$",
-              "$n = c \\times v$",
-              "$n = \\frac{c}{v}$",
-              "$n = c - v$"
+              "÷",
+              "×",
+              "−"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "n = c/v : l'indice est le rapport de la célérité dans le vide à la célérité dans le milieu, d'où v = c/n."
+            "correctAnswerIndex": 0,
+            "explanation": "n = c / v, où v est la vitesse de la lumière dans le milieu."
           }
         },
         {
@@ -437,16 +427,14 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           "paragraphText": "Piège : l'indice n'est pas une vitesse. Comme $v = \\frac{c}{n}$, un indice élevé correspond à une célérité faible dans le milieu.\nAinsi, avec $n = 1{,}33$, la lumière va moins vite dans l'eau ($2{,}25 \\times 10^8$ m/s) que dans le vide.",
           "exercise": {
             "id": "premiere_c_physique_l11_introduction_optique_geometrique_p02_q6",
-            "type": "mcq",
-            "prompt": "Quand l'indice de réfraction d'un milieu augmente, la vitesse de la lumière dans ce milieu :",
+            "type": "true_false",
+            "prompt": "Quand l’indice de réfraction d’un milieu augmente, la vitesse de la lumière dans ce milieu augmente.",
             "options": [
-              "Augmente",
-              "Reste égale à $c$",
-              "Dépasse $c$",
-              "Diminue, car $v = \\frac{c}{n}$"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "D'après $n = \\frac{c}{v}$, $v$ et $n$ varient en sens inverse : le verre ($n$ jusqu'à $1{,}70$) ralentit plus la lumière que l'eau ($1{,}33$)."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle diminue, car v = c / n."
           }
         },
         {
@@ -498,16 +486,15 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p02_q2",
-          "type": "mcq",
-          "prompt": "L'indice de réfraction de l'eau vaut :",
+          "type": "fill_words",
+          "prompt": "L’indice de réfraction de l’eau vaut ___.",
           "options": [
-            "$1{,}00$",
-            "$1{,}50$",
-            "$1{,}33$",
-            "$1{,}36$"
+            "1,33",
+            "1,50",
+            "1,00"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L'eau a pour indice $n = 1{,}33$ ; $1{,}36$ est l'indice de l'alcool et $1{,}00$ celui de l'air."
+          "correctAnswerIndex": 0,
+          "explanation": "Le verre a un indice d’environ 1,5 et l’air d’environ 1,00."
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p02_q3",
@@ -524,16 +511,15 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p02_q4",
-          "type": "mcq",
-          "prompt": "L'indice de réfraction d'un milieu est lié aux célérités par la relation :",
+          "type": "fill_words",
+          "prompt": "L’indice de réfraction d’un milieu vaut n = c ___ v.",
           "options": [
-            "$n = \\frac{v}{c}$",
-            "$n = c \\times v$",
-            "$n = \\frac{c}{v}$",
-            "$n = c - v$"
+            "÷",
+            "×",
+            "−"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "n = c/v : l'indice est le rapport de la célérité dans le vide à la célérité dans le milieu, d'où v = c/n."
+          "correctAnswerIndex": 0,
+          "explanation": "n = c / v, où v est la vitesse de la lumière dans le milieu."
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p02_q5",
@@ -550,16 +536,14 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p02_q6",
-          "type": "mcq",
-          "prompt": "Quand l'indice de réfraction d'un milieu augmente, la vitesse de la lumière dans ce milieu :",
+          "type": "true_false",
+          "prompt": "Quand l’indice de réfraction d’un milieu augmente, la vitesse de la lumière dans ce milieu augmente.",
           "options": [
-            "Augmente",
-            "Reste égale à $c$",
-            "Dépasse $c$",
-            "Diminue, car $v = \\frac{c}{n}$"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "D'après $n = \\frac{c}{v}$, $v$ et $n$ varient en sens inverse : le verre ($n$ jusqu'à $1{,}70$) ralentit plus la lumière que l'eau ($1{,}33$)."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle diminue, car v = c / n."
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p02_relier",
@@ -615,16 +599,14 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           "paragraphText": "Dans un milieu homogène, la lumière se propage en ligne droite : c'est le principe de propagation rectiligne.\nPour un milieu transparent homogène et isotrope, le chemin suivi est en outre indépendant du sens de propagation.",
           "exercise": {
             "id": "premiere_c_physique_l11_introduction_optique_geometrique_p03_q1",
-            "type": "mcq",
-            "prompt": "Dans un milieu homogène, la lumière se propage :",
+            "type": "true_false",
+            "prompt": "Dans un milieu homogène, la lumière se propage en ligne droite.",
             "options": [
-              "En ligne droite",
-              "En décrivant des courbes",
-              "Uniquement dans le vide",
-              "En revenant toujours vers la source"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est le principe de propagation rectiligne : dans un milieu homogène, la lumière va en ligne droite."
+            "explanation": "Vrai : c’est le principe de la propagation rectiligne."
           }
         },
         {
@@ -657,16 +639,15 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           "paragraphText": "• Faisceau lumineux : ensemble de rayons lumineux provenant d'une même source.\nDire qu'« un faisceau provient toujours d'une source primaire » est faux : les rayons peuvent aussi partir d'une source secondaire qui diffuse.",
           "exercise": {
             "id": "premiere_c_physique_l11_introduction_optique_geometrique_p03_q3",
-            "type": "mcq",
-            "prompt": "Un faisceau lumineux est :",
+            "type": "fill_words",
+            "prompt": "Un ensemble de rayons lumineux provenant d’une même source forme un ___ lumineux.",
             "options": [
-              "Un rayon unique très intense",
-              "L'ensemble des rayons provenant de sources différentes",
-              "Un ensemble de rayons lumineux provenant d'une même source",
-              "Une zone d'ombre"
+              "faisceau",
+              "spectre",
+              "foyer"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Un faisceau est un ensemble de rayons issus d'une même source."
+            "correctAnswerIndex": 0,
+            "explanation": "Un faisceau peut être parallèle, convergent ou divergent."
           }
         },
         {
@@ -678,16 +659,15 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           "paragraphText": "On distingue trois faisceaux selon la disposition des rayons.\n• Parallèle : les rayons restent parallèles entre eux.\n• Convergent : les rayons se dirigent vers un même point.\n• Divergent : les rayons s'écartent à partir de la source.",
           "exercise": {
             "id": "premiere_c_physique_l11_introduction_optique_geometrique_p03_q4",
-            "type": "mcq",
-            "prompt": "Un faisceau dont les rayons s'écartent les uns des autres à partir de la source est un faisceau :",
+            "type": "fill_words",
+            "prompt": "Un faisceau dont les rayons s’écartent à partir de la source est dit ___.",
             "options": [
-              "Parallèle",
-              "Convergent",
-              "Rectiligne",
-              "Divergent"
+              "divergent",
+              "convergent",
+              "parallèle"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Divergent quand les rayons s'écartent, convergent quand ils se rejoignent, parallèle quand ils gardent la même direction."
+            "correctAnswerIndex": 0,
+            "explanation": "Un faisceau convergent, lui, concentre ses rayons en un point."
           }
         },
         {
@@ -768,16 +748,14 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
       "exercises": [
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p03_q1",
-          "type": "mcq",
-          "prompt": "Dans un milieu homogène, la lumière se propage :",
+          "type": "true_false",
+          "prompt": "Dans un milieu homogène, la lumière se propage en ligne droite.",
           "options": [
-            "En ligne droite",
-            "En décrivant des courbes",
-            "Uniquement dans le vide",
-            "En revenant toujours vers la source"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est le principe de propagation rectiligne : dans un milieu homogène, la lumière va en ligne droite."
+          "explanation": "Vrai : c’est le principe de la propagation rectiligne."
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p03_q2",
@@ -794,29 +772,27 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p03_q3",
-          "type": "mcq",
-          "prompt": "Un faisceau lumineux est :",
+          "type": "fill_words",
+          "prompt": "Un ensemble de rayons lumineux provenant d’une même source forme un ___ lumineux.",
           "options": [
-            "Un rayon unique très intense",
-            "L'ensemble des rayons provenant de sources différentes",
-            "Un ensemble de rayons lumineux provenant d'une même source",
-            "Une zone d'ombre"
+            "faisceau",
+            "spectre",
+            "foyer"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Un faisceau est un ensemble de rayons issus d'une même source."
+          "correctAnswerIndex": 0,
+          "explanation": "Un faisceau peut être parallèle, convergent ou divergent."
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p03_q4",
-          "type": "mcq",
-          "prompt": "Un faisceau dont les rayons s'écartent les uns des autres à partir de la source est un faisceau :",
+          "type": "fill_words",
+          "prompt": "Un faisceau dont les rayons s’écartent à partir de la source est dit ___.",
           "options": [
-            "Parallèle",
-            "Convergent",
-            "Rectiligne",
-            "Divergent"
+            "divergent",
+            "convergent",
+            "parallèle"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Divergent quand les rayons s'écartent, convergent quand ils se rejoignent, parallèle quand ils gardent la même direction."
+          "correctAnswerIndex": 0,
+          "explanation": "Un faisceau convergent, lui, concentre ses rayons en un point."
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p03_q5",
@@ -930,16 +906,15 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           "paragraphText": "• Fréquence $N$ : nombre de périodes par seconde, d'expression $N = \\frac{1}{T}$.\nSon unité est le hertz (Hz) ; la période $T$ s'exprime en secondes.",
           "exercise": {
             "id": "premiere_c_physique_l11_introduction_optique_geometrique_p04_q2",
-            "type": "mcq",
-            "prompt": "La fréquence d'une onde est le nombre de périodes par seconde ; elle s'exprime par :",
+            "type": "fill_words",
+            "prompt": "La fréquence d’une onde, N = 1 / T, s’exprime en ___.",
             "options": [
-              "$N = T$",
-              "$N = \\frac{1}{T}$, en hertz",
-              "$N = c \\times T$",
-              "$N = \\frac{T}{c}$"
+              "hertz",
+              "secondes",
+              "mètres"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "N = 1/T, nombre de périodes par seconde, en hertz."
+            "correctAnswerIndex": 0,
+            "explanation": "La période T s’exprime en secondes."
           }
         },
         {
@@ -951,16 +926,15 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           "paragraphText": "• Longueur d'onde $\\lambda$ : distance parcourue par l'onde pendant une période.\nSon unité est le mètre ; dans le vide, $\\lambda = \\frac{c}{N}$.",
           "exercise": {
             "id": "premiere_c_physique_l11_introduction_optique_geometrique_p04_q3",
-            "type": "mcq",
-            "prompt": "La longueur d'onde λ d'une onde est :",
+            "type": "fill_words",
+            "prompt": "La longueur d’onde est la distance parcourue par l’onde pendant une ___.",
             "options": [
-              "La distance parcourue pendant une seconde",
-              "Le nombre de périodes par seconde",
-              "La distance parcourue par l'onde pendant une période",
-              "La durée d'une période"
+              "période",
+              "seconde",
+              "minute"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "λ est la distance parcourue pendant une période ; le nombre de périodes par seconde est la fréquence, et la durée d'une période est T."
+            "correctAnswerIndex": 0,
+            "explanation": "λ = v × T."
           }
         },
         {
@@ -1014,16 +988,14 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           "paragraphText": "Piège : en changeant de milieu, ce n'est pas la fréquence qui varie. En effet, lorsqu'une onde passe d'un milieu à un autre en changeant de vitesse, sa longueur d'onde varie, même si sa fréquence reste la même.\nC'est pour cela que $\\lambda' = \\frac{\\lambda}{n}$ alors que $N$ est inchangée.",
           "exercise": {
             "id": "premiere_c_physique_l11_introduction_optique_geometrique_p04_q6",
-            "type": "mcq",
-            "prompt": "Quand une onde lumineuse passe du vide dans l'alcool, la grandeur qui reste inchangée est :",
+            "type": "true_false",
+            "prompt": "Quand une onde lumineuse passe du vide dans l’alcool, sa fréquence change.",
             "options": [
-              "Sa longueur d'onde",
-              "Sa fréquence",
-              "Sa célérité",
-              "Son indice"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "En changeant de milieu, la fréquence reste la même, la longueur d'onde et la célérité varient."
+            "explanation": "Faux : sa fréquence reste la même ; ce sont sa vitesse et sa longueur d’onde qui changent."
           }
         },
         {
@@ -1075,29 +1047,27 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p04_q2",
-          "type": "mcq",
-          "prompt": "La fréquence d'une onde est le nombre de périodes par seconde ; elle s'exprime par :",
+          "type": "fill_words",
+          "prompt": "La fréquence d’une onde, N = 1 / T, s’exprime en ___.",
           "options": [
-            "$N = T$",
-            "$N = \\frac{1}{T}$, en hertz",
-            "$N = c \\times T$",
-            "$N = \\frac{T}{c}$"
+            "hertz",
+            "secondes",
+            "mètres"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "N = 1/T, nombre de périodes par seconde, en hertz."
+          "correctAnswerIndex": 0,
+          "explanation": "La période T s’exprime en secondes."
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p04_q3",
-          "type": "mcq",
-          "prompt": "La longueur d'onde λ d'une onde est :",
+          "type": "fill_words",
+          "prompt": "La longueur d’onde est la distance parcourue par l’onde pendant une ___.",
           "options": [
-            "La distance parcourue pendant une seconde",
-            "Le nombre de périodes par seconde",
-            "La distance parcourue par l'onde pendant une période",
-            "La durée d'une période"
+            "période",
+            "seconde",
+            "minute"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "λ est la distance parcourue pendant une période ; le nombre de périodes par seconde est la fréquence, et la durée d'une période est T."
+          "correctAnswerIndex": 0,
+          "explanation": "λ = v × T."
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p04_q4",
@@ -1127,16 +1097,14 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p04_q6",
-          "type": "mcq",
-          "prompt": "Quand une onde lumineuse passe du vide dans l'alcool, la grandeur qui reste inchangée est :",
+          "type": "true_false",
+          "prompt": "Quand une onde lumineuse passe du vide dans l’alcool, sa fréquence change.",
           "options": [
-            "Sa longueur d'onde",
-            "Sa fréquence",
-            "Sa célérité",
-            "Son indice"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "En changeant de milieu, la fréquence reste la même, la longueur d'onde et la célérité varient."
+          "explanation": "Faux : sa fréquence reste la même ; ce sont sa vitesse et sa longueur d’onde qui changent."
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p04_relier",
@@ -1198,16 +1166,15 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           "paragraphText": "• Lumière monochromatique : lumière constituée d'une seule couleur, caractérisée par une longueur d'onde $\\lambda$.\nUne source laser, par exemple, émet une lumière monochromatique.",
           "exercise": {
             "id": "premiere_c_physique_l11_introduction_optique_geometrique_p05_q1",
-            "type": "mcq",
-            "prompt": "Une lumière monochromatique est une lumière :",
+            "type": "fill_words",
+            "prompt": "Une lumière formée d’une seule couleur est dite ___.",
             "options": [
-              "Constituée d'une seule couleur, caractérisée par une longueur d'onde",
-              "Composée de toutes les couleurs",
-              "Toujours blanche",
-              "Sans longueur d'onde"
+              "monochromatique",
+              "polychromatique",
+              "blanche"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Monochromatique signifie « une seule couleur » : une seule longueur d'onde."
+            "explanation": "Elle est caractérisée par une seule longueur d’onde (exemple : un laser)."
           }
         },
         {
@@ -1240,16 +1207,14 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           "paragraphText": "La lumière blanche est un ensemble d'ondes lumineuses de longueurs d'onde différentes.\nElle est donc polychromatique, à l'opposé d'une lumière monochromatique.",
           "exercise": {
             "id": "premiere_c_physique_l11_introduction_optique_geometrique_p05_q3",
-            "type": "mcq",
-            "prompt": "La lumière blanche est une lumière polychromatique parce qu'elle est :",
+            "type": "true_false",
+            "prompt": "La lumière blanche est une lumière polychromatique.",
             "options": [
-              "Formée d'une seule longueur d'onde",
-              "Toujours produite par un laser",
-              "Un ensemble d'ondes lumineuses de longueurs d'onde différentes",
-              "Invisible"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Plusieurs longueurs d'onde, donc plusieurs couleurs : la lumière blanche est polychromatique."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : elle est formée d’ondes de longueurs d’onde différentes."
           }
         },
         {
@@ -1303,16 +1268,15 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           "paragraphText": "Piège : sur l'échelle des couleurs, les petites longueurs d'onde sont du côté du violet et les grandes du côté du rouge.\nDans le vide, 400 nm correspond à la couleur violette et 750 nm à la couleur rouge.",
           "exercise": {
             "id": "premiere_c_physique_l11_introduction_optique_geometrique_p05_q6",
-            "type": "mcq",
-            "prompt": "Dans le vide, les radiations de 400 nm et de 750 nm correspondent respectivement à :",
+            "type": "fill_words",
+            "prompt": "Dans le vide, une radiation de 400 nm est de couleur ___.",
             "options": [
-              "La couleur rouge et la couleur violette",
-              "La couleur violette et la couleur rouge",
-              "La couleur verte et la couleur jaune",
-              "Deux radiations invisibles"
+              "violette",
+              "rouge",
+              "verte"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le violet est à 400 nm (petites λ), le rouge à 750 nm (grandes λ)."
+            "correctAnswerIndex": 0,
+            "explanation": "400 nm : violet ; vers 750 nm : rouge."
           }
         },
         {
@@ -1351,16 +1315,15 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
       "exercises": [
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p05_q1",
-          "type": "mcq",
-          "prompt": "Une lumière monochromatique est une lumière :",
+          "type": "fill_words",
+          "prompt": "Une lumière formée d’une seule couleur est dite ___.",
           "options": [
-            "Constituée d'une seule couleur, caractérisée par une longueur d'onde",
-            "Composée de toutes les couleurs",
-            "Toujours blanche",
-            "Sans longueur d'onde"
+            "monochromatique",
+            "polychromatique",
+            "blanche"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Monochromatique signifie « une seule couleur » : une seule longueur d'onde."
+          "explanation": "Elle est caractérisée par une seule longueur d’onde (exemple : un laser)."
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p05_q2",
@@ -1377,16 +1340,14 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p05_q3",
-          "type": "mcq",
-          "prompt": "La lumière blanche est une lumière polychromatique parce qu'elle est :",
+          "type": "true_false",
+          "prompt": "La lumière blanche est une lumière polychromatique.",
           "options": [
-            "Formée d'une seule longueur d'onde",
-            "Toujours produite par un laser",
-            "Un ensemble d'ondes lumineuses de longueurs d'onde différentes",
-            "Invisible"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Plusieurs longueurs d'onde, donc plusieurs couleurs : la lumière blanche est polychromatique."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : elle est formée d’ondes de longueurs d’onde différentes."
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p05_q4",
@@ -1416,16 +1377,15 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p05_q6",
-          "type": "mcq",
-          "prompt": "Dans le vide, les radiations de 400 nm et de 750 nm correspondent respectivement à :",
+          "type": "fill_words",
+          "prompt": "Dans le vide, une radiation de 400 nm est de couleur ___.",
           "options": [
-            "La couleur rouge et la couleur violette",
-            "La couleur violette et la couleur rouge",
-            "La couleur verte et la couleur jaune",
-            "Deux radiations invisibles"
+            "violette",
+            "rouge",
+            "verte"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le violet est à 400 nm (petites λ), le rouge à 750 nm (grandes λ)."
+          "correctAnswerIndex": 0,
+          "explanation": "400 nm : violet ; vers 750 nm : rouge."
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p05_relier",

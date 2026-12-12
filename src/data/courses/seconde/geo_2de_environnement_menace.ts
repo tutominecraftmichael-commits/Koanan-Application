@@ -65,16 +65,14 @@ export const GEO_2DE_T2_L03_ENVIRONNEMENT_MENACE: CurriculumChapter = {
           "paragraphText": "L'agriculture sur brûlis consiste à brûler la végétation pour préparer un champ.\nAvec les feux de brousse incontrôlés et les cultures extensives, elle détruit de vastes surfaces de forêt.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l03_environnement_menace_p01_q2",
-            "type": "mcq",
-            "prompt": "Pourquoi l'agriculture sur brûlis dégrade-t-elle l'environnement ?",
+            "type": "true_false",
+            "prompt": "L'agriculture sur brûlis dégrade l'environnement, car elle détruit la végétation en la brûlant.",
             "options": [
-              "Parce qu'elle détruit la végétation en la brûlant pour faire des champs",
-              "Parce qu'elle consiste à faire tourner les cultures d'une année à l'autre",
-              "Parce qu'elle utilise trop d'eau d'irrigation dans les champs",
-              "Parce qu'elle oblige à planter des arbres chaque année"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Brûler la végétation détruit la forêt et appauvrit le sol."
+            "explanation": "Vrai : on brûle la végétation pour faire des champs, ce qui détruit la forêt et appauvrit le sol."
           }
         },
         {
@@ -128,15 +126,15 @@ export const GEO_2DE_T2_L03_ENVIRONNEMENT_MENACE: CurriculumChapter = {
           "paragraphText": "L'orpaillage clandestin (recherche illégale d'or) :\n• détruit le couvert végétal (pistes, campements) ;\n• abîme le sol (décapage, trous) ;\n• pollue les eaux avec le mercure et d'autres produits chimiques.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l03_environnement_menace_p01_q5",
-            "type": "mcq",
-            "prompt": "Quel produit utilisé par l'orpaillage clandestin pollue les cours d'eau ?",
+            "type": "fill_words",
+            "prompt": "L'orpaillage clandestin pollue les cours d'eau avec le ___.",
             "options": [
-              "Le sel de cuisine",
-              "Le mercure",
-              "L'engrais naturel",
-              "Le charbon de bois"
+              "mercure",
+              "sel",
+              "charbon",
+              "sable"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Les orpailleurs utilisent le mercure pour récupérer l'or : il empoisonne l'eau."
           }
         },
@@ -149,15 +147,15 @@ export const GEO_2DE_T2_L03_ENVIRONNEMENT_MENACE: CurriculumChapter = {
           "paragraphText": "Le braconnage est la chasse illégale : sans permis, en cachette et en grande quantité.\nAvec les feux de brousse, il menace les espèces animales.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l03_environnement_menace_p01_q6",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que le braconnage ?",
+            "type": "fill_words",
+            "prompt": "La chasse illégale, sans permis et excessive, s'appelle le ___.",
             "options": [
-              "La chasse autorisée pendant la saison ouverte",
-              "L'élevage d'animaux sauvages en enclos",
-              "La pêche dans les eaux d'un parc national autorisée par l'État",
-              "La chasse illégale, sans permis et excessive"
+              "braconnage",
+              "défrichage",
+              "reboisement",
+              "pâturage"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Le braconnage est une chasse illégale qui décime la faune."
           }
         },
@@ -199,16 +197,14 @@ export const GEO_2DE_T2_L03_ENVIRONNEMENT_MENACE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t2_l03_environnement_menace_p01_q2",
-          "type": "mcq",
-          "prompt": "Pourquoi l'agriculture sur brûlis dégrade-t-elle l'environnement ?",
+          "type": "true_false",
+          "prompt": "L'agriculture sur brûlis dégrade l'environnement, car elle détruit la végétation en la brûlant.",
           "options": [
-            "Parce qu'elle détruit la végétation en la brûlant pour faire des champs",
-            "Parce qu'elle consiste à faire tourner les cultures d'une année à l'autre",
-            "Parce qu'elle utilise trop d'eau d'irrigation dans les champs",
-            "Parce qu'elle oblige à planter des arbres chaque année"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Brûler la végétation détruit la forêt et appauvrit le sol."
+          "explanation": "Vrai : on brûle la végétation pour faire des champs, ce qui détruit la forêt et appauvrit le sol."
         },
         {
           "id": "seconde_a_hg_geographie_t2_l03_environnement_menace_p01_q3",
@@ -238,28 +234,28 @@ export const GEO_2DE_T2_L03_ENVIRONNEMENT_MENACE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t2_l03_environnement_menace_p01_q5",
-          "type": "mcq",
-          "prompt": "Quel produit utilisé par l'orpaillage clandestin pollue les cours d'eau ?",
+          "type": "fill_words",
+          "prompt": "L'orpaillage clandestin pollue les cours d'eau avec le ___.",
           "options": [
-            "Le sel de cuisine",
-            "Le mercure",
-            "L'engrais naturel",
-            "Le charbon de bois"
+            "mercure",
+            "sel",
+            "charbon",
+            "sable"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Les orpailleurs utilisent le mercure pour récupérer l'or : il empoisonne l'eau."
         },
         {
           "id": "seconde_a_hg_geographie_t2_l03_environnement_menace_p01_q6",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que le braconnage ?",
+          "type": "fill_words",
+          "prompt": "La chasse illégale, sans permis et excessive, s'appelle le ___.",
           "options": [
-            "La chasse autorisée pendant la saison ouverte",
-            "L'élevage d'animaux sauvages en enclos",
-            "La pêche dans les eaux d'un parc national autorisée par l'État",
-            "La chasse illégale, sans permis et excessive"
+            "braconnage",
+            "défrichage",
+            "reboisement",
+            "pâturage"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Le braconnage est une chasse illégale qui décime la faune."
         },
         {
@@ -346,16 +342,14 @@ export const GEO_2DE_T2_L03_ENVIRONNEMENT_MENACE: CurriculumChapter = {
           "paragraphText": "Certaines dégradations ont des causes naturelles :\n• l'érosion côtière (la mer ronge la côte) ;\n• les inondations ;\n• les glissements de terrain.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l03_environnement_menace_p02_q3",
-            "type": "mcq",
-            "prompt": "Lequel de ces facteurs de dégradation est naturel ?",
+            "type": "true_false",
+            "prompt": "Le braconnage est un facteur naturel de dégradation de l'environnement.",
             "options": [
-              "Le braconnage",
-              "L'urbanisation anarchique",
-              "L'érosion côtière",
-              "Les rejets des usines"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L'érosion côtière est un phénomène naturel ; les trois autres sont humains."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : le braconnage est une cause humaine ; l'érosion côtière, elle, est un facteur naturel."
           }
         },
         {
@@ -388,13 +382,13 @@ export const GEO_2DE_T2_L03_ENVIRONNEMENT_MENACE: CurriculumChapter = {
           "paragraphText": "Construire dans un bas-fond, sur une pente instable ou sur une canalisation d'évacuation expose aux inondations et aux glissements de terrain.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l03_environnement_menace_p02_q5",
-            "type": "mcq",
-            "prompt": "Pourquoi est-il dangereux de construire dans un bas-fond ?",
+            "type": "fill_words",
+            "prompt": "Construire dans un ___ est dangereux, car la zone est exposée aux inondations.",
             "options": [
-              "Parce que la zone est exposée aux inondations",
-              "Parce que la zone est trop éloignée de l'eau",
-              "Parce que le sol y est trop sec pour bâtir",
-              "Parce que les bas-fonds sont réservés aux usines"
+              "bas-fond",
+              "plateau",
+              "sommet",
+              "désert"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Les bas-fonds recueillent les eaux de pluie : ils sont inondables."
@@ -409,13 +403,13 @@ export const GEO_2DE_T2_L03_ENVIRONNEMENT_MENACE: CurriculumChapter = {
           "paragraphText": "Les catastrophes naturelles modifient l'environnement, mais lentement.\nL'homme, par ses nombreuses activités et la croissance de la population, est le principal agent de destruction de l'environnement.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l03_environnement_menace_p02_q6",
-            "type": "mcq",
-            "prompt": "Qui est le principal responsable de la dégradation de l'environnement ivoirien ?",
+            "type": "fill_words",
+            "prompt": "Le principal responsable de la dégradation de l'environnement ivoirien est l'___, par ses nombreuses activités.",
             "options": [
-              "L'homme, par ses nombreuses activités",
-              "Les catastrophes naturelles uniquement",
-              "Les animaux sauvages des forêts",
-              "Le climat, qui change seul sans cause"
+              "homme",
+              "éléphant",
+              "océan",
+              "harmattan"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Les causes naturelles existent, mais l'homme reste le principal destructeur."
@@ -472,16 +466,14 @@ export const GEO_2DE_T2_L03_ENVIRONNEMENT_MENACE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t2_l03_environnement_menace_p02_q3",
-          "type": "mcq",
-          "prompt": "Lequel de ces facteurs de dégradation est naturel ?",
+          "type": "true_false",
+          "prompt": "Le braconnage est un facteur naturel de dégradation de l'environnement.",
           "options": [
-            "Le braconnage",
-            "L'urbanisation anarchique",
-            "L'érosion côtière",
-            "Les rejets des usines"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L'érosion côtière est un phénomène naturel ; les trois autres sont humains."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : le braconnage est une cause humaine ; l'érosion côtière, elle, est un facteur naturel."
         },
         {
           "id": "seconde_a_hg_geographie_t2_l03_environnement_menace_p02_q4",
@@ -498,26 +490,26 @@ export const GEO_2DE_T2_L03_ENVIRONNEMENT_MENACE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t2_l03_environnement_menace_p02_q5",
-          "type": "mcq",
-          "prompt": "Pourquoi est-il dangereux de construire dans un bas-fond ?",
+          "type": "fill_words",
+          "prompt": "Construire dans un ___ est dangereux, car la zone est exposée aux inondations.",
           "options": [
-            "Parce que la zone est exposée aux inondations",
-            "Parce que la zone est trop éloignée de l'eau",
-            "Parce que le sol y est trop sec pour bâtir",
-            "Parce que les bas-fonds sont réservés aux usines"
+            "bas-fond",
+            "plateau",
+            "sommet",
+            "désert"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Les bas-fonds recueillent les eaux de pluie : ils sont inondables."
         },
         {
           "id": "seconde_a_hg_geographie_t2_l03_environnement_menace_p02_q6",
-          "type": "mcq",
-          "prompt": "Qui est le principal responsable de la dégradation de l'environnement ivoirien ?",
+          "type": "fill_words",
+          "prompt": "Le principal responsable de la dégradation de l'environnement ivoirien est l'___, par ses nombreuses activités.",
           "options": [
-            "L'homme, par ses nombreuses activités",
-            "Les catastrophes naturelles uniquement",
-            "Les animaux sauvages des forêts",
-            "Le climat, qui change seul sans cause"
+            "homme",
+            "éléphant",
+            "océan",
+            "harmattan"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Les causes naturelles existent, mais l'homme reste le principal destructeur."
@@ -564,16 +556,16 @@ export const GEO_2DE_T2_L03_ENVIRONNEMENT_MENACE: CurriculumChapter = {
           "paragraphText": "La forêt ivoirienne couvrait :\n• 12 millions d'hectares en 1956 ;\n• 9 millions en 1965 ;\n• 3 millions en 1991.\nAujourd'hui, elle est estimée à moins de 3 millions d'hectares.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l03_environnement_menace_p03_q1",
-            "type": "mcq",
-            "prompt": "Quelle superficie la forêt ivoirienne couvrait-elle en 1956 ?",
+            "type": "fill_words",
+            "prompt": "En 1956, la forêt ivoirienne couvrait ___ millions d'hectares.",
             "options": [
-              "3 millions d'hectares",
-              "9 millions d'hectares",
-              "12 millions d'hectares",
-              "30 millions d'hectares"
+              "12",
+              "3",
+              "9",
+              "30"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "12 millions d'hectares en 1956, 3 millions seulement en 1991."
+            "correctAnswerIndex": 0,
+            "explanation": "12 millions d'hectares en 1956, environ 3 millions en 1991 : les trois quarts ont disparu."
           }
         },
         {
@@ -648,16 +640,14 @@ export const GEO_2DE_T2_L03_ENVIRONNEMENT_MENACE: CurriculumChapter = {
           "paragraphText": "La mer ronge la côte, et la montée du niveau de la mer aggrave le phénomène.\nLe village de Lahou-Kpanda, sur le littoral, a presque disparu.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l03_environnement_menace_p03_q5",
-            "type": "mcq",
-            "prompt": "Quel village ivoirien a presque disparu à cause de l'érosion côtière ?",
+            "type": "true_false",
+            "prompt": "Le village de Lahou-Kpanda a presque disparu à cause de l'érosion côtière.",
             "options": [
-              "Lahou-Kpanda",
-              "Waraniéné",
-              "Kong",
-              "Tortiya"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Lahou-Kpanda, sur la côte, a été presque englouti par la mer."
+            "explanation": "Vrai : la mer a avancé et presque englouti Lahou-Kpanda."
           }
         },
         {
@@ -690,15 +680,15 @@ export const GEO_2DE_T2_L03_ENVIRONNEMENT_MENACE: CurriculumChapter = {
           "paragraphText": "Attention : la déforestation est la disparition de la forêt, pas de la savane.\nEt le réchauffement climatique est provoqué par les gaz à effet de serre (comme le CO₂), qui retiennent la chaleur.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l03_environnement_menace_p03_q7",
-            "type": "mcq",
-            "prompt": "Quelle est la principale cause du réchauffement climatique ?",
+            "type": "fill_words",
+            "prompt": "La principale cause du réchauffement climatique est l'augmentation des gaz à effet de ___, comme le CO₂.",
             "options": [
-              "La disparition de la savane dans le nord",
-              "L'augmentation des gaz à effet de serre comme le CO₂",
-              "La montée de la Lune au-dessus de l'horizon",
-              "L'excès de pluie dans le sud du pays"
+              "serre",
+              "vent",
+              "pluie",
+              "mer"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Les gaz à effet de serre (CO₂, méthane) retiennent la chaleur et réchauffent la planète."
           }
         }
@@ -706,16 +696,16 @@ export const GEO_2DE_T2_L03_ENVIRONNEMENT_MENACE: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_hg_geographie_t2_l03_environnement_menace_p03_q1",
-          "type": "mcq",
-          "prompt": "Quelle superficie la forêt ivoirienne couvrait-elle en 1956 ?",
+          "type": "fill_words",
+          "prompt": "En 1956, la forêt ivoirienne couvrait ___ millions d'hectares.",
           "options": [
-            "3 millions d'hectares",
-            "9 millions d'hectares",
-            "12 millions d'hectares",
-            "30 millions d'hectares"
+            "12",
+            "3",
+            "9",
+            "30"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "12 millions d'hectares en 1956, 3 millions seulement en 1991."
+          "correctAnswerIndex": 0,
+          "explanation": "12 millions d'hectares en 1956, environ 3 millions en 1991 : les trois quarts ont disparu."
         },
         {
           "id": "seconde_a_hg_geographie_t2_l03_environnement_menace_p03_q2",
@@ -758,16 +748,14 @@ export const GEO_2DE_T2_L03_ENVIRONNEMENT_MENACE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t2_l03_environnement_menace_p03_q5",
-          "type": "mcq",
-          "prompt": "Quel village ivoirien a presque disparu à cause de l'érosion côtière ?",
+          "type": "true_false",
+          "prompt": "Le village de Lahou-Kpanda a presque disparu à cause de l'érosion côtière.",
           "options": [
-            "Lahou-Kpanda",
-            "Waraniéné",
-            "Kong",
-            "Tortiya"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Lahou-Kpanda, sur la côte, a été presque englouti par la mer."
+          "explanation": "Vrai : la mer a avancé et presque englouti Lahou-Kpanda."
         },
         {
           "id": "seconde_a_hg_geographie_t2_l03_environnement_menace_p03_q6",
@@ -784,15 +772,15 @@ export const GEO_2DE_T2_L03_ENVIRONNEMENT_MENACE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t2_l03_environnement_menace_p03_q7",
-          "type": "mcq",
-          "prompt": "Quelle est la principale cause du réchauffement climatique ?",
+          "type": "fill_words",
+          "prompt": "La principale cause du réchauffement climatique est l'augmentation des gaz à effet de ___, comme le CO₂.",
           "options": [
-            "La disparition de la savane dans le nord",
-            "L'augmentation des gaz à effet de serre comme le CO₂",
-            "La montée de la Lune au-dessus de l'horizon",
-            "L'excès de pluie dans le sud du pays"
+            "serre",
+            "vent",
+            "pluie",
+            "mer"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Les gaz à effet de serre (CO₂, méthane) retiennent la chaleur et réchauffent la planète."
         }
       ]
@@ -845,15 +833,15 @@ export const GEO_2DE_T2_L03_ENVIRONNEMENT_MENACE: CurriculumChapter = {
           "paragraphText": "Un bidonville est un quartier précaire, fait d'habitations de fortune, souvent sans eau courante, sans électricité ni assainissement.\nLes bidonvilles se multiplient avec l'urbanisation incontrôlée.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l03_environnement_menace_p04_q2",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qu'un bidonville ?",
+            "type": "fill_words",
+            "prompt": "Un ___ est un quartier précaire d'habitations de fortune, sans équipements.",
             "options": [
-              "Un quartier résidentiel moderne et bien équipé",
-              "Une zone industrielle éloignée des habitations",
-              "Un espace vert aménagé au cœur de la ville",
-              "Un quartier précaire d'habitations de fortune, sans équipements"
+              "bidonville",
+              "lotissement",
+              "jardin",
+              "parc"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Le bidonville est un quartier précaire, sans eau, électricité ni assainissement."
           }
         },
@@ -908,16 +896,14 @@ export const GEO_2DE_T2_L03_ENVIRONNEMENT_MENACE: CurriculumChapter = {
           "paragraphText": "La croissance rapide des villes et le manque de routes provoquent des embouteillages.\nIls augmentent la pollution de l'air et le temps perdu.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l03_environnement_menace_p04_q5",
-            "type": "mcq",
-            "prompt": "Quelle est une conséquence des embouteillages en ville ?",
+            "type": "true_false",
+            "prompt": "Les embouteillages en ville font baisser la pollution de l'air.",
             "options": [
-              "L'augmentation de la pollution de l'air",
-              "La baisse du nombre de véhicules",
-              "La disparition des gaz d'échappement",
-              "La création d'espaces verts"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Des moteurs qui tournent longtemps rejettent davantage de fumées."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : les embouteillages augmentent la pollution de l'air, à cause des gaz d'échappement."
           }
         },
         {
@@ -929,15 +915,15 @@ export const GEO_2DE_T2_L03_ENVIRONNEMENT_MENACE: CurriculumChapter = {
           "paragraphText": "L'insalubrité favorise des maladies :\n• le paludisme (moustiques dans les eaux stagnantes) ;\n• le choléra, la dysenterie, la fièvre typhoïde (eau et aliments souillés).",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l03_environnement_menace_p04_q6",
-            "type": "mcq",
-            "prompt": "Quelle maladie est favorisée par les eaux stagnantes où se reproduisent les moustiques ?",
+            "type": "fill_words",
+            "prompt": "Les eaux stagnantes, où se reproduisent les moustiques, favorisent le ___.",
             "options": [
-              "La rougeole",
-              "Le diabète",
-              "La varicelle",
-              "Le paludisme"
+              "paludisme",
+              "diabète",
+              "rhume",
+              "cancer"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Le moustique se reproduit dans l'eau stagnante et transmet le paludisme."
           }
         },
@@ -979,15 +965,15 @@ export const GEO_2DE_T2_L03_ENVIRONNEMENT_MENACE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t2_l03_environnement_menace_p04_q2",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qu'un bidonville ?",
+          "type": "fill_words",
+          "prompt": "Un ___ est un quartier précaire d'habitations de fortune, sans équipements.",
           "options": [
-            "Un quartier résidentiel moderne et bien équipé",
-            "Une zone industrielle éloignée des habitations",
-            "Un espace vert aménagé au cœur de la ville",
-            "Un quartier précaire d'habitations de fortune, sans équipements"
+            "bidonville",
+            "lotissement",
+            "jardin",
+            "parc"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Le bidonville est un quartier précaire, sans eau, électricité ni assainissement."
         },
         {
@@ -1018,28 +1004,26 @@ export const GEO_2DE_T2_L03_ENVIRONNEMENT_MENACE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t2_l03_environnement_menace_p04_q5",
-          "type": "mcq",
-          "prompt": "Quelle est une conséquence des embouteillages en ville ?",
+          "type": "true_false",
+          "prompt": "Les embouteillages en ville font baisser la pollution de l'air.",
           "options": [
-            "L'augmentation de la pollution de l'air",
-            "La baisse du nombre de véhicules",
-            "La disparition des gaz d'échappement",
-            "La création d'espaces verts"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Des moteurs qui tournent longtemps rejettent davantage de fumées."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : les embouteillages augmentent la pollution de l'air, à cause des gaz d'échappement."
         },
         {
           "id": "seconde_a_hg_geographie_t2_l03_environnement_menace_p04_q6",
-          "type": "mcq",
-          "prompt": "Quelle maladie est favorisée par les eaux stagnantes où se reproduisent les moustiques ?",
+          "type": "fill_words",
+          "prompt": "Les eaux stagnantes, où se reproduisent les moustiques, favorisent le ___.",
           "options": [
-            "La rougeole",
-            "Le diabète",
-            "La varicelle",
-            "Le paludisme"
+            "paludisme",
+            "diabète",
+            "rhume",
+            "cancer"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Le moustique se reproduit dans l'eau stagnante et transmet le paludisme."
         },
         {
@@ -1084,16 +1068,15 @@ export const GEO_2DE_T2_L03_ENVIRONNEMENT_MENACE: CurriculumChapter = {
           "paragraphText": "La SODEFOR (Société de développement des forêts) gère les forêts classées et mène des actions de reboisement.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l03_environnement_menace_p05_q1",
-            "type": "mcq",
-            "prompt": "Quel est le rôle de la SODEFOR ?",
+            "type": "fill_words",
+            "prompt": "La ___ gère les forêts et mène le reboisement.",
             "options": [
-              "Lutter contre la pollution des usines",
-              "Gérer les forêts et reboiser",
-              "Contrôler l'état technique des véhicules",
-              "Collecter les ordures ménagères"
+              "SODEFOR",
+              "SICTA",
+              "SIR"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La SODEFOR s'occupe des forêts : gestion et reboisement."
+            "correctAnswerIndex": 0,
+            "explanation": "La SODEFOR gère les forêts ; la SICTA contrôle les véhicules ; la SIR raffine le pétrole."
           }
         },
         {
@@ -1126,16 +1109,14 @@ export const GEO_2DE_T2_L03_ENVIRONNEMENT_MENACE: CurriculumChapter = {
           "paragraphText": "L'État a élaboré un code de l'environnement : un ensemble de lois qui protègent l'environnement et punissent les atteintes.\nIl applique aussi le principe « pollueur-payeur ».",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l03_environnement_menace_p05_q3",
-            "type": "mcq",
-            "prompt": "Que signifie le principe « pollueur-payeur » ?",
+            "type": "true_false",
+            "prompt": "Selon le principe « pollueur-payeur », celui qui pollue doit payer pour réparer les dégâts.",
             "options": [
-              "Celui qui pollue doit payer pour réparer les dégâts",
-              "Celui qui paie ses impôts a le droit de polluer",
-              "Seul l'État paie pour toutes les pollutions",
-              "Les victimes de la pollution doivent payer"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le pollueur doit financer la réparation des dommages qu'il cause."
+            "explanation": "Vrai : c'est le pollueur, et non les victimes, qui paie la réparation."
           }
         },
         {
@@ -1189,15 +1170,15 @@ export const GEO_2DE_T2_L03_ENVIRONNEMENT_MENACE: CurriculumChapter = {
           "paragraphText": "En milieu habité, l'État :\n• oblige les usines à recycler leurs eaux usées ;\n• construit des centres de traitement des ordures ;\n• crée des espaces verts ;\n• renforce le contrôle technique des véhicules (SICTA) ;\n• installe les zones industrielles loin des habitations.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l03_environnement_menace_p05_q6",
-            "type": "mcq",
-            "prompt": "Que fait la SICTA ?",
+            "type": "fill_words",
+            "prompt": "La SICTA assure le contrôle ___ des véhicules.",
             "options": [
-              "Le reboisement des forêts classées",
-              "La lutte contre les feux de brousse",
-              "Le contrôle technique des véhicules",
-              "La gestion des parcs nationaux"
+              "technique",
+              "fiscal",
+              "sanitaire",
+              "douanier"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La SICTA (Société ivoirienne de contrôle technique automobile) contrôle les véhicules."
           }
         },
@@ -1226,16 +1207,15 @@ export const GEO_2DE_T2_L03_ENVIRONNEMENT_MENACE: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_hg_geographie_t2_l03_environnement_menace_p05_q1",
-          "type": "mcq",
-          "prompt": "Quel est le rôle de la SODEFOR ?",
+          "type": "fill_words",
+          "prompt": "La ___ gère les forêts et mène le reboisement.",
           "options": [
-            "Lutter contre la pollution des usines",
-            "Gérer les forêts et reboiser",
-            "Contrôler l'état technique des véhicules",
-            "Collecter les ordures ménagères"
+            "SODEFOR",
+            "SICTA",
+            "SIR"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La SODEFOR s'occupe des forêts : gestion et reboisement."
+          "correctAnswerIndex": 0,
+          "explanation": "La SODEFOR gère les forêts ; la SICTA contrôle les véhicules ; la SIR raffine le pétrole."
         },
         {
           "id": "seconde_a_hg_geographie_t2_l03_environnement_menace_p05_q2",
@@ -1252,16 +1232,14 @@ export const GEO_2DE_T2_L03_ENVIRONNEMENT_MENACE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t2_l03_environnement_menace_p05_q3",
-          "type": "mcq",
-          "prompt": "Que signifie le principe « pollueur-payeur » ?",
+          "type": "true_false",
+          "prompt": "Selon le principe « pollueur-payeur », celui qui pollue doit payer pour réparer les dégâts.",
           "options": [
-            "Celui qui pollue doit payer pour réparer les dégâts",
-            "Celui qui paie ses impôts a le droit de polluer",
-            "Seul l'État paie pour toutes les pollutions",
-            "Les victimes de la pollution doivent payer"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le pollueur doit financer la réparation des dommages qu'il cause."
+          "explanation": "Vrai : c'est le pollueur, et non les victimes, qui paie la réparation."
         },
         {
           "id": "seconde_a_hg_geographie_t2_l03_environnement_menace_p05_q4",
@@ -1291,15 +1269,15 @@ export const GEO_2DE_T2_L03_ENVIRONNEMENT_MENACE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t2_l03_environnement_menace_p05_q6",
-          "type": "mcq",
-          "prompt": "Que fait la SICTA ?",
+          "type": "fill_words",
+          "prompt": "La SICTA assure le contrôle ___ des véhicules.",
           "options": [
-            "Le reboisement des forêts classées",
-            "La lutte contre les feux de brousse",
-            "Le contrôle technique des véhicules",
-            "La gestion des parcs nationaux"
+            "technique",
+            "fiscal",
+            "sanitaire",
+            "douanier"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La SICTA (Société ivoirienne de contrôle technique automobile) contrôle les véhicules."
         },
         {
@@ -1408,15 +1386,15 @@ export const GEO_2DE_T2_L03_ENVIRONNEMENT_MENACE: CurriculumChapter = {
           "paragraphText": "Surtout, chacun doit financer la lutte contre la dégradation de l'environnement en payant ses impôts et taxes : taxes de voirie, d'hygiène et d'assainissement, taxes sur les pollueurs.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l03_environnement_menace_p06_q4",
-            "type": "mcq",
-            "prompt": "Comment un citoyen contribue-t-il au financement de la protection de l'environnement ?",
+            "type": "fill_words",
+            "prompt": "Le citoyen contribue à financer la protection de l'environnement en payant ses ___ et taxes (voirie, hygiène, assainissement).",
             "options": [
-              "En jetant ses ordures dans un dépôt sauvage",
-              "En refusant de payer les taxes communales",
-              "En payant ses impôts et taxes (voirie, hygiène, assainissement)",
-              "En brûlant ses déchets dans la cour"
+              "impôts",
+              "amendes",
+              "loyers",
+              "dettes"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Les taxes financent le ramassage des ordures, l'assainissement et les centres de traitement."
           }
         },
@@ -1429,16 +1407,14 @@ export const GEO_2DE_T2_L03_ENVIRONNEMENT_MENACE: CurriculumChapter = {
           "paragraphText": "Les feux de brousse sont allumés par des paysans (brûlis), des chasseurs, et même des fumeurs qui jettent leurs mégots.\nLes ordures viennent de chaque ménage.\nNous sommes donc tous en partie responsables.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l03_environnement_menace_p06_q5",
-            "type": "mcq",
-            "prompt": "Pourquoi peut-on dire que « nous sommes tous responsables » de la dégradation de l'environnement ?",
+            "type": "true_false",
+            "prompt": "Seuls les industriels sont responsables de la dégradation de l'environnement.",
             "options": [
-              "Parce que seuls les industriels polluent l'environnement",
-              "Parce que la dégradation est due uniquement aux catastrophes naturelles",
-              "Parce que l'État interdit aux citoyens d'agir",
-              "Parce que chacun, par ses gestes quotidiens, contribue à la dégrader"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Paysans, chasseurs, fumeurs, ménages : chacun peut dégrader, et chacun peut protéger."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : chacun, par ses gestes quotidiens, contribue à la dégrader ; nous sommes tous responsables."
           }
         },
         {
@@ -1471,15 +1447,15 @@ export const GEO_2DE_T2_L03_ENVIRONNEMENT_MENACE: CurriculumChapter = {
           "paragraphText": "Il est possible de reconstituer une partie du couvert forestier :\nreboisement (SODEFOR), respect des forêts classées, culture intensive, lutte contre les feux de brousse.\nMais cela demande des décennies et la participation de tous.",
           "exercise": {
             "id": "seconde_a_hg_geographie_t2_l03_environnement_menace_p06_q7",
-            "type": "mcq",
-            "prompt": "Peut-on reconstituer une partie de la forêt ivoirienne ?",
+            "type": "fill_words",
+            "prompt": "On peut reconstituer une partie de la forêt par le ___ et la protection des forêts classées.",
             "options": [
-              "Non, une forêt détruite ne peut jamais repousser",
-              "Oui, en quelques semaines, sans aucun effort",
-              "Non, car les arbres ne poussent plus en Côte d'Ivoire",
-              "Oui, par le reboisement et la protection des forêts classées, avec l'effort de tous"
+              "reboisement",
+              "braconnage",
+              "brûlis",
+              "défrichement"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Le reboisement et la protection permettent de reconstituer la forêt, sur le long terme."
           }
         }
@@ -1526,29 +1502,27 @@ export const GEO_2DE_T2_L03_ENVIRONNEMENT_MENACE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t2_l03_environnement_menace_p06_q4",
-          "type": "mcq",
-          "prompt": "Comment un citoyen contribue-t-il au financement de la protection de l'environnement ?",
+          "type": "fill_words",
+          "prompt": "Le citoyen contribue à financer la protection de l'environnement en payant ses ___ et taxes (voirie, hygiène, assainissement).",
           "options": [
-            "En jetant ses ordures dans un dépôt sauvage",
-            "En refusant de payer les taxes communales",
-            "En payant ses impôts et taxes (voirie, hygiène, assainissement)",
-            "En brûlant ses déchets dans la cour"
+            "impôts",
+            "amendes",
+            "loyers",
+            "dettes"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Les taxes financent le ramassage des ordures, l'assainissement et les centres de traitement."
         },
         {
           "id": "seconde_a_hg_geographie_t2_l03_environnement_menace_p06_q5",
-          "type": "mcq",
-          "prompt": "Pourquoi peut-on dire que « nous sommes tous responsables » de la dégradation de l'environnement ?",
+          "type": "true_false",
+          "prompt": "Seuls les industriels sont responsables de la dégradation de l'environnement.",
           "options": [
-            "Parce que seuls les industriels polluent l'environnement",
-            "Parce que la dégradation est due uniquement aux catastrophes naturelles",
-            "Parce que l'État interdit aux citoyens d'agir",
-            "Parce que chacun, par ses gestes quotidiens, contribue à la dégrader"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Paysans, chasseurs, fumeurs, ménages : chacun peut dégrader, et chacun peut protéger."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : chacun, par ses gestes quotidiens, contribue à la dégrader ; nous sommes tous responsables."
         },
         {
           "id": "seconde_a_hg_geographie_t2_l03_environnement_menace_p06_q6",
@@ -1565,15 +1539,15 @@ export const GEO_2DE_T2_L03_ENVIRONNEMENT_MENACE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_t2_l03_environnement_menace_p06_q7",
-          "type": "mcq",
-          "prompt": "Peut-on reconstituer une partie de la forêt ivoirienne ?",
+          "type": "fill_words",
+          "prompt": "On peut reconstituer une partie de la forêt par le ___ et la protection des forêts classées.",
           "options": [
-            "Non, une forêt détruite ne peut jamais repousser",
-            "Oui, en quelques semaines, sans aucun effort",
-            "Non, car les arbres ne poussent plus en Côte d'Ivoire",
-            "Oui, par le reboisement et la protection des forêts classées, avec l'effort de tous"
+            "reboisement",
+            "braconnage",
+            "brûlis",
+            "défrichement"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Le reboisement et la protection permettent de reconstituer la forêt, sur le long terme."
         }
       ]

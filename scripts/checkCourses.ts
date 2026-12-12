@@ -186,6 +186,14 @@ for (const c of seen.values()) {
         continue;
       }
       const opts: string[] = raw.options || [];
+      // Phrase à compléter : un seul trou « ___ », 3 à 5 mots courts proposés
+      if (raw.type === 'fill_words') {
+        if ((String(raw.prompt).match(/___/g) || []).length !== 1) problems.push(`À COMPLÉTER : IL FAUT UN SEUL TROU « ___ » : ${w}`);
+        if (opts.length < 3 || opts.length > 5) problems.push(`À COMPLÉTER : ${opts.length} MOT(S) PROPOSÉ(S) (3 à 5 attendus) : ${w}`);
+        if (opts.some((o) => String(o).length > 32 || /___/.test(o))) problems.push(`À COMPLÉTER : MOT PROPOSÉ TROP LONG (32 caractères max) : ${w}`);
+      }
+      // Vrai / Faux : exactement « Vrai » puis « Faux »
+      if (raw.type === 'true_false' && !(opts.length === 2 && opts[0] === 'Vrai' && opts[1] === 'Faux')) problems.push(`VRAI/FAUX : PROPOSITIONS ATTENDUES « Vrai », « Faux » : ${w}`);
       if (opts.length < 2) problems.push(`MOINS DE 2 PROPOSITIONS : ${w}`);
       if (new Set(opts.map(norm)).size !== opts.length) problems.push(`PROPOSITIONS EN DOUBLE : ${w}`);
       if (!(Number.isInteger(raw.correctAnswerIndex) && raw.correctAnswerIndex >= 0 && raw.correctAnswerIndex < opts.length)) { problems.push(`BONNE RÉPONSE INVALIDE : ${w}`); continue; }

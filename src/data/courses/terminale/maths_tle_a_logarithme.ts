@@ -76,16 +76,11 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
           "paragraphText": "• L'ensemble de définition de la fonction $x \\mapsto \\ln(x)$ est $]0 ; +\\infty[$.\nLe logarithme népérien n'est donc défini que pour les nombres strictement positifs.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p01_q2",
-            "type": "mcq",
-            "prompt": "Quel est l'ensemble de définition de la fonction $\\ln$ ?",
-            "options": [
-              "$\\mathbb{R}$",
-              "$[0 ; +\\infty[$",
-              "$]0 ; +\\infty[$",
-              "$]-\\infty ; 0[$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "D'après la définition, $\\ln$ est définie sur $]0 ; +\\infty[$."
+            "type": "fill_words",
+            "prompt": "L'ensemble de définition de la fonction $\\ln$ est ___.",
+            "options": ["$]0 ; +\\infty[$","$\\mathbb{R}$","$[0 ; +\\infty[$","$]-\\infty ; 0[$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\ln x$ n'existe que pour $x > 0$."
           }
         },
         {
@@ -97,16 +92,11 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
           "paragraphText": "• La fonction $\\ln$ est dérivable sur $]0 ; +\\infty[$ et pour tout $x > 0$, $\\ln'(x) = \\frac{1}{x}$.\nC'est le contenu même de la définition de $\\ln$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p01_q3",
-            "type": "mcq",
-            "prompt": "Pour tout $x > 0$, $\\ln'(x)$ vaut :",
-            "options": [
-              "$\\frac{1}{x}$",
-              "$x$",
-              "$\\frac{1}{\\ln x}$",
-              "$e^x$"
-            ],
+            "type": "true_false",
+            "prompt": "Pour tout $x > 0$, la dérivée de $\\ln x$ est $\\frac{1}{x}$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "La dérivée de $\\ln$ est la fonction $x \\mapsto \\frac{1}{x}$ sur $]0 ; +\\infty[$."
+            "explanation": "Vrai : c'est la définition même de la fonction $\\ln$."
           }
         },
         {
@@ -118,16 +108,11 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
           "paragraphText": "• $\\ln 1 = 0$ : l'image de $1$ par la fonction $\\ln$ est $0$.\nC'est la deuxième partie de la définition de $\\ln$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p01_q4",
-            "type": "mcq",
-            "prompt": "Que vaut $\\ln 1$ ?",
-            "options": [
-              "$1$",
-              "$e$",
-              "$-1$",
-              "$0$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Par définition, $\\ln$ s'annule en $1$ : $\\ln 1 = 0$."
+            "type": "fill_words",
+            "prompt": "La valeur de $\\ln 1$ est ___.",
+            "options": ["$0$","$1$","$e$","$-1$"],
+            "correctAnswerIndex": 0,
+            "explanation": "La fonction $\\ln$ s'annule en $1$."
           }
         },
         {
@@ -221,42 +206,27 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p01_q2",
-          "type": "mcq",
-          "prompt": "Quel est l'ensemble de définition de la fonction $\\ln$ ?",
-          "options": [
-            "$\\mathbb{R}$",
-            "$[0 ; +\\infty[$",
-            "$]0 ; +\\infty[$",
-            "$]-\\infty ; 0[$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "D'après la définition, $\\ln$ est définie sur $]0 ; +\\infty[$."
+          "type": "fill_words",
+          "prompt": "L'ensemble de définition de la fonction $\\ln$ est ___.",
+          "options": ["$]0 ; +\\infty[$","$\\mathbb{R}$","$[0 ; +\\infty[$","$]-\\infty ; 0[$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\ln x$ n'existe que pour $x > 0$."
         },
         {
           "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p01_q3",
-          "type": "mcq",
-          "prompt": "Pour tout $x > 0$, $\\ln'(x)$ vaut :",
-          "options": [
-            "$\\frac{1}{x}$",
-            "$x$",
-            "$\\frac{1}{\\ln x}$",
-            "$e^x$"
-          ],
+          "type": "true_false",
+          "prompt": "Pour tout $x > 0$, la dérivée de $\\ln x$ est $\\frac{1}{x}$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "La dérivée de $\\ln$ est la fonction $x \\mapsto \\frac{1}{x}$ sur $]0 ; +\\infty[$."
+          "explanation": "Vrai : c'est la définition même de la fonction $\\ln$."
         },
         {
           "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p01_q4",
-          "type": "mcq",
-          "prompt": "Que vaut $\\ln 1$ ?",
-          "options": [
-            "$1$",
-            "$e$",
-            "$-1$",
-            "$0$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Par définition, $\\ln$ s'annule en $1$ : $\\ln 1 = 0$."
+          "type": "fill_words",
+          "prompt": "La valeur de $\\ln 1$ est ___.",
+          "options": ["$0$","$1$","$e$","$-1$"],
+          "correctAnswerIndex": 0,
+          "explanation": "La fonction $\\ln$ s'annule en $1$."
         },
         {
           "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p01_q5",
@@ -389,16 +359,11 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
           "paragraphText": "Exemple : $D = \\ln(5) + \\ln(3)$ se regroupe grâce à la propriété du produit.\nOn obtient un seul logarithme, sous la forme $\\ln(k)$ avec $k$ strictement positif.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p02_q3",
-            "type": "mcq",
-            "prompt": "Que vaut $D = \\ln(5) + \\ln(3)$ ?",
-            "options": [
-              "$\\ln 8$",
-              "$\\ln 15$",
-              "$\\ln 53$",
-              "$5 \\ln 3$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "$\\ln(5) + \\ln(3) = \\ln(5 \\times 3) = \\ln(15)$."
+            "type": "fill_words",
+            "prompt": "La somme $\\ln(5) + \\ln(3)$ est égale à ___.",
+            "options": ["$\\ln 15$","$\\ln 8$","$\\ln 53$","$5 \\ln 3$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\ln a + \\ln b = \\ln(ab)$, ici $\\ln 15$."
           }
         },
         {
@@ -431,16 +396,11 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
           "paragraphText": "Piège : les propriétés de $\\ln$ concernent les produits, les quotients et les puissances, jamais les sommes à l'intérieur du logarithme.\nAinsi, le logarithme d'une somme se calcule en effectuant d'abord la somme, sans la transformer en somme de logarithmes.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p02_q5",
-            "type": "mcq",
-            "prompt": "Que vaut $\\ln(3 + 5)$ ?",
-            "options": [
-              "$\\ln 3 + \\ln 5$",
-              "$\\ln 8$",
-              "$\\ln 15$",
-              "$8$"
-            ],
+            "type": "true_false",
+            "prompt": "On a $\\ln(3 + 5) = \\ln 3 + \\ln 5$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "$\\ln(3 + 5) = \\ln 8$ : on calcule d'abord la somme. Écrire $\\ln 3 + \\ln 5$ donnerait $\\ln 15$, ce qui est faux."
+            "explanation": "Faux : $\\ln(3 + 5) = \\ln 8$, alors que $\\ln 3 + \\ln 5 = \\ln 15$ ; le logarithme transforme les produits en sommes, pas l'inverse."
           }
         },
         {
@@ -452,16 +412,11 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
           "paragraphText": "Exemple : $F = 4 \\ln 5$ s'écrit sous la forme $\\ln(k)$ grâce à la propriété $\\ln(a^n) = n \\ln(a)$ utilisée dans l'autre sens.\nLe coefficient devant le logarithme devient un exposant.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p02_q6",
-            "type": "mcq",
-            "prompt": "Que vaut $F = 4 \\ln 5$ ?",
-            "options": [
-              "$\\ln 20$",
-              "$4^5$",
-              "$\\ln 625$",
-              "$\\ln 125$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "$4 \\ln 5 = \\ln(5^4) = \\ln(625)$."
+            "type": "fill_words",
+            "prompt": "Le nombre $4 \\ln 5$ est égal à ___.",
+            "options": ["$\\ln 625$","$\\ln 20$","$\\ln 125$","$4^5$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$n \\ln a = \\ln(a^n)$ : $5^4 = 625$."
           }
         },
         {
@@ -526,16 +481,11 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p02_q3",
-          "type": "mcq",
-          "prompt": "Que vaut $D = \\ln(5) + \\ln(3)$ ?",
-          "options": [
-            "$\\ln 8$",
-            "$\\ln 15$",
-            "$\\ln 53$",
-            "$5 \\ln 3$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "$\\ln(5) + \\ln(3) = \\ln(5 \\times 3) = \\ln(15)$."
+          "type": "fill_words",
+          "prompt": "La somme $\\ln(5) + \\ln(3)$ est égale à ___.",
+          "options": ["$\\ln 15$","$\\ln 8$","$\\ln 53$","$5 \\ln 3$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\ln a + \\ln b = \\ln(ab)$, ici $\\ln 15$."
         },
         {
           "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p02_q4",
@@ -552,29 +502,19 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p02_q5",
-          "type": "mcq",
-          "prompt": "Que vaut $\\ln(3 + 5)$ ?",
-          "options": [
-            "$\\ln 3 + \\ln 5$",
-            "$\\ln 8$",
-            "$\\ln 15$",
-            "$8$"
-          ],
+          "type": "true_false",
+          "prompt": "On a $\\ln(3 + 5) = \\ln 3 + \\ln 5$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "$\\ln(3 + 5) = \\ln 8$ : on calcule d'abord la somme. Écrire $\\ln 3 + \\ln 5$ donnerait $\\ln 15$, ce qui est faux."
+          "explanation": "Faux : $\\ln(3 + 5) = \\ln 8$, alors que $\\ln 3 + \\ln 5 = \\ln 15$ ; le logarithme transforme les produits en sommes, pas l'inverse."
         },
         {
           "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p02_q6",
-          "type": "mcq",
-          "prompt": "Que vaut $F = 4 \\ln 5$ ?",
-          "options": [
-            "$\\ln 20$",
-            "$4^5$",
-            "$\\ln 625$",
-            "$\\ln 125$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "$4 \\ln 5 = \\ln(5^4) = \\ln(625)$."
+          "type": "fill_words",
+          "prompt": "Le nombre $4 \\ln 5$ est égal à ___.",
+          "options": ["$\\ln 625$","$\\ln 20$","$\\ln 125$","$4^5$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$n \\ln a = \\ln(a^n)$ : $5^4 = 625$."
         },
         {
           "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p02_relier",
@@ -639,16 +579,11 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
           "paragraphText": "• $\\lim_{x \\to +\\infty} \\ln x = +\\infty$ et $\\lim_{x \\to 0^+} \\ln x = -\\infty$.\nCe sont les deux premières limites de référence de la leçon, qui donnent les extrémités du tableau de variation de $\\ln$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p03_q1",
-            "type": "mcq",
-            "prompt": "Que vaut $\\lim_{x \\to +\\infty} \\ln x$ ?",
-            "options": [
-              "$-\\infty$",
-              "$0$",
-              "$+\\infty$",
-              "$1$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Première limite de référence de la leçon : $\\ln x$ tend vers $+\\infty$ quand $x$ tend vers $+\\infty$."
+            "type": "fill_words",
+            "prompt": "La limite de $\\ln x$ quand $x$ tend vers $+\\infty$ vaut ___.",
+            "options": ["$+\\infty$","$-\\infty$","$0$","$1$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\ln$ est croissante et non bornée : elle tend vers $+\\infty$."
           }
         },
         {
@@ -681,16 +616,11 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
           "paragraphText": "• $\\lim_{x \\to +\\infty} \\frac{\\ln x}{x} = 0$.\nC'est la quatrième limite de référence de la leçon : en $+\\infty$, $\\ln x$ devient négligeable devant $x$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p03_q3",
-            "type": "mcq",
-            "prompt": "Que vaut $\\lim_{x \\to +\\infty} \\frac{\\ln x}{x}$ ?",
-            "options": [
-              "$+\\infty$",
-              "$1$",
-              "$-\\infty$",
-              "$0$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Limite de référence (4) de la leçon : $\\lim_{x \\to +\\infty} \\frac{\\ln x}{x} = 0$."
+            "type": "fill_words",
+            "prompt": "La limite de $\\frac{\\ln x}{x}$ quand $x$ tend vers $+\\infty$ vaut ___.",
+            "options": ["$0$","$+\\infty$","$1$","$-\\infty$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$x$ l'emporte sur $\\ln x$ en $+\\infty$ : le quotient tend vers $0$."
           }
         },
         {
@@ -702,16 +632,11 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
           "paragraphText": "• Pour tout $x > 0$, $\\ln'(x) = \\frac{1}{x}$ et $\\frac{1}{x} > 0$.\nDonc la fonction $\\ln$ est strictement croissante sur $]0 ; +\\infty[$, comme le montre son tableau de variation, de $-\\infty$ à $+\\infty$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p03_q4",
-            "type": "mcq",
-            "prompt": "La fonction $\\ln$ est strictement croissante sur $]0 ; +\\infty[$ car :",
-            "options": [
-              "$\\ln'(x) = \\frac{1}{x} > 0$ pour tout $x > 0$",
-              "$\\ln 1 = 0$",
-              "$\\ln$ est définie sur $]0 ; +\\infty[$",
-              "$\\ln x$ tend vers $+\\infty$ en $+\\infty$"
-            ],
+            "type": "true_false",
+            "prompt": "La fonction $\\ln$ est strictement croissante sur $]0 ; +\\infty[$ car $\\ln'(x) = \\frac{1}{x} > 0$ pour tout $x > 0$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "La dérivée $\\ln'(x) = \\frac{1}{x}$ est strictement positive pour tout $x > 0$ : $\\ln$ est donc strictement croissante."
+            "explanation": "Vrai : sa dérivée est strictement positive sur $]0 ; +\\infty[$."
           }
         },
         {
@@ -813,16 +738,11 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p03_q1",
-          "type": "mcq",
-          "prompt": "Que vaut $\\lim_{x \\to +\\infty} \\ln x$ ?",
-          "options": [
-            "$-\\infty$",
-            "$0$",
-            "$+\\infty$",
-            "$1$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Première limite de référence de la leçon : $\\ln x$ tend vers $+\\infty$ quand $x$ tend vers $+\\infty$."
+          "type": "fill_words",
+          "prompt": "La limite de $\\ln x$ quand $x$ tend vers $+\\infty$ vaut ___.",
+          "options": ["$+\\infty$","$-\\infty$","$0$","$1$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\ln$ est croissante et non bornée : elle tend vers $+\\infty$."
         },
         {
           "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p03_q2",
@@ -839,29 +759,19 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p03_q3",
-          "type": "mcq",
-          "prompt": "Que vaut $\\lim_{x \\to +\\infty} \\frac{\\ln x}{x}$ ?",
-          "options": [
-            "$+\\infty$",
-            "$1$",
-            "$-\\infty$",
-            "$0$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Limite de référence (4) de la leçon : $\\lim_{x \\to +\\infty} \\frac{\\ln x}{x} = 0$."
+          "type": "fill_words",
+          "prompt": "La limite de $\\frac{\\ln x}{x}$ quand $x$ tend vers $+\\infty$ vaut ___.",
+          "options": ["$0$","$+\\infty$","$1$","$-\\infty$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$x$ l'emporte sur $\\ln x$ en $+\\infty$ : le quotient tend vers $0$."
         },
         {
           "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p03_q4",
-          "type": "mcq",
-          "prompt": "La fonction $\\ln$ est strictement croissante sur $]0 ; +\\infty[$ car :",
-          "options": [
-            "$\\ln'(x) = \\frac{1}{x} > 0$ pour tout $x > 0$",
-            "$\\ln 1 = 0$",
-            "$\\ln$ est définie sur $]0 ; +\\infty[$",
-            "$\\ln x$ tend vers $+\\infty$ en $+\\infty$"
-          ],
+          "type": "true_false",
+          "prompt": "La fonction $\\ln$ est strictement croissante sur $]0 ; +\\infty[$ car $\\ln'(x) = \\frac{1}{x} > 0$ pour tout $x > 0$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "La dérivée $\\ln'(x) = \\frac{1}{x}$ est strictement positive pour tout $x > 0$ : $\\ln$ est donc strictement croissante."
+          "explanation": "Vrai : sa dérivée est strictement positive sur $]0 ; +\\infty[$."
         },
         {
           "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p03_q5",
@@ -986,16 +896,11 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
           "paragraphText": "• Pour tout $x$ strictement positif : $\\ln x = 0$ équivaut à $x = 1$ ; $\\ln x < 0$ équivaut à $0 < x < 1$ ; $\\ln x > 0$ équivaut à $x > 1$.\n• Il existe un seul réel noté $e$, dans $]2 ; 3[$, tel que $\\ln(e) = 1$, avec $e \\simeq 2{,}718$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p04_q2",
-            "type": "mcq",
-            "prompt": "Pour $x > 0$, $\\ln x = 0$ équivaut à :",
-            "options": [
-              "$x = 0$",
-              "$x = e$",
-              "$x = 1$",
-              "$x = -1$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Conséquence de la leçon : pour $x$ strictement positif, $\\ln x = 0$ équivaut à $x = 1$, car $\\ln 1 = 0$ et $\\ln$ est strictement croissante."
+            "type": "fill_words",
+            "prompt": "Pour $x > 0$, l'équation $\\ln x = 0$ équivaut à $x$ = ___.",
+            "options": ["$1$","$0$","$e$","$-1$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\ln 1 = 0$ et $\\ln$ est strictement croissante."
           }
         },
         {
@@ -1028,16 +933,11 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
           "paragraphText": "Exemple de la leçon : $\\ln(2x - 1) = \\ln(x + 5)$, d'ensemble de validité $V = ]\\frac{1}{2} ; +\\infty[$.\nL'équation équivaut à $2x - 1 = x + 5$, et la solution obtenue appartient à $V$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p04_q4",
-            "type": "mcq",
-            "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $\\ln(2x - 1) = \\ln(x + 5)$ ?",
-            "options": [
-              "$\\{5\\}$",
-              "$\\{-6\\}$",
-              "$\\{1\\}$",
-              "$\\{6\\}$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "$2x - 1 = x + 5$ donne $x = 6$, qui appartient à $V = ]\\frac{1}{2} ; +\\infty[$ : $S_{\\mathbb{R}} = \\{6\\}$."
+            "type": "true_false",
+            "prompt": "L'ensemble des solutions de $\\ln(2x - 1) = \\ln(x + 5)$ est $\\{-6\\}$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : $2x - 1 = x + 5$ donne $x = 6$, qui vérifie $2x - 1 > 0$ et $x + 5 > 0$ ; $S = \\{6\\}$."
           }
         },
         {
@@ -1049,16 +949,11 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
           "paragraphText": "Exemple de la leçon : $\\ln(x - 2) = 1$, d'ensemble de validité $V = ]2 ; +\\infty[$.\nOn écrit $1 = \\ln e$, donc l'équation équivaut à $\\ln(x - 2) = \\ln e$, puis à $x - 2 = e$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p04_q5",
-            "type": "mcq",
-            "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $\\ln(x - 2) = 1$ ?",
-            "options": [
-              "$\\{e - 2\\}$",
-              "$\\{e + 2\\}$",
-              "$\\{2 - e\\}$",
-              "$\\{\\ln 5\\}$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "$\\ln(x - 2) = 1$ équivaut à $x - 2 = e$, donc $x = e + 2$, qui appartient à $V$ : $S_{\\mathbb{R}} = \\{e + 2\\}$."
+            "type": "fill_words",
+            "prompt": "L'ensemble des solutions dans $\\mathbb{R}$ de $\\ln(x - 2) = 1$ est ___.",
+            "options": ["$\\{e + 2\\}$","$\\{e - 2\\}$","$\\{2 - e\\}$","$\\{\\ln 5\\}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$x - 2 = e^1 = e$, donc $x = e + 2$ (et $x - 2 > 0$)."
           }
         },
         {
@@ -1152,16 +1047,11 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p04_q2",
-          "type": "mcq",
-          "prompt": "Pour $x > 0$, $\\ln x = 0$ équivaut à :",
-          "options": [
-            "$x = 0$",
-            "$x = e$",
-            "$x = 1$",
-            "$x = -1$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Conséquence de la leçon : pour $x$ strictement positif, $\\ln x = 0$ équivaut à $x = 1$, car $\\ln 1 = 0$ et $\\ln$ est strictement croissante."
+          "type": "fill_words",
+          "prompt": "Pour $x > 0$, l'équation $\\ln x = 0$ équivaut à $x$ = ___.",
+          "options": ["$1$","$0$","$e$","$-1$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\ln 1 = 0$ et $\\ln$ est strictement croissante."
         },
         {
           "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p04_q3",
@@ -1178,29 +1068,19 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p04_q4",
-          "type": "mcq",
-          "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $\\ln(2x - 1) = \\ln(x + 5)$ ?",
-          "options": [
-            "$\\{5\\}$",
-            "$\\{-6\\}$",
-            "$\\{1\\}$",
-            "$\\{6\\}$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "$2x - 1 = x + 5$ donne $x = 6$, qui appartient à $V = ]\\frac{1}{2} ; +\\infty[$ : $S_{\\mathbb{R}} = \\{6\\}$."
+          "type": "true_false",
+          "prompt": "L'ensemble des solutions de $\\ln(2x - 1) = \\ln(x + 5)$ est $\\{-6\\}$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : $2x - 1 = x + 5$ donne $x = 6$, qui vérifie $2x - 1 > 0$ et $x + 5 > 0$ ; $S = \\{6\\}$."
         },
         {
           "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p04_q5",
-          "type": "mcq",
-          "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $\\ln(x - 2) = 1$ ?",
-          "options": [
-            "$\\{e - 2\\}$",
-            "$\\{e + 2\\}$",
-            "$\\{2 - e\\}$",
-            "$\\{\\ln 5\\}$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "$\\ln(x - 2) = 1$ équivaut à $x - 2 = e$, donc $x = e + 2$, qui appartient à $V$ : $S_{\\mathbb{R}} = \\{e + 2\\}$."
+          "type": "fill_words",
+          "prompt": "L'ensemble des solutions dans $\\mathbb{R}$ de $\\ln(x - 2) = 1$ est ___.",
+          "options": ["$\\{e + 2\\}$","$\\{e - 2\\}$","$\\{2 - e\\}$","$\\{\\ln 5\\}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$x - 2 = e^1 = e$, donc $x = e + 2$ (et $x - 2 > 0$)."
         },
         {
           "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p04_q6",
@@ -1291,16 +1171,11 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
           "paragraphText": "• Si $u$ est une fonction dérivable et strictement positive sur un intervalle $K$, alors $\\ln(u)$ est dérivable sur $K$ et $(\\ln(u))' = \\frac{u'}{u}$.\nOn dérive donc $u$, puis on divise par $u$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p05_q1",
-            "type": "mcq",
-            "prompt": "Si $u$ est dérivable et strictement positive sur $K$, $(\\ln(u))'$ vaut :",
-            "options": [
-              "$\\frac{u}{u'}$",
-              "$u' \\ln(u)$",
-              "$\\frac{u'}{u}$",
-              "$\\frac{1}{u}$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Propriété de la leçon : $(\\ln(u))' = \\frac{u'}{u}$."
+            "type": "fill_words",
+            "prompt": "Si $u$ est dérivable et strictement positive sur $K$, la dérivée de $\\ln(u)$ est ___.",
+            "options": ["$\\frac{u'}{u}$","$\\frac{u}{u'}$","$u' \\ln(u)$","$\\frac{1}{u}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$(\\ln u)' = \\frac{u'}{u}$."
           }
         },
         {
@@ -1312,16 +1187,11 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
           "paragraphText": "Exemple de la leçon : $f(x) = \\ln(5x + 2)$ sur $I = ]0 ; 13[$.\nIci $u(x) = 5x + 2$, donc $u'(x) = 5$, et on applique la formule de la dérivée de $\\ln(u)$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p05_q2",
-            "type": "mcq",
-            "prompt": "Pour $f(x) = \\ln(5x + 2)$, que vaut $f'(x)$ ?",
-            "options": [
-              "$\\frac{5}{5x + 2}$",
-              "$\\frac{1}{5x + 2}$",
-              "$\\frac{5x + 2}{5}$",
-              "$5 \\ln(5x + 2)$"
-            ],
+            "type": "fill_words",
+            "prompt": "Pour $f(x) = \\ln(5x + 2)$, on a $f'(x)$ = ___.",
+            "options": ["$\\frac{5}{5x + 2}$","$\\frac{1}{5x + 2}$","$5 \\ln(5x + 2)$"],
             "correctAnswerIndex": 0,
-            "explanation": "Avec $u(x) = 5x + 2$ et $u'(x) = 5$ : $f'(x) = \\frac{u'(x)}{u(x)} = \\frac{5}{5x + 2}$."
+            "explanation": "$u(x) = 5x + 2$, $u'(x) = 5$ : $f'(x) = \\frac{5}{5x + 2}$."
           }
         },
         {
@@ -1354,16 +1224,11 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
           "paragraphText": "• Si $u$ est dérivable et strictement positive sur $K$, la fonction $\\frac{u'}{u}$ a pour primitives sur $K$ les fonctions $\\ln(u) + \\alpha$, avec $\\alpha \\in \\mathbb{R}$.\nEn particulier, la fonction $x \\mapsto \\frac{1}{x}$ a pour primitives, sur $]0 ; +\\infty[$, les fonctions $x \\mapsto \\ln(x) + \\alpha$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p05_q4",
-            "type": "mcq",
-            "prompt": "Quelles sont les primitives de la fonction $x \\mapsto \\frac{1}{x}$ sur $]0 ; +\\infty[$ ?",
-            "options": [
-              "Les fonctions $x \\mapsto x \\ln x + \\alpha$",
-              "Les fonctions $x \\mapsto \\frac{1}{x} + \\alpha$",
-              "Les fonctions $x \\mapsto -\\frac{1}{x^2} + \\alpha$",
-              "Les fonctions $x \\mapsto \\ln(x) + \\alpha$, avec $\\alpha \\in \\mathbb{R}$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "D'après le point méthode de la leçon, les primitives de $x \\mapsto \\frac{1}{x}$ sur $]0 ; +\\infty[$ sont les fonctions $x \\mapsto \\ln(x) + \\alpha$."
+            "type": "true_false",
+            "prompt": "Les primitives de $x \\mapsto \\frac{1}{x}$ sur $]0 ; +\\infty[$ sont les fonctions $x \\mapsto \\ln(x) + \\alpha$, avec $\\alpha \\in \\mathbb{R}$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $(\\ln x)' = \\frac{1}{x}$, et on ajoute une constante."
           }
         },
         {
@@ -1444,29 +1309,19 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p05_q1",
-          "type": "mcq",
-          "prompt": "Si $u$ est dérivable et strictement positive sur $K$, $(\\ln(u))'$ vaut :",
-          "options": [
-            "$\\frac{u}{u'}$",
-            "$u' \\ln(u)$",
-            "$\\frac{u'}{u}$",
-            "$\\frac{1}{u}$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Propriété de la leçon : $(\\ln(u))' = \\frac{u'}{u}$."
+          "type": "fill_words",
+          "prompt": "Si $u$ est dérivable et strictement positive sur $K$, la dérivée de $\\ln(u)$ est ___.",
+          "options": ["$\\frac{u'}{u}$","$\\frac{u}{u'}$","$u' \\ln(u)$","$\\frac{1}{u}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$(\\ln u)' = \\frac{u'}{u}$."
         },
         {
           "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p05_q2",
-          "type": "mcq",
-          "prompt": "Pour $f(x) = \\ln(5x + 2)$, que vaut $f'(x)$ ?",
-          "options": [
-            "$\\frac{5}{5x + 2}$",
-            "$\\frac{1}{5x + 2}$",
-            "$\\frac{5x + 2}{5}$",
-            "$5 \\ln(5x + 2)$"
-          ],
+          "type": "fill_words",
+          "prompt": "Pour $f(x) = \\ln(5x + 2)$, on a $f'(x)$ = ___.",
+          "options": ["$\\frac{5}{5x + 2}$","$\\frac{1}{5x + 2}$","$5 \\ln(5x + 2)$"],
           "correctAnswerIndex": 0,
-          "explanation": "Avec $u(x) = 5x + 2$ et $u'(x) = 5$ : $f'(x) = \\frac{u'(x)}{u(x)} = \\frac{5}{5x + 2}$."
+          "explanation": "$u(x) = 5x + 2$, $u'(x) = 5$ : $f'(x) = \\frac{5}{5x + 2}$."
         },
         {
           "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p05_q3",
@@ -1483,16 +1338,11 @@ export const MATHS_TLE_A_L03_LOGARITHME: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p05_q4",
-          "type": "mcq",
-          "prompt": "Quelles sont les primitives de la fonction $x \\mapsto \\frac{1}{x}$ sur $]0 ; +\\infty[$ ?",
-          "options": [
-            "Les fonctions $x \\mapsto x \\ln x + \\alpha$",
-            "Les fonctions $x \\mapsto \\frac{1}{x} + \\alpha$",
-            "Les fonctions $x \\mapsto -\\frac{1}{x^2} + \\alpha$",
-            "Les fonctions $x \\mapsto \\ln(x) + \\alpha$, avec $\\alpha \\in \\mathbb{R}$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "D'après le point méthode de la leçon, les primitives de $x \\mapsto \\frac{1}{x}$ sur $]0 ; +\\infty[$ sont les fonctions $x \\mapsto \\ln(x) + \\alpha$."
+          "type": "true_false",
+          "prompt": "Les primitives de $x \\mapsto \\frac{1}{x}$ sur $]0 ; +\\infty[$ sont les fonctions $x \\mapsto \\ln(x) + \\alpha$, avec $\\alpha \\in \\mathbb{R}$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $(\\ln x)' = \\frac{1}{x}$, et on ajoute une constante."
         },
         {
           "id": "terminale_a1_maths_numerique_l03_logarithme_neperien_p05_q5",

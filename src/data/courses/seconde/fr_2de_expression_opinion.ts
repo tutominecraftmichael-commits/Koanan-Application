@@ -43,15 +43,15 @@ export const FR_2DE_PL_L02B_EXPRESSION_OPINION: CurriculumChapter = {
           "paragraphText": "La thèse est l'opinion que l'auteur défend dans un texte argumentatif.",
           "exercise": {
             "id": "seconde_a_francais_pl_l02b_expression_opinion_p01_q1",
-            "type": "mcq",
-            "prompt": "Comment appelle-t-on l'opinion défendue dans un texte argumentatif ?",
+            "type": "fill_words",
+            "prompt": "L'opinion défendue dans un texte argumentatif s'appelle la ___.",
             "options": [
-              "L'exemple",
-              "Le connecteur",
-              "La thèse",
-              "La concession"
+              "thèse",
+              "concession",
+              "conclusion",
+              "citation"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Tout le texte est construit pour défendre la thèse."
           }
         },
@@ -127,15 +127,14 @@ export const FR_2DE_PL_L02B_EXPRESSION_OPINION: CurriculumChapter = {
           "paragraphText": "Convaincre, c'est s'adresser à la raison du destinataire : on utilise des arguments logiques, des preuves, des exemples.",
           "exercise": {
             "id": "seconde_a_francais_pl_l02b_expression_opinion_p01_q5",
-            "type": "mcq",
-            "prompt": "Que signifie « convaincre » ?",
+            "type": "fill_words",
+            "prompt": "Convaincre, c'est agir sur la ___ du destinataire par des arguments.",
             "options": [
-              "Agir sur les émotions par des sentiments",
-              "Agir sur la raison par des arguments",
-              "Raconter une histoire imaginaire",
-              "Décrire un paysage avec précision"
+              "raison",
+              "sensibilité",
+              "mémoire"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Convaincre fait appel à la logique."
           }
         },
@@ -148,16 +147,14 @@ export const FR_2DE_PL_L02B_EXPRESSION_OPINION: CurriculumChapter = {
           "paragraphText": "Persuader, c'est toucher la sensibilité du destinataire : on fait appel à ses émotions, à ses sentiments.",
           "exercise": {
             "id": "seconde_a_francais_pl_l02b_expression_opinion_p01_q6",
-            "type": "mcq",
-            "prompt": "Que fait celui qui cherche à persuader ?",
+            "type": "true_false",
+            "prompt": "Celui qui cherche à persuader présente uniquement des chiffres.",
             "options": [
-              "Il présente uniquement des chiffres",
-              "Il donne seulement des définitions",
-              "Il évite de prendre position",
-              "Il touche les émotions du destinataire"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La persuasion passe par les sentiments."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : persuader, c'est toucher les émotions du destinataire ; convaincre, c'est agir sur sa raison par des arguments."
           }
         },
         {
@@ -185,15 +182,15 @@ export const FR_2DE_PL_L02B_EXPRESSION_OPINION: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_francais_pl_l02b_expression_opinion_p01_q1",
-          "type": "mcq",
-          "prompt": "Comment appelle-t-on l'opinion défendue dans un texte argumentatif ?",
+          "type": "fill_words",
+          "prompt": "L'opinion défendue dans un texte argumentatif s'appelle la ___.",
           "options": [
-            "L'exemple",
-            "Le connecteur",
-            "La thèse",
-            "La concession"
+            "thèse",
+            "concession",
+            "conclusion",
+            "citation"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Tout le texte est construit pour défendre la thèse."
         },
         {
@@ -237,29 +234,26 @@ export const FR_2DE_PL_L02B_EXPRESSION_OPINION: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l02b_expression_opinion_p01_q5",
-          "type": "mcq",
-          "prompt": "Que signifie « convaincre » ?",
+          "type": "fill_words",
+          "prompt": "Convaincre, c'est agir sur la ___ du destinataire par des arguments.",
           "options": [
-            "Agir sur les émotions par des sentiments",
-            "Agir sur la raison par des arguments",
-            "Raconter une histoire imaginaire",
-            "Décrire un paysage avec précision"
+            "raison",
+            "sensibilité",
+            "mémoire"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Convaincre fait appel à la logique."
         },
         {
           "id": "seconde_a_francais_pl_l02b_expression_opinion_p01_q6",
-          "type": "mcq",
-          "prompt": "Que fait celui qui cherche à persuader ?",
+          "type": "true_false",
+          "prompt": "Celui qui cherche à persuader présente uniquement des chiffres.",
           "options": [
-            "Il présente uniquement des chiffres",
-            "Il donne seulement des définitions",
-            "Il évite de prendre position",
-            "Il touche les émotions du destinataire"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La persuasion passe par les sentiments."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : persuader, c'est toucher les émotions du destinataire ; convaincre, c'est agir sur sa raison par des arguments."
         },
         {
           "id": "seconde_a_francais_pl_l02b_expression_opinion_p01_q7",
@@ -304,15 +298,14 @@ export const FR_2DE_PL_L02B_EXPRESSION_OPINION: CurriculumChapter = {
           "paragraphText": "Un modalisateur montre le degré d'adhésion de celui qui parle à ce qu'il dit : certitude, probabilité, doute.",
           "exercise": {
             "id": "seconde_a_francais_pl_l02b_expression_opinion_p02_q1",
-            "type": "mcq",
-            "prompt": "Que montre un modalisateur ?",
+            "type": "fill_words",
+            "prompt": "Un modalisateur montre le degré de ___ de celui qui parle.",
             "options": [
-              "Le nombre de personnages d'un récit",
-              "Le lieu où se passe l'action",
-              "Le degré de certitude de celui qui parle",
-              "Le temps de conjugaison du verbe"
+              "certitude",
+              "fatigue",
+              "politesse"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le modalisateur nuance l'affirmation."
           }
         },
@@ -346,15 +339,15 @@ export const FR_2DE_PL_L02B_EXPRESSION_OPINION: CurriculumChapter = {
           "paragraphText": "Adverbes modalisateurs : certainement, sans doute, peut-être, probablement, évidemment, systématiquement, volontiers.",
           "exercise": {
             "id": "seconde_a_francais_pl_l02b_expression_opinion_p02_q3",
-            "type": "mcq",
-            "prompt": "Lequel de ces mots est un adverbe modalisateur de doute ?",
+            "type": "fill_words",
+            "prompt": "« Peut-être » est un adverbe modalisateur de ___.",
             "options": [
-              "Rapidement",
-              "Hier",
-              "Peut-être",
-              "Dehors"
+              "doute",
+              "lieu",
+              "temps",
+              "manière"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Peut-être exprime l'incertitude."
           }
         },
@@ -409,16 +402,14 @@ export const FR_2DE_PL_L02B_EXPRESSION_OPINION: CurriculumChapter = {
           "paragraphText": "Des expressions comme « il est certain que », « il est possible que », « il semble que » indiquent aussi le degré de certitude.",
           "exercise": {
             "id": "seconde_a_francais_pl_l02b_expression_opinion_p02_q6",
-            "type": "mcq",
-            "prompt": "Laquelle de ces expressions marque le plus fort degré de certitude ?",
+            "type": "true_false",
+            "prompt": "« Il est certain que » marque une plus grande certitude que « il se peut que ».",
             "options": [
-              "Il est certain que",
-              "Il semble que",
-              "Il est possible que",
-              "Il se peut que"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "« Il est certain » exclut le doute."
+            "explanation": "Vrai : « il est certain que » affirme ; « il se peut que » ne fait qu'envisager une possibilité."
           }
         },
         {
@@ -446,15 +437,14 @@ export const FR_2DE_PL_L02B_EXPRESSION_OPINION: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_francais_pl_l02b_expression_opinion_p02_q1",
-          "type": "mcq",
-          "prompt": "Que montre un modalisateur ?",
+          "type": "fill_words",
+          "prompt": "Un modalisateur montre le degré de ___ de celui qui parle.",
           "options": [
-            "Le nombre de personnages d'un récit",
-            "Le lieu où se passe l'action",
-            "Le degré de certitude de celui qui parle",
-            "Le temps de conjugaison du verbe"
+            "certitude",
+            "fatigue",
+            "politesse"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le modalisateur nuance l'affirmation."
         },
         {
@@ -472,15 +462,15 @@ export const FR_2DE_PL_L02B_EXPRESSION_OPINION: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l02b_expression_opinion_p02_q3",
-          "type": "mcq",
-          "prompt": "Lequel de ces mots est un adverbe modalisateur de doute ?",
+          "type": "fill_words",
+          "prompt": "« Peut-être » est un adverbe modalisateur de ___.",
           "options": [
-            "Rapidement",
-            "Hier",
-            "Peut-être",
-            "Dehors"
+            "doute",
+            "lieu",
+            "temps",
+            "manière"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Peut-être exprime l'incertitude."
         },
         {
@@ -511,16 +501,14 @@ export const FR_2DE_PL_L02B_EXPRESSION_OPINION: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l02b_expression_opinion_p02_q6",
-          "type": "mcq",
-          "prompt": "Laquelle de ces expressions marque le plus fort degré de certitude ?",
+          "type": "true_false",
+          "prompt": "« Il est certain que » marque une plus grande certitude que « il se peut que ».",
           "options": [
-            "Il est certain que",
-            "Il semble que",
-            "Il est possible que",
-            "Il se peut que"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "« Il est certain » exclut le doute."
+          "explanation": "Vrai : « il est certain que » affirme ; « il se peut que » ne fait qu'envisager une possibilité."
         },
         {
           "id": "seconde_a_francais_pl_l02b_expression_opinion_p02_q7",
@@ -585,15 +573,15 @@ export const FR_2DE_PL_L02B_EXPRESSION_OPINION: CurriculumChapter = {
           "paragraphText": "Un mot mélioratif présente les choses de façon positive, il les valorise : bon, agréable, bénéfique, attrayant.",
           "exercise": {
             "id": "seconde_a_francais_pl_l02b_expression_opinion_p03_q2",
-            "type": "mcq",
-            "prompt": "Lequel de ces adjectifs est mélioratif ?",
+            "type": "fill_words",
+            "prompt": "L'adjectif « ___ » est mélioratif.",
             "options": [
-              "Médiocre",
-              "Néfaste",
-              "Ennuyeux",
-              "Bénéfique"
+              "bénéfique",
+              "médiocre",
+              "néfaste",
+              "ennuyeux"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Bénéfique valorise ce dont on parle."
           }
         },
@@ -606,16 +594,14 @@ export const FR_2DE_PL_L02B_EXPRESSION_OPINION: CurriculumChapter = {
           "paragraphText": "Un mot péjoratif présente les choses de façon négative, il les dévalorise : médiocre, nuisible, néfaste, ennuyeux.",
           "exercise": {
             "id": "seconde_a_francais_pl_l02b_expression_opinion_p03_q3",
-            "type": "mcq",
-            "prompt": "Lequel de ces adjectifs est péjoratif ?",
+            "type": "true_false",
+            "prompt": "L'adjectif « médiocre » est mélioratif.",
             "options": [
-              "Agréable",
-              "Attrayant",
-              "Médiocre",
-              "Précis"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Médiocre dévalorise."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : « médiocre » est péjoratif ; il porte un jugement négatif."
           }
         },
         {
@@ -648,13 +634,12 @@ export const FR_2DE_PL_L02B_EXPRESSION_OPINION: CurriculumChapter = {
           "paragraphText": "Certains suffixes donnent un sens péjoratif : -âtre (verdâtre, bellâtre), -ard (chauffard, vantard), -aille (ferraille, mangeaille).",
           "exercise": {
             "id": "seconde_a_francais_pl_l02b_expression_opinion_p03_q5",
-            "type": "mcq",
-            "prompt": "Lequel de ces mots contient un suffixe péjoratif ?",
+            "type": "fill_words",
+            "prompt": "Le mot « ___ » contient un suffixe péjoratif.",
             "options": [
-              "Chauffard",
-              "Chauffeur",
-              "Chauffage",
-              "Réchauffé"
+              "chauffard",
+              "chauffeur",
+              "chauffage"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le suffixe -ard dévalorise : un chauffard conduit mal."
@@ -719,29 +704,27 @@ export const FR_2DE_PL_L02B_EXPRESSION_OPINION: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l02b_expression_opinion_p03_q2",
-          "type": "mcq",
-          "prompt": "Lequel de ces adjectifs est mélioratif ?",
+          "type": "fill_words",
+          "prompt": "L'adjectif « ___ » est mélioratif.",
           "options": [
-            "Médiocre",
-            "Néfaste",
-            "Ennuyeux",
-            "Bénéfique"
+            "bénéfique",
+            "médiocre",
+            "néfaste",
+            "ennuyeux"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Bénéfique valorise ce dont on parle."
         },
         {
           "id": "seconde_a_francais_pl_l02b_expression_opinion_p03_q3",
-          "type": "mcq",
-          "prompt": "Lequel de ces adjectifs est péjoratif ?",
+          "type": "true_false",
+          "prompt": "L'adjectif « médiocre » est mélioratif.",
           "options": [
-            "Agréable",
-            "Attrayant",
-            "Médiocre",
-            "Précis"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Médiocre dévalorise."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : « médiocre » est péjoratif ; il porte un jugement négatif."
         },
         {
           "id": "seconde_a_francais_pl_l02b_expression_opinion_p03_q4",
@@ -758,13 +741,12 @@ export const FR_2DE_PL_L02B_EXPRESSION_OPINION: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l02b_expression_opinion_p03_q5",
-          "type": "mcq",
-          "prompt": "Lequel de ces mots contient un suffixe péjoratif ?",
+          "type": "fill_words",
+          "prompt": "Le mot « ___ » contient un suffixe péjoratif.",
           "options": [
-            "Chauffard",
-            "Chauffeur",
-            "Chauffage",
-            "Réchauffé"
+            "chauffard",
+            "chauffeur",
+            "chauffage"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le suffixe -ard dévalorise : un chauffard conduit mal."
@@ -866,15 +848,15 @@ export const FR_2DE_PL_L02B_EXPRESSION_OPINION: CurriculumChapter = {
           "paragraphText": "L'hyperbole est une exagération volontaire pour frapper les esprits.\n« Je te l'ai dit mille fois ! »",
           "exercise": {
             "id": "seconde_a_francais_pl_l02b_expression_opinion_p04_q3",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qu'une hyperbole ?",
+            "type": "fill_words",
+            "prompt": "Une hyperbole est une ___ volontaire.",
             "options": [
-              "Une comparaison avec « comme »",
-              "Une question sans réponse",
-              "Une exagération volontaire",
-              "Une répétition de sons"
+              "exagération",
+              "répétition",
+              "question",
+              "comparaison"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Mille fois : on exagère pour insister."
           }
         },
@@ -908,13 +890,13 @@ export const FR_2DE_PL_L02B_EXPRESSION_OPINION: CurriculumChapter = {
           "paragraphText": "L'antithèse rapproche deux idées ou deux mots opposés pour les mettre en relief.\n« Il faut manger pour vivre et non vivre pour manger. »",
           "exercise": {
             "id": "seconde_a_francais_pl_l02b_expression_opinion_p04_q5",
-            "type": "mcq",
-            "prompt": "Quelle figure rapproche deux idées opposées ?",
+            "type": "fill_words",
+            "prompt": "L'___ rapproche deux idées opposées.",
             "options": [
-              "L'antithèse",
-              "L'hyperbole",
-              "L'énumération",
-              "L'accumulation"
+              "antithèse",
+              "hyperbole",
+              "énumération",
+              "accumulation"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Anti-thèse : deux idées qui s'opposent."
@@ -929,16 +911,14 @@ export const FR_2DE_PL_L02B_EXPRESSION_OPINION: CurriculumChapter = {
           "paragraphText": "La question rhétorique n'attend pas de réponse : la réponse est évidente.\n« Qui peut nier l'utilité de l'école ? » (sous-entendu : personne).",
           "exercise": {
             "id": "seconde_a_francais_pl_l02b_expression_opinion_p04_q6",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qu'une question rhétorique ?",
+            "type": "true_false",
+            "prompt": "Une question rhétorique est une question dont la réponse est évidente.",
             "options": [
-              "Une question posée à un professeur",
-              "Une question qui reste sans solution",
-              "Une question écrite en vers",
-              "Une question dont la réponse est évidente"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Elle sert à affirmer avec force, sous forme de question."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : elle n'attend pas de réponse ; elle sert à imposer une idée au lecteur."
           }
         },
         {
@@ -992,15 +972,15 @@ export const FR_2DE_PL_L02B_EXPRESSION_OPINION: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l02b_expression_opinion_p04_q3",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qu'une hyperbole ?",
+          "type": "fill_words",
+          "prompt": "Une hyperbole est une ___ volontaire.",
           "options": [
-            "Une comparaison avec « comme »",
-            "Une question sans réponse",
-            "Une exagération volontaire",
-            "Une répétition de sons"
+            "exagération",
+            "répétition",
+            "question",
+            "comparaison"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Mille fois : on exagère pour insister."
         },
         {
@@ -1018,29 +998,27 @@ export const FR_2DE_PL_L02B_EXPRESSION_OPINION: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l02b_expression_opinion_p04_q5",
-          "type": "mcq",
-          "prompt": "Quelle figure rapproche deux idées opposées ?",
+          "type": "fill_words",
+          "prompt": "L'___ rapproche deux idées opposées.",
           "options": [
-            "L'antithèse",
-            "L'hyperbole",
-            "L'énumération",
-            "L'accumulation"
+            "antithèse",
+            "hyperbole",
+            "énumération",
+            "accumulation"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Anti-thèse : deux idées qui s'opposent."
         },
         {
           "id": "seconde_a_francais_pl_l02b_expression_opinion_p04_q6",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qu'une question rhétorique ?",
+          "type": "true_false",
+          "prompt": "Une question rhétorique est une question dont la réponse est évidente.",
           "options": [
-            "Une question posée à un professeur",
-            "Une question qui reste sans solution",
-            "Une question écrite en vers",
-            "Une question dont la réponse est évidente"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Elle sert à affirmer avec force, sous forme de question."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : elle n'attend pas de réponse ; elle sert à imposer une idée au lecteur."
         },
         {
           "id": "seconde_a_francais_pl_l02b_expression_opinion_p04_q7",
@@ -1084,15 +1062,15 @@ export const FR_2DE_PL_L02B_EXPRESSION_OPINION: CurriculumChapter = {
           "paragraphText": "Un présentatif met un élément en valeur : « c'est... qui », « c'est... que », « voici », « voilà ».\n« C'est là une documentation attrayante. »",
           "exercise": {
             "id": "seconde_a_francais_pl_l02b_expression_opinion_p05_q1",
-            "type": "mcq",
-            "prompt": "Lequel de ces mots est un présentatif ?",
+            "type": "fill_words",
+            "prompt": "Le mot « ___ » est un présentatif.",
             "options": [
-              "Pourtant",
-              "Voici",
-              "Volontiers",
-              "Agréable"
+              "voici",
+              "pourtant",
+              "volontiers",
+              "agréable"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Voici présente un élément en le mettant en avant."
           }
         },
@@ -1126,13 +1104,12 @@ export const FR_2DE_PL_L02B_EXPRESSION_OPINION: CurriculumChapter = {
           "paragraphText": "Placer l'élément important en tête de phrase, puis le reprendre par un pronom, le met en relief :\n« Cette détente, la télévision nous la procure. »",
           "exercise": {
             "id": "seconde_a_francais_pl_l02b_expression_opinion_p05_q3",
-            "type": "mcq",
-            "prompt": "Dans « Cette détente, la télévision nous la procure », quel mot reprend « cette détente » ?",
+            "type": "fill_words",
+            "prompt": "Dans « Cette détente, la télévision nous la procure », le pronom « ___ » reprend « cette détente ».",
             "options": [
-              "« la »",
-              "« nous »",
-              "« télévision »",
-              "« procure »"
+              "la",
+              "nous",
+              "cette"
             ],
             "correctAnswerIndex": 0,
             "explanation": "« la » reprend « cette détente », placée en tête pour être soulignée."
@@ -1147,16 +1124,14 @@ export const FR_2DE_PL_L02B_EXPRESSION_OPINION: CurriculumChapter = {
           "paragraphText": "Le pronom « je » montre que l'auteur s'engage personnellement : « je refuse », « je l'apprécie », « je pense ».",
           "exercise": {
             "id": "seconde_a_francais_pl_l02b_expression_opinion_p05_q4",
-            "type": "mcq",
-            "prompt": "Que montre l'emploi de « je » dans « je refuse de condamner la télévision » ?",
+            "type": "true_false",
+            "prompt": "Dans « je refuse de condamner la télévision », l'emploi de « je » montre la neutralité de l'auteur.",
             "options": [
-              "L'opinion des adversaires",
-              "Une vérité scientifique",
-              "L'engagement personnel de l'auteur",
-              "La neutralité de l'auteur"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Avec « je », l'auteur prend position."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : « je » montre l'engagement personnel de l'auteur, qui prend position."
           }
         },
         {
@@ -1226,15 +1201,15 @@ export const FR_2DE_PL_L02B_EXPRESSION_OPINION: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_francais_pl_l02b_expression_opinion_p05_q1",
-          "type": "mcq",
-          "prompt": "Lequel de ces mots est un présentatif ?",
+          "type": "fill_words",
+          "prompt": "Le mot « ___ » est un présentatif.",
           "options": [
-            "Pourtant",
-            "Voici",
-            "Volontiers",
-            "Agréable"
+            "voici",
+            "pourtant",
+            "volontiers",
+            "agréable"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Voici présente un élément en le mettant en avant."
         },
         {
@@ -1252,29 +1227,26 @@ export const FR_2DE_PL_L02B_EXPRESSION_OPINION: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l02b_expression_opinion_p05_q3",
-          "type": "mcq",
-          "prompt": "Dans « Cette détente, la télévision nous la procure », quel mot reprend « cette détente » ?",
+          "type": "fill_words",
+          "prompt": "Dans « Cette détente, la télévision nous la procure », le pronom « ___ » reprend « cette détente ».",
           "options": [
-            "« la »",
-            "« nous »",
-            "« télévision »",
-            "« procure »"
+            "la",
+            "nous",
+            "cette"
           ],
           "correctAnswerIndex": 0,
           "explanation": "« la » reprend « cette détente », placée en tête pour être soulignée."
         },
         {
           "id": "seconde_a_francais_pl_l02b_expression_opinion_p05_q4",
-          "type": "mcq",
-          "prompt": "Que montre l'emploi de « je » dans « je refuse de condamner la télévision » ?",
+          "type": "true_false",
+          "prompt": "Dans « je refuse de condamner la télévision », l'emploi de « je » montre la neutralité de l'auteur.",
           "options": [
-            "L'opinion des adversaires",
-            "Une vérité scientifique",
-            "L'engagement personnel de l'auteur",
-            "La neutralité de l'auteur"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Avec « je », l'auteur prend position."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : « je » montre l'engagement personnel de l'auteur, qui prend position."
         },
         {
           "id": "seconde_a_francais_pl_l02b_expression_opinion_p05_q5",
@@ -1366,8 +1338,8 @@ export const FR_2DE_PL_L02B_EXPRESSION_OPINION: CurriculumChapter = {
           "paragraphText": "Après l'argument, on l'explique, souvent avec « en effet » ou « c'est-à-dire ».",
           "exercise": {
             "id": "seconde_a_francais_pl_l02b_expression_opinion_p06_q2",
-            "type": "mcq",
-            "prompt": "Quel connecteur introduit le mieux l'explication d'un argument ?",
+            "type": "fill_words",
+            "prompt": "Le connecteur « ___ » introduit le mieux l'explication d'un argument.",
             "options": [
               "En effet",
               "Enfin",
@@ -1387,15 +1359,14 @@ export const FR_2DE_PL_L02B_EXPRESSION_OPINION: CurriculumChapter = {
           "paragraphText": "L'argument est appuyé par un exemple précis, introduit par « par exemple », « ainsi », « notamment ».",
           "exercise": {
             "id": "seconde_a_francais_pl_l02b_expression_opinion_p06_q3",
-            "type": "mcq",
-            "prompt": "Quel élément vient appuyer concrètement un argument ?",
+            "type": "fill_words",
+            "prompt": "Un argument est appuyé concrètement par un ___ précis.",
             "options": [
-              "Une interjection",
-              "Un exemple précis",
-              "Un titre souligné",
-              "Une date de naissance"
+              "exemple",
+              "titre",
+              "résumé"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "L'exemple rend l'argument concret et crédible."
           }
         },
@@ -1450,16 +1421,14 @@ export const FR_2DE_PL_L02B_EXPRESSION_OPINION: CurriculumChapter = {
           "paragraphText": "Dans « L'école est donc une précieuse clé de la réussite », l'adjectif mélioratif « précieuse » montre l'avis favorable de l'auteur.",
           "exercise": {
             "id": "seconde_a_francais_pl_l02b_expression_opinion_p06_q6",
-            "type": "mcq",
-            "prompt": "Dans « une précieuse clé de la réussite », quel mot exprime l'opinion de l'auteur ?",
+            "type": "true_false",
+            "prompt": "Dans « une précieuse clé de la réussite », le mot « précieuse » exprime l'opinion de l'auteur.",
             "options": [
-              "« clé »",
-              "« de »",
-              "« précieuse »",
-              "« réussite »"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "« Précieuse » est un mot mélioratif."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : « précieuse » est un adjectif mélioratif, un jugement de valeur positif."
           }
         },
         {
@@ -1500,8 +1469,8 @@ export const FR_2DE_PL_L02B_EXPRESSION_OPINION: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l02b_expression_opinion_p06_q2",
-          "type": "mcq",
-          "prompt": "Quel connecteur introduit le mieux l'explication d'un argument ?",
+          "type": "fill_words",
+          "prompt": "Le connecteur « ___ » introduit le mieux l'explication d'un argument.",
           "options": [
             "En effet",
             "Enfin",
@@ -1513,15 +1482,14 @@ export const FR_2DE_PL_L02B_EXPRESSION_OPINION: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l02b_expression_opinion_p06_q3",
-          "type": "mcq",
-          "prompt": "Quel élément vient appuyer concrètement un argument ?",
+          "type": "fill_words",
+          "prompt": "Un argument est appuyé concrètement par un ___ précis.",
           "options": [
-            "Une interjection",
-            "Un exemple précis",
-            "Un titre souligné",
-            "Une date de naissance"
+            "exemple",
+            "titre",
+            "résumé"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "L'exemple rend l'argument concret et crédible."
         },
         {
@@ -1552,16 +1520,14 @@ export const FR_2DE_PL_L02B_EXPRESSION_OPINION: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l02b_expression_opinion_p06_q6",
-          "type": "mcq",
-          "prompt": "Dans « une précieuse clé de la réussite », quel mot exprime l'opinion de l'auteur ?",
+          "type": "true_false",
+          "prompt": "Dans « une précieuse clé de la réussite », le mot « précieuse » exprime l'opinion de l'auteur.",
           "options": [
-            "« clé »",
-            "« de »",
-            "« précieuse »",
-            "« réussite »"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "« Précieuse » est un mot mélioratif."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : « précieuse » est un adjectif mélioratif, un jugement de valeur positif."
         },
         {
           "id": "seconde_a_francais_pl_l02b_expression_opinion_p06_q7",

@@ -87,15 +87,14 @@ export const PHILO_TLE_L05_DIEU_RELIGION: CurriculumChapter = {
           "paragraphText": "Dieu est un être surnaturel et sacré, objet de vénération.\n• Omnipotent : tout-puissant.\n• Omniscient : qui sait tout.\n• Omniprésent : présent partout.\nIl est aussi bon et parfait ; il est transcendant (au-delà du monde).",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p01_q3",
-            "type": "mcq",
-            "prompt": "Que signifie « omniscient » ?",
+            "type": "fill_words",
+            "prompt": "« Omniscient » signifie : qui ___ tout.",
             "options": [
-              "Qui peut tout",
-              "Qui est partout",
-              "Qui est invisible",
-              "Qui sait tout"
+              "sait",
+              "peut",
+              "crée"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Omni = tout ; scient = qui sait. Omnipotent = qui peut tout ; omniprésent = partout."
           }
         },
@@ -108,15 +107,14 @@ export const PHILO_TLE_L05_DIEU_RELIGION: CurriculumChapter = {
           "paragraphText": "• Transcendant : qui dépasse le monde et l'homme, qui se situe au-delà.\nDieu est transcendant : il n'est pas une chose du monde, mais il peut se révéler aux hommes.",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p01_q4",
-            "type": "mcq",
-            "prompt": "Pourquoi dit-on que Dieu est transcendant ?",
+            "type": "fill_words",
+            "prompt": "Dieu est dit ___, car il dépasse le monde et l’homme.",
             "options": [
-              "Parce qu'il est un objet du monde",
-              "Parce qu'il dépasse le monde et l'homme",
-              "Parce qu'il est un homme",
-              "Parce qu'il n'existe que dans les livres"
+              "transcendant",
+              "immanent",
+              "visible"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Transcendant : au-delà du monde sensible."
           }
         },
@@ -150,16 +148,14 @@ export const PHILO_TLE_L05_DIEU_RELIGION: CurriculumChapter = {
           "paragraphText": "Dieu est objet de vénération dans de nombreuses religions, pas seulement chez les chrétiens et les musulmans.\nLes religions africaines reconnaissent aussi un Dieu suprême (Gnamien, Lagô…).",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p01_q6",
-            "type": "mcq",
-            "prompt": "Laquelle de ces affirmations est fausse ?",
+            "type": "true_false",
+            "prompt": "Dieu est l’objet d’admiration des chrétiens et des musulmans seulement.",
             "options": [
-              "Dieu est le fondement de la religion",
-              "La religion repose sur la croyance en Dieu",
-              "Les religions africaines reconnaissent un Dieu suprême",
-              "Dieu est l'objet d'admiration des chrétiens et des musulmans seulement"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Beaucoup de religions, dont les religions africaines, reconnaissent Dieu."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : les religions africaines, par exemple, reconnaissent aussi un Dieu suprême ; Dieu est le fondement de la religion en général."
           }
         },
         {
@@ -224,28 +220,26 @@ export const PHILO_TLE_L05_DIEU_RELIGION: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p01_q3",
-          "type": "mcq",
-          "prompt": "Que signifie « omniscient » ?",
+          "type": "fill_words",
+          "prompt": "« Omniscient » signifie : qui ___ tout.",
           "options": [
-            "Qui peut tout",
-            "Qui est partout",
-            "Qui est invisible",
-            "Qui sait tout"
+            "sait",
+            "peut",
+            "crée"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Omni = tout ; scient = qui sait. Omnipotent = qui peut tout ; omniprésent = partout."
         },
         {
           "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p01_q4",
-          "type": "mcq",
-          "prompt": "Pourquoi dit-on que Dieu est transcendant ?",
+          "type": "fill_words",
+          "prompt": "Dieu est dit ___, car il dépasse le monde et l’homme.",
           "options": [
-            "Parce qu'il est un objet du monde",
-            "Parce qu'il dépasse le monde et l'homme",
-            "Parce qu'il est un homme",
-            "Parce qu'il n'existe que dans les livres"
+            "transcendant",
+            "immanent",
+            "visible"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Transcendant : au-delà du monde sensible."
         },
         {
@@ -263,16 +257,14 @@ export const PHILO_TLE_L05_DIEU_RELIGION: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p01_q6",
-          "type": "mcq",
-          "prompt": "Laquelle de ces affirmations est fausse ?",
+          "type": "true_false",
+          "prompt": "Dieu est l’objet d’admiration des chrétiens et des musulmans seulement.",
           "options": [
-            "Dieu est le fondement de la religion",
-            "La religion repose sur la croyance en Dieu",
-            "Les religions africaines reconnaissent un Dieu suprême",
-            "Dieu est l'objet d'admiration des chrétiens et des musulmans seulement"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Beaucoup de religions, dont les religions africaines, reconnaissent Dieu."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : les religions africaines, par exemple, reconnaissent aussi un Dieu suprême ; Dieu est le fondement de la religion en général."
         },
         {
           "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p01_relier",
@@ -349,15 +341,14 @@ export const PHILO_TLE_L05_DIEU_RELIGION: CurriculumChapter = {
           "paragraphText": "Kant (Critique de la raison pure) : « Quelles que soient la nature et l'étendue du concept d'un objet, il nous faut cependant sortir de ce concept pour attribuer à l'objet son existence. »\nToute preuve de l'existence de Dieu est donc une spéculation, une illusion de la raison.",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p02_q2",
-            "type": "mcq",
-            "prompt": "Pour Kant, l'idée de Dieu coïncide-t-elle avec son existence ?",
+            "type": "fill_words",
+            "prompt": "Pour Kant, l’existence de Dieu ne découle pas de son ___.",
             "options": [
-              "Oui, l'idée prouve l'existence",
-              "Oui, mais seulement pour les croyants",
-              "Non, l'existence ne découle pas du concept",
-              "Kant ne parle pas de Dieu"
+              "concept",
+              "culte",
+              "temple"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Pour Kant, l'existence ne peut pas être tirée d'une idée."
           }
         },
@@ -391,16 +382,14 @@ export const PHILO_TLE_L05_DIEU_RELIGION: CurriculumChapter = {
           "paragraphText": "Feuerbach (L'essence du christianisme) : « la théologie est une anthropologie ».\nL'homme projette en Dieu ses propres qualités (bonté, puissance, sagesse) et s'en dépossède : c'est l'aliénation religieuse.",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p02_q4",
-            "type": "mcq",
-            "prompt": "Que signifie « la théologie est une anthropologie » pour Feuerbach ?",
+            "type": "true_false",
+            "prompt": "Pour Feuerbach, « la théologie est une anthropologie » : en parlant de Dieu, l’homme parle en réalité de lui-même.",
             "options": [
-              "Dieu a créé l'homme à son image",
-              "La théologie est une science exacte",
-              "En parlant de Dieu, l'homme parle en réalité de lui-même",
-              "L'anthropologie prouve l'existence de Dieu"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Pour Feuerbach, Dieu est l'image idéalisée de l'homme."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : Dieu serait l’image idéalisée que l’homme projette de ses propres qualités."
           }
         },
         {
@@ -412,15 +401,14 @@ export const PHILO_TLE_L05_DIEU_RELIGION: CurriculumChapter = {
           "paragraphText": "• Athée : celui qui nie l'existence de Dieu.\n• Agnostique : celui qui estime qu'on ne peut pas savoir si Dieu existe.\nLes critiques de Kant et de Feuerbach nourrissent ces positions.",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p02_q5",
-            "type": "mcq",
-            "prompt": "Qui est un athée ?",
+            "type": "fill_words",
+            "prompt": "Un ___ est celui qui nie l’existence de Dieu.",
             "options": [
-              "Celui qui croit en plusieurs dieux",
-              "Celui qui nie l'existence de Dieu",
-              "Celui qui croit en un seul Dieu",
-              "Celui qui prie chaque jour"
+              "athée",
+              "croyant",
+              "prêtre"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "A-thée : sans dieu."
           }
         },
@@ -494,15 +482,14 @@ export const PHILO_TLE_L05_DIEU_RELIGION: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p02_q2",
-          "type": "mcq",
-          "prompt": "Pour Kant, l'idée de Dieu coïncide-t-elle avec son existence ?",
+          "type": "fill_words",
+          "prompt": "Pour Kant, l’existence de Dieu ne découle pas de son ___.",
           "options": [
-            "Oui, l'idée prouve l'existence",
-            "Oui, mais seulement pour les croyants",
-            "Non, l'existence ne découle pas du concept",
-            "Kant ne parle pas de Dieu"
+            "concept",
+            "culte",
+            "temple"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Pour Kant, l'existence ne peut pas être tirée d'une idée."
         },
         {
@@ -520,28 +507,25 @@ export const PHILO_TLE_L05_DIEU_RELIGION: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p02_q4",
-          "type": "mcq",
-          "prompt": "Que signifie « la théologie est une anthropologie » pour Feuerbach ?",
+          "type": "true_false",
+          "prompt": "Pour Feuerbach, « la théologie est une anthropologie » : en parlant de Dieu, l’homme parle en réalité de lui-même.",
           "options": [
-            "Dieu a créé l'homme à son image",
-            "La théologie est une science exacte",
-            "En parlant de Dieu, l'homme parle en réalité de lui-même",
-            "L'anthropologie prouve l'existence de Dieu"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Pour Feuerbach, Dieu est l'image idéalisée de l'homme."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : Dieu serait l’image idéalisée que l’homme projette de ses propres qualités."
         },
         {
           "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p02_q5",
-          "type": "mcq",
-          "prompt": "Qui est un athée ?",
+          "type": "fill_words",
+          "prompt": "Un ___ est celui qui nie l’existence de Dieu.",
           "options": [
-            "Celui qui croit en plusieurs dieux",
-            "Celui qui nie l'existence de Dieu",
-            "Celui qui croit en un seul Dieu",
-            "Celui qui prie chaque jour"
+            "athée",
+            "croyant",
+            "prêtre"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "A-thée : sans dieu."
         },
         {
@@ -610,13 +594,12 @@ export const PHILO_TLE_L05_DIEU_RELIGION: CurriculumChapter = {
           "paragraphText": "Le mot « religion » vient du latin religio, rapproché de religare, « relier ».\n• Lien vertical : relation de l'homme à Dieu.\n• Lien horizontal : relation des hommes entre eux.",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p03_q1",
-            "type": "mcq",
-            "prompt": "Que désigne le « lien horizontal » de la religion ?",
+            "type": "fill_words",
+            "prompt": "Le lien ___ de la religion désigne la relation des hommes entre eux.",
             "options": [
-              "La relation des hommes entre eux",
-              "La relation de l'homme à Dieu",
-              "La relation de l'homme à la nature",
-              "La relation entre deux religions"
+              "horizontal",
+              "vertical",
+              "circulaire"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le lien horizontal unit les fidèles entre eux ; le lien vertical relie à Dieu."
@@ -652,15 +635,14 @@ export const PHILO_TLE_L05_DIEU_RELIGION: CurriculumChapter = {
           "paragraphText": "Bergson (Les deux sources de la morale et de la religion) : la religion\n1. protège contre la désorganisation sociale par ses interdits ;\n2. protège contre la dépression et l'angoisse de la mort ;\n3. rassure face à l'imprévisibilité de l'existence.",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p03_q3",
-            "type": "mcq",
-            "prompt": "Selon Bergson, contre quoi la religion protège-t-elle l'homme ?",
+            "type": "fill_words",
+            "prompt": "Selon Bergson, la religion protège l’homme contre l’angoisse de la ___.",
             "options": [
-              "Contre la maladie physique",
-              "Contre la pauvreté",
-              "Contre l'angoisse de la mort",
-              "Contre les impôts"
+              "mort",
+              "pauvreté",
+              "maladie"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Pour Bergson, la religion oppose à la mort l'idée d'une vie qui continue."
           }
         },
@@ -715,16 +697,14 @@ export const PHILO_TLE_L05_DIEU_RELIGION: CurriculumChapter = {
           "paragraphText": "Attention : Freud décrit le rôle consolant de la religion, mais il la juge illusoire.\nDans L'avenir d'une illusion, il écrit que les doctrines religieuses sont des illusions.\nOn peut citer Freud pour les deux axes, à condition de bien le préciser.",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p03_q6",
-            "type": "mcq",
-            "prompt": "Quelle est la position de Freud sur la religion ?",
+            "type": "true_false",
+            "prompt": "Pour Freud, la religion est une vérité scientifique.",
             "options": [
-              "Elle est une vérité scientifique",
-              "Elle n'a aucun effet sur l'homme",
-              "Elle est la vraie libération de l'homme",
-              "Elle console l'homme, mais c'est une illusion"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Freud reconnaît la fonction consolante de la religion, tout en la jugeant illusoire."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : pour Freud, la religion console l’homme, mais c’est une illusion."
           }
         },
         {
@@ -763,13 +743,12 @@ export const PHILO_TLE_L05_DIEU_RELIGION: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p03_q1",
-          "type": "mcq",
-          "prompt": "Que désigne le « lien horizontal » de la religion ?",
+          "type": "fill_words",
+          "prompt": "Le lien ___ de la religion désigne la relation des hommes entre eux.",
           "options": [
-            "La relation des hommes entre eux",
-            "La relation de l'homme à Dieu",
-            "La relation de l'homme à la nature",
-            "La relation entre deux religions"
+            "horizontal",
+            "vertical",
+            "circulaire"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le lien horizontal unit les fidèles entre eux ; le lien vertical relie à Dieu."
@@ -789,15 +768,14 @@ export const PHILO_TLE_L05_DIEU_RELIGION: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p03_q3",
-          "type": "mcq",
-          "prompt": "Selon Bergson, contre quoi la religion protège-t-elle l'homme ?",
+          "type": "fill_words",
+          "prompt": "Selon Bergson, la religion protège l’homme contre l’angoisse de la ___.",
           "options": [
-            "Contre la maladie physique",
-            "Contre la pauvreté",
-            "Contre l'angoisse de la mort",
-            "Contre les impôts"
+            "mort",
+            "pauvreté",
+            "maladie"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Pour Bergson, la religion oppose à la mort l'idée d'une vie qui continue."
         },
         {
@@ -828,16 +806,14 @@ export const PHILO_TLE_L05_DIEU_RELIGION: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p03_q6",
-          "type": "mcq",
-          "prompt": "Quelle est la position de Freud sur la religion ?",
+          "type": "true_false",
+          "prompt": "Pour Freud, la religion est une vérité scientifique.",
           "options": [
-            "Elle est une vérité scientifique",
-            "Elle n'a aucun effet sur l'homme",
-            "Elle est la vraie libération de l'homme",
-            "Elle console l'homme, mais c'est une illusion"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Freud reconnaît la fonction consolante de la religion, tout en la jugeant illusoire."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : pour Freud, la religion console l’homme, mais c’est une illusion."
         },
         {
           "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p03_relier",
@@ -913,15 +889,14 @@ export const PHILO_TLE_L05_DIEU_RELIGION: CurriculumChapter = {
           "paragraphText": "Marx (L'idéologie allemande) : les hommes ont inventé leurs représentations de Dieu, puis « créateurs, ils se sont inclinés devant leurs propres créations ».\nMarx : « La religion est l'opium du peuple » : elle endort les consciences et fait accepter la misère.",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p04_q2",
-            "type": "mcq",
-            "prompt": "Qui a écrit « La religion est l'opium du peuple » ?",
+            "type": "fill_words",
+            "prompt": "« La religion est l’opium du peuple » est une formule de Karl ___.",
             "options": [
-              "Kant",
-              "Karl Marx",
-              "Hegel",
-              "Bergson"
+              "Marx",
+              "Popper",
+              "Jaspers"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Pour Marx, la religion console mais endort, comme une drogue."
           }
         },
@@ -955,16 +930,14 @@ export const PHILO_TLE_L05_DIEU_RELIGION: CurriculumChapter = {
           "paragraphText": "• Impératif catégorique (Kant) : commandement moral qui s'impose sans condition (« Ne mens pas »).\n• Impératif hypothétique : commandement soumis à une condition, un intérêt (« Si tu veux réussir, travaille »).",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p04_q4",
-            "type": "mcq",
-            "prompt": "Lequel de ces commandements est un impératif catégorique ?",
+            "type": "true_false",
+            "prompt": "« Ne mens pas » est un impératif catégorique.",
             "options": [
-              "« Ne mens pas »",
-              "« Si tu veux réussir, travaille »",
-              "« Si tu as faim, mange »",
-              "« Si tu veux maigrir, fais du sport »"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L'impératif catégorique vaut sans condition ; les autres dépendent d'un but."
+            "explanation": "Vrai : il commande sans condition ; « Si tu veux réussir, travaille » est au contraire un impératif hypothétique."
           }
         },
         {
@@ -997,15 +970,14 @@ export const PHILO_TLE_L05_DIEU_RELIGION: CurriculumChapter = {
           "paragraphText": "• Autonomie : se donner à soi-même sa loi, par la raison.\n• Hétéronomie : recevoir sa loi de l'extérieur (peur, intérêt, autorité).\nPour Kant, seule l'action autonome a une valeur morale.",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p04_q6",
-            "type": "mcq",
-            "prompt": "Que signifie « autonomie » chez Kant ?",
+            "type": "fill_words",
+            "prompt": "Chez Kant, l’___ consiste à se donner à soi-même sa loi par la raison.",
             "options": [
-              "Obéir à la peur de la punition",
-              "Faire tout ce qu'on veut",
-              "Se donner à soi-même sa loi par la raison",
-              "Suivre l'avis de la majorité"
+              "autonomie",
+              "aliénation",
+              "obéissance"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Auto = soi-même ; nomos = loi. L'autonomie, c'est obéir à la loi que ma raison se donne."
           }
         },
@@ -1058,15 +1030,14 @@ export const PHILO_TLE_L05_DIEU_RELIGION: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p04_q2",
-          "type": "mcq",
-          "prompt": "Qui a écrit « La religion est l'opium du peuple » ?",
+          "type": "fill_words",
+          "prompt": "« La religion est l’opium du peuple » est une formule de Karl ___.",
           "options": [
-            "Kant",
-            "Karl Marx",
-            "Hegel",
-            "Bergson"
+            "Marx",
+            "Popper",
+            "Jaspers"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Pour Marx, la religion console mais endort, comme une drogue."
         },
         {
@@ -1084,16 +1055,14 @@ export const PHILO_TLE_L05_DIEU_RELIGION: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p04_q4",
-          "type": "mcq",
-          "prompt": "Lequel de ces commandements est un impératif catégorique ?",
+          "type": "true_false",
+          "prompt": "« Ne mens pas » est un impératif catégorique.",
           "options": [
-            "« Ne mens pas »",
-            "« Si tu veux réussir, travaille »",
-            "« Si tu as faim, mange »",
-            "« Si tu veux maigrir, fais du sport »"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L'impératif catégorique vaut sans condition ; les autres dépendent d'un but."
+          "explanation": "Vrai : il commande sans condition ; « Si tu veux réussir, travaille » est au contraire un impératif hypothétique."
         },
         {
           "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p04_q5",
@@ -1110,15 +1079,14 @@ export const PHILO_TLE_L05_DIEU_RELIGION: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p04_q6",
-          "type": "mcq",
-          "prompt": "Que signifie « autonomie » chez Kant ?",
+          "type": "fill_words",
+          "prompt": "Chez Kant, l’___ consiste à se donner à soi-même sa loi par la raison.",
           "options": [
-            "Obéir à la peur de la punition",
-            "Faire tout ce qu'on veut",
-            "Se donner à soi-même sa loi par la raison",
-            "Suivre l'avis de la majorité"
+            "autonomie",
+            "aliénation",
+            "obéissance"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Auto = soi-même ; nomos = loi. L'autonomie, c'est obéir à la loi que ma raison se donne."
         },
         {
@@ -1196,13 +1164,12 @@ export const PHILO_TLE_L05_DIEU_RELIGION: CurriculumChapter = {
           "paragraphText": "Arguments :\n• la religion peut priver l'homme de sa liberté (Feuerbach, Marx) ;\n• le fanatisme et le dogmatisme poussent à l'intolérance et à la violence ;\n• des attentats sont commis au nom de la religion.",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p05_q2",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que le fanatisme religieux ?",
+            "type": "fill_words",
+            "prompt": "Le fanatisme religieux est un attachement aveugle et ___ à une croyance.",
             "options": [
-              "Un attachement aveugle et intolérant à une croyance",
-              "Une foi sereine et tolérante",
-              "L'étude scientifique des religions",
-              "Le respect des autres croyances"
+              "intolérant",
+              "serein",
+              "tolérant"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le fanatique refuse toute autre opinion et peut aller jusqu'à la violence."
@@ -1238,15 +1205,14 @@ export const PHILO_TLE_L05_DIEU_RELIGION: CurriculumChapter = {
           "paragraphText": "• Pascal (Pensées) : le pari, « si vous gagnez, vous gagnez tout ; si vous perdez, vous ne perdez rien. Gagez donc qu'il est ».\n• Voltaire : « Si Dieu n'existait pas, il faudrait l'inventer. »",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p05_q4",
-            "type": "mcq",
-            "prompt": "Qui a écrit « Si Dieu n'existait pas, il faudrait l'inventer » ?",
+            "type": "fill_words",
+            "prompt": "« Si Dieu n’existait pas, il faudrait l’inventer » est une formule de ___.",
             "options": [
-              "Pascal",
               "Voltaire",
-              "Hegel",
-              "Gabriel Marcel"
+              "Pascal",
+              "Hegel"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La formule est de Voltaire, qui voit dans la croyance en Dieu un frein utile pour la morale."
           }
         },
@@ -1280,16 +1246,14 @@ export const PHILO_TLE_L05_DIEU_RELIGION: CurriculumChapter = {
           "paragraphText": "Conclusion possible : la religion apaise et rassemble les hommes, mais elle devient dangereuse quand elle se transforme en fanatisme.\nCe n'est pas la foi qu'il faut redouter, mais l'intolérance.",
           "exercise": {
             "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p05_q6",
-            "type": "mcq",
-            "prompt": "Quelle conclusion est la plus nuancée ?",
+            "type": "true_false",
+            "prompt": "Sur le sujet « Faut-il redouter la religion ? », la conclusion la plus nuancée est que toute religion est dangereuse.",
             "options": [
-              "Toute religion est dangereuse",
-              "La religion n'a aucun défaut",
-              "La religion n'a aucun rôle dans la société",
-              "La religion est bénéfique, mais le fanatisme qui la déforme est à redouter"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Une conclusion nuancée distingue la foi et ses dérives."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : la conclusion nuancée est que la religion est bénéfique, mais que le fanatisme qui la déforme est à redouter."
           }
         },
         {
@@ -1341,13 +1305,12 @@ export const PHILO_TLE_L05_DIEU_RELIGION: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p05_q2",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que le fanatisme religieux ?",
+          "type": "fill_words",
+          "prompt": "Le fanatisme religieux est un attachement aveugle et ___ à une croyance.",
           "options": [
-            "Un attachement aveugle et intolérant à une croyance",
-            "Une foi sereine et tolérante",
-            "L'étude scientifique des religions",
-            "Le respect des autres croyances"
+            "intolérant",
+            "serein",
+            "tolérant"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le fanatique refuse toute autre opinion et peut aller jusqu'à la violence."
@@ -1367,15 +1330,14 @@ export const PHILO_TLE_L05_DIEU_RELIGION: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p05_q4",
-          "type": "mcq",
-          "prompt": "Qui a écrit « Si Dieu n'existait pas, il faudrait l'inventer » ?",
+          "type": "fill_words",
+          "prompt": "« Si Dieu n’existait pas, il faudrait l’inventer » est une formule de ___.",
           "options": [
-            "Pascal",
             "Voltaire",
-            "Hegel",
-            "Gabriel Marcel"
+            "Pascal",
+            "Hegel"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La formule est de Voltaire, qui voit dans la croyance en Dieu un frein utile pour la morale."
         },
         {
@@ -1393,16 +1355,14 @@ export const PHILO_TLE_L05_DIEU_RELIGION: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p05_q6",
-          "type": "mcq",
-          "prompt": "Quelle conclusion est la plus nuancée ?",
+          "type": "true_false",
+          "prompt": "Sur le sujet « Faut-il redouter la religion ? », la conclusion la plus nuancée est que toute religion est dangereuse.",
           "options": [
-            "Toute religion est dangereuse",
-            "La religion n'a aucun défaut",
-            "La religion n'a aucun rôle dans la société",
-            "La religion est bénéfique, mais le fanatisme qui la déforme est à redouter"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Une conclusion nuancée distingue la foi et ses dérives."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : la conclusion nuancée est que la religion est bénéfique, mais que le fanatisme qui la déforme est à redouter."
         },
         {
           "id": "terminale_philo_conditions_liberte_l03_dieu_religion_p05_relier",

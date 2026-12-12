@@ -67,15 +67,15 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "Hitler boycotte la conférence de désarmement de 1933.\nIl rétablit ensuite le service militaire obligatoire à deux ans.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p01_q2",
-            "type": "mcq",
-            "prompt": "Hitler boycotte la conférence de désarmement en :",
+            "type": "fill_words",
+            "prompt": "Hitler boycotte la conférence de désarmement en ___.",
             "options": [
+              "1933",
               "1929",
               "1936",
-              "1933",
               "1939"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon date ce boycott à 1933, année de l’arrivée d’Hitler au pouvoir."
           }
         },
@@ -109,16 +109,14 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "Méthode : retenir l’acte, son lieu et sa date.\nHitler procède à la remilitarisation de la Rhénanie le 7 mars 1936 et quitte la SDN.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p01_q4",
-            "type": "mcq",
-            "prompt": "La remilitarisation de la Rhénanie a lieu le :",
+            "type": "true_false",
+            "prompt": "La remilitarisation de la Rhénanie par l'Allemagne a lieu le 7 mars 1936.",
             "options": [
-              "7 mars 1936",
-              "12 mars 1938",
-              "1er septembre 1939",
-              "24 octobre 1929"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "7 mars 1936 pour la Rhénanie ; le 12 mars 1938 correspond à l’Anschluss."
+            "explanation": "Vrai : le 7 mars 1936, Hitler remilitarise la Rhénanie, en violation du traité de Versailles."
           }
         },
         {
@@ -151,15 +149,15 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "Exemple de réarmement : Hitler rétablit le service militaire obligatoire à deux ans.\nLa leçon ajoute que, dès 8 ans, les petits garçons sont recrutés et reçoivent une formation militaire à 14 ans.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p01_q6",
-            "type": "mcq",
-            "prompt": "Le service militaire obligatoire rétabli par Hitler est d’une durée de :",
+            "type": "fill_words",
+            "prompt": "Hitler rétablit le service militaire obligatoire, d'une durée de ___.",
             "options": [
-              "Un an",
-              "Six mois",
-              "Deux ans",
-              "Cinq ans"
+              "deux ans",
+              "six mois",
+              "un an",
+              "cinq ans"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Deux ans : c’est la durée indiquée par la leçon pour le service militaire obligatoire rétabli."
           }
         },
@@ -212,15 +210,15 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p01_q2",
-          "type": "mcq",
-          "prompt": "Hitler boycotte la conférence de désarmement en :",
+          "type": "fill_words",
+          "prompt": "Hitler boycotte la conférence de désarmement en ___.",
           "options": [
+            "1933",
             "1929",
             "1936",
-            "1933",
             "1939"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon date ce boycott à 1933, année de l’arrivée d’Hitler au pouvoir."
         },
         {
@@ -238,16 +236,14 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p01_q4",
-          "type": "mcq",
-          "prompt": "La remilitarisation de la Rhénanie a lieu le :",
+          "type": "true_false",
+          "prompt": "La remilitarisation de la Rhénanie par l'Allemagne a lieu le 7 mars 1936.",
           "options": [
-            "7 mars 1936",
-            "12 mars 1938",
-            "1er septembre 1939",
-            "24 octobre 1929"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "7 mars 1936 pour la Rhénanie ; le 12 mars 1938 correspond à l’Anschluss."
+          "explanation": "Vrai : le 7 mars 1936, Hitler remilitarise la Rhénanie, en violation du traité de Versailles."
         },
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p01_q5",
@@ -264,15 +260,15 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p01_q6",
-          "type": "mcq",
-          "prompt": "Le service militaire obligatoire rétabli par Hitler est d’une durée de :",
+          "type": "fill_words",
+          "prompt": "Hitler rétablit le service militaire obligatoire, d'une durée de ___.",
           "options": [
-            "Un an",
-            "Six mois",
-            "Deux ans",
-            "Cinq ans"
+            "deux ans",
+            "six mois",
+            "un an",
+            "cinq ans"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Deux ans : c’est la durée indiquée par la leçon pour le service militaire obligatoire rétabli."
         },
         {
@@ -330,13 +326,13 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "• Crash boursier : effondrement survenu à New York le 24 octobre 1929, point de départ de la crise selon la leçon.\nLa crise gagne ensuite toute l’Europe.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p02_q1",
-            "type": "mcq",
-            "prompt": "La crise de 1929 survient à la suite du crash boursier du :",
+            "type": "fill_words",
+            "prompt": "La crise de 1929 commence par le crash boursier du 24 octobre 1929 à ___.",
             "options": [
-              "24 octobre 1929 à New York",
-              "7 mars 1936 en Rhénanie",
-              "12 mars 1938 en Autriche",
-              "1er septembre 1939 en Pologne"
+              "New York",
+              "Berlin",
+              "Londres",
+              "Paris"
             ],
             "correctAnswerIndex": 0,
             "explanation": "New York, 24 octobre 1929 : lieu et date donnés par la leçon."
@@ -372,15 +368,15 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "L’Allemagne en crise compte 6 millions de chômeurs.\nCe chômage nourrit la percée du parti nazi aux élections législatives.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p02_q3",
-            "type": "mcq",
-            "prompt": "Selon la leçon, l’Allemagne compte alors :",
+            "type": "fill_words",
+            "prompt": "Pendant la crise de 1929, l'Allemagne compte environ 6 millions de ___.",
             "options": [
-              "107 millions de chômeurs",
-              "6600 chômeurs",
-              "6 millions de chômeurs",
-              "Aucun chômeur"
+              "chômeurs",
+              "soldats",
+              "avions",
+              "nazis"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "6 millions de chômeurs : c’est le chiffre donné pour l’Allemagne en crise."
           }
         },
@@ -414,16 +410,14 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "Piège : croire que la crise de 1929 reste limitée aux États-Unis.\nPartie de New York, elle gagne toute l’Europe par le retrait des capitaux américains et favorise la montée des régimes totalitaires.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p02_q5",
-            "type": "mcq",
-            "prompt": "Quelle affirmation contredit la leçon ?",
+            "type": "true_false",
+            "prompt": "La crise de 1929 reste sans effet sur l'Allemagne et son chômage.",
             "options": [
-              "La crise gagne toute l’Europe",
-              "La crise reste sans effet sur l’Allemagne et son chômage",
-              "Le parti nazi progresse pendant la crise",
-              "Les dictatures émergent après la crise de 1929"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La leçon insiste au contraire sur la diffusion européenne de la crise et ses effets politiques en Allemagne."
+            "explanation": "Faux : la crise frappe durement l'Allemagne (environ 6 millions de chômeurs), ce qui favorise la montée du parti nazi."
           }
         },
         {
@@ -483,13 +477,13 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p02_q1",
-          "type": "mcq",
-          "prompt": "La crise de 1929 survient à la suite du crash boursier du :",
+          "type": "fill_words",
+          "prompt": "La crise de 1929 commence par le crash boursier du 24 octobre 1929 à ___.",
           "options": [
-            "24 octobre 1929 à New York",
-            "7 mars 1936 en Rhénanie",
-            "12 mars 1938 en Autriche",
-            "1er septembre 1939 en Pologne"
+            "New York",
+            "Berlin",
+            "Londres",
+            "Paris"
           ],
           "correctAnswerIndex": 0,
           "explanation": "New York, 24 octobre 1929 : lieu et date donnés par la leçon."
@@ -509,15 +503,15 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p02_q3",
-          "type": "mcq",
-          "prompt": "Selon la leçon, l’Allemagne compte alors :",
+          "type": "fill_words",
+          "prompt": "Pendant la crise de 1929, l'Allemagne compte environ 6 millions de ___.",
           "options": [
-            "107 millions de chômeurs",
-            "6600 chômeurs",
-            "6 millions de chômeurs",
-            "Aucun chômeur"
+            "chômeurs",
+            "soldats",
+            "avions",
+            "nazis"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "6 millions de chômeurs : c’est le chiffre donné pour l’Allemagne en crise."
         },
         {
@@ -535,16 +529,14 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p02_q5",
-          "type": "mcq",
-          "prompt": "Quelle affirmation contredit la leçon ?",
+          "type": "true_false",
+          "prompt": "La crise de 1929 reste sans effet sur l'Allemagne et son chômage.",
           "options": [
-            "La crise gagne toute l’Europe",
-            "La crise reste sans effet sur l’Allemagne et son chômage",
-            "Le parti nazi progresse pendant la crise",
-            "Les dictatures émergent après la crise de 1929"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La leçon insiste au contraire sur la diffusion européenne de la crise et ses effets politiques en Allemagne."
+          "explanation": "Faux : la crise frappe durement l'Allemagne (environ 6 millions de chômeurs), ce qui favorise la montée du parti nazi."
         },
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p02_q6",
@@ -635,15 +627,15 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "• Anschluss : annexion de l’Autriche par l’Allemagne, ou réunification.\nElle a lieu le 12 mars 1938, quand Hitler rattache l’Autriche à l’Allemagne.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p03_q2",
-            "type": "mcq",
-            "prompt": "L’Anschluss, le 12 mars 1938, est :",
+            "type": "fill_words",
+            "prompt": "L'Anschluss du 12 mars 1938 est l'annexion de l'___ par l'Allemagne.",
             "options": [
-              "L’invasion de la Pologne",
-              "L’annexion de l’Autriche par l’Allemagne",
-              "La création de l’ONU",
-              "Le procès de Nuremberg"
+              "Autriche",
+              "Italie",
+              "Alsace",
+              "Ukraine"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Anschluss signifie ici le rattachement de l’Autriche à l’Allemagne."
           }
         },
@@ -677,16 +669,14 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "L’Allemagne, l’Italie et le Japon forment les puissances de l’Axe.\nCes trois pays sont caractérisés par des systèmes autoritaires et établissent des pactes entre eux.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p03_q4",
-            "type": "mcq",
-            "prompt": "Les puissances de l’Axe sont formées par :",
+            "type": "true_false",
+            "prompt": "Les puissances de l'Axe sont l'Allemagne, l'Italie et le Japon.",
             "options": [
-              "La France, l’Angleterre et l’URSS",
-              "Les États-Unis, la France et le Japon",
-              "L’Allemagne, la France et l’Italie",
-              "L’Allemagne, l’Italie et le Japon"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Allemagne, Italie et Japon : ce sont les trois pays de l’Axe cités par la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l'Axe réunit l'Allemagne d'Hitler, l'Italie de Mussolini et le Japon d'Hirohito."
           }
         },
         {
@@ -698,13 +688,13 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "Piège : attribuer le fascisme à Hitler ou le nazisme à Mussolini.\nLa leçon associe le fascisme à Mussolini en Italie et le nazisme à Hitler en Allemagne.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p03_q5",
-            "type": "mcq",
-            "prompt": "Avant la Deuxième Guerre mondiale, à quel dirigeant et à quel pays associe-t-on le fascisme ?",
+            "type": "fill_words",
+            "prompt": "Avant la Deuxième Guerre mondiale, le fascisme est associé à Mussolini, dirigeant de l'___.",
             "options": [
-              "Mussolini en Italie",
-              "Hitler en Allemagne",
-              "Hirohito au Japon",
-              "Staline en URSS"
+              "Italie",
+              "Allemagne",
+              "Espagne",
+              "URSS"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Fascisme de Mussolini en Italie, nazisme d’Hitler en Allemagne : les associations de la leçon."
@@ -780,15 +770,15 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p03_q2",
-          "type": "mcq",
-          "prompt": "L’Anschluss, le 12 mars 1938, est :",
+          "type": "fill_words",
+          "prompt": "L'Anschluss du 12 mars 1938 est l'annexion de l'___ par l'Allemagne.",
           "options": [
-            "L’invasion de la Pologne",
-            "L’annexion de l’Autriche par l’Allemagne",
-            "La création de l’ONU",
-            "Le procès de Nuremberg"
+            "Autriche",
+            "Italie",
+            "Alsace",
+            "Ukraine"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Anschluss signifie ici le rattachement de l’Autriche à l’Allemagne."
         },
         {
@@ -806,26 +796,24 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p03_q4",
-          "type": "mcq",
-          "prompt": "Les puissances de l’Axe sont formées par :",
+          "type": "true_false",
+          "prompt": "Les puissances de l'Axe sont l'Allemagne, l'Italie et le Japon.",
           "options": [
-            "La France, l’Angleterre et l’URSS",
-            "Les États-Unis, la France et le Japon",
-            "L’Allemagne, la France et l’Italie",
-            "L’Allemagne, l’Italie et le Japon"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Allemagne, Italie et Japon : ce sont les trois pays de l’Axe cités par la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l'Axe réunit l'Allemagne d'Hitler, l'Italie de Mussolini et le Japon d'Hirohito."
         },
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p03_q5",
-          "type": "mcq",
-          "prompt": "Avant la Deuxième Guerre mondiale, à quel dirigeant et à quel pays associe-t-on le fascisme ?",
+          "type": "fill_words",
+          "prompt": "Avant la Deuxième Guerre mondiale, le fascisme est associé à Mussolini, dirigeant de l'___.",
           "options": [
-            "Mussolini en Italie",
-            "Hitler en Allemagne",
-            "Hirohito au Japon",
-            "Staline en URSS"
+            "Italie",
+            "Allemagne",
+            "Espagne",
+            "URSS"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Fascisme de Mussolini en Italie, nazisme d’Hitler en Allemagne : les associations de la leçon."
@@ -898,16 +886,14 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "• Passivité, dans la leçon : attitude des démocraties européennes qui demeurent sans réaction face aux agressions fascistes.\nElles s’inquiètent plutôt de leurs problèmes internes.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p04_q1",
-            "type": "mcq",
-            "prompt": "Face aux agressions fascistes, les démocraties européennes :",
+            "type": "true_false",
+            "prompt": "Face aux agressions fascistes, les démocraties européennes forment immédiatement un front uni.",
             "options": [
-              "Forment immédiatement un front uni",
-              "Déclarent la guerre dès 1933",
-              "Demeurent passives, préoccupées par leurs problèmes internes",
-              "Adhèrent toutes à l’Axe"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Demeurer passives en s’inquiétant de leurs problèmes internes : c’est l’attitude décrite par la leçon."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elles restent passives, préoccupées par leurs problèmes internes ; il n'y a pas de front uni contre les régimes fascistes."
           }
         },
         {
@@ -940,15 +926,15 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "Les Occidentaux se méfient de l’URSS à cause du communisme.\nCette méfiance empêche la formation d’un front commun avec elle contre les régimes fascistes.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p04_q3",
-            "type": "mcq",
-            "prompt": "Les Occidentaux se méfient de l’URSS à cause :",
+            "type": "fill_words",
+            "prompt": "Avant la guerre, les Occidentaux se méfient de l'URSS à cause du ___.",
             "options": [
-              "De son aviation militaire",
-              "Du communisme",
-              "De ses 6 millions de chômeurs",
-              "De l’Anschluss"
+              "communisme",
+              "fascisme",
+              "nazisme",
+              "capitalisme"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Le communisme est la raison de méfiance indiquée par la leçon."
           }
         },
@@ -1003,15 +989,15 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "Exemple d’impuissance internationale : les États-Unis n’ont pas adhéré à la SDN.\nLa leçon indique que cette absence limite l’action de la SDN face aux agressions.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p04_q6",
-            "type": "mcq",
-            "prompt": "L’action de la SDN est limitée notamment parce que :",
+            "type": "fill_words",
+            "prompt": "L'action de la SDN est limitée notamment parce que les ___ n'y ont pas adhéré.",
             "options": [
-              "L’Allemagne en est membre dirigeant",
-              "Le Japon la finance entièrement",
-              "Les États-Unis n’y ont pas adhéré",
-              "La France l’a dissoute en 1929"
+              "États-Unis",
+              "Français",
+              "Anglais",
+              "Italiens"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La non-adhésion des États-Unis limite l’action de la SDN, selon la leçon."
           }
         },
@@ -1051,16 +1037,14 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p04_q1",
-          "type": "mcq",
-          "prompt": "Face aux agressions fascistes, les démocraties européennes :",
+          "type": "true_false",
+          "prompt": "Face aux agressions fascistes, les démocraties européennes forment immédiatement un front uni.",
           "options": [
-            "Forment immédiatement un front uni",
-            "Déclarent la guerre dès 1933",
-            "Demeurent passives, préoccupées par leurs problèmes internes",
-            "Adhèrent toutes à l’Axe"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Demeurer passives en s’inquiétant de leurs problèmes internes : c’est l’attitude décrite par la leçon."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elles restent passives, préoccupées par leurs problèmes internes ; il n'y a pas de front uni contre les régimes fascistes."
         },
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p04_q2",
@@ -1077,15 +1061,15 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p04_q3",
-          "type": "mcq",
-          "prompt": "Les Occidentaux se méfient de l’URSS à cause :",
+          "type": "fill_words",
+          "prompt": "Avant la guerre, les Occidentaux se méfient de l'URSS à cause du ___.",
           "options": [
-            "De son aviation militaire",
-            "Du communisme",
-            "De ses 6 millions de chômeurs",
-            "De l’Anschluss"
+            "communisme",
+            "fascisme",
+            "nazisme",
+            "capitalisme"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Le communisme est la raison de méfiance indiquée par la leçon."
         },
         {
@@ -1116,15 +1100,15 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p04_q6",
-          "type": "mcq",
-          "prompt": "L’action de la SDN est limitée notamment parce que :",
+          "type": "fill_words",
+          "prompt": "L'action de la SDN est limitée notamment parce que les ___ n'y ont pas adhéré.",
           "options": [
-            "L’Allemagne en est membre dirigeant",
-            "Le Japon la finance entièrement",
-            "Les États-Unis n’y ont pas adhéré",
-            "La France l’a dissoute en 1929"
+            "États-Unis",
+            "Français",
+            "Anglais",
+            "Italiens"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La non-adhésion des États-Unis limite l’action de la SDN, selon la leçon."
         },
         {
@@ -1182,13 +1166,13 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "• Pacte d’acier, ou traité de Berlin : pacte militaire offensif entre l’Allemagne et l’Italie.\nSigné le 22 mai 1939, il scelle l’union des forces de l’Axe.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p05_q1",
-            "type": "mcq",
-            "prompt": "Le pacte d’acier du 22 mai 1939 est signé entre :",
+            "type": "fill_words",
+            "prompt": "Le pacte d'acier du 22 mai 1939 est signé entre l'Allemagne et l'___.",
             "options": [
-              "L’Allemagne et l’Italie",
-              "Le Japon et les États-Unis",
-              "La France et l’URSS",
-              "L’Angleterre et l’Allemagne"
+              "Italie",
+              "URSS",
+              "Angleterre",
+              "Espagne"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Allemagne et Italie, pacte militaire offensif : c’est la définition donnée dans cette partie de la leçon."
@@ -1224,16 +1208,14 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "La leçon associe chaque pays de l’Axe à un dirigeant.\nAllemagne d’Adolf Hitler, Italie de Benito Mussolini et Japon de l’empereur Hirohito.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p05_q3",
-            "type": "mcq",
-            "prompt": "Le dirigeant associé au Japon dans l’Axe est :",
+            "type": "true_false",
+            "prompt": "Le dirigeant associé au Japon dans l'Axe est l'empereur Hirohito.",
             "options": [
-              "Benito Mussolini",
-              "Winston Churchill",
-              "L’empereur Hirohito",
-              "Franklin Roosevelt"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Hirohito pour le Japon, Mussolini pour l’Italie et Hitler pour l’Allemagne."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le Japon de l'empereur Hirohito forme l'Axe avec l'Allemagne et l'Italie."
           }
         },
         {
@@ -1287,15 +1269,15 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "Exemple de pacte de l’Axe : le pacte Anti-Komintern est signé entre le Japon et l’Allemagne.\nL’Italie y adhère en 1937, selon la leçon.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p05_q6",
-            "type": "mcq",
-            "prompt": "L’Italie adhère au pacte Anti-Komintern en :",
+            "type": "fill_words",
+            "prompt": "L'Italie adhère au pacte Anti-Komintern en ___.",
             "options": [
+              "1937",
               "1936",
               "1939",
-              "1937",
               "1929"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "1937 pour l’adhésion italienne au pacte Anti-Komintern, d’après la leçon."
           }
         },
@@ -1335,13 +1317,13 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p05_q1",
-          "type": "mcq",
-          "prompt": "Le pacte d’acier du 22 mai 1939 est signé entre :",
+          "type": "fill_words",
+          "prompt": "Le pacte d'acier du 22 mai 1939 est signé entre l'Allemagne et l'___.",
           "options": [
-            "L’Allemagne et l’Italie",
-            "Le Japon et les États-Unis",
-            "La France et l’URSS",
-            "L’Angleterre et l’Allemagne"
+            "Italie",
+            "URSS",
+            "Angleterre",
+            "Espagne"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Allemagne et Italie, pacte militaire offensif : c’est la définition donnée dans cette partie de la leçon."
@@ -1361,16 +1343,14 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p05_q3",
-          "type": "mcq",
-          "prompt": "Le dirigeant associé au Japon dans l’Axe est :",
+          "type": "true_false",
+          "prompt": "Le dirigeant associé au Japon dans l'Axe est l'empereur Hirohito.",
           "options": [
-            "Benito Mussolini",
-            "Winston Churchill",
-            "L’empereur Hirohito",
-            "Franklin Roosevelt"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Hirohito pour le Japon, Mussolini pour l’Italie et Hitler pour l’Allemagne."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le Japon de l'empereur Hirohito forme l'Axe avec l'Allemagne et l'Italie."
         },
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p05_q4",
@@ -1400,15 +1380,15 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p05_q6",
-          "type": "mcq",
-          "prompt": "L’Italie adhère au pacte Anti-Komintern en :",
+          "type": "fill_words",
+          "prompt": "L'Italie adhère au pacte Anti-Komintern en ___.",
           "options": [
+            "1937",
             "1936",
             "1939",
-            "1937",
             "1929"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "1937 pour l’adhésion italienne au pacte Anti-Komintern, d’après la leçon."
         },
         {
@@ -1466,15 +1446,15 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "• Cause immédiate, dans les exercices de la leçon : l’invasion de la Pologne par l’Allemagne.\nElle a lieu le 1er septembre 1939 et déclenche la guerre.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p06_q1",
-            "type": "mcq",
-            "prompt": "La cause immédiate de la Deuxième Guerre mondiale est :",
+            "type": "fill_words",
+            "prompt": "La cause immédiate de la Deuxième Guerre mondiale est l'invasion de la ___ par l'Allemagne, le 1er septembre 1939.",
             "options": [
-              "La crise économique de 1929",
-              "L’impuissance de la SDN",
-              "La course aux armements seule",
-              "L’invasion de la Pologne par l’Allemagne le 1er septembre 1939"
+              "Pologne",
+              "Belgique",
+              "France",
+              "Tchécoslovaquie"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "L’invasion de la Pologne est classée cause immédiate dans les activités de la leçon."
           }
         },
@@ -1487,13 +1467,13 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "Hitler exige le retour de Dantzig à l’Allemagne.\nIl exige aussi un libre passage à travers le corridor polonais, en prétextant que la minorité allemande de Dantzig est atrocement maltraitée.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p06_q2",
-            "type": "mcq",
-            "prompt": "Les exigences d’Hitler portent sur :",
+            "type": "fill_words",
+            "prompt": "En 1939, Hitler exige le retour de ___ et un libre passage par le corridor polonais.",
             "options": [
-              "Le retour de Dantzig et un libre passage par le corridor polonais",
-              "La restitution de la Rhénanie à la France",
-              "La création de l’ONU à San Francisco",
-              "L’adhésion de l’Italie au pacte Anti-Komintern"
+              "Dantzig",
+              "Vienne",
+              "Prague",
+              "Strasbourg"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Dantzig et le corridor polonais sont les deux exigences citées par la leçon."
@@ -1529,16 +1509,14 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "Méthode : enchaîner les deux dates de septembre 1939.\nInvasion de la Pologne le 1er septembre, puis déclarations de guerre de la France et de l’Angleterre à l’Allemagne le 3 septembre 1939.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p06_q4",
-            "type": "mcq",
-            "prompt": "La France et l’Angleterre déclarent la guerre à l’Allemagne le :",
+            "type": "true_false",
+            "prompt": "La France et l'Angleterre déclarent la guerre à l'Allemagne le 1er septembre 1939.",
             "options": [
-              "1er septembre 1939",
-              "22 mai 1939",
-              "3 septembre 1939",
-              "30 janvier 1933"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le 3 septembre 1939, deux jours après l’invasion de la Pologne."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : le 1er septembre 1939, l'Allemagne envahit la Pologne ; la France et l'Angleterre lui déclarent la guerre le 3 septembre 1939."
           }
         },
         {
@@ -1619,26 +1597,26 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p06_q1",
-          "type": "mcq",
-          "prompt": "La cause immédiate de la Deuxième Guerre mondiale est :",
+          "type": "fill_words",
+          "prompt": "La cause immédiate de la Deuxième Guerre mondiale est l'invasion de la ___ par l'Allemagne, le 1er septembre 1939.",
           "options": [
-            "La crise économique de 1929",
-            "L’impuissance de la SDN",
-            "La course aux armements seule",
-            "L’invasion de la Pologne par l’Allemagne le 1er septembre 1939"
+            "Pologne",
+            "Belgique",
+            "France",
+            "Tchécoslovaquie"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "L’invasion de la Pologne est classée cause immédiate dans les activités de la leçon."
         },
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p06_q2",
-          "type": "mcq",
-          "prompt": "Les exigences d’Hitler portent sur :",
+          "type": "fill_words",
+          "prompt": "En 1939, Hitler exige le retour de ___ et un libre passage par le corridor polonais.",
           "options": [
-            "Le retour de Dantzig et un libre passage par le corridor polonais",
-            "La restitution de la Rhénanie à la France",
-            "La création de l’ONU à San Francisco",
-            "L’adhésion de l’Italie au pacte Anti-Komintern"
+            "Dantzig",
+            "Vienne",
+            "Prague",
+            "Strasbourg"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Dantzig et le corridor polonais sont les deux exigences citées par la leçon."
@@ -1658,16 +1636,14 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p06_q4",
-          "type": "mcq",
-          "prompt": "La France et l’Angleterre déclarent la guerre à l’Allemagne le :",
+          "type": "true_false",
+          "prompt": "La France et l'Angleterre déclarent la guerre à l'Allemagne le 1er septembre 1939.",
           "options": [
-            "1er septembre 1939",
-            "22 mai 1939",
-            "3 septembre 1939",
-            "30 janvier 1933"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le 3 septembre 1939, deux jours après l’invasion de la Pologne."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : le 1er septembre 1939, l'Allemagne envahit la Pologne ; la France et l'Angleterre lui déclarent la guerre le 3 septembre 1939."
         },
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p06_q5",
@@ -1750,15 +1726,15 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "La Deuxième Guerre mondiale a fait six fois plus de victimes que la première, selon la leçon.\nOn dénombre entre 50 et 60 millions de morts.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p07_q1",
-            "type": "mcq",
-            "prompt": "Le bilan total des morts est estimé par la leçon entre :",
+            "type": "fill_words",
+            "prompt": "Le bilan total des morts de la Deuxième Guerre mondiale est estimé entre 50 et ___ millions.",
             "options": [
-              "8,5 et 20 millions",
-              "50 et 60 millions",
-              "6 et 10 millions",
-              "1 et 2 millions"
+              "60",
+              "20",
+              "10",
+              "100"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La Deuxième Guerre mondiale a fait entre 50 et 60 millions de morts."
           }
         },
@@ -1792,16 +1768,14 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "La leçon illustre le bilan par trois pays.\nFrance : 1,4 million de morts ; Allemagne : 2 millions ; URSS : 20 millions.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p07_q3",
-            "type": "mcq",
-            "prompt": "Parmi les bilans par pays de la Deuxième Guerre mondiale, l’URSS compte :",
+            "type": "true_false",
+            "prompt": "L'URSS compte environ 20 millions de morts pendant la Deuxième Guerre mondiale.",
             "options": [
-              "1,4 million de morts",
-              "2 millions de morts",
-              "20 millions de morts",
-              "60000 morts"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "20 millions pour l’URSS, contre 1,4 million pour la France et 2 millions pour l’Allemagne."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : avec environ 20 millions de morts, l'URSS est le pays le plus touché."
           }
         },
         {
@@ -1855,16 +1829,16 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "Exemple de bombardement massif : Hiroshima compte 60000 morts le 6 août 1945.\nNagasaki compte 40000 morts le 9 août 1945, et les deux villes japonaises sont anéanties.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p07_q6",
-            "type": "mcq",
-            "prompt": "Les bombardements de Nagasaki ont lieu le :",
+            "type": "fill_words",
+            "prompt": "La ville japonaise de Nagasaki est bombardée le ___ août 1945.",
             "options": [
-              "6 août 1945",
-              "3 septembre 1939",
-              "9 août 1945",
-              "2 septembre 1945"
+              "9",
+              "6",
+              "2",
+              "15"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Nagasaki le 9 août 1945, trois jours après Hiroshima le 6 août."
+            "correctAnswerIndex": 0,
+            "explanation": "Hiroshima est bombardée le 6 août 1945, puis Nagasaki le 9 août 1945."
           }
         },
         {
@@ -1903,15 +1877,15 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p07_q1",
-          "type": "mcq",
-          "prompt": "Le bilan total des morts est estimé par la leçon entre :",
+          "type": "fill_words",
+          "prompt": "Le bilan total des morts de la Deuxième Guerre mondiale est estimé entre 50 et ___ millions.",
           "options": [
-            "8,5 et 20 millions",
-            "50 et 60 millions",
-            "6 et 10 millions",
-            "1 et 2 millions"
+            "60",
+            "20",
+            "10",
+            "100"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La Deuxième Guerre mondiale a fait entre 50 et 60 millions de morts."
         },
         {
@@ -1929,16 +1903,14 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p07_q3",
-          "type": "mcq",
-          "prompt": "Parmi les bilans par pays de la Deuxième Guerre mondiale, l’URSS compte :",
+          "type": "true_false",
+          "prompt": "L'URSS compte environ 20 millions de morts pendant la Deuxième Guerre mondiale.",
           "options": [
-            "1,4 million de morts",
-            "2 millions de morts",
-            "20 millions de morts",
-            "60000 morts"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "20 millions pour l’URSS, contre 1,4 million pour la France et 2 millions pour l’Allemagne."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : avec environ 20 millions de morts, l'URSS est le pays le plus touché."
         },
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p07_q4",
@@ -1968,16 +1940,16 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p07_q6",
-          "type": "mcq",
-          "prompt": "Les bombardements de Nagasaki ont lieu le :",
+          "type": "fill_words",
+          "prompt": "La ville japonaise de Nagasaki est bombardée le ___ août 1945.",
           "options": [
-            "6 août 1945",
-            "3 septembre 1939",
-            "9 août 1945",
-            "2 septembre 1945"
+            "9",
+            "6",
+            "2",
+            "15"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Nagasaki le 9 août 1945, trois jours après Hiroshima le 6 août."
+          "correctAnswerIndex": 0,
+          "explanation": "Hiroshima est bombardée le 6 août 1945, puis Nagasaki le 9 août 1945."
         },
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p07_relier",
@@ -2055,13 +2027,13 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "En URSS, 1700 villes ont été partiellement ou totalement détruites.\nLa leçon ajoute 6 millions de maisons et 70000 villages détruits dans ce pays.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p08_q2",
-            "type": "mcq",
-            "prompt": "Selon la leçon, le nombre de villes partiellement ou totalement détruites en URSS est de :",
+            "type": "fill_words",
+            "prompt": "En URSS, ___ villes sont partiellement ou totalement détruites par la Deuxième Guerre mondiale.",
             "options": [
-              "1700 villes",
-              "10000 villes",
-              "300000 villes",
-              "37000 villes"
+              "1700",
+              "10000",
+              "300000",
+              "37000"
             ],
             "correctAnswerIndex": 0,
             "explanation": "1700 villes partiellement ou totalement détruites en URSS."
@@ -2076,15 +2048,15 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "La France compte 300000 maisons complètement détruites.\nElle compte aussi un million de maisons partiellement détruites.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p08_q3",
-            "type": "mcq",
-            "prompt": "En France, les maisons complètement détruites sont au nombre de :",
+            "type": "fill_words",
+            "prompt": "En France, ___ maisons sont complètement détruites par la Deuxième Guerre mondiale.",
             "options": [
-              "Un million",
               "300000",
               "70000",
-              "1700"
+              "1700",
+              "37000"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "300000 maisons complètement détruites, et un million partiellement détruites."
           }
         },
@@ -2139,16 +2111,14 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "Exemple de la nouvelle domination économique : les Américains détiennent les deux tiers des stocks d’or dans le monde.\nLa guerre a englouti en Europe plus de mille milliards de dollars.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p08_q6",
-            "type": "mcq",
-            "prompt": "À la fin de la guerre, les Américains détiennent :",
+            "type": "true_false",
+            "prompt": "À la fin de la Deuxième Guerre mondiale, les Américains détiennent un tiers des stocks d'or dans le monde.",
             "options": [
-              "La totalité des stocks d’or européens seulement",
-              "Les deux tiers des stocks d’or dans le monde",
-              "Un tiers des stocks d’or dans le monde",
-              "Aucun stock d’or"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Les deux tiers des stocks d’or mondiaux : c’est la part attribuée aux Américains par la leçon."
+            "explanation": "Faux : ils en détiennent les deux tiers, signe de leur nouvelle puissance face à une Europe ruinée."
           }
         },
         {
@@ -2200,28 +2170,28 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p08_q2",
-          "type": "mcq",
-          "prompt": "Selon la leçon, le nombre de villes partiellement ou totalement détruites en URSS est de :",
+          "type": "fill_words",
+          "prompt": "En URSS, ___ villes sont partiellement ou totalement détruites par la Deuxième Guerre mondiale.",
           "options": [
-            "1700 villes",
-            "10000 villes",
-            "300000 villes",
-            "37000 villes"
+            "1700",
+            "10000",
+            "300000",
+            "37000"
           ],
           "correctAnswerIndex": 0,
           "explanation": "1700 villes partiellement ou totalement détruites en URSS."
         },
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p08_q3",
-          "type": "mcq",
-          "prompt": "En France, les maisons complètement détruites sont au nombre de :",
+          "type": "fill_words",
+          "prompt": "En France, ___ maisons sont complètement détruites par la Deuxième Guerre mondiale.",
           "options": [
-            "Un million",
             "300000",
             "70000",
-            "1700"
+            "1700",
+            "37000"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "300000 maisons complètement détruites, et un million partiellement détruites."
         },
         {
@@ -2252,16 +2222,14 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p08_q6",
-          "type": "mcq",
-          "prompt": "À la fin de la guerre, les Américains détiennent :",
+          "type": "true_false",
+          "prompt": "À la fin de la Deuxième Guerre mondiale, les Américains détiennent un tiers des stocks d'or dans le monde.",
           "options": [
-            "La totalité des stocks d’or européens seulement",
-            "Les deux tiers des stocks d’or dans le monde",
-            "Un tiers des stocks d’or dans le monde",
-            "Aucun stock d’or"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Les deux tiers des stocks d’or mondiaux : c’est la part attribuée aux Américains par la leçon."
+          "explanation": "Faux : ils en détiennent les deux tiers, signe de leur nouvelle puissance face à une Europe ruinée."
         },
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p08_relier",
@@ -2339,16 +2307,14 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "• Procès de Nuremberg : procès des nazis qualifiés de criminels de guerre.\nIl a lieu en Allemagne, de novembre 1945 à octobre 1946, pour crime de guerre et crime contre l’humanité.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p09_q2",
-            "type": "mcq",
-            "prompt": "Le procès de Nuremberg juge les nazis pour :",
+            "type": "true_false",
+            "prompt": "Le procès de Nuremberg juge les dirigeants nazis pour crime de guerre et crime contre l'humanité.",
             "options": [
-              "Le boycott de la conférence de 1933",
-              "Crime de guerre et crime contre l’humanité",
-              "La crise économique de 1929",
-              "Le morcellement de la carte en 1919"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Crime de guerre et crime contre l’humanité sont les deux chefs cités par la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c'est l'une des conséquences politiques de la guerre."
           }
         },
         {
@@ -2381,15 +2347,15 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "Deux superpuissances apparaissent après la Seconde Guerre mondiale.\nCe sont les États-Unis et l’URSS, qui dirigeront le monde avec des régimes politiques différents : la démocratie et le communisme.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p09_q4",
-            "type": "mcq",
-            "prompt": "Les deux superpuissances apparues après la guerre sont :",
+            "type": "fill_words",
+            "prompt": "Les deux superpuissances apparues après la Deuxième Guerre mondiale sont les États-Unis et l'___.",
             "options": [
-              "La France et l’Angleterre",
-              "L’Allemagne et l’Italie",
-              "Les États-Unis et l’URSS",
-              "Le Japon et la Pologne"
+              "URSS",
+              "Angleterre",
+              "Allemagne",
+              "Italie"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "États-Unis et URSS : ce sont les deux superpuissances nommées par la leçon."
           }
         },
@@ -2402,15 +2368,15 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
           "paragraphText": "Piège : attribuer la création de l’ONU à l’après Première Guerre mondiale.\nLa SDN appartient à l’après 1918 ; l’ONU est créée par les vainqueurs en 1945, après la Seconde Guerre mondiale, pour maintenir la paix.",
           "exercise": {
             "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p09_q5",
-            "type": "mcq",
-            "prompt": "L’organisation créée en 1945 par les vainqueurs est :",
+            "type": "fill_words",
+            "prompt": "L'organisation créée en 1945 par les vainqueurs pour maintenir la paix est l'___.",
             "options": [
-              "La SDN",
-              "L’ONU",
-              "La Triple Entente",
-              "Le pacte Anti-Komintern"
+              "ONU",
+              "OUA",
+              "OTAN",
+              "UEMOA"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "L’ONU, créée à San Francisco en 1945, succède dans le temps à la SDN de l’après Première Guerre mondiale."
           }
         },
@@ -2484,16 +2450,14 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p09_q2",
-          "type": "mcq",
-          "prompt": "Le procès de Nuremberg juge les nazis pour :",
+          "type": "true_false",
+          "prompt": "Le procès de Nuremberg juge les dirigeants nazis pour crime de guerre et crime contre l'humanité.",
           "options": [
-            "Le boycott de la conférence de 1933",
-            "Crime de guerre et crime contre l’humanité",
-            "La crise économique de 1929",
-            "Le morcellement de la carte en 1919"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Crime de guerre et crime contre l’humanité sont les deux chefs cités par la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c'est l'une des conséquences politiques de la guerre."
         },
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p09_q3",
@@ -2510,28 +2474,28 @@ export const HIST_1ERE_T3_L02_DEUXIEME_GUERRE_MONDIALE: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p09_q4",
-          "type": "mcq",
-          "prompt": "Les deux superpuissances apparues après la guerre sont :",
+          "type": "fill_words",
+          "prompt": "Les deux superpuissances apparues après la Deuxième Guerre mondiale sont les États-Unis et l'___.",
           "options": [
-            "La France et l’Angleterre",
-            "L’Allemagne et l’Italie",
-            "Les États-Unis et l’URSS",
-            "Le Japon et la Pologne"
+            "URSS",
+            "Angleterre",
+            "Allemagne",
+            "Italie"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "États-Unis et URSS : ce sont les deux superpuissances nommées par la leçon."
         },
         {
           "id": "premiere_hg_histoire_t3_l02_deuxieme_guerre_mondiale_p09_q5",
-          "type": "mcq",
-          "prompt": "L’organisation créée en 1945 par les vainqueurs est :",
+          "type": "fill_words",
+          "prompt": "L'organisation créée en 1945 par les vainqueurs pour maintenir la paix est l'___.",
           "options": [
-            "La SDN",
-            "L’ONU",
-            "La Triple Entente",
-            "Le pacte Anti-Komintern"
+            "ONU",
+            "OUA",
+            "OTAN",
+            "UEMOA"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "L’ONU, créée à San Francisco en 1945, succède dans le temps à la SDN de l’après Première Guerre mondiale."
         },
         {

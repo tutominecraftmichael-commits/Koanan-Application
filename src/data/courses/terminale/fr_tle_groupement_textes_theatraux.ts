@@ -46,15 +46,14 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
           "paragraphText": "• Groupement de textes : ensemble de quatre ou six passages d'œuvres différentes, retenus parce qu'une thématique littéraire commune y est traitée.\nPar exemple, des pièces d'écrivains de la même époque, autour du héros historique africain.",
           "exercise": {
             "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p01_q1",
-            "type": "mcq",
-            "prompt": "Un groupement de textes réunit :",
+            "type": "fill_words",
+            "prompt": "Un groupement de textes réunit quatre ou six passages d'œuvres traitant une ___ littéraire commune.",
             "options": [
-              "Un seul passage d'une seule œuvre",
-              "Quatre ou six passages d'œuvres traitant une thématique littéraire commune",
-              "Des textes sans aucun lien entre eux",
-              "Uniquement des textes d'un même auteur"
+              "thématique",
+              "préface",
+              "couverture"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Un groupement réunit quatre ou six passages d'œuvres différentes autour d'une thématique littéraire commune."
           }
         },
@@ -67,15 +66,14 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
           "paragraphText": "• Négritude : mouvement créé par Léopold Sédar Senghor avec Aimé Césaire et Léon Gontran Damas, rencontrés lors de ses études universitaires à Paris.\nIl consiste en la revendication et l'affirmation de l'identité noire.",
           "exercise": {
             "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p01_q2",
-            "type": "mcq",
-            "prompt": "La négritude consiste, selon la leçon, en :",
+            "type": "fill_words",
+            "prompt": "La négritude est la revendication et l'affirmation de l'identité ___.",
             "options": [
-              "L'abandon de l'identité noire",
-              "Un courant théâtral du XXe siècle",
-              "La revendication et l'affirmation de l'identité noire",
-              "La description de la nature"
+              "noire",
+              "coloniale",
+              "européenne"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "C'est la définition donnée dans la présentation de Senghor : revendication et affirmation de l'identité noire."
           }
         },
@@ -88,16 +86,14 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
           "paragraphText": "Ethiopiques a été publié en 1956.\nSenghor y met en œuvre le métissage culturel dont il a souvent fait l'apologie, et le titre met en avant la couleur noire, la négritude.",
           "exercise": {
             "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p01_q3",
-            "type": "mcq",
-            "prompt": "Dans Ethiopiques, Senghor met en œuvre :",
+            "type": "true_false",
+            "prompt": "Dans Ethiopiques, Senghor met en œuvre le métissage culturel.",
             "options": [
-              "Le mépris des cultures africaines",
-              "Le métissage culturel",
-              "Le refus de toute poésie",
-              "Les règles de la tragédie classique"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La présentation de l'œuvre indique que Senghor y met en œuvre le métissage culturel dont il a fait l'apologie."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : Senghor, chantre de la négritude, y associe les cultures africaines et européennes."
           }
         },
         {
@@ -199,42 +195,38 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p01_q1",
-          "type": "mcq",
-          "prompt": "Un groupement de textes réunit :",
+          "type": "fill_words",
+          "prompt": "Un groupement de textes réunit quatre ou six passages d'œuvres traitant une ___ littéraire commune.",
           "options": [
-            "Un seul passage d'une seule œuvre",
-            "Quatre ou six passages d'œuvres traitant une thématique littéraire commune",
-            "Des textes sans aucun lien entre eux",
-            "Uniquement des textes d'un même auteur"
+            "thématique",
+            "préface",
+            "couverture"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Un groupement réunit quatre ou six passages d'œuvres différentes autour d'une thématique littéraire commune."
         },
         {
           "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p01_q2",
-          "type": "mcq",
-          "prompt": "La négritude consiste, selon la leçon, en :",
+          "type": "fill_words",
+          "prompt": "La négritude est la revendication et l'affirmation de l'identité ___.",
           "options": [
-            "L'abandon de l'identité noire",
-            "Un courant théâtral du XXe siècle",
-            "La revendication et l'affirmation de l'identité noire",
-            "La description de la nature"
+            "noire",
+            "coloniale",
+            "européenne"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "C'est la définition donnée dans la présentation de Senghor : revendication et affirmation de l'identité noire."
         },
         {
           "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p01_q3",
-          "type": "mcq",
-          "prompt": "Dans Ethiopiques, Senghor met en œuvre :",
+          "type": "true_false",
+          "prompt": "Dans Ethiopiques, Senghor met en œuvre le métissage culturel.",
           "options": [
-            "Le mépris des cultures africaines",
-            "Le métissage culturel",
-            "Le refus de toute poésie",
-            "Les règles de la tragédie classique"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La présentation de l'œuvre indique que Senghor y met en œuvre le métissage culturel dont il a fait l'apologie."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : Senghor, chantre de la négritude, y associe les cultures africaines et européennes."
         },
         {
           "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p01_q4",
@@ -350,15 +342,14 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
           "paragraphText": "• Comédie : genre qui met en scène le plus souvent les personnages de la basse classe.\nIls provoquent le rire dans des situations entravées par des obstacles dus aux mœurs et aux caractères ; exemple : L'Avare de Molière.",
           "exercise": {
             "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p02_q2",
-            "type": "mcq",
-            "prompt": "La comédie provoque principalement :",
+            "type": "fill_words",
+            "prompt": "La comédie provoque principalement le ___.",
             "options": [
-              "La pitié",
-              "La terreur",
-              "Le rire",
-              "L'admiration héroïque"
+              "rire",
+              "silence",
+              "sommeil"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon définit la comédie par le rire que provoquent ses personnages, le plus souvent de la basse classe."
           }
         },
@@ -371,16 +362,14 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
           "paragraphText": "• Tragédie : genre qui met en scène des personnages nobles et héroïques face à des obstacles voulus par la fatalité.\nLe dénouement sera malheureux ; elle vise à émouvoir jusqu'aux larmes, en suscitant admiration et pitié, et a une fin cathartique ; exemple : Phèdre de Racine.",
           "exercise": {
             "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p02_q3",
-            "type": "mcq",
-            "prompt": "Le dénouement d'une tragédie est :",
+            "type": "true_false",
+            "prompt": "Le dénouement d'une tragédie est toujours heureux.",
             "options": [
-              "Toujours heureux",
-              "Malheureux",
-              "Sans importance",
-              "Toujours comique"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La définition de la tragédie précise que l'action a un dénouement malheureux, voulu par la fatalité."
+            "explanation": "Faux : le dénouement d'une tragédie est malheureux ; elle vise l'admiration et la pitié du spectateur."
           }
         },
         {
@@ -434,15 +423,14 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
           "paragraphText": "Exemple cité : Phèdre de Jean Racine illustre la tragédie.\nL'Avare de Molière illustre la comédie, et Hernani de Victor Hugo illustre le drame.",
           "exercise": {
             "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p02_q6",
-            "type": "mcq",
-            "prompt": "Phèdre de Jean Racine est l'exemple donné pour :",
+            "type": "fill_words",
+            "prompt": "Phèdre de Jean Racine est un exemple de ___.",
             "options": [
-              "La comédie",
-              "Le théâtre de l'absurde",
-              "Le drame moderne",
-              "La tragédie"
+              "tragédie",
+              "comédie",
+              "théâtre de l'absurde"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Phèdre est cité dans la leçon comme l'exemple de la tragédie."
           }
         },
@@ -495,29 +483,26 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p02_q2",
-          "type": "mcq",
-          "prompt": "La comédie provoque principalement :",
+          "type": "fill_words",
+          "prompt": "La comédie provoque principalement le ___.",
           "options": [
-            "La pitié",
-            "La terreur",
-            "Le rire",
-            "L'admiration héroïque"
+            "rire",
+            "silence",
+            "sommeil"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon définit la comédie par le rire que provoquent ses personnages, le plus souvent de la basse classe."
         },
         {
           "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p02_q3",
-          "type": "mcq",
-          "prompt": "Le dénouement d'une tragédie est :",
+          "type": "true_false",
+          "prompt": "Le dénouement d'une tragédie est toujours heureux.",
           "options": [
-            "Toujours heureux",
-            "Malheureux",
-            "Sans importance",
-            "Toujours comique"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La définition de la tragédie précise que l'action a un dénouement malheureux, voulu par la fatalité."
+          "explanation": "Faux : le dénouement d'une tragédie est malheureux ; elle vise l'admiration et la pitié du spectateur."
         },
         {
           "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p02_q4",
@@ -547,15 +532,14 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p02_q6",
-          "type": "mcq",
-          "prompt": "Phèdre de Jean Racine est l'exemple donné pour :",
+          "type": "fill_words",
+          "prompt": "Phèdre de Jean Racine est un exemple de ___.",
           "options": [
-            "La comédie",
-            "Le théâtre de l'absurde",
-            "Le drame moderne",
-            "La tragédie"
+            "tragédie",
+            "comédie",
+            "théâtre de l'absurde"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Phèdre est cité dans la leçon comme l'exemple de la tragédie."
         },
         {
@@ -613,13 +597,12 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
           "paragraphText": "• Intrigue : enchaînement des événements qui forment le nœud de l'action.\nElle comprend trois parties : le prologue et la scène d'exposition, le nœud de l'intrigue et le dénouement.",
           "exercise": {
             "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p03_q1",
-            "type": "mcq",
-            "prompt": "Les trois parties de l'intrigue sont :",
+            "type": "fill_words",
+            "prompt": "Les trois parties de l'intrigue sont l'exposition, le ___ et le dénouement.",
             "options": [
-              "L'exposition, le nœud et le dénouement",
-              "Le début, le milieu sans fin",
-              "La comédie, la tragédie et le drame",
-              "Le prologue, l'épilogue et la morale"
+              "nœud",
+              "prologue",
+              "chœur"
             ],
             "correctAnswerIndex": 0,
             "explanation": "La leçon liste : prologue et scène d'exposition, nœud de l'intrigue, dénouement."
@@ -655,16 +638,14 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
           "paragraphText": "• Théâtre de l'absurde : style apparu au XXe siècle, à l'époque de la Seconde Guerre mondiale.\nIl marque une rupture totale avec les genres classiques, par exemple par un manque total de continuité dans les actions ou l'absence d'histoire ; exemple : La Cantatrice chauve d'Eugène Ionesco.",
           "exercise": {
             "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p03_q3",
-            "type": "mcq",
-            "prompt": "Le théâtre de l'absurde se traduit notamment par :",
+            "type": "true_false",
+            "prompt": "Le théâtre de l'absurde peut se traduire par un manque total de continuité dans les actions, voire par l'absence d'histoire.",
             "options": [
-              "Une intrigue parfaitement continue",
-              "Le respect de la tragédie classique",
-              "Un manque total de continuité dans les actions ou l'absence d'histoire",
-              "Des héros uniquement nobles"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La leçon cite le manque de continuité et l'absence d'histoire comme marques de cette rupture."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c'est une marque du théâtre de l'absurde, par exemple chez Ionesco."
           }
         },
         {
@@ -697,16 +678,15 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
           "paragraphText": "Piège : confondre celui qui aide et celui qui s'oppose.\nL'adversaire qui convoite la même jeune fille s'oppose au projet du héros : c'est l'opposant, tandis que les frères sont les adjuvants.",
           "exercise": {
             "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p03_q5",
-            "type": "mcq",
-            "prompt": "L'adversaire qui convoite la même jeune fille est :",
+            "type": "fill_words",
+            "prompt": "Un héros veut épouser une jeune fille ; un rival convoite la même jeune fille. Dans le schéma actantiel, ce rival est l'___.",
             "options": [
-              "L'opposant",
-              "L'adjuvant",
-              "L'objet",
-              "L'émetteur"
+              "opposant",
+              "adjuvant",
+              "objet"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L'adversaire qui s'oppose au projet est l'opposant."
+            "explanation": "Le rival s'oppose à la quête du héros : c'est l'opposant. Les adjuvants, eux, aident le héros."
           }
         },
         {
@@ -766,13 +746,12 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p03_q1",
-          "type": "mcq",
-          "prompt": "Les trois parties de l'intrigue sont :",
+          "type": "fill_words",
+          "prompt": "Les trois parties de l'intrigue sont l'exposition, le ___ et le dénouement.",
           "options": [
-            "L'exposition, le nœud et le dénouement",
-            "Le début, le milieu sans fin",
-            "La comédie, la tragédie et le drame",
-            "Le prologue, l'épilogue et la morale"
+            "nœud",
+            "prologue",
+            "chœur"
           ],
           "correctAnswerIndex": 0,
           "explanation": "La leçon liste : prologue et scène d'exposition, nœud de l'intrigue, dénouement."
@@ -792,16 +771,14 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p03_q3",
-          "type": "mcq",
-          "prompt": "Le théâtre de l'absurde se traduit notamment par :",
+          "type": "true_false",
+          "prompt": "Le théâtre de l'absurde peut se traduire par un manque total de continuité dans les actions, voire par l'absence d'histoire.",
           "options": [
-            "Une intrigue parfaitement continue",
-            "Le respect de la tragédie classique",
-            "Un manque total de continuité dans les actions ou l'absence d'histoire",
-            "Des héros uniquement nobles"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La leçon cite le manque de continuité et l'absence d'histoire comme marques de cette rupture."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c'est une marque du théâtre de l'absurde, par exemple chez Ionesco."
         },
         {
           "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p03_q4",
@@ -818,16 +795,15 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p03_q5",
-          "type": "mcq",
-          "prompt": "L'adversaire qui convoite la même jeune fille est :",
+          "type": "fill_words",
+          "prompt": "Un héros veut épouser une jeune fille ; un rival convoite la même jeune fille. Dans le schéma actantiel, ce rival est l'___.",
           "options": [
-            "L'opposant",
-            "L'adjuvant",
-            "L'objet",
-            "L'émetteur"
+            "opposant",
+            "adjuvant",
+            "objet"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L'adversaire qui s'oppose au projet est l'opposant."
+          "explanation": "Le rival s'oppose à la quête du héros : c'est l'opposant. Les adjuvants, eux, aident le héros."
         },
         {
           "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p03_q6",
@@ -918,16 +894,14 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
           "paragraphText": "• Hypothèse générale : proposition que la lecture méthodique va vérifier axe par axe.\nPour CHAKA, c'est : texte théâtral à tonalité lyrique dans lequel Chaka justifie l'assassinat de sa bien-aimée.",
           "exercise": {
             "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p04_q2",
-            "type": "mcq",
-            "prompt": "L'hypothèse générale formulée pour CHAKA est :",
+            "type": "true_false",
+            "prompt": "« Chaka » de Senghor est une comédie qui cherche à provoquer le rire.",
             "options": [
-              "Un récit satirique présentant la déchéance du héros",
-              "Une comédie qui provoque le rire",
-              "Texte théâtral à tonalité lyrique dans lequel Chaka justifie l'assassinat de sa bien-aimée",
-              "Un poème didactique qui donne une leçon de travail"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "C'est l'hypothèse énoncée avant la vérification par les axes de lecture."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : c'est un texte théâtral à tonalité lyrique, dans lequel Chaka justifie l'assassinat de sa bien-aimée Nolivé."
           }
         },
         {
@@ -939,15 +913,14 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
           "paragraphText": "Méthode de la lecture méthodique : pour chaque axe, choisir une entrée, relever des indices dans le texte, les analyser, puis en déduire une interprétation.\nLes entrées utilisées sont notamment la typographie, le lexique, les figures de style et les types de phrases.",
           "exercise": {
             "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p04_q3",
-            "type": "mcq",
-            "prompt": "Dans la lecture méthodique, après le relevé d'un indice, on en propose :",
+            "type": "fill_words",
+            "prompt": "Dans la lecture méthodique, après le relevé d'un indice, on en propose une analyse puis une ___.",
             "options": [
-              "Uniquement une copie du texte",
-              "Une analyse puis une interprétation",
-              "Un résumé d'une autre œuvre",
-              "Une liste d'auteurs"
+              "interprétation",
+              "copie",
+              "traduction"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Les tableaux de la leçon suivent l'ordre : entrées, relevés, analyses, interprétations."
           }
         },
@@ -981,15 +954,14 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
           "paragraphText": "Piège : situer l'extrait avant l'assassinat de Nolivé.\nLa situation précise que ce passage fait suite à l'assassinat de Nolivé, sa fiancée, par Chaka : Chaka s'y justifie après l'acte.",
           "exercise": {
             "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p04_q5",
-            "type": "mcq",
-            "prompt": "Le passage étudié se situe :",
+            "type": "fill_words",
+            "prompt": "Dans « Chaka » de Senghor, le passage étudié se situe après l'assassinat de ___ par Chaka.",
             "options": [
-              "Avant la rencontre de Chaka et Nolivé",
-              "Après l'assassinat de Nolivé par Chaka",
-              "Après la mort de Senghor",
-              "Dans un autre recueil que Ethiopiques"
+              "Nolivé",
+              "Soundjata",
+              "Fama"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La situation de la lecture méthodique indique que le passage fait suite à l'assassinat de Nolivé."
           }
         },
@@ -1063,28 +1035,25 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p04_q2",
-          "type": "mcq",
-          "prompt": "L'hypothèse générale formulée pour CHAKA est :",
+          "type": "true_false",
+          "prompt": "« Chaka » de Senghor est une comédie qui cherche à provoquer le rire.",
           "options": [
-            "Un récit satirique présentant la déchéance du héros",
-            "Une comédie qui provoque le rire",
-            "Texte théâtral à tonalité lyrique dans lequel Chaka justifie l'assassinat de sa bien-aimée",
-            "Un poème didactique qui donne une leçon de travail"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "C'est l'hypothèse énoncée avant la vérification par les axes de lecture."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c'est un texte théâtral à tonalité lyrique, dans lequel Chaka justifie l'assassinat de sa bien-aimée Nolivé."
         },
         {
           "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p04_q3",
-          "type": "mcq",
-          "prompt": "Dans la lecture méthodique, après le relevé d'un indice, on en propose :",
+          "type": "fill_words",
+          "prompt": "Dans la lecture méthodique, après le relevé d'un indice, on en propose une analyse puis une ___.",
           "options": [
-            "Uniquement une copie du texte",
-            "Une analyse puis une interprétation",
-            "Un résumé d'une autre œuvre",
-            "Une liste d'auteurs"
+            "interprétation",
+            "copie",
+            "traduction"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Les tableaux de la leçon suivent l'ordre : entrées, relevés, analyses, interprétations."
         },
         {
@@ -1102,15 +1071,14 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p04_q5",
-          "type": "mcq",
-          "prompt": "Le passage étudié se situe :",
+          "type": "fill_words",
+          "prompt": "Dans « Chaka » de Senghor, le passage étudié se situe après l'assassinat de ___ par Chaka.",
           "options": [
-            "Avant la rencontre de Chaka et Nolivé",
-            "Après l'assassinat de Nolivé par Chaka",
-            "Après la mort de Senghor",
-            "Dans un autre recueil que Ethiopiques"
+            "Nolivé",
+            "Soundjata",
+            "Fama"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La situation de la lecture méthodique indique que le passage fait suite à l'assassinat de Nolivé."
         },
         {
@@ -1201,15 +1169,14 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
           "paragraphText": "Interprétation de l'axe 2 : Nolivé était d'une grande beauté, mais elle était un frein à l'accomplissement de la mission de Chaka à l'endroit de son peuple.\nC'est ainsi que Chaka justifie son assassinat.",
           "exercise": {
             "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p05_q2",
-            "type": "mcq",
-            "prompt": "Dans la pièce Chaka, le héros tue sa fiancée Nolivé, d'une grande beauté, qu'il aimait passionnément, pour se consacrer à sa mission libératrice. Comment justifie-t-il ce meurtre ? Nolivé était pour lui :",
+            "type": "fill_words",
+            "prompt": "Chaka a tué sa fiancée Nolivé, qu'il aimait : pour lui, elle était un ___ à l'accomplissement de sa mission envers son peuple.",
             "options": [
-              "Une alliée dans sa mission libératrice",
-              "Un frein à l'accomplissement de sa mission envers son peuple",
-              "Une étrangère indifférente",
-              "La Voix Blanche elle-même"
+              "frein",
+              "appui",
+              "guide"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Le tableau d'analyse conclut que Nolivé, malgré sa beauté magnifiée, freinait la mission de Chaka."
           }
         },
@@ -1243,16 +1210,14 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
           "paragraphText": "Le bilan de la lecture méthodique révèle l'abnégation du héros Chaka.\nIl tue sa passion, son amour, pour se consacrer entièrement à sa mission libératrice ; l'hypothèse générale est vérifiée et enrichie.",
           "exercise": {
             "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p05_q4",
-            "type": "mcq",
-            "prompt": "Le bilan de la lecture méthodique conclut que l'hypothèse générale est :",
+            "type": "true_false",
+            "prompt": "Au bilan de la lecture méthodique de « Chaka », l'hypothèse générale (un texte théâtral lyrique où Chaka justifie l'assassinat de sa bien-aimée) est vérifiée et enrichie.",
             "options": [
-              "Réfutée et abandonnée",
-              "Vérifiée et enrichie",
-              "Sans rapport avec le texte",
-              "Remplacée par une autre œuvre"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La phrase de bilan de la leçon dit exactement que l'hypothèse générale est vérifiée et enrichie."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : les deux axes de lecture confirment l'hypothèse et lui ajoutent des nuances."
           }
         },
         {
@@ -1264,15 +1229,14 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
           "paragraphText": "Piège : affirmer qu'aujourd'hui encore, seuls les griots racontent les exploits des héros.\nLa conclusion précise qu'autrefois les exploits étaient racontés par les griots ou autres tenants de la tradition orale, mais que de nos jours ce sont plutôt les écrivains et les artistes qui en sont le relais.",
           "exercise": {
             "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p05_q5",
-            "type": "mcq",
-            "prompt": "Selon la conclusion du groupement, qui relaie aujourd'hui les exploits des héros africains ?",
+            "type": "fill_words",
+            "prompt": "Aujourd'hui, les exploits des héros africains sont relayés par les écrivains et les ___.",
             "options": [
-              "Uniquement les griots",
-              "Les envahisseurs",
-              "Les écrivains et les artistes",
-              "Les personnages de comédie"
+              "artistes",
+              "envahisseurs",
+              "colons"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "De nos jours, ce sont surtout les écrivains et les artistes qui relaient les exploits des héros."
           }
         },
@@ -1346,15 +1310,14 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p05_q2",
-          "type": "mcq",
-          "prompt": "Dans la pièce Chaka, le héros tue sa fiancée Nolivé, d'une grande beauté, qu'il aimait passionnément, pour se consacrer à sa mission libératrice. Comment justifie-t-il ce meurtre ? Nolivé était pour lui :",
+          "type": "fill_words",
+          "prompt": "Chaka a tué sa fiancée Nolivé, qu'il aimait : pour lui, elle était un ___ à l'accomplissement de sa mission envers son peuple.",
           "options": [
-            "Une alliée dans sa mission libératrice",
-            "Un frein à l'accomplissement de sa mission envers son peuple",
-            "Une étrangère indifférente",
-            "La Voix Blanche elle-même"
+            "frein",
+            "appui",
+            "guide"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Le tableau d'analyse conclut que Nolivé, malgré sa beauté magnifiée, freinait la mission de Chaka."
         },
         {
@@ -1372,28 +1335,25 @@ export const FR_TLE_GT_L09_GROUPEMENT_TEXTES_THEATRAUX: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p05_q4",
-          "type": "mcq",
-          "prompt": "Le bilan de la lecture méthodique conclut que l'hypothèse générale est :",
+          "type": "true_false",
+          "prompt": "Au bilan de la lecture méthodique de « Chaka », l'hypothèse générale (un texte théâtral lyrique où Chaka justifie l'assassinat de sa bien-aimée) est vérifiée et enrichie.",
           "options": [
-            "Réfutée et abandonnée",
-            "Vérifiée et enrichie",
-            "Sans rapport avec le texte",
-            "Remplacée par une autre œuvre"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La phrase de bilan de la leçon dit exactement que l'hypothèse générale est vérifiée et enrichie."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : les deux axes de lecture confirment l'hypothèse et lui ajoutent des nuances."
         },
         {
           "id": "terminale_a1_francais_gt_l09_groupement_textes_theatraux_p05_q5",
-          "type": "mcq",
-          "prompt": "Selon la conclusion du groupement, qui relaie aujourd'hui les exploits des héros africains ?",
+          "type": "fill_words",
+          "prompt": "Aujourd'hui, les exploits des héros africains sont relayés par les écrivains et les ___.",
           "options": [
-            "Uniquement les griots",
-            "Les envahisseurs",
-            "Les écrivains et les artistes",
-            "Les personnages de comédie"
+            "artistes",
+            "envahisseurs",
+            "colons"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "De nos jours, ce sont surtout les écrivains et les artistes qui relaient les exploits des héros."
         },
         {

@@ -45,16 +45,11 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
           "paragraphText": "• Définition : on appelle suite numérique toute fonction de $\\mathbb{N}$ vers $\\mathbb{R}$.\nL’image $U(n)$ de $n$ est généralement notée $U_n$, et la suite ainsi définie est notée $(U_n)$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l12_suites_numeriques_p01_q1",
-            "type": "mcq",
-            "prompt": "Une suite numérique est une fonction :",
-            "options": [
-              "De $\\mathbb{R}$ vers $\\mathbb{R}$",
-              "De $\\mathbb{N}$ vers $\\mathbb{N}$ uniquement",
-              "De $\\mathbb{R}$ vers $\\mathbb{N}$",
-              "De $\\mathbb{N}$ vers $\\mathbb{R}$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Par définition, une suite numérique va de l’ensemble des entiers naturels vers l’ensemble des réels."
+            "type": "fill_words",
+            "prompt": "Une suite numérique est une fonction de $\\mathbb{N}$ vers ___.",
+            "options": ["$\\mathbb{R}$","$\\mathbb{N}$ seulement","$\\emptyset$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Une suite associe un réel $U_n$ à chaque entier naturel $n$."
           }
         },
         {
@@ -129,16 +124,11 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
           "paragraphText": "• Piège : une fonction définie sur $\\mathbb{R}$ tout entier, comme celle de la colonne A de l’exemple, n’est pas une suite numérique.\nCe qui fait la suite, c’est que seuls les entiers naturels servent d’entrées : on ne calcule des termes que pour $n$ entier naturel.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l12_suites_numeriques_p01_q5",
-            "type": "mcq",
-            "prompt": "La fonction $f$ de $\\mathbb{R}$ vers $\\mathbb{R}$ définie par $f(n) = 2n - 1$ pour tout réel $n$ est-elle une suite numérique ?",
-            "options": [
-              "Oui, car son expression ressemble à celle d’une suite",
-              "Non, car elle est définie sur $\\mathbb{R}$ et non sur $\\mathbb{N}$",
-              "Oui, car elle envoie des réels sur des réels",
-              "Non, car elle est affine"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "D’après l’exemple de la leçon, cette fonction de la colonne A n’est pas une suite : son ensemble de départ est $\\mathbb{R}$, pas $\\mathbb{N}$."
+            "type": "true_false",
+            "prompt": "La fonction $f$ de $\\mathbb{R}$ vers $\\mathbb{R}$ définie par $f(n) = 2n - 1$ pour tout réel $n$ n'est pas une suite numérique.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : elle est définie sur $\\mathbb{R}$ et non sur $\\mathbb{N}$ ; le nom de la variable ne change rien."
           }
         },
         {
@@ -150,32 +140,22 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
           "paragraphText": "• Exemple : soit la suite de terme général $U_n = -5n + n^2$, avec $n \\in \\mathbb{N}$.\nOn calcule chaque terme en remplaçant $n$ par l’indice demandé : par exemple $U_2 = -5 \\times 2 + 2^2$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l12_suites_numeriques_p01_q6",
-            "type": "mcq",
-            "prompt": "Pour la suite de terme général $U_n = -5n + n^2$, le terme $U_2$ vaut :",
-            "options": [
-              "$-4$",
-              "$-6$",
-              "$6$",
-              "$0$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "On remplace $n$ par $2$ : $U_2 = -5 \\times 2 + 2^2 = -10 + 4 = -6$."
+            "type": "fill_words",
+            "prompt": "Pour la suite de terme général $U_n = -5n + n^2$, on obtient $U_2$ = ___.",
+            "options": ["$-6$","$-4$","$6$","$0$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$U_2 = -10 + 4 = -6$."
           }
         }
       ],
       "exercises": [
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p01_q1",
-          "type": "mcq",
-          "prompt": "Une suite numérique est une fonction :",
-          "options": [
-            "De $\\mathbb{R}$ vers $\\mathbb{R}$",
-            "De $\\mathbb{N}$ vers $\\mathbb{N}$ uniquement",
-            "De $\\mathbb{R}$ vers $\\mathbb{N}$",
-            "De $\\mathbb{N}$ vers $\\mathbb{R}$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Par définition, une suite numérique va de l’ensemble des entiers naturels vers l’ensemble des réels."
+          "type": "fill_words",
+          "prompt": "Une suite numérique est une fonction de $\\mathbb{N}$ vers ___.",
+          "options": ["$\\mathbb{R}$","$\\mathbb{N}$ seulement","$\\emptyset$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Une suite associe un réel $U_n$ à chaque entier naturel $n$."
         },
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p01_q2",
@@ -218,29 +198,19 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p01_q5",
-          "type": "mcq",
-          "prompt": "La fonction $f$ de $\\mathbb{R}$ vers $\\mathbb{R}$ définie par $f(n) = 2n - 1$ pour tout réel $n$ est-elle une suite numérique ?",
-          "options": [
-            "Oui, car son expression ressemble à celle d’une suite",
-            "Non, car elle est définie sur $\\mathbb{R}$ et non sur $\\mathbb{N}$",
-            "Oui, car elle envoie des réels sur des réels",
-            "Non, car elle est affine"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "D’après l’exemple de la leçon, cette fonction de la colonne A n’est pas une suite : son ensemble de départ est $\\mathbb{R}$, pas $\\mathbb{N}$."
+          "type": "true_false",
+          "prompt": "La fonction $f$ de $\\mathbb{R}$ vers $\\mathbb{R}$ définie par $f(n) = 2n - 1$ pour tout réel $n$ n'est pas une suite numérique.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : elle est définie sur $\\mathbb{R}$ et non sur $\\mathbb{N}$ ; le nom de la variable ne change rien."
         },
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p01_q6",
-          "type": "mcq",
-          "prompt": "Pour la suite de terme général $U_n = -5n + n^2$, le terme $U_2$ vaut :",
-          "options": [
-            "$-4$",
-            "$-6$",
-            "$6$",
-            "$0$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "On remplace $n$ par $2$ : $U_2 = -5 \\times 2 + 2^2 = -10 + 4 = -6$."
+          "type": "fill_words",
+          "prompt": "Pour la suite de terme général $U_n = -5n + n^2$, on obtient $U_2$ = ___.",
+          "options": ["$-6$","$-4$","$6$","$0$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$U_2 = -10 + 4 = -6$."
         }
       ]
     },
@@ -283,16 +253,11 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
           "paragraphText": "• Définition : soit $f$ une fonction définie dans $\\mathbb{R}_+$ ; pour tout $n \\in \\mathbb{N}$, la suite $(U_n)$ de terme général $U_n = f(n)$ est dite définie par une formule explicite.\nExemples de la leçon : $U_n = 3n + 5$ et $V_n = \\frac{2n^2 + 1}{n}$ sont définies par des formules explicites.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l12_suites_numeriques_p02_q1",
-            "type": "mcq",
-            "prompt": "La suite de terme général $U_n = 3n + 5$ est définie par :",
-            "options": [
-              "Une formule de récurrence",
-              "Une formule explicite",
-              "Un tableau de valeurs",
-              "Une représentation graphique"
-            ],
+            "type": "true_false",
+            "prompt": "La suite de terme général $U_n = 3n + 5$ est définie par une formule de récurrence.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "Le terme $U_n$ s’obtient directement en fonction de $n$ : c’est une formule explicite (exemple de la leçon)."
+            "explanation": "Faux : $U_n$ s'écrit directement en fonction de $n$ ; c'est une formule explicite."
           }
         },
         {
@@ -367,16 +332,11 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
           "paragraphText": "• Suite de l’exemple : avec $P_1 = 3500$ et $P_{n+1} = P_n + 25$, le terme suivant $P_1$ s’obtient en ajoutant $25$.\nOn obtient $P_2 = 3500 + 25 = 3525$, et ainsi de suite de proche en proche.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l12_suites_numeriques_p02_q5",
-            "type": "mcq",
-            "prompt": "Pour la suite définie par $P_1 = 3500$ et $P_{n+1} = P_n + 25$, le terme $P_2$ vaut :",
-            "options": [
-              "$3500$",
-              "$3475$",
-              "$3525$",
-              "$7000$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "On applique la relation au premier terme : $P_2 = P_1 + 25 = 3525$."
+            "type": "fill_words",
+            "prompt": "Pour la suite définie par $P_1 = 3500$ et $P_{n+1} = P_n + 25$, le terme $P_2$ vaut ___.",
+            "options": ["$3525$","$3500$","$3475$","$7000$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$P_2 = P_1 + 25 = 3525$."
           }
         },
         {
@@ -388,16 +348,11 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
           "paragraphText": "• Méthode : avec une formule de récurrence, chaque terme se calcule à partir du précédent, dans l’ordre.\nExemple de la leçon : la suite définie par $V_0 = 7$ et $V_{n+1} = 2V_n - 5$ donne $V_1 = 2 \\times 7 - 5 = 9$ ; pour obtenir $V_4$, il faut d’abord calculer $V_2$, puis $V_3$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l12_suites_numeriques_p02_q6",
-            "type": "mcq",
-            "prompt": "Pour la suite définie par $V_0 = 7$ et $V_{n+1} = 2V_n - 5$, le terme $V_1$ vaut :",
-            "options": [
-              "$9$",
-              "$14$",
-              "$2$",
-              "$19$"
-            ],
+            "type": "fill_words",
+            "prompt": "Pour la suite définie par $V_0 = 7$ et $V_{n+1} = 2V_n - 5$, le terme $V_1$ vaut ___.",
+            "options": ["$9$","$14$","$2$","$19$"],
             "correctAnswerIndex": 0,
-            "explanation": "On remplace $V_0$ par $7$ dans la relation : $V_1 = 2 \\times 7 - 5 = 9$ (exemple de la leçon)."
+            "explanation": "$V_1 = 2 \\times 7 - 5 = 9$."
           }
         },
         {
@@ -425,16 +380,11 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p02_q1",
-          "type": "mcq",
-          "prompt": "La suite de terme général $U_n = 3n + 5$ est définie par :",
-          "options": [
-            "Une formule de récurrence",
-            "Une formule explicite",
-            "Un tableau de valeurs",
-            "Une représentation graphique"
-          ],
+          "type": "true_false",
+          "prompt": "La suite de terme général $U_n = 3n + 5$ est définie par une formule de récurrence.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "Le terme $U_n$ s’obtient directement en fonction de $n$ : c’est une formule explicite (exemple de la leçon)."
+          "explanation": "Faux : $U_n$ s'écrit directement en fonction de $n$ ; c'est une formule explicite."
         },
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p02_q2",
@@ -477,29 +427,19 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p02_q5",
-          "type": "mcq",
-          "prompt": "Pour la suite définie par $P_1 = 3500$ et $P_{n+1} = P_n + 25$, le terme $P_2$ vaut :",
-          "options": [
-            "$3500$",
-            "$3475$",
-            "$3525$",
-            "$7000$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "On applique la relation au premier terme : $P_2 = P_1 + 25 = 3525$."
+          "type": "fill_words",
+          "prompt": "Pour la suite définie par $P_1 = 3500$ et $P_{n+1} = P_n + 25$, le terme $P_2$ vaut ___.",
+          "options": ["$3525$","$3500$","$3475$","$7000$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$P_2 = P_1 + 25 = 3525$."
         },
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p02_q6",
-          "type": "mcq",
-          "prompt": "Pour la suite définie par $V_0 = 7$ et $V_{n+1} = 2V_n - 5$, le terme $V_1$ vaut :",
-          "options": [
-            "$9$",
-            "$14$",
-            "$2$",
-            "$19$"
-          ],
+          "type": "fill_words",
+          "prompt": "Pour la suite définie par $V_0 = 7$ et $V_{n+1} = 2V_n - 5$, le terme $V_1$ vaut ___.",
+          "options": ["$9$","$14$","$2$","$19$"],
           "correctAnswerIndex": 0,
-          "explanation": "On remplace $V_0$ par $7$ dans la relation : $V_1 = 2 \\times 7 - 5 = 9$ (exemple de la leçon)."
+          "explanation": "$V_1 = 2 \\times 7 - 5 = 9$."
         },
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p02_q7",
@@ -585,16 +525,11 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
           "paragraphText": "• Exemple de la leçon : pour la suite définie par $U_n = 2n + 1$, la représentation graphique donne les premiers termes.\nOn lit $U_0 = 1$, $U_1 = 3$ et $U_2 = 5$ : les points correspondants sont sur la droite associée à la fonction $f$ définie par $f(x) = 2x + 1$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l12_suites_numeriques_p03_q3",
-            "type": "mcq",
-            "prompt": "Pour la suite définie par $U_n = 2n + 1$, le terme $U_1$ vaut :",
-            "options": [
-              "$1$",
-              "$5$",
-              "$3$",
-              "$2$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "On calcule $U_1 = 2 \\times 1 + 1 = 3$, lu graphiquement comme l’image de $1$ (exemple de la leçon)."
+            "type": "fill_words",
+            "prompt": "Pour la suite définie par $U_n = 2n + 1$, le terme $U_1$ vaut ___.",
+            "options": ["$3$","$1$","$5$","$2$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$U_1 = 2 \\times 1 + 1 = 3$."
           }
         },
         {
@@ -606,16 +541,11 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
           "paragraphText": "• Définition utile de la leçon : pour représenter une suite définie par une récurrence $U_{n+1} = f(U_n)$, on trace la droite d’équation $y = x$, appelée la première bissectrice.\nElle sert de relais pour reporter chaque terme calculé sur l’axe des abscisses et obtenir le suivant.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l12_suites_numeriques_p03_q4",
-            "type": "mcq",
-            "prompt": "Dans la représentation d’une suite récurrente, la droite auxiliaire tracée a pour équation :",
-            "options": [
-              "$y = 0$",
-              "$y = x$",
-              "$y = -x$",
-              "$x = 0$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "C’est la première bissectrice, d’équation $y = x$ (méthode de la leçon)."
+            "type": "fill_words",
+            "prompt": "Dans la représentation d'une suite récurrente, la droite auxiliaire tracée a pour équation ___.",
+            "options": ["$y = x$","$y = 0$","$y = -x$","$x = 0$"],
+            "correctAnswerIndex": 0,
+            "explanation": "C'est la première bissectrice $y = x$, qui reporte chaque terme sur l'axe des abscisses."
           }
         },
         {
@@ -648,16 +578,11 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
           "paragraphText": "• Piège : dans la construction par récurrence, la valeur de $U_1$ ne se lit pas directement sur la courbe de $f$.\nC’est seulement après la projection horizontale sur la bissectrice puis la projection verticale que la valeur se lit sur l’axe des abscisses, au même endroit que $U_0$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l12_suites_numeriques_p03_q6",
-            "type": "mcq",
-            "prompt": "Dans la représentation d’une suite récurrente, où lit-on finalement la valeur de $U_1$ ?",
-            "options": [
-              "Sur la courbe de $f$",
-              "Sur la première bissectrice",
-              "Sur l’axe des ordonnées",
-              "Sur l’axe des abscisses"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Après les projections, $U_1$ se lit sur l’axe des abscisses, comme $U_0$ au départ (méthode de la leçon)."
+            "type": "true_false",
+            "prompt": "Dans la représentation d'une suite récurrente, on lit finalement la valeur de $U_1$ sur l'axe des abscisses.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : après le passage par la première bissectrice, on projette verticalement sur l'axe des abscisses."
           }
         }
       ],
@@ -690,29 +615,19 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p03_q3",
-          "type": "mcq",
-          "prompt": "Pour la suite définie par $U_n = 2n + 1$, le terme $U_1$ vaut :",
-          "options": [
-            "$1$",
-            "$5$",
-            "$3$",
-            "$2$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "On calcule $U_1 = 2 \\times 1 + 1 = 3$, lu graphiquement comme l’image de $1$ (exemple de la leçon)."
+          "type": "fill_words",
+          "prompt": "Pour la suite définie par $U_n = 2n + 1$, le terme $U_1$ vaut ___.",
+          "options": ["$3$","$1$","$5$","$2$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$U_1 = 2 \\times 1 + 1 = 3$."
         },
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p03_q4",
-          "type": "mcq",
-          "prompt": "Dans la représentation d’une suite récurrente, la droite auxiliaire tracée a pour équation :",
-          "options": [
-            "$y = 0$",
-            "$y = x$",
-            "$y = -x$",
-            "$x = 0$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "C’est la première bissectrice, d’équation $y = x$ (méthode de la leçon)."
+          "type": "fill_words",
+          "prompt": "Dans la représentation d'une suite récurrente, la droite auxiliaire tracée a pour équation ___.",
+          "options": ["$y = x$","$y = 0$","$y = -x$","$x = 0$"],
+          "correctAnswerIndex": 0,
+          "explanation": "C'est la première bissectrice $y = x$, qui reporte chaque terme sur l'axe des abscisses."
         },
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p03_q5",
@@ -729,16 +644,11 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p03_q6",
-          "type": "mcq",
-          "prompt": "Dans la représentation d’une suite récurrente, où lit-on finalement la valeur de $U_1$ ?",
-          "options": [
-            "Sur la courbe de $f$",
-            "Sur la première bissectrice",
-            "Sur l’axe des ordonnées",
-            "Sur l’axe des abscisses"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Après les projections, $U_1$ se lit sur l’axe des abscisses, comme $U_0$ au départ (méthode de la leçon)."
+          "type": "true_false",
+          "prompt": "Dans la représentation d'une suite récurrente, on lit finalement la valeur de $U_1$ sur l'axe des abscisses.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : après le passage par la première bissectrice, on projette verticalement sur l'axe des abscisses."
         }
       ]
     },
@@ -799,16 +709,11 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
           "paragraphText": "• Exemple de la leçon : la suite définie par $U_n = \\frac{1}{2}n - 3$ pour tout $n \\in \\mathbb{N}$ est arithmétique.\nEn effet, $U_{n+1} = \\frac{1}{2}(n + 1) - 3 = U_n + \\frac{1}{2}$ : sa raison est $\\frac{1}{2}$ et son premier terme est $U_0 = -3$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l12_suites_numeriques_p04_q2",
-            "type": "mcq",
-            "prompt": "La suite définie par $U_n = \\frac{1}{2}n - 3$ est arithmétique de raison :",
-            "options": [
-              "$-3$",
-              "$\\frac{1}{2}$",
-              "$-\\frac{1}{2}$",
-              "$2$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le calcul de $U_{n+1} - U_n$ donne $\\frac{1}{2}$ : c’est la raison, et $U_0 = -3$ est le premier terme (exemple de la leçon)."
+            "type": "fill_words",
+            "prompt": "La suite définie par $U_n = \\frac{1}{2}n - 3$ est arithmétique de raison ___.",
+            "options": ["$\\frac{1}{2}$","$-3$","$-\\frac{1}{2}$","$2$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$U_{n+1} - U_n = \\frac{1}{2}$."
           }
         },
         {
@@ -841,16 +746,11 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
           "paragraphText": "• Propriété : soient $n$ et $k$ des entiers naturels et $(U_n)$ une suite arithmétique de raison $r$ ; on a $U_n = U_k + (n - k)r$.\nCas particuliers : $U_n = U_0 + nr$ et $U_n = U_1 + (n - 1)r$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l12_suites_numeriques_p04_q4",
-            "type": "mcq",
-            "prompt": "Pour une suite arithmétique de raison $r$, le terme $U_n$ s’exprime à partir de $U_k$ par :",
-            "options": [
-              "$U_n = U_k + (n - k)r$",
-              "$U_n = U_k + (n + k)r$",
-              "$U_n = U_k \\times r^{n - k}$",
-              "$U_n = U_k + nr$"
-            ],
-            "correctAnswerIndex": 0,
-            "explanation": "C’est la propriété du terme général : on ajoute la raison autant de fois qu’il y a de pas de $k$ à $n$."
+            "type": "true_false",
+            "prompt": "Pour une suite arithmétique de raison $r$, on a $U_n = U_k + (n + k)r$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : $U_n = U_k + (n - k)r$ ; on avance de $n - k$ rangs."
           }
         },
         {
@@ -883,16 +783,11 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
           "paragraphText": "• Piège : la formule $U_n = U_0 + nr$ suppose que le premier terme est $U_0$.\nSi la suite commence à $U_1$, il faut utiliser $U_n = U_1 + (n - 1)r$ : de $U_1$ à $U_n$, il n’y a que $n - 1$ pas, et non $n$ pas.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l12_suites_numeriques_p04_q6",
-            "type": "mcq",
-            "prompt": "Une suite arithmétique de raison $r$ a pour premier terme $U_1$. Son terme général est :",
-            "options": [
-              "$U_n = U_1 + nr$",
-              "$U_n = U_1 + (n - 1)r$",
-              "$U_n = U_0 + nr$",
-              "$U_n = U_1 \\times r^{n - 1}$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "C’est le deuxième cas particulier de la leçon : à partir de $U_1$, on ajoute la raison $n - 1$ fois."
+            "type": "fill_words",
+            "prompt": "Une suite arithmétique de raison $r$ et de premier terme $U_1$ a pour terme général $U_n = U_1 +$ ___.",
+            "options": ["$(n - 1)r$","$nr$","$(n + 1)r$","$r^{n - 1}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "De $U_1$ à $U_n$, il y a $n - 1$ pas de raison $r$."
           }
         }
       ],
@@ -912,16 +807,11 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p04_q2",
-          "type": "mcq",
-          "prompt": "La suite définie par $U_n = \\frac{1}{2}n - 3$ est arithmétique de raison :",
-          "options": [
-            "$-3$",
-            "$\\frac{1}{2}$",
-            "$-\\frac{1}{2}$",
-            "$2$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le calcul de $U_{n+1} - U_n$ donne $\\frac{1}{2}$ : c’est la raison, et $U_0 = -3$ est le premier terme (exemple de la leçon)."
+          "type": "fill_words",
+          "prompt": "La suite définie par $U_n = \\frac{1}{2}n - 3$ est arithmétique de raison ___.",
+          "options": ["$\\frac{1}{2}$","$-3$","$-\\frac{1}{2}$","$2$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$U_{n+1} - U_n = \\frac{1}{2}$."
         },
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p04_q3",
@@ -938,16 +828,11 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p04_q4",
-          "type": "mcq",
-          "prompt": "Pour une suite arithmétique de raison $r$, le terme $U_n$ s’exprime à partir de $U_k$ par :",
-          "options": [
-            "$U_n = U_k + (n - k)r$",
-            "$U_n = U_k + (n + k)r$",
-            "$U_n = U_k \\times r^{n - k}$",
-            "$U_n = U_k + nr$"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "C’est la propriété du terme général : on ajoute la raison autant de fois qu’il y a de pas de $k$ à $n$."
+          "type": "true_false",
+          "prompt": "Pour une suite arithmétique de raison $r$, on a $U_n = U_k + (n + k)r$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : $U_n = U_k + (n - k)r$ ; on avance de $n - k$ rangs."
         },
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p04_q5",
@@ -964,16 +849,11 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p04_q6",
-          "type": "mcq",
-          "prompt": "Une suite arithmétique de raison $r$ a pour premier terme $U_1$. Son terme général est :",
-          "options": [
-            "$U_n = U_1 + nr$",
-            "$U_n = U_1 + (n - 1)r$",
-            "$U_n = U_0 + nr$",
-            "$U_n = U_1 \\times r^{n - 1}$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "C’est le deuxième cas particulier de la leçon : à partir de $U_1$, on ajoute la raison $n - 1$ fois."
+          "type": "fill_words",
+          "prompt": "Une suite arithmétique de raison $r$ et de premier terme $U_1$ a pour terme général $U_n = U_1 +$ ___.",
+          "options": ["$(n - 1)r$","$nr$","$(n + 1)r$","$r^{n - 1}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "De $U_1$ à $U_n$, il y a $n - 1$ pas de raison $r$."
         }
       ]
     },
@@ -1034,16 +914,11 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
           "paragraphText": "• Exemple de la leçon : la somme $1 + 2 + 3 + \\ldots + 2020$ comporte $2020$ termes, d’extrêmes $1$ et $2020$.\nOn obtient $2020 \\times \\frac{1 + 2020}{2} = 2\\ 041\\ 210$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l12_suites_numeriques_p05_q2",
-            "type": "mcq",
-            "prompt": "La somme $1 + 2 + 3 + \\ldots + 2020$ vaut :",
-            "options": [
-              "$4\\ 082\\ 420$",
-              "$2\\ 020\\ 000$",
-              "$2\\ 041\\ 210$",
-              "$1\\ 020\\ 605$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "On applique la règle : $2020$ termes fois la demi-somme $\\frac{2021}{2}$, soit $2\\ 041\\ 210$ (exemple de la leçon)."
+            "type": "true_false",
+            "prompt": "La somme $1 + 2 + 3 + \\ldots + 2020$ vaut $2\\ 041\\ 210$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $\\frac{2020 \\times 2021}{2} = 2\\ 041\\ 210$."
           }
         },
         {
@@ -1055,16 +930,11 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
           "paragraphText": "• Méthode : pour une somme allant de $U_k$ à $U_j$, le nombre de termes est $j - k + 1$.\nExemple de la leçon : la somme $T = U_3 + U_4 + \\ldots + U_{77}$ comporte $77 - 3 + 1 = 75$ termes.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l12_suites_numeriques_p05_q3",
-            "type": "mcq",
-            "prompt": "La somme $U_3 + U_4 + \\ldots + U_{77}$ comporte :",
-            "options": [
-              "$77$ termes",
-              "$74$ termes",
-              "$75$ termes",
-              "$80$ termes"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le nombre de termes est $77 - 3 + 1 = 75$ : il ne faut pas oublier le terme de départ (exemple de la leçon)."
+            "type": "fill_words",
+            "prompt": "La somme $U_3 + U_4 + \\ldots + U_{77}$ comporte ___ termes.",
+            "options": ["$75$","$77$","$74$","$80$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$77 - 3 + 1 = 75$ termes."
           }
         },
         {
@@ -1118,16 +988,11 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
           "paragraphText": "• Piège : la somme $S = U_0 + U_1 + \\ldots + U_{n-1}$ va de l’indice $0$ à l’indice $n - 1$ : elle comporte $n$ termes, et non $n - 1$ termes.\nDans l’exemple de la leçon, pour la suite de raison $9$ et de premier terme $-2$, cette somme vaut $S = \\frac{n}{2}(U_0 + U_{n-1}) = \\frac{n(9n - 13)}{2}$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l12_suites_numeriques_p05_q6",
-            "type": "mcq",
-            "prompt": "La somme $U_0 + U_1 + \\ldots + U_{n-1}$ comporte :",
-            "options": [
-              "$n$ termes",
-              "$n + 1$ termes",
-              "$n - 1$ termes",
-              "$2n$ termes"
-            ],
+            "type": "fill_words",
+            "prompt": "La somme $U_0 + U_1 + \\ldots + U_{n-1}$ comporte ___ termes.",
+            "options": ["$n$","$n + 1$","$n - 1$","$2n$"],
             "correctAnswerIndex": 0,
-            "explanation": "De l’indice $0$ à l’indice $n - 1$ inclus, on compte $n$ termes : c’est le comptage utilisé dans l’exemple de la leçon."
+            "explanation": "$(n - 1) - 0 + 1 = n$ termes."
           }
         }
       ],
@@ -1147,29 +1012,19 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p05_q2",
-          "type": "mcq",
-          "prompt": "La somme $1 + 2 + 3 + \\ldots + 2020$ vaut :",
-          "options": [
-            "$4\\ 082\\ 420$",
-            "$2\\ 020\\ 000$",
-            "$2\\ 041\\ 210$",
-            "$1\\ 020\\ 605$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "On applique la règle : $2020$ termes fois la demi-somme $\\frac{2021}{2}$, soit $2\\ 041\\ 210$ (exemple de la leçon)."
+          "type": "true_false",
+          "prompt": "La somme $1 + 2 + 3 + \\ldots + 2020$ vaut $2\\ 041\\ 210$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $\\frac{2020 \\times 2021}{2} = 2\\ 041\\ 210$."
         },
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p05_q3",
-          "type": "mcq",
-          "prompt": "La somme $U_3 + U_4 + \\ldots + U_{77}$ comporte :",
-          "options": [
-            "$77$ termes",
-            "$74$ termes",
-            "$75$ termes",
-            "$80$ termes"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le nombre de termes est $77 - 3 + 1 = 75$ : il ne faut pas oublier le terme de départ (exemple de la leçon)."
+          "type": "fill_words",
+          "prompt": "La somme $U_3 + U_4 + \\ldots + U_{77}$ comporte ___ termes.",
+          "options": ["$75$","$77$","$74$","$80$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$77 - 3 + 1 = 75$ termes."
         },
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p05_q4",
@@ -1199,16 +1054,11 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p05_q6",
-          "type": "mcq",
-          "prompt": "La somme $U_0 + U_1 + \\ldots + U_{n-1}$ comporte :",
-          "options": [
-            "$n$ termes",
-            "$n + 1$ termes",
-            "$n - 1$ termes",
-            "$2n$ termes"
-          ],
+          "type": "fill_words",
+          "prompt": "La somme $U_0 + U_1 + \\ldots + U_{n-1}$ comporte ___ termes.",
+          "options": ["$n$","$n + 1$","$n - 1$","$2n$"],
           "correctAnswerIndex": 0,
-          "explanation": "De l’indice $0$ à l’indice $n - 1$ inclus, on compte $n$ termes : c’est le comptage utilisé dans l’exemple de la leçon."
+          "explanation": "$(n - 1) - 0 + 1 = n$ termes."
         }
       ]
     },
@@ -1269,16 +1119,11 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
           "paragraphText": "• Exemple de la leçon : la suite définie par $U_0 = 3$ et $U_{n+1} = \\frac{1}{2}U_n$ pour tout $n \\in \\mathbb{N}$ est une suite géométrique.\nSa raison est le coefficient multiplicateur qui apparaît dans la relation de récurrence.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l12_suites_numeriques_p06_q2",
-            "type": "mcq",
-            "prompt": "La suite définie par $U_0 = 3$ et $U_{n+1} = \\frac{1}{2}U_n$ est géométrique de raison :",
-            "options": [
-              "$3$",
-              "$2$",
-              "$\\frac{1}{2}$",
-              "$-\\frac{1}{2}$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "La raison est le nombre par lequel on multiplie chaque terme pour obtenir le suivant : $\\frac{1}{2}$ (exemple de la leçon)."
+            "type": "fill_words",
+            "prompt": "La suite définie par $U_0 = 3$ et $U_{n+1} = \\frac{1}{2}U_n$ est géométrique de raison ___.",
+            "options": ["$\\frac{1}{2}$","$3$","$2$","$-\\frac{1}{2}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Chaque terme est multiplié par $\\frac{1}{2}$ : c'est la raison."
           }
         },
         {
@@ -1311,16 +1156,11 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
           "paragraphText": "• Propriété : soit $(U_n)$ une suite géométrique de raison $q$ et $k$ un entier naturel inférieur à $n$ ; on a $U_n = q^{n - k}U_k$.\nCas particuliers : $U_n = q^n U_0$ et $U_n = q^{n - 1}U_1$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l12_suites_numeriques_p06_q4",
-            "type": "mcq",
-            "prompt": "Pour une suite géométrique de raison $q$, le terme $U_n$ s’exprime à partir de $U_k$ (avec $k \\leq n$) par :",
-            "options": [
-              "$U_n = U_k + (n - k)q$",
-              "$U_n = q^{n - k}U_k$",
-              "$U_n = q^{n + k}U_k$",
-              "$U_n = q^n U_k$"
-            ],
+            "type": "true_false",
+            "prompt": "Pour une suite géométrique de raison $q$ et $k \\leq n$, on a $U_n = U_k + (n - k)q$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "C’est la propriété du terme général : on multiplie par la raison autant de fois qu’il y a de pas de $k$ à $n$."
+            "explanation": "Faux : pour une suite géométrique, $U_n = q^{n - k} U_k$ ; la formule proposée est celle d'une suite arithmétique."
           }
         },
         {
@@ -1353,16 +1193,11 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
           "paragraphText": "• Exercice de la leçon : soit $(V_n)$ la suite géométrique définie par $V_1 = -2$ et $V_{n+1} = -5V_n$ pour tout $n \\in \\mathbb{N}^*$ ; son terme général est $V_n = -2 \\times (-5)^{n - 1}$.\nPiège : le produit de deux nombres négatifs est positif ; ainsi $V_2 = -2 \\times (-5) = 10$, et non $-10$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l12_suites_numeriques_p06_q6",
-            "type": "mcq",
-            "prompt": "Pour la suite géométrique définie par $V_1 = -2$ et $V_{n+1} = -5V_n$, le terme $V_2$ vaut :",
-            "options": [
-              "$-10$",
-              "$10$",
-              "$-7$",
-              "$3$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "On multiplie : $V_2 = -5 \\times V_1 = -5 \\times (-2) = 10$ (exercice de la leçon)."
+            "type": "fill_words",
+            "prompt": "Pour la suite géométrique définie par $V_1 = -2$ et $V_{n+1} = -5V_n$, le terme $V_2$ vaut ___.",
+            "options": ["$10$","$-10$","$-7$","$3$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$V_2 = -5 \\times (-2) = 10$."
           }
         }
       ],
@@ -1382,16 +1217,11 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p06_q2",
-          "type": "mcq",
-          "prompt": "La suite définie par $U_0 = 3$ et $U_{n+1} = \\frac{1}{2}U_n$ est géométrique de raison :",
-          "options": [
-            "$3$",
-            "$2$",
-            "$\\frac{1}{2}$",
-            "$-\\frac{1}{2}$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "La raison est le nombre par lequel on multiplie chaque terme pour obtenir le suivant : $\\frac{1}{2}$ (exemple de la leçon)."
+          "type": "fill_words",
+          "prompt": "La suite définie par $U_0 = 3$ et $U_{n+1} = \\frac{1}{2}U_n$ est géométrique de raison ___.",
+          "options": ["$\\frac{1}{2}$","$3$","$2$","$-\\frac{1}{2}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Chaque terme est multiplié par $\\frac{1}{2}$ : c'est la raison."
         },
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p06_q3",
@@ -1408,16 +1238,11 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p06_q4",
-          "type": "mcq",
-          "prompt": "Pour une suite géométrique de raison $q$, le terme $U_n$ s’exprime à partir de $U_k$ (avec $k \\leq n$) par :",
-          "options": [
-            "$U_n = U_k + (n - k)q$",
-            "$U_n = q^{n - k}U_k$",
-            "$U_n = q^{n + k}U_k$",
-            "$U_n = q^n U_k$"
-          ],
+          "type": "true_false",
+          "prompt": "Pour une suite géométrique de raison $q$ et $k \\leq n$, on a $U_n = U_k + (n - k)q$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "C’est la propriété du terme général : on multiplie par la raison autant de fois qu’il y a de pas de $k$ à $n$."
+          "explanation": "Faux : pour une suite géométrique, $U_n = q^{n - k} U_k$ ; la formule proposée est celle d'une suite arithmétique."
         },
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p06_q5",
@@ -1434,16 +1259,11 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p06_q6",
-          "type": "mcq",
-          "prompt": "Pour la suite géométrique définie par $V_1 = -2$ et $V_{n+1} = -5V_n$, le terme $V_2$ vaut :",
-          "options": [
-            "$-10$",
-            "$10$",
-            "$-7$",
-            "$3$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "On multiplie : $V_2 = -5 \\times V_1 = -5 \\times (-2) = 10$ (exercice de la leçon)."
+          "type": "fill_words",
+          "prompt": "Pour la suite géométrique définie par $V_1 = -2$ et $V_{n+1} = -5V_n$, le terme $V_2$ vaut ___.",
+          "options": ["$10$","$-10$","$-7$","$3$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$V_2 = -5 \\times (-2) = 10$."
         }
       ]
     },
@@ -1506,16 +1326,11 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
           "paragraphText": "• Propriété : si $q = 1$, tous les termes sont égaux au premier terme.\nLa somme de $n$ termes vaut alors le nombre de termes multiplié par le premier terme : $S = n \\times U_1$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l12_suites_numeriques_p07_q2",
-            "type": "mcq",
-            "prompt": "Si la raison d’une suite géométrique est $q = 1$, la somme de ses $n$ premiers termes à partir de $U_1$ vaut :",
-            "options": [
-              "$U_1$",
-              "$0$",
-              "$n + U_1$",
-              "$n \\times U_1$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Tous les termes valent $U_1$ : la somme est le nombre de termes fois le premier terme (propriété de la leçon)."
+            "type": "true_false",
+            "prompt": "Si la raison d'une suite géométrique est $q = 1$, la somme de ses $n$ premiers termes à partir de $U_1$ vaut $n \\times U_1$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : tous les termes valent $U_1$."
           }
         },
         {
@@ -1527,16 +1342,11 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
           "paragraphText": "• Méthode : dans la formule générale, une somme allant de $U_k$ à $U_{k+p}$ comporte $p + 1$ termes.\nL’exposant de la raison dans le quotient est donc $p + 1$ : $U_k + U_{k+1} + \\ldots + U_{k+p} = U_k \\times \\frac{1 - q^{p+1}}{1 - q}$ si $q \\neq 1$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l12_suites_numeriques_p07_q3",
-            "type": "mcq",
-            "prompt": "La somme $U_k + U_{k+1} + \\ldots + U_{k+p}$ d’une suite géométrique de raison $q \\neq 1$ comporte combien de termes ?",
-            "options": [
-              "$p$ termes",
-              "$p - 1$ termes",
-              "$p + 1$ termes",
-              "$k + p$ termes"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "De l’indice $k$ à l’indice $k + p$ inclus, on compte $p + 1$ termes : c’est l’exposant qui figure dans la formule de la leçon."
+            "type": "fill_words",
+            "prompt": "La somme $U_k + U_{k+1} + \\ldots + U_{k+p}$ comporte ___ termes.",
+            "options": ["$p + 1$","$p$","$p - 1$","$k + p$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$(k + p) - k + 1 = p + 1$ termes."
           }
         },
         {
@@ -1569,16 +1379,11 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
           "paragraphText": "• Situation complexe de la leçon : la production d’une usine baisse chaque année d’environ $3\\,\\%$ par rapport à l’année précédente, avec $65\\ 000$ articles en $2010$.\nOn modélise par une suite géométrique : chaque année, la production est multipliée par $1 - \\frac{3}{100} = \\frac{97}{100}$, qui est la raison, et le premier terme est $65\\ 000$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l12_suites_numeriques_p07_q5",
-            "type": "mcq",
-            "prompt": "Une production qui baisse de $3\\,\\%$ chaque année est modélisée par une suite géométrique de raison :",
-            "options": [
-              "$\\frac{3}{100}$",
-              "$\\frac{97}{100}$",
-              "$\\frac{103}{100}$",
-              "$97$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Baisser de $3\\,\\%$ revient à multiplier par $1 - \\frac{3}{100} = \\frac{97}{100}$ (situation complexe de la leçon)."
+            "type": "fill_words",
+            "prompt": "Une production qui baisse de $3\\,\\%$ chaque année est modélisée par une suite géométrique de raison ___.",
+            "options": ["$\\frac{97}{100}$","$\\frac{3}{100}$","$\\frac{103}{100}$","$97$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Baisser de $3\\,\\%$, c'est multiplier par $1 - \\frac{3}{100} = \\frac{97}{100}$."
           }
         },
         {
@@ -1640,29 +1445,19 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p07_q2",
-          "type": "mcq",
-          "prompt": "Si la raison d’une suite géométrique est $q = 1$, la somme de ses $n$ premiers termes à partir de $U_1$ vaut :",
-          "options": [
-            "$U_1$",
-            "$0$",
-            "$n + U_1$",
-            "$n \\times U_1$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Tous les termes valent $U_1$ : la somme est le nombre de termes fois le premier terme (propriété de la leçon)."
+          "type": "true_false",
+          "prompt": "Si la raison d'une suite géométrique est $q = 1$, la somme de ses $n$ premiers termes à partir de $U_1$ vaut $n \\times U_1$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : tous les termes valent $U_1$."
         },
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p07_q3",
-          "type": "mcq",
-          "prompt": "La somme $U_k + U_{k+1} + \\ldots + U_{k+p}$ d’une suite géométrique de raison $q \\neq 1$ comporte combien de termes ?",
-          "options": [
-            "$p$ termes",
-            "$p - 1$ termes",
-            "$p + 1$ termes",
-            "$k + p$ termes"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "De l’indice $k$ à l’indice $k + p$ inclus, on compte $p + 1$ termes : c’est l’exposant qui figure dans la formule de la leçon."
+          "type": "fill_words",
+          "prompt": "La somme $U_k + U_{k+1} + \\ldots + U_{k+p}$ comporte ___ termes.",
+          "options": ["$p + 1$","$p$","$p - 1$","$k + p$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$(k + p) - k + 1 = p + 1$ termes."
         },
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p07_q4",
@@ -1679,16 +1474,11 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p07_q5",
-          "type": "mcq",
-          "prompt": "Une production qui baisse de $3\\,\\%$ chaque année est modélisée par une suite géométrique de raison :",
-          "options": [
-            "$\\frac{3}{100}$",
-            "$\\frac{97}{100}$",
-            "$\\frac{103}{100}$",
-            "$97$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Baisser de $3\\,\\%$ revient à multiplier par $1 - \\frac{3}{100} = \\frac{97}{100}$ (situation complexe de la leçon)."
+          "type": "fill_words",
+          "prompt": "Une production qui baisse de $3\\,\\%$ chaque année est modélisée par une suite géométrique de raison ___.",
+          "options": ["$\\frac{97}{100}$","$\\frac{3}{100}$","$\\frac{103}{100}$","$97$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Baisser de $3\\,\\%$, c'est multiplier par $1 - \\frac{3}{100} = \\frac{97}{100}$."
         },
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p07_q6",

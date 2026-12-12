@@ -49,16 +49,14 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           "paragraphText": "L'expérience est sans ambiguïté : deux pôles nord, ou deux pôles sud, se repoussent.\nC'est la même règle que pour les charges électriques de même signe.",
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p01_q1",
-            "type": "mcq",
-            "prompt": "Deux pôles de même nom de deux aimants :",
+            "type": "true_false",
+            "prompt": "Deux pôles de même nom de deux aimants se repoussent.",
             "options": [
-              "Se repoussent",
-              "S'attirent",
-              "N'interagissent pas",
-              "Se neutralisent"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Deux pôles de même nom (deux nord ou deux sud) se repoussent."
+            "explanation": "Vrai : deux pôles de noms contraires, eux, s’attirent."
           }
         },
         {
@@ -112,16 +110,15 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           "paragraphText": "La présence d'un aimant ou d'une bobine parcourue par un courant modifie les propriétés d'un lieu.\nOn dit qu'il règne un champ magnétique dans cette région de l'espace.",
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p01_q4",
-            "type": "mcq",
-            "prompt": "Autour d'un aimant ou d'une bobine parcourue par un courant, les propriétés de l'espace sont modifiées : on dit qu'il y règne :",
+            "type": "fill_words",
+            "prompt": "Autour d’un aimant ou d’une bobine parcourue par un courant, il règne un champ ___.",
             "options": [
-              "Un champ électrique",
-              "Un champ de pesanteur",
-              "Un vide absolu",
-              "Un champ magnétique"
+              "magnétique",
+              "électrique",
+              "thermique"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Aimants et courants modifient l'espace qui les entoure : c'est ce qui définit un espace champ magnétique."
+            "correctAnswerIndex": 0,
+            "explanation": "Une aiguille aimantée placée là est déviée."
           }
         },
         {
@@ -154,16 +151,15 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           "paragraphText": "Piège : ce n'est pas la bobine elle-même, mais le courant qui la parcourt, qui crée le champ.\nSans courant, les faces de la bobine n'attirent ni ne repoussent rien : c'est le courant électrique qui est la source.",
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p01_q6",
-            "type": "mcq",
-            "prompt": "Une bobine crée un champ magnétique :",
+            "type": "fill_words",
+            "prompt": "Une bobine ne crée un champ magnétique que lorsqu’elle est parcourue par un ___.",
             "options": [
-              "En permanence, même sans courant",
-              "Uniquement lorsqu'elle est parcourue par un courant électrique",
-              "Uniquement si elle contient un noyau de fer",
-              "Jamais : seuls les aimants en créent"
+              "courant électrique",
+              "aimant",
+              "noyau de fer"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Une bobine ne crée de champ magnétique que si elle est parcourue par un courant électrique."
+            "correctAnswerIndex": 0,
+            "explanation": "Sans courant, la bobine ne crée aucun champ."
           }
         },
         {
@@ -202,16 +198,14 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p01_q1",
-          "type": "mcq",
-          "prompt": "Deux pôles de même nom de deux aimants :",
+          "type": "true_false",
+          "prompt": "Deux pôles de même nom de deux aimants se repoussent.",
           "options": [
-            "Se repoussent",
-            "S'attirent",
-            "N'interagissent pas",
-            "Se neutralisent"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Deux pôles de même nom (deux nord ou deux sud) se repoussent."
+          "explanation": "Vrai : deux pôles de noms contraires, eux, s’attirent."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p01_q2",
@@ -241,16 +235,15 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p01_q4",
-          "type": "mcq",
-          "prompt": "Autour d'un aimant ou d'une bobine parcourue par un courant, les propriétés de l'espace sont modifiées : on dit qu'il y règne :",
+          "type": "fill_words",
+          "prompt": "Autour d’un aimant ou d’une bobine parcourue par un courant, il règne un champ ___.",
           "options": [
-            "Un champ électrique",
-            "Un champ de pesanteur",
-            "Un vide absolu",
-            "Un champ magnétique"
+            "magnétique",
+            "électrique",
+            "thermique"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Aimants et courants modifient l'espace qui les entoure : c'est ce qui définit un espace champ magnétique."
+          "correctAnswerIndex": 0,
+          "explanation": "Une aiguille aimantée placée là est déviée."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p01_q5",
@@ -267,16 +260,15 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p01_q6",
-          "type": "mcq",
-          "prompt": "Une bobine crée un champ magnétique :",
+          "type": "fill_words",
+          "prompt": "Une bobine ne crée un champ magnétique que lorsqu’elle est parcourue par un ___.",
           "options": [
-            "En permanence, même sans courant",
-            "Uniquement lorsqu'elle est parcourue par un courant électrique",
-            "Uniquement si elle contient un noyau de fer",
-            "Jamais : seuls les aimants en créent"
+            "courant électrique",
+            "aimant",
+            "noyau de fer"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Une bobine ne crée de champ magnétique que si elle est parcourue par un courant électrique."
+          "correctAnswerIndex": 0,
+          "explanation": "Sans courant, la bobine ne crée aucun champ."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p01_relier",
@@ -359,16 +351,15 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           "paragraphText": "Il existe trois sources de champ magnétique.\nLes aimants, les courants électriques, et la Terre elle-même, dont le champ oriente les boussoles.",
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p02_q2",
-            "type": "mcq",
-            "prompt": "Les sources de champ magnétique sont :",
+            "type": "fill_words",
+            "prompt": "Les sources de champ magnétique sont les aimants, les courants électriques et la ___.",
             "options": [
-              "Les charges électriques immobiles",
-              "Les aimants, les courants et la Terre",
-              "La lumière et la chaleur",
-              "Les masses et la gravitation"
+              "Terre",
+              "lumière",
+              "chaleur"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les sources de champ magnétique sont les aimants, les courants électriques et la Terre ; une charge immobile ne crée pas de champ magnétique."
+            "correctAnswerIndex": 0,
+            "explanation": "Le champ terrestre oriente l’aiguille des boussoles."
           }
         },
         {
@@ -401,16 +392,14 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           "paragraphText": "Le sens du vecteur B va du pôle sud vers le pôle nord de l'aiguille aimantée placée au point considéré.\nÀ l'intérieur d'un aimant, B va donc du sud vers le nord ; à l'extérieur, les lignes ressortent par le nord.",
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p02_q4",
-            "type": "mcq",
-            "prompt": "Le sens du vecteur champ magnétique est celui qui va :",
+            "type": "true_false",
+            "prompt": "Le vecteur champ magnétique est orienté du pôle nord vers le pôle sud de l’aiguille aimantée.",
             "options": [
-              "Du pôle nord vers le pôle sud de l'aiguille",
-              "De l'est vers l'ouest",
-              "Dans le sens du courant le plus proche",
-              "Du pôle sud vers le pôle nord de l'aiguille aimantée"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le vecteur B⃗ va du pôle sud vers le pôle nord de l'aiguille aimantée placée au point considéré."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : il va du pôle sud vers le pôle nord de l’aiguille."
           }
         },
         {
@@ -422,16 +411,15 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           "paragraphText": "La valeur (ou norme) du champ magnétique se mesure en tesla, symbole T.\nL'appareil de mesure est le teslamètre, qui permet par exemple de relever B en fonction de I dans un solénoïde.",
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p02_q5",
-            "type": "mcq",
-            "prompt": "Le champ magnétique se mesure en tesla (T) à l'aide :",
+            "type": "fill_words",
+            "prompt": "Le champ magnétique se mesure en tesla à l’aide d’un ___.",
             "options": [
-              "D'un teslamètre",
-              "D'un voltmètre",
-              "D'un dynamomètre",
-              "D'une boussole graduée en ampères"
+              "teslamètre",
+              "voltmètre",
+              "dynamomètre"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La valeur de B se mesure au teslamètre, en tesla (T)."
+            "explanation": "Le voltmètre mesure une tension, le dynamomètre une force."
           }
         },
         {
@@ -504,16 +492,15 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p02_q2",
-          "type": "mcq",
-          "prompt": "Les sources de champ magnétique sont :",
+          "type": "fill_words",
+          "prompt": "Les sources de champ magnétique sont les aimants, les courants électriques et la ___.",
           "options": [
-            "Les charges électriques immobiles",
-            "Les aimants, les courants et la Terre",
-            "La lumière et la chaleur",
-            "Les masses et la gravitation"
+            "Terre",
+            "lumière",
+            "chaleur"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les sources de champ magnétique sont les aimants, les courants électriques et la Terre ; une charge immobile ne crée pas de champ magnétique."
+          "correctAnswerIndex": 0,
+          "explanation": "Le champ terrestre oriente l’aiguille des boussoles."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p02_q3",
@@ -530,29 +517,26 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p02_q4",
-          "type": "mcq",
-          "prompt": "Le sens du vecteur champ magnétique est celui qui va :",
+          "type": "true_false",
+          "prompt": "Le vecteur champ magnétique est orienté du pôle nord vers le pôle sud de l’aiguille aimantée.",
           "options": [
-            "Du pôle nord vers le pôle sud de l'aiguille",
-            "De l'est vers l'ouest",
-            "Dans le sens du courant le plus proche",
-            "Du pôle sud vers le pôle nord de l'aiguille aimantée"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le vecteur B⃗ va du pôle sud vers le pôle nord de l'aiguille aimantée placée au point considéré."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : il va du pôle sud vers le pôle nord de l’aiguille."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p02_q5",
-          "type": "mcq",
-          "prompt": "Le champ magnétique se mesure en tesla (T) à l'aide :",
+          "type": "fill_words",
+          "prompt": "Le champ magnétique se mesure en tesla à l’aide d’un ___.",
           "options": [
-            "D'un teslamètre",
-            "D'un voltmètre",
-            "D'un dynamomètre",
-            "D'une boussole graduée en ampères"
+            "teslamètre",
+            "voltmètre",
+            "dynamomètre"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La valeur de B se mesure au teslamètre, en tesla (T)."
+          "explanation": "Le voltmètre mesure une tension, le dynamomètre une force."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p02_q6",
@@ -648,16 +632,15 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           "paragraphText": "• Spectre magnétique : ensemble des lignes de champ d'une source donnée.\nOn connaît notamment les spectres de l'aimant droit et de l'aimant en U, que l'on visualise classiquement avec de la limaille de fer.",
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p03_q2",
-            "type": "mcq",
-            "prompt": "Un spectre magnétique est :",
+            "type": "fill_words",
+            "prompt": "L’ensemble des lignes de champ d’une source s’appelle son ___ magnétique.",
             "options": [
-              "L'ensemble des lignes de champ d'une source",
-              "La liste des valeurs de B",
-              "Un appareil de mesure",
-              "Le graphique de B en fonction du temps"
+              "spectre",
+              "flux",
+              "moment"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L'ensemble des lignes de champ d'une source forme son spectre magnétique."
+            "explanation": "On le visualise avec de la limaille de fer."
           }
         },
         {
@@ -669,16 +652,15 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           "paragraphText": "À l'extérieur d'un aimant, les lignes de champ vont du pôle nord vers le pôle sud.\nÀ l'intérieur de l'aimant, elles reviennent du sud vers le nord : les lignes de champ sont des courbes fermées.",
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p03_q3",
-            "type": "mcq",
-            "prompt": "À l'extérieur d'un aimant, les lignes de champ sont orientées :",
+            "type": "fill_words",
+            "prompt": "À l’extérieur d’un aimant, les lignes de champ vont du pôle ___ vers le pôle sud.",
             "options": [
-              "Du pôle sud vers le pôle nord",
-              "Du pôle nord vers le pôle sud",
-              "Dans le sens horaire uniquement",
-              "Elles n'ont pas d'orientation"
+              "nord",
+              "sud",
+              "est"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Elles sont orientées comme B, qui va du sud vers le nord à l'intérieur de l'aiguille ou de l'aimant, donc du nord vers le sud à l'extérieur."
+            "correctAnswerIndex": 0,
+            "explanation": "Elles sortent par le nord et rentrent par le sud."
           }
         },
         {
@@ -732,16 +714,14 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           "paragraphText": "La présence du champ magnétique se traduit par une force sur les charges électriques en mouvement : la force de Lorentz.",
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p03_q6",
-            "type": "mcq",
-            "prompt": "Le champ magnétique exerce la force de Lorentz sur :",
+            "type": "true_false",
+            "prompt": "Le champ magnétique exerce la force de Lorentz sur les charges électriques en mouvement.",
             "options": [
-              "Les charges électriques en mouvement",
-              "Les charges électriques immobiles",
-              "Les masses au repos",
-              "Les photons uniquement"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La force de Lorentz n'agit que sur des charges en mouvement ; une charge immobile ne subit pas de force magnétique."
+            "explanation": "Vrai : une charge immobile n’y est pas soumise."
           }
         },
         {
@@ -793,29 +773,27 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p03_q2",
-          "type": "mcq",
-          "prompt": "Un spectre magnétique est :",
+          "type": "fill_words",
+          "prompt": "L’ensemble des lignes de champ d’une source s’appelle son ___ magnétique.",
           "options": [
-            "L'ensemble des lignes de champ d'une source",
-            "La liste des valeurs de B",
-            "Un appareil de mesure",
-            "Le graphique de B en fonction du temps"
+            "spectre",
+            "flux",
+            "moment"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L'ensemble des lignes de champ d'une source forme son spectre magnétique."
+          "explanation": "On le visualise avec de la limaille de fer."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p03_q3",
-          "type": "mcq",
-          "prompt": "À l'extérieur d'un aimant, les lignes de champ sont orientées :",
+          "type": "fill_words",
+          "prompt": "À l’extérieur d’un aimant, les lignes de champ vont du pôle ___ vers le pôle sud.",
           "options": [
-            "Du pôle sud vers le pôle nord",
-            "Du pôle nord vers le pôle sud",
-            "Dans le sens horaire uniquement",
-            "Elles n'ont pas d'orientation"
+            "nord",
+            "sud",
+            "est"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Elles sont orientées comme B, qui va du sud vers le nord à l'intérieur de l'aiguille ou de l'aimant, donc du nord vers le sud à l'extérieur."
+          "correctAnswerIndex": 0,
+          "explanation": "Elles sortent par le nord et rentrent par le sud."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p03_q4",
@@ -845,16 +823,14 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p03_q6",
-          "type": "mcq",
-          "prompt": "Le champ magnétique exerce la force de Lorentz sur :",
+          "type": "true_false",
+          "prompt": "Le champ magnétique exerce la force de Lorentz sur les charges électriques en mouvement.",
           "options": [
-            "Les charges électriques en mouvement",
-            "Les charges électriques immobiles",
-            "Les masses au repos",
-            "Les photons uniquement"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La force de Lorentz n'agit que sur des charges en mouvement ; une charge immobile ne subit pas de force magnétique."
+          "explanation": "Vrai : une charge immobile n’y est pas soumise."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p03_relier",
@@ -937,16 +913,14 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           "paragraphText": "À l'intérieur d'un solénoïde infiniment long, le champ magnétique est uniforme.\nSes lignes de champ y sont des droites parallèles à l'axe et régulièrement espacées.",
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p04_q2",
-            "type": "mcq",
-            "prompt": "À l'intérieur d'un long solénoïde parcouru par un courant, le champ magnétique est :",
+            "type": "true_false",
+            "prompt": "À l’intérieur d’un long solénoïde parcouru par un courant, le champ magnétique est nul.",
             "options": [
-              "Nul",
-              "Uniforme",
-              "Perpendiculaire à l'axe",
-              "Maximal aux extrémités seulement"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "À l'intérieur d'un long solénoïde, B garde même direction, même sens et même valeur : le champ est uniforme."
+            "explanation": "Faux : il y est uniforme."
           }
         },
         {
@@ -958,16 +932,15 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           "paragraphText": "La direction du champ intérieur est celle de l'axe du solénoïde.\nUne aiguille aimantée placée au centre s'aligne donc sur cet axe.",
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p04_q3",
-            "type": "mcq",
-            "prompt": "À l'intérieur du solénoïde, la direction du vecteur B est :",
+            "type": "fill_words",
+            "prompt": "À l’intérieur d’un solénoïde, le vecteur B a la direction de ___ du solénoïde.",
             "options": [
-              "Celle des spires",
-              "Radiale, vers l'extérieur",
-              "Celle de l'axe du solénoïde",
-              "Verticale dans tous les cas"
+              "l’axe",
+              "la spire",
+              "la borne"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le champ intérieur a pour direction l'axe du solénoïde."
+            "correctAnswerIndex": 0,
+            "explanation": "Les lignes de champ y sont parallèles à l’axe."
           }
         },
         {
@@ -1000,16 +973,15 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           "paragraphText": "Comme un aimant, le solénoïde possède une face nord et une face sud.\nLes lignes de champ sortent par la face nord et entrent par la face sud.",
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p04_q5",
-            "type": "mcq",
-            "prompt": "La face nord d'un solénoïde est celle :",
+            "type": "fill_words",
+            "prompt": "La face nord d’un solénoïde est celle par laquelle les lignes de champ ___.",
             "options": [
-              "Par laquelle les lignes de champ sortent du solénoïde",
-              "Par laquelle les lignes de champ entrent",
-              "Qui est reliée à la borne négative",
-              "Qui ne laisse passer aucune ligne"
+              "sortent",
+              "entrent",
+              "s’arrêtent"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Comme pour un aimant, les lignes de champ sortent par la face nord."
+            "explanation": "Comme pour un aimant droit."
           }
         },
         {
@@ -1082,29 +1054,26 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p04_q2",
-          "type": "mcq",
-          "prompt": "À l'intérieur d'un long solénoïde parcouru par un courant, le champ magnétique est :",
+          "type": "true_false",
+          "prompt": "À l’intérieur d’un long solénoïde parcouru par un courant, le champ magnétique est nul.",
           "options": [
-            "Nul",
-            "Uniforme",
-            "Perpendiculaire à l'axe",
-            "Maximal aux extrémités seulement"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "À l'intérieur d'un long solénoïde, B garde même direction, même sens et même valeur : le champ est uniforme."
+          "explanation": "Faux : il y est uniforme."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p04_q3",
-          "type": "mcq",
-          "prompt": "À l'intérieur du solénoïde, la direction du vecteur B est :",
+          "type": "fill_words",
+          "prompt": "À l’intérieur d’un solénoïde, le vecteur B a la direction de ___ du solénoïde.",
           "options": [
-            "Celle des spires",
-            "Radiale, vers l'extérieur",
-            "Celle de l'axe du solénoïde",
-            "Verticale dans tous les cas"
+            "l’axe",
+            "la spire",
+            "la borne"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le champ intérieur a pour direction l'axe du solénoïde."
+          "correctAnswerIndex": 0,
+          "explanation": "Les lignes de champ y sont parallèles à l’axe."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p04_q4",
@@ -1121,16 +1090,15 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p04_q5",
-          "type": "mcq",
-          "prompt": "La face nord d'un solénoïde est celle :",
+          "type": "fill_words",
+          "prompt": "La face nord d’un solénoïde est celle par laquelle les lignes de champ ___.",
           "options": [
-            "Par laquelle les lignes de champ sortent du solénoïde",
-            "Par laquelle les lignes de champ entrent",
-            "Qui est reliée à la borne négative",
-            "Qui ne laisse passer aucune ligne"
+            "sortent",
+            "entrent",
+            "s’arrêtent"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Comme pour un aimant, les lignes de champ sortent par la face nord."
+          "explanation": "Comme pour un aimant droit."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p04_q6",
@@ -1226,16 +1194,15 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           "paragraphText": "La constante μ₀ vaut 4π × 10⁻⁷ en unités du Système International.\nC'est elle qui fixe l'échelle des champs créés par les courants dans le vide (ou dans l'air).",
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p05_q2",
-            "type": "mcq",
-            "prompt": "La perméabilité du vide vaut :",
+            "type": "fill_words",
+            "prompt": "La perméabilité du vide vaut μ₀ = 4π × ___ SI.",
             "options": [
-              "μ₀ = 4π × 10⁷ SI",
-              "μ₀ = 4π × 10⁻⁷ SI",
-              "μ₀ = 1,6 × 10⁻¹⁹ SI",
-              "μ₀ = 9 × 10⁹ SI"
+              "10⁻⁷",
+              "10⁷",
+              "10⁹"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La perméabilité du vide vaut μ₀ = 4π × 10⁻⁷ SI."
+            "correctAnswerIndex": 0,
+            "explanation": "Elle intervient dans B = μ₀·n·I."
           }
         },
         {
@@ -1268,16 +1235,14 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           "paragraphText": "À solénoïde donné, n et μ₀ sont constants : B est donc proportionnel à l'intensité du courant.\nDoubler le courant double le champ : par exemple, passer de 12 mT à 24 mT exige de passer de 2,5 A à 5 A.",
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p05_q4",
-            "type": "mcq",
-            "prompt": "Pour doubler le champ dans un solénoïde donné, il faut :",
+            "type": "true_false",
+            "prompt": "Pour doubler le champ à l’intérieur d’un solénoïde donné, il suffit de doubler l’intensité du courant.",
             "options": [
-              "Doubler sa longueur",
-              "Diviser le courant par deux",
-              "Supprimer la moitié des spires",
-              "Doubler l'intensité du courant"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "B = μ₀·n·I est proportionnel à I : pour doubler B, on double I."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : B = μ₀·n·I est proportionnel à I."
           }
         },
         {
@@ -1310,16 +1275,15 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           "paragraphText": "Piège fréquent : N est le nombre total de spires, n le nombre de spires par mètre de longueur.\nIls sont reliés par n = N/L, et c'est n qui intervient dans B = μ₀·n·I ; oublier la division par L fausse le calcul d'un facteur L.",
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p05_q6",
-            "type": "mcq",
-            "prompt": "Le nombre de spires par mètre n d'un solénoïde de N spires et de longueur L est :",
+            "type": "fill_words",
+            "prompt": "Un solénoïde de N spires et de longueur L a n = N / ___ spires par mètre.",
             "options": [
-              "n = N × L",
-              "n = N/L",
-              "n = L/N",
-              "n = N − L"
+              "L",
+              "S",
+              "I"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Par définition, n = N/L (spires par mètre) ; inversement N = n·L."
+            "correctAnswerIndex": 0,
+            "explanation": "n s’exprime en spires par mètre."
           }
         },
         {
@@ -1371,16 +1335,15 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p05_q2",
-          "type": "mcq",
-          "prompt": "La perméabilité du vide vaut :",
+          "type": "fill_words",
+          "prompt": "La perméabilité du vide vaut μ₀ = 4π × ___ SI.",
           "options": [
-            "μ₀ = 4π × 10⁷ SI",
-            "μ₀ = 4π × 10⁻⁷ SI",
-            "μ₀ = 1,6 × 10⁻¹⁹ SI",
-            "μ₀ = 9 × 10⁹ SI"
+            "10⁻⁷",
+            "10⁷",
+            "10⁹"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La perméabilité du vide vaut μ₀ = 4π × 10⁻⁷ SI."
+          "correctAnswerIndex": 0,
+          "explanation": "Elle intervient dans B = μ₀·n·I."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p05_q3",
@@ -1397,16 +1360,14 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p05_q4",
-          "type": "mcq",
-          "prompt": "Pour doubler le champ dans un solénoïde donné, il faut :",
+          "type": "true_false",
+          "prompt": "Pour doubler le champ à l’intérieur d’un solénoïde donné, il suffit de doubler l’intensité du courant.",
           "options": [
-            "Doubler sa longueur",
-            "Diviser le courant par deux",
-            "Supprimer la moitié des spires",
-            "Doubler l'intensité du courant"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "B = μ₀·n·I est proportionnel à I : pour doubler B, on double I."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : B = μ₀·n·I est proportionnel à I."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p05_q5",
@@ -1423,16 +1384,15 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p05_q6",
-          "type": "mcq",
-          "prompt": "Le nombre de spires par mètre n d'un solénoïde de N spires et de longueur L est :",
+          "type": "fill_words",
+          "prompt": "Un solénoïde de N spires et de longueur L a n = N / ___ spires par mètre.",
           "options": [
-            "n = N × L",
-            "n = N/L",
-            "n = L/N",
-            "n = N − L"
+            "L",
+            "S",
+            "I"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Par définition, n = N/L (spires par mètre) ; inversement N = n·L."
+          "correctAnswerIndex": 0,
+          "explanation": "n s’exprime en spires par mètre."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p05_relier",
@@ -1499,16 +1459,15 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           "paragraphText": "Les points expérimentaux B = f(I) d'un solénoïde s'alignent sur une droite passant par l'origine.\nC'est la signature graphique d'une proportionnalité : B = k·I, avec k constant pour le solénoïde étudié.",
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p06_q1",
-            "type": "mcq",
-            "prompt": "La courbe B = f(I) d'un solénoïde est une droite passant par l'origine : cela montre que :",
+            "type": "fill_words",
+            "prompt": "La courbe B = f(I) d’un solénoïde est une droite passant par l’origine : B est ___ à I.",
             "options": [
-              "B est proportionnel à I",
-              "B est constant",
-              "B diminue quand I augmente",
-              "B est proportionnel au carré de I"
+              "proportionnel",
+              "inférieur",
+              "égal"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Une droite passant par l'origine traduit une proportionnalité : B = k·I."
+            "explanation": "Le coefficient directeur vaut μ₀·n."
           }
         },
         {
@@ -1541,16 +1500,15 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           "paragraphText": "Exemple : un bobinage de 637 spires est réparti sur quatre couches superposées.\nEn divisant le nombre total de spires par le nombre de couches, on obtient environ 160 spires par couche.",
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p06_q3",
-            "type": "mcq",
-            "prompt": "Un solénoïde compte 637 spires, bobinées en 4 couches identiques. Le nombre de spires par couche vaut environ :",
+            "type": "fill_words",
+            "prompt": "Un solénoïde de 637 spires est bobiné en 4 couches identiques : chaque couche compte environ ___ spires.",
             "options": [
-              "637 spires",
-              "40 spires",
-              "160 spires",
-              "1592 spires"
+              "160",
+              "40",
+              "637"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "On répartit les 637 spires sur les 4 couches : 637 ÷ 4 ≈ 160 spires par couche."
+            "correctAnswerIndex": 0,
+            "explanation": "637 / 4 ≈ 160 spires."
           }
         },
         {
@@ -1562,16 +1520,14 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           "paragraphText": "Exemple : en l'absence de courant, une aiguille placée au centre d'un solénoïde indique la direction du seul champ présent.\nCe champ est le champ magnétique terrestre, de composante horizontale Bh = 2 × 10⁻⁵ T.",
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p06_q4",
-            "type": "mcq",
-            "prompt": "Une aiguille aimantée est placée au centre d'un solénoïde dans lequel ne passe aucun courant. Le champ qui l'oriente est :",
+            "type": "true_false",
+            "prompt": "Une aiguille aimantée placée au centre d’un solénoïde où ne passe aucun courant n’est soumise à aucun champ magnétique.",
             "options": [
-              "Le champ du solénoïde éteint",
-              "Un champ nul",
-              "Le champ électrique terrestre",
-              "Le champ magnétique terrestre, Bh = 2 × 10⁻⁵ T"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Sans courant, le solénoïde ne crée aucun champ : il ne reste que le champ magnétique terrestre (Bh ≈ 2 × 10⁻⁵ T)."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle est orientée par le champ magnétique terrestre."
           }
         },
         {
@@ -1652,16 +1608,15 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p06_q1",
-          "type": "mcq",
-          "prompt": "La courbe B = f(I) d'un solénoïde est une droite passant par l'origine : cela montre que :",
+          "type": "fill_words",
+          "prompt": "La courbe B = f(I) d’un solénoïde est une droite passant par l’origine : B est ___ à I.",
           "options": [
-            "B est proportionnel à I",
-            "B est constant",
-            "B diminue quand I augmente",
-            "B est proportionnel au carré de I"
+            "proportionnel",
+            "inférieur",
+            "égal"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Une droite passant par l'origine traduit une proportionnalité : B = k·I."
+          "explanation": "Le coefficient directeur vaut μ₀·n."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p06_q2",
@@ -1678,29 +1633,26 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p06_q3",
-          "type": "mcq",
-          "prompt": "Un solénoïde compte 637 spires, bobinées en 4 couches identiques. Le nombre de spires par couche vaut environ :",
+          "type": "fill_words",
+          "prompt": "Un solénoïde de 637 spires est bobiné en 4 couches identiques : chaque couche compte environ ___ spires.",
           "options": [
-            "637 spires",
-            "40 spires",
-            "160 spires",
-            "1592 spires"
+            "160",
+            "40",
+            "637"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "On répartit les 637 spires sur les 4 couches : 637 ÷ 4 ≈ 160 spires par couche."
+          "correctAnswerIndex": 0,
+          "explanation": "637 / 4 ≈ 160 spires."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p06_q4",
-          "type": "mcq",
-          "prompt": "Une aiguille aimantée est placée au centre d'un solénoïde dans lequel ne passe aucun courant. Le champ qui l'oriente est :",
+          "type": "true_false",
+          "prompt": "Une aiguille aimantée placée au centre d’un solénoïde où ne passe aucun courant n’est soumise à aucun champ magnétique.",
           "options": [
-            "Le champ du solénoïde éteint",
-            "Un champ nul",
-            "Le champ électrique terrestre",
-            "Le champ magnétique terrestre, Bh = 2 × 10⁻⁵ T"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Sans courant, le solénoïde ne crée aucun champ : il ne reste que le champ magnétique terrestre (Bh ≈ 2 × 10⁻⁵ T)."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle est orientée par le champ magnétique terrestre."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p06_q5",

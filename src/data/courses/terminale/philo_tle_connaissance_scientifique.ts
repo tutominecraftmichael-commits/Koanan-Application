@@ -45,15 +45,14 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
           "paragraphText": "• Connaissance vulgaire (sens commun) : ensemble d'opinions et de croyances reçues de l'expérience quotidienne.\nPlaton l'appelle la doxa (l'opinion). Elle est subjective, s'arrête aux apparences et généralise à partir d'un seul cas, sans preuve.",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p01_q1",
-            "type": "mcq",
-            "prompt": "Comment Platon appelle-t-il l'opinion ?",
+            "type": "fill_words",
+            "prompt": "Platon appelle l’opinion la ___.",
             "options": [
-              "Le logos",
-              "L'épistémè",
-              "La doxa",
-              "Le muthos"
+              "doxa",
+              "épistémè",
+              "dialectique"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La doxa s'oppose à la science (épistémè)."
           }
         },
@@ -66,12 +65,11 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
           "paragraphText": "Bachelard (La Formation de l'esprit scientifique) : « L'opinion pense mal ; elle ne pense pas ».\nL'opinion traduit des besoins en connaissances ; elle est le premier obstacle à surmonter pour faire de la science.",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p01_q2",
-            "type": "mcq",
-            "prompt": "Qui a écrit : « L'opinion pense mal ; elle ne pense pas » ?",
+            "type": "fill_words",
+            "prompt": "« L’opinion pense mal ; elle ne pense pas » est une formule de ___.",
             "options": [
               "Bachelard",
               "Lalande",
-              "Auguste Comte",
               "Descartes"
             ],
             "correctAnswerIndex": 0,
@@ -150,16 +148,14 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
           "paragraphText": "Au vrai ou faux : « La connaissance scientifique est vulgaire » est faux.\nElle est au contraire exacte, objective et fondée sur la vérification expérimentale ou la démarche hypothético-déductive.",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p01_q6",
-            "type": "mcq",
-            "prompt": "Laquelle de ces affirmations sur la connaissance scientifique est fausse ?",
+            "type": "true_false",
+            "prompt": "La connaissance scientifique est une connaissance vulgaire.",
             "options": [
-              "Elle est exacte et objective",
-              "Elle repose sur la vérification ou la démonstration",
-              "Elle rompt avec les préjugés",
-              "Elle est vulgaire"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La connaissance vulgaire, c'est celle du sens commun."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle est exacte et objective, repose sur la vérification ou la démonstration et rompt avec les préjugés de la connaissance vulgaire."
           }
         },
         {
@@ -198,25 +194,23 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p01_q1",
-          "type": "mcq",
-          "prompt": "Comment Platon appelle-t-il l'opinion ?",
+          "type": "fill_words",
+          "prompt": "Platon appelle l’opinion la ___.",
           "options": [
-            "Le logos",
-            "L'épistémè",
-            "La doxa",
-            "Le muthos"
+            "doxa",
+            "épistémè",
+            "dialectique"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La doxa s'oppose à la science (épistémè)."
         },
         {
           "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p01_q2",
-          "type": "mcq",
-          "prompt": "Qui a écrit : « L'opinion pense mal ; elle ne pense pas » ?",
+          "type": "fill_words",
+          "prompt": "« L’opinion pense mal ; elle ne pense pas » est une formule de ___.",
           "options": [
             "Bachelard",
             "Lalande",
-            "Auguste Comte",
             "Descartes"
           ],
           "correctAnswerIndex": 0,
@@ -263,16 +257,14 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p01_q6",
-          "type": "mcq",
-          "prompt": "Laquelle de ces affirmations sur la connaissance scientifique est fausse ?",
+          "type": "true_false",
+          "prompt": "La connaissance scientifique est une connaissance vulgaire.",
           "options": [
-            "Elle est exacte et objective",
-            "Elle repose sur la vérification ou la démonstration",
-            "Elle rompt avec les préjugés",
-            "Elle est vulgaire"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La connaissance vulgaire, c'est celle du sens commun."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle est exacte et objective, repose sur la vérification ou la démonstration et rompt avec les préjugés de la connaissance vulgaire."
         },
         {
           "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p01_relier",
@@ -327,13 +319,12 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
           "paragraphText": "La connaissance scientifique rejette les préjugés issus des coutumes, de l'éducation, de la tradition et de l'esprit théologique ou métaphysique.\nElle ne se contente pas d'observer sommairement : elle cherche les causes profondes.",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p02_q1",
-            "type": "mcq",
-            "prompt": "Avec quoi la connaissance scientifique rompt-elle ?",
+            "type": "fill_words",
+            "prompt": "La connaissance scientifique rompt avec les préjugés et les ___.",
             "options": [
-              "Avec les préjugés et les apparences",
-              "Avec la raison",
-              "Avec la vérification",
-              "Avec la démonstration"
+              "apparences",
+              "preuves",
+              "calculs"
             ],
             "correctAnswerIndex": 0,
             "explanation": "La science commence par dépasser l'opinion et l'apparence."
@@ -390,15 +381,14 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
           "paragraphText": "Pour Auguste Comte (Cours de philosophie positive), la connaissance scientifique n'est pas naturelle à l'homme : elle représente la maturité de l'esprit humain, après l'état théologique et l'état métaphysique.",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p02_q4",
-            "type": "mcq",
-            "prompt": "Pour Auguste Comte, que représente la connaissance scientifique ?",
+            "type": "fill_words",
+            "prompt": "Pour Auguste Comte, la connaissance scientifique représente la ___ de l’esprit humain.",
             "options": [
-              "L'enfance de l'esprit",
-              "Une connaissance naturelle à l'homme",
-              "La maturité de l'esprit humain",
-              "Une simple opinion"
+              "maturité",
+              "enfance",
+              "fatigue"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "C'est l'état positif de la loi des trois états."
           }
         },
@@ -432,16 +422,14 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
           "paragraphText": "L'anthropomorphisme consiste à prêter aux choses des intentions humaines (« la mer est en colère »).\nLes premières explications humaines en étaient remplies ; la science s'en débarrasse.",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p02_q6",
-            "type": "mcq",
-            "prompt": "Laquelle de ces explications est anthropomorphique ?",
+            "type": "true_false",
+            "prompt": "« La rivière a débordé parce qu’elle était fâchée » est une explication anthropomorphique.",
             "options": [
-              "La rivière a débordé parce qu'elle était fâchée",
-              "La rivière a débordé à cause de fortes pluies",
-              "La rivière a débordé car son lit était trop étroit",
-              "La rivière a débordé à cause d'un barrage ouvert"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Prêter de la colère à une rivière, c'est projeter la psychologie humaine sur la nature."
+            "explanation": "Vrai : elle prête à la rivière un sentiment humain au lieu de chercher une cause naturelle (fortes pluies, lit trop étroit…)."
           }
         },
         {
@@ -480,13 +468,12 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p02_q1",
-          "type": "mcq",
-          "prompt": "Avec quoi la connaissance scientifique rompt-elle ?",
+          "type": "fill_words",
+          "prompt": "La connaissance scientifique rompt avec les préjugés et les ___.",
           "options": [
-            "Avec les préjugés et les apparences",
-            "Avec la raison",
-            "Avec la vérification",
-            "Avec la démonstration"
+            "apparences",
+            "preuves",
+            "calculs"
           ],
           "correctAnswerIndex": 0,
           "explanation": "La science commence par dépasser l'opinion et l'apparence."
@@ -519,15 +506,14 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p02_q4",
-          "type": "mcq",
-          "prompt": "Pour Auguste Comte, que représente la connaissance scientifique ?",
+          "type": "fill_words",
+          "prompt": "Pour Auguste Comte, la connaissance scientifique représente la ___ de l’esprit humain.",
           "options": [
-            "L'enfance de l'esprit",
-            "Une connaissance naturelle à l'homme",
-            "La maturité de l'esprit humain",
-            "Une simple opinion"
+            "maturité",
+            "enfance",
+            "fatigue"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "C'est l'état positif de la loi des trois états."
         },
         {
@@ -545,16 +531,14 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p02_q6",
-          "type": "mcq",
-          "prompt": "Laquelle de ces explications est anthropomorphique ?",
+          "type": "true_false",
+          "prompt": "« La rivière a débordé parce qu’elle était fâchée » est une explication anthropomorphique.",
           "options": [
-            "La rivière a débordé parce qu'elle était fâchée",
-            "La rivière a débordé à cause de fortes pluies",
-            "La rivière a débordé car son lit était trop étroit",
-            "La rivière a débordé à cause d'un barrage ouvert"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Prêter de la colère à une rivière, c'est projeter la psychologie humaine sur la nature."
+          "explanation": "Vrai : elle prête à la rivière un sentiment humain au lieu de chercher une cause naturelle (fortes pluies, lit trop étroit…)."
         },
         {
           "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p02_relier",
@@ -631,15 +615,14 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
           "paragraphText": "Logique et mathématiques → formelles.\nPhysique et biologie → expérimentales.\nHistoire, sociologie, psychologie → humaines.",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p03_q2",
-            "type": "mcq",
-            "prompt": "Laquelle de ces disciplines est une science formelle ?",
+            "type": "fill_words",
+            "prompt": "La ___ est une science formelle.",
             "options": [
-              "La physique",
-              "La logique",
-              "La biologie",
-              "L'histoire"
+              "logique",
+              "physique",
+              "biologie"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La logique ne s'occupe que de la forme du raisonnement."
           }
         },
@@ -652,15 +635,14 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
           "paragraphText": "Née avec Aristote, la logique est la science des règles du raisonnement correct.\nArnauld et Nicole (Logique de Port-Royal) : « l'art de bien conduire sa raison dans la connaissance des choses ».\nSon modèle est le syllogisme : prémisse majeure, prémisse mineure, conclusion.",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p03_q3",
-            "type": "mcq",
-            "prompt": "Qui est considéré comme le fondateur de la logique ?",
+            "type": "fill_words",
+            "prompt": "Le fondateur de la logique est ___.",
             "options": [
-              "Galilée",
-              "Claude Bernard",
               "Aristote",
+              "Galilée",
               "Auguste Comte"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Aristote a formalisé le syllogisme."
           }
         },
@@ -694,16 +676,14 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
           "paragraphText": "• Axiome : proposition admise comme évidente, point de départ du raisonnement.\n• Postulat : proposition non démontrée qu'on demande d'admettre.\n• Axiomatique : construction entièrement formalisée à partir de ces principes.",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p03_q5",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qu'un postulat ?",
+            "type": "true_false",
+            "prompt": "Un postulat est une proposition démontrée par l’expérience.",
             "options": [
-              "Une proposition démontrée par l'expérience",
-              "Une conclusion de syllogisme",
-              "Une proposition non démontrée qu'on demande d'admettre",
-              "Une opinion personnelle"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le postulat d'Euclide sur les parallèles en est l'exemple célèbre."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : un postulat est une proposition non démontrée qu’on demande d’admettre."
           }
         },
         {
@@ -776,28 +756,26 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p03_q2",
-          "type": "mcq",
-          "prompt": "Laquelle de ces disciplines est une science formelle ?",
+          "type": "fill_words",
+          "prompt": "La ___ est une science formelle.",
           "options": [
-            "La physique",
-            "La logique",
-            "La biologie",
-            "L'histoire"
+            "logique",
+            "physique",
+            "biologie"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La logique ne s'occupe que de la forme du raisonnement."
         },
         {
           "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p03_q3",
-          "type": "mcq",
-          "prompt": "Qui est considéré comme le fondateur de la logique ?",
+          "type": "fill_words",
+          "prompt": "Le fondateur de la logique est ___.",
           "options": [
-            "Galilée",
-            "Claude Bernard",
             "Aristote",
+            "Galilée",
             "Auguste Comte"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Aristote a formalisé le syllogisme."
         },
         {
@@ -815,16 +793,14 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p03_q5",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qu'un postulat ?",
+          "type": "true_false",
+          "prompt": "Un postulat est une proposition démontrée par l’expérience.",
           "options": [
-            "Une proposition démontrée par l'expérience",
-            "Une conclusion de syllogisme",
-            "Une proposition non démontrée qu'on demande d'admettre",
-            "Une opinion personnelle"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le postulat d'Euclide sur les parallèles en est l'exemple célèbre."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : un postulat est une proposition non démontrée qu’on demande d’admettre."
         },
         {
           "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p03_q6",
@@ -893,13 +869,12 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
           "paragraphText": "• Empirisme : doctrine selon laquelle toute connaissance vient de l'expérience sensible.\nPour Locke (Essai sur l'entendement humain), l'esprit est au départ comme une « table rase » sur laquelle l'expérience inscrit ses idées : pas d'idées innées.",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p04_q1",
-            "type": "mcq",
-            "prompt": "Pour l'empirisme, d'où vient la connaissance ?",
+            "type": "fill_words",
+            "prompt": "Pour l’empirisme, la connaissance vient de l’expérience ___.",
             "options": [
-              "De l'expérience sensible",
-              "De la seule raison",
-              "Des idées innées",
-              "De la révélation"
+              "sensible",
+              "divine",
+              "innée"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Empirisme vient du grec empeiria : expérience."
@@ -977,15 +952,14 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
           "paragraphText": "1. Observation du fait : un fait nouveau contredit les explications admises (le fait-question).\n2. Hypothèse : une idée anticipée pour l'expliquer (« l'idée scientifique préconçue », Claude Bernard).\n3. Vérification (expérimentation) : l'hypothèse est confirmée ou infirmée.",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p04_q5",
-            "type": "mcq",
-            "prompt": "Dans quel ordre se déroule la démarche expérimentale ?",
+            "type": "fill_words",
+            "prompt": "La démarche expérimentale va de l’observation à l’hypothèse, puis à la ___.",
             "options": [
-              "Hypothèse, observation, vérification",
-              "Vérification, hypothèse, observation",
-              "Observation, vérification, hypothèse",
-              "Observation, hypothèse, vérification"
+              "vérification",
+              "croyance",
+              "prière"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "On observe, on suppose, puis on vérifie."
           }
         },
@@ -998,16 +972,14 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
           "paragraphText": "Claude Bernard : « ou bien l'hypothèse de l'expérimentateur sera infirmée, ou bien elle sera confirmée par l'expérimentation ».\nConfirmée, elle devient loi scientifique ; infirmée, elle est rejetée et remplacée par une autre.",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p04_q6",
-            "type": "mcq",
-            "prompt": "Que devient une hypothèse infirmée par l'expérience ?",
+            "type": "true_false",
+            "prompt": "Une hypothèse infirmée par l’expérience est rejetée et remplacée par une autre.",
             "options": [
-              "Elle devient une loi",
-              "Elle est gardée malgré tout",
-              "Elle est rejetée et remplacée par une autre",
-              "Elle devient un axiome"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "C'est la vérification qui donne sa valeur à l'hypothèse."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l’expérience est juge ; seule l’hypothèse vérifiée peut devenir une loi."
           }
         },
         {
@@ -1046,13 +1018,12 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p04_q1",
-          "type": "mcq",
-          "prompt": "Pour l'empirisme, d'où vient la connaissance ?",
+          "type": "fill_words",
+          "prompt": "Pour l’empirisme, la connaissance vient de l’expérience ___.",
           "options": [
-            "De l'expérience sensible",
-            "De la seule raison",
-            "Des idées innées",
-            "De la révélation"
+            "sensible",
+            "divine",
+            "innée"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Empirisme vient du grec empeiria : expérience."
@@ -1098,29 +1069,26 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p04_q5",
-          "type": "mcq",
-          "prompt": "Dans quel ordre se déroule la démarche expérimentale ?",
+          "type": "fill_words",
+          "prompt": "La démarche expérimentale va de l’observation à l’hypothèse, puis à la ___.",
           "options": [
-            "Hypothèse, observation, vérification",
-            "Vérification, hypothèse, observation",
-            "Observation, vérification, hypothèse",
-            "Observation, hypothèse, vérification"
+            "vérification",
+            "croyance",
+            "prière"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "On observe, on suppose, puis on vérifie."
         },
         {
           "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p04_q6",
-          "type": "mcq",
-          "prompt": "Que devient une hypothèse infirmée par l'expérience ?",
+          "type": "true_false",
+          "prompt": "Une hypothèse infirmée par l’expérience est rejetée et remplacée par une autre.",
           "options": [
-            "Elle devient une loi",
-            "Elle est gardée malgré tout",
-            "Elle est rejetée et remplacée par une autre",
-            "Elle devient un axiome"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "C'est la vérification qui donne sa valeur à l'hypothèse."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l’expérience est juge ; seule l’hypothèse vérifiée peut devenir une loi."
         },
         {
           "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p04_relier",
@@ -1175,15 +1143,14 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
           "paragraphText": "• Sciences humaines : sciences qui étudient l'homme et ses comportements individuels et collectifs : histoire, psychologie, sociologie, anthropologie, ethnologie.\nPour Piaget (Épistémologie des sciences de l'homme), elles se sont dissociées de la philosophie pour devenir des sciences.",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p05_q1",
-            "type": "mcq",
-            "prompt": "Laquelle de ces disciplines est une science humaine ?",
+            "type": "fill_words",
+            "prompt": "La ___ est une science humaine.",
             "options": [
-              "La chimie",
-              "La logique",
-              "La psychologie",
-              "La géométrie"
+              "psychologie",
+              "chimie",
+              "géométrie"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La psychologie étudie le comportement et la vie mentale de l'homme."
           }
         },
@@ -1196,13 +1163,12 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
           "paragraphText": "Logique et mathématiques servent à bien raisonner, mais ne disent rien directement du réel.\nAristote appelait sa logique organon : un outil. Pour Bacon, les mathématiques ne doivent être que les « servantes de la physique ».",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p05_q2",
-            "type": "mcq",
-            "prompt": "Que signifie le mot organon qu'Aristote donne à sa logique ?",
+            "type": "fill_words",
+            "prompt": "Aristote appelle sa logique organon, c’est-à-dire un ___.",
             "options": [
-              "Un outil, un instrument",
-              "Une science du vivant",
-              "Une vérité absolue",
-              "Une croyance"
+              "outil",
+              "dogme",
+              "poème"
             ],
             "correctAnswerIndex": 0,
             "explanation": "La logique est un instrument au service de la connaissance."
@@ -1259,16 +1225,14 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
           "paragraphText": "Dans les sciences humaines, l'événement est irréversible : on ne peut pas l'observer à nouveau ni le reproduire.\nLe chercheur peut être influencé par son époque, sa culture, ses choix politiques ou religieux : son objectivité est fragile.",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p05_q5",
-            "type": "mcq",
-            "prompt": "Pourquoi l'objectivité est-elle difficile dans les sciences humaines ?",
+            "type": "true_false",
+            "prompt": "Dans les sciences humaines, l’objectivité est facile, car on peut tout refaire en laboratoire.",
             "options": [
-              "Les hommes n'ont aucun comportement",
-              "Le chercheur est lui-même un homme influencé par son époque",
-              "Les faits humains se répètent à l'identique",
-              "On peut tout refaire en laboratoire"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L'homme étudie l'homme : il est juge et partie."
+            "explanation": "Faux : elle est difficile, car le chercheur est lui-même un homme influencé par son époque, et les faits humains ne se répètent pas à l’identique."
           }
         },
         {
@@ -1328,26 +1292,24 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p05_q1",
-          "type": "mcq",
-          "prompt": "Laquelle de ces disciplines est une science humaine ?",
+          "type": "fill_words",
+          "prompt": "La ___ est une science humaine.",
           "options": [
-            "La chimie",
-            "La logique",
-            "La psychologie",
-            "La géométrie"
+            "psychologie",
+            "chimie",
+            "géométrie"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La psychologie étudie le comportement et la vie mentale de l'homme."
         },
         {
           "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p05_q2",
-          "type": "mcq",
-          "prompt": "Que signifie le mot organon qu'Aristote donne à sa logique ?",
+          "type": "fill_words",
+          "prompt": "Aristote appelle sa logique organon, c’est-à-dire un ___.",
           "options": [
-            "Un outil, un instrument",
-            "Une science du vivant",
-            "Une vérité absolue",
-            "Une croyance"
+            "outil",
+            "dogme",
+            "poème"
           ],
           "correctAnswerIndex": 0,
           "explanation": "La logique est un instrument au service de la connaissance."
@@ -1380,16 +1342,14 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p05_q5",
-          "type": "mcq",
-          "prompt": "Pourquoi l'objectivité est-elle difficile dans les sciences humaines ?",
+          "type": "true_false",
+          "prompt": "Dans les sciences humaines, l’objectivité est facile, car on peut tout refaire en laboratoire.",
           "options": [
-            "Les hommes n'ont aucun comportement",
-            "Le chercheur est lui-même un homme influencé par son époque",
-            "Les faits humains se répètent à l'identique",
-            "On peut tout refaire en laboratoire"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L'homme étudie l'homme : il est juge et partie."
+          "explanation": "Faux : elle est difficile, car le chercheur est lui-même un homme influencé par son époque, et les faits humains ne se répètent pas à l’identique."
         },
         {
           "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p05_q6",
@@ -1457,13 +1417,12 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
           "paragraphText": "• Finalisme : doctrine selon laquelle tout dans la nature a une fin, un but.\nAristote (Parties des animaux) : ce n'est pas le hasard mais la finalité qui règne dans les œuvres de la nature. Exemple : les yeux sont faits pour voir.",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p06_q1",
-            "type": "mcq",
-            "prompt": "Quelle phrase exprime le finalisme ?",
+            "type": "fill_words",
+            "prompt": "La phrase « Les yeux sont faits pour voir » exprime le ___.",
             "options": [
-              "Les yeux sont faits pour voir",
-              "Le corps est une machine",
-              "La vie est une force immatérielle",
-              "Tout s'explique par le hasard"
+              "finalisme",
+              "mécanisme",
+              "hasard"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le finalisme explique les organes par leur fonction, leur but."
@@ -1478,16 +1437,14 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
           "paragraphText": "• Mécanisme : doctrine selon laquelle le vivant s'explique comme les autres phénomènes naturels, par les lois du mouvement et les lois physico-chimiques.\nDescartes compare le corps à une machine : c'est la théorie des animaux-machines.",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p06_q2",
-            "type": "mcq",
-            "prompt": "Pour le mécanisme, comment s'explique le vivant ?",
+            "type": "true_false",
+            "prompt": "Pour le mécanisme, le vivant s’explique par les lois physiques et chimiques, comme une machine.",
             "options": [
-              "Par une force vitale immatérielle",
-              "Par une âme qui le guide",
-              "Par les lois physiques et chimiques, comme une machine",
-              "Par le hasard pur"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le mécanisme réduit le vivant au fonctionnement d'une machine."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : Descartes compare ainsi le corps à une « statue ou machine de terre »."
           }
         },
         {
@@ -1520,15 +1477,14 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
           "paragraphText": "Kant (Critique de la faculté de juger) : « un être organisé n'est pas une simple machine ».\nCanguilhem (La connaissance de la vie) : l'organisme présente une autoconstitution, une autorégulation et une autoréparation, impossibles pour une machine qui dépend de l'homme.",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p06_q4",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qui distingue un organisme d'une machine selon Canguilhem ?",
+            "type": "fill_words",
+            "prompt": "Selon Canguilhem, un organisme, à la différence d’une machine, se construit, se règle et se ___ lui-même.",
             "options": [
-              "Il a besoin d'un réparateur",
-              "Il ne consomme pas d'énergie",
-              "Il se construit, se règle et se répare lui-même",
-              "Il ne se reproduit pas"
+              "répare",
+              "vend",
+              "éteint"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La machine dépend de son constructeur ; le vivant s'auto-organise."
           }
         },
@@ -1610,29 +1566,26 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p06_q1",
-          "type": "mcq",
-          "prompt": "Quelle phrase exprime le finalisme ?",
+          "type": "fill_words",
+          "prompt": "La phrase « Les yeux sont faits pour voir » exprime le ___.",
           "options": [
-            "Les yeux sont faits pour voir",
-            "Le corps est une machine",
-            "La vie est une force immatérielle",
-            "Tout s'explique par le hasard"
+            "finalisme",
+            "mécanisme",
+            "hasard"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le finalisme explique les organes par leur fonction, leur but."
         },
         {
           "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p06_q2",
-          "type": "mcq",
-          "prompt": "Pour le mécanisme, comment s'explique le vivant ?",
+          "type": "true_false",
+          "prompt": "Pour le mécanisme, le vivant s’explique par les lois physiques et chimiques, comme une machine.",
           "options": [
-            "Par une force vitale immatérielle",
-            "Par une âme qui le guide",
-            "Par les lois physiques et chimiques, comme une machine",
-            "Par le hasard pur"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le mécanisme réduit le vivant au fonctionnement d'une machine."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : Descartes compare ainsi le corps à une « statue ou machine de terre »."
         },
         {
           "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p06_q3",
@@ -1649,15 +1602,14 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p06_q4",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qui distingue un organisme d'une machine selon Canguilhem ?",
+          "type": "fill_words",
+          "prompt": "Selon Canguilhem, un organisme, à la différence d’une machine, se construit, se règle et se ___ lui-même.",
           "options": [
-            "Il a besoin d'un réparateur",
-            "Il ne consomme pas d'énergie",
-            "Il se construit, se règle et se répare lui-même",
-            "Il ne se reproduit pas"
+            "répare",
+            "vend",
+            "éteint"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La machine dépend de son constructeur ; le vivant s'auto-organise."
         },
         {
@@ -1739,13 +1691,12 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
           "paragraphText": "Claude Bernard : les théories scientifiques « ne sont que des vérités partielles et provisoires ».\nMax Planck (Initiation à la physique) : rien ne garantit qu'une loi physique, valable jusqu'ici, le restera toujours.",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p07_q1",
-            "type": "mcq",
-            "prompt": "Selon Claude Bernard, que sont les théories scientifiques ?",
+            "type": "fill_words",
+            "prompt": "Selon Claude Bernard, les théories scientifiques sont des vérités partielles et ___.",
             "options": [
-              "Des vérités partielles et provisoires",
-              "Des vérités éternelles",
-              "De simples opinions",
-              "Des dogmes religieux"
+              "provisoires",
+              "éternelles",
+              "sacrées"
             ],
             "correctAnswerIndex": 0,
             "explanation": "La science progresse en corrigeant ses théories."
@@ -1760,15 +1711,14 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
           "paragraphText": "Popper (La Logique de la découverte scientifique, 1934) : « un système faisant partie de la science empirique doit pouvoir être réfuté par l'expérience ».\n• Falsifiable (réfutable) : qu'on peut mettre à l'épreuve et qui pourrait se révéler faux.",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p07_q2",
-            "type": "mcq",
-            "prompt": "Pour Popper, qu'est-ce qui caractérise une théorie scientifique ?",
+            "type": "fill_words",
+            "prompt": "Pour Popper, une théorie scientifique peut être ___ par l’expérience.",
             "options": [
-              "Elle ne peut jamais être contestée",
-              "Elle peut être réfutée par l'expérience",
-              "Elle est acceptée par la majorité",
-              "Elle est démontrée une fois pour toutes"
+              "réfutée",
+              "ignorée",
+              "imposée"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Une théorie qui ne peut être réfutée par aucun fait n'est pas scientifique."
           }
         },
@@ -1781,16 +1731,14 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
           "paragraphText": "Pour Popper, une théorie qui résiste aux tests est « corroborée » : elle a fait ses preuves pour un temps, mais un test négatif pourra toujours l'éliminer plus tard.",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p07_q3",
-            "type": "mcq",
-            "prompt": "Que signifie qu'une théorie est « corroborée » selon Popper ?",
+            "type": "true_false",
+            "prompt": "Pour Popper, une théorie « corroborée » est vraie pour toujours.",
             "options": [
-              "Elle est vraie pour toujours",
-              "Elle a été réfutée",
-              "Elle a résisté aux tests pour l'instant",
-              "Elle n'a jamais été testée"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La corroboration est toujours provisoire."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle a seulement résisté aux tests pour l’instant ; elle reste réfutable."
           }
         },
         {
@@ -1892,42 +1840,38 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p07_q1",
-          "type": "mcq",
-          "prompt": "Selon Claude Bernard, que sont les théories scientifiques ?",
+          "type": "fill_words",
+          "prompt": "Selon Claude Bernard, les théories scientifiques sont des vérités partielles et ___.",
           "options": [
-            "Des vérités partielles et provisoires",
-            "Des vérités éternelles",
-            "De simples opinions",
-            "Des dogmes religieux"
+            "provisoires",
+            "éternelles",
+            "sacrées"
           ],
           "correctAnswerIndex": 0,
           "explanation": "La science progresse en corrigeant ses théories."
         },
         {
           "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p07_q2",
-          "type": "mcq",
-          "prompt": "Pour Popper, qu'est-ce qui caractérise une théorie scientifique ?",
+          "type": "fill_words",
+          "prompt": "Pour Popper, une théorie scientifique peut être ___ par l’expérience.",
           "options": [
-            "Elle ne peut jamais être contestée",
-            "Elle peut être réfutée par l'expérience",
-            "Elle est acceptée par la majorité",
-            "Elle est démontrée une fois pour toutes"
+            "réfutée",
+            "ignorée",
+            "imposée"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Une théorie qui ne peut être réfutée par aucun fait n'est pas scientifique."
         },
         {
           "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p07_q3",
-          "type": "mcq",
-          "prompt": "Que signifie qu'une théorie est « corroborée » selon Popper ?",
+          "type": "true_false",
+          "prompt": "Pour Popper, une théorie « corroborée » est vraie pour toujours.",
           "options": [
-            "Elle est vraie pour toujours",
-            "Elle a été réfutée",
-            "Elle a résisté aux tests pour l'instant",
-            "Elle n'a jamais été testée"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La corroboration est toujours provisoire."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle a seulement résisté aux tests pour l’instant ; elle reste réfutable."
         },
         {
           "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p07_q4",
@@ -2042,15 +1986,14 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
           "paragraphText": "On attribue parfois à Hume la phrase : « D'où viennent nos connaissances ? Je réponds en un mot : de l'expérience ».\nElle est de Locke (Essai sur l'entendement humain, livre II, chapitre 1). Hume est bien empiriste, mais la formule est de Locke.",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p08_q2",
-            "type": "mcq",
-            "prompt": "Qui écrit : « Je réponds en un mot : de l'expérience » ?",
+            "type": "fill_words",
+            "prompt": "« Je réponds en un mot : de l’expérience » est une phrase de ___.",
             "options": [
-              "Hume",
               "Locke",
               "Descartes",
               "Kant"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La phrase est de Locke : Essai sur l'entendement humain, livre II, chapitre 1, paragraphe 2."
           }
         },
@@ -2084,12 +2027,11 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
           "paragraphText": "Axe 3 : la connaissance naît de la collaboration des sens et de la raison.\nKant : « Sans la sensibilité nul objet ne serait donné, et sans l'entendement nul ne serait pensé ».\nClaude Bernard : le savant complet unit théorie et expérience.",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p08_q4",
-            "type": "mcq",
-            "prompt": "Quel auteur montre que la connaissance unit sensibilité et entendement ?",
+            "type": "fill_words",
+            "prompt": "___ montre que la connaissance unit sensibilité et entendement.",
             "options": [
               "Kant",
               "Locke",
-              "Platon",
               "Pyrrhon"
             ],
             "correctAnswerIndex": 0,
@@ -2126,16 +2068,14 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
           "paragraphText": "On présente parfois cette formule comme tirée de La République de Platon.\nC'est en réalité, selon la tradition, l'inscription placée à l'entrée de l'Académie de Platon ; elle ne figure pas dans La République.",
           "exercise": {
             "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p08_q6",
-            "type": "mcq",
-            "prompt": "Où, selon la tradition, était inscrite la formule « Nul n'entre ici s'il n'est géomètre » ?",
+            "type": "true_false",
+            "prompt": "Selon la tradition, la formule « Nul n’entre ici s’il n’est géomètre » était inscrite à l’entrée de l’Académie de Platon.",
             "options": [
-              "Dans La République de Platon",
-              "Dans les Pensées de Pascal",
-              "À l'entrée de l'Académie de Platon",
-              "Dans le Discours de la méthode"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Elle montre l'importance des mathématiques dans la formation du philosophe selon Platon."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : pour Platon, les mathématiques préparent l’esprit à la philosophie."
           }
         },
         {
@@ -2187,15 +2127,14 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p08_q2",
-          "type": "mcq",
-          "prompt": "Qui écrit : « Je réponds en un mot : de l'expérience » ?",
+          "type": "fill_words",
+          "prompt": "« Je réponds en un mot : de l’expérience » est une phrase de ___.",
           "options": [
-            "Hume",
             "Locke",
             "Descartes",
             "Kant"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La phrase est de Locke : Essai sur l'entendement humain, livre II, chapitre 1, paragraphe 2."
         },
         {
@@ -2213,12 +2152,11 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p08_q4",
-          "type": "mcq",
-          "prompt": "Quel auteur montre que la connaissance unit sensibilité et entendement ?",
+          "type": "fill_words",
+          "prompt": "___ montre que la connaissance unit sensibilité et entendement.",
           "options": [
             "Kant",
             "Locke",
-            "Platon",
             "Pyrrhon"
           ],
           "correctAnswerIndex": 0,
@@ -2239,16 +2177,14 @@ export const PHILO_TLE_L10_CONNAISSANCE_SCIENTIFIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p08_q6",
-          "type": "mcq",
-          "prompt": "Où, selon la tradition, était inscrite la formule « Nul n'entre ici s'il n'est géomètre » ?",
+          "type": "true_false",
+          "prompt": "Selon la tradition, la formule « Nul n’entre ici s’il n’est géomètre » était inscrite à l’entrée de l’Académie de Platon.",
           "options": [
-            "Dans La République de Platon",
-            "Dans les Pensées de Pascal",
-            "À l'entrée de l'Académie de Platon",
-            "Dans le Discours de la méthode"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Elle montre l'importance des mathématiques dans la formation du philosophe selon Platon."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : pour Platon, les mathématiques préparent l’esprit à la philosophie."
         },
         {
           "id": "terminale_philo_conditions_connaissance_l02_connaissance_scientifique_p08_relier",

@@ -45,15 +45,14 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
           "paragraphText": "• Introduction du commentaire de texte philosophique : partie du devoir où l’on présente le texte.\nElle s’élabore à partir de certains éléments de la problématique du texte.",
           "exercise": {
             "id": "premiere_philo_methodologie_l02_introduction_commentaire_p01_q1",
-            "type": "mcq",
-            "prompt": "L’introduction du commentaire de texte philosophique est :",
+            "type": "fill_words",
+            "prompt": "L’introduction du commentaire de texte philosophique est la partie du devoir où l’on ___ le texte.",
             "options": [
-              "La dernière partie du devoir",
-              "La partie du devoir où l’on présente le texte",
-              "La critique externe du texte",
-              "La prise de position personnelle"
+              "présente",
+              "juge",
+              "recopie"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "C’est la définition donnée dans la leçon."
           }
         },
@@ -66,16 +65,14 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
           "paragraphText": "L’introduction s’élabore à partir de certains éléments de la problématique du texte.\nElle suppose donc que la problématique a été dégagée au préalable, lors de la lecture du texte.",
           "exercise": {
             "id": "premiere_philo_methodologie_l02_introduction_commentaire_p01_q2",
-            "type": "mcq",
-            "prompt": "L’introduction s’élabore à partir :",
+            "type": "true_false",
+            "prompt": "L’introduction du commentaire s’élabore à partir de certains éléments de la problématique du texte.",
             "options": [
-              "De l’opinion personnelle du candidat",
-              "Du bilan de la discussion",
-              "De certains éléments de la problématique du texte",
-              "Des seuls connecteurs logiques"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La leçon rattache l’introduction à certains éléments de la problématique."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : on y retient le thème, le problème, la thèse et éventuellement la structure du texte."
           }
         },
         {
@@ -87,15 +84,14 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
           "paragraphText": "L’introduction est la première partie du devoir.\nElle annonce le thème du texte, pose le problème et expose la thèse de l’auteur.",
           "exercise": {
             "id": "premiere_philo_methodologie_l02_introduction_commentaire_p01_q3",
-            "type": "mcq",
-            "prompt": "Par définition, l’introduction du commentaire est la première partie du devoir qui :",
+            "type": "fill_words",
+            "prompt": "L’introduction du commentaire annonce le thème, pose le problème et expose la ___ de l’auteur.",
             "options": [
-              "Prend une position personnelle",
-              "Donne la solution du problème",
-              "Évalue l’intérêt du texte",
-              "Annonce le thème, pose le problème et expose la thèse de l’auteur"
+              "thèse",
+              "biographie",
+              "critique"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Thème, problème et thèse : ce sont les trois tâches de l’introduction."
           }
         },
@@ -177,41 +173,37 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_philo_methodologie_l02_introduction_commentaire_p01_q1",
-          "type": "mcq",
-          "prompt": "L’introduction du commentaire de texte philosophique est :",
+          "type": "fill_words",
+          "prompt": "L’introduction du commentaire de texte philosophique est la partie du devoir où l’on ___ le texte.",
           "options": [
-            "La dernière partie du devoir",
-            "La partie du devoir où l’on présente le texte",
-            "La critique externe du texte",
-            "La prise de position personnelle"
+            "présente",
+            "juge",
+            "recopie"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "C’est la définition donnée dans la leçon."
         },
         {
           "id": "premiere_philo_methodologie_l02_introduction_commentaire_p01_q2",
-          "type": "mcq",
-          "prompt": "L’introduction s’élabore à partir :",
+          "type": "true_false",
+          "prompt": "L’introduction du commentaire s’élabore à partir de certains éléments de la problématique du texte.",
           "options": [
-            "De l’opinion personnelle du candidat",
-            "Du bilan de la discussion",
-            "De certains éléments de la problématique du texte",
-            "Des seuls connecteurs logiques"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La leçon rattache l’introduction à certains éléments de la problématique."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : on y retient le thème, le problème, la thèse et éventuellement la structure du texte."
         },
         {
           "id": "premiere_philo_methodologie_l02_introduction_commentaire_p01_q3",
-          "type": "mcq",
-          "prompt": "Par définition, l’introduction du commentaire est la première partie du devoir qui :",
+          "type": "fill_words",
+          "prompt": "L’introduction du commentaire annonce le thème, pose le problème et expose la ___ de l’auteur.",
           "options": [
-            "Prend une position personnelle",
-            "Donne la solution du problème",
-            "Évalue l’intérêt du texte",
-            "Annonce le thème, pose le problème et expose la thèse de l’auteur"
+            "thèse",
+            "biographie",
+            "critique"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Thème, problème et thèse : ce sont les trois tâches de l’introduction."
         },
         {
@@ -317,15 +309,14 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
           "paragraphText": "La leçon écrit la structure logique avec la mention « éventuellement ».\nElle peut donc figurer dans l’introduction sans y être toujours indispensable, à la différence du thème, du problème et de la thèse.",
           "exercise": {
             "id": "premiere_philo_methodologie_l02_introduction_commentaire_p02_q2",
-            "type": "mcq",
-            "prompt": "Dans l’introduction, la structure logique intervient :",
+            "type": "fill_words",
+            "prompt": "Dans l’introduction, la structure logique du texte intervient ___.",
             "options": [
-              "Toujours, comme le thème",
-              "Éventuellement",
-              "Jamais",
-              "À la place de la thèse"
+              "éventuellement",
+              "toujours",
+              "jamais"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Le mot « éventuellement » est dans l’énumération de la leçon."
           }
         },
@@ -359,16 +350,14 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
           "paragraphText": "Piège : croire que tous les items de la problématique entrent dans l’introduction.\nL’intention, l’enjeu et l’antithèse appartiennent à la problématique, mais la leçon ne les énumère pas parmi les éléments constitutifs de l’introduction.",
           "exercise": {
             "id": "premiere_philo_methodologie_l02_introduction_commentaire_p02_q4",
-            "type": "mcq",
-            "prompt": "Quel item n’est pas énuméré parmi les éléments constitutifs de l’introduction ?",
+            "type": "true_false",
+            "prompt": "L’antithèse fait partie des éléments constitutifs de l’introduction du commentaire.",
             "options": [
-              "Le thème",
-              "Le problème",
-              "La thèse",
-              "L’antithèse"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "L’antithèse n’est pas dans l’énumération ; pas plus que l’intention et l’enjeu."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : les éléments de l’introduction sont le thème, le problème, la thèse et éventuellement la structure logique."
           }
         },
         {
@@ -380,13 +369,12 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
           "paragraphText": "Exemple : un texte d’Epictète extrait de Maximes et Pensées.\n• Thème : la tenue du philosophe et de son disciple\n• Problème : le philosophe et son disciple doivent-ils négliger leur tenue ?\n• Thèse : ils doivent prendre soin de leur corps et de leur âme\n• Structure : deux mouvements",
           "exercise": {
             "id": "premiere_philo_methodologie_l02_introduction_commentaire_p02_q5",
-            "type": "mcq",
-            "prompt": "Un texte d’Epictète (Maximes et Pensées) se demande si le philosophe et son disciple doivent négliger leur tenue. Le thème à annoncer dans l’introduction est :",
+            "type": "fill_words",
+            "prompt": "Un texte d’Epictète se demande si le philosophe et son disciple doivent négliger leur tenue. Son thème est la ___ du philosophe et de son disciple.",
             "options": [
-              "La tenue du philosophe et de son disciple",
-              "La valeur de la philosophie",
-              "La beauté du corps",
-              "La philosophie comme débat"
+              "tenue",
+              "richesse",
+              "sagesse"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le texte d’Epictète parle de la tenue du philosophe et de son disciple : c’est son thème."
@@ -441,15 +429,14 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_methodologie_l02_introduction_commentaire_p02_q2",
-          "type": "mcq",
-          "prompt": "Dans l’introduction, la structure logique intervient :",
+          "type": "fill_words",
+          "prompt": "Dans l’introduction, la structure logique du texte intervient ___.",
           "options": [
-            "Toujours, comme le thème",
-            "Éventuellement",
-            "Jamais",
-            "À la place de la thèse"
+            "éventuellement",
+            "toujours",
+            "jamais"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Le mot « éventuellement » est dans l’énumération de la leçon."
         },
         {
@@ -467,26 +454,23 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_methodologie_l02_introduction_commentaire_p02_q4",
-          "type": "mcq",
-          "prompt": "Quel item n’est pas énuméré parmi les éléments constitutifs de l’introduction ?",
+          "type": "true_false",
+          "prompt": "L’antithèse fait partie des éléments constitutifs de l’introduction du commentaire.",
           "options": [
-            "Le thème",
-            "Le problème",
-            "La thèse",
-            "L’antithèse"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "L’antithèse n’est pas dans l’énumération ; pas plus que l’intention et l’enjeu."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : les éléments de l’introduction sont le thème, le problème, la thèse et éventuellement la structure logique."
         },
         {
           "id": "premiere_philo_methodologie_l02_introduction_commentaire_p02_q5",
-          "type": "mcq",
-          "prompt": "Un texte d’Epictète (Maximes et Pensées) se demande si le philosophe et son disciple doivent négliger leur tenue. Le thème à annoncer dans l’introduction est :",
+          "type": "fill_words",
+          "prompt": "Un texte d’Epictète se demande si le philosophe et son disciple doivent négliger leur tenue. Son thème est la ___ du philosophe et de son disciple.",
           "options": [
-            "La tenue du philosophe et de son disciple",
-            "La valeur de la philosophie",
-            "La beauté du corps",
-            "La philosophie comme débat"
+            "tenue",
+            "richesse",
+            "sagesse"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le texte d’Epictète parle de la tenue du philosophe et de son disciple : c’est son thème."
@@ -545,13 +529,12 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
           "paragraphText": "• Construction de l’introduction : agencer de manière cohérente les éléments constitutifs.\nCes éléments sont le thème, le problème, la thèse et éventuellement la structure logique du texte.",
           "exercise": {
             "id": "premiere_philo_methodologie_l02_introduction_commentaire_p03_q1",
-            "type": "mcq",
-            "prompt": "Construire l’introduction consiste à :",
+            "type": "fill_words",
+            "prompt": "Construire l’introduction, c’est agencer de manière ___ ses éléments constitutifs.",
             "options": [
-              "Agencer de manière cohérente ses éléments constitutifs",
-              "Réciter la problématique entière",
-              "Donner son opinion personnelle",
-              "Résumer le développement"
+              "cohérente",
+              "aléatoire",
+              "rapide"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Agencer de manière cohérente : c’est la définition de la construction dans la leçon."
@@ -566,16 +549,14 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
           "paragraphText": "La leçon précise que l’ordre thème, problème, thèse et structure logique n’est pas rigide.\nL’agencement doit rester cohérent, mais il n’est pas imposé de façon stricte.",
           "exercise": {
             "id": "premiere_philo_methodologie_l02_introduction_commentaire_p03_q2",
-            "type": "mcq",
-            "prompt": "Selon la leçon, l’ordre des éléments dans l’introduction est :",
+            "type": "true_false",
+            "prompt": "L’ordre des éléments dans l’introduction n’est pas rigide.",
             "options": [
-              "Absolument rigide",
-              "Non rigide",
-              "Interdit à modifier sous peine de hors-sujet",
-              "Sans importance, même sans cohérence"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "« Cet ordre n’est pas rigide », dit la leçon, à condition de rester cohérent."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l’ordre peut varier, à condition que les éléments soient agencés de manière cohérente."
           }
         },
         {
@@ -587,15 +568,14 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
           "paragraphText": "Méthode : il est possible de faire précéder les éléments constitutifs par une généralité.\nLa généralité ouvre l’introduction, avant l’annonce du thème et la suite des éléments.",
           "exercise": {
             "id": "premiere_philo_methodologie_l02_introduction_commentaire_p03_q3",
-            "type": "mcq",
-            "prompt": "Les éléments de l’introduction peuvent être précédés par :",
+            "type": "fill_words",
+            "prompt": "Les éléments de l’introduction peuvent être précédés par une ___.",
             "options": [
-              "Le bilan de la discussion",
-              "Une prise de position personnelle",
-              "Une généralité",
-              "La critique externe"
+              "généralité",
+              "conclusion",
+              "prise de position"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La généralité est la seule ouverture mentionnée dans la leçon."
           }
         },
@@ -677,41 +657,37 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_philo_methodologie_l02_introduction_commentaire_p03_q1",
-          "type": "mcq",
-          "prompt": "Construire l’introduction consiste à :",
+          "type": "fill_words",
+          "prompt": "Construire l’introduction, c’est agencer de manière ___ ses éléments constitutifs.",
           "options": [
-            "Agencer de manière cohérente ses éléments constitutifs",
-            "Réciter la problématique entière",
-            "Donner son opinion personnelle",
-            "Résumer le développement"
+            "cohérente",
+            "aléatoire",
+            "rapide"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Agencer de manière cohérente : c’est la définition de la construction dans la leçon."
         },
         {
           "id": "premiere_philo_methodologie_l02_introduction_commentaire_p03_q2",
-          "type": "mcq",
-          "prompt": "Selon la leçon, l’ordre des éléments dans l’introduction est :",
+          "type": "true_false",
+          "prompt": "L’ordre des éléments dans l’introduction n’est pas rigide.",
           "options": [
-            "Absolument rigide",
-            "Non rigide",
-            "Interdit à modifier sous peine de hors-sujet",
-            "Sans importance, même sans cohérence"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "« Cet ordre n’est pas rigide », dit la leçon, à condition de rester cohérent."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l’ordre peut varier, à condition que les éléments soient agencés de manière cohérente."
         },
         {
           "id": "premiere_philo_methodologie_l02_introduction_commentaire_p03_q3",
-          "type": "mcq",
-          "prompt": "Les éléments de l’introduction peuvent être précédés par :",
+          "type": "fill_words",
+          "prompt": "Les éléments de l’introduction peuvent être précédés par une ___.",
           "options": [
-            "Le bilan de la discussion",
-            "Une prise de position personnelle",
-            "Une généralité",
-            "La critique externe"
+            "généralité",
+            "conclusion",
+            "prise de position"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La généralité est la seule ouverture mentionnée dans la leçon."
         },
         {
@@ -795,15 +771,14 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
           "paragraphText": "L’introduction commence par présenter le texte : il est d’Epictète et extrait de son œuvre Maximes et Pensées.\nCette présentation introduit immédiatement l’annonce du thème.",
           "exercise": {
             "id": "premiere_philo_methodologie_l02_introduction_commentaire_p04_q1",
-            "type": "mcq",
-            "prompt": "Le texte d’Epictète sur la tenue du philosophe et de son disciple est extrait de l’œuvre intitulée :",
+            "type": "fill_words",
+            "prompt": "Le texte d’Epictète sur la tenue du philosophe et de son disciple est extrait de Maximes et ___.",
             "options": [
               "Pensées",
-              "Maximes et Pensées",
-              "Sur la philosophie africaine",
-              "Éléments de philosophie"
+              "Discours",
+              "Lettres"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Le texte est extrait de Maximes et Pensées, édité par A. Silvaire en 1962."
           }
         },
@@ -837,15 +812,14 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
           "paragraphText": "L’introduction expose ensuite la réponse de l’auteur au problème.\nEpictète répond que le philosophe et son disciple doivent prendre soin de leur corps et de leur âme.",
           "exercise": {
             "id": "premiere_philo_methodologie_l02_introduction_commentaire_p04_q3",
-            "type": "mcq",
-            "prompt": "À la question « le philosophe et son disciple doivent-ils négliger leur tenue ? », Epictète répond qu’ils doivent :",
+            "type": "fill_words",
+            "prompt": "Pour Epictète, le philosophe et son disciple doivent prendre soin de leur corps et de leur ___.",
             "options": [
-              "Négliger leur tenue",
-              "Se consacrer uniquement à la beauté du corps",
-              "Abandonner la philosophie",
-              "Prendre soin de leur corps et de leur âme"
+              "âme",
+              "fortune",
+              "maison"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "C’est la thèse d’Epictète : prendre soin à la fois du corps et de l’âme."
           }
         },
@@ -879,16 +853,14 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
           "paragraphText": "Piège : glisser dans l’introduction son opinion personnelle sur la tenue du philosophe.\nL’introduction présente le texte et expose la thèse de l’auteur ; la prise de position personnelle appartient à la conclusion.",
           "exercise": {
             "id": "premiere_philo_methodologie_l02_introduction_commentaire_p04_q5",
-            "type": "mcq",
-            "prompt": "Que faut-il éviter dans cette introduction ?",
+            "type": "true_false",
+            "prompt": "Dans l’introduction d’un commentaire, on peut remplacer la thèse de l’auteur par son opinion personnelle.",
             "options": [
-              "Annoncer le thème du texte",
-              "Glisser son opinion personnelle à la place de la thèse de l’auteur",
-              "Poser le problème sous forme de question",
-              "Annoncer les deux mouvements du texte"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L’introduction expose la position de l’auteur, pas celle du candidat."
+            "explanation": "Faux : l’introduction expose la thèse de l’auteur ; l’opinion personnelle est réservée à la conclusion."
           }
         },
         {
@@ -948,15 +920,14 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_philo_methodologie_l02_introduction_commentaire_p04_q1",
-          "type": "mcq",
-          "prompt": "Le texte d’Epictète sur la tenue du philosophe et de son disciple est extrait de l’œuvre intitulée :",
+          "type": "fill_words",
+          "prompt": "Le texte d’Epictète sur la tenue du philosophe et de son disciple est extrait de Maximes et ___.",
           "options": [
             "Pensées",
-            "Maximes et Pensées",
-            "Sur la philosophie africaine",
-            "Éléments de philosophie"
+            "Discours",
+            "Lettres"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Le texte est extrait de Maximes et Pensées, édité par A. Silvaire en 1962."
         },
         {
@@ -974,15 +945,14 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_methodologie_l02_introduction_commentaire_p04_q3",
-          "type": "mcq",
-          "prompt": "À la question « le philosophe et son disciple doivent-ils négliger leur tenue ? », Epictète répond qu’ils doivent :",
+          "type": "fill_words",
+          "prompt": "Pour Epictète, le philosophe et son disciple doivent prendre soin de leur corps et de leur ___.",
           "options": [
-            "Négliger leur tenue",
-            "Se consacrer uniquement à la beauté du corps",
-            "Abandonner la philosophie",
-            "Prendre soin de leur corps et de leur âme"
+            "âme",
+            "fortune",
+            "maison"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "C’est la thèse d’Epictète : prendre soin à la fois du corps et de l’âme."
         },
         {
@@ -1000,16 +970,14 @@ export const PHILO_1ERE_L02_INTRODUCTION_COMMENTAIRE: CurriculumChapter = {
         },
         {
           "id": "premiere_philo_methodologie_l02_introduction_commentaire_p04_q5",
-          "type": "mcq",
-          "prompt": "Que faut-il éviter dans cette introduction ?",
+          "type": "true_false",
+          "prompt": "Dans l’introduction d’un commentaire, on peut remplacer la thèse de l’auteur par son opinion personnelle.",
           "options": [
-            "Annoncer le thème du texte",
-            "Glisser son opinion personnelle à la place de la thèse de l’auteur",
-            "Poser le problème sous forme de question",
-            "Annoncer les deux mouvements du texte"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L’introduction expose la position de l’auteur, pas celle du candidat."
+          "explanation": "Faux : l’introduction expose la thèse de l’auteur ; l’opinion personnelle est réservée à la conclusion."
         },
         {
           "id": "premiere_philo_methodologie_l02_introduction_commentaire_p04_q6",

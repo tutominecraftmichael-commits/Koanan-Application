@@ -49,16 +49,15 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
           "paragraphText": "• Condensateur : ensemble de deux conducteurs dont les surfaces en regard sont proches et séparées par un isolant appelé diélectrique.\nLe diélectrique peut être simplement de l'air, entre les deux conducteurs appelés armatures.",
           "exercise": {
             "id": "premiere_c_physique_l04_condensateur_p01_q1",
-            "type": "mcq",
-            "prompt": "Un condensateur est constitué de deux conducteurs séparés par :",
+            "type": "fill_words",
+            "prompt": "Un condensateur est formé de deux conducteurs séparés par un isolant appelé ___.",
             "options": [
-              "Un conducteur parfait",
-              "Un isolant appelé diélectrique",
-              "Un générateur",
-              "Un fil de cuivre"
+              "diélectrique",
+              "électrolyte",
+              "armature"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Un condensateur est formé de deux conducteurs (les armatures) dont les surfaces en regard sont séparées par un isolant, le diélectrique."
+            "correctAnswerIndex": 0,
+            "explanation": "Les deux conducteurs sont les armatures."
           }
         },
         {
@@ -112,16 +111,14 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
           "paragraphText": "Pendant la charge, l'aiguille du galvanomètre dévie puis revient à sa position initiale, pendant que la tension monte de 0 à 6 V.\nConclusion : lors de la charge (ou de la décharge), on observe un courant transitoire qui s'annule lorsque le condensateur est chargé (ou déchargé).",
           "exercise": {
             "id": "premiere_c_physique_l04_condensateur_p01_q4",
-            "type": "mcq",
-            "prompt": "Le courant qui circule pendant la charge d'un condensateur est :",
+            "type": "true_false",
+            "prompt": "Le courant de charge d’un condensateur est transitoire : il s’annule quand le condensateur est chargé.",
             "options": [
-              "Permanent et constant",
-              "Transitoire : il s'annule quand le condensateur est chargé",
-              "Toujours nul",
-              "Croissant sans limite"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le courant de charge (ou de décharge) est transitoire : il s'annule quand le condensateur est chargé (ou déchargé)."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : il ne circule que pendant la charge."
           }
         },
         {
@@ -154,16 +151,15 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
           "paragraphText": "On distingue trois symboles : le condensateur non polarisé, le condensateur polarisé (condensateur électrochimique) et le condensateur à capacité variable.\nPiège : un condensateur polarisé a un sens de branchement imposé, contrairement au condensateur non polarisé.",
           "exercise": {
             "id": "premiere_c_physique_l04_condensateur_p01_q6",
-            "type": "mcq",
-            "prompt": "Le condensateur électrochimique est le condensateur :",
+            "type": "fill_words",
+            "prompt": "Le condensateur électrochimique est un condensateur ___.",
             "options": [
-              "Non polarisé",
-              "À capacité variable",
-              "Polarisé",
-              "Plan à air"
+              "polarisé",
+              "plan",
+              "variable"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le condensateur électrochimique est polarisé : il a un sens de branchement imposé."
+            "correctAnswerIndex": 0,
+            "explanation": "Il faut respecter le sens de branchement de ses bornes + et −."
           }
         },
         {
@@ -202,16 +198,15 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_physique_l04_condensateur_p01_q1",
-          "type": "mcq",
-          "prompt": "Un condensateur est constitué de deux conducteurs séparés par :",
+          "type": "fill_words",
+          "prompt": "Un condensateur est formé de deux conducteurs séparés par un isolant appelé ___.",
           "options": [
-            "Un conducteur parfait",
-            "Un isolant appelé diélectrique",
-            "Un générateur",
-            "Un fil de cuivre"
+            "diélectrique",
+            "électrolyte",
+            "armature"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Un condensateur est formé de deux conducteurs (les armatures) dont les surfaces en regard sont séparées par un isolant, le diélectrique."
+          "correctAnswerIndex": 0,
+          "explanation": "Les deux conducteurs sont les armatures."
         },
         {
           "id": "premiere_c_physique_l04_condensateur_p01_q2",
@@ -241,16 +236,14 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l04_condensateur_p01_q4",
-          "type": "mcq",
-          "prompt": "Le courant qui circule pendant la charge d'un condensateur est :",
+          "type": "true_false",
+          "prompt": "Le courant de charge d’un condensateur est transitoire : il s’annule quand le condensateur est chargé.",
           "options": [
-            "Permanent et constant",
-            "Transitoire : il s'annule quand le condensateur est chargé",
-            "Toujours nul",
-            "Croissant sans limite"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le courant de charge (ou de décharge) est transitoire : il s'annule quand le condensateur est chargé (ou déchargé)."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : il ne circule que pendant la charge."
         },
         {
           "id": "premiere_c_physique_l04_condensateur_p01_q5",
@@ -267,16 +260,15 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l04_condensateur_p01_q6",
-          "type": "mcq",
-          "prompt": "Le condensateur électrochimique est le condensateur :",
+          "type": "fill_words",
+          "prompt": "Le condensateur électrochimique est un condensateur ___.",
           "options": [
-            "Non polarisé",
-            "À capacité variable",
-            "Polarisé",
-            "Plan à air"
+            "polarisé",
+            "plan",
+            "variable"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le condensateur électrochimique est polarisé : il a un sens de branchement imposé."
+          "correctAnswerIndex": 0,
+          "explanation": "Il faut respecter le sens de branchement de ses bornes + et −."
         },
         {
           "id": "premiere_c_physique_l04_condensateur_p01_relier",
@@ -338,16 +330,14 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
           "paragraphText": "En chargeant le condensateur à courant constant, on mesure q et Uc : la courbe q = f(Uc) est une droite passant par l'origine.\nSon équation est de la forme q = C × Uc : la charge est proportionnelle à la tension, et C est le coefficient directeur de la droite.",
           "exercise": {
             "id": "premiere_c_physique_l04_condensateur_p02_q1",
-            "type": "mcq",
-            "prompt": "La courbe q = f(Uc) obtenue expérimentalement pour un condensateur est :",
+            "type": "true_false",
+            "prompt": "La courbe q = f(Uc) d’un condensateur est une parabole.",
             "options": [
-              "Une droite passant par l'origine",
-              "Une parabole",
-              "Une droite horizontale",
-              "Une courbe sans lien avec la tension"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Les mesures donnent une droite passant par l'origine, d'équation q = C × Uc : la charge est proportionnelle à la tension."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : c’est une droite passant par l’origine, car q = C × Uc."
           }
         },
         {
@@ -359,16 +349,15 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
           "paragraphText": "• Capacité d'un condensateur : coefficient de proportionnalité C entre sa charge et la tension à ses bornes, $C = \\frac{Q}{U}$.\nElle s'exprime en farads (F) ; dans l'expérience du cours, le coefficient directeur de la droite vaut environ 0,56 mF.",
           "exercise": {
             "id": "premiere_c_physique_l04_condensateur_p02_q2",
-            "type": "mcq",
-            "prompt": "La capacité d'un condensateur s'exprime en :",
+            "type": "fill_words",
+            "prompt": "La capacité d’un condensateur s’exprime en ___.",
             "options": [
-              "Coulombs (C)",
-              "Volts (V)",
-              "Farads (F)",
-              "Ohms (Ω)"
+              "farads",
+              "coulombs",
+              "volts"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La capacité C = Q/U s'exprime en farads (F) : des coulombs par volt."
+            "correctAnswerIndex": 0,
+            "explanation": "On utilise souvent ses sous-multiples : µF, nF, pF."
           }
         },
         {
@@ -422,16 +411,15 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
           "paragraphText": "Exemple : un condensateur chargé sous une tension U = 5 V porte une charge q = 0,5 µC.\nOn applique C = q divisé par U et on obtient une capacité de 0,1 µF.",
           "exercise": {
             "id": "premiere_c_physique_l04_condensateur_p02_q5",
-            "type": "mcq",
-            "prompt": "Un condensateur chargé sous une tension U = 5 V porte une charge q = 0,5 µC. Sa capacité vaut :",
+            "type": "fill_words",
+            "prompt": "Un condensateur chargé sous 5 V porte une charge de 0,5 µC : sa capacité vaut ___ µF.",
             "options": [
-              "2,5 µF",
-              "0,1 µF",
-              "10 µF",
-              "0,5 µF"
+              "0,1",
+              "2,5",
+              "10"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "C = 0,5 µC divisé par 5 V = 0,1 µF."
+            "correctAnswerIndex": 0,
+            "explanation": "C = q / U = 0,5 / 5 = 0,1 µF."
           }
         },
         {
@@ -491,29 +479,26 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_physique_l04_condensateur_p02_q1",
-          "type": "mcq",
-          "prompt": "La courbe q = f(Uc) obtenue expérimentalement pour un condensateur est :",
+          "type": "true_false",
+          "prompt": "La courbe q = f(Uc) d’un condensateur est une parabole.",
           "options": [
-            "Une droite passant par l'origine",
-            "Une parabole",
-            "Une droite horizontale",
-            "Une courbe sans lien avec la tension"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Les mesures donnent une droite passant par l'origine, d'équation q = C × Uc : la charge est proportionnelle à la tension."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c’est une droite passant par l’origine, car q = C × Uc."
         },
         {
           "id": "premiere_c_physique_l04_condensateur_p02_q2",
-          "type": "mcq",
-          "prompt": "La capacité d'un condensateur s'exprime en :",
+          "type": "fill_words",
+          "prompt": "La capacité d’un condensateur s’exprime en ___.",
           "options": [
-            "Coulombs (C)",
-            "Volts (V)",
-            "Farads (F)",
-            "Ohms (Ω)"
+            "farads",
+            "coulombs",
+            "volts"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La capacité C = Q/U s'exprime en farads (F) : des coulombs par volt."
+          "correctAnswerIndex": 0,
+          "explanation": "On utilise souvent ses sous-multiples : µF, nF, pF."
         },
         {
           "id": "premiere_c_physique_l04_condensateur_p02_q3",
@@ -543,16 +528,15 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l04_condensateur_p02_q5",
-          "type": "mcq",
-          "prompt": "Un condensateur chargé sous une tension U = 5 V porte une charge q = 0,5 µC. Sa capacité vaut :",
+          "type": "fill_words",
+          "prompt": "Un condensateur chargé sous 5 V porte une charge de 0,5 µC : sa capacité vaut ___ µF.",
           "options": [
-            "2,5 µF",
-            "0,1 µF",
-            "10 µF",
-            "0,5 µF"
+            "0,1",
+            "2,5",
+            "10"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "C = 0,5 µC divisé par 5 V = 0,1 µF."
+          "correctAnswerIndex": 0,
+          "explanation": "C = q / U = 0,5 / 5 = 0,1 µF."
         },
         {
           "id": "premiere_c_physique_l04_condensateur_p02_q6",
@@ -637,16 +621,15 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
           "paragraphText": "• Condensateur plan : condensateur dont les armatures sont planes, séparées par un diélectrique en général l'air.\nC'est le modèle auquel s'applique la formule de capacité étudiée dans cette partie.",
           "exercise": {
             "id": "premiere_c_physique_l04_condensateur_p03_q1",
-            "type": "mcq",
-            "prompt": "Un condensateur est dit plan lorsque :",
+            "type": "fill_words",
+            "prompt": "Un condensateur est dit plan lorsque ses armatures sont ___.",
             "options": [
-              "Ses armatures sont planes",
-              "Ses armatures sont cylindriques",
-              "Sa capacité est variable",
-              "Il est polarisé"
+              "planes",
+              "cylindriques",
+              "sphériques"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Un condensateur plan a des armatures planes, en général séparées par de l'air."
+            "explanation": "Sa capacité vaut alors C = ε0 × εr × S / d."
           }
         },
         {
@@ -721,16 +704,15 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
           "paragraphText": "• Tension de claquage : tension limite au-delà de laquelle le condensateur est détruit.\nLe diélectrique perd alors son caractère d'isolant : un arc ou une conduction apparaît entre les armatures.",
           "exercise": {
             "id": "premiere_c_physique_l04_condensateur_p03_q5",
-            "type": "mcq",
-            "prompt": "Au-delà de la tension de claquage :",
+            "type": "fill_words",
+            "prompt": "Au-delà de la tension de ___, le condensateur est détruit.",
             "options": [
-              "La capacité augmente indéfiniment",
-              "Le condensateur fonctionne mieux",
-              "Le condensateur est détruit et le diélectrique perd son caractère isolant",
-              "La charge devient nulle sans dommage"
+              "claquage",
+              "charge",
+              "service"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Au-delà de la tension de claquage, le diélectrique cesse d'être isolant : le condensateur est détruit."
+            "correctAnswerIndex": 0,
+            "explanation": "Le diélectrique perd alors son caractère isolant."
           }
         },
         {
@@ -763,16 +745,14 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
           "paragraphText": "Exemple tiré des deux formules du condensateur plan : pour un même condensateur, remplacer le vide par un diélectrique de permittivité relative εr multiplie la capacité par εr.\nAvec un diélectrique de permittivité relative 5, la capacité devient donc cinq fois celle du condensateur à vide.",
           "exercise": {
             "id": "premiere_c_physique_l04_condensateur_p03_q7",
-            "type": "mcq",
-            "prompt": "Un condensateur plan à vide a une capacité C0. On remplace le vide par un diélectrique de permittivité relative εr = 5, sans changer la géométrie. Sa capacité devient :",
+            "type": "true_false",
+            "prompt": "Si on remplace le vide d’un condensateur plan par un diélectrique de permittivité relative 5, sa capacité est multipliée par 5.",
             "options": [
-              "C0 divisée par 5",
-              "5 fois C0",
-              "C0, inchangée",
-              "25 fois C0"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "C = ε0 × εr × S divisé par d, soit εr fois la capacité à vide : la capacité est multipliée par 5."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : C = εr × C0, avec la même géométrie."
           }
         },
         {
@@ -811,16 +791,15 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_physique_l04_condensateur_p03_q1",
-          "type": "mcq",
-          "prompt": "Un condensateur est dit plan lorsque :",
+          "type": "fill_words",
+          "prompt": "Un condensateur est dit plan lorsque ses armatures sont ___.",
           "options": [
-            "Ses armatures sont planes",
-            "Ses armatures sont cylindriques",
-            "Sa capacité est variable",
-            "Il est polarisé"
+            "planes",
+            "cylindriques",
+            "sphériques"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Un condensateur plan a des armatures planes, en général séparées par de l'air."
+          "explanation": "Sa capacité vaut alors C = ε0 × εr × S / d."
         },
         {
           "id": "premiere_c_physique_l04_condensateur_p03_q2",
@@ -863,16 +842,15 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l04_condensateur_p03_q5",
-          "type": "mcq",
-          "prompt": "Au-delà de la tension de claquage :",
+          "type": "fill_words",
+          "prompt": "Au-delà de la tension de ___, le condensateur est détruit.",
           "options": [
-            "La capacité augmente indéfiniment",
-            "Le condensateur fonctionne mieux",
-            "Le condensateur est détruit et le diélectrique perd son caractère isolant",
-            "La charge devient nulle sans dommage"
+            "claquage",
+            "charge",
+            "service"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Au-delà de la tension de claquage, le diélectrique cesse d'être isolant : le condensateur est détruit."
+          "correctAnswerIndex": 0,
+          "explanation": "Le diélectrique perd alors son caractère isolant."
         },
         {
           "id": "premiere_c_physique_l04_condensateur_p03_q6",
@@ -889,16 +867,14 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l04_condensateur_p03_q7",
-          "type": "mcq",
-          "prompt": "Un condensateur plan à vide a une capacité C0. On remplace le vide par un diélectrique de permittivité relative εr = 5, sans changer la géométrie. Sa capacité devient :",
+          "type": "true_false",
+          "prompt": "Si on remplace le vide d’un condensateur plan par un diélectrique de permittivité relative 5, sa capacité est multipliée par 5.",
           "options": [
-            "C0 divisée par 5",
-            "5 fois C0",
-            "C0, inchangée",
-            "25 fois C0"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "C = ε0 × εr × S divisé par d, soit εr fois la capacité à vide : la capacité est multipliée par 5."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : C = εr × C0, avec la même géométrie."
         },
         {
           "id": "premiere_c_physique_l04_condensateur_p03_relier",
@@ -965,16 +941,15 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
           "paragraphText": "Pour n condensateurs en dérivation, le condensateur équivalent a pour capacité la somme des capacités.\nTous les condensateurs sont soumis à la même tension UAB et leurs charges s'ajoutent sur le condensateur équivalent.",
           "exercise": {
             "id": "premiere_c_physique_l04_condensateur_p04_q1",
-            "type": "mcq",
-            "prompt": "La capacité équivalente à des condensateurs en parallèle vaut :",
+            "type": "fill_words",
+            "prompt": "La capacité équivalente à des condensateurs en parallèle est la ___ des capacités.",
             "options": [
-              "La somme des inverses des capacités",
-              "La somme des capacités",
-              "La plus petite des capacités",
-              "Le produit des capacités"
+              "somme",
+              "différence",
+              "moyenne"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "En dérivation, les charges s'ajoutent sous la même tension : Ceq = C1 + C2 + …"
+            "correctAnswerIndex": 0,
+            "explanation": "Ceq = C1 + C2 + …"
           }
         },
         {
@@ -986,16 +961,15 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
           "paragraphText": "Exemple : deux condensateurs de capacités C1 = 0,10 µF et C2 = 0,60 µF sont montés en parallèle.\nOn ajoute simplement les deux capacités pour obtenir celle du condensateur équivalent.",
           "exercise": {
             "id": "premiere_c_physique_l04_condensateur_p04_q2",
-            "type": "mcq",
-            "prompt": "La capacité équivalente aux deux condensateurs en parallèle (0,10 µF et 0,60 µF) vaut :",
+            "type": "fill_words",
+            "prompt": "Deux condensateurs de 0,10 µF et 0,60 µF montés en parallèle équivalent à ___ µF.",
             "options": [
-              "0,70 µF",
-              "0,086 µF",
-              "0,60 µF",
-              "0,50 µF"
+              "0,70",
+              "0,50",
+              "0,086"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C = C1 + C2 = 0,10 + 0,60 = 0,70 µF."
+            "explanation": "0,10 + 0,60 = 0,70 µF."
           }
         },
         {
@@ -1007,16 +981,14 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
           "paragraphText": "• Association en série : montage où les condensateurs sont traversés par le même courant de charge ; ils portent donc des charges égales, Q1 = Q2.\nCe sont les tensions à leurs bornes qui s'ajoutent pour donner la tension totale UAB.",
           "exercise": {
             "id": "premiere_c_physique_l04_condensateur_p04_q3",
-            "type": "mcq",
-            "prompt": "Pour des condensateurs montés en série, la grandeur commune à tous est :",
+            "type": "true_false",
+            "prompt": "Pour des condensateurs montés en série, la grandeur commune à tous est la tension.",
             "options": [
-              "La tension",
-              "La charge portée par chacun",
-              "La capacité",
-              "L'énergie stockée"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "En série, le même courant traverse tous les condensateurs : ils portent la même charge, Q1 = Q2."
+            "explanation": "Faux : en série, c’est la charge qui est la même pour tous."
           }
         },
         {
@@ -1118,42 +1090,38 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_physique_l04_condensateur_p04_q1",
-          "type": "mcq",
-          "prompt": "La capacité équivalente à des condensateurs en parallèle vaut :",
+          "type": "fill_words",
+          "prompt": "La capacité équivalente à des condensateurs en parallèle est la ___ des capacités.",
           "options": [
-            "La somme des inverses des capacités",
-            "La somme des capacités",
-            "La plus petite des capacités",
-            "Le produit des capacités"
+            "somme",
+            "différence",
+            "moyenne"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "En dérivation, les charges s'ajoutent sous la même tension : Ceq = C1 + C2 + …"
+          "correctAnswerIndex": 0,
+          "explanation": "Ceq = C1 + C2 + …"
         },
         {
           "id": "premiere_c_physique_l04_condensateur_p04_q2",
-          "type": "mcq",
-          "prompt": "La capacité équivalente aux deux condensateurs en parallèle (0,10 µF et 0,60 µF) vaut :",
+          "type": "fill_words",
+          "prompt": "Deux condensateurs de 0,10 µF et 0,60 µF montés en parallèle équivalent à ___ µF.",
           "options": [
-            "0,70 µF",
-            "0,086 µF",
-            "0,60 µF",
-            "0,50 µF"
+            "0,70",
+            "0,50",
+            "0,086"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C = C1 + C2 = 0,10 + 0,60 = 0,70 µF."
+          "explanation": "0,10 + 0,60 = 0,70 µF."
         },
         {
           "id": "premiere_c_physique_l04_condensateur_p04_q3",
-          "type": "mcq",
-          "prompt": "Pour des condensateurs montés en série, la grandeur commune à tous est :",
+          "type": "true_false",
+          "prompt": "Pour des condensateurs montés en série, la grandeur commune à tous est la tension.",
           "options": [
-            "La tension",
-            "La charge portée par chacun",
-            "La capacité",
-            "L'énergie stockée"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "En série, le même courant traverse tous les condensateurs : ils portent la même charge, Q1 = Q2."
+          "explanation": "Faux : en série, c’est la charge qui est la même pour tous."
         },
         {
           "id": "premiere_c_physique_l04_condensateur_p04_q4",
@@ -1254,16 +1222,14 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
           "paragraphText": "Dans l'expérience du cours, un condensateur initialement chargé est branché sur un moteur.\nLorsqu'on ferme l'interrupteur K, le moteur se met en marche : il reçoit de l'énergie provenant du condensateur chargé.",
           "exercise": {
             "id": "premiere_c_physique_l04_condensateur_p05_q1",
-            "type": "mcq",
-            "prompt": "L'expérience du moteur branché sur un condensateur chargé montre que :",
+            "type": "true_false",
+            "prompt": "Un condensateur chargé emmagasine de l’énergie.",
             "options": [
-              "Un condensateur chargé emmagasine de l'énergie",
-              "Un condensateur ne contient aucune énergie",
-              "Le moteur charge le condensateur",
-              "L'énergie vient du diélectrique seul"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le condensateur chargé fait démarrer le moteur : il lui fournit de l'énergie, qu'il avait donc emmagasinée."
+            "explanation": "Vrai : branché sur un petit moteur, il le fait tourner un instant."
           }
         },
         {
@@ -1275,16 +1241,15 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
           "paragraphText": "• Énergie emmagasinée dans un condensateur : énergie stockée par un condensateur chargé de capacité C sous la tension U ; elle vaut $E = \\frac{1}{2} \\times C \\times U^2$.\nElle croît donc avec le carré de la tension : doubler la tension quadruple l'énergie stockée.",
           "exercise": {
             "id": "premiere_c_physique_l04_condensateur_p05_q2",
-            "type": "mcq",
-            "prompt": "L'énergie emmagasinée dans un condensateur de capacité C sous la tension U vaut :",
+            "type": "fill_words",
+            "prompt": "L’énergie d’un condensateur de capacité C sous la tension U vaut E = ½ × C × ___.",
             "options": [
-              "$E = C \\times U$",
-              "$E = \\frac{1}{2} \\times C \\times U^2$",
-              "$E = \\frac{C}{U^2}$",
-              "$E = C \\times U^2$ sans coefficient"
+              "U²",
+              "U",
+              "1/U"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'énergie emmagasinée dans un condensateur vaut E = ½ × C × U²."
+            "correctAnswerIndex": 0,
+            "explanation": "E = ½ C U², en joules."
           }
         },
         {
@@ -1359,16 +1324,15 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
           "paragraphText": "Exemple : un condensateur chargé (charge q0 = 5·10⁻⁴ C sous 100 V, donc C0 = 5 µF) est connecté à deux condensateurs déchargés montés en parallèle, de capacité équivalente C' = 5 µF.\nÀ l'équilibre, la charge se conserve et se partage également entre le condensateur et l'association ; la tension commune tombe à 50 V et l'énergie totale vaut 1,25·10⁻² J.",
           "exercise": {
             "id": "premiere_c_physique_l04_condensateur_p05_q6",
-            "type": "mcq",
-            "prompt": "Un condensateur de 5 µF, chargé sous 100 V (q0 = 5·10⁻⁴ C), est relié à un ensemble déchargé de capacité équivalente 5 µF. La tension commune à l'équilibre vaut :",
+            "type": "fill_words",
+            "prompt": "Un condensateur de 5 µF chargé sous 100 V est relié à un ensemble déchargé de 5 µF : la tension commune devient ___ V.",
             "options": [
-              "100 V",
-              "25 V",
-              "75 V",
-              "50 V"
+              "50",
+              "100",
+              "25"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La charge 5·10⁻⁴ C se conserve et se répartit sur 5 + 5 = 10 µF : U = 5·10⁻⁴ / 10·10⁻⁶ = 50 V."
+            "correctAnswerIndex": 0,
+            "explanation": "La charge 5 × 10⁻⁴ C se répartit sur 10 µF : U = 5 × 10⁻⁴ / 10⁻⁵ = 50 V."
           }
         },
         {
@@ -1407,29 +1371,26 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_physique_l04_condensateur_p05_q1",
-          "type": "mcq",
-          "prompt": "L'expérience du moteur branché sur un condensateur chargé montre que :",
+          "type": "true_false",
+          "prompt": "Un condensateur chargé emmagasine de l’énergie.",
           "options": [
-            "Un condensateur chargé emmagasine de l'énergie",
-            "Un condensateur ne contient aucune énergie",
-            "Le moteur charge le condensateur",
-            "L'énergie vient du diélectrique seul"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le condensateur chargé fait démarrer le moteur : il lui fournit de l'énergie, qu'il avait donc emmagasinée."
+          "explanation": "Vrai : branché sur un petit moteur, il le fait tourner un instant."
         },
         {
           "id": "premiere_c_physique_l04_condensateur_p05_q2",
-          "type": "mcq",
-          "prompt": "L'énergie emmagasinée dans un condensateur de capacité C sous la tension U vaut :",
+          "type": "fill_words",
+          "prompt": "L’énergie d’un condensateur de capacité C sous la tension U vaut E = ½ × C × ___.",
           "options": [
-            "$E = C \\times U$",
-            "$E = \\frac{1}{2} \\times C \\times U^2$",
-            "$E = \\frac{C}{U^2}$",
-            "$E = C \\times U^2$ sans coefficient"
+            "U²",
+            "U",
+            "1/U"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'énergie emmagasinée dans un condensateur vaut E = ½ × C × U²."
+          "correctAnswerIndex": 0,
+          "explanation": "E = ½ C U², en joules."
         },
         {
           "id": "premiere_c_physique_l04_condensateur_p05_q3",
@@ -1472,16 +1433,15 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l04_condensateur_p05_q6",
-          "type": "mcq",
-          "prompt": "Un condensateur de 5 µF, chargé sous 100 V (q0 = 5·10⁻⁴ C), est relié à un ensemble déchargé de capacité équivalente 5 µF. La tension commune à l'équilibre vaut :",
+          "type": "fill_words",
+          "prompt": "Un condensateur de 5 µF chargé sous 100 V est relié à un ensemble déchargé de 5 µF : la tension commune devient ___ V.",
           "options": [
-            "100 V",
-            "25 V",
-            "75 V",
-            "50 V"
+            "50",
+            "100",
+            "25"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La charge 5·10⁻⁴ C se conserve et se répartit sur 5 + 5 = 10 µF : U = 5·10⁻⁴ / 10·10⁻⁶ = 50 V."
+          "correctAnswerIndex": 0,
+          "explanation": "La charge 5 × 10⁻⁴ C se répartit sur 10 µF : U = 5 × 10⁻⁴ / 10⁻⁵ = 50 V."
         },
         {
           "id": "premiere_c_physique_l04_condensateur_p05_relier",

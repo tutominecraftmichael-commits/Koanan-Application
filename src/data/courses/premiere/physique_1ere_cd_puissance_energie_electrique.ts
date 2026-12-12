@@ -59,16 +59,15 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
           "paragraphText": "• Loi d'Ohm pour un conducteur ohmique : la tension à ses bornes est proportionnelle à l'intensité qui le traverse, $U = R \\times I$.\nUnités : U en volts (V), R en ohms (Ω) et I en ampères (A).",
           "exercise": {
             "id": "premiere_c_physique_l03_puissance_energie_electrique_p01_q1",
-            "type": "mcq",
-            "prompt": "La loi d'Ohm pour un conducteur ohmique de résistance R s'écrit :",
+            "type": "fill_words",
+            "prompt": "La loi d’Ohm pour un conducteur ohmique s’écrit U = R ___ I.",
             "options": [
-              "$U = \\frac{R}{I}$",
-              "$U = R \\times I$",
-              "$U = \\frac{I}{R}$",
-              "$I = R \\times U$"
+              "×",
+              "÷",
+              "+"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Pour un conducteur ohmique, la tension est proportionnelle à l'intensité : U = R × I."
+            "correctAnswerIndex": 0,
+            "explanation": "U en volts, R en ohms, I en ampères."
           }
         },
         {
@@ -80,16 +79,15 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
           "paragraphText": "Piège : la conductance n'est pas une deuxième résistance, c'est l'inverse de la résistance.\nLa conductance du conducteur ohmique est l'inverse de sa résistance : $G = \\frac{1}{R}$.\nElle s'exprime en siemens (S), c'est-à-dire en ohm moins un, et la loi d'Ohm devient $I = G \\times U$.",
           "exercise": {
             "id": "premiere_c_physique_l03_puissance_energie_electrique_p01_q2",
-            "type": "mcq",
-            "prompt": "La conductance d'un conducteur ohmique s'exprime en :",
+            "type": "fill_words",
+            "prompt": "La conductance d’un conducteur ohmique s’exprime en ___.",
             "options": [
-              "Ohms (Ω)",
-              "Volts (V)",
-              "Siemens (S)",
-              "Ampères (A)"
+              "siemens",
+              "ohms",
+              "volts"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La conductance est l'inverse de la résistance : G = 1/R, en siemens (S), soit des ohms moins un (Ω⁻¹)."
+            "correctAnswerIndex": 0,
+            "explanation": "G = 1 / R, en siemens (S)."
           }
         },
         {
@@ -122,16 +120,14 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
           "paragraphText": "• Effet Joule : l'énergie électrique reçue par le résistor est totalement transformée en chaleur (énergie thermique).\nLe résistor est un dipôle purement thermique ; la puissance thermique évacuée à l'extérieur est appelée puissance Joule et notée PJ.",
           "exercise": {
             "id": "premiere_c_physique_l03_puissance_energie_electrique_p01_q4",
-            "type": "mcq",
-            "prompt": "Dans un conducteur ohmique, l'énergie électrique reçue est :",
+            "type": "true_false",
+            "prompt": "Dans un conducteur ohmique, toute l’énergie électrique reçue est transformée en chaleur.",
             "options": [
-              "Stockée sous forme chimique",
-              "Transformée en énergie mécanique",
-              "Perdue sans transformation",
-              "Totalement transformée en chaleur : c'est l'effet Joule"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Un résistor est un dipôle purement thermique : toute l'énergie reçue devient chaleur, c'est l'effet Joule."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c’est l’effet Joule."
           }
         },
         {
@@ -212,29 +208,27 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
       "exercises": [
         {
           "id": "premiere_c_physique_l03_puissance_energie_electrique_p01_q1",
-          "type": "mcq",
-          "prompt": "La loi d'Ohm pour un conducteur ohmique de résistance R s'écrit :",
+          "type": "fill_words",
+          "prompt": "La loi d’Ohm pour un conducteur ohmique s’écrit U = R ___ I.",
           "options": [
-            "$U = \\frac{R}{I}$",
-            "$U = R \\times I$",
-            "$U = \\frac{I}{R}$",
-            "$I = R \\times U$"
+            "×",
+            "÷",
+            "+"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Pour un conducteur ohmique, la tension est proportionnelle à l'intensité : U = R × I."
+          "correctAnswerIndex": 0,
+          "explanation": "U en volts, R en ohms, I en ampères."
         },
         {
           "id": "premiere_c_physique_l03_puissance_energie_electrique_p01_q2",
-          "type": "mcq",
-          "prompt": "La conductance d'un conducteur ohmique s'exprime en :",
+          "type": "fill_words",
+          "prompt": "La conductance d’un conducteur ohmique s’exprime en ___.",
           "options": [
-            "Ohms (Ω)",
-            "Volts (V)",
-            "Siemens (S)",
-            "Ampères (A)"
+            "siemens",
+            "ohms",
+            "volts"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La conductance est l'inverse de la résistance : G = 1/R, en siemens (S), soit des ohms moins un (Ω⁻¹)."
+          "correctAnswerIndex": 0,
+          "explanation": "G = 1 / R, en siemens (S)."
         },
         {
           "id": "premiere_c_physique_l03_puissance_energie_electrique_p01_q3",
@@ -251,16 +245,14 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
         },
         {
           "id": "premiere_c_physique_l03_puissance_energie_electrique_p01_q4",
-          "type": "mcq",
-          "prompt": "Dans un conducteur ohmique, l'énergie électrique reçue est :",
+          "type": "true_false",
+          "prompt": "Dans un conducteur ohmique, toute l’énergie électrique reçue est transformée en chaleur.",
           "options": [
-            "Stockée sous forme chimique",
-            "Transformée en énergie mécanique",
-            "Perdue sans transformation",
-            "Totalement transformée en chaleur : c'est l'effet Joule"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Un résistor est un dipôle purement thermique : toute l'énergie reçue devient chaleur, c'est l'effet Joule."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c’est l’effet Joule."
         },
         {
           "id": "premiere_c_physique_l03_puissance_energie_electrique_p01_q5",
@@ -374,16 +366,15 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
           "paragraphText": "• Puissance engendrée : le produit $e \\times I$, noté Pe.\nElle résulte des transformations chimiques qui ont lieu dans le générateur (une pile, par exemple).",
           "exercise": {
             "id": "premiere_c_physique_l03_puissance_energie_electrique_p02_q2",
-            "type": "mcq",
-            "prompt": "La puissance engendrée par un générateur est :",
+            "type": "fill_words",
+            "prompt": "La puissance engendrée par un générateur de force électromotrice e, parcouru par I, vaut Pe = e × ___.",
             "options": [
-              "$P_e = r \\times I^2$",
-              "$P_e = U_{PN} \\times I$",
-              "$P_e = e \\times I$",
-              "$P_e = \\frac{e}{I}$"
+              "I",
+              "r",
+              "I²"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La puissance engendrée est Pe = e × I ; elle provient des transformations chimiques dans le générateur."
+            "correctAnswerIndex": 0,
+            "explanation": "Pe = e × I ; une partie (r × I²) est perdue dans la résistance interne."
           }
         },
         {
@@ -416,16 +407,14 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
           "paragraphText": "Dans le bilan $P = e \\times I - r \\times I^2$, le terme $r \\times I^2$ est la puissance Joule dissipée dans la résistance interne du générateur.\nPiège : la puissance disponible est donc toujours inférieure à la puissance engendrée, sauf si r est négligeable.",
           "exercise": {
             "id": "premiere_c_physique_l03_puissance_energie_electrique_p02_q4",
-            "type": "mcq",
-            "prompt": "Dans le bilan de puissance d'un générateur, le terme r × I² représente :",
+            "type": "true_false",
+            "prompt": "Dans le bilan de puissance d’un générateur, r × I² est la puissance disponible pour le circuit extérieur.",
             "options": [
-              "La puissance utile du circuit extérieur",
-              "La puissance engendrée",
-              "La puissance disponible",
-              "La puissance Joule dissipée dans la résistance interne du générateur"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Dans Pd = e × I − r × I², le terme r × I² est la puissance perdue par effet Joule dans le générateur lui-même."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : r × I² est la puissance perdue par effet Joule dans la résistance interne ; la puissance disponible est UPN × I."
           }
         },
         {
@@ -458,16 +447,15 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
           "paragraphText": "Méthode : identifier terme à terme l'équation donnée avec U = E − r × I.\nLe terme constant donne la force électromotrice (la tension à vide, pour I = 0) et le coefficient de I donne la résistance interne.",
           "exercise": {
             "id": "premiere_c_physique_l03_puissance_energie_electrique_p02_q6",
-            "type": "mcq",
-            "prompt": "Un dipôle a pour caractéristique UPN = −0,01 × I + 2 (U en volts, I en ampères). Sa force électromotrice et sa résistance interne valent :",
+            "type": "fill_words",
+            "prompt": "Un générateur a pour caractéristique UPN = −0,01 × I + 2 (U en volts, I en ampères). Sa force électromotrice vaut ___ V.",
             "options": [
-              "E = 0,01 V et r = 2 Ω",
-              "E = 2 V et r = 0,01 Ω",
-              "E = 2 V et r = 2 Ω",
-              "E = −0,01 V et r = 2 Ω"
+              "2",
+              "0,01",
+              "−0,01"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Par identification avec U = E − rI : E = 2 V et r = 0,01 Ω."
+            "correctAnswerIndex": 0,
+            "explanation": "UPN = e − r × I : e = 2 V et r = 0,01 Ω."
           }
         },
         {
@@ -519,16 +507,15 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
         },
         {
           "id": "premiere_c_physique_l03_puissance_energie_electrique_p02_q2",
-          "type": "mcq",
-          "prompt": "La puissance engendrée par un générateur est :",
+          "type": "fill_words",
+          "prompt": "La puissance engendrée par un générateur de force électromotrice e, parcouru par I, vaut Pe = e × ___.",
           "options": [
-            "$P_e = r \\times I^2$",
-            "$P_e = U_{PN} \\times I$",
-            "$P_e = e \\times I$",
-            "$P_e = \\frac{e}{I}$"
+            "I",
+            "r",
+            "I²"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La puissance engendrée est Pe = e × I ; elle provient des transformations chimiques dans le générateur."
+          "correctAnswerIndex": 0,
+          "explanation": "Pe = e × I ; une partie (r × I²) est perdue dans la résistance interne."
         },
         {
           "id": "premiere_c_physique_l03_puissance_energie_electrique_p02_q3",
@@ -545,16 +532,14 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
         },
         {
           "id": "premiere_c_physique_l03_puissance_energie_electrique_p02_q4",
-          "type": "mcq",
-          "prompt": "Dans le bilan de puissance d'un générateur, le terme r × I² représente :",
+          "type": "true_false",
+          "prompt": "Dans le bilan de puissance d’un générateur, r × I² est la puissance disponible pour le circuit extérieur.",
           "options": [
-            "La puissance utile du circuit extérieur",
-            "La puissance engendrée",
-            "La puissance disponible",
-            "La puissance Joule dissipée dans la résistance interne du générateur"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Dans Pd = e × I − r × I², le terme r × I² est la puissance perdue par effet Joule dans le générateur lui-même."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : r × I² est la puissance perdue par effet Joule dans la résistance interne ; la puissance disponible est UPN × I."
         },
         {
           "id": "premiere_c_physique_l03_puissance_energie_electrique_p02_q5",
@@ -571,16 +556,15 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
         },
         {
           "id": "premiere_c_physique_l03_puissance_energie_electrique_p02_q6",
-          "type": "mcq",
-          "prompt": "Un dipôle a pour caractéristique UPN = −0,01 × I + 2 (U en volts, I en ampères). Sa force électromotrice et sa résistance interne valent :",
+          "type": "fill_words",
+          "prompt": "Un générateur a pour caractéristique UPN = −0,01 × I + 2 (U en volts, I en ampères). Sa force électromotrice vaut ___ V.",
           "options": [
-            "E = 0,01 V et r = 2 Ω",
-            "E = 2 V et r = 0,01 Ω",
-            "E = 2 V et r = 2 Ω",
-            "E = −0,01 V et r = 2 Ω"
+            "2",
+            "0,01",
+            "−0,01"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Par identification avec U = E − rI : E = 2 V et r = 0,01 Ω."
+          "correctAnswerIndex": 0,
+          "explanation": "UPN = e − r × I : e = 2 V et r = 0,01 Ω."
         },
         {
           "id": "premiere_c_physique_l03_puissance_energie_electrique_p02_relier",
@@ -647,16 +631,15 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
           "paragraphText": "La loi d'Ohm pour un électrolyseur (récepteur) s'écrit $U = E' + r' \\times I$.\nContrairement au générateur, le terme en I s'ajoute : la tension aux bornes croît avec l'intensité.",
           "exercise": {
             "id": "premiere_c_physique_l03_puissance_energie_electrique_p03_q1",
-            "type": "mcq",
-            "prompt": "La loi d'Ohm pour un électrolyseur s'écrit :",
+            "type": "fill_words",
+            "prompt": "La loi d’Ohm pour un électrolyseur s’écrit U = E’ ___ r’ × I.",
             "options": [
-              "$U = E' - r' \\times I$",
-              "$U = E' + r' \\times I$",
-              "$U = r' \\times I$ uniquement",
-              "$U = \\frac{E'}{r' \\times I}$"
+              "+",
+              "−",
+              "×"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Pour un récepteur actif, U = E' + r'I : la tension croît avec l'intensité."
+            "correctAnswerIndex": 0,
+            "explanation": "Pour un récepteur : U = E’ + r’ I ; pour un générateur : U = e − r I."
           }
         },
         {
@@ -668,16 +651,14 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
           "paragraphText": "Pour I différent de 0, la caractéristique UAB = f(I) est une droite d'équation de la forme UAB = a × I + b.\nPar identification : a, la pente de la droite, est la résistance interne r' ; b, l'ordonnée à l'origine (pour I = 0), est la force contre électromotrice E'.",
           "exercise": {
             "id": "premiere_c_physique_l03_puissance_energie_electrique_p03_q2",
-            "type": "mcq",
-            "prompt": "Dans la caractéristique d'un électrolyseur, l'ordonnée à l'origine de la droite représente :",
+            "type": "true_false",
+            "prompt": "Sur la caractéristique d’un électrolyseur, l’ordonnée à l’origine est la force contre-électromotrice E’.",
             "options": [
-              "La résistance interne r'",
-              "La force contre électromotrice E'",
-              "La puissance utile",
-              "L'intensité de court-circuit"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Par identification avec U = E' + r'I : l'ordonnée à l'origine est E', la pente est r'."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : la pente de la droite est la résistance interne r’."
           }
         },
         {
@@ -710,16 +691,15 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
           "paragraphText": "Le second terme du bilan est l'énergie thermique : $E_{th} = r' \\times I^2 \\times \\Delta t$.\nElle correspond aux pertes par effet Joule dans la résistance interne du récepteur : l'énergie reçue est la somme Er = Eu + Eth.",
           "exercise": {
             "id": "premiere_c_physique_l03_puissance_energie_electrique_p03_q4",
-            "type": "mcq",
-            "prompt": "L'énergie thermique dissipée dans un électrolyseur pendant la durée Δt vaut :",
+            "type": "fill_words",
+            "prompt": "Dans un électrolyseur, l’énergie r’ × I² × Δt est dissipée en chaleur par effet ___.",
             "options": [
-              "$E_{th} = E' \\times I \\times \\Delta t$",
-              "$E_{th} = r' \\times I^2 \\times \\Delta t$",
-              "$E_{th} = U \\times \\Delta t$",
-              "$E_{th} = 0$ dans un électrolyseur"
+              "Joule",
+              "Pouillet",
+              "Ohm"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les pertes par effet Joule dans la résistance interne valent Eth = r' × I² × Δt."
+            "correctAnswerIndex": 0,
+            "explanation": "L’énergie utile, elle, vaut E’ × I × Δt."
           }
         },
         {
@@ -800,29 +780,26 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
       "exercises": [
         {
           "id": "premiere_c_physique_l03_puissance_energie_electrique_p03_q1",
-          "type": "mcq",
-          "prompt": "La loi d'Ohm pour un électrolyseur s'écrit :",
+          "type": "fill_words",
+          "prompt": "La loi d’Ohm pour un électrolyseur s’écrit U = E’ ___ r’ × I.",
           "options": [
-            "$U = E' - r' \\times I$",
-            "$U = E' + r' \\times I$",
-            "$U = r' \\times I$ uniquement",
-            "$U = \\frac{E'}{r' \\times I}$"
+            "+",
+            "−",
+            "×"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Pour un récepteur actif, U = E' + r'I : la tension croît avec l'intensité."
+          "correctAnswerIndex": 0,
+          "explanation": "Pour un récepteur : U = E’ + r’ I ; pour un générateur : U = e − r I."
         },
         {
           "id": "premiere_c_physique_l03_puissance_energie_electrique_p03_q2",
-          "type": "mcq",
-          "prompt": "Dans la caractéristique d'un électrolyseur, l'ordonnée à l'origine de la droite représente :",
+          "type": "true_false",
+          "prompt": "Sur la caractéristique d’un électrolyseur, l’ordonnée à l’origine est la force contre-électromotrice E’.",
           "options": [
-            "La résistance interne r'",
-            "La force contre électromotrice E'",
-            "La puissance utile",
-            "L'intensité de court-circuit"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Par identification avec U = E' + r'I : l'ordonnée à l'origine est E', la pente est r'."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : la pente de la droite est la résistance interne r’."
         },
         {
           "id": "premiere_c_physique_l03_puissance_energie_electrique_p03_q3",
@@ -839,16 +816,15 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
         },
         {
           "id": "premiere_c_physique_l03_puissance_energie_electrique_p03_q4",
-          "type": "mcq",
-          "prompt": "L'énergie thermique dissipée dans un électrolyseur pendant la durée Δt vaut :",
+          "type": "fill_words",
+          "prompt": "Dans un électrolyseur, l’énergie r’ × I² × Δt est dissipée en chaleur par effet ___.",
           "options": [
-            "$E_{th} = E' \\times I \\times \\Delta t$",
-            "$E_{th} = r' \\times I^2 \\times \\Delta t$",
-            "$E_{th} = U \\times \\Delta t$",
-            "$E_{th} = 0$ dans un électrolyseur"
+            "Joule",
+            "Pouillet",
+            "Ohm"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les pertes par effet Joule dans la résistance interne valent Eth = r' × I² × Δt."
+          "correctAnswerIndex": 0,
+          "explanation": "L’énergie utile, elle, vaut E’ × I × Δt."
         },
         {
           "id": "premiere_c_physique_l03_puissance_energie_electrique_p03_q5",
@@ -941,16 +917,15 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
           "paragraphText": "• Loi de Pouillet : dans un circuit série formant une seule maille, l'intensité est le quotient de (ΣE − ΣE') par la somme de toutes les résistances.\nElle se déduit directement de la loi des mailles appliquée au circuit.",
           "exercise": {
             "id": "premiere_c_physique_l03_puissance_energie_electrique_p04_q1",
-            "type": "mcq",
-            "prompt": "La loi de Pouillet donne l'intensité d'un circuit série par :",
+            "type": "fill_words",
+            "prompt": "La loi de Pouillet donne l’intensité du courant dans un circuit ___.",
             "options": [
-              "$I = \\frac{\\sum E - \\sum E'}{\\sum R}$",
-              "$I = \\frac{\\sum R}{\\sum E}$",
-              "$I = \\sum E \\times \\sum R$",
-              "$I = \\frac{\\sum E + \\sum E'}{\\sum R}$ dans tous les cas"
+              "série",
+              "parallèle",
+              "ouvert"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Loi de Pouillet : I = (ΣE − ΣE')/ΣR, toutes les résistances de la maille étant comptées."
+            "explanation": "I = (ΣE − ΣE’) / ΣR."
           }
         },
         {
@@ -1004,16 +979,14 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
           "paragraphText": "Lorsque deux piles sont montées en opposition, celle qui a la plus grande force électromotrice est le générateur.\nL'autre pile se comporte alors comme un récepteur, et sa force électromotrice vient en déduction au numérateur de la loi de Pouillet.",
           "exercise": {
             "id": "premiere_c_physique_l03_puissance_energie_electrique_p04_q4",
-            "type": "mcq",
-            "prompt": "Lorsque deux générateurs sont montés en opposition, le rôle de générateur revient :",
+            "type": "true_false",
+            "prompt": "Quand deux générateurs sont montés en opposition, celui de plus faible force électromotrice reste générateur.",
             "options": [
-              "À celui de plus faible force électromotrice",
-              "Aux deux en même temps",
-              "À celui de plus grande résistance interne",
-              "À celui de plus grande force électromotrice, l'autre devenant un récepteur"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La pile de plus grande f.é.m. impose le sens du courant : elle est le générateur, l'autre devient récepteur."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : c’est celui de plus grande force électromotrice qui est générateur ; l’autre devient récepteur."
           }
         },
         {
@@ -1025,16 +998,15 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
           "paragraphText": "Dans le circuit à deux piles en opposition, la puissance engendrée est celle du générateur réel, la pile de force électromotrice e2 = 10 V.\nAvec I ≈ 0,1 A, on calcule Pe = e2 × I = 1 W.",
           "exercise": {
             "id": "premiere_c_physique_l03_puissance_energie_electrique_p04_q5",
-            "type": "mcq",
-            "prompt": "Dans un circuit série, la pile génératrice a une f.é.m. e2 = 10 V et le courant vaut I ≈ 0,1 A. La puissance engendrée vaut :",
+            "type": "fill_words",
+            "prompt": "Une pile de force électromotrice 10 V débite un courant de 0,1 A : la puissance engendrée vaut ___ W.",
             "options": [
-              "1 W",
-              "0,85 W",
-              "10 W",
-              "0,15 W"
+              "1",
+              "10",
+              "0,1"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Pe = e2 × I = 10 × 0,1 = 1 W."
+            "explanation": "Pe = e × I = 10 × 0,1 = 1 W."
           }
         },
         {
@@ -1094,16 +1066,15 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
       "exercises": [
         {
           "id": "premiere_c_physique_l03_puissance_energie_electrique_p04_q1",
-          "type": "mcq",
-          "prompt": "La loi de Pouillet donne l'intensité d'un circuit série par :",
+          "type": "fill_words",
+          "prompt": "La loi de Pouillet donne l’intensité du courant dans un circuit ___.",
           "options": [
-            "$I = \\frac{\\sum E - \\sum E'}{\\sum R}$",
-            "$I = \\frac{\\sum R}{\\sum E}$",
-            "$I = \\sum E \\times \\sum R$",
-            "$I = \\frac{\\sum E + \\sum E'}{\\sum R}$ dans tous les cas"
+            "série",
+            "parallèle",
+            "ouvert"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Loi de Pouillet : I = (ΣE − ΣE')/ΣR, toutes les résistances de la maille étant comptées."
+          "explanation": "I = (ΣE − ΣE’) / ΣR."
         },
         {
           "id": "premiere_c_physique_l03_puissance_energie_electrique_p04_q2",
@@ -1133,29 +1104,26 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
         },
         {
           "id": "premiere_c_physique_l03_puissance_energie_electrique_p04_q4",
-          "type": "mcq",
-          "prompt": "Lorsque deux générateurs sont montés en opposition, le rôle de générateur revient :",
+          "type": "true_false",
+          "prompt": "Quand deux générateurs sont montés en opposition, celui de plus faible force électromotrice reste générateur.",
           "options": [
-            "À celui de plus faible force électromotrice",
-            "Aux deux en même temps",
-            "À celui de plus grande résistance interne",
-            "À celui de plus grande force électromotrice, l'autre devenant un récepteur"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La pile de plus grande f.é.m. impose le sens du courant : elle est le générateur, l'autre devient récepteur."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c’est celui de plus grande force électromotrice qui est générateur ; l’autre devient récepteur."
         },
         {
           "id": "premiere_c_physique_l03_puissance_energie_electrique_p04_q5",
-          "type": "mcq",
-          "prompt": "Dans un circuit série, la pile génératrice a une f.é.m. e2 = 10 V et le courant vaut I ≈ 0,1 A. La puissance engendrée vaut :",
+          "type": "fill_words",
+          "prompt": "Une pile de force électromotrice 10 V débite un courant de 0,1 A : la puissance engendrée vaut ___ W.",
           "options": [
-            "1 W",
-            "0,85 W",
-            "10 W",
-            "0,15 W"
+            "1",
+            "10",
+            "0,1"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Pe = e2 × I = 10 × 0,1 = 1 W."
+          "explanation": "Pe = e × I = 10 × 0,1 = 1 W."
         },
         {
           "id": "premiere_c_physique_l03_puissance_energie_electrique_p04_q6",
@@ -1256,16 +1224,14 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
           "paragraphText": "Pour le générateur, le rendement est le quotient de la puissance fournie par la puissance engendrée : $\\eta = \\frac{U_{PN}}{E} = \\frac{E - rI}{E}$.\nIl se réécrit $\\eta = 1 - \\frac{rI}{E}$ : la perte relative vient de la résistance interne.",
           "exercise": {
             "id": "premiere_c_physique_l03_puissance_energie_electrique_p05_q2",
-            "type": "mcq",
-            "prompt": "Le rendement d'un générateur s'écrit :",
+            "type": "true_false",
+            "prompt": "Le rendement d’un générateur s’écrit η = 1 − rI / E.",
             "options": [
-              "$\\eta = \\frac{E}{U_{PN}}$",
-              "$\\eta = 1 - \\frac{rI}{E}$",
-              "$\\eta = \\frac{rI}{E}$",
-              "$\\eta = E - rI$"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "η = Pf/Pe = (UPN·I)/(E·I) = (E − rI)/E = 1 − rI/E, inférieur à 1."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : η = UPN / E = (E − rI) / E."
           }
         },
         {
@@ -1277,16 +1243,15 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
           "paragraphText": "Exemple : un dipôle X est l'association en parallèle de deux conducteurs ohmiques R1 = 40 Ω et R2 = 24 Ω.\nOn le remplace par un résistor unique dont la résistance est le produit des deux, divisé par leur somme.",
           "exercise": {
             "id": "premiere_c_physique_l03_puissance_energie_electrique_p05_q3",
-            "type": "mcq",
-            "prompt": "Deux conducteurs ohmiques de 40 Ω et 24 Ω sont montés en parallèle. Leur résistance équivalente vaut :",
+            "type": "fill_words",
+            "prompt": "Deux conducteurs ohmiques de 40 Ω et 24 Ω montés en parallèle équivalent à ___ Ω.",
             "options": [
-              "64 Ω",
-              "32 Ω",
-              "15 Ω",
-              "9,6 Ω"
+              "15",
+              "64",
+              "32"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "R = (40 × 24) divisé par (40 + 24) = 960 divisé par 64 = 15 Ω."
+            "correctAnswerIndex": 0,
+            "explanation": "Req = (40 × 24) / (40 + 24) = 960 / 64 = 15 Ω."
           }
         },
         {
@@ -1319,16 +1284,15 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
           "paragraphText": "Exemple : un moteur de force contre électromotrice E' = 100 V a une tension à ses bornes UAB = 107,5 V, dans un circuit alimenté par un générateur de 120 V.\nSon rendement est le quotient de E' par UAB ; le rendement du circuit entier, lui, vaut E' divisé par E, soit 0,83.",
           "exercise": {
             "id": "premiere_c_physique_l03_puissance_energie_electrique_p05_q5",
-            "type": "mcq",
-            "prompt": "Un moteur de force contre électromotrice E' = 100 V fonctionne sous une tension UAB = 107,5 V. Le rendement du moteur vaut :",
+            "type": "fill_words",
+            "prompt": "Un moteur de force contre-électromotrice 100 V fonctionne sous 107,5 V : son rendement vaut environ ___ %.",
             "options": [
-              "93,02 %",
-              "83 %",
-              "100 %",
-              "50 %"
+              "93",
+              "83",
+              "100"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "η = E' divisé par UAB = 100 divisé par 107,5, soit 93,02 % ; 83 % (100/120) serait le rendement du circuit entier."
+            "explanation": "η = E’ / U = 100 / 107,5 ≈ 0,93."
           }
         },
         {
@@ -1401,29 +1365,26 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
         },
         {
           "id": "premiere_c_physique_l03_puissance_energie_electrique_p05_q2",
-          "type": "mcq",
-          "prompt": "Le rendement d'un générateur s'écrit :",
+          "type": "true_false",
+          "prompt": "Le rendement d’un générateur s’écrit η = 1 − rI / E.",
           "options": [
-            "$\\eta = \\frac{E}{U_{PN}}$",
-            "$\\eta = 1 - \\frac{rI}{E}$",
-            "$\\eta = \\frac{rI}{E}$",
-            "$\\eta = E - rI$"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "η = Pf/Pe = (UPN·I)/(E·I) = (E − rI)/E = 1 − rI/E, inférieur à 1."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : η = UPN / E = (E − rI) / E."
         },
         {
           "id": "premiere_c_physique_l03_puissance_energie_electrique_p05_q3",
-          "type": "mcq",
-          "prompt": "Deux conducteurs ohmiques de 40 Ω et 24 Ω sont montés en parallèle. Leur résistance équivalente vaut :",
+          "type": "fill_words",
+          "prompt": "Deux conducteurs ohmiques de 40 Ω et 24 Ω montés en parallèle équivalent à ___ Ω.",
           "options": [
-            "64 Ω",
-            "32 Ω",
-            "15 Ω",
-            "9,6 Ω"
+            "15",
+            "64",
+            "32"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "R = (40 × 24) divisé par (40 + 24) = 960 divisé par 64 = 15 Ω."
+          "correctAnswerIndex": 0,
+          "explanation": "Req = (40 × 24) / (40 + 24) = 960 / 64 = 15 Ω."
         },
         {
           "id": "premiere_c_physique_l03_puissance_energie_electrique_p05_q4",
@@ -1440,16 +1401,15 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
         },
         {
           "id": "premiere_c_physique_l03_puissance_energie_electrique_p05_q5",
-          "type": "mcq",
-          "prompt": "Un moteur de force contre électromotrice E' = 100 V fonctionne sous une tension UAB = 107,5 V. Le rendement du moteur vaut :",
+          "type": "fill_words",
+          "prompt": "Un moteur de force contre-électromotrice 100 V fonctionne sous 107,5 V : son rendement vaut environ ___ %.",
           "options": [
-            "93,02 %",
-            "83 %",
-            "100 %",
-            "50 %"
+            "93",
+            "83",
+            "100"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "η = E' divisé par UAB = 100 divisé par 107,5, soit 93,02 % ; 83 % (100/120) serait le rendement du circuit entier."
+          "explanation": "η = E’ / U = 100 / 107,5 ≈ 0,93."
         },
         {
           "id": "premiere_c_physique_l03_puissance_energie_electrique_p05_q6",

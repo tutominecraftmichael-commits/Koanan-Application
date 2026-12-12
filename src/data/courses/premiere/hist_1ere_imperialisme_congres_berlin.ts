@@ -66,15 +66,15 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
           "paragraphText": "À partir de 1880, la crise de surproduction pousse les Européens à rechercher de nouveaux marchés.\nLe but est d'écouler le surplus de leur production industrielle.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p01_q2",
-            "type": "mcq",
-            "prompt": "À partir de 1880, les Européens recherchent de nouveaux marchés pour :",
+            "type": "fill_words",
+            "prompt": "À partir de 1880, les Européens recherchent de nouveaux marchés pour écouler le ___ de leur production.",
             "options": [
-              "Acheter des produits africains uniquement",
-              "Écouler le surplus de leur production",
-              "Réduire leur industrie",
-              "Financer les royaumes africains"
+              "surplus",
+              "manque",
+              "coût",
+              "prix"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon relie la recherche de nouveaux marchés à la crise de surproduction à partir de 1880."
           }
         },
@@ -108,16 +108,14 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
           "paragraphText": "L'Afrique est une zone de placement, ou investissement, pour les capitaux européens.\nLes Européens cherchent à placer le surplus de leur argent dans les colonies, où les taux d'intérêt sont plus élevés qu'en Europe.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p01_q4",
-            "type": "mcq",
-            "prompt": "Les Européens placent leur argent dans les colonies parce que :",
+            "type": "true_false",
+            "prompt": "Les Européens placent leur argent dans les colonies parce que les taux d'intérêt y sont plus élevés qu'en Europe.",
             "options": [
-              "Les taux d'intérêt y sont plus élevés qu'en Europe",
-              "Les colonies interdisent les banques",
-              "L'Europe manque de produits à vendre",
-              "Les colonies n'ont pas de matières premières"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Selon la leçon, les taux d'intérêt plus élevés dans les colonies attirent le surplus des capitaux européens."
+            "explanation": "Vrai : c'est l'une des causes économiques de l'impérialisme (placer les capitaux)."
           }
         },
         {
@@ -150,13 +148,13 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
           "paragraphText": "Exemple : le 28 juillet 1885, devant la Chambre des députés, Jules Ferry prononce un discours sur la colonisation.\nIl y affirme que les colonies sont un placement de capitaux des plus avantageux et que la fondation d'une colonie, c'est la création d'un débouché.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p01_q6",
-            "type": "mcq",
-            "prompt": "Dans son discours de 1885, Jules Ferry présente la fondation d'une colonie comme :",
+            "type": "fill_words",
+            "prompt": "Dans son discours de 1885, Jules Ferry présente la fondation d'une colonie comme la création d'un ___.",
             "options": [
-              "La création d'un débouché",
-              "Une perte certaine de capitaux",
-              "La fin du commerce européen",
-              "Un acte purement militaire"
+              "débouché",
+              "impôt",
+              "royaume",
+              "conflit"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Pour Jules Ferry, fonder une colonie, c'est créer un débouché pour l'industrie qui en manque."
@@ -211,15 +209,15 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p01_q2",
-          "type": "mcq",
-          "prompt": "À partir de 1880, les Européens recherchent de nouveaux marchés pour :",
+          "type": "fill_words",
+          "prompt": "À partir de 1880, les Européens recherchent de nouveaux marchés pour écouler le ___ de leur production.",
           "options": [
-            "Acheter des produits africains uniquement",
-            "Écouler le surplus de leur production",
-            "Réduire leur industrie",
-            "Financer les royaumes africains"
+            "surplus",
+            "manque",
+            "coût",
+            "prix"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon relie la recherche de nouveaux marchés à la crise de surproduction à partir de 1880."
         },
         {
@@ -237,16 +235,14 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p01_q4",
-          "type": "mcq",
-          "prompt": "Les Européens placent leur argent dans les colonies parce que :",
+          "type": "true_false",
+          "prompt": "Les Européens placent leur argent dans les colonies parce que les taux d'intérêt y sont plus élevés qu'en Europe.",
           "options": [
-            "Les taux d'intérêt y sont plus élevés qu'en Europe",
-            "Les colonies interdisent les banques",
-            "L'Europe manque de produits à vendre",
-            "Les colonies n'ont pas de matières premières"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Selon la leçon, les taux d'intérêt plus élevés dans les colonies attirent le surplus des capitaux européens."
+          "explanation": "Vrai : c'est l'une des causes économiques de l'impérialisme (placer les capitaux)."
         },
         {
           "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p01_q5",
@@ -263,13 +259,13 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p01_q6",
-          "type": "mcq",
-          "prompt": "Dans son discours de 1885, Jules Ferry présente la fondation d'une colonie comme :",
+          "type": "fill_words",
+          "prompt": "Dans son discours de 1885, Jules Ferry présente la fondation d'une colonie comme la création d'un ___.",
           "options": [
-            "La création d'un débouché",
-            "Une perte certaine de capitaux",
-            "La fin du commerce européen",
-            "Un acte purement militaire"
+            "débouché",
+            "impôt",
+            "royaume",
+            "conflit"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Pour Jules Ferry, fonder une colonie, c'est créer un débouché pour l'industrie qui en manque."
@@ -329,13 +325,13 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
           "paragraphText": "Au plan politique, les Européens veulent affirmer leur puissance, leur grandeur, leur prestige et leur rayonnement.\nCela doit se traduire par la possession d'une colonie.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p02_q1",
-            "type": "mcq",
-            "prompt": "Au plan politique, la possession d'une colonie permet aux Européens :",
+            "type": "fill_words",
+            "prompt": "Au plan politique, la possession d'une colonie permet aux Européens d'affirmer leur puissance, leur ___ et leur rayonnement.",
             "options": [
-              "D'affirmer leur puissance, leur prestige et leur rayonnement",
-              "De réduire leur marine de guerre",
-              "D'abandonner leurs industries",
-              "De partager leurs colonies avec l'Afrique"
+              "prestige",
+              "pauvreté",
+              "neutralité",
+              "faiblesse"
             ],
             "correctAnswerIndex": 0,
             "explanation": "La leçon rattache la quête de colonies à la volonté d'affirmer puissance, grandeur, prestige et rayonnement."
@@ -392,16 +388,14 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
           "paragraphText": "Les progrès scientifiques et techniques favorisent une explosion démographique en Europe.\nElle entraîne le chômage, le surpeuplement, le manque de terres cultivables et l'exode rural ; des territoires au climat tempéré accueillent le surplus de population.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p02_q4",
-            "type": "mcq",
-            "prompt": "L'explosion démographique européenne entraîne notamment :",
+            "type": "true_false",
+            "prompt": "L'explosion démographique européenne du XIXe siècle entraîne une baisse du chômage.",
             "options": [
-              "Une baisse du chômage",
-              "Un surplus de terres cultivables",
-              "Le chômage, le surpeuplement et le manque de terres cultivables",
-              "La fin de l'exode rural"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Ce sont les problèmes cités par la leçon, qui poussent à installer le surplus de population dans des territoires au climat tempéré."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle entraîne le chômage, le surpeuplement et le manque de terres cultivables ; les colonies doivent accueillir ce surplus de population."
           }
         },
         {
@@ -434,15 +428,15 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
           "paragraphText": "Piège de classement : se ravitailler en matières premières n'est pas une cause politique.\nC'est une cause économique, comme écouler le surplus des produits industriels et conquérir des zones d'investissement.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p02_q6",
-            "type": "mcq",
-            "prompt": "Se ravitailler en matières premières est une cause :",
+            "type": "fill_words",
+            "prompt": "Se ravitailler en matières premières est une cause ___ de l'impérialisme.",
             "options": [
-              "Politique",
-              "Économique",
-              "Civilisatrice",
-              "Démographique"
+              "économique",
+              "politique",
+              "civilisatrice",
+              "démographique"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "L'approvisionnement en matières premières et l'écoulement du surplus industriel sont des causes économiques."
           }
         },
@@ -482,13 +476,13 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p02_q1",
-          "type": "mcq",
-          "prompt": "Au plan politique, la possession d'une colonie permet aux Européens :",
+          "type": "fill_words",
+          "prompt": "Au plan politique, la possession d'une colonie permet aux Européens d'affirmer leur puissance, leur ___ et leur rayonnement.",
           "options": [
-            "D'affirmer leur puissance, leur prestige et leur rayonnement",
-            "De réduire leur marine de guerre",
-            "D'abandonner leurs industries",
-            "De partager leurs colonies avec l'Afrique"
+            "prestige",
+            "pauvreté",
+            "neutralité",
+            "faiblesse"
           ],
           "correctAnswerIndex": 0,
           "explanation": "La leçon rattache la quête de colonies à la volonté d'affirmer puissance, grandeur, prestige et rayonnement."
@@ -521,16 +515,14 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p02_q4",
-          "type": "mcq",
-          "prompt": "L'explosion démographique européenne entraîne notamment :",
+          "type": "true_false",
+          "prompt": "L'explosion démographique européenne du XIXe siècle entraîne une baisse du chômage.",
           "options": [
-            "Une baisse du chômage",
-            "Un surplus de terres cultivables",
-            "Le chômage, le surpeuplement et le manque de terres cultivables",
-            "La fin de l'exode rural"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Ce sont les problèmes cités par la leçon, qui poussent à installer le surplus de population dans des territoires au climat tempéré."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle entraîne le chômage, le surpeuplement et le manque de terres cultivables ; les colonies doivent accueillir ce surplus de population."
         },
         {
           "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p02_q5",
@@ -547,15 +539,15 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p02_q6",
-          "type": "mcq",
-          "prompt": "Se ravitailler en matières premières est une cause :",
+          "type": "fill_words",
+          "prompt": "Se ravitailler en matières premières est une cause ___ de l'impérialisme.",
           "options": [
-            "Politique",
-            "Économique",
-            "Civilisatrice",
-            "Démographique"
+            "économique",
+            "politique",
+            "civilisatrice",
+            "démographique"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "L'approvisionnement en matières premières et l'écoulement du surplus industriel sont des causes économiques."
         },
         {
@@ -612,13 +604,13 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
           "paragraphText": "Le bassin du fleuve Congo est un espace de grosses rivalités entre les puissances coloniales.\nLa leçon cite le Portugal, la Belgique et la France ; les Portugais sont présents depuis le XVIe siècle, principalement dans l'enclave du Cabinda.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p03_q1",
-            "type": "mcq",
-            "prompt": "Les rivalités à l'origine du Congrès de Berlin portent surtout sur :",
+            "type": "fill_words",
+            "prompt": "Les rivalités à l'origine du Congrès de Berlin portent surtout sur le bassin du fleuve ___.",
             "options": [
-              "Le bassin du fleuve Congo",
-              "Les canaux de Suez et de Panama",
-              "Les mines de houille anglaises",
-              "Les terres d'Algérie uniquement"
+              "Congo",
+              "Nil",
+              "Zambèze",
+              "Sénégal"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Selon la leçon, le bassin du Congo oppose le Portugal, la Belgique et la France, ce qui prépare le congrès."
@@ -654,13 +646,13 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
           "paragraphText": "Exemple : la France, par l'intermédiaire de Savorgnan de Brazza, devance les prétentions du roi belge.\nL'explorateur français signe des traités avec le roi des Batéké.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p03_q3",
-            "type": "mcq",
-            "prompt": "Savorgnan de Brazza signe des traités avec :",
+            "type": "fill_words",
+            "prompt": "Pour la France, Savorgnan de Brazza signe des traités avec le roi des ___.",
             "options": [
-              "Le roi des Batéké",
-              "Le chancelier Bismarck",
-              "Le roi Léopold II",
-              "Les chefs du Cabinda"
+              "Batéké",
+              "Ashanti",
+              "Zoulous",
+              "Baoulé"
             ],
             "correctAnswerIndex": 0,
             "explanation": "La leçon indique que Brazza signe des traités avec le roi des Batéké, devançant les prétentions belges."
@@ -717,16 +709,14 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
           "paragraphText": "Piège : aucun État ni royaume africain n'est convié au congrès.\nLa leçon le souligne : 14 nations occidentales et orientales décident de l'avenir politique du continent sans les Africains.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p03_q6",
-            "type": "mcq",
-            "prompt": "Au Congrès de Berlin, les Africains sont représentés :",
+            "type": "true_false",
+            "prompt": "Au Congrès de Berlin (1884-1885), aucun État ni royaume africain n'est représenté.",
             "options": [
-              "Par les rois des Batéké",
-              "Par 14 royaumes africains",
-              "Par aucun État ni royaume africain",
-              "Par le Portugal"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La leçon note expressément qu'aucun État ni royaume africain n'est convié à ce congrès."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l'Afrique est partagée par les puissances européennes sans aucun représentant africain."
           }
         },
         {
@@ -765,13 +755,13 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p03_q1",
-          "type": "mcq",
-          "prompt": "Les rivalités à l'origine du Congrès de Berlin portent surtout sur :",
+          "type": "fill_words",
+          "prompt": "Les rivalités à l'origine du Congrès de Berlin portent surtout sur le bassin du fleuve ___.",
           "options": [
-            "Le bassin du fleuve Congo",
-            "Les canaux de Suez et de Panama",
-            "Les mines de houille anglaises",
-            "Les terres d'Algérie uniquement"
+            "Congo",
+            "Nil",
+            "Zambèze",
+            "Sénégal"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Selon la leçon, le bassin du Congo oppose le Portugal, la Belgique et la France, ce qui prépare le congrès."
@@ -791,13 +781,13 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p03_q3",
-          "type": "mcq",
-          "prompt": "Savorgnan de Brazza signe des traités avec :",
+          "type": "fill_words",
+          "prompt": "Pour la France, Savorgnan de Brazza signe des traités avec le roi des ___.",
           "options": [
-            "Le roi des Batéké",
-            "Le chancelier Bismarck",
-            "Le roi Léopold II",
-            "Les chefs du Cabinda"
+            "Batéké",
+            "Ashanti",
+            "Zoulous",
+            "Baoulé"
           ],
           "correctAnswerIndex": 0,
           "explanation": "La leçon indique que Brazza signe des traités avec le roi des Batéké, devançant les prétentions belges."
@@ -830,16 +820,14 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p03_q6",
-          "type": "mcq",
-          "prompt": "Au Congrès de Berlin, les Africains sont représentés :",
+          "type": "true_false",
+          "prompt": "Au Congrès de Berlin (1884-1885), aucun État ni royaume africain n'est représenté.",
           "options": [
-            "Par les rois des Batéké",
-            "Par 14 royaumes africains",
-            "Par aucun État ni royaume africain",
-            "Par le Portugal"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La leçon note expressément qu'aucun État ni royaume africain n'est convié à ce congrès."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l'Afrique est partagée par les puissances européennes sans aucun représentant africain."
         },
         {
           "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p03_relier",
@@ -894,15 +882,15 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
           "paragraphText": "• Acte général du Congrès de Berlin : le texte des décisions du congrès.\nIl compte 6 chapitres et 38 articles, avec des résolutions économiques, politiques et humanitaires.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p04_q1",
-            "type": "mcq",
-            "prompt": "L'Acte général du Congrès de Berlin compte :",
+            "type": "fill_words",
+            "prompt": "L'Acte général du Congrès de Berlin compte 6 chapitres et ___ articles.",
             "options": [
-              "38 chapitres et 6 articles",
-              "6 chapitres et 38 articles",
-              "14 chapitres et 14 articles",
-              "2 chapitres et 10 articles"
+              "38",
+              "14",
+              "6",
+              "10"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon précise le nombre exact : 6 chapitres et 38 articles."
           }
         },
@@ -936,16 +924,14 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
           "paragraphText": "Résolutions d'ordre politique : la rive droite du Congo est attribuée à la France.\nLa rive gauche revient à Léopold II et l'enclave du Cabinda au Portugal.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p04_q3",
-            "type": "mcq",
-            "prompt": "Au congrès, la rive droite du Congo est attribuée :",
+            "type": "true_false",
+            "prompt": "Au Congrès de Berlin, la rive droite du Congo est attribuée à Léopold II.",
             "options": [
-              "À Léopold II",
-              "Au Portugal",
-              "À la France",
-              "À l'Allemagne"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La leçon attribue la rive droite à la France, la rive gauche à Léopold II et le Cabinda au Portugal."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : la rive droite du Congo est attribuée à la France."
           }
         },
         {
@@ -978,15 +964,15 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
           "paragraphText": "Résolutions d'ordre humanitaire : les puissances européennes s'engagent à lutter contre la traite négrière.\nElles s'engagent aussi à lutter contre les sacrifices humains sur le continent africain.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p04_q5",
-            "type": "mcq",
-            "prompt": "Les résolutions humanitaires engagent les Européens à lutter contre :",
+            "type": "fill_words",
+            "prompt": "Les résolutions humanitaires du Congrès de Berlin engagent les Européens à lutter contre la traite négrière et les ___ humains.",
             "options": [
-              "Le commerce international",
-              "La traite négrière et les sacrifices humains",
-              "Les explorations scientifiques",
-              "Les bases navales"
+              "sacrifices",
+              "droits",
+              "échanges",
+              "progrès"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Selon la leçon, l'engagement humanitaire porte sur la traite négrière et les sacrifices humains."
           }
         },
@@ -1047,15 +1033,15 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p04_q1",
-          "type": "mcq",
-          "prompt": "L'Acte général du Congrès de Berlin compte :",
+          "type": "fill_words",
+          "prompt": "L'Acte général du Congrès de Berlin compte 6 chapitres et ___ articles.",
           "options": [
-            "38 chapitres et 6 articles",
-            "6 chapitres et 38 articles",
-            "14 chapitres et 14 articles",
-            "2 chapitres et 10 articles"
+            "38",
+            "14",
+            "6",
+            "10"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon précise le nombre exact : 6 chapitres et 38 articles."
         },
         {
@@ -1073,16 +1059,14 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p04_q3",
-          "type": "mcq",
-          "prompt": "Au congrès, la rive droite du Congo est attribuée :",
+          "type": "true_false",
+          "prompt": "Au Congrès de Berlin, la rive droite du Congo est attribuée à Léopold II.",
           "options": [
-            "À Léopold II",
-            "Au Portugal",
-            "À la France",
-            "À l'Allemagne"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La leçon attribue la rive droite à la France, la rive gauche à Léopold II et le Cabinda au Portugal."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : la rive droite du Congo est attribuée à la France."
         },
         {
           "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p04_q4",
@@ -1099,15 +1083,15 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p04_q5",
-          "type": "mcq",
-          "prompt": "Les résolutions humanitaires engagent les Européens à lutter contre :",
+          "type": "fill_words",
+          "prompt": "Les résolutions humanitaires du Congrès de Berlin engagent les Européens à lutter contre la traite négrière et les ___ humains.",
           "options": [
-            "Le commerce international",
-            "La traite négrière et les sacrifices humains",
-            "Les explorations scientifiques",
-            "Les bases navales"
+            "sacrifices",
+            "droits",
+            "échanges",
+            "progrès"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Selon la leçon, l'engagement humanitaire porte sur la traite négrière et les sacrifices humains."
         },
         {
@@ -1177,15 +1161,15 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
           "paragraphText": "• Course au clocher : ruée coloniale activée par le Congrès de Berlin.\nOn l'appelle aussi scramble : les puissances se précipitent pour occuper effectivement les territoires africains.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p05_q1",
-            "type": "mcq",
-            "prompt": "La course au clocher désigne :",
+            "type": "fill_words",
+            "prompt": "La course au ___ désigne la ruée coloniale qui suit le Congrès de Berlin.",
             "options": [
-              "Une course de chevaux à Berlin",
-              "La ruée coloniale qui suit le congrès",
-              "Une exploration scientifique du Congo",
-              "La construction des bases navales"
+              "clocher",
+              "trésor",
+              "drapeau",
+              "fleuve"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon définit la conséquence immédiate du congrès : la ruée coloniale, ou scramble."
           }
         },
@@ -1198,15 +1182,15 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
           "paragraphText": "Conséquence territoriale et politique : l'Afrique entière est morcelée entre les puissances européennes en plusieurs territoires coloniaux.\nCe morcellement, appelé balkanisation, sépare des peuples africains.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p05_q2",
-            "type": "mcq",
-            "prompt": "La balkanisation de l'Afrique signifie que :",
+            "type": "fill_words",
+            "prompt": "La ___ de l'Afrique désigne son morcellement en plusieurs territoires coloniaux entre les puissances européennes.",
             "options": [
-              "L'Afrique est unifiée en un seul État",
-              "L'Afrique est morcelée en plusieurs territoires coloniaux entre les puissances européennes",
-              "Les royaumes africains partagent l'Europe",
-              "Le commerce fluvial devient libre"
+              "balkanisation",
+              "unification",
+              "libération",
+              "industrialisation"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "C'est la conséquence territoriale et politique donnée par la leçon : un continent morcelé entre puissances européennes."
           }
         },
@@ -1282,16 +1266,14 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
           "paragraphText": "Le congrès décide de l'avenir politique du continent africain.\nPourtant, la leçon souligne qu'aucun État ni royaume africain n'y est convié, alors que 14 nations y participent.",
           "exercise": {
             "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p05_q6",
-            "type": "mcq",
-            "prompt": "Combien de nations participent au Congrès de Berlin selon la leçon ?",
+            "type": "true_false",
+            "prompt": "Selon la leçon, 14 nations participent au Congrès de Berlin.",
             "options": [
-              "14 nations",
-              "6 nations",
-              "38 nations",
-              "2 nations"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La leçon compte 14 nations participantes, et aucun État africain parmi elles."
+            "explanation": "Vrai : 14 nations y participent, sans aucun représentant africain."
           }
         },
         {
@@ -1330,28 +1312,28 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p05_q1",
-          "type": "mcq",
-          "prompt": "La course au clocher désigne :",
+          "type": "fill_words",
+          "prompt": "La course au ___ désigne la ruée coloniale qui suit le Congrès de Berlin.",
           "options": [
-            "Une course de chevaux à Berlin",
-            "La ruée coloniale qui suit le congrès",
-            "Une exploration scientifique du Congo",
-            "La construction des bases navales"
+            "clocher",
+            "trésor",
+            "drapeau",
+            "fleuve"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon définit la conséquence immédiate du congrès : la ruée coloniale, ou scramble."
         },
         {
           "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p05_q2",
-          "type": "mcq",
-          "prompt": "La balkanisation de l'Afrique signifie que :",
+          "type": "fill_words",
+          "prompt": "La ___ de l'Afrique désigne son morcellement en plusieurs territoires coloniaux entre les puissances européennes.",
           "options": [
-            "L'Afrique est unifiée en un seul État",
-            "L'Afrique est morcelée en plusieurs territoires coloniaux entre les puissances européennes",
-            "Les royaumes africains partagent l'Europe",
-            "Le commerce fluvial devient libre"
+            "balkanisation",
+            "unification",
+            "libération",
+            "industrialisation"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "C'est la conséquence territoriale et politique donnée par la leçon : un continent morcelé entre puissances européennes."
         },
         {
@@ -1395,16 +1377,14 @@ export const HIST_1ERE_T2_L01_IMPERIALISME_CONGRES_BERLIN: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p05_q6",
-          "type": "mcq",
-          "prompt": "Combien de nations participent au Congrès de Berlin selon la leçon ?",
+          "type": "true_false",
+          "prompt": "Selon la leçon, 14 nations participent au Congrès de Berlin.",
           "options": [
-            "14 nations",
-            "6 nations",
-            "38 nations",
-            "2 nations"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La leçon compte 14 nations participantes, et aucun État africain parmi elles."
+          "explanation": "Vrai : 14 nations y participent, sans aucun représentant africain."
         },
         {
           "id": "premiere_hg_histoire_t2_l01_imperialisme_congres_berlin_p05_relier",

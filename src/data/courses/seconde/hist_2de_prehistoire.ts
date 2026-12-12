@@ -43,15 +43,15 @@ export const HIST_2DE_T2_L01_PREHISTOIRE: CurriculumChapter = {
           "paragraphText": "La préhistoire est la très longue période qui précède l'histoire.\nElle s'achève avec l'invention de l'écriture, vers 3 000 ans avant J.-C.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l01_prehistoire_p01_q1",
-            "type": "mcq",
-            "prompt": "Quel événement marque la fin de la préhistoire ?",
+            "type": "fill_words",
+            "prompt": "La préhistoire se termine avec l'invention de l'___.",
             "options": [
-              "La découverte du feu",
-              "L'apparition de l'agriculture",
-              "L'invention de l'écriture",
-              "L'invention de la roue"
+              "écriture",
+              "agriculture",
+              "élevage",
+              "outil"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Avec l'écriture commence l'histoire ; avant, c'est la préhistoire."
           }
         },
@@ -85,16 +85,14 @@ export const HIST_2DE_T2_L01_PREHISTOIRE: CurriculumChapter = {
           "paragraphText": "Sans écrits, on connaît la préhistoire grâce à :\n• l'archéologie : étude des vestiges mis au jour par les fouilles ;\n• la paléontologie : étude des fossiles.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l01_prehistoire_p01_q3",
-            "type": "mcq",
-            "prompt": "Grâce à quelles sciences connaît-on la préhistoire ?",
+            "type": "true_false",
+            "prompt": "On connaît la préhistoire grâce à l'archéologie et à la paléontologie.",
             "options": [
-              "La linguistique et la littérature",
-              "L'astronomie et la météorologie",
-              "L'économie et la démographie",
-              "L'archéologie et la paléontologie"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Sans écrits, ce sont les vestiges et les fossiles qui renseignent sur la préhistoire."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : sans écriture, ce sont les fouilles et l'étude des fossiles qui nous renseignent."
           }
         },
         {
@@ -127,15 +125,15 @@ export const HIST_2DE_T2_L01_PREHISTOIRE: CurriculumChapter = {
           "paragraphText": "Entre les deux, une courte période de transition, le mésolithique (environ -10 000 à -8 000 ans), voit apparaître les premiers changements qui s'épanouiront au néolithique.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l01_prehistoire_p01_q5",
-            "type": "mcq",
-            "prompt": "Comment appelle-t-on la période de transition entre le paléolithique et le néolithique ?",
+            "type": "fill_words",
+            "prompt": "La période de transition entre le paléolithique et le néolithique s'appelle le ___.",
             "options": [
-              "Le néolithique ancien",
-              "Le mésolithique",
-              "L'âge du bronze",
-              "L'Antiquité"
+              "mésolithique",
+              "mégalithe",
+              "Moyen Âge",
+              "quaternaire"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Méso = milieu : le mésolithique est entre les deux."
           }
         },
@@ -185,15 +183,15 @@ export const HIST_2DE_T2_L01_PREHISTOIRE: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_hg_histoire_t2_l01_prehistoire_p01_q1",
-          "type": "mcq",
-          "prompt": "Quel événement marque la fin de la préhistoire ?",
+          "type": "fill_words",
+          "prompt": "La préhistoire se termine avec l'invention de l'___.",
           "options": [
-            "La découverte du feu",
-            "L'apparition de l'agriculture",
-            "L'invention de l'écriture",
-            "L'invention de la roue"
+            "écriture",
+            "agriculture",
+            "élevage",
+            "outil"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Avec l'écriture commence l'histoire ; avant, c'est la préhistoire."
         },
         {
@@ -211,16 +209,14 @@ export const HIST_2DE_T2_L01_PREHISTOIRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l01_prehistoire_p01_q3",
-          "type": "mcq",
-          "prompt": "Grâce à quelles sciences connaît-on la préhistoire ?",
+          "type": "true_false",
+          "prompt": "On connaît la préhistoire grâce à l'archéologie et à la paléontologie.",
           "options": [
-            "La linguistique et la littérature",
-            "L'astronomie et la météorologie",
-            "L'économie et la démographie",
-            "L'archéologie et la paléontologie"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Sans écrits, ce sont les vestiges et les fossiles qui renseignent sur la préhistoire."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : sans écriture, ce sont les fouilles et l'étude des fossiles qui nous renseignent."
         },
         {
           "id": "seconde_a_hg_histoire_t2_l01_prehistoire_p01_q4",
@@ -237,15 +233,15 @@ export const HIST_2DE_T2_L01_PREHISTOIRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l01_prehistoire_p01_q5",
-          "type": "mcq",
-          "prompt": "Comment appelle-t-on la période de transition entre le paléolithique et le néolithique ?",
+          "type": "fill_words",
+          "prompt": "La période de transition entre le paléolithique et le néolithique s'appelle le ___.",
           "options": [
-            "Le néolithique ancien",
-            "Le mésolithique",
-            "L'âge du bronze",
-            "L'Antiquité"
+            "mésolithique",
+            "mégalithe",
+            "Moyen Âge",
+            "quaternaire"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Méso = milieu : le mésolithique est entre les deux."
         },
         {
@@ -304,15 +300,15 @@ export const HIST_2DE_T2_L01_PREHISTOIRE: CurriculumChapter = {
           "paragraphText": "Paléolithique vient du grec :\n• « palaios » : ancien ;\n• « lithos » : pierre.\nC'est l'âge de la pierre ancienne, ou pierre taillée.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l01_prehistoire_p02_q1",
-            "type": "mcq",
-            "prompt": "Que signifie le mot « paléolithique » ?",
+            "type": "fill_words",
+            "prompt": "Le mot « paléolithique » signifie pierre ___.",
             "options": [
-              "Pierre nouvelle",
-              "Pierre précieuse",
-              "Pierre ancienne",
-              "Pierre polie"
+              "ancienne",
+              "nouvelle",
+              "précieuse",
+              "polie"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Palaios = ancien, lithos = pierre."
           }
         },
@@ -325,16 +321,16 @@ export const HIST_2DE_T2_L01_PREHISTOIRE: CurriculumChapter = {
           "paragraphText": "Le paléolithique se divise en trois étapes :\n• inférieur : galets aménagés et bifaces ;\n• moyen : pointes et racloirs ;\n• supérieur : flèches, sagaies, harpons, outils en os.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l01_prehistoire_p02_q2",
-            "type": "mcq",
-            "prompt": "Quel outil caractérise le paléolithique inférieur ?",
+            "type": "fill_words",
+            "prompt": "L'outil qui caractérise le paléolithique inférieur est le ___.",
             "options": [
-              "Le harpon en os",
-              "La hache polie",
-              "La faucille",
-              "Le biface"
+              "biface",
+              "harpon",
+              "marteau",
+              "sabre"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le biface et le galet aménagé sont les outils les plus anciens."
+            "correctAnswerIndex": 0,
+            "explanation": "Le biface caractérise le paléolithique inférieur ; le harpon n'apparaît qu'au paléolithique supérieur."
           }
         },
         {
@@ -388,16 +384,14 @@ export const HIST_2DE_T2_L01_PREHISTOIRE: CurriculumChapter = {
           "paragraphText": "Les hommes du paléolithique sont nomades : ils se déplacent sans cesse pour trouver leur nourriture.\nIls s'abritent dans des grottes ou sous des abris de roche.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l01_prehistoire_p02_q5",
-            "type": "mcq",
-            "prompt": "Que signifie « être nomade » ?",
+            "type": "true_false",
+            "prompt": "Être nomade, c'est vivre toute sa vie dans le même village.",
             "options": [
-              "Se déplacer sans cesse pour trouver sa nourriture",
-              "Vivre toute sa vie dans le même village",
-              "Cultiver la terre au même endroit",
-              "Construire des maisons en pierre"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Le nomade n'a pas d'habitat fixe : il suit les ressources."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : le nomade se déplace sans cesse pour trouver sa nourriture ; celui qui reste au même endroit est sédentaire."
           }
         },
         {
@@ -446,29 +440,29 @@ export const HIST_2DE_T2_L01_PREHISTOIRE: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_hg_histoire_t2_l01_prehistoire_p02_q1",
-          "type": "mcq",
-          "prompt": "Que signifie le mot « paléolithique » ?",
+          "type": "fill_words",
+          "prompt": "Le mot « paléolithique » signifie pierre ___.",
           "options": [
-            "Pierre nouvelle",
-            "Pierre précieuse",
-            "Pierre ancienne",
-            "Pierre polie"
+            "ancienne",
+            "nouvelle",
+            "précieuse",
+            "polie"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Palaios = ancien, lithos = pierre."
         },
         {
           "id": "seconde_a_hg_histoire_t2_l01_prehistoire_p02_q2",
-          "type": "mcq",
-          "prompt": "Quel outil caractérise le paléolithique inférieur ?",
+          "type": "fill_words",
+          "prompt": "L'outil qui caractérise le paléolithique inférieur est le ___.",
           "options": [
-            "Le harpon en os",
-            "La hache polie",
-            "La faucille",
-            "Le biface"
+            "biface",
+            "harpon",
+            "marteau",
+            "sabre"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le biface et le galet aménagé sont les outils les plus anciens."
+          "correctAnswerIndex": 0,
+          "explanation": "Le biface caractérise le paléolithique inférieur ; le harpon n'apparaît qu'au paléolithique supérieur."
         },
         {
           "id": "seconde_a_hg_histoire_t2_l01_prehistoire_p02_q3",
@@ -498,16 +492,14 @@ export const HIST_2DE_T2_L01_PREHISTOIRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l01_prehistoire_p02_q5",
-          "type": "mcq",
-          "prompt": "Que signifie « être nomade » ?",
+          "type": "true_false",
+          "prompt": "Être nomade, c'est vivre toute sa vie dans le même village.",
           "options": [
-            "Se déplacer sans cesse pour trouver sa nourriture",
-            "Vivre toute sa vie dans le même village",
-            "Cultiver la terre au même endroit",
-            "Construire des maisons en pierre"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Le nomade n'a pas d'habitat fixe : il suit les ressources."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : le nomade se déplace sans cesse pour trouver sa nourriture ; celui qui reste au même endroit est sédentaire."
         },
         {
           "id": "seconde_a_hg_histoire_t2_l01_prehistoire_p02_q6",
@@ -565,16 +557,14 @@ export const HIST_2DE_T2_L01_PREHISTOIRE: CurriculumChapter = {
           "paragraphText": "Néolithique vient du grec :\n• « neos » : nouveau ;\n• « lithos » : pierre.\nC'est l'âge de la pierre nouvelle, ou pierre polie.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l01_prehistoire_p03_q1",
-            "type": "mcq",
-            "prompt": "Comment appelle-t-on aussi le néolithique ?",
+            "type": "true_false",
+            "prompt": "Le néolithique est aussi appelé l'âge de la pierre taillée.",
             "options": [
-              "L'âge de la pierre taillée",
-              "L'âge du fer",
-              "L'âge de la pierre polie",
-              "L'âge du bronze"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Au néolithique, la pierre est polie, et non plus seulement taillée."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : le néolithique est l'âge de la pierre polie ; la pierre taillée caractérise le paléolithique."
           }
         },
         {
@@ -628,15 +618,15 @@ export const HIST_2DE_T2_L01_PREHISTOIRE: CurriculumChapter = {
           "paragraphText": "Avec l'agriculture et l'élevage, l'homme se sédentarise : il s'installe durablement au même endroit, construit des villages et apprend à vivre en société.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l01_prehistoire_p03_q4",
-            "type": "mcq",
-            "prompt": "Que signifie « se sédentariser » ?",
+            "type": "fill_words",
+            "prompt": "Se sédentariser, c'est s'installer ___ au même endroit.",
             "options": [
-              "Se déplacer sans cesse pour chasser",
-              "Vivre seul dans la forêt",
-              "Partir explorer d'autres continents",
-              "S'installer durablement au même endroit"
+              "durablement",
+              "rarement",
+              "brièvement",
+              "seul"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Le sédentaire a un habitat fixe, à l'opposé du nomade."
           }
         },
@@ -649,13 +639,13 @@ export const HIST_2DE_T2_L01_PREHISTOIRE: CurriculumChapter = {
           "paragraphText": "Le néolithique voit le développement de la céramique (poterie) : des récipients pour conserver les réserves et cuire les aliments.\nL'art se développe aussi, notamment la peinture des grottes.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l01_prehistoire_p03_q5",
-            "type": "mcq",
-            "prompt": "À quoi servent les poteries du néolithique ?",
+            "type": "fill_words",
+            "prompt": "Au néolithique, les ___ servent à conserver les réserves et à cuire les aliments.",
             "options": [
-              "À conserver les réserves et à cuire les aliments",
-              "À tailler les pierres pour en faire des outils",
-              "À chasser les gros animaux",
-              "À allumer le feu"
+              "poteries",
+              "bifaces",
+              "harpons",
+              "gravures"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Les récipients en terre cuite permettent de stocker et de cuire."
@@ -707,16 +697,14 @@ export const HIST_2DE_T2_L01_PREHISTOIRE: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_hg_histoire_t2_l01_prehistoire_p03_q1",
-          "type": "mcq",
-          "prompt": "Comment appelle-t-on aussi le néolithique ?",
+          "type": "true_false",
+          "prompt": "Le néolithique est aussi appelé l'âge de la pierre taillée.",
           "options": [
-            "L'âge de la pierre taillée",
-            "L'âge du fer",
-            "L'âge de la pierre polie",
-            "L'âge du bronze"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Au néolithique, la pierre est polie, et non plus seulement taillée."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : le néolithique est l'âge de la pierre polie ; la pierre taillée caractérise le paléolithique."
         },
         {
           "id": "seconde_a_hg_histoire_t2_l01_prehistoire_p03_q2",
@@ -746,26 +734,26 @@ export const HIST_2DE_T2_L01_PREHISTOIRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l01_prehistoire_p03_q4",
-          "type": "mcq",
-          "prompt": "Que signifie « se sédentariser » ?",
+          "type": "fill_words",
+          "prompt": "Se sédentariser, c'est s'installer ___ au même endroit.",
           "options": [
-            "Se déplacer sans cesse pour chasser",
-            "Vivre seul dans la forêt",
-            "Partir explorer d'autres continents",
-            "S'installer durablement au même endroit"
+            "durablement",
+            "rarement",
+            "brièvement",
+            "seul"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Le sédentaire a un habitat fixe, à l'opposé du nomade."
         },
         {
           "id": "seconde_a_hg_histoire_t2_l01_prehistoire_p03_q5",
-          "type": "mcq",
-          "prompt": "À quoi servent les poteries du néolithique ?",
+          "type": "fill_words",
+          "prompt": "Au néolithique, les ___ servent à conserver les réserves et à cuire les aliments.",
           "options": [
-            "À conserver les réserves et à cuire les aliments",
-            "À tailler les pierres pour en faire des outils",
-            "À chasser les gros animaux",
-            "À allumer le feu"
+            "poteries",
+            "bifaces",
+            "harpons",
+            "gravures"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Les récipients en terre cuite permettent de stocker et de cuire."
@@ -847,15 +835,15 @@ export const HIST_2DE_T2_L01_PREHISTOIRE: CurriculumChapter = {
           "paragraphText": "Les ancêtres de l'homme se distinguent en se tenant debout et en marchant sur deux pieds : ils sont bipèdes.\nLes autres primates se déplacent le plus souvent à quatre pattes (quadrupèdes).",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l01_prehistoire_p04_q2",
-            "type": "mcq",
-            "prompt": "Que signifie « bipède » ?",
+            "type": "fill_words",
+            "prompt": "Un être ___ marche sur deux pieds.",
             "options": [
-              "Qui marche à quatre pattes",
-              "Qui vit dans les arbres",
-              "Qui mange de la viande",
-              "Qui marche sur deux pieds"
+              "bipède",
+              "quadrupède",
+              "carnivore",
+              "nomade"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Bi = deux, pède = pied : la marche debout."
           }
         },
@@ -889,16 +877,14 @@ export const HIST_2DE_T2_L01_PREHISTOIRE: CurriculumChapter = {
           "paragraphText": "Toumaï, découvert au Tchad en 2001, est le plus ancien représentant connu de la lignée humaine : il a environ 7 millions d'années.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l01_prehistoire_p04_q4",
-            "type": "mcq",
-            "prompt": "Dans quel pays a été découvert Toumaï, le plus ancien représentant connu de la lignée humaine ?",
+            "type": "true_false",
+            "prompt": "Toumaï, le plus ancien représentant connu de la lignée humaine, a été découvert au Tchad.",
             "options": [
-              "En France",
-              "En Chine",
-              "Au Tchad",
-              "Au Brésil"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Toumaï a été découvert au Tchad ; il a environ 7 millions d'années."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : Toumaï a été découvert au Tchad, en Afrique."
           }
         },
         {
@@ -931,15 +917,15 @@ export const HIST_2DE_T2_L01_PREHISTOIRE: CurriculumChapter = {
           "paragraphText": "La célèbre « Lucy », découverte en Éthiopie en 1974, est une australopithèque d'environ 3,2 millions d'années.\nSon squelette confirme l'ancienneté de la présence humaine en Afrique.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l01_prehistoire_p04_q6",
-            "type": "mcq",
-            "prompt": "Qui était « Lucy » ?",
+            "type": "fill_words",
+            "prompt": "« Lucy » est une ___ découverte en Éthiopie.",
             "options": [
-              "Une Homo sapiens découverte en France",
-              "Une reine de l'Égypte antique",
-              "Une archéologue célèbre",
-              "Une australopithèque découverte en Éthiopie"
+              "australopithèque",
+              "reine",
+              "archéologue",
+              "statue"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Lucy est un squelette d'australopithèque (environ 3,2 millions d'années) trouvé en Éthiopie."
           }
         },
@@ -981,15 +967,15 @@ export const HIST_2DE_T2_L01_PREHISTOIRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l01_prehistoire_p04_q2",
-          "type": "mcq",
-          "prompt": "Que signifie « bipède » ?",
+          "type": "fill_words",
+          "prompt": "Un être ___ marche sur deux pieds.",
           "options": [
-            "Qui marche à quatre pattes",
-            "Qui vit dans les arbres",
-            "Qui mange de la viande",
-            "Qui marche sur deux pieds"
+            "bipède",
+            "quadrupède",
+            "carnivore",
+            "nomade"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Bi = deux, pède = pied : la marche debout."
         },
         {
@@ -1007,16 +993,14 @@ export const HIST_2DE_T2_L01_PREHISTOIRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l01_prehistoire_p04_q4",
-          "type": "mcq",
-          "prompt": "Dans quel pays a été découvert Toumaï, le plus ancien représentant connu de la lignée humaine ?",
+          "type": "true_false",
+          "prompt": "Toumaï, le plus ancien représentant connu de la lignée humaine, a été découvert au Tchad.",
           "options": [
-            "En France",
-            "En Chine",
-            "Au Tchad",
-            "Au Brésil"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Toumaï a été découvert au Tchad ; il a environ 7 millions d'années."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : Toumaï a été découvert au Tchad, en Afrique."
         },
         {
           "id": "seconde_a_hg_histoire_t2_l01_prehistoire_p04_q5",
@@ -1033,15 +1017,15 @@ export const HIST_2DE_T2_L01_PREHISTOIRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l01_prehistoire_p04_q6",
-          "type": "mcq",
-          "prompt": "Qui était « Lucy » ?",
+          "type": "fill_words",
+          "prompt": "« Lucy » est une ___ découverte en Éthiopie.",
           "options": [
-            "Une Homo sapiens découverte en France",
-            "Une reine de l'Égypte antique",
-            "Une archéologue célèbre",
-            "Une australopithèque découverte en Éthiopie"
+            "australopithèque",
+            "reine",
+            "archéologue",
+            "statue"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Lucy est un squelette d'australopithèque (environ 3,2 millions d'années) trouvé en Éthiopie."
         },
         {
@@ -1088,15 +1072,15 @@ export const HIST_2DE_T2_L01_PREHISTOIRE: CurriculumChapter = {
           "paragraphText": "Homo erectus, « l'homme qui se tient debout », apparaît il y a environ 2 millions d'années en Afrique de l'Est.\nIl est plus grand que Homo habilis et son cerveau mesure environ 950 cm³.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l01_prehistoire_p05_q1",
-            "type": "mcq",
-            "prompt": "Que signifie le nom « Homo erectus » ?",
+            "type": "fill_words",
+            "prompt": "Le nom « Homo erectus » signifie l'homme qui se tient ___.",
             "options": [
-              "L'homme habile",
-              "L'homme qui se tient debout",
-              "L'homme qui pense",
-              "L'homme du Sud"
+              "debout",
+              "assis",
+              "courbé",
+              "couché"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Erectus = dressé, debout."
           }
         },
@@ -1151,15 +1135,15 @@ export const HIST_2DE_T2_L01_PREHISTOIRE: CurriculumChapter = {
           "paragraphText": "Homo sapiens, « l'homme sage » ou « l'homme qui pense », est notre espèce.\nIl apparaît en Afrique : les plus anciens fossiles connus ont environ 300 000 ans.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l01_prehistoire_p05_q4",
-            "type": "mcq",
-            "prompt": "Que signifie « Homo sapiens » ?",
+            "type": "fill_words",
+            "prompt": "« Homo sapiens » signifie l'homme ___, l'homme qui pense.",
             "options": [
-              "L'homme qui se tient debout",
-              "L'homme habile",
-              "L'homme sage, l'homme qui pense",
-              "L'homme du feu"
+              "sage",
+              "habile",
+              "debout",
+              "fort"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Sapiens = sage, qui pense : c'est notre espèce."
           }
         },
@@ -1193,16 +1177,14 @@ export const HIST_2DE_T2_L01_PREHISTOIRE: CurriculumChapter = {
           "paragraphText": "Des fossiles d'Homo sapiens ont été trouvés partout dans le monde.\nExemples : l'homme de Cro-Magnon (France) et l'homme d'Asselar (Mali).",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l01_prehistoire_p05_q6",
-            "type": "mcq",
-            "prompt": "L'homme d'Asselar, découvert au Mali, appartient à quelle espèce ?",
+            "type": "true_false",
+            "prompt": "L'homme d'Asselar, découvert au Mali, est un Homo erectus.",
             "options": [
-              "Homo habilis",
-              "Australopithèque",
-              "Homo sapiens",
-              "Homo erectus"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L'homme d'Asselar, comme Cro-Magnon, est un Homo sapiens."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : l'homme d'Asselar est un Homo sapiens."
           }
         },
         {
@@ -1230,15 +1212,15 @@ export const HIST_2DE_T2_L01_PREHISTOIRE: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_hg_histoire_t2_l01_prehistoire_p05_q1",
-          "type": "mcq",
-          "prompt": "Que signifie le nom « Homo erectus » ?",
+          "type": "fill_words",
+          "prompt": "Le nom « Homo erectus » signifie l'homme qui se tient ___.",
           "options": [
-            "L'homme habile",
-            "L'homme qui se tient debout",
-            "L'homme qui pense",
-            "L'homme du Sud"
+            "debout",
+            "assis",
+            "courbé",
+            "couché"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Erectus = dressé, debout."
         },
         {
@@ -1269,15 +1251,15 @@ export const HIST_2DE_T2_L01_PREHISTOIRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l01_prehistoire_p05_q4",
-          "type": "mcq",
-          "prompt": "Que signifie « Homo sapiens » ?",
+          "type": "fill_words",
+          "prompt": "« Homo sapiens » signifie l'homme ___, l'homme qui pense.",
           "options": [
-            "L'homme qui se tient debout",
-            "L'homme habile",
-            "L'homme sage, l'homme qui pense",
-            "L'homme du feu"
+            "sage",
+            "habile",
+            "debout",
+            "fort"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Sapiens = sage, qui pense : c'est notre espèce."
         },
         {
@@ -1295,16 +1277,14 @@ export const HIST_2DE_T2_L01_PREHISTOIRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l01_prehistoire_p05_q6",
-          "type": "mcq",
-          "prompt": "L'homme d'Asselar, découvert au Mali, appartient à quelle espèce ?",
+          "type": "true_false",
+          "prompt": "L'homme d'Asselar, découvert au Mali, est un Homo erectus.",
           "options": [
-            "Homo habilis",
-            "Australopithèque",
-            "Homo sapiens",
-            "Homo erectus"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L'homme d'Asselar, comme Cro-Magnon, est un Homo sapiens."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : l'homme d'Asselar est un Homo sapiens."
         },
         {
           "id": "seconde_a_hg_histoire_t2_l01_prehistoire_p05_q7",
@@ -1370,13 +1350,13 @@ export const HIST_2DE_T2_L01_PREHISTOIRE: CurriculumChapter = {
           "paragraphText": "Les traces les plus anciennes de la présence humaine ont été trouvées dans la région du Rift, à l'est de l'Afrique : Olduvai (Tanzanie), Kenya, Éthiopie.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l01_prehistoire_p06_q2",
-            "type": "mcq",
-            "prompt": "Dans quelle région d'Afrique a-t-on trouvé les traces humaines les plus nombreuses et les plus anciennes ?",
+            "type": "fill_words",
+            "prompt": "Les traces humaines les plus nombreuses et les plus anciennes ont été trouvées dans la région du ___, à l'est de l'Afrique.",
             "options": [
-              "Dans la région du Rift, à l'est de l'Afrique",
-              "Dans le delta du Nil, au nord",
-              "Sur la côte atlantique, à l'ouest",
-              "Dans le désert du Kalahari, au sud"
+              "Rift",
+              "Sahel",
+              "Kalahari",
+              "Maghreb"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le Rift est-africain (Tanzanie, Kenya, Éthiopie) est riche en fossiles humains."
@@ -1391,15 +1371,15 @@ export const HIST_2DE_T2_L01_PREHISTOIRE: CurriculumChapter = {
           "paragraphText": "D'autres sites préhistoriques existent dans toute l'Afrique :\n• Afrique australe : Broken Hill (Zambie) ;\n• Afrique centrale : Toumaï (Tchad) ;\n• Afrique de l'Ouest : l'homme d'Asselar (Mali).",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l01_prehistoire_p06_q3",
-            "type": "mcq",
-            "prompt": "Quel site préhistorique se trouve en Afrique de l'Ouest ?",
+            "type": "fill_words",
+            "prompt": "Le site préhistorique d'Asselar se trouve au ___, en Afrique de l'Ouest.",
             "options": [
-              "Olduvai, en Tanzanie",
-              "Asselar, au Mali",
-              "Broken Hill, en Zambie",
-              "Le Rift, en Éthiopie"
+              "Mali",
+              "Tchad",
+              "Kenya",
+              "Maroc"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Asselar est au Mali, en Afrique de l'Ouest."
           }
         },
@@ -1433,16 +1413,14 @@ export const HIST_2DE_T2_L01_PREHISTOIRE: CurriculumChapter = {
           "paragraphText": "C'est d'Afrique que les hommes sont partis pour peupler le reste du monde : d'abord Homo erectus, puis Homo sapiens.",
           "exercise": {
             "id": "seconde_a_hg_histoire_t2_l01_prehistoire_p06_q5",
-            "type": "mcq",
-            "prompt": "D'où sont partis les hommes pour peupler le reste du monde ?",
+            "type": "true_false",
+            "prompt": "Les hommes sont partis d'Europe pour peupler le reste du monde.",
             "options": [
-              "D'Europe",
-              "D'Amérique",
-              "D'Australie",
-              "D'Afrique"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Homo erectus puis Homo sapiens sont sortis d'Afrique pour peupler la Terre."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : ils sont partis d'Afrique, le berceau de l'humanité."
           }
         },
         {
@@ -1504,28 +1482,28 @@ export const HIST_2DE_T2_L01_PREHISTOIRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l01_prehistoire_p06_q2",
-          "type": "mcq",
-          "prompt": "Dans quelle région d'Afrique a-t-on trouvé les traces humaines les plus nombreuses et les plus anciennes ?",
+          "type": "fill_words",
+          "prompt": "Les traces humaines les plus nombreuses et les plus anciennes ont été trouvées dans la région du ___, à l'est de l'Afrique.",
           "options": [
-            "Dans la région du Rift, à l'est de l'Afrique",
-            "Dans le delta du Nil, au nord",
-            "Sur la côte atlantique, à l'ouest",
-            "Dans le désert du Kalahari, au sud"
+            "Rift",
+            "Sahel",
+            "Kalahari",
+            "Maghreb"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le Rift est-africain (Tanzanie, Kenya, Éthiopie) est riche en fossiles humains."
         },
         {
           "id": "seconde_a_hg_histoire_t2_l01_prehistoire_p06_q3",
-          "type": "mcq",
-          "prompt": "Quel site préhistorique se trouve en Afrique de l'Ouest ?",
+          "type": "fill_words",
+          "prompt": "Le site préhistorique d'Asselar se trouve au ___, en Afrique de l'Ouest.",
           "options": [
-            "Olduvai, en Tanzanie",
-            "Asselar, au Mali",
-            "Broken Hill, en Zambie",
-            "Le Rift, en Éthiopie"
+            "Mali",
+            "Tchad",
+            "Kenya",
+            "Maroc"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Asselar est au Mali, en Afrique de l'Ouest."
         },
         {
@@ -1543,16 +1521,14 @@ export const HIST_2DE_T2_L01_PREHISTOIRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_histoire_t2_l01_prehistoire_p06_q5",
-          "type": "mcq",
-          "prompt": "D'où sont partis les hommes pour peupler le reste du monde ?",
+          "type": "true_false",
+          "prompt": "Les hommes sont partis d'Europe pour peupler le reste du monde.",
           "options": [
-            "D'Europe",
-            "D'Amérique",
-            "D'Australie",
-            "D'Afrique"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Homo erectus puis Homo sapiens sont sortis d'Afrique pour peupler la Terre."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : ils sont partis d'Afrique, le berceau de l'humanité."
         },
         {
           "id": "seconde_a_hg_histoire_t2_l01_prehistoire_p06_q6",

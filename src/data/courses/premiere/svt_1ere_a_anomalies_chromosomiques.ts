@@ -63,13 +63,13 @@ export const SVT_1ERE_A_L03_ANOMALIES_CHROMOSOMIQUES: CurriculumChapter = {
           "paragraphText": "On compte au total 46 chromosomes chez l'Homme, présents par paire.\nCela fait 23 paires : 22 paires d'autosomes et 1 paire de chromosomes sexuels.",
           "exercise": {
             "id": "premiere_a1_svt_l03_anomalies_chromosomiques_p01_q2",
-            "type": "mcq",
-            "prompt": "Le caryotype humain normal contient :",
+            "type": "fill_words",
+            "prompt": "Le caryotype humain normal contient ___ chromosomes, soit 23 paires.",
             "options": [
-              "46 chromosomes, soit 23 paires",
-              "23 chromosomes au total",
-              "44 chromosomes au total",
-              "47 chromosomes"
+              "46",
+              "23",
+              "47",
+              "44"
             ],
             "correctAnswerIndex": 0,
             "explanation": "46 chromosomes groupés par deux donnent 46 ÷ 2 = 23 paires (22 paires d'autosomes + la paire sexuelle)."
@@ -105,16 +105,15 @@ export const SVT_1ERE_A_L03_ANOMALIES_CHROMOSOMIQUES: CurriculumChapter = {
           "paragraphText": "La 23e paire permet de différencier le sexe.\nElle est appelée paire de chromosomes sexuels, de gonosomes ou d'hétérochromosomes : XY chez l'homme, XX chez la femme.",
           "exercise": {
             "id": "premiere_a1_svt_l03_anomalies_chromosomiques_p01_q4",
-            "type": "mcq",
-            "prompt": "La 23e paire de chromosomes est appelée :",
+            "type": "fill_words",
+            "prompt": "La 23e paire de chromosomes, qui différencie le sexe, est celle des ___.",
             "options": [
-              "Autosomes",
-              "Gonosomes ou hétérochromosomes",
-              "Bivalent",
-              "Chromatides"
+              "gonosomes",
+              "autosomes",
+              "chromatides"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Explication de la partie I."
+            "correctAnswerIndex": 0,
+            "explanation": "La 23e paire est celle des gonosomes (ou hétérochromosomes) : XX chez la femme, XY chez l’homme. Les 22 autres paires sont les autosomes."
           }
         },
         {
@@ -126,16 +125,14 @@ export const SVT_1ERE_A_L03_ANOMALIES_CHROMOSOMIQUES: CurriculumChapter = {
           "paragraphText": "La formule chromosomique chez l'homme est 44 autosomes + XY.\nChez la femme, elle est 44 autosomes + XX.",
           "exercise": {
             "id": "premiere_a1_svt_l03_anomalies_chromosomiques_p01_q5",
-            "type": "mcq",
-            "prompt": "La formule chromosomique d'une femme saine est :",
+            "type": "true_false",
+            "prompt": "La formule chromosomique d’une femme saine est 44 autosomes + XX.",
             "options": [
-              "44 autosomes + XY",
-              "44 autosomes + XX",
-              "45 autosomes + X",
-              "44 autosomes + XYY"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Explication de la partie I de la leçon."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : celle d’un homme sain est 44 autosomes + XY."
           }
         },
         {
@@ -208,13 +205,13 @@ export const SVT_1ERE_A_L03_ANOMALIES_CHROMOSOMIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_svt_l03_anomalies_chromosomiques_p01_q2",
-          "type": "mcq",
-          "prompt": "Le caryotype humain normal contient :",
+          "type": "fill_words",
+          "prompt": "Le caryotype humain normal contient ___ chromosomes, soit 23 paires.",
           "options": [
-            "46 chromosomes, soit 23 paires",
-            "23 chromosomes au total",
-            "44 chromosomes au total",
-            "47 chromosomes"
+            "46",
+            "23",
+            "47",
+            "44"
           ],
           "correctAnswerIndex": 0,
           "explanation": "46 chromosomes groupés par deux donnent 46 ÷ 2 = 23 paires (22 paires d'autosomes + la paire sexuelle)."
@@ -234,29 +231,26 @@ export const SVT_1ERE_A_L03_ANOMALIES_CHROMOSOMIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_svt_l03_anomalies_chromosomiques_p01_q4",
-          "type": "mcq",
-          "prompt": "La 23e paire de chromosomes est appelée :",
+          "type": "fill_words",
+          "prompt": "La 23e paire de chromosomes, qui différencie le sexe, est celle des ___.",
           "options": [
-            "Autosomes",
-            "Gonosomes ou hétérochromosomes",
-            "Bivalent",
-            "Chromatides"
+            "gonosomes",
+            "autosomes",
+            "chromatides"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Explication de la partie I."
+          "correctAnswerIndex": 0,
+          "explanation": "La 23e paire est celle des gonosomes (ou hétérochromosomes) : XX chez la femme, XY chez l’homme. Les 22 autres paires sont les autosomes."
         },
         {
           "id": "premiere_a1_svt_l03_anomalies_chromosomiques_p01_q5",
-          "type": "mcq",
-          "prompt": "La formule chromosomique d'une femme saine est :",
+          "type": "true_false",
+          "prompt": "La formule chromosomique d’une femme saine est 44 autosomes + XX.",
           "options": [
-            "44 autosomes + XY",
-            "44 autosomes + XX",
-            "45 autosomes + X",
-            "44 autosomes + XYY"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Explication de la partie I de la leçon."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : celle d’un homme sain est 44 autosomes + XY."
         },
         {
           "id": "premiere_a1_svt_l03_anomalies_chromosomiques_p01_q6",
@@ -325,13 +319,12 @@ export const SVT_1ERE_A_L03_ANOMALIES_CHROMOSOMIQUES: CurriculumChapter = {
           "paragraphText": "Le mongolisme ou syndrome de Down peut être révélé avant la naissance par amniocentèse et caryotype du fœtus.\nElle se caractérise par la présence de trois chromosomes de la paire 21 au lieu de deux.",
           "exercise": {
             "id": "premiere_a1_svt_l03_anomalies_chromosomiques_p02_q1",
-            "type": "mcq",
-            "prompt": "Le syndrome de Down est dû à :",
+            "type": "fill_words",
+            "prompt": "Le syndrome de Down est dû à la présence de trois chromosomes ___.",
             "options": [
-              "La présence de trois chromosomes 21",
-              "La perte du chromosome 5",
-              "Un seul chromosome X",
-              "Deux chromosomes Y"
+              "21",
+              "5",
+              "2"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le caryotype d'une personne atteinte montre trois chromosomes 21 au lieu de deux : on parle de trisomie 21."
@@ -367,15 +360,14 @@ export const SVT_1ERE_A_L03_ANOMALIES_CHROMOSOMIQUES: CurriculumChapter = {
           "paragraphText": "Le syndrome de Turner correspond à la présence d'un seul chromosome X dans le caryotype.\nSa garniture chromosomique s'écrit 44 ; XO (45 chromosomes).",
           "exercise": {
             "id": "premiere_a1_svt_l03_anomalies_chromosomiques_p02_q3",
-            "type": "mcq",
-            "prompt": "Le syndrome de Turner est dû à :",
+            "type": "fill_words",
+            "prompt": "Le syndrome de ___ est dû à la présence d’un seul chromosome sexuel X (XO).",
             "options": [
-              "Trois chromosomes 21",
-              "Trois chromosomes sexuels XXY",
-              "La délétion du chromosome 5",
-              "La présence d'un seul chromosome sexuel X (XO)"
+              "Turner",
+              "Down",
+              "Klinefelter"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Dans le syndrome de Turner, il manque un chromosome sexuel : il ne reste qu'un seul X, d'où la garniture 44 ; XO (45 chromosomes)."
           }
         },
@@ -388,16 +380,14 @@ export const SVT_1ERE_A_L03_ANOMALIES_CHROMOSOMIQUES: CurriculumChapter = {
           "paragraphText": "La maladie du cri du chat résulte d'une délétion, c'est-à-dire la perte d'un fragment de chromosome.\nIl s'agit ici de la délétion du bras court du chromosome 5, qui reste présent mais amputé, pour un total de 46 chromosomes.",
           "exercise": {
             "id": "premiere_a1_svt_l03_anomalies_chromosomiques_p02_q4",
-            "type": "mcq",
-            "prompt": "La maladie du cri du chat est due à :",
+            "type": "true_false",
+            "prompt": "La maladie du cri du chat est due à un chromosome 21 supplémentaire.",
             "options": [
-              "Un chromosome 21 supplémentaire",
-              "La délétion du bras court du chromosome 5",
-              "Un seul chromosome X",
-              "Deux chromosomes Y"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Tableau de la partie I."
+            "explanation": "Faux : elle est due à la délétion (perte) du bras court du chromosome 5 ; c’est le syndrome de Down qui est dû à un chromosome 21 en plus."
           }
         },
         {
@@ -478,13 +468,12 @@ export const SVT_1ERE_A_L03_ANOMALIES_CHROMOSOMIQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_svt_l03_anomalies_chromosomiques_p02_q1",
-          "type": "mcq",
-          "prompt": "Le syndrome de Down est dû à :",
+          "type": "fill_words",
+          "prompt": "Le syndrome de Down est dû à la présence de trois chromosomes ___.",
           "options": [
-            "La présence de trois chromosomes 21",
-            "La perte du chromosome 5",
-            "Un seul chromosome X",
-            "Deux chromosomes Y"
+            "21",
+            "5",
+            "2"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le caryotype d'une personne atteinte montre trois chromosomes 21 au lieu de deux : on parle de trisomie 21."
@@ -504,29 +493,26 @@ export const SVT_1ERE_A_L03_ANOMALIES_CHROMOSOMIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_svt_l03_anomalies_chromosomiques_p02_q3",
-          "type": "mcq",
-          "prompt": "Le syndrome de Turner est dû à :",
+          "type": "fill_words",
+          "prompt": "Le syndrome de ___ est dû à la présence d’un seul chromosome sexuel X (XO).",
           "options": [
-            "Trois chromosomes 21",
-            "Trois chromosomes sexuels XXY",
-            "La délétion du chromosome 5",
-            "La présence d'un seul chromosome sexuel X (XO)"
+            "Turner",
+            "Down",
+            "Klinefelter"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Dans le syndrome de Turner, il manque un chromosome sexuel : il ne reste qu'un seul X, d'où la garniture 44 ; XO (45 chromosomes)."
         },
         {
           "id": "premiere_a1_svt_l03_anomalies_chromosomiques_p02_q4",
-          "type": "mcq",
-          "prompt": "La maladie du cri du chat est due à :",
+          "type": "true_false",
+          "prompt": "La maladie du cri du chat est due à un chromosome 21 supplémentaire.",
           "options": [
-            "Un chromosome 21 supplémentaire",
-            "La délétion du bras court du chromosome 5",
-            "Un seul chromosome X",
-            "Deux chromosomes Y"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Tableau de la partie I."
+          "explanation": "Faux : elle est due à la délétion (perte) du bras court du chromosome 5 ; c’est le syndrome de Down qui est dû à un chromosome 21 en plus."
         },
         {
           "id": "premiere_a1_svt_l03_anomalies_chromosomiques_p02_q5",
@@ -607,13 +593,12 @@ export const SVT_1ERE_A_L03_ANOMALIES_CHROMOSOMIQUES: CurriculumChapter = {
           "paragraphText": "• Bivalent : ensemble formé par une paire de chromosomes homologues pendant la méiose.\nÀ la Métaphase de la méiose, on voit un bivalent dont les chromatides se croisent et forment des chiasmas.",
           "exercise": {
             "id": "premiere_a1_svt_l03_anomalies_chromosomiques_p03_q1",
-            "type": "mcq",
-            "prompt": "Un bivalent est :",
+            "type": "fill_words",
+            "prompt": "Pendant la méiose, l’ensemble formé par une paire de chromosomes homologues s’appelle un ___.",
             "options": [
-              "L'ensemble formé par une paire de chromosomes homologues",
-              "Un seul chromosome dédoublé",
-              "Un gamète anormal",
-              "Une paire de gamètes"
+              "bivalent",
+              "gamète",
+              "chiasma"
             ],
             "correctAnswerIndex": 0,
             "explanation": "La méiose se déroule dans l'ordre Métaphase I, Anaphase I, Télophase I, Télophase II. Jusqu'à l'Anaphase I, les deux chromosomes homologues d'une même paire restent associés : cet ensemble est appelé bivalent."
@@ -628,16 +613,14 @@ export const SVT_1ERE_A_L03_ANOMALIES_CHROMOSOMIQUES: CurriculumChapter = {
           "paragraphText": "À l'Anaphase, un bivalent peut migrer entièrement vers un pôle cellulaire au lieu de se séparer.\nLes cellules résultantes contiennent alors un nombre de chromosomes différent du nombre haploïde de l'espèce.",
           "exercise": {
             "id": "premiere_a1_svt_l03_anomalies_chromosomiques_p03_q2",
-            "type": "mcq",
-            "prompt": "Quand un bivalent migre entièrement vers un pôle à l'Anaphase, les gamètes obtenus ont :",
+            "type": "true_false",
+            "prompt": "Si un bivalent migre entièrement vers un même pôle à l’anaphase I, les gamètes obtenus ont un nombre anormal de chromosomes.",
             "options": [
-              "Toujours le nombre haploïde normal",
-              "Toujours 46 chromosomes",
-              "Un nombre de chromosomes différent du nombre haploïde",
-              "Aucun chromosome"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La méiose se déroule dans l'ordre Métaphase I, Anaphase I, Télophase I, Télophase II. Jusqu'à l'Anaphase I, les deux chromosomes homologues d'une même paire restent associés : cet ensemble est appelé bivalent."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c’est une non-disjonction ; certains gamètes ont un chromosome en trop, d’autres un chromosome en moins."
           }
         },
         {
@@ -691,15 +674,14 @@ export const SVT_1ERE_A_L03_ANOMALIES_CHROMOSOMIQUES: CurriculumChapter = {
           "paragraphText": "La méiose est la division cellulaire qui, à partir d'une cellule diploïde, permet d'obtenir des cellules haploïdes appelées gamètes.\nC'est pendant cette division que surviennent les accidents de ségrégation à l'origine des anomalies.",
           "exercise": {
             "id": "premiere_a1_svt_l03_anomalies_chromosomiques_p03_q5",
-            "type": "mcq",
-            "prompt": "La méiose permet d'obtenir, à partir d'une cellule diploïde :",
+            "type": "fill_words",
+            "prompt": "À partir d’une cellule diploïde, la méiose donne des cellules ___ appelées gamètes.",
             "options": [
-              "Des cellules diploïdes identiques",
-              "Uniquement des cellules à 47 chromosomes",
-              "Des cellules haploïdes appelées gamètes",
-              "Des œufs fécondés"
+              "haploïdes",
+              "diploïdes",
+              "triploïdes"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La méiose réduit de moitié le nombre de chromosomes : une cellule diploïde (2n = 46) donne des cellules haploïdes (n = 23), les gamètes."
           }
         },
@@ -760,29 +742,26 @@ export const SVT_1ERE_A_L03_ANOMALIES_CHROMOSOMIQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_svt_l03_anomalies_chromosomiques_p03_q1",
-          "type": "mcq",
-          "prompt": "Un bivalent est :",
+          "type": "fill_words",
+          "prompt": "Pendant la méiose, l’ensemble formé par une paire de chromosomes homologues s’appelle un ___.",
           "options": [
-            "L'ensemble formé par une paire de chromosomes homologues",
-            "Un seul chromosome dédoublé",
-            "Un gamète anormal",
-            "Une paire de gamètes"
+            "bivalent",
+            "gamète",
+            "chiasma"
           ],
           "correctAnswerIndex": 0,
           "explanation": "La méiose se déroule dans l'ordre Métaphase I, Anaphase I, Télophase I, Télophase II. Jusqu'à l'Anaphase I, les deux chromosomes homologues d'une même paire restent associés : cet ensemble est appelé bivalent."
         },
         {
           "id": "premiere_a1_svt_l03_anomalies_chromosomiques_p03_q2",
-          "type": "mcq",
-          "prompt": "Quand un bivalent migre entièrement vers un pôle à l'Anaphase, les gamètes obtenus ont :",
+          "type": "true_false",
+          "prompt": "Si un bivalent migre entièrement vers un même pôle à l’anaphase I, les gamètes obtenus ont un nombre anormal de chromosomes.",
           "options": [
-            "Toujours le nombre haploïde normal",
-            "Toujours 46 chromosomes",
-            "Un nombre de chromosomes différent du nombre haploïde",
-            "Aucun chromosome"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La méiose se déroule dans l'ordre Métaphase I, Anaphase I, Télophase I, Télophase II. Jusqu'à l'Anaphase I, les deux chromosomes homologues d'une même paire restent associés : cet ensemble est appelé bivalent."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c’est une non-disjonction ; certains gamètes ont un chromosome en trop, d’autres un chromosome en moins."
         },
         {
           "id": "premiere_a1_svt_l03_anomalies_chromosomiques_p03_q3",
@@ -812,15 +791,14 @@ export const SVT_1ERE_A_L03_ANOMALIES_CHROMOSOMIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_svt_l03_anomalies_chromosomiques_p03_q5",
-          "type": "mcq",
-          "prompt": "La méiose permet d'obtenir, à partir d'une cellule diploïde :",
+          "type": "fill_words",
+          "prompt": "À partir d’une cellule diploïde, la méiose donne des cellules ___ appelées gamètes.",
           "options": [
-            "Des cellules diploïdes identiques",
-            "Uniquement des cellules à 47 chromosomes",
-            "Des cellules haploïdes appelées gamètes",
-            "Des œufs fécondés"
+            "haploïdes",
+            "diploïdes",
+            "triploïdes"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La méiose réduit de moitié le nombre de chromosomes : une cellule diploïde (2n = 46) donne des cellules haploïdes (n = 23), les gamètes."
         },
         {
@@ -889,16 +867,14 @@ export const SVT_1ERE_A_L03_ANOMALIES_CHROMOSOMIQUES: CurriculumChapter = {
           "paragraphText": "Dès qu'un gamète anormal participe à la fécondation, le sujet résultant est malade.\nCela vaut pour un spermatozoïde anormal avec un ovule normal, comme pour un ovule anormal avec un spermatozoïde normal.",
           "exercise": {
             "id": "premiere_a1_svt_l03_anomalies_chromosomiques_p04_q1",
-            "type": "mcq",
-            "prompt": "Si un ovule anormal fusionne avec un spermatozoïde normal, le sujet résultant est :",
+            "type": "true_false",
+            "prompt": "Un ovule anormal qui fusionne avec un spermatozoïde normal donne toujours un sujet sain.",
             "options": [
-              "Toujours sain",
-              "Sain une fois sur deux selon la leçon",
-              "Avorté dans tous les cas",
-              "Malade"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Explication de la partie II."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : le sujet obtenu est malade ; un sujet sain résulte de la fusion de deux gamètes normaux."
           }
         },
         {
@@ -931,16 +907,15 @@ export const SVT_1ERE_A_L03_ANOMALIES_CHROMOSOMIQUES: CurriculumChapter = {
           "paragraphText": "Toutes les anomalies ne donnent pas un enfant viable.\nLa leçon précise que certaines anomalies sont incompatibles avec la vie et que l'œuf résultant est avorté de manière spontanée.",
           "exercise": {
             "id": "premiere_a1_svt_l03_anomalies_chromosomiques_p04_q3",
-            "type": "mcq",
-            "prompt": "Pour certaines anomalies incompatibles avec la vie, l'œuf résultant :",
+            "type": "fill_words",
+            "prompt": "Pour certaines anomalies incompatibles avec la vie, l’œuf est ___ de manière spontanée.",
             "options": [
-              "Donne toujours un enfant viable",
-              "Est avorté de manière spontanée",
-              "Devient un gamète anormal",
-              "Se corrige à la naissance"
+              "avorté",
+              "corrigé",
+              "dédoublé"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Fin de l'explication de la partie II."
+            "correctAnswerIndex": 0,
+            "explanation": "Certaines anomalies chromosomiques sont si graves que l’embryon ne peut pas se développer : l’œuf est éliminé par un avortement spontané."
           }
         },
         {
@@ -973,16 +948,15 @@ export const SVT_1ERE_A_L03_ANOMALIES_CHROMOSOMIQUES: CurriculumChapter = {
           "paragraphText": "Les statistiques de naissances donnent le pourcentage d'enfants mongoliens selon l'âge de la mère.\nCe pourcentage est faible chez les jeunes mères et augmente au fur et à mesure que l'âge de la mère augmente.",
           "exercise": {
             "id": "premiere_a1_svt_l03_anomalies_chromosomiques_p04_q5",
-            "type": "mcq",
-            "prompt": "Quand l'âge de la mère augmente, le pourcentage de naissances d'enfants mongoliens :",
+            "type": "fill_words",
+            "prompt": "Quand l’âge de la mère augmente, le pourcentage de naissances d’enfants trisomiques 21 ___.",
             "options": [
-              "Augmente au fur et à mesure que l'âge de la mère augmente",
-              "Diminue quand l'âge de la mère augmente",
-              "Reste constant à tout âge",
-              "Est nul après 40 ans"
+              "augmente",
+              "diminue",
+              "reste constant"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Plus la mère est âgée, plus le risque d'accident lors de la méiose de ses ovocytes est grand : le pourcentage de naissances de mongoliens augmente donc avec l'âge de la mère."
+            "explanation": "Plus la mère est âgée, plus le risque d’erreur lors de la méiose de ses ovocytes est grand : la proportion de naissances d’enfants trisomiques 21 augmente donc avec l’âge de la mère."
           }
         },
         {
@@ -1042,16 +1016,14 @@ export const SVT_1ERE_A_L03_ANOMALIES_CHROMOSOMIQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_svt_l03_anomalies_chromosomiques_p04_q1",
-          "type": "mcq",
-          "prompt": "Si un ovule anormal fusionne avec un spermatozoïde normal, le sujet résultant est :",
+          "type": "true_false",
+          "prompt": "Un ovule anormal qui fusionne avec un spermatozoïde normal donne toujours un sujet sain.",
           "options": [
-            "Toujours sain",
-            "Sain une fois sur deux selon la leçon",
-            "Avorté dans tous les cas",
-            "Malade"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Explication de la partie II."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : le sujet obtenu est malade ; un sujet sain résulte de la fusion de deux gamètes normaux."
         },
         {
           "id": "premiere_a1_svt_l03_anomalies_chromosomiques_p04_q2",
@@ -1068,16 +1040,15 @@ export const SVT_1ERE_A_L03_ANOMALIES_CHROMOSOMIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_svt_l03_anomalies_chromosomiques_p04_q3",
-          "type": "mcq",
-          "prompt": "Pour certaines anomalies incompatibles avec la vie, l'œuf résultant :",
+          "type": "fill_words",
+          "prompt": "Pour certaines anomalies incompatibles avec la vie, l’œuf est ___ de manière spontanée.",
           "options": [
-            "Donne toujours un enfant viable",
-            "Est avorté de manière spontanée",
-            "Devient un gamète anormal",
-            "Se corrige à la naissance"
+            "avorté",
+            "corrigé",
+            "dédoublé"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Fin de l'explication de la partie II."
+          "correctAnswerIndex": 0,
+          "explanation": "Certaines anomalies chromosomiques sont si graves que l’embryon ne peut pas se développer : l’œuf est éliminé par un avortement spontané."
         },
         {
           "id": "premiere_a1_svt_l03_anomalies_chromosomiques_p04_q4",
@@ -1094,16 +1065,15 @@ export const SVT_1ERE_A_L03_ANOMALIES_CHROMOSOMIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_svt_l03_anomalies_chromosomiques_p04_q5",
-          "type": "mcq",
-          "prompt": "Quand l'âge de la mère augmente, le pourcentage de naissances d'enfants mongoliens :",
+          "type": "fill_words",
+          "prompt": "Quand l’âge de la mère augmente, le pourcentage de naissances d’enfants trisomiques 21 ___.",
           "options": [
-            "Augmente au fur et à mesure que l'âge de la mère augmente",
-            "Diminue quand l'âge de la mère augmente",
-            "Reste constant à tout âge",
-            "Est nul après 40 ans"
+            "augmente",
+            "diminue",
+            "reste constant"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Plus la mère est âgée, plus le risque d'accident lors de la méiose de ses ovocytes est grand : le pourcentage de naissances de mongoliens augmente donc avec l'âge de la mère."
+          "explanation": "Plus la mère est âgée, plus le risque d’erreur lors de la méiose de ses ovocytes est grand : la proportion de naissances d’enfants trisomiques 21 augmente donc avec l’âge de la mère."
         },
         {
           "id": "premiere_a1_svt_l03_anomalies_chromosomiques_p04_q6",

@@ -66,13 +66,12 @@ export const PHILO_TLE_L06_HISTOIRE_HUMANITE: CurriculumChapter = {
           "paragraphText": "• Sophocle (Antigone) : « Il est bien des merveilles en ce monde, il n'en est pas de plus grande que l'homme. »\n• Pascal : l'humanité, c'est toute la suite des hommes à travers les générations, comme un même individu qui apprend continuellement.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p01_q2",
-            "type": "mcq",
-            "prompt": "Quel auteur compare l'humanité à un même homme qui apprend continuellement ?",
+            "type": "fill_words",
+            "prompt": "Blaise ___ compare l’humanité à un même homme qui apprend continuellement.",
             "options": [
-              "Blaise Pascal",
-              "Sophocle",
-              "Senghor",
-              "Rousseau"
+              "Pascal",
+              "Cendrars",
+              "Diagne"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Pascal voit dans l'humanité un progrès continu des connaissances au fil des générations."
@@ -87,15 +86,14 @@ export const PHILO_TLE_L06_HISTOIRE_HUMANITE: CurriculumChapter = {
           "paragraphText": "• Culture : ensemble des transformations que l'homme imprime à la nature et à lui-même ; ensemble des connaissances acquises par l'éducation.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p01_q3",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que la culture ?",
+            "type": "fill_words",
+            "prompt": "La culture désigne les transformations que l’homme impose à la ___ et à lui-même.",
             "options": [
-              "L'instinct animal",
-              "Le climat d'une région",
-              "La richesse d'un pays",
-              "Les transformations que l'homme impose à la nature et à lui-même"
+              "nature",
+              "loi",
+              "mode"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "La culture s'oppose à la nature : c'est ce que l'homme ajoute par son action et son éducation."
           }
         },
@@ -150,16 +148,14 @@ export const PHILO_TLE_L06_HISTOIRE_HUMANITE: CurriculumChapter = {
           "paragraphText": "• Existentialisme (Sartre) : l'existence précède l'essence ; l'homme se construit librement.\n• Essentialisme : l'essence précède l'existence ; l'homme a une nature fixée d'avance.\nNe pas inverser les deux formules.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p01_q6",
-            "type": "mcq",
-            "prompt": "Quelle formule correspond à l'existentialisme de Sartre ?",
+            "type": "true_false",
+            "prompt": "La formule de l’existentialisme de Sartre est « L’essence précède l’existence ».",
             "options": [
-              "« L'essence précède l'existence »",
-              "« L'homme est un loup pour l'homme »",
-              "« Je pense, donc je suis »",
-              "« L'existence précède l'essence »"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "« L'essence précède l'existence » résume au contraire l'essentialisme."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : pour Sartre, « l’existence précède l’essence » ; l’homme existe d’abord, puis se définit par ses actes."
           }
         },
         {
@@ -211,28 +207,26 @@ export const PHILO_TLE_L06_HISTOIRE_HUMANITE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p01_q2",
-          "type": "mcq",
-          "prompt": "Quel auteur compare l'humanité à un même homme qui apprend continuellement ?",
+          "type": "fill_words",
+          "prompt": "Blaise ___ compare l’humanité à un même homme qui apprend continuellement.",
           "options": [
-            "Blaise Pascal",
-            "Sophocle",
-            "Senghor",
-            "Rousseau"
+            "Pascal",
+            "Cendrars",
+            "Diagne"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Pascal voit dans l'humanité un progrès continu des connaissances au fil des générations."
         },
         {
           "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p01_q3",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que la culture ?",
+          "type": "fill_words",
+          "prompt": "La culture désigne les transformations que l’homme impose à la ___ et à lui-même.",
           "options": [
-            "L'instinct animal",
-            "Le climat d'une région",
-            "La richesse d'un pays",
-            "Les transformations que l'homme impose à la nature et à lui-même"
+            "nature",
+            "loi",
+            "mode"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "La culture s'oppose à la nature : c'est ce que l'homme ajoute par son action et son éducation."
         },
         {
@@ -263,16 +257,14 @@ export const PHILO_TLE_L06_HISTOIRE_HUMANITE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p01_q6",
-          "type": "mcq",
-          "prompt": "Quelle formule correspond à l'existentialisme de Sartre ?",
+          "type": "true_false",
+          "prompt": "La formule de l’existentialisme de Sartre est « L’essence précède l’existence ».",
           "options": [
-            "« L'essence précède l'existence »",
-            "« L'homme est un loup pour l'homme »",
-            "« Je pense, donc je suis »",
-            "« L'existence précède l'essence »"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "« L'essence précède l'existence » résume au contraire l'essentialisme."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : pour Sartre, « l’existence précède l’essence » ; l’homme existe d’abord, puis se définit par ses actes."
         },
         {
           "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p01_relier",
@@ -327,13 +319,12 @@ export const PHILO_TLE_L06_HISTOIRE_HUMANITE: CurriculumChapter = {
           "paragraphText": "• Perfectibilité (Rousseau) : faculté de se perfectionner, propre à l'homme.\nRousseau : « Cette différence de l'homme et de l'animal réside dans une qualité très spécifique, c'est la faculté de se perfectionner. »",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p02_q1",
-            "type": "mcq",
-            "prompt": "Selon Rousseau, qu'est-ce qui distingue l'homme de l'animal ?",
+            "type": "fill_words",
+            "prompt": "Selon Rousseau, ce qui distingue l’homme de l’animal est la faculté de se ___.",
             "options": [
-              "La faculté de se perfectionner",
-              "La force physique",
-              "La vitesse",
-              "L'instinct"
+              "perfectionner",
+              "nourrir",
+              "reproduire"
             ],
             "correctAnswerIndex": 0,
             "explanation": "L'homme progresse et apprend ; l'animal reste guidé par l'instinct."
@@ -348,16 +339,14 @@ export const PHILO_TLE_L06_HISTOIRE_HUMANITE: CurriculumChapter = {
           "paragraphText": "Kant : « L'homme ne peut devenir homme que par l'éducation. »\nL'éducation fait faire à la nature humaine un pas vers la perfection.\nPrécision : cette formule vient des Réflexions sur l'éducation (Traité de pédagogie), plutôt que de l'Anthropologie citée par le PDF.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p02_q2",
-            "type": "mcq",
-            "prompt": "Selon Kant, comment l'homme devient-il homme ?",
+            "type": "true_false",
+            "prompt": "Selon Kant, l’homme ne peut devenir homme que par l’éducation.",
             "options": [
-              "Par l'instinct",
-              "Par la naissance seule",
-              "Par l'éducation",
-              "Par la richesse"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Pour Kant, on naît humain en puissance ; on le devient par l'éducation."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l’homme n’est que ce que l’éducation fait de lui ; c’est elle qui l’éloigne de l’animalité."
           }
         },
         {
@@ -369,15 +358,14 @@ export const PHILO_TLE_L06_HISTOIRE_HUMANITE: CurriculumChapter = {
           "paragraphText": "Pour Kant, l'éducation a deux branches :\n• la discipline : elle corrige l'animalité, apprend à se maîtriser ;\n• l'instruction : elle transmet les connaissances.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p02_q3",
-            "type": "mcq",
-            "prompt": "Quelles sont les deux branches de l'éducation selon Kant ?",
+            "type": "fill_words",
+            "prompt": "Selon Kant, les deux branches de l’éducation sont la discipline et l’___.",
             "options": [
-              "Le jeu et le sport",
-              "La religion et la politique",
-              "Le travail et le repos",
-              "La discipline et l'instruction"
+              "instruction",
+              "obéissance",
+              "oisiveté"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "La discipline maîtrise les penchants ; l'instruction apporte le savoir."
           }
         },
@@ -480,41 +468,37 @@ export const PHILO_TLE_L06_HISTOIRE_HUMANITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p02_q1",
-          "type": "mcq",
-          "prompt": "Selon Rousseau, qu'est-ce qui distingue l'homme de l'animal ?",
+          "type": "fill_words",
+          "prompt": "Selon Rousseau, ce qui distingue l’homme de l’animal est la faculté de se ___.",
           "options": [
-            "La faculté de se perfectionner",
-            "La force physique",
-            "La vitesse",
-            "L'instinct"
+            "perfectionner",
+            "nourrir",
+            "reproduire"
           ],
           "correctAnswerIndex": 0,
           "explanation": "L'homme progresse et apprend ; l'animal reste guidé par l'instinct."
         },
         {
           "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p02_q2",
-          "type": "mcq",
-          "prompt": "Selon Kant, comment l'homme devient-il homme ?",
+          "type": "true_false",
+          "prompt": "Selon Kant, l’homme ne peut devenir homme que par l’éducation.",
           "options": [
-            "Par l'instinct",
-            "Par la naissance seule",
-            "Par l'éducation",
-            "Par la richesse"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Pour Kant, on naît humain en puissance ; on le devient par l'éducation."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l’homme n’est que ce que l’éducation fait de lui ; c’est elle qui l’éloigne de l’animalité."
         },
         {
           "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p02_q3",
-          "type": "mcq",
-          "prompt": "Quelles sont les deux branches de l'éducation selon Kant ?",
+          "type": "fill_words",
+          "prompt": "Selon Kant, les deux branches de l’éducation sont la discipline et l’___.",
           "options": [
-            "Le jeu et le sport",
-            "La religion et la politique",
-            "Le travail et le repos",
-            "La discipline et l'instruction"
+            "instruction",
+            "obéissance",
+            "oisiveté"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "La discipline maîtrise les penchants ; l'instruction apporte le savoir."
         },
         {
@@ -630,15 +614,14 @@ export const PHILO_TLE_L06_HISTOIRE_HUMANITE: CurriculumChapter = {
           "paragraphText": "• Historicité : caractère de ce qui s'inscrit dans l'histoire ; le passé n'est pas coupé du présent, et le présent prépare l'avenir.\nC'est une caractéristique de l'humanité.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p03_q2",
-            "type": "mcq",
-            "prompt": "Que signifie l'historicité de l'humanité ?",
+            "type": "fill_words",
+            "prompt": "L’historicité de l’humanité signifie que le passé, le présent et l’___ sont liés.",
             "options": [
-              "Le passé n'a aucun rapport avec le présent",
-              "Le passé, le présent et l'avenir sont liés",
-              "L'homme ne change jamais",
-              "L'avenir est déjà écrit"
+              "avenir",
+              "oubli",
+              "instant"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "L'humanité évolue dans un temps où chaque époque prépare la suivante."
           }
         },
@@ -651,15 +634,14 @@ export const PHILO_TLE_L06_HISTOIRE_HUMANITE: CurriculumChapter = {
           "paragraphText": "La mémoire individuelle et collective restitue le passé.\nCe passé sert de repère et montre le caractère dynamique du parcours de l'humanité.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p03_q3",
-            "type": "mcq",
-            "prompt": "À quoi sert la mémoire collective ?",
+            "type": "fill_words",
+            "prompt": "La mémoire collective restitue le passé pour en faire un ___.",
             "options": [
-              "À oublier le passé",
-              "À inventer l'avenir sans le passé",
-              "À restituer le passé pour en faire un repère",
-              "À effacer les erreurs"
+              "repère",
+              "secret",
+              "jeu"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La mémoire collective conserve les leçons du passé."
           }
         },
@@ -714,16 +696,14 @@ export const PHILO_TLE_L06_HISTOIRE_HUMANITE: CurriculumChapter = {
           "paragraphText": "L'histoire n'est pas un simple ordre répétitif d'événements.\nChaque époque est nouvelle, même si le passé peut donner des leçons.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p03_q6",
-            "type": "mcq",
-            "prompt": "Laquelle de ces affirmations sur l'histoire est juste ?",
+            "type": "true_false",
+            "prompt": "L’histoire humaine se répète toujours à l’identique.",
             "options": [
-              "L'histoire se répète toujours à l'identique",
-              "L'histoire n'a aucun rapport avec l'homme",
-              "L'histoire ne concerne que les animaux",
-              "L'histoire n'est pas une simple répétition d'événements"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "L'histoire est faite de nouveauté ; le passé instruit sans se répéter exactement."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : l’histoire n’est pas une simple répétition ; l’homme transmet ses acquis et transforme le monde au fil du temps."
           }
         },
         {
@@ -775,28 +755,26 @@ export const PHILO_TLE_L06_HISTOIRE_HUMANITE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p03_q2",
-          "type": "mcq",
-          "prompt": "Que signifie l'historicité de l'humanité ?",
+          "type": "fill_words",
+          "prompt": "L’historicité de l’humanité signifie que le passé, le présent et l’___ sont liés.",
           "options": [
-            "Le passé n'a aucun rapport avec le présent",
-            "Le passé, le présent et l'avenir sont liés",
-            "L'homme ne change jamais",
-            "L'avenir est déjà écrit"
+            "avenir",
+            "oubli",
+            "instant"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "L'humanité évolue dans un temps où chaque époque prépare la suivante."
         },
         {
           "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p03_q3",
-          "type": "mcq",
-          "prompt": "À quoi sert la mémoire collective ?",
+          "type": "fill_words",
+          "prompt": "La mémoire collective restitue le passé pour en faire un ___.",
           "options": [
-            "À oublier le passé",
-            "À inventer l'avenir sans le passé",
-            "À restituer le passé pour en faire un repère",
-            "À effacer les erreurs"
+            "repère",
+            "secret",
+            "jeu"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La mémoire collective conserve les leçons du passé."
         },
         {
@@ -827,16 +805,14 @@ export const PHILO_TLE_L06_HISTOIRE_HUMANITE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p03_q6",
-          "type": "mcq",
-          "prompt": "Laquelle de ces affirmations sur l'histoire est juste ?",
+          "type": "true_false",
+          "prompt": "L’histoire humaine se répète toujours à l’identique.",
           "options": [
-            "L'histoire se répète toujours à l'identique",
-            "L'histoire n'a aucun rapport avec l'homme",
-            "L'histoire ne concerne que les animaux",
-            "L'histoire n'est pas une simple répétition d'événements"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "L'histoire est faite de nouveauté ; le passé instruit sans se répéter exactement."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : l’histoire n’est pas une simple répétition ; l’homme transmet ses acquis et transforme le monde au fil du temps."
         },
         {
           "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p03_relier",
@@ -891,13 +867,12 @@ export const PHILO_TLE_L06_HISTOIRE_HUMANITE: CurriculumChapter = {
           "paragraphText": "Pour les religions révélées (judaïsme, christianisme, islam), l'histoire humaine suit la volonté de la Providence, c'est-à-dire de Dieu.\nLes hommes, créatures de Dieu, ne peuvent s'affranchir de son plan.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p04_q1",
-            "type": "mcq",
-            "prompt": "Selon les religions révélées, qui guide l'histoire humaine ?",
+            "type": "fill_words",
+            "prompt": "Selon les religions révélées, l’histoire humaine est guidée par la ___, c’est-à-dire Dieu.",
             "options": [
-              "La Providence, c'est-à-dire Dieu",
-              "Les hommes seuls",
-              "Le hasard",
-              "La lutte des classes"
+              "Providence",
+              "chance",
+              "science"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Pour ces religions, l'histoire réalise le plan divin."
@@ -912,15 +887,14 @@ export const PHILO_TLE_L06_HISTOIRE_HUMANITE: CurriculumChapter = {
           "paragraphText": "• Marc-Aurèle (stoïcien, Pensées pour moi-même) : « Tout ce qui arrive est nécessaire et utile au monde universel. »\n• Hegel (La raison dans l'histoire) : « l'Idée est en vérité ce qui mène les peuples et le monde » ; l'Esprit se sert des passions humaines (la « ruse de la raison »).",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p04_q2",
-            "type": "mcq",
-            "prompt": "Selon Hegel, qu'est-ce qui mène les peuples et le monde ?",
+            "type": "fill_words",
+            "prompt": "Selon Hegel, c’est l’___, l’Esprit universel, qui mène les peuples et le monde.",
             "options": [
-              "La volonté de chaque homme",
-              "L'Idée, l'Esprit universel",
-              "Le hasard",
-              "La lutte des classes"
+              "Idée",
+              "argent",
+              "armée"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Pour Hegel, la Raison universelle dirige l'histoire à travers les hommes."
           }
         },
@@ -954,16 +928,14 @@ export const PHILO_TLE_L06_HISTOIRE_HUMANITE: CurriculumChapter = {
           "paragraphText": "Marx et Engels défendent le matérialisme historique contre Hegel.\nMarx (Le 18 Brumaire de Louis Bonaparte) : « Les hommes font leur propre histoire », mais « dans des conditions directement héritées du passé ».\nMarx et Engels (Manifeste) : « L'histoire de toute société jusqu'à nos jours n'a été que l'histoire de la lutte des classes. »",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p04_q4",
-            "type": "mcq",
-            "prompt": "Selon Marx, qui fait l'histoire ?",
+            "type": "true_false",
+            "prompt": "Selon Marx, ce sont les hommes qui font l’histoire, mais dans des conditions héritées du passé.",
             "options": [
-              "Les hommes, dans des conditions héritées du passé",
-              "L'Esprit universel",
-              "La Providence divine",
-              "Le hasard"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Pour Marx, ce sont les hommes qui font l'histoire, par leurs luttes concrètes."
+            "explanation": "Vrai : l’homme est agent de l’histoire, sans choisir les conditions dans lesquelles il agit."
           }
         },
         {
@@ -1044,28 +1016,26 @@ export const PHILO_TLE_L06_HISTOIRE_HUMANITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p04_q1",
-          "type": "mcq",
-          "prompt": "Selon les religions révélées, qui guide l'histoire humaine ?",
+          "type": "fill_words",
+          "prompt": "Selon les religions révélées, l’histoire humaine est guidée par la ___, c’est-à-dire Dieu.",
           "options": [
-            "La Providence, c'est-à-dire Dieu",
-            "Les hommes seuls",
-            "Le hasard",
-            "La lutte des classes"
+            "Providence",
+            "chance",
+            "science"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Pour ces religions, l'histoire réalise le plan divin."
         },
         {
           "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p04_q2",
-          "type": "mcq",
-          "prompt": "Selon Hegel, qu'est-ce qui mène les peuples et le monde ?",
+          "type": "fill_words",
+          "prompt": "Selon Hegel, c’est l’___, l’Esprit universel, qui mène les peuples et le monde.",
           "options": [
-            "La volonté de chaque homme",
-            "L'Idée, l'Esprit universel",
-            "Le hasard",
-            "La lutte des classes"
+            "Idée",
+            "argent",
+            "armée"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Pour Hegel, la Raison universelle dirige l'histoire à travers les hommes."
         },
         {
@@ -1083,16 +1053,14 @@ export const PHILO_TLE_L06_HISTOIRE_HUMANITE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p04_q4",
-          "type": "mcq",
-          "prompt": "Selon Marx, qui fait l'histoire ?",
+          "type": "true_false",
+          "prompt": "Selon Marx, ce sont les hommes qui font l’histoire, mais dans des conditions héritées du passé.",
           "options": [
-            "Les hommes, dans des conditions héritées du passé",
-            "L'Esprit universel",
-            "La Providence divine",
-            "Le hasard"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Pour Marx, ce sont les hommes qui font l'histoire, par leurs luttes concrètes."
+          "explanation": "Vrai : l’homme est agent de l’histoire, sans choisir les conditions dans lesquelles il agit."
         },
         {
           "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p04_q5",
@@ -1174,15 +1142,14 @@ export const PHILO_TLE_L06_HISTOIRE_HUMANITE: CurriculumChapter = {
           "paragraphText": "• Décoloniser : mettre fin à la domination politique et économique d'une colonie.\n• Désaliéner : libérer l'esprit de la domination culturelle et intellectuelle, retrouver sa propre identité.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p05_q1",
-            "type": "mcq",
-            "prompt": "Que signifie « désaliéner » ?",
+            "type": "fill_words",
+            "prompt": "Désaliéner, c’est libérer l’esprit de la domination ___.",
             "options": [
-              "Conquérir un territoire",
-              "Accepter la domination",
-              "Libérer l'esprit de la domination culturelle",
-              "Changer de nationalité"
+              "culturelle",
+              "sportive",
+              "médicale"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Désaliéner, c'est retrouver sa liberté intérieure et son identité culturelle."
           }
         },
@@ -1216,16 +1183,14 @@ export const PHILO_TLE_L06_HISTOIRE_HUMANITE: CurriculumChapter = {
           "paragraphText": "Le PDF affirme que Montesquieu, dans De l'esprit des lois, justifie l'esclavage des Noirs.\nC'est un contresens : au livre XV, chapitre 5, Montesquieu énumère ironiquement les « arguments » des esclavagistes pour en montrer l'absurdité.\nIl dénonce l'esclavage.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p05_q3",
-            "type": "mcq",
-            "prompt": "Quelle est la vraie position de Montesquieu dans « De l'esclavage des nègres » ?",
+            "type": "true_false",
+            "prompt": "Dans « De l’esclavage des nègres », Montesquieu justifie sincèrement l’esclavage.",
             "options": [
-              "Il justifie sincèrement l'esclavage",
-              "Il ne parle pas de l'esclavage",
-              "Il défend la colonisation",
-              "Il dénonce l'esclavage par l'ironie"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Montesquieu utilise l'ironie : il fait parler les esclavagistes pour ridiculiser leurs arguments."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : Montesquieu dénonce l’esclavage par l’ironie, en exposant des arguments absurdes."
           }
         },
         {
@@ -1279,15 +1244,14 @@ export const PHILO_TLE_L06_HISTOIRE_HUMANITE: CurriculumChapter = {
           "paragraphText": "L'humanité se construit dans la diversité des peuples et des cultures.\nSaint-Exupéry : « Si tu diffères de moi, mon frère, loin de me léser, tu m'enrichis » (Lettre à un otage ; le PDF écrit Terre des hommes).\nAuguste Comte : « notre harmonie morale repose exclusivement sur l'altruisme ».\nSenghor prône la « civilisation de l'universel » ; Nelson Mandela a lutté contre toutes les formes de domination.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p05_q6",
-            "type": "mcq",
-            "prompt": "Que prône Senghor ?",
+            "type": "fill_words",
+            "prompt": "Senghor prône la civilisation de l’___.",
             "options": [
-              "La supériorité d'une seule culture",
-              "Le retour au colonialisme",
-              "La fermeture des frontières culturelles",
-              "La civilisation de l'universel"
+              "universel",
+              "argent",
+              "Occident"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Pour Senghor, chaque culture apporte sa part à une civilisation commune à toute l'humanité."
           }
         },
@@ -1327,15 +1291,14 @@ export const PHILO_TLE_L06_HISTOIRE_HUMANITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p05_q1",
-          "type": "mcq",
-          "prompt": "Que signifie « désaliéner » ?",
+          "type": "fill_words",
+          "prompt": "Désaliéner, c’est libérer l’esprit de la domination ___.",
           "options": [
-            "Conquérir un territoire",
-            "Accepter la domination",
-            "Libérer l'esprit de la domination culturelle",
-            "Changer de nationalité"
+            "culturelle",
+            "sportive",
+            "médicale"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Désaliéner, c'est retrouver sa liberté intérieure et son identité culturelle."
         },
         {
@@ -1353,16 +1316,14 @@ export const PHILO_TLE_L06_HISTOIRE_HUMANITE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p05_q3",
-          "type": "mcq",
-          "prompt": "Quelle est la vraie position de Montesquieu dans « De l'esclavage des nègres » ?",
+          "type": "true_false",
+          "prompt": "Dans « De l’esclavage des nègres », Montesquieu justifie sincèrement l’esclavage.",
           "options": [
-            "Il justifie sincèrement l'esclavage",
-            "Il ne parle pas de l'esclavage",
-            "Il défend la colonisation",
-            "Il dénonce l'esclavage par l'ironie"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Montesquieu utilise l'ironie : il fait parler les esclavagistes pour ridiculiser leurs arguments."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : Montesquieu dénonce l’esclavage par l’ironie, en exposant des arguments absurdes."
         },
         {
           "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p05_q4",
@@ -1392,15 +1353,14 @@ export const PHILO_TLE_L06_HISTOIRE_HUMANITE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p05_q6",
-          "type": "mcq",
-          "prompt": "Que prône Senghor ?",
+          "type": "fill_words",
+          "prompt": "Senghor prône la civilisation de l’___.",
           "options": [
-            "La supériorité d'une seule culture",
-            "Le retour au colonialisme",
-            "La fermeture des frontières culturelles",
-            "La civilisation de l'universel"
+            "universel",
+            "argent",
+            "Occident"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Pour Senghor, chaque culture apporte sa part à une civilisation commune à toute l'humanité."
         },
         {
@@ -1456,13 +1416,12 @@ export const PHILO_TLE_L06_HISTOIRE_HUMANITE: CurriculumChapter = {
           "paragraphText": "• Thème : l'homme et son devenir.\n• Problème : l'homme a-t-il une emprise sur son devenir ?\n• Thèse : l'homme est entièrement responsable de son devenir.\n• Enjeu : la liberté.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p06_q1",
-            "type": "mcq",
-            "prompt": "Dans L'existentialisme est un humanisme, Sartre écrit : « le génie de Racine, c'est la série de ses tragédies, en dehors de cela il n'y a rien ». Quelle est sa thèse sur l'homme et son devenir ?",
+            "type": "fill_words",
+            "prompt": "Pour Sartre, l’homme est entièrement ___ de son devenir.",
             "options": [
-              "L'homme est entièrement responsable de son devenir",
-              "L'homme est soumis au destin",
-              "Les circonstances excusent tous nos échecs",
-              "L'homme ne peut rien changer à sa vie"
+              "responsable",
+              "innocent",
+              "ignorant"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Pour Sartre, l'homme se fait par ses actes et en est responsable."
@@ -1477,15 +1436,14 @@ export const PHILO_TLE_L06_HISTOIRE_HUMANITE: CurriculumChapter = {
           "paragraphText": "Sartre : « L'homme n'est rien d'autre que son projet, il n'existe que dans la mesure où il se réalise, il n'est donc rien d'autre que l'ensemble de ses actes. »",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p06_q2",
-            "type": "mcq",
-            "prompt": "Selon Sartre, qu'est-ce que l'homme ?",
+            "type": "fill_words",
+            "prompt": "Selon Sartre, l’homme n’est rien d’autre que l’ensemble de ses ___.",
             "options": [
-              "Ses rêves non réalisés",
-              "Ses excuses",
-              "L'ensemble de ses actes",
-              "Ce que les autres pensent de lui"
+              "actes",
+              "rêves",
+              "excuses"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "L'homme se définit par ce qu'il fait réellement."
           }
         },
@@ -1519,16 +1477,14 @@ export const PHILO_TLE_L06_HISTOIRE_HUMANITE: CurriculumChapter = {
           "paragraphText": "On peut nuancer Sartre :\n• Hegel : l'Esprit universel guide l'histoire ;\n• Marx : les hommes font l'histoire, mais dans des conditions héritées du passé ;\n• les conditions sociales (pauvreté, guerre) limitent réellement les choix.",
           "exercise": {
             "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p06_q4",
-            "type": "mcq",
-            "prompt": "Quel argument permet de nuancer la thèse de Sartre ?",
+            "type": "true_false",
+            "prompt": "On peut nuancer la thèse de Sartre en rappelant que les conditions sociales limitent réellement les choix des hommes.",
             "options": [
-              "L'homme est l'ensemble de ses actes",
-              "L'existence précède l'essence",
-              "Les conditions sociales limitent réellement les choix des hommes",
-              "L'homme est condamné à être libre"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Les trois autres soutiennent Sartre ; seul le premier le nuance."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l’homme fait son devenir, mais dans des conditions qu’il n’a pas choisies."
           }
         },
         {
@@ -1588,28 +1544,26 @@ export const PHILO_TLE_L06_HISTOIRE_HUMANITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p06_q1",
-          "type": "mcq",
-          "prompt": "Dans L'existentialisme est un humanisme, Sartre écrit : « le génie de Racine, c'est la série de ses tragédies, en dehors de cela il n'y a rien ». Quelle est sa thèse sur l'homme et son devenir ?",
+          "type": "fill_words",
+          "prompt": "Pour Sartre, l’homme est entièrement ___ de son devenir.",
           "options": [
-            "L'homme est entièrement responsable de son devenir",
-            "L'homme est soumis au destin",
-            "Les circonstances excusent tous nos échecs",
-            "L'homme ne peut rien changer à sa vie"
+            "responsable",
+            "innocent",
+            "ignorant"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Pour Sartre, l'homme se fait par ses actes et en est responsable."
         },
         {
           "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p06_q2",
-          "type": "mcq",
-          "prompt": "Selon Sartre, qu'est-ce que l'homme ?",
+          "type": "fill_words",
+          "prompt": "Selon Sartre, l’homme n’est rien d’autre que l’ensemble de ses ___.",
           "options": [
-            "Ses rêves non réalisés",
-            "Ses excuses",
-            "L'ensemble de ses actes",
-            "Ce que les autres pensent de lui"
+            "actes",
+            "rêves",
+            "excuses"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "L'homme se définit par ce qu'il fait réellement."
         },
         {
@@ -1627,16 +1581,14 @@ export const PHILO_TLE_L06_HISTOIRE_HUMANITE: CurriculumChapter = {
         },
         {
           "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p06_q4",
-          "type": "mcq",
-          "prompt": "Quel argument permet de nuancer la thèse de Sartre ?",
+          "type": "true_false",
+          "prompt": "On peut nuancer la thèse de Sartre en rappelant que les conditions sociales limitent réellement les choix des hommes.",
           "options": [
-            "L'homme est l'ensemble de ses actes",
-            "L'existence précède l'essence",
-            "Les conditions sociales limitent réellement les choix des hommes",
-            "L'homme est condamné à être libre"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Les trois autres soutiennent Sartre ; seul le premier le nuance."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l’homme fait son devenir, mais dans des conditions qu’il n’a pas choisies."
         },
         {
           "id": "terminale_philo_conditions_bonheur_l01_histoire_humanite_p06_q5",

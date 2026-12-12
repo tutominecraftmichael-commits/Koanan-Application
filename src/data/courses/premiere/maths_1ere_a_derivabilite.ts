@@ -70,16 +70,11 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
           "paragraphText": "• Définition : une fonction $f$ est dérivable en $a$ lorsque sa représentation graphique admet en son point d'abscisse $a$ une tangente non parallèle à l'axe des ordonnées.\nOn appelle nombre dérivé de $f$ en $a$ le coefficient directeur de cette tangente ; on le note $f'(a)$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p01_q2",
-            "type": "mcq",
-            "prompt": "Comment appelle-t-on le coefficient directeur de la tangente en $a$ ?",
-            "options": [
-              "Le nombre dérivé de $f$ en $a$",
-              "La fonction dérivée",
-              "L'extremum de $f$",
-              "Le coefficient de $x$ dans $f(x)$"
-            ],
+            "type": "fill_words",
+            "prompt": "Le coefficient directeur de la tangente en $a$ s'appelle le ___ de $f$ en $a$.",
+            "options": ["nombre dérivé","maximum","coefficient constant"],
             "correctAnswerIndex": 0,
-            "explanation": "Par définition, ce coefficient directeur est le nombre dérivé de $f$ en $a$, noté $f'(a)$."
+            "explanation": "On le note $f'(a)$ : c'est le nombre dérivé de $f$ en $a$."
           }
         },
         {
@@ -91,16 +86,11 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
           "paragraphText": "• Exemple de la leçon : la courbe admet au point $A(1 ; 3)$ une tangente de coefficient directeur $2$.\nLa fonction est donc dérivable en $1$ et $f'(1) = 2$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p01_q3",
-            "type": "mcq",
-            "prompt": "Si la tangente au point d'abscisse $1$ a pour coefficient directeur $2$, que vaut $f'(1)$ ?",
-            "options": [
-              "$1$",
-              "$3$",
-              "$0$",
-              "$2$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le nombre dérivé est le coefficient directeur de la tangente : $f'(1) = 2$."
+            "type": "true_false",
+            "prompt": "Si la tangente au point d'abscisse $1$ a pour coefficient directeur $2$, alors $f'(1) = 2$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le nombre dérivé en $1$ est le coefficient directeur de la tangente en ce point."
           }
         },
         {
@@ -112,16 +102,11 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
           "paragraphText": "• Piège de la leçon : au point d'abscisse $-1$ de la figure, la courbe admet une tangente parallèle à l'axe des ordonnées.\nLa fonction représentée n'est donc pas dérivable au point d'abscisse $-1$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p01_q4",
-            "type": "mcq",
-            "prompt": "Si la courbe admet en un point une tangente parallèle à l'axe des ordonnées, la fonction y est-elle dérivable ?",
-            "options": [
-              "Oui, avec un nombre dérivé nul",
-              "Non, elle n'y est pas dérivable",
-              "Oui, avec un nombre dérivé infini",
-              "Oui, seulement si le point est $A$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "La définition exige une tangente non parallèle à l'axe des ordonnées."
+            "type": "fill_words",
+            "prompt": "Si la courbe a en un point une tangente parallèle à l'axe des ordonnées, $f$ ___ dérivable en ce point.",
+            "options": ["n'est pas","est","est toujours"],
+            "correctAnswerIndex": 0,
+            "explanation": "Une tangente verticale n'a pas de coefficient directeur : $f$ n'y est pas dérivable."
           }
         },
         {
@@ -215,42 +200,27 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p01_q2",
-          "type": "mcq",
-          "prompt": "Comment appelle-t-on le coefficient directeur de la tangente en $a$ ?",
-          "options": [
-            "Le nombre dérivé de $f$ en $a$",
-            "La fonction dérivée",
-            "L'extremum de $f$",
-            "Le coefficient de $x$ dans $f(x)$"
-          ],
+          "type": "fill_words",
+          "prompt": "Le coefficient directeur de la tangente en $a$ s'appelle le ___ de $f$ en $a$.",
+          "options": ["nombre dérivé","maximum","coefficient constant"],
           "correctAnswerIndex": 0,
-          "explanation": "Par définition, ce coefficient directeur est le nombre dérivé de $f$ en $a$, noté $f'(a)$."
+          "explanation": "On le note $f'(a)$ : c'est le nombre dérivé de $f$ en $a$."
         },
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p01_q3",
-          "type": "mcq",
-          "prompt": "Si la tangente au point d'abscisse $1$ a pour coefficient directeur $2$, que vaut $f'(1)$ ?",
-          "options": [
-            "$1$",
-            "$3$",
-            "$0$",
-            "$2$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le nombre dérivé est le coefficient directeur de la tangente : $f'(1) = 2$."
+          "type": "true_false",
+          "prompt": "Si la tangente au point d'abscisse $1$ a pour coefficient directeur $2$, alors $f'(1) = 2$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le nombre dérivé en $1$ est le coefficient directeur de la tangente en ce point."
         },
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p01_q4",
-          "type": "mcq",
-          "prompt": "Si la courbe admet en un point une tangente parallèle à l'axe des ordonnées, la fonction y est-elle dérivable ?",
-          "options": [
-            "Oui, avec un nombre dérivé nul",
-            "Non, elle n'y est pas dérivable",
-            "Oui, avec un nombre dérivé infini",
-            "Oui, seulement si le point est $A$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "La définition exige une tangente non parallèle à l'axe des ordonnées."
+          "type": "fill_words",
+          "prompt": "Si la courbe a en un point une tangente parallèle à l'axe des ordonnées, $f$ ___ dérivable en ce point.",
+          "options": ["n'est pas","est","est toujours"],
+          "correctAnswerIndex": 0,
+          "explanation": "Une tangente verticale n'a pas de coefficient directeur : $f$ n'y est pas dérivable."
         },
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p01_q5",
@@ -363,16 +333,11 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
           "paragraphText": "• Tableau de la leçon : la dérivée de la fonction constante $x \\mapsto k$ est $x \\mapsto 0$ ; celle de $x \\mapsto x$ est $x \\mapsto 1$ ; celle de $x \\mapsto ax + b$ est $x \\mapsto a$.\nCes fonctions sont dérivables sur $\\mathbb{R}$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p02_q2",
-            "type": "mcq",
-            "prompt": "Quelle est la dérivée de la fonction $x \\mapsto ax + b$ sur $\\mathbb{R}$ ?",
-            "options": [
-              "$x \\mapsto b$",
-              "$x \\mapsto ax$",
-              "$x \\mapsto 0$",
-              "$x \\mapsto a$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "La dérivée de $x \\mapsto ax + b$ est la constante $a$."
+            "type": "fill_words",
+            "prompt": "Sur $\\mathbb{R}$, la dérivée de $x \\mapsto ax + b$ est la fonction $x \\mapsto$ ___.",
+            "options": ["$a$","$b$","$ax$","$0$"],
+            "correctAnswerIndex": 0,
+            "explanation": "La dérivée de $ax$ est $a$, celle de la constante $b$ est $0$."
           }
         },
         {
@@ -405,16 +370,11 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
           "paragraphText": "• Tableau de la leçon : la dérivée de la fonction $x \\mapsto \\frac{1}{x}$ est $x \\mapsto -\\frac{1}{x^2}$.\nElle est dérivable sur $]-\\infty ; 0[$ et sur $]0 ; +\\infty[$, mais pas en $0$ où elle n'est pas définie.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p02_q4",
-            "type": "mcq",
-            "prompt": "Quelle est la dérivée de la fonction $x \\mapsto \\frac{1}{x}$ sur $]0 ; +\\infty[$ ?",
-            "options": [
-              "$x \\mapsto -\\frac{1}{x^2}$",
-              "$x \\mapsto \\frac{1}{x^2}$",
-              "$x \\mapsto -\\frac{1}{x}$",
-              "$x \\mapsto 1$"
-            ],
+            "type": "fill_words",
+            "prompt": "Sur $]0 ; +\\infty[$, la dérivée de $x \\mapsto \\frac{1}{x}$ est $x \\mapsto$ ___.",
+            "options": ["$-\\frac{1}{x^2}$","$\\frac{1}{x^2}$","$-\\frac{1}{x}$"],
             "correctAnswerIndex": 0,
-            "explanation": "La dérivée de l'inverse est $x \\mapsto -\\frac{1}{x^2}$."
+            "explanation": "C'est une dérivée de référence : $\\left(\\frac{1}{x}\\right)' = -\\frac{1}{x^2}$."
           }
         },
         {
@@ -447,16 +407,11 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
           "paragraphText": "• Piège fréquent : la fonction $x \\mapsto -\\frac{1}{x^2}$ est la dérivée de $x \\mapsto \\frac{1}{x}$, et non l'inverse.\nAffirmer que $x \\mapsto \\frac{1}{x}$ est la dérivée de $x \\mapsto -\\frac{1}{x^2}$ est donc faux.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p02_q6",
-            "type": "mcq",
-            "prompt": "L'affirmation « la dérivée de $x \\mapsto x^3$ est $x \\mapsto 3x$ » est :",
-            "options": [
-              "Vraie",
-              "Fausse, la dérivée est $x \\mapsto 3x^2$",
-              "Vraie seulement en $0$",
-              "Fausse, la dérivée est $x \\mapsto x^2$"
-            ],
+            "type": "true_false",
+            "prompt": "La dérivée de la fonction $x \\mapsto x^3$ est la fonction $x \\mapsto 3x$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "Le tableau de référence donne $3x^2$ pour la dérivée de $x^3$ : l'affirmation est fausse."
+            "explanation": "Faux : la dérivée de $x^3$ est $3x^2$ (on garde l'exposant moins un)."
           }
         },
         {
@@ -508,16 +463,11 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p02_q2",
-          "type": "mcq",
-          "prompt": "Quelle est la dérivée de la fonction $x \\mapsto ax + b$ sur $\\mathbb{R}$ ?",
-          "options": [
-            "$x \\mapsto b$",
-            "$x \\mapsto ax$",
-            "$x \\mapsto 0$",
-            "$x \\mapsto a$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "La dérivée de $x \\mapsto ax + b$ est la constante $a$."
+          "type": "fill_words",
+          "prompt": "Sur $\\mathbb{R}$, la dérivée de $x \\mapsto ax + b$ est la fonction $x \\mapsto$ ___.",
+          "options": ["$a$","$b$","$ax$","$0$"],
+          "correctAnswerIndex": 0,
+          "explanation": "La dérivée de $ax$ est $a$, celle de la constante $b$ est $0$."
         },
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p02_q3",
@@ -534,16 +484,11 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p02_q4",
-          "type": "mcq",
-          "prompt": "Quelle est la dérivée de la fonction $x \\mapsto \\frac{1}{x}$ sur $]0 ; +\\infty[$ ?",
-          "options": [
-            "$x \\mapsto -\\frac{1}{x^2}$",
-            "$x \\mapsto \\frac{1}{x^2}$",
-            "$x \\mapsto -\\frac{1}{x}$",
-            "$x \\mapsto 1$"
-          ],
+          "type": "fill_words",
+          "prompt": "Sur $]0 ; +\\infty[$, la dérivée de $x \\mapsto \\frac{1}{x}$ est $x \\mapsto$ ___.",
+          "options": ["$-\\frac{1}{x^2}$","$\\frac{1}{x^2}$","$-\\frac{1}{x}$"],
           "correctAnswerIndex": 0,
-          "explanation": "La dérivée de l'inverse est $x \\mapsto -\\frac{1}{x^2}$."
+          "explanation": "C'est une dérivée de référence : $\\left(\\frac{1}{x}\\right)' = -\\frac{1}{x^2}$."
         },
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p02_q5",
@@ -560,16 +505,11 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p02_q6",
-          "type": "mcq",
-          "prompt": "L'affirmation « la dérivée de $x \\mapsto x^3$ est $x \\mapsto 3x$ » est :",
-          "options": [
-            "Vraie",
-            "Fausse, la dérivée est $x \\mapsto 3x^2$",
-            "Vraie seulement en $0$",
-            "Fausse, la dérivée est $x \\mapsto x^2$"
-          ],
+          "type": "true_false",
+          "prompt": "La dérivée de la fonction $x \\mapsto x^3$ est la fonction $x \\mapsto 3x$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "Le tableau de référence donne $3x^2$ pour la dérivée de $x^3$ : l'affirmation est fausse."
+          "explanation": "Faux : la dérivée de $x^3$ est $3x^2$ (on garde l'exposant moins un)."
         },
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p02_relier",
@@ -636,16 +576,11 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
           "paragraphText": "• Tableau des opérations : si $u$ et $v$ sont dérivables sur un intervalle ouvert $I$, la dérivée de la somme $u + v$ est $u' + v'$.\nOn dérive donc terme à terme.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p03_q1",
-            "type": "mcq",
-            "prompt": "Quelle est la dérivée de la somme $u + v$ de deux fonctions dérivables sur $I$ ?",
-            "options": [
-              "$u' + v'$",
-              "$u' \\times v'$",
-              "$u + v'$",
-              "$\\frac{u'}{v'}$"
-            ],
+            "type": "true_false",
+            "prompt": "La dérivée de la somme $u + v$ de deux fonctions dérivables est $u' + v'$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "Règle de dérivation : $(u + v)' = u' + v'$."
+            "explanation": "Vrai : la dérivée d'une somme est la somme des dérivées."
           }
         },
         {
@@ -657,16 +592,11 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
           "paragraphText": "• Tableau des opérations : la dérivée du produit $u v$ est $u'v + uv'$.\nElle comporte deux termes : on ne dérive jamais les deux facteurs en même temps dans le même terme.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p03_q2",
-            "type": "mcq",
-            "prompt": "Quelle est la dérivée du produit $u v$ ?",
-            "options": [
-              "$u'v'$",
-              "$u'v - uv'$",
-              "$u'v + uv'$",
-              "$uv$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Règle de dérivation : $(uv)' = u'v + uv'$."
+            "type": "fill_words",
+            "prompt": "La dérivée du produit $uv$ est ___.",
+            "options": ["$u'v + uv'$","$u'v'$","$u'v - uv'$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$(uv)' = u'v + uv'$ ; le signe moins apparaît dans la dérivée d'un quotient."
           }
         },
         {
@@ -720,16 +650,11 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
           "paragraphText": "• Exemple : pour $Q(x) = x + x^3$ sur $\\mathbb{R}$, on dérive terme à terme.\nLa dérivée de $x$ est $1$ et celle de $x^3$ est $3x^2$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p03_q5",
-            "type": "mcq",
-            "prompt": "Quelle est la dérivée de $Q(x) = x + x^3$ sur $\\mathbb{R}$ ?",
-            "options": [
-              "$1 + x^2$",
-              "$3x^2$",
-              "$1 + 3x^2$",
-              "$4x^3$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "On dérive la somme terme à terme : $Q'(x) = 1 + 3x^2$."
+            "type": "fill_words",
+            "prompt": "La dérivée de $Q(x) = x + x^3$ est $Q'(x) =$ ___.",
+            "options": ["$1 + 3x^2$","$3x^2$","$1 + x^2$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$(x)' = 1$ et $(x^3)' = 3x^2$, donc $Q'(x) = 1 + 3x^2$."
           }
         },
         {
@@ -789,29 +714,19 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p03_q1",
-          "type": "mcq",
-          "prompt": "Quelle est la dérivée de la somme $u + v$ de deux fonctions dérivables sur $I$ ?",
-          "options": [
-            "$u' + v'$",
-            "$u' \\times v'$",
-            "$u + v'$",
-            "$\\frac{u'}{v'}$"
-          ],
+          "type": "true_false",
+          "prompt": "La dérivée de la somme $u + v$ de deux fonctions dérivables est $u' + v'$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Règle de dérivation : $(u + v)' = u' + v'$."
+          "explanation": "Vrai : la dérivée d'une somme est la somme des dérivées."
         },
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p03_q2",
-          "type": "mcq",
-          "prompt": "Quelle est la dérivée du produit $u v$ ?",
-          "options": [
-            "$u'v'$",
-            "$u'v - uv'$",
-            "$u'v + uv'$",
-            "$uv$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Règle de dérivation : $(uv)' = u'v + uv'$."
+          "type": "fill_words",
+          "prompt": "La dérivée du produit $uv$ est ___.",
+          "options": ["$u'v + uv'$","$u'v'$","$u'v - uv'$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$(uv)' = u'v + uv'$ ; le signe moins apparaît dans la dérivée d'un quotient."
         },
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p03_q3",
@@ -841,16 +756,11 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p03_q5",
-          "type": "mcq",
-          "prompt": "Quelle est la dérivée de $Q(x) = x + x^3$ sur $\\mathbb{R}$ ?",
-          "options": [
-            "$1 + x^2$",
-            "$3x^2$",
-            "$1 + 3x^2$",
-            "$4x^3$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "On dérive la somme terme à terme : $Q'(x) = 1 + 3x^2$."
+          "type": "fill_words",
+          "prompt": "La dérivée de $Q(x) = x + x^3$ est $Q'(x) =$ ___.",
+          "options": ["$1 + 3x^2$","$3x^2$","$1 + x^2$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$(x)' = 1$ et $(x^3)' = 3x^2$, donc $Q'(x) = 1 + 3x^2$."
         },
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p03_q6",
@@ -925,16 +835,11 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
           "paragraphText": "• Propriété : lorsque $f$ est dérivable en $a$, une équation de la tangente à sa courbe au point d'abscisse $a$ est $y = f'(a)(x - a) + f(a)$.\nIl faut donc connaître le nombre dérivé et l'image du point.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p04_q1",
-            "type": "mcq",
-            "prompt": "Quelle est une équation de la tangente à la courbe de $f$ au point d'abscisse $a$ ?",
-            "options": [
-              "$y = f(a)(x - a) + f'(a)$",
-              "$y = f'(x)(a - x) + f(x)$",
-              "$y = f'(a) + f(a)$",
-              "$y = f'(a)(x - a) + f(a)$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "La propriété de la leçon donne $y = f'(a)(x - a) + f(a)$."
+            "type": "fill_words",
+            "prompt": "Une équation de la tangente au point d'abscisse $a$ est $y =$ ___.",
+            "options": ["$f'(a)(x - a) + f(a)$","$f(a)(x - a) + f'(a)$","$f'(a) + f(a)$"],
+            "correctAnswerIndex": 0,
+            "explanation": "La pente est $f'(a)$ et la droite passe par le point $(a ; f(a))$."
           }
         },
         {
@@ -946,16 +851,11 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
           "paragraphText": "• Cas particulier de la leçon : lorsque $f'(a) = 0$, la tangente au point d'abscisse $a$ est parallèle à l'axe des abscisses.\nOn dit alors que la courbe admet une tangente horizontale au point d'abscisse $a$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p04_q2",
-            "type": "mcq",
-            "prompt": "Que signifie $f'(a) = 0$ pour la tangente au point d'abscisse $a$ ?",
-            "options": [
-              "Elle est verticale",
-              "Elle est horizontale",
-              "Elle n'existe pas",
-              "Elle passe par l'origine"
-            ],
+            "type": "true_false",
+            "prompt": "Si $f'(a) = 0$, la tangente au point d'abscisse $a$ est verticale.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "Un coefficient directeur nul donne une tangente parallèle à l'axe des abscisses : une tangente horizontale."
+            "explanation": "Faux : un coefficient directeur nul donne une tangente horizontale."
           }
         },
         {
@@ -967,16 +867,11 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
           "paragraphText": "• Exemple : pour $f(x) = -x^3 + 1$, on calcule d'abord la fonction dérivée.\nOn obtient $f'(x) = -3x^2$, d'où le nombre dérivé en $1$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p04_q3",
-            "type": "mcq",
-            "prompt": "Pour $f(x) = -x^3 + 1$, que vaut $f'(1)$ ?",
-            "options": [
-              "$-3$",
-              "$3$",
-              "$0$",
-              "$-1$"
-            ],
+            "type": "fill_words",
+            "prompt": "Pour $f(x) = -x^3 + 1$, on a $f'(1) =$ ___.",
+            "options": ["$-3$","$3$","$0$"],
             "correctAnswerIndex": 0,
-            "explanation": "On a $f'(x) = -3x^2$, donc $f'(1) = -3 \\times 1 = -3$."
+            "explanation": "$f'(x) = -3x^2$, donc $f'(1) = -3$."
           }
         },
         {
@@ -1078,42 +973,27 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p04_q1",
-          "type": "mcq",
-          "prompt": "Quelle est une équation de la tangente à la courbe de $f$ au point d'abscisse $a$ ?",
-          "options": [
-            "$y = f(a)(x - a) + f'(a)$",
-            "$y = f'(x)(a - x) + f(x)$",
-            "$y = f'(a) + f(a)$",
-            "$y = f'(a)(x - a) + f(a)$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "La propriété de la leçon donne $y = f'(a)(x - a) + f(a)$."
+          "type": "fill_words",
+          "prompt": "Une équation de la tangente au point d'abscisse $a$ est $y =$ ___.",
+          "options": ["$f'(a)(x - a) + f(a)$","$f(a)(x - a) + f'(a)$","$f'(a) + f(a)$"],
+          "correctAnswerIndex": 0,
+          "explanation": "La pente est $f'(a)$ et la droite passe par le point $(a ; f(a))$."
         },
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p04_q2",
-          "type": "mcq",
-          "prompt": "Que signifie $f'(a) = 0$ pour la tangente au point d'abscisse $a$ ?",
-          "options": [
-            "Elle est verticale",
-            "Elle est horizontale",
-            "Elle n'existe pas",
-            "Elle passe par l'origine"
-          ],
+          "type": "true_false",
+          "prompt": "Si $f'(a) = 0$, la tangente au point d'abscisse $a$ est verticale.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "Un coefficient directeur nul donne une tangente parallèle à l'axe des abscisses : une tangente horizontale."
+          "explanation": "Faux : un coefficient directeur nul donne une tangente horizontale."
         },
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p04_q3",
-          "type": "mcq",
-          "prompt": "Pour $f(x) = -x^3 + 1$, que vaut $f'(1)$ ?",
-          "options": [
-            "$-3$",
-            "$3$",
-            "$0$",
-            "$-1$"
-          ],
+          "type": "fill_words",
+          "prompt": "Pour $f(x) = -x^3 + 1$, on a $f'(1) =$ ___.",
+          "options": ["$-3$","$3$","$0$"],
           "correctAnswerIndex": 0,
-          "explanation": "On a $f'(x) = -3x^2$, donc $f'(1) = -3 \\times 1 = -3$."
+          "explanation": "$f'(x) = -3x^2$, donc $f'(1) = -3$."
         },
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p04_q4",
@@ -1208,16 +1088,11 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
           "paragraphText": "• Propriété : soit $f$ une fonction définie et dérivable sur un intervalle ouvert $I$ ; si pour tout $x \\in I$, $f'(x) \\geq 0$, alors $f$ est croissante sur $I$.\nLe signe de la dérivée commande donc le sens de variation.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p05_q1",
-            "type": "mcq",
-            "prompt": "Si $f'(x) \\geq 0$ pour tout $x$ d'un intervalle $I$, que peut-on dire de $f$ sur $I$ ?",
-            "options": [
-              "Elle est décroissante",
-              "Elle est constante",
-              "Elle est croissante",
-              "Elle admet un extremum"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "D'après la propriété de la leçon, une dérivée positive ou nulle donne une fonction croissante."
+            "type": "fill_words",
+            "prompt": "Si $f'(x) \\geq 0$ pour tout $x$ de $I$, alors $f$ est ___ sur $I$.",
+            "options": ["croissante","décroissante","constante"],
+            "correctAnswerIndex": 0,
+            "explanation": "Une dérivée positive signifie que la fonction monte : elle est croissante."
           }
         },
         {
@@ -1229,16 +1104,11 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
           "paragraphText": "• Propriété : si pour tout $x \\in I$, $f'(x) \\leq 0$, alors $f$ est décroissante sur $I$.\nEt si $f'(x) = 0$ pour tout $x \\in I$, alors $f$ est constante sur $I$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p05_q2",
-            "type": "mcq",
-            "prompt": "Si $f'(x) = 0$ pour tout $x$ d'un intervalle $I$, que peut-on dire de $f$ sur $I$ ?",
-            "options": [
-              "Elle est constante",
-              "Elle est croissante",
-              "Elle est décroissante",
-              "Elle change de sens"
-            ],
+            "type": "true_false",
+            "prompt": "Si $f'(x) = 0$ pour tout $x$ d'un intervalle $I$, alors $f$ est constante sur $I$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "D'après la propriété de la leçon, une dérivée identiquement nulle donne une fonction constante."
+            "explanation": "Vrai : une dérivée nulle sur tout un intervalle signifie que la fonction ne varie pas."
           }
         },
         {
@@ -1292,16 +1162,11 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
           "paragraphText": "• Situation complexe de la leçon : le bénéfice est modélisé par $B(x) = -2x^2 + 60x - 400$ sur $[0 ; 30]$.\nSa dérivée est $B'(x) = -4x + 60$, qui s'annule pour $x = 15$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p05_q5",
-            "type": "mcq",
-            "prompt": "Pour $B(x) = -2x^2 + 60x - 400$, en quel point la dérivée $B'(x) = -4x + 60$ s'annule-t-elle ?",
-            "options": [
-              "$x = 15$",
-              "$x = 30$",
-              "$x = 60$",
-              "$x = 0$"
-            ],
+            "type": "fill_words",
+            "prompt": "Pour $B(x) = -2x^2 + 60x - 400$, la dérivée $B'(x) = -4x + 60$ s'annule en $x =$ ___.",
+            "options": ["$15$","$30$","$60$"],
             "correctAnswerIndex": 0,
-            "explanation": "On résout $-4x + 60 = 0$, ce qui donne $x = 15$."
+            "explanation": "$-4x + 60 = 0$ donne $x = 15$."
           }
         },
         {
@@ -1361,29 +1226,19 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p05_q1",
-          "type": "mcq",
-          "prompt": "Si $f'(x) \\geq 0$ pour tout $x$ d'un intervalle $I$, que peut-on dire de $f$ sur $I$ ?",
-          "options": [
-            "Elle est décroissante",
-            "Elle est constante",
-            "Elle est croissante",
-            "Elle admet un extremum"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "D'après la propriété de la leçon, une dérivée positive ou nulle donne une fonction croissante."
+          "type": "fill_words",
+          "prompt": "Si $f'(x) \\geq 0$ pour tout $x$ de $I$, alors $f$ est ___ sur $I$.",
+          "options": ["croissante","décroissante","constante"],
+          "correctAnswerIndex": 0,
+          "explanation": "Une dérivée positive signifie que la fonction monte : elle est croissante."
         },
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p05_q2",
-          "type": "mcq",
-          "prompt": "Si $f'(x) = 0$ pour tout $x$ d'un intervalle $I$, que peut-on dire de $f$ sur $I$ ?",
-          "options": [
-            "Elle est constante",
-            "Elle est croissante",
-            "Elle est décroissante",
-            "Elle change de sens"
-          ],
+          "type": "true_false",
+          "prompt": "Si $f'(x) = 0$ pour tout $x$ d'un intervalle $I$, alors $f$ est constante sur $I$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "D'après la propriété de la leçon, une dérivée identiquement nulle donne une fonction constante."
+          "explanation": "Vrai : une dérivée nulle sur tout un intervalle signifie que la fonction ne varie pas."
         },
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p05_q3",
@@ -1413,16 +1268,11 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p05_q5",
-          "type": "mcq",
-          "prompt": "Pour $B(x) = -2x^2 + 60x - 400$, en quel point la dérivée $B'(x) = -4x + 60$ s'annule-t-elle ?",
-          "options": [
-            "$x = 15$",
-            "$x = 30$",
-            "$x = 60$",
-            "$x = 0$"
-          ],
+          "type": "fill_words",
+          "prompt": "Pour $B(x) = -2x^2 + 60x - 400$, la dérivée $B'(x) = -4x + 60$ s'annule en $x =$ ___.",
+          "options": ["$15$","$30$","$60$"],
           "correctAnswerIndex": 0,
-          "explanation": "On résout $-4x + 60 = 0$, ce qui donne $x = 15$."
+          "explanation": "$-4x + 60 = 0$ donne $x = 15$."
         },
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p05_q6",
@@ -1512,16 +1362,11 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
           "paragraphText": "• Si la dérivée passe du positif au négatif, la fonction monte puis descend : l'extremum est un maximum relatif.\nSi elle passe du négatif au positif, la fonction descend puis monte : l'extremum est un minimum relatif.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p06_q2",
-            "type": "mcq",
-            "prompt": "Si $f'$ s'annule en $x_0$ en passant du négatif au positif, l'extremum en $x_0$ est :",
-            "options": [
-              "Un maximum relatif",
-              "Ni l'un ni l'autre",
-              "Une valeur interdite",
-              "Un minimum relatif"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "La fonction décroît puis croît : elle admet un minimum relatif en $x_0$."
+            "type": "fill_words",
+            "prompt": "Si $f'$ s'annule en $x_0$ en passant du négatif au positif, $f$ admet en $x_0$ un ___ relatif.",
+            "options": ["minimum","maximum","zéro"],
+            "correctAnswerIndex": 0,
+            "explanation": "$f$ descend puis remonte : le point $x_0$ est un creux, donc un minimum."
           }
         },
         {
@@ -1533,16 +1378,11 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
           "paragraphText": "• Exemple : une fonction $f$ est définie sur $]-4 ; 3[$. Sa dérivée est négative sur $]-4 ; 1]$, s'annule en $1$, puis est positive sur $[1 ; 3[$, et $f(1) = -5$.\nLe tableau de variation précise alors la nature de l'extremum, sa valeur et le point où il est atteint.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p06_q3",
-            "type": "mcq",
-            "prompt": "Une fonction $f$ est décroissante sur $]-4 ; 1]$ puis croissante sur $[1 ; 3[$ (sa dérivée s'annule en $1$ en changeant de signe), avec $f(1) = -5$. Quel extremum admet-elle sur $]-4 ; 3[$ ?",
-            "options": [
-              "Un maximum relatif égal à $-5$ en $1$",
-              "Un minimum relatif égal à $1$ en $-5$",
-              "Un minimum relatif égal à $-5$ en $1$",
-              "Aucun extremum"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "La dérivée passe du négatif au positif en $1$ : $f$ descend puis remonte, donc elle admet un minimum relatif égal à $f(1) = -5$, atteint en $1$."
+            "type": "fill_words",
+            "prompt": "$f$ est décroissante sur $]-4 ; 1]$, croissante sur $[1 ; 3[$, et $f(1) = -5$ : en $1$, $f$ a un minimum relatif égal à ___.",
+            "options": ["$-5$","$1$","$3$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Le minimum est la valeur $f(1) = -5$, atteinte en $x = 1$."
           }
         },
         {
@@ -1554,16 +1394,11 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
           "paragraphText": "• Piège : dans le tableau de variation d'une fonction $g$, la dérivée $g'$ s'annule en $1$ sans changer de signe, et $g(1) = 5$.\nLa valeur $5$ n'est donc pas un extremum relatif de $g$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p06_q4",
-            "type": "mcq",
-            "prompt": "Si $g'$ s'annule en un point sans changer de signe, la fonction $g$ y admet-elle un extremum relatif ?",
-            "options": [
-              "Non, pas d'extremum relatif",
-              "Oui, un maximum",
-              "Oui, un minimum",
-              "Oui, seulement si la valeur est $5$"
-            ],
-            "correctAnswerIndex": 0,
-            "explanation": "La propriété exige le changement de signe de la dérivée : sans lui, pas d'extremum relatif."
+            "type": "true_false",
+            "prompt": "Si $g'$ s'annule en un point sans changer de signe, $g$ y admet un extremum relatif.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : il faut que la dérivée s'annule ET change de signe pour avoir un extremum."
           }
         },
         {
@@ -1657,42 +1492,27 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p06_q2",
-          "type": "mcq",
-          "prompt": "Si $f'$ s'annule en $x_0$ en passant du négatif au positif, l'extremum en $x_0$ est :",
-          "options": [
-            "Un maximum relatif",
-            "Ni l'un ni l'autre",
-            "Une valeur interdite",
-            "Un minimum relatif"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "La fonction décroît puis croît : elle admet un minimum relatif en $x_0$."
+          "type": "fill_words",
+          "prompt": "Si $f'$ s'annule en $x_0$ en passant du négatif au positif, $f$ admet en $x_0$ un ___ relatif.",
+          "options": ["minimum","maximum","zéro"],
+          "correctAnswerIndex": 0,
+          "explanation": "$f$ descend puis remonte : le point $x_0$ est un creux, donc un minimum."
         },
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p06_q3",
-          "type": "mcq",
-          "prompt": "Une fonction $f$ est décroissante sur $]-4 ; 1]$ puis croissante sur $[1 ; 3[$ (sa dérivée s'annule en $1$ en changeant de signe), avec $f(1) = -5$. Quel extremum admet-elle sur $]-4 ; 3[$ ?",
-          "options": [
-            "Un maximum relatif égal à $-5$ en $1$",
-            "Un minimum relatif égal à $1$ en $-5$",
-            "Un minimum relatif égal à $-5$ en $1$",
-            "Aucun extremum"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "La dérivée passe du négatif au positif en $1$ : $f$ descend puis remonte, donc elle admet un minimum relatif égal à $f(1) = -5$, atteint en $1$."
+          "type": "fill_words",
+          "prompt": "$f$ est décroissante sur $]-4 ; 1]$, croissante sur $[1 ; 3[$, et $f(1) = -5$ : en $1$, $f$ a un minimum relatif égal à ___.",
+          "options": ["$-5$","$1$","$3$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Le minimum est la valeur $f(1) = -5$, atteinte en $x = 1$."
         },
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p06_q4",
-          "type": "mcq",
-          "prompt": "Si $g'$ s'annule en un point sans changer de signe, la fonction $g$ y admet-elle un extremum relatif ?",
-          "options": [
-            "Non, pas d'extremum relatif",
-            "Oui, un maximum",
-            "Oui, un minimum",
-            "Oui, seulement si la valeur est $5$"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "La propriété exige le changement de signe de la dérivée : sans lui, pas d'extremum relatif."
+          "type": "true_false",
+          "prompt": "Si $g'$ s'annule en un point sans changer de signe, $g$ y admet un extremum relatif.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : il faut que la dérivée s'annule ET change de signe pour avoir un extremum."
         },
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p06_q5",

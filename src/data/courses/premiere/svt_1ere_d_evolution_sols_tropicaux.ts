@@ -41,16 +41,14 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
           "paragraphText": "• Évolution progressive : évolution du sol qui se fait par un gain d’horizons.\nElle correspond aux étapes de formation du sol, de la roche mère fissurée jusqu’à l’apparition de 4 horizons avec des végétaux très développés.",
           "exercise": {
             "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p01_q1",
-            "type": "mcq",
-            "prompt": "L’évolution progressive d’un sol se fait par :",
+            "type": "true_false",
+            "prompt": "L’évolution progressive d’un sol se fait par un gain d’horizons.",
             "options": [
-              "Un gain d’horizons",
-              "Une perte d’horizons",
-              "Une destruction du couvert végétal",
-              "Une érosion intense"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Une évolution progressive se fait par un gain d’horizons, de la roche mère nue jusqu’à un sol à plusieurs horizons."
+            "explanation": "Vrai : à l’inverse, l’évolution régressive se fait par une perte d’horizons."
           }
         },
         {
@@ -83,16 +81,15 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
           "paragraphText": "• Humification : dégradation des débris de végétaux par les micro-organismes pour donner l’humus.\nLa couche contenant l’humus est appelée horizon humifère ou horizon A.",
           "exercise": {
             "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p01_q3",
-            "type": "mcq",
-            "prompt": "L’humification est :",
+            "type": "fill_words",
+            "prompt": "La dégradation des débris de végétaux par les micro-organismes, qui donne l’humus, s’appelle l’___.",
             "options": [
-              "La dégradation de la roche mère par l’eau",
-              "La dégradation des débris de végétaux par les micro-organismes pour donner l’humus",
-              "L’accumulation des sels en surface",
-              "La migration de l’argile en profondeur"
+              "humification",
+              "érosion",
+              "altération"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L’humification transforme les débris végétaux en humus grâce aux micro-organismes."
+            "correctAnswerIndex": 0,
+            "explanation": "L’humification transforme la matière organique morte en humus, grâce aux micro-organismes du sol."
           }
         },
         {
@@ -146,16 +143,15 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
           "paragraphText": "• Climax : état d’un sol qui a atteint sa maturité, où la végétation reste stable et où il s’établit un équilibre entre la végétation et le sol.\nLe climax est donc l’aboutissement de l’évolution progressive.",
           "exercise": {
             "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p01_q6",
-            "type": "mcq",
-            "prompt": "Le climax correspond à :",
+            "type": "fill_words",
+            "prompt": "Quand le sol atteint sa maturité, en équilibre avec la végétation, on parle de ___.",
             "options": [
-              "Un équilibre entre la végétation et le sol, quand le sol atteint sa maturité",
-              "La destruction du couvert végétal",
-              "La mise à nu de la roche mère",
-              "La perte des horizons supérieurs"
+              "climax",
+              "lessivage",
+              "cuirasse"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est la définition du climax donnée à la fin de l’interprétation de l’évolution progressive."
+            "explanation": "Le climax est l’état d’équilibre entre la végétation et un sol arrivé à maturité."
           }
         },
         {
@@ -194,16 +190,14 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p01_q1",
-          "type": "mcq",
-          "prompt": "L’évolution progressive d’un sol se fait par :",
+          "type": "true_false",
+          "prompt": "L’évolution progressive d’un sol se fait par un gain d’horizons.",
           "options": [
-            "Un gain d’horizons",
-            "Une perte d’horizons",
-            "Une destruction du couvert végétal",
-            "Une érosion intense"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Une évolution progressive se fait par un gain d’horizons, de la roche mère nue jusqu’à un sol à plusieurs horizons."
+          "explanation": "Vrai : à l’inverse, l’évolution régressive se fait par une perte d’horizons."
         },
         {
           "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p01_q2",
@@ -220,16 +214,15 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p01_q3",
-          "type": "mcq",
-          "prompt": "L’humification est :",
+          "type": "fill_words",
+          "prompt": "La dégradation des débris de végétaux par les micro-organismes, qui donne l’humus, s’appelle l’___.",
           "options": [
-            "La dégradation de la roche mère par l’eau",
-            "La dégradation des débris de végétaux par les micro-organismes pour donner l’humus",
-            "L’accumulation des sels en surface",
-            "La migration de l’argile en profondeur"
+            "humification",
+            "érosion",
+            "altération"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L’humification transforme les débris végétaux en humus grâce aux micro-organismes."
+          "correctAnswerIndex": 0,
+          "explanation": "L’humification transforme la matière organique morte en humus, grâce aux micro-organismes du sol."
         },
         {
           "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p01_q4",
@@ -259,16 +252,15 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p01_q6",
-          "type": "mcq",
-          "prompt": "Le climax correspond à :",
+          "type": "fill_words",
+          "prompt": "Quand le sol atteint sa maturité, en équilibre avec la végétation, on parle de ___.",
           "options": [
-            "Un équilibre entre la végétation et le sol, quand le sol atteint sa maturité",
-            "La destruction du couvert végétal",
-            "La mise à nu de la roche mère",
-            "La perte des horizons supérieurs"
+            "climax",
+            "lessivage",
+            "cuirasse"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est la définition du climax donnée à la fin de l’interprétation de l’évolution progressive."
+          "explanation": "Le climax est l’état d’équilibre entre la végétation et un sol arrivé à maturité."
         },
         {
           "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p01_relier",
@@ -366,16 +358,15 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
           "paragraphText": "La disparition des horizons est due à la destruction du couvert végétal par les actions de l’homme, comme les feux de brousse et le déboisement.\nDes phénomènes naturels comme la sécheresse détruisent aussi ce couvert et mettent le sol à nu.",
           "exercise": {
             "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p02_q3",
-            "type": "mcq",
-            "prompt": "Parmi les causes suivantes, laquelle détruit le couvert végétal selon la leçon ?",
+            "type": "fill_words",
+            "prompt": "Les feux de brousse et le ___ détruisent le couvert végétal.",
             "options": [
-              "L’humification",
-              "Les feux de brousse et le déboisement",
-              "La colonisation par les végétaux",
-              "La formation de l’arène granitique"
+              "déboisement",
+              "reboisement",
+              "paillage"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon cite les actions de l’homme, feux de brousse et déboisement, et les phénomènes naturels comme la sécheresse."
+            "correctAnswerIndex": 0,
+            "explanation": "Sans couvert végétal, le sol est mis à nu ; l’érosion emporte alors ses horizons superficiels."
           }
         },
         {
@@ -387,16 +378,14 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
           "paragraphText": "Un sol mis à nu subit l’érosion, qui emporte les horizons superficiels du sol.\nL’érosion peut aller jusqu’à mettre la roche mère à nu.",
           "exercise": {
             "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p02_q4",
-            "type": "mcq",
-            "prompt": "Sur un sol mis à nu, l’érosion emporte :",
+            "type": "true_false",
+            "prompt": "Sur un sol mis à nu, l’érosion emporte d’abord la roche mère.",
             "options": [
-              "La roche mère en premier",
-              "Uniquement les sels solubles profonds",
-              "Les horizons B uniquement",
-              "Les horizons superficiels du sol"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "C’est le mécanisme de l’évolution régressive décrit dans l’interprétation."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle emporte d’abord les horizons superficiels du sol."
           }
         },
         {
@@ -408,16 +397,15 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
           "paragraphText": "• Rupture du climax : rupture des équilibres établis entre la végétation et le sol, entraînée par la destruction du couvert végétal et l’érosion.\nElle est la conséquence finale de l’évolution régressive.",
           "exercise": {
             "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p02_q5",
-            "type": "mcq",
-            "prompt": "La rupture du climax est :",
+            "type": "fill_words",
+            "prompt": "La rupture des équilibres entre la végétation et le sol s’appelle la rupture du ___.",
             "options": [
-              "La rupture des équilibres entre la végétation et le sol",
-              "L’atteinte de la maturité du sol",
-              "La formation d’un nouvel horizon",
-              "L’équilibre final d’un sol fertile"
+              "climax",
+              "profil",
+              "pont calcique"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La leçon conclut l’évolution régressive par la rupture des équilibres, ou rupture du climax."
+            "explanation": "Quand le couvert végétal est détruit, l’équilibre entre la végétation et le sol est rompu : c’est la rupture du climax, qui déclenche l’évolution régressive."
           }
         },
         {
@@ -503,42 +491,38 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p02_q3",
-          "type": "mcq",
-          "prompt": "Parmi les causes suivantes, laquelle détruit le couvert végétal selon la leçon ?",
+          "type": "fill_words",
+          "prompt": "Les feux de brousse et le ___ détruisent le couvert végétal.",
           "options": [
-            "L’humification",
-            "Les feux de brousse et le déboisement",
-            "La colonisation par les végétaux",
-            "La formation de l’arène granitique"
+            "déboisement",
+            "reboisement",
+            "paillage"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon cite les actions de l’homme, feux de brousse et déboisement, et les phénomènes naturels comme la sécheresse."
+          "correctAnswerIndex": 0,
+          "explanation": "Sans couvert végétal, le sol est mis à nu ; l’érosion emporte alors ses horizons superficiels."
         },
         {
           "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p02_q4",
-          "type": "mcq",
-          "prompt": "Sur un sol mis à nu, l’érosion emporte :",
+          "type": "true_false",
+          "prompt": "Sur un sol mis à nu, l’érosion emporte d’abord la roche mère.",
           "options": [
-            "La roche mère en premier",
-            "Uniquement les sels solubles profonds",
-            "Les horizons B uniquement",
-            "Les horizons superficiels du sol"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "C’est le mécanisme de l’évolution régressive décrit dans l’interprétation."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle emporte d’abord les horizons superficiels du sol."
         },
         {
           "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p02_q5",
-          "type": "mcq",
-          "prompt": "La rupture du climax est :",
+          "type": "fill_words",
+          "prompt": "La rupture des équilibres entre la végétation et le sol s’appelle la rupture du ___.",
           "options": [
-            "La rupture des équilibres entre la végétation et le sol",
-            "L’atteinte de la maturité du sol",
-            "La formation d’un nouvel horizon",
-            "L’équilibre final d’un sol fertile"
+            "climax",
+            "profil",
+            "pont calcique"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La leçon conclut l’évolution régressive par la rupture des équilibres, ou rupture du climax."
+          "explanation": "Quand le couvert végétal est détruit, l’équilibre entre la végétation et le sol est rompu : c’est la rupture du climax, qui déclenche l’évolution régressive."
         },
         {
           "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p02_q6",
@@ -628,16 +612,14 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
           "paragraphText": "Quand il pleut, l’eau s’infiltre dans le sol.\nLors de sa descente vers les profondeurs, l’eau emporte certaines substances du sol : c’est le moteur des migrations descendantes.",
           "exercise": {
             "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p03_q2",
-            "type": "mcq",
-            "prompt": "Les migrations descendantes sont entraînées par :",
+            "type": "true_false",
+            "prompt": "Les migrations descendantes sont entraînées par l’eau de pluie qui s’infiltre dans le sol.",
             "options": [
-              "L’évaporation de l’eau du sol",
-              "Les racines des plantes uniquement",
-              "L’eau de pluie qui s’infiltre et descend dans le sol",
-              "La cristallisation des sels en surface"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "C’est le point de départ de l’interprétation des migrations descendantes."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : cette eau transporte les sels, l’argile et les complexes organo-métalliques des horizons de surface vers les horizons profonds."
           }
         },
         {
@@ -649,16 +631,15 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
           "paragraphText": "• Lixiviation : migration des sels plus ou moins ionisés de l’horizon A vers l’horizon B, lors de la descente de l’eau dans le sol.\nElle concerne donc les sels solubles entraînés par l’eau d’infiltration.",
           "exercise": {
             "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p03_q3",
-            "type": "mcq",
-            "prompt": "La lixiviation est la migration :",
+            "type": "fill_words",
+            "prompt": "La migration des sels plus ou moins ionisés de l’horizon A vers l’horizon B s’appelle la ___.",
             "options": [
-              "De l’argile dispersée vers les horizons inférieurs",
-              "Des sels plus ou moins ionisés de l’horizon A vers l’horizon B",
-              "Du fer lié à la matière organique uniquement",
-              "Des sels de la profondeur vers la surface"
+              "lixiviation",
+              "chéluviation",
+              "cristallisation"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "C’est la définition de la lixiviation donnée dans l’interprétation."
+            "correctAnswerIndex": 0,
+            "explanation": "Lixiviation : migration des sels ; chéluviation : migration du fer et de l’aluminium liés à la matière organique ; lessivage : migration de l’argile."
           }
         },
         {
@@ -691,16 +672,15 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
           "paragraphText": "• Lessivage : migration de l’argile dispersée vers les horizons inférieurs du sol.\nC’est l’entraînement des particules fines dans les horizons inférieurs, qui contribue à la mise en place de certains horizons.",
           "exercise": {
             "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p03_q5",
-            "type": "mcq",
-            "prompt": "Le lessivage est la migration :",
+            "type": "fill_words",
+            "prompt": "La migration de l’argile dispersée vers les horizons inférieurs s’appelle le ___.",
             "options": [
-              "Des sels solubles vers la surface",
-              "Des oxydes vers la surface",
-              "De l’argile dispersée vers les horizons inférieurs",
-              "De la matière organique fraîche uniquement"
+              "lessivage",
+              "climax",
+              "ruissellement"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le lessivage entraîne l’argile dispersée vers les horizons inférieurs."
+            "correctAnswerIndex": 0,
+            "explanation": "Le lessivage entraîne l’argile vers le bas ; elle s’accumule dans l’horizon B."
           }
         },
         {
@@ -773,29 +753,26 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p03_q2",
-          "type": "mcq",
-          "prompt": "Les migrations descendantes sont entraînées par :",
+          "type": "true_false",
+          "prompt": "Les migrations descendantes sont entraînées par l’eau de pluie qui s’infiltre dans le sol.",
           "options": [
-            "L’évaporation de l’eau du sol",
-            "Les racines des plantes uniquement",
-            "L’eau de pluie qui s’infiltre et descend dans le sol",
-            "La cristallisation des sels en surface"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "C’est le point de départ de l’interprétation des migrations descendantes."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : cette eau transporte les sels, l’argile et les complexes organo-métalliques des horizons de surface vers les horizons profonds."
         },
         {
           "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p03_q3",
-          "type": "mcq",
-          "prompt": "La lixiviation est la migration :",
+          "type": "fill_words",
+          "prompt": "La migration des sels plus ou moins ionisés de l’horizon A vers l’horizon B s’appelle la ___.",
           "options": [
-            "De l’argile dispersée vers les horizons inférieurs",
-            "Des sels plus ou moins ionisés de l’horizon A vers l’horizon B",
-            "Du fer lié à la matière organique uniquement",
-            "Des sels de la profondeur vers la surface"
+            "lixiviation",
+            "chéluviation",
+            "cristallisation"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "C’est la définition de la lixiviation donnée dans l’interprétation."
+          "correctAnswerIndex": 0,
+          "explanation": "Lixiviation : migration des sels ; chéluviation : migration du fer et de l’aluminium liés à la matière organique ; lessivage : migration de l’argile."
         },
         {
           "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p03_q4",
@@ -812,16 +789,15 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p03_q5",
-          "type": "mcq",
-          "prompt": "Le lessivage est la migration :",
+          "type": "fill_words",
+          "prompt": "La migration de l’argile dispersée vers les horizons inférieurs s’appelle le ___.",
           "options": [
-            "Des sels solubles vers la surface",
-            "Des oxydes vers la surface",
-            "De l’argile dispersée vers les horizons inférieurs",
-            "De la matière organique fraîche uniquement"
+            "lessivage",
+            "climax",
+            "ruissellement"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le lessivage entraîne l’argile dispersée vers les horizons inférieurs."
+          "correctAnswerIndex": 0,
+          "explanation": "Le lessivage entraîne l’argile vers le bas ; elle s’accumule dans l’horizon B."
         },
         {
           "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p03_q6",
@@ -910,16 +886,15 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
           "paragraphText": "• Croûte saline : couche dure formée en surface par l’accumulation des sels solubles entraînés par l’eau qui remonte et s’évapore.\nElle résulte donc d’une migration ascendante des sels solubles.",
           "exercise": {
             "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p04_q2",
-            "type": "mcq",
-            "prompt": "La croûte saline se forme par accumulation en surface :",
+            "type": "fill_words",
+            "prompt": "La croûte ___ se forme par l’accumulation en surface des sels solubles entraînés par l’eau qui remonte.",
             "options": [
-              "De l’argile lessivée",
-              "Des sels solubles entraînés par l’eau qui remonte",
-              "De l’humus frais",
-              "Des débris végétaux"
+              "saline",
+              "terrestre",
+              "océanique"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "C’est la définition de la croûte saline donnée dans l’interprétation."
+            "correctAnswerIndex": 0,
+            "explanation": "Quand l’eau du sol s’évapore sous forte chaleur, les sels dissous remontent et se déposent en surface : c’est la croûte saline."
           }
         },
         {
@@ -931,16 +906,15 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
           "paragraphText": "• Cuirasse : couche dure formée par l’accumulation en surface des oxydes de fer et d’aluminium entraînés par l’eau qui remonte.\n• Induration : formation de cette couche dure par cristallisation et durcissement de ces éléments.",
           "exercise": {
             "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p04_q3",
-            "type": "mcq",
-            "prompt": "La cuirasse est une couche dure formée par l’accumulation en surface :",
+            "type": "fill_words",
+            "prompt": "La cuirasse est une couche dure formée par l’accumulation en surface d’oxydes de fer et d’___.",
             "options": [
-              "Des sels solubles uniquement",
-              "Des oxydes de fer et d’aluminium",
-              "De l’argile et de l’humus",
-              "Des sédiments marins"
+              "aluminium",
+              "azote",
+              "hélium"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon définit la cuirasse par les oxydes de fer et d’aluminium, et sa formation est l’induration."
+            "correctAnswerIndex": 0,
+            "explanation": "Quand l’eau remonte et s’évapore, les oxydes de fer et d’aluminium s’accumulent, cristallisent et durcissent : c’est la cuirasse."
           }
         },
         {
@@ -973,16 +947,14 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
           "paragraphText": "Piège : croire que la cuirasse se met en place dans l’horizon humifère.\nLa cuirasse est une couche dure d’oxydes, formée par accumulation et induration, distincte de l’horizon humifère riche en humus.",
           "exercise": {
             "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p04_q5",
-            "type": "mcq",
-            "prompt": "La cuirasse se met en place dans l’horizon humifère : cette affirmation est :",
+            "type": "true_false",
+            "prompt": "La cuirasse se met en place dans l’horizon humifère.",
             "options": [
-              "Fausse",
-              "Vraie",
-              "Vraie seulement en forêt",
-              "Impossible à vérifier"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "La cuirasse est une couche dure d’oxydes, pas l’horizon humifère riche en humus : l’affirmation est fausse."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle se forme par accumulation et induration d’oxydes de fer et d’aluminium, et non dans l’horizon riche en humus."
           }
         },
         {
@@ -1055,29 +1027,27 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p04_q2",
-          "type": "mcq",
-          "prompt": "La croûte saline se forme par accumulation en surface :",
+          "type": "fill_words",
+          "prompt": "La croûte ___ se forme par l’accumulation en surface des sels solubles entraînés par l’eau qui remonte.",
           "options": [
-            "De l’argile lessivée",
-            "Des sels solubles entraînés par l’eau qui remonte",
-            "De l’humus frais",
-            "Des débris végétaux"
+            "saline",
+            "terrestre",
+            "océanique"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "C’est la définition de la croûte saline donnée dans l’interprétation."
+          "correctAnswerIndex": 0,
+          "explanation": "Quand l’eau du sol s’évapore sous forte chaleur, les sels dissous remontent et se déposent en surface : c’est la croûte saline."
         },
         {
           "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p04_q3",
-          "type": "mcq",
-          "prompt": "La cuirasse est une couche dure formée par l’accumulation en surface :",
+          "type": "fill_words",
+          "prompt": "La cuirasse est une couche dure formée par l’accumulation en surface d’oxydes de fer et d’___.",
           "options": [
-            "Des sels solubles uniquement",
-            "Des oxydes de fer et d’aluminium",
-            "De l’argile et de l’humus",
-            "Des sédiments marins"
+            "aluminium",
+            "azote",
+            "hélium"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon définit la cuirasse par les oxydes de fer et d’aluminium, et sa formation est l’induration."
+          "correctAnswerIndex": 0,
+          "explanation": "Quand l’eau remonte et s’évapore, les oxydes de fer et d’aluminium s’accumulent, cristallisent et durcissent : c’est la cuirasse."
         },
         {
           "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p04_q4",
@@ -1094,16 +1064,14 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p04_q5",
-          "type": "mcq",
-          "prompt": "La cuirasse se met en place dans l’horizon humifère : cette affirmation est :",
+          "type": "true_false",
+          "prompt": "La cuirasse se met en place dans l’horizon humifère.",
           "options": [
-            "Fausse",
-            "Vraie",
-            "Vraie seulement en forêt",
-            "Impossible à vérifier"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "La cuirasse est une couche dure d’oxydes, pas l’horizon humifère riche en humus : l’affirmation est fausse."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle se forme par accumulation et induration d’oxydes de fer et d’aluminium, et non dans l’horizon riche en humus."
         },
         {
           "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p04_q6",
@@ -1214,16 +1182,14 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
           "paragraphText": "La texture équilibrée, la structure organisée et le pH proche de la neutralité du sol A offrent une aération suffisante pour les racines des végétaux.\nElles offrent aussi une bonne capacité de rétention en eau, nécessaire pour la nutrition hydrique.",
           "exercise": {
             "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p05_q3",
-            "type": "mcq",
-            "prompt": "Une bonne structure organisée du sol assure aux racines :",
+            "type": "true_false",
+            "prompt": "Une bonne structure organisée du sol assure aux racines une aération suffisante et une bonne rétention en eau.",
             "options": [
-              "Une absence totale d’eau",
-              "Une aération suffisante et une bonne rétention en eau",
-              "Un compactage favorable",
-              "Une évaporation complète de l’eau"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "C’est l’interprétation des caractéristiques du sol A."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : une structure grumeleuse laisse circuler l’air et retient l’eau."
           }
         },
         {
@@ -1235,16 +1201,15 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
           "paragraphText": "La décomposition de la matière organique enrichit le sol en colloïdes et en sels minéraux.\nCe sont les conditions de la formation du complexe argilo-humique, véritable réservoir d’ions du sol.",
           "exercise": {
             "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p05_q4",
-            "type": "mcq",
-            "prompt": "Le complexe argilo-humique est présenté dans cette partie comme :",
+            "type": "fill_words",
+            "prompt": "Le complexe argilo-humique est un véritable ___ d’ions pour la plante.",
             "options": [
-              "Un obstacle à la fertilité",
-              "Un produit de l’érosion",
-              "Une couche dure d’oxydes",
-              "Un véritable réservoir d’ions"
+              "réservoir",
+              "obstacle",
+              "poison"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "C’est l’expression utilisée dans l’interprétation des caractéristiques du sol fertile."
+            "correctAnswerIndex": 0,
+            "explanation": "Le complexe retient les ions et les libère selon les besoins : il entretient la fertilité du sol."
           }
         },
         {
@@ -1277,16 +1242,15 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
           "paragraphText": "Piège : un sol ne reste pas fertile automatiquement ; ses caractéristiques déterminent sa fertilité.\nLa conclusion de la partie III précise que la perte des propriétés physiques, chimiques ou biologiques d’un sol entraîne son appauvrissement.",
           "exercise": {
             "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p05_q6",
-            "type": "mcq",
-            "prompt": "La perte des propriétés physiques, chimiques ou biologiques d’un sol entraîne :",
+            "type": "fill_words",
+            "prompt": "La perte des propriétés physiques, chimiques ou biologiques d’un sol entraîne son ___.",
             "options": [
-              "Son appauvrissement",
-              "Son enrichissement",
-              "Son climax immédiat",
-              "Un gain d’horizons"
+              "appauvrissement",
+              "enrichissement",
+              "climax"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C’est la conclusion de la partie III sur la modification des caractéristiques des sols."
+            "explanation": "Un sol qui perd ses qualités devient moins fertile : il s’appauvrit."
           }
         },
         {
@@ -1351,29 +1315,26 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p05_q3",
-          "type": "mcq",
-          "prompt": "Une bonne structure organisée du sol assure aux racines :",
+          "type": "true_false",
+          "prompt": "Une bonne structure organisée du sol assure aux racines une aération suffisante et une bonne rétention en eau.",
           "options": [
-            "Une absence totale d’eau",
-            "Une aération suffisante et une bonne rétention en eau",
-            "Un compactage favorable",
-            "Une évaporation complète de l’eau"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "C’est l’interprétation des caractéristiques du sol A."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : une structure grumeleuse laisse circuler l’air et retient l’eau."
         },
         {
           "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p05_q4",
-          "type": "mcq",
-          "prompt": "Le complexe argilo-humique est présenté dans cette partie comme :",
+          "type": "fill_words",
+          "prompt": "Le complexe argilo-humique est un véritable ___ d’ions pour la plante.",
           "options": [
-            "Un obstacle à la fertilité",
-            "Un produit de l’érosion",
-            "Une couche dure d’oxydes",
-            "Un véritable réservoir d’ions"
+            "réservoir",
+            "obstacle",
+            "poison"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "C’est l’expression utilisée dans l’interprétation des caractéristiques du sol fertile."
+          "correctAnswerIndex": 0,
+          "explanation": "Le complexe retient les ions et les libère selon les besoins : il entretient la fertilité du sol."
         },
         {
           "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p05_q5",
@@ -1390,16 +1351,15 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
         },
         {
           "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p05_q6",
-          "type": "mcq",
-          "prompt": "La perte des propriétés physiques, chimiques ou biologiques d’un sol entraîne :",
+          "type": "fill_words",
+          "prompt": "La perte des propriétés physiques, chimiques ou biologiques d’un sol entraîne son ___.",
           "options": [
-            "Son appauvrissement",
-            "Son enrichissement",
-            "Son climax immédiat",
-            "Un gain d’horizons"
+            "appauvrissement",
+            "enrichissement",
+            "climax"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C’est la conclusion de la partie III sur la modification des caractéristiques des sols."
+          "explanation": "Un sol qui perd ses qualités devient moins fertile : il s’appauvrit."
         },
         {
           "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p05_relier",

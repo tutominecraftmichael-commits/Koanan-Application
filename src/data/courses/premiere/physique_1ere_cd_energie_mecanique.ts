@@ -49,16 +49,15 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           "paragraphText": "• Dispositif expérimental : appareil à chute libre, horloge électronique, électroaimant, alimentation continue de 6 V et bille en acier de masse 2 g.\nLes positions successives de la bille sont enregistrées à intervalles de temps égaux de 20 ms.",
           "exercise": {
             "id": "premiere_c_physique_l09_energie_mecanique_p01_q1",
-            "type": "mcq",
-            "prompt": "Dans une expérience de chute libre, on lâche une bille en acier de masse 0,002 kg. Exprimée en grammes, sa masse vaut :",
+            "type": "fill_words",
+            "prompt": "Une bille d’acier de 0,002 kg a une masse de ___ g.",
             "options": [
-              "2 g",
-              "20 g",
-              "200 g",
-              "2 kg"
+              "2",
+              "20",
+              "200"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "0,002 kg = 2 g."
+            "explanation": "0,002 kg × 1 000 = 2 g."
           }
         },
         {
@@ -70,16 +69,15 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           "paragraphText": "Le tableau d’exploitation donne des vitesses croissantes au fil des positions, de 0 à environ 1,57 m/s.\nL’énergie cinétique croît donc elle aussi, de 0 à $2{,}46 \\times 10^{-3}$ J.",
           "exercise": {
             "id": "premiere_c_physique_l09_energie_mecanique_p01_q2",
-            "type": "mcq",
-            "prompt": "Pendant la chute libre de la bille, son énergie cinétique :",
+            "type": "fill_words",
+            "prompt": "Pendant la chute libre d’une bille, son énergie cinétique ___.",
             "options": [
-              "Diminue",
-              "Augmente",
-              "Reste constante",
-              "Devient négative"
+              "augmente",
+              "diminue",
+              "s’annule"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "La vitesse augmente pendant la chute, donc $E_c$ augmente : le tableau passe de 0 à $2{,}46 \\times 10^{-3}$ J."
+            "correctAnswerIndex": 0,
+            "explanation": "Sa vitesse augmente, tandis que son énergie potentielle diminue."
           }
         },
         {
@@ -154,16 +152,14 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           "paragraphText": "La conservation porte sur la somme, pas sur chaque énergie séparément.\nPendant la chute, l'énergie cinétique et l'énergie potentielle varient toutes les deux, en sens opposés : seule leur somme demeure constante.",
           "exercise": {
             "id": "premiere_c_physique_l09_energie_mecanique_p01_q6",
-            "type": "mcq",
-            "prompt": "Au cours d’une chute libre, la grandeur qui demeure constante est :",
+            "type": "true_false",
+            "prompt": "Au cours d’une chute libre, la somme des énergies cinétique et potentielle de pesanteur reste constante.",
             "options": [
-              "L’énergie cinétique seule",
-              "La somme des énergies cinétique et potentielle de pesanteur",
-              "L’énergie potentielle seule",
-              "La vitesse"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "En chute libre, Ec augmente et Ep diminue d'autant : c'est la somme Ec + Ep qui reste constante."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c’est l’énergie mécanique, qui se conserve."
           }
         },
         {
@@ -202,29 +198,27 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p01_q1",
-          "type": "mcq",
-          "prompt": "Dans une expérience de chute libre, on lâche une bille en acier de masse 0,002 kg. Exprimée en grammes, sa masse vaut :",
+          "type": "fill_words",
+          "prompt": "Une bille d’acier de 0,002 kg a une masse de ___ g.",
           "options": [
-            "2 g",
-            "20 g",
-            "200 g",
-            "2 kg"
+            "2",
+            "20",
+            "200"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "0,002 kg = 2 g."
+          "explanation": "0,002 kg × 1 000 = 2 g."
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p01_q2",
-          "type": "mcq",
-          "prompt": "Pendant la chute libre de la bille, son énergie cinétique :",
+          "type": "fill_words",
+          "prompt": "Pendant la chute libre d’une bille, son énergie cinétique ___.",
           "options": [
-            "Diminue",
-            "Augmente",
-            "Reste constante",
-            "Devient négative"
+            "augmente",
+            "diminue",
+            "s’annule"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "La vitesse augmente pendant la chute, donc $E_c$ augmente : le tableau passe de 0 à $2{,}46 \\times 10^{-3}$ J."
+          "correctAnswerIndex": 0,
+          "explanation": "Sa vitesse augmente, tandis que son énergie potentielle diminue."
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p01_q3",
@@ -267,16 +261,14 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p01_q6",
-          "type": "mcq",
-          "prompt": "Au cours d’une chute libre, la grandeur qui demeure constante est :",
+          "type": "true_false",
+          "prompt": "Au cours d’une chute libre, la somme des énergies cinétique et potentielle de pesanteur reste constante.",
           "options": [
-            "L’énergie cinétique seule",
-            "La somme des énergies cinétique et potentielle de pesanteur",
-            "L’énergie potentielle seule",
-            "La vitesse"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "En chute libre, Ec augmente et Ep diminue d'autant : c'est la somme Ec + Ep qui reste constante."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c’est l’énergie mécanique, qui se conserve."
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p01_relier",
@@ -348,16 +340,14 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           "paragraphText": "• Énergie mécanique : somme de l’énergie cinétique et de l’énergie potentielle d’un système, $E_m = E_c + E_p$.\nOn peut la voir comme le capital énergétique du corps en mouvement.",
           "exercise": {
             "id": "premiere_c_physique_l09_energie_mecanique_p02_q1",
-            "type": "mcq",
-            "prompt": "L’énergie mécanique d’un système est égale :",
+            "type": "true_false",
+            "prompt": "L’énergie mécanique d’un système est la différence entre son énergie cinétique et son énergie potentielle.",
             "options": [
-              "À la somme de son énergie cinétique et de son énergie potentielle",
-              "À la différence entre son énergie cinétique et son énergie potentielle",
-              "Au produit de ses deux énergies",
-              "À son énergie cinétique seule"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Par définition, l'énergie mécanique est la somme Em = Ec + Ep."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : c’est leur somme, Em = Ec + Ep."
           }
         },
         {
@@ -369,16 +359,15 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           "paragraphText": "Comme les deux énergies qu'elle additionne, l'énergie mécanique s'exprime en joules (J).",
           "exercise": {
             "id": "premiere_c_physique_l09_energie_mecanique_p02_q2",
-            "type": "mcq",
-            "prompt": "L’énergie mécanique s’exprime en :",
+            "type": "fill_words",
+            "prompt": "L’énergie mécanique s’exprime en ___.",
             "options": [
-              "Newtons (N)",
-              "Watts (W)",
-              "Joules (J)",
-              "Mètres par seconde (m/s)"
+              "joules",
+              "newtons",
+              "watts"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Em = Ec + Ep : c'est une somme d'énergies, elle s'exprime en joules, comme Ec et Ep."
+            "correctAnswerIndex": 0,
+            "explanation": "Comme toutes les énergies."
           }
         },
         {
@@ -432,16 +421,15 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           "paragraphText": "Exemple : un solide de 200 g, à 4 m d'altitude et à 1,25 m/s, a une énergie cinétique de $0{,}16$ J et une énergie potentielle de 8 J (g = 10 N/kg, sol pris comme référence).\nSon énergie mécanique vaut donc 8,16 J, dominée par l'énergie potentielle.",
           "exercise": {
             "id": "premiere_c_physique_l09_energie_mecanique_p02_q5",
-            "type": "mcq",
-            "prompt": "Un solide de masse 200 g se trouve à 4 m au-dessus du sol avec une vitesse de 1,25 m/s (g = 10 N/kg, référence au sol). Son énergie mécanique vaut :",
+            "type": "fill_words",
+            "prompt": "Un solide de 200 g est à 4 m du sol et se déplace à 1,25 m/s (g = 10 N/kg, référence au sol). Son énergie mécanique vaut ___ J.",
             "options": [
-              "8 J",
-              "$8{,}16$ J",
-              "$0{,}16$ J",
-              "$7{,}84$ J"
+              "8,16",
+              "8",
+              "7,84"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Ec = ½ × 0,2 × 1,25² ≈ 0,16 J et Ep = 0,2 × 10 × 4 = 8 J : Em = 0,16 + 8 = 8,16 J."
+            "correctAnswerIndex": 0,
+            "explanation": "Ep = 0,2 × 10 × 4 = 8 J ; Ec = ½ × 0,2 × 1,25² ≈ 0,16 J ; Em ≈ 8,16 J."
           }
         },
         {
@@ -501,29 +489,26 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p02_q1",
-          "type": "mcq",
-          "prompt": "L’énergie mécanique d’un système est égale :",
+          "type": "true_false",
+          "prompt": "L’énergie mécanique d’un système est la différence entre son énergie cinétique et son énergie potentielle.",
           "options": [
-            "À la somme de son énergie cinétique et de son énergie potentielle",
-            "À la différence entre son énergie cinétique et son énergie potentielle",
-            "Au produit de ses deux énergies",
-            "À son énergie cinétique seule"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Par définition, l'énergie mécanique est la somme Em = Ec + Ep."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c’est leur somme, Em = Ec + Ep."
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p02_q2",
-          "type": "mcq",
-          "prompt": "L’énergie mécanique s’exprime en :",
+          "type": "fill_words",
+          "prompt": "L’énergie mécanique s’exprime en ___.",
           "options": [
-            "Newtons (N)",
-            "Watts (W)",
-            "Joules (J)",
-            "Mètres par seconde (m/s)"
+            "joules",
+            "newtons",
+            "watts"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Em = Ec + Ep : c'est une somme d'énergies, elle s'exprime en joules, comme Ec et Ep."
+          "correctAnswerIndex": 0,
+          "explanation": "Comme toutes les énergies."
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p02_q3",
@@ -553,16 +538,15 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p02_q5",
-          "type": "mcq",
-          "prompt": "Un solide de masse 200 g se trouve à 4 m au-dessus du sol avec une vitesse de 1,25 m/s (g = 10 N/kg, référence au sol). Son énergie mécanique vaut :",
+          "type": "fill_words",
+          "prompt": "Un solide de 200 g est à 4 m du sol et se déplace à 1,25 m/s (g = 10 N/kg, référence au sol). Son énergie mécanique vaut ___ J.",
           "options": [
-            "8 J",
-            "$8{,}16$ J",
-            "$0{,}16$ J",
-            "$7{,}84$ J"
+            "8,16",
+            "8",
+            "7,84"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Ec = ½ × 0,2 × 1,25² ≈ 0,16 J et Ep = 0,2 × 10 × 4 = 8 J : Em = 0,16 + 8 = 8,16 J."
+          "correctAnswerIndex": 0,
+          "explanation": "Ep = 0,2 × 10 × 4 = 8 J ; Ec = ½ × 0,2 × 1,25² ≈ 0,16 J ; Em ≈ 8,16 J."
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p02_q6",
@@ -643,16 +627,15 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           "paragraphText": "• Système conservatif : système dont l'énergie mécanique se conserve, c'est-à-dire reste constante au cours du mouvement.\nCette propriété est liée à l'absence de forces de frottement ; le poids est une force conservative.",
           "exercise": {
             "id": "premiere_c_physique_l09_energie_mecanique_p03_q1",
-            "type": "mcq",
-            "prompt": "Un système est dit conservatif si, au cours du mouvement :",
+            "type": "fill_words",
+            "prompt": "Un système dont l’énergie mécanique se conserve est dit ___.",
             "options": [
-              "Son énergie cinétique se conserve",
-              "Son énergie mécanique se conserve",
-              "Son énergie potentielle se conserve",
-              "Sa vitesse se conserve"
+              "conservatif",
+              "dissipatif",
+              "statique"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Conservatif signifie que l'énergie mécanique se conserve ; Ec et Ep, elles, varient."
+            "correctAnswerIndex": 0,
+            "explanation": "Un système soumis à des frottements est dissipatif."
           }
         },
         {
@@ -685,16 +668,15 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           "paragraphText": "Sur une piste inclinée sans frottements, le bilan des forces comprend le poids et la réaction de la piste.\nLe travail de la réaction est nul car elle est perpendiculaire au déplacement : la démonstration donne encore $\\Delta E_m = 0$.",
           "exercise": {
             "id": "premiere_c_physique_l09_energie_mecanique_p03_q3",
-            "type": "mcq",
-            "prompt": "Sur le plan incliné sans frottements, le travail de la réaction de la piste est nul car :",
+            "type": "fill_words",
+            "prompt": "Sur un plan incliné sans frottements, la réaction de la piste est ___ au déplacement : son travail est nul.",
             "options": [
-              "La réaction est nulle",
-              "La réaction est parallèle au déplacement",
-              "La réaction est perpendiculaire au déplacement",
-              "Le déplacement est nul"
+              "perpendiculaire",
+              "parallèle",
+              "opposée"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La réaction, perpendiculaire au déplacement, ne travaille pas : son travail est nul."
+            "correctAnswerIndex": 0,
+            "explanation": "Une force perpendiculaire au déplacement ne travaille pas."
           }
         },
         {
@@ -706,16 +688,14 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           "paragraphText": "Condition générale de conservation.\nEn l'absence de forces de frottement, l'énergie mécanique d'un système se conserve : sa variation est nulle.",
           "exercise": {
             "id": "premiere_c_physique_l09_energie_mecanique_p03_q4",
-            "type": "mcq",
-            "prompt": "L’énergie mécanique d’un système se conserve lorsque :",
+            "type": "true_false",
+            "prompt": "L’énergie mécanique d’un système se conserve en l’absence de frottements.",
             "options": [
-              "Le système est immobile",
-              "Les forces de frottement sont présentes",
-              "La vitesse est constante",
-              "Les forces de frottement sont absentes"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "En l'absence de frottements, ΔEm = 0 : le système est conservatif."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le système est alors conservatif."
           }
         },
         {
@@ -796,16 +776,15 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p03_q1",
-          "type": "mcq",
-          "prompt": "Un système est dit conservatif si, au cours du mouvement :",
+          "type": "fill_words",
+          "prompt": "Un système dont l’énergie mécanique se conserve est dit ___.",
           "options": [
-            "Son énergie cinétique se conserve",
-            "Son énergie mécanique se conserve",
-            "Son énergie potentielle se conserve",
-            "Sa vitesse se conserve"
+            "conservatif",
+            "dissipatif",
+            "statique"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Conservatif signifie que l'énergie mécanique se conserve ; Ec et Ep, elles, varient."
+          "correctAnswerIndex": 0,
+          "explanation": "Un système soumis à des frottements est dissipatif."
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p03_q2",
@@ -822,29 +801,26 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p03_q3",
-          "type": "mcq",
-          "prompt": "Sur le plan incliné sans frottements, le travail de la réaction de la piste est nul car :",
+          "type": "fill_words",
+          "prompt": "Sur un plan incliné sans frottements, la réaction de la piste est ___ au déplacement : son travail est nul.",
           "options": [
-            "La réaction est nulle",
-            "La réaction est parallèle au déplacement",
-            "La réaction est perpendiculaire au déplacement",
-            "Le déplacement est nul"
+            "perpendiculaire",
+            "parallèle",
+            "opposée"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La réaction, perpendiculaire au déplacement, ne travaille pas : son travail est nul."
+          "correctAnswerIndex": 0,
+          "explanation": "Une force perpendiculaire au déplacement ne travaille pas."
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p03_q4",
-          "type": "mcq",
-          "prompt": "L’énergie mécanique d’un système se conserve lorsque :",
+          "type": "true_false",
+          "prompt": "L’énergie mécanique d’un système se conserve en l’absence de frottements.",
           "options": [
-            "Le système est immobile",
-            "Les forces de frottement sont présentes",
-            "La vitesse est constante",
-            "Les forces de frottement sont absentes"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "En l'absence de frottements, ΔEm = 0 : le système est conservatif."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le système est alors conservatif."
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p03_q5",
@@ -938,16 +914,15 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           "paragraphText": "• Système dissipatif : système qui perd de l’énergie mécanique au cours du mouvement, sous l’effet de forces non conservatives comme les frottements.\nC’est le contraire d’un système conservatif, où l’énergie mécanique reste constante.",
           "exercise": {
             "id": "premiere_c_physique_l09_energie_mecanique_p04_q1",
-            "type": "mcq",
-            "prompt": "Un système soumis à des forces de frottement est dit :",
+            "type": "fill_words",
+            "prompt": "Un système soumis à des forces de frottement est dit ___.",
             "options": [
-              "Conservatif",
-              "Dissipatif, car il perd de l’énergie mécanique",
-              "Isolé",
-              "En équilibre"
+              "dissipatif",
+              "conservatif",
+              "statique"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le travail des frottements est résistant : le système perd de l'énergie mécanique, il est dissipatif."
+            "correctAnswerIndex": 0,
+            "explanation": "Il perd de l’énergie mécanique, transformée en chaleur."
           }
         },
         {
@@ -980,16 +955,14 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           "paragraphText": "La force de frottement f est opposée au sens du mouvement.\nSon travail est donc résistant, c'est-à-dire négatif, et la variation d'énergie mécanique est elle aussi négative.",
           "exercise": {
             "id": "premiere_c_physique_l09_energie_mecanique_p04_q3",
-            "type": "mcq",
-            "prompt": "En présence de frottements, la variation de l’énergie mécanique est :",
+            "type": "true_false",
+            "prompt": "En présence de frottements, la variation de l’énergie mécanique est positive.",
             "options": [
-              "Positive",
-              "Nulle",
-              "Négative, car le travail des frottements est résistant",
-              "Égale à l’énergie cinétique"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "ΔEm = W(f⃗), et ce travail est résistant : la variation est strictement négative."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle est négative, car le travail des frottements est résistant."
           }
         },
         {
@@ -1001,16 +974,15 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           "paragraphText": "Exemple : un cube de 1 kg part avec une énergie mécanique de 9,8 J et des frottements de 3,92 N agissent sur les 2 m d'une partie horizontale BC.\nSon énergie mécanique en C ne vaut plus que 1,96 J : il a perdu 7,84 J sur ce trajet.",
           "exercise": {
             "id": "premiere_c_physique_l09_energie_mecanique_p04_q4",
-            "type": "mcq",
-            "prompt": "Un cube part en B avec une énergie mécanique de 9,8 J et parcourt une partie horizontale BC de 2 m où s'exerce une force de frottement de 3,92 N. Son énergie mécanique en C vaut :",
+            "type": "fill_words",
+            "prompt": "Un cube a une énergie mécanique de 9,8 J en B, puis parcourt 2 m à l’horizontale avec une force de frottement de 3,92 N. En C, son énergie mécanique vaut ___ J.",
             "options": [
-              "9,8 J",
-              "7,84 J",
-              "3,92 J",
-              "1,96 J"
+              "1,96",
+              "7,84",
+              "9,8"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Em(C) = Em(B) − f × L = 9,8 − 3,92 × 2 = 1,96 J."
+            "correctAnswerIndex": 0,
+            "explanation": "Em(C) = 9,8 − 3,92 × 2 = 1,96 J."
           }
         },
         {
@@ -1091,16 +1063,15 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p04_q1",
-          "type": "mcq",
-          "prompt": "Un système soumis à des forces de frottement est dit :",
+          "type": "fill_words",
+          "prompt": "Un système soumis à des forces de frottement est dit ___.",
           "options": [
-            "Conservatif",
-            "Dissipatif, car il perd de l’énergie mécanique",
-            "Isolé",
-            "En équilibre"
+            "dissipatif",
+            "conservatif",
+            "statique"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le travail des frottements est résistant : le système perd de l'énergie mécanique, il est dissipatif."
+          "correctAnswerIndex": 0,
+          "explanation": "Il perd de l’énergie mécanique, transformée en chaleur."
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p04_q2",
@@ -1117,29 +1088,26 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p04_q3",
-          "type": "mcq",
-          "prompt": "En présence de frottements, la variation de l’énergie mécanique est :",
+          "type": "true_false",
+          "prompt": "En présence de frottements, la variation de l’énergie mécanique est positive.",
           "options": [
-            "Positive",
-            "Nulle",
-            "Négative, car le travail des frottements est résistant",
-            "Égale à l’énergie cinétique"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "ΔEm = W(f⃗), et ce travail est résistant : la variation est strictement négative."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle est négative, car le travail des frottements est résistant."
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p04_q4",
-          "type": "mcq",
-          "prompt": "Un cube part en B avec une énergie mécanique de 9,8 J et parcourt une partie horizontale BC de 2 m où s'exerce une force de frottement de 3,92 N. Son énergie mécanique en C vaut :",
+          "type": "fill_words",
+          "prompt": "Un cube a une énergie mécanique de 9,8 J en B, puis parcourt 2 m à l’horizontale avec une force de frottement de 3,92 N. En C, son énergie mécanique vaut ___ J.",
           "options": [
-            "9,8 J",
-            "7,84 J",
-            "3,92 J",
-            "1,96 J"
+            "1,96",
+            "7,84",
+            "9,8"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Em(C) = Em(B) − f × L = 9,8 − 3,92 × 2 = 1,96 J."
+          "correctAnswerIndex": 0,
+          "explanation": "Em(C) = 9,8 − 3,92 × 2 = 1,96 J."
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p04_q5",
@@ -1254,16 +1222,15 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           "paragraphText": "Exemple : on lance une boule de 500 g à 5 m/s depuis une hauteur de 3 m, le sol étant le niveau de référence (g = 10 N/kg).\nSon énergie cinétique vaut 6,25 J et son énergie potentielle 15 J, pour une énergie mécanique totale de 21,25 J.",
           "exercise": {
             "id": "premiere_c_physique_l09_energie_mecanique_p05_q2",
-            "type": "mcq",
-            "prompt": "Une boule de 500 g est lancée verticalement à 5 m/s depuis une hauteur de 3 m (g = 10 N/kg, sol pris comme référence). Son énergie mécanique au lancement vaut :",
+            "type": "fill_words",
+            "prompt": "Une boule de 500 g lancée à 5 m/s depuis 3 m de hauteur (g = 10 N/kg, référence au sol) a une énergie mécanique de ___ J.",
             "options": [
-              "6,25 J",
-              "15 J",
-              "21,25 J",
-              "8,75 J"
+              "21,25",
+              "15",
+              "6,25"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "$E_m = \\frac{1}{2} \\times 0{,}5 \\times 5^2 + 0{,}5 \\times 10 \\times 3 = 6{,}25 + 15 = 21{,}25$ J."
+            "correctAnswerIndex": 0,
+            "explanation": "Ec = ½ × 0,5 × 5² = 6,25 J ; Ep = 0,5 × 10 × 3 = 15 J ; Em = 21,25 J."
           }
         },
         {
@@ -1296,16 +1263,15 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           "paragraphText": "Sur une piste sans frottements, avec un départ sans vitesse en A, on peut écrire l'énergie cinétique sous la forme $E_c = m g (z_A - z)$.\nElle est donc maximale quand l'altitude z est minimale, c'est-à-dire au point le plus bas de la piste.",
           "exercise": {
             "id": "premiere_c_physique_l09_energie_mecanique_p05_q4",
-            "type": "mcq",
-            "prompt": "Une voiturette part sans vitesse de A (3 m) sur une piste lisse qui passe par une bosse C (2,7 m) puis un creux D (1 m). Son énergie cinétique est maximale :",
+            "type": "fill_words",
+            "prompt": "Sur une piste sans frottements, l’énergie cinétique d’une voiturette est maximale au point le plus ___.",
             "options": [
-              "Au point de départ A",
-              "À la bosse C, la plus haute après A",
-              "Au creux D, le point le plus bas",
-              "Elle est constante partout"
+              "bas",
+              "haut",
+              "éloigné"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Ec = m g (zA − z) est maximale quand z est minimale : au creux D."
+            "correctAnswerIndex": 0,
+            "explanation": "Em constante : Ec est maximale quand Ep est minimale."
           }
         },
         {
@@ -1317,16 +1283,14 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           "paragraphText": "Au-delà de D, la voiturette remonte ; au point d’arrêt F, son énergie cinétique serait nulle.\nLa conservation donne alors l’altitude de F égale à celle de A, soit 3 m : la voiturette ne peut pas dépasser un point plus haut que son départ.",
           "exercise": {
             "id": "premiere_c_physique_l09_energie_mecanique_p05_q5",
-            "type": "mcq",
-            "prompt": "L’altitude maximale que la voiturette peut atteindre au-delà de D vaut :",
+            "type": "true_false",
+            "prompt": "Sur une piste sans frottements, une voiturette partie sans vitesse à 3 m de hauteur peut remonter jusqu’à 3 m.",
             "options": [
-              "1 m",
-              "2,7 m",
-              "4 m",
-              "3 m, la même que celle du point de départ A"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Au point d'arrêt F, Ec = 0 : la conservation donne m g zF = m g zA, donc zF = zA = 3 m."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : son énergie mécanique se conserve, elle peut retrouver son altitude de départ."
           }
         },
         {
@@ -1399,16 +1363,15 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p05_q2",
-          "type": "mcq",
-          "prompt": "Une boule de 500 g est lancée verticalement à 5 m/s depuis une hauteur de 3 m (g = 10 N/kg, sol pris comme référence). Son énergie mécanique au lancement vaut :",
+          "type": "fill_words",
+          "prompt": "Une boule de 500 g lancée à 5 m/s depuis 3 m de hauteur (g = 10 N/kg, référence au sol) a une énergie mécanique de ___ J.",
           "options": [
-            "6,25 J",
-            "15 J",
-            "21,25 J",
-            "8,75 J"
+            "21,25",
+            "15",
+            "6,25"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "$E_m = \\frac{1}{2} \\times 0{,}5 \\times 5^2 + 0{,}5 \\times 10 \\times 3 = 6{,}25 + 15 = 21{,}25$ J."
+          "correctAnswerIndex": 0,
+          "explanation": "Ec = ½ × 0,5 × 5² = 6,25 J ; Ep = 0,5 × 10 × 3 = 15 J ; Em = 21,25 J."
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p05_q3",
@@ -1425,29 +1388,26 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p05_q4",
-          "type": "mcq",
-          "prompt": "Une voiturette part sans vitesse de A (3 m) sur une piste lisse qui passe par une bosse C (2,7 m) puis un creux D (1 m). Son énergie cinétique est maximale :",
+          "type": "fill_words",
+          "prompt": "Sur une piste sans frottements, l’énergie cinétique d’une voiturette est maximale au point le plus ___.",
           "options": [
-            "Au point de départ A",
-            "À la bosse C, la plus haute après A",
-            "Au creux D, le point le plus bas",
-            "Elle est constante partout"
+            "bas",
+            "haut",
+            "éloigné"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Ec = m g (zA − z) est maximale quand z est minimale : au creux D."
+          "correctAnswerIndex": 0,
+          "explanation": "Em constante : Ec est maximale quand Ep est minimale."
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p05_q5",
-          "type": "mcq",
-          "prompt": "L’altitude maximale que la voiturette peut atteindre au-delà de D vaut :",
+          "type": "true_false",
+          "prompt": "Sur une piste sans frottements, une voiturette partie sans vitesse à 3 m de hauteur peut remonter jusqu’à 3 m.",
           "options": [
-            "1 m",
-            "2,7 m",
-            "4 m",
-            "3 m, la même que celle du point de départ A"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Au point d'arrêt F, Ec = 0 : la conservation donne m g zF = m g zA, donc zF = zA = 3 m."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : son énergie mécanique se conserve, elle peut retrouver son altitude de départ."
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p05_q6",

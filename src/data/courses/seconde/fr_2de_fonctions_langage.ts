@@ -44,15 +44,15 @@ export const FR_2DE_PL_L01_FONCTIONS_LANGAGE: CurriculumChapter = {
           "paragraphText": "Communiquer, c'est transmettre un message à quelqu'un.\nToute communication met en jeu six facteurs.",
           "exercise": {
             "id": "seconde_a_francais_pl_l01_fonctions_langage_p01_q1",
-            "type": "mcq",
-            "prompt": "Combien de facteurs met en jeu toute communication ?",
+            "type": "fill_words",
+            "prompt": "Toute communication met en jeu ___ facteurs.",
             "options": [
-              "Deux",
-              "Quatre",
-              "Six",
-              "Dix"
+              "six",
+              "deux",
+              "quatre",
+              "dix"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Émetteur, destinataire, message, code, canal et référent."
           }
         },
@@ -65,13 +65,13 @@ export const FR_2DE_PL_L01_FONCTIONS_LANGAGE: CurriculumChapter = {
           "paragraphText": "L'émetteur, ou destinateur, est celui qui parle ou qui écrit : il produit le message.",
           "exercise": {
             "id": "seconde_a_francais_pl_l01_fonctions_langage_p01_q2",
-            "type": "mcq",
-            "prompt": "Comment appelle-t-on celui qui produit le message ?",
+            "type": "fill_words",
+            "prompt": "Celui qui produit le message s'appelle l'___.",
             "options": [
-              "L'émetteur",
-              "Le destinataire",
-              "Le référent",
-              "Le canal"
+              "émetteur",
+              "auditeur",
+              "alphabet",
+              "outil"
             ],
             "correctAnswerIndex": 0,
             "explanation": "L'émetteur est la source du message."
@@ -107,16 +107,14 @@ export const FR_2DE_PL_L01_FONCTIONS_LANGAGE: CurriculumChapter = {
           "paragraphText": "Le code est la langue ou le système de signes utilisé pour former le message : le français, l'anglais, le morse, la langue des signes...",
           "exercise": {
             "id": "seconde_a_francais_pl_l01_fonctions_langage_p01_q4",
-            "type": "mcq",
-            "prompt": "Dans un poème écrit en français, quel est le code ?",
+            "type": "true_false",
+            "prompt": "Dans un poème écrit en français, le code est la langue française.",
             "options": [
-              "Le papier du livre",
-              "La langue française",
-              "Le poète",
-              "Le thème du poème"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le code, c'est le système de signes : ici, le français."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le code est la langue commune à l'émetteur et au destinataire."
           }
         },
         {
@@ -186,26 +184,26 @@ export const FR_2DE_PL_L01_FONCTIONS_LANGAGE: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_francais_pl_l01_fonctions_langage_p01_q1",
-          "type": "mcq",
-          "prompt": "Combien de facteurs met en jeu toute communication ?",
+          "type": "fill_words",
+          "prompt": "Toute communication met en jeu ___ facteurs.",
           "options": [
-            "Deux",
-            "Quatre",
-            "Six",
-            "Dix"
+            "six",
+            "deux",
+            "quatre",
+            "dix"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Émetteur, destinataire, message, code, canal et référent."
         },
         {
           "id": "seconde_a_francais_pl_l01_fonctions_langage_p01_q2",
-          "type": "mcq",
-          "prompt": "Comment appelle-t-on celui qui produit le message ?",
+          "type": "fill_words",
+          "prompt": "Celui qui produit le message s'appelle l'___.",
           "options": [
-            "L'émetteur",
-            "Le destinataire",
-            "Le référent",
-            "Le canal"
+            "émetteur",
+            "auditeur",
+            "alphabet",
+            "outil"
           ],
           "correctAnswerIndex": 0,
           "explanation": "L'émetteur est la source du message."
@@ -225,16 +223,14 @@ export const FR_2DE_PL_L01_FONCTIONS_LANGAGE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l01_fonctions_langage_p01_q4",
-          "type": "mcq",
-          "prompt": "Dans un poème écrit en français, quel est le code ?",
+          "type": "true_false",
+          "prompt": "Dans un poème écrit en français, le code est la langue française.",
           "options": [
-            "Le papier du livre",
-            "La langue française",
-            "Le poète",
-            "Le thème du poème"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le code, c'est le système de signes : ici, le français."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le code est la langue commune à l'émetteur et au destinataire."
         },
         {
           "id": "seconde_a_francais_pl_l01_fonctions_langage_p01_q5",
@@ -346,15 +342,15 @@ export const FR_2DE_PL_L01_FONCTIONS_LANGAGE: CurriculumChapter = {
           "paragraphText": "La fonction conative est liée au destinataire : le message cherche à agir sur lui (ordonner, convaincre, supplier, interroger).",
           "exercise": {
             "id": "seconde_a_francais_pl_l01_fonctions_langage_p02_q3",
-            "type": "mcq",
-            "prompt": "À quel facteur la fonction conative est-elle liée ?",
+            "type": "fill_words",
+            "prompt": "La fonction conative est centrée sur le ___.",
             "options": [
-              "À l'émetteur",
-              "Au référent",
-              "Au destinataire",
-              "Au message"
+              "destinataire",
+              "référent",
+              "message",
+              "code"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Conative : on cherche à agir sur celui qui reçoit le message."
           }
         },
@@ -367,15 +363,15 @@ export const FR_2DE_PL_L01_FONCTIONS_LANGAGE: CurriculumChapter = {
           "paragraphText": "Indices de la fonction conative :\n• tu, vous ;\n• l'impératif ;\n• l'apostrophe (« Peuples ! ») ;\n• les questions posées au destinataire.",
           "exercise": {
             "id": "seconde_a_francais_pl_l01_fonctions_langage_p02_q4",
-            "type": "mcq",
-            "prompt": "Quel indice signale le plus nettement la fonction conative ?",
+            "type": "fill_words",
+            "prompt": "L'indice le plus net de la fonction conative est un verbe à l'___.",
             "options": [
-              "Une interjection comme « hélas »",
-              "Un verbe à l'impératif",
-              "Une date et un lieu précis",
-              "Une rime en fin de vers"
+              "impératif",
+              "infinitif",
+              "imparfait",
+              "indicatif"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "L'impératif s'adresse directement au destinataire pour le faire agir."
           }
         },
@@ -388,16 +384,14 @@ export const FR_2DE_PL_L01_FONCTIONS_LANGAGE: CurriculumChapter = {
           "paragraphText": "« Seigneur, garde ta puissante main sur moi. »\nL'émetteur s'adresse au Seigneur (apostrophe) et lui demande quelque chose (impératif « garde »).",
           "exercise": {
             "id": "seconde_a_francais_pl_l01_fonctions_langage_p02_q5",
-            "type": "mcq",
-            "prompt": "Quelle fonction domine dans « Seigneur, garde ta puissante main sur moi » ?",
+            "type": "true_false",
+            "prompt": "« Seigneur, garde ta puissante main sur moi » relève surtout de la fonction référentielle.",
             "options": [
-              "La fonction conative",
-              "La fonction référentielle",
-              "La fonction métalinguistique",
-              "La fonction phatique"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Apostrophe et impératif : on cherche à agir sur le destinataire."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : c'est la fonction conative. L'émetteur s'adresse au Seigneur et l'implore avec l'impératif « garde »."
           }
         },
         {
@@ -472,42 +466,40 @@ export const FR_2DE_PL_L01_FONCTIONS_LANGAGE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l01_fonctions_langage_p02_q3",
-          "type": "mcq",
-          "prompt": "À quel facteur la fonction conative est-elle liée ?",
+          "type": "fill_words",
+          "prompt": "La fonction conative est centrée sur le ___.",
           "options": [
-            "À l'émetteur",
-            "Au référent",
-            "Au destinataire",
-            "Au message"
+            "destinataire",
+            "référent",
+            "message",
+            "code"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Conative : on cherche à agir sur celui qui reçoit le message."
         },
         {
           "id": "seconde_a_francais_pl_l01_fonctions_langage_p02_q4",
-          "type": "mcq",
-          "prompt": "Quel indice signale le plus nettement la fonction conative ?",
+          "type": "fill_words",
+          "prompt": "L'indice le plus net de la fonction conative est un verbe à l'___.",
           "options": [
-            "Une interjection comme « hélas »",
-            "Un verbe à l'impératif",
-            "Une date et un lieu précis",
-            "Une rime en fin de vers"
+            "impératif",
+            "infinitif",
+            "imparfait",
+            "indicatif"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "L'impératif s'adresse directement au destinataire pour le faire agir."
         },
         {
           "id": "seconde_a_francais_pl_l01_fonctions_langage_p02_q5",
-          "type": "mcq",
-          "prompt": "Quelle fonction domine dans « Seigneur, garde ta puissante main sur moi » ?",
+          "type": "true_false",
+          "prompt": "« Seigneur, garde ta puissante main sur moi » relève surtout de la fonction référentielle.",
           "options": [
-            "La fonction conative",
-            "La fonction référentielle",
-            "La fonction métalinguistique",
-            "La fonction phatique"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Apostrophe et impératif : on cherche à agir sur le destinataire."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c'est la fonction conative. L'émetteur s'adresse au Seigneur et l'implore avec l'impératif « garde »."
         },
         {
           "id": "seconde_a_francais_pl_l01_fonctions_langage_p02_q6",
@@ -564,15 +556,15 @@ export const FR_2DE_PL_L01_FONCTIONS_LANGAGE: CurriculumChapter = {
           "paragraphText": "La fonction phatique est liée au canal : elle sert à établir, maintenir ou vérifier le contact entre l'émetteur et le destinataire.",
           "exercise": {
             "id": "seconde_a_francais_pl_l01_fonctions_langage_p03_q1",
-            "type": "mcq",
-            "prompt": "À quoi sert la fonction phatique ?",
+            "type": "fill_words",
+            "prompt": "La fonction phatique sert à établir ou à vérifier le ___.",
             "options": [
-              "À exprimer des sentiments",
-              "À expliquer le sens d'un mot",
-              "À établir ou vérifier le contact",
-              "À embellir le message"
+              "contact",
+              "sens d'un mot",
+              "rythme",
+              "sentiment"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Phatique = contact."
           }
         },
@@ -648,13 +640,13 @@ export const FR_2DE_PL_L01_FONCTIONS_LANGAGE: CurriculumChapter = {
           "paragraphText": "« Le fleuve Sassandra passe par la ville de Soubré. »\nPhrase neutre, à la 3e personne, qui donne un fait géographique.",
           "exercise": {
             "id": "seconde_a_francais_pl_l01_fonctions_langage_p03_q5",
-            "type": "mcq",
-            "prompt": "Quelle fonction domine dans « Le fleuve Sassandra passe par la ville de Soubré » ?",
+            "type": "fill_words",
+            "prompt": "« Le fleuve Sassandra passe par la ville de Soubré » relève de la fonction ___.",
             "options": [
-              "La fonction référentielle",
-              "La fonction conative",
-              "La fonction expressive",
-              "La fonction phatique"
+              "référentielle",
+              "phatique",
+              "expressive",
+              "conative"
             ],
             "correctAnswerIndex": 0,
             "explanation": "C'est une information objective sur un lieu."
@@ -669,16 +661,14 @@ export const FR_2DE_PL_L01_FONCTIONS_LANGAGE: CurriculumChapter = {
           "paragraphText": "La fonction référentielle domine dans les textes qui informent : manuels scolaires, dictionnaires encyclopédiques, articles d'information, bulletins météo.",
           "exercise": {
             "id": "seconde_a_francais_pl_l01_fonctions_langage_p03_q6",
-            "type": "mcq",
-            "prompt": "Dans quel type de texte la fonction référentielle domine-t-elle ?",
+            "type": "true_false",
+            "prompt": "Dans un bulletin météo, la fonction référentielle domine.",
             "options": [
-              "Une prière",
-              "Un bulletin météo",
-              "Une chanson d'amour",
-              "Un slogan publicitaire"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le bulletin météo informe de façon neutre."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le bulletin informe objectivement sur le référent, le temps qu'il fera."
           }
         },
         {
@@ -706,15 +696,15 @@ export const FR_2DE_PL_L01_FONCTIONS_LANGAGE: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_francais_pl_l01_fonctions_langage_p03_q1",
-          "type": "mcq",
-          "prompt": "À quoi sert la fonction phatique ?",
+          "type": "fill_words",
+          "prompt": "La fonction phatique sert à établir ou à vérifier le ___.",
           "options": [
-            "À exprimer des sentiments",
-            "À expliquer le sens d'un mot",
-            "À établir ou vérifier le contact",
-            "À embellir le message"
+            "contact",
+            "sens d'un mot",
+            "rythme",
+            "sentiment"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Phatique = contact."
         },
         {
@@ -758,29 +748,27 @@ export const FR_2DE_PL_L01_FONCTIONS_LANGAGE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l01_fonctions_langage_p03_q5",
-          "type": "mcq",
-          "prompt": "Quelle fonction domine dans « Le fleuve Sassandra passe par la ville de Soubré » ?",
+          "type": "fill_words",
+          "prompt": "« Le fleuve Sassandra passe par la ville de Soubré » relève de la fonction ___.",
           "options": [
-            "La fonction référentielle",
-            "La fonction conative",
-            "La fonction expressive",
-            "La fonction phatique"
+            "référentielle",
+            "phatique",
+            "expressive",
+            "conative"
           ],
           "correctAnswerIndex": 0,
           "explanation": "C'est une information objective sur un lieu."
         },
         {
           "id": "seconde_a_francais_pl_l01_fonctions_langage_p03_q6",
-          "type": "mcq",
-          "prompt": "Dans quel type de texte la fonction référentielle domine-t-elle ?",
+          "type": "true_false",
+          "prompt": "Dans un bulletin météo, la fonction référentielle domine.",
           "options": [
-            "Une prière",
-            "Un bulletin météo",
-            "Une chanson d'amour",
-            "Un slogan publicitaire"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le bulletin météo informe de façon neutre."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le bulletin informe objectivement sur le référent, le temps qu'il fera."
         },
         {
           "id": "seconde_a_francais_pl_l01_fonctions_langage_p03_q7",
@@ -824,13 +812,13 @@ export const FR_2DE_PL_L01_FONCTIONS_LANGAGE: CurriculumChapter = {
           "paragraphText": "La fonction poétique est liée au message : on soigne sa forme pour le rendre beau, frappant ou facile à retenir.",
           "exercise": {
             "id": "seconde_a_francais_pl_l01_fonctions_langage_p04_q1",
-            "type": "mcq",
-            "prompt": "À quel facteur la fonction poétique est-elle liée ?",
+            "type": "fill_words",
+            "prompt": "La fonction poétique est centrée sur le ___.",
             "options": [
-              "Au message",
-              "Au canal",
-              "Au destinataire",
-              "Au référent"
+              "message",
+              "canal",
+              "destinataire",
+              "référent"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Poétique : le travail porte sur la forme du message."
@@ -929,15 +917,15 @@ export const FR_2DE_PL_L01_FONCTIONS_LANGAGE: CurriculumChapter = {
           "paragraphText": "« Le mot « pachyderme » signifie « animal à la peau épaisse ». »\nLa phrase explique le sens d'un mot.",
           "exercise": {
             "id": "seconde_a_francais_pl_l01_fonctions_langage_p04_q6",
-            "type": "mcq",
-            "prompt": "Quelle fonction domine dans « Le mot « pachyderme » signifie « animal à la peau épaisse » » ?",
+            "type": "fill_words",
+            "prompt": "« Le mot pachyderme signifie animal à la peau épaisse » relève de la fonction ___.",
             "options": [
-              "La fonction phatique",
-              "La fonction conative",
-              "La fonction expressive",
-              "La fonction métalinguistique"
+              "métalinguistique",
+              "phatique",
+              "conative",
+              "expressive"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "On définit un mot : on parle du code."
           }
         },
@@ -950,29 +938,27 @@ export const FR_2DE_PL_L01_FONCTIONS_LANGAGE: CurriculumChapter = {
           "paragraphText": "Indices de la fonction métalinguistique : « c'est-à-dire », « autrement dit », « signifie », « veut dire », un mot placé entre guillemets pour être expliqué.",
           "exercise": {
             "id": "seconde_a_francais_pl_l01_fonctions_langage_p04_q7",
-            "type": "mcq",
-            "prompt": "Quelle expression annonce souvent la fonction métalinguistique ?",
+            "type": "true_false",
+            "prompt": "L'expression « c'est-à-dire » annonce souvent la fonction phatique.",
             "options": [
-              "« Hélas ! »",
-              "« c'est-à-dire »",
-              "« Allô ? »",
-              "« Écoutez ! »"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "« C'est-à-dire » introduit une explication."
+            "explanation": "Faux : « c'est-à-dire » annonce une explication du code ; c'est un indice de la fonction métalinguistique."
           }
         }
       ],
       "exercises": [
         {
           "id": "seconde_a_francais_pl_l01_fonctions_langage_p04_q1",
-          "type": "mcq",
-          "prompt": "À quel facteur la fonction poétique est-elle liée ?",
+          "type": "fill_words",
+          "prompt": "La fonction poétique est centrée sur le ___.",
           "options": [
-            "Au message",
-            "Au canal",
-            "Au destinataire",
-            "Au référent"
+            "message",
+            "canal",
+            "destinataire",
+            "référent"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Poétique : le travail porte sur la forme du message."
@@ -1031,29 +1017,27 @@ export const FR_2DE_PL_L01_FONCTIONS_LANGAGE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l01_fonctions_langage_p04_q6",
-          "type": "mcq",
-          "prompt": "Quelle fonction domine dans « Le mot « pachyderme » signifie « animal à la peau épaisse » » ?",
+          "type": "fill_words",
+          "prompt": "« Le mot pachyderme signifie animal à la peau épaisse » relève de la fonction ___.",
           "options": [
-            "La fonction phatique",
-            "La fonction conative",
-            "La fonction expressive",
-            "La fonction métalinguistique"
+            "métalinguistique",
+            "phatique",
+            "conative",
+            "expressive"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "On définit un mot : on parle du code."
         },
         {
           "id": "seconde_a_francais_pl_l01_fonctions_langage_p04_q7",
-          "type": "mcq",
-          "prompt": "Quelle expression annonce souvent la fonction métalinguistique ?",
+          "type": "true_false",
+          "prompt": "L'expression « c'est-à-dire » annonce souvent la fonction phatique.",
           "options": [
-            "« Hélas ! »",
-            "« c'est-à-dire »",
-            "« Allô ? »",
-            "« Écoutez ! »"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "« C'est-à-dire » introduit une explication."
+          "explanation": "Faux : « c'est-à-dire » annonce une explication du code ; c'est un indice de la fonction métalinguistique."
         }
       ]
     },
@@ -1105,15 +1089,15 @@ export const FR_2DE_PL_L01_FONCTIONS_LANGAGE: CurriculumChapter = {
           "paragraphText": "« Oh ! Que je suis heureux de te revoir ! »\nInterjection, exclamation, « je », sentiment de joie.",
           "exercise": {
             "id": "seconde_a_francais_pl_l01_fonctions_langage_p05_q2",
-            "type": "mcq",
-            "prompt": "Quelle fonction domine dans « Oh ! Que je suis heureux de te revoir ! » ?",
+            "type": "fill_words",
+            "prompt": "« Oh ! Que je suis heureux de te revoir ! » relève surtout de la fonction ___.",
             "options": [
-              "La fonction référentielle",
-              "La fonction métalinguistique",
-              "La fonction phatique",
-              "La fonction expressive"
+              "expressive",
+              "référentielle",
+              "phatique",
+              "métalinguistique"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "L'émetteur exprime sa joie."
           }
         },
@@ -1147,15 +1131,15 @@ export const FR_2DE_PL_L01_FONCTIONS_LANGAGE: CurriculumChapter = {
           "paragraphText": "« La Côte d'Ivoire a obtenu son indépendance le 7 août 1960. »\nUne date, un fait, un ton neutre.",
           "exercise": {
             "id": "seconde_a_francais_pl_l01_fonctions_langage_p05_q4",
-            "type": "mcq",
-            "prompt": "Quelle fonction domine dans « La Côte d'Ivoire a obtenu son indépendance le 7 août 1960 » ?",
+            "type": "fill_words",
+            "prompt": "« La Côte d'Ivoire a obtenu son indépendance le 7 août 1960 » relève de la fonction ___.",
             "options": [
-              "La fonction conative",
-              "La fonction phatique",
-              "La fonction référentielle",
-              "La fonction poétique"
+              "référentielle",
+              "conative",
+              "phatique",
+              "poétique"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "C'est une information historique objective."
           }
         },
@@ -1168,16 +1152,14 @@ export const FR_2DE_PL_L01_FONCTIONS_LANGAGE: CurriculumChapter = {
           "paragraphText": "« Qui vole un œuf vole un bœuf. »\nRépétition de « vole », rime œuf / bœuf, rythme : la forme est travaillée.",
           "exercise": {
             "id": "seconde_a_francais_pl_l01_fonctions_langage_p05_q5",
-            "type": "mcq",
-            "prompt": "Quelle fonction est mise en valeur dans le proverbe « Qui vole un œuf vole un bœuf » ?",
+            "type": "true_false",
+            "prompt": "Le proverbe « Qui vole un œuf vole un bœuf » met en valeur la fonction poétique.",
             "options": [
-              "La fonction phatique",
-              "La fonction métalinguistique",
-              "La fonction expressive",
-              "La fonction poétique"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La rime et la répétition rendent le proverbe facile à retenir."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : les sonorités (œuf / bœuf) et la construction en écho travaillent la forme du message."
           }
         },
         {
@@ -1239,15 +1221,15 @@ export const FR_2DE_PL_L01_FONCTIONS_LANGAGE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l01_fonctions_langage_p05_q2",
-          "type": "mcq",
-          "prompt": "Quelle fonction domine dans « Oh ! Que je suis heureux de te revoir ! » ?",
+          "type": "fill_words",
+          "prompt": "« Oh ! Que je suis heureux de te revoir ! » relève surtout de la fonction ___.",
           "options": [
-            "La fonction référentielle",
-            "La fonction métalinguistique",
-            "La fonction phatique",
-            "La fonction expressive"
+            "expressive",
+            "référentielle",
+            "phatique",
+            "métalinguistique"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "L'émetteur exprime sa joie."
         },
         {
@@ -1265,29 +1247,27 @@ export const FR_2DE_PL_L01_FONCTIONS_LANGAGE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l01_fonctions_langage_p05_q4",
-          "type": "mcq",
-          "prompt": "Quelle fonction domine dans « La Côte d'Ivoire a obtenu son indépendance le 7 août 1960 » ?",
+          "type": "fill_words",
+          "prompt": "« La Côte d'Ivoire a obtenu son indépendance le 7 août 1960 » relève de la fonction ___.",
           "options": [
-            "La fonction conative",
-            "La fonction phatique",
-            "La fonction référentielle",
-            "La fonction poétique"
+            "référentielle",
+            "conative",
+            "phatique",
+            "poétique"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "C'est une information historique objective."
         },
         {
           "id": "seconde_a_francais_pl_l01_fonctions_langage_p05_q5",
-          "type": "mcq",
-          "prompt": "Quelle fonction est mise en valeur dans le proverbe « Qui vole un œuf vole un bœuf » ?",
+          "type": "true_false",
+          "prompt": "Le proverbe « Qui vole un œuf vole un bœuf » met en valeur la fonction poétique.",
           "options": [
-            "La fonction phatique",
-            "La fonction métalinguistique",
-            "La fonction expressive",
-            "La fonction poétique"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La rime et la répétition rendent le proverbe facile à retenir."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : les sonorités (œuf / bœuf) et la construction en écho travaillent la forme du message."
         },
         {
           "id": "seconde_a_francais_pl_l01_fonctions_langage_p05_q6",
@@ -1344,16 +1324,14 @@ export const FR_2DE_PL_L01_FONCTIONS_LANGAGE: CurriculumChapter = {
           "paragraphText": "Un même message peut remplir plusieurs fonctions à la fois.\nOn nomme d'abord la fonction dominante, puis les fonctions secondaires.",
           "exercise": {
             "id": "seconde_a_francais_pl_l01_fonctions_langage_p06_q1",
-            "type": "mcq",
-            "prompt": "Un message peut-il remplir plusieurs fonctions du langage ?",
+            "type": "true_false",
+            "prompt": "Un message ne peut remplir qu'une seule fonction du langage.",
             "options": [
-              "Oui, avec une fonction dominante",
-              "Non, jamais plus d'une seule",
-              "Oui, mais seulement en poésie",
-              "Non, sauf au téléphone"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Les fonctions se combinent souvent."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : un message peut remplir plusieurs fonctions, mais l'une d'elles domine."
           }
         },
         {
@@ -1428,15 +1406,15 @@ export const FR_2DE_PL_L01_FONCTIONS_LANGAGE: CurriculumChapter = {
           "paragraphText": "Un slogan comme « Achetez Lumi, le savon qui fait briller ! » est à la fois :\n• conatif (« achetez ») ;\n• poétique (formule frappante).",
           "exercise": {
             "id": "seconde_a_francais_pl_l01_fonctions_langage_p06_q5",
-            "type": "mcq",
-            "prompt": "Quelle fonction est souvent dominante dans une publicité ?",
+            "type": "fill_words",
+            "prompt": "Dans une publicité, la fonction souvent dominante est la fonction ___.",
             "options": [
-              "La fonction métalinguistique",
-              "La fonction phatique",
-              "La fonction référentielle pure",
-              "La fonction conative"
+              "conative",
+              "métalinguistique",
+              "phatique",
+              "référentielle"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "La publicité veut pousser le destinataire à acheter."
           }
         },
@@ -1470,15 +1448,15 @@ export const FR_2DE_PL_L01_FONCTIONS_LANGAGE: CurriculumChapter = {
           "paragraphText": "Attention : « je » signale l'émetteur (expressive), « tu/vous » et l'impératif signalent le destinataire (conative).\n« Je t'en supplie, viens ! » combine les deux.",
           "exercise": {
             "id": "seconde_a_francais_pl_l01_fonctions_langage_p06_q7",
-            "type": "mcq",
-            "prompt": "Dans « Je t'en supplie, viens ! », quel mot signale la fonction conative ?",
+            "type": "fill_words",
+            "prompt": "Dans « Je t'en supplie, viens ! », la fonction conative est signalée par l'impératif « ___ ».",
             "options": [
-              "« Je »",
-              "« supplie »",
-              "« en »",
-              "« viens »"
+              "viens",
+              "supplie",
+              "je",
+              "en"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "L'impératif « viens » s'adresse au destinataire."
           }
         }
@@ -1486,16 +1464,14 @@ export const FR_2DE_PL_L01_FONCTIONS_LANGAGE: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_francais_pl_l01_fonctions_langage_p06_q1",
-          "type": "mcq",
-          "prompt": "Un message peut-il remplir plusieurs fonctions du langage ?",
+          "type": "true_false",
+          "prompt": "Un message ne peut remplir qu'une seule fonction du langage.",
           "options": [
-            "Oui, avec une fonction dominante",
-            "Non, jamais plus d'une seule",
-            "Oui, mais seulement en poésie",
-            "Non, sauf au téléphone"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Les fonctions se combinent souvent."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : un message peut remplir plusieurs fonctions, mais l'une d'elles domine."
         },
         {
           "id": "seconde_a_francais_pl_l01_fonctions_langage_p06_q2",
@@ -1538,15 +1514,15 @@ export const FR_2DE_PL_L01_FONCTIONS_LANGAGE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l01_fonctions_langage_p06_q5",
-          "type": "mcq",
-          "prompt": "Quelle fonction est souvent dominante dans une publicité ?",
+          "type": "fill_words",
+          "prompt": "Dans une publicité, la fonction souvent dominante est la fonction ___.",
           "options": [
-            "La fonction métalinguistique",
-            "La fonction phatique",
-            "La fonction référentielle pure",
-            "La fonction conative"
+            "conative",
+            "métalinguistique",
+            "phatique",
+            "référentielle"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "La publicité veut pousser le destinataire à acheter."
         },
         {
@@ -1564,15 +1540,15 @@ export const FR_2DE_PL_L01_FONCTIONS_LANGAGE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l01_fonctions_langage_p06_q7",
-          "type": "mcq",
-          "prompt": "Dans « Je t'en supplie, viens ! », quel mot signale la fonction conative ?",
+          "type": "fill_words",
+          "prompt": "Dans « Je t'en supplie, viens ! », la fonction conative est signalée par l'impératif « ___ ».",
           "options": [
-            "« Je »",
-            "« supplie »",
-            "« en »",
-            "« viens »"
+            "viens",
+            "supplie",
+            "je",
+            "en"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "L'impératif « viens » s'adresse au destinataire."
         }
       ]

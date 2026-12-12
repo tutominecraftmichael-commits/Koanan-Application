@@ -47,16 +47,11 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
           "paragraphText": "• Nombre dérivé : $f$ est dérivable en $x_0$ si le taux $\\frac{f(x) - f(x_0)}{x - x_0}$ admet une limite finie en $x_0$.\nCette limite finie est le nombre dérivé de $f$ en $x_0$, noté $f^\\prime(x_0)$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l09_derivation_p01_q1",
-            "type": "mcq",
-            "prompt": "$f$ est dérivable en $x_0$ lorsque le taux $\\frac{f(x) - f(x_0)}{x - x_0}$ admet :",
-            "options": [
-              "Une limite finie en $x_0$",
-              "Une limite égale à $+\\infty$ en $x_0$",
-              "Aucune limite en $x_0$",
-              "Une limite égale à $-\\infty$ en $x_0$"
-            ],
+            "type": "fill_words",
+            "prompt": "$f$ est dérivable en $x_0$ si le taux $\\frac{f(x) - f(x_0)}{x - x_0}$ admet une limite ___ en $x_0$.",
+            "options": ["finie","infinie","nulle"],
             "correctAnswerIndex": 0,
-            "explanation": "La limite doit être finie : c’est alors le nombre dérivé $f^\\prime(x_0)$."
+            "explanation": "Cette limite finie est le nombre dérivé $f^\\prime(x_0)$ ; elle peut être nulle ou non."
           }
         },
         {
@@ -68,16 +63,11 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
           "paragraphText": "• Exemple de la leçon : pour $f(x) = x^2 - 2$, le taux en $3$ se simplifie en $x + 3$.\nSa limite en $3$ vaut $6$, donc $f$ est dérivable en $3$ et $f^\\prime(3) = 6$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l09_derivation_p01_q2",
-            "type": "mcq",
-            "prompt": "Pour $f(x) = x^2 - 2$, que vaut $f^\\prime(3)$ ?",
-            "options": [
-              "$3$",
-              "$7$",
-              "$6$",
-              "$9$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le taux vaut $\\frac{x^2 - 9}{x - 3} = x + 3$, dont la limite en $3$ est $6$."
+            "type": "true_false",
+            "prompt": "Pour $f(x) = x^2 - 2$, on a $f^\\prime(3) = 6$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $f^\\prime(x) = 2x$, donc $f^\\prime(3) = 6$."
           }
         },
         {
@@ -110,16 +100,11 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
           "paragraphText": "• Méthode : former le taux, le simplifier, puis passer à la limite.\nDans les exercices, pour $f(x) = x^2 + 2x - 3$ en $x_0 = -1$, le taux se simplifie en $x + 1$, de limite $0$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l09_derivation_p01_q4",
-            "type": "mcq",
-            "prompt": "Pour $f(x) = x^2 + 2x - 3$, que vaut $f^\\prime(-1)$ d’après la définition ?",
-            "options": [
-              "$0$",
-              "$-1$",
-              "$2$",
-              "$-4$"
-            ],
+            "type": "fill_words",
+            "prompt": "Pour $f(x) = x^2 + 2x - 3$, on a $f^\\prime(-1) =$ ___.",
+            "options": ["$0$","$-4$","$2$"],
             "correctAnswerIndex": 0,
-            "explanation": "Le taux vaut $\\frac{(x + 1)^2}{x + 1} = x + 1$, dont la limite en $-1$ est $0$."
+            "explanation": "$f^\\prime(x) = 2x + 2$, donc $f^\\prime(-1) = -2 + 2 = 0$."
           }
         },
         {
@@ -200,29 +185,19 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p01_q1",
-          "type": "mcq",
-          "prompt": "$f$ est dérivable en $x_0$ lorsque le taux $\\frac{f(x) - f(x_0)}{x - x_0}$ admet :",
-          "options": [
-            "Une limite finie en $x_0$",
-            "Une limite égale à $+\\infty$ en $x_0$",
-            "Aucune limite en $x_0$",
-            "Une limite égale à $-\\infty$ en $x_0$"
-          ],
+          "type": "fill_words",
+          "prompt": "$f$ est dérivable en $x_0$ si le taux $\\frac{f(x) - f(x_0)}{x - x_0}$ admet une limite ___ en $x_0$.",
+          "options": ["finie","infinie","nulle"],
           "correctAnswerIndex": 0,
-          "explanation": "La limite doit être finie : c’est alors le nombre dérivé $f^\\prime(x_0)$."
+          "explanation": "Cette limite finie est le nombre dérivé $f^\\prime(x_0)$ ; elle peut être nulle ou non."
         },
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p01_q2",
-          "type": "mcq",
-          "prompt": "Pour $f(x) = x^2 - 2$, que vaut $f^\\prime(3)$ ?",
-          "options": [
-            "$3$",
-            "$7$",
-            "$6$",
-            "$9$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le taux vaut $\\frac{x^2 - 9}{x - 3} = x + 3$, dont la limite en $3$ est $6$."
+          "type": "true_false",
+          "prompt": "Pour $f(x) = x^2 - 2$, on a $f^\\prime(3) = 6$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $f^\\prime(x) = 2x$, donc $f^\\prime(3) = 6$."
         },
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p01_q3",
@@ -239,16 +214,11 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p01_q4",
-          "type": "mcq",
-          "prompt": "Pour $f(x) = x^2 + 2x - 3$, que vaut $f^\\prime(-1)$ d’après la définition ?",
-          "options": [
-            "$0$",
-            "$-1$",
-            "$2$",
-            "$-4$"
-          ],
+          "type": "fill_words",
+          "prompt": "Pour $f(x) = x^2 + 2x - 3$, on a $f^\\prime(-1) =$ ___.",
+          "options": ["$0$","$-4$","$2$"],
           "correctAnswerIndex": 0,
-          "explanation": "Le taux vaut $\\frac{(x + 1)^2}{x + 1} = x + 1$, dont la limite en $-1$ est $0$."
+          "explanation": "$f^\\prime(x) = 2x + 2$, donc $f^\\prime(-1) = -2 + 2 = 0$."
         },
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p01_q5",
@@ -335,16 +305,11 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
           "paragraphText": "• Interprétation graphique : si $f$ est dérivable en $x_0$, sa courbe admet en son point d’abscisse $x_0$ une tangente.\nLe coefficient directeur de cette tangente est $f^\\prime(x_0)$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l09_derivation_p02_q1",
-            "type": "mcq",
-            "prompt": "Si $f$ est dérivable en $x_0$, le coefficient directeur de la tangente en $x_0$ est :",
-            "options": [
-              "$f(x_0)$",
-              "$f^\\prime(0)$",
-              "$x_0$",
-              "$f^\\prime(x_0)$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le nombre dérivé est le coefficient directeur de la tangente au point considéré."
+            "type": "fill_words",
+            "prompt": "Si $f$ est dérivable en $x_0$, le coefficient directeur de la tangente en $x_0$ est ___.",
+            "options": ["$f^\\prime(x_0)$","$f(x_0)$","$x_0$"],
+            "correctAnswerIndex": 0,
+            "explanation": "C'est l'interprétation graphique du nombre dérivé."
           }
         },
         {
@@ -377,16 +342,11 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
           "paragraphText": "• Exemple : $f(2) = -4$ et $f^\\prime(2) = -3$.\nLa tangente a pour équation $y = -3(x - 2) - 4$, soit $y = -3x + 2$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l09_derivation_p02_q3",
-            "type": "mcq",
-            "prompt": "Avec $f(2) = -4$ et $f^\\prime(2) = -3$, la tangente en $2$ a pour équation :",
-            "options": [
-              "$y = -3x - 4$",
-              "$y = 3x + 2$",
-              "$y = -3x + 10$",
-              "$y = -3x + 2$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "On calcule $-3(x - 2) - 4 = -3x + 6 - 4 = -3x + 2$."
+            "type": "fill_words",
+            "prompt": "Avec $f(2) = -4$ et $f^\\prime(2) = -3$, la tangente en $2$ a pour équation ___.",
+            "options": ["$y = -3x + 2$","$y = -3x - 4$","$y = -3x + 10$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$y = -3(x - 2) - 4 = -3x + 6 - 4 = -3x + 2$."
           }
         },
         {
@@ -398,16 +358,11 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
           "paragraphText": "• Méthode : relever $f(x_0)$ et $f^\\prime(x_0)$, les placer dans la formule, puis simplifier.\nOublier l’un des deux nombres rend l’équation impossible à déterminer.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l09_derivation_p02_q4",
-            "type": "mcq",
-            "prompt": "Pour écrire la tangente en $x_0$, quelles données faut-il ?",
-            "options": [
-              "$f(x_0)$ et $f^\\prime(x_0)$",
-              "Seulement $f(x_0)$",
-              "Seulement $x_0$",
-              "Seulement $f^\\prime(x_0)$"
-            ],
-            "correctAnswerIndex": 0,
-            "explanation": "La formule utilise l’image $f(x_0)$ et le nombre dérivé $f^\\prime(x_0)$."
+            "type": "true_false",
+            "prompt": "Pour écrire l'équation de la tangente en $x_0$, il suffit de connaître $f(x_0)$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : il faut aussi la pente $f^\\prime(x_0)$, car $y = f^\\prime(x_0)(x - x_0) + f(x_0)$."
           }
         },
         {
@@ -488,16 +443,11 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p02_q1",
-          "type": "mcq",
-          "prompt": "Si $f$ est dérivable en $x_0$, le coefficient directeur de la tangente en $x_0$ est :",
-          "options": [
-            "$f(x_0)$",
-            "$f^\\prime(0)$",
-            "$x_0$",
-            "$f^\\prime(x_0)$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le nombre dérivé est le coefficient directeur de la tangente au point considéré."
+          "type": "fill_words",
+          "prompt": "Si $f$ est dérivable en $x_0$, le coefficient directeur de la tangente en $x_0$ est ___.",
+          "options": ["$f^\\prime(x_0)$","$f(x_0)$","$x_0$"],
+          "correctAnswerIndex": 0,
+          "explanation": "C'est l'interprétation graphique du nombre dérivé."
         },
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p02_q2",
@@ -514,29 +464,19 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p02_q3",
-          "type": "mcq",
-          "prompt": "Avec $f(2) = -4$ et $f^\\prime(2) = -3$, la tangente en $2$ a pour équation :",
-          "options": [
-            "$y = -3x - 4$",
-            "$y = 3x + 2$",
-            "$y = -3x + 10$",
-            "$y = -3x + 2$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "On calcule $-3(x - 2) - 4 = -3x + 6 - 4 = -3x + 2$."
+          "type": "fill_words",
+          "prompt": "Avec $f(2) = -4$ et $f^\\prime(2) = -3$, la tangente en $2$ a pour équation ___.",
+          "options": ["$y = -3x + 2$","$y = -3x - 4$","$y = -3x + 10$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$y = -3(x - 2) - 4 = -3x + 6 - 4 = -3x + 2$."
         },
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p02_q4",
-          "type": "mcq",
-          "prompt": "Pour écrire la tangente en $x_0$, quelles données faut-il ?",
-          "options": [
-            "$f(x_0)$ et $f^\\prime(x_0)$",
-            "Seulement $f(x_0)$",
-            "Seulement $x_0$",
-            "Seulement $f^\\prime(x_0)$"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "La formule utilise l’image $f(x_0)$ et le nombre dérivé $f^\\prime(x_0)$."
+          "type": "true_false",
+          "prompt": "Pour écrire l'équation de la tangente en $x_0$, il suffit de connaître $f(x_0)$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : il faut aussi la pente $f^\\prime(x_0)$, car $y = f^\\prime(x_0)(x - x_0) + f(x_0)$."
         },
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p02_q5",
@@ -618,16 +558,11 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
           "paragraphText": "• Propriété : si une fonction $f$ est dérivable en $x_0$, alors $f$ est continue en $x_0$.\nLa dérivabilité est donc une condition plus forte que la continuité.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l09_derivation_p03_q1",
-            "type": "mcq",
-            "prompt": "Si $f$ est dérivable en $x_0$, alors nécessairement :",
-            "options": [
-              "$f$ est croissante en $x_0$",
-              "$f$ est paire",
-              "$f^\\prime(x_0) = 0$",
-              "$f$ est continue en $x_0$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "C’est la propriété de la leçon : la dérivabilité en un point entraîne la continuité en ce point."
+            "type": "fill_words",
+            "prompt": "Si $f$ est dérivable en $x_0$, alors $f$ est nécessairement ___ en $x_0$.",
+            "options": ["continue","croissante","nulle"],
+            "correctAnswerIndex": 0,
+            "explanation": "La dérivabilité entraîne la continuité (la réciproque est fausse)."
           }
         },
         {
@@ -660,16 +595,11 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
           "paragraphText": "• Exemple de la leçon : $g(x) = \\sqrt{x}$ est continue en $0$.\nPourtant, son taux d’accroissement en $0$ tend vers $+\\infty$ : elle n’est pas dérivable en $0$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l09_derivation_p03_q3",
-            "type": "mcq",
-            "prompt": "La fonction $g(x) = \\sqrt{x}$ en $0$ est :",
-            "options": [
-              "Continue et dérivable",
-              "Ni continue ni dérivable",
-              "Dérivable mais non continue",
-              "Continue mais non dérivable"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Elle est continue en $0$, mais le taux y a une limite infinie : elle n’y est pas dérivable."
+            "type": "true_false",
+            "prompt": "La fonction $x \\mapsto \\sqrt{x}$ est continue en $0$ mais n'y est pas dérivable.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : elle est continue en $0$, mais son taux d'accroissement en $0$ tend vers $+\\infty$."
           }
         },
         {
@@ -681,16 +611,11 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
           "paragraphText": "• Conséquence : si $f$ n’est pas continue en $x_0$, alors $f$ n’est pas dérivable en $x_0$.\nC’est la contraposée de « dérivable implique continue ».",
           "exercise": {
             "id": "premiere_c_maths_numerique_l09_derivation_p03_q4",
-            "type": "mcq",
-            "prompt": "Si $f$ n’est pas continue en $x_0$, que peut-on affirmer ?",
-            "options": [
-              "$f$ n’est pas dérivable en $x_0$",
-              "$f$ est dérivable en $x_0$",
-              "$f^\\prime(x_0) = 0$",
-              "On ne peut rien dire"
-            ],
+            "type": "fill_words",
+            "prompt": "Si $f$ n'est pas continue en $x_0$, alors $f$ ___ dérivable en $x_0$.",
+            "options": ["n'est pas","est","est toujours"],
             "correctAnswerIndex": 0,
-            "explanation": "Par contraposée, pas de continuité implique pas de dérivabilité."
+            "explanation": "Une fonction dérivable est continue ; donc pas continue entraîne pas dérivable."
           }
         },
         {
@@ -771,16 +696,11 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p03_q1",
-          "type": "mcq",
-          "prompt": "Si $f$ est dérivable en $x_0$, alors nécessairement :",
-          "options": [
-            "$f$ est croissante en $x_0$",
-            "$f$ est paire",
-            "$f^\\prime(x_0) = 0$",
-            "$f$ est continue en $x_0$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "C’est la propriété de la leçon : la dérivabilité en un point entraîne la continuité en ce point."
+          "type": "fill_words",
+          "prompt": "Si $f$ est dérivable en $x_0$, alors $f$ est nécessairement ___ en $x_0$.",
+          "options": ["continue","croissante","nulle"],
+          "correctAnswerIndex": 0,
+          "explanation": "La dérivabilité entraîne la continuité (la réciproque est fausse)."
         },
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p03_q2",
@@ -797,29 +717,19 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p03_q3",
-          "type": "mcq",
-          "prompt": "La fonction $g(x) = \\sqrt{x}$ en $0$ est :",
-          "options": [
-            "Continue et dérivable",
-            "Ni continue ni dérivable",
-            "Dérivable mais non continue",
-            "Continue mais non dérivable"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Elle est continue en $0$, mais le taux y a une limite infinie : elle n’y est pas dérivable."
+          "type": "true_false",
+          "prompt": "La fonction $x \\mapsto \\sqrt{x}$ est continue en $0$ mais n'y est pas dérivable.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : elle est continue en $0$, mais son taux d'accroissement en $0$ tend vers $+\\infty$."
         },
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p03_q4",
-          "type": "mcq",
-          "prompt": "Si $f$ n’est pas continue en $x_0$, que peut-on affirmer ?",
-          "options": [
-            "$f$ n’est pas dérivable en $x_0$",
-            "$f$ est dérivable en $x_0$",
-            "$f^\\prime(x_0) = 0$",
-            "On ne peut rien dire"
-          ],
+          "type": "fill_words",
+          "prompt": "Si $f$ n'est pas continue en $x_0$, alors $f$ ___ dérivable en $x_0$.",
+          "options": ["n'est pas","est","est toujours"],
           "correctAnswerIndex": 0,
-          "explanation": "Par contraposée, pas de continuité implique pas de dérivabilité."
+          "explanation": "Une fonction dérivable est continue ; donc pas continue entraîne pas dérivable."
         },
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p03_q5",
@@ -958,16 +868,11 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
           "paragraphText": "• Tableau de la leçon : $x \\mapsto k$ a pour dérivée $x \\mapsto 0$ ; $x \\mapsto x$ a pour dérivée $x \\mapsto 1$ ; $x \\mapsto ax + b$ a pour dérivée $x \\mapsto a$.\nPour $n \\geq 1$, $x \\mapsto x^n$ a pour dérivée $x \\mapsto nx^{n-1}$ sur $\\mathbb{R}$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l09_derivation_p04_q3",
-            "type": "mcq",
-            "prompt": "La dérivée de $x \\mapsto x^4$ est :",
-            "options": [
-              "$x \\mapsto 4x^3$",
-              "$x \\mapsto x^3$",
-              "$x \\mapsto 4x^4$",
-              "$x \\mapsto 3x^4$"
-            ],
+            "type": "fill_words",
+            "prompt": "La dérivée de $x \\mapsto x^4$ est $x \\mapsto$ ___.",
+            "options": ["$4x^3$","$x^3$","$4x^4$"],
             "correctAnswerIndex": 0,
-            "explanation": "On applique $x^n$ donne $nx^{n-1}$ avec $n = 4$."
+            "explanation": "$(x^n)^\\prime = nx^{n-1}$ : ici $4x^3$."
           }
         },
         {
@@ -1000,16 +905,11 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
           "paragraphText": "• Tableau de la leçon : $\\sin$ a pour dérivée $\\cos$ et $\\cos$ a pour dérivée $-\\sin$, sur $\\mathbb{R}$.\nLa dérivée de $\\tan$ est $x \\mapsto 1 + \\tan^2 x$, aussi égale à $x \\mapsto \\frac{1}{\\cos^2 x}$, hors des valeurs $\\frac{\\pi}{2} + k\\pi$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l09_derivation_p04_q5",
-            "type": "mcq",
-            "prompt": "La dérivée de $x \\mapsto \\cos x$ est :",
-            "options": [
-              "$x \\mapsto \\sin x$",
-              "$x \\mapsto \\cos x$",
-              "$x \\mapsto -\\sin x$",
-              "$x \\mapsto -\\cos x$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "La dérivée de $\\cos$ est $-\\sin$."
+            "type": "true_false",
+            "prompt": "La dérivée de $x \\mapsto \\cos x$ est $x \\mapsto \\sin x$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : $(\\cos x)^\\prime = -\\sin x$ ; c'est la dérivée de $\\sin x$ qui vaut $\\cos x$."
           }
         },
         {
@@ -1021,16 +921,11 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
           "paragraphText": "• Piège : une formule de dérivée ne vaut que sur l’ensemble de dérivabilité indiqué.\nPar exemple, la dérivée de la racine carrée n’est donnée que sur $]0 ; +\\infty[$, et celle de l’inverse que sur $\\mathbb{R}^*$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l09_derivation_p04_q6",
-            "type": "mcq",
-            "prompt": "Sur quel ensemble la fonction $x \\mapsto \\sqrt{x}$ est-elle dérivable ?",
-            "options": [
-              "Sur $\\mathbb{R}$",
-              "Sur $\\mathbb{R}^*$",
-              "Sur $[0 ; +\\infty[$",
-              "Sur $]0 ; +\\infty[$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le tableau donne l’ensemble de dérivabilité $]0 ; +\\infty[$ pour la racine carrée."
+            "type": "fill_words",
+            "prompt": "La fonction $x \\mapsto \\sqrt{x}$ est dérivable sur ___.",
+            "options": ["$]0 ; +\\infty[$","$[0 ; +\\infty[$","$\\mathbb{R}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Elle est définie en $0$ mais n'y est pas dérivable : on exclut $0$."
           }
         },
         {
@@ -1095,16 +990,11 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p04_q3",
-          "type": "mcq",
-          "prompt": "La dérivée de $x \\mapsto x^4$ est :",
-          "options": [
-            "$x \\mapsto 4x^3$",
-            "$x \\mapsto x^3$",
-            "$x \\mapsto 4x^4$",
-            "$x \\mapsto 3x^4$"
-          ],
+          "type": "fill_words",
+          "prompt": "La dérivée de $x \\mapsto x^4$ est $x \\mapsto$ ___.",
+          "options": ["$4x^3$","$x^3$","$4x^4$"],
           "correctAnswerIndex": 0,
-          "explanation": "On applique $x^n$ donne $nx^{n-1}$ avec $n = 4$."
+          "explanation": "$(x^n)^\\prime = nx^{n-1}$ : ici $4x^3$."
         },
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p04_q4",
@@ -1121,29 +1011,19 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p04_q5",
-          "type": "mcq",
-          "prompt": "La dérivée de $x \\mapsto \\cos x$ est :",
-          "options": [
-            "$x \\mapsto \\sin x$",
-            "$x \\mapsto \\cos x$",
-            "$x \\mapsto -\\sin x$",
-            "$x \\mapsto -\\cos x$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "La dérivée de $\\cos$ est $-\\sin$."
+          "type": "true_false",
+          "prompt": "La dérivée de $x \\mapsto \\cos x$ est $x \\mapsto \\sin x$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : $(\\cos x)^\\prime = -\\sin x$ ; c'est la dérivée de $\\sin x$ qui vaut $\\cos x$."
         },
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p04_q6",
-          "type": "mcq",
-          "prompt": "Sur quel ensemble la fonction $x \\mapsto \\sqrt{x}$ est-elle dérivable ?",
-          "options": [
-            "Sur $\\mathbb{R}$",
-            "Sur $\\mathbb{R}^*$",
-            "Sur $[0 ; +\\infty[$",
-            "Sur $]0 ; +\\infty[$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le tableau donne l’ensemble de dérivabilité $]0 ; +\\infty[$ pour la racine carrée."
+          "type": "fill_words",
+          "prompt": "La fonction $x \\mapsto \\sqrt{x}$ est dérivable sur ___.",
+          "options": ["$]0 ; +\\infty[$","$[0 ; +\\infty[$","$\\mathbb{R}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Elle est définie en $0$ mais n'y est pas dérivable : on exclut $0$."
         },
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p04_relier",
@@ -1233,16 +1113,11 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
           "paragraphText": "• Propriétés : $\\left(\\frac{1}{u}\\right)^\\prime = -\\frac{u^\\prime}{u^2}$ si $u$ ne s’annule pas sur $K$.\n$\\left(\\frac{u}{v}\\right)^\\prime = \\frac{u^\\prime v - uv^\\prime}{v^2}$ si $v$ ne s’annule pas sur $K$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l09_derivation_p05_q2",
-            "type": "mcq",
-            "prompt": "La dérivée du quotient $\\frac{u}{v}$ est :",
-            "options": [
-              "$\\frac{u^\\prime}{v^\\prime}$",
-              "$\\frac{uv^\\prime - u^\\prime v}{v^2}$",
-              "$\\frac{u^\\prime v - uv^\\prime}{v^2}$",
-              "$\\frac{u^\\prime v + uv^\\prime}{v^2}$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le numérateur est $u^\\prime v - uv^\\prime$, dans cet ordre, sur $v^2$."
+            "type": "true_false",
+            "prompt": "La dérivée du quotient $\\frac{u}{v}$ est $\\frac{u^\\prime v - uv^\\prime}{v^2}$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : attention à l'ordre, $u^\\prime v$ vient en premier."
           }
         },
         {
@@ -1254,16 +1129,11 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
           "paragraphText": "• Propriétés : $\\cos(ax + b)$ a pour dérivée $-a\\sin(ax + b)$ et $\\sin(ax + b)$ a pour dérivée $a\\cos(ax + b)$.\n$\\sqrt{ax + b}$ a pour dérivée $\\frac{a}{2\\sqrt{ax + b}}$ là où elle est définie.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l09_derivation_p05_q3",
-            "type": "mcq",
-            "prompt": "La dérivée de $x \\mapsto \\sin(ax + b)$ est :",
-            "options": [
-              "$x \\mapsto \\cos(ax + b)$",
-              "$x \\mapsto -a\\cos(ax + b)$",
-              "$x \\mapsto a\\sin(ax + b)$",
-              "$x \\mapsto a\\cos(ax + b)$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le facteur $a$, dérivée de $ax + b$, multiplie $\\cos(ax + b)$."
+            "type": "fill_words",
+            "prompt": "La dérivée de $x \\mapsto \\sin(ax + b)$ est $x \\mapsto$ ___.",
+            "options": ["$a\\cos(ax + b)$","$\\cos(ax + b)$","$-a\\cos(ax + b)$"],
+            "correctAnswerIndex": 0,
+            "explanation": "On dérive le sinus en cosinus, puis on multiplie par la dérivée de $ax + b$, soit $a$."
           }
         },
         {
@@ -1317,16 +1187,11 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
           "paragraphText": "• Exemple : pour $h(x) = \\sqrt{3x + 6}$, dérivable sur $]-2 ; +\\infty[$, on a $h^\\prime(x) = \\frac{3}{2\\sqrt{3x + 6}}$.\nPiège : oublier le facteur $3$, dérivée de $3x + 6$, donne un résultat faux.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l09_derivation_p05_q6",
-            "type": "mcq",
-            "prompt": "Pour $h(x) = \\sqrt{3x + 6}$, $h^\\prime(x)$ vaut :",
-            "options": [
-              "$\\frac{1}{2\\sqrt{3x + 6}}$",
-              "$\\frac{3}{\\sqrt{3x + 6}}$",
-              "$\\frac{3}{2\\sqrt{3x + 6}}$",
-              "$\\frac{1}{\\sqrt{3x + 6}}$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "La formule $\\frac{a}{2\\sqrt{ax + b}}$ donne ici $a = 3$ au numérateur."
+            "type": "fill_words",
+            "prompt": "Pour $h(x) = \\sqrt{3x + 6}$, on a $h^\\prime(x) =$ ___.",
+            "options": ["$\\frac{3}{2\\sqrt{3x + 6}}$","$\\frac{1}{2\\sqrt{3x + 6}}$","$\\frac{3}{\\sqrt{3x + 6}}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$(\\sqrt{u})^\\prime = \\frac{u^\\prime}{2\\sqrt{u}}$ avec $u^\\prime = 3$."
           }
         },
         {
@@ -1378,29 +1243,19 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p05_q2",
-          "type": "mcq",
-          "prompt": "La dérivée du quotient $\\frac{u}{v}$ est :",
-          "options": [
-            "$\\frac{u^\\prime}{v^\\prime}$",
-            "$\\frac{uv^\\prime - u^\\prime v}{v^2}$",
-            "$\\frac{u^\\prime v - uv^\\prime}{v^2}$",
-            "$\\frac{u^\\prime v + uv^\\prime}{v^2}$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le numérateur est $u^\\prime v - uv^\\prime$, dans cet ordre, sur $v^2$."
+          "type": "true_false",
+          "prompt": "La dérivée du quotient $\\frac{u}{v}$ est $\\frac{u^\\prime v - uv^\\prime}{v^2}$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : attention à l'ordre, $u^\\prime v$ vient en premier."
         },
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p05_q3",
-          "type": "mcq",
-          "prompt": "La dérivée de $x \\mapsto \\sin(ax + b)$ est :",
-          "options": [
-            "$x \\mapsto \\cos(ax + b)$",
-            "$x \\mapsto -a\\cos(ax + b)$",
-            "$x \\mapsto a\\sin(ax + b)$",
-            "$x \\mapsto a\\cos(ax + b)$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le facteur $a$, dérivée de $ax + b$, multiplie $\\cos(ax + b)$."
+          "type": "fill_words",
+          "prompt": "La dérivée de $x \\mapsto \\sin(ax + b)$ est $x \\mapsto$ ___.",
+          "options": ["$a\\cos(ax + b)$","$\\cos(ax + b)$","$-a\\cos(ax + b)$"],
+          "correctAnswerIndex": 0,
+          "explanation": "On dérive le sinus en cosinus, puis on multiplie par la dérivée de $ax + b$, soit $a$."
         },
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p05_q4",
@@ -1430,16 +1285,11 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p05_q6",
-          "type": "mcq",
-          "prompt": "Pour $h(x) = \\sqrt{3x + 6}$, $h^\\prime(x)$ vaut :",
-          "options": [
-            "$\\frac{1}{2\\sqrt{3x + 6}}$",
-            "$\\frac{3}{\\sqrt{3x + 6}}$",
-            "$\\frac{3}{2\\sqrt{3x + 6}}$",
-            "$\\frac{1}{\\sqrt{3x + 6}}$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "La formule $\\frac{a}{2\\sqrt{ax + b}}$ donne ici $a = 3$ au numérateur."
+          "type": "fill_words",
+          "prompt": "Pour $h(x) = \\sqrt{3x + 6}$, on a $h^\\prime(x) =$ ___.",
+          "options": ["$\\frac{3}{2\\sqrt{3x + 6}}$","$\\frac{1}{2\\sqrt{3x + 6}}$","$\\frac{3}{\\sqrt{3x + 6}}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$(\\sqrt{u})^\\prime = \\frac{u^\\prime}{2\\sqrt{u}}$ avec $u^\\prime = 3$."
         },
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p05_relier",
@@ -1500,16 +1350,11 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
           "paragraphText": "• Propriété 1 : $f$ est croissante sur $K$ si et seulement si $f^\\prime$ est positive sur $K$ ; décroissante si et seulement si $f^\\prime$ est négative ; constante si et seulement si $f^\\prime$ est nulle.\nC’est le pont entre dérivée et variations.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l09_derivation_p06_q1",
-            "type": "mcq",
-            "prompt": "Si $f^\\prime$ est négative sur $K$, alors $f$ est :",
-            "options": [
-              "Croissante sur $K$",
-              "Constante sur $K$",
-              "Décroissante sur $K$",
-              "Positive sur $K$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Une dérivée négative correspond à une fonction décroissante."
+            "type": "fill_words",
+            "prompt": "Si $f^\\prime$ est négative sur $K$, alors $f$ est ___ sur $K$.",
+            "options": ["décroissante","croissante","constante"],
+            "correctAnswerIndex": 0,
+            "explanation": "Le signe de la dérivée donne le sens de variation : négatif, la fonction descend."
           }
         },
         {
@@ -1542,16 +1387,11 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
           "paragraphText": "• Exemple : $f(x) = x^3 - 3x$ est dérivable sur $\\mathbb{R}$ et $f^\\prime(x) = 3x^2 - 3$.\nCette dérivée se factorise en $3(x + 1)(x - 1)$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l09_derivation_p06_q3",
-            "type": "mcq",
-            "prompt": "Pour $f(x) = x^3 - 3x$, $f^\\prime(x)$ vaut :",
-            "options": [
-              "$x^2 - 3$",
-              "$3x^2 - 3$",
-              "$3x^2 + 3$",
-              "$x^3 - 3$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "On dérive terme à terme : $3x^2$ pour $x^3$ et $-3$ pour $-3x$."
+            "type": "fill_words",
+            "prompt": "Pour $f(x) = x^3 - 3x$, on a $f^\\prime(x) =$ ___.",
+            "options": ["$3x^2 - 3$","$x^2 - 3$","$3x^2 + 3$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$(x^3)^\\prime = 3x^2$ et $(3x)^\\prime = 3$."
           }
         },
         {
@@ -1584,16 +1424,11 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
           "paragraphText": "• Conclusion : $f(x) = x^3 - 3x$ est strictement décroissante sur $]-1 ; 1[$.\nElle est strictement croissante sur $]-\\infty ; -1[$ et sur $]1 ; +\\infty[$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l09_derivation_p06_q5",
-            "type": "mcq",
-            "prompt": "Pour $f(x) = x^3 - 3x$, $f$ est strictement croissante sur :",
-            "options": [
-              "$]-1 ; 1[$ seulement",
-              "$]-\\infty ; -1[$ et $]1 ; +\\infty[$",
-              "Aucun intervalle",
-              "$\\mathbb{R}$ entier"
-            ],
+            "type": "true_false",
+            "prompt": "La fonction $f(x) = x^3 - 3x$ est strictement croissante sur $]-1 ; 1[$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "Là où $f^\\prime$ est strictement positive, c’est-à-dire à l’extérieur de $[-1 ; 1]$, $f$ croît strictement."
+            "explanation": "Faux : $f^\\prime(x) = 3x^2 - 3 < 0$ sur $]-1 ; 1[$, donc $f$ y est strictement décroissante."
           }
         },
         {
@@ -1653,16 +1488,11 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p06_q1",
-          "type": "mcq",
-          "prompt": "Si $f^\\prime$ est négative sur $K$, alors $f$ est :",
-          "options": [
-            "Croissante sur $K$",
-            "Constante sur $K$",
-            "Décroissante sur $K$",
-            "Positive sur $K$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Une dérivée négative correspond à une fonction décroissante."
+          "type": "fill_words",
+          "prompt": "Si $f^\\prime$ est négative sur $K$, alors $f$ est ___ sur $K$.",
+          "options": ["décroissante","croissante","constante"],
+          "correctAnswerIndex": 0,
+          "explanation": "Le signe de la dérivée donne le sens de variation : négatif, la fonction descend."
         },
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p06_q2",
@@ -1679,16 +1509,11 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p06_q3",
-          "type": "mcq",
-          "prompt": "Pour $f(x) = x^3 - 3x$, $f^\\prime(x)$ vaut :",
-          "options": [
-            "$x^2 - 3$",
-            "$3x^2 - 3$",
-            "$3x^2 + 3$",
-            "$x^3 - 3$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "On dérive terme à terme : $3x^2$ pour $x^3$ et $-3$ pour $-3x$."
+          "type": "fill_words",
+          "prompt": "Pour $f(x) = x^3 - 3x$, on a $f^\\prime(x) =$ ___.",
+          "options": ["$3x^2 - 3$","$x^2 - 3$","$3x^2 + 3$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$(x^3)^\\prime = 3x^2$ et $(3x)^\\prime = 3$."
         },
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p06_q4",
@@ -1705,16 +1530,11 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p06_q5",
-          "type": "mcq",
-          "prompt": "Pour $f(x) = x^3 - 3x$, $f$ est strictement croissante sur :",
-          "options": [
-            "$]-1 ; 1[$ seulement",
-            "$]-\\infty ; -1[$ et $]1 ; +\\infty[$",
-            "Aucun intervalle",
-            "$\\mathbb{R}$ entier"
-          ],
+          "type": "true_false",
+          "prompt": "La fonction $f(x) = x^3 - 3x$ est strictement croissante sur $]-1 ; 1[$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "Là où $f^\\prime$ est strictement positive, c’est-à-dire à l’extérieur de $[-1 ; 1]$, $f$ croît strictement."
+          "explanation": "Faux : $f^\\prime(x) = 3x^2 - 3 < 0$ sur $]-1 ; 1[$, donc $f$ y est strictement décroissante."
         },
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p06_q6",
@@ -1811,16 +1631,11 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
           "paragraphText": "• Tableaux de la leçon : si $f^\\prime$ passe du signe plus au signe moins en $x_0$, $f(x_0)$ est un maximum relatif.\nSi $f^\\prime$ passe du signe moins au signe plus en $x_0$, $f(x_0)$ est un minimum relatif.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l09_derivation_p07_q2",
-            "type": "mcq",
-            "prompt": "Si $f^\\prime$ passe du signe moins au signe plus en $x_0$, alors $f(x_0)$ est :",
-            "options": [
-              "Un maximum relatif",
-              "Un minimum relatif",
-              "Ni l’un ni l’autre",
-              "Une asymptote"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "La fonction descend puis monte : le point bas est un minimum relatif."
+            "type": "fill_words",
+            "prompt": "Si $f^\\prime$ passe du signe moins au signe plus en $x_0$, alors $f(x_0)$ est un ___ relatif.",
+            "options": ["minimum","maximum","zéro"],
+            "correctAnswerIndex": 0,
+            "explanation": "$f$ décroît puis croît : $f(x_0)$ est la plus petite valeur au voisinage de $x_0$."
           }
         },
         {
@@ -1832,16 +1647,11 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
           "paragraphText": "• Exemple : pour la fonction $g(x) = \\frac{x^3}{x - 1}$, la dérivée s’annule en $\\frac{3}{2}$ en changeant de signe, du moins vers le plus.\n$g$ admet donc en $\\frac{3}{2}$ un minimum relatif égal à $\\frac{27}{4}$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l09_derivation_p07_q3",
-            "type": "mcq",
-            "prompt": "La dérivée de $g(x) = \\frac{x^3}{x - 1}$ s’annule en $\\frac{3}{2}$ en passant du moins au plus. Le minimum relatif de $g$ vaut :",
-            "options": [
-              "$\\frac{27}{4}$",
-              "$\\frac{3}{2}$",
-              "$0$",
-              "$\\frac{4}{27}$"
-            ],
+            "type": "fill_words",
+            "prompt": "La dérivée de $g(x) = \\frac{x^3}{x - 1}$ s'annule en $\\frac{3}{2}$ en passant du moins au plus : le minimum relatif de $g$ vaut ___.",
+            "options": ["$\\frac{27}{4}$","$\\frac{3}{2}$","$\\frac{4}{27}$"],
             "correctAnswerIndex": 0,
-            "explanation": "La valeur de l’extremum est $g\\left(\\frac{3}{2}\\right) = \\frac{27}{4}$, à distinguer de l’abscisse $\\frac{3}{2}$."
+            "explanation": "$g(\\frac{3}{2}) = \\frac{27/8}{1/2} = \\frac{27}{4}$."
           }
         },
         {
@@ -1895,16 +1705,11 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
           "paragraphText": "• Piège : l’extremum relatif est la valeur $f(x_0)$, pas l’abscisse $x_0$ où il est atteint.\nPour $g(x) = \\frac{x^3}{x - 1}$, l’abscisse est $\\frac{3}{2}$ et la valeur du minimum est $\\frac{27}{4}$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l09_derivation_p07_q6",
-            "type": "mcq",
-            "prompt": "L’extremum relatif d’une fonction en $x_0$ est :",
-            "options": [
-              "L’abscisse $x_0$",
-              "La valeur $f(x_0)$",
-              "La dérivée $f^\\prime(x_0)$",
-              "Le signe de $f^\\prime$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Par définition, l’extremum est l’image $f(x_0)$ ; $x_0$ est seulement l’endroit où il est atteint."
+            "type": "true_false",
+            "prompt": "L'extremum relatif d'une fonction en $x_0$ est la valeur $f(x_0)$, et non l'abscisse $x_0$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $x_0$ est l'endroit où il est atteint, $f(x_0)$ est sa valeur."
           }
         },
         {
@@ -1956,29 +1761,19 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p07_q2",
-          "type": "mcq",
-          "prompt": "Si $f^\\prime$ passe du signe moins au signe plus en $x_0$, alors $f(x_0)$ est :",
-          "options": [
-            "Un maximum relatif",
-            "Un minimum relatif",
-            "Ni l’un ni l’autre",
-            "Une asymptote"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "La fonction descend puis monte : le point bas est un minimum relatif."
+          "type": "fill_words",
+          "prompt": "Si $f^\\prime$ passe du signe moins au signe plus en $x_0$, alors $f(x_0)$ est un ___ relatif.",
+          "options": ["minimum","maximum","zéro"],
+          "correctAnswerIndex": 0,
+          "explanation": "$f$ décroît puis croît : $f(x_0)$ est la plus petite valeur au voisinage de $x_0$."
         },
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p07_q3",
-          "type": "mcq",
-          "prompt": "La dérivée de $g(x) = \\frac{x^3}{x - 1}$ s’annule en $\\frac{3}{2}$ en passant du moins au plus. Le minimum relatif de $g$ vaut :",
-          "options": [
-            "$\\frac{27}{4}$",
-            "$\\frac{3}{2}$",
-            "$0$",
-            "$\\frac{4}{27}$"
-          ],
+          "type": "fill_words",
+          "prompt": "La dérivée de $g(x) = \\frac{x^3}{x - 1}$ s'annule en $\\frac{3}{2}$ en passant du moins au plus : le minimum relatif de $g$ vaut ___.",
+          "options": ["$\\frac{27}{4}$","$\\frac{3}{2}$","$\\frac{4}{27}$"],
           "correctAnswerIndex": 0,
-          "explanation": "La valeur de l’extremum est $g\\left(\\frac{3}{2}\\right) = \\frac{27}{4}$, à distinguer de l’abscisse $\\frac{3}{2}$."
+          "explanation": "$g(\\frac{3}{2}) = \\frac{27/8}{1/2} = \\frac{27}{4}$."
         },
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p07_q4",
@@ -2008,16 +1803,11 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p07_q6",
-          "type": "mcq",
-          "prompt": "L’extremum relatif d’une fonction en $x_0$ est :",
-          "options": [
-            "L’abscisse $x_0$",
-            "La valeur $f(x_0)$",
-            "La dérivée $f^\\prime(x_0)$",
-            "Le signe de $f^\\prime$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Par définition, l’extremum est l’image $f(x_0)$ ; $x_0$ est seulement l’endroit où il est atteint."
+          "type": "true_false",
+          "prompt": "L'extremum relatif d'une fonction en $x_0$ est la valeur $f(x_0)$, et non l'abscisse $x_0$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $x_0$ est l'endroit où il est atteint, $f(x_0)$ est sa valeur."
         },
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p07_relier",

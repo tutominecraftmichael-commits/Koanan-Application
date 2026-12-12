@@ -91,16 +91,14 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
           "paragraphText": "À l'échelle d'une expérience locale, les variations du champ de pesanteur sont négligeables.\nOn le considère donc comme uniforme au voisinage de la Terre : vertical, dirigé vers le bas, d'intensité g constante.",
           "exercise": {
             "id": "terminale_c_physique_l04_champs_g_e_p01_q3",
-            "type": "mcq",
-            "prompt": "Au voisinage de la Terre, le champ de pesanteur peut être considéré comme :",
+            "type": "true_false",
+            "prompt": "Au voisinage de la Terre, le champ de pesanteur peut être considéré comme uniforme.",
             "options": [
-              "Nul",
-              "Radial et variable",
-              "Uniforme",
-              "Horizontal"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Localement, g garde même direction (verticale), même sens (vers le bas) et même intensité : il est uniforme."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : dans une petite région, g garde la même direction, le même sens et la même valeur."
           }
         },
         {
@@ -112,16 +110,15 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
           "paragraphText": "Entre les armatures d'un condensateur plan chargé, le champ électrostatique est uniforme.\nC'est le dispositif utilisé dans toute la suite de la leçon pour dévier les particules chargées, et dans l'oscilloscope.",
           "exercise": {
             "id": "terminale_c_physique_l04_champs_g_e_p01_q4",
-            "type": "mcq",
-            "prompt": "Le champ électrostatique est uniforme :",
+            "type": "fill_words",
+            "prompt": "Le champ électrostatique est uniforme entre les armatures d’un condensateur ___ chargé.",
             "options": [
-              "Autour d'une charge ponctuelle",
-              "Près d'un fil chargé",
-              "Uniquement dans le vide",
-              "Entre les armatures d'un condensateur plan chargé"
+              "plan",
+              "sphérique",
+              "cylindrique"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Entre les armatures d'un condensateur plan chargé, le champ électrostatique est le même en tout point : il est uniforme."
+            "correctAnswerIndex": 0,
+            "explanation": "Autour d’une charge ponctuelle, il est radial et variable."
           }
         },
         {
@@ -154,16 +151,15 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
           "paragraphText": "Le mouvement du centre d'inertie d'une particule chargée dans un champ électrostatique dépend de sa masse.\nEn effet, son accélération a = (q/m)·E fait intervenir le rapport charge sur masse.",
           "exercise": {
             "id": "terminale_c_physique_l04_champs_g_e_p01_q6",
-            "type": "mcq",
-            "prompt": "Le mouvement d'une particule chargée dans un champ électrostatique uniforme dépend de sa masse car :",
+            "type": "fill_words",
+            "prompt": "Une particule de charge q et de masse m dans un champ uniforme E a une accélération a = (q / ___)·E.",
             "options": [
-              "Son poids est prépondérant",
-              "Son accélération vaut (q/m)·E",
-              "Le champ dépend de la masse",
-              "Sa charge dépend de la masse"
+              "m",
+              "g",
+              "v"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "a = qE/m contient explicitement m au dénominateur : le mouvement dépend de la masse (et de la charge)."
+            "correctAnswerIndex": 0,
+            "explanation": "Son mouvement dépend donc de sa masse."
           }
         },
         {
@@ -228,29 +224,26 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l04_champs_g_e_p01_q3",
-          "type": "mcq",
-          "prompt": "Au voisinage de la Terre, le champ de pesanteur peut être considéré comme :",
+          "type": "true_false",
+          "prompt": "Au voisinage de la Terre, le champ de pesanteur peut être considéré comme uniforme.",
           "options": [
-            "Nul",
-            "Radial et variable",
-            "Uniforme",
-            "Horizontal"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Localement, g garde même direction (verticale), même sens (vers le bas) et même intensité : il est uniforme."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : dans une petite région, g garde la même direction, le même sens et la même valeur."
         },
         {
           "id": "terminale_c_physique_l04_champs_g_e_p01_q4",
-          "type": "mcq",
-          "prompt": "Le champ électrostatique est uniforme :",
+          "type": "fill_words",
+          "prompt": "Le champ électrostatique est uniforme entre les armatures d’un condensateur ___ chargé.",
           "options": [
-            "Autour d'une charge ponctuelle",
-            "Près d'un fil chargé",
-            "Uniquement dans le vide",
-            "Entre les armatures d'un condensateur plan chargé"
+            "plan",
+            "sphérique",
+            "cylindrique"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Entre les armatures d'un condensateur plan chargé, le champ électrostatique est le même en tout point : il est uniforme."
+          "correctAnswerIndex": 0,
+          "explanation": "Autour d’une charge ponctuelle, il est radial et variable."
         },
         {
           "id": "terminale_c_physique_l04_champs_g_e_p01_q5",
@@ -267,16 +260,15 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l04_champs_g_e_p01_q6",
-          "type": "mcq",
-          "prompt": "Le mouvement d'une particule chargée dans un champ électrostatique uniforme dépend de sa masse car :",
+          "type": "fill_words",
+          "prompt": "Une particule de charge q et de masse m dans un champ uniforme E a une accélération a = (q / ___)·E.",
           "options": [
-            "Son poids est prépondérant",
-            "Son accélération vaut (q/m)·E",
-            "Le champ dépend de la masse",
-            "Sa charge dépend de la masse"
+            "m",
+            "g",
+            "v"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "a = qE/m contient explicitement m au dénominateur : le mouvement dépend de la masse (et de la charge)."
+          "correctAnswerIndex": 0,
+          "explanation": "Son mouvement dépend donc de sa masse."
         },
         {
           "id": "terminale_c_physique_l04_champs_g_e_p01_relier",
@@ -364,16 +356,14 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
           "paragraphText": "Faut-il croire que « l'accélération du centre d'inertie d'un point mobile en chute libre dépend de sa masse » ? Non, c'est faux.\nLa masse se simplifie dans m·a = m·g : deux projectiles différents ont la même accélération, donc le même mouvement à conditions initiales égales.",
           "exercise": {
             "id": "terminale_c_physique_l04_champs_g_e_p02_q2",
-            "type": "mcq",
-            "prompt": "Deux projectiles de masses différentes, lancés dans les mêmes conditions, ont pendant leur vol :",
+            "type": "true_false",
+            "prompt": "Deux projectiles de masses différentes, lancés dans les mêmes conditions, ont des accélérations proportionnelles à leurs masses.",
             "options": [
-              "Des accélérations proportionnelles à leurs masses",
-              "La même accélération g et le même mouvement",
-              "Des trajectoires différentes",
-              "Des portées proportionnelles à leurs masses"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "m·a = m·g donne a = g : la masse se simplifie, donc deux projectiles lancés dans les mêmes conditions ont le même mouvement."
+            "explanation": "Faux : ils ont la même accélération g et le même mouvement."
           }
         },
         {
@@ -385,16 +375,15 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
           "paragraphText": "Aucune force n'a de composante horizontale : ax = 0.\nLa composante vx = v₀·cos α reste donc constante pendant tout le vol, et x = (v₀·cos α)·t.",
           "exercise": {
             "id": "terminale_c_physique_l04_champs_g_e_p02_q3",
-            "type": "mcq",
-            "prompt": "Pendant le vol d'un projectile, la composante horizontale de sa vitesse :",
+            "type": "fill_words",
+            "prompt": "Pendant le vol d’un projectile, la composante horizontale de sa vitesse reste égale à v₀·___α.",
             "options": [
-              "Augmente régulièrement",
-              "Diminue régulièrement",
-              "Reste constante, égale à v₀·cos α",
-              "S'annule au sommet"
+              "cos",
+              "sin",
+              "tan"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "ax = 0 implique vx constante : le mouvement projeté sur Ox est rectiligne uniforme."
+            "correctAnswerIndex": 0,
+            "explanation": "Aucune force horizontale : cette composante ne change pas."
           }
         },
         {
@@ -406,16 +395,15 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
           "paragraphText": "Sur l'axe vertical, az = −g (Oz ascendant) : la composante vz = −g·t + v₀·sin α diminue régulièrement.\nElle s'annule au sommet de la trajectoire, puis devient négative pendant la descente.",
           "exercise": {
             "id": "terminale_c_physique_l04_champs_g_e_p02_q4",
-            "type": "mcq",
-            "prompt": "Au sommet de la trajectoire d'un projectile, la composante verticale de la vitesse est :",
+            "type": "fill_words",
+            "prompt": "Au sommet de la trajectoire d’un projectile, la composante verticale de sa vitesse est ___.",
             "options": [
-              "Maximale",
-              "Égale à v₀·sin α",
-              "Égale à l'accélération",
-              "Nulle"
+              "nulle",
+              "maximale",
+              "égale à v₀"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "vz = −g·t + v₀·sin α s'annule à l'instant tS du sommet, mais vx subsiste : la vitesse totale n'est pas nulle."
+            "correctAnswerIndex": 0,
+            "explanation": "Le projectile cesse de monter avant de redescendre."
           }
         },
         {
@@ -509,42 +497,38 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l04_champs_g_e_p02_q2",
-          "type": "mcq",
-          "prompt": "Deux projectiles de masses différentes, lancés dans les mêmes conditions, ont pendant leur vol :",
+          "type": "true_false",
+          "prompt": "Deux projectiles de masses différentes, lancés dans les mêmes conditions, ont des accélérations proportionnelles à leurs masses.",
           "options": [
-            "Des accélérations proportionnelles à leurs masses",
-            "La même accélération g et le même mouvement",
-            "Des trajectoires différentes",
-            "Des portées proportionnelles à leurs masses"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "m·a = m·g donne a = g : la masse se simplifie, donc deux projectiles lancés dans les mêmes conditions ont le même mouvement."
+          "explanation": "Faux : ils ont la même accélération g et le même mouvement."
         },
         {
           "id": "terminale_c_physique_l04_champs_g_e_p02_q3",
-          "type": "mcq",
-          "prompt": "Pendant le vol d'un projectile, la composante horizontale de sa vitesse :",
+          "type": "fill_words",
+          "prompt": "Pendant le vol d’un projectile, la composante horizontale de sa vitesse reste égale à v₀·___α.",
           "options": [
-            "Augmente régulièrement",
-            "Diminue régulièrement",
-            "Reste constante, égale à v₀·cos α",
-            "S'annule au sommet"
+            "cos",
+            "sin",
+            "tan"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "ax = 0 implique vx constante : le mouvement projeté sur Ox est rectiligne uniforme."
+          "correctAnswerIndex": 0,
+          "explanation": "Aucune force horizontale : cette composante ne change pas."
         },
         {
           "id": "terminale_c_physique_l04_champs_g_e_p02_q4",
-          "type": "mcq",
-          "prompt": "Au sommet de la trajectoire d'un projectile, la composante verticale de la vitesse est :",
+          "type": "fill_words",
+          "prompt": "Au sommet de la trajectoire d’un projectile, la composante verticale de sa vitesse est ___.",
           "options": [
-            "Maximale",
-            "Égale à v₀·sin α",
-            "Égale à l'accélération",
-            "Nulle"
+            "nulle",
+            "maximale",
+            "égale à v₀"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "vz = −g·t + v₀·sin α s'annule à l'instant tS du sommet, mais vx subsiste : la vitesse totale n'est pas nulle."
+          "correctAnswerIndex": 0,
+          "explanation": "Le projectile cesse de monter avant de redescendre."
         },
         {
           "id": "terminale_c_physique_l04_champs_g_e_p02_q5",
@@ -642,16 +626,15 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
           "paragraphText": "L'équation cartésienne z(x) est du second degré en x : la trajectoire est une parabole.\nSon coefficient dominant est négatif : la parabole est tournée vers le bas.",
           "exercise": {
             "id": "terminale_c_physique_l04_champs_g_e_p03_q1",
-            "type": "mcq",
-            "prompt": "La trajectoire d'un projectile dans le champ de pesanteur uniforme est :",
+            "type": "fill_words",
+            "prompt": "Dans le champ de pesanteur uniforme, la trajectoire d’un projectile lancé obliquement est une ___.",
             "options": [
-              "Une parabole",
-              "Un arc de cercle",
-              "Une droite inclinée",
-              "Une ellipse"
+              "parabole",
+              "ellipse",
+              "droite"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "z(x) contient un terme en x² : c'est l'équation d'une parabole."
+            "explanation": "z est une fonction du second degré de x."
           }
         },
         {
@@ -705,16 +688,15 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
           "paragraphText": "La portée est la distance entre le point de lancement et le point de chute sur l'horizontale : xP = v₀²·sin(2α)/g.\nElle est maximale pour sin(2α) = 1, soit α = 45°.",
           "exercise": {
             "id": "terminale_c_physique_l04_champs_g_e_p03_q4",
-            "type": "mcq",
-            "prompt": "À vitesse initiale fixée, la portée d'un projectile est maximale pour un angle de tir de :",
+            "type": "fill_words",
+            "prompt": "À vitesse initiale fixée, la portée d’un projectile est maximale pour un angle de tir de ___.",
             "options": [
-              "20°",
+              "45°",
               "30°",
-              "60°",
-              "45°"
+              "60°"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "sin(2α) est maximal (= 1) pour 2α = 90°, donc α = 45°."
+            "correctAnswerIndex": 0,
+            "explanation": "La portée dépend de sin 2α, maximal pour 2α = 90°."
           }
         },
         {
@@ -747,16 +729,14 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
           "paragraphText": "Au point de chute situé à la même altitude que le lancement, vz a repris la valeur initiale au signe près.\nOn a donc vp = v₀ : par exemple, un projectile lancé à 200 m/s retombe avec la même vitesse de 200 m/s.",
           "exercise": {
             "id": "terminale_c_physique_l04_champs_g_e_p03_q6",
-            "type": "mcq",
-            "prompt": "Un projectile retombe au sol à la même altitude que son point de lancement : sa vitesse à l'impact vaut :",
+            "type": "true_false",
+            "prompt": "Sans frottements, un projectile qui retombe à l’altitude de son point de lancement a, à l’impact, la même vitesse v₀ qu’au départ.",
             "options": [
-              "0 m/s",
-              "La même valeur qu'à son lancement, v₀",
-              "Le double de v₀",
-              "√2 fois v₀"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "vx est constante et vz reprend la même valeur au signe près : vp = v₀ (par symétrie du mouvement, ou par conservation de l'énergie)."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le travail du poids est nul entre deux points de même altitude."
           }
         },
         {
@@ -795,16 +775,15 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_physique_l04_champs_g_e_p03_q1",
-          "type": "mcq",
-          "prompt": "La trajectoire d'un projectile dans le champ de pesanteur uniforme est :",
+          "type": "fill_words",
+          "prompt": "Dans le champ de pesanteur uniforme, la trajectoire d’un projectile lancé obliquement est une ___.",
           "options": [
-            "Une parabole",
-            "Un arc de cercle",
-            "Une droite inclinée",
-            "Une ellipse"
+            "parabole",
+            "ellipse",
+            "droite"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "z(x) contient un terme en x² : c'est l'équation d'une parabole."
+          "explanation": "z est une fonction du second degré de x."
         },
         {
           "id": "terminale_c_physique_l04_champs_g_e_p03_q2",
@@ -834,16 +813,15 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l04_champs_g_e_p03_q4",
-          "type": "mcq",
-          "prompt": "À vitesse initiale fixée, la portée d'un projectile est maximale pour un angle de tir de :",
+          "type": "fill_words",
+          "prompt": "À vitesse initiale fixée, la portée d’un projectile est maximale pour un angle de tir de ___.",
           "options": [
-            "20°",
+            "45°",
             "30°",
-            "60°",
-            "45°"
+            "60°"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "sin(2α) est maximal (= 1) pour 2α = 90°, donc α = 45°."
+          "correctAnswerIndex": 0,
+          "explanation": "La portée dépend de sin 2α, maximal pour 2α = 90°."
         },
         {
           "id": "terminale_c_physique_l04_champs_g_e_p03_q5",
@@ -860,16 +838,14 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l04_champs_g_e_p03_q6",
-          "type": "mcq",
-          "prompt": "Un projectile retombe au sol à la même altitude que son point de lancement : sa vitesse à l'impact vaut :",
+          "type": "true_false",
+          "prompt": "Sans frottements, un projectile qui retombe à l’altitude de son point de lancement a, à l’impact, la même vitesse v₀ qu’au départ.",
           "options": [
-            "0 m/s",
-            "La même valeur qu'à son lancement, v₀",
-            "Le double de v₀",
-            "√2 fois v₀"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "vx est constante et vz reprend la même valeur au signe près : vp = v₀ (par symétrie du mouvement, ou par conservation de l'énergie)."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le travail du poids est nul entre deux points de même altitude."
         },
         {
           "id": "terminale_c_physique_l04_champs_g_e_p03_relier",
@@ -936,16 +912,15 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
           "paragraphText": "La norme du champ entre les armatures se calcule par E = U/d.\nPlus les armatures sont proches ou la tension élevée, plus le champ est intense.",
           "exercise": {
             "id": "terminale_c_physique_l04_champs_g_e_p04_q1",
-            "type": "mcq",
-            "prompt": "Le champ électrique entre les armatures d'un condensateur plan soumis à la tension U, distantes de d, vaut :",
+            "type": "fill_words",
+            "prompt": "Entre les armatures d’un condensateur plan soumis à la tension U et distantes de d, le champ vaut E = U / ___.",
             "options": [
-              "$E = U/d$",
-              "$E = U \\times d$",
-              "$E = d/U$",
-              "$E = U^2/d$"
+              "d",
+              "d²",
+              "2d"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "E = U/d : par exemple, U = 120 V et d = 3 cm = 0,03 m donnent E = 4 000 V/m."
+            "explanation": "E s’exprime en V/m."
           }
         },
         {
@@ -978,16 +953,14 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
           "paragraphText": "Une charge q dans le champ subit la force F = q·E.\nPour une charge positive, F est colinéaire à E et de même sens ; pour un électron (q = −e), F est de sens opposé à E.",
           "exercise": {
             "id": "terminale_c_physique_l04_champs_g_e_p04_q3",
-            "type": "mcq",
-            "prompt": "Un électron placé dans un champ électrique E subit une force :",
+            "type": "true_false",
+            "prompt": "Un électron placé dans un champ électrique E subit une force de même sens que E.",
             "options": [
-              "Dans le même sens que E",
-              "Nulle",
-              "De sens opposé à E, car sa charge est négative",
-              "Perpendiculaire à E"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "F = q·E avec q = −e < 0 : la force est anti-parallèle au champ."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : sa charge est négative, la force est de sens opposé à E."
           }
         },
         {
@@ -999,16 +972,15 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
           "paragraphText": "Exemple : la tension entre les plaques déflectrices d'un oscilloscope vaut 120 V et leur distance 3 cm.\nOn calcule E = U/d = 4000 V/m : un champ uniforme qui dévie les électrons.",
           "exercise": {
             "id": "terminale_c_physique_l04_champs_g_e_p04_q4",
-            "type": "mcq",
-            "prompt": "Pour U = 120 V entre des plaques distantes de 3 cm, le champ vaut :",
+            "type": "fill_words",
+            "prompt": "Pour une tension de 120 V entre des plaques distantes de 3 cm, le champ vaut ___ V/m.",
             "options": [
-              "40 V/m",
-              "360 V/m",
-              "1 200 V/m",
-              "4 000 V/m"
+              "4 000",
+              "40",
+              "360"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "E = U/d = 120 / 0,03 = 4 000 V/m (d converti en mètres)."
+            "correctAnswerIndex": 0,
+            "explanation": "E = 120 / 0,03 = 4 000 V/m."
           }
         },
         {
@@ -1089,16 +1061,15 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_physique_l04_champs_g_e_p04_q1",
-          "type": "mcq",
-          "prompt": "Le champ électrique entre les armatures d'un condensateur plan soumis à la tension U, distantes de d, vaut :",
+          "type": "fill_words",
+          "prompt": "Entre les armatures d’un condensateur plan soumis à la tension U et distantes de d, le champ vaut E = U / ___.",
           "options": [
-            "$E = U/d$",
-            "$E = U \\times d$",
-            "$E = d/U$",
-            "$E = U^2/d$"
+            "d",
+            "d²",
+            "2d"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "E = U/d : par exemple, U = 120 V et d = 3 cm = 0,03 m donnent E = 4 000 V/m."
+          "explanation": "E s’exprime en V/m."
         },
         {
           "id": "terminale_c_physique_l04_champs_g_e_p04_q2",
@@ -1115,29 +1086,26 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l04_champs_g_e_p04_q3",
-          "type": "mcq",
-          "prompt": "Un électron placé dans un champ électrique E subit une force :",
+          "type": "true_false",
+          "prompt": "Un électron placé dans un champ électrique E subit une force de même sens que E.",
           "options": [
-            "Dans le même sens que E",
-            "Nulle",
-            "De sens opposé à E, car sa charge est négative",
-            "Perpendiculaire à E"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "F = q·E avec q = −e < 0 : la force est anti-parallèle au champ."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : sa charge est négative, la force est de sens opposé à E."
         },
         {
           "id": "terminale_c_physique_l04_champs_g_e_p04_q4",
-          "type": "mcq",
-          "prompt": "Pour U = 120 V entre des plaques distantes de 3 cm, le champ vaut :",
+          "type": "fill_words",
+          "prompt": "Pour une tension de 120 V entre des plaques distantes de 3 cm, le champ vaut ___ V/m.",
           "options": [
-            "40 V/m",
-            "360 V/m",
-            "1 200 V/m",
-            "4 000 V/m"
+            "4 000",
+            "40",
+            "360"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "E = U/d = 120 / 0,03 = 4 000 V/m (d converti en mètres)."
+          "correctAnswerIndex": 0,
+          "explanation": "E = 120 / 0,03 = 4 000 V/m."
         },
         {
           "id": "terminale_c_physique_l04_champs_g_e_p04_q5",
@@ -1251,16 +1219,15 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
           "paragraphText": "Les équations horaires combinent un mouvement uniforme le long de v₀ et un mouvement uniformément varié le long du champ.\nL'élimination du temps donne y proportionnel à x² : la trajectoire entre les plaques est un arc de parabole.",
           "exercise": {
             "id": "terminale_c_physique_l04_champs_g_e_p05_q2",
-            "type": "mcq",
-            "prompt": "Entre les plaques du condensateur, la trajectoire de la particule chargée est :",
+            "type": "fill_words",
+            "prompt": "Entre les plaques du condensateur, la trajectoire de la particule chargée est un arc de ___.",
             "options": [
-              "Un arc de cercle",
-              "Un arc de parabole",
-              "Une droite parallèle aux plaques",
-              "Une hélice"
+              "parabole",
+              "cercle",
+              "spirale"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "y = (qE/(2mv₀²))·x² : même forme que la trajectoire du projectile, un arc de parabole."
+            "correctAnswerIndex": 0,
+            "explanation": "Comme pour le projectile, avec (q/m)·E à la place de g."
           }
         },
         {
@@ -1272,16 +1239,14 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
           "paragraphText": "Entre le condensateur et l'écran, aucune force ne s'exerce sur l'électron.\nSon mouvement y est donc rectiligne et uniforme, avec la vitesse acquise à la sortie des plaques.",
           "exercise": {
             "id": "terminale_c_physique_l04_champs_g_e_p05_q3",
-            "type": "mcq",
-            "prompt": "Après sa sortie du condensateur, avant de frapper l'écran, l'électron a un mouvement :",
+            "type": "true_false",
+            "prompt": "Après sa sortie du condensateur, l’électron a un mouvement rectiligne uniforme jusqu’à l’écran.",
             "options": [
-              "Toujours parabolique",
-              "Circulaire uniforme",
-              "Rectiligne uniforme, car aucune force ne s'exerce",
-              "Rectiligne accéléré"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Hors du condensateur, aucune force ne s'exerce (poids négligé) : par le principe de l'inertie, le mouvement est rectiligne uniforme."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : plus aucune force ne s’exerce (son poids est négligeable)."
           }
         },
         {
@@ -1335,16 +1300,15 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
           "paragraphText": "La démarche de résolution est identique à celle du projectile : bilan des forces, théorème du centre d'inertie, équations horaires, élimination du temps.\nSeule l'accélération change : (q/m)·E au lieu de g — et elle dépend de la particule.",
           "exercise": {
             "id": "terminale_c_physique_l04_champs_g_e_p05_q6",
-            "type": "mcq",
-            "prompt": "L'étude de la particule chargée dans E suit la même démarche que celle du projectile, avec pour accélération :",
+            "type": "fill_words",
+            "prompt": "L’étude d’une particule chargée dans E reprend celle du projectile, en remplaçant g par ___.",
             "options": [
-              "g à la place de (q/m)·E",
-              "(q/m)·E à la place de g",
-              "v₀ à la place de g",
-              "E seul, sans rapport à la masse"
+              "(q/m)·E",
+              "q·E·m",
+              "E/q"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "C'est le parallèle construit par toute la leçon : mêmes étapes, accélération différente."
+            "correctAnswerIndex": 0,
+            "explanation": "C’est l’accélération de la particule dans le champ."
           }
         },
         {
@@ -1396,29 +1360,26 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l04_champs_g_e_p05_q2",
-          "type": "mcq",
-          "prompt": "Entre les plaques du condensateur, la trajectoire de la particule chargée est :",
+          "type": "fill_words",
+          "prompt": "Entre les plaques du condensateur, la trajectoire de la particule chargée est un arc de ___.",
           "options": [
-            "Un arc de cercle",
-            "Un arc de parabole",
-            "Une droite parallèle aux plaques",
-            "Une hélice"
+            "parabole",
+            "cercle",
+            "spirale"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "y = (qE/(2mv₀²))·x² : même forme que la trajectoire du projectile, un arc de parabole."
+          "correctAnswerIndex": 0,
+          "explanation": "Comme pour le projectile, avec (q/m)·E à la place de g."
         },
         {
           "id": "terminale_c_physique_l04_champs_g_e_p05_q3",
-          "type": "mcq",
-          "prompt": "Après sa sortie du condensateur, avant de frapper l'écran, l'électron a un mouvement :",
+          "type": "true_false",
+          "prompt": "Après sa sortie du condensateur, l’électron a un mouvement rectiligne uniforme jusqu’à l’écran.",
           "options": [
-            "Toujours parabolique",
-            "Circulaire uniforme",
-            "Rectiligne uniforme, car aucune force ne s'exerce",
-            "Rectiligne accéléré"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Hors du condensateur, aucune force ne s'exerce (poids négligé) : par le principe de l'inertie, le mouvement est rectiligne uniforme."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : plus aucune force ne s’exerce (son poids est négligeable)."
         },
         {
           "id": "terminale_c_physique_l04_champs_g_e_p05_q4",
@@ -1448,16 +1409,15 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l04_champs_g_e_p05_q6",
-          "type": "mcq",
-          "prompt": "L'étude de la particule chargée dans E suit la même démarche que celle du projectile, avec pour accélération :",
+          "type": "fill_words",
+          "prompt": "L’étude d’une particule chargée dans E reprend celle du projectile, en remplaçant g par ___.",
           "options": [
-            "g à la place de (q/m)·E",
-            "(q/m)·E à la place de g",
-            "v₀ à la place de g",
-            "E seul, sans rapport à la masse"
+            "(q/m)·E",
+            "q·E·m",
+            "E/q"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "C'est le parallèle construit par toute la leçon : mêmes étapes, accélération différente."
+          "correctAnswerIndex": 0,
+          "explanation": "C’est l’accélération de la particule dans le champ."
         },
         {
           "id": "terminale_c_physique_l04_champs_g_e_p05_relier",
@@ -1524,16 +1484,15 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
           "paragraphText": "• Déviation : angle formé par les directions des vecteurs vitesses d'entrée v₀ et de sortie vS de la particule.\nElle est donnée par tan α = q·E·l/(m·v₀²).",
           "exercise": {
             "id": "terminale_c_physique_l04_champs_g_e_p06_q1",
-            "type": "mcq",
-            "prompt": "La déviation angulaire α d'une particule à la sortie des plaques est l'angle entre :",
+            "type": "fill_words",
+            "prompt": "La déviation angulaire est l’angle entre la vitesse d’entrée v₀ et la vitesse de ___ de la particule.",
             "options": [
-              "Les deux plaques",
-              "Le champ E et la plaque positive",
-              "La vitesse d'entrée v₀ et la vitesse de sortie vS",
-              "La trajectoire et l'écran"
+              "sortie",
+              "libération",
+              "propagation"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La déviation est l'angle entre la vitesse d'entrée v₀ et la vitesse de sortie vS de la particule."
+            "correctAnswerIndex": 0,
+            "explanation": "On la mesure à la sortie des plaques."
           }
         },
         {
@@ -1566,16 +1525,14 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
           "paragraphText": "Propriété essentielle : la déflexion subie par un faisceau d'électrons à la sortie d'un condensateur est proportionnelle à la tension appliquée aux plaques déflectrices.\nConséquence pratique : en mesurant Y sur l'écran, l'oscilloscope mesure la tension inconnue.",
           "exercise": {
             "id": "terminale_c_physique_l04_champs_g_e_p06_q3",
-            "type": "mcq",
-            "prompt": "Si la tension appliquée aux plaques déflectrices double, la déflexion Y :",
+            "type": "true_false",
+            "prompt": "Si la tension appliquée aux plaques déflectrices double, la déflexion Y est divisée par deux.",
             "options": [
-              "Est divisée par deux",
-              "Ne change pas",
-              "Est multipliée par quatre",
-              "Double"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Y = (q·l·D/(m·d·v₀²))·U est proportionnelle à U : si U double, Y double."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : la déflexion est proportionnelle à la tension, elle double."
           }
         },
         {
@@ -1587,16 +1544,15 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
           "paragraphText": "Les électrons émis sans vitesse par la cathode sont accélérés par la tension U₀ = VA − VC > 0 : ils sont attirés par l'anode.\nLe théorème de l'énergie cinétique donne Ec = e·U₀ = 2,03 × 10⁻¹⁶ J pour U₀ = 1,27 kV, soit v₀ = 2,11 × 10⁷ m/s.",
           "exercise": {
             "id": "terminale_c_physique_l04_champs_g_e_p06_q4",
-            "type": "mcq",
-            "prompt": "L'énergie cinétique d'un électron accéléré sans vitesse initiale sous la tension U₀ vaut :",
+            "type": "fill_words",
+            "prompt": "Un électron accéléré sans vitesse initiale sous la tension U₀ acquiert une énergie cinétique Ec = ___·U₀.",
             "options": [
-              "Ec = e·U₀",
-              "Ec = m·U₀",
-              "Ec = e/U₀",
-              "Ec = 0, car il part sans vitesse"
+              "e",
+              "m",
+              "g"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Théorème de l'énergie cinétique : Ec − 0 = W(F⃗) = e·U₀."
+            "explanation": "Le travail de la force électrique vaut e·U₀."
           }
         },
         {
@@ -1677,16 +1633,15 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_physique_l04_champs_g_e_p06_q1",
-          "type": "mcq",
-          "prompt": "La déviation angulaire α d'une particule à la sortie des plaques est l'angle entre :",
+          "type": "fill_words",
+          "prompt": "La déviation angulaire est l’angle entre la vitesse d’entrée v₀ et la vitesse de ___ de la particule.",
           "options": [
-            "Les deux plaques",
-            "Le champ E et la plaque positive",
-            "La vitesse d'entrée v₀ et la vitesse de sortie vS",
-            "La trajectoire et l'écran"
+            "sortie",
+            "libération",
+            "propagation"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La déviation est l'angle entre la vitesse d'entrée v₀ et la vitesse de sortie vS de la particule."
+          "correctAnswerIndex": 0,
+          "explanation": "On la mesure à la sortie des plaques."
         },
         {
           "id": "terminale_c_physique_l04_champs_g_e_p06_q2",
@@ -1703,29 +1658,26 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
         },
         {
           "id": "terminale_c_physique_l04_champs_g_e_p06_q3",
-          "type": "mcq",
-          "prompt": "Si la tension appliquée aux plaques déflectrices double, la déflexion Y :",
+          "type": "true_false",
+          "prompt": "Si la tension appliquée aux plaques déflectrices double, la déflexion Y est divisée par deux.",
           "options": [
-            "Est divisée par deux",
-            "Ne change pas",
-            "Est multipliée par quatre",
-            "Double"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Y = (q·l·D/(m·d·v₀²))·U est proportionnelle à U : si U double, Y double."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : la déflexion est proportionnelle à la tension, elle double."
         },
         {
           "id": "terminale_c_physique_l04_champs_g_e_p06_q4",
-          "type": "mcq",
-          "prompt": "L'énergie cinétique d'un électron accéléré sans vitesse initiale sous la tension U₀ vaut :",
+          "type": "fill_words",
+          "prompt": "Un électron accéléré sans vitesse initiale sous la tension U₀ acquiert une énergie cinétique Ec = ___·U₀.",
           "options": [
-            "Ec = e·U₀",
-            "Ec = m·U₀",
-            "Ec = e/U₀",
-            "Ec = 0, car il part sans vitesse"
+            "e",
+            "m",
+            "g"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Théorème de l'énergie cinétique : Ec − 0 = W(F⃗) = e·U₀."
+          "explanation": "Le travail de la force électrique vaut e·U₀."
         },
         {
           "id": "terminale_c_physique_l04_champs_g_e_p06_q5",

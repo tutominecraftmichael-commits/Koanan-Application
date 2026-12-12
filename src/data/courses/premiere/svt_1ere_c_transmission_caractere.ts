@@ -62,16 +62,15 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
           "paragraphText": "• Locus : emplacement d’un gène sur le chromosome.\nPar exemple, les allèles A, B et O du système ABO occupent le même locus sur un chromosome.",
           "exercise": {
             "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p01_q2",
-            "type": "mcq",
-            "prompt": "Le locus est :",
+            "type": "fill_words",
+            "prompt": "L’emplacement d’un gène sur le chromosome s’appelle le ___.",
             "options": [
-              "Un agglutinogène",
-              "La fécondation",
-              "L’emplacement du gène sur le chromosome",
-              "La forme d’un gène"
+              "locus",
+              "génotype",
+              "caryotype"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le locus est l’emplacement du gène sur le chromosome."
+            "correctAnswerIndex": 0,
+            "explanation": "Le locus est la position précise d’un gène sur un chromosome."
           }
         },
         {
@@ -83,16 +82,14 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
           "paragraphText": "• Allèles : différentes formes possibles d’un gène, occupant un même locus.\nPour le système ABO, il s’agit des allèles A, B et O.",
           "exercise": {
             "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p01_q3",
-            "type": "mcq",
-            "prompt": "Pour les groupes sanguins ABO, les allèles du gène sont :",
+            "type": "true_false",
+            "prompt": "Pour les groupes sanguins ABO, le gène possède trois allèles : A, B et O.",
             "options": [
-              "A et O seulement",
-              "A, B et O",
-              "Uniquement A",
-              "Uniquement O"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L’analyse liste les trois formes alléliques A, B et O."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : un individu n’en porte que deux, un sur chaque chromosome de la paire."
           }
         },
         {
@@ -104,16 +101,15 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
           "paragraphText": "L’allèle A produit l’agglutinogène A et l’allèle B l’agglutinogène B.\nL’allèle O, lui, ne produit aucun agglutinogène.",
           "exercise": {
             "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p01_q4",
-            "type": "mcq",
-            "prompt": "L’allèle O produit :",
+            "type": "fill_words",
+            "prompt": "L’allèle O ne produit ___ agglutinogène.",
             "options": [
-              "L’agglutinogène A",
-              "L’agglutinogène B",
-              "Les deux agglutinogènes",
-              "Aucun agglutinogène"
+              "aucun",
+              "qu’un seul",
+              "que le premier"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "L’allèle O ne produit aucun agglutinogène, contrairement aux allèles A et B."
+            "correctAnswerIndex": 0,
+            "explanation": "L’allèle A produit l’agglutinogène A, l’allèle B l’agglutinogène B, et l’allèle O n’en produit aucun."
           }
         },
         {
@@ -207,42 +203,38 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p01_q2",
-          "type": "mcq",
-          "prompt": "Le locus est :",
+          "type": "fill_words",
+          "prompt": "L’emplacement d’un gène sur le chromosome s’appelle le ___.",
           "options": [
-            "Un agglutinogène",
-            "La fécondation",
-            "L’emplacement du gène sur le chromosome",
-            "La forme d’un gène"
+            "locus",
+            "génotype",
+            "caryotype"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le locus est l’emplacement du gène sur le chromosome."
+          "correctAnswerIndex": 0,
+          "explanation": "Le locus est la position précise d’un gène sur un chromosome."
         },
         {
           "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p01_q3",
-          "type": "mcq",
-          "prompt": "Pour les groupes sanguins ABO, les allèles du gène sont :",
+          "type": "true_false",
+          "prompt": "Pour les groupes sanguins ABO, le gène possède trois allèles : A, B et O.",
           "options": [
-            "A et O seulement",
-            "A, B et O",
-            "Uniquement A",
-            "Uniquement O"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L’analyse liste les trois formes alléliques A, B et O."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : un individu n’en porte que deux, un sur chaque chromosome de la paire."
         },
         {
           "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p01_q4",
-          "type": "mcq",
-          "prompt": "L’allèle O produit :",
+          "type": "fill_words",
+          "prompt": "L’allèle O ne produit ___ agglutinogène.",
           "options": [
-            "L’agglutinogène A",
-            "L’agglutinogène B",
-            "Les deux agglutinogènes",
-            "Aucun agglutinogène"
+            "aucun",
+            "qu’un seul",
+            "que le premier"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "L’allèle O ne produit aucun agglutinogène, contrairement aux allèles A et B."
+          "correctAnswerIndex": 0,
+          "explanation": "L’allèle A produit l’agglutinogène A, l’allèle B l’agglutinogène B, et l’allèle O n’en produit aucun."
         },
         {
           "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p01_q5",
@@ -366,16 +358,15 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
           "paragraphText": "Un individu hétérozygote possède deux allèles différents du gène responsable du caractère.\nUn individu homozygote possède deux allèles identiques.",
           "exercise": {
             "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p02_q3",
-            "type": "mcq",
-            "prompt": "Un individu possédant deux allèles identiques est dit :",
+            "type": "fill_words",
+            "prompt": "Un individu qui possède deux allèles identiques pour un gène est dit ___.",
             "options": [
-              "Homozygote",
-              "Récessif",
-              "Hétérozygote",
-              "Dominant"
+              "homozygote",
+              "hétérozygote",
+              "haploïde"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Deux allèles identiques : l’individu est homozygote."
+            "explanation": "Homozygote : deux allèles identiques ; hétérozygote : deux allèles différents."
           }
         },
         {
@@ -387,16 +378,14 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
           "paragraphText": "Méthode : prendre l’initiale du phénotype récessif, en minuscule pour le récessif et en majuscule pour le dominant.\nPour la souris, blanc donne b et gris donne B.",
           "exercise": {
             "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p02_q4",
-            "type": "mcq",
-            "prompt": "L’allèle du phénotype récessif blanc s’écrit :",
+            "type": "true_false",
+            "prompt": "Chez la souris, l’allèle du phénotype récessif blanc s’écrit avec une majuscule : B.",
             "options": [
-              "B majuscule",
-              "Entre crochets uniquement",
-              "b minuscule",
-              "R"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La règle du choix des symboles donne b pour l’allèle blanc récessif."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : l’allèle récessif s’écrit en minuscule, b ; la majuscule est réservée à l’allèle dominant."
           }
         },
         {
@@ -408,16 +397,15 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
           "paragraphText": "Le phénotype gris, qui s’exprime seul dans la descendance du premier croisement, est dominant.\nLe phénotype blanc, qui ne s’exprime pas, est récessif.",
           "exercise": {
             "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p02_q5",
-            "type": "mcq",
-            "prompt": "Le phénotype qui ne s’exprime pas en F1 est dit :",
+            "type": "fill_words",
+            "prompt": "Le phénotype qui ne s’exprime pas en F1 est dit ___.",
             "options": [
-              "Codominant",
-              "Récessif",
-              "Homozygote",
-              "Dominant"
+              "récessif",
+              "dominant",
+              "codominant"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L’interprétation du premier croisement nomme récessif le phénotype blanc masqué."
+            "correctAnswerIndex": 0,
+            "explanation": "Chez l’hybride F1, seul l’allèle dominant s’exprime ; l’allèle récessif est présent mais masqué."
           }
         },
         {
@@ -503,42 +491,38 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p02_q3",
-          "type": "mcq",
-          "prompt": "Un individu possédant deux allèles identiques est dit :",
+          "type": "fill_words",
+          "prompt": "Un individu qui possède deux allèles identiques pour un gène est dit ___.",
           "options": [
-            "Homozygote",
-            "Récessif",
-            "Hétérozygote",
-            "Dominant"
+            "homozygote",
+            "hétérozygote",
+            "haploïde"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Deux allèles identiques : l’individu est homozygote."
+          "explanation": "Homozygote : deux allèles identiques ; hétérozygote : deux allèles différents."
         },
         {
           "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p02_q4",
-          "type": "mcq",
-          "prompt": "L’allèle du phénotype récessif blanc s’écrit :",
+          "type": "true_false",
+          "prompt": "Chez la souris, l’allèle du phénotype récessif blanc s’écrit avec une majuscule : B.",
           "options": [
-            "B majuscule",
-            "Entre crochets uniquement",
-            "b minuscule",
-            "R"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La règle du choix des symboles donne b pour l’allèle blanc récessif."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : l’allèle récessif s’écrit en minuscule, b ; la majuscule est réservée à l’allèle dominant."
         },
         {
           "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p02_q5",
-          "type": "mcq",
-          "prompt": "Le phénotype qui ne s’exprime pas en F1 est dit :",
+          "type": "fill_words",
+          "prompt": "Le phénotype qui ne s’exprime pas en F1 est dit ___.",
           "options": [
-            "Codominant",
-            "Récessif",
-            "Homozygote",
-            "Dominant"
+            "récessif",
+            "dominant",
+            "codominant"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L’interprétation du premier croisement nomme récessif le phénotype blanc masqué."
+          "correctAnswerIndex": 0,
+          "explanation": "Chez l’hybride F1, seul l’allèle dominant s’exprime ; l’allèle récessif est présent mais masqué."
         },
         {
           "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p02_q6",
@@ -607,16 +591,15 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
           "paragraphText": "• F1 : première génération filiale, descendance du premier croisement.\nElle est homogène quand tous les descendants présentent le même phénotype, ici le gris.",
           "exercise": {
             "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p03_q1",
-            "type": "mcq",
-            "prompt": "Une descendance où tous les souriceaux sont gris est dite :",
+            "type": "fill_words",
+            "prompt": "Une descendance où tous les individus ont le même phénotype est dite ___.",
             "options": [
-              "Hétérogène",
-              "Récessive",
-              "Homogène",
-              "En ségrégation"
+              "homogène",
+              "hétérogène",
+              "récessive"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L’analyse qualifie d’homogène la descendance uniforme du premier croisement."
+            "correctAnswerIndex": 0,
+            "explanation": "Une F1 homogène (par exemple tous les souriceaux gris) indique que les parents étaient de lignée pure."
           }
         },
         {
@@ -649,16 +632,14 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
           "paragraphText": "Le deuxième croisement donne 54 gris et 18 blancs.\nLes proportions sont de $\\frac{3}{4}$ pour le gris et $\\frac{1}{4}$ pour le blanc.",
           "exercise": {
             "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p03_q3",
-            "type": "mcq",
-            "prompt": "La ségrégation phénotypique de la F2 est de :",
+            "type": "true_false",
+            "prompt": "Chez la souris, le croisement entre hybrides F1 gris donne en F2 trois quarts de souris grises et un quart de souris blanches.",
             "options": [
-              "Uniquement du gris",
-              "Moitié, moitié",
-              "Un quart, un demi, un quart",
-              "Trois quarts de gris, un quart de blanc"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "54 gris sur 72 font trois quarts, 18 blancs font un quart."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c’est la ségrégation trois quarts – un quart attendue en cas de dominance complète du gris."
           }
         },
         {
@@ -691,16 +672,15 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
           "paragraphText": "L’uniformité des hybrides de la première génération est la première loi de Mendel.\nEn revanche, dire qu’un croisement entre individus de race pure donne toujours une descendance hétérogène est faux.",
           "exercise": {
             "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p03_q5",
-            "type": "mcq",
-            "prompt": "L’uniformité des hybrides de la première génération est :",
+            "type": "fill_words",
+            "prompt": "L’uniformité des hybrides de la première génération est la ___ loi de Mendel.",
             "options": [
-              "La première loi de Mendel",
-              "Le test-cross",
-              "Une ségrégation",
-              "Une erreur de croisement"
+              "première",
+              "deuxième",
+              "troisième"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le croisement de deux lignées pures donne une F1 uniforme : c’est la première loi de Mendel."
+            "explanation": "La première loi de Mendel est la loi d’uniformité des hybrides de la première génération (F1)."
           }
         },
         {
@@ -760,16 +740,15 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p03_q1",
-          "type": "mcq",
-          "prompt": "Une descendance où tous les souriceaux sont gris est dite :",
+          "type": "fill_words",
+          "prompt": "Une descendance où tous les individus ont le même phénotype est dite ___.",
           "options": [
-            "Hétérogène",
-            "Récessive",
-            "Homogène",
-            "En ségrégation"
+            "homogène",
+            "hétérogène",
+            "récessive"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L’analyse qualifie d’homogène la descendance uniforme du premier croisement."
+          "correctAnswerIndex": 0,
+          "explanation": "Une F1 homogène (par exemple tous les souriceaux gris) indique que les parents étaient de lignée pure."
         },
         {
           "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p03_q2",
@@ -786,16 +765,14 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p03_q3",
-          "type": "mcq",
-          "prompt": "La ségrégation phénotypique de la F2 est de :",
+          "type": "true_false",
+          "prompt": "Chez la souris, le croisement entre hybrides F1 gris donne en F2 trois quarts de souris grises et un quart de souris blanches.",
           "options": [
-            "Uniquement du gris",
-            "Moitié, moitié",
-            "Un quart, un demi, un quart",
-            "Trois quarts de gris, un quart de blanc"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "54 gris sur 72 font trois quarts, 18 blancs font un quart."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c’est la ségrégation trois quarts – un quart attendue en cas de dominance complète du gris."
         },
         {
           "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p03_q4",
@@ -812,16 +789,15 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p03_q5",
-          "type": "mcq",
-          "prompt": "L’uniformité des hybrides de la première génération est :",
+          "type": "fill_words",
+          "prompt": "L’uniformité des hybrides de la première génération est la ___ loi de Mendel.",
           "options": [
-            "La première loi de Mendel",
-            "Le test-cross",
-            "Une ségrégation",
-            "Une erreur de croisement"
+            "première",
+            "deuxième",
+            "troisième"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le croisement de deux lignées pures donne une F1 uniforme : c’est la première loi de Mendel."
+          "explanation": "La première loi de Mendel est la loi d’uniformité des hybrides de la première génération (F1)."
         },
         {
           "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p03_q6",
@@ -890,16 +866,15 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
           "paragraphText": "• Test-cross : croisement entre un hybride et un parent homozygote récessif.\nDire qu’il s’agit d’un croisement avec un parent homozygote dominant est faux.",
           "exercise": {
             "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p04_q1",
-            "type": "mcq",
-            "prompt": "Le test-cross est un croisement entre un hybride F1 et :",
+            "type": "fill_words",
+            "prompt": "Le test-cross est un croisement entre un hybride F1 et un parent homozygote ___.",
             "options": [
-              "Un parent homozygote dominant",
-              "Un parent homozygote récessif",
-              "Un individu d’une autre espèce",
-              "Lui-même uniquement"
+              "récessif",
+              "dominant",
+              "codominant"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le test-cross croise l’hybride avec le parent homozygote récessif, par exemple la souris blanche."
+            "correctAnswerIndex": 0,
+            "explanation": "Le parent homozygote récessif ne fournit que des gamètes portant l’allèle récessif : la descendance révèle donc les gamètes de l’hybride."
           }
         },
         {
@@ -911,16 +886,15 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
           "paragraphText": "Le troisième croisement donne 36 gris et 37 blancs.\nLes proportions sont voisines de $\\frac{1}{2}$ pour chaque phénotype.",
           "exercise": {
             "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p04_q2",
-            "type": "mcq",
-            "prompt": "La descendance du test-cross présente une ségrégation de :",
+            "type": "fill_words",
+            "prompt": "La descendance d’un test-cross présente une ségrégation ___.",
             "options": [
-              "Un quart, un demi, un quart",
-              "Uniquement du gris",
-              "Trois quarts, un quart",
-              "Moitié, moitié"
+              "moitié, moitié",
+              "trois quarts, un quart",
+              "un quart, un demi, un quart"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le calcul des proportions du troisième croisement donne deux moitiés."
+            "correctAnswerIndex": 0,
+            "explanation": "L’hybride produit deux sortes de gamètes en quantités égales : la descendance du test-cross comprend donc moitié de chaque phénotype."
           }
         },
         {
@@ -953,16 +927,14 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
           "paragraphText": "Méthode : écrire les génotypes avant l’échiquier : la souris grise testée est hétérozygote, la souris blanche est homozygote récessive.\nLe parent blanc ne fournit qu’un seul type de gamète.",
           "exercise": {
             "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p04_q4",
-            "type": "mcq",
-            "prompt": "La souris blanche du test-cross est :",
+            "type": "true_false",
+            "prompt": "La souris blanche utilisée dans le test-cross est hétérozygote.",
             "options": [
-              "Homozygote récessive",
-              "Hétérozygote",
-              "Homozygote dominante",
-              "Sans allèle"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "L’interprétation dit que les croisés sont l’un hétérozygote et l’autre homozygote récessif."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle est homozygote récessive ; c’est ce qui permet de lire les gamètes de l’individu testé."
           }
         },
         {
@@ -1043,29 +1015,27 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p04_q1",
-          "type": "mcq",
-          "prompt": "Le test-cross est un croisement entre un hybride F1 et :",
+          "type": "fill_words",
+          "prompt": "Le test-cross est un croisement entre un hybride F1 et un parent homozygote ___.",
           "options": [
-            "Un parent homozygote dominant",
-            "Un parent homozygote récessif",
-            "Un individu d’une autre espèce",
-            "Lui-même uniquement"
+            "récessif",
+            "dominant",
+            "codominant"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le test-cross croise l’hybride avec le parent homozygote récessif, par exemple la souris blanche."
+          "correctAnswerIndex": 0,
+          "explanation": "Le parent homozygote récessif ne fournit que des gamètes portant l’allèle récessif : la descendance révèle donc les gamètes de l’hybride."
         },
         {
           "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p04_q2",
-          "type": "mcq",
-          "prompt": "La descendance du test-cross présente une ségrégation de :",
+          "type": "fill_words",
+          "prompt": "La descendance d’un test-cross présente une ségrégation ___.",
           "options": [
-            "Un quart, un demi, un quart",
-            "Uniquement du gris",
-            "Trois quarts, un quart",
-            "Moitié, moitié"
+            "moitié, moitié",
+            "trois quarts, un quart",
+            "un quart, un demi, un quart"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le calcul des proportions du troisième croisement donne deux moitiés."
+          "correctAnswerIndex": 0,
+          "explanation": "L’hybride produit deux sortes de gamètes en quantités égales : la descendance du test-cross comprend donc moitié de chaque phénotype."
         },
         {
           "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p04_q3",
@@ -1082,16 +1052,14 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p04_q4",
-          "type": "mcq",
-          "prompt": "La souris blanche du test-cross est :",
+          "type": "true_false",
+          "prompt": "La souris blanche utilisée dans le test-cross est hétérozygote.",
           "options": [
-            "Homozygote récessive",
-            "Hétérozygote",
-            "Homozygote dominante",
-            "Sans allèle"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "L’interprétation dit que les croisés sont l’un hétérozygote et l’autre homozygote récessif."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle est homozygote récessive ; c’est ce qui permet de lire les gamètes de l’individu testé."
         },
         {
           "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p04_q5",
@@ -1173,16 +1141,14 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
           "paragraphText": "• Codominance : absence de dominance d’un phénotype sur l’autre, donnant un phénotype intermédiaire chez l’hybride.\nChez la belle de nuit, cet intermédiaire est le rose.",
           "exercise": {
             "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p05_q1",
-            "type": "mcq",
-            "prompt": "La codominance se reconnaît en F1 par :",
+            "type": "true_false",
+            "prompt": "La codominance se reconnaît en F1 par un phénotype intermédiaire entre ceux des deux parents.",
             "options": [
-              "Un phénotype intermédiaire entre les deux parents",
-              "La disparition des deux phénotypes parents sans intermédiaire",
-              "La dominance totale du rouge",
-              "Une descendance hétérogène"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L’interprétation dit que le rose apparaît car il n’y a pas de dominance du rouge sur le blanc, et inversement."
+            "explanation": "Vrai : en F2, on obtient alors un quart de rouge, un demi de rose et un quart de blanc."
           }
         },
         {
@@ -1194,16 +1160,15 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
           "paragraphText": "Le premier croisement donne uniquement des fleurs roses.\nCette descendance homogène vient de parents de souche pure, homozygotes.",
           "exercise": {
             "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p05_q2",
-            "type": "mcq",
-            "prompt": "La F1 de la belle de nuit est composée uniquement de fleurs :",
+            "type": "fill_words",
+            "prompt": "Chez la belle de nuit, le croisement de plantes à fleurs rouges et blanches donne une F1 à fleurs uniquement ___.",
             "options": [
-              "Blanches",
-              "Rouges et blanches mélangées",
-              "Roses",
-              "Rouges"
+              "roses",
+              "rouges",
+              "blanches"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Les résultats du premier croisement donnent toutes les plantes à fleurs roses."
+            "correctAnswerIndex": 0,
+            "explanation": "Avec la codominance, les deux allèles s’expriment chez l’hybride : la couleur rose est intermédiaire entre le rouge et le blanc."
           }
         },
         {
@@ -1257,16 +1222,15 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
           "paragraphText": "Piège : les plantes roses croisées entre elles ne sont pas de lignée pure.\nCe sont des hybrides hétérozygotes, ce qui explique les trois phénotypes obtenus.",
           "exercise": {
             "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p05_q5",
-            "type": "mcq",
-            "prompt": "Les plantes à fleurs roses croisées au deuxième croisement sont :",
+            "type": "fill_words",
+            "prompt": "Les plantes à fleurs roses de la belle de nuit sont ___.",
             "options": [
-              "Sans génotype",
-              "De la F1 récessive",
-              "Hétérozygotes",
-              "Homozygotes"
+              "hétérozygotes",
+              "homozygotes",
+              "haploïdes"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "L’interprétation de la F2 dit que les parents croisés sont hétérozygotes."
+            "correctAnswerIndex": 0,
+            "explanation": "Les plantes roses portent un allèle « rouge » et un allèle « blanc » : elles sont hétérozygotes."
           }
         },
         {
@@ -1326,29 +1290,26 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p05_q1",
-          "type": "mcq",
-          "prompt": "La codominance se reconnaît en F1 par :",
+          "type": "true_false",
+          "prompt": "La codominance se reconnaît en F1 par un phénotype intermédiaire entre ceux des deux parents.",
           "options": [
-            "Un phénotype intermédiaire entre les deux parents",
-            "La disparition des deux phénotypes parents sans intermédiaire",
-            "La dominance totale du rouge",
-            "Une descendance hétérogène"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L’interprétation dit que le rose apparaît car il n’y a pas de dominance du rouge sur le blanc, et inversement."
+          "explanation": "Vrai : en F2, on obtient alors un quart de rouge, un demi de rose et un quart de blanc."
         },
         {
           "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p05_q2",
-          "type": "mcq",
-          "prompt": "La F1 de la belle de nuit est composée uniquement de fleurs :",
+          "type": "fill_words",
+          "prompt": "Chez la belle de nuit, le croisement de plantes à fleurs rouges et blanches donne une F1 à fleurs uniquement ___.",
           "options": [
-            "Blanches",
-            "Rouges et blanches mélangées",
-            "Roses",
-            "Rouges"
+            "roses",
+            "rouges",
+            "blanches"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Les résultats du premier croisement donnent toutes les plantes à fleurs roses."
+          "correctAnswerIndex": 0,
+          "explanation": "Avec la codominance, les deux allèles s’expriment chez l’hybride : la couleur rose est intermédiaire entre le rouge et le blanc."
         },
         {
           "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p05_q3",
@@ -1378,16 +1339,15 @@ export const SVT_1ERE_C_L07_TRANSMISSION_CARACTERE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p05_q5",
-          "type": "mcq",
-          "prompt": "Les plantes à fleurs roses croisées au deuxième croisement sont :",
+          "type": "fill_words",
+          "prompt": "Les plantes à fleurs roses de la belle de nuit sont ___.",
           "options": [
-            "Sans génotype",
-            "De la F1 récessive",
-            "Hétérozygotes",
-            "Homozygotes"
+            "hétérozygotes",
+            "homozygotes",
+            "haploïdes"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "L’interprétation de la F2 dit que les parents croisés sont hétérozygotes."
+          "correctAnswerIndex": 0,
+          "explanation": "Les plantes roses portent un allèle « rouge » et un allèle « blanc » : elles sont hétérozygotes."
         },
         {
           "id": "premiere_c_svt_l07_transmission_caractere_hereditaire_p05_q6",

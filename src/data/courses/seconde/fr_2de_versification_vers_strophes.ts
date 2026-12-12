@@ -43,15 +43,15 @@ export const FR_2DE_PL_L06_VERSIFICATION_VERS_STROPHES: CurriculumChapter = {
           "paragraphText": "La mesure (ou mètre) d'un vers est son nombre de syllabes, appelées aussi pieds.",
           "exercise": {
             "id": "seconde_a_francais_pl_l06_versification_vers_strophes_p01_q1",
-            "type": "mcq",
-            "prompt": "Qu'appelle-t-on la mesure d'un vers ?",
+            "type": "fill_words",
+            "prompt": "La mesure d'un vers est son nombre de ___.",
             "options": [
-              "Le nombre de ses rimes",
-              "Le nombre de strophes",
-              "Son nombre de syllabes",
-              "Sa longueur en centimètres"
+              "syllabes",
+              "rimes",
+              "strophes",
+              "mots"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "On compte les syllabes prononcées."
           }
         },
@@ -85,15 +85,15 @@ export const FR_2DE_PL_L06_VERSIFICATION_VERS_STROPHES: CurriculumChapter = {
           "paragraphText": "• 10 syllabes : le décasyllabe ;\n• 8 syllabes : l'octosyllabe ;\n• 6 syllabes : l'hexasyllabe.",
           "exercise": {
             "id": "seconde_a_francais_pl_l06_versification_vers_strophes_p01_q3",
-            "type": "mcq",
-            "prompt": "Comment appelle-t-on un vers de huit syllabes ?",
+            "type": "fill_words",
+            "prompt": "Un vers de huit syllabes s'appelle un ___.",
             "options": [
-              "Un décasyllabe",
-              "Un hexasyllabe",
-              "Un alexandrin",
-              "Un octosyllabe"
+              "octosyllabe",
+              "décasyllabe",
+              "hexasyllabe",
+              "alexandrin"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Octo = huit."
           }
         },
@@ -148,16 +148,14 @@ export const FR_2DE_PL_L06_VERSIFICATION_VERS_STROPHES: CurriculumChapter = {
           "paragraphText": "La césure partage l'alexandrin en deux moitiés de 6 syllabes, appelées hémistiches.",
           "exercise": {
             "id": "seconde_a_francais_pl_l06_versification_vers_strophes_p01_q6",
-            "type": "mcq",
-            "prompt": "Comment appelle-t-on chacune des deux moitiés d'un alexandrin ?",
+            "type": "true_false",
+            "prompt": "Chacune des deux moitiés d'un alexandrin s'appelle un hémistiche.",
             "options": [
-              "Une strophe",
-              "Un tercet",
-              "Un refrain",
-              "Un hémistiche"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Hémi = moitié."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : la césure, après la 6e syllabe, sépare l'alexandrin en deux hémistiches."
           }
         },
         {
@@ -185,15 +183,15 @@ export const FR_2DE_PL_L06_VERSIFICATION_VERS_STROPHES: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_francais_pl_l06_versification_vers_strophes_p01_q1",
-          "type": "mcq",
-          "prompt": "Qu'appelle-t-on la mesure d'un vers ?",
+          "type": "fill_words",
+          "prompt": "La mesure d'un vers est son nombre de ___.",
           "options": [
-            "Le nombre de ses rimes",
-            "Le nombre de strophes",
-            "Son nombre de syllabes",
-            "Sa longueur en centimètres"
+            "syllabes",
+            "rimes",
+            "strophes",
+            "mots"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "On compte les syllabes prononcées."
         },
         {
@@ -211,15 +209,15 @@ export const FR_2DE_PL_L06_VERSIFICATION_VERS_STROPHES: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l06_versification_vers_strophes_p01_q3",
-          "type": "mcq",
-          "prompt": "Comment appelle-t-on un vers de huit syllabes ?",
+          "type": "fill_words",
+          "prompt": "Un vers de huit syllabes s'appelle un ___.",
           "options": [
-            "Un décasyllabe",
-            "Un hexasyllabe",
-            "Un alexandrin",
-            "Un octosyllabe"
+            "octosyllabe",
+            "décasyllabe",
+            "hexasyllabe",
+            "alexandrin"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Octo = huit."
         },
         {
@@ -250,16 +248,14 @@ export const FR_2DE_PL_L06_VERSIFICATION_VERS_STROPHES: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l06_versification_vers_strophes_p01_q6",
-          "type": "mcq",
-          "prompt": "Comment appelle-t-on chacune des deux moitiés d'un alexandrin ?",
+          "type": "true_false",
+          "prompt": "Chacune des deux moitiés d'un alexandrin s'appelle un hémistiche.",
           "options": [
-            "Une strophe",
-            "Un tercet",
-            "Un refrain",
-            "Un hémistiche"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Hémi = moitié."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : la césure, après la 6e syllabe, sépare l'alexandrin en deux hémistiches."
         },
         {
           "id": "seconde_a_francais_pl_l06_versification_vers_strophes_p01_q7",
@@ -324,16 +320,15 @@ export const FR_2DE_PL_L06_VERSIFICATION_VERS_STROPHES: CurriculumChapter = {
           "paragraphText": "Le e muet compte pour une syllabe quand il est suivi d'une consonne :\n« les po-ches cre-vées » : le e de « poches » compte.",
           "exercise": {
             "id": "seconde_a_francais_pl_l06_versification_vers_strophes_p02_q2",
-            "type": "mcq",
-            "prompt": "Quand le e muet compte-t-il pour une syllabe ?",
+            "type": "fill_words",
+            "prompt": "À l'intérieur du vers, le e muet compte pour une syllabe quand il est suivi d'une ___.",
             "options": [
-              "Quand il est suivi d'une voyelle",
-              "Quand il est en fin de vers",
-              "Jamais",
-              "Quand il est suivi d'une consonne"
+              "consonne",
+              "voyelle",
+              "virgule"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Po-ches-cre-vées : le e se prononce."
+            "correctAnswerIndex": 0,
+            "explanation": "Devant une consonne, le e muet se prononce : « les poches crevées » → po-ches-cre-vées. Devant une voyelle, il s'élide."
           }
         },
         {
@@ -387,13 +382,12 @@ export const FR_2DE_PL_L06_VERSIFICATION_VERS_STROPHES: CurriculumChapter = {
           "paragraphText": "La diérèse sépare en deux syllabes deux voyelles habituellement prononcées ensemble : « pas-si-on » (3 syllabes).\nElle allonge le mot et le met en valeur.",
           "exercise": {
             "id": "seconde_a_francais_pl_l06_versification_vers_strophes_p02_q5",
-            "type": "mcq",
-            "prompt": "Avec une diérèse, combien de syllabes compte le mot « passion » ?",
+            "type": "fill_words",
+            "prompt": "Avec une diérèse, le mot « passion » compte ___ syllabes.",
             "options": [
-              "Trois",
-              "Deux",
-              "Une",
-              "Quatre"
+              "trois",
+              "deux",
+              "quatre"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Pas-si-on : on sépare « i » et « on »."
@@ -408,16 +402,14 @@ export const FR_2DE_PL_L06_VERSIFICATION_VERS_STROPHES: CurriculumChapter = {
           "paragraphText": "La synérèse réunit en une seule syllabe deux voyelles qui se suivent : « hier » en 1 syllabe au lieu de « hi-er ».",
           "exercise": {
             "id": "seconde_a_francais_pl_l06_versification_vers_strophes_p02_q6",
-            "type": "mcq",
-            "prompt": "Que fait la synérèse ?",
+            "type": "true_false",
+            "prompt": "La synérèse sépare une syllabe en deux.",
             "options": [
-              "Elle réunit deux voyelles en une syllabe",
-              "Elle sépare une syllabe en deux",
-              "Elle supprime le e muet en fin de vers",
-              "Elle ajoute une rime"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Synérèse = réunion ; diérèse = séparation."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : la synérèse réunit deux voyelles en une seule syllabe ; c'est la diérèse qui les sépare."
           }
         },
         {
@@ -458,16 +450,15 @@ export const FR_2DE_PL_L06_VERSIFICATION_VERS_STROPHES: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l06_versification_vers_strophes_p02_q2",
-          "type": "mcq",
-          "prompt": "Quand le e muet compte-t-il pour une syllabe ?",
+          "type": "fill_words",
+          "prompt": "À l'intérieur du vers, le e muet compte pour une syllabe quand il est suivi d'une ___.",
           "options": [
-            "Quand il est suivi d'une voyelle",
-            "Quand il est en fin de vers",
-            "Jamais",
-            "Quand il est suivi d'une consonne"
+            "consonne",
+            "voyelle",
+            "virgule"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Po-ches-cre-vées : le e se prononce."
+          "correctAnswerIndex": 0,
+          "explanation": "Devant une consonne, le e muet se prononce : « les poches crevées » → po-ches-cre-vées. Devant une voyelle, il s'élide."
         },
         {
           "id": "seconde_a_francais_pl_l06_versification_vers_strophes_p02_q3",
@@ -497,29 +488,26 @@ export const FR_2DE_PL_L06_VERSIFICATION_VERS_STROPHES: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l06_versification_vers_strophes_p02_q5",
-          "type": "mcq",
-          "prompt": "Avec une diérèse, combien de syllabes compte le mot « passion » ?",
+          "type": "fill_words",
+          "prompt": "Avec une diérèse, le mot « passion » compte ___ syllabes.",
           "options": [
-            "Trois",
-            "Deux",
-            "Une",
-            "Quatre"
+            "trois",
+            "deux",
+            "quatre"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Pas-si-on : on sépare « i » et « on »."
         },
         {
           "id": "seconde_a_francais_pl_l06_versification_vers_strophes_p02_q6",
-          "type": "mcq",
-          "prompt": "Que fait la synérèse ?",
+          "type": "true_false",
+          "prompt": "La synérèse sépare une syllabe en deux.",
           "options": [
-            "Elle réunit deux voyelles en une syllabe",
-            "Elle sépare une syllabe en deux",
-            "Elle supprime le e muet en fin de vers",
-            "Elle ajoute une rime"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Synérèse = réunion ; diérèse = séparation."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : la synérèse réunit deux voyelles en une seule syllabe ; c'est la diérèse qui les sépare."
         },
         {
           "id": "seconde_a_francais_pl_l06_versification_vers_strophes_p02_q7",
@@ -563,15 +551,15 @@ export const FR_2DE_PL_L06_VERSIFICATION_VERS_STROPHES: CurriculumChapter = {
           "paragraphText": "L'alexandrin, ample et régulier, donne de la majesté, de la gravité ou de la solennité. C'est le vers de la tragédie classique.",
           "exercise": {
             "id": "seconde_a_francais_pl_l06_versification_vers_strophes_p03_q1",
-            "type": "mcq",
-            "prompt": "Quel effet donne habituellement l'alexandrin ?",
+            "type": "fill_words",
+            "prompt": "L'alexandrin donne habituellement une impression de majesté et de ___.",
             "options": [
-              "La légèreté et la vivacité",
-              "La rapidité et la surprise",
-              "La majesté et la gravité",
-              "Le désordre et la confusion"
+              "gravité",
+              "légèreté",
+              "confusion",
+              "vivacité"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le vers long est solennel."
           }
         },
@@ -605,15 +593,14 @@ export const FR_2DE_PL_L06_VERSIFICATION_VERS_STROPHES: CurriculumChapter = {
           "paragraphText": "Le décasyllabe est un vers très ancien : c'est celui des chansons de geste du Moyen Âge.",
           "exercise": {
             "id": "seconde_a_francais_pl_l06_versification_vers_strophes_p03_q3",
-            "type": "mcq",
-            "prompt": "De quelle époque date l'usage du décasyllabe dans les chansons de geste ?",
+            "type": "fill_words",
+            "prompt": "Le décasyllabe des chansons de geste date du ___.",
             "options": [
-              "Du XXe siècle",
-              "De l'Antiquité grecque",
-              "Du Moyen Âge",
-              "Du XXIe siècle"
+              "Moyen Âge",
+              "XXe siècle",
+              "XXIe siècle"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La Chanson de Roland est en décasyllabes."
           }
         },
@@ -689,31 +676,29 @@ export const FR_2DE_PL_L06_VERSIFICATION_VERS_STROPHES: CurriculumChapter = {
           "paragraphText": "Le grand vers de la poésie classique française est l'alexandrin, et non le décasyllabe : c'est lui qu'emploient Racine, Corneille et la plupart des poètes classiques.",
           "exercise": {
             "id": "seconde_a_francais_pl_l06_versification_vers_strophes_p03_q7",
-            "type": "mcq",
-            "prompt": "Quel est le grand vers de la poésie classique française ?",
+            "type": "true_false",
+            "prompt": "L'alexandrin est le grand vers de la poésie classique française.",
             "options": [
-              "Le décasyllabe",
-              "L'alexandrin",
-              "L'octosyllabe",
-              "Le dissyllabe"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le décasyllabe domine au Moyen Âge, l'alexandrin à l'époque classique."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : avec ses douze syllabes, c'est le vers de la tragédie et des grands poèmes classiques."
           }
         }
       ],
       "exercises": [
         {
           "id": "seconde_a_francais_pl_l06_versification_vers_strophes_p03_q1",
-          "type": "mcq",
-          "prompt": "Quel effet donne habituellement l'alexandrin ?",
+          "type": "fill_words",
+          "prompt": "L'alexandrin donne habituellement une impression de majesté et de ___.",
           "options": [
-            "La légèreté et la vivacité",
-            "La rapidité et la surprise",
-            "La majesté et la gravité",
-            "Le désordre et la confusion"
+            "gravité",
+            "légèreté",
+            "confusion",
+            "vivacité"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le vers long est solennel."
         },
         {
@@ -731,15 +716,14 @@ export const FR_2DE_PL_L06_VERSIFICATION_VERS_STROPHES: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l06_versification_vers_strophes_p03_q3",
-          "type": "mcq",
-          "prompt": "De quelle époque date l'usage du décasyllabe dans les chansons de geste ?",
+          "type": "fill_words",
+          "prompt": "Le décasyllabe des chansons de geste date du ___.",
           "options": [
-            "Du XXe siècle",
-            "De l'Antiquité grecque",
-            "Du Moyen Âge",
-            "Du XXIe siècle"
+            "Moyen Âge",
+            "XXe siècle",
+            "XXIe siècle"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La Chanson de Roland est en décasyllabes."
         },
         {
@@ -783,16 +767,14 @@ export const FR_2DE_PL_L06_VERSIFICATION_VERS_STROPHES: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l06_versification_vers_strophes_p03_q7",
-          "type": "mcq",
-          "prompt": "Quel est le grand vers de la poésie classique française ?",
+          "type": "true_false",
+          "prompt": "L'alexandrin est le grand vers de la poésie classique française.",
           "options": [
-            "Le décasyllabe",
-            "L'alexandrin",
-            "L'octosyllabe",
-            "Le dissyllabe"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le décasyllabe domine au Moyen Âge, l'alexandrin à l'époque classique."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : avec ses douze syllabes, c'est le vers de la tragédie et des grands poèmes classiques."
         }
       ]
     },
@@ -865,15 +847,14 @@ export const FR_2DE_PL_L06_VERSIFICATION_VERS_STROPHES: CurriculumChapter = {
           "paragraphText": "Le verset est un vers très long, parfois sur plusieurs lignes, inspiré des psaumes de la Bible. Il donne un souffle ample, proche du chant.",
           "exercise": {
             "id": "seconde_a_francais_pl_l06_versification_vers_strophes_p04_q3",
-            "type": "mcq",
-            "prompt": "De quels textes s'inspire le verset ?",
+            "type": "fill_words",
+            "prompt": "Le verset s'inspire des ___ de la Bible.",
             "options": [
-              "Des contes populaires",
-              "Des articles de journaux",
-              "Des psaumes de la Bible",
-              "Des fables de La Fontaine"
+              "psaumes",
+              "fables",
+              "contes"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le mot « verset » vient des textes sacrés."
           }
         },
@@ -886,15 +867,15 @@ export const FR_2DE_PL_L06_VERSIFICATION_VERS_STROPHES: CurriculumChapter = {
           "paragraphText": "Léopold Sédar Senghor écrit souvent en versets : « Femme nue, femme noire / Vêtue de ta couleur qui est vie, de ta forme qui est beauté ! »",
           "exercise": {
             "id": "seconde_a_francais_pl_l06_versification_vers_strophes_p04_q4",
-            "type": "mcq",
-            "prompt": "Quelle forme Senghor emploie-t-il souvent, par exemple dans « Femme noire » ?",
+            "type": "fill_words",
+            "prompt": "Dans « Femme noire », Senghor emploie le ___.",
             "options": [
-              "Le sonnet",
-              "Le pantoum",
-              "Le verset",
-              "La ballade"
+              "verset",
+              "sonnet",
+              "pantoum",
+              "rondeau"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Les longs versets donnent un souffle de chant."
           }
         },
@@ -949,16 +930,14 @@ export const FR_2DE_PL_L06_VERSIFICATION_VERS_STROPHES: CurriculumChapter = {
           "paragraphText": "Le vers libre n'est pas un vers sans règles : le poète travaille le rythme, les répétitions, les images et les sonorités.",
           "exercise": {
             "id": "seconde_a_francais_pl_l06_versification_vers_strophes_p04_q7",
-            "type": "mcq",
-            "prompt": "Quelle affirmation sur le vers libre est juste ?",
+            "type": "true_false",
+            "prompt": "Le vers libre est écrit au hasard, sans travail.",
             "options": [
-              "Il est écrit au hasard, sans travail",
-              "Il reste travaillé par le rythme et les images",
-              "Il compte toujours douze syllabes",
-              "Il est interdit en poésie africaine"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La liberté formelle n'empêche pas la recherche poétique."
+            "explanation": "Faux : le vers libre reste travaillé par le rythme, les sonorités et les images."
           }
         }
       ],
@@ -991,28 +970,27 @@ export const FR_2DE_PL_L06_VERSIFICATION_VERS_STROPHES: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l06_versification_vers_strophes_p04_q3",
-          "type": "mcq",
-          "prompt": "De quels textes s'inspire le verset ?",
+          "type": "fill_words",
+          "prompt": "Le verset s'inspire des ___ de la Bible.",
           "options": [
-            "Des contes populaires",
-            "Des articles de journaux",
-            "Des psaumes de la Bible",
-            "Des fables de La Fontaine"
+            "psaumes",
+            "fables",
+            "contes"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le mot « verset » vient des textes sacrés."
         },
         {
           "id": "seconde_a_francais_pl_l06_versification_vers_strophes_p04_q4",
-          "type": "mcq",
-          "prompt": "Quelle forme Senghor emploie-t-il souvent, par exemple dans « Femme noire » ?",
+          "type": "fill_words",
+          "prompt": "Dans « Femme noire », Senghor emploie le ___.",
           "options": [
-            "Le sonnet",
-            "Le pantoum",
-            "Le verset",
-            "La ballade"
+            "verset",
+            "sonnet",
+            "pantoum",
+            "rondeau"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Les longs versets donnent un souffle de chant."
         },
         {
@@ -1043,16 +1021,14 @@ export const FR_2DE_PL_L06_VERSIFICATION_VERS_STROPHES: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l06_versification_vers_strophes_p04_q7",
-          "type": "mcq",
-          "prompt": "Quelle affirmation sur le vers libre est juste ?",
+          "type": "true_false",
+          "prompt": "Le vers libre est écrit au hasard, sans travail.",
           "options": [
-            "Il est écrit au hasard, sans travail",
-            "Il reste travaillé par le rythme et les images",
-            "Il compte toujours douze syllabes",
-            "Il est interdit en poésie africaine"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La liberté formelle n'empêche pas la recherche poétique."
+          "explanation": "Faux : le vers libre reste travaillé par le rythme, les sonorités et les images."
         }
       ]
     },
@@ -1104,15 +1080,15 @@ export const FR_2DE_PL_L06_VERSIFICATION_VERS_STROPHES: CurriculumChapter = {
           "paragraphText": "Une strophe de quatre vers s'appelle un quatrain.",
           "exercise": {
             "id": "seconde_a_francais_pl_l06_versification_vers_strophes_p05_q2",
-            "type": "mcq",
-            "prompt": "Comment appelle-t-on une strophe de quatre vers ?",
+            "type": "fill_words",
+            "prompt": "Une strophe de quatre vers s'appelle un ___.",
             "options": [
-              "Un tercet",
-              "Un distique",
-              "Un quintil",
-              "Un quatrain"
+              "quatrain",
+              "tercet",
+              "distique",
+              "quintil"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "Quatrain = 4 vers."
           }
         },
@@ -1146,15 +1122,15 @@ export const FR_2DE_PL_L06_VERSIFICATION_VERS_STROPHES: CurriculumChapter = {
           "paragraphText": "Une strophe de deux vers s'appelle un distique.",
           "exercise": {
             "id": "seconde_a_francais_pl_l06_versification_vers_strophes_p05_q4",
-            "type": "mcq",
-            "prompt": "Comment appelle-t-on une strophe de deux vers ?",
+            "type": "fill_words",
+            "prompt": "Une strophe de deux vers s'appelle un ___.",
             "options": [
-              "Un dissyllabe",
-              "Un tercet",
-              "Un distique",
-              "Un monostiche"
+              "distique",
+              "tercet",
+              "dissyllabe",
+              "quatrain"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Attention : le dissyllabe est un vers de deux syllabes."
           }
         },
@@ -1167,16 +1143,14 @@ export const FR_2DE_PL_L06_VERSIFICATION_VERS_STROPHES: CurriculumChapter = {
           "paragraphText": "• 6 vers : le sizain ;\n• 8 vers : le huitain ;\n• 10 vers : le dizain.",
           "exercise": {
             "id": "seconde_a_francais_pl_l06_versification_vers_strophes_p05_q5",
-            "type": "mcq",
-            "prompt": "Comment appelle-t-on une strophe de dix vers ?",
+            "type": "true_false",
+            "prompt": "Une strophe de dix vers s'appelle un dizain.",
             "options": [
-              "Un décasyllabe",
-              "Un huitain",
-              "Un douzain",
-              "Un dizain"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le décasyllabe est un vers de 10 syllabes, le dizain une strophe de 10 vers."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : à ne pas confondre avec le décasyllabe, qui est un vers de dix syllabes."
           }
         },
         {
@@ -1238,15 +1212,15 @@ export const FR_2DE_PL_L06_VERSIFICATION_VERS_STROPHES: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l06_versification_vers_strophes_p05_q2",
-          "type": "mcq",
-          "prompt": "Comment appelle-t-on une strophe de quatre vers ?",
+          "type": "fill_words",
+          "prompt": "Une strophe de quatre vers s'appelle un ___.",
           "options": [
-            "Un tercet",
-            "Un distique",
-            "Un quintil",
-            "Un quatrain"
+            "quatrain",
+            "tercet",
+            "distique",
+            "quintil"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "Quatrain = 4 vers."
         },
         {
@@ -1264,29 +1238,27 @@ export const FR_2DE_PL_L06_VERSIFICATION_VERS_STROPHES: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l06_versification_vers_strophes_p05_q4",
-          "type": "mcq",
-          "prompt": "Comment appelle-t-on une strophe de deux vers ?",
+          "type": "fill_words",
+          "prompt": "Une strophe de deux vers s'appelle un ___.",
           "options": [
-            "Un dissyllabe",
-            "Un tercet",
-            "Un distique",
-            "Un monostiche"
+            "distique",
+            "tercet",
+            "dissyllabe",
+            "quatrain"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Attention : le dissyllabe est un vers de deux syllabes."
         },
         {
           "id": "seconde_a_francais_pl_l06_versification_vers_strophes_p05_q5",
-          "type": "mcq",
-          "prompt": "Comment appelle-t-on une strophe de dix vers ?",
+          "type": "true_false",
+          "prompt": "Une strophe de dix vers s'appelle un dizain.",
           "options": [
-            "Un décasyllabe",
-            "Un huitain",
-            "Un douzain",
-            "Un dizain"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le décasyllabe est un vers de 10 syllabes, le dizain une strophe de 10 vers."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : à ne pas confondre avec le décasyllabe, qui est un vers de dix syllabes."
         },
         {
           "id": "seconde_a_francais_pl_l06_versification_vers_strophes_p05_q6",
@@ -1364,13 +1336,13 @@ export const FR_2DE_PL_L06_VERSIFICATION_VERS_STROPHES: CurriculumChapter = {
           "paragraphText": "Le sonnet compte 14 vers : deux quatrains suivis de deux tercets.",
           "exercise": {
             "id": "seconde_a_francais_pl_l06_versification_vers_strophes_p06_q2",
-            "type": "mcq",
-            "prompt": "Combien de vers compte un sonnet ?",
+            "type": "fill_words",
+            "prompt": "Un sonnet compte ___ vers.",
             "options": [
-              "Quatorze",
-              "Douze",
-              "Seize",
-              "Dix"
+              "quatorze",
+              "douze",
+              "seize",
+              "dix"
             ],
             "correctAnswerIndex": 0,
             "explanation": "4 + 4 + 3 + 3 = 14."
@@ -1385,16 +1357,14 @@ export const FR_2DE_PL_L06_VERSIFICATION_VERS_STROPHES: CurriculumChapter = {
           "paragraphText": "Le sonnet se compose de deux quatrains suivis de deux tercets.",
           "exercise": {
             "id": "seconde_a_francais_pl_l06_versification_vers_strophes_p06_q3",
-            "type": "mcq",
-            "prompt": "Comment sont organisées les strophes d'un sonnet ?",
+            "type": "true_false",
+            "prompt": "Le sonnet classique français est formé de trois quatrains puis d'un distique.",
             "options": [
-              "Trois quatrains puis un distique",
-              "Deux quatrains puis deux tercets",
-              "Quatre tercets puis un monostiche",
-              "Deux tercets puis deux quatrains"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Les quatrains viennent d'abord, les tercets ensuite."
+            "explanation": "Faux : il compte deux quatrains puis deux tercets, soit 14 vers."
           }
         },
         {
@@ -1448,15 +1418,14 @@ export const FR_2DE_PL_L06_VERSIFICATION_VERS_STROPHES: CurriculumChapter = {
           "paragraphText": "La ballade, forme du Moyen Âge, a trois strophes et un envoi plus court, avec un vers refrain à la fin de chaque strophe.\nExemple : « Ballade des pendus » de François Villon.",
           "exercise": {
             "id": "seconde_a_francais_pl_l06_versification_vers_strophes_p06_q6",
-            "type": "mcq",
-            "prompt": "Quel élément revient à la fin de chaque strophe d'une ballade ?",
+            "type": "fill_words",
+            "prompt": "Dans une ballade, un vers ___ revient à la fin de chaque strophe.",
             "options": [
-              "Un quatrain entier",
-              "Le titre du poème",
-              "Un vers refrain",
-              "Une strophe de prose"
+              "refrain",
+              "libre",
+              "impair"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le refrain donne son unité à la ballade."
           }
         },
@@ -1498,29 +1467,27 @@ export const FR_2DE_PL_L06_VERSIFICATION_VERS_STROPHES: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l06_versification_vers_strophes_p06_q2",
-          "type": "mcq",
-          "prompt": "Combien de vers compte un sonnet ?",
+          "type": "fill_words",
+          "prompt": "Un sonnet compte ___ vers.",
           "options": [
-            "Quatorze",
-            "Douze",
-            "Seize",
-            "Dix"
+            "quatorze",
+            "douze",
+            "seize",
+            "dix"
           ],
           "correctAnswerIndex": 0,
           "explanation": "4 + 4 + 3 + 3 = 14."
         },
         {
           "id": "seconde_a_francais_pl_l06_versification_vers_strophes_p06_q3",
-          "type": "mcq",
-          "prompt": "Comment sont organisées les strophes d'un sonnet ?",
+          "type": "true_false",
+          "prompt": "Le sonnet classique français est formé de trois quatrains puis d'un distique.",
           "options": [
-            "Trois quatrains puis un distique",
-            "Deux quatrains puis deux tercets",
-            "Quatre tercets puis un monostiche",
-            "Deux tercets puis deux quatrains"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Les quatrains viennent d'abord, les tercets ensuite."
+          "explanation": "Faux : il compte deux quatrains puis deux tercets, soit 14 vers."
         },
         {
           "id": "seconde_a_francais_pl_l06_versification_vers_strophes_p06_q4",
@@ -1550,15 +1517,14 @@ export const FR_2DE_PL_L06_VERSIFICATION_VERS_STROPHES: CurriculumChapter = {
         },
         {
           "id": "seconde_a_francais_pl_l06_versification_vers_strophes_p06_q6",
-          "type": "mcq",
-          "prompt": "Quel élément revient à la fin de chaque strophe d'une ballade ?",
+          "type": "fill_words",
+          "prompt": "Dans une ballade, un vers ___ revient à la fin de chaque strophe.",
           "options": [
-            "Un quatrain entier",
-            "Le titre du poème",
-            "Un vers refrain",
-            "Une strophe de prose"
+            "refrain",
+            "libre",
+            "impair"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le refrain donne son unité à la ballade."
         },
         {

@@ -53,16 +53,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           },
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p01_q1",
-            "type": "mcq",
-            "prompt": "Pour quel entier $k$ a-t-on $-91 = 7k$ ?",
-            "options": [
-              "$13$",
-              "$-84$",
-              "$-13$",
-              "$98$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "$7 \\times (-13) = -91$. Donc $k = -13$ et 7 divise −91."
+            "type": "fill_words",
+            "prompt": "L'égalité $-91 = 7k$ est vérifiée pour l'entier $k$ = ___.",
+            "options": ["$-13$","$13$","$-84$","$98$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$7 \\times (-13) = -91$ : $7$ divise $-91$."
           }
         },
         {
@@ -96,16 +91,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           "paragraphText": "• $D(a)$ : ensemble des diviseurs de $a$ dans $\\mathbb{Z}$.\nDans $\\mathbb{Z}$, on n'oublie pas les diviseurs négatifs.\nExemple : $D(12) = \\{\\pm 1 ; \\pm 2 ; \\pm 3 ; \\pm 4 ; \\pm 6 ; \\pm 12\\}$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p01_q3",
-            "type": "mcq",
-            "prompt": "Combien d'éléments contient $D(12)$, l'ensemble des diviseurs de 12 dans $\\mathbb{Z}$ ?",
-            "options": [
-              "6",
-              "11",
-              "7",
-              "12"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "12 a 6 diviseurs positifs (1, 2, 3, 4, 6, 12) et autant de diviseurs négatifs : 12 éléments en tout."
+            "type": "true_false",
+            "prompt": "Dans $\\mathbb{Z}$, l'ensemble $D(12)$ des diviseurs de $12$ contient $12$ éléments.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $\\pm 1$, $\\pm 2$, $\\pm 3$, $\\pm 4$, $\\pm 6$ et $\\pm 12$."
           }
         },
         {
@@ -160,16 +150,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           "paragraphText": "Pour prouver que $b$ divise une expression, on la factorise par $b$.\nExemple : $6n + 15 = 3(2n + 5)$, et $2n + 5$ est un entier.\nDonc 3 divise $6n + 15$ pour tout $n \\in \\mathbb{Z}$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p01_q6",
-            "type": "mcq",
-            "prompt": "Pour tout $n \\in \\mathbb{Z}$, quel entier divise toujours $6n + 15$ ?",
-            "options": [
-              "6",
-              "3",
-              "15",
-              "2"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "$6n + 15 = 3(2n + 5)$. 6 et 2 ne conviennent pas, car $6n + 15$ est impair ; 15 ne divise pas 21 (cas $n = 1$)."
+            "type": "fill_words",
+            "prompt": "Pour tout $n \\in \\mathbb{Z}$, le nombre $6n + 15$ est toujours divisible par ___.",
+            "options": ["$3$","$6$","$15$","$2$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$6n + 15 = 3(2n + 5)$."
           }
         },
         {
@@ -208,16 +193,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p01_q1",
-          "type": "mcq",
-          "prompt": "Pour quel entier $k$ a-t-on $-91 = 7k$ ?",
-          "options": [
-            "$13$",
-            "$-84$",
-            "$-13$",
-            "$98$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "$7 \\times (-13) = -91$. Donc $k = -13$ et 7 divise −91."
+          "type": "fill_words",
+          "prompt": "L'égalité $-91 = 7k$ est vérifiée pour l'entier $k$ = ___.",
+          "options": ["$-13$","$13$","$-84$","$98$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$7 \\times (-13) = -91$ : $7$ divise $-91$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p01_q2",
@@ -234,16 +214,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p01_q3",
-          "type": "mcq",
-          "prompt": "Combien d'éléments contient $D(12)$, l'ensemble des diviseurs de 12 dans $\\mathbb{Z}$ ?",
-          "options": [
-            "6",
-            "11",
-            "7",
-            "12"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "12 a 6 diviseurs positifs (1, 2, 3, 4, 6, 12) et autant de diviseurs négatifs : 12 éléments en tout."
+          "type": "true_false",
+          "prompt": "Dans $\\mathbb{Z}$, l'ensemble $D(12)$ des diviseurs de $12$ contient $12$ éléments.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $\\pm 1$, $\\pm 2$, $\\pm 3$, $\\pm 4$, $\\pm 6$ et $\\pm 12$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p01_q4",
@@ -273,16 +248,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p01_q6",
-          "type": "mcq",
-          "prompt": "Pour tout $n \\in \\mathbb{Z}$, quel entier divise toujours $6n + 15$ ?",
-          "options": [
-            "6",
-            "3",
-            "15",
-            "2"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "$6n + 15 = 3(2n + 5)$. 6 et 2 ne conviennent pas, car $6n + 15$ est impair ; 15 ne divise pas 21 (cas $n = 1$)."
+          "type": "fill_words",
+          "prompt": "Pour tout $n \\in \\mathbb{Z}$, le nombre $6n + 15$ est toujours divisible par ___.",
+          "options": ["$3$","$6$","$15$","$2$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$6n + 15 = 3(2n + 5)$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p01_relier",
@@ -366,16 +336,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           "paragraphText": "Si $a \\mid b$ et $b \\mid a$, alors $a = b$ ou $a = -b$.\nEn effet $|a| \\leq |b|$ et $|b| \\leq |a|$, donc $|a| = |b|$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p02_q2",
-            "type": "mcq",
-            "prompt": "On sait que $a$ divise 7 et que 7 divise $a$. Que vaut $a$ ?",
-            "options": [
-              "Uniquement 7",
-              "1 ou 7",
-              "±1 ou ±7",
-              "7 ou −7"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "D'après la propriété, $a = 7$ ou $a = -7$. Les valeurs ±1 divisent 7, mais 7 ne divise pas ±1."
+            "type": "fill_words",
+            "prompt": "Si $a$ divise $7$ et $7$ divise $a$, alors $a$ vaut ___.",
+            "options": ["$7$ ou $-7$","$7$ uniquement","$1$ ou $7$","$\\pm 1$ ou $\\pm 7$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Deux entiers qui se divisent mutuellement sont égaux ou opposés."
           }
         },
         {
@@ -413,16 +378,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           },
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p02_q4",
-            "type": "mcq",
-            "prompt": "Un entier $d$ divise $n$ et $n + 4$. Que divise forcément $d$ ?",
-            "options": [
-              "$n + 2$",
-              "4",
-              "$2n + 5$",
-              "$8n + 1$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "$d$ divise la différence $(n + 4) - n = 4$. Avec $d = n = 4$, $d$ ne divise ni $n + 2 = 6$, ni $2n + 5 = 13$, ni $8n + 1 = 33$."
+            "type": "fill_words",
+            "prompt": "Si un entier $d$ divise $n$ et $n + 4$, alors $d$ divise forcément ___.",
+            "options": ["$4$","$n + 2$","$2n + 5$","$8n + 1$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$d$ divise la différence $(n + 4) - n = 4$."
           }
         },
         {
@@ -434,16 +394,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           "paragraphText": "Si $d$ divise une somme $b + c$, il ne divise pas forcément $b$ ni $c$.\nContre-exemple : 5 divise $2 + 3$, mais 5 ne divise ni 2 ni 3.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p02_q5",
-            "type": "mcq",
-            "prompt": "Quelle affirmation est fausse ?",
-            "options": [
-              "Si $d \\mid b$ et $d \\mid c$, alors $d \\mid b - c$.",
-              "Si $d \\mid b$, alors $d \\mid 7b$.",
-              "Si $d \\mid b + c$, alors $d \\mid b$.",
-              "Si $d \\mid b$ et $d \\mid c$, alors $d \\mid 2b + 3c$."
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "5 divise $2 + 3$ sans diviser 2. Les trois autres affirmations sont des combinaisons linéaires, donc vraies."
+            "type": "true_false",
+            "prompt": "Si un entier $d$ divise $b + c$, alors $d$ divise $b$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : $2$ divise $3 + 5 = 8$ mais ne divise pas $3$."
           }
         },
         {
@@ -558,16 +513,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p02_q2",
-          "type": "mcq",
-          "prompt": "On sait que $a$ divise 7 et que 7 divise $a$. Que vaut $a$ ?",
-          "options": [
-            "Uniquement 7",
-            "1 ou 7",
-            "±1 ou ±7",
-            "7 ou −7"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "D'après la propriété, $a = 7$ ou $a = -7$. Les valeurs ±1 divisent 7, mais 7 ne divise pas ±1."
+          "type": "fill_words",
+          "prompt": "Si $a$ divise $7$ et $7$ divise $a$, alors $a$ vaut ___.",
+          "options": ["$7$ ou $-7$","$7$ uniquement","$1$ ou $7$","$\\pm 1$ ou $\\pm 7$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Deux entiers qui se divisent mutuellement sont égaux ou opposés."
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p02_q3",
@@ -584,29 +534,19 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p02_q4",
-          "type": "mcq",
-          "prompt": "Un entier $d$ divise $n$ et $n + 4$. Que divise forcément $d$ ?",
-          "options": [
-            "$n + 2$",
-            "4",
-            "$2n + 5$",
-            "$8n + 1$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "$d$ divise la différence $(n + 4) - n = 4$. Avec $d = n = 4$, $d$ ne divise ni $n + 2 = 6$, ni $2n + 5 = 13$, ni $8n + 1 = 33$."
+          "type": "fill_words",
+          "prompt": "Si un entier $d$ divise $n$ et $n + 4$, alors $d$ divise forcément ___.",
+          "options": ["$4$","$n + 2$","$2n + 5$","$8n + 1$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$d$ divise la différence $(n + 4) - n = 4$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p02_q5",
-          "type": "mcq",
-          "prompt": "Quelle affirmation est fausse ?",
-          "options": [
-            "Si $d \\mid b$ et $d \\mid c$, alors $d \\mid b - c$.",
-            "Si $d \\mid b$, alors $d \\mid 7b$.",
-            "Si $d \\mid b + c$, alors $d \\mid b$.",
-            "Si $d \\mid b$ et $d \\mid c$, alors $d \\mid 2b + 3c$."
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "5 divise $2 + 3$ sans diviser 2. Les trois autres affirmations sont des combinaisons linéaires, donc vraies."
+          "type": "true_false",
+          "prompt": "Si un entier $d$ divise $b + c$, alors $d$ divise $b$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : $2$ divise $3 + 5 = 8$ mais ne divise pas $3$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p02_q6",
@@ -707,16 +647,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           "paragraphText": "Soit $a \\in \\mathbb{N}$ et $b \\in \\mathbb{N}^{*}$.\nIl existe un unique couple $(q ; r)$ tel que $a = bq + r$ et $0 \\leq r < b$.\n• $q$ est le quotient, $r$ est le reste.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p03_q1",
-            "type": "mcq",
-            "prompt": "Quels sont le quotient et le reste de la division euclidienne de 72 par 5 ?",
-            "options": [
-              "$q = 14$ et $r = 2$",
-              "$q = 13$ et $r = 7$",
-              "$q = 15$ et $r = -3$",
-              "$q = 14$ et $r = 0{,}4$"
-            ],
+            "type": "fill_words",
+            "prompt": "La division euclidienne de $72$ par $5$ donne ___.",
+            "options": ["$q = 14$ et $r = 2$","$q = 13$ et $r = 7$","$q = 15$ et $r = -3$"],
             "correctAnswerIndex": 0,
-            "explanation": "$72 = 5 \\times 14 + 2$ et $0 \\leq 2 < 5$. Les autres couples ne respectent pas $0 \\leq r < 5$ ou ne sont pas entiers."
+            "explanation": "$72 = 5 \\times 14 + 2$ avec $0 \\leq 2 < 5$."
           }
         },
         {
@@ -750,16 +685,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           "konanTip": "Le PDF dit « toujours positif » : il faut lire « positif ou nul », car le reste peut valoir 0.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p03_q3",
-            "type": "mcq",
-            "prompt": "Quels sont les restes possibles dans une division euclidienne par −6 ?",
-            "options": [
-              "De −5 à 0",
-              "0, 1, 2, 3, 4 et 5",
-              "De −5 à 5",
-              "1, 2, 3, 4, 5 et 6"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le reste vérifie $0 \\leq r < |-6| = 6$ : il vaut 0, 1, 2, 3, 4 ou 5."
+            "type": "true_false",
+            "prompt": "Dans une division euclidienne par $-6$, les restes possibles sont $0$, $1$, $2$, $3$, $4$ et $5$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le reste vérifie $0 \\leq r < |-6| = 6$."
           }
         },
         {
@@ -792,16 +722,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           "paragraphText": "$-161 = -12 \\times 13 - 5$ n'est pas une division euclidienne : le reste est négatif.\nOn retire 13 au produit et on l'ajoute au reste : $-161 = -13 \\times 13 + 8$.\nCette fois $0 \\leq 8 < 13$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p03_q5",
-            "type": "mcq",
-            "prompt": "Quel est le reste de la division euclidienne de −161 par 13 ?",
-            "options": [
-              "8",
-              "−5",
-              "5",
-              "12"
-            ],
+            "type": "fill_words",
+            "prompt": "Le reste de la division euclidienne de $-161$ par $13$ est ___.",
+            "options": ["$8$","$-5$","$5$","$12$"],
             "correctAnswerIndex": 0,
-            "explanation": "$-13 \\times 13 = -169$ et $-169 + 8 = -161$, avec $0 \\leq 8 < 13$."
+            "explanation": "$-161 = 13 \\times (-13) + 8$ avec $0 \\leq 8 < 13$."
           }
         },
         {
@@ -903,16 +828,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p03_q1",
-          "type": "mcq",
-          "prompt": "Quels sont le quotient et le reste de la division euclidienne de 72 par 5 ?",
-          "options": [
-            "$q = 14$ et $r = 2$",
-            "$q = 13$ et $r = 7$",
-            "$q = 15$ et $r = -3$",
-            "$q = 14$ et $r = 0{,}4$"
-          ],
+          "type": "fill_words",
+          "prompt": "La division euclidienne de $72$ par $5$ donne ___.",
+          "options": ["$q = 14$ et $r = 2$","$q = 13$ et $r = 7$","$q = 15$ et $r = -3$"],
           "correctAnswerIndex": 0,
-          "explanation": "$72 = 5 \\times 14 + 2$ et $0 \\leq 2 < 5$. Les autres couples ne respectent pas $0 \\leq r < 5$ ou ne sont pas entiers."
+          "explanation": "$72 = 5 \\times 14 + 2$ avec $0 \\leq 2 < 5$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p03_q2",
@@ -929,16 +849,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p03_q3",
-          "type": "mcq",
-          "prompt": "Quels sont les restes possibles dans une division euclidienne par −6 ?",
-          "options": [
-            "De −5 à 0",
-            "0, 1, 2, 3, 4 et 5",
-            "De −5 à 5",
-            "1, 2, 3, 4, 5 et 6"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le reste vérifie $0 \\leq r < |-6| = 6$ : il vaut 0, 1, 2, 3, 4 ou 5."
+          "type": "true_false",
+          "prompt": "Dans une division euclidienne par $-6$, les restes possibles sont $0$, $1$, $2$, $3$, $4$ et $5$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le reste vérifie $0 \\leq r < |-6| = 6$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p03_q4",
@@ -955,16 +870,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p03_q5",
-          "type": "mcq",
-          "prompt": "Quel est le reste de la division euclidienne de −161 par 13 ?",
-          "options": [
-            "8",
-            "−5",
-            "5",
-            "12"
-          ],
+          "type": "fill_words",
+          "prompt": "Le reste de la division euclidienne de $-161$ par $13$ est ___.",
+          "options": ["$8$","$-5$","$5$","$12$"],
           "correctAnswerIndex": 0,
-          "explanation": "$-13 \\times 13 = -169$ et $-169 + 8 = -161$, avec $0 \\leq 8 < 13$."
+          "explanation": "$-161 = 13 \\times (-13) + 8$ avec $0 \\leq 8 < 13$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p03_q6",
@@ -1065,16 +975,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           "paragraphText": "Soit $n \\in \\mathbb{N}^{*}$.\n• Congruence : $a$ est congru à $b$ modulo $n$ si $n$ divise $a - b$.\nExemple : $23 \\equiv 3 \\; [5]$, car $23 - 3 = 20$ est un multiple de 5.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p04_q1",
-            "type": "mcq",
-            "prompt": "Quelle congruence est vraie ?",
-            "options": [
-              "$23 \\equiv 4 \\; [5]$",
-              "$39 \\equiv -1 \\; [8]$",
-              "$17 \\equiv 2 \\; [4]$",
-              "$10 \\equiv 3 \\; [6]$"
-            ],
+            "type": "true_false",
+            "prompt": "On a $23 \\equiv 4 \\; [5]$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "$39 - (-1) = 40 = 5 \\times 8$. Les autres différences (19, 15 et 7) ne sont pas multiples du module."
+            "explanation": "Faux : $23 - 4 = 19$ n'est pas un multiple de $5$ ; en fait $23 \\equiv 3 \\; [5]$."
           }
         },
         {
@@ -1086,16 +991,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           "paragraphText": "On note $a \\equiv b \\; [n]$ ou $a \\equiv b \\pmod{n}$.\nDire que $n$ divise $a - b$, c'est écrire $a - b = kn$.\nDonc $a \\equiv b \\; [n] \\iff a = b + kn$, avec $k \\in \\mathbb{Z}$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p04_q2",
-            "type": "mcq",
-            "prompt": "L'écriture $x \\equiv 6 \\; [8]$ équivaut à :",
-            "options": [
-              "$x = 8 + 6k$, $k \\in \\mathbb{Z}$",
-              "$x = 6k$, $k \\in \\mathbb{Z}$",
-              "$x = 6 + 8k$, $k \\in \\mathbb{Z}$",
-              "$x - 8 = 6$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "$8 \\mid x - 6$, donc $x - 6 = 8k$, soit $x = 6 + 8k$ avec $k \\in \\mathbb{Z}$."
+            "type": "fill_words",
+            "prompt": "L'écriture $x \\equiv 6 \\; [8]$ équivaut à : il existe $k \\in \\mathbb{Z}$ tel que ___.",
+            "options": ["$x = 6 + 8k$","$x = 8 + 6k$","$x = 6k$","$x = 48k$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$x \\equiv 6 \\; [8]$ signifie que $x - 6$ est un multiple de $8$."
           }
         },
         {
@@ -1128,16 +1028,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           "paragraphText": "Si $a \\equiv b \\; [n]$ et $0 \\leq b < n$, alors $b$ est le reste de la division de $a$ par $n$.\nSi $b$ est trop grand, on lui retire des multiples de $n$ jusqu'à tomber entre 0 et $n - 1$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p04_q4",
-            "type": "mcq",
-            "prompt": "On sait que $a \\equiv 18 \\; [7]$. Quel est le reste de la division de $a$ par 7 ?",
-            "options": [
-              "18",
-              "11",
-              "3",
-              "4"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "$18 = 2 \\times 7 + 4$, donc $a \\equiv 4 \\; [7]$ avec $0 \\leq 4 < 7$. 18 et 11 sont trop grands pour être un reste."
+            "type": "fill_words",
+            "prompt": "Si $a \\equiv 18 \\; [7]$, le reste de la division de $a$ par $7$ est ___.",
+            "options": ["$4$","$18$","$11$","$3$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$18 = 7 \\times 2 + 4$, donc $a \\equiv 4 \\; [7]$ avec $0 \\leq 4 < 7$."
           }
         },
         {
@@ -1260,29 +1155,19 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p04_q1",
-          "type": "mcq",
-          "prompt": "Quelle congruence est vraie ?",
-          "options": [
-            "$23 \\equiv 4 \\; [5]$",
-            "$39 \\equiv -1 \\; [8]$",
-            "$17 \\equiv 2 \\; [4]$",
-            "$10 \\equiv 3 \\; [6]$"
-          ],
+          "type": "true_false",
+          "prompt": "On a $23 \\equiv 4 \\; [5]$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "$39 - (-1) = 40 = 5 \\times 8$. Les autres différences (19, 15 et 7) ne sont pas multiples du module."
+          "explanation": "Faux : $23 - 4 = 19$ n'est pas un multiple de $5$ ; en fait $23 \\equiv 3 \\; [5]$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p04_q2",
-          "type": "mcq",
-          "prompt": "L'écriture $x \\equiv 6 \\; [8]$ équivaut à :",
-          "options": [
-            "$x = 8 + 6k$, $k \\in \\mathbb{Z}$",
-            "$x = 6k$, $k \\in \\mathbb{Z}$",
-            "$x = 6 + 8k$, $k \\in \\mathbb{Z}$",
-            "$x - 8 = 6$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "$8 \\mid x - 6$, donc $x - 6 = 8k$, soit $x = 6 + 8k$ avec $k \\in \\mathbb{Z}$."
+          "type": "fill_words",
+          "prompt": "L'écriture $x \\equiv 6 \\; [8]$ équivaut à : il existe $k \\in \\mathbb{Z}$ tel que ___.",
+          "options": ["$x = 6 + 8k$","$x = 8 + 6k$","$x = 6k$","$x = 48k$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$x \\equiv 6 \\; [8]$ signifie que $x - 6$ est un multiple de $8$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p04_q3",
@@ -1299,16 +1184,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p04_q4",
-          "type": "mcq",
-          "prompt": "On sait que $a \\equiv 18 \\; [7]$. Quel est le reste de la division de $a$ par 7 ?",
-          "options": [
-            "18",
-            "11",
-            "3",
-            "4"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "$18 = 2 \\times 7 + 4$, donc $a \\equiv 4 \\; [7]$ avec $0 \\leq 4 < 7$. 18 et 11 sont trop grands pour être un reste."
+          "type": "fill_words",
+          "prompt": "Si $a \\equiv 18 \\; [7]$, le reste de la division de $a$ par $7$ est ___.",
+          "options": ["$4$","$18$","$11$","$3$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$18 = 7 \\times 2 + 4$, donc $a \\equiv 4 \\; [7]$ avec $0 \\leq 4 < 7$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p04_q5",
@@ -1428,16 +1308,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           "paragraphText": "Si $a \\equiv b \\; [n]$ et $c \\equiv d \\; [n]$, alors $a + c \\equiv b + d \\; [n]$.\nOn ajoute les restes, puis on ramène le résultat entre 0 et $n - 1$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p05_q1",
-            "type": "mcq",
-            "prompt": "Dans la division par 17, $m$ a pour reste 8 et $n$ a pour reste 12. Quel est le reste de $m + n$ ?",
-            "options": [
-              "20",
-              "4",
-              "2",
-              "3"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "$m + n \\equiv 8 + 12 = 20 \\equiv 3 \\; [17]$. 20 n'est pas un reste, car $20 \\geq 17$."
+            "type": "fill_words",
+            "prompt": "Dans la division par $17$, $m$ a pour reste $8$ et $n$ pour reste $12$. Le reste de $m + n$ est ___.",
+            "options": ["$3$","$20$","$4$","$2$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$m + n \\equiv 20 \\equiv 3 \\; [17]$."
           }
         },
         {
@@ -1470,16 +1345,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           "paragraphText": "Si $a \\equiv b \\; [n]$, alors $a^{k} \\equiv b^{k} \\; [n]$ pour tout $k \\in \\mathbb{N}^{*}$.\nC'est la multiplication répétée $k$ fois.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p05_q3",
-            "type": "mcq",
-            "prompt": "Avec $m \\equiv 8 \\; [17]$, quel est le reste de $m^{2}$ dans la division par 17 ?",
-            "options": [
-              "13",
-              "64",
-              "16",
-              "4"
-            ],
+            "type": "fill_words",
+            "prompt": "Si $m \\equiv 8 \\; [17]$, le reste de $m^2$ dans la division par $17$ est ___.",
+            "options": ["$13$","$64$","$16$","$4$"],
             "correctAnswerIndex": 0,
-            "explanation": "$m^{2} \\equiv 8^{2} = 64 = 3 \\times 17 + 13$, donc le reste est 13."
+            "explanation": "$m^2 \\equiv 64 = 3 \\times 17 + 13$, donc le reste est $13$."
           }
         },
         {
@@ -1533,16 +1403,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           "paragraphText": "$51 \\equiv 3 \\; [8]$, donc $51^{4} \\equiv 3^{4} \\; [8]$.\n$3^{4} = 81 = 10 \\times 8 + 1$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p05_q6",
-            "type": "mcq",
-            "prompt": "Quel est le reste de $51^{4}$ dans la division par 8 ?",
-            "options": [
-              "81",
-              "1",
-              "3",
-              "4"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "$51^{4} \\equiv 3^{4} = 81 \\equiv 1 \\; [8]$."
+            "type": "true_false",
+            "prompt": "Le reste de $51^4$ dans la division par $8$ est $1$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $51 \\equiv 3 \\; [8]$ et $3^2 = 9 \\equiv 1$, donc $51^4 \\equiv 1^2 = 1 \\; [8]$."
           }
         },
         {
@@ -1624,16 +1489,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p05_q1",
-          "type": "mcq",
-          "prompt": "Dans la division par 17, $m$ a pour reste 8 et $n$ a pour reste 12. Quel est le reste de $m + n$ ?",
-          "options": [
-            "20",
-            "4",
-            "2",
-            "3"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "$m + n \\equiv 8 + 12 = 20 \\equiv 3 \\; [17]$. 20 n'est pas un reste, car $20 \\geq 17$."
+          "type": "fill_words",
+          "prompt": "Dans la division par $17$, $m$ a pour reste $8$ et $n$ pour reste $12$. Le reste de $m + n$ est ___.",
+          "options": ["$3$","$20$","$4$","$2$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$m + n \\equiv 20 \\equiv 3 \\; [17]$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p05_q2",
@@ -1650,16 +1510,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p05_q3",
-          "type": "mcq",
-          "prompt": "Avec $m \\equiv 8 \\; [17]$, quel est le reste de $m^{2}$ dans la division par 17 ?",
-          "options": [
-            "13",
-            "64",
-            "16",
-            "4"
-          ],
+          "type": "fill_words",
+          "prompt": "Si $m \\equiv 8 \\; [17]$, le reste de $m^2$ dans la division par $17$ est ___.",
+          "options": ["$13$","$64$","$16$","$4$"],
           "correctAnswerIndex": 0,
-          "explanation": "$m^{2} \\equiv 8^{2} = 64 = 3 \\times 17 + 13$, donc le reste est 13."
+          "explanation": "$m^2 \\equiv 64 = 3 \\times 17 + 13$, donc le reste est $13$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p05_q4",
@@ -1689,16 +1544,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p05_q6",
-          "type": "mcq",
-          "prompt": "Quel est le reste de $51^{4}$ dans la division par 8 ?",
-          "options": [
-            "81",
-            "1",
-            "3",
-            "4"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "$51^{4} \\equiv 3^{4} = 81 \\equiv 1 \\; [8]$."
+          "type": "true_false",
+          "prompt": "Le reste de $51^4$ dans la division par $8$ est $1$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $51 \\equiv 3 \\; [8]$ et $3^2 = 9 \\equiv 1$, donc $51^4 \\equiv 1^2 = 1 \\; [8]$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p05_q7",
@@ -1791,16 +1641,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           "paragraphText": "Soit $b \\geq 2$. Tout entier naturel non nul s'écrit de façon unique en base $b$.\n• Chiffres autorisés : les entiers $a_{k}$ tels que $0 \\leq a_{k} < b$.\nEn base 8, on n'utilise donc que les chiffres de 0 à 7.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p06_q1",
-            "type": "mcq",
-            "prompt": "Laquelle de ces écritures n'est pas valable en base 8 ?",
-            "options": [
-              "1027",
-              "1029",
-              "7770",
-              "10254"
-            ],
+            "type": "true_false",
+            "prompt": "L'écriture $1029$ est valable en base $8$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "Le chiffre 9 n'existe pas en base 8, puisque les chiffres vont de 0 à 7."
+            "explanation": "Faux : en base $8$, les chiffres vont de $0$ à $7$ ; le chiffre $9$ est interdit."
           }
         },
         {
@@ -1834,16 +1679,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           "konanTip": "Vérifie toujours en reconvertissant : 8 + 4 + 0 + 1 = 13.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p06_q3",
-            "type": "mcq",
-            "prompt": "Quelle est l'écriture de 13 en base 2 ?",
-            "options": [
-              "1101",
-              "1011",
-              "111",
-              "1110"
-            ],
+            "type": "fill_words",
+            "prompt": "En base $2$, le nombre $13$ s'écrit ___.",
+            "options": ["$1101$","$1011$","$111$","$1110$"],
             "correctAnswerIndex": 0,
-            "explanation": "$1101_{2} = 8 + 4 + 1 = 13$. 1011 vaut 11 : c'est la lecture dans le mauvais sens."
+            "explanation": "$13 = 8 + 4 + 1 = 1 \\times 2^3 + 1 \\times 2^2 + 0 \\times 2 + 1$."
           }
         },
         {
@@ -1876,16 +1716,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           "paragraphText": "• Base 16 (hexadécimale) : chiffres 0 à 9, puis A = 10, B = 11, C = 12, D = 13, E = 14, F = 15.\nExemple : $2F_{16} = 2 \\times 16 + 15$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p06_q5",
-            "type": "mcq",
-            "prompt": "Quelle est la valeur décimale de $2F_{16}$ ?",
-            "options": [
-              "215",
-              "47",
-              "32",
-              "45"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "$2 \\times 16 + 15 = 47$."
+            "type": "fill_words",
+            "prompt": "En base $10$, le nombre $2F_{16}$ vaut ___.",
+            "options": ["$47$","$215$","$32$","$45$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$F = 15$, donc $2F_{16} = 2 \\times 16 + 15 = 47$."
           }
         },
         {
@@ -1992,16 +1827,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p06_q1",
-          "type": "mcq",
-          "prompt": "Laquelle de ces écritures n'est pas valable en base 8 ?",
-          "options": [
-            "1027",
-            "1029",
-            "7770",
-            "10254"
-          ],
+          "type": "true_false",
+          "prompt": "L'écriture $1029$ est valable en base $8$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "Le chiffre 9 n'existe pas en base 8, puisque les chiffres vont de 0 à 7."
+          "explanation": "Faux : en base $8$, les chiffres vont de $0$ à $7$ ; le chiffre $9$ est interdit."
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p06_q2",
@@ -2018,16 +1848,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p06_q3",
-          "type": "mcq",
-          "prompt": "Quelle est l'écriture de 13 en base 2 ?",
-          "options": [
-            "1101",
-            "1011",
-            "111",
-            "1110"
-          ],
+          "type": "fill_words",
+          "prompt": "En base $2$, le nombre $13$ s'écrit ___.",
+          "options": ["$1101$","$1011$","$111$","$1110$"],
           "correctAnswerIndex": 0,
-          "explanation": "$1101_{2} = 8 + 4 + 1 = 13$. 1011 vaut 11 : c'est la lecture dans le mauvais sens."
+          "explanation": "$13 = 8 + 4 + 1 = 1 \\times 2^3 + 1 \\times 2^2 + 0 \\times 2 + 1$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p06_q4",
@@ -2044,16 +1869,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p06_q5",
-          "type": "mcq",
-          "prompt": "Quelle est la valeur décimale de $2F_{16}$ ?",
-          "options": [
-            "215",
-            "47",
-            "32",
-            "45"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "$2 \\times 16 + 15 = 47$."
+          "type": "fill_words",
+          "prompt": "En base $10$, le nombre $2F_{16}$ vaut ___.",
+          "options": ["$47$","$215$","$32$","$45$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$F = 15$, donc $2F_{16} = 2 \\times 16 + 15 = 47$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p06_q6",
@@ -2159,16 +1979,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           "paragraphText": "On écrit $x = \\sum_{k=0}^{p} \\gamma_{k} 10^{k}$.\nPour un critère modulo $n$, on cherche le reste de $10^{k}$ modulo $n$.\nExemple : $10 \\equiv 1 \\; [9]$, donc $10^{k} \\equiv 1^{k} \\; [9]$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p07_q1",
-            "type": "mcq",
-            "prompt": "Pour tout $k \\in \\mathbb{N}$, à quoi $10^{k}$ est-il congru modulo 9 ?",
-            "options": [
-              "0",
-              "10",
-              "1",
-              "$k$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "$10 = 9 + 1 \\equiv 1 \\; [9]$, donc $10^{k} \\equiv 1^{k} = 1 \\; [9]$."
+            "type": "fill_words",
+            "prompt": "Pour tout $k \\in \\mathbb{N}$, $10^k$ est congru à ___ modulo $9$.",
+            "options": ["$1$","$0$","$10$","$k$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$10 \\equiv 1 \\; [9]$, donc $10^k \\equiv 1^k = 1 \\; [9]$."
           }
         },
         {
@@ -2201,16 +2016,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           "paragraphText": "Comme $10^{k} \\equiv 1$ modulo 3 et modulo 9, un nombre est congru à la somme de ses chiffres.\n• Divisible par 3 (ou par 9) si la somme de tous ses chiffres l'est.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p07_q3",
-            "type": "mcq",
-            "prompt": "Lequel de ces nombres est divisible par 9 ?",
-            "options": [
-              "4521",
-              "4517",
-              "4529",
-              "4527"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "$4 + 5 + 2 + 7 = 18$, multiple de 9. Les autres sommes valent 12, 17 et 20."
+            "type": "fill_words",
+            "prompt": "Parmi $4521$, $4517$, $4529$ et $4527$, le nombre divisible par $9$ est ___.",
+            "options": ["$4527$","$4521$","$4517$","$4529$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$4 + 5 + 2 + 7 = 18$, multiple de $9$."
           }
         },
         {
@@ -2222,16 +2032,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           "paragraphText": "La somme porte sur tous les chiffres, unités comprises : le PDF oublie $\\gamma_{0}$ pour 9.\nContre-exemple : 18 est divisible par 9, mais 1 seul ne l'est pas.\nDivisible par 3 ne veut pas dire divisible par 9.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p07_q4",
-            "type": "mcq",
-            "prompt": "La somme des chiffres de 1236 vaut 12. Ce nombre est :",
-            "options": [
-              "divisible par 3, mais pas par 9",
-              "divisible par 9",
-              "divisible ni par 3 ni par 9",
-              "divisible par 9, mais pas par 3"
-            ],
+            "type": "true_false",
+            "prompt": "La somme des chiffres de $1236$ vaut $12$ : ce nombre est divisible par $3$, mais pas par $9$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "12 est multiple de 3, mais pas de 9. Un multiple de 9 est toujours multiple de 3, donc la dernière option est impossible."
+            "explanation": "Vrai : $12$ est un multiple de $3$, mais pas de $9$."
           }
         },
         {
@@ -2338,16 +2143,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p07_q1",
-          "type": "mcq",
-          "prompt": "Pour tout $k \\in \\mathbb{N}$, à quoi $10^{k}$ est-il congru modulo 9 ?",
-          "options": [
-            "0",
-            "10",
-            "1",
-            "$k$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "$10 = 9 + 1 \\equiv 1 \\; [9]$, donc $10^{k} \\equiv 1^{k} = 1 \\; [9]$."
+          "type": "fill_words",
+          "prompt": "Pour tout $k \\in \\mathbb{N}$, $10^k$ est congru à ___ modulo $9$.",
+          "options": ["$1$","$0$","$10$","$k$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$10 \\equiv 1 \\; [9]$, donc $10^k \\equiv 1^k = 1 \\; [9]$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p07_q2",
@@ -2364,29 +2164,19 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p07_q3",
-          "type": "mcq",
-          "prompt": "Lequel de ces nombres est divisible par 9 ?",
-          "options": [
-            "4521",
-            "4517",
-            "4529",
-            "4527"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "$4 + 5 + 2 + 7 = 18$, multiple de 9. Les autres sommes valent 12, 17 et 20."
+          "type": "fill_words",
+          "prompt": "Parmi $4521$, $4517$, $4529$ et $4527$, le nombre divisible par $9$ est ___.",
+          "options": ["$4527$","$4521$","$4517$","$4529$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$4 + 5 + 2 + 7 = 18$, multiple de $9$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p07_q4",
-          "type": "mcq",
-          "prompt": "La somme des chiffres de 1236 vaut 12. Ce nombre est :",
-          "options": [
-            "divisible par 3, mais pas par 9",
-            "divisible par 9",
-            "divisible ni par 3 ni par 9",
-            "divisible par 9, mais pas par 3"
-          ],
+          "type": "true_false",
+          "prompt": "La somme des chiffres de $1236$ vaut $12$ : ce nombre est divisible par $3$, mais pas par $9$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "12 est multiple de 3, mais pas de 9. Un multiple de 9 est toujours multiple de 3, donc la dernière option est impossible."
+          "explanation": "Vrai : $12$ est un multiple de $3$, mais pas de $9$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p07_q5",
@@ -2508,16 +2298,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           "paragraphText": "• 1 n'est pas premier : il n'a qu'un seul diviseur positif.\n• 0 n'est pas premier : il a une infinité de diviseurs.\n• 2 est le seul nombre premier pair.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p08_q2",
-            "type": "mcq",
-            "prompt": "Quelle affirmation est vraie ?",
-            "options": [
-              "1 est premier",
-              "2 est le seul nombre premier pair",
-              "Tout nombre impair est premier",
-              "0 est premier"
-            ],
+            "type": "true_false",
+            "prompt": "Le nombre $1$ est un nombre premier.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "Tout autre nombre pair est divisible par 2, donc a au moins trois diviseurs positifs. 9 est impair mais pas premier."
+            "explanation": "Faux : un nombre premier a exactement deux diviseurs positifs ; $1$ n'en a qu'un."
           }
         },
         {
@@ -2529,16 +2314,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           "paragraphText": "Si $n > 1$ n'est pas premier, il a un diviseur premier $p$ tel que $p \\leq \\sqrt{n}$.\nOn teste donc seulement les nombres premiers inférieurs ou égaux à $\\sqrt{n}$.\nSi aucun ne divise $n$, alors $n$ est premier.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p08_q3",
-            "type": "mcq",
-            "prompt": "On a $\\sqrt{221} \\approx 14{,}9$. Quel est le plus petit diviseur premier de 221 ?",
-            "options": [
-              "13",
-              "17",
-              "11",
-              "221 est premier"
-            ],
+            "type": "fill_words",
+            "prompt": "On a $\\sqrt{221} \\approx 14{,}9$. Le plus petit diviseur premier de $221$ est ___.",
+            "options": ["$13$","$17$","$11$","$7$"],
             "correctAnswerIndex": 0,
-            "explanation": "$221 = 13 \\times 17$. On teste 2, 3, 5, 7 et 11 sans succès, puis 13 divise 221."
+            "explanation": "$221 = 13 \\times 17$ ; $2$, $3$, $5$, $7$ et $11$ ne divisent pas $221$."
           }
         },
         {
@@ -2550,16 +2330,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           "paragraphText": "$\\sqrt{983} \\approx 31{,}35$.\nOn teste 2, 3, 5, 7, 11, 13, 17, 19, 23, 29 et 31 : aucun ne divise 983.\nDonc 983 est premier.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p08_q4",
-            "type": "mcq",
-            "prompt": "Pour montrer que 983 est premier, jusqu'à quel nombre premier faut-il tester ?",
-            "options": [
-              "29",
-              "37",
-              "31",
-              "983"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "31 est le plus grand nombre premier inférieur ou égal à $\\sqrt{983} \\approx 31{,}35$. 37 est trop grand, et 29 ne suffit pas."
+            "type": "fill_words",
+            "prompt": "Pour montrer que $983$ est premier ($\\sqrt{983} \\approx 31{,}4$), on teste les nombres premiers jusqu'à ___.",
+            "options": ["$31$","$29$","$37$","$983$"],
+            "correctAnswerIndex": 0,
+            "explanation": "On teste les nombres premiers $p$ tels que $p^2 \\leq 983$ ; le dernier est $31$."
           }
         },
         {
@@ -2695,42 +2470,27 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p08_q2",
-          "type": "mcq",
-          "prompt": "Quelle affirmation est vraie ?",
-          "options": [
-            "1 est premier",
-            "2 est le seul nombre premier pair",
-            "Tout nombre impair est premier",
-            "0 est premier"
-          ],
+          "type": "true_false",
+          "prompt": "Le nombre $1$ est un nombre premier.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "Tout autre nombre pair est divisible par 2, donc a au moins trois diviseurs positifs. 9 est impair mais pas premier."
+          "explanation": "Faux : un nombre premier a exactement deux diviseurs positifs ; $1$ n'en a qu'un."
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p08_q3",
-          "type": "mcq",
-          "prompt": "On a $\\sqrt{221} \\approx 14{,}9$. Quel est le plus petit diviseur premier de 221 ?",
-          "options": [
-            "13",
-            "17",
-            "11",
-            "221 est premier"
-          ],
+          "type": "fill_words",
+          "prompt": "On a $\\sqrt{221} \\approx 14{,}9$. Le plus petit diviseur premier de $221$ est ___.",
+          "options": ["$13$","$17$","$11$","$7$"],
           "correctAnswerIndex": 0,
-          "explanation": "$221 = 13 \\times 17$. On teste 2, 3, 5, 7 et 11 sans succès, puis 13 divise 221."
+          "explanation": "$221 = 13 \\times 17$ ; $2$, $3$, $5$, $7$ et $11$ ne divisent pas $221$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p08_q4",
-          "type": "mcq",
-          "prompt": "Pour montrer que 983 est premier, jusqu'à quel nombre premier faut-il tester ?",
-          "options": [
-            "29",
-            "37",
-            "31",
-            "983"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "31 est le plus grand nombre premier inférieur ou égal à $\\sqrt{983} \\approx 31{,}35$. 37 est trop grand, et 29 ne suffit pas."
+          "type": "fill_words",
+          "prompt": "Pour montrer que $983$ est premier ($\\sqrt{983} \\approx 31{,}4$), on teste les nombres premiers jusqu'à ___.",
+          "options": ["$31$","$29$","$37$","$983$"],
+          "correctAnswerIndex": 0,
+          "explanation": "On teste les nombres premiers $p$ tels que $p^2 \\leq 983$ ; le dernier est $31$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p08_q5",
@@ -2849,16 +2609,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           "paragraphText": "Tout entier $n > 1$ s'écrit de façon unique comme produit de puissances de nombres premiers.\nOn range les facteurs premiers dans l'ordre croissant.\nExemple : $360 = 2^{3} \\times 3^{2} \\times 5$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p09_q1",
-            "type": "mcq",
-            "prompt": "Quelle est la décomposition de 360 en facteurs premiers ?",
-            "options": [
-              "$4 \\times 9 \\times 10$",
-              "$2^{3} \\times 3 \\times 15$",
-              "$2^{2} \\times 90$",
-              "$2^{3} \\times 3^{2} \\times 5$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "$8 \\times 9 \\times 5 = 360$ et 2, 3, 5 sont premiers. Dans les autres écritures, 4, 9, 10, 15 ou 90 ne sont pas premiers."
+            "type": "fill_words",
+            "prompt": "La décomposition de $360$ en facteurs premiers est ___.",
+            "options": ["$2^{3} \\times 3^{2} \\times 5$","$2^{3} \\times 3 \\times 15$","$4 \\times 9 \\times 10$","$2^{2} \\times 90$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$360 = 8 \\times 45 = 2^3 \\times 3^2 \\times 5$, avec uniquement des facteurs premiers."
           }
         },
         {
@@ -2938,16 +2693,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           },
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p09_q5",
-            "type": "mcq",
-            "prompt": "Combien 1092 a-t-il de diviseurs positifs ?",
-            "options": [
-              "5",
-              "16",
-              "24",
-              "12"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "$(2 + 1)(1 + 1)(1 + 1)(1 + 1) = 3 \\times 2 \\times 2 \\times 2 = 24$."
+            "type": "true_false",
+            "prompt": "Le nombre $1092 = 2^{2} \\times 3 \\times 7 \\times 13$ a $24$ diviseurs positifs.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $(2 + 1)(1 + 1)(1 + 1)(1 + 1) = 24$."
           }
         },
         {
@@ -2959,16 +2709,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           "paragraphText": "On ajoute 1 à chaque exposant, puis on multiplie.\nOn ne multiplie pas les exposants entre eux, et on ne les additionne pas.\nPour $72 = 2^{3} \\times 3^{2}$ : $(3 + 1)(2 + 1)$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p09_q6",
-            "type": "mcq",
-            "prompt": "Combien $72 = 2^{3} \\times 3^{2}$ a-t-il de diviseurs positifs ?",
-            "options": [
-              "6",
-              "12",
-              "5",
-              "7"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "$(3 + 1)(2 + 1) = 12$. 6 vient de $3 \\times 2$ et 5 de $3 + 2$ : ce sont les erreurs classiques."
+            "type": "fill_words",
+            "prompt": "Le nombre $72 = 2^{3} \\times 3^{2}$ a ___ diviseurs positifs.",
+            "options": ["$12$","$6$","$5$","$7$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$(3 + 1)(2 + 1) = 12$."
           }
         },
         {
@@ -3028,16 +2773,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p09_q1",
-          "type": "mcq",
-          "prompt": "Quelle est la décomposition de 360 en facteurs premiers ?",
-          "options": [
-            "$4 \\times 9 \\times 10$",
-            "$2^{3} \\times 3 \\times 15$",
-            "$2^{2} \\times 90$",
-            "$2^{3} \\times 3^{2} \\times 5$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "$8 \\times 9 \\times 5 = 360$ et 2, 3, 5 sont premiers. Dans les autres écritures, 4, 9, 10, 15 ou 90 ne sont pas premiers."
+          "type": "fill_words",
+          "prompt": "La décomposition de $360$ en facteurs premiers est ___.",
+          "options": ["$2^{3} \\times 3^{2} \\times 5$","$2^{3} \\times 3 \\times 15$","$4 \\times 9 \\times 10$","$2^{2} \\times 90$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$360 = 8 \\times 45 = 2^3 \\times 3^2 \\times 5$, avec uniquement des facteurs premiers."
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p09_q2",
@@ -3080,29 +2820,19 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p09_q5",
-          "type": "mcq",
-          "prompt": "Combien 1092 a-t-il de diviseurs positifs ?",
-          "options": [
-            "5",
-            "16",
-            "24",
-            "12"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "$(2 + 1)(1 + 1)(1 + 1)(1 + 1) = 3 \\times 2 \\times 2 \\times 2 = 24$."
+          "type": "true_false",
+          "prompt": "Le nombre $1092 = 2^{2} \\times 3 \\times 7 \\times 13$ a $24$ diviseurs positifs.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $(2 + 1)(1 + 1)(1 + 1)(1 + 1) = 24$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p09_q6",
-          "type": "mcq",
-          "prompt": "Combien $72 = 2^{3} \\times 3^{2}$ a-t-il de diviseurs positifs ?",
-          "options": [
-            "6",
-            "12",
-            "5",
-            "7"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "$(3 + 1)(2 + 1) = 12$. 6 vient de $3 \\times 2$ et 5 de $3 + 2$ : ce sont les erreurs classiques."
+          "type": "fill_words",
+          "prompt": "Le nombre $72 = 2^{3} \\times 3^{2}$ a ___ diviseurs positifs.",
+          "options": ["$12$","$6$","$5$","$7$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$(3 + 1)(2 + 1) = 12$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p09_q7",
@@ -3177,16 +2907,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           "paragraphText": "On calcule les premières puissances : $5^{0} \\equiv 1$, $5^{1} \\equiv 5$, $5^{2} = 25 \\equiv -1$, $5^{3} \\equiv -5$, $5^{4} \\equiv 1 \\; [13]$.\nLe cycle 1 ; 5 ; −1 ; −5 recommence tous les 4 exposants.\nAttention : la liste du PDF saute $5^{5}$ ; en réalité $5^{5} \\equiv 5$ et $5^{6} \\equiv -1$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p10_q1",
-            "type": "mcq",
-            "prompt": "Pour quels entiers naturels $n$ a-t-on $5^{n} \\equiv -1 \\; [13]$ ?",
-            "options": [
-              "$n = 4p$, $p \\in \\mathbb{N}$",
-              "$n$ pair",
-              "$n = 4p + 2$, $p \\in \\mathbb{N}$",
-              "$n = 2p + 1$, $p \\in \\mathbb{N}$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Dans le cycle de période 4, −1 apparaît à la position 2. Donc $5^{n} \\equiv -1 \\; [13]$ si et seulement si $n = 4p + 2$. Pour $n = 4$ (pair), on obtient 1."
+            "type": "true_false",
+            "prompt": "On a $5^n \\equiv -1 \\; [13]$ pour tout entier naturel $n$ pair.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : $5^2 \\equiv -1$ mais $5^4 \\equiv 1 \\; [13]$ ; il faut $n = 4p + 2$."
           }
         },
         {
@@ -3240,16 +2965,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           "paragraphText": "Si $q = 2k + 1$, alors $q^{2} - 1 = 4k^{2} + 4k = 4k(k + 1)$.\n$k(k + 1)$ est pair, donc 8 divise $q^{2} - 1$.\nTout carré impair est congru à 1 modulo 8.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p10_q4",
-            "type": "mcq",
-            "prompt": "Quel est le reste de $2025^{2}$ dans la division par 8 ?",
-            "options": [
-              "0",
-              "1",
-              "4",
-              "7"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "2025 est impair, donc $2025^{2} \\equiv 1 \\; [8]$."
+            "type": "fill_words",
+            "prompt": "Le reste de $2025^{2}$ dans la division par $8$ est ___.",
+            "options": ["$1$","$0$","$4$","$7$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$2025 = 8 \\times 253 + 1$, donc $2025^2 \\equiv 1 \\; [8]$."
           }
         },
         {
@@ -3304,16 +3024,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           "paragraphText": "On numérote A = 0, B = 1, …, Z = 25. On code chaque lettre par $y \\equiv x + 10 \\; [26]$.\nPour décoder : $x \\equiv y + 16 \\; [26]$, car $-10 \\equiv 16 \\; [26]$.\nMATHS devient WKDRC, et VIWK se décode en LYMA.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p10_q7",
-            "type": "mcq",
-            "prompt": "Avec $y \\equiv x + 10 \\; [26]$, comment se code la lettre T ($x = 19$) ?",
-            "options": [
-              "C",
-              "D",
-              "Y",
-              "E"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "$19 + 10 = 29 \\equiv 3 \\; [26]$, et 3 correspond à D."
+            "type": "fill_words",
+            "prompt": "Avec le codage $y \\equiv x + 10 \\; [26]$ (A = 0, B = 1, …, Z = 25), la lettre T ($x = 19$) se code ___.",
+            "options": ["D","C","Y","E"],
+            "correctAnswerIndex": 0,
+            "explanation": "$19 + 10 = 29 \\equiv 3 \\; [26]$, et $3$ correspond à D."
           }
         },
         {
@@ -3373,16 +3088,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p10_q1",
-          "type": "mcq",
-          "prompt": "Pour quels entiers naturels $n$ a-t-on $5^{n} \\equiv -1 \\; [13]$ ?",
-          "options": [
-            "$n = 4p$, $p \\in \\mathbb{N}$",
-            "$n$ pair",
-            "$n = 4p + 2$, $p \\in \\mathbb{N}$",
-            "$n = 2p + 1$, $p \\in \\mathbb{N}$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Dans le cycle de période 4, −1 apparaît à la position 2. Donc $5^{n} \\equiv -1 \\; [13]$ si et seulement si $n = 4p + 2$. Pour $n = 4$ (pair), on obtient 1."
+          "type": "true_false",
+          "prompt": "On a $5^n \\equiv -1 \\; [13]$ pour tout entier naturel $n$ pair.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : $5^2 \\equiv -1$ mais $5^4 \\equiv 1 \\; [13]$ ; il faut $n = 4p + 2$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p10_q2",
@@ -3412,16 +3122,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p10_q4",
-          "type": "mcq",
-          "prompt": "Quel est le reste de $2025^{2}$ dans la division par 8 ?",
-          "options": [
-            "0",
-            "1",
-            "4",
-            "7"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "2025 est impair, donc $2025^{2} \\equiv 1 \\; [8]$."
+          "type": "fill_words",
+          "prompt": "Le reste de $2025^{2}$ dans la division par $8$ est ___.",
+          "options": ["$1$","$0$","$4$","$7$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$2025 = 8 \\times 253 + 1$, donc $2025^2 \\equiv 1 \\; [8]$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p10_q5",
@@ -3451,16 +3156,11 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p10_q7",
-          "type": "mcq",
-          "prompt": "Avec $y \\equiv x + 10 \\; [26]$, comment se code la lettre T ($x = 19$) ?",
-          "options": [
-            "C",
-            "D",
-            "Y",
-            "E"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "$19 + 10 = 29 \\equiv 3 \\; [26]$, et 3 correspond à D."
+          "type": "fill_words",
+          "prompt": "Avec le codage $y \\equiv x + 10 \\; [26]$ (A = 0, B = 1, …, Z = 25), la lettre T ($x = 19$) se code ___.",
+          "options": ["D","C","Y","E"],
+          "correctAnswerIndex": 0,
+          "explanation": "$19 + 10 = 29 \\equiv 3 \\; [26]$, et $3$ correspond à D."
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p10_q8",

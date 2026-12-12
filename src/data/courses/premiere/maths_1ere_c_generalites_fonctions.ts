@@ -88,16 +88,11 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Définition : $f$ est injective lorsque tout élément de $F$ admet au plus un antécédent par $f$ dans $E$.\n« Au plus un » signifie : zéro ou un, jamais deux.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p01_q3",
-            "type": "mcq",
-            "prompt": "Une application injective est une application où chaque élément de l'ensemble d'arrivée admet :",
-            "options": [
-              "Au moins un antécédent",
-              "Exactement deux antécédents",
-              "Au plus un antécédent",
-              "Une infinité d'antécédents"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "La définition de l'injection est le « au plus un antécédent »."
+            "type": "fill_words",
+            "prompt": "Dans une application injective, chaque élément de l'ensemble d'arrivée a ___ antécédent.",
+            "options": ["au plus un","au moins un","exactement deux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Injective : deux éléments distincts n'ont jamais la même image."
           }
         },
         {
@@ -130,16 +125,11 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Propriété : $f$ est une injection si et seulement si $f(a) = f(b)$ implique $a = b$ pour tous $a$ et $b$ de $E$.\nC'est la forme la plus pratique pour démontrer une injectivité.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p01_q5",
-            "type": "mcq",
-            "prompt": "La propriété équivalente à l'injectivité de $f$ est :",
-            "options": [
-              "$f(a) = f(b)$ implique $a = b$",
-              "$a = b$ implique $f(a) \\neq f(b)$",
-              "$f(a) = a$ pour tout $a$",
-              "Tout élément a au moins un antécédent"
-            ],
+            "type": "true_false",
+            "prompt": "$f$ est injective si et seulement si $f(a) = f(b)$ implique $a = b$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "Si deux images sont égales, les éléments de départ sont égaux : c'est l'injectivité."
+            "explanation": "Vrai : c'est la façon la plus courante de démontrer l'injectivité."
           }
         },
         {
@@ -151,16 +141,11 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Piège : « au plus un antécédent » caractérise l'injection, « au moins un antécédent » caractérise la surjection.\nLes deux expressions ne doivent pas être échangées.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p01_q6",
-            "type": "mcq",
-            "prompt": "Le « au moins un antécédent » pour tout élément de l'ensemble d'arrivée caractérise :",
-            "options": [
-              "L'injection",
-              "La restriction",
-              "La surjection",
-              "La composée"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "C'est la définition de la surjection, étudiée au point suivant."
+            "type": "fill_words",
+            "prompt": "« Tout élément de l'ensemble d'arrivée a au moins un antécédent » caractérise ___.",
+            "options": ["la surjection","l'injection","la restriction"],
+            "correctAnswerIndex": 0,
+            "explanation": "L'injection correspond à « au plus un antécédent »."
           }
         },
         {
@@ -225,16 +210,11 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p01_q3",
-          "type": "mcq",
-          "prompt": "Une application injective est une application où chaque élément de l'ensemble d'arrivée admet :",
-          "options": [
-            "Au moins un antécédent",
-            "Exactement deux antécédents",
-            "Au plus un antécédent",
-            "Une infinité d'antécédents"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "La définition de l'injection est le « au plus un antécédent »."
+          "type": "fill_words",
+          "prompt": "Dans une application injective, chaque élément de l'ensemble d'arrivée a ___ antécédent.",
+          "options": ["au plus un","au moins un","exactement deux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Injective : deux éléments distincts n'ont jamais la même image."
         },
         {
           "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p01_q4",
@@ -251,29 +231,19 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p01_q5",
-          "type": "mcq",
-          "prompt": "La propriété équivalente à l'injectivité de $f$ est :",
-          "options": [
-            "$f(a) = f(b)$ implique $a = b$",
-            "$a = b$ implique $f(a) \\neq f(b)$",
-            "$f(a) = a$ pour tout $a$",
-            "Tout élément a au moins un antécédent"
-          ],
+          "type": "true_false",
+          "prompt": "$f$ est injective si et seulement si $f(a) = f(b)$ implique $a = b$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Si deux images sont égales, les éléments de départ sont égaux : c'est l'injectivité."
+          "explanation": "Vrai : c'est la façon la plus courante de démontrer l'injectivité."
         },
         {
           "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p01_q6",
-          "type": "mcq",
-          "prompt": "Le « au moins un antécédent » pour tout élément de l'ensemble d'arrivée caractérise :",
-          "options": [
-            "L'injection",
-            "La restriction",
-            "La surjection",
-            "La composée"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "C'est la définition de la surjection, étudiée au point suivant."
+          "type": "fill_words",
+          "prompt": "« Tout élément de l'ensemble d'arrivée a au moins un antécédent » caractérise ___.",
+          "options": ["la surjection","l'injection","la restriction"],
+          "correctAnswerIndex": 0,
+          "explanation": "L'injection correspond à « au plus un antécédent »."
         },
         {
           "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p01_relier",
@@ -396,16 +366,11 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Propriété : $f$ est une bijection si et seulement si elle est à la fois injective et surjective.\nLes deux vérifications peuvent donc se faire séparément.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p02_q4",
-            "type": "mcq",
-            "prompt": "Une application est bijective si et seulement si elle est :",
-            "options": [
-              "Injective seulement",
-              "À la fois injective et surjective",
-              "Surjective seulement",
-              "Ni injective ni surjective"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "C'est la propriété énoncée par la leçon."
+            "type": "fill_words",
+            "prompt": "Une application est bijective si et seulement si elle est à la fois injective et ___.",
+            "options": ["surjective","croissante","continue"],
+            "correctAnswerIndex": 0,
+            "explanation": "Bijective : chaque élément d'arrivée a exactement un antécédent."
           }
         },
         {
@@ -417,16 +382,11 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Exemple : $f$ de $]-\\infty ; 0]$ vers $[0 ; +\\infty[$, définie par $f(x) = x^2$, est bijective.\nPour $y \\geq 0$, l'unique antécédent retenu est $-\\sqrt{y}$, car $x$ doit être négatif ou nul.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p02_q5",
-            "type": "mcq",
-            "prompt": "L'application $f$ de $]-\\infty ; 0]$ vers $[0 ; +\\infty[$ est définie par $f(x) = x^2$. L'unique antécédent de $y \\geq 0$ est :",
-            "options": [
-              "$\\sqrt{y}$",
-              "$y^2$",
-              "$-\\sqrt{y}$",
-              "$-y$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "L'antécédent positif $\\sqrt{y}$ est hors de l'ensemble de départ : seul $-\\sqrt{y}$ convient."
+            "type": "fill_words",
+            "prompt": "Pour $f(x) = x^2$ de $]-\\infty ; 0]$ vers $[0 ; +\\infty[$, l'unique antécédent de $y \\geq 0$ est ___.",
+            "options": ["$-\\sqrt{y}$","$\\sqrt{y}$","$y^2$"],
+            "correctAnswerIndex": 0,
+            "explanation": "L'antécédent doit être négatif ou nul : c'est $-\\sqrt{y}$."
           }
         },
         {
@@ -438,16 +398,11 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Piège : la surjectivité dépend de l'ensemble d'arrivée choisi.\nLa même formule peut définir une application surjective ou non selon l'ensemble d'arrivée annoncé : il faut toujours lire les ensembles de l'énoncé.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p02_q6",
-            "type": "mcq",
-            "prompt": "La surjectivité d'une application dépend :",
-            "options": [
-              "Uniquement de sa formule",
-              "De l'ensemble d'arrivée annoncé",
-              "Uniquement du graphique",
-              "Du nombre d'éléments de l'ensemble de départ"
-            ],
+            "type": "true_false",
+            "prompt": "La surjectivité d'une application ne dépend que de sa formule.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "Un élément de l'ensemble d'arrivée sans antécédent suffit à faire échouer la surjectivité : tout dépend donc de cet ensemble."
+            "explanation": "Faux : elle dépend aussi de l'ensemble d'arrivée annoncé."
           }
         },
         {
@@ -525,42 +480,27 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p02_q4",
-          "type": "mcq",
-          "prompt": "Une application est bijective si et seulement si elle est :",
-          "options": [
-            "Injective seulement",
-            "À la fois injective et surjective",
-            "Surjective seulement",
-            "Ni injective ni surjective"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "C'est la propriété énoncée par la leçon."
+          "type": "fill_words",
+          "prompt": "Une application est bijective si et seulement si elle est à la fois injective et ___.",
+          "options": ["surjective","croissante","continue"],
+          "correctAnswerIndex": 0,
+          "explanation": "Bijective : chaque élément d'arrivée a exactement un antécédent."
         },
         {
           "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p02_q5",
-          "type": "mcq",
-          "prompt": "L'application $f$ de $]-\\infty ; 0]$ vers $[0 ; +\\infty[$ est définie par $f(x) = x^2$. L'unique antécédent de $y \\geq 0$ est :",
-          "options": [
-            "$\\sqrt{y}$",
-            "$y^2$",
-            "$-\\sqrt{y}$",
-            "$-y$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "L'antécédent positif $\\sqrt{y}$ est hors de l'ensemble de départ : seul $-\\sqrt{y}$ convient."
+          "type": "fill_words",
+          "prompt": "Pour $f(x) = x^2$ de $]-\\infty ; 0]$ vers $[0 ; +\\infty[$, l'unique antécédent de $y \\geq 0$ est ___.",
+          "options": ["$-\\sqrt{y}$","$\\sqrt{y}$","$y^2$"],
+          "correctAnswerIndex": 0,
+          "explanation": "L'antécédent doit être négatif ou nul : c'est $-\\sqrt{y}$."
         },
         {
           "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p02_q6",
-          "type": "mcq",
-          "prompt": "La surjectivité d'une application dépend :",
-          "options": [
-            "Uniquement de sa formule",
-            "De l'ensemble d'arrivée annoncé",
-            "Uniquement du graphique",
-            "Du nombre d'éléments de l'ensemble de départ"
-          ],
+          "type": "true_false",
+          "prompt": "La surjectivité d'une application ne dépend que de sa formule.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "Un élément de l'ensemble d'arrivée sans antécédent suffit à faire échouer la surjectivité : tout dépend donc de cet ensemble."
+          "explanation": "Faux : elle dépend aussi de l'ensemble d'arrivée annoncé."
         },
         {
           "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p02_relier",
@@ -620,16 +560,11 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Définition : la bijection réciproque $f^{-1}$ associe à tout élément de $F$ son unique antécédent par $f$ dans $E$.\nElle va donc de $F$ vers $E$, en sens inverse de $f$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p03_q1",
-            "type": "mcq",
-            "prompt": "La bijection réciproque $f^{-1}$ va :",
-            "options": [
-              "De $E$ vers $F$",
-              "De $F$ vers $E$",
-              "De $E$ vers $E$",
-              "De $F$ vers $F$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "La réciproque échange départ et arrivée : elle est définie de $F$ vers $E$."
+            "type": "fill_words",
+            "prompt": "Si $f$ est une bijection de $E$ vers $F$, sa réciproque $f^{-1}$ va de ___.",
+            "options": ["$F$ vers $E$","$E$ vers $F$","$E$ vers $E$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$f^{-1}$ associe à chaque élément de $F$ son unique antécédent dans $E$."
           }
         },
         {
@@ -662,16 +597,11 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Propriété : dans un repère orthonormé, les courbes de $f$ et de $f^{-1}$ sont symétriques par rapport à la première bissectrice.\nCette droite a pour équation $y = x$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p03_q3",
-            "type": "mcq",
-            "prompt": "Les courbes de $f$ et de $f^{-1}$ sont symétriques par rapport à la droite d'équation :",
-            "options": [
-              "$y = 0$",
-              "$y = x$",
-              "$x = 0$",
-              "$y = -x$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "La droite de symétrie est la première bissectrice, d'équation $y = x$."
+            "type": "true_false",
+            "prompt": "Les courbes de $f$ et de $f^{-1}$ sont symétriques par rapport à la droite d'équation $y = x$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le point $(a ; b)$ de $(C_f)$ devient le point $(b ; a)$ de $(C_{f^{-1}})$."
           }
         },
         {
@@ -683,16 +613,11 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Exemple : la réciproque de $f(x) = \\sqrt{x}$ sur $\\mathbb{R}_+$ est la fonction carré.\nEn effet, l'unique antécédent de $b \\geq 0$ est $b^2$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p03_q4",
-            "type": "mcq",
-            "prompt": "La bijection réciproque de $x \\mapsto \\sqrt{x}$ sur $\\mathbb{R}_+$ est :",
-            "options": [
-              "$x \\mapsto x^2$",
-              "$x \\mapsto -\\sqrt{x}$",
-              "$x \\mapsto \\frac{1}{x}$",
-              "$x \\mapsto x + 1$"
-            ],
+            "type": "fill_words",
+            "prompt": "La bijection réciproque de $x \\mapsto \\sqrt{x}$ sur $\\mathbb{R}_+$ est $x \\mapsto$ ___.",
+            "options": ["$x^2$","$-\\sqrt{x}$","$\\frac{1}{x}$"],
             "correctAnswerIndex": 0,
-            "explanation": "Élever au carré défait la racine carrée sur les réels positifs ou nuls."
+            "explanation": "Sur $\\mathbb{R}_+$, $y = \\sqrt{x}$ équivaut à $x = y^2$."
           }
         },
         {
@@ -773,16 +698,11 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p03_q1",
-          "type": "mcq",
-          "prompt": "La bijection réciproque $f^{-1}$ va :",
-          "options": [
-            "De $E$ vers $F$",
-            "De $F$ vers $E$",
-            "De $E$ vers $E$",
-            "De $F$ vers $F$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "La réciproque échange départ et arrivée : elle est définie de $F$ vers $E$."
+          "type": "fill_words",
+          "prompt": "Si $f$ est une bijection de $E$ vers $F$, sa réciproque $f^{-1}$ va de ___.",
+          "options": ["$F$ vers $E$","$E$ vers $F$","$E$ vers $E$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$f^{-1}$ associe à chaque élément de $F$ son unique antécédent dans $E$."
         },
         {
           "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p03_q2",
@@ -799,29 +719,19 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p03_q3",
-          "type": "mcq",
-          "prompt": "Les courbes de $f$ et de $f^{-1}$ sont symétriques par rapport à la droite d'équation :",
-          "options": [
-            "$y = 0$",
-            "$y = x$",
-            "$x = 0$",
-            "$y = -x$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "La droite de symétrie est la première bissectrice, d'équation $y = x$."
+          "type": "true_false",
+          "prompt": "Les courbes de $f$ et de $f^{-1}$ sont symétriques par rapport à la droite d'équation $y = x$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le point $(a ; b)$ de $(C_f)$ devient le point $(b ; a)$ de $(C_{f^{-1}})$."
         },
         {
           "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p03_q4",
-          "type": "mcq",
-          "prompt": "La bijection réciproque de $x \\mapsto \\sqrt{x}$ sur $\\mathbb{R}_+$ est :",
-          "options": [
-            "$x \\mapsto x^2$",
-            "$x \\mapsto -\\sqrt{x}$",
-            "$x \\mapsto \\frac{1}{x}$",
-            "$x \\mapsto x + 1$"
-          ],
+          "type": "fill_words",
+          "prompt": "La bijection réciproque de $x \\mapsto \\sqrt{x}$ sur $\\mathbb{R}_+$ est $x \\mapsto$ ___.",
+          "options": ["$x^2$","$-\\sqrt{x}$","$\\frac{1}{x}$"],
           "correctAnswerIndex": 0,
-          "explanation": "Élever au carré défait la racine carrée sur les réels positifs ou nuls."
+          "explanation": "Sur $\\mathbb{R}_+$, $y = \\sqrt{x}$ équivaut à $x = y^2$."
         },
         {
           "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p03_q5",
@@ -953,16 +863,11 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Définition : la somme $f + g$ est définie sur l'intersection des ensembles de définition de $f$ et de $g$.\nIl en va de même pour le produit $fg$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p04_q3",
-            "type": "mcq",
-            "prompt": "L'ensemble de définition de $f + g$ est :",
-            "options": [
-              "La réunion des deux ensembles",
-              "$D_f$ seulement",
-              "L'intersection de $D_f$ et $D_g$",
-              "$D_g$ seulement"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Une somme n'est calculable qu'aux points où les deux fonctions sont définies."
+            "type": "fill_words",
+            "prompt": "L'ensemble de définition de $f + g$ est ___ de $D_f$ et $D_g$.",
+            "options": ["l'intersection","la réunion","la différence"],
+            "correctAnswerIndex": 0,
+            "explanation": "Il faut pouvoir calculer à la fois $f(x)$ et $g(x)$."
           }
         },
         {
@@ -974,16 +879,11 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Définition : le quotient de $f$ par $g$ exige, en plus de l'intersection des ensembles de définition, que $g(x) \\neq 0$.\nLa leçon note $D$ l'ensemble des réels où $g$ ne s'annule pas.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p04_q4",
-            "type": "mcq",
-            "prompt": "Pour le quotient de $f$ par $g$, la condition supplémentaire est :",
-            "options": [
-              "$f(x) \\neq 0$",
-              "$g(x) \\neq 0$",
-              "$x \\neq 0$",
-              "$f(x) = g(x)$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "On ne peut pas diviser par $g(x)$ si $g(x)$ vaut zéro."
+            "type": "fill_words",
+            "prompt": "Pour définir le quotient $\\frac{f}{g}$, il faut en plus que ___.",
+            "options": ["$g(x) \\neq 0$","$f(x) \\neq 0$","$x \\neq 0$"],
+            "correctAnswerIndex": 0,
+            "explanation": "On ne divise jamais par zéro : le dénominateur $g(x)$ doit être non nul."
           }
         },
         {
@@ -1016,16 +916,11 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Piège : simplifier l'expression d'un produit ou d'un quotient ne fait pas disparaître les valeurs interdites du départ.\nL'ensemble de définition se détermine avant la simplification.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p04_q6",
-            "type": "mcq",
-            "prompt": "Après simplification d'une expression, les valeurs interdites initiales :",
-            "options": [
-              "Disparaissent",
-              "Deviennent des solutions",
-              "Restent interdites",
-              "Sont doublées"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le domaine est celui des fonctions de départ, pas celui de l'expression simplifiée."
+            "type": "true_false",
+            "prompt": "Après simplification d'une expression, les valeurs interdites de départ disparaissent.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elles restent interdites, car l'expression de départ n'y est pas définie."
           }
         },
         {
@@ -1090,29 +985,19 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p04_q3",
-          "type": "mcq",
-          "prompt": "L'ensemble de définition de $f + g$ est :",
-          "options": [
-            "La réunion des deux ensembles",
-            "$D_f$ seulement",
-            "L'intersection de $D_f$ et $D_g$",
-            "$D_g$ seulement"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Une somme n'est calculable qu'aux points où les deux fonctions sont définies."
+          "type": "fill_words",
+          "prompt": "L'ensemble de définition de $f + g$ est ___ de $D_f$ et $D_g$.",
+          "options": ["l'intersection","la réunion","la différence"],
+          "correctAnswerIndex": 0,
+          "explanation": "Il faut pouvoir calculer à la fois $f(x)$ et $g(x)$."
         },
         {
           "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p04_q4",
-          "type": "mcq",
-          "prompt": "Pour le quotient de $f$ par $g$, la condition supplémentaire est :",
-          "options": [
-            "$f(x) \\neq 0$",
-            "$g(x) \\neq 0$",
-            "$x \\neq 0$",
-            "$f(x) = g(x)$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "On ne peut pas diviser par $g(x)$ si $g(x)$ vaut zéro."
+          "type": "fill_words",
+          "prompt": "Pour définir le quotient $\\frac{f}{g}$, il faut en plus que ___.",
+          "options": ["$g(x) \\neq 0$","$f(x) \\neq 0$","$x \\neq 0$"],
+          "correctAnswerIndex": 0,
+          "explanation": "On ne divise jamais par zéro : le dénominateur $g(x)$ doit être non nul."
         },
         {
           "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p04_q5",
@@ -1129,16 +1014,11 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p04_q6",
-          "type": "mcq",
-          "prompt": "Après simplification d'une expression, les valeurs interdites initiales :",
-          "options": [
-            "Disparaissent",
-            "Deviennent des solutions",
-            "Restent interdites",
-            "Sont doublées"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le domaine est celui des fonctions de départ, pas celui de l'expression simplifiée."
+          "type": "true_false",
+          "prompt": "Après simplification d'une expression, les valeurs interdites de départ disparaissent.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elles restent interdites, car l'expression de départ n'y est pas définie."
         },
         {
           "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p04_relier",
@@ -1220,16 +1100,11 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Point méthode : on calcule $f(x) - g(x)$ et on étudie son signe sur $I$.\nSi cette différence est négative ou nulle sur $I$, alors $f \\leq g$ sur $I$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p05_q2",
-            "type": "mcq",
-            "prompt": "Si $f(x) - g(x) \\leq 0$ pour tout $x$ de $I$, alors sur $I$ :",
-            "options": [
-              "$f \\geq g$",
-              "$f = g$",
-              "$f \\leq g$",
-              "On ne peut rien conclure"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Une différence négative ou nulle signifie $f(x) \\leq g(x)$ partout sur $I$."
+            "type": "fill_words",
+            "prompt": "Si $f(x) - g(x) \\leq 0$ pour tout $x$ de $I$, alors sur $I$ on a ___.",
+            "options": ["$f \\leq g$","$f \\geq g$","$f = g$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Une différence négative signifie $f(x) \\leq g(x)$."
           }
         },
         {
@@ -1241,16 +1116,11 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Point méthode graphique : si la courbe de $f$ est au-dessous de celle de $g$ sur $I$, alors $f \\leq g$ sur $I$.\nSi elle est au-dessus, alors $f \\geq g$ sur $I$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p05_q3",
-            "type": "mcq",
-            "prompt": "Si la courbe de $f$ est au-dessus de celle de $g$ sur $I$, alors sur $I$ :",
-            "options": [
-              "$f \\leq g$",
-              "$f \\geq g$",
-              "$f = g$",
-              "Les fonctions ne sont pas comparables"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Être au-dessus signifie des valeurs plus grandes : $f \\geq g$ sur $I$."
+            "type": "true_false",
+            "prompt": "Si la courbe de $f$ est au-dessus de celle de $g$ sur $I$, alors $f \\geq g$ sur $I$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : pour chaque $x$ de $I$, le point de $(C_f)$ est plus haut, donc $f(x) \\geq g(x)$."
           }
         },
         {
@@ -1262,16 +1132,11 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Exemple : $x^2 + 1 - 2x$ se factorise en $(x - 1)^2$, un carré, donc est positif ou nul.\nOn en déduit la comparaison cherchée pour tout réel $x$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p05_q4",
-            "type": "mcq",
-            "prompt": "Sachant que $x^2 + 1 - 2x = (x - 1)^2$, pour tout réel $x$ on a :",
-            "options": [
-              "$x^2 + 1 \\leq 2x$",
-              "$x^2 + 1 = 2x$",
-              "$x^2 + 1 \\geq 2x$",
-              "$x^2 + 1 < 2x$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "La différence est un carré, positif ou nul, donc $x^2 + 1 \\geq 2x$."
+            "type": "fill_words",
+            "prompt": "Comme $x^2 + 1 - 2x = (x - 1)^2$, pour tout réel $x$ on a ___.",
+            "options": ["$x^2 + 1 \\geq 2x$","$x^2 + 1 \\leq 2x$","$x^2 + 1 = 2x$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Un carré est positif ou nul, donc $x^2 + 1 - 2x \\geq 0$."
           }
         },
         {
@@ -1365,42 +1230,27 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p05_q2",
-          "type": "mcq",
-          "prompt": "Si $f(x) - g(x) \\leq 0$ pour tout $x$ de $I$, alors sur $I$ :",
-          "options": [
-            "$f \\geq g$",
-            "$f = g$",
-            "$f \\leq g$",
-            "On ne peut rien conclure"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Une différence négative ou nulle signifie $f(x) \\leq g(x)$ partout sur $I$."
+          "type": "fill_words",
+          "prompt": "Si $f(x) - g(x) \\leq 0$ pour tout $x$ de $I$, alors sur $I$ on a ___.",
+          "options": ["$f \\leq g$","$f \\geq g$","$f = g$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Une différence négative signifie $f(x) \\leq g(x)$."
         },
         {
           "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p05_q3",
-          "type": "mcq",
-          "prompt": "Si la courbe de $f$ est au-dessus de celle de $g$ sur $I$, alors sur $I$ :",
-          "options": [
-            "$f \\leq g$",
-            "$f \\geq g$",
-            "$f = g$",
-            "Les fonctions ne sont pas comparables"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Être au-dessus signifie des valeurs plus grandes : $f \\geq g$ sur $I$."
+          "type": "true_false",
+          "prompt": "Si la courbe de $f$ est au-dessus de celle de $g$ sur $I$, alors $f \\geq g$ sur $I$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : pour chaque $x$ de $I$, le point de $(C_f)$ est plus haut, donc $f(x) \\geq g(x)$."
         },
         {
           "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p05_q4",
-          "type": "mcq",
-          "prompt": "Sachant que $x^2 + 1 - 2x = (x - 1)^2$, pour tout réel $x$ on a :",
-          "options": [
-            "$x^2 + 1 \\leq 2x$",
-            "$x^2 + 1 = 2x$",
-            "$x^2 + 1 \\geq 2x$",
-            "$x^2 + 1 < 2x$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "La différence est un carré, positif ou nul, donc $x^2 + 1 \\geq 2x$."
+          "type": "fill_words",
+          "prompt": "Comme $x^2 + 1 - 2x = (x - 1)^2$, pour tout réel $x$ on a ___.",
+          "options": ["$x^2 + 1 \\geq 2x$","$x^2 + 1 \\leq 2x$","$x^2 + 1 = 2x$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Un carré est positif ou nul, donc $x^2 + 1 - 2x \\geq 0$."
         },
         {
           "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p05_q5",
@@ -1491,16 +1341,11 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Définition : la composée de $f$ par $g$ est notée $g \\circ f$ et définie par $g \\circ f(x) = g[f(x)]$.\nOn applique donc $f$ en premier, puis $g$ au résultat.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p06_q1",
-            "type": "mcq",
-            "prompt": "La composée $g \\circ f$ est définie par :",
-            "options": [
-              "$f[g(x)]$",
-              "$g[f(x)]$",
-              "$f(x) \\times g(x)$",
-              "$f(x) + g(x)$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "C'est $g$ appliquée à $f(x)$ : $g \\circ f(x) = g[f(x)]$."
+            "type": "fill_words",
+            "prompt": "La composée $g \\circ f$ est définie par $g \\circ f(x) =$ ___.",
+            "options": ["$g[f(x)]$","$f[g(x)]$","$f(x) \\times g(x)$"],
+            "correctAnswerIndex": 0,
+            "explanation": "On applique $f$ à $x$, puis $g$ au résultat."
           }
         },
         {
@@ -1533,16 +1378,11 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Exemple : avec $f(x) = \\frac{1}{x^2}$ et $g(x) = \\frac{x + 2}{x - 1}$, il faut $x \\neq 0$ et $f(x) \\neq 1$.\nLa seconde condition exclut de plus $-1$ et $1$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p06_q3",
-            "type": "mcq",
-            "prompt": "Pour $f(x) = \\frac{1}{x^2}$ et $g(x) = \\frac{x + 2}{x - 1}$, le domaine de $g \\circ f$ est $\\mathbb{R}$ privé de :",
-            "options": [
-              "$0$ seulement",
-              "$1$ seulement",
-              "$-1$, $0$ et $1$",
-              "$-1$ seulement"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Les valeurs $-1$, $0$ et $1$ sont toutes exclues par les deux conditions réunies."
+            "type": "fill_words",
+            "prompt": "Pour $f(x) = \\frac{1}{x^2}$ et $g(x) = \\frac{x + 2}{x - 1}$, le domaine de $g \\circ f$ est $\\mathbb{R}$ privé de ___.",
+            "options": ["$-1$, $0$ et $1$","$0$ seulement","$1$ seulement"],
+            "correctAnswerIndex": 0,
+            "explanation": "Il faut $x \\neq 0$ pour $f$, et $f(x) \\neq 1$ pour $g$, soit $x^2 \\neq 1$."
           }
         },
         {
@@ -1596,16 +1436,11 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Piège : $g \\circ f$ et $f \\circ g$ ne sont en général pas égales.\nIl faut appliquer en premier la fonction écrite à droite, celle qui est la plus proche de $x$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p06_q6",
-            "type": "mcq",
-            "prompt": "Dans $g \\circ f(x)$, la fonction appliquée en premier est :",
-            "options": [
-              "$g$",
-              "$f$",
-              "Les deux en même temps",
-              "Aucune des deux"
-            ],
+            "type": "true_false",
+            "prompt": "Pour calculer $g \\circ f(x)$, on applique d'abord $g$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "On calcule d'abord $f(x)$, puis on applique $g$ au résultat."
+            "explanation": "Faux : on applique d'abord $f$, puis $g$ ; on lit de droite à gauche."
           }
         },
         {
@@ -1644,16 +1479,11 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p06_q1",
-          "type": "mcq",
-          "prompt": "La composée $g \\circ f$ est définie par :",
-          "options": [
-            "$f[g(x)]$",
-            "$g[f(x)]$",
-            "$f(x) \\times g(x)$",
-            "$f(x) + g(x)$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "C'est $g$ appliquée à $f(x)$ : $g \\circ f(x) = g[f(x)]$."
+          "type": "fill_words",
+          "prompt": "La composée $g \\circ f$ est définie par $g \\circ f(x) =$ ___.",
+          "options": ["$g[f(x)]$","$f[g(x)]$","$f(x) \\times g(x)$"],
+          "correctAnswerIndex": 0,
+          "explanation": "On applique $f$ à $x$, puis $g$ au résultat."
         },
         {
           "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p06_q2",
@@ -1670,16 +1500,11 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p06_q3",
-          "type": "mcq",
-          "prompt": "Pour $f(x) = \\frac{1}{x^2}$ et $g(x) = \\frac{x + 2}{x - 1}$, le domaine de $g \\circ f$ est $\\mathbb{R}$ privé de :",
-          "options": [
-            "$0$ seulement",
-            "$1$ seulement",
-            "$-1$, $0$ et $1$",
-            "$-1$ seulement"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Les valeurs $-1$, $0$ et $1$ sont toutes exclues par les deux conditions réunies."
+          "type": "fill_words",
+          "prompt": "Pour $f(x) = \\frac{1}{x^2}$ et $g(x) = \\frac{x + 2}{x - 1}$, le domaine de $g \\circ f$ est $\\mathbb{R}$ privé de ___.",
+          "options": ["$-1$, $0$ et $1$","$0$ seulement","$1$ seulement"],
+          "correctAnswerIndex": 0,
+          "explanation": "Il faut $x \\neq 0$ pour $f$, et $f(x) \\neq 1$ pour $g$, soit $x^2 \\neq 1$."
         },
         {
           "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p06_q4",
@@ -1709,16 +1534,11 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p06_q6",
-          "type": "mcq",
-          "prompt": "Dans $g \\circ f(x)$, la fonction appliquée en premier est :",
-          "options": [
-            "$g$",
-            "$f$",
-            "Les deux en même temps",
-            "Aucune des deux"
-          ],
+          "type": "true_false",
+          "prompt": "Pour calculer $g \\circ f(x)$, on applique d'abord $g$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "On calcule d'abord $f(x)$, puis on applique $g$ au résultat."
+          "explanation": "Faux : on applique d'abord $f$, puis $g$ ; on lit de droite à gauche."
         },
         {
           "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p06_relier",
@@ -1804,16 +1624,11 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Propriété du tableau : la courbe de $x \\mapsto f(x) + b$ est l'image de $(C_f)$ par la translation de vecteur $b\\overrightarrow{OJ}$.\nC'est un glissement le long de l'axe des ordonnées.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p07_q2",
-            "type": "mcq",
-            "prompt": "La courbe de $x \\mapsto f(x) + b$ s'obtient par :",
-            "options": [
-              "La translation de vecteur $b\\overrightarrow{OJ}$",
-              "La symétrie d'axe $(OI)$",
-              "La translation de vecteur $a\\overrightarrow{OI}$",
-              "La symétrie centrale de centre $O$"
-            ],
+            "type": "fill_words",
+            "prompt": "La courbe de $x \\mapsto f(x) + b$ s'obtient à partir de $(C_f)$ par la translation de vecteur ___.",
+            "options": ["$b\\overrightarrow{OJ}$","$b\\overrightarrow{OI}$","$-b\\overrightarrow{OJ}$"],
             "correctAnswerIndex": 0,
-            "explanation": "Le terme ajouté porte sur les valeurs, donc la translation est verticale."
+            "explanation": "On ajoute $b$ aux ordonnées : la courbe monte ou descend de $b$."
           }
         },
         {
@@ -1825,16 +1640,11 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Exemple : $g(x) = f(x - 3) + 1$ combine les deux décalages $3$ et $1$.\nLa courbe de $g$ est l'image de celle de $f$ par la translation de vecteur de coordonnées $3$ et $1$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p07_q3",
-            "type": "mcq",
-            "prompt": "Pour $g(x) = f(x - 3) + 1$, la translation a pour vecteur de coordonnées :",
-            "options": [
-              "$1$ et $3$",
-              "$-3$ et $1$",
-              "$3$ et $1$",
-              "$3$ et $-1$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Les décalages sont $3$ horizontalement (pour $x - 3$) et $1$ verticalement (pour le terme ajouté)."
+            "type": "fill_words",
+            "prompt": "Pour $g(x) = f(x - 3) + 1$, la courbe de $g$ est l'image de $(C_f)$ par la translation de vecteur de coordonnées ___.",
+            "options": ["$(3 ; 1)$","$(-3 ; 1)$","$(3 ; -1)$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$f(x - 3)$ décale de $3$ vers la droite, $+1$ décale de $1$ vers le haut."
           }
         },
         {
@@ -1846,16 +1656,11 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Propriété du tableau : la courbe de $x \\mapsto f(-x)$ est l'image de $(C_f)$ par la symétrie orthogonale d'axe $(OJ)$.\nC'est l'axe des ordonnées.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p07_q4",
-            "type": "mcq",
-            "prompt": "La courbe de $x \\mapsto f(-x)$ est l'image de $(C_f)$ par la symétrie d'axe :",
-            "options": [
-              "$(OI)$",
-              "$(OJ)$",
-              "La première bissectrice",
-              "Aucune symétrie, c'est une translation"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le changement de signe de la variable donne la symétrie par rapport à l'axe des ordonnées."
+            "type": "true_false",
+            "prompt": "La courbe de $x \\mapsto f(-x)$ est la symétrique de $(C_f)$ par rapport à l'axe $(OJ)$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : changer $x$ en $-x$ échange la droite et la gauche."
           }
         },
         {
@@ -1949,42 +1754,27 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p07_q2",
-          "type": "mcq",
-          "prompt": "La courbe de $x \\mapsto f(x) + b$ s'obtient par :",
-          "options": [
-            "La translation de vecteur $b\\overrightarrow{OJ}$",
-            "La symétrie d'axe $(OI)$",
-            "La translation de vecteur $a\\overrightarrow{OI}$",
-            "La symétrie centrale de centre $O$"
-          ],
+          "type": "fill_words",
+          "prompt": "La courbe de $x \\mapsto f(x) + b$ s'obtient à partir de $(C_f)$ par la translation de vecteur ___.",
+          "options": ["$b\\overrightarrow{OJ}$","$b\\overrightarrow{OI}$","$-b\\overrightarrow{OJ}$"],
           "correctAnswerIndex": 0,
-          "explanation": "Le terme ajouté porte sur les valeurs, donc la translation est verticale."
+          "explanation": "On ajoute $b$ aux ordonnées : la courbe monte ou descend de $b$."
         },
         {
           "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p07_q3",
-          "type": "mcq",
-          "prompt": "Pour $g(x) = f(x - 3) + 1$, la translation a pour vecteur de coordonnées :",
-          "options": [
-            "$1$ et $3$",
-            "$-3$ et $1$",
-            "$3$ et $1$",
-            "$3$ et $-1$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Les décalages sont $3$ horizontalement (pour $x - 3$) et $1$ verticalement (pour le terme ajouté)."
+          "type": "fill_words",
+          "prompt": "Pour $g(x) = f(x - 3) + 1$, la courbe de $g$ est l'image de $(C_f)$ par la translation de vecteur de coordonnées ___.",
+          "options": ["$(3 ; 1)$","$(-3 ; 1)$","$(3 ; -1)$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$f(x - 3)$ décale de $3$ vers la droite, $+1$ décale de $1$ vers le haut."
         },
         {
           "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p07_q4",
-          "type": "mcq",
-          "prompt": "La courbe de $x \\mapsto f(-x)$ est l'image de $(C_f)$ par la symétrie d'axe :",
-          "options": [
-            "$(OI)$",
-            "$(OJ)$",
-            "La première bissectrice",
-            "Aucune symétrie, c'est une translation"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le changement de signe de la variable donne la symétrie par rapport à l'axe des ordonnées."
+          "type": "true_false",
+          "prompt": "La courbe de $x \\mapsto f(-x)$ est la symétrique de $(C_f)$ par rapport à l'axe $(OJ)$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : changer $x$ en $-x$ échange la droite et la gauche."
         },
         {
           "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p07_q5",

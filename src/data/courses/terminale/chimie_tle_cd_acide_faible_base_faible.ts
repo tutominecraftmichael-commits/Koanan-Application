@@ -70,16 +70,15 @@ export const CHIMIE_TLE_CD_L08_ACIDE_FAIBLE_BASE_FAIBLE: CurriculumChapter = {
           "paragraphText": "Expérience de conductibilité : l'intensité traversant l'acide éthanoïque pur est nulle (0 mA).\nOn en déduit que l'acide éthanoïque pur ne contient pas d'ions.",
           "exercise": {
             "id": "terminale_c_chimie_l08_acide_faible_base_faible_p01_q2",
-            "type": "mcq",
-            "prompt": "L'intensité nulle mesurée dans l'acide éthanoïque pur montre que :",
+            "type": "fill_words",
+            "prompt": "L’intensité nulle mesurée dans l’acide éthanoïque pur montre qu’il ne contient pas d’___.",
             "options": [
-              "Il contient beaucoup d'ions",
-              "Il ne contient pas d'ions",
-              "Il contient des électrons libres",
-              "Il est totalement ionisé"
+              "ions",
+              "eau",
+              "acide"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Sans porteurs de charge (ions), le courant ne passe pas : l'acide éthanoïque pur ne contient pas d'ions."
+            "correctAnswerIndex": 0,
+            "explanation": "Sans ions, une solution ne conduit pas le courant."
           }
         },
         {
@@ -112,16 +111,14 @@ export const CHIMIE_TLE_CD_L08_ACIDE_FAIBLE_BASE_FAIBLE: CurriculumChapter = {
           "paragraphText": "• Acide faible : acide dont la réaction avec l'eau, en solution aqueuse, est partielle (elle n'est pas totale).\nExemples : acide méthanoïque, acide benzoïque, ion ammonium, ion méthylammonium.",
           "exercise": {
             "id": "terminale_c_chimie_l08_acide_faible_base_faible_p01_q4",
-            "type": "mcq",
-            "prompt": "Un acide est dit faible en solution aqueuse si :",
+            "type": "true_false",
+            "prompt": "Un acide est dit faible si sa réaction avec l’eau est partielle.",
             "options": [
-              "Il est peu concentré",
-              "Il ne réagit pas avec l'eau",
-              "Il est peu soluble",
-              "Sa réaction avec l'eau est partielle"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le critère est le caractère partiel de la réaction avec l'eau, pas la concentration."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : « faible » ne veut pas dire « peu concentré »."
           }
         },
         {
@@ -133,16 +130,15 @@ export const CHIMIE_TLE_CD_L08_ACIDE_FAIBLE_BASE_FAIBLE: CurriculumChapter = {
           "paragraphText": "Piège : confondre acide faible et acide dilué.\nUn acide faible concentré reste faible : c'est la fraction de molécules ionisées qui est faible, pas forcément la concentration.",
           "exercise": {
             "id": "terminale_c_chimie_l08_acide_faible_base_faible_p01_q5",
-            "type": "mcq",
-            "prompt": "Lequel de ces acides est un acide faible ?",
+            "type": "fill_words",
+            "prompt": "L’ion ___ est un acide faible.",
             "options": [
-              "L'ion ammonium NH₄⁺",
-              "L'acide chlorhydrique",
-              "L'acide sulfurique concentré",
-              "L'acide nitrique"
+              "ammonium",
+              "chlorure",
+              "sodium"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L'ion ammonium NH₄⁺ réagit partiellement avec l'eau : c'est un acide faible ; les trois autres sont des acides forts."
+            "explanation": "NH₄⁺ réagit partiellement avec l’eau en cédant un proton."
           }
         },
         {
@@ -215,16 +211,15 @@ export const CHIMIE_TLE_CD_L08_ACIDE_FAIBLE_BASE_FAIBLE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l08_acide_faible_base_faible_p01_q2",
-          "type": "mcq",
-          "prompt": "L'intensité nulle mesurée dans l'acide éthanoïque pur montre que :",
+          "type": "fill_words",
+          "prompt": "L’intensité nulle mesurée dans l’acide éthanoïque pur montre qu’il ne contient pas d’___.",
           "options": [
-            "Il contient beaucoup d'ions",
-            "Il ne contient pas d'ions",
-            "Il contient des électrons libres",
-            "Il est totalement ionisé"
+            "ions",
+            "eau",
+            "acide"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Sans porteurs de charge (ions), le courant ne passe pas : l'acide éthanoïque pur ne contient pas d'ions."
+          "correctAnswerIndex": 0,
+          "explanation": "Sans ions, une solution ne conduit pas le courant."
         },
         {
           "id": "terminale_c_chimie_l08_acide_faible_base_faible_p01_q3",
@@ -241,29 +236,26 @@ export const CHIMIE_TLE_CD_L08_ACIDE_FAIBLE_BASE_FAIBLE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l08_acide_faible_base_faible_p01_q4",
-          "type": "mcq",
-          "prompt": "Un acide est dit faible en solution aqueuse si :",
+          "type": "true_false",
+          "prompt": "Un acide est dit faible si sa réaction avec l’eau est partielle.",
           "options": [
-            "Il est peu concentré",
-            "Il ne réagit pas avec l'eau",
-            "Il est peu soluble",
-            "Sa réaction avec l'eau est partielle"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le critère est le caractère partiel de la réaction avec l'eau, pas la concentration."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : « faible » ne veut pas dire « peu concentré »."
         },
         {
           "id": "terminale_c_chimie_l08_acide_faible_base_faible_p01_q5",
-          "type": "mcq",
-          "prompt": "Lequel de ces acides est un acide faible ?",
+          "type": "fill_words",
+          "prompt": "L’ion ___ est un acide faible.",
           "options": [
-            "L'ion ammonium NH₄⁺",
-            "L'acide chlorhydrique",
-            "L'acide sulfurique concentré",
-            "L'acide nitrique"
+            "ammonium",
+            "chlorure",
+            "sodium"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L'ion ammonium NH₄⁺ réagit partiellement avec l'eau : c'est un acide faible ; les trois autres sont des acides forts."
+          "explanation": "NH₄⁺ réagit partiellement avec l’eau en cédant un proton."
         },
         {
           "id": "terminale_c_chimie_l08_acide_faible_base_faible_p01_q6",
@@ -365,16 +357,15 @@ export const CHIMIE_TLE_CD_L08_ACIDE_FAIBLE_BASE_FAIBLE: CurriculumChapter = {
           "paragraphText": "On exploite la mesure du pH : $[H_3O^+] = 10^{-pH}$.\nPour S₁, pH = 3,4 donne $[H_3O^+] = 3{,}98 \\times 10^{-4}$ mol/L.",
           "exercise": {
             "id": "terminale_c_chimie_l08_acide_faible_base_faible_p02_q2",
-            "type": "mcq",
-            "prompt": "Une solution S₁ d'acide éthanoïque a un pH de 3,4. Sa concentration en ions hydronium vaut :",
+            "type": "fill_words",
+            "prompt": "Une solution d’acide éthanoïque a un pH de 3,4 : sa concentration en ions H₃O⁺ vaut ___ mol/L.",
             "options": [
-              "$3{,}98 \\times 10^{-4}$ mol/L",
-              "$10^{-2}$ mol/L",
-              "$3{,}4$ mol/L",
-              "$2{,}51 \\times 10^{-11}$ mol/L"
+              "3,98 × 10⁻⁴",
+              "10⁻²",
+              "2,51 × 10⁻¹¹"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "[H₃O⁺] = 10^(−3,4) ≈ 3,98 × 10⁻⁴ mol/L."
+            "explanation": "[H₃O⁺] = 10⁻³’⁴ ≈ 3,98 × 10⁻⁴ mol/L."
           }
         },
         {
@@ -386,16 +377,15 @@ export const CHIMIE_TLE_CD_L08_ACIDE_FAIBLE_BASE_FAIBLE: CurriculumChapter = {
           "paragraphText": "Le produit ionique de l'eau donne $[OH^-] = K_e/[H_3O^+]$.\nPour S₁, on obtient $[OH^-] = 2{,}51 \\times 10^{-11}$ mol/L : OH⁻ est l'espèce ultra-minoritaire.",
           "exercise": {
             "id": "terminale_c_chimie_l08_acide_faible_base_faible_p02_q3",
-            "type": "mcq",
-            "prompt": "Dans une solution S₁ d'acide éthanoïque (Ca = 10⁻² mol/L, pH = 3,4), l'espèce ultra-minoritaire est :",
+            "type": "fill_words",
+            "prompt": "Dans une solution d’acide éthanoïque de pH 3,4, l’espèce ultra-minoritaire est l’ion ___.",
             "options": [
-              "CH₃COOH",
-              "H₃O⁺",
               "OH⁻",
+              "H₃O⁺",
               "CH₃COO⁻"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "[OH⁻] = 10⁻¹⁴/3,98 × 10⁻⁴ ≈ 2,51 × 10⁻¹¹ mol/L : OH⁻ est très loin derrière les autres espèces, elle est ultra-minoritaire."
+            "correctAnswerIndex": 0,
+            "explanation": "[OH⁻] = 10⁻¹⁴ / 3,98 × 10⁻⁴ ≈ 2,5 × 10⁻¹¹ mol/L."
           }
         },
         {
@@ -449,16 +439,14 @@ export const CHIMIE_TLE_CD_L08_ACIDE_FAIBLE_BASE_FAIBLE: CurriculumChapter = {
           "paragraphText": "Bilan : espèce majoritaire CH₃COOH restant ; espèces minoritaires H₃O⁺ et CH₃COO⁻ ; espèce ultra-minoritaire OH⁻.\nC'est la signature d'un acide faible : la forme moléculaire domine largement.",
           "exercise": {
             "id": "terminale_c_chimie_l08_acide_faible_base_faible_p02_q6",
-            "type": "mcq",
-            "prompt": "Dans une solution d'acide faible, l'espèce majoritaire est :",
+            "type": "true_false",
+            "prompt": "Dans une solution d’acide faible, l’espèce majoritaire est l’ion hydronium.",
             "options": [
-              "L'ion hydronium",
-              "L'acide non dissocié (molécules restantes)",
-              "L'ion hydroxyde",
-              "La base conjuguée"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Dans S₁, [CH₃COOH] = 9,6 × 10⁻³ mol/L écrase les concentrations ioniques : la molécule domine."
+            "explanation": "Faux : l’espèce majoritaire est l’acide non dissocié."
           }
         },
         {
@@ -510,29 +498,27 @@ export const CHIMIE_TLE_CD_L08_ACIDE_FAIBLE_BASE_FAIBLE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l08_acide_faible_base_faible_p02_q2",
-          "type": "mcq",
-          "prompt": "Une solution S₁ d'acide éthanoïque a un pH de 3,4. Sa concentration en ions hydronium vaut :",
+          "type": "fill_words",
+          "prompt": "Une solution d’acide éthanoïque a un pH de 3,4 : sa concentration en ions H₃O⁺ vaut ___ mol/L.",
           "options": [
-            "$3{,}98 \\times 10^{-4}$ mol/L",
-            "$10^{-2}$ mol/L",
-            "$3{,}4$ mol/L",
-            "$2{,}51 \\times 10^{-11}$ mol/L"
+            "3,98 × 10⁻⁴",
+            "10⁻²",
+            "2,51 × 10⁻¹¹"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "[H₃O⁺] = 10^(−3,4) ≈ 3,98 × 10⁻⁴ mol/L."
+          "explanation": "[H₃O⁺] = 10⁻³’⁴ ≈ 3,98 × 10⁻⁴ mol/L."
         },
         {
           "id": "terminale_c_chimie_l08_acide_faible_base_faible_p02_q3",
-          "type": "mcq",
-          "prompt": "Dans une solution S₁ d'acide éthanoïque (Ca = 10⁻² mol/L, pH = 3,4), l'espèce ultra-minoritaire est :",
+          "type": "fill_words",
+          "prompt": "Dans une solution d’acide éthanoïque de pH 3,4, l’espèce ultra-minoritaire est l’ion ___.",
           "options": [
-            "CH₃COOH",
-            "H₃O⁺",
             "OH⁻",
+            "H₃O⁺",
             "CH₃COO⁻"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "[OH⁻] = 10⁻¹⁴/3,98 × 10⁻⁴ ≈ 2,51 × 10⁻¹¹ mol/L : OH⁻ est très loin derrière les autres espèces, elle est ultra-minoritaire."
+          "correctAnswerIndex": 0,
+          "explanation": "[OH⁻] = 10⁻¹⁴ / 3,98 × 10⁻⁴ ≈ 2,5 × 10⁻¹¹ mol/L."
         },
         {
           "id": "terminale_c_chimie_l08_acide_faible_base_faible_p02_q4",
@@ -562,16 +548,14 @@ export const CHIMIE_TLE_CD_L08_ACIDE_FAIBLE_BASE_FAIBLE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l08_acide_faible_base_faible_p02_q6",
-          "type": "mcq",
-          "prompt": "Dans une solution d'acide faible, l'espèce majoritaire est :",
+          "type": "true_false",
+          "prompt": "Dans une solution d’acide faible, l’espèce majoritaire est l’ion hydronium.",
           "options": [
-            "L'ion hydronium",
-            "L'acide non dissocié (molécules restantes)",
-            "L'ion hydroxyde",
-            "La base conjuguée"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Dans S₁, [CH₃COOH] = 9,6 × 10⁻³ mol/L écrase les concentrations ioniques : la molécule domine."
+          "explanation": "Faux : l’espèce majoritaire est l’acide non dissocié."
         },
         {
           "id": "terminale_c_chimie_l08_acide_faible_base_faible_p02_relier",
@@ -633,16 +617,15 @@ export const CHIMIE_TLE_CD_L08_ACIDE_FAIBLE_BASE_FAIBLE: CurriculumChapter = {
           "paragraphText": "• Coefficient de dissociation α : rapport du nombre de molécules ionisées (ou dissociées) au nombre total de molécules apportées.\nIl est compris entre 0 et 1 : α = 1 pour une ionisation totale.",
           "exercise": {
             "id": "terminale_c_chimie_l08_acide_faible_base_faible_p03_q1",
-            "type": "mcq",
-            "prompt": "Le coefficient d'ionisation α est le rapport :",
+            "type": "fill_words",
+            "prompt": "Le coefficient d’ionisation α est le rapport des molécules ionisées sur les molécules ___.",
             "options": [
-              "Molécules apportées sur molécules ionisées",
-              "Molécules ionisées sur molécules apportées",
-              "Ions OH⁻ sur ions H₃O⁺",
-              "Volume sur quantité de matière"
+              "apportées",
+              "restantes",
+              "formées"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "α est la fraction des molécules qui se sont dissociées : molécules ionisées divisées par molécules apportées."
+            "correctAnswerIndex": 0,
+            "explanation": "α = molécules ionisées / molécules apportées."
           }
         },
         {
@@ -696,16 +679,14 @@ export const CHIMIE_TLE_CD_L08_ACIDE_FAIBLE_BASE_FAIBLE: CurriculumChapter = {
           "paragraphText": "Pour une solution d'acide éthanoïque de concentration 10⁻⁴ mol/L (pH = 4,4), on trouve α = 3,98 × 10⁻⁵ / 10⁻⁴ ≈ 40 %.\nConclusion : le facteur d'ionisation augmente avec la dilution.",
           "exercise": {
             "id": "terminale_c_chimie_l08_acide_faible_base_faible_p03_q4",
-            "type": "mcq",
-            "prompt": "Quand on dilue une solution d'acide faible, son coefficient d'ionisation :",
+            "type": "true_false",
+            "prompt": "Quand on dilue une solution d’acide faible, son coefficient d’ionisation augmente.",
             "options": [
-              "Diminue",
-              "Reste constant",
-              "Devient nul",
-              "Augmente"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "De 4 % à 10⁻² mol/L, α passe à 40 % à 10⁻⁴ mol/L : il augmente avec la dilution."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l’acide éthanoïque passe d’environ 4 % à 10⁻² mol/L à 40 % à 10⁻⁴ mol/L."
           }
         },
         {
@@ -738,16 +719,15 @@ export const CHIMIE_TLE_CD_L08_ACIDE_FAIBLE_BASE_FAIBLE: CurriculumChapter = {
           "paragraphText": "Par contraste, un acide fort est totalement ionisé : son coefficient d'ionisation vaut 1 (100 %).\nC'est le cas de l'acide chlorhydrique, qui conduit fortement le courant (70 mA à 0,1 mol/L).",
           "exercise": {
             "id": "terminale_c_chimie_l08_acide_faible_base_faible_p03_q6",
-            "type": "mcq",
-            "prompt": "Pour un acide fort en solution aqueuse, le coefficient d'ionisation vaut :",
+            "type": "fill_words",
+            "prompt": "Pour un acide fort en solution aqueuse, le coefficient d’ionisation vaut ___.",
             "options": [
+              "1",
               "0",
-              "1 (ionisation totale)",
-              "0,04",
-              "Il dépend du pH seulement"
+              "0,04"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Un acide fort est totalement dissocié : toutes les molécules apportées sont ionisées, donc α = 1."
+            "correctAnswerIndex": 0,
+            "explanation": "Toutes les molécules sont ionisées."
           }
         },
         {
@@ -786,16 +766,15 @@ export const CHIMIE_TLE_CD_L08_ACIDE_FAIBLE_BASE_FAIBLE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_chimie_l08_acide_faible_base_faible_p03_q1",
-          "type": "mcq",
-          "prompt": "Le coefficient d'ionisation α est le rapport :",
+          "type": "fill_words",
+          "prompt": "Le coefficient d’ionisation α est le rapport des molécules ionisées sur les molécules ___.",
           "options": [
-            "Molécules apportées sur molécules ionisées",
-            "Molécules ionisées sur molécules apportées",
-            "Ions OH⁻ sur ions H₃O⁺",
-            "Volume sur quantité de matière"
+            "apportées",
+            "restantes",
+            "formées"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "α est la fraction des molécules qui se sont dissociées : molécules ionisées divisées par molécules apportées."
+          "correctAnswerIndex": 0,
+          "explanation": "α = molécules ionisées / molécules apportées."
         },
         {
           "id": "terminale_c_chimie_l08_acide_faible_base_faible_p03_q2",
@@ -825,16 +804,14 @@ export const CHIMIE_TLE_CD_L08_ACIDE_FAIBLE_BASE_FAIBLE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l08_acide_faible_base_faible_p03_q4",
-          "type": "mcq",
-          "prompt": "Quand on dilue une solution d'acide faible, son coefficient d'ionisation :",
+          "type": "true_false",
+          "prompt": "Quand on dilue une solution d’acide faible, son coefficient d’ionisation augmente.",
           "options": [
-            "Diminue",
-            "Reste constant",
-            "Devient nul",
-            "Augmente"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "De 4 % à 10⁻² mol/L, α passe à 40 % à 10⁻⁴ mol/L : il augmente avec la dilution."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l’acide éthanoïque passe d’environ 4 % à 10⁻² mol/L à 40 % à 10⁻⁴ mol/L."
         },
         {
           "id": "terminale_c_chimie_l08_acide_faible_base_faible_p03_q5",
@@ -851,16 +828,15 @@ export const CHIMIE_TLE_CD_L08_ACIDE_FAIBLE_BASE_FAIBLE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l08_acide_faible_base_faible_p03_q6",
-          "type": "mcq",
-          "prompt": "Pour un acide fort en solution aqueuse, le coefficient d'ionisation vaut :",
+          "type": "fill_words",
+          "prompt": "Pour un acide fort en solution aqueuse, le coefficient d’ionisation vaut ___.",
           "options": [
+            "1",
             "0",
-            "1 (ionisation totale)",
-            "0,04",
-            "Il dépend du pH seulement"
+            "0,04"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Un acide fort est totalement dissocié : toutes les molécules apportées sont ionisées, donc α = 1."
+          "correctAnswerIndex": 0,
+          "explanation": "Toutes les molécules sont ionisées."
         },
         {
           "id": "terminale_c_chimie_l08_acide_faible_base_faible_p03_relier",
@@ -948,16 +924,14 @@ export const CHIMIE_TLE_CD_L08_ACIDE_FAIBLE_BASE_FAIBLE: CurriculumChapter = {
           "paragraphText": "L'éthanoate de sodium se dissocie dans l'eau au cours d'une réaction chimique totale : CH₃COONa → CH₃COO⁻ + Na⁺.\nCette dissolution est une réaction chimique très exothermique.",
           "exercise": {
             "id": "terminale_c_chimie_l08_acide_faible_base_faible_p04_q2",
-            "type": "mcq",
-            "prompt": "La dissolution de l'éthanoate de sodium dans l'eau est :",
+            "type": "true_false",
+            "prompt": "La dissolution de l’éthanoate de sodium dans l’eau est partielle.",
             "options": [
-              "Partielle et endothermique",
-              "Totale et très exothermique",
-              "Impossible",
-              "Totale et sans dégagement de chaleur mentionné"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La dissolution de l'éthanoate de sodium est totale (flèche simple) et dégage beaucoup de chaleur."
+            "explanation": "Faux : elle est totale et très exothermique ; c’est la réaction de l’ion éthanoate avec l’eau qui est partielle."
           }
         },
         {
@@ -969,16 +943,15 @@ export const CHIMIE_TLE_CD_L08_ACIDE_FAIBLE_BASE_FAIBLE: CurriculumChapter = {
           "paragraphText": "Dans la solution, les ions CH₃COO⁻ réagissent avec des molécules d'eau pour donner des molécules d'acide éthanoïque CH₃COOH et des ions OH⁻.\nC'est cette réaction, et non la dissolution, qui est partielle.",
           "exercise": {
             "id": "terminale_c_chimie_l08_acide_faible_base_faible_p04_q3",
-            "type": "mcq",
-            "prompt": "En réagissant avec l'eau, l'ion éthanoate donne :",
+            "type": "fill_words",
+            "prompt": "En réagissant avec l’eau, l’ion éthanoate donne de l’acide éthanoïque et des ions ___.",
             "options": [
-              "De l'acide chlorhydrique",
-              "Des ions H₃O⁺",
-              "De l'acide éthanoïque et des ions OH⁻",
-              "Du dioxyde de carbone"
+              "OH⁻",
+              "H₃O⁺",
+              "Na⁺"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻ : les produits sont l'acide éthanoïque et l'ion hydroxyde."
+            "correctAnswerIndex": 0,
+            "explanation": "C’est pourquoi la solution est basique."
           }
         },
         {
@@ -1011,16 +984,15 @@ export const CHIMIE_TLE_CD_L08_ACIDE_FAIBLE_BASE_FAIBLE: CurriculumChapter = {
           "paragraphText": "Les bases faibles sont souvent des anions (bases conjuguées d'acides faibles) ou des molécules azotées.\nL'ammoniac NH₃ et la méthylamine en font partie.",
           "exercise": {
             "id": "terminale_c_chimie_l08_acide_faible_base_faible_p04_q5",
-            "type": "mcq",
-            "prompt": "Laquelle de ces espèces est une base faible ?",
+            "type": "fill_words",
+            "prompt": "L’___ (NH₃) est une base faible.",
             "options": [
-              "L'ammoniac NH₃",
-              "L'ion hydroxyde de la soude",
-              "L'ion sodium",
-              "L'ion chlorure"
+              "ammoniac",
+              "éthanol",
+              "eau oxygénée"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L'ammoniac réagit partiellement avec l'eau : c'est une base faible. OH⁻ est une base forte ; Na⁺ et Cl⁻ sont indifférents."
+            "explanation": "Il capte partiellement un proton de l’eau."
           }
         },
         {
@@ -1093,29 +1065,26 @@ export const CHIMIE_TLE_CD_L08_ACIDE_FAIBLE_BASE_FAIBLE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l08_acide_faible_base_faible_p04_q2",
-          "type": "mcq",
-          "prompt": "La dissolution de l'éthanoate de sodium dans l'eau est :",
+          "type": "true_false",
+          "prompt": "La dissolution de l’éthanoate de sodium dans l’eau est partielle.",
           "options": [
-            "Partielle et endothermique",
-            "Totale et très exothermique",
-            "Impossible",
-            "Totale et sans dégagement de chaleur mentionné"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La dissolution de l'éthanoate de sodium est totale (flèche simple) et dégage beaucoup de chaleur."
+          "explanation": "Faux : elle est totale et très exothermique ; c’est la réaction de l’ion éthanoate avec l’eau qui est partielle."
         },
         {
           "id": "terminale_c_chimie_l08_acide_faible_base_faible_p04_q3",
-          "type": "mcq",
-          "prompt": "En réagissant avec l'eau, l'ion éthanoate donne :",
+          "type": "fill_words",
+          "prompt": "En réagissant avec l’eau, l’ion éthanoate donne de l’acide éthanoïque et des ions ___.",
           "options": [
-            "De l'acide chlorhydrique",
-            "Des ions H₃O⁺",
-            "De l'acide éthanoïque et des ions OH⁻",
-            "Du dioxyde de carbone"
+            "OH⁻",
+            "H₃O⁺",
+            "Na⁺"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻ : les produits sont l'acide éthanoïque et l'ion hydroxyde."
+          "correctAnswerIndex": 0,
+          "explanation": "C’est pourquoi la solution est basique."
         },
         {
           "id": "terminale_c_chimie_l08_acide_faible_base_faible_p04_q4",
@@ -1132,16 +1101,15 @@ export const CHIMIE_TLE_CD_L08_ACIDE_FAIBLE_BASE_FAIBLE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l08_acide_faible_base_faible_p04_q5",
-          "type": "mcq",
-          "prompt": "Laquelle de ces espèces est une base faible ?",
+          "type": "fill_words",
+          "prompt": "L’___ (NH₃) est une base faible.",
           "options": [
-            "L'ammoniac NH₃",
-            "L'ion hydroxyde de la soude",
-            "L'ion sodium",
-            "L'ion chlorure"
+            "ammoniac",
+            "éthanol",
+            "eau oxygénée"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L'ammoniac réagit partiellement avec l'eau : c'est une base faible. OH⁻ est une base forte ; Na⁺ et Cl⁻ sont indifférents."
+          "explanation": "Il capte partiellement un proton de l’eau."
         },
         {
           "id": "terminale_c_chimie_l08_acide_faible_base_faible_p04_q6",
@@ -1238,16 +1206,15 @@ export const CHIMIE_TLE_CD_L08_ACIDE_FAIBLE_BASE_FAIBLE: CurriculumChapter = {
           "paragraphText": "Le pH de S₂ vaut 8,4 à 25 °C : la solution est basique, mais faiblement.\nÀ concentration égale, la soude (base forte) donnerait un pH de 12 : l'écart illustre le caractère faible de la base.",
           "exercise": {
             "id": "terminale_c_chimie_l08_acide_faible_base_faible_p05_q2",
-            "type": "mcq",
-            "prompt": "Une solution S₂ d'éthanoate de sodium à 10⁻² mol/L contient [H₃O⁺] ≈ 3,98 × 10⁻⁹ mol/L. Son pH vaut :",
+            "type": "fill_words",
+            "prompt": "Une solution dans laquelle [H₃O⁺] ≈ 3,98 × 10⁻⁹ mol/L a un pH de ___.",
             "options": [
-              "3,4",
               "8,4",
-              "12",
-              "5,6"
+              "3,4",
+              "9,0"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "pH = −log(3,98 × 10⁻⁹) ≈ 8,4 : basique, mais bien moins que la soude à la même concentration (pH 12)."
+            "correctAnswerIndex": 0,
+            "explanation": "pH = −log(3,98 × 10⁻⁹) ≈ 8,4."
           }
         },
         {
@@ -1259,16 +1226,15 @@ export const CHIMIE_TLE_CD_L08_ACIDE_FAIBLE_BASE_FAIBLE: CurriculumChapter = {
           "paragraphText": "Du pH on tire $[H_3O^+] = 3{,}98 \\times 10^{-9}$ mol/L, puis $[OH^-] = K_e/[H_3O^+] = 2{,}51 \\times 10^{-6}$ mol/L.\nC'est [OH⁻] qui mesure la quantité d'ions éthanoate ayant réagi.",
           "exercise": {
             "id": "terminale_c_chimie_l08_acide_faible_base_faible_p05_q3",
-            "type": "mcq",
-            "prompt": "Une solution S₂ d'éthanoate de sodium a un pH de 8,4 ([H₃O⁺] ≈ 3,98 × 10⁻⁹ mol/L). La concentration en ions hydroxyde vaut :",
+            "type": "fill_words",
+            "prompt": "À 25 °C, une solution de pH 8,4 contient [OH⁻] ≈ ___ mol/L.",
             "options": [
-              "$10^{-2}$ mol/L",
-              "$3{,}98 \\times 10^{-9}$ mol/L",
-              "$2{,}51 \\times 10^{-6}$ mol/L",
-              "$8{,}4$ mol/L"
+              "2,51 × 10⁻⁶",
+              "3,98 × 10⁻⁹",
+              "10⁻²"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "[OH⁻] = Ke/[H₃O⁺] = 10⁻¹⁴/3,98 × 10⁻⁹ ≈ 2,51 × 10⁻⁶ mol/L."
+            "correctAnswerIndex": 0,
+            "explanation": "[OH⁻] = 10⁻¹⁴ / [H₃O⁺] = 10⁻⁵’⁶ ≈ 2,51 × 10⁻⁶ mol/L."
           }
         },
         {
@@ -1280,16 +1246,14 @@ export const CHIMIE_TLE_CD_L08_ACIDE_FAIBLE_BASE_FAIBLE: CurriculumChapter = {
           "paragraphText": "La dissolution du sel étant totale, $[Na^+] = C_b = 10^{-2}$ mol/L.\nL'ion sodium est spectateur : il ne réagit pas avec l'eau.",
           "exercise": {
             "id": "terminale_c_chimie_l08_acide_faible_base_faible_p05_q4",
-            "type": "mcq",
-            "prompt": "On dissout de l'éthanoate de sodium à Cb = 10⁻² mol/L. Dans la solution, la concentration des ions sodium vaut :",
+            "type": "true_false",
+            "prompt": "Dans une solution d’éthanoate de sodium à 10⁻² mol/L, la concentration des ions sodium vaut 10⁻² mol/L.",
             "options": [
-              "$2{,}51 \\times 10^{-6}$ mol/L",
-              "0 mol/L",
-              "$3{,}98 \\times 10^{-9}$ mol/L",
-              "$10^{-2}$ mol/L, égale à Cb"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La dissolution est totale et Na⁺ ne réagit pas avec l'eau : [Na⁺] = Cb = 10⁻² mol/L."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : les ions Na⁺ ne réagissent pas avec l’eau."
           }
         },
         {
@@ -1383,42 +1347,38 @@ export const CHIMIE_TLE_CD_L08_ACIDE_FAIBLE_BASE_FAIBLE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l08_acide_faible_base_faible_p05_q2",
-          "type": "mcq",
-          "prompt": "Une solution S₂ d'éthanoate de sodium à 10⁻² mol/L contient [H₃O⁺] ≈ 3,98 × 10⁻⁹ mol/L. Son pH vaut :",
+          "type": "fill_words",
+          "prompt": "Une solution dans laquelle [H₃O⁺] ≈ 3,98 × 10⁻⁹ mol/L a un pH de ___.",
           "options": [
-            "3,4",
             "8,4",
-            "12",
-            "5,6"
+            "3,4",
+            "9,0"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "pH = −log(3,98 × 10⁻⁹) ≈ 8,4 : basique, mais bien moins que la soude à la même concentration (pH 12)."
+          "correctAnswerIndex": 0,
+          "explanation": "pH = −log(3,98 × 10⁻⁹) ≈ 8,4."
         },
         {
           "id": "terminale_c_chimie_l08_acide_faible_base_faible_p05_q3",
-          "type": "mcq",
-          "prompt": "Une solution S₂ d'éthanoate de sodium a un pH de 8,4 ([H₃O⁺] ≈ 3,98 × 10⁻⁹ mol/L). La concentration en ions hydroxyde vaut :",
+          "type": "fill_words",
+          "prompt": "À 25 °C, une solution de pH 8,4 contient [OH⁻] ≈ ___ mol/L.",
           "options": [
-            "$10^{-2}$ mol/L",
-            "$3{,}98 \\times 10^{-9}$ mol/L",
-            "$2{,}51 \\times 10^{-6}$ mol/L",
-            "$8{,}4$ mol/L"
+            "2,51 × 10⁻⁶",
+            "3,98 × 10⁻⁹",
+            "10⁻²"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "[OH⁻] = Ke/[H₃O⁺] = 10⁻¹⁴/3,98 × 10⁻⁹ ≈ 2,51 × 10⁻⁶ mol/L."
+          "correctAnswerIndex": 0,
+          "explanation": "[OH⁻] = 10⁻¹⁴ / [H₃O⁺] = 10⁻⁵’⁶ ≈ 2,51 × 10⁻⁶ mol/L."
         },
         {
           "id": "terminale_c_chimie_l08_acide_faible_base_faible_p05_q4",
-          "type": "mcq",
-          "prompt": "On dissout de l'éthanoate de sodium à Cb = 10⁻² mol/L. Dans la solution, la concentration des ions sodium vaut :",
+          "type": "true_false",
+          "prompt": "Dans une solution d’éthanoate de sodium à 10⁻² mol/L, la concentration des ions sodium vaut 10⁻² mol/L.",
           "options": [
-            "$2{,}51 \\times 10^{-6}$ mol/L",
-            "0 mol/L",
-            "$3{,}98 \\times 10^{-9}$ mol/L",
-            "$10^{-2}$ mol/L, égale à Cb"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La dissolution est totale et Na⁺ ne réagit pas avec l'eau : [Na⁺] = Cb = 10⁻² mol/L."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : les ions Na⁺ ne réagissent pas avec l’eau."
         },
         {
           "id": "terminale_c_chimie_l08_acide_faible_base_faible_p05_q5",
@@ -1532,16 +1492,14 @@ export const CHIMIE_TLE_CD_L08_ACIDE_FAIBLE_BASE_FAIBLE: CurriculumChapter = {
           "paragraphText": "• Équilibre chimique : état atteint quand les deux réactions inverses se compensent, avec coexistence des réactifs et des produits.\nIl se traduit dans l'équation-bilan par une double flèche ⇌.",
           "exercise": {
             "id": "terminale_c_chimie_l08_acide_faible_base_faible_p06_q2",
-            "type": "mcq",
-            "prompt": "L'équilibre chimique d'un acide faible en solution se reconnaît dans l'équation-bilan par :",
+            "type": "true_false",
+            "prompt": "L’équilibre d’un acide faible avec l’eau se note avec une flèche simple.",
             "options": [
-              "Une flèche simple",
-              "Un signe égal",
-              "Une double flèche, avec coexistence de l'acide et de ses ions",
-              "L'absence d'eau"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La double flèche traduit les deux réactions inverses qui se limitent mutuellement."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : on utilise une double flèche (⇌), car l’acide et ses ions coexistent."
           }
         },
         {
@@ -1574,16 +1532,15 @@ export const CHIMIE_TLE_CD_L08_ACIDE_FAIBLE_BASE_FAIBLE: CurriculumChapter = {
           "paragraphText": "Exemple : une solution de chlorure d'ammonium (C₁ = 5 × 10⁻² mol/L) a un pH de 5,3.\nL'ion ammonium NH₄⁺ est un acide faible : NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺, ce qui explique le caractère acide de la solution.",
           "exercise": {
             "id": "terminale_c_chimie_l08_acide_faible_base_faible_p06_q4",
-            "type": "mcq",
-            "prompt": "Une solution de chlorure d'ammonium NH₄Cl à 5 × 10⁻² mol/L est acide (pH = 5,3) parce que :",
+            "type": "fill_words",
+            "prompt": "Une solution de chlorure d’ammonium est acide, car l’ion ___ cède un proton à l’eau.",
             "options": [
-              "L'ion chlorure réagit avec l'eau",
-              "L'ion ammonium NH₄⁺, acide faible, cède un proton à l'eau",
-              "Le chlorure d'ammonium contient de l'acide chlorhydrique",
-              "L'ion sodium est absent"
+              "ammonium",
+              "chlorure",
+              "hydroxyde"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'ion ammonium cède un proton à l'eau, NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺, ce qui produit des ions H₃O⁺ ; Cl⁻ est indifférent."
+            "correctAnswerIndex": 0,
+            "explanation": "L’ion chlorure, lui, ne réagit pas avec l’eau."
           }
         },
         {
@@ -1616,16 +1573,15 @@ export const CHIMIE_TLE_CD_L08_ACIDE_FAIBLE_BASE_FAIBLE: CurriculumChapter = {
           "paragraphText": "Avec l'ion éthanoate, l'eau cède un proton : elle joue le rôle d'acide.\nAvec l'ion méthylammonium, l'eau arrache un proton : elle joue le rôle de base, et la solution obtenue est acide.",
           "exercise": {
             "id": "terminale_c_chimie_l08_acide_faible_base_faible_p06_q6",
-            "type": "mcq",
-            "prompt": "Dans la réaction de l'ion méthylammonium avec l'eau, l'eau joue le rôle :",
+            "type": "fill_words",
+            "prompt": "Quand l’ion méthylammonium réagit avec l’eau, l’eau joue le rôle de ___.",
             "options": [
-              "D'acide, car elle cède un proton",
-              "De solvant inerte uniquement",
-              "D'oxydant",
-              "De base, car elle arrache un proton à l'ion"
+              "base",
+              "acide",
+              "catalyseur"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "CH₃NH₃⁺ + H₂O ⇌ CH₃NH₂ + H₃O⁺ : l'eau capte le proton de l'ion méthylammonium, elle joue le rôle de base."
+            "correctAnswerIndex": 0,
+            "explanation": "Elle capte le proton cédé par l’ion méthylammonium."
           }
         },
         {
@@ -1677,16 +1633,14 @@ export const CHIMIE_TLE_CD_L08_ACIDE_FAIBLE_BASE_FAIBLE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l08_acide_faible_base_faible_p06_q2",
-          "type": "mcq",
-          "prompt": "L'équilibre chimique d'un acide faible en solution se reconnaît dans l'équation-bilan par :",
+          "type": "true_false",
+          "prompt": "L’équilibre d’un acide faible avec l’eau se note avec une flèche simple.",
           "options": [
-            "Une flèche simple",
-            "Un signe égal",
-            "Une double flèche, avec coexistence de l'acide et de ses ions",
-            "L'absence d'eau"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La double flèche traduit les deux réactions inverses qui se limitent mutuellement."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : on utilise une double flèche (⇌), car l’acide et ses ions coexistent."
         },
         {
           "id": "terminale_c_chimie_l08_acide_faible_base_faible_p06_q3",
@@ -1703,16 +1657,15 @@ export const CHIMIE_TLE_CD_L08_ACIDE_FAIBLE_BASE_FAIBLE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l08_acide_faible_base_faible_p06_q4",
-          "type": "mcq",
-          "prompt": "Une solution de chlorure d'ammonium NH₄Cl à 5 × 10⁻² mol/L est acide (pH = 5,3) parce que :",
+          "type": "fill_words",
+          "prompt": "Une solution de chlorure d’ammonium est acide, car l’ion ___ cède un proton à l’eau.",
           "options": [
-            "L'ion chlorure réagit avec l'eau",
-            "L'ion ammonium NH₄⁺, acide faible, cède un proton à l'eau",
-            "Le chlorure d'ammonium contient de l'acide chlorhydrique",
-            "L'ion sodium est absent"
+            "ammonium",
+            "chlorure",
+            "hydroxyde"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'ion ammonium cède un proton à l'eau, NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺, ce qui produit des ions H₃O⁺ ; Cl⁻ est indifférent."
+          "correctAnswerIndex": 0,
+          "explanation": "L’ion chlorure, lui, ne réagit pas avec l’eau."
         },
         {
           "id": "terminale_c_chimie_l08_acide_faible_base_faible_p06_q5",
@@ -1729,16 +1682,15 @@ export const CHIMIE_TLE_CD_L08_ACIDE_FAIBLE_BASE_FAIBLE: CurriculumChapter = {
         },
         {
           "id": "terminale_c_chimie_l08_acide_faible_base_faible_p06_q6",
-          "type": "mcq",
-          "prompt": "Dans la réaction de l'ion méthylammonium avec l'eau, l'eau joue le rôle :",
+          "type": "fill_words",
+          "prompt": "Quand l’ion méthylammonium réagit avec l’eau, l’eau joue le rôle de ___.",
           "options": [
-            "D'acide, car elle cède un proton",
-            "De solvant inerte uniquement",
-            "D'oxydant",
-            "De base, car elle arrache un proton à l'ion"
+            "base",
+            "acide",
+            "catalyseur"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "CH₃NH₃⁺ + H₂O ⇌ CH₃NH₂ + H₃O⁺ : l'eau capte le proton de l'ion méthylammonium, elle joue le rôle de base."
+          "correctAnswerIndex": 0,
+          "explanation": "Elle capte le proton cédé par l’ion méthylammonium."
         },
         {
           "id": "terminale_c_chimie_l08_acide_faible_base_faible_p06_relier",

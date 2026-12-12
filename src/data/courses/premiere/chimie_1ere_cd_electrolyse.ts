@@ -43,16 +43,15 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
           "paragraphText": "• Électrolyse : ensemble des réactions chimiques qui se produisent lors du passage du courant électrique dans une solution.\nLa solution dans laquelle plongent les électrodes est appelée un électrolyte.",
           "exercise": {
             "id": "premiere_c_chimie_l11_electrolyse_p01_q1",
-            "type": "mcq",
-            "prompt": "La solution utilisée au cours d'une électrolyse est appelée :",
+            "type": "fill_words",
+            "prompt": "La solution utilisée au cours d’une électrolyse s’appelle un ___.",
             "options": [
-              "Un électrolyte",
-              "Un indicateur",
-              "Un catalyseur",
-              "Un précipité"
+              "électrolyte",
+              "indicateur",
+              "catalyseur"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La solution dans laquelle plongent les électrodes et qui conduit le courant grâce à ses ions s'appelle l'électrolyte."
+            "explanation": "L’électrolyte contient des ions qui conduisent le courant."
           }
         },
         {
@@ -64,16 +63,14 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
           "paragraphText": "À la cathode, les cations captent des électrons.\nCapter des électrons est une réduction : il se produit toujours une réduction à la cathode.",
           "exercise": {
             "id": "premiere_c_chimie_l11_electrolyse_p01_q2",
-            "type": "mcq",
-            "prompt": "Au cours d'une électrolyse, il se produit à la cathode :",
+            "type": "true_false",
+            "prompt": "Au cours d’une électrolyse, il se produit une réduction à la cathode.",
             "options": [
-              "Une oxydation",
-              "Une réduction",
-              "Une dissolution sans électrons",
-              "Une combustion"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "À la cathode, les cations captent des électrons ; or capter des électrons, c'est une réduction."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : réduction à la cathode, oxydation à l’anode."
           }
         },
         {
@@ -106,16 +103,15 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
           "paragraphText": "Les cations sont des ions positifs : ils sont attirés par l'électrode négative du montage.\nCette électrode est la cathode, où ils seront réduits.",
           "exercise": {
             "id": "premiere_c_chimie_l11_electrolyse_p01_q4",
-            "type": "mcq",
-            "prompt": "Au cours de l'électrolyse, les cations migrent vers :",
+            "type": "fill_words",
+            "prompt": "Au cours d’une électrolyse, les cations migrent vers la ___.",
             "options": [
-              "L'anode uniquement",
-              "Le haut du tube",
-              "L'agitateur",
-              "La cathode"
+              "cathode",
+              "anode",
+              "surface"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Les cations sont positifs : ils sont attirés par l'électrode négative, la cathode, où ils sont réduits."
+            "correctAnswerIndex": 0,
+            "explanation": "Les cations (ions positifs) vont vers la cathode ; les anions vers l’anode."
           }
         },
         {
@@ -196,29 +192,26 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_chimie_l11_electrolyse_p01_q1",
-          "type": "mcq",
-          "prompt": "La solution utilisée au cours d'une électrolyse est appelée :",
+          "type": "fill_words",
+          "prompt": "La solution utilisée au cours d’une électrolyse s’appelle un ___.",
           "options": [
-            "Un électrolyte",
-            "Un indicateur",
-            "Un catalyseur",
-            "Un précipité"
+            "électrolyte",
+            "indicateur",
+            "catalyseur"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La solution dans laquelle plongent les électrodes et qui conduit le courant grâce à ses ions s'appelle l'électrolyte."
+          "explanation": "L’électrolyte contient des ions qui conduisent le courant."
         },
         {
           "id": "premiere_c_chimie_l11_electrolyse_p01_q2",
-          "type": "mcq",
-          "prompt": "Au cours d'une électrolyse, il se produit à la cathode :",
+          "type": "true_false",
+          "prompt": "Au cours d’une électrolyse, il se produit une réduction à la cathode.",
           "options": [
-            "Une oxydation",
-            "Une réduction",
-            "Une dissolution sans électrons",
-            "Une combustion"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "À la cathode, les cations captent des électrons ; or capter des électrons, c'est une réduction."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : réduction à la cathode, oxydation à l’anode."
         },
         {
           "id": "premiere_c_chimie_l11_electrolyse_p01_q3",
@@ -235,16 +228,15 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l11_electrolyse_p01_q4",
-          "type": "mcq",
-          "prompt": "Au cours de l'électrolyse, les cations migrent vers :",
+          "type": "fill_words",
+          "prompt": "Au cours d’une électrolyse, les cations migrent vers la ___.",
           "options": [
-            "L'anode uniquement",
-            "Le haut du tube",
-            "L'agitateur",
-            "La cathode"
+            "cathode",
+            "anode",
+            "surface"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Les cations sont positifs : ils sont attirés par l'électrode négative, la cathode, où ils sont réduits."
+          "correctAnswerIndex": 0,
+          "explanation": "Les cations (ions positifs) vont vers la cathode ; les anions vers l’anode."
         },
         {
           "id": "premiere_c_chimie_l11_electrolyse_p01_q5",
@@ -338,16 +330,15 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
           "paragraphText": "Le gaz recueilli à l'anode a une propriété caractéristique sur une bûchette incandescente.\nC'est le test du dioxygène décrit dans les observations.",
           "exercise": {
             "id": "premiere_c_chimie_l11_electrolyse_p02_q1",
-            "type": "mcq",
-            "prompt": "Le gaz formé à l'anode rallume une bûchette incandescente : c'est :",
+            "type": "fill_words",
+            "prompt": "À l’anode, le gaz qui rallume une bûchette incandescente est le ___.",
             "options": [
-              "Le dihydrogène",
-              "Le dioxygène",
-              "Le dichlore",
-              "Le dioxyde de carbone"
+              "dioxygène",
+              "dihydrogène",
+              "dichlore"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le dioxygène entretient la combustion : il rallume la bûchette."
+            "correctAnswerIndex": 0,
+            "explanation": "Il provient de l’oxydation de l’eau."
           }
         },
         {
@@ -422,16 +413,15 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
           "paragraphText": "Piège : les électrodes de platine servent seulement à conduire le courant dans cette expérience.\nLes espèces transformées sont l'eau et les ions hydronium de la solution.",
           "exercise": {
             "id": "premiere_c_chimie_l11_electrolyse_p02_q5",
-            "type": "mcq",
-            "prompt": "Dans cette électrolyse, les électrodes utilisées sont en :",
+            "type": "fill_words",
+            "prompt": "Pour l’électrolyse de l’acide sulfurique, les électrodes sont en ___.",
             "options": [
-              "Cuivre",
-              "Platine",
-              "Zinc",
-              "Étain"
+              "platine",
+              "cuivre",
+              "zinc"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le platine est un métal inattaquable : il conduit le courant sans réagir, ce sont l'eau et les ions hydronium qui sont transformés."
+            "correctAnswerIndex": 0,
+            "explanation": "Le platine ne réagit pas : seules l’eau et les ions interviennent."
           }
         },
         {
@@ -443,16 +433,14 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
           "paragraphText": "D'après le bilan, il se forme 2 molécules de dihydrogène pour 1 molécule de dioxygène.\nLe volume de dihydrogène recueilli est donc le double de celui du dioxygène.",
           "exercise": {
             "id": "premiere_c_chimie_l11_electrolyse_p02_q6",
-            "type": "mcq",
-            "prompt": "D'après le bilan, le volume de dihydrogène formé est, par rapport à celui de dioxygène :",
+            "type": "true_false",
+            "prompt": "L’électrolyse de l’acide sulfurique donne autant de dihydrogène que de dioxygène.",
             "options": [
-              "Égal",
-              "Trois fois plus grand",
-              "Le double",
-              "La moitié"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Les coefficients du bilan sont 2 pour $H_2$ et 1 pour $O_2$."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : d’après 2 H₂O → 2 H₂ + O₂, le volume de dihydrogène est le double."
           }
         },
         {
@@ -491,16 +479,15 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_chimie_l11_electrolyse_p02_q1",
-          "type": "mcq",
-          "prompt": "Le gaz formé à l'anode rallume une bûchette incandescente : c'est :",
+          "type": "fill_words",
+          "prompt": "À l’anode, le gaz qui rallume une bûchette incandescente est le ___.",
           "options": [
-            "Le dihydrogène",
-            "Le dioxygène",
-            "Le dichlore",
-            "Le dioxyde de carbone"
+            "dioxygène",
+            "dihydrogène",
+            "dichlore"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le dioxygène entretient la combustion : il rallume la bûchette."
+          "correctAnswerIndex": 0,
+          "explanation": "Il provient de l’oxydation de l’eau."
         },
         {
           "id": "premiere_c_chimie_l11_electrolyse_p02_q2",
@@ -543,29 +530,26 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l11_electrolyse_p02_q5",
-          "type": "mcq",
-          "prompt": "Dans cette électrolyse, les électrodes utilisées sont en :",
+          "type": "fill_words",
+          "prompt": "Pour l’électrolyse de l’acide sulfurique, les électrodes sont en ___.",
           "options": [
-            "Cuivre",
-            "Platine",
-            "Zinc",
-            "Étain"
+            "platine",
+            "cuivre",
+            "zinc"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le platine est un métal inattaquable : il conduit le courant sans réagir, ce sont l'eau et les ions hydronium qui sont transformés."
+          "correctAnswerIndex": 0,
+          "explanation": "Le platine ne réagit pas : seules l’eau et les ions interviennent."
         },
         {
           "id": "premiere_c_chimie_l11_electrolyse_p02_q6",
-          "type": "mcq",
-          "prompt": "D'après le bilan, le volume de dihydrogène formé est, par rapport à celui de dioxygène :",
+          "type": "true_false",
+          "prompt": "L’électrolyse de l’acide sulfurique donne autant de dihydrogène que de dioxygène.",
           "options": [
-            "Égal",
-            "Trois fois plus grand",
-            "Le double",
-            "La moitié"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Les coefficients du bilan sont 2 pour $H_2$ et 1 pour $O_2$."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : d’après 2 H₂O → 2 H₂ + O₂, le volume de dihydrogène est le double."
         },
         {
           "id": "premiere_c_chimie_l11_electrolyse_p02_relier",
@@ -634,16 +618,15 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
           "paragraphText": "Un dépôt métallique arborescent apparaît sur la cathode.\nIl correspond au métal contenu dans la solution sous forme d'ions.",
           "exercise": {
             "id": "premiere_c_chimie_l11_electrolyse_p03_q1",
-            "type": "mcq",
-            "prompt": "Le dépôt arborescent formé à la cathode est :",
+            "type": "fill_words",
+            "prompt": "Dans l’électrolyse du chlorure d’étain, la cathode se couvre d’un dépôt arborescent d’___.",
             "options": [
-              "Du dichlore",
-              "De l'étain métallique",
-              "Du graphite",
-              "Du chlorure d'étain solide"
+              "étain",
+              "argent",
+              "or"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les ions $Sn^{2+}$ réduits donnent l'étain métallique qui se dépose en arborescence."
+            "correctAnswerIndex": 0,
+            "explanation": "Les ions Sn²⁺ sont réduits : Sn²⁺ + 2 e⁻ → Sn."
           }
         },
         {
@@ -655,16 +638,15 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
           "paragraphText": "Des bulles gazeuses apparaissent à l'anode.\nUne goutte d'indigo versée à proximité se décolore, ce qui caractérise le dichlore.",
           "exercise": {
             "id": "premiere_c_chimie_l11_electrolyse_p03_q2",
-            "type": "mcq",
-            "prompt": "Le gaz formé à l'anode, qui décolore l'indigo, est :",
+            "type": "fill_words",
+            "prompt": "À l’anode, le gaz qui décolore l’indigo est le ___.",
             "options": [
-              "Le dioxygène",
-              "Le dihydrogène",
-              "Le dichlore",
-              "Le dioxyde de carbone"
+              "dichlore",
+              "dioxygène",
+              "dihydrogène"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le dichlore est un décolorant : c'est le test utilisé dans l'expérience."
+            "correctAnswerIndex": 0,
+            "explanation": "Les ions chlorure sont oxydés : 2 Cl⁻ → Cl₂ + 2 e⁻."
           }
         },
         {
@@ -739,16 +721,14 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
           "paragraphText": "Piège : dans cette expérience, les électrodes sont en graphite, et non en étain.\nL'étain déposé provient uniquement des ions de la solution.",
           "exercise": {
             "id": "premiere_c_chimie_l11_electrolyse_p03_q6",
-            "type": "mcq",
-            "prompt": "Les électrodes de l'électrolyse du chlorure d'étain sont en :",
+            "type": "true_false",
+            "prompt": "L’électrolyse du chlorure d’étain se fait avec des électrodes en graphite.",
             "options": [
-              "Étain",
-              "Platine",
-              "Graphite",
-              "Cuivre"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "On utilise des électrodes de graphite, conductrices et inertes : l'étain déposé à la cathode vient donc uniquement des ions $Sn^{2+}$ de la solution."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le graphite ne réagit pas avec le dichlore formé."
           }
         },
         {
@@ -787,29 +767,27 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_chimie_l11_electrolyse_p03_q1",
-          "type": "mcq",
-          "prompt": "Le dépôt arborescent formé à la cathode est :",
+          "type": "fill_words",
+          "prompt": "Dans l’électrolyse du chlorure d’étain, la cathode se couvre d’un dépôt arborescent d’___.",
           "options": [
-            "Du dichlore",
-            "De l'étain métallique",
-            "Du graphite",
-            "Du chlorure d'étain solide"
+            "étain",
+            "argent",
+            "or"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les ions $Sn^{2+}$ réduits donnent l'étain métallique qui se dépose en arborescence."
+          "correctAnswerIndex": 0,
+          "explanation": "Les ions Sn²⁺ sont réduits : Sn²⁺ + 2 e⁻ → Sn."
         },
         {
           "id": "premiere_c_chimie_l11_electrolyse_p03_q2",
-          "type": "mcq",
-          "prompt": "Le gaz formé à l'anode, qui décolore l'indigo, est :",
+          "type": "fill_words",
+          "prompt": "À l’anode, le gaz qui décolore l’indigo est le ___.",
           "options": [
-            "Le dioxygène",
-            "Le dihydrogène",
-            "Le dichlore",
-            "Le dioxyde de carbone"
+            "dichlore",
+            "dioxygène",
+            "dihydrogène"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le dichlore est un décolorant : c'est le test utilisé dans l'expérience."
+          "correctAnswerIndex": 0,
+          "explanation": "Les ions chlorure sont oxydés : 2 Cl⁻ → Cl₂ + 2 e⁻."
         },
         {
           "id": "premiere_c_chimie_l11_electrolyse_p03_q3",
@@ -852,16 +830,14 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l11_electrolyse_p03_q6",
-          "type": "mcq",
-          "prompt": "Les électrodes de l'électrolyse du chlorure d'étain sont en :",
+          "type": "true_false",
+          "prompt": "L’électrolyse du chlorure d’étain se fait avec des électrodes en graphite.",
           "options": [
-            "Étain",
-            "Platine",
-            "Graphite",
-            "Cuivre"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "On utilise des électrodes de graphite, conductrices et inertes : l'étain déposé à la cathode vient donc uniquement des ions $Sn^{2+}$ de la solution."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le graphite ne réagit pas avec le dichlore formé."
         },
         {
           "id": "premiere_c_chimie_l11_electrolyse_p03_relier",
@@ -930,16 +906,15 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
           "paragraphText": "Du côté de la cathode, un gaz se dégage.\nLa phénolphtaléine ajoutée vire au rose, signe d'un milieu devenu basique.",
           "exercise": {
             "id": "premiere_c_chimie_l11_electrolyse_p04_q1",
-            "type": "mcq",
-            "prompt": "À la cathode de l'électrolyse du chlorure de sodium, la phénolphtaléine vire au rose car :",
+            "type": "fill_words",
+            "prompt": "Dans l’électrolyse du chlorure de sodium, la phénolphtaléine vire au rose à la cathode, car le milieu y devient ___.",
             "options": [
-              "Le milieu est devenu acide",
-              "Le milieu est devenu basique",
-              "Du sodium métallique se dépose",
-              "L'indigo se décolore"
+              "basique",
+              "acide",
+              "neutre"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le rose de la phénolphtaléine indique un pH basique, dû aux ions hydroxyde formés."
+            "correctAnswerIndex": 0,
+            "explanation": "La réduction de l’eau produit des ions HO⁻."
           }
         },
         {
@@ -951,16 +926,14 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
           "paragraphText": "Contrairement au cas du chlorure d'étain, aucun dépôt de sodium n'apparaît.\nC'est l'eau qui capte les électrons à la cathode.",
           "exercise": {
             "id": "premiere_c_chimie_l11_electrolyse_p04_q2",
-            "type": "mcq",
-            "prompt": "À la cathode, l'espèce réduite est :",
+            "type": "true_false",
+            "prompt": "À la cathode de l’électrolyse du chlorure de sodium, ce sont les ions Na⁺ qui sont réduits.",
             "options": [
-              "L'ion sodium $Na^+$",
-              "L'ion chlorure",
-              "L'eau $H_2O$",
-              "Le dichlore"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Sa réduction produit le dihydrogène et les ions hydroxyde observés."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : c’est l’eau qui est réduite ; il se dégage du dihydrogène."
           }
         },
         {
@@ -972,16 +945,15 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
           "paragraphText": "Le bilan fait apparaître deux gaz et des ions hydroxyde.\nLes corps simples produits sont le dihydrogène et le dichlore.",
           "exercise": {
             "id": "premiere_c_chimie_l11_electrolyse_p04_q3",
-            "type": "mcq",
-            "prompt": "L'électrolyse du chlorure de sodium produit les corps simples :",
+            "type": "fill_words",
+            "prompt": "L’électrolyse de la solution de chlorure de sodium produit du dihydrogène et du ___.",
             "options": [
-              "$O_2$ et $Na$",
-              "$Sn$ et $Cl_2$",
-              "$H_2$ et $O_2$",
-              "$H_2$ et $Cl_2$"
+              "dichlore",
+              "sodium",
+              "dioxygène"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "À la cathode, l'eau est réduite en dihydrogène ; à l'anode, les ions chlorure sont oxydés en dichlore : $2H_2O + 2Cl^- \\rightarrow H_2 + Cl_2 + 2OH^-$."
+            "correctAnswerIndex": 0,
+            "explanation": "H₂ à la cathode, Cl₂ à l’anode."
           }
         },
         {
@@ -1083,42 +1055,38 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_chimie_l11_electrolyse_p04_q1",
-          "type": "mcq",
-          "prompt": "À la cathode de l'électrolyse du chlorure de sodium, la phénolphtaléine vire au rose car :",
+          "type": "fill_words",
+          "prompt": "Dans l’électrolyse du chlorure de sodium, la phénolphtaléine vire au rose à la cathode, car le milieu y devient ___.",
           "options": [
-            "Le milieu est devenu acide",
-            "Le milieu est devenu basique",
-            "Du sodium métallique se dépose",
-            "L'indigo se décolore"
+            "basique",
+            "acide",
+            "neutre"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le rose de la phénolphtaléine indique un pH basique, dû aux ions hydroxyde formés."
+          "correctAnswerIndex": 0,
+          "explanation": "La réduction de l’eau produit des ions HO⁻."
         },
         {
           "id": "premiere_c_chimie_l11_electrolyse_p04_q2",
-          "type": "mcq",
-          "prompt": "À la cathode, l'espèce réduite est :",
+          "type": "true_false",
+          "prompt": "À la cathode de l’électrolyse du chlorure de sodium, ce sont les ions Na⁺ qui sont réduits.",
           "options": [
-            "L'ion sodium $Na^+$",
-            "L'ion chlorure",
-            "L'eau $H_2O$",
-            "Le dichlore"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Sa réduction produit le dihydrogène et les ions hydroxyde observés."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c’est l’eau qui est réduite ; il se dégage du dihydrogène."
         },
         {
           "id": "premiere_c_chimie_l11_electrolyse_p04_q3",
-          "type": "mcq",
-          "prompt": "L'électrolyse du chlorure de sodium produit les corps simples :",
+          "type": "fill_words",
+          "prompt": "L’électrolyse de la solution de chlorure de sodium produit du dihydrogène et du ___.",
           "options": [
-            "$O_2$ et $Na$",
-            "$Sn$ et $Cl_2$",
-            "$H_2$ et $O_2$",
-            "$H_2$ et $Cl_2$"
+            "dichlore",
+            "sodium",
+            "dioxygène"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "À la cathode, l'eau est réduite en dihydrogène ; à l'anode, les ions chlorure sont oxydés en dichlore : $2H_2O + 2Cl^- \\rightarrow H_2 + Cl_2 + 2OH^-$."
+          "correctAnswerIndex": 0,
+          "explanation": "H₂ à la cathode, Cl₂ à l’anode."
         },
         {
           "id": "premiere_c_chimie_l11_electrolyse_p04_q4",
@@ -1213,16 +1181,15 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
           "paragraphText": "Il faut opposer nettement les deux types de réactions d'oxydoréduction.\nL'une est spontanée, l'autre est provoquée.",
           "exercise": {
             "id": "premiere_c_chimie_l11_electrolyse_p05_q1",
-            "type": "mcq",
-            "prompt": "La réaction d'électrolyse est :",
+            "type": "fill_words",
+            "prompt": "La réaction d’électrolyse n’est pas spontanée : elle est ___.",
             "options": [
-              "Spontanée",
-              "Provoquée ou forcée",
-              "Impossible",
-              "Toujours explosive"
+              "forcée",
+              "naturelle",
+              "instantanée"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Elle n'a lieu que si le générateur impose le passage du courant."
+            "correctAnswerIndex": 0,
+            "explanation": "Elle a besoin de l’énergie électrique d’un générateur."
           }
         },
         {
@@ -1255,16 +1222,14 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
           "paragraphText": "L'électrolyse ne crée pas une réaction nouvelle sans rapport avec les couples présents.\nElle inverse le sens de la transformation naturelle du système de couples.",
           "exercise": {
             "id": "premiere_c_chimie_l11_electrolyse_p05_q3",
-            "type": "mcq",
-            "prompt": "L'électrolyse réalise, par rapport à l'oxydoréduction spontanée des mêmes couples :",
+            "type": "true_false",
+            "prompt": "L’électrolyse réalise la réaction inverse de l’oxydoréduction spontanée des mêmes couples.",
             "options": [
-              "Exactement la même réaction dans le même sens",
-              "Une dissolution",
-              "Une réaction sans électrons",
-              "La réaction inverse"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "L'électrolyse est l'inverse de la réaction d'oxydoréduction spontanée entre les mêmes couples : le courant force le sens non naturel."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l’énergie électrique force la transformation dans le sens non naturel."
           }
         },
         {
@@ -1318,16 +1283,15 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
           "paragraphText": "• Identifier les espèces présentes dans l'électrolyte.\n• Le réducteur le plus fort est oxydé à l'anode et l'oxydant le plus fort est réduit à la cathode.\n• Écrire les demi-équations, puis le bilan.",
           "exercise": {
             "id": "premiere_c_chimie_l11_electrolyse_p05_q6",
-            "type": "mcq",
-            "prompt": "Pour prévoir les produits d'une électrolyse, on identifie d'abord :",
+            "type": "fill_words",
+            "prompt": "Pour prévoir les produits d’une électrolyse, on identifie d’abord les espèces présentes et les plus ___ de chaque famille.",
             "options": [
-              "La couleur de la solution",
-              "La masse des électrodes",
-              "Les espèces présentes et les plus fortes de chaque famille",
-              "Le volume du tube"
+              "fortes",
+              "faibles",
+              "colorées"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "On recense les espèces présentes, puis on cherche le réducteur le plus fort (oxydé à l'anode) et l'oxydant le plus fort (réduit à la cathode)."
+            "correctAnswerIndex": 0,
+            "explanation": "L’oxydant le plus fort est réduit à la cathode, le réducteur le plus fort est oxydé à l’anode."
           }
         },
         {
@@ -1366,16 +1330,15 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_chimie_l11_electrolyse_p05_q1",
-          "type": "mcq",
-          "prompt": "La réaction d'électrolyse est :",
+          "type": "fill_words",
+          "prompt": "La réaction d’électrolyse n’est pas spontanée : elle est ___.",
           "options": [
-            "Spontanée",
-            "Provoquée ou forcée",
-            "Impossible",
-            "Toujours explosive"
+            "forcée",
+            "naturelle",
+            "instantanée"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Elle n'a lieu que si le générateur impose le passage du courant."
+          "correctAnswerIndex": 0,
+          "explanation": "Elle a besoin de l’énergie électrique d’un générateur."
         },
         {
           "id": "premiere_c_chimie_l11_electrolyse_p05_q2",
@@ -1392,16 +1355,14 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l11_electrolyse_p05_q3",
-          "type": "mcq",
-          "prompt": "L'électrolyse réalise, par rapport à l'oxydoréduction spontanée des mêmes couples :",
+          "type": "true_false",
+          "prompt": "L’électrolyse réalise la réaction inverse de l’oxydoréduction spontanée des mêmes couples.",
           "options": [
-            "Exactement la même réaction dans le même sens",
-            "Une dissolution",
-            "Une réaction sans électrons",
-            "La réaction inverse"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "L'électrolyse est l'inverse de la réaction d'oxydoréduction spontanée entre les mêmes couples : le courant force le sens non naturel."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l’énergie électrique force la transformation dans le sens non naturel."
         },
         {
           "id": "premiere_c_chimie_l11_electrolyse_p05_q4",
@@ -1431,16 +1392,15 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l11_electrolyse_p05_q6",
-          "type": "mcq",
-          "prompt": "Pour prévoir les produits d'une électrolyse, on identifie d'abord :",
+          "type": "fill_words",
+          "prompt": "Pour prévoir les produits d’une électrolyse, on identifie d’abord les espèces présentes et les plus ___ de chaque famille.",
           "options": [
-            "La couleur de la solution",
-            "La masse des électrodes",
-            "Les espèces présentes et les plus fortes de chaque famille",
-            "Le volume du tube"
+            "fortes",
+            "faibles",
+            "colorées"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "On recense les espèces présentes, puis on cherche le réducteur le plus fort (oxydé à l'anode) et l'oxydant le plus fort (réduit à la cathode)."
+          "correctAnswerIndex": 0,
+          "explanation": "L’oxydant le plus fort est réduit à la cathode, le réducteur le plus fort est oxydé à l’anode."
         },
         {
           "id": "premiere_c_chimie_l11_electrolyse_p05_relier",
@@ -1506,16 +1466,15 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
           "paragraphText": "• Galvanoplastie : protection des métaux par dépôt d'une couche métallique obtenue par électrolyse.\nC'est l'une des grandes applications industrielles de l'électrolyse.",
           "exercise": {
             "id": "premiere_c_chimie_l11_electrolyse_p06_q1",
-            "type": "mcq",
-            "prompt": "La protection d'un métal par dépôt d'une couche métallique par électrolyse s'appelle :",
+            "type": "fill_words",
+            "prompt": "Le dépôt d’une couche métallique protectrice par électrolyse s’appelle la ___.",
             "options": [
-              "L'aluminothermie",
-              "La galvanoplastie",
-              "Le dosage",
-              "La combustion"
+              "galvanoplastie",
+              "aluminothermie",
+              "combustion"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le mot désigne justement le dépôt, par électrolyse, d'une couche métallique protectrice sur un objet placé en cathode."
+            "correctAnswerIndex": 0,
+            "explanation": "Exemples : l’argenture, l’étamage."
           }
         },
         {
@@ -1527,16 +1486,14 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
           "paragraphText": "Exemple : un bijoutier argente une bague en cuivre en l'électrolysant dans une solution contenant des ions argent $Ag^+$.\nPour recevoir le dépôt d'argent, la bague doit être le siège de la réduction des ions $Ag^+$.",
           "exercise": {
             "id": "premiere_c_chimie_l11_electrolyse_p06_q2",
-            "type": "mcq",
-            "prompt": "Pour argenter une bague par électrolyse, la bague doit être :",
+            "type": "true_false",
+            "prompt": "Pour argenter une bague par électrolyse, la bague doit être l’anode.",
             "options": [
-              "L'anode",
-              "Hors de la solution",
-              "La cathode",
-              "Le générateur"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "À la cathode, $Ag^+ + e^- \\rightarrow Ag$ : l'argent formé recouvre la bague et la protège de la corrosion."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle doit être la cathode, où les ions Ag⁺ sont réduits en argent."
           }
         },
         {
@@ -1590,16 +1547,15 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
           "paragraphText": "La demi-équation de cathode donne la quantité d'électrons nécessaire pour déposer une quantité de métal donnée.\nLa quantité d'électricité traversée vaut le produit de l'intensité par la durée de l'électrolyse.",
           "exercise": {
             "id": "premiere_c_chimie_l11_electrolyse_p06_q5",
-            "type": "mcq",
-            "prompt": "La quantité d'électricité qui traverse le circuit pendant une électrolyse vaut :",
+            "type": "fill_words",
+            "prompt": "La quantité d’électricité qui traverse le circuit d’une électrolyse vaut Q = I ___ t.",
             "options": [
-              "$Q = \\frac{I}{t}$",
-              "$Q = I \\times t$",
-              "$Q = I + t$",
-              "$Q = \\frac{t}{I}$"
+              "×",
+              "+",
+              "÷"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le courant d'intensité $I$ circule pendant la durée $t$ : la quantité d'électricité est $Q = I \\times t$ (en coulombs si $I$ est en A et $t$ en s)."
+            "correctAnswerIndex": 0,
+            "explanation": "Q (en coulombs) = intensité (A) × durée (s)."
           }
         },
         {
@@ -1659,29 +1615,26 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_chimie_l11_electrolyse_p06_q1",
-          "type": "mcq",
-          "prompt": "La protection d'un métal par dépôt d'une couche métallique par électrolyse s'appelle :",
+          "type": "fill_words",
+          "prompt": "Le dépôt d’une couche métallique protectrice par électrolyse s’appelle la ___.",
           "options": [
-            "L'aluminothermie",
-            "La galvanoplastie",
-            "Le dosage",
-            "La combustion"
+            "galvanoplastie",
+            "aluminothermie",
+            "combustion"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le mot désigne justement le dépôt, par électrolyse, d'une couche métallique protectrice sur un objet placé en cathode."
+          "correctAnswerIndex": 0,
+          "explanation": "Exemples : l’argenture, l’étamage."
         },
         {
           "id": "premiere_c_chimie_l11_electrolyse_p06_q2",
-          "type": "mcq",
-          "prompt": "Pour argenter une bague par électrolyse, la bague doit être :",
+          "type": "true_false",
+          "prompt": "Pour argenter une bague par électrolyse, la bague doit être l’anode.",
           "options": [
-            "L'anode",
-            "Hors de la solution",
-            "La cathode",
-            "Le générateur"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "À la cathode, $Ag^+ + e^- \\rightarrow Ag$ : l'argent formé recouvre la bague et la protège de la corrosion."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle doit être la cathode, où les ions Ag⁺ sont réduits en argent."
         },
         {
           "id": "premiere_c_chimie_l11_electrolyse_p06_q3",
@@ -1711,16 +1664,15 @@ export const CHIMIE_1ERE_CD_L11_ELECTROLYSE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_chimie_l11_electrolyse_p06_q5",
-          "type": "mcq",
-          "prompt": "La quantité d'électricité qui traverse le circuit pendant une électrolyse vaut :",
+          "type": "fill_words",
+          "prompt": "La quantité d’électricité qui traverse le circuit d’une électrolyse vaut Q = I ___ t.",
           "options": [
-            "$Q = \\frac{I}{t}$",
-            "$Q = I \\times t$",
-            "$Q = I + t$",
-            "$Q = \\frac{t}{I}$"
+            "×",
+            "+",
+            "÷"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le courant d'intensité $I$ circule pendant la durée $t$ : la quantité d'électricité est $Q = I \\times t$ (en coulombs si $I$ est en A et $t$ en s)."
+          "correctAnswerIndex": 0,
+          "explanation": "Q (en coulombs) = intensité (A) × durée (s)."
         },
         {
           "id": "premiere_c_chimie_l11_electrolyse_p06_q6",

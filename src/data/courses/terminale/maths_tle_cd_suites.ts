@@ -85,16 +85,11 @@ export const MATHS_TLE_CD_L09_SUITES: CurriculumChapter = {
           "paragraphText": "• Une suite géométrique de raison $q$ vérifie $v_{n+1} = qv_n$ pour tout entier $n$.\nExemple : si $(v_n)$ est géométrique de raison $-3$, alors $v_{n+1} = -3v_n$.\nLa raison multiplie chaque terme pour obtenir le suivant.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l09_suites_p01_q2",
-            "type": "mcq",
-            "prompt": "La suite $(v_n)$ est géométrique de raison $-3$. Quelle relation y a-t-il entre $v_{n+1}$ et $v_n$ ?",
-            "options": [
-              "$v_{n+1} = -3v_n$",
-              "$v_{n+1} = v_n - 3$",
-              "$v_{n+1} = v_n + 3$",
-              "$v_{n+1} = 3v_n$"
-            ],
+            "type": "true_false",
+            "prompt": "Si $(v_n)$ est géométrique de raison $-3$, alors $v_{n+1} = -3v_n$ pour tout entier naturel $n$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "Pour une suite géométrique de raison $q$, $v_{n+1} = qv_n$ ; ici $q = -3$, donc $v_{n+1} = -3v_n$."
+            "explanation": "Vrai : on passe d'un terme au suivant en multipliant par la raison."
           }
         },
         {
@@ -106,16 +101,11 @@ export const MATHS_TLE_CD_L09_SUITES: CurriculumChapter = {
           "paragraphText": "• Pour une suite arithmétique, $u_n = (n - p)r + u_p$ pour tous $n$ et $p$.\nExemple : $(u_n)$ arithmétique de raison $2$ et $u_3 = -5$ : $u_n = 2(n - 3) - 5$, soit $u_n = 2n - 11$.\nOn exprime $u_n$ en fonction de $n$ en partant d'un terme connu.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l09_suites_p01_q3",
-            "type": "mcq",
-            "prompt": "La suite $(u_n)$ est arithmétique de raison $2$ et $u_3 = -5$. Quelle est l'expression de $u_n$ en fonction de $n$ ?",
-            "options": [
-              "$u_n = 2n - 11$",
-              "$u_n = 2n - 5$",
-              "$u_n = 2n + 1$",
-              "$u_n = -2n - 11$"
-            ],
+            "type": "fill_words",
+            "prompt": "$(u_n)$ est arithmétique de raison $2$ avec $u_3 = -5$. Pour tout $n$, $u_n$ = ___.",
+            "options": ["$2n - 11$","$2n - 5$","$2n + 1$","$-2n - 11$"],
             "correctAnswerIndex": 0,
-            "explanation": "$u_n = (n - 3) \\times 2 + u_3 = 2(n - 3) - 5 = 2n - 11$."
+            "explanation": "$u_n = u_3 + 2(n - 3) = -5 + 2n - 6 = 2n - 11$."
           }
         },
         {
@@ -169,16 +159,11 @@ export const MATHS_TLE_CD_L09_SUITES: CurriculumChapter = {
           "paragraphText": "• Une entreprise achète un véhicule à $30\\ 000\\ 000$ F CFA ; il se déprécie de $20\\%$ par an.\nLe prix de revente après $n$ années est une suite géométrique : $u_{n+1} = u_n - 0{,}2u_n = 0{,}8u_n$, de premier terme $u_0 = 30\\ 000\\ 000$.\nAprès $5$ ans : $u_5 = 30\\ 000\\ 000 \\times 0{,}8^5 = 9\\ 830\\ 400$ F CFA. (Le prix d'un véhicule neuf augmente de $3\\%$ par an : $v_5 = 30\\ 000\\ 000 \\times 1{,}03^5 \\approx 34\\ 778\\ 222$ F CFA, soit une différence $v_5 - u_5 \\approx 24\\ 947\\ 822$ F CFA, inférieure à $25\\ 000\\ 000$ F CFA : l'employé peut acquérir le véhicule.)",
           "exercise": {
             "id": "terminale_c_maths_numerique_l09_suites_p01_q6",
-            "type": "mcq",
-            "prompt": "Un véhicule acheté $30\\ 000\\ 000$ F CFA se déprécie de $20\\%$ par an. Quel est son prix de revente après $5$ ans ?",
-            "options": [
-              "$9\\ 830\\ 400$ F CFA",
-              "$10\\ 000\\ 000$ F CFA",
-              "$9\\ 000\\ 000$ F CFA",
-              "$12\\ 000\\ 000$ F CFA"
-            ],
+            "type": "fill_words",
+            "prompt": "Un véhicule acheté $30\\ 000\\ 000$ F CFA perd $20\\%$ de sa valeur chaque année. Après $5$ ans, il vaut ___ F CFA.",
+            "options": ["$9\\ 830\\ 400$","$10\\ 000\\ 000$","$9\\ 000\\ 000$","$12\\ 000\\ 000$"],
             "correctAnswerIndex": 0,
-            "explanation": "Le prix suit une suite géométrique de raison $0{,}8$ : $u_5 = 30\\ 000\\ 000 \\times 0{,}8^5 = 30\\ 000\\ 000 \\times 0{,}32768 = 9\\ 830\\ 400$ F CFA."
+            "explanation": "Suite géométrique de raison $0{,}8$ : $30\\ 000\\ 000 \\times 0{,}8^5 = 9\\ 830\\ 400$."
           }
         },
         {
@@ -230,29 +215,19 @@ export const MATHS_TLE_CD_L09_SUITES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l09_suites_p01_q2",
-          "type": "mcq",
-          "prompt": "La suite $(v_n)$ est géométrique de raison $-3$. Quelle relation y a-t-il entre $v_{n+1}$ et $v_n$ ?",
-          "options": [
-            "$v_{n+1} = -3v_n$",
-            "$v_{n+1} = v_n - 3$",
-            "$v_{n+1} = v_n + 3$",
-            "$v_{n+1} = 3v_n$"
-          ],
+          "type": "true_false",
+          "prompt": "Si $(v_n)$ est géométrique de raison $-3$, alors $v_{n+1} = -3v_n$ pour tout entier naturel $n$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Pour une suite géométrique de raison $q$, $v_{n+1} = qv_n$ ; ici $q = -3$, donc $v_{n+1} = -3v_n$."
+          "explanation": "Vrai : on passe d'un terme au suivant en multipliant par la raison."
         },
         {
           "id": "terminale_c_maths_numerique_l09_suites_p01_q3",
-          "type": "mcq",
-          "prompt": "La suite $(u_n)$ est arithmétique de raison $2$ et $u_3 = -5$. Quelle est l'expression de $u_n$ en fonction de $n$ ?",
-          "options": [
-            "$u_n = 2n - 11$",
-            "$u_n = 2n - 5$",
-            "$u_n = 2n + 1$",
-            "$u_n = -2n - 11$"
-          ],
+          "type": "fill_words",
+          "prompt": "$(u_n)$ est arithmétique de raison $2$ avec $u_3 = -5$. Pour tout $n$, $u_n$ = ___.",
+          "options": ["$2n - 11$","$2n - 5$","$2n + 1$","$-2n - 11$"],
           "correctAnswerIndex": 0,
-          "explanation": "$u_n = (n - 3) \\times 2 + u_3 = 2(n - 3) - 5 = 2n - 11$."
+          "explanation": "$u_n = u_3 + 2(n - 3) = -5 + 2n - 6 = 2n - 11$."
         },
         {
           "id": "terminale_c_maths_numerique_l09_suites_p01_q4",
@@ -282,16 +257,11 @@ export const MATHS_TLE_CD_L09_SUITES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l09_suites_p01_q6",
-          "type": "mcq",
-          "prompt": "Un véhicule acheté $30\\ 000\\ 000$ F CFA se déprécie de $20\\%$ par an. Quel est son prix de revente après $5$ ans ?",
-          "options": [
-            "$9\\ 830\\ 400$ F CFA",
-            "$10\\ 000\\ 000$ F CFA",
-            "$9\\ 000\\ 000$ F CFA",
-            "$12\\ 000\\ 000$ F CFA"
-          ],
+          "type": "fill_words",
+          "prompt": "Un véhicule acheté $30\\ 000\\ 000$ F CFA perd $20\\%$ de sa valeur chaque année. Après $5$ ans, il vaut ___ F CFA.",
+          "options": ["$9\\ 830\\ 400$","$10\\ 000\\ 000$","$9\\ 000\\ 000$","$12\\ 000\\ 000$"],
           "correctAnswerIndex": 0,
-          "explanation": "Le prix suit une suite géométrique de raison $0{,}8$ : $u_5 = 30\\ 000\\ 000 \\times 0{,}8^5 = 30\\ 000\\ 000 \\times 0{,}32768 = 9\\ 830\\ 400$ F CFA."
+          "explanation": "Suite géométrique de raison $0{,}8$ : $30\\ 000\\ 000 \\times 0{,}8^5 = 9\\ 830\\ 400$."
         },
         {
           "id": "terminale_c_maths_numerique_l09_suites_p01_relier",
@@ -363,16 +333,11 @@ export const MATHS_TLE_CD_L09_SUITES: CurriculumChapter = {
           "paragraphText": "• Pour démontrer qu'une proposition dépendant de $n$ est vraie pour tout $n \\geq n_0$, on procède en trois étapes.\n1. Initialisation : on vérifie que la proposition est vraie au rang $n_0$.\n2. Hérédité : on suppose la proposition vraie au rang $k \\geq n_0$ et on démontre qu'elle est vraie au rang $k + 1$.\n3. Conclusion : la proposition est vraie pour tout $n \\geq n_0$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l09_suites_p02_q1",
-            "type": "mcq",
-            "prompt": "Quelles sont, dans l'ordre, les trois étapes du raisonnement par récurrence ?",
-            "options": [
-              "Initialisation, hérédité, conclusion",
-              "Hérédité, initialisation, conclusion",
-              "Initialisation, conclusion, généralisation",
-              "Vérification, hérédité, démonstration"
-            ],
+            "type": "fill_words",
+            "prompt": "Le raisonnement par récurrence comporte trois étapes : l'initialisation, ___, puis la conclusion.",
+            "options": ["l'hérédité","la généralisation","la vérification"],
             "correctAnswerIndex": 0,
-            "explanation": "On vérifie d'abord la proposition au rang initial (initialisation), puis on démontre l'hérédité (du rang k au rang k + 1), et on conclut."
+            "explanation": "On vérifie $P(n_0)$, puis on montre que $P(n)$ entraîne $P(n + 1)$."
           }
         },
         {
@@ -405,16 +370,11 @@ export const MATHS_TLE_CD_L09_SUITES: CurriculumChapter = {
           "paragraphText": "• Pour étudier le sens de variation, on étudie le signe de $u_{n+1} - u_n$ : s'il est positif, la suite est croissante ; s'il est négatif, elle est décroissante.\nExemple : $w_n = n^2 + 3n$ donne $w_{n+1} - w_n = 2n + 4 > 0$ pour tout $n$.\nDonc la suite $(w_n)$ est croissante.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l09_suites_p02_q3",
-            "type": "mcq",
-            "prompt": "Pour la suite définie par $w_n = n^2 + 3n$, que vaut $w_{n+1} - w_n$ et qu'en déduit-on ?",
-            "options": [
-              "$2n + 4 > 0$ : la suite est croissante",
-              "$2n + 4 < 0$ : la suite est décroissante",
-              "$-2n - 4 > 0$ : la suite est croissante",
-              "$2$ : la suite est constante"
-            ],
+            "type": "fill_words",
+            "prompt": "Pour $w_n = n^2 + 3n$, la différence $w_{n+1} - w_n$ vaut ___.",
+            "options": ["$2n + 4$","$2n + 3$","$2$","$-2n - 4$"],
             "correctAnswerIndex": 0,
-            "explanation": "$w_{n+1} - w_n = (n + 1)^2 + 3(n + 1) - (n^2 + 3n) = 2n + 4 > 0$ pour tout $n$ : la suite est croissante."
+            "explanation": "$(n + 1)^2 + 3(n + 1) - n^2 - 3n = 2n + 1 + 3 = 2n + 4 > 0$ : la suite est croissante."
           }
         },
         {
@@ -426,16 +386,11 @@ export const MATHS_TLE_CD_L09_SUITES: CurriculumChapter = {
           "paragraphText": "• Si $u_n > 0$ pour tout $n$, on compare le quotient $\\frac{u_{n+1}}{u_n}$ à $1$ : s'il est supérieur ou égal à $1$, la suite est croissante ; s'il est inférieur ou égal à $1$, elle est décroissante.\nExemple : $v_n = e^{-2n+1}$ donne $\\frac{v_{n+1}}{v_n} = e^{-2} < 1$.\nDonc la suite $(v_n)$ est décroissante.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l09_suites_p02_q4",
-            "type": "mcq",
-            "prompt": "Pour la suite définie par $v_n = e^{-2n+1}$, que vaut $\\frac{v_{n+1}}{v_n}$ et qu'en déduit-on ?",
-            "options": [
-              "$e^{-2} < 1$ : la suite est décroissante",
-              "$e^{-2} > 1$ : la suite est croissante",
-              "$e^2 < 1$ : la suite est décroissante",
-              "$e^{-2n} < 1$ : la suite est croissante"
-            ],
-            "correctAnswerIndex": 0,
-            "explanation": "$\\frac{v_{n+1}}{v_n} = \\frac{e^{-2(n+1)+1}}{e^{-2n+1}} = e^{-2} < 1$ : la suite $(v_n)$ est décroissante."
+            "type": "true_false",
+            "prompt": "Pour $v_n = e^{-2n+1}$, on a $\\frac{v_{n+1}}{v_n} = e^{-2}$, donc la suite $(v_n)$ est croissante.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : $e^{-2} < 1$ et $v_n > 0$, donc la suite est décroissante."
           }
         },
         {
@@ -516,16 +471,11 @@ export const MATHS_TLE_CD_L09_SUITES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_numerique_l09_suites_p02_q1",
-          "type": "mcq",
-          "prompt": "Quelles sont, dans l'ordre, les trois étapes du raisonnement par récurrence ?",
-          "options": [
-            "Initialisation, hérédité, conclusion",
-            "Hérédité, initialisation, conclusion",
-            "Initialisation, conclusion, généralisation",
-            "Vérification, hérédité, démonstration"
-          ],
+          "type": "fill_words",
+          "prompt": "Le raisonnement par récurrence comporte trois étapes : l'initialisation, ___, puis la conclusion.",
+          "options": ["l'hérédité","la généralisation","la vérification"],
           "correctAnswerIndex": 0,
-          "explanation": "On vérifie d'abord la proposition au rang initial (initialisation), puis on démontre l'hérédité (du rang k au rang k + 1), et on conclut."
+          "explanation": "On vérifie $P(n_0)$, puis on montre que $P(n)$ entraîne $P(n + 1)$."
         },
         {
           "id": "terminale_c_maths_numerique_l09_suites_p02_q2",
@@ -542,29 +492,19 @@ export const MATHS_TLE_CD_L09_SUITES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l09_suites_p02_q3",
-          "type": "mcq",
-          "prompt": "Pour la suite définie par $w_n = n^2 + 3n$, que vaut $w_{n+1} - w_n$ et qu'en déduit-on ?",
-          "options": [
-            "$2n + 4 > 0$ : la suite est croissante",
-            "$2n + 4 < 0$ : la suite est décroissante",
-            "$-2n - 4 > 0$ : la suite est croissante",
-            "$2$ : la suite est constante"
-          ],
+          "type": "fill_words",
+          "prompt": "Pour $w_n = n^2 + 3n$, la différence $w_{n+1} - w_n$ vaut ___.",
+          "options": ["$2n + 4$","$2n + 3$","$2$","$-2n - 4$"],
           "correctAnswerIndex": 0,
-          "explanation": "$w_{n+1} - w_n = (n + 1)^2 + 3(n + 1) - (n^2 + 3n) = 2n + 4 > 0$ pour tout $n$ : la suite est croissante."
+          "explanation": "$(n + 1)^2 + 3(n + 1) - n^2 - 3n = 2n + 1 + 3 = 2n + 4 > 0$ : la suite est croissante."
         },
         {
           "id": "terminale_c_maths_numerique_l09_suites_p02_q4",
-          "type": "mcq",
-          "prompt": "Pour la suite définie par $v_n = e^{-2n+1}$, que vaut $\\frac{v_{n+1}}{v_n}$ et qu'en déduit-on ?",
-          "options": [
-            "$e^{-2} < 1$ : la suite est décroissante",
-            "$e^{-2} > 1$ : la suite est croissante",
-            "$e^2 < 1$ : la suite est décroissante",
-            "$e^{-2n} < 1$ : la suite est croissante"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "$\\frac{v_{n+1}}{v_n} = \\frac{e^{-2(n+1)+1}}{e^{-2n+1}} = e^{-2} < 1$ : la suite $(v_n)$ est décroissante."
+          "type": "true_false",
+          "prompt": "Pour $v_n = e^{-2n+1}$, on a $\\frac{v_{n+1}}{v_n} = e^{-2}$, donc la suite $(v_n)$ est croissante.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : $e^{-2} < 1$ et $v_n > 0$, donc la suite est décroissante."
         },
         {
           "id": "terminale_c_maths_numerique_l09_suites_p02_q5",
@@ -662,16 +602,11 @@ export const MATHS_TLE_CD_L09_SUITES: CurriculumChapter = {
           "paragraphText": "• Dire que $u_n < -3$ pour tout $n$, c'est dire que tous les termes sont en dessous de $-3$.\n$-3$ est donc un majorant de la suite, pas un minorant : la suite est majorée par $-3$.\nL'affirmation « la suite est minorée par $-3$ » est fausse.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l09_suites_p03_q1",
-            "type": "mcq",
-            "prompt": "Si pour tout entier naturel $n$, $u_n < -3$, que peut-on dire de la suite $(u_n)$ ?",
-            "options": [
-              "La suite est majorée par $-3$",
-              "La suite est minorée par $-3$",
-              "La suite est bornée",
-              "La suite est convergente"
-            ],
+            "type": "fill_words",
+            "prompt": "Si $u_n < -3$ pour tout entier naturel $n$, la suite $(u_n)$ est ___ par $-3$.",
+            "options": ["majorée","minorée","multipliée"],
             "correctAnswerIndex": 0,
-            "explanation": "Tous les termes sont inférieurs à $-3$ : $-3$ est un majorant. La suite est majorée par $-3$, et non minorée par $-3$."
+            "explanation": "Tous les termes sont en dessous de $-3$ : $-3$ est un majorant."
           }
         },
         {
@@ -704,16 +639,11 @@ export const MATHS_TLE_CD_L09_SUITES: CurriculumChapter = {
           "paragraphText": "• Dire que $u_n \\geq 2$ pour tout $n$, c'est dire que tous les termes sont au-dessus de $2$.\n$2$ est donc un minorant de la suite, pas un majorant : la suite est minorée par $2$.\nL'affirmation « la suite est majorée par $2$ » est fausse.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l09_suites_p03_q3",
-            "type": "mcq",
-            "prompt": "Si pour tout entier naturel $n$, $u_n \\geq 2$, que peut-on dire de la suite $(u_n)$ ?",
-            "options": [
-              "La suite est minorée par $2$",
-              "La suite est majorée par $2$",
-              "La suite est bornée",
-              "La suite est convergente"
-            ],
+            "type": "true_false",
+            "prompt": "Si $u_n \\geq 2$ pour tout entier naturel $n$, la suite $(u_n)$ est minorée par $2$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "Tous les termes sont supérieurs ou égaux à 2 : 2 est un minorant. La suite est minorée par 2, et non majorée par 2."
+            "explanation": "Vrai : tous les termes sont au-dessus de $2$."
           }
         },
         {
@@ -725,16 +655,11 @@ export const MATHS_TLE_CD_L09_SUITES: CurriculumChapter = {
           "paragraphText": "• $|u_n| < 1$ pour tout $n$ signifie $-1 < u_n < 1$ pour tout $n$.\nLa suite est donc à la fois minorée par $-1$ et majorée par $1$ : elle est bornée.\nL'affirmation « si $|u_n| < 1$ pour tout $n$, alors la suite est bornée » est vraie.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l09_suites_p03_q4",
-            "type": "mcq",
-            "prompt": "Si pour tout entier naturel $n$, $|u_n| < 1$, que peut-on dire de la suite $(u_n)$ ?",
-            "options": [
-              "Elle est bornée",
-              "Elle est convergente",
-              "Elle est majorée par $1$ seulement",
-              "Elle est divergente"
-            ],
+            "type": "fill_words",
+            "prompt": "Si $|u_n| < 1$ pour tout entier naturel $n$, la suite $(u_n)$ est ___.",
+            "options": ["bornée","convergente","divergente"],
             "correctAnswerIndex": 0,
-            "explanation": "$|u_n| < 1$ donne $-1 < u_n < 1$ pour tout $n$ : la suite est minorée par $-1$ et majorée par $1$, donc bornée."
+            "explanation": "$-1 < u_n < 1$ : elle est majorée et minorée. Cela ne suffit pas pour qu'elle converge."
           }
         },
         {
@@ -815,16 +740,11 @@ export const MATHS_TLE_CD_L09_SUITES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_numerique_l09_suites_p03_q1",
-          "type": "mcq",
-          "prompt": "Si pour tout entier naturel $n$, $u_n < -3$, que peut-on dire de la suite $(u_n)$ ?",
-          "options": [
-            "La suite est majorée par $-3$",
-            "La suite est minorée par $-3$",
-            "La suite est bornée",
-            "La suite est convergente"
-          ],
+          "type": "fill_words",
+          "prompt": "Si $u_n < -3$ pour tout entier naturel $n$, la suite $(u_n)$ est ___ par $-3$.",
+          "options": ["majorée","minorée","multipliée"],
           "correctAnswerIndex": 0,
-          "explanation": "Tous les termes sont inférieurs à $-3$ : $-3$ est un majorant. La suite est majorée par $-3$, et non minorée par $-3$."
+          "explanation": "Tous les termes sont en dessous de $-3$ : $-3$ est un majorant."
         },
         {
           "id": "terminale_c_maths_numerique_l09_suites_p03_q2",
@@ -841,29 +761,19 @@ export const MATHS_TLE_CD_L09_SUITES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l09_suites_p03_q3",
-          "type": "mcq",
-          "prompt": "Si pour tout entier naturel $n$, $u_n \\geq 2$, que peut-on dire de la suite $(u_n)$ ?",
-          "options": [
-            "La suite est minorée par $2$",
-            "La suite est majorée par $2$",
-            "La suite est bornée",
-            "La suite est convergente"
-          ],
+          "type": "true_false",
+          "prompt": "Si $u_n \\geq 2$ pour tout entier naturel $n$, la suite $(u_n)$ est minorée par $2$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Tous les termes sont supérieurs ou égaux à 2 : 2 est un minorant. La suite est minorée par 2, et non majorée par 2."
+          "explanation": "Vrai : tous les termes sont au-dessus de $2$."
         },
         {
           "id": "terminale_c_maths_numerique_l09_suites_p03_q4",
-          "type": "mcq",
-          "prompt": "Si pour tout entier naturel $n$, $|u_n| < 1$, que peut-on dire de la suite $(u_n)$ ?",
-          "options": [
-            "Elle est bornée",
-            "Elle est convergente",
-            "Elle est majorée par $1$ seulement",
-            "Elle est divergente"
-          ],
+          "type": "fill_words",
+          "prompt": "Si $|u_n| < 1$ pour tout entier naturel $n$, la suite $(u_n)$ est ___.",
+          "options": ["bornée","convergente","divergente"],
           "correctAnswerIndex": 0,
-          "explanation": "$|u_n| < 1$ donne $-1 < u_n < 1$ pour tout $n$ : la suite est minorée par $-1$ et majorée par $1$, donc bornée."
+          "explanation": "$-1 < u_n < 1$ : elle est majorée et minorée. Cela ne suffit pas pour qu'elle converge."
         },
         {
           "id": "terminale_c_maths_numerique_l09_suites_p03_q5",
@@ -982,16 +892,11 @@ export const MATHS_TLE_CD_L09_SUITES: CurriculumChapter = {
           "paragraphText": "• Une suite arithmétique de raison $r > 0$ vérifie $u_n = nr + u_0$ : elle tend vers $+\\infty$.\nElle n'admet donc pas de limite finie : elle est divergente.\nSeule une suite arithmétique de raison nulle (suite constante) est convergente.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l09_suites_p04_q2",
-            "type": "mcq",
-            "prompt": "Une suite arithmétique de raison strictement positive est-elle convergente ?",
-            "options": [
-              "Non, elle diverge vers $+\\infty$",
-              "Oui, elle converge vers sa raison",
-              "Oui, elle converge vers $0$",
-              "Non, elle diverge vers $-\\infty$"
-            ],
-            "correctAnswerIndex": 0,
-            "explanation": "Avec r > 0, u_n = nr + u_0 tend vers +∞ : la suite n'admet pas de limite finie, elle est divergente."
+            "type": "true_false",
+            "prompt": "Une suite arithmétique de raison strictement positive converge vers sa raison.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : $u_n = u_0 + nr$ avec $r > 0$ tend vers $+\\infty$ ; la suite diverge."
           }
         },
         {
@@ -1003,16 +908,11 @@ export const MATHS_TLE_CD_L09_SUITES: CurriculumChapter = {
           "paragraphText": "• Si $-1 < q < 1$, alors $\\lim_{n \\to +\\infty} q^n = 0$.\nUne suite géométrique de raison $q \\in ]-1 ; 1[$ converge donc vers $0$.\nSi $q > 1$, elle diverge vers $+\\infty$ ; si $q \\leq -1$, elle n'a pas de limite.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l09_suites_p04_q3",
-            "type": "mcq",
-            "prompt": "Une suite géométrique de raison $q \\in ]-1 ; 1[$ est-elle convergente ?",
-            "options": [
-              "Oui, elle converge vers $0$",
-              "Non, elle diverge vers $+\\infty$",
-              "Non, elle n'a pas de limite",
-              "Oui, elle converge vers $1$"
-            ],
+            "type": "fill_words",
+            "prompt": "Une suite géométrique de raison $q \\in ]-1 ; 1[$ converge vers ___.",
+            "options": ["$0$","$1$","$q$"],
             "correctAnswerIndex": 0,
-            "explanation": "Pour -1 < q < 1, lim q^n = 0 : une suite géométrique de raison q dans ]-1 ; 1[ converge vers 0."
+            "explanation": "Pour $|q| < 1$, $q^n \\to 0$."
           }
         },
         {
@@ -1025,16 +925,11 @@ export const MATHS_TLE_CD_L09_SUITES: CurriculumChapter = {
           "konanTip": "Le PDF (p. 5) écrit « lim f(x) = 3 » puis « Donc : lim u_n = 0 » pour la limite de (3n²−2n+1)/n³ : la valeur retenue est 0, conforme au calcul.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l09_suites_p04_q4",
-            "type": "mcq",
-            "prompt": "Que vaut $\\lim_{n \\to +\\infty} n^{-2}$ ?",
-            "options": [
-              "$0$",
-              "$+\\infty$",
-              "$1$",
-              "Elle n'existe pas"
-            ],
+            "type": "fill_words",
+            "prompt": "La limite de $n^{-2}$ quand $n$ tend vers $+\\infty$ vaut ___.",
+            "options": ["$0$","$+\\infty$","$1$"],
             "correctAnswerIndex": 0,
-            "explanation": "$n^{-2} = \\frac{1}{n^2}$ et, pour α > 0, lim 1/n^α = 0 : la limite vaut 0."
+            "explanation": "$n^{-2} = \\frac{1}{n^2}$ et $n^2 \\to +\\infty$."
           }
         },
         {
@@ -1128,42 +1023,27 @@ export const MATHS_TLE_CD_L09_SUITES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l09_suites_p04_q2",
-          "type": "mcq",
-          "prompt": "Une suite arithmétique de raison strictement positive est-elle convergente ?",
-          "options": [
-            "Non, elle diverge vers $+\\infty$",
-            "Oui, elle converge vers sa raison",
-            "Oui, elle converge vers $0$",
-            "Non, elle diverge vers $-\\infty$"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "Avec r > 0, u_n = nr + u_0 tend vers +∞ : la suite n'admet pas de limite finie, elle est divergente."
+          "type": "true_false",
+          "prompt": "Une suite arithmétique de raison strictement positive converge vers sa raison.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : $u_n = u_0 + nr$ avec $r > 0$ tend vers $+\\infty$ ; la suite diverge."
         },
         {
           "id": "terminale_c_maths_numerique_l09_suites_p04_q3",
-          "type": "mcq",
-          "prompt": "Une suite géométrique de raison $q \\in ]-1 ; 1[$ est-elle convergente ?",
-          "options": [
-            "Oui, elle converge vers $0$",
-            "Non, elle diverge vers $+\\infty$",
-            "Non, elle n'a pas de limite",
-            "Oui, elle converge vers $1$"
-          ],
+          "type": "fill_words",
+          "prompt": "Une suite géométrique de raison $q \\in ]-1 ; 1[$ converge vers ___.",
+          "options": ["$0$","$1$","$q$"],
           "correctAnswerIndex": 0,
-          "explanation": "Pour -1 < q < 1, lim q^n = 0 : une suite géométrique de raison q dans ]-1 ; 1[ converge vers 0."
+          "explanation": "Pour $|q| < 1$, $q^n \\to 0$."
         },
         {
           "id": "terminale_c_maths_numerique_l09_suites_p04_q4",
-          "type": "mcq",
-          "prompt": "Que vaut $\\lim_{n \\to +\\infty} n^{-2}$ ?",
-          "options": [
-            "$0$",
-            "$+\\infty$",
-            "$1$",
-            "Elle n'existe pas"
-          ],
+          "type": "fill_words",
+          "prompt": "La limite de $n^{-2}$ quand $n$ tend vers $+\\infty$ vaut ___.",
+          "options": ["$0$","$+\\infty$","$1$"],
           "correctAnswerIndex": 0,
-          "explanation": "$n^{-2} = \\frac{1}{n^2}$ et, pour α > 0, lim 1/n^α = 0 : la limite vaut 0."
+          "explanation": "$n^{-2} = \\frac{1}{n^2}$ et $n^2 \\to +\\infty$."
         },
         {
           "id": "terminale_c_maths_numerique_l09_suites_p04_q5",
@@ -1324,16 +1204,11 @@ export const MATHS_TLE_CD_L09_SUITES: CurriculumChapter = {
           "paragraphText": "• Pour une suite géométrique de raison $a$ avec $-1 < a < 1$, $\\lim_{n \\to +\\infty} a^n = 0$.\nIci $a = -\\frac{2}{e}$ et $\\left|-\\frac{2}{e}\\right| = \\frac{2}{e} \\approx 0{,}74 < 1$.\nDonc $\\lim_{n \\to +\\infty} \\left(-\\frac{2}{e}\\right)^n = 0$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l09_suites_p05_q4",
-            "type": "mcq",
-            "prompt": "Que vaut $\\lim_{n \\to +\\infty} \\left(-\\frac{2}{e}\\right)^n$ ?",
-            "options": [
-              "$0$",
-              "$+\\infty$",
-              "$1$",
-              "Elle n'existe pas"
-            ],
+            "type": "fill_words",
+            "prompt": "Comme $\\left|-\\frac{2}{e}\\right| < 1$, la limite de $\\left(-\\frac{2}{e}\\right)^n$ vaut ___.",
+            "options": ["$0$","$+\\infty$","$1$"],
             "correctAnswerIndex": 0,
-            "explanation": "La raison a = −2/e vérifie −1 < a < 1 (|a| ≈ 0,74 < 1) : la limite vaut 0."
+            "explanation": "$e \\approx 2{,}72 > 2$, donc la raison est dans $]-1 ; 1[$."
           }
         },
         {
@@ -1345,16 +1220,11 @@ export const MATHS_TLE_CD_L09_SUITES: CurriculumChapter = {
           "paragraphText": "• Si $a > 0$, alors $\\lim_{n \\to +\\infty} \\frac{\\ln n}{n^a} = 0$ : le logarithme est négligeable devant toute puissance de $n$.\nDe même, si $a > 1$ et $\\alpha > 0$, alors $\\lim_{n \\to +\\infty} \\frac{n^\\alpha}{a^n} = 0$ : la puissance est négligeable devant l'exponentielle.\nEt si $0 < a < 1$ et $\\alpha < 0$, alors $\\lim_{n \\to +\\infty} \\frac{n^\\alpha}{a^n} = +\\infty$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l09_suites_p05_q5",
-            "type": "mcq",
-            "prompt": "Si $a > 0$, que vaut $\\lim_{n \\to +\\infty} \\frac{\\ln n}{n^a}$ ?",
-            "options": [
-              "$0$",
-              "$+\\infty$",
-              "$1$",
-              "$a$"
-            ],
+            "type": "true_false",
+            "prompt": "Pour tout réel $a > 0$, on a $\\lim_{n \\to +\\infty} \\frac{\\ln n}{n^a} = 0$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "Par croissance comparée, pour a > 0, lim (ln n)/n^a = 0 : le logarithme est négligeable devant n^a."
+            "explanation": "Vrai : croissances comparées, toute puissance positive de $n$ l'emporte sur $\\ln n$."
           }
         },
         {
@@ -1366,16 +1236,11 @@ export const MATHS_TLE_CD_L09_SUITES: CurriculumChapter = {
           "paragraphText": "• Pour une suite géométrique de raison $a > 1$, $\\lim_{n \\to +\\infty} a^n = +\\infty$.\nIci $a = \\frac{7}{5} > 1$.\nDonc $\\lim_{n \\to +\\infty} \\left(\\frac{7}{5}\\right)^n = +\\infty$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l09_suites_p05_q6",
-            "type": "mcq",
-            "prompt": "Que vaut $\\lim_{n \\to +\\infty} \\left(\\frac{7}{5}\\right)^n$ ?",
-            "options": [
-              "$+\\infty$",
-              "$0$",
-              "$1$",
-              "Elle n'existe pas"
-            ],
+            "type": "fill_words",
+            "prompt": "Comme $\\frac{7}{5} > 1$, la limite de $\\left(\\frac{7}{5}\\right)^n$ vaut ___.",
+            "options": ["$+\\infty$","$0$","$1$"],
             "correctAnswerIndex": 0,
-            "explanation": "La raison a = 7/5 est supérieure à 1 : la suite géométrique diverge vers +∞."
+            "explanation": "Une suite géométrique de raison $q > 1$ tend vers $+\\infty$."
           }
         },
         {
@@ -1453,42 +1318,27 @@ export const MATHS_TLE_CD_L09_SUITES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l09_suites_p05_q4",
-          "type": "mcq",
-          "prompt": "Que vaut $\\lim_{n \\to +\\infty} \\left(-\\frac{2}{e}\\right)^n$ ?",
-          "options": [
-            "$0$",
-            "$+\\infty$",
-            "$1$",
-            "Elle n'existe pas"
-          ],
+          "type": "fill_words",
+          "prompt": "Comme $\\left|-\\frac{2}{e}\\right| < 1$, la limite de $\\left(-\\frac{2}{e}\\right)^n$ vaut ___.",
+          "options": ["$0$","$+\\infty$","$1$"],
           "correctAnswerIndex": 0,
-          "explanation": "La raison a = −2/e vérifie −1 < a < 1 (|a| ≈ 0,74 < 1) : la limite vaut 0."
+          "explanation": "$e \\approx 2{,}72 > 2$, donc la raison est dans $]-1 ; 1[$."
         },
         {
           "id": "terminale_c_maths_numerique_l09_suites_p05_q5",
-          "type": "mcq",
-          "prompt": "Si $a > 0$, que vaut $\\lim_{n \\to +\\infty} \\frac{\\ln n}{n^a}$ ?",
-          "options": [
-            "$0$",
-            "$+\\infty$",
-            "$1$",
-            "$a$"
-          ],
+          "type": "true_false",
+          "prompt": "Pour tout réel $a > 0$, on a $\\lim_{n \\to +\\infty} \\frac{\\ln n}{n^a} = 0$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Par croissance comparée, pour a > 0, lim (ln n)/n^a = 0 : le logarithme est négligeable devant n^a."
+          "explanation": "Vrai : croissances comparées, toute puissance positive de $n$ l'emporte sur $\\ln n$."
         },
         {
           "id": "terminale_c_maths_numerique_l09_suites_p05_q6",
-          "type": "mcq",
-          "prompt": "Que vaut $\\lim_{n \\to +\\infty} \\left(\\frac{7}{5}\\right)^n$ ?",
-          "options": [
-            "$+\\infty$",
-            "$0$",
-            "$1$",
-            "Elle n'existe pas"
-          ],
+          "type": "fill_words",
+          "prompt": "Comme $\\frac{7}{5} > 1$, la limite de $\\left(\\frac{7}{5}\\right)^n$ vaut ___.",
+          "options": ["$+\\infty$","$0$","$1$"],
           "correctAnswerIndex": 0,
-          "explanation": "La raison a = 7/5 est supérieure à 1 : la suite géométrique diverge vers +∞."
+          "explanation": "Une suite géométrique de raison $q > 1$ tend vers $+\\infty$."
         },
         {
           "id": "terminale_c_maths_numerique_l09_suites_p05_relier",
@@ -1581,16 +1431,11 @@ export const MATHS_TLE_CD_L09_SUITES: CurriculumChapter = {
           "paragraphText": "• On multiplie par la quantité conjuguée : $\\sqrt{n^2 + 1} - n = \\frac{1}{\\sqrt{n^2 + 1} + n}$.\nOr $\\lim_{n \\to +\\infty} \\left(\\sqrt{n^2 + 1} + n\\right) = +\\infty$.\nDonc $\\lim_{n \\to +\\infty} \\left(\\sqrt{n^2 + 1} - n\\right) = 0$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l09_suites_p06_q2",
-            "type": "mcq",
-            "prompt": "Que vaut $\\lim_{n \\to +\\infty} \\left(\\sqrt{n^2 + 1} - n\\right)$ ?",
-            "options": [
-              "$0$",
-              "$1$",
-              "$+\\infty$",
-              "$\\frac{1}{2}$"
-            ],
+            "type": "fill_words",
+            "prompt": "La limite de $\\sqrt{n^2 + 1} - n$ quand $n$ tend vers $+\\infty$ vaut ___.",
+            "options": ["$0$","$1$","$+\\infty$","$\\frac{1}{2}$"],
             "correctAnswerIndex": 0,
-            "explanation": "Par la quantité conjuguée, √(n²+1) − n = 1/(√(n²+1) + n) : le dénominateur tend vers +∞, donc la limite vaut 0."
+            "explanation": "Avec la quantité conjuguée : $\\frac{1}{\\sqrt{n^2 + 1} + n} \\to 0$."
           }
         },
         {
@@ -1602,16 +1447,11 @@ export const MATHS_TLE_CD_L09_SUITES: CurriculumChapter = {
           "paragraphText": "• Comme $\\cos n \\leq 1$ pour tout $n$, on a $u_n = -n + \\cos n \\leq -n + 1$ pour tout $n$.\nOr $\\lim_{n \\to +\\infty} (-n + 1) = -\\infty$.\nPar le théorème de comparaison, $\\lim_{n \\to +\\infty} u_n = -\\infty$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l09_suites_p06_q3",
-            "type": "mcq",
-            "prompt": "Soit $u_n = -n + \\cos n$. Que vaut $\\lim_{n \\to +\\infty} u_n$ ?",
-            "options": [
-              "$-\\infty$",
-              "$+\\infty$",
-              "$0$",
-              "$1$"
-            ],
-            "correctAnswerIndex": 0,
-            "explanation": "Comme cos n ≤ 1, u_n ≤ −n + 1 et lim (−n + 1) = −∞ : par comparaison, lim u_n = −∞."
+            "type": "true_false",
+            "prompt": "Pour $u_n = -n + \\cos n$, on a $\\lim_{n \\to +\\infty} u_n = +\\infty$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : $u_n \\leq -n + 1$ et $-n + 1 \\to -\\infty$, donc $u_n \\to -\\infty$."
           }
         },
         {
@@ -1644,16 +1484,11 @@ export const MATHS_TLE_CD_L09_SUITES: CurriculumChapter = {
           "paragraphText": "• On écrit $v_n = n\\sin\\left(\\frac{1}{n}\\right) = \\frac{\\sin\\left(\\frac{1}{n}\\right)}{\\frac{1}{n}} = f(u_n)$ avec $u_n = \\frac{1}{n}$ et $f(x) = \\frac{\\sin x}{x}$.\nOn a $\\lim_{n \\to +\\infty} u_n = 0$ et $\\lim_{x \\to 0} f(x) = 1$.\nDonc $\\lim_{n \\to +\\infty} v_n = 1$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l09_suites_p06_q5",
-            "type": "mcq",
-            "prompt": "Soit $v_n = n\\sin\\left(\\frac{1}{n}\\right)$. Que vaut $\\lim_{n \\to +\\infty} v_n$ ?",
-            "options": [
-              "$1$",
-              "$0$",
-              "$+\\infty$",
-              "Elle n'existe pas"
-            ],
+            "type": "fill_words",
+            "prompt": "La limite de $n\\sin\\left(\\frac{1}{n}\\right)$ quand $n$ tend vers $+\\infty$ vaut ___.",
+            "options": ["$1$","$0$","$+\\infty$"],
             "correctAnswerIndex": 0,
-            "explanation": "v_n = sin(1/n)/(1/n) = f(1/n) avec f(x) = (sin x)/x : lim (1/n) = 0 et lim_{x→0} f(x) = 1, donc lim v_n = 1."
+            "explanation": "Avec $h = \\frac{1}{n} \\to 0$ : $\\frac{\\sin h}{h} \\to 1$."
           }
         },
         {
@@ -1726,29 +1561,19 @@ export const MATHS_TLE_CD_L09_SUITES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l09_suites_p06_q2",
-          "type": "mcq",
-          "prompt": "Que vaut $\\lim_{n \\to +\\infty} \\left(\\sqrt{n^2 + 1} - n\\right)$ ?",
-          "options": [
-            "$0$",
-            "$1$",
-            "$+\\infty$",
-            "$\\frac{1}{2}$"
-          ],
+          "type": "fill_words",
+          "prompt": "La limite de $\\sqrt{n^2 + 1} - n$ quand $n$ tend vers $+\\infty$ vaut ___.",
+          "options": ["$0$","$1$","$+\\infty$","$\\frac{1}{2}$"],
           "correctAnswerIndex": 0,
-          "explanation": "Par la quantité conjuguée, √(n²+1) − n = 1/(√(n²+1) + n) : le dénominateur tend vers +∞, donc la limite vaut 0."
+          "explanation": "Avec la quantité conjuguée : $\\frac{1}{\\sqrt{n^2 + 1} + n} \\to 0$."
         },
         {
           "id": "terminale_c_maths_numerique_l09_suites_p06_q3",
-          "type": "mcq",
-          "prompt": "Soit $u_n = -n + \\cos n$. Que vaut $\\lim_{n \\to +\\infty} u_n$ ?",
-          "options": [
-            "$-\\infty$",
-            "$+\\infty$",
-            "$0$",
-            "$1$"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "Comme cos n ≤ 1, u_n ≤ −n + 1 et lim (−n + 1) = −∞ : par comparaison, lim u_n = −∞."
+          "type": "true_false",
+          "prompt": "Pour $u_n = -n + \\cos n$, on a $\\lim_{n \\to +\\infty} u_n = +\\infty$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : $u_n \\leq -n + 1$ et $-n + 1 \\to -\\infty$, donc $u_n \\to -\\infty$."
         },
         {
           "id": "terminale_c_maths_numerique_l09_suites_p06_q4",
@@ -1765,16 +1590,11 @@ export const MATHS_TLE_CD_L09_SUITES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l09_suites_p06_q5",
-          "type": "mcq",
-          "prompt": "Soit $v_n = n\\sin\\left(\\frac{1}{n}\\right)$. Que vaut $\\lim_{n \\to +\\infty} v_n$ ?",
-          "options": [
-            "$1$",
-            "$0$",
-            "$+\\infty$",
-            "Elle n'existe pas"
-          ],
+          "type": "fill_words",
+          "prompt": "La limite de $n\\sin\\left(\\frac{1}{n}\\right)$ quand $n$ tend vers $+\\infty$ vaut ___.",
+          "options": ["$1$","$0$","$+\\infty$"],
           "correctAnswerIndex": 0,
-          "explanation": "v_n = sin(1/n)/(1/n) = f(1/n) avec f(x) = (sin x)/x : lim (1/n) = 0 et lim_{x→0} f(x) = 1, donc lim v_n = 1."
+          "explanation": "Avec $h = \\frac{1}{n} \\to 0$ : $\\frac{\\sin h}{h} \\to 1$."
         },
         {
           "id": "terminale_c_maths_numerique_l09_suites_p06_q6",

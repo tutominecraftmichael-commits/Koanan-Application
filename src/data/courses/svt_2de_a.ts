@@ -77,10 +77,10 @@ Peau (récepteur) → Nerf sensitif → Moelle épinière (centre nerveux) → N
       exercises: [
         {
           id: 'seconde_a_svt_ch1_p1_ex1',
-          type: 'mcq',
-          prompt: 'Quel est le centre nerveux responsable du réflexe unilatéral de flexion chez une grenouille décérébrée ?',
-          options: ['Le cerveau', 'La moelle épinière', 'Le bulbe rachidien', 'Le cervelet'],
-          correctAnswerIndex: 1,
+          type: "fill_words",
+          prompt: "Chez une grenouille décérébrée, le centre nerveux du réflexe de flexion est situé dans ___.",
+          options: ["la moelle épinière","le cervelet","le cerveau"],
+          correctAnswerIndex: 0,
           explanation:
             'Chez la grenouille décérébrée, le cerveau est détruit. La réaction réflexe persiste grâce à la moelle épinière qui constitue le centre réflexe médullaire.'
         },
@@ -114,17 +114,12 @@ Peau (récepteur) → Nerf sensitif → Moelle épinière (centre nerveux) → N
         },
         {
           id: 'seconde_a_svt_ch1_p1_ex4',
-          type: 'mcq',
-          prompt: 'Si on sectionne le nerf moteur qui innerve la patte d’un animal et qu’on stimule sa peau avec de l’acide, que constate-t-on ?',
-          options: [
-            'L’animal retire la patte plus rapidement',
-            'Il n’y a aucune réaction de la patte car l’ordre moteur ne parvient plus au muscle',
-            'Le muscle se contracte sans arrêt',
-            'L’influx sensitif est bloqué au niveau de la peau'
-          ],
-          correctAnswerIndex: 1,
+          type: "true_false",
+          prompt: "Si le nerf moteur de la patte est sectionné, la stimulation de la peau par l’acide ne provoque plus de réaction de la patte.",
+          options: ["Vrai","Faux"],
+          correctAnswerIndex: 0,
           explanation:
-            'Le nerf moteur assure la conduction de l’influx du centre nerveux vers l’effecteur. S’il est sectionné, le muscle ne reçoit aucun signal et ne peut pas se contracter.'
+            "Vrai : l’ordre moteur ne parvient plus jusqu’au muscle effecteur."
         },
         {
           id: 'seconde_a_svt_ch1_p1_ex5',
@@ -156,10 +151,10 @@ Peau (récepteur) → Nerf sensitif → Moelle épinière (centre nerveux) → N
         },
         {
           id: 'seconde_a_svt_ch1_p1_ex7',
-          type: 'mcq',
-          prompt: 'Dans un arc réflexe, quel organe joue le rôle d’effecteur ?',
-          options: ['Le nerf sensitif', 'La moelle épinière', 'Le muscle', 'La peau'],
-          correctAnswerIndex: 2,
+          type: "fill_words",
+          prompt: "Dans un arc réflexe, l’organe effecteur qui produit le mouvement est le ___.",
+          options: ["muscle","nerf sensitif","récepteur cutané"],
+          correctAnswerIndex: 0,
           explanation:
             'L’effecteur est l’organe qui exécute la réponse mécanique ordonnée par le centre nerveux : c’est le muscle qui se contracte.'
         },
@@ -259,24 +254,19 @@ Une synapse comprend 3 éléments anatomiques :
         },
         {
           id: 'seconde_a_svt_ch1_p2_ex3',
-          type: 'mcq',
-          prompt: 'Comment appelle-t-on la zone de jonction et de transmission d’information entre deux neurones ?',
-          options: ['Un ganglion', 'Une synapse', 'Un axone', 'Un faisceau de fibres'],
-          correctAnswerIndex: 1,
+          type: "fill_words",
+          prompt: "La zone de jonction et de transmission entre deux neurones s’appelle une ___.",
+          options: ["synapse","dendrite","myéline"],
+          correctAnswerIndex: 0,
           explanation:
             'La synapse est la structure microscopique spécialisée permettant la communication entre un neurone présynaptique et une cellule postsynaptique.'
         },
         {
           id: 'seconde_a_svt_ch1_p2_ex4',
-          type: 'mcq',
-          prompt: 'Dans quel compartiment d’une synapse trouve-t-on les vésicules synaptiques contenant les neurotransmetteurs ?',
-          options: [
-            'Dans la fente synaptique',
-            'Dans le bouton présynaptique',
-            'Sur la membrane postsynaptique',
-            'Dans le noyau du neurone postsynaptique'
-          ],
-          correctAnswerIndex: 1,
+          type: "fill_words",
+          prompt: "Les vésicules contenant les neurotransmetteurs se trouvent dans le bouton ___.",
+          options: ["présynaptique","postsynaptique","musculaire"],
+          correctAnswerIndex: 0,
           explanation:
             'Les vésicules synaptiques sont stockées dans le cytoplasme du bouton présynaptique avant d’être libérées par exocytose.'
         },
@@ -310,17 +300,12 @@ Une synapse comprend 3 éléments anatomiques :
         },
         {
           id: 'seconde_a_svt_ch1_p2_ex7',
-          type: 'mcq',
-          prompt: 'Pourquoi la transmission du message nerveux au niveau d’une synapse est-elle strictement unidirectionnelle ?',
-          options: [
-            'Parce que l’influx nerveux ne peut circuler que des dendrites vers le corps cellulaire',
-            'Parce que les vésicules sont uniquement dans l’élément présynaptique et les récepteurs sur l’élément postsynaptique',
-            'Parce que le neurotransmetteur est détruit avant d’atteindre l’élément postsynaptique',
-            'Parce que les récepteurs sont dans l’élément présynaptique et les vésicules dans le postsynaptique'
-          ],
+          type: "true_false",
+          prompt: "À la synapse, le message nerveux peut passer dans les deux sens.",
+          options: ["Vrai","Faux"],
           correctAnswerIndex: 1,
           explanation:
-            'Seul le neurone présynaptique possède des vésicules de neuromédiateur à libérer, et seul le neurone postsynaptique possède les récepteurs correspondants.'
+            "Faux : la transmission est unidirectionnelle, car les vésicules sont seulement dans l’élément présynaptique et les récepteurs sur l’élément postsynaptique."
         },
         {
           id: 'seconde_a_svt_ch1_p2_ex8',
@@ -388,19 +373,19 @@ Un anesthésique local (ou un curare) bloque la transmission synaptique soit en 
       exercises: [
         {
           id: 'seconde_a_svt_ch1_p3_ex1',
-          type: 'mcq',
-          prompt: 'Quel ion pénètre massivement dans le bouton présynaptique lors de l’arrivée du potentiel d’action pour déclencher l’exocytose ?',
-          options: ['L’ion potassium K⁺', 'L’ion calcium Ca²⁺', 'L’ion chlorure Cl⁻', 'L’ion fer Fe²⁺'],
-          correctAnswerIndex: 1,
+          type: "true_false",
+          prompt: "L’arrivée du potentiel d’action provoque l’entrée d’ions calcium (Ca²⁺) dans le bouton présynaptique, ce qui déclenche l’exocytose.",
+          options: ["Vrai","Faux"],
+          correctAnswerIndex: 0,
           explanation:
-            'L’arrivée du potentiel d’action ouvre des canaux calciques voltage-dépendants : l’entrée d’ions Ca²⁺ provoque la fusion des vésicules synaptiques avec la membrane.'
+            "Vrai : ces ions calcium déclenchent la fusion des vésicules avec la membrane et la libération du neurotransmetteur."
         },
         {
           id: 'seconde_a_svt_ch1_p3_ex2',
-          type: 'mcq',
-          prompt: 'Par quel mécanisme biologique les molécules d’acétylcholine contenues dans les vésicules sont-elles déversées dans la fente synaptique ?',
-          options: ['Par endocytose', 'Par exocytose', 'Par osmose', 'Par filtration rénale'],
-          correctAnswerIndex: 1,
+          type: "fill_words",
+          prompt: "Les molécules d’acétylcholine sont déversées dans la fente synaptique par ___.",
+          options: ["exocytose","endocytose","osmose"],
+          correctAnswerIndex: 0,
           explanation:
             'L’exocytose est le processus par lequel les vésicules intracellulaires fusionnent avec la membrane plasmique pour libérer leur contenu à l’extérieur de la cellule.'
         },
@@ -420,10 +405,10 @@ Un anesthésique local (ou un curare) bloque la transmission synaptique soit en 
         },
         {
           id: 'seconde_a_svt_ch1_p3_ex4',
-          type: 'mcq',
-          prompt: 'Quelle enzyme hydrolyse l’acétylcholine dans la fente synaptique après le passage de l’influx nerveux ?',
-          options: ['L’amylase salivaire', 'L’acétylcholinestérase', 'L’ADN polymérase', 'La pepsine gastrique'],
-          correctAnswerIndex: 1,
+          type: "fill_words",
+          prompt: "Dans la fente synaptique, l’acétylcholine est hydrolysée par une enzyme, l’___.",
+          options: ["acétylcholinestérase","amylase","ADN polymérase"],
+          correctAnswerIndex: 0,
           explanation:
             'L’acétylcholinestérase dégrade l’acétylcholine en acétate et choline afin de fermer les canaux Na⁺ et d’arrêter la transmission synaptique.'
         },
@@ -546,24 +531,19 @@ Conclusion : L'ovaire contrôle l'utérus par l'intermédiaire de molécules dé
       exercises: [
         {
           id: 'seconde_a_svt_ch2_p1_ex1',
-          type: 'mcq',
-          prompt: 'Qu’appelle-t-on une glande endocrine ?',
-          options: [
-            'Une glande qui sécrète des sucs digestifs dans l’intestin',
-            'Une glande qui déverse des hormones directement dans le sang',
-            'Une glande qui produit de la sueur à la surface de la peau',
-            'Un nerf reliant la moelle épinière aux muscles'
-          ],
-          correctAnswerIndex: 1,
+          type: "fill_words",
+          prompt: "Une glande ___ déverse ses hormones directement dans le sang.",
+          options: ["endocrine","exocrine","salivaire"],
+          correctAnswerIndex: 0,
           explanation:
             'Par définition, une glande endocrine est un organe vascularisé qui sécrète des messagers chimiques (hormones) directement dans la circulation sanguine.'
         },
         {
           id: 'seconde_a_svt_ch2_p1_ex2',
-          type: 'mcq',
-          prompt: 'Quelle est la principale hormone sexuelle mâle sécrétée par les testicules ?',
-          options: ['La progestérone', 'L’œstradiol', 'La testostérone', 'L’insuline'],
-          correctAnswerIndex: 2,
+          type: "fill_words",
+          prompt: "La principale hormone sexuelle mâle, sécrétée par les testicules, est la ___.",
+          options: ["testostérone","progestérone","insuline"],
+          correctAnswerIndex: 0,
           explanation:
             'Les cellules interstitielles (cellules de Leydig) du testicule sécrètent la testostérone, responsable des caractères sexuels masculins.'
         },
@@ -620,17 +600,12 @@ Conclusion : L'ovaire contrôle l'utérus par l'intermédiaire de molécules dé
         },
         {
           id: 'seconde_a_svt_ch2_p1_ex7',
-          type: 'mcq',
-          prompt: 'Quelle est la fonction exocrine du testicule ?',
-          options: [
-            'La libération de testostérone dans les capillaires sanguins',
-            'La production et l’émission des spermatozoïdes',
-            'La fabrication de bile digestive',
-            'Le filtrage de l’urée'
-          ],
-          correctAnswerIndex: 1,
+          type: "true_false",
+          prompt: "La production et l’émission des spermatozoïdes constituent la fonction exocrine du testicule.",
+          options: ["Vrai","Faux"],
+          correctAnswerIndex: 0,
           explanation:
-            'La fonction exocrine correspond à la production des gamètes mâles (les spermatozoïdes) évacués vers l’extérieur par les voies génitales.'
+            "Vrai : la fonction endocrine du testicule, elle, est la sécrétion de testostérone dans le sang."
         },
         {
           id: 'seconde_a_svt_ch2_p1_ex8',
@@ -715,26 +690,21 @@ Pourquoi ? Parce que la cellule cible possède sur sa membrane plasmique (ou dan
         },
         {
           id: 'seconde_a_svt_ch2_p2_ex2',
-          type: 'mcq',
-          prompt: 'Par quel vecteur l’hormone voyage-t-elle depuis sa glande émettrice jusqu’à ses organes cibles ?',
-          options: ['Par les axones des neurones', 'Par les vaisseaux lymphatiques uniquement', 'Par la circulation sanguine', 'Par le canal cholédoque'],
-          correctAnswerIndex: 2,
+          type: "fill_words",
+          prompt: "L’hormone voyage de sa glande jusqu’à ses organes cibles par la circulation ___.",
+          options: ["sanguine","nerveuse","digestive"],
+          correctAnswerIndex: 0,
           explanation:
             'Le transport des hormones s’effectue par le sang dans l’ensemble du système circulatoire.'
         },
         {
           id: 'seconde_a_svt_ch2_p2_ex3',
-          type: 'mcq',
-          prompt: 'Pourquoi une hormone n’agit-elle que sur ses cellules cibles et pas sur toutes les cellules du corps ?',
-          options: [
-            'Parce que le sang conduit l’hormone uniquement vers les organes cibles',
-            'Parce que seules les cellules cibles possèdent des récepteurs spécifiques complémentaires de l’hormone',
-            'Parce que l’hormone pénètre dans toutes les cellules mais n’agit que sur certaines',
-            'Parce que seules les cellules cibles fabriquent elles-mêmes cette hormone'
-          ],
+          type: "true_false",
+          prompt: "Une hormone agit sur toutes les cellules du corps qu’elle rencontre dans le sang.",
+          options: ["Vrai","Faux"],
           correctAnswerIndex: 1,
           explanation:
-            'La spécificité hormonale dépend de la reconnaissance moléculaire entre l’hormone et son récepteur spécifique présent uniquement sur les cellules cibles.'
+            "Faux : elle n’agit que sur ses cellules cibles, les seules à posséder des récepteurs spécifiques de cette hormone."
         },
         {
           id: 'seconde_a_svt_ch2_p2_ex4',
@@ -775,10 +745,10 @@ Pourquoi ? Parce que la cellule cible possède sur sa membrane plasmique (ou dan
         },
         {
           id: 'seconde_a_svt_ch2_p2_ex7',
-          type: 'mcq',
-          prompt: 'Quelle hormone ovarienne agit principalement sur les cellules cibles de la muqueuse utérine pour stimuler son développement vasculaire ?',
-          options: ['La testostérone', 'L’œstradiol (œstrogène)', 'L’adrénaline', 'Le glucagon'],
-          correctAnswerIndex: 1,
+          type: "fill_words",
+          prompt: "L’___ est l’hormone ovarienne qui stimule le développement de la muqueuse utérine.",
+          options: ["œstradiol","adrénaline","insuline"],
+          correctAnswerIndex: 0,
           explanation:
             'L’œstradiol stimule la prolifération des cellules de l’endomètre utérin et prépare la muqueuse à une éventuelle nidation embryonnaire.'
         },
@@ -869,19 +839,19 @@ Elle correspond à la zone du globe où la vie végétale, animale et microbienn
       exercises: [
         {
           id: 'seconde_a_svt_ch3_p1_ex1',
-          type: 'mcq',
-          prompt: 'Quelle couche de l’atmosphère se situe directement au contact du sol et abrite les phénomènes météorologiques (pluie, vent) ?',
-          options: ['La stratosphère', 'La thermosphère', 'La troposphère', 'La mésosphère'],
-          correctAnswerIndex: 2,
+          type: "fill_words",
+          prompt: "La ___, couche de l’atmosphère au contact du sol, abrite la pluie et le vent.",
+          options: ["troposphère","stratosphère","mésosphère"],
+          correctAnswerIndex: 0,
           explanation:
             'La troposphère (0 à 12 km) est la couche basse de l’atmosphère où se concentrent 80 % de la masse de l’air et la quasi-totalité des nuages et intempéries.'
         },
         {
           id: 'seconde_a_svt_ch3_p1_ex2',
-          type: 'mcq',
-          prompt: 'Dans quelle couche de l’atmosphère se trouve la couche d’ozone (O₃) filtrant les rayons ultraviolets ?',
-          options: ['Dans la troposphère', 'Dans la stratosphère', 'Dans la thermosphère', 'Dans l’ionosphère'],
-          correctAnswerIndex: 1,
+          type: "fill_words",
+          prompt: "La couche d’ozone, qui filtre les rayons ultraviolets, se trouve dans la ___.",
+          options: ["stratosphère","troposphère","thermosphère"],
+          correctAnswerIndex: 0,
           explanation:
             'La couche d’ozone protectrice est localisée dans la stratosphère, entre 12 et 50 km d’altitude.'
         },
@@ -938,17 +908,12 @@ Elle correspond à la zone du globe où la vie végétale, animale et microbienn
         },
         {
           id: 'seconde_a_svt_ch3_p1_ex7',
-          type: 'mcq',
-          prompt: 'Quels sont les deux gaz majoritaires composant l’atmosphère terrestre ?',
-          options: [
-            'Le monoxyde de carbone et le chlore',
-            'Le diazote (78 %) et le dioxygène (21 %)',
-            'L’hélium et l’ozone',
-            'Le méthane et le dioxyde de soufre'
-          ],
+          type: "true_false",
+          prompt: "Les deux gaz majoritaires de l’atmosphère sont le dioxygène (78 %) et le dioxyde de carbone (21 %).",
+          options: ["Vrai","Faux"],
           correctAnswerIndex: 1,
           explanation:
-            'L’air pur et sec est composé à 78 % de diazote (N₂) et à 21 % de dioxygène (O₂), soit 99 % du volume total de l’atmosphère.'
+            "Faux : ce sont le diazote (78 %) et le dioxygène (21 %)."
         },
         {
           id: 'seconde_a_svt_ch3_p1_ex8',
@@ -1068,10 +1033,10 @@ L'eau de l'hydrosphère s'évapore dans l'atmosphère, retombe sous forme de pr�
         },
         {
           id: 'seconde_a_svt_ch3_p2_ex5',
-          type: 'mcq',
-          prompt: 'Quel ensemble environnemental sert d’habitat exclusif aux algues marines, au plancton et aux poissons ?',
-          options: ['La lithosphère continentale', 'L’hydrosphère', 'La stratosphère', 'La mésosphère'],
-          correctAnswerIndex: 1,
+          type: "fill_words",
+          prompt: "Les algues marines, le plancton et les poissons vivent dans l’___.",
+          options: ["hydrosphère","atmosphère","ionosphère"],
+          correctAnswerIndex: 0,
           explanation:
             'L’hydrosphère constitue le biotope aquatique fournissant l’eau, les nutriments dissous et l’espace vital pour la faune et la flore aquatiques.'
         },
@@ -1086,26 +1051,21 @@ L'eau de l'hydrosphère s'évapore dans l'atmosphère, retombe sous forme de pr�
         },
         {
           id: 'seconde_a_svt_ch3_p2_ex7',
-          type: 'mcq',
-          prompt: 'Comment appelle-t-on le mouvement perpétuel de l’eau entre les océans, l’atmosphère et les continents ?',
-          options: ['Le cycle du carbone', 'Le cycle de l’eau', 'La dérive des continents', 'La chaîne trophique'],
-          correctAnswerIndex: 1,
+          type: "fill_words",
+          prompt: "Le mouvement perpétuel de l’eau entre les océans, l’atmosphère et les continents s’appelle le cycle de l’___.",
+          options: ["eau","azote","oxygène"],
+          correctAnswerIndex: 0,
           explanation:
             'Le cycle de l’eau relie directement l’hydrosphère, l’atmosphère, la lithosphère et la biosphère par évaporation, condensation et précipitations.'
         },
         {
           id: 'seconde_a_svt_ch3_p2_ex8',
-          type: 'mcq',
-          prompt: 'Quelle est la conséquence écologique directe de la déforestation massive sur la lithosphère et l’atmosphère ?',
-          options: [
-            'Une augmentation de la production de diamants',
-            'Une aggravation de l’érosion des sols et une hausse du CO₂ atmosphérique',
-            'Un refroidissement des océans profonds',
-            'Une accélération de la vitesse de rotation de la Terre'
-          ],
-          correctAnswerIndex: 1,
+          type: "true_false",
+          prompt: "La déforestation massive aggrave l’érosion des sols et augmente le taux de CO₂ dans l’atmosphère.",
+          options: ["Vrai","Faux"],
+          correctAnswerIndex: 0,
           explanation:
-            'La destruction du couvert végétal prive le sol de protection contre l’érosion pluviale et réduit la captation de dioxyde de carbone, accentuant le réchauffement.'
+            "Vrai : sans arbres, le sol n’est plus retenu par les racines et le CO₂ n’est plus absorbé par la photosynthèse."
         }
       ]
     }
@@ -1159,14 +1119,9 @@ export const svt2deALaProductionMatiereOrganiqueChapter: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_svt_ch4_p1_ex1",
-          "type": "mcq",
-          "prompt": "Quel réactif chimique colore spécifiquement l'amidon en bleu-violacé ?",
-          "options": [
-            "L'eau iodée (ou soluté de Lugol)",
-            "La liqueur de Fehling à chaud",
-            "Le sulfate de cuivre anhydre",
-            "Le réactif de Biuret"
-          ],
+          "type": "fill_words",
+          "prompt": "L’eau iodée colore l’___ en bleu-violacé.",
+          "options": ["amidon","huile","urée"],
           "correctAnswerIndex": 0,
           "explanation": "L'eau iodée (iode dissous dans l'iodure de potassium) est le réactif spécifique de mise en évidence de l'amidon, se colorant instantanément en bleu-violacé foncé en sa présence."
         },
@@ -1198,29 +1153,19 @@ export const svt2deALaProductionMatiereOrganiqueChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_a_svt_ch4_p1_ex4",
-          "type": "mcq",
-          "prompt": "Dans quel organite cellulaire végétal est localisée la chlorophylle ?",
-          "options": [
-            "Dans les chloroplastes",
-            "Dans les mitochondries",
-            "Dans les lysosomes",
-            "Dans les centrioles"
-          ],
+          "type": "fill_words",
+          "prompt": "Dans la cellule végétale, la chlorophylle est localisée dans les ___.",
+          "options": ["chloroplastes","mitochondries","lysosomes"],
           "correctAnswerIndex": 0,
           "explanation": "La chlorophylle est contenue dans les thylakoïdes des chloroplastes, organites spécifiques des cellules végétales chlorophylliennes."
         },
         {
           "id": "seconde_a_svt_ch4_p1_ex5",
-          "type": "mcq",
-          "prompt": "Lors de la photosynthèse, quel gaz est absorbé par les feuilles et quel gaz est rejeté dans l'air ?",
-          "options": [
-            "Le dioxyde de carbone (CO₂) est absorbé et le dioxygène (O₂) est rejeté",
-            "Le dioxygène (O₂) est absorbé et le dioxyde de carbone (CO₂) est rejeté",
-            "Le diazote (N₂) est absorbé et le méthane (CH₄) est rejeté",
-            "Le monoxyde de carbone (CO) est absorbé et l'ozone (O₃) est rejeté"
-          ],
+          "type": "true_false",
+          "prompt": "Lors de la photosynthèse, la feuille absorbe du dioxyde de carbone (CO₂) et rejette du dioxygène (O₂).",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "La photosynthèse consomme le CO₂ atmosphérique pour fixer son carbone dans les glucides et rejette du dioxygène O₂ issu de la photolyse de l'eau."
+          "explanation": "Vrai : le CO₂ sert à fabriquer la matière organique, et le dioxygène est rejeté dans l’air."
         },
         {
           "id": "seconde_a_svt_ch4_p1_ex6",
@@ -1295,27 +1240,17 @@ export const svt2deALaProductionMatiereOrganiqueChapter: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_svt_ch4_p2_ex1",
-          "type": "mcq",
-          "prompt": "De quoi est principalement constituée la sève brute qui monte des racines vers les feuilles ?",
-          "options": [
-            "D'eau et de sels minéraux dissous puisés dans le sol",
-            "D'huile végétale et de protéines complexes",
-            "D'amidon concentré et de cire protectrice",
-            "De dioxygène gazeux pur sous haute pression"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "La sève brute est la solution minérale absorbée au niveau des poils absorbants racinaires, transportant l'eau et les ions minéraux vers les organes photosynthétiques."
+          "type": "true_false",
+          "prompt": "La sève brute, qui monte des racines vers les feuilles, est riche en sucres fabriqués par les feuilles.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : la sève brute est formée d’eau et de sels minéraux puisés dans le sol ; c’est la sève élaborée qui transporte les sucres."
         },
         {
           "id": "seconde_a_svt_ch4_p2_ex2",
-          "type": "mcq",
-          "prompt": "Quel liquide conducteur transporte les sucres organiques fabriqués par les feuilles vers tous les organes de la plante ?",
-          "options": [
-            "La sève élaborée",
-            "La sève brute minérale",
-            "L'eau de condensation foliaire",
-            "Le suc vacuolaire acide"
-          ],
+          "type": "fill_words",
+          "prompt": "La sève ___ transporte les sucres fabriqués par les feuilles vers tous les organes de la plante.",
+          "options": ["élaborée","brute","minérale"],
           "correctAnswerIndex": 0,
           "explanation": "La sève élaborée contient la matière organique issue de la photosynthèse (saccharose, acides aminés) et approvisionne l'ensemble de l'organisme végétal."
         },
@@ -1334,14 +1269,9 @@ export const svt2deALaProductionMatiereOrganiqueChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_a_svt_ch4_p2_ex4",
-          "type": "mcq",
-          "prompt": "Comment appelle-t-on les organismes vivants capables de fabriquer leur propre matière organique à partir de matières purement minérales ?",
-          "options": [
-            "Des organismes autotrophes (producteurs primaires)",
-            "Des organismes hétérotrophes (consommateurs)",
-            "Des décomposeurs saprophytes stricts",
-            "Des parasites intracellulaires"
-          ],
+          "type": "fill_words",
+          "prompt": "Les organismes capables de fabriquer leur matière organique à partir de matières minérales sont dits ___.",
+          "options": ["autotrophes","hétérotrophes","saprophytes"],
           "correctAnswerIndex": 0,
           "explanation": "Les plantes vertes sont dites autotrophes : elles produisent leur matière vivante organique sans dépendre d'autres êtres vivants, constituant la base de la biosphère."
         },
@@ -1460,29 +1390,19 @@ export const svt2deALeChangementClimatiqueChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_a_svt_ch5_p1_ex2",
-          "type": "mcq",
-          "prompt": "Quelle est la température moyenne actuelle à la surface du globe grâce à l'effet de serre naturel ?",
-          "options": [
-            "Environ +15°C",
-            "Environ −5°C",
-            "Environ +45°C",
-            "Environ +1°C"
-          ],
+          "type": "fill_words",
+          "prompt": "Grâce à l’effet de serre naturel, la température moyenne à la surface du globe est d’environ ___.",
+          "options": ["+15 °C","−20 °C","+45 °C"],
           "correctAnswerIndex": 0,
           "explanation": "L'effet de serre naturel maintient la température moyenne mondiale à environ +15°C, permettant la présence d'eau liquide et l'épanouissement de la vie."
         },
         {
           "id": "seconde_a_svt_ch5_p1_ex3",
-          "type": "mcq",
-          "prompt": "Quel est le gaz à effet de serre naturel le plus abondant dans l'atmosphère terrestre ?",
-          "options": [
-            "La vapeur d'eau (H₂O)",
-            "Le gaz xénon",
-            "Le monoxyde de carbone",
-            "L'hélium"
-          ],
+          "type": "true_false",
+          "prompt": "La vapeur d’eau est le gaz à effet de serre naturel le plus abondant de l’atmosphère.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "La vapeur d'eau (nuages, humidité) est le contributeur naturel majoritaire à l'effet de serre, bien avant le CO₂."
+          "explanation": "Vrai : elle passe devant le CO₂, mais ce sont surtout les rejets humains de CO₂ et de méthane qui renforcent l’effet de serre."
         },
         {
           "id": "seconde_a_svt_ch5_p1_ex4",
@@ -1499,14 +1419,9 @@ export const svt2deALeChangementClimatiqueChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_a_svt_ch5_p1_ex5",
-          "type": "mcq",
-          "prompt": "Quel gaz à effet de serre très puissant est rejeté en grande quantité par la riziculture inondée et l'élevage ?",
-          "options": [
-            "Le méthane (CH₄)",
-            "Le dioxygène (O₂)",
-            "L'argon pur (Ar)",
-            "Le diazote (N₂)"
-          ],
+          "type": "fill_words",
+          "prompt": "Le ___, gaz à effet de serre très puissant, est rejeté en grande quantité par la riziculture inondée et l’élevage.",
+          "options": ["méthane","dioxygène","diazote"],
           "correctAnswerIndex": 0,
           "explanation": "La fermentation anaérobie dans les sols inondés des rizières et le système digestif des ruminants génèrent de vastes quantités de méthane (CH₄)."
         },
@@ -1609,42 +1524,27 @@ export const svt2deALeChangementClimatiqueChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_a_svt_ch5_p2_ex3",
-          "type": "mcq",
-          "prompt": "Parmi les sources d'énergie suivantes, laquelle est une énergie propre, renouvelable et sans émission directe de gaz à effet de serre ?",
-          "options": [
-            "L'énergie solaire photovoltaïque",
-            "La centrale thermique au charbon de bois",
-            "Le fioul lourd issu du raffinage pétrolier",
-            "Le gaz de schiste comprimé"
-          ],
+          "type": "fill_words",
+          "prompt": "L’énergie ___ photovoltaïque est renouvelable et n’émet pas directement de gaz à effet de serre.",
+          "options": ["solaire","fossile","nucléaire"],
           "correctAnswerIndex": 0,
           "explanation": "L'énergie solaire convertit le rayonnement du soleil en électricité sans aucune combustion ni dégagement de gaz à effet de serre."
         },
         {
           "id": "seconde_a_svt_ch5_p2_ex4",
-          "type": "mcq",
-          "prompt": "Quel protocole international historique signé en 1987 a permis l'interdiction progressive des gaz CFC destructeurs d'ozone ?",
-          "options": [
-            "Le protocole de Montréal",
-            "Le traité de Versailles",
-            "Le congrès de Vienne",
-            "L'accord de Camp David"
-          ],
+          "type": "fill_words",
+          "prompt": "Le protocole de ___, signé en 1987, a permis l’interdiction progressive des CFC destructeurs d’ozone.",
+          "options": ["Montréal","Kyoto","Versailles"],
           "correctAnswerIndex": 0,
           "explanation": "Le Protocole de Montréal (1987) a réuni les nations pour éliminer les substances qui appauvrissent la couche d'ozone, notamment les CFC."
         },
         {
           "id": "seconde_a_svt_ch5_p2_ex5",
-          "type": "mcq",
-          "prompt": "Pourquoi le reboisement constitue-t-il une solution naturelle capitale contre le réchauffement climatique ?",
-          "options": [
-            "Parce que les arbres absorbent le CO₂ atmosphérique par photosynthèse et le stockent durablement sous forme de bois",
-            'Parce que les arbres rejettent du CO₂ la nuit, ce qui refroidit l\'atmosphère',
-            'Parce que les forêts font de l\'ombre au sol et empêchent le soleil de chauffer la Terre',
-            'Parce que les arbres absorbent la vapeur d\'eau, principal gaz responsable du réchauffement'
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "Les forêts sont des puits de carbone vitaux : en grandissant, les arbres séquestrent des milliards de tonnes de carbone minéral dans leur tronc et leurs racines."
+          "type": "true_false",
+          "prompt": "Les arbres aggravent le réchauffement climatique, car ils rejettent plus de CO₂ qu’ils n’en absorbent.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : les arbres absorbent le CO₂ par photosynthèse et le stockent sous forme de bois ; c’est pourquoi le reboisement aide à lutter contre le réchauffement."
         },
         {
           "id": "seconde_a_svt_ch5_p2_ex6",
@@ -1761,14 +1661,9 @@ export const svt2deALaStructureCelluleAnimaleChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_a_svt_ch6_p1_ex3",
-          "type": "mcq",
-          "prompt": "Quel organite cellulaire est la véritable centrale énergétique de la cellule fabriquant l'ATP ?",
-          "options": [
-            "La mitochondrie",
-            "Le nucléole",
-            "Le lysosome",
-            "Le centriole"
-          ],
+          "type": "fill_words",
+          "prompt": "La ___ est la centrale énergétique de la cellule : elle fabrique l’ATP.",
+          "options": ["mitochondrie","vacuole","nucléole"],
           "correctAnswerIndex": 0,
           "explanation": "Les mitochondries sont le siège de la respiration cellulaire aérobie, convertissant les molécules nutritives en énergie biochimique utilisable (ATP)."
         },
@@ -1800,14 +1695,9 @@ export const svt2deALaStructureCelluleAnimaleChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_a_svt_ch6_p1_ex6",
-          "type": "mcq",
-          "prompt": "Quel organite spécifique à la cellule animale est formé de deux centrioles et forme les asters pendant la division cellulaire ?",
-          "options": [
-            "Le centrosome",
-            "Le chloroplaste",
-            "Le peroxysome",
-            "Le nucléole"
-          ],
+          "type": "fill_words",
+          "prompt": "Le ___, formé de deux centrioles, forme les asters pendant la division de la cellule animale.",
+          "options": ["centrosome","chloroplaste","nucléole"],
           "correctAnswerIndex": 0,
           "explanation": "Le centrosome (composé de deux centrioles perpendiculaires) est le centre organisateur des microtubules chez les cellules animales, formant les asters du fuseau de division."
         },
@@ -1826,16 +1716,11 @@ export const svt2deALaStructureCelluleAnimaleChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_a_svt_ch6_p1_ex8",
-          "type": "mcq",
-          "prompt": "Laquelle de ces structures est formellement ABSENTE d'une cellule animale saine ?",
-          "options": [
-            "La membrane pectocellulosique rigide",
-            "La mitochondrie",
-            "La membrane plasmique",
-            "L'appareil de Golgi"
-          ],
+          "type": "true_false",
+          "prompt": "La paroi pectocellulosique rigide est absente de la cellule animale.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "La membrane pectocellulosique est une paroi rigide végétale. Elle n'existe absolument pas chez les animaux."
+          "explanation": "Vrai : la cellule animale n’est limitée que par sa membrane plasmique souple ; la paroi est propre aux cellules végétales."
         }
       ]
     },
@@ -1884,27 +1769,17 @@ export const svt2deALaStructureCelluleAnimaleChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_a_svt_ch6_p2_ex2",
-          "type": "mcq",
-          "prompt": "Comment qualifie-t-on une cellule contenant des paires de chromosomes homologues (notée 2n) ?",
-          "options": [
-            "Une cellule diploïde",
-            "Une cellule haploïde",
-            "Une cellule asexuée",
-            "Une cellule chimérique"
-          ],
+          "type": "fill_words",
+          "prompt": "Une cellule qui contient des paires de chromosomes homologues (2n) est dite ___.",
+          "options": ["diploïde","haploïde","asexuée"],
           "correctAnswerIndex": 0,
           "explanation": "Une cellule diploïde (2n) possède deux jeux complets de chromosomes homologues, l'un issu du père et l'autre de la mère."
         },
         {
           "id": "seconde_a_svt_ch6_p2_ex3",
-          "type": "mcq",
-          "prompt": "Comment appelle-t-on les 22 premières paires de chromosomes non sexuels identiques chez l'homme et la femme ?",
-          "options": [
-            "Les autosomes",
-            "Les gonosomes",
-            "Les ribosomes",
-            "Les histones"
-          ],
+          "type": "fill_words",
+          "prompt": "Les 22 premières paires de chromosomes, identiques chez l’homme et la femme, sont les ___.",
+          "options": ["autosomes","gonosomes","ribosomes"],
           "correctAnswerIndex": 0,
           "explanation": "Les autosomes sont tous les chromosomes somatiques ordinaires ne déterminant pas directement le sexe chromosomique."
         },
@@ -1949,16 +1824,11 @@ export const svt2deALaStructureCelluleAnimaleChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_a_svt_ch6_p2_ex7",
-          "type": "mcq",
-          "prompt": "Quel gamète parental détermine le sexe génétique de l'enfant lors de la fécondation ?",
-          "options": [
-            "Le spermatozoïde du père (qui peut apporter soit le chromosome X, soit le chromosome Y)",
-            "L'ovule de la mère (qui apporte obligatoirement le chromosome Y)",
-            "Les cellules de la peau du nouveau-né",
-            "Le placenta utérin"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "L'ovule apporte toujours un chromosome X. C'est le spermatozoïde fécondant qui détermine le sexe : si c'est un spermatozoïde X, le bébé sera une fille (XX) ; si c'est un spermatozoïde Y, ce sera un garçon (XY)."
+          "type": "true_false",
+          "prompt": "C’est l’ovule de la mère qui détermine le sexe génétique de l’enfant.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : l’ovule apporte toujours un chromosome X ; c’est le spermatozoïde, porteur de X ou de Y, qui détermine le sexe."
         },
         {
           "id": "seconde_a_svt_ch6_p2_ex8",
@@ -2036,14 +1906,9 @@ export const svt2deALaReproductionConformeMitoseChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_a_svt_ch7_p1_ex2",
-          "type": "mcq",
-          "prompt": "À quelle phase de la mitose les chromosomes condensés s'alignent-ils au centre pour former la plaque équatoriale ?",
-          "options": [
-            "À la métaphase",
-            "À la prophase",
-            "À l'anaphase",
-            "À la télophase"
-          ],
+          "type": "fill_words",
+          "prompt": "À la ___, les chromosomes s’alignent au centre de la cellule pour former la plaque équatoriale.",
+          "options": ["métaphase","prophase","anaphase","télophase"],
           "correctAnswerIndex": 0,
           "explanation": "C'est durant la métaphase que les chromosomes s'alignent par leurs centromères dans le plan équatorial du fuseau achromatique."
         },
@@ -2062,14 +1927,9 @@ export const svt2deALaReproductionConformeMitoseChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_a_svt_ch7_p1_ex4",
-          "type": "mcq",
-          "prompt": "Durant quelle phase la chromatine se condense-t-elle en chromosomes visibles et la membrane nucléaire disparaît-elle ?",
-          "options": [
-            "La prophase",
-            "L'anaphase",
-            "La télophase",
-            "La cytodiérèse"
-          ],
+          "type": "fill_words",
+          "prompt": "Pendant la ___, la chromatine se condense en chromosomes et l’enveloppe nucléaire disparaît.",
+          "options": ["prophase","métaphase","anaphase","télophase"],
           "correctAnswerIndex": 0,
           "explanation": "La prophase est la première phase de la mitose, marquée par la spiralisation de l'ADN en chromosomes individualisés et la disparition de l'enveloppe du noyau."
         },
@@ -2101,16 +1961,11 @@ export const svt2deALaReproductionConformeMitoseChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_a_svt_ch7_p1_ex7",
-          "type": "mcq",
-          "prompt": "Combien de cellules filles obtient-on à l'issue de la mitose à partir d'une cellule mère diploïde à 2n chromosomes ?",
-          "options": [
-            "Deux cellules filles diploïdes à 2n chromosomes strictement identiques",
-            "Quatre cellules filles haploïdes à n chromosomes",
-            "Une seule cellule fille qui a doublé de volume",
-            "Huit cellules miniatures sans matériel génétique"
-          ],
+          "type": "true_false",
+          "prompt": "À l’issue de la mitose, une cellule mère à 2n chromosomes donne deux cellules filles à 2n chromosomes, identiques.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "La mitose est une division équationnelle : elle engendre 2 cellules filles ayant exactement le même stock chromosomique (2n) que la cellule mère."
+          "explanation": "Vrai : la mitose conserve le nombre de chromosomes et l’information génétique de la cellule mère."
         },
         {
           "id": "seconde_a_svt_ch7_p1_ex8",
@@ -2185,14 +2040,9 @@ export const svt2deALaReproductionConformeMitoseChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_a_svt_ch7_p2_ex3",
-          "type": "mcq",
-          "prompt": "Quelle cellule sanguine humaine possédant une durée de vie de 120 jours est renouvelée en continu par mitose dans la moelle osseuse ?",
-          "options": [
-            "L'hématie (ou globule rouge)",
-            "Le fibroblaste osseux mort",
-            "L'ovocyte primordial",
-            "Le neurone moteur cortical"
-          ],
+          "type": "fill_words",
+          "prompt": "L’___, cellule sanguine qui vit environ 120 jours, est renouvelée en continu par mitose dans la moelle osseuse.",
+          "options": ["hématie","ovocyte","hépatocyte"],
           "correctAnswerIndex": 0,
           "explanation": "Les hématies (globules rouges) meurent au bout de 120 jours et sont régénérées à raison de plus de 2 millions par seconde grâce aux divisions mitotiques de la moelle osseuse."
         },
@@ -2211,16 +2061,11 @@ export const svt2deALaReproductionConformeMitoseChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_a_svt_ch7_p2_ex5",
-          "type": "mcq",
-          "prompt": "Que se produit-il dans un tissu si les mécanismes de contrôle de la mitose sont altérés et que les cellules se multiplient anarchiquement ?",
-          "options": [
-            "La formation d'une tumeur (prolifération anarchique pouvant aboutir au cancer)",
-            'Les cellules cessent de se diviser et le tissu se dessèche rapidement',
-            'Les cellules se divisent plus lentement, ce qui ralentit la croissance',
-            'Les cellules perdent leur noyau et deviennent incapables de fonctionner'
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "Une perte de régulation de la mitose engendre une prolifération cellulaire anarchique et incontrôlée, caractéristique des tumeurs et néoplasmes cancéreux."
+          "type": "true_false",
+          "prompt": "Si le contrôle de la mitose est altéré, les cellules cessent de se diviser et le tissu se dessèche.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : les cellules se multiplient de façon anarchique, ce qui forme une tumeur pouvant aboutir à un cancer."
         },
         {
           "id": "seconde_a_svt_ch7_p2_ex6",
@@ -2237,14 +2082,9 @@ export const svt2deALaReproductionConformeMitoseChapter: CurriculumChapter = {
         },
         {
           "id": "seconde_a_svt_ch7_p2_ex7",
-          "type": "mcq",
-          "prompt": "Chez les végétaux supérieurs, dans quelles zones anatomiques la mitose est-elle particulièrement active pour assurer la croissance ?",
-          "options": [
-            "Dans les méristèmes terminaux des racines et des bourgeons de tiges",
-            'Dans les feuilles adultes, au niveau des cellules chlorophylliennes',
-            'Dans les vaisseaux conducteurs de sève brute de la tige',
-            'Dans les fleurs fanées, au moment de la chute des pétales'
-          ],
+          "type": "fill_words",
+          "prompt": "Chez les végétaux, la mitose est très active dans les ___, situés à l’extrémité des racines et des tiges.",
+          "options": ["méristèmes","stomates","vaisseaux"],
           "correctAnswerIndex": 0,
           "explanation": "Les méristèmes apicaux (racinaires et caulinaires) sont des zones de mitoses perpétuelles assurant l'allongement continu des organes végétaux."
         },
@@ -2352,10 +2192,10 @@ export const svt2deADiversiteComportementsAlimentairesChapter: CurriculumChapter
         },
         {
           id: 'seconde_a_svt_ch8_p1_ex3',
-          type: 'mcq',
-          prompt: 'Quel tubercule constitue la nourriture principale préparée en foutou ou en ragoût (n’gbô) chez les Baoulé du Centre ?',
-          options: ['La pomme de terre', 'L’igname', 'La betterave', 'Le navet'],
-          correctAnswerIndex: 1,
+          type: "fill_words",
+          prompt: "Chez les Baoulé du Centre, la nourriture principale, préparée en foutou ou en ragoût (n’gbô), est l’___.",
+          options: ["igname","avoine","orge"],
+          correctAnswerIndex: 0,
           explanation:
             'L’igname est le tubercule central de l’agriculture et des habitudes culinaires du peuple Baoulé et des peuples du Centre.'
         },
@@ -2370,12 +2210,12 @@ export const svt2deADiversiteComportementsAlimentairesChapter: CurriculumChapter
         },
         {
           id: 'seconde_a_svt_ch8_p1_ex5',
-          type: 'mcq',
-          prompt: 'Quelle boisson traditionnelle issue de la fermentation de céréales (maïs, mil) rencontre-t-on couramment dans le Nord de la Côte d’Ivoire ?',
-          options: ['Le vin de palme', 'Le tchapalo (ou dolo)', 'Le koutoukou', 'Le cidre'],
-          correctAnswerIndex: 1,
+          type: "true_false",
+          prompt: "Le tchapalo (ou dolo), boisson traditionnelle du Nord, est issu de la fermentation de céréales comme le maïs ou le mil.",
+          options: ["Vrai","Faux"],
+          correctAnswerIndex: 0,
           explanation:
-            'Le tchapalo (ou dolo) est une bière traditionnelle fermentée à base de sorgho, de mil ou de maïs très répandue dans le Nord.'
+            "Vrai : les céréales, cultivées sur les sols ferrugineux du Nord, servent aussi à préparer cette boisson fermentée."
         },
         {
           id: 'seconde_a_svt_ch8_p1_ex6',
@@ -2393,15 +2233,10 @@ export const svt2deADiversiteComportementsAlimentairesChapter: CurriculumChapter
         },
         {
           id: 'seconde_a_svt_ch8_p1_ex7',
-          type: 'mcq',
-          prompt: 'Comment définit-on scientifiquement la notion d’habitude alimentaire ?',
-          options: [
-            'Un régime alimentaire temporaire prescrit par un médecin pour soigner une maladie',
-            'Le choix récurrent et coutumier que fait une personne ou une communauté quant aux aliments qu’elle consomme',
-            'L’ensemble des aliments disponibles sur les marchés d’une région à une saison donnée',
-            'La quantité d’énergie qu’un individu doit consommer chaque jour pour rester en bonne santé'
-          ],
-          correctAnswerIndex: 1,
+          type: "fill_words",
+          prompt: "Une habitude alimentaire est le choix ___ et coutumier que fait une personne ou une communauté quant aux aliments qu’elle consomme.",
+          options: ["récurrent","temporaire","médical"],
+          correctAnswerIndex: 0,
           explanation:
             'Par définition, l’habitude alimentaire est le choix récurrent et habituel d’aliments opéré par un groupe humain.'
         },
@@ -2475,10 +2310,10 @@ Les habitudes alimentaires sont également modulées par l'héritage social :
       exercises: [
         {
           id: 'seconde_a_svt_ch8_p2_ex1',
-          type: 'mcq',
-          prompt: 'Quel type de sol prédomine dans le Nord de la Côte d’Ivoire et se prête particulièrement à la culture des céréales (maïs, mil, sorgho) ?',
-          options: ['Les sols hydromorphes', 'Les sols ferrugineux', 'Les sols volcaniques récents', 'Les sols calcaires crayeux'],
-          correctAnswerIndex: 1,
+          type: "fill_words",
+          prompt: "Dans le Nord, les sols ___ se prêtent à la culture des céréales (maïs, mil, sorgho).",
+          options: ["ferrugineux","hydromorphes","volcaniques"],
+          correctAnswerIndex: 0,
           explanation:
             'Les sols ferrugineux tropicaux du Nord ivoirien conviennent parfaitement aux cultures de céréales et de légumineuses comme l’arachide.'
         },
@@ -2502,10 +2337,10 @@ Les habitudes alimentaires sont également modulées par l'héritage social :
         },
         {
           id: 'seconde_a_svt_ch8_p2_ex4',
-          type: 'mcq',
-          prompt: 'Quel type de climat règne sur le Nord de la Côte d’Ivoire, caractérisé par une faible pluviométrie et une longue saison sèche ?',
-          options: ['Le climat équatorial pur', 'Le climat soudanéen', 'Le climat montagnard alpin', 'Le climat polaire'],
-          correctAnswerIndex: 1,
+          type: "fill_words",
+          prompt: "Le Nord, à faible pluviométrie et à longue saison sèche, a un climat ___.",
+          options: ["soudanéen","attiéen","polaire"],
+          correctAnswerIndex: 0,
           explanation:
             'Le climat soudanéen s’étend sur le Nord de la Côte d’Ivoire avec une saison des pluies unique et une végétation de savane.'
         },
@@ -2534,17 +2369,12 @@ Les habitudes alimentaires sont également modulées par l'héritage social :
         },
         {
           id: 'seconde_a_svt_ch8_p2_ex7',
-          type: 'mcq',
-          prompt: 'Qu’est-ce qu’un tabou alimentaire dans les traditions de nombreuses communautés ivoiriennes ?',
-          options: [
-            'Un aliment réservé aux fêtes et aux grandes cérémonies de la communauté',
-            'Une interdiction sacrée ou coutumière de chasser ou de consommer une espèce animale ou végétale',
-            'Une recette traditionnelle transmise de génération en génération',
-            'Un aliment déconseillé par les médecins en raison de sa richesse en graisses'
-          ],
+          type: "true_false",
+          prompt: "Un tabou alimentaire est une recette traditionnelle transmise de génération en génération.",
+          options: ["Vrai","Faux"],
           correctAnswerIndex: 1,
           explanation:
-            'Un tabou alimentaire est une interdiction stricte imposée par les croyances ou les totems familiaux, excluant certains aliments de la consommation.'
+            "Faux : un tabou alimentaire est une interdiction sacrée ou coutumière de chasser ou de consommer une espèce animale ou végétale."
         },
         {
           id: 'seconde_a_svt_ch8_p2_ex8',
@@ -2643,10 +2473,10 @@ Ils contiennent des composés chimiques (comme les glucosides cyanogénétiques)
         },
         {
           id: 'seconde_a_svt_ch9_p1_ex2',
-          type: 'mcq',
-          prompt: 'Quel organe situé au niveau du cou s’hypertrophie et gonfle de manière anormale lors du goître ?',
-          options: ['Le larynx', 'La glande thyroïde', 'La glande parotide salivaire', 'La trachée'],
-          correctAnswerIndex: 1,
+          type: "fill_words",
+          prompt: "Lors du goître, la glande ___, située au niveau du cou, gonfle de manière anormale.",
+          options: ["thyroïde","parotide","surrénale"],
+          correctAnswerIndex: 0,
           explanation:
             'C’est la glande thyroïde qui augmente anormalement de volume pour tenter de compenser le manque d’iode.'
         },
@@ -2694,24 +2524,19 @@ Ils contiennent des composés chimiques (comme les glucosides cyanogénétiques)
         },
         {
           id: 'seconde_a_svt_ch9_p1_ex6',
-          type: 'mcq',
-          prompt: 'Quel moyen simple, efficace et obligatoire de santé publique permet de prévenir l’apparition du goître dans les populations ?',
-          options: [
-            'La consommation régulière de manioc et de chou',
-            'La réduction de la consommation de sel de cuisine',
-            'L’iodation systématique du sel de cuisine de consommation courante',
-            'L’ajout de sucre aux aliments des jeunes enfants'
-          ],
-          correctAnswerIndex: 2,
+          type: "true_false",
+          prompt: "L’iodation systématique du sel de cuisine permet de prévenir le goître endémique.",
+          options: ["Vrai","Faux"],
+          correctAnswerIndex: 0,
           explanation:
-            'L’utilisation universelle de sel de table enrichi en iode (sel iodé) apporte la dose quotidienne nécessaire et prévient le goître.'
+            "Vrai : le sel iodé apporte chaque jour l’iode indispensable à la fabrication des hormones thyroïdiennes."
         },
         {
           id: 'seconde_a_svt_ch9_p1_ex7',
-          type: 'mcq',
-          prompt: 'Parmi les aliments suivants, lequel est une excellente source naturelle d’iode alimentaire ?',
-          options: ['Le sucre de canne blanc', 'Le poisson de mer et les fruits de mer', 'L’huile de palme raffinée', 'La farine de manioc pure'],
-          correctAnswerIndex: 1,
+          type: "fill_words",
+          prompt: "Le poisson de mer et les fruits de mer sont d’excellentes sources naturelles d’___.",
+          options: ["iode","amidon","éthanol"],
+          correctAnswerIndex: 0,
           explanation:
             'Les poissons marins, les crustacés et les algues concentrent naturellement l’iode présent dans l’eau de mer.'
         },
@@ -2794,15 +2619,10 @@ Pour préserver sa santé, l'alimentation doit être variée et équilibrée :
       exercises: [
         {
           id: 'seconde_a_svt_ch9_p2_ex1',
-          type: 'mcq',
-          prompt: 'Quelle est la formule officielle utilisée pour calculer l’Indice de Masse Corporelle (IMC) ?',
-          options: [
-            'IMC = masse (kg) × taille (m)',
-            'IMC = masse (kg) / [taille (m)]²',
-            'IMC = [taille (m)]² / masse (kg)',
-            'IMC = masse (kg) + taille (m)'
-          ],
-          correctAnswerIndex: 1,
+          type: "fill_words",
+          prompt: "Pour calculer l’IMC, on divise la masse (en kg) par le ___ de la taille (en m).",
+          options: ["carré","double","cube","triple"],
+          correctAnswerIndex: 0,
           explanation:
             'L’IMC se calcule en divisant la masse corporelle en kilogrammes par le carré de la taille en mètres.'
         },
@@ -2822,19 +2642,19 @@ Pour préserver sa santé, l'alimentation doit être variée et équilibrée :
         },
         {
           id: 'seconde_a_svt_ch9_p2_ex3',
-          type: 'mcq',
-          prompt: 'D’après la grille officielle de l’OMS enseignée en Seconde A, à partir de quelle valeur d’IMC un individu est-il considéré comme obèse ?',
-          options: ['Au-dessus de 18,5', 'Entre 18,5 et 25', 'Entre 25 et 30', 'Au-dessus de 30'],
-          correctAnswerIndex: 3,
+          type: "true_false",
+          prompt: "Selon la grille de l’OMS, un individu est considéré comme obèse dès que son IMC dépasse 25.",
+          options: ["Vrai","Faux"],
+          correctAnswerIndex: 1,
           explanation:
-            'Un IMC égal ou supérieur à 30 kg/m² correspond au stade d’obésité (entre 25 et 30 correspond au surpoids).'
+            "Faux : l’obésité commence au-dessus de 30 ; entre 25 et 30, on parle de surpoids."
         },
         {
           id: 'seconde_a_svt_ch9_p2_ex4',
-          type: 'mcq',
-          prompt: 'Dans quelles cellules spécifiques de l’organisme les graisses excédentaires sont-elles stockées en réserve ?',
-          options: ['Dans les globules rouges', 'Dans les neurones du cerveau', 'Dans les adipocytes (cellules du tissu adipeux)', 'Dans les alvéoles pulmonaires'],
-          correctAnswerIndex: 2,
+          type: "fill_words",
+          prompt: "Les graisses excédentaires sont stockées dans les ___, les cellules du tissu adipeux.",
+          options: ["adipocytes","neurones","hématies"],
+          correctAnswerIndex: 0,
           explanation:
             'Les adipocytes sont les cellules spécialisées dans le stockage des lipides sous forme de triglycérides.'
         },

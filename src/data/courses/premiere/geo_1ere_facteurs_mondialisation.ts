@@ -45,15 +45,15 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
           "paragraphText": "• Mondialisation ou globalisation : processus par lequel s'établit une interdépendance économique entre les différentes régions du monde.\nElle évoque l'intégration croissante des économies, surtout par les courants d'échanges et les flux financiers.",
           "exercise": {
             "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p01_q1",
-            "type": "mcq",
-            "prompt": "La mondialisation est :",
+            "type": "fill_words",
+            "prompt": "La mondialisation est un processus d'___ économique entre les régions du monde.",
             "options": [
-              "La division du monde en deux blocs",
-              "Un processus d'interdépendance économique entre les régions du monde",
-              "La vente du surplus agricole africain",
-              "La fermeture des frontières commerciales"
+              "interdépendance",
+              "isolement",
+              "indépendance",
+              "opposition"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "C'est la définition de l'introduction ; l'activité ajoute qu'elle est l'extension du capitalisme et de l'économie de marché à l'échelle mondiale."
           }
         },
@@ -87,15 +87,15 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
           "paragraphText": "L'internationalisation des économies est constitutive de la société capitaliste depuis le XVIe siècle.\nÀ partir du XVIIIe siècle, l'industrialisation apporte production massive et exportation massive.",
           "exercise": {
             "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p01_q3",
-            "type": "mcq",
-            "prompt": "L'internationalisation des économies est constitutive de la société capitaliste depuis :",
+            "type": "fill_words",
+            "prompt": "L'internationalisation des économies existe dans la société capitaliste depuis le ___ siècle.",
             "options": [
-              "Le début des années 1990",
-              "1947",
-              "Le XVIe siècle",
-              "Les années 1980"
+              "XVIe",
+              "XXe",
+              "XIXe",
+              "Xe"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon fait remonter le processus au XVIe siècle, avant son accentuation ultérieure."
           }
         },
@@ -129,16 +129,14 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
           "paragraphText": "Piège : présenter la mondialisation comme un phénomène entièrement nouveau.\nElle ne date pas d'aujourd'hui, mais elle est entrée dans une nouvelle étape.",
           "exercise": {
             "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p01_q5",
-            "type": "mcq",
-            "prompt": "Quelle affirmation est exacte ?",
+            "type": "true_false",
+            "prompt": "La mondialisation est née en 1990.",
             "options": [
-              "La mondialisation est née en 1990",
-              "La mondialisation ne date pas d'aujourd'hui, mais elle est entrée dans une nouvelle étape",
-              "La mondialisation commence avec l'OMC",
-              "La mondialisation n'a aucun lien avec le capitalisme"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "La mondialisation commence dès le XVIe siècle avec les grandes découvertes ; elle est seulement entrée dans une nouvelle étape."
+            "explanation": "Faux : la mondialisation ne date pas d'aujourd'hui (l'internationalisation existe depuis le XVIe siècle), mais elle est entrée dans une nouvelle étape."
           }
         },
         {
@@ -198,15 +196,15 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p01_q1",
-          "type": "mcq",
-          "prompt": "La mondialisation est :",
+          "type": "fill_words",
+          "prompt": "La mondialisation est un processus d'___ économique entre les régions du monde.",
           "options": [
-            "La division du monde en deux blocs",
-            "Un processus d'interdépendance économique entre les régions du monde",
-            "La vente du surplus agricole africain",
-            "La fermeture des frontières commerciales"
+            "interdépendance",
+            "isolement",
+            "indépendance",
+            "opposition"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "C'est la définition de l'introduction ; l'activité ajoute qu'elle est l'extension du capitalisme et de l'économie de marché à l'échelle mondiale."
         },
         {
@@ -224,15 +222,15 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p01_q3",
-          "type": "mcq",
-          "prompt": "L'internationalisation des économies est constitutive de la société capitaliste depuis :",
+          "type": "fill_words",
+          "prompt": "L'internationalisation des économies existe dans la société capitaliste depuis le ___ siècle.",
           "options": [
-            "Le début des années 1990",
-            "1947",
-            "Le XVIe siècle",
-            "Les années 1980"
+            "XVIe",
+            "XXe",
+            "XIXe",
+            "Xe"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon fait remonter le processus au XVIe siècle, avant son accentuation ultérieure."
         },
         {
@@ -250,16 +248,14 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p01_q5",
-          "type": "mcq",
-          "prompt": "Quelle affirmation est exacte ?",
+          "type": "true_false",
+          "prompt": "La mondialisation est née en 1990.",
           "options": [
-            "La mondialisation est née en 1990",
-            "La mondialisation ne date pas d'aujourd'hui, mais elle est entrée dans une nouvelle étape",
-            "La mondialisation commence avec l'OMC",
-            "La mondialisation n'a aucun lien avec le capitalisme"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "La mondialisation commence dès le XVIe siècle avec les grandes découvertes ; elle est seulement entrée dans une nouvelle étape."
+          "explanation": "Faux : la mondialisation ne date pas d'aujourd'hui (l'internationalisation existe depuis le XVIe siècle), mais elle est entrée dans une nouvelle étape."
         },
         {
           "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p01_q6",
@@ -370,16 +366,14 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
           "paragraphText": "La mondialisation consacre le marché, dont elle accroît les pouvoirs.\nElle suscite l'ouverture totale des frontières et la quête perpétuelle de marché.",
           "exercise": {
             "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p02_q3",
-            "type": "mcq",
-            "prompt": "La mondialisation de l'économie suscite :",
+            "type": "true_false",
+            "prompt": "La mondialisation de l'économie suscite la fermeture totale des frontières.",
             "options": [
-              "La fermeture totale des frontières",
-              "L'ouverture totale des frontières et la quête perpétuelle de marché",
-              "La baisse des pouvoirs du marché",
-              "La fin des exportations"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Ouverture totale des frontières et quête perpétuelle de marché sont les deux effets cités."
+            "explanation": "Faux : elle suscite l'ouverture totale des frontières et la quête perpétuelle de marché."
           }
         },
         {
@@ -391,15 +385,15 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
           "paragraphText": "• Flux : transfert de biens, de services, d'argent ou de personnes.\n• Délocalisation : action de déplacer une entreprise ou une partie de ses activités.",
           "exercise": {
             "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p02_q4",
-            "type": "mcq",
-            "prompt": "Un flux désigne :",
+            "type": "fill_words",
+            "prompt": "Un ___ est un transfert de biens, de services, d'argent ou de personnes.",
             "options": [
-              "Le déplacement d'une entreprise",
-              "Une grosse entreprise commerciale",
-              "Un transfert de biens, de services, d'argent ou de personnes",
-              "Un accord douanier"
+              "flux",
+              "stock",
+              "accord",
+              "marché"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Un flux est un transfert de biens, de services, d'argent ou de personnes."
           }
         },
@@ -412,13 +406,13 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
           "paragraphText": "• Firmes internationales : grosses entreprises commerciales qui possèdent des filiales ou des succursales.\nUne multinationale est une entreprise qui a des filiales dans plus d'un pays.",
           "exercise": {
             "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p02_q5",
-            "type": "mcq",
-            "prompt": "Une multinationale est :",
+            "type": "fill_words",
+            "prompt": "Une ___ est une entreprise qui a des filiales dans plus d'un pays.",
             "options": [
-              "Une entreprise qui a des filiales dans plus d'un pays",
-              "Une entreprise nationale avec des succursales sur tout le territoire",
-              "La vente à perte sur les marchés",
-              "Une organisation des Nations unies"
+              "multinationale",
+              "coopérative",
+              "succursale",
+              "PME"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Une multinationale a des filiales dans plus d'un pays."
@@ -507,39 +501,37 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p02_q3",
-          "type": "mcq",
-          "prompt": "La mondialisation de l'économie suscite :",
+          "type": "true_false",
+          "prompt": "La mondialisation de l'économie suscite la fermeture totale des frontières.",
           "options": [
-            "La fermeture totale des frontières",
-            "L'ouverture totale des frontières et la quête perpétuelle de marché",
-            "La baisse des pouvoirs du marché",
-            "La fin des exportations"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Ouverture totale des frontières et quête perpétuelle de marché sont les deux effets cités."
+          "explanation": "Faux : elle suscite l'ouverture totale des frontières et la quête perpétuelle de marché."
         },
         {
           "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p02_q4",
-          "type": "mcq",
-          "prompt": "Un flux désigne :",
+          "type": "fill_words",
+          "prompt": "Un ___ est un transfert de biens, de services, d'argent ou de personnes.",
           "options": [
-            "Le déplacement d'une entreprise",
-            "Une grosse entreprise commerciale",
-            "Un transfert de biens, de services, d'argent ou de personnes",
-            "Un accord douanier"
+            "flux",
+            "stock",
+            "accord",
+            "marché"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Un flux est un transfert de biens, de services, d'argent ou de personnes."
         },
         {
           "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p02_q5",
-          "type": "mcq",
-          "prompt": "Une multinationale est :",
+          "type": "fill_words",
+          "prompt": "Une ___ est une entreprise qui a des filiales dans plus d'un pays.",
           "options": [
-            "Une entreprise qui a des filiales dans plus d'un pays",
-            "Une entreprise nationale avec des succursales sur tout le territoire",
-            "La vente à perte sur les marchés",
-            "Une organisation des Nations unies"
+            "multinationale",
+            "coopérative",
+            "succursale",
+            "PME"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Une multinationale a des filiales dans plus d'un pays."
@@ -633,15 +625,15 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
           "paragraphText": "Les moyens de communication mis en place par la colonisation sont énumérés : route, port, aéroport, chemin de fer.\nIls relient les territoires aux circuits d'échanges.",
           "exercise": {
             "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p03_q2",
-            "type": "mcq",
-            "prompt": "La colonisation a mis en place des moyens de communication qui ont relié les territoires colonisés aux échanges mondiaux. Lequel de ces moyens en fait partie ?",
+            "type": "fill_words",
+            "prompt": "La colonisation a mis en place des moyens de communication, comme le ___ de fer.",
             "options": [
-              "Le satellite",
-              "L'ordinateur",
-              "Le chemin de fer",
-              "Le TGV"
+              "chemin",
+              "fil",
+              "rideau",
+              "bras"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Route, port, aéroport et chemin de fer sont les moyens cités pour la période coloniale."
           }
         },
@@ -654,15 +646,15 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
           "paragraphText": "Exemple : la colonisation a permis la délocalisation ou la création de filiales ou comptoirs d'entreprises d'origine européenne.\nLa leçon cite UNILEVER et la SCOA, Société Commerciale Ouest Africaine.",
           "exercise": {
             "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p03_q3",
-            "type": "mcq",
-            "prompt": "La SCOA est :",
+            "type": "fill_words",
+            "prompt": "La ___ (Société Commerciale Ouest Africaine) est une entreprise européenne implantée par filiales ou comptoirs.",
             "options": [
-              "Une organisation mondiale du commerce",
-              "La Société Commerciale Ouest Africaine, entreprise européenne implantée par filiales ou comptoirs",
-              "Une compagnie de chemin de fer africaine",
-              "Un accord douanier"
+              "SCOA",
+              "OMC",
+              "GATT",
+              "ONU"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon donne son nom complet et la cite comme exemple d'implantation européenne."
           }
         },
@@ -696,16 +688,14 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
           "paragraphText": "Piège : ne retenir que l'apport aux échanges et oublier le rappel initial de la leçon.\nLe texte commence par reconnaître les conséquences négatives de la colonisation sur les États colonisés.",
           "exercise": {
             "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p03_q5",
-            "type": "mcq",
-            "prompt": "Quelle présentation respecte le texte ?",
+            "type": "true_false",
+            "prompt": "La colonisation n'a joué aucun rôle dans les échanges mondiaux.",
             "options": [
-              "La colonisation n'a eu que des effets positifs",
-              "La colonisation n'a joué aucun rôle dans les échanges",
-              "La colonisation a fermé les territoires au monde",
-              "Malgré ses conséquences négatives pour les colonisés, la colonisation a installé des structures qui ont servi la mondialisation"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "C'est la position nuancée exacte de la leçon."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : malgré ses conséquences négatives pour les colonisés, elle a installé des structures (administration, chemins de fer, ports) qui ont servi la mondialisation."
           }
         },
         {
@@ -778,28 +768,28 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p03_q2",
-          "type": "mcq",
-          "prompt": "La colonisation a mis en place des moyens de communication qui ont relié les territoires colonisés aux échanges mondiaux. Lequel de ces moyens en fait partie ?",
+          "type": "fill_words",
+          "prompt": "La colonisation a mis en place des moyens de communication, comme le ___ de fer.",
           "options": [
-            "Le satellite",
-            "L'ordinateur",
-            "Le chemin de fer",
-            "Le TGV"
+            "chemin",
+            "fil",
+            "rideau",
+            "bras"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Route, port, aéroport et chemin de fer sont les moyens cités pour la période coloniale."
         },
         {
           "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p03_q3",
-          "type": "mcq",
-          "prompt": "La SCOA est :",
+          "type": "fill_words",
+          "prompt": "La ___ (Société Commerciale Ouest Africaine) est une entreprise européenne implantée par filiales ou comptoirs.",
           "options": [
-            "Une organisation mondiale du commerce",
-            "La Société Commerciale Ouest Africaine, entreprise européenne implantée par filiales ou comptoirs",
-            "Une compagnie de chemin de fer africaine",
-            "Un accord douanier"
+            "SCOA",
+            "OMC",
+            "GATT",
+            "ONU"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon donne son nom complet et la cite comme exemple d'implantation européenne."
         },
         {
@@ -817,16 +807,14 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p03_q5",
-          "type": "mcq",
-          "prompt": "Quelle présentation respecte le texte ?",
+          "type": "true_false",
+          "prompt": "La colonisation n'a joué aucun rôle dans les échanges mondiaux.",
           "options": [
-            "La colonisation n'a eu que des effets positifs",
-            "La colonisation n'a joué aucun rôle dans les échanges",
-            "La colonisation a fermé les territoires au monde",
-            "Malgré ses conséquences négatives pour les colonisés, la colonisation a installé des structures qui ont servi la mondialisation"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "C'est la position nuancée exacte de la leçon."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : malgré ses conséquences négatives pour les colonisés, elle a installé des structures (administration, chemins de fer, ports) qui ont servi la mondialisation."
         },
         {
           "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p03_q6",
@@ -896,16 +884,14 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
           "paragraphText": "Après la Deuxième Guerre mondiale, les découvertes technologiques favorisent surtout la révolution des transports.\nElle concerne la vitesse, le confort, la sécurité, la spécialisation des moyens et l'augmentation de la capacité des véhicules.",
           "exercise": {
             "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p04_q1",
-            "type": "mcq",
-            "prompt": "Après la Deuxième Guerre mondiale, la révolution des transports passe notamment par la spécialisation des moyens de transport. Quel exemple l’illustre ?",
+            "type": "true_false",
+            "prompt": "Après 1945, la construction d'oléoducs et de gazoducs illustre la spécialisation des moyens de transport.",
             "options": [
-              "Les TGV",
-              "La construction d'oléoducs et de gazoducs",
-              "Les satellites",
-              "Les fax"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Oléoducs et gazoducs sont l'exemple donné pour la spécialisation."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : chaque produit a son moyen de transport adapté, ce qui rend les transports plus efficaces."
           }
         },
         {
@@ -938,15 +924,15 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
           "paragraphText": "L'avion est un outil important de la mondialisation grâce à l'amélioration de son rayon d'action et de sa vitesse.\nSur terre, les transports routiers et ferroviaires se tournent aussi vers la rapidité, par exemple les TGV, trains à grande vitesse.",
           "exercise": {
             "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p04_q3",
-            "type": "mcq",
-            "prompt": "TGV signifie, selon la leçon :",
+            "type": "fill_words",
+            "prompt": "TGV signifie Train à Grande ___.",
             "options": [
-              "Transport de marchandises à grande valeur",
-              "Train à Grande Vitesse",
-              "Trafic global de véhicules",
-              "Transport guidé de voyageurs"
+              "Vitesse",
+              "Valeur",
+              "Voie",
+              "Ville"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon écrit en toutes lettres : TGV (Train à Grande Vitesse)."
           }
         },
@@ -980,15 +966,15 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
           "paragraphText": "Tous les progrès techniques et technologiques ont pour conséquence une remarquable réduction de l'espace terrestre.\nLes lieux et les acteurs deviennent plus proches en temps et en communication.",
           "exercise": {
             "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p04_q5",
-            "type": "mcq",
-            "prompt": "La conséquence générale des progrès technologiques est :",
+            "type": "fill_words",
+            "prompt": "Les progrès technologiques entraînent une remarquable ___ de l'espace terrestre.",
             "options": [
-              "L'allongement des distances",
-              "Une remarquable réduction de l'espace terrestre",
-              "La disparition des transports",
-              "La fermeture des marchés"
+              "réduction",
+              "extension",
+              "division",
+              "destruction"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "C'est la phrase de conclusion de cette partie de la leçon."
           }
         },
@@ -1049,16 +1035,14 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p04_q1",
-          "type": "mcq",
-          "prompt": "Après la Deuxième Guerre mondiale, la révolution des transports passe notamment par la spécialisation des moyens de transport. Quel exemple l’illustre ?",
+          "type": "true_false",
+          "prompt": "Après 1945, la construction d'oléoducs et de gazoducs illustre la spécialisation des moyens de transport.",
           "options": [
-            "Les TGV",
-            "La construction d'oléoducs et de gazoducs",
-            "Les satellites",
-            "Les fax"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Oléoducs et gazoducs sont l'exemple donné pour la spécialisation."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : chaque produit a son moyen de transport adapté, ce qui rend les transports plus efficaces."
         },
         {
           "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p04_q2",
@@ -1075,15 +1059,15 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p04_q3",
-          "type": "mcq",
-          "prompt": "TGV signifie, selon la leçon :",
+          "type": "fill_words",
+          "prompt": "TGV signifie Train à Grande ___.",
           "options": [
-            "Transport de marchandises à grande valeur",
-            "Train à Grande Vitesse",
-            "Trafic global de véhicules",
-            "Transport guidé de voyageurs"
+            "Vitesse",
+            "Valeur",
+            "Voie",
+            "Ville"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon écrit en toutes lettres : TGV (Train à Grande Vitesse)."
         },
         {
@@ -1101,15 +1085,15 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p04_q5",
-          "type": "mcq",
-          "prompt": "La conséquence générale des progrès technologiques est :",
+          "type": "fill_words",
+          "prompt": "Les progrès technologiques entraînent une remarquable ___ de l'espace terrestre.",
           "options": [
-            "L'allongement des distances",
-            "Une remarquable réduction de l'espace terrestre",
-            "La disparition des transports",
-            "La fermeture des marchés"
+            "réduction",
+            "extension",
+            "division",
+            "destruction"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "C'est la phrase de conclusion de cette partie de la leçon."
         },
         {
@@ -1201,15 +1185,15 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
           "paragraphText": "• GATT : General Agreement on Tariffs and Trade, accord général sur les tarifs douaniers et le commerce, créé en 1947.\nObjectif : réduction progressive des barrières douanières et élimination des restrictions aux échanges.",
           "exercise": {
             "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p05_q2",
-            "type": "mcq",
-            "prompt": "Le GATT a été créé en :",
+            "type": "fill_words",
+            "prompt": "Le GATT a été créé en ___.",
             "options": [
-              "1964",
               "1947",
-              "1994",
-              "1986"
+              "1964",
+              "1986",
+              "1994"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "1947 est la date de création donnée par la leçon, déjà citée dans l'historique."
           }
         },
@@ -1264,15 +1248,15 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
           "paragraphText": "Piège tiré de l'activité : OMC ne signifie pas Organisation mondiale de la communication.\nL'OMC est l'Organisation mondiale du commerce, qui succède au GATT en 1994 avec les mêmes objectifs.",
           "exercise": {
             "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p05_q5",
-            "type": "mcq",
-            "prompt": "OMC signifie :",
+            "type": "fill_words",
+            "prompt": "OMC signifie Organisation mondiale du ___.",
             "options": [
-              "Organisation mondiale de la communication",
-              "Organisation mondiale commerciale",
-              "Organisation des marchés coloniaux",
-              "Organisation mondiale du commerce"
+              "commerce",
+              "climat",
+              "travail",
+              "tourisme"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "OMC signifie Organisation mondiale du commerce."
           }
         },
@@ -1285,16 +1269,14 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
           "paragraphText": "Exemple : les accords d'après la Deuxième Guerre mondiale et la création du FMI, de la Banque mondiale et du GATT ont joué un rôle clé dans l'internationalisation progressive de l'économie mondiale.\nLes organisations régionales jouent aussi un rôle croissant, avec l'abolition des barrières douanières entre États membres.",
           "exercise": {
             "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p05_q6",
-            "type": "mcq",
-            "prompt": "Les organisations régionales, comme l'Union européenne, contribuent aux échanges par :",
+            "type": "true_false",
+            "prompt": "L'Union européenne favorise les échanges en abolissant les barrières douanières entre ses États membres.",
             "options": [
-              "L'abolition des barrières douanières entre les États membres",
-              "La création de comptoirs coloniaux",
-              "La construction d'oléoducs",
-              "La limitation des importations"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "L'abolition des barrières entre membres est l'effet cité, avec l'exemple des échanges internes à l'Union européenne."
+            "explanation": "Vrai : les organisations régionales libèrent les échanges entre leurs membres."
           }
         },
         {
@@ -1346,15 +1328,15 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p05_q2",
-          "type": "mcq",
-          "prompt": "Le GATT a été créé en :",
+          "type": "fill_words",
+          "prompt": "Le GATT a été créé en ___.",
           "options": [
-            "1964",
             "1947",
-            "1994",
-            "1986"
+            "1964",
+            "1986",
+            "1994"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "1947 est la date de création donnée par la leçon, déjà citée dans l'historique."
         },
         {
@@ -1385,29 +1367,27 @@ export const GEO_1ERE_T4_L01_FACTEURS_MONDIALISATION: CurriculumChapter = {
         },
         {
           "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p05_q5",
-          "type": "mcq",
-          "prompt": "OMC signifie :",
+          "type": "fill_words",
+          "prompt": "OMC signifie Organisation mondiale du ___.",
           "options": [
-            "Organisation mondiale de la communication",
-            "Organisation mondiale commerciale",
-            "Organisation des marchés coloniaux",
-            "Organisation mondiale du commerce"
+            "commerce",
+            "climat",
+            "travail",
+            "tourisme"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "OMC signifie Organisation mondiale du commerce."
         },
         {
           "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p05_q6",
-          "type": "mcq",
-          "prompt": "Les organisations régionales, comme l'Union européenne, contribuent aux échanges par :",
+          "type": "true_false",
+          "prompt": "L'Union européenne favorise les échanges en abolissant les barrières douanières entre ses États membres.",
           "options": [
-            "L'abolition des barrières douanières entre les États membres",
-            "La création de comptoirs coloniaux",
-            "La construction d'oléoducs",
-            "La limitation des importations"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "L'abolition des barrières entre membres est l'effet cité, avec l'exemple des échanges internes à l'Union européenne."
+          "explanation": "Vrai : les organisations régionales libèrent les échanges entre leurs membres."
         },
         {
           "id": "premiere_hg_geographie_t4_l01_facteurs_mondialisation_p05_relier",

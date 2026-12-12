@@ -64,16 +64,14 @@ export const GEO_2DE_L03_TECHNIQUES_REPRESENTATION_TERRE: CurriculumChapter = {
           "paragraphText": "Le globe :\n• reproduit les positions exactes des continents et des océans ;\n• montre le réseau des méridiens et des parallèles ;\n• permet de montrer le mouvement de rotation.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l03_techniques_representation_terre_p01_q2",
-            "type": "mcq",
-            "prompt": "Quel est un avantage du globe terrestre ?",
+            "type": "true_false",
+            "prompt": "Le globe terrestre reproduit les positions exactes des continents et des océans.",
             "options": [
-              "Il reproduit les positions exactes des continents et des océans",
-              "Il permet de voir toute la Terre d'un seul coup d'œil",
-              "Il porte toujours une échelle et une légende détaillées",
-              "Il se plie facilement pour être rangé dans un sac"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le globe respecte la forme et les positions réelles des continents et des océans."
+            "explanation": "Vrai : c'est la représentation la plus fidèle de la Terre ; mais on ne peut pas voir toute la Terre d'un coup d'œil."
           }
         },
         {
@@ -106,15 +104,15 @@ export const GEO_2DE_L03_TECHNIQUES_REPRESENTATION_TERRE: CurriculumChapter = {
           "paragraphText": "La carte est une représentation plane, réduite et simplifiée de la Terre ou d'une partie de la Terre.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l03_techniques_representation_terre_p01_q4",
-            "type": "mcq",
-            "prompt": "Quelle définition correspond à la carte ?",
+            "type": "fill_words",
+            "prompt": "La carte est une représentation ___, réduite et simplifiée de la Terre.",
             "options": [
-              "Une représentation sphérique et réduite de la Terre",
-              "Une représentation plane, réduite et simplifiée de la Terre",
-              "Une photographie de la Terre prise depuis un satellite",
-              "Une représentation de la Terre en relief et en vraie grandeur"
+              "plane",
+              "sphérique",
+              "réelle",
+              "vivante"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Plane, réduite et simplifiée : c'est la carte."
           }
         },
@@ -148,15 +146,15 @@ export const GEO_2DE_L03_TECHNIQUES_REPRESENTATION_TERRE: CurriculumChapter = {
           "paragraphText": "Représenter une sphère sur un plan oblige à la déformer.\nLa carte ne respecte donc pas la forme sphérique de la Terre et déforme la configuration des continents.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l03_techniques_representation_terre_p01_q6",
-            "type": "mcq",
-            "prompt": "Pourquoi une carte déforme-t-elle toujours un peu les continents ?",
+            "type": "fill_words",
+            "prompt": "Une carte déforme toujours un peu les continents, car on représente une Terre ___ sur une surface plane.",
             "options": [
-              "Parce que les cartographes dessinent toujours à main levée",
-              "Parce que les continents changent de forme chaque année",
-              "Parce qu'elle ne porte jamais d'échelle",
-              "Parce qu'on représente une Terre sphérique sur une surface plane"
+              "sphérique",
+              "immobile",
+              "plate",
+              "liquide"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "On ne peut pas aplatir une sphère sans la déformer."
           }
         },
@@ -198,16 +196,14 @@ export const GEO_2DE_L03_TECHNIQUES_REPRESENTATION_TERRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_l03_techniques_representation_terre_p01_q2",
-          "type": "mcq",
-          "prompt": "Quel est un avantage du globe terrestre ?",
+          "type": "true_false",
+          "prompt": "Le globe terrestre reproduit les positions exactes des continents et des océans.",
           "options": [
-            "Il reproduit les positions exactes des continents et des océans",
-            "Il permet de voir toute la Terre d'un seul coup d'œil",
-            "Il porte toujours une échelle et une légende détaillées",
-            "Il se plie facilement pour être rangé dans un sac"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le globe respecte la forme et les positions réelles des continents et des océans."
+          "explanation": "Vrai : c'est la représentation la plus fidèle de la Terre ; mais on ne peut pas voir toute la Terre d'un coup d'œil."
         },
         {
           "id": "seconde_a_hg_geographie_l03_techniques_representation_terre_p01_q3",
@@ -224,15 +220,15 @@ export const GEO_2DE_L03_TECHNIQUES_REPRESENTATION_TERRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_l03_techniques_representation_terre_p01_q4",
-          "type": "mcq",
-          "prompt": "Quelle définition correspond à la carte ?",
+          "type": "fill_words",
+          "prompt": "La carte est une représentation ___, réduite et simplifiée de la Terre.",
           "options": [
-            "Une représentation sphérique et réduite de la Terre",
-            "Une représentation plane, réduite et simplifiée de la Terre",
-            "Une photographie de la Terre prise depuis un satellite",
-            "Une représentation de la Terre en relief et en vraie grandeur"
+            "plane",
+            "sphérique",
+            "réelle",
+            "vivante"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Plane, réduite et simplifiée : c'est la carte."
         },
         {
@@ -250,15 +246,15 @@ export const GEO_2DE_L03_TECHNIQUES_REPRESENTATION_TERRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_l03_techniques_representation_terre_p01_q6",
-          "type": "mcq",
-          "prompt": "Pourquoi une carte déforme-t-elle toujours un peu les continents ?",
+          "type": "fill_words",
+          "prompt": "Une carte déforme toujours un peu les continents, car on représente une Terre ___ sur une surface plane.",
           "options": [
-            "Parce que les cartographes dessinent toujours à main levée",
-            "Parce que les continents changent de forme chaque année",
-            "Parce qu'elle ne porte jamais d'échelle",
-            "Parce qu'on représente une Terre sphérique sur une surface plane"
+            "sphérique",
+            "immobile",
+            "plate",
+            "liquide"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "On ne peut pas aplatir une sphère sans la déformer."
         },
         {
@@ -303,16 +299,16 @@ export const GEO_2DE_L03_TECHNIQUES_REPRESENTATION_TERRE: CurriculumChapter = {
           "paragraphText": "Le planisphère représente toute la Terre en un seul tenant, sur une seule surface plane.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l03_techniques_representation_terre_p02_q1",
-            "type": "mcq",
-            "prompt": "Comment s'appelle la carte qui représente toute la Terre sur une seule surface plane ?",
+            "type": "fill_words",
+            "prompt": "La carte qui représente toute la Terre sur une seule surface plane s'appelle le ___.",
             "options": [
-              "La mappemonde",
-              "Le globe terrestre",
-              "Le planisphère",
-              "La carte topographique"
+              "planisphère",
+              "globe",
+              "profil",
+              "cadastre"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Planisphère : toute la Terre en un seul tenant."
+            "correctAnswerIndex": 0,
+            "explanation": "Le planisphère montre toute la Terre d'un seul tenant ; la mappemonde la montre en deux cercles côte à côte."
           }
         },
         {
@@ -345,16 +341,14 @@ export const GEO_2DE_L03_TECHNIQUES_REPRESENTATION_TERRE: CurriculumChapter = {
           "paragraphText": "La carte thématique représente un thème précis : le relief, le climat, les cours d'eau, la population, l'économie...",
           "exercise": {
             "id": "seconde_a_hg_geographie_l03_techniques_representation_terre_p02_q3",
-            "type": "mcq",
-            "prompt": "Une carte des densités de population en Côte d'Ivoire est une carte :",
+            "type": "true_false",
+            "prompt": "Une carte des densités de population en Côte d'Ivoire est une carte topographique.",
             "options": [
-              "Topographique",
-              "Générale",
-              "Thématique",
-              "Muette"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Elle représente un thème précis (la population) : c'est une carte thématique."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle représente un seul thème (la population), c'est une carte thématique. La carte topographique représente le relief."
           }
         },
         {
@@ -366,15 +360,15 @@ export const GEO_2DE_L03_TECHNIQUES_REPRESENTATION_TERRE: CurriculumChapter = {
           "paragraphText": "La carte topographique représente les formes du relief par des lignes appelées courbes de niveau.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l03_techniques_representation_terre_p02_q4",
-            "type": "mcq",
-            "prompt": "Par quoi la carte topographique représente-t-elle le relief ?",
+            "type": "fill_words",
+            "prompt": "La carte topographique représente le relief par des courbes de ___.",
             "options": [
-              "Par des couleurs de population",
-              "Par des courbes de niveau",
-              "Par des flèches de vent",
-              "Par des symboles de cultures"
+              "niveau",
+              "population",
+              "température",
+              "vent"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Le relief est représenté par les courbes de niveau."
           }
         },
@@ -445,16 +439,16 @@ export const GEO_2DE_L03_TECHNIQUES_REPRESENTATION_TERRE: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_hg_geographie_l03_techniques_representation_terre_p02_q1",
-          "type": "mcq",
-          "prompt": "Comment s'appelle la carte qui représente toute la Terre sur une seule surface plane ?",
+          "type": "fill_words",
+          "prompt": "La carte qui représente toute la Terre sur une seule surface plane s'appelle le ___.",
           "options": [
-            "La mappemonde",
-            "Le globe terrestre",
-            "Le planisphère",
-            "La carte topographique"
+            "planisphère",
+            "globe",
+            "profil",
+            "cadastre"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Planisphère : toute la Terre en un seul tenant."
+          "correctAnswerIndex": 0,
+          "explanation": "Le planisphère montre toute la Terre d'un seul tenant ; la mappemonde la montre en deux cercles côte à côte."
         },
         {
           "id": "seconde_a_hg_geographie_l03_techniques_representation_terre_p02_q2",
@@ -471,28 +465,26 @@ export const GEO_2DE_L03_TECHNIQUES_REPRESENTATION_TERRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_l03_techniques_representation_terre_p02_q3",
-          "type": "mcq",
-          "prompt": "Une carte des densités de population en Côte d'Ivoire est une carte :",
+          "type": "true_false",
+          "prompt": "Une carte des densités de population en Côte d'Ivoire est une carte topographique.",
           "options": [
-            "Topographique",
-            "Générale",
-            "Thématique",
-            "Muette"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Elle représente un thème précis (la population) : c'est une carte thématique."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle représente un seul thème (la population), c'est une carte thématique. La carte topographique représente le relief."
         },
         {
           "id": "seconde_a_hg_geographie_l03_techniques_representation_terre_p02_q4",
-          "type": "mcq",
-          "prompt": "Par quoi la carte topographique représente-t-elle le relief ?",
+          "type": "fill_words",
+          "prompt": "La carte topographique représente le relief par des courbes de ___.",
           "options": [
-            "Par des couleurs de population",
-            "Par des courbes de niveau",
-            "Par des flèches de vent",
-            "Par des symboles de cultures"
+            "niveau",
+            "population",
+            "température",
+            "vent"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Le relief est représenté par les courbes de niveau."
         },
         {
@@ -584,16 +576,16 @@ export const GEO_2DE_L03_TECHNIQUES_REPRESENTATION_TERRE: CurriculumChapter = {
           "paragraphText": "Projection cylindrique de Mercator : la Terre est projetée sur un cylindre tangent à l'équateur.\nMéridiens et parallèles forment un quadrillage à angles droits.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l03_techniques_representation_terre_p03_q2",
-            "type": "mcq",
-            "prompt": "Sur quelle figure la projection de Mercator projette-t-elle la Terre ?",
+            "type": "fill_words",
+            "prompt": "La projection de Mercator projette la Terre sur un ___ tangent à l'équateur.",
             "options": [
-              "Un cône tangent aux latitudes moyennes",
-              "Un plan tangent au pôle",
-              "Une sphère plus petite que la Terre",
-              "Un cylindre tangent à l'équateur"
+              "cylindre",
+              "cône",
+              "plan",
+              "cercle"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Mercator = projection cylindrique (cylindre tangent à l'équateur)."
+            "correctAnswerIndex": 0,
+            "explanation": "Mercator : cylindre tangent à l'équateur ; Lambert : cône ; projection polaire : plan tangent au pôle."
           }
         },
         {
@@ -647,16 +639,14 @@ export const GEO_2DE_L03_TECHNIQUES_REPRESENTATION_TERRE: CurriculumChapter = {
           "paragraphText": "Projection polaire (ou zénithale) : la Terre est projetée sur un plan tangent au pôle.\nElle représente bien les zones polaires et déforme les autres.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l03_techniques_representation_terre_p03_q5",
-            "type": "mcq",
-            "prompt": "Pour une carte précise de l'Antarctique, quelle projection choisir ?",
+            "type": "true_false",
+            "prompt": "Pour une carte précise de l'Antarctique, on choisit la projection de Mercator.",
             "options": [
-              "La projection polaire (zénithale)",
-              "La projection de Mercator",
-              "La projection conique de Lambert",
-              "La projection UTM par bandes de 6°"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "L'Antarctique est autour du pôle Sud : la projection polaire convient."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : on choisit la projection polaire (zénithale). Mercator agrandit beaucoup les régions éloignées de l'équateur."
           }
         },
         {
@@ -689,15 +679,15 @@ export const GEO_2DE_L03_TECHNIQUES_REPRESENTATION_TERRE: CurriculumChapter = {
           "paragraphText": "Chaque projection représente bien une zone et déforme les autres.\nC'est pourquoi le Groenland paraît aussi grand que l'Afrique sur un planisphère de Mercator, alors qu'il est environ 14 fois plus petit.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l03_techniques_representation_terre_p03_q7",
-            "type": "mcq",
-            "prompt": "Pourquoi le Groenland paraît-il très grand sur une carte de Mercator ?",
+            "type": "fill_words",
+            "prompt": "Sur une carte de Mercator, le Groenland paraît très grand, car cette projection agrandit les régions éloignées de l'___.",
             "options": [
-              "Parce que le Groenland est réellement plus grand que l'Afrique",
-              "Parce que Mercator agrandit les régions éloignées de l'équateur",
-              "Parce que Mercator agrandit les régions proches de l'équateur",
-              "Parce que le Groenland est situé sur l'équateur"
+              "équateur",
+              "Europe",
+              "océan",
+              "Afrique"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Mercator est fidèle près de l'équateur et agrandit les hautes latitudes."
           }
         }
@@ -718,16 +708,16 @@ export const GEO_2DE_L03_TECHNIQUES_REPRESENTATION_TERRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_l03_techniques_representation_terre_p03_q2",
-          "type": "mcq",
-          "prompt": "Sur quelle figure la projection de Mercator projette-t-elle la Terre ?",
+          "type": "fill_words",
+          "prompt": "La projection de Mercator projette la Terre sur un ___ tangent à l'équateur.",
           "options": [
-            "Un cône tangent aux latitudes moyennes",
-            "Un plan tangent au pôle",
-            "Une sphère plus petite que la Terre",
-            "Un cylindre tangent à l'équateur"
+            "cylindre",
+            "cône",
+            "plan",
+            "cercle"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Mercator = projection cylindrique (cylindre tangent à l'équateur)."
+          "correctAnswerIndex": 0,
+          "explanation": "Mercator : cylindre tangent à l'équateur ; Lambert : cône ; projection polaire : plan tangent au pôle."
         },
         {
           "id": "seconde_a_hg_geographie_l03_techniques_representation_terre_p03_q3",
@@ -757,16 +747,14 @@ export const GEO_2DE_L03_TECHNIQUES_REPRESENTATION_TERRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_l03_techniques_representation_terre_p03_q5",
-          "type": "mcq",
-          "prompt": "Pour une carte précise de l'Antarctique, quelle projection choisir ?",
+          "type": "true_false",
+          "prompt": "Pour une carte précise de l'Antarctique, on choisit la projection de Mercator.",
           "options": [
-            "La projection polaire (zénithale)",
-            "La projection de Mercator",
-            "La projection conique de Lambert",
-            "La projection UTM par bandes de 6°"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "L'Antarctique est autour du pôle Sud : la projection polaire convient."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : on choisit la projection polaire (zénithale). Mercator agrandit beaucoup les régions éloignées de l'équateur."
         },
         {
           "id": "seconde_a_hg_geographie_l03_techniques_representation_terre_p03_q6",
@@ -783,15 +771,15 @@ export const GEO_2DE_L03_TECHNIQUES_REPRESENTATION_TERRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_l03_techniques_representation_terre_p03_q7",
-          "type": "mcq",
-          "prompt": "Pourquoi le Groenland paraît-il très grand sur une carte de Mercator ?",
+          "type": "fill_words",
+          "prompt": "Sur une carte de Mercator, le Groenland paraît très grand, car cette projection agrandit les régions éloignées de l'___.",
           "options": [
-            "Parce que le Groenland est réellement plus grand que l'Afrique",
-            "Parce que Mercator agrandit les régions éloignées de l'équateur",
-            "Parce que Mercator agrandit les régions proches de l'équateur",
-            "Parce que le Groenland est situé sur l'équateur"
+            "équateur",
+            "Europe",
+            "océan",
+            "Afrique"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Mercator est fidèle près de l'équateur et agrandit les hautes latitudes."
         }
       ]
@@ -824,16 +812,14 @@ export const GEO_2DE_L03_TECHNIQUES_REPRESENTATION_TERRE: CurriculumChapter = {
           "paragraphText": "La photographie aérienne consiste à photographier un terrain d'en haut, depuis un avion ou un ballon.\nCes photos servent de base à la réalisation des cartes.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l03_techniques_representation_terre_p04_q1",
-            "type": "mcq",
-            "prompt": "D'où prend-on une photographie aérienne ?",
+            "type": "true_false",
+            "prompt": "Une photographie aérienne est prise depuis un satellite en orbite.",
             "options": [
-              "Depuis un avion ou un ballon",
-              "Depuis un satellite en orbite",
-              "Depuis le sommet d'un immeuble",
-              "Depuis un bateau en mer"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 0,
-            "explanation": "Aérienne : prise depuis un avion ou un ballon. Depuis un satellite, on parle de télédétection."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle est prise depuis un avion ou un ballon ; l'image prise par un satellite relève de la télédétection."
           }
         },
         {
@@ -866,15 +852,15 @@ export const GEO_2DE_L03_TECHNIQUES_REPRESENTATION_TERRE: CurriculumChapter = {
           "paragraphText": "La télédétection consiste à recueillir des informations à distance, grâce à des satellites.\nLes images satellites servent à réaliser des cartes.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l03_techniques_representation_terre_p04_q3",
-            "type": "mcq",
-            "prompt": "Avec quel outil se fait la télédétection ?",
+            "type": "fill_words",
+            "prompt": "La télédétection se fait à l'aide de ___.",
             "options": [
-              "Des ballons",
-              "Des boussoles",
-              "Des satellites",
-              "Des papiers millimétrés"
+              "satellites",
+              "ballons",
+              "boussoles",
+              "bateaux"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La télédétection utilise des satellites."
           }
         },
@@ -887,16 +873,16 @@ export const GEO_2DE_L03_TECHNIQUES_REPRESENTATION_TERRE: CurriculumChapter = {
           "paragraphText": "Les satellites géostationnaires restent fixes au-dessus d'un même point de la Terre : ils observent toujours la même région.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l03_techniques_representation_terre_p04_q4",
-            "type": "mcq",
-            "prompt": "Quelle est la particularité d'un satellite géostationnaire ?",
+            "type": "fill_words",
+            "prompt": "Un satellite ___ reste fixe au-dessus d'un même point de la Terre.",
             "options": [
-              "Il tourne autour de la Terre en passant par les pôles",
-              "Il se déplace d'un continent à l'autre chaque jour",
-              "Il reste fixe au-dessus d'un même point de la Terre",
-              "Il photographie la Terre depuis un ballon"
+              "géostationnaire",
+              "à défilement",
+              "aérien",
+              "polaire"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Géostationnaire : il reste au-dessus du même point."
+            "correctAnswerIndex": 0,
+            "explanation": "Le satellite géostationnaire reste fixe ; le satellite à défilement tourne autour de la Terre en passant par les pôles."
           }
         },
         {
@@ -966,16 +952,14 @@ export const GEO_2DE_L03_TECHNIQUES_REPRESENTATION_TERRE: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_hg_geographie_l03_techniques_representation_terre_p04_q1",
-          "type": "mcq",
-          "prompt": "D'où prend-on une photographie aérienne ?",
+          "type": "true_false",
+          "prompt": "Une photographie aérienne est prise depuis un satellite en orbite.",
           "options": [
-            "Depuis un avion ou un ballon",
-            "Depuis un satellite en orbite",
-            "Depuis le sommet d'un immeuble",
-            "Depuis un bateau en mer"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 0,
-          "explanation": "Aérienne : prise depuis un avion ou un ballon. Depuis un satellite, on parle de télédétection."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle est prise depuis un avion ou un ballon ; l'image prise par un satellite relève de la télédétection."
         },
         {
           "id": "seconde_a_hg_geographie_l03_techniques_representation_terre_p04_q2",
@@ -992,29 +976,29 @@ export const GEO_2DE_L03_TECHNIQUES_REPRESENTATION_TERRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_l03_techniques_representation_terre_p04_q3",
-          "type": "mcq",
-          "prompt": "Avec quel outil se fait la télédétection ?",
+          "type": "fill_words",
+          "prompt": "La télédétection se fait à l'aide de ___.",
           "options": [
-            "Des ballons",
-            "Des boussoles",
-            "Des satellites",
-            "Des papiers millimétrés"
+            "satellites",
+            "ballons",
+            "boussoles",
+            "bateaux"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La télédétection utilise des satellites."
         },
         {
           "id": "seconde_a_hg_geographie_l03_techniques_representation_terre_p04_q4",
-          "type": "mcq",
-          "prompt": "Quelle est la particularité d'un satellite géostationnaire ?",
+          "type": "fill_words",
+          "prompt": "Un satellite ___ reste fixe au-dessus d'un même point de la Terre.",
           "options": [
-            "Il tourne autour de la Terre en passant par les pôles",
-            "Il se déplace d'un continent à l'autre chaque jour",
-            "Il reste fixe au-dessus d'un même point de la Terre",
-            "Il photographie la Terre depuis un ballon"
+            "géostationnaire",
+            "à défilement",
+            "aérien",
+            "polaire"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Géostationnaire : il reste au-dessus du même point."
+          "correctAnswerIndex": 0,
+          "explanation": "Le satellite géostationnaire reste fixe ; le satellite à défilement tourne autour de la Terre en passant par les pôles."
         },
         {
           "id": "seconde_a_hg_geographie_l03_techniques_representation_terre_p04_q5",
@@ -1084,16 +1068,16 @@ export const GEO_2DE_L03_TECHNIQUES_REPRESENTATION_TERRE: CurriculumChapter = {
           "paragraphText": "La première étape est la collecte de l'information : rassembler toutes les données nécessaires.\nOn les obtient par des enquêtes, des documents, des photographies aériennes...",
           "exercise": {
             "id": "seconde_a_hg_geographie_l03_techniques_representation_terre_p05_q1",
-            "type": "mcq",
-            "prompt": "Quelle est la première étape de l'élaboration d'une carte ?",
+            "type": "fill_words",
+            "prompt": "La première étape de l'élaboration d'une carte est la ___ de l'information.",
             "options": [
-              "Le choix de l'échelle",
-              "La collecte de l'information",
-              "La conception de la légende",
-              "Le traitement des données"
+              "collecte",
+              "légende",
+              "projection",
+              "décoration"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "On commence toujours par rassembler les informations."
+            "correctAnswerIndex": 0,
+            "explanation": "On collecte d'abord l'information, puis on traite les données, et ensuite seulement on conçoit la carte."
           }
         },
         {
@@ -1168,16 +1152,14 @@ export const GEO_2DE_L03_TECHNIQUES_REPRESENTATION_TERRE: CurriculumChapter = {
           "paragraphText": "Après le traitement, on choisit les symboles (couleurs, cercles, triangles...) qui représentent les phénomènes.\nLa légende explique la signification de chaque symbole.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l03_techniques_representation_terre_p05_q5",
-            "type": "mcq",
-            "prompt": "À quoi sert la légende d'une carte ?",
+            "type": "true_false",
+            "prompt": "La légende d'une carte explique la signification des symboles utilisés.",
             "options": [
-              "À indiquer la direction du Nord géographique",
-              "À donner la date de publication de la carte",
-              "À embellir la présentation de la carte",
-              "À expliquer la signification des symboles utilisés"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La légende traduit les symboles : sans elle, on ne peut pas lire la carte."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : sans légende, on ne peut pas lire les symboles et les couleurs de la carte."
           }
         },
         {
@@ -1189,15 +1171,15 @@ export const GEO_2DE_L03_TECHNIQUES_REPRESENTATION_TERRE: CurriculumChapter = {
           "paragraphText": "Une carte comporte aussi :\n• un titre : le nom de la carte, qui indique sa nature ;\n• une date d'édition : situer la période d'élaboration ;\n• l'orientation : la flèche du Nord, pour s'orienter ;\n• un cadre : pour la présentation.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l03_techniques_representation_terre_p05_q6",
-            "type": "mcq",
-            "prompt": "Quel élément de la carte permet de s'orienter ?",
+            "type": "fill_words",
+            "prompt": "Sur une carte, c'est la flèche du ___ qui permet de s'orienter.",
             "options": [
-              "Le titre de la carte",
-              "Le cadre de la carte",
-              "L'orientation (la flèche du Nord)",
-              "La date d'édition de la carte"
+              "Nord",
+              "titre",
+              "cadre",
+              "temps"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "La flèche du Nord indique le Nord géographique et permet de s'orienter."
           }
         },
@@ -1226,16 +1208,16 @@ export const GEO_2DE_L03_TECHNIQUES_REPRESENTATION_TERRE: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_a_hg_geographie_l03_techniques_representation_terre_p05_q1",
-          "type": "mcq",
-          "prompt": "Quelle est la première étape de l'élaboration d'une carte ?",
+          "type": "fill_words",
+          "prompt": "La première étape de l'élaboration d'une carte est la ___ de l'information.",
           "options": [
-            "Le choix de l'échelle",
-            "La collecte de l'information",
-            "La conception de la légende",
-            "Le traitement des données"
+            "collecte",
+            "légende",
+            "projection",
+            "décoration"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "On commence toujours par rassembler les informations."
+          "correctAnswerIndex": 0,
+          "explanation": "On collecte d'abord l'information, puis on traite les données, et ensuite seulement on conçoit la carte."
         },
         {
           "id": "seconde_a_hg_geographie_l03_techniques_representation_terre_p05_q2",
@@ -1278,28 +1260,26 @@ export const GEO_2DE_L03_TECHNIQUES_REPRESENTATION_TERRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_l03_techniques_representation_terre_p05_q5",
-          "type": "mcq",
-          "prompt": "À quoi sert la légende d'une carte ?",
+          "type": "true_false",
+          "prompt": "La légende d'une carte explique la signification des symboles utilisés.",
           "options": [
-            "À indiquer la direction du Nord géographique",
-            "À donner la date de publication de la carte",
-            "À embellir la présentation de la carte",
-            "À expliquer la signification des symboles utilisés"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La légende traduit les symboles : sans elle, on ne peut pas lire la carte."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : sans légende, on ne peut pas lire les symboles et les couleurs de la carte."
         },
         {
           "id": "seconde_a_hg_geographie_l03_techniques_representation_terre_p05_q6",
-          "type": "mcq",
-          "prompt": "Quel élément de la carte permet de s'orienter ?",
+          "type": "fill_words",
+          "prompt": "Sur une carte, c'est la flèche du ___ qui permet de s'orienter.",
           "options": [
-            "Le titre de la carte",
-            "Le cadre de la carte",
-            "L'orientation (la flèche du Nord)",
-            "La date d'édition de la carte"
+            "Nord",
+            "titre",
+            "cadre",
+            "temps"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "La flèche du Nord indique le Nord géographique et permet de s'orienter."
         },
         {
@@ -1365,13 +1345,13 @@ export const GEO_2DE_L03_TECHNIQUES_REPRESENTATION_TERRE: CurriculumChapter = {
           "paragraphText": "Une courbe de niveau est une ligne imaginaire qui relie tous les points de même altitude.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l03_techniques_representation_terre_p06_q2",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qu'une courbe de niveau ?",
+            "type": "fill_words",
+            "prompt": "Une courbe de niveau est une ligne imaginaire qui relie les points de même ___.",
             "options": [
-              "Une ligne imaginaire qui relie les points de même altitude",
-              "Une ligne qui relie les villes de même population",
-              "Une ligne qui suit le cours d'une rivière",
-              "Une ligne qui indique la direction du Nord"
+              "altitude",
+              "population",
+              "température",
+              "latitude"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Tous les points d'une même courbe de niveau ont la même altitude."
@@ -1407,16 +1387,14 @@ export const GEO_2DE_L03_TECHNIQUES_REPRESENTATION_TERRE: CurriculumChapter = {
           "paragraphText": "Pour faciliter la lecture, une courbe de niveau sur cinq est tracée en trait plus épais : c'est la courbe maîtresse.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l03_techniques_representation_terre_p06_q4",
-            "type": "mcq",
-            "prompt": "Comment appelle-t-on la courbe de niveau tracée plus épaisse, une sur cinq ?",
+            "type": "true_false",
+            "prompt": "La courbe de niveau tracée plus épaisse, une sur cinq, s'appelle la courbe intermédiaire.",
             "options": [
-              "L'équidistance",
-              "Le point coté",
-              "La courbe maîtresse",
-              "La courbe intermédiaire"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Une courbe sur cinq, plus épaisse, est la courbe maîtresse."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : c'est la courbe maîtresse ; les courbes intermédiaires sont les courbes fines tracées entre elles."
           }
         },
         {
@@ -1428,16 +1406,16 @@ export const GEO_2DE_L03_TECHNIQUES_REPRESENTATION_TERRE: CurriculumChapter = {
           "paragraphText": "Sur le papier millimétré :\n• l'axe horizontal (abscisse) porte les distances, en km, à l'échelle de la carte ;\n• l'axe vertical (ordonnée) porte les altitudes, en m.",
           "exercise": {
             "id": "seconde_a_hg_geographie_l03_techniques_representation_terre_p06_q5",
-            "type": "mcq",
-            "prompt": "Que représente l'axe des ordonnées (vertical) d'un profil topographique ?",
+            "type": "fill_words",
+            "prompt": "Sur un profil topographique, l'axe vertical (des ordonnées) représente les ___, en mètres.",
             "options": [
-              "Les distances, en kilomètres",
-              "Les températures, en degrés",
-              "Les dates des relevés",
-              "Les altitudes, en mètres"
+              "altitudes",
+              "distances",
+              "températures",
+              "dates"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "En ordonnée, les hauteurs (altitudes) ; en abscisse, les distances."
+            "correctAnswerIndex": 0,
+            "explanation": "L'axe vertical porte les altitudes ; l'axe horizontal porte les distances."
           }
         },
         {
@@ -1499,13 +1477,13 @@ export const GEO_2DE_L03_TECHNIQUES_REPRESENTATION_TERRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_l03_techniques_representation_terre_p06_q2",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qu'une courbe de niveau ?",
+          "type": "fill_words",
+          "prompt": "Une courbe de niveau est une ligne imaginaire qui relie les points de même ___.",
           "options": [
-            "Une ligne imaginaire qui relie les points de même altitude",
-            "Une ligne qui relie les villes de même population",
-            "Une ligne qui suit le cours d'une rivière",
-            "Une ligne qui indique la direction du Nord"
+            "altitude",
+            "population",
+            "température",
+            "latitude"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Tous les points d'une même courbe de niveau ont la même altitude."
@@ -1525,29 +1503,27 @@ export const GEO_2DE_L03_TECHNIQUES_REPRESENTATION_TERRE: CurriculumChapter = {
         },
         {
           "id": "seconde_a_hg_geographie_l03_techniques_representation_terre_p06_q4",
-          "type": "mcq",
-          "prompt": "Comment appelle-t-on la courbe de niveau tracée plus épaisse, une sur cinq ?",
+          "type": "true_false",
+          "prompt": "La courbe de niveau tracée plus épaisse, une sur cinq, s'appelle la courbe intermédiaire.",
           "options": [
-            "L'équidistance",
-            "Le point coté",
-            "La courbe maîtresse",
-            "La courbe intermédiaire"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Une courbe sur cinq, plus épaisse, est la courbe maîtresse."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c'est la courbe maîtresse ; les courbes intermédiaires sont les courbes fines tracées entre elles."
         },
         {
           "id": "seconde_a_hg_geographie_l03_techniques_representation_terre_p06_q5",
-          "type": "mcq",
-          "prompt": "Que représente l'axe des ordonnées (vertical) d'un profil topographique ?",
+          "type": "fill_words",
+          "prompt": "Sur un profil topographique, l'axe vertical (des ordonnées) représente les ___, en mètres.",
           "options": [
-            "Les distances, en kilomètres",
-            "Les températures, en degrés",
-            "Les dates des relevés",
-            "Les altitudes, en mètres"
+            "altitudes",
+            "distances",
+            "températures",
+            "dates"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "En ordonnée, les hauteurs (altitudes) ; en abscisse, les distances."
+          "correctAnswerIndex": 0,
+          "explanation": "L'axe vertical porte les altitudes ; l'axe horizontal porte les distances."
         },
         {
           "id": "seconde_a_hg_geographie_l03_techniques_representation_terre_p06_q6",

@@ -85,15 +85,14 @@ export const FR_2DE_PL_L05B_FIGURES_AMPLIFICATION_ATTENUATION: CurriculumChapter
           "paragraphText": "Figures d'amplification : hyperbole, gradation, accumulation, anaphore.",
           "exercise": {
             "id": "seconde_a_francais_pl_l05b_figures_amplification_attenuation_p01_q3",
-            "type": "mcq",
-            "prompt": "Laquelle de ces figures est une figure d'amplification ?",
+            "type": "fill_words",
+            "prompt": "La ___ est une figure d'amplification.",
             "options": [
-              "La litote",
-              "L'euphémisme",
-              "L'ellipse",
-              "La gradation"
+              "gradation",
+              "litote",
+              "ellipse"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "La gradation fait monter (ou descendre) l'intensité."
           }
         },
@@ -106,15 +105,15 @@ export const FR_2DE_PL_L05B_FIGURES_AMPLIFICATION_ATTENUATION: CurriculumChapter
           "paragraphText": "Figures d'atténuation : la litote et l'euphémisme.",
           "exercise": {
             "id": "seconde_a_francais_pl_l05b_figures_amplification_attenuation_p01_q4",
-            "type": "mcq",
-            "prompt": "Laquelle de ces figures est une figure d'atténuation ?",
+            "type": "fill_words",
+            "prompt": "L'___ est une figure d'atténuation.",
             "options": [
-              "L'hyperbole",
-              "L'euphémisme",
-              "L'anaphore",
-              "L'accumulation"
+              "euphémisme",
+              "hyperbole",
+              "anaphore",
+              "accumulation"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "L'euphémisme adoucit une réalité pénible."
           }
         },
@@ -148,16 +147,14 @@ export const FR_2DE_PL_L05B_FIGURES_AMPLIFICATION_ATTENUATION: CurriculumChapter
           "paragraphText": "Pour classer une figure, demande-toi : la phrase dit-elle plus que la réalité (amplification) ou moins (atténuation) ?",
           "exercise": {
             "id": "seconde_a_francais_pl_l05b_figures_amplification_attenuation_p01_q6",
-            "type": "mcq",
-            "prompt": "« Je meurs de faim. » Amplification ou atténuation ?",
+            "type": "true_false",
+            "prompt": "« Je meurs de faim » est une figure d'atténuation.",
             "options": [
-              "Atténuation",
-              "Ni l'une ni l'autre",
-              "Les deux à la fois",
-              "Amplification"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "On ne meurt pas vraiment : on exagère la faim."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : c'est une amplification (une hyperbole) : on exagère pour dire qu'on a très faim."
           }
         },
         {
@@ -211,28 +208,27 @@ export const FR_2DE_PL_L05B_FIGURES_AMPLIFICATION_ATTENUATION: CurriculumChapter
         },
         {
           "id": "seconde_a_francais_pl_l05b_figures_amplification_attenuation_p01_q3",
-          "type": "mcq",
-          "prompt": "Laquelle de ces figures est une figure d'amplification ?",
+          "type": "fill_words",
+          "prompt": "La ___ est une figure d'amplification.",
           "options": [
-            "La litote",
-            "L'euphémisme",
-            "L'ellipse",
-            "La gradation"
+            "gradation",
+            "litote",
+            "ellipse"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "La gradation fait monter (ou descendre) l'intensité."
         },
         {
           "id": "seconde_a_francais_pl_l05b_figures_amplification_attenuation_p01_q4",
-          "type": "mcq",
-          "prompt": "Laquelle de ces figures est une figure d'atténuation ?",
+          "type": "fill_words",
+          "prompt": "L'___ est une figure d'atténuation.",
           "options": [
-            "L'hyperbole",
-            "L'euphémisme",
-            "L'anaphore",
-            "L'accumulation"
+            "euphémisme",
+            "hyperbole",
+            "anaphore",
+            "accumulation"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "L'euphémisme adoucit une réalité pénible."
         },
         {
@@ -250,16 +246,14 @@ export const FR_2DE_PL_L05B_FIGURES_AMPLIFICATION_ATTENUATION: CurriculumChapter
         },
         {
           "id": "seconde_a_francais_pl_l05b_figures_amplification_attenuation_p01_q6",
-          "type": "mcq",
-          "prompt": "« Je meurs de faim. » Amplification ou atténuation ?",
+          "type": "true_false",
+          "prompt": "« Je meurs de faim » est une figure d'atténuation.",
           "options": [
-            "Atténuation",
-            "Ni l'une ni l'autre",
-            "Les deux à la fois",
-            "Amplification"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "On ne meurt pas vraiment : on exagère la faim."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c'est une amplification (une hyperbole) : on exagère pour dire qu'on a très faim."
         },
         {
           "id": "seconde_a_francais_pl_l05b_figures_amplification_attenuation_p01_q7",
@@ -304,15 +298,15 @@ export const FR_2DE_PL_L05B_FIGURES_AMPLIFICATION_ATTENUATION: CurriculumChapter
           "paragraphText": "L'hyperbole augmente de façon excessive la réalité : c'est une exagération volontaire.",
           "exercise": {
             "id": "seconde_a_francais_pl_l05b_figures_amplification_attenuation_p02_q1",
-            "type": "mcq",
-            "prompt": "« Je t'ai appelé mille fois ! » Quelle figure ?",
+            "type": "fill_words",
+            "prompt": "« Je t'ai appelé mille fois ! » est une ___.",
             "options": [
-              "Une litote",
-              "Un euphémisme",
-              "Une hyperbole",
-              "Une ellipse"
+              "hyperbole",
+              "litote",
+              "ellipse",
+              "anaphore"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "« Mille fois » exagère le nombre réel d'appels."
           }
         },
@@ -346,15 +340,15 @@ export const FR_2DE_PL_L05B_FIGURES_AMPLIFICATION_ATTENUATION: CurriculumChapter
           "paragraphText": "Certains préfixes et suffixes créent l'hyperbole : super-, hyper-, maxi-, -issime.\n« Il est richissime » = extrêmement riche.",
           "exercise": {
             "id": "seconde_a_francais_pl_l05b_figures_amplification_attenuation_p02_q3",
-            "type": "mcq",
-            "prompt": "Quel mot contient un suffixe d'exagération ?",
+            "type": "fill_words",
+            "prompt": "Le mot « ___ » contient un suffixe d'exagération.",
             "options": [
-              "Richesse",
-              "Enrichir",
-              "Richissime",
-              "Riche"
+              "richissime",
+              "richesse",
+              "enrichir",
+              "riche"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "Le suffixe -issime marque l'intensité maximale."
           }
         },
@@ -430,31 +424,29 @@ export const FR_2DE_PL_L05B_FIGURES_AMPLIFICATION_ATTENUATION: CurriculumChapter
           "paragraphText": "Nous employons des hyperboles tous les jours sans y penser : « je suis mort de rire », « c'est la fin du monde », « j'attends depuis des siècles ».",
           "exercise": {
             "id": "seconde_a_francais_pl_l05b_figures_amplification_attenuation_p02_q7",
-            "type": "mcq",
-            "prompt": "Laquelle de ces phrases contient une hyperbole ?",
+            "type": "true_false",
+            "prompt": "« J'attends depuis des siècles ! » contient une hyperbole.",
             "options": [
-              "J'attends depuis dix minutes.",
-              "J'attends depuis des siècles !",
-              "J'attends le bus de huit heures.",
-              "J'attends mon frère à la gare."
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Des siècles : exagération évidente."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : on exagère la durée de l'attente pour exprimer l'impatience."
           }
         }
       ],
       "exercises": [
         {
           "id": "seconde_a_francais_pl_l05b_figures_amplification_attenuation_p02_q1",
-          "type": "mcq",
-          "prompt": "« Je t'ai appelé mille fois ! » Quelle figure ?",
+          "type": "fill_words",
+          "prompt": "« Je t'ai appelé mille fois ! » est une ___.",
           "options": [
-            "Une litote",
-            "Un euphémisme",
-            "Une hyperbole",
-            "Une ellipse"
+            "hyperbole",
+            "litote",
+            "ellipse",
+            "anaphore"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "« Mille fois » exagère le nombre réel d'appels."
         },
         {
@@ -472,15 +464,15 @@ export const FR_2DE_PL_L05B_FIGURES_AMPLIFICATION_ATTENUATION: CurriculumChapter
         },
         {
           "id": "seconde_a_francais_pl_l05b_figures_amplification_attenuation_p02_q3",
-          "type": "mcq",
-          "prompt": "Quel mot contient un suffixe d'exagération ?",
+          "type": "fill_words",
+          "prompt": "Le mot « ___ » contient un suffixe d'exagération.",
           "options": [
-            "Richesse",
-            "Enrichir",
-            "Richissime",
-            "Riche"
+            "richissime",
+            "richesse",
+            "enrichir",
+            "riche"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "Le suffixe -issime marque l'intensité maximale."
         },
         {
@@ -524,16 +516,14 @@ export const FR_2DE_PL_L05B_FIGURES_AMPLIFICATION_ATTENUATION: CurriculumChapter
         },
         {
           "id": "seconde_a_francais_pl_l05b_figures_amplification_attenuation_p02_q7",
-          "type": "mcq",
-          "prompt": "Laquelle de ces phrases contient une hyperbole ?",
+          "type": "true_false",
+          "prompt": "« J'attends depuis des siècles ! » contient une hyperbole.",
           "options": [
-            "J'attends depuis dix minutes.",
-            "J'attends depuis des siècles !",
-            "J'attends le bus de huit heures.",
-            "J'attends mon frère à la gare."
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Des siècles : exagération évidente."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : on exagère la durée de l'attente pour exprimer l'impatience."
         }
       ]
     },
@@ -585,15 +575,14 @@ export const FR_2DE_PL_L05B_FIGURES_AMPLIFICATION_ATTENUATION: CurriculumChapter
           "paragraphText": "« Je suis perdu, je suis assassiné, on m'a coupé la gorge » (Molière).\nChaque terme est plus fort que le précédent.",
           "exercise": {
             "id": "seconde_a_francais_pl_l05b_figures_amplification_attenuation_p03_q2",
-            "type": "mcq",
-            "prompt": "Quel type de gradation trouve-t-on dans « Je suis perdu, je suis assassiné, on m'a coupé la gorge » ?",
+            "type": "fill_words",
+            "prompt": "« Je suis perdu, je suis assassiné, on m'a coupé la gorge » est une gradation ___.",
             "options": [
-              "Une gradation descendante",
-              "Une accumulation sans ordre",
-              "Une anaphore",
-              "Une gradation ascendante"
+              "ascendante",
+              "descendante",
+              "circulaire"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "L'intensité augmente jusqu'à « coupé la gorge »."
           }
         },
@@ -606,15 +595,14 @@ export const FR_2DE_PL_L05B_FIGURES_AMPLIFICATION_ATTENUATION: CurriculumChapter
           "paragraphText": "« Il a glissé, il est tombé, c'est fini. »\nL'action va en diminuant jusqu'à l'arrêt total.",
           "exercise": {
             "id": "seconde_a_francais_pl_l05b_figures_amplification_attenuation_p03_q3",
-            "type": "mcq",
-            "prompt": "Dans « Il a glissé, il est tombé, c'est fini », comment évolue l'intensité ?",
+            "type": "fill_words",
+            "prompt": "Dans « Il a glissé, il est tombé, c'est fini », l'intensité ___ jusqu'à l'arrêt.",
             "options": [
-              "Elle monte jusqu'au sommet",
-              "Elle reste toujours égale",
-              "Elle descend jusqu'à l'arrêt",
-              "Elle n'a aucun ordre"
+              "descend",
+              "monte",
+              "recommence"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "C'est une gradation descendante."
           }
         },
@@ -690,16 +678,14 @@ export const FR_2DE_PL_L05B_FIGURES_AMPLIFICATION_ATTENUATION: CurriculumChapter
           "paragraphText": "• Gradation : il y a un ordre d'intensité.\n• Accumulation : les termes s'entassent sans progression obligatoire.",
           "exercise": {
             "id": "seconde_a_francais_pl_l05b_figures_amplification_attenuation_p03_q7",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qui distingue la gradation de l'accumulation ?",
+            "type": "true_false",
+            "prompt": "La gradation et l'accumulation suivent toutes les deux un ordre d'intensité.",
             "options": [
-              "La gradation n'utilise qu'un seul mot",
-              "La gradation suit un ordre d'intensité",
-              "L'accumulation suit toujours un ordre croissant",
-              "L'accumulation adoucit la réalité"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Dans la gradation, l'ordre des termes compte."
+            "explanation": "Faux : seule la gradation suit un ordre d'intensité (croissant ou décroissant) ; l'accumulation enchaîne des termes sans ordre."
           }
         }
       ],
@@ -719,28 +705,26 @@ export const FR_2DE_PL_L05B_FIGURES_AMPLIFICATION_ATTENUATION: CurriculumChapter
         },
         {
           "id": "seconde_a_francais_pl_l05b_figures_amplification_attenuation_p03_q2",
-          "type": "mcq",
-          "prompt": "Quel type de gradation trouve-t-on dans « Je suis perdu, je suis assassiné, on m'a coupé la gorge » ?",
+          "type": "fill_words",
+          "prompt": "« Je suis perdu, je suis assassiné, on m'a coupé la gorge » est une gradation ___.",
           "options": [
-            "Une gradation descendante",
-            "Une accumulation sans ordre",
-            "Une anaphore",
-            "Une gradation ascendante"
+            "ascendante",
+            "descendante",
+            "circulaire"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "L'intensité augmente jusqu'à « coupé la gorge »."
         },
         {
           "id": "seconde_a_francais_pl_l05b_figures_amplification_attenuation_p03_q3",
-          "type": "mcq",
-          "prompt": "Dans « Il a glissé, il est tombé, c'est fini », comment évolue l'intensité ?",
+          "type": "fill_words",
+          "prompt": "Dans « Il a glissé, il est tombé, c'est fini », l'intensité ___ jusqu'à l'arrêt.",
           "options": [
-            "Elle monte jusqu'au sommet",
-            "Elle reste toujours égale",
-            "Elle descend jusqu'à l'arrêt",
-            "Elle n'a aucun ordre"
+            "descend",
+            "monte",
+            "recommence"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "C'est une gradation descendante."
         },
         {
@@ -784,16 +768,14 @@ export const FR_2DE_PL_L05B_FIGURES_AMPLIFICATION_ATTENUATION: CurriculumChapter
         },
         {
           "id": "seconde_a_francais_pl_l05b_figures_amplification_attenuation_p03_q7",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qui distingue la gradation de l'accumulation ?",
+          "type": "true_false",
+          "prompt": "La gradation et l'accumulation suivent toutes les deux un ordre d'intensité.",
           "options": [
-            "La gradation n'utilise qu'un seul mot",
-            "La gradation suit un ordre d'intensité",
-            "L'accumulation suit toujours un ordre croissant",
-            "L'accumulation adoucit la réalité"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Dans la gradation, l'ordre des termes compte."
+          "explanation": "Faux : seule la gradation suit un ordre d'intensité (croissant ou décroissant) ; l'accumulation enchaîne des termes sans ordre."
         }
       ]
     },
@@ -824,13 +806,12 @@ export const FR_2DE_PL_L05B_FIGURES_AMPLIFICATION_ATTENUATION: CurriculumChapter
           "paragraphText": "L'anaphore est la répétition d'un mot ou groupe de mots en tête de phrases, de propositions ou de vers successifs.",
           "exercise": {
             "id": "seconde_a_francais_pl_l05b_figures_amplification_attenuation_p04_q1",
-            "type": "mcq",
-            "prompt": "Où se place le mot répété dans une anaphore ?",
+            "type": "fill_words",
+            "prompt": "Dans une anaphore, le mot répété se place en ___ de vers ou de phrases successifs.",
             "options": [
-              "En tête de vers ou de phrases successifs",
-              "Toujours à la fin du poème",
-              "Au milieu d'un seul mot",
-              "Uniquement dans le titre"
+              "tête",
+              "fin",
+              "milieu"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Anaphore : reprise en début de vers ou de phrase."
@@ -887,16 +868,14 @@ export const FR_2DE_PL_L05B_FIGURES_AMPLIFICATION_ATTENUATION: CurriculumChapter
           "paragraphText": "L'anaphore insiste, crée un rythme et une musicalité.\nElle est propre à la poésie, à la prière et à l'incantation : elle sert à invoquer, louer, exalter.",
           "exercise": {
             "id": "seconde_a_francais_pl_l05b_figures_amplification_attenuation_p04_q4",
-            "type": "mcq",
-            "prompt": "Dans quels textes l'anaphore est-elle particulièrement fréquente ?",
+            "type": "true_false",
+            "prompt": "L'anaphore est particulièrement fréquente dans la poésie, la prière et l'incantation.",
             "options": [
-              "Les modes d'emploi techniques",
-              "Les bulletins météo",
-              "La poésie, la prière, l'incantation",
-              "Les tableaux de chiffres"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La répétition donne un rythme solennel."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : la répétition en tête de vers crée un rythme qui insiste et marque la mémoire."
           }
         },
         {
@@ -950,15 +929,15 @@ export const FR_2DE_PL_L05B_FIGURES_AMPLIFICATION_ATTENUATION: CurriculumChapter
           "paragraphText": "• Anaphore : la reprise est en tête de vers ou de phrases successifs.\n• Répétition : le mot revient à d'autres endroits du texte.",
           "exercise": {
             "id": "seconde_a_francais_pl_l05b_figures_amplification_attenuation_p04_q7",
-            "type": "mcq",
-            "prompt": "« Partir, c'est mourir un peu. Partir, c'est quitter ce qu'on aime. » Quelle figure ?",
+            "type": "fill_words",
+            "prompt": "« Partir, c'est mourir un peu. Partir, c'est quitter ce qu'on aime. » La figure employée est une ___.",
             "options": [
-              "Une litote",
-              "Une anaphore",
-              "Une gradation descendante",
-              "Un euphémisme"
+              "anaphore",
+              "litote",
+              "gradation",
+              "hyperbole"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "« Partir » ouvre deux phrases successives."
           }
         }
@@ -966,13 +945,12 @@ export const FR_2DE_PL_L05B_FIGURES_AMPLIFICATION_ATTENUATION: CurriculumChapter
       "exercises": [
         {
           "id": "seconde_a_francais_pl_l05b_figures_amplification_attenuation_p04_q1",
-          "type": "mcq",
-          "prompt": "Où se place le mot répété dans une anaphore ?",
+          "type": "fill_words",
+          "prompt": "Dans une anaphore, le mot répété se place en ___ de vers ou de phrases successifs.",
           "options": [
-            "En tête de vers ou de phrases successifs",
-            "Toujours à la fin du poème",
-            "Au milieu d'un seul mot",
-            "Uniquement dans le titre"
+            "tête",
+            "fin",
+            "milieu"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Anaphore : reprise en début de vers ou de phrase."
@@ -1005,16 +983,14 @@ export const FR_2DE_PL_L05B_FIGURES_AMPLIFICATION_ATTENUATION: CurriculumChapter
         },
         {
           "id": "seconde_a_francais_pl_l05b_figures_amplification_attenuation_p04_q4",
-          "type": "mcq",
-          "prompt": "Dans quels textes l'anaphore est-elle particulièrement fréquente ?",
+          "type": "true_false",
+          "prompt": "L'anaphore est particulièrement fréquente dans la poésie, la prière et l'incantation.",
           "options": [
-            "Les modes d'emploi techniques",
-            "Les bulletins météo",
-            "La poésie, la prière, l'incantation",
-            "Les tableaux de chiffres"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La répétition donne un rythme solennel."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : la répétition en tête de vers crée un rythme qui insiste et marque la mémoire."
         },
         {
           "id": "seconde_a_francais_pl_l05b_figures_amplification_attenuation_p04_q5",
@@ -1044,15 +1020,15 @@ export const FR_2DE_PL_L05B_FIGURES_AMPLIFICATION_ATTENUATION: CurriculumChapter
         },
         {
           "id": "seconde_a_francais_pl_l05b_figures_amplification_attenuation_p04_q7",
-          "type": "mcq",
-          "prompt": "« Partir, c'est mourir un peu. Partir, c'est quitter ce qu'on aime. » Quelle figure ?",
+          "type": "fill_words",
+          "prompt": "« Partir, c'est mourir un peu. Partir, c'est quitter ce qu'on aime. » La figure employée est une ___.",
           "options": [
-            "Une litote",
-            "Une anaphore",
-            "Une gradation descendante",
-            "Un euphémisme"
+            "anaphore",
+            "litote",
+            "gradation",
+            "hyperbole"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "« Partir » ouvre deux phrases successives."
         }
       ]
@@ -1084,15 +1060,15 @@ export const FR_2DE_PL_L05B_FIGURES_AMPLIFICATION_ATTENUATION: CurriculumChapter
           "paragraphText": "La litote consiste à dire moins pour faire entendre plus.",
           "exercise": {
             "id": "seconde_a_francais_pl_l05b_figures_amplification_attenuation_p05_q1",
-            "type": "mcq",
-            "prompt": "Quel est le principe de la litote ?",
+            "type": "fill_words",
+            "prompt": "La litote consiste à dire ___ pour suggérer plus.",
             "options": [
-              "Dire plus pour suggérer moins",
-              "Dire moins pour suggérer plus",
-              "Dire le contraire pour se moquer",
-              "Répéter pour insister"
+              "moins",
+              "plus",
+              "rien",
+              "faux"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La litote atténue la forme pour renforcer le sens."
           }
         },
@@ -1105,16 +1081,14 @@ export const FR_2DE_PL_L05B_FIGURES_AMPLIFICATION_ATTENUATION: CurriculumChapter
           "paragraphText": "« Va, je ne te hais point » (Corneille, Le Cid).\nChimène ne peut pas dire ouvertement son amour : elle dit qu'elle ne déteste pas Rodrigue.",
           "exercise": {
             "id": "seconde_a_francais_pl_l05b_figures_amplification_attenuation_p05_q2",
-            "type": "mcq",
-            "prompt": "Que fait comprendre Chimène par « Va, je ne te hais point » ?",
+            "type": "true_false",
+            "prompt": "Par « Va, je ne te hais point », Chimène fait comprendre qu'elle déteste Rodrigue.",
             "options": [
-              "Qu'elle déteste Rodrigue",
-              "Qu'elle ne connaît pas Rodrigue",
-              "Qu'elle veut se venger de Rodrigue",
-              "Qu'elle aime encore Rodrigue"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La pudeur l'empêche de dire « je t'aime »."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : c'est une litote ; elle dit moins pour faire comprendre plus : elle aime encore Rodrigue."
           }
         },
         {
@@ -1168,15 +1142,15 @@ export const FR_2DE_PL_L05B_FIGURES_AMPLIFICATION_ATTENUATION: CurriculumChapter
           "paragraphText": "La litote traduit la pudeur, l'humilité, la politesse, ou la crainte d'afficher ses sentiments.",
           "exercise": {
             "id": "seconde_a_francais_pl_l05b_figures_amplification_attenuation_p05_q5",
-            "type": "mcq",
-            "prompt": "Quel sentiment la litote traduit-elle souvent ?",
+            "type": "fill_words",
+            "prompt": "La litote traduit souvent la ___.",
             "options": [
-              "La colère violente",
-              "L'exaltation",
-              "L'indifférence totale",
-              "La pudeur"
+              "pudeur",
+              "colère",
+              "haine",
+              "vantardise"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "On n'ose pas dire les choses trop directement."
           }
         },
@@ -1226,29 +1200,27 @@ export const FR_2DE_PL_L05B_FIGURES_AMPLIFICATION_ATTENUATION: CurriculumChapter
       "exercises": [
         {
           "id": "seconde_a_francais_pl_l05b_figures_amplification_attenuation_p05_q1",
-          "type": "mcq",
-          "prompt": "Quel est le principe de la litote ?",
+          "type": "fill_words",
+          "prompt": "La litote consiste à dire ___ pour suggérer plus.",
           "options": [
-            "Dire plus pour suggérer moins",
-            "Dire moins pour suggérer plus",
-            "Dire le contraire pour se moquer",
-            "Répéter pour insister"
+            "moins",
+            "plus",
+            "rien",
+            "faux"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La litote atténue la forme pour renforcer le sens."
         },
         {
           "id": "seconde_a_francais_pl_l05b_figures_amplification_attenuation_p05_q2",
-          "type": "mcq",
-          "prompt": "Que fait comprendre Chimène par « Va, je ne te hais point » ?",
+          "type": "true_false",
+          "prompt": "Par « Va, je ne te hais point », Chimène fait comprendre qu'elle déteste Rodrigue.",
           "options": [
-            "Qu'elle déteste Rodrigue",
-            "Qu'elle ne connaît pas Rodrigue",
-            "Qu'elle veut se venger de Rodrigue",
-            "Qu'elle aime encore Rodrigue"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La pudeur l'empêche de dire « je t'aime »."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c'est une litote ; elle dit moins pour faire comprendre plus : elle aime encore Rodrigue."
         },
         {
           "id": "seconde_a_francais_pl_l05b_figures_amplification_attenuation_p05_q3",
@@ -1278,15 +1250,15 @@ export const FR_2DE_PL_L05B_FIGURES_AMPLIFICATION_ATTENUATION: CurriculumChapter
         },
         {
           "id": "seconde_a_francais_pl_l05b_figures_amplification_attenuation_p05_q5",
-          "type": "mcq",
-          "prompt": "Quel sentiment la litote traduit-elle souvent ?",
+          "type": "fill_words",
+          "prompt": "La litote traduit souvent la ___.",
           "options": [
-            "La colère violente",
-            "L'exaltation",
-            "L'indifférence totale",
-            "La pudeur"
+            "pudeur",
+            "colère",
+            "haine",
+            "vantardise"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "On n'ose pas dire les choses trop directement."
         },
         {
@@ -1344,13 +1316,13 @@ export const FR_2DE_PL_L05B_FIGURES_AMPLIFICATION_ATTENUATION: CurriculumChapter
           "paragraphText": "L'euphémisme adoucit l'expression d'une réalité pénible, brutale ou choquante.",
           "exercise": {
             "id": "seconde_a_francais_pl_l05b_figures_amplification_attenuation_p06_q1",
-            "type": "mcq",
-            "prompt": "À quoi sert un euphémisme ?",
+            "type": "fill_words",
+            "prompt": "L'euphémisme sert à ___ une réalité pénible.",
             "options": [
-              "À adoucir une réalité pénible",
-              "À exagérer une qualité",
-              "À répéter un mot important",
-              "À changer l'ordre des mots"
+              "adoucir",
+              "exagérer",
+              "répéter",
+              "inverser"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Eu = bien ; phêmi = je dis : bien dire."
@@ -1386,15 +1358,15 @@ export const FR_2DE_PL_L05B_FIGURES_AMPLIFICATION_ATTENUATION: CurriculumChapter
           "paragraphText": "« Les non-voyants » est un euphémisme pour « les aveugles » : l'expression est plus respectueuse.",
           "exercise": {
             "id": "seconde_a_francais_pl_l05b_figures_amplification_attenuation_p06_q3",
-            "type": "mcq",
-            "prompt": "Quel mot l'euphémisme « les non-voyants » remplace-t-il ?",
+            "type": "fill_words",
+            "prompt": "L'euphémisme « les non-voyants » remplace le mot « ___ ».",
             "options": [
-              "Les malades",
-              "Les aveugles",
-              "Les enfants",
-              "Les étrangers"
+              "aveugles",
+              "malades",
+              "enfants",
+              "étrangers"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "L'expression adoucit la désignation du handicap."
           }
         },
@@ -1407,16 +1379,14 @@ export const FR_2DE_PL_L05B_FIGURES_AMPLIFICATION_ATTENUATION: CurriculumChapter
           "paragraphText": "« Les personnes du troisième âge » adoucit « les vieillards » ; « un demandeur d'emploi » adoucit « un chômeur ».",
           "exercise": {
             "id": "seconde_a_francais_pl_l05b_figures_amplification_attenuation_p06_q4",
-            "type": "mcq",
-            "prompt": "Laquelle de ces expressions est un euphémisme ?",
+            "type": "true_false",
+            "prompt": "« Un demandeur d'emploi » est un euphémisme pour « un chômeur ».",
             "options": [
-              "Un chômeur",
-              "Un vieillard",
-              "Un demandeur d'emploi",
-              "Un aveugle"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "« Demandeur d'emploi » est plus délicat que « chômeur »."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l'expression adoucit une réalité pénible, comme « il nous a quittés » pour « il est mort »."
           }
         },
         {
@@ -1486,13 +1456,13 @@ export const FR_2DE_PL_L05B_FIGURES_AMPLIFICATION_ATTENUATION: CurriculumChapter
       "exercises": [
         {
           "id": "seconde_a_francais_pl_l05b_figures_amplification_attenuation_p06_q1",
-          "type": "mcq",
-          "prompt": "À quoi sert un euphémisme ?",
+          "type": "fill_words",
+          "prompt": "L'euphémisme sert à ___ une réalité pénible.",
           "options": [
-            "À adoucir une réalité pénible",
-            "À exagérer une qualité",
-            "À répéter un mot important",
-            "À changer l'ordre des mots"
+            "adoucir",
+            "exagérer",
+            "répéter",
+            "inverser"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Eu = bien ; phêmi = je dis : bien dire."
@@ -1512,29 +1482,27 @@ export const FR_2DE_PL_L05B_FIGURES_AMPLIFICATION_ATTENUATION: CurriculumChapter
         },
         {
           "id": "seconde_a_francais_pl_l05b_figures_amplification_attenuation_p06_q3",
-          "type": "mcq",
-          "prompt": "Quel mot l'euphémisme « les non-voyants » remplace-t-il ?",
+          "type": "fill_words",
+          "prompt": "L'euphémisme « les non-voyants » remplace le mot « ___ ».",
           "options": [
-            "Les malades",
-            "Les aveugles",
-            "Les enfants",
-            "Les étrangers"
+            "aveugles",
+            "malades",
+            "enfants",
+            "étrangers"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "L'expression adoucit la désignation du handicap."
         },
         {
           "id": "seconde_a_francais_pl_l05b_figures_amplification_attenuation_p06_q4",
-          "type": "mcq",
-          "prompt": "Laquelle de ces expressions est un euphémisme ?",
+          "type": "true_false",
+          "prompt": "« Un demandeur d'emploi » est un euphémisme pour « un chômeur ».",
           "options": [
-            "Un chômeur",
-            "Un vieillard",
-            "Un demandeur d'emploi",
-            "Un aveugle"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "« Demandeur d'emploi » est plus délicat que « chômeur »."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l'expression adoucit une réalité pénible, comme « il nous a quittés » pour « il est mort »."
         },
         {
           "id": "seconde_a_francais_pl_l05b_figures_amplification_attenuation_p06_q5",

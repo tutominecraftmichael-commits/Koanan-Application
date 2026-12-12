@@ -42,16 +42,15 @@ export const SVT_TLE_D_L08_DEVENIR_CELLULES_SEXUELLES: CurriculumChapter = {
           "paragraphText": "• Ovocyte II : gamète femelle expulsé par l’ovaire lors de l’ovulation.\nIl est capté par le pavillon de la trompe, puis transporté vers l’ampoule de la trompe.",
           "exercise": {
             "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p01_q1",
-            "type": "mcq",
-            "prompt": "Par quoi l’ovocyte II expulsé par l’ovaire est-il capté ?",
+            "type": "fill_words",
+            "prompt": "L’ovocyte II expulsé par l’ovaire est capté par le ___ de la trompe.",
             "options": [
-              "Par le pavillon de la trompe",
-              "Par le col de l’utérus",
-              "Par le corps jaune",
-              "Par la glaire cervicale"
+              "pavillon",
+              "col",
+              "fond"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "D’après la leçon, l’ovocyte II expulsé par l’ovaire est capté par le pavillon de la trompe, puis transporté jusqu’à l’ampoule."
+            "explanation": "Le pavillon, en forme d’entonnoir, recueille l’ovocyte II à la sortie de l’ovaire."
           }
         },
         {
@@ -105,16 +104,14 @@ export const SVT_TLE_D_L08_DEVENIR_CELLULES_SEXUELLES: CurriculumChapter = {
           "paragraphText": "• Sélection : élimination de la grande majorité des spermatozoïdes pendant leur migration.\nElle se fait à deux niveaux : au niveau du col de l’utérus, où la glaire cervicale et l’acidité naturelle éliminent 99 pour cent des spermatozoïdes, et au niveau de la jonction utérus-trompe.",
           "exercise": {
             "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p01_q4",
-            "type": "mcq",
-            "prompt": "Quel pourcentage de spermatozoïdes la sélection élimine-t-elle au niveau du col de l’utérus ?",
+            "type": "true_false",
+            "prompt": "Au niveau du col de l’utérus, la sélection élimine environ 99 pour cent des spermatozoïdes.",
             "options": [
-              "50 pour cent",
-              "90 pour cent",
-              "75 pour cent",
-              "99 pour cent"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La leçon indique que la glaire cervicale et l’acidité naturelle entraînent l’élimination de 99 pour cent des spermatozoïdes au niveau du col."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : sur 100 à 400 millions de spermatozoïdes déposés, très peu atteignent la trompe."
           }
         },
         {
@@ -126,16 +123,15 @@ export const SVT_TLE_D_L08_DEVENIR_CELLULES_SEXUELLES: CurriculumChapter = {
           "paragraphText": "• Capacitation : élimination de l’enduit protéique déposé au niveau de l’épididyme sur les spermatozoïdes.\nElle permet aux spermatozoïdes d’acquérir leur pouvoir fécondant pendant leur trajet du col de l’utérus à l’ampoule.",
           "exercise": {
             "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p01_q5",
-            "type": "mcq",
-            "prompt": "La capacitation des spermatozoïdes consiste en :",
+            "type": "fill_words",
+            "prompt": "L’élimination de l’enduit protéique déposé sur les spermatozoïdes dans l’épididyme s’appelle la ___.",
             "options": [
-              "L’élimination de l’enduit protéique déposé au niveau de l’épididyme",
-              "La formation de la membrane de fécondation",
-              "La perte du flagelle",
-              "La fusion des deux pronucléus"
+              "capacitation",
+              "caryogamie",
+              "nidation"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Selon la leçon, la capacitation consiste en l’élimination de l’enduit protéique déposé au niveau de l’épididyme ; elle donne au spermatozoïde son pouvoir fécondant."
+            "explanation": "La capacitation rend les spermatozoïdes capables de féconder."
           }
         },
         {
@@ -216,16 +212,15 @@ export const SVT_TLE_D_L08_DEVENIR_CELLULES_SEXUELLES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p01_q1",
-          "type": "mcq",
-          "prompt": "Par quoi l’ovocyte II expulsé par l’ovaire est-il capté ?",
+          "type": "fill_words",
+          "prompt": "L’ovocyte II expulsé par l’ovaire est capté par le ___ de la trompe.",
           "options": [
-            "Par le pavillon de la trompe",
-            "Par le col de l’utérus",
-            "Par le corps jaune",
-            "Par la glaire cervicale"
+            "pavillon",
+            "col",
+            "fond"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "D’après la leçon, l’ovocyte II expulsé par l’ovaire est capté par le pavillon de la trompe, puis transporté jusqu’à l’ampoule."
+          "explanation": "Le pavillon, en forme d’entonnoir, recueille l’ovocyte II à la sortie de l’ovaire."
         },
         {
           "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p01_q2",
@@ -255,29 +250,26 @@ export const SVT_TLE_D_L08_DEVENIR_CELLULES_SEXUELLES: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p01_q4",
-          "type": "mcq",
-          "prompt": "Quel pourcentage de spermatozoïdes la sélection élimine-t-elle au niveau du col de l’utérus ?",
+          "type": "true_false",
+          "prompt": "Au niveau du col de l’utérus, la sélection élimine environ 99 pour cent des spermatozoïdes.",
           "options": [
-            "50 pour cent",
-            "90 pour cent",
-            "75 pour cent",
-            "99 pour cent"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La leçon indique que la glaire cervicale et l’acidité naturelle entraînent l’élimination de 99 pour cent des spermatozoïdes au niveau du col."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : sur 100 à 400 millions de spermatozoïdes déposés, très peu atteignent la trompe."
         },
         {
           "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p01_q5",
-          "type": "mcq",
-          "prompt": "La capacitation des spermatozoïdes consiste en :",
+          "type": "fill_words",
+          "prompt": "L’élimination de l’enduit protéique déposé sur les spermatozoïdes dans l’épididyme s’appelle la ___.",
           "options": [
-            "L’élimination de l’enduit protéique déposé au niveau de l’épididyme",
-            "La formation de la membrane de fécondation",
-            "La perte du flagelle",
-            "La fusion des deux pronucléus"
+            "capacitation",
+            "caryogamie",
+            "nidation"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Selon la leçon, la capacitation consiste en l’élimination de l’enduit protéique déposé au niveau de l’épididyme ; elle donne au spermatozoïde son pouvoir fécondant."
+          "explanation": "La capacitation rend les spermatozoïdes capables de féconder."
         },
         {
           "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p01_q6",
@@ -360,16 +352,14 @@ export const SVT_TLE_D_L08_DEVENIR_CELLULES_SEXUELLES: CurriculumChapter = {
           "paragraphText": "La rencontre des gamètes mâles et femelles a lieu au niveau du tiers supérieur de la trompe.\nLes spermatozoïdes y entourent l’ovocyte II.",
           "exercise": {
             "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p02_q1",
-            "type": "mcq",
-            "prompt": "Où a lieu la rencontre des gamètes chez les mammifères ?",
+            "type": "true_false",
+            "prompt": "Chez les mammifères, la rencontre des gamètes a lieu dans l’utérus.",
             "options": [
-              "Dans l’utérus",
-              "Au niveau du tiers supérieur de la trompe",
-              "Dans l’ovaire",
-              "Dans le vagin"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "D’après la leçon, la rencontre des gamètes a lieu au niveau du tiers supérieur de la trompe."
+            "explanation": "Faux : elle a lieu dans le tiers supérieur de la trompe."
           }
         },
         {
@@ -381,16 +371,15 @@ export const SVT_TLE_D_L08_DEVENIR_CELLULES_SEXUELLES: CurriculumChapter = {
           "paragraphText": "• Réaction acrosomique : libération des enzymes contenues dans l’acrosome du spermatozoïde.\nElle est déclenchée par l’accolement du spermatozoïde capacité à la zone pellucide.",
           "exercise": {
             "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p02_q2",
-            "type": "mcq",
-            "prompt": "La réaction acrosomique correspond à :",
+            "type": "fill_words",
+            "prompt": "La libération des enzymes contenues dans l’acrosome s’appelle la réaction ___.",
             "options": [
-              "La fusion des deux pronucléus",
-              "La formation du blastocyste",
-              "La libération des enzymes contenues dans l’acrosome",
-              "L’émission du deuxième globule polaire"
+              "acrosomique",
+              "corticale",
+              "inflammatoire"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La leçon définit la réaction acrosomique comme la libération des enzymes contenues dans l’acrosome, déclenchée par l’accolement à la zone pellucide."
+            "correctAnswerIndex": 0,
+            "explanation": "Ces enzymes permettent au spermatozoïde de traverser les enveloppes de l’ovocyte."
           }
         },
         {
@@ -423,16 +412,15 @@ export const SVT_TLE_D_L08_DEVENIR_CELLULES_SEXUELLES: CurriculumChapter = {
           "paragraphText": "• Membrane de fécondation : membrane formée à partir du contenu des granules corticaux libéré dans l’espace péri-ovocytaire.\nElle est imperméable aux autres spermatozoïdes et empêche ainsi la polyspermie.",
           "exercise": {
             "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p02_q4",
-            "type": "mcq",
-            "prompt": "La membrane de fécondation a pour rôle :",
+            "type": "fill_words",
+            "prompt": "Imperméable aux autres spermatozoïdes, la membrane de fécondation empêche la ___.",
             "options": [
-              "D’empêcher la polyspermie en étant imperméable aux autres spermatozoïdes",
-              "De nourrir l’embryon",
-              "De capter l’ovocyte II dans la trompe",
-              "De former le placenta"
+              "polyspermie",
+              "ovulation",
+              "nidation"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Selon la leçon, la membrane de fécondation est imperméable aux autres spermatozoïdes, ce qui empêche la polyspermie."
+            "explanation": "Un seul spermatozoïde féconde l’ovocyte : la polyspermie est bloquée."
           }
         },
         {
@@ -534,29 +522,26 @@ export const SVT_TLE_D_L08_DEVENIR_CELLULES_SEXUELLES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p02_q1",
-          "type": "mcq",
-          "prompt": "Où a lieu la rencontre des gamètes chez les mammifères ?",
+          "type": "true_false",
+          "prompt": "Chez les mammifères, la rencontre des gamètes a lieu dans l’utérus.",
           "options": [
-            "Dans l’utérus",
-            "Au niveau du tiers supérieur de la trompe",
-            "Dans l’ovaire",
-            "Dans le vagin"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "D’après la leçon, la rencontre des gamètes a lieu au niveau du tiers supérieur de la trompe."
+          "explanation": "Faux : elle a lieu dans le tiers supérieur de la trompe."
         },
         {
           "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p02_q2",
-          "type": "mcq",
-          "prompt": "La réaction acrosomique correspond à :",
+          "type": "fill_words",
+          "prompt": "La libération des enzymes contenues dans l’acrosome s’appelle la réaction ___.",
           "options": [
-            "La fusion des deux pronucléus",
-            "La formation du blastocyste",
-            "La libération des enzymes contenues dans l’acrosome",
-            "L’émission du deuxième globule polaire"
+            "acrosomique",
+            "corticale",
+            "inflammatoire"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La leçon définit la réaction acrosomique comme la libération des enzymes contenues dans l’acrosome, déclenchée par l’accolement à la zone pellucide."
+          "correctAnswerIndex": 0,
+          "explanation": "Ces enzymes permettent au spermatozoïde de traverser les enveloppes de l’ovocyte."
         },
         {
           "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p02_q3",
@@ -573,16 +558,15 @@ export const SVT_TLE_D_L08_DEVENIR_CELLULES_SEXUELLES: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p02_q4",
-          "type": "mcq",
-          "prompt": "La membrane de fécondation a pour rôle :",
+          "type": "fill_words",
+          "prompt": "Imperméable aux autres spermatozoïdes, la membrane de fécondation empêche la ___.",
           "options": [
-            "D’empêcher la polyspermie en étant imperméable aux autres spermatozoïdes",
-            "De nourrir l’embryon",
-            "De capter l’ovocyte II dans la trompe",
-            "De former le placenta"
+            "polyspermie",
+            "ovulation",
+            "nidation"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Selon la leçon, la membrane de fécondation est imperméable aux autres spermatozoïdes, ce qui empêche la polyspermie."
+          "explanation": "Un seul spermatozoïde féconde l’ovocyte : la polyspermie est bloquée."
         },
         {
           "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p02_q5",
@@ -699,16 +683,15 @@ export const SVT_TLE_D_L08_DEVENIR_CELLULES_SEXUELLES: CurriculumChapter = {
           "paragraphText": "Après son entrée, le spermatozoïde abandonne son flagelle et sa pièce intermédiaire.\nSon noyau gonfle considérablement et devient le pronucléus mâle.",
           "exercise": {
             "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p03_q2",
-            "type": "mcq",
-            "prompt": "Dans l’ovule, le spermatozoïde abandonne :",
+            "type": "fill_words",
+            "prompt": "Dans l’ovule, le spermatozoïde abandonne son ___ et sa pièce intermédiaire.",
             "options": [
-              "Son acrosome et son noyau",
-              "Son flagelle et sa pièce intermédiaire",
-              "Sa membrane plasmique",
-              "Son pronucléus"
+              "flagelle",
+              "noyau",
+              "pronucléus"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le texte indique que le spermatozoïde abandonne son flagelle et sa pièce intermédiaire, tandis que son noyau devient le pronucléus mâle."
+            "correctAnswerIndex": 0,
+            "explanation": "Seul son noyau compte : il devient le pronucléus mâle."
           }
         },
         {
@@ -720,16 +703,15 @@ export const SVT_TLE_D_L08_DEVENIR_CELLULES_SEXUELLES: CurriculumChapter = {
           "paragraphText": "• Caryogamie (ou amphimixie) : union des chromatines mâles et femelles après rapprochement des deux pronucléus et rupture de leurs enveloppes.\nC’est l’étape ultime de la fécondation, qui aboutit à la formation d’une cellule-œuf ou zygote.",
           "exercise": {
             "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p03_q3",
-            "type": "mcq",
-            "prompt": "La caryogamie est :",
+            "type": "fill_words",
+            "prompt": "L’union des chromatines mâle et femelle, qui forme la cellule-œuf, s’appelle la ___.",
             "options": [
-              "La migration des gamètes dans la trompe",
-              "La formation de la membrane de fécondation",
-              "L’union des chromatines mâles et femelles, formant la cellule-œuf",
-              "La division de l’œuf en morula"
+              "caryogamie",
+              "capacitation",
+              "segmentation"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La leçon définit la caryogamie, ou amphimixie, comme l’union des chromatines des deux pronucléus, étape ultime de la fécondation formant le zygote."
+            "correctAnswerIndex": 0,
+            "explanation": "La caryogamie est la dernière étape de la fécondation."
           }
         },
         {
@@ -741,16 +723,14 @@ export const SVT_TLE_D_L08_DEVENIR_CELLULES_SEXUELLES: CurriculumChapter = {
           "paragraphText": "• Fécondation : fusion d’un gamète mâle (spermatozoïde) avec un gamète femelle (ovocyte) en une cellule unique, l’œuf.\nC’est précisément la fusion d’un noyau haploïde d’origine mâle avec un noyau haploïde d’origine femelle, donnant un noyau diploïde.",
           "exercise": {
             "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p03_q4",
-            "type": "mcq",
-            "prompt": "Le noyau du zygote formé par la fécondation est :",
+            "type": "true_false",
+            "prompt": "Le noyau de la cellule-œuf est diploïde, formé par la fusion de deux noyaux haploïdes.",
             "options": [
-              "Haploïde, comme celui des gamètes",
-              "Triploïde",
-              "Tétraploïde",
-              "Diploïde, par fusion de deux noyaux haploïdes"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La fécondation unit un noyau haploïde mâle et un noyau haploïde femelle pour donner un noyau diploïde, celui du zygote."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : n chromosomes du père + n chromosomes de la mère = 2n."
           }
         },
         {
@@ -844,42 +824,38 @@ export const SVT_TLE_D_L08_DEVENIR_CELLULES_SEXUELLES: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p03_q2",
-          "type": "mcq",
-          "prompt": "Dans l’ovule, le spermatozoïde abandonne :",
+          "type": "fill_words",
+          "prompt": "Dans l’ovule, le spermatozoïde abandonne son ___ et sa pièce intermédiaire.",
           "options": [
-            "Son acrosome et son noyau",
-            "Son flagelle et sa pièce intermédiaire",
-            "Sa membrane plasmique",
-            "Son pronucléus"
+            "flagelle",
+            "noyau",
+            "pronucléus"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le texte indique que le spermatozoïde abandonne son flagelle et sa pièce intermédiaire, tandis que son noyau devient le pronucléus mâle."
+          "correctAnswerIndex": 0,
+          "explanation": "Seul son noyau compte : il devient le pronucléus mâle."
         },
         {
           "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p03_q3",
-          "type": "mcq",
-          "prompt": "La caryogamie est :",
+          "type": "fill_words",
+          "prompt": "L’union des chromatines mâle et femelle, qui forme la cellule-œuf, s’appelle la ___.",
           "options": [
-            "La migration des gamètes dans la trompe",
-            "La formation de la membrane de fécondation",
-            "L’union des chromatines mâles et femelles, formant la cellule-œuf",
-            "La division de l’œuf en morula"
+            "caryogamie",
+            "capacitation",
+            "segmentation"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La leçon définit la caryogamie, ou amphimixie, comme l’union des chromatines des deux pronucléus, étape ultime de la fécondation formant le zygote."
+          "correctAnswerIndex": 0,
+          "explanation": "La caryogamie est la dernière étape de la fécondation."
         },
         {
           "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p03_q4",
-          "type": "mcq",
-          "prompt": "Le noyau du zygote formé par la fécondation est :",
+          "type": "true_false",
+          "prompt": "Le noyau de la cellule-œuf est diploïde, formé par la fusion de deux noyaux haploïdes.",
           "options": [
-            "Haploïde, comme celui des gamètes",
-            "Triploïde",
-            "Tétraploïde",
-            "Diploïde, par fusion de deux noyaux haploïdes"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La fécondation unit un noyau haploïde mâle et un noyau haploïde femelle pour donner un noyau diploïde, celui du zygote."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : n chromosomes du père + n chromosomes de la mère = 2n."
         },
         {
           "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p03_q5",
@@ -962,16 +938,15 @@ export const SVT_TLE_D_L08_DEVENIR_CELLULES_SEXUELLES: CurriculumChapter = {
           "paragraphText": "• Segmentation : ensemble des divisions subies par l’œuf au cours de son déplacement.\nElle commence dès la fécondation, réalisée dans la trompe.",
           "exercise": {
             "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p04_q1",
-            "type": "mcq",
-            "prompt": "On appelle segmentation :",
+            "type": "fill_words",
+            "prompt": "L’ensemble des divisions subies par l’œuf pendant son déplacement s’appelle la ___.",
             "options": [
-              "L’ensemble des divisions subies par l’œuf au cours de son déplacement",
-              "La fusion des deux pronucléus",
-              "La migration des spermatozoïdes",
-              "La perte de la zone pellucide"
+              "segmentation",
+              "nidation",
+              "fécondation"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "La leçon définit la segmentation comme l’ensemble des divisions subies par l’œuf au cours de son déplacement."
+            "explanation": "La segmentation transforme l’œuf en morula, puis en blastocyste."
           }
         },
         {
@@ -983,16 +958,15 @@ export const SVT_TLE_D_L08_DEVENIR_CELLULES_SEXUELLES: CurriculumChapter = {
           "paragraphText": "• Morula : embryon formé de plusieurs cellules, enveloppées par la zone pellucide.\nElle résulte des premières divisions de l’œuf.",
           "exercise": {
             "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p04_q2",
-            "type": "mcq",
-            "prompt": "La morula est :",
+            "type": "fill_words",
+            "prompt": "Un embryon de plusieurs cellules, encore enveloppé par la zone pellucide, est une ___.",
             "options": [
-              "Une cellule unique diploïde",
-              "Un embryon de plusieurs cellules enveloppées par la zone pellucide",
-              "Un embryon creusé d’une cavité",
-              "L’embryon implanté dans la muqueuse"
+              "morula",
+              "cellule-œuf",
+              "trompe"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "D’après le texte, la division de l’œuf donne un embryon de plusieurs cellules enveloppées par la zone pellucide : la morula."
+            "correctAnswerIndex": 0,
+            "explanation": "La morula ressemble à une petite mûre ; elle se creuse ensuite pour donner le blastocyste."
           }
         },
         {
@@ -1067,16 +1041,14 @@ export const SVT_TLE_D_L08_DEVENIR_CELLULES_SEXUELLES: CurriculumChapter = {
           "paragraphText": "Piège : croire que l’embryon garde sa zone pellucide jusqu’à la nidation.\nLe blastocyste est débarrassé de la zone pellucide, et c’est après la destruction de celle-ci que l’embryon s’accole à la muqueuse utérine.",
           "exercise": {
             "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p04_q6",
-            "type": "mcq",
-            "prompt": "Au stade blastocyste, l’embryon est :",
+            "type": "true_false",
+            "prompt": "Au stade blastocyste, l’embryon est toujours enveloppé par la zone pellucide.",
             "options": [
-              "Toujours enveloppé par la zone pellucide",
-              "Débarrassé de la zone pellucide",
-              "Déjà relié au placenta",
-              "Devenu un ovule"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Le texte décrit le blastocyste comme débarrassé de la zone pellucide."
+            "explanation": "Faux : le blastocyste s’est débarrassé de la zone pellucide, ce qui lui permet de s’implanter."
           }
         },
         {
@@ -1136,29 +1108,27 @@ export const SVT_TLE_D_L08_DEVENIR_CELLULES_SEXUELLES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p04_q1",
-          "type": "mcq",
-          "prompt": "On appelle segmentation :",
+          "type": "fill_words",
+          "prompt": "L’ensemble des divisions subies par l’œuf pendant son déplacement s’appelle la ___.",
           "options": [
-            "L’ensemble des divisions subies par l’œuf au cours de son déplacement",
-            "La fusion des deux pronucléus",
-            "La migration des spermatozoïdes",
-            "La perte de la zone pellucide"
+            "segmentation",
+            "nidation",
+            "fécondation"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "La leçon définit la segmentation comme l’ensemble des divisions subies par l’œuf au cours de son déplacement."
+          "explanation": "La segmentation transforme l’œuf en morula, puis en blastocyste."
         },
         {
           "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p04_q2",
-          "type": "mcq",
-          "prompt": "La morula est :",
+          "type": "fill_words",
+          "prompt": "Un embryon de plusieurs cellules, encore enveloppé par la zone pellucide, est une ___.",
           "options": [
-            "Une cellule unique diploïde",
-            "Un embryon de plusieurs cellules enveloppées par la zone pellucide",
-            "Un embryon creusé d’une cavité",
-            "L’embryon implanté dans la muqueuse"
+            "morula",
+            "cellule-œuf",
+            "trompe"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "D’après le texte, la division de l’œuf donne un embryon de plusieurs cellules enveloppées par la zone pellucide : la morula."
+          "correctAnswerIndex": 0,
+          "explanation": "La morula ressemble à une petite mûre ; elle se creuse ensuite pour donner le blastocyste."
         },
         {
           "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p04_q3",
@@ -1201,16 +1171,14 @@ export const SVT_TLE_D_L08_DEVENIR_CELLULES_SEXUELLES: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p04_q6",
-          "type": "mcq",
-          "prompt": "Au stade blastocyste, l’embryon est :",
+          "type": "true_false",
+          "prompt": "Au stade blastocyste, l’embryon est toujours enveloppé par la zone pellucide.",
           "options": [
-            "Toujours enveloppé par la zone pellucide",
-            "Débarrassé de la zone pellucide",
-            "Déjà relié au placenta",
-            "Devenu un ovule"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Le texte décrit le blastocyste comme débarrassé de la zone pellucide."
+          "explanation": "Faux : le blastocyste s’est débarrassé de la zone pellucide, ce qui lui permet de s’implanter."
         },
         {
           "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p04_q7",
@@ -1301,16 +1269,15 @@ export const SVT_TLE_D_L08_DEVENIR_CELLULES_SEXUELLES: CurriculumChapter = {
           "paragraphText": "L’accolement de l’embryon à la muqueuse utérine se passe le 6e ou 7e jour après la fécondation.\nAprès l’accolement, l’embryon s’implante dans la muqueuse utérine.",
           "exercise": {
             "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p05_q2",
-            "type": "mcq",
-            "prompt": "L’accolement de l’embryon a lieu :",
+            "type": "fill_words",
+            "prompt": "L’embryon s’accole à la muqueuse utérine le 6e ou le ___ jour après la fécondation.",
             "options": [
-              "Le jour même de la fécondation",
-              "Le 6e ou 7e jour après la fécondation",
-              "Le 11e jour après la fécondation",
-              "Après 72 heures dans l’ampoule"
+              "7e",
+              "11e",
+              "2e"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le texte situe l’accolement le 6e ou 7e jour après la fécondation."
+            "correctAnswerIndex": 0,
+            "explanation": "Accolement : 6e–7e jour ; fin de la nidation : 11e jour."
           }
         },
         {
@@ -1343,16 +1310,15 @@ export const SVT_TLE_D_L08_DEVENIR_CELLULES_SEXUELLES: CurriculumChapter = {
           "paragraphText": "• Nidation : pénétration de l’embryon dans la muqueuse utérine, qui se referme au-dessus de lui.\nDiverses cellules du trophoblaste attaquent la muqueuse par l’intermédiaire d’une enzyme et permettent cette pénétration.",
           "exercise": {
             "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p05_q4",
-            "type": "mcq",
-            "prompt": "La nidation correspond à :",
+            "type": "fill_words",
+            "prompt": "La pénétration de l’embryon dans la muqueuse utérine, qui se referme au-dessus de lui, s’appelle la ___.",
             "options": [
-              "La formation du blastocyste",
-              "La fusion des pronucléus",
-              "L’émission du deuxième globule polaire",
-              "La pénétration de l’embryon dans la muqueuse utérine, qui se referme au-dessus de lui"
+              "nidation",
+              "ovulation",
+              "capacitation"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La leçon définit la nidation comme la pénétration de l’embryon dans la muqueuse, celle-ci se refermant au-dessus de l’embryon qui y fait son nid."
+            "correctAnswerIndex": 0,
+            "explanation": "L’embryon fait son « nid » dans la muqueuse utérine."
           }
         },
         {
@@ -1385,16 +1351,14 @@ export const SVT_TLE_D_L08_DEVENIR_CELLULES_SEXUELLES: CurriculumChapter = {
           "paragraphText": "Les cellules externes de l’embryon, le trophoblaste, forment avec les cellules voisines de l’utérus le placenta.\nLe placenta sécrète une hormone, l’HCG (Hormone Gonadotrophine Chorionique), dont le passage dans le sang maternel empêche la régression du corps jaune et prolonge son action.",
           "exercise": {
             "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p05_q6",
-            "type": "mcq",
-            "prompt": "L’hormone HCG sécrétée par le placenta a pour effet :",
+            "type": "true_false",
+            "prompt": "L’hormone HCG sécrétée par le placenta empêche la régression du corps jaune.",
             "options": [
-              "De déclencher la réaction acrosomique",
-              "D’empêcher la régression du corps jaune et de prolonger son action",
-              "De provoquer l’ovulation",
-              "De détruire la zone pellucide"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Selon la leçon, le passage de l’HCG dans le sang maternel empêche la régression du corps jaune et prolonge son action."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le corps jaune continue de sécréter la progestérone, qui maintient la grossesse."
           }
         },
         {
@@ -1467,16 +1431,15 @@ export const SVT_TLE_D_L08_DEVENIR_CELLULES_SEXUELLES: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p05_q2",
-          "type": "mcq",
-          "prompt": "L’accolement de l’embryon a lieu :",
+          "type": "fill_words",
+          "prompt": "L’embryon s’accole à la muqueuse utérine le 6e ou le ___ jour après la fécondation.",
           "options": [
-            "Le jour même de la fécondation",
-            "Le 6e ou 7e jour après la fécondation",
-            "Le 11e jour après la fécondation",
-            "Après 72 heures dans l’ampoule"
+            "7e",
+            "11e",
+            "2e"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le texte situe l’accolement le 6e ou 7e jour après la fécondation."
+          "correctAnswerIndex": 0,
+          "explanation": "Accolement : 6e–7e jour ; fin de la nidation : 11e jour."
         },
         {
           "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p05_q3",
@@ -1493,16 +1456,15 @@ export const SVT_TLE_D_L08_DEVENIR_CELLULES_SEXUELLES: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p05_q4",
-          "type": "mcq",
-          "prompt": "La nidation correspond à :",
+          "type": "fill_words",
+          "prompt": "La pénétration de l’embryon dans la muqueuse utérine, qui se referme au-dessus de lui, s’appelle la ___.",
           "options": [
-            "La formation du blastocyste",
-            "La fusion des pronucléus",
-            "L’émission du deuxième globule polaire",
-            "La pénétration de l’embryon dans la muqueuse utérine, qui se referme au-dessus de lui"
+            "nidation",
+            "ovulation",
+            "capacitation"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La leçon définit la nidation comme la pénétration de l’embryon dans la muqueuse, celle-ci se refermant au-dessus de l’embryon qui y fait son nid."
+          "correctAnswerIndex": 0,
+          "explanation": "L’embryon fait son « nid » dans la muqueuse utérine."
         },
         {
           "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p05_q5",
@@ -1519,16 +1481,14 @@ export const SVT_TLE_D_L08_DEVENIR_CELLULES_SEXUELLES: CurriculumChapter = {
         },
         {
           "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p05_q6",
-          "type": "mcq",
-          "prompt": "L’hormone HCG sécrétée par le placenta a pour effet :",
+          "type": "true_false",
+          "prompt": "L’hormone HCG sécrétée par le placenta empêche la régression du corps jaune.",
           "options": [
-            "De déclencher la réaction acrosomique",
-            "D’empêcher la régression du corps jaune et de prolonger son action",
-            "De provoquer l’ovulation",
-            "De détruire la zone pellucide"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Selon la leçon, le passage de l’HCG dans le sang maternel empêche la régression du corps jaune et prolonge son action."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le corps jaune continue de sécréter la progestérone, qui maintient la grossesse."
         },
         {
           "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p05_q7",

@@ -67,15 +67,15 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
           "paragraphText": "• Déconcentration : technique d'organisation du territoire qui permet le transfert d'une partie du pouvoir central à des agents de l'État ou autorités nommées, répartis sur l'ensemble du territoire.\nCes agents exercent un pouvoir délégué.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p01_q2",
-            "type": "mcq",
-            "prompt": "Dans la déconcentration, le pouvoir est transféré à :",
+            "type": "fill_words",
+            "prompt": "Dans la déconcentration, le pouvoir est transféré à des agents de l'État ___.",
             "options": [
-              "Des élus locaux",
-              "Des agents de l'État ou autorités nommées",
-              "Des chefs d'entreprise",
-              "Des associations de quartier"
+              "nommés",
+              "élus",
+              "étrangers",
+              "retraités"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La déconcentration délègue le pouvoir à des agents nommés, non à des élus."
           }
         },
@@ -88,15 +88,15 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
           "paragraphText": "L'administration ivoirienne est structurée selon deux principes : la déconcentration et la décentralisation.\nL'ordonnance de 2011 rappelle qu'elle est organisée pour assurer l'encadrement des populations, pourvoir à leurs besoins, favoriser le développement et réaliser l'unité et la cohésion nationale.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p01_q3",
-            "type": "mcq",
-            "prompt": "Les deux principes qui structurent l'administration ivoirienne sont :",
+            "type": "fill_words",
+            "prompt": "L'administration ivoirienne repose sur deux principes : la déconcentration et la ___.",
             "options": [
-              "La centralisation et la régionalisation",
-              "La déconcentration et la décentralisation",
-              "La fédération et la confédération",
-              "La privatisation et la nationalisation"
+              "décentralisation",
+              "centralisation",
+              "privatisation",
+              "colonisation"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Le texte pose ces deux principes dès l'introduction et dans l'ordonnance de 2011."
           }
         },
@@ -130,16 +130,14 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
           "paragraphText": "Piège : croire que les autorités déconcentrées sont élues par la population.\nPréfets et sous-préfets sont des agents nommés qui représentent le pouvoir central ; les autorités élues relèvent de la décentralisation.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p01_q5",
-            "type": "mcq",
-            "prompt": "Quelle affirmation est exacte ?",
+            "type": "true_false",
+            "prompt": "Le préfet est élu par les habitants du département.",
             "options": [
-              "Le préfet est élu par les habitants du département",
-              "Le sous-préfet est choisi par un vote des villages",
-              "Les autorités déconcentrées sont des agents nommés de l'État",
-              "Le chef de village est un élu de la commune"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "La leçon oppose autorités nommées (déconcentration) et autorités élues (décentralisation)."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : les autorités déconcentrées (préfets, sous-préfets) sont des agents nommés par l'État."
           }
         },
         {
@@ -212,28 +210,28 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
         },
         {
           "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p01_q2",
-          "type": "mcq",
-          "prompt": "Dans la déconcentration, le pouvoir est transféré à :",
+          "type": "fill_words",
+          "prompt": "Dans la déconcentration, le pouvoir est transféré à des agents de l'État ___.",
           "options": [
-            "Des élus locaux",
-            "Des agents de l'État ou autorités nommées",
-            "Des chefs d'entreprise",
-            "Des associations de quartier"
+            "nommés",
+            "élus",
+            "étrangers",
+            "retraités"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La déconcentration délègue le pouvoir à des agents nommés, non à des élus."
         },
         {
           "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p01_q3",
-          "type": "mcq",
-          "prompt": "Les deux principes qui structurent l'administration ivoirienne sont :",
+          "type": "fill_words",
+          "prompt": "L'administration ivoirienne repose sur deux principes : la déconcentration et la ___.",
           "options": [
-            "La centralisation et la régionalisation",
-            "La déconcentration et la décentralisation",
-            "La fédération et la confédération",
-            "La privatisation et la nationalisation"
+            "décentralisation",
+            "centralisation",
+            "privatisation",
+            "colonisation"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Le texte pose ces deux principes dès l'introduction et dans l'ordonnance de 2011."
         },
         {
@@ -251,16 +249,14 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
         },
         {
           "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p01_q5",
-          "type": "mcq",
-          "prompt": "Quelle affirmation est exacte ?",
+          "type": "true_false",
+          "prompt": "Le préfet est élu par les habitants du département.",
           "options": [
-            "Le préfet est élu par les habitants du département",
-            "Le sous-préfet est choisi par un vote des villages",
-            "Les autorités déconcentrées sont des agents nommés de l'État",
-            "Le chef de village est un élu de la commune"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "La leçon oppose autorités nommées (déconcentration) et autorités élues (décentralisation)."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : les autorités déconcentrées (préfets, sous-préfets) sont des agents nommés par l'État."
         },
         {
           "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p01_q6",
@@ -330,16 +326,14 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
           "paragraphText": "• Premier objectif : rapprocher l'Administration des populations.\nIl s'accompagne de l'allègement des tâches du pouvoir central.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p02_q1",
-            "type": "mcq",
-            "prompt": "Rapprocher l'Administration des populations est :",
+            "type": "true_false",
+            "prompt": "Rapprocher l'Administration des populations est un objectif de la déconcentration.",
             "options": [
-              "Un objectif de la déconcentration",
-              "Une insuffisance de la décentralisation",
-              "Un critère de création des communes",
-              "Un rôle du conseil municipal"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "C'est le premier objectif énuméré dans la leçon."
+            "explanation": "Vrai : préfectures et sous-préfectures évitent aux habitants de tout faire à la capitale."
           }
         },
         {
@@ -372,15 +366,15 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
           "paragraphText": "Méthode : identifier les problèmes des régions avec la participation des populations afin de leur trouver ensemble les solutions.\nLa population n'est donc pas seulement administrée : elle participe à la recherche des solutions.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p02_q3",
-            "type": "mcq",
-            "prompt": "Selon la leçon, les problèmes des régions doivent être identifiés :",
+            "type": "fill_words",
+            "prompt": "Les problèmes des régions doivent être identifiés avec la participation des ___.",
             "options": [
-              "Par le seul pouvoir central",
-              "Uniquement par des experts étrangers",
-              "Sans consulter personne",
-              "Avec la participation des populations"
+              "populations",
+              "étrangers",
+              "militaires",
+              "touristes"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon insiste sur l'identification des problèmes avec la participation des populations."
           }
         },
@@ -435,15 +429,15 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
           "paragraphText": "Exemple d'application : réaliser des infrastructures et doter une région en équipements permet d'impulser un développement équilibré de l'ensemble du territoire.\nC'est la traduction concrète de l'objectif de développement équilibré.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p02_q6",
-            "type": "mcq",
-            "prompt": "Réaliser des infrastructures dans les régions sert, selon la leçon, à :",
+            "type": "fill_words",
+            "prompt": "Réaliser des infrastructures dans les régions sert à impulser un développement ___ de l'ensemble du territoire.",
             "options": [
-              "Alléger les tâches des communes",
-              "Impulser un développement équilibré de l'ensemble du territoire",
-              "Remplacer les élus locaux",
-              "Renforcer le pouvoir de la capitale"
+              "équilibré",
+              "inégal",
+              "limité",
+              "lent"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "C'est l'objectif formulé dans la leçon : infrastructures et équipements pour un développement équilibré."
           }
         },
@@ -483,16 +477,14 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
       "exercises": [
         {
           "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p02_q1",
-          "type": "mcq",
-          "prompt": "Rapprocher l'Administration des populations est :",
+          "type": "true_false",
+          "prompt": "Rapprocher l'Administration des populations est un objectif de la déconcentration.",
           "options": [
-            "Un objectif de la déconcentration",
-            "Une insuffisance de la décentralisation",
-            "Un critère de création des communes",
-            "Un rôle du conseil municipal"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "C'est le premier objectif énuméré dans la leçon."
+          "explanation": "Vrai : préfectures et sous-préfectures évitent aux habitants de tout faire à la capitale."
         },
         {
           "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p02_q2",
@@ -509,15 +501,15 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
         },
         {
           "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p02_q3",
-          "type": "mcq",
-          "prompt": "Selon la leçon, les problèmes des régions doivent être identifiés :",
+          "type": "fill_words",
+          "prompt": "Les problèmes des régions doivent être identifiés avec la participation des ___.",
           "options": [
-            "Par le seul pouvoir central",
-            "Uniquement par des experts étrangers",
-            "Sans consulter personne",
-            "Avec la participation des populations"
+            "populations",
+            "étrangers",
+            "militaires",
+            "touristes"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon insiste sur l'identification des problèmes avec la participation des populations."
         },
         {
@@ -548,15 +540,15 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
         },
         {
           "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p02_q6",
-          "type": "mcq",
-          "prompt": "Réaliser des infrastructures dans les régions sert, selon la leçon, à :",
+          "type": "fill_words",
+          "prompt": "Réaliser des infrastructures dans les régions sert à impulser un développement ___ de l'ensemble du territoire.",
           "options": [
-            "Alléger les tâches des communes",
-            "Impulser un développement équilibré de l'ensemble du territoire",
-            "Remplacer les élus locaux",
-            "Renforcer le pouvoir de la capitale"
+            "équilibré",
+            "inégal",
+            "limité",
+            "lent"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "C'est l'objectif formulé dans la leçon : infrastructures et équipements pour un développement équilibré."
         },
         {
@@ -614,15 +606,15 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
           "paragraphText": "• District : premier échelon de la déconcentration administrative ; il regroupe des régions dont l'une est son chef-lieu.\nSelon le décret de 2011, la Côte d'Ivoire compte 12 districts, mais seuls les 2 districts autonomes, Abidjan et Yamoussoukro, fonctionnent.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p03_q1",
-            "type": "mcq",
-            "prompt": "Selon la leçon, combien de districts compte la Côte d'Ivoire d'après le décret de 2011 ?",
+            "type": "fill_words",
+            "prompt": "Selon la leçon, d'après le décret de 2011, la Côte d'Ivoire compte ___ districts.",
             "options": [
-              "2 districts",
-              "12 districts",
-              "31 districts",
-              "108 districts"
+              "12",
+              "2",
+              "31",
+              "108"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Le décret n° 2011-263 prévoit 12 districts ; seuls les 2 districts autonomes fonctionnent à ce jour selon le texte."
           }
         },
@@ -635,16 +627,14 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
           "paragraphText": "• Région (circonscription) : échelon de conception, de programmation, d'harmonisation et de coordination des actions de développement.\nElle regroupe plusieurs départements et est dirigée par le préfet de région ; le pays compte 31 régions.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p03_q2",
-            "type": "mcq",
-            "prompt": "La région déconcentrée est dirigée par :",
+            "type": "true_false",
+            "prompt": "La région déconcentrée est dirigée par le maire.",
             "options": [
-              "Le maire",
-              "Le président du conseil régional",
-              "Le préfet de région",
-              "Le chef de village"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "En tant que circonscription, la région est dirigée par le préfet de région, qui réside dans le département chef-lieu de région."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle est dirigée par le préfet de région, nommé par l'État ; le maire dirige la commune."
           }
         },
         {
@@ -698,13 +688,13 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
           "paragraphText": "Piège : confondre le chef de village avec un élu.\nLe chef est choisi par ses pairs, puis reçoit un arrêté préfectoral du préfet qui le nomme et fait de lui un auxiliaire de l'administration.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p03_q5",
-            "type": "mcq",
-            "prompt": "Le chef de village devient auxiliaire de l'administration grâce à :",
+            "type": "fill_words",
+            "prompt": "Le chef de village devient auxiliaire de l'administration grâce à un arrêté ___ qui le nomme.",
             "options": [
-              "Un arrêté préfectoral qui le nomme",
-              "Son élection au conseil municipal",
-              "Un décret du conseil régional",
-              "Un vote de l'Assemblée nationale"
+              "préfectoral",
+              "municipal",
+              "régional",
+              "ministériel"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Choisi par ses pairs, il reçoit un arrêté préfectoral du préfet de sa circonscription."
@@ -767,29 +757,27 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
       "exercises": [
         {
           "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p03_q1",
-          "type": "mcq",
-          "prompt": "Selon la leçon, combien de districts compte la Côte d'Ivoire d'après le décret de 2011 ?",
+          "type": "fill_words",
+          "prompt": "Selon la leçon, d'après le décret de 2011, la Côte d'Ivoire compte ___ districts.",
           "options": [
-            "2 districts",
-            "12 districts",
-            "31 districts",
-            "108 districts"
+            "12",
+            "2",
+            "31",
+            "108"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Le décret n° 2011-263 prévoit 12 districts ; seuls les 2 districts autonomes fonctionnent à ce jour selon le texte."
         },
         {
           "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p03_q2",
-          "type": "mcq",
-          "prompt": "La région déconcentrée est dirigée par :",
+          "type": "true_false",
+          "prompt": "La région déconcentrée est dirigée par le maire.",
           "options": [
-            "Le maire",
-            "Le président du conseil régional",
-            "Le préfet de région",
-            "Le chef de village"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "En tant que circonscription, la région est dirigée par le préfet de région, qui réside dans le département chef-lieu de région."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle est dirigée par le préfet de région, nommé par l'État ; le maire dirige la commune."
         },
         {
           "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p03_q3",
@@ -819,13 +807,13 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
         },
         {
           "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p03_q5",
-          "type": "mcq",
-          "prompt": "Le chef de village devient auxiliaire de l'administration grâce à :",
+          "type": "fill_words",
+          "prompt": "Le chef de village devient auxiliaire de l'administration grâce à un arrêté ___ qui le nomme.",
           "options": [
-            "Un arrêté préfectoral qui le nomme",
-            "Son élection au conseil municipal",
-            "Un décret du conseil régional",
-            "Un vote de l'Assemblée nationale"
+            "préfectoral",
+            "municipal",
+            "régional",
+            "ministériel"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Choisi par ses pairs, il reçoit un arrêté préfectoral du préfet de sa circonscription."
@@ -897,15 +885,15 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
           "paragraphText": "• Décentralisation : processus d'aménagement de l'État unitaire qui transfère des compétences administratives de l'État vers des entités locales distinctes de lui.\nCes entités ont la personnalité juridique et des organes de décisions autonomes, sous le contrôle du pouvoir central.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p04_q1",
-            "type": "mcq",
-            "prompt": "Les collectivités décentralisées sont dotées :",
+            "type": "fill_words",
+            "prompt": "Les collectivités décentralisées sont dotées de la personnalité ___ et d'organes de décisions autonomes.",
             "options": [
-              "D'un pouvoir délégué par un préfet",
-              "De la personnalité juridique et d'organes de décisions autonomes",
-              "D'aucune autonomie",
-              "D'un chef nommé par décret"
+              "juridique",
+              "politique",
+              "culturelle",
+              "militaire"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "C'est le trait distinctif posé par la définition de la leçon."
           }
         },
@@ -939,13 +927,13 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
           "paragraphText": "Objectifs : organiser la vie collective, faire participer les populations à la gestion des affaires locales, moderniser le monde rural, améliorer le cadre de vie, gérer le territoire et l'environnement.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p04_q3",
-            "type": "mcq",
-            "prompt": "Lequel de ces éléments figure parmi les objectifs des collectivités décentralisées ?",
+            "type": "fill_words",
+            "prompt": "La ___ du monde rural figure parmi les objectifs des collectivités décentralisées.",
             "options": [
-              "La modernisation du monde rural",
-              "La nomination des préfets",
-              "La diffusion des décisions centrales",
-              "Le contrôle des sous-préfets"
+              "modernisation",
+              "disparition",
+              "militarisation",
+              "colonisation"
             ],
             "correctAnswerIndex": 0,
             "explanation": "La modernisation du monde rural est l'un des cinq objectifs énumérés."
@@ -981,16 +969,14 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
           "paragraphText": "Piège : croire qu'une collectivité décentralisée échappe à tout contrôle de l'État.\nElle est autonome, mais placée sous le contrôle du pouvoir central ; dans ses compétences, elle se substitue à l'État, qui lui apporte son concours.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p04_q5",
-            "type": "mcq",
-            "prompt": "Quelle affirmation est fausse ?",
+            "type": "true_false",
+            "prompt": "Les collectivités décentralisées échappent à tout contrôle du pouvoir central.",
             "options": [
-              "Les collectivités ont la personnalité morale et l'autonomie financière",
-              "L'État apporte son concours aux collectivités territoriales",
-              "Les collectivités échappent à tout contrôle du pouvoir central",
-              "Dans leurs compétences, les collectivités se substituent à l'État"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Les collectivités sont autonomes, mais restent sous le contrôle du pouvoir central, qui leur apporte aussi son concours."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : le pouvoir central les contrôle par le biais du ministère en charge de la décentralisation."
           }
         },
         {
@@ -1050,15 +1036,15 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
       "exercises": [
         {
           "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p04_q1",
-          "type": "mcq",
-          "prompt": "Les collectivités décentralisées sont dotées :",
+          "type": "fill_words",
+          "prompt": "Les collectivités décentralisées sont dotées de la personnalité ___ et d'organes de décisions autonomes.",
           "options": [
-            "D'un pouvoir délégué par un préfet",
-            "De la personnalité juridique et d'organes de décisions autonomes",
-            "D'aucune autonomie",
-            "D'un chef nommé par décret"
+            "juridique",
+            "politique",
+            "culturelle",
+            "militaire"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "C'est le trait distinctif posé par la définition de la leçon."
         },
         {
@@ -1076,13 +1062,13 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
         },
         {
           "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p04_q3",
-          "type": "mcq",
-          "prompt": "Lequel de ces éléments figure parmi les objectifs des collectivités décentralisées ?",
+          "type": "fill_words",
+          "prompt": "La ___ du monde rural figure parmi les objectifs des collectivités décentralisées.",
           "options": [
-            "La modernisation du monde rural",
-            "La nomination des préfets",
-            "La diffusion des décisions centrales",
-            "Le contrôle des sous-préfets"
+            "modernisation",
+            "disparition",
+            "militarisation",
+            "colonisation"
           ],
           "correctAnswerIndex": 0,
           "explanation": "La modernisation du monde rural est l'un des cinq objectifs énumérés."
@@ -1102,16 +1088,14 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
         },
         {
           "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p04_q5",
-          "type": "mcq",
-          "prompt": "Quelle affirmation est fausse ?",
+          "type": "true_false",
+          "prompt": "Les collectivités décentralisées échappent à tout contrôle du pouvoir central.",
           "options": [
-            "Les collectivités ont la personnalité morale et l'autonomie financière",
-            "L'État apporte son concours aux collectivités territoriales",
-            "Les collectivités échappent à tout contrôle du pouvoir central",
-            "Dans leurs compétences, les collectivités se substituent à l'État"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Les collectivités sont autonomes, mais restent sous le contrôle du pouvoir central, qui leur apporte aussi son concours."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : le pouvoir central les contrôle par le biais du ministère en charge de la décentralisation."
         },
         {
           "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p04_q6",
@@ -1180,15 +1164,15 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
           "paragraphText": "• Collectivités territoriales : les régions et les communes, selon les lois de 2012 et de 2014.\nElles sont administrées par des élus, à la différence des circonscriptions administrées par des nommés.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p05_q1",
-            "type": "mcq",
-            "prompt": "Les collectivités territoriales de Côte d'Ivoire sont :",
+            "type": "fill_words",
+            "prompt": "Les collectivités territoriales de Côte d'Ivoire sont les régions et les ___.",
             "options": [
-              "Les districts et les départements",
-              "Les régions et les communes",
-              "Les sous-préfectures et les villages",
-              "Les communes et les villages"
+              "communes",
+              "villages",
+              "districts",
+              "départements"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "La leçon et l'ordonnance citée limitent les collectivités aux régions et aux communes."
           }
         },
@@ -1222,13 +1206,13 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
           "paragraphText": "La création d'une collectivité repose sur : le poids démographique, le niveau d'infrastructure et d'équipement, l'existence réelle d'une cohésion sociale, le potentiel économique et financier, l'étendue et le nombre de localités.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p05_q3",
-            "type": "mcq",
-            "prompt": "Lequel de ces éléments est un critère de création d'une collectivité ?",
+            "type": "fill_words",
+            "prompt": "Le poids ___ est un critère de création d'une collectivité.",
             "options": [
-              "Le poids démographique",
-              "La couleur politique des habitants",
-              "La présence d'un aéroport international",
-              "L'ancienneté du chef de village"
+              "démographique",
+              "politique",
+              "religieux",
+              "militaire"
             ],
             "correctAnswerIndex": 0,
             "explanation": "Le poids démographique figure en tête des critères listés par la leçon."
@@ -1264,16 +1248,14 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
           "paragraphText": "Piège : opposer région déconcentrée et région décentralisée comme deux territoires différents.\nLa région existe sous les deux formes : circonscription dirigée par le préfet de région, et collectivité dirigée par le président du conseil régional.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p05_q5",
-            "type": "mcq",
-            "prompt": "Quelle affirmation est exacte ?",
+            "type": "true_false",
+            "prompt": "La région est à la fois une circonscription déconcentrée et une collectivité décentralisée.",
             "options": [
-              "La région ne peut être qu'une collectivité",
-              "La région ne peut être qu'une circonscription",
-              "Le département est une collectivité territoriale",
-              "La région est à la fois circonscription déconcentrée et collectivité décentralisée"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "La leçon range la région dans les deux listes ; seul le département n'est qu'une circonscription."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : elle a un préfet de région (déconcentration) et un conseil régional élu (décentralisation)."
           }
         },
         {
@@ -1333,15 +1315,15 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
       "exercises": [
         {
           "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p05_q1",
-          "type": "mcq",
-          "prompt": "Les collectivités territoriales de Côte d'Ivoire sont :",
+          "type": "fill_words",
+          "prompt": "Les collectivités territoriales de Côte d'Ivoire sont les régions et les ___.",
           "options": [
-            "Les districts et les départements",
-            "Les régions et les communes",
-            "Les sous-préfectures et les villages",
-            "Les communes et les villages"
+            "communes",
+            "villages",
+            "districts",
+            "départements"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "La leçon et l'ordonnance citée limitent les collectivités aux régions et aux communes."
         },
         {
@@ -1359,13 +1341,13 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
         },
         {
           "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p05_q3",
-          "type": "mcq",
-          "prompt": "Lequel de ces éléments est un critère de création d'une collectivité ?",
+          "type": "fill_words",
+          "prompt": "Le poids ___ est un critère de création d'une collectivité.",
           "options": [
-            "Le poids démographique",
-            "La couleur politique des habitants",
-            "La présence d'un aéroport international",
-            "L'ancienneté du chef de village"
+            "démographique",
+            "politique",
+            "religieux",
+            "militaire"
           ],
           "correctAnswerIndex": 0,
           "explanation": "Le poids démographique figure en tête des critères listés par la leçon."
@@ -1385,16 +1367,14 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
         },
         {
           "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p05_q5",
-          "type": "mcq",
-          "prompt": "Quelle affirmation est exacte ?",
+          "type": "true_false",
+          "prompt": "La région est à la fois une circonscription déconcentrée et une collectivité décentralisée.",
           "options": [
-            "La région ne peut être qu'une collectivité",
-            "La région ne peut être qu'une circonscription",
-            "Le département est une collectivité territoriale",
-            "La région est à la fois circonscription déconcentrée et collectivité décentralisée"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "La leçon range la région dans les deux listes ; seul le département n'est qu'une circonscription."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : elle a un préfet de région (déconcentration) et un conseil régional élu (décentralisation)."
         },
         {
           "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p05_q6",
@@ -1464,13 +1444,13 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
           "paragraphText": "• Commune : regroupement de quartiers ou de villages ; la Côte d'Ivoire en compte 204 selon la leçon.\nSes organes sont le conseil municipal, le maire et la municipalité.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p06_q1",
-            "type": "mcq",
-            "prompt": "La commune est définie comme :",
+            "type": "fill_words",
+            "prompt": "La commune est un regroupement de quartiers ou de ___.",
             "options": [
-              "Un regroupement de quartiers ou de villages",
-              "Une subdivision de la sous-préfecture",
-              "Un service du ministère de l'intérieur",
-              "Un ensemble de départements"
+              "villages",
+              "régions",
+              "pays",
+              "départements"
             ],
             "correctAnswerIndex": 0,
             "explanation": "C'est la définition donnée pour la commune, forte de 204 unités dans le texte."
@@ -1506,15 +1486,15 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
           "paragraphText": "Le maire est chargé de l'administration de la commune au quotidien : exécution des délibérations, ordonnancement des recettes et des dépenses, office de l'état civil, gestion du domaine et pouvoirs de police.\nIl est aidé par ses adjoints, avec lesquels il forme la municipalité.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p06_q3",
-            "type": "mcq",
-            "prompt": "Parmi les attributions du maire figure :",
+            "type": "fill_words",
+            "prompt": "Parmi les attributions du maire figure l'office de l'état ___.",
             "options": [
-              "L'adoption du budget régional",
-              "La nomination des préfets",
-              "L'office de l'état civil",
-              "La présidence du comité économique régional"
+              "civil",
+              "major",
+              "de siège",
+              "de santé"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "L'état civil fait partie des attributions d'exécution du maire énumérées dans la leçon."
           }
         },
@@ -1548,16 +1528,14 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
           "paragraphText": "Piège : dire que le maire adopte le budget de la commune.\nLe maire prépare le budget et suit son exécution ; c'est le conseil municipal qui adopte les projets de budget.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p06_q5",
-            "type": "mcq",
-            "prompt": "Qui adopte les projets de budget de la commune ?",
+            "type": "true_false",
+            "prompt": "C'est le maire seul qui adopte les projets de budget de la commune.",
             "options": [
-              "Le maire seul",
-              "La municipalité",
-              "Le préfet",
-              "Le conseil municipal"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "L'adoption des projets de budget est une attribution du conseil municipal, organe de délibération."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : c'est le conseil municipal qui adopte les projets de budget."
           }
         },
         {
@@ -1617,13 +1595,13 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
       "exercises": [
         {
           "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p06_q1",
-          "type": "mcq",
-          "prompt": "La commune est définie comme :",
+          "type": "fill_words",
+          "prompt": "La commune est un regroupement de quartiers ou de ___.",
           "options": [
-            "Un regroupement de quartiers ou de villages",
-            "Une subdivision de la sous-préfecture",
-            "Un service du ministère de l'intérieur",
-            "Un ensemble de départements"
+            "villages",
+            "régions",
+            "pays",
+            "départements"
           ],
           "correctAnswerIndex": 0,
           "explanation": "C'est la définition donnée pour la commune, forte de 204 unités dans le texte."
@@ -1643,15 +1621,15 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
         },
         {
           "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p06_q3",
-          "type": "mcq",
-          "prompt": "Parmi les attributions du maire figure :",
+          "type": "fill_words",
+          "prompt": "Parmi les attributions du maire figure l'office de l'état ___.",
           "options": [
-            "L'adoption du budget régional",
-            "La nomination des préfets",
-            "L'office de l'état civil",
-            "La présidence du comité économique régional"
+            "civil",
+            "major",
+            "de siège",
+            "de santé"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "L'état civil fait partie des attributions d'exécution du maire énumérées dans la leçon."
         },
         {
@@ -1669,16 +1647,14 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
         },
         {
           "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p06_q5",
-          "type": "mcq",
-          "prompt": "Qui adopte les projets de budget de la commune ?",
+          "type": "true_false",
+          "prompt": "C'est le maire seul qui adopte les projets de budget de la commune.",
           "options": [
-            "Le maire seul",
-            "La municipalité",
-            "Le préfet",
-            "Le conseil municipal"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "L'adoption des projets de budget est une attribution du conseil municipal, organe de délibération."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c'est le conseil municipal qui adopte les projets de budget."
         },
         {
           "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p06_q6",
@@ -1748,16 +1724,14 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
           "paragraphText": "Première insuffisance de la déconcentration : la persistance des disparités régionales en population, investissement et infrastructures.\nS'y ajoutent la non-fonctionnalité de certaines sous-préfectures et le déséquilibre du découpage administratif.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p07_q1",
-            "type": "mcq",
-            "prompt": "Laquelle de ces situations est une insuffisance de la déconcentration ?",
+            "type": "true_false",
+            "prompt": "La persistance des disparités régionales est une insuffisance de la déconcentration.",
             "options": [
-              "La persistance des disparités régionales",
-              "L'adoption du budget par le conseil",
-              "La participation des populations",
-              "La création des communes"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Elle ouvre la liste des insuffisances de la déconcentration dans la leçon."
+            "explanation": "Vrai : malgré la déconcentration, certaines régions restent bien moins équipées que d'autres."
           }
         },
         {
@@ -1811,15 +1785,15 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
           "paragraphText": "La lenteur dans le transfert des compétences entretient la confusion : des textes d'application à la loi sur la décentralisation n'ont pas encore été adoptés.\nIl en résulte des conflits de compétence entre les différentes entités.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p07_q4",
-            "type": "mcq",
-            "prompt": "La lenteur du transfert des compétences provoque notamment :",
+            "type": "fill_words",
+            "prompt": "La lenteur du transfert des compétences provoque des ___ de compétence entre entités.",
             "options": [
-              "Une participation accrue des jeunes",
-              "Un renouvellement rapide des élus",
-              "Des conflits de compétence entre entités",
-              "La suppression des districts"
+              "conflits",
+              "accords",
+              "échanges",
+              "partages"
             ],
-            "correctAnswerIndex": 2,
+            "correctAnswerIndex": 0,
             "explanation": "C'est la conséquence directe indiquée par la leçon."
           }
         },
@@ -1853,15 +1827,15 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
           "paragraphText": "Exemple d'insuffisance citoyenne : la faible participation des acteurs locaux, particulièrement les jeunes, les femmes et les médias, au processus de développement.\nLa leçon ajoute l'absence de contrôle citoyen de l'action publique, par désintérêt ou par manque de formation et d'information.",
           "exercise": {
             "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p07_q6",
-            "type": "mcq",
-            "prompt": "Les acteurs locaux dont la participation est jugée faible sont notamment :",
+            "type": "fill_words",
+            "prompt": "La participation des jeunes, des femmes et des ___ à la vie locale est jugée faible.",
             "options": [
-              "Les préfets et sous-préfets",
-              "Les jeunes, les femmes et les médias",
-              "Les ministres",
-              "Les directeurs techniques"
+              "médias",
+              "préfets",
+              "ministres",
+              "juges"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Ce sont les trois catégories nommées par la leçon."
           }
         },
@@ -1901,16 +1875,14 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
       "exercises": [
         {
           "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p07_q1",
-          "type": "mcq",
-          "prompt": "Laquelle de ces situations est une insuffisance de la déconcentration ?",
+          "type": "true_false",
+          "prompt": "La persistance des disparités régionales est une insuffisance de la déconcentration.",
           "options": [
-            "La persistance des disparités régionales",
-            "L'adoption du budget par le conseil",
-            "La participation des populations",
-            "La création des communes"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Elle ouvre la liste des insuffisances de la déconcentration dans la leçon."
+          "explanation": "Vrai : malgré la déconcentration, certaines régions restent bien moins équipées que d'autres."
         },
         {
           "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p07_q2",
@@ -1940,15 +1912,15 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
         },
         {
           "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p07_q4",
-          "type": "mcq",
-          "prompt": "La lenteur du transfert des compétences provoque notamment :",
+          "type": "fill_words",
+          "prompt": "La lenteur du transfert des compétences provoque des ___ de compétence entre entités.",
           "options": [
-            "Une participation accrue des jeunes",
-            "Un renouvellement rapide des élus",
-            "Des conflits de compétence entre entités",
-            "La suppression des districts"
+            "conflits",
+            "accords",
+            "échanges",
+            "partages"
           ],
-          "correctAnswerIndex": 2,
+          "correctAnswerIndex": 0,
           "explanation": "C'est la conséquence directe indiquée par la leçon."
         },
         {
@@ -1966,15 +1938,15 @@ export const GEO_1ERE_T3_L01_ORGANISATION_ADMINISTRATIVE_CI: CurriculumChapter =
         },
         {
           "id": "premiere_hg_geographie_t3_l01_organisation_administrative_ci_p07_q6",
-          "type": "mcq",
-          "prompt": "Les acteurs locaux dont la participation est jugée faible sont notamment :",
+          "type": "fill_words",
+          "prompt": "La participation des jeunes, des femmes et des ___ à la vie locale est jugée faible.",
           "options": [
-            "Les préfets et sous-préfets",
-            "Les jeunes, les femmes et les médias",
-            "Les ministres",
-            "Les directeurs techniques"
+            "médias",
+            "préfets",
+            "ministres",
+            "juges"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Ce sont les trois catégories nommées par la leçon."
         },
         {
