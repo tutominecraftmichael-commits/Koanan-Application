@@ -1018,7 +1018,7 @@ export function App() {
   const [userGold, setUserGold] = useState<number>(() => (typeof state.gold === 'number' && Number.isFinite(state.gold) ? state.gold : 100));
   const [avatarConfig, setAvatarConfig] = useState<AvatarConfig | null>(() => state.avatarConfig || null);
   const [unlockedItems, setUnlockedItems] = useState<string[]>(() => (Array.isArray(state.unlockedItems) ? state.unlockedItems : []));
-  const [hasCustomizedAvatar, setHasCustomizedAvatar] = useState<boolean>(() => Boolean(state.avatarConfig));
+  const [, setHasCustomizedAvatar] = useState<boolean>(() => Boolean(state.avatarConfig));
   const [serverAvatarIsPro, setServerAvatarIsPro] = useState<boolean | null>(null);
   const [avatarEditorTab, setAvatarEditorTab] = useState<EditorTab | null>(null);
   const effectiveAvatarIsPro = serverAvatarIsPro !== null ? serverAvatarIsPro : (effectivePlanTier === 'pro' || effectivePlanTier === 'plus');
@@ -1060,12 +1060,7 @@ export function App() {
     }
   }, [subscriptionAccount]);
 
-  const openAvatarEditor = useCallback((tab: EditorTab = 'skin') => {
-    setAvatarEditorTab(tab);
-    if (subscriptionAccount && auth?.currentUser) {
-      reloadAvatar();
-    }
-  }, [subscriptionAccount, reloadAvatar]);
+  // KONAN sérieux (2026-12-12) : l'éditeur de personnage n'est plus ouvert (photo de profil à la place)
 
   const reloadFriends = useCallback(async () => {
     if (!subscriptionAccount) return;
@@ -2371,6 +2366,21 @@ export function App() {
     if (activeView !== 'schedule' && activeView !== 'upload-schedule') returnToEdtRef.current = false;
   }, [activeView]);
 
+  /** KONAN sérieux (2026-12-12) : photo de profil choisie dans la galerie (remplace le personnage dessiné). */
+  const handleChangePhoto = (dataUrl: string) => {
+    setState(prev => {
+      if (!prev.userAccount) return prev;
+      const next: AppState = {
+        ...prev,
+        profileUpdatedAt: new Date().toISOString(),
+        userAccount: { ...prev.userAccount, customAvatar: dataUrl },
+      };
+      saveAppState(next);
+      if (prev.userAccount.googleId && !prev.isDemoMode) saveUserState(prev.userAccount.googleId, next);
+      return next;
+    });
+  };
+
   const handleUpdateProfile = (updated: {
     name: string;
     academicLevel: string;
@@ -3011,8 +3021,6 @@ export function App() {
           onOpenFriends={() => setProfileScreen('friends')}
           // KONAN sérieux (fondateur, 2026-12-12) : plus de boutique ni de pièces d'or affichées
           gold={null}
-          avatarConfig={displayAvatarConfig}
-          hasCustomizedAvatar={hasCustomizedAvatar}
           questNotices={questState?.questNotices || []}
           incomingQuests={questState?.incomingQuests || []}
           onRespondQuest={handleRespondQuest}
@@ -3214,9 +3222,6 @@ export function App() {
             <DashboardOverview
               studentName={effectiveStudentName}
               academicLevel={effectiveClassLabel}
-              avatarConfig={displayAvatarConfig}
-              hasCustomizedAvatar={hasCustomizedAvatar}
-              onOpenAvatarEditor={() => openAvatarEditor('skin')}
               subjects={state.subjects}
               classSlots={state.classSlots}
               studySessions={state.studySessions}
@@ -3648,9 +3653,8 @@ export function App() {
           initialScreen={profileScreen}
           onClose={() => setProfileScreen(null)}
           name={effectiveStudentName}
-          avatarConfig={displayAvatarConfig}
-          hasCustomizedAvatar={hasCustomizedAvatar}
-          onOpenAvatarEditor={(tab) => openAvatarEditor(tab || 'skin')}
+          photo={leagueAvatarSrc}
+          onChangePhoto={state.userAccount ? handleChangePhoto : undefined}
           classLabel={effectiveClassLabel}
           konanId={friendsData?.me?.konanId || state.userAccount?.konanId || state.konanId || ''}
           planTier={effectivePlanTier}
@@ -3662,7 +3666,6 @@ export function App() {
             konanId: r.konanId!,
             name: r.name,
             avatar: r.avatar,
-            avatarConfig: r.avatarConfig || null,
             classLabel: r.classLabel,
             xp: r.xp,
             tier: r.tier,
@@ -3752,12 +3755,6 @@ export function App() {
         nameChangedAt={state.nameChangedAt}
         // Total de tous les XP : le plus grand entre le téléphone et le serveur de la ligue (tous appareils confondus)
         totalXp={gamificationEnabled ? Math.max(gamificationOf(state.gamification).xp, leagueBoard?.totalXp ?? 0) : undefined}
-        avatarConfig={displayAvatarConfig}
-        hasCustomizedAvatar={hasCustomizedAvatar}
-        onOpenAvatarEditor={() => {
-          setIsSettingsOpen(false);
-          openAvatarEditor('skin');
-        }}
         onExportData={handleExportData}
         onImportData={() => fileInputRef.current?.click()}
         onResetData={() => { setProfileScreen(null); handleResetData(); }}

@@ -14,7 +14,8 @@ import {
 import type { ActiveAppView, UserAccount, PlusInvitationNotification } from '../../types';
 import type { FriendCard, FriendNotice, FriendQuest, QuestNotice } from '../../services/friendsApi';
 import { GoldCoinIcon } from '../../features/gamification/GoldCoin';
-import { AnimatedAvatar } from '../../features/avatar/AnimatedAvatar';
+import { ProfilePhoto } from '../../features/profile/ProfilePhoto';
+import { getDisplayAvatar } from '../../lib/avatar';
 import type { AvatarConfig } from '../../lib/avatar/avatarCatalog';
 import { Badge } from '../ui/Badge';
 import { KonanCube } from '../common/KonanCube';
@@ -110,7 +111,7 @@ const FriendNoticeItem: React.FC<{ notice: FriendNotice; onRespond?: (konanId: s
   return (
     <div className={`w-full p-3 rounded-xl border flex items-start gap-2.5 shadow-sm text-left ${tone}`}>
       <button type="button" onClick={onOpen} className="shrink-0 cursor-pointer" aria-label={`Voir ${who}`}>
-        <AnimatedAvatar config={notice.from.avatarConfig} seed={notice.from.konanId || who} size={34} alt={who} />
+        <ProfilePhoto name={who} src={notice.from.avatar} size={34} />
       </button>
       <span className="min-w-0 flex-1">
         <span className="flex items-center justify-between gap-1">
@@ -181,13 +182,13 @@ const QuestNoticeItem: React.FC<{
         : notice.kind === 'quest_declined'
           ? 'Quête déclinée'
           : notice.kind === 'quest_completed'
-            ? `Quête réussie · +${notice.rewardGold} pièces d’or`
+            ? 'Quête réussie'
             : 'Encouragement · Quête';
 
   return (
     <div className={`w-full p-3 rounded-xl border flex items-start gap-2.5 shadow-sm text-left ${tone}`}>
       <button type="button" onClick={onOpen} className="shrink-0 cursor-pointer" aria-label={`Ouvrir la quête avec ${who}`}>
-        <AnimatedAvatar seed={notice.fromKonanId || who} size={34} alt={who} />
+        <ProfilePhoto name={who} size={34} />
       </button>
       <span className="min-w-0 flex-1">
         <span className="flex items-center justify-between gap-1">
@@ -354,8 +355,6 @@ export const Navbar: React.FC<NavbarProps> = ({
   onClearFriendNotices,
   onOpenFriends,
   onOpenProfile,
-  avatarConfig = null,
-  hasCustomizedAvatar = false,
   gold = null,
   onOpenShop,
   questNotices = [],
@@ -471,7 +470,7 @@ export const Navbar: React.FC<NavbarProps> = ({
         fromAvatar: inv.partner.avatar || '',
         targetXp: inv.targetXp,
         rewardGold: inv.rewardGold,
-        message: `${inv.partner.name} te propose une quête de 6 jours : récoltez ${inv.targetXp.toLocaleString('fr-FR')} XP ensemble pour gagner +${inv.rewardGold} pièces d’or chacun !`,
+        message: `${inv.partner.name} te propose une quête de 6 jours : récoltez ${inv.targetXp.toLocaleString('fr-FR')} XP ensemble.`,
         pending: true,
       });
     }
@@ -1107,14 +1106,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                       title="Voir mon profil"
                       className="hidden lg:flex items-center gap-1 sm:gap-2 hover:opacity-90 transition-opacity cursor-pointer text-left shrink-0"
                     >
-                      <AnimatedAvatar
-                        config={avatarConfig}
-                        seed={_konanId || displayName}
-                        size={34}
-                        className="ring-1 ring-sky-400/50 shadow-xs shrink-0"
-                        showCustomizeBadge={!hasCustomizedAvatar}
-                        alt={displayName}
-                      />
+                      <ProfilePhoto name={displayName} src={getDisplayAvatar(userAccount)} size={34} />
                       <div className="hidden xl:block">
                         <p className={`text-xs font-bold leading-tight truncate max-w-[120px] ${
                           effectivePlan === 'plus'

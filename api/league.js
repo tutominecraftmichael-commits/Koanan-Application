@@ -118,7 +118,8 @@ async function buildBoard(db, player, nowMs) {
       };
     });
   base.rows = rankPlayers(players).map((p, i) => ({
-    rank: i + 1, name: p.name || 'Élève KONAN', classLabel: p.classLabel || '', avatar: p.avatar, avatarConfig: p.avatarConfig, xp: p.weekXp, me: p.uid === player.uid, tier: p.tier, konanId: p.konanId,
+    // Photo : seulement la sienne (les autres élèves du groupe voient les initiales ; amis : fiche profil)
+    rank: i + 1, name: p.name || 'Élève KONAN', classLabel: p.classLabel || '', avatar: p.uid === player.uid ? p.avatar : '', avatarConfig: p.avatarConfig, xp: p.weekXp, me: p.uid === player.uid, tier: p.tier, konanId: p.konanId,
     online: p.uid === player.uid || p.online,
   }));
   return base;
