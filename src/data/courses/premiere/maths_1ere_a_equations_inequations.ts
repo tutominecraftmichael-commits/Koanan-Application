@@ -50,16 +50,11 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "• Définition : toute expression de la forme $ax^2 + bx + c$, où $a$, $b$ et $c$ sont des nombres réels et $a \\neq 0$, est appelée polynôme du second degré.\nLe coefficient du terme de degré $2$ est $a$, celui du terme de degré $1$ est $b$ et celui du terme de degré $0$ est $c$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p01_q1",
-            "type": "mcq",
-            "prompt": "Quelle condition le coefficient $a$ doit-il vérifier pour que $ax^2 + bx + c$ soit un polynôme du second degré ?",
-            "options": [
-              "$a = 0$",
-              "$a > 0$",
-              "$a \\neq 0$",
-              "$a = 1$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "La définition impose $a \\neq 0$ : sans terme en $x^2$, l'expression n'est plus du second degré."
+            "type": "fill_words",
+            "prompt": "Pour que $ax^2 + bx + c$ soit un polynôme du second degré, il faut ___.",
+            "options": ["$a \\neq 0$","$a = 0$","$a > 0$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Si $a = 0$, le terme en $x^2$ disparaît ; $a$ peut être négatif."
           }
         },
         {
@@ -134,16 +129,11 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "• Piège : si $a = 0$, l'expression se réduit à $bx + c$, qui est du premier degré.\nAinsi $0x^2 + 3x + 1$, c'est-à-dire $3x + 1$, n'est pas un polynôme du second degré.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p01_q5",
-            "type": "mcq",
-            "prompt": "L'expression $0x^2 + 3x + 1$ est-elle un polynôme du second degré ?",
-            "options": [
-              "Non, car $a = 0$",
-              "Oui, car elle s'écrit avec un terme en $x^2$",
-              "Oui, car $b$ et $c$ sont non nuls",
-              "Non, car $c = 1$"
-            ],
+            "type": "true_false",
+            "prompt": "L'expression $0x^2 + 3x + 1$ n'est pas un polynôme du second degré.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "Avec $a = 0$, le terme en $x^2$ disparaît : il reste un polynôme du premier degré."
+            "explanation": "Vrai : son coefficient $a$ vaut $0$, c'est en fait $3x + 1$, du premier degré."
           }
         },
         {
@@ -155,16 +145,11 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "• Exemple : pour $-4x^2 + x + 10$, les coefficients sont $a = -4$, $b = 1$ et $c = 10$.\nAttention au signe de $a$ et au coefficient $1$ du terme en $x$, souvent invisible.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p01_q6",
-            "type": "mcq",
-            "prompt": "Quel est le coefficient $c$ du polynôme $-4x^2 + x + 10$ ?",
-            "options": [
-              "$-4$",
-              "$1$",
-              "$10$",
-              "$0$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le terme constant, coefficient du terme de degré $0$, est $10$."
+            "type": "fill_words",
+            "prompt": "Le coefficient $c$ du polynôme $-4x^2 + x + 10$ vaut ___.",
+            "options": ["$10$","$-4$","$1$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$c$ est le terme constant : $a = -4$, $b = 1$, $c = 10$."
           }
         },
         {
@@ -203,16 +188,11 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p01_q1",
-          "type": "mcq",
-          "prompt": "Quelle condition le coefficient $a$ doit-il vérifier pour que $ax^2 + bx + c$ soit un polynôme du second degré ?",
-          "options": [
-            "$a = 0$",
-            "$a > 0$",
-            "$a \\neq 0$",
-            "$a = 1$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "La définition impose $a \\neq 0$ : sans terme en $x^2$, l'expression n'est plus du second degré."
+          "type": "fill_words",
+          "prompt": "Pour que $ax^2 + bx + c$ soit un polynôme du second degré, il faut ___.",
+          "options": ["$a \\neq 0$","$a = 0$","$a > 0$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Si $a = 0$, le terme en $x^2$ disparaît ; $a$ peut être négatif."
         },
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p01_q2",
@@ -255,29 +235,19 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p01_q5",
-          "type": "mcq",
-          "prompt": "L'expression $0x^2 + 3x + 1$ est-elle un polynôme du second degré ?",
-          "options": [
-            "Non, car $a = 0$",
-            "Oui, car elle s'écrit avec un terme en $x^2$",
-            "Oui, car $b$ et $c$ sont non nuls",
-            "Non, car $c = 1$"
-          ],
+          "type": "true_false",
+          "prompt": "L'expression $0x^2 + 3x + 1$ n'est pas un polynôme du second degré.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Avec $a = 0$, le terme en $x^2$ disparaît : il reste un polynôme du premier degré."
+          "explanation": "Vrai : son coefficient $a$ vaut $0$, c'est en fait $3x + 1$, du premier degré."
         },
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p01_q6",
-          "type": "mcq",
-          "prompt": "Quel est le coefficient $c$ du polynôme $-4x^2 + x + 10$ ?",
-          "options": [
-            "$-4$",
-            "$1$",
-            "$10$",
-            "$0$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le terme constant, coefficient du terme de degré $0$, est $10$."
+          "type": "fill_words",
+          "prompt": "Le coefficient $c$ du polynôme $-4x^2 + x + 10$ vaut ___.",
+          "options": ["$10$","$-4$","$1$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$c$ est le terme constant : $a = -4$, $b = 1$, $c = 10$."
         },
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p01_relier",
@@ -339,16 +309,11 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "• Définition : pour l'équation du second degré $ax^2 + bx + c = 0$ avec $a \\neq 0$, le nombre réel $\\Delta = b^2 - 4ac$ est appelé le discriminant de cette équation.\nC'est aussi le discriminant du polynôme $ax^2 + bx + c$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p02_q1",
-            "type": "mcq",
-            "prompt": "Quelle est la formule du discriminant d'un polynôme du second degré $ax^2 + bx + c$ ?",
-            "options": [
-              "$\\Delta = b^2 + 4ac$",
-              "$\\Delta = b^2 - 4ac$",
-              "$\\Delta = 4ac - b^2$",
-              "$\\Delta = b - 4ac$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le discriminant est $\\Delta = b^2 - 4ac$, par définition de la leçon."
+            "type": "fill_words",
+            "prompt": "Le discriminant de $ax^2 + bx + c$ est $\\Delta =$ ___.",
+            "options": ["$b^2 - 4ac$","$b^2 + 4ac$","$4ac - b^2$"],
+            "correctAnswerIndex": 0,
+            "explanation": "C'est la formule à connaître : $\\Delta = b^2 - 4ac$."
           }
         },
         {
@@ -360,16 +325,11 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "• Exemple de la leçon : pour l'équation $x^2 + 4x + 3 = 0$, on a $a = 1$, $b = 4$ et $c = 3$.\nLe calcul donne $\\Delta = 4^2 - 4 \\times 1 \\times 3 = 4$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p02_q2",
-            "type": "mcq",
-            "prompt": "Que vaut le discriminant du polynôme $x^2 + 4x + 3$ ?",
-            "options": [
-              "$16$",
-              "$28$",
-              "$-4$",
-              "$4$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "On calcule $\\Delta = 4^2 - 4 \\times 1 \\times 3 = 16 - 12 = 4$."
+            "type": "true_false",
+            "prompt": "Le discriminant du polynôme $x^2 + 4x + 3$ vaut $16$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : $\\Delta = 4^2 - 4 \\times 1 \\times 3 = 16 - 12 = 4$."
           }
         },
         {
@@ -423,16 +383,11 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "• Exemple : pour le polynôme $x^2 + x + 1$, on a $a = 1$, $b = 1$ et $c = 1$.\nLe discriminant obtenu est négatif.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p02_q5",
-            "type": "mcq",
-            "prompt": "Que vaut le discriminant du polynôme $x^2 + x + 1$ ?",
-            "options": [
-              "$5$",
-              "$3$",
-              "$-5$",
-              "$-3$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "On calcule $\\Delta = 1^2 - 4 \\times 1 \\times 1 = 1 - 4 = -3$."
+            "type": "fill_words",
+            "prompt": "Le discriminant du polynôme $x^2 + x + 1$ vaut ___.",
+            "options": ["$-3$","$3$","$5$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\Delta = 1^2 - 4 \\times 1 \\times 1 = -3$."
           }
         },
         {
@@ -492,29 +447,19 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p02_q1",
-          "type": "mcq",
-          "prompt": "Quelle est la formule du discriminant d'un polynôme du second degré $ax^2 + bx + c$ ?",
-          "options": [
-            "$\\Delta = b^2 + 4ac$",
-            "$\\Delta = b^2 - 4ac$",
-            "$\\Delta = 4ac - b^2$",
-            "$\\Delta = b - 4ac$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le discriminant est $\\Delta = b^2 - 4ac$, par définition de la leçon."
+          "type": "fill_words",
+          "prompt": "Le discriminant de $ax^2 + bx + c$ est $\\Delta =$ ___.",
+          "options": ["$b^2 - 4ac$","$b^2 + 4ac$","$4ac - b^2$"],
+          "correctAnswerIndex": 0,
+          "explanation": "C'est la formule à connaître : $\\Delta = b^2 - 4ac$."
         },
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p02_q2",
-          "type": "mcq",
-          "prompt": "Que vaut le discriminant du polynôme $x^2 + 4x + 3$ ?",
-          "options": [
-            "$16$",
-            "$28$",
-            "$-4$",
-            "$4$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "On calcule $\\Delta = 4^2 - 4 \\times 1 \\times 3 = 16 - 12 = 4$."
+          "type": "true_false",
+          "prompt": "Le discriminant du polynôme $x^2 + 4x + 3$ vaut $16$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : $\\Delta = 4^2 - 4 \\times 1 \\times 3 = 16 - 12 = 4$."
         },
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p02_q3",
@@ -544,16 +489,11 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p02_q5",
-          "type": "mcq",
-          "prompt": "Que vaut le discriminant du polynôme $x^2 + x + 1$ ?",
-          "options": [
-            "$5$",
-            "$3$",
-            "$-5$",
-            "$-3$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "On calcule $\\Delta = 1^2 - 4 \\times 1 \\times 1 = 1 - 4 = -3$."
+          "type": "fill_words",
+          "prompt": "Le discriminant du polynôme $x^2 + x + 1$ vaut ___.",
+          "options": ["$-3$","$3$","$5$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\Delta = 1^2 - 4 \\times 1 \\times 1 = -3$."
         },
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p02_q6",
@@ -633,16 +573,11 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "• Remarque de la leçon : lorsqu'elles existent, les solutions de l'équation $ax^2 + bx + c = 0$ sont appelées les zéros ou les racines du polynôme $ax^2 + bx + c$.\nRésoudre l'équation et chercher les zéros du polynôme sont donc la même tâche.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p03_q1",
-            "type": "mcq",
-            "prompt": "Comment appelle-t-on les solutions d'une équation du second degré par rapport à son polynôme ?",
-            "options": [
-              "Ses zéros ou ses racines",
-              "Ses coefficients",
-              "Son discriminant",
-              "Ses facteurs"
-            ],
+            "type": "fill_words",
+            "prompt": "Les solutions d'une équation du second degré sont les ___ de son polynôme.",
+            "options": ["racines","coefficients","discriminants"],
             "correctAnswerIndex": 0,
-            "explanation": "La leçon appelle ces solutions les zéros ou les racines du polynôme."
+            "explanation": "On les appelle aussi les zéros du polynôme."
           }
         },
         {
@@ -675,16 +610,11 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "• Si $\\Delta = 0$, l'équation a une solution unique $x_0 = \\frac{-b}{2a}$.\nPour $2x^2 - 4x + 2 = 0$, le discriminant est nul et la solution est $x_0 = 1$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p03_q3",
-            "type": "mcq",
-            "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de l'équation $2x^2 - 4x + 2 = 0$ ?",
-            "options": [
-              "$\\{2\\}$",
-              "$\\{1\\}$",
-              "$\\{-1 ; 1\\}$",
-              "L'ensemble vide"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le discriminant est nul, donc la solution unique est $x_0 = \\frac{4}{4} = 1$."
+            "type": "true_false",
+            "prompt": "L'équation $2x^2 - 4x + 2 = 0$ a pour unique solution $1$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $\\Delta = 16 - 16 = 0$ et la racine double est $\\frac{4}{4} = 1$."
           }
         },
         {
@@ -738,16 +668,11 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "• Situation complexe de la leçon : l'aire de $88$ conduit à l'équation $x^2 + 13x - 48 = 0$.\nSon discriminant vaut $361$, positif, et ses solutions sont $-16$ et $3$ ; seule la solution positive convient pour une longueur.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p03_q6",
-            "type": "mcq",
-            "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de l'équation $x^2 + 13x - 48 = 0$ ?",
-            "options": [
-              "$\\{-16 ; 3\\}$",
-              "$\\{16 ; -3\\}$",
-              "$\\{3\\}$",
-              "L'ensemble vide"
-            ],
+            "type": "fill_words",
+            "prompt": "L'ensemble des solutions de $x^2 + 13x - 48 = 0$ est ___.",
+            "options": ["$\\{-16 ; 3\\}$","$\\{16 ; -3\\}$","$\\{3\\}$"],
             "correctAnswerIndex": 0,
-            "explanation": "Le discriminant vaut $169 + 192 = 361$ et $\\sqrt{361} = 19$ : les solutions sont $\\frac{-13 - 19}{2} = -16$ et $\\frac{-13 + 19}{2} = 3$."
+            "explanation": "$\\Delta = 169 + 192 = 361 = 19^2$, donc $x = \\frac{-13 \\pm 19}{2}$, soit $3$ ou $-16$."
           }
         },
         {
@@ -786,16 +711,11 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p03_q1",
-          "type": "mcq",
-          "prompt": "Comment appelle-t-on les solutions d'une équation du second degré par rapport à son polynôme ?",
-          "options": [
-            "Ses zéros ou ses racines",
-            "Ses coefficients",
-            "Son discriminant",
-            "Ses facteurs"
-          ],
+          "type": "fill_words",
+          "prompt": "Les solutions d'une équation du second degré sont les ___ de son polynôme.",
+          "options": ["racines","coefficients","discriminants"],
           "correctAnswerIndex": 0,
-          "explanation": "La leçon appelle ces solutions les zéros ou les racines du polynôme."
+          "explanation": "On les appelle aussi les zéros du polynôme."
         },
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p03_q2",
@@ -812,16 +732,11 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p03_q3",
-          "type": "mcq",
-          "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de l'équation $2x^2 - 4x + 2 = 0$ ?",
-          "options": [
-            "$\\{2\\}$",
-            "$\\{1\\}$",
-            "$\\{-1 ; 1\\}$",
-            "L'ensemble vide"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le discriminant est nul, donc la solution unique est $x_0 = \\frac{4}{4} = 1$."
+          "type": "true_false",
+          "prompt": "L'équation $2x^2 - 4x + 2 = 0$ a pour unique solution $1$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $\\Delta = 16 - 16 = 0$ et la racine double est $\\frac{4}{4} = 1$."
         },
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p03_q4",
@@ -851,16 +766,11 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p03_q6",
-          "type": "mcq",
-          "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de l'équation $x^2 + 13x - 48 = 0$ ?",
-          "options": [
-            "$\\{-16 ; 3\\}$",
-            "$\\{16 ; -3\\}$",
-            "$\\{3\\}$",
-            "L'ensemble vide"
-          ],
+          "type": "fill_words",
+          "prompt": "L'ensemble des solutions de $x^2 + 13x - 48 = 0$ est ___.",
+          "options": ["$\\{-16 ; 3\\}$","$\\{16 ; -3\\}$","$\\{3\\}$"],
           "correctAnswerIndex": 0,
-          "explanation": "Le discriminant vaut $169 + 192 = 361$ et $\\sqrt{361} = 19$ : les solutions sont $\\frac{-13 - 19}{2} = -16$ et $\\frac{-13 + 19}{2} = 3$."
+          "explanation": "$\\Delta = 169 + 192 = 361 = 19^2$, donc $x = \\frac{-13 \\pm 19}{2}$, soit $3$ ou $-16$."
         },
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p03_relier",
@@ -927,16 +837,11 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "• Si $\\Delta < 0$, le polynôme n'a pas de racine dans $\\mathbb{R}$ : il n'est pas factorisable.\nC'est le cas de $P(x) = 3x^2 + 2x + 1$, dont le discriminant vaut $-8$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p04_q1",
-            "type": "mcq",
-            "prompt": "Le polynôme $P(x) = 3x^2 + 2x + 1$ est-il factorisable dans $\\mathbb{R}$ ?",
-            "options": [
-              "Oui, en $3(x - 1)^2$",
-              "Oui, en $(3x + 1)(x + 1)$",
-              "Non, car $a = 3$",
-              "Non, car son discriminant est négatif"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Son discriminant vaut $4 - 12 = -8$ : sans racine, le polynôme n'est pas factorisable."
+            "type": "true_false",
+            "prompt": "Le polynôme $P(x) = 3x^2 + 2x + 1$ est factorisable dans $\\mathbb{R}$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : $\\Delta = 4 - 12 = -8 < 0$, il n'a pas de racine réelle."
           }
         },
         {
@@ -948,16 +853,11 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "• Si $\\Delta = 0$, le polynôme admet un zéro $x_0 = \\frac{-b}{2a}$ et sa forme factorisée est $P(x) = a(x - x_0)^2$.\nPour $R(x) = 2x^2 - 4x + 2$, $x_0 = 1$ et $R(x) = 2(x - 1)^2$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p04_q2",
-            "type": "mcq",
-            "prompt": "Quelle est la forme factorisée de $R(x) = 2x^2 - 4x + 2$ ?",
-            "options": [
-              "$2(x + 1)^2$",
-              "$2(x - 1)^2$",
-              "$(x - 1)^2$",
-              "$2(x - 2)(x - 1)$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le discriminant est nul et $x_0 = 1$ : la forme factorisée est $a(x - x_0)^2$, soit $2(x - 1)^2$."
+            "type": "fill_words",
+            "prompt": "La forme factorisée de $R(x) = 2x^2 - 4x + 2$ est ___.",
+            "options": ["$2(x - 1)^2$","$2(x + 1)^2$","$(x - 1)^2$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\Delta = 0$, racine double $1$ : $R(x) = a(x - 1)^2 = 2(x - 1)^2$."
           }
         },
         {
@@ -1011,16 +911,11 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "• Exemple des exercices : $V(x) = x^2 - 25$ a pour discriminant $100$, positif.\nSes zéros sont $-5$ et $5$, et sa forme factorisée est $V(x) = (x + 5)(x - 5)$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p04_q5",
-            "type": "mcq",
-            "prompt": "Quelle est la forme factorisée de $V(x) = x^2 - 25$ ?",
-            "options": [
-              "$(x - 5)^2$",
-              "$(x + 5)(x - 5)$",
-              "$(x + 25)(x - 25)$",
-              "$x(x - 25)$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les zéros sont $-5$ et $5$ et $a = 1$ : la forme factorisée est $(x + 5)(x - 5)$."
+            "type": "fill_words",
+            "prompt": "La forme factorisée de $V(x) = x^2 - 25$ est ___.",
+            "options": ["$(x + 5)(x - 5)$","$(x - 5)^2$","$x(x - 25)$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Identité remarquable : $a^2 - b^2 = (a + b)(a - b)$ avec $b = 5$."
           }
         },
         {
@@ -1080,29 +975,19 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p04_q1",
-          "type": "mcq",
-          "prompt": "Le polynôme $P(x) = 3x^2 + 2x + 1$ est-il factorisable dans $\\mathbb{R}$ ?",
-          "options": [
-            "Oui, en $3(x - 1)^2$",
-            "Oui, en $(3x + 1)(x + 1)$",
-            "Non, car $a = 3$",
-            "Non, car son discriminant est négatif"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Son discriminant vaut $4 - 12 = -8$ : sans racine, le polynôme n'est pas factorisable."
+          "type": "true_false",
+          "prompt": "Le polynôme $P(x) = 3x^2 + 2x + 1$ est factorisable dans $\\mathbb{R}$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : $\\Delta = 4 - 12 = -8 < 0$, il n'a pas de racine réelle."
         },
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p04_q2",
-          "type": "mcq",
-          "prompt": "Quelle est la forme factorisée de $R(x) = 2x^2 - 4x + 2$ ?",
-          "options": [
-            "$2(x + 1)^2$",
-            "$2(x - 1)^2$",
-            "$(x - 1)^2$",
-            "$2(x - 2)(x - 1)$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le discriminant est nul et $x_0 = 1$ : la forme factorisée est $a(x - x_0)^2$, soit $2(x - 1)^2$."
+          "type": "fill_words",
+          "prompt": "La forme factorisée de $R(x) = 2x^2 - 4x + 2$ est ___.",
+          "options": ["$2(x - 1)^2$","$2(x + 1)^2$","$(x - 1)^2$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\Delta = 0$, racine double $1$ : $R(x) = a(x - 1)^2 = 2(x - 1)^2$."
         },
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p04_q3",
@@ -1132,16 +1017,11 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p04_q5",
-          "type": "mcq",
-          "prompt": "Quelle est la forme factorisée de $V(x) = x^2 - 25$ ?",
-          "options": [
-            "$(x - 5)^2$",
-            "$(x + 5)(x - 5)$",
-            "$(x + 25)(x - 25)$",
-            "$x(x - 25)$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les zéros sont $-5$ et $5$ et $a = 1$ : la forme factorisée est $(x + 5)(x - 5)$."
+          "type": "fill_words",
+          "prompt": "La forme factorisée de $V(x) = x^2 - 25$ est ___.",
+          "options": ["$(x + 5)(x - 5)$","$(x - 5)^2$","$x(x - 25)$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Identité remarquable : $a^2 - b^2 = (a + b)(a - b)$ avec $b = 5$."
         },
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p04_q6",
@@ -1210,16 +1090,11 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "• Si $\\Delta < 0$, le polynôme n'a pas de zéro et il est toujours du signe de $a$.\nPour $P(x) = x^2 - x + 3$, le discriminant vaut $-8$ et $a = 1$ : $P(x)$ est toujours positif.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p05_q1",
-            "type": "mcq",
-            "prompt": "Quel est le signe de $P(x) = x^2 - x + 3$ pour tout réel $x$ ?",
-            "options": [
-              "Toujours négatif",
-              "Positif puis négatif",
-              "Toujours positif",
-              "Nul en un point"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le discriminant est négatif, donc $P(x)$ garde le signe de $a = 1$ : il est toujours positif."
+            "type": "fill_words",
+            "prompt": "Pour tout réel $x$, $P(x) = x^2 - x + 3$ est ___.",
+            "options": ["toujours positif","toujours négatif","nul en un point"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\Delta = 1 - 12 < 0$ : $P(x)$ a toujours le signe de $a = 1$, positif."
           }
         },
         {
@@ -1252,16 +1127,11 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "• Si $\\Delta > 0$, avec deux zéros $x_1 < x_2$, le polynôme est du signe de $a$ à l'extérieur des zéros et du signe contraire de $a$ à l'intérieur.\nPour $Q(x) = -x^2 + x + 2$, les zéros sont $-1$ et $2$, et $a = -1$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p05_q3",
-            "type": "mcq",
-            "prompt": "Quel est le signe de $Q(x) = -x^2 + x + 2$ pour $x$ dans l'intervalle $]-1 ; 2[$ ?",
-            "options": [
-              "Négatif",
-              "Nul",
-              "Le signe de $a$",
-              "Positif"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "À l'intérieur des zéros, le signe est contraire à celui de $a = -1$ : $Q(x)$ est positif sur $]-1 ; 2[$."
+            "type": "true_false",
+            "prompt": "Pour $x$ dans $]-1 ; 2[$, $Q(x) = -x^2 + x + 2$ est positif.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : entre les racines $-1$ et $2$, $Q(x)$ a le signe contraire de $a = -1$."
           }
         },
         {
@@ -1315,16 +1185,11 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "• Méthode de la leçon : calculer le discriminant, placer les zéros éventuels sur la ligne des $x$, puis remplir le signe selon le cas.\nLa première étape est donc toujours le calcul de $\\Delta$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p05_q6",
-            "type": "mcq",
-            "prompt": "Quelle est la première étape pour déterminer le signe d'un polynôme du second degré ?",
-            "options": [
-              "Tracer sa courbe",
-              "Résoudre $P(x) > 0$",
-              "Calculer son discriminant",
-              "Remplacer $x$ par $0$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "La méthode de la leçon commence par le calcul du discriminant $\\Delta = b^2 - 4ac$, qui indique le cas de signe."
+            "type": "fill_words",
+            "prompt": "Pour trouver le signe d'un polynôme du second degré, on commence par calculer son ___.",
+            "options": ["discriminant","maximum","coefficient $c$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Le signe de $\\Delta$ dit s'il y a des racines, puis on utilise le signe de $a$."
           }
         },
         {
@@ -1363,16 +1228,11 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p05_q1",
-          "type": "mcq",
-          "prompt": "Quel est le signe de $P(x) = x^2 - x + 3$ pour tout réel $x$ ?",
-          "options": [
-            "Toujours négatif",
-            "Positif puis négatif",
-            "Toujours positif",
-            "Nul en un point"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le discriminant est négatif, donc $P(x)$ garde le signe de $a = 1$ : il est toujours positif."
+          "type": "fill_words",
+          "prompt": "Pour tout réel $x$, $P(x) = x^2 - x + 3$ est ___.",
+          "options": ["toujours positif","toujours négatif","nul en un point"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\Delta = 1 - 12 < 0$ : $P(x)$ a toujours le signe de $a = 1$, positif."
         },
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p05_q2",
@@ -1389,16 +1249,11 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p05_q3",
-          "type": "mcq",
-          "prompt": "Quel est le signe de $Q(x) = -x^2 + x + 2$ pour $x$ dans l'intervalle $]-1 ; 2[$ ?",
-          "options": [
-            "Négatif",
-            "Nul",
-            "Le signe de $a$",
-            "Positif"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "À l'intérieur des zéros, le signe est contraire à celui de $a = -1$ : $Q(x)$ est positif sur $]-1 ; 2[$."
+          "type": "true_false",
+          "prompt": "Pour $x$ dans $]-1 ; 2[$, $Q(x) = -x^2 + x + 2$ est positif.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : entre les racines $-1$ et $2$, $Q(x)$ a le signe contraire de $a = -1$."
         },
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p05_q4",
@@ -1428,16 +1283,11 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p05_q6",
-          "type": "mcq",
-          "prompt": "Quelle est la première étape pour déterminer le signe d'un polynôme du second degré ?",
-          "options": [
-            "Tracer sa courbe",
-            "Résoudre $P(x) > 0$",
-            "Calculer son discriminant",
-            "Remplacer $x$ par $0$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "La méthode de la leçon commence par le calcul du discriminant $\\Delta = b^2 - 4ac$, qui indique le cas de signe."
+          "type": "fill_words",
+          "prompt": "Pour trouver le signe d'un polynôme du second degré, on commence par calculer son ___.",
+          "options": ["discriminant","maximum","coefficient $c$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Le signe de $\\Delta$ dit s'il y a des racines, puis on utilise le signe de $a$."
         },
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p05_relier",
@@ -1535,16 +1385,11 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "• Exemple de la leçon : pour $-x^2 + 10x - 25 \\geq 0$, le discriminant est nul et le polynôme est négatif sauf en son zéro $5$, où il vaut $0$.\nL'inégalité large n'est donc vérifiée qu'en un seul point.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p06_q3",
-            "type": "mcq",
-            "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de l'inéquation $-x^2 + 10x - 25 \\geq 0$ ?",
-            "options": [
-              "$\\mathbb{R}$",
-              "L'ensemble vide",
-              "$\\{5\\}$",
-              "$[5 ; +\\infty[$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le polynôme est négatif partout sauf en $5$ où il est nul : seule la valeur $5$ vérifie l'inégalité large."
+            "type": "fill_words",
+            "prompt": "L'ensemble des solutions de $-x^2 + 10x - 25 \\geq 0$ est ___.",
+            "options": ["$\\{5\\}$","$\\mathbb{R}$","$[5 ; +\\infty[$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$-x^2 + 10x - 25 = -(x - 5)^2$ est négatif, et nul seulement pour $x = 5$."
           }
         },
         {
@@ -1577,16 +1422,11 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "• Piège : avec une inégalité stricte comme $R(x) < 0$, les zéros du polynôme ne sont pas solutions, car $R(x)$ y vaut $0$ et non un nombre strictement négatif.\nLes intervalles de solutions sont donc ouverts en $-1$ et en $2$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p06_q5",
-            "type": "mcq",
-            "prompt": "Les nombres $-1$ et $2$ sont-ils solutions de l'inéquation $-x^2 + x + 2 < 0$ ?",
-            "options": [
-              "Oui, tous les deux",
-              "Oui, seulement $-1$",
-              "Oui, seulement $2$",
-              "Non, aucun des deux"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "En $-1$ et en $2$, le polynôme vaut $0$, qui ne vérifie pas l'inégalité stricte $R(x) < 0$."
+            "type": "true_false",
+            "prompt": "Les nombres $-1$ et $2$ sont solutions de l'inéquation $-x^2 + x + 2 < 0$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : en $-1$ et en $2$, le polynôme vaut $0$, et l'inégalité est stricte."
           }
         },
         {
@@ -1598,16 +1438,11 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "• Exemple : pour $P(x) = -x^2 + 3x + 4$, le discriminant vaut $25$ et les zéros sont $-1$ et $4$.\nComme $a = -1$, $P(x)$ est positif entre les zéros et négatif à l'extérieur.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p06_q6",
-            "type": "mcq",
-            "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de l'inéquation $-x^2 + 3x + 4 > 0$ ?",
-            "options": [
-              "$]-\\infty ; -1[ \\cup ]4 ; +\\infty[$",
-              "$]-1 ; 4[$",
-              "$[-1 ; 4]$",
-              "$\\{-1 ; 4\\}$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le polynôme est positif à l'intérieur de ses zéros $-1$ et $4$, car son signe y est contraire à celui de $a = -1$."
+            "type": "fill_words",
+            "prompt": "L'ensemble des solutions de $-x^2 + 3x + 4 > 0$ est ___.",
+            "options": ["$]-1 ; 4[$","$[-1 ; 4]$","$\\{-1 ; 4\\}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Racines $-1$ et $4$ ; avec $a = -1$, le polynôme est positif entre les racines, bornes exclues."
           }
         },
         {
@@ -1672,16 +1507,11 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p06_q3",
-          "type": "mcq",
-          "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de l'inéquation $-x^2 + 10x - 25 \\geq 0$ ?",
-          "options": [
-            "$\\mathbb{R}$",
-            "L'ensemble vide",
-            "$\\{5\\}$",
-            "$[5 ; +\\infty[$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le polynôme est négatif partout sauf en $5$ où il est nul : seule la valeur $5$ vérifie l'inégalité large."
+          "type": "fill_words",
+          "prompt": "L'ensemble des solutions de $-x^2 + 10x - 25 \\geq 0$ est ___.",
+          "options": ["$\\{5\\}$","$\\mathbb{R}$","$[5 ; +\\infty[$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$-x^2 + 10x - 25 = -(x - 5)^2$ est négatif, et nul seulement pour $x = 5$."
         },
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p06_q4",
@@ -1698,29 +1528,19 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p06_q5",
-          "type": "mcq",
-          "prompt": "Les nombres $-1$ et $2$ sont-ils solutions de l'inéquation $-x^2 + x + 2 < 0$ ?",
-          "options": [
-            "Oui, tous les deux",
-            "Oui, seulement $-1$",
-            "Oui, seulement $2$",
-            "Non, aucun des deux"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "En $-1$ et en $2$, le polynôme vaut $0$, qui ne vérifie pas l'inégalité stricte $R(x) < 0$."
+          "type": "true_false",
+          "prompt": "Les nombres $-1$ et $2$ sont solutions de l'inéquation $-x^2 + x + 2 < 0$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : en $-1$ et en $2$, le polynôme vaut $0$, et l'inégalité est stricte."
         },
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p06_q6",
-          "type": "mcq",
-          "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de l'inéquation $-x^2 + 3x + 4 > 0$ ?",
-          "options": [
-            "$]-\\infty ; -1[ \\cup ]4 ; +\\infty[$",
-            "$]-1 ; 4[$",
-            "$[-1 ; 4]$",
-            "$\\{-1 ; 4\\}$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le polynôme est positif à l'intérieur de ses zéros $-1$ et $4$, car son signe y est contraire à celui de $a = -1$."
+          "type": "fill_words",
+          "prompt": "L'ensemble des solutions de $-x^2 + 3x + 4 > 0$ est ___.",
+          "options": ["$]-1 ; 4[$","$[-1 ; 4]$","$\\{-1 ; 4\\}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Racines $-1$ et $4$ ; avec $a = -1$, le polynôme est positif entre les racines, bornes exclues."
         },
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p06_relier",
@@ -1782,16 +1602,11 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "• Méthode de la leçon : pour résoudre une équation du type $\\frac{ax + b}{cx + d} = 0$, on cherche d'abord la contrainte sur l'inconnue.\nLe dénominateur ne doit pas s'annuler : pour $\\frac{x - 1}{2x - 1}$, il faut $x \\neq \\frac{1}{2}$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p07_q1",
-            "type": "mcq",
-            "prompt": "Quelle est la contrainte sur l'inconnue pour l'équation $\\frac{x - 1}{2x - 1} = 0$ ?",
-            "options": [
-              "$x \\neq \\frac{1}{2}$",
-              "$x \\neq 1$",
-              "$x \\neq 0$",
-              "Aucune contrainte"
-            ],
+            "type": "fill_words",
+            "prompt": "Pour l'équation $\\frac{x - 1}{2x - 1} = 0$, la contrainte sur l'inconnue est ___.",
+            "options": ["$x \\neq \\frac{1}{2}$","$x \\neq 1$","$x \\neq 0$"],
             "correctAnswerIndex": 0,
-            "explanation": "Le dénominateur $2x - 1$ s'annule pour $x = \\frac{1}{2}$ : cette valeur est interdite."
+            "explanation": "Le dénominateur $2x - 1$ ne doit pas être nul."
           }
         },
         {
@@ -1824,16 +1639,11 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "• Exemple de la leçon : pour $\\frac{x - 1}{2x - 1} = 0$, la contrainte est $x \\neq \\frac{1}{2}$ et le numérateur s'annule en $x = 1$.\nComme $1 \\neq \\frac{1}{2}$, la valeur obtenue est bien solution.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p07_q3",
-            "type": "mcq",
-            "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de l'équation $\\frac{x - 1}{2x - 1} = 0$ ?",
-            "options": [
-              "$\\{\\frac{1}{2}\\}$",
-              "$\\{1\\}$",
-              "L'ensemble vide",
-              "$\\{1 ; \\frac{1}{2}\\}$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le numérateur s'annule en $1$, valeur différente de la valeur interdite $\\frac{1}{2}$ : la solution est $1$."
+            "type": "fill_words",
+            "prompt": "L'ensemble des solutions de $\\frac{x - 1}{2x - 1} = 0$ est ___.",
+            "options": ["$\\{1\\}$","$\\{\\frac{1}{2}\\}$","$\\{1 ; \\frac{1}{2}\\}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Un quotient est nul si son numérateur l'est : $x = 1$, qui respecte $x \\neq \\frac{1}{2}$."
           }
         },
         {
@@ -1845,16 +1655,11 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "• Piège de la leçon : pour $\\frac{3x - 9}{3 - x} = 0$, la contrainte est $x \\neq 3$ et le numérateur s'annule en $x = 3$.\nLa seule candidate est la valeur interdite : l'équation n'a aucune solution.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p07_q4",
-            "type": "mcq",
-            "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de l'équation $\\frac{3x - 9}{3 - x} = 0$ ?",
-            "options": [
-              "$\\{3\\}$",
-              "$\\{0\\}$",
-              "$\\{-3\\}$",
-              "L'ensemble vide"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le numérateur donne $x = 3$, mais $3$ est la valeur interdite par le dénominateur : aucune solution."
+            "type": "true_false",
+            "prompt": "L'équation $\\frac{3x - 9}{3 - x} = 0$ n'a aucune solution dans $\\mathbb{R}$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le numérateur s'annule pour $x = 3$, mais $3$ annule aussi le dénominateur."
           }
         },
         {
@@ -1935,16 +1740,11 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p07_q1",
-          "type": "mcq",
-          "prompt": "Quelle est la contrainte sur l'inconnue pour l'équation $\\frac{x - 1}{2x - 1} = 0$ ?",
-          "options": [
-            "$x \\neq \\frac{1}{2}$",
-            "$x \\neq 1$",
-            "$x \\neq 0$",
-            "Aucune contrainte"
-          ],
+          "type": "fill_words",
+          "prompt": "Pour l'équation $\\frac{x - 1}{2x - 1} = 0$, la contrainte sur l'inconnue est ___.",
+          "options": ["$x \\neq \\frac{1}{2}$","$x \\neq 1$","$x \\neq 0$"],
           "correctAnswerIndex": 0,
-          "explanation": "Le dénominateur $2x - 1$ s'annule pour $x = \\frac{1}{2}$ : cette valeur est interdite."
+          "explanation": "Le dénominateur $2x - 1$ ne doit pas être nul."
         },
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p07_q2",
@@ -1961,29 +1761,19 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p07_q3",
-          "type": "mcq",
-          "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de l'équation $\\frac{x - 1}{2x - 1} = 0$ ?",
-          "options": [
-            "$\\{\\frac{1}{2}\\}$",
-            "$\\{1\\}$",
-            "L'ensemble vide",
-            "$\\{1 ; \\frac{1}{2}\\}$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le numérateur s'annule en $1$, valeur différente de la valeur interdite $\\frac{1}{2}$ : la solution est $1$."
+          "type": "fill_words",
+          "prompt": "L'ensemble des solutions de $\\frac{x - 1}{2x - 1} = 0$ est ___.",
+          "options": ["$\\{1\\}$","$\\{\\frac{1}{2}\\}$","$\\{1 ; \\frac{1}{2}\\}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Un quotient est nul si son numérateur l'est : $x = 1$, qui respecte $x \\neq \\frac{1}{2}$."
         },
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p07_q4",
-          "type": "mcq",
-          "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de l'équation $\\frac{3x - 9}{3 - x} = 0$ ?",
-          "options": [
-            "$\\{3\\}$",
-            "$\\{0\\}$",
-            "$\\{-3\\}$",
-            "L'ensemble vide"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le numérateur donne $x = 3$, mais $3$ est la valeur interdite par le dénominateur : aucune solution."
+          "type": "true_false",
+          "prompt": "L'équation $\\frac{3x - 9}{3 - x} = 0$ n'a aucune solution dans $\\mathbb{R}$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le numérateur s'annule pour $x = 3$, mais $3$ annule aussi le dénominateur."
         },
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p07_q5",
@@ -2065,16 +1855,11 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "• Méthode de la leçon : pour une inéquation du type $\\frac{ax + b}{cx + d} \\leq 0$ ou $\\geq 0$, on cherche d'abord la contrainte sur l'inconnue.\nPour $R(x) = \\frac{x - 1}{2x - 1}$, la contrainte est $x \\neq \\frac{1}{2}$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p08_q1",
-            "type": "mcq",
-            "prompt": "Quelle valeur est interdite pour la fraction $R(x) = \\frac{x - 1}{2x - 1}$ ?",
-            "options": [
-              "$1$",
-              "$0$",
-              "$-1$",
-              "$\\frac{1}{2}$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le dénominateur $2x - 1$ s'annule en $x = \\frac{1}{2}$ : cette valeur est interdite."
+            "type": "fill_words",
+            "prompt": "La valeur interdite de $R(x) = \\frac{x - 1}{2x - 1}$ est ___.",
+            "options": ["$\\frac{1}{2}$","$1$","$0$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$2x - 1 = 0$ pour $x = \\frac{1}{2}$."
           }
         },
         {
@@ -2107,16 +1892,11 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "• Exemple de la leçon : le tableau de signe de $R(x) = \\frac{x - 1}{2x - 1}$ montre que $R(x)$ est négatif entre $\\frac{1}{2}$ et $1$, et nul en $1$.\nL'inégalité large permet d'inclure la borne $1$, mais jamais la valeur interdite.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p08_q3",
-            "type": "mcq",
-            "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de l'inéquation $\\frac{x - 1}{2x - 1} \\leq 0$ ?",
-            "options": [
-              "$]\\frac{1}{2} ; 1]$",
-              "$[\\frac{1}{2} ; 1]$",
-              "$]1 ; +\\infty[$",
-              "$]-\\infty ; \\frac{1}{2}[$"
-            ],
+            "type": "fill_words",
+            "prompt": "L'ensemble des solutions de $\\frac{x - 1}{2x - 1} \\leq 0$ est ___.",
+            "options": ["$]\\frac{1}{2} ; 1]$","$[\\frac{1}{2} ; 1]$","$]1 ; +\\infty[$"],
             "correctAnswerIndex": 0,
-            "explanation": "La fraction est négative sur $]\\frac{1}{2} ; 1[$ et nulle en $1$ : les solutions sont $]\\frac{1}{2} ; 1]$."
+            "explanation": "Le quotient est négatif entre $\\frac{1}{2}$ (exclu, interdit) et $1$ (inclus, il y vaut $0$)."
           }
         },
         {
@@ -2128,16 +1908,11 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "• Piège : même avec une inégalité large, la valeur qui annule le dénominateur n'est jamais solution, car la fraction n'y est pas définie.\nIci, $\\frac{1}{2}$ reste exclue de l'ensemble des solutions.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p08_q4",
-            "type": "mcq",
-            "prompt": "La valeur $\\frac{1}{2}$ est-elle solution de l'inéquation $\\frac{x - 1}{2x - 1} \\leq 0$ ?",
-            "options": [
-              "Oui, car l'inégalité est large",
-              "Oui, car le numérateur y est négatif",
-              "Non, car la fraction n'y est pas définie",
-              "Non, car le numérateur y est positif"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "En $\\frac{1}{2}$, le dénominateur s'annule : la fraction n'existe pas, donc cette valeur ne peut pas être solution."
+            "type": "true_false",
+            "prompt": "La valeur $\\frac{1}{2}$ est solution de l'inéquation $\\frac{x - 1}{2x - 1} \\leq 0$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : en $\\frac{1}{2}$ le dénominateur est nul, la fraction n'existe pas."
           }
         },
         {
@@ -2218,16 +1993,11 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p08_q1",
-          "type": "mcq",
-          "prompt": "Quelle valeur est interdite pour la fraction $R(x) = \\frac{x - 1}{2x - 1}$ ?",
-          "options": [
-            "$1$",
-            "$0$",
-            "$-1$",
-            "$\\frac{1}{2}$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le dénominateur $2x - 1$ s'annule en $x = \\frac{1}{2}$ : cette valeur est interdite."
+          "type": "fill_words",
+          "prompt": "La valeur interdite de $R(x) = \\frac{x - 1}{2x - 1}$ est ___.",
+          "options": ["$\\frac{1}{2}$","$1$","$0$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$2x - 1 = 0$ pour $x = \\frac{1}{2}$."
         },
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p08_q2",
@@ -2244,29 +2014,19 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p08_q3",
-          "type": "mcq",
-          "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de l'inéquation $\\frac{x - 1}{2x - 1} \\leq 0$ ?",
-          "options": [
-            "$]\\frac{1}{2} ; 1]$",
-            "$[\\frac{1}{2} ; 1]$",
-            "$]1 ; +\\infty[$",
-            "$]-\\infty ; \\frac{1}{2}[$"
-          ],
+          "type": "fill_words",
+          "prompt": "L'ensemble des solutions de $\\frac{x - 1}{2x - 1} \\leq 0$ est ___.",
+          "options": ["$]\\frac{1}{2} ; 1]$","$[\\frac{1}{2} ; 1]$","$]1 ; +\\infty[$"],
           "correctAnswerIndex": 0,
-          "explanation": "La fraction est négative sur $]\\frac{1}{2} ; 1[$ et nulle en $1$ : les solutions sont $]\\frac{1}{2} ; 1]$."
+          "explanation": "Le quotient est négatif entre $\\frac{1}{2}$ (exclu, interdit) et $1$ (inclus, il y vaut $0$)."
         },
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p08_q4",
-          "type": "mcq",
-          "prompt": "La valeur $\\frac{1}{2}$ est-elle solution de l'inéquation $\\frac{x - 1}{2x - 1} \\leq 0$ ?",
-          "options": [
-            "Oui, car l'inégalité est large",
-            "Oui, car le numérateur y est négatif",
-            "Non, car la fraction n'y est pas définie",
-            "Non, car le numérateur y est positif"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "En $\\frac{1}{2}$, le dénominateur s'annule : la fraction n'existe pas, donc cette valeur ne peut pas être solution."
+          "type": "true_false",
+          "prompt": "La valeur $\\frac{1}{2}$ est solution de l'inéquation $\\frac{x - 1}{2x - 1} \\leq 0$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : en $\\frac{1}{2}$ le dénominateur est nul, la fraction n'existe pas."
         },
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p08_q5",

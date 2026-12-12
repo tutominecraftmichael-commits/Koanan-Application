@@ -54,16 +54,11 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Rappel de la leçon : pour une série regroupée en classes, l'amplitude de la classe $[x_1 ; x_2[$ est $x_2 - x_1$ et son centre est $c_1 = \\frac{x_1 + x_2}{2}$.\nExemple : la classe $[1 ; 5[$ a pour amplitude $4$ et pour centre $3$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l06_statistiques_p01_q1",
-            "type": "mcq",
-            "prompt": "Quelle est l'amplitude de la classe $[1 ; 5[$ ?",
-            "options": [
-              "$3$",
-              "$5$",
-              "$4$",
-              "$6$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "L'amplitude est la différence des bornes : $5 - 1 = 4$."
+            "type": "fill_words",
+            "prompt": "L'amplitude de la classe $[1 ; 5[$ est ___.",
+            "options": ["$4$","$5$","$3$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Amplitude = borne supérieure − borne inférieure = $5 - 1 = 4$."
           }
         },
         {
@@ -75,16 +70,11 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Méthode : le centre d'une classe est la moyenne de ses deux bornes.\nPour la classe $[5 ; 8[$ de l'exemple, le centre est la moyenne de $5$ et de $8$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l06_statistiques_p01_q2",
-            "type": "mcq",
-            "prompt": "Quel est le centre de la classe $[5 ; 8[$ ?",
-            "options": [
-              "$6{,}5$",
-              "$5$",
-              "$8$",
-              "$3$"
-            ],
+            "type": "true_false",
+            "prompt": "Le centre de la classe $[5 ; 8[$ est $6{,}5$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "Le centre est $\\frac{5 + 8}{2} = 6{,}5$."
+            "explanation": "Vrai : centre = $\\frac{5 + 8}{2} = 6{,}5$."
           }
         },
         {
@@ -159,16 +149,11 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Les effectifs de l'exemple sont $12$, $28$, $32$, $24$ et $8$ pour les cinq classes.\nLeur somme donne l'effectif total $N$ de la série, utilisé dans tous les calculs de position et de dispersion.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l06_statistiques_p01_q6",
-            "type": "mcq",
-            "prompt": "Une série statistique est regroupée en cinq classes d'effectifs $12$, $28$, $32$, $24$ et $8$. Quel est l'effectif total $N$ de la série ?",
-            "options": [
-              "$96$",
-              "$100$",
-              "$104$",
-              "$112$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "On additionne : $12 + 28 + 32 + 24 + 8 = 104$."
+            "type": "fill_words",
+            "prompt": "Une série en cinq classes d'effectifs $12$, $28$, $32$, $24$ et $8$ a pour effectif total $N =$ ___.",
+            "options": ["$104$","$100$","$96$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$12 + 28 + 32 + 24 + 8 = 104$."
           }
         },
         {
@@ -207,29 +192,19 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p01_q1",
-          "type": "mcq",
-          "prompt": "Quelle est l'amplitude de la classe $[1 ; 5[$ ?",
-          "options": [
-            "$3$",
-            "$5$",
-            "$4$",
-            "$6$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "L'amplitude est la différence des bornes : $5 - 1 = 4$."
+          "type": "fill_words",
+          "prompt": "L'amplitude de la classe $[1 ; 5[$ est ___.",
+          "options": ["$4$","$5$","$3$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Amplitude = borne supérieure − borne inférieure = $5 - 1 = 4$."
         },
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p01_q2",
-          "type": "mcq",
-          "prompt": "Quel est le centre de la classe $[5 ; 8[$ ?",
-          "options": [
-            "$6{,}5$",
-            "$5$",
-            "$8$",
-            "$3$"
-          ],
+          "type": "true_false",
+          "prompt": "Le centre de la classe $[5 ; 8[$ est $6{,}5$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Le centre est $\\frac{5 + 8}{2} = 6{,}5$."
+          "explanation": "Vrai : centre = $\\frac{5 + 8}{2} = 6{,}5$."
         },
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p01_q3",
@@ -272,16 +247,11 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p01_q6",
-          "type": "mcq",
-          "prompt": "Une série statistique est regroupée en cinq classes d'effectifs $12$, $28$, $32$, $24$ et $8$. Quel est l'effectif total $N$ de la série ?",
-          "options": [
-            "$96$",
-            "$100$",
-            "$104$",
-            "$112$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "On additionne : $12 + 28 + 32 + 24 + 8 = 104$."
+          "type": "fill_words",
+          "prompt": "Une série en cinq classes d'effectifs $12$, $28$, $32$, $24$ et $8$ a pour effectif total $N =$ ___.",
+          "options": ["$104$","$100$","$96$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$12 + 28 + 32 + 24 + 8 = 104$."
         },
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p01_relier",
@@ -364,16 +334,11 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Cas particulier de la leçon : si toutes les classes ont la même amplitude, alors une classe modale est une classe dont l'effectif est maximal.\nComparer les densités revient alors à comparer les effectifs.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l06_statistiques_p02_q2",
-            "type": "mcq",
-            "prompt": "Si toutes les classes ont la même amplitude, comment repère-t-on la classe modale ?",
-            "options": [
-              "Par le plus petit effectif",
-              "Par le plus grand centre",
-              "Par la plus grande borne",
-              "Par l'effectif maximal"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "À amplitudes égales, la densité maximale correspond à l'effectif maximal."
+            "type": "fill_words",
+            "prompt": "Si toutes les classes ont la même amplitude, la classe modale est celle qui a le plus grand ___.",
+            "options": ["effectif","centre","nombre de bornes"],
+            "correctAnswerIndex": 0,
+            "explanation": "À amplitudes égales, la densité la plus forte correspond à l'effectif le plus grand."
           }
         },
         {
@@ -385,16 +350,11 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• La moyenne d'une série statistique regroupée en classes, notée $\\bar{x}$, est donnée par $\\bar{x} = \\frac{1}{N}(n_1 c_1 + n_2 c_2 + \\ldots + n_p c_p)$, où les $c_i$ sont les centres des classes.\nEn utilisant les fréquences, on a aussi $\\bar{x} = f_1 c_1 + f_2 c_2 + \\ldots + f_p c_p$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l06_statistiques_p02_q3",
-            "type": "mcq",
-            "prompt": "Dans la formule de la moyenne d'une série en classes, que représentent les nombres $c_i$ ?",
-            "options": [
-              "Les amplitudes des classes",
-              "Les effectifs cumulés",
-              "Les centres des classes",
-              "Les densités des classes"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Chaque classe est représentée par son centre dans le calcul de la moyenne."
+            "type": "true_false",
+            "prompt": "Dans la formule de la moyenne d'une série en classes, les nombres $c_i$ sont les amplitudes des classes.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : les $c_i$ sont les centres des classes, qui représentent chaque classe."
           }
         },
         {
@@ -427,16 +387,11 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Exemple : pour les classes $[1 ; 5[$, $[5 ; 8[$, $[8 ; 13[$, $[13 ; 14[$ et $[14 ; 21[$, d'effectifs $12$, $28$, $32$, $24$ et $8$, la somme des produits effectifs par centres vaut $1018$ pour un effectif total de $104$.\nLa moyenne de la série s'en déduit par une division.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l06_statistiques_p02_q5",
-            "type": "mcq",
-            "prompt": "Dans une série regroupée en classes, d'effectif total $104$, la somme des produits des effectifs par les centres vaut $1018$. Que vaut la moyenne de la série ?",
-            "options": [
-              "$10{,}5$",
-              "$13{,}5$",
-              "$104$",
-              "$9{,}79$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "On divise la somme des produits par l'effectif total : $\\frac{1018}{104} \\approx 9{,}79$."
+            "type": "fill_words",
+            "prompt": "Effectif total $104$, somme des produits effectif × centre $1018$ : la moyenne vaut environ ___.",
+            "options": ["$9{,}79$","$10{,}5$","$13{,}5$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Moyenne = $\\frac{1018}{104} \\approx 9{,}79$."
           }
         },
         {
@@ -509,29 +464,19 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p02_q2",
-          "type": "mcq",
-          "prompt": "Si toutes les classes ont la même amplitude, comment repère-t-on la classe modale ?",
-          "options": [
-            "Par le plus petit effectif",
-            "Par le plus grand centre",
-            "Par la plus grande borne",
-            "Par l'effectif maximal"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "À amplitudes égales, la densité maximale correspond à l'effectif maximal."
+          "type": "fill_words",
+          "prompt": "Si toutes les classes ont la même amplitude, la classe modale est celle qui a le plus grand ___.",
+          "options": ["effectif","centre","nombre de bornes"],
+          "correctAnswerIndex": 0,
+          "explanation": "À amplitudes égales, la densité la plus forte correspond à l'effectif le plus grand."
         },
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p02_q3",
-          "type": "mcq",
-          "prompt": "Dans la formule de la moyenne d'une série en classes, que représentent les nombres $c_i$ ?",
-          "options": [
-            "Les amplitudes des classes",
-            "Les effectifs cumulés",
-            "Les centres des classes",
-            "Les densités des classes"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Chaque classe est représentée par son centre dans le calcul de la moyenne."
+          "type": "true_false",
+          "prompt": "Dans la formule de la moyenne d'une série en classes, les nombres $c_i$ sont les amplitudes des classes.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : les $c_i$ sont les centres des classes, qui représentent chaque classe."
         },
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p02_q4",
@@ -548,16 +493,11 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p02_q5",
-          "type": "mcq",
-          "prompt": "Dans une série regroupée en classes, d'effectif total $104$, la somme des produits des effectifs par les centres vaut $1018$. Que vaut la moyenne de la série ?",
-          "options": [
-            "$10{,}5$",
-            "$13{,}5$",
-            "$104$",
-            "$9{,}79$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "On divise la somme des produits par l'effectif total : $\\frac{1018}{104} \\approx 9{,}79$."
+          "type": "fill_words",
+          "prompt": "Effectif total $104$, somme des produits effectif × centre $1018$ : la moyenne vaut environ ___.",
+          "options": ["$9{,}79$","$10{,}5$","$13{,}5$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Moyenne = $\\frac{1018}{104} \\approx 9{,}79$."
         },
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p02_q6",
@@ -632,16 +572,11 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Définition : la médiane d'une série statistique continue est un nombre qui sépare les valeurs ordonnées de la série en deux familles de même effectif.\nAutrement dit, au moins $50$ pour cent des individus ont une valeur supérieure ou égale à la médiane $M$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l06_statistiques_p03_q1",
-            "type": "mcq",
-            "prompt": "Que partage la médiane d'une série statistique continue ?",
-            "options": [
-              "Les valeurs ordonnées en deux familles de même effectif",
-              "Les valeurs en deux familles d'effectifs différents",
-              "Les classes en deux groupes d'amplitudes égales",
-              "L'effectif total en classes modales"
-            ],
+            "type": "true_false",
+            "prompt": "La médiane partage les valeurs ordonnées d'une série en deux familles de même effectif.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "Par définition, la médiane sépare les valeurs ordonnées en deux familles de même effectif."
+            "explanation": "Vrai : la moitié des valeurs est en dessous de la médiane, l'autre moitié au-dessus."
           }
         },
         {
@@ -653,16 +588,11 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Graphiquement, la médiane est l'abscisse du point de la courbe cumulative des effectifs dont l'ordonnée est la moitié de l'effectif total, soit $\\frac{N}{2}$.\nAvec les fréquences cumulées, l'ordonnée correspondante est $0{,}5$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l06_statistiques_p03_q2",
-            "type": "mcq",
-            "prompt": "Pour $N = 104$, quelle ordonnée du polygone des effectifs cumulés croissants donne la médiane ?",
-            "options": [
-              "$104$",
-              "$26$",
-              "$52$",
-              "$78$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "La médiane correspond à la moitié de l'effectif total : $\\frac{104}{2} = 52$."
+            "type": "fill_words",
+            "prompt": "Pour $N = 104$, on lit la médiane sur le polygone des effectifs cumulés croissants à l'ordonnée ___.",
+            "options": ["$52$","$26$","$104$"],
+            "correctAnswerIndex": 0,
+            "explanation": "La médiane correspond à la moitié de l'effectif : $\\frac{104}{2} = 52$."
           }
         },
         {
@@ -695,16 +625,11 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Par interpolation linéaire, on écrit la proportionnalité $\\frac{M_e - 8}{13 - 8} = \\frac{52 - 40}{72 - 40}$ dans la classe de la médiane.\nCette égalité permet de calculer une valeur précise de la médiane.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l06_statistiques_p03_q4",
-            "type": "mcq",
-            "prompt": "Une série a pour effectif total $104$. Sa médiane est dans la classe $[8 ; 13[$, où les effectifs cumulés passent de $40$ à $72$. Par interpolation linéaire, $\\frac{M_e - 8}{13 - 8} = \\frac{52 - 40}{72 - 40}$. Que vaut la médiane ?",
-            "options": [
-              "$9$ exactement, sans calcul",
-              "Environ $10{,}5$",
-              "Environ $13$",
-              "Environ $9{,}87$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "L'interpolation dans la classe $[8 ; 13[$ donne une médiane d'environ $9{,}87$."
+            "type": "fill_words",
+            "prompt": "Avec $\\frac{M_e - 8}{13 - 8} = \\frac{52 - 40}{72 - 40}$, la médiane vaut environ ___.",
+            "options": ["$9{,}87$","$10{,}5$","$13$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$M_e = 8 + 5 \\times \\frac{12}{32} = 8 + 1{,}875 \\approx 9{,}87$."
           }
         },
         {
@@ -785,29 +710,19 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p03_q1",
-          "type": "mcq",
-          "prompt": "Que partage la médiane d'une série statistique continue ?",
-          "options": [
-            "Les valeurs ordonnées en deux familles de même effectif",
-            "Les valeurs en deux familles d'effectifs différents",
-            "Les classes en deux groupes d'amplitudes égales",
-            "L'effectif total en classes modales"
-          ],
+          "type": "true_false",
+          "prompt": "La médiane partage les valeurs ordonnées d'une série en deux familles de même effectif.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Par définition, la médiane sépare les valeurs ordonnées en deux familles de même effectif."
+          "explanation": "Vrai : la moitié des valeurs est en dessous de la médiane, l'autre moitié au-dessus."
         },
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p03_q2",
-          "type": "mcq",
-          "prompt": "Pour $N = 104$, quelle ordonnée du polygone des effectifs cumulés croissants donne la médiane ?",
-          "options": [
-            "$104$",
-            "$26$",
-            "$52$",
-            "$78$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "La médiane correspond à la moitié de l'effectif total : $\\frac{104}{2} = 52$."
+          "type": "fill_words",
+          "prompt": "Pour $N = 104$, on lit la médiane sur le polygone des effectifs cumulés croissants à l'ordonnée ___.",
+          "options": ["$52$","$26$","$104$"],
+          "correctAnswerIndex": 0,
+          "explanation": "La médiane correspond à la moitié de l'effectif : $\\frac{104}{2} = 52$."
         },
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p03_q3",
@@ -824,16 +739,11 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p03_q4",
-          "type": "mcq",
-          "prompt": "Une série a pour effectif total $104$. Sa médiane est dans la classe $[8 ; 13[$, où les effectifs cumulés passent de $40$ à $72$. Par interpolation linéaire, $\\frac{M_e - 8}{13 - 8} = \\frac{52 - 40}{72 - 40}$. Que vaut la médiane ?",
-          "options": [
-            "$9$ exactement, sans calcul",
-            "Environ $10{,}5$",
-            "Environ $13$",
-            "Environ $9{,}87$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "L'interpolation dans la classe $[8 ; 13[$ donne une médiane d'environ $9{,}87$."
+          "type": "fill_words",
+          "prompt": "Avec $\\frac{M_e - 8}{13 - 8} = \\frac{52 - 40}{72 - 40}$, la médiane vaut environ ___.",
+          "options": ["$9{,}87$","$10{,}5$","$13$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$M_e = 8 + 5 \\times \\frac{12}{32} = 8 + 1{,}875 \\approx 9{,}87$."
         },
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p03_q5",
@@ -915,16 +825,11 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Définitions : le premier quartile $Q_1$ est la valeur telle que $25$ pour cent des valeurs sont inférieures ou égales à $Q_1$ ; le deuxième quartile $Q_2$ est la médiane ; le troisième quartile $Q_3$ est la valeur telle que $75$ pour cent des valeurs sont inférieures ou égales à $Q_3$.\nLes valeurs de la série sont supposées ordonnées.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l06_statistiques_p04_q1",
-            "type": "mcq",
-            "prompt": "À quelle caractéristique le deuxième quartile $Q_2$ correspond-il ?",
-            "options": [
-              "À la moyenne",
-              "À la classe modale",
-              "À l'écart type",
-              "À la médiane"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Par définition, le deuxième quartile est la médiane de la série."
+            "type": "fill_words",
+            "prompt": "Le deuxième quartile $Q_2$ correspond à ___.",
+            "options": ["la médiane","la moyenne","l'écart type"],
+            "correctAnswerIndex": 0,
+            "explanation": "$Q_2$ partage la série en deux moitiés : c'est la médiane."
           }
         },
         {
@@ -936,16 +841,11 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Graphiquement, $Q_1$ correspond à $25$ pour cent de l'effectif sur le polygone des effectifs cumulés croissants, et $Q_3$ à $75$ pour cent de l'effectif.\nPour $N = 104$, ces rangs sont $26$ et $78$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l06_statistiques_p04_q2",
-            "type": "mcq",
-            "prompt": "Pour $N = 104$, quel rang correspond au troisième quartile $Q_3$ ?",
-            "options": [
-              "$26$",
-              "$78$",
-              "$52$",
-              "$104$"
-            ],
+            "type": "true_false",
+            "prompt": "Pour $N = 104$, le rang du troisième quartile $Q_3$ est $52$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "Le troisième quartile correspond à $75$ pour cent de $104$, soit le rang $78$."
+            "explanation": "Faux : $Q_3$ correspond à 75 % de l'effectif, soit le rang $78$ ; $52$ est le rang de la médiane."
           }
         },
         {
@@ -1020,16 +920,11 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Piège : le nombre $26$ est un rang, celui du premier quartile pour $N = 104$ ; ce n'est pas la valeur de $Q_1$.\nLa valeur de $Q_1$ se trouve dans la classe repérée grâce à ce rang, ici $[5 ; 8[$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l06_statistiques_p04_q6",
-            "type": "mcq",
-            "prompt": "Dans le calcul de $Q_1$ pour $N = 104$, que représente le nombre $26$ ?",
-            "options": [
-              "La valeur de $Q_1$",
-              "L'amplitude de la classe de $Q_1$",
-              "La densité de la classe de $Q_1$",
-              "Le rang correspondant à $25$ pour cent de l'effectif"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "C'est $25$ pour cent de l'effectif total : un rang à situer dans les cumuls, pas la valeur du quartile."
+            "type": "fill_words",
+            "prompt": "Pour $N = 104$, le nombre $26$ est le rang correspondant à ___ de l'effectif, celui de $Q_1$.",
+            "options": ["25 %","50 %","75 %"],
+            "correctAnswerIndex": 0,
+            "explanation": "$104 \\times 0{,}25 = 26$."
           }
         },
         {
@@ -1068,29 +963,19 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p04_q1",
-          "type": "mcq",
-          "prompt": "À quelle caractéristique le deuxième quartile $Q_2$ correspond-il ?",
-          "options": [
-            "À la moyenne",
-            "À la classe modale",
-            "À l'écart type",
-            "À la médiane"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Par définition, le deuxième quartile est la médiane de la série."
+          "type": "fill_words",
+          "prompt": "Le deuxième quartile $Q_2$ correspond à ___.",
+          "options": ["la médiane","la moyenne","l'écart type"],
+          "correctAnswerIndex": 0,
+          "explanation": "$Q_2$ partage la série en deux moitiés : c'est la médiane."
         },
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p04_q2",
-          "type": "mcq",
-          "prompt": "Pour $N = 104$, quel rang correspond au troisième quartile $Q_3$ ?",
-          "options": [
-            "$26$",
-            "$78$",
-            "$52$",
-            "$104$"
-          ],
+          "type": "true_false",
+          "prompt": "Pour $N = 104$, le rang du troisième quartile $Q_3$ est $52$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "Le troisième quartile correspond à $75$ pour cent de $104$, soit le rang $78$."
+          "explanation": "Faux : $Q_3$ correspond à 75 % de l'effectif, soit le rang $78$ ; $52$ est le rang de la médiane."
         },
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p04_q3",
@@ -1133,16 +1018,11 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p04_q6",
-          "type": "mcq",
-          "prompt": "Dans le calcul de $Q_1$ pour $N = 104$, que représente le nombre $26$ ?",
-          "options": [
-            "La valeur de $Q_1$",
-            "L'amplitude de la classe de $Q_1$",
-            "La densité de la classe de $Q_1$",
-            "Le rang correspondant à $25$ pour cent de l'effectif"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "C'est $25$ pour cent de l'effectif total : un rang à situer dans les cumuls, pas la valeur du quartile."
+          "type": "fill_words",
+          "prompt": "Pour $N = 104$, le nombre $26$ est le rang correspondant à ___ de l'effectif, celui de $Q_1$.",
+          "options": ["25 %","50 %","75 %"],
+          "correctAnswerIndex": 0,
+          "explanation": "$104 \\times 0{,}25 = 26$."
         },
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p04_relier",
@@ -1198,16 +1078,11 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• L'histogramme d'une série regroupée en classes est constitué de rectangles juxtaposés : l'aire de chaque rectangle est proportionnelle à l'effectif, ou à la fréquence, de la classe.\nLes largeurs des rectangles sont proportionnelles aux amplitudes des classes et leurs hauteurs aux densités des classes.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l06_statistiques_p05_q1",
-            "type": "mcq",
-            "prompt": "Dans un histogramme, à quoi la hauteur de chaque rectangle est-elle proportionnelle ?",
-            "options": [
-              "À l'effectif de la classe",
-              "Au centre de la classe",
-              "À la densité de la classe",
-              "À l'effectif total"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "La leçon précise que les hauteurs sont proportionnelles aux densités des classes."
+            "type": "fill_words",
+            "prompt": "Dans un histogramme, la hauteur de chaque rectangle est proportionnelle à la ___ de la classe.",
+            "options": ["densité","fréquence cumulée","borne supérieure"],
+            "correctAnswerIndex": 0,
+            "explanation": "C'est l'aire du rectangle qui représente l'effectif ; la hauteur est donc la densité."
           }
         },
         {
@@ -1282,16 +1157,11 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• La courbe cumulative des effectifs est la représentation graphique d'une fonction qui vaut $0$ avant la première classe, qui coïncide sur chaque classe avec une fonction affine reliant les effectifs cumulés, et qui vaut $N$ après la dernière classe.\nC'est elle qui permet de déterminer graphiquement la médiane et les quartiles.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l06_statistiques_p05_q5",
-            "type": "mcq",
-            "prompt": "Que vaut la fonction de la courbe cumulative des effectifs pour $x$ supérieur ou égal à la borne finale de la dernière classe ?",
-            "options": [
-              "$N$, l'effectif total",
-              "$0$",
-              "$1$",
-              "La moitié de l'effectif total"
-            ],
+            "type": "true_false",
+            "prompt": "Pour $x$ supérieur ou égal à la borne finale de la dernière classe, la courbe cumulative des effectifs vaut $N$, l'effectif total.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "Après la dernière classe, tous les individus sont comptés : la fonction vaut $N$."
+            "explanation": "Vrai : au-delà de la dernière classe, tous les individus ont été comptés."
           }
         },
         {
@@ -1303,16 +1173,11 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Exemple : pour les classes $[2 ; 3[$, $[3 ; 4{,}5[$, $[4{,}5 ; 5{,}5[$, $[5{,}5 ; 6[$ et $[6 ; 8[$, les fréquences sont $0{,}15$, $0{,}35$, $0{,}25$, $0{,}1$ et $0{,}15$.\nLes fréquences cumulées croissantes sont donc $0{,}15$, $0{,}5$, $0{,}75$, $0{,}85$ et $1$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l06_statistiques_p05_q6",
-            "type": "mcq",
-            "prompt": "Quelle est la fréquence cumulée croissante après la troisième classe, de fréquences $0{,}15$, $0{,}35$ puis $0{,}25$ ?",
-            "options": [
-              "$0{,}25$",
-              "$0{,}5$",
-              "$0{,}75$",
-              "$1$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "On additionne les trois premières fréquences : on obtient $0{,}75$."
+            "type": "fill_words",
+            "prompt": "Avec des fréquences $0{,}15$, $0{,}35$ puis $0{,}25$, la fréquence cumulée après la troisième classe est ___.",
+            "options": ["$0{,}75$","$0{,}5$","$0{,}25$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$0{,}15 + 0{,}35 + 0{,}25 = 0{,}75$."
           }
         },
         {
@@ -1351,16 +1216,11 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p05_q1",
-          "type": "mcq",
-          "prompt": "Dans un histogramme, à quoi la hauteur de chaque rectangle est-elle proportionnelle ?",
-          "options": [
-            "À l'effectif de la classe",
-            "Au centre de la classe",
-            "À la densité de la classe",
-            "À l'effectif total"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "La leçon précise que les hauteurs sont proportionnelles aux densités des classes."
+          "type": "fill_words",
+          "prompt": "Dans un histogramme, la hauteur de chaque rectangle est proportionnelle à la ___ de la classe.",
+          "options": ["densité","fréquence cumulée","borne supérieure"],
+          "correctAnswerIndex": 0,
+          "explanation": "C'est l'aire du rectangle qui représente l'effectif ; la hauteur est donc la densité."
         },
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p05_q2",
@@ -1403,29 +1263,19 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p05_q5",
-          "type": "mcq",
-          "prompt": "Que vaut la fonction de la courbe cumulative des effectifs pour $x$ supérieur ou égal à la borne finale de la dernière classe ?",
-          "options": [
-            "$N$, l'effectif total",
-            "$0$",
-            "$1$",
-            "La moitié de l'effectif total"
-          ],
+          "type": "true_false",
+          "prompt": "Pour $x$ supérieur ou égal à la borne finale de la dernière classe, la courbe cumulative des effectifs vaut $N$, l'effectif total.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Après la dernière classe, tous les individus sont comptés : la fonction vaut $N$."
+          "explanation": "Vrai : au-delà de la dernière classe, tous les individus ont été comptés."
         },
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p05_q6",
-          "type": "mcq",
-          "prompt": "Quelle est la fréquence cumulée croissante après la troisième classe, de fréquences $0{,}15$, $0{,}35$ puis $0{,}25$ ?",
-          "options": [
-            "$0{,}25$",
-            "$0{,}5$",
-            "$0{,}75$",
-            "$1$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "On additionne les trois premières fréquences : on obtient $0{,}75$."
+          "type": "fill_words",
+          "prompt": "Avec des fréquences $0{,}15$, $0{,}35$ puis $0{,}25$, la fréquence cumulée après la troisième classe est ___.",
+          "options": ["$0{,}75$","$0{,}5$","$0{,}25$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$0{,}15 + 0{,}35 + 0{,}25 = 0{,}75$."
         },
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p05_relier",
@@ -1492,16 +1342,11 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• La variance d'une série statistique regroupée en classes, notée $V$, est donnée par $V = \\frac{1}{N}\\left[n_1 (c_1 - \\bar{x})^2 + \\ldots + n_p (c_p - \\bar{x})^2\\right]$.\nElle mesure la dispersion des valeurs autour de la moyenne.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l06_statistiques_p06_q1",
-            "type": "mcq",
-            "prompt": "Que mesure la variance d'une série statistique ?",
-            "options": [
-              "La valeur centrale de la série",
-              "La dispersion des valeurs autour de la moyenne",
-              "Le plus grand effectif",
-              "Le nombre de classes"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "La variance moyenne les écarts au carré entre les centres et la moyenne : elle mesure la dispersion."
+            "type": "fill_words",
+            "prompt": "La variance mesure la ___ des valeurs autour de la moyenne.",
+            "options": ["dispersion","valeur centrale","fréquence"],
+            "correctAnswerIndex": 0,
+            "explanation": "Plus les valeurs sont éloignées de la moyenne, plus la variance est grande."
           }
         },
         {
@@ -1534,16 +1379,11 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Exemple : pour le temps de sport hebdomadaire de $125$ élèves, les classes sont $[0 ; 20[$, $[20 ; 40[$, $[40 ; 60[$, $[60 ; 100[$, $[100 ; 140[$ et $[140 ; 200[$, d'effectifs $35$, $41$, $30$, $12$, $5$ et $2$.\nLes centres correspondants sont $10$, $30$, $50$, $80$, $120$ et $170$, et la moyenne vaut $39{,}84$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l06_statistiques_p06_q3",
-            "type": "mcq",
-            "prompt": "Le temps de sport de $125$ élèves est regroupé en classes ; l'une d'elles est $[60 ; 100[$. Quel est le centre de cette classe ?",
-            "options": [
-              "$60$",
-              "$100$",
-              "$80$",
-              "$40$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le centre est la moyenne des bornes : $80$."
+            "type": "fill_words",
+            "prompt": "Le centre de la classe $[60 ; 100[$ est ___.",
+            "options": ["$80$","$60$","$40$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\frac{60 + 100}{2} = 80$ ; $40$ est l'amplitude."
           }
         },
         {
@@ -1576,16 +1416,11 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• L'écart type d'une série statistique, noté $\\sigma$, est la racine carrée de la variance : $\\sigma = \\sqrt{V}$.\nIl a la même unité que les valeurs de la série, contrairement à la variance.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l06_statistiques_p06_q5",
-            "type": "mcq",
-            "prompt": "Que vaut l'écart type de la série du temps de sport, dont la variance est d'environ $988{,}77$ ?",
-            "options": [
-              "Environ $988{,}77$",
-              "Environ $494$",
-              "Environ $23{,}17$",
-              "Environ $31{,}44$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "L'écart type est la racine carrée de la variance : il vaut environ $31{,}44$."
+            "type": "true_false",
+            "prompt": "Si la variance d'une série vaut environ $988{,}77$, son écart type vaut environ $494$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : l'écart type est la racine carrée de la variance, $\\sqrt{988{,}77} \\approx 31{,}44$."
           }
         },
         {
@@ -1645,16 +1480,11 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p06_q1",
-          "type": "mcq",
-          "prompt": "Que mesure la variance d'une série statistique ?",
-          "options": [
-            "La valeur centrale de la série",
-            "La dispersion des valeurs autour de la moyenne",
-            "Le plus grand effectif",
-            "Le nombre de classes"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "La variance moyenne les écarts au carré entre les centres et la moyenne : elle mesure la dispersion."
+          "type": "fill_words",
+          "prompt": "La variance mesure la ___ des valeurs autour de la moyenne.",
+          "options": ["dispersion","valeur centrale","fréquence"],
+          "correctAnswerIndex": 0,
+          "explanation": "Plus les valeurs sont éloignées de la moyenne, plus la variance est grande."
         },
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p06_q2",
@@ -1671,16 +1501,11 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p06_q3",
-          "type": "mcq",
-          "prompt": "Le temps de sport de $125$ élèves est regroupé en classes ; l'une d'elles est $[60 ; 100[$. Quel est le centre de cette classe ?",
-          "options": [
-            "$60$",
-            "$100$",
-            "$80$",
-            "$40$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le centre est la moyenne des bornes : $80$."
+          "type": "fill_words",
+          "prompt": "Le centre de la classe $[60 ; 100[$ est ___.",
+          "options": ["$80$","$60$","$40$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\frac{60 + 100}{2} = 80$ ; $40$ est l'amplitude."
         },
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p06_q4",
@@ -1697,16 +1522,11 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p06_q5",
-          "type": "mcq",
-          "prompt": "Que vaut l'écart type de la série du temps de sport, dont la variance est d'environ $988{,}77$ ?",
-          "options": [
-            "Environ $988{,}77$",
-            "Environ $494$",
-            "Environ $23{,}17$",
-            "Environ $31{,}44$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "L'écart type est la racine carrée de la variance : il vaut environ $31{,}44$."
+          "type": "true_false",
+          "prompt": "Si la variance d'une série vaut environ $988{,}77$, son écart type vaut environ $494$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : l'écart type est la racine carrée de la variance, $\\sqrt{988{,}77} \\approx 31{,}44$."
         },
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p06_q6",
@@ -1828,16 +1648,11 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• L'écart interquartile est la différence entre le troisième et le premier quartile : c'est le nombre $Q_3 - Q_1$.\nIl mesure la dispersion de la moitié centrale des valeurs de la série.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l06_statistiques_p07_q3",
-            "type": "mcq",
-            "prompt": "Comment calcule-t-on l'écart interquartile ?",
-            "options": [
-              "$Q_3 + Q_1$",
-              "$Q_3 - Q_1$",
-              "$\\frac{Q_3}{Q_1}$",
-              "$Q_2 - Q_1$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Par définition, l'écart interquartile est la différence $Q_3 - Q_1$."
+            "type": "fill_words",
+            "prompt": "L'écart interquartile se calcule par ___.",
+            "options": ["$Q_3 - Q_1$","$Q_3 + Q_1$","$Q_2 - Q_1$"],
+            "correctAnswerIndex": 0,
+            "explanation": "C'est la largeur de l'intervalle $[Q_1 ; Q_3]$, qui contient la moitié centrale des valeurs."
           }
         },
         {
@@ -1870,16 +1685,11 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Par interpolation linéaire, la leçon obtient $Q_1$ environ $17{,}86$ dans la classe $[0 ; 20[$ et $Q_3$ environ $51{,}83$ dans la classe $[40 ; 60[$.\nL'écart interquartile se calcule alors directement.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l06_statistiques_p07_q5",
-            "type": "mcq",
-            "prompt": "Que vaut l'écart interquartile de la série du temps de sport, avec $Q_1$ environ $17{,}86$ et $Q_3$ environ $51{,}83$ ?",
-            "options": [
-              "Environ $69{,}69$",
-              "Environ $17{,}86$",
-              "Environ $33{,}97$",
-              "Environ $25$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "On soustrait : l'écart interquartile vaut environ $33{,}97$."
+            "type": "fill_words",
+            "prompt": "Avec $Q_1 \\approx 17{,}86$ et $Q_3 \\approx 51{,}83$, l'écart interquartile vaut environ ___.",
+            "options": ["$33{,}97$","$69{,}69$","$17{,}86$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$51{,}83 - 17{,}86 = 33{,}97$."
           }
         },
         {
@@ -1891,16 +1701,11 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Piège : la moyenne $39{,}84$ et la médiane sont des caractéristiques de position, alors que la variance, l'écart type, l'écart absolu moyen et l'écart interquartile sont des caractéristiques de dispersion.\nUne question de dispersion ne se répond jamais par une moyenne.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l06_statistiques_p07_q6",
-            "type": "mcq",
-            "prompt": "Laquelle de ces caractéristiques est une caractéristique de dispersion ?",
-            "options": [
-              "L'écart interquartile",
-              "La moyenne",
-              "La médiane",
-              "Le premier quartile"
-            ],
+            "type": "true_false",
+            "prompt": "L'écart interquartile est une caractéristique de dispersion.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "L'écart interquartile mesure un écart entre deux valeurs : c'est une caractéristique de dispersion."
+            "explanation": "Vrai : comme la variance et l'écart type, il mesure l'étalement des valeurs ; la moyenne et la médiane sont des caractéristiques de position."
           }
         },
         {
@@ -1965,16 +1770,11 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p07_q3",
-          "type": "mcq",
-          "prompt": "Comment calcule-t-on l'écart interquartile ?",
-          "options": [
-            "$Q_3 + Q_1$",
-            "$Q_3 - Q_1$",
-            "$\\frac{Q_3}{Q_1}$",
-            "$Q_2 - Q_1$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Par définition, l'écart interquartile est la différence $Q_3 - Q_1$."
+          "type": "fill_words",
+          "prompt": "L'écart interquartile se calcule par ___.",
+          "options": ["$Q_3 - Q_1$","$Q_3 + Q_1$","$Q_2 - Q_1$"],
+          "correctAnswerIndex": 0,
+          "explanation": "C'est la largeur de l'intervalle $[Q_1 ; Q_3]$, qui contient la moitié centrale des valeurs."
         },
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p07_q4",
@@ -1991,29 +1791,19 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p07_q5",
-          "type": "mcq",
-          "prompt": "Que vaut l'écart interquartile de la série du temps de sport, avec $Q_1$ environ $17{,}86$ et $Q_3$ environ $51{,}83$ ?",
-          "options": [
-            "Environ $69{,}69$",
-            "Environ $17{,}86$",
-            "Environ $33{,}97$",
-            "Environ $25$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "On soustrait : l'écart interquartile vaut environ $33{,}97$."
+          "type": "fill_words",
+          "prompt": "Avec $Q_1 \\approx 17{,}86$ et $Q_3 \\approx 51{,}83$, l'écart interquartile vaut environ ___.",
+          "options": ["$33{,}97$","$69{,}69$","$17{,}86$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$51{,}83 - 17{,}86 = 33{,}97$."
         },
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p07_q6",
-          "type": "mcq",
-          "prompt": "Laquelle de ces caractéristiques est une caractéristique de dispersion ?",
-          "options": [
-            "L'écart interquartile",
-            "La moyenne",
-            "La médiane",
-            "Le premier quartile"
-          ],
+          "type": "true_false",
+          "prompt": "L'écart interquartile est une caractéristique de dispersion.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "L'écart interquartile mesure un écart entre deux valeurs : c'est une caractéristique de dispersion."
+          "explanation": "Vrai : comme la variance et l'écart type, il mesure l'étalement des valeurs ; la moyenne et la médiane sont des caractéristiques de position."
         },
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p07_relier",

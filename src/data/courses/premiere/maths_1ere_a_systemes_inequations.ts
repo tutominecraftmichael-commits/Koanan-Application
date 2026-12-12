@@ -69,16 +69,11 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "• Un couple $(x_0 ; y_0)$ de nombres réels est solution d'une inéquation $ax + by + c < 0$ s'il vérifie cette inéquation, c'est-à-dire si $ax_0 + by_0 + c < 0$.\nOn teste donc un couple en remplaçant $x$ et $y$ par ses deux nombres.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p01_q2",
-            "type": "mcq",
-            "prompt": "Le couple $(1 ; -5)$ est-il solution de l'inéquation $x + y + 6 > 0$ ?",
-            "options": [
-              "Oui, car on obtient $2 > 0$",
-              "Non, car le résultat est négatif",
-              "Non, car $y$ est négatif",
-              "Oui, seulement si $x$ est positif"
-            ],
+            "type": "true_false",
+            "prompt": "Le couple $(1 ; -5)$ est solution de l'inéquation $x + y + 6 > 0$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "On remplace : $1 - 5 + 6 = 2$, et $2 > 0$ est vrai : le couple est solution."
+            "explanation": "Vrai : $1 - 5 + 6 = 2$, et $2 > 0$."
           }
         },
         {
@@ -90,16 +85,11 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "• Exemple : le couple $(2 ; 1)$ est solution de l'inéquation $2x - y - 2 > 0$.\nLe calcul donne en effet un nombre strictement positif.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p01_q3",
-            "type": "mcq",
-            "prompt": "Que vaut $2x - y - 2$ pour le couple $(2 ; 1)$ ?",
-            "options": [
-              "$-1$",
-              "$0$",
-              "$5$",
-              "$1$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "On calcule $2 \\times 2 - 1 - 2 = 1$, qui est strictement positif : le couple est bien solution."
+            "type": "fill_words",
+            "prompt": "Pour le couple $(2 ; 1)$, l'expression $2x - y - 2$ vaut ___.",
+            "options": ["$1$","$-1$","$5$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$2 \\times 2 - 1 - 2 = 1$."
           }
         },
         {
@@ -111,16 +101,11 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "• Dans les exemples de la leçon, $3x + y \\leq 7$, $3y \\leq 0$ et $6x \\leq 9$ sont des inéquations du premier degré dans $\\mathbb{R} \\times \\mathbb{R}$.\nEn revanche, $-x + 5y = 9$ et $x + y = 8$ sont des équations du premier degré dans $\\mathbb{R} \\times \\mathbb{R}$, car elles portent un signe égal.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p01_q4",
-            "type": "mcq",
-            "prompt": "L'expression $-x + 5y = 9$ est :",
-            "options": [
-              "Une inéquation du premier degré dans $\\mathbb{R} \\times \\mathbb{R}$",
-              "Une équation du premier degré dans $\\mathbb{R} \\times \\mathbb{R}$",
-              "Une inéquation du second degré",
-              "Un système d'inéquations"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le signe égal en fait une équation, pas une inéquation, comme le précise la leçon."
+            "type": "fill_words",
+            "prompt": "L'expression $-x + 5y = 9$ est une ___ du premier degré dans $\\mathbb{R} \\times \\mathbb{R}$.",
+            "options": ["équation","inéquation","fonction"],
+            "correctAnswerIndex": 0,
+            "explanation": "Elle contient le signe $=$ et non $<$, $>$, $\\leq$ ou $\\geq$ : c'est une équation."
           }
         },
         {
@@ -214,42 +199,27 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p01_q2",
-          "type": "mcq",
-          "prompt": "Le couple $(1 ; -5)$ est-il solution de l'inéquation $x + y + 6 > 0$ ?",
-          "options": [
-            "Oui, car on obtient $2 > 0$",
-            "Non, car le résultat est négatif",
-            "Non, car $y$ est négatif",
-            "Oui, seulement si $x$ est positif"
-          ],
+          "type": "true_false",
+          "prompt": "Le couple $(1 ; -5)$ est solution de l'inéquation $x + y + 6 > 0$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "On remplace : $1 - 5 + 6 = 2$, et $2 > 0$ est vrai : le couple est solution."
+          "explanation": "Vrai : $1 - 5 + 6 = 2$, et $2 > 0$."
         },
         {
           "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p01_q3",
-          "type": "mcq",
-          "prompt": "Que vaut $2x - y - 2$ pour le couple $(2 ; 1)$ ?",
-          "options": [
-            "$-1$",
-            "$0$",
-            "$5$",
-            "$1$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "On calcule $2 \\times 2 - 1 - 2 = 1$, qui est strictement positif : le couple est bien solution."
+          "type": "fill_words",
+          "prompt": "Pour le couple $(2 ; 1)$, l'expression $2x - y - 2$ vaut ___.",
+          "options": ["$1$","$-1$","$5$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$2 \\times 2 - 1 - 2 = 1$."
         },
         {
           "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p01_q4",
-          "type": "mcq",
-          "prompt": "L'expression $-x + 5y = 9$ est :",
-          "options": [
-            "Une inéquation du premier degré dans $\\mathbb{R} \\times \\mathbb{R}$",
-            "Une équation du premier degré dans $\\mathbb{R} \\times \\mathbb{R}$",
-            "Une inéquation du second degré",
-            "Un système d'inéquations"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le signe égal en fait une équation, pas une inéquation, comme le précise la leçon."
+          "type": "fill_words",
+          "prompt": "L'expression $-x + 5y = 9$ est une ___ du premier degré dans $\\mathbb{R} \\times \\mathbb{R}$.",
+          "options": ["équation","inéquation","fonction"],
+          "correctAnswerIndex": 0,
+          "explanation": "Elle contient le signe $=$ et non $<$, $>$, $\\leq$ ou $\\geq$ : c'est une équation."
         },
         {
           "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p01_q5",
@@ -331,16 +301,11 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "• La représentation graphique de l'ensemble des solutions d'une inéquation $ax + by + c < 0$ est un demi-plan de frontière la droite $(D)$ d'équation $ax + by + c = 0$, ne contenant pas la droite $(D)$.\nL'inégalité stricte exclut la frontière elle-même.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p02_q1",
-            "type": "mcq",
-            "prompt": "Comment l'ensemble des solutions d'une inéquation stricte $ax + by + c < 0$ se représente-t-il graphiquement ?",
-            "options": [
-              "Par la seule droite d'équation $ax + by + c = 0$",
-              "Par un demi-plan ne contenant pas sa droite frontière",
-              "Par tout le plan",
-              "Par un seul point"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "C'est un demi-plan limité par la droite frontière, qui n'en fait pas partie pour une inégalité stricte."
+            "type": "fill_words",
+            "prompt": "Les solutions d'une inéquation stricte $ax + by + c < 0$ forment un ___ ne contenant pas sa droite frontière.",
+            "options": ["demi-plan","seul point","cercle"],
+            "correctAnswerIndex": 0,
+            "explanation": "La droite $ax + by + c = 0$ partage le plan en deux demi-plans ; l'inégalité stricte exclut la frontière."
           }
         },
         {
@@ -352,16 +317,11 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "• Remarque de la leçon : si l'inégalité est large, alors la droite $(D)$ d'équation $ax + by + c = 0$ est contenue dans l'ensemble des solutions.\nLes points de la frontière vérifient en effet l'égalité, donc l'inégalité large.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p02_q2",
-            "type": "mcq",
-            "prompt": "Pour une inéquation large $ax + by + c \\leq 0$, la droite frontière fait-elle partie des solutions ?",
-            "options": [
-              "Non, jamais",
-              "Seulement son origine",
-              "Seulement si $c = 0$",
-              "Oui, elle est contenue dans l'ensemble des solutions"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "La remarque de la leçon : avec une inégalité large, la frontière est incluse dans les solutions."
+            "type": "true_false",
+            "prompt": "Pour une inéquation large $ax + by + c \\leq 0$, la droite frontière ne fait jamais partie des solutions.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : sur la droite, $ax + by + c = 0$, ce qui vérifie l'inégalité large ; la frontière est incluse."
           }
         },
         {
@@ -415,16 +375,11 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "• Piège : la frontière d'une inéquation $ax + by + c$ s'obtient en remplaçant l'inégalité par une égalité, sans changer les coefficients.\nPour $x + y < 3$, la droite à tracer est donc celle d'équation $x + y = 3$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p02_q5",
-            "type": "mcq",
-            "prompt": "Quelle droite faut-il tracer pour résoudre graphiquement l'inéquation $x + y < 3$ ?",
-            "options": [
-              "La droite d'équation $x + y = 0$",
-              "La droite d'équation $x - y = 3$",
-              "La droite d'équation $x + y = -3$",
-              "La droite d'équation $x + y = 3$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "On remplace l'inégalité par l'égalité en gardant les mêmes coefficients : $x + y = 3$."
+            "type": "fill_words",
+            "prompt": "Pour résoudre graphiquement $x + y < 3$, on trace la droite d'équation ___.",
+            "options": ["$x + y = 3$","$x + y = 0$","$x - y = 3$"],
+            "correctAnswerIndex": 0,
+            "explanation": "La droite frontière s'obtient en remplaçant le signe $<$ par $=$."
           }
         },
         {
@@ -484,29 +439,19 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p02_q1",
-          "type": "mcq",
-          "prompt": "Comment l'ensemble des solutions d'une inéquation stricte $ax + by + c < 0$ se représente-t-il graphiquement ?",
-          "options": [
-            "Par la seule droite d'équation $ax + by + c = 0$",
-            "Par un demi-plan ne contenant pas sa droite frontière",
-            "Par tout le plan",
-            "Par un seul point"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "C'est un demi-plan limité par la droite frontière, qui n'en fait pas partie pour une inégalité stricte."
+          "type": "fill_words",
+          "prompt": "Les solutions d'une inéquation stricte $ax + by + c < 0$ forment un ___ ne contenant pas sa droite frontière.",
+          "options": ["demi-plan","seul point","cercle"],
+          "correctAnswerIndex": 0,
+          "explanation": "La droite $ax + by + c = 0$ partage le plan en deux demi-plans ; l'inégalité stricte exclut la frontière."
         },
         {
           "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p02_q2",
-          "type": "mcq",
-          "prompt": "Pour une inéquation large $ax + by + c \\leq 0$, la droite frontière fait-elle partie des solutions ?",
-          "options": [
-            "Non, jamais",
-            "Seulement son origine",
-            "Seulement si $c = 0$",
-            "Oui, elle est contenue dans l'ensemble des solutions"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "La remarque de la leçon : avec une inégalité large, la frontière est incluse dans les solutions."
+          "type": "true_false",
+          "prompt": "Pour une inéquation large $ax + by + c \\leq 0$, la droite frontière ne fait jamais partie des solutions.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : sur la droite, $ax + by + c = 0$, ce qui vérifie l'inégalité large ; la frontière est incluse."
         },
         {
           "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p02_q3",
@@ -536,16 +481,11 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p02_q5",
-          "type": "mcq",
-          "prompt": "Quelle droite faut-il tracer pour résoudre graphiquement l'inéquation $x + y < 3$ ?",
-          "options": [
-            "La droite d'équation $x + y = 0$",
-            "La droite d'équation $x - y = 3$",
-            "La droite d'équation $x + y = -3$",
-            "La droite d'équation $x + y = 3$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "On remplace l'inégalité par l'égalité en gardant les mêmes coefficients : $x + y = 3$."
+          "type": "fill_words",
+          "prompt": "Pour résoudre graphiquement $x + y < 3$, on trace la droite d'équation ___.",
+          "options": ["$x + y = 3$","$x + y = 0$","$x - y = 3$"],
+          "correctAnswerIndex": 0,
+          "explanation": "La droite frontière s'obtient en remplaçant le signe $<$ par $=$."
         },
         {
           "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p02_q6",
@@ -635,16 +575,11 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "• Un couple $(x_0 ; y_0)$ est solution du système si et seulement s'il est solution de chacune des inéquations du système.\nIl ne suffit donc pas qu'il vérifie l'une des deux inéquations.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p03_q2",
-            "type": "mcq",
-            "prompt": "Quand un couple est-il solution d'un système d'inéquations ?",
-            "options": [
-              "Quand il vérifie au moins une des inéquations",
-              "Quand il annule les deux membres de gauche",
-              "Quand il vérifie chacune des inéquations du système",
-              "Quand il vérifie la première inéquation seulement"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "La leçon l'exige : le couple doit être solution de chacune des inéquations."
+            "type": "fill_words",
+            "prompt": "Un couple est solution d'un système d'inéquations quand il vérifie ___ des inéquations.",
+            "options": ["chacune","au moins une","la première"],
+            "correctAnswerIndex": 0,
+            "explanation": "Toutes les inéquations du système doivent être vérifiées en même temps."
           }
         },
         {
@@ -656,16 +591,11 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "• Exemple : pour le système formé de $x + y - 2 < 0$ et de $-x + 2y - 6 < 0$, le couple $(-1 ; 1)$ vérifie la première inéquation.\nOn calcule $-1 + 1 - 2 = -2$, qui est bien strictement négatif.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p03_q3",
-            "type": "mcq",
-            "prompt": "Que vaut $x + y - 2$ pour le couple $(-1 ; 1)$ ?",
-            "options": [
-              "$0$",
-              "$-2$",
-              "$2$",
-              "$-4$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "On calcule $-1 + 1 - 2 = -2 < 0$ : la première inéquation est vérifiée."
+            "type": "fill_words",
+            "prompt": "Pour le couple $(-1 ; 1)$, l'expression $x + y - 2$ vaut ___.",
+            "options": ["$-2$","$0$","$2$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$-1 + 1 - 2 = -2$."
           }
         },
         {
@@ -698,16 +628,11 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "• Piège : un couple peut vérifier une seule des deux inéquations sans être solution du système.\nPar exemple, le couple $(5 ; 0)$ vérifie $-x + 2y - 6 < 0$ mais pas $x + y - 2 < 0$ : il n'est donc pas solution du système formé de ces deux inéquations.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p03_q5",
-            "type": "mcq",
-            "prompt": "Le couple $(5 ; 0)$ est-il solution du système formé de $x + y - 2 < 0$ et $-x + 2y - 6 < 0$ ?",
-            "options": [
-              "Oui, car il vérifie la seconde inéquation",
-              "Oui, car $x$ est positif",
-              "Non, car $x + y - 2$ vaut $3$, qui n'est pas strictement négatif",
-              "Non, car aucun couple n'est solution"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "La première inéquation donne $5 + 0 - 2 = 3 > 0$ : elle n'est pas vérifiée, donc le couple n'est pas solution du système."
+            "type": "true_false",
+            "prompt": "Le couple $(5 ; 0)$ n'est pas solution du système formé de $x + y - 2 < 0$ et $-x + 2y - 6 < 0$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $5 + 0 - 2 = 3$, qui n'est pas strictement négatif ; la première inéquation n'est pas vérifiée."
           }
         },
         {
@@ -780,29 +705,19 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p03_q2",
-          "type": "mcq",
-          "prompt": "Quand un couple est-il solution d'un système d'inéquations ?",
-          "options": [
-            "Quand il vérifie au moins une des inéquations",
-            "Quand il annule les deux membres de gauche",
-            "Quand il vérifie chacune des inéquations du système",
-            "Quand il vérifie la première inéquation seulement"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "La leçon l'exige : le couple doit être solution de chacune des inéquations."
+          "type": "fill_words",
+          "prompt": "Un couple est solution d'un système d'inéquations quand il vérifie ___ des inéquations.",
+          "options": ["chacune","au moins une","la première"],
+          "correctAnswerIndex": 0,
+          "explanation": "Toutes les inéquations du système doivent être vérifiées en même temps."
         },
         {
           "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p03_q3",
-          "type": "mcq",
-          "prompt": "Que vaut $x + y - 2$ pour le couple $(-1 ; 1)$ ?",
-          "options": [
-            "$0$",
-            "$-2$",
-            "$2$",
-            "$-4$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "On calcule $-1 + 1 - 2 = -2 < 0$ : la première inéquation est vérifiée."
+          "type": "fill_words",
+          "prompt": "Pour le couple $(-1 ; 1)$, l'expression $x + y - 2$ vaut ___.",
+          "options": ["$-2$","$0$","$2$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$-1 + 1 - 2 = -2$."
         },
         {
           "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p03_q4",
@@ -819,16 +734,11 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p03_q5",
-          "type": "mcq",
-          "prompt": "Le couple $(5 ; 0)$ est-il solution du système formé de $x + y - 2 < 0$ et $-x + 2y - 6 < 0$ ?",
-          "options": [
-            "Oui, car il vérifie la seconde inéquation",
-            "Oui, car $x$ est positif",
-            "Non, car $x + y - 2$ vaut $3$, qui n'est pas strictement négatif",
-            "Non, car aucun couple n'est solution"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "La première inéquation donne $5 + 0 - 2 = 3 > 0$ : elle n'est pas vérifiée, donc le couple n'est pas solution du système."
+          "type": "true_false",
+          "prompt": "Le couple $(5 ; 0)$ n'est pas solution du système formé de $x + y - 2 < 0$ et $-x + 2y - 6 < 0$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $5 + 0 - 2 = 3$, qui n'est pas strictement négatif ; la première inéquation n'est pas vérifiée."
         },
         {
           "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p03_q6",
@@ -897,16 +807,11 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "• Méthode de la leçon : pour résoudre graphiquement un système, on trace d'abord les droites frontières des deux inéquations.\nPour le système formé de $x + y - 2 < 0$ et de $-x + 2y - 6 < 0$, ce sont les droites d'équations $x + y - 2 = 0$ et $-x + 2y - 6 = 0$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p04_q1",
-            "type": "mcq",
-            "prompt": "Quelle est la première étape de la résolution graphique d'un système d'inéquations ?",
-            "options": [
-              "Calculer un discriminant",
-              "Choisir un couple au hasard",
-              "Additionner les deux inéquations",
-              "Tracer les droites frontières des inéquations"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "On commence par tracer les deux droites d'équations obtenues en remplaçant les inégalités par des égalités."
+            "type": "fill_words",
+            "prompt": "Pour résoudre graphiquement un système d'inéquations, on commence par tracer les ___.",
+            "options": ["droites frontières","demi-plans au hasard","axes de symétrie"],
+            "correctAnswerIndex": 0,
+            "explanation": "Chaque inéquation donne une droite frontière ; on choisit ensuite le bon demi-plan."
           }
         },
         {
@@ -960,16 +865,11 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "• Exemple : on résout graphiquement le système formé de $x + y < -2$ et de $x - y > 3$.\nOn trace les droites d'équations $x + y = -2$ et $x - y = 3$, on détermine chaque demi-plan, puis on prend leur intersection.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p04_q4",
-            "type": "mcq",
-            "prompt": "Quelles droites trace-t-on pour le système formé de $x + y < -2$ et de $x - y > 3$ ?",
-            "options": [
-              "$x + y = 2$ et $x - y = -3$",
-              "$x - y = -2$ et $x + y = 3$",
-              "$x + y = -2$ et $x - y = 3$",
-              "$y = -2$ et $x = 3$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "On remplace chaque inégalité par une égalité sans changer les coefficients ni les constantes."
+            "type": "fill_words",
+            "prompt": "Pour le système $x + y < -2$ et $x - y > 3$, on trace les droites $x + y = -2$ et ___.",
+            "options": ["$x - y = 3$","$x - y = -3$","$x + y = 3$"],
+            "correctAnswerIndex": 0,
+            "explanation": "On remplace chaque signe d'inégalité par $=$."
           }
         },
         {
@@ -981,16 +881,11 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "• Piège : les solutions d'un système forment l'intersection des demi-plans, pas leur réunion.\nUn point qui ne convient qu'à une seule inéquation n'est pas solution du système, même s'il se trouve dans l'un des demi-plans.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p04_q5",
-            "type": "mcq",
-            "prompt": "Un point situé dans un seul des deux demi-plans est-il solution du système ?",
-            "options": [
-              "Oui, un seul demi-plan suffit",
-              "Non, il faut appartenir aux deux demi-plans",
-              "Oui, si les inégalités sont larges",
-              "Oui, s'il est sur une frontière"
-            ],
+            "type": "true_false",
+            "prompt": "Un point situé dans un seul des deux demi-plans est solution du système.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "Les solutions du système sont l'intersection : il faut vérifier les deux inéquations à la fois."
+            "explanation": "Faux : les solutions sont dans l'intersection des deux demi-plans."
           }
         },
         {
@@ -1050,16 +945,11 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p04_q1",
-          "type": "mcq",
-          "prompt": "Quelle est la première étape de la résolution graphique d'un système d'inéquations ?",
-          "options": [
-            "Calculer un discriminant",
-            "Choisir un couple au hasard",
-            "Additionner les deux inéquations",
-            "Tracer les droites frontières des inéquations"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "On commence par tracer les deux droites d'équations obtenues en remplaçant les inégalités par des égalités."
+          "type": "fill_words",
+          "prompt": "Pour résoudre graphiquement un système d'inéquations, on commence par tracer les ___.",
+          "options": ["droites frontières","demi-plans au hasard","axes de symétrie"],
+          "correctAnswerIndex": 0,
+          "explanation": "Chaque inéquation donne une droite frontière ; on choisit ensuite le bon demi-plan."
         },
         {
           "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p04_q2",
@@ -1089,29 +979,19 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p04_q4",
-          "type": "mcq",
-          "prompt": "Quelles droites trace-t-on pour le système formé de $x + y < -2$ et de $x - y > 3$ ?",
-          "options": [
-            "$x + y = 2$ et $x - y = -3$",
-            "$x - y = -2$ et $x + y = 3$",
-            "$x + y = -2$ et $x - y = 3$",
-            "$y = -2$ et $x = 3$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "On remplace chaque inégalité par une égalité sans changer les coefficients ni les constantes."
+          "type": "fill_words",
+          "prompt": "Pour le système $x + y < -2$ et $x - y > 3$, on trace les droites $x + y = -2$ et ___.",
+          "options": ["$x - y = 3$","$x - y = -3$","$x + y = 3$"],
+          "correctAnswerIndex": 0,
+          "explanation": "On remplace chaque signe d'inégalité par $=$."
         },
         {
           "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p04_q5",
-          "type": "mcq",
-          "prompt": "Un point situé dans un seul des deux demi-plans est-il solution du système ?",
-          "options": [
-            "Oui, un seul demi-plan suffit",
-            "Non, il faut appartenir aux deux demi-plans",
-            "Oui, si les inégalités sont larges",
-            "Oui, s'il est sur une frontière"
-          ],
+          "type": "true_false",
+          "prompt": "Un point situé dans un seul des deux demi-plans est solution du système.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "Les solutions du système sont l'intersection : il faut vérifier les deux inéquations à la fois."
+          "explanation": "Faux : les solutions sont dans l'intersection des deux demi-plans."
         },
         {
           "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p04_q6",
@@ -1180,16 +1060,11 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "• Exercice de la leçon : Maud achète $x$ livres à $25$ francs et $y$ bandes dessinées à $30$ francs, pour une dépense maximale de $300$ francs.\nLa contrainte de dépense se traduit par une inéquation à deux inconnues.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p05_q1",
-            "type": "mcq",
-            "prompt": "Quelle inéquation traduit la dépense de Maud, $x$ livres à $25$ francs et $y$ bandes dessinées à $30$ francs, pour au maximum $300$ francs ?",
-            "options": [
-              "$25x + 30y = 300$",
-              "$25x + 30y \\geq 300$",
-              "$25x + 30y \\leq 300$",
-              "$x + y \\leq 300$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "La dépense totale ne doit pas dépasser $300$ francs : elle est donc inférieure ou égale à $300$."
+            "type": "fill_words",
+            "prompt": "$x$ livres à $25$ francs et $y$ BD à $30$ francs, pour $300$ francs au maximum : ___.",
+            "options": ["$25x + 30y \\leq 300$","$25x + 30y \\geq 300$","$25x + 30y = 300$"],
+            "correctAnswerIndex": 0,
+            "explanation": "« Au maximum » se traduit par $\\leq$."
           }
         },
         {
@@ -1201,16 +1076,11 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "• Exercice d'approfondissement : Karim achète $x$ litres de jus d'orange à $600$ francs le litre et $y$ litres de jus d'ananas à $400$ francs le litre ; elle veut au moins $10$ litres de cocktail et dispose de $6000$ francs.\nCes deux contraintes conduisent au système formé de $3x + 2y \\leq 30$ et de $x + y \\geq 10$, après simplification de la première inéquation par $200$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p05_q2",
-            "type": "mcq",
-            "prompt": "Quelle inéquation traduit « au moins $10$ litres de cocktail » pour $x$ litres d'un jus et $y$ litres de l'autre ?",
-            "options": [
-              "$x + y \\geq 10$",
-              "$x + y \\leq 10$",
-              "$x + y = 10$",
-              "$xy \\geq 10$"
-            ],
+            "type": "fill_words",
+            "prompt": "« Au moins $10$ litres » de cocktail, avec $x$ litres d'un jus et $y$ litres de l'autre, se traduit par ___.",
+            "options": ["$x + y \\geq 10$","$x + y \\leq 10$","$x + y = 10$"],
             "correctAnswerIndex": 0,
-            "explanation": "« Au moins $10$ » signifie supérieur ou égal à $10$ : la somme des deux quantités doit atteindre $10$."
+            "explanation": "« Au moins » se traduit par $\\geq$."
           }
         },
         {
@@ -1243,16 +1113,11 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
           "paragraphText": "• La résolution graphique du système de Karim donne des couples solutions à coordonnées entières, comme $(1 ; 10)$ et $(2 ; 9)$.\nChaque couple indique une possibilité d'achat compatible avec les deux contraintes.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p05_q4",
-            "type": "mcq",
-            "prompt": "Le couple $(2 ; 9)$ est-il une possibilité d'achat pour Karim, avec les contraintes $3x + 2y \\leq 30$ et $x + y \\geq 10$ ?",
-            "options": [
-              "Non, car la somme des litres est trop faible",
-              "Oui, car les deux inéquations sont vérifiées",
-              "Non, car le budget est dépassé",
-              "Oui, seulement si $x$ est pair"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "On vérifie : la somme des litres vaut $11$, au moins $10$, et la contrainte de budget simplifiée est respectée."
+            "type": "true_false",
+            "prompt": "Le couple $(2 ; 9)$ vérifie les deux contraintes $3x + 2y \\leq 30$ et $x + y \\geq 10$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $3 \\times 2 + 2 \\times 9 = 24 \\leq 30$ et $2 + 9 = 11 \\geq 10$."
           }
         },
         {
@@ -1333,29 +1198,19 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p05_q1",
-          "type": "mcq",
-          "prompt": "Quelle inéquation traduit la dépense de Maud, $x$ livres à $25$ francs et $y$ bandes dessinées à $30$ francs, pour au maximum $300$ francs ?",
-          "options": [
-            "$25x + 30y = 300$",
-            "$25x + 30y \\geq 300$",
-            "$25x + 30y \\leq 300$",
-            "$x + y \\leq 300$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "La dépense totale ne doit pas dépasser $300$ francs : elle est donc inférieure ou égale à $300$."
+          "type": "fill_words",
+          "prompt": "$x$ livres à $25$ francs et $y$ BD à $30$ francs, pour $300$ francs au maximum : ___.",
+          "options": ["$25x + 30y \\leq 300$","$25x + 30y \\geq 300$","$25x + 30y = 300$"],
+          "correctAnswerIndex": 0,
+          "explanation": "« Au maximum » se traduit par $\\leq$."
         },
         {
           "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p05_q2",
-          "type": "mcq",
-          "prompt": "Quelle inéquation traduit « au moins $10$ litres de cocktail » pour $x$ litres d'un jus et $y$ litres de l'autre ?",
-          "options": [
-            "$x + y \\geq 10$",
-            "$x + y \\leq 10$",
-            "$x + y = 10$",
-            "$xy \\geq 10$"
-          ],
+          "type": "fill_words",
+          "prompt": "« Au moins $10$ litres » de cocktail, avec $x$ litres d'un jus et $y$ litres de l'autre, se traduit par ___.",
+          "options": ["$x + y \\geq 10$","$x + y \\leq 10$","$x + y = 10$"],
           "correctAnswerIndex": 0,
-          "explanation": "« Au moins $10$ » signifie supérieur ou égal à $10$ : la somme des deux quantités doit atteindre $10$."
+          "explanation": "« Au moins » se traduit par $\\geq$."
         },
         {
           "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p05_q3",
@@ -1372,16 +1227,11 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p05_q4",
-          "type": "mcq",
-          "prompt": "Le couple $(2 ; 9)$ est-il une possibilité d'achat pour Karim, avec les contraintes $3x + 2y \\leq 30$ et $x + y \\geq 10$ ?",
-          "options": [
-            "Non, car la somme des litres est trop faible",
-            "Oui, car les deux inéquations sont vérifiées",
-            "Non, car le budget est dépassé",
-            "Oui, seulement si $x$ est pair"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "On vérifie : la somme des litres vaut $11$, au moins $10$, et la contrainte de budget simplifiée est respectée."
+          "type": "true_false",
+          "prompt": "Le couple $(2 ; 9)$ vérifie les deux contraintes $3x + 2y \\leq 30$ et $x + y \\geq 10$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $3 \\times 2 + 2 \\times 9 = 24 \\leq 30$ et $2 + 9 = 11 \\geq 10$."
         },
         {
           "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p05_q5",

@@ -70,16 +70,11 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Exemple de la leçon : pour $f(x) = x^2 + 2$ définie sur $\\mathbb{R}$, on a $f(-x) = (-x)^2 + 2 = x^2 + 2 = f(x)$.\nLa fonction $f$ est donc paire.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p01_q2",
-            "type": "mcq",
-            "prompt": "La fonction $f$ définie par $f(x) = x^2 + 2$ est :",
-            "options": [
-              "Paire",
-              "Impaire",
-              "Ni paire ni impaire",
-              "Définie seulement sur les positifs"
-            ],
+            "type": "fill_words",
+            "prompt": "La fonction $f$ définie par $f(x) = x^2 + 2$ est ___.",
+            "options": ["paire","impaire","ni paire ni impaire"],
             "correctAnswerIndex": 0,
-            "explanation": "On a $f(-x) = x^2 + 2 = f(x)$ pour tout réel $x$ : la fonction est paire."
+            "explanation": "$D_f = \\mathbb{R}$ et $f(-x) = (-x)^2 + 2 = x^2 + 2 = f(x)$."
           }
         },
         {
@@ -91,16 +86,11 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Propriété : une fonction est paire si et seulement si l'axe des ordonnées $(OJ)$ est un axe de symétrie de sa courbe représentative.\nPar exemple, la parabole de $x \\mapsto x^2$, symétrique par rapport à $(OJ)$, représente une fonction paire.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p01_q3",
-            "type": "mcq",
-            "prompt": "Une fonction est paire si et seulement si sa courbe admet quel élément de symétrie ?",
-            "options": [
-              "L'origine du repère comme centre",
-              "L'axe des abscisses comme axe",
-              "La droite d'équation $x = 2$ comme axe",
-              "L'axe des ordonnées comme axe"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "La propriété de la leçon : la parité équivaut à la symétrie par rapport à l'axe des ordonnées $(OJ)$."
+            "type": "true_false",
+            "prompt": "Une fonction est paire si et seulement si sa courbe admet l'axe des ordonnées comme axe de symétrie.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $f(-x) = f(x)$ signifie que les points d'abscisses $x$ et $-x$ sont à la même hauteur."
           }
         },
         {
@@ -154,15 +144,10 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Exemple : une fonction $f$ vérifie $f(-3) = 7$, $f(-1) = 2$, $f(0) = -3$ et $f(2) = -4{,}5$.\nSi $f$ est paire, les images des opposés sont égales : $f(3) = f(-3)$, $f(1) = f(-1)$ et $f(-2) = f(2)$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p01_q6",
-            "type": "mcq",
-            "prompt": "Si $f$ est paire et $f(-3) = 7$, que vaut $f(3)$ ?",
-            "options": [
-              "$-7$",
-              "$0$",
-              "$7$",
-              "$3$"
-            ],
-            "correctAnswerIndex": 2,
+            "type": "fill_words",
+            "prompt": "Si $f$ est paire et $f(-3) = 7$, alors $f(3) =$ ___.",
+            "options": ["$7$","$-7$","$0$"],
+            "correctAnswerIndex": 0,
             "explanation": "Pour une fonction paire, $f(3) = f(-3) = 7$."
           }
         },
@@ -215,29 +200,19 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p01_q2",
-          "type": "mcq",
-          "prompt": "La fonction $f$ définie par $f(x) = x^2 + 2$ est :",
-          "options": [
-            "Paire",
-            "Impaire",
-            "Ni paire ni impaire",
-            "Définie seulement sur les positifs"
-          ],
+          "type": "fill_words",
+          "prompt": "La fonction $f$ définie par $f(x) = x^2 + 2$ est ___.",
+          "options": ["paire","impaire","ni paire ni impaire"],
           "correctAnswerIndex": 0,
-          "explanation": "On a $f(-x) = x^2 + 2 = f(x)$ pour tout réel $x$ : la fonction est paire."
+          "explanation": "$D_f = \\mathbb{R}$ et $f(-x) = (-x)^2 + 2 = x^2 + 2 = f(x)$."
         },
         {
           "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p01_q3",
-          "type": "mcq",
-          "prompt": "Une fonction est paire si et seulement si sa courbe admet quel élément de symétrie ?",
-          "options": [
-            "L'origine du repère comme centre",
-            "L'axe des abscisses comme axe",
-            "La droite d'équation $x = 2$ comme axe",
-            "L'axe des ordonnées comme axe"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "La propriété de la leçon : la parité équivaut à la symétrie par rapport à l'axe des ordonnées $(OJ)$."
+          "type": "true_false",
+          "prompt": "Une fonction est paire si et seulement si sa courbe admet l'axe des ordonnées comme axe de symétrie.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $f(-x) = f(x)$ signifie que les points d'abscisses $x$ et $-x$ sont à la même hauteur."
         },
         {
           "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p01_q4",
@@ -267,15 +242,10 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p01_q6",
-          "type": "mcq",
-          "prompt": "Si $f$ est paire et $f(-3) = 7$, que vaut $f(3)$ ?",
-          "options": [
-            "$-7$",
-            "$0$",
-            "$7$",
-            "$3$"
-          ],
-          "correctAnswerIndex": 2,
+          "type": "fill_words",
+          "prompt": "Si $f$ est paire et $f(-3) = 7$, alors $f(3) =$ ___.",
+          "options": ["$7$","$-7$","$0$"],
+          "correctAnswerIndex": 0,
           "explanation": "Pour une fonction paire, $f(3) = f(-3) = 7$."
         },
         {
@@ -359,16 +329,11 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Exemple de la leçon : pour $f(x) = x^3 - 6x$ définie sur $\\mathbb{R}$, on a $f(-x) = -x^3 + 6x = -(x^3 - 6x) = -f(x)$.\nLa fonction $f$ est donc impaire.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p02_q2",
-            "type": "mcq",
-            "prompt": "La fonction $f$ définie par $f(x) = x^3 - 6x$ est :",
-            "options": [
-              "Paire",
-              "Ni paire ni impaire",
-              "Constante",
-              "Impaire"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "On a $f(-x) = -x^3 + 6x = -f(x)$ pour tout réel $x$ : la fonction est impaire."
+            "type": "fill_words",
+            "prompt": "La fonction $f$ définie par $f(x) = x^3 - 6x$ est ___.",
+            "options": ["impaire","paire","constante"],
+            "correctAnswerIndex": 0,
+            "explanation": "$f(-x) = -x^3 + 6x = -(x^3 - 6x) = -f(x)$, sur $D_f = \\mathbb{R}$."
           }
         },
         {
@@ -401,16 +366,11 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Remarque de la leçon : de nombreuses fonctions ne sont ni paires ni impaires.\nDans l'étude de la parité, on arrive à l'une des trois conclusions : $f$ est paire, $f$ est impaire, ou $f$ est ni paire ni impaire.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p02_q4",
-            "type": "mcq",
-            "prompt": "Une fonction qui n'est pas paire est-elle forcément impaire ?",
-            "options": [
-              "Non, elle peut être ni paire ni impaire",
-              "Oui, toujours",
-              "Oui, si elle est définie sur $\\mathbb{R}$",
-              "Non, car toute fonction est paire"
-            ],
-            "correctAnswerIndex": 0,
-            "explanation": "La remarque de la leçon le dit : beaucoup de fonctions sont ni paires ni impaires."
+            "type": "true_false",
+            "prompt": "Une fonction qui n'est pas paire est forcément impaire.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : une fonction peut n'être ni paire ni impaire, par exemple $f(x) = 3x^2 - 2x$."
           }
         },
         {
@@ -443,15 +403,10 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Exemple : une fonction $f$ vérifie $f(-3) = 7$ et $f(-1) = 2$. Si $f$ est impaire, les images des opposés sont opposées.\nAinsi, $f(-3) = 7$ donne $f(3) = -7$, et $f(-1) = 2$ donne $f(1) = -2$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p02_q6",
-            "type": "mcq",
-            "prompt": "Si $f$ est impaire et $f(-3) = 7$, que vaut $f(3)$ ?",
-            "options": [
-              "$7$",
-              "$-7$",
-              "$0$",
-              "$3$"
-            ],
-            "correctAnswerIndex": 1,
+            "type": "fill_words",
+            "prompt": "Si $f$ est impaire et $f(-3) = 7$, alors $f(3) =$ ___.",
+            "options": ["$-7$","$7$","$0$"],
+            "correctAnswerIndex": 0,
             "explanation": "Pour une fonction impaire, $f(3) = -f(-3) = -7$."
           }
         },
@@ -504,16 +459,11 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p02_q2",
-          "type": "mcq",
-          "prompt": "La fonction $f$ définie par $f(x) = x^3 - 6x$ est :",
-          "options": [
-            "Paire",
-            "Ni paire ni impaire",
-            "Constante",
-            "Impaire"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "On a $f(-x) = -x^3 + 6x = -f(x)$ pour tout réel $x$ : la fonction est impaire."
+          "type": "fill_words",
+          "prompt": "La fonction $f$ définie par $f(x) = x^3 - 6x$ est ___.",
+          "options": ["impaire","paire","constante"],
+          "correctAnswerIndex": 0,
+          "explanation": "$f(-x) = -x^3 + 6x = -(x^3 - 6x) = -f(x)$, sur $D_f = \\mathbb{R}$."
         },
         {
           "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p02_q3",
@@ -530,16 +480,11 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p02_q4",
-          "type": "mcq",
-          "prompt": "Une fonction qui n'est pas paire est-elle forcément impaire ?",
-          "options": [
-            "Non, elle peut être ni paire ni impaire",
-            "Oui, toujours",
-            "Oui, si elle est définie sur $\\mathbb{R}$",
-            "Non, car toute fonction est paire"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "La remarque de la leçon le dit : beaucoup de fonctions sont ni paires ni impaires."
+          "type": "true_false",
+          "prompt": "Une fonction qui n'est pas paire est forcément impaire.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : une fonction peut n'être ni paire ni impaire, par exemple $f(x) = 3x^2 - 2x$."
         },
         {
           "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p02_q5",
@@ -556,15 +501,10 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p02_q6",
-          "type": "mcq",
-          "prompt": "Si $f$ est impaire et $f(-3) = 7$, que vaut $f(3)$ ?",
-          "options": [
-            "$7$",
-            "$-7$",
-            "$0$",
-            "$3$"
-          ],
-          "correctAnswerIndex": 1,
+          "type": "fill_words",
+          "prompt": "Si $f$ est impaire et $f(-3) = 7$, alors $f(3) =$ ___.",
+          "options": ["$-7$","$7$","$0$"],
+          "correctAnswerIndex": 0,
           "explanation": "Pour une fonction impaire, $f(3) = -f(-3) = -7$."
         },
         {
@@ -627,16 +567,11 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Propriété : la droite $(\\Delta)$ d'équation $x = a$ est un axe de symétrie de la courbe de $f$ si et seulement si, pour tout $h \\in \\mathbb{R}$ tel que $a + h \\in D_f$, on a $a - h \\in D_f$ et $f(a + h) = f(a - h)$.\nOn compare donc les images de deux points symétriques par rapport à $a$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p03_q1",
-            "type": "mcq",
-            "prompt": "Quelle égalité caractérise un axe de symétrie d'équation $x = a$ pour la courbe de $f$ ?",
-            "options": [
-              "$f(a + h) = f(a - h)$",
-              "$f(a + h) = -f(a - h)$",
-              "$f(a + h) + f(a - h) = 0$",
-              "$f(h) = f(a)$"
-            ],
+            "type": "fill_words",
+            "prompt": "La droite $x = a$ est un axe de symétrie de la courbe de $f$ si $f(a + h) =$ ___.",
+            "options": ["$f(a - h)$","$-f(a - h)$","$f(h)$"],
             "correctAnswerIndex": 0,
-            "explanation": "Pour un axe vertical d'équation $x = a$, les points symétriques $a + h$ et $a - h$ ont la même image."
+            "explanation": "Deux points placés à égale distance de $a$, de part et d'autre, ont la même image."
           }
         },
         {
@@ -648,16 +583,11 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Exemple : pour $f(x) = (x - 2)^2 + 1$, la droite d'équation $x = 2$ est un axe de symétrie de la courbe.\nOn le vérifie en calculant $f(2 + h)$ et $f(2 - h)$, qui donnent tous deux $h^2 + 1$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p03_q2",
-            "type": "mcq",
-            "prompt": "Pour $f(x) = (x - 2)^2 + 1$, que valent $f(2 + h)$ et $f(2 - h)$ ?",
-            "options": [
-              "$h^2 + 1$ et $h^2 - 1$",
-              "$h^2$ et $-h^2$",
-              "Tous deux $h^2 + 1$",
-              "$2h + 1$ et $-2h + 1$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "On calcule $f(2 + h) = h^2 + 1$ et $f(2 - h) = (-h)^2 + 1 = h^2 + 1$ : ils sont égaux."
+            "type": "true_false",
+            "prompt": "Pour $f(x) = (x - 2)^2 + 1$, on a $f(2 + h) = f(2 - h) = h^2 + 1$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $(2 + h - 2)^2 + 1 = h^2 + 1$ et $(2 - h - 2)^2 + 1 = h^2 + 1$ ; la droite $x = 2$ est un axe de symétrie."
           }
         },
         {
@@ -711,16 +641,11 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Piège : une courbe peut avoir un axe de symétrie sans que la fonction soit paire. Seul l'axe des ordonnées $(OJ)$ donne une fonction paire ; avec un axe comme $x = 2$, la fonction est ni paire ni impaire.\nIl faut donc toujours identifier précisément l'axe avant de parler de parité.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p03_q5",
-            "type": "mcq",
-            "prompt": "Quel axe de symétrie correspond exactement à une fonction paire ?",
-            "options": [
-              "La droite d'équation $x = 2$",
-              "L'axe des abscisses",
-              "L'axe des ordonnées $(OJ)$",
-              "La droite d'équation $x = -1$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Par propriété, la parité équivaut à la symétrie par rapport à l'axe des ordonnées."
+            "type": "fill_words",
+            "prompt": "Une fonction paire a pour axe de symétrie ___.",
+            "options": ["l'axe des ordonnées","l'axe des abscisses","la droite $x = 2$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Fonction paire : courbe symétrique par rapport à l'axe des ordonnées $(OJ)$."
           }
         },
         {
@@ -780,29 +705,19 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p03_q1",
-          "type": "mcq",
-          "prompt": "Quelle égalité caractérise un axe de symétrie d'équation $x = a$ pour la courbe de $f$ ?",
-          "options": [
-            "$f(a + h) = f(a - h)$",
-            "$f(a + h) = -f(a - h)$",
-            "$f(a + h) + f(a - h) = 0$",
-            "$f(h) = f(a)$"
-          ],
+          "type": "fill_words",
+          "prompt": "La droite $x = a$ est un axe de symétrie de la courbe de $f$ si $f(a + h) =$ ___.",
+          "options": ["$f(a - h)$","$-f(a - h)$","$f(h)$"],
           "correctAnswerIndex": 0,
-          "explanation": "Pour un axe vertical d'équation $x = a$, les points symétriques $a + h$ et $a - h$ ont la même image."
+          "explanation": "Deux points placés à égale distance de $a$, de part et d'autre, ont la même image."
         },
         {
           "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p03_q2",
-          "type": "mcq",
-          "prompt": "Pour $f(x) = (x - 2)^2 + 1$, que valent $f(2 + h)$ et $f(2 - h)$ ?",
-          "options": [
-            "$h^2 + 1$ et $h^2 - 1$",
-            "$h^2$ et $-h^2$",
-            "Tous deux $h^2 + 1$",
-            "$2h + 1$ et $-2h + 1$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "On calcule $f(2 + h) = h^2 + 1$ et $f(2 - h) = (-h)^2 + 1 = h^2 + 1$ : ils sont égaux."
+          "type": "true_false",
+          "prompt": "Pour $f(x) = (x - 2)^2 + 1$, on a $f(2 + h) = f(2 - h) = h^2 + 1$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $(2 + h - 2)^2 + 1 = h^2 + 1$ et $(2 - h - 2)^2 + 1 = h^2 + 1$ ; la droite $x = 2$ est un axe de symétrie."
         },
         {
           "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p03_q3",
@@ -832,16 +747,11 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p03_q5",
-          "type": "mcq",
-          "prompt": "Quel axe de symétrie correspond exactement à une fonction paire ?",
-          "options": [
-            "La droite d'équation $x = 2$",
-            "L'axe des abscisses",
-            "L'axe des ordonnées $(OJ)$",
-            "La droite d'équation $x = -1$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Par propriété, la parité équivaut à la symétrie par rapport à l'axe des ordonnées."
+          "type": "fill_words",
+          "prompt": "Une fonction paire a pour axe de symétrie ___.",
+          "options": ["l'axe des ordonnées","l'axe des abscisses","la droite $x = 2$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Fonction paire : courbe symétrique par rapport à l'axe des ordonnées $(OJ)$."
         },
         {
           "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p03_q6",
@@ -937,16 +847,11 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Une fonction impaire correspond au cas particulier où le centre de symétrie est l'origine $O(0 ; 0)$ du repère.\nSi une courbe a pour centre de symétrie l'origine, la fonction correspondante est impaire.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p04_q2",
-            "type": "mcq",
-            "prompt": "Quel centre de symétrie correspond exactement à une fonction impaire ?",
-            "options": [
-              "Le point $A(1 ; 1)$",
-              "L'origine $O$ du repère",
-              "Le point $A(1 ; 2)$",
-              "N'importe quel point du plan"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Par propriété, l'imparité équivaut à la symétrie centrale par rapport à l'origine $O$."
+            "type": "fill_words",
+            "prompt": "Une fonction impaire a pour centre de symétrie ___.",
+            "options": ["l'origine $O$","le point $A(1 ; 1)$","le point $A(1 ; 2)$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$f(-x) = -f(x)$ : la courbe est symétrique par rapport à l'origine du repère."
           }
         },
         {
@@ -958,16 +863,11 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Piège : une courbe définie sur $[-1 ; 3]$ a pour centre de symétrie le point $A(1 ; 1)$, différent de l'origine.\nLa fonction correspondante est donc ni paire ni impaire, malgré l'existence d'un centre de symétrie.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p04_q3",
-            "type": "mcq",
-            "prompt": "Une courbe admet pour centre de symétrie le point $A(1 ; 1)$. Que peut-on dire de la parité de la fonction ?",
-            "options": [
-              "Elle est ni paire ni impaire",
-              "Elle est impaire",
-              "Elle est paire",
-              "Elle est impaire car tout centre donne l'imparité"
-            ],
-            "correctAnswerIndex": 0,
-            "explanation": "L'imparité exige le centre $O$ : avec un autre centre, la fonction est ni paire ni impaire."
+            "type": "true_false",
+            "prompt": "Une fonction dont la courbe a pour centre de symétrie le point $A(1 ; 1)$ est forcément impaire.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : seul le centre $O$ correspond à une fonction impaire ; avec $A(1 ; 1)$, elle n'est ni paire ni impaire."
           }
         },
         {
@@ -979,16 +879,11 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Méthode : préciser l'ensemble de définition, vérifier que $a - h \\in D_f$, calculer $f(a + h)$ et $f(a - h)$, puis leur demi-somme.\nLa conclusion vient seulement si cette demi-somme est constante et égale à $b$.",
           "exercise": {
             "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p04_q4",
-            "type": "mcq",
-            "prompt": "Dans la justification d'un centre de symétrie $\\Omega(a ; b)$, quelle quantité doit-on calculer en dernier ?",
-            "options": [
-              "Le produit $f(a + h) \\times f(a - h)$",
-              "La différence $f(a + h) - f(a - h)$",
-              "La demi-somme $\\frac{f(a + h) + f(a - h)}{2}$",
-              "L'image $f(a)$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "C'est la demi-somme des deux images qui doit valoir l'ordonnée $b$ du centre."
+            "type": "fill_words",
+            "prompt": "Pour justifier un centre de symétrie $\\Omega(a ; b)$, on calcule en dernier la ___ $\\frac{f(a + h) + f(a - h)}{2}$.",
+            "options": ["demi-somme","différence","dérivée"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\Omega(a ; b)$ est centre de symétrie si cette demi-somme vaut $b$."
           }
         },
         {
@@ -1082,42 +977,27 @@ export const MATHS_1ERE_A_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         },
         {
           "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p04_q2",
-          "type": "mcq",
-          "prompt": "Quel centre de symétrie correspond exactement à une fonction impaire ?",
-          "options": [
-            "Le point $A(1 ; 1)$",
-            "L'origine $O$ du repère",
-            "Le point $A(1 ; 2)$",
-            "N'importe quel point du plan"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Par propriété, l'imparité équivaut à la symétrie centrale par rapport à l'origine $O$."
+          "type": "fill_words",
+          "prompt": "Une fonction impaire a pour centre de symétrie ___.",
+          "options": ["l'origine $O$","le point $A(1 ; 1)$","le point $A(1 ; 2)$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$f(-x) = -f(x)$ : la courbe est symétrique par rapport à l'origine du repère."
         },
         {
           "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p04_q3",
-          "type": "mcq",
-          "prompt": "Une courbe admet pour centre de symétrie le point $A(1 ; 1)$. Que peut-on dire de la parité de la fonction ?",
-          "options": [
-            "Elle est ni paire ni impaire",
-            "Elle est impaire",
-            "Elle est paire",
-            "Elle est impaire car tout centre donne l'imparité"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "L'imparité exige le centre $O$ : avec un autre centre, la fonction est ni paire ni impaire."
+          "type": "true_false",
+          "prompt": "Une fonction dont la courbe a pour centre de symétrie le point $A(1 ; 1)$ est forcément impaire.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : seul le centre $O$ correspond à une fonction impaire ; avec $A(1 ; 1)$, elle n'est ni paire ni impaire."
         },
         {
           "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p04_q4",
-          "type": "mcq",
-          "prompt": "Dans la justification d'un centre de symétrie $\\Omega(a ; b)$, quelle quantité doit-on calculer en dernier ?",
-          "options": [
-            "Le produit $f(a + h) \\times f(a - h)$",
-            "La différence $f(a + h) - f(a - h)$",
-            "La demi-somme $\\frac{f(a + h) + f(a - h)}{2}$",
-            "L'image $f(a)$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "C'est la demi-somme des deux images qui doit valoir l'ordonnée $b$ du centre."
+          "type": "fill_words",
+          "prompt": "Pour justifier un centre de symétrie $\\Omega(a ; b)$, on calcule en dernier la ___ $\\frac{f(a + h) + f(a - h)}{2}$.",
+          "options": ["demi-somme","différence","dérivée"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\Omega(a ; b)$ est centre de symétrie si cette demi-somme vaut $b$."
         },
         {
           "id": "premiere_a1_maths_numerique_l03_generalites_sur_les_fonctions_p04_q5",
