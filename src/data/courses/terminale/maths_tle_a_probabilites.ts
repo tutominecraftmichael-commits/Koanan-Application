@@ -54,16 +54,11 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
           "paragraphText": "• Expérience aléatoire : expérience dont l'issue ne peut être connue d'avance, alors que les résultats possibles sont finis et connus.\nLancer un dé et noter la face supérieure en est l'exemple d'ouverture de la leçon.",
           "exercise": {
             "id": "terminale_a1_maths_probabilites_l02_probabilites_p01_q1",
-            "type": "mcq",
-            "prompt": "Pourquoi le lancer d'un dé est-il une expérience aléatoire ?",
-            "options": [
-              "Parce que son issue ne peut pas être connue d'avance",
-              "Parce que le dé a six faces",
-              "Parce qu'on peut le lancer plusieurs fois",
-              "Parce que les résultats sont des nombres"
-            ],
+            "type": "true_false",
+            "prompt": "Le lancer d'un dé est une expérience aléatoire, car son issue ne peut pas être connue d'avance.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "La leçon définit une expérience aléatoire comme une expérience dont l'issue ne peut être connue d'avance."
+            "explanation": "Vrai : c'est la définition d'une expérience aléatoire."
           }
         },
         {
@@ -75,16 +70,11 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
           "paragraphText": "• Éventualité : chaque résultat possible d'une expérience aléatoire.\n• Univers : ensemble de toutes les éventualités, noté $\\Omega$. Pour le dé à six faces, $\\Omega = \\{1 ; 2 ; 3 ; 4 ; 5 ; 6\\}$.",
           "exercise": {
             "id": "terminale_a1_maths_probabilites_l02_probabilites_p01_q2",
-            "type": "mcq",
-            "prompt": "Dans le lancer d'un dé à six faces, le nombre $6$ est :",
-            "options": [
-              "Une éventualité",
-              "Un événement",
-              "L'univers",
-              "Une probabilité"
-            ],
+            "type": "fill_words",
+            "prompt": "Dans le lancer d'un dé à six faces, le résultat $6$ est ___.",
+            "options": ["une éventualité","l'univers","une probabilité","un intervalle"],
             "correctAnswerIndex": 0,
-            "explanation": "Chaque résultat possible est une éventualité : $6$ est l'une des six éventualités du dé."
+            "explanation": "Chaque résultat possible de l'expérience est une éventualité."
           }
         },
         {
@@ -159,16 +149,11 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
           "paragraphText": "• Exemple de la leçon : au lancer d'un dé, l'événement $A$ « obtenir un nombre pair » regroupe les faces paires.\nEn extension, $A = \\{2 ; 4 ; 6\\}$.",
           "exercise": {
             "id": "terminale_a1_maths_probabilites_l02_probabilites_p01_q6",
-            "type": "mcq",
-            "prompt": "Comment s'écrit en extension l'événement « obtenir un nombre pair » au dé à six faces ?",
-            "options": [
-              "$\\{1 ; 3 ; 5\\}$",
-              "$\\{6\\}$",
-              "$\\{1 ; 2 ; 3 ; 4 ; 5 ; 6\\}$",
-              "$\\{2 ; 4 ; 6\\}$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Les nombres pairs entre $1$ et $6$ sont $2$, $4$ et $6$ : $A = \\{2 ; 4 ; 6\\}$."
+            "type": "fill_words",
+            "prompt": "Au dé à six faces, l'événement « obtenir un nombre pair » s'écrit en extension ___.",
+            "options": ["$\\{2 ; 4 ; 6\\}$","$\\{1 ; 3 ; 5\\}$","$\\{6\\}$","$\\{0 ; 2 ; 4 ; 6\\}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Les faces paires du dé sont $2$, $4$ et $6$."
           }
         },
         {
@@ -207,29 +192,19 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_maths_probabilites_l02_probabilites_p01_q1",
-          "type": "mcq",
-          "prompt": "Pourquoi le lancer d'un dé est-il une expérience aléatoire ?",
-          "options": [
-            "Parce que son issue ne peut pas être connue d'avance",
-            "Parce que le dé a six faces",
-            "Parce qu'on peut le lancer plusieurs fois",
-            "Parce que les résultats sont des nombres"
-          ],
+          "type": "true_false",
+          "prompt": "Le lancer d'un dé est une expérience aléatoire, car son issue ne peut pas être connue d'avance.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "La leçon définit une expérience aléatoire comme une expérience dont l'issue ne peut être connue d'avance."
+          "explanation": "Vrai : c'est la définition d'une expérience aléatoire."
         },
         {
           "id": "terminale_a1_maths_probabilites_l02_probabilites_p01_q2",
-          "type": "mcq",
-          "prompt": "Dans le lancer d'un dé à six faces, le nombre $6$ est :",
-          "options": [
-            "Une éventualité",
-            "Un événement",
-            "L'univers",
-            "Une probabilité"
-          ],
+          "type": "fill_words",
+          "prompt": "Dans le lancer d'un dé à six faces, le résultat $6$ est ___.",
+          "options": ["une éventualité","l'univers","une probabilité","un intervalle"],
           "correctAnswerIndex": 0,
-          "explanation": "Chaque résultat possible est une éventualité : $6$ est l'une des six éventualités du dé."
+          "explanation": "Chaque résultat possible de l'expérience est une éventualité."
         },
         {
           "id": "terminale_a1_maths_probabilites_l02_probabilites_p01_q3",
@@ -272,16 +247,11 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_probabilites_l02_probabilites_p01_q6",
-          "type": "mcq",
-          "prompt": "Comment s'écrit en extension l'événement « obtenir un nombre pair » au dé à six faces ?",
-          "options": [
-            "$\\{1 ; 3 ; 5\\}$",
-            "$\\{6\\}$",
-            "$\\{1 ; 2 ; 3 ; 4 ; 5 ; 6\\}$",
-            "$\\{2 ; 4 ; 6\\}$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Les nombres pairs entre $1$ et $6$ sont $2$, $4$ et $6$ : $A = \\{2 ; 4 ; 6\\}$."
+          "type": "fill_words",
+          "prompt": "Au dé à six faces, l'événement « obtenir un nombre pair » s'écrit en extension ___.",
+          "options": ["$\\{2 ; 4 ; 6\\}$","$\\{1 ; 3 ; 5\\}$","$\\{6\\}$","$\\{0 ; 2 ; 4 ; 6\\}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Les faces paires du dé sont $2$, $4$ et $6$."
         },
         {
           "id": "terminale_a1_maths_probabilites_l02_probabilites_p01_relier",
@@ -374,16 +344,11 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
           "paragraphText": "• L'intersection $A \\cap B$ est l'événement « $A$ et $B$ ».\nIl ne se réalise que si $A$ et $B$ se réalisent à la fois, comme obtenir à la fois un nombre pair et un multiple de $3$ au dé, soit le $6$.",
           "exercise": {
             "id": "terminale_a1_maths_probabilites_l02_probabilites_p02_q2",
-            "type": "mcq",
-            "prompt": "L'événement « $A$ et $B$ » se note :",
-            "options": [
-              "$A \\cup B$",
-              "$A \\cap B$",
-              "$\\bar{A}$",
-              "$A \\subset B$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "« $A$ et $B$ » est l'intersection $A \\cap B$, réalisée quand les deux événements se réalisent ensemble."
+            "type": "fill_words",
+            "prompt": "L'événement « $A$ et $B$ » se note ___.",
+            "options": ["$A \\cap B$","$A \\cup B$","$\\bar{A}$","$A \\subset B$"],
+            "correctAnswerIndex": 0,
+            "explanation": "« et » correspond à l'intersection $\\cap$."
           }
         },
         {
@@ -416,16 +381,11 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
           "paragraphText": "• Si $A \\cap B = \\emptyset$, alors $A$ et $B$ sont disjoints : en probabilités, on dit qu'ils sont incompatibles.\nExemple du tableau : « obtenir un nombre pair » et « obtenir un nombre impair » sont incompatibles.",
           "exercise": {
             "id": "terminale_a1_maths_probabilites_l02_probabilites_p02_q4",
-            "type": "mcq",
-            "prompt": "Deux événements $A$ et $B$ sont incompatibles lorsque :",
-            "options": [
-              "$A \\cup B = \\Omega$",
-              "$A = B$",
-              "$A \\cap B = \\emptyset$",
-              "$A \\subset B$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Incompatibles signifie que l'intersection est vide : ils ne peuvent pas se réaliser en même temps."
+            "type": "fill_words",
+            "prompt": "Deux événements $A$ et $B$ sont incompatibles lorsque ___.",
+            "options": ["$A \\cap B = \\emptyset$","$A \\cup B = \\Omega$","$A = B$","$A \\subset B$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Incompatibles : ils ne peuvent pas se réaliser en même temps."
           }
         },
         {
@@ -437,16 +397,11 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
           "paragraphText": "• Piège : affirmer que deux événements incompatibles sont contraires est faux.\nEn revanche, deux événements contraires sont bien incompatibles.",
           "exercise": {
             "id": "terminale_a1_maths_probabilites_l02_probabilites_p02_q5",
-            "type": "mcq",
-            "prompt": "L'affirmation « deux événements incompatibles sont contraires » est :",
-            "options": [
-              "Vraie",
-              "Vraie seulement pour le dé",
-              "Toujours impossible à décider",
-              "Fausse"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Incompatibles n'implique pas contraires, alors que contraires implique incompatibles : l'affirmation est fausse."
+            "type": "true_false",
+            "prompt": "Deux événements incompatibles sont toujours contraires.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : au dé, « obtenir $1$ » et « obtenir $2$ » sont incompatibles mais pas contraires ; des contraires vérifient en plus $A \\cup B = \\Omega$."
           }
         },
         {
@@ -519,16 +474,11 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_probabilites_l02_probabilites_p02_q2",
-          "type": "mcq",
-          "prompt": "L'événement « $A$ et $B$ » se note :",
-          "options": [
-            "$A \\cup B$",
-            "$A \\cap B$",
-            "$\\bar{A}$",
-            "$A \\subset B$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "« $A$ et $B$ » est l'intersection $A \\cap B$, réalisée quand les deux événements se réalisent ensemble."
+          "type": "fill_words",
+          "prompt": "L'événement « $A$ et $B$ » se note ___.",
+          "options": ["$A \\cap B$","$A \\cup B$","$\\bar{A}$","$A \\subset B$"],
+          "correctAnswerIndex": 0,
+          "explanation": "« et » correspond à l'intersection $\\cap$."
         },
         {
           "id": "terminale_a1_maths_probabilites_l02_probabilites_p02_q3",
@@ -545,29 +495,19 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_probabilites_l02_probabilites_p02_q4",
-          "type": "mcq",
-          "prompt": "Deux événements $A$ et $B$ sont incompatibles lorsque :",
-          "options": [
-            "$A \\cup B = \\Omega$",
-            "$A = B$",
-            "$A \\cap B = \\emptyset$",
-            "$A \\subset B$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Incompatibles signifie que l'intersection est vide : ils ne peuvent pas se réaliser en même temps."
+          "type": "fill_words",
+          "prompt": "Deux événements $A$ et $B$ sont incompatibles lorsque ___.",
+          "options": ["$A \\cap B = \\emptyset$","$A \\cup B = \\Omega$","$A = B$","$A \\subset B$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Incompatibles : ils ne peuvent pas se réaliser en même temps."
         },
         {
           "id": "terminale_a1_maths_probabilites_l02_probabilites_p02_q5",
-          "type": "mcq",
-          "prompt": "L'affirmation « deux événements incompatibles sont contraires » est :",
-          "options": [
-            "Vraie",
-            "Vraie seulement pour le dé",
-            "Toujours impossible à décider",
-            "Fausse"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Incompatibles n'implique pas contraires, alors que contraires implique incompatibles : l'affirmation est fausse."
+          "type": "true_false",
+          "prompt": "Deux événements incompatibles sont toujours contraires.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : au dé, « obtenir $1$ » et « obtenir $2$ » sont incompatibles mais pas contraires ; des contraires vérifient en plus $A \\cup B = \\Omega$."
         },
         {
           "id": "terminale_a1_maths_probabilites_l02_probabilites_p02_q6",
@@ -673,16 +613,11 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
           "paragraphText": "• Propriété : $P(\\bar{A}) = 1 - P(A)$.\nElle sert dès qu'un événement est plus facile à décrire par ce qu'il exclut que par ce qu'il contient.",
           "exercise": {
             "id": "terminale_a1_maths_probabilites_l02_probabilites_p03_q2",
-            "type": "mcq",
-            "prompt": "Si $P(A) = 0{,}3$, que vaut $P(\\bar{A})$ ?",
-            "options": [
-              "$0{,}3$",
-              "$0{,}5$",
-              "$0{,}7$",
-              "$1{,}3$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Par la propriété du contraire : $1 - 0{,}3 = 0{,}7$."
+            "type": "fill_words",
+            "prompt": "Si $P(A) = 0{,}3$, alors $P(\\bar{A})$ vaut ___.",
+            "options": ["$0{,}7$","$0{,}3$","$0{,}5$","$1{,}3$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$P(\\bar{A}) = 1 - P(A) = 1 - 0{,}3 = 0{,}7$."
           }
         },
         {
@@ -715,16 +650,11 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
           "paragraphText": "• Méthode : on utilise que la somme des probabilités des faces vaut $1$.\nPour un dé pipé dont trois faces ont pour probabilité $\\frac{1}{8}$ et deux faces $\\frac{1}{4}$, il reste une seule inconnue, $P(5)$.",
           "exercise": {
             "id": "terminale_a1_maths_probabilites_l02_probabilites_p03_q4",
-            "type": "mcq",
-            "prompt": "Un dé pipé vérifie $P(1) = P(3) = P(4) = \\frac{1}{8}$ et $P(2) = P(6) = \\frac{1}{4}$. Que vaut $P(5)$ ?",
-            "options": [
-              "$\\frac{1}{4}$",
-              "$\\frac{3}{8}$",
-              "$\\frac{1}{8}$",
-              "$\\frac{1}{2}$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "La somme vaut $1$ : il reste $1$ diminué des cinq probabilités connues, soit $\\frac{1}{8}$."
+            "type": "fill_words",
+            "prompt": "Un dé pipé vérifie $P(1) = P(3) = P(4) = \\frac{1}{8}$ et $P(2) = P(6) = \\frac{1}{4}$. On en déduit $P(5)$ = ___.",
+            "options": ["$\\frac{1}{8}$","$\\frac{1}{4}$","$\\frac{3}{8}$","$\\frac{1}{2}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$P(5) = 1 - \\frac{3}{8} - \\frac{2}{4} = \\frac{1}{8}$."
           }
         },
         {
@@ -736,16 +666,11 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
           "paragraphText": "• Piège : la probabilité d'un événement vérifie toujours $0 \\leq P(A) \\leq 1$.\nUn résultat supérieur à $1$ signale forcément une erreur de calcul ou de formule.",
           "exercise": {
             "id": "terminale_a1_maths_probabilites_l02_probabilites_p03_q5",
-            "type": "mcq",
-            "prompt": "Laquelle de ces valeurs peut être la probabilité d'un événement ?",
-            "options": [
-              "$0{,}7$",
-              "$1{,}2$",
-              "$-0{,}1$",
-              "$2$"
-            ],
+            "type": "true_false",
+            "prompt": "$0{,}7$ peut être la probabilité d'un événement, mais pas $1{,}2$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "Seule la valeur $0{,}7$ est comprise entre $0$ et $1$, comme l'exige la remarque de la leçon."
+            "explanation": "Vrai : une probabilité est toujours comprise entre $0$ et $1$."
           }
         },
         {
@@ -818,16 +743,11 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_probabilites_l02_probabilites_p03_q2",
-          "type": "mcq",
-          "prompt": "Si $P(A) = 0{,}3$, que vaut $P(\\bar{A})$ ?",
-          "options": [
-            "$0{,}3$",
-            "$0{,}5$",
-            "$0{,}7$",
-            "$1{,}3$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Par la propriété du contraire : $1 - 0{,}3 = 0{,}7$."
+          "type": "fill_words",
+          "prompt": "Si $P(A) = 0{,}3$, alors $P(\\bar{A})$ vaut ___.",
+          "options": ["$0{,}7$","$0{,}3$","$0{,}5$","$1{,}3$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$P(\\bar{A}) = 1 - P(A) = 1 - 0{,}3 = 0{,}7$."
         },
         {
           "id": "terminale_a1_maths_probabilites_l02_probabilites_p03_q3",
@@ -844,29 +764,19 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_probabilites_l02_probabilites_p03_q4",
-          "type": "mcq",
-          "prompt": "Un dé pipé vérifie $P(1) = P(3) = P(4) = \\frac{1}{8}$ et $P(2) = P(6) = \\frac{1}{4}$. Que vaut $P(5)$ ?",
-          "options": [
-            "$\\frac{1}{4}$",
-            "$\\frac{3}{8}$",
-            "$\\frac{1}{8}$",
-            "$\\frac{1}{2}$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "La somme vaut $1$ : il reste $1$ diminué des cinq probabilités connues, soit $\\frac{1}{8}$."
+          "type": "fill_words",
+          "prompt": "Un dé pipé vérifie $P(1) = P(3) = P(4) = \\frac{1}{8}$ et $P(2) = P(6) = \\frac{1}{4}$. On en déduit $P(5)$ = ___.",
+          "options": ["$\\frac{1}{8}$","$\\frac{1}{4}$","$\\frac{3}{8}$","$\\frac{1}{2}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$P(5) = 1 - \\frac{3}{8} - \\frac{2}{4} = \\frac{1}{8}$."
         },
         {
           "id": "terminale_a1_maths_probabilites_l02_probabilites_p03_q5",
-          "type": "mcq",
-          "prompt": "Laquelle de ces valeurs peut être la probabilité d'un événement ?",
-          "options": [
-            "$0{,}7$",
-            "$1{,}2$",
-            "$-0{,}1$",
-            "$2$"
-          ],
+          "type": "true_false",
+          "prompt": "$0{,}7$ peut être la probabilité d'un événement, mais pas $1{,}2$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Seule la valeur $0{,}7$ est comprise entre $0$ et $1$, comme l'exige la remarque de la leçon."
+          "explanation": "Vrai : une probabilité est toujours comprise entre $0$ et $1$."
         },
         {
           "id": "terminale_a1_maths_probabilites_l02_probabilites_p03_q6",
@@ -967,16 +877,11 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
           "paragraphText": "• En équiprobabilité, $P(A) = \\frac{\\text{card}(A)}{\\text{card}(\\Omega)}$.\nC'est le quotient du nombre de cas favorables par le nombre de cas possibles.",
           "exercise": {
             "id": "terminale_a1_maths_probabilites_l02_probabilites_p04_q2",
-            "type": "mcq",
-            "prompt": "En équiprobabilité, la probabilité d'un événement $A$ est :",
-            "options": [
-              "Le cardinal de $A$ seul",
-              "Le nombre de cas possibles divisé par le nombre de cas favorables",
-              "Toujours $\\frac{1}{2}$",
-              "Le nombre de cas favorables divisé par le nombre de cas possibles"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "La formule de la leçon : cas favorables sur cas possibles."
+            "type": "true_false",
+            "prompt": "En situation d'équiprobabilité, $P(A)$ est le nombre de cas possibles divisé par le nombre de cas favorables à $A$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : c'est l'inverse, $P(A) = \\frac{\\text{cas favorables}}{\\text{cas possibles}}$."
           }
         },
         {
@@ -988,16 +893,11 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
           "paragraphText": "• Pour un dé parfait à six faces, chaque face a pour probabilité $\\frac{1}{\\text{card}(\\Omega)}$.\nL'univers compte six éventualités équiprobables.",
           "exercise": {
             "id": "terminale_a1_maths_probabilites_l02_probabilites_p04_q3",
-            "type": "mcq",
-            "prompt": "Pour un dé équilibré à six faces, que vaut la probabilité d'obtenir le $4$ ?",
-            "options": [
-              "$\\frac{1}{4}$",
-              "$\\frac{1}{6}$",
-              "$\\frac{4}{6}$",
-              "$1$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Chaque éventualité a pour probabilité $\\frac{1}{6}$ en équiprobabilité."
+            "type": "fill_words",
+            "prompt": "Avec un dé équilibré à six faces, la probabilité d'obtenir le $4$ est ___.",
+            "options": ["$\\frac{1}{6}$","$\\frac{1}{4}$","$\\frac{4}{6}$","$1$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$1$ cas favorable sur $6$ cas possibles, tous équiprobables."
           }
         },
         {
@@ -1009,16 +909,11 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
           "paragraphText": "• Méthode : pour un tirage simultané, le nombre de cas se compte avec les combinaisons.\nPar exemple, l'univers des tirages de $4$ pièces parmi $30$ compte $C_{30}^{4} = 27405$ cas possibles.",
           "exercise": {
             "id": "terminale_a1_maths_probabilites_l02_probabilites_p04_q4",
-            "type": "mcq",
-            "prompt": "Combien de tirages possibles y a-t-il quand on tire simultanément $4$ pièces parmi $30$ ?",
-            "options": [
-              "$120$",
-              "$30$",
-              "$27405$",
-              "$657720$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le nombre de cas possibles est $C_{30}^{4} = 27405$."
+            "type": "fill_words",
+            "prompt": "Le nombre de tirages simultanés de $4$ pièces parmi $30$ est ___.",
+            "options": ["$27405$","$657720$","$120$","$30$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$C_{30}^4 = \\frac{30 \\times 29 \\times 28 \\times 27}{24} = 27405$."
           }
         },
         {
@@ -1112,42 +1007,27 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_probabilites_l02_probabilites_p04_q2",
-          "type": "mcq",
-          "prompt": "En équiprobabilité, la probabilité d'un événement $A$ est :",
-          "options": [
-            "Le cardinal de $A$ seul",
-            "Le nombre de cas possibles divisé par le nombre de cas favorables",
-            "Toujours $\\frac{1}{2}$",
-            "Le nombre de cas favorables divisé par le nombre de cas possibles"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "La formule de la leçon : cas favorables sur cas possibles."
+          "type": "true_false",
+          "prompt": "En situation d'équiprobabilité, $P(A)$ est le nombre de cas possibles divisé par le nombre de cas favorables à $A$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c'est l'inverse, $P(A) = \\frac{\\text{cas favorables}}{\\text{cas possibles}}$."
         },
         {
           "id": "terminale_a1_maths_probabilites_l02_probabilites_p04_q3",
-          "type": "mcq",
-          "prompt": "Pour un dé équilibré à six faces, que vaut la probabilité d'obtenir le $4$ ?",
-          "options": [
-            "$\\frac{1}{4}$",
-            "$\\frac{1}{6}$",
-            "$\\frac{4}{6}$",
-            "$1$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Chaque éventualité a pour probabilité $\\frac{1}{6}$ en équiprobabilité."
+          "type": "fill_words",
+          "prompt": "Avec un dé équilibré à six faces, la probabilité d'obtenir le $4$ est ___.",
+          "options": ["$\\frac{1}{6}$","$\\frac{1}{4}$","$\\frac{4}{6}$","$1$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$1$ cas favorable sur $6$ cas possibles, tous équiprobables."
         },
         {
           "id": "terminale_a1_maths_probabilites_l02_probabilites_p04_q4",
-          "type": "mcq",
-          "prompt": "Combien de tirages possibles y a-t-il quand on tire simultanément $4$ pièces parmi $30$ ?",
-          "options": [
-            "$120$",
-            "$30$",
-            "$27405$",
-            "$657720$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le nombre de cas possibles est $C_{30}^{4} = 27405$."
+          "type": "fill_words",
+          "prompt": "Le nombre de tirages simultanés de $4$ pièces parmi $30$ est ___.",
+          "options": ["$27405$","$657720$","$120$","$30$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$C_{30}^4 = \\frac{30 \\times 29 \\times 28 \\times 27}{24} = 27405$."
         },
         {
           "id": "terminale_a1_maths_probabilites_l02_probabilites_p04_q5",
@@ -1262,16 +1142,11 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
           "paragraphText": "• L'ensemble des valeurs prises par $X$ est l'ensemble de toutes les images des éléments de $\\Omega$ par $X$, noté $\\Omega'$.\nPour $X$ valant $0$ si le dé donne un nombre pair et $1$ sinon, $\\Omega' = \\{0 ; 1\\}$.",
           "exercise": {
             "id": "terminale_a1_maths_probabilites_l02_probabilites_p05_q2",
-            "type": "mcq",
-            "prompt": "Pour le dé avec $X = 0$ si le nombre est pair et $X = 1$ s'il est impair, que vaut $\\Omega'$ ?",
-            "options": [
-              "$\\{0 ; 1\\}$",
-              "$\\{1 ; 2 ; 3 ; 4 ; 5 ; 6\\}$",
-              "$\\{0\\}$",
-              "$\\{2 ; 4 ; 6\\}$"
-            ],
+            "type": "fill_words",
+            "prompt": "On lance un dé ; $X = 0$ si le nombre est pair, $X = 1$ s'il est impair. L'ensemble $\\Omega'$ des valeurs de $X$ est ___.",
+            "options": ["$\\{0 ; 1\\}$","$\\{1 ; 2 ; 3 ; 4 ; 5 ; 6\\}$","$\\{0\\}$","$\\{2 ; 4 ; 6\\}$"],
             "correctAnswerIndex": 0,
-            "explanation": "Les seules images possibles sont $0$ pour un nombre pair et $1$ pour un nombre impair : $\\Omega' = \\{0 ; 1\\}$."
+            "explanation": "$X$ ne prend que les valeurs $0$ et $1$."
           }
         },
         {
@@ -1283,16 +1158,11 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
           "paragraphText": "• La loi de probabilité associe à chaque valeur $x_i$ le nombre $p_i = P(X = x_i)$.\nComme pour toute probabilité, la somme de tous les $p_i$ vaut $1$ : c'est le contrôle à faire après chaque calcul de loi.",
           "exercise": {
             "id": "terminale_a1_maths_probabilites_l02_probabilites_p05_q3",
-            "type": "mcq",
-            "prompt": "Que vaut la somme des probabilités d'une loi de probabilité ?",
-            "options": [
-              "$0$",
-              "$1$",
-              "Le nombre de valeurs prises",
-              "Cela dépend de $X$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "La remarque de la leçon le rappelle : la somme des $p_i$ d'une loi vaut $1$."
+            "type": "true_false",
+            "prompt": "La somme des probabilités d'une loi de probabilité vaut toujours $1$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : les événements $\\{X = x_i\\}$ forment une partition de l'univers."
           }
         },
         {
@@ -1304,16 +1174,11 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
           "paragraphText": "• Méthode : on compte les tirages avec les combinaisons, valeur par valeur.\nPour $X$ nombre de boules noires parmi $2$ tirées d'une urne de $2$ noires et $3$ rouges, l'univers compte $C_{5}^{2} = 10$ tirages.",
           "exercise": {
             "id": "terminale_a1_maths_probabilites_l02_probabilites_p05_q4",
-            "type": "mcq",
-            "prompt": "On tire simultanément $2$ boules d'une urne de $2$ noires et $3$ rouges ; $X$ est le nombre de boules noires tirées. Que vaut $P(X = 1)$ ?",
-            "options": [
-              "$\\frac{1}{10}$",
-              "$\\frac{3}{10}$",
-              "$\\frac{6}{10}$",
-              "$\\frac{1}{2}$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Une noire et une rouge : $2 \\times 3 = 6$ cas favorables sur $10$, soit $\\frac{6}{10}$."
+            "type": "fill_words",
+            "prompt": "On tire simultanément $2$ boules d'une urne de $2$ noires et $3$ rouges ; $X$ compte les noires tirées. Alors $P(X = 1)$ = ___.",
+            "options": ["$\\frac{6}{10}$","$\\frac{1}{10}$","$\\frac{3}{10}$","$\\frac{1}{2}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$P(X = 1) = \\frac{2 \\times 3}{C_5^2} = \\frac{6}{10}$."
           }
         },
         {
@@ -1407,42 +1272,27 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_probabilites_l02_probabilites_p05_q2",
-          "type": "mcq",
-          "prompt": "Pour le dé avec $X = 0$ si le nombre est pair et $X = 1$ s'il est impair, que vaut $\\Omega'$ ?",
-          "options": [
-            "$\\{0 ; 1\\}$",
-            "$\\{1 ; 2 ; 3 ; 4 ; 5 ; 6\\}$",
-            "$\\{0\\}$",
-            "$\\{2 ; 4 ; 6\\}$"
-          ],
+          "type": "fill_words",
+          "prompt": "On lance un dé ; $X = 0$ si le nombre est pair, $X = 1$ s'il est impair. L'ensemble $\\Omega'$ des valeurs de $X$ est ___.",
+          "options": ["$\\{0 ; 1\\}$","$\\{1 ; 2 ; 3 ; 4 ; 5 ; 6\\}$","$\\{0\\}$","$\\{2 ; 4 ; 6\\}$"],
           "correctAnswerIndex": 0,
-          "explanation": "Les seules images possibles sont $0$ pour un nombre pair et $1$ pour un nombre impair : $\\Omega' = \\{0 ; 1\\}$."
+          "explanation": "$X$ ne prend que les valeurs $0$ et $1$."
         },
         {
           "id": "terminale_a1_maths_probabilites_l02_probabilites_p05_q3",
-          "type": "mcq",
-          "prompt": "Que vaut la somme des probabilités d'une loi de probabilité ?",
-          "options": [
-            "$0$",
-            "$1$",
-            "Le nombre de valeurs prises",
-            "Cela dépend de $X$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "La remarque de la leçon le rappelle : la somme des $p_i$ d'une loi vaut $1$."
+          "type": "true_false",
+          "prompt": "La somme des probabilités d'une loi de probabilité vaut toujours $1$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : les événements $\\{X = x_i\\}$ forment une partition de l'univers."
         },
         {
           "id": "terminale_a1_maths_probabilites_l02_probabilites_p05_q4",
-          "type": "mcq",
-          "prompt": "On tire simultanément $2$ boules d'une urne de $2$ noires et $3$ rouges ; $X$ est le nombre de boules noires tirées. Que vaut $P(X = 1)$ ?",
-          "options": [
-            "$\\frac{1}{10}$",
-            "$\\frac{3}{10}$",
-            "$\\frac{6}{10}$",
-            "$\\frac{1}{2}$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Une noire et une rouge : $2 \\times 3 = 6$ cas favorables sur $10$, soit $\\frac{6}{10}$."
+          "type": "fill_words",
+          "prompt": "On tire simultanément $2$ boules d'une urne de $2$ noires et $3$ rouges ; $X$ compte les noires tirées. Alors $P(X = 1)$ = ___.",
+          "options": ["$\\frac{6}{10}$","$\\frac{1}{10}$","$\\frac{3}{10}$","$\\frac{1}{2}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$P(X = 1) = \\frac{2 \\times 3}{C_5^2} = \\frac{6}{10}$."
         },
         {
           "id": "terminale_a1_maths_probabilites_l02_probabilites_p05_q5",
@@ -1562,16 +1412,11 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
           "paragraphText": "• La variance est $V(X) = p_1 x_1^2 + \\dots + p_n x_n^2 - (E(X))^2$.\n• L'écart type est $\\sigma = \\sqrt{V(X)}$ : il se déduit donc directement de la variance.",
           "exercise": {
             "id": "terminale_a1_maths_probabilites_l02_probabilites_p06_q2",
-            "type": "mcq",
-            "prompt": "Comment obtient-on l'écart type à partir de la variance ?",
-            "options": [
-              "En divisant la variance par $2$",
-              "En prenant la racine carrée de la variance",
-              "En élevant la variance au carré",
-              "En ajoutant l'espérance"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Par définition, $\\sigma = \\sqrt{V(X)}$."
+            "type": "fill_words",
+            "prompt": "L'écart type d'une variable aléatoire s'obtient en prenant ___ de sa variance.",
+            "options": ["la racine carrée","le carré","la moitié","le double"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\sigma(X) = \\sqrt{V(X)}$."
           }
         },
         {
@@ -1583,16 +1428,11 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
           "paragraphText": "• Quand $X$ est le gain algébrique d'un joueur, le signe de $E(X)$ tranche : positif, jeu favorable ; nul, jeu équitable ; négatif, jeu défavorable.\nC'est la remarque de la leçon qui sert dans les situations de jeu.",
           "exercise": {
             "id": "terminale_a1_maths_probabilites_l02_probabilites_p06_q3",
-            "type": "mcq",
-            "prompt": "Si le gain algébrique $X$ d'un joueur vérifie $E(X) = 0$, le jeu est :",
-            "options": [
-              "Favorable au joueur",
-              "Équitable",
-              "Défavorable au joueur",
-              "Impossible"
-            ],
+            "type": "true_false",
+            "prompt": "Si l'espérance du gain algébrique d'un joueur vaut $0$, le jeu est favorable au joueur.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "La remarque de la leçon : $E(X) = 0$ signifie que le jeu est équitable."
+            "explanation": "Faux : $E(X) = 0$ signifie que le jeu est équitable."
           }
         },
         {
@@ -1604,16 +1444,11 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
           "paragraphText": "• Méthode : on multiplie chaque valeur par sa probabilité, puis on additionne.\nPour les valeurs $-15$, $0$, $15$ et $30$ de probabilités $\\frac{1}{8}$, $\\frac{3}{8}$, $\\frac{3}{8}$ et $\\frac{1}{8}$, les produits se compensent partiellement.",
           "exercise": {
             "id": "terminale_a1_maths_probabilites_l02_probabilites_p06_q4",
-            "type": "mcq",
-            "prompt": "$X$ prend les valeurs $-15$, $0$, $15$ et $30$ avec les probabilités $\\frac{1}{8}$, $\\frac{3}{8}$, $\\frac{3}{8}$ et $\\frac{1}{8}$. Que vaut $E(X)$ ?",
-            "options": [
-              "$0$",
-              "$15$",
-              "$\\frac{15}{2}$",
-              "$\\frac{60}{8}$ simplifié en $30$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le calcul donne $\\frac{60}{8}$, qui se simplifie en $\\frac{15}{2}$."
+            "type": "fill_words",
+            "prompt": "$X$ prend les valeurs $-15$, $0$, $15$ et $30$ avec les probabilités $\\frac{1}{8}$, $\\frac{3}{8}$, $\\frac{3}{8}$ et $\\frac{1}{8}$. Alors $E(X)$ = ___.",
+            "options": ["$\\frac{15}{2}$","$0$","$15$","$30$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$E(X) = \\frac{-15 + 0 + 45 + 30}{8} = \\frac{60}{8} = \\frac{15}{2}$."
           }
         },
         {
@@ -1707,42 +1542,27 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_probabilites_l02_probabilites_p06_q2",
-          "type": "mcq",
-          "prompt": "Comment obtient-on l'écart type à partir de la variance ?",
-          "options": [
-            "En divisant la variance par $2$",
-            "En prenant la racine carrée de la variance",
-            "En élevant la variance au carré",
-            "En ajoutant l'espérance"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Par définition, $\\sigma = \\sqrt{V(X)}$."
+          "type": "fill_words",
+          "prompt": "L'écart type d'une variable aléatoire s'obtient en prenant ___ de sa variance.",
+          "options": ["la racine carrée","le carré","la moitié","le double"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\sigma(X) = \\sqrt{V(X)}$."
         },
         {
           "id": "terminale_a1_maths_probabilites_l02_probabilites_p06_q3",
-          "type": "mcq",
-          "prompt": "Si le gain algébrique $X$ d'un joueur vérifie $E(X) = 0$, le jeu est :",
-          "options": [
-            "Favorable au joueur",
-            "Équitable",
-            "Défavorable au joueur",
-            "Impossible"
-          ],
+          "type": "true_false",
+          "prompt": "Si l'espérance du gain algébrique d'un joueur vaut $0$, le jeu est favorable au joueur.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "La remarque de la leçon : $E(X) = 0$ signifie que le jeu est équitable."
+          "explanation": "Faux : $E(X) = 0$ signifie que le jeu est équitable."
         },
         {
           "id": "terminale_a1_maths_probabilites_l02_probabilites_p06_q4",
-          "type": "mcq",
-          "prompt": "$X$ prend les valeurs $-15$, $0$, $15$ et $30$ avec les probabilités $\\frac{1}{8}$, $\\frac{3}{8}$, $\\frac{3}{8}$ et $\\frac{1}{8}$. Que vaut $E(X)$ ?",
-          "options": [
-            "$0$",
-            "$15$",
-            "$\\frac{15}{2}$",
-            "$\\frac{60}{8}$ simplifié en $30$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le calcul donne $\\frac{60}{8}$, qui se simplifie en $\\frac{15}{2}$."
+          "type": "fill_words",
+          "prompt": "$X$ prend les valeurs $-15$, $0$, $15$ et $30$ avec les probabilités $\\frac{1}{8}$, $\\frac{3}{8}$, $\\frac{3}{8}$ et $\\frac{1}{8}$. Alors $E(X)$ = ___.",
+          "options": ["$\\frac{15}{2}$","$0$","$15$","$30$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$E(X) = \\frac{-15 + 0 + 45 + 30}{8} = \\frac{60}{8} = \\frac{15}{2}$."
         },
         {
           "id": "terminale_a1_maths_probabilites_l02_probabilites_p06_q5",

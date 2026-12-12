@@ -74,16 +74,11 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "paragraphText": "De la première équation $x - 2y = 3$, on tire $x = 3 + 2y$.\nC'est l'étape qui prépare la substitution : une inconnue est exprimée en fonction de l'autre.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p01_q2",
-            "type": "mcq",
-            "prompt": "Dans le système $\\begin{cases} x - 2y = 3 \\\\ x + y = -3 \\end{cases}$, la première équation donne :",
-            "options": [
-              "$x = 3 - 2y$",
-              "$x = 2y - 3$",
-              "$y = 3 + 2x$",
-              "$x = 3 + 2y$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "On passe $2y$ dans l'autre membre : $x - 2y = 3$ équivaut à $x = 3 + 2y$."
+            "type": "fill_words",
+            "prompt": "Dans le système $\\begin{cases} x - 2y = 3 \\\\ x + y = -3 \\end{cases}$, on isole $x$ dans la première équation : $x$ = ___.",
+            "options": ["$3 + 2y$","$3 - 2y$","$2y - 3$","$-3 - 2y$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$x - 2y = 3$ donne $x = 3 + 2y$."
           }
         },
         {
@@ -116,16 +111,11 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "paragraphText": "Connaissant $y = -2$, on revient à l'expression $x = 3 + 2y$.\nOn calcule $x = 3 + 2 \\times (-2) = -1$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p01_q4",
-            "type": "mcq",
-            "prompt": "Dans le système $\\begin{cases} x - 2y = 3 \\\\ x + y = -3 \\end{cases}$, avec $y = -2$, la valeur de $x$ est :",
-            "options": [
-              "$x = -1$",
-              "$x = 7$",
-              "$x = -2$",
-              "$x = 1$"
-            ],
+            "type": "fill_words",
+            "prompt": "Par substitution avec $x = 3 + 2y$ et $y = -2$, on trouve $x$ = ___.",
+            "options": ["$-1$","$7$","$-2$","$1$"],
             "correctAnswerIndex": 0,
-            "explanation": "On remplace $y$ par $-2$ : $x = 3 - 4 = -1$."
+            "explanation": "$x = 3 + 2 \\times (-2) = -1$."
           }
         },
         {
@@ -137,16 +127,11 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "paragraphText": "Piège : le couple solution s'écrit $(x ; y)$, dans cet ordre.\nIci $x = -1$ et $y = -2$ : le couple $(-2 ; -1)$ n'est pas solution, car il ne vérifie pas la première équation.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p01_q5",
-            "type": "mcq",
-            "prompt": "Le couple solution du système $\\begin{cases} x - 2y = 3 \\\\ x + y = -3 \\end{cases}$ est :",
-            "options": [
-              "$(-2 ; -1)$",
-              "$(-1 ; 2)$",
-              "$(1 ; 2)$",
-              "$(-1 ; -2)$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "On a trouvé $x = -1$ et $y = -2$ : le couple est $(-1 ; -2)$, dans l'ordre $(x ; y)$."
+            "type": "true_false",
+            "prompt": "Le couple $(-1 ; -2)$ est solution du système $\\begin{cases} x - 2y = 3 \\\\ x + y = -3 \\end{cases}$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $-1 - 2 \\times (-2) = 3$ et $-1 + (-2) = -3$."
           }
         },
         {
@@ -219,16 +204,11 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p01_q2",
-          "type": "mcq",
-          "prompt": "Dans le système $\\begin{cases} x - 2y = 3 \\\\ x + y = -3 \\end{cases}$, la première équation donne :",
-          "options": [
-            "$x = 3 - 2y$",
-            "$x = 2y - 3$",
-            "$y = 3 + 2x$",
-            "$x = 3 + 2y$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "On passe $2y$ dans l'autre membre : $x - 2y = 3$ équivaut à $x = 3 + 2y$."
+          "type": "fill_words",
+          "prompt": "Dans le système $\\begin{cases} x - 2y = 3 \\\\ x + y = -3 \\end{cases}$, on isole $x$ dans la première équation : $x$ = ___.",
+          "options": ["$3 + 2y$","$3 - 2y$","$2y - 3$","$-3 - 2y$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$x - 2y = 3$ donne $x = 3 + 2y$."
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p01_q3",
@@ -245,29 +225,19 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p01_q4",
-          "type": "mcq",
-          "prompt": "Dans le système $\\begin{cases} x - 2y = 3 \\\\ x + y = -3 \\end{cases}$, avec $y = -2$, la valeur de $x$ est :",
-          "options": [
-            "$x = -1$",
-            "$x = 7$",
-            "$x = -2$",
-            "$x = 1$"
-          ],
+          "type": "fill_words",
+          "prompt": "Par substitution avec $x = 3 + 2y$ et $y = -2$, on trouve $x$ = ___.",
+          "options": ["$-1$","$7$","$-2$","$1$"],
           "correctAnswerIndex": 0,
-          "explanation": "On remplace $y$ par $-2$ : $x = 3 - 4 = -1$."
+          "explanation": "$x = 3 + 2 \\times (-2) = -1$."
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p01_q5",
-          "type": "mcq",
-          "prompt": "Le couple solution du système $\\begin{cases} x - 2y = 3 \\\\ x + y = -3 \\end{cases}$ est :",
-          "options": [
-            "$(-2 ; -1)$",
-            "$(-1 ; 2)$",
-            "$(1 ; 2)$",
-            "$(-1 ; -2)$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "On a trouvé $x = -1$ et $y = -2$ : le couple est $(-1 ; -2)$, dans l'ordre $(x ; y)$."
+          "type": "true_false",
+          "prompt": "Le couple $(-1 ; -2)$ est solution du système $\\begin{cases} x - 2y = 3 \\\\ x + y = -3 \\end{cases}$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $-1 - 2 \\times (-2) = 3$ et $-1 + (-2) = -3$."
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p01_q6",
@@ -363,16 +333,11 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "paragraphText": "Multiplier les deux membres d'une équation par un même nombre non nul donne une équation équivalente : le système garde les mêmes solutions.\nDans le système $\\begin{cases} x - 2y = 3 \\\\ x + y = -3 \\end{cases}$, la première équation est multipliée par $-1$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p02_q2",
-            "type": "mcq",
-            "prompt": "Dans le système $\\begin{cases} x - 2y = 3 \\\\ x + y = -3 \\end{cases}$, par quel nombre multiplie-t-on la première équation pour éliminer $x$ par addition ?",
-            "options": [
-              "Par $2$",
-              "Par $0$",
-              "Par $3$",
-              "Par $-1$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Multipliée par $-1$, la première équation devient $-x + 2y = -3$ : ajoutée à la deuxième, les termes en $x$ s'annulent."
+            "type": "true_false",
+            "prompt": "Dans $\\begin{cases} x - 2y = 3 \\\\ x + y = -3 \\end{cases}$, pour éliminer $x$ par addition, on multiplie la première équation par $2$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : on la multiplie par $-1$, ce qui donne $-x + 2y = -3$ ; $x$ disparaît à l'addition."
           }
         },
         {
@@ -384,16 +349,11 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "paragraphText": "Après multiplication par $-1$, on additionne membre à membre les deux équations.\nLes termes en $x$ se compensent et il reste une seule équation en $y$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p02_q3",
-            "type": "mcq",
-            "prompt": "L'addition membre à membre de $-x + 2y = -3$ et de $x + y = -3$ donne :",
-            "options": [
-              "$3y = -6$",
-              "$3y = 6$",
-              "$2x + 3y = -6$",
-              "$y = -6$"
-            ],
+            "type": "fill_words",
+            "prompt": "L'addition membre à membre de $-x + 2y = -3$ et de $x + y = -3$ donne ___.",
+            "options": ["$3y = -6$","$3y = 6$","$2x + 3y = -6$","$y = -6$"],
             "correctAnswerIndex": 0,
-            "explanation": "On obtient $3y = -6$, d'où $y = -2$."
+            "explanation": "$-x + x = 0$, $2y + y = 3y$ et $-3 + (-3) = -6$."
           }
         },
         {
@@ -426,16 +386,11 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "paragraphText": "Piège : quand on multiplie une équation par un nombre, il faut multiplier tous ses termes, des deux côtés de l'égalité.\nMultiplier seulement le terme en $x$ changerait l'équation et fausserait le résultat.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p02_q5",
-            "type": "mcq",
-            "prompt": "Quand on multiplie l'équation $x - 2y = 3$ par $-1$, elle devient :",
-            "options": [
-              "$-x - 2y = 3$",
-              "$-x + 2y = 3$",
-              "$x + 2y = -3$",
-              "$-x + 2y = -3$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Chaque terme change de signe : $x$ devient $-x$, $-2y$ devient $2y$ et $3$ devient $-3$."
+            "type": "fill_words",
+            "prompt": "Multipliée par $-1$, l'équation $x - 2y = 3$ devient ___.",
+            "options": ["$-x + 2y = -3$","$-x - 2y = 3$","$-x + 2y = 3$","$x + 2y = -3$"],
+            "correctAnswerIndex": 0,
+            "explanation": "On change le signe de chaque terme des deux membres."
           }
         },
         {
@@ -508,29 +463,19 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p02_q2",
-          "type": "mcq",
-          "prompt": "Dans le système $\\begin{cases} x - 2y = 3 \\\\ x + y = -3 \\end{cases}$, par quel nombre multiplie-t-on la première équation pour éliminer $x$ par addition ?",
-          "options": [
-            "Par $2$",
-            "Par $0$",
-            "Par $3$",
-            "Par $-1$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Multipliée par $-1$, la première équation devient $-x + 2y = -3$ : ajoutée à la deuxième, les termes en $x$ s'annulent."
+          "type": "true_false",
+          "prompt": "Dans $\\begin{cases} x - 2y = 3 \\\\ x + y = -3 \\end{cases}$, pour éliminer $x$ par addition, on multiplie la première équation par $2$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : on la multiplie par $-1$, ce qui donne $-x + 2y = -3$ ; $x$ disparaît à l'addition."
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p02_q3",
-          "type": "mcq",
-          "prompt": "L'addition membre à membre de $-x + 2y = -3$ et de $x + y = -3$ donne :",
-          "options": [
-            "$3y = -6$",
-            "$3y = 6$",
-            "$2x + 3y = -6$",
-            "$y = -6$"
-          ],
+          "type": "fill_words",
+          "prompt": "L'addition membre à membre de $-x + 2y = -3$ et de $x + y = -3$ donne ___.",
+          "options": ["$3y = -6$","$3y = 6$","$2x + 3y = -6$","$y = -6$"],
           "correctAnswerIndex": 0,
-          "explanation": "On obtient $3y = -6$, d'où $y = -2$."
+          "explanation": "$-x + x = 0$, $2y + y = 3y$ et $-3 + (-3) = -6$."
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p02_q4",
@@ -547,16 +492,11 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p02_q5",
-          "type": "mcq",
-          "prompt": "Quand on multiplie l'équation $x - 2y = 3$ par $-1$, elle devient :",
-          "options": [
-            "$-x - 2y = 3$",
-            "$-x + 2y = 3$",
-            "$x + 2y = -3$",
-            "$-x + 2y = -3$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Chaque terme change de signe : $x$ devient $-x$, $-2y$ devient $2y$ et $3$ devient $-3$."
+          "type": "fill_words",
+          "prompt": "Multipliée par $-1$, l'équation $x - 2y = 3$ devient ___.",
+          "options": ["$-x + 2y = -3$","$-x - 2y = 3$","$-x + 2y = 3$","$x + 2y = -3$"],
+          "correctAnswerIndex": 0,
+          "explanation": "On change le signe de chaque terme des deux membres."
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p02_q6",
@@ -635,16 +575,11 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "paragraphText": "• Changement de variables : on pose de nouvelles inconnues, ici $X = \\ln x$ et $Y = \\ln y$, pour transformer le système en un système linéaire ordinaire.\nOn résout d'abord en $X$ et $Y$, puis on revient à $x$ et $y$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p03_q1",
-            "type": "mcq",
-            "prompt": "Pour résoudre $(S_1) : \\begin{cases} 2 \\ln x - \\ln y = -2 \\\\ 4 \\ln x + \\ln y = 5 \\end{cases}$, le changement de variables adapté est :",
-            "options": [
-              "$X = e^x$ et $Y = e^y$",
-              "$X = \\frac{1}{x}$ et $Y = \\frac{1}{y}$",
-              "$X = x^2$ et $Y = y^2$",
-              "$X = \\ln x$ et $Y = \\ln y$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le système contient $\\ln x$ et $\\ln y$ : on pose $X = \\ln x$ et $Y = \\ln y$."
+            "type": "fill_words",
+            "prompt": "Pour résoudre $\\begin{cases} 2 \\ln x - \\ln y = -2 \\\\ 4 \\ln x + \\ln y = 5 \\end{cases}$, on pose ___.",
+            "options": ["$X = \\ln x$ et $Y = \\ln y$","$X = e^x$ et $Y = e^y$","$X = x^2$ et $Y = y^2$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Les inconnues n'apparaissent qu'à travers $\\ln x$ et $\\ln y$."
           }
         },
         {
@@ -656,16 +591,11 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "paragraphText": "Le logarithme népérien n'est défini que pour les nombres strictement positifs.\nOn commence donc par les contraintes : $x > 0$ et $y > 0$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p03_q2",
-            "type": "mcq",
-            "prompt": "Pour $(S_1) : \\begin{cases} 2 \\ln x - \\ln y = -2 \\\\ 4 \\ln x + \\ln y = 5 \\end{cases}$, les contraintes sur $x$ et $y$ sont :",
-            "options": [
-              "$x > 0$ et $y > 0$",
-              "$x \\geq 0$ et $y \\geq 0$",
-              "$x \\neq 0$ et $y \\neq 0$",
-              "Aucune contrainte"
-            ],
+            "type": "true_false",
+            "prompt": "Pour le système $\\begin{cases} 2 \\ln x - \\ln y = -2 \\\\ 4 \\ln x + \\ln y = 5 \\end{cases}$, il faut $x > 0$ et $y > 0$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "$\\ln x$ et $\\ln y$ exigent $x > 0$ et $y > 0$."
+            "explanation": "Vrai : $\\ln x$ et $\\ln y$ n'existent que pour $x > 0$ et $y > 0$."
           }
         },
         {
@@ -740,16 +670,11 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "paragraphText": "On a $\\ln x = \\frac{1}{2}$, donc $x = e^{\\frac{1}{2}}$, et $\\ln y = 3$, donc $y = e^3$.\nCes deux valeurs sont strictement positives : les contraintes sont respectées.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p03_q6",
-            "type": "mcq",
-            "prompt": "Le couple solution de $(S_1) : \\begin{cases} 2 \\ln x - \\ln y = -2 \\\\ 4 \\ln x + \\ln y = 5 \\end{cases}$ est :",
-            "options": [
-              "$(\\frac{1}{2} ; 3)$",
-              "$(e^3 ; e^{\\frac{1}{2}})$",
-              "$(e^{\\frac{1}{2}} ; e^3)$",
-              "$(\\ln 2 ; 3)$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "$x = e^{\\frac{1}{2}}$ et $y = e^3$, dans l'ordre $(x ; y)$."
+            "type": "fill_words",
+            "prompt": "Avec $\\ln x = \\frac{1}{2}$ et $\\ln y = 3$, le couple solution $(x ; y)$ est ___.",
+            "options": ["$(e^{\\frac{1}{2}} ; e^3)$","$(e^3 ; e^{\\frac{1}{2}})$","$(\\frac{1}{2} ; 3)$","$(\\ln 2 ; 3)$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\ln x = \\frac{1}{2}$ donne $x = e^{\\frac{1}{2}}$ et $\\ln y = 3$ donne $y = e^3$."
           }
         },
         {
@@ -788,29 +713,19 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p03_q1",
-          "type": "mcq",
-          "prompt": "Pour résoudre $(S_1) : \\begin{cases} 2 \\ln x - \\ln y = -2 \\\\ 4 \\ln x + \\ln y = 5 \\end{cases}$, le changement de variables adapté est :",
-          "options": [
-            "$X = e^x$ et $Y = e^y$",
-            "$X = \\frac{1}{x}$ et $Y = \\frac{1}{y}$",
-            "$X = x^2$ et $Y = y^2$",
-            "$X = \\ln x$ et $Y = \\ln y$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le système contient $\\ln x$ et $\\ln y$ : on pose $X = \\ln x$ et $Y = \\ln y$."
+          "type": "fill_words",
+          "prompt": "Pour résoudre $\\begin{cases} 2 \\ln x - \\ln y = -2 \\\\ 4 \\ln x + \\ln y = 5 \\end{cases}$, on pose ___.",
+          "options": ["$X = \\ln x$ et $Y = \\ln y$","$X = e^x$ et $Y = e^y$","$X = x^2$ et $Y = y^2$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Les inconnues n'apparaissent qu'à travers $\\ln x$ et $\\ln y$."
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p03_q2",
-          "type": "mcq",
-          "prompt": "Pour $(S_1) : \\begin{cases} 2 \\ln x - \\ln y = -2 \\\\ 4 \\ln x + \\ln y = 5 \\end{cases}$, les contraintes sur $x$ et $y$ sont :",
-          "options": [
-            "$x > 0$ et $y > 0$",
-            "$x \\geq 0$ et $y \\geq 0$",
-            "$x \\neq 0$ et $y \\neq 0$",
-            "Aucune contrainte"
-          ],
+          "type": "true_false",
+          "prompt": "Pour le système $\\begin{cases} 2 \\ln x - \\ln y = -2 \\\\ 4 \\ln x + \\ln y = 5 \\end{cases}$, il faut $x > 0$ et $y > 0$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "$\\ln x$ et $\\ln y$ exigent $x > 0$ et $y > 0$."
+          "explanation": "Vrai : $\\ln x$ et $\\ln y$ n'existent que pour $x > 0$ et $y > 0$."
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p03_q3",
@@ -853,16 +768,11 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p03_q6",
-          "type": "mcq",
-          "prompt": "Le couple solution de $(S_1) : \\begin{cases} 2 \\ln x - \\ln y = -2 \\\\ 4 \\ln x + \\ln y = 5 \\end{cases}$ est :",
-          "options": [
-            "$(\\frac{1}{2} ; 3)$",
-            "$(e^3 ; e^{\\frac{1}{2}})$",
-            "$(e^{\\frac{1}{2}} ; e^3)$",
-            "$(\\ln 2 ; 3)$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "$x = e^{\\frac{1}{2}}$ et $y = e^3$, dans l'ordre $(x ; y)$."
+          "type": "fill_words",
+          "prompt": "Avec $\\ln x = \\frac{1}{2}$ et $\\ln y = 3$, le couple solution $(x ; y)$ est ___.",
+          "options": ["$(e^{\\frac{1}{2}} ; e^3)$","$(e^3 ; e^{\\frac{1}{2}})$","$(\\frac{1}{2} ; 3)$","$(\\ln 2 ; 3)$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\ln x = \\frac{1}{2}$ donne $x = e^{\\frac{1}{2}}$ et $\\ln y = 3$ donne $y = e^3$."
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p03_relier",
@@ -949,16 +859,11 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "paragraphText": "Une exponentielle est toujours strictement positive.\nOn précise donc $X > 0$ et $Y > 0$ : une valeur négative ou nulle trouvée pour $X$ ou $Y$ serait à rejeter.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p04_q2",
-            "type": "mcq",
-            "prompt": "Pour $X = e^x$ et $Y = e^y$, on sait que :",
-            "options": [
-              "$X$ et $Y$ sont quelconques",
-              "$X \\geq 0$ et $Y \\geq 0$",
-              "$X > 0$ et $Y > 0$",
-              "$X < 0$ et $Y < 0$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Pour tout réel $t$, $e^t > 0$ : donc $X > 0$ et $Y > 0$."
+            "type": "true_false",
+            "prompt": "Avec $X = e^x$ et $Y = e^y$, les nouvelles inconnues $X$ et $Y$ peuvent être négatives ou nulles.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : une exponentielle est toujours strictement positive, donc $X > 0$ et $Y > 0$."
           }
         },
         {
@@ -991,16 +896,11 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "paragraphText": "On multiplie chaque membre de la première équation par $-2$, puis on additionne membre à membre avec la deuxième.\nLes termes en $X$ s'éliminent et il reste une équation en $Y$ seul.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p04_q4",
-            "type": "mcq",
-            "prompt": "Dans $\\begin{cases} X + 3Y = 5 \\\\ 2X - Y = 3 \\end{cases}$, on multiplie la première équation par $-2$ puis on additionne. On obtient pour $Y$ :",
-            "options": [
-              "$Y = -1$",
-              "$Y = 2$",
-              "$Y = 7$",
-              "$Y = 1$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "On obtient $-7Y = -7$, donc $Y = 1$, qui est bien strictement positif."
+            "type": "fill_words",
+            "prompt": "Dans $\\begin{cases} X + 3Y = 5 \\\\ 2X - Y = 3 \\end{cases}$, on multiplie la première équation par $-2$ et on additionne : $Y$ = ___.",
+            "options": ["$1$","$-1$","$2$","$7$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$-2X - 6Y + 2X - Y = -10 + 3$, soit $-7Y = -7$, donc $Y = 1$."
           }
         },
         {
@@ -1012,16 +912,11 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "paragraphText": "Piège : $Y = e^y$ vaut $1$, mais cela ne signifie pas $y = 1$.\nOn a $e^y = 1$, donc $y = \\ln 1 = 0$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p04_q5",
-            "type": "mcq",
-            "prompt": "Si $e^y = 1$, alors $y$ vaut :",
-            "options": [
-              "$1$",
-              "$0$",
-              "$e$",
-              "$-1$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "$e^0 = 1$ : la valeur dont l'exponentielle vaut $1$ est $0$, donc $y = \\ln 1 = 0$."
+            "type": "fill_words",
+            "prompt": "Si $e^y = 1$, alors $y$ vaut ___.",
+            "options": ["$0$","$1$","$e$","$-1$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$e^0 = 1$, donc $y = \\ln 1 = 0$."
           }
         },
         {
@@ -1094,16 +989,11 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p04_q2",
-          "type": "mcq",
-          "prompt": "Pour $X = e^x$ et $Y = e^y$, on sait que :",
-          "options": [
-            "$X$ et $Y$ sont quelconques",
-            "$X \\geq 0$ et $Y \\geq 0$",
-            "$X > 0$ et $Y > 0$",
-            "$X < 0$ et $Y < 0$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Pour tout réel $t$, $e^t > 0$ : donc $X > 0$ et $Y > 0$."
+          "type": "true_false",
+          "prompt": "Avec $X = e^x$ et $Y = e^y$, les nouvelles inconnues $X$ et $Y$ peuvent être négatives ou nulles.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : une exponentielle est toujours strictement positive, donc $X > 0$ et $Y > 0$."
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p04_q3",
@@ -1120,29 +1010,19 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p04_q4",
-          "type": "mcq",
-          "prompt": "Dans $\\begin{cases} X + 3Y = 5 \\\\ 2X - Y = 3 \\end{cases}$, on multiplie la première équation par $-2$ puis on additionne. On obtient pour $Y$ :",
-          "options": [
-            "$Y = -1$",
-            "$Y = 2$",
-            "$Y = 7$",
-            "$Y = 1$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "On obtient $-7Y = -7$, donc $Y = 1$, qui est bien strictement positif."
+          "type": "fill_words",
+          "prompt": "Dans $\\begin{cases} X + 3Y = 5 \\\\ 2X - Y = 3 \\end{cases}$, on multiplie la première équation par $-2$ et on additionne : $Y$ = ___.",
+          "options": ["$1$","$-1$","$2$","$7$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$-2X - 6Y + 2X - Y = -10 + 3$, soit $-7Y = -7$, donc $Y = 1$."
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p04_q5",
-          "type": "mcq",
-          "prompt": "Si $e^y = 1$, alors $y$ vaut :",
-          "options": [
-            "$1$",
-            "$0$",
-            "$e$",
-            "$-1$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "$e^0 = 1$ : la valeur dont l'exponentielle vaut $1$ est $0$, donc $y = \\ln 1 = 0$."
+          "type": "fill_words",
+          "prompt": "Si $e^y = 1$, alors $y$ vaut ___.",
+          "options": ["$0$","$1$","$e$","$-1$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$e^0 = 1$, donc $y = \\ln 1 = 0$."
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p04_q6",
@@ -1242,16 +1122,11 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "paragraphText": "La droite $(D)$ d'équation $ax + by + c = 0$ partage le plan en deux demi-plans.\nD'un côté, les coordonnées des points vérifient $ax + by + c > 0$ ; de l'autre, elles vérifient $ax + by + c < 0$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p05_q2",
-            "type": "mcq",
-            "prompt": "La droite $(D)$ est appelée, par rapport aux deux demi-plans :",
-            "options": [
-              "La médiatrice",
-              "La frontière",
-              "L'asymptote",
-              "La bissectrice"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le texte nomme $(D)$ la frontière des deux demi-plans qu'elle délimite."
+            "type": "fill_words",
+            "prompt": "La droite $(D)$ d'équation $ax + by + c = 0$ partage le plan en deux demi-plans ; elle en est la ___.",
+            "options": ["frontière","médiatrice","asymptote","bissectrice"],
+            "correctAnswerIndex": 0,
+            "explanation": "$(D)$ sépare les deux demi-plans : c'est leur frontière."
           }
         },
         {
@@ -1284,16 +1159,11 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "paragraphText": "Méthode : on choisit un point $A$ qui n'appartient pas à $(D)$ et on calcule $a x_A + b y_A + c$.\nLe signe obtenu dit si le demi-plan solution est celui qui contient $A$ ou l'autre.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p05_q4",
-            "type": "mcq",
-            "prompt": "Pour choisir le bon demi-plan, la méthode consiste à :",
-            "options": [
-              "Tester un point qui n'appartient pas à la droite $(D)$",
-              "Tester tous les points du plan",
-              "Choisir le demi-plan du haut au hasard",
-              "Calculer le discriminant"
-            ],
+            "type": "fill_words",
+            "prompt": "Pour savoir quel demi-plan convient, on teste un point qui ___ à la droite $(D)$.",
+            "options": ["n'appartient pas","appartient","est parallèle"],
             "correctAnswerIndex": 0,
-            "explanation": "Un seul point test, hors de $(D)$, suffit : son signe décide du demi-plan solution."
+            "explanation": "Un point de $(D)$ annule l'expression : il ne permet pas de choisir le côté."
           }
         },
         {
@@ -1326,16 +1196,11 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "paragraphText": "Pour $(I) : x + y + 1 > 0$, on teste l'origine $O(0 ; 0)$.\nOn obtient $0 + 0 + 1 = 1$, et $1 > 0$ : l'origine est du bon côté.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p05_q6",
-            "type": "mcq",
-            "prompt": "Pour l'inéquation $x + y + 1 > 0$, l'ensemble des solutions est le demi-plan ouvert de frontière $(D)$ :",
-            "options": [
-              "Ne contenant pas le point $O$",
-              "Contenant le point $O$",
-              "Situé sur la droite $(D)$",
-              "Contenant uniquement le point $O$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le couple $(0 ; 0)$ est solution de $(I)$ : le demi-plan solution est celui qui contient $O$, et il est ouvert car l'inégalité est stricte."
+            "type": "true_false",
+            "prompt": "L'ensemble des solutions de $x + y + 1 > 0$ est le demi-plan ouvert de frontière $x + y + 1 = 0$ qui contient le point $O$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : pour $O(0 ; 0)$, $0 + 0 + 1 = 1 > 0$."
           }
         },
         {
@@ -1387,16 +1252,11 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p05_q2",
-          "type": "mcq",
-          "prompt": "La droite $(D)$ est appelée, par rapport aux deux demi-plans :",
-          "options": [
-            "La médiatrice",
-            "La frontière",
-            "L'asymptote",
-            "La bissectrice"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le texte nomme $(D)$ la frontière des deux demi-plans qu'elle délimite."
+          "type": "fill_words",
+          "prompt": "La droite $(D)$ d'équation $ax + by + c = 0$ partage le plan en deux demi-plans ; elle en est la ___.",
+          "options": ["frontière","médiatrice","asymptote","bissectrice"],
+          "correctAnswerIndex": 0,
+          "explanation": "$(D)$ sépare les deux demi-plans : c'est leur frontière."
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p05_q3",
@@ -1413,16 +1273,11 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p05_q4",
-          "type": "mcq",
-          "prompt": "Pour choisir le bon demi-plan, la méthode consiste à :",
-          "options": [
-            "Tester un point qui n'appartient pas à la droite $(D)$",
-            "Tester tous les points du plan",
-            "Choisir le demi-plan du haut au hasard",
-            "Calculer le discriminant"
-          ],
+          "type": "fill_words",
+          "prompt": "Pour savoir quel demi-plan convient, on teste un point qui ___ à la droite $(D)$.",
+          "options": ["n'appartient pas","appartient","est parallèle"],
           "correctAnswerIndex": 0,
-          "explanation": "Un seul point test, hors de $(D)$, suffit : son signe décide du demi-plan solution."
+          "explanation": "Un point de $(D)$ annule l'expression : il ne permet pas de choisir le côté."
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p05_q5",
@@ -1439,16 +1294,11 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p05_q6",
-          "type": "mcq",
-          "prompt": "Pour l'inéquation $x + y + 1 > 0$, l'ensemble des solutions est le demi-plan ouvert de frontière $(D)$ :",
-          "options": [
-            "Ne contenant pas le point $O$",
-            "Contenant le point $O$",
-            "Situé sur la droite $(D)$",
-            "Contenant uniquement le point $O$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le couple $(0 ; 0)$ est solution de $(I)$ : le demi-plan solution est celui qui contient $O$, et il est ouvert car l'inégalité est stricte."
+          "type": "true_false",
+          "prompt": "L'ensemble des solutions de $x + y + 1 > 0$ est le demi-plan ouvert de frontière $x + y + 1 = 0$ qui contient le point $O$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : pour $O(0 ; 0)$, $0 + 0 + 1 = 1 > 0$."
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p05_relier",
@@ -1555,16 +1405,11 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "paragraphText": "L'ensemble des solutions du système $(S)$ est l'intersection de $(S_1)$ et de $(S_2)$.\nGraphiquement, c'est la partie du plan qui appartient aux deux demi-plans à la fois.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p06_q3",
-            "type": "mcq",
-            "prompt": "L'ensemble des solutions d'un système d'inéquations est :",
-            "options": [
-              "La réunion de $(S_1)$ et de $(S_2)$",
-              "La différence de $(S_1)$ et de $(S_2)$",
-              "Le produit de $(S_1)$ et de $(S_2)$",
-              "L'intersection de $(S_1)$ et de $(S_2)$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "C'est la méthode : l'ensemble des solutions du système est l'intersection des ensembles de solutions des inéquations."
+            "type": "fill_words",
+            "prompt": "L'ensemble des solutions d'un système d'inéquations est ___ des ensembles $(S_1)$ et $(S_2)$.",
+            "options": ["l'intersection","la réunion","la différence"],
+            "correctAnswerIndex": 0,
+            "explanation": "Un couple solution doit vérifier toutes les inéquations à la fois."
           }
         },
         {
@@ -1576,16 +1421,11 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "paragraphText": "Pour $(I_1) : 2x - y + 1 < 0$, le test de l'origine donne $2 \\times 0 - 0 + 1 = 1$, et $1 > 0$.\nL'origine n'est donc pas solution de $(I_1)$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p06_q4",
-            "type": "mcq",
-            "prompt": "L'ensemble $(H_1)$ des solutions de $2x - y + 1 < 0$ est le demi-plan :",
-            "options": [
-              "Fermé contenant le point $O$",
-              "Ouvert contenant le point $O$",
-              "Ouvert ne contenant pas le point $O$",
-              "Fermé ne contenant pas le point $O$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le test donne $1 > 0$, contraire à l'inégalité stricte demandée : $(H_1)$ est le demi-plan ouvert de frontière $(D_1)$ ne contenant pas $O$."
+            "type": "true_false",
+            "prompt": "L'ensemble des solutions de $2x - y + 1 < 0$ est le demi-plan ouvert contenant le point $O$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : pour $O(0 ; 0)$, $2 \\times 0 - 0 + 1 = 1$, qui n'est pas $< 0$ ; le demi-plan ne contient pas $O$."
           }
         },
         {
@@ -1597,16 +1437,11 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "paragraphText": "Pour $(I_2) : x - 2y + 4 \\geq 0$, le test de l'origine donne $0 - 2 \\times 0 + 4 = 4$, et $4 > 0$.\nL'origine est donc solution de $(I_2)$, et l'inégalité est large.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p06_q5",
-            "type": "mcq",
-            "prompt": "L'ensemble $(H_2)$ des solutions de $x - 2y + 4 \\geq 0$ est le demi-plan :",
-            "options": [
-              "Ouvert contenant le point $O$",
-              "Fermé contenant le point $O$",
-              "Ouvert ne contenant pas le point $O$",
-              "Fermé ne contenant pas le point $O$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le couple $(0 ; 0)$ vérifie l'inégalité large : $(H_2)$ est le demi-plan fermé de frontière $(D_2)$ contenant $O$."
+            "type": "fill_words",
+            "prompt": "L'ensemble des solutions de $x - 2y + 4 \\geq 0$ est le demi-plan ___ le point $O$.",
+            "options": ["fermé contenant","ouvert contenant","fermé ne contenant pas","ouvert ne contenant pas"],
+            "correctAnswerIndex": 0,
+            "explanation": "Inégalité large : demi-plan fermé ; et pour $O$, $4 \\geq 0$ est vrai."
           }
         },
         {
@@ -1692,42 +1527,27 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p06_q3",
-          "type": "mcq",
-          "prompt": "L'ensemble des solutions d'un système d'inéquations est :",
-          "options": [
-            "La réunion de $(S_1)$ et de $(S_2)$",
-            "La différence de $(S_1)$ et de $(S_2)$",
-            "Le produit de $(S_1)$ et de $(S_2)$",
-            "L'intersection de $(S_1)$ et de $(S_2)$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "C'est la méthode : l'ensemble des solutions du système est l'intersection des ensembles de solutions des inéquations."
+          "type": "fill_words",
+          "prompt": "L'ensemble des solutions d'un système d'inéquations est ___ des ensembles $(S_1)$ et $(S_2)$.",
+          "options": ["l'intersection","la réunion","la différence"],
+          "correctAnswerIndex": 0,
+          "explanation": "Un couple solution doit vérifier toutes les inéquations à la fois."
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p06_q4",
-          "type": "mcq",
-          "prompt": "L'ensemble $(H_1)$ des solutions de $2x - y + 1 < 0$ est le demi-plan :",
-          "options": [
-            "Fermé contenant le point $O$",
-            "Ouvert contenant le point $O$",
-            "Ouvert ne contenant pas le point $O$",
-            "Fermé ne contenant pas le point $O$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le test donne $1 > 0$, contraire à l'inégalité stricte demandée : $(H_1)$ est le demi-plan ouvert de frontière $(D_1)$ ne contenant pas $O$."
+          "type": "true_false",
+          "prompt": "L'ensemble des solutions de $2x - y + 1 < 0$ est le demi-plan ouvert contenant le point $O$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : pour $O(0 ; 0)$, $2 \\times 0 - 0 + 1 = 1$, qui n'est pas $< 0$ ; le demi-plan ne contient pas $O$."
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p06_q5",
-          "type": "mcq",
-          "prompt": "L'ensemble $(H_2)$ des solutions de $x - 2y + 4 \\geq 0$ est le demi-plan :",
-          "options": [
-            "Ouvert contenant le point $O$",
-            "Fermé contenant le point $O$",
-            "Ouvert ne contenant pas le point $O$",
-            "Fermé ne contenant pas le point $O$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le couple $(0 ; 0)$ vérifie l'inégalité large : $(H_2)$ est le demi-plan fermé de frontière $(D_2)$ contenant $O$."
+          "type": "fill_words",
+          "prompt": "L'ensemble des solutions de $x - 2y + 4 \\geq 0$ est le demi-plan ___ le point $O$.",
+          "options": ["fermé contenant","ouvert contenant","fermé ne contenant pas","ouvert ne contenant pas"],
+          "correctAnswerIndex": 0,
+          "explanation": "Inégalité large : demi-plan fermé ; et pour $O$, $4 \\geq 0$ est vrai."
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p06_q6",
@@ -1823,16 +1643,11 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "paragraphText": "Les deux joueurs livrent 26 matchs au total, sans match nul : chaque match est gagné par l'un ou par l'autre.\nLe nombre de parties gagnées par Willy plus celui de Kévin vaut donc 26.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p07_q2",
-            "type": "mcq",
-            "prompt": "Willy gagne $x$ parties et Kévin $y$ parties, sur 26 matchs sans nul. Le nombre total de matchs se traduit par :",
-            "options": [
-              "$x - y = 26$",
-              "$5x + 8y = 26$",
-              "$x + y = 26$",
-              "$xy = 26$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Chaque match a un vainqueur : $x + y = 26$."
+            "type": "fill_words",
+            "prompt": "Willy gagne $x$ parties et Kévin $y$ parties, sur $26$ matchs d'awalé sans nul. Cela se traduit par ___.",
+            "options": ["$x + y = 26$","$x - y = 26$","$5x + 8y = 26$","$xy = 26$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Chaque match a un vainqueur : les victoires s'additionnent pour faire $26$."
           }
         },
         {
@@ -1844,16 +1659,11 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "paragraphText": "Willy marque 5 points par partie gagnée, soit $5x$ points au total ; Kévin en marque 8 par partie gagnée, soit $8y$ points.\nIls terminent à égalité : ces deux totaux sont égaux.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p07_q3",
-            "type": "mcq",
-            "prompt": "Willy gagne $x$ parties à 5 points chacune et Kévin $y$ parties à 8 points chacune ; ils finissent à égalité. Cette égalité se traduit par :",
-            "options": [
-              "$5x = 8y$",
-              "$x = y$",
-              "$5 + x = 8 + y$",
-              "$8x = 5y$"
-            ],
+            "type": "true_false",
+            "prompt": "Willy gagne $x$ parties à $5$ points chacune et Kévin $y$ parties à $8$ points chacune ; leur égalité finale se traduit par $5x = 8y$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "Le total de Willy est $5x$ et celui de Kévin est $8y$ : l'égalité s'écrit $5x = 8y$, soit $5x - 8y = 0$."
+            "explanation": "Vrai : Willy marque $5x$ points, Kévin $8y$ points."
           }
         },
         {
@@ -1865,16 +1675,11 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "paragraphText": "Par combinaison : on multiplie $x + y = 26$ par $-5$, ce qui donne $-5x - 5y = -130$, puis on additionne avec $5x - 8y = 0$.\nLes termes en $x$ s'éliminent et il reste une équation en $y$ seul.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p07_q4",
-            "type": "mcq",
-            "prompt": "Pour le système $\\begin{cases} x + y = 26 \\\\ 5x - 8y = 0 \\end{cases}$, la combinaison donne pour $y$ :",
-            "options": [
-              "$y = 16$",
-              "$y = 13$",
-              "$y = 26$",
-              "$y = 10$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "On obtient $-13y = -130$, donc $y = 10$."
+            "type": "fill_words",
+            "prompt": "Pour $\\begin{cases} x + y = 26 \\\\ 5x - 8y = 0 \\end{cases}$, la combinaison donne $y$ = ___.",
+            "options": ["$10$","$16$","$13$","$26$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$5(x + y) - (5x - 8y) = 130$, soit $13y = 130$, donc $y = 10$."
           }
         },
         {
@@ -1968,42 +1773,27 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p07_q2",
-          "type": "mcq",
-          "prompt": "Willy gagne $x$ parties et Kévin $y$ parties, sur 26 matchs sans nul. Le nombre total de matchs se traduit par :",
-          "options": [
-            "$x - y = 26$",
-            "$5x + 8y = 26$",
-            "$x + y = 26$",
-            "$xy = 26$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Chaque match a un vainqueur : $x + y = 26$."
+          "type": "fill_words",
+          "prompt": "Willy gagne $x$ parties et Kévin $y$ parties, sur $26$ matchs d'awalé sans nul. Cela se traduit par ___.",
+          "options": ["$x + y = 26$","$x - y = 26$","$5x + 8y = 26$","$xy = 26$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Chaque match a un vainqueur : les victoires s'additionnent pour faire $26$."
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p07_q3",
-          "type": "mcq",
-          "prompt": "Willy gagne $x$ parties à 5 points chacune et Kévin $y$ parties à 8 points chacune ; ils finissent à égalité. Cette égalité se traduit par :",
-          "options": [
-            "$5x = 8y$",
-            "$x = y$",
-            "$5 + x = 8 + y$",
-            "$8x = 5y$"
-          ],
+          "type": "true_false",
+          "prompt": "Willy gagne $x$ parties à $5$ points chacune et Kévin $y$ parties à $8$ points chacune ; leur égalité finale se traduit par $5x = 8y$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Le total de Willy est $5x$ et celui de Kévin est $8y$ : l'égalité s'écrit $5x = 8y$, soit $5x - 8y = 0$."
+          "explanation": "Vrai : Willy marque $5x$ points, Kévin $8y$ points."
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p07_q4",
-          "type": "mcq",
-          "prompt": "Pour le système $\\begin{cases} x + y = 26 \\\\ 5x - 8y = 0 \\end{cases}$, la combinaison donne pour $y$ :",
-          "options": [
-            "$y = 16$",
-            "$y = 13$",
-            "$y = 26$",
-            "$y = 10$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "On obtient $-13y = -130$, donc $y = 10$."
+          "type": "fill_words",
+          "prompt": "Pour $\\begin{cases} x + y = 26 \\\\ 5x - 8y = 0 \\end{cases}$, la combinaison donne $y$ = ___.",
+          "options": ["$10$","$16$","$13$","$26$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$5(x + y) - (5x - 8y) = 130$, soit $13y = 130$, donc $y = 10$."
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p07_q5",
@@ -2094,16 +1884,11 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "paragraphText": "Pour $\\ln x$, il faut $x > 0$ ; pour $\\ln x^2$, il suffit que $x \\neq 0$, car $x^2$ est alors strictement positif.\nPour un système en $\\ln x^2$ et $\\ln y^2$, on a donc les contraintes $x \\neq 0$ et $y \\neq 0$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p08_q1",
-            "type": "mcq",
-            "prompt": "Pour le système en $\\ln x^2$ et $\\ln y^2$, les contraintes sont :",
-            "options": [
-              "$x > 0$ et $y > 0$",
-              "$x \\neq 0$ et $y \\neq 0$",
-              "$x \\geq 0$ et $y \\geq 0$",
-              "Aucune contrainte"
-            ],
+            "type": "true_false",
+            "prompt": "Pour un système en $\\ln x^2$ et $\\ln y^2$, il faut $x > 0$ et $y > 0$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "Il faut $x^2 > 0$ et $y^2 > 0$, c'est-à-dire $x \\neq 0$ et $y \\neq 0$ : des valeurs négatives de $x$ et $y$ sont donc possibles."
+            "explanation": "Faux : $x^2 > 0$ dès que $x \\neq 0$ ; les contraintes sont $x \\neq 0$ et $y \\neq 0$."
           }
         },
         {
@@ -2115,16 +1900,11 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "paragraphText": "Exemple : le système $\\begin{cases} x + y = 2 \\\\ \\ln x + \\ln y = 0 \\end{cases}$.\nLe couple $(1 ; 1)$ vérifie les deux équations : la somme vaut $2$ et $\\ln 1 + \\ln 1 = 0$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p08_q2",
-            "type": "mcq",
-            "prompt": "La solution du système $\\begin{cases} x + y = 2 \\\\ \\ln x + \\ln y = 0 \\end{cases}$ est :",
-            "options": [
-              "$(3 ; -1)$",
-              "$(e ; e - 1)$",
-              "$(1 ; 1)$",
-              "$(2 ; 0)$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le couple $(1 ; 1)$ vérifie $1 + 1 = 2$ et $\\ln 1 + \\ln 1 = 0$ ; les autres couples ne respectent pas $x > 0$ et $y > 0$ ou la deuxième équation."
+            "type": "fill_words",
+            "prompt": "La solution du système $\\begin{cases} x + y = 2 \\\\ \\ln x + \\ln y = 0 \\end{cases}$ est ___.",
+            "options": ["$(1 ; 1)$","$(2 ; 0)$","$(3 ; -1)$","$(e ; e - 1)$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\ln(xy) = 0$ donne $xy = 1$ ; avec $x + y = 2$, on obtient $x = y = 1$."
           }
         },
         {
@@ -2136,16 +1916,11 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "paragraphText": "Exemple : $\\begin{cases} \\ln x + \\ln y = 3 \\\\ 2 \\ln x - \\ln y = 0 \\end{cases}$.\nLa deuxième équation donne $\\ln y = 2 \\ln x$ ; en reportant dans la première, $3 \\ln x = 3$, donc $\\ln x = 1$ et $\\ln y = 2$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p08_q3",
-            "type": "mcq",
-            "prompt": "La solution du système $\\begin{cases} \\ln x + \\ln y = 3 \\\\ 2 \\ln x - \\ln y = 0 \\end{cases}$ est :",
-            "options": [
-              "$(1 ; 2)$",
-              "$(e ; e^2)$",
-              "$(e^2 ; e)$",
-              "$(e^3 ; 1)$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "On obtient $\\ln x = 1$ et $\\ln y = 2$, donc $x = e$ et $y = e^2$."
+            "type": "fill_words",
+            "prompt": "La solution du système $\\begin{cases} \\ln x + \\ln y = 3 \\\\ 2 \\ln x - \\ln y = 0 \\end{cases}$ est ___.",
+            "options": ["$(e ; e^2)$","$(e^2 ; e)$","$(1 ; 2)$","$(e^3 ; 1)$"],
+            "correctAnswerIndex": 0,
+            "explanation": "En additionnant : $3 \\ln x = 3$, donc $\\ln x = 1$ et $\\ln y = 2$."
           }
         },
         {
@@ -2247,42 +2022,27 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p08_q1",
-          "type": "mcq",
-          "prompt": "Pour le système en $\\ln x^2$ et $\\ln y^2$, les contraintes sont :",
-          "options": [
-            "$x > 0$ et $y > 0$",
-            "$x \\neq 0$ et $y \\neq 0$",
-            "$x \\geq 0$ et $y \\geq 0$",
-            "Aucune contrainte"
-          ],
+          "type": "true_false",
+          "prompt": "Pour un système en $\\ln x^2$ et $\\ln y^2$, il faut $x > 0$ et $y > 0$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "Il faut $x^2 > 0$ et $y^2 > 0$, c'est-à-dire $x \\neq 0$ et $y \\neq 0$ : des valeurs négatives de $x$ et $y$ sont donc possibles."
+          "explanation": "Faux : $x^2 > 0$ dès que $x \\neq 0$ ; les contraintes sont $x \\neq 0$ et $y \\neq 0$."
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p08_q2",
-          "type": "mcq",
-          "prompt": "La solution du système $\\begin{cases} x + y = 2 \\\\ \\ln x + \\ln y = 0 \\end{cases}$ est :",
-          "options": [
-            "$(3 ; -1)$",
-            "$(e ; e - 1)$",
-            "$(1 ; 1)$",
-            "$(2 ; 0)$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le couple $(1 ; 1)$ vérifie $1 + 1 = 2$ et $\\ln 1 + \\ln 1 = 0$ ; les autres couples ne respectent pas $x > 0$ et $y > 0$ ou la deuxième équation."
+          "type": "fill_words",
+          "prompt": "La solution du système $\\begin{cases} x + y = 2 \\\\ \\ln x + \\ln y = 0 \\end{cases}$ est ___.",
+          "options": ["$(1 ; 1)$","$(2 ; 0)$","$(3 ; -1)$","$(e ; e - 1)$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\ln(xy) = 0$ donne $xy = 1$ ; avec $x + y = 2$, on obtient $x = y = 1$."
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p08_q3",
-          "type": "mcq",
-          "prompt": "La solution du système $\\begin{cases} \\ln x + \\ln y = 3 \\\\ 2 \\ln x - \\ln y = 0 \\end{cases}$ est :",
-          "options": [
-            "$(1 ; 2)$",
-            "$(e ; e^2)$",
-            "$(e^2 ; e)$",
-            "$(e^3 ; 1)$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "On obtient $\\ln x = 1$ et $\\ln y = 2$, donc $x = e$ et $y = e^2$."
+          "type": "fill_words",
+          "prompt": "La solution du système $\\begin{cases} \\ln x + \\ln y = 3 \\\\ 2 \\ln x - \\ln y = 0 \\end{cases}$ est ___.",
+          "options": ["$(e ; e^2)$","$(e^2 ; e)$","$(1 ; 2)$","$(e^3 ; 1)$"],
+          "correctAnswerIndex": 0,
+          "explanation": "En additionnant : $3 \\ln x = 3$, donc $\\ln x = 1$ et $\\ln y = 2$."
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p08_q4",

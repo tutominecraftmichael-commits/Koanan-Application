@@ -48,16 +48,11 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
           "paragraphText": "• On appelle série statistique double de caractère $(X, Y)$ l'ensemble des triplets $(x_i, y_j, n_{ij})$.\n$X$ et $Y$ sont deux caractères quantitatifs étudiés sur une même population de $n$ individus.\n$n_{ij}$ est l'effectif du couple $(x_i ; y_j)$.",
           "exercise": {
             "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p01_q1",
-            "type": "mcq",
-            "prompt": "On appelle série statistique double de caractère $(X, Y)$ :",
-            "options": [
-              "L'ensemble des valeurs de $X$ seulement",
-              "L'ensemble des triplets $(x_i, y_j, n_{ij})$",
-              "La liste des effectifs de $Y$ seulement",
-              "Un tableau de fréquences d'un seul caractère"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "C'est la définition de la leçon : la série double rassemble, pour chaque couple de valeurs, son effectif $n_{ij}$."
+            "type": "true_false",
+            "prompt": "Une série statistique double de caractère $(X, Y)$ est l'ensemble des triplets $(x_i, y_j, n_{ij})$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : chaque couple de valeurs $(x_i, y_j)$ est accompagné de son effectif $n_{ij}$."
           }
         },
         {
@@ -90,16 +85,11 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
           "paragraphText": "• Le nombre $6$ du tableau se trouve dans la colonne de la valeur $1$ du caractère $Y$ et dans la ligne de la valeur $0$ du caractère $X$.\nIl y a donc $6$ ménages qui n'ont aucun enfant et qui occupent un appartement d'une pièce.\nOn dit que l'effectif du couple $(0 ; 1)$ est $6$.",
           "exercise": {
             "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p01_q3",
-            "type": "mcq",
-            "prompt": "Une étude sur $100$ ménages croise $X$, le nombre d'enfants (en lignes), et $Y$, le nombre de pièces de l'appartement (en colonnes). À l'intersection de la ligne $X = 0$ et de la colonne $Y = 1$, on lit $6$. Quel est l'effectif du couple $(0 ; 1)$ ?",
-            "options": [
-              "$3$",
-              "$6$",
-              "$1$",
-              "$10$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "À l'intersection de la ligne $X = 0$ et de la colonne $Y = 1$, on lit $6$ : c'est l'effectif du couple $(0 ; 1)$."
+            "type": "fill_words",
+            "prompt": "Une étude croise $X$, le nombre d'enfants (en lignes), et $Y$, le nombre de pièces (en colonnes). À la ligne $X = 0$ et à la colonne $Y = 1$, on lit $6$ : l'effectif du couple $(0 ; 1)$ est ___.",
+            "options": ["$6$","$3$","$1$","$10$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Le nombre lu à l'intersection d'une ligne et d'une colonne est l'effectif du couple correspondant."
           }
         },
         {
@@ -111,16 +101,11 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
           "paragraphText": "• Pour trouver le nombre de ménages ayant deux enfants et un appartement de trois pièces, on croise la ligne de la valeur $2$ de $X$ et la colonne de la valeur $3$ de $Y$.\nL'intersection donne $16$.\nOn dit que l'effectif du couple $(2 ; 3)$ est $16$.",
           "exercise": {
             "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p01_q4",
-            "type": "mcq",
-            "prompt": "Une étude sur $100$ ménages croise $X$, le nombre d'enfants, et $Y$, le nombre de pièces de l'appartement. Dans le tableau de contingence, la ligne $X = 2$ contient les effectifs $1$, $10$, $16$ et $3$ pour $Y = 1$, $2$, $3$ et $4$. Combien de ménages ont deux enfants et occupent un appartement de trois pièces ?",
-            "options": [
-              "$10$",
-              "$30$",
-              "$3$",
-              "$16$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "L'intersection de la ligne $X = 2$ et de la colonne $Y = 3$ donne $16$ ménages."
+            "type": "fill_words",
+            "prompt": "Dans un tableau de contingence, la ligne $X = 2$ (deux enfants) contient $1$, $10$, $16$ et $3$ pour $Y = 1$, $2$, $3$ et $4$ pièces. Le nombre de ménages avec deux enfants dans un trois-pièces est ___.",
+            "options": ["$16$","$10$","$30$","$3$"],
+            "correctAnswerIndex": 0,
+            "explanation": "On lit la case de la ligne $X = 2$ et de la colonne $Y = 3$ : $16$."
           }
         },
         {
@@ -201,16 +186,11 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p01_q1",
-          "type": "mcq",
-          "prompt": "On appelle série statistique double de caractère $(X, Y)$ :",
-          "options": [
-            "L'ensemble des valeurs de $X$ seulement",
-            "L'ensemble des triplets $(x_i, y_j, n_{ij})$",
-            "La liste des effectifs de $Y$ seulement",
-            "Un tableau de fréquences d'un seul caractère"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "C'est la définition de la leçon : la série double rassemble, pour chaque couple de valeurs, son effectif $n_{ij}$."
+          "type": "true_false",
+          "prompt": "Une série statistique double de caractère $(X, Y)$ est l'ensemble des triplets $(x_i, y_j, n_{ij})$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : chaque couple de valeurs $(x_i, y_j)$ est accompagné de son effectif $n_{ij}$."
         },
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p01_q2",
@@ -227,29 +207,19 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p01_q3",
-          "type": "mcq",
-          "prompt": "Une étude sur $100$ ménages croise $X$, le nombre d'enfants (en lignes), et $Y$, le nombre de pièces de l'appartement (en colonnes). À l'intersection de la ligne $X = 0$ et de la colonne $Y = 1$, on lit $6$. Quel est l'effectif du couple $(0 ; 1)$ ?",
-          "options": [
-            "$3$",
-            "$6$",
-            "$1$",
-            "$10$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "À l'intersection de la ligne $X = 0$ et de la colonne $Y = 1$, on lit $6$ : c'est l'effectif du couple $(0 ; 1)$."
+          "type": "fill_words",
+          "prompt": "Une étude croise $X$, le nombre d'enfants (en lignes), et $Y$, le nombre de pièces (en colonnes). À la ligne $X = 0$ et à la colonne $Y = 1$, on lit $6$ : l'effectif du couple $(0 ; 1)$ est ___.",
+          "options": ["$6$","$3$","$1$","$10$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Le nombre lu à l'intersection d'une ligne et d'une colonne est l'effectif du couple correspondant."
         },
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p01_q4",
-          "type": "mcq",
-          "prompt": "Une étude sur $100$ ménages croise $X$, le nombre d'enfants, et $Y$, le nombre de pièces de l'appartement. Dans le tableau de contingence, la ligne $X = 2$ contient les effectifs $1$, $10$, $16$ et $3$ pour $Y = 1$, $2$, $3$ et $4$. Combien de ménages ont deux enfants et occupent un appartement de trois pièces ?",
-          "options": [
-            "$10$",
-            "$30$",
-            "$3$",
-            "$16$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "L'intersection de la ligne $X = 2$ et de la colonne $Y = 3$ donne $16$ ménages."
+          "type": "fill_words",
+          "prompt": "Dans un tableau de contingence, la ligne $X = 2$ (deux enfants) contient $1$, $10$, $16$ et $3$ pour $Y = 1$, $2$, $3$ et $4$ pièces. Le nombre de ménages avec deux enfants dans un trois-pièces est ___.",
+          "options": ["$16$","$10$","$30$","$3$"],
+          "correctAnswerIndex": 0,
+          "explanation": "On lit la case de la ligne $X = 2$ et de la colonne $Y = 3$ : $16$."
         },
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p01_q5",
@@ -336,16 +306,11 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
           "paragraphText": "• La série marginale du caractère $X$ s'obtient en additionnant les effectifs de chaque ligne du tableau de contingence.\nPour les $100$ ménages de la leçon : valeurs $0, 1, 2, 3, 4, 5$ et effectifs $10, 19, 30, 23, 13, 5$.\nCes effectifs figurent dans la dernière colonne du tableau complété (colonne Total).",
           "exercise": {
             "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p02_q1",
-            "type": "mcq",
-            "prompt": "Dans la série marginale de $X$ (nombre d'enfants), l'effectif de la valeur $2$ est :",
-            "options": [
-              "$16$",
-              "$30$",
-              "$10$",
-              "$38$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "On additionne la ligne $X = 2$ : $1 + 10 + 16 + 3 = 30$. Le nombre $16$ est seulement l'effectif du couple $(2 ; 3)$, pas celui de la valeur $2$."
+            "type": "fill_words",
+            "prompt": "Dans un tableau de contingence, la ligne $X = 2$ contient les effectifs $1$, $10$, $16$ et $3$. L'effectif marginal de la valeur $2$ de $X$ est ___.",
+            "options": ["$30$","$16$","$10$","$4$"],
+            "correctAnswerIndex": 0,
+            "explanation": "On additionne la ligne : $1 + 10 + 16 + 3 = 30$."
           }
         },
         {
@@ -399,16 +364,11 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
           "paragraphText": "• La fréquence d'une modalité est son effectif divisé par l'effectif total, ici $100$.\nLe tableau des fréquences marginales de $X$ associe à la valeur $0$ la fréquence $\\frac{10}{100}$, à la valeur $1$ la fréquence $\\frac{19}{100}$, et ainsi de suite.\nChaque fréquence se calcule donc à partir de l'effectif marginal correspondant.",
           "exercise": {
             "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p02_q4",
-            "type": "mcq",
-            "prompt": "Dans une série double d'effectif total $100$, la valeur $0$ du caractère $X$ a un effectif marginal de $10$. Sa fréquence marginale est :",
-            "options": [
-              "$\\frac{10}{100}$",
-              "$\\frac{6}{100}$",
-              "$\\frac{10}{30}$",
-              "$10$"
-            ],
+            "type": "fill_words",
+            "prompt": "Dans une série double d'effectif total $100$, la valeur $0$ de $X$ a un effectif marginal de $10$. Sa fréquence marginale est ___.",
+            "options": ["$\\frac{10}{100}$","$\\frac{6}{100}$","$\\frac{10}{30}$","$10$"],
             "correctAnswerIndex": 0,
-            "explanation": "L'effectif marginal de la valeur $0$ est $10$ et l'effectif total est $100$ : la fréquence vaut $\\frac{10}{100}$. La valeur $\\frac{6}{100}$ utiliserait l'effectif d'un seul couple."
+            "explanation": "Fréquence marginale $=$ effectif marginal $\\div$ effectif total $= \\frac{10}{100}$."
           }
         },
         {
@@ -441,16 +401,11 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
           "paragraphText": "• Piège : la somme des effectifs d'une série marginale redonne l'effectif total de la population.\nPour $X$ : $10 + 19 + 30 + 23 + 13 + 5$ ; pour $Y$ : $11 + 30 + 38 + 21$.\nSi le total obtenu n'est pas $100$, une ligne ou une colonne a été oubliée ou comptée deux fois.",
           "exercise": {
             "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p02_q6",
-            "type": "mcq",
-            "prompt": "La somme des effectifs de la série marginale du caractère $X$ vaut :",
-            "options": [
-              "$95$",
-              "$100$",
-              "$90$",
-              "$105$"
-            ],
+            "type": "true_false",
+            "prompt": "Dans une série double portant sur $100$ ménages, la somme des effectifs de la série marginale de $X$ vaut $90$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "Chaque ménage est compté exactement une fois dans une ligne : $10 + 19 + 30 + 23 + 13 + 5 = 100$, l'effectif total de la population."
+            "explanation": "Faux : elle vaut l'effectif total, soit $100$."
           }
         },
         {
@@ -489,16 +444,11 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p02_q1",
-          "type": "mcq",
-          "prompt": "Dans la série marginale de $X$ (nombre d'enfants), l'effectif de la valeur $2$ est :",
-          "options": [
-            "$16$",
-            "$30$",
-            "$10$",
-            "$38$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "On additionne la ligne $X = 2$ : $1 + 10 + 16 + 3 = 30$. Le nombre $16$ est seulement l'effectif du couple $(2 ; 3)$, pas celui de la valeur $2$."
+          "type": "fill_words",
+          "prompt": "Dans un tableau de contingence, la ligne $X = 2$ contient les effectifs $1$, $10$, $16$ et $3$. L'effectif marginal de la valeur $2$ de $X$ est ___.",
+          "options": ["$30$","$16$","$10$","$4$"],
+          "correctAnswerIndex": 0,
+          "explanation": "On additionne la ligne : $1 + 10 + 16 + 3 = 30$."
         },
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p02_q2",
@@ -528,16 +478,11 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p02_q4",
-          "type": "mcq",
-          "prompt": "Dans une série double d'effectif total $100$, la valeur $0$ du caractère $X$ a un effectif marginal de $10$. Sa fréquence marginale est :",
-          "options": [
-            "$\\frac{10}{100}$",
-            "$\\frac{6}{100}$",
-            "$\\frac{10}{30}$",
-            "$10$"
-          ],
+          "type": "fill_words",
+          "prompt": "Dans une série double d'effectif total $100$, la valeur $0$ de $X$ a un effectif marginal de $10$. Sa fréquence marginale est ___.",
+          "options": ["$\\frac{10}{100}$","$\\frac{6}{100}$","$\\frac{10}{30}$","$10$"],
           "correctAnswerIndex": 0,
-          "explanation": "L'effectif marginal de la valeur $0$ est $10$ et l'effectif total est $100$ : la fréquence vaut $\\frac{10}{100}$. La valeur $\\frac{6}{100}$ utiliserait l'effectif d'un seul couple."
+          "explanation": "Fréquence marginale $=$ effectif marginal $\\div$ effectif total $= \\frac{10}{100}$."
         },
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p02_q5",
@@ -554,16 +499,11 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p02_q6",
-          "type": "mcq",
-          "prompt": "La somme des effectifs de la série marginale du caractère $X$ vaut :",
-          "options": [
-            "$95$",
-            "$100$",
-            "$90$",
-            "$105$"
-          ],
+          "type": "true_false",
+          "prompt": "Dans une série double portant sur $100$ ménages, la somme des effectifs de la série marginale de $X$ vaut $90$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "Chaque ménage est compté exactement une fois dans une ligne : $10 + 19 + 30 + 23 + 13 + 5 = 100$, l'effectif total de la population."
+          "explanation": "Faux : elle vaut l'effectif total, soit $100$."
         },
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p02_relier",
@@ -624,16 +564,11 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
           "paragraphText": "• On appelle nuage de points associé à la série statistique double de caractère $(X, Y)$ la représentation, dans un repère orthogonal, des points de coordonnées $(x_i ; y_j)$ d'effectifs non nuls.\nChaque individu de la population fournit un point du nuage.\nDans la suite de la leçon, l'effectif de chaque couple $(x_i ; y_i)$ vaut $1$.",
           "exercise": {
             "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p03_q1",
-            "type": "mcq",
-            "prompt": "Le nuage de points associé à une série statistique double est :",
-            "options": [
-              "La représentation des points de coordonnées $(x_i ; y_j)$ d'effectifs non nuls dans un repère orthogonal",
-              "La courbe qui relie les effectifs de $X$",
-              "Le tableau de contingence dessiné",
-              "La représentation des seules valeurs de $Y$"
-            ],
+            "type": "true_false",
+            "prompt": "Le nuage de points d'une série double représente, dans un repère orthogonal, les points $(x_i ; y_j)$ d'effectifs non nuls.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la définition de la leçon : on place dans un repère orthogonal les points dont les coordonnées sont les couples de valeurs des deux caractères."
+            "explanation": "Vrai : c'est la définition du nuage de points."
           }
         },
         {
@@ -666,16 +601,11 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
           "paragraphText": "• On appelle point moyen d'un nuage de $n$ points $M_i$ de coordonnées $(x_i ; y_i)$ le point $G$ de coordonnées $(\\bar{x} ; \\bar{y})$.\n$\\bar{x}$ est la moyenne des abscisses des points et $\\bar{y}$ la moyenne de leurs ordonnées.\nLe point moyen résume donc la position centrale du nuage.",
           "exercise": {
             "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p03_q3",
-            "type": "mcq",
-            "prompt": "Les coordonnées du point moyen $G$ d'un nuage de points sont :",
-            "options": [
-              "(moyenne des ordonnées ; moyenne des abscisses)",
-              "(plus grande abscisse ; plus grande ordonnée)",
-              "(moyenne des abscisses ; moyenne des ordonnées)",
-              "(premier $x_i$ ; premier $y_i$)"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Par définition, $G(\\bar{x} ; \\bar{y})$ avec $\\bar{x}$ moyenne des abscisses et $\\bar{y}$ moyenne des ordonnées, dans cet ordre."
+            "type": "fill_words",
+            "prompt": "Le point moyen $G$ d'un nuage de points a pour coordonnées ___.",
+            "options": ["$(\\bar{x} ; \\bar{y})$","$(\\bar{y} ; \\bar{x})$","$(x_1 ; y_1)$","$(x_n ; y_n)$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Abscisse = moyenne des $x_i$, ordonnée = moyenne des $y_i$."
           }
         },
         {
@@ -708,16 +638,11 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
           "paragraphText": "• Exemple : $x_i$ prend les valeurs $0, 1, 2, 3, 4, 5, 6, 7, 8$ et $y_i$ les valeurs $160, 110, 100, 72, 36, 29, 20, 10, 3$.\nLa série compte $9$ couples.\nOn applique la définition du point moyen aux deux listes de valeurs.",
           "exercise": {
             "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p03_q5",
-            "type": "mcq",
-            "prompt": "Pour la série ($x_i$ de $0$ à $8$ ; $y_i$ : $160, 110, 100, 72, 36, 29, 20, 10, 3$), le point moyen est :",
-            "options": [
-              "$G(4 ; 60)$",
-              "$G(60 ; 4)$",
-              "$G(4{,}5 ; 60)$",
-              "$G(8 ; 3)$"
-            ],
+            "type": "fill_words",
+            "prompt": "Pour $x_i$ allant de $0$ à $8$ et $y_i$ : $160, 110, 100, 72, 36, 29, 20, 10, 3$, le point moyen est ___.",
+            "options": ["$G(4 ; 60)$","$G(60 ; 4)$","$G(4{,}5 ; 60)$","$G(8 ; 3)$"],
             "correctAnswerIndex": 0,
-            "explanation": "Moyenne des $x_i$ : $\\frac{36}{9} = 4$ ; moyenne des $y_i$ : $\\frac{540}{9} = 60$. Donc $G(4 ; 60)$."
+            "explanation": "$\\bar{x} = \\frac{36}{9} = 4$ et $\\bar{y} = \\frac{540}{9} = 60$."
           }
         },
         {
@@ -777,16 +702,11 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p03_q1",
-          "type": "mcq",
-          "prompt": "Le nuage de points associé à une série statistique double est :",
-          "options": [
-            "La représentation des points de coordonnées $(x_i ; y_j)$ d'effectifs non nuls dans un repère orthogonal",
-            "La courbe qui relie les effectifs de $X$",
-            "Le tableau de contingence dessiné",
-            "La représentation des seules valeurs de $Y$"
-          ],
+          "type": "true_false",
+          "prompt": "Le nuage de points d'une série double représente, dans un repère orthogonal, les points $(x_i ; y_j)$ d'effectifs non nuls.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la définition de la leçon : on place dans un repère orthogonal les points dont les coordonnées sont les couples de valeurs des deux caractères."
+          "explanation": "Vrai : c'est la définition du nuage de points."
         },
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p03_q2",
@@ -803,16 +723,11 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p03_q3",
-          "type": "mcq",
-          "prompt": "Les coordonnées du point moyen $G$ d'un nuage de points sont :",
-          "options": [
-            "(moyenne des ordonnées ; moyenne des abscisses)",
-            "(plus grande abscisse ; plus grande ordonnée)",
-            "(moyenne des abscisses ; moyenne des ordonnées)",
-            "(premier $x_i$ ; premier $y_i$)"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Par définition, $G(\\bar{x} ; \\bar{y})$ avec $\\bar{x}$ moyenne des abscisses et $\\bar{y}$ moyenne des ordonnées, dans cet ordre."
+          "type": "fill_words",
+          "prompt": "Le point moyen $G$ d'un nuage de points a pour coordonnées ___.",
+          "options": ["$(\\bar{x} ; \\bar{y})$","$(\\bar{y} ; \\bar{x})$","$(x_1 ; y_1)$","$(x_n ; y_n)$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Abscisse = moyenne des $x_i$, ordonnée = moyenne des $y_i$."
         },
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p03_q4",
@@ -829,16 +744,11 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p03_q5",
-          "type": "mcq",
-          "prompt": "Pour la série ($x_i$ de $0$ à $8$ ; $y_i$ : $160, 110, 100, 72, 36, 29, 20, 10, 3$), le point moyen est :",
-          "options": [
-            "$G(4 ; 60)$",
-            "$G(60 ; 4)$",
-            "$G(4{,}5 ; 60)$",
-            "$G(8 ; 3)$"
-          ],
+          "type": "fill_words",
+          "prompt": "Pour $x_i$ allant de $0$ à $8$ et $y_i$ : $160, 110, 100, 72, 36, 29, 20, 10, 3$, le point moyen est ___.",
+          "options": ["$G(4 ; 60)$","$G(60 ; 4)$","$G(4{,}5 ; 60)$","$G(8 ; 3)$"],
           "correctAnswerIndex": 0,
-          "explanation": "Moyenne des $x_i$ : $\\frac{36}{9} = 4$ ; moyenne des $y_i$ : $\\frac{540}{9} = 60$. Donc $G(4 ; 60)$."
+          "explanation": "$\\bar{x} = \\frac{36}{9} = 4$ et $\\bar{y} = \\frac{540}{9} = 60$."
         },
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p03_q6",
@@ -938,16 +848,11 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
           "paragraphText": "• On commence par ranger la série suivant les valeurs croissantes des $x_i$.\nSi le nombre $n$ de points est pair, on partage la série en deux séries de même effectif.\nSi $n$ est impair, on partage le nuage en deux sous-nuages d'effectifs $\\frac{n + 1}{2}$ et $\\frac{n + 1}{2} - 1$.",
           "exercise": {
             "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p04_q2",
-            "type": "mcq",
-            "prompt": "Pour la méthode de Mayer, si le nombre $n$ de points du nuage est pair, on partage la série en :",
-            "options": [
-              "Deux séries d'effectifs $n$ et $0$",
-              "Une seule série",
-              "Deux séries de même effectif",
-              "Trois séries de même effectif"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "C'est la règle de la leçon : pour $n$ pair, deux sous-nuages de même effectif ; leurs points moyens $G_1$ et $G_2$ définissent la droite de Mayer."
+            "type": "fill_words",
+            "prompt": "Pour la méthode de Mayer, si le nombre de points du nuage est pair, on partage la série en deux séries ___.",
+            "options": ["de même effectif","de même moyenne","de même étendue"],
+            "correctAnswerIndex": 0,
+            "explanation": "Avec $n$ pair, chaque sous-nuage contient $\\frac{n}{2}$ points."
           }
         },
         {
@@ -1001,16 +906,11 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
           "paragraphText": "• Remarque de la leçon : la droite $(G_1G_2)$ passe par le point moyen $G$ du nuage de points.\nC'est un contrôle utile après le calcul de l'équation de la droite.\nToutes les droites d'ajustement de la leçon (Mayer et régressions) partagent cette propriété.",
           "exercise": {
             "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p04_q5",
-            "type": "mcq",
-            "prompt": "Par la méthode de Mayer, on partage un nuage de points en deux sous-nuages de points moyens $G_1$ et $G_2$. Par quel point passe toujours la droite d'ajustement $(G_1G_2)$ ?",
-            "options": [
-              "Passe par l'origine du repère",
-              "Passe par le point moyen $G$ du nuage",
-              "Ne passe par aucun point moyen",
-              "Est toujours horizontale"
-            ],
+            "type": "true_false",
+            "prompt": "Par la méthode de Mayer, la droite $(G_1G_2)$ passe toujours par l'origine du repère.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "La remarque est explicite : la droite $(G_1G_2)$ passe par le point moyen $G$ du nuage de points."
+            "explanation": "Faux : elle passe toujours par le point moyen $G$ du nuage, pas forcément par l'origine."
           }
         },
         {
@@ -1043,16 +943,11 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
           "paragraphText": "• Exemple : on relève la taille moyenne des nouveau-nés selon l'âge gestationnel, en $16$ points.\nLe partage en deux sous-nuages de $8$ points donne $G_1(33{,}5 ; 49{,}65)$ et $G_2(41{,}5 ; 52{,}625)$.\nLe coefficient directeur vaut $a = \\frac{52{,}625 - 49{,}65}{41{,}5 - 33{,}5} = 0{,}372$ et $b = 49{,}65 - 0{,}372 \\times 33{,}5 = 37{,}188$.",
           "exercise": {
             "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p04_q7",
-            "type": "mcq",
-            "prompt": "Pour la taille des nouveau-nés selon l'âge gestationnel, les points moyens des deux sous-nuages sont $G_1(33{,}5 ; 49{,}65)$ et $G_2(41{,}5 ; 52{,}625)$. Une équation de la droite $(G_1G_2)$ est :",
-            "options": [
-              "$y = 0{,}372x + 37{,}188$",
-              "$y = 37{,}188x + 0{,}372$",
-              "$y = 0{,}372x + 49{,}65$",
-              "$y = 2{,}975x + 8$"
-            ],
+            "type": "fill_words",
+            "prompt": "Les points moyens des deux sous-nuages sont $G_1(33{,}5 ; 49{,}65)$ et $G_2(41{,}5 ; 52{,}625)$. Une équation de $(G_1G_2)$ est ___.",
+            "options": ["$y = 0{,}372x + 37{,}188$","$y = 37{,}188x + 0{,}372$","$y = 0{,}372x + 49{,}65$","$y = 2{,}975x + 8$"],
             "correctAnswerIndex": 0,
-            "explanation": "Avec $a = 0{,}372$ et $b = 37{,}188$, la droite $(G_1G_2)$ a pour équation $y = 0{,}372x + 37{,}188$."
+            "explanation": "$a = \\frac{52{,}625 - 49{,}65}{41{,}5 - 33{,}5} \\approx 0{,}372$, puis $b = 49{,}65 - 0{,}372 \\times 33{,}5 \\approx 37{,}188$."
           }
         },
         {
@@ -1104,16 +999,11 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p04_q2",
-          "type": "mcq",
-          "prompt": "Pour la méthode de Mayer, si le nombre $n$ de points du nuage est pair, on partage la série en :",
-          "options": [
-            "Deux séries d'effectifs $n$ et $0$",
-            "Une seule série",
-            "Deux séries de même effectif",
-            "Trois séries de même effectif"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "C'est la règle de la leçon : pour $n$ pair, deux sous-nuages de même effectif ; leurs points moyens $G_1$ et $G_2$ définissent la droite de Mayer."
+          "type": "fill_words",
+          "prompt": "Pour la méthode de Mayer, si le nombre de points du nuage est pair, on partage la série en deux séries ___.",
+          "options": ["de même effectif","de même moyenne","de même étendue"],
+          "correctAnswerIndex": 0,
+          "explanation": "Avec $n$ pair, chaque sous-nuage contient $\\frac{n}{2}$ points."
         },
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p04_q3",
@@ -1143,16 +1033,11 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p04_q5",
-          "type": "mcq",
-          "prompt": "Par la méthode de Mayer, on partage un nuage de points en deux sous-nuages de points moyens $G_1$ et $G_2$. Par quel point passe toujours la droite d'ajustement $(G_1G_2)$ ?",
-          "options": [
-            "Passe par l'origine du repère",
-            "Passe par le point moyen $G$ du nuage",
-            "Ne passe par aucun point moyen",
-            "Est toujours horizontale"
-          ],
+          "type": "true_false",
+          "prompt": "Par la méthode de Mayer, la droite $(G_1G_2)$ passe toujours par l'origine du repère.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "La remarque est explicite : la droite $(G_1G_2)$ passe par le point moyen $G$ du nuage de points."
+          "explanation": "Faux : elle passe toujours par le point moyen $G$ du nuage, pas forcément par l'origine."
         },
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p04_q6",
@@ -1169,16 +1054,11 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p04_q7",
-          "type": "mcq",
-          "prompt": "Pour la taille des nouveau-nés selon l'âge gestationnel, les points moyens des deux sous-nuages sont $G_1(33{,}5 ; 49{,}65)$ et $G_2(41{,}5 ; 52{,}625)$. Une équation de la droite $(G_1G_2)$ est :",
-          "options": [
-            "$y = 0{,}372x + 37{,}188$",
-            "$y = 37{,}188x + 0{,}372$",
-            "$y = 0{,}372x + 49{,}65$",
-            "$y = 2{,}975x + 8$"
-          ],
+          "type": "fill_words",
+          "prompt": "Les points moyens des deux sous-nuages sont $G_1(33{,}5 ; 49{,}65)$ et $G_2(41{,}5 ; 52{,}625)$. Une équation de $(G_1G_2)$ est ___.",
+          "options": ["$y = 0{,}372x + 37{,}188$","$y = 37{,}188x + 0{,}372$","$y = 0{,}372x + 49{,}65$","$y = 2{,}975x + 8$"],
           "correctAnswerIndex": 0,
-          "explanation": "Avec $a = 0{,}372$ et $b = 37{,}188$, la droite $(G_1G_2)$ a pour équation $y = 0{,}372x + 37{,}188$."
+          "explanation": "$a = \\frac{52{,}625 - 49{,}65}{41{,}5 - 33{,}5} \\approx 0{,}372$, puis $b = 49{,}65 - 0{,}372 \\times 33{,}5 \\approx 37{,}188$."
         },
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p04_relier",
@@ -1268,16 +1148,11 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
           "paragraphText": "• Pour la série des exploitations, la somme des produits $x_i y_i$ vaut $1507$ et le point moyen est $G(4{,}575 ; 36)$.\nOn applique : $\\mathrm{Cov}(X, Y) = \\frac{1507}{8} - 4{,}575 \\times 36$.\nLe premier terme vaut $188{,}375$ et le second $164{,}7$.",
           "exercise": {
             "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p05_q2",
-            "type": "mcq",
-            "prompt": "Pour $8$ exploitations agricoles, la somme des produits $x_i y_i$ vaut $1507$ et le point moyen est $G(4{,}575 ; 36)$. La covariance vaut :",
-            "options": [
-              "$164{,}7$",
-              "$23{,}675$",
-              "$188{,}375$",
-              "$353{,}075$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "$\\mathrm{Cov}(X, Y) = 188{,}375 - 164{,}7 = 23{,}675$."
+            "type": "fill_words",
+            "prompt": "Pour $8$ exploitations, $\\sum x_i y_i = 1507$ et le point moyen est $G(4{,}575 ; 36)$. La covariance vaut ___.",
+            "options": ["$23{,}675$","$164{,}7$","$188{,}375$","$353{,}075$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\frac{1507}{8} - 4{,}575 \\times 36 = 188{,}375 - 164{,}7 = 23{,}675$."
           }
         },
         {
@@ -1310,16 +1185,11 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
           "paragraphText": "• On appelle coefficient de corrélation linéaire de la série double $(X ; Y)$ le nombre réel noté $r$ tel que $r = \\frac{\\mathrm{Cov}(X, Y)}{\\sqrt{V(X)} \\sqrt{V(Y)}}$.\n$V(X)$ et $V(Y)$ sont les variances des deux séries marginales.\nCe coefficient permet de voir la dépendance linéaire des deux caractères $X$ et $Y$.",
           "exercise": {
             "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p05_q4",
-            "type": "mcq",
-            "prompt": "Le coefficient de corrélation linéaire $r$ est défini par :",
-            "options": [
-              "$r = \\frac{V(X)}{V(Y)}$",
-              "$r = \\frac{\\mathrm{Cov}(X, Y)}{\\sqrt{V(X)} \\sqrt{V(Y)}}$",
-              "$r = \\mathrm{Cov}(X, Y) \\times \\sqrt{V(X) V(Y)}$",
-              "$r = \\frac{\\bar{x}}{\\bar{y}}$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "C'est la définition de la leçon : la covariance divisée par le produit des écarts-types des deux caractères."
+            "type": "true_false",
+            "prompt": "Le coefficient de corrélation linéaire est $r = \\frac{\\mathrm{Cov}(X, Y)}{\\sqrt{V(X)} \\sqrt{V(Y)}}$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c'est sa définition ; il est toujours compris entre $-1$ et $1$."
           }
         },
         {
@@ -1331,16 +1201,11 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
           "paragraphText": "• Pour la série des exploitations : $\\mathrm{Cov}(X, Y) = 23{,}675$, $V(X) \\approx 4{,}16$ et $V(Y) = 157{,}25$.\nOn calcule $r = \\frac{23{,}675}{\\sqrt{4{,}16 \\times 157{,}25}}$.\nLe dénominateur vaut environ $25{,}6$.",
           "exercise": {
             "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p05_q5",
-            "type": "mcq",
-            "prompt": "Pour une série d'exploitations agricoles, $\\mathrm{Cov}(X, Y) = 23{,}675$, $V(X) \\approx 4{,}16$ et $V(Y) = 157{,}25$. Le coefficient de corrélation linéaire vaut environ :",
-            "options": [
-              "$0{,}92$",
-              "$0{,}50$",
-              "$1{,}92$",
-              "$23{,}675$"
-            ],
+            "type": "fill_words",
+            "prompt": "Avec $\\mathrm{Cov}(X, Y) = 23{,}675$, $V(X) \\approx 4{,}16$ et $V(Y) = 157{,}25$, le coefficient de corrélation vaut environ ___.",
+            "options": ["$0{,}92$","$0{,}50$","$1{,}92$","$23{,}675$"],
             "correctAnswerIndex": 0,
-            "explanation": "$r = \\frac{23{,}675}{\\sqrt{4{,}16 \\times 157{,}25}} \\approx 0{,}92$. La valeur $23{,}675$ est la covariance, pas $r$."
+            "explanation": "$r = \\frac{23{,}675}{\\sqrt{4{,}16} \\times \\sqrt{157{,}25}} \\approx 0{,}92$."
           }
         },
         {
@@ -1413,16 +1278,11 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p05_q2",
-          "type": "mcq",
-          "prompt": "Pour $8$ exploitations agricoles, la somme des produits $x_i y_i$ vaut $1507$ et le point moyen est $G(4{,}575 ; 36)$. La covariance vaut :",
-          "options": [
-            "$164{,}7$",
-            "$23{,}675$",
-            "$188{,}375$",
-            "$353{,}075$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "$\\mathrm{Cov}(X, Y) = 188{,}375 - 164{,}7 = 23{,}675$."
+          "type": "fill_words",
+          "prompt": "Pour $8$ exploitations, $\\sum x_i y_i = 1507$ et le point moyen est $G(4{,}575 ; 36)$. La covariance vaut ___.",
+          "options": ["$23{,}675$","$164{,}7$","$188{,}375$","$353{,}075$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\frac{1507}{8} - 4{,}575 \\times 36 = 188{,}375 - 164{,}7 = 23{,}675$."
         },
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p05_q3",
@@ -1439,29 +1299,19 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p05_q4",
-          "type": "mcq",
-          "prompt": "Le coefficient de corrélation linéaire $r$ est défini par :",
-          "options": [
-            "$r = \\frac{V(X)}{V(Y)}$",
-            "$r = \\frac{\\mathrm{Cov}(X, Y)}{\\sqrt{V(X)} \\sqrt{V(Y)}}$",
-            "$r = \\mathrm{Cov}(X, Y) \\times \\sqrt{V(X) V(Y)}$",
-            "$r = \\frac{\\bar{x}}{\\bar{y}}$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "C'est la définition de la leçon : la covariance divisée par le produit des écarts-types des deux caractères."
+          "type": "true_false",
+          "prompt": "Le coefficient de corrélation linéaire est $r = \\frac{\\mathrm{Cov}(X, Y)}{\\sqrt{V(X)} \\sqrt{V(Y)}}$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c'est sa définition ; il est toujours compris entre $-1$ et $1$."
         },
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p05_q5",
-          "type": "mcq",
-          "prompt": "Pour une série d'exploitations agricoles, $\\mathrm{Cov}(X, Y) = 23{,}675$, $V(X) \\approx 4{,}16$ et $V(Y) = 157{,}25$. Le coefficient de corrélation linéaire vaut environ :",
-          "options": [
-            "$0{,}92$",
-            "$0{,}50$",
-            "$1{,}92$",
-            "$23{,}675$"
-          ],
+          "type": "fill_words",
+          "prompt": "Avec $\\mathrm{Cov}(X, Y) = 23{,}675$, $V(X) \\approx 4{,}16$ et $V(Y) = 157{,}25$, le coefficient de corrélation vaut environ ___.",
+          "options": ["$0{,}92$","$0{,}50$","$1{,}92$","$23{,}675$"],
           "correctAnswerIndex": 0,
-          "explanation": "$r = \\frac{23{,}675}{\\sqrt{4{,}16 \\times 157{,}25}} \\approx 0{,}92$. La valeur $23{,}675$ est la covariance, pas $r$."
+          "explanation": "$r = \\frac{23{,}675}{\\sqrt{4{,}16} \\times \\sqrt{157{,}25}} \\approx 0{,}92$."
         },
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p05_q6",
@@ -1585,16 +1435,11 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
           "paragraphText": "• Pour la série des exploitations : $\\mathrm{Cov}(X, Y) = 23{,}675$ et $V(X) = 4{,}16$, avec le point moyen $G(4{,}575 ; 36)$.\nDonc $a = \\frac{23{,}675}{4{,}16} = 5{,}69$ et $b = 36 - 5{,}69 \\times 4{,}575 = 9{,}97$.\nLa droite $(D)$ est ainsi entièrement déterminée.",
           "exercise": {
             "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p06_q3",
-            "type": "mcq",
-            "prompt": "Pour une série de point moyen $G(4{,}575 ; 36)$, avec $\\mathrm{Cov}(X, Y) = 23{,}675$ et $V(X) = 4{,}16$, une équation de la droite de régression de $Y$ en $X$ est :",
-            "options": [
-              "$y = 0{,}15x - 0{,}83$",
-              "$y = 5{,}69x + 36$",
-              "$y = 9{,}97x + 5{,}69$",
-              "$y = 5{,}69x + 9{,}97$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Avec $a = 5{,}69$ et $b = 9{,}97$, on obtient $(D) : y = 5{,}69x + 9{,}97$."
+            "type": "fill_words",
+            "prompt": "Point moyen $G(4{,}575 ; 36)$, $\\mathrm{Cov}(X, Y) = 23{,}675$ et $V(X) = 4{,}16$ : la droite de régression de $Y$ en $X$ est ___.",
+            "options": ["$y = 5{,}69x + 9{,}97$","$y = 9{,}97x + 5{,}69$","$y = 5{,}69x + 36$","$y = 0{,}15x - 0{,}83$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$a = \\frac{23{,}675}{4{,}16} \\approx 5{,}69$ et $b = 36 - 5{,}69 \\times 4{,}575 \\approx 9{,}97$."
           }
         },
         {
@@ -1648,16 +1493,11 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
           "paragraphText": "• Exemple : la droite de régression de $Y$ en $X$ d'un site de vente en ligne est $y = 0{,}027x + 87{,}63$.\nPour $15000$ commandes, on remplace $x$ par $15000$ dans cette équation.\nPar la méthode de Mayer, la même estimation donnait $y = 0{,}028 \\times 15000 + 78 = 498$.",
           "exercise": {
             "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p06_q6",
-            "type": "mcq",
-            "prompt": "Avec la droite de régression $y = 0{,}027x + 87{,}63$, le chiffre d'affaires estimé pour $15000$ commandes est :",
-            "options": [
-              "$498$",
-              "$405$",
-              "$492{,}63$",
-              "$87630$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "$y = 0{,}027 \\times 15000 + 87{,}63 = 405 + 87{,}63 = 492{,}63$ (en millions de francs, soit environ $492630000$ francs)."
+            "type": "fill_words",
+            "prompt": "Avec la droite de régression $y = 0{,}027x + 87{,}63$, le chiffre d'affaires estimé pour $x = 15000$ commandes est ___.",
+            "options": ["$492{,}63$","$405$","$498$","$87630$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$0{,}027 \\times 15000 + 87{,}63 = 405 + 87{,}63 = 492{,}63$."
           }
         },
         {
@@ -1669,16 +1509,11 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
           "paragraphText": "• Exemple : $X$ est la pluviométrie et $Y$ la température, relevées sur $12$ mois.\nLe point moyen est $G(36{,}333 ; 17{,}333)$, la covariance vaut $-127{,}26$ et le coefficient de corrélation $r = -0{,}884$ : comme $0{,}87 \\leq |r| < 1$, il y a une bonne corrélation linéaire, la pluviométrie est donc liée à la température.\nLa droite de régression de $Y$ en $X$ est $y = -0{,}233x + 25{,}798$ ; pour une température de $32$ °C, on obtient $x = \\frac{32 - 25{,}798}{-0{,}233} \\approx -26{,}62$, valeur impossible pour une pluviométrie.",
           "exercise": {
             "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p06_q7",
-            "type": "mcq",
-            "prompt": "La droite de régression de la température $Y$ en la pluviométrie $X$ est $y = -0{,}233x + 25{,}798$. Pour une température moyenne de $32$ °C, l'estimation de la pluviométrie est :",
-            "options": [
-              "Environ $79$ mm",
-              "Environ $26{,}62$ mm",
-              "Quasi-nulle, car le calcul donne une valeur négative (environ $-26{,}62$)",
-              "Environ $32$ mm"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "La bonne corrélation ($r = -0{,}884$) justifie l'estimation, mais le calcul donne $x \\approx -26{,}62$, impossible pour une pluviométrie : on conclut qu'elle est quasi-nulle."
+            "type": "true_false",
+            "prompt": "La droite de régression de la température $Y$ en la pluviométrie $X$ est $y = -0{,}233x + 25{,}798$. Pour $32$ °C, la pluviométrie estimée est d'environ $79$ mm.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : $x = \\frac{32 - 25{,}798}{-0{,}233} \\approx -26{,}62$, valeur négative : la pluviométrie estimée est quasi nulle."
           }
         },
         {
@@ -1764,16 +1599,11 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p06_q3",
-          "type": "mcq",
-          "prompt": "Pour une série de point moyen $G(4{,}575 ; 36)$, avec $\\mathrm{Cov}(X, Y) = 23{,}675$ et $V(X) = 4{,}16$, une équation de la droite de régression de $Y$ en $X$ est :",
-          "options": [
-            "$y = 0{,}15x - 0{,}83$",
-            "$y = 5{,}69x + 36$",
-            "$y = 9{,}97x + 5{,}69$",
-            "$y = 5{,}69x + 9{,}97$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Avec $a = 5{,}69$ et $b = 9{,}97$, on obtient $(D) : y = 5{,}69x + 9{,}97$."
+          "type": "fill_words",
+          "prompt": "Point moyen $G(4{,}575 ; 36)$, $\\mathrm{Cov}(X, Y) = 23{,}675$ et $V(X) = 4{,}16$ : la droite de régression de $Y$ en $X$ est ___.",
+          "options": ["$y = 5{,}69x + 9{,}97$","$y = 9{,}97x + 5{,}69$","$y = 5{,}69x + 36$","$y = 0{,}15x - 0{,}83$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$a = \\frac{23{,}675}{4{,}16} \\approx 5{,}69$ et $b = 36 - 5{,}69 \\times 4{,}575 \\approx 9{,}97$."
         },
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p06_q4",
@@ -1803,29 +1633,19 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p06_q6",
-          "type": "mcq",
-          "prompt": "Avec la droite de régression $y = 0{,}027x + 87{,}63$, le chiffre d'affaires estimé pour $15000$ commandes est :",
-          "options": [
-            "$498$",
-            "$405$",
-            "$492{,}63$",
-            "$87630$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "$y = 0{,}027 \\times 15000 + 87{,}63 = 405 + 87{,}63 = 492{,}63$ (en millions de francs, soit environ $492630000$ francs)."
+          "type": "fill_words",
+          "prompt": "Avec la droite de régression $y = 0{,}027x + 87{,}63$, le chiffre d'affaires estimé pour $x = 15000$ commandes est ___.",
+          "options": ["$492{,}63$","$405$","$498$","$87630$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$0{,}027 \\times 15000 + 87{,}63 = 405 + 87{,}63 = 492{,}63$."
         },
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p06_q7",
-          "type": "mcq",
-          "prompt": "La droite de régression de la température $Y$ en la pluviométrie $X$ est $y = -0{,}233x + 25{,}798$. Pour une température moyenne de $32$ °C, l'estimation de la pluviométrie est :",
-          "options": [
-            "Environ $79$ mm",
-            "Environ $26{,}62$ mm",
-            "Quasi-nulle, car le calcul donne une valeur négative (environ $-26{,}62$)",
-            "Environ $32$ mm"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "La bonne corrélation ($r = -0{,}884$) justifie l'estimation, mais le calcul donne $x \\approx -26{,}62$, impossible pour une pluviométrie : on conclut qu'elle est quasi-nulle."
+          "type": "true_false",
+          "prompt": "La droite de régression de la température $Y$ en la pluviométrie $X$ est $y = -0{,}233x + 25{,}798$. Pour $32$ °C, la pluviométrie estimée est d'environ $79$ mm.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : $x = \\frac{32 - 25{,}798}{-0{,}233} \\approx -26{,}62$, valeur négative : la pluviométrie estimée est quasi nulle."
         },
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p06_q8",

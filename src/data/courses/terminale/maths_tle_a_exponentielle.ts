@@ -74,16 +74,11 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
           "paragraphText": "• Pour tout nombre réel $x$, $\\exp(x)$ se note également $e^x$.\nOn retient les valeurs de référence : $e^0 = 1$ et $e^1 = e$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p01_q2",
-            "type": "mcq",
-            "prompt": "Que vaut $e^0$ ?",
-            "options": [
-              "$0$",
-              "$e$",
-              "$1$",
-              "$-1$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Conséquence de la définition donnée dans la leçon : $e^0 = 1$ (et $e^1 = e$)."
+            "type": "fill_words",
+            "prompt": "La valeur de $e^0$ est ___.",
+            "options": ["$1$","$0$","$e$","$-1$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Comme $\\ln 1 = 0$, on a $e^0 = 1$."
           }
         },
         {
@@ -95,16 +90,11 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
           "paragraphText": "• Pour tout nombre réel $a$, $\\ln(e^a) = a$.\n• Pour tout nombre réel $a$ strictement positif, $e^{\\ln a} = a$.\nCe sont les deux simplifications qui traduisent que $\\exp$ et $\\ln$ sont réciproques l'une de l'autre.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p01_q3",
-            "type": "mcq",
-            "prompt": "Que vaut $\\ln(e^{51})$ ?",
-            "options": [
-              "$e^{51}$",
-              "$\\ln 51$",
-              "$1$",
-              "$51$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Pour tout réel $a$, $\\ln(e^a) = a$ : avec $a = 51$, on obtient $51$."
+            "type": "fill_words",
+            "prompt": "Le nombre $\\ln(e^{51})$ est égal à ___.",
+            "options": ["$51$","$e^{51}$","$\\ln 51$","$1$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\ln$ et $\\exp$ sont réciproques : $\\ln(e^a) = a$."
           }
         },
         {
@@ -137,16 +127,11 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
           "paragraphText": "Piège : affirmer que $e^{\\ln(12)}$ est égal à $\\ln 12$ est faux.\nComme $12$ est strictement positif, la simplification des fonctions réciproques donne le nombre lui-même.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p01_q5",
-            "type": "mcq",
-            "prompt": "Que vaut $e^{\\ln(12)}$ ?",
-            "options": [
-              "$\\ln 12$",
-              "$12$",
-              "$e^{12}$",
-              "$0$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Pour tout réel strictement positif $a$, $e^{\\ln a} = a$ : avec $a = 12$, on obtient $12$."
+            "type": "true_false",
+            "prompt": "On a $e^{\\ln 12} = 12$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : pour tout $x > 0$, $e^{\\ln x} = x$."
           }
         },
         {
@@ -219,29 +204,19 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p01_q2",
-          "type": "mcq",
-          "prompt": "Que vaut $e^0$ ?",
-          "options": [
-            "$0$",
-            "$e$",
-            "$1$",
-            "$-1$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Conséquence de la définition donnée dans la leçon : $e^0 = 1$ (et $e^1 = e$)."
+          "type": "fill_words",
+          "prompt": "La valeur de $e^0$ est ___.",
+          "options": ["$1$","$0$","$e$","$-1$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Comme $\\ln 1 = 0$, on a $e^0 = 1$."
         },
         {
           "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p01_q3",
-          "type": "mcq",
-          "prompt": "Que vaut $\\ln(e^{51})$ ?",
-          "options": [
-            "$e^{51}$",
-            "$\\ln 51$",
-            "$1$",
-            "$51$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Pour tout réel $a$, $\\ln(e^a) = a$ : avec $a = 51$, on obtient $51$."
+          "type": "fill_words",
+          "prompt": "Le nombre $\\ln(e^{51})$ est égal à ___.",
+          "options": ["$51$","$e^{51}$","$\\ln 51$","$1$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\ln$ et $\\exp$ sont réciproques : $\\ln(e^a) = a$."
         },
         {
           "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p01_q4",
@@ -258,16 +233,11 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p01_q5",
-          "type": "mcq",
-          "prompt": "Que vaut $e^{\\ln(12)}$ ?",
-          "options": [
-            "$\\ln 12$",
-            "$12$",
-            "$e^{12}$",
-            "$0$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Pour tout réel strictement positif $a$, $e^{\\ln a} = a$ : avec $a = 12$, on obtient $12$."
+          "type": "true_false",
+          "prompt": "On a $e^{\\ln 12} = 12$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : pour tout $x > 0$, $e^{\\ln x} = x$."
         },
         {
           "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p01_q6",
@@ -345,16 +315,11 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
           "paragraphText": "• Pour tous réels $a$ et $b$ : $e^a \\times e^b = e^{a + b}$.\nOn additionne les exposants quand on multiplie deux exponentielles.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p02_q1",
-            "type": "mcq",
-            "prompt": "Pour tous réels $a$ et $b$, $e^a \\times e^b$ vaut :",
-            "options": [
-              "$e^{a + b}$",
-              "$e^{a \\times b}$",
-              "$e^{a - b}$",
-              "$(e \\times e)^{a + b}$"
-            ],
+            "type": "fill_words",
+            "prompt": "Pour tous réels $a$ et $b$, le produit $e^a \\times e^b$ est égal à ___.",
+            "options": ["$e^{a + b}$","$e^{a \\times b}$","$e^{a - b}$"],
             "correctAnswerIndex": 0,
-            "explanation": "Propriété algébrique de la leçon : $e^a \\times e^b = e^{a + b}$."
+            "explanation": "Les exposants s'ajoutent : $e^a \\times e^b = e^{a + b}$."
           }
         },
         {
@@ -387,16 +352,11 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
           "paragraphText": "• Pour tout réel $a$ et tout rationnel $r$ : $(e^a)^r = e^{a \\times r}$.\nOn multiplie les exposants quand on élève une exponentielle à une puissance.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p02_q3",
-            "type": "mcq",
-            "prompt": "Que vaut $(e^{-2})^4$ ?",
-            "options": [
-              "$e^{8}$",
-              "$e^{-8}$",
-              "$e^{-6}$",
-              "$e^{2}$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "$(e^{-2})^4 = e^{-2 \\times 4} = e^{-8}$."
+            "type": "fill_words",
+            "prompt": "La puissance $(e^{-2})^4$ est égale à ___.",
+            "options": ["$e^{-8}$","$e^{8}$","$e^{-6}$","$e^{2}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$(e^a)^n = e^{na}$ : $(-2) \\times 4 = -8$."
           }
         },
         {
@@ -429,16 +389,11 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
           "paragraphText": "Exemple de la leçon : $G = \\frac{e^4}{e^{-5}}$.\nOn soustrait les exposants : soustraire $-5$ revient à ajouter $5$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p02_q5",
-            "type": "mcq",
-            "prompt": "Que vaut $G = \\frac{e^4}{e^{-5}}$ ?",
-            "options": [
-              "$e^{-1}$",
-              "$e^{9}$",
-              "$e^{-9}$",
-              "$e^{20}$"
-            ],
+            "type": "true_false",
+            "prompt": "On a $\\frac{e^4}{e^{-5}} = e^{-1}$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "$G = e^{4 - (-5)} = e^{4 + 5} = e^9$."
+            "explanation": "Faux : $\\frac{e^4}{e^{-5}} = e^{4 - (-5)} = e^9$."
           }
         },
         {
@@ -498,16 +453,11 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p02_q1",
-          "type": "mcq",
-          "prompt": "Pour tous réels $a$ et $b$, $e^a \\times e^b$ vaut :",
-          "options": [
-            "$e^{a + b}$",
-            "$e^{a \\times b}$",
-            "$e^{a - b}$",
-            "$(e \\times e)^{a + b}$"
-          ],
+          "type": "fill_words",
+          "prompt": "Pour tous réels $a$ et $b$, le produit $e^a \\times e^b$ est égal à ___.",
+          "options": ["$e^{a + b}$","$e^{a \\times b}$","$e^{a - b}$"],
           "correctAnswerIndex": 0,
-          "explanation": "Propriété algébrique de la leçon : $e^a \\times e^b = e^{a + b}$."
+          "explanation": "Les exposants s'ajoutent : $e^a \\times e^b = e^{a + b}$."
         },
         {
           "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p02_q2",
@@ -524,16 +474,11 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p02_q3",
-          "type": "mcq",
-          "prompt": "Que vaut $(e^{-2})^4$ ?",
-          "options": [
-            "$e^{8}$",
-            "$e^{-8}$",
-            "$e^{-6}$",
-            "$e^{2}$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "$(e^{-2})^4 = e^{-2 \\times 4} = e^{-8}$."
+          "type": "fill_words",
+          "prompt": "La puissance $(e^{-2})^4$ est égale à ___.",
+          "options": ["$e^{-8}$","$e^{8}$","$e^{-6}$","$e^{2}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$(e^a)^n = e^{na}$ : $(-2) \\times 4 = -8$."
         },
         {
           "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p02_q4",
@@ -550,16 +495,11 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p02_q5",
-          "type": "mcq",
-          "prompt": "Que vaut $G = \\frac{e^4}{e^{-5}}$ ?",
-          "options": [
-            "$e^{-1}$",
-            "$e^{9}$",
-            "$e^{-9}$",
-            "$e^{20}$"
-          ],
+          "type": "true_false",
+          "prompt": "On a $\\frac{e^4}{e^{-5}} = e^{-1}$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "$G = e^{4 - (-5)} = e^{4 + 5} = e^9$."
+          "explanation": "Faux : $\\frac{e^4}{e^{-5}} = e^{4 - (-5)} = e^9$."
         },
         {
           "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p02_q6",
@@ -641,16 +581,11 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
           "paragraphText": "• $\\lim_{x \\to +\\infty} e^x = +\\infty$ et $\\lim_{x \\to -\\infty} e^x = 0$.\nCe sont les deux premières limites de référence de la leçon, qui donnent les extrémités du tableau de variation de $\\exp$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p03_q1",
-            "type": "mcq",
-            "prompt": "Que vaut $\\lim_{x \\to -\\infty} e^x$ ?",
-            "options": [
-              "$+\\infty$",
-              "$0$",
-              "$-\\infty$",
-              "$1$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Limite de référence (2) de la leçon : $e^x$ tend vers $0$ quand $x$ tend vers $-\\infty$."
+            "type": "fill_words",
+            "prompt": "La limite de $e^x$ quand $x$ tend vers $-\\infty$ vaut ___.",
+            "options": ["$0$","$+\\infty$","$-\\infty$","$1$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$e^x$ reste positif et se rapproche de $0$ en $-\\infty$."
           }
         },
         {
@@ -704,16 +639,11 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
           "paragraphText": "• La fonction exponentielle népérienne est dérivable sur $\\mathbb{R}$ et $(e^x)' = e^x$ pour tout réel $x$.\nComme $e^x > 0$, la fonction exponentielle népérienne est strictement croissante sur $\\mathbb{R}$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p03_q4",
-            "type": "mcq",
-            "prompt": "Pour tout réel $x$, $(e^x)'$ vaut :",
-            "options": [
-              "$\\frac{1}{x}$",
-              "$x e^{x - 1}$",
-              "$0$",
-              "$e^x$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "La dérivée de la fonction $x \\mapsto e^x$ est la fonction $x \\mapsto e^x$ elle-même, strictement positive : $\\exp$ est strictement croissante."
+            "type": "fill_words",
+            "prompt": "Pour tout réel $x$, la dérivée de $e^x$ est ___.",
+            "options": ["$e^x$","$\\frac{1}{x}$","$x e^{x - 1}$","$0$"],
+            "correctAnswerIndex": 0,
+            "explanation": "La fonction exponentielle est égale à sa propre dérivée."
           }
         },
         {
@@ -767,16 +697,11 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
           "paragraphText": "Exemple de la leçon : pour $f(x) = 2x + e^x$, on calcule $f'(x)$ puis le sens de variation de $f$.\nOn dérive terme à terme, et la dérivée de $e^x$ est $e^x$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p03_q7",
-            "type": "mcq",
-            "prompt": "Pour $f(x) = 2x + e^x$, quelle affirmation est juste ?",
-            "options": [
-              "$f'(x) = 2 + e^x$, donc $f$ est strictement croissante sur $\\mathbb{R}$",
-              "$f'(x) = 2 + \\frac{1}{x}$, donc $f$ est strictement croissante sur $\\mathbb{R}$",
-              "$f'(x) = e^x$, donc $f$ est constante",
-              "$f'(x) = 2 - e^x$, donc $f$ est strictement décroissante sur $\\mathbb{R}$"
-            ],
+            "type": "true_false",
+            "prompt": "Pour $f(x) = 2x + e^x$, on a $f'(x) = 2 + e^x$, donc $f$ est strictement croissante sur $\\mathbb{R}$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "$f'(x) = 2 + e^x$, qui est strictement positif pour tout réel $x$, donc $f$ est strictement croissante sur $\\mathbb{R}$."
+            "explanation": "Vrai : $e^x > 0$, donc $f'(x) = 2 + e^x > 0$ pour tout réel $x$."
           }
         },
         {
@@ -815,16 +740,11 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p03_q1",
-          "type": "mcq",
-          "prompt": "Que vaut $\\lim_{x \\to -\\infty} e^x$ ?",
-          "options": [
-            "$+\\infty$",
-            "$0$",
-            "$-\\infty$",
-            "$1$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Limite de référence (2) de la leçon : $e^x$ tend vers $0$ quand $x$ tend vers $-\\infty$."
+          "type": "fill_words",
+          "prompt": "La limite de $e^x$ quand $x$ tend vers $-\\infty$ vaut ___.",
+          "options": ["$0$","$+\\infty$","$-\\infty$","$1$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$e^x$ reste positif et se rapproche de $0$ en $-\\infty$."
         },
         {
           "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p03_q2",
@@ -854,16 +774,11 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p03_q4",
-          "type": "mcq",
-          "prompt": "Pour tout réel $x$, $(e^x)'$ vaut :",
-          "options": [
-            "$\\frac{1}{x}$",
-            "$x e^{x - 1}$",
-            "$0$",
-            "$e^x$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "La dérivée de la fonction $x \\mapsto e^x$ est la fonction $x \\mapsto e^x$ elle-même, strictement positive : $\\exp$ est strictement croissante."
+          "type": "fill_words",
+          "prompt": "Pour tout réel $x$, la dérivée de $e^x$ est ___.",
+          "options": ["$e^x$","$\\frac{1}{x}$","$x e^{x - 1}$","$0$"],
+          "correctAnswerIndex": 0,
+          "explanation": "La fonction exponentielle est égale à sa propre dérivée."
         },
         {
           "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p03_q5",
@@ -893,16 +808,11 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p03_q7",
-          "type": "mcq",
-          "prompt": "Pour $f(x) = 2x + e^x$, quelle affirmation est juste ?",
-          "options": [
-            "$f'(x) = 2 + e^x$, donc $f$ est strictement croissante sur $\\mathbb{R}$",
-            "$f'(x) = 2 + \\frac{1}{x}$, donc $f$ est strictement croissante sur $\\mathbb{R}$",
-            "$f'(x) = e^x$, donc $f$ est constante",
-            "$f'(x) = 2 - e^x$, donc $f$ est strictement décroissante sur $\\mathbb{R}$"
-          ],
+          "type": "true_false",
+          "prompt": "Pour $f(x) = 2x + e^x$, on a $f'(x) = 2 + e^x$, donc $f$ est strictement croissante sur $\\mathbb{R}$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "$f'(x) = 2 + e^x$, qui est strictement positif pour tout réel $x$, donc $f$ est strictement croissante sur $\\mathbb{R}$."
+          "explanation": "Vrai : $e^x > 0$, donc $f'(x) = 2 + e^x > 0$ pour tout réel $x$."
         },
         {
           "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p03_relier",
@@ -985,16 +895,11 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
           "paragraphText": "Exemple de la leçon : $e^{2x - 1} = e^{x + 5}$, dans $\\mathbb{R}$.\nD'après la propriété, l'équation équivaut à l'égalité des exposants.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p04_q2",
-            "type": "mcq",
-            "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $e^{2x - 1} = e^{x + 5}$ ?",
-            "options": [
-              "$\\{5\\}$",
-              "$\\{-6\\}$",
-              "$\\{1\\}$",
-              "$\\{6\\}$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "$e^{2x - 1} = e^{x + 5}$ équivaut à $2x - 1 = x + 5$, donc $x = 6$ : $S_{\\mathbb{R}} = \\{6\\}$."
+            "type": "fill_words",
+            "prompt": "L'ensemble des solutions dans $\\mathbb{R}$ de $e^{2x - 1} = e^{x + 5}$ est ___.",
+            "options": ["$\\{6\\}$","$\\{5\\}$","$\\{-6\\}$","$\\{1\\}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$e^a = e^b$ équivaut à $a = b$ : $2x - 1 = x + 5$, soit $x = 6$."
           }
         },
         {
@@ -1006,16 +911,11 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
           "paragraphText": "Exemple de la leçon : $e^{x - 2} = 5$, dans $\\mathbb{R}$.\nOn écrit $5 = e^{\\ln 5}$, donc l'équation équivaut à $e^{x - 2} = e^{\\ln 5}$, puis à $x - 2 = \\ln 5$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p04_q3",
-            "type": "mcq",
-            "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $e^{x - 2} = 5$ ?",
-            "options": [
-              "$\\{\\ln 5 - 2\\}$",
-              "$\\{5\\}$",
-              "$\\{2 + \\ln 5\\}$",
-              "$\\{e^5\\}$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "$e^{x - 2} = 5$ équivaut à $x - 2 = \\ln 5$, donc $x = 2 + \\ln 5$ : $S_{\\mathbb{R}} = \\{2 + \\ln 5\\}$."
+            "type": "fill_words",
+            "prompt": "L'unique solution de l'équation $e^{x - 2} = 5$ est $x$ = ___.",
+            "options": ["$2 + \\ln 5$","$\\ln 5 - 2$","$5$","$e^5$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$x - 2 = \\ln 5$, donc $x = 2 + \\ln 5$."
           }
         },
         {
@@ -1048,16 +948,11 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
           "paragraphText": "Piège : garder la solution $X = -3$ obtenue après avoir posé $X = e^x$.\nLa leçon rejette cette valeur : $e^x = -3$ est impossible, car $e^x > 0$ pour tout réel $x$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p04_q5",
-            "type": "mcq",
-            "prompt": "Pour résoudre $e^{2x} + e^x - 6 = 0$, on pose $X = e^x$ et on obtient $X = 2$ ou $X = -3$. Pourquoi la valeur $X = -3$ est-elle rejetée ?",
-            "options": [
-              "Parce que $e^x > 0$ pour tout réel $x$",
-              "Parce que $X$ doit être un entier",
-              "Parce que $-3$ est un nombre impair",
-              "Parce que l'ensemble de validité est vide"
-            ],
-            "correctAnswerIndex": 0,
-            "explanation": "Après le changement d'inconnue $X = e^x$, seules les valeurs strictement positives de $X$ peuvent convenir, car $e^x > 0$ pour tout réel $x$."
+            "type": "true_false",
+            "prompt": "Pour résoudre $e^{2x} + e^x - 6 = 0$, on pose $X = e^x$ et on trouve $X = 2$ ou $X = -3$ ; les deux valeurs donnent une solution en $x$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : $e^x > 0$ pour tout $x$, donc $X = -3$ est rejetée ; seule $x = \\ln 2$ convient."
           }
         },
         {
@@ -1151,29 +1046,19 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p04_q2",
-          "type": "mcq",
-          "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $e^{2x - 1} = e^{x + 5}$ ?",
-          "options": [
-            "$\\{5\\}$",
-            "$\\{-6\\}$",
-            "$\\{1\\}$",
-            "$\\{6\\}$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "$e^{2x - 1} = e^{x + 5}$ équivaut à $2x - 1 = x + 5$, donc $x = 6$ : $S_{\\mathbb{R}} = \\{6\\}$."
+          "type": "fill_words",
+          "prompt": "L'ensemble des solutions dans $\\mathbb{R}$ de $e^{2x - 1} = e^{x + 5}$ est ___.",
+          "options": ["$\\{6\\}$","$\\{5\\}$","$\\{-6\\}$","$\\{1\\}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$e^a = e^b$ équivaut à $a = b$ : $2x - 1 = x + 5$, soit $x = 6$."
         },
         {
           "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p04_q3",
-          "type": "mcq",
-          "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $e^{x - 2} = 5$ ?",
-          "options": [
-            "$\\{\\ln 5 - 2\\}$",
-            "$\\{5\\}$",
-            "$\\{2 + \\ln 5\\}$",
-            "$\\{e^5\\}$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "$e^{x - 2} = 5$ équivaut à $x - 2 = \\ln 5$, donc $x = 2 + \\ln 5$ : $S_{\\mathbb{R}} = \\{2 + \\ln 5\\}$."
+          "type": "fill_words",
+          "prompt": "L'unique solution de l'équation $e^{x - 2} = 5$ est $x$ = ___.",
+          "options": ["$2 + \\ln 5$","$\\ln 5 - 2$","$5$","$e^5$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$x - 2 = \\ln 5$, donc $x = 2 + \\ln 5$."
         },
         {
           "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p04_q4",
@@ -1190,16 +1075,11 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p04_q5",
-          "type": "mcq",
-          "prompt": "Pour résoudre $e^{2x} + e^x - 6 = 0$, on pose $X = e^x$ et on obtient $X = 2$ ou $X = -3$. Pourquoi la valeur $X = -3$ est-elle rejetée ?",
-          "options": [
-            "Parce que $e^x > 0$ pour tout réel $x$",
-            "Parce que $X$ doit être un entier",
-            "Parce que $-3$ est un nombre impair",
-            "Parce que l'ensemble de validité est vide"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "Après le changement d'inconnue $X = e^x$, seules les valeurs strictement positives de $X$ peuvent convenir, car $e^x > 0$ pour tout réel $x$."
+          "type": "true_false",
+          "prompt": "Pour résoudre $e^{2x} + e^x - 6 = 0$, on pose $X = e^x$ et on trouve $X = 2$ ou $X = -3$ ; les deux valeurs donnent une solution en $x$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : $e^x > 0$ pour tout $x$, donc $X = -3$ est rejetée ; seule $x = \\ln 2$ convient."
         },
         {
           "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p04_q6",
@@ -1290,16 +1170,11 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
           "paragraphText": "• Si $u$ est une fonction dérivable sur un intervalle $K$, alors $e^u$ est dérivable sur $K$ et $(e^u)' = u' e^u$.\nPar rapport à la dérivée de $e^x$, il apparaît le facteur $u'$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p05_q1",
-            "type": "mcq",
-            "prompt": "Si $u$ est dérivable sur $K$, $(e^u)'$ vaut :",
-            "options": [
-              "$e^u$",
-              "$e^{u'}$",
-              "$u' e^u$",
-              "$\\frac{e^u}{u'}$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Propriété de la leçon : $(e^u)' = u' e^u$."
+            "type": "fill_words",
+            "prompt": "Si $u$ est dérivable sur $K$, la dérivée de $e^u$ est ___.",
+            "options": ["$u' e^u$","$e^u$","$e^{u'}$","$\\frac{e^u}{u'}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$(e^u)' = u' e^u$."
           }
         },
         {
@@ -1311,16 +1186,11 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
           "paragraphText": "Exemple de la leçon : $f(x) = e^{-4x + 3}$, dérivable sur $\\mathbb{R}$.\nIci $u(x) = -4x + 3$, donc $u'(x) = -4$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p05_q2",
-            "type": "mcq",
-            "prompt": "Pour $f(x) = e^{-4x + 3}$, que vaut $f'(x)$ ?",
-            "options": [
-              "$-4 e^{-4x + 3}$",
-              "$e^{-4x + 3}$",
-              "$4 e^{-4x + 3}$",
-              "$-4x e^{-4x + 3}$"
-            ],
+            "type": "fill_words",
+            "prompt": "Pour $f(x) = e^{-4x + 3}$, on a $f'(x)$ = ___.",
+            "options": ["$-4 e^{-4x + 3}$","$4 e^{-4x + 3}$","$e^{-4x + 3}$"],
             "correctAnswerIndex": 0,
-            "explanation": "Avec $u'(x) = -4$ : $f'(x) = u'(x) e^{u(x)} = -4 e^{-4x + 3}$."
+            "explanation": "$u(x) = -4x + 3$ et $u'(x) = -4$ : $f'(x) = -4 e^{-4x + 3}$."
           }
         },
         {
@@ -1395,16 +1265,11 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
           "paragraphText": "Piège : primitiver $e^{ax + b}$ en recopiant simplement $e^{ax + b}$, sans le coefficient du point méthode.\nLa leçon donne, pour $a \\neq 0$, les primitives sous la forme $x \\mapsto \\frac{1}{a} e^{ax + b} + k$ : vérifier en dérivant permet de retrouver ce coefficient.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p05_q6",
-            "type": "mcq",
-            "prompt": "Une primitive de la fonction $x \\mapsto e^{4x}$ sur $\\mathbb{R}$ est :",
-            "options": [
-              "$x \\mapsto e^{4x}$",
-              "$x \\mapsto \\frac{1}{4} e^{4x}$",
-              "$x \\mapsto 4 e^{4x}$",
-              "$x \\mapsto \\frac{1}{4} e^x$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Avec $a = 4$, le coefficient est $\\frac{1}{a} = \\frac{1}{4}$ : une primitive est $x \\mapsto \\frac{1}{4} e^{4x}$ ; en dérivant, on retrouve bien $e^{4x}$."
+            "type": "true_false",
+            "prompt": "Une primitive de la fonction $x \\mapsto e^{4x}$ sur $\\mathbb{R}$ est $x \\mapsto \\frac{1}{4} e^{4x}$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : la dérivée de $\\frac{1}{4} e^{4x}$ est $\\frac{1}{4} \\times 4 e^{4x} = e^{4x}$."
           }
         },
         {
@@ -1443,29 +1308,19 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p05_q1",
-          "type": "mcq",
-          "prompt": "Si $u$ est dérivable sur $K$, $(e^u)'$ vaut :",
-          "options": [
-            "$e^u$",
-            "$e^{u'}$",
-            "$u' e^u$",
-            "$\\frac{e^u}{u'}$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Propriété de la leçon : $(e^u)' = u' e^u$."
+          "type": "fill_words",
+          "prompt": "Si $u$ est dérivable sur $K$, la dérivée de $e^u$ est ___.",
+          "options": ["$u' e^u$","$e^u$","$e^{u'}$","$\\frac{e^u}{u'}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$(e^u)' = u' e^u$."
         },
         {
           "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p05_q2",
-          "type": "mcq",
-          "prompt": "Pour $f(x) = e^{-4x + 3}$, que vaut $f'(x)$ ?",
-          "options": [
-            "$-4 e^{-4x + 3}$",
-            "$e^{-4x + 3}$",
-            "$4 e^{-4x + 3}$",
-            "$-4x e^{-4x + 3}$"
-          ],
+          "type": "fill_words",
+          "prompt": "Pour $f(x) = e^{-4x + 3}$, on a $f'(x)$ = ___.",
+          "options": ["$-4 e^{-4x + 3}$","$4 e^{-4x + 3}$","$e^{-4x + 3}$"],
           "correctAnswerIndex": 0,
-          "explanation": "Avec $u'(x) = -4$ : $f'(x) = u'(x) e^{u(x)} = -4 e^{-4x + 3}$."
+          "explanation": "$u(x) = -4x + 3$ et $u'(x) = -4$ : $f'(x) = -4 e^{-4x + 3}$."
         },
         {
           "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p05_q3",
@@ -1508,16 +1363,11 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p05_q6",
-          "type": "mcq",
-          "prompt": "Une primitive de la fonction $x \\mapsto e^{4x}$ sur $\\mathbb{R}$ est :",
-          "options": [
-            "$x \\mapsto e^{4x}$",
-            "$x \\mapsto \\frac{1}{4} e^{4x}$",
-            "$x \\mapsto 4 e^{4x}$",
-            "$x \\mapsto \\frac{1}{4} e^x$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Avec $a = 4$, le coefficient est $\\frac{1}{a} = \\frac{1}{4}$ : une primitive est $x \\mapsto \\frac{1}{4} e^{4x}$ ; en dérivant, on retrouve bien $e^{4x}$."
+          "type": "true_false",
+          "prompt": "Une primitive de la fonction $x \\mapsto e^{4x}$ sur $\\mathbb{R}$ est $x \\mapsto \\frac{1}{4} e^{4x}$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : la dérivée de $\\frac{1}{4} e^{4x}$ est $\\frac{1}{4} \\times 4 e^{4x} = e^{4x}$."
         },
         {
           "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p05_relier",

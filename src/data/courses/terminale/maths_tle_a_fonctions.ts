@@ -54,16 +54,11 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• On dit que $0{,}5$ est la limite de $f$ en $1$ lorsque $f(x)$ se rapproche de $0{,}5$ quand $x$ prend des valeurs suffisamment proches de $1$ dans l'ensemble de définition.\nDans l'activité, $f(0{,}999) = 0{,}4995$ et $f(1{,}001) = 0{,}5005$ : les images encadrent $0{,}5$ de très près.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p01_q1",
-            "type": "mcq",
-            "prompt": "Pour $f(x) = \\frac{x^2 - x}{2x - 2}$, que vaut $\\lim_{x \\to 1} f(x)$ ?",
-            "options": [
-              "$0{,}5$",
-              "$0$",
-              "$1$",
-              "$2$"
-            ],
+            "type": "true_false",
+            "prompt": "Pour $f(x) = \\frac{x^2 - x}{2x - 2}$, on a $\\lim_{x \\to 1} f(x) = 0{,}5$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "Le tableau de valeurs de l'activité montre que $f(x)$ se rapproche de $0{,}5$ quand $x$ se rapproche de $1$."
+            "explanation": "Vrai : $f(x) = \\frac{x(x - 1)}{2(x - 1)} = \\frac{x}{2}$ pour $x \\neq 1$, qui tend vers $\\frac{1}{2}$."
           }
         },
         {
@@ -96,16 +91,11 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Propriété 2 : $\\lim_{x \\to a} P(x) = P(a)$ pour toute fonction polynôme $P$.\nIl suffit donc de calculer l'image du point par le polynôme.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p01_q3",
-            "type": "mcq",
-            "prompt": "Que vaut $\\lim_{x \\to 4} (2x + 1)$ ?",
-            "options": [
-              "$7$",
-              "$9$",
-              "$8$",
-              "$11$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "On remplace $x$ par $4$ : $2 \\times 4 + 1 = 9$."
+            "type": "fill_words",
+            "prompt": "La limite de $2x + 1$ quand $x$ tend vers $4$ vaut ___.",
+            "options": ["$9$","$7$","$8$","$11$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Un polynôme a pour limite sa valeur : $2 \\times 4 + 1 = 9$."
           }
         },
         {
@@ -159,16 +149,11 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Exemple : on cherche la limite en $4$ du polynôme $-2x + 10x^3$.\nOn remplace $x$ par $4$ dans l'expression, comme pour tout polynôme en un point.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p01_q6",
-            "type": "mcq",
-            "prompt": "Que vaut $\\lim_{x \\to 4} (-2x + 10x^3)$ ?",
-            "options": [
-              "$72$",
-              "$640$",
-              "$256$",
-              "$632$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "En remplaçant : $-2 \\times 4 + 10 \\times 4^3 = -8 + 640 = 632$."
+            "type": "fill_words",
+            "prompt": "La limite de $-2x + 10x^3$ quand $x$ tend vers $4$ vaut ___.",
+            "options": ["$632$","$640$","$72$","$256$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$-8 + 10 \\times 64 = -8 + 640 = 632$."
           }
         },
         {
@@ -207,16 +192,11 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p01_q1",
-          "type": "mcq",
-          "prompt": "Pour $f(x) = \\frac{x^2 - x}{2x - 2}$, que vaut $\\lim_{x \\to 1} f(x)$ ?",
-          "options": [
-            "$0{,}5$",
-            "$0$",
-            "$1$",
-            "$2$"
-          ],
+          "type": "true_false",
+          "prompt": "Pour $f(x) = \\frac{x^2 - x}{2x - 2}$, on a $\\lim_{x \\to 1} f(x) = 0{,}5$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Le tableau de valeurs de l'activité montre que $f(x)$ se rapproche de $0{,}5$ quand $x$ se rapproche de $1$."
+          "explanation": "Vrai : $f(x) = \\frac{x(x - 1)}{2(x - 1)} = \\frac{x}{2}$ pour $x \\neq 1$, qui tend vers $\\frac{1}{2}$."
         },
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p01_q2",
@@ -233,16 +213,11 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p01_q3",
-          "type": "mcq",
-          "prompt": "Que vaut $\\lim_{x \\to 4} (2x + 1)$ ?",
-          "options": [
-            "$7$",
-            "$9$",
-            "$8$",
-            "$11$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "On remplace $x$ par $4$ : $2 \\times 4 + 1 = 9$."
+          "type": "fill_words",
+          "prompt": "La limite de $2x + 1$ quand $x$ tend vers $4$ vaut ___.",
+          "options": ["$9$","$7$","$8$","$11$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Un polynôme a pour limite sa valeur : $2 \\times 4 + 1 = 9$."
         },
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p01_q4",
@@ -272,16 +247,11 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p01_q6",
-          "type": "mcq",
-          "prompt": "Que vaut $\\lim_{x \\to 4} (-2x + 10x^3)$ ?",
-          "options": [
-            "$72$",
-            "$640$",
-            "$256$",
-            "$632$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "En remplaçant : $-2 \\times 4 + 10 \\times 4^3 = -8 + 640 = 632$."
+          "type": "fill_words",
+          "prompt": "La limite de $-2x + 10x^3$ quand $x$ tend vers $4$ vaut ___.",
+          "options": ["$632$","$640$","$72$","$256$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$-8 + 10 \\times 64 = -8 + 640 = 632$."
         },
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p01_relier",
@@ -369,16 +339,11 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Quand $n$ est pair, $ax^n$ a la même limite en $+\\infty$ et en $-\\infty$.\nAinsi $-4x^2$ tend vers $-\\infty$ en $+\\infty$ : affirmer qu'il tend vers $+\\infty$ est faux.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p02_q2",
-            "type": "mcq",
-            "prompt": "Que vaut $\\lim_{x \\to +\\infty} (-4x^2)$ ?",
-            "options": [
-              "$+\\infty$",
-              "$-\\infty$",
-              "$-4$",
-              "$0$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le coefficient $-4$ est négatif et $x^2$ tend vers $+\\infty$, donc $-4x^2$ tend vers $-\\infty$."
+            "type": "fill_words",
+            "prompt": "La limite de $-4x^2$ quand $x$ tend vers $+\\infty$ vaut ___.",
+            "options": ["$-\\infty$","$+\\infty$","$-4$","$0$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$x^2$ tend vers $+\\infty$ ; multiplié par $-4$, on obtient $-\\infty$."
           }
         },
         {
@@ -390,16 +355,11 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Quand $n$ est impair, le signe de $x^n$ change entre $-\\infty$ et $+\\infty$.\nPour $-x^3$ en $-\\infty$ : $x^3$ tend vers $-\\infty$, donc $-x^3$ tend vers $+\\infty$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p02_q3",
-            "type": "mcq",
-            "prompt": "Que vaut $\\lim_{x \\to -\\infty} (-x^3)$ ?",
-            "options": [
-              "$-\\infty$",
-              "$+\\infty$",
-              "$0$",
-              "$-1$"
-            ],
+            "type": "true_false",
+            "prompt": "On a $\\lim_{x \\to -\\infty} (-x^3) = -\\infty$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "En $-\\infty$, $x^3$ tend vers $-\\infty$ et son opposé tend vers $+\\infty$."
+            "explanation": "Faux : $x^3$ tend vers $-\\infty$, donc $-x^3$ tend vers $+\\infty$."
           }
         },
         {
@@ -411,16 +371,11 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Méthode : la limite d'un polynôme à l'infini est la limite de son monôme de plus haut degré.\nDans $-3x^3 + 2x + x^5$, le monôme de plus haut degré est $x^5$, de degré impair.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p02_q4",
-            "type": "mcq",
-            "prompt": "Que vaut $\\lim_{x \\to -\\infty} (-3x^3 + 2x + x^5)$ ?",
-            "options": [
-              "$+\\infty$",
-              "$0$",
-              "$-\\infty$",
-              "$-3$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "On ne garde que $x^5$ : en $-\\infty$, $x^5$ tend vers $-\\infty$."
+            "type": "fill_words",
+            "prompt": "La limite de $-3x^3 + 2x + x^5$ quand $x$ tend vers $-\\infty$ vaut ___.",
+            "options": ["$-\\infty$","$+\\infty$","$0$","$-3$"],
+            "correctAnswerIndex": 0,
+            "explanation": "On garde le terme de plus haut degré, $x^5$, qui tend vers $-\\infty$."
           }
         },
         {
@@ -514,42 +469,27 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p02_q2",
-          "type": "mcq",
-          "prompt": "Que vaut $\\lim_{x \\to +\\infty} (-4x^2)$ ?",
-          "options": [
-            "$+\\infty$",
-            "$-\\infty$",
-            "$-4$",
-            "$0$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le coefficient $-4$ est négatif et $x^2$ tend vers $+\\infty$, donc $-4x^2$ tend vers $-\\infty$."
+          "type": "fill_words",
+          "prompt": "La limite de $-4x^2$ quand $x$ tend vers $+\\infty$ vaut ___.",
+          "options": ["$-\\infty$","$+\\infty$","$-4$","$0$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$x^2$ tend vers $+\\infty$ ; multiplié par $-4$, on obtient $-\\infty$."
         },
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p02_q3",
-          "type": "mcq",
-          "prompt": "Que vaut $\\lim_{x \\to -\\infty} (-x^3)$ ?",
-          "options": [
-            "$-\\infty$",
-            "$+\\infty$",
-            "$0$",
-            "$-1$"
-          ],
+          "type": "true_false",
+          "prompt": "On a $\\lim_{x \\to -\\infty} (-x^3) = -\\infty$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "En $-\\infty$, $x^3$ tend vers $-\\infty$ et son opposé tend vers $+\\infty$."
+          "explanation": "Faux : $x^3$ tend vers $-\\infty$, donc $-x^3$ tend vers $+\\infty$."
         },
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p02_q4",
-          "type": "mcq",
-          "prompt": "Que vaut $\\lim_{x \\to -\\infty} (-3x^3 + 2x + x^5)$ ?",
-          "options": [
-            "$+\\infty$",
-            "$0$",
-            "$-\\infty$",
-            "$-3$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "On ne garde que $x^5$ : en $-\\infty$, $x^5$ tend vers $-\\infty$."
+          "type": "fill_words",
+          "prompt": "La limite de $-3x^3 + 2x + x^5$ quand $x$ tend vers $-\\infty$ vaut ___.",
+          "options": ["$-\\infty$","$+\\infty$","$0$","$-3$"],
+          "correctAnswerIndex": 0,
+          "explanation": "On garde le terme de plus haut degré, $x^5$, qui tend vers $-\\infty$."
         },
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p02_q5",
@@ -668,16 +608,11 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Propriété admise : si $a$ appartient à l'ensemble de définition d'une fraction rationnelle $f$, alors $\\lim_{x \\to a} f(x) = f(a)$.\nOn remplace donc $x$ par $a$, comme pour un polynôme.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p03_q2",
-            "type": "mcq",
-            "prompt": "Que vaut $\\lim_{x \\to 1} \\frac{x}{x + 2}$ ?",
-            "options": [
-              "$3$",
-              "$\\frac{1}{2}$",
-              "$\\frac{1}{3}$",
-              "$0$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "La fonction est définie en $1$ : on remplace et on obtient $\\frac{1}{1 + 2} = \\frac{1}{3}$."
+            "type": "fill_words",
+            "prompt": "La limite de $\\frac{x}{x + 2}$ quand $x$ tend vers $1$ vaut ___.",
+            "options": ["$\\frac{1}{3}$","$3$","$\\frac{1}{2}$","$0$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Le dénominateur ne s'annule pas en $1$ : $\\frac{1}{1 + 2} = \\frac{1}{3}$."
           }
         },
         {
@@ -689,16 +624,11 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• À gauche de $a$, le dénominateur $x - a$ est négatif et proche de zéro, donc $\\frac{1}{x - a}$ tend vers $-\\infty$.\nC'est la propriété admise pour la fonction de référence de la leçon.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p03_q3",
-            "type": "mcq",
-            "prompt": "Que vaut $\\lim_{x \\to 3, x < 3} \\frac{1}{x - 3}$ ?",
-            "options": [
-              "$+\\infty$",
-              "$-\\infty$",
-              "$0$",
-              "$3$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "À gauche de $3$, $x - 3$ est négatif et tend vers $0$, donc son inverse tend vers $-\\infty$."
+            "type": "fill_words",
+            "prompt": "La limite de $\\frac{1}{x - 3}$ quand $x$ tend vers $3$ par valeurs inférieures vaut ___.",
+            "options": ["$-\\infty$","$+\\infty$","$0$","$3$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Pour $x < 3$, $x - 3$ est négatif et tend vers $0$."
           }
         },
         {
@@ -710,16 +640,11 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Méthode : à droite du point interdit, on regarde le signe du dénominateur, positif et proche de zéro.\nL'inverse d'un nombre positif très proche de zéro est un nombre positif très grand.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p03_q4",
-            "type": "mcq",
-            "prompt": "Que vaut $\\lim_{x \\to 7, x > 7} \\frac{1}{x - 7}$ ?",
-            "options": [
-              "$-\\infty$",
-              "$7$",
-              "$+\\infty$",
-              "$0$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "À droite de $7$, $x - 7$ est positif et tend vers $0$, donc son inverse tend vers $+\\infty$."
+            "type": "true_false",
+            "prompt": "On a $\\lim_{x \\to 7, x > 7} \\frac{1}{x - 7} = +\\infty$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : pour $x > 7$, $x - 7$ est positif et tend vers $0$."
           }
         },
         {
@@ -813,42 +738,27 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p03_q2",
-          "type": "mcq",
-          "prompt": "Que vaut $\\lim_{x \\to 1} \\frac{x}{x + 2}$ ?",
-          "options": [
-            "$3$",
-            "$\\frac{1}{2}$",
-            "$\\frac{1}{3}$",
-            "$0$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "La fonction est définie en $1$ : on remplace et on obtient $\\frac{1}{1 + 2} = \\frac{1}{3}$."
+          "type": "fill_words",
+          "prompt": "La limite de $\\frac{x}{x + 2}$ quand $x$ tend vers $1$ vaut ___.",
+          "options": ["$\\frac{1}{3}$","$3$","$\\frac{1}{2}$","$0$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Le dénominateur ne s'annule pas en $1$ : $\\frac{1}{1 + 2} = \\frac{1}{3}$."
         },
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p03_q3",
-          "type": "mcq",
-          "prompt": "Que vaut $\\lim_{x \\to 3, x < 3} \\frac{1}{x - 3}$ ?",
-          "options": [
-            "$+\\infty$",
-            "$-\\infty$",
-            "$0$",
-            "$3$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "À gauche de $3$, $x - 3$ est négatif et tend vers $0$, donc son inverse tend vers $-\\infty$."
+          "type": "fill_words",
+          "prompt": "La limite de $\\frac{1}{x - 3}$ quand $x$ tend vers $3$ par valeurs inférieures vaut ___.",
+          "options": ["$-\\infty$","$+\\infty$","$0$","$3$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Pour $x < 3$, $x - 3$ est négatif et tend vers $0$."
         },
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p03_q4",
-          "type": "mcq",
-          "prompt": "Que vaut $\\lim_{x \\to 7, x > 7} \\frac{1}{x - 7}$ ?",
-          "options": [
-            "$-\\infty$",
-            "$7$",
-            "$+\\infty$",
-            "$0$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "À droite de $7$, $x - 7$ est positif et tend vers $0$, donc son inverse tend vers $+\\infty$."
+          "type": "true_false",
+          "prompt": "On a $\\lim_{x \\to 7, x > 7} \\frac{1}{x - 7} = +\\infty$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : pour $x > 7$, $x - 7$ est positif et tend vers $0$."
         },
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p03_q5",
@@ -968,16 +878,11 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Propriété du tableau des sommes : un réel $l$ ajouté à $-\\infty$ donne $-\\infty$.\nLa limite finie ne peut pas compenser une limite infinie.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p04_q2",
-            "type": "mcq",
-            "prompt": "Si $f$ tend vers un réel $l$ et $h$ tend vers $-\\infty$, que vaut la limite de $f + h$ ?",
-            "options": [
-              "$l$",
-              "$0$",
-              "$+\\infty$",
-              "$-\\infty$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Limite d'une somme : un réel plus $-\\infty$ donne $-\\infty$."
+            "type": "fill_words",
+            "prompt": "Si $f$ tend vers un réel $l$ et $h$ vers $-\\infty$, alors $f + h$ tend vers ___.",
+            "options": ["$-\\infty$","$l$","$0$","$+\\infty$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Un nombre fini plus une quantité qui tend vers $-\\infty$ tend vers $-\\infty$."
           }
         },
         {
@@ -989,16 +894,11 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Pour un produit, le cas $0$ et infini est indéterminé : on ne peut pas conclure directement.\nEn revanche, le produit d'une fonction qui tend vers $0$ par une fonction qui tend vers un réel $l$ tend vers $0$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p04_q3",
-            "type": "mcq",
-            "prompt": "Si $f$ tend vers $0$ et $g$ tend vers $+\\infty$, que peut-on dire de la limite de $f \\times g$ ?",
-            "options": [
-              "Elle vaut $0$",
-              "On ne peut pas conclure directement",
-              "Elle vaut $+\\infty$",
-              "Elle vaut $1$"
-            ],
+            "type": "true_false",
+            "prompt": "Si $f$ tend vers $0$ et $g$ vers $+\\infty$, alors $f \\times g$ tend toujours vers $0$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "Le produit de $0$ par l'infini est une forme indéterminée (règle des produits de limites)."
+            "explanation": "Faux : « $0 \\times \\infty$ » est une forme indéterminée ; on ne peut pas conclure directement."
           }
         },
         {
@@ -1031,16 +931,11 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Piège : affirmer que $g \\times h$ vaut toujours $+\\infty$ quand $g$ tend vers $+\\infty$ et $h$ vers un réel $l$ est faux.\nLe résultat dépend du signe de $l$ : si $l$ est négatif, le produit tend vers $-\\infty$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p04_q5",
-            "type": "mcq",
-            "prompt": "Si $g$ tend vers $+\\infty$ et $h$ tend vers un réel $l$ strictement négatif, que vaut la limite de $g \\times h$ ?",
-            "options": [
-              "Toujours $+\\infty$",
-              "$-\\infty$",
-              "$0$",
-              "$l$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "La règle des signes s'applique : $+\\infty$ multiplié par un réel négatif donne $-\\infty$."
+            "type": "fill_words",
+            "prompt": "Si $g$ tend vers $+\\infty$ et $h$ vers un réel $l$ strictement négatif, alors $g \\times h$ tend vers ___.",
+            "options": ["$-\\infty$","$+\\infty$","$0$","$l$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Règle des signes : $(+\\infty) \\times (\\text{négatif}) = -\\infty$."
           }
         },
         {
@@ -1113,29 +1008,19 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p04_q2",
-          "type": "mcq",
-          "prompt": "Si $f$ tend vers un réel $l$ et $h$ tend vers $-\\infty$, que vaut la limite de $f + h$ ?",
-          "options": [
-            "$l$",
-            "$0$",
-            "$+\\infty$",
-            "$-\\infty$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Limite d'une somme : un réel plus $-\\infty$ donne $-\\infty$."
+          "type": "fill_words",
+          "prompt": "Si $f$ tend vers un réel $l$ et $h$ vers $-\\infty$, alors $f + h$ tend vers ___.",
+          "options": ["$-\\infty$","$l$","$0$","$+\\infty$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Un nombre fini plus une quantité qui tend vers $-\\infty$ tend vers $-\\infty$."
         },
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p04_q3",
-          "type": "mcq",
-          "prompt": "Si $f$ tend vers $0$ et $g$ tend vers $+\\infty$, que peut-on dire de la limite de $f \\times g$ ?",
-          "options": [
-            "Elle vaut $0$",
-            "On ne peut pas conclure directement",
-            "Elle vaut $+\\infty$",
-            "Elle vaut $1$"
-          ],
+          "type": "true_false",
+          "prompt": "Si $f$ tend vers $0$ et $g$ vers $+\\infty$, alors $f \\times g$ tend toujours vers $0$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "Le produit de $0$ par l'infini est une forme indéterminée (règle des produits de limites)."
+          "explanation": "Faux : « $0 \\times \\infty$ » est une forme indéterminée ; on ne peut pas conclure directement."
         },
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p04_q4",
@@ -1152,16 +1037,11 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p04_q5",
-          "type": "mcq",
-          "prompt": "Si $g$ tend vers $+\\infty$ et $h$ tend vers un réel $l$ strictement négatif, que vaut la limite de $g \\times h$ ?",
-          "options": [
-            "Toujours $+\\infty$",
-            "$-\\infty$",
-            "$0$",
-            "$l$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "La règle des signes s'applique : $+\\infty$ multiplié par un réel négatif donne $-\\infty$."
+          "type": "fill_words",
+          "prompt": "Si $g$ tend vers $+\\infty$ et $h$ vers un réel $l$ strictement négatif, alors $g \\times h$ tend vers ___.",
+          "options": ["$-\\infty$","$+\\infty$","$0$","$l$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Règle des signes : $(+\\infty) \\times (\\text{négatif}) = -\\infty$."
         },
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p04_q6",
@@ -1246,16 +1126,11 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Définition : si $f$ admet une limite finie $b$ en $+\\infty$, sa courbe admet une asymptote horizontale en $+\\infty$, la droite d'équation $y = b$.\nC'est une droite parallèle à l'axe des abscisses.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p05_q1",
-            "type": "mcq",
-            "prompt": "Si $\\lim_{x \\to +\\infty} f(x) = 3$, quelle est l'asymptote horizontale de la courbe en $+\\infty$ ?",
-            "options": [
-              "La droite d'équation $y = 3$",
-              "La droite d'équation $x = 3$",
-              "Aucune asymptote",
-              "La droite d'équation $y = 0$"
-            ],
+            "type": "fill_words",
+            "prompt": "Si $\\lim_{x \\to +\\infty} f(x) = 3$, la courbe de $f$ admet en $+\\infty$ l'asymptote horizontale d'équation ___.",
+            "options": ["$y = 3$","$x = 3$","$y = 0$"],
             "correctAnswerIndex": 0,
-            "explanation": "Une limite finie $b$ en $+\\infty$ donne l'asymptote horizontale d'équation $y = b$, ici $y = 3$."
+            "explanation": "Une limite finie $\\ell$ à l'infini donne l'asymptote horizontale $y = \\ell$."
           }
         },
         {
@@ -1288,16 +1163,11 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Propriété admise : la droite d'équation $y = ax + b$, avec $a \\neq 0$, est asymptote oblique si et seulement si l'écart $f(x) - (ax + b)$ tend vers $0$ à l'infini.\nIl faut donc calculer la limite de cet écart, et non celle de $f$ seule.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p05_q3",
-            "type": "mcq",
-            "prompt": "La droite d'équation $y = ax + b$ est asymptote oblique à la courbe de $f$ en $+\\infty$ si et seulement si :",
-            "options": [
-              "$\\lim_{x \\to +\\infty} f(x) = 0$",
-              "$\\lim_{x \\to +\\infty} [f(x) - (ax + b)] = 0$",
-              "$\\lim_{x \\to +\\infty} f(x) = b$",
-              "$a = 0$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "La condition porte sur l'écart entre la fonction et la droite : cet écart doit tendre vers $0$."
+            "type": "true_false",
+            "prompt": "La droite d'équation $y = ax + b$ est asymptote oblique à la courbe de $f$ en $+\\infty$ si et seulement si $\\lim_{x \\to +\\infty} [f(x) - (ax + b)] = 0$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : l'écart entre la courbe et la droite tend vers $0$."
           }
         },
         {
@@ -1309,16 +1179,11 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Méthode : on associe chaque limite à son interprétation graphique.\nUne limite égale à $+\\infty$ en $-3$ donne une asymptote verticale ; une limite finie à l'infini donne une asymptote horizontale ; un écart qui tend vers $0$ donne une asymptote oblique.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p05_q4",
-            "type": "mcq",
-            "prompt": "Si $\\lim_{x \\to -3} f(x) = +\\infty$, quelle est l'interprétation graphique ?",
-            "options": [
-              "La droite d'équation $y = -3$ est asymptote horizontale",
-              "La droite d'équation $y = 0$ est asymptote oblique",
-              "La droite d'équation $x = -3$ est asymptote verticale",
-              "Il n'y a pas d'asymptote"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Une limite infinie en un point donne une asymptote verticale d'équation $x = -3$."
+            "type": "fill_words",
+            "prompt": "Si $\\lim_{x \\to -3} f(x) = +\\infty$, la droite d'équation ___ est asymptote verticale à la courbe de $f$.",
+            "options": ["$x = -3$","$y = -3$","$y = 0$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Une limite infinie en $a$ donne l'asymptote verticale $x = a$."
           }
         },
         {
@@ -1399,16 +1264,11 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p05_q1",
-          "type": "mcq",
-          "prompt": "Si $\\lim_{x \\to +\\infty} f(x) = 3$, quelle est l'asymptote horizontale de la courbe en $+\\infty$ ?",
-          "options": [
-            "La droite d'équation $y = 3$",
-            "La droite d'équation $x = 3$",
-            "Aucune asymptote",
-            "La droite d'équation $y = 0$"
-          ],
+          "type": "fill_words",
+          "prompt": "Si $\\lim_{x \\to +\\infty} f(x) = 3$, la courbe de $f$ admet en $+\\infty$ l'asymptote horizontale d'équation ___.",
+          "options": ["$y = 3$","$x = 3$","$y = 0$"],
           "correctAnswerIndex": 0,
-          "explanation": "Une limite finie $b$ en $+\\infty$ donne l'asymptote horizontale d'équation $y = b$, ici $y = 3$."
+          "explanation": "Une limite finie $\\ell$ à l'infini donne l'asymptote horizontale $y = \\ell$."
         },
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p05_q2",
@@ -1425,29 +1285,19 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p05_q3",
-          "type": "mcq",
-          "prompt": "La droite d'équation $y = ax + b$ est asymptote oblique à la courbe de $f$ en $+\\infty$ si et seulement si :",
-          "options": [
-            "$\\lim_{x \\to +\\infty} f(x) = 0$",
-            "$\\lim_{x \\to +\\infty} [f(x) - (ax + b)] = 0$",
-            "$\\lim_{x \\to +\\infty} f(x) = b$",
-            "$a = 0$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "La condition porte sur l'écart entre la fonction et la droite : cet écart doit tendre vers $0$."
+          "type": "true_false",
+          "prompt": "La droite d'équation $y = ax + b$ est asymptote oblique à la courbe de $f$ en $+\\infty$ si et seulement si $\\lim_{x \\to +\\infty} [f(x) - (ax + b)] = 0$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : l'écart entre la courbe et la droite tend vers $0$."
         },
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p05_q4",
-          "type": "mcq",
-          "prompt": "Si $\\lim_{x \\to -3} f(x) = +\\infty$, quelle est l'interprétation graphique ?",
-          "options": [
-            "La droite d'équation $y = -3$ est asymptote horizontale",
-            "La droite d'équation $y = 0$ est asymptote oblique",
-            "La droite d'équation $x = -3$ est asymptote verticale",
-            "Il n'y a pas d'asymptote"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Une limite infinie en un point donne une asymptote verticale d'équation $x = -3$."
+          "type": "fill_words",
+          "prompt": "Si $\\lim_{x \\to -3} f(x) = +\\infty$, la droite d'équation ___ est asymptote verticale à la courbe de $f$.",
+          "options": ["$x = -3$","$y = -3$","$y = 0$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Une limite infinie en $a$ donne l'asymptote verticale $x = a$."
         },
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p05_q5",
@@ -1571,16 +1421,11 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• La dérivée de $x^2$ est $2x$, et plus généralement celle de $x^n$ est $nx^{n-1}$.\nPour $x^3$, on obtient donc $3x^2$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p06_q2",
-            "type": "mcq",
-            "prompt": "Quelle est la dérivée de $x^3$ ?",
-            "options": [
-              "$x^2$",
-              "$3x^2$",
-              "$3x$",
-              "$x^3$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "D'après la formule des puissances avec $n = 3$ : $3x^{3-1} = 3x^2$."
+            "type": "fill_words",
+            "prompt": "La dérivée de $x^3$ est ___.",
+            "options": ["$3x^2$","$x^2$","$3x$","$x^3$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$(x^n)' = nx^{n - 1}$."
           }
         },
         {
@@ -1592,16 +1437,11 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• La dérivée de $\\frac{1}{x}$ est $-\\frac{1}{x^2}$, et celle de $\\frac{1}{x^n}$ est $-\\frac{n}{x^{n+1}}$.\nPour $\\frac{1}{x^3}$, on obtient $-\\frac{3}{x^4}$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p06_q3",
-            "type": "mcq",
-            "prompt": "Quelle est la dérivée de $\\frac{1}{x^3}$ ?",
-            "options": [
-              "$\\frac{3}{x^4}$",
-              "$-\\frac{3}{x^4}$",
-              "$-\\frac{1}{x^2}$",
-              "$\\frac{1}{x^2}$"
-            ],
+            "type": "true_false",
+            "prompt": "La dérivée de $\\frac{1}{x^3}$ est $\\frac{3}{x^4}$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "On applique la formule de $\\frac{1}{x^n}$ avec $n = 3$ : $-\\frac{3}{x^{3+1}} = -\\frac{3}{x^4}$."
+            "explanation": "Faux : $\\frac{1}{x^3} = x^{-3}$, de dérivée $-3x^{-4} = -\\frac{3}{x^4}$."
           }
         },
         {
@@ -1655,16 +1495,11 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Exemple : $g(x) = 8x$ a pour dérivée $8$, et $h(x) = x^2$ a pour dérivée $2x$.\nCe sont les lignes du tableau des dérivées élémentaires pour $ax$ et pour $x^2$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p06_q6",
-            "type": "mcq",
-            "prompt": "Quelle est la dérivée de $g(x) = 8x$ ?",
-            "options": [
-              "$8x$",
-              "$0$",
-              "$16x$",
-              "$8$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "La dérivée de $ax$ est $a$, ici $8$."
+            "type": "fill_words",
+            "prompt": "La dérivée de $g(x) = 8x$ est ___.",
+            "options": ["$8$","$8x$","$0$","$16x$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$(ax)' = a$."
           }
         },
         {
@@ -1716,29 +1551,19 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p06_q2",
-          "type": "mcq",
-          "prompt": "Quelle est la dérivée de $x^3$ ?",
-          "options": [
-            "$x^2$",
-            "$3x^2$",
-            "$3x$",
-            "$x^3$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "D'après la formule des puissances avec $n = 3$ : $3x^{3-1} = 3x^2$."
+          "type": "fill_words",
+          "prompt": "La dérivée de $x^3$ est ___.",
+          "options": ["$3x^2$","$x^2$","$3x$","$x^3$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$(x^n)' = nx^{n - 1}$."
         },
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p06_q3",
-          "type": "mcq",
-          "prompt": "Quelle est la dérivée de $\\frac{1}{x^3}$ ?",
-          "options": [
-            "$\\frac{3}{x^4}$",
-            "$-\\frac{3}{x^4}$",
-            "$-\\frac{1}{x^2}$",
-            "$\\frac{1}{x^2}$"
-          ],
+          "type": "true_false",
+          "prompt": "La dérivée de $\\frac{1}{x^3}$ est $\\frac{3}{x^4}$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "On applique la formule de $\\frac{1}{x^n}$ avec $n = 3$ : $-\\frac{3}{x^{3+1}} = -\\frac{3}{x^4}$."
+          "explanation": "Faux : $\\frac{1}{x^3} = x^{-3}$, de dérivée $-3x^{-4} = -\\frac{3}{x^4}$."
         },
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p06_q4",
@@ -1768,16 +1593,11 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p06_q6",
-          "type": "mcq",
-          "prompt": "Quelle est la dérivée de $g(x) = 8x$ ?",
-          "options": [
-            "$8x$",
-            "$0$",
-            "$16x$",
-            "$8$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "La dérivée de $ax$ est $a$, ici $8$."
+          "type": "fill_words",
+          "prompt": "La dérivée de $g(x) = 8x$ est ___.",
+          "options": ["$8$","$8x$","$0$","$16x$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$(ax)' = a$."
         },
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p06_relier",
@@ -1844,16 +1664,11 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Définition issue de la propriété admise : $f'$ positive sur un intervalle ouvert $K$ équivaut à $f$ croissante sur $K$.\nLe signe de la dérivée renseigne donc directement sur le sens de variation.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p07_q1",
-            "type": "mcq",
-            "prompt": "Si $f'$ est strictement positive sur un intervalle $K$, alors $f$ est :",
-            "options": [
-              "Croissante sur $K$",
-              "Constante sur $K$",
-              "Décroissante sur $K$",
-              "Nulle sur $K$"
-            ],
+            "type": "fill_words",
+            "prompt": "Si $f'$ est strictement positive sur un intervalle $K$, alors $f$ est ___ sur $K$.",
+            "options": ["croissante","décroissante","constante"],
             "correctAnswerIndex": 0,
-            "explanation": "Une dérivée positive sur $K$ signifie que $f$ est croissante sur $K$."
+            "explanation": "Le signe de $f'$ donne le sens de variation de $f$."
           }
         },
         {
@@ -1865,16 +1680,11 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Propriété admise : $f'$ est négative sur $K$ si et seulement si $f$ est décroissante sur $K$.\nEt $f'$ nulle sur $K$ équivaut à $f$ constante sur $K$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p07_q2",
-            "type": "mcq",
-            "prompt": "Si $f'$ est strictement négative sur un intervalle $K$, alors $f$ est :",
-            "options": [
-              "Croissante sur $K$",
-              "Constante sur $K$",
-              "Décroissante sur $K$",
-              "Positive sur $K$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Une dérivée négative sur $K$ signifie que $f$ est décroissante sur $K$."
+            "type": "fill_words",
+            "prompt": "Si $f'$ est strictement négative sur un intervalle $K$, alors $f$ est ___ sur $K$.",
+            "options": ["décroissante","croissante","positive"],
+            "correctAnswerIndex": 0,
+            "explanation": "$f' < 0$ : $f$ est décroissante."
           }
         },
         {
@@ -1928,16 +1738,11 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Piège : une dérivée qui s'annule en un point sans changer de signe ne donne pas d'extremum relatif en ce point.\nIl faut vérifier le changement de signe dans le tableau de variation avant de conclure.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p07_q5",
-            "type": "mcq",
-            "prompt": "Une dérivée s'annule en $x_0$ mais ne change pas de signe. Peut-on conclure à un extremum relatif en $x_0$ ?",
-            "options": [
-              "Non, il faut un changement de signe",
-              "Oui, toujours",
-              "Oui, un maximum seulement",
-              "Oui, un minimum seulement"
-            ],
+            "type": "true_false",
+            "prompt": "Si une dérivée s'annule en $x_0$ sans changer de signe, on ne peut pas conclure à un extremum relatif en $x_0$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "La propriété exige l'annulation avec changement de signe : sans changement de signe, pas d'extremum relatif."
+            "explanation": "Vrai : il faut que $f'$ s'annule en changeant de signe (exemple : $x^3$ en $0$)."
           }
         },
         {
@@ -1997,29 +1802,19 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p07_q1",
-          "type": "mcq",
-          "prompt": "Si $f'$ est strictement positive sur un intervalle $K$, alors $f$ est :",
-          "options": [
-            "Croissante sur $K$",
-            "Constante sur $K$",
-            "Décroissante sur $K$",
-            "Nulle sur $K$"
-          ],
+          "type": "fill_words",
+          "prompt": "Si $f'$ est strictement positive sur un intervalle $K$, alors $f$ est ___ sur $K$.",
+          "options": ["croissante","décroissante","constante"],
           "correctAnswerIndex": 0,
-          "explanation": "Une dérivée positive sur $K$ signifie que $f$ est croissante sur $K$."
+          "explanation": "Le signe de $f'$ donne le sens de variation de $f$."
         },
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p07_q2",
-          "type": "mcq",
-          "prompt": "Si $f'$ est strictement négative sur un intervalle $K$, alors $f$ est :",
-          "options": [
-            "Croissante sur $K$",
-            "Constante sur $K$",
-            "Décroissante sur $K$",
-            "Positive sur $K$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Une dérivée négative sur $K$ signifie que $f$ est décroissante sur $K$."
+          "type": "fill_words",
+          "prompt": "Si $f'$ est strictement négative sur un intervalle $K$, alors $f$ est ___ sur $K$.",
+          "options": ["décroissante","croissante","positive"],
+          "correctAnswerIndex": 0,
+          "explanation": "$f' < 0$ : $f$ est décroissante."
         },
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p07_q3",
@@ -2049,16 +1844,11 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p07_q5",
-          "type": "mcq",
-          "prompt": "Une dérivée s'annule en $x_0$ mais ne change pas de signe. Peut-on conclure à un extremum relatif en $x_0$ ?",
-          "options": [
-            "Non, il faut un changement de signe",
-            "Oui, toujours",
-            "Oui, un maximum seulement",
-            "Oui, un minimum seulement"
-          ],
+          "type": "true_false",
+          "prompt": "Si une dérivée s'annule en $x_0$ sans changer de signe, on ne peut pas conclure à un extremum relatif en $x_0$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "La propriété exige l'annulation avec changement de signe : sans changement de signe, pas d'extremum relatif."
+          "explanation": "Vrai : il faut que $f'$ s'annule en changeant de signe (exemple : $x^3$ en $0$)."
         },
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p07_q6",
@@ -2138,16 +1928,11 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Définition : la tangente à la courbe de $f$ au point d'abscisse $a$ est la droite passant par ce point et de coefficient directeur le nombre dérivé $f'(a)$.\nSon équation est $y = f'(a)(x - a) + f(a)$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p08_q1",
-            "type": "mcq",
-            "prompt": "Quel est le coefficient directeur de la tangente à la courbe de $f$ au point d'abscisse $a$ ?",
-            "options": [
-              "$f'(a)$",
-              "$f(a)$",
-              "$a$",
-              "$f(a) - a$"
-            ],
+            "type": "fill_words",
+            "prompt": "Le coefficient directeur de la tangente à la courbe de $f$ au point d'abscisse $a$ est ___.",
+            "options": ["$f'(a)$","$f(a)$","$a$"],
             "correctAnswerIndex": 0,
-            "explanation": "Par définition, le coefficient directeur de la tangente est le nombre dérivé $f'(a)$."
+            "explanation": "La pente de la tangente est le nombre dérivé $f'(a)$."
           }
         },
         {
@@ -2159,16 +1944,11 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Propriété admise : si $f$ est continue sur un intervalle et si $f(a)$ et $f(b)$ sont de signes contraires, alors l'équation $f(x) = 0$ admet une solution comprise entre $a$ et $b$.\nLa continuité et le changement de signe sont les deux hypothèses à vérifier.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p08_q2",
-            "type": "mcq",
-            "prompt": "Quelle condition sur $f(a)$ et $f(b)$ permet d'appliquer le théorème des valeurs intermédiaires ?",
-            "options": [
-              "Ils sont égaux",
-              "Ils sont tous les deux positifs",
-              "Ils sont nuls",
-              "Ils sont de signes contraires"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le théorème demande des images de signes contraires, avec une fonction continue sur l'intervalle."
+            "type": "fill_words",
+            "prompt": "Pour appliquer le théorème des valeurs intermédiaires sur $[a ; b]$, $f(a)$ et $f(b)$ doivent être de signes ___.",
+            "options": ["contraires","égaux","positifs"],
+            "correctAnswerIndex": 0,
+            "explanation": "Une fonction continue qui change de signe s'annule entre $a$ et $b$."
           }
         },
         {
@@ -2222,16 +2002,11 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "paragraphText": "• Piège : dans l'équation de la tangente, le coefficient directeur est $f'(a)$, pas $f(a)$.\nPour $f(x) = -x^2 - 2$ en $1$, on a $f(1) = -3$ mais le nombre dérivé vaut $-2$ : la tangente a pour équation $y = -2(x - 1) - 3$.",
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p08_q5",
-            "type": "mcq",
-            "prompt": "Pour $f(x) = -x^2 - 2$, quelle est l'équation de la tangente au point d'abscisse $1$ ?",
-            "options": [
-              "$y = 2x - 1$",
-              "$y = -2x - 1$",
-              "$y = -3x$",
-              "$y = -2x + 3$"
-            ],
+            "type": "true_false",
+            "prompt": "Pour $f(x) = -x^2 - 2$, la tangente au point d'abscisse $1$ a pour équation $y = 2x - 1$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "Avec $f'(1) = -2$ et $f(1) = -3$ : $y = -2(x - 1) - 3 = -2x - 1$."
+            "explanation": "Faux : $f(1) = -3$ et $f'(1) = -2$, donc $y = -2(x - 1) - 3 = -2x - 1$."
           }
         },
         {
@@ -2291,29 +2066,19 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p08_q1",
-          "type": "mcq",
-          "prompt": "Quel est le coefficient directeur de la tangente à la courbe de $f$ au point d'abscisse $a$ ?",
-          "options": [
-            "$f'(a)$",
-            "$f(a)$",
-            "$a$",
-            "$f(a) - a$"
-          ],
+          "type": "fill_words",
+          "prompt": "Le coefficient directeur de la tangente à la courbe de $f$ au point d'abscisse $a$ est ___.",
+          "options": ["$f'(a)$","$f(a)$","$a$"],
           "correctAnswerIndex": 0,
-          "explanation": "Par définition, le coefficient directeur de la tangente est le nombre dérivé $f'(a)$."
+          "explanation": "La pente de la tangente est le nombre dérivé $f'(a)$."
         },
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p08_q2",
-          "type": "mcq",
-          "prompt": "Quelle condition sur $f(a)$ et $f(b)$ permet d'appliquer le théorème des valeurs intermédiaires ?",
-          "options": [
-            "Ils sont égaux",
-            "Ils sont tous les deux positifs",
-            "Ils sont nuls",
-            "Ils sont de signes contraires"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le théorème demande des images de signes contraires, avec une fonction continue sur l'intervalle."
+          "type": "fill_words",
+          "prompt": "Pour appliquer le théorème des valeurs intermédiaires sur $[a ; b]$, $f(a)$ et $f(b)$ doivent être de signes ___.",
+          "options": ["contraires","égaux","positifs"],
+          "correctAnswerIndex": 0,
+          "explanation": "Une fonction continue qui change de signe s'annule entre $a$ et $b$."
         },
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p08_q3",
@@ -2343,16 +2108,11 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
         },
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p08_q5",
-          "type": "mcq",
-          "prompt": "Pour $f(x) = -x^2 - 2$, quelle est l'équation de la tangente au point d'abscisse $1$ ?",
-          "options": [
-            "$y = 2x - 1$",
-            "$y = -2x - 1$",
-            "$y = -3x$",
-            "$y = -2x + 3$"
-          ],
+          "type": "true_false",
+          "prompt": "Pour $f(x) = -x^2 - 2$, la tangente au point d'abscisse $1$ a pour équation $y = 2x - 1$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "Avec $f'(1) = -2$ et $f(1) = -3$ : $y = -2(x - 1) - 3 = -2x - 1$."
+          "explanation": "Faux : $f(1) = -3$ et $f'(1) = -2$, donc $y = -2(x - 1) - 3 = -2x - 1$."
         },
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p08_q6",
