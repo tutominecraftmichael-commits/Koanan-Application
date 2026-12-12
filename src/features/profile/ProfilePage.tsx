@@ -5,7 +5,7 @@
  * La fiche publique d'un élève (ligue, liste d'amis) est ici aussi.
  */
 import React, { useCallback, useEffect, useRef, useState } from 'react';
-import { ArrowLeft, Check, ChevronRight, Copy, CreditCard, Moon, Palette, Search, Settings, Shield, Sun, UserCheck, UserPlus, Users, X } from 'lucide-react';
+import { ArrowLeft, BarChart3, Check, ChevronRight, Copy, CreditCard, Moon, Palette, Search, Settings, Settings2, Shield, Sun, Trophy, UserCheck, UserPlus, Users, X } from 'lucide-react';
 import { AnimatedAvatar } from '../avatar/AnimatedAvatar';
 import type { AvatarConfig } from '../../lib/avatar/avatarCatalog';
 import type { EditorTab } from '../avatar/AvatarEditorModal';
@@ -354,9 +354,10 @@ export interface ProfilePageProps {
   onOpenPlans: () => void;
   onOpenSettings: () => void;
   onOpenPrivacyPolicy: () => void;
-  /** Solde de pièces d'or + ouverture directe de la Boutique de skins */
-  gold?: number;
-  onOpenShop?: () => void;
+  /** KONAN sérieux (2026-12-12) : la ligue, les statistiques et les réglages des matières sont rangés ici. */
+  onOpenLeague?: () => void;
+  onOpenStats?: () => void;
+  onOpenSubjectSettings?: () => void;
   /** Ouvrir directement un écran (ex. « Ajouter des amis » depuis la cloche) */
   initialScreen?: 'menu' | 'friends' | 'privacy';
 }
@@ -365,6 +366,7 @@ export const ProfilePage: React.FC<ProfilePageProps> = (props) => {
   const {
     onClose, name, avatarConfig, hasCustomizedAvatar = false, onOpenAvatarEditor, classLabel, konanId, planTier,
     totalXp, friends, friendsError, leaguePeers = [], onReloadFriends, onOpenPlans, onOpenSettings, onOpenPrivacyPolicy,
+    onOpenLeague, onOpenStats, onOpenSubjectSettings, divisionName,
   } = props;
   const { toggleTheme, isLight } = useTheme();
   const [screen, setScreen] = useState<'menu' | 'friends' | 'privacy'>(props.initialScreen || 'menu');
@@ -554,6 +556,20 @@ export const ProfilePage: React.FC<ProfilePageProps> = (props) => {
                 >
                   C’est parti
                 </button>
+              </div>
+            )}
+            {(onOpenLeague || onOpenStats || onOpenSubjectSettings) && (
+              <div className="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-white/[0.08] divide-y divide-slate-100 dark:divide-white/[0.06] overflow-hidden">
+                {onOpenLeague && (
+                  <MenuItem
+                    icon={<Trophy className="w-[18px] h-[18px]" />}
+                    label="Ligue de la semaine"
+                    detail={divisionName ? <span className="text-xs font-semibold text-slate-600 dark:text-slate-400">{divisionName}</span> : undefined}
+                    onClick={onOpenLeague}
+                  />
+                )}
+                {onOpenStats && <MenuItem icon={<BarChart3 className="w-[18px] h-[18px]" />} label="Mes statistiques" onClick={onOpenStats} />}
+                {onOpenSubjectSettings && <MenuItem icon={<Settings2 className="w-[18px] h-[18px]" />} label="Réglages des matières" onClick={onOpenSubjectSettings} />}
               </div>
             )}
             <div className="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-white/[0.08] divide-y divide-slate-100 dark:divide-white/[0.06] overflow-hidden">

@@ -101,7 +101,6 @@ import { nextNameChangeAt } from '../api/_nameRules.js';
 import { leagueAvatarOf } from './lib/gamification/leagueAvatar';
 import { getDisplayAvatar } from './lib/avatar';
 import { XpBurst } from './features/gamification/XpBurst';
-import { TutorFab } from './features/tutor/TutorFab';
 import { useCandle } from './features/v2/useCandle';
 import { CandleCelebration } from './features/v2/CandleCelebration';
 import { BreakSuggestion } from './features/v2/BreakSuggestion';
@@ -125,7 +124,7 @@ import { isExamPrepOpenFor } from './lib/featureFlags';
 import { normalizeCountry } from './lib/country';
 import { setCurriculumCountry } from './lib/curriculum/subjectVisibility';
 import { PAYMENTS_OPEN, PLUS_VISIBLE, PRO_NO_COURSES_NOTICE } from './lib/subscriptionPlans';
-import { gradeHasCourses, gradeInLeague } from './lib/gamification/leagueGrades';
+import { gradeInLeague } from './lib/gamification/leagueGrades';
 import { clearAdminSession } from './lib/adminAuth';
 import { isLocalAdminEnvironment } from './lib/adminAccess';
 
@@ -157,7 +156,6 @@ const ExamSujetView = lazyView(() => import('./features/exam/ExamSujetView').the
 // KONAN V2 : accueil (chemin du chapitre en cours) et section Matières (cartes + carte des chapitres)
 const loadHomeV2 = () => import('./features/v2/HomeV2').then(m => m.HomeV2);
 // Sac à dos des matières (en haut, à côté de l'avatar) : chargé à part, rien ne s'affiche avant
-const SubjectBackpack = React.lazy(() => import('./features/v2/SubjectBackpack').then(m => ({ default: m.SubjectBackpack })));
 const loadMatieresV2 = () => import('./features/v2/MatieresV2').then(m => m.MatieresV2);
 const HomeV2 = lazyView(loadHomeV2);
 const MatieresV2 = lazyView(loadMatieresV2);
@@ -930,8 +928,7 @@ export function App() {
   const candle = useCandle(state.userAccount?.googleId || 'local_student');
   const leagueBusy = useRef(false);
   const leagueGrade = tryResolveGradeLevel(studentGradeRaw);
-  // Cours guidés et entraînement : Seconde à Terminale ; ligue : ces classes plus LMD et BTS (au chronomètre)
-  const gradeHasGuidedCourses = gradeHasCourses(leagueGrade);
+  // Ligue : Seconde à Terminale, plus LMD et BTS (au chronomètre)
   const gradeIsInLeague = gradeInLeague(leagueGrade);
   const leagueAvatarSrc = getDisplayAvatar(state.userAccount);
   const syncLeague = useCallback(async () => {
@@ -1335,8 +1332,6 @@ export function App() {
       // 2026-12-10 (« les sections durent à charger ») : onglets de la barre du bas et la leçon elle-même
       () => import('./features/v2/TimetableV2'),
       () => import('./features/v2/DailyQuests'),
-      () => import('./features/v2/SubjectBackpack'),
-      () => import('./features/v2/ActivityFeed'),
       () => import('./features/v2/StreakPage'),
       () => import('./features/tutor/InteractiveTutorView'),
       () => import('./lib/curriculum/mastery'),
@@ -3036,15 +3031,6 @@ export function App() {
           // KONAN sérieux (fondateur, 2026-12-12) : mini-jeux et énergie supprimés
           energy={null}
           leagueDivision={leagueBoard?.division ?? null}
-          subjectBackpack={gradeHasGuidedCourses ? (
-            <Suspense fallback={null}>
-              <SubjectBackpack
-                userId={state.userAccount?.googleId || 'local_student'}
-                grade={canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null}
-                onPicked={() => { if (activeView !== 'dashboard') setActiveView('dashboard'); }}
-              />
-            </Suspense>
-          ) : null}
           totalStudySessions={state.studySessions?.length || 0}
           completedSessions={state.studySessions ? state.studySessions.filter(s => s.completed).length : 0}
           pendingInvitations={pendingInvitations}
@@ -3189,6 +3175,14 @@ export function App() {
             classSlots={state.classSlots}
             onImportSchedule={state.isDemoMode ? undefined : () => handleNavigate('upload-schedule')}
             onOpenHomework={openHomeworkPage}
+            classLabel={effectiveClassLabel}
+            onOpenSchedule={() => setActiveView('schedule')}
+            league={leagueBoard?.eligible ? (() => {
+              const me = leagueBoard.rows.find((r) => r.me);
+              return { divisionName: leagueBoard.divisionName, rank: me?.rank ?? null, size: leagueBoard.rows.length };
+            })() : null}
+            onOpenLeague={() => setActiveView('league')}
+            onAskKone={tutorAvailable ? () => setTutorOpen({}) : undefined}
           />
         )}
 
@@ -3612,16 +3606,8 @@ export function App() {
         />
       )}
 
-      {/* Peluche KONÉ + bougie du jour juste au-dessus : visible en bas à droite pour Gratuit, Pro et Plus */}
-      {(state.userAccount?.isLoggedIn || state.isDemoMode) && !tutorOpen && ['dashboard', 'matieres', 'planner', 'subjects', 'schedule', 'analytics', 'league'].includes(activeView) && (
-        <TutorFab
-          candleLevel={candle.level}
-          canChat={tutorAvailable}
-          studentName={effectiveStudentName}
-          onOpen={tutorAvailable ? () => setTutorOpen({}) : undefined}
-          onLightCandle={() => setActiveView('dashboard')}
-        />
-      )}
+      {/* KONAN sérieux (fondateur, 2026-12-12) : plus de peluche KONÉ flottante sur les écrans. KONÉ reste dans la
+          leçon (« Je ne comprends pas ») et, pour Pro / Plus, une ligne « Poser une question à KONÉ » sur l'accueil. */}
       {questRecapOpen && (
         <Suspense fallback={null}>
           <DailyQuestsRecap
@@ -3698,8 +3684,9 @@ export function App() {
           onOpenPlans={() => setIsPlansOpen(true)}
           onOpenSettings={() => setIsSettingsOpen(true)}
           onOpenPrivacyPolicy={() => setIsPrivacyModalOpen(true)}
-          gold={userGold}
-          onOpenShop={() => openAvatarEditor('outfit')}
+          onOpenLeague={gradeIsInLeague ? () => { setProfileScreen(null); setActiveView('league'); } : undefined}
+          onOpenStats={() => { setProfileScreen(null); setActiveView('analytics'); }}
+          onOpenSubjectSettings={() => { setProfileScreen(null); setActiveView('subjects'); }}
         />
       )}
 
