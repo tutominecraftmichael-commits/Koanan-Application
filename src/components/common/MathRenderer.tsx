@@ -900,39 +900,38 @@ export const SmartKeyFormulaBox: React.FC<SmartKeyFormulaBoxProps> = ({
     }
 
     return (
-      <div className="break-words whitespace-normal leading-relaxed text-slate-900 dark:text-white font-extrabold px-2 py-1">
+      <div className="break-words whitespace-normal leading-relaxed text-slate-900 dark:text-white font-semibold px-2 py-1">
         <MathRenderer text={raw} />
       </div>
     );
   };
 
   return (
-    <div className={`p-3.5 sm:p-4 rounded-2xl bg-indigo-50/80 dark:bg-indigo-950/40 border-2 border-indigo-200 dark:border-indigo-500/30 space-y-2.5 ${className}`}>
-      <div className="flex items-center gap-1.5 text-indigo-900 dark:text-indigo-300 text-[11px] font-black uppercase tracking-wider">
-        <span className="w-2 h-2 rounded-full bg-indigo-500 shrink-0" />
-        <span>Formule & Propriété Clé (Notation Officielle) : <MathRenderer text={name} /></span>
+    <div className={`px-4 py-3.5 rounded-lg bg-slate-50 dark:bg-slate-950/40 border border-slate-200 dark:border-slate-800 space-y-2.5 ${className}`}>
+      <div className="text-[12px] font-semibold uppercase tracking-[0.06em] text-slate-600 dark:text-slate-400">
+        <span>Formule : <span className="normal-case tracking-normal text-slate-800 dark:text-slate-200"><MathRenderer text={name} /></span></span>
       </div>
 
-      <div className="w-full text-center py-2.5 px-3 rounded-xl bg-white dark:bg-slate-900 border border-indigo-100 dark:border-slate-800 text-xs sm:text-sm md:text-base font-black text-indigo-800 dark:text-indigo-200 overflow-x-auto max-w-full [scrollbar-width:none]">
+      <div className="w-full text-center py-3 px-3 rounded-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-[15px] sm:text-base font-semibold text-slate-900 dark:text-white overflow-x-auto max-w-full [scrollbar-width:none]">
         {isDescriptiveText ? (
           renderDescriptiveContent(formula)
         ) : formulaLines.length > 1 ? (
           <div className="flex flex-col items-center justify-center gap-2.5 w-full py-1 text-center">
             {formulaLines.map((line, idx) => (
-              <div key={idx} className="w-full flex justify-center items-center py-1 border-b border-indigo-100/50 dark:border-slate-800/60 last:border-b-0">
-                <MathFormula latex={line} display={false} className="text-xs sm:text-sm md:text-base font-bold text-center" />
+              <div key={idx} className="w-full flex justify-center items-center py-1 border-b border-slate-100 dark:border-slate-800/60 last:border-b-0">
+                <MathFormula latex={line} display={false} className="text-[15px] sm:text-base text-center" />
               </div>
             ))}
           </div>
         ) : (
           <div className="w-full flex justify-center items-center py-1">
-            <MathFormula latex={formula} display={false} className="text-xs sm:text-sm md:text-base font-bold text-center" />
+            <MathFormula latex={formula} display={false} className="text-[15px] sm:text-base text-center" />
           </div>
         )}
       </div>
 
       {note && (
-        <p className="text-[11px] text-slate-600 dark:text-slate-400 leading-relaxed font-medium">
+        <p className="text-[13px] text-slate-700 dark:text-slate-300 leading-relaxed">
           <MathRenderer text={note} />
         </p>
       )}

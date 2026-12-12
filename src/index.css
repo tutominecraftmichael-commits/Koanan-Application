@@ -35,15 +35,17 @@
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
-  border-radius: 1rem;
-  background: #38BDF8;
-  color: #04121F;
-  font-weight: 800;
-  letter-spacing: 0.02em;
-  box-shadow: 0 4px 0 #0369A1;
-  transition: transform 120ms ease, box-shadow 120ms ease, background-color 120ms ease;
-  &:hover { background: #7DD3FC; }
-  &:active { transform: translateY(3px); box-shadow: 0 1px 0 #0369A1; }
+  /* KONAN sérieux (2026-12-12) : bouton plat, un seul bleu, sans relief ni majuscules */
+  border-radius: 0.625rem;
+  background: #1D4ED8;
+  color: #FFFFFF;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+  box-shadow: none;
+  transition: background-color 120ms ease;
+  &:hover { background: #1E40AF; }
+  &:active { background: #1E3A8A; }
   &:disabled { opacity: 0.5; cursor: not-allowed; }
 }
 /* Bouton « excellence » : or (KONAN Pro, récompenses) */
@@ -52,15 +54,15 @@
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
-  border-radius: 1rem;
-  background: #F5C451;
-  color: #1A1203;
-  font-weight: 800;
-  letter-spacing: 0.02em;
-  box-shadow: 0 4px 0 #A16207;
-  transition: transform 120ms ease, box-shadow 120ms ease, background-color 120ms ease;
-  &:hover { background: #F8D47A; }
-  &:active { transform: translateY(3px); box-shadow: 0 1px 0 #A16207; }
+  border-radius: 0.625rem;
+  background: #0F172A;
+  color: #FFFFFF;
+  font-weight: 600;
+  letter-spacing: 0;
+  box-shadow: none;
+  transition: background-color 120ms ease;
+  &:hover { background: #1E293B; }
+  &:active { background: #334155; }
 }
 /* Carte importante : un fil d'or en haut */
 @utility konan-hairline {
@@ -1254,9 +1256,10 @@ a, button, [role="button"], input, select, textarea, label {
   touch-action: manipulation;
 }
 
-/* Bouton immobile avec un reflet de lumière qui le traverse (donne envie de cliquer, sans sautiller) */
+/* Bouton immobile avec un reflet de lumière qui le traverse (donne envie de cliquer, sans sautiller)
+   KONAN sérieux (2026-12-12) : reflets désactivés partout (voir la règle « content: none » plus bas). */
 .konan-btn-shine::after {
-  content: "";
+  content: none;
   position: absolute;
   inset: 0;
   background: linear-gradient(110deg, transparent 30%, rgba(255, 255, 255, 0.55) 50%, transparent 70%);
@@ -1274,7 +1277,7 @@ a, button, [role="button"], input, select, textarea, label {
 }
 /* Au toucher : une barre de lumière nette traverse le bouton (blanche ; orange pour le rattrapage) */
 .konan-btn-shine::before {
-  content: "";
+  content: none;
   position: absolute;
   top: -25%;
   bottom: -25%;

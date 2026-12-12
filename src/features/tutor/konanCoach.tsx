@@ -12,7 +12,7 @@
  * des phrases qui changent à chaque fois, jamais de moquerie ni d'insulte.
  */
 import React, { useCallback, useEffect, useRef, useState } from 'react';
-import { KonanMascot, type KonanMascotPose } from '../../components/common/KonanMascot';
+import { type KonanMascotPose } from '../../components/common/KonanMascot';
 
 export type CoachKind = 'idle' | 'idle_long' | 'random' | 'struggle' | 'streak' | 'back' | 'here';
 
@@ -23,64 +23,53 @@ export interface CoachMessage {
   action?: string;
 }
 
+// Ton sobre (KONAN sérieux, 2026-12-12) : des consignes claires, sans mascotte qui boude ni qui saute
 const LINES: Record<CoachKind, { pose: KonanMascotPose; texts: string[]; action?: string }> = {
   idle: {
     pose: 'sad',
-    action: 'Je suis là !',
+    action: 'Reprendre',
     texts: [
-      'Tu es encore là ? Je t’attends…',
-      'Hé… tu m’as oublié ? Je suis toujours là, moi.',
-      'Ça fait un moment… Tu es encore avec moi ?',
-      'Je ne te vois plus répondre… Tout va bien ?',
+      'Tu n’as pas répondu depuis un moment. Le chrono est en pause.',
+      'Pas de réponse depuis quelques minutes : reprends quand tu es prêt.',
     ],
   },
   idle_long: {
     pose: 'sad_watch',
-    action: 'Je suis là !',
+    action: 'Reprendre',
     texts: [
-      'Bon… je reste là, je t’attends. Reviens vite.',
-      'Je regarde l’heure… et je t’attends toujours.',
-      'Je ne bouge pas d’ici. Quand tu es prêt, on reprend.',
+      'La leçon est en pause. Tu reprendras à cette question.',
+      'Leçon en pause depuis un moment. Ta place est gardée.',
     ],
   },
   random: {
     pose: 'whoa',
     texts: [
-      'Hé, doucement ! Lis bien la question, je sais que tu peux le faire.',
-      'Oh là ! Tu réponds trop vite. Prends le temps de lire.',
-      'Pas si vite ! Une bonne réponse vaut mieux que dix au hasard.',
+      'Tu réponds très vite. Lis la question en entier avant de choisir.',
+      'Prends le temps de lire : une réponse réfléchie compte plus qu’une réponse rapide.',
     ],
   },
   struggle: {
     pose: 'encourage',
     texts: [
-      'C’est pas grave, cette notion est difficile. On la revoit ensemble.',
-      'Tu fais des efforts, je le vois. Relis la fiche, ça va venir.',
-      'Les erreurs font partie de l’apprentissage. On continue, doucement.',
+      'Cette notion est difficile. Relis la fiche du cours avant la question suivante.',
+      'Plusieurs erreurs de suite : relis l’explication, puis réessaie calmement.',
     ],
   },
   streak: {
     pose: 'jump',
-    texts: [
-      'Bravo ! Tu es en feu aujourd’hui !',
-      'Cinq d’affilée ! Tu m’impressionnes.',
-      'Quelle série ! Continue comme ça.',
-    ],
+    texts: ['Bonne série de réponses.'],
   },
   back: {
     pose: 'wave',
     texts: [
-      'Ah, te revoilà ! On reprend là où on était ?',
-      'Content de te revoir ! On continue ?',
-      'Te voilà ! Allez, on reprend ensemble.',
+      'Tu reprends ta leçon là où tu l’avais laissée.',
     ],
   },
   here: {
     pose: 'jump',
-    texts: ['Super ! On reprend ensemble.', 'Ah, tu es là ! Allez, on continue.', 'Parfait, on y retourne !'],
+    texts: ['On reprend.'],
   },
 };
-
 const pickLine = (kind: CoachKind, last: React.MutableRefObject<Record<string, number>>): CoachMessage => {
   const def = LINES[kind];
   let i = Math.floor(Math.random() * def.texts.length);
@@ -189,9 +178,8 @@ export function useKonanCoach(active: boolean) {
       show('random');
     } else if (!correct && recent.length === 3 && recent.every((h) => !h.correct && !h.fast)) {
       show('struggle');
-    } else if (correct && streak.current > 0 && streak.current % 5 === 0) {
-      show('streak');
     }
+    // KONAN sérieux (2026-12-12) : plus de bulle de félicitations pour une série de bonnes réponses
   }, [markActivity, show]);
 
   const dismiss = useCallback(() => setMessage(null), []);
@@ -212,7 +200,7 @@ export function useKonanCoach(active: boolean) {
   return { message, dismiss, imHere, questionShown, answered, markActivity, isIdle };
 }
 
-/** Bulle de KONAN qui glisse depuis le bas de l'écran, sans bloquer la question. */
+/** Message discret en bas de l'écran (inactivité, réponses au hasard…), sans mascotte ni animation. */
 export const KonanCoachBubble: React.FC<{ message: CoachMessage | null; onDismiss: () => void; onAction: () => void }> = ({ message, onDismiss, onAction }) => {
   if (!message) return null;
   return (
@@ -222,25 +210,22 @@ export const KonanCoachBubble: React.FC<{ message: CoachMessage | null; onDismis
     >
       <div
         role="status"
-        className="pointer-events-auto w-full max-w-md flex items-end gap-2 rounded-2xl bg-white/95 dark:bg-slate-900/95 border-2 border-slate-200 dark:border-slate-700 shadow-xl px-3 py-2 animate-in slide-in-from-bottom-6 fade-in duration-300"
+        className="pointer-events-auto w-full max-w-md flex items-start gap-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 shadow-lg px-4 py-3"
         onClick={(e) => { if ((e.target as HTMLElement).closest('button')) return; onDismiss(); }}
       >
-        <div className="shrink-0 -mb-1">
-          <KonanMascot key={`${message.kind}-${message.text}`} pose={message.pose} size={78} />
-        </div>
-        <div className="flex-1 min-w-0 pb-2 space-y-2">
-          <p className="text-sm font-extrabold text-slate-900 dark:text-white leading-snug">{message.text}</p>
+        <div className="flex-1 min-w-0 space-y-2">
+          <p className="text-[14px] font-medium text-slate-900 dark:text-white leading-snug">{message.text}</p>
           {message.action && (
             <button
               type="button"
               onClick={onAction}
-              className="px-4 py-1.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-white text-xs font-black shadow-[0_3px_0_#15803D] active:translate-y-0.5 cursor-pointer"
+              className="px-4 py-2 rounded-lg bg-blue-700 hover:bg-blue-800 text-white text-[13px] font-semibold cursor-pointer"
             >
               {message.action}
             </button>
           )}
         </div>
-        <button type="button" onClick={onDismiss} aria-label="Fermer" className="self-start text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 text-lg leading-none px-1 cursor-pointer">×</button>
+        <button type="button" onClick={onDismiss} aria-label="Fermer" className="-mr-1 flex h-8 w-8 items-center justify-center text-slate-500 hover:text-slate-800 dark:text-slate-400 dark:hover:text-slate-200 text-lg leading-none cursor-pointer">×</button>
       </div>
     </div>
   );
