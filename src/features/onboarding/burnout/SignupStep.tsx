@@ -116,12 +116,12 @@ export const SignupStep: React.FC<{
           <ArrowLeft className="h-5 w-5" />
         </button>
       </div>
-      <div className="kb-screen mx-auto flex w-full max-w-md flex-1 flex-col px-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] pt-3">
+      <div className="kb-stagger mx-auto flex w-full max-w-md flex-1 flex-col px-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] pt-3">
         <h1 className="m-0 text-[26px] font-semibold leading-tight text-[#0F172A]">Garde ton rythme</h1>
         <p className="m-0 mt-2 text-[15px] leading-snug text-[#64748B]">Crée ton compte : ton planning et ton indice te suivent sur tous tes appareils.</p>
 
         {error && (
-          <div role="alert" className="mt-5 rounded-xl bg-red-50 px-3.5 py-3 text-[14px] text-red-700">
+          <div role="alert" className="kb-pop mt-5 rounded-xl bg-red-50 px-3.5 py-3 text-[14px] text-red-700">
             {error}
             {exists && (
               <button type="button" onClick={onLogin} className="mt-2 block font-semibold text-blue-600 underline-offset-2 hover:underline cursor-pointer">
@@ -131,7 +131,7 @@ export const SignupStep: React.FC<{
           </div>
         )}
 
-        <div className="mt-auto space-y-3 pt-8">
+        <div className="kb-stagger mt-auto space-y-3 pt-8">
           {!withEmail ? (
             <>
               <button type="button" disabled={busy} onClick={google} className="flex h-14 w-full items-center justify-center gap-2.5 rounded-2xl border border-slate-200 bg-white text-[16px] font-semibold text-[#0F172A] transition-colors hover:bg-slate-50 disabled:opacity-60 cursor-pointer">
@@ -142,7 +142,7 @@ export const SignupStep: React.FC<{
               </button>
             </>
           ) : (
-            <form onSubmit={submitEmail} className="kb-screen space-y-3">
+            <form onSubmit={submitEmail} className="kb-stagger space-y-3">
               <input type="email" autoComplete="email" inputMode="email" placeholder="Ton adresse email" value={email} onChange={(e) => setEmail(e.target.value)} className={input} />
               <div className="relative">
                 <input type={showPassword ? 'text' : 'password'} autoComplete="new-password" placeholder="Choisis un mot de passe" value={password} onChange={(e) => setPassword(e.target.value)} className={`${input} pr-12`} />

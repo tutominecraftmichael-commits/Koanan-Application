@@ -72,7 +72,7 @@ const ImportScreen: React.FC<{
           </button>
         )}
       />
-      <div className="kb-screen mx-auto flex w-full max-w-md flex-1 flex-col px-5 pb-[max(1rem,env(safe-area-inset-bottom))] pt-4">
+      <div className="kb-stagger mx-auto flex w-full max-w-md flex-1 flex-col px-5 pb-[max(1rem,env(safe-area-inset-bottom))] pt-4">
         <h1 className="m-0 text-[26px] font-semibold leading-tight text-[#0F172A]">Montre-moi ta semaine</h1>
         <p className="m-0 mt-2 text-[15px] leading-snug text-[#64748B]">Une photo de ton emploi du temps suffit. Je lis tes cours pour voir tes journées les plus lourdes.</p>
 
@@ -81,7 +81,7 @@ const ImportScreen: React.FC<{
           <div aria-hidden="true" className="mb-4 flex h-20 items-end justify-between gap-2 px-2">
             {[0.55, 0.9, 0.5, 0.85, 0.6, 0.3].map((h, i) => (
               <div key={i} className="flex flex-1 flex-col items-center gap-1.5">
-                <div className="w-full rounded-md bg-blue-600/15" style={{ height: `${h * 56}px` }} />
+                <div className="kb-grow-y w-full rounded-md bg-blue-600/15" style={{ height: `${h * 56}px`, animationDelay: `${250 + i * 70}ms` }} />
                 <span className="text-[10px] font-medium text-[#64748B]">{DAY_NAMES[i].slice(0, 3)}</span>
               </div>
             ))}
@@ -166,7 +166,7 @@ const AnalysisScreen: React.FC<{ loads: SchoolDayLoad[] | null; onFinished: () =
                 <div className="relative h-28 w-full overflow-hidden rounded-lg bg-slate-100">
                   <div
                     className={`absolute inset-x-0 bottom-0 h-full origin-bottom rounded-lg ${isHeavy ? 'bg-blue-600' : 'bg-blue-600/30'} ${done ? '' : 'kb-bar-pulse'}`}
-                    style={{ transform: `scaleY(${scale})`, transition: 'transform 300ms cubic-bezier(0.22, 1, 0.36, 1), background-color 300ms', animationDelay: `${i * 120}ms` }}
+                    style={{ transform: `scaleY(${scale})`, transition: `transform 700ms cubic-bezier(0.22, 1, 0.36, 1) ${done ? i * 60 : 0}ms, background-color 400ms`, animationDelay: `${i * 120}ms` }}
                   />
                 </div>
                 <span className={`text-[11px] font-medium ${phase >= 0 ? 'text-[#64748B]' : 'text-transparent'}`}>{DAY_NAMES[d].slice(0, 3)}</span>
@@ -174,7 +174,7 @@ const AnalysisScreen: React.FC<{ loads: SchoolDayLoad[] | null; onFinished: () =
             );
           })}
         </div>
-        <ul className="m-0 mt-8 list-none space-y-2.5 p-0">
+        <ul className="kb-stagger m-0 mt-8 list-none space-y-2.5 p-0">
           {PHASES.map((label, i) => (
             <li key={label} className="flex items-center gap-2.5 text-[15px]" style={{ opacity: i <= phase ? 1 : 0.35, transition: 'opacity 260ms cubic-bezier(0.22,1,0.36,1)' }}>
               <span className={`flex h-5 w-5 shrink-0 items-center justify-center rounded-full ${i < phase || (done && i === phase && phase === PHASES.length - 1) ? 'bg-blue-600 text-white' : 'border-2 border-slate-200'}`}>
@@ -286,7 +286,7 @@ const ReviewScreen: React.FC<{
   return (
     <div className="flex min-h-[100dvh] flex-col bg-white">
       <TopBar onBack={onRetake} />
-      <div className="kb-screen mx-auto flex w-full max-w-md flex-1 flex-col px-5 pb-[max(1rem,env(safe-area-inset-bottom))] pt-2">
+      <div className="kb-stagger mx-auto flex w-full max-w-md flex-1 flex-col px-5 pb-[max(1rem,env(safe-area-inset-bottom))] pt-2">
         <h1 className="m-0 text-[24px] font-semibold leading-tight text-[#0F172A]">Vérifie ta semaine</h1>
         <p className="m-0 mt-1.5 text-[14.5px] text-[#64748B]">Touche un cours pour le corriger.</p>
 
@@ -316,7 +316,7 @@ const ReviewScreen: React.FC<{
           )}
         </div>
 
-        <div className="mt-4 space-y-4">
+        <div className="kb-stagger mt-4 space-y-4">
           {[0, 1, 2, 3, 4, 5, 6].map((day) => {
             const daySlots = schedule.slots.filter((s) => s.dayOfWeek === day).sort((a, b) => toMin(a.startTime) - toMin(b.startTime));
             if (!daySlots.length) return null;
@@ -353,7 +353,7 @@ const ReviewScreen: React.FC<{
       </div>
 
       {/* Action principale toujours au pouce, même avec une longue semaine */}
-      <div className="fixed inset-x-0 bottom-0 z-30 border-t border-slate-100 bg-white/95 px-5 pb-[max(1rem,env(safe-area-inset-bottom))] pt-3 backdrop-blur">
+      <div className="kb-dock fixed inset-x-0 bottom-0 z-30 border-t border-slate-100 bg-white/95 px-5 pb-[max(1rem,env(safe-area-inset-bottom))] pt-3 backdrop-blur">
         <div className="mx-auto max-w-md">
           <button type="button" disabled={!schedule.slots.length} onClick={onConfirm} className={PRIMARY}>C’est bon, continuer</button>
         </div>
@@ -383,7 +383,7 @@ const ManualScreen: React.FC<{ initial?: { hoursPerDay: number; endMinutes: numb
   return (
     <div className="flex min-h-[100dvh] flex-col bg-white">
       <TopBar onBack={onBack} />
-      <div className="kb-screen mx-auto flex w-full max-w-md flex-1 flex-col px-5 pb-[max(1rem,env(safe-area-inset-bottom))] pt-4">
+      <div className="kb-stagger mx-auto flex w-full max-w-md flex-1 flex-col px-5 pb-[max(1rem,env(safe-area-inset-bottom))] pt-4">
         <h1 className="m-0 text-[24px] font-semibold leading-tight text-[#0F172A]">Pas de souci</h1>
         <p className="m-0 mt-1.5 text-[15px] text-[#64748B]">Donne-moi juste tes horaires moyens. Tu pourras ajouter ta photo plus tard.</p>
 
@@ -394,7 +394,7 @@ const ManualScreen: React.FC<{ initial?: { hoursPerDay: number; endMinutes: numb
         <div className="mt-1 flex justify-between text-[13px] text-[#64748B]"><span>3 h</span><span>10 h</span></div>
 
         <p className="m-0 mt-8 text-[16px] font-medium text-[#0F172A]">Tes cours finissent vers quelle heure ?</p>
-        <div className="mt-3 grid grid-cols-3 gap-2">
+        <div className="kb-stagger mt-3 grid grid-cols-3 gap-2">
           {END_CHOICES.map((m) => (
             <button key={m} type="button" onClick={() => setEnd(m)} aria-pressed={end === m}
               className={`h-12 rounded-2xl border text-[15px] font-medium transition-colors cursor-pointer ${end === m ? 'border-blue-600 bg-blue-50 text-blue-700' : 'border-slate-200 bg-slate-50 text-[#0F172A]'}`}>

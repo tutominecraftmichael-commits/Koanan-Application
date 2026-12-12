@@ -103,6 +103,7 @@ export const BurnoutOnboarding: React.FC<BurnoutOnboardingProps> = ({ onOpenLogi
     markOnboardingInProgress(false);
   };
 
+  const screen = (() => {
   if (step === 'edt') {
     return <EdtStep initial={week} onLogin={onOpenLogin} onDone={(w) => { setWeek(w); setStep('questions'); }} />;
   }
@@ -173,6 +174,10 @@ export const BurnoutOnboarding: React.FC<BurnoutOnboardingProps> = ({ onOpenLogi
       onRegistered={finish}
     />
   );
+  })();
+
+  // Toujours en clair (même si l'appli est en mode nuit) ; la clé rejoue les animations à chaque étape
+  return <div key={step} className="kb-light">{screen}</div>;
 };
 
 export default BurnoutOnboarding;

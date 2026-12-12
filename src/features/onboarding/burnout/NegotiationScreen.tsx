@@ -14,7 +14,7 @@ import {
   applyCard, consequenceOf, effectiveSleep, finalizeRhythm, proposals, revisionHoursOf, scoreOf, windowLabel,
   type CardId, type NegotiatedRhythm, type NegotiationContext, type Proposal, type Rhythm,
 } from '../../../lib/burnout/negotiation';
-import { BurnoutRing } from './BurnoutRing';
+import { AnimatedNumber, BurnoutRing } from './BurnoutRing';
 
 type NegEvent =
   | { type: 'card'; id: CardId; option: string; title: string }
@@ -51,12 +51,14 @@ const GainPill: React.FC<{ gain: number }> = ({ gain }) => (
 const ProposalCard: React.FC<{
   card: Proposal;
   expanded: boolean;
+  /** 'accept' : la carte part vers le haut en vert ; 'refuse' : elle s'efface */
+  leaving?: 'accept' | 'refuse' | null;
   onOption: (key: string) => void;
   onAccept: () => void;
   onRefuse: () => void;
   onToggle: () => void;
-}> = ({ card, expanded, onOption, onAccept, onRefuse, onToggle }) => (
-  <li className="kb-screen rounded-2xl border border-slate-200 bg-white p-4">
+}> = ({ card, expanded, leaving = null, onOption, onAccept, onRefuse, onToggle }) => (
+  <li className={`rounded-2xl border p-4 transition-colors duration-200 ${leaving === 'accept' ? 'kb-leave-up border-emerald-300 bg-emerald-50' : leaving === 'refuse' ? 'kb-leave border-slate-200 bg-white' : 'border-slate-200 bg-white'}`}>
     <div className="flex items-start justify-between gap-3">
       <p className="m-0 text-[16px] font-semibold leading-snug text-[#0F172A]">{card.title}</p>
       <GainPill gain={card.gain} />
@@ -166,10 +168,21 @@ export const NegotiationScreen: React.FC<{
     }
   };
 
-  const accept = (card: Proposal) => {
+  // La carte joue sa sortie (240 ms) avant que la liste ne change
+  const [leaving, setLeaving] = useState<{ id: CardId; action: 'accept' | 'refuse' } | null>(null);
+  const leave = (id: CardId, action: 'accept' | 'refuse', then: () => void) => {
+    if (leaving) return;
+    setLeaving({ id, action });
+    window.setTimeout(() => { setLeaving(null); then(); }, 240);
+  };
+  const accept = (card: Proposal) => leave(card.id, 'accept', () => {
     setExpanded(null);
     commit([...events, { type: 'card', id: card.id, option: card.option, title: card.title }]);
-  };
+  });
+  const refuse = (card: Proposal) => leave(card.id, 'refuse', () => {
+    setRefused((s) => [...s, card.id]);
+    setExpanded(null);
+  });
   const undo = (index: number) => commit(events.filter((_, i) => i !== index));
 
   const sleep = effectiveSleep(rhythm, ctx);
@@ -180,14 +193,14 @@ export const NegotiationScreen: React.FC<{
       {/* En-tête fixe : risque en direct */}
       <div className="fixed inset-x-0 top-0 z-30 border-b border-slate-100 bg-white/95 pt-[env(safe-area-inset-top)] backdrop-blur">
         <div className="mx-auto flex max-w-md items-center gap-3 px-5 py-2.5">
-          <BurnoutRing score={score} size={52} stroke={6} durationMs={300} fontSize={14} />
+          <BurnoutRing score={score} size={52} stroke={6} durationMs={650} fontSize={14} />
           <div className="min-w-0 flex-1">
             <p className="m-0 text-[12px] font-medium uppercase tracking-[0.08em] text-[#64748B]">Ton risque de surcharge</p>
             <p className="m-0 text-[18px] font-semibold tabular-nums text-[#0F172A]">
               {delta === 0 ? (
-                <span style={{ color: ZONE_STYLE[zoneOf(score)].color }}>{score} %</span>
+                <span style={{ color: ZONE_STYLE[zoneOf(score)].color, transition: 'color 400ms' }}><AnimatedNumber value={score} durationMs={650} /> %</span>
               ) : (
-                <>{initialScore} % <span className="text-[#64748B]">→</span> <span style={{ color: ZONE_STYLE[zoneOf(score)].color }}>{score} %</span></>
+                <>{initialScore} % <span className="text-[#64748B]">→</span> <span style={{ color: ZONE_STYLE[zoneOf(score)].color, transition: 'color 400ms' }}><AnimatedNumber value={score} startFrom={initialScore} durationMs={650} /> %</span></>
               )}
             </p>
           </div>
@@ -199,7 +212,7 @@ export const NegotiationScreen: React.FC<{
         </div>
       </div>
 
-      <div className="mx-auto max-w-md px-5 pb-36 pt-[calc(env(safe-area-inset-top)+5.5rem)]">
+      <div className="kb-stagger mx-auto max-w-md px-5 pb-36 pt-[calc(env(safe-area-inset-top)+5.5rem)]">
         <h1 className="m-0 text-[24px] font-semibold leading-tight text-[#0F172A]">On l’ajuste ensemble</h1>
         <p className="m-0 mt-1.5 text-[14.5px] text-[#64748B]">Accepte, refuse ou modifie chaque proposition. Rien n’est imposé.</p>
 
@@ -207,15 +220,16 @@ export const NegotiationScreen: React.FC<{
           <p role="status" className="kb-screen m-0 mt-4 rounded-xl bg-red-50 px-3.5 py-2.5 text-[14px] font-medium text-red-700">{frPunct(consequence)}</p>
         )}
 
-        <ul className="m-0 mt-5 list-none space-y-3 p-0">
+        <ul className="kb-stagger m-0 mt-5 list-none space-y-3 p-0">
           {cards.map((c) => (
             <ProposalCard
               key={c.id}
               card={c}
               expanded={expanded === c.id}
+              leaving={leaving?.id === c.id ? leaving.action : null}
               onOption={(key) => setChoices((s) => ({ ...s, [c.id]: key }))}
               onAccept={() => accept(c)}
-              onRefuse={() => { setRefused((s) => [...s, c.id]); setExpanded(null); }}
+              onRefuse={() => refuse(c)}
               onToggle={() => setExpanded((x) => (x === c.id ? null : c.id))}
             />
           ))}
@@ -253,7 +267,7 @@ export const NegotiationScreen: React.FC<{
             <h2 className="m-0 text-[13px] font-medium uppercase tracking-[0.08em] text-[#64748B]">Accepté</h2>
             <ul className="m-0 mt-2 list-none space-y-1.5 p-0">
               {accepted.map(({ e, gain, i }) => (
-                <li key={i} className="flex items-center gap-2.5 rounded-xl border border-slate-200 px-3.5 py-2.5">
+                <li key={i} className="kb-pop flex items-center gap-2.5 rounded-xl border border-slate-200 px-3.5 py-2.5">
                   <Check className="h-4 w-4 shrink-0 text-emerald-600" strokeWidth={3} />
                   <span className="min-w-0 flex-1 text-[14px] leading-snug text-[#0F172A]">{(e as Extract<NegEvent, { type: 'card' }>).title}</span>
                   {gain !== 0 && <GainPill gain={gain} />}
@@ -266,15 +280,15 @@ export const NegotiationScreen: React.FC<{
       </div>
 
       {toast && (
-        <div className="kb-screen fixed inset-x-0 bottom-28 z-40 flex justify-center px-5" role="status">
-          <div className="flex items-center gap-2.5 rounded-2xl border border-emerald-200 bg-white py-2 pl-2 pr-4 shadow-lg">
-            <KonanMascot pose="done" size={40} />
+        <div className="fixed inset-x-0 bottom-28 z-40 flex justify-center px-5" role="status">
+          <div className="kb-toast flex items-center gap-2.5 rounded-2xl border border-emerald-200 bg-white py-2 pl-2 pr-4 shadow-lg">
+            <span className="kb-mascot-in inline-flex" style={{ animationDelay: '120ms' }}><KonanMascot pose="done" size={40} /></span>
             <span className="text-[14.5px] font-medium text-[#0F172A]">Là, ton rythme devient tenable.</span>
           </div>
         </div>
       )}
 
-      <div className="fixed inset-x-0 bottom-0 z-30 border-t border-slate-100 bg-white/95 px-5 pb-[max(1rem,env(safe-area-inset-bottom))] pt-3 backdrop-blur">
+      <div className="kb-dock fixed inset-x-0 bottom-0 z-30 border-t border-slate-100 bg-white/95 px-5 pb-[max(1rem,env(safe-area-inset-bottom))] pt-3 backdrop-blur">
         <div className="mx-auto max-w-md">
           <button type="button" onClick={() => onValidate(finalizeRhythm(rhythm, ctx, initialScore))} className="h-14 w-full rounded-2xl bg-blue-600 text-[16px] font-semibold text-white transition-colors hover:bg-blue-700 active:bg-blue-800 cursor-pointer">
             Valider mon rythme

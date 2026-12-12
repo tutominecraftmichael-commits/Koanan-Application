@@ -124,9 +124,9 @@ export const HabitQuestions: React.FC<{
     const next = { ...answers, [key]: value } as HabitAnswers;
     setAnswers(next);
     setTouched((s) => new Set(s).add(key));
-    // Laisser voir la sélection un court instant, puis passer à la question suivante
+    // La sélection reste visible pendant que la question s'efface, puis la suivante entre
     setLeaving(true);
-    window.setTimeout(() => { setLeaving(false); goNext(next); }, 180);
+    window.setTimeout(() => { setLeaving(false); goNext(next); }, 300);
   };
 
   const back = () => {
@@ -149,17 +149,17 @@ export const HabitQuestions: React.FC<{
         <div className="h-1 flex-1 overflow-hidden rounded-full bg-slate-100" role="progressbar" aria-valuemin={0} aria-valuemax={QUESTIONS.length} aria-valuenow={index + 1} aria-label={`Question ${index + 1} sur ${QUESTIONS.length}`}>
           <div
             className="h-full w-full origin-left rounded-full bg-blue-600"
-            style={{ transform: `scaleX(${(index + 1) / QUESTIONS.length})`, transition: 'transform 300ms cubic-bezier(0.22, 1, 0.36, 1)' }}
+            style={{ transform: `scaleX(${(index + 1) / QUESTIONS.length})`, transition: 'transform 500ms cubic-bezier(0.22, 1, 0.36, 1)' }}
           />
         </div>
         <span className="w-10 shrink-0 text-right text-[12px] tabular-nums text-[#64748B]">{index + 1}/{QUESTIONS.length}</span>
       </div>
 
-      <div key={index} className="kb-screen mx-auto flex w-full max-w-md flex-1 flex-col px-5 pb-[max(1rem,env(safe-area-inset-bottom))] pt-8">
+      <div key={index} className={`${leaving ? 'kb-leave' : 'kb-stagger'} mx-auto flex w-full max-w-md flex-1 flex-col px-5 pb-[max(1rem,env(safe-area-inset-bottom))] pt-8`}>
         <h1 className="m-0 text-[22px] font-semibold leading-snug text-[#0F172A]">{q.title}</h1>
 
         {q.kind === 'choice' ? (
-          <div className="mt-7 space-y-2.5">
+          <div className="kb-stagger mt-7 space-y-2.5">
             {q.options.map((opt) => {
               const selected = touched.has(q.key) && answers[q.key] === opt.value;
               return (

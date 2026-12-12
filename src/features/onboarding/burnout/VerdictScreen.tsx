@@ -57,7 +57,7 @@ export const VerdictScreen: React.FC<{
         )}
 
         <div className="mt-6 flex flex-col items-center">
-          <BurnoutRing score={breakdown.score} startFrom={0} size={208} stroke={14} durationMs={1200} onDone={() => setRevealed(true)} />
+          <BurnoutRing score={breakdown.score} startFrom={0} size={208} stroke={14} durationMs={1700} pop onDone={() => setRevealed(true)} />
           <p
             className="m-0 mt-4 text-[17px] font-semibold"
             style={{ color: style.color, opacity: revealed ? 1 : 0, transform: revealed ? 'none' : 'translate3d(0,6px,0)', transition: 'opacity 260ms cubic-bezier(0.22,1,0.36,1), transform 260ms cubic-bezier(0.22,1,0.36,1)' }}
@@ -66,9 +66,10 @@ export const VerdictScreen: React.FC<{
           </p>
         </div>
 
-        <div style={{ opacity: revealed ? 1 : 0, transform: revealed ? 'none' : 'translate3d(0,10px,0)', transition: 'opacity 300ms cubic-bezier(0.22,1,0.36,1) 80ms, transform 300ms cubic-bezier(0.22,1,0.36,1) 80ms' }}>
+        {revealed && (
+        <div className="kb-stagger">
           <div className="mt-5 flex items-center gap-3">
-            <KonanMascot pose={healthy ? 'done' : 'encourage'} size={52} />
+            <span className="kb-mascot-in inline-flex" style={{ animationDelay: '120ms' }}><KonanMascot pose={healthy ? 'done' : 'encourage'} size={52} /></span>
             <p className="m-0 flex-1 rounded-2xl rounded-tl-sm bg-slate-50 px-3.5 py-2.5 text-[14.5px] text-[#0F172A]">{REACTION[zone]}</p>
           </div>
 
@@ -76,7 +77,7 @@ export const VerdictScreen: React.FC<{
             <p className="m-0 text-[13px] font-medium uppercase tracking-[0.08em] text-[#64748B]">
               {healthy ? 'Pour aller encore mieux' : 'Ce qui pèse le plus'}
             </p>
-            <ul key={causesKey} className="kb-screen m-0 mt-2.5 list-none space-y-2 p-0">
+            <ul key={causesKey} className="kb-stagger m-0 mt-2.5 list-none space-y-2 p-0">
               {(healthy ? optimisationTips(breakdown) : causes.slice(0, 3)).map((text, i) => (
                 <li key={i} className="flex gap-2.5 rounded-xl border border-slate-200 bg-white px-3.5 py-3 text-[14.5px] leading-snug text-[#0F172A]">
                   <span className="mt-[7px] h-1.5 w-1.5 shrink-0 rounded-full" style={{ background: style.color }} />
@@ -87,16 +88,19 @@ export const VerdictScreen: React.FC<{
             {causesLoading && !healthy && <p className="m-0 mt-2 text-[12.5px] text-[#64748B]">KONAN affine son analyse…</p>}
           </div>
         </div>
+        )}
 
-        <div className="mt-auto pt-6">
+        <div className="mt-auto min-h-[5rem] pt-6">
+          {revealed && (
           <button
             type="button"
-            disabled={!revealed}
+            style={{ animationDelay: '420ms' }}
             onClick={healthy ? onContinue : onNegotiate}
-            className="h-14 w-full rounded-2xl bg-blue-600 text-[16px] font-semibold text-white transition-[background-color,opacity] hover:bg-blue-700 active:bg-blue-800 disabled:opacity-0 cursor-pointer"
+            className="kb-screen h-14 w-full rounded-2xl bg-blue-600 text-[16px] font-semibold text-white hover:bg-blue-700 active:bg-blue-800 cursor-pointer"
           >
             {healthy ? 'Continuer' : 'Faire baisser mon risque ensemble'}
           </button>
+          )}
         </div>
       </div>
     </div>

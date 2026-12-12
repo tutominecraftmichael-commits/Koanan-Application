@@ -45,11 +45,11 @@ export const ClassStep: React.FC<{
           <ArrowLeft className="h-5 w-5" />
         </button>
       </div>
-      <div className="kb-screen mx-auto flex w-full max-w-md flex-1 flex-col px-5 pb-32 pt-3">
+      <div className="kb-stagger mx-auto flex w-full max-w-md flex-1 flex-col px-5 pb-32 pt-3">
         <h1 className="m-0 text-[26px] font-semibold leading-tight text-[#0F172A]">Tu es en quelle classe ?</h1>
         <p className="m-0 mt-2 text-[15px] leading-snug text-[#64748B]">Pour te donner les bonnes matières et le programme de ta série.</p>
 
-        <div className="mt-6 space-y-4">
+        <div className="kb-stagger mt-6 space-y-4">
           {LYCEE.map((row) => (
             <div key={row.level}>
               <p className="m-0 mb-2 text-[13px] font-medium uppercase tracking-[0.08em] text-[#64748B]">{row.level}</p>
@@ -74,7 +74,7 @@ export const ClassStep: React.FC<{
               Université
             </button>
             {uni && (
-              <ul className="kb-screen m-0 mt-2 list-none space-y-2 p-0">
+              <ul className="kb-stagger m-0 mt-2 list-none space-y-2 p-0">
                 {UNIVERSITE.map((u) => (
                   <li key={u.id}>
                     <button
@@ -108,7 +108,7 @@ export const ClassStep: React.FC<{
         </label>
       </div>
 
-      <div className="fixed inset-x-0 bottom-0 z-30 border-t border-slate-100 bg-white/95 px-5 pb-[max(1rem,env(safe-area-inset-bottom))] pt-3 backdrop-blur">
+      <div className="kb-dock fixed inset-x-0 bottom-0 z-30 border-t border-slate-100 bg-white/95 px-5 pb-[max(1rem,env(safe-area-inset-bottom))] pt-3 backdrop-blur">
         <div className="mx-auto max-w-md">
           <button
             type="button"
