@@ -59,7 +59,7 @@ export function optimisationTips(b: BurnoutBreakdown): string[] {
   };
   const order: BurnoutFactorId[] = (['sleep', 'late', 'load', 'pauses', 'decompression'] as BurnoutFactorId[])
     .filter((f) => b[f] > 0)
-    .sort((x, y) => b[y] / FACTOR_MAX[y] - b[x] / FACTOR_MAX[x]);
+    .sort((x, y) => b[y] - b[x] || b[y] / FACTOR_MAX[y] - b[x] / FACTOR_MAX[x]);
   const tips = order.map((f) => byFactor[f]);
   if (tips.length < 2) tips.push('Commence chaque soir par la matière du cours du lendemain : c’est là que ta révision rapporte le plus.');
   return tips.slice(0, 2);

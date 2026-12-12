@@ -105,9 +105,6 @@ import { CandleCelebration } from './features/v2/CandleCelebration';
 import { BreakSuggestion } from './features/v2/BreakSuggestion';
 // Onglet EDT (refonte 2026-12-09) : grille de la semaine, import photo, révisions dans les heures libres
 const TimetableV2 = lazyView(() => import('./features/v2/TimetableV2').then(m => m.TimetableV2));
-// Accueil anti-burnout (2026-12-12), en construction : aperçu avec « ?accueil=nouveau »
-const BurnoutOnboarding = lazyView(() => import('./features/onboarding/burnout/BurnoutOnboarding').then(m => m.BurnoutOnboarding));
-const PREVIEW_NEW_ONBOARDING = typeof window !== 'undefined' && new URLSearchParams(window.location.search).get('accueil') === 'nouveau';
 import { recordPlanLesson } from './lib/studyOrganizer';
 import { SuperProActivationModal } from './components/pro/SuperProActivationModal';
 import { KonanPlusActivationModal } from './components/plus/KonanPlusActivationModal';
@@ -119,7 +116,8 @@ import { KonanPlusGroupModal } from './components/plus/KonanPlusGroupModal';
 // (l'appli démarre ainsi avec ~1 Mo au lieu de ~10 Mo de code). Les cours guidés (≈ 7 Mo)
 // ne sont téléchargés qu'à l'ouverture d'une séance.
 import { DashboardOverview } from './features/dashboard/DashboardOverview';
-import { DuolingoOnboarding } from './features/onboarding/DuolingoOnboarding'; // premier écran de tous : chargé tout de suite
+// Accueil anti-burnout (2026-12-12) : premier écran de tous, chargé tout de suite (remplace l'ancien accueil)
+import { BurnoutOnboarding } from './features/onboarding/burnout/BurnoutOnboarding';
 import { ViewLoader, ViewErrorBoundary, lazyView, prefetchViews } from './components/common/ViewLoader';
 import { tryResolveGradeLevel, canonicalGradeLevel, shouldLaunchInteractiveTutor, matchSubjectToStemCurriculum, studentClassLabel } from './lib/curriculum/curriculumMatcher';
 import { isExamPrepOpenFor } from './lib/featureFlags';
@@ -372,8 +370,9 @@ export function App() {
   }, [serverTier, state.planTier, state.userAccount?.planTier]);
 
   // Méthode de travail AUTOMATIQUE (fondateur, 2026-12-12 : « on ne doit pas changer, c'est appliqué automatiquement ») :
-  // pause de 5 min proposée toutes les 25 min, pour tout le monde ; l'ancien choix de l'EDT n'est plus lu.
-  useEffect(() => { setWorkRhythm('pomodoro'); }, []);
+  // pause de 5 min toutes les 25 min ; SAUF si l'élève a choisi 50/10 à l'accueil anti-burnout (son choix s'applique).
+  const negotiatedPause = state.preferences?.burnoutPlan?.pauseStyle;
+  useEffect(() => { setWorkRhythm(negotiatedPause === 'blocks_50_10' ? 'blocks_50_10' : 'pomodoro'); }, [negotiatedPause]);
 
   // Unified display name
   const effectiveStudentName = (state.userAccount?.isLoggedIn && state.userAccount?.name)
@@ -2232,6 +2231,8 @@ export function App() {
           country: effectiveCountry,
           // Un nouvel emploi du temps ne change pas le rythme choisi dans « Mes séances »
           v2Organizer: payload.preferences.v2Organizer || prev.preferences?.v2Organizer,
+          // ... ni le rythme négocié à l'accueil anti-burnout
+          burnoutPlan: payload.preferences.burnoutPlan || prev.preferences?.burnoutPlan,
         },
         studySessions: sanitizedSessions,
         logs: [],
@@ -3073,30 +3074,13 @@ export function App() {
           />
         )}
 
-        {/* Parcours d'Onboarding Immersif & Animé Style Duolingo (Page d'accueil épurée) */}
+        {/* Accueil anti-burnout : emploi du temps, 5 questions, verdict, négociation, classe, semaine, inscription */}
         {activeView === 'landing' && authPending && !state.userAccount?.isLoggedIn && <ViewLoader />}
-        {activeView === 'landing' && !authPending && PREVIEW_NEW_ONBOARDING && (
-          <BurnoutOnboarding onExit={() => { window.location.search = ''; }} />
-        )}
-        {activeView === 'landing' && !authPending && !PREVIEW_NEW_ONBOARDING && (
-          <DuolingoOnboarding
-            currentUser={state.userAccount?.isLoggedIn ? state.userAccount : null}
+        {activeView === 'landing' && !authPending && (
+          <BurnoutOnboarding
             onOpenLogin={() => setActiveView('auth')}
-            onOpenAdmin={canOpenAdmin ? () => setActiveView('admin') : undefined}
-            onLoginSuccess={(user) => {
-              handleLoginSuccess(user);
-            }}
-            onComplete={({ subjects, classSlots, preferences, studySessions, planTier, openSubscription }) => {
-              handleApplyExtractedSchedule({
-                subjects,
-                classSlots,
-                preferences,
-                studySessions,
-                planTier,
-              });
-              // Pro choisi à l'accueil alors que le paiement est ouvert : fiche de paiement (Pro n'est plus offert)
-              if (openSubscription) setIsSubscriptionOpen(true);
-            }}
+            onLoginSuccess={(user) => { handleLoginSuccess(user); }}
+            onComplete={(payload) => { handleApplyExtractedSchedule(payload); }}
           />
         )}
 
@@ -3290,6 +3274,7 @@ export function App() {
               onOpenHomework={openHomeworkPage}
               onToast={(m) => showToast(m, 5000)}
               canExplain={effectivePlanTier === 'pro' || effectivePlanTier === 'plus'}
+              rhythmPlan={state.preferences?.burnoutPlan}
             />
           ) : (
             <div className="text-center py-16 space-y-4">
@@ -4021,17 +4006,11 @@ export function App() {
         </div>
       )}
 
-      {/* Footer: affiché UNIQUEMENT sur la page d'accueil (première page) */}
-      {activeView === 'landing' && (
-        <footer className="border-t border-slate-200 dark:border-slate-900 py-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] text-center text-xs text-slate-500 dark:text-slate-400 bg-white/60 dark:bg-slate-950/60 mt-auto px-4 space-y-1">
-          <p>KONAN - Anti-Burnout & Product Engineering d'Excellence</p>
-          <p className="text-slate-600 dark:text-slate-300 font-medium">Conçu et développé par Christ Michaël Boni</p>
-        </footer>
-      )}
+      {/* Pied de page de la première page : affiché par l'accueil anti-burnout lui-même (écran « Montre-moi ta semaine ») */}
 
       {/*  PWA Universal Mobile & Desktop Install Prompt (jamais pendant un cours : rien ne doit distraire l'élève) */}
       {/* Accueil anti-burnout : rien ne doit couvrir le bouton principal en bas d'écran */}
-      {activeView !== 'tutor' && !(activeView === 'landing' && PREVIEW_NEW_ONBOARDING) && <PwaInstallPromptModal />}
+      {activeView !== 'tutor' && activeView !== 'landing' && <PwaInstallPromptModal />}
     </div>
 
   );

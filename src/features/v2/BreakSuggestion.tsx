@@ -107,7 +107,7 @@ export const BreakSuggestion: React.FC<Props> = ({ userId, suppressed = false })
     ? 'Il se fait tard et les erreurs s’enchaînent : c’est souvent la fatigue. Une pause de 5 min ?'
     : nudge.method === 'pomodoro'
       ? `${nudge.minutes} min de travail : c’est le moment de ta pause de ${nudge.pause} min.`
-      : nudge.method === 'time_blocking'
+      : nudge.method === 'time_blocking' || nudge.method === 'blocks_50_10'
         ? `Bloc de ${nudge.minutes} min terminé : prends ta pause de ${nudge.pause} min.`
         : `Ça fait ${nudge.minutes} min que tu travailles sans t’arrêter. Une petite pause aide à retenir.`;
   const pauseLabel = nudge.reason === 'long' ? nudge.pause : 5;

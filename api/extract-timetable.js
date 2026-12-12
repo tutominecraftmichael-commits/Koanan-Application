@@ -16,6 +16,7 @@ import { loadLocalEnvIfPresent } from './_env.js';
 import { normalizeMime, stripDataUrlPrefix } from './_timetablePrompt.js';
 import { extractTimetable } from './_timetableExtract.js';
 import { realDocumentType } from './_fileCheck.js';
+import { sanitizeDiagnosticInput, writeBurnoutDiagnostic } from './_burnoutDiagnostic.js';
 
 // ~3 Mo de fichier (en base64). Au-delà, Vercel refuse de toute façon les corps de plus de 4,5 Mo.
 const MAX_BASE64_CHARS = 4_200_000;
@@ -92,13 +93,6 @@ export default async function handler(req, res) {
     });
   }
 
-  if (isRateLimited(clientIp(req))) {
-    return sendJson(res, 429, {
-      error: 'RATE_LIMITED',
-      message: 'Trop de lectures en peu de temps. Réessayez dans quelques minutes.',
-    });
-  }
-
   let body;
   try {
     body = await readJsonBody(req);
@@ -107,6 +101,26 @@ export default async function handler(req, res) {
       return sendJson(res, 413, { error: 'FILE_TOO_LARGE', message: 'Fichier trop lourd (3 Mo maximum).' });
     }
     return sendJson(res, 400, { error: 'BAD_REQUEST', message: 'Requête invalide.' });
+  }
+
+  // Accueil anti-burnout : diagnostic du verdict (ici pour ne pas dépasser le nombre de fonctions Vercel)
+  if (body?.action === 'burnout-diagnostic') {
+    if (isRateLimited(`diag:${clientIp(req)}`)) {
+      return sendJson(res, 429, { error: 'RATE_LIMITED', message: 'Trop de demandes. Réessaie dans quelques minutes.' });
+    }
+    const facts = sanitizeDiagnosticInput(body.facts);
+    if (!facts) return sendJson(res, 400, { error: 'BAD_REQUEST', message: 'Requête invalide.' });
+    const result = await writeBurnoutDiagnostic(facts, { apiKey });
+    return result.causes
+      ? sendJson(res, 200, { causes: result.causes })
+      : sendJson(res, 503, { error: 'DIAGNOSTIC_UNAVAILABLE', message: 'Diagnostic indisponible.' });
+  }
+
+  if (isRateLimited(clientIp(req))) {
+    return sendJson(res, 429, {
+      error: 'RATE_LIMITED',
+      message: 'Trop de lectures en peu de temps. Réessayez dans quelques minutes.',
+    });
   }
 
   const fileBase64 = typeof body?.fileBase64 === 'string' ? body.fileBase64 : '';

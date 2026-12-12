@@ -238,5 +238,6 @@ export function localCauses(inputs: BurnoutInputs, b: BurnoutBreakdown, loads: S
   if (b.decompression > 0) {
     items.push({ pts: b.decompression, max: FACTOR_MAX.decompression, text: 'Tu reprends le travail juste après les cours : sans vraie coupure, la fatigue de la journée s’ajoute à tes révisions.' });
   }
-  return items.sort((x, y) => y.pts / y.max - x.pts / x.max || y.pts - x.pts).map((x) => x.text);
+  // Ce qui pèse le plus = le plus de points dans le score (à égalité : le facteur le plus « au maximum »)
+  return items.sort((x, y) => y.pts - x.pts || y.pts / y.max - x.pts / x.max).map((x) => x.text);
 }

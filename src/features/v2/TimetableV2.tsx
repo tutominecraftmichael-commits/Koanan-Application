@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { BookOpen, Camera, ChevronRight, ClipboardList, MapPin, Plus, User, X, Trash2 } from 'lucide-react';
-import type { ClassSlot, DayOfWeek, Subject } from '../../types';
+import type { BurnoutPlan, ClassSlot, DayOfWeek, Subject } from '../../types';
 import type { CurriculumGradeLevel } from '../../lib/curriculum/types';
 import type { SubjectCardModel } from '../../lib/curriculum/mastery';
 import { localYmd } from '../../lib/curriculum/reviewMemory';
@@ -38,6 +38,8 @@ interface Props {
   onToast?: (message: string) => void;
   /** Explication à KONÉ (Feynman) proposée à la fin de chaque leçon : KONAN Pro / Plus. */
   canExplain?: boolean;
+  /** Rythme validé à l'accueil anti-burnout (créneau du soir, méthode de pause) */
+  rhythmPlan?: BurnoutPlan;
 }
 
 /** Devoirs notés (tous), relus quand un devoir change. */
@@ -65,7 +67,7 @@ const hh = (t: string) => { const m = toMinutes(t); return m === null ? t : `${M
 
 const card = 'rounded-xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900';
 
-export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlots, isDemoMode, onUploadSchedule, onOpenSubject, onSaveTimetable, onOpenHomework, onToast, canExplain }) => {
+export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlots, isDemoMode, onUploadSchedule, onOpenSubject, onSaveTimetable, onOpenHomework, onToast, canExplain, rhythmPlan }) => {
   const today = localYmd();
   const todayIdx = weekdayOf(today);
   const weekStart = addDays(today, -todayIdx);
@@ -288,7 +290,7 @@ export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlo
       <section className={`${card} px-4 py-3.5`} aria-label="Ta méthode de travail">
         <h2 className="text-[15px] font-bold text-slate-900 dark:text-white">Ta méthode de travail</h2>
         <p className="mt-1.5 text-[13.5px] leading-relaxed text-slate-700 dark:text-slate-300">
-          Appliquée automatiquement dans chaque leçon : révision espacée des questions ratées, rappel actif en fin de leçon, pause de 5 min proposée toutes les 25 min.
+          Appliquée automatiquement dans chaque leçon : révision espacée des questions ratées, rappel actif en fin de leçon, {rhythmPlan?.pauseStyle === 'blocks_50_10' ? 'pause de 10 min proposée toutes les 50 min' : 'pause de 5 min proposée toutes les 25 min'}.
           {canExplain ? ' Avec Pro, tu peux aussi expliquer la leçon à KONÉ à la fin.' : ''}
         </p>
       </section>

@@ -1,31 +1,57 @@
 /**
- * ACCUEIL ANTI-BURNOUT (spécification du fondateur, 2026-12-12) : remplacera l'ancien parcours d'accueil.
+ * ACCUEIL ANTI-BURNOUT (spécification du fondateur, 2026-12-12) : le parcours des nouveaux élèves.
  * Étapes : 1. emploi du temps · 2. 5 questions · 3. verdict · 4. négociation ·
- * 5. classe, planning et inscription (lot D).
+ * 5. classe → aperçu de la semaine → inscription.
  * Le score est calculé sur le téléphone (lib/burnout) à partir de la vraie semaine de cours.
- * Aperçu : ouvrir l'appli avec « ?accueil=nouveau ».
+ * Gemini n'est appelé que 2 fois : lecture de l'emploi du temps, puis phrases du diagnostic.
  */
-import React, { useMemo, useState } from 'react';
-import { computeBurnout, formatClock, formatHours, heavyDaysSchoolHours, localCauses } from '../../../lib/burnout/burnoutScore';
-import { baseRhythm, finalizeRhythm, windowLabel, type NegotiatedRhythm, type NegotiationContext } from '../../../lib/burnout/negotiation';
+import React, { useEffect, useMemo, useState } from 'react';
+import { computeBurnout, heavyDaysSchoolHours, localCauses, zoneOf } from '../../../lib/burnout/burnoutScore';
+import { baseRhythm, finalizeRhythm, type NegotiatedRhythm, type NegotiationContext } from '../../../lib/burnout/negotiation';
+import { toBurnoutPlan } from '../../../lib/burnout/weekPlan';
+import { PROGRAM_COUNTRY } from '../../../lib/country';
+import { setCurriculumCountry } from '../../../lib/curriculum/subjectVisibility';
+import type { CurriculumGradeLevel } from '../../../lib/curriculum/types';
+import type { UserAccount } from '../../../types';
+import { ClassStep } from './ClassStep';
+import { fetchDiagnostic } from './diagnostic';
 import { EdtStep } from './EdtStep';
 import { HabitQuestions, type HabitAnswers } from './HabitQuestions';
 import { NegotiationScreen } from './NegotiationScreen';
+import { PlanPreview } from './PlanPreview';
+import { SignupStep, markOnboardingInProgress } from './SignupStep';
 import { VerdictScreen } from './VerdictScreen';
 import { inputsFromAnswers, usualSchoolEnd, weekLoads, type SchoolWeek } from './model';
+import {
+  PENDING_ONBOARDING_PAYLOAD_KEY, buildOnboardingPayload, detectGrade, gradeLabel, weekSubjects,
+  type OnboardingPayload,
+} from './payload';
 
-type Step = 'edt' | 'questions' | 'verdict' | 'negotiation' | 'next';
+type Step = 'edt' | 'questions' | 'verdict' | 'negotiation' | 'class' | 'preview' | 'signup';
 
-export const BurnoutOnboarding: React.FC<{ onExit?: () => void }> = ({ onExit }) => {
+export interface BurnoutOnboardingProps {
+  /** Élève qui a déjà un compte : page de connexion */
+  onOpenLogin: () => void;
+  /** Compte créé : l'appli l'ouvre (confidentialité, sauvegarde) */
+  onLoginSuccess: (profile: UserAccount) => void;
+  /** Matières, cours et rythme négocié, appliqués à l'appli */
+  onComplete: (payload: OnboardingPayload) => void;
+}
+
+export const BurnoutOnboarding: React.FC<BurnoutOnboardingProps> = ({ onOpenLogin, onLoginSuccess, onComplete }) => {
   const [step, setStep] = useState<Step>('edt');
   const [week, setWeek] = useState<SchoolWeek | null>(null);
   const [answers, setAnswers] = useState<HabitAnswers | null>(null);
   const [rhythm, setRhythm] = useState<NegotiatedRhythm | null>(null);
+  const [cameFrom, setCameFrom] = useState<'verdict' | 'negotiation'>('negotiation');
+  const [grade, setGrade] = useState<CurriculumGradeLevel | null>(null);
+  const [country, setCountry] = useState(PROGRAM_COUNTRY);
+  const [diag, setDiag] = useState<{ key: string; causes: string[] | null; loading: boolean } | null>(null);
 
   const loads = useMemo(() => weekLoads(week), [week]);
   const schoolHours = useMemo(() => heavyDaysSchoolHours(loads), [loads]);
   const inputs = useMemo(() => (answers ? inputsFromAnswers(answers, schoolHours) : null), [answers, schoolHours]);
-  const breakdown = inputs ? computeBurnout(inputs) : null;
+  const breakdown = useMemo(() => (inputs ? computeBurnout(inputs) : null), [inputs]);
   const causes = inputs && breakdown ? localCauses(inputs, breakdown, week?.mode === 'photo' ? loads : []) : [];
 
   const ctx = useMemo<NegotiationContext | null>(() => {
@@ -43,8 +69,42 @@ export const BurnoutOnboarding: React.FC<{ onExit?: () => void }> = ({ onExit })
   }, [answers, inputs, loads, week]);
   const base = useMemo(() => (answers ? baseRhythm(answers) : null), [answers]);
 
+  // Diagnostic écrit par l'IA (seulement si le rythme n'est pas sain) ; sinon les causes locales restent
+  const diagKey = inputs && breakdown && zoneOf(breakdown.score) !== 'healthy' ? JSON.stringify(inputs) : null;
+  useEffect(() => {
+    if (!diagKey || !inputs || !breakdown || !ctx) return;
+    let alive = true;
+    setDiag({ key: diagKey, causes: null, loading: true });
+    fetchDiagnostic(inputs, breakdown, ctx.manualWeek ? [] : loads, ctx.firstClass)
+      .then((c) => { if (alive) setDiag({ key: diagKey, causes: c, loading: false }); });
+    return () => { alive = false; };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [diagKey]);
+  const aiCauses = diag && diag.key === diagKey ? diag : null;
+
+  // Chaque étape s'ouvre en haut de l'écran (sinon le défilement de l'écran précédent est gardé)
+  useEffect(() => { window.scrollTo(0, 0); }, [step]);
+
+  // Matières et cours (aperçu), classe proposée d'après l'emploi du temps
+  const content = useMemo(() => (grade ? weekSubjects(week, grade, country) : null), [week, grade, country]);
+  const plan = useMemo(() => (rhythm ? toBurnoutPlan(rhythm) : null), [rhythm]);
+  const suggestedGrade = useMemo(() => {
+    if (week?.mode !== 'photo') return null;
+    return detectGrade(`${week.chosenClass || ''} ${week.schedule.rawText || ''} ${week.schedule.fileName || ''}`);
+  }, [week]);
+
+  const finish = async (profile: UserAccount) => {
+    if (!plan || !grade) return;
+    const payload = await buildOnboardingPayload({ week, grade, country, plan, studentName: profile.name });
+    try { sessionStorage.setItem(PENDING_ONBOARDING_PAYLOAD_KEY, JSON.stringify(payload)); } catch { /* stockage indisponible */ }
+    // Même ordre que l'ancien accueil : l'appli lit d'abord le parcours enregistré, puis l'applique
+    onLoginSuccess(profile);
+    onComplete(payload);
+    markOnboardingInProgress(false);
+  };
+
   if (step === 'edt') {
-    return <EdtStep initial={week} onBack={onExit} onDone={(w) => { setWeek(w); setStep('questions'); }} />;
+    return <EdtStep initial={week} onLogin={onOpenLogin} onDone={(w) => { setWeek(w); setStep('questions'); }} />;
   }
 
   if (step === 'questions' || !answers || !breakdown || !ctx || !base) {
@@ -61,9 +121,11 @@ export const BurnoutOnboarding: React.FC<{ onExit?: () => void }> = ({ onExit })
     return (
       <VerdictScreen
         breakdown={breakdown}
-        causes={causes}
+        causes={aiCauses?.causes || causes}
+        causesKey={aiCauses?.causes ? 'ia' : 'local'}
+        causesLoading={Boolean(aiCauses?.loading)}
         onNegotiate={() => setStep('negotiation')}
-        onContinue={() => { setRhythm(finalizeRhythm(base, ctx, breakdown.score)); setStep('next'); }}
+        onContinue={() => { setRhythm(finalizeRhythm(base, ctx, breakdown.score)); setCameFrom('verdict'); setStep('class'); }}
       />
     );
   }
@@ -74,25 +136,42 @@ export const BurnoutOnboarding: React.FC<{ onExit?: () => void }> = ({ onExit })
         base={base}
         ctx={ctx}
         initialScore={breakdown.score}
-        onValidate={(r) => { setRhythm(r); setStep('next'); }}
+        onValidate={(r) => { setRhythm(r); setCameFrom('negotiation'); setStep('class'); }}
       />
     );
   }
 
-  // Lot D : classe, planning, inscription
+  if (step === 'class' || !grade || !content || !plan) {
+    return (
+      <ClassStep
+        initialGrade={grade || suggestedGrade}
+        initialCountry={country}
+        onBack={() => setStep(cameFrom)}
+        onDone={(g, c) => { setGrade(g); setCountry(c); setCurriculumCountry(c); setStep('preview'); }}
+      />
+    );
+  }
+
+  if (step === 'preview') {
+    return (
+      <PlanPreview
+        plan={plan}
+        subjects={content.subjects}
+        slots={content.slots}
+        grade={grade}
+        onBack={() => setStep('class')}
+        onContinue={() => setStep('signup')}
+      />
+    );
+  }
+
   return (
-    <div className="flex min-h-[100dvh] flex-col items-center justify-center gap-3 bg-white px-6 text-center">
-      <p className="m-0 text-[17px] font-semibold text-[#0F172A]">Rythme validé : {rhythm?.score ?? breakdown.score} %</p>
-      {rhythm && (
-        <p className="m-0 text-[14px] text-[#64748B]">
-          Révision {windowLabel(rhythm.start, rhythm.end)} · coucher {formatClock(rhythm.bedtime)} · {formatHours((rhythm.end - rhythm.start) / 60)}
-        </p>
-      )}
-      <p className="m-0 text-[14px] text-[#64748B]">Classe, planning et inscription : prochain lot.</p>
-      <button type="button" onClick={() => setStep('negotiation')} className="h-12 rounded-2xl border border-slate-200 px-5 text-[15px] font-semibold text-blue-600 cursor-pointer">
-        Revenir à la négociation
-      </button>
-    </div>
+    <SignupStep
+      academicLevel={gradeLabel(grade)}
+      onBack={() => setStep('preview')}
+      onLogin={onOpenLogin}
+      onRegistered={finish}
+    />
   );
 };
 

@@ -30,7 +30,7 @@ const clock = (hhmm: string) => {
 // ---------------------------------------------------------------------------------------------
 // En-tête commun
 // ---------------------------------------------------------------------------------------------
-const TopBar: React.FC<{ onBack?: () => void; label?: string }> = ({ onBack, label }) => (
+const TopBar: React.FC<{ onBack?: () => void; label?: string; right?: React.ReactNode }> = ({ onBack, label, right }) => (
   <div className="flex items-center gap-2 px-4 pt-[max(0.75rem,env(safe-area-inset-top))]">
     {onBack ? (
       <button type="button" onClick={onBack} aria-label="Retour" className="flex h-10 w-10 items-center justify-center rounded-xl text-[#64748B] hover:bg-slate-100 cursor-pointer">
@@ -38,6 +38,7 @@ const TopBar: React.FC<{ onBack?: () => void; label?: string }> = ({ onBack, lab
       </button>
     ) : <span className="h-10 w-10" />}
     {label && <span className="text-[13px] font-medium text-[#64748B]">{label}</span>}
+    {right && <div className="ml-auto">{right}</div>}
   </div>
 );
 
@@ -52,7 +53,8 @@ const ImportScreen: React.FC<{
   onManual: () => void;
   onDemo?: () => void;
   onBack?: () => void;
-}> = ({ format, error, onFormat, onFile, onManual, onDemo, onBack }) => {
+  onLogin?: () => void;
+}> = ({ format, error, onFormat, onFile, onManual, onDemo, onBack, onLogin }) => {
   const cameraRef = useRef<HTMLInputElement>(null);
   const fileRef = useRef<HTMLInputElement>(null);
   const take = (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -62,7 +64,14 @@ const ImportScreen: React.FC<{
   };
   return (
     <div className="flex min-h-[100dvh] flex-col bg-white">
-      <TopBar onBack={onBack} />
+      <TopBar
+        onBack={onBack}
+        right={onLogin && (
+          <button type="button" onClick={onLogin} className="h-10 rounded-xl px-3 text-[14px] font-semibold text-blue-600 hover:bg-blue-50 cursor-pointer">
+            J’ai déjà un compte
+          </button>
+        )}
+      />
       <div className="kb-screen mx-auto flex w-full max-w-md flex-1 flex-col px-5 pb-[max(1rem,env(safe-area-inset-bottom))] pt-4">
         <h1 className="m-0 text-[26px] font-semibold leading-tight text-[#0F172A]">Montre-moi ta semaine</h1>
         <p className="m-0 mt-2 text-[15px] leading-snug text-[#64748B]">Une photo de ton emploi du temps suffit. Je lis tes cours pour voir tes journées les plus lourdes.</p>
@@ -105,6 +114,11 @@ const ImportScreen: React.FC<{
           {onDemo && (
             <button type="button" onClick={onDemo} className="mt-1 block w-full text-[12px] text-slate-400 cursor-pointer">Exemple de test (développement)</button>
           )}
+          {/* Pied de page de la première page (auparavant dans App) */}
+          <footer className="mt-5 space-y-0.5 border-t border-slate-100 pt-3 text-[11.5px] text-slate-400">
+            <p className="m-0">KONAN - Anti-Burnout & Product Engineering d'Excellence</p>
+            <p className="m-0 font-medium text-[#64748B]">Conçu et développé par Christ Michaël Boni</p>
+          </footer>
         </div>
       </div>
     </div>
@@ -403,8 +417,10 @@ const ManualScreen: React.FC<{ initial?: { hoursPerDay: number; endMinutes: numb
 export const EdtStep: React.FC<{
   initial?: SchoolWeek | null;
   onBack?: () => void;
+  /** Élève qui a déjà un compte : page de connexion */
+  onLogin?: () => void;
   onDone: (week: SchoolWeek) => void;
-}> = ({ initial, onBack, onDone }) => {
+}> = ({ initial, onBack, onLogin, onDone }) => {
   const [screen, setScreen] = useState<Screen>(initial?.mode === 'photo' ? 'review' : initial?.mode === 'manual' ? 'manual' : 'import');
   const [format, setFormat] = useState<EdtFormat>(initial?.mode === 'photo' ? initial.format : 'scolaire');
   const [error, setError] = useState('');
@@ -470,6 +486,7 @@ export const EdtStep: React.FC<{
       onManual={() => setScreen('manual')}
       onDemo={import.meta.env.DEV ? () => start(async () => { await new Promise((r) => setTimeout(r, 2500)); return demoEdt(); }) : undefined}
       onBack={onBack}
+      onLogin={onLogin}
     />
   );
 };

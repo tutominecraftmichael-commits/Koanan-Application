@@ -21,9 +21,11 @@ export const VerdictScreen: React.FC<{
   causes: string[];
   /** Vrai tant que l'IA rédige le diagnostic (les causes locales restent affichées) */
   causesLoading?: boolean;
+  /** Change quand les causes de l'IA remplacent les causes locales (fondu) */
+  causesKey?: string;
   onNegotiate: () => void;
   onContinue: () => void;
-}> = ({ breakdown, causes, causesLoading = false, onNegotiate, onContinue }) => {
+}> = ({ breakdown, causes, causesLoading = false, causesKey = 'local', onNegotiate, onContinue }) => {
   const [revealed, setRevealed] = useState(false);
   const [showInfo, setShowInfo] = useState(false);
   const zone = zoneOf(breakdown.score);
@@ -74,7 +76,7 @@ export const VerdictScreen: React.FC<{
             <p className="m-0 text-[13px] font-medium uppercase tracking-[0.08em] text-[#64748B]">
               {healthy ? 'Pour aller encore mieux' : 'Ce qui pèse le plus'}
             </p>
-            <ul className="m-0 mt-2.5 list-none space-y-2 p-0">
+            <ul key={causesKey} className="kb-screen m-0 mt-2.5 list-none space-y-2 p-0">
               {(healthy ? optimisationTips(breakdown) : causes.slice(0, 3)).map((text, i) => (
                 <li key={i} className="flex gap-2.5 rounded-xl border border-slate-200 bg-white px-3.5 py-3 text-[14.5px] leading-snug text-[#0F172A]">
                   <span className="mt-[7px] h-1.5 w-1.5 shrink-0 rounded-full" style={{ background: style.color }} />
@@ -82,7 +84,7 @@ export const VerdictScreen: React.FC<{
                 </li>
               ))}
             </ul>
-            {causesLoading && !healthy && <p className="m-0 mt-2 text-[12.5px] text-[#64748B]">KONAN affine son analyse avec ton emploi du temps…</p>}
+            {causesLoading && !healthy && <p className="m-0 mt-2 text-[12.5px] text-[#64748B]">KONAN affine son analyse…</p>}
           </div>
         </div>
 
