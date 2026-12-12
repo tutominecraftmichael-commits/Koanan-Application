@@ -136,14 +136,14 @@ export const HomeV2: React.FC<Props> = ({
               </p>
             )}
             <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={chapter.percent} aria-label="Maîtrise du chapitre">
-              <div className="h-full rounded-full bg-blue-700 dark:bg-blue-500" style={{ width: `${chapter.percent}%` }} />
+              <div className="h-full rounded-full bg-blue-600 dark:bg-blue-500" style={{ width: `${chapter.percent}%` }} />
             </div>
             <p className="mt-1.5 text-[12.5px] text-slate-600 dark:text-slate-400">Chapitre {chapter.number} maîtrisé à {chapter.percent} %</p>
             {point ? (
               <button
                 type="button"
                 onClick={() => launch(point.id)}
-                className="mt-4 w-full rounded-lg bg-blue-700 py-3.5 text-[16px] font-semibold text-white hover:bg-blue-800 dark:bg-blue-600 dark:hover:bg-blue-500 cursor-pointer"
+                className="mt-4 w-full rounded-lg bg-blue-600 py-3.5 text-[16px] font-semibold text-white hover:bg-blue-700 dark:bg-blue-600 dark:hover:bg-blue-500 cursor-pointer"
               >
                 {started ? 'Continuer la leçon' : 'Commencer la leçon'}
               </button>
@@ -151,7 +151,7 @@ export const HomeV2: React.FC<Props> = ({
             <button
               type="button"
               onClick={() => onOpenSubject(card.key)}
-              className="mt-2 w-full py-2 text-[14px] font-semibold text-blue-700 hover:underline dark:text-blue-400 cursor-pointer"
+              className="mt-2 w-full py-2 text-[14px] font-semibold text-blue-600 hover:underline dark:text-blue-400 cursor-pointer"
             >
               Voir toutes les leçons du chapitre
             </button>
@@ -165,7 +165,7 @@ export const HomeV2: React.FC<Props> = ({
             <button
               type="button"
               onClick={() => setProfOpen(true)}
-              className="mt-4 w-full rounded-lg bg-blue-700 py-3.5 text-[16px] font-semibold text-white hover:bg-blue-800 dark:bg-blue-600 dark:hover:bg-blue-500 cursor-pointer"
+              className="mt-4 w-full rounded-lg bg-blue-600 py-3.5 text-[16px] font-semibold text-white hover:bg-blue-700 dark:bg-blue-600 dark:hover:bg-blue-500 cursor-pointer"
             >
               Répondre
             </button>
@@ -178,7 +178,7 @@ export const HomeV2: React.FC<Props> = ({
         <div className="flex items-baseline justify-between gap-3">
           <h2 className="text-[15px] font-bold text-slate-900 dark:text-white">Prochain devoir</h2>
           {onOpenSchedule && (
-            <button type="button" onClick={onOpenSchedule} className="text-[13px] font-semibold text-blue-700 hover:underline dark:text-blue-400 cursor-pointer">
+            <button type="button" onClick={onOpenSchedule} className="text-[13px] font-semibold text-blue-600 hover:underline dark:text-blue-400 cursor-pointer">
               Mes devoirs
             </button>
           )}
@@ -209,7 +209,7 @@ export const HomeV2: React.FC<Props> = ({
             disabled={!onOpenSchedule}
             className="mt-2 flex w-full items-center gap-3 text-left cursor-pointer disabled:cursor-default"
           >
-            <CalendarPlus className="h-5 w-5 shrink-0 text-blue-700 dark:text-blue-400" aria-hidden="true" />
+            <CalendarPlus className="h-5 w-5 shrink-0 text-blue-600 dark:text-blue-400" aria-hidden="true" />
             <span className="text-[13.5px] text-slate-700 dark:text-slate-300">
               Un devoir ou une interro à venir ? Note-le dans l’EDT : KONAN prépare ton plan de révision.
             </span>

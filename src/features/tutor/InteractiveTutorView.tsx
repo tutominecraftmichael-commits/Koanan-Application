@@ -1291,7 +1291,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
           type="button"
           disabled={shortBreakLeftSec > 0}
           onClick={() => setShortBreakEndsAt(null)}
-          className="w-full h-12 rounded-lg font-semibold bg-blue-700 hover:bg-blue-800 text-white disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer"
+          className="w-full h-12 rounded-lg font-semibold bg-blue-600 hover:bg-blue-700 text-white disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer"
         >
           {shortBreakLeftSec > 0 ? 'Pause en cours…' : 'Reprendre la leçon'}
         </button>
@@ -1323,7 +1323,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
           <button
             type="button"
             onClick={() => { try { soundFX.playClick(); } catch {} setShowQuitConfirm(false); }}
-            className="w-full h-12 rounded-lg bg-blue-700 hover:bg-blue-800 text-white font-semibold cursor-pointer"
+            className="w-full h-12 rounded-lg bg-blue-600 hover:bg-blue-700 text-white font-semibold cursor-pointer"
           >
             Continuer la leçon
           </button>
@@ -1348,7 +1348,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
           <p className="text-[14px] text-slate-700 dark:text-slate-300">Le plus dur, c’était de commencer. Tu continues la leçon ?</p>
         </div>
         <div className="grid gap-2">
-          <button type="button" onClick={() => setShowKickPrompt(false)} className="w-full h-12 rounded-lg bg-blue-700 hover:bg-blue-800 text-white font-semibold cursor-pointer">
+          <button type="button" onClick={() => setShowKickPrompt(false)} className="w-full h-12 rounded-lg bg-blue-600 hover:bg-blue-700 text-white font-semibold cursor-pointer">
             Je continue
           </button>
           <button type="button" onClick={onExit} className="w-full h-11 rounded-lg text-slate-700 dark:text-slate-300 font-semibold text-[14px] hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer">
@@ -1383,7 +1383,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
             try { soundFX.playClick(); } catch {}
             onExit();
           }}
-          className="w-full h-12 rounded-lg bg-blue-700 hover:bg-blue-800 text-white font-semibold text-[15px] transition-colors cursor-pointer"
+          className="w-full h-12 rounded-lg bg-blue-600 hover:bg-blue-700 text-white font-semibold text-[15px] transition-colors cursor-pointer"
         >
           Retour à l’accueil
         </button>
@@ -1777,7 +1777,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
               onClick={() => selectedChapter && handleConfirmInitialChapter(selectedChapter.id)}
               className={`px-6 py-2.5 rounded-xl font-black text-xs transition-all flex items-center gap-2 ${
                 selectedChapter !== null
-                  ? 'bg-blue-700 hover:bg-blue-800 text-white cursor-pointer'
+                  ? 'bg-blue-600 hover:bg-blue-700 text-white cursor-pointer'
                   : 'bg-slate-200 dark:bg-slate-800 text-slate-400 dark:text-slate-500 cursor-not-allowed border border-slate-300 dark:border-slate-700'
               }`}
             >
@@ -2058,11 +2058,11 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
           <button
             type="button"
             onClick={() => setShowChapterSelector(true)}
-            className="inline-flex items-center gap-2 text-left text-[13.5px] font-medium text-slate-700 hover:text-blue-700 dark:text-slate-300 dark:hover:text-blue-300 cursor-pointer"
+            className="inline-flex items-center gap-2 text-left text-[13.5px] font-medium text-slate-700 hover:text-blue-600 dark:text-slate-300 dark:hover:text-blue-300 cursor-pointer"
             title="Changer de chapitre"
           >
             <span>Chapitre {currentItem.chapterOrder} : <MathRenderer text={currentItem.chapterTitle} /></span>
-            <span className="text-[12.5px] text-blue-700 underline dark:text-blue-400">Changer</span>
+            <span className="text-[12.5px] text-blue-600 underline dark:text-blue-400">Changer</span>
           </button>
           <p className="text-[12.5px] font-semibold uppercase tracking-[0.06em] text-slate-600 dark:text-slate-400">
             Leçon {currentItem.pointIndexInChapter + 1} sur {currentItem.totalPointsInChapter}
@@ -2117,7 +2117,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                 startLearningAt(0, currentPoint, Boolean(currentItem?.isReview));
               })();
             }}
-            className="w-full h-12 rounded-lg bg-blue-700 hover:bg-blue-800 text-white dark:bg-blue-600 dark:hover:bg-blue-500 text-[16px] font-semibold cursor-pointer flex items-center justify-center gap-2"
+            className="w-full h-12 rounded-lg bg-blue-600 hover:bg-blue-700 text-white dark:bg-blue-600 dark:hover:bg-blue-500 text-[16px] font-semibold cursor-pointer flex items-center justify-center gap-2"
           >
             <span>Commencer la leçon</span>
             <ArrowRight className="w-5 h-5" aria-hidden="true" />
@@ -2211,7 +2211,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
           </span>
         </div>
         <div className="mt-2.5 h-1 w-full rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden" role="progressbar" aria-valuemin={0} aria-valuemax={barTotal} aria-valuenow={barDone} aria-label="Avancement de la leçon">
-          <div className="h-full rounded-full bg-blue-700 dark:bg-blue-500 transition-[width] duration-300" style={{ width: `${Math.min(100, Math.max(0, (barDone / barTotal) * 100))}%` }} />
+          <div className="h-full rounded-full bg-blue-600 dark:bg-blue-500 transition-[width] duration-300" style={{ width: `${Math.min(100, Math.max(0, (barDone / barTotal) * 100))}%` }} />
         </div>
         {/* Séance de plusieurs leçons, méthode en cours, chrono : une ligne discrète */}
         {(sessionLessonTotal > 1 || phase === 'warmup' || phase === 'recall' || phase === 'catchup' || pomodoroPill) && (
@@ -2352,7 +2352,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                 ].filter(Boolean).join('\n').slice(0, 1800);
                 onNotUnderstood({ matiere: subjectTitle, notion: point?.title || subjectTitle, reference });
               }}
-              className="w-full flex items-center justify-center gap-2 min-h-[44px] px-4 rounded-lg text-blue-700 dark:text-blue-400 text-[14px] font-semibold hover:bg-blue-50 dark:hover:bg-blue-950/30 cursor-pointer"
+              className="w-full flex items-center justify-center gap-2 min-h-[44px] px-4 rounded-lg text-blue-600 dark:text-blue-400 text-[14px] font-semibold hover:bg-blue-50 dark:hover:bg-blue-950/30 cursor-pointer"
             >
               <HelpCircle className="w-4 h-4" strokeWidth={2} aria-hidden="true" /> Je ne comprends pas : demander à KONÉ
             </button>
@@ -2391,7 +2391,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                 ? 'border-dashed border-slate-300 dark:border-white/25 text-transparent'
                 : isAnswerChecked
                   ? (isAnswerCorrect ? 'border-emerald-500 bg-emerald-50 text-emerald-800 dark:bg-emerald-400/15 dark:text-emerald-200' : 'border-orange-400 bg-orange-50 text-orange-800 dark:bg-orange-400/15 dark:text-orange-200 line-through')
-                  : 'border-blue-700 bg-blue-50 text-blue-900 dark:border-blue-400 dark:bg-blue-400/15 dark:text-blue-100';
+                  : 'border-blue-600 bg-blue-50 text-blue-900 dark:border-blue-400 dark:bg-blue-400/15 dark:text-blue-100';
               return (
                 <div className="space-y-4">
                   <div className="rounded-lg border border-slate-200 bg-white px-4 py-4 text-[16px] font-medium leading-[2.1] text-slate-900 dark:border-slate-800 dark:bg-slate-900 dark:text-white">
@@ -2444,7 +2444,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                       : isAnswerChecked
                         ? 'border-slate-200 bg-white text-slate-500 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-500'
                         : isSelected
-                          ? 'border-blue-700 bg-blue-50 text-blue-900 dark:border-blue-400 dark:bg-blue-400/15 dark:text-blue-100'
+                          ? 'border-blue-600 bg-blue-50 text-blue-900 dark:border-blue-400 dark:bg-blue-400/15 dark:text-blue-100'
                           : 'border-slate-300 bg-white text-slate-900 hover:border-blue-400 dark:border-slate-700 dark:bg-slate-900 dark:text-white';
                   return (
                     <button
@@ -2498,14 +2498,14 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                     : isAnswerChecked
                     ? 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 text-slate-500 dark:text-slate-500'
                     : isSelected
-                    ? 'bg-blue-50 dark:bg-blue-400/[0.12] border-blue-700 dark:border-blue-400 text-slate-900 dark:text-white font-medium'
+                    ? 'bg-blue-50 dark:bg-blue-400/[0.12] border-blue-600 dark:border-blue-400 text-slate-900 dark:text-white font-medium'
                     : 'bg-white dark:bg-slate-900 border-slate-300 dark:border-slate-700 text-slate-900 dark:text-white hover:border-blue-400 dark:hover:border-blue-400/60';
                   const key = isRight
                     ? 'bg-emerald-600 dark:bg-emerald-400 text-white dark:text-[#052E1F] border-transparent'
                     : isWrongPick
                     ? 'bg-orange-500 text-white border-transparent'
                     : isSelected && !isAnswerChecked
-                    ? 'bg-blue-700 text-white border-transparent'
+                    ? 'bg-blue-600 text-white border-transparent'
                     : 'border-slate-300 dark:border-white/20 text-slate-500 dark:text-slate-400';
                   return (
                     <button
@@ -2535,7 +2535,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                 onClick={handleVerifyAnswer}
                 className={`w-full h-12 rounded-lg text-[16px] font-semibold transition-colors flex items-center justify-center select-none ${
                   selectedOptionIndex !== null
-                    ? 'bg-blue-700 hover:bg-blue-800 text-white dark:bg-blue-600 dark:hover:bg-blue-500 cursor-pointer'
+                    ? 'bg-blue-600 hover:bg-blue-700 text-white dark:bg-blue-600 dark:hover:bg-blue-500 cursor-pointer'
                     : 'bg-slate-100 dark:bg-slate-900 text-slate-500 dark:text-slate-500 border border-slate-200 dark:border-slate-800 cursor-not-allowed'
                 }`}
               >
@@ -2591,7 +2591,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                   <button
                     type="button"
                     onClick={handleContinueAfterFeedback}
-                    className="w-full h-12 rounded-lg text-[16px] font-semibold cursor-pointer flex items-center justify-center gap-2 select-none bg-blue-700 hover:bg-blue-800 text-white dark:bg-blue-600 dark:hover:bg-blue-500"
+                    className="w-full h-12 rounded-lg text-[16px] font-semibold cursor-pointer flex items-center justify-center gap-2 select-none bg-blue-600 hover:bg-blue-700 text-white dark:bg-blue-600 dark:hover:bg-blue-500"
                   >
                     {label}
                   </button>
@@ -2697,7 +2697,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                 <p className="text-[13.5px] text-slate-700 dark:text-slate-300 leading-relaxed">
                   Explique la notion avec tes mots, à l’oral ou par écrit. KONÉ te dit si c’est juste, clair et complet.
                 </p>
-                <button type="button" onClick={() => setPhase('feynman')} className="w-full h-11 rounded-lg border border-blue-700 dark:border-blue-400 text-blue-700 dark:text-blue-300 text-[14px] font-semibold hover:bg-blue-50 dark:hover:bg-blue-950/30 flex items-center justify-center gap-2 cursor-pointer">
+                <button type="button" onClick={() => setPhase('feynman')} className="w-full h-11 rounded-lg border border-blue-600 dark:border-blue-400 text-blue-600 dark:text-blue-300 text-[14px] font-semibold hover:bg-blue-50 dark:hover:bg-blue-950/30 flex items-center justify-center gap-2 cursor-pointer">
                   <Mic className="w-4 h-4" aria-hidden="true" /> J’explique (environ 1 minute)
                 </button>
               </div>
@@ -2707,7 +2707,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
               <button
                 type="button"
                 onClick={afterShine(handleContinueToNextLesson)}
-                className="w-full h-12 rounded-lg bg-blue-700 hover:bg-blue-800 text-white dark:bg-blue-600 dark:hover:bg-blue-500 text-[16px] font-semibold flex items-center justify-center gap-2 cursor-pointer"
+                className="w-full h-12 rounded-lg bg-blue-600 hover:bg-blue-700 text-white dark:bg-blue-600 dark:hover:bg-blue-500 text-[16px] font-semibold flex items-center justify-center gap-2 cursor-pointer"
               >
                 {currentItem.isLastPointOfChapter && !currentItem.isReview
                   ? 'Continuer'

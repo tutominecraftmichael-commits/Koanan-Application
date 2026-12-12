@@ -18,7 +18,7 @@ export const tierLabel = (t?: string) => (t === 'pro' ? 'Pro' : t === 'plus' ? '
 // KONAN sérieux (2026-12-12) : noms sans reflet doré ni multicolore, formule en bleu sobre
 const nameTone = (_t?: string, _limited?: boolean) => 'text-slate-900 dark:text-white';
 const tierTone = (t?: string) =>
-  t === 'plus' || t === 'pro' ? 'text-blue-700 dark:text-blue-300' : 'text-slate-600 dark:text-slate-300';
+  t === 'plus' || t === 'pro' ? 'text-blue-600 dark:text-blue-300' : 'text-slate-600 dark:text-slate-300';
 const fr = (n?: number) => (n ?? 0).toLocaleString('fr-FR');
 
 /** Photo de l'élève (ou ses initiales). La photo des autres n'arrive que pour les amis (serveur). */
@@ -69,7 +69,7 @@ const DuoStat: React.FC<{ value: string; label: string }> = ({ value, label }) =
 );
 
 /** Bouton blanc sobre (bordure grise, texte bleu). */
-const raisedButton = 'inline-flex items-center justify-center gap-2 rounded-xl border border-slate-200 bg-white font-semibold text-blue-700 transition-colors hover:bg-slate-50 dark:border-white/10 dark:bg-slate-900 dark:text-blue-300 dark:hover:bg-slate-800 cursor-pointer disabled:opacity-50';
+const raisedButton = 'inline-flex items-center justify-center gap-2 rounded-xl border border-slate-200 bg-white font-semibold text-blue-600 transition-colors hover:bg-slate-50 dark:border-white/10 dark:bg-slate-900 dark:text-blue-300 dark:hover:bg-slate-800 cursor-pointer disabled:opacity-50';
 
 /**
  * En-tête de profil sobre (KONAN sérieux, 2026-12-12) : croix et réglages, photo ronde (ou initiales),
@@ -138,7 +138,7 @@ const ProfileHero: React.FC<{
                 type="button"
                 disabled={busy}
                 onClick={() => fileRef.current?.click()}
-                className="mt-2.5 inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1 text-[13px] font-semibold text-blue-700 hover:bg-blue-50 dark:text-blue-300 dark:hover:bg-blue-500/10 cursor-pointer disabled:opacity-50"
+                className="mt-2.5 inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1 text-[13px] font-semibold text-blue-600 hover:bg-blue-50 dark:text-blue-300 dark:hover:bg-blue-500/10 cursor-pointer disabled:opacity-50"
               >
                 <Camera className="h-4 w-4" /> {busy ? 'Je prépare la photo…' : photo ? 'Changer ma photo' : 'Ajouter une photo'}
               </button>
@@ -215,7 +215,7 @@ const RelationActions: React.FC<{ card: FriendCard; onChanged: () => void; compa
     <div className="space-y-1.5">
       <div className="flex flex-wrap gap-2">
         {relation === 'none' && card.canRequest !== false && (
-          <button type="button" disabled={busy} onClick={() => run(() => sendFriendRequest(card.konanId), 'Demande d’ami envoyée ! Il/elle la verra dans sa cloche.', 'outgoing')} className={compact ? `${btn} bg-blue-700 hover:bg-blue-800 text-white dark:bg-blue-600 dark:hover:bg-blue-500` : `${raisedButton} h-12 w-full text-[15px]`}>
+          <button type="button" disabled={busy} onClick={() => run(() => sendFriendRequest(card.konanId), 'Demande d’ami envoyée ! Il/elle la verra dans sa cloche.', 'outgoing')} className={compact ? `${btn} bg-blue-600 hover:bg-blue-700 text-white dark:bg-blue-600 dark:hover:bg-blue-500` : `${raisedButton} h-12 w-full text-[15px]`}>
             <UserPlus className={compact ? 'w-4 h-4' : 'w-5 h-5'} /> {compact ? 'Demander en ami' : 'Ajouter en ami'}
           </button>
         )}
@@ -251,7 +251,7 @@ const RelationActions: React.FC<{ card: FriendCard; onChanged: () => void; compa
           </>
         )}
       </div>
-      {msg && <p className="m-0 text-center text-xs font-semibold text-blue-700 dark:text-blue-300">{msg}</p>}
+      {msg && <p className="m-0 text-center text-xs font-semibold text-blue-600 dark:text-blue-300">{msg}</p>}
     </div>
   );
 };
@@ -557,7 +557,7 @@ export const ProfilePage: React.FC<ProfilePageProps> = (props) => {
               <MenuItem
                 icon={isLight ? <Moon className="w-[18px] h-[18px]" /> : <Sun className="w-[18px] h-[18px]" />}
                 label="Mode Jour / Mode Nuit"
-                detail={<span className="text-xs font-semibold text-blue-700 dark:text-blue-300">{isLight ? 'Mode Jour' : 'Mode Nuit'}</span>}
+                detail={<span className="text-xs font-semibold text-blue-600 dark:text-blue-300">{isLight ? 'Mode Jour' : 'Mode Nuit'}</span>}
                 onClick={toggleTheme}
               />
               <MenuItem
@@ -627,7 +627,7 @@ export const ProfilePage: React.FC<ProfilePageProps> = (props) => {
                 <button
                   type="submit"
                   disabled={sendingDirect || searching || !search.trim()}
-                  className="h-11 px-4 rounded-xl bg-blue-700 hover:bg-blue-800 text-white dark:bg-blue-600 dark:hover:bg-blue-500 font-semibold text-sm cursor-pointer disabled:opacity-50 inline-flex items-center justify-center gap-1.5"
+                  className="h-11 px-4 rounded-xl bg-blue-600 hover:bg-blue-700 text-white dark:bg-blue-600 dark:hover:bg-blue-500 font-semibold text-sm cursor-pointer disabled:opacity-50 inline-flex items-center justify-center gap-1.5"
                 >
                   <UserPlus className="w-4 h-4" />
                   <span>{sendingDirect ? 'Envoi…' : 'Envoyer une demande d’ami'}</span>
@@ -698,7 +698,7 @@ export const ProfilePage: React.FC<ProfilePageProps> = (props) => {
             {/* Carte indiquant le nombre d'amis dans la Confidentialité */}
             <div className="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-white/[0.08] flex items-center justify-between gap-3">
               <div className="flex items-center gap-3">
-                <span className="w-10 h-10 rounded-xl bg-blue-50 text-blue-700 dark:bg-blue-500/10 dark:text-blue-300 flex items-center justify-center shrink-0">
+                <span className="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 dark:bg-blue-500/10 dark:text-blue-300 flex items-center justify-center shrink-0">
                   <Users className="w-5 h-5" />
                 </span>
                 <div>
@@ -729,7 +729,7 @@ export const ProfilePage: React.FC<ProfilePageProps> = (props) => {
                   aria-label="Recevoir des demandes d’ami"
                   onClick={() => updateAllowRequests(!allowRequests)}
                   className={`relative inline-flex h-7 w-12 shrink-0 items-center rounded-full transition-colors cursor-pointer ${
-                    allowRequests ? 'bg-blue-700 dark:bg-blue-500' : 'bg-slate-300 dark:bg-slate-700'
+                    allowRequests ? 'bg-blue-600 dark:bg-blue-500' : 'bg-slate-300 dark:bg-slate-700'
                   }`}
                 >
                   <span
@@ -749,7 +749,7 @@ export const ProfilePage: React.FC<ProfilePageProps> = (props) => {
                         key={value}
                         type="button"
                         onClick={() => updateVisibility(value)}
-                        className={`h-11 rounded-xl text-sm font-extrabold cursor-pointer border transition-colors ${active ? 'bg-blue-700 text-white border-blue-700 dark:bg-blue-600 dark:border-blue-600' : 'bg-slate-50 text-slate-700 border-slate-200 hover:border-blue-300 dark:bg-white/[0.04] dark:text-slate-200 dark:border-white/10'}`}
+                        className={`h-11 rounded-xl text-sm font-extrabold cursor-pointer border transition-colors ${active ? 'bg-blue-600 text-white border-blue-600 dark:bg-blue-600 dark:border-blue-600' : 'bg-slate-50 text-slate-700 border-slate-200 hover:border-blue-300 dark:bg-white/[0.04] dark:text-slate-200 dark:border-white/10'}`}
                       >
                         {label}
                       </button>

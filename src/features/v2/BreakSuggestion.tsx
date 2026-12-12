@@ -91,7 +91,7 @@ export const BreakSuggestion: React.FC<Props> = ({ userId, suppressed = false })
           onClick={resume}
           className={`h-12 min-w-[200px] rounded-lg px-6 text-[15px] font-semibold cursor-pointer transition-colors ${
             done
-              ? 'bg-blue-700 text-white hover:bg-blue-800 dark:bg-blue-600 dark:hover:bg-blue-500'
+              ? 'bg-blue-600 text-white hover:bg-blue-700 dark:bg-blue-600 dark:hover:bg-blue-500'
               : 'border border-slate-300 bg-white text-slate-800 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800'
           }`}
         >
@@ -118,7 +118,7 @@ export const BreakSuggestion: React.FC<Props> = ({ userId, suppressed = false })
         <div className="min-w-0 flex-1">
           <p className="text-[14px] font-medium leading-snug text-slate-900 dark:text-slate-100">{text}</p>
           <div className="mt-2 flex gap-2">
-            <button type="button" onClick={startPause} className="min-h-[40px] rounded-lg bg-blue-700 px-3.5 text-[13.5px] font-semibold text-white hover:bg-blue-800 cursor-pointer">
+            <button type="button" onClick={startPause} className="min-h-[40px] rounded-lg bg-blue-600 px-3.5 text-[13.5px] font-semibold text-white hover:bg-blue-700 cursor-pointer">
               Pause {pauseLabel} min
             </button>
             <button type="button" onClick={() => setNudge(null)} className="min-h-[40px] rounded-lg px-3.5 text-[13.5px] font-semibold text-slate-700 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800 cursor-pointer">

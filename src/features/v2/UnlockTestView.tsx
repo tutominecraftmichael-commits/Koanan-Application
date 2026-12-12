@@ -99,7 +99,7 @@ export const UnlockTestView: React.FC<Props> = ({ test, onClose, onPassed, varia
         </button>
         <div className="h-1 flex-1 overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800">
           <div
-            className="h-full rounded-full bg-blue-700 transition-[width] duration-300 dark:bg-blue-500"
+            className="h-full rounded-full bg-blue-600 transition-[width] duration-300 dark:bg-blue-500"
             style={{ width: `${phase === 'intro' ? 0 : phase === 'result' ? 100 : ((idx + (answered ? 1 : 0)) / total) * 100}%` }}
           />
         </div>
@@ -231,7 +231,7 @@ export const UnlockTestView: React.FC<Props> = ({ test, onClose, onPassed, varia
       <div className="border-t border-slate-200 px-4 pt-3 pb-[max(1rem,env(safe-area-inset-bottom))] dark:border-slate-800">
         <div className="mx-auto w-full max-w-xl">
           {phase === 'intro' && (
-            <button type="button" onClick={() => { startedAt.current = Date.now(); setPhase('quiz'); }} className="h-12 w-full rounded-lg bg-blue-700 text-[16px] font-semibold text-white hover:bg-blue-800 dark:bg-blue-600 dark:hover:bg-blue-500 cursor-pointer">
+            <button type="button" onClick={() => { startedAt.current = Date.now(); setPhase('quiz'); }} className="h-12 w-full rounded-lg bg-blue-600 text-[16px] font-semibold text-white hover:bg-blue-700 dark:bg-blue-600 dark:hover:bg-blue-500 cursor-pointer">
               {errors ? 'Commencer' : 'Commencer le test'}
             </button>
           )}
@@ -240,14 +240,14 @@ export const UnlockTestView: React.FC<Props> = ({ test, onClose, onPassed, varia
               type="button"
               onClick={next}
               disabled={!answered}
-              className="flex h-12 w-full items-center justify-center gap-2 rounded-lg bg-blue-700 text-[16px] font-semibold text-white hover:bg-blue-800 disabled:bg-slate-100 disabled:text-slate-500 dark:bg-blue-600 dark:hover:bg-blue-500 dark:disabled:bg-slate-800 dark:disabled:text-slate-500 cursor-pointer disabled:cursor-default"
+              className="flex h-12 w-full items-center justify-center gap-2 rounded-lg bg-blue-600 text-[16px] font-semibold text-white hover:bg-blue-700 disabled:bg-slate-100 disabled:text-slate-500 dark:bg-blue-600 dark:hover:bg-blue-500 dark:disabled:bg-slate-800 dark:disabled:text-slate-500 cursor-pointer disabled:cursor-default"
             >
               {answered && isRight && <Check className="h-5 w-5" aria-hidden="true" />}
               {idx + 1 >= total ? 'Voir mon résultat' : 'Continuer'}
             </button>
           )}
           {phase === 'result' && (
-            <button type="button" onClick={onClose} className="h-12 w-full rounded-lg bg-blue-700 text-[16px] font-semibold text-white hover:bg-blue-800 dark:bg-blue-600 dark:hover:bg-blue-500 cursor-pointer">
+            <button type="button" onClick={onClose} className="h-12 w-full rounded-lg bg-blue-600 text-[16px] font-semibold text-white hover:bg-blue-700 dark:bg-blue-600 dark:hover:bg-blue-500 cursor-pointer">
               {errors ? 'Terminer' : practice ? 'Retour au devoir' : passed ? 'Voir le chapitre' : 'Retour aux chapitres'}
             </button>
           )}
@@ -264,7 +264,7 @@ export const UnlockTestView: React.FC<Props> = ({ test, onClose, onPassed, varia
               </p>
             </div>
             <div className="grid gap-2">
-              <button type="button" onClick={() => setConfirmQuit(false)} className="h-12 w-full rounded-lg bg-blue-700 font-semibold text-white hover:bg-blue-800 cursor-pointer">
+              <button type="button" onClick={() => setConfirmQuit(false)} className="h-12 w-full rounded-lg bg-blue-600 font-semibold text-white hover:bg-blue-700 cursor-pointer">
                 Continuer le test
               </button>
               <button type="button" onClick={onClose} className="h-12 w-full rounded-lg border border-slate-300 font-semibold text-slate-800 hover:bg-slate-50 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800 cursor-pointer">

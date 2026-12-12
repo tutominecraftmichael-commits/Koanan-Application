@@ -1250,7 +1250,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                   else onNavigate(item.id);
                 }}
                 className={`flex flex-col items-center justify-center gap-1 w-full h-full cursor-pointer transition-colors ${
-                  isActive ? 'text-blue-700 dark:text-blue-400 font-semibold' : 'text-slate-500 dark:text-slate-400 font-medium hover:text-slate-800 dark:hover:text-slate-200'
+                  isActive ? 'text-blue-600 dark:text-blue-400 font-semibold' : 'text-slate-500 dark:text-slate-400 font-medium hover:text-slate-800 dark:hover:text-slate-200'
                 }`}
               >
                 <Icon className="w-[22px] h-[22px]" strokeWidth={isActive ? 2.3 : 1.9} />

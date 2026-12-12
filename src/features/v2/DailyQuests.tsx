@@ -136,7 +136,7 @@ const QuestRow: React.FC<{ quest: QuestProgress; from?: number; animate?: boolea
         )}
         <div className="mt-1.5 flex items-center gap-2">
           <div className="relative h-2 flex-1 overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800" role="progressbar" aria-valuemin={0} aria-valuemax={quest.target} aria-valuenow={shown}>
-            {shown > 0 && <div className="absolute inset-y-0 left-0 rounded-full bg-blue-700 dark:bg-blue-500" style={{ width: `${percent}%` }} />}
+            {shown > 0 && <div className="absolute inset-y-0 left-0 rounded-full bg-blue-600 dark:bg-blue-500" style={{ width: `${percent}%` }} />}
           </div>
           <span className="min-w-[36px] shrink-0 whitespace-nowrap text-right text-[13px] font-semibold tabular-nums text-slate-600 dark:text-slate-400">
             {shown} / {quest.target}
@@ -188,7 +188,7 @@ export const DailyQuestsCard: React.FC<TimetableProps & { onImportSchedule?: () 
           onClick={() => { play(() => soundFX.playClick()); props.onImportSchedule?.(); }}
           className="mb-1 flex w-full items-center gap-3 rounded-lg border border-slate-200 bg-slate-50 px-3 py-2.5 text-left hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-800/60 dark:hover:bg-slate-800 cursor-pointer"
         >
-          <CalendarPlus className="h-5 w-5 shrink-0 text-blue-700 dark:text-blue-400" />
+          <CalendarPlus className="h-5 w-5 shrink-0 text-blue-600 dark:text-blue-400" />
           <span className="min-w-0 flex-1 text-[13px] font-semibold text-slate-700 dark:text-slate-200">
             Importe ton emploi du temps : ton programme suivra tes cours de demain
           </span>
@@ -242,7 +242,7 @@ export const DailyQuestsRecap: React.FC<TimetableProps & { onClose: () => void }
         <button
           type="button"
           onClick={close}
-          className="w-full rounded-lg bg-blue-700 py-3.5 text-[15px] font-semibold text-white hover:bg-blue-800 dark:bg-blue-600 dark:hover:bg-blue-500 cursor-pointer"
+          className="w-full rounded-lg bg-blue-600 py-3.5 text-[15px] font-semibold text-white hover:bg-blue-700 dark:bg-blue-600 dark:hover:bg-blue-500 cursor-pointer"
         >
           Continuer
         </button>

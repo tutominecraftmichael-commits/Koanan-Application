@@ -128,7 +128,7 @@ export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlo
               aria-label={`${cap(DAY_LONG[i])} ${dateOf(i)}${isToday ? ' (aujourd’hui)' : ''}${hasHomework ? ', devoir' : ''}`}
               className={`relative flex min-h-[48px] flex-col items-center justify-center rounded-lg border py-1.5 transition-colors cursor-pointer ${
                 on
-                  ? 'border-blue-700 bg-blue-700 text-white dark:border-blue-600 dark:bg-blue-600'
+                  ? 'border-blue-600 bg-blue-600 text-white dark:border-blue-600 dark:bg-blue-600'
                   : isToday
                     ? 'border-blue-300 bg-white text-slate-900 dark:border-blue-500/50 dark:bg-slate-900 dark:text-white'
                     : 'border-slate-200 bg-white text-slate-700 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200'
@@ -149,7 +149,7 @@ export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlo
             {day === todayIdx ? 'Aujourd’hui' : cap(DAY_LONG[day])} <span className="font-normal text-slate-600 dark:text-slate-400">· {daySlots.length ? `${daySlots.length} cours` : 'pas de cours'}</span>
           </h2>
           {(canEdit || canAddHomework) && (
-            <button type="button" onClick={openAdd} className="inline-flex min-h-[40px] items-center gap-1 rounded-lg px-2.5 text-[13px] font-semibold text-blue-700 hover:bg-blue-50 dark:text-blue-400 dark:hover:bg-blue-950/30 cursor-pointer">
+            <button type="button" onClick={openAdd} className="inline-flex min-h-[40px] items-center gap-1 rounded-lg px-2.5 text-[13px] font-semibold text-blue-600 hover:bg-blue-50 dark:text-blue-400 dark:hover:bg-blue-950/30 cursor-pointer">
               <Plus className="h-4 w-4" aria-hidden="true" />Ajouter
             </button>
           )}
@@ -214,7 +214,7 @@ export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlo
           <div className="flex items-center justify-between gap-3">
             <h2 className="text-[16px] font-bold text-slate-900 dark:text-white">Mes devoirs</h2>
             {canAddHomework && (
-              <button type="button" onClick={() => setAdding('subject')} className="inline-flex min-h-[40px] items-center gap-1 rounded-lg border border-blue-700 px-3 text-[13px] font-semibold text-blue-700 hover:bg-blue-50 dark:border-blue-400 dark:text-blue-300 dark:hover:bg-blue-950/30 cursor-pointer">
+              <button type="button" onClick={() => setAdding('subject')} className="inline-flex min-h-[40px] items-center gap-1 rounded-lg border border-blue-600 px-3 text-[13px] font-semibold text-blue-600 hover:bg-blue-50 dark:border-blue-400 dark:text-blue-300 dark:hover:bg-blue-950/30 cursor-pointer">
                 <Plus className="h-4 w-4" aria-hidden="true" />Noter un devoir
               </button>
             )}
@@ -294,7 +294,7 @@ export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlo
       </section>
 
       {!isDemoMode && (
-        <button type="button" onClick={onUploadSchedule} className="flex min-h-[44px] items-center gap-2.5 px-1 text-[14px] font-semibold text-blue-700 hover:underline dark:text-blue-400 cursor-pointer">
+        <button type="button" onClick={onUploadSchedule} className="flex min-h-[44px] items-center gap-2.5 px-1 text-[14px] font-semibold text-blue-600 hover:underline dark:text-blue-400 cursor-pointer">
           <Camera className="h-[18px] w-[18px]" aria-hidden="true" />{classSlots.length ? 'Mettre à jour depuis une photo' : 'Importer une photo de mon emploi du temps'}
         </button>
       )}
@@ -507,7 +507,7 @@ const SlotEditor: React.FC<{
                   type="button"
                   onClick={() => setDay(i)}
                   aria-pressed={day === i}
-                  className={`min-h-[40px] rounded-md border text-[12.5px] font-medium cursor-pointer ${day === i ? 'border-blue-700 bg-blue-700 text-white dark:border-blue-600 dark:bg-blue-600' : 'border-slate-300 text-slate-700 dark:border-slate-700 dark:text-slate-200'}`}
+                  className={`min-h-[40px] rounded-md border text-[12.5px] font-medium cursor-pointer ${day === i ? 'border-blue-600 bg-blue-600 text-white dark:border-blue-600 dark:bg-blue-600' : 'border-slate-300 text-slate-700 dark:border-slate-700 dark:text-slate-200'}`}
                 >
                   {d}
                 </button>
@@ -546,7 +546,7 @@ const SlotEditor: React.FC<{
               <Trash2 className="h-4 w-4" aria-hidden="true" />Supprimer
             </button>
           )}
-          <button type="button" onClick={save} className="h-12 flex-1 rounded-lg bg-blue-700 px-4 text-[15px] font-semibold text-white hover:bg-blue-800 dark:bg-blue-600 dark:hover:bg-blue-500 cursor-pointer">
+          <button type="button" onClick={save} className="h-12 flex-1 rounded-lg bg-blue-600 px-4 text-[15px] font-semibold text-white hover:bg-blue-700 dark:bg-blue-600 dark:hover:bg-blue-500 cursor-pointer">
             Enregistrer
           </button>
         </div>

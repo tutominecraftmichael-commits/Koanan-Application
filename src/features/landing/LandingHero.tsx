@@ -238,7 +238,7 @@ export const LandingHero: React.FC<LandingHeroProps> = ({
                   onClick={() => setActivePresetIndex(idx)}
                   className={`px-3.5 py-1.5 rounded-xl text-xs font-semibold border transition-all cursor-pointer shrink-0 min-h-[34px] interactive-pill ${
                     activePresetIndex === idx
-                      ? 'bg-blue-50 text-blue-700 border-blue-300 dark:bg-blue-600/25 dark:text-sky-200 dark:border-blue-400/50 shadow-sm'
+                      ? 'bg-blue-50 text-blue-600 border-blue-300 dark:bg-blue-600/25 dark:text-sky-200 dark:border-blue-400/50 shadow-sm'
                       : 'bg-white text-slate-600 border-slate-200 hover:border-slate-300 hover:text-slate-900 dark:bg-white/[0.04] dark:text-slate-400 dark:border-white/10 dark:hover:border-white/20 dark:hover:text-white'
                   }`}
                 >
@@ -340,7 +340,7 @@ export const LandingHero: React.FC<LandingHeroProps> = ({
                               <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" />
                               Session validée !
                             </span>
-                            <span className="text-blue-700 dark:text-sky-300 font-bold">Mémorisation validée</span>
+                            <span className="text-blue-600 dark:text-sky-300 font-bold">Mémorisation validée</span>
                           </div>
                         )}
                       </div>

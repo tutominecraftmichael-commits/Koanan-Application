@@ -23,7 +23,7 @@ export const ProfilePhoto: React.FC<{
   const showImg = Boolean(src) && !broken;
   return (
     <span
-      className={`inline-flex shrink-0 items-center justify-center overflow-hidden rounded-full border border-slate-200 bg-blue-50 text-blue-700 dark:border-white/10 dark:bg-blue-500/15 dark:text-blue-300 ${className}`}
+      className={`inline-flex shrink-0 items-center justify-center overflow-hidden rounded-full border border-slate-200 bg-blue-50 text-blue-600 dark:border-white/10 dark:bg-blue-500/15 dark:text-blue-300 ${className}`}
       style={{ width: size, height: size }}
     >
       {showImg ? (

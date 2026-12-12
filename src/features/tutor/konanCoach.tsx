@@ -219,7 +219,7 @@ export const KonanCoachBubble: React.FC<{ message: CoachMessage | null; onDismis
             <button
               type="button"
               onClick={onAction}
-              className="px-4 py-2 rounded-lg bg-blue-700 hover:bg-blue-800 text-white text-[13px] font-semibold cursor-pointer"
+              className="px-4 py-2 rounded-lg bg-blue-600 hover:bg-blue-700 text-white text-[13px] font-semibold cursor-pointer"
             >
               {message.action}
             </button>

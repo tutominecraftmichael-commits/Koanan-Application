@@ -15,6 +15,12 @@
   --color-konan-blue-deep: #0369A1;
   --color-konan-gold: #F5C451;
   --color-konan-gold-deep: #A16207;
+  /* Bleu KONAN (fondateur, 2026-12-12) : #2563EB, un seul bleu dans toute l'appli (valeurs exactes,
+     Tailwind v4 donnerait sinon #155DFC / #1447E6) */
+  --color-blue-50: #EFF6FF;
+  --color-blue-600: #2563EB;
+  --color-blue-700: #1D4ED8;
+  --color-blue-800: #1E40AF;
 }
 
 /* ---------------------------------------------------------------------------
@@ -37,15 +43,15 @@
   gap: 0.5rem;
   /* KONAN sérieux (2026-12-12) : bouton plat, un seul bleu, sans relief ni majuscules */
   border-radius: 0.625rem;
-  background: #1D4ED8;
+  background: #2563EB;
   color: #FFFFFF;
   font-weight: 600;
   letter-spacing: 0;
   text-transform: none;
   box-shadow: none;
   transition: background-color 120ms ease;
-  &:hover { background: #1E40AF; }
-  &:active { background: #1E3A8A; }
+  &:hover { background: #1D4ED8; }
+  &:active { background: #1E40AF; }
   &:disabled { opacity: 0.5; cursor: not-allowed; }
 }
 /* Bouton « excellence » : or (KONAN Pro, récompenses) */
@@ -2225,4 +2231,21 @@ select,
 .konan-trophy-sheen-perle {
   background: linear-gradient(90deg, transparent 0%, rgba(249, 168, 212, 0.72) 42%, rgba(255, 255, 255, 0.92) 54%, rgba(253, 230, 138, 0.72) 66%, transparent 100%);
   animation: konan-trophy-sheen-sweep 2.8s ease-in-out infinite;
+}
+
+/* Accueil anti-burnout (2026-12-12) : ecrans qui entrent en 260 ms (transform + opacity uniquement) */
+@keyframes kb-in {
+  from { opacity: 0; transform: translate3d(0, 12px, 0); }
+  to { opacity: 1; transform: none; }
+}
+.kb-screen { animation: kb-in 260ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+/* Curseur tactile : piste fine, gros pouce bleu facile a attraper */
+.kb-range { -webkit-appearance: none; appearance: none; height: 32px; background: transparent; cursor: pointer; touch-action: pan-y; }
+.kb-range::-webkit-slider-runnable-track { height: 6px; border-radius: 9999px; background: #E2E8F0; }
+.kb-range::-moz-range-track { height: 6px; border-radius: 9999px; background: #E2E8F0; }
+.kb-range::-webkit-slider-thumb { -webkit-appearance: none; width: 28px; height: 28px; margin-top: -11px; border-radius: 9999px; background: #2563EB; border: 4px solid #FFFFFF; box-shadow: 0 1px 4px rgba(15, 23, 42, 0.25); }
+.kb-range::-moz-range-thumb { width: 22px; height: 22px; border-radius: 9999px; background: #2563EB; border: 4px solid #FFFFFF; box-shadow: 0 1px 4px rgba(15, 23, 42, 0.25); }
+.kb-range:focus-visible { outline: 2px solid #2563EB; outline-offset: 4px; border-radius: 8px; }
+@media (prefers-reduced-motion: reduce) {
+  .kb-screen { animation: none; }
 }

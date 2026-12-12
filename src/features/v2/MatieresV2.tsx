@@ -227,7 +227,7 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
                 >
                   <span className="flex items-baseline justify-between gap-2">
                     <span className="truncate text-[15px] font-semibold text-slate-900 dark:text-white">{card.title}</span>
-                    <span className="shrink-0 text-[13px] font-semibold tabular-nums text-blue-700 dark:text-blue-400">{card.percent} %</span>
+                    <span className="shrink-0 text-[13px] font-semibold tabular-nums text-blue-600 dark:text-blue-400">{card.percent} %</span>
                   </span>
                   <span className="mt-0.5 block truncate text-[13px] text-slate-600 dark:text-slate-400">
                     {card.next
@@ -313,7 +313,7 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
 /** Barre fine bleue, sans animation (KONAN sérieux). */
 const ThinBar: React.FC<{ percent: number; className?: string }> = ({ percent, className = '' }) => (
   <span className={`block h-1 w-full overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800 ${className}`} aria-hidden="true">
-    <span className="block h-full rounded-full bg-blue-700 dark:bg-blue-500" style={{ width: `${Math.max(0, Math.min(100, percent))}%` }} />
+    <span className="block h-full rounded-full bg-blue-600 dark:bg-blue-500" style={{ width: `${Math.max(0, Math.min(100, percent))}%` }} />
   </span>
 );
 
@@ -383,7 +383,7 @@ const SubjectMap: React.FC<{
     setOpenChapter(openChapter === c.id ? null : c.id);
   };
 
-  const linkBtn = 'inline-flex min-h-[40px] items-center gap-1.5 rounded-lg px-2.5 text-[13px] font-semibold text-blue-700 hover:bg-blue-50 dark:text-blue-400 dark:hover:bg-blue-950/30 cursor-pointer';
+  const linkBtn = 'inline-flex min-h-[40px] items-center gap-1.5 rounded-lg px-2.5 text-[13px] font-semibold text-blue-600 hover:bg-blue-50 dark:text-blue-400 dark:hover:bg-blue-950/30 cursor-pointer';
 
   return (
     <div>
@@ -449,7 +449,7 @@ const SubjectMap: React.FC<{
           <p className="mt-1 text-[14px] leading-relaxed text-slate-700 dark:text-slate-300">
             KONAN ouvre les chapitres déjà vus en classe et te propose la bonne leçon.
           </p>
-          <button type="button" onClick={onAskProf} className="mt-4 h-11 w-full rounded-lg bg-blue-700 text-[15px] font-semibold text-white hover:bg-blue-800 dark:bg-blue-600 dark:hover:bg-blue-500 cursor-pointer">
+          <button type="button" onClick={onAskProf} className="mt-4 h-11 w-full rounded-lg bg-blue-600 text-[15px] font-semibold text-white hover:bg-blue-700 dark:bg-blue-600 dark:hover:bg-blue-500 cursor-pointer">
             Répondre
           </button>
         </section>
@@ -469,9 +469,9 @@ const SubjectMap: React.FC<{
                   <span
                     className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-[13px] font-semibold tabular-nums ${
                       c.status === 'done'
-                        ? 'bg-blue-700 text-white dark:bg-blue-600'
+                        ? 'bg-blue-600 text-white dark:bg-blue-600'
                         : c.status === 'current'
-                          ? 'border-2 border-blue-700 text-blue-800 dark:border-blue-400 dark:text-blue-300'
+                          ? 'border-2 border-blue-600 text-blue-800 dark:border-blue-400 dark:text-blue-300'
                           : locked
                             ? 'bg-slate-100 text-slate-500 dark:bg-slate-800 dark:text-slate-500'
                             : 'border border-slate-300 text-slate-700 dark:border-slate-600 dark:text-slate-200'
@@ -502,7 +502,7 @@ const SubjectMap: React.FC<{
                     <button
                       type="button"
                       onClick={() => onUnlockTest(track.volet, c)}
-                      className="mt-3 flex h-11 w-full items-center justify-center gap-2 rounded-lg border border-blue-700 text-[14px] font-semibold text-blue-700 hover:bg-blue-50 dark:border-blue-400 dark:text-blue-300 dark:hover:bg-blue-950/30 cursor-pointer"
+                      className="mt-3 flex h-11 w-full items-center justify-center gap-2 rounded-lg border border-blue-600 text-[14px] font-semibold text-blue-600 hover:bg-blue-50 dark:border-blue-400 dark:text-blue-300 dark:hover:bg-blue-950/30 cursor-pointer"
                     >
                       <Unlock className="h-4 w-4" aria-hidden="true" /> Passer le test de déblocage
                     </button>
@@ -561,7 +561,7 @@ const LessonList: React.FC<{ points: PointNode[]; onOpen: (p: PointNode) => void
               {p.status === 'done' && <Check className="h-4 w-4 shrink-0 text-emerald-700 dark:text-emerald-400" aria-hidden="true" />}
               {locked && <Lock className="h-4 w-4 shrink-0 text-slate-400" aria-hidden="true" />}
               {p.status === 'next' && (
-                <span className="shrink-0 rounded-md bg-blue-700 px-3 py-1.5 text-[13px] font-semibold text-white dark:bg-blue-600">Commencer</span>
+                <span className="shrink-0 rounded-md bg-blue-600 px-3 py-1.5 text-[13px] font-semibold text-white dark:bg-blue-600">Commencer</span>
               )}
               {p.status === 'open' && <ChevronRight className="h-4 w-4 shrink-0 text-slate-400" aria-hidden="true" />}
             </button>

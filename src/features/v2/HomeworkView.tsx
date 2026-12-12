@@ -24,7 +24,7 @@ import { MathRenderer } from '../../components/common/MathRenderer';
 import { MasteryBar } from './SubjectGlyph';
 
 /** KONAN sérieux (2026-12-12) : un seul bleu pour toutes les matières, plus de sons de clic. */
-const ACCENT = '#1D4ED8';
+const ACCENT = '#2563EB';
 const click = () => { /* plus de son */ };
 
 interface Props {

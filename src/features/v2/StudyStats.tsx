@@ -217,7 +217,7 @@ export const SubjectStatsView: React.FC<{ userId: string; card: SubjectCardModel
           </div>
         </div>
         <div className="mt-3">
-          <WeekCompareChart thisWeek={thisWeek} lastWeek={lastWeek} todayIdx={todayIdx} color="#1D4ED8" label={`Temps d’étude en ${card.title} : cette semaine et la semaine dernière`} />
+          <WeekCompareChart thisWeek={thisWeek} lastWeek={lastWeek} todayIdx={todayIdx} color="#2563EB" label={`Temps d’étude en ${card.title} : cette semaine et la semaine dernière`} />
         </div>
         <p className="mt-2 text-[12.5px] text-slate-600 dark:text-slate-400">Seul le temps où tu travailles vraiment est compté.</p>
       </section>

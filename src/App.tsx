@@ -105,6 +105,9 @@ import { CandleCelebration } from './features/v2/CandleCelebration';
 import { BreakSuggestion } from './features/v2/BreakSuggestion';
 // Onglet EDT (refonte 2026-12-09) : grille de la semaine, import photo, révisions dans les heures libres
 const TimetableV2 = lazyView(() => import('./features/v2/TimetableV2').then(m => m.TimetableV2));
+// Accueil anti-burnout (2026-12-12), en construction : aperçu avec « ?accueil=nouveau »
+const BurnoutOnboarding = lazyView(() => import('./features/onboarding/burnout/BurnoutOnboarding').then(m => m.BurnoutOnboarding));
+const PREVIEW_NEW_ONBOARDING = typeof window !== 'undefined' && new URLSearchParams(window.location.search).get('accueil') === 'nouveau';
 import { recordPlanLesson } from './lib/studyOrganizer';
 import { SuperProActivationModal } from './components/pro/SuperProActivationModal';
 import { KonanPlusActivationModal } from './components/plus/KonanPlusActivationModal';
@@ -3072,7 +3075,10 @@ export function App() {
 
         {/* Parcours d'Onboarding Immersif & Animé Style Duolingo (Page d'accueil épurée) */}
         {activeView === 'landing' && authPending && !state.userAccount?.isLoggedIn && <ViewLoader />}
-        {activeView === 'landing' && !authPending && (
+        {activeView === 'landing' && !authPending && PREVIEW_NEW_ONBOARDING && (
+          <BurnoutOnboarding onExit={() => { window.location.search = ''; }} />
+        )}
+        {activeView === 'landing' && !authPending && !PREVIEW_NEW_ONBOARDING && (
           <DuolingoOnboarding
             currentUser={state.userAccount?.isLoggedIn ? state.userAccount : null}
             onOpenLogin={() => setActiveView('auth')}
@@ -4024,7 +4030,8 @@ export function App() {
       )}
 
       {/*  PWA Universal Mobile & Desktop Install Prompt (jamais pendant un cours : rien ne doit distraire l'élève) */}
-      {activeView !== 'tutor' && <PwaInstallPromptModal />}
+      {/* Accueil anti-burnout : rien ne doit couvrir le bouton principal en bas d'écran */}
+      {activeView !== 'tutor' && !(activeView === 'landing' && PREVIEW_NEW_ONBOARDING) && <PwaInstallPromptModal />}
     </div>
 
   );
