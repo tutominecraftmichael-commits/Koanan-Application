@@ -1,6 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { CalendarPlus, Check } from 'lucide-react';
-import type { ClassSlot, Subject } from '../../types';
+import type { BurnoutPlan, ClassSlot, Subject } from '../../types';
+import { RHYTHM_EVENT } from '../../lib/burnout/dailyRule';
 import type { CurriculumGradeLevel } from '../../lib/curriculum/types';
 import type { SubjectGlyph as Glyph } from '../../lib/curriculum/mastery';
 import {
@@ -32,12 +33,14 @@ interface TimetableProps {
   grade: CurriculumGradeLevel | null;
   subjects: Subject[];
   classSlots: ClassSlot[];
+  /** Rythme validé à l'accueil : le programme du soir tient dans le créneau (et le rattrapage) */
+  rhythmPlan?: BurnoutPlan;
 }
 
 const play = (fn: () => void) => { try { fn(); } catch { /* son indisponible */ } };
 
 /** Quêtes du jour et leur progression (recalculée quand l'élève revient ou finit une mini-leçon). */
-function useQuestProgress({ userId, grade, subjects, classSlots }: TimetableProps): QuestProgress[] | null {
+function useQuestProgress({ userId, grade, subjects, classSlots, rhythmPlan }: TimetableProps): QuestProgress[] | null {
   const { cards } = useSubjectCards(userId, grade);
   const [tick, setTick] = useState(0);
   useEffect(() => {
@@ -45,22 +48,24 @@ function useQuestProgress({ userId, grade, subjects, classSlots }: TimetableProp
     window.addEventListener(CANDLE_EVENT, refresh);
     window.addEventListener(QUEST_EVENT, refresh);
     window.addEventListener(HOMEWORK_EVENT, refresh); // devoir noté : sa quête arrive tout de suite
+    window.addEventListener(RHYTHM_EVENT, refresh); // rattrapage : mini-leçons en plus ce soir
     document.addEventListener('visibilitychange', refresh);
     const every = window.setInterval(refresh, 30_000); // passage à minuit
     return () => {
       window.removeEventListener(CANDLE_EVENT, refresh);
       window.removeEventListener(QUEST_EVENT, refresh);
       window.removeEventListener(HOMEWORK_EVENT, refresh);
+      window.removeEventListener(RHYTHM_EVENT, refresh);
       document.removeEventListener('visibilitychange', refresh);
       window.clearInterval(every);
     };
   }, []);
   const progress = useMemo(() => {
     if (!cards) return null;
-    const day = getDailyQuests(userId, cards, { subjects, classSlots, grade });
+    const day = getDailyQuests(userId, cards, { subjects, classSlots, grade, rhythm: rhythmPlan });
     return day ? questProgress(userId, day) : [];
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [cards, userId, subjects, classSlots, grade, tick]);
+  }, [cards, userId, subjects, classSlots, grade, rhythmPlan, tick]);
   // Emploi du temps importé : le serveur verse les 20 pièces (une seule fois)
   const hasTimetable = classSlots.length >= 3;
   useEffect(() => {

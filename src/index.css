@@ -2285,6 +2285,7 @@ html.dark .kb-light .active\:bg-white:active, .dark .kb-light .active\:bg-white:
 /* Barre verticale qui monte (mini semaine de la premiere page) */
 @keyframes kb-grow-y { from { transform: scaleY(0); } to { transform: scaleY(1); } }
 .kb-grow-y { transform-origin: center bottom; animation: kb-grow-y 650ms cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+.kb-grow-down { transform-origin: center top; animation: kb-grow-y 650ms cubic-bezier(0.22, 1, 0.36, 1) backwards; }
 /* Bande devoilee de gauche a droite (blocs de travail d'un soir) */
 @keyframes kb-reveal { from { clip-path: inset(0 100% 0 0 round 9999px); } to { clip-path: inset(0 0 0 0 round 9999px); } }
 .kb-reveal { animation: kb-reveal 900ms cubic-bezier(0.65, 0, 0.35, 1) backwards; }
@@ -2320,7 +2321,7 @@ html.dark .kb-light .active\:bg-white:active, .dark .kb-light .active\:bg-white:
   .kb-screen, .kb-stagger > *, .kb-mascot-in, .kb-pop { animation-name: kb-fade; }
   .kb-sheet, .kb-dock, .kb-toast { animation-name: kb-fade; }
   .kb-leave, .kb-leave-up { animation-name: kb-fade-out; }
-  .kb-grow, .kb-grow-y, .kb-reveal { animation-name: kb-fade; }
+  .kb-grow, .kb-grow-y, .kb-grow-down, .kb-reveal { animation-name: kb-fade; }
   .kb-ring-pop, .kb-bar-pulse { animation: none; }
   .kb-light button:active:not(:disabled) { transform: none; }
 }

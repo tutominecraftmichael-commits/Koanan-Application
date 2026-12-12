@@ -225,7 +225,7 @@ export const HomeV2: React.FC<Props> = ({
 
       {/* Programme du jour */}
       {subjects && classSlots && (
-        <DailyQuestsCard userId={userId} grade={grade} subjects={subjects} classSlots={classSlots} onImportSchedule={onImportSchedule} onOpenHomework={onOpenHomework} />
+        <DailyQuestsCard userId={userId} grade={grade} subjects={subjects} classSlots={classSlots} rhythmPlan={rhythmPlan} onImportSchedule={onImportSchedule} onOpenHomework={onOpenHomework} />
       )}
 
       {/* Ligue et KONÉ : des lignes discrètes */}

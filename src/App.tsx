@@ -3275,7 +3275,7 @@ export function App() {
               onOpenHomework={openHomeworkPage}
               onToast={(m) => showToast(m, 5000)}
               canExplain={effectivePlanTier === 'pro' || effectivePlanTier === 'plus'}
-              rhythmPlan={state.preferences?.burnoutPlan}
+              rhythmPlan={state.isDemoMode ? undefined : state.preferences?.burnoutPlan}
             />
           ) : (
             <div className="text-center py-16 space-y-4">
@@ -3599,6 +3599,7 @@ export function App() {
             grade={canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null}
             subjects={state.subjects}
             classSlots={state.classSlots}
+            rhythmPlan={state.isDemoMode ? undefined : state.preferences?.burnoutPlan}
             onClose={closeQuestRecap}
           />
         </Suspense>

@@ -11,6 +11,7 @@ import { daysUntil, HOMEWORK_EVENT, HOMEWORK_QUEST_DAYS, homeworkTitle, listHome
 import { DailyQuestsList } from './DailyQuests';
 import { classDaysByCard } from '../../lib/dailyQuests';
 import { HomeworkEditor } from './HomeworkView';
+import { WeekTable } from './WeekTable';
 import { useSubjectCards } from './useSubjectCards';
 
 /**
@@ -115,7 +116,25 @@ export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlo
         <p className="mt-0.5 text-[13px] text-slate-600 dark:text-slate-400">{classSlots.length ? `${classSlots.length} cours par semaine` : 'Aucun cours enregistré'}</p>
       </header>
 
-      {/* Les jours de la semaine */}
+      {/* Le tableau de la semaine : cours + séances KONAN du soir (les en-têtes choisissent le jour) */}
+      {(classSlots.length > 0 || rhythmPlan) && (
+        <WeekTable
+          userId={userId}
+          grade={grade}
+          subjects={subjects}
+          classSlots={classSlots}
+          cards={cards}
+          plan={rhythmPlan}
+          today={today}
+          weekStart={weekStart}
+          selected={day}
+          onSelect={setDay}
+          homeworkDays={new Set([0, 1, 2, 3, 4, 5, 6].filter((i) => homeworkOn(addDays(weekStart, i)).length > 0))}
+        />
+      )}
+
+      {/* Les jours de la semaine (sans emploi du temps ni rythme : pas de tableau) */}
+      {!(classSlots.length > 0 || rhythmPlan) && (
       <nav className="grid grid-cols-7 gap-1.5" aria-label="Jours de la semaine">
         {DAY_SHORT.map((label, i) => {
           const on = i === day;
@@ -143,6 +162,7 @@ export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlo
           );
         })}
       </nav>
+      )}
 
       {/* La journée choisie */}
       <section aria-label={`Cours du ${DAY_LONG[day]}`}>
@@ -249,7 +269,8 @@ export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlo
       )}
 
       {/* Programme du jour : ce qu'il faut travailler le soir pour le jour de classe suivant */}
-      {!isPast && (
+      {/* Avec un rythme validé, le soir des autres jours est détaillé sous le tableau */}
+      {!isPast && (!rhythmPlan || day === todayIdx) && (
         <section className={`${card} overflow-hidden`} aria-label="Préparer le prochain jour de cours">
           <div className="px-4 pt-3.5">
             <h2 className="text-[16px] font-bold text-slate-900 dark:text-white">
@@ -268,6 +289,7 @@ export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlo
                 grade={grade}
                 subjects={subjects}
                 classSlots={classSlots}
+                rhythmPlan={rhythmPlan}
                 onOpenQuest={(q) => (q.homework && onOpenHomework ? onOpenHomework(q.subjectKey, q.homework.id) : onOpenSubject(q.subjectKey))}
               />
             ) : (

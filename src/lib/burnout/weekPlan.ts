@@ -79,6 +79,50 @@ export function blocksLabel(minutes: number, pauseStyle: BurnoutPlan['pauseStyle
   return pauseStyle === 'marathon' ? `${formatHours(minutes / 60)} d’affilée` : `${formatHours(minutes / 60)}, pauses libres`;
 }
 
+/** Durée moyenne d'une mini-leçon (même valeur que studyOrganizer.MINUTES_PER_LESSON). */
+export const SESSION_MINUTES_PER_LESSON = 7.5;
+
+/** Découpe un soir en blocs de travail et pauses (25/5, 50/10…) ; jamais de pause en fin de soirée. */
+export function sessionSegments(minutes: number, style: BurnoutPlan['pauseStyle']): { work: boolean; min: number }[] {
+  const [work, rest] = style === 'blocks_50_10' ? [50, 10] : style === 'pomodoro_25_5' ? [25, 5] : style === 'when_tired' ? [45, 10] : [minutes, 0];
+  const out: { work: boolean; min: number }[] = [];
+  let left = Math.max(0, Math.round(minutes));
+  while (left > 0 && out.length < 24) {
+    const w = Math.min(work, left);
+    out.push({ work: true, min: w });
+    left -= w;
+    if (left > rest && rest > 0) { out.push({ work: false, min: rest }); left -= rest; } else if (left <= rest) break;
+  }
+  return out;
+}
+
+export interface EveningSession {
+  /** 0 = lundi … 4 = vendredi */
+  day: number;
+  start: number;
+  end: number;
+  minutes: number;
+  /** Minutes de travail (sans les pauses) */
+  workMinutes: number;
+  capped: boolean;
+  blocks: string;
+}
+
+/** Le créneau du soir `day` (lundi → vendredi) avec le rythme validé ; null le week-end. */
+export function eveningSession(plan: Pick<BurnoutPlan, 'start' | 'end' | 'pauseStyle' | 'heavyDayCap' | 'heavyDays'>, day: number): EveningSession | null {
+  if (day < 0 || day > 4) return null;
+  const full = Math.max(0, plan.end - plan.start);
+  const capped = plan.heavyDayCap !== null && plan.heavyDays.includes(day) && plan.heavyDayCap * 60 < full;
+  const minutes = capped ? Math.round(plan.heavyDayCap! * 60) : full;
+  const workMinutes = sessionSegments(minutes, plan.pauseStyle).filter((s) => s.work).reduce((a, s) => a + s.min, 0);
+  return { day, start: plan.start, end: plan.start + minutes, minutes, workMinutes, capped, blocks: blocksLabel(minutes, plan.pauseStyle) };
+}
+
+/** Mini-leçons qui tiennent dans le temps de travail (rattrapage compris). */
+export function lessonsCapacity(workMinutes: number): number {
+  return Math.floor(Math.max(0, workMinutes) / SESSION_MINUTES_PER_LESSON);
+}
+
 export interface PreviewSubject { id: string; name: string; color?: string }
 
 export interface PreviewDay {
@@ -137,9 +181,7 @@ export function previewWeek(
 
   const out: PreviewDay[] = [];
   for (let day = 0; day < 5; day++) {
-    const full = Math.max(0, plan.end - plan.start);
-    const capped = plan.heavyDayCap !== null && plan.heavyDays.includes(day) && plan.heavyDayCap * 60 < full;
-    const minutes = capped ? Math.round(plan.heavyDayCap! * 60) : full;
+    const { minutes, capped } = eveningSession(plan, day)!;
     const count = minutes >= 90 ? 2 : 1;
 
     let ids: string[] = [];

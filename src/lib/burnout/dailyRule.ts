@@ -130,6 +130,10 @@ export function readRebalance(uid: string): RebalanceState | null {
   } catch { /* illisible */ }
   return null;
 }
+/** Rattrapage enregistré : le programme du soir (quêtes, tableau de l'EDT) se recalcule. */
+export const RHYTHM_EVENT = 'konan-rhythm-change';
+
 export function saveRebalance(uid: string, state: RebalanceState): void {
   try { localStorage.setItem(KEY(uid), JSON.stringify(state)); } catch { /* stockage plein */ }
+  if (typeof window !== 'undefined') window.dispatchEvent(new Event(RHYTHM_EVENT));
 }

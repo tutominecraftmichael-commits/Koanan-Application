@@ -11,7 +11,8 @@ import {
   baseRhythm, consequenceOf, effectiveSleep, finalizeRhythm, proposals, scoreOf,
   type NegotiationContext,
 } from '../src/lib/burnout/negotiation';
-import { blocksLabel, previewWeek, subjectFamily, subjectWeight, toBurnoutPlan } from '../src/lib/burnout/weekPlan';
+import { blocksLabel, eveningSession, lessonsCapacity, previewWeek, sessionSegments, subjectFamily, subjectWeight, toBurnoutPlan } from '../src/lib/burnout/weekPlan';
+import { buildDailyQuests, fitToSession } from '../src/lib/dailyQuests';
 import type { ClassSlot, Subject } from '../src/types';
 import { applyRebalance, dailyStatus, rebalancePlan, sessionDays, weekdayOfYmd } from '../src/lib/burnout/dailyRule';
 // @ts-expect-error module JS du serveur (sans types)
@@ -272,6 +273,40 @@ eq('rééquilibré : plus de bouton', after.pending.length, 0);
 eq('rééquilibré : rattrapage visible', after.catchUp.length, 3);
 const reb2 = applyRebalance(reb, ['2026-12-14'], rulePlan, '2026-12-15', 18 * 60);
 eq('nouveau rééquilibrage : même soir additionné, 30 min au plus', reb2.plan.find((c) => c.ymd === '2026-12-15')!.minutes <= 30, true);
+
+// 7. Séance du soir et programme du jour ajusté au créneau (tableau de l'EDT + quêtes)
+const evPlan = { start: 19 * 60, end: 21 * 60, pauseStyle: 'blocks_50_10' as const, heavyDayCap: 1, heavyDays: [1] };
+const ev0 = eveningSession(evPlan, 0)!;
+eq('soir normal : 2 h', ev0.minutes, 120);
+eq('soir normal 50/10 : 100 min de travail', ev0.workMinutes, 100);
+eq('soir normal : 2 × 50 min', ev0.blocks, '2 × 50 min');
+const ev1 = eveningSession(evPlan, 1)!;
+eq('jour chargé : 1 h', ev1.minutes, 60);
+eq('jour chargé : séance courte', ev1.capped, true);
+eq('week-end : pas de séance fixe', eveningSession(evPlan, 5), null);
+eq('25/5 sur 2 h : pas de pause finale', sessionSegments(120, 'pomodoro_25_5').at(-1)!.work, true);
+eq('capacité 100 min : 13 mini-leçons', lessonsCapacity(100), 13);
+const qCards = [
+  { key: 'maths', title: 'Mathématiques', color: '#000', glyph: 'maths', percent: 0 },
+  { key: 'svt', title: 'SVT', color: '#000', glyph: 'svt', percent: 0 },
+  { key: 'francais', title: 'Français', color: '#000', glyph: 'fr', percent: 0 },
+] as unknown as Parameters<typeof buildDailyQuests>[0]['cards'];
+const qBase = { cards: qCards, classDays: { maths: [1], svt: [1], francais: [1] }, minutes7: {}, minutes14: {}, seed: 'x' };
+// Lundi 2026-12-14 : on prépare mardi (maths, SVT, français) ; série D : maths et SVT d'abord
+const qD = buildDailyQuests({ ...qBase, today: '2026-12-14', weights: { maths: 4, svt: 4, francais: 3 }, session: { workMinutes: 100, catchUpMinutes: 0 } });
+eq('quêtes : 2 lignes dans un créneau de 100 min', qD.quests.length, 2);
+eq('quêtes : priorité de la série (pas le français)', qD.quests.some((q) => q.subjectKey === 'francais'), false);
+eq('quêtes : tiennent dans le créneau', qD.quests.reduce((a, q) => a + q.target, 0) <= 13, true);
+const qShort = buildDailyQuests({ ...qBase, today: '2026-12-15', classDays: { maths: [2], svt: [2], francais: [2] }, session: { workMinutes: 50, catchUpMinutes: 0 } });
+eq('jour chargé (50 min) : 1 seule ligne', qShort.quests.length, 1);
+eq('jour chargé : 4 à 6 mini-leçons', qShort.quests[0].target >= 4 && qShort.quests[0].target <= 6, true);
+const qWeekend = buildDailyQuests({ ...qBase, today: '2026-12-19', session: { workMinutes: 50, catchUpMinutes: 0 } });
+eq('week-end : 3 lignes, sans créneau', qWeekend.quests.length, 3);
+const fit = fitToSession([{ target: 4 }, { target: 5 }] as never, 20, 3);
+eq('rattrapage : +3 mini-leçons sur la première ligne', (fit[0] as { target: number }).target, 7);
+const fit2 = fitToSession([{ target: 7 }, { target: 7 }] as never, 9, 0);
+eq('créneau court : réduit, 4 au moins', fit2.map((q) => (q as { target: number }).target).join('+'), '4+5');
+
 if (failures) {
   console.error(`\n${failures} test(s) en échec.`);
   process.exit(1);

@@ -8,24 +8,9 @@ import { KonanMascot } from '../../../components/common/KonanMascot';
 import { AnimatedNumber } from './BurnoutRing';
 import { ZONE_STYLE, formatClock, formatHours, zoneOf } from '../../../lib/burnout/burnoutScore';
 import { windowLabel } from '../../../lib/burnout/negotiation';
-import { previewWeek } from '../../../lib/burnout/weekPlan';
+import { previewWeek, sessionSegments as segments } from '../../../lib/burnout/weekPlan';
 import type { BurnoutPlan, ClassSlot, Subject } from '../../../types';
 import { DAY_NAMES } from './model';
-
-/** Découpe un soir en blocs de travail et pauses (pour la barre animée de chaque jour). */
-function segments(minutes: number, style: BurnoutPlan['pauseStyle']): { work: boolean; min: number }[] {
-  const [work, rest] = style === 'blocks_50_10' ? [50, 10] : style === 'pomodoro_25_5' ? [25, 5] : style === 'when_tired' ? [45, 10] : [minutes, 0];
-  const out: { work: boolean; min: number }[] = [];
-  let left = minutes;
-  while (left > 0 && out.length < 24) {
-    const w = Math.min(work, left);
-    out.push({ work: true, min: w });
-    left -= w;
-    // Pas de pause en fin de soirée : la dernière minute est du travail ou rien
-    if (left > rest && rest > 0) { out.push({ work: false, min: rest }); left -= rest; } else if (left <= rest) break;
-  }
-  return out;
-}
 
 const METHOD: Record<BurnoutPlan['pauseStyle'], string> = {
   pomodoro_25_5: '25 min de travail, 5 min de pause',
