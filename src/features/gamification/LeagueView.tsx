@@ -160,7 +160,7 @@ const RankMedal: React.FC<{ rank: number }> = ({ rank }) => {
       <path d="M8 22 L5 33 L10 30.5 L13 33 L15 24 Z M22 22 L25 33 L20 30.5 L17 33 L15 24 Z" fill={m.ribbon} />
       <circle cx="15" cy="13" r="12" fill={m.fill} stroke={m.edge} strokeWidth="2.5" />
       <circle cx="11" cy="8.5" r="3" fill="#FFFFFF" opacity="0.45" />
-      <text x="15" y="17.5" textAnchor="middle" fontSize="13" fontWeight="900" fill={m.ink} fontFamily="'Plus Jakarta Sans', Arial, sans-serif">{rank}</text>
+      <text x="15" y="17.5" textAnchor="middle" fontSize="13" fontWeight="900" fill={m.ink} fontFamily="'IBM Plex Sans', Arial, sans-serif">{rank}</text>
     </svg>
   );
 };

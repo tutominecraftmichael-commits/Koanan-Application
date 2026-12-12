@@ -260,7 +260,7 @@ const HomeworkDetail: React.FC<{
         ) : (
           <>
             <p className="mt-1 text-[12.5px] font-semibold text-slate-500 dark:text-slate-400">
-              {quest ? 'Quête du jour : ' : ''}{targetCount} mini-leçon{targetCount > 1 ? 's' : ''}{doneCount > 0 ? ` · ${doneCount} faite${doneCount > 1 ? 's' : ''}` : ''} — les plus fragiles d’abord
+              {quest ? 'Programme du jour : ' : ''}{targetCount} mini-leçon{targetCount > 1 ? 's' : ''}{doneCount > 0 ? ` · ${doneCount} faite${doneCount > 1 ? 's' : ''}` : ''} — les plus fragiles d’abord
             </p>
             <ul className="mt-3 space-y-2">
               {plan.today.map((x) => (

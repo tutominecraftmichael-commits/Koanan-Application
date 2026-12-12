@@ -71,7 +71,7 @@ import { PwaInstallPromptModal } from './components/common/PwaInstallPromptModal
 import { sanitizeUserProfileUpdate } from './lib/subscriptionGuard';
 import { UltimateCompletionCelebrationModal } from './components/celebration/UltimateCompletionCelebrationModal';
 import { checkAndPerformWeeklyRollover } from './services/weeklyRecapService';
-import { awardCompletedSessions, awardMiniLesson, awardUnlockTest, grantEnergy, spendEnergy, finishSeries, loseSeries, clearPendingEvents, gamificationOf, energyNow, hasUnlimitedEnergy, lessonXp, addServerXp } from './lib/gamification/gamification';
+import { awardCompletedSessions, awardMiniLesson, awardUnlockTest, clearPendingEvents, gamificationOf, lessonXp } from './lib/gamification/gamification';
 import { callLeague, type LeagueBoard } from './services/leagueApi';
 import {
   clearFriendNotices,
@@ -101,7 +101,6 @@ import { nextNameChangeAt } from '../api/_nameRules.js';
 import { leagueAvatarOf } from './lib/gamification/leagueAvatar';
 import { getDisplayAvatar } from './lib/avatar';
 import { XpBurst } from './features/gamification/XpBurst';
-import { ExerciseFab } from './features/gamification/ExerciseFab';
 import { TutorFab } from './features/tutor/TutorFab';
 import { useCandle } from './features/v2/useCandle';
 import { CandleCelebration } from './features/v2/CandleCelebration';
@@ -109,7 +108,6 @@ import { BreakSuggestion } from './features/v2/BreakSuggestion';
 // Onglet EDT (refonte 2026-12-09) : grille de la semaine, import photo, révisions dans les heures libres
 const TimetableV2 = lazyView(() => import('./features/v2/TimetableV2').then(m => m.TimetableV2));
 import { recordPlanLesson } from './lib/studyOrganizer';
-import { SeriesErrorBoundary } from './features/gamification/SeriesErrorBoundary';
 import { SuperProActivationModal } from './components/pro/SuperProActivationModal';
 import { KonanPlusActivationModal } from './components/plus/KonanPlusActivationModal';
 import { KonanPlusGroupModal } from './components/plus/KonanPlusGroupModal';
@@ -137,8 +135,6 @@ const loadSubjectManager = () => import('./features/subjects/SubjectManager').th
 const loadPlannerView = () => import('./features/planner/PlannerView').then(m => m.PlannerView);
 const loadStatsPageV2 = () => import('./features/v2/StudyStats').then(m => m.StatsPageV2);
 const loadFocusMode = () => import('./features/focus/FocusMode').then(m => m.FocusMode);
-const loadMiniGamesHubView = () => import('./features/gamification/MiniGamesHubView').then((m) => m.MiniGamesHubView);
-const MiniGamesHubView = lazyView(loadMiniGamesHubView);
 const AvatarEditorModal = lazyView(() => import('./features/avatar/AvatarEditorModal').then((m) => m.AvatarEditorModal));
 const SubscriptionView = lazyView(() => import('./features/pro/SubscriptionView').then((m) => m.SubscriptionView));
 const TutorChat = lazyView(() => import('./features/tutor/TutorChat').then((m) => m.TutorChat));
@@ -169,7 +165,7 @@ const MatieresV2 = lazyView(loadMatieresV2);
 const DailyQuestsRecap = lazyView(() => import('./features/v2/DailyQuests').then(m => m.DailyQuestsRecap));
 import type { LaunchLessonArgs } from './features/v2/MatieresV2';
 import { adoptServerCandle, markPointDoneToday, recordCandleActivity } from './lib/candle';
-import { addQuestLesson, CHEST_EVENT, GOLD_EVENT } from './lib/questTime';
+import { addQuestLesson, GOLD_EVENT } from './lib/questTime';
 import { rememberLastSubject, rememberLastVolet } from './features/v2/useSubjectCards';
 import type { StemSubjectId, StemSubCategory, CurriculumGradeLevel } from './lib/curriculum/types';
 import { EXAM_PREP_DURATIONS, formatExactDurationFrench, isTerminaleExamGrade } from './lib/exam/examPrepRules';
@@ -909,9 +905,7 @@ export function App() {
     if (preview.gained > 0) setXpBurst({ amount: preview.gained, id: Date.now() });
   }, [state.studySessions, gamificationEnabled]);
 
-  // Icône d'exercices (étape 2) : séries de 10 QCM, énergie ⚡ pour les comptes Gratuit
-  const [isExerciseOpen, setIsExerciseOpen] = useState(false);
-  const exercisePlan = effectivePlanTier;
+  // KONAN sérieux (fondateur, 2026-12-12) : mini-jeux, séries d'exercices et énergie ⚡ supprimés
   const updateGamification = (compute: (prev: AppState) => AppState['gamification'] | null) => {
     setState((prev) => {
       const g = compute(prev);
@@ -921,27 +915,6 @@ export function App() {
       return next;
     });
   };
-  const handleSpendEnergy = (): boolean => {
-    if (!spendEnergy(state.gamification, exercisePlan)) return false;
-    updateGamification((prev) => spendEnergy(prev.gamification, exercisePlan));
-    return true;
-  };
-  const handleFinishSeries =(mistakes: number, startedAt: Date, total: number): number => {
-    const now = new Date();
-    const preview = finishSeries(state.gamification, mistakes, startedAt, now, total);
-    updateGamification((prev) => finishSeries(prev.gamification, mistakes, startedAt, now, total).gamification);
-    return preview.gained;
-  };
-  // Course aux Questions : le serveur a arbitré la partie et versé lui-même pièces et XP (ligue) ;
-  // l'appli met seulement à jour l'affichage (pièces, total d'XP).
-  const handleCourseFinished = (r: { won: boolean; xp: number; coins: number; gold: number | null }) => {
-    if (typeof r.gold === 'number') setUserGold(r.gold);
-    if (r.xp > 0) updateGamification((prev) => addServerXp(prev.gamification, r.xp, 'Course aux Questions gagnée'));
-  };
-  const handleLoseSeries = useCallback((reason: string) => {
-    updateGamification((prev) => loseSeries(prev.gamification, reason));
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
 
   // Ligue (étape 3) : les gains d'XP sont envoyés au serveur, qui les vérifie et renvoie le classement
   const [leagueBoard, setLeagueBoard] = useState<LeagueBoard | null>(null);
@@ -1089,21 +1062,6 @@ export function App() {
       }
     }
   }, [subscriptionAccount]);
-
-  // Coffre du jour ouvert : énergie ajoutée tout de suite dans l'appli, tenue gagnée rechargée
-  useEffect(() => {
-    const onChest = (e: Event) => {
-      const chest = (e as CustomEvent<{ chest?: { kind?: string; energy?: number | 'full' } }>).detail?.chest;
-      if (chest?.kind === 'energy' && chest.energy !== undefined) {
-        updateGamification((prev) => grantEnergy(prev.gamification, chest.energy as number | 'full'));
-      } else if (chest?.kind === 'skin') {
-        void reloadAvatar();
-      }
-    };
-    window.addEventListener(CHEST_EVENT, onChest);
-    return () => window.removeEventListener(CHEST_EVENT, onChest);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [reloadAvatar]);
 
   const openAvatarEditor = useCallback((tab: EditorTab = 'skin') => {
     setAvatarEditorTab(tab);
@@ -3066,8 +3024,8 @@ export function App() {
           onRespondFriend={handleRespondFriend}
           onClearFriendNotices={handleClearFriendNotices}
           onOpenFriends={() => setProfileScreen('friends')}
-          gold={state.userAccount?.isLoggedIn ? userGold : null}
-          onOpenShop={() => openAvatarEditor('outfit')}
+          // KONAN sérieux (fondateur, 2026-12-12) : plus de boutique ni de pièces d'or affichées
+          gold={null}
           avatarConfig={displayAvatarConfig}
           hasCustomizedAvatar={hasCustomizedAvatar}
           questNotices={questState?.questNotices || []}
@@ -3075,12 +3033,8 @@ export function App() {
           onRespondQuest={handleRespondQuest}
           onOpenQuest={() => setActiveView('league')}
           onRefreshNotifications={() => { reloadFriends(); reloadQuests(); }}
-          // LMD, BTS : pas de cours, donc pas d'entraînement ni d'énergie (ils gagnent leurs XP au chronomètre)
-          energy={gamificationEnabled && gradeHasGuidedCourses ? {
-            value: energyNow(state.gamification).energy,
-            unlimited: hasUnlimitedEnergy(exercisePlan),
-          } : null}
-          onOpenExercises={() => setIsExerciseOpen(true)}
+          // KONAN sérieux (fondateur, 2026-12-12) : mini-jeux et énergie supprimés
+          energy={null}
           leagueDivision={leagueBoard?.division ?? null}
           subjectBackpack={gradeHasGuidedCourses ? (
             <Suspense fallback={null}>
@@ -3507,7 +3461,6 @@ export function App() {
                 }).gamification);
               }
             }}
-            onOpenMiniGames={() => setIsExerciseOpen(true)}
           />
         )}
 
@@ -3637,10 +3590,6 @@ export function App() {
         </ViewErrorBoundary>
       </main>
 
-      {/* Bouton flottant jaune des Mini-Jeux KONAN (XP à gogo, etc., avec charges ⚡) */}
-      {gamificationEnabled && gradeHasGuidedCourses && !isExerciseOpen && ['dashboard', 'planner', 'subjects', 'schedule', 'analytics', 'league'].includes(activeView) && (
-        <ExerciseFab gamification={state.gamification} planTier={exercisePlan} onOpen={() => setIsExerciseOpen(true)} />
-      )}
       {/* Séance sortie du plein écran (bouton retour, geste) : petit bouton pour y revenir, jamais bloquant */}
       {inSessionView && !isFullscreenNow && isFullscreenSupported() && (
         <button
@@ -3664,7 +3613,7 @@ export function App() {
       )}
 
       {/* Peluche KONÉ + bougie du jour juste au-dessus : visible en bas à droite pour Gratuit, Pro et Plus */}
-      {(state.userAccount?.isLoggedIn || state.isDemoMode) && !tutorOpen && !isExerciseOpen && ['dashboard', 'matieres', 'planner', 'subjects', 'schedule', 'analytics', 'league'].includes(activeView) && (
+      {(state.userAccount?.isLoggedIn || state.isDemoMode) && !tutorOpen && ['dashboard', 'matieres', 'planner', 'subjects', 'schedule', 'analytics', 'league'].includes(activeView) && (
         <TutorFab
           candleLevel={candle.level}
           canChat={tutorAvailable}
@@ -3706,28 +3655,6 @@ export function App() {
             onClose={() => setTutorOpen(null)}
           />
         </Suspense>
-      )}
-      {isExerciseOpen && (
-        <SeriesErrorBoundary onClose={() => setIsExerciseOpen(false)}>
-        <Suspense fallback={<div className="fixed inset-0 z-[80] bg-slate-50 dark:bg-[#0A0F1C] flex items-center justify-center"><ViewLoader /></div>}>
-          <MiniGamesHubView
-            userId={state.userAccount?.googleId || 'local_student'}
-            gradeLevel={canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw))}
-            gamification={state.gamification}
-            planTier={exercisePlan}
-            onSpend={handleSpendEnergy}
-            onFinish={handleFinishSeries}
-            onLose={handleLoseSeries}
-            onClose={() => setIsExerciseOpen(false)}
-            onUpgrade={() => { setIsExerciseOpen(false); handleViewPricing(); }}
-            playerName={effectiveStudentName}
-            playerClass={effectiveClassLabel}
-            avatarConfig={avatarConfig}
-            avatarSeed={friendsData?.me?.konanId || state.userAccount?.konanId || state.konanId || effectiveStudentName}
-            onCourseFinished={handleCourseFinished}
-          />
-        </Suspense>
-        </SeriesErrorBoundary>
       )}
 
       {/* Academic Track Presets Modal (ONLY FOR DEMO MODE) */}

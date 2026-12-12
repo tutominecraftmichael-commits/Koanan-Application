@@ -5,8 +5,7 @@
  * La fiche publique d'un élève (ligue, liste d'amis) est ici aussi.
  */
 import React, { useCallback, useEffect, useRef, useState } from 'react';
-import { ArrowLeft, Check, ChevronRight, Copy, CreditCard, Moon, Palette, Search, Settings, Shield, Store, Sun, UserCheck, UserPlus, Users, X } from 'lucide-react';
-import { GoldCoinIcon } from '../gamification/GoldCoin';
+import { ArrowLeft, Check, ChevronRight, Copy, CreditCard, Moon, Palette, Search, Settings, Shield, Sun, UserCheck, UserPlus, Users, X } from 'lucide-react';
 import { AnimatedAvatar } from '../avatar/AnimatedAvatar';
 import type { AvatarConfig } from '../../lib/avatar/avatarCatalog';
 import type { EditorTab } from '../avatar/AvatarEditorModal';
@@ -366,7 +365,6 @@ export const ProfilePage: React.FC<ProfilePageProps> = (props) => {
   const {
     onClose, name, avatarConfig, hasCustomizedAvatar = false, onOpenAvatarEditor, classLabel, konanId, planTier,
     totalXp, friends, friendsError, leaguePeers = [], onReloadFriends, onOpenPlans, onOpenSettings, onOpenPrivacyPolicy,
-    gold, onOpenShop,
   } = props;
   const { toggleTheme, isLight } = useTheme();
   const [screen, setScreen] = useState<'menu' | 'friends' | 'privacy'>(props.initialScreen || 'menu');
@@ -571,21 +569,7 @@ export const ProfilePage: React.FC<ProfilePageProps> = (props) => {
                 detail={<span className={`text-xs font-extrabold ${tierTone(planTier)}`}>{tierLabel(planTier)}</span>}
                 onClick={onOpenPlans}
               />
-              {(onOpenAvatarEditor || onOpenShop) && (
-                <MenuItem
-                  icon={<Store className="w-[18px] h-[18px] text-amber-500" />}
-                  label="Boutique de skins"
-                  detail={
-                    typeof gold === 'number' ? (
-                      <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-amber-50 dark:bg-amber-500/15 border border-amber-200 dark:border-amber-400/30 text-[11px] font-black tabular-nums text-amber-700 dark:text-amber-300">
-                        <GoldCoinIcon size={13} />
-                        {fr(gold)}
-                      </span>
-                    ) : undefined
-                  }
-                  onClick={() => (onOpenAvatarEditor ? onOpenAvatarEditor('outfit') : onOpenShop?.())}
-                />
-              )}
+              {/* KONAN sérieux (fondateur, 2026-12-12) : boutique de skins retirée */}
               <MenuItem
                 icon={<Users className="w-[18px] h-[18px]" />}
                 label="Mes amis"

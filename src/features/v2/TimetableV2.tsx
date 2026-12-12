@@ -292,14 +292,14 @@ export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlo
             ) : (
               <p className="py-3 text-[13px] font-semibold text-slate-600 dark:text-slate-300">
                 {nextNames.length
-                  ? `Ce jour-là, tes ${day >= 5 ? 3 : 2} quêtes de révision porteront sur ${nextNames.slice(0, 3).join(', ')} : 4 à 7 mini-leçons par matière, un coffre par quête.`
-                  : `Ce jour-là, tes ${day >= 5 ? 3 : 2} quêtes de révision porteront sur les matières que tu travailles le moins : 4 à 7 mini-leçons chacune.`}
+                  ? `Ce jour-là, ton programme portera sur ${nextNames.slice(0, 3).join(', ')} : 4 à 7 mini-leçons par matière.`
+                  : `Ce jour-là, ton programme portera sur les matières que tu travailles le moins : 4 à 7 mini-leçons chacune.`}
               </p>
             )}
           </div>
           {day === todayIdx && (
             <p className="border-t border-sky-100 px-4 py-2.5 text-[12px] font-semibold text-slate-500 dark:border-sky-500/20 dark:text-slate-400">
-              Ce sont tes quêtes de révision du jour (aussi sur l’accueil) : chaque quête finie donne un coffre.
+              C’est ton programme du jour (aussi sur l’accueil).
             </p>
           )}
         </section>
