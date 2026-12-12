@@ -234,12 +234,20 @@ export const AllSubjectsStatsView: React.FC<{
   /** Absent : page Statistiques du menu (pas de retour). */
   onBack?: () => void;
   onOpenSubject: (key: string) => void;
-}> = ({ userId, cards, onBack, onOpenSubject }) => {
+  /** Cartes déjà réduites aux matières de l'emploi du temps importé. */
+  fromTimetable?: boolean;
+}> = ({ userId, cards, onBack, onOpenSubject, fromTimetable = false }) => {
   const [period, setPeriod] = useState<7 | 0>(7);
   const minutes = useMemo(() => getMinutesBySubject(userId, period), [userId, period]);
-  const items = cards.map((c) => ({ key: c.key, title: c.title, color: c.color, min: minutes[c.key] || 0 }));
-  const total = items.reduce((a, r) => a + r.min, 0);
-  const ranked = [...items].sort((a, b) => b.min - a.min);
+  const all = cards.map((c) => ({ key: c.key, title: c.title, color: c.color, min: minutes[c.key] || 0 }));
+  // Fondateur, 2026-12-12 : sans emploi du temps, la figure prenait TOUTES les matières de la classe (26 en LMD,
+  // toutes filières) → illisible. Sans emploi du temps : seulement les matières travaillées.
+  // Dans tous les cas, au plus 10 pointes (les plus travaillées) ; le détail complet reste dans la liste.
+  const shown = fromTimetable ? all : all.filter((i) => i.min > 0);
+  const ranked = [...shown].sort((a, b) => b.min - a.min);
+  const radarKeys = new Set(ranked.slice(0, 10).map((r) => r.key));
+  const items = shown.filter((i) => radarKeys.has(i.key));
+  const total = shown.reduce((a, r) => a + r.min, 0);
 
   return (
     <div>
@@ -277,6 +285,11 @@ export const AllSubjectsStatsView: React.FC<{
         {total === 0 && (
           <p className="mt-1 text-center text-[12.5px] leading-snug text-slate-500 dark:text-slate-400">Fais une mini-leçon : la figure se remplit avec le temps passé dans chaque matière.</p>
         )}
+        {!fromTimetable && (
+          <p className="mt-2 rounded-xl bg-sky-50 px-3 py-2 text-center text-[12.5px] font-semibold leading-snug text-sky-800 dark:bg-sky-400/10 dark:text-sky-300">
+            Importe ton emploi du temps (onglet EDT) : la figure montrera toutes tes matières, même celles pas encore travaillées.
+          </p>
+        )}
         {/* Détail (et vue lisible sans la figure) */}
         <ul className="mt-3 divide-y divide-slate-100 dark:divide-slate-800">
           {ranked.map((r) => (
@@ -290,7 +303,7 @@ export const AllSubjectsStatsView: React.FC<{
             </li>
           ))}
         </ul>
-        <p className="mt-2 text-[12px] font-semibold text-slate-500 dark:text-slate-400">Touche une matière pour voir sa courbe et ses XP.</p>
+        {ranked.length > 0 && <p className="mt-2 text-[12px] font-semibold text-slate-500 dark:text-slate-400">Touche une matière pour voir sa courbe et ses XP.</p>}
       </section>
     </div>
   );
@@ -309,10 +322,10 @@ export const StatsPageV2: React.FC<{
   classSlots?: ClassSlot[];
 }> = ({ userId, grade, xpBySubject, subjects, classSlots }) => {
   const { cards: allCards, failed } = useSubjectCards(userId, grade);
-  const cards = useMemo(() => {
-    if (!allCards || !subjects?.length || !classSlots?.length) return allCards;
+  const { cards, fromTimetable } = useMemo(() => {
+    if (!allCards || !subjects?.length || !classSlots?.length) return { cards: allCards, fromTimetable: false };
     const keep = new Set(Object.keys(classDaysByCard(allCards, subjects, classSlots, grade)));
-    return keep.size ? allCards.filter((c) => keep.has(c.key)) : allCards;
+    return keep.size ? { cards: allCards.filter((c) => keep.has(c.key)), fromTimetable: true } : { cards: allCards, fromTimetable: false };
   }, [allCards, subjects, classSlots, grade]);
   const [key, setKey] = useState<string | null>(null);
   const card = key ? cards?.find((c) => c.key === key) || null : null;
@@ -325,7 +338,7 @@ export const StatsPageV2: React.FC<{
       {card ? (
         <SubjectStatsView userId={userId} card={card} xp={xpBySubject?.[card.key] || 0} backLabel="Statistiques" onBack={() => setKey(null)} />
       ) : (
-        <AllSubjectsStatsView userId={userId} cards={cards} onOpenSubject={setKey} />
+        <AllSubjectsStatsView userId={userId} cards={cards} fromTimetable={fromTimetable} onOpenSubject={setKey} />
       )}
     </div>
   );

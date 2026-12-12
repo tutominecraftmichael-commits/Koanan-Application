@@ -171,7 +171,7 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
       ) : statsCard ? (
         <SubjectStatsView userId={userId} card={statsCard} xp={xpBySubject?.[statsCard.key] || 0} onBack={() => { click(); setStats(null); }} />
       ) : stats === 'all' ? (
-        <AllSubjectsStatsView userId={userId} cards={timetableKeys ? cards.filter((c) => timetableKeys.has(c.key)) : cards} onBack={() => { click(); setStats(null); }} onOpenSubject={(key) => { click(); setStats(key); }} />
+        <AllSubjectsStatsView userId={userId} cards={timetableKeys ? cards.filter((c) => timetableKeys.has(c.key)) : cards} fromTimetable={!!timetableKeys} onBack={() => { click(); setStats(null); }} onOpenSubject={(key) => { click(); setStats(key); }} />
       ) : selected ? (
         <SubjectMap
           card={selected}
