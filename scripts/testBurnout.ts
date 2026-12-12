@@ -7,6 +7,10 @@ import {
   pausePoints, schoolDayLoads, sleepPoints, zoneOf, END_TIME_MINUTES, START_DELAY_MINUTES,
   type BurnoutInputs,
 } from '../src/lib/burnout/burnoutScore';
+import {
+  baseRhythm, consequenceOf, effectiveSleep, finalizeRhythm, proposals, scoreOf,
+  type NegotiationContext,
+} from '../src/lib/burnout/negotiation';
 
 let failures = 0;
 function eq(label: string, got: unknown, want: unknown) {
@@ -109,6 +113,73 @@ eq('fin du mardi', loads.find((d) => d.day === 1)?.endMinutes, 17 * 60);
 const causes = localCauses({ sleepHours: 6.5, endMinutes: 23 * 60, revisionHours: 2.5, schoolHours: 8, pauseStyle: 'when_tired', decompressionMinutes: 15 }, mid, loads);
 eq('nombre de causes', causes.length, 5);
 eq('jours cités', causes.some((c) => c.includes('mardis et jeudis')), true);
+
+// ---------------------------------------------------------------------------------------------
+// Négociation
+// ---------------------------------------------------------------------------------------------
+const answers = { startDelay: 'immediate' as const, revisionHours: 2, endTime: 'after_2330' as const, pauseStyle: 'marathon' as const, sleepHours: 6 };
+const ctx: NegotiationContext = {
+  schoolHours: heavyDaysSchoolHours(loads), loads, manualWeek: false,
+  schoolEnd: 17 * 60, firstClass: 7 * 60, declaredSleep: 6, declaredEnd: END_TIME_MINUTES.after_2330,
+};
+const base = baseRhythm(answers);
+const verdict = computeBurnout({
+  sleepHours: 6, endMinutes: END_TIME_MINUTES.after_2330, revisionHours: 2, schoolHours: ctx.schoolHours,
+  pauseStyle: 'marathon', decompressionMinutes: START_DELAY_MINUTES.immediate,
+});
+eq('départ = verdict', scoreOf(base, ctx).score, verdict.score);
+eq('fenêtre de départ', `${base.start}-${base.end}`, `${22 * 60}-${24 * 60}`);
+
+const cards = proposals(base, ctx);
+eq('cartes proposées', cards.map((c) => c.id).sort().join(','), 'break,evening,method,sleep');
+for (const c of cards) {
+  eq(`gain exact ${c.id}`, c.gain, scoreOf(base, ctx).score - scoreOf(c.apply(base), ctx).score);
+  eq(`gain positif ${c.id}`, c.gain > 0, true);
+}
+const ev = cards.find((c) => c.id === 'evening')!;
+const afterEvening = ev.apply(base);
+eq('soir : fin avant 21 h 30', afterEvening.end <= 21 * 60 + 30, true);
+eq('soir : après la pause des cours', afterEvening.start >= 17 * 60 + 45, true);
+eq('soir : facteur tardif à 0', scoreOf(afterEvening, ctx).late, 0);
+eq('soir : sommeil non pénalisé', effectiveSleep(afterEvening, ctx), 6);
+
+const method50 = proposals(base, ctx, { method: 'blocks_50_10' }).find((c) => c.id === 'method')!;
+eq('méthode modifiée 50/10', method50.apply(base).pauseStyle, 'blocks_50_10');
+
+// Tout accepter : le risque doit nettement baisser
+let r = base;
+for (let i = 0; i < 6; i++) { const next = proposals(r, ctx)[0]; if (!next) break; r = next.apply(r); }
+eq('tout accepté : rythme sain', scoreOf(r, ctx).score <= 35, true);
+eq('plus aucune carte utile', proposals(r, ctx).length, 0);
+
+// Finir plus tard qu'avant : moins de sommeil, conséquence affichée
+const later = { ...base, end: base.end + 60 };
+eq('sommeil réduit', effectiveSleep(later, ctx), 5);
+const healthyR = r;
+const worse = { ...healthyR, end: 23 * 60 + 45, start: 22 * 60 };
+const why = consequenceOf(healthyR, worse, ctx);
+eq('conséquence chiffrée', /^\+\d+ % : /.test(why || ''), true);
+eq('pas de conséquence si ça baisse', consequenceOf(worse, healthyR, ctx), null);
+
+// Semaine saisie à la main : carte « révision courte en semaine »
+const manualCtx: NegotiationContext = { ...ctx, manualWeek: true, schoolHours: 8, loads: [0, 1, 2, 3, 4].map((day) => ({ day, hours: 8, endMinutes: 17 * 60, startMinutes: 7 * 60 })) };
+const heavyCard = proposals(baseRhythm({ ...answers, revisionHours: 3 }), manualCtx).find((c) => c.id === 'heavy');
+eq('carte semaine légère', heavyCard?.title, 'Révision courte en semaine');
+
+// « Dormir 8 h » accepté : la révision garde sa durée, et finir tard reprend du sommeil
+const sleepCard = proposals(base, ctx).find((c) => c.id === 'sleep')!;
+const slept = sleepCard.apply(base);
+eq('sommeil : durée de révision gardée', slept.end - slept.start, base.end - base.start);
+eq('sommeil : 8 h effectives', effectiveSleep(slept, ctx), 8);
+const sleptLate = { ...slept, end: 23 * 60 + 30 };
+eq('sommeil 8 h mais fin 23 h 30 (réveil 6 h) : 6 h possibles', effectiveSleep(sleptLate, ctx), 6);
+eq('fin 22 h 30 (réveil 6 h) : 7 h possibles', effectiveSleep({ ...slept, end: 22 * 60 + 30 }, ctx), 7);
+eq('finir tard fait remonter le risque', scoreOf(sleptLate, ctx).score > scoreOf(slept, ctx).score, true);
+eq('coucher jamais avant la fin des révisions', finalizeRhythm(sleptLate, ctx, verdict.score).bedtime >= sleptLate.end + 30, true);
+
+const fin = finalizeRhythm(r, ctx, verdict.score);
+eq('rythme final : score', fin.score, scoreOf(r, ctx).score);
+eq('rythme final : réveil', fin.wake, 6 * 60);
 
 if (failures) {
   console.error(`\n${failures} test(s) en échec.`);

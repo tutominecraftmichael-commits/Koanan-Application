@@ -2257,3 +2257,7 @@ select,
 @media (prefers-reduced-motion: reduce) {
   .kb-bar-pulse, .kb-sheet { animation: none; }
 }
+/* Accueil anti-burnout, lot C : l'ecart du risque rebondit a chaque geste */
+@keyframes kb-pop { 0% { transform: scale(0.85); opacity: 0.6; } 60% { transform: scale(1.08); opacity: 1; } 100% { transform: scale(1); } }
+.kb-pop { animation: kb-pop 260ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+@media (prefers-reduced-motion: reduce) { .kb-pop { animation: none; } }
