@@ -6,6 +6,8 @@ import { localYmd } from '../../lib/curriculum/reviewMemory';
 import { SubjectGlyph } from './SubjectGlyph';
 import { useSubjectCards } from './useSubjectCards';
 import type { CurriculumGradeLevel } from '../../lib/curriculum/types';
+import type { ClassSlot, Subject } from '../../types';
+import { classDaysByCard } from '../../lib/dailyQuests';
 
 /** « 35 min », « 1 h », « 1 h 05 ». */
 export function formatMinutes(min: number): string {
@@ -298,8 +300,20 @@ export const AllSubjectsStatsView: React.FC<{
  * Page « Statistiques » (menu Plus) : la figure de toutes les matières, puis la courbe et les XP
  * de la matière touchée. Remplace l'ancien tableau « Progression & Analytics d'Étude ».
  */
-export const StatsPageV2: React.FC<{ userId: string; grade: CurriculumGradeLevel | null; xpBySubject?: Record<string, number> }> = ({ userId, grade, xpBySubject }) => {
-  const { cards, failed } = useSubjectCards(userId, grade);
+export const StatsPageV2: React.FC<{
+  userId: string;
+  grade: CurriculumGradeLevel | null;
+  xpBySubject?: Record<string, number>;
+  /** Emploi du temps importé : la figure ne montre QUE ses matières (fondateur, 2026-12-12, LMD). */
+  subjects?: Subject[];
+  classSlots?: ClassSlot[];
+}> = ({ userId, grade, xpBySubject, subjects, classSlots }) => {
+  const { cards: allCards, failed } = useSubjectCards(userId, grade);
+  const cards = useMemo(() => {
+    if (!allCards || !subjects?.length || !classSlots?.length) return allCards;
+    const keep = new Set(Object.keys(classDaysByCard(allCards, subjects, classSlots, grade)));
+    return keep.size ? allCards.filter((c) => keep.has(c.key)) : allCards;
+  }, [allCards, subjects, classSlots, grade]);
   const [key, setKey] = useState<string | null>(null);
   const card = key ? cards?.find((c) => c.key === key) || null : null;
   const box = 'mx-auto mt-10 max-w-sm rounded-2xl border border-slate-200 bg-white p-6 text-center text-[13.5px] font-semibold text-slate-600 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-400';

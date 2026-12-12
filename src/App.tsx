@@ -3603,6 +3603,8 @@ export function App() {
               userId={state.userAccount?.googleId || 'local_student'}
               grade={canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null}
               xpBySubject={state.gamification?.xpBySubject}
+              subjects={state.subjects}
+              classSlots={state.classSlots}
             />
           ) : (
             <div className="text-center py-16 space-y-4">
