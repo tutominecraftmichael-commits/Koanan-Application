@@ -1429,23 +1429,23 @@ export const MATHS_TLE_C_L14_ISOMETRIES: CurriculumChapter = {
         {
           "stepNumber": 5,
           "stepKind": "piege",
-          "stepTitle": "IOJ ou OIJ ? L'incohérence de la source",
-          "stepTheme": "IOJ ou OIJ ? L'incohérence de la source",
-          "stepBadge": "IOJ ou OIJ ? L'incohérence de la source",
-          "paragraphText": "• Attention : dans la situation complexe du pagne, la source utilise à la fois « IOJ » et « OIJ » pour désigner le même triangle.\n• C'est une incohérence de notation de la source, signalée telle quelle : on retient « OIJ », le triangle image de $CIA$ par l'homothétie de centre $I$ et de rapport $2$.",
-          "konanTip": "Quand une source écrit deux noms différents pour le même objet, signale-le et choisis un seul nom : ici OIJ.",
+          "stepTitle": "Le piège de l'homothétie",
+          "stepTheme": "Le piège de l'homothétie",
+          "stepBadge": "Le piège de l'homothétie",
+          "paragraphText": "• Dans le motif du pagne, le grand triangle $OIJ$ est l'image du petit triangle $CIA$ par l'homothétie de centre $I$ et de rapport $2$.\n• Attention : cette homothétie n'est pas une isométrie. Elle multiplie toutes les longueurs par $2$ : $OIJ$ a la même forme que $CIA$, mais pas la même taille.",
+          "konanTip": "Une homothétie de rapport $k$ n'est une isométrie que si $k = 1$ ou $k = -1$ : sinon, les distances changent.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l14_isometries_p06_q5",
             "type": "mcq",
-            "prompt": "Dans la situation du pagne, la source désigne le triangle image de $CIA$ par l'homothétie de centre $I$ et de rapport $2$ par :",
+            "prompt": "Le triangle $OIJ$ est l'image du triangle $CIA$ par l'homothétie de centre $I$ et de rapport $2$. Cette homothétie est-elle une isométrie ?",
             "options": [
-              "« IOJ » uniquement",
-              "« OIJ » uniquement",
-              "À la fois « IOJ » et « OIJ » (incohérence de la source)",
-              "« BAC »"
+              "Oui, car elle conserve la forme du triangle",
+              "Oui, car elle a un centre",
+              "Non, car elle multiplie les longueurs par $2$",
+              "Non, car elle change l'ordre des sommets"
             ],
             "correctAnswerIndex": 2,
-            "explanation": "La source utilise à la fois « IOJ » et « OIJ » pour le même triangle : c'est une incohérence de notation, signalée telle quelle."
+            "explanation": "Une isométrie conserve les distances ; ici, chaque côté de $OIJ$ mesure le double du côté correspondant de $CIA$."
           }
         },
         {
@@ -1543,15 +1543,15 @@ export const MATHS_TLE_C_L14_ISOMETRIES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_geometrie_l14_isometries_p06_q5",
           "type": "mcq",
-          "prompt": "Dans la situation du pagne, la source désigne le triangle image de $CIA$ par l'homothétie de centre $I$ et de rapport $2$ par :",
+          "prompt": "Le triangle $OIJ$ est l'image du triangle $CIA$ par l'homothétie de centre $I$ et de rapport $2$. Cette homothétie est-elle une isométrie ?",
           "options": [
-            "« IOJ » uniquement",
-            "« OIJ » uniquement",
-            "À la fois « IOJ » et « OIJ » (incohérence de la source)",
-            "« BAC »"
+            "Oui, car elle conserve la forme du triangle",
+            "Oui, car elle a un centre",
+            "Non, car elle multiplie les longueurs par $2$",
+            "Non, car elle change l'ordre des sommets"
           ],
           "correctAnswerIndex": 2,
-          "explanation": "La source utilise à la fois « IOJ » et « OIJ » pour le même triangle : c'est une incohérence de notation, signalée telle quelle."
+          "explanation": "Une isométrie conserve les distances ; ici, chaque côté de $OIJ$ mesure le double du côté correspondant de $CIA$."
         },
         {
           "id": "terminale_c_maths_geometrie_l14_isometries_p06_q6",
