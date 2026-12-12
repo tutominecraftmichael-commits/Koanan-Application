@@ -1,9 +1,38 @@
 /** Passage des réponses de l'accueil aux entrées du moteur de score (lib/burnout/burnoutScore). */
 import {
-  END_TIME_MINUTES, FACTOR_MAX, START_DELAY_MINUTES,
-  type BurnoutBreakdown, type BurnoutFactorId, type BurnoutInputs,
+  END_TIME_MINUTES, FACTOR_MAX, START_DELAY_MINUTES, schoolDayLoads,
+  type BurnoutBreakdown, type BurnoutFactorId, type BurnoutInputs, type SchoolDayLoad,
 } from '../../../lib/burnout/burnoutScore';
+import type { ExtractedPdfSchedule } from '../../../types';
 import type { HabitAnswers } from './HabitQuestions';
+
+export type EdtFormat = 'scolaire' | 'lmd';
+
+/** Semaine de cours de l'élève (étape 1) : lue sur la photo, ou horaires moyens saisis sans emploi du temps. */
+export type SchoolWeek =
+  | { mode: 'photo'; schedule: ExtractedPdfSchedule; format: EdtFormat; chosenClass?: string }
+  | { mode: 'manual'; hoursPerDay: number; endMinutes: number };
+
+export const DAY_NAMES = ['Lundi', 'Mardi', 'Mercredi', 'Jeudi', 'Vendredi', 'Samedi', 'Dimanche'];
+
+/** Heures de cours par jour (sans emploi du temps : du lundi au vendredi, mêmes horaires chaque jour). */
+export function weekLoads(week: SchoolWeek | null): SchoolDayLoad[] {
+  if (!week) return [];
+  if (week.mode === 'photo') return schoolDayLoads(week.schedule.slots);
+  return [0, 1, 2, 3, 4].map((day) => ({
+    day,
+    hours: week.hoursPerDay,
+    endMinutes: week.endMinutes,
+    startMinutes: Math.max(0, week.endMinutes - Math.round(week.hoursPerDay * 60) - 120),
+  }));
+}
+
+/** Heure habituelle de fin des cours (médiane des jours de cours), utile pour placer les révisions. */
+export function usualSchoolEnd(loads: SchoolDayLoad[]): number | null {
+  if (!loads.length) return null;
+  const ends = loads.map((d) => d.endMinutes).sort((a, b) => a - b);
+  return ends[Math.floor(ends.length / 2)];
+}
 
 /** Sans emploi du temps lu : journée de cours type d'un lycéen (7 h). */
 export const DEFAULT_SCHOOL_HOURS = 7;

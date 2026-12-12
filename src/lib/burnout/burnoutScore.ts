@@ -194,15 +194,15 @@ export function formatClock(minutes: number): string {
   if (m === 0) return 'minuit';
   const h = Math.floor(m / 60);
   const mm = m % 60;
-  return `${h} h${mm ? ` ${String(mm).padStart(2, '0')}` : ''}`;
+  return `${h} h${mm ? ` ${String(mm).padStart(2, '0')}` : ''}`;
 }
 
 export function formatHours(hours: number): string {
   const totalMin = Math.round(hours * 60);
   const h = Math.floor(totalMin / 60);
   const m = totalMin % 60;
-  if (!h) return `${m} min`;
-  return `${h} h${m ? ` ${String(m).padStart(2, '0')}` : ''}`;
+  if (!h) return `${m} min`;
+  return `${h} h${m ? ` ${String(m).padStart(2, '0')}` : ''}`;
 }
 
 const DAY_LABEL = ['lundis', 'mardis', 'mercredis', 'jeudis', 'vendredis', 'samedis', 'dimanches'];

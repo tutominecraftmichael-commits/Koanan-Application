@@ -1,38 +1,39 @@
 /**
  * ACCUEIL ANTI-BURNOUT (spécification du fondateur, 2026-12-12) : remplacera l'ancien parcours d'accueil.
- * Étapes : 1. emploi du temps (lot B) · 2. 5 questions · 3. verdict · 4. négociation (lot C) ·
+ * Étapes : 1. emploi du temps · 2. 5 questions · 3. verdict · 4. négociation (lot C) ·
  * 5. classe, planning et inscription (lot D).
- * Lot A : étapes 2 et 3, avec le score calculé sur le téléphone (lib/burnout/burnoutScore).
+ * Le score est calculé sur le téléphone (lib/burnout/burnoutScore) à partir de la vraie semaine de cours.
  * Aperçu : ouvrir l'appli avec « ?accueil=nouveau ».
  */
 import React, { useMemo, useState } from 'react';
-import type { ClassSlot } from '../../../types';
-import { computeBurnout, heavyDaysSchoolHours, localCauses, schoolDayLoads } from '../../../lib/burnout/burnoutScore';
+import { computeBurnout, heavyDaysSchoolHours, localCauses } from '../../../lib/burnout/burnoutScore';
+import { EdtStep } from './EdtStep';
 import { HabitQuestions, type HabitAnswers } from './HabitQuestions';
 import { VerdictScreen } from './VerdictScreen';
-import { inputsFromAnswers } from './model';
+import { inputsFromAnswers, weekLoads, type SchoolWeek } from './model';
 
-type Step = 'questions' | 'verdict' | 'next';
+type Step = 'edt' | 'questions' | 'verdict' | 'next';
 
-export const BurnoutOnboarding: React.FC<{
-  /** Créneaux de cours lus sur l'emploi du temps (lot B) */
-  classSlots?: ClassSlot[];
-  onExit?: () => void;
-}> = ({ classSlots = [], onExit }) => {
-  const [step, setStep] = useState<Step>('questions');
+export const BurnoutOnboarding: React.FC<{ onExit?: () => void }> = ({ onExit }) => {
+  const [step, setStep] = useState<Step>('edt');
+  const [week, setWeek] = useState<SchoolWeek | null>(null);
   const [answers, setAnswers] = useState<HabitAnswers | null>(null);
 
-  const loads = useMemo(() => schoolDayLoads(classSlots), [classSlots]);
+  const loads = useMemo(() => weekLoads(week), [week]);
   const schoolHours = useMemo(() => heavyDaysSchoolHours(loads), [loads]);
   const inputs = answers ? inputsFromAnswers(answers, schoolHours) : null;
   const breakdown = inputs ? computeBurnout(inputs) : null;
-  const causes = inputs && breakdown ? localCauses(inputs, breakdown, loads) : [];
+  const causes = inputs && breakdown ? localCauses(inputs, breakdown, week?.mode === 'photo' ? loads : []) : [];
+
+  if (step === 'edt') {
+    return <EdtStep initial={week} onBack={onExit} onDone={(w) => { setWeek(w); setStep('questions'); }} />;
+  }
 
   if (step === 'questions' || !answers || !breakdown) {
     return (
       <HabitQuestions
         initial={answers || undefined}
-        onBack={onExit}
+        onBack={() => setStep('edt')}
         onDone={(a) => { setAnswers(a); setStep('verdict'); }}
       />
     );
