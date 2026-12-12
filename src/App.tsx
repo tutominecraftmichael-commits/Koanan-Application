@@ -3165,6 +3165,7 @@ export function App() {
             onOpenHomework={openHomeworkPage}
             classLabel={effectiveClassLabel}
             onOpenSchedule={() => setActiveView('schedule')}
+            rhythmPlan={state.isDemoMode ? undefined : state.preferences?.burnoutPlan}
             league={leagueBoard?.eligible ? (() => {
               const me = leagueBoard.rows.find((r) => r.me);
               return { divisionName: leagueBoard.divisionName, rank: me?.rank ?? null, size: leagueBoard.rows.length };

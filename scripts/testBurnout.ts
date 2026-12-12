@@ -13,6 +13,7 @@ import {
 } from '../src/lib/burnout/negotiation';
 import { blocksLabel, previewWeek, subjectFamily, subjectWeight, toBurnoutPlan } from '../src/lib/burnout/weekPlan';
 import type { ClassSlot, Subject } from '../src/types';
+import { applyRebalance, dailyStatus, rebalancePlan, sessionDays, weekdayOfYmd } from '../src/lib/burnout/dailyRule';
 // @ts-expect-error module JS du serveur (sans types)
 import { buildDiagnosticPrompt, sanitizeDiagnosticInput, validateDiagnostic } from '../api/_burnoutDiagnostic.js';
 
@@ -240,6 +241,37 @@ eq('diag : réponse correcte gardée', validateDiagnostic({ causes: ['Tu finis t
 eq('diag : lien refusé', validateDiagnostic({ causes: ['Va voir https://exemple.com pour mieux dormir la nuit, vraiment.'] }), null);
 eq('diag : mot médical refusé', validateDiagnostic({ causes: ['Tu es en burn-out à cause de tes nuits trop courtes, il faut agir.'] }), null);
 eq('diag : mauvais format refusé', validateDiagnostic({ texte: 'bonjour' }), null);
+// ---------------------------------------------------------------------------------------------
+// Règle quotidienne (lot E) : +4 % par séance ratée (7 derniers jours), au plus +20 % ; rééquilibrée : +1 %
+// ---------------------------------------------------------------------------------------------
+eq('14 décembre 2026 = lundi', weekdayOfYmd('2026-12-14'), 0);
+const rulePlan = { score: 16, start: 20 * 60 + 30, end: 22 * 60 + 30, validatedAt: new Date(2026, 11, 7, 19, 0).toISOString() };
+eq('séances : soirs de semaine après la validation, pas ce soir avant la fin', sessionDays(rulePlan, '2026-12-14', 18 * 60).join(','), '2026-12-08,2026-12-09,2026-12-10,2026-12-11');
+const lit = new Set(['2026-12-08', '2026-12-10']);
+const st = dailyStatus(rulePlan, lit, null, '2026-12-14', 18 * 60);
+eq('2 séances ratées', st.missed.join(','), '2026-12-09,2026-12-11');
+eq('+8 %', st.penalty, 8);
+eq('indice du jour', st.score, 24);
+eq('ce soir compte une fois le créneau passé (+ 1 h)', dailyStatus(rulePlan, lit, null, '2026-12-14', 23 * 60 + 45).missed.length, 3);
+eq('ce soir pas encore compté juste après le créneau', dailyStatus(rulePlan, lit, null, '2026-12-14', 22 * 60 + 45).missed.length, 2);
+const oldPlan = { ...rulePlan, validatedAt: new Date(2026, 10, 1).toISOString() };
+eq('au plus +20 %', dailyStatus(oldPlan, new Set(), null, '2026-12-14', 23 * 60 + 45).penalty, 20);
+eq('le week-end ne compte pas', sessionDays(oldPlan, '2026-12-13', 12 * 60).includes('2026-12-12'), false);
+eq('une séance ratée il y a plus de 7 jours ne compte plus', dailyStatus(oldPlan, new Set(), null, '2026-12-21', 12 * 60).missed.includes('2026-12-11'), false);
+const plan2 = rebalancePlan(2, rulePlan, '2026-12-14', 18 * 60);
+eq('rattrapage : 3 soirs dès ce soir', plan2.map((c) => c.ymd).join(','), '2026-12-14,2026-12-15,2026-12-16');
+eq('rattrapage : 50 min réparties', plan2.map((c) => c.minutes).join(','), '20,15,15');
+eq('rattrapage après le début du créneau : demain', rebalancePlan(1, rulePlan, '2026-12-14', 21 * 60)[0].ymd, '2026-12-15');
+eq('rattrapage : pas le week-end', rebalancePlan(2, rulePlan, '2026-12-11', 21 * 60).map((c) => c.ymd).join(','), '2026-12-14,2026-12-15,2026-12-16');
+const plan5 = rebalancePlan(5, rulePlan, '2026-12-14', 18 * 60);
+eq('5 séances : 4 soirs, 25 min au plus', plan5.length === 4 && plan5.every((c) => c.minutes <= 25), true);
+const reb = applyRebalance(null, st.pending, rulePlan, '2026-12-14', 18 * 60);
+const after = dailyStatus(rulePlan, lit, reb, '2026-12-14', 18 * 60);
+eq('rééquilibré : +1 % par séance', after.penalty, 2);
+eq('rééquilibré : plus de bouton', after.pending.length, 0);
+eq('rééquilibré : rattrapage visible', after.catchUp.length, 3);
+const reb2 = applyRebalance(reb, ['2026-12-14'], rulePlan, '2026-12-15', 18 * 60);
+eq('nouveau rééquilibrage : même soir additionné, 30 min au plus', reb2.plan.find((c) => c.ymd === '2026-12-15')!.minutes <= 30, true);
 if (failures) {
   console.error(`\n${failures} test(s) en échec.`);
   process.exit(1);

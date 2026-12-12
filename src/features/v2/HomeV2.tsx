@@ -8,7 +8,8 @@ import { ListSkeleton, type LaunchLessonArgs } from './MatieresV2';
 import { readLastSubject, readLastVolet, rememberLastSubject, useSubjectCards } from './useSubjectCards';
 import { DailyQuestsCard } from './DailyQuests';
 import { buildRevisionPlan, daysUntil, HOMEWORK_EVENT, HOMEWORK_KIND_LABEL, listHomework, whenLabel, type HomeworkItem } from '../../lib/homework';
-import type { ClassSlot, Subject } from '../../types';
+import type { BurnoutPlan, ClassSlot, Subject } from '../../types';
+import { RhythmCard } from './RhythmCard';
 
 /**
  * Accueil, KONAN sérieux (fondateur, 2026-12-12 ; maquette « KONAN sérieux » validée) :
@@ -40,6 +41,8 @@ interface Props {
   onOpenLeague?: () => void;
   /** KONÉ (Pro / Plus) : absent si l'élève n'y a pas accès. */
   onAskKone?: () => void;
+  /** Rythme validé à l'accueil anti-burnout : carte « Ton rythme » (règle du jour) */
+  rhythmPlan?: BurnoutPlan;
 }
 
 /** Matière affichée à l'accueil : la dernière travaillée, sinon la première qui a une leçon à faire. */
@@ -78,7 +81,7 @@ const label = 'text-[12px] font-semibold uppercase tracking-[0.06em] text-slate-
 
 export const HomeV2: React.FC<Props> = ({
   userId, grade, studentName, classLabel, onLaunchLesson, onOpenSubject, subjects, classSlots, onImportSchedule,
-  onOpenHomework, onOpenSchedule, league, onOpenLeague, onAskKone,
+  onOpenHomework, onOpenSchedule, league, onOpenLeague, onAskKone, rhythmPlan,
 }) => {
   const { cards, failed, refresh } = useSubjectCards(userId, grade);
   const [key] = useState<string | null>(() => readLastSubject());
@@ -121,6 +124,9 @@ export const HomeV2: React.FC<Props> = ({
         <h1 className="text-[22px] font-bold tracking-tight text-slate-900 dark:text-white">{firstName ? `Bonjour ${firstName}` : 'Bonjour'}</h1>
         {classLabel && <p className="mt-0.5 text-[13.5px] text-slate-600 dark:text-slate-400">{classLabel}</p>}
       </header>
+
+      {/* Ton rythme : indice du jour, séances ratées, rattrapage */}
+      {rhythmPlan && <RhythmCard userId={userId} plan={rhythmPlan} />}
 
       {/* À travailler maintenant */}
       <section className={`${cardBox} p-4`} aria-label="À travailler maintenant">
