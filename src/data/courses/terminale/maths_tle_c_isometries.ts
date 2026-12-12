@@ -48,16 +48,11 @@ export const MATHS_TLE_C_L14_ISOMETRIES: CurriculumChapter = {
           "paragraphText": "• Une isométrie du plan est une application qui conserve les distances : $M'N' = MN$ pour tous points $M$ et $N$.\n• Les translations, les symétries orthogonales et les rotations sont des isométries.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l14_isometries_p01_q1",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qu'une isométrie du plan ?",
-            "options": [
-              "Une application qui conserve les distances",
-              "Une application qui multiplie les distances par 2",
-              "Une application qui conserve les aires mais pas les distances",
-              "Une application qui envoie tout point sur lui-même"
-            ],
+            "type": "fill_words",
+            "prompt": "Une isométrie du plan est une application qui conserve ___.",
+            "options": ["les distances","les directions","les aires seulement"],
             "correctAnswerIndex": 0,
-            "explanation": "Une isométrie conserve les distances : M'N' = MN pour tous points M et N."
+            "explanation": "Pour tous points $M$ et $N$, $f(M)f(N) = MN$."
           }
         },
         {
@@ -90,16 +85,11 @@ export const MATHS_TLE_C_L14_ISOMETRIES: CurriculumChapter = {
           "paragraphText": "• Une isométrie conserve les longueurs et les angles droits : l'image d'un carré est un carré.\n• De même, l'image d'un triangle équilatéral est un triangle équilatéral, et l'image d'un angle droit est un angle droit (jamais un angle plat).",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l14_isometries_p01_q3",
-            "type": "mcq",
-            "prompt": "Quelle est l'image d'un triangle équilatéral par une isométrie ?",
-            "options": [
-              "Un triangle rectangle",
-              "Un triangle équilatéral",
-              "Un triangle quelconque",
-              "Un segment"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Une isométrie conserve les longueurs et les angles : l'image d'un triangle équilatéral est un triangle équilatéral."
+            "type": "fill_words",
+            "prompt": "Par une isométrie, l'image d'un triangle équilatéral est un triangle ___.",
+            "options": ["équilatéral","rectangle","quelconque"],
+            "correctAnswerIndex": 0,
+            "explanation": "Les longueurs des côtés sont conservées, donc elles restent égales."
           }
         },
         {
@@ -153,16 +143,11 @@ export const MATHS_TLE_C_L14_ISOMETRIES: CurriculumChapter = {
           "paragraphText": "• Les isométries usuelles sont les translations, les symétries orthogonales, les rotations, les symétries centrales et les symétries glissées.\n• Toute isométrie du plan est l'une de ces transformations (c'est le théorème de classification).",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l14_isometries_p01_q6",
-            "type": "mcq",
-            "prompt": "Parmi ces applications, laquelle est toujours une isométrie ?",
-            "options": [
-              "Une homothétie de rapport $3$",
-              "Une rotation",
-              "Une homothétie de rapport $\\frac{1}{2}$",
-              "Une application qui double les distances"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Une rotation conserve les distances : c'est toujours une isométrie. Une homothétie de rapport 3 ou 1/2 ne conserve pas les distances."
+            "type": "true_false",
+            "prompt": "Une rotation est toujours une isométrie du plan.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : une rotation conserve les distances (c'est même un déplacement)."
           }
         },
         {
@@ -201,16 +186,11 @@ export const MATHS_TLE_C_L14_ISOMETRIES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_geometrie_l14_isometries_p01_q1",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qu'une isométrie du plan ?",
-          "options": [
-            "Une application qui conserve les distances",
-            "Une application qui multiplie les distances par 2",
-            "Une application qui conserve les aires mais pas les distances",
-            "Une application qui envoie tout point sur lui-même"
-          ],
+          "type": "fill_words",
+          "prompt": "Une isométrie du plan est une application qui conserve ___.",
+          "options": ["les distances","les directions","les aires seulement"],
           "correctAnswerIndex": 0,
-          "explanation": "Une isométrie conserve les distances : M'N' = MN pour tous points M et N."
+          "explanation": "Pour tous points $M$ et $N$, $f(M)f(N) = MN$."
         },
         {
           "id": "terminale_c_maths_geometrie_l14_isometries_p01_q2",
@@ -227,16 +207,11 @@ export const MATHS_TLE_C_L14_ISOMETRIES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_geometrie_l14_isometries_p01_q3",
-          "type": "mcq",
-          "prompt": "Quelle est l'image d'un triangle équilatéral par une isométrie ?",
-          "options": [
-            "Un triangle rectangle",
-            "Un triangle équilatéral",
-            "Un triangle quelconque",
-            "Un segment"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Une isométrie conserve les longueurs et les angles : l'image d'un triangle équilatéral est un triangle équilatéral."
+          "type": "fill_words",
+          "prompt": "Par une isométrie, l'image d'un triangle équilatéral est un triangle ___.",
+          "options": ["équilatéral","rectangle","quelconque"],
+          "correctAnswerIndex": 0,
+          "explanation": "Les longueurs des côtés sont conservées, donc elles restent égales."
         },
         {
           "id": "terminale_c_maths_geometrie_l14_isometries_p01_q4",
@@ -266,16 +241,11 @@ export const MATHS_TLE_C_L14_ISOMETRIES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_geometrie_l14_isometries_p01_q6",
-          "type": "mcq",
-          "prompt": "Parmi ces applications, laquelle est toujours une isométrie ?",
-          "options": [
-            "Une homothétie de rapport $3$",
-            "Une rotation",
-            "Une homothétie de rapport $\\frac{1}{2}$",
-            "Une application qui double les distances"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Une rotation conserve les distances : c'est toujours une isométrie. Une homothétie de rapport 3 ou 1/2 ne conserve pas les distances."
+          "type": "true_false",
+          "prompt": "Une rotation est toujours une isométrie du plan.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : une rotation conserve les distances (c'est même un déplacement)."
         },
         {
           "id": "terminale_c_maths_geometrie_l14_isometries_p01_relier",
@@ -342,16 +312,11 @@ export const MATHS_TLE_C_L14_ISOMETRIES: CurriculumChapter = {
           "paragraphText": "• La composée de deux symétries orthogonales d'axes parallèles est une translation.\n• Si $H \\in (D)$ et $K$ est le projeté orthogonal de $H$ sur $(\\Delta)$, alors $s_{(\\Delta)} \\circ s_{(D)} = t_{2\\overrightarrow{HK}}$.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l14_isometries_p02_q1",
-            "type": "mcq",
-            "prompt": "Que vaut la composée de deux symétries orthogonales d'axes parallèles ?",
-            "options": [
-              "Une rotation",
-              "Une translation",
-              "Une symétrie orthogonale",
-              "Une homothétie"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "La composée de deux symétries d'axes parallèles est une translation de vecteur double du vecteur qui joint les deux axes."
+            "type": "fill_words",
+            "prompt": "La composée de deux symétries orthogonales d'axes parallèles est ___.",
+            "options": ["une translation","une rotation","une homothétie","une symétrie orthogonale"],
+            "correctAnswerIndex": 0,
+            "explanation": "Son vecteur vaut deux fois le vecteur qui va du premier axe au second, perpendiculairement aux axes."
           }
         },
         {
@@ -405,16 +370,11 @@ export const MATHS_TLE_C_L14_ISOMETRIES: CurriculumChapter = {
           "paragraphText": "• Exemple de la leçon : dans un rectangle $ABCD$, $s_{(IJ)} \\circ s_{(AD)} = t_{\\overrightarrow{AB}}$.\n• Et $s_{(IK)} \\circ s_{(IK)} = \\text{Id}_{\\mathcal{P}}$ : une symétrie composée avec elle-même donne l'identité.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l14_isometries_p02_q4",
-            "type": "mcq",
-            "prompt": "Que vaut $s_{(D)} \\circ s_{(D)}$ pour une droite $(D)$ ?",
-            "options": [
-              "$s_{(D)}$",
-              "L'identité $\\text{Id}_{\\mathcal{P}}$",
-              "Une translation",
-              "Une rotation"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Une symétrie est involutive : appliquée deux fois, elle redonne le point de départ, donc s(D)∘s(D) = Id."
+            "type": "fill_words",
+            "prompt": "Pour toute droite $(D)$, la composée $s_{(D)} \\circ s_{(D)}$ est ___.",
+            "options": ["l'identité","une translation","une rotation","la symétrie $s_{(D)}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Une symétrie orthogonale est sa propre réciproque."
           }
         },
         {
@@ -447,16 +407,11 @@ export const MATHS_TLE_C_L14_ISOMETRIES: CurriculumChapter = {
           "paragraphText": "• Une translation de vecteur non nul n'a aucun point fixe : chaque point est déplacé.\n• La seule translation qui a des points fixes est la translation de vecteur nul, c'est-à-dire l'identité.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l14_isometries_p02_q6",
-            "type": "mcq",
-            "prompt": "Une translation de vecteur non nul a-t-elle des points fixes ?",
-            "options": [
-              "Oui, un seul",
-              "Oui, une infinité",
-              "Non, aucun",
-              "Oui, deux"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Une translation de vecteur non nul déplace tous les points : elle n'a aucun point fixe."
+            "type": "true_false",
+            "prompt": "Une translation de vecteur non nul a une infinité de points fixes.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle n'en a aucun, car chaque point est déplacé du vecteur non nul."
           }
         },
         {
@@ -495,16 +450,11 @@ export const MATHS_TLE_C_L14_ISOMETRIES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_geometrie_l14_isometries_p02_q1",
-          "type": "mcq",
-          "prompt": "Que vaut la composée de deux symétries orthogonales d'axes parallèles ?",
-          "options": [
-            "Une rotation",
-            "Une translation",
-            "Une symétrie orthogonale",
-            "Une homothétie"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "La composée de deux symétries d'axes parallèles est une translation de vecteur double du vecteur qui joint les deux axes."
+          "type": "fill_words",
+          "prompt": "La composée de deux symétries orthogonales d'axes parallèles est ___.",
+          "options": ["une translation","une rotation","une homothétie","une symétrie orthogonale"],
+          "correctAnswerIndex": 0,
+          "explanation": "Son vecteur vaut deux fois le vecteur qui va du premier axe au second, perpendiculairement aux axes."
         },
         {
           "id": "terminale_c_maths_geometrie_l14_isometries_p02_q2",
@@ -534,16 +484,11 @@ export const MATHS_TLE_C_L14_ISOMETRIES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_geometrie_l14_isometries_p02_q4",
-          "type": "mcq",
-          "prompt": "Que vaut $s_{(D)} \\circ s_{(D)}$ pour une droite $(D)$ ?",
-          "options": [
-            "$s_{(D)}$",
-            "L'identité $\\text{Id}_{\\mathcal{P}}$",
-            "Une translation",
-            "Une rotation"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Une symétrie est involutive : appliquée deux fois, elle redonne le point de départ, donc s(D)∘s(D) = Id."
+          "type": "fill_words",
+          "prompt": "Pour toute droite $(D)$, la composée $s_{(D)} \\circ s_{(D)}$ est ___.",
+          "options": ["l'identité","une translation","une rotation","la symétrie $s_{(D)}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Une symétrie orthogonale est sa propre réciproque."
         },
         {
           "id": "terminale_c_maths_geometrie_l14_isometries_p02_q5",
@@ -560,16 +505,11 @@ export const MATHS_TLE_C_L14_ISOMETRIES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_geometrie_l14_isometries_p02_q6",
-          "type": "mcq",
-          "prompt": "Une translation de vecteur non nul a-t-elle des points fixes ?",
-          "options": [
-            "Oui, un seul",
-            "Oui, une infinité",
-            "Non, aucun",
-            "Oui, deux"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Une translation de vecteur non nul déplace tous les points : elle n'a aucun point fixe."
+          "type": "true_false",
+          "prompt": "Une translation de vecteur non nul a une infinité de points fixes.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle n'en a aucun, car chaque point est déplacé du vecteur non nul."
         },
         {
           "id": "terminale_c_maths_geometrie_l14_isometries_p02_relier",
@@ -636,16 +576,11 @@ export const MATHS_TLE_C_L14_ISOMETRIES: CurriculumChapter = {
           "paragraphText": "• La composée de deux symétries orthogonales d'axes sécants en $O$ est une rotation de centre $O$.\n• Son angle est le double de l'angle orienté du premier axe vers le second : $s_{(D)} \\circ s_{(\\Delta)} = r(O, 2\\alpha)$.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l14_isometries_p03_q1",
-            "type": "mcq",
-            "prompt": "Que vaut la composée de deux symétries orthogonales d'axes sécants en $O$ ?",
-            "options": [
-              "Une translation",
-              "Une rotation de centre $O$",
-              "Une symétrie orthogonale",
-              "Une homothétie"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "La composée de deux symétries d'axes sécants en O est une rotation de centre O, d'angle double de l'angle des axes."
+            "type": "fill_words",
+            "prompt": "La composée de deux symétries orthogonales d'axes sécants en $O$ est ___ de centre $O$.",
+            "options": ["une rotation","une homothétie","une translation"],
+            "correctAnswerIndex": 0,
+            "explanation": "Son angle vaut deux fois l'angle orienté entre les deux axes."
           }
         },
         {
@@ -657,16 +592,11 @@ export const MATHS_TLE_C_L14_ISOMETRIES: CurriculumChapter = {
           "paragraphText": "• Si $\\alpha$ est la mesure de l'angle orienté de $(D)$ vers $(\\Delta)$, alors $s_{(D)} \\circ s_{(\\Delta)} = r(O, 2\\alpha)$.\n• L'ordre compte : inverser les deux symétries change le signe de l'angle.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l14_isometries_p03_q2",
-            "type": "mcq",
-            "prompt": "Soient $(D)$ et $(D')$ deux droites sécantes en $K$, avec $\\text{Mes}(\\overrightarrow{KA}, \\overrightarrow{KB}) = \\theta$. Que vaut $s_{(D')} \\circ s_{(D)}$ ?",
-            "options": [
-              "$r(K, -\\theta)$",
-              "$r(K, \\theta)$",
-              "$r(K, -2\\theta)$",
-              "$r(K, 2\\theta)$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "L'angle de la rotation est le double de l'angle des axes : r(K, 2θ)."
+            "type": "fill_words",
+            "prompt": "$(D)$ et $(D')$ sont sécantes en $K$, avec $A \\in (D)$, $B \\in (D')$ et $\\text{Mes}(\\overrightarrow{KA}, \\overrightarrow{KB}) = \\theta$. Alors $s_{(D')} \\circ s_{(D)}$ est ___.",
+            "options": ["$r(K, 2\\theta)$","$r(K, \\theta)$","$r(K, -2\\theta)$","$r(K, -\\theta)$"],
+            "correctAnswerIndex": 0,
+            "explanation": "L'angle de la rotation est le double de l'angle de $(D)$ vers $(D')$."
           }
         },
         {
@@ -720,16 +650,11 @@ export const MATHS_TLE_C_L14_ISOMETRIES: CurriculumChapter = {
           "paragraphText": "• Piège : si les deux axes sont perpendiculaires, l'angle de la rotation est $2 \\times \\frac{\\pi}{2} = \\pi$ : la composée est une symétrie centrale, pas une rotation d'angle $\\frac{\\pi}{2}$.\n• Une rotation d'angle $\\pi$ est une symétrie centrale.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l14_isometries_p03_q5",
-            "type": "mcq",
-            "prompt": "Que vaut la composée de deux symétries orthogonales d'axes perpendiculaires en $O$ ?",
-            "options": [
-              "Une rotation d'angle $\\frac{\\pi}{2}$",
-              "La symétrie centrale de centre $O$",
-              "Une translation",
-              "L'identité"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "L'angle de la rotation est le double de π/2, soit π : la composée est la symétrie centrale de centre O."
+            "type": "true_false",
+            "prompt": "La composée de deux symétries orthogonales d'axes perpendiculaires en $O$ est la symétrie centrale de centre $O$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c'est la rotation de centre $O$ et d'angle $2 \\times \\frac{\\pi}{2} = \\pi$."
           }
         },
         {
@@ -789,29 +714,19 @@ export const MATHS_TLE_C_L14_ISOMETRIES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_geometrie_l14_isometries_p03_q1",
-          "type": "mcq",
-          "prompt": "Que vaut la composée de deux symétries orthogonales d'axes sécants en $O$ ?",
-          "options": [
-            "Une translation",
-            "Une rotation de centre $O$",
-            "Une symétrie orthogonale",
-            "Une homothétie"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "La composée de deux symétries d'axes sécants en O est une rotation de centre O, d'angle double de l'angle des axes."
+          "type": "fill_words",
+          "prompt": "La composée de deux symétries orthogonales d'axes sécants en $O$ est ___ de centre $O$.",
+          "options": ["une rotation","une homothétie","une translation"],
+          "correctAnswerIndex": 0,
+          "explanation": "Son angle vaut deux fois l'angle orienté entre les deux axes."
         },
         {
           "id": "terminale_c_maths_geometrie_l14_isometries_p03_q2",
-          "type": "mcq",
-          "prompt": "Soient $(D)$ et $(D')$ deux droites sécantes en $K$, avec $\\text{Mes}(\\overrightarrow{KA}, \\overrightarrow{KB}) = \\theta$. Que vaut $s_{(D')} \\circ s_{(D)}$ ?",
-          "options": [
-            "$r(K, -\\theta)$",
-            "$r(K, \\theta)$",
-            "$r(K, -2\\theta)$",
-            "$r(K, 2\\theta)$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "L'angle de la rotation est le double de l'angle des axes : r(K, 2θ)."
+          "type": "fill_words",
+          "prompt": "$(D)$ et $(D')$ sont sécantes en $K$, avec $A \\in (D)$, $B \\in (D')$ et $\\text{Mes}(\\overrightarrow{KA}, \\overrightarrow{KB}) = \\theta$. Alors $s_{(D')} \\circ s_{(D)}$ est ___.",
+          "options": ["$r(K, 2\\theta)$","$r(K, \\theta)$","$r(K, -2\\theta)$","$r(K, -\\theta)$"],
+          "correctAnswerIndex": 0,
+          "explanation": "L'angle de la rotation est le double de l'angle de $(D)$ vers $(D')$."
         },
         {
           "id": "terminale_c_maths_geometrie_l14_isometries_p03_q3",
@@ -841,16 +756,11 @@ export const MATHS_TLE_C_L14_ISOMETRIES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_geometrie_l14_isometries_p03_q5",
-          "type": "mcq",
-          "prompt": "Que vaut la composée de deux symétries orthogonales d'axes perpendiculaires en $O$ ?",
-          "options": [
-            "Une rotation d'angle $\\frac{\\pi}{2}$",
-            "La symétrie centrale de centre $O$",
-            "Une translation",
-            "L'identité"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "L'angle de la rotation est le double de π/2, soit π : la composée est la symétrie centrale de centre O."
+          "type": "true_false",
+          "prompt": "La composée de deux symétries orthogonales d'axes perpendiculaires en $O$ est la symétrie centrale de centre $O$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c'est la rotation de centre $O$ et d'angle $2 \\times \\frac{\\pi}{2} = \\pi$."
         },
         {
           "id": "terminale_c_maths_geometrie_l14_isometries_p03_q6",
@@ -930,16 +840,11 @@ export const MATHS_TLE_C_L14_ISOMETRIES: CurriculumChapter = {
           "paragraphText": "• Une symétrie glissée d'axe $(D)$ et de vecteur $\\vec{u}$ est $f = t_{\\vec{u}} \\circ s_{(D)} = s_{(D)} \\circ t_{\\vec{u}}$, où $\\vec{u}$ est un vecteur directeur de $(D)$.\n• La translation et la symétrie commutent parce que le vecteur est parallèle à l'axe.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l14_isometries_p04_q1",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qu'une symétrie glissée d'axe $(D)$ et de vecteur $\\vec{u}$ ?",
-            "options": [
-              "$t_{\\vec{u}} \\circ s_{(D)}$ avec $\\vec{u}$ directeur de $(D)$",
-              "$t_{\\vec{u}} \\circ s_{(D)}$ avec $\\vec{u}$ normal à $(D)$",
-              "Une rotation de centre un point de $(D)$",
-              "Une homothétie de centre un point de $(D)$"
-            ],
+            "type": "fill_words",
+            "prompt": "Une symétrie glissée d'axe $(D)$ est $t_{\\vec{u}} \\circ s_{(D)}$, où $\\vec{u}$ est un vecteur ___ de $(D)$ non nul.",
+            "options": ["directeur","normal","orthogonal"],
             "correctAnswerIndex": 0,
-            "explanation": "Une symétrie glissée est la composée d'une symétrie orthogonale et d'une translation de vecteur directeur de l'axe."
+            "explanation": "Le glissement se fait le long de l'axe."
           }
         },
         {
@@ -951,16 +856,11 @@ export const MATHS_TLE_C_L14_ISOMETRIES: CurriculumChapter = {
           "paragraphText": "• Une symétrie glissée n'a aucun point fixe : chaque point est déplacé.\n• Pour tout point $M$, le milieu du segment $[MM']$ appartient à l'axe $(D)$.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l14_isometries_p04_q2",
-            "type": "mcq",
-            "prompt": "Une symétrie glissée a-t-elle des points fixes ?",
-            "options": [
-              "Oui, tous les points de l'axe",
-              "Oui, un seul",
-              "Non, aucun",
-              "Oui, deux"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Une symétrie glissée n'a aucun point fixe : la translation de vecteur non nul déplace tous les points."
+            "type": "true_false",
+            "prompt": "Une symétrie glissée de vecteur non nul fixe tous les points de son axe.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle n'a aucun point fixe ; ce sont les symétries orthogonales qui fixent leur axe."
           }
         },
         {
@@ -972,16 +872,11 @@ export const MATHS_TLE_C_L14_ISOMETRIES: CurriculumChapter = {
           "paragraphText": "• Méthode : pour $f = t_{\\vec{u}} \\circ s_{(\\Delta)}$, on décompose $\\vec{u} = \\vec{n} + \\vec{\\tau}$ avec $\\vec{n}$ normal à $(\\Delta)$ et $\\vec{\\tau}$ directeur de $(\\Delta)$.\n• Si $\\vec{\\tau} = \\vec{0}$ (c'est-à-dire $\\vec{u}$ normal à $(\\Delta)$), $f$ est une symétrie orthogonale ; sinon, $f$ est une symétrie glissée.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l14_isometries_p04_q3",
-            "type": "mcq",
-            "prompt": "La composée $t_{\\vec{u}} \\circ s_{(\\Delta)}$ est une symétrie orthogonale quand :",
-            "options": [
-              "$\\vec{u}$ est directeur de $(\\Delta)$",
-              "$\\vec{u}$ est normal à $(\\Delta)$",
-              "$\\vec{u}$ est nul",
-              "$\\vec{u}$ est quelconque"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Si u est normal à (Δ), la translation ne fait que déplacer l'axe : la composée est une symétrie orthogonale. Sinon, c'est une symétrie glissée."
+            "type": "fill_words",
+            "prompt": "La composée $t_{\\vec{u}} \\circ s_{(\\Delta)}$ est une symétrie orthogonale lorsque $\\vec{u}$ est ___ à $(\\Delta)$.",
+            "options": ["orthogonal","parallèle","égal"],
+            "correctAnswerIndex": 0,
+            "explanation": "Avec $\\vec{u}$ normal à $(\\Delta)$, on obtient la symétrie d'axe parallèle à $(\\Delta)$, décalé de $\\frac{1}{2}\\vec{u}$."
           }
         },
         {
@@ -1083,42 +978,27 @@ export const MATHS_TLE_C_L14_ISOMETRIES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_geometrie_l14_isometries_p04_q1",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qu'une symétrie glissée d'axe $(D)$ et de vecteur $\\vec{u}$ ?",
-          "options": [
-            "$t_{\\vec{u}} \\circ s_{(D)}$ avec $\\vec{u}$ directeur de $(D)$",
-            "$t_{\\vec{u}} \\circ s_{(D)}$ avec $\\vec{u}$ normal à $(D)$",
-            "Une rotation de centre un point de $(D)$",
-            "Une homothétie de centre un point de $(D)$"
-          ],
+          "type": "fill_words",
+          "prompt": "Une symétrie glissée d'axe $(D)$ est $t_{\\vec{u}} \\circ s_{(D)}$, où $\\vec{u}$ est un vecteur ___ de $(D)$ non nul.",
+          "options": ["directeur","normal","orthogonal"],
           "correctAnswerIndex": 0,
-          "explanation": "Une symétrie glissée est la composée d'une symétrie orthogonale et d'une translation de vecteur directeur de l'axe."
+          "explanation": "Le glissement se fait le long de l'axe."
         },
         {
           "id": "terminale_c_maths_geometrie_l14_isometries_p04_q2",
-          "type": "mcq",
-          "prompt": "Une symétrie glissée a-t-elle des points fixes ?",
-          "options": [
-            "Oui, tous les points de l'axe",
-            "Oui, un seul",
-            "Non, aucun",
-            "Oui, deux"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Une symétrie glissée n'a aucun point fixe : la translation de vecteur non nul déplace tous les points."
+          "type": "true_false",
+          "prompt": "Une symétrie glissée de vecteur non nul fixe tous les points de son axe.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle n'a aucun point fixe ; ce sont les symétries orthogonales qui fixent leur axe."
         },
         {
           "id": "terminale_c_maths_geometrie_l14_isometries_p04_q3",
-          "type": "mcq",
-          "prompt": "La composée $t_{\\vec{u}} \\circ s_{(\\Delta)}$ est une symétrie orthogonale quand :",
-          "options": [
-            "$\\vec{u}$ est directeur de $(\\Delta)$",
-            "$\\vec{u}$ est normal à $(\\Delta)$",
-            "$\\vec{u}$ est nul",
-            "$\\vec{u}$ est quelconque"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Si u est normal à (Δ), la translation ne fait que déplacer l'axe : la composée est une symétrie orthogonale. Sinon, c'est une symétrie glissée."
+          "type": "fill_words",
+          "prompt": "La composée $t_{\\vec{u}} \\circ s_{(\\Delta)}$ est une symétrie orthogonale lorsque $\\vec{u}$ est ___ à $(\\Delta)$.",
+          "options": ["orthogonal","parallèle","égal"],
+          "correctAnswerIndex": 0,
+          "explanation": "Avec $\\vec{u}$ normal à $(\\Delta)$, on obtient la symétrie d'axe parallèle à $(\\Delta)$, décalé de $\\frac{1}{2}\\vec{u}$."
         },
         {
           "id": "terminale_c_maths_geometrie_l14_isometries_p04_q4",
@@ -1226,16 +1106,11 @@ export const MATHS_TLE_C_L14_ISOMETRIES: CurriculumChapter = {
           "paragraphText": "• Trois points fixes non alignés : l'isométrie est l'identité.\n• Deux points fixes distincts (et non l'identité) : c'est la symétrie orthogonale d'axe la droite qui joint ces deux points.\n• Un seul point fixe $A$ : c'est une rotation de centre $A$.\n• Aucun point fixe : c'est une translation ou une symétrie glissée.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l14_isometries_p05_q1",
-            "type": "mcq",
-            "prompt": "Une isométrie a deux points fixes distincts et n'est pas l'identité. Que peut-on dire d'elle ?",
-            "options": [
-              "C'est une rotation",
-              "C'est la symétrie orthogonale d'axe la droite qui joint ces deux points",
-              "C'est une translation",
-              "C'est une symétrie glissée"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Deux points fixes distincts (et non l'identité) caractérisent la symétrie orthogonale d'axe la droite qui joint ces deux points."
+            "type": "true_false",
+            "prompt": "Une isométrie qui fixe deux points distincts $A$ et $B$ et qui n'est pas l'identité est la symétrie orthogonale d'axe $(AB)$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : elle fixe alors toute la droite $(AB)$."
           }
         },
         {
@@ -1247,16 +1122,11 @@ export const MATHS_TLE_C_L14_ISOMETRIES: CurriculumChapter = {
           "paragraphText": "• Un déplacement conserve les angles orientés : c'est une translation ou une rotation.\n• Un antidéplacement change le sens des angles orientés : c'est une symétrie orthogonale ou une symétrie glissée.\n• L'identité est un déplacement.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l14_isometries_p05_q2",
-            "type": "mcq",
-            "prompt": "Parmi ces isométries, laquelle est un antidéplacement ?",
-            "options": [
-              "Une translation",
-              "Une rotation",
-              "L'identité",
-              "Une symétrie glissée"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Les antidéplacements sont les symétries orthogonales et les symétries glissées. Les translations, les rotations et l'identité sont des déplacements."
+            "type": "fill_words",
+            "prompt": "Parmi la translation, la rotation, l'identité et la symétrie glissée, l'antidéplacement est ___.",
+            "options": ["la symétrie glissée","la translation","la rotation","l'identité"],
+            "correctAnswerIndex": 0,
+            "explanation": "La symétrie glissée renverse les angles orientés ; les trois autres sont des déplacements."
           }
         },
         {
@@ -1268,16 +1138,11 @@ export const MATHS_TLE_C_L14_ISOMETRIES: CurriculumChapter = {
           "paragraphText": "• La composée de deux antidéplacements est un déplacement.\n• La composée de deux déplacements est un déplacement.\n• La composée d'un déplacement et d'un antidéplacement est un antidéplacement.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l14_isometries_p05_q3",
-            "type": "mcq",
-            "prompt": "Que vaut la composée de deux antidéplacements ?",
-            "options": [
-              "Un antidéplacement",
-              "Un déplacement",
-              "L'identité",
-              "Une homothétie"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "La composée de deux antidéplacements est un déplacement (deux changements de sens se compensent)."
+            "type": "fill_words",
+            "prompt": "La composée de deux antidéplacements est ___.",
+            "options": ["un déplacement","un antidéplacement","une homothétie"],
+            "correctAnswerIndex": 0,
+            "explanation": "Deux renversements d'orientation se compensent."
           }
         },
         {
@@ -1380,42 +1245,27 @@ export const MATHS_TLE_C_L14_ISOMETRIES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_geometrie_l14_isometries_p05_q1",
-          "type": "mcq",
-          "prompt": "Une isométrie a deux points fixes distincts et n'est pas l'identité. Que peut-on dire d'elle ?",
-          "options": [
-            "C'est une rotation",
-            "C'est la symétrie orthogonale d'axe la droite qui joint ces deux points",
-            "C'est une translation",
-            "C'est une symétrie glissée"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Deux points fixes distincts (et non l'identité) caractérisent la symétrie orthogonale d'axe la droite qui joint ces deux points."
+          "type": "true_false",
+          "prompt": "Une isométrie qui fixe deux points distincts $A$ et $B$ et qui n'est pas l'identité est la symétrie orthogonale d'axe $(AB)$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : elle fixe alors toute la droite $(AB)$."
         },
         {
           "id": "terminale_c_maths_geometrie_l14_isometries_p05_q2",
-          "type": "mcq",
-          "prompt": "Parmi ces isométries, laquelle est un antidéplacement ?",
-          "options": [
-            "Une translation",
-            "Une rotation",
-            "L'identité",
-            "Une symétrie glissée"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Les antidéplacements sont les symétries orthogonales et les symétries glissées. Les translations, les rotations et l'identité sont des déplacements."
+          "type": "fill_words",
+          "prompt": "Parmi la translation, la rotation, l'identité et la symétrie glissée, l'antidéplacement est ___.",
+          "options": ["la symétrie glissée","la translation","la rotation","l'identité"],
+          "correctAnswerIndex": 0,
+          "explanation": "La symétrie glissée renverse les angles orientés ; les trois autres sont des déplacements."
         },
         {
           "id": "terminale_c_maths_geometrie_l14_isometries_p05_q3",
-          "type": "mcq",
-          "prompt": "Que vaut la composée de deux antidéplacements ?",
-          "options": [
-            "Un antidéplacement",
-            "Un déplacement",
-            "L'identité",
-            "Une homothétie"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "La composée de deux antidéplacements est un déplacement (deux changements de sens se compensent)."
+          "type": "fill_words",
+          "prompt": "La composée de deux antidéplacements est ___.",
+          "options": ["un déplacement","un antidéplacement","une homothétie"],
+          "correctAnswerIndex": 0,
+          "explanation": "Deux renversements d'orientation se compensent."
         },
         {
           "id": "terminale_c_maths_geometrie_l14_isometries_p05_q4",
@@ -1516,16 +1366,11 @@ export const MATHS_TLE_C_L14_ISOMETRIES: CurriculumChapter = {
           "paragraphText": "• Il existe un unique déplacement qui envoie $A$ sur $A'$ et $B$ sur $B'$ dès que $AB = A'B'$.\n• C'est une translation si $\\overrightarrow{AB} = \\overrightarrow{A'B'}$, et une rotation d'angle $\\text{Mes}(\\overrightarrow{AB}, \\overrightarrow{A'B'})$ sinon.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l14_isometries_p06_q1",
-            "type": "mcq",
-            "prompt": "Combien de déplacements envoient $A$ sur $A'$ et $B$ sur $B'$ quand $AB = A'B'$ ?",
-            "options": [
-              "Aucun",
-              "Un seul",
-              "Deux",
-              "Une infinité"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Il existe un unique déplacement qui envoie A sur A' et B sur B' dès que AB = A'B'."
+            "type": "fill_words",
+            "prompt": "Avec $A \\neq B$ et $AB = A'B'$, le nombre de déplacements qui envoient $A$ sur $A'$ et $B$ sur $B'$ est ___.",
+            "options": ["$1$","$0$","$2$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Il existe un unique déplacement qui envoie $A$ sur $A'$ et $B$ sur $B'$."
           }
         },
         {
@@ -1537,16 +1382,11 @@ export const MATHS_TLE_C_L14_ISOMETRIES: CurriculumChapter = {
           "paragraphText": "• Méthode : si $\\overrightarrow{AB} = \\overrightarrow{A'B'}$, le déplacement est une translation de vecteur $\\overrightarrow{AA'}$.\n• Sinon, c'est une rotation d'angle $\\text{Mes}(\\overrightarrow{AB}, \\overrightarrow{A'B'})$.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l14_isometries_p06_q2",
-            "type": "mcq",
-            "prompt": "Le déplacement qui envoie $A$ sur $A'$ et $B$ sur $B'$ est une translation quand :",
-            "options": [
-              "$AB = A'B'$",
-              "$\\overrightarrow{AB} = \\overrightarrow{A'B'}$",
-              "$A = A'$",
-              "$B = B'$"
-            ],
+            "type": "true_false",
+            "prompt": "Le déplacement qui envoie $A$ sur $A'$ et $B$ sur $B'$ est une translation dès que $AB = A'B'$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "Si les vecteurs AB→ et A'B'→ sont égaux, le déplacement est une translation."
+            "explanation": "Faux : il faut $\\overrightarrow{AB} = \\overrightarrow{A'B'}$ ; sinon c'est une rotation."
           }
         },
         {
@@ -1558,16 +1398,11 @@ export const MATHS_TLE_C_L14_ISOMETRIES: CurriculumChapter = {
           "paragraphText": "• Il existe un unique antidéplacement qui envoie $A$ sur $A'$ et $B$ sur $B'$ dès que $AB = A'B'$.\n• Si les segments $[AA']$ et $[BB']$ ont la même médiatrice $(\\Delta)$, c'est la symétrie orthogonale d'axe $(\\Delta)$ ; sinon, c'est une symétrie glissée.",
           "exercise": {
             "id": "terminale_c_maths_geometrie_l14_isometries_p06_q3",
-            "type": "mcq",
-            "prompt": "Quand l'antidéplacement qui envoie $A$ sur $A'$ et $B$ sur $B'$ est-il une symétrie orthogonale ?",
-            "options": [
-              "Quand $AB = A'B'$",
-              "Quand $[AA']$ et $[BB']$ ont la même médiatrice",
-              "Quand $A = A'$",
-              "Quand $B = B'$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Si [AA'] et [BB'] ont la même médiatrice (Δ), l'antidéplacement est la symétrie orthogonale d'axe (Δ) ; sinon, c'est une symétrie glissée."
+            "type": "fill_words",
+            "prompt": "L'antidéplacement qui envoie $A$ sur $A'$ et $B$ sur $B'$ est une symétrie orthogonale quand $[AA']$ et $[BB']$ ont la même ___.",
+            "options": ["médiatrice","longueur","direction"],
+            "correctAnswerIndex": 0,
+            "explanation": "L'axe de la symétrie est alors cette médiatrice commune."
           }
         },
         {
@@ -1670,42 +1505,27 @@ export const MATHS_TLE_C_L14_ISOMETRIES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_geometrie_l14_isometries_p06_q1",
-          "type": "mcq",
-          "prompt": "Combien de déplacements envoient $A$ sur $A'$ et $B$ sur $B'$ quand $AB = A'B'$ ?",
-          "options": [
-            "Aucun",
-            "Un seul",
-            "Deux",
-            "Une infinité"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Il existe un unique déplacement qui envoie A sur A' et B sur B' dès que AB = A'B'."
+          "type": "fill_words",
+          "prompt": "Avec $A \\neq B$ et $AB = A'B'$, le nombre de déplacements qui envoient $A$ sur $A'$ et $B$ sur $B'$ est ___.",
+          "options": ["$1$","$0$","$2$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Il existe un unique déplacement qui envoie $A$ sur $A'$ et $B$ sur $B'$."
         },
         {
           "id": "terminale_c_maths_geometrie_l14_isometries_p06_q2",
-          "type": "mcq",
-          "prompt": "Le déplacement qui envoie $A$ sur $A'$ et $B$ sur $B'$ est une translation quand :",
-          "options": [
-            "$AB = A'B'$",
-            "$\\overrightarrow{AB} = \\overrightarrow{A'B'}$",
-            "$A = A'$",
-            "$B = B'$"
-          ],
+          "type": "true_false",
+          "prompt": "Le déplacement qui envoie $A$ sur $A'$ et $B$ sur $B'$ est une translation dès que $AB = A'B'$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "Si les vecteurs AB→ et A'B'→ sont égaux, le déplacement est une translation."
+          "explanation": "Faux : il faut $\\overrightarrow{AB} = \\overrightarrow{A'B'}$ ; sinon c'est une rotation."
         },
         {
           "id": "terminale_c_maths_geometrie_l14_isometries_p06_q3",
-          "type": "mcq",
-          "prompt": "Quand l'antidéplacement qui envoie $A$ sur $A'$ et $B$ sur $B'$ est-il une symétrie orthogonale ?",
-          "options": [
-            "Quand $AB = A'B'$",
-            "Quand $[AA']$ et $[BB']$ ont la même médiatrice",
-            "Quand $A = A'$",
-            "Quand $B = B'$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Si [AA'] et [BB'] ont la même médiatrice (Δ), l'antidéplacement est la symétrie orthogonale d'axe (Δ) ; sinon, c'est une symétrie glissée."
+          "type": "fill_words",
+          "prompt": "L'antidéplacement qui envoie $A$ sur $A'$ et $B$ sur $B'$ est une symétrie orthogonale quand $[AA']$ et $[BB']$ ont la même ___.",
+          "options": ["médiatrice","longueur","direction"],
+          "correctAnswerIndex": 0,
+          "explanation": "L'axe de la symétrie est alors cette médiatrice commune."
         },
         {
           "id": "terminale_c_maths_geometrie_l14_isometries_p06_q4",
