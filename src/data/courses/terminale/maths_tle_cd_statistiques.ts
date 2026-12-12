@@ -62,16 +62,11 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• On considère deux caractères quantitatifs $X$ et $Y$ sur une même population de $n$ individus.\nOn note $x_i$ les valeurs de $X$, $y_j$ celles de $Y$ et $n_{ij}$ l'effectif du couple $(x_i, y_j)$.\nLa série statistique double de caractère $(X, Y)$ est l'ensemble des triplets $(x_i, y_j, n_{ij})$.",
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p01_q1",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qu'une série statistique double de caractère $(X, Y)$ ?",
-            "options": [
-              "L'ensemble des triplets $(x_i ; y_j ; n_{ij})$",
-              "L'ensemble des couples $(x_i ; y_i)$",
-              "Le tableau des fréquences marginales",
-              "Le nuage de points associé"
-            ],
+            "type": "true_false",
+            "prompt": "On appelle série statistique double de caractère $(X, Y)$ l'ensemble des triplets $(x_i ; y_j ; n_{ij})$, où $n_{ij}$ est l'effectif du couple $(x_i ; y_j)$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "Une série statistique double de caractère (X, Y) est l'ensemble des triplets (x_i ; y_j ; n_ij), où n_ij est l'effectif du couple (x_i, y_j)."
+            "explanation": "Vrai : chaque couple de valeurs est accompagné de son effectif."
           }
         },
         {
@@ -215,16 +210,11 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p01_q1",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qu'une série statistique double de caractère $(X, Y)$ ?",
-          "options": [
-            "L'ensemble des triplets $(x_i ; y_j ; n_{ij})$",
-            "L'ensemble des couples $(x_i ; y_i)$",
-            "Le tableau des fréquences marginales",
-            "Le nuage de points associé"
-          ],
+          "type": "true_false",
+          "prompt": "On appelle série statistique double de caractère $(X, Y)$ l'ensemble des triplets $(x_i ; y_j ; n_{ij})$, où $n_{ij}$ est l'effectif du couple $(x_i ; y_j)$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Une série statistique double de caractère (X, Y) est l'ensemble des triplets (x_i ; y_j ; n_ij), où n_ij est l'effectif du couple (x_i, y_j)."
+          "explanation": "Vrai : chaque couple de valeurs est accompagné de son effectif."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p01_q2",
@@ -398,16 +388,11 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• On a $x_G = \\bar{X} = \\frac{1 + 4 + 7 + 8 + 10}{5} = \\frac{30}{5} = 6$.\nEt $y_G = \\bar{Y} = \\frac{2 + 7 + 8 + 10 + 13}{5} = \\frac{40}{5} = 8$.\nDonc le point moyen est $G(6 ; 8)$.",
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p02_q3",
-            "type": "mcq",
-            "prompt": "On considère la série X = 1, 4, 7, 8, 10 et Y = 2, 7, 8, 10, 13. Quelles sont les coordonnées du point moyen G ?",
-            "options": [
-              "$G(6 ; 8)$",
-              "$G(8 ; 6)$",
-              "$G(5 ; 8)$",
-              "$G(6 ; 10)$"
-            ],
+            "type": "fill_words",
+            "prompt": "Pour la série $X$ : $1, 4, 7, 8, 10$ et $Y$ : $2, 7, 8, 10, 13$, le point moyen est ___.",
+            "options": ["$G(6 ; 8)$","$G(8 ; 6)$","$G(5 ; 8)$","$G(6 ; 10)$"],
             "correctAnswerIndex": 0,
-            "explanation": "X̄ = 30/5 = 6 et Ȳ = 40/5 = 8 : le point moyen est G(6 ; 8)."
+            "explanation": "$\\bar{X} = \\frac{30}{5} = 6$ et $\\bar{Y} = \\frac{40}{5} = 8$."
           }
         },
         {
@@ -419,16 +404,11 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Le point moyen $G$ a pour coordonnées $(\\bar{X} ; \\bar{Y})$ : l'abscisse est la moyenne de $X$, l'ordonnée la moyenne de $Y$.\nSi $\\bar{X} = 4$ et $\\bar{Y} = 6$, alors $G(4 ; 6)$.\nAttention à ne pas inverser les coordonnées : $G(6 ; 4)$ serait faux.",
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p02_q4",
-            "type": "mcq",
-            "prompt": "On donne $\\bar{X} = 4$ et $\\bar{Y} = 6$. Quelles sont les coordonnées du point moyen G ?",
-            "options": [
-              "$G(4 ; 6)$",
-              "$G(6 ; 5)$",
-              "$G(6 ; 4)$",
-              "$G(4 ; 5{,}5)$"
-            ],
-            "correctAnswerIndex": 0,
-            "explanation": "Le point moyen est G(X̄ ; Ȳ) = G(4 ; 6)."
+            "type": "true_false",
+            "prompt": "Si $\\bar{X} = 4$ et $\\bar{Y} = 6$, le point moyen du nuage est $G(6 ; 4)$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : l'abscisse est $\\bar{X}$ et l'ordonnée $\\bar{Y}$, donc $G(4 ; 6)$."
           }
         },
         {
@@ -440,16 +420,11 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• On considère le tableau X = 7, 3, 12, 8 (les âges) et Y = 15, 20, 25, 30 (les poids).\nL'âge moyen est $\\bar{X} = \\frac{7 + 3 + 12 + 8}{4} = \\frac{30}{4} = 7{,}5$.\nC'est la moyenne des valeurs du caractère $X$.",
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p02_q5",
-            "type": "mcq",
-            "prompt": "Pour le tableau X = 7, 3, 12, 8 et Y = 15, 20, 25, 30, quel est l'âge moyen de cette population ?",
-            "options": [
-              "$7{,}5$",
-              "$12$",
-              "$25$",
-              "$22{,}5$"
-            ],
+            "type": "fill_words",
+            "prompt": "Pour la série $X$ : $7, 3, 12, 8$, la moyenne $\\bar{X}$ vaut ___.",
+            "options": ["$7{,}5$","$12$","$22{,}5$","$25$"],
             "correctAnswerIndex": 0,
-            "explanation": "L'âge moyen est X̄ = (7 + 3 + 12 + 8)/4 = 30/4 = 7,5."
+            "explanation": "$\\frac{7 + 3 + 12 + 8}{4} = \\frac{30}{4} = 7{,}5$."
           }
         },
         {
@@ -535,42 +510,27 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p02_q3",
-          "type": "mcq",
-          "prompt": "On considère la série X = 1, 4, 7, 8, 10 et Y = 2, 7, 8, 10, 13. Quelles sont les coordonnées du point moyen G ?",
-          "options": [
-            "$G(6 ; 8)$",
-            "$G(8 ; 6)$",
-            "$G(5 ; 8)$",
-            "$G(6 ; 10)$"
-          ],
+          "type": "fill_words",
+          "prompt": "Pour la série $X$ : $1, 4, 7, 8, 10$ et $Y$ : $2, 7, 8, 10, 13$, le point moyen est ___.",
+          "options": ["$G(6 ; 8)$","$G(8 ; 6)$","$G(5 ; 8)$","$G(6 ; 10)$"],
           "correctAnswerIndex": 0,
-          "explanation": "X̄ = 30/5 = 6 et Ȳ = 40/5 = 8 : le point moyen est G(6 ; 8)."
+          "explanation": "$\\bar{X} = \\frac{30}{5} = 6$ et $\\bar{Y} = \\frac{40}{5} = 8$."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p02_q4",
-          "type": "mcq",
-          "prompt": "On donne $\\bar{X} = 4$ et $\\bar{Y} = 6$. Quelles sont les coordonnées du point moyen G ?",
-          "options": [
-            "$G(4 ; 6)$",
-            "$G(6 ; 5)$",
-            "$G(6 ; 4)$",
-            "$G(4 ; 5{,}5)$"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "Le point moyen est G(X̄ ; Ȳ) = G(4 ; 6)."
+          "type": "true_false",
+          "prompt": "Si $\\bar{X} = 4$ et $\\bar{Y} = 6$, le point moyen du nuage est $G(6 ; 4)$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : l'abscisse est $\\bar{X}$ et l'ordonnée $\\bar{Y}$, donc $G(4 ; 6)$."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p02_q5",
-          "type": "mcq",
-          "prompt": "Pour le tableau X = 7, 3, 12, 8 et Y = 15, 20, 25, 30, quel est l'âge moyen de cette population ?",
-          "options": [
-            "$7{,}5$",
-            "$12$",
-            "$25$",
-            "$22{,}5$"
-          ],
+          "type": "fill_words",
+          "prompt": "Pour la série $X$ : $7, 3, 12, 8$, la moyenne $\\bar{X}$ vaut ___.",
+          "options": ["$7{,}5$","$12$","$22{,}5$","$25$"],
           "correctAnswerIndex": 0,
-          "explanation": "L'âge moyen est X̄ = (7 + 3 + 12 + 8)/4 = 30/4 = 7,5."
+          "explanation": "$\\frac{7 + 3 + 12 + 8}{4} = \\frac{30}{4} = 7{,}5$."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p02_q6",
@@ -697,16 +657,11 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Pour cette série, $\\bar{X} = 6$ et $\\bar{Y} = 8$.\nLa somme des produits vaut $\\sum x_i y_i = 1 \\times 2 + 4 \\times 7 + 7 \\times 8 + 8 \\times 10 + 10 \\times 13 = 296$.\nDonc $COV(X, Y) = \\frac{296}{5} - 6 \\times 8 = 59{,}2 - 48 = 11{,}2$.",
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p03_q3",
-            "type": "mcq",
-            "prompt": "Pour la série X = 1, 4, 7, 8, 10 et Y = 2, 7, 8, 10, 13, que vaut la covariance $COV(X, Y)$ ?",
-            "options": [
-              "$11{,}2$",
-              "$59{,}2$",
-              "$48$",
-              "$5$"
-            ],
+            "type": "fill_words",
+            "prompt": "Pour la série $X$ : $1, 4, 7, 8, 10$ et $Y$ : $2, 7, 8, 10, 13$ (point moyen $G(6 ; 8)$), la covariance vaut ___.",
+            "options": ["$11{,}2$","$59{,}2$","$48$","$5$"],
             "correctAnswerIndex": 0,
-            "explanation": "Σx_i·y_i = 296, donc COV(X, Y) = 296/5 − 6×8 = 59,2 − 48 = 11,2."
+            "explanation": "$\\frac{\\sum x_i y_i}{5} - \\bar{X}\\bar{Y} = \\frac{296}{5} - 48 = 59{,}2 - 48 = 11{,}2$."
           }
         },
         {
@@ -739,16 +694,11 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Pour la série des exploitations agricoles, $r = \\frac{23{,}675}{\\sqrt{4{,}16} \\times \\sqrt{157{,}25}} \\approx 0{,}92$.\nComme $0{,}87 \\leq r < 1$, on dit qu'il y a une forte corrélation linéaire entre les deux caractères.\nIl y a donc une forte corrélation entre la superficie et le nombre d'exploitations agricoles de cette région.",
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p03_q5",
-            "type": "mcq",
-            "prompt": "Pour la série des exploitations agricoles, $r \\approx 0{,}92$. Comment interprète-t-on ce coefficient ?",
-            "options": [
-              "Il y a une forte corrélation linéaire entre les deux caractères",
-              "La corrélation linéaire est faible",
-              "Il n'y a aucune corrélation entre les deux caractères",
-              "La corrélation linéaire est parfaite"
-            ],
+            "type": "true_false",
+            "prompt": "Un coefficient de corrélation linéaire $r \\approx 0{,}92$ traduit une forte corrélation linéaire entre les deux caractères.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "Comme 0,87 ≤ r < 1, il y a une forte corrélation linéaire entre la superficie et le nombre d'exploitations."
+            "explanation": "Vrai : $|r|$ est proche de $1$."
           }
         },
         {
@@ -760,16 +710,11 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• On a $r = \\frac{COV(X, Y)}{\\sqrt{V(X)}\\sqrt{V(Y)}} = \\frac{120}{\\sqrt{109} \\times \\sqrt{225}}$.\nOr $\\sqrt{109} \\times \\sqrt{225} = \\sqrt{109 \\times 225} = \\sqrt{24525} \\approx 156{,}6$.\nDonc $r \\approx \\frac{120}{156{,}6} \\approx 0{,}766$.",
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p03_q6",
-            "type": "mcq",
-            "prompt": "On donne $COV(X, Y) = 120$, $V(X) = 109$ et $V(Y) = 225$. Que vaut le coefficient de corrélation linéaire $r$ ?",
-            "options": [
-              "$r \\approx 0{,}766$",
-              "$r \\approx 0{,}066$",
-              "$r \\approx 0{,}051$",
-              "$r \\approx 1{,}305$"
-            ],
+            "type": "fill_words",
+            "prompt": "Avec $COV(X, Y) = 120$, $V(X) = 109$ et $V(Y) = 225$, le coefficient de corrélation vaut environ ___.",
+            "options": ["$0{,}766$","$0{,}066$","$0{,}051$","$1{,}305$"],
             "correctAnswerIndex": 0,
-            "explanation": "r = 120/√(109×225) = 120/√24525 ≈ 120/156,6 ≈ 0,766."
+            "explanation": "$r = \\frac{120}{\\sqrt{109} \\times 15} \\approx \\frac{120}{156{,}6} \\approx 0{,}766$."
           }
         },
         {
@@ -834,16 +779,11 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p03_q3",
-          "type": "mcq",
-          "prompt": "Pour la série X = 1, 4, 7, 8, 10 et Y = 2, 7, 8, 10, 13, que vaut la covariance $COV(X, Y)$ ?",
-          "options": [
-            "$11{,}2$",
-            "$59{,}2$",
-            "$48$",
-            "$5$"
-          ],
+          "type": "fill_words",
+          "prompt": "Pour la série $X$ : $1, 4, 7, 8, 10$ et $Y$ : $2, 7, 8, 10, 13$ (point moyen $G(6 ; 8)$), la covariance vaut ___.",
+          "options": ["$11{,}2$","$59{,}2$","$48$","$5$"],
           "correctAnswerIndex": 0,
-          "explanation": "Σx_i·y_i = 296, donc COV(X, Y) = 296/5 − 6×8 = 59,2 − 48 = 11,2."
+          "explanation": "$\\frac{\\sum x_i y_i}{5} - \\bar{X}\\bar{Y} = \\frac{296}{5} - 48 = 59{,}2 - 48 = 11{,}2$."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p03_q4",
@@ -860,29 +800,19 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p03_q5",
-          "type": "mcq",
-          "prompt": "Pour la série des exploitations agricoles, $r \\approx 0{,}92$. Comment interprète-t-on ce coefficient ?",
-          "options": [
-            "Il y a une forte corrélation linéaire entre les deux caractères",
-            "La corrélation linéaire est faible",
-            "Il n'y a aucune corrélation entre les deux caractères",
-            "La corrélation linéaire est parfaite"
-          ],
+          "type": "true_false",
+          "prompt": "Un coefficient de corrélation linéaire $r \\approx 0{,}92$ traduit une forte corrélation linéaire entre les deux caractères.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Comme 0,87 ≤ r < 1, il y a une forte corrélation linéaire entre la superficie et le nombre d'exploitations."
+          "explanation": "Vrai : $|r|$ est proche de $1$."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p03_q6",
-          "type": "mcq",
-          "prompt": "On donne $COV(X, Y) = 120$, $V(X) = 109$ et $V(Y) = 225$. Que vaut le coefficient de corrélation linéaire $r$ ?",
-          "options": [
-            "$r \\approx 0{,}766$",
-            "$r \\approx 0{,}066$",
-            "$r \\approx 0{,}051$",
-            "$r \\approx 1{,}305$"
-          ],
+          "type": "fill_words",
+          "prompt": "Avec $COV(X, Y) = 120$, $V(X) = 109$ et $V(Y) = 225$, le coefficient de corrélation vaut environ ___.",
+          "options": ["$0{,}766$","$0{,}066$","$0{,}051$","$1{,}305$"],
           "correctAnswerIndex": 0,
-          "explanation": "r = 120/√(109×225) = 120/√24525 ≈ 120/156,6 ≈ 0,766."
+          "explanation": "$r = \\frac{120}{\\sqrt{109} \\times 15} \\approx \\frac{120}{156{,}6} \\approx 0{,}766$."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p03_relier",
@@ -1017,16 +947,11 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Les droites $(D)$ et $(D')$ passent toutes les deux par le point moyen $G$ du nuage de points.\nC'est une conséquence de leurs équations : $b = \\bar{Y} - a\\bar{X}$ et $b' = \\bar{X} - a'\\bar{Y}$.\nOn peut donc vérifier une équation de droite de régression en testant si elle passe par $G$.",
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p04_q4",
-            "type": "mcq",
-            "prompt": "Que peut-on dire des droites de régression $(D)$ et $(D')$ par rapport au point moyen $G$ ?",
-            "options": [
-              "Elles passent toutes les deux par le point moyen $G$",
-              "Elles sont parallèles",
-              "Elles sont perpendiculaires",
-              "Elles ne se coupent pas"
-            ],
-            "correctAnswerIndex": 0,
-            "explanation": "Les droites (D) et (D') passent toutes les deux par le point moyen G du nuage de points."
+            "type": "true_false",
+            "prompt": "Les droites de régression de $Y$ en $X$ et de $X$ en $Y$ sont toujours parallèles.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elles passent toutes les deux par le point moyen $G$ (elles sont sécantes en $G$, ou confondues si $|r| = 1$)."
           }
         },
         {
@@ -1038,16 +963,11 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Si $r$ est le coefficient de corrélation linéaire, on a $aa' = r^2$ et $|r| = \\sqrt{aa'}$.\nSi $a > 0$ et $a' > 0$, alors $r = \\sqrt{aa'}$ ; si $a < 0$ et $a' < 0$, alors $r = -\\sqrt{aa'}$.\nSi $r^2 = 1$, alors $a = \\frac{1}{a'}$ et les deux droites sont confondues.",
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p04_q5",
-            "type": "mcq",
-            "prompt": "Quelle relation lie les coefficients $a$ et $a'$ des deux droites de régression au coefficient de corrélation $r$ ?",
-            "options": [
-              "$aa' = r^2$",
-              "$aa' = r$",
-              "$a + a' = r$",
-              "$aa' = 1$"
-            ],
+            "type": "fill_words",
+            "prompt": "Les coefficients directeurs $a$ et $a'$ des deux droites de régression vérifient ___.",
+            "options": ["$aa' = r^2$","$aa' = r$","$a + a' = r$","$aa' = 1$"],
             "correctAnswerIndex": 0,
-            "explanation": "On a aa' = r² et |r| = √aa'."
+            "explanation": "$aa' = \\frac{COV}{V(X)} \\times \\frac{COV}{V(Y)} = r^2$."
           }
         },
         {
@@ -1060,16 +980,11 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "konanTip": "Dans le livre H5P, l'option « (D): Y = 3X-2 » apparaissait pré-cochée à l'arrivée pour cette question : c'est un état préexistant du site, et cette droite ne passe pas par G(6 ; 9).",
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p04_q6",
-            "type": "mcq",
-            "prompt": "Le point moyen est $G(6 ; 9)$. Laquelle de ces droites peut être une droite de régression de $Y$ en $X$ ?",
-            "options": [
-              "$y = 2x - 3$",
-              "$y = -3x + 2$",
-              "$y = -2x - 3$",
-              "$y = 3x - 2$"
-            ],
+            "type": "fill_words",
+            "prompt": "Le point moyen est $G(6 ; 9)$. La droite qui peut être la droite de régression de $Y$ en $X$ est ___.",
+            "options": ["$y = 2x - 3$","$y = -3x + 2$","$y = -2x - 3$","$y = 3x - 2$"],
             "correctAnswerIndex": 0,
-            "explanation": "Une droite de régression passe par G : seule y = 2x − 3 vérifie 2×6 − 3 = 9."
+            "explanation": "La droite de régression passe par $G$ : $2 \\times 6 - 3 = 9$."
           }
         },
         {
@@ -1147,42 +1062,27 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p04_q4",
-          "type": "mcq",
-          "prompt": "Que peut-on dire des droites de régression $(D)$ et $(D')$ par rapport au point moyen $G$ ?",
-          "options": [
-            "Elles passent toutes les deux par le point moyen $G$",
-            "Elles sont parallèles",
-            "Elles sont perpendiculaires",
-            "Elles ne se coupent pas"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "Les droites (D) et (D') passent toutes les deux par le point moyen G du nuage de points."
+          "type": "true_false",
+          "prompt": "Les droites de régression de $Y$ en $X$ et de $X$ en $Y$ sont toujours parallèles.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elles passent toutes les deux par le point moyen $G$ (elles sont sécantes en $G$, ou confondues si $|r| = 1$)."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p04_q5",
-          "type": "mcq",
-          "prompt": "Quelle relation lie les coefficients $a$ et $a'$ des deux droites de régression au coefficient de corrélation $r$ ?",
-          "options": [
-            "$aa' = r^2$",
-            "$aa' = r$",
-            "$a + a' = r$",
-            "$aa' = 1$"
-          ],
+          "type": "fill_words",
+          "prompt": "Les coefficients directeurs $a$ et $a'$ des deux droites de régression vérifient ___.",
+          "options": ["$aa' = r^2$","$aa' = r$","$a + a' = r$","$aa' = 1$"],
           "correctAnswerIndex": 0,
-          "explanation": "On a aa' = r² et |r| = √aa'."
+          "explanation": "$aa' = \\frac{COV}{V(X)} \\times \\frac{COV}{V(Y)} = r^2$."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p04_q6",
-          "type": "mcq",
-          "prompt": "Le point moyen est $G(6 ; 9)$. Laquelle de ces droites peut être une droite de régression de $Y$ en $X$ ?",
-          "options": [
-            "$y = 2x - 3$",
-            "$y = -3x + 2$",
-            "$y = -2x - 3$",
-            "$y = 3x - 2$"
-          ],
+          "type": "fill_words",
+          "prompt": "Le point moyen est $G(6 ; 9)$. La droite qui peut être la droite de régression de $Y$ en $X$ est ___.",
+          "options": ["$y = 2x - 3$","$y = -3x + 2$","$y = -2x - 3$","$y = 3x - 2$"],
           "correctAnswerIndex": 0,
-          "explanation": "Une droite de régression passe par G : seule y = 2x − 3 vérifie 2×6 − 3 = 9."
+          "explanation": "La droite de régression passe par $G$ : $2 \\times 6 - 3 = 9$."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p04_relier",
@@ -1250,16 +1150,11 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "konanTip": "Le PDF écrit « 5,69 x 9 + 9,97 = 61,8 » puis « 62 » : le calcul exact donne 5,69 x 9 + 9,97 = 61,18, soit environ 61 exploitations.",
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p05_q1",
-            "type": "mcq",
-            "prompt": "Avec la droite $y = 5{,}69x + 9{,}97$, combien d'exploitations agricoles estime-t-on pour une superficie de $9$ ha ?",
-            "options": [
-              "Environ $61$ exploitations",
-              "Environ $62$ exploitations",
-              "Environ $52$ exploitations",
-              "Environ $70$ exploitations"
-            ],
+            "type": "fill_words",
+            "prompt": "Avec la droite $y = 5{,}69x + 9{,}97$, le nombre d'exploitations estimé pour une superficie de $9$ ha est d'environ ___.",
+            "options": ["$61$","$62$","$52$","$70$"],
             "correctAnswerIndex": 0,
-            "explanation": "y = 5,69×9 + 9,97 = 61,18 : le nombre d'exploitations est estimé à environ 61."
+            "explanation": "$5{,}69 \\times 9 + 9{,}97 = 51{,}21 + 9{,}97 \\approx 61$."
           }
         },
         {
@@ -1292,16 +1187,11 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• On cherche le rang $x$ pour lequel le nombre d'adhérents atteint $3000$ : $86{,}046x + 1014{,}868 = 3000$.\nOn obtient $x = \\frac{3000 - 1014{,}868}{86{,}046} = \\frac{1985{,}132}{86{,}046} \\approx 23{,}07$.\nLe rang cherché est sensiblement égal à $24$.",
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p05_q3",
-            "type": "mcq",
-            "prompt": "Avec $(D) : y = 86{,}046x + 1014{,}868$, quel est le rang du mois où le nombre d'adhérents atteint $3000$ ?",
-            "options": [
-              "Environ $24$",
-              "Environ $23$",
-              "Environ $25$",
-              "Environ $12$"
-            ],
+            "type": "true_false",
+            "prompt": "Avec $y = 86{,}046x + 1014{,}868$, le nombre d'adhérents dépasse $3000$ pour la première fois au rang entier $x = 24$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "x = (3000 − 1014,868)/86,046 ≈ 23,07 : le rang cherché est sensiblement égal à 24."
+            "explanation": "Vrai : $x > \\frac{3000 - 1014{,}868}{86{,}046} \\approx 23{,}07$."
           }
         },
         {
@@ -1313,16 +1203,11 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Le rang $1$ correspond à janvier 2020 : les rangs $1$ à $12$ sont les mois de 2020.\nLe rang $13$ est janvier 2021 et le rang $24$ est décembre 2021.\nLa date probable de la réception du don est donc décembre 2021.",
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p05_q4",
-            "type": "mcq",
-            "prompt": "Le rang $1$ est janvier 2020 et le nombre d'adhérents dépasse $3000$ au rang $24$. Quelle est la date probable de la réception du don ?",
-            "options": [
-              "Décembre 2021",
-              "Décembre 2020",
-              "Janvier 2022",
-              "Juin 2021"
-            ],
+            "type": "fill_words",
+            "prompt": "Le rang $1$ correspond à janvier 2020 et les adhérents dépassent $3000$ au rang $24$. La date probable du don est ___.",
+            "options": ["décembre 2021","décembre 2020","janvier 2022","juin 2021"],
             "correctAnswerIndex": 0,
-            "explanation": "Le rang 13 est janvier 2021 : le rang 24 est décembre 2021."
+            "explanation": "Le rang $12$ est décembre 2020, donc le rang $24$ est décembre 2021."
           }
         },
         {
@@ -1403,16 +1288,11 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p05_q1",
-          "type": "mcq",
-          "prompt": "Avec la droite $y = 5{,}69x + 9{,}97$, combien d'exploitations agricoles estime-t-on pour une superficie de $9$ ha ?",
-          "options": [
-            "Environ $61$ exploitations",
-            "Environ $62$ exploitations",
-            "Environ $52$ exploitations",
-            "Environ $70$ exploitations"
-          ],
+          "type": "fill_words",
+          "prompt": "Avec la droite $y = 5{,}69x + 9{,}97$, le nombre d'exploitations estimé pour une superficie de $9$ ha est d'environ ___.",
+          "options": ["$61$","$62$","$52$","$70$"],
           "correctAnswerIndex": 0,
-          "explanation": "y = 5,69×9 + 9,97 = 61,18 : le nombre d'exploitations est estimé à environ 61."
+          "explanation": "$5{,}69 \\times 9 + 9{,}97 = 51{,}21 + 9{,}97 \\approx 61$."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p05_q2",
@@ -1429,29 +1309,19 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p05_q3",
-          "type": "mcq",
-          "prompt": "Avec $(D) : y = 86{,}046x + 1014{,}868$, quel est le rang du mois où le nombre d'adhérents atteint $3000$ ?",
-          "options": [
-            "Environ $24$",
-            "Environ $23$",
-            "Environ $25$",
-            "Environ $12$"
-          ],
+          "type": "true_false",
+          "prompt": "Avec $y = 86{,}046x + 1014{,}868$, le nombre d'adhérents dépasse $3000$ pour la première fois au rang entier $x = 24$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "x = (3000 − 1014,868)/86,046 ≈ 23,07 : le rang cherché est sensiblement égal à 24."
+          "explanation": "Vrai : $x > \\frac{3000 - 1014{,}868}{86{,}046} \\approx 23{,}07$."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p05_q4",
-          "type": "mcq",
-          "prompt": "Le rang $1$ est janvier 2020 et le nombre d'adhérents dépasse $3000$ au rang $24$. Quelle est la date probable de la réception du don ?",
-          "options": [
-            "Décembre 2021",
-            "Décembre 2020",
-            "Janvier 2022",
-            "Juin 2021"
-          ],
+          "type": "fill_words",
+          "prompt": "Le rang $1$ correspond à janvier 2020 et les adhérents dépassent $3000$ au rang $24$. La date probable du don est ___.",
+          "options": ["décembre 2021","décembre 2020","janvier 2022","juin 2021"],
           "correctAnswerIndex": 0,
-          "explanation": "Le rang 13 est janvier 2021 : le rang 24 est décembre 2021."
+          "explanation": "Le rang $12$ est décembre 2020, donc le rang $24$ est décembre 2021."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p05_q5",
@@ -1566,16 +1436,11 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Pour le tableau X = 7, 3, 12, 8 et Y = 15, 20, 25, 30, on a $\\bar{X} = 7{,}5$.\n$V(X) = \\frac{7^2 + 3^2 + 12^2 + 8^2}{4} - 7{,}5^2 = \\frac{266}{4} - 56{,}25 = 66{,}5 - 56{,}25 = 10{,}25$.",
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p06_q2",
-            "type": "mcq",
-            "prompt": "Pour le tableau X = 7, 3, 12, 8 et Y = 15, 20, 25, 30, que vaut la variance de $X$ ?",
-            "options": [
-              "$10{,}25$",
-              "$22{,}5$",
-              "$25$",
-              "$31{,}25$"
-            ],
+            "type": "fill_words",
+            "prompt": "Pour la série $X$ : $7, 3, 12, 8$ (de moyenne $7{,}5$), la variance $V(X)$ vaut ___.",
+            "options": ["$10{,}25$","$22{,}5$","$25$","$31{,}25$"],
             "correctAnswerIndex": 0,
-            "explanation": "X̄ = 7,5 ; V(X) = (49 + 9 + 144 + 64)/4 − 7,5² = 66,5 − 56,25 = 10,25."
+            "explanation": "$\\frac{49 + 9 + 144 + 64}{4} - 7{,}5^2 = 66{,}5 - 56{,}25 = 10{,}25$."
           }
         },
         {
@@ -1587,16 +1452,11 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Pour le même tableau, $\\bar{Y} = 22{,}5$.\n$V(Y) = \\frac{15^2 + 20^2 + 25^2 + 30^2}{4} - 22{,}5^2 = \\frac{2150}{4} - 506{,}25 = 537{,}5 - 506{,}25 = 31{,}25$.",
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p06_q3",
-            "type": "mcq",
-            "prompt": "Pour le tableau X = 7, 3, 12, 8 et Y = 15, 20, 25, 30, que vaut la variance de $Y$ ?",
-            "options": [
-              "$31{,}25$",
-              "$22{,}5$",
-              "$25$",
-              "$10{,}25$"
-            ],
+            "type": "fill_words",
+            "prompt": "Pour la série $Y$ : $15, 20, 25, 30$ (de moyenne $22{,}5$), la variance $V(Y)$ vaut ___.",
+            "options": ["$31{,}25$","$22{,}5$","$25$","$10{,}25$"],
             "correctAnswerIndex": 0,
-            "explanation": "Ȳ = 22,5 ; V(Y) = (225 + 400 + 625 + 900)/4 − 22,5² = 537,5 − 506,25 = 31,25."
+            "explanation": "$\\frac{225 + 400 + 625 + 900}{4} - 22{,}5^2 = 537{,}5 - 506{,}25 = 31{,}25$."
           }
         },
         {
@@ -1631,16 +1491,11 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "konanTip": "Le PDF écrit « r = 0,939 soit r = 0,90 » : le calcul donne r ≈ 0,904, soit 0,90.",
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p06_q5",
-            "type": "mcq",
-            "prompt": "Pour les exploitations d'hévéa, $COV(X, Y) = 5{,}37$, $V(X) = 4{,}18$ et $V(Y) = 8{,}44$. Que vaut $r$ et comment l'interprète-t-on ?",
-            "options": [
-              "$r \\approx 0{,}90$ : forte corrélation linéaire",
-              "$r \\approx 0{,}939$ : forte corrélation linéaire",
-              "$r \\approx 0{,}50$ : corrélation faible",
-              "$r \\approx 1$ : corrélation parfaite"
-            ],
-            "correctAnswerIndex": 0,
-            "explanation": "r = 5,37/√(4,18×8,44) ≈ 0,904, soit r ≈ 0,90 ; comme 0,87 ≤ r < 1, il y a une forte corrélation."
+            "type": "true_false",
+            "prompt": "Avec $COV(X, Y) = 5{,}37$, $V(X) = 4{,}18$ et $V(Y) = 8{,}44$, on a $r \\approx 0{,}5$ : la corrélation est faible.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : $r = \\frac{5{,}37}{\\sqrt{4{,}18 \\times 8{,}44}} \\approx 0{,}90$, une forte corrélation linéaire."
           }
         },
         {
@@ -1714,29 +1569,19 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p06_q2",
-          "type": "mcq",
-          "prompt": "Pour le tableau X = 7, 3, 12, 8 et Y = 15, 20, 25, 30, que vaut la variance de $X$ ?",
-          "options": [
-            "$10{,}25$",
-            "$22{,}5$",
-            "$25$",
-            "$31{,}25$"
-          ],
+          "type": "fill_words",
+          "prompt": "Pour la série $X$ : $7, 3, 12, 8$ (de moyenne $7{,}5$), la variance $V(X)$ vaut ___.",
+          "options": ["$10{,}25$","$22{,}5$","$25$","$31{,}25$"],
           "correctAnswerIndex": 0,
-          "explanation": "X̄ = 7,5 ; V(X) = (49 + 9 + 144 + 64)/4 − 7,5² = 66,5 − 56,25 = 10,25."
+          "explanation": "$\\frac{49 + 9 + 144 + 64}{4} - 7{,}5^2 = 66{,}5 - 56{,}25 = 10{,}25$."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p06_q3",
-          "type": "mcq",
-          "prompt": "Pour le tableau X = 7, 3, 12, 8 et Y = 15, 20, 25, 30, que vaut la variance de $Y$ ?",
-          "options": [
-            "$31{,}25$",
-            "$22{,}5$",
-            "$25$",
-            "$10{,}25$"
-          ],
+          "type": "fill_words",
+          "prompt": "Pour la série $Y$ : $15, 20, 25, 30$ (de moyenne $22{,}5$), la variance $V(Y)$ vaut ___.",
+          "options": ["$31{,}25$","$22{,}5$","$25$","$10{,}25$"],
           "correctAnswerIndex": 0,
-          "explanation": "Ȳ = 22,5 ; V(Y) = (225 + 400 + 625 + 900)/4 − 22,5² = 537,5 − 506,25 = 31,25."
+          "explanation": "$\\frac{225 + 400 + 625 + 900}{4} - 22{,}5^2 = 537{,}5 - 506{,}25 = 31{,}25$."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p06_q4",
@@ -1753,16 +1598,11 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p06_q5",
-          "type": "mcq",
-          "prompt": "Pour les exploitations d'hévéa, $COV(X, Y) = 5{,}37$, $V(X) = 4{,}18$ et $V(Y) = 8{,}44$. Que vaut $r$ et comment l'interprète-t-on ?",
-          "options": [
-            "$r \\approx 0{,}90$ : forte corrélation linéaire",
-            "$r \\approx 0{,}939$ : forte corrélation linéaire",
-            "$r \\approx 0{,}50$ : corrélation faible",
-            "$r \\approx 1$ : corrélation parfaite"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "r = 5,37/√(4,18×8,44) ≈ 0,904, soit r ≈ 0,90 ; comme 0,87 ≤ r < 1, il y a une forte corrélation."
+          "type": "true_false",
+          "prompt": "Avec $COV(X, Y) = 5{,}37$, $V(X) = 4{,}18$ et $V(Y) = 8{,}44$, on a $r \\approx 0{,}5$ : la corrélation est faible.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : $r = \\frac{5{,}37}{\\sqrt{4{,}18 \\times 8{,}44}} \\approx 0{,}90$, une forte corrélation linéaire."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p06_q6",

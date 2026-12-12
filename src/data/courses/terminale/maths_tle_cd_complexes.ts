@@ -75,16 +75,11 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "paragraphText": "• $(2 + 4i) + (-5 + i) = (2 - 5) + (4 + 1)i = -3 + 5i$.\n• $(2 - i)(3 + 2i) = (2 \\times 3 - (-1 \\times 2)) + (2 \\times 2 + 3 \\times (-1))i = 8 + i$.\nOn calcule dans $\\mathbb{C}$ comme dans $\\mathbb{R}$ en tenant compte de $i^2 = -1$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p01_q2",
-            "type": "mcq",
-            "prompt": "Que vaut $(2 - i)(3 + 2i)$ sous forme algébrique ?",
-            "options": [
-              "$8 + i$",
-              "$6 + i$",
-              "$8 - i$",
-              "$4 + 7i$"
-            ],
+            "type": "fill_words",
+            "prompt": "Sous forme algébrique, le produit $(2 - i)(3 + 2i)$ vaut ___.",
+            "options": ["$8 + i$","$6 + i$","$8 - i$","$4 + 7i$"],
             "correctAnswerIndex": 0,
-            "explanation": "$(2 - i)(3 + 2i) = 6 + 4i - 3i - 2i^2 = 6 + i + 2 = 8 + i$."
+            "explanation": "$6 + 4i - 3i - 2i^2 = 6 + i + 2 = 8 + i$."
           }
         },
         {
@@ -117,16 +112,11 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "paragraphText": "• $z = z' \\iff \\mathcal{Re}(z) = \\mathcal{Re}(z')$ et $\\mathcal{Im}(z) = \\mathcal{Im}(z')$.\nExemple : soient $z = a + 2 + i(b + 5)$ et $z' = -1 + 3i$. On a $z = z'$ si et seulement si $a + 2 = -1$ et $b + 5 = 3$, soit $a = -3$ et $b = -2$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p01_q4",
-            "type": "mcq",
-            "prompt": "Soient $z = a + 2 + i(b + 5)$ et $z' = -1 + 3i$. Pour quelles valeurs de $a$ et $b$ a-t-on $z = z'$ ?",
-            "options": [
-              "$a = -3$ et $b = -2$",
-              "$a = 3$ et $b = 2$",
-              "$a = -1$ et $b = 3$",
-              "$a = 1$ et $b = -3$"
-            ],
+            "type": "true_false",
+            "prompt": "Avec $z = a + 2 + i(b + 5)$ et $z' = -1 + 3i$ ($a$, $b$ réels), on a $z = z'$ pour $a = -3$ et $b = -2$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "$a + 2 = -1$ donne $a = -3$ et $b + 5 = 3$ donne $b = -2$."
+            "explanation": "Vrai : $a + 2 = -1$ donne $a = -3$ et $b + 5 = 3$ donne $b = -2$."
           }
         },
         {
@@ -138,16 +128,11 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "paragraphText": "• Pour tout entier naturel $n$ : $i^{4n} = 1$, $i^{4n+1} = i$, $i^{4n+2} = -1$, $i^{4n+3} = -i$.\nExemples : $i^{2019} = i^{4 \\times 504 + 3} = -i$ ; $i^{1000000000} = i^{4 \\times 250000000} = 1$.\nMéthode : on divise l'exposant par $4$ et on regarde le reste.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p01_q5",
-            "type": "mcq",
-            "prompt": "Que vaut $i^{2019}$ ?",
-            "options": [
-              "$1$",
-              "$i$",
-              "$-1$",
-              "$-i$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "$2019 = 4 \\times 504 + 3$ donc $i^{2019} = i^{4 \\times 504 + 3} = -i$."
+            "type": "fill_words",
+            "prompt": "Comme $2019 = 4 \\times 504 + 3$, le nombre $i^{2019}$ vaut ___.",
+            "options": ["$-i$","$i$","$1$","$-1$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$i^4 = 1$, donc $i^{2019} = i^3 = -i$."
           }
         },
         {
@@ -220,16 +205,11 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p01_q2",
-          "type": "mcq",
-          "prompt": "Que vaut $(2 - i)(3 + 2i)$ sous forme algébrique ?",
-          "options": [
-            "$8 + i$",
-            "$6 + i$",
-            "$8 - i$",
-            "$4 + 7i$"
-          ],
+          "type": "fill_words",
+          "prompt": "Sous forme algébrique, le produit $(2 - i)(3 + 2i)$ vaut ___.",
+          "options": ["$8 + i$","$6 + i$","$8 - i$","$4 + 7i$"],
           "correctAnswerIndex": 0,
-          "explanation": "$(2 - i)(3 + 2i) = 6 + 4i - 3i - 2i^2 = 6 + i + 2 = 8 + i$."
+          "explanation": "$6 + 4i - 3i - 2i^2 = 6 + i + 2 = 8 + i$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p01_q3",
@@ -246,29 +226,19 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p01_q4",
-          "type": "mcq",
-          "prompt": "Soient $z = a + 2 + i(b + 5)$ et $z' = -1 + 3i$. Pour quelles valeurs de $a$ et $b$ a-t-on $z = z'$ ?",
-          "options": [
-            "$a = -3$ et $b = -2$",
-            "$a = 3$ et $b = 2$",
-            "$a = -1$ et $b = 3$",
-            "$a = 1$ et $b = -3$"
-          ],
+          "type": "true_false",
+          "prompt": "Avec $z = a + 2 + i(b + 5)$ et $z' = -1 + 3i$ ($a$, $b$ réels), on a $z = z'$ pour $a = -3$ et $b = -2$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "$a + 2 = -1$ donne $a = -3$ et $b + 5 = 3$ donne $b = -2$."
+          "explanation": "Vrai : $a + 2 = -1$ donne $a = -3$ et $b + 5 = 3$ donne $b = -2$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p01_q5",
-          "type": "mcq",
-          "prompt": "Que vaut $i^{2019}$ ?",
-          "options": [
-            "$1$",
-            "$i$",
-            "$-1$",
-            "$-i$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "$2019 = 4 \\times 504 + 3$ donc $i^{2019} = i^{4 \\times 504 + 3} = -i$."
+          "type": "fill_words",
+          "prompt": "Comme $2019 = 4 \\times 504 + 3$, le nombre $i^{2019}$ vaut ___.",
+          "options": ["$-i$","$i$","$1$","$-1$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$i^4 = 1$, donc $i^{2019} = i^3 = -i$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p01_q6",
@@ -348,16 +318,11 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "paragraphText": "• Soit $z = a + ib$ avec $a, b \\in \\mathbb{R}$. Le conjugué de $z$ est $\\bar{z} = a - ib$ : on change le signe de la partie imaginaire.\nExemples : $\\overline{1 + 3i} = 1 - 3i$ ; $\\overline{2i - 3} = -3 - 2i$ ; $\\bar{i} = -i$ ; $\\bar{1} = 1$.\nPropriétés : $\\bar{\\bar{z}} = z$ ; $\\overline{z + z'} = \\bar{z} + \\bar{z'}$ ; $\\overline{z \\times z'} = \\bar{z} \\times \\bar{z'}$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p02_q1",
-            "type": "mcq",
-            "prompt": "Que vaut le conjugué de $z = 1 + 3i$ ?",
-            "options": [
-              "$1 + 3i$",
-              "$1 - 3i$",
-              "$-1 + 3i$",
-              "$-1 - 3i$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le conjugué change le signe de la partie imaginaire : $\\overline{1 + 3i} = 1 - 3i$."
+            "type": "fill_words",
+            "prompt": "Le conjugué de $z = 1 + 3i$ est ___.",
+            "options": ["$1 - 3i$","$1 + 3i$","$-1 + 3i$","$-1 - 3i$"],
+            "correctAnswerIndex": 0,
+            "explanation": "On change le signe de la partie imaginaire."
           }
         },
         {
@@ -369,16 +334,11 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "paragraphText": "• Pour $z = 1 - 3i$ : $z \\times \\bar{z} = 1^2 + (-3)^2 = 10$ ; $z + \\bar{z} = 2\\mathcal{Re}(z) = 2$ ; $z - \\bar{z} = 2i\\mathcal{Im}(z) = -6i$.\nCes formules permettent de retrouver la partie réelle et la partie imaginaire à partir de $z$ et de $\\bar{z}$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p02_q2",
-            "type": "mcq",
-            "prompt": "Soit $z = 1 - 3i$. Que vaut $z \\times \\bar{z}$ ?",
-            "options": [
-              "$10$",
-              "$-8$",
-              "$2$",
-              "$-6i$"
-            ],
-            "correctAnswerIndex": 0,
-            "explanation": "$z \\times \\bar{z} = (\\mathcal{Re}(z))^2 + (\\mathcal{Im}(z))^2 = 1 + 9 = 10$."
+            "type": "true_false",
+            "prompt": "Pour $z = 1 - 3i$, on a $z \\times \\bar{z} = -8$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : $z \\bar{z} = 1^2 + 3^2 = 10$ ; ce produit est toujours un réel positif."
           }
         },
         {
@@ -390,16 +350,11 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "paragraphText": "• Le module de $z = a + ib$ est $|z| = \\sqrt{a^2 + b^2}$ ; on a $|z| = \\sqrt{z \\times \\bar{z}}$.\nExemples : $|3 - 4i| = \\sqrt{9 + 16} = \\sqrt{25} = 5$ ; $|i| = 1$.\nPropriétés : $|z \\times z'| = |z| \\times |z'|$ ; $|z^n| = |z|^n$ ; $|z + z'| \\leq |z| + |z'|$ (inégalité triangulaire).",
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p02_q3",
-            "type": "mcq",
-            "prompt": "Que vaut $|3 - 4i|$ ?",
-            "options": [
-              "$5$",
-              "$7$",
-              "$1$",
-              "$25$"
-            ],
+            "type": "fill_words",
+            "prompt": "Le module $|3 - 4i|$ vaut ___.",
+            "options": ["$5$","$7$","$1$","$25$"],
             "correctAnswerIndex": 0,
-            "explanation": "$|3 - 4i| = \\sqrt{3^2 + (-4)^2} = \\sqrt{25} = 5$."
+            "explanation": "$\\sqrt{3^2 + 4^2} = \\sqrt{25} = 5$."
           }
         },
         {
@@ -501,42 +456,27 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p02_q1",
-          "type": "mcq",
-          "prompt": "Que vaut le conjugué de $z = 1 + 3i$ ?",
-          "options": [
-            "$1 + 3i$",
-            "$1 - 3i$",
-            "$-1 + 3i$",
-            "$-1 - 3i$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le conjugué change le signe de la partie imaginaire : $\\overline{1 + 3i} = 1 - 3i$."
+          "type": "fill_words",
+          "prompt": "Le conjugué de $z = 1 + 3i$ est ___.",
+          "options": ["$1 - 3i$","$1 + 3i$","$-1 + 3i$","$-1 - 3i$"],
+          "correctAnswerIndex": 0,
+          "explanation": "On change le signe de la partie imaginaire."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p02_q2",
-          "type": "mcq",
-          "prompt": "Soit $z = 1 - 3i$. Que vaut $z \\times \\bar{z}$ ?",
-          "options": [
-            "$10$",
-            "$-8$",
-            "$2$",
-            "$-6i$"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "$z \\times \\bar{z} = (\\mathcal{Re}(z))^2 + (\\mathcal{Im}(z))^2 = 1 + 9 = 10$."
+          "type": "true_false",
+          "prompt": "Pour $z = 1 - 3i$, on a $z \\times \\bar{z} = -8$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : $z \\bar{z} = 1^2 + 3^2 = 10$ ; ce produit est toujours un réel positif."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p02_q3",
-          "type": "mcq",
-          "prompt": "Que vaut $|3 - 4i|$ ?",
-          "options": [
-            "$5$",
-            "$7$",
-            "$1$",
-            "$25$"
-          ],
+          "type": "fill_words",
+          "prompt": "Le module $|3 - 4i|$ vaut ___.",
+          "options": ["$5$","$7$","$1$","$25$"],
           "correctAnswerIndex": 0,
-          "explanation": "$|3 - 4i| = \\sqrt{3^2 + (-4)^2} = \\sqrt{25} = 5$."
+          "explanation": "$\\sqrt{3^2 + 4^2} = \\sqrt{25} = 5$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p02_q4",
@@ -641,16 +581,11 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "paragraphText": "• Dans le plan complexe muni du repère orthonormé direct $(O ; \\vec{u}, \\vec{v})$, à tout nombre complexe $z = x + iy$ on associe le point $M(x ; y)$.\nLe nombre complexe $z$ est appelé affixe du point $M$ (on note $z_M$) ; le point $M$ est le point image de $z$.\nC'est une bijection entre $\\mathbb{C}$ et le plan : chaque complexe a un point image, chaque point a une affixe.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p03_q1",
-            "type": "mcq",
-            "prompt": "Quelle est l'affixe du point $M(3 ; -2)$ du plan complexe ?",
-            "options": [
-              "$3 - 2i$",
-              "$3 + 2i$",
-              "$-2 + 3i$",
-              "$2 - 3i$"
-            ],
+            "type": "fill_words",
+            "prompt": "Dans le plan complexe, le point $M(3 ; -2)$ a pour affixe ___.",
+            "options": ["$3 - 2i$","$3 + 2i$","$-2 + 3i$","$2 - 3i$"],
             "correctAnswerIndex": 0,
-            "explanation": "L'affixe du point $M(x ; y)$ est $z_M = x + iy$ : ici $z_M = 3 - 2i$."
+            "explanation": "L'abscisse donne la partie réelle, l'ordonnée la partie imaginaire."
           }
         },
         {
@@ -662,16 +597,11 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "paragraphText": "• L'affixe du vecteur $\\overrightarrow{MM'}$ est $z_{\\overrightarrow{MM'}} = z_{M'} - z_M$.\nExemple : pour $A(2 + i)$ et $B(-4 + 7i)$, $z_{\\overrightarrow{AB}} = z_B - z_A = -4 + 7i - 2 - i = -6 + 6i$.\nEt $z_{3\\overrightarrow{AB}} = 3 \\times z_{\\overrightarrow{AB}} = -18 + 18i$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p03_q2",
-            "type": "mcq",
-            "prompt": "Soient $A(2 + i)$ et $B(-4 + 7i)$. Que vaut $z_{\\overrightarrow{AB}}$ ?",
-            "options": [
-              "$-6 + 6i$",
-              "$6 - 6i$",
-              "$-2 + 8i$",
-              "$-6 - 6i$"
-            ],
+            "type": "fill_words",
+            "prompt": "Pour $A(2 + i)$ et $B(-4 + 7i)$, l'affixe du vecteur $\\overrightarrow{AB}$ est ___.",
+            "options": ["$-6 + 6i$","$6 - 6i$","$-2 + 8i$","$-6 - 6i$"],
             "correctAnswerIndex": 0,
-            "explanation": "$z_{\\overrightarrow{AB}} = z_B - z_A = (-4 + 7i) - (2 + i) = -6 + 6i$."
+            "explanation": "$z_B - z_A = (-4 + 7i) - (2 + i) = -6 + 6i$."
           }
         },
         {
@@ -725,16 +655,11 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "paragraphText": "• $(O, \\vec{u})$ est appelé l'axe réel : les points de cet axe ont une affixe réelle.\n• $(O, \\vec{v})$ est appelé l'axe imaginaire : les points de cet axe ont une affixe imaginaire pure.\nLe conjugué $\\bar{z}$ est le symétrique de $z$ par rapport à l'axe réel.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p03_q5",
-            "type": "mcq",
-            "prompt": "Où se trouve le point image d'un nombre imaginaire pur ?",
-            "options": [
-              "Sur l'axe réel",
-              "Sur l'axe imaginaire",
-              "À l'origine",
-              "Sur la droite $y = x$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Un imaginaire pur a une partie réelle nulle : son point image est sur l'axe imaginaire $(O, \\vec{v})$."
+            "type": "true_false",
+            "prompt": "Le point image d'un nombre imaginaire pur est situé sur l'axe imaginaire.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : sa partie réelle est nulle, donc son abscisse vaut $0$."
           }
         },
         {
@@ -794,29 +719,19 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p03_q1",
-          "type": "mcq",
-          "prompt": "Quelle est l'affixe du point $M(3 ; -2)$ du plan complexe ?",
-          "options": [
-            "$3 - 2i$",
-            "$3 + 2i$",
-            "$-2 + 3i$",
-            "$2 - 3i$"
-          ],
+          "type": "fill_words",
+          "prompt": "Dans le plan complexe, le point $M(3 ; -2)$ a pour affixe ___.",
+          "options": ["$3 - 2i$","$3 + 2i$","$-2 + 3i$","$2 - 3i$"],
           "correctAnswerIndex": 0,
-          "explanation": "L'affixe du point $M(x ; y)$ est $z_M = x + iy$ : ici $z_M = 3 - 2i$."
+          "explanation": "L'abscisse donne la partie réelle, l'ordonnée la partie imaginaire."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p03_q2",
-          "type": "mcq",
-          "prompt": "Soient $A(2 + i)$ et $B(-4 + 7i)$. Que vaut $z_{\\overrightarrow{AB}}$ ?",
-          "options": [
-            "$-6 + 6i$",
-            "$6 - 6i$",
-            "$-2 + 8i$",
-            "$-6 - 6i$"
-          ],
+          "type": "fill_words",
+          "prompt": "Pour $A(2 + i)$ et $B(-4 + 7i)$, l'affixe du vecteur $\\overrightarrow{AB}$ est ___.",
+          "options": ["$-6 + 6i$","$6 - 6i$","$-2 + 8i$","$-6 - 6i$"],
           "correctAnswerIndex": 0,
-          "explanation": "$z_{\\overrightarrow{AB}} = z_B - z_A = (-4 + 7i) - (2 + i) = -6 + 6i$."
+          "explanation": "$z_B - z_A = (-4 + 7i) - (2 + i) = -6 + 6i$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p03_q3",
@@ -846,16 +761,11 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p03_q5",
-          "type": "mcq",
-          "prompt": "Où se trouve le point image d'un nombre imaginaire pur ?",
-          "options": [
-            "Sur l'axe réel",
-            "Sur l'axe imaginaire",
-            "À l'origine",
-            "Sur la droite $y = x$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Un imaginaire pur a une partie réelle nulle : son point image est sur l'axe imaginaire $(O, \\vec{v})$."
+          "type": "true_false",
+          "prompt": "Le point image d'un nombre imaginaire pur est situé sur l'axe imaginaire.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : sa partie réelle est nulle, donc son abscisse vaut $0$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p03_q6",
@@ -940,16 +850,11 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "paragraphText": "• Un argument de $z \\in \\mathbb{C}^*$ est une mesure en radian de l'angle orienté $(\\vec{u} ; \\overrightarrow{OM})$, où $M$ est l'image de $z$.\nSi $\\varphi$ est un argument de $z$, tous les arguments sont de la forme $\\varphi + 2k\\pi$, $k \\in \\mathbb{Z}$.\nSi $z = a + ib$, alors $\\cos(\\varphi) = \\frac{a}{|z|}$ et $\\sin(\\varphi) = \\frac{b}{|z|}$ ; si $a \\neq 0$, $\\tan(\\varphi) = \\frac{b}{a}$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p04_q1",
-            "type": "mcq",
-            "prompt": "Soit $z = \\sqrt{3} + i$. Que vaut un argument de $z$ ?",
-            "options": [
-              "$\\frac{\\pi}{6}$",
-              "$\\frac{\\pi}{3}$",
-              "$\\frac{\\pi}{4}$",
-              "$-\\frac{\\pi}{6}$"
-            ],
+            "type": "fill_words",
+            "prompt": "Un argument de $z = \\sqrt{3} + i$ est ___.",
+            "options": ["$\\frac{\\pi}{6}$","$\\frac{\\pi}{3}$","$\\frac{\\pi}{4}$","$-\\frac{\\pi}{6}$"],
             "correctAnswerIndex": 0,
-            "explanation": "$|z| = 2$, $\\cos\\varphi = \\frac{\\sqrt{3}}{2}$ et $\\sin\\varphi = \\frac{1}{2}$ : un argument est $\\frac{\\pi}{6}$."
+            "explanation": "$|z| = 2$, $\\cos\\theta = \\frac{\\sqrt{3}}{2}$ et $\\sin\\theta = \\frac{1}{2}$."
           }
         },
         {
@@ -961,16 +866,11 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "paragraphText": "• Pour $z = 1 - i\\sqrt{3}$ : $|z| = \\sqrt{1 + 3} = 2$.\n$\\cos(\\varphi) = \\frac{1}{2}$ et $\\sin(\\varphi) = \\frac{-\\sqrt{3}}{2}$ : un argument de $z$ est $-\\frac{\\pi}{3}$.\nTous les arguments de $z$ sont de la forme $-\\frac{\\pi}{3} + 2k\\pi$, $k \\in \\mathbb{Z}$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p04_q2",
-            "type": "mcq",
-            "prompt": "Que vaut un argument de $z = 1 - i\\sqrt{3}$ ?",
-            "options": [
-              "$\\frac{\\pi}{3}$",
-              "$-\\frac{\\pi}{3}$",
-              "$\\frac{2\\pi}{3}$",
-              "$-\\frac{2\\pi}{3}$"
-            ],
+            "type": "true_false",
+            "prompt": "Un argument de $z = 1 - i\\sqrt{3}$ est $\\frac{\\pi}{3}$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "$|z| = 2$, $\\cos\\varphi = \\frac{1}{2}$ et $\\sin\\varphi = -\\frac{\\sqrt{3}}{2}$ : un argument est $-\\frac{\\pi}{3}$."
+            "explanation": "Faux : la partie imaginaire est négative ; un argument est $-\\frac{\\pi}{3}$."
           }
         },
         {
@@ -1003,16 +903,11 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "paragraphText": "• On pose $e^{i\\theta} = \\cos(\\theta) + i\\sin(\\theta)$. La forme exponentielle de $z$ (de module $r$ et d'argument $\\theta$) est $z = re^{i\\theta}$.\nExemples : $2 + 2i = 2\\sqrt{2}e^{i\\frac{\\pi}{4}}$ ; $4i = 4e^{i\\frac{\\pi}{2}}$ ; $1 + i\\sqrt{3} = 2e^{i\\frac{\\pi}{3}}$.\nLa forme exponentielle est bien indiquée pour déterminer les produits, les quotients ou les puissances.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p04_q4",
-            "type": "mcq",
-            "prompt": "Quelle est la forme exponentielle de $z = 1 + i\\sqrt{3}$ ?",
-            "options": [
-              "$2e^{i\\frac{\\pi}{3}}$",
-              "$2e^{i\\frac{\\pi}{6}}$",
-              "$\\sqrt{2}e^{i\\frac{\\pi}{3}}$",
-              "$2e^{-i\\frac{\\pi}{3}}$"
-            ],
+            "type": "fill_words",
+            "prompt": "La forme exponentielle de $z = 1 + i\\sqrt{3}$ est ___.",
+            "options": ["$2e^{i\\frac{\\pi}{3}}$","$2e^{i\\frac{\\pi}{6}}$","$\\sqrt{2}e^{i\\frac{\\pi}{3}}$","$2e^{-i\\frac{\\pi}{3}}$"],
             "correctAnswerIndex": 0,
-            "explanation": "$|z| = 2$ et un argument est $\\frac{\\pi}{3}$ : $z = 2e^{i\\frac{\\pi}{3}}$."
+            "explanation": "$|z| = 2$, $\\cos\\theta = \\frac{1}{2}$ et $\\sin\\theta = \\frac{\\sqrt{3}}{2}$, donc $\\theta = \\frac{\\pi}{3}$."
           }
         },
         {
@@ -1093,29 +988,19 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p04_q1",
-          "type": "mcq",
-          "prompt": "Soit $z = \\sqrt{3} + i$. Que vaut un argument de $z$ ?",
-          "options": [
-            "$\\frac{\\pi}{6}$",
-            "$\\frac{\\pi}{3}$",
-            "$\\frac{\\pi}{4}$",
-            "$-\\frac{\\pi}{6}$"
-          ],
+          "type": "fill_words",
+          "prompt": "Un argument de $z = \\sqrt{3} + i$ est ___.",
+          "options": ["$\\frac{\\pi}{6}$","$\\frac{\\pi}{3}$","$\\frac{\\pi}{4}$","$-\\frac{\\pi}{6}$"],
           "correctAnswerIndex": 0,
-          "explanation": "$|z| = 2$, $\\cos\\varphi = \\frac{\\sqrt{3}}{2}$ et $\\sin\\varphi = \\frac{1}{2}$ : un argument est $\\frac{\\pi}{6}$."
+          "explanation": "$|z| = 2$, $\\cos\\theta = \\frac{\\sqrt{3}}{2}$ et $\\sin\\theta = \\frac{1}{2}$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p04_q2",
-          "type": "mcq",
-          "prompt": "Que vaut un argument de $z = 1 - i\\sqrt{3}$ ?",
-          "options": [
-            "$\\frac{\\pi}{3}$",
-            "$-\\frac{\\pi}{3}$",
-            "$\\frac{2\\pi}{3}$",
-            "$-\\frac{2\\pi}{3}$"
-          ],
+          "type": "true_false",
+          "prompt": "Un argument de $z = 1 - i\\sqrt{3}$ est $\\frac{\\pi}{3}$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "$|z| = 2$, $\\cos\\varphi = \\frac{1}{2}$ et $\\sin\\varphi = -\\frac{\\sqrt{3}}{2}$ : un argument est $-\\frac{\\pi}{3}$."
+          "explanation": "Faux : la partie imaginaire est négative ; un argument est $-\\frac{\\pi}{3}$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p04_q3",
@@ -1132,16 +1017,11 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p04_q4",
-          "type": "mcq",
-          "prompt": "Quelle est la forme exponentielle de $z = 1 + i\\sqrt{3}$ ?",
-          "options": [
-            "$2e^{i\\frac{\\pi}{3}}$",
-            "$2e^{i\\frac{\\pi}{6}}$",
-            "$\\sqrt{2}e^{i\\frac{\\pi}{3}}$",
-            "$2e^{-i\\frac{\\pi}{3}}$"
-          ],
+          "type": "fill_words",
+          "prompt": "La forme exponentielle de $z = 1 + i\\sqrt{3}$ est ___.",
+          "options": ["$2e^{i\\frac{\\pi}{3}}$","$2e^{i\\frac{\\pi}{6}}$","$\\sqrt{2}e^{i\\frac{\\pi}{3}}$","$2e^{-i\\frac{\\pi}{3}}$"],
           "correctAnswerIndex": 0,
-          "explanation": "$|z| = 2$ et un argument est $\\frac{\\pi}{3}$ : $z = 2e^{i\\frac{\\pi}{3}}$."
+          "explanation": "$|z| = 2$, $\\cos\\theta = \\frac{1}{2}$ et $\\sin\\theta = \\frac{\\sqrt{3}}{2}$, donc $\\theta = \\frac{\\pi}{3}$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p04_q5",
@@ -1251,16 +1131,11 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "paragraphText": "• Si $z_0 \\in \\mathbb{R}$ avec $z_0 < 0$, ses racines carrées sont $-i\\sqrt{-z_0}$ et $i\\sqrt{-z_0}$.\nExemple : les racines carrées de $-5$ sont $-i\\sqrt{5}$ et $i\\sqrt{5}$ car $(i\\sqrt{5})^2 = -5$.\nC'est pour cela que l'équation $x^2 + 1 = 0$ admet des solutions dans $\\mathbb{C}$ : $i$ et $-i$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p05_q2",
-            "type": "mcq",
-            "prompt": "Quelles sont les racines carrées de $-5$ dans $\\mathbb{C}$ ?",
-            "options": [
-              "$i\\sqrt{5}$ et $-i\\sqrt{5}$",
-              "$\\sqrt{5}$ et $-\\sqrt{5}$",
-              "$5i$ et $-5i$",
-              "Il n'y en a pas"
-            ],
+            "type": "fill_words",
+            "prompt": "Dans $\\mathbb{C}$, les racines carrées de $-5$ sont ___.",
+            "options": ["$i\\sqrt{5}$ et $-i\\sqrt{5}$","$\\sqrt{5}$ et $-\\sqrt{5}$","$5i$ et $-5i$"],
             "correctAnswerIndex": 0,
-            "explanation": "Pour $z_0 = -5 < 0$, les racines carrées sont $\\pm i\\sqrt{5}$ car $(i\\sqrt{5})^2 = -5$."
+            "explanation": "$(i\\sqrt{5})^2 = i^2 \\times 5 = -5$."
           }
         },
         {
@@ -1272,16 +1147,11 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "paragraphText": "• Pour $(E_1) : z^2 + 5z - 14 = 0$, on a $\\Delta = 25 + 56 = 81$.\nLes solutions sont $z_1 = \\frac{-5 - 9}{2} = -7$ et $z_2 = \\frac{-5 + 9}{2} = 2$.\nDonc $S = \\{-7 ; 2\\}$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p05_q3",
-            "type": "mcq",
-            "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{C}$ de $z^2 + 5z - 14 = 0$ ?",
-            "options": [
-              "$\\{-7 ; 2\\}$",
-              "$\\{7 ; -2\\}$",
-              "$\\{-7 ; -2\\}$",
-              "$\\{7 ; 2\\}$"
-            ],
+            "type": "fill_words",
+            "prompt": "Dans $\\mathbb{C}$, l'ensemble des solutions de $z^2 + 5z - 14 = 0$ est ___.",
+            "options": ["$\\{-7 ; 2\\}$","$\\{7 ; -2\\}$","$\\{-7 ; -2\\}$","$\\{7 ; 2\\}$"],
             "correctAnswerIndex": 0,
-            "explanation": "$\\Delta = 81$ : les solutions sont $\\frac{-5 - 9}{2} = -7$ et $\\frac{-5 + 9}{2} = 2$."
+            "explanation": "$\\Delta = 25 + 56 = 81$, d'où $z = \\frac{-5 \\pm 9}{2}$ : $2$ et $-7$."
           }
         },
         {
@@ -1335,16 +1205,11 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "paragraphText": "• Si $a, b, c$ sont réels avec $a \\neq 0$ et $\\Delta = b^2 - 4ac < 0$, alors l'équation $az^2 + bz + c = 0$ a deux solutions complexes conjuguées.\nC'est le cas de $z^2 + 2iz + 3 = 0$ ? Non : ses coefficients ne sont pas réels. Mais pour une équation à coefficients réels comme $z^2 + z + 1 = 0$ ($\\Delta = -3$), les solutions sont $\\frac{-1 - i\\sqrt{3}}{2}$ et $\\frac{-1 + i\\sqrt{3}}{2}$, bien conjuguées.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p05_q6",
-            "type": "mcq",
-            "prompt": "Soit $az^2 + bz + c = 0$ avec $a, b, c$ réels, $a \\neq 0$ et $\\Delta < 0$. Que peut-on dire de ses solutions dans $\\mathbb{C}$ ?",
-            "options": [
-              "Elles sont réelles",
-              "Elles sont complexes conjuguées",
-              "Il n'y a pas de solution",
-              "Elles sont imaginaires pures"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Pour des coefficients réels et un discriminant strictement négatif, les deux solutions complexes sont conjuguées."
+            "type": "true_false",
+            "prompt": "Si $a$, $b$, $c$ sont réels ($a \\neq 0$) et $\\Delta < 0$, les solutions de $az^2 + bz + c = 0$ dans $\\mathbb{C}$ sont complexes conjuguées.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $z = \\frac{-b \\pm i\\sqrt{-\\Delta}}{2a}$."
           }
         },
         {
@@ -1396,29 +1261,19 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p05_q2",
-          "type": "mcq",
-          "prompt": "Quelles sont les racines carrées de $-5$ dans $\\mathbb{C}$ ?",
-          "options": [
-            "$i\\sqrt{5}$ et $-i\\sqrt{5}$",
-            "$\\sqrt{5}$ et $-\\sqrt{5}$",
-            "$5i$ et $-5i$",
-            "Il n'y en a pas"
-          ],
+          "type": "fill_words",
+          "prompt": "Dans $\\mathbb{C}$, les racines carrées de $-5$ sont ___.",
+          "options": ["$i\\sqrt{5}$ et $-i\\sqrt{5}$","$\\sqrt{5}$ et $-\\sqrt{5}$","$5i$ et $-5i$"],
           "correctAnswerIndex": 0,
-          "explanation": "Pour $z_0 = -5 < 0$, les racines carrées sont $\\pm i\\sqrt{5}$ car $(i\\sqrt{5})^2 = -5$."
+          "explanation": "$(i\\sqrt{5})^2 = i^2 \\times 5 = -5$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p05_q3",
-          "type": "mcq",
-          "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{C}$ de $z^2 + 5z - 14 = 0$ ?",
-          "options": [
-            "$\\{-7 ; 2\\}$",
-            "$\\{7 ; -2\\}$",
-            "$\\{-7 ; -2\\}$",
-            "$\\{7 ; 2\\}$"
-          ],
+          "type": "fill_words",
+          "prompt": "Dans $\\mathbb{C}$, l'ensemble des solutions de $z^2 + 5z - 14 = 0$ est ___.",
+          "options": ["$\\{-7 ; 2\\}$","$\\{7 ; -2\\}$","$\\{-7 ; -2\\}$","$\\{7 ; 2\\}$"],
           "correctAnswerIndex": 0,
-          "explanation": "$\\Delta = 81$ : les solutions sont $\\frac{-5 - 9}{2} = -7$ et $\\frac{-5 + 9}{2} = 2$."
+          "explanation": "$\\Delta = 25 + 56 = 81$, d'où $z = \\frac{-5 \\pm 9}{2}$ : $2$ et $-7$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p05_q4",
@@ -1448,16 +1303,11 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p05_q6",
-          "type": "mcq",
-          "prompt": "Soit $az^2 + bz + c = 0$ avec $a, b, c$ réels, $a \\neq 0$ et $\\Delta < 0$. Que peut-on dire de ses solutions dans $\\mathbb{C}$ ?",
-          "options": [
-            "Elles sont réelles",
-            "Elles sont complexes conjuguées",
-            "Il n'y a pas de solution",
-            "Elles sont imaginaires pures"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Pour des coefficients réels et un discriminant strictement négatif, les deux solutions complexes sont conjuguées."
+          "type": "true_false",
+          "prompt": "Si $a$, $b$, $c$ sont réels ($a \\neq 0$) et $\\Delta < 0$, les solutions de $az^2 + bz + c = 0$ dans $\\mathbb{C}$ sont complexes conjuguées.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $z = \\frac{-b \\pm i\\sqrt{-\\Delta}}{2a}$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p05_relier",
@@ -1546,16 +1396,11 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "paragraphText": "• Les racines cubiques de l'unité sont les solutions de $z^3 = 1$ : $z_0 = 1$, $z_1 = -\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}$ et $z_2 = -\\frac{1}{2} - i\\frac{\\sqrt{3}}{2}$.\nOn pose $j = -\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}$ : on a $j^2 = \\bar{j}$ et $j^2 + j + 1 = 0$.\nPour $n = 2$ : $\\{1 ; -1\\}$ ; pour $n = 4$ : $\\{1 ; i ; -1 ; -i\\}$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p06_q2",
-            "type": "mcq",
-            "prompt": "On pose $j = -\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}$. Que vaut $j^2 + j + 1$ ?",
-            "options": [
-              "$0$",
-              "$1$",
-              "$j$",
-              "$-1$"
-            ],
+            "type": "fill_words",
+            "prompt": "Avec $j = -\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}$, la somme $j^2 + j + 1$ vaut ___.",
+            "options": ["$0$","$1$","$j$","$-1$"],
             "correctAnswerIndex": 0,
-            "explanation": "$j$ est une racine cubique de l'unité différente de $1$ : $j^3 = 1$ et $j^2 + j + 1 = 0$."
+            "explanation": "$j$ est une racine cubique de l'unité différente de $1$, donc $1 + j + j^2 = 0$."
           }
         },
         {
@@ -1567,16 +1412,11 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "paragraphText": "• Soit $Z = (1 + i)(\\sqrt{3} + i)$. Sous forme algébrique : $Z = \\sqrt{3} - 1 + i(1 + \\sqrt{3})$.\nSous forme trigonométrique : $|Z| = \\sqrt{2} \\times 2 = 2\\sqrt{2}$ et $\\arg(Z) = \\frac{\\pi}{4} + \\frac{\\pi}{6} = \\frac{5\\pi}{12}$, donc $Z = 2\\sqrt{2}\\left(\\cos\\frac{5\\pi}{12} + i\\sin\\frac{5\\pi}{12}\\right)$.\nEn identifiant : $\\cos\\frac{5\\pi}{12} = \\frac{\\sqrt{3} - 1}{2\\sqrt{2}}$ et $\\sin\\frac{5\\pi}{12} = \\frac{1 + \\sqrt{3}}{2\\sqrt{2}}$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p06_q3",
-            "type": "mcq",
-            "prompt": "Que vaut $\\cos\\frac{5\\pi}{12}$ ?",
-            "options": [
-              "$\\frac{\\sqrt{3} - 1}{2\\sqrt{2}}$",
-              "$\\frac{\\sqrt{3} + 1}{2\\sqrt{2}}$",
-              "$\\frac{\\sqrt{3} - 1}{\\sqrt{2}}$",
-              "$\\frac{1}{2}$"
-            ],
+            "type": "fill_words",
+            "prompt": "La valeur exacte de $\\cos\\frac{5\\pi}{12}$ est ___.",
+            "options": ["$\\frac{\\sqrt{3} - 1}{2\\sqrt{2}}$","$\\frac{\\sqrt{3} + 1}{2\\sqrt{2}}$","$\\frac{\\sqrt{3} - 1}{\\sqrt{2}}$","$\\frac{1}{2}$"],
             "correctAnswerIndex": 0,
-            "explanation": "En identifiant les deux formes de $(1 + i)(\\sqrt{3} + i)$ : $\\cos\\frac{5\\pi}{12} = \\frac{\\sqrt{3} - 1}{2\\sqrt{2}}$."
+            "explanation": "$\\cos\\left(\\frac{\\pi}{4} + \\frac{\\pi}{6}\\right) = \\frac{\\sqrt{2}}{2} \\cdot \\frac{\\sqrt{3}}{2} - \\frac{\\sqrt{2}}{2} \\cdot \\frac{1}{2} = \\frac{\\sqrt{3} - 1}{2\\sqrt{2}}$."
           }
         },
         {
@@ -1588,16 +1428,11 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "paragraphText": "• Soient $A$, $B$ et $C$ d'affixes respectives $-1 - i$, $2 - 2i$ et $2i$.\nOn calcule $\\frac{z_B - z_A}{z_C - z_A} = \\frac{3 - i}{1 + 3i} = -i$.\nLe quotient est imaginaire pur de module $1$ : le triangle $ABC$ est rectangle et isocèle en $A$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p06_q4",
-            "type": "mcq",
-            "prompt": "Soient $A$, $B$, $C$ d'affixes $-1 - i$, $2 - 2i$ et $2i$. Que vaut $\\frac{z_B - z_A}{z_C - z_A}$ et quelle est la nature du triangle $ABC$ ?",
-            "options": [
-              "$-i$ : triangle rectangle et isocèle en $A$",
-              "$i$ : triangle rectangle et isocèle en $A$",
-              "$1$ : triangle équilatéral",
-              "$-1$ : triangle isocèle en $A$"
-            ],
-            "correctAnswerIndex": 0,
-            "explanation": "$\\frac{3 - i}{1 + 3i} = -i$ : le quotient est imaginaire pur de module $1$, donc le triangle $ABC$ est rectangle et isocèle en $A$."
+            "type": "true_false",
+            "prompt": "Pour $A$, $B$, $C$ d'affixes $-1 - i$, $2 - 2i$ et $2i$, on a $\\frac{z_B - z_A}{z_C - z_A} = i$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : $\\frac{3 - i}{1 + 3i} = -i$ ; le triangle $ABC$ est rectangle et isocèle en $A$."
           }
         },
         {
@@ -1691,42 +1526,27 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p06_q2",
-          "type": "mcq",
-          "prompt": "On pose $j = -\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}$. Que vaut $j^2 + j + 1$ ?",
-          "options": [
-            "$0$",
-            "$1$",
-            "$j$",
-            "$-1$"
-          ],
+          "type": "fill_words",
+          "prompt": "Avec $j = -\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}$, la somme $j^2 + j + 1$ vaut ___.",
+          "options": ["$0$","$1$","$j$","$-1$"],
           "correctAnswerIndex": 0,
-          "explanation": "$j$ est une racine cubique de l'unité différente de $1$ : $j^3 = 1$ et $j^2 + j + 1 = 0$."
+          "explanation": "$j$ est une racine cubique de l'unité différente de $1$, donc $1 + j + j^2 = 0$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p06_q3",
-          "type": "mcq",
-          "prompt": "Que vaut $\\cos\\frac{5\\pi}{12}$ ?",
-          "options": [
-            "$\\frac{\\sqrt{3} - 1}{2\\sqrt{2}}$",
-            "$\\frac{\\sqrt{3} + 1}{2\\sqrt{2}}$",
-            "$\\frac{\\sqrt{3} - 1}{\\sqrt{2}}$",
-            "$\\frac{1}{2}$"
-          ],
+          "type": "fill_words",
+          "prompt": "La valeur exacte de $\\cos\\frac{5\\pi}{12}$ est ___.",
+          "options": ["$\\frac{\\sqrt{3} - 1}{2\\sqrt{2}}$","$\\frac{\\sqrt{3} + 1}{2\\sqrt{2}}$","$\\frac{\\sqrt{3} - 1}{\\sqrt{2}}$","$\\frac{1}{2}$"],
           "correctAnswerIndex": 0,
-          "explanation": "En identifiant les deux formes de $(1 + i)(\\sqrt{3} + i)$ : $\\cos\\frac{5\\pi}{12} = \\frac{\\sqrt{3} - 1}{2\\sqrt{2}}$."
+          "explanation": "$\\cos\\left(\\frac{\\pi}{4} + \\frac{\\pi}{6}\\right) = \\frac{\\sqrt{2}}{2} \\cdot \\frac{\\sqrt{3}}{2} - \\frac{\\sqrt{2}}{2} \\cdot \\frac{1}{2} = \\frac{\\sqrt{3} - 1}{2\\sqrt{2}}$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p06_q4",
-          "type": "mcq",
-          "prompt": "Soient $A$, $B$, $C$ d'affixes $-1 - i$, $2 - 2i$ et $2i$. Que vaut $\\frac{z_B - z_A}{z_C - z_A}$ et quelle est la nature du triangle $ABC$ ?",
-          "options": [
-            "$-i$ : triangle rectangle et isocèle en $A$",
-            "$i$ : triangle rectangle et isocèle en $A$",
-            "$1$ : triangle équilatéral",
-            "$-1$ : triangle isocèle en $A$"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "$\\frac{3 - i}{1 + 3i} = -i$ : le quotient est imaginaire pur de module $1$, donc le triangle $ABC$ est rectangle et isocèle en $A$."
+          "type": "true_false",
+          "prompt": "Pour $A$, $B$, $C$ d'affixes $-1 - i$, $2 - 2i$ et $2i$, on a $\\frac{z_B - z_A}{z_C - z_A} = i$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : $\\frac{3 - i}{1 + 3i} = -i$ ; le triangle $ABC$ est rectangle et isocèle en $A$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p06_q5",

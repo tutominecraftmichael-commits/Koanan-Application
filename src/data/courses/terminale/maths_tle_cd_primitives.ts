@@ -52,16 +52,11 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "paragraphText": "• Soit $f$ une fonction définie sur un intervalle $I$. On appelle primitive de $f$ sur $I$ toute fonction $F$ dérivable sur $I$ telle que $f$ soit la dérivée de $F$.\nAutrement dit : pour tout $x \\in I$, $F'(x) = f(x)$. Primitiver, c'est « remonter » la dérivation.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p01_q1",
-            "type": "mcq",
-            "prompt": "Que signifie « $F$ est une primitive de $f$ sur $I$ » ?",
-            "options": [
-              "$F$ est dérivable sur $I$ et $F'(x) = f(x)$ pour tout $x \\in I$",
-              "$F$ est dérivable sur $I$ et $F(x) = f'(x)$ pour tout $x \\in I$",
-              "$F$ est continue sur $I$ et $F(x) = f(x)$ pour tout $x \\in I$",
-              "$F$ est la dérivée de $f$ sur $I$"
-            ],
+            "type": "true_false",
+            "prompt": "$F$ est une primitive de $f$ sur $I$ lorsque $F$ est dérivable sur $I$ et $F'(x) = f(x)$ pour tout $x \\in I$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "Par définition, $F$ est une primitive de $f$ sur $I$ si $F$ est dérivable sur $I$ et $F'(x) = f(x)$ pour tout $x \\in I$."
+            "explanation": "Vrai : c'est la définition d'une primitive."
           }
         },
         {
@@ -73,16 +68,11 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "paragraphText": "• Soit $f(x) = 3x^2 + 1$ sur $\\mathbb{R}$. La fonction $F(x) = x^3 + x - 9$ est une primitive de $f$ sur $\\mathbb{R}$.\nEn effet, $F$ est dérivable sur $\\mathbb{R}$ et $F'(x) = 3x^2 + 1 = f(x)$ pour tout $x \\in \\mathbb{R}$.\nLa constante $-9$ ne change rien : la dérivée d'une constante est nulle.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p01_q2",
-            "type": "mcq",
-            "prompt": "Soit $f(x) = 3x^2 + 1$ sur $\\mathbb{R}$. Laquelle de ces fonctions est une primitive de $f$ ?",
-            "options": [
-              "$F(x) = x^3 + x - 9$",
-              "$F(x) = 6x$",
-              "$F(x) = x^3 + 1$",
-              "$F(x) = 3x^2 + 1$"
-            ],
+            "type": "fill_words",
+            "prompt": "Une primitive sur $\\mathbb{R}$ de $f(x) = 3x^2 + 1$ est $F(x)$ = ___.",
+            "options": ["$x^3 + x - 9$","$6x$","$x^3 + 1$","$3x^2 + 1$"],
             "correctAnswerIndex": 0,
-            "explanation": "La dérivée de $x^3 + x - 9$ est $3x^2 + 1 = f(x)$ : $F(x) = x^3 + x - 9$ est bien une primitive de $f$."
+            "explanation": "$(x^3 + x - 9)' = 3x^2 + 1$ ; la constante $-9$ ne change rien."
           }
         },
         {
@@ -94,16 +84,11 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "paragraphText": "• Soit $f(x) = 2x + 5$ sur $\\mathbb{R}$ et $F(x) = x^2$, $G(x) = x^2 + 5x - 7$, $H(x) = x^2 + 5x$, $P(x) = x^2 + 5x + \\frac{1}{x}$.\nOn a $F'(x) = 2x \\neq f(x)$ ; $G'(x) = 2x + 5 = f(x)$ ; $H'(x) = 2x + 5 = f(x)$ ; $P'(x) = 2x + 5 - \\frac{1}{x^2} \\neq f(x)$.\nDonc $G$ et $H$ sont des primitives de $f$ sur $\\mathbb{R}$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p01_q3",
-            "type": "mcq",
-            "prompt": "Soit $f(x) = 2x + 5$ sur $\\mathbb{R}$. Parmi $F(x) = x^2$, $G(x) = x^2 + 5x - 7$, $H(x) = x^2 + 5x$ et $P(x) = x^2 + 5x + \\frac{1}{x}$, lesquelles sont des primitives de $f$ sur $\\mathbb{R}$ ?",
-            "options": [
-              "$F$ et $G$",
-              "$G$ et $H$",
-              "$F$ et $H$",
-              "$P$ seulement"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "$G'(x) = 2x + 5 = f(x)$ et $H'(x) = 2x + 5 = f(x)$ : seules $G$ et $H$ sont des primitives de $f$ sur $\\mathbb{R}$."
+            "type": "fill_words",
+            "prompt": "Pour $f(x) = 2x + 5$, parmi $F(x) = x^2$, $G(x) = x^2 + 5x - 7$ et $H(x) = x^2 + 5x$, les primitives de $f$ sur $\\mathbb{R}$ sont ___.",
+            "options": ["$G$ et $H$","$F$ et $G$","$F$ et $H$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$G'(x) = H'(x) = 2x + 5$, alors que $F'(x) = 2x$."
           }
         },
         {
@@ -205,42 +190,27 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p01_q1",
-          "type": "mcq",
-          "prompt": "Que signifie « $F$ est une primitive de $f$ sur $I$ » ?",
-          "options": [
-            "$F$ est dérivable sur $I$ et $F'(x) = f(x)$ pour tout $x \\in I$",
-            "$F$ est dérivable sur $I$ et $F(x) = f'(x)$ pour tout $x \\in I$",
-            "$F$ est continue sur $I$ et $F(x) = f(x)$ pour tout $x \\in I$",
-            "$F$ est la dérivée de $f$ sur $I$"
-          ],
+          "type": "true_false",
+          "prompt": "$F$ est une primitive de $f$ sur $I$ lorsque $F$ est dérivable sur $I$ et $F'(x) = f(x)$ pour tout $x \\in I$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Par définition, $F$ est une primitive de $f$ sur $I$ si $F$ est dérivable sur $I$ et $F'(x) = f(x)$ pour tout $x \\in I$."
+          "explanation": "Vrai : c'est la définition d'une primitive."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p01_q2",
-          "type": "mcq",
-          "prompt": "Soit $f(x) = 3x^2 + 1$ sur $\\mathbb{R}$. Laquelle de ces fonctions est une primitive de $f$ ?",
-          "options": [
-            "$F(x) = x^3 + x - 9$",
-            "$F(x) = 6x$",
-            "$F(x) = x^3 + 1$",
-            "$F(x) = 3x^2 + 1$"
-          ],
+          "type": "fill_words",
+          "prompt": "Une primitive sur $\\mathbb{R}$ de $f(x) = 3x^2 + 1$ est $F(x)$ = ___.",
+          "options": ["$x^3 + x - 9$","$6x$","$x^3 + 1$","$3x^2 + 1$"],
           "correctAnswerIndex": 0,
-          "explanation": "La dérivée de $x^3 + x - 9$ est $3x^2 + 1 = f(x)$ : $F(x) = x^3 + x - 9$ est bien une primitive de $f$."
+          "explanation": "$(x^3 + x - 9)' = 3x^2 + 1$ ; la constante $-9$ ne change rien."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p01_q3",
-          "type": "mcq",
-          "prompt": "Soit $f(x) = 2x + 5$ sur $\\mathbb{R}$. Parmi $F(x) = x^2$, $G(x) = x^2 + 5x - 7$, $H(x) = x^2 + 5x$ et $P(x) = x^2 + 5x + \\frac{1}{x}$, lesquelles sont des primitives de $f$ sur $\\mathbb{R}$ ?",
-          "options": [
-            "$F$ et $G$",
-            "$G$ et $H$",
-            "$F$ et $H$",
-            "$P$ seulement"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "$G'(x) = 2x + 5 = f(x)$ et $H'(x) = 2x + 5 = f(x)$ : seules $G$ et $H$ sont des primitives de $f$ sur $\\mathbb{R}$."
+          "type": "fill_words",
+          "prompt": "Pour $f(x) = 2x + 5$, parmi $F(x) = x^2$, $G(x) = x^2 + 5x - 7$ et $H(x) = x^2 + 5x$, les primitives de $f$ sur $\\mathbb{R}$ sont ___.",
+          "options": ["$G$ et $H$","$F$ et $G$","$F$ et $H$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$G'(x) = H'(x) = 2x + 5$, alors que $F'(x) = 2x$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p01_q4",
@@ -383,16 +353,11 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "paragraphText": "• Soit $f(x) = -\\frac{1}{x^2}$ sur $]0 ; +\\infty[$.\nUne primitive de $f$ est $x \\mapsto \\frac{1}{x}$ car $\\left(\\frac{1}{x}\\right)' = -\\frac{1}{x^2}$.\nLes primitives de $f$ sur $]0 ; +\\infty[$ sont donc les fonctions $x \\mapsto \\frac{1}{x} + c$, où $c \\in \\mathbb{R}$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p02_q3",
-            "type": "mcq",
-            "prompt": "Quelles sont les primitives sur $]0 ; +\\infty[$ de $f(x) = -\\frac{1}{x^2}$ ?",
-            "options": [
-              "$x \\mapsto \\frac{1}{x} + c$, où $c \\in \\mathbb{R}$",
-              "$x \\mapsto -\\frac{1}{x} + c$, où $c \\in \\mathbb{R}$",
-              "$x \\mapsto \\frac{1}{x^2} + c$, où $c \\in \\mathbb{R}$",
-              "$x \\mapsto \\ln x + c$, où $c \\in \\mathbb{R}$"
-            ],
+            "type": "fill_words",
+            "prompt": "Les primitives sur $]0 ; +\\infty[$ de $f(x) = -\\frac{1}{x^2}$ sont les fonctions $x \\mapsto$ ___ $+ c$, $c \\in \\mathbb{R}$.",
+            "options": ["$\\frac{1}{x}$","$-\\frac{1}{x}$","$\\frac{1}{x^2}$","$\\ln x$"],
             "correctAnswerIndex": 0,
-            "explanation": "La dérivée de $\\frac{1}{x}$ est $-\\frac{1}{x^2}$ : les primitives de $f$ sont $x \\mapsto \\frac{1}{x} + c$."
+            "explanation": "$\\left(\\frac{1}{x}\\right)' = -\\frac{1}{x^2}$."
           }
         },
         {
@@ -404,16 +369,11 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "paragraphText": "• Pour trouver la primitive $H$ de $g$ qui prend la valeur $y_0$ en $x_0$ : on écrit $H(x) = G(x) + c$ où $G$ est une primitive connue ; on résout $H(x_0) = y_0$ pour trouver $c$ ; on conclut.\nExemple : $g(x) = 2x - 1$, $G(x) = x^2 - x$, $H(-1) = 5$ donne $2 + c = 5$, donc $c = 3$ et $H(x) = x^2 - x + 3$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p02_q4",
-            "type": "mcq",
-            "prompt": "Soit $g(x) = 2x - 1$ sur $\\mathbb{R}$. Quelle est la primitive de $g$ qui prend la valeur $5$ en $-1$ ?",
-            "options": [
-              "$H(x) = x^2 - x + 3$",
-              "$H(x) = x^2 - x + 5$",
-              "$H(x) = x^2 - x - 3$",
-              "$H(x) = x^2 + x + 3$"
-            ],
+            "type": "fill_words",
+            "prompt": "Pour $g(x) = 2x - 1$, la primitive de $g$ sur $\\mathbb{R}$ qui vaut $5$ en $-1$ est $H(x)$ = ___.",
+            "options": ["$x^2 - x + 3$","$x^2 - x + 5$","$x^2 - x - 3$","$x^2 + x + 3$"],
             "correctAnswerIndex": 0,
-            "explanation": "$H(x) = x^2 - x + c$ et $H(-1) = 2 + c = 5$ donne $c = 3$ : $H(x) = x^2 - x + 3$."
+            "explanation": "$H(x) = x^2 - x + c$ et $H(-1) = 1 + 1 + c = 5$, donc $c = 3$."
           }
         },
         {
@@ -425,16 +385,11 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "paragraphText": "• Soit $p(x) = x - \\frac{1}{x^2} - \\frac{1}{\\sqrt{x}}$ sur $]0 ; +\\infty[$. La fonction $P(x) = \\frac{x^2}{2} + \\frac{1}{x} - 2\\sqrt{x} + 1$ est bien une primitive de $p$ car $P'(x) = x - \\frac{1}{x^2} - \\frac{1}{\\sqrt{x}} = p(x)$.\nMais $P(1) = \\frac{1}{2} + 1 - 2 + 1 = \\frac{1}{2} \\neq -\\frac{1}{2}$ : l'affirmation « la primitive de $p$ qui prend la valeur $-\\frac{1}{2}$ en $1$ est $P$ » est FAUSSE.\nLa bonne primitive serait $P(x) - 1 = \\frac{x^2}{2} + \\frac{1}{x} - 2\\sqrt{x}$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p02_q5",
-            "type": "mcq",
-            "prompt": "L'affirmation « la primitive de $p(x) = x - \\frac{1}{x^2} - \\frac{1}{\\sqrt{x}}$ qui prend la valeur $-\\frac{1}{2}$ en $1$ est $P(x) = \\frac{x^2}{2} + \\frac{1}{x} - 2\\sqrt{x} + 1$ » est-elle vraie ?",
-            "options": [
-              "Vraie",
-              "Fausse, car $P(1) = \\frac{1}{2}$",
-              "Fausse, car $P$ n'est pas une primitive de $p$",
-              "Fausse, car $p$ n'admet pas de primitive"
-            ],
+            "type": "true_false",
+            "prompt": "La primitive de $p(x) = x - \\frac{1}{x^2} - \\frac{1}{\\sqrt{x}}$ qui vaut $-\\frac{1}{2}$ en $1$ est $P(x) = \\frac{x^2}{2} + \\frac{1}{x} - 2\\sqrt{x} + 1$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "$P$ est bien une primitive de $p$, mais $P(1) = \\frac{1}{2} \\neq -\\frac{1}{2}$ : l'affirmation est fausse."
+            "explanation": "Faux : $P$ est bien une primitive de $p$, mais $P(1) = \\frac{1}{2} + 1 - 2 + 1 = \\frac{1}{2} \\neq -\\frac{1}{2}$."
           }
         },
         {
@@ -520,42 +475,27 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p02_q3",
-          "type": "mcq",
-          "prompt": "Quelles sont les primitives sur $]0 ; +\\infty[$ de $f(x) = -\\frac{1}{x^2}$ ?",
-          "options": [
-            "$x \\mapsto \\frac{1}{x} + c$, où $c \\in \\mathbb{R}$",
-            "$x \\mapsto -\\frac{1}{x} + c$, où $c \\in \\mathbb{R}$",
-            "$x \\mapsto \\frac{1}{x^2} + c$, où $c \\in \\mathbb{R}$",
-            "$x \\mapsto \\ln x + c$, où $c \\in \\mathbb{R}$"
-          ],
+          "type": "fill_words",
+          "prompt": "Les primitives sur $]0 ; +\\infty[$ de $f(x) = -\\frac{1}{x^2}$ sont les fonctions $x \\mapsto$ ___ $+ c$, $c \\in \\mathbb{R}$.",
+          "options": ["$\\frac{1}{x}$","$-\\frac{1}{x}$","$\\frac{1}{x^2}$","$\\ln x$"],
           "correctAnswerIndex": 0,
-          "explanation": "La dérivée de $\\frac{1}{x}$ est $-\\frac{1}{x^2}$ : les primitives de $f$ sont $x \\mapsto \\frac{1}{x} + c$."
+          "explanation": "$\\left(\\frac{1}{x}\\right)' = -\\frac{1}{x^2}$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p02_q4",
-          "type": "mcq",
-          "prompt": "Soit $g(x) = 2x - 1$ sur $\\mathbb{R}$. Quelle est la primitive de $g$ qui prend la valeur $5$ en $-1$ ?",
-          "options": [
-            "$H(x) = x^2 - x + 3$",
-            "$H(x) = x^2 - x + 5$",
-            "$H(x) = x^2 - x - 3$",
-            "$H(x) = x^2 + x + 3$"
-          ],
+          "type": "fill_words",
+          "prompt": "Pour $g(x) = 2x - 1$, la primitive de $g$ sur $\\mathbb{R}$ qui vaut $5$ en $-1$ est $H(x)$ = ___.",
+          "options": ["$x^2 - x + 3$","$x^2 - x + 5$","$x^2 - x - 3$","$x^2 + x + 3$"],
           "correctAnswerIndex": 0,
-          "explanation": "$H(x) = x^2 - x + c$ et $H(-1) = 2 + c = 5$ donne $c = 3$ : $H(x) = x^2 - x + 3$."
+          "explanation": "$H(x) = x^2 - x + c$ et $H(-1) = 1 + 1 + c = 5$, donc $c = 3$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p02_q5",
-          "type": "mcq",
-          "prompt": "L'affirmation « la primitive de $p(x) = x - \\frac{1}{x^2} - \\frac{1}{\\sqrt{x}}$ qui prend la valeur $-\\frac{1}{2}$ en $1$ est $P(x) = \\frac{x^2}{2} + \\frac{1}{x} - 2\\sqrt{x} + 1$ » est-elle vraie ?",
-          "options": [
-            "Vraie",
-            "Fausse, car $P(1) = \\frac{1}{2}$",
-            "Fausse, car $P$ n'est pas une primitive de $p$",
-            "Fausse, car $p$ n'admet pas de primitive"
-          ],
+          "type": "true_false",
+          "prompt": "La primitive de $p(x) = x - \\frac{1}{x^2} - \\frac{1}{\\sqrt{x}}$ qui vaut $-\\frac{1}{2}$ en $1$ est $P(x) = \\frac{x^2}{2} + \\frac{1}{x} - 2\\sqrt{x} + 1$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "$P$ est bien une primitive de $p$, mais $P(1) = \\frac{1}{2} \\neq -\\frac{1}{2}$ : l'affirmation est fausse."
+          "explanation": "Faux : $P$ est bien une primitive de $p$, mais $P(1) = \\frac{1}{2} + 1 - 2 + 1 = \\frac{1}{2} \\neq -\\frac{1}{2}$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p02_q6",
@@ -676,16 +616,11 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "paragraphText": "• Pour $f(x) = \\frac{1}{\\sqrt{x}}$ sur $\\mathbb{R}_+^*$, une primitive est $x \\mapsto 2\\sqrt{x}$.\nEn effet, $(2\\sqrt{x})' = 2 \\times \\frac{1}{2\\sqrt{x}} = \\frac{1}{\\sqrt{x}}$.\nLes primitives de $f$ sont donc $x \\mapsto 2\\sqrt{x} + c$, où $c \\in \\mathbb{R}$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p03_q3",
-            "type": "mcq",
-            "prompt": "Quelles sont les primitives sur $]0 ; +\\infty[$ de $f(x) = \\frac{1}{\\sqrt{x}}$ ?",
-            "options": [
-              "$x \\mapsto 2\\sqrt{x} + c$, où $c \\in \\mathbb{R}$",
-              "$x \\mapsto \\frac{1}{2\\sqrt{x}} + c$, où $c \\in \\mathbb{R}$",
-              "$x \\mapsto \\sqrt{x} + c$, où $c \\in \\mathbb{R}$",
-              "$x \\mapsto \\frac{2}{\\sqrt{x}} + c$, où $c \\in \\mathbb{R}$"
-            ],
+            "type": "fill_words",
+            "prompt": "Les primitives sur $]0 ; +\\infty[$ de $f(x) = \\frac{1}{\\sqrt{x}}$ sont les fonctions $x \\mapsto$ ___ $+ c$, $c \\in \\mathbb{R}$.",
+            "options": ["$2\\sqrt{x}$","$\\frac{1}{2\\sqrt{x}}$","$\\sqrt{x}$","$\\frac{2}{\\sqrt{x}}$"],
             "correctAnswerIndex": 0,
-            "explanation": "La dérivée de $2\\sqrt{x}$ est $2 \\times \\frac{1}{2\\sqrt{x}} = \\frac{1}{\\sqrt{x}}$ : les primitives sont $x \\mapsto 2\\sqrt{x} + c$."
+            "explanation": "$(2\\sqrt{x})' = 2 \\times \\frac{1}{2\\sqrt{x}} = \\frac{1}{\\sqrt{x}}$."
           }
         },
         {
@@ -697,16 +632,11 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "paragraphText": "• Une primitive de $\\cos x$ est $\\sin x$ ; une primitive de $\\sin x$ est $-\\cos x$.\nOn retient : dériver $\\sin$ donne $\\cos$, donc primitiver $\\cos$ donne $\\sin$ ; dériver $\\cos$ donne $-\\sin$, donc primitiver $\\sin$ donne $-\\cos$.\nLes primitives de $\\cos$ sont $x \\mapsto \\sin x + c$ et celles de $\\sin$ sont $x \\mapsto -\\cos x + c$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p03_q4",
-            "type": "mcq",
-            "prompt": "Quelles sont les primitives sur $\\mathbb{R}$ de $f(x) = \\sin x$ ?",
-            "options": [
-              "$x \\mapsto \\cos x + c$, où $c \\in \\mathbb{R}$",
-              "$x \\mapsto -\\cos x + c$, où $c \\in \\mathbb{R}$",
-              "$x \\mapsto \\sin x + c$, où $c \\in \\mathbb{R}$",
-              "$x \\mapsto -\\sin x + c$, où $c \\in \\mathbb{R}$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "La dérivée de $-\\cos x$ est $-(-\\sin x) = \\sin x$ : les primitives de $\\sin$ sont $x \\mapsto -\\cos x + c$."
+            "type": "true_false",
+            "prompt": "Les primitives sur $\\mathbb{R}$ de $x \\mapsto \\sin x$ sont les fonctions $x \\mapsto -\\cos x + c$, $c \\in \\mathbb{R}$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $(-\\cos x)' = \\sin x$."
           }
         },
         {
@@ -718,16 +648,11 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "paragraphText": "• Une primitive de $\\frac{1}{\\cos^2 x} = 1 + \\tan^2 x$ est $\\tan x$ (sur $]-\\frac{\\pi}{2} + k\\pi ; \\frac{\\pi}{2} + k\\pi[$).\nUne primitive de $\\frac{1}{\\sin^2 x} = 1 + \\cot^2 x$ est $-\\cot x$ (sur $]k\\pi ; \\pi + k\\pi[$).\nOn retient : $\\frac{1}{\\cos^2}$ donne $\\tan$, $\\frac{1}{\\sin^2}$ donne $-\\cot$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p03_q5",
-            "type": "mcq",
-            "prompt": "Quelle est une primitive de $f(x) = \\frac{1}{\\cos^2 x}$ ?",
-            "options": [
-              "$\\tan x$",
-              "$-\\tan x$",
-              "$\\cot x$",
-              "$\\sin x$"
-            ],
+            "type": "fill_words",
+            "prompt": "Une primitive de $f(x) = \\frac{1}{\\cos^2 x}$ est ___.",
+            "options": ["$\\tan x$","$-\\tan x$","$\\sin x$","$\\frac{1}{\\cos x}$"],
             "correctAnswerIndex": 0,
-            "explanation": "La dérivée de $\\tan x$ est $\\frac{1}{\\cos^2 x} = 1 + \\tan^2 x$ : une primitive de $\\frac{1}{\\cos^2 x}$ est $\\tan x$."
+            "explanation": "$(\\tan x)' = \\frac{1}{\\cos^2 x} = 1 + \\tan^2 x$."
           }
         },
         {
@@ -813,42 +738,27 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p03_q3",
-          "type": "mcq",
-          "prompt": "Quelles sont les primitives sur $]0 ; +\\infty[$ de $f(x) = \\frac{1}{\\sqrt{x}}$ ?",
-          "options": [
-            "$x \\mapsto 2\\sqrt{x} + c$, où $c \\in \\mathbb{R}$",
-            "$x \\mapsto \\frac{1}{2\\sqrt{x}} + c$, où $c \\in \\mathbb{R}$",
-            "$x \\mapsto \\sqrt{x} + c$, où $c \\in \\mathbb{R}$",
-            "$x \\mapsto \\frac{2}{\\sqrt{x}} + c$, où $c \\in \\mathbb{R}$"
-          ],
+          "type": "fill_words",
+          "prompt": "Les primitives sur $]0 ; +\\infty[$ de $f(x) = \\frac{1}{\\sqrt{x}}$ sont les fonctions $x \\mapsto$ ___ $+ c$, $c \\in \\mathbb{R}$.",
+          "options": ["$2\\sqrt{x}$","$\\frac{1}{2\\sqrt{x}}$","$\\sqrt{x}$","$\\frac{2}{\\sqrt{x}}$"],
           "correctAnswerIndex": 0,
-          "explanation": "La dérivée de $2\\sqrt{x}$ est $2 \\times \\frac{1}{2\\sqrt{x}} = \\frac{1}{\\sqrt{x}}$ : les primitives sont $x \\mapsto 2\\sqrt{x} + c$."
+          "explanation": "$(2\\sqrt{x})' = 2 \\times \\frac{1}{2\\sqrt{x}} = \\frac{1}{\\sqrt{x}}$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p03_q4",
-          "type": "mcq",
-          "prompt": "Quelles sont les primitives sur $\\mathbb{R}$ de $f(x) = \\sin x$ ?",
-          "options": [
-            "$x \\mapsto \\cos x + c$, où $c \\in \\mathbb{R}$",
-            "$x \\mapsto -\\cos x + c$, où $c \\in \\mathbb{R}$",
-            "$x \\mapsto \\sin x + c$, où $c \\in \\mathbb{R}$",
-            "$x \\mapsto -\\sin x + c$, où $c \\in \\mathbb{R}$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "La dérivée de $-\\cos x$ est $-(-\\sin x) = \\sin x$ : les primitives de $\\sin$ sont $x \\mapsto -\\cos x + c$."
+          "type": "true_false",
+          "prompt": "Les primitives sur $\\mathbb{R}$ de $x \\mapsto \\sin x$ sont les fonctions $x \\mapsto -\\cos x + c$, $c \\in \\mathbb{R}$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $(-\\cos x)' = \\sin x$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p03_q5",
-          "type": "mcq",
-          "prompt": "Quelle est une primitive de $f(x) = \\frac{1}{\\cos^2 x}$ ?",
-          "options": [
-            "$\\tan x$",
-            "$-\\tan x$",
-            "$\\cot x$",
-            "$\\sin x$"
-          ],
+          "type": "fill_words",
+          "prompt": "Une primitive de $f(x) = \\frac{1}{\\cos^2 x}$ est ___.",
+          "options": ["$\\tan x$","$-\\tan x$","$\\sin x$","$\\frac{1}{\\cos x}$"],
           "correctAnswerIndex": 0,
-          "explanation": "La dérivée de $\\tan x$ est $\\frac{1}{\\cos^2 x} = 1 + \\tan^2 x$ : une primitive de $\\frac{1}{\\cos^2 x}$ est $\\tan x$."
+          "explanation": "$(\\tan x)' = \\frac{1}{\\cos^2 x} = 1 + \\tan^2 x$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p03_q6",
@@ -923,16 +833,11 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "paragraphText": "• Si $U$ est une primitive de $u$ et $V$ une primitive de $v$ sur $I$, alors $U + V$ est une primitive de $u + v$ sur $I$.\nEn effet, $(U + V)' = U' + V' = u + v$.\nOn peut donc primitiver une somme terme à terme.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p04_q1",
-            "type": "mcq",
-            "prompt": "Si $U$ est une primitive de $u$ et $V$ une primitive de $v$ sur $I$, que vaut une primitive de $u + v$ ?",
-            "options": [
-              "$U - V$",
-              "$U + V$",
-              "$U \\times V$",
-              "$U \\circ V$"
-            ],
+            "type": "true_false",
+            "prompt": "Si $U$ et $V$ sont des primitives de $u$ et $v$ sur $I$, une primitive de $u + v$ est $U \\times V$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "$(U + V)' = U' + V' = u + v$ : $U + V$ est une primitive de $u + v$."
+            "explanation": "Faux : c'est $U + V$, car $(U + V)' = u + v$."
           }
         },
         {
@@ -944,16 +849,11 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "paragraphText": "• Pour $f(x) = x + \\sin x$ sur $\\mathbb{R}$ : une primitive de $x$ est $\\frac{1}{2}x^2$ et une primitive de $\\sin x$ est $-\\cos x$.\nDonc une primitive de $f$ est $\\frac{1}{2}x^2 - \\cos x$.\nLes primitives de $f$ sont $x \\mapsto \\frac{1}{2}x^2 - \\cos x + c$, où $c \\in \\mathbb{R}$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p04_q2",
-            "type": "mcq",
-            "prompt": "Quelles sont les primitives sur $\\mathbb{R}$ de $f(x) = x + \\sin x$ ?",
-            "options": [
-              "$x \\mapsto \\frac{1}{2}x^2 - \\cos x + c$, où $c \\in \\mathbb{R}$",
-              "$x \\mapsto \\frac{1}{2}x^2 + \\cos x + c$, où $c \\in \\mathbb{R}$",
-              "$x \\mapsto x^2 - \\cos x + c$, où $c \\in \\mathbb{R}$",
-              "$x \\mapsto \\frac{1}{2}x^2 - \\sin x + c$, où $c \\in \\mathbb{R}$"
-            ],
+            "type": "fill_words",
+            "prompt": "Les primitives sur $\\mathbb{R}$ de $f(x) = x + \\sin x$ sont les fonctions $x \\mapsto$ ___ $+ c$, $c \\in \\mathbb{R}$.",
+            "options": ["$\\frac{1}{2}x^2 - \\cos x$","$\\frac{1}{2}x^2 + \\cos x$","$x^2 - \\cos x$","$\\frac{1}{2}x^2 - \\sin x$"],
             "correctAnswerIndex": 0,
-            "explanation": "Une primitive de $x$ est $\\frac{1}{2}x^2$ et une primitive de $\\sin x$ est $-\\cos x$ : les primitives sont $x \\mapsto \\frac{1}{2}x^2 - \\cos x + c$."
+            "explanation": "Une primitive de $x$ est $\\frac{1}{2}x^2$, une primitive de $\\sin x$ est $-\\cos x$."
           }
         },
         {
@@ -965,16 +865,11 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "paragraphText": "• Pour $f(x) = \\sin x + \\cos x$ sur $\\mathbb{R}$ : une primitive de $\\sin x$ est $-\\cos x$ et une primitive de $\\cos x$ est $\\sin x$.\nDonc une primitive de $f$ est $-\\cos x + \\sin x$.\nLes primitives de $f$ sont $x \\mapsto -\\cos x + \\sin x + c$, où $c \\in \\mathbb{R}$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p04_q3",
-            "type": "mcq",
-            "prompt": "Quelles sont les primitives sur $\\mathbb{R}$ de $f(x) = \\sin x + \\cos x$ ?",
-            "options": [
-              "$x \\mapsto -\\cos x + \\sin x + c$, où $c \\in \\mathbb{R}$",
-              "$x \\mapsto \\cos x - \\sin x + c$, où $c \\in \\mathbb{R}$",
-              "$x \\mapsto -\\cos x - \\sin x + c$, où $c \\in \\mathbb{R}$",
-              "$x \\mapsto \\cos x + \\sin x + c$, où $c \\in \\mathbb{R}$"
-            ],
+            "type": "fill_words",
+            "prompt": "Les primitives sur $\\mathbb{R}$ de $f(x) = \\sin x + \\cos x$ sont les fonctions $x \\mapsto$ ___ $+ c$, $c \\in \\mathbb{R}$.",
+            "options": ["$-\\cos x + \\sin x$","$\\cos x - \\sin x$","$-\\cos x - \\sin x$","$\\cos x + \\sin x$"],
             "correctAnswerIndex": 0,
-            "explanation": "Une primitive de $\\sin x$ est $-\\cos x$ et une primitive de $\\cos x$ est $\\sin x$ : les primitives sont $x \\mapsto -\\cos x + \\sin x + c$."
+            "explanation": "$(-\\cos x)' = \\sin x$ et $(\\sin x)' = \\cos x$."
           }
         },
         {
@@ -1076,42 +971,27 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p04_q1",
-          "type": "mcq",
-          "prompt": "Si $U$ est une primitive de $u$ et $V$ une primitive de $v$ sur $I$, que vaut une primitive de $u + v$ ?",
-          "options": [
-            "$U - V$",
-            "$U + V$",
-            "$U \\times V$",
-            "$U \\circ V$"
-          ],
+          "type": "true_false",
+          "prompt": "Si $U$ et $V$ sont des primitives de $u$ et $v$ sur $I$, une primitive de $u + v$ est $U \\times V$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "$(U + V)' = U' + V' = u + v$ : $U + V$ est une primitive de $u + v$."
+          "explanation": "Faux : c'est $U + V$, car $(U + V)' = u + v$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p04_q2",
-          "type": "mcq",
-          "prompt": "Quelles sont les primitives sur $\\mathbb{R}$ de $f(x) = x + \\sin x$ ?",
-          "options": [
-            "$x \\mapsto \\frac{1}{2}x^2 - \\cos x + c$, où $c \\in \\mathbb{R}$",
-            "$x \\mapsto \\frac{1}{2}x^2 + \\cos x + c$, où $c \\in \\mathbb{R}$",
-            "$x \\mapsto x^2 - \\cos x + c$, où $c \\in \\mathbb{R}$",
-            "$x \\mapsto \\frac{1}{2}x^2 - \\sin x + c$, où $c \\in \\mathbb{R}$"
-          ],
+          "type": "fill_words",
+          "prompt": "Les primitives sur $\\mathbb{R}$ de $f(x) = x + \\sin x$ sont les fonctions $x \\mapsto$ ___ $+ c$, $c \\in \\mathbb{R}$.",
+          "options": ["$\\frac{1}{2}x^2 - \\cos x$","$\\frac{1}{2}x^2 + \\cos x$","$x^2 - \\cos x$","$\\frac{1}{2}x^2 - \\sin x$"],
           "correctAnswerIndex": 0,
-          "explanation": "Une primitive de $x$ est $\\frac{1}{2}x^2$ et une primitive de $\\sin x$ est $-\\cos x$ : les primitives sont $x \\mapsto \\frac{1}{2}x^2 - \\cos x + c$."
+          "explanation": "Une primitive de $x$ est $\\frac{1}{2}x^2$, une primitive de $\\sin x$ est $-\\cos x$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p04_q3",
-          "type": "mcq",
-          "prompt": "Quelles sont les primitives sur $\\mathbb{R}$ de $f(x) = \\sin x + \\cos x$ ?",
-          "options": [
-            "$x \\mapsto -\\cos x + \\sin x + c$, où $c \\in \\mathbb{R}$",
-            "$x \\mapsto \\cos x - \\sin x + c$, où $c \\in \\mathbb{R}$",
-            "$x \\mapsto -\\cos x - \\sin x + c$, où $c \\in \\mathbb{R}$",
-            "$x \\mapsto \\cos x + \\sin x + c$, où $c \\in \\mathbb{R}$"
-          ],
+          "type": "fill_words",
+          "prompt": "Les primitives sur $\\mathbb{R}$ de $f(x) = \\sin x + \\cos x$ sont les fonctions $x \\mapsto$ ___ $+ c$, $c \\in \\mathbb{R}$.",
+          "options": ["$-\\cos x + \\sin x$","$\\cos x - \\sin x$","$-\\cos x - \\sin x$","$\\cos x + \\sin x$"],
           "correctAnswerIndex": 0,
-          "explanation": "Une primitive de $\\sin x$ est $-\\cos x$ et une primitive de $\\cos x$ est $\\sin x$ : les primitives sont $x \\mapsto -\\cos x + \\sin x + c$."
+          "explanation": "$(-\\cos x)' = \\sin x$ et $(\\sin x)' = \\cos x$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p04_q4",
@@ -1217,16 +1097,11 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "paragraphText": "• Si $u$ est dérivable sur $I$ et $v$ dérivable sur un intervalle contenant $u(I)$, alors une primitive de $u' \\times (v' \\circ u)$ sur $I$ est $v \\circ u$.\nEn pratique : quand on voit $u'$ multiplié par une fonction de $u$, la primitive est la primitive de cette fonction, appliquée à $u$.\nExemple : $u'u^r$ donne $\\frac{1}{r+1}u^{r+1}$ ; $u'\\cos u$ donne $\\sin u$ ; $u'\\sin u$ donne $-\\cos u$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p05_q1",
-            "type": "mcq",
-            "prompt": "Soit $u$ dérivable sur $I$. Quelle est une primitive de $u'\\cos u$ ?",
-            "options": [
-              "$\\sin u$",
-              "$-\\sin u$",
-              "$\\cos u$",
-              "$-\\cos u$"
-            ],
+            "type": "fill_words",
+            "prompt": "Si $u$ est dérivable sur $I$, une primitive de $u'\\cos u$ est ___.",
+            "options": ["$\\sin u$","$-\\sin u$","$\\cos u$","$-\\cos u$"],
             "correctAnswerIndex": 0,
-            "explanation": "La dérivée de $\\sin u$ est $u'\\cos u$ : une primitive de $u'\\cos u$ est $\\sin u$."
+            "explanation": "$(\\sin u)' = u'\\cos u$."
           }
         },
         {
@@ -1238,16 +1113,11 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "paragraphText": "• Pour $f(x) = 3\\sin 2x$ : une primitive de $\\sin 2x$ est $-\\frac{1}{2}\\cos 2x$ (formule $\\sin(ax+b) \\mapsto -\\frac{1}{a}\\cos(ax+b)$ avec $a = 2$).\nDonc une primitive de $f$ est $F(x) = 3 \\times \\left(-\\frac{1}{2}\\cos 2x\\right) = -\\frac{3}{2}\\cos 2x$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p05_q2",
-            "type": "mcq",
-            "prompt": "Quelle est une primitive sur $\\mathbb{R}$ de $f(x) = 3\\sin 2x$ ?",
-            "options": [
-              "$-\\frac{3}{2}\\cos 2x$",
-              "$\\frac{3}{2}\\cos 2x$",
-              "$-3\\cos 2x$",
-              "$-\\frac{3}{2}\\sin 2x$"
-            ],
+            "type": "fill_words",
+            "prompt": "Une primitive sur $\\mathbb{R}$ de $f(x) = 3\\sin 2x$ est ___.",
+            "options": ["$-\\frac{3}{2}\\cos 2x$","$\\frac{3}{2}\\cos 2x$","$-3\\cos 2x$","$-\\frac{3}{2}\\sin 2x$"],
             "correctAnswerIndex": 0,
-            "explanation": "Une primitive de $\\sin 2x$ est $-\\frac{1}{2}\\cos 2x$ : une primitive de $3\\sin 2x$ est $-\\frac{3}{2}\\cos 2x$."
+            "explanation": "$\\left(-\\frac{3}{2}\\cos 2x\\right)' = -\\frac{3}{2} \\times (-2\\sin 2x) = 3\\sin 2x$."
           }
         },
         {
@@ -1301,16 +1171,11 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "paragraphText": "• Pour $h(x) = (2x+1)(x^2+x+6)^3$ sur $\\mathbb{R}$ : avec $u(x) = x^2+x+6$, on a $u'(x) = 2x+1$.\nDonc $h(x) = u'(x) \\times u(x)^3$ : une primitive est $\\frac{1}{4}u(x)^4 = \\frac{1}{4}(x^2+x+6)^4$.\nDe même, pour $h(x) = \\sin x \\cos^5 x$ : avec $u(x) = \\cos x$, $u'(x) = -\\sin x$, donc $h(x) = -u'(x) \\times u(x)^5$ et une primitive est $-\\frac{1}{6}\\cos^6 x$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p05_q5",
-            "type": "mcq",
-            "prompt": "Quelle est une primitive sur $\\mathbb{R}$ de $h(x) = (2x+1)(x^2+x+6)^3$ ?",
-            "options": [
-              "$\\frac{1}{4}(x^2+x+6)^4$",
-              "$(x^2+x+6)^4$",
-              "$\\frac{1}{3}(x^2+x+6)^4$",
-              "$4(x^2+x+6)^3$"
-            ],
+            "type": "true_false",
+            "prompt": "Une primitive sur $\\mathbb{R}$ de $h(x) = (2x + 1)(x^2 + x + 6)^3$ est $\\frac{1}{4}(x^2 + x + 6)^4$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "Avec $u(x) = x^2+x+6$, $u'(x) = 2x+1$ : $h = u'u^3$, une primitive est $\\frac{1}{4}u^4 = \\frac{1}{4}(x^2+x+6)^4$."
+            "explanation": "Vrai : $h = u'u^3$ avec $u = x^2 + x + 6$, et une primitive de $u'u^3$ est $\\frac{u^4}{4}$."
           }
         },
         {
@@ -1370,29 +1235,19 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p05_q1",
-          "type": "mcq",
-          "prompt": "Soit $u$ dérivable sur $I$. Quelle est une primitive de $u'\\cos u$ ?",
-          "options": [
-            "$\\sin u$",
-            "$-\\sin u$",
-            "$\\cos u$",
-            "$-\\cos u$"
-          ],
+          "type": "fill_words",
+          "prompt": "Si $u$ est dérivable sur $I$, une primitive de $u'\\cos u$ est ___.",
+          "options": ["$\\sin u$","$-\\sin u$","$\\cos u$","$-\\cos u$"],
           "correctAnswerIndex": 0,
-          "explanation": "La dérivée de $\\sin u$ est $u'\\cos u$ : une primitive de $u'\\cos u$ est $\\sin u$."
+          "explanation": "$(\\sin u)' = u'\\cos u$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p05_q2",
-          "type": "mcq",
-          "prompt": "Quelle est une primitive sur $\\mathbb{R}$ de $f(x) = 3\\sin 2x$ ?",
-          "options": [
-            "$-\\frac{3}{2}\\cos 2x$",
-            "$\\frac{3}{2}\\cos 2x$",
-            "$-3\\cos 2x$",
-            "$-\\frac{3}{2}\\sin 2x$"
-          ],
+          "type": "fill_words",
+          "prompt": "Une primitive sur $\\mathbb{R}$ de $f(x) = 3\\sin 2x$ est ___.",
+          "options": ["$-\\frac{3}{2}\\cos 2x$","$\\frac{3}{2}\\cos 2x$","$-3\\cos 2x$","$-\\frac{3}{2}\\sin 2x$"],
           "correctAnswerIndex": 0,
-          "explanation": "Une primitive de $\\sin 2x$ est $-\\frac{1}{2}\\cos 2x$ : une primitive de $3\\sin 2x$ est $-\\frac{3}{2}\\cos 2x$."
+          "explanation": "$\\left(-\\frac{3}{2}\\cos 2x\\right)' = -\\frac{3}{2} \\times (-2\\sin 2x) = 3\\sin 2x$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p05_q3",
@@ -1422,16 +1277,11 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p05_q5",
-          "type": "mcq",
-          "prompt": "Quelle est une primitive sur $\\mathbb{R}$ de $h(x) = (2x+1)(x^2+x+6)^3$ ?",
-          "options": [
-            "$\\frac{1}{4}(x^2+x+6)^4$",
-            "$(x^2+x+6)^4$",
-            "$\\frac{1}{3}(x^2+x+6)^4$",
-            "$4(x^2+x+6)^3$"
-          ],
+          "type": "true_false",
+          "prompt": "Une primitive sur $\\mathbb{R}$ de $h(x) = (2x + 1)(x^2 + x + 6)^3$ est $\\frac{1}{4}(x^2 + x + 6)^4$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Avec $u(x) = x^2+x+6$, $u'(x) = 2x+1$ : $h = u'u^3$, une primitive est $\\frac{1}{4}u^4 = \\frac{1}{4}(x^2+x+6)^4$."
+          "explanation": "Vrai : $h = u'u^3$ avec $u = x^2 + x + 6$, et une primitive de $u'u^3$ est $\\frac{u^4}{4}$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p05_q6",
@@ -1507,16 +1357,11 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "paragraphText": "• On connaît $C'(v) = -\\frac{300}{v^2} + \\frac{1}{3}$. Une primitive est $C(v) = \\frac{300}{v} + \\frac{v}{3} + k$.\nOn utilise l'information du chauffeur : $C(60) = 25$. Or $C(60) = \\frac{300}{60} + \\frac{60}{3} + k = 5 + 20 + k = 25 + k$.\nDonc $k = 0$ et $C(v) = \\frac{300}{v} + \\frac{v}{3}$.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p06_q1",
-            "type": "mcq",
-            "prompt": "On a $C'(v) = -\\frac{300}{v^2} + \\frac{1}{3}$ et $C(60) = 25$. Que vaut $C(v)$ ?",
-            "options": [
-              "$C(v) = \\frac{300}{v} + \\frac{v}{3}$",
-              "$C(v) = \\frac{300}{v} + \\frac{v}{3} + 25$",
-              "$C(v) = -\\frac{300}{v} + \\frac{v}{3}$",
-              "$C(v) = \\frac{300}{v} - \\frac{v}{3}$"
-            ],
+            "type": "fill_words",
+            "prompt": "On a $C'(v) = -\\frac{300}{v^2} + \\frac{1}{3}$ et $C(60) = 25$. Donc $C(v)$ = ___.",
+            "options": ["$\\frac{300}{v} + \\frac{v}{3}$","$\\frac{300}{v} + 25$","$-\\frac{300}{v} + \\frac{v}{3}$","$\\frac{300}{v} - \\frac{v}{3}$"],
             "correctAnswerIndex": 0,
-            "explanation": "Une primitive de $C'$ est $\\frac{300}{v} + \\frac{v}{3} + k$ et $C(60) = 25 + k = 25$ donne $k = 0$."
+            "explanation": "$C(v) = \\frac{300}{v} + \\frac{v}{3} + k$ et $C(60) = 5 + 20 + k = 25$, donc $k = 0$."
           }
         },
         {
@@ -1528,16 +1373,11 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "paragraphText": "• La durée du trajet de $1500$ km à la vitesse $v$ est $t = \\frac{1500}{v}$ heures.\nLe salaire horaire du chauffeur est de $900$ F CFA : le salaire total est $900 \\times \\frac{1500}{v} = \\frac{1350000}{v}$ F CFA.\nPlus on roule vite, moins le trajet dure, moins le salaire coûte : c'est la partie décroissante du coût.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p06_q2",
-            "type": "mcq",
-            "prompt": "Le trajet est de $1500$ km et le salaire horaire du chauffeur est de $900$ F CFA. Quel est le salaire total en fonction de $v$ ?",
-            "options": [
-              "$\\frac{1350000}{v}$",
-              "$\\frac{1500}{v}$",
-              "$900v$",
-              "$1350000v$"
-            ],
+            "type": "fill_words",
+            "prompt": "Un trajet de $1500$ km à la vitesse $v$ (km/h), avec un salaire horaire de $900$ F CFA : le salaire total du chauffeur vaut ___ F CFA.",
+            "options": ["$\\frac{1350000}{v}$","$\\frac{1500}{v}$","$900v$","$1350000v$"],
             "correctAnswerIndex": 0,
-            "explanation": "La durée est $t = \\frac{1500}{v}$ heures : le salaire est $900 \\times \\frac{1500}{v} = \\frac{1350000}{v}$ F CFA."
+            "explanation": "Durée $= \\frac{1500}{v}$ heures, donc salaire $= 900 \\times \\frac{1500}{v} = \\frac{1350000}{v}$."
           }
         },
         {
@@ -1591,16 +1431,11 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "paragraphText": "• Pour minimiser $P$, on étudie le signe de sa dérivée : $P'(v) = -\\frac{4050000}{v^2} + 3000$.\n$P'(v) = 0 \\iff v^2 = 1350 \\iff v = \\sqrt{1350} \\approx 37$ (car $v \\geq 0$).\n$P'(v) < 0$ avant $\\sqrt{1350}$ et $P'(v) > 0$ après : $P$ est décroissante puis croissante, donc le minimum est atteint en $v \\approx 37$ km/h.",
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p06_q5",
-            "type": "mcq",
-            "prompt": "À quelle vitesse moyenne le chauffeur doit-il rouler pour minimiser le coût total du voyage ?",
-            "options": [
-              "Environ $60$ km/h",
-              "Environ $37$ km/h",
-              "Environ $25$ km/h",
-              "Le plus vite possible"
-            ],
+            "type": "true_false",
+            "prompt": "Le coût total $P(v) = \\frac{4050000}{v} + 3000v$ est minimal pour $v = 60$ km/h.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "$P'(v) = 0$ donne $v = \\sqrt{1350} \\approx 37$ km/h : c'est là que $P$ atteint son minimum."
+            "explanation": "Faux : $P'(v) = -\\frac{4050000}{v^2} + 3000$ s'annule pour $v = \\sqrt{1350} \\approx 37$ km/h."
           }
         },
         {
@@ -1660,29 +1495,19 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
       "exercises": [
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p06_q1",
-          "type": "mcq",
-          "prompt": "On a $C'(v) = -\\frac{300}{v^2} + \\frac{1}{3}$ et $C(60) = 25$. Que vaut $C(v)$ ?",
-          "options": [
-            "$C(v) = \\frac{300}{v} + \\frac{v}{3}$",
-            "$C(v) = \\frac{300}{v} + \\frac{v}{3} + 25$",
-            "$C(v) = -\\frac{300}{v} + \\frac{v}{3}$",
-            "$C(v) = \\frac{300}{v} - \\frac{v}{3}$"
-          ],
+          "type": "fill_words",
+          "prompt": "On a $C'(v) = -\\frac{300}{v^2} + \\frac{1}{3}$ et $C(60) = 25$. Donc $C(v)$ = ___.",
+          "options": ["$\\frac{300}{v} + \\frac{v}{3}$","$\\frac{300}{v} + 25$","$-\\frac{300}{v} + \\frac{v}{3}$","$\\frac{300}{v} - \\frac{v}{3}$"],
           "correctAnswerIndex": 0,
-          "explanation": "Une primitive de $C'$ est $\\frac{300}{v} + \\frac{v}{3} + k$ et $C(60) = 25 + k = 25$ donne $k = 0$."
+          "explanation": "$C(v) = \\frac{300}{v} + \\frac{v}{3} + k$ et $C(60) = 5 + 20 + k = 25$, donc $k = 0$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p06_q2",
-          "type": "mcq",
-          "prompt": "Le trajet est de $1500$ km et le salaire horaire du chauffeur est de $900$ F CFA. Quel est le salaire total en fonction de $v$ ?",
-          "options": [
-            "$\\frac{1350000}{v}$",
-            "$\\frac{1500}{v}$",
-            "$900v$",
-            "$1350000v$"
-          ],
+          "type": "fill_words",
+          "prompt": "Un trajet de $1500$ km à la vitesse $v$ (km/h), avec un salaire horaire de $900$ F CFA : le salaire total du chauffeur vaut ___ F CFA.",
+          "options": ["$\\frac{1350000}{v}$","$\\frac{1500}{v}$","$900v$","$1350000v$"],
           "correctAnswerIndex": 0,
-          "explanation": "La durée est $t = \\frac{1500}{v}$ heures : le salaire est $900 \\times \\frac{1500}{v} = \\frac{1350000}{v}$ F CFA."
+          "explanation": "Durée $= \\frac{1500}{v}$ heures, donc salaire $= 900 \\times \\frac{1500}{v} = \\frac{1350000}{v}$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p06_q3",
@@ -1712,16 +1537,11 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p06_q5",
-          "type": "mcq",
-          "prompt": "À quelle vitesse moyenne le chauffeur doit-il rouler pour minimiser le coût total du voyage ?",
-          "options": [
-            "Environ $60$ km/h",
-            "Environ $37$ km/h",
-            "Environ $25$ km/h",
-            "Le plus vite possible"
-          ],
+          "type": "true_false",
+          "prompt": "Le coût total $P(v) = \\frac{4050000}{v} + 3000v$ est minimal pour $v = 60$ km/h.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "$P'(v) = 0$ donne $v = \\sqrt{1350} \\approx 37$ km/h : c'est là que $P$ atteint son minimum."
+          "explanation": "Faux : $P'(v) = -\\frac{4050000}{v^2} + 3000$ s'annule pour $v = \\sqrt{1350} \\approx 37$ km/h."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p06_q6",
