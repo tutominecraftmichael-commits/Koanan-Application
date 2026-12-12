@@ -72,16 +72,11 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
           "paragraphText": "• Propriété : soit $\\hat{\\alpha}$ un angle orienté de mesure $\\alpha$, avec $\\alpha \\in \\mathbb{R}$. Il existe un unique nombre réel $x \\in ]-\\pi ; \\pi]$ tel que la mesure principale de $\\hat{\\alpha}$ soit $x$.\nLa mesure principale est donc la seule mesure de l’angle située dans l’intervalle $]-\\pi ; \\pi]$.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l10_angles_orientes_p01_q2",
-            "type": "mcq",
-            "prompt": "La mesure principale d’un angle orienté est l’unique mesure appartenant à l’intervalle :",
-            "options": [
-              "$[0 ; 2\\pi[$",
-              "$]-2\\pi ; 2\\pi]$",
-              "$]-\\pi ; \\pi]$",
-              "$[0 ; \\pi]$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Par définition, la mesure principale est l’unique mesure située dans $]-\\pi ; \\pi]$."
+            "type": "fill_words",
+            "prompt": "La mesure principale d'un angle orienté est l'unique mesure appartenant à l'intervalle ___.",
+            "options": ["$]-\\pi ; \\pi]$","$[0 ; 2\\pi[$","$[0 ; \\pi]$","$]-2\\pi ; 2\\pi]$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Par définition, la mesure principale est la mesure qui appartient à $]-\\pi ; \\pi]$."
           }
         },
         {
@@ -114,16 +109,11 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
           "paragraphText": "• Remarques de la leçon : à tout nombre réel $x$ correspond un unique point $M$ du cercle trigonométrique $(\\mathcal{C})$, donc un unique angle orienté dont une mesure est $x$.\nToutes les mesures d’un même angle orienté ont le même point image $M$ sur $(\\mathcal{C})$.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l10_angles_orientes_p01_q4",
-            "type": "mcq",
-            "prompt": "Quelle est la mesure principale de l’angle orienté dont une mesure est $\\frac{149\\pi}{3}$ ?",
-            "options": [
-              "$-\\frac{\\pi}{3}$",
-              "$\\frac{\\pi}{3}$",
-              "$\\frac{2\\pi}{3}$",
-              "$-\\frac{2\\pi}{3}$"
-            ],
+            "type": "true_false",
+            "prompt": "La mesure principale de l'angle orienté de mesure $\\frac{149\\pi}{3}$ est $-\\frac{\\pi}{3}$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "Avec $k = -25$, on obtient $\\frac{149\\pi}{3} - 50\\pi = -\\frac{\\pi}{3}$, qui appartient à $]-\\pi ; \\pi]$ : c’est la mesure principale."
+            "explanation": "Vrai : $\\frac{149\\pi}{3} = 50\\pi - \\frac{\\pi}{3} = 25 \\times 2\\pi - \\frac{\\pi}{3}$, et $-\\frac{\\pi}{3} \\in ]-\\pi ; \\pi]$."
           }
         },
         {
@@ -135,16 +125,11 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
           "paragraphText": "• Piège : un angle orienté a une infinité de mesures, mais une seule mesure principale.\nPar exemple, $\\frac{7\\pi}{3}$ est une mesure de l’angle de mesure principale $\\frac{\\pi}{3}$, mais $\\frac{7\\pi}{3}$ n’est pas une mesure principale car elle dépasse $\\pi$.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l10_angles_orientes_p01_q5",
-            "type": "mcq",
-            "prompt": "Un angle orienté a pour mesure $\\frac{7\\pi}{3}$. Sa mesure principale est :",
-            "options": [
-              "$\\frac{7\\pi}{3}$",
-              "$\\frac{5\\pi}{3}$",
-              "$-\\frac{\\pi}{3}$",
-              "$\\frac{\\pi}{3}$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "On retranche $2\\pi$ : $\\frac{7\\pi}{3} - 2\\pi = \\frac{\\pi}{3}$, qui appartient à $]-\\pi ; \\pi]$."
+            "type": "fill_words",
+            "prompt": "Un angle orienté a pour mesure $\\frac{7\\pi}{3}$ ; sa mesure principale est ___.",
+            "options": ["$\\frac{\\pi}{3}$","$\\frac{5\\pi}{3}$","$-\\frac{\\pi}{3}$","$\\frac{7\\pi}{3}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\frac{7\\pi}{3} = 2\\pi + \\frac{\\pi}{3}$, et $\\frac{\\pi}{3} \\in ]-\\pi ; \\pi]$."
           }
         },
         {
@@ -217,16 +202,11 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p01_q2",
-          "type": "mcq",
-          "prompt": "La mesure principale d’un angle orienté est l’unique mesure appartenant à l’intervalle :",
-          "options": [
-            "$[0 ; 2\\pi[$",
-            "$]-2\\pi ; 2\\pi]$",
-            "$]-\\pi ; \\pi]$",
-            "$[0 ; \\pi]$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Par définition, la mesure principale est l’unique mesure située dans $]-\\pi ; \\pi]$."
+          "type": "fill_words",
+          "prompt": "La mesure principale d'un angle orienté est l'unique mesure appartenant à l'intervalle ___.",
+          "options": ["$]-\\pi ; \\pi]$","$[0 ; 2\\pi[$","$[0 ; \\pi]$","$]-2\\pi ; 2\\pi]$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Par définition, la mesure principale est la mesure qui appartient à $]-\\pi ; \\pi]$."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p01_q3",
@@ -243,29 +223,19 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p01_q4",
-          "type": "mcq",
-          "prompt": "Quelle est la mesure principale de l’angle orienté dont une mesure est $\\frac{149\\pi}{3}$ ?",
-          "options": [
-            "$-\\frac{\\pi}{3}$",
-            "$\\frac{\\pi}{3}$",
-            "$\\frac{2\\pi}{3}$",
-            "$-\\frac{2\\pi}{3}$"
-          ],
+          "type": "true_false",
+          "prompt": "La mesure principale de l'angle orienté de mesure $\\frac{149\\pi}{3}$ est $-\\frac{\\pi}{3}$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Avec $k = -25$, on obtient $\\frac{149\\pi}{3} - 50\\pi = -\\frac{\\pi}{3}$, qui appartient à $]-\\pi ; \\pi]$ : c’est la mesure principale."
+          "explanation": "Vrai : $\\frac{149\\pi}{3} = 50\\pi - \\frac{\\pi}{3} = 25 \\times 2\\pi - \\frac{\\pi}{3}$, et $-\\frac{\\pi}{3} \\in ]-\\pi ; \\pi]$."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p01_q5",
-          "type": "mcq",
-          "prompt": "Un angle orienté a pour mesure $\\frac{7\\pi}{3}$. Sa mesure principale est :",
-          "options": [
-            "$\\frac{7\\pi}{3}$",
-            "$\\frac{5\\pi}{3}$",
-            "$-\\frac{\\pi}{3}$",
-            "$\\frac{\\pi}{3}$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "On retranche $2\\pi$ : $\\frac{7\\pi}{3} - 2\\pi = \\frac{\\pi}{3}$, qui appartient à $]-\\pi ; \\pi]$."
+          "type": "fill_words",
+          "prompt": "Un angle orienté a pour mesure $\\frac{7\\pi}{3}$ ; sa mesure principale est ___.",
+          "options": ["$\\frac{\\pi}{3}$","$\\frac{5\\pi}{3}$","$-\\frac{\\pi}{3}$","$\\frac{7\\pi}{3}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\frac{7\\pi}{3} = 2\\pi + \\frac{\\pi}{3}$, et $\\frac{\\pi}{3} \\in ]-\\pi ; \\pi]$."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p01_q6",
@@ -343,16 +313,11 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
           "paragraphText": "• Définition : soient $\\hat{\\alpha}$ et $\\hat{\\beta}$ deux angles orientés de mesures respectives $\\alpha$ et $\\beta$.\nOn appelle somme des angles orientés $\\hat{\\alpha}$ et $\\hat{\\beta}$, notée $\\hat{\\alpha} + \\hat{\\beta}$, l’angle orienté dont une mesure est $\\alpha + \\beta$.\nRemarque de la leçon : $\\hat{\\alpha} + \\hat{\\beta} = \\hat{\\beta} + \\hat{\\alpha}$.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l10_angles_orientes_p02_q1",
-            "type": "mcq",
-            "prompt": "Deux angles orientés ont pour mesures respectives $\\frac{\\pi}{3}$ et $\\frac{\\pi}{4}$. Une mesure de leur somme est :",
-            "options": [
-              "$\\frac{\\pi}{12}$",
-              "$\\frac{\\pi}{7}$",
-              "$-\\frac{\\pi}{12}$",
-              "$\\frac{7\\pi}{12}$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "La somme a pour mesure $\\frac{\\pi}{3} + \\frac{\\pi}{4} = \\frac{7\\pi}{12}$."
+            "type": "fill_words",
+            "prompt": "Deux angles orientés ont pour mesures $\\frac{\\pi}{3}$ et $\\frac{\\pi}{4}$. Une mesure de leur somme est ___.",
+            "options": ["$\\frac{7\\pi}{12}$","$\\frac{\\pi}{12}$","$\\frac{\\pi}{7}$","$-\\frac{\\pi}{12}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\frac{\\pi}{3} + \\frac{\\pi}{4} = \\frac{4\\pi}{12} + \\frac{3\\pi}{12} = \\frac{7\\pi}{12}$."
           }
         },
         {
@@ -406,16 +371,11 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
           "paragraphText": "• Conséquence : pour tous vecteurs non nuls $\\vec{u}$ et $\\vec{v}$, on a $(\\vec{v}, \\vec{u}) = -(\\vec{u}, \\vec{v})$.\nInverser l’ordre des deux vecteurs change le signe de l’angle orienté.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l10_angles_orientes_p02_q4",
-            "type": "mcq",
-            "prompt": "Sachant que $\\frac{\\pi}{4}$ est une mesure de $(\\vec{u}, \\vec{w})$, une mesure de $(\\vec{w}, \\vec{u})$ est :",
-            "options": [
-              "$\\frac{\\pi}{4}$",
-              "$\\pi + \\frac{\\pi}{4}$",
-              "$\\frac{3\\pi}{4}$",
-              "$-\\frac{\\pi}{4}$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "En inversant l’ordre des vecteurs, on change le signe : une mesure de $(\\vec{w}, \\vec{u})$ est $-\\frac{\\pi}{4}$."
+            "type": "fill_words",
+            "prompt": "Sachant que $\\frac{\\pi}{4}$ est une mesure de $(\\vec{u}, \\vec{w})$, une mesure de $(\\vec{w}, \\vec{u})$ est ___.",
+            "options": ["$-\\frac{\\pi}{4}$","$\\frac{\\pi}{4}$","$\\frac{3\\pi}{4}$","$\\pi + \\frac{\\pi}{4}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Échanger les deux vecteurs change la mesure en son opposée : $(\\vec{w}, \\vec{u}) = -(\\vec{u}, \\vec{w})$."
           }
         },
         {
@@ -427,16 +387,11 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
           "paragraphText": "• Conséquence : pour $k > 0$, on a $(k\\vec{u}, \\vec{v}) = (\\vec{u}, k\\vec{v}) = (\\vec{u}, \\vec{v})$.\nMultiplier l’un des vecteurs par un nombre strictement positif ne change pas l’angle orienté.\nExemple de la leçon : l’égalité $(7\\vec{u}, \\vec{v}) = (\\vec{u}, 7\\vec{v})$ est vraie.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l10_angles_orientes_p02_q5",
-            "type": "mcq",
-            "prompt": "Sachant que $-\\frac{\\pi}{7}$ est une mesure de $(\\vec{u}, \\vec{v})$, une mesure de $(2\\vec{u}, \\vec{v})$ est :",
-            "options": [
-              "$-\\frac{2\\pi}{7}$",
-              "$\\frac{\\pi}{7}$",
-              "$-\\frac{\\pi}{7}$",
-              "$\\pi - \\frac{\\pi}{7}$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le coefficient $2$ est strictement positif : l’angle ne change pas, une mesure reste $-\\frac{\\pi}{7}$."
+            "type": "true_false",
+            "prompt": "Sachant que $-\\frac{\\pi}{7}$ est une mesure de $(\\vec{u}, \\vec{v})$, une mesure de $(2\\vec{u}, \\vec{v})$ est $-\\frac{2\\pi}{7}$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : multiplier un vecteur par un réel strictement positif ne change pas l'angle ; une mesure reste $-\\frac{\\pi}{7}$."
           }
         },
         {
@@ -517,16 +472,11 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p02_q1",
-          "type": "mcq",
-          "prompt": "Deux angles orientés ont pour mesures respectives $\\frac{\\pi}{3}$ et $\\frac{\\pi}{4}$. Une mesure de leur somme est :",
-          "options": [
-            "$\\frac{\\pi}{12}$",
-            "$\\frac{\\pi}{7}$",
-            "$-\\frac{\\pi}{12}$",
-            "$\\frac{7\\pi}{12}$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "La somme a pour mesure $\\frac{\\pi}{3} + \\frac{\\pi}{4} = \\frac{7\\pi}{12}$."
+          "type": "fill_words",
+          "prompt": "Deux angles orientés ont pour mesures $\\frac{\\pi}{3}$ et $\\frac{\\pi}{4}$. Une mesure de leur somme est ___.",
+          "options": ["$\\frac{7\\pi}{12}$","$\\frac{\\pi}{12}$","$\\frac{\\pi}{7}$","$-\\frac{\\pi}{12}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\frac{\\pi}{3} + \\frac{\\pi}{4} = \\frac{4\\pi}{12} + \\frac{3\\pi}{12} = \\frac{7\\pi}{12}$."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p02_q2",
@@ -556,29 +506,19 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p02_q4",
-          "type": "mcq",
-          "prompt": "Sachant que $\\frac{\\pi}{4}$ est une mesure de $(\\vec{u}, \\vec{w})$, une mesure de $(\\vec{w}, \\vec{u})$ est :",
-          "options": [
-            "$\\frac{\\pi}{4}$",
-            "$\\pi + \\frac{\\pi}{4}$",
-            "$\\frac{3\\pi}{4}$",
-            "$-\\frac{\\pi}{4}$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "En inversant l’ordre des vecteurs, on change le signe : une mesure de $(\\vec{w}, \\vec{u})$ est $-\\frac{\\pi}{4}$."
+          "type": "fill_words",
+          "prompt": "Sachant que $\\frac{\\pi}{4}$ est une mesure de $(\\vec{u}, \\vec{w})$, une mesure de $(\\vec{w}, \\vec{u})$ est ___.",
+          "options": ["$-\\frac{\\pi}{4}$","$\\frac{\\pi}{4}$","$\\frac{3\\pi}{4}$","$\\pi + \\frac{\\pi}{4}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Échanger les deux vecteurs change la mesure en son opposée : $(\\vec{w}, \\vec{u}) = -(\\vec{u}, \\vec{w})$."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p02_q5",
-          "type": "mcq",
-          "prompt": "Sachant que $-\\frac{\\pi}{7}$ est une mesure de $(\\vec{u}, \\vec{v})$, une mesure de $(2\\vec{u}, \\vec{v})$ est :",
-          "options": [
-            "$-\\frac{2\\pi}{7}$",
-            "$\\frac{\\pi}{7}$",
-            "$-\\frac{\\pi}{7}$",
-            "$\\pi - \\frac{\\pi}{7}$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le coefficient $2$ est strictement positif : l’angle ne change pas, une mesure reste $-\\frac{\\pi}{7}$."
+          "type": "true_false",
+          "prompt": "Sachant que $-\\frac{\\pi}{7}$ est une mesure de $(\\vec{u}, \\vec{v})$, une mesure de $(2\\vec{u}, \\vec{v})$ est $-\\frac{2\\pi}{7}$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : multiplier un vecteur par un réel strictement positif ne change pas l'angle ; une mesure reste $-\\frac{\\pi}{7}$."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p02_q6",
@@ -669,16 +609,11 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
           "paragraphText": "• Définition : soit $(\\vec{u}, \\vec{v})$ un angle orienté.\nOn appelle double de $(\\vec{u}, \\vec{v})$, noté $2(\\vec{u}, \\vec{v})$, l’angle orienté défini par $2(\\vec{u}, \\vec{v}) = (\\vec{u}, \\vec{v}) + (\\vec{u}, \\vec{v})$.\nRemarques de la leçon : le double d’un angle orienté de mesure $\\alpha$ a pour mesure $2\\alpha$, et $2\\hat{\\alpha} + 2\\hat{\\beta} = 2(\\hat{\\alpha} + \\hat{\\beta})$.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l10_angles_orientes_p03_q1",
-            "type": "mcq",
-            "prompt": "Le double d’un angle orienté de mesure $\\alpha$ a pour mesure :",
-            "options": [
-              "$\\alpha$",
-              "$\\alpha + \\pi$",
-              "$2\\alpha$",
-              "$\\alpha + 2\\pi$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le double est la somme de l’angle avec lui-même : sa mesure est $2\\alpha$."
+            "type": "fill_words",
+            "prompt": "Le double d'un angle orienté de mesure $\\alpha$ a pour mesure ___.",
+            "options": ["$2\\alpha$","$\\alpha + \\pi$","$\\alpha + 2\\pi$","$\\alpha$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Doubler un angle orienté revient à doubler sa mesure : $2\\alpha$."
           }
         },
         {
@@ -690,16 +625,11 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
           "paragraphText": "• Propriété : $2\\hat{\\alpha} = \\hat{0}$ équivaut à $\\hat{\\alpha} = \\hat{0}$ ou $\\hat{\\alpha} = \\hat{\\pi}$.\nApplication de la leçon : si $2(\\overrightarrow{AB}, \\overrightarrow{AC}) = \\hat{0}$, alors $\\overrightarrow{AB}$ et $\\overrightarrow{AC}$ sont colinéaires, donc les points $A$, $B$ et $C$ sont alignés.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l10_angles_orientes_p03_q2",
-            "type": "mcq",
-            "prompt": "On sait que $2(\\overrightarrow{AB}, \\overrightarrow{AC}) = \\hat{0}$, avec $A$, $B$ et $C$ distincts. Que peut-on conclure ?",
-            "options": [
-              "Le triangle $ABC$ est rectangle en $A$",
-              "Les points $A$, $B$ et $C$ sont alignés",
-              "Les points $A$, $B$ et $C$ sont cocycliques",
-              "Le triangle $ABC$ est équilatéral"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "L’angle $(\\overrightarrow{AB}, \\overrightarrow{AC})$ vaut $\\hat{0}$ ou $\\hat{\\pi}$ : les vecteurs sont colinéaires et les points sont alignés."
+            "type": "fill_words",
+            "prompt": "Si $2(\\overrightarrow{AB}, \\overrightarrow{AC}) = \\hat{0}$, avec $A$, $B$ et $C$ distincts, alors les points $A$, $B$ et $C$ sont ___.",
+            "options": ["alignés","cocycliques","confondus"],
+            "correctAnswerIndex": 0,
+            "explanation": "$2(\\overrightarrow{AB}, \\overrightarrow{AC}) = \\hat{0}$ signifie que l'angle est nul ou plat : les vecteurs sont colinéaires, donc les points sont alignés."
           }
         },
         {
@@ -732,16 +662,11 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
           "paragraphText": "• Propriété : soit $(\\mathcal{C})$ un cercle de centre $O$, $A$ et $B$ deux points distincts de ce cercle et $M$ un point de $(\\mathcal{C})$ distinct de $A$ et $B$.\nAlors $(\\overrightarrow{MA}, \\overrightarrow{MB}) = \\frac{1}{2}(\\overrightarrow{OA}, \\overrightarrow{OB})$ ou $(\\overrightarrow{MA}, \\overrightarrow{MB}) = \\frac{1}{2}(\\overrightarrow{OA}, \\overrightarrow{OB}) + \\hat{\\pi}$.\nExemple de la leçon : si une mesure de $(\\overrightarrow{MA}, \\overrightarrow{MB})$ est $\\frac{\\pi}{4}$, alors une mesure de $(\\overrightarrow{OA}, \\overrightarrow{OB})$ est $\\frac{\\pi}{2}$.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l10_angles_orientes_p03_q4",
-            "type": "mcq",
-            "prompt": "On donne une mesure de $(\\overrightarrow{MA}, \\overrightarrow{MB})$ égale à $\\frac{\\pi}{4}$, avec $M$ sur le cercle de centre $O$ passant par $A$ et $B$. Une mesure de $(\\overrightarrow{OA}, \\overrightarrow{OB})$ est :",
-            "options": [
-              "$\\frac{\\pi}{2}$",
-              "$\\frac{\\pi}{8}$",
-              "$\\frac{\\pi}{4}$",
-              "$\\pi$"
-            ],
+            "type": "true_false",
+            "prompt": "$M$ est sur le cercle de centre $O$ passant par $A$ et $B$, et $\\frac{\\pi}{4}$ est une mesure de $(\\overrightarrow{MA}, \\overrightarrow{MB})$. Alors $\\frac{\\pi}{2}$ est une mesure de $(\\overrightarrow{OA}, \\overrightarrow{OB})$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "L’angle au centre vaut le double de l’angle inscrit : $2 \\times \\frac{\\pi}{4} = \\frac{\\pi}{2}$."
+            "explanation": "Vrai : l'angle au centre est le double de l'angle inscrit, $2 \\times \\frac{\\pi}{4} = \\frac{\\pi}{2}$."
           }
         },
         {
@@ -843,29 +768,19 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p03_q1",
-          "type": "mcq",
-          "prompt": "Le double d’un angle orienté de mesure $\\alpha$ a pour mesure :",
-          "options": [
-            "$\\alpha$",
-            "$\\alpha + \\pi$",
-            "$2\\alpha$",
-            "$\\alpha + 2\\pi$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le double est la somme de l’angle avec lui-même : sa mesure est $2\\alpha$."
+          "type": "fill_words",
+          "prompt": "Le double d'un angle orienté de mesure $\\alpha$ a pour mesure ___.",
+          "options": ["$2\\alpha$","$\\alpha + \\pi$","$\\alpha + 2\\pi$","$\\alpha$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Doubler un angle orienté revient à doubler sa mesure : $2\\alpha$."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p03_q2",
-          "type": "mcq",
-          "prompt": "On sait que $2(\\overrightarrow{AB}, \\overrightarrow{AC}) = \\hat{0}$, avec $A$, $B$ et $C$ distincts. Que peut-on conclure ?",
-          "options": [
-            "Le triangle $ABC$ est rectangle en $A$",
-            "Les points $A$, $B$ et $C$ sont alignés",
-            "Les points $A$, $B$ et $C$ sont cocycliques",
-            "Le triangle $ABC$ est équilatéral"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "L’angle $(\\overrightarrow{AB}, \\overrightarrow{AC})$ vaut $\\hat{0}$ ou $\\hat{\\pi}$ : les vecteurs sont colinéaires et les points sont alignés."
+          "type": "fill_words",
+          "prompt": "Si $2(\\overrightarrow{AB}, \\overrightarrow{AC}) = \\hat{0}$, avec $A$, $B$ et $C$ distincts, alors les points $A$, $B$ et $C$ sont ___.",
+          "options": ["alignés","cocycliques","confondus"],
+          "correctAnswerIndex": 0,
+          "explanation": "$2(\\overrightarrow{AB}, \\overrightarrow{AC}) = \\hat{0}$ signifie que l'angle est nul ou plat : les vecteurs sont colinéaires, donc les points sont alignés."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p03_q3",
@@ -882,16 +797,11 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p03_q4",
-          "type": "mcq",
-          "prompt": "On donne une mesure de $(\\overrightarrow{MA}, \\overrightarrow{MB})$ égale à $\\frac{\\pi}{4}$, avec $M$ sur le cercle de centre $O$ passant par $A$ et $B$. Une mesure de $(\\overrightarrow{OA}, \\overrightarrow{OB})$ est :",
-          "options": [
-            "$\\frac{\\pi}{2}$",
-            "$\\frac{\\pi}{8}$",
-            "$\\frac{\\pi}{4}$",
-            "$\\pi$"
-          ],
+          "type": "true_false",
+          "prompt": "$M$ est sur le cercle de centre $O$ passant par $A$ et $B$, et $\\frac{\\pi}{4}$ est une mesure de $(\\overrightarrow{MA}, \\overrightarrow{MB})$. Alors $\\frac{\\pi}{2}$ est une mesure de $(\\overrightarrow{OA}, \\overrightarrow{OB})$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "L’angle au centre vaut le double de l’angle inscrit : $2 \\times \\frac{\\pi}{4} = \\frac{\\pi}{2}$."
+          "explanation": "Vrai : l'angle au centre est le double de l'angle inscrit, $2 \\times \\frac{\\pi}{4} = \\frac{\\pi}{2}$."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p03_q5",
@@ -995,16 +905,11 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
           "paragraphText": "• Définitions : soit $(\\vec{u}, \\vec{v})$ un angle orienté de mesure $\\alpha$ et $M$ l’image de $\\alpha$ sur le cercle trigonométrique $(\\mathcal{C})$.\nLe cosinus de l’angle, noté $\\cos\\alpha$, est l’abscisse de $M$ ; le sinus, noté $\\sin\\alpha$, est l’ordonnée de $M$.\nExemples de la leçon : $\\cos\\frac{\\pi}{2} = 0$ et $\\sin\\frac{\\pi}{2} = 1$.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l10_angles_orientes_p04_q1",
-            "type": "mcq",
-            "prompt": "Le cosinus d’un angle orienté de mesure $\\alpha$ est :",
-            "options": [
-              "L’ordonnée du point image de $\\alpha$ sur le cercle trigonométrique",
-              "Le rapport de l’ordonnée à l’abscisse du point image",
-              "La mesure principale de l’angle",
-              "L’abscisse du point image de $\\alpha$ sur le cercle trigonométrique"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Par définition, le cosinus est l’abscisse du point image $M$ et le sinus est son ordonnée."
+            "type": "true_false",
+            "prompt": "Le cosinus d'un angle orienté de mesure $\\alpha$ est l'ordonnée du point image de $\\alpha$ sur le cercle trigonométrique.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : le cosinus est l'abscisse du point image ; l'ordonnée est le sinus."
           }
         },
         {
@@ -1016,16 +921,11 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
           "paragraphText": "• Exemples de la leçon : le point image de $0$ est $I$, donc $\\cos 0 = 1$ et $\\sin 0 = 0$.\nLe point image de $\\pi$ est le point diamétralement opposé à $I$, donc $\\cos\\pi = -1$ et $\\sin\\pi = 0$.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l10_angles_orientes_p04_q2",
-            "type": "mcq",
-            "prompt": "Que vaut $\\cos\\pi$ ?",
-            "options": [
-              "$1$",
-              "$0$",
-              "$-1$",
-              "$\\frac{1}{2}$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le point image de $\\pi$ a pour abscisse $-1$ : $\\cos\\pi = -1$ (exercice de la leçon)."
+            "type": "fill_words",
+            "prompt": "La valeur de $\\cos\\pi$ est ___.",
+            "options": ["$-1$","$1$","$0$","$\\frac{1}{2}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Le point image de $\\pi$ est $(-1 ; 0)$ : son abscisse vaut $-1$."
           }
         },
         {
@@ -1058,16 +958,11 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
           "paragraphText": "• Tableau de la leçon : pour $\\alpha = \\frac{\\pi}{6}$, on a $\\cos\\alpha = \\frac{\\sqrt{3}}{2}$, $\\sin\\alpha = \\frac{1}{2}$ et $\\tan\\alpha = \\frac{1}{\\sqrt{3}}$.\nPour $\\alpha = \\frac{\\pi}{4}$ : $\\cos\\alpha = \\sin\\alpha = \\frac{\\sqrt{2}}{2}$ et $\\tan\\alpha = 1$.\nPour $\\alpha = \\frac{\\pi}{3}$ : $\\cos\\alpha = \\frac{1}{2}$, $\\sin\\alpha = \\frac{\\sqrt{3}}{2}$ et $\\tan\\alpha = \\sqrt{3}$.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l10_angles_orientes_p04_q4",
-            "type": "mcq",
-            "prompt": "Que vaut $\\cos\\frac{\\pi}{6}$ ?",
-            "options": [
-              "$\\frac{1}{2}$",
-              "$\\frac{\\sqrt{2}}{2}$",
-              "$\\frac{\\sqrt{3}}{2}$",
-              "$1$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "C’est une valeur du tableau des angles remarquables : $\\cos\\frac{\\pi}{6} = \\frac{\\sqrt{3}}{2}$."
+            "type": "fill_words",
+            "prompt": "La valeur de $\\cos\\frac{\\pi}{6}$ est ___.",
+            "options": ["$\\frac{\\sqrt{3}}{2}$","$\\frac{1}{2}$","$\\frac{\\sqrt{2}}{2}$","$1$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Valeur remarquable : $\\cos\\frac{\\pi}{6} = \\frac{\\sqrt{3}}{2}$ (et $\\sin\\frac{\\pi}{6} = \\frac{1}{2}$)."
           }
         },
         {
@@ -1148,29 +1043,19 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p04_q1",
-          "type": "mcq",
-          "prompt": "Le cosinus d’un angle orienté de mesure $\\alpha$ est :",
-          "options": [
-            "L’ordonnée du point image de $\\alpha$ sur le cercle trigonométrique",
-            "Le rapport de l’ordonnée à l’abscisse du point image",
-            "La mesure principale de l’angle",
-            "L’abscisse du point image de $\\alpha$ sur le cercle trigonométrique"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Par définition, le cosinus est l’abscisse du point image $M$ et le sinus est son ordonnée."
+          "type": "true_false",
+          "prompt": "Le cosinus d'un angle orienté de mesure $\\alpha$ est l'ordonnée du point image de $\\alpha$ sur le cercle trigonométrique.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : le cosinus est l'abscisse du point image ; l'ordonnée est le sinus."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p04_q2",
-          "type": "mcq",
-          "prompt": "Que vaut $\\cos\\pi$ ?",
-          "options": [
-            "$1$",
-            "$0$",
-            "$-1$",
-            "$\\frac{1}{2}$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le point image de $\\pi$ a pour abscisse $-1$ : $\\cos\\pi = -1$ (exercice de la leçon)."
+          "type": "fill_words",
+          "prompt": "La valeur de $\\cos\\pi$ est ___.",
+          "options": ["$-1$","$1$","$0$","$\\frac{1}{2}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Le point image de $\\pi$ est $(-1 ; 0)$ : son abscisse vaut $-1$."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p04_q3",
@@ -1187,16 +1072,11 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p04_q4",
-          "type": "mcq",
-          "prompt": "Que vaut $\\cos\\frac{\\pi}{6}$ ?",
-          "options": [
-            "$\\frac{1}{2}$",
-            "$\\frac{\\sqrt{2}}{2}$",
-            "$\\frac{\\sqrt{3}}{2}$",
-            "$1$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "C’est une valeur du tableau des angles remarquables : $\\cos\\frac{\\pi}{6} = \\frac{\\sqrt{3}}{2}$."
+          "type": "fill_words",
+          "prompt": "La valeur de $\\cos\\frac{\\pi}{6}$ est ___.",
+          "options": ["$\\frac{\\sqrt{3}}{2}$","$\\frac{1}{2}$","$\\frac{\\sqrt{2}}{2}$","$1$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Valeur remarquable : $\\cos\\frac{\\pi}{6} = \\frac{\\sqrt{3}}{2}$ (et $\\sin\\frac{\\pi}{6} = \\frac{1}{2}$)."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p04_q5",
@@ -1287,16 +1167,11 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
           "paragraphText": "• Définition : soit $\\hat{\\alpha}$ un angle orienté de mesure $\\alpha$.\nLes angles orientés de mesures $-\\alpha$, $\\pi - \\alpha$, $\\pi + \\alpha$, $\\frac{\\pi}{2} - \\alpha$ et $\\frac{\\pi}{2} + \\alpha$ sont dits associés à $\\hat{\\alpha}$.\nPour l’opposé : $\\cos(-\\alpha) = \\cos\\alpha$ et $\\sin(-\\alpha) = -\\sin\\alpha$.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l10_angles_orientes_p05_q1",
-            "type": "mcq",
-            "prompt": "Que vaut $\\cos\\left(-\\frac{\\pi}{3}\\right)$ ?",
-            "options": [
-              "$-\\frac{1}{2}$",
-              "$\\frac{\\sqrt{3}}{2}$",
-              "$-\\frac{\\sqrt{3}}{2}$",
-              "$\\frac{1}{2}$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le cosinus de l’opposé est inchangé : $\\cos\\left(-\\frac{\\pi}{3}\\right) = \\cos\\frac{\\pi}{3} = \\frac{1}{2}$."
+            "type": "fill_words",
+            "prompt": "La valeur de $\\cos\\left(-\\frac{\\pi}{3}\\right)$ est ___.",
+            "options": ["$\\frac{1}{2}$","$-\\frac{1}{2}$","$\\frac{\\sqrt{3}}{2}$","$-\\frac{\\sqrt{3}}{2}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\cos(-x) = \\cos x$, donc $\\cos\\left(-\\frac{\\pi}{3}\\right) = \\cos\\frac{\\pi}{3} = \\frac{1}{2}$."
           }
         },
         {
@@ -1371,16 +1246,11 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
           "paragraphText": "• Propriétés : pour tous réels $a$ et $b$, $\\cos(a + b) = \\cos a \\cos b - \\sin a \\sin b$ et $\\sin(a + b) = \\sin a \\cos b + \\cos a \\sin b$.\nDe même, $\\cos(a - b) = \\cos a \\cos b + \\sin a \\sin b$ et $\\sin(a - b) = \\sin a \\cos b - \\cos a \\sin b$.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l10_angles_orientes_p05_q5",
-            "type": "mcq",
-            "prompt": "Pour tous réels $a$ et $b$, $\\sin(a + b)$ est égal à :",
-            "options": [
-              "$\\sin a \\cos b + \\cos a \\sin b$",
-              "$\\sin a \\cos b - \\cos a \\sin b$",
-              "$\\sin a + \\sin b$",
-              "$\\cos a \\cos b - \\sin a \\sin b$"
-            ],
+            "type": "true_false",
+            "prompt": "Pour tous réels $a$ et $b$, $\\sin(a + b) = \\sin a \\cos b + \\cos a \\sin b$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "C’est la formule d’addition du sinus : $\\sin(a + b) = \\sin a \\cos b + \\cos a \\sin b$ (tableau de correspondance de la leçon)."
+            "explanation": "Vrai : c'est la formule d'addition du sinus."
           }
         },
         {
@@ -1392,16 +1262,11 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
           "paragraphText": "• Propriétés : pour tout réel $a$, $\\cos 2a = \\cos^2 a - \\sin^2 a = 2\\cos^2 a - 1 = 1 - 2\\sin^2 a$ et $\\sin 2a = 2\\sin a \\cos a$.\nVérification de la leçon : $\\cos^2 a - \\sin^2 a$ est égale à $\\cos 2a$, et $\\sin 2a$ est égale à $2\\cos a \\sin a$.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l10_angles_orientes_p05_q6",
-            "type": "mcq",
-            "prompt": "Pour tout réel $a$, $\\cos^2 a - \\sin^2 a$ est égal à :",
-            "options": [
-              "$1$",
-              "$\\sin 2a$",
-              "$\\cos 2a$",
-              "$2\\cos^2 a$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "C’est la première forme de la formule de duplication : $\\cos 2a = \\cos^2 a - \\sin^2 a$."
+            "type": "fill_words",
+            "prompt": "Pour tout réel $a$, $\\cos^2 a - \\sin^2 a$ est égal à ___.",
+            "options": ["$\\cos 2a$","$\\sin 2a$","$1$","$2\\cos^2 a$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Formule de duplication : $\\cos 2a = \\cos^2 a - \\sin^2 a$."
           }
         },
         {
@@ -1461,16 +1326,11 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p05_q1",
-          "type": "mcq",
-          "prompt": "Que vaut $\\cos\\left(-\\frac{\\pi}{3}\\right)$ ?",
-          "options": [
-            "$-\\frac{1}{2}$",
-            "$\\frac{\\sqrt{3}}{2}$",
-            "$-\\frac{\\sqrt{3}}{2}$",
-            "$\\frac{1}{2}$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le cosinus de l’opposé est inchangé : $\\cos\\left(-\\frac{\\pi}{3}\\right) = \\cos\\frac{\\pi}{3} = \\frac{1}{2}$."
+          "type": "fill_words",
+          "prompt": "La valeur de $\\cos\\left(-\\frac{\\pi}{3}\\right)$ est ___.",
+          "options": ["$\\frac{1}{2}$","$-\\frac{1}{2}$","$\\frac{\\sqrt{3}}{2}$","$-\\frac{\\sqrt{3}}{2}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\cos(-x) = \\cos x$, donc $\\cos\\left(-\\frac{\\pi}{3}\\right) = \\cos\\frac{\\pi}{3} = \\frac{1}{2}$."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p05_q2",
@@ -1513,29 +1373,19 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p05_q5",
-          "type": "mcq",
-          "prompt": "Pour tous réels $a$ et $b$, $\\sin(a + b)$ est égal à :",
-          "options": [
-            "$\\sin a \\cos b + \\cos a \\sin b$",
-            "$\\sin a \\cos b - \\cos a \\sin b$",
-            "$\\sin a + \\sin b$",
-            "$\\cos a \\cos b - \\sin a \\sin b$"
-          ],
+          "type": "true_false",
+          "prompt": "Pour tous réels $a$ et $b$, $\\sin(a + b) = \\sin a \\cos b + \\cos a \\sin b$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "C’est la formule d’addition du sinus : $\\sin(a + b) = \\sin a \\cos b + \\cos a \\sin b$ (tableau de correspondance de la leçon)."
+          "explanation": "Vrai : c'est la formule d'addition du sinus."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p05_q6",
-          "type": "mcq",
-          "prompt": "Pour tout réel $a$, $\\cos^2 a - \\sin^2 a$ est égal à :",
-          "options": [
-            "$1$",
-            "$\\sin 2a$",
-            "$\\cos 2a$",
-            "$2\\cos^2 a$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "C’est la première forme de la formule de duplication : $\\cos 2a = \\cos^2 a - \\sin^2 a$."
+          "type": "fill_words",
+          "prompt": "Pour tout réel $a$, $\\cos^2 a - \\sin^2 a$ est égal à ___.",
+          "options": ["$\\cos 2a$","$\\sin 2a$","$1$","$2\\cos^2 a$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Formule de duplication : $\\cos 2a = \\cos^2 a - \\sin^2 a$."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p05_q7",
@@ -1609,16 +1459,11 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
           "paragraphText": "• Définitions : on appelle fonction sinus la fonction notée $\\sin$, de $\\mathbb{R}$ vers $\\mathbb{R}$, qui à $x$ associe $\\sin x$.\nOn appelle fonction cosinus la fonction notée $\\cos$, de $\\mathbb{R}$ vers $\\mathbb{R}$, qui à $x$ associe $\\cos x$.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l10_angles_orientes_p06_q1",
-            "type": "mcq",
-            "prompt": "La fonction sinus est la fonction :",
-            "options": [
-              "De $\\mathbb{N}$ vers $\\mathbb{R}$",
-              "Qui à $x$ associe $\\frac{\\sin x}{\\cos x}$",
-              "De $\\mathbb{R}$ vers $\\mathbb{N}$",
-              "De $\\mathbb{R}$ vers $\\mathbb{R}$, qui à $x$ associe $\\sin x$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Par définition, la fonction sinus va de $\\mathbb{R}$ vers $\\mathbb{R}$ et associe $\\sin x$ à $x$."
+            "type": "fill_words",
+            "prompt": "La fonction sinus est la fonction de $\\mathbb{R}$ vers $\\mathbb{R}$ qui à $x$ associe ___.",
+            "options": ["$\\sin x$","$\\cos x$","$\\frac{\\sin x}{\\cos x}$","$x^2$"],
+            "correctAnswerIndex": 0,
+            "explanation": "La fonction sinus associe à tout réel $x$ le nombre $\\sin x$ ; $\\frac{\\sin x}{\\cos x}$ est la tangente."
           }
         },
         {
@@ -1693,16 +1538,11 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
           "paragraphText": "• Piège : la courbe de la fonction tangente n’a aucun point d’abscisse $\\frac{\\pi}{2} + k\\pi$.\nVouloir calculer $\\tan\\frac{\\pi}{2}$ est impossible : ce nombre n’existe pas, car le cosinus y est nul.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l10_angles_orientes_p06_q5",
-            "type": "mcq",
-            "prompt": "Que peut-on dire de $\\tan\\frac{\\pi}{2}$ ?",
-            "options": [
-              "Il vaut $0$",
-              "Il vaut $1$",
-              "Il n’existe pas",
-              "Il vaut $-1$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "$\\frac{\\pi}{2}$ n’appartient pas à l’ensemble de définition de la fonction tangente : $\\tan\\frac{\\pi}{2}$ n’existe pas."
+            "type": "true_false",
+            "prompt": "$\\tan\\frac{\\pi}{2}$ vaut $1$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : $\\cos\\frac{\\pi}{2} = 0$, donc $\\tan\\frac{\\pi}{2}$ n'existe pas."
           }
         },
         {
@@ -1714,16 +1554,11 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
           "paragraphText": "• Exemple : dans un repère orthonormé, on veut représenter graphiquement la fonction $f$ définie par $f(x) = \\cos(2x + 5)$.\nOn s’appuie sur la courbe de la fonction cosinus, construite intervalle par intervalle puis complétée par translations.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l10_angles_orientes_p06_q6",
-            "type": "mcq",
-            "prompt": "Pour représenter graphiquement $f(x) = \\cos(2x + 5)$, on part de la courbe de :",
-            "options": [
-              "La fonction sinus",
-              "La fonction tangente",
-              "La fonction cosinus",
-              "La fonction carré"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "L’expression $\\cos(2x + 5)$ est celle d’un cosinus : on part de la courbe de la fonction cosinus."
+            "type": "fill_words",
+            "prompt": "Pour représenter graphiquement $f(x) = \\cos(2x + 5)$, on part de la courbe de la fonction ___.",
+            "options": ["cosinus","sinus","tangente","carré"],
+            "correctAnswerIndex": 0,
+            "explanation": "$f$ est construite à partir de la fonction cosinus."
           }
         },
         {
@@ -1762,16 +1597,11 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p06_q1",
-          "type": "mcq",
-          "prompt": "La fonction sinus est la fonction :",
-          "options": [
-            "De $\\mathbb{N}$ vers $\\mathbb{R}$",
-            "Qui à $x$ associe $\\frac{\\sin x}{\\cos x}$",
-            "De $\\mathbb{R}$ vers $\\mathbb{N}$",
-            "De $\\mathbb{R}$ vers $\\mathbb{R}$, qui à $x$ associe $\\sin x$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Par définition, la fonction sinus va de $\\mathbb{R}$ vers $\\mathbb{R}$ et associe $\\sin x$ à $x$."
+          "type": "fill_words",
+          "prompt": "La fonction sinus est la fonction de $\\mathbb{R}$ vers $\\mathbb{R}$ qui à $x$ associe ___.",
+          "options": ["$\\sin x$","$\\cos x$","$\\frac{\\sin x}{\\cos x}$","$x^2$"],
+          "correctAnswerIndex": 0,
+          "explanation": "La fonction sinus associe à tout réel $x$ le nombre $\\sin x$ ; $\\frac{\\sin x}{\\cos x}$ est la tangente."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p06_q2",
@@ -1814,29 +1644,19 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p06_q5",
-          "type": "mcq",
-          "prompt": "Que peut-on dire de $\\tan\\frac{\\pi}{2}$ ?",
-          "options": [
-            "Il vaut $0$",
-            "Il vaut $1$",
-            "Il n’existe pas",
-            "Il vaut $-1$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "$\\frac{\\pi}{2}$ n’appartient pas à l’ensemble de définition de la fonction tangente : $\\tan\\frac{\\pi}{2}$ n’existe pas."
+          "type": "true_false",
+          "prompt": "$\\tan\\frac{\\pi}{2}$ vaut $1$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : $\\cos\\frac{\\pi}{2} = 0$, donc $\\tan\\frac{\\pi}{2}$ n'existe pas."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p06_q6",
-          "type": "mcq",
-          "prompt": "Pour représenter graphiquement $f(x) = \\cos(2x + 5)$, on part de la courbe de :",
-          "options": [
-            "La fonction sinus",
-            "La fonction tangente",
-            "La fonction cosinus",
-            "La fonction carré"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "L’expression $\\cos(2x + 5)$ est celle d’un cosinus : on part de la courbe de la fonction cosinus."
+          "type": "fill_words",
+          "prompt": "Pour représenter graphiquement $f(x) = \\cos(2x + 5)$, on part de la courbe de la fonction ___.",
+          "options": ["cosinus","sinus","tangente","carré"],
+          "correctAnswerIndex": 0,
+          "explanation": "$f$ est construite à partir de la fonction cosinus."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p06_relier",
@@ -1968,16 +1788,11 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
           "paragraphText": "• Exemple : on connaît $\\tan\\frac{\\pi}{4} = 1$.\nL’équation $\\tan x = 1$ devient $\\tan x = \\tan\\frac{\\pi}{4}$, d’où une seule famille de solutions, avec un pas de $\\pi$ et non de $2\\pi$.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l10_angles_orientes_p07_q4",
-            "type": "mcq",
-            "prompt": "Les solutions dans $\\mathbb{R}$ de l’équation $\\tan x = 1$ sont :",
-            "options": [
-              "$x = \\frac{\\pi}{4} + 2k\\pi$, $k \\in \\mathbb{Z}$",
-              "$x = \\frac{3\\pi}{4} + k\\pi$, $k \\in \\mathbb{Z}$",
-              "$x = \\frac{\\pi}{4} + 2k\\pi$ ou $x = -\\frac{\\pi}{4} + 2k\\pi$, $k \\in \\mathbb{Z}$",
-              "$x = \\frac{\\pi}{4} + k\\pi$, $k \\in \\mathbb{Z}$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Pour la tangente, $\\tan x = \\tan a$ équivaut à $x = a + k\\pi$ : ici $x = \\frac{\\pi}{4} + k\\pi$."
+            "type": "true_false",
+            "prompt": "Les solutions dans $\\mathbb{R}$ de l'équation $\\tan x = 1$ sont les réels $x = \\frac{\\pi}{4} + k\\pi$, $k \\in \\mathbb{Z}$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $\\tan\\frac{\\pi}{4} = 1$ et la tangente est de période $\\pi$."
           }
         },
         {
@@ -1989,16 +1804,11 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
           "paragraphText": "• Cas particuliers de la leçon : $\\cos x = -1$ équivaut à $x = (2k + 1)\\pi$ ; $\\cos x = 0$ équivaut à $x = \\frac{\\pi}{2} + k\\pi$ ; $\\cos x = 1$ équivaut à $x = 2k\\pi$.\nPour le sinus : $\\sin x = -1$ équivaut à $x = -\\frac{\\pi}{2} + 2k\\pi$ ; $\\sin x = 0$ équivaut à $x = k\\pi$ ; $\\sin x = 1$ équivaut à $x = \\frac{\\pi}{2} + 2k\\pi$, avec $k \\in \\mathbb{Z}$.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l10_angles_orientes_p07_q5",
-            "type": "mcq",
-            "prompt": "L’équation $\\sin x = 0$ a pour solutions :",
-            "options": [
-              "$x = \\frac{\\pi}{2} + k\\pi$, $k \\in \\mathbb{Z}$",
-              "$x = 2k\\pi$, $k \\in \\mathbb{Z}$",
-              "$x = k\\pi$, $k \\in \\mathbb{Z}$",
-              "$x = \\frac{\\pi}{2} + 2k\\pi$, $k \\in \\mathbb{Z}$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le sinus s’annule en $0$ et en $\\pi$, donc tous les $k\\pi$ : la famille $\\frac{\\pi}{2} + k\\pi$ correspond à $\\cos x = 0$."
+            "type": "fill_words",
+            "prompt": "L'équation $\\sin x = 0$ a pour solutions les réels $x =$ ___, avec $k \\in \\mathbb{Z}$.",
+            "options": ["$k\\pi$","$2k\\pi$","$\\frac{\\pi}{2} + k\\pi$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Le sinus est nul aux points images de $0$ et de $\\pi$ : $x = k\\pi$."
           }
         },
         {
@@ -2010,16 +1820,11 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
           "paragraphText": "• Méthode de la leçon : on écrit $a\\cos x + b\\sin x = \\sqrt{a^2 + b^2}\\left(\\frac{a}{\\sqrt{a^2 + b^2}}\\cos x + \\frac{b}{\\sqrt{a^2 + b^2}}\\sin x\\right)$.\nOn détermine ensuite un réel $\\alpha$ tel que $\\cos\\alpha = \\frac{a}{\\sqrt{a^2 + b^2}}$ et $\\sin\\alpha = \\frac{b}{\\sqrt{a^2 + b^2}}$.\nAlors $a\\cos x + b\\sin x = \\sqrt{a^2 + b^2}\\cos(x - \\alpha)$, et l’équation devient $\\cos(x - \\alpha) = \\frac{-c}{\\sqrt{a^2 + b^2}}$.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l10_angles_orientes_p07_q6",
-            "type": "mcq",
-            "prompt": "Pour réduire l’expression $\\sqrt{3}\\cos x + \\sin x$, par quel nombre factorise-t-on ?",
-            "options": [
-              "$\\sqrt{3}$",
-              "$2$",
-              "$4$",
-              "$\\sqrt{2}$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le facteur est $\\sqrt{a^2 + b^2}$ avec $a = \\sqrt{3}$ et $b = 1$ : $\\sqrt{3 + 1} = 2$."
+            "type": "fill_words",
+            "prompt": "Pour réduire l'expression $\\sqrt{3}\\cos x + \\sin x$, on factorise par ___.",
+            "options": ["$2$","$\\sqrt{3}$","$4$","$\\sqrt{2}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "On factorise par $\\sqrt{(\\sqrt{3})^2 + 1^2} = \\sqrt{4} = 2$."
           }
         },
         {
@@ -2118,42 +1923,27 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p07_q4",
-          "type": "mcq",
-          "prompt": "Les solutions dans $\\mathbb{R}$ de l’équation $\\tan x = 1$ sont :",
-          "options": [
-            "$x = \\frac{\\pi}{4} + 2k\\pi$, $k \\in \\mathbb{Z}$",
-            "$x = \\frac{3\\pi}{4} + k\\pi$, $k \\in \\mathbb{Z}$",
-            "$x = \\frac{\\pi}{4} + 2k\\pi$ ou $x = -\\frac{\\pi}{4} + 2k\\pi$, $k \\in \\mathbb{Z}$",
-            "$x = \\frac{\\pi}{4} + k\\pi$, $k \\in \\mathbb{Z}$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Pour la tangente, $\\tan x = \\tan a$ équivaut à $x = a + k\\pi$ : ici $x = \\frac{\\pi}{4} + k\\pi$."
+          "type": "true_false",
+          "prompt": "Les solutions dans $\\mathbb{R}$ de l'équation $\\tan x = 1$ sont les réels $x = \\frac{\\pi}{4} + k\\pi$, $k \\in \\mathbb{Z}$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $\\tan\\frac{\\pi}{4} = 1$ et la tangente est de période $\\pi$."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p07_q5",
-          "type": "mcq",
-          "prompt": "L’équation $\\sin x = 0$ a pour solutions :",
-          "options": [
-            "$x = \\frac{\\pi}{2} + k\\pi$, $k \\in \\mathbb{Z}$",
-            "$x = 2k\\pi$, $k \\in \\mathbb{Z}$",
-            "$x = k\\pi$, $k \\in \\mathbb{Z}$",
-            "$x = \\frac{\\pi}{2} + 2k\\pi$, $k \\in \\mathbb{Z}$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le sinus s’annule en $0$ et en $\\pi$, donc tous les $k\\pi$ : la famille $\\frac{\\pi}{2} + k\\pi$ correspond à $\\cos x = 0$."
+          "type": "fill_words",
+          "prompt": "L'équation $\\sin x = 0$ a pour solutions les réels $x =$ ___, avec $k \\in \\mathbb{Z}$.",
+          "options": ["$k\\pi$","$2k\\pi$","$\\frac{\\pi}{2} + k\\pi$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Le sinus est nul aux points images de $0$ et de $\\pi$ : $x = k\\pi$."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p07_q6",
-          "type": "mcq",
-          "prompt": "Pour réduire l’expression $\\sqrt{3}\\cos x + \\sin x$, par quel nombre factorise-t-on ?",
-          "options": [
-            "$\\sqrt{3}$",
-            "$2$",
-            "$4$",
-            "$\\sqrt{2}$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le facteur est $\\sqrt{a^2 + b^2}$ avec $a = \\sqrt{3}$ et $b = 1$ : $\\sqrt{3 + 1} = 2$."
+          "type": "fill_words",
+          "prompt": "Pour réduire l'expression $\\sqrt{3}\\cos x + \\sin x$, on factorise par ___.",
+          "options": ["$2$","$\\sqrt{3}$","$4$","$\\sqrt{2}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "On factorise par $\\sqrt{(\\sqrt{3})^2 + 1^2} = \\sqrt{4} = 2$."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p07_q7",
@@ -2221,16 +2011,11 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
           "paragraphText": "• Principe de la leçon : les résolutions d’inéquations trigonométriques se traitent sur le cercle trigonométrique.\nRésoudre une inéquation en $\\sin x$, c’est déterminer les points du cercle dont l’ordonnée vérifie la condition ; pour une inéquation en $\\cos x$, on compare l’abscisse des points du cercle à la valeur donnée.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l10_angles_orientes_p08_q1",
-            "type": "mcq",
-            "prompt": "Pour résoudre l’inéquation $\\sin x > -\\frac{1}{2}$ sur le cercle trigonométrique, on compare :",
-            "options": [
-              "L’ordonnée des points du cercle à $-\\frac{1}{2}$",
-              "L’abscisse des points du cercle à $-\\frac{1}{2}$",
-              "La tangente des points du cercle à $-\\frac{1}{2}$",
-              "La mesure principale à $-\\frac{1}{2}$"
-            ],
+            "type": "fill_words",
+            "prompt": "Pour résoudre $\\sin x > -\\frac{1}{2}$ sur le cercle trigonométrique, on compare l'___ des points du cercle à $-\\frac{1}{2}$.",
+            "options": ["ordonnée","abscisse","angle"],
             "correctAnswerIndex": 0,
-            "explanation": "Le sinus est l’ordonnée du point image : on repère les points du cercle d’ordonnée strictement supérieure à $-\\frac{1}{2}$ (résolution de la leçon)."
+            "explanation": "Le sinus se lit sur l'axe des ordonnées."
           }
         },
         {
@@ -2305,16 +2090,11 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
           "paragraphText": "• Piège : pour l’inéquation stricte $\\sin x > -\\frac{1}{2}$, les bornes $-\\frac{5\\pi}{6}$ et $-\\frac{\\pi}{6}$ ne sont pas solutions, car le sinus y vaut exactement $-\\frac{1}{2}$.\nConfondre inégalité stricte et inégalité large change l’ensemble solution aux bornes.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l10_angles_orientes_p08_q5",
-            "type": "mcq",
-            "prompt": "Le nombre $-\\frac{\\pi}{6}$ est-il solution de l’inéquation $\\sin x > -\\frac{1}{2}$ ?",
-            "options": [
-              "Oui, car $\\sin\\left(-\\frac{\\pi}{6}\\right) = -\\frac{1}{2}$",
-              "Non, car l’inégalité est stricte et le sinus y vaut exactement $-\\frac{1}{2}$",
-              "Oui, car $-\\frac{\\pi}{6}$ appartient à $]-\\pi ; \\pi]$",
-              "Non, car son sinus est positif"
-            ],
+            "type": "true_false",
+            "prompt": "Le nombre $-\\frac{\\pi}{6}$ est solution de l'inéquation $\\sin x > -\\frac{1}{2}$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "En $-\\frac{\\pi}{6}$, le sinus vaut $-\\frac{1}{2}$ : l’inégalité stricte n’est pas vérifiée, la borne est exclue."
+            "explanation": "Faux : $\\sin\\left(-\\frac{\\pi}{6}\\right) = -\\frac{1}{2}$ exactement, et l'inégalité est stricte."
           }
         },
         {
@@ -2326,16 +2106,11 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
           "paragraphText": "• Méthode : pour résoudre $\\tan x < 1$ dans $]-\\pi ; \\pi]$, on commence par les contraintes sur l’inconnue : $x \\neq -\\frac{\\pi}{2}$ et $x \\neq \\frac{\\pi}{2}$.\nOn résout ensuite l’équation $\\tan x = 1$, qui donne $x = -\\frac{3\\pi}{4}$ ou $x = \\frac{\\pi}{4}$ dans cet intervalle, puis on lit les arcs solutions sur le cercle à l’aide de la tangente au cercle en $I$.",
           "exercise": {
             "id": "premiere_d_maths_geometrie_l10_angles_orientes_p08_q6",
-            "type": "mcq",
-            "prompt": "Dans $]-\\pi ; \\pi]$, quelles valeurs sont interdites pour l’inconnue de l’inéquation $\\tan x < 1$ ?",
-            "options": [
-              "$0$ et $\\pi$",
-              "$-\\frac{\\pi}{2}$ et $\\frac{\\pi}{2}$",
-              "$-\\frac{3\\pi}{4}$ et $\\frac{\\pi}{4}$",
-              "Aucune valeur n’est interdite"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "La tangente n’est pas définie en $-\\frac{\\pi}{2}$ ni en $\\frac{\\pi}{2}$ : ce sont les valeurs interdites."
+            "type": "fill_words",
+            "prompt": "Dans $]-\\pi ; \\pi]$, les valeurs interdites pour l'inconnue de l'inéquation $\\tan x < 1$ sont ___.",
+            "options": ["$\\pm\\frac{\\pi}{2}$","$0$ et $\\pi$","$\\pm\\frac{\\pi}{4}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "La tangente n'est pas définie en $-\\frac{\\pi}{2}$ et en $\\frac{\\pi}{2}$, où le cosinus s'annule."
           }
         },
         {
@@ -2395,16 +2170,11 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p08_q1",
-          "type": "mcq",
-          "prompt": "Pour résoudre l’inéquation $\\sin x > -\\frac{1}{2}$ sur le cercle trigonométrique, on compare :",
-          "options": [
-            "L’ordonnée des points du cercle à $-\\frac{1}{2}$",
-            "L’abscisse des points du cercle à $-\\frac{1}{2}$",
-            "La tangente des points du cercle à $-\\frac{1}{2}$",
-            "La mesure principale à $-\\frac{1}{2}$"
-          ],
+          "type": "fill_words",
+          "prompt": "Pour résoudre $\\sin x > -\\frac{1}{2}$ sur le cercle trigonométrique, on compare l'___ des points du cercle à $-\\frac{1}{2}$.",
+          "options": ["ordonnée","abscisse","angle"],
           "correctAnswerIndex": 0,
-          "explanation": "Le sinus est l’ordonnée du point image : on repère les points du cercle d’ordonnée strictement supérieure à $-\\frac{1}{2}$ (résolution de la leçon)."
+          "explanation": "Le sinus se lit sur l'axe des ordonnées."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p08_q2",
@@ -2447,29 +2217,19 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p08_q5",
-          "type": "mcq",
-          "prompt": "Le nombre $-\\frac{\\pi}{6}$ est-il solution de l’inéquation $\\sin x > -\\frac{1}{2}$ ?",
-          "options": [
-            "Oui, car $\\sin\\left(-\\frac{\\pi}{6}\\right) = -\\frac{1}{2}$",
-            "Non, car l’inégalité est stricte et le sinus y vaut exactement $-\\frac{1}{2}$",
-            "Oui, car $-\\frac{\\pi}{6}$ appartient à $]-\\pi ; \\pi]$",
-            "Non, car son sinus est positif"
-          ],
+          "type": "true_false",
+          "prompt": "Le nombre $-\\frac{\\pi}{6}$ est solution de l'inéquation $\\sin x > -\\frac{1}{2}$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "En $-\\frac{\\pi}{6}$, le sinus vaut $-\\frac{1}{2}$ : l’inégalité stricte n’est pas vérifiée, la borne est exclue."
+          "explanation": "Faux : $\\sin\\left(-\\frac{\\pi}{6}\\right) = -\\frac{1}{2}$ exactement, et l'inégalité est stricte."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p08_q6",
-          "type": "mcq",
-          "prompt": "Dans $]-\\pi ; \\pi]$, quelles valeurs sont interdites pour l’inconnue de l’inéquation $\\tan x < 1$ ?",
-          "options": [
-            "$0$ et $\\pi$",
-            "$-\\frac{\\pi}{2}$ et $\\frac{\\pi}{2}$",
-            "$-\\frac{3\\pi}{4}$ et $\\frac{\\pi}{4}$",
-            "Aucune valeur n’est interdite"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "La tangente n’est pas définie en $-\\frac{\\pi}{2}$ ni en $\\frac{\\pi}{2}$ : ce sont les valeurs interdites."
+          "type": "fill_words",
+          "prompt": "Dans $]-\\pi ; \\pi]$, les valeurs interdites pour l'inconnue de l'inéquation $\\tan x < 1$ sont ___.",
+          "options": ["$\\pm\\frac{\\pi}{2}$","$0$ et $\\pi$","$\\pm\\frac{\\pi}{4}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "La tangente n'est pas définie en $-\\frac{\\pi}{2}$ et en $\\frac{\\pi}{2}$, où le cosinus s'annule."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p08_q7",

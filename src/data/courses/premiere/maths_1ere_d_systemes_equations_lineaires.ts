@@ -70,16 +70,11 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "paragraphText": "• Définition : on appelle déterminant du système $(S)$ le nombre réel $ab' - a'b$.\nExemple de la leçon : le déterminant du système formé de $2x + 3y = 1$ et de $5x + y = 0$ est $2 \\times 1 - 5 \\times 3 = -13$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p01_q2",
-            "type": "mcq",
-            "prompt": "Le déterminant du système formé des équations $2x + 3y = 1$ et $5x + y = 0$ est :",
-            "options": [
-              "$13$",
-              "$-13$",
-              "$17$",
-              "$-7$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "On calcule $ab' - a'b = 2 \\times 1 - 5 \\times 3 = -13$ (exemple de la leçon)."
+            "type": "fill_words",
+            "prompt": "Le déterminant du système formé des équations $2x + 3y = 1$ et $5x + y = 0$ vaut ___.",
+            "options": ["$-13$","$13$","$17$","$-7$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$D = 2 \\times 1 - 5 \\times 3 = -13$."
           }
         },
         {
@@ -91,16 +86,11 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "paragraphText": "• Propriété : le système $(S)$ admet une unique solution si et seulement si son déterminant est différent de $0$.\nRemarque de la leçon : le système n’admet pas de solution ou admet une infinité de solutions si et seulement si son déterminant est égal à $0$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p01_q3",
-            "type": "mcq",
-            "prompt": "Un système de deux équations linéaires admet une unique solution si et seulement si :",
-            "options": [
-              "Son déterminant est égal à $0$",
-              "Ses seconds membres sont égaux",
-              "Ses coefficients sont tous non nuls",
-              "Son déterminant est différent de $0$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "C’est la propriété de la leçon : unicité de la solution équivaut à déterminant non nul."
+            "type": "fill_words",
+            "prompt": "Un système de deux équations linéaires admet une unique solution si et seulement si son déterminant est ___.",
+            "options": ["différent de $0$","égal à $0$","positif"],
+            "correctAnswerIndex": 0,
+            "explanation": "Unique solution exactement quand $D \\neq 0$."
           }
         },
         {
@@ -154,16 +144,11 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "paragraphText": "• Piège : quand le déterminant est nul, il faut tester un couple pour trancher entre « aucune solution » et « infinité de solutions ».\nExemple de la leçon : pour le système précédent, le couple $\\left(-\\frac{2}{3} ; 0\\right)$ vérifie la première équation mais pas la deuxième, donc le système n’admet aucun couple solution.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p01_q6",
-            "type": "mcq",
-            "prompt": "Pour le système de déterminant nul formé de $3x + 15y + 2 = 0$ et de $2x + 10y - 6 = 0$, le couple $\\left(-\\frac{2}{3} ; 0\\right)$ vérifie la première équation mais pas la deuxième. Le système admet donc :",
-            "options": [
-              "Une infinité de solutions",
-              "Aucun couple solution",
-              "Exactement un couple solution",
-              "Ce couple comme unique solution"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Un couple qui ne vérifie qu’une équation sur deux montre que les deux équations sont incompatibles : le système n’a aucun couple solution (exemple de la leçon)."
+            "type": "true_false",
+            "prompt": "Le système de déterminant nul formé de $3x + 15y + 2 = 0$ et $2x + 10y - 6 = 0$, dont le couple $\\left(-\\frac{2}{3} ; 0\\right)$ vérifie la première équation mais pas la deuxième, n'a aucune solution.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : avec $D = 0$, si une solution de la première équation ne vérifie pas la deuxième, le système n'a aucune solution."
           }
         }
       ],
@@ -183,29 +168,19 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p01_q2",
-          "type": "mcq",
-          "prompt": "Le déterminant du système formé des équations $2x + 3y = 1$ et $5x + y = 0$ est :",
-          "options": [
-            "$13$",
-            "$-13$",
-            "$17$",
-            "$-7$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "On calcule $ab' - a'b = 2 \\times 1 - 5 \\times 3 = -13$ (exemple de la leçon)."
+          "type": "fill_words",
+          "prompt": "Le déterminant du système formé des équations $2x + 3y = 1$ et $5x + y = 0$ vaut ___.",
+          "options": ["$-13$","$13$","$17$","$-7$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$D = 2 \\times 1 - 5 \\times 3 = -13$."
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p01_q3",
-          "type": "mcq",
-          "prompt": "Un système de deux équations linéaires admet une unique solution si et seulement si :",
-          "options": [
-            "Son déterminant est égal à $0$",
-            "Ses seconds membres sont égaux",
-            "Ses coefficients sont tous non nuls",
-            "Son déterminant est différent de $0$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "C’est la propriété de la leçon : unicité de la solution équivaut à déterminant non nul."
+          "type": "fill_words",
+          "prompt": "Un système de deux équations linéaires admet une unique solution si et seulement si son déterminant est ___.",
+          "options": ["différent de $0$","égal à $0$","positif"],
+          "correctAnswerIndex": 0,
+          "explanation": "Unique solution exactement quand $D \\neq 0$."
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p01_q4",
@@ -235,16 +210,11 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p01_q6",
-          "type": "mcq",
-          "prompt": "Pour le système de déterminant nul formé de $3x + 15y + 2 = 0$ et de $2x + 10y - 6 = 0$, le couple $\\left(-\\frac{2}{3} ; 0\\right)$ vérifie la première équation mais pas la deuxième. Le système admet donc :",
-          "options": [
-            "Une infinité de solutions",
-            "Aucun couple solution",
-            "Exactement un couple solution",
-            "Ce couple comme unique solution"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Un couple qui ne vérifie qu’une équation sur deux montre que les deux équations sont incompatibles : le système n’a aucun couple solution (exemple de la leçon)."
+          "type": "true_false",
+          "prompt": "Le système de déterminant nul formé de $3x + 15y + 2 = 0$ et $2x + 10y - 6 = 0$, dont le couple $\\left(-\\frac{2}{3} ; 0\\right)$ vérifie la première équation mais pas la deuxième, n'a aucune solution.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : avec $D = 0$, si une solution de la première équation ne vérifie pas la deuxième, le système n'a aucune solution."
         }
       ]
     },
@@ -307,16 +277,11 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "paragraphText": "• Exemple : pour le système formé de $2x + 3y = 2$ et de $x + 2y = -3$, on tire de la deuxième équation $x = -3 - 2y$.\nEn remplaçant dans la première équation, on obtient $y = -8$, puis $x = 13$ en reportant dans l’expression de $x$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p02_q2",
-            "type": "mcq",
-            "prompt": "La solution du système formé des équations $2x + 3y = 2$ et $x + 2y = -3$ est le couple :",
-            "options": [
-              "$(-8 ; 13)$",
-              "$(13 ; -8)$",
-              "$(8 ; -13)$",
-              "$(-13 ; 8)$"
-            ],
+            "type": "true_false",
+            "prompt": "La solution du système formé des équations $2x + 3y = 2$ et $x + 2y = -3$ est le couple $(-8 ; 13)$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "La substitution donne $y = -8$ puis $x = 13$ : le couple solution est $(13 ; -8)$, et l’ordre compte."
+            "explanation": "Faux : c'est $(13 ; -8)$, car $26 - 24 = 2$ et $13 - 16 = -3$."
           }
         },
         {
@@ -349,16 +314,11 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "paragraphText": "• Synthèse de la leçon : lorsque le déterminant $D$ est non nul, le système admet une unique solution.\nOn calcule $D_x$ en remplaçant la colonne des coefficients de $x$ par les seconds membres, et $D_y$ en remplaçant la colonne des coefficients de $y$ par les seconds membres.\nLa solution est alors donnée par $x = \\frac{D_x}{D}$ et $y = \\frac{D_y}{D}$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p02_q4",
-            "type": "mcq",
-            "prompt": "Lorsque le déterminant $D$ d’un système est non nul, l’inconnue $x$ de l’unique solution vaut :",
-            "options": [
-              "$\\frac{D_y}{D}$",
-              "$\\frac{D}{D_x}$",
-              "$\\frac{D_x}{D}$",
-              "$D_x - D$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Les formules de la leçon sont $x = \\frac{D_x}{D}$ et $y = \\frac{D_y}{D}$."
+            "type": "fill_words",
+            "prompt": "Lorsque le déterminant $D$ d'un système est non nul, l'inconnue $x$ de l'unique solution vaut ___.",
+            "options": ["$\\frac{D_x}{D}$","$\\frac{D_y}{D}$","$\\frac{D}{D_x}$","$D_x - D$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$x = \\frac{D_x}{D}$ et $y = \\frac{D_y}{D}$."
           }
         },
         {
@@ -370,16 +330,11 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "paragraphText": "• Exemple de la leçon : pour le système formé de $x + 2y - 5 = 0$ et de $3x - y + 2 = 0$, on obtient $D = -7$, $D_x = -1$ et $D_y = -17$.\nLe déterminant est non nul, donc le système admet une seule solution, que l’on calcule par les quotients.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p02_q5",
-            "type": "mcq",
-            "prompt": "Pour le système formé des équations $x + 2y - 5 = 0$ et $3x - y + 2 = 0$, que vaut $D_x$ ?",
-            "options": [
-              "$-7$",
-              "$-17$",
-              "$-1$",
-              "$7$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "On écrit le système $x + 2y = 5$ et $3x - y = -2$ : $D_x = 5 \\times (-1) - 2 \\times (-2) = -1$, avec $D = -7$ et $D_y = -17$."
+            "type": "fill_words",
+            "prompt": "Pour le système formé des équations $x + 2y - 5 = 0$ et $3x - y + 2 = 0$, le déterminant $D_x$ vaut ___.",
+            "options": ["$-1$","$-7$","$-17$","$7$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Seconds membres $5$ et $-2$ : $D_x = 5 \\times (-1) - (-2) \\times 2 = -1$."
           }
         },
         {
@@ -441,16 +396,11 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p02_q2",
-          "type": "mcq",
-          "prompt": "La solution du système formé des équations $2x + 3y = 2$ et $x + 2y = -3$ est le couple :",
-          "options": [
-            "$(-8 ; 13)$",
-            "$(13 ; -8)$",
-            "$(8 ; -13)$",
-            "$(-13 ; 8)$"
-          ],
+          "type": "true_false",
+          "prompt": "La solution du système formé des équations $2x + 3y = 2$ et $x + 2y = -3$ est le couple $(-8 ; 13)$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "La substitution donne $y = -8$ puis $x = 13$ : le couple solution est $(13 ; -8)$, et l’ordre compte."
+          "explanation": "Faux : c'est $(13 ; -8)$, car $26 - 24 = 2$ et $13 - 16 = -3$."
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p02_q3",
@@ -467,29 +417,19 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p02_q4",
-          "type": "mcq",
-          "prompt": "Lorsque le déterminant $D$ d’un système est non nul, l’inconnue $x$ de l’unique solution vaut :",
-          "options": [
-            "$\\frac{D_y}{D}$",
-            "$\\frac{D}{D_x}$",
-            "$\\frac{D_x}{D}$",
-            "$D_x - D$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Les formules de la leçon sont $x = \\frac{D_x}{D}$ et $y = \\frac{D_y}{D}$."
+          "type": "fill_words",
+          "prompt": "Lorsque le déterminant $D$ d'un système est non nul, l'inconnue $x$ de l'unique solution vaut ___.",
+          "options": ["$\\frac{D_x}{D}$","$\\frac{D_y}{D}$","$\\frac{D}{D_x}$","$D_x - D$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$x = \\frac{D_x}{D}$ et $y = \\frac{D_y}{D}$."
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p02_q5",
-          "type": "mcq",
-          "prompt": "Pour le système formé des équations $x + 2y - 5 = 0$ et $3x - y + 2 = 0$, que vaut $D_x$ ?",
-          "options": [
-            "$-7$",
-            "$-17$",
-            "$-1$",
-            "$7$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "On écrit le système $x + 2y = 5$ et $3x - y = -2$ : $D_x = 5 \\times (-1) - 2 \\times (-2) = -1$, avec $D = -7$ et $D_y = -17$."
+          "type": "fill_words",
+          "prompt": "Pour le système formé des équations $x + 2y - 5 = 0$ et $3x - y + 2 = 0$, le déterminant $D_x$ vaut ___.",
+          "options": ["$-1$","$-7$","$-17$","$7$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Seconds membres $5$ et $-2$ : $D_x = 5 \\times (-1) - (-2) \\times 2 = -1$."
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p02_q6",
@@ -547,16 +487,11 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "paragraphText": "• Principe de la méthode graphique : dans un repère, chaque équation du premier degré à deux inconnues représente une droite.\nUn couple est solution du système si et seulement si le point de coordonnées ce couple appartient aux deux droites à la fois.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p03_q1",
-            "type": "mcq",
-            "prompt": "Dans la résolution graphique d’un système de deux équations, chaque équation représente :",
-            "options": [
-              "Un cercle",
-              "Une droite",
-              "Un point",
-              "Une parabole"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Une équation du premier degré à deux inconnues est l’équation d’une droite du plan."
+            "type": "fill_words",
+            "prompt": "Dans la résolution graphique d'un système de deux équations, chaque équation représente une ___.",
+            "options": ["droite","parabole","hyperbole"],
+            "correctAnswerIndex": 0,
+            "explanation": "Une équation $ax + by = c$ du premier degré représente une droite."
           }
         },
         {
@@ -589,16 +524,11 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "paragraphText": "• Exemple de la leçon : pour le système formé de $x + 2y - 5 = 0$ et de $x - y + 1 = 0$, on trace les deux droites dans un repère orthonormé.\nLes droites sont sécantes en $A$ et $A$ a pour coordonnées $(1 ; 2)$ : la solution du système est le couple $(1 ; 2)$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p03_q3",
-            "type": "mcq",
-            "prompt": "La solution du système formé des équations $x + 2y - 5 = 0$ et $x - y + 1 = 0$ est le couple :",
-            "options": [
-              "$(2 ; 1)$",
-              "$(1 ; 2)$",
-              "$(-1 ; 2)$",
-              "$(1 ; -2)$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les deux droites se coupent en $A(1 ; 2)$ : la solution est $(1 ; 2)$ (exemple de la leçon, revérifié : $1 + 4 - 5 = 0$ et $1 - 2 + 1 = 0$)."
+            "type": "fill_words",
+            "prompt": "La solution du système formé des équations $x + 2y - 5 = 0$ et $x - y + 1 = 0$ est le couple ___.",
+            "options": ["$(1 ; 2)$","$(2 ; 1)$","$(-1 ; 2)$","$(1 ; -2)$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vérification : $1 + 4 - 5 = 0$ et $1 - 2 + 1 = 0$."
           }
         },
         {
@@ -652,32 +582,22 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "paragraphText": "• Correspondance : un déterminant nul signifie que les deux droites sont parallèles ou confondues.\nParallèles distinctes, elles n’ont aucun point commun et le système n’a pas de solution ; confondues, elles ont une infinité de points communs et le système a une infinité de solutions.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p03_q6",
-            "type": "mcq",
-            "prompt": "Graphiquement, un déterminant nul correspond à deux droites :",
-            "options": [
-              "Toujours sécantes",
-              "Perpendiculaires",
-              "Parallèles ou confondues",
-              "Dont l’une passe par l’origine"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Déterminant nul équivaut à des droites parallèles ou confondues : aucune solution dans le premier cas, une infinité dans le second."
+            "type": "true_false",
+            "prompt": "Graphiquement, un déterminant nul correspond à deux droites parallèles ou confondues.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $D = 0$ signifie que les deux droites ont la même direction."
           }
         }
       ],
       "exercises": [
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p03_q1",
-          "type": "mcq",
-          "prompt": "Dans la résolution graphique d’un système de deux équations, chaque équation représente :",
-          "options": [
-            "Un cercle",
-            "Une droite",
-            "Un point",
-            "Une parabole"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Une équation du premier degré à deux inconnues est l’équation d’une droite du plan."
+          "type": "fill_words",
+          "prompt": "Dans la résolution graphique d'un système de deux équations, chaque équation représente une ___.",
+          "options": ["droite","parabole","hyperbole"],
+          "correctAnswerIndex": 0,
+          "explanation": "Une équation $ax + by = c$ du premier degré représente une droite."
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p03_q2",
@@ -694,16 +614,11 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p03_q3",
-          "type": "mcq",
-          "prompt": "La solution du système formé des équations $x + 2y - 5 = 0$ et $x - y + 1 = 0$ est le couple :",
-          "options": [
-            "$(2 ; 1)$",
-            "$(1 ; 2)$",
-            "$(-1 ; 2)$",
-            "$(1 ; -2)$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les deux droites se coupent en $A(1 ; 2)$ : la solution est $(1 ; 2)$ (exemple de la leçon, revérifié : $1 + 4 - 5 = 0$ et $1 - 2 + 1 = 0$)."
+          "type": "fill_words",
+          "prompt": "La solution du système formé des équations $x + 2y - 5 = 0$ et $x - y + 1 = 0$ est le couple ___.",
+          "options": ["$(1 ; 2)$","$(2 ; 1)$","$(-1 ; 2)$","$(1 ; -2)$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vérification : $1 + 4 - 5 = 0$ et $1 - 2 + 1 = 0$."
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p03_q4",
@@ -733,16 +648,11 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p03_q6",
-          "type": "mcq",
-          "prompt": "Graphiquement, un déterminant nul correspond à deux droites :",
-          "options": [
-            "Toujours sécantes",
-            "Perpendiculaires",
-            "Parallèles ou confondues",
-            "Dont l’une passe par l’origine"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Déterminant nul équivaut à des droites parallèles ou confondues : aucune solution dans le premier cas, une infinité dans le second."
+          "type": "true_false",
+          "prompt": "Graphiquement, un déterminant nul correspond à deux droites parallèles ou confondues.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $D = 0$ signifie que les deux droites ont la même direction."
         }
       ]
     },
@@ -795,16 +705,11 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "paragraphText": "• Définition : un système triangulaire d’équations dans $\\mathbb{R}^3$ est un système où la première équation contient les trois inconnues, la deuxième seulement $y$ et $z$, et la troisième seulement $z$.\nExemple de la leçon : le système formé de $x - y + 3z = 2$, de $2y + 4z = 0$ et de $3z = 6$ est triangulaire.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p04_q2",
-            "type": "mcq",
-            "prompt": "Dans un système triangulaire de trois équations, la dernière équation contient :",
-            "options": [
-              "Les trois inconnues",
-              "Deux inconnues",
-              "Une seule inconnue",
-              "Aucune inconnue"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "La forme triangulaire fait disparaître une inconnue à chaque ligne : la dernière équation ne garde que $z$."
+            "type": "fill_words",
+            "prompt": "Dans un système triangulaire de trois équations, la dernière équation contient une seule ___.",
+            "options": ["inconnue","constante","solution"],
+            "correctAnswerIndex": 0,
+            "explanation": "Elle donne directement la valeur d'une inconnue, souvent $z$."
           }
         },
         {
@@ -858,16 +763,11 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "paragraphText": "• Application : pour le système triangulaire formé de $x - y + 3z = 2$, de $2y + 4z = 0$ et de $3z = 6$, la dernière équation donne $z = 2$.\nLa deuxième donne alors $2y + 8 = 0$, soit $y = -4$, et la première donne $x = -8$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p04_q5",
-            "type": "mcq",
-            "prompt": "Le triplet solution du système triangulaire formé des équations $x - y + 3z = 2$, $2y + 4z = 0$ et $3z = 6$ est :",
-            "options": [
-              "$(2 ; -4 ; -8)$",
-              "$(-8 ; -4 ; 2)$",
-              "$(-8 ; 4 ; 2)$",
-              "$(8 ; -4 ; 2)$"
-            ],
+            "type": "true_false",
+            "prompt": "Le triplet solution du système triangulaire formé de $x - y + 3z = 2$, $2y + 4z = 0$ et $3z = 6$ est $(2 ; -4 ; -8)$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "On remonte : $z = 2$, puis $y = -4$, puis $x = 2 + y - 3z = -8$ ; le triplet est $(-8 ; -4 ; 2)$, revérifié dans les trois équations."
+            "explanation": "Faux : $z = 2$, puis $y = -4$, puis $x = 2 + y - 3z = -8$ ; le triplet est $(-8 ; -4 ; 2)$."
           }
         },
         {
@@ -879,16 +779,11 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "paragraphText": "• Piège : le triplet solution s’écrit dans l’ordre $(x ; y ; z)$.\nDans l’exemple précédent, $z$ vaut $2$ et $x$ vaut $-8$ : écrire $(2 ; -4 ; -8)$ permute les rôles et ne vérifie pas le système.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p04_q6",
-            "type": "mcq",
-            "prompt": "On résout le système triangulaire formé de $x - y + 3z = 2$, $2y + 4z = 0$ et $3z = 6$. Quelle est la valeur de $z$ ?",
-            "options": [
-              "$-8$",
-              "$-4$",
-              "$6$",
-              "$2$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le triplet est ordonné $(x ; y ; z)$ : la troisième composante, $z$, vaut $2$."
+            "type": "fill_words",
+            "prompt": "Dans le système triangulaire formé de $x - y + 3z = 2$, $2y + 4z = 0$ et $3z = 6$, on trouve $z$ = ___.",
+            "options": ["$2$","$-8$","$-4$","$6$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$3z = 6$ donne $z = 2$."
           }
         }
       ],
@@ -908,16 +803,11 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p04_q2",
-          "type": "mcq",
-          "prompt": "Dans un système triangulaire de trois équations, la dernière équation contient :",
-          "options": [
-            "Les trois inconnues",
-            "Deux inconnues",
-            "Une seule inconnue",
-            "Aucune inconnue"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "La forme triangulaire fait disparaître une inconnue à chaque ligne : la dernière équation ne garde que $z$."
+          "type": "fill_words",
+          "prompt": "Dans un système triangulaire de trois équations, la dernière équation contient une seule ___.",
+          "options": ["inconnue","constante","solution"],
+          "correctAnswerIndex": 0,
+          "explanation": "Elle donne directement la valeur d'une inconnue, souvent $z$."
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p04_q3",
@@ -947,29 +837,19 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p04_q5",
-          "type": "mcq",
-          "prompt": "Le triplet solution du système triangulaire formé des équations $x - y + 3z = 2$, $2y + 4z = 0$ et $3z = 6$ est :",
-          "options": [
-            "$(2 ; -4 ; -8)$",
-            "$(-8 ; -4 ; 2)$",
-            "$(-8 ; 4 ; 2)$",
-            "$(8 ; -4 ; 2)$"
-          ],
+          "type": "true_false",
+          "prompt": "Le triplet solution du système triangulaire formé de $x - y + 3z = 2$, $2y + 4z = 0$ et $3z = 6$ est $(2 ; -4 ; -8)$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "On remonte : $z = 2$, puis $y = -4$, puis $x = 2 + y - 3z = -8$ ; le triplet est $(-8 ; -4 ; 2)$, revérifié dans les trois équations."
+          "explanation": "Faux : $z = 2$, puis $y = -4$, puis $x = 2 + y - 3z = -8$ ; le triplet est $(-8 ; -4 ; 2)$."
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p04_q6",
-          "type": "mcq",
-          "prompt": "On résout le système triangulaire formé de $x - y + 3z = 2$, $2y + 4z = 0$ et $3z = 6$. Quelle est la valeur de $z$ ?",
-          "options": [
-            "$-8$",
-            "$-4$",
-            "$6$",
-            "$2$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le triplet est ordonné $(x ; y ; z)$ : la troisième composante, $z$, vaut $2$."
+          "type": "fill_words",
+          "prompt": "Dans le système triangulaire formé de $x - y + 3z = 2$, $2y + 4z = 0$ et $3z = 6$, on trouve $z$ = ___.",
+          "options": ["$2$","$-8$","$-4$","$6$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$3z = 6$ donne $z = 2$."
         }
       ]
     },
@@ -1023,16 +903,11 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "paragraphText": "• Exemple de la leçon : le système est formé de $x - 2y - 3z = -9$, de $2x + 5y - 3z = 0$ et de $x + y + 2z = 9$.\nEn remplaçant $x$ par $2y + 3z - 9$ dans les deux dernières équations, on obtient le système réduit formé de $9y + 3z = 18$ et de $3y + 5z = 18$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p05_q2",
-            "type": "mcq",
-            "prompt": "Dans le système formé de $x - 2y - 3z = -9$, $2x + 5y - 3z = 0$ et $x + y + 2z = 9$, on remplace $x$ par $2y + 3z - 9$. Que devient la deuxième équation ?",
-            "options": [
-              "$9y + 3z = 18$",
-              "$3y + 5z = 18$",
-              "$9y - 3z = 18$",
-              "$5y + 3z = 9$"
-            ],
+            "type": "fill_words",
+            "prompt": "Dans le système formé de $x - 2y - 3z = -9$, $2x + 5y - 3z = 0$ et $x + y + 2z = 9$, on remplace $x$ par $2y + 3z - 9$. La deuxième équation devient ___.",
+            "options": ["$9y + 3z = 18$","$3y + 5z = 18$","$9y - 3z = 18$","$5y + 3z = 9$"],
             "correctAnswerIndex": 0,
-            "explanation": "On calcule $2(2y + 3z - 9) + 5y - 3z = 9y + 3z - 18$, d’où $9y + 3z = 18$ (exemple de la leçon)."
+            "explanation": "$2(2y + 3z - 9) + 5y - 3z = 9y + 3z - 18 = 0$."
           }
         },
         {
@@ -1044,16 +919,11 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "paragraphText": "• Suite de l’exemple : le système réduit donne $3y + z = 6$, donc $z = 6 - 3y$.\nEn reportant dans $3y + 5z = 18$, on obtient $-12y = -12$, soit $y = 1$, puis $z = 6 - 3 = 3$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p05_q3",
-            "type": "mcq",
-            "prompt": "On a obtenu le système réduit $3y + z = 6$ et $3y + 5z = 18$. Les valeurs de $y$ et de $z$ sont :",
-            "options": [
-              "$y = 3$ et $z = 1$",
-              "$y = 1$ et $z = 3$",
-              "$y = 2$ et $z = 0$",
-              "$y = 1$ et $z = -3$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "De $z = 6 - 3y$, on obtient $3y + 30 - 15y = 18$, soit $y = 1$, puis $z = 6 - 3 \\times 1 = 3$."
+            "type": "true_false",
+            "prompt": "Le système réduit $3y + z = 6$ et $3y + 5z = 18$ a pour solution $y = 1$ et $z = 3$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $3 + 3 = 6$ et $3 + 15 = 18$."
           }
         },
         {
@@ -1065,16 +935,11 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "paragraphText": "• Fin de l’exemple : on reporte $y = 1$ et $z = 3$ dans $x = 2y + 3z - 9$.\nOn obtient $x = 2 + 9 - 9 = 2$, et l’ensemble solution est le singleton formé du triplet $(2 ; 1 ; 3)$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p05_q4",
-            "type": "mcq",
-            "prompt": "Le triplet solution du système formé des équations $x - 2y - 3z = -9$, $2x + 5y - 3z = 0$ et $x + y + 2z = 9$ est :",
-            "options": [
-              "$(2 ; 3 ; 1)$",
-              "$(1 ; 2 ; 3)$",
-              "$(2 ; 1 ; 3)$",
-              "$(3 ; 1 ; 2)$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "On obtient $x = 2$, $y = 1$ et $z = 3$ : le triplet est $(2 ; 1 ; 3)$ (exemple de la leçon, revérifié dans les trois équations)."
+            "type": "fill_words",
+            "prompt": "Le triplet solution du système formé des équations $x - 2y - 3z = -9$, $2x + 5y - 3z = 0$ et $x + y + 2z = 9$ est ___.",
+            "options": ["$(2 ; 1 ; 3)$","$(1 ; 2 ; 3)$","$(2 ; 3 ; 1)$","$(3 ; 1 ; 2)$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$y = 1$, $z = 3$, puis $x = 2 + 9 - 9 = 2$."
           }
         },
         {
@@ -1136,42 +1001,27 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p05_q2",
-          "type": "mcq",
-          "prompt": "Dans le système formé de $x - 2y - 3z = -9$, $2x + 5y - 3z = 0$ et $x + y + 2z = 9$, on remplace $x$ par $2y + 3z - 9$. Que devient la deuxième équation ?",
-          "options": [
-            "$9y + 3z = 18$",
-            "$3y + 5z = 18$",
-            "$9y - 3z = 18$",
-            "$5y + 3z = 9$"
-          ],
+          "type": "fill_words",
+          "prompt": "Dans le système formé de $x - 2y - 3z = -9$, $2x + 5y - 3z = 0$ et $x + y + 2z = 9$, on remplace $x$ par $2y + 3z - 9$. La deuxième équation devient ___.",
+          "options": ["$9y + 3z = 18$","$3y + 5z = 18$","$9y - 3z = 18$","$5y + 3z = 9$"],
           "correctAnswerIndex": 0,
-          "explanation": "On calcule $2(2y + 3z - 9) + 5y - 3z = 9y + 3z - 18$, d’où $9y + 3z = 18$ (exemple de la leçon)."
+          "explanation": "$2(2y + 3z - 9) + 5y - 3z = 9y + 3z - 18 = 0$."
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p05_q3",
-          "type": "mcq",
-          "prompt": "On a obtenu le système réduit $3y + z = 6$ et $3y + 5z = 18$. Les valeurs de $y$ et de $z$ sont :",
-          "options": [
-            "$y = 3$ et $z = 1$",
-            "$y = 1$ et $z = 3$",
-            "$y = 2$ et $z = 0$",
-            "$y = 1$ et $z = -3$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "De $z = 6 - 3y$, on obtient $3y + 30 - 15y = 18$, soit $y = 1$, puis $z = 6 - 3 \\times 1 = 3$."
+          "type": "true_false",
+          "prompt": "Le système réduit $3y + z = 6$ et $3y + 5z = 18$ a pour solution $y = 1$ et $z = 3$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $3 + 3 = 6$ et $3 + 15 = 18$."
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p05_q4",
-          "type": "mcq",
-          "prompt": "Le triplet solution du système formé des équations $x - 2y - 3z = -9$, $2x + 5y - 3z = 0$ et $x + y + 2z = 9$ est :",
-          "options": [
-            "$(2 ; 3 ; 1)$",
-            "$(1 ; 2 ; 3)$",
-            "$(2 ; 1 ; 3)$",
-            "$(3 ; 1 ; 2)$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "On obtient $x = 2$, $y = 1$ et $z = 3$ : le triplet est $(2 ; 1 ; 3)$ (exemple de la leçon, revérifié dans les trois équations)."
+          "type": "fill_words",
+          "prompt": "Le triplet solution du système formé des équations $x - 2y - 3z = -9$, $2x + 5y - 3z = 0$ et $x + y + 2z = 9$ est ___.",
+          "options": ["$(2 ; 1 ; 3)$","$(1 ; 2 ; 3)$","$(2 ; 3 ; 1)$","$(3 ; 1 ; 2)$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$y = 1$, $z = 3$, puis $x = 2 + 9 - 9 = 2$."
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p05_q5",
@@ -1229,16 +1079,11 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "paragraphText": "• Méthode de la leçon : le pivot de Gauss transforme le système, par des combinaisons de ses lignes, en un système triangulaire équivalent.\nOn note les équations $L_1$, $L_2$ et $L_3$ ; chaque nouvelle ligne est une combinaison des anciennes, et le système garde les mêmes solutions à chaque étape.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p06_q1",
-            "type": "mcq",
-            "prompt": "La méthode du pivot de Gauss consiste à transformer le système en :",
-            "options": [
-              "Un système de deux équations",
-              "Un système triangulaire équivalent",
-              "Un système sans inconnues",
-              "Un système d’inéquations"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le pivot élimine une inconnue ligne après ligne jusqu’à obtenir un système triangulaire, qui se résout en remontant."
+            "type": "fill_words",
+            "prompt": "La méthode du pivot de Gauss consiste à transformer le système en un système ___ équivalent.",
+            "options": ["triangulaire","circulaire","vide"],
+            "correctAnswerIndex": 0,
+            "explanation": "On élimine des inconnues pour obtenir un système triangulaire, puis on remonte."
           }
         },
         {
@@ -1271,16 +1116,11 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "paragraphText": "• Suite de l’exemple : la ligne $28y + 36z = -12$ peut être divisée par $2$, ce qui donne $14y + 18z = -6$.\nDiviser tous les coefficients d’une équation par un même nombre non nul ne change pas les solutions du système.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p06_q3",
-            "type": "mcq",
-            "prompt": "En divisant l’équation $28y + 36z = -12$ par $2$, on obtient :",
-            "options": [
-              "$28y + 18z = -6$",
-              "$14y + 36z = -12$",
-              "$14y + 18z = -6$",
-              "$14y + 18z = -12$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "On divise chaque terme par $2$ : $14y + 18z = -6$ (exemple de la leçon)."
+            "type": "fill_words",
+            "prompt": "En divisant l'équation $28y + 36z = -12$ par $2$, on obtient ___.",
+            "options": ["$14y + 18z = -6$","$28y + 18z = -6$","$14y + 36z = -12$"],
+            "correctAnswerIndex": 0,
+            "explanation": "On divise tous les termes, second membre compris."
           }
         },
         {
@@ -1355,32 +1195,22 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "paragraphText": "• Piège : une combinaison de lignes porte sur l’équation entière, second membre compris.\nModifier un seul coefficient, ou oublier le second membre dans la combinaison, détruit l’équivalence et fausse toutes les étapes suivantes.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p06_q7",
-            "type": "mcq",
-            "prompt": "Dans la combinaison $L_2 - 5L_1$, on doit appliquer l’opération :",
-            "options": [
-              "Au seul coefficient de $x$",
-              "À toute l’équation, second membre compris",
-              "Aux coefficients de $y$ et de $z$ seulement",
-              "Au second membre seulement"
-            ],
+            "type": "true_false",
+            "prompt": "Dans la combinaison $L_2 - 5L_1$, on applique l'opération au seul coefficient de $x$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "Une combinaison de lignes remplace une équation entière par une combinaison des deux équations entières, seconds membres compris."
+            "explanation": "Faux : on l'applique à toute l'équation, second membre compris."
           }
         }
       ],
       "exercises": [
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p06_q1",
-          "type": "mcq",
-          "prompt": "La méthode du pivot de Gauss consiste à transformer le système en :",
-          "options": [
-            "Un système de deux équations",
-            "Un système triangulaire équivalent",
-            "Un système sans inconnues",
-            "Un système d’inéquations"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le pivot élimine une inconnue ligne après ligne jusqu’à obtenir un système triangulaire, qui se résout en remontant."
+          "type": "fill_words",
+          "prompt": "La méthode du pivot de Gauss consiste à transformer le système en un système ___ équivalent.",
+          "options": ["triangulaire","circulaire","vide"],
+          "correctAnswerIndex": 0,
+          "explanation": "On élimine des inconnues pour obtenir un système triangulaire, puis on remonte."
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p06_q2",
@@ -1397,16 +1227,11 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p06_q3",
-          "type": "mcq",
-          "prompt": "En divisant l’équation $28y + 36z = -12$ par $2$, on obtient :",
-          "options": [
-            "$28y + 18z = -6$",
-            "$14y + 36z = -12$",
-            "$14y + 18z = -6$",
-            "$14y + 18z = -12$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "On divise chaque terme par $2$ : $14y + 18z = -6$ (exemple de la leçon)."
+          "type": "fill_words",
+          "prompt": "En divisant l'équation $28y + 36z = -12$ par $2$, on obtient ___.",
+          "options": ["$14y + 18z = -6$","$28y + 18z = -6$","$14y + 36z = -12$"],
+          "correctAnswerIndex": 0,
+          "explanation": "On divise tous les termes, second membre compris."
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p06_q4",
@@ -1449,16 +1274,11 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p06_q7",
-          "type": "mcq",
-          "prompt": "Dans la combinaison $L_2 - 5L_1$, on doit appliquer l’opération :",
-          "options": [
-            "Au seul coefficient de $x$",
-            "À toute l’équation, second membre compris",
-            "Aux coefficients de $y$ et de $z$ seulement",
-            "Au second membre seulement"
-          ],
+          "type": "true_false",
+          "prompt": "Dans la combinaison $L_2 - 5L_1$, on applique l'opération au seul coefficient de $x$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "Une combinaison de lignes remplace une équation entière par une combinaison des deux équations entières, seconds membres compris."
+          "explanation": "Faux : on l'applique à toute l'équation, second membre compris."
         }
       ]
     },
@@ -1490,16 +1310,11 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "paragraphText": "• Principe de la situation complexe de la leçon : on associe une inconnue à chaque quantité cherchée.\nUn fermier élève des canards, des lapins et des dromadaires : on note $x$ le nombre de canards, $y$ le nombre de lapins et $z$ le nombre de dromadaires.\nChaque comptage du fermier se traduit ensuite par une équation.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p07_q1",
-            "type": "mcq",
-            "prompt": "Un fermier élève $x$ canards, $y$ lapins et $z$ dromadaires. Il compte $46$ têtes en tout. Quelle équation traduit ce comptage ?",
-            "options": [
-              "$2x + 4y + z = 46$",
-              "$y + z = 46$",
-              "$x + y + z = 46$",
-              "$x + 2y + z = 46$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Chaque animal a une seule tête : le nombre de têtes est $x + y + z$, d'où $x + y + z = 46$."
+            "type": "fill_words",
+            "prompt": "Un fermier élève $x$ canards, $y$ lapins et $z$ dromadaires et compte $46$ têtes. Ce comptage se traduit par l'équation ___ $= 46$.",
+            "options": ["$x + y + z$","$2x + 4y + z$","$y + z$","$x + 2y + z$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Chaque animal a une seule tête : $x + y + z = 46$."
           }
         },
         {
@@ -1574,16 +1389,11 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "paragraphText": "• Exercice de la leçon : l’équation d’une parabole est de la forme $y = ax^2 + bx + c$.\nSi sa courbe passe par les points $A(1 ; 0)$, $B(2 ; -5)$ et $C(3 ; -12)$, chaque point donne une équation : $a + b + c = 0$, $4a + 2b + c = -5$ et $9a + 3b + c = -12$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p07_q5",
-            "type": "mcq",
-            "prompt": "Le passage de la parabole $y = ax^2 + bx + c$ par le point $A(1 ; 0)$ donne l’équation :",
-            "options": [
-              "$a + b + c = 0$",
-              "$4a + 2b + c = 0$",
-              "$a + b + c = 1$",
-              "$a + 2b + 3c = 0$"
-            ],
+            "type": "fill_words",
+            "prompt": "Le passage de la parabole $y = ax^2 + bx + c$ par le point $A(1 ; 0)$ donne l'équation ___.",
+            "options": ["$a + b + c = 0$","$4a + 2b + c = 0$","$a + b + c = 1$"],
             "correctAnswerIndex": 0,
-            "explanation": "On remplace $x$ par $1$ et $y$ par $0$ : $a + b + c = 0$ (exercice de la leçon)."
+            "explanation": "On remplace $x$ par $1$ et $y$ par $0$ : $a + b + c = 0$."
           }
         },
         {
@@ -1616,32 +1426,22 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "paragraphText": "• Exemple : on cherche un nombre de trois chiffres dont la somme des chiffres est $14$, qui augmente de $180$ quand on permute les chiffres des dizaines et des centaines, et qui diminue de $297$ quand on permute les chiffres des unités et des centaines.\nEn notant $x$ le chiffre des unités, $y$ celui des dizaines et $z$ celui des centaines, la résolution du système donne $x = 2$, $y = 7$ et $z = 5$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p07_q7",
-            "type": "mcq",
-            "prompt": "Un nombre de trois chiffres a une somme de chiffres égale à $14$ ; il augmente de $180$ quand on permute ses chiffres des dizaines et des centaines, et diminue de $297$ quand on permute ses chiffres des unités et des centaines. Ce nombre est :",
-            "options": [
-              "$275$",
-              "$527$",
-              "$572$",
-              "$752$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Les chiffres sont $5$ centaines, $7$ dizaines et $2$ unités : $572$ ; en effet $752 - 572 = 180$ et $572 - 275 = 297$."
+            "type": "true_false",
+            "prompt": "Le nombre $572$ a une somme de chiffres égale à $14$, augmente de $180$ quand on permute ses chiffres des dizaines et des centaines, et diminue de $297$ quand on permute ses chiffres des unités et des centaines.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $5 + 7 + 2 = 14$, $752 - 572 = 180$ et $572 - 275 = 297$."
           }
         }
       ],
       "exercises": [
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p07_q1",
-          "type": "mcq",
-          "prompt": "Un fermier élève $x$ canards, $y$ lapins et $z$ dromadaires. Il compte $46$ têtes en tout. Quelle équation traduit ce comptage ?",
-          "options": [
-            "$2x + 4y + z = 46$",
-            "$y + z = 46$",
-            "$x + y + z = 46$",
-            "$x + 2y + z = 46$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Chaque animal a une seule tête : le nombre de têtes est $x + y + z$, d'où $x + y + z = 46$."
+          "type": "fill_words",
+          "prompt": "Un fermier élève $x$ canards, $y$ lapins et $z$ dromadaires et compte $46$ têtes. Ce comptage se traduit par l'équation ___ $= 46$.",
+          "options": ["$x + y + z$","$2x + 4y + z$","$y + z$","$x + 2y + z$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Chaque animal a une seule tête : $x + y + z = 46$."
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p07_q2",
@@ -1684,16 +1484,11 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p07_q5",
-          "type": "mcq",
-          "prompt": "Le passage de la parabole $y = ax^2 + bx + c$ par le point $A(1 ; 0)$ donne l’équation :",
-          "options": [
-            "$a + b + c = 0$",
-            "$4a + 2b + c = 0$",
-            "$a + b + c = 1$",
-            "$a + 2b + 3c = 0$"
-          ],
+          "type": "fill_words",
+          "prompt": "Le passage de la parabole $y = ax^2 + bx + c$ par le point $A(1 ; 0)$ donne l'équation ___.",
+          "options": ["$a + b + c = 0$","$4a + 2b + c = 0$","$a + b + c = 1$"],
           "correctAnswerIndex": 0,
-          "explanation": "On remplace $x$ par $1$ et $y$ par $0$ : $a + b + c = 0$ (exercice de la leçon)."
+          "explanation": "On remplace $x$ par $1$ et $y$ par $0$ : $a + b + c = 0$."
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p07_q6",
@@ -1710,16 +1505,11 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p07_q7",
-          "type": "mcq",
-          "prompt": "Un nombre de trois chiffres a une somme de chiffres égale à $14$ ; il augmente de $180$ quand on permute ses chiffres des dizaines et des centaines, et diminue de $297$ quand on permute ses chiffres des unités et des centaines. Ce nombre est :",
-          "options": [
-            "$275$",
-            "$527$",
-            "$572$",
-            "$752$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Les chiffres sont $5$ centaines, $7$ dizaines et $2$ unités : $572$ ; en effet $752 - 572 = 180$ et $572 - 275 = 297$."
+          "type": "true_false",
+          "prompt": "Le nombre $572$ a une somme de chiffres égale à $14$, augmente de $180$ quand on permute ses chiffres des dizaines et des centaines, et diminue de $297$ quand on permute ses chiffres des unités et des centaines.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $5 + 7 + 2 = 14$, $752 - 572 = 180$ et $572 - 275 = 297$."
         }
       ]
     }

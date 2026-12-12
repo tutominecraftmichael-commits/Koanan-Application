@@ -46,16 +46,11 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "paragraphText": "• Définition : $f$ est paire lorsque, pour tout $x \\in D_f$, on a $-x \\in D_f$ et $f(-x) = f(x)$.\nLes deux conditions doivent être vérifiées ensemble.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p01_q1",
-            "type": "mcq",
-            "prompt": "Une fonction $f$ est paire si, pour tout $x \\in D_f$ :",
-            "options": [
-              "$-x \\in D_f$ et $f(-x) = -f(x)$",
-              "$-x \\in D_f$ et $f(-x) = f(x)$",
-              "$f(0) = 0$",
-              "$x + 1 \\in D_f$ et $f(x + 1) = f(x)$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "C’est la définition de la leçon : symétrie de $D_f$ par rapport à $0$ et égalité $f(-x) = f(x)$."
+            "type": "fill_words",
+            "prompt": "Une fonction $f$ est paire si, pour tout $x \\in D_f$, $-x \\in D_f$ et $f(-x)$ = ___.",
+            "options": ["$f(x)$","$-f(x)$","$0$","$f(x + 1)$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Fonction paire : $f(-x) = f(x)$ ; sa courbe est symétrique par rapport à l'axe des ordonnées."
           }
         },
         {
@@ -109,16 +104,11 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "paragraphText": "• Propriété : $f$ est paire si et seulement si la droite $(OJ)$, l’axe des ordonnées, est un axe de symétrie de $(C_f)$ dans un repère orthogonal.\nSur un graphique, on vérifie donc que la moitié gauche de la courbe est le reflet de la moitié droite par rapport à l’axe des ordonnées.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p01_q4",
-            "type": "mcq",
-            "prompt": "Si la représentation graphique de $f$ admet la droite $(OJ)$ comme axe de symétrie, alors $f$ est :",
-            "options": [
-              "Impaire",
-              "Périodique",
-              "Paire",
-              "Ni paire ni impaire"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Par la propriété d’interprétation graphique, cette symétrie axiale caractérise les fonctions paires."
+            "type": "fill_words",
+            "prompt": "Si la représentation graphique de $f$ admet la droite $(OJ)$ comme axe de symétrie, alors $f$ est ___.",
+            "options": ["paire","impaire","périodique"],
+            "correctAnswerIndex": 0,
+            "explanation": "La symétrie par rapport à l'axe des ordonnées caractérise une fonction paire."
           }
         },
         {
@@ -130,16 +120,11 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "paragraphText": "• Piège : pour $f(x) = \\frac{x^2}{x - 1}$, l’ensemble de définition est $\\mathbb{R}$ privé de $1$, qui n’est pas symétrique par rapport à $0$ car $-1 \\in D_f$ et $1 \\notin D_f$.\nLa fonction n’est alors ni paire ni impaire, sans même calculer $f(-x)$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p01_q5",
-            "type": "mcq",
-            "prompt": "Si $D_f$ n’est pas symétrique par rapport à $0$, la fonction $f$ est :",
-            "options": [
-              "Forcément paire",
-              "Forcément impaire",
-              "Ni paire ni impaire",
-              "Périodique"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "La symétrie de $D_f$ par rapport à $0$ est une condition nécessaire de la parité comme de l’imparité."
+            "type": "true_false",
+            "prompt": "Si $D_f$ n'est pas symétrique par rapport à $0$, la fonction $f$ n'est ni paire ni impaire.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : la parité exige que $-x \\in D_f$ pour tout $x \\in D_f$."
           }
         },
         {
@@ -199,16 +184,11 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
       "exercises": [
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p01_q1",
-          "type": "mcq",
-          "prompt": "Une fonction $f$ est paire si, pour tout $x \\in D_f$ :",
-          "options": [
-            "$-x \\in D_f$ et $f(-x) = -f(x)$",
-            "$-x \\in D_f$ et $f(-x) = f(x)$",
-            "$f(0) = 0$",
-            "$x + 1 \\in D_f$ et $f(x + 1) = f(x)$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "C’est la définition de la leçon : symétrie de $D_f$ par rapport à $0$ et égalité $f(-x) = f(x)$."
+          "type": "fill_words",
+          "prompt": "Une fonction $f$ est paire si, pour tout $x \\in D_f$, $-x \\in D_f$ et $f(-x)$ = ___.",
+          "options": ["$f(x)$","$-f(x)$","$0$","$f(x + 1)$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Fonction paire : $f(-x) = f(x)$ ; sa courbe est symétrique par rapport à l'axe des ordonnées."
         },
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p01_q2",
@@ -238,29 +218,19 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         },
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p01_q4",
-          "type": "mcq",
-          "prompt": "Si la représentation graphique de $f$ admet la droite $(OJ)$ comme axe de symétrie, alors $f$ est :",
-          "options": [
-            "Impaire",
-            "Périodique",
-            "Paire",
-            "Ni paire ni impaire"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Par la propriété d’interprétation graphique, cette symétrie axiale caractérise les fonctions paires."
+          "type": "fill_words",
+          "prompt": "Si la représentation graphique de $f$ admet la droite $(OJ)$ comme axe de symétrie, alors $f$ est ___.",
+          "options": ["paire","impaire","périodique"],
+          "correctAnswerIndex": 0,
+          "explanation": "La symétrie par rapport à l'axe des ordonnées caractérise une fonction paire."
         },
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p01_q5",
-          "type": "mcq",
-          "prompt": "Si $D_f$ n’est pas symétrique par rapport à $0$, la fonction $f$ est :",
-          "options": [
-            "Forcément paire",
-            "Forcément impaire",
-            "Ni paire ni impaire",
-            "Périodique"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "La symétrie de $D_f$ par rapport à $0$ est une condition nécessaire de la parité comme de l’imparité."
+          "type": "true_false",
+          "prompt": "Si $D_f$ n'est pas symétrique par rapport à $0$, la fonction $f$ n'est ni paire ni impaire.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : la parité exige que $-x \\in D_f$ pour tout $x \\in D_f$."
         },
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p01_q6",
@@ -334,16 +304,11 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "paragraphText": "• Définition : $f$ est impaire lorsque, pour tout $x \\in D_f$, on a $-x \\in D_f$ et $f(-x) = -f(x)$.\nLe signe moins devant $f(x)$ distingue l’imparité de la parité.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p02_q1",
-            "type": "mcq",
-            "prompt": "Une fonction $f$ est impaire si, pour tout $x \\in D_f$ :",
-            "options": [
-              "$f(-x) = f(x)$",
-              "$f(-x) = -f(x)$ avec $-x \\in D_f$",
-              "$f(-x) = 0$",
-              "$f(x) = -x$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "C’est la définition de la leçon : $f(-x)$ est l’opposé de $f(x)$, sur un ensemble symétrique par rapport à $0$."
+            "type": "fill_words",
+            "prompt": "Une fonction $f$ est impaire si, pour tout $x \\in D_f$, $-x \\in D_f$ et $f(-x)$ = ___.",
+            "options": ["$-f(x)$","$f(x)$","$0$","$-x$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Fonction impaire : $f(-x) = -f(x)$ ; sa courbe est symétrique par rapport à l'origine."
           }
         },
         {
@@ -397,16 +362,11 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "paragraphText": "• Propriété : $f$ est impaire si et seulement si le point $O$ est un centre de symétrie de $(C_f)$.\nSur un graphique, on vérifie donc que chaque point de la courbe a son symétrique par rapport à l’origine sur la courbe.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p02_q4",
-            "type": "mcq",
-            "prompt": "Si la représentation graphique de $f$ admet le point $O$ comme centre de symétrie, alors $f$ est :",
-            "options": [
-              "Paire",
-              "Impaire",
-              "Constante",
-              "Périodique"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Par la propriété d’interprétation graphique, cette symétrie centrale caractérise les fonctions impaires."
+            "type": "fill_words",
+            "prompt": "Si la représentation graphique de $f$ admet le point $O$ comme centre de symétrie, alors $f$ est ___.",
+            "options": ["impaire","paire","constante"],
+            "correctAnswerIndex": 0,
+            "explanation": "La symétrie par rapport à l'origine caractérise une fonction impaire."
           }
         },
         {
@@ -439,16 +399,11 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "paragraphText": "• Piège : pour $f(x) = x^2 + 4x - 8$, l’ensemble de définition $\\mathbb{R}$ est symétrique par rapport à $0$, mais $f(-x) = x^2 - 4x - 8$.\nCette expression n’est ni $f(x)$ ni $-f(x)$ : la fonction n’est ni paire ni impaire.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p02_q6",
-            "type": "mcq",
-            "prompt": "Pour $f(x) = x^2 + 4x - 8$, la fonction est :",
-            "options": [
-              "Paire",
-              "Impaire",
-              "Ni paire ni impaire",
-              "Les deux à la fois"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "On compare $f(-x) = x^2 - 4x - 8$ à $f(x)$ et à $-f(x)$ : aucune des deux égalités n’est vraie."
+            "type": "true_false",
+            "prompt": "La fonction $f(x) = x^2 + 4x - 8$ est paire.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : $f(-x) = x^2 - 4x - 8$, différent de $f(x)$ et de $-f(x)$ ; $f$ n'est ni paire ni impaire."
           }
         },
         {
@@ -487,16 +442,11 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
       "exercises": [
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p02_q1",
-          "type": "mcq",
-          "prompt": "Une fonction $f$ est impaire si, pour tout $x \\in D_f$ :",
-          "options": [
-            "$f(-x) = f(x)$",
-            "$f(-x) = -f(x)$ avec $-x \\in D_f$",
-            "$f(-x) = 0$",
-            "$f(x) = -x$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "C’est la définition de la leçon : $f(-x)$ est l’opposé de $f(x)$, sur un ensemble symétrique par rapport à $0$."
+          "type": "fill_words",
+          "prompt": "Une fonction $f$ est impaire si, pour tout $x \\in D_f$, $-x \\in D_f$ et $f(-x)$ = ___.",
+          "options": ["$-f(x)$","$f(x)$","$0$","$-x$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Fonction impaire : $f(-x) = -f(x)$ ; sa courbe est symétrique par rapport à l'origine."
         },
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p02_q2",
@@ -526,16 +476,11 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         },
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p02_q4",
-          "type": "mcq",
-          "prompt": "Si la représentation graphique de $f$ admet le point $O$ comme centre de symétrie, alors $f$ est :",
-          "options": [
-            "Paire",
-            "Impaire",
-            "Constante",
-            "Périodique"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Par la propriété d’interprétation graphique, cette symétrie centrale caractérise les fonctions impaires."
+          "type": "fill_words",
+          "prompt": "Si la représentation graphique de $f$ admet le point $O$ comme centre de symétrie, alors $f$ est ___.",
+          "options": ["impaire","paire","constante"],
+          "correctAnswerIndex": 0,
+          "explanation": "La symétrie par rapport à l'origine caractérise une fonction impaire."
         },
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p02_q5",
@@ -552,16 +497,11 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         },
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p02_q6",
-          "type": "mcq",
-          "prompt": "Pour $f(x) = x^2 + 4x - 8$, la fonction est :",
-          "options": [
-            "Paire",
-            "Impaire",
-            "Ni paire ni impaire",
-            "Les deux à la fois"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "On compare $f(-x) = x^2 - 4x - 8$ à $f(x)$ et à $-f(x)$ : aucune des deux égalités n’est vraie."
+          "type": "true_false",
+          "prompt": "La fonction $f(x) = x^2 + 4x - 8$ est paire.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : $f(-x) = x^2 - 4x - 8$, différent de $f(x)$ et de $-f(x)$ ; $f$ n'est ni paire ni impaire."
         },
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p02_relier",
@@ -628,16 +568,11 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "paragraphText": "• Propriété : la droite d’équation $x = a$ est un axe de symétrie de la courbe de $f$ si et seulement si, pour tout $x \\in D_f$, $2a - x \\in D_f$ et $f(2a - x) = f(x)$.\nLe point symétrique de $x$ par rapport à $a$ sur l’axe des abscisses est $2a - x$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p03_q1",
-            "type": "mcq",
-            "prompt": "La droite d’équation $x = a$ est un axe de symétrie de $(C_f)$ si, pour tout $x \\in D_f$ :",
-            "options": [
-              "$f(2a - x) + f(x) = 2a$",
-              "$f(2a - x) = f(x)$ avec $2a - x \\in D_f$",
-              "$f(-x) = f(x)$",
-              "$f(a) = 0$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "C’est la propriété de la leçon pour un axe de symétrie vertical."
+            "type": "fill_words",
+            "prompt": "La droite d'équation $x = a$ est un axe de symétrie de $(C_f)$ si, pour tout $x \\in D_f$, $2a - x \\in D_f$ et $f(2a - x)$ = ___.",
+            "options": ["$f(x)$","$2a$","$-f(x)$","$0$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Les points d'abscisses $x$ et $2a - x$, symétriques par rapport à $x = a$, ont la même image."
           }
         },
         {
@@ -670,16 +605,11 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "paragraphText": "• Propriété : le point $A(a ; b)$ est un centre de symétrie de la courbe de $f$ si et seulement si, pour tout $x \\in D_f$, $2a - x \\in D_f$ et $f(2a - x) + f(x) = 2b$.\nLa somme des deux images vaut le double de l’ordonnée du centre.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p03_q3",
-            "type": "mcq",
-            "prompt": "Le point $A(a ; b)$ est un centre de symétrie de $(C_f)$ si, pour tout $x \\in D_f$ :",
-            "options": [
-              "$f(2a - x) = f(x)$",
-              "$f(2a - x) + f(x) = 2b$ avec $2a - x \\in D_f$",
-              "$f(-x) = -f(x)$",
-              "$f(a) = b$ seulement"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "C’est la propriété de la leçon pour un centre de symétrie."
+            "type": "fill_words",
+            "prompt": "Le point $A(a ; b)$ est un centre de symétrie de $(C_f)$ si, pour tout $x \\in D_f$, $2a - x \\in D_f$ et $f(2a - x) + f(x)$ = ___.",
+            "options": ["$2b$","$b$","$2a$","$0$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Le milieu des points d'abscisses $x$ et $2a - x$ doit être $A$ : la moyenne des ordonnées vaut $b$."
           }
         },
         {
@@ -691,16 +621,11 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "paragraphText": "• Exemple : pour $g(x) = (x - 2)^3 + 3$ et le point $A(2 ; 3)$, on calcule $g(4 - x) + g(x)$.\nComme $(2 - x)^3 = -(x - 2)^3$, les cubes se compensent et la somme vaut $6$, c’est-à-dire $2 \\times 3$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p03_q4",
-            "type": "mcq",
-            "prompt": "Pour $g(x) = (x - 2)^3 + 3$, la somme $g(4 - x) + g(x)$ vaut :",
-            "options": [
-              "$0$",
-              "$3$",
-              "$6$",
-              "$12$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "La somme vaut $6 = 2 \\times 3$ : le point $A(2 ; 3)$ est bien un centre de symétrie."
+            "type": "true_false",
+            "prompt": "Pour $g(x) = (x - 2)^3 + 3$, on a $g(4 - x) + g(x) = 6$ pour tout réel $x$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $(2 - x)^3 = -(x - 2)^3$, donc la somme vaut $3 + 3 = 6$ ; le point $(2 ; 3)$ est centre de symétrie."
           }
         },
         {
@@ -781,16 +706,11 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
       "exercises": [
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p03_q1",
-          "type": "mcq",
-          "prompt": "La droite d’équation $x = a$ est un axe de symétrie de $(C_f)$ si, pour tout $x \\in D_f$ :",
-          "options": [
-            "$f(2a - x) + f(x) = 2a$",
-            "$f(2a - x) = f(x)$ avec $2a - x \\in D_f$",
-            "$f(-x) = f(x)$",
-            "$f(a) = 0$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "C’est la propriété de la leçon pour un axe de symétrie vertical."
+          "type": "fill_words",
+          "prompt": "La droite d'équation $x = a$ est un axe de symétrie de $(C_f)$ si, pour tout $x \\in D_f$, $2a - x \\in D_f$ et $f(2a - x)$ = ___.",
+          "options": ["$f(x)$","$2a$","$-f(x)$","$0$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Les points d'abscisses $x$ et $2a - x$, symétriques par rapport à $x = a$, ont la même image."
         },
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p03_q2",
@@ -807,29 +727,19 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         },
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p03_q3",
-          "type": "mcq",
-          "prompt": "Le point $A(a ; b)$ est un centre de symétrie de $(C_f)$ si, pour tout $x \\in D_f$ :",
-          "options": [
-            "$f(2a - x) = f(x)$",
-            "$f(2a - x) + f(x) = 2b$ avec $2a - x \\in D_f$",
-            "$f(-x) = -f(x)$",
-            "$f(a) = b$ seulement"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "C’est la propriété de la leçon pour un centre de symétrie."
+          "type": "fill_words",
+          "prompt": "Le point $A(a ; b)$ est un centre de symétrie de $(C_f)$ si, pour tout $x \\in D_f$, $2a - x \\in D_f$ et $f(2a - x) + f(x)$ = ___.",
+          "options": ["$2b$","$b$","$2a$","$0$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Le milieu des points d'abscisses $x$ et $2a - x$ doit être $A$ : la moyenne des ordonnées vaut $b$."
         },
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p03_q4",
-          "type": "mcq",
-          "prompt": "Pour $g(x) = (x - 2)^3 + 3$, la somme $g(4 - x) + g(x)$ vaut :",
-          "options": [
-            "$0$",
-            "$3$",
-            "$6$",
-            "$12$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "La somme vaut $6 = 2 \\times 3$ : le point $A(2 ; 3)$ est bien un centre de symétrie."
+          "type": "true_false",
+          "prompt": "Pour $g(x) = (x - 2)^3 + 3$, on a $g(4 - x) + g(x) = 6$ pour tout réel $x$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $(2 - x)^3 = -(x - 2)^3$, donc la somme vaut $3 + 3 = 6$ ; le point $(2 ; 3)$ est centre de symétrie."
         },
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p03_q5",
@@ -938,16 +848,11 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "paragraphText": "• Exemples de la leçon : les fonctions cosinus et sinus sont périodiques de période $2\\pi$.\nLa fonction tangente est périodique de période $\\pi$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p04_q2",
-            "type": "mcq",
-            "prompt": "D’après la leçon, la fonction tangente est périodique de période :",
-            "options": [
-              "$2\\pi$",
-              "$\\pi$",
-              "$\\frac{\\pi}{2}$",
-              "$1$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "La leçon donne $\\pi$ pour la tangente, et $2\\pi$ pour le cosinus et le sinus."
+            "type": "fill_words",
+            "prompt": "La fonction tangente est périodique de période ___.",
+            "options": ["$\\pi$","$2\\pi$","$\\frac{\\pi}{2}$","$1$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\tan(x + \\pi) = \\tan x$ pour tout $x$ où elle est définie."
           }
         },
         {
@@ -980,16 +885,11 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "paragraphText": "• Remarque de la leçon : si $T$ est une période de $f$, alors pour tout entier relatif non nul $k$, $f(x + kT) = f(x)$.\nTout multiple non nul de $T$ est donc encore une période de $f$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p04_q4",
-            "type": "mcq",
-            "prompt": "Si $T$ est une période de $f$ et $k$ un entier relatif non nul, alors :",
-            "options": [
-              "$f(x + kT) = 0$",
-              "$f(x + kT) = f(x)$",
-              "$f(x + kT) = -f(x)$",
-              "$f(x + kT) = k f(x)$"
-            ],
+            "type": "true_false",
+            "prompt": "Si $T$ est une période de $f$ et $k$ un entier relatif non nul, alors $f(x + kT) = k f(x)$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "La remarque de la leçon étend la périodicité à tous les multiples entiers non nuls de $T$."
+            "explanation": "Faux : $f(x + kT) = f(x)$ ; tout multiple non nul d'une période est encore une période."
           }
         },
         {
@@ -1022,16 +922,11 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "paragraphText": "• Exemple : la fonction $f(x) = \\cos\\left(3x - \\frac{\\pi}{5}\\right)$, définie sur $\\mathbb{R}$, est périodique.\nLe calcul donne $f\\left(x + \\frac{2\\pi}{3}\\right) = \\cos\\left(3x - \\frac{\\pi}{5} + 2\\pi\\right) = f(x)$ grâce à la $2\\pi$-périodicité du cosinus.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p04_q6",
-            "type": "mcq",
-            "prompt": "Une période de la fonction $f(x) = \\cos\\left(3x - \\frac{\\pi}{5}\\right)$ est :",
-            "options": [
-              "$\\frac{2\\pi}{3}$",
-              "$2\\pi$",
-              "$3$",
-              "$\\frac{\\pi}{3}$"
-            ],
+            "type": "fill_words",
+            "prompt": "Une période de la fonction $f(x) = \\cos\\left(3x - \\frac{\\pi}{5}\\right)$ est ___.",
+            "options": ["$\\frac{2\\pi}{3}$","$2\\pi$","$3$","$\\frac{\\pi}{3}$"],
             "correctAnswerIndex": 0,
-            "explanation": "Ajouter $\\frac{2\\pi}{3}$ à $x$ ajoute $2\\pi$ à l’argument du cosinus : $f$ est périodique de période $\\frac{2\\pi}{3}$."
+            "explanation": "Pour $\\cos(ax + b)$, une période est $\\frac{2\\pi}{a}$, ici $\\frac{2\\pi}{3}$."
           }
         },
         {
@@ -1083,16 +978,11 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         },
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p04_q2",
-          "type": "mcq",
-          "prompt": "D’après la leçon, la fonction tangente est périodique de période :",
-          "options": [
-            "$2\\pi$",
-            "$\\pi$",
-            "$\\frac{\\pi}{2}$",
-            "$1$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "La leçon donne $\\pi$ pour la tangente, et $2\\pi$ pour le cosinus et le sinus."
+          "type": "fill_words",
+          "prompt": "La fonction tangente est périodique de période ___.",
+          "options": ["$\\pi$","$2\\pi$","$\\frac{\\pi}{2}$","$1$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\tan(x + \\pi) = \\tan x$ pour tout $x$ où elle est définie."
         },
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p04_q3",
@@ -1109,16 +999,11 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         },
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p04_q4",
-          "type": "mcq",
-          "prompt": "Si $T$ est une période de $f$ et $k$ un entier relatif non nul, alors :",
-          "options": [
-            "$f(x + kT) = 0$",
-            "$f(x + kT) = f(x)$",
-            "$f(x + kT) = -f(x)$",
-            "$f(x + kT) = k f(x)$"
-          ],
+          "type": "true_false",
+          "prompt": "Si $T$ est une période de $f$ et $k$ un entier relatif non nul, alors $f(x + kT) = k f(x)$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "La remarque de la leçon étend la périodicité à tous les multiples entiers non nuls de $T$."
+          "explanation": "Faux : $f(x + kT) = f(x)$ ; tout multiple non nul d'une période est encore une période."
         },
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p04_q5",
@@ -1135,16 +1020,11 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         },
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p04_q6",
-          "type": "mcq",
-          "prompt": "Une période de la fonction $f(x) = \\cos\\left(3x - \\frac{\\pi}{5}\\right)$ est :",
-          "options": [
-            "$\\frac{2\\pi}{3}$",
-            "$2\\pi$",
-            "$3$",
-            "$\\frac{\\pi}{3}$"
-          ],
+          "type": "fill_words",
+          "prompt": "Une période de la fonction $f(x) = \\cos\\left(3x - \\frac{\\pi}{5}\\right)$ est ___.",
+          "options": ["$\\frac{2\\pi}{3}$","$2\\pi$","$3$","$\\frac{\\pi}{3}$"],
           "correctAnswerIndex": 0,
-          "explanation": "Ajouter $\\frac{2\\pi}{3}$ à $x$ ajoute $2\\pi$ à l’argument du cosinus : $f$ est périodique de période $\\frac{2\\pi}{3}$."
+          "explanation": "Pour $\\cos(ax + b)$, une période est $\\frac{2\\pi}{a}$, ici $\\frac{2\\pi}{3}$."
         },
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p04_relier",
@@ -1227,16 +1107,11 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "paragraphText": "• Méthode : la division euclidienne donne $f(x) = 2x + 5 + \\frac{4}{x - 1}$ pour $f(x) = \\frac{2x^2 + 3x - 1}{x - 1}$.\nLa partie affine $2x + 5$ fournit le candidat pour l’asymptote, et le reste $\\frac{4}{x - 1}$ tend vers $0$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p05_q2",
-            "type": "mcq",
-            "prompt": "La décomposition de $f(x) = \\frac{2x^2 + 3x - 1}{x - 1}$ est :",
-            "options": [
-              "$f(x) = 2x + 5 + \\frac{4}{x - 1}$",
-              "$f(x) = 2x - 5 + \\frac{4}{x - 1}$",
-              "$f(x) = 2x + 5 + \\frac{-4}{x - 1}$",
-              "$f(x) = x + 5 + \\frac{4}{x - 1}$"
-            ],
+            "type": "fill_words",
+            "prompt": "La fonction $f(x) = \\frac{2x^2 + 3x - 1}{x - 1}$ s'écrit $f(x)$ = ___ $+ \\frac{4}{x - 1}$.",
+            "options": ["$2x + 5$","$2x - 5$","$x + 5$","$2x + 3$"],
             "correctAnswerIndex": 0,
-            "explanation": "C’est le résultat de la division euclidienne de $2x^2 + 3x - 1$ par $x - 1$ : quotient $2x + 5$, reste $4$."
+            "explanation": "$(2x + 5)(x - 1) + 4 = 2x^2 + 3x - 5 + 4 = 2x^2 + 3x - 1$."
           }
         },
         {
@@ -1248,16 +1123,11 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "paragraphText": "• Exemple : pour $f(x) = \\frac{2x^2 + 3x - 1}{x - 1}$, on a $f(x) - (2x + 5) = \\frac{4}{x - 1}$, et $\\lim_{x \\to \\pm\\infty} \\frac{4}{x - 1} = 0$.\nL’asymptote vaut donc aux deux infinis.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p05_q3",
-            "type": "mcq",
-            "prompt": "Pour $f(x) = \\frac{2x^2 + 3x - 1}{x - 1} = 2x + 5 + \\frac{4}{x - 1}$, la droite d’équation $y = 2x + 5$ est asymptote à $(C_f)$ :",
-            "options": [
-              "En $+\\infty$ seulement",
-              "En $-\\infty$ seulement",
-              "En $+\\infty$ et en $-\\infty$",
-              "En aucun des deux"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "L’écart $\\frac{4}{x - 1}$ tend vers $0$ en $+\\infty$ comme en $-\\infty$ : l’asymptote vaut des deux côtés."
+            "type": "fill_words",
+            "prompt": "Pour $f(x) = 2x + 5 + \\frac{4}{x - 1}$, la droite d'équation $y = 2x + 5$ est asymptote à $(C_f)$ en $+\\infty$ et en ___.",
+            "options": ["$-\\infty$","$1$","$0$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\frac{4}{x - 1}$ tend vers $0$ en $+\\infty$ comme en $-\\infty$."
           }
         },
         {
@@ -1290,16 +1160,11 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "paragraphText": "• Étude de position : pour $f(x) = \\frac{x^2 - 3x + 3}{x - 2}$, on a $f(x) - (x - 1) = \\frac{1}{x - 2}$, qui est négatif avant $2$ et positif après $2$.\nSur $]-\\infty ; 2[$, la droite est au-dessus de la courbe ; sur $]2 ; +\\infty[$, la courbe est au-dessus de la droite.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p05_q5",
-            "type": "mcq",
-            "prompt": "Pour $f(x) = \\frac{x^2 - 3x + 3}{x - 2}$, d’asymptote oblique $y = x - 1$, la position de $(C_f)$ par rapport à cette asymptote sur l’intervalle $]2 ; +\\infty[$ est :",
-            "options": [
-              "La courbe est au-dessus de la droite",
-              "La courbe est au-dessous de la droite",
-              "La courbe est confondue avec la droite",
-              "La courbe coupe la droite en tout point"
-            ],
+            "type": "true_false",
+            "prompt": "Pour $f(x) = \\frac{x^2 - 3x + 3}{x - 2} = x - 1 + \\frac{1}{x - 2}$, la courbe est au-dessus de la droite d'équation $y = x - 1$ sur $]2 ; +\\infty[$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "Le reste $\\frac{1}{x - 2}$ est positif après $2$ : la courbe est au-dessus de l’asymptote."
+            "explanation": "Vrai : $f(x) - (x - 1) = \\frac{1}{x - 2} > 0$ pour $x > 2$."
           }
         },
         {
@@ -1372,29 +1237,19 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         },
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p05_q2",
-          "type": "mcq",
-          "prompt": "La décomposition de $f(x) = \\frac{2x^2 + 3x - 1}{x - 1}$ est :",
-          "options": [
-            "$f(x) = 2x + 5 + \\frac{4}{x - 1}$",
-            "$f(x) = 2x - 5 + \\frac{4}{x - 1}$",
-            "$f(x) = 2x + 5 + \\frac{-4}{x - 1}$",
-            "$f(x) = x + 5 + \\frac{4}{x - 1}$"
-          ],
+          "type": "fill_words",
+          "prompt": "La fonction $f(x) = \\frac{2x^2 + 3x - 1}{x - 1}$ s'écrit $f(x)$ = ___ $+ \\frac{4}{x - 1}$.",
+          "options": ["$2x + 5$","$2x - 5$","$x + 5$","$2x + 3$"],
           "correctAnswerIndex": 0,
-          "explanation": "C’est le résultat de la division euclidienne de $2x^2 + 3x - 1$ par $x - 1$ : quotient $2x + 5$, reste $4$."
+          "explanation": "$(2x + 5)(x - 1) + 4 = 2x^2 + 3x - 5 + 4 = 2x^2 + 3x - 1$."
         },
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p05_q3",
-          "type": "mcq",
-          "prompt": "Pour $f(x) = \\frac{2x^2 + 3x - 1}{x - 1} = 2x + 5 + \\frac{4}{x - 1}$, la droite d’équation $y = 2x + 5$ est asymptote à $(C_f)$ :",
-          "options": [
-            "En $+\\infty$ seulement",
-            "En $-\\infty$ seulement",
-            "En $+\\infty$ et en $-\\infty$",
-            "En aucun des deux"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "L’écart $\\frac{4}{x - 1}$ tend vers $0$ en $+\\infty$ comme en $-\\infty$ : l’asymptote vaut des deux côtés."
+          "type": "fill_words",
+          "prompt": "Pour $f(x) = 2x + 5 + \\frac{4}{x - 1}$, la droite d'équation $y = 2x + 5$ est asymptote à $(C_f)$ en $+\\infty$ et en ___.",
+          "options": ["$-\\infty$","$1$","$0$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\frac{4}{x - 1}$ tend vers $0$ en $+\\infty$ comme en $-\\infty$."
         },
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p05_q4",
@@ -1411,16 +1266,11 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         },
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p05_q5",
-          "type": "mcq",
-          "prompt": "Pour $f(x) = \\frac{x^2 - 3x + 3}{x - 2}$, d’asymptote oblique $y = x - 1$, la position de $(C_f)$ par rapport à cette asymptote sur l’intervalle $]2 ; +\\infty[$ est :",
-          "options": [
-            "La courbe est au-dessus de la droite",
-            "La courbe est au-dessous de la droite",
-            "La courbe est confondue avec la droite",
-            "La courbe coupe la droite en tout point"
-          ],
+          "type": "true_false",
+          "prompt": "Pour $f(x) = \\frac{x^2 - 3x + 3}{x - 2} = x - 1 + \\frac{1}{x - 2}$, la courbe est au-dessus de la droite d'équation $y = x - 1$ sur $]2 ; +\\infty[$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Le reste $\\frac{1}{x - 2}$ est positif après $2$ : la courbe est au-dessus de l’asymptote."
+          "explanation": "Vrai : $f(x) - (x - 1) = \\frac{1}{x - 2} > 0$ pour $x > 2$."
         },
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p05_q6",
@@ -1499,16 +1349,11 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "paragraphText": "• Une étude complète suit toujours le même plan : ensemble de définition, symétries éventuelles, limites aux bornes, dérivée, variations et tableau de variation, tangentes éventuelles, puis construction de la courbe.\nChaque étape prépare la suivante : pas de tableau sans le signe de la dérivée.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p06_q1",
-            "type": "mcq",
-            "prompt": "Dans une étude complète, le sens de variation d’une fonction se déduit :",
-            "options": [
-              "De la seule valeur en $0$",
-              "Du signe de la dérivée",
-              "De la parité uniquement",
-              "Du nombre d’asymptotes"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "C’est la démarche constante d’une étude de fonction : on étudie le signe de $f’$ pour obtenir les variations."
+            "type": "fill_words",
+            "prompt": "Dans une étude complète, le sens de variation d'une fonction se déduit du signe de sa ___.",
+            "options": ["dérivée","parité","limite"],
+            "correctAnswerIndex": 0,
+            "explanation": "$f' > 0$ : $f$ croissante ; $f' < 0$ : $f$ décroissante."
           }
         },
         {
@@ -1541,16 +1386,11 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "paragraphText": "• Exemple : pour $f(x) = x^3 - 3x - 1$, la tangente $(T)$ à la courbe au point d’abscisse $0$ a pour équation $y = f(0) + f’(0) \\times x$.\nAvec $f(0) = -1$ et $f’(0) = -3$, on obtient $y = -3x - 1$ ; la position de la courbe par rapport à $(T)$ se lit dans le signe de $f(x) - y = x^3$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p06_q3",
-            "type": "mcq",
-            "prompt": "Pour $f(x) = x^3 - 3x - 1$, une équation de la tangente à la courbe au point d’abscisse $0$ est :",
-            "options": [
-              "$y = 3x - 1$",
-              "$y = -3x + 1$",
-              "$y = -3x - 1$",
-              "$y = x - 1$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "On applique $y = f(0) + f’(0) \\times x$ avec $f(0) = -1$ et $f’(0) = -3$ : $(T) : y = -3x - 1$."
+            "type": "fill_words",
+            "prompt": "Pour $f(x) = x^3 - 3x - 1$, la tangente à la courbe au point d'abscisse $0$ a pour équation $y$ = ___.",
+            "options": ["$-3x - 1$","$3x - 1$","$-3x + 1$","$x - 1$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$f(0) = -1$ et $f'(x) = 3x^2 - 3$, donc $f'(0) = -3$ : $y = -3x - 1$."
           }
         },
         {
@@ -1562,16 +1402,11 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "paragraphText": "• Exemple : pour $f(x) = \\frac{2x - 1}{x + 1}$, la dérivée se calcule comme celle d’un quotient.\nLe numérateur du calcul se simplifie en $2(x + 1) - (2x - 1) = 3$, d’où $f’(x) = \\frac{3}{(x + 1)^2}$.",
           "exercise": {
             "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p06_q4",
-            "type": "mcq",
-            "prompt": "Pour $f(x) = \\frac{2x - 1}{x + 1}$, la dérivée est :",
-            "options": [
-              "$f’(x) = \\frac{1}{(x + 1)^2}$",
-              "$f’(x) = \\frac{3}{(x + 1)^2}$",
-              "$f’(x) = \\frac{-3}{(x + 1)^2}$",
-              "$f’(x) = \\frac{2x}{(x + 1)^2}$"
-            ],
+            "type": "true_false",
+            "prompt": "Pour $f(x) = \\frac{2x - 1}{x + 1}$, la dérivée est $f'(x) = \\frac{-3}{(x + 1)^2}$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "Le numérateur $2(x + 1) - (2x - 1)$ vaut $3$ : $f’(x) = \\frac{3}{(x + 1)^2}$, strictement positive sur le domaine."
+            "explanation": "Faux : $f'(x) = \\frac{2(x + 1) - (2x - 1)}{(x + 1)^2} = \\frac{3}{(x + 1)^2}$."
           }
         },
         {
@@ -1652,16 +1487,11 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
       "exercises": [
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p06_q1",
-          "type": "mcq",
-          "prompt": "Dans une étude complète, le sens de variation d’une fonction se déduit :",
-          "options": [
-            "De la seule valeur en $0$",
-            "Du signe de la dérivée",
-            "De la parité uniquement",
-            "Du nombre d’asymptotes"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "C’est la démarche constante d’une étude de fonction : on étudie le signe de $f’$ pour obtenir les variations."
+          "type": "fill_words",
+          "prompt": "Dans une étude complète, le sens de variation d'une fonction se déduit du signe de sa ___.",
+          "options": ["dérivée","parité","limite"],
+          "correctAnswerIndex": 0,
+          "explanation": "$f' > 0$ : $f$ croissante ; $f' < 0$ : $f$ décroissante."
         },
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p06_q2",
@@ -1678,29 +1508,19 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         },
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p06_q3",
-          "type": "mcq",
-          "prompt": "Pour $f(x) = x^3 - 3x - 1$, une équation de la tangente à la courbe au point d’abscisse $0$ est :",
-          "options": [
-            "$y = 3x - 1$",
-            "$y = -3x + 1$",
-            "$y = -3x - 1$",
-            "$y = x - 1$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "On applique $y = f(0) + f’(0) \\times x$ avec $f(0) = -1$ et $f’(0) = -3$ : $(T) : y = -3x - 1$."
+          "type": "fill_words",
+          "prompt": "Pour $f(x) = x^3 - 3x - 1$, la tangente à la courbe au point d'abscisse $0$ a pour équation $y$ = ___.",
+          "options": ["$-3x - 1$","$3x - 1$","$-3x + 1$","$x - 1$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$f(0) = -1$ et $f'(x) = 3x^2 - 3$, donc $f'(0) = -3$ : $y = -3x - 1$."
         },
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p06_q4",
-          "type": "mcq",
-          "prompt": "Pour $f(x) = \\frac{2x - 1}{x + 1}$, la dérivée est :",
-          "options": [
-            "$f’(x) = \\frac{1}{(x + 1)^2}$",
-            "$f’(x) = \\frac{3}{(x + 1)^2}$",
-            "$f’(x) = \\frac{-3}{(x + 1)^2}$",
-            "$f’(x) = \\frac{2x}{(x + 1)^2}$"
-          ],
+          "type": "true_false",
+          "prompt": "Pour $f(x) = \\frac{2x - 1}{x + 1}$, la dérivée est $f'(x) = \\frac{-3}{(x + 1)^2}$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "Le numérateur $2(x + 1) - (2x - 1)$ vaut $3$ : $f’(x) = \\frac{3}{(x + 1)^2}$, strictement positive sur le domaine."
+          "explanation": "Faux : $f'(x) = \\frac{2(x + 1) - (2x - 1)}{(x + 1)^2} = \\frac{3}{(x + 1)^2}$."
         },
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p06_q5",
