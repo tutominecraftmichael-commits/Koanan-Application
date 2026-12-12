@@ -41,16 +41,15 @@ export const MATHS_2DC_GEO_L12_HOMOTHETIE: CurriculumChapter = {
           "paragraphText": "$h(\\Omega;k)(M)=M'$ signifie $\\overrightarrow{\\Omega M'}=k\\,\\overrightarrow{\\Omega M}$ : on part toujours du centre $\\Omega$.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l12_homothetie_p01_q1",
-            "type": "mcq",
-            "prompt": "$h(\\Omega;k)(M)=M'$ signifie :",
+            "type": "fill_words",
+            "prompt": "$h(\\Omega;k)(M)=M'$ signifie $\\overrightarrow{\\Omega M'}=$ ___.",
             "options": [
-              "$\\overrightarrow{\\Omega M}=k\\,\\overrightarrow{\\Omega M'}$",
-              "$\\overrightarrow{MM'}=k\\,\\overrightarrow{\\Omega M}$",
-              "$\\overrightarrow{\\Omega M'}=k\\,\\overrightarrow{\\Omega M}$",
-              "$\\overrightarrow{\\Omega M'}=\\overrightarrow{\\Omega M}+k$"
+              "$k\\,\\overrightarrow{\\Omega M}$",
+              "$\\overrightarrow{\\Omega M}+k$",
+              "$k\\,\\overrightarrow{MM'}$"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le vecteur qui va du centre à l'image vaut $k$ fois celui qui va du centre au point."
+            "correctAnswerIndex": 0,
+            "explanation": "Le vecteur du centre à l'image est $k$ fois le vecteur du centre au point."
           }
         },
         {
@@ -104,16 +103,15 @@ export const MATHS_2DC_GEO_L12_HOMOTHETIE: CurriculumChapter = {
           "paragraphText": "Si $k=1$ : $\\overrightarrow{\\Omega M'}=\\overrightarrow{\\Omega M}$, donc $M'=M$ pour tout point $M$.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l12_homothetie_p01_q4",
-            "type": "mcq",
-            "prompt": "Qu'est-ce que l'homothétie de rapport $1$ ?",
+            "type": "fill_words",
+            "prompt": "L'homothétie de rapport $1$ est ___ : aucun point ne bouge.",
             "options": [
-              "Une symétrie centrale",
-              "L'identité : rien ne bouge",
-              "Une translation",
-              "Une rotation d'un demi-tour"
+              "l'identité",
+              "une translation",
+              "une rotation"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "Chaque point est sa propre image."
+            "correctAnswerIndex": 0,
+            "explanation": "$\\overrightarrow{\\Omega M'}=\\overrightarrow{\\Omega M}$, donc $M'=M$."
           }
         },
         {
@@ -125,16 +123,14 @@ export const MATHS_2DC_GEO_L12_HOMOTHETIE: CurriculumChapter = {
           "paragraphText": "Si $k=-1$ : $\\overrightarrow{OM'}=-\\overrightarrow{OM}$, donc $O$ est le milieu de $[MM']$.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l12_homothetie_p01_q5",
-            "type": "mcq",
-            "prompt": "L'homothétie $h(O;-1)$ est :",
+            "type": "true_false",
+            "prompt": "L'homothétie $h(O;-1)$ est la symétrie de centre $O$.",
             "options": [
-              "l'identité du plan",
-              "la symétrie de centre $O$",
-              "une homothétie qui agrandit",
-              "une projection sur $O$"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "$O$ est le milieu de chaque segment $[MM']$."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $\\overrightarrow{OM'}=-\\overrightarrow{OM}$, donc $O$ est le milieu de $[MM']$."
           }
         },
         {
@@ -183,16 +179,15 @@ export const MATHS_2DC_GEO_L12_HOMOTHETIE: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_c_maths_geometrie_l12_homothetie_p01_q1",
-          "type": "mcq",
-          "prompt": "$h(\\Omega;k)(M)=M'$ signifie :",
+          "type": "fill_words",
+          "prompt": "$h(\\Omega;k)(M)=M'$ signifie $\\overrightarrow{\\Omega M'}=$ ___.",
           "options": [
-            "$\\overrightarrow{\\Omega M}=k\\,\\overrightarrow{\\Omega M'}$",
-            "$\\overrightarrow{MM'}=k\\,\\overrightarrow{\\Omega M}$",
-            "$\\overrightarrow{\\Omega M'}=k\\,\\overrightarrow{\\Omega M}$",
-            "$\\overrightarrow{\\Omega M'}=\\overrightarrow{\\Omega M}+k$"
+            "$k\\,\\overrightarrow{\\Omega M}$",
+            "$\\overrightarrow{\\Omega M}+k$",
+            "$k\\,\\overrightarrow{MM'}$"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le vecteur qui va du centre à l'image vaut $k$ fois celui qui va du centre au point."
+          "correctAnswerIndex": 0,
+          "explanation": "Le vecteur du centre à l'image est $k$ fois le vecteur du centre au point."
         },
         {
           "id": "seconde_c_maths_geometrie_l12_homothetie_p01_q2",
@@ -222,29 +217,26 @@ export const MATHS_2DC_GEO_L12_HOMOTHETIE: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_l12_homothetie_p01_q4",
-          "type": "mcq",
-          "prompt": "Qu'est-ce que l'homothétie de rapport $1$ ?",
+          "type": "fill_words",
+          "prompt": "L'homothétie de rapport $1$ est ___ : aucun point ne bouge.",
           "options": [
-            "Une symétrie centrale",
-            "L'identité : rien ne bouge",
-            "Une translation",
-            "Une rotation d'un demi-tour"
+            "l'identité",
+            "une translation",
+            "une rotation"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "Chaque point est sa propre image."
+          "correctAnswerIndex": 0,
+          "explanation": "$\\overrightarrow{\\Omega M'}=\\overrightarrow{\\Omega M}$, donc $M'=M$."
         },
         {
           "id": "seconde_c_maths_geometrie_l12_homothetie_p01_q5",
-          "type": "mcq",
-          "prompt": "L'homothétie $h(O;-1)$ est :",
+          "type": "true_false",
+          "prompt": "L'homothétie $h(O;-1)$ est la symétrie de centre $O$.",
           "options": [
-            "l'identité du plan",
-            "la symétrie de centre $O$",
-            "une homothétie qui agrandit",
-            "une projection sur $O$"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "$O$ est le milieu de chaque segment $[MM']$."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $\\overrightarrow{OM'}=-\\overrightarrow{OM}$, donc $O$ est le milieu de $[MM']$."
         },
         {
           "id": "seconde_c_maths_geometrie_l12_homothetie_p01_q6",
@@ -301,16 +293,15 @@ export const MATHS_2DC_GEO_L12_HOMOTHETIE: CurriculumChapter = {
           "paragraphText": "Si $h$, de centre $O$, transforme $M$ en $M'$, alors $\\overrightarrow{OM'}=k\\overrightarrow{OM}$ : les vecteurs sont colinéaires.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l12_homothetie_p02_q1",
-            "type": "mcq",
-            "prompt": "Si $h$ de centre $O$ transforme $M$ en $M'$, alors :",
+            "type": "fill_words",
+            "prompt": "Si une homothétie de centre $O$ transforme $M$ en $M'$, alors $O$, $M$ et $M'$ sont ___.",
             "options": [
-              "$OM=OM'$ dans tous les cas",
-              "$(OM)$ et $(OM')$ sont perpendiculaires",
-              "$O$, $M$ et $M'$ sont alignés",
-              "$M'$ est le milieu de $[OM]$"
+              "alignés",
+              "confondus",
+              "équidistants"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Deux vecteurs colinéaires de même origine $O$ donnent trois points alignés."
+            "correctAnswerIndex": 0,
+            "explanation": "$\\overrightarrow{OM'}=k\\,\\overrightarrow{OM}$ : les vecteurs sont colinéaires."
           }
         },
         {
@@ -343,16 +334,14 @@ export const MATHS_2DC_GEO_L12_HOMOTHETIE: CurriculumChapter = {
           "paragraphText": "Si $k\\neq1$, le seul point $M$ tel que $h(M)=M$ est le centre.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l12_homothetie_p02_q3",
-            "type": "mcq",
-            "prompt": "Combien de points invariants a une homothétie de rapport $k\\neq1$ ?",
+            "type": "true_false",
+            "prompt": "Une homothétie de rapport $k\\neq1$ a une infinité de points invariants.",
             "options": [
-              "Aucun",
-              "Exactement deux",
-              "Un seul : son centre",
-              "Une infinité"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "$\\overrightarrow{\\Omega M}=k\\overrightarrow{\\Omega M}$ avec $k\\neq1$ impose $M=\\Omega$."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : elle n'a qu'un seul point invariant, son centre."
           }
         },
         {
@@ -406,16 +395,15 @@ export const MATHS_2DC_GEO_L12_HOMOTHETIE: CurriculumChapter = {
           "paragraphText": "Pour $k=2$ : $M'$ est sur la demi-droite $[OM)$, deux fois plus loin de $O$ que $M$.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l12_homothetie_p02_q6",
-            "type": "mcq",
-            "prompt": "Où placer $M'=h(O;2)(M)$ ?",
+            "type": "fill_words",
+            "prompt": "Le point $M'=h(O;2)(M)$ est sur la demi-droite $[OM)$, avec $OM'=$ ___.",
             "options": [
-              "Sur $[OM)$, avec $OM'=2\\,OM$",
-              "Au milieu de $[OM]$",
-              "Sur la perpendiculaire à $(OM)$ en $O$",
-              "De l'autre côté de $O$, avec $OM'=OM$"
+              "$2\\,OM$",
+              "$\\dfrac12\\,OM$",
+              "$OM$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "$\\overrightarrow{OM'}=2\\overrightarrow{OM}$ : même sens, longueur double."
+            "explanation": "Le rapport $2$ est positif : même côté que $M$, distance doublée."
           }
         },
         {
@@ -443,16 +431,15 @@ export const MATHS_2DC_GEO_L12_HOMOTHETIE: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_c_maths_geometrie_l12_homothetie_p02_q1",
-          "type": "mcq",
-          "prompt": "Si $h$ de centre $O$ transforme $M$ en $M'$, alors :",
+          "type": "fill_words",
+          "prompt": "Si une homothétie de centre $O$ transforme $M$ en $M'$, alors $O$, $M$ et $M'$ sont ___.",
           "options": [
-            "$OM=OM'$ dans tous les cas",
-            "$(OM)$ et $(OM')$ sont perpendiculaires",
-            "$O$, $M$ et $M'$ sont alignés",
-            "$M'$ est le milieu de $[OM]$"
+            "alignés",
+            "confondus",
+            "équidistants"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Deux vecteurs colinéaires de même origine $O$ donnent trois points alignés."
+          "correctAnswerIndex": 0,
+          "explanation": "$\\overrightarrow{OM'}=k\\,\\overrightarrow{OM}$ : les vecteurs sont colinéaires."
         },
         {
           "id": "seconde_c_maths_geometrie_l12_homothetie_p02_q2",
@@ -469,16 +456,14 @@ export const MATHS_2DC_GEO_L12_HOMOTHETIE: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_l12_homothetie_p02_q3",
-          "type": "mcq",
-          "prompt": "Combien de points invariants a une homothétie de rapport $k\\neq1$ ?",
+          "type": "true_false",
+          "prompt": "Une homothétie de rapport $k\\neq1$ a une infinité de points invariants.",
           "options": [
-            "Aucun",
-            "Exactement deux",
-            "Un seul : son centre",
-            "Une infinité"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "$\\overrightarrow{\\Omega M}=k\\overrightarrow{\\Omega M}$ avec $k\\neq1$ impose $M=\\Omega$."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : elle n'a qu'un seul point invariant, son centre."
         },
         {
           "id": "seconde_c_maths_geometrie_l12_homothetie_p02_q4",
@@ -508,16 +493,15 @@ export const MATHS_2DC_GEO_L12_HOMOTHETIE: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_l12_homothetie_p02_q6",
-          "type": "mcq",
-          "prompt": "Où placer $M'=h(O;2)(M)$ ?",
+          "type": "fill_words",
+          "prompt": "Le point $M'=h(O;2)(M)$ est sur la demi-droite $[OM)$, avec $OM'=$ ___.",
           "options": [
-            "Sur $[OM)$, avec $OM'=2\\,OM$",
-            "Au milieu de $[OM]$",
-            "Sur la perpendiculaire à $(OM)$ en $O$",
-            "De l'autre côté de $O$, avec $OM'=OM$"
+            "$2\\,OM$",
+            "$\\dfrac12\\,OM$",
+            "$OM$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "$\\overrightarrow{OM'}=2\\overrightarrow{OM}$ : même sens, longueur double."
+          "explanation": "Le rapport $2$ est positif : même côté que $M$, distance doublée."
         },
         {
           "id": "seconde_c_maths_geometrie_l12_homothetie_p02_q7",
@@ -624,16 +608,15 @@ export const MATHS_2DC_GEO_L12_HOMOTHETIE: CurriculumChapter = {
           "paragraphText": "Une longueur est positive : $A'B'=|k|\\,AB$.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l12_homothetie_p03_q4",
-            "type": "mcq",
-            "prompt": "$h$ a pour rapport $-3$ et $AB=4$. Combien vaut $A'B'$ ?",
+            "type": "fill_words",
+            "prompt": "Une homothétie a pour rapport $-3$ et $AB=4$. Donc $A'B'=$ ___.",
             "options": [
+              "$12$",
               "$-12$",
-              "$\\dfrac43$",
-              "$7$",
-              "$12$"
+              "$7$"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "$A'B'=|-3|\\times4=12$."
+            "correctAnswerIndex": 0,
+            "explanation": "$A'B'=|k|\\times AB=3\\times4=12$ ; une longueur n'est jamais négative."
           }
         },
         {
@@ -666,16 +649,14 @@ export const MATHS_2DC_GEO_L12_HOMOTHETIE: CurriculumChapter = {
           "paragraphText": "Une homothétie de rapport $k$ multiplie les aires par $k^2$.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l12_homothetie_p03_q6",
-            "type": "mcq",
-            "prompt": "Un triangle a une aire de $6$ cm². Quelle est l'aire de son image par une homothétie de rapport $3$ ?",
+            "type": "true_false",
+            "prompt": "Par une homothétie de rapport $3$, un triangle de $6$ cm² a pour image un triangle de $54$ cm².",
             "options": [
-              "$18$ cm²",
-              "$54$ cm²",
-              "$9$ cm²",
-              "$6$ cm²"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "$6\\times3^2=54$ cm²."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : les aires sont multipliées par $k^2=9$."
           }
         },
         {
@@ -687,16 +668,15 @@ export const MATHS_2DC_GEO_L12_HOMOTHETIE: CurriculumChapter = {
           "paragraphText": "Le signe de $k$ change le sens des vecteurs, jamais le signe d'une longueur.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l12_homothetie_p03_q7",
-            "type": "mcq",
-            "prompt": "$AB=10$ et $h$ a pour rapport $-\\dfrac12$. Combien vaut $A'B'$ ?",
+            "type": "fill_words",
+            "prompt": "Une homothétie a pour rapport $-\\dfrac12$ et $AB=10$. Donc $A'B'=$ ___.",
             "options": [
-              "$-5$",
               "$5$",
-              "$20$",
-              "$10$"
+              "$-5$",
+              "$20$"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "$A'B'=\\left|-\\frac12\\right|\\times10=5$."
+            "correctAnswerIndex": 0,
+            "explanation": "$A'B'=\\dfrac12\\times10=5$."
           }
         }
       ],
@@ -742,16 +722,15 @@ export const MATHS_2DC_GEO_L12_HOMOTHETIE: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_l12_homothetie_p03_q4",
-          "type": "mcq",
-          "prompt": "$h$ a pour rapport $-3$ et $AB=4$. Combien vaut $A'B'$ ?",
+          "type": "fill_words",
+          "prompt": "Une homothétie a pour rapport $-3$ et $AB=4$. Donc $A'B'=$ ___.",
           "options": [
+            "$12$",
             "$-12$",
-            "$\\dfrac43$",
-            "$7$",
-            "$12$"
+            "$7$"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "$A'B'=|-3|\\times4=12$."
+          "correctAnswerIndex": 0,
+          "explanation": "$A'B'=|k|\\times AB=3\\times4=12$ ; une longueur n'est jamais négative."
         },
         {
           "id": "seconde_c_maths_geometrie_l12_homothetie_p03_q5",
@@ -768,29 +747,26 @@ export const MATHS_2DC_GEO_L12_HOMOTHETIE: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_l12_homothetie_p03_q6",
-          "type": "mcq",
-          "prompt": "Un triangle a une aire de $6$ cm². Quelle est l'aire de son image par une homothétie de rapport $3$ ?",
+          "type": "true_false",
+          "prompt": "Par une homothétie de rapport $3$, un triangle de $6$ cm² a pour image un triangle de $54$ cm².",
           "options": [
-            "$18$ cm²",
-            "$54$ cm²",
-            "$9$ cm²",
-            "$6$ cm²"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "$6\\times3^2=54$ cm²."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : les aires sont multipliées par $k^2=9$."
         },
         {
           "id": "seconde_c_maths_geometrie_l12_homothetie_p03_q7",
-          "type": "mcq",
-          "prompt": "$AB=10$ et $h$ a pour rapport $-\\dfrac12$. Combien vaut $A'B'$ ?",
+          "type": "fill_words",
+          "prompt": "Une homothétie a pour rapport $-\\dfrac12$ et $AB=10$. Donc $A'B'=$ ___.",
           "options": [
-            "$-5$",
             "$5$",
-            "$20$",
-            "$10$"
+            "$-5$",
+            "$20$"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "$A'B'=\\left|-\\frac12\\right|\\times10=5$."
+          "correctAnswerIndex": 0,
+          "explanation": "$A'B'=\\dfrac12\\times10=5$."
         }
       ]
     },
@@ -821,16 +797,15 @@ export const MATHS_2DC_GEO_L12_HOMOTHETIE: CurriculumChapter = {
           "paragraphText": "L'image d'une droite par une homothétie est une droite parallèle.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l12_homothetie_p04_q1",
-            "type": "mcq",
-            "prompt": "Quelle est l'image d'une droite $(D)$ par une homothétie ?",
+            "type": "fill_words",
+            "prompt": "Par une homothétie, l'image d'une droite est une droite ___ à elle.",
             "options": [
-              "Une droite parallèle à $(D)$",
-              "Une droite perpendiculaire à $(D)$",
-              "Un cercle passant par le centre",
-              "Un segment de même longueur"
+              "parallèle",
+              "perpendiculaire",
+              "sécante"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Le parallélisme est la marque des homothéties."
+            "explanation": "Elle peut même être confondue avec elle si le centre est sur la droite."
           }
         },
         {
@@ -863,16 +838,14 @@ export const MATHS_2DC_GEO_L12_HOMOTHETIE: CurriculumChapter = {
           "paragraphText": "Si $O\\in(D)$, chaque point de $(D)$ a son image sur $(D)$ : la droite est globalement invariante.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l12_homothetie_p04_q3",
-            "type": "mcq",
-            "prompt": "Si le centre $O$ est sur $(D)$, l'image de $(D)$ est :",
+            "type": "true_false",
+            "prompt": "Si le centre d'une homothétie est sur la droite $(D)$, l'image de $(D)$ est une parallèle distincte de $(D)$.",
             "options": [
-              "une parallèle distincte de $(D)$",
-              "la perpendiculaire à $(D)$ en $O$",
-              "$(D)$ elle-même",
-              "le point $O$ seul"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le point, son image et le centre sont alignés sur $(D)$."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : l'image de $(D)$ est $(D)$ elle-même."
           }
         },
         {
@@ -905,16 +878,15 @@ export const MATHS_2DC_GEO_L12_HOMOTHETIE: CurriculumChapter = {
           "paragraphText": "Rayon de l'image : $|k|\\times r$.\nIci $r=4$ cm et $k=-\\frac54$.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l12_homothetie_p04_q5",
-            "type": "mcq",
-            "prompt": "Un cercle de rayon $r=4$ cm a pour image, par une homothétie de rapport $k=-\\dfrac54$, un cercle de rayon $|k|\\times r$. Quel est le rayon du cercle image ?",
+            "type": "fill_words",
+            "prompt": "Par une homothétie de rapport $-\\dfrac54$, un cercle de rayon $4$ cm a pour image un cercle de rayon ___.",
             "options": [
               "$5$ cm",
               "$-5$ cm",
-              "$\\dfrac{16}{5}$ cm",
-              "$4$ cm"
+              "$3{,}2$ cm"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "$\\frac54\\times4=5$ cm."
+            "explanation": "Rayon image : $|k|\\times r=\\dfrac54\\times4=5$ cm."
           }
         },
         {
@@ -963,16 +935,15 @@ export const MATHS_2DC_GEO_L12_HOMOTHETIE: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_c_maths_geometrie_l12_homothetie_p04_q1",
-          "type": "mcq",
-          "prompt": "Quelle est l'image d'une droite $(D)$ par une homothétie ?",
+          "type": "fill_words",
+          "prompt": "Par une homothétie, l'image d'une droite est une droite ___ à elle.",
           "options": [
-            "Une droite parallèle à $(D)$",
-            "Une droite perpendiculaire à $(D)$",
-            "Un cercle passant par le centre",
-            "Un segment de même longueur"
+            "parallèle",
+            "perpendiculaire",
+            "sécante"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Le parallélisme est la marque des homothéties."
+          "explanation": "Elle peut même être confondue avec elle si le centre est sur la droite."
         },
         {
           "id": "seconde_c_maths_geometrie_l12_homothetie_p04_q2",
@@ -989,16 +960,14 @@ export const MATHS_2DC_GEO_L12_HOMOTHETIE: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_l12_homothetie_p04_q3",
-          "type": "mcq",
-          "prompt": "Si le centre $O$ est sur $(D)$, l'image de $(D)$ est :",
+          "type": "true_false",
+          "prompt": "Si le centre d'une homothétie est sur la droite $(D)$, l'image de $(D)$ est une parallèle distincte de $(D)$.",
           "options": [
-            "une parallèle distincte de $(D)$",
-            "la perpendiculaire à $(D)$ en $O$",
-            "$(D)$ elle-même",
-            "le point $O$ seul"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le point, son image et le centre sont alignés sur $(D)$."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : l'image de $(D)$ est $(D)$ elle-même."
         },
         {
           "id": "seconde_c_maths_geometrie_l12_homothetie_p04_q4",
@@ -1015,16 +984,15 @@ export const MATHS_2DC_GEO_L12_HOMOTHETIE: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_l12_homothetie_p04_q5",
-          "type": "mcq",
-          "prompt": "Un cercle de rayon $r=4$ cm a pour image, par une homothétie de rapport $k=-\\dfrac54$, un cercle de rayon $|k|\\times r$. Quel est le rayon du cercle image ?",
+          "type": "fill_words",
+          "prompt": "Par une homothétie de rapport $-\\dfrac54$, un cercle de rayon $4$ cm a pour image un cercle de rayon ___.",
           "options": [
             "$5$ cm",
             "$-5$ cm",
-            "$\\dfrac{16}{5}$ cm",
-            "$4$ cm"
+            "$3{,}2$ cm"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "$\\frac54\\times4=5$ cm."
+          "explanation": "Rayon image : $|k|\\times r=\\dfrac54\\times4=5$ cm."
         },
         {
           "id": "seconde_c_maths_geometrie_l12_homothetie_p04_q6",
@@ -1081,15 +1049,14 @@ export const MATHS_2DC_GEO_L12_HOMOTHETIE: CurriculumChapter = {
           "paragraphText": "Une homothétie conserve l'alignement, le milieu, le parallélisme, l'orthogonalité et les angles orientés.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l12_homothetie_p05_q1",
-            "type": "mcq",
-            "prompt": "Qu'est-ce qu'une homothétie conserve toujours ?",
+            "type": "fill_words",
+            "prompt": "Une homothétie conserve toujours l'alignement et les ___.",
             "options": [
-              "Les longueurs des segments",
-              "L'alignement et les milieux",
-              "Les aires des figures",
-              "La position de tous les points"
+              "milieux",
+              "longueurs",
+              "aires"
             ],
-            "correctAnswerIndex": 1,
+            "correctAnswerIndex": 0,
             "explanation": "Les longueurs sont multipliées par $|k|$ et les aires par $k^2$."
           }
         },
@@ -1102,16 +1069,15 @@ export const MATHS_2DC_GEO_L12_HOMOTHETIE: CurriculumChapter = {
           "paragraphText": "Un angle orienté a pour image un angle orienté de même mesure.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l12_homothetie_p05_q2",
-            "type": "mcq",
-            "prompt": "Un angle orienté mesure $\\dfrac{\\pi}{3}$. Quelle est la mesure de son image ?",
+            "type": "fill_words",
+            "prompt": "Par une homothétie, un angle orienté de mesure $\\dfrac{\\pi}{3}$ a pour image un angle de mesure ___.",
             "options": [
+              "$\\dfrac{\\pi}{3}$",
               "$\\dfrac{2\\pi}{3}$",
-              "$-\\dfrac{\\pi}{3}$",
-              "$\\dfrac{\\pi}{6}$",
-              "$\\dfrac{\\pi}{3}$"
+              "$-\\dfrac{\\pi}{3}$"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Les angles orientés sont conservés, quel que soit $k$."
+            "correctAnswerIndex": 0,
+            "explanation": "Une homothétie conserve les angles orientés."
           }
         },
         {
@@ -1123,16 +1089,14 @@ export const MATHS_2DC_GEO_L12_HOMOTHETIE: CurriculumChapter = {
           "paragraphText": "Deux droites perpendiculaires ont pour images deux droites perpendiculaires.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l12_homothetie_p05_q3",
-            "type": "mcq",
-            "prompt": "Deux droites perpendiculaires ont pour images :",
+            "type": "true_false",
+            "prompt": "Par une homothétie, deux droites perpendiculaires ont pour images deux droites perpendiculaires.",
             "options": [
-              "deux droites perpendiculaires",
-              "deux droites parallèles",
-              "deux droites confondues",
-              "deux cercles"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "Chaque image est parallèle à sa droite de départ, donc l'angle droit reste."
+            "explanation": "Vrai : l'homothétie conserve les angles, donc l'orthogonalité."
           }
         },
         {
@@ -1223,42 +1187,38 @@ export const MATHS_2DC_GEO_L12_HOMOTHETIE: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_c_maths_geometrie_l12_homothetie_p05_q1",
-          "type": "mcq",
-          "prompt": "Qu'est-ce qu'une homothétie conserve toujours ?",
+          "type": "fill_words",
+          "prompt": "Une homothétie conserve toujours l'alignement et les ___.",
           "options": [
-            "Les longueurs des segments",
-            "L'alignement et les milieux",
-            "Les aires des figures",
-            "La position de tous les points"
+            "milieux",
+            "longueurs",
+            "aires"
           ],
-          "correctAnswerIndex": 1,
+          "correctAnswerIndex": 0,
           "explanation": "Les longueurs sont multipliées par $|k|$ et les aires par $k^2$."
         },
         {
           "id": "seconde_c_maths_geometrie_l12_homothetie_p05_q2",
-          "type": "mcq",
-          "prompt": "Un angle orienté mesure $\\dfrac{\\pi}{3}$. Quelle est la mesure de son image ?",
+          "type": "fill_words",
+          "prompt": "Par une homothétie, un angle orienté de mesure $\\dfrac{\\pi}{3}$ a pour image un angle de mesure ___.",
           "options": [
+            "$\\dfrac{\\pi}{3}$",
             "$\\dfrac{2\\pi}{3}$",
-            "$-\\dfrac{\\pi}{3}$",
-            "$\\dfrac{\\pi}{6}$",
-            "$\\dfrac{\\pi}{3}$"
+            "$-\\dfrac{\\pi}{3}$"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Les angles orientés sont conservés, quel que soit $k$."
+          "correctAnswerIndex": 0,
+          "explanation": "Une homothétie conserve les angles orientés."
         },
         {
           "id": "seconde_c_maths_geometrie_l12_homothetie_p05_q3",
-          "type": "mcq",
-          "prompt": "Deux droites perpendiculaires ont pour images :",
+          "type": "true_false",
+          "prompt": "Par une homothétie, deux droites perpendiculaires ont pour images deux droites perpendiculaires.",
           "options": [
-            "deux droites perpendiculaires",
-            "deux droites parallèles",
-            "deux droites confondues",
-            "deux cercles"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "Chaque image est parallèle à sa droite de départ, donc l'angle droit reste."
+          "explanation": "Vrai : l'homothétie conserve les angles, donc l'orthogonalité."
         },
         {
           "id": "seconde_c_maths_geometrie_l12_homothetie_p05_q4",
@@ -1383,16 +1343,14 @@ export const MATHS_2DC_GEO_L12_HOMOTHETIE: CurriculumChapter = {
           "paragraphText": "Pour « rapport + point + image », on exige $k\\neq1$ et $B\\neq A$.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l12_homothetie_p06_q3",
-            "type": "mcq",
-            "prompt": "$A\\neq B$. Existe-t-il une homothétie de rapport $1$ qui transforme $A$ en $B$ ?",
+            "type": "true_false",
+            "prompt": "Si $A\\neq B$, il existe une homothétie de rapport $1$ qui transforme $A$ en $B$.",
             "options": [
-              "Oui, et une seule",
-              "Non : le rapport $1$ ne déplace aucun point",
-              "Oui, une infinité",
-              "Oui, si $A$ est le centre"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "L'homothétie de rapport $1$ est l'identité : l'image de $A$ est $A$."
+            "explanation": "Faux : l'homothétie de rapport $1$ ne déplace aucun point."
           }
         },
         {
@@ -1404,16 +1362,15 @@ export const MATHS_2DC_GEO_L12_HOMOTHETIE: CurriculumChapter = {
           "paragraphText": "Le centre est aligné avec chaque point et son image.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l12_homothetie_p06_q4",
-            "type": "mcq",
-            "prompt": "Pour trouver le centre de l'homothétie qui envoie $A$ sur $A'$ et $B$ sur $B'$, on trace :",
+            "type": "fill_words",
+            "prompt": "Pour trouver le centre de l'homothétie qui envoie $A$ sur $A'$ et $B$ sur $B'$, on trace $(AA')$ et ___.",
             "options": [
-              "les droites $(AB)$ et $(A'B')$",
-              "les médiatrices de $[AA']$ et $[BB']$",
-              "les droites $(AA')$ et $(BB')$",
-              "le cercle de diamètre $[AA']$"
+              "$(BB')$",
+              "$(AB)$",
+              "$(A'B')$"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le centre est le point commun de $(AA')$ et $(BB')$."
+            "correctAnswerIndex": 0,
+            "explanation": "Le centre est aligné avec chaque point et son image."
           }
         },
         {
@@ -1467,16 +1424,15 @@ export const MATHS_2DC_GEO_L12_HOMOTHETIE: CurriculumChapter = {
           "paragraphText": "Les longueurs sont multipliées par le rapport : $\\dfrac{\\sqrt3}{3}\\times6$.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l12_homothetie_p06_q7",
-            "type": "mcq",
-            "prompt": "Sékou reproduit, avec une homothétie de rapport $\\dfrac{\\sqrt3}{3}$, une étoile formée de deux triangles équilatéraux de côté $6$ cm. Quelle est la longueur des côtés des triangles reproduits ?",
+            "type": "fill_words",
+            "prompt": "Des triangles équilatéraux de côté $6$ cm, reproduits avec une homothétie de rapport $\\dfrac{\\sqrt3}{3}$, ont pour côté ___.",
             "options": [
+              "$2\\sqrt3$ cm",
               "$6\\sqrt3$ cm",
-              "$2$ cm",
-              "$3\\sqrt3$ cm",
-              "$2\\sqrt3$ cm"
+              "$3\\sqrt3$ cm"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "$\\frac{6\\sqrt3}{3}=2\\sqrt3\\approx3{,}46$ cm, ce qui tient dans $4$ cm."
+            "correctAnswerIndex": 0,
+            "explanation": "$6\\times\\dfrac{\\sqrt3}{3}=2\\sqrt3$ cm."
           }
         }
       ],
@@ -1509,29 +1465,26 @@ export const MATHS_2DC_GEO_L12_HOMOTHETIE: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_l12_homothetie_p06_q3",
-          "type": "mcq",
-          "prompt": "$A\\neq B$. Existe-t-il une homothétie de rapport $1$ qui transforme $A$ en $B$ ?",
+          "type": "true_false",
+          "prompt": "Si $A\\neq B$, il existe une homothétie de rapport $1$ qui transforme $A$ en $B$.",
           "options": [
-            "Oui, et une seule",
-            "Non : le rapport $1$ ne déplace aucun point",
-            "Oui, une infinité",
-            "Oui, si $A$ est le centre"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "L'homothétie de rapport $1$ est l'identité : l'image de $A$ est $A$."
+          "explanation": "Faux : l'homothétie de rapport $1$ ne déplace aucun point."
         },
         {
           "id": "seconde_c_maths_geometrie_l12_homothetie_p06_q4",
-          "type": "mcq",
-          "prompt": "Pour trouver le centre de l'homothétie qui envoie $A$ sur $A'$ et $B$ sur $B'$, on trace :",
+          "type": "fill_words",
+          "prompt": "Pour trouver le centre de l'homothétie qui envoie $A$ sur $A'$ et $B$ sur $B'$, on trace $(AA')$ et ___.",
           "options": [
-            "les droites $(AB)$ et $(A'B')$",
-            "les médiatrices de $[AA']$ et $[BB']$",
-            "les droites $(AA')$ et $(BB')$",
-            "le cercle de diamètre $[AA']$"
+            "$(BB')$",
+            "$(AB)$",
+            "$(A'B')$"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le centre est le point commun de $(AA')$ et $(BB')$."
+          "correctAnswerIndex": 0,
+          "explanation": "Le centre est aligné avec chaque point et son image."
         },
         {
           "id": "seconde_c_maths_geometrie_l12_homothetie_p06_q5",
@@ -1561,16 +1514,15 @@ export const MATHS_2DC_GEO_L12_HOMOTHETIE: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_l12_homothetie_p06_q7",
-          "type": "mcq",
-          "prompt": "Sékou reproduit, avec une homothétie de rapport $\\dfrac{\\sqrt3}{3}$, une étoile formée de deux triangles équilatéraux de côté $6$ cm. Quelle est la longueur des côtés des triangles reproduits ?",
+          "type": "fill_words",
+          "prompt": "Des triangles équilatéraux de côté $6$ cm, reproduits avec une homothétie de rapport $\\dfrac{\\sqrt3}{3}$, ont pour côté ___.",
           "options": [
+            "$2\\sqrt3$ cm",
             "$6\\sqrt3$ cm",
-            "$2$ cm",
-            "$3\\sqrt3$ cm",
-            "$2\\sqrt3$ cm"
+            "$3\\sqrt3$ cm"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "$\\frac{6\\sqrt3}{3}=2\\sqrt3\\approx3{,}46$ cm, ce qui tient dans $4$ cm."
+          "correctAnswerIndex": 0,
+          "explanation": "$6\\times\\dfrac{\\sqrt3}{3}=2\\sqrt3$ cm."
         }
       ]
     }

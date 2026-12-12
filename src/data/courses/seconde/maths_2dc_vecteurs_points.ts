@@ -41,16 +41,15 @@ export const MATHS_2DC_GEO_L01_VECTEURS_POINTS: CurriculumChapter = {
           "paragraphText": "Un vecteur non nul est caractérisé par :\n• sa direction ;\n• son sens ;\n• sa longueur.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l01_vecteurs_points_p01_q1",
-            "type": "mcq",
-            "prompt": "Quelles sont les trois caractéristiques d'un vecteur non nul ?",
+            "type": "fill_words",
+            "prompt": "Un vecteur non nul est caractérisé par sa direction, son sens et sa ___.",
             "options": [
-              "Son origine, son milieu et son extrémité",
-              "Son abscisse, son ordonnée et son nom",
-              "Sa direction, son sens et sa longueur",
-              "Sa longueur, sa largeur et son aire"
+              "longueur",
+              "origine",
+              "position"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Deux vecteurs sont égaux quand ces trois caractéristiques sont les mêmes."
+            "correctAnswerIndex": 0,
+            "explanation": "Deux représentants d'un même vecteur peuvent avoir des origines différentes."
           }
         },
         {
@@ -104,16 +103,14 @@ export const MATHS_2DC_GEO_L01_VECTEURS_POINTS: CurriculumChapter = {
           "paragraphText": "Si $\\vec u=\\vec{AB}=\\vec{MN}=\\vec{PQ}$, les couples $(A,B)$, $(M,N)$ et $(P,Q)$ sont des représentants de $\\vec u$.\nUn vecteur a une infinité de représentants.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l01_vecteurs_points_p01_q4",
-            "type": "mcq",
-            "prompt": "Combien de représentants un vecteur non nul possède-t-il ?",
+            "type": "true_false",
+            "prompt": "Un vecteur non nul possède une infinité de représentants.",
             "options": [
-              "Un seul",
-              "Une infinité",
-              "Deux",
-              "Quatre"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "On peut « placer » le vecteur à partir de n'importe quel point."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : on peut le dessiner à partir de n'importe quel point."
           }
         },
         {
@@ -125,16 +122,15 @@ export const MATHS_2DC_GEO_L01_VECTEURS_POINTS: CurriculumChapter = {
           "paragraphText": "$\\vec{AB}=\\vec{DC}$ équivaut à : $ABCD$ est un parallélogramme (éventuellement aplati).\nAttention à l'ordre des lettres.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l01_vecteurs_points_p01_q5",
-            "type": "mcq",
-            "prompt": "$ABCD$ est un parallélogramme. Quelle égalité est vraie ?",
+            "type": "fill_words",
+            "prompt": "$ABCD$ est un parallélogramme, donc $\\vec{AB}=$ ___.",
             "options": [
-              "$\\vec{AB}=\\vec{CD}$",
-              "$\\vec{AB}=\\vec{DC}$",
-              "$\\vec{AB}=\\vec{AD}$",
-              "$\\vec{AC}=\\vec{BD}$"
+              "$\\vec{DC}$",
+              "$\\vec{CD}$",
+              "$\\vec{AD}$"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "$\\vec{CD}$ a le sens contraire : $\\vec{CD}=-\\vec{AB}$."
+            "correctAnswerIndex": 0,
+            "explanation": "Attention à l'ordre des lettres : $\\vec{CD}$ a le sens contraire."
           }
         },
         {
@@ -183,16 +179,15 @@ export const MATHS_2DC_GEO_L01_VECTEURS_POINTS: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_c_maths_geometrie_l01_vecteurs_points_p01_q1",
-          "type": "mcq",
-          "prompt": "Quelles sont les trois caractéristiques d'un vecteur non nul ?",
+          "type": "fill_words",
+          "prompt": "Un vecteur non nul est caractérisé par sa direction, son sens et sa ___.",
           "options": [
-            "Son origine, son milieu et son extrémité",
-            "Son abscisse, son ordonnée et son nom",
-            "Sa direction, son sens et sa longueur",
-            "Sa longueur, sa largeur et son aire"
+            "longueur",
+            "origine",
+            "position"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Deux vecteurs sont égaux quand ces trois caractéristiques sont les mêmes."
+          "correctAnswerIndex": 0,
+          "explanation": "Deux représentants d'un même vecteur peuvent avoir des origines différentes."
         },
         {
           "id": "seconde_c_maths_geometrie_l01_vecteurs_points_p01_q2",
@@ -222,29 +217,26 @@ export const MATHS_2DC_GEO_L01_VECTEURS_POINTS: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_l01_vecteurs_points_p01_q4",
-          "type": "mcq",
-          "prompt": "Combien de représentants un vecteur non nul possède-t-il ?",
+          "type": "true_false",
+          "prompt": "Un vecteur non nul possède une infinité de représentants.",
           "options": [
-            "Un seul",
-            "Une infinité",
-            "Deux",
-            "Quatre"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "On peut « placer » le vecteur à partir de n'importe quel point."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : on peut le dessiner à partir de n'importe quel point."
         },
         {
           "id": "seconde_c_maths_geometrie_l01_vecteurs_points_p01_q5",
-          "type": "mcq",
-          "prompt": "$ABCD$ est un parallélogramme. Quelle égalité est vraie ?",
+          "type": "fill_words",
+          "prompt": "$ABCD$ est un parallélogramme, donc $\\vec{AB}=$ ___.",
           "options": [
-            "$\\vec{AB}=\\vec{CD}$",
-            "$\\vec{AB}=\\vec{DC}$",
-            "$\\vec{AB}=\\vec{AD}$",
-            "$\\vec{AC}=\\vec{BD}$"
+            "$\\vec{DC}$",
+            "$\\vec{CD}$",
+            "$\\vec{AD}$"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "$\\vec{CD}$ a le sens contraire : $\\vec{CD}=-\\vec{AB}$."
+          "correctAnswerIndex": 0,
+          "explanation": "Attention à l'ordre des lettres : $\\vec{CD}$ a le sens contraire."
         },
         {
           "id": "seconde_c_maths_geometrie_l01_vecteurs_points_p01_q6",
@@ -322,16 +314,15 @@ export const MATHS_2DC_GEO_L01_VECTEURS_POINTS: CurriculumChapter = {
           "paragraphText": "$ABC$ est rectangle en $A$, $AB=3$, $AC=4$.\n$\\|\\vec{BC}\\|=BC=\\sqrt{3^2+4^2}=\\sqrt{25}$.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l01_vecteurs_points_p02_q2",
-            "type": "mcq",
-            "prompt": "$ABC$ est rectangle en $A$ avec $AB=3$ et $AC=4$. Que vaut $\\|\\vec{BC}\\|$ ?",
+            "type": "fill_words",
+            "prompt": "$ABC$ est rectangle en $A$, avec $AB=3$ et $AC=4$. Donc $\\|\\vec{BC}\\|=$ ___.",
             "options": [
+              "$5$",
               "$7$",
-              "$1$",
-              "$12$",
-              "$5$"
+              "$1$"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "$\\sqrt{9+16}=\\sqrt{25}=5$. On n'additionne pas les longueurs des côtés."
+            "correctAnswerIndex": 0,
+            "explanation": "Pythagore : $BC^2=9+16=25$."
           }
         },
         {
@@ -406,16 +397,15 @@ export const MATHS_2DC_GEO_L01_VECTEURS_POINTS: CurriculumChapter = {
           "paragraphText": "Si $\\vec v\\neq\\vec 0$, le vecteur $\\dfrac{\\vec v}{\\|\\vec v\\|}$ est unitaire : on divise le vecteur par sa norme.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l01_vecteurs_points_p02_q6",
-            "type": "mcq",
-            "prompt": "$\\|\\vec u\\|=\\sqrt5$. Quel vecteur est unitaire ?",
+            "type": "fill_words",
+            "prompt": "Si $\\|\\vec u\\|=\\sqrt5$, le vecteur ___ est unitaire.",
             "options": [
               "$\\dfrac{1}{\\sqrt5}\\vec u$",
               "$\\sqrt5\\,\\vec u$",
-              "$5\\,\\vec u$",
               "$\\dfrac15\\vec u$"
             ],
             "correctAnswerIndex": 0,
-            "explanation": "$\\left\\|\\dfrac{1}{\\sqrt5}\\vec u\\right\\|=\\dfrac{\\sqrt5}{\\sqrt5}=1$."
+            "explanation": "Sa norme vaut $\\dfrac{1}{\\sqrt5}\\times\\sqrt5=1$."
           }
         },
         {
@@ -427,16 +417,14 @@ export const MATHS_2DC_GEO_L01_VECTEURS_POINTS: CurriculumChapter = {
           "paragraphText": "Deux vecteurs de même norme ne sont pas forcément égaux : ils peuvent avoir des directions ou des sens différents.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l01_vecteurs_points_p02_q7",
-            "type": "mcq",
-            "prompt": "$\\|\\vec u\\|=\\|\\vec v\\|$. Peut-on conclure que $\\vec u=\\vec v$ ?",
+            "type": "true_false",
+            "prompt": "Si $\\|\\vec u\\|=\\|\\vec v\\|$, alors $\\vec u=\\vec v$.",
             "options": [
-              "Oui, toujours",
-              "Non, leurs directions ou leurs sens peuvent différer",
-              "Oui, si leur norme vaut $1$",
-              "Non, deux vecteurs ne sont jamais égaux"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "Exemple : $\\vec u$ et $-\\vec u$ ont la même norme mais ne sont pas égaux."
+            "explanation": "Faux : leurs directions ou leurs sens peuvent être différents."
           }
         }
       ],
@@ -456,16 +444,15 @@ export const MATHS_2DC_GEO_L01_VECTEURS_POINTS: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_l01_vecteurs_points_p02_q2",
-          "type": "mcq",
-          "prompt": "$ABC$ est rectangle en $A$ avec $AB=3$ et $AC=4$. Que vaut $\\|\\vec{BC}\\|$ ?",
+          "type": "fill_words",
+          "prompt": "$ABC$ est rectangle en $A$, avec $AB=3$ et $AC=4$. Donc $\\|\\vec{BC}\\|=$ ___.",
           "options": [
+            "$5$",
             "$7$",
-            "$1$",
-            "$12$",
-            "$5$"
+            "$1$"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "$\\sqrt{9+16}=\\sqrt{25}=5$. On n'additionne pas les longueurs des côtés."
+          "correctAnswerIndex": 0,
+          "explanation": "Pythagore : $BC^2=9+16=25$."
         },
         {
           "id": "seconde_c_maths_geometrie_l01_vecteurs_points_p02_q3",
@@ -508,29 +495,26 @@ export const MATHS_2DC_GEO_L01_VECTEURS_POINTS: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_l01_vecteurs_points_p02_q6",
-          "type": "mcq",
-          "prompt": "$\\|\\vec u\\|=\\sqrt5$. Quel vecteur est unitaire ?",
+          "type": "fill_words",
+          "prompt": "Si $\\|\\vec u\\|=\\sqrt5$, le vecteur ___ est unitaire.",
           "options": [
             "$\\dfrac{1}{\\sqrt5}\\vec u$",
             "$\\sqrt5\\,\\vec u$",
-            "$5\\,\\vec u$",
             "$\\dfrac15\\vec u$"
           ],
           "correctAnswerIndex": 0,
-          "explanation": "$\\left\\|\\dfrac{1}{\\sqrt5}\\vec u\\right\\|=\\dfrac{\\sqrt5}{\\sqrt5}=1$."
+          "explanation": "Sa norme vaut $\\dfrac{1}{\\sqrt5}\\times\\sqrt5=1$."
         },
         {
           "id": "seconde_c_maths_geometrie_l01_vecteurs_points_p02_q7",
-          "type": "mcq",
-          "prompt": "$\\|\\vec u\\|=\\|\\vec v\\|$. Peut-on conclure que $\\vec u=\\vec v$ ?",
+          "type": "true_false",
+          "prompt": "Si $\\|\\vec u\\|=\\|\\vec v\\|$, alors $\\vec u=\\vec v$.",
           "options": [
-            "Oui, toujours",
-            "Non, leurs directions ou leurs sens peuvent différer",
-            "Oui, si leur norme vaut $1$",
-            "Non, deux vecteurs ne sont jamais égaux"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "Exemple : $\\vec u$ et $-\\vec u$ ont la même norme mais ne sont pas égaux."
+          "explanation": "Faux : leurs directions ou leurs sens peuvent être différents."
         }
       ]
     },
@@ -582,16 +566,15 @@ export const MATHS_2DC_GEO_L01_VECTEURS_POINTS: CurriculumChapter = {
           "paragraphText": "La relation de Chasles s'applique à plusieurs vecteurs : $\\vec{MA}+\\vec{AN}+\\vec{NP}=\\vec{MP}$.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l01_vecteurs_points_p03_q2",
-            "type": "mcq",
-            "prompt": "Simplifie $\\vec{MA}+\\vec{AN}+\\vec{NP}$.",
+            "type": "fill_words",
+            "prompt": "D'après la relation de Chasles, $\\vec{MA}+\\vec{AN}+\\vec{NP}=$ ___.",
             "options": [
+              "$\\vec{MP}$",
               "$\\vec{PM}$",
-              "$\\vec{MN}$",
-              "$\\vec{AP}$",
-              "$\\vec{MP}$"
+              "$\\vec{AP}$"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "$M\\to A\\to N\\to P$ : on va de $M$ à $P$."
+            "correctAnswerIndex": 0,
+            "explanation": "On enchaîne $M\\to A\\to N\\to P$."
           }
         },
         {
@@ -603,16 +586,15 @@ export const MATHS_2DC_GEO_L01_VECTEURS_POINTS: CurriculumChapter = {
           "paragraphText": "La norme de $\\lambda\\vec u$ est $|\\lambda|\\,\\|\\vec u\\|$.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l01_vecteurs_points_p03_q3",
-            "type": "mcq",
-            "prompt": "$\\|\\vec u\\|=3$. Quelle est la norme de $-2\\vec u$ ?",
+            "type": "fill_words",
+            "prompt": "Si $\\|\\vec u\\|=3$, alors $\\|-2\\vec u\\|=$ ___.",
             "options": [
-              "$-6$",
-              "$1$",
               "$6$",
-              "$5$"
+              "$-6$",
+              "$1$"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "$|-2|\\times 3=6$ : une norme est toujours positive."
+            "correctAnswerIndex": 0,
+            "explanation": "$\\|\\lambda\\vec u\\|=|\\lambda|\\times\\|\\vec u\\|=2\\times3$."
           }
         },
         {
@@ -624,16 +606,14 @@ export const MATHS_2DC_GEO_L01_VECTEURS_POINTS: CurriculumChapter = {
           "paragraphText": "• Si $\\lambda>0$ : $\\lambda\\vec u$ a le sens de $\\vec u$.\n• Si $\\lambda<0$ : $\\lambda\\vec u$ a le sens contraire.\nDans les deux cas, la direction est celle de $\\vec u$.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l01_vecteurs_points_p03_q4",
-            "type": "mcq",
-            "prompt": "Si $\\lambda<0$, quel est le sens de $\\lambda\\vec u$ ?",
+            "type": "true_false",
+            "prompt": "Si $\\lambda<0$, le vecteur $\\lambda\\vec u$ a le sens contraire de celui de $\\vec u$.",
             "options": [
-              "Le même sens que $\\vec u$",
-              "Un sens perpendiculaire à $\\vec u$",
-              "Aucun sens",
-              "Le sens contraire de celui de $\\vec u$"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Multiplier par un nombre négatif retourne le vecteur."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : il garde la même direction."
           }
         },
         {
@@ -716,42 +696,38 @@ export const MATHS_2DC_GEO_L01_VECTEURS_POINTS: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_l01_vecteurs_points_p03_q2",
-          "type": "mcq",
-          "prompt": "Simplifie $\\vec{MA}+\\vec{AN}+\\vec{NP}$.",
+          "type": "fill_words",
+          "prompt": "D'après la relation de Chasles, $\\vec{MA}+\\vec{AN}+\\vec{NP}=$ ___.",
           "options": [
+            "$\\vec{MP}$",
             "$\\vec{PM}$",
-            "$\\vec{MN}$",
-            "$\\vec{AP}$",
-            "$\\vec{MP}$"
+            "$\\vec{AP}$"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "$M\\to A\\to N\\to P$ : on va de $M$ à $P$."
+          "correctAnswerIndex": 0,
+          "explanation": "On enchaîne $M\\to A\\to N\\to P$."
         },
         {
           "id": "seconde_c_maths_geometrie_l01_vecteurs_points_p03_q3",
-          "type": "mcq",
-          "prompt": "$\\|\\vec u\\|=3$. Quelle est la norme de $-2\\vec u$ ?",
+          "type": "fill_words",
+          "prompt": "Si $\\|\\vec u\\|=3$, alors $\\|-2\\vec u\\|=$ ___.",
           "options": [
-            "$-6$",
-            "$1$",
             "$6$",
-            "$5$"
+            "$-6$",
+            "$1$"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "$|-2|\\times 3=6$ : une norme est toujours positive."
+          "correctAnswerIndex": 0,
+          "explanation": "$\\|\\lambda\\vec u\\|=|\\lambda|\\times\\|\\vec u\\|=2\\times3$."
         },
         {
           "id": "seconde_c_maths_geometrie_l01_vecteurs_points_p03_q4",
-          "type": "mcq",
-          "prompt": "Si $\\lambda<0$, quel est le sens de $\\lambda\\vec u$ ?",
+          "type": "true_false",
+          "prompt": "Si $\\lambda<0$, le vecteur $\\lambda\\vec u$ a le sens contraire de celui de $\\vec u$.",
           "options": [
-            "Le même sens que $\\vec u$",
-            "Un sens perpendiculaire à $\\vec u$",
-            "Aucun sens",
-            "Le sens contraire de celui de $\\vec u$"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Multiplier par un nombre négatif retourne le vecteur."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : il garde la même direction."
         },
         {
           "id": "seconde_c_maths_geometrie_l01_vecteurs_points_p03_q5",
@@ -863,16 +839,15 @@ export const MATHS_2DC_GEO_L01_VECTEURS_POINTS: CurriculumChapter = {
           "paragraphText": "Deux vecteurs non nuls sont colinéaires s'ils ont la même direction.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l01_vecteurs_points_p04_q3",
-            "type": "mcq",
-            "prompt": "Quand deux vecteurs non nuls sont-ils colinéaires ?",
+            "type": "fill_words",
+            "prompt": "Deux vecteurs non nuls sont colinéaires quand ils ont la même ___.",
             "options": [
-              "Quand ils ont la même norme",
-              "Quand ils sont perpendiculaires",
-              "Quand ils ont la même direction",
-              "Quand ils ont la même origine"
+              "direction",
+              "norme",
+              "origine"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le sens peut être le même ou contraire."
+            "correctAnswerIndex": 0,
+            "explanation": "Leurs sens peuvent être identiques ou contraires."
           }
         },
         {
@@ -926,15 +901,14 @@ export const MATHS_2DC_GEO_L01_VECTEURS_POINTS: CurriculumChapter = {
           "paragraphText": "Si $\\vec u$ et $\\vec v$ ne sont pas colinéaires, alors $\\lambda\\vec u+\\mu\\vec v=\\vec 0$ impose $\\lambda=\\mu=0$.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l01_vecteurs_points_p04_q6",
-            "type": "mcq",
-            "prompt": "$A$, $B$, $C$ ne sont pas alignés et $\\lambda\\vec{AB}+\\mu\\vec{AC}=\\vec 0$. Que valent $\\lambda$ et $\\mu$ ?",
+            "type": "fill_words",
+            "prompt": "$A$, $B$ et $C$ ne sont pas alignés et $\\lambda\\vec{AB}+\\mu\\vec{AC}=\\vec 0$. Donc $\\lambda=\\mu=$ ___.",
             "options": [
-              "$\\lambda=\\mu=1$",
-              "$\\lambda=-\\mu$, quelconques",
-              "$\\lambda=1$ et $\\mu=-1$",
-              "$\\lambda=\\mu=0$"
+              "$0$",
+              "$1$",
+              "$-1$"
             ],
-            "correctAnswerIndex": 3,
+            "correctAnswerIndex": 0,
             "explanation": "$\\vec{AB}$ et $\\vec{AC}$ ne sont pas colinéaires."
           }
         },
@@ -947,16 +921,14 @@ export const MATHS_2DC_GEO_L01_VECTEURS_POINTS: CurriculumChapter = {
           "paragraphText": "Par convention, le vecteur nul est colinéaire à tout vecteur.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l01_vecteurs_points_p04_q7",
-            "type": "mcq",
-            "prompt": "Le vecteur nul est-il colinéaire à un vecteur $\\vec u$ quelconque ?",
+            "type": "true_false",
+            "prompt": "Le vecteur nul n'est colinéaire à aucun vecteur, car il n'a pas de direction.",
             "options": [
-              "Non, car il n'a pas de direction",
-              "Oui, il est colinéaire à tout vecteur",
-              "Seulement si $\\vec u$ est unitaire",
-              "Seulement si $\\vec u$ est nul"
+              "Vrai",
+              "Faux"
             ],
             "correctAnswerIndex": 1,
-            "explanation": "$\\vec 0=0\\,\\vec u$ : il s'écrit $\\lambda\\vec u$ avec $\\lambda=0$."
+            "explanation": "Faux : par convention, le vecteur nul est colinéaire à tout vecteur ($\\vec 0=0\\,\\vec u$)."
           }
         }
       ],
@@ -989,16 +961,15 @@ export const MATHS_2DC_GEO_L01_VECTEURS_POINTS: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_l01_vecteurs_points_p04_q3",
-          "type": "mcq",
-          "prompt": "Quand deux vecteurs non nuls sont-ils colinéaires ?",
+          "type": "fill_words",
+          "prompt": "Deux vecteurs non nuls sont colinéaires quand ils ont la même ___.",
           "options": [
-            "Quand ils ont la même norme",
-            "Quand ils sont perpendiculaires",
-            "Quand ils ont la même direction",
-            "Quand ils ont la même origine"
+            "direction",
+            "norme",
+            "origine"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le sens peut être le même ou contraire."
+          "correctAnswerIndex": 0,
+          "explanation": "Leurs sens peuvent être identiques ou contraires."
         },
         {
           "id": "seconde_c_maths_geometrie_l01_vecteurs_points_p04_q4",
@@ -1028,29 +999,26 @@ export const MATHS_2DC_GEO_L01_VECTEURS_POINTS: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_l01_vecteurs_points_p04_q6",
-          "type": "mcq",
-          "prompt": "$A$, $B$, $C$ ne sont pas alignés et $\\lambda\\vec{AB}+\\mu\\vec{AC}=\\vec 0$. Que valent $\\lambda$ et $\\mu$ ?",
+          "type": "fill_words",
+          "prompt": "$A$, $B$ et $C$ ne sont pas alignés et $\\lambda\\vec{AB}+\\mu\\vec{AC}=\\vec 0$. Donc $\\lambda=\\mu=$ ___.",
           "options": [
-            "$\\lambda=\\mu=1$",
-            "$\\lambda=-\\mu$, quelconques",
-            "$\\lambda=1$ et $\\mu=-1$",
-            "$\\lambda=\\mu=0$"
+            "$0$",
+            "$1$",
+            "$-1$"
           ],
-          "correctAnswerIndex": 3,
+          "correctAnswerIndex": 0,
           "explanation": "$\\vec{AB}$ et $\\vec{AC}$ ne sont pas colinéaires."
         },
         {
           "id": "seconde_c_maths_geometrie_l01_vecteurs_points_p04_q7",
-          "type": "mcq",
-          "prompt": "Le vecteur nul est-il colinéaire à un vecteur $\\vec u$ quelconque ?",
+          "type": "true_false",
+          "prompt": "Le vecteur nul n'est colinéaire à aucun vecteur, car il n'a pas de direction.",
           "options": [
-            "Non, car il n'a pas de direction",
-            "Oui, il est colinéaire à tout vecteur",
-            "Seulement si $\\vec u$ est unitaire",
-            "Seulement si $\\vec u$ est nul"
+            "Vrai",
+            "Faux"
           ],
           "correctAnswerIndex": 1,
-          "explanation": "$\\vec 0=0\\,\\vec u$ : il s'écrit $\\lambda\\vec u$ avec $\\lambda=0$."
+          "explanation": "Faux : par convention, le vecteur nul est colinéaire à tout vecteur ($\\vec 0=0\\,\\vec u$)."
         }
       ]
     },
@@ -1081,16 +1049,14 @@ export const MATHS_2DC_GEO_L01_VECTEURS_POINTS: CurriculumChapter = {
           "paragraphText": "$G$ est le centre de gravité de $ABC$ si et seulement si $\\vec{GA}+\\vec{GB}+\\vec{GC}=\\vec 0$.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l01_vecteurs_points_p05_q1",
-            "type": "mcq",
-            "prompt": "$G$ est le centre de gravité de $ABC$. Que vaut $\\vec{GA}+\\vec{GB}+\\vec{GC}$ ?",
+            "type": "true_false",
+            "prompt": "Si $G$ est le centre de gravité du triangle $ABC$, alors $\\vec{GA}+\\vec{GB}+\\vec{GC}=\\vec 0$.",
             "options": [
-              "$\\vec{AB}$",
-              "$\\vec 0$",
-              "$3\\,\\vec{GA}$",
-              "$\\vec{AG}$"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "C'est la caractérisation vectorielle du centre de gravité."
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c'est la propriété caractéristique du centre de gravité."
           }
         },
         {
@@ -1102,16 +1068,15 @@ export const MATHS_2DC_GEO_L01_VECTEURS_POINTS: CurriculumChapter = {
           "paragraphText": "Si $A'$ est le milieu de $[BC]$, le centre de gravité $G$ vérifie $\\vec{AG}=\\frac23\\vec{AA'}$ (et $\\vec{GA'}=\\frac13\\vec{AA'}$).",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l01_vecteurs_points_p05_q2",
-            "type": "mcq",
-            "prompt": "$A'$ est le milieu de $[BC]$ et $G$ le centre de gravité de $ABC$. Quelle égalité est vraie ?",
+            "type": "fill_words",
+            "prompt": "$A'$ est le milieu de $[BC]$ et $G$ le centre de gravité de $ABC$. Alors $\\vec{AG}=$ ___ $\\vec{AA'}$.",
             "options": [
-              "$\\vec{AG}=\\dfrac13\\vec{AA'}$",
-              "$\\vec{AG}=\\dfrac12\\vec{AA'}$",
-              "$\\vec{AG}=\\vec{AA'}$",
-              "$\\vec{AG}=\\dfrac23\\vec{AA'}$"
+              "$\\dfrac23$",
+              "$\\dfrac13$",
+              "$\\dfrac12$"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "$G$ est situé aux deux tiers de la médiane en partant du sommet."
+            "correctAnswerIndex": 0,
+            "explanation": "Le centre de gravité est aux deux tiers de chaque médiane, en partant du sommet."
           }
         },
         {
@@ -1186,16 +1151,15 @@ export const MATHS_2DC_GEO_L01_VECTEURS_POINTS: CurriculumChapter = {
           "paragraphText": "$B$ a pour abscisse $-1$ et $A$ pour abscisse $4$.\n$\\overline{AB}=x_B-x_A$.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l01_vecteurs_points_p05_q6",
-            "type": "mcq",
-            "prompt": "$A$ a pour abscisse $4$ et $B$ pour abscisse $-1$. Que vaut $\\overline{AB}$ ?",
+            "type": "fill_words",
+            "prompt": "Sur une droite graduée, $A$ a pour abscisse $4$ et $B$ pour abscisse $-1$. Donc $\\overline{AB}=$ ___.",
             "options": [
-              "$5$",
-              "$-3$",
               "$-5$",
-              "$3$"
+              "$5$",
+              "$-3$"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "$-1-4=-5$ : on va de $A$ vers $B$, dans le sens négatif."
+            "correctAnswerIndex": 0,
+            "explanation": "$\\overline{AB}=x_B-x_A=-1-4=-5$."
           }
         },
         {
@@ -1223,29 +1187,26 @@ export const MATHS_2DC_GEO_L01_VECTEURS_POINTS: CurriculumChapter = {
       "exercises": [
         {
           "id": "seconde_c_maths_geometrie_l01_vecteurs_points_p05_q1",
-          "type": "mcq",
-          "prompt": "$G$ est le centre de gravité de $ABC$. Que vaut $\\vec{GA}+\\vec{GB}+\\vec{GC}$ ?",
+          "type": "true_false",
+          "prompt": "Si $G$ est le centre de gravité du triangle $ABC$, alors $\\vec{GA}+\\vec{GB}+\\vec{GC}=\\vec 0$.",
           "options": [
-            "$\\vec{AB}$",
-            "$\\vec 0$",
-            "$3\\,\\vec{GA}$",
-            "$\\vec{AG}$"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "C'est la caractérisation vectorielle du centre de gravité."
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c'est la propriété caractéristique du centre de gravité."
         },
         {
           "id": "seconde_c_maths_geometrie_l01_vecteurs_points_p05_q2",
-          "type": "mcq",
-          "prompt": "$A'$ est le milieu de $[BC]$ et $G$ le centre de gravité de $ABC$. Quelle égalité est vraie ?",
+          "type": "fill_words",
+          "prompt": "$A'$ est le milieu de $[BC]$ et $G$ le centre de gravité de $ABC$. Alors $\\vec{AG}=$ ___ $\\vec{AA'}$.",
           "options": [
-            "$\\vec{AG}=\\dfrac13\\vec{AA'}$",
-            "$\\vec{AG}=\\dfrac12\\vec{AA'}$",
-            "$\\vec{AG}=\\vec{AA'}$",
-            "$\\vec{AG}=\\dfrac23\\vec{AA'}$"
+            "$\\dfrac23$",
+            "$\\dfrac13$",
+            "$\\dfrac12$"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "$G$ est situé aux deux tiers de la médiane en partant du sommet."
+          "correctAnswerIndex": 0,
+          "explanation": "Le centre de gravité est aux deux tiers de chaque médiane, en partant du sommet."
         },
         {
           "id": "seconde_c_maths_geometrie_l01_vecteurs_points_p05_q3",
@@ -1288,16 +1249,15 @@ export const MATHS_2DC_GEO_L01_VECTEURS_POINTS: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_l01_vecteurs_points_p05_q6",
-          "type": "mcq",
-          "prompt": "$A$ a pour abscisse $4$ et $B$ pour abscisse $-1$. Que vaut $\\overline{AB}$ ?",
+          "type": "fill_words",
+          "prompt": "Sur une droite graduée, $A$ a pour abscisse $4$ et $B$ pour abscisse $-1$. Donc $\\overline{AB}=$ ___.",
           "options": [
-            "$5$",
-            "$-3$",
             "$-5$",
-            "$3$"
+            "$5$",
+            "$-3$"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "$-1-4=-5$ : on va de $A$ vers $B$, dans le sens négatif."
+          "correctAnswerIndex": 0,
+          "explanation": "$\\overline{AB}=x_B-x_A=-1-4=-5$."
         },
         {
           "id": "seconde_c_maths_geometrie_l01_vecteurs_points_p05_q7",
@@ -1384,16 +1344,15 @@ export const MATHS_2DC_GEO_L01_VECTEURS_POINTS: CurriculumChapter = {
           "paragraphText": "Dans une base orthonormée seulement : si $\\vec u(x\\,;y)$, alors $\\|\\vec u\\|=\\sqrt{x^2+y^2}$.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l01_vecteurs_points_p06_q3",
-            "type": "mcq",
-            "prompt": "Dans une base orthonormée, $\\vec u(-4\\,;2)$. Que vaut $\\|\\vec u\\|$ ?",
+            "type": "fill_words",
+            "prompt": "Dans une base orthonormée, $\\vec u(-4\\,;2)$. Donc $\\|\\vec u\\|=$ ___.",
             "options": [
-              "$\\sqrt{12}$",
               "$2\\sqrt5$",
               "$6$",
-              "$-2\\sqrt5$"
+              "$\\sqrt{12}$"
             ],
-            "correctAnswerIndex": 1,
-            "explanation": "$\\sqrt{(-4)^2+2^2}=\\sqrt{20}=2\\sqrt5$. Attention : $(-4)^2=16$."
+            "correctAnswerIndex": 0,
+            "explanation": "$\\sqrt{16+4}=\\sqrt{20}=2\\sqrt5$."
           }
         },
         {
@@ -1405,16 +1364,15 @@ export const MATHS_2DC_GEO_L01_VECTEURS_POINTS: CurriculumChapter = {
           "paragraphText": "$\\det(\\vec u,\\vec u')=xy'-yx'$ : on fait le « produit en croix » des coordonnées.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l01_vecteurs_points_p06_q4",
-            "type": "mcq",
-            "prompt": "$\\vec u(2\\,;1)$ et $\\vec v(3\\,;2)$. Que vaut $\\det(\\vec u,\\vec v)$ ?",
+            "type": "fill_words",
+            "prompt": "$\\vec u(2\\,;1)$ et $\\vec v(3\\,;2)$. Donc $\\det(\\vec u,\\vec v)=$ ___.",
             "options": [
-              "$7$",
-              "$-1$",
               "$1$",
-              "$0$"
+              "$7$",
+              "$-1$"
             ],
-            "correctAnswerIndex": 2,
-            "explanation": "$2\\times 2-1\\times 3=4-3=1$."
+            "correctAnswerIndex": 0,
+            "explanation": "$2\\times2-1\\times3=1$."
           }
         },
         {
@@ -1426,16 +1384,14 @@ export const MATHS_2DC_GEO_L01_VECTEURS_POINTS: CurriculumChapter = {
           "paragraphText": "• $\\det(\\vec u,\\vec v)=0$ ⇔ $\\vec u$ et $\\vec v$ colinéaires : ils ne forment pas une base.\n• $\\det(\\vec u,\\vec v)\\neq 0$ ⇔ $(\\vec u,\\vec v)$ est une base.",
           "exercise": {
             "id": "seconde_c_maths_geometrie_l01_vecteurs_points_p06_q5",
-            "type": "mcq",
-            "prompt": "$\\det(\\vec u,\\vec v)=0$. Que peut-on dire du couple $(\\vec u,\\vec v)$ ?",
+            "type": "true_false",
+            "prompt": "Si $\\det(\\vec u,\\vec v)=0$, alors $(\\vec u,\\vec v)$ est une base du plan.",
             "options": [
-              "C'est une base orthonormée",
-              "C'est une base quelconque",
-              "Les vecteurs sont perpendiculaires",
-              "Vecteurs colinéaires : ce n'est pas une base"
+              "Vrai",
+              "Faux"
             ],
-            "correctAnswerIndex": 3,
-            "explanation": "Une base exige deux vecteurs non colinéaires, donc un déterminant non nul."
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : les vecteurs sont colinéaires, ce n'est pas une base."
           }
         },
         {
@@ -1510,42 +1466,38 @@ export const MATHS_2DC_GEO_L01_VECTEURS_POINTS: CurriculumChapter = {
         },
         {
           "id": "seconde_c_maths_geometrie_l01_vecteurs_points_p06_q3",
-          "type": "mcq",
-          "prompt": "Dans une base orthonormée, $\\vec u(-4\\,;2)$. Que vaut $\\|\\vec u\\|$ ?",
+          "type": "fill_words",
+          "prompt": "Dans une base orthonormée, $\\vec u(-4\\,;2)$. Donc $\\|\\vec u\\|=$ ___.",
           "options": [
-            "$\\sqrt{12}$",
             "$2\\sqrt5$",
             "$6$",
-            "$-2\\sqrt5$"
+            "$\\sqrt{12}$"
           ],
-          "correctAnswerIndex": 1,
-          "explanation": "$\\sqrt{(-4)^2+2^2}=\\sqrt{20}=2\\sqrt5$. Attention : $(-4)^2=16$."
+          "correctAnswerIndex": 0,
+          "explanation": "$\\sqrt{16+4}=\\sqrt{20}=2\\sqrt5$."
         },
         {
           "id": "seconde_c_maths_geometrie_l01_vecteurs_points_p06_q4",
-          "type": "mcq",
-          "prompt": "$\\vec u(2\\,;1)$ et $\\vec v(3\\,;2)$. Que vaut $\\det(\\vec u,\\vec v)$ ?",
+          "type": "fill_words",
+          "prompt": "$\\vec u(2\\,;1)$ et $\\vec v(3\\,;2)$. Donc $\\det(\\vec u,\\vec v)=$ ___.",
           "options": [
-            "$7$",
-            "$-1$",
             "$1$",
-            "$0$"
+            "$7$",
+            "$-1$"
           ],
-          "correctAnswerIndex": 2,
-          "explanation": "$2\\times 2-1\\times 3=4-3=1$."
+          "correctAnswerIndex": 0,
+          "explanation": "$2\\times2-1\\times3=1$."
         },
         {
           "id": "seconde_c_maths_geometrie_l01_vecteurs_points_p06_q5",
-          "type": "mcq",
-          "prompt": "$\\det(\\vec u,\\vec v)=0$. Que peut-on dire du couple $(\\vec u,\\vec v)$ ?",
+          "type": "true_false",
+          "prompt": "Si $\\det(\\vec u,\\vec v)=0$, alors $(\\vec u,\\vec v)$ est une base du plan.",
           "options": [
-            "C'est une base orthonormée",
-            "C'est une base quelconque",
-            "Les vecteurs sont perpendiculaires",
-            "Vecteurs colinéaires : ce n'est pas une base"
+            "Vrai",
+            "Faux"
           ],
-          "correctAnswerIndex": 3,
-          "explanation": "Une base exige deux vecteurs non colinéaires, donc un déterminant non nul."
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : les vecteurs sont colinéaires, ce n'est pas une base."
         },
         {
           "id": "seconde_c_maths_geometrie_l01_vecteurs_points_p06_q6",
