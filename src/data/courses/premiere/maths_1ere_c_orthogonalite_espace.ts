@@ -62,16 +62,11 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
           "paragraphText": "• Remarque de la leçon : le terme perpendiculaire ne s’utilise que lorsque les droites sont orthogonales et sécantes.\nDeux droites orthogonales ne sont donc pas nécessairement sécantes.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p01_q2",
-            "type": "mcq",
-            "prompt": "Deux droites perpendiculaires sont deux droites :",
-            "options": [
-              "Orthogonales et sécantes",
-              "Orthogonales et parallèles",
-              "Orthogonales sans point commun",
-              "Confondues"
-            ],
+            "type": "fill_words",
+            "prompt": "Deux droites perpendiculaires sont deux droites orthogonales et ___.",
+            "options": ["sécantes","parallèles","confondues","sans point commun"],
             "correctAnswerIndex": 0,
-            "explanation": "La perpendicularité ajoute la rencontre à l’orthogonalité."
+            "explanation": "Des droites perpendiculaires sont orthogonales et se coupent : elles sont sécantes."
           }
         },
         {
@@ -104,16 +99,11 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
           "paragraphText": "• Propriété 1 : si deux droites sont orthogonales, alors toute droite parallèle à l’une est orthogonale à l’autre.\nC’est le principe qui permet de remplacer une droite par une de ses parallèles dans une preuve.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p01_q4",
-            "type": "mcq",
-            "prompt": "Si $(D_1) \\perp (D_2)$ et $(D_3)$ est parallèle à $(D_1)$, alors $(D_3)$ et $(D_2)$ sont :",
-            "options": [
-              "Parallèles",
-              "Sans relation",
-              "Confondues",
-              "Orthogonales"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "La propriété 1 transmet l’orthogonalité par parallélisme."
+            "type": "fill_words",
+            "prompt": "Si $(D_1) \\perp (D_2)$ et si $(D_3)$ est parallèle à $(D_1)$, alors $(D_3)$ et $(D_2)$ sont ___.",
+            "options": ["orthogonales","parallèles","confondues"],
+            "correctAnswerIndex": 0,
+            "explanation": "Une droite parallèle à l'une de deux droites orthogonales est orthogonale à l'autre."
           }
         },
         {
@@ -146,16 +136,11 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
           "paragraphText": "• Remarque de la leçon : dans l’espace, deux droites orthogonales à une même troisième ne sont pas nécessairement parallèles.\nC’est une différence essentielle avec la géométrie plane.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p01_q6",
-            "type": "mcq",
-            "prompt": "Dans l’espace, deux droites orthogonales à une même troisième sont :",
-            "options": [
-              "Toujours parallèles",
-              "Toujours perpendiculaires",
-              "Forcément confondues",
-              "Pas nécessairement parallèles"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "La remarque de la leçon interdit de conclure au parallélisme dans l’espace."
+            "type": "true_false",
+            "prompt": "Dans l'espace, deux droites orthogonales à une même troisième ne sont pas nécessairement parallèles.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : dans un cube $ABCDEFGH$, $(AB)$ et $(AD)$ sont toutes deux orthogonales à $(AE)$, mais elles sont sécantes en $A$."
           }
         },
         {
@@ -207,16 +192,11 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p01_q2",
-          "type": "mcq",
-          "prompt": "Deux droites perpendiculaires sont deux droites :",
-          "options": [
-            "Orthogonales et sécantes",
-            "Orthogonales et parallèles",
-            "Orthogonales sans point commun",
-            "Confondues"
-          ],
+          "type": "fill_words",
+          "prompt": "Deux droites perpendiculaires sont deux droites orthogonales et ___.",
+          "options": ["sécantes","parallèles","confondues","sans point commun"],
           "correctAnswerIndex": 0,
-          "explanation": "La perpendicularité ajoute la rencontre à l’orthogonalité."
+          "explanation": "Des droites perpendiculaires sont orthogonales et se coupent : elles sont sécantes."
         },
         {
           "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p01_q3",
@@ -233,16 +213,11 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p01_q4",
-          "type": "mcq",
-          "prompt": "Si $(D_1) \\perp (D_2)$ et $(D_3)$ est parallèle à $(D_1)$, alors $(D_3)$ et $(D_2)$ sont :",
-          "options": [
-            "Parallèles",
-            "Sans relation",
-            "Confondues",
-            "Orthogonales"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "La propriété 1 transmet l’orthogonalité par parallélisme."
+          "type": "fill_words",
+          "prompt": "Si $(D_1) \\perp (D_2)$ et si $(D_3)$ est parallèle à $(D_1)$, alors $(D_3)$ et $(D_2)$ sont ___.",
+          "options": ["orthogonales","parallèles","confondues"],
+          "correctAnswerIndex": 0,
+          "explanation": "Une droite parallèle à l'une de deux droites orthogonales est orthogonale à l'autre."
         },
         {
           "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p01_q5",
@@ -259,16 +234,11 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p01_q6",
-          "type": "mcq",
-          "prompt": "Dans l’espace, deux droites orthogonales à une même troisième sont :",
-          "options": [
-            "Toujours parallèles",
-            "Toujours perpendiculaires",
-            "Forcément confondues",
-            "Pas nécessairement parallèles"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "La remarque de la leçon interdit de conclure au parallélisme dans l’espace."
+          "type": "true_false",
+          "prompt": "Dans l'espace, deux droites orthogonales à une même troisième ne sont pas nécessairement parallèles.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : dans un cube $ABCDEFGH$, $(AB)$ et $(AD)$ sont toutes deux orthogonales à $(AE)$, mais elles sont sécantes en $A$."
         },
         {
           "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p01_relier",
@@ -324,16 +294,11 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
           "paragraphText": "• Définition : une droite $(D)$ est perpendiculaire à un plan $(P)$ lorsqu’elle est orthogonale à deux droites sécantes contenues dans $(P)$.\nOn note alors $(D) \\perp (P)$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p02_q1",
-            "type": "mcq",
-            "prompt": "Une droite est perpendiculaire à un plan lorsqu’elle est orthogonale à :",
-            "options": [
-              "Une seule droite du plan",
-              "Deux droites parallèles du plan",
-              "Deux droites sécantes contenues dans le plan",
-              "Toutes les droites de l’espace"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Il faut deux droites sécantes du plan, pas une seule et pas deux parallèles."
+            "type": "fill_words",
+            "prompt": "Une droite est perpendiculaire à un plan lorsqu'elle est orthogonale à deux droites ___ de ce plan.",
+            "options": ["sécantes","parallèles","confondues"],
+            "correctAnswerIndex": 0,
+            "explanation": "Il faut deux droites sécantes du plan ; deux droites parallèles ne suffisent pas."
           }
         },
         {
@@ -366,16 +331,11 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
           "paragraphText": "• Propriété 1 : si une droite est perpendiculaire à un plan, alors elle est orthogonale à toute droite incluse dans ce plan.\nC’est l’outil principal pour prouver ensuite une orthogonalité entre deux droites.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p02_q3",
-            "type": "mcq",
-            "prompt": "Si $(D) \\perp (P)$ et $(d)$ est incluse dans $(P)$, alors :",
-            "options": [
-              "$(D)$ est parallèle à $(d)$",
-              "$(D)$ est incluse dans $(P)$",
-              "$(D) \\perp (d)$",
-              "On ne peut rien dire"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "La propriété fondamentale s’applique à toute droite du plan."
+            "type": "true_false",
+            "prompt": "Si $(D) \\perp (P)$ et si $(d)$ est incluse dans $(P)$, alors $(D)$ est parallèle à $(d)$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : une droite perpendiculaire à un plan est orthogonale à toute droite de ce plan, donc $(D) \\perp (d)$."
           }
         },
         {
@@ -408,16 +368,11 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
           "paragraphText": "• Propriété 2 : il existe une unique droite passant par un point donné et perpendiculaire à un plan donné.\nDans le cube, par le point $B$, la seule droite perpendiculaire au plan $(GCD)$ est la droite $(BC)$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p02_q5",
-            "type": "mcq",
-            "prompt": "Combien de droites passent par un point donné en étant perpendiculaires à un plan donné ?",
-            "options": [
-              "Une infinité",
-              "Deux",
-              "Aucune",
-              "Une seule"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "La propriété 2 affirme l’existence et l’unicité de cette droite."
+            "type": "fill_words",
+            "prompt": "Par un point donné, il passe ___ droite perpendiculaire à un plan donné.",
+            "options": ["une seule","aucune","deux","une infinité de"],
+            "correctAnswerIndex": 0,
+            "explanation": "Par un point donné passe une et une seule droite perpendiculaire à un plan donné."
           }
         },
         {
@@ -477,16 +432,11 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p02_q1",
-          "type": "mcq",
-          "prompt": "Une droite est perpendiculaire à un plan lorsqu’elle est orthogonale à :",
-          "options": [
-            "Une seule droite du plan",
-            "Deux droites parallèles du plan",
-            "Deux droites sécantes contenues dans le plan",
-            "Toutes les droites de l’espace"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Il faut deux droites sécantes du plan, pas une seule et pas deux parallèles."
+          "type": "fill_words",
+          "prompt": "Une droite est perpendiculaire à un plan lorsqu'elle est orthogonale à deux droites ___ de ce plan.",
+          "options": ["sécantes","parallèles","confondues"],
+          "correctAnswerIndex": 0,
+          "explanation": "Il faut deux droites sécantes du plan ; deux droites parallèles ne suffisent pas."
         },
         {
           "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p02_q2",
@@ -503,16 +453,11 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p02_q3",
-          "type": "mcq",
-          "prompt": "Si $(D) \\perp (P)$ et $(d)$ est incluse dans $(P)$, alors :",
-          "options": [
-            "$(D)$ est parallèle à $(d)$",
-            "$(D)$ est incluse dans $(P)$",
-            "$(D) \\perp (d)$",
-            "On ne peut rien dire"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "La propriété fondamentale s’applique à toute droite du plan."
+          "type": "true_false",
+          "prompt": "Si $(D) \\perp (P)$ et si $(d)$ est incluse dans $(P)$, alors $(D)$ est parallèle à $(d)$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : une droite perpendiculaire à un plan est orthogonale à toute droite de ce plan, donc $(D) \\perp (d)$."
         },
         {
           "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p02_q4",
@@ -529,16 +474,11 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p02_q5",
-          "type": "mcq",
-          "prompt": "Combien de droites passent par un point donné en étant perpendiculaires à un plan donné ?",
-          "options": [
-            "Une infinité",
-            "Deux",
-            "Aucune",
-            "Une seule"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "La propriété 2 affirme l’existence et l’unicité de cette droite."
+          "type": "fill_words",
+          "prompt": "Par un point donné, il passe ___ droite perpendiculaire à un plan donné.",
+          "options": ["une seule","aucune","deux","une infinité de"],
+          "correctAnswerIndex": 0,
+          "explanation": "Par un point donné passe une et une seule droite perpendiculaire à un plan donné."
         },
         {
           "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p02_q6",
@@ -628,16 +568,11 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
           "paragraphText": "• Propriété 5 : si deux droites sont perpendiculaires à un même plan, alors elles sont parallèles.\nDans le cube, $(DH)$ et $(BF)$ sont perpendiculaires au plan $(FGH)$, donc parallèles.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p03_q2",
-            "type": "mcq",
-            "prompt": "Si deux droites sont perpendiculaires à un même plan, alors elles sont :",
-            "options": [
-              "Parallèles",
-              "Perpendiculaires",
-              "Sécantes",
-              "Confondues"
-            ],
+            "type": "fill_words",
+            "prompt": "Deux droites perpendiculaires à un même plan sont ___.",
+            "options": ["parallèles","perpendiculaires","sécantes","orthogonales"],
             "correctAnswerIndex": 0,
-            "explanation": "C’est la propriété 5 de la leçon."
+            "explanation": "Deux droites perpendiculaires à un même plan sont parallèles."
           }
         },
         {
@@ -670,16 +605,11 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
           "paragraphText": "• Propriété : si deux plans sont parallèles, alors toute droite perpendiculaire à l’un est perpendiculaire à l’autre.\nPar exemple, dans le cube, une droite perpendiculaire au plan $(FGH)$ est aussi perpendiculaire au plan parallèle $(ABD)$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p03_q4",
-            "type": "mcq",
-            "prompt": "Si deux plans sont parallèles et une droite est perpendiculaire au premier, alors elle est :",
-            "options": [
-              "Perpendiculaire au second",
-              "Incluse dans le second",
-              "Parallèle au second",
-              "Sans relation avec le second"
-            ],
+            "type": "true_false",
+            "prompt": "Si deux plans sont parallèles et qu'une droite est perpendiculaire au premier, alors elle est perpendiculaire au second.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "La perpendicularité se transmet entre plans parallèles."
+            "explanation": "Vrai : une droite perpendiculaire à l'un de deux plans parallèles est perpendiculaire à l'autre."
           }
         },
         {
@@ -691,16 +621,11 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
           "paragraphText": "• Propriété 7 : si deux plans sont perpendiculaires à une même droite, alors ils sont parallèles.\nC’est le pendant, pour les plans, de la propriété sur les droites perpendiculaires à un même plan.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p03_q5",
-            "type": "mcq",
-            "prompt": "Si deux plans sont perpendiculaires à une même droite, alors ils sont :",
-            "options": [
-              "Perpendiculaires",
-              "Sécants",
-              "Parallèles",
-              "Confondus"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "C’est la propriété 7 de la leçon."
+            "type": "fill_words",
+            "prompt": "Deux plans perpendiculaires à une même droite sont ___.",
+            "options": ["parallèles","perpendiculaires","sécants"],
+            "correctAnswerIndex": 0,
+            "explanation": "Deux plans perpendiculaires à une même droite sont parallèles."
           }
         },
         {
@@ -773,16 +698,11 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p03_q2",
-          "type": "mcq",
-          "prompt": "Si deux droites sont perpendiculaires à un même plan, alors elles sont :",
-          "options": [
-            "Parallèles",
-            "Perpendiculaires",
-            "Sécantes",
-            "Confondues"
-          ],
+          "type": "fill_words",
+          "prompt": "Deux droites perpendiculaires à un même plan sont ___.",
+          "options": ["parallèles","perpendiculaires","sécantes","orthogonales"],
           "correctAnswerIndex": 0,
-          "explanation": "C’est la propriété 5 de la leçon."
+          "explanation": "Deux droites perpendiculaires à un même plan sont parallèles."
         },
         {
           "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p03_q3",
@@ -799,29 +719,19 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p03_q4",
-          "type": "mcq",
-          "prompt": "Si deux plans sont parallèles et une droite est perpendiculaire au premier, alors elle est :",
-          "options": [
-            "Perpendiculaire au second",
-            "Incluse dans le second",
-            "Parallèle au second",
-            "Sans relation avec le second"
-          ],
+          "type": "true_false",
+          "prompt": "Si deux plans sont parallèles et qu'une droite est perpendiculaire au premier, alors elle est perpendiculaire au second.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "La perpendicularité se transmet entre plans parallèles."
+          "explanation": "Vrai : une droite perpendiculaire à l'un de deux plans parallèles est perpendiculaire à l'autre."
         },
         {
           "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p03_q5",
-          "type": "mcq",
-          "prompt": "Si deux plans sont perpendiculaires à une même droite, alors ils sont :",
-          "options": [
-            "Perpendiculaires",
-            "Sécants",
-            "Parallèles",
-            "Confondus"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "C’est la propriété 7 de la leçon."
+          "type": "fill_words",
+          "prompt": "Deux plans perpendiculaires à une même droite sont ___.",
+          "options": ["parallèles","perpendiculaires","sécants"],
+          "correctAnswerIndex": 0,
+          "explanation": "Deux plans perpendiculaires à une même droite sont parallèles."
         },
         {
           "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p03_q6",
@@ -890,16 +800,11 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
           "paragraphText": "• Définition : deux plans sont perpendiculaires lorsque l’un d’eux contient une droite orthogonale à l’autre plan.\nOn note alors $(P) \\perp (Q)$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p04_q1",
-            "type": "mcq",
-            "prompt": "Deux plans sont perpendiculaires lorsque :",
-            "options": [
-              "L’un contient une droite orthogonale à l’autre plan",
-              "Ils sont parallèles",
-              "Ils ont un point commun",
-              "Ils contiennent deux droites parallèles"
-            ],
+            "type": "fill_words",
+            "prompt": "Deux plans sont perpendiculaires lorsque l'un contient une droite ___ à l'autre plan.",
+            "options": ["orthogonale","parallèle","tangente"],
             "correctAnswerIndex": 0,
-            "explanation": "C’est la définition de la leçon, avec la droite témoin incluse dans l’un des plans."
+            "explanation": "Deux plans sont perpendiculaires lorsque l'un d'eux contient une droite orthogonale (perpendiculaire) à l'autre."
           }
         },
         {
@@ -932,16 +837,11 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
           "paragraphText": "• Piège et conséquences : une droite perpendiculaire à un plan ne laisse pas les plans parallèles à cette droite indifférents.\nConséquences de la leçon : si une droite $(D)$ est perpendiculaire à un plan $(P)$, alors tout plan parallèle à $(D)$ est perpendiculaire à $(P)$ ; si deux plans sont perpendiculaires, toute droite perpendiculaire à l’un est parallèle à l’autre.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p04_q3",
-            "type": "mcq",
-            "prompt": "Si $(D) \\perp (P)$, alors tout plan parallèle à $(D)$ est par rapport à $(P)$ :",
-            "options": [
-              "Parallèle",
-              "Perpendiculaire",
-              "Confondu",
-              "Sécant quelconque"
-            ],
+            "type": "true_false",
+            "prompt": "Si $(D) \\perp (P)$, alors tout plan parallèle à $(D)$ est parallèle à $(P)$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "C’est la première conséquence énoncée après la définition."
+            "explanation": "Faux : un plan parallèle à $(D)$ contient une droite parallèle à $(D)$, donc perpendiculaire à $(P)$ ; ce plan est perpendiculaire à $(P)$."
           }
         },
         {
@@ -953,16 +853,11 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
           "paragraphText": "• Propriété 1 : si deux plans sont perpendiculaires, alors tout plan parallèle à l’un est perpendiculaire à l’autre.\nLa perpendicularité entre plans se transmet donc par parallélisme de plans.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p04_q4",
-            "type": "mcq",
-            "prompt": "Si $(P) \\perp (Q)$ et $(R)$ est parallèle à $(P)$, alors $(R)$ et $(Q)$ sont :",
-            "options": [
-              "Parallèles",
-              "Perpendiculaires",
-              "Confondus",
-              "Sans relation"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "C’est la propriété 1 de cette partie de la leçon."
+            "type": "fill_words",
+            "prompt": "Si $(P) \\perp (Q)$ et si $(R)$ est parallèle à $(P)$, alors $(R)$ et $(Q)$ sont ___.",
+            "options": ["perpendiculaires","parallèles","confondus"],
+            "correctAnswerIndex": 0,
+            "explanation": "Un plan parallèle à l'un de deux plans perpendiculaires est perpendiculaire à l'autre."
           }
         },
         {
@@ -1043,16 +938,11 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p04_q1",
-          "type": "mcq",
-          "prompt": "Deux plans sont perpendiculaires lorsque :",
-          "options": [
-            "L’un contient une droite orthogonale à l’autre plan",
-            "Ils sont parallèles",
-            "Ils ont un point commun",
-            "Ils contiennent deux droites parallèles"
-          ],
+          "type": "fill_words",
+          "prompt": "Deux plans sont perpendiculaires lorsque l'un contient une droite ___ à l'autre plan.",
+          "options": ["orthogonale","parallèle","tangente"],
           "correctAnswerIndex": 0,
-          "explanation": "C’est la définition de la leçon, avec la droite témoin incluse dans l’un des plans."
+          "explanation": "Deux plans sont perpendiculaires lorsque l'un d'eux contient une droite orthogonale (perpendiculaire) à l'autre."
         },
         {
           "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p04_q2",
@@ -1069,29 +959,19 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p04_q3",
-          "type": "mcq",
-          "prompt": "Si $(D) \\perp (P)$, alors tout plan parallèle à $(D)$ est par rapport à $(P)$ :",
-          "options": [
-            "Parallèle",
-            "Perpendiculaire",
-            "Confondu",
-            "Sécant quelconque"
-          ],
+          "type": "true_false",
+          "prompt": "Si $(D) \\perp (P)$, alors tout plan parallèle à $(D)$ est parallèle à $(P)$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "C’est la première conséquence énoncée après la définition."
+          "explanation": "Faux : un plan parallèle à $(D)$ contient une droite parallèle à $(D)$, donc perpendiculaire à $(P)$ ; ce plan est perpendiculaire à $(P)$."
         },
         {
           "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p04_q4",
-          "type": "mcq",
-          "prompt": "Si $(P) \\perp (Q)$ et $(R)$ est parallèle à $(P)$, alors $(R)$ et $(Q)$ sont :",
-          "options": [
-            "Parallèles",
-            "Perpendiculaires",
-            "Confondus",
-            "Sans relation"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "C’est la propriété 1 de cette partie de la leçon."
+          "type": "fill_words",
+          "prompt": "Si $(P) \\perp (Q)$ et si $(R)$ est parallèle à $(P)$, alors $(R)$ et $(Q)$ sont ___.",
+          "options": ["perpendiculaires","parallèles","confondus"],
+          "correctAnswerIndex": 0,
+          "explanation": "Un plan parallèle à l'un de deux plans perpendiculaires est perpendiculaire à l'autre."
         },
         {
           "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p04_q5",
@@ -1173,16 +1053,11 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
           "paragraphText": "• Définition : soit $A$ un point et $(P)$ un plan ; la droite passant par $A$ et perpendiculaire à $(P)$ coupe $(P)$ en $H$.\nLe point $H$ est le projeté orthogonal de $A$ sur le plan $(P)$, et la distance $AH$ est la distance du point $A$ au plan $(P)$.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p05_q1",
-            "type": "mcq",
-            "prompt": "Le projeté orthogonal de $A$ sur le plan $(P)$ est le point $H$ tel que :",
-            "options": [
-              "$(AH)$ est parallèle à $(P)$",
-              "$H$ est dans $(P)$ et $(AH) \\perp (P)$",
-              "$H = A$ dans tous les cas",
-              "$H$ est le milieu de $A$ et d’un autre point"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le projeté est le pied de l’unique perpendiculaire menée de $A$ au plan."
+            "type": "fill_words",
+            "prompt": "Le projeté orthogonal de $A$ sur le plan $(P)$ est le point $H$ de $(P)$ tel que $(AH)$ est ___ à $(P)$.",
+            "options": ["perpendiculaire","parallèle","tangente"],
+            "correctAnswerIndex": 0,
+            "explanation": "$H$ appartient à $(P)$ et la droite $(AH)$ est perpendiculaire à $(P)$."
           }
         },
         {
@@ -1215,16 +1090,11 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
           "paragraphText": "• Figure de la leçon : pour $M$ dans le plan $(P)$, on a $AH < AM$ lorsque $M$ diffère de $H$.\nDe même, pour $N$ sur la droite, $BK < BN$ lorsque $N$ diffère de $K$ : le projeté donne la plus courte distance.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p05_q3",
-            "type": "mcq",
-            "prompt": "La distance d’un point $A$ à un plan $(P)$ est réalisée par :",
-            "options": [
-              "N’importe quel point du plan",
-              "Son projeté orthogonal $H$ sur le plan",
-              "Le point du plan le plus éloigné",
-              "Un point hors du plan"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le segment vers le projeté est plus court que tout autre segment vers le plan."
+            "type": "true_false",
+            "prompt": "La distance d'un point $A$ à un plan $(P)$ est la distance $AH$, où $H$ est le projeté orthogonal de $A$ sur $(P)$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : le projeté orthogonal $H$ est le point de $(P)$ le plus proche de $A$."
           }
         },
         {
@@ -1278,16 +1148,11 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
           "paragraphText": "• Piège : si un point appartient déjà au plan de projection, son projeté est lui-même et sa distance au plan est nulle.\nC’est le cas de $A$, $D$, $E$ et $H$ pour la projection sur le plan $(EHD)$ de l’exemple.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p05_q6",
-            "type": "mcq",
-            "prompt": "La distance d’un point appartenant au plan $(P)$ à ce plan vaut :",
-            "options": [
-              "La longueur d’une arête",
-              "$1$",
-              "$0$",
-              "Elle est infinie"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le point et son projeté sont confondus : la distance est nulle."
+            "type": "fill_words",
+            "prompt": "La distance d'un point appartenant au plan $(P)$ à ce plan vaut ___.",
+            "options": ["$0$","$1$","la longueur d'une arête"],
+            "correctAnswerIndex": 0,
+            "explanation": "Un point du plan est son propre projeté : sa distance au plan est nulle."
           }
         },
         {
@@ -1326,16 +1191,11 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p05_q1",
-          "type": "mcq",
-          "prompt": "Le projeté orthogonal de $A$ sur le plan $(P)$ est le point $H$ tel que :",
-          "options": [
-            "$(AH)$ est parallèle à $(P)$",
-            "$H$ est dans $(P)$ et $(AH) \\perp (P)$",
-            "$H = A$ dans tous les cas",
-            "$H$ est le milieu de $A$ et d’un autre point"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le projeté est le pied de l’unique perpendiculaire menée de $A$ au plan."
+          "type": "fill_words",
+          "prompt": "Le projeté orthogonal de $A$ sur le plan $(P)$ est le point $H$ de $(P)$ tel que $(AH)$ est ___ à $(P)$.",
+          "options": ["perpendiculaire","parallèle","tangente"],
+          "correctAnswerIndex": 0,
+          "explanation": "$H$ appartient à $(P)$ et la droite $(AH)$ est perpendiculaire à $(P)$."
         },
         {
           "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p05_q2",
@@ -1352,16 +1212,11 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p05_q3",
-          "type": "mcq",
-          "prompt": "La distance d’un point $A$ à un plan $(P)$ est réalisée par :",
-          "options": [
-            "N’importe quel point du plan",
-            "Son projeté orthogonal $H$ sur le plan",
-            "Le point du plan le plus éloigné",
-            "Un point hors du plan"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le segment vers le projeté est plus court que tout autre segment vers le plan."
+          "type": "true_false",
+          "prompt": "La distance d'un point $A$ à un plan $(P)$ est la distance $AH$, où $H$ est le projeté orthogonal de $A$ sur $(P)$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : le projeté orthogonal $H$ est le point de $(P)$ le plus proche de $A$."
         },
         {
           "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p05_q4",
@@ -1391,16 +1246,11 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p05_q6",
-          "type": "mcq",
-          "prompt": "La distance d’un point appartenant au plan $(P)$ à ce plan vaut :",
-          "options": [
-            "La longueur d’une arête",
-            "$1$",
-            "$0$",
-            "Elle est infinie"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le point et son projeté sont confondus : la distance est nulle."
+          "type": "fill_words",
+          "prompt": "La distance d'un point appartenant au plan $(P)$ à ce plan vaut ___.",
+          "options": ["$0$","$1$","la longueur d'une arête"],
+          "correctAnswerIndex": 0,
+          "explanation": "Un point du plan est son propre projeté : sa distance au plan est nulle."
         },
         {
           "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p05_relier",
@@ -1456,16 +1306,11 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
           "paragraphText": "• Propriété 1 : par une projection orthogonale sur un plan, l’image d’une droite est un singleton si la droite est perpendiculaire au plan.\nSi la droite n’est pas perpendiculaire au plan, son image est une droite.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p06_q1",
-            "type": "mcq",
-            "prompt": "Si une droite est perpendiculaire au plan de projection, son image est :",
-            "options": [
-              "Une droite",
-              "Un segment",
-              "Un singleton",
-              "Un plan"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Toute la droite s’écrase sur son point de rencontre avec le plan."
+            "type": "fill_words",
+            "prompt": "Si une droite est perpendiculaire au plan de projection, son image par la projection orthogonale sur ce plan est un ___.",
+            "options": ["singleton","segment","plan","cercle"],
+            "correctAnswerIndex": 0,
+            "explanation": "Tous les points de la droite se projettent au même point : l'image est un singleton."
           }
         },
         {
@@ -1477,16 +1322,11 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
           "paragraphText": "• Propriété 2 : par une projection orthogonale sur un plan, l’image d’un segment $[AB]$ est un singleton si la droite $(AB)$ est perpendiculaire au plan.\nSinon, l’image du segment est un segment.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p06_q2",
-            "type": "mcq",
-            "prompt": "Si la droite $(AB)$ n’est pas perpendiculaire au plan de projection, l’image du segment $[AB]$ est :",
-            "options": [
-              "Un singleton",
-              "Un segment",
-              "Une droite entière",
-              "Un point extérieur"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "La propriété 2 donne un segment dans le cas non perpendiculaire."
+            "type": "fill_words",
+            "prompt": "Si la droite $(AB)$ n'est pas perpendiculaire au plan de projection, l'image du segment $[AB]$ est un ___.",
+            "options": ["segment","singleton","plan","cercle"],
+            "correctAnswerIndex": 0,
+            "explanation": "L'image de $[AB]$ est alors le segment qui joint les projetés de $A$ et de $B$."
           }
         },
         {
@@ -1561,16 +1401,11 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
           "paragraphText": "• Piège : la propriété du milieu suppose que la droite $(AB)$ n’est pas perpendiculaire au plan.\nDans le cas perpendiculaire, le segment entier se projette en un seul point : il n’y a plus de segment image dont prendre le milieu.",
           "exercise": {
             "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p06_q6",
-            "type": "mcq",
-            "prompt": "Dans le cas où $(AB)$ est perpendiculaire au plan de projection, l’image de $[AB]$ est :",
-            "options": [
-              "Le milieu de $[AB]$",
-              "Un segment de même longueur",
-              "Un singleton",
-              "Une droite"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le segment s’écrase sur le pied commun de ses points : un singleton."
+            "type": "true_false",
+            "prompt": "Si $(AB)$ est perpendiculaire au plan de projection, l'image de $[AB]$ par la projection orthogonale sur ce plan est un segment de même longueur.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : tous les points de $[AB]$ ont le même projeté ; l'image est un singleton."
           }
         },
         {
@@ -1609,29 +1444,19 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p06_q1",
-          "type": "mcq",
-          "prompt": "Si une droite est perpendiculaire au plan de projection, son image est :",
-          "options": [
-            "Une droite",
-            "Un segment",
-            "Un singleton",
-            "Un plan"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Toute la droite s’écrase sur son point de rencontre avec le plan."
+          "type": "fill_words",
+          "prompt": "Si une droite est perpendiculaire au plan de projection, son image par la projection orthogonale sur ce plan est un ___.",
+          "options": ["singleton","segment","plan","cercle"],
+          "correctAnswerIndex": 0,
+          "explanation": "Tous les points de la droite se projettent au même point : l'image est un singleton."
         },
         {
           "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p06_q2",
-          "type": "mcq",
-          "prompt": "Si la droite $(AB)$ n’est pas perpendiculaire au plan de projection, l’image du segment $[AB]$ est :",
-          "options": [
-            "Un singleton",
-            "Un segment",
-            "Une droite entière",
-            "Un point extérieur"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "La propriété 2 donne un segment dans le cas non perpendiculaire."
+          "type": "fill_words",
+          "prompt": "Si la droite $(AB)$ n'est pas perpendiculaire au plan de projection, l'image du segment $[AB]$ est un ___.",
+          "options": ["segment","singleton","plan","cercle"],
+          "correctAnswerIndex": 0,
+          "explanation": "L'image de $[AB]$ est alors le segment qui joint les projetés de $A$ et de $B$."
         },
         {
           "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p06_q3",
@@ -1674,16 +1499,11 @@ export const MATHS_1ERE_C_L12_ORTHOGONALITE_ESPACE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p06_q6",
-          "type": "mcq",
-          "prompt": "Dans le cas où $(AB)$ est perpendiculaire au plan de projection, l’image de $[AB]$ est :",
-          "options": [
-            "Le milieu de $[AB]$",
-            "Un segment de même longueur",
-            "Un singleton",
-            "Une droite"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le segment s’écrase sur le pied commun de ses points : un singleton."
+          "type": "true_false",
+          "prompt": "Si $(AB)$ est perpendiculaire au plan de projection, l'image de $[AB]$ par la projection orthogonale sur ce plan est un segment de même longueur.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : tous les points de $[AB]$ ont le même projeté ; l'image est un singleton."
         },
         {
           "id": "premiere_c_maths_geometrie_l12_orthogonalite_espace_p06_relier",

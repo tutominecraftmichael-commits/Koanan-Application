@@ -46,16 +46,11 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
           "paragraphText": "• Notion de limite : pour $f(x) = x^2$, lorsque l’on choisit $x$ suffisamment proche de $2$, on obtient $f(x)$ suffisamment proche de $4$.\nOn dit que $f(x)$ tend vers $4$ lorsque $x$ tend vers $2$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l05_limites_continuite_p01_q1",
-            "type": "mcq",
-            "prompt": "Pour la fonction définie par $f(x) = x^2$, que vaut $\\lim_{x \\to 2} f(x)$ ?",
-            "options": [
-              "$2$",
-              "$8$",
-              "$4$",
-              "$16$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Quand $x$ est suffisamment proche de $2$, $x^2$ est suffisamment proche de $4$."
+            "type": "fill_words",
+            "prompt": "Pour $f(x) = x^2$, la limite de $f$ lorsque $x$ tend vers $2$ vaut ___.",
+            "options": ["$4$","$2$","$8$","$16$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Quand $x$ se rapproche de $2$, $x^2$ se rapproche de $2^2 = 4$."
           }
         },
         {
@@ -88,16 +83,11 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
           "paragraphText": "• Méthode : pour $f(x) = 2x - 1$, on calcule la valeur visée en remplaçant $x$ par $5$.\nOn obtient $2 \\times 5 - 1 = 9$, ce qui départage les affirmations proposées.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l05_limites_continuite_p01_q3",
-            "type": "mcq",
-            "prompt": "Pour $f(x) = 2x - 1$, que vaut $\\lim_{x \\to 5} f(x)$ ?",
-            "options": [
-              "$8$",
-              "$5$",
-              "$11$",
-              "$9$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "La fonction affine $2x - 1$ est continue : on remplace $x$ par $5$, $2 \\times 5 - 1 = 9$."
+            "type": "fill_words",
+            "prompt": "Pour $f(x) = 2x - 1$, la limite de $f(x)$ quand $x$ tend vers $5$ est égale à ___.",
+            "options": ["$9$","$8$","$5$","$11$"],
+            "correctAnswerIndex": 0,
+            "explanation": "On remplace $x$ par $5$ : $2 \\times 5 - 1 = 9$."
           }
         },
         {
@@ -151,16 +141,11 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
           "paragraphText": "• Remarque de la leçon : on démontre et on admet que, lorsqu’une fonction admet une limite en $a$, cette limite est unique.\nUne fonction ne peut donc pas tendre vers deux valeurs différentes au même point.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l05_limites_continuite_p01_q6",
-            "type": "mcq",
-            "prompt": "Une fonction peut-elle admettre deux limites différentes en un même point $a$ ?",
-            "options": [
-              "Oui, une à gauche et une à droite seulement",
-              "Oui, deux limites au maximum",
-              "Oui, si elle est définie en $a$",
-              "Non, lorsqu’elle existe, la limite en $a$ est unique"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "C’est la remarque admise dans la leçon : la limite en un point, si elle existe, est unique."
+            "type": "true_false",
+            "prompt": "Lorsqu'une fonction admet une limite en un point $a$, cette limite est unique.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : si la limite en $a$ existe, elle est unique."
           }
         },
         {
@@ -199,16 +184,11 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p01_q1",
-          "type": "mcq",
-          "prompt": "Pour la fonction définie par $f(x) = x^2$, que vaut $\\lim_{x \\to 2} f(x)$ ?",
-          "options": [
-            "$2$",
-            "$8$",
-            "$4$",
-            "$16$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Quand $x$ est suffisamment proche de $2$, $x^2$ est suffisamment proche de $4$."
+          "type": "fill_words",
+          "prompt": "Pour $f(x) = x^2$, la limite de $f$ lorsque $x$ tend vers $2$ vaut ___.",
+          "options": ["$4$","$2$","$8$","$16$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Quand $x$ se rapproche de $2$, $x^2$ se rapproche de $2^2 = 4$."
         },
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p01_q2",
@@ -225,16 +205,11 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p01_q3",
-          "type": "mcq",
-          "prompt": "Pour $f(x) = 2x - 1$, que vaut $\\lim_{x \\to 5} f(x)$ ?",
-          "options": [
-            "$8$",
-            "$5$",
-            "$11$",
-            "$9$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "La fonction affine $2x - 1$ est continue : on remplace $x$ par $5$, $2 \\times 5 - 1 = 9$."
+          "type": "fill_words",
+          "prompt": "Pour $f(x) = 2x - 1$, la limite de $f(x)$ quand $x$ tend vers $5$ est égale à ___.",
+          "options": ["$9$","$8$","$5$","$11$"],
+          "correctAnswerIndex": 0,
+          "explanation": "On remplace $x$ par $5$ : $2 \\times 5 - 1 = 9$."
         },
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p01_q4",
@@ -264,16 +239,11 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p01_q6",
-          "type": "mcq",
-          "prompt": "Une fonction peut-elle admettre deux limites différentes en un même point $a$ ?",
-          "options": [
-            "Oui, une à gauche et une à droite seulement",
-            "Oui, deux limites au maximum",
-            "Oui, si elle est définie en $a$",
-            "Non, lorsqu’elle existe, la limite en $a$ est unique"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "C’est la remarque admise dans la leçon : la limite en un point, si elle existe, est unique."
+          "type": "true_false",
+          "prompt": "Lorsqu'une fonction admet une limite en un point $a$, cette limite est unique.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : si la limite en $a$ existe, elle est unique."
         },
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p01_relier",
@@ -335,16 +305,11 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
           "paragraphText": "• Définition : soit $a$ un élément de l’ensemble de définition de $f$ ; $f$ est continue en $a$ lorsque $f$ admet une limite en $a$.\nCela signifie que $\\lim_{x \\to a} f(x) = f(a)$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l05_limites_continuite_p02_q1",
-            "type": "mcq",
-            "prompt": "$f$ est continue en $a$ signifie que :",
-            "options": [
-              "$\\lim_{x \\to a} f(x) = f(a)$",
-              "$f(a) = 0$",
-              "$f$ est définie partout",
-              "$\\lim_{x \\to a} f(x)$ n’existe pas"
-            ],
+            "type": "fill_words",
+            "prompt": "Dire que $f$ est continue en $a$, c'est dire que sa limite en $a$ est égale à ___.",
+            "options": ["$f(a)$","$0$","$a$","$f(0)$"],
             "correctAnswerIndex": 0,
-            "explanation": "C’est la définition de la leçon : la limite en $a$ égale l’image $f(a)$."
+            "explanation": "$f$ est continue en $a$ lorsque $\\lim_{x \\to a} f(x) = f(a)$."
           }
         },
         {
@@ -398,16 +363,11 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
           "paragraphText": "• Exemple : pour la fonction inverse $x \\mapsto \\frac{1}{x}$, définie sur $\\mathbb{R}^*$, l'égalité $\\lim_{x \\to 0} f(x) = f(0)$ n'a pas de sens, car $f(0)$ n'existe pas, et la fonction n'admet pas de limite en $0$.\nEn revanche, elle admet une limite en $-2$, point de son ensemble de définition.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l05_limites_continuite_p02_q4",
-            "type": "mcq",
-            "prompt": "La fonction inverse $f : x \\mapsto \\frac{1}{x}$ est définie sur $\\mathbb{R}^*$. Admet-elle une limite en $0$ ?",
-            "options": [
-              "Oui, et cette limite vaut $f(0)$",
-              "Non, elle n’admet pas de limite en $0$",
-              "Oui, et cette limite vaut $0$",
-              "Oui, car elle admet une limite en $-2$"
-            ],
+            "type": "true_false",
+            "prompt": "La fonction inverse $x \\mapsto \\frac{1}{x}$, définie sur $\\mathbb{R}^*$, admet une limite en $0$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "$f$ n'est pas définie en $0$ et ses valeurs deviennent infiniment grandes près de $0$ : elle n'admet pas de limite (finie) en $0$."
+            "explanation": "Faux : la fonction inverse n'admet pas de limite en $0$ ; ses valeurs deviennent très grandes, positives à droite de $0$ et négatives à gauche."
           }
         },
         {
@@ -440,16 +400,11 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
           "paragraphText": "• Exemple : la fonction définie par $f(x) = x^2$ si $x \\in ]-\\infty ; 1]$ et $f(x) = x + 2$ si $x \\in ]1 ; +\\infty[$ a une courbe morcelée en deux parties au point d'abscisse $1$.\nEn $1$, la première expression donne $f(1) = 1$ alors que la seconde donnerait $3$ : c'est cette particularité que la continuité permet d'expliquer.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l05_limites_continuite_p02_q6",
-            "type": "mcq",
-            "prompt": "La fonction $f$ est définie par $f(x) = x^2$ si $x \\leq 1$ et $f(x) = x + 2$ si $x > 1$. Que vaut $f(1)$ ?",
-            "options": [
-              "$1$",
-              "$2$",
-              "$3$",
-              "$0$"
-            ],
+            "type": "fill_words",
+            "prompt": "Avec $f(x) = x^2$ si $x \\leq 1$ et $f(x) = x + 2$ si $x > 1$, l'image de $1$ par $f$ est ___.",
+            "options": ["$1$","$2$","$3$","$0$"],
             "correctAnswerIndex": 0,
-            "explanation": "En $1$, c’est la première expression qui s’applique : $f(1) = 1^2 = 1$."
+            "explanation": "Pour $x = 1$, on a $x \\leq 1$, donc on utilise $x^2$ : $f(1) = 1^2 = 1$."
           }
         },
         {
@@ -488,16 +443,11 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p02_q1",
-          "type": "mcq",
-          "prompt": "$f$ est continue en $a$ signifie que :",
-          "options": [
-            "$\\lim_{x \\to a} f(x) = f(a)$",
-            "$f(a) = 0$",
-            "$f$ est définie partout",
-            "$\\lim_{x \\to a} f(x)$ n’existe pas"
-          ],
+          "type": "fill_words",
+          "prompt": "Dire que $f$ est continue en $a$, c'est dire que sa limite en $a$ est égale à ___.",
+          "options": ["$f(a)$","$0$","$a$","$f(0)$"],
           "correctAnswerIndex": 0,
-          "explanation": "C’est la définition de la leçon : la limite en $a$ égale l’image $f(a)$."
+          "explanation": "$f$ est continue en $a$ lorsque $\\lim_{x \\to a} f(x) = f(a)$."
         },
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p02_q2",
@@ -527,16 +477,11 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p02_q4",
-          "type": "mcq",
-          "prompt": "La fonction inverse $f : x \\mapsto \\frac{1}{x}$ est définie sur $\\mathbb{R}^*$. Admet-elle une limite en $0$ ?",
-          "options": [
-            "Oui, et cette limite vaut $f(0)$",
-            "Non, elle n’admet pas de limite en $0$",
-            "Oui, et cette limite vaut $0$",
-            "Oui, car elle admet une limite en $-2$"
-          ],
+          "type": "true_false",
+          "prompt": "La fonction inverse $x \\mapsto \\frac{1}{x}$, définie sur $\\mathbb{R}^*$, admet une limite en $0$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "$f$ n'est pas définie en $0$ et ses valeurs deviennent infiniment grandes près de $0$ : elle n'admet pas de limite (finie) en $0$."
+          "explanation": "Faux : la fonction inverse n'admet pas de limite en $0$ ; ses valeurs deviennent très grandes, positives à droite de $0$ et négatives à gauche."
         },
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p02_q5",
@@ -553,16 +498,11 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p02_q6",
-          "type": "mcq",
-          "prompt": "La fonction $f$ est définie par $f(x) = x^2$ si $x \\leq 1$ et $f(x) = x + 2$ si $x > 1$. Que vaut $f(1)$ ?",
-          "options": [
-            "$1$",
-            "$2$",
-            "$3$",
-            "$0$"
-          ],
+          "type": "fill_words",
+          "prompt": "Avec $f(x) = x^2$ si $x \\leq 1$ et $f(x) = x + 2$ si $x > 1$, l'image de $1$ par $f$ est ___.",
+          "options": ["$1$","$2$","$3$","$0$"],
           "correctAnswerIndex": 0,
-          "explanation": "En $1$, c’est la première expression qui s’applique : $f(1) = 1^2 = 1$."
+          "explanation": "Pour $x = 1$, on a $x \\leq 1$, donc on utilise $x^2$ : $f(1) = 1^2 = 1$."
         },
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p02_relier",
@@ -629,16 +569,11 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
           "paragraphText": "• Propriété 1 : les fonctions $x \\mapsto c$, $x \\mapsto x^n$, $x \\mapsto \\frac{1}{x}$, $x \\mapsto \\sqrt{x}$, $x \\mapsto |x|$, $x \\mapsto \\cos x$ et $x \\mapsto \\sin x$ sont continues en tout élément de leurs ensembles de définition respectifs.\nC’est ce qui permet de calculer leurs limites par simple substitution.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l05_limites_continuite_p03_q1",
-            "type": "mcq",
-            "prompt": "Que vaut $\\lim_{x \\to 49} \\sqrt{x}$ ?",
-            "options": [
-              "$7$",
-              "$49$",
-              "$24{,}5$",
-              "$98$"
-            ],
+            "type": "fill_words",
+            "prompt": "La limite de $\\sqrt{x}$ quand $x$ tend vers $49$ vaut ___.",
+            "options": ["$7$","$49$","$24{,}5$","$98$"],
             "correctAnswerIndex": 0,
-            "explanation": "La fonction racine carrée est élémentaire et continue en $49$ : $\\sqrt{49} = 7$."
+            "explanation": "La fonction racine carrée est continue en $49$ : la limite vaut $\\sqrt{49} = 7$."
           }
         },
         {
@@ -650,16 +585,11 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
           "paragraphText": "• Exemples : $\\lim_{x \\to -3} x^2 = 9$, $\\lim_{x \\to -1{,}8} |x| = 1{,}8$ et $\\lim_{x \\to 3} \\frac{1}{x} = \\frac{1}{3}$.\nChaque fois, la limite est l'image du point par la fonction élémentaire.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l05_limites_continuite_p03_q2",
-            "type": "mcq",
-            "prompt": "Que vaut $\\lim_{x \\to -3} x^2$ ?",
-            "options": [
-              "$-9$",
-              "$-3$",
-              "$9$",
-              "$6$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "La fonction carré est continue en $-3$ : $(-3)^2 = 9$."
+            "type": "fill_words",
+            "prompt": "La limite de $x^2$ quand $x$ tend vers $-3$ vaut ___.",
+            "options": ["$9$","$-9$","$-3$","$6$"],
+            "correctAnswerIndex": 0,
+            "explanation": "La fonction carré est continue en $-3$ : la limite vaut $(-3)^2 = 9$."
           }
         },
         {
@@ -734,16 +664,11 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
           "paragraphText": "• Piège : la propriété du quotient ne s’applique que si $g$ ne s’annule pas en $a$.\nSi $g(a) = 0$, le quotient n’est même pas défini en $a$ : on ne peut pas conclure à sa continuité en $a$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l05_limites_continuite_p03_q6",
-            "type": "mcq",
-            "prompt": "Si $g$ est continue en $a$ avec $g(a) = 0$, peut-on affirmer que le quotient de $f$ par $g$ est continu en $a$ ?",
-            "options": [
-              "Non, car le quotient n’est pas défini en $a$",
-              "Oui, si $f$ est continue en $a$",
-              "Oui, toujours",
-              "Oui, si $f(a) = 0$ aussi"
-            ],
+            "type": "true_false",
+            "prompt": "Si $g$ est continue en $a$ avec $g(a) = 0$, on ne peut pas affirmer que le quotient de $f$ par $g$ est continu en $a$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "Sans la condition $g(a) \\neq 0$, la propriété 2 ne s’applique pas au quotient."
+            "explanation": "Vrai : comme $g(a) = 0$, le quotient n'est même pas défini en $a$."
           }
         },
         {
@@ -782,29 +707,19 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p03_q1",
-          "type": "mcq",
-          "prompt": "Que vaut $\\lim_{x \\to 49} \\sqrt{x}$ ?",
-          "options": [
-            "$7$",
-            "$49$",
-            "$24{,}5$",
-            "$98$"
-          ],
+          "type": "fill_words",
+          "prompt": "La limite de $\\sqrt{x}$ quand $x$ tend vers $49$ vaut ___.",
+          "options": ["$7$","$49$","$24{,}5$","$98$"],
           "correctAnswerIndex": 0,
-          "explanation": "La fonction racine carrée est élémentaire et continue en $49$ : $\\sqrt{49} = 7$."
+          "explanation": "La fonction racine carrée est continue en $49$ : la limite vaut $\\sqrt{49} = 7$."
         },
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p03_q2",
-          "type": "mcq",
-          "prompt": "Que vaut $\\lim_{x \\to -3} x^2$ ?",
-          "options": [
-            "$-9$",
-            "$-3$",
-            "$9$",
-            "$6$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "La fonction carré est continue en $-3$ : $(-3)^2 = 9$."
+          "type": "fill_words",
+          "prompt": "La limite de $x^2$ quand $x$ tend vers $-3$ vaut ___.",
+          "options": ["$9$","$-9$","$-3$","$6$"],
+          "correctAnswerIndex": 0,
+          "explanation": "La fonction carré est continue en $-3$ : la limite vaut $(-3)^2 = 9$."
         },
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p03_q3",
@@ -847,16 +762,11 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p03_q6",
-          "type": "mcq",
-          "prompt": "Si $g$ est continue en $a$ avec $g(a) = 0$, peut-on affirmer que le quotient de $f$ par $g$ est continu en $a$ ?",
-          "options": [
-            "Non, car le quotient n’est pas défini en $a$",
-            "Oui, si $f$ est continue en $a$",
-            "Oui, toujours",
-            "Oui, si $f(a) = 0$ aussi"
-          ],
+          "type": "true_false",
+          "prompt": "Si $g$ est continue en $a$ avec $g(a) = 0$, on ne peut pas affirmer que le quotient de $f$ par $g$ est continu en $a$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Sans la condition $g(a) \\neq 0$, la propriété 2 ne s’applique pas au quotient."
+          "explanation": "Vrai : comme $g(a) = 0$, le quotient n'est même pas défini en $a$."
         },
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p03_relier",
@@ -962,16 +872,11 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
           "paragraphText": "• Exemple : à gauche en $3$, la fonction est donnée par $f(x) = x^2$.\nLa limite à gauche en $3$ vaut donc $3^2 = 9$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l05_limites_continuite_p04_q3",
-            "type": "mcq",
-            "prompt": "La fonction $f$ est définie par $f(x) = x^2$ si $x \\leq 3$ et $f(x) = 2x + 1$ si $x > 3$. Que vaut sa limite à gauche en $3$ ?",
-            "options": [
-              "$7$",
-              "$9$",
-              "$3$",
-              "$6$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Du côté gauche, on utilise $x^2$ : $3^2 = 9$."
+            "type": "fill_words",
+            "prompt": "Avec $f(x) = x^2$ si $x \\leq 3$ et $f(x) = 2x + 1$ si $x > 3$, la limite à gauche de $f$ en $3$ vaut ___.",
+            "options": ["$9$","$7$","$3$","$6$"],
+            "correctAnswerIndex": 0,
+            "explanation": "À gauche de $3$, on utilise $x^2$ : la limite vaut $3^2 = 9$."
           }
         },
         {
@@ -983,16 +888,11 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
           "paragraphText": "• Exemple : à droite en $3$, la fonction est donnée par $f(x) = 2x + 1$.\nLa limite à droite en $3$ vaut donc $2 \\times 3 + 1 = 7$ : on écrit $\\lim_{x \\to 3, x > 3} f(x) = 7$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l05_limites_continuite_p04_q4",
-            "type": "mcq",
-            "prompt": "La fonction $f$ est définie par $f(x) = x^2$ si $x \\leq 3$ et $f(x) = 2x + 1$ si $x > 3$. Que vaut sa limite à droite en $3$ ?",
-            "options": [
-              "$9$",
-              "$3$",
-              "$5$",
-              "$7$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Du côté droit, on utilise $2x + 1$ : $2 \\times 3 + 1 = 7$."
+            "type": "fill_words",
+            "prompt": "Avec $f(x) = x^2$ si $x \\leq 3$ et $f(x) = 2x + 1$ si $x > 3$, la limite à droite de $f$ en $3$ vaut ___.",
+            "options": ["$7$","$9$","$3$","$5$"],
+            "correctAnswerIndex": 0,
+            "explanation": "À droite de $3$, on utilise $2x + 1$ : la limite vaut $2 \\times 3 + 1 = 7$."
           }
         },
         {
@@ -1004,16 +904,11 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
           "paragraphText": "• Piège : l'affirmation « la limite de $f$ à gauche en $3$ se note avec la condition $x > 3$ » est fausse.\nLe signe sous la limite indique le côté d'approche : $x < a$ pour la gauche, $x > a$ pour la droite.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l05_limites_continuite_p04_q5",
-            "type": "mcq",
-            "prompt": "L’affirmation « la limite à gauche en $3$ se note $\\lim_{x \\to 3, x > 3} f(x)$ » est :",
-            "options": [
-              "Fausse, la limite à gauche utilise la condition $x < 3$",
-              "Vraie seulement à droite",
-              "Vraie si $f$ est continue",
-              "Vraie"
-            ],
-            "correctAnswerIndex": 0,
-            "explanation": "La condition $x > 3$ correspond à la limite à droite ; à gauche, on écrit $x < 3$."
+            "type": "true_false",
+            "prompt": "La limite à gauche de $f$ en $3$ se note $\\lim_{x \\to 3, x > 3} f(x)$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : à gauche, on prend $x < 3$ ; la notation est $\\lim_{x \\to 3, x < 3} f(x)$."
           }
         },
         {
@@ -1099,42 +994,27 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p04_q3",
-          "type": "mcq",
-          "prompt": "La fonction $f$ est définie par $f(x) = x^2$ si $x \\leq 3$ et $f(x) = 2x + 1$ si $x > 3$. Que vaut sa limite à gauche en $3$ ?",
-          "options": [
-            "$7$",
-            "$9$",
-            "$3$",
-            "$6$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Du côté gauche, on utilise $x^2$ : $3^2 = 9$."
+          "type": "fill_words",
+          "prompt": "Avec $f(x) = x^2$ si $x \\leq 3$ et $f(x) = 2x + 1$ si $x > 3$, la limite à gauche de $f$ en $3$ vaut ___.",
+          "options": ["$9$","$7$","$3$","$6$"],
+          "correctAnswerIndex": 0,
+          "explanation": "À gauche de $3$, on utilise $x^2$ : la limite vaut $3^2 = 9$."
         },
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p04_q4",
-          "type": "mcq",
-          "prompt": "La fonction $f$ est définie par $f(x) = x^2$ si $x \\leq 3$ et $f(x) = 2x + 1$ si $x > 3$. Que vaut sa limite à droite en $3$ ?",
-          "options": [
-            "$9$",
-            "$3$",
-            "$5$",
-            "$7$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Du côté droit, on utilise $2x + 1$ : $2 \\times 3 + 1 = 7$."
+          "type": "fill_words",
+          "prompt": "Avec $f(x) = x^2$ si $x \\leq 3$ et $f(x) = 2x + 1$ si $x > 3$, la limite à droite de $f$ en $3$ vaut ___.",
+          "options": ["$7$","$9$","$3$","$5$"],
+          "correctAnswerIndex": 0,
+          "explanation": "À droite de $3$, on utilise $2x + 1$ : la limite vaut $2 \\times 3 + 1 = 7$."
         },
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p04_q5",
-          "type": "mcq",
-          "prompt": "L’affirmation « la limite à gauche en $3$ se note $\\lim_{x \\to 3, x > 3} f(x)$ » est :",
-          "options": [
-            "Fausse, la limite à gauche utilise la condition $x < 3$",
-            "Vraie seulement à droite",
-            "Vraie si $f$ est continue",
-            "Vraie"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "La condition $x > 3$ correspond à la limite à droite ; à gauche, on écrit $x < 3$."
+          "type": "true_false",
+          "prompt": "La limite à gauche de $f$ en $3$ se note $\\lim_{x \\to 3, x > 3} f(x)$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : à gauche, on prend $x < 3$ ; la notation est $\\lim_{x \\to 3, x < 3} f(x)$."
         },
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p04_q6",
@@ -1249,16 +1129,11 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
           "paragraphText": "• Exemple : $f$ est définie sur $\\mathbb{R} \\setminus \\{4\\}$ et ses limites à gauche et à droite en $4$ valent toutes les deux $-2$.\n$f$ admet donc une limite en $4$, égale à $-2$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l05_limites_continuite_p05_q3",
-            "type": "mcq",
-            "prompt": "Une fonction $f$, définie sur $\\mathbb{R} \\setminus \\{4\\}$, a une limite à gauche et une limite à droite en $4$ toutes deux égales à $-2$. Que vaut la limite de $f$ en $4$ ?",
-            "options": [
-              "$7$",
-              "$3$",
-              "$-2$",
-              "$4$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Les deux limites latérales valent $-2$ et $f$ n’est pas définie en $4$ : la limite en $4$ est $-2$."
+            "type": "fill_words",
+            "prompt": "$f$ est définie sur $\\mathbb{R} \\setminus \\{4\\}$ ; ses limites à gauche et à droite en $4$ valent $-2$. Sa limite en $4$ vaut donc ___.",
+            "options": ["$-2$","$4$","$2$","$-4$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$f$ n'est pas définie en $4$ et ses limites latérales sont égales : sa limite en $4$ est leur valeur commune, $-2$."
           }
         },
         {
@@ -1291,16 +1166,11 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
           "paragraphText": "• Remarque de la leçon : $f$ est continue en $a$ si et seulement si ses limites à gauche et à droite en $a$ sont toutes les deux égales à $f(a)$.\nC’est le critère pratique pour étudier la continuité d’une fonction définie par morceaux.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l05_limites_continuite_p05_q5",
-            "type": "mcq",
-            "prompt": "$f$ est continue en $a$ si et seulement si :",
-            "options": [
-              "Ses limites à gauche et à droite en $a$ valent toutes les deux $f(a)$",
-              "Sa limite à gauche en $a$ vaut $f(a)$ seulement",
-              "$f(a) = 0$",
-              "Sa limite à droite en $a$ existe"
-            ],
+            "type": "true_false",
+            "prompt": "$f$ est continue en $a$ si et seulement si ses limites à gauche et à droite en $a$ valent toutes les deux $f(a)$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "C’est la remarque qui suit les propriétés sur les limites latérales."
+            "explanation": "Vrai : c'est la caractérisation de la continuité par les limites latérales."
           }
         },
         {
@@ -1312,16 +1182,11 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
           "paragraphText": "• Exemple : pour la fonction définie par $f(x) = 3x - 1$ si $x < 1$ et par la fraction de numérateur $x - 1$ et de dénominateur $x + 1$ si $x \\geq 1$, la limite à gauche en $1$ vaut $2$ et la limite à droite en $1$ vaut $0$.\nComme $2 \\neq 0$, la fonction n'admet pas de limite en $1$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l05_limites_continuite_p05_q6",
-            "type": "mcq",
-            "prompt": "La fonction $f$ est définie par $f(x) = 3x - 1$ si $x < 1$ et $f(x) = \\frac{x - 1}{x + 1}$ si $x \\geq 1$. Que vaut sa limite à gauche en $1$ ?",
-            "options": [
-              "$0$",
-              "$1$",
-              "$2$",
-              "$3$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "À gauche, on utilise $3x - 1$ : $3 \\times 1 - 1 = 2$, différent de la limite à droite qui vaut $0$."
+            "type": "fill_words",
+            "prompt": "Avec $f(x) = 3x - 1$ si $x < 1$ et $f(x) = \\frac{x - 1}{x + 1}$ si $x \\geq 1$, la limite à gauche de $f$ en $1$ vaut ___.",
+            "options": ["$2$","$0$","$1$","$3$"],
+            "correctAnswerIndex": 0,
+            "explanation": "À gauche de $1$, on utilise $3x - 1$ : la limite vaut $3 \\times 1 - 1 = 2$."
           }
         },
         {
@@ -1386,16 +1251,11 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p05_q3",
-          "type": "mcq",
-          "prompt": "Une fonction $f$, définie sur $\\mathbb{R} \\setminus \\{4\\}$, a une limite à gauche et une limite à droite en $4$ toutes deux égales à $-2$. Que vaut la limite de $f$ en $4$ ?",
-          "options": [
-            "$7$",
-            "$3$",
-            "$-2$",
-            "$4$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Les deux limites latérales valent $-2$ et $f$ n’est pas définie en $4$ : la limite en $4$ est $-2$."
+          "type": "fill_words",
+          "prompt": "$f$ est définie sur $\\mathbb{R} \\setminus \\{4\\}$ ; ses limites à gauche et à droite en $4$ valent $-2$. Sa limite en $4$ vaut donc ___.",
+          "options": ["$-2$","$4$","$2$","$-4$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$f$ n'est pas définie en $4$ et ses limites latérales sont égales : sa limite en $4$ est leur valeur commune, $-2$."
         },
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p05_q4",
@@ -1412,29 +1272,19 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p05_q5",
-          "type": "mcq",
-          "prompt": "$f$ est continue en $a$ si et seulement si :",
-          "options": [
-            "Ses limites à gauche et à droite en $a$ valent toutes les deux $f(a)$",
-            "Sa limite à gauche en $a$ vaut $f(a)$ seulement",
-            "$f(a) = 0$",
-            "Sa limite à droite en $a$ existe"
-          ],
+          "type": "true_false",
+          "prompt": "$f$ est continue en $a$ si et seulement si ses limites à gauche et à droite en $a$ valent toutes les deux $f(a)$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "C’est la remarque qui suit les propriétés sur les limites latérales."
+          "explanation": "Vrai : c'est la caractérisation de la continuité par les limites latérales."
         },
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p05_q6",
-          "type": "mcq",
-          "prompt": "La fonction $f$ est définie par $f(x) = 3x - 1$ si $x < 1$ et $f(x) = \\frac{x - 1}{x + 1}$ si $x \\geq 1$. Que vaut sa limite à gauche en $1$ ?",
-          "options": [
-            "$0$",
-            "$1$",
-            "$2$",
-            "$3$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "À gauche, on utilise $3x - 1$ : $3 \\times 1 - 1 = 2$, différent de la limite à droite qui vaut $0$."
+          "type": "fill_words",
+          "prompt": "Avec $f(x) = 3x - 1$ si $x < 1$ et $f(x) = \\frac{x - 1}{x + 1}$ si $x \\geq 1$, la limite à gauche de $f$ en $1$ vaut ___.",
+          "options": ["$2$","$0$","$1$","$3$"],
+          "correctAnswerIndex": 0,
+          "explanation": "À gauche de $1$, on utilise $3x - 1$ : la limite vaut $3 \\times 1 - 1 = 2$."
         },
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p05_relier",
@@ -1504,16 +1354,11 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
           "paragraphText": "• Propriété : si $\\lim_{x \\to a} f(x) = l$ et $\\lim_{x \\to a} g(x) = l'$, alors la limite de $f + g$ en $a$ est $l + l'$.\nLa limite d’une somme est la somme des limites.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l05_limites_continuite_p06_q1",
-            "type": "mcq",
-            "prompt": "Si $\\lim_{x \\to 3} f(x) = -5$ et $\\lim_{x \\to 3} g(x) = 2$, que vaut $\\lim_{x \\to 3} (f + g)(x)$ ?",
-            "options": [
-              "$-7$",
-              "$-3$",
-              "$-10$",
-              "$3$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "On additionne les limites : $-5 + 2 = -3$."
+            "type": "fill_words",
+            "prompt": "Si $\\lim_{x \\to 3} f(x) = -5$ et $\\lim_{x \\to 3} g(x) = 2$, alors la limite de $f + g$ en $3$ vaut ___.",
+            "options": ["$-3$","$-7$","$-10$","$3$"],
+            "correctAnswerIndex": 0,
+            "explanation": "La limite d'une somme est la somme des limites : $-5 + 2 = -3$."
           }
         },
         {
@@ -1525,16 +1370,11 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
           "paragraphText": "• Propriété : sous les mêmes hypothèses, la limite du produit $fg$ en $a$ est le produit $l \\times l'$ des limites.\nLa limite d’un produit est le produit des limites.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l05_limites_continuite_p06_q2",
-            "type": "mcq",
-            "prompt": "Si $\\lim_{x \\to 3} f(x) = -5$ et $\\lim_{x \\to 3} g(x) = 2$, que vaut $\\lim_{x \\to 3} (f \\times g)(x)$ ?",
-            "options": [
-              "$-3$",
-              "$-7$",
-              "$10$",
-              "$-10$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "On multiplie les limites : $(-5) \\times 2 = -10$."
+            "type": "true_false",
+            "prompt": "Si $\\lim_{x \\to 3} f(x) = -5$ et $\\lim_{x \\to 3} g(x) = 2$, alors la limite de $f \\times g$ en $3$ vaut $10$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : la limite du produit est le produit des limites, $(-5) \\times 2 = -10$."
           }
         },
         {
@@ -1609,16 +1449,11 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
           "paragraphText": "• Exemple : la limite en $-2$ de la fraction de numérateur $x^2 - 4$ et de dénominateur $x + 2$ est indéterminée par substitution directe.\nOn factorise le numérateur en $(x - 2)(x + 2)$, on simplifie par $x + 2$, et il reste $x - 2$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l05_limites_continuite_p06_q6",
-            "type": "mcq",
-            "prompt": "Que vaut la limite en $-2$ de $\\frac{x^2 - 4}{x + 2}$ ?",
-            "options": [
-              "$0$",
-              "$-4$",
-              "$-2$",
-              "$4$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Après simplification, $\\frac{x^2 - 4}{x + 2} = x - 2$, donc la limite vaut $(-2) - 2 = -4$."
+            "type": "fill_words",
+            "prompt": "La limite en $-2$ de $\\frac{x^2 - 4}{x + 2}$ vaut ___.",
+            "options": ["$-4$","$0$","$-2$","$4$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$x^2 - 4 = (x - 2)(x + 2)$ ; après simplification il reste $x - 2$, qui tend vers $-2 - 2 = -4$."
           }
         },
         {
@@ -1678,29 +1513,19 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p06_q1",
-          "type": "mcq",
-          "prompt": "Si $\\lim_{x \\to 3} f(x) = -5$ et $\\lim_{x \\to 3} g(x) = 2$, que vaut $\\lim_{x \\to 3} (f + g)(x)$ ?",
-          "options": [
-            "$-7$",
-            "$-3$",
-            "$-10$",
-            "$3$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "On additionne les limites : $-5 + 2 = -3$."
+          "type": "fill_words",
+          "prompt": "Si $\\lim_{x \\to 3} f(x) = -5$ et $\\lim_{x \\to 3} g(x) = 2$, alors la limite de $f + g$ en $3$ vaut ___.",
+          "options": ["$-3$","$-7$","$-10$","$3$"],
+          "correctAnswerIndex": 0,
+          "explanation": "La limite d'une somme est la somme des limites : $-5 + 2 = -3$."
         },
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p06_q2",
-          "type": "mcq",
-          "prompt": "Si $\\lim_{x \\to 3} f(x) = -5$ et $\\lim_{x \\to 3} g(x) = 2$, que vaut $\\lim_{x \\to 3} (f \\times g)(x)$ ?",
-          "options": [
-            "$-3$",
-            "$-7$",
-            "$10$",
-            "$-10$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "On multiplie les limites : $(-5) \\times 2 = -10$."
+          "type": "true_false",
+          "prompt": "Si $\\lim_{x \\to 3} f(x) = -5$ et $\\lim_{x \\to 3} g(x) = 2$, alors la limite de $f \\times g$ en $3$ vaut $10$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : la limite du produit est le produit des limites, $(-5) \\times 2 = -10$."
         },
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p06_q3",
@@ -1743,16 +1568,11 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p06_q6",
-          "type": "mcq",
-          "prompt": "Que vaut la limite en $-2$ de $\\frac{x^2 - 4}{x + 2}$ ?",
-          "options": [
-            "$0$",
-            "$-4$",
-            "$-2$",
-            "$4$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Après simplification, $\\frac{x^2 - 4}{x + 2} = x - 2$, donc la limite vaut $(-2) - 2 = -4$."
+          "type": "fill_words",
+          "prompt": "La limite en $-2$ de $\\frac{x^2 - 4}{x + 2}$ vaut ___.",
+          "options": ["$-4$","$0$","$-2$","$4$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$x^2 - 4 = (x - 2)(x + 2)$ ; après simplification il reste $x - 2$, qui tend vers $-2 - 2 = -4$."
         },
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p06_q7",
@@ -1830,16 +1650,11 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
           "paragraphText": "• Situation complexe : soit $x$ la durée en minutes et $f(x)$ le coût en francs CFA.\nLa fonction vaut $150x$ sur $[0 ; 5]$, $750$ sur $]5 ; 10[$, $100x$ sur $[10 ; 30]$, puis $3000 + 50(x - 30)$ au-delà de $30$ minutes.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l05_limites_continuite_p07_q1",
-            "type": "mcq",
-            "prompt": "Un contrat téléphonique coûte $f(x) = 150x$ francs CFA pour $x$ minutes de communication, avec $0 \\leq x \\leq 5$. Que vaut $f(5)$, le coût de $5$ minutes de communication ?",
-            "options": [
-              "$700$",
-              "$150$",
-              "$800$",
-              "$750$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Sur le premier intervalle, $f(5) = 150 \\times 5 = 750$ francs CFA."
+            "type": "fill_words",
+            "prompt": "Un contrat coûte $f(x) = 150x$ francs CFA pour $x$ minutes ($0 \\leq x \\leq 5$). Le coût de $5$ minutes est de ___ francs CFA.",
+            "options": ["$750$","$700$","$150$","$800$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$f(5) = 150 \\times 5 = 750$ francs CFA."
           }
         },
         {
@@ -1872,16 +1687,11 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
           "paragraphText": "• À droite en $5$, la fonction coût est constante et vaut $750$.\nLes limites à gauche et à droite en $5$ valent toutes les deux $f(5) = 750$ : la fonction est continue en $5$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l05_limites_continuite_p07_q3",
-            "type": "mcq",
-            "prompt": "Un coût de communication vaut $f(x) = 150x$ pour $0 \\leq x \\leq 5$ et $f(x) = 750$ pour $5 < x < 10$. La fonction coût est-elle continue en $5$ ?",
-            "options": [
-              "Non, car la limite à droite vaut $1000$",
-              "Non, car $f$ n’est pas définie en $5$",
-              "Oui, car les limites latérales valent $f(5) = 750$",
-              "Oui, car le forfait vaut $750$ sur tout l’intervalle"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Les deux limites latérales et l’image en $5$ valent $750$ : c’est le critère de continuité."
+            "type": "true_false",
+            "prompt": "Un coût vaut $f(x) = 150x$ pour $0 \\leq x \\leq 5$ et $f(x) = 750$ pour $5 < x < 10$. Cette fonction coût est continue en $5$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : à gauche, la limite vaut $150 \\times 5 = 750$ ; à droite, le forfait vaut $750$ ; et $f(5) = 750$."
           }
         },
         {
@@ -1893,16 +1703,11 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
           "paragraphText": "• Sur $[10 ; 30]$, la fonction coût vaut $100x$, donc $f(30) = 100 \\times 30 = 3000$.\nLa limite à gauche en $30$ vaut également $3000$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l05_limites_continuite_p07_q4",
-            "type": "mcq",
-            "prompt": "Un coût de communication vaut $f(x) = 100x$ pour $10 \\leq x \\leq 30$ (x en minutes, coût en francs CFA). Que vaut $f(30)$, le coût de $30$ minutes de communication ?",
-            "options": [
-              "$300$",
-              "$3050$",
-              "$100$",
-              "$3000$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Sur l’intervalle $[10 ; 30]$, $f(30) = 100 \\times 30 = 3000$ francs CFA."
+            "type": "fill_words",
+            "prompt": "Un coût de communication vaut $f(x) = 100x$ francs CFA pour $10 \\leq x \\leq 30$ minutes. Le coût de $30$ minutes est de ___ francs CFA.",
+            "options": ["$3000$","$300$","$3050$","$100$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$f(30) = 100 \\times 30 = 3000$ francs CFA."
           }
         },
         {
@@ -1983,16 +1788,11 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p07_q1",
-          "type": "mcq",
-          "prompt": "Un contrat téléphonique coûte $f(x) = 150x$ francs CFA pour $x$ minutes de communication, avec $0 \\leq x \\leq 5$. Que vaut $f(5)$, le coût de $5$ minutes de communication ?",
-          "options": [
-            "$700$",
-            "$150$",
-            "$800$",
-            "$750$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Sur le premier intervalle, $f(5) = 150 \\times 5 = 750$ francs CFA."
+          "type": "fill_words",
+          "prompt": "Un contrat coûte $f(x) = 150x$ francs CFA pour $x$ minutes ($0 \\leq x \\leq 5$). Le coût de $5$ minutes est de ___ francs CFA.",
+          "options": ["$750$","$700$","$150$","$800$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$f(5) = 150 \\times 5 = 750$ francs CFA."
         },
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p07_q2",
@@ -2009,29 +1809,19 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p07_q3",
-          "type": "mcq",
-          "prompt": "Un coût de communication vaut $f(x) = 150x$ pour $0 \\leq x \\leq 5$ et $f(x) = 750$ pour $5 < x < 10$. La fonction coût est-elle continue en $5$ ?",
-          "options": [
-            "Non, car la limite à droite vaut $1000$",
-            "Non, car $f$ n’est pas définie en $5$",
-            "Oui, car les limites latérales valent $f(5) = 750$",
-            "Oui, car le forfait vaut $750$ sur tout l’intervalle"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Les deux limites latérales et l’image en $5$ valent $750$ : c’est le critère de continuité."
+          "type": "true_false",
+          "prompt": "Un coût vaut $f(x) = 150x$ pour $0 \\leq x \\leq 5$ et $f(x) = 750$ pour $5 < x < 10$. Cette fonction coût est continue en $5$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : à gauche, la limite vaut $150 \\times 5 = 750$ ; à droite, le forfait vaut $750$ ; et $f(5) = 750$."
         },
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p07_q4",
-          "type": "mcq",
-          "prompt": "Un coût de communication vaut $f(x) = 100x$ pour $10 \\leq x \\leq 30$ (x en minutes, coût en francs CFA). Que vaut $f(30)$, le coût de $30$ minutes de communication ?",
-          "options": [
-            "$300$",
-            "$3050$",
-            "$100$",
-            "$3000$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Sur l’intervalle $[10 ; 30]$, $f(30) = 100 \\times 30 = 3000$ francs CFA."
+          "type": "fill_words",
+          "prompt": "Un coût de communication vaut $f(x) = 100x$ francs CFA pour $10 \\leq x \\leq 30$ minutes. Le coût de $30$ minutes est de ___ francs CFA.",
+          "options": ["$3000$","$300$","$3050$","$100$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$f(30) = 100 \\times 30 = 3000$ francs CFA."
         },
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p07_q5",

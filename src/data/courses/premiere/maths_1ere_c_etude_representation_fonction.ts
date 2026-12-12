@@ -68,16 +68,11 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "paragraphText": "• Exemples de la leçon : les fonctions constante, $x \\mapsto x^2$, $x \\mapsto |x|$ et $x \\mapsto \\cos x$ sont paires.\nElles donnent la même image pour $x$ et pour $-x$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p01_q2",
-            "type": "mcq",
-            "prompt": "Une fonction $f$ est paire lorsque $f(-x) = f(x)$ pour tout $x$ de son ensemble de définition. Laquelle de ces fonctions est paire ?",
-            "options": [
-              "$x \\mapsto x^3$",
-              "$x \\mapsto \\sin x$",
-              "$x \\mapsto x^2$",
-              "$x \\mapsto \\frac{1}{x}$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "La fonction carré figure dans la liste des fonctions paires de la leçon."
+            "type": "fill_words",
+            "prompt": "Parmi $x \\mapsto x^3$, $x \\mapsto \\sin x$ et $x \\mapsto x^2$, la fonction paire est ___.",
+            "options": ["$x \\mapsto x^2$","$x \\mapsto x^3$","$x \\mapsto \\sin x$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$(-x)^2 = x^2$ ; en revanche $(-x)^3 = -x^3$ et $\\sin(-x) = -\\sin x$ (fonctions impaires)."
           }
         },
         {
@@ -110,16 +105,11 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "paragraphText": "• Propriété : $f$ est paire si et seulement si la droite $(OJ)$ est un axe de symétrie de $(C_f)$ dans un repère orthogonal.\nOn peut donc reconnaître une fonction paire en lisant sa courbe.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p01_q4",
-            "type": "mcq",
-            "prompt": "Si la courbe de $f$ admet la droite $(OJ)$ comme axe de symétrie, alors $f$ est :",
-            "options": [
-              "Impaire",
-              "Périodique",
-              "Paire",
-              "Constante"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "L’axe des ordonnées comme axe de symétrie caractérise les fonctions paires."
+            "type": "fill_words",
+            "prompt": "Si la courbe de $f$ admet la droite $(OJ)$ comme axe de symétrie, alors $f$ est ___.",
+            "options": ["paire","impaire","périodique"],
+            "correctAnswerIndex": 0,
+            "explanation": "Symétrie par rapport à l'axe des ordonnées : $f(-x) = f(x)$."
           }
         },
         {
@@ -152,16 +142,11 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "paragraphText": "• Remarque : un ensemble $E$ est symétrique par rapport à zéro lorsque tout $x$ de $E$ y a aussi son opposé $-x$.\nSans cette condition sur $D_f$, la fonction ne peut être ni paire ni impaire, comme dans un exercice où $D_f$ est $\\mathbb{R}$ privé de $1$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p01_q6",
-            "type": "mcq",
-            "prompt": "Un ensemble $E$ est symétrique par rapport à zéro lorsque :",
-            "options": [
-              "Pour tout $x$ de $E$, $-x$ appartient aussi à $E$",
-              "Il contient $0$ seulement",
-              "Il est inclus dans $[0 ; +\\infty[$",
-              "Il contient $1$ et $-1$ seulement"
-            ],
+            "type": "true_false",
+            "prompt": "Un ensemble $E$ est symétrique par rapport à zéro si, pour tout $x$ de $E$, $-x$ appartient aussi à $E$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "C’est la définition donnée en remarque dans la leçon."
+            "explanation": "Vrai : c'est la première condition à vérifier pour étudier la parité."
           }
         },
         {
@@ -213,16 +198,11 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         },
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p01_q2",
-          "type": "mcq",
-          "prompt": "Une fonction $f$ est paire lorsque $f(-x) = f(x)$ pour tout $x$ de son ensemble de définition. Laquelle de ces fonctions est paire ?",
-          "options": [
-            "$x \\mapsto x^3$",
-            "$x \\mapsto \\sin x$",
-            "$x \\mapsto x^2$",
-            "$x \\mapsto \\frac{1}{x}$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "La fonction carré figure dans la liste des fonctions paires de la leçon."
+          "type": "fill_words",
+          "prompt": "Parmi $x \\mapsto x^3$, $x \\mapsto \\sin x$ et $x \\mapsto x^2$, la fonction paire est ___.",
+          "options": ["$x \\mapsto x^2$","$x \\mapsto x^3$","$x \\mapsto \\sin x$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$(-x)^2 = x^2$ ; en revanche $(-x)^3 = -x^3$ et $\\sin(-x) = -\\sin x$ (fonctions impaires)."
         },
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p01_q3",
@@ -239,16 +219,11 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         },
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p01_q4",
-          "type": "mcq",
-          "prompt": "Si la courbe de $f$ admet la droite $(OJ)$ comme axe de symétrie, alors $f$ est :",
-          "options": [
-            "Impaire",
-            "Périodique",
-            "Paire",
-            "Constante"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "L’axe des ordonnées comme axe de symétrie caractérise les fonctions paires."
+          "type": "fill_words",
+          "prompt": "Si la courbe de $f$ admet la droite $(OJ)$ comme axe de symétrie, alors $f$ est ___.",
+          "options": ["paire","impaire","périodique"],
+          "correctAnswerIndex": 0,
+          "explanation": "Symétrie par rapport à l'axe des ordonnées : $f(-x) = f(x)$."
         },
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p01_q5",
@@ -265,16 +240,11 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         },
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p01_q6",
-          "type": "mcq",
-          "prompt": "Un ensemble $E$ est symétrique par rapport à zéro lorsque :",
-          "options": [
-            "Pour tout $x$ de $E$, $-x$ appartient aussi à $E$",
-            "Il contient $0$ seulement",
-            "Il est inclus dans $[0 ; +\\infty[$",
-            "Il contient $1$ et $-1$ seulement"
-          ],
+          "type": "true_false",
+          "prompt": "Un ensemble $E$ est symétrique par rapport à zéro si, pour tout $x$ de $E$, $-x$ appartient aussi à $E$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "C’est la définition donnée en remarque dans la leçon."
+          "explanation": "Vrai : c'est la première condition à vérifier pour étudier la parité."
         },
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p01_relier",
@@ -399,16 +369,11 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "paragraphText": "• Propriété : $f$ est impaire si et seulement si le point $O$ est un centre de symétrie de $(C_f)$.\nOn peut donc reconnaître une fonction impaire en lisant sa courbe.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p02_q4",
-            "type": "mcq",
-            "prompt": "Si la courbe de $f$ admet le point $O$ comme centre de symétrie, alors $f$ est :",
-            "options": [
-              "Paire",
-              "Impaire",
-              "Périodique",
-              "Affine"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "L’origine comme centre de symétrie caractérise les fonctions impaires."
+            "type": "fill_words",
+            "prompt": "Si la courbe de $f$ admet le point $O$ comme centre de symétrie, alors $f$ est ___.",
+            "options": ["impaire","paire","affine"],
+            "correctAnswerIndex": 0,
+            "explanation": "Symétrie par rapport à l'origine : $f(-x) = -f(x)$."
           }
         },
         {
@@ -420,16 +385,11 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "paragraphText": "• Remarque : lorsque $f$ est impaire, il suffit de l’étudier sur $D_f \\cap [0 ; +\\infty[$.\nLa courbe est ensuite complétée par la symétrie par rapport au point $O$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p02_q5",
-            "type": "mcq",
-            "prompt": "Pour une fonction impaire, la partie négative de la courbe s’obtient par :",
-            "options": [
-              "La symétrie par rapport au point $O$",
-              "La symétrie par rapport à la droite $(OJ)$",
-              "Une translation",
-              "Aucun procédé"
-            ],
+            "type": "fill_words",
+            "prompt": "Pour une fonction impaire, on obtient la partie de la courbe pour $x < 0$ par la symétrie ___.",
+            "options": ["de centre $O$","d'axe $(OJ)$","d'axe $(OI)$"],
             "correctAnswerIndex": 0,
-            "explanation": "Le centre de symétrie d’une fonction impaire est l’origine $O$."
+            "explanation": "La courbe d'une fonction impaire est symétrique par rapport à l'origine $O$."
           }
         },
         {
@@ -441,16 +401,11 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "paragraphText": "• Exemple : pour $f(x) = x^2 + 4x - 8$, on a $f(-x) = x^2 - 4x - 8$.\nCette image n’est ni $f(x)$ ni $-f(x)$ : la fonction n’est ni paire ni impaire, bien que $D_f = \\mathbb{R}$ soit symétrique.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p02_q6",
-            "type": "mcq",
-            "prompt": "Pour $f(x) = x^2 + 4x - 8$, la fonction est :",
-            "options": [
-              "Paire",
-              "Impaire",
-              "Paire et impaire",
-              "Ni paire ni impaire"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "$f(-x) = x^2 - 4x - 8$ diffère à la fois de $f(x)$ et de $-f(x)$."
+            "type": "true_false",
+            "prompt": "La fonction $f(x) = x^2 + 4x - 8$ est paire.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : $f(1) = -3$ et $f(-1) = -11$, donc $f(-1) \\neq f(1)$ ; elle n'est ni paire ni impaire."
           }
         },
         {
@@ -528,42 +483,27 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         },
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p02_q4",
-          "type": "mcq",
-          "prompt": "Si la courbe de $f$ admet le point $O$ comme centre de symétrie, alors $f$ est :",
-          "options": [
-            "Paire",
-            "Impaire",
-            "Périodique",
-            "Affine"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "L’origine comme centre de symétrie caractérise les fonctions impaires."
+          "type": "fill_words",
+          "prompt": "Si la courbe de $f$ admet le point $O$ comme centre de symétrie, alors $f$ est ___.",
+          "options": ["impaire","paire","affine"],
+          "correctAnswerIndex": 0,
+          "explanation": "Symétrie par rapport à l'origine : $f(-x) = -f(x)$."
         },
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p02_q5",
-          "type": "mcq",
-          "prompt": "Pour une fonction impaire, la partie négative de la courbe s’obtient par :",
-          "options": [
-            "La symétrie par rapport au point $O$",
-            "La symétrie par rapport à la droite $(OJ)$",
-            "Une translation",
-            "Aucun procédé"
-          ],
+          "type": "fill_words",
+          "prompt": "Pour une fonction impaire, on obtient la partie de la courbe pour $x < 0$ par la symétrie ___.",
+          "options": ["de centre $O$","d'axe $(OJ)$","d'axe $(OI)$"],
           "correctAnswerIndex": 0,
-          "explanation": "Le centre de symétrie d’une fonction impaire est l’origine $O$."
+          "explanation": "La courbe d'une fonction impaire est symétrique par rapport à l'origine $O$."
         },
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p02_q6",
-          "type": "mcq",
-          "prompt": "Pour $f(x) = x^2 + 4x - 8$, la fonction est :",
-          "options": [
-            "Paire",
-            "Impaire",
-            "Paire et impaire",
-            "Ni paire ni impaire"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "$f(-x) = x^2 - 4x - 8$ diffère à la fois de $f(x)$ et de $-f(x)$."
+          "type": "true_false",
+          "prompt": "La fonction $f(x) = x^2 + 4x - 8$ est paire.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : $f(1) = -3$ et $f(-1) = -11$, donc $f(-1) \\neq f(1)$ ; elle n'est ni paire ni impaire."
         },
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p02_relier",
@@ -649,16 +589,11 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "paragraphText": "• Exemple : pour $f(x) = -2(x - 3)^2 + 5$ et $a = 3$, le symétrique de $x$ est $6 - x$, qui appartient à $\\mathbb{R}$.\nOn vérifie $f(6 - x) = -2(3 - x)^2 + 5 = -2(x - 3)^2 + 5 = f(x)$ : la droite est un axe de symétrie.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p03_q2",
-            "type": "mcq",
-            "prompt": "Pour $a = 3$, le symétrique de $x$ dans le critère est :",
-            "options": [
-              "$6 - x$",
-              "$3 - x$",
-              "$x - 3$",
-              "$2x - 3$"
-            ],
+            "type": "fill_words",
+            "prompt": "Pour l'axe $x = 3$, le symétrique de $x$ dans le critère $f(2a - x) = f(x)$ est ___.",
+            "options": ["$6 - x$","$3 - x$","$x - 3$"],
             "correctAnswerIndex": 0,
-            "explanation": "Le symétrique est $2a - x$, soit $6 - x$ quand $a$ vaut $3$."
+            "explanation": "$2a - x = 2 \\times 3 - x = 6 - x$."
           }
         },
         {
@@ -691,16 +626,11 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "paragraphText": "• Exemple : pour $g(x) = (x - 2)^3 + 3$ et $a = 2$, le symétrique de $x$ est $4 - x$.\nOn obtient $g(4 - x) + g(x) = 6$, car $(2 - x)^3 = -(x - 2)^3$ : la somme vaut $2b$ avec $b = 3$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p03_q4",
-            "type": "mcq",
-            "prompt": "Pour $g(x) = (x - 2)^3 + 3$, la somme $g(4 - x) + g(x)$ vaut :",
-            "options": [
-              "$6$",
-              "$0$",
-              "$3$",
-              "$2$"
-            ],
+            "type": "fill_words",
+            "prompt": "Pour $g(x) = (x - 2)^3 + 3$, la somme $g(4 - x) + g(x)$ vaut ___.",
+            "options": ["$6$","$0$","$3$"],
             "correctAnswerIndex": 0,
-            "explanation": "Elle vaut $2b = 6$ puisque le centre est $A(2 ; 3)$."
+            "explanation": "$(2 - x)^3 + (x - 2)^3 = 0$, il reste $3 + 3 = 6 = 2 \\times 3$ : $A(2 ; 3)$ est centre de symétrie."
           }
         },
         {
@@ -733,16 +663,11 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "paragraphText": "• Piège : un axe conserve l’image, $f(2a - x) = f(x)$, tandis qu’un centre fait intervenir une somme, $f(2a - x) + f(x) = 2b$.\nLe cas de la parité correspond à $a = 0$ pour l’axe, et le cas de l’imparité au centre $O$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p03_q6",
-            "type": "mcq",
-            "prompt": "Le critère qui contient une somme d’images égale à $2b$ correspond à :",
-            "options": [
-              "Un axe de symétrie",
-              "Un centre de symétrie",
-              "Une asymptote",
-              "Une période"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "La somme égale à $2b$ est la signature du centre de symétrie $A(a ; b)$."
+            "type": "true_false",
+            "prompt": "Le critère $f(2a - x) + f(x) = 2b$ caractérise un centre de symétrie $A(a ; b)$ de la courbe.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : pour un axe $x = a$, le critère est $f(2a - x) = f(x)$."
           }
         },
         {
@@ -794,16 +719,11 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         },
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p03_q2",
-          "type": "mcq",
-          "prompt": "Pour $a = 3$, le symétrique de $x$ dans le critère est :",
-          "options": [
-            "$6 - x$",
-            "$3 - x$",
-            "$x - 3$",
-            "$2x - 3$"
-          ],
+          "type": "fill_words",
+          "prompt": "Pour l'axe $x = 3$, le symétrique de $x$ dans le critère $f(2a - x) = f(x)$ est ___.",
+          "options": ["$6 - x$","$3 - x$","$x - 3$"],
           "correctAnswerIndex": 0,
-          "explanation": "Le symétrique est $2a - x$, soit $6 - x$ quand $a$ vaut $3$."
+          "explanation": "$2a - x = 2 \\times 3 - x = 6 - x$."
         },
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p03_q3",
@@ -820,16 +740,11 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         },
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p03_q4",
-          "type": "mcq",
-          "prompt": "Pour $g(x) = (x - 2)^3 + 3$, la somme $g(4 - x) + g(x)$ vaut :",
-          "options": [
-            "$6$",
-            "$0$",
-            "$3$",
-            "$2$"
-          ],
+          "type": "fill_words",
+          "prompt": "Pour $g(x) = (x - 2)^3 + 3$, la somme $g(4 - x) + g(x)$ vaut ___.",
+          "options": ["$6$","$0$","$3$"],
           "correctAnswerIndex": 0,
-          "explanation": "Elle vaut $2b = 6$ puisque le centre est $A(2 ; 3)$."
+          "explanation": "$(2 - x)^3 + (x - 2)^3 = 0$, il reste $3 + 3 = 6 = 2 \\times 3$ : $A(2 ; 3)$ est centre de symétrie."
         },
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p03_q5",
@@ -846,16 +761,11 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         },
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p03_q6",
-          "type": "mcq",
-          "prompt": "Le critère qui contient une somme d’images égale à $2b$ correspond à :",
-          "options": [
-            "Un axe de symétrie",
-            "Un centre de symétrie",
-            "Une asymptote",
-            "Une période"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "La somme égale à $2b$ est la signature du centre de symétrie $A(a ; b)$."
+          "type": "true_false",
+          "prompt": "Le critère $f(2a - x) + f(x) = 2b$ caractérise un centre de symétrie $A(a ; b)$ de la courbe.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : pour un axe $x = a$, le critère est $f(2a - x) = f(x)$."
         },
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p03_relier",
@@ -938,16 +848,11 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "paragraphText": "• Exemples de la leçon : $\\cos$ et $\\sin$ sont périodiques de période $2\\pi$.\nLa fonction $\\tan$ est périodique de période $\\pi$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p04_q2",
-            "type": "mcq",
-            "prompt": "La période de la fonction tangente donnée par la leçon est :",
-            "options": [
-              "$2\\pi$",
-              "$\\pi$",
-              "$\\frac{\\pi}{2}$",
-              "$1$"
-            ],
+            "type": "true_false",
+            "prompt": "La fonction tangente est périodique de période $2\\pi$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "La leçon donne $\\pi$ pour la tangente, contre $2\\pi$ pour le sinus et le cosinus."
+            "explanation": "Faux : $\\tan(x + \\pi) = \\tan x$, sa période est $\\pi$."
           }
         },
         {
@@ -959,16 +864,11 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "paragraphText": "• Exemple de la leçon : $D_f = \\mathbb{R}$, donc $x + \\pi$ et $x - \\pi$ restent dans $D_f$.\nEnsuite $\\sin(2(x + \\pi)) = \\sin(2x + 2\\pi) = \\sin(2x)$ car le sinus est $2\\pi$-périodique.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p04_q3",
-            "type": "mcq",
-            "prompt": "On sait que la fonction sinus est périodique de période $2\\pi$. Quelle est la période de la fonction $x \\mapsto \\sin(2x)$, définie sur $\\mathbb{R}$ ?",
-            "options": [
-              "$2\\pi$",
-              "$\\frac{\\pi}{2}$",
-              "$4\\pi$",
-              "$\\pi$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Ajouter $\\pi$ à $x$ ajoute $2\\pi$ à l’argument du sinus, qui est invariant."
+            "type": "fill_words",
+            "prompt": "Le sinus a pour période $2\\pi$ ; la fonction $x \\mapsto \\sin(2x)$, définie sur $\\mathbb{R}$, a pour période ___.",
+            "options": ["$\\pi$","$2\\pi$","$4\\pi$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\sin(2(x + \\pi)) = \\sin(2x + 2\\pi) = \\sin(2x)$."
           }
         },
         {
@@ -1022,16 +922,11 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "paragraphText": "• Piège : par définition, $T$ est un nombre réel strictement positif.\nIl faut aussi vérifier les deux appartenances $x + T \\in D_f$ et $x - T \\in D_f$, pas seulement l’égalité des images.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p04_q6",
-            "type": "mcq",
-            "prompt": "Dans la définition, la période $T$ doit être :",
-            "options": [
-              "Un entier",
-              "Égale à $0$",
-              "Strictement positive",
-              "Négative"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "La définition exige un réel strictement positif."
+            "type": "fill_words",
+            "prompt": "Dans la définition d'une fonction périodique, la période $T$ doit être strictement ___.",
+            "options": ["positive","négative","entière"],
+            "correctAnswerIndex": 0,
+            "explanation": "On choisit $T > 0$ ; elle n'a pas besoin d'être entière ($\\pi$, $2\\pi$…)."
           }
         },
         {
@@ -1083,29 +978,19 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         },
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p04_q2",
-          "type": "mcq",
-          "prompt": "La période de la fonction tangente donnée par la leçon est :",
-          "options": [
-            "$2\\pi$",
-            "$\\pi$",
-            "$\\frac{\\pi}{2}$",
-            "$1$"
-          ],
+          "type": "true_false",
+          "prompt": "La fonction tangente est périodique de période $2\\pi$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "La leçon donne $\\pi$ pour la tangente, contre $2\\pi$ pour le sinus et le cosinus."
+          "explanation": "Faux : $\\tan(x + \\pi) = \\tan x$, sa période est $\\pi$."
         },
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p04_q3",
-          "type": "mcq",
-          "prompt": "On sait que la fonction sinus est périodique de période $2\\pi$. Quelle est la période de la fonction $x \\mapsto \\sin(2x)$, définie sur $\\mathbb{R}$ ?",
-          "options": [
-            "$2\\pi$",
-            "$\\frac{\\pi}{2}$",
-            "$4\\pi$",
-            "$\\pi$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Ajouter $\\pi$ à $x$ ajoute $2\\pi$ à l’argument du sinus, qui est invariant."
+          "type": "fill_words",
+          "prompt": "Le sinus a pour période $2\\pi$ ; la fonction $x \\mapsto \\sin(2x)$, définie sur $\\mathbb{R}$, a pour période ___.",
+          "options": ["$\\pi$","$2\\pi$","$4\\pi$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\sin(2(x + \\pi)) = \\sin(2x + 2\\pi) = \\sin(2x)$."
         },
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p04_q4",
@@ -1135,16 +1020,11 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         },
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p04_q6",
-          "type": "mcq",
-          "prompt": "Dans la définition, la période $T$ doit être :",
-          "options": [
-            "Un entier",
-            "Égale à $0$",
-            "Strictement positive",
-            "Négative"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "La définition exige un réel strictement positif."
+          "type": "fill_words",
+          "prompt": "Dans la définition d'une fonction périodique, la période $T$ doit être strictement ___.",
+          "options": ["positive","négative","entière"],
+          "correctAnswerIndex": 0,
+          "explanation": "On choisit $T > 0$ ; elle n'a pas besoin d'être entière ($\\pi$, $2\\pi$…)."
         },
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p04_relier",
@@ -1206,16 +1086,11 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "paragraphText": "• Définition : si la limite en $+\\infty$ de $f(x) - (ax + b)$ est $0$, la droite d’équation $y = ax + b$ est une asymptote oblique à $(C_f)$ en $+\\infty$.\nLa même définition vaut en $-\\infty$, avec $a$ non nul.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p05_q1",
-            "type": "mcq",
-            "prompt": "La droite $y = ax + b$ est une asymptote oblique en $+\\infty$ lorsque la limite de $f(x) - (ax + b)$ en $+\\infty$ vaut :",
-            "options": [
-              "$a$",
-              "$+\\infty$",
-              "$0$",
-              "$b$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "L’écart entre la courbe et la droite tend vers zéro."
+            "type": "fill_words",
+            "prompt": "La droite $y = ax + b$ est asymptote oblique en $+\\infty$ si $f(x) - (ax + b)$ tend vers ___ en $+\\infty$.",
+            "options": ["$0$","$a$","$+\\infty$"],
+            "correctAnswerIndex": 0,
+            "explanation": "L'écart vertical entre la courbe et la droite doit devenir nul."
           }
         },
         {
@@ -1269,16 +1144,11 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "paragraphText": "• Pour $f(x) = 2x + 5 + \\frac{4}{x - 1}$, l’écart entre $f(x)$ et $2x + 5$ est $\\frac{4}{x - 1}$, dont la limite en $+\\infty$ et en $-\\infty$ est $0$.\nLa droite d’équation $y = 2x + 5$ est donc une asymptote à $(C_f)$ aux deux infinis.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p05_q4",
-            "type": "mcq",
-            "prompt": "La courbe de $f(x) = \\frac{2x^2 + 3x - 1}{x - 1} = 2x + 5 + \\frac{4}{x - 1}$ admet une droite asymptote d’équation :",
-            "options": [
-              "$y = 2x - 5$",
-              "$y = x + 5$",
-              "$y = 2x + 5$",
-              "$y = 4x + 5$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "C’est la partie affine de la forme réduite, l’écart tendant vers $0$."
+            "type": "true_false",
+            "prompt": "La courbe de $f(x) = 2x + 5 + \\frac{4}{x - 1}$ admet la droite $y = 2x + 5$ comme asymptote oblique.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $f(x) - (2x + 5) = \\frac{4}{x - 1}$ tend vers $0$ à l'infini."
           }
         },
         {
@@ -1290,16 +1160,11 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "paragraphText": "• Exemple : pour $f(x) = \\frac{x^2 - 3x + 3}{x - 2} = x - 1 + \\frac{1}{x - 2}$, l’écart à l’asymptote $y = x - 1$ est $\\frac{1}{x - 2}$.\nSur $]2 ; +\\infty[$ cet écart est positif : la courbe est au-dessus de l’asymptote.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p05_q5",
-            "type": "mcq",
-            "prompt": "Pour $f(x) = x - 1 + \\frac{1}{x - 2}$, sur $]2 ; +\\infty[$, la courbe est par rapport à son asymptote oblique $y = x - 1$ :",
-            "options": [
-              "Au-dessous",
-              "Confondue",
-              "Au-dessus",
-              "Verticale"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "L’écart $\\frac{1}{x - 2}$ est positif pour $x > 2$, donc la courbe est au-dessus."
+            "type": "fill_words",
+            "prompt": "Pour $f(x) = x - 1 + \\frac{1}{x - 2}$, sur $]2 ; +\\infty[$, la courbe est ___ de son asymptote $y = x - 1$.",
+            "options": ["au-dessus","au-dessous","à gauche"],
+            "correctAnswerIndex": 0,
+            "explanation": "$f(x) - (x - 1) = \\frac{1}{x - 2} > 0$ pour $x > 2$."
           }
         },
         {
@@ -1359,16 +1224,11 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
       "exercises": [
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p05_q1",
-          "type": "mcq",
-          "prompt": "La droite $y = ax + b$ est une asymptote oblique en $+\\infty$ lorsque la limite de $f(x) - (ax + b)$ en $+\\infty$ vaut :",
-          "options": [
-            "$a$",
-            "$+\\infty$",
-            "$0$",
-            "$b$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "L’écart entre la courbe et la droite tend vers zéro."
+          "type": "fill_words",
+          "prompt": "La droite $y = ax + b$ est asymptote oblique en $+\\infty$ si $f(x) - (ax + b)$ tend vers ___ en $+\\infty$.",
+          "options": ["$0$","$a$","$+\\infty$"],
+          "correctAnswerIndex": 0,
+          "explanation": "L'écart vertical entre la courbe et la droite doit devenir nul."
         },
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p05_q2",
@@ -1398,29 +1258,19 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         },
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p05_q4",
-          "type": "mcq",
-          "prompt": "La courbe de $f(x) = \\frac{2x^2 + 3x - 1}{x - 1} = 2x + 5 + \\frac{4}{x - 1}$ admet une droite asymptote d’équation :",
-          "options": [
-            "$y = 2x - 5$",
-            "$y = x + 5$",
-            "$y = 2x + 5$",
-            "$y = 4x + 5$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "C’est la partie affine de la forme réduite, l’écart tendant vers $0$."
+          "type": "true_false",
+          "prompt": "La courbe de $f(x) = 2x + 5 + \\frac{4}{x - 1}$ admet la droite $y = 2x + 5$ comme asymptote oblique.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $f(x) - (2x + 5) = \\frac{4}{x - 1}$ tend vers $0$ à l'infini."
         },
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p05_q5",
-          "type": "mcq",
-          "prompt": "Pour $f(x) = x - 1 + \\frac{1}{x - 2}$, sur $]2 ; +\\infty[$, la courbe est par rapport à son asymptote oblique $y = x - 1$ :",
-          "options": [
-            "Au-dessous",
-            "Confondue",
-            "Au-dessus",
-            "Verticale"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "L’écart $\\frac{1}{x - 2}$ est positif pour $x > 2$, donc la courbe est au-dessus."
+          "type": "fill_words",
+          "prompt": "Pour $f(x) = x - 1 + \\frac{1}{x - 2}$, sur $]2 ; +\\infty[$, la courbe est ___ de son asymptote $y = x - 1$.",
+          "options": ["au-dessus","au-dessous","à gauche"],
+          "correctAnswerIndex": 0,
+          "explanation": "$f(x) - (x - 1) = \\frac{1}{x - 2} > 0$ pour $x > 2$."
         },
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p05_q6",
@@ -1496,16 +1346,11 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "paragraphText": "• Exemple : pour $f(x) = \\frac{2x - 1}{x + 1}$, les limites en $-\\infty$ et en $+\\infty$ valent $2$.\nLa droite d’équation $y = 2$ est donc une asymptote horizontale aux deux infinis.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p06_q1",
-            "type": "mcq",
-            "prompt": "Pour $f(x) = \\frac{2x - 1}{x + 1}$, la limite en $+\\infty$ vaut :",
-            "options": [
-              "$0$",
-              "$2$",
-              "$+\\infty$",
-              "$-1$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le rapport des termes dominants donne $2$, d’où l’asymptote horizontale $y = 2$."
+            "type": "fill_words",
+            "prompt": "Pour $f(x) = \\frac{2x - 1}{x + 1}$, la limite en $+\\infty$ vaut ___.",
+            "options": ["$2$","$0$","$-1$"],
+            "correctAnswerIndex": 0,
+            "explanation": "On garde le quotient des termes de plus haut degré : $\\frac{2x}{x} = 2$."
           }
         },
         {
@@ -1538,16 +1383,11 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "paragraphText": "• Pour $f(x) = \\frac{2x - 1}{x + 1}$, la dérivée est $f^\\prime(x) = \\frac{3}{(x + 1)^2}$, strictement positive sur $D_f$.\nLa fonction est donc croissante sur chacun des intervalles $]-\\infty ; -1[$ et $]-1 ; +\\infty[$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p06_q3",
-            "type": "mcq",
-            "prompt": "Pour $f(x) = \\frac{2x - 1}{x + 1}$, $f^\\prime(x)$ vaut :",
-            "options": [
-              "$\\frac{-3}{(x + 1)^2}$",
-              "$\\frac{2}{(x + 1)^2}$",
-              "$\\frac{3}{(x + 1)^2}$",
-              "$\\frac{1}{x + 1}$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le quotient donne le numérateur $2(x + 1) - (2x - 1) = 3$, sur $(x + 1)^2$."
+            "type": "fill_words",
+            "prompt": "Pour $f(x) = \\frac{2x - 1}{x + 1}$, on a $f^\\prime(x) =$ ___.",
+            "options": ["$\\frac{3}{(x + 1)^2}$","$\\frac{-3}{(x + 1)^2}$","$\\frac{2}{(x + 1)^2}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$f^\\prime(x) = \\frac{2(x + 1) - (2x - 1)}{(x + 1)^2} = \\frac{3}{(x + 1)^2}$."
           }
         },
         {
@@ -1559,16 +1399,11 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "paragraphText": "• Pour $f(x) = \\frac{2x - 1}{x + 1}$, en posant $g(x) = f(x - 1) - 2$, on obtient $g(x) = -\\frac{3}{x}$, une fonction impaire.\nLe point $A(-1 ; 2)$ est donc un centre de symétrie de la courbe, au croisement des deux asymptotes.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p06_q4",
-            "type": "mcq",
-            "prompt": "Le centre de symétrie de la courbe de $f(x) = \\frac{2x - 1}{x + 1}$ est :",
-            "options": [
-              "$A(0 ; 2)$",
-              "$A(-1 ; 2)$",
-              "$A(2 ; -1)$",
-              "$A(-1 ; 0)$"
-            ],
+            "type": "true_false",
+            "prompt": "Le centre de symétrie de la courbe de $f(x) = \\frac{2x - 1}{x + 1}$ est le point $A(0 ; 2)$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "C’est le point de coordonnées formées de la valeur interdite $-1$ et de la limite $2$ aux infinis."
+            "explanation": "Faux : c'est $A(-1 ; 2)$, intersection de l'asymptote verticale $x = -1$ et de l'asymptote horizontale $y = 2$."
           }
         },
         {
@@ -1649,16 +1484,11 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
       "exercises": [
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p06_q1",
-          "type": "mcq",
-          "prompt": "Pour $f(x) = \\frac{2x - 1}{x + 1}$, la limite en $+\\infty$ vaut :",
-          "options": [
-            "$0$",
-            "$2$",
-            "$+\\infty$",
-            "$-1$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le rapport des termes dominants donne $2$, d’où l’asymptote horizontale $y = 2$."
+          "type": "fill_words",
+          "prompt": "Pour $f(x) = \\frac{2x - 1}{x + 1}$, la limite en $+\\infty$ vaut ___.",
+          "options": ["$2$","$0$","$-1$"],
+          "correctAnswerIndex": 0,
+          "explanation": "On garde le quotient des termes de plus haut degré : $\\frac{2x}{x} = 2$."
         },
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p06_q2",
@@ -1675,29 +1505,19 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         },
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p06_q3",
-          "type": "mcq",
-          "prompt": "Pour $f(x) = \\frac{2x - 1}{x + 1}$, $f^\\prime(x)$ vaut :",
-          "options": [
-            "$\\frac{-3}{(x + 1)^2}$",
-            "$\\frac{2}{(x + 1)^2}$",
-            "$\\frac{3}{(x + 1)^2}$",
-            "$\\frac{1}{x + 1}$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le quotient donne le numérateur $2(x + 1) - (2x - 1) = 3$, sur $(x + 1)^2$."
+          "type": "fill_words",
+          "prompt": "Pour $f(x) = \\frac{2x - 1}{x + 1}$, on a $f^\\prime(x) =$ ___.",
+          "options": ["$\\frac{3}{(x + 1)^2}$","$\\frac{-3}{(x + 1)^2}$","$\\frac{2}{(x + 1)^2}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$f^\\prime(x) = \\frac{2(x + 1) - (2x - 1)}{(x + 1)^2} = \\frac{3}{(x + 1)^2}$."
         },
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p06_q4",
-          "type": "mcq",
-          "prompt": "Le centre de symétrie de la courbe de $f(x) = \\frac{2x - 1}{x + 1}$ est :",
-          "options": [
-            "$A(0 ; 2)$",
-            "$A(-1 ; 2)$",
-            "$A(2 ; -1)$",
-            "$A(-1 ; 0)$"
-          ],
+          "type": "true_false",
+          "prompt": "Le centre de symétrie de la courbe de $f(x) = \\frac{2x - 1}{x + 1}$ est le point $A(0 ; 2)$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "C’est le point de coordonnées formées de la valeur interdite $-1$ et de la limite $2$ aux infinis."
+          "explanation": "Faux : c'est $A(-1 ; 2)$, intersection de l'asymptote verticale $x = -1$ et de l'asymptote horizontale $y = 2$."
         },
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p06_q5",

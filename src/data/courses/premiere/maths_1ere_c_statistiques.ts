@@ -53,16 +53,11 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
           },
           "exercise": {
             "id": "premiere_c_maths_numerique_l17_statistiques_p01_q1",
-            "type": "mcq",
-            "prompt": "Le centre d’une classe est :",
-            "options": [
-              "L’effectif de la classe",
-              "La borne supérieure de la classe",
-              "La différence des bornes",
-              "La moyenne des deux bornes de la classe"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le centre est le milieu de la classe : la moyenne de ses deux bornes."
+            "type": "fill_words",
+            "prompt": "Le centre d'une classe est la ___ des deux bornes de la classe.",
+            "options": ["moyenne","différence","somme","produit"],
+            "correctAnswerIndex": 0,
+            "explanation": "Le centre de la classe $[a ; b[$ est $\\frac{a + b}{2}$, la moyenne des deux bornes."
           }
         },
         {
@@ -99,16 +94,11 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
           },
           "exercise": {
             "id": "premiere_c_maths_numerique_l17_statistiques_p01_q3",
-            "type": "mcq",
-            "prompt": "La densité d’une classe est :",
-            "options": [
-              "L’amplitude divisée par l’effectif",
-              "L’effectif divisé par l’amplitude",
-              "Le centre divisé par l’effectif",
-              "L’effectif multiplié par l’amplitude"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Par définition, la densité est le quotient de l’effectif par l’amplitude."
+            "type": "fill_words",
+            "prompt": "La densité d'une classe est l'effectif de la classe divisé par son ___.",
+            "options": ["amplitude","centre","effectif total"],
+            "correctAnswerIndex": 0,
+            "explanation": "Densité = effectif ÷ amplitude de la classe."
           }
         },
         {
@@ -162,16 +152,11 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Piège : quand les amplitudes des classes sont différentes, comparer les seuls effectifs ne suffit pas pour juger de la concentration.\nC’est la densité, qui tient compte de l’amplitude, qui permet la comparaison.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l17_statistiques_p01_q6",
-            "type": "mcq",
-            "prompt": "Pour comparer la concentration de classes d’amplitudes différentes, on compare :",
-            "options": [
-              "Les centres des classes",
-              "Les amplitudes seules",
-              "Les effectifs seuls",
-              "Les densités des classes"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "La densité rapporte l’effectif à l’amplitude : elle seule rend les classes comparables."
+            "type": "true_false",
+            "prompt": "Pour comparer la concentration de classes d'amplitudes différentes, on compare leurs densités.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : la densité tient compte à la fois de l'effectif et de l'amplitude de chaque classe."
           }
         },
         {
@@ -210,16 +195,11 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p01_q1",
-          "type": "mcq",
-          "prompt": "Le centre d’une classe est :",
-          "options": [
-            "L’effectif de la classe",
-            "La borne supérieure de la classe",
-            "La différence des bornes",
-            "La moyenne des deux bornes de la classe"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le centre est le milieu de la classe : la moyenne de ses deux bornes."
+          "type": "fill_words",
+          "prompt": "Le centre d'une classe est la ___ des deux bornes de la classe.",
+          "options": ["moyenne","différence","somme","produit"],
+          "correctAnswerIndex": 0,
+          "explanation": "Le centre de la classe $[a ; b[$ est $\\frac{a + b}{2}$, la moyenne des deux bornes."
         },
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p01_q2",
@@ -236,16 +216,11 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p01_q3",
-          "type": "mcq",
-          "prompt": "La densité d’une classe est :",
-          "options": [
-            "L’amplitude divisée par l’effectif",
-            "L’effectif divisé par l’amplitude",
-            "Le centre divisé par l’effectif",
-            "L’effectif multiplié par l’amplitude"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Par définition, la densité est le quotient de l’effectif par l’amplitude."
+          "type": "fill_words",
+          "prompt": "La densité d'une classe est l'effectif de la classe divisé par son ___.",
+          "options": ["amplitude","centre","effectif total"],
+          "correctAnswerIndex": 0,
+          "explanation": "Densité = effectif ÷ amplitude de la classe."
         },
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p01_q4",
@@ -275,16 +250,11 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p01_q6",
-          "type": "mcq",
-          "prompt": "Pour comparer la concentration de classes d’amplitudes différentes, on compare :",
-          "options": [
-            "Les centres des classes",
-            "Les amplitudes seules",
-            "Les effectifs seuls",
-            "Les densités des classes"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "La densité rapporte l’effectif à l’amplitude : elle seule rend les classes comparables."
+          "type": "true_false",
+          "prompt": "Pour comparer la concentration de classes d'amplitudes différentes, on compare leurs densités.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : la densité tient compte à la fois de l'effectif et de l'amplitude de chaque classe."
         },
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p01_relier",
@@ -349,16 +319,11 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Définition : on appelle classe modale toute classe dont la densité est maximale.\nDans l’exemple des coopératives de cacao, la classe modale est celle qui a la plus grande concentration de coopératives.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l17_statistiques_p02_q1",
-            "type": "mcq",
-            "prompt": "Une classe modale est une classe :",
-            "options": [
-              "Dont le centre est maximal",
-              "D’amplitude maximale",
-              "D’effectif nul",
-              "Dont la densité est maximale"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Par définition, la classe modale est celle dont la densité est la plus grande."
+            "type": "fill_words",
+            "prompt": "Une classe modale est une classe dont la ___ est maximale.",
+            "options": ["densité","amplitude","borne inférieure"],
+            "correctAnswerIndex": 0,
+            "explanation": "La classe modale est une classe de densité maximale."
           }
         },
         {
@@ -391,16 +356,11 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Cas particulier de la leçon : si toutes les classes ont la même amplitude, alors une classe modale est une classe dont l’effectif est maximal.\nDans ce cas seulement, la comparaison des densités revient à celle des effectifs.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l17_statistiques_p02_q3",
-            "type": "mcq",
-            "prompt": "Si toutes les classes ont la même amplitude, la classe modale est :",
-            "options": [
-              "Une classe d’effectif maximal",
-              "La première classe",
-              "La classe de centre maximal",
-              "Une classe quelconque"
-            ],
-            "correctAnswerIndex": 0,
-            "explanation": "À amplitudes égales, la densité est proportionnelle à l’effectif : le maximum de densité est le maximum d’effectif."
+            "type": "true_false",
+            "prompt": "Si toutes les classes ont la même amplitude, la classe modale est toujours la première classe.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : quand les amplitudes sont égales, la classe modale est une classe d'effectif maximal."
           }
         },
         {
@@ -458,16 +418,11 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Piège : pour une série en classes, on ne connaît pas les valeurs individuelles ; la moyenne se calcule avec les centres des classes, qui représentent chaque classe.\nUtiliser une borne au lieu du centre fausse le résultat.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l17_statistiques_p02_q6",
-            "type": "mcq",
-            "prompt": "Dans le calcul de la moyenne d’une série en classes, chaque classe est représentée par :",
-            "options": [
-              "Sa borne inférieure",
-              "Sa borne supérieure",
-              "Son amplitude",
-              "Son centre"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le centre est la valeur représentative de la classe dans toutes les formules de la leçon."
+            "type": "fill_words",
+            "prompt": "Dans le calcul de la moyenne d'une série en classes, chaque classe est représentée par son ___.",
+            "options": ["centre","amplitude","effectif cumulé"],
+            "correctAnswerIndex": 0,
+            "explanation": "On remplace chaque classe par son centre, pondéré par l'effectif de la classe."
           }
         },
         {
@@ -506,16 +461,11 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p02_q1",
-          "type": "mcq",
-          "prompt": "Une classe modale est une classe :",
-          "options": [
-            "Dont le centre est maximal",
-            "D’amplitude maximale",
-            "D’effectif nul",
-            "Dont la densité est maximale"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Par définition, la classe modale est celle dont la densité est la plus grande."
+          "type": "fill_words",
+          "prompt": "Une classe modale est une classe dont la ___ est maximale.",
+          "options": ["densité","amplitude","borne inférieure"],
+          "correctAnswerIndex": 0,
+          "explanation": "La classe modale est une classe de densité maximale."
         },
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p02_q2",
@@ -532,16 +482,11 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p02_q3",
-          "type": "mcq",
-          "prompt": "Si toutes les classes ont la même amplitude, la classe modale est :",
-          "options": [
-            "Une classe d’effectif maximal",
-            "La première classe",
-            "La classe de centre maximal",
-            "Une classe quelconque"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "À amplitudes égales, la densité est proportionnelle à l’effectif : le maximum de densité est le maximum d’effectif."
+          "type": "true_false",
+          "prompt": "Si toutes les classes ont la même amplitude, la classe modale est toujours la première classe.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : quand les amplitudes sont égales, la classe modale est une classe d'effectif maximal."
         },
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p02_q4",
@@ -571,16 +516,11 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p02_q6",
-          "type": "mcq",
-          "prompt": "Dans le calcul de la moyenne d’une série en classes, chaque classe est représentée par :",
-          "options": [
-            "Sa borne inférieure",
-            "Sa borne supérieure",
-            "Son amplitude",
-            "Son centre"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le centre est la valeur représentative de la classe dans toutes les formules de la leçon."
+          "type": "fill_words",
+          "prompt": "Dans le calcul de la moyenne d'une série en classes, chaque classe est représentée par son ___.",
+          "options": ["centre","amplitude","effectif cumulé"],
+          "correctAnswerIndex": 0,
+          "explanation": "On remplace chaque classe par son centre, pondéré par l'effectif de la classe."
         },
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p02_relier",
@@ -645,16 +585,11 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Définition : la médiane d’une série statistique continue est un nombre qui sépare les valeurs ordonnées de la série en deux familles de même effectif.\nC’est un nombre tel qu’au moins la moitié des individus ont une valeur supérieure ou égale à ce nombre.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l17_statistiques_p03_q1",
-            "type": "mcq",
-            "prompt": "La médiane d’une série statistique est un nombre qui :",
-            "options": [
-              "Égale la plus grande valeur",
-              "Égale le centre de la classe modale",
-              "Égale la moyenne de la série",
-              "Sépare les valeurs ordonnées en deux familles de même effectif"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Par définition, la médiane partage la série ordonnée en deux moitiés de même effectif."
+            "type": "true_false",
+            "prompt": "La médiane sépare les valeurs ordonnées d'une série en deux familles de même effectif.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : c'est la définition de la médiane."
           }
         },
         {
@@ -666,16 +601,11 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Méthode graphique : la médiane est l’abscisse du point de la courbe cumulative des effectifs dont l’ordonnée est la moitié de l’effectif total.\nAvec les fréquences cumulées, on cherche de même l’abscisse correspondant à une ordonnée de $0{,}5$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l17_statistiques_p03_q2",
-            "type": "mcq",
-            "prompt": "Graphiquement, la médiane correspond sur la courbe cumulative à l’ordonnée :",
-            "options": [
-              "Le quart de l’effectif total",
-              "La moitié de l’effectif total",
-              "Le double de l’effectif total",
-              "L’effectif total"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "La médiane est lue à la moitié de l’effectif total sur le polygone des effectifs cumulés croissants."
+            "type": "fill_words",
+            "prompt": "Sur la courbe cumulative des effectifs, la médiane est l'abscisse du point dont l'ordonnée est la ___ de l'effectif total.",
+            "options": ["moitié","quart","double"],
+            "correctAnswerIndex": 0,
+            "explanation": "La médiane correspond à l'ordonnée $\\frac{N}{2}$, la moitié de l'effectif total."
           }
         },
         {
@@ -733,16 +663,11 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Définitions : les valeurs de la série étant ordonnées, le premier quartile est la valeur telle que le quart des valeurs lui sont inférieures ou égales ; le deuxième quartile est la médiane.\nLe troisième quartile est la valeur telle que les trois quarts des valeurs lui sont inférieurs ou égaux.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l17_statistiques_p03_q5",
-            "type": "mcq",
-            "prompt": "Le deuxième quartile d’une série est :",
-            "options": [
-              "Le premier quartile",
-              "La moyenne",
-              "La médiane",
-              "Le troisième quartile"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Par définition, le deuxième quartile est la médiane de la série."
+            "type": "fill_words",
+            "prompt": "Le deuxième quartile d'une série est égal à la ___.",
+            "options": ["médiane","moyenne","variance","étendue"],
+            "correctAnswerIndex": 0,
+            "explanation": "Le deuxième quartile partage la série en deux moitiés : c'est la médiane."
           }
         },
         {
@@ -802,29 +727,19 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p03_q1",
-          "type": "mcq",
-          "prompt": "La médiane d’une série statistique est un nombre qui :",
-          "options": [
-            "Égale la plus grande valeur",
-            "Égale le centre de la classe modale",
-            "Égale la moyenne de la série",
-            "Sépare les valeurs ordonnées en deux familles de même effectif"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Par définition, la médiane partage la série ordonnée en deux moitiés de même effectif."
+          "type": "true_false",
+          "prompt": "La médiane sépare les valeurs ordonnées d'une série en deux familles de même effectif.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : c'est la définition de la médiane."
         },
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p03_q2",
-          "type": "mcq",
-          "prompt": "Graphiquement, la médiane correspond sur la courbe cumulative à l’ordonnée :",
-          "options": [
-            "Le quart de l’effectif total",
-            "La moitié de l’effectif total",
-            "Le double de l’effectif total",
-            "L’effectif total"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "La médiane est lue à la moitié de l’effectif total sur le polygone des effectifs cumulés croissants."
+          "type": "fill_words",
+          "prompt": "Sur la courbe cumulative des effectifs, la médiane est l'abscisse du point dont l'ordonnée est la ___ de l'effectif total.",
+          "options": ["moitié","quart","double"],
+          "correctAnswerIndex": 0,
+          "explanation": "La médiane correspond à l'ordonnée $\\frac{N}{2}$, la moitié de l'effectif total."
         },
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p03_q3",
@@ -854,16 +769,11 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p03_q5",
-          "type": "mcq",
-          "prompt": "Le deuxième quartile d’une série est :",
-          "options": [
-            "Le premier quartile",
-            "La moyenne",
-            "La médiane",
-            "Le troisième quartile"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Par définition, le deuxième quartile est la médiane de la série."
+          "type": "fill_words",
+          "prompt": "Le deuxième quartile d'une série est égal à la ___.",
+          "options": ["médiane","moyenne","variance","étendue"],
+          "correctAnswerIndex": 0,
+          "explanation": "Le deuxième quartile partage la série en deux moitiés : c'est la médiane."
         },
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p03_q6",
@@ -957,16 +867,11 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Propriétés : les largeurs des rectangles sont proportionnelles aux amplitudes des classes.\nLes hauteurs des rectangles sont proportionnelles aux densités des classes.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l17_statistiques_p04_q2",
-            "type": "mcq",
-            "prompt": "Dans un histogramme, les hauteurs des rectangles sont proportionnelles :",
-            "options": [
-              "Aux effectifs dans tous les cas",
-              "Aux centres des classes",
-              "Aux densités des classes",
-              "Aux effectifs cumulés"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "La hauteur représente la densité ; c’est pour cela que l’aire donne l’effectif même si les amplitudes diffèrent."
+            "type": "fill_words",
+            "prompt": "Dans un histogramme, les hauteurs des rectangles sont proportionnelles aux ___ des classes.",
+            "options": ["densités","centres","effectifs cumulés"],
+            "correctAnswerIndex": 0,
+            "explanation": "Ce sont les aires qui représentent les effectifs ; les hauteurs sont donc proportionnelles aux densités."
           }
         },
         {
@@ -978,16 +883,11 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Exemple : pour une série donnée en fréquences, on complète les amplitudes, les centres et les densités avant de construire l’histogramme des fréquences.\nLa première classe, allant de $2$ à $3$ avec une fréquence de $0{,}15$, a une amplitude de $1$, un centre de $2{,}5$ et une densité de $0{,}15$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l17_statistiques_p04_q3",
-            "type": "mcq",
-            "prompt": "Une classe va de $2$ à $3$ et a une fréquence de $0{,}15$. Sa densité est :",
-            "options": [
-              "$0{,}15$",
-              "$0{,}35$",
-              "$0{,}25$",
-              "$0{,}075$"
-            ],
-            "correctAnswerIndex": 0,
-            "explanation": "La densité est le quotient de la fréquence par l’amplitude : avec une amplitude de $1$, elle égale la fréquence $0{,}15$."
+            "type": "true_false",
+            "prompt": "Une classe va de $2$ à $3$ et a une fréquence de $0{,}15$. Sa densité vaut $0{,}075$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : l'amplitude vaut $3 - 2 = 1$, donc la densité vaut $\\frac{0{,}15}{1} = 0{,}15$."
           }
         },
         {
@@ -999,16 +899,11 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Exemple : une classe allant de $6$ à $8$ avec une fréquence de $0{,}15$ a une amplitude de $2$.\nSa densité est donc la moitié de sa fréquence, soit $0{,}075$ : c’est la hauteur de son rectangle dans l’histogramme des fréquences.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l17_statistiques_p04_q4",
-            "type": "mcq",
-            "prompt": "Une classe va de $6$ à $8$ et a une fréquence de $0{,}15$. Sa densité est :",
-            "options": [
-              "$0{,}15$",
-              "$0{,}3$",
-              "$0{,}075$",
-              "$0{,}25$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "On divise la fréquence $0{,}15$ par l’amplitude $2$ : on obtient $0{,}075$."
+            "type": "fill_words",
+            "prompt": "Une classe va de $6$ à $8$ et a une fréquence de $0{,}15$. Sa densité vaut ___.",
+            "options": ["$0{,}075$","$0{,}15$","$0{,}3$","$0{,}25$"],
+            "correctAnswerIndex": 0,
+            "explanation": "L'amplitude vaut $8 - 6 = 2$ : densité $= \\frac{0{,}15}{2} = 0{,}075$."
           }
         },
         {
@@ -1102,42 +997,27 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p04_q2",
-          "type": "mcq",
-          "prompt": "Dans un histogramme, les hauteurs des rectangles sont proportionnelles :",
-          "options": [
-            "Aux effectifs dans tous les cas",
-            "Aux centres des classes",
-            "Aux densités des classes",
-            "Aux effectifs cumulés"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "La hauteur représente la densité ; c’est pour cela que l’aire donne l’effectif même si les amplitudes diffèrent."
+          "type": "fill_words",
+          "prompt": "Dans un histogramme, les hauteurs des rectangles sont proportionnelles aux ___ des classes.",
+          "options": ["densités","centres","effectifs cumulés"],
+          "correctAnswerIndex": 0,
+          "explanation": "Ce sont les aires qui représentent les effectifs ; les hauteurs sont donc proportionnelles aux densités."
         },
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p04_q3",
-          "type": "mcq",
-          "prompt": "Une classe va de $2$ à $3$ et a une fréquence de $0{,}15$. Sa densité est :",
-          "options": [
-            "$0{,}15$",
-            "$0{,}35$",
-            "$0{,}25$",
-            "$0{,}075$"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "La densité est le quotient de la fréquence par l’amplitude : avec une amplitude de $1$, elle égale la fréquence $0{,}15$."
+          "type": "true_false",
+          "prompt": "Une classe va de $2$ à $3$ et a une fréquence de $0{,}15$. Sa densité vaut $0{,}075$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : l'amplitude vaut $3 - 2 = 1$, donc la densité vaut $\\frac{0{,}15}{1} = 0{,}15$."
         },
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p04_q4",
-          "type": "mcq",
-          "prompt": "Une classe va de $6$ à $8$ et a une fréquence de $0{,}15$. Sa densité est :",
-          "options": [
-            "$0{,}15$",
-            "$0{,}3$",
-            "$0{,}075$",
-            "$0{,}25$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "On divise la fréquence $0{,}15$ par l’amplitude $2$ : on obtient $0{,}075$."
+          "type": "fill_words",
+          "prompt": "Une classe va de $6$ à $8$ et a une fréquence de $0{,}15$. Sa densité vaut ___.",
+          "options": ["$0{,}075$","$0{,}15$","$0{,}3$","$0{,}25$"],
+          "correctAnswerIndex": 0,
+          "explanation": "L'amplitude vaut $8 - 6 = 2$ : densité $= \\frac{0{,}15}{2} = 0{,}075$."
         },
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p04_q5",
@@ -1278,16 +1158,11 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Exemple : pour le temps de sport hebdomadaire de $125$ élèves, la somme des produits des effectifs par les centres vaut $4980$.\nLa moyenne est donc le quotient de cette somme par $125$, soit $39{,}84$ minutes.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l17_statistiques_p05_q3",
-            "type": "mcq",
-            "prompt": "Pour $125$ élèves, la somme des produits des effectifs par les centres des classes de temps de sport vaut $4980$. La moyenne est :",
-            "options": [
-              "$31{,}44$ minutes",
-              "$125$ minutes",
-              "$39{,}84$ minutes",
-              "$49{,}80$ minutes"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "On divise la somme des produits, $4980$, par l’effectif total $125$ : on obtient $39{,}84$."
+            "type": "fill_words",
+            "prompt": "Pour $125$ élèves, la somme des produits des effectifs par les centres des classes vaut $4980$. Le temps de sport moyen est de ___ minutes.",
+            "options": ["$39{,}84$","$31{,}44$","$49{,}80$","$125$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Moyenne $= \\frac{4980}{125} = 39{,}84$ minutes."
           }
         },
         {
@@ -1324,16 +1199,11 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
           },
           "exercise": {
             "id": "premiere_c_maths_numerique_l17_statistiques_p05_q5",
-            "type": "mcq",
-            "prompt": "L’écart type est :",
-            "options": [
-              "Le carré de la variance",
-              "La racine carrée de la variance",
-              "La variance divisée par l’effectif",
-              "La différence entre les quartiles"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Par définition, l’écart type est la racine carrée de la variance, dans la même unité que les valeurs."
+            "type": "fill_words",
+            "prompt": "L'écart type est la ___ de la variance.",
+            "options": ["racine carrée","moitié","valeur absolue"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\sigma = \\sqrt{V}$ : l'écart type est la racine carrée de la variance."
           }
         },
         {
@@ -1345,16 +1215,11 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Exemple : avec une variance d’environ $988{,}77$, l’écart type du temps de sport vaut environ $31{,}44$ minutes.\nOn l’interprète comme élevé : dans la majorité, le temps de sport des élèves n’est pas proche de la moyenne de $39{,}84$ minutes.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l17_statistiques_p05_q6",
-            "type": "mcq",
-            "prompt": "Une série de temps de sport a une variance d’environ $988{,}77$. Son écart type vaut environ :",
-            "options": [
-              "$23{,}17$ minutes",
-              "$31{,}44$ minutes",
-              "$39{,}84$ minutes",
-              "$988{,}77$ minutes"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "On prend la racine carrée de la variance $988{,}77$ : on obtient environ $31{,}44$."
+            "type": "true_false",
+            "prompt": "Une série de temps de sport a une variance d'environ $988{,}77$ ; son écart type vaut environ $31{,}44$ minutes.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $\\sqrt{988{,}77} \\approx 31{,}44$."
           }
         },
         {
@@ -1419,16 +1284,11 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p05_q3",
-          "type": "mcq",
-          "prompt": "Pour $125$ élèves, la somme des produits des effectifs par les centres des classes de temps de sport vaut $4980$. La moyenne est :",
-          "options": [
-            "$31{,}44$ minutes",
-            "$125$ minutes",
-            "$39{,}84$ minutes",
-            "$49{,}80$ minutes"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "On divise la somme des produits, $4980$, par l’effectif total $125$ : on obtient $39{,}84$."
+          "type": "fill_words",
+          "prompt": "Pour $125$ élèves, la somme des produits des effectifs par les centres des classes vaut $4980$. Le temps de sport moyen est de ___ minutes.",
+          "options": ["$39{,}84$","$31{,}44$","$49{,}80$","$125$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Moyenne $= \\frac{4980}{125} = 39{,}84$ minutes."
         },
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p05_q4",
@@ -1445,29 +1305,19 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p05_q5",
-          "type": "mcq",
-          "prompt": "L’écart type est :",
-          "options": [
-            "Le carré de la variance",
-            "La racine carrée de la variance",
-            "La variance divisée par l’effectif",
-            "La différence entre les quartiles"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Par définition, l’écart type est la racine carrée de la variance, dans la même unité que les valeurs."
+          "type": "fill_words",
+          "prompt": "L'écart type est la ___ de la variance.",
+          "options": ["racine carrée","moitié","valeur absolue"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\sigma = \\sqrt{V}$ : l'écart type est la racine carrée de la variance."
         },
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p05_q6",
-          "type": "mcq",
-          "prompt": "Une série de temps de sport a une variance d’environ $988{,}77$. Son écart type vaut environ :",
-          "options": [
-            "$23{,}17$ minutes",
-            "$31{,}44$ minutes",
-            "$39{,}84$ minutes",
-            "$988{,}77$ minutes"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "On prend la racine carrée de la variance $988{,}77$ : on obtient environ $31{,}44$."
+          "type": "true_false",
+          "prompt": "Une série de temps de sport a une variance d'environ $988{,}77$ ; son écart type vaut environ $31{,}44$ minutes.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $\\sqrt{988{,}77} \\approx 31{,}44$."
         },
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p05_relier",
@@ -1536,16 +1386,11 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
           },
           "exercise": {
             "id": "premiere_c_maths_numerique_l17_statistiques_p06_q1",
-            "type": "mcq",
-            "prompt": "L’écart absolu moyen mesure :",
-            "options": [
-              "La différence entre les quartiles",
-              "Le carré de l’écart type",
-              "La distance moyenne entre la moyenne et les valeurs de la série",
-              "L’écart entre les deux valeurs extrêmes"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "C’est l’interprétation donnée par la leçon : une distance moyenne à la moyenne, sans carrés."
+            "type": "true_false",
+            "prompt": "L'écart absolu moyen mesure l'écart entre les deux valeurs extrêmes d'une série.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : il mesure la distance moyenne entre les valeurs de la série et leur moyenne ; l'écart entre les valeurs extrêmes est l'étendue."
           }
         },
         {
@@ -1582,16 +1427,11 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
           },
           "exercise": {
             "id": "premiere_c_maths_numerique_l17_statistiques_p06_q3",
-            "type": "mcq",
-            "prompt": "L’écart interquartile est :",
-            "options": [
-              "La différence entre le troisième et le premier quartile",
-              "La différence entre la médiane et la moyenne",
-              "Le produit des deux quartiles",
-              "La somme du premier et du troisième quartile"
-            ],
+            "type": "fill_words",
+            "prompt": "L'écart interquartile est la différence entre le troisième et le ___ quartile.",
+            "options": ["premier","deuxième","quatrième"],
             "correctAnswerIndex": 0,
-            "explanation": "Par définition, l’écart interquartile vaut la différence entre le troisième et le premier quartile."
+            "explanation": "Écart interquartile $= Q_3 - Q_1$."
           }
         },
         {
@@ -1645,16 +1485,11 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
           "paragraphText": "• Exemple : l’écart interquartile est la différence entre les deux quartiles calculés, $51{,}83$ et $17{,}86$.\nIl vaut environ $33{,}97$ minutes, alors que l’étendue de la série est de $200$ minutes.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l17_statistiques_p06_q6",
-            "type": "mcq",
-            "prompt": "Une série a pour premier quartile environ $17{,}86$ minutes et pour troisième quartile environ $51{,}83$ minutes. Son écart interquartile vaut environ :",
-            "options": [
-              "$33{,}97$ minutes",
-              "$17{,}86$ minutes",
-              "$200$ minutes",
-              "$51{,}83$ minutes"
-            ],
+            "type": "fill_words",
+            "prompt": "Une série a pour premier quartile environ $17{,}86$ minutes et pour troisième quartile environ $51{,}83$ minutes. Son écart interquartile vaut environ ___ minutes.",
+            "options": ["$33{,}97$","$17{,}86$","$51{,}83$","$69{,}69$"],
             "correctAnswerIndex": 0,
-            "explanation": "On calcule la différence entre $51{,}83$ et $17{,}86$ : on obtient environ $33{,}97$."
+            "explanation": "$Q_3 - Q_1 \\approx 51{,}83 - 17{,}86 = 33{,}97$ minutes."
           }
         },
         {
@@ -1693,16 +1528,11 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p06_q1",
-          "type": "mcq",
-          "prompt": "L’écart absolu moyen mesure :",
-          "options": [
-            "La différence entre les quartiles",
-            "Le carré de l’écart type",
-            "La distance moyenne entre la moyenne et les valeurs de la série",
-            "L’écart entre les deux valeurs extrêmes"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "C’est l’interprétation donnée par la leçon : une distance moyenne à la moyenne, sans carrés."
+          "type": "true_false",
+          "prompt": "L'écart absolu moyen mesure l'écart entre les deux valeurs extrêmes d'une série.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : il mesure la distance moyenne entre les valeurs de la série et leur moyenne ; l'écart entre les valeurs extrêmes est l'étendue."
         },
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p06_q2",
@@ -1719,16 +1549,11 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p06_q3",
-          "type": "mcq",
-          "prompt": "L’écart interquartile est :",
-          "options": [
-            "La différence entre le troisième et le premier quartile",
-            "La différence entre la médiane et la moyenne",
-            "Le produit des deux quartiles",
-            "La somme du premier et du troisième quartile"
-          ],
+          "type": "fill_words",
+          "prompt": "L'écart interquartile est la différence entre le troisième et le ___ quartile.",
+          "options": ["premier","deuxième","quatrième"],
           "correctAnswerIndex": 0,
-          "explanation": "Par définition, l’écart interquartile vaut la différence entre le troisième et le premier quartile."
+          "explanation": "Écart interquartile $= Q_3 - Q_1$."
         },
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p06_q4",
@@ -1758,16 +1583,11 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p06_q6",
-          "type": "mcq",
-          "prompt": "Une série a pour premier quartile environ $17{,}86$ minutes et pour troisième quartile environ $51{,}83$ minutes. Son écart interquartile vaut environ :",
-          "options": [
-            "$33{,}97$ minutes",
-            "$17{,}86$ minutes",
-            "$200$ minutes",
-            "$51{,}83$ minutes"
-          ],
+          "type": "fill_words",
+          "prompt": "Une série a pour premier quartile environ $17{,}86$ minutes et pour troisième quartile environ $51{,}83$ minutes. Son écart interquartile vaut environ ___ minutes.",
+          "options": ["$33{,}97$","$17{,}86$","$51{,}83$","$69{,}69$"],
           "correctAnswerIndex": 0,
-          "explanation": "On calcule la différence entre $51{,}83$ et $17{,}86$ : on obtient environ $33{,}97$."
+          "explanation": "$Q_3 - Q_1 \\approx 51{,}83 - 17{,}86 = 33{,}97$ minutes."
         },
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p06_relier",

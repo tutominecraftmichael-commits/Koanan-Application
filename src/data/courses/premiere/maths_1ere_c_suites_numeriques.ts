@@ -88,16 +88,11 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
           "paragraphText": "• Exemple : pour la suite de terme général $U_n = -5n + n^2$, on remplace $n$ par $0$, $1$, $2$, $3$ puis $4$.\nOn obtient successivement $0$, $-4$, $-6$, $-6$ et $-4$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l15_suites_numeriques_p01_q3",
-            "type": "mcq",
-            "prompt": "Pour $U_n = -5n + n^2$, le terme $U_2$ vaut :",
-            "options": [
-              "$0$",
-              "$-6$",
-              "$4$",
-              "$-4$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "On calcule $-5 \\times 2 + 2^2 = -10 + 4 = -6$."
+            "type": "fill_words",
+            "prompt": "Pour $U_n = -5n + n^2$, le terme $U_2$ vaut ___.",
+            "options": ["$-6$","$0$","$4$","$-4$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$U_2 = -5 \\times 2 + 2^2 = -10 + 4 = -6$."
           }
         },
         {
@@ -109,16 +104,11 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
           "paragraphText": "• Méthode : pour calculer le terme d’indice $n$ d’une suite définie explicitement, on remplace $n$ par sa valeur dans l’expression du terme général.\nPour la même suite, $U_4 = -5 \\times 4 + 16$, c’est-à-dire $-4$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l15_suites_numeriques_p01_q4",
-            "type": "mcq",
-            "prompt": "Pour $U_n = -5n + n^2$, le terme $U_4$ vaut :",
-            "options": [
-              "$-4$",
-              "$-6$",
-              "$0$",
-              "$36$"
-            ],
+            "type": "fill_words",
+            "prompt": "Pour $U_n = -5n + n^2$, le terme $U_4$ vaut ___.",
+            "options": ["$-4$","$-6$","$0$","$36$"],
             "correctAnswerIndex": 0,
-            "explanation": "On calcule $-5 \\times 4 + 4^2 = -20 + 16 = -4$."
+            "explanation": "$U_4 = -5 \\times 4 + 4^2 = -20 + 16 = -4$."
           }
         },
         {
@@ -130,16 +120,11 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
           "paragraphText": "• Piège : l’indice $n$ indique la position du terme, pas sa valeur.\nPour la suite $U_n = -5n + n^2$, les termes d’indices $2$ et $3$ ont la même valeur $-6$ : deux indices différents peuvent donner le même terme.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l15_suites_numeriques_p01_q5",
-            "type": "mcq",
-            "prompt": "Pour $U_n = -5n + n^2$, que peut-on dire des termes $U_2$ et $U_3$ ?",
-            "options": [
-              "Ils valent tous les deux $-6$",
-              "Ils valent tous les deux $0$",
-              "Ils n’existent pas",
-              "Ils sont différents car leurs indices diffèrent"
-            ],
+            "type": "true_false",
+            "prompt": "Pour $U_n = -5n + n^2$, les termes $U_2$ et $U_3$ sont égaux.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "On calcule $U_2 = -10 + 4 = -6$ et $U_3 = -15 + 9 = -6$ : les valeurs sont égales malgré des indices différents."
+            "explanation": "Vrai : $U_2 = -10 + 4 = -6$ et $U_3 = -15 + 9 = -6$."
           }
         },
         {
@@ -225,42 +210,27 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p01_q3",
-          "type": "mcq",
-          "prompt": "Pour $U_n = -5n + n^2$, le terme $U_2$ vaut :",
-          "options": [
-            "$0$",
-            "$-6$",
-            "$4$",
-            "$-4$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "On calcule $-5 \\times 2 + 2^2 = -10 + 4 = -6$."
+          "type": "fill_words",
+          "prompt": "Pour $U_n = -5n + n^2$, le terme $U_2$ vaut ___.",
+          "options": ["$-6$","$0$","$4$","$-4$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$U_2 = -5 \\times 2 + 2^2 = -10 + 4 = -6$."
         },
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p01_q4",
-          "type": "mcq",
-          "prompt": "Pour $U_n = -5n + n^2$, le terme $U_4$ vaut :",
-          "options": [
-            "$-4$",
-            "$-6$",
-            "$0$",
-            "$36$"
-          ],
+          "type": "fill_words",
+          "prompt": "Pour $U_n = -5n + n^2$, le terme $U_4$ vaut ___.",
+          "options": ["$-4$","$-6$","$0$","$36$"],
           "correctAnswerIndex": 0,
-          "explanation": "On calcule $-5 \\times 4 + 4^2 = -20 + 16 = -4$."
+          "explanation": "$U_4 = -5 \\times 4 + 4^2 = -20 + 16 = -4$."
         },
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p01_q5",
-          "type": "mcq",
-          "prompt": "Pour $U_n = -5n + n^2$, que peut-on dire des termes $U_2$ et $U_3$ ?",
-          "options": [
-            "Ils valent tous les deux $-6$",
-            "Ils valent tous les deux $0$",
-            "Ils n’existent pas",
-            "Ils sont différents car leurs indices diffèrent"
-          ],
+          "type": "true_false",
+          "prompt": "Pour $U_n = -5n + n^2$, les termes $U_2$ et $U_3$ sont égaux.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "On calcule $U_2 = -10 + 4 = -6$ et $U_3 = -15 + 9 = -6$ : les valeurs sont égales malgré des indices différents."
+          "explanation": "Vrai : $U_2 = -10 + 4 = -6$ et $U_3 = -15 + 9 = -6$."
         },
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p01_q6",
@@ -338,16 +308,11 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
           "paragraphText": "• Définition : une suite est définie par une formule explicite quand son terme général s’écrit $U_n = f(n)$, où $f$ est une fonction définie sur les réels positifs.\nExemples de la leçon : $U_n = 3n + 5$ est une formule explicite.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l15_suites_numeriques_p02_q1",
-            "type": "mcq",
-            "prompt": "Une suite définie par une formule explicite est une suite dont :",
-            "options": [
-              "Le terme général s’écrit directement en fonction de $n$",
-              "Le premier terme n’est pas donné",
-              "Les termes se lisent seulement sur un graphique",
-              "Chaque terme dépend du terme précédent"
-            ],
-            "correctAnswerIndex": 0,
-            "explanation": "Avec une formule explicite, $U_n = f(n)$ donne directement le terme d’indice $n$."
+            "type": "true_false",
+            "prompt": "Une suite définie par une formule explicite est une suite dont chaque terme dépend du terme précédent.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : avec une formule explicite, $U_n$ s'écrit directement en fonction de $n$ ; « chaque terme dépend du précédent » décrit une suite définie par récurrence."
           }
         },
         {
@@ -359,16 +324,11 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
           "paragraphText": "• Exemple de la leçon : la suite de terme général $W_n = -6 \\times \\left(\\frac{1}{2}\\right)^n + 10$ est explicite.\nSon premier terme vaut $W_0 = -6 + 10$, c’est-à-dire $4$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l15_suites_numeriques_p02_q2",
-            "type": "mcq",
-            "prompt": "Pour $W_n = -6 \\times \\left(\\frac{1}{2}\\right)^n + 10$, le terme $W_0$ vaut :",
-            "options": [
-              "$10$",
-              "$-6$",
-              "$4$",
-              "$16$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "La puissance d’exposant $0$ vaut $1$, donc $W_0 = -6 \\times 1 + 10 = 4$."
+            "type": "fill_words",
+            "prompt": "Pour $W_n = -6 \\times \\left(\\frac{1}{2}\\right)^n + 10$, le terme $W_0$ vaut ___.",
+            "options": ["$4$","$10$","$-6$","$16$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\left(\\frac{1}{2}\\right)^0 = 1$, donc $W_0 = -6 + 10 = 4$."
           }
         },
         {
@@ -422,16 +382,11 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
           "paragraphText": "• Exemple de la leçon : la suite définie par $V_0 = 7$ et $V_{n+1} = 2V_n - 5$ se calcule de proche en proche.\nLe premier pas donne $V_1 = 2 \\times 7 - 5$, c’est-à-dire $9$ ; chaque nouveau terme exige le terme précédent.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l15_suites_numeriques_p02_q5",
-            "type": "mcq",
-            "prompt": "La suite $(V_n)$ est définie par $V_0 = 7$ et $V_{n+1} = 2V_n - 5$. Que vaut $V_2$ ?",
-            "options": [
-              "$14$",
-              "$11$",
-              "$16$",
-              "$13$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "On calcule d’abord $V_1 = 9$, puis $V_2 = 2 \\times 9 - 5 = 13$."
+            "type": "fill_words",
+            "prompt": "La suite $(V_n)$ est définie par $V_0 = 7$ et $V_{n+1} = 2V_n - 5$. Le terme $V_2$ vaut ___.",
+            "options": ["$13$","$14$","$11$","$16$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$V_1 = 2 \\times 7 - 5 = 9$, puis $V_2 = 2 \\times 9 - 5 = 13$."
           }
         },
         {
@@ -491,29 +446,19 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p02_q1",
-          "type": "mcq",
-          "prompt": "Une suite définie par une formule explicite est une suite dont :",
-          "options": [
-            "Le terme général s’écrit directement en fonction de $n$",
-            "Le premier terme n’est pas donné",
-            "Les termes se lisent seulement sur un graphique",
-            "Chaque terme dépend du terme précédent"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "Avec une formule explicite, $U_n = f(n)$ donne directement le terme d’indice $n$."
+          "type": "true_false",
+          "prompt": "Une suite définie par une formule explicite est une suite dont chaque terme dépend du terme précédent.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : avec une formule explicite, $U_n$ s'écrit directement en fonction de $n$ ; « chaque terme dépend du précédent » décrit une suite définie par récurrence."
         },
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p02_q2",
-          "type": "mcq",
-          "prompt": "Pour $W_n = -6 \\times \\left(\\frac{1}{2}\\right)^n + 10$, le terme $W_0$ vaut :",
-          "options": [
-            "$10$",
-            "$-6$",
-            "$4$",
-            "$16$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "La puissance d’exposant $0$ vaut $1$, donc $W_0 = -6 \\times 1 + 10 = 4$."
+          "type": "fill_words",
+          "prompt": "Pour $W_n = -6 \\times \\left(\\frac{1}{2}\\right)^n + 10$, le terme $W_0$ vaut ___.",
+          "options": ["$4$","$10$","$-6$","$16$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\left(\\frac{1}{2}\\right)^0 = 1$, donc $W_0 = -6 + 10 = 4$."
         },
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p02_q3",
@@ -543,16 +488,11 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p02_q5",
-          "type": "mcq",
-          "prompt": "La suite $(V_n)$ est définie par $V_0 = 7$ et $V_{n+1} = 2V_n - 5$. Que vaut $V_2$ ?",
-          "options": [
-            "$14$",
-            "$11$",
-            "$16$",
-            "$13$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "On calcule d’abord $V_1 = 9$, puis $V_2 = 2 \\times 9 - 5 = 13$."
+          "type": "fill_words",
+          "prompt": "La suite $(V_n)$ est définie par $V_0 = 7$ et $V_{n+1} = 2V_n - 5$. Le terme $V_2$ vaut ___.",
+          "options": ["$13$","$14$","$11$","$16$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$V_1 = 2 \\times 7 - 5 = 9$, puis $V_2 = 2 \\times 9 - 5 = 13$."
         },
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p02_q6",
@@ -642,16 +582,11 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
           "paragraphText": "• Exemple de la leçon : la suite définie par $U_n = 2n + 1$ a pour premiers termes ceux que l’on lit sur la droite associée.\nEn remplaçant $n$ par $0$, $1$ et $2$, on obtient $1$, $3$ et $5$, qui sont les points représentés.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l15_suites_numeriques_p03_q2",
-            "type": "mcq",
-            "prompt": "Les trois premiers termes de la suite $U_n = 2n + 1$ sont :",
-            "options": [
-              "$1$, $2$, $3$",
-              "$3$, $5$, $7$",
-              "$1$, $3$, $5$",
-              "$2$, $4$, $6$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "On calcule $U_0 = 1$, $U_1 = 3$ et $U_2 = 5$."
+            "type": "fill_words",
+            "prompt": "Pour la suite $U_n = 2n + 1$, les termes $U_0$, $U_1$ et $U_2$ sont $1$, $3$ et ___.",
+            "options": ["$5$","$7$","$4$","$6$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$U_2 = 2 \\times 2 + 1 = 5$."
           }
         },
         {
@@ -705,16 +640,11 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
           "paragraphText": "• Exemple : on représente sur l’axe des abscisses les quatre premiers termes de la suite définie par $U_0 = 1$ et $U_{n+1} = 2U_n + 1$.\nPar le calcul, ces termes sont $1$, $3$, $7$ et $15$ : ce sont eux que la construction place sur l’axe.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l15_suites_numeriques_p03_q5",
-            "type": "mcq",
-            "prompt": "La suite est définie par $U_0 = 1$ et $U_{n+1} = 2U_n + 1$. Ses quatre premiers termes sont :",
-            "options": [
-              "$1$, $3$, $5$, $7$",
-              "$1$, $3$, $7$, $15$",
-              "$1$, $4$, $7$, $10$",
-              "$1$, $2$, $4$, $8$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "On calcule $U_1 = 2 \\times 1 + 1 = 3$, $U_2 = 2 \\times 3 + 1 = 7$ et $U_3 = 2 \\times 7 + 1 = 15$."
+            "type": "fill_words",
+            "prompt": "La suite est définie par $U_0 = 1$ et $U_{n+1} = 2U_n + 1$. Après $1$, $3$ et $7$, le terme suivant est ___.",
+            "options": ["$15$","$9$","$14$","$11$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$U_3 = 2 \\times 7 + 1 = 15$."
           }
         },
         {
@@ -726,16 +656,11 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
           "paragraphText": "• Piège : les termes d’une suite se représentent par des points isolés d’abscisses entières, pas par une courbe continue reliant tous les réels.\nLa courbe de la fonction associée n’est qu’un support de construction et de lecture.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l15_suites_numeriques_p03_q6",
-            "type": "mcq",
-            "prompt": "Comment les termes d’une suite apparaissent-ils sur un graphique ?",
-            "options": [
-              "Comme des points d’abscisses entières $0$, $1$, $2$, et ainsi de suite",
-              "Comme une droite unique",
-              "Comme des barres d’histogramme",
-              "Comme une courbe continue sur tous les réels"
-            ],
+            "type": "true_false",
+            "prompt": "Sur un graphique, les termes d'une suite apparaissent comme des points d'abscisses entières $0$, $1$, $2$, et ainsi de suite.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "Une suite n’est définie que sur $\\mathbb{N}$ : seuls les points d’abscisses entières correspondent à ses termes."
+            "explanation": "Vrai : une suite n'est définie que pour des entiers naturels ; on place les points $(n ; U_n)$."
           }
         },
         {
@@ -787,16 +712,11 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p03_q2",
-          "type": "mcq",
-          "prompt": "Les trois premiers termes de la suite $U_n = 2n + 1$ sont :",
-          "options": [
-            "$1$, $2$, $3$",
-            "$3$, $5$, $7$",
-            "$1$, $3$, $5$",
-            "$2$, $4$, $6$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "On calcule $U_0 = 1$, $U_1 = 3$ et $U_2 = 5$."
+          "type": "fill_words",
+          "prompt": "Pour la suite $U_n = 2n + 1$, les termes $U_0$, $U_1$ et $U_2$ sont $1$, $3$ et ___.",
+          "options": ["$5$","$7$","$4$","$6$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$U_2 = 2 \\times 2 + 1 = 5$."
         },
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p03_q3",
@@ -826,29 +746,19 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p03_q5",
-          "type": "mcq",
-          "prompt": "La suite est définie par $U_0 = 1$ et $U_{n+1} = 2U_n + 1$. Ses quatre premiers termes sont :",
-          "options": [
-            "$1$, $3$, $5$, $7$",
-            "$1$, $3$, $7$, $15$",
-            "$1$, $4$, $7$, $10$",
-            "$1$, $2$, $4$, $8$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "On calcule $U_1 = 2 \\times 1 + 1 = 3$, $U_2 = 2 \\times 3 + 1 = 7$ et $U_3 = 2 \\times 7 + 1 = 15$."
+          "type": "fill_words",
+          "prompt": "La suite est définie par $U_0 = 1$ et $U_{n+1} = 2U_n + 1$. Après $1$, $3$ et $7$, le terme suivant est ___.",
+          "options": ["$15$","$9$","$14$","$11$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$U_3 = 2 \\times 7 + 1 = 15$."
         },
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p03_q6",
-          "type": "mcq",
-          "prompt": "Comment les termes d’une suite apparaissent-ils sur un graphique ?",
-          "options": [
-            "Comme des points d’abscisses entières $0$, $1$, $2$, et ainsi de suite",
-            "Comme une droite unique",
-            "Comme des barres d’histogramme",
-            "Comme une courbe continue sur tous les réels"
-          ],
+          "type": "true_false",
+          "prompt": "Sur un graphique, les termes d'une suite apparaissent comme des points d'abscisses entières $0$, $1$, $2$, et ainsi de suite.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Une suite n’est définie que sur $\\mathbb{N}$ : seuls les points d’abscisses entières correspondent à ses termes."
+          "explanation": "Vrai : une suite n'est définie que pour des entiers naturels ; on place les points $(n ; U_n)$."
         },
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p03_relier",
@@ -937,16 +847,11 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
           "paragraphText": "• Exemple de la leçon : la suite de terme général $U_n = \\frac{1}{2}n - 3$ vérifie $U_{n+1} = U_n + \\frac{1}{2}$.\nElle est donc arithmétique, de raison $\\frac{1}{2}$ et de premier terme $U_0 = -3$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l15_suites_numeriques_p04_q2",
-            "type": "mcq",
-            "prompt": "La raison de la suite de terme général $U_n = \\frac{1}{2}n - 3$ est :",
-            "options": [
-              "$\\frac{1}{2}$",
-              "$2$",
-              "$-\\frac{1}{2}$",
-              "$-3$"
-            ],
+            "type": "fill_words",
+            "prompt": "La raison de la suite arithmétique de terme général $U_n = \\frac{1}{2}n - 3$ est ___.",
+            "options": ["$\\frac{1}{2}$","$-3$","$2$","$-\\frac{1}{2}$"],
             "correctAnswerIndex": 0,
-            "explanation": "La différence entre deux termes consécutifs est constante et vaut le coefficient de $n$, c’est-à-dire $\\frac{1}{2}$."
+            "explanation": "$U_{n+1} - U_n = \\frac{1}{2}$ : c'est le coefficient de $n$."
           }
         },
         {
@@ -962,16 +867,11 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
           },
           "exercise": {
             "id": "premiere_c_maths_numerique_l15_suites_numeriques_p04_q3",
-            "type": "mcq",
-            "prompt": "Pour une suite arithmétique de raison $r$, le terme $U_n$ s’exprime à partir de $U_0$ par :",
-            "options": [
-              "$U_n = U_0 \\times r^n$",
-              "$U_n = U_0 + (n - 1) \\times r$",
-              "$U_n = U_0 + n \\times r$",
-              "$U_n = U_0 - n \\times r$ dans tous les cas"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le cas particulier de la propriété avec $k = 0$ donne $U_n = U_0 + n \\times r$."
+            "type": "true_false",
+            "prompt": "Pour une suite arithmétique de raison $r$, on a $U_n = U_0 \\times r^n$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : pour une suite arithmétique, $U_n = U_0 + n \\times r$ ; une formule avec une puissance concerne les suites géométriques."
           }
         },
         {
@@ -983,16 +883,11 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
           "paragraphText": "• Exemple : la suite arithmétique de raison $-4$ et de premier terme $U_0 = 5$ a pour terme général $U_n = 5 + (-4) \\times n$.\nOn retient l’écriture simplifiée $U_n = 5 - 4n$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l15_suites_numeriques_p04_q4",
-            "type": "mcq",
-            "prompt": "Le terme général de la suite arithmétique de raison $-4$ et de premier terme $U_0 = 5$ est :",
-            "options": [
-              "$U_n = 5 - 4n$",
-              "$U_n = -4 + 5n$",
-              "$U_n = 9 - 4n$",
-              "$U_n = 5 + 4n$"
-            ],
+            "type": "fill_words",
+            "prompt": "La suite arithmétique de raison $-4$ et de premier terme $U_0 = 5$ a pour terme général $U_n$ = ___.",
+            "options": ["$5 - 4n$","$5 + 4n$","$-4 + 5n$","$9 - 4n$"],
             "correctAnswerIndex": 0,
-            "explanation": "On applique $U_n = U_0 + n \\times r$ avec $U_0 = 5$ et $r = -4$."
+            "explanation": "$U_n = U_0 + n \\times r = 5 + n \\times (-4) = 5 - 4n$."
           }
         },
         {
@@ -1086,42 +981,27 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p04_q2",
-          "type": "mcq",
-          "prompt": "La raison de la suite de terme général $U_n = \\frac{1}{2}n - 3$ est :",
-          "options": [
-            "$\\frac{1}{2}$",
-            "$2$",
-            "$-\\frac{1}{2}$",
-            "$-3$"
-          ],
+          "type": "fill_words",
+          "prompt": "La raison de la suite arithmétique de terme général $U_n = \\frac{1}{2}n - 3$ est ___.",
+          "options": ["$\\frac{1}{2}$","$-3$","$2$","$-\\frac{1}{2}$"],
           "correctAnswerIndex": 0,
-          "explanation": "La différence entre deux termes consécutifs est constante et vaut le coefficient de $n$, c’est-à-dire $\\frac{1}{2}$."
+          "explanation": "$U_{n+1} - U_n = \\frac{1}{2}$ : c'est le coefficient de $n$."
         },
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p04_q3",
-          "type": "mcq",
-          "prompt": "Pour une suite arithmétique de raison $r$, le terme $U_n$ s’exprime à partir de $U_0$ par :",
-          "options": [
-            "$U_n = U_0 \\times r^n$",
-            "$U_n = U_0 + (n - 1) \\times r$",
-            "$U_n = U_0 + n \\times r$",
-            "$U_n = U_0 - n \\times r$ dans tous les cas"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le cas particulier de la propriété avec $k = 0$ donne $U_n = U_0 + n \\times r$."
+          "type": "true_false",
+          "prompt": "Pour une suite arithmétique de raison $r$, on a $U_n = U_0 \\times r^n$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : pour une suite arithmétique, $U_n = U_0 + n \\times r$ ; une formule avec une puissance concerne les suites géométriques."
         },
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p04_q4",
-          "type": "mcq",
-          "prompt": "Le terme général de la suite arithmétique de raison $-4$ et de premier terme $U_0 = 5$ est :",
-          "options": [
-            "$U_n = 5 - 4n$",
-            "$U_n = -4 + 5n$",
-            "$U_n = 9 - 4n$",
-            "$U_n = 5 + 4n$"
-          ],
+          "type": "fill_words",
+          "prompt": "La suite arithmétique de raison $-4$ et de premier terme $U_0 = 5$ a pour terme général $U_n$ = ___.",
+          "options": ["$5 - 4n$","$5 + 4n$","$-4 + 5n$","$9 - 4n$"],
           "correctAnswerIndex": 0,
-          "explanation": "On applique $U_n = U_0 + n \\times r$ avec $U_0 = 5$ et $r = -4$."
+          "explanation": "$U_n = U_0 + n \\times r = 5 + n \\times (-4) = 5 - 4n$."
         },
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p04_q5",
@@ -1232,16 +1112,11 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
           },
           "exercise": {
             "id": "premiere_c_maths_numerique_l15_suites_numeriques_p05_q2",
-            "type": "mcq",
-            "prompt": "Combien de termes contient la somme des termes d’indices $3$ à $77$ ?",
-            "options": [
-              "$74$",
-              "$75$",
-              "$77$",
-              "$80$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le nombre de termes est $77 - 3 + 1 = 75$, comme dans l’exemple de la leçon."
+            "type": "fill_words",
+            "prompt": "La somme des termes d'indices $3$ à $77$ contient ___ termes.",
+            "options": ["$75$","$74$","$77$","$80$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Nombre de termes $= 77 - 3 + 1 = 75$."
           }
         },
         {
@@ -1274,16 +1149,11 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
           "paragraphText": "• Exemple de la leçon : la somme des nombres pairs de $2$ à $2n$ compte $n$ termes.\nElle vaut $n$ fois la demi-somme de $2$ et de $2n$, c’est-à-dire $n \\times (n + 1)$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l15_suites_numeriques_p05_q4",
-            "type": "mcq",
-            "prompt": "La somme des nombres pairs de $2$ à $2n$ est égale à :",
-            "options": [
-              "$n^2$",
-              "$n \\times (n + 1)$",
-              "$2n^2$",
-              "$(n + 1)^2$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "On calcule $n \\times \\frac{2 + 2n}{2} = n \\times (n + 1)$."
+            "type": "true_false",
+            "prompt": "La somme des nombres pairs de $2$ à $2n$ est égale à $n \\times (n + 1)$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $2 + 4 + \\dots + 2n = 2(1 + 2 + \\dots + n) = 2 \\times \\frac{n(n + 1)}{2} = n(n + 1)$."
           }
         },
         {
@@ -1295,16 +1165,11 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
           "paragraphText": "• Exemple : la suite $U_n = 2n + 1$ est arithmétique de raison $2$ ; ses termes sont les nombres impairs.\nLa somme des cent premiers nombres impairs est la somme des termes d’indices $0$ à $99$, avec $U_{99} = 199$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l15_suites_numeriques_p05_q5",
-            "type": "mcq",
-            "prompt": "La somme des cent premiers nombres impairs vaut :",
-            "options": [
-              "$9\\ 900$",
-              "$19\\ 900$",
-              "$10\\ 000$",
-              "$20\\ 000$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "On calcule $100 \\times \\frac{1 + 199}{2} = 100 \\times 100 = 10\\ 000$."
+            "type": "fill_words",
+            "prompt": "La somme des cent premiers nombres impairs vaut ___.",
+            "options": ["$10\\ 000$","$9\\ 900$","$19\\ 900$","$20\\ 000$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$100$ termes de $1$ à $199$ : $100 \\times \\frac{1 + 199}{2} = 10\\ 000$."
           }
         },
         {
@@ -1377,16 +1242,11 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p05_q2",
-          "type": "mcq",
-          "prompt": "Combien de termes contient la somme des termes d’indices $3$ à $77$ ?",
-          "options": [
-            "$74$",
-            "$75$",
-            "$77$",
-            "$80$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le nombre de termes est $77 - 3 + 1 = 75$, comme dans l’exemple de la leçon."
+          "type": "fill_words",
+          "prompt": "La somme des termes d'indices $3$ à $77$ contient ___ termes.",
+          "options": ["$75$","$74$","$77$","$80$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Nombre de termes $= 77 - 3 + 1 = 75$."
         },
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p05_q3",
@@ -1403,29 +1263,19 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p05_q4",
-          "type": "mcq",
-          "prompt": "La somme des nombres pairs de $2$ à $2n$ est égale à :",
-          "options": [
-            "$n^2$",
-            "$n \\times (n + 1)$",
-            "$2n^2$",
-            "$(n + 1)^2$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "On calcule $n \\times \\frac{2 + 2n}{2} = n \\times (n + 1)$."
+          "type": "true_false",
+          "prompt": "La somme des nombres pairs de $2$ à $2n$ est égale à $n \\times (n + 1)$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $2 + 4 + \\dots + 2n = 2(1 + 2 + \\dots + n) = 2 \\times \\frac{n(n + 1)}{2} = n(n + 1)$."
         },
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p05_q5",
-          "type": "mcq",
-          "prompt": "La somme des cent premiers nombres impairs vaut :",
-          "options": [
-            "$9\\ 900$",
-            "$19\\ 900$",
-            "$10\\ 000$",
-            "$20\\ 000$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "On calcule $100 \\times \\frac{1 + 199}{2} = 100 \\times 100 = 10\\ 000$."
+          "type": "fill_words",
+          "prompt": "La somme des cent premiers nombres impairs vaut ___.",
+          "options": ["$10\\ 000$","$9\\ 900$","$19\\ 900$","$20\\ 000$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$100$ termes de $1$ à $199$ : $100 \\times \\frac{1 + 199}{2} = 10\\ 000$."
         },
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p05_q6",
@@ -1527,16 +1377,11 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
           "paragraphText": "• Exemple de la leçon : la suite de terme général $V_n = 3 \\times \\left(\\frac{1}{4}\\right)^n$ vérifie $V_{n+1} = \\frac{1}{4} \\times V_n$.\nElle est donc géométrique de raison $\\frac{1}{4}$ et de premier terme $V_0 = 3$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l15_suites_numeriques_p06_q2",
-            "type": "mcq",
-            "prompt": "La raison de la suite de terme général $V_n = 3 \\times \\left(\\frac{1}{4}\\right)^n$ est :",
-            "options": [
-              "$3$",
-              "$\\frac{1}{3}$",
-              "$\\frac{1}{4}$",
-              "$4$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le quotient de deux termes consécutifs est constant et vaut la base de la puissance, $\\frac{1}{4}$."
+            "type": "fill_words",
+            "prompt": "La raison de la suite géométrique de terme général $V_n = 3 \\times \\left(\\frac{1}{4}\\right)^n$ est ___.",
+            "options": ["$\\frac{1}{4}$","$3$","$4$","$\\frac{1}{3}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$V_{n+1} = \\frac{1}{4} \\times V_n$ : la raison est $\\frac{1}{4}$."
           }
         },
         {
@@ -1573,16 +1418,11 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
           "paragraphText": "• Exemple : la suite géométrique de raison $3$ et de premier terme $V_1 = 3$ vérifie $V_n = 3 \\times 3^{n - 1}$.\nLes puissances se rejoignent : le terme général est une puissance pure de $3$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l15_suites_numeriques_p06_q4",
-            "type": "mcq",
-            "prompt": "Le terme général de la suite géométrique de raison $3$ et de premier terme $V_1 = 3$ est :",
-            "options": [
-              "$V_n = 3n$",
-              "$V_n = 3 + 3^{n - 1}$",
-              "$V_n = 3^n$",
-              "$V_n = n^3$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "On simplifie $3 \\times 3^{n - 1} = 3^n$."
+            "type": "fill_words",
+            "prompt": "La suite géométrique de raison $3$ et de premier terme $V_1 = 3$ a pour terme général $V_n$ = ___.",
+            "options": ["$3^n$","$3n$","$n^3$","$3 + 3^{n - 1}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$V_n = V_1 \\times q^{n - 1} = 3 \\times 3^{n - 1} = 3^n$."
           }
         },
         {
@@ -1615,16 +1455,11 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
           "paragraphText": "• Exemple : pour une suite géométrique, $V_3 = q^2 \\times V_1$, car deux multiplications séparent les indices $1$ et $3$.\nAvec $V_1 = -\\frac{3}{2}$ et $V_3 = -\\frac{27}{2}$, on obtient $q^2 = 9$ : le piège est d’oublier que deux raisons sont possibles.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l15_suites_numeriques_p06_q6",
-            "type": "mcq",
-            "prompt": "Une suite géométrique vérifie $V_1 = -\\frac{3}{2}$ et $V_3 = -\\frac{27}{2}$. Les valeurs possibles de sa raison sont :",
-            "options": [
-              "$q = 3$ seulement",
-              "$q = 9$ ou $q = -9$",
-              "$q = 3$ ou $q = -3$",
-              "$q = \\frac{1}{3}$ ou $q = -\\frac{1}{3}$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "De $q^2 = 9$, on tire deux valeurs opposées : $q = 3$ ou $q = -3$."
+            "type": "true_false",
+            "prompt": "Une suite géométrique vérifie $V_1 = -\\frac{3}{2}$ et $V_3 = -\\frac{27}{2}$ ; sa raison vaut forcément $3$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : $q^2 = \\frac{V_3}{V_1} = 9$, donc $q = 3$ ou $q = -3$."
           }
         },
         {
@@ -1676,16 +1511,11 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p06_q2",
-          "type": "mcq",
-          "prompt": "La raison de la suite de terme général $V_n = 3 \\times \\left(\\frac{1}{4}\\right)^n$ est :",
-          "options": [
-            "$3$",
-            "$\\frac{1}{3}$",
-            "$\\frac{1}{4}$",
-            "$4$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le quotient de deux termes consécutifs est constant et vaut la base de la puissance, $\\frac{1}{4}$."
+          "type": "fill_words",
+          "prompt": "La raison de la suite géométrique de terme général $V_n = 3 \\times \\left(\\frac{1}{4}\\right)^n$ est ___.",
+          "options": ["$\\frac{1}{4}$","$3$","$4$","$\\frac{1}{3}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$V_{n+1} = \\frac{1}{4} \\times V_n$ : la raison est $\\frac{1}{4}$."
         },
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p06_q3",
@@ -1702,16 +1532,11 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p06_q4",
-          "type": "mcq",
-          "prompt": "Le terme général de la suite géométrique de raison $3$ et de premier terme $V_1 = 3$ est :",
-          "options": [
-            "$V_n = 3n$",
-            "$V_n = 3 + 3^{n - 1}$",
-            "$V_n = 3^n$",
-            "$V_n = n^3$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "On simplifie $3 \\times 3^{n - 1} = 3^n$."
+          "type": "fill_words",
+          "prompt": "La suite géométrique de raison $3$ et de premier terme $V_1 = 3$ a pour terme général $V_n$ = ___.",
+          "options": ["$3^n$","$3n$","$n^3$","$3 + 3^{n - 1}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$V_n = V_1 \\times q^{n - 1} = 3 \\times 3^{n - 1} = 3^n$."
         },
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p06_q5",
@@ -1728,16 +1553,11 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p06_q6",
-          "type": "mcq",
-          "prompt": "Une suite géométrique vérifie $V_1 = -\\frac{3}{2}$ et $V_3 = -\\frac{27}{2}$. Les valeurs possibles de sa raison sont :",
-          "options": [
-            "$q = 3$ seulement",
-            "$q = 9$ ou $q = -9$",
-            "$q = 3$ ou $q = -3$",
-            "$q = \\frac{1}{3}$ ou $q = -\\frac{1}{3}$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "De $q^2 = 9$, on tire deux valeurs opposées : $q = 3$ ou $q = -3$."
+          "type": "true_false",
+          "prompt": "Une suite géométrique vérifie $V_1 = -\\frac{3}{2}$ et $V_3 = -\\frac{27}{2}$ ; sa raison vaut forcément $3$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : $q^2 = \\frac{V_3}{V_1} = 9$, donc $q = 3$ ou $q = -3$."
         },
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p06_relier",
@@ -1805,16 +1625,11 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
           },
           "exercise": {
             "id": "premiere_c_maths_numerique_l15_suites_numeriques_p07_q1",
-            "type": "mcq",
-            "prompt": "Si la raison d’une suite géométrique vaut $1$, la somme de $n$ termes consécutifs vaut :",
-            "options": [
-              "$0$",
-              "Le nombre de termes fois le premier terme",
-              "Le premier terme seulement",
-              "La formule avec la fraction en $q$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Quand $q = 1$, chaque terme égale le premier : la somme est le produit du nombre de termes par le premier terme."
+            "type": "true_false",
+            "prompt": "Si la raison d'une suite géométrique vaut $1$, la somme de $n$ termes consécutifs vaut $n$ fois le premier terme.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : tous les termes sont égaux au premier, donc la somme vaut $n \\times U_0$ (ou $n \\times U_1$)."
           }
         },
         {
@@ -1826,16 +1641,11 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
           "paragraphText": "• Propriété générale : la somme des termes d’indices $k$ à $k + p$ compte $p + 1$ termes ; pour une raison différente de $1$, elle vaut le premier de ces termes fois la fraction en $q^{p + 1}$.\nL’exposant de la formule est donc le nombre de termes, pas le dernier indice.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l15_suites_numeriques_p07_q2",
-            "type": "mcq",
-            "prompt": "Dans la formule de la somme géométrique, l’exposant appliqué à la raison est :",
-            "options": [
-              "Le dernier indice de la somme",
-              "Le premier indice de la somme",
-              "Le nombre de termes de la somme",
-              "Toujours l’indice $n$ du terme général"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "La leçon écrit la somme avec la puissance $p + 1$, qui est exactement le nombre de termes additionnés."
+            "type": "fill_words",
+            "prompt": "Dans la formule de la somme géométrique, l'exposant appliqué à la raison est le ___ de la somme.",
+            "options": ["nombre de termes","dernier indice","premier indice"],
+            "correctAnswerIndex": 0,
+            "explanation": "Somme $=$ premier terme $\\times \\frac{1 - q^{N}}{1 - q}$, où $N$ est le nombre de termes."
           }
         },
         {
@@ -1847,16 +1657,11 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
           "paragraphText": "• Exemple : pour la suite de terme général $V_n = \\left(\\frac{1}{3}\\right)^n$, la somme des termes d’indices $1$ à $7$ compte $7$ termes de premier terme $\\frac{1}{3}$ et de raison $\\frac{1}{3}$.\nLa formule donne une fraction de dénominateur $2187$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l15_suites_numeriques_p07_q3",
-            "type": "mcq",
-            "prompt": "Pour la suite $V_n = \\left(\\frac{1}{3}\\right)^n$, la somme des termes d’indices $1$ à $7$ vaut :",
-            "options": [
-              "$\\frac{2186}{2187}$",
-              "$\\frac{1093}{729}$",
-              "$\\frac{1}{2}$",
-              "$\\frac{1093}{2187}$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "On calcule $\\frac{1}{3} \\times \\frac{1 - \\left(\\frac{1}{3}\\right)^7}{1 - \\frac{1}{3}} = \\frac{1}{2} \\times \\left(1 - \\frac{1}{2187}\\right) = \\frac{1093}{2187}$."
+            "type": "fill_words",
+            "prompt": "Pour la suite $V_n = \\left(\\frac{1}{3}\\right)^n$, la somme des termes d'indices $1$ à $7$ vaut ___.",
+            "options": ["$\\frac{1093}{2187}$","$\\frac{2186}{2187}$","$\\frac{1093}{729}$","$\\frac{1}{2}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\frac{1}{3} \\times \\frac{1 - (\\frac{1}{3})^7}{1 - \\frac{1}{3}} = \\frac{1}{2}\\left(1 - \\frac{1}{2187}\\right) = \\frac{1093}{2187}$."
           }
         },
         {
@@ -1958,42 +1763,27 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p07_q1",
-          "type": "mcq",
-          "prompt": "Si la raison d’une suite géométrique vaut $1$, la somme de $n$ termes consécutifs vaut :",
-          "options": [
-            "$0$",
-            "Le nombre de termes fois le premier terme",
-            "Le premier terme seulement",
-            "La formule avec la fraction en $q$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Quand $q = 1$, chaque terme égale le premier : la somme est le produit du nombre de termes par le premier terme."
+          "type": "true_false",
+          "prompt": "Si la raison d'une suite géométrique vaut $1$, la somme de $n$ termes consécutifs vaut $n$ fois le premier terme.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : tous les termes sont égaux au premier, donc la somme vaut $n \\times U_0$ (ou $n \\times U_1$)."
         },
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p07_q2",
-          "type": "mcq",
-          "prompt": "Dans la formule de la somme géométrique, l’exposant appliqué à la raison est :",
-          "options": [
-            "Le dernier indice de la somme",
-            "Le premier indice de la somme",
-            "Le nombre de termes de la somme",
-            "Toujours l’indice $n$ du terme général"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "La leçon écrit la somme avec la puissance $p + 1$, qui est exactement le nombre de termes additionnés."
+          "type": "fill_words",
+          "prompt": "Dans la formule de la somme géométrique, l'exposant appliqué à la raison est le ___ de la somme.",
+          "options": ["nombre de termes","dernier indice","premier indice"],
+          "correctAnswerIndex": 0,
+          "explanation": "Somme $=$ premier terme $\\times \\frac{1 - q^{N}}{1 - q}$, où $N$ est le nombre de termes."
         },
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p07_q3",
-          "type": "mcq",
-          "prompt": "Pour la suite $V_n = \\left(\\frac{1}{3}\\right)^n$, la somme des termes d’indices $1$ à $7$ vaut :",
-          "options": [
-            "$\\frac{2186}{2187}$",
-            "$\\frac{1093}{729}$",
-            "$\\frac{1}{2}$",
-            "$\\frac{1093}{2187}$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "On calcule $\\frac{1}{3} \\times \\frac{1 - \\left(\\frac{1}{3}\\right)^7}{1 - \\frac{1}{3}} = \\frac{1}{2} \\times \\left(1 - \\frac{1}{2187}\\right) = \\frac{1093}{2187}$."
+          "type": "fill_words",
+          "prompt": "Pour la suite $V_n = \\left(\\frac{1}{3}\\right)^n$, la somme des termes d'indices $1$ à $7$ vaut ___.",
+          "options": ["$\\frac{1093}{2187}$","$\\frac{2186}{2187}$","$\\frac{1093}{729}$","$\\frac{1}{2}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\frac{1}{3} \\times \\frac{1 - (\\frac{1}{3})^7}{1 - \\frac{1}{3}} = \\frac{1}{2}\\left(1 - \\frac{1}{2187}\\right) = \\frac{1093}{2187}$."
         },
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p07_q4",

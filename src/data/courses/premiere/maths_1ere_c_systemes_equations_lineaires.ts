@@ -71,16 +71,11 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           },
           "exercise": {
             "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p01_q2",
-            "type": "mcq",
-            "prompt": "Le déterminant du système d’équations $ax + by = c$ et $a'x + b'y = c'$ est :",
-            "options": [
-              "$ab - a'b'$",
-              "$aa' + bb'$",
-              "$ab' - a'b$",
-              "$a'b' - ab$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le déterminant vaut $ab' - a'b$ : on croise les coefficients des deux lignes."
+            "type": "true_false",
+            "prompt": "Le déterminant du système formé de $ax + by = c$ et $a'x + b'y = c'$ est $ab' - a'b$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : on fait le produit en croix des coefficients des inconnues, $ab' - a'b$."
           }
         },
         {
@@ -92,16 +87,11 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "paragraphText": "• Exemple de la leçon : pour le système formé de $2x + 3y = 1$ et $5x + y = 0$, les coefficients sont $2$, $3$, $5$ et $1$.\nLe déterminant vaut $2 \\times 1 - 5 \\times 3$, c’est-à-dire $-13$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p01_q3",
-            "type": "mcq",
-            "prompt": "Le déterminant du système formé de $2x + 3y = 1$ et $5x + y = 0$ est :",
-            "options": [
-              "$17$",
-              "$-7$",
-              "$13$",
-              "$-13$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "On calcule $2 \\times 1 - 5 \\times 3 = 2 - 15 = -13$."
+            "type": "fill_words",
+            "prompt": "Le déterminant du système formé de $2x + 3y = 1$ et $5x + y = 0$ vaut ___.",
+            "options": ["$-13$","$13$","$17$","$-7$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$D = 2 \\times 1 - 5 \\times 3 = 2 - 15 = -13$."
           }
         },
         {
@@ -155,16 +145,11 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "paragraphText": "• Exemple : pour le système formé de $3x + 15y + 2 = 0$ et $2x + 10y - 6 = 0$, le déterminant vaut $3 \\times 10 - 2 \\times 15$.\nCe calcul donne $0$ : les coefficients des deux équations sont proportionnels.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p01_q6",
-            "type": "mcq",
-            "prompt": "Le déterminant du système formé de $3x + 15y + 2 = 0$ et $2x + 10y - 6 = 0$ est :",
-            "options": [
-              "$0$",
-              "$30$",
-              "$-30$",
-              "$60$"
-            ],
+            "type": "fill_words",
+            "prompt": "Le déterminant du système formé de $3x + 15y + 2 = 0$ et $2x + 10y - 6 = 0$ vaut ___.",
+            "options": ["$0$","$30$","$-30$","$60$"],
             "correctAnswerIndex": 0,
-            "explanation": "On calcule $3 \\times 10 - 2 \\times 15 = 30 - 30 = 0$."
+            "explanation": "$D = 3 \\times 10 - 2 \\times 15 = 30 - 30 = 0$."
           }
         },
         {
@@ -216,29 +201,19 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         },
         {
           "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p01_q2",
-          "type": "mcq",
-          "prompt": "Le déterminant du système d’équations $ax + by = c$ et $a'x + b'y = c'$ est :",
-          "options": [
-            "$ab - a'b'$",
-            "$aa' + bb'$",
-            "$ab' - a'b$",
-            "$a'b' - ab$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le déterminant vaut $ab' - a'b$ : on croise les coefficients des deux lignes."
+          "type": "true_false",
+          "prompt": "Le déterminant du système formé de $ax + by = c$ et $a'x + b'y = c'$ est $ab' - a'b$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : on fait le produit en croix des coefficients des inconnues, $ab' - a'b$."
         },
         {
           "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p01_q3",
-          "type": "mcq",
-          "prompt": "Le déterminant du système formé de $2x + 3y = 1$ et $5x + y = 0$ est :",
-          "options": [
-            "$17$",
-            "$-7$",
-            "$13$",
-            "$-13$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "On calcule $2 \\times 1 - 5 \\times 3 = 2 - 15 = -13$."
+          "type": "fill_words",
+          "prompt": "Le déterminant du système formé de $2x + 3y = 1$ et $5x + y = 0$ vaut ___.",
+          "options": ["$-13$","$13$","$17$","$-7$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$D = 2 \\times 1 - 5 \\times 3 = 2 - 15 = -13$."
         },
         {
           "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p01_q4",
@@ -268,16 +243,11 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         },
         {
           "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p01_q6",
-          "type": "mcq",
-          "prompt": "Le déterminant du système formé de $3x + 15y + 2 = 0$ et $2x + 10y - 6 = 0$ est :",
-          "options": [
-            "$0$",
-            "$30$",
-            "$-30$",
-            "$60$"
-          ],
+          "type": "fill_words",
+          "prompt": "Le déterminant du système formé de $3x + 15y + 2 = 0$ et $2x + 10y - 6 = 0$ vaut ___.",
+          "options": ["$0$","$30$","$-30$","$60$"],
           "correctAnswerIndex": 0,
-          "explanation": "On calcule $3 \\times 10 - 2 \\times 15 = 30 - 30 = 0$."
+          "explanation": "$D = 3 \\times 10 - 2 \\times 15 = 30 - 30 = 0$."
         },
         {
           "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p01_relier",
@@ -337,16 +307,11 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "paragraphText": "• Propriété : lorsque $(a, b) \\neq (0, 0)$ et $(a', b') \\neq (0, 0)$, le système admet une unique solution si et seulement si son déterminant est différent de $0$.\nC’est le test à faire avant toute résolution.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p02_q1",
-            "type": "mcq",
-            "prompt": "Un système de deux équations dans $\\mathbb{R}^2$ admet une unique solution si et seulement si :",
-            "options": [
-              "Ses coefficients sont tous non nuls",
-              "Ses deux équations sont identiques",
-              "Son déterminant est égal à $0$",
-              "Son déterminant est différent de $0$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "La propriété de la leçon lie l’unicité de la solution à un déterminant non nul."
+            "type": "fill_words",
+            "prompt": "Un système de deux équations dans $\\mathbb{R}^2$ admet une unique solution si et seulement si son déterminant est ___.",
+            "options": ["non nul","nul","positif","égal à $1$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Le système admet un unique couple solution exactement quand $D \\neq 0$."
           }
         },
         {
@@ -421,16 +386,11 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "paragraphText": "• Méthode : quand le déterminant est nul, on choisit un couple qui vérifie l’une des équations et on le teste dans l’autre.\nS’il vérifie aussi la deuxième équation, le système a une infinité de solutions ; sinon, il n’en a aucune.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p02_q5",
-            "type": "mcq",
-            "prompt": "Le déterminant d’un système est nul et un couple vérifie la première équation mais pas la deuxième. Alors le système :",
-            "options": [
-              "A une infinité de solutions",
-              "A exactement une solution",
-              "N’a aucune solution",
-              "A exactement trois solutions"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Un couple de la première équation qui échoue dans la deuxième montre que les deux équations sont incompatibles : aucune solution."
+            "type": "fill_words",
+            "prompt": "Le déterminant d'un système est nul et un couple vérifie la première équation mais pas la deuxième. Le système admet alors ___ solution.",
+            "options": ["aucune","une seule","au moins une"],
+            "correctAnswerIndex": 0,
+            "explanation": "Avec $D = 0$, si un couple de la première équation ne vérifie pas la deuxième, le système n'a aucune solution."
           }
         },
         {
@@ -442,16 +402,11 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "paragraphText": "• Piège : un déterminant nul ne signifie pas automatiquement « aucune solution ».\nLe système formé de $3x + 15y + 2 = 0$ et $2x + 10y - 6 = 0$ n’a aucune solution, mais celui formé de $-\\sqrt{2}x + y = \\sqrt{3}$ et $2x - \\sqrt{2}y = -\\sqrt{6}$, lui aussi de déterminant nul, en a une infinité.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p02_q6",
-            "type": "mcq",
-            "prompt": "Un déterminant nul permet-il de conclure directement que le système n’a aucune solution ?",
-            "options": [
-              "Oui, si les coefficients sont entiers",
-              "Non, car le déterminant est alors non calculable",
-              "Oui, toujours",
-              "Non, il faut tester un couple dans les équations"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le déterminant nul laisse deux cas possibles ; seul le test d’un couple permet de trancher."
+            "type": "true_false",
+            "prompt": "Un déterminant nul permet de conclure directement qu'un système de deux équations n'a aucune solution.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : avec $D = 0$, le système peut n'avoir aucune solution ou en avoir une infinité ; il faut tester un couple dans les équations."
           }
         },
         {
@@ -490,16 +445,11 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
       "exercises": [
         {
           "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p02_q1",
-          "type": "mcq",
-          "prompt": "Un système de deux équations dans $\\mathbb{R}^2$ admet une unique solution si et seulement si :",
-          "options": [
-            "Ses coefficients sont tous non nuls",
-            "Ses deux équations sont identiques",
-            "Son déterminant est égal à $0$",
-            "Son déterminant est différent de $0$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "La propriété de la leçon lie l’unicité de la solution à un déterminant non nul."
+          "type": "fill_words",
+          "prompt": "Un système de deux équations dans $\\mathbb{R}^2$ admet une unique solution si et seulement si son déterminant est ___.",
+          "options": ["non nul","nul","positif","égal à $1$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Le système admet un unique couple solution exactement quand $D \\neq 0$."
         },
         {
           "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p02_q2",
@@ -542,29 +492,19 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         },
         {
           "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p02_q5",
-          "type": "mcq",
-          "prompt": "Le déterminant d’un système est nul et un couple vérifie la première équation mais pas la deuxième. Alors le système :",
-          "options": [
-            "A une infinité de solutions",
-            "A exactement une solution",
-            "N’a aucune solution",
-            "A exactement trois solutions"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Un couple de la première équation qui échoue dans la deuxième montre que les deux équations sont incompatibles : aucune solution."
+          "type": "fill_words",
+          "prompt": "Le déterminant d'un système est nul et un couple vérifie la première équation mais pas la deuxième. Le système admet alors ___ solution.",
+          "options": ["aucune","une seule","au moins une"],
+          "correctAnswerIndex": 0,
+          "explanation": "Avec $D = 0$, si un couple de la première équation ne vérifie pas la deuxième, le système n'a aucune solution."
         },
         {
           "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p02_q6",
-          "type": "mcq",
-          "prompt": "Un déterminant nul permet-il de conclure directement que le système n’a aucune solution ?",
-          "options": [
-            "Oui, si les coefficients sont entiers",
-            "Non, car le déterminant est alors non calculable",
-            "Oui, toujours",
-            "Non, il faut tester un couple dans les équations"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le déterminant nul laisse deux cas possibles ; seul le test d’un couple permet de trancher."
+          "type": "true_false",
+          "prompt": "Un déterminant nul permet de conclure directement qu'un système de deux équations n'a aucune solution.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : avec $D = 0$, le système peut n'avoir aucune solution ou en avoir une infinité ; il faut tester un couple dans les équations."
         },
         {
           "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p02_relier",
@@ -658,16 +598,11 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           },
           "exercise": {
             "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p03_q2",
-            "type": "mcq",
-            "prompt": "Si $D \\neq 0$, l’unique solution $(x ; y)$ du système vérifie :",
-            "options": [
-              "$x = \\frac{D_x}{D}$ et $y = \\frac{D_y}{D}$",
-              "$x = \\frac{D_y}{D}$ et $y = \\frac{D_x}{D}$",
-              "$x = \\frac{D}{D_x}$ et $y = \\frac{D}{D_y}$",
-              "$x = D_x + D$ et $y = D_y + D$"
-            ],
+            "type": "true_false",
+            "prompt": "Si $D \\neq 0$, l'unique solution $(x ; y)$ du système vérifie $x = \\frac{D_x}{D}$ et $y = \\frac{D_y}{D}$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "Les formules de la synthèse sont $x = \\frac{D_x}{D}$ et $y = \\frac{D_y}{D}$."
+            "explanation": "Vrai : ce sont les formules de résolution par les déterminants."
           }
         },
         {
@@ -679,16 +614,11 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "paragraphText": "• Exemple de la leçon : pour le système formé de $x + 2y - 5 = 0$ et $3x - y + 2 = 0$, on réécrit $x + 2y = 5$ et $3x - y = -2$.\nOn obtient $D = -7$, $D_x = -1$ et $D_y = -17$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p03_q3",
-            "type": "mcq",
-            "prompt": "On résout par les déterminants le système formé de $x + 2y = 5$ et $3x - y = -2$. Que vaut $D_x$, obtenu en remplaçant la colonne des coefficients de $x$ par celle des seconds membres ?",
-            "options": [
-              "$-17$",
-              "$-7$",
-              "$1$",
-              "$-1$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "On remplace la colonne de $x$ par les seconds membres : $D_x = 5 \\times (-1) - (-2) \\times 2 = -5 + 4 = -1$."
+            "type": "fill_words",
+            "prompt": "On résout le système formé de $x + 2y = 5$ et $3x - y = -2$. Le déterminant $D_x$, obtenu en remplaçant la colonne des coefficients de $x$ par celle des seconds membres, vaut ___.",
+            "options": ["$-1$","$-17$","$-7$","$1$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$D_x = 5 \\times (-1) - (-2) \\times 2 = -5 + 4 = -1$."
           }
         },
         {
@@ -742,16 +672,11 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "paragraphText": "• Piège : les formules donnant $x$ et $y$ exigent $D \\neq 0$, car on divise par $D$.\nSi $D = 0$, on revient au test d’un couple pour décider entre aucune solution et une infinité de solutions.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p03_q6",
-            "type": "mcq",
-            "prompt": "Peut-on appliquer les formules $x = \\frac{D_x}{D}$ et $y = \\frac{D_y}{D}$ quand $D = 0$ ?",
-            "options": [
-              "Non, car on ne peut pas diviser par $0$",
-              "Oui, en échangeant $x$ et $y$",
-              "Oui, sans condition",
-              "Oui, si $D_x$ est nul aussi"
-            ],
+            "type": "fill_words",
+            "prompt": "On ne peut pas appliquer les formules $x = \\frac{D_x}{D}$ et $y = \\frac{D_y}{D}$ quand $D$ vaut ___.",
+            "options": ["$0$","$1$","$-1$"],
             "correctAnswerIndex": 0,
-            "explanation": "La division par $D$ impose $D \\neq 0$ ; c’est la condition d’application des formules."
+            "explanation": "On ne peut pas diviser par $0$ : les formules exigent $D \\neq 0$."
           }
         },
         {
@@ -803,29 +728,19 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         },
         {
           "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p03_q2",
-          "type": "mcq",
-          "prompt": "Si $D \\neq 0$, l’unique solution $(x ; y)$ du système vérifie :",
-          "options": [
-            "$x = \\frac{D_x}{D}$ et $y = \\frac{D_y}{D}$",
-            "$x = \\frac{D_y}{D}$ et $y = \\frac{D_x}{D}$",
-            "$x = \\frac{D}{D_x}$ et $y = \\frac{D}{D_y}$",
-            "$x = D_x + D$ et $y = D_y + D$"
-          ],
+          "type": "true_false",
+          "prompt": "Si $D \\neq 0$, l'unique solution $(x ; y)$ du système vérifie $x = \\frac{D_x}{D}$ et $y = \\frac{D_y}{D}$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Les formules de la synthèse sont $x = \\frac{D_x}{D}$ et $y = \\frac{D_y}{D}$."
+          "explanation": "Vrai : ce sont les formules de résolution par les déterminants."
         },
         {
           "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p03_q3",
-          "type": "mcq",
-          "prompt": "On résout par les déterminants le système formé de $x + 2y = 5$ et $3x - y = -2$. Que vaut $D_x$, obtenu en remplaçant la colonne des coefficients de $x$ par celle des seconds membres ?",
-          "options": [
-            "$-17$",
-            "$-7$",
-            "$1$",
-            "$-1$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "On remplace la colonne de $x$ par les seconds membres : $D_x = 5 \\times (-1) - (-2) \\times 2 = -5 + 4 = -1$."
+          "type": "fill_words",
+          "prompt": "On résout le système formé de $x + 2y = 5$ et $3x - y = -2$. Le déterminant $D_x$, obtenu en remplaçant la colonne des coefficients de $x$ par celle des seconds membres, vaut ___.",
+          "options": ["$-1$","$-17$","$-7$","$1$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$D_x = 5 \\times (-1) - (-2) \\times 2 = -5 + 4 = -1$."
         },
         {
           "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p03_q4",
@@ -855,16 +770,11 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         },
         {
           "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p03_q6",
-          "type": "mcq",
-          "prompt": "Peut-on appliquer les formules $x = \\frac{D_x}{D}$ et $y = \\frac{D_y}{D}$ quand $D = 0$ ?",
-          "options": [
-            "Non, car on ne peut pas diviser par $0$",
-            "Oui, en échangeant $x$ et $y$",
-            "Oui, sans condition",
-            "Oui, si $D_x$ est nul aussi"
-          ],
+          "type": "fill_words",
+          "prompt": "On ne peut pas appliquer les formules $x = \\frac{D_x}{D}$ et $y = \\frac{D_y}{D}$ quand $D$ vaut ___.",
+          "options": ["$0$","$1$","$-1$"],
           "correctAnswerIndex": 0,
-          "explanation": "La division par $D$ impose $D \\neq 0$ ; c’est la condition d’application des formules."
+          "explanation": "On ne peut pas diviser par $0$ : les formules exigent $D \\neq 0$."
         },
         {
           "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p03_relier",
@@ -920,16 +830,11 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "paragraphText": "• Méthode : par substitution, on exprime une inconnue en fonction de l’autre à partir d’une équation, puis on remplace dans l’autre équation.\nExemple : dans le système formé de $2x + 3y = 2$ et $x + 2y = -3$, la deuxième équation donne $x = -3 - 2y$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p04_q1",
-            "type": "mcq",
-            "prompt": "Dans la méthode de substitution, quelle est la première étape ?",
-            "options": [
-              "Additionner les deux équations",
-              "Exprimer une inconnue en fonction de l’autre",
-              "Calculer le déterminant",
-              "Tracer les deux droites"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "On commence par isoler une inconnue dans une équation pour la remplacer dans l’autre."
+            "type": "fill_words",
+            "prompt": "Dans la méthode de substitution, on commence par exprimer une inconnue en fonction de ___.",
+            "options": ["l'autre","la solution","le déterminant"],
+            "correctAnswerIndex": 0,
+            "explanation": "On isole une inconnue dans une équation, puis on la remplace dans l'autre équation."
           }
         },
         {
@@ -983,16 +888,11 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "paragraphText": "• Exemple : le système formé de $3x - y = 1$ et $5x - 2y = -1$ se résout par substitution avec $y = 3x - 1$.\nOn obtient $5x - 2(3x - 1) = -1$, soit $x = 3$, puis $y = 8$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p04_q4",
-            "type": "mcq",
-            "prompt": "La solution du système formé de $3x - y = 1$ et $5x - 2y = -1$ est :",
-            "options": [
-              "Le couple $(3 ; 8)$",
-              "Le couple $(8 ; 3)$",
-              "Le couple $(3 ; -8)$",
-              "Le couple $(-3 ; 8)$"
-            ],
-            "correctAnswerIndex": 0,
-            "explanation": "On trouve $x = 3$, puis $y = 3 \\times 3 - 1 = 8$ : le couple solution est $(3 ; 8)$, qui vérifie les deux équations."
+            "type": "true_false",
+            "prompt": "La solution du système formé de $3x - y = 1$ et $5x - 2y = -1$ est le couple $(8 ; 3)$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : c'est le couple $(3 ; 8)$, car $3 \\times 3 - 8 = 1$ et $5 \\times 3 - 2 \\times 8 = -1$."
           }
         },
         {
@@ -1004,16 +904,11 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "paragraphText": "• Méthode : graphiquement, chaque équation est l’équation d’une droite ; la solution du système est le couple de coordonnées du point d’intersection des deux droites.\nExemple de la leçon : les droites d’équations $x + 2y - 5 = 0$ et $x - y + 1 = 0$ sont sécantes au point $A$ de coordonnées $(1 ; 2)$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p04_q5",
-            "type": "mcq",
-            "prompt": "Graphiquement, la solution d’un système de deux équations est :",
-            "options": [
-              "Le milieu des deux droites",
-              "Le point d’intersection des deux droites",
-              "L’intersection de chaque droite avec l’axe des abscisses",
-              "Le point le plus proche de l’origine"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Chaque équation correspond à une droite ; leur point commun donne le couple solution."
+            "type": "fill_words",
+            "prompt": "Graphiquement, la solution d'un système de deux équations est le ___ des deux droites.",
+            "options": ["point d'intersection","milieu","point le plus haut"],
+            "correctAnswerIndex": 0,
+            "explanation": "Chaque équation est une droite ; le couple solution est le point commun aux deux droites."
           }
         },
         {
@@ -1073,16 +968,11 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
       "exercises": [
         {
           "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p04_q1",
-          "type": "mcq",
-          "prompt": "Dans la méthode de substitution, quelle est la première étape ?",
-          "options": [
-            "Additionner les deux équations",
-            "Exprimer une inconnue en fonction de l’autre",
-            "Calculer le déterminant",
-            "Tracer les deux droites"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "On commence par isoler une inconnue dans une équation pour la remplacer dans l’autre."
+          "type": "fill_words",
+          "prompt": "Dans la méthode de substitution, on commence par exprimer une inconnue en fonction de ___.",
+          "options": ["l'autre","la solution","le déterminant"],
+          "correctAnswerIndex": 0,
+          "explanation": "On isole une inconnue dans une équation, puis on la remplace dans l'autre équation."
         },
         {
           "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p04_q2",
@@ -1112,29 +1002,19 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         },
         {
           "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p04_q4",
-          "type": "mcq",
-          "prompt": "La solution du système formé de $3x - y = 1$ et $5x - 2y = -1$ est :",
-          "options": [
-            "Le couple $(3 ; 8)$",
-            "Le couple $(8 ; 3)$",
-            "Le couple $(3 ; -8)$",
-            "Le couple $(-3 ; 8)$"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "On trouve $x = 3$, puis $y = 3 \\times 3 - 1 = 8$ : le couple solution est $(3 ; 8)$, qui vérifie les deux équations."
+          "type": "true_false",
+          "prompt": "La solution du système formé de $3x - y = 1$ et $5x - 2y = -1$ est le couple $(8 ; 3)$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : c'est le couple $(3 ; 8)$, car $3 \\times 3 - 8 = 1$ et $5 \\times 3 - 2 \\times 8 = -1$."
         },
         {
           "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p04_q5",
-          "type": "mcq",
-          "prompt": "Graphiquement, la solution d’un système de deux équations est :",
-          "options": [
-            "Le milieu des deux droites",
-            "Le point d’intersection des deux droites",
-            "L’intersection de chaque droite avec l’axe des abscisses",
-            "Le point le plus proche de l’origine"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Chaque équation correspond à une droite ; leur point commun donne le couple solution."
+          "type": "fill_words",
+          "prompt": "Graphiquement, la solution d'un système de deux équations est le ___ des deux droites.",
+          "options": ["point d'intersection","milieu","point le plus haut"],
+          "correctAnswerIndex": 0,
+          "explanation": "Chaque équation est une droite ; le couple solution est le point commun aux deux droites."
         },
         {
           "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p04_q6",
@@ -1208,16 +1088,11 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "paragraphText": "• Définition : un système linéaire de trois équations du premier degré à trois inconnues $(x ; y ; z)$ rassemble trois équations comportant chacune les trois inconnues.\nUne solution est un triplet $(x ; y ; z)$ qui vérifie les trois équations à la fois.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p05_q1",
-            "type": "mcq",
-            "prompt": "Une solution d’un système de trois équations dans $\\mathbb{R}^3$ est :",
-            "options": [
-              "Un couple de réels",
-              "Un triplet de réels vérifiant les trois équations",
-              "Un réel unique",
-              "Un déterminant non nul"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Avec trois inconnues, une solution est un triplet $(x ; y ; z)$ qui satisfait les trois équations."
+            "type": "fill_words",
+            "prompt": "Une solution d'un système de trois équations dans $\\mathbb{R}^3$ est un ___ de réels vérifiant les trois équations.",
+            "options": ["triplet","couple","quadruplet"],
+            "correctAnswerIndex": 0,
+            "explanation": "Il y a trois inconnues $x$, $y$ et $z$ : une solution est un triplet $(x ; y ; z)$."
           }
         },
         {
@@ -1233,16 +1108,11 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           },
           "exercise": {
             "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p05_q2",
-            "type": "mcq",
-            "prompt": "Dans un système triangulaire, par quelle équation commence-t-on à résoudre ?",
-            "options": [
-              "Par la première équation",
-              "Par la deuxième équation",
-              "Par la dernière équation, qui donne une inconnue",
-              "Par l’équation au hasard"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "La dernière équation ne contient qu’une inconnue : elle donne sa valeur, puis on remonte de proche en proche."
+            "type": "fill_words",
+            "prompt": "Dans un système triangulaire, on commence la résolution par la ___ équation, qui donne une inconnue.",
+            "options": ["dernière","première","deuxième"],
+            "correctAnswerIndex": 0,
+            "explanation": "La dernière équation ne contient qu'une inconnue ; on remonte ensuite vers les autres."
           }
         },
         {
@@ -1317,16 +1187,11 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "paragraphText": "• Exemple : le système triangulaire formé de $x + 2y + z = 8$, $-3y - 2z = -12$ et $-22z = -66$ se résout en remontant.\nLa dernière équation donne $z = 3$, la deuxième donne alors $y = 2$, puis la première donne $x = 1$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p05_q6",
-            "type": "mcq",
-            "prompt": "La solution du système triangulaire formé de $x + 2y + z = 8$, $-3y - 2z = -12$ et $-22z = -66$ est :",
-            "options": [
-              "Le triplet $(3 ; 2 ; 1)$",
-              "Le triplet $(1 ; 3 ; 2)$",
-              "Le triplet $(2 ; 1 ; 3)$",
-              "Le triplet $(1 ; 2 ; 3)$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "On remonte : $z = 3$, puis $-3y - 6 = -12$ donne $y = 2$, puis $x + 4 + 3 = 8$ donne $x = 1$."
+            "type": "true_false",
+            "prompt": "La solution du système triangulaire formé de $x + 2y + z = 8$, $-3y - 2z = -12$ et $-22z = -66$ est le triplet $(1 ; 2 ; 3)$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : $z = 3$, puis $-3y - 6 = -12$ donne $y = 2$, puis $x + 4 + 3 = 8$ donne $x = 1$."
           }
         },
         {
@@ -1365,29 +1230,19 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
       "exercises": [
         {
           "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p05_q1",
-          "type": "mcq",
-          "prompt": "Une solution d’un système de trois équations dans $\\mathbb{R}^3$ est :",
-          "options": [
-            "Un couple de réels",
-            "Un triplet de réels vérifiant les trois équations",
-            "Un réel unique",
-            "Un déterminant non nul"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Avec trois inconnues, une solution est un triplet $(x ; y ; z)$ qui satisfait les trois équations."
+          "type": "fill_words",
+          "prompt": "Une solution d'un système de trois équations dans $\\mathbb{R}^3$ est un ___ de réels vérifiant les trois équations.",
+          "options": ["triplet","couple","quadruplet"],
+          "correctAnswerIndex": 0,
+          "explanation": "Il y a trois inconnues $x$, $y$ et $z$ : une solution est un triplet $(x ; y ; z)$."
         },
         {
           "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p05_q2",
-          "type": "mcq",
-          "prompt": "Dans un système triangulaire, par quelle équation commence-t-on à résoudre ?",
-          "options": [
-            "Par la première équation",
-            "Par la deuxième équation",
-            "Par la dernière équation, qui donne une inconnue",
-            "Par l’équation au hasard"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "La dernière équation ne contient qu’une inconnue : elle donne sa valeur, puis on remonte de proche en proche."
+          "type": "fill_words",
+          "prompt": "Dans un système triangulaire, on commence la résolution par la ___ équation, qui donne une inconnue.",
+          "options": ["dernière","première","deuxième"],
+          "correctAnswerIndex": 0,
+          "explanation": "La dernière équation ne contient qu'une inconnue ; on remonte ensuite vers les autres."
         },
         {
           "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p05_q3",
@@ -1430,16 +1285,11 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         },
         {
           "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p05_q6",
-          "type": "mcq",
-          "prompt": "La solution du système triangulaire formé de $x + 2y + z = 8$, $-3y - 2z = -12$ et $-22z = -66$ est :",
-          "options": [
-            "Le triplet $(3 ; 2 ; 1)$",
-            "Le triplet $(1 ; 3 ; 2)$",
-            "Le triplet $(2 ; 1 ; 3)$",
-            "Le triplet $(1 ; 2 ; 3)$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "On remonte : $z = 3$, puis $-3y - 6 = -12$ donne $y = 2$, puis $x + 4 + 3 = 8$ donne $x = 1$."
+          "type": "true_false",
+          "prompt": "La solution du système triangulaire formé de $x + 2y + z = 8$, $-3y - 2z = -12$ et $-22z = -66$ est le triplet $(1 ; 2 ; 3)$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : $z = 3$, puis $-3y - 6 = -12$ donne $y = 2$, puis $x + 4 + 3 = 8$ donne $x = 1$."
         },
         {
           "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p05_relier",
@@ -1495,16 +1345,11 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "paragraphText": "• Méthode : le pivot de Gauss consiste à éliminer une même inconnue dans les équations suivantes en retranchant des multiples de la première équation, dite équation pivot.\nOn recommence ensuite avec la deuxième équation pour obtenir une forme triangulaire.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p06_q1",
-            "type": "mcq",
-            "prompt": "Dans la méthode du pivot de Gauss, la première étape consiste à :",
-            "options": [
-              "Résoudre graphiquement le système",
-              "Éliminer une inconnue dans les autres équations à l’aide de la première",
-              "Remplacer toutes les inconnues par $0$",
-              "Calculer trois déterminants"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "On utilise la première équation comme pivot pour faire disparaître une inconnue des équations suivantes."
+            "type": "fill_words",
+            "prompt": "Dans la méthode du pivot de Gauss, on commence par éliminer une inconnue dans les autres équations à l'aide de la ___ équation.",
+            "options": ["première","dernière","troisième"],
+            "correctAnswerIndex": 0,
+            "explanation": "La première équation sert de pivot pour éliminer une inconnue des autres lignes."
           }
         },
         {
@@ -1558,16 +1403,11 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "paragraphText": "• Exemple de la leçon : en remontant, la deuxième ligne donne $y = -3$ avec $z = 2$.\nLa première ligne donne ensuite $x = 2$ : le triplet solution rassemble les trois valeurs trouvées.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p06_q4",
-            "type": "mcq",
-            "prompt": "La solution du système formé de $x - 5y - 7z = 3$, $5x + 3y + z = 3$ et $3x + y - 2z = -1$ est :",
-            "options": [
-              "Le triplet $(2 ; -3 ; 2)$",
-              "Le triplet $(2 ; 3 ; 2)$",
-              "Le triplet $(-3 ; 2 ; 2)$",
-              "Le triplet $(2 ; -3 ; -2)$"
-            ],
+            "type": "fill_words",
+            "prompt": "La solution du système formé de $x - 5y - 7z = 3$, $5x + 3y + z = 3$ et $3x + y - 2z = -1$ est le triplet ___.",
+            "options": ["$(2 ; -3 ; 2)$","$(2 ; 3 ; 2)$","$(-3 ; 2 ; 2)$","$(2 ; -3 ; -2)$"],
             "correctAnswerIndex": 0,
-            "explanation": "On vérifie : $2 + 15 - 14 = 3$, $10 - 9 + 2 = 3$ et $6 - 3 - 4 = -1$. Le triplet solution est $(2 ; -3 ; 2)$."
+            "explanation": "Vérification : $2 + 15 - 14 = 3$, $10 - 9 + 2 = 3$ et $6 - 3 - 4 = -1$."
           }
         },
         {
@@ -1579,16 +1419,11 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "paragraphText": "• Exemple : la parabole d’équation $y = ax^2 + bx + c$ passe par les points de coordonnées $(1 ; 0)$, $(2 ; -5)$ et $(3 ; -12)$.\nCes trois conditions donnent un système de trois équations en $a$, $b$ et $c$, résolu par substitution ou par le pivot de Gauss.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p06_q5",
-            "type": "mcq",
-            "prompt": "La parabole d’équation $y = ax^2 + bx + c$ passe par $(1 ; 0)$, $(2 ; -5)$ et $(3 ; -12)$. Ses coefficients sont :",
-            "options": [
-              "$a = 1$, $b = 2$ et $c = 3$",
-              "$a = -1$, $b = -2$ et $c = 3$",
-              "$a = -1$, $b = 2$ et $c = -3$",
-              "$a = 3$, $b = -2$ et $c = -1$"
-            ],
+            "type": "true_false",
+            "prompt": "La parabole d'équation $y = ax^2 + bx + c$ passant par $(1 ; 0)$, $(2 ; -5)$ et $(3 ; -12)$ a pour coefficients $a = 1$, $b = 2$ et $c = 3$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 1,
-            "explanation": "Le système donne $a = -1$, $b = -2$ et $c = 3$ ; on vérifie par exemple que la valeur en $1$ est $-1 - 2 + 3 = 0$."
+            "explanation": "Faux : on trouve $a = -1$, $b = -2$ et $c = 3$ ; par exemple, pour $x = 1$ : $-1 - 2 + 3 = 0$."
           }
         },
         {
@@ -1648,16 +1483,11 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
       "exercises": [
         {
           "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p06_q1",
-          "type": "mcq",
-          "prompt": "Dans la méthode du pivot de Gauss, la première étape consiste à :",
-          "options": [
-            "Résoudre graphiquement le système",
-            "Éliminer une inconnue dans les autres équations à l’aide de la première",
-            "Remplacer toutes les inconnues par $0$",
-            "Calculer trois déterminants"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "On utilise la première équation comme pivot pour faire disparaître une inconnue des équations suivantes."
+          "type": "fill_words",
+          "prompt": "Dans la méthode du pivot de Gauss, on commence par éliminer une inconnue dans les autres équations à l'aide de la ___ équation.",
+          "options": ["première","dernière","troisième"],
+          "correctAnswerIndex": 0,
+          "explanation": "La première équation sert de pivot pour éliminer une inconnue des autres lignes."
         },
         {
           "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p06_q2",
@@ -1687,29 +1517,19 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         },
         {
           "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p06_q4",
-          "type": "mcq",
-          "prompt": "La solution du système formé de $x - 5y - 7z = 3$, $5x + 3y + z = 3$ et $3x + y - 2z = -1$ est :",
-          "options": [
-            "Le triplet $(2 ; -3 ; 2)$",
-            "Le triplet $(2 ; 3 ; 2)$",
-            "Le triplet $(-3 ; 2 ; 2)$",
-            "Le triplet $(2 ; -3 ; -2)$"
-          ],
+          "type": "fill_words",
+          "prompt": "La solution du système formé de $x - 5y - 7z = 3$, $5x + 3y + z = 3$ et $3x + y - 2z = -1$ est le triplet ___.",
+          "options": ["$(2 ; -3 ; 2)$","$(2 ; 3 ; 2)$","$(-3 ; 2 ; 2)$","$(2 ; -3 ; -2)$"],
           "correctAnswerIndex": 0,
-          "explanation": "On vérifie : $2 + 15 - 14 = 3$, $10 - 9 + 2 = 3$ et $6 - 3 - 4 = -1$. Le triplet solution est $(2 ; -3 ; 2)$."
+          "explanation": "Vérification : $2 + 15 - 14 = 3$, $10 - 9 + 2 = 3$ et $6 - 3 - 4 = -1$."
         },
         {
           "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p06_q5",
-          "type": "mcq",
-          "prompt": "La parabole d’équation $y = ax^2 + bx + c$ passe par $(1 ; 0)$, $(2 ; -5)$ et $(3 ; -12)$. Ses coefficients sont :",
-          "options": [
-            "$a = 1$, $b = 2$ et $c = 3$",
-            "$a = -1$, $b = -2$ et $c = 3$",
-            "$a = -1$, $b = 2$ et $c = -3$",
-            "$a = 3$, $b = -2$ et $c = -1$"
-          ],
+          "type": "true_false",
+          "prompt": "La parabole d'équation $y = ax^2 + bx + c$ passant par $(1 ; 0)$, $(2 ; -5)$ et $(3 ; -12)$ a pour coefficients $a = 1$, $b = 2$ et $c = 3$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 1,
-          "explanation": "Le système donne $a = -1$, $b = -2$ et $c = 3$ ; on vérifie par exemple que la valeur en $1$ est $-1 - 2 + 3 = 0$."
+          "explanation": "Faux : on trouve $a = -1$, $b = -2$ et $c = 3$ ; par exemple, pour $x = 1$ : $-1 - 2 + 3 = 0$."
         },
         {
           "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p06_q6",

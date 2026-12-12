@@ -57,16 +57,11 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
           "paragraphText": "• Propriété : pour tout entier naturel non nul $n$ pair, $\\lim_{x \\to a} \\frac{1}{(x - a)^n} = +\\infty$.\nLe dénominateur tend vers $0$ en restant positif, que $x$ approche $a$ par la droite ou par la gauche.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l07_extension_limite_p01_q1",
-            "type": "mcq",
-            "prompt": "Que vaut $\\lim_{x \\to a} \\frac{1}{(x - a)^2}$ ?",
-            "options": [
-              "$-\\infty$",
-              "$+\\infty$",
-              "$0$",
-              "$1$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "L’exposant $2$ est pair : le dénominateur tend vers $0$ par valeurs positives, la limite est $+\\infty$."
+            "type": "fill_words",
+            "prompt": "On a $\\lim_{x \\to a} \\frac{1}{(x - a)^2} =$ ___.",
+            "options": ["$+\\infty$","$-\\infty$","$0$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$(x - a)^2$ tend vers $0$ en restant positif, son inverse tend vers $+\\infty$."
           }
         },
         {
@@ -99,16 +94,11 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
           "paragraphText": "• Cas particuliers de la leçon : $\\lim_{x \\to a, x > a} \\frac{1}{x - a} = +\\infty$ et $\\lim_{x \\to a, x < a} \\frac{1}{x - a} = -\\infty$.\nEn $0$, on retrouve les limites connues de la fonction inverse : $+\\infty$ à droite et $-\\infty$ à gauche.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l07_extension_limite_p01_q3",
-            "type": "mcq",
-            "prompt": "Que vaut $\\lim_{x \\to 0, x < 0} \\frac{1}{x}$ ?",
-            "options": [
-              "$+\\infty$",
-              "$0$",
-              "$-\\infty$",
-              "$1$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "À gauche de $0$, le dénominateur tend vers $0$ par valeurs négatives : la limite de la fonction inverse est $-\\infty$."
+            "type": "true_false",
+            "prompt": "On a $\\lim_{x \\to 0, x < 0} \\frac{1}{x} = -\\infty$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : pour $x$ négatif proche de $0$, $\\frac{1}{x}$ est négatif et très grand en valeur absolue."
           }
         },
         {
@@ -120,16 +110,11 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
           "paragraphText": "• Exemple : $\\lim_{x \\to 4, x > 4} \\frac{1}{x - 4} = +\\infty$.\nJuste à droite de $4$, la quantité $x - 4$ est petite et positive, donc son inverse devient très grand.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l07_extension_limite_p01_q4",
-            "type": "mcq",
-            "prompt": "Que vaut $\\lim_{x \\to 4, x > 4} \\frac{1}{x - 4}$ ?",
-            "options": [
-              "$+\\infty$",
-              "$-\\infty$",
-              "$4$",
-              "$0$"
-            ],
+            "type": "fill_words",
+            "prompt": "On a $\\lim_{x \\to 4, x > 4} \\frac{1}{x - 4} =$ ___.",
+            "options": ["$+\\infty$","$-\\infty$","$0$"],
             "correctAnswerIndex": 0,
-            "explanation": "À droite de $4$, $x - 4$ tend vers $0$ par valeurs positives : son inverse tend vers $+\\infty$."
+            "explanation": "Pour $x > 4$, $x - 4$ tend vers $0$ en restant positif."
           }
         },
         {
@@ -210,16 +195,11 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_maths_numerique_l07_extension_limite_p01_q1",
-          "type": "mcq",
-          "prompt": "Que vaut $\\lim_{x \\to a} \\frac{1}{(x - a)^2}$ ?",
-          "options": [
-            "$-\\infty$",
-            "$+\\infty$",
-            "$0$",
-            "$1$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "L’exposant $2$ est pair : le dénominateur tend vers $0$ par valeurs positives, la limite est $+\\infty$."
+          "type": "fill_words",
+          "prompt": "On a $\\lim_{x \\to a} \\frac{1}{(x - a)^2} =$ ___.",
+          "options": ["$+\\infty$","$-\\infty$","$0$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$(x - a)^2$ tend vers $0$ en restant positif, son inverse tend vers $+\\infty$."
         },
         {
           "id": "premiere_c_maths_numerique_l07_extension_limite_p01_q2",
@@ -236,29 +216,19 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l07_extension_limite_p01_q3",
-          "type": "mcq",
-          "prompt": "Que vaut $\\lim_{x \\to 0, x < 0} \\frac{1}{x}$ ?",
-          "options": [
-            "$+\\infty$",
-            "$0$",
-            "$-\\infty$",
-            "$1$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "À gauche de $0$, le dénominateur tend vers $0$ par valeurs négatives : la limite de la fonction inverse est $-\\infty$."
+          "type": "true_false",
+          "prompt": "On a $\\lim_{x \\to 0, x < 0} \\frac{1}{x} = -\\infty$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : pour $x$ négatif proche de $0$, $\\frac{1}{x}$ est négatif et très grand en valeur absolue."
         },
         {
           "id": "premiere_c_maths_numerique_l07_extension_limite_p01_q4",
-          "type": "mcq",
-          "prompt": "Que vaut $\\lim_{x \\to 4, x > 4} \\frac{1}{x - 4}$ ?",
-          "options": [
-            "$+\\infty$",
-            "$-\\infty$",
-            "$4$",
-            "$0$"
-          ],
+          "type": "fill_words",
+          "prompt": "On a $\\lim_{x \\to 4, x > 4} \\frac{1}{x - 4} =$ ___.",
+          "options": ["$+\\infty$","$-\\infty$","$0$"],
           "correctAnswerIndex": 0,
-          "explanation": "À droite de $4$, $x - 4$ tend vers $0$ par valeurs positives : son inverse tend vers $+\\infty$."
+          "explanation": "Pour $x > 4$, $x - 4$ tend vers $0$ en restant positif."
         },
         {
           "id": "premiere_c_maths_numerique_l07_extension_limite_p01_q5",
@@ -365,16 +335,11 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
           "paragraphText": "• Exemple de la leçon : pour $f(x) = \\frac{1}{x + 1}$, on a $\\lim_{x \\to -1, x > -1} f(x) = +\\infty$.\nLa courbe admet donc la droite d’équation $x = -1$ comme asymptote verticale.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l07_extension_limite_p02_q2",
-            "type": "mcq",
-            "prompt": "Pour $f(x) = \\frac{1}{x + 1}$, quelle droite est asymptote verticale à la courbe ?",
-            "options": [
-              "$y = -1$",
-              "$x = 1$",
-              "$y = 0$",
-              "$x = -1$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "La limite infinie a lieu en $-1$ : l’asymptote verticale est la droite d’équation $x = -1$."
+            "type": "fill_words",
+            "prompt": "Pour $f(x) = \\frac{1}{x + 1}$, la droite asymptote verticale à la courbe est ___.",
+            "options": ["$x = -1$","$x = 1$","$y = -1$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Le dénominateur s'annule en $-1$, où $f$ a des limites infinies."
           }
         },
         {
@@ -407,16 +372,11 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
           "paragraphText": "• Exercice : pour $f(x) = \\frac{1}{(x + 2)^3}$ définie sur $\\mathbb{R}$ privé de $-2$, on a $\\lim_{x \\to -2, x > -2} f(x) = +\\infty$ car l’exposant $3$ est impair et l’approche est à droite.\nLa droite d’équation $x = -2$ est donc une asymptote verticale à la courbe.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l07_extension_limite_p02_q4",
-            "type": "mcq",
-            "prompt": "Pour $f(x) = \\frac{1}{(x + 2)^3}$, la limite à droite en $-2$ vaut :",
-            "options": [
-              "$-\\infty$",
-              "$0$",
-              "$+\\infty$",
-              "$-2$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Exposant impair, approche à droite : le dénominateur tend vers $0$ par valeurs positives, la limite est $+\\infty$, d’où l’asymptote verticale $x = -2$."
+            "type": "fill_words",
+            "prompt": "Pour $f(x) = \\frac{1}{(x + 2)^3}$, la limite à droite en $-2$ vaut ___.",
+            "options": ["$+\\infty$","$-\\infty$","$0$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Pour $x > -2$, $(x + 2)^3$ tend vers $0$ en restant positif."
           }
         },
         {
@@ -428,16 +388,11 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
           "paragraphText": "• Piège : l’affirmation « si $\\lim_{x \\to -7} f(x) = +\\infty$, alors la droite d’équation $x = -7$ est une asymptote horizontale » est fausse.\nUne limite infinie en un point concerne une asymptote verticale ; l’horizontale concerne une limite finie à l’infini.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l07_extension_limite_p02_q5",
-            "type": "mcq",
-            "prompt": "Si $\\lim_{x \\to -7} f(x) = +\\infty$, la droite d’équation $x = -7$ est :",
-            "options": [
-              "Une asymptote horizontale",
-              "Une tangente horizontale",
-              "La courbe elle-même",
-              "Une asymptote verticale"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Une limite infinie en $-7$ donne une asymptote verticale d’équation $x = -7$, pas horizontale."
+            "type": "true_false",
+            "prompt": "Si $\\lim_{x \\to -7} f(x) = +\\infty$, la droite d'équation $x = -7$ est une asymptote horizontale.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : une limite infinie en un point donne une asymptote verticale."
           }
         },
         {
@@ -510,16 +465,11 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l07_extension_limite_p02_q2",
-          "type": "mcq",
-          "prompt": "Pour $f(x) = \\frac{1}{x + 1}$, quelle droite est asymptote verticale à la courbe ?",
-          "options": [
-            "$y = -1$",
-            "$x = 1$",
-            "$y = 0$",
-            "$x = -1$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "La limite infinie a lieu en $-1$ : l’asymptote verticale est la droite d’équation $x = -1$."
+          "type": "fill_words",
+          "prompt": "Pour $f(x) = \\frac{1}{x + 1}$, la droite asymptote verticale à la courbe est ___.",
+          "options": ["$x = -1$","$x = 1$","$y = -1$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Le dénominateur s'annule en $-1$, où $f$ a des limites infinies."
         },
         {
           "id": "premiere_c_maths_numerique_l07_extension_limite_p02_q3",
@@ -536,29 +486,19 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l07_extension_limite_p02_q4",
-          "type": "mcq",
-          "prompt": "Pour $f(x) = \\frac{1}{(x + 2)^3}$, la limite à droite en $-2$ vaut :",
-          "options": [
-            "$-\\infty$",
-            "$0$",
-            "$+\\infty$",
-            "$-2$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Exposant impair, approche à droite : le dénominateur tend vers $0$ par valeurs positives, la limite est $+\\infty$, d’où l’asymptote verticale $x = -2$."
+          "type": "fill_words",
+          "prompt": "Pour $f(x) = \\frac{1}{(x + 2)^3}$, la limite à droite en $-2$ vaut ___.",
+          "options": ["$+\\infty$","$-\\infty$","$0$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Pour $x > -2$, $(x + 2)^3$ tend vers $0$ en restant positif."
         },
         {
           "id": "premiere_c_maths_numerique_l07_extension_limite_p02_q5",
-          "type": "mcq",
-          "prompt": "Si $\\lim_{x \\to -7} f(x) = +\\infty$, la droite d’équation $x = -7$ est :",
-          "options": [
-            "Une asymptote horizontale",
-            "Une tangente horizontale",
-            "La courbe elle-même",
-            "Une asymptote verticale"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Une limite infinie en $-7$ donne une asymptote verticale d’équation $x = -7$, pas horizontale."
+          "type": "true_false",
+          "prompt": "Si $\\lim_{x \\to -7} f(x) = +\\infty$, la droite d'équation $x = -7$ est une asymptote horizontale.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : une limite infinie en un point donne une asymptote verticale."
         },
         {
           "id": "premiere_c_maths_numerique_l07_extension_limite_p02_q6",
@@ -660,16 +600,11 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
           "paragraphText": "• Propriétés : en $-\\infty$, $x^n$ tend vers $+\\infty$ si $n$ est pair et vers $-\\infty$ si $n$ est impair.\nAinsi $\\lim_{x \\to -\\infty} x^6 = +\\infty$ et $\\lim_{x \\to -\\infty} x^{15} = -\\infty$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l07_extension_limite_p03_q2",
-            "type": "mcq",
-            "prompt": "Que vaut $\\lim_{x \\to -\\infty} x^{15}$ ?",
-            "options": [
-              "$-\\infty$",
-              "$0$",
-              "$15$",
-              "$+\\infty$"
-            ],
+            "type": "fill_words",
+            "prompt": "On a $\\lim_{x \\to -\\infty} x^{15} =$ ___.",
+            "options": ["$-\\infty$","$+\\infty$","$0$"],
             "correctAnswerIndex": 0,
-            "explanation": "L’exposant $15$ est impair : en $-\\infty$, la limite est $-\\infty$."
+            "explanation": "L'exposant $15$ est impair : $x^{15}$ garde le signe de $x$."
           }
         },
         {
@@ -681,16 +616,11 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
           "paragraphText": "• Propriété : pour tout entier naturel non nul $n$, $\\lim_{x \\to +\\infty} \\frac{1}{x^n} = 0$ et $\\lim_{x \\to -\\infty} \\frac{1}{x^n} = 0$.\nLe dénominateur devient immense en valeur absolue, donc le quotient s’écrase vers $0$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l07_extension_limite_p03_q3",
-            "type": "mcq",
-            "prompt": "Que vaut $\\lim_{x \\to -\\infty} \\frac{1}{x^3}$ ?",
-            "options": [
-              "$0$",
-              "$-\\infty$",
-              "$+\\infty$",
-              "$-1$"
-            ],
+            "type": "fill_words",
+            "prompt": "On a $\\lim_{x \\to -\\infty} \\frac{1}{x^3} =$ ___.",
+            "options": ["$0$","$-\\infty$","$+\\infty$"],
             "correctAnswerIndex": 0,
-            "explanation": "L’inverse d’une puissance tend vers $0$ à l’infini, en $+\\infty$ comme en $-\\infty$."
+            "explanation": "$x^3$ tend vers $-\\infty$, donc son inverse tend vers $0$."
           }
         },
         {
@@ -702,16 +632,11 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
           "paragraphText": "• Définition : si $\\lim_{x \\to +\\infty} f(x) = b$ avec $b$ réel, la droite d’équation $y = b$ est une asymptote horizontale à $(C_f)$ en $+\\infty$.\nLa même définition vaut en $-\\infty$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l07_extension_limite_p03_q4",
-            "type": "mcq",
-            "prompt": "Si $\\lim_{x \\to +\\infty} f(x) = -5$, alors en $+\\infty$ la courbe admet :",
-            "options": [
-              "L’asymptote verticale $x = -5$",
-              "L’asymptote horizontale $y = 5$",
-              "L’asymptote horizontale $y = -5$",
-              "Aucune asymptote"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Une limite finie $b$ à l’infini donne l’asymptote horizontale d’équation $y = b$."
+            "type": "true_false",
+            "prompt": "Si $\\lim_{x \\to +\\infty} f(x) = -5$, la courbe admet en $+\\infty$ l'asymptote horizontale $y = -5$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 0,
+            "explanation": "Vrai : une limite finie $\\ell$ à l'infini donne l'asymptote horizontale $y = \\ell$."
           }
         },
         {
@@ -805,42 +730,27 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l07_extension_limite_p03_q2",
-          "type": "mcq",
-          "prompt": "Que vaut $\\lim_{x \\to -\\infty} x^{15}$ ?",
-          "options": [
-            "$-\\infty$",
-            "$0$",
-            "$15$",
-            "$+\\infty$"
-          ],
+          "type": "fill_words",
+          "prompt": "On a $\\lim_{x \\to -\\infty} x^{15} =$ ___.",
+          "options": ["$-\\infty$","$+\\infty$","$0$"],
           "correctAnswerIndex": 0,
-          "explanation": "L’exposant $15$ est impair : en $-\\infty$, la limite est $-\\infty$."
+          "explanation": "L'exposant $15$ est impair : $x^{15}$ garde le signe de $x$."
         },
         {
           "id": "premiere_c_maths_numerique_l07_extension_limite_p03_q3",
-          "type": "mcq",
-          "prompt": "Que vaut $\\lim_{x \\to -\\infty} \\frac{1}{x^3}$ ?",
-          "options": [
-            "$0$",
-            "$-\\infty$",
-            "$+\\infty$",
-            "$-1$"
-          ],
+          "type": "fill_words",
+          "prompt": "On a $\\lim_{x \\to -\\infty} \\frac{1}{x^3} =$ ___.",
+          "options": ["$0$","$-\\infty$","$+\\infty$"],
           "correctAnswerIndex": 0,
-          "explanation": "L’inverse d’une puissance tend vers $0$ à l’infini, en $+\\infty$ comme en $-\\infty$."
+          "explanation": "$x^3$ tend vers $-\\infty$, donc son inverse tend vers $0$."
         },
         {
           "id": "premiere_c_maths_numerique_l07_extension_limite_p03_q4",
-          "type": "mcq",
-          "prompt": "Si $\\lim_{x \\to +\\infty} f(x) = -5$, alors en $+\\infty$ la courbe admet :",
-          "options": [
-            "L’asymptote verticale $x = -5$",
-            "L’asymptote horizontale $y = 5$",
-            "L’asymptote horizontale $y = -5$",
-            "Aucune asymptote"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Une limite finie $b$ à l’infini donne l’asymptote horizontale d’équation $y = b$."
+          "type": "true_false",
+          "prompt": "Si $\\lim_{x \\to +\\infty} f(x) = -5$, la courbe admet en $+\\infty$ l'asymptote horizontale $y = -5$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 0,
+          "explanation": "Vrai : une limite finie $\\ell$ à l'infini donne l'asymptote horizontale $y = \\ell$."
         },
         {
           "id": "premiere_c_maths_numerique_l07_extension_limite_p03_q5",
@@ -931,16 +841,11 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
           "paragraphText": "• Propriété : si $f$ tend vers $l$ et $g$ vers $l'$ (deux réels), alors $f + g$ tend vers $l + l'$.\nLe tableau de la somme donne aussi les cas où l’une des limites est infinie.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l07_extension_limite_p04_q1",
-            "type": "mcq",
-            "prompt": "Si $f$ tend vers $3$ et $g$ vers $-2$ en $a$, alors $f + g$ tend vers :",
-            "options": [
-              "$5$",
-              "$-6$",
-              "$1$",
-              "$-1$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "On additionne les limites finies : $3 + (-2) = 1$."
+            "type": "fill_words",
+            "prompt": "Si $f$ tend vers $3$ et $g$ vers $-2$ en $a$, alors $f + g$ tend vers ___.",
+            "options": ["$1$","$5$","$-6$"],
+            "correctAnswerIndex": 0,
+            "explanation": "La limite d'une somme est la somme des limites : $3 + (-2) = 1$."
           }
         },
         {
@@ -973,16 +878,11 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
           "paragraphText": "• Piège : la somme d’une fonction qui tend vers $+\\infty$ et d’une fonction qui tend vers $-\\infty$ donne un résultat pas immédiat.\nOn ne peut pas conclure sans transformer l’écriture de la fonction.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l07_extension_limite_p04_q3",
-            "type": "mcq",
-            "prompt": "Si $f$ tend vers $+\\infty$ et $g$ vers $-\\infty$ en $a$, la limite de $f + g$ est :",
-            "options": [
-              "Toujours $0$",
-              "Toujours $+\\infty$",
-              "Toujours $-\\infty$",
-              "Un résultat pas immédiat, qui exige une transformation"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le tableau de la somme indique « résultat pas immédiat » pour le couple $+\\infty$ et $-\\infty$."
+            "type": "true_false",
+            "prompt": "Si $f$ tend vers $+\\infty$ et $g$ vers $-\\infty$ en $a$, alors $f + g$ tend toujours vers $0$.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : « $+\\infty - \\infty$ » est une forme indéterminée, il faut transformer l'expression."
           }
         },
         {
@@ -994,16 +894,11 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
           "paragraphText": "• Propriété : le produit de deux limites infinies ou d’une limite infinie et d’une limite finie non nulle suit la règle des signes.\nExemple de la leçon : $\\lim_{x \\to -\\infty} x^3 = -\\infty$ et la constante $-10$ donnent $\\lim_{x \\to -\\infty} (-10x^3) = +\\infty$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l07_extension_limite_p04_q4",
-            "type": "mcq",
-            "prompt": "Que vaut $\\lim_{x \\to -\\infty} (-10x^3)$ ?",
-            "options": [
-              "$-\\infty$",
-              "$+\\infty$",
-              "$0$",
-              "$-10$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le produit de $-10$ par $-\\infty$ donne $+\\infty$ par la règle des signes."
+            "type": "fill_words",
+            "prompt": "On a $\\lim_{x \\to -\\infty} (-10x^3) =$ ___.",
+            "options": ["$+\\infty$","$-\\infty$","$-10$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$x^3$ tend vers $-\\infty$, et $-10 \\times (-\\infty) = +\\infty$."
           }
         },
         {
@@ -1084,16 +979,11 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_maths_numerique_l07_extension_limite_p04_q1",
-          "type": "mcq",
-          "prompt": "Si $f$ tend vers $3$ et $g$ vers $-2$ en $a$, alors $f + g$ tend vers :",
-          "options": [
-            "$5$",
-            "$-6$",
-            "$1$",
-            "$-1$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "On additionne les limites finies : $3 + (-2) = 1$."
+          "type": "fill_words",
+          "prompt": "Si $f$ tend vers $3$ et $g$ vers $-2$ en $a$, alors $f + g$ tend vers ___.",
+          "options": ["$1$","$5$","$-6$"],
+          "correctAnswerIndex": 0,
+          "explanation": "La limite d'une somme est la somme des limites : $3 + (-2) = 1$."
         },
         {
           "id": "premiere_c_maths_numerique_l07_extension_limite_p04_q2",
@@ -1110,29 +1000,19 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l07_extension_limite_p04_q3",
-          "type": "mcq",
-          "prompt": "Si $f$ tend vers $+\\infty$ et $g$ vers $-\\infty$ en $a$, la limite de $f + g$ est :",
-          "options": [
-            "Toujours $0$",
-            "Toujours $+\\infty$",
-            "Toujours $-\\infty$",
-            "Un résultat pas immédiat, qui exige une transformation"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le tableau de la somme indique « résultat pas immédiat » pour le couple $+\\infty$ et $-\\infty$."
+          "type": "true_false",
+          "prompt": "Si $f$ tend vers $+\\infty$ et $g$ vers $-\\infty$ en $a$, alors $f + g$ tend toujours vers $0$.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : « $+\\infty - \\infty$ » est une forme indéterminée, il faut transformer l'expression."
         },
         {
           "id": "premiere_c_maths_numerique_l07_extension_limite_p04_q4",
-          "type": "mcq",
-          "prompt": "Que vaut $\\lim_{x \\to -\\infty} (-10x^3)$ ?",
-          "options": [
-            "$-\\infty$",
-            "$+\\infty$",
-            "$0$",
-            "$-10$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le produit de $-10$ par $-\\infty$ donne $+\\infty$ par la règle des signes."
+          "type": "fill_words",
+          "prompt": "On a $\\lim_{x \\to -\\infty} (-10x^3) =$ ___.",
+          "options": ["$+\\infty$","$-\\infty$","$-10$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$x^3$ tend vers $-\\infty$, et $-10 \\times (-\\infty) = +\\infty$."
         },
         {
           "id": "premiere_c_maths_numerique_l07_extension_limite_p04_q5",
@@ -1225,16 +1105,11 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
           "paragraphText": "• Propriété : si $f$ tend vers $l \\neq 0$, alors $\\frac{1}{f}$ tend vers $\\frac{1}{l}$.\nExemple : $x^2 + 3$ tend vers $4$ en $-1$, donc $\\frac{1}{x^2 + 3}$ tend vers une valeur finie en $-1$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l07_extension_limite_p05_q1",
-            "type": "mcq",
-            "prompt": "Que vaut $\\lim_{x \\to -1} \\frac{1}{x^2 + 3}$ ?",
-            "options": [
-              "$\\frac{1}{4}$",
-              "$4$",
-              "$0$",
-              "$+\\infty$"
-            ],
+            "type": "fill_words",
+            "prompt": "On a $\\lim_{x \\to -1} \\frac{1}{x^2 + 3} =$ ___.",
+            "options": ["$\\frac{1}{4}$","$4$","$0$"],
             "correctAnswerIndex": 0,
-            "explanation": "La fonction $x^2 + 3$ tend vers $4$ en $-1$ ; son inverse tend vers $\\frac{1}{4}$."
+            "explanation": "$x^2 + 3$ tend vers $1 + 3 = 4$, donc l'inverse tend vers $\\frac{1}{4}$."
           }
         },
         {
@@ -1267,16 +1142,11 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
           "paragraphText": "• Propriété : si $f$ tend vers $0$ en restant positive, $\\frac{1}{f}$ tend vers $+\\infty$ ; si $f$ tend vers $0$ en restant négative, $\\frac{1}{f}$ tend vers $-\\infty$.\nExemple : $\\lim_{x \\to 0, x > 0} \\frac{1}{x} = +\\infty$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l07_extension_limite_p05_q3",
-            "type": "mcq",
-            "prompt": "Si $f$ tend vers $0$ en restant strictement négative en $a$, alors $\\frac{1}{f}$ tend vers :",
-            "options": [
-              "$+\\infty$",
-              "$0$",
-              "$1$",
-              "$-\\infty$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le dénominateur tend vers $0$ par valeurs négatives : l’inverse tend vers $-\\infty$."
+            "type": "fill_words",
+            "prompt": "Si $f$ tend vers $0$ en $a$ en restant strictement négative, alors $\\frac{1}{f}$ tend vers ___.",
+            "options": ["$-\\infty$","$+\\infty$","$0$"],
+            "correctAnswerIndex": 0,
+            "explanation": "L'inverse d'un nombre négatif très proche de $0$ est négatif et très grand en valeur absolue."
           }
         },
         {
@@ -1330,16 +1200,11 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
           "paragraphText": "• Piège : les cas zéro sur zéro et infini sur infini sont des formes indéterminées : le résultat n’est pas immédiat.\nIl faut alors transformer l’écriture, par exemple en factorisant ou en simplifiant, avant de conclure.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l07_extension_limite_p05_q6",
-            "type": "mcq",
-            "prompt": "Laquelle de ces situations est une forme indéterminée du quotient ?",
-            "options": [
-              "$f$ tend vers $0$ et $g$ vers $0$",
-              "$f$ tend vers $15$ et $g$ vers $-3$",
-              "$f$ tend vers $15$ et $g$ vers $-\\infty$",
-              "$f$ tend vers $+\\infty$ et $g$ vers $-6$"
-            ],
+            "type": "true_false",
+            "prompt": "Si $f$ et $g$ tendent toutes deux vers $0$, la limite de $\\frac{f}{g}$ est une forme indéterminée.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "Zéro sur zéro est une forme indéterminée (« résultat pas immédiat ») ; les trois autres cas se concluent directement."
+            "explanation": "Vrai : « $\\frac{0}{0}$ » ne permet pas de conclure sans transformation."
           }
         },
         {
@@ -1378,16 +1243,11 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_maths_numerique_l07_extension_limite_p05_q1",
-          "type": "mcq",
-          "prompt": "Que vaut $\\lim_{x \\to -1} \\frac{1}{x^2 + 3}$ ?",
-          "options": [
-            "$\\frac{1}{4}$",
-            "$4$",
-            "$0$",
-            "$+\\infty$"
-          ],
+          "type": "fill_words",
+          "prompt": "On a $\\lim_{x \\to -1} \\frac{1}{x^2 + 3} =$ ___.",
+          "options": ["$\\frac{1}{4}$","$4$","$0$"],
           "correctAnswerIndex": 0,
-          "explanation": "La fonction $x^2 + 3$ tend vers $4$ en $-1$ ; son inverse tend vers $\\frac{1}{4}$."
+          "explanation": "$x^2 + 3$ tend vers $1 + 3 = 4$, donc l'inverse tend vers $\\frac{1}{4}$."
         },
         {
           "id": "premiere_c_maths_numerique_l07_extension_limite_p05_q2",
@@ -1404,16 +1264,11 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l07_extension_limite_p05_q3",
-          "type": "mcq",
-          "prompt": "Si $f$ tend vers $0$ en restant strictement négative en $a$, alors $\\frac{1}{f}$ tend vers :",
-          "options": [
-            "$+\\infty$",
-            "$0$",
-            "$1$",
-            "$-\\infty$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le dénominateur tend vers $0$ par valeurs négatives : l’inverse tend vers $-\\infty$."
+          "type": "fill_words",
+          "prompt": "Si $f$ tend vers $0$ en $a$ en restant strictement négative, alors $\\frac{1}{f}$ tend vers ___.",
+          "options": ["$-\\infty$","$+\\infty$","$0$"],
+          "correctAnswerIndex": 0,
+          "explanation": "L'inverse d'un nombre négatif très proche de $0$ est négatif et très grand en valeur absolue."
         },
         {
           "id": "premiere_c_maths_numerique_l07_extension_limite_p05_q4",
@@ -1443,16 +1298,11 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l07_extension_limite_p05_q6",
-          "type": "mcq",
-          "prompt": "Laquelle de ces situations est une forme indéterminée du quotient ?",
-          "options": [
-            "$f$ tend vers $0$ et $g$ vers $0$",
-            "$f$ tend vers $15$ et $g$ vers $-3$",
-            "$f$ tend vers $15$ et $g$ vers $-\\infty$",
-            "$f$ tend vers $+\\infty$ et $g$ vers $-6$"
-          ],
+          "type": "true_false",
+          "prompt": "Si $f$ et $g$ tendent toutes deux vers $0$, la limite de $\\frac{f}{g}$ est une forme indéterminée.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "Zéro sur zéro est une forme indéterminée (« résultat pas immédiat ») ; les trois autres cas se concluent directement."
+          "explanation": "Vrai : « $\\frac{0}{0}$ » ne permet pas de conclure sans transformation."
         },
         {
           "id": "premiere_c_maths_numerique_l07_extension_limite_p05_relier",
@@ -1517,16 +1367,11 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
           "paragraphText": "• Propriété : la limite en l’infini d’une fonction polynôme est la limite en l’infini de son monôme de plus haut degré.\nLes autres termes ne comptent pas pour la limite à l’infini.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l07_extension_limite_p06_q1",
-            "type": "mcq",
-            "prompt": "Pour calculer la limite en $+\\infty$ d’un polynôme, on ne garde que :",
-            "options": [
-              "Le monôme de plus haut degré",
-              "Le terme constant",
-              "Le terme de degré $1$",
-              "La somme de tous les coefficients"
-            ],
+            "type": "fill_words",
+            "prompt": "Pour la limite en $+\\infty$ d'un polynôme, on ne garde que le monôme de plus ___ degré.",
+            "options": ["haut","bas","petit"],
             "correctAnswerIndex": 0,
-            "explanation": "C’est la propriété de la leçon : seul le terme de plus haut degré décide de la limite à l’infini."
+            "explanation": "À l'infini, le terme de plus haut degré l'emporte sur les autres."
           }
         },
         {
@@ -1622,16 +1467,11 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
           "paragraphText": "• Piège : l’égalité $\\lim_{x \\to -1} (3x^2 + 2x - 8) = \\lim_{x \\to -1} 3x^2$ est fausse.\nLa propriété du terme de plus haut degré ne s’applique qu’aux limites en $+\\infty$ ou en $-\\infty$, jamais en un point fini comme $-1$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l07_extension_limite_p06_q6",
-            "type": "mcq",
-            "prompt": "L’égalité $\\lim_{x \\to -1} (3x^2 + 2x - 8) = \\lim_{x \\to -1} (3x^2)$ est :",
-            "options": [
-              "Fausse, car la propriété ne vaut qu’à l’infini",
-              "Vraie, par la propriété des polynômes",
-              "Vraie, car $-1$ est un entier",
-              "Fausse, car $3x^2$ n’est pas un polynôme"
-            ],
-            "correctAnswerIndex": 0,
-            "explanation": "En un point fini, on ne peut pas supprimer les autres termes : la limite en $-1$ vaut $3 - 2 - 8 = -7$, et non $3$."
+            "type": "true_false",
+            "prompt": "L'égalité $\\lim_{x \\to -1} (3x^2 + 2x - 8) = \\lim_{x \\to -1} (3x^2)$ est vraie.",
+            "options": ["Vrai","Faux"],
+            "correctAnswerIndex": 1,
+            "explanation": "Faux : la règle du monôme de plus haut degré ne vaut qu'à l'infini ; ici les limites valent $-7$ et $3$."
           }
         },
         {
@@ -1643,16 +1483,11 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
           "paragraphText": "• Situation complexe : la population d’une ville évolue selon $f(x) = \\frac{60x + 40}{x + 10}$, où $x$ est le nombre d’années depuis $1960$ et $f(x)$ est exprimée en dizaines de milliers d’habitants.\nÀ l’infini, on ne garde que le quotient des monômes dominants : la limite est celle de la fraction de numérateur $60x$ et de dénominateur $x$, soit $60$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l07_extension_limite_p06_q7",
-            "type": "mcq",
-            "prompt": "Que vaut $\\lim_{x \\to +\\infty} \\frac{60x + 40}{x + 10}$ ?",
-            "options": [
-              "$40$",
-              "$+\\infty$",
-              "$100$",
-              "$60$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le quotient des monômes de plus hauts degrés donne $60$ : la population limite est $60$ dizaines de milliers, soit $600000$ habitants."
+            "type": "fill_words",
+            "prompt": "On a $\\lim_{x \\to +\\infty} \\frac{60x + 40}{x + 10} =$ ___.",
+            "options": ["$60$","$40$","$+\\infty$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Quotient des termes de plus haut degré : $\\frac{60x}{x} = 60$."
           }
         },
         {
@@ -1691,16 +1526,11 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_maths_numerique_l07_extension_limite_p06_q1",
-          "type": "mcq",
-          "prompt": "Pour calculer la limite en $+\\infty$ d’un polynôme, on ne garde que :",
-          "options": [
-            "Le monôme de plus haut degré",
-            "Le terme constant",
-            "Le terme de degré $1$",
-            "La somme de tous les coefficients"
-          ],
+          "type": "fill_words",
+          "prompt": "Pour la limite en $+\\infty$ d'un polynôme, on ne garde que le monôme de plus ___ degré.",
+          "options": ["haut","bas","petit"],
           "correctAnswerIndex": 0,
-          "explanation": "C’est la propriété de la leçon : seul le terme de plus haut degré décide de la limite à l’infini."
+          "explanation": "À l'infini, le terme de plus haut degré l'emporte sur les autres."
         },
         {
           "id": "premiere_c_maths_numerique_l07_extension_limite_p06_q2",
@@ -1756,29 +1586,19 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l07_extension_limite_p06_q6",
-          "type": "mcq",
-          "prompt": "L’égalité $\\lim_{x \\to -1} (3x^2 + 2x - 8) = \\lim_{x \\to -1} (3x^2)$ est :",
-          "options": [
-            "Fausse, car la propriété ne vaut qu’à l’infini",
-            "Vraie, par la propriété des polynômes",
-            "Vraie, car $-1$ est un entier",
-            "Fausse, car $3x^2$ n’est pas un polynôme"
-          ],
-          "correctAnswerIndex": 0,
-          "explanation": "En un point fini, on ne peut pas supprimer les autres termes : la limite en $-1$ vaut $3 - 2 - 8 = -7$, et non $3$."
+          "type": "true_false",
+          "prompt": "L'égalité $\\lim_{x \\to -1} (3x^2 + 2x - 8) = \\lim_{x \\to -1} (3x^2)$ est vraie.",
+          "options": ["Vrai","Faux"],
+          "correctAnswerIndex": 1,
+          "explanation": "Faux : la règle du monôme de plus haut degré ne vaut qu'à l'infini ; ici les limites valent $-7$ et $3$."
         },
         {
           "id": "premiere_c_maths_numerique_l07_extension_limite_p06_q7",
-          "type": "mcq",
-          "prompt": "Que vaut $\\lim_{x \\to +\\infty} \\frac{60x + 40}{x + 10}$ ?",
-          "options": [
-            "$40$",
-            "$+\\infty$",
-            "$100$",
-            "$60$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le quotient des monômes de plus hauts degrés donne $60$ : la population limite est $60$ dizaines de milliers, soit $600000$ habitants."
+          "type": "fill_words",
+          "prompt": "On a $\\lim_{x \\to +\\infty} \\frac{60x + 40}{x + 10} =$ ___.",
+          "options": ["$60$","$40$","$+\\infty$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Quotient des termes de plus haut degré : $\\frac{60x}{x} = 60$."
         },
         {
           "id": "premiere_c_maths_numerique_l07_extension_limite_p06_relier",
@@ -1843,16 +1663,11 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
           "paragraphText": "• Propriété : s’il existe une fonction $g$ telle que $g \\leq f$ et $\\lim_{x \\to a} g(x) = +\\infty$, alors $\\lim_{x \\to a} f(x) = +\\infty$.\nLa fonction $f$, au-dessus de $g$, est entraînée vers $+\\infty$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l07_extension_limite_p07_q1",
-            "type": "mcq",
-            "prompt": "Si $g \\leq f$ et $\\lim_{x \\to a} g(x) = +\\infty$, alors la limite de $f$ en $a$ est :",
-            "options": [
-              "$0$",
-              "$+\\infty$",
-              "$-\\infty$",
-              "Indéterminée dans tous les cas"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "C’est la première propriété de comparaison : $f$ est forcée vers $+\\infty$."
+            "type": "fill_words",
+            "prompt": "Si $g \\leq f$ et $\\lim_{x \\to a} g(x) = +\\infty$, alors $f$ tend vers ___ en $a$.",
+            "options": ["$+\\infty$","$-\\infty$","$0$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$f$ est au-dessus d'une fonction qui tend vers $+\\infty$ : elle y tend aussi."
           }
         },
         {
@@ -1885,16 +1700,11 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
           "paragraphText": "• Méthode : pour $f(x) = 2x + \\cos(x^2)$, on utilise $-1 \\leq \\cos(x^2) \\leq 1$.\nOn obtient l’encadrement $2x - 1 \\leq f(x) \\leq 2x + 1$, valable pour tout réel $x$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l07_extension_limite_p07_q3",
-            "type": "mcq",
-            "prompt": "Pour tout réel $x$, quel encadrement de $f(x) = 2x + \\cos(x^2)$ est correct ?",
-            "options": [
-              "$2x \\leq f(x) \\leq 2x$",
-              "$f(x) \\leq 2x - 1$",
-              "$f(x) \\geq 2x + 1$",
-              "$2x - 1 \\leq f(x) \\leq 2x + 1$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le cosinus est compris entre $-1$ et $1$ : en ajoutant $2x$, on obtient l’encadrement correct."
+            "type": "fill_words",
+            "prompt": "Pour tout réel $x$, $f(x) = 2x + \\cos(x^2)$ vérifie ___.",
+            "options": ["$2x - 1 \\leq f(x) \\leq 2x + 1$","$f(x) \\geq 2x + 1$","$f(x) \\leq 2x - 1$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Un cosinus est toujours compris entre $-1$ et $1$."
           }
         },
         {
@@ -1906,16 +1716,11 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
           "paragraphText": "• Exemple : pour $f(x) = 2x + \\cos(x^2)$, on a $f(x) \\leq 2x + 1$ pour tout réel $x$, et $\\lim_{x \\to -\\infty} (2x + 1) = -\\infty$.\nOn conclut par comparaison que $\\lim_{x \\to -\\infty} f(x) = -\\infty$.",
           "exercise": {
             "id": "premiere_c_maths_numerique_l07_extension_limite_p07_q4",
-            "type": "mcq",
-            "prompt": "Que vaut $\\lim_{x \\to -\\infty} (2x + \\cos(x^2))$ ?",
-            "options": [
-              "$-\\infty$",
-              "$+\\infty$",
-              "$0$",
-              "$-1$"
-            ],
+            "type": "true_false",
+            "prompt": "On a $\\lim_{x \\to -\\infty} (2x + \\cos(x^2)) = -\\infty$.",
+            "options": ["Vrai","Faux"],
             "correctAnswerIndex": 0,
-            "explanation": "La majoration par $2x + 1$, qui tend vers $-\\infty$, force la limite de $f$ vers $-\\infty$."
+            "explanation": "Vrai : $f(x) \\leq 2x + 1$ et $2x + 1$ tend vers $-\\infty$."
           }
         },
         {
@@ -1996,16 +1801,11 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
       "exercises": [
         {
           "id": "premiere_c_maths_numerique_l07_extension_limite_p07_q1",
-          "type": "mcq",
-          "prompt": "Si $g \\leq f$ et $\\lim_{x \\to a} g(x) = +\\infty$, alors la limite de $f$ en $a$ est :",
-          "options": [
-            "$0$",
-            "$+\\infty$",
-            "$-\\infty$",
-            "Indéterminée dans tous les cas"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "C’est la première propriété de comparaison : $f$ est forcée vers $+\\infty$."
+          "type": "fill_words",
+          "prompt": "Si $g \\leq f$ et $\\lim_{x \\to a} g(x) = +\\infty$, alors $f$ tend vers ___ en $a$.",
+          "options": ["$+\\infty$","$-\\infty$","$0$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$f$ est au-dessus d'une fonction qui tend vers $+\\infty$ : elle y tend aussi."
         },
         {
           "id": "premiere_c_maths_numerique_l07_extension_limite_p07_q2",
@@ -2022,29 +1822,19 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
         },
         {
           "id": "premiere_c_maths_numerique_l07_extension_limite_p07_q3",
-          "type": "mcq",
-          "prompt": "Pour tout réel $x$, quel encadrement de $f(x) = 2x + \\cos(x^2)$ est correct ?",
-          "options": [
-            "$2x \\leq f(x) \\leq 2x$",
-            "$f(x) \\leq 2x - 1$",
-            "$f(x) \\geq 2x + 1$",
-            "$2x - 1 \\leq f(x) \\leq 2x + 1$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le cosinus est compris entre $-1$ et $1$ : en ajoutant $2x$, on obtient l’encadrement correct."
+          "type": "fill_words",
+          "prompt": "Pour tout réel $x$, $f(x) = 2x + \\cos(x^2)$ vérifie ___.",
+          "options": ["$2x - 1 \\leq f(x) \\leq 2x + 1$","$f(x) \\geq 2x + 1$","$f(x) \\leq 2x - 1$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Un cosinus est toujours compris entre $-1$ et $1$."
         },
         {
           "id": "premiere_c_maths_numerique_l07_extension_limite_p07_q4",
-          "type": "mcq",
-          "prompt": "Que vaut $\\lim_{x \\to -\\infty} (2x + \\cos(x^2))$ ?",
-          "options": [
-            "$-\\infty$",
-            "$+\\infty$",
-            "$0$",
-            "$-1$"
-          ],
+          "type": "true_false",
+          "prompt": "On a $\\lim_{x \\to -\\infty} (2x + \\cos(x^2)) = -\\infty$.",
+          "options": ["Vrai","Faux"],
           "correctAnswerIndex": 0,
-          "explanation": "La majoration par $2x + 1$, qui tend vers $-\\infty$, force la limite de $f$ vers $-\\infty$."
+          "explanation": "Vrai : $f(x) \\leq 2x + 1$ et $2x + 1$ tend vers $-\\infty$."
         },
         {
           "id": "premiere_c_maths_numerique_l07_extension_limite_p07_q5",
