@@ -31,6 +31,12 @@ const AC1 = 'seconde_a_chimie_ch1';
 const AP1 = 'seconde_a_physique_ch1';
 const AC2 = 'seconde_a_chimie_ch2';
 const AP2 = 'seconde_a_physique_ch2';
+const AC3 = 'seconde_a_chimie_ch3';
+const AC4 = 'seconde_a_chimie_ch4';
+const AC5 = 'seconde_a_chimie_ch5';
+const AC6 = 'seconde_a_chimie_ch6';
+const AC7 = 'seconde_a_chimie_ch7';
+const AC8 = 'seconde_a_chimie_ch8';
 
 /** Texte brut : les « \ » du LaTeX s'écrivent une seule fois. */
 const r = String.raw;
@@ -2190,6 +2196,510 @@ export const DEVOIRS: Record<string, DevoirExercise> = {
         ask: r`Où doit se trouver le centre de gravité de la planche pour que son équilibre soit stable ?`,
         steps: [r`Le solide suspendu revient à sa position si son centre de gravité G est sous l’axe.`, r`G doit être sur la verticale de l’axe, en dessous de celui-ci.`],
         check: { options: ['Sous l’axe de suspension', 'Au-dessus de l’axe', 'Sur l’axe exactement, toujours', 'N’importe où'], correct: 0 },
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // 2nde A — Chimie, leçon 3 : Classification périodique des éléments
+  // ===========================================================================
+  [`${AC3}_p1`]: {
+    id: `${AC3}_p1_devoir`,
+    statement: r`Dans la classification périodique simplifiée (les $18$ premiers éléments), on étudie le silicium Si ($Z=14$), le béryllium Be ($Z=4$) et les deux isotopes du chlore ³⁵Cl et ³⁷Cl ($Z=17$).`,
+    questions: [
+      {
+        ask: r`Écris la formule électronique du silicium et donne sa place (période, colonne).`,
+        steps: [r`$14=2+8+4$ : Si : K² L⁸ M⁴.`, r`$3$ couches occupées → période $3$ ; $4$ électrons externes → colonne $4$.`],
+        check: { options: ['K² L⁸ M⁴ ; période 3, colonne 4', 'K² L⁸ M⁴ ; période 4, colonne 3', 'K² L¹² ; période 2, colonne 12', 'K² L⁸ M⁴ ; période 3, colonne 14'], correct: 0 },
+      },
+      {
+        ask: r`Donne la place du béryllium.`,
+        steps: [r`Be : K² L² ($4=2+2$).`, r`$2$ couches → période $2$ ; $2$ électrons externes → colonne $2$.`],
+        check: { options: ['Période 2, colonne 2', 'Période 1, colonne 4', 'Période 2, colonne 4', 'Période 4, colonne 2'], correct: 0 },
+      },
+      {
+        ask: r`Un élément se trouve à la période $2$, colonne $3$. Quel est son numéro atomique ?`,
+        steps: [r`Période $2$ : couches K et L ; colonne $3$ : $3$ électrons externes. Formule K² L³.`, r`$Z=2+3=5$ (c’est le bore B).`],
+        check: { options: [r`$Z=5$`, r`$Z=6$`, r`$Z=23$`, r`$Z=3$`], correct: 0 },
+      },
+      {
+        ask: r`Les isotopes ³⁵Cl et ³⁷Cl occupent-ils la même case ? Pourquoi ?`,
+        steps: [r`Les éléments sont rangés par numéro atomique $Z$ croissant, pas par nombre de masse.`, r`Même $Z=17$ : même élément, donc même case.`],
+        check: { options: [r`Oui : même $Z$`, r`Non : $A$ différents`, r`Non : nombres de neutrons différents`, r`Oui : même nombre de neutrons`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${AC3}_p2`]: {
+    id: `${AC3}_p2_devoir`,
+    statement: r`Le lithium Li ($Z=3$) est un métal alcalin ; le béryllium Be ($Z=4$) est un métal alcalino-terreux. On place un petit morceau de lithium dans un cristallisoir d’eau contenant quelques gouttes de phénolphtaléine : un gaz se dégage et la solution devient rose.`,
+    questions: [
+      {
+        ask: r`Écris la formule électronique du lithium. Quel ion forme-t-il ?`,
+        steps: [r`Li : K² L¹ : un seul électron externe.`, r`Il le perd pour avoir la structure de l’hélium (duet) : ion Li⁺.`],
+        check: { options: ['K² L¹ ; Li⁺', 'K² L¹ ; Li⁻', 'K³ ; Li³⁺', 'K² L¹ ; Li²⁺'], correct: 0 },
+      },
+      {
+        ask: r`Quel gaz se dégage ? Que montre la couleur rose ?`,
+        steps: [r`Le gaz est du dihydrogène H₂ (il produit une petite détonation à la flamme).`, r`La phénolphtaléine rose montre que la solution est basique (ions hydroxyde OH⁻).`],
+        check: { options: ['H₂ ; solution basique', 'O₂ ; solution acide', 'CO₂ ; solution neutre', 'H₂ ; solution acide'], correct: 0 },
+      },
+      {
+        ask: r`Écris l’équation-bilan de la réaction du lithium avec l’eau.`,
+        steps: [r`Il se forme de l’hydroxyde de lithium LiOH et du dihydrogène.`, r`2 Li + 2 H₂O → 2 LiOH + H₂.`],
+        check: { options: ['2 Li + 2 H₂O → 2 LiOH + H₂', 'Li + H₂O → LiO + H₂', '2 Li + H₂O → Li₂O + O₂', 'Li + 2 H₂O → LiOH + 2 H₂'], correct: 0 },
+      },
+      {
+        ask: r`Combien d’électrons externes possède le béryllium ? Quel ion forme-t-il ?`,
+        steps: [r`Be : K² L² : $2$ électrons externes, comme tous les alcalino-terreux.`, r`Il les perd : ion Be²⁺.`],
+        check: { options: ['2 ; Be²⁺', '4 ; Be⁴⁺', '2 ; Be²⁻', '1 ; Be⁺'], correct: 0 },
+      },
+    ],
+  },
+
+  [`${AC3}_p3`]: {
+    id: `${AC3}_p3_devoir`,
+    statement: r`Le brome Br et l’iode I sont des halogènes. À température ordinaire, le dibrome est un liquide rouge brun et le diiode un solide gris violacé. Le krypton Kr est un gaz rare.`,
+    questions: [
+      {
+        ask: r`Combien d’électrons externes possède un atome de brome ? Quel ion forme-t-il ?`,
+        steps: [r`Comme tous les halogènes, il a $7$ électrons externes.`, r`Il gagne $1$ électron pour respecter l’octet : ion bromure Br⁻.`],
+        check: { options: ['7 ; Br⁻', '7 ; Br⁺', '1 ; Br⁺', '8 ; Br²⁻'], correct: 0 },
+      },
+      {
+        ask: r`Sous quelle forme se trouvent le brome et l’iode à l’état de corps simples ?`,
+        steps: [r`Les halogènes forment des molécules diatomiques.`, r`Br₂ (liquide) et I₂ (solide).`],
+        check: { options: ['Br₂ et I₂', 'Br et I', 'Br₃ et I₃', 'Br⁻ et I⁻'], correct: 0 },
+      },
+      {
+        ask: r`Le potassium donne l’ion K⁺. Quelle est la formule du bromure de potassium ?`,
+        steps: [r`Ions K⁺ et Br⁻ : une charge $+1$ compense une charge $-1$.`, r`KBr.`],
+        check: { options: ['KBr', 'K₂Br', 'KBr₂', 'K₇Br'], correct: 0 },
+      },
+      {
+        ask: r`Combien d’électrons externes possède le krypton ? Pourquoi est-il très peu réactif ?`,
+        steps: [r`Les gaz rares (sauf l’hélium) ont $8$ électrons externes.`, r`Cette couche externe saturée (octet) est très stable : il ne cherche ni à gagner ni à perdre d’électrons.`],
+        check: { options: ['8 ; sa couche externe est saturée', '2 ; il est trop léger', '7 ; il est diatomique', '1 ; il perd facilement un électron'], correct: 0 },
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // 2nde A — Chimie, leçon 4 : Ions et molécules
+  // ===========================================================================
+  [`${AC4}_p1`]: {
+    id: `${AC4}_p1_devoir`,
+    statement: r`Numéros atomiques : béryllium $Z=4$, fluor $Z=9$, potassium $Z=19$. Formules électroniques : Be : K² L² ; F : K² L⁷ ; K : K² L⁸ M⁸ N¹.`,
+    questions: [
+      {
+        ask: r`Quel ion forme l’atome de potassium ? Combien d’électrons possède cet ion ?`,
+        steps: [r`Il perd son unique électron externe : ion K⁺ (structure K² L⁸ M⁸, celle de l’argon).`, r`Nombre d’électrons : $19-1=18$.`],
+        check: { options: ['K⁺ ; 18 électrons', 'K⁻ ; 20 électrons', 'K⁺ ; 19 électrons', 'K⁺ ; 20 électrons'], correct: 0 },
+      },
+      {
+        ask: r`Quel ion forme l’atome de fluor ? Écris sa formule électronique.`,
+        steps: [r`Il gagne $1$ électron pour avoir $8$ électrons externes : ion F⁻.`, r`F⁻ : K² L⁸ (structure du néon).`],
+        check: { options: ['F⁻ : K² L⁸', 'F⁺ : K² L⁶', 'F⁻ : K² L⁷', 'F⁷⁺ : K²'], correct: 0 },
+      },
+      {
+        ask: r`Quel ion forme le béryllium ? Quelle règle respecte-t-il ?`,
+        steps: [r`Il perd ses $2$ électrons externes : ion Be²⁺ de structure K².`, r`Il a alors $2$ électrons sur sa couche externe, comme l’hélium : règle du duet.`],
+        check: { options: ['Be²⁺ ; règle du duet', 'Be²⁺ ; règle de l’octet', 'Be⁶⁻ ; règle de l’octet', 'Be⁺ ; règle du duet'], correct: 0 },
+      },
+      {
+        ask: r`Parmi K⁺, F⁻ et Be²⁺, lesquels sont des cations ?`,
+        steps: [r`Un cation est un ion positif (perte d’électrons).`, r`K⁺ et Be²⁺ ; F⁻ est un anion.`],
+        check: { options: ['K⁺ et Be²⁺', 'F⁻ seulement', 'K⁺ seulement', 'Les trois'], correct: 0 },
+      },
+    ],
+  },
+
+  [`${AC4}_p2`]: {
+    id: `${AC4}_p2_devoir`,
+    statement: r`On dispose des ions suivants : K⁺, Ca²⁺, Al³⁺, NH₄⁺ (ammonium), OH⁻ (hydroxyde), O²⁻, SO₄²⁻ (sulfate) et NO₃⁻ (nitrate). Un composé ionique est électriquement neutre.`,
+    questions: [
+      {
+        ask: r`Parmi K⁺, OH⁻, Ca²⁺ et O²⁻, lequel est un ion polyatomique ?`,
+        steps: [r`Un ion polyatomique est formé de plusieurs atomes.`, r`OH⁻ (un atome O et un atome H).`],
+        check: { options: ['OH⁻', 'K⁺', 'Ca²⁺', 'O²⁻'], correct: 0 },
+      },
+      {
+        ask: r`Écris la formule du sulfate de potassium.`,
+        steps: [r`Il faut $2$ ions K⁺ ($+2$) pour compenser $1$ ion SO₄²⁻ ($-2$).`, r`K₂SO₄.`],
+        check: { options: ['K₂SO₄', 'KSO₄', 'K(SO₄)₂', 'K₄SO₂'], correct: 0 },
+      },
+      {
+        ask: r`Écris la formule de l’hydroxyde de calcium.`,
+        steps: [r`$1$ ion Ca²⁺ ($+2$) et $2$ ions OH⁻ ($2\times(-1)$).`, r`Ca(OH)₂ : les parenthèses montrent que tout le groupe OH est doublé.`],
+        check: { options: ['Ca(OH)₂', 'CaOH₂', 'CaOH', 'Ca₂OH'], correct: 0 },
+      },
+      {
+        ask: r`Écris la formule de l’oxyde d’aluminium et vérifie l’électroneutralité.`,
+        steps: [r`Charges $+3$ et $-2$ : on croise, $2$ ions Al³⁺ et $3$ ions O²⁻ : Al₂O₃.`, r`$2\times(+3)+3\times(-2)=6-6=0$.`],
+        check: { options: ['Al₂O₃', 'AlO', 'Al₃O₂', 'AlO₃'], correct: 0 },
+      },
+    ],
+  },
+
+  [`${AC4}_p3`]: {
+    id: `${AC4}_p3_devoir`,
+    statement: r`Formules électroniques : H : K¹ ; C : K² L⁴ ; S : K² L⁸ M⁶ ; Cl : K² L⁸ M⁷. On étudie les molécules H₂, Cl₂, H₂S et CCl₄ (tétrachlorure de carbone).`,
+    questions: [
+      {
+        ask: r`Quelle est la valence du soufre ? Justifie la formule H₂S.`,
+        steps: [r`$6$ électrons externes : il lui en manque $2$ pour l’octet, il a $2$ électrons célibataires : valence $2$.`, r`Il forme $2$ liaisons, chacune avec un atome H (valence $1$) : H₂S.`],
+        check: { options: ['Valence 2 ; 2 liaisons S–H', 'Valence 6 ; 6 liaisons', 'Valence 1 ; 1 liaison', 'Valence 4 ; 4 liaisons'], correct: 0 },
+      },
+      {
+        ask: r`Dans la molécule Cl₂, combien y a-t-il de doublets liants et de doublets non liants ?`,
+        steps: [r`Chaque Cl met en commun son électron célibataire : $1$ doublet liant (Cl–Cl).`, r`Il reste $3$ doublets non liants sur chaque atome : $6$ en tout.`],
+        check: { options: ['1 liant et 6 non liants', '2 liants et 4 non liants', '7 liants', '1 liant et 3 non liants'], correct: 0 },
+      },
+      {
+        ask: r`Combien de liaisons forme le carbone dans CCl₄ ? Quelle est la forme de la molécule ?`,
+        steps: [r`Le carbone est tétravalent : $4$ liaisons simples C–Cl.`, r`Les $4$ liaisons s’écartent au maximum : la molécule est tétraédrique.`],
+        check: { options: ['4 ; tétraédrique', '4 ; plane carrée', '2 ; coudée', '3 ; linéaire'], correct: 0 },
+      },
+      {
+        ask: r`Dans la molécule H₂, quelle règle chaque atome respecte-t-il ?`,
+        steps: [r`Une liaison simple H–H : chaque atome possède alors $2$ électrons.`, r`C’est la règle du duet.`],
+        check: { options: ['La règle du duet', 'La règle de l’octet', 'Aucune règle', 'La règle des 18 électrons'], correct: 0 },
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // 2nde A — Chimie, leçon 5 : La mole
+  // ===========================================================================
+  [`${AC5}_p1`]: {
+    id: `${AC5}_p1_devoir`,
+    statement: r`Constante d’Avogadro : $N_A=6{,}02\times 10^{23}$ mol⁻¹. On rappelle $N=n\times N_A$.`,
+    questions: [
+      {
+        ask: r`Combien d’atomes contient un échantillon de $1{,}5$ mol d’aluminium ?`,
+        steps: [r`$N=1{,}5\times 6{,}02\times 10^{23}$.`, r`$N=9{,}03\times 10^{23}$ atomes.`],
+        check: { options: [r`$9{,}03\times 10^{23}$`, r`$4{,}01\times 10^{23}$`, r`$6{,}02\times 10^{23}$`, r`$9{,}03\times 10^{22}$`], correct: 0 },
+      },
+      {
+        ask: r`Un flacon contient $1{,}204\times 10^{24}$ molécules de dioxyde de carbone. Quelle quantité de matière cela représente-t-il ?`,
+        steps: [r`$n=\dfrac{N}{N_A}=\dfrac{1{,}204\times 10^{24}}{6{,}02\times 10^{23}}$.`, r`$n=2{,}0$ mol.`],
+        check: { options: [r`$2{,}0$ mol`, r`$0{,}5$ mol`, r`$20$ mol`, r`$7{,}2$ mol`], correct: 0 },
+      },
+      {
+        ask: r`Un morceau de sucre contient $0{,}010$ mol de saccharose. Combien de molécules contient-il ?`,
+        steps: [r`$N=0{,}010\times 6{,}02\times 10^{23}$.`, r`$N=6{,}02\times 10^{21}$ molécules.`],
+        check: { options: [r`$6{,}02\times 10^{21}$`, r`$6{,}02\times 10^{25}$`, r`$6{,}02\times 10^{23}$`, r`$6{,}02\times 10^{20}$`], correct: 0 },
+      },
+      {
+        ask: r`Combien d’atomes d’oxygène y a-t-il dans $0{,}5$ mol de CO₂ ?`,
+        steps: [r`Chaque molécule CO₂ contient $2$ atomes O : $n(\text{O})=2\times 0{,}5=1$ mol.`, r`$N=1\times 6{,}02\times 10^{23}=6{,}02\times 10^{23}$ atomes.`],
+        check: { options: [r`$6{,}02\times 10^{23}$`, r`$3{,}01\times 10^{23}$`, r`$1{,}204\times 10^{24}$`, r`$2$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${AC5}_p2`]: {
+    id: `${AC5}_p2_devoir`,
+    statement: r`Masses molaires atomiques (g/mol) : H $=1$ ; C $=12$ ; O $=16$ ; S $=32$. On étudie l’acide sulfurique H₂SO₄, le méthane CH₄ et l’ion sulfate SO₄²⁻. On rappelle $n=\dfrac{m}{M}$.`,
+    questions: [
+      {
+        ask: r`Calcule la masse molaire de l’acide sulfurique H₂SO₄.`,
+        steps: [r`$M=2\times 1+32+4\times 16$.`, r`$M=2+32+64=98$ g/mol.`],
+        check: { options: [r`$98$ g/mol`, r`$49$ g/mol`, r`$50$ g/mol`, r`$66$ g/mol`], correct: 0 },
+      },
+      {
+        ask: r`Quelle masse représentent $0{,}20$ mol d’acide sulfurique ?`,
+        steps: [r`$m=n\times M=0{,}20\times 98$.`, r`$m=19{,}6$ g.`],
+        check: { options: [r`$19{,}6$ g`, r`$490$ g`, r`$9{,}8$ g`, r`$0{,}002$ g`], correct: 0 },
+      },
+      {
+        ask: r`Quelle quantité de matière contient $8{,}0$ g de méthane ?`,
+        steps: [r`$M(\text{CH}_4)=12+4\times 1=16$ g/mol.`, r`$n=\dfrac{8{,}0}{16}=0{,}50$ mol.`],
+        check: { options: [r`$0{,}50$ mol`, r`$2{,}0$ mol`, r`$128$ mol`, r`$0{,}62$ mol`], correct: 0 },
+      },
+      {
+        ask: r`Quelle quantité de matière contient $1{,}6$ kg de méthane ? Quelle est la masse molaire de l’ion SO₄²⁻ ?`,
+        steps: [r`$1{,}6$ kg $=1\,600$ g : $n=\dfrac{1\,600}{16}=100$ mol.`, r`$M(\text{SO}_4^{2-})=32+4\times 16=96$ g/mol (la masse des électrons est négligeable).`],
+        check: { options: [r`$100$ mol ; $96$ g/mol`, r`$0{,}1$ mol ; $96$ g/mol`, r`$100$ mol ; $98$ g/mol`, r`$10$ mol ; $48$ g/mol`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${AC5}_p3`]: {
+    id: `${AC5}_p3_devoir`,
+    statement: r`Dans les conditions normales, le volume molaire des gaz vaut $V_m=22{,}4$ L/mol. Masses molaires : CH₄ : $16$ g/mol ; NH₃ : $17$ g/mol. Densité d’un gaz par rapport à l’air : $d=\dfrac{M}{29}$.`,
+    questions: [
+      {
+        ask: r`Quelle quantité de matière contiennent $2\,240$ cm³ de diazote ?`,
+        steps: [r`$2\,240$ cm³ $=2{,}24$ L.`, r`$n=\dfrac{V}{V_m}=\dfrac{2{,}24}{22{,}4}=0{,}10$ mol.`],
+        check: { options: [r`$0{,}10$ mol`, r`$100$ mol`, r`$1{,}0$ mol`, r`$0{,}010$ mol`], correct: 0 },
+      },
+      {
+        ask: r`Quel volume occupent $0{,}25$ mol de méthane ?`,
+        steps: [r`$V=n\times V_m=0{,}25\times 22{,}4$.`, r`$V=5{,}6$ L.`],
+        check: { options: [r`$5{,}6$ L`, r`$89{,}6$ L`, r`$0{,}011$ L`, r`$22{,}4$ L`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la densité du méthane par rapport à l’air. S’accumule-t-il en haut ou en bas d’une pièce ?`,
+        steps: [r`$d=\dfrac{16}{29}\approx 0{,}55$.`, r`$d<1$ : le méthane est plus léger que l’air, il monte vers le plafond.`],
+        check: { options: [r`$0{,}55$ ; en haut`, r`$0{,}55$ ; en bas`, r`$1{,}8$ ; en bas`, r`$1{,}8$ ; en haut`], correct: 0 },
+      },
+      {
+        ask: r`Deux flacons identiques contiennent l’un de l’ammoniac, l’autre du méthane, à la même température et à la même pression. Que peut-on dire du nombre de molécules ?`,
+        steps: [r`Loi d’Avogadro-Ampère : des volumes égaux de gaz, dans les mêmes conditions, contiennent le même nombre de molécules.`, r`Les deux flacons contiennent le même nombre de molécules (même si leurs masses sont différentes).`],
+        check: { options: ['Le même nombre de molécules', 'Plus de molécules d’ammoniac', 'Plus de molécules de méthane', 'On ne peut rien dire'], correct: 0 },
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // 2nde A — Chimie, leçon 6 : Équation-bilan d'une réaction chimique
+  // ===========================================================================
+  [`${AC6}_p1`]: {
+    id: `${AC6}_p1_devoir`,
+    statement: r`On étudie trois réactions. 1) Le sodium Na brûle dans le dichlore Cl₂ en donnant du chlorure de sodium NaCl. 2) Le méthane CH₄ brûle dans le dioxygène en donnant du dioxyde de carbone et de l’eau. 3) Le dihydrogène réagit avec le dioxygène pour donner de l’eau.`,
+    questions: [
+      {
+        ask: r`Équilibre l’équation de la réaction 1.`,
+        steps: [r`Cl₂ apporte $2$ atomes Cl : il faut $2$ NaCl, donc $2$ Na.`, r`2 Na + Cl₂ → 2 NaCl.`],
+        check: { options: ['2 Na + Cl₂ → 2 NaCl', 'Na + Cl₂ → NaCl₂', 'Na + Cl → NaCl', '2 Na + 2 Cl₂ → 2 NaCl'], correct: 0 },
+      },
+      {
+        ask: r`Équilibre l’équation de la combustion du méthane.`,
+        steps: [r`$4$ atomes H → $2$ H₂O ; $1$ atome C → $1$ CO₂.`, r`À droite : $2+2=4$ atomes O, donc $2$ O₂ : CH₄ + 2 O₂ → CO₂ + 2 H₂O.`],
+        check: { options: ['CH₄ + 2 O₂ → CO₂ + 2 H₂O', 'CH₄ + O₂ → CO₂ + H₂O', 'CH₄ + 3 O₂ → CO₂ + 2 H₂O', '2 CH₄ + O₂ → CO₂ + 4 H₂O'], correct: 0 },
+      },
+      {
+        ask: r`On brûle $0{,}6$ mol de méthane. Quelles quantités de dioxygène consommé et d’eau formée ?`,
+        steps: [r`Proportions $1$ CH₄ pour $2$ O₂ et $2$ H₂O.`, r`$n(\text{O}_2)=2\times 0{,}6=1{,}2$ mol ; $n(\text{H}_2\text{O})=1{,}2$ mol.`],
+        check: { options: [r`$1{,}2$ mol et $1{,}2$ mol`, r`$0{,}6$ mol et $0{,}6$ mol`, r`$0{,}3$ mol et $1{,}2$ mol`, r`$1{,}2$ mol et $0{,}6$ mol`], correct: 0 },
+      },
+      {
+        ask: r`Pour la réaction 3 (2 H₂ + O₂ → 2 H₂O), quelle quantité de dioxygène faut-il pour $3$ mol de dihydrogène ?`,
+        steps: [r`Il faut $1$ O₂ pour $2$ H₂ : $n(\text{O}_2)=\dfrac{3}{2}$.`, r`$n(\text{O}_2)=1{,}5$ mol.`],
+        check: { options: [r`$1{,}5$ mol`, r`$6$ mol`, r`$3$ mol`, r`$0{,}67$ mol`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${AC6}_p2`]: {
+    id: `${AC6}_p2_devoir`,
+    statement: r`Masses molaires (g/mol) : H $=1$ ; O $=16$. 1) On chauffe un mélange de $5{,}6$ g de fer et $3{,}2$ g de soufre : tout réagit et donne du sulfure de fer FeS. 2) On fait réagir $0{,}20$ mol de dioxygène avec du dihydrogène : 2 H₂ + O₂ → 2 H₂O. 3) On brûle $10$ L de monoxyde de carbone : 2 CO + O₂ → 2 CO₂ (volumes mesurés dans les mêmes conditions).`,
+    questions: [
+      {
+        ask: r`Quelle masse de sulfure de fer obtient-on ?`,
+        steps: [r`Loi de Lavoisier : masse des réactifs consommés = masse des produits formés.`, r`$m(\text{FeS})=5{,}6+3{,}2=8{,}8$ g.`],
+        check: { options: [r`$8{,}8$ g`, r`$2{,}4$ g`, r`$17{,}9$ g`, r`$5{,}6$ g`], correct: 0 },
+      },
+      {
+        ask: r`Dans la réaction 2, calcule la masse d’eau formée et vérifie la loi de Lavoisier.`,
+        steps: [r`$n(\text{H}_2)=0{,}40$ mol → $0{,}80$ g ; $m(\text{O}_2)=0{,}20\times 32=6{,}4$ g ; total $7{,}2$ g.`, r`$n(\text{H}_2\text{O})=0{,}40$ mol → $0{,}40\times 18=7{,}2$ g : les masses sont égales.`],
+        check: { options: [r`$7{,}2$ g`, r`$3{,}6$ g`, r`$6{,}4$ g`, r`$14{,}4$ g`], correct: 0 },
+      },
+      {
+        ask: r`Dans la réaction 3, quel volume de dioxygène faut-il ?`,
+        steps: [r`Pour les gaz, les volumes sont proportionnels aux coefficients : $1$ O₂ pour $2$ CO.`, r`$V(\text{O}_2)=\dfrac{10}{2}=5$ L.`],
+        check: { options: [r`$5$ L`, r`$10$ L`, r`$20$ L`, r`$2$ L`], correct: 0 },
+      },
+      {
+        ask: r`Quel volume de CO₂ obtient-on ? Le volume total de gaz se conserve-t-il ?`,
+        steps: [r`$2$ CO donnent $2$ CO₂ : $V(\text{CO}_2)=10$ L.`, r`Réactifs : $10+5=15$ L ; produit : $10$ L. Le volume ne se conserve pas (seule la masse se conserve).`],
+        check: { options: [r`$10$ L ; non`, r`$15$ L ; oui`, r`$5$ L ; non`, r`$10$ L ; oui`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${AC6}_p3`]: {
+    id: `${AC6}_p3_devoir`,
+    statement: r`Pour souder un rail, on fait réagir $32$ g d’oxyde de fer Fe₂O₃ avec $8{,}1$ g de poudre d’aluminium : Fe₂O₃ + 2 Al → 2 Fe + Al₂O₃. Masses molaires (g/mol) : Fe $=56$ ; O $=16$ ; Al $=27$.`,
+    questions: [
+      {
+        ask: r`Calcule les quantités de matière initiales des deux réactifs.`,
+        steps: [r`$M(\text{Fe}_2\text{O}_3)=2\times 56+3\times 16=160$ g/mol : $n=\dfrac{32}{160}=0{,}20$ mol.`, r`$n(\text{Al})=\dfrac{8{,}1}{27}=0{,}30$ mol.`],
+        check: { options: [r`$0{,}20$ mol et $0{,}30$ mol`, r`$0{,}40$ mol et $0{,}30$ mol`, r`$0{,}20$ mol et $3{,}3$ mol`, r`$0{,}30$ mol et $0{,}20$ mol`], correct: 0 },
+      },
+      {
+        ask: r`Quel est le réactif limitant ?`,
+        steps: [r`On compare $\dfrac{n(\text{Fe}_2\text{O}_3)}{1}=0{,}20$ et $\dfrac{n(\text{Al})}{2}=0{,}15$.`, r`Le plus petit rapport désigne le limitant : l’aluminium.`],
+        check: { options: ['L’aluminium', 'L’oxyde de fer', 'Aucun : mélange stœchiométrique', 'Le fer'], correct: 0 },
+      },
+      {
+        ask: r`Quelle masse de fer peut-on obtenir au maximum ?`,
+        steps: [r`$2$ Al donnent $2$ Fe : $n(\text{Fe})=n(\text{Al})=0{,}30$ mol.`, r`$m=0{,}30\times 56=16{,}8$ g.`],
+        check: { options: [r`$16{,}8$ g`, r`$22{,}4$ g`, r`$8{,}4$ g`, r`$11{,}2$ g`], correct: 0 },
+      },
+      {
+        ask: r`On ne récupère que $13{,}44$ g de fer. Calcule le rendement.`,
+        steps: [r`$\eta=\dfrac{m_{\text{obtenue}}}{m_{\text{théorique}}}=\dfrac{13{,}44}{16{,}8}=0{,}80$.`, r`Rendement : $80$ %.`],
+        check: { options: [r`$80$ %`, r`$125$ %`, r`$60$ %`, r`$84$ %`], correct: 0 },
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // 2nde A — Chimie, leçon 7 : Les solutions aqueuses
+  // ===========================================================================
+  [`${AC7}_p1`]: {
+    id: `${AC7}_p1_devoir`,
+    statement: r`Dans trois béchers contenant de l’eau à $25$ °C, on dissout : du sucre (bécher 1), du nitrate d’ammonium NH₄NO₃ (bécher 2, la température descend à $18$ °C) et des pastilles d’hydroxyde de sodium NaOH (bécher 3, la température monte à $40$ °C). Dans un quatrième bécher, on dissout du chlorure de magnésium MgCl₂.`,
+    questions: [
+      {
+        ask: r`Dans le bécher 1, quel est le solvant, quel est le soluté ? Comment s’appelle la solution ?`,
+        steps: [r`Le solvant est le liquide majoritaire : l’eau. Le soluté est l’espèce dissoute : le sucre.`, r`Le solvant étant l’eau, c’est une solution aqueuse.`],
+        check: { options: ['Eau ; sucre ; solution aqueuse', 'Sucre ; eau ; solution aqueuse', 'Eau ; sucre ; solution saturée', 'Sucre ; eau ; mélange hétérogène'], correct: 0 },
+      },
+      {
+        ask: r`Comment qualifie-t-on la dissolution du bécher 2 ?`,
+        steps: [r`La température baisse : la dissolution absorbe de la chaleur.`, r`Elle est endothermique.`],
+        check: { options: ['Endothermique', 'Exothermique', 'Athermique', 'Explosive'], correct: 0 },
+      },
+      {
+        ask: r`Comment qualifie-t-on la dissolution du bécher 3 ? Quelle précaution prendre ?`,
+        steps: [r`La température monte : la dissolution libère de la chaleur, elle est exothermique.`, r`On ajoute les pastilles peu à peu, avec gants et lunettes : la soude est corrosive et la solution chauffe.`],
+        check: { options: ['Exothermique ; gants, lunettes, ajout progressif', 'Endothermique ; aucune précaution', 'Exothermique ; chauffer le bécher', 'Athermique ; ajout rapide'], correct: 0 },
+      },
+      {
+        ask: r`Écris l’équation de dissolution du chlorure de magnésium dans l’eau.`,
+        steps: [r`Le cristal se disperse en ions Mg²⁺ et Cl⁻, avec $2$ Cl⁻ pour $1$ Mg²⁺ (électroneutralité).`, r`MgCl₂ → Mg²⁺ + 2 Cl⁻.`],
+        check: { options: ['MgCl₂ → Mg²⁺ + 2 Cl⁻', 'MgCl₂ → Mg⁺ + Cl₂⁻', 'MgCl₂ → Mg²⁺ + Cl₂²⁻', 'MgCl₂ → Mg + Cl₂'], correct: 0 },
+      },
+    ],
+  },
+
+  [`${AC7}_p2`]: {
+    id: `${AC7}_p2_devoir`,
+    statement: r`1) On dissout $0{,}20$ mol de glucose C₆H₁₂O₆ ($M=180$ g/mol) dans de l’eau pour obtenir $250$ mL de solution. 2) On dispose d’une solution de chlorure de magnésium MgCl₂ de concentration $C=0{,}10$ mol/L. 3) La solubilité du chlorure de potassium KCl dans l’eau est $s=340$ g/L à $20$ °C.`,
+    questions: [
+      {
+        ask: r`Calcule la concentration molaire de la solution de glucose.`,
+        steps: [r`$V=250$ mL $=0{,}250$ L.`, r`$C=\dfrac{n}{V}=\dfrac{0{,}20}{0{,}250}=0{,}80$ mol/L.`],
+        check: { options: [r`$0{,}80$ mol/L`, r`$0{,}05$ mol/L`, r`$8{,}0\times 10^{-4}$ mol/L`, r`$1{,}25$ mol/L`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la concentration massique de la solution de glucose.`,
+        steps: [r`$C_m=C\times M=0{,}80\times 180$.`, r`$C_m=144$ g/L.`],
+        check: { options: [r`$144$ g/L`, r`$36$ g/L`, r`$225$ g/L`, r`$0{,}0044$ g/L`], correct: 0 },
+      },
+      {
+        ask: r`Donne les concentrations des ions dans la solution de MgCl₂ et vérifie l’électroneutralité.`,
+        steps: [r`MgCl₂ → Mg²⁺ + 2 Cl⁻ : $[\text{Mg}^{2+}]=0{,}10$ mol/L et $[\text{Cl}^-]=0{,}20$ mol/L.`, r`$2\times[\text{Mg}^{2+}]=0{,}20=[\text{Cl}^-]$ : la solution est neutre.`],
+        check: { options: [r`$0{,}10$ et $0{,}20$ mol/L`, r`$0{,}10$ et $0{,}10$ mol/L`, r`$0{,}20$ et $0{,}10$ mol/L`, r`$0{,}05$ et $0{,}10$ mol/L`], correct: 0 },
+      },
+      {
+        ask: r`On met $80$ g de KCl dans $200$ mL d’eau à $20$ °C. Tout se dissout-il ?`,
+        steps: [r`Masse maximale dissoute : $340\times 0{,}200=68$ g.`, r`$80>68$ : il reste $12$ g de solide au fond ; la solution est saturée.`],
+        check: { options: [r`Non : il reste $12$ g, solution saturée`, r`Oui : tout se dissout`, r`Non : il reste $68$ g`, r`Oui : il reste de la place pour $12$ g`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${AC7}_p3`]: {
+    id: `${AC7}_p3_devoir`,
+    statement: r`On réalise l’électrolyse d’une solution de chlorure de sodium avec des électrodes en graphite. On ajoute quelques gouttes de bleu de bromothymol (BBT) près de la cathode. Volume molaire : $V_m=22{,}4$ L/mol. Équation-bilan : 2 Cl⁻ + 2 H₂O → Cl₂ + H₂ + 2 OH⁻.`,
+    questions: [
+      {
+        ask: r`Quel gaz se forme à l’anode ? Comment l’identifier ?`,
+        steps: [r`À l’anode (borne $+$), les ions chlorure donnent du dichlore : 2 Cl⁻ → Cl₂ + 2 e⁻.`, r`Gaz jaune-vert, à l’odeur suffocante, qui décolore l’indigo.`],
+        check: { options: ['Cl₂ ; il décolore l’indigo', 'H₂ ; il détone à la flamme', 'O₂ ; il rallume une bûchette', 'CO₂ ; il trouble l’eau de chaux'], correct: 0 },
+      },
+      {
+        ask: r`Quel gaz se forme à la cathode ? Pourquoi le BBT devient-il bleu ?`,
+        steps: [r`À la cathode (borne $-$), il se dégage du dihydrogène H₂ (« pop » à la flamme).`, r`Il se forme aussi des ions OH⁻ : la solution devient basique, le BBT bleuit.`],
+        check: { options: ['H₂ ; formation d’ions OH⁻', 'Cl₂ ; formation d’ions H⁺', 'O₂ ; formation d’ions Na⁺', 'H₂ ; disparition des ions Cl⁻ seulement'], correct: 0 },
+      },
+      {
+        ask: r`On recueille $2{,}24$ L de dichlore. Quel volume de dihydrogène se forme dans les mêmes conditions ?`,
+        steps: [r`$n(\text{Cl}_2)=\dfrac{2{,}24}{22{,}4}=0{,}10$ mol ; d’après l’équation, $n(\text{H}_2)=n(\text{Cl}_2)=0{,}10$ mol.`, r`$V(\text{H}_2)=0{,}10\times 22{,}4=2{,}24$ L.`],
+        check: { options: [r`$2{,}24$ L`, r`$4{,}48$ L`, r`$1{,}12$ L`, r`$22{,}4$ L`], correct: 0 },
+      },
+      {
+        ask: r`On veut recouvrir une clé d’une fine couche de nickel par électrolyse. À quelle électrode place-t-on la clé ?`,
+        steps: [r`Les ions métalliques Ni²⁺ gagnent des électrons et se déposent en métal à la cathode : Ni²⁺ + 2 e⁻ → Ni.`, r`La clé doit être la cathode (reliée à la borne $-$).`],
+        check: { options: ['À la cathode (borne −)', 'À l’anode (borne +)', 'Indifféremment', 'Hors de la solution'], correct: 0 },
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // 2nde A — Chimie, leçon 8 : Tests d'identification des ions
+  // ===========================================================================
+  [`${AC8}_p1`]: {
+    id: `${AC8}_p1_devoir`,
+    statement: r`On dispose de quatre solutions : A est bleue, B est vert pâle, C et D sont incolores. On trempe un fil de platine propre dans C puis dans la flamme : elle devient jaune intense. Avec D, la flamme devient violette.`,
+    questions: [
+      {
+        ask: r`Quel ion colore la solution A ?`,
+        steps: [r`La couleur bleue est caractéristique de l’ion cuivre II.`, r`Ion Cu²⁺.`],
+        check: { options: ['Cu²⁺', 'Fe²⁺', 'Fe³⁺', 'Na⁺'], correct: 0 },
+      },
+      {
+        ask: r`Quel ion colore la solution B ?`,
+        steps: [r`Le vert pâle est la couleur de l’ion fer II hydraté.`, r`Ion Fe²⁺.`],
+        check: { options: ['Fe²⁺', 'Cu²⁺', 'Fe³⁺', 'K⁺'], correct: 0 },
+      },
+      {
+        ask: r`Quels ions contiennent C et D ?`,
+        steps: [r`Flamme jaune intense : ion sodium Na⁺.`, r`Flamme violette : ion potassium K⁺.`],
+        check: { options: ['C : Na⁺ ; D : K⁺', 'C : K⁺ ; D : Na⁺', 'C : Ca²⁺ ; D : Cu²⁺', 'C : Na⁺ ; D : Ca²⁺'], correct: 0 },
+      },
+      {
+        ask: r`Pourquoi a-t-on besoin du test à la flamme pour C et D ?`,
+        steps: [r`Les ions Na⁺ et K⁺ sont incolores en solution : la couleur de la solution ne permet pas de les reconnaître.`, r`Seule la couleur de la flamme les distingue.`],
+        check: { options: ['Ces ions sont incolores en solution', 'Ces ions sont bleus', 'Le test à la flamme est plus rapide pour tous les ions', 'Ces solutions sont acides'], correct: 0 },
+      },
+    ],
+  },
+
+  [`${AC8}_p2`]: {
+    id: `${AC8}_p2_devoir`,
+    statement: r`Trois flacons sans étiquette contiennent chacun un seul cation métallique. On ajoute quelques gouttes de soude (Na⁺ + OH⁻). Flacon 1 : précipité rouille. Flacon 2 : précipité bleu. Flacon 3 : précipité vert qui brunit à l’air. Un quatrième flacon contient peut-être des ions calcium.`,
+    questions: [
+      {
+        ask: r`Quel ion contient le flacon 1 ? Écris l’équation de précipitation.`,
+        steps: [r`Précipité rouille d’hydroxyde de fer III : ion Fe³⁺.`, r`Fe³⁺ + 3 OH⁻ → Fe(OH)₃.`],
+        check: { options: ['Fe³⁺ ; Fe³⁺ + 3 OH⁻ → Fe(OH)₃', 'Fe²⁺ ; Fe²⁺ + 2 OH⁻ → Fe(OH)₂', 'Cu²⁺ ; Cu²⁺ + 2 OH⁻ → Cu(OH)₂', 'Fe³⁺ ; Fe³⁺ + OH⁻ → FeOH'], correct: 0 },
+      },
+      {
+        ask: r`Quel ion contient le flacon 2 ?`,
+        steps: [r`Précipité bleu d’hydroxyde de cuivre II Cu(OH)₂.`, r`Ion Cu²⁺.`],
+        check: { options: ['Cu²⁺', 'Fe³⁺', 'Fe²⁺', 'Ca²⁺'], correct: 0 },
+      },
+      {
+        ask: r`Quel ion contient le flacon 3 ? Pourquoi le précipité brunit-il ?`,
+        steps: [r`Précipité vert d’hydroxyde de fer II Fe(OH)₂ : ion Fe²⁺.`, r`Le dioxygène de l’air oxyde peu à peu le fer II en fer III (couleur rouille).`],
+        check: { options: ['Fe²⁺ ; oxydation par l’air', 'Fe³⁺ ; réduction par l’air', 'Cu²⁺ ; chauffage', 'Fe²⁺ ; dissolution du précipité'], correct: 0 },
+      },
+      {
+        ask: r`Quel réactif permet de vérifier la présence d’ions Ca²⁺ dans le quatrième flacon ? Qu’observe-t-on ?`,
+        steps: [r`On utilise l’oxalate d’ammonium (ions C₂O₄²⁻).`, r`Un précipité blanc d’oxalate de calcium CaC₂O₄ se forme.`],
+        check: { options: ['Oxalate d’ammonium ; précipité blanc', 'Nitrate d’argent ; précipité blanc qui noircit', 'Soude ; précipité bleu', 'Chlorure de baryum ; aucun précipité'], correct: 0 },
+      },
+    ],
+  },
+
+  [`${AC8}_p3`]: {
+    id: `${AC8}_p3_devoir`,
+    statement: r`Solution S₁ : elle est bleue ; avec le nitrate d’argent, il se forme un précipité blanc qui noircit à la lumière. Solution S₂ : elle est incolore et donne une flamme violette ; quand on ajoute de l’acide chlorhydrique, une effervescence se produit et le gaz dégagé trouble l’eau de chaux.`,
+    questions: [
+      {
+        ask: r`Quel anion met-on en évidence dans S₁ ? Écris l’équation de précipitation.`,
+        steps: [r`Le précipité blanc qui noircit à la lumière est du chlorure d’argent : ion chlorure Cl⁻.`, r`Ag⁺ + Cl⁻ → AgCl.`],
+        check: { options: ['Cl⁻ ; Ag⁺ + Cl⁻ → AgCl', 'SO₄²⁻ ; Ba²⁺ + SO₄²⁻ → BaSO₄', 'CO₃²⁻ ; Ag⁺ + CO₃²⁻ → AgCO₃', 'Cl⁻ ; Ag + Cl → AgCl₂'], correct: 0 },
+      },
+      {
+        ask: r`Quel est le soluté de S₁ ?`,
+        steps: [r`Couleur bleue : ions Cu²⁺ ; test au nitrate d’argent : ions Cl⁻.`, r`Électroneutralité : $1$ Cu²⁺ pour $2$ Cl⁻ : chlorure de cuivre II CuCl₂.`],
+        check: { options: ['CuCl₂', 'CuSO₄', 'CuCl', 'NaCl'], correct: 0 },
+      },
+      {
+        ask: r`Quel gaz se dégage avec S₂ ? Quel ion révèle-t-il ?`,
+        steps: [r`Un gaz qui trouble l’eau de chaux est le dioxyde de carbone CO₂.`, r`L’effervescence avec un acide révèle l’ion carbonate CO₃²⁻.`],
+        check: { options: ['CO₂ ; ion carbonate CO₃²⁻', 'H₂ ; ion hydroxyde OH⁻', 'Cl₂ ; ion chlorure Cl⁻', 'O₂ ; ion sulfate SO₄²⁻'], correct: 0 },
+      },
+      {
+        ask: r`Quel est le soluté de S₂ ?`,
+        steps: [r`Flamme violette : ions K⁺ ; effervescence : ions CO₃²⁻.`, r`$2$ K⁺ pour $1$ CO₃²⁻ : carbonate de potassium K₂CO₃.`],
+        check: { options: ['K₂CO₃', 'KCO₃', 'Na₂CO₃', 'K₂SO₄'], correct: 0 },
       },
     ],
   },
