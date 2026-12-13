@@ -921,15 +921,10 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_numerique_l05_limites_continuite_p04_q6",
             "type": "mcq",
-            "prompt": "La fonction $f$ est définie par $f(x) = x^2$ si $x \\leq 3$ et $f(x) = 2x + 1$ si $x > 3$. Pour calculer sa limite à droite en $3$, quelle expression utilise-t-on ?",
-            "options": [
-              "$x^2$",
-              "$x + 3$",
-              "$2x + 1$",
-              "Aucune, la limite n’existe jamais"
-            ],
+            "prompt": "La fonction $f$ est définie par $f(x) = 3x - 1$ si $x < 2$ et $f(x) = x^2 + 1$ si $x \\geq 2$. Pour calculer sa limite à gauche en $2$, quelle expression utilise-t-on ?",
+            "options": ["$x^2 + 1$","$x - 2$","$3x - 1$","Aucune, la limite n’existe jamais"],
             "correctAnswerIndex": 2,
-            "explanation": "À droite de $3$, c’est-à-dire pour $x > 3$, la fonction est définie par $2x + 1$."
+            "explanation": "À gauche de $2$, c’est-à-dire pour $x < 2$, la fonction est définie par $3x - 1$."
           }
         },
         {
@@ -1019,15 +1014,10 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p04_q6",
           "type": "mcq",
-          "prompt": "La fonction $f$ est définie par $f(x) = x^2$ si $x \\leq 3$ et $f(x) = 2x + 1$ si $x > 3$. Pour calculer sa limite à droite en $3$, quelle expression utilise-t-on ?",
-          "options": [
-            "$x^2$",
-            "$x + 3$",
-            "$2x + 1$",
-            "Aucune, la limite n’existe jamais"
-          ],
+          "prompt": "La fonction $f$ est définie par $f(x) = 3x - 1$ si $x < 2$ et $f(x) = x^2 + 1$ si $x \\geq 2$. Pour calculer sa limite à gauche en $2$, quelle expression utilise-t-on ?",
+          "options": ["$x^2 + 1$","$x - 2$","$3x - 1$","Aucune, la limite n’existe jamais"],
           "correctAnswerIndex": 2,
-          "explanation": "À droite de $3$, c’est-à-dire pour $x > 3$, la fonction est définie par $2x + 1$."
+          "explanation": "À gauche de $2$, c’est-à-dire pour $x < 2$, la fonction est définie par $3x - 1$."
         },
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p04_relier",
@@ -1450,10 +1440,10 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_numerique_l05_limites_continuite_p06_q6",
             "type": "fill_words",
-            "prompt": "La limite en $-2$ de $\\frac{x^2 - 4}{x + 2}$ vaut ___.",
-            "options": ["$-4$","$0$","$-2$","$4$"],
+            "prompt": "La limite en $3$ de $\\frac{x^2 - 9}{x - 3}$ vaut ___.",
+            "options": ["$6$","$0$","$3$","$-6$"],
             "correctAnswerIndex": 0,
-            "explanation": "$x^2 - 4 = (x - 2)(x + 2)$ ; après simplification il reste $x - 2$, qui tend vers $-2 - 2 = -4$."
+            "explanation": "$x^2 - 9 = (x - 3)(x + 3)$ ; après simplification il reste $x + 3$, qui tend vers $3 + 3 = 6$."
           }
         },
         {
@@ -1569,10 +1559,10 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p06_q6",
           "type": "fill_words",
-          "prompt": "La limite en $-2$ de $\\frac{x^2 - 4}{x + 2}$ vaut ___.",
-          "options": ["$-4$","$0$","$-2$","$4$"],
+          "prompt": "La limite en $3$ de $\\frac{x^2 - 9}{x - 3}$ vaut ___.",
+          "options": ["$6$","$0$","$3$","$-6$"],
           "correctAnswerIndex": 0,
-          "explanation": "$x^2 - 4 = (x - 2)(x + 2)$ ; après simplification il reste $x - 2$, qui tend vers $-2 - 2 = -4$."
+          "explanation": "$x^2 - 9 = (x - 3)(x + 3)$ ; après simplification il reste $x + 3$, qui tend vers $3 + 3 = 6$."
         },
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p06_q7",
@@ -1667,15 +1657,10 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_numerique_l05_limites_continuite_p07_q2",
             "type": "mcq",
-            "prompt": "Un coût de communication vaut $f(x) = 150x$ pour $0 \\leq x \\leq 5$ et $f(x) = 750$ pour $5 < x < 10$. Que vaut la limite de $f$ à gauche en $5$ ?",
-            "options": [
-              "$750$",
-              "$500$",
-              "$150$",
-              "$1000$"
-            ],
+            "prompt": "Un coût de communication vaut $f(x) = 750$ pour $5 < x < 10$ et $f(x) = 100x$ pour $10 \\leq x \\leq 30$. Que vaut la limite de $f$ à droite en $10$ ?",
+            "options": ["$1000$","$750$","$100$","$1750$"],
             "correctAnswerIndex": 0,
-            "explanation": "On calcule $\\lim_{x \\to 5, x < 5} (150x) = 750$."
+            "explanation": "À droite de $10$, on utilise $100x$ : la limite vaut $100 \\times 10 = 1000$."
           }
         },
         {
@@ -1720,15 +1705,10 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_numerique_l05_limites_continuite_p07_q5",
             "type": "mcq",
-            "prompt": "Un coût de communication vaut $f(x) = 3000 + 50(x - 30)$ pour $x > 30$. Que vaut la limite de $f$ à droite en $30$ ?",
-            "options": [
-              "$3050$",
-              "$3000$",
-              "$3500$",
-              "$2950$"
-            ],
+            "prompt": "Un coût de communication vaut $f(x) = 3000 + 50(x - 30)$ pour $x > 30$. Que vaut $f(40)$, le coût d'une communication de $40$ minutes ?",
+            "options": ["$3050$","$3500$","$5000$","$2000$"],
             "correctAnswerIndex": 1,
-            "explanation": "On calcule $3000 + 50 \\times (30 - 30) = 3000$ : la limite à droite vaut $3000$."
+            "explanation": "$f(40) = 3000 + 50 \\times (40 - 30) = 3000 + 500 = 3500$ francs CFA."
           }
         },
         {
@@ -1797,15 +1777,10 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p07_q2",
           "type": "mcq",
-          "prompt": "Un coût de communication vaut $f(x) = 150x$ pour $0 \\leq x \\leq 5$ et $f(x) = 750$ pour $5 < x < 10$. Que vaut la limite de $f$ à gauche en $5$ ?",
-          "options": [
-            "$750$",
-            "$500$",
-            "$150$",
-            "$1000$"
-          ],
+          "prompt": "Un coût de communication vaut $f(x) = 750$ pour $5 < x < 10$ et $f(x) = 100x$ pour $10 \\leq x \\leq 30$. Que vaut la limite de $f$ à droite en $10$ ?",
+          "options": ["$1000$","$750$","$100$","$1750$"],
           "correctAnswerIndex": 0,
-          "explanation": "On calcule $\\lim_{x \\to 5, x < 5} (150x) = 750$."
+          "explanation": "À droite de $10$, on utilise $100x$ : la limite vaut $100 \\times 10 = 1000$."
         },
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p07_q3",
@@ -1826,15 +1801,10 @@ export const MATHS_1ERE_C_L05_LIMITES_CONTINUITE: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p07_q5",
           "type": "mcq",
-          "prompt": "Un coût de communication vaut $f(x) = 3000 + 50(x - 30)$ pour $x > 30$. Que vaut la limite de $f$ à droite en $30$ ?",
-          "options": [
-            "$3050$",
-            "$3000$",
-            "$3500$",
-            "$2950$"
-          ],
+          "prompt": "Un coût de communication vaut $f(x) = 3000 + 50(x - 30)$ pour $x > 30$. Que vaut $f(40)$, le coût d'une communication de $40$ minutes ?",
+          "options": ["$3050$","$3500$","$5000$","$2000$"],
           "correctAnswerIndex": 1,
-          "explanation": "On calcule $3000 + 50 \\times (30 - 30) = 3000$ : la limite à droite vaut $3000$."
+          "explanation": "$f(40) = 3000 + 50 \\times (40 - 30) = 3000 + 500 = 3500$ francs CFA."
         },
         {
           "id": "premiere_c_maths_numerique_l05_limites_continuite_p07_q6",

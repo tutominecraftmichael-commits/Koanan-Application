@@ -1283,14 +1283,10 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_physique_l05_lentilles_minces_p05_q5",
             "type": "fill_words",
-            "prompt": "Un objet est à 50 cm devant une lentille convergente de distance focale 20 cm (OA = −50 cm, OF’ = +20 cm). L’image se forme à OA’ ≈ ___ cm.",
-            "options": [
-              "+33",
-              "−33",
-              "+20"
-            ],
+            "prompt": "Un objet est à 30 cm devant une lentille convergente de distance focale 10 cm (OA = −30 cm, OF’ = +10 cm). L’image se forme à OA’ = ___ cm.",
+            "options": ["+15","−15","+10"],
             "correctAnswerIndex": 0,
-            "explanation": "1/OA’ = 1/20 + 1/(−50) = 3/100, donc OA’ ≈ +33 cm."
+            "explanation": "1/OA’ = 1/10 + 1/(−30) = 3/30 − 1/30 = 2/30 = 1/15, donc OA’ = +15 cm."
           }
         },
         {
@@ -1400,14 +1396,10 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p05_q5",
           "type": "fill_words",
-          "prompt": "Un objet est à 50 cm devant une lentille convergente de distance focale 20 cm (OA = −50 cm, OF’ = +20 cm). L’image se forme à OA’ ≈ ___ cm.",
-          "options": [
-            "+33",
-            "−33",
-            "+20"
-          ],
+          "prompt": "Un objet est à 30 cm devant une lentille convergente de distance focale 10 cm (OA = −30 cm, OF’ = +10 cm). L’image se forme à OA’ = ___ cm.",
+          "options": ["+15","−15","+10"],
           "correctAnswerIndex": 0,
-          "explanation": "1/OA’ = 1/20 + 1/(−50) = 3/100, donc OA’ ≈ +33 cm."
+          "explanation": "1/OA’ = 1/10 + 1/(−30) = 3/30 − 1/30 = 2/30 = 1/15, donc OA’ = +15 cm."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p05_q6",
@@ -1503,14 +1495,10 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_physique_l05_lentilles_minces_p06_q2",
             "type": "fill_words",
-            "prompt": "Une lentille de distance focale +20 cm a une vergence de ___ δ.",
-            "options": [
-              "+5",
-              "−5",
-              "+20"
-            ],
+            "prompt": "Une lentille de distance focale +25 cm a une vergence de ___ δ.",
+            "options": ["+4","−4","+25"],
             "correctAnswerIndex": 0,
-            "explanation": "C = 1 / 0,20 = +5 δ."
+            "explanation": "C = 1 / 0,25 = +4 δ."
           }
         },
         {
@@ -1644,14 +1632,10 @@ export const PHYSIQUE_1ERE_CD_L05_LENTILLES_MINCES: CurriculumChapter = {
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p06_q2",
           "type": "fill_words",
-          "prompt": "Une lentille de distance focale +20 cm a une vergence de ___ δ.",
-          "options": [
-            "+5",
-            "−5",
-            "+20"
-          ],
+          "prompt": "Une lentille de distance focale +25 cm a une vergence de ___ δ.",
+          "options": ["+4","−4","+25"],
           "correctAnswerIndex": 0,
-          "explanation": "C = 1 / 0,20 = +5 δ."
+          "explanation": "C = 1 / 0,25 = +4 δ."
         },
         {
           "id": "premiere_c_physique_l05_lentilles_minces_p06_q3",

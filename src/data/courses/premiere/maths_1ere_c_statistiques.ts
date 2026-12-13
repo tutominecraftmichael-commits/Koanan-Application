@@ -398,15 +398,10 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_numerique_l17_statistiques_p02_q5",
             "type": "mcq",
-            "prompt": "Pour $90$ coopératives, la somme des produits des effectifs par les centres vaut $5037{,}5$. La production moyenne est environ :",
-            "options": [
-              "$60{,}5$ tonnes",
-              "$90$ tonnes",
-              "$50$ tonnes",
-              "$55{,}97$ tonnes"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "On divise la somme des produits, $5037{,}5$, par l’effectif total $90$ : on obtient environ $55{,}97$."
+            "prompt": "Pour $60$ coopératives, la somme des produits des effectifs par les centres des classes vaut $2\\ 610$. La production moyenne est de :",
+            "options": ["$43{,}5$ tonnes","$60$ tonnes","$26{,}1$ tonnes","$4{,}35$ tonnes"],
+            "correctAnswerIndex": 0,
+            "explanation": "On divise la somme des produits, $2\\ 610$, par l’effectif total $60$ : on obtient $43{,}5$ tonnes."
           }
         },
         {
@@ -504,15 +499,10 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p02_q5",
           "type": "mcq",
-          "prompt": "Pour $90$ coopératives, la somme des produits des effectifs par les centres vaut $5037{,}5$. La production moyenne est environ :",
-          "options": [
-            "$60{,}5$ tonnes",
-            "$90$ tonnes",
-            "$50$ tonnes",
-            "$55{,}97$ tonnes"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "On divise la somme des produits, $5037{,}5$, par l’effectif total $90$ : on obtient environ $55{,}97$."
+          "prompt": "Pour $60$ coopératives, la somme des produits des effectifs par les centres des classes vaut $2\\ 610$. La production moyenne est de :",
+          "options": ["$43{,}5$ tonnes","$60$ tonnes","$26{,}1$ tonnes","$4{,}35$ tonnes"],
+          "correctAnswerIndex": 0,
+          "explanation": "On divise la somme des produits, $2\\ 610$, par l’effectif total $60$ : on obtient $43{,}5$ tonnes."
         },
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p02_q6",
@@ -900,10 +890,10 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_numerique_l17_statistiques_p04_q4",
             "type": "fill_words",
-            "prompt": "Une classe va de $6$ à $8$ et a une fréquence de $0{,}15$. Sa densité vaut ___.",
-            "options": ["$0{,}075$","$0{,}15$","$0{,}3$","$0{,}25$"],
+            "prompt": "Une classe va de $10$ à $15$ et a une fréquence de $0{,}20$. Sa densité vaut ___.",
+            "options": ["$0{,}04$","$0{,}2$","$1$","$0{,}4$"],
             "correctAnswerIndex": 0,
-            "explanation": "L'amplitude vaut $8 - 6 = 2$ : densité $= \\frac{0{,}15}{2} = 0{,}075$."
+            "explanation": "L'amplitude vaut $15 - 10 = 5$ : densité $= \\frac{0{,}20}{5} = 0{,}04$."
           }
         },
         {
@@ -1014,10 +1004,10 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p04_q4",
           "type": "fill_words",
-          "prompt": "Une classe va de $6$ à $8$ et a une fréquence de $0{,}15$. Sa densité vaut ___.",
-          "options": ["$0{,}075$","$0{,}15$","$0{,}3$","$0{,}25$"],
+          "prompt": "Une classe va de $10$ à $15$ et a une fréquence de $0{,}20$. Sa densité vaut ___.",
+          "options": ["$0{,}04$","$0{,}2$","$1$","$0{,}4$"],
           "correctAnswerIndex": 0,
-          "explanation": "L'amplitude vaut $8 - 6 = 2$ : densité $= \\frac{0{,}15}{2} = 0{,}075$."
+          "explanation": "L'amplitude vaut $15 - 10 = 5$ : densité $= \\frac{0{,}20}{5} = 0{,}04$."
         },
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p04_q5",
@@ -1159,10 +1149,10 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_numerique_l17_statistiques_p05_q3",
             "type": "fill_words",
-            "prompt": "Pour $125$ élèves, la somme des produits des effectifs par les centres des classes vaut $4980$. Le temps de sport moyen est de ___ minutes.",
-            "options": ["$39{,}84$","$31{,}44$","$49{,}80$","$125$"],
+            "prompt": "Pour $80$ élèves, la somme des produits des effectifs par les centres des classes vaut $3\\ 320$. Le temps de sport moyen est de ___ minutes.",
+            "options": ["$41{,}5$","$33{,}2$","$80$","$415$"],
             "correctAnswerIndex": 0,
-            "explanation": "Moyenne $= \\frac{4980}{125} = 39{,}84$ minutes."
+            "explanation": "Moyenne $= \\frac{3\\ 320}{80} = 41{,}5$ minutes."
           }
         },
         {
@@ -1285,10 +1275,10 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p05_q3",
           "type": "fill_words",
-          "prompt": "Pour $125$ élèves, la somme des produits des effectifs par les centres des classes vaut $4980$. Le temps de sport moyen est de ___ minutes.",
-          "options": ["$39{,}84$","$31{,}44$","$49{,}80$","$125$"],
+          "prompt": "Pour $80$ élèves, la somme des produits des effectifs par les centres des classes vaut $3\\ 320$. Le temps de sport moyen est de ___ minutes.",
+          "options": ["$41{,}5$","$33{,}2$","$80$","$415$"],
           "correctAnswerIndex": 0,
-          "explanation": "Moyenne $= \\frac{4980}{125} = 39{,}84$ minutes."
+          "explanation": "Moyenne $= \\frac{3\\ 320}{80} = 41{,}5$ minutes."
         },
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p05_q4",
@@ -1403,15 +1393,10 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_numerique_l17_statistiques_p06_q2",
             "type": "mcq",
-            "prompt": "Pour $125$ élèves, la somme des produits des effectifs par les valeurs absolues des écarts à la moyenne vaut $2895{,}68$. L’écart absolu moyen vaut environ :",
-            "options": [
-              "$39{,}84$ minutes",
-              "$23{,}17$ minutes",
-              "$988{,}77$ minutes",
-              "$31{,}44$ minutes"
-            ],
+            "prompt": "Pour $80$ élèves, la somme des produits des effectifs par les valeurs absolues des écarts à la moyenne vaut $1\\ 560$. L’écart absolu moyen vaut :",
+            "options": ["$41{,}5$ minutes","$19{,}5$ minutes","$156$ minutes","$15{,}6$ minutes"],
             "correctAnswerIndex": 1,
-            "explanation": "On divise la somme pondérée $2895{,}68$ par l’effectif total $125$ : on obtient environ $23{,}17$."
+            "explanation": "On divise la somme pondérée $1\\ 560$ par l’effectif total $80$ : on obtient $19{,}5$ minutes."
           }
         },
         {
@@ -1486,10 +1471,10 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_numerique_l17_statistiques_p06_q6",
             "type": "fill_words",
-            "prompt": "Une série a pour premier quartile environ $17{,}86$ minutes et pour troisième quartile environ $51{,}83$ minutes. Son écart interquartile vaut environ ___ minutes.",
-            "options": ["$33{,}97$","$17{,}86$","$51{,}83$","$69{,}69$"],
+            "prompt": "Une série a pour premier quartile $22{,}4$ minutes et pour troisième quartile $58{,}1$ minutes. Son écart interquartile vaut ___ minutes.",
+            "options": ["$35{,}7$","$22{,}4$","$58{,}1$","$80{,}5$"],
             "correctAnswerIndex": 0,
-            "explanation": "$Q_3 - Q_1 \\approx 51{,}83 - 17{,}86 = 33{,}97$ minutes."
+            "explanation": "$Q_3 - Q_1 = 58{,}1 - 22{,}4 = 35{,}7$ minutes."
           }
         },
         {
@@ -1537,15 +1522,10 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p06_q2",
           "type": "mcq",
-          "prompt": "Pour $125$ élèves, la somme des produits des effectifs par les valeurs absolues des écarts à la moyenne vaut $2895{,}68$. L’écart absolu moyen vaut environ :",
-          "options": [
-            "$39{,}84$ minutes",
-            "$23{,}17$ minutes",
-            "$988{,}77$ minutes",
-            "$31{,}44$ minutes"
-          ],
+          "prompt": "Pour $80$ élèves, la somme des produits des effectifs par les valeurs absolues des écarts à la moyenne vaut $1\\ 560$. L’écart absolu moyen vaut :",
+          "options": ["$41{,}5$ minutes","$19{,}5$ minutes","$156$ minutes","$15{,}6$ minutes"],
           "correctAnswerIndex": 1,
-          "explanation": "On divise la somme pondérée $2895{,}68$ par l’effectif total $125$ : on obtient environ $23{,}17$."
+          "explanation": "On divise la somme pondérée $1\\ 560$ par l’effectif total $80$ : on obtient $19{,}5$ minutes."
         },
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p06_q3",
@@ -1584,10 +1564,10 @@ export const MATHS_1ERE_C_L17_STATISTIQUES: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p06_q6",
           "type": "fill_words",
-          "prompt": "Une série a pour premier quartile environ $17{,}86$ minutes et pour troisième quartile environ $51{,}83$ minutes. Son écart interquartile vaut environ ___ minutes.",
-          "options": ["$33{,}97$","$17{,}86$","$51{,}83$","$69{,}69$"],
+          "prompt": "Une série a pour premier quartile $22{,}4$ minutes et pour troisième quartile $58{,}1$ minutes. Son écart interquartile vaut ___ minutes.",
+          "options": ["$35{,}7$","$22{,}4$","$58{,}1$","$80{,}5$"],
           "correctAnswerIndex": 0,
-          "explanation": "$Q_3 - Q_1 \\approx 51{,}83 - 17{,}86 = 33{,}97$ minutes."
+          "explanation": "$Q_3 - Q_1 = 58{,}1 - 22{,}4 = 35{,}7$ minutes."
         },
         {
           "id": "premiere_c_maths_numerique_l17_statistiques_p06_relier",

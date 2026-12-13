@@ -132,14 +132,10 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p01_q5",
             "type": "fill_words",
-            "prompt": "Un rayon arrive sur un miroir plan avec une incidence de 45° : l’angle de réflexion vaut ___°.",
-            "options": [
-              "45",
-              "90",
-              "0"
-            ],
+            "prompt": "Un rayon arrive sur un miroir plan avec une incidence de 35° : l’angle de réflexion vaut ___°.",
+            "options": ["35","55","70"],
             "correctAnswerIndex": 0,
-            "explanation": "L’angle de réflexion est égal à l’angle d’incidence."
+            "explanation": "L’angle de réflexion est égal à l’angle d’incidence : 35°."
           }
         },
         {
@@ -152,14 +148,10 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p01_q6",
             "type": "fill_words",
-            "prompt": "Un rayon fait un angle de 30° avec la surface d’un miroir : son angle d’incidence vaut ___°.",
-            "options": [
-              "60",
-              "30",
-              "90"
-            ],
+            "prompt": "Un rayon fait un angle de 25° avec la surface d’un miroir : son angle d’incidence vaut ___°.",
+            "options": ["65","25","90"],
             "correctAnswerIndex": 0,
-            "explanation": "L’incidence se mesure par rapport à la normale : 90° − 30° = 60°."
+            "explanation": "L’incidence se mesure par rapport à la normale : 90° − 25° = 65°."
           }
         },
         {
@@ -249,26 +241,18 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p01_q5",
           "type": "fill_words",
-          "prompt": "Un rayon arrive sur un miroir plan avec une incidence de 45° : l’angle de réflexion vaut ___°.",
-          "options": [
-            "45",
-            "90",
-            "0"
-          ],
+          "prompt": "Un rayon arrive sur un miroir plan avec une incidence de 35° : l’angle de réflexion vaut ___°.",
+          "options": ["35","55","70"],
           "correctAnswerIndex": 0,
-          "explanation": "L’angle de réflexion est égal à l’angle d’incidence."
+          "explanation": "L’angle de réflexion est égal à l’angle d’incidence : 35°."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p01_q6",
           "type": "fill_words",
-          "prompt": "Un rayon fait un angle de 30° avec la surface d’un miroir : son angle d’incidence vaut ___°.",
-          "options": [
-            "60",
-            "30",
-            "90"
-          ],
+          "prompt": "Un rayon fait un angle de 25° avec la surface d’un miroir : son angle d’incidence vaut ___°.",
+          "options": ["65","25","90"],
           "correctAnswerIndex": 0,
-          "explanation": "L’incidence se mesure par rapport à la normale : 90° − 30° = 60°."
+          "explanation": "L’incidence se mesure par rapport à la normale : 90° − 25° = 65°."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p01_relier",
@@ -392,15 +376,10 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p02_q4",
             "type": "mcq",
-            "prompt": "Dans une expérience air-verre (verre d'indice $1{,}5$), on mesure : $30°$ donne $19{,}5°$ ; $40°$ donne $25{,}5°$ ; $50°$ donne $31°$. Pour une incidence de $50°$, l'angle de réfraction vaut :",
-            "options": [
-              "$50°$",
-              "$75°$",
-              "$0°$",
-              "$31°$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "La mesure donne $i_2 = 31°$, inférieur à $i_1 = 50°$ : le verre est plus réfringent que l'air, le rayon se rapproche de la normale."
+            "prompt": "Un rayon passe de l'air ($n_1 = 1$) dans un verre d'indice $1{,}5$ sous une incidence de $60°$. L'angle de réfraction vaut environ :",
+            "options": ["$60°$","$35{,}3°$","$90°$","$40°$"],
+            "correctAnswerIndex": 1,
+            "explanation": "$\\sin i_2 = \\frac{\\sin 60°}{1{,}5} \\approx 0{,}577$, donc $i_2 \\approx 35{,}3°$ : le rayon se rapproche de la normale."
           }
         },
         {
@@ -517,15 +496,10 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p02_q4",
           "type": "mcq",
-          "prompt": "Dans une expérience air-verre (verre d'indice $1{,}5$), on mesure : $30°$ donne $19{,}5°$ ; $40°$ donne $25{,}5°$ ; $50°$ donne $31°$. Pour une incidence de $50°$, l'angle de réfraction vaut :",
-          "options": [
-            "$50°$",
-            "$75°$",
-            "$0°$",
-            "$31°$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "La mesure donne $i_2 = 31°$, inférieur à $i_1 = 50°$ : le verre est plus réfringent que l'air, le rayon se rapproche de la normale."
+          "prompt": "Un rayon passe de l'air ($n_1 = 1$) dans un verre d'indice $1{,}5$ sous une incidence de $60°$. L'angle de réfraction vaut environ :",
+          "options": ["$60°$","$35{,}3°$","$90°$","$40°$"],
+          "correctAnswerIndex": 1,
+          "explanation": "$\\sin i_2 = \\frac{\\sin 60°}{1{,}5} \\approx 0{,}577$, donc $i_2 \\approx 35{,}3°$ : le rayon se rapproche de la normale."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p02_q5",
@@ -954,15 +928,10 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_physique_l13_reflexion_refraction_p04_q4",
             "type": "mcq",
-            "prompt": "L'angle de réfraction d'un rayon arrivant de l'air sur l'eau sous $45°$ vaut environ :",
-            "options": [
-              "$45°$",
-              "$40°$",
-              "$58{,}7°$",
-              "$32{,}1°$"
-            ],
+            "prompt": "L'angle de réfraction d'un rayon arrivant de l'air sur l'eau ($n_2 = 1{,}33$) sous $30°$ vaut environ :",
+            "options": ["$30°$","$40°$","$41{,}7°$","$22{,}1°$"],
             "correctAnswerIndex": 3,
-            "explanation": "$\\sin i_2 = \\frac{\\sin 45°}{1{,}33} \\approx 0{,}532$, donc $i_2 \\approx 32{,}1°$ ; la valeur $40°$ correspondrait à une incidence de $60°$, pas de $45°$."
+            "explanation": "$\\sin i_2 = \\frac{\\sin 30°}{1{,}33} \\approx 0{,}376$, donc $i_2 \\approx 22{,}1°$."
           }
         },
         {
@@ -1079,15 +1048,10 @@ export const PHYSIQUE_1ERE_CD_L13_REFLEXION_REFRACTION: CurriculumChapter = {
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p04_q4",
           "type": "mcq",
-          "prompt": "L'angle de réfraction d'un rayon arrivant de l'air sur l'eau sous $45°$ vaut environ :",
-          "options": [
-            "$45°$",
-            "$40°$",
-            "$58{,}7°$",
-            "$32{,}1°$"
-          ],
+          "prompt": "L'angle de réfraction d'un rayon arrivant de l'air sur l'eau ($n_2 = 1{,}33$) sous $30°$ vaut environ :",
+          "options": ["$30°$","$40°$","$41{,}7°$","$22{,}1°$"],
           "correctAnswerIndex": 3,
-          "explanation": "$\\sin i_2 = \\frac{\\sin 45°}{1{,}33} \\approx 0{,}532$, donc $i_2 \\approx 32{,}1°$ ; la valeur $40°$ correspondrait à une incidence de $60°$, pas de $45°$."
+          "explanation": "$\\sin i_2 = \\frac{\\sin 30°}{1{,}33} \\approx 0{,}376$, donc $i_2 \\approx 22{,}1°$."
         },
         {
           "id": "premiere_c_physique_l13_reflexion_refraction_p04_q5",

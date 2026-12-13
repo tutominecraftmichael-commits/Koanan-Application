@@ -101,10 +101,10 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_numerique_l02_denombrement_p01_q4",
             "type": "fill_words",
-            "prompt": "Sur $25$ élèves, $15$ jouent au handball, $10$ au basketball et $5$ pratiquent les deux sports. Le nombre d'élèves pratiquant au moins un des deux sports est ___.",
-            "options": ["$20$","$25$","$30$","$15$"],
+            "prompt": "Sur $30$ élèves, $18$ jouent au football, $12$ au volley-ball et $7$ pratiquent les deux sports. Le nombre d'élèves pratiquant au moins un des deux sports est ___.",
+            "options": ["$23$","$30$","$37$","$18$"],
             "correctAnswerIndex": 0,
-            "explanation": "$15 + 10 - 5 = 20$ élèves."
+            "explanation": "$18 + 12 - 7 = 23$ élèves."
           }
         },
         {
@@ -215,10 +215,10 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p01_q4",
           "type": "fill_words",
-          "prompt": "Sur $25$ élèves, $15$ jouent au handball, $10$ au basketball et $5$ pratiquent les deux sports. Le nombre d'élèves pratiquant au moins un des deux sports est ___.",
-          "options": ["$20$","$25$","$30$","$15$"],
+          "prompt": "Sur $30$ élèves, $18$ jouent au football, $12$ au volley-ball et $7$ pratiquent les deux sports. Le nombre d'élèves pratiquant au moins un des deux sports est ___.",
+          "options": ["$23$","$30$","$37$","$18$"],
           "correctAnswerIndex": 0,
-          "explanation": "$15 + 10 - 5 = 20$ élèves."
+          "explanation": "$18 + 12 - 7 = 23$ élèves."
         },
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p01_q5",
@@ -307,15 +307,10 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_numerique_l02_denombrement_p02_q1",
             "type": "mcq",
-            "prompt": "Pour $E = \\{0 ; 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8 ; 9\\}$ et $A = \\{0 ; 2 ; 4 ; 6 ; 8\\}$, quel est le complémentaire de $A$ ?",
-            "options": [
-              "$\\{0 ; 2 ; 4 ; 6 ; 8\\}$",
-              "$\\{1 ; 3 ; 5 ; 7 ; 9\\}$",
-              "$\\{1 ; 2 ; 3\\}$",
-              "$\\emptyset$"
-            ],
+            "prompt": "Pour $E = \\{0 ; 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8 ; 9\\}$ et $A = \\{0 ; 3 ; 6 ; 9\\}$, quel est le complémentaire de $A$ ?",
+            "options": ["$\\{0 ; 3 ; 6 ; 9\\}$","$\\{1 ; 2 ; 4 ; 5 ; 7 ; 8\\}$","$\\{1 ; 3 ; 5 ; 7 ; 9\\}$","$\\emptyset$"],
             "correctAnswerIndex": 1,
-            "explanation": "On garde les éléments de $E$ absents de $A$ : les chiffres impairs."
+            "explanation": "On garde les éléments de $E$ absents de $A$ : $1$, $2$, $4$, $5$, $7$ et $8$."
           }
         },
         {
@@ -344,15 +339,10 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_numerique_l02_denombrement_p02_q3",
             "type": "mcq",
-            "prompt": "Si $B$ est le complémentaire de $A = \\{2 ; 3 ; 6\\}$ et $B = \\{t ; 4 ; v ; y\\}$, quel est l’ensemble $E$ ?",
-            "options": [
-              "$\\{2 ; 3 ; 6\\}$",
-              "$\\{t ; 4 ; v ; y\\}$",
-              "$\\{2 ; 3 ; 4 ; 6 ; t ; v ; y\\}$",
-              "$\\emptyset$"
-            ],
+            "prompt": "Si $B$ est le complémentaire de $A = \\{1 ; 5 ; 8\\}$ dans $E$ et $B = \\{a ; 3 ; b\\}$, quel est l’ensemble $E$ ?",
+            "options": ["$\\{1 ; 5 ; 8\\}$","$\\{a ; 3 ; b\\}$","$\\{1 ; 3 ; 5 ; 8 ; a ; b\\}$","$\\emptyset$"],
             "correctAnswerIndex": 2,
-            "explanation": "$E$ est la réunion de $A$ et de son complémentaire $B$."
+            "explanation": "$E$ est la réunion de $A$ et de son complémentaire $B$ : $E = \\{1 ; 3 ; 5 ; 8 ; a ; b\\}$."
           }
         },
         {
@@ -445,15 +435,10 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p02_q1",
           "type": "mcq",
-          "prompt": "Pour $E = \\{0 ; 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8 ; 9\\}$ et $A = \\{0 ; 2 ; 4 ; 6 ; 8\\}$, quel est le complémentaire de $A$ ?",
-          "options": [
-            "$\\{0 ; 2 ; 4 ; 6 ; 8\\}$",
-            "$\\{1 ; 3 ; 5 ; 7 ; 9\\}$",
-            "$\\{1 ; 2 ; 3\\}$",
-            "$\\emptyset$"
-          ],
+          "prompt": "Pour $E = \\{0 ; 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8 ; 9\\}$ et $A = \\{0 ; 3 ; 6 ; 9\\}$, quel est le complémentaire de $A$ ?",
+          "options": ["$\\{0 ; 3 ; 6 ; 9\\}$","$\\{1 ; 2 ; 4 ; 5 ; 7 ; 8\\}$","$\\{1 ; 3 ; 5 ; 7 ; 9\\}$","$\\emptyset$"],
           "correctAnswerIndex": 1,
-          "explanation": "On garde les éléments de $E$ absents de $A$ : les chiffres impairs."
+          "explanation": "On garde les éléments de $E$ absents de $A$ : $1$, $2$, $4$, $5$, $7$ et $8$."
         },
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p02_q2",
@@ -466,15 +451,10 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p02_q3",
           "type": "mcq",
-          "prompt": "Si $B$ est le complémentaire de $A = \\{2 ; 3 ; 6\\}$ et $B = \\{t ; 4 ; v ; y\\}$, quel est l’ensemble $E$ ?",
-          "options": [
-            "$\\{2 ; 3 ; 6\\}$",
-            "$\\{t ; 4 ; v ; y\\}$",
-            "$\\{2 ; 3 ; 4 ; 6 ; t ; v ; y\\}$",
-            "$\\emptyset$"
-          ],
+          "prompt": "Si $B$ est le complémentaire de $A = \\{1 ; 5 ; 8\\}$ dans $E$ et $B = \\{a ; 3 ; b\\}$, quel est l’ensemble $E$ ?",
+          "options": ["$\\{1 ; 5 ; 8\\}$","$\\{a ; 3 ; b\\}$","$\\{1 ; 3 ; 5 ; 8 ; a ; b\\}$","$\\emptyset$"],
           "correctAnswerIndex": 2,
-          "explanation": "$E$ est la réunion de $A$ et de son complémentaire $B$."
+          "explanation": "$E$ est la réunion de $A$ et de son complémentaire $B$ : $E = \\{1 ; 3 ; 5 ; 8 ; a ; b\\}$."
         },
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p02_q4",
@@ -613,10 +593,10 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_numerique_l02_denombrement_p03_q3",
             "type": "fill_words",
-            "prompt": "Pour $A = \\{1 ; 2 ; 3\\}$ et $B = \\{a ; b ; c ; d\\}$, le cardinal de $A \\times B$ vaut ___.",
-            "options": ["$12$","$7$","$34$","$3$"],
+            "prompt": "Pour $A = \\{1 ; 2 ; 3 ; 4 ; 5\\}$ et $B = \\{x ; y\\}$, le cardinal de $A \\times B$ vaut ___.",
+            "options": ["$10$","$7$","$25$","$5$"],
             "correctAnswerIndex": 0,
-            "explanation": "$Card(A \\times B) = Card(A) \\times Card(B) = 3 \\times 4 = 12$."
+            "explanation": "$Card(A \\times B) = Card(A) \\times Card(B) = 5 \\times 2 = 10$."
           }
         },
         {
@@ -735,10 +715,10 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p03_q3",
           "type": "fill_words",
-          "prompt": "Pour $A = \\{1 ; 2 ; 3\\}$ et $B = \\{a ; b ; c ; d\\}$, le cardinal de $A \\times B$ vaut ___.",
-          "options": ["$12$","$7$","$34$","$3$"],
+          "prompt": "Pour $A = \\{1 ; 2 ; 3 ; 4 ; 5\\}$ et $B = \\{x ; y\\}$, le cardinal de $A \\times B$ vaut ___.",
+          "options": ["$10$","$7$","$25$","$5$"],
           "correctAnswerIndex": 0,
-          "explanation": "$Card(A \\times B) = Card(A) \\times Card(B) = 3 \\times 4 = 12$."
+          "explanation": "$Card(A \\times B) = Card(A) \\times Card(B) = 5 \\times 2 = 10$."
         },
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p03_q4",
@@ -899,15 +879,10 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_numerique_l02_denombrement_p04_q5",
             "type": "mcq",
-            "prompt": "Avec $E = \\{0 ; 5 ; 6\\}$, lequel de ces triplets est un élément de $E^3$ ?",
-            "options": [
-              "$(0 ; 0 ; 1)$",
-              "$(0 ; 5 ; 6)$",
-              "$(1 ; 5 ; 6)$",
-              "$(0 ; 1 ; 6)$"
-            ],
+            "prompt": "Avec $E = \\{2 ; 4 ; 7\\}$, lequel de ces triplets est un élément de $E^3$ ?",
+            "options": ["$(2 ; 3 ; 4)$","$(7 ; 2 ; 7)$","$(1 ; 4 ; 7)$","$(2 ; 4 ; 8)$"],
             "correctAnswerIndex": 1,
-            "explanation": "Toutes ses composantes sont dans $E$ ; les autres contiennent $1$, qui n’y est pas."
+            "explanation": "Toutes ses composantes sont dans $E$ (la répétition est permise) ; les autres contiennent $3$, $1$ ou $8$, qui n’y sont pas."
           }
         },
         {
@@ -1005,15 +980,10 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p04_q5",
           "type": "mcq",
-          "prompt": "Avec $E = \\{0 ; 5 ; 6\\}$, lequel de ces triplets est un élément de $E^3$ ?",
-          "options": [
-            "$(0 ; 0 ; 1)$",
-            "$(0 ; 5 ; 6)$",
-            "$(1 ; 5 ; 6)$",
-            "$(0 ; 1 ; 6)$"
-          ],
+          "prompt": "Avec $E = \\{2 ; 4 ; 7\\}$, lequel de ces triplets est un élément de $E^3$ ?",
+          "options": ["$(2 ; 3 ; 4)$","$(7 ; 2 ; 7)$","$(1 ; 4 ; 7)$","$(2 ; 4 ; 8)$"],
           "correctAnswerIndex": 1,
-          "explanation": "Toutes ses composantes sont dans $E$ ; les autres contiennent $1$, qui n’y est pas."
+          "explanation": "Toutes ses composantes sont dans $E$ (la répétition est permise) ; les autres contiennent $3$, $1$ ou $8$, qui n’y sont pas."
         },
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p04_q6",
@@ -1670,10 +1640,10 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_numerique_l02_denombrement_p07_q4",
             "type": "fill_words",
-            "prompt": "La valeur de $C_{11}^5$ est ___.",
-            "options": ["$462$","$231$","$55440$","$120$"],
+            "prompt": "La valeur de $C_{10}^3$ est ___.",
+            "options": ["$120$","$720$","$30$","$210$"],
             "correctAnswerIndex": 0,
-            "explanation": "$C_{11}^5 = \\frac{11!}{5! \\times 6!} = 462$."
+            "explanation": "$C_{10}^3 = \\frac{10 \\times 9 \\times 8}{3 \\times 2 \\times 1} = \\frac{720}{6} = 120$."
           }
         },
         {
@@ -1784,10 +1754,10 @@ export const MATHS_1ERE_D_L02_DENOMBREMENT: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p07_q4",
           "type": "fill_words",
-          "prompt": "La valeur de $C_{11}^5$ est ___.",
-          "options": ["$462$","$231$","$55440$","$120$"],
+          "prompt": "La valeur de $C_{10}^3$ est ___.",
+          "options": ["$120$","$720$","$30$","$210$"],
           "correctAnswerIndex": 0,
-          "explanation": "$C_{11}^5 = \\frac{11!}{5! \\times 6!} = 462$."
+          "explanation": "$C_{10}^3 = \\frac{10 \\times 9 \\times 8}{3 \\times 2 \\times 1} = \\frac{720}{6} = 120$."
         },
         {
           "id": "premiere_d_maths_numerique_l02_denombrement_p07_q5",

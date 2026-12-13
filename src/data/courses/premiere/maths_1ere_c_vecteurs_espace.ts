@@ -1192,15 +1192,10 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p05_q5",
             "type": "mcq",
-            "prompt": "Dans un cube $ABCDEFGH$ de côté $1$, on utilise le repère $(A ; \\overrightarrow{AB}, \\overrightarrow{AD}, \\overrightarrow{AE})$, dans lequel $C(1 ; 1 ; 0)$ et $G(1 ; 1 ; 1)$. Le point $K$ est le symétrique de $G$ par rapport à $C$. Quelles sont les coordonnées de $K$ ?",
-            "options": [
-              "Le triplet $(1 ; 1 ; -1)$",
-              "Le triplet $(1 ; -1 ; 1)$",
-              "Le triplet $(-1 ; 1 ; 1)$",
-              "Le triplet $(0 ; 1 ; 1)$"
-            ],
+            "prompt": "Dans un cube $ABCDEFGH$ de côté $1$, on utilise le repère $(A ; \\overrightarrow{AB}, \\overrightarrow{AD}, \\overrightarrow{AE})$, dans lequel $G(1 ; 1 ; 1)$. Le point $L$ est le symétrique de $A$ par rapport à $G$. Quelles sont les coordonnées de $L$ ?",
+            "options": ["Le triplet $(2 ; 2 ; 2)$","Le triplet $(1 ; 1 ; 1)$","Le triplet $(-1 ; -1 ; -1)$","Le triplet $(2 ; 2 ; 0)$"],
             "correctAnswerIndex": 0,
-            "explanation": "La décomposition du vecteur position de $K$ donne les coefficients $1$, $1$ et $-1$ dans l’ordre du repère choisi."
+            "explanation": "$G$ est le milieu de $[AL]$ : $L = 2G - A$, soit $(2 \\times 1 - 0 ; 2 \\times 1 - 0 ; 2 \\times 1 - 0) = (2 ; 2 ; 2)$."
           }
         },
         {
@@ -1302,15 +1297,10 @@ export const MATHS_1ERE_C_L16_VECTEURS_ESPACE: CurriculumChapter = {
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p05_q5",
           "type": "mcq",
-          "prompt": "Dans un cube $ABCDEFGH$ de côté $1$, on utilise le repère $(A ; \\overrightarrow{AB}, \\overrightarrow{AD}, \\overrightarrow{AE})$, dans lequel $C(1 ; 1 ; 0)$ et $G(1 ; 1 ; 1)$. Le point $K$ est le symétrique de $G$ par rapport à $C$. Quelles sont les coordonnées de $K$ ?",
-          "options": [
-            "Le triplet $(1 ; 1 ; -1)$",
-            "Le triplet $(1 ; -1 ; 1)$",
-            "Le triplet $(-1 ; 1 ; 1)$",
-            "Le triplet $(0 ; 1 ; 1)$"
-          ],
+          "prompt": "Dans un cube $ABCDEFGH$ de côté $1$, on utilise le repère $(A ; \\overrightarrow{AB}, \\overrightarrow{AD}, \\overrightarrow{AE})$, dans lequel $G(1 ; 1 ; 1)$. Le point $L$ est le symétrique de $A$ par rapport à $G$. Quelles sont les coordonnées de $L$ ?",
+          "options": ["Le triplet $(2 ; 2 ; 2)$","Le triplet $(1 ; 1 ; 1)$","Le triplet $(-1 ; -1 ; -1)$","Le triplet $(2 ; 2 ; 0)$"],
           "correctAnswerIndex": 0,
-          "explanation": "La décomposition du vecteur position de $K$ donne les coefficients $1$, $1$ et $-1$ dans l’ordre du repère choisi."
+          "explanation": "$G$ est le milieu de $[AL]$ : $L = 2G - A$, soit $(2 \\times 1 - 0 ; 2 \\times 1 - 0 ; 2 \\times 1 - 0) = (2 ; 2 ; 2)$."
         },
         {
           "id": "premiere_c_maths_geometrie_l16_vecteurs_espace_p05_q6",

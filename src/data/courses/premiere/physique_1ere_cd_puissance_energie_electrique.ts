@@ -712,15 +712,10 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
           "exercise": {
             "id": "premiere_c_physique_l03_puissance_energie_electrique_p03_q5",
             "type": "mcq",
-            "prompt": "Un récepteur de force contre électromotrice E' = 6 V et de résistance interne r' = 2 Ω est parcouru par I = 0,5 A. Son rendement vaut :",
-            "options": [
-              "86 %",
-              "50 %",
-              "100 %",
-              "14 %"
-            ],
+            "prompt": "Un récepteur de force contre électromotrice E' = 9 V et de résistance interne r' = 3 Ω est parcouru par I = 1 A. Son rendement vaut :",
+            "options": ["75 %","33 %","100 %","25 %"],
             "correctAnswerIndex": 0,
-            "explanation": "η = E' divisé par (E' + r'I) = 6 divisé par 7 ≈ 0,86, soit 86 %."
+            "explanation": "U = E' + r'I = 9 + 3 × 1 = 12 V, donc η = E' / U = 9 / 12 = 0,75, soit 75 %."
           }
         },
         {
@@ -733,15 +728,10 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
           "exercise": {
             "id": "premiere_c_physique_l03_puissance_energie_electrique_p03_q6",
             "type": "mcq",
-            "prompt": "L'énergie électrique reçue par le récepteur de l'activité pendant 30 s vaut :",
-            "options": [
-              "3,5 J",
-              "7 J",
-              "105 J",
-              "210 J"
-            ],
+            "prompt": "Un récepteur (E' = 9 V, r' = 3 Ω) est parcouru par I = 1 A pendant 20 s. L'énergie électrique qu'il reçoit vaut :",
+            "options": ["12 J","180 J","240 J","60 J"],
             "correctAnswerIndex": 2,
-            "explanation": "Er = (E' + r'I) × I × t = 7 × 0,5 × 30 = 105 J ; 3,5 W est la puissance reçue, pas l'énergie."
+            "explanation": "Er = (E' + r'I) × I × t = 12 × 1 × 20 = 240 J ; 12 W est la puissance reçue, pas l'énergie."
           }
         },
         {
@@ -829,28 +819,18 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
         {
           "id": "premiere_c_physique_l03_puissance_energie_electrique_p03_q5",
           "type": "mcq",
-          "prompt": "Un récepteur de force contre électromotrice E' = 6 V et de résistance interne r' = 2 Ω est parcouru par I = 0,5 A. Son rendement vaut :",
-          "options": [
-            "86 %",
-            "50 %",
-            "100 %",
-            "14 %"
-          ],
+          "prompt": "Un récepteur de force contre électromotrice E' = 9 V et de résistance interne r' = 3 Ω est parcouru par I = 1 A. Son rendement vaut :",
+          "options": ["75 %","33 %","100 %","25 %"],
           "correctAnswerIndex": 0,
-          "explanation": "η = E' divisé par (E' + r'I) = 6 divisé par 7 ≈ 0,86, soit 86 %."
+          "explanation": "U = E' + r'I = 9 + 3 × 1 = 12 V, donc η = E' / U = 9 / 12 = 0,75, soit 75 %."
         },
         {
           "id": "premiere_c_physique_l03_puissance_energie_electrique_p03_q6",
           "type": "mcq",
-          "prompt": "L'énergie électrique reçue par le récepteur de l'activité pendant 30 s vaut :",
-          "options": [
-            "3,5 J",
-            "7 J",
-            "105 J",
-            "210 J"
-          ],
+          "prompt": "Un récepteur (E' = 9 V, r' = 3 Ω) est parcouru par I = 1 A pendant 20 s. L'énergie électrique qu'il reçoit vaut :",
+          "options": ["12 J","180 J","240 J","60 J"],
           "correctAnswerIndex": 2,
-          "explanation": "Er = (E' + r'I) × I × t = 7 × 0,5 × 30 = 105 J ; 3,5 W est la puissance reçue, pas l'énergie."
+          "explanation": "Er = (E' + r'I) × I × t = 12 × 1 × 20 = 240 J ; 12 W est la puissance reçue, pas l'énergie."
         },
         {
           "id": "premiere_c_physique_l03_puissance_energie_electrique_p03_relier",
@@ -959,15 +939,10 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
           "exercise": {
             "id": "premiere_c_physique_l03_puissance_energie_electrique_p04_q3",
             "type": "mcq",
-            "prompt": "Deux piles (e1 = 7 V, r1 = 2 Ω ; e2 = 10 V, r2 = 0,5 Ω) sont montées en opposition, en série avec un électrolyseur (e' = 1,5 V, r' = 2 Ω) et un conducteur ohmique R = 10 Ω. L'intensité du courant vaut environ :",
-            "options": [
-              "1 A",
-              "0,5 A",
-              "0,1 A",
-              "1,5 A"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "I = (10 − 7 − 1,5) divisé par (10 + 2 + 0,5 + 2) = 1,5 divisé par 14,5, soit environ 0,1 A."
+            "prompt": "Deux piles (e1 = 4 V, r1 = 1 Ω ; e2 = 12 V, r2 = 1 Ω) sont montées en opposition, en série avec un électrolyseur (e' = 2 V, r' = 2 Ω) et un conducteur ohmique R = 8 Ω. L'intensité du courant vaut :",
+            "options": ["1 A","0,5 A","1,5 A","0,25 A"],
+            "correctAnswerIndex": 1,
+            "explanation": "I = (12 − 4 − 2) divisé par (8 + 1 + 1 + 2) = 6 divisé par 12 = 0,5 A."
           }
         },
         {
@@ -1019,15 +994,10 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
           "exercise": {
             "id": "premiere_c_physique_l03_puissance_energie_electrique_p04_q6",
             "type": "mcq",
-            "prompt": "Dans un circuit parcouru par I ≈ 0,1 A, les récepteurs sont une pile en opposition (e1 = 7 V) et un électrolyseur (e' = 1,5 V). La puissance utile du circuit vaut :",
-            "options": [
-              "1 W",
-              "0,85 W",
-              "0,70 W",
-              "8,5 W"
-            ],
+            "prompt": "Dans un circuit parcouru par I = 0,5 A, les récepteurs sont une pile en opposition (e1 = 4 V) et un électrolyseur (e' = 2 V). La puissance utile du circuit vaut :",
+            "options": ["6 W","3 W","1 W","12 W"],
             "correctAnswerIndex": 1,
-            "explanation": "Pu = (e1 + e') × I = (7 + 1,5) × 0,1 = 0,85 W."
+            "explanation": "Pu = (e1 + e') × I = (4 + 2) × 0,5 = 3 W."
           }
         },
         {
@@ -1092,15 +1062,10 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
         {
           "id": "premiere_c_physique_l03_puissance_energie_electrique_p04_q3",
           "type": "mcq",
-          "prompt": "Deux piles (e1 = 7 V, r1 = 2 Ω ; e2 = 10 V, r2 = 0,5 Ω) sont montées en opposition, en série avec un électrolyseur (e' = 1,5 V, r' = 2 Ω) et un conducteur ohmique R = 10 Ω. L'intensité du courant vaut environ :",
-          "options": [
-            "1 A",
-            "0,5 A",
-            "0,1 A",
-            "1,5 A"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "I = (10 − 7 − 1,5) divisé par (10 + 2 + 0,5 + 2) = 1,5 divisé par 14,5, soit environ 0,1 A."
+          "prompt": "Deux piles (e1 = 4 V, r1 = 1 Ω ; e2 = 12 V, r2 = 1 Ω) sont montées en opposition, en série avec un électrolyseur (e' = 2 V, r' = 2 Ω) et un conducteur ohmique R = 8 Ω. L'intensité du courant vaut :",
+          "options": ["1 A","0,5 A","1,5 A","0,25 A"],
+          "correctAnswerIndex": 1,
+          "explanation": "I = (12 − 4 − 2) divisé par (8 + 1 + 1 + 2) = 6 divisé par 12 = 0,5 A."
         },
         {
           "id": "premiere_c_physique_l03_puissance_energie_electrique_p04_q4",
@@ -1128,15 +1093,10 @@ export const PHYSIQUE_1ERE_CD_L03_PUISSANCE_ENERGIE_ELECTRIQUE: CurriculumChapte
         {
           "id": "premiere_c_physique_l03_puissance_energie_electrique_p04_q6",
           "type": "mcq",
-          "prompt": "Dans un circuit parcouru par I ≈ 0,1 A, les récepteurs sont une pile en opposition (e1 = 7 V) et un électrolyseur (e' = 1,5 V). La puissance utile du circuit vaut :",
-          "options": [
-            "1 W",
-            "0,85 W",
-            "0,70 W",
-            "8,5 W"
-          ],
+          "prompt": "Dans un circuit parcouru par I = 0,5 A, les récepteurs sont une pile en opposition (e1 = 4 V) et un électrolyseur (e' = 2 V). La puissance utile du circuit vaut :",
+          "options": ["6 W","3 W","1 W","12 W"],
           "correctAnswerIndex": 1,
-          "explanation": "Pu = (e1 + e') × I = (7 + 1,5) × 0,1 = 0,85 W."
+          "explanation": "Pu = (e1 + e') × I = (4 + 2) × 0,5 = 3 W."
         },
         {
           "id": "premiere_c_physique_l03_puissance_energie_electrique_p04_relier",

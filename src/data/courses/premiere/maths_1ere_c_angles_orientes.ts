@@ -1144,15 +1144,10 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_geometrie_l06_angles_orientes_p05_q4",
             "type": "mcq",
-            "prompt": "Que vaut $\\cos\\frac{\\pi}{3}$ ?",
-            "options": [
-              "$\\frac{1}{2}$",
-              "$\\frac{\\sqrt{3}}{2}$",
-              "$\\frac{\\sqrt{2}}{2}$",
-              "$0$"
-            ],
+            "prompt": "Que vaut $\\sin\\frac{\\pi}{6} + \\cos\\frac{\\pi}{3}$ ?",
+            "options": ["$1$","$\\sqrt{3}$","$\\frac{1}{2}$","$\\frac{1 + \\sqrt{3}}{2}$"],
             "correctAnswerIndex": 0,
-            "explanation": "C’est une valeur du tableau des angles remarquables."
+            "explanation": "$\\sin\\frac{\\pi}{6} = \\frac{1}{2}$ et $\\cos\\frac{\\pi}{3} = \\frac{1}{2}$ : la somme vaut $1$."
           }
         },
         {
@@ -1279,15 +1274,10 @@ export const MATHS_1ERE_C_L06_ANGLES_ORIENTES: CurriculumChapter = {
         {
           "id": "premiere_c_maths_geometrie_l06_angles_orientes_p05_q4",
           "type": "mcq",
-          "prompt": "Que vaut $\\cos\\frac{\\pi}{3}$ ?",
-          "options": [
-            "$\\frac{1}{2}$",
-            "$\\frac{\\sqrt{3}}{2}$",
-            "$\\frac{\\sqrt{2}}{2}$",
-            "$0$"
-          ],
+          "prompt": "Que vaut $\\sin\\frac{\\pi}{6} + \\cos\\frac{\\pi}{3}$ ?",
+          "options": ["$1$","$\\sqrt{3}$","$\\frac{1}{2}$","$\\frac{1 + \\sqrt{3}}{2}$"],
           "correctAnswerIndex": 0,
-          "explanation": "C’est une valeur du tableau des angles remarquables."
+          "explanation": "$\\sin\\frac{\\pi}{6} = \\frac{1}{2}$ et $\\cos\\frac{\\pi}{3} = \\frac{1}{2}$ : la somme vaut $1$."
         },
         {
           "id": "premiere_c_maths_geometrie_l06_angles_orientes_p05_q5",

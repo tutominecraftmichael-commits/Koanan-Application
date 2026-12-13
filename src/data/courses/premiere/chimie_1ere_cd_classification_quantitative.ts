@@ -1073,15 +1073,10 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
           "exercise": {
             "id": "premiere_c_chimie_l08_classification_quantitative_p04_q7",
             "type": "mcq",
-            "prompt": "Les potentiels standards de quelques couples sont : Ag⁺/Ag 0,80 V ; Cu²⁺/Cu 0,34 V ; Pb²⁺/Pb −0,13 V ; Fe²⁺/Fe −0,44 V ; Zn²⁺/Zn −0,77 V. Le potentiel standard du couple du fer vaut :",
-            "options": [
-              "$-0{,}44$ V",
-              "$-0{,}13$ V",
-              "$0{,}34$ V",
-              "$-0{,}77$ V"
-            ],
+            "prompt": "Les potentiels standards des couples sont E°(Ag⁺/Ag) = 0,80 V et E°(Fe²⁺/Fe) = −0,44 V. La force électromotrice de la pile argent-fer vaut :",
+            "options": ["$1{,}24$ V","$0{,}36$ V","$-1{,}24$ V","$0{,}80$ V"],
             "correctAnswerIndex": 0,
-            "explanation": "Le tableau donne $-0{,}44$ V pour le fer, $-0{,}13$ V pour le plomb, $0{,}34$ V pour le cuivre et $-0{,}77$ V pour le zinc."
+            "explanation": "La f.é.m. est la différence des potentiels standards, le plus grand moins le plus petit : $0{,}80 - (-0{,}44) = 1{,}24$ V."
           }
         },
         {
@@ -1195,15 +1190,10 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
         {
           "id": "premiere_c_chimie_l08_classification_quantitative_p04_q7",
           "type": "mcq",
-          "prompt": "Les potentiels standards de quelques couples sont : Ag⁺/Ag 0,80 V ; Cu²⁺/Cu 0,34 V ; Pb²⁺/Pb −0,13 V ; Fe²⁺/Fe −0,44 V ; Zn²⁺/Zn −0,77 V. Le potentiel standard du couple du fer vaut :",
-          "options": [
-            "$-0{,}44$ V",
-            "$-0{,}13$ V",
-            "$0{,}34$ V",
-            "$-0{,}77$ V"
-          ],
+          "prompt": "Les potentiels standards des couples sont E°(Ag⁺/Ag) = 0,80 V et E°(Fe²⁺/Fe) = −0,44 V. La force électromotrice de la pile argent-fer vaut :",
+          "options": ["$1{,}24$ V","$0{,}36$ V","$-1{,}24$ V","$0{,}80$ V"],
           "correctAnswerIndex": 0,
-          "explanation": "Le tableau donne $-0{,}44$ V pour le fer, $-0{,}13$ V pour le plomb, $0{,}34$ V pour le cuivre et $-0{,}77$ V pour le zinc."
+          "explanation": "La f.é.m. est la différence des potentiels standards, le plus grand moins le plus petit : $0{,}80 - (-0{,}44) = 1{,}24$ V."
         },
         {
           "id": "premiere_c_chimie_l08_classification_quantitative_p04_relier",
@@ -1393,15 +1383,10 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
           "exercise": {
             "id": "premiere_c_chimie_l08_classification_quantitative_p05_q7",
             "type": "mcq",
-            "prompt": "Une pile cuivre et étain a une force électromotrice de 0,48 V ; l'électrode d'étain est le pôle négatif et E°(Cu²⁺/Cu) = 0,34 V. Le potentiel standard du couple de l'étain vaut :",
-            "options": [
-              "$0{,}82$ V",
-              "$0{,}14$ V",
-              "$-0{,}14$ V",
-              "$-0{,}48$ V"
-            ],
+            "prompt": "Une pile cuivre et nickel a une force électromotrice de 0,57 V ; l'électrode de nickel est le pôle négatif et E°(Cu²⁺/Cu) = 0,34 V. Le potentiel standard du couple du nickel vaut :",
+            "options": ["$0{,}91$ V","$0{,}23$ V","$-0{,}23$ V","$-0{,}57$ V"],
             "correctAnswerIndex": 2,
-            "explanation": "On isole le potentiel cherché dans la relation de la force électromotrice : $0{,}34 - 0{,}48 = -0{,}14$ V."
+            "explanation": "Le nickel est le pôle négatif, son potentiel est le plus petit : $E°(Ni^{2+}/Ni) = 0{,}34 - 0{,}57 = -0{,}23$ V."
           }
         },
         {
@@ -1515,15 +1500,10 @@ export const CHIMIE_1ERE_CD_L08_CLASSIFICATION_QUANTITATIVE: CurriculumChapter =
         {
           "id": "premiere_c_chimie_l08_classification_quantitative_p05_q7",
           "type": "mcq",
-          "prompt": "Une pile cuivre et étain a une force électromotrice de 0,48 V ; l'électrode d'étain est le pôle négatif et E°(Cu²⁺/Cu) = 0,34 V. Le potentiel standard du couple de l'étain vaut :",
-          "options": [
-            "$0{,}82$ V",
-            "$0{,}14$ V",
-            "$-0{,}14$ V",
-            "$-0{,}48$ V"
-          ],
+          "prompt": "Une pile cuivre et nickel a une force électromotrice de 0,57 V ; l'électrode de nickel est le pôle négatif et E°(Cu²⁺/Cu) = 0,34 V. Le potentiel standard du couple du nickel vaut :",
+          "options": ["$0{,}91$ V","$0{,}23$ V","$-0{,}23$ V","$-0{,}57$ V"],
           "correctAnswerIndex": 2,
-          "explanation": "On isole le potentiel cherché dans la relation de la force électromotrice : $0{,}34 - 0{,}48 = -0{,}14$ V."
+          "explanation": "Le nickel est le pôle négatif, son potentiel est le plus petit : $E°(Ni^{2+}/Ni) = 0{,}34 - 0{,}57 = -0{,}23$ V."
         },
         {
           "id": "premiere_c_chimie_l08_classification_quantitative_p05_relier",

@@ -310,10 +310,10 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p02_q1",
             "type": "fill_words",
-            "prompt": "Le discriminant de $ax^2 + bx + c$ est $\\Delta =$ ___.",
-            "options": ["$b^2 - 4ac$","$b^2 + 4ac$","$4ac - b^2$"],
+            "prompt": "Le discriminant de $2x^2 + 3x - 1$ est $\\Delta =$ ___.",
+            "options": ["$17$","$1$","$-1$"],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la formule à connaître : $\\Delta = b^2 - 4ac$."
+            "explanation": "$\\Delta = b^2 - 4ac = 3^2 - 4 \\times 2 \\times (-1) = 9 + 8 = 17$."
           }
         },
         {
@@ -448,10 +448,10 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p02_q1",
           "type": "fill_words",
-          "prompt": "Le discriminant de $ax^2 + bx + c$ est $\\Delta =$ ___.",
-          "options": ["$b^2 - 4ac$","$b^2 + 4ac$","$4ac - b^2$"],
+          "prompt": "Le discriminant de $2x^2 + 3x - 1$ est $\\Delta =$ ___.",
+          "options": ["$17$","$1$","$-1$"],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la formule à connaître : $\\Delta = b^2 - 4ac$."
+          "explanation": "$\\Delta = b^2 - 4ac = 3^2 - 4 \\times 2 \\times (-1) = 9 + 8 = 17$."
         },
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p02_q2",
@@ -912,10 +912,10 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p04_q5",
             "type": "fill_words",
-            "prompt": "La forme factorisée de $V(x) = x^2 - 25$ est ___.",
-            "options": ["$(x + 5)(x - 5)$","$(x - 5)^2$","$x(x - 25)$"],
+            "prompt": "La forme factorisée de $W(x) = x^2 - 49$ est ___.",
+            "options": ["$(x + 7)(x - 7)$","$(x - 7)^2$","$x(x - 49)$"],
             "correctAnswerIndex": 0,
-            "explanation": "Identité remarquable : $a^2 - b^2 = (a + b)(a - b)$ avec $b = 5$."
+            "explanation": "Identité remarquable : $a^2 - b^2 = (a + b)(a - b)$ avec $b = 7$."
           }
         },
         {
@@ -1018,10 +1018,10 @@ export const MATHS_1ERE_A_L01_EQUATIONS_INEQUATIONS: CurriculumChapter = {
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p04_q5",
           "type": "fill_words",
-          "prompt": "La forme factorisée de $V(x) = x^2 - 25$ est ___.",
-          "options": ["$(x + 5)(x - 5)$","$(x - 5)^2$","$x(x - 25)$"],
+          "prompt": "La forme factorisée de $W(x) = x^2 - 49$ est ___.",
+          "options": ["$(x + 7)(x - 7)$","$(x - 7)^2$","$x(x - 49)$"],
           "correctAnswerIndex": 0,
-          "explanation": "Identité remarquable : $a^2 - b^2 = (a + b)(a - b)$ avec $b = 5$."
+          "explanation": "Identité remarquable : $a^2 - b^2 = (a + b)(a - b)$ avec $b = 7$."
         },
         {
           "id": "premiere_a1_maths_numerique_l01_equations_inequations_dans_r_p04_q6",

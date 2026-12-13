@@ -605,15 +605,10 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_maths_numerique_l06_statistiques_p03_q3",
             "type": "mcq",
-            "prompt": "Une série d'effectif total $104$ a pour classes $[1 ; 5[$, $[5 ; 8[$, $[8 ; 13[$, $[13 ; 14[$, $[14 ; 21[$ et pour effectifs cumulés croissants $12$, $40$, $72$, $96$ et $104$. À quelle classe la médiane appartient-elle ?",
-            "options": [
-              "$[5 ; 8[$",
-              "$[8 ; 13[$",
-              "$[13 ; 14[$",
-              "$[14 ; 21[$"
-            ],
+            "prompt": "Une série d'effectif total $80$ a pour classes $[0 ; 4[$, $[4 ; 10[$, $[10 ; 12[$, $[12 ; 20[$, $[20 ; 25[$ et pour effectifs cumulés croissants $15$, $32$, $50$, $71$ et $80$. À quelle classe la médiane appartient-elle ?",
+            "options": ["$[4 ; 10[$","$[10 ; 12[$","$[12 ; 20[$","$[20 ; 25[$"],
             "correctAnswerIndex": 1,
-            "explanation": "Le rang $52$ est entre les cumuls $40$ et $72$, qui encadrent la classe $[8 ; 13[$."
+            "explanation": "Le rang médian est $80 \\div 2 = 40$ : il est entre les cumuls $32$ et $50$, qui encadrent la classe $[10 ; 12[$."
           }
         },
         {
@@ -727,15 +722,10 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p03_q3",
           "type": "mcq",
-          "prompt": "Une série d'effectif total $104$ a pour classes $[1 ; 5[$, $[5 ; 8[$, $[8 ; 13[$, $[13 ; 14[$, $[14 ; 21[$ et pour effectifs cumulés croissants $12$, $40$, $72$, $96$ et $104$. À quelle classe la médiane appartient-elle ?",
-          "options": [
-            "$[5 ; 8[$",
-            "$[8 ; 13[$",
-            "$[13 ; 14[$",
-            "$[14 ; 21[$"
-          ],
+          "prompt": "Une série d'effectif total $80$ a pour classes $[0 ; 4[$, $[4 ; 10[$, $[10 ; 12[$, $[12 ; 20[$, $[20 ; 25[$ et pour effectifs cumulés croissants $15$, $32$, $50$, $71$ et $80$. À quelle classe la médiane appartient-elle ?",
+          "options": ["$[4 ; 10[$","$[10 ; 12[$","$[12 ; 20[$","$[20 ; 25[$"],
           "correctAnswerIndex": 1,
-          "explanation": "Le rang $52$ est entre les cumuls $40$ et $72$, qui encadrent la classe $[8 ; 13[$."
+          "explanation": "Le rang médian est $80 \\div 2 = 40$ : il est entre les cumuls $32$ et $50$, qui encadrent la classe $[10 ; 12[$."
         },
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p03_q4",
@@ -1665,15 +1655,10 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_maths_numerique_l06_statistiques_p07_q4",
             "type": "mcq",
-            "prompt": "Le temps de sport de $125$ élèves est regroupé dans les classes $[0 ; 20[$, $[20 ; 40[$, $[40 ; 60[$, … d'effectifs cumulés croissants $35$, $76$, $106$, … Le rang du premier quartile est $31{,}25$. Dans quelle classe le premier quartile se situe-t-il ?",
-            "options": [
-              "$[20 ; 40[$",
-              "$[40 ; 60[$",
-              "$[60 ; 100[$",
-              "$[0 ; 20[$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le rang $31{,}25$ est inférieur au premier cumul $35$ : $Q_1$ est dans la première classe $[0 ; 20[$."
+            "prompt": "Le temps de lecture de $200$ élèves est regroupé dans les classes $[0 ; 10[$, $[10 ; 30[$, $[30 ; 60[$, … d'effectifs cumulés croissants $28$, $95$, $160$, … Dans quelle classe le premier quartile se situe-t-il ?",
+            "options": ["$[0 ; 10[$","$[10 ; 30[$","$[30 ; 60[$","$[60 ; 100[$"],
+            "correctAnswerIndex": 1,
+            "explanation": "Le rang du premier quartile est $200 \\div 4 = 50$ : il dépasse le premier cumul $28$ sans atteindre $95$, donc $Q_1$ est dans la classe $[10 ; 30[$."
           }
         },
         {
@@ -1779,15 +1764,10 @@ export const MATHS_1ERE_A_L06_STATISTIQUES: CurriculumChapter = {
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p07_q4",
           "type": "mcq",
-          "prompt": "Le temps de sport de $125$ élèves est regroupé dans les classes $[0 ; 20[$, $[20 ; 40[$, $[40 ; 60[$, … d'effectifs cumulés croissants $35$, $76$, $106$, … Le rang du premier quartile est $31{,}25$. Dans quelle classe le premier quartile se situe-t-il ?",
-          "options": [
-            "$[20 ; 40[$",
-            "$[40 ; 60[$",
-            "$[60 ; 100[$",
-            "$[0 ; 20[$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le rang $31{,}25$ est inférieur au premier cumul $35$ : $Q_1$ est dans la première classe $[0 ; 20[$."
+          "prompt": "Le temps de lecture de $200$ élèves est regroupé dans les classes $[0 ; 10[$, $[10 ; 30[$, $[30 ; 60[$, … d'effectifs cumulés croissants $28$, $95$, $160$, … Dans quelle classe le premier quartile se situe-t-il ?",
+          "options": ["$[0 ; 10[$","$[10 ; 30[$","$[30 ; 60[$","$[60 ; 100[$"],
+          "correctAnswerIndex": 1,
+          "explanation": "Le rang du premier quartile est $200 \\div 4 = 50$ : il dépasse le premier cumul $28$ sans atteindre $95$, donc $Q_1$ est dans la classe $[10 ; 30[$."
         },
         {
           "id": "premiere_a1_maths_numerique_l06_statistiques_p07_q5",

@@ -96,6 +96,12 @@ for (const grade of [...GRADES, 'lmd_entd_l1', 'lmd_srit_l1']) {
           if (!isVisibleAnswer(step, ex)) continue;
           const id = sourceId(point, step.stepNumber, ex);
           found.add(id);
+          // `FUITES_VOIR=<motif>` : affiche la fiche et la question des cas dont l'identifiant correspond (pour les réécrire)
+          if (process.env.FUITES_VOIR && new RegExp(process.env.FUITES_VOIR).test(id)) {
+            const card = [step.paragraphText, step.formula?.formula, step.formula?.note, step.keyRule, step.konanTip].filter(Boolean).join(' ');
+            const opts = (ex.options || []).map((o, i) => `  ${i === ex.correctAnswerIndex ? '*' : ' '}[${i}] ${o}`).join('\n');
+            console.log(`=== ${id} [${grade}/${subject}] ${point.title} / étape ${step.stepNumber}\nFICHE: ${card}\nQ: ${ex.prompt}\n${opts}\nEXPL: ${ex.explanation}\n`);
+          }
           if (!knownSet.has(id)) fresh.push(`${grade}/${subject} › ${chapter.title} › ${point.title} : « ${ex.prompt.slice(0, 90)} » (${id})`);
         }
       }

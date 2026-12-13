@@ -64,15 +64,10 @@ export const SVT_1ERE_A_L03_ANOMALIES_CHROMOSOMIQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_svt_l03_anomalies_chromosomiques_p01_q2",
             "type": "fill_words",
-            "prompt": "Le caryotype humain normal contient ___ chromosomes, soit 23 paires.",
-            "options": [
-              "46",
-              "23",
-              "47",
-              "44"
-            ],
+            "prompt": "Le caryotype d'une personne atteinte d'une trisomie compte ___ chromosomes.",
+            "options": ["47","46","45","23"],
             "correctAnswerIndex": 0,
-            "explanation": "46 chromosomes groupés par deux donnent 46 ÷ 2 = 23 paires (22 paires d'autosomes + la paire sexuelle)."
+            "explanation": "Une trisomie ajoute un chromosome à une paire : 46 + 1 = 47 chromosomes."
           }
         },
         {
@@ -206,15 +201,10 @@ export const SVT_1ERE_A_L03_ANOMALIES_CHROMOSOMIQUES: CurriculumChapter = {
         {
           "id": "premiere_a1_svt_l03_anomalies_chromosomiques_p01_q2",
           "type": "fill_words",
-          "prompt": "Le caryotype humain normal contient ___ chromosomes, soit 23 paires.",
-          "options": [
-            "46",
-            "23",
-            "47",
-            "44"
-          ],
+          "prompt": "Le caryotype d'une personne atteinte d'une trisomie compte ___ chromosomes.",
+          "options": ["47","46","45","23"],
           "correctAnswerIndex": 0,
-          "explanation": "46 chromosomes groupés par deux donnent 46 ÷ 2 = 23 paires (22 paires d'autosomes + la paire sexuelle)."
+          "explanation": "Une trisomie ajoute un chromosome à une paire : 46 + 1 = 47 chromosomes."
         },
         {
           "id": "premiere_a1_svt_l03_anomalies_chromosomiques_p01_q3",

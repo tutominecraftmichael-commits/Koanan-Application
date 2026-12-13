@@ -959,14 +959,10 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
           "exercise": {
             "id": "premiere_c_physique_l12_amplificateur_operationnel_p04_q4",
             "type": "fill_words",
-            "prompt": "Pour un amplificateur inverseur avec Ue = 2 V et R2 = 2 R1, la tension de sortie vaut ___ V.",
-            "options": [
-              "−4",
-              "4",
-              "−2"
-            ],
+            "prompt": "Pour un amplificateur inverseur avec Ue = 1,5 V et R2 = 4 R1, la tension de sortie vaut ___ V.",
+            "options": ["−6","6","−1,5"],
             "correctAnswerIndex": 0,
-            "explanation": "Us = −(R2 / R1) × Ue = −2 × 2 = −4 V."
+            "explanation": "Us = −(R2 / R1) × Ue = −4 × 1,5 = −6 V."
           }
         },
         {
@@ -1084,14 +1080,10 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
         {
           "id": "premiere_c_physique_l12_amplificateur_operationnel_p04_q4",
           "type": "fill_words",
-          "prompt": "Pour un amplificateur inverseur avec Ue = 2 V et R2 = 2 R1, la tension de sortie vaut ___ V.",
-          "options": [
-            "−4",
-            "4",
-            "−2"
-          ],
+          "prompt": "Pour un amplificateur inverseur avec Ue = 1,5 V et R2 = 4 R1, la tension de sortie vaut ___ V.",
+          "options": ["−6","6","−1,5"],
           "correctAnswerIndex": 0,
-          "explanation": "Us = −(R2 / R1) × Ue = −2 × 2 = −4 V."
+          "explanation": "Us = −(R2 / R1) × Ue = −4 × 1,5 = −6 V."
         },
         {
           "id": "premiere_c_physique_l12_amplificateur_operationnel_p04_q5",
@@ -1264,14 +1256,10 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
           "exercise": {
             "id": "premiere_c_physique_l12_amplificateur_operationnel_p05_q5",
             "type": "fill_words",
-            "prompt": "Un sommateur inverseur à trois résistances égales reçoit U1 = 4 V et U2 = 6 V : sa tension de sortie vaut ___ V.",
-            "options": [
-              "−10",
-              "10",
-              "−2"
-            ],
+            "prompt": "Un sommateur inverseur à trois résistances égales reçoit U1 = 2,5 V et U2 = 3 V : sa tension de sortie vaut ___ V.",
+            "options": ["−5,5","5,5","−0,5"],
             "correctAnswerIndex": 0,
-            "explanation": "Us = −(U1 + U2) = −10 V."
+            "explanation": "Us = −(U1 + U2) = −(2,5 + 3) = −5,5 V."
           }
         },
         {
@@ -1381,14 +1369,10 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
         {
           "id": "premiere_c_physique_l12_amplificateur_operationnel_p05_q5",
           "type": "fill_words",
-          "prompt": "Un sommateur inverseur à trois résistances égales reçoit U1 = 4 V et U2 = 6 V : sa tension de sortie vaut ___ V.",
-          "options": [
-            "−10",
-            "10",
-            "−2"
-          ],
+          "prompt": "Un sommateur inverseur à trois résistances égales reçoit U1 = 2,5 V et U2 = 3 V : sa tension de sortie vaut ___ V.",
+          "options": ["−5,5","5,5","−0,5"],
           "correctAnswerIndex": 0,
-          "explanation": "Us = −(U1 + U2) = −10 V."
+          "explanation": "Us = −(U1 + U2) = −(2,5 + 3) = −5,5 V."
         },
         {
           "id": "premiere_c_physique_l12_amplificateur_operationnel_p05_q6",
@@ -1503,15 +1487,10 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
           "exercise": {
             "id": "premiere_c_physique_l12_amplificateur_operationnel_p06_q3",
             "type": "mcq",
-            "prompt": "Dans un montage comparateur, U1 est la tension de référence et U2 la tension à comparer ; la loi des mailles s'écrit U2 − U1 − Ud = 0. La tension différentielle Ud s'exprime par :",
-            "options": [
-              "$U_d = U_1 - U_2$",
-              "$U_d = U_1 + U_2$",
-              "$U_d = 0$ dans tous les cas",
-              "$U_d = U_2 - U_1$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "La maille U2 − U1 − Ud = 0 donne Ud = U2 − U1."
+            "prompt": "Dans un montage comparateur, la tension de référence vaut U1 = 3 V et la tension à comparer vaut U2 = 5 V. La tension différentielle Ud = U2 − U1 vaut :",
+            "options": ["$U_d = 2$ V","$U_d = -2$ V","$U_d = 8$ V","$U_d = 0$ V"],
+            "correctAnswerIndex": 0,
+            "explanation": "Ud = U2 − U1 = 5 − 3 = 2 V : Ud est positive, la sortie est en saturation positive."
           }
         },
         {
@@ -1636,15 +1615,10 @@ export const PHYSIQUE_1ERE_CD_L12_AMPLIFICATEUR_OPERATIONNEL: CurriculumChapter 
         {
           "id": "premiere_c_physique_l12_amplificateur_operationnel_p06_q3",
           "type": "mcq",
-          "prompt": "Dans un montage comparateur, U1 est la tension de référence et U2 la tension à comparer ; la loi des mailles s'écrit U2 − U1 − Ud = 0. La tension différentielle Ud s'exprime par :",
-          "options": [
-            "$U_d = U_1 - U_2$",
-            "$U_d = U_1 + U_2$",
-            "$U_d = 0$ dans tous les cas",
-            "$U_d = U_2 - U_1$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "La maille U2 − U1 − Ud = 0 donne Ud = U2 − U1."
+          "prompt": "Dans un montage comparateur, la tension de référence vaut U1 = 3 V et la tension à comparer vaut U2 = 5 V. La tension différentielle Ud = U2 − U1 vaut :",
+          "options": ["$U_d = 2$ V","$U_d = -2$ V","$U_d = 8$ V","$U_d = 0$ V"],
+          "correctAnswerIndex": 0,
+          "explanation": "Ud = U2 − U1 = 5 − 3 = 2 V : Ud est positive, la sortie est en saturation positive."
         },
         {
           "id": "premiere_c_physique_l12_amplificateur_operationnel_p06_q4",

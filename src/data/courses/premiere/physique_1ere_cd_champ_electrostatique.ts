@@ -392,15 +392,10 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_physique_l10_champ_electrostatique_p02_q4",
             "type": "mcq",
-            "prompt": "Une charge q placée dans un champ de valeur $2 \\times 10^{3}$ V/m subit une force de $6 \\times 10^{-3}$ N de même sens que le champ. La charge vaut :",
-            "options": [
-              "$-3 \\times 10^{-5}$ C",
-              "$30 \\times 10^{-6}$ C",
-              "$-3 \\times 10^{-6}$ C",
-              "$3 \\times 10^{-6}$ C"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le quotient de la force par le champ donne $3 \\times 10^{-6}$ C, positif car la force a le même sens que le champ : réponse a)."
+            "prompt": "Une charge q placée dans un champ de valeur $4 \\times 10^{3}$ V/m subit une force de $8 \\times 10^{-3}$ N de sens contraire au champ. La charge vaut :",
+            "options": ["$2 \\times 10^{-6}$ C","$-2 \\times 10^{-6}$ C","$-3{,}2 \\times 10^{1}$ C","$-5 \\times 10^{-1}$ C"],
+            "correctAnswerIndex": 1,
+            "explanation": "Le quotient de la force par le champ donne $\\frac{8 \\times 10^{-3}}{4 \\times 10^{3}} = 2 \\times 10^{-6}$ C ; la force est de sens contraire au champ, donc la charge est négative : $q = -2 \\times 10^{-6}$ C."
           }
         },
         {
@@ -517,15 +512,10 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p02_q4",
           "type": "mcq",
-          "prompt": "Une charge q placée dans un champ de valeur $2 \\times 10^{3}$ V/m subit une force de $6 \\times 10^{-3}$ N de même sens que le champ. La charge vaut :",
-          "options": [
-            "$-3 \\times 10^{-5}$ C",
-            "$30 \\times 10^{-6}$ C",
-            "$-3 \\times 10^{-6}$ C",
-            "$3 \\times 10^{-6}$ C"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le quotient de la force par le champ donne $3 \\times 10^{-6}$ C, positif car la force a le même sens que le champ : réponse a)."
+          "prompt": "Une charge q placée dans un champ de valeur $4 \\times 10^{3}$ V/m subit une force de $8 \\times 10^{-3}$ N de sens contraire au champ. La charge vaut :",
+          "options": ["$2 \\times 10^{-6}$ C","$-2 \\times 10^{-6}$ C","$-3{,}2 \\times 10^{1}$ C","$-5 \\times 10^{-1}$ C"],
+          "correctAnswerIndex": 1,
+          "explanation": "Le quotient de la force par le champ donne $\\frac{8 \\times 10^{-3}}{4 \\times 10^{3}} = 2 \\times 10^{-6}$ C ; la force est de sens contraire au champ, donc la charge est négative : $q = -2 \\times 10^{-6}$ C."
         },
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p02_q5",
@@ -692,15 +682,10 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_physique_l10_champ_electrostatique_p03_q5",
             "type": "mcq",
-            "prompt": "Un électron (charge $-1{,}6 \\times 10^{-19}$ C) est placé dans un champ électrostatique de 100 V/m. La force électrostatique qu’il subit vaut :",
-            "options": [
-              "$1{,}6 \\times 10^{-19}$ N",
-              "$1{,}6 \\times 10^{-21}$ N",
-              "$1{,}6 \\times 10^{-15}$ N",
-              "$1{,}6 \\times 10^{-17}$ N"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "$F = |q| \\times E = 1{,}6 \\times 10^{-19} \\times 100 = 1{,}6 \\times 10^{-17}$ N."
+            "prompt": "Un électron (charge $-1{,}6 \\times 10^{-19}$ C) est placé dans un champ électrostatique de $5 \\times 10^{3}$ V/m. La force électrostatique qu’il subit vaut :",
+            "options": ["$8 \\times 10^{-16}$ N","$1{,}6 \\times 10^{-19}$ N","$3{,}2 \\times 10^{-23}$ N","$8 \\times 10^{-19}$ N"],
+            "correctAnswerIndex": 0,
+            "explanation": "$F = |q| \\times E = 1{,}6 \\times 10^{-19} \\times 5 \\times 10^{3} = 8 \\times 10^{-16}$ N."
           }
         },
         {
@@ -809,15 +794,10 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p03_q5",
           "type": "mcq",
-          "prompt": "Un électron (charge $-1{,}6 \\times 10^{-19}$ C) est placé dans un champ électrostatique de 100 V/m. La force électrostatique qu’il subit vaut :",
-          "options": [
-            "$1{,}6 \\times 10^{-19}$ N",
-            "$1{,}6 \\times 10^{-21}$ N",
-            "$1{,}6 \\times 10^{-15}$ N",
-            "$1{,}6 \\times 10^{-17}$ N"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "$F = |q| \\times E = 1{,}6 \\times 10^{-19} \\times 100 = 1{,}6 \\times 10^{-17}$ N."
+          "prompt": "Un électron (charge $-1{,}6 \\times 10^{-19}$ C) est placé dans un champ électrostatique de $5 \\times 10^{3}$ V/m. La force électrostatique qu’il subit vaut :",
+          "options": ["$8 \\times 10^{-16}$ N","$1{,}6 \\times 10^{-19}$ N","$3{,}2 \\times 10^{-23}$ N","$8 \\times 10^{-19}$ N"],
+          "correctAnswerIndex": 0,
+          "explanation": "$F = |q| \\times E = 1{,}6 \\times 10^{-19} \\times 5 \\times 10^{3} = 8 \\times 10^{-16}$ N."
         },
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p03_q6",
@@ -1228,14 +1208,10 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_physique_l10_champ_electrostatique_p05_q4",
             "type": "fill_words",
-            "prompt": "Avec une tension de 100 V entre des plaques distantes de 5 cm, le champ vaut ___ V/m.",
-            "options": [
-              "2 000",
-              "20",
-              "500"
-            ],
+            "prompt": "Avec une tension de 300 V entre des plaques distantes de 6 cm, le champ vaut ___ V/m.",
+            "options": ["5 000","50","18"],
             "correctAnswerIndex": 0,
-            "explanation": "E = 100 / 0,05 = 2 000 V/m."
+            "explanation": "E = 300 / 0,06 = 5 000 V/m."
           }
         },
         {
@@ -1269,15 +1245,10 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_physique_l10_champ_electrostatique_p05_q6",
             "type": "mcq",
-            "prompt": "Pour calculer le champ E = U / d entre deux plaques distantes de 5 cm, la distance doit être saisie comme :",
-            "options": [
-              "5 m",
-              "$0{,}05$ m",
-              "$0{,}5$ m",
-              "50 m"
-            ],
+            "prompt": "Pour calculer le champ E = U / d entre deux plaques distantes de 8 mm, la distance doit être saisie comme :",
+            "options": ["8 m","$0{,}008$ m","$0{,}08$ m","$0{,}8$ m"],
             "correctAnswerIndex": 1,
-            "explanation": "5 cm = $0{,}05$ m ; avec U = 100 V, on obtient bien E = 100 / 0,05 = 2 000 V/m."
+            "explanation": "8 mm = $0{,}008$ m : la distance doit toujours être en mètres dans E = U / d."
           }
         },
         {
@@ -1353,14 +1324,10 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p05_q4",
           "type": "fill_words",
-          "prompt": "Avec une tension de 100 V entre des plaques distantes de 5 cm, le champ vaut ___ V/m.",
-          "options": [
-            "2 000",
-            "20",
-            "500"
-          ],
+          "prompt": "Avec une tension de 300 V entre des plaques distantes de 6 cm, le champ vaut ___ V/m.",
+          "options": ["5 000","50","18"],
           "correctAnswerIndex": 0,
-          "explanation": "E = 100 / 0,05 = 2 000 V/m."
+          "explanation": "E = 300 / 0,06 = 5 000 V/m."
         },
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p05_q5",
@@ -1378,15 +1345,10 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p05_q6",
           "type": "mcq",
-          "prompt": "Pour calculer le champ E = U / d entre deux plaques distantes de 5 cm, la distance doit être saisie comme :",
-          "options": [
-            "5 m",
-            "$0{,}05$ m",
-            "$0{,}5$ m",
-            "50 m"
-          ],
+          "prompt": "Pour calculer le champ E = U / d entre deux plaques distantes de 8 mm, la distance doit être saisie comme :",
+          "options": ["8 m","$0{,}008$ m","$0{,}08$ m","$0{,}8$ m"],
           "correctAnswerIndex": 1,
-          "explanation": "5 cm = $0{,}05$ m ; avec U = 100 V, on obtient bien E = 100 / 0,05 = 2 000 V/m."
+          "explanation": "8 mm = $0{,}008$ m : la distance doit toujours être en mètres dans E = U / d."
         },
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p05_relier",
@@ -1475,15 +1437,10 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_physique_l10_champ_electrostatique_p06_q2",
             "type": "mcq",
-            "prompt": "Une sphère électrisée de masse 0,1 g, suspendue à un fil, est en équilibre dans un champ horizontal lorsque son fil s’incline de 30° par rapport à la verticale (g = 10 N/kg). La force électrostatique qu’elle subit vaut :",
-            "options": [
-              "$5{,}77 \\times 10^{-3}$ N",
-              "$5{,}77 \\times 10^{-4}$ N",
-              "$1 \\times 10^{-3}$ N",
-              "$2{,}88 \\times 10^{-7}$ N"
-            ],
+            "prompt": "Une sphère électrisée de masse 0,2 g, suspendue à un fil, est en équilibre dans un champ horizontal lorsque son fil s’incline de 45° par rapport à la verticale (g = 10 N/kg). La force électrostatique qu’elle subit vaut :",
+            "options": ["$2 \\times 10^{-2}$ N","$2 \\times 10^{-3}$ N","$1{,}15 \\times 10^{-3}$ N","$2 \\times 10^{-6}$ N"],
             "correctAnswerIndex": 1,
-            "explanation": "$F = m g \\tan 30°$ avec m = $0{,}1$ g converti en kilogrammes donne $5{,}77 \\times 10^{-4}$ N ; la dernière valeur est celle de la charge."
+            "explanation": "$F = m g \\tan 45° = 0{,}2 \\times 10^{-3} \\times 10 \\times 1 = 2 \\times 10^{-3}$ N (la masse est convertie en kilogrammes)."
           }
         },
         {
@@ -1516,15 +1473,10 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_physique_l10_champ_electrostatique_p06_q4",
             "type": "mcq",
-            "prompt": "Un pendule porte une boule de masse 5 g et de charge $-5$ µC, placée dans un champ uniforme horizontal de $2 \\times 10^{3}$ V/m (g = 10 N/kg). L’angle que fait le fil avec la verticale vaut :",
-            "options": [
-              "30°",
-              "45°",
-              "5,7°",
-              "11,31°"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "La tangente de l’angle est le quotient de la force (0,01 N) par le poids (0,05 N), soit 0,2 : l’angle vaut 11,31°."
+            "prompt": "Un pendule porte une boule de masse 4 g et de charge 2 µC, placée dans un champ uniforme horizontal de $2 \\times 10^{4}$ V/m (g = 10 N/kg). L’angle que fait le fil avec la verticale vaut :",
+            "options": ["30°","45°","60°","11,31°"],
+            "correctAnswerIndex": 1,
+            "explanation": "F = |q| E = 2 × 10⁻⁶ × 2 × 10⁴ = 0,04 N et P = m g = 0,004 × 10 = 0,04 N : tan α = F / P = 1, donc α = 45°."
           }
         },
         {
@@ -1537,15 +1489,10 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_physique_l10_champ_electrostatique_p06_q5",
             "type": "mcq",
-            "prompt": "Un pendule chargé (m = 2,5 g, q = 1,44 µC) s’écarte de 30° de la verticale dans un champ horizontal de $10^{4}$ V/m. Si la valeur du champ est doublée, le fil s’écarte d’un angle de :",
-            "options": [
-              "49,10°",
-              "30°",
-              "60°",
-              "15°"
-            ],
+            "prompt": "Un pendule chargé s’écarte de 45° de la verticale dans un champ électrostatique horizontal. Si la valeur du champ est divisée par 2, le fil s’écarte d’un angle d’environ :",
+            "options": ["26,57°","22,5°","45°","63,43°"],
             "correctAnswerIndex": 0,
-            "explanation": "La force double, donc la tangente de l’angle double aussi : $\\tan \\alpha = 2 \\tan 30° \\approx 1{,}155$, soit $\\alpha \\approx 49{,}10°$."
+            "explanation": "La force est divisée par 2, donc la tangente aussi : $\\tan \\alpha = \\frac{\\tan 45°}{2} = 0{,}5$, soit $\\alpha \\approx 26{,}57°$."
           }
         },
         {
@@ -1616,15 +1563,10 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p06_q2",
           "type": "mcq",
-          "prompt": "Une sphère électrisée de masse 0,1 g, suspendue à un fil, est en équilibre dans un champ horizontal lorsque son fil s’incline de 30° par rapport à la verticale (g = 10 N/kg). La force électrostatique qu’elle subit vaut :",
-          "options": [
-            "$5{,}77 \\times 10^{-3}$ N",
-            "$5{,}77 \\times 10^{-4}$ N",
-            "$1 \\times 10^{-3}$ N",
-            "$2{,}88 \\times 10^{-7}$ N"
-          ],
+          "prompt": "Une sphère électrisée de masse 0,2 g, suspendue à un fil, est en équilibre dans un champ horizontal lorsque son fil s’incline de 45° par rapport à la verticale (g = 10 N/kg). La force électrostatique qu’elle subit vaut :",
+          "options": ["$2 \\times 10^{-2}$ N","$2 \\times 10^{-3}$ N","$1{,}15 \\times 10^{-3}$ N","$2 \\times 10^{-6}$ N"],
           "correctAnswerIndex": 1,
-          "explanation": "$F = m g \\tan 30°$ avec m = $0{,}1$ g converti en kilogrammes donne $5{,}77 \\times 10^{-4}$ N ; la dernière valeur est celle de la charge."
+          "explanation": "$F = m g \\tan 45° = 0{,}2 \\times 10^{-3} \\times 10 \\times 1 = 2 \\times 10^{-3}$ N (la masse est convertie en kilogrammes)."
         },
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p06_q3",
@@ -1641,28 +1583,18 @@ export const PHYSIQUE_1ERE_CD_L10_CHAMP_ELECTROSTATIQUE: CurriculumChapter = {
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p06_q4",
           "type": "mcq",
-          "prompt": "Un pendule porte une boule de masse 5 g et de charge $-5$ µC, placée dans un champ uniforme horizontal de $2 \\times 10^{3}$ V/m (g = 10 N/kg). L’angle que fait le fil avec la verticale vaut :",
-          "options": [
-            "30°",
-            "45°",
-            "5,7°",
-            "11,31°"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "La tangente de l’angle est le quotient de la force (0,01 N) par le poids (0,05 N), soit 0,2 : l’angle vaut 11,31°."
+          "prompt": "Un pendule porte une boule de masse 4 g et de charge 2 µC, placée dans un champ uniforme horizontal de $2 \\times 10^{4}$ V/m (g = 10 N/kg). L’angle que fait le fil avec la verticale vaut :",
+          "options": ["30°","45°","60°","11,31°"],
+          "correctAnswerIndex": 1,
+          "explanation": "F = |q| E = 2 × 10⁻⁶ × 2 × 10⁴ = 0,04 N et P = m g = 0,004 × 10 = 0,04 N : tan α = F / P = 1, donc α = 45°."
         },
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p06_q5",
           "type": "mcq",
-          "prompt": "Un pendule chargé (m = 2,5 g, q = 1,44 µC) s’écarte de 30° de la verticale dans un champ horizontal de $10^{4}$ V/m. Si la valeur du champ est doublée, le fil s’écarte d’un angle de :",
-          "options": [
-            "49,10°",
-            "30°",
-            "60°",
-            "15°"
-          ],
+          "prompt": "Un pendule chargé s’écarte de 45° de la verticale dans un champ électrostatique horizontal. Si la valeur du champ est divisée par 2, le fil s’écarte d’un angle d’environ :",
+          "options": ["26,57°","22,5°","45°","63,43°"],
           "correctAnswerIndex": 0,
-          "explanation": "La force double, donc la tangente de l’angle double aussi : $\\tan \\alpha = 2 \\tan 30° \\approx 1{,}155$, soit $\\alpha \\approx 49{,}10°$."
+          "explanation": "La force est divisée par 2, donc la tangente aussi : $\\tan \\alpha = \\frac{\\tan 45°}{2} = 0{,}5$, soit $\\alpha \\approx 26{,}57°$."
         },
         {
           "id": "premiere_c_physique_l10_champ_electrostatique_p06_q6",

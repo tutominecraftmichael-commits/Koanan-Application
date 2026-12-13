@@ -152,14 +152,10 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_physique_l01_travail_puissance_p01_q6",
             "type": "fill_words",
-            "prompt": "Une force de 200 N déplace son point d’application de 5 m, avec un angle de 60° entre la force et le déplacement : son travail vaut ___ J.",
-            "options": [
-              "500",
-              "1000",
-              "250"
-            ],
+            "prompt": "Une force de 150 N déplace son point d’application de 8 m, avec un angle de 60° entre la force et le déplacement : son travail vaut ___ J.",
+            "options": ["600","1200","300"],
             "correctAnswerIndex": 0,
-            "explanation": "W = F × AB × cos α = 200 × 5 × 0,5 = 500 J."
+            "explanation": "W = F × AB × cos α = 150 × 8 × 0,5 = 600 J."
           }
         },
         {
@@ -261,14 +257,10 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
         {
           "id": "premiere_c_physique_l01_travail_puissance_p01_q6",
           "type": "fill_words",
-          "prompt": "Une force de 200 N déplace son point d’application de 5 m, avec un angle de 60° entre la force et le déplacement : son travail vaut ___ J.",
-          "options": [
-            "500",
-            "1000",
-            "250"
-          ],
+          "prompt": "Une force de 150 N déplace son point d’application de 8 m, avec un angle de 60° entre la force et le déplacement : son travail vaut ___ J.",
+          "options": ["600","1200","300"],
           "correctAnswerIndex": 0,
-          "explanation": "W = F × AB × cos α = 200 × 5 × 0,5 = 500 J."
+          "explanation": "W = F × AB × cos α = 150 × 8 × 0,5 = 600 J."
         },
         {
           "id": "premiere_c_physique_l01_travail_puissance_p01_relier",
@@ -411,15 +403,10 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_physique_l01_travail_puissance_p02_q5",
             "type": "mcq",
-            "prompt": "Un pendule de longueur l = 40 cm porte une bille de masse m = 100 g, écartée de θ = 60° de la verticale puis lâchée (g = 10 N/kg). Le travail du poids de la bille jusqu'à la position d'équilibre vaut :",
-            "options": [
-              "0 J",
-              "0,4 J",
-              "2 J",
-              "0,2 J"
-            ],
+            "prompt": "Un pendule de longueur l = 50 cm porte une bille de masse m = 200 g, écartée de θ = 60° de la verticale puis lâchée (g = 10 N/kg). Le travail du poids de la bille jusqu'à la position d'équilibre vaut :",
+            "options": ["0 J","1 J","5 J","0,5 J"],
             "correctAnswerIndex": 3,
-            "explanation": "W = mgl(1 − cos θ) = 0,1 × 10 × 0,4 × (1 − 0,5) = 0,2 J : la bille descend, le travail est moteur."
+            "explanation": "W = mgl(1 − cos θ) = 0,2 × 10 × 0,5 × (1 − 0,5) = 0,5 J : la bille descend, le travail est moteur."
           }
         },
         {
@@ -528,15 +515,10 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
         {
           "id": "premiere_c_physique_l01_travail_puissance_p02_q5",
           "type": "mcq",
-          "prompt": "Un pendule de longueur l = 40 cm porte une bille de masse m = 100 g, écartée de θ = 60° de la verticale puis lâchée (g = 10 N/kg). Le travail du poids de la bille jusqu'à la position d'équilibre vaut :",
-          "options": [
-            "0 J",
-            "0,4 J",
-            "2 J",
-            "0,2 J"
-          ],
+          "prompt": "Un pendule de longueur l = 50 cm porte une bille de masse m = 200 g, écartée de θ = 60° de la verticale puis lâchée (g = 10 N/kg). Le travail du poids de la bille jusqu'à la position d'équilibre vaut :",
+          "options": ["0 J","1 J","5 J","0,5 J"],
           "correctAnswerIndex": 3,
-          "explanation": "W = mgl(1 − cos θ) = 0,1 × 10 × 0,4 × (1 − 0,5) = 0,2 J : la bille descend, le travail est moteur."
+          "explanation": "W = mgl(1 − cos θ) = 0,2 × 10 × 0,5 × (1 − 0,5) = 0,5 J : la bille descend, le travail est moteur."
         },
         {
           "id": "premiere_c_physique_l01_travail_puissance_p02_q6",
@@ -658,14 +640,10 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_physique_l01_travail_puissance_p03_q3",
             "type": "fill_words",
-            "prompt": "Une force effectue un travail de 30 000 J en 50 s : sa puissance moyenne vaut ___ W.",
-            "options": [
-              "600",
-              "60",
-              "1 500"
-            ],
+            "prompt": "Une force effectue un travail de 36 000 J en 40 s : sa puissance moyenne vaut ___ W.",
+            "options": ["900","9 000","1 440"],
             "correctAnswerIndex": 0,
-            "explanation": "P = W / Δt = 30 000 / 50 = 600 W."
+            "explanation": "P = W / Δt = 36 000 / 40 = 900 W."
           }
         },
         {
@@ -699,15 +677,10 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_physique_l01_travail_puissance_p03_q5",
             "type": "mcq",
-            "prompt": "Un wagonnet est tiré par une force de traction F = 50 N parallèle au déplacement, à vitesse constante v = 15 m/s. La puissance de cette force vaut :",
-            "options": [
-              "50 W",
-              "750 W",
-              "7 500 W",
-              "15 W"
-            ],
+            "prompt": "Un wagonnet est tiré par une force de traction F = 80 N parallèle au déplacement, à vitesse constante v = 12 m/s. La puissance de cette force vaut :",
+            "options": ["80 W","960 W","9 600 W","12 W"],
             "correctAnswerIndex": 1,
-            "explanation": "La force est parallèle à la vitesse : P = F × v = 50 × 15 = 750 W."
+            "explanation": "La force est parallèle à la vitesse : P = F × v = 80 × 12 = 960 W."
           }
         },
         {
@@ -791,14 +764,10 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
         {
           "id": "premiere_c_physique_l01_travail_puissance_p03_q3",
           "type": "fill_words",
-          "prompt": "Une force effectue un travail de 30 000 J en 50 s : sa puissance moyenne vaut ___ W.",
-          "options": [
-            "600",
-            "60",
-            "1 500"
-          ],
+          "prompt": "Une force effectue un travail de 36 000 J en 40 s : sa puissance moyenne vaut ___ W.",
+          "options": ["900","9 000","1 440"],
           "correctAnswerIndex": 0,
-          "explanation": "P = W / Δt = 30 000 / 50 = 600 W."
+          "explanation": "P = W / Δt = 36 000 / 40 = 900 W."
         },
         {
           "id": "premiere_c_physique_l01_travail_puissance_p03_q4",
@@ -816,15 +785,10 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
         {
           "id": "premiere_c_physique_l01_travail_puissance_p03_q5",
           "type": "mcq",
-          "prompt": "Un wagonnet est tiré par une force de traction F = 50 N parallèle au déplacement, à vitesse constante v = 15 m/s. La puissance de cette force vaut :",
-          "options": [
-            "50 W",
-            "750 W",
-            "7 500 W",
-            "15 W"
-          ],
+          "prompt": "Un wagonnet est tiré par une force de traction F = 80 N parallèle au déplacement, à vitesse constante v = 12 m/s. La puissance de cette force vaut :",
+          "options": ["80 W","960 W","9 600 W","12 W"],
           "correctAnswerIndex": 1,
-          "explanation": "La force est parallèle à la vitesse : P = F × v = 50 × 15 = 750 W."
+          "explanation": "La force est parallèle à la vitesse : P = F × v = 80 × 12 = 960 W."
         },
         {
           "id": "premiere_c_physique_l01_travail_puissance_p03_q6",
@@ -1247,14 +1211,10 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_physique_l01_travail_puissance_p05_q4",
             "type": "fill_words",
-            "prompt": "Une corde tire une caisse avec une tension de 500 N sur 11,5 m, parallèlement au déplacement : son travail vaut ___ J.",
-            "options": [
-              "5 750",
-              "500",
-              "−5 750"
-            ],
+            "prompt": "Une corde tire une caisse avec une tension de 400 N sur 7,5 m, parallèlement au déplacement : son travail vaut ___ J.",
+            "options": ["3 000","400","−3 000"],
             "correctAnswerIndex": 0,
-            "explanation": "W = 500 × 11,5 = 5 750 J (moteur)."
+            "explanation": "W = 400 × 7,5 = 3 000 J (moteur)."
           }
         },
         {
@@ -1372,14 +1332,10 @@ export const PHYSIQUE_1ERE_CD_L01_TRAVAIL_PUISSANCE: CurriculumChapter = {
         {
           "id": "premiere_c_physique_l01_travail_puissance_p05_q4",
           "type": "fill_words",
-          "prompt": "Une corde tire une caisse avec une tension de 500 N sur 11,5 m, parallèlement au déplacement : son travail vaut ___ J.",
-          "options": [
-            "5 750",
-            "500",
-            "−5 750"
-          ],
+          "prompt": "Une corde tire une caisse avec une tension de 400 N sur 7,5 m, parallèlement au déplacement : son travail vaut ___ J.",
+          "options": ["3 000","400","−3 000"],
           "correctAnswerIndex": 0,
-          "explanation": "W = 500 × 11,5 = 5 750 J (moteur)."
+          "explanation": "W = 400 × 7,5 = 3 000 J (moteur)."
         },
         {
           "id": "premiere_c_physique_l01_travail_puissance_p05_q5",

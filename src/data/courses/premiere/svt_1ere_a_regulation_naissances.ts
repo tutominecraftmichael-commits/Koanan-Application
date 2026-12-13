@@ -107,14 +107,10 @@ export const SVT_1ERE_A_L05_REGULATION_NAISSANCES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_svt_l05_regulation_naissances_p01_q4",
             "type": "fill_words",
-            "prompt": "Pour un cycle de 28 jours, la période de fécondité va du 11e au ___ jour.",
-            "options": [
-              "17e",
-              "14e",
-              "28e"
-            ],
+            "prompt": "Pour un cycle de 30 jours (ovulation vers le 16e jour), la période de fécondité va du 13e au ___ jour.",
+            "options": ["19e","16e","30e"],
             "correctAnswerIndex": 0,
-            "explanation": "Pour un cycle de 28 jours, l’ovulation a lieu au 14e jour ; en tenant compte de la survie des gamètes, la période féconde va du 11e au 17e jour."
+            "explanation": "On compte 3 jours avant et 3 jours après l'ovulation : du 16 − 3 = 13e au 16 + 3 = 19e jour."
           }
         },
         {
@@ -232,14 +228,10 @@ export const SVT_1ERE_A_L05_REGULATION_NAISSANCES: CurriculumChapter = {
         {
           "id": "premiere_a1_svt_l05_regulation_naissances_p01_q4",
           "type": "fill_words",
-          "prompt": "Pour un cycle de 28 jours, la période de fécondité va du 11e au ___ jour.",
-          "options": [
-            "17e",
-            "14e",
-            "28e"
-          ],
+          "prompt": "Pour un cycle de 30 jours (ovulation vers le 16e jour), la période de fécondité va du 13e au ___ jour.",
+          "options": ["19e","16e","30e"],
           "correctAnswerIndex": 0,
-          "explanation": "Pour un cycle de 28 jours, l’ovulation a lieu au 14e jour ; en tenant compte de la survie des gamètes, la période féconde va du 11e au 17e jour."
+          "explanation": "On compte 3 jours avant et 3 jours après l'ovulation : du 16 − 3 = 13e au 16 + 3 = 19e jour."
         },
         {
           "id": "premiere_a1_svt_l05_regulation_naissances_p01_q5",

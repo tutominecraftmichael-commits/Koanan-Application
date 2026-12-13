@@ -338,15 +338,10 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p02_q2",
             "type": "mcq",
-            "prompt": "Un sol présente au stade 1 les horizons C, B2, B1, A2, A1 et A0 ; au stade 2, il a perdu les horizons A0, B1 et B2. Au stade 2, il présente donc les horizons :",
-            "options": [
-              "C, B2, B1, A2, A1 et A0",
-              "C, A2 et A1",
-              "A0 et A1 uniquement",
-              "B1 et B2 uniquement"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "On retire A0, B1 et B2 des six horizons de départ : il reste C, A2 et A1."
+            "prompt": "Un autre sol présente au départ les horizons C, B2, B1, A2, A1 et A0. L'érosion fait disparaître les horizons A0 et A1. Quels horizons restent ?",
+            "options": ["C, B2, B1 et A2","C, A2 et A1","A0 et A1 uniquement","C uniquement"],
+            "correctAnswerIndex": 0,
+            "explanation": "On retire A0 et A1 des six horizons de départ : il reste C, B2, B1 et A2."
           }
         },
         {
@@ -479,15 +474,10 @@ export const SVT_1ERE_D_L09_EVOLUTION_SOLS_TROPICAUX: CurriculumChapter = {
         {
           "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p02_q2",
           "type": "mcq",
-          "prompt": "Un sol présente au stade 1 les horizons C, B2, B1, A2, A1 et A0 ; au stade 2, il a perdu les horizons A0, B1 et B2. Au stade 2, il présente donc les horizons :",
-          "options": [
-            "C, B2, B1, A2, A1 et A0",
-            "C, A2 et A1",
-            "A0 et A1 uniquement",
-            "B1 et B2 uniquement"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "On retire A0, B1 et B2 des six horizons de départ : il reste C, A2 et A1."
+          "prompt": "Un autre sol présente au départ les horizons C, B2, B1, A2, A1 et A0. L'érosion fait disparaître les horizons A0 et A1. Quels horizons restent ?",
+          "options": ["C, B2, B1 et A2","C, A2 et A1","A0 et A1 uniquement","C uniquement"],
+          "correctAnswerIndex": 0,
+          "explanation": "On retire A0 et A1 des six horizons de départ : il reste C, B2, B1 et A2."
         },
         {
           "id": "premiere_d_svt_l09_evolution_sols_tropicaux_p02_q3",

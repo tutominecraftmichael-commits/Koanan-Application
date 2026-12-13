@@ -438,15 +438,10 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_chimie_l06_ethanol_p02_q6",
             "type": "mcq",
-            "prompt": "On brûle complètement $4{,}5$ g d'éthanol ($M = 46$ g par mol) selon $\\mathrm{C_2H_6O + 3\\,O_2 \\longrightarrow 2\\,CO_2 + 3\\,H_2O}$. Avec un volume molaire de $22{,}4$ L par mol, le volume de dioxygène nécessaire est :",
-            "options": [
-              "$2{,}19$ L",
-              "$4{,}38$ L",
-              "$13{,}14$ L",
-              "$6{,}57$ L"
-            ],
+            "prompt": "On brûle complètement $9{,}2$ g d'éthanol ($M = 46$ g par mol) selon $\\mathrm{C_2H_6O + 3\\,O_2 \\longrightarrow 2\\,CO_2 + 3\\,H_2O}$. Avec un volume molaire de $22{,}4$ L par mol, le volume de dioxygène nécessaire est :",
+            "options": ["$4{,}48$ L","$8{,}96$ L","$26{,}88$ L","$13{,}44$ L"],
             "correctAnswerIndex": 3,
-            "explanation": "Il faut 3 mol de dioxygène par mole d'éthanol : $V = 3 \\times \\frac{4{,}5}{46} \\times 22{,}4$, soit $6{,}57$ L."
+            "explanation": "$n = \\frac{9{,}2}{46} = 0{,}2$ mol ; il faut 3 mol de dioxygène par mole d'éthanol : $V = 3 \\times 0{,}2 \\times 22{,}4 = 13{,}44$ L."
           }
         },
         {
@@ -547,15 +542,10 @@ export const CHIMIE_1ERE_CD_L06_ETHANOL: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l06_ethanol_p02_q6",
           "type": "mcq",
-          "prompt": "On brûle complètement $4{,}5$ g d'éthanol ($M = 46$ g par mol) selon $\\mathrm{C_2H_6O + 3\\,O_2 \\longrightarrow 2\\,CO_2 + 3\\,H_2O}$. Avec un volume molaire de $22{,}4$ L par mol, le volume de dioxygène nécessaire est :",
-          "options": [
-            "$2{,}19$ L",
-            "$4{,}38$ L",
-            "$13{,}14$ L",
-            "$6{,}57$ L"
-          ],
+          "prompt": "On brûle complètement $9{,}2$ g d'éthanol ($M = 46$ g par mol) selon $\\mathrm{C_2H_6O + 3\\,O_2 \\longrightarrow 2\\,CO_2 + 3\\,H_2O}$. Avec un volume molaire de $22{,}4$ L par mol, le volume de dioxygène nécessaire est :",
+          "options": ["$4{,}48$ L","$8{,}96$ L","$26{,}88$ L","$13{,}44$ L"],
           "correctAnswerIndex": 3,
-          "explanation": "Il faut 3 mol de dioxygène par mole d'éthanol : $V = 3 \\times \\frac{4{,}5}{46} \\times 22{,}4$, soit $6{,}57$ L."
+          "explanation": "$n = \\frac{9{,}2}{46} = 0{,}2$ mol ; il faut 3 mol de dioxygène par mole d'éthanol : $V = 3 \\times 0{,}2 \\times 22{,}4 = 13{,}44$ L."
         },
         {
           "id": "premiere_c_chimie_l06_ethanol_p02_relier",

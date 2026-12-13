@@ -407,15 +407,10 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           "exercise": {
             "id": "premiere_c_physique_l11_introduction_optique_geometrique_p02_q5",
             "type": "mcq",
-            "prompt": "La vitesse exacte de la lumière dans le verre d'indice $1{,}6$ vaut :",
-            "options": [
-              "$1{,}875 \\times 10^8$ m/s",
-              "$3 \\times 10^8$ m/s",
-              "$4{,}8 \\times 10^8$ m/s",
-              "$1{,}33 \\times 10^8$ m/s"
-            ],
+            "prompt": "La vitesse de la lumière dans un verre d'indice $1{,}5$ vaut :",
+            "options": ["$2 \\times 10^8$ m/s","$3 \\times 10^8$ m/s","$4{,}5 \\times 10^8$ m/s","$1{,}5 \\times 10^8$ m/s"],
             "correctAnswerIndex": 0,
-            "explanation": "On divise la célérité dans le vide par l'indice : $3 \\times 10^8$ divisé par $1{,}6$ donne $1{,}875 \\times 10^8$ m/s."
+            "explanation": "On divise la célérité dans le vide par l'indice : $3 \\times 10^8$ divisé par $1{,}5$ donne $2 \\times 10^8$ m/s."
           }
         },
         {
@@ -524,15 +519,10 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p02_q5",
           "type": "mcq",
-          "prompt": "La vitesse exacte de la lumière dans le verre d'indice $1{,}6$ vaut :",
-          "options": [
-            "$1{,}875 \\times 10^8$ m/s",
-            "$3 \\times 10^8$ m/s",
-            "$4{,}8 \\times 10^8$ m/s",
-            "$1{,}33 \\times 10^8$ m/s"
-          ],
+          "prompt": "La vitesse de la lumière dans un verre d'indice $1{,}5$ vaut :",
+          "options": ["$2 \\times 10^8$ m/s","$3 \\times 10^8$ m/s","$4{,}5 \\times 10^8$ m/s","$1{,}5 \\times 10^8$ m/s"],
           "correctAnswerIndex": 0,
-          "explanation": "On divise la célérité dans le vide par l'indice : $3 \\times 10^8$ divisé par $1{,}6$ donne $1{,}875 \\times 10^8$ m/s."
+          "explanation": "On divise la célérité dans le vide par l'indice : $3 \\times 10^8$ divisé par $1{,}5$ donne $2 \\times 10^8$ m/s."
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p02_q6",
@@ -947,15 +937,10 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           "exercise": {
             "id": "premiere_c_physique_l11_introduction_optique_geometrique_p04_q4",
             "type": "mcq",
-            "prompt": "La fréquence de la radiation de longueur d'onde $600$ nm dans le vide vaut :",
-            "options": [
-              "$5 \\times 10^{11}$ Hz",
-              "$2 \\times 10^{14}$ Hz",
-              "$1{,}8 \\times 10^{17}$ Hz",
-              "$5 \\times 10^{14}$ Hz"
-            ],
+            "prompt": "La fréquence de la radiation de longueur d'onde $400$ nm dans le vide vaut :",
+            "options": ["$7{,}5 \\times 10^{11}$ Hz","$1{,}33 \\times 10^{14}$ Hz","$1{,}2 \\times 10^{17}$ Hz","$7{,}5 \\times 10^{14}$ Hz"],
             "correctAnswerIndex": 3,
-            "explanation": "N = c/λ = 3 × 10⁸ / (600 × 10⁻⁹) = 5 × 10¹⁴ Hz."
+            "explanation": "N = c/λ = 3 × 10⁸ / (400 × 10⁻⁹) = 7,5 × 10¹⁴ Hz."
           }
         },
         {
@@ -968,15 +953,10 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           "exercise": {
             "id": "premiere_c_physique_l11_introduction_optique_geometrique_p04_q5",
             "type": "mcq",
-            "prompt": "La longueur d'onde de cette radiation dans l'alcool ($n = 1{,}36$) vaut :",
-            "options": [
-              "$441{,}2$ nm",
-              "$600$ nm",
-              "$816$ nm",
-              "$136$ nm"
-            ],
+            "prompt": "Une radiation de longueur d'onde $500$ nm dans le vide pénètre dans l'eau ($n = 1{,}33$). Sa longueur d'onde dans l'eau vaut environ :",
+            "options": ["$376$ nm","$500$ nm","$665$ nm","$133$ nm"],
             "correctAnswerIndex": 0,
-            "explanation": "On divise la longueur d'onde dans le vide par l'indice : 600 / 1,36 ≈ 441,2 nm."
+            "explanation": "On divise la longueur d'onde dans le vide par l'indice : 500 / 1,33 ≈ 376 nm."
           }
         },
         {
@@ -1072,28 +1052,18 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p04_q4",
           "type": "mcq",
-          "prompt": "La fréquence de la radiation de longueur d'onde $600$ nm dans le vide vaut :",
-          "options": [
-            "$5 \\times 10^{11}$ Hz",
-            "$2 \\times 10^{14}$ Hz",
-            "$1{,}8 \\times 10^{17}$ Hz",
-            "$5 \\times 10^{14}$ Hz"
-          ],
+          "prompt": "La fréquence de la radiation de longueur d'onde $400$ nm dans le vide vaut :",
+          "options": ["$7{,}5 \\times 10^{11}$ Hz","$1{,}33 \\times 10^{14}$ Hz","$1{,}2 \\times 10^{17}$ Hz","$7{,}5 \\times 10^{14}$ Hz"],
           "correctAnswerIndex": 3,
-          "explanation": "N = c/λ = 3 × 10⁸ / (600 × 10⁻⁹) = 5 × 10¹⁴ Hz."
+          "explanation": "N = c/λ = 3 × 10⁸ / (400 × 10⁻⁹) = 7,5 × 10¹⁴ Hz."
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p04_q5",
           "type": "mcq",
-          "prompt": "La longueur d'onde de cette radiation dans l'alcool ($n = 1{,}36$) vaut :",
-          "options": [
-            "$441{,}2$ nm",
-            "$600$ nm",
-            "$816$ nm",
-            "$136$ nm"
-          ],
+          "prompt": "Une radiation de longueur d'onde $500$ nm dans le vide pénètre dans l'eau ($n = 1{,}33$). Sa longueur d'onde dans l'eau vaut environ :",
+          "options": ["$376$ nm","$500$ nm","$665$ nm","$133$ nm"],
           "correctAnswerIndex": 0,
-          "explanation": "On divise la longueur d'onde dans le vide par l'indice : 600 / 1,36 ≈ 441,2 nm."
+          "explanation": "On divise la longueur d'onde dans le vide par l'indice : 500 / 1,33 ≈ 376 nm."
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p04_q6",
@@ -1227,15 +1197,10 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
           "exercise": {
             "id": "premiere_c_physique_l11_introduction_optique_geometrique_p05_q4",
             "type": "mcq",
-            "prompt": "La fréquence du laser de longueur d'onde $630$ nm dans le vide vaut environ :",
-            "options": [
-              "$4{,}76 \\times 10^{11}$ Hz",
-              "$1{,}89 \\times 10^{14}$ Hz",
-              "$6{,}30 \\times 10^{14}$ Hz",
-              "$4{,}76 \\times 10^{14}$ Hz"
-            ],
+            "prompt": "La fréquence d'un laser de longueur d'onde $750$ nm dans le vide vaut :",
+            "options": ["$4 \\times 10^{11}$ Hz","$2{,}25 \\times 10^{14}$ Hz","$7{,}5 \\times 10^{14}$ Hz","$4 \\times 10^{14}$ Hz"],
             "correctAnswerIndex": 3,
-            "explanation": "N = c/λ₀ = 3 × 10⁸ / (630 × 10⁻⁹) ≈ 4,76 × 10¹⁴ Hz."
+            "explanation": "N = c/λ₀ = 3 × 10⁸ / (750 × 10⁻⁹) = 4 × 10¹⁴ Hz."
           }
         },
         {
@@ -1352,15 +1317,10 @@ export const PHYSIQUE_1ERE_CD_L11_INTRODUCTION_OPTIQUE_GEOMETRIQUE: CurriculumCh
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p05_q4",
           "type": "mcq",
-          "prompt": "La fréquence du laser de longueur d'onde $630$ nm dans le vide vaut environ :",
-          "options": [
-            "$4{,}76 \\times 10^{11}$ Hz",
-            "$1{,}89 \\times 10^{14}$ Hz",
-            "$6{,}30 \\times 10^{14}$ Hz",
-            "$4{,}76 \\times 10^{14}$ Hz"
-          ],
+          "prompt": "La fréquence d'un laser de longueur d'onde $750$ nm dans le vide vaut :",
+          "options": ["$4 \\times 10^{11}$ Hz","$2{,}25 \\times 10^{14}$ Hz","$7{,}5 \\times 10^{14}$ Hz","$4 \\times 10^{14}$ Hz"],
           "correctAnswerIndex": 3,
-          "explanation": "N = c/λ₀ = 3 × 10⁸ / (630 × 10⁻⁹) ≈ 4,76 × 10¹⁴ Hz."
+          "explanation": "N = c/λ₀ = 3 × 10⁸ / (750 × 10⁻⁹) = 4 × 10¹⁴ Hz."
         },
         {
           "id": "premiere_c_physique_l11_introduction_optique_geometrique_p05_q5",

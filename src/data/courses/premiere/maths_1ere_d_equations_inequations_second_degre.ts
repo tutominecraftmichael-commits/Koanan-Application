@@ -139,15 +139,10 @@ export const MATHS_1ERE_D_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           "exercise": {
             "id": "premiere_d_maths_numerique_l01_equations_inequations_second_degre_p01_q6",
             "type": "mcq",
-            "prompt": "Quelle est la forme factorisée de $R(x) = 2x^2 + 3x - 5$ ?",
-            "options": [
-              "$(x - 1)(x + 1)$",
-              "$2\\left(x + \\frac{5}{2}\\right)(x - 1)$",
-              "$2(x - 1)^2$",
-              "$R$ n’est pas factorisable"
-            ],
+            "prompt": "Quelle est la forme factorisée de $R(x) = 3x^2 - 5x - 2$ ?",
+            "options": ["$(x - 2)(x + 1)$","$3(x - 2)\\left(x + \\frac{1}{3}\\right)$","$3(x + 2)\\left(x - \\frac{1}{3}\\right)$","$R$ n’est pas factorisable"],
             "correctAnswerIndex": 1,
-            "explanation": "Les zéros sont $-\\frac{5}{2}$ et $1$ et le coefficient dominant est $2$."
+            "explanation": "$\\Delta = 25 + 24 = 49$ ; les zéros sont $\\frac{5 + 7}{6} = 2$ et $\\frac{5 - 7}{6} = -\\frac{1}{3}$, et le coefficient dominant est $3$."
           }
         },
         {
@@ -258,15 +253,10 @@ export const MATHS_1ERE_D_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
         {
           "id": "premiere_d_maths_numerique_l01_equations_inequations_second_degre_p01_q6",
           "type": "mcq",
-          "prompt": "Quelle est la forme factorisée de $R(x) = 2x^2 + 3x - 5$ ?",
-          "options": [
-            "$(x - 1)(x + 1)$",
-            "$2\\left(x + \\frac{5}{2}\\right)(x - 1)$",
-            "$2(x - 1)^2$",
-            "$R$ n’est pas factorisable"
-          ],
+          "prompt": "Quelle est la forme factorisée de $R(x) = 3x^2 - 5x - 2$ ?",
+          "options": ["$(x - 2)(x + 1)$","$3(x - 2)\\left(x + \\frac{1}{3}\\right)$","$3(x + 2)\\left(x - \\frac{1}{3}\\right)$","$R$ n’est pas factorisable"],
           "correctAnswerIndex": 1,
-          "explanation": "Les zéros sont $-\\frac{5}{2}$ et $1$ et le coefficient dominant est $2$."
+          "explanation": "$\\Delta = 25 + 24 = 49$ ; les zéros sont $\\frac{5 + 7}{6} = 2$ et $\\frac{5 - 7}{6} = -\\frac{1}{3}$, et le coefficient dominant est $3$."
         },
         {
           "id": "premiere_d_maths_numerique_l01_equations_inequations_second_degre_p01_q7",
@@ -722,10 +712,10 @@ export const MATHS_1ERE_D_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           "exercise": {
             "id": "premiere_d_maths_numerique_l01_equations_inequations_second_degre_p03_q7",
             "type": "fill_words",
-            "prompt": "La somme des solutions de $x^2 + 5x + 4 = 0$ vaut ___.",
-            "options": ["$-5$","$5$","$4$","$-4$"],
+            "prompt": "La somme des solutions de $2x^2 - 7x + 3 = 0$ vaut ___.",
+            "options": ["$\\frac{7}{2}$","$-\\frac{7}{2}$","$\\frac{3}{2}$","$7$"],
             "correctAnswerIndex": 0,
-            "explanation": "Somme des solutions $= -\\frac{b}{a} = -5$."
+            "explanation": "Somme des solutions $= -\\frac{b}{a} = -\\frac{-7}{2} = \\frac{7}{2}$ (les solutions sont $3$ et $\\frac{1}{2}$)."
           }
         },
         {
@@ -833,10 +823,10 @@ export const MATHS_1ERE_D_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
         {
           "id": "premiere_d_maths_numerique_l01_equations_inequations_second_degre_p03_q7",
           "type": "fill_words",
-          "prompt": "La somme des solutions de $x^2 + 5x + 4 = 0$ vaut ___.",
-          "options": ["$-5$","$5$","$4$","$-4$"],
+          "prompt": "La somme des solutions de $2x^2 - 7x + 3 = 0$ vaut ___.",
+          "options": ["$\\frac{7}{2}$","$-\\frac{7}{2}$","$\\frac{3}{2}$","$7$"],
           "correctAnswerIndex": 0,
-          "explanation": "Somme des solutions $= -\\frac{b}{a} = -5$."
+          "explanation": "Somme des solutions $= -\\frac{b}{a} = -\\frac{-7}{2} = \\frac{7}{2}$ (les solutions sont $3$ et $\\frac{1}{2}$)."
         },
         {
           "id": "premiere_d_maths_numerique_l01_equations_inequations_second_degre_p03_relier",
@@ -930,10 +920,10 @@ export const MATHS_1ERE_D_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           "exercise": {
             "id": "premiere_d_maths_numerique_l01_equations_inequations_second_degre_p04_q3",
             "type": "fill_words",
-            "prompt": "Pour $P(x) = 2x^2 - 8x + 6$, on a $P(x) < 0$ sur l'intervalle ___.",
-            "options": ["$]1 ; 3[$","$]-\\infty ; 1[$","$]3 ; +\\infty[$"],
+            "prompt": "Pour $P(x) = 3x^2 - 3x - 6$, on a $P(x) < 0$ sur l'intervalle ___.",
+            "options": ["$]-1 ; 2[$","$]-\\infty ; -1[$","$]2 ; +\\infty[$"],
             "correctAnswerIndex": 0,
-            "explanation": "$P(x) = 2(x - 1)(x - 3)$ ; avec $a = 2 > 0$, $P$ est négatif entre les racines $1$ et $3$."
+            "explanation": "$P(x) = 3(x + 1)(x - 2)$ ; avec $a = 3 > 0$, $P$ est négatif entre les racines $-1$ et $2$."
           }
         },
         {
@@ -962,15 +952,10 @@ export const MATHS_1ERE_D_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           "exercise": {
             "id": "premiere_d_maths_numerique_l01_equations_inequations_second_degre_p04_q5",
             "type": "mcq",
-            "prompt": "Pour $R(x) = -x^2 + 10x - 25$, que vaut $R(x)$ lorsque $x \\neq 5$ ?",
-            "options": [
-              "$R(x) > 0$",
-              "$R(x) = 0$",
-              "$R(x) < 0$",
-              "On ne peut pas savoir"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Zéro double en $5$ et signe de $a = -1$ partout ailleurs : $R(x) < 0$."
+            "prompt": "Pour $R(x) = x^2 - 6x + 9$, quel est le signe de $R(x)$ lorsque $x \\neq 3$ ?",
+            "options": ["$R(x) > 0$","$R(x) = 0$","$R(x) < 0$","On ne peut pas savoir"],
+            "correctAnswerIndex": 0,
+            "explanation": "$R(x) = (x - 3)^2$ : zéro double en $3$ et signe de $a = 1 > 0$ partout ailleurs, donc $R(x) > 0$."
           }
         },
         {
@@ -1052,10 +1037,10 @@ export const MATHS_1ERE_D_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
         {
           "id": "premiere_d_maths_numerique_l01_equations_inequations_second_degre_p04_q3",
           "type": "fill_words",
-          "prompt": "Pour $P(x) = 2x^2 - 8x + 6$, on a $P(x) < 0$ sur l'intervalle ___.",
-          "options": ["$]1 ; 3[$","$]-\\infty ; 1[$","$]3 ; +\\infty[$"],
+          "prompt": "Pour $P(x) = 3x^2 - 3x - 6$, on a $P(x) < 0$ sur l'intervalle ___.",
+          "options": ["$]-1 ; 2[$","$]-\\infty ; -1[$","$]2 ; +\\infty[$"],
           "correctAnswerIndex": 0,
-          "explanation": "$P(x) = 2(x - 1)(x - 3)$ ; avec $a = 2 > 0$, $P$ est négatif entre les racines $1$ et $3$."
+          "explanation": "$P(x) = 3(x + 1)(x - 2)$ ; avec $a = 3 > 0$, $P$ est négatif entre les racines $-1$ et $2$."
         },
         {
           "id": "premiere_d_maths_numerique_l01_equations_inequations_second_degre_p04_q4",
@@ -1068,15 +1053,10 @@ export const MATHS_1ERE_D_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
         {
           "id": "premiere_d_maths_numerique_l01_equations_inequations_second_degre_p04_q5",
           "type": "mcq",
-          "prompt": "Pour $R(x) = -x^2 + 10x - 25$, que vaut $R(x)$ lorsque $x \\neq 5$ ?",
-          "options": [
-            "$R(x) > 0$",
-            "$R(x) = 0$",
-            "$R(x) < 0$",
-            "On ne peut pas savoir"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Zéro double en $5$ et signe de $a = -1$ partout ailleurs : $R(x) < 0$."
+          "prompt": "Pour $R(x) = x^2 - 6x + 9$, quel est le signe de $R(x)$ lorsque $x \\neq 3$ ?",
+          "options": ["$R(x) > 0$","$R(x) = 0$","$R(x) < 0$","On ne peut pas savoir"],
+          "correctAnswerIndex": 0,
+          "explanation": "$R(x) = (x - 3)^2$ : zéro double en $3$ et signe de $a = 1 > 0$ partout ailleurs, donc $R(x) > 0$."
         },
         {
           "id": "premiere_d_maths_numerique_l01_equations_inequations_second_degre_p04_q6",
@@ -1739,15 +1719,10 @@ export const MATHS_1ERE_D_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           "exercise": {
             "id": "premiere_d_maths_numerique_l01_equations_inequations_second_degre_p07_q5",
             "type": "mcq",
-            "prompt": "Quel est l’ensemble des solutions de $\\sqrt{x^2 + 5x + 3} < 2x + 1$ ?",
-            "options": [
-              "$]-\\infty ; 1[$",
-              "$[1 ; +\\infty[$",
-              "$]1 ; +\\infty[$",
-              "$\\emptyset$"
-            ],
+            "prompt": "Quel est l’ensemble des solutions de $\\sqrt{x + 7} < x + 1$ ?",
+            "options": ["$]-\\infty ; 2[$","$[2 ; +\\infty[$","$]2 ; +\\infty[$","$\\emptyset$"],
             "correctAnswerIndex": 2,
-            "explanation": "Avec $2x + 1 \\geq 0$, l’inégalité $x^2 + 5x + 3 < (2x + 1)^2$ devient $3x^2 - x - 2 > 0$, soit $(3x + 2)(x - 1) > 0$ : il reste $x > 1$, où $x^2 + 5x + 3 \\geq 0$ est vérifié."
+            "explanation": "Avec $x + 1 \\geq 0$ et $x + 7 \\geq 0$, l’inégalité $x + 7 < (x + 1)^2$ devient $x^2 + x - 6 > 0$, soit $(x + 3)(x - 2) > 0$ : avec $x \\geq -1$, il reste $x > 2$."
           }
         },
         {
@@ -1760,15 +1735,10 @@ export const MATHS_1ERE_D_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           "exercise": {
             "id": "premiere_d_maths_numerique_l01_equations_inequations_second_degre_p07_q6",
             "type": "mcq",
-            "prompt": "Quel est l’ensemble des solutions de $\\sqrt{2 - x} \\geq x + 4$ ?",
-            "options": [
-              "$[-2 ; +\\infty[$",
-              "$]-\\infty ; -2]$",
-              "$\\{-2\\}$",
-              "$[-4 ; -2]$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les deux cas de l’équivalence donnent $[-4 ; -2]$ et $]-\\infty ; -4]$, dont la réunion est $]-\\infty ; -2]$."
+            "prompt": "Quel est l’ensemble des solutions de $\\sqrt{x + 2} \\geq x$ ?",
+            "options": ["$[-2 ; 2]$","$[0 ; 2]$","$[-2 ; 0]$","$]-\\infty ; 2]$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Premier cas : $x \\geq 0$ et $x + 2 \\geq x^2$, soit $[0 ; 2]$. Second cas : $x + 2 \\geq 0$ et $x \\leq 0$, soit $[-2 ; 0]$. La réunion est $[-2 ; 2]$."
           }
         },
         {
@@ -1866,28 +1836,18 @@ export const MATHS_1ERE_D_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
         {
           "id": "premiere_d_maths_numerique_l01_equations_inequations_second_degre_p07_q5",
           "type": "mcq",
-          "prompt": "Quel est l’ensemble des solutions de $\\sqrt{x^2 + 5x + 3} < 2x + 1$ ?",
-          "options": [
-            "$]-\\infty ; 1[$",
-            "$[1 ; +\\infty[$",
-            "$]1 ; +\\infty[$",
-            "$\\emptyset$"
-          ],
+          "prompt": "Quel est l’ensemble des solutions de $\\sqrt{x + 7} < x + 1$ ?",
+          "options": ["$]-\\infty ; 2[$","$[2 ; +\\infty[$","$]2 ; +\\infty[$","$\\emptyset$"],
           "correctAnswerIndex": 2,
-          "explanation": "Avec $2x + 1 \\geq 0$, l’inégalité $x^2 + 5x + 3 < (2x + 1)^2$ devient $3x^2 - x - 2 > 0$, soit $(3x + 2)(x - 1) > 0$ : il reste $x > 1$, où $x^2 + 5x + 3 \\geq 0$ est vérifié."
+          "explanation": "Avec $x + 1 \\geq 0$ et $x + 7 \\geq 0$, l’inégalité $x + 7 < (x + 1)^2$ devient $x^2 + x - 6 > 0$, soit $(x + 3)(x - 2) > 0$ : avec $x \\geq -1$, il reste $x > 2$."
         },
         {
           "id": "premiere_d_maths_numerique_l01_equations_inequations_second_degre_p07_q6",
           "type": "mcq",
-          "prompt": "Quel est l’ensemble des solutions de $\\sqrt{2 - x} \\geq x + 4$ ?",
-          "options": [
-            "$[-2 ; +\\infty[$",
-            "$]-\\infty ; -2]$",
-            "$\\{-2\\}$",
-            "$[-4 ; -2]$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les deux cas de l’équivalence donnent $[-4 ; -2]$ et $]-\\infty ; -4]$, dont la réunion est $]-\\infty ; -2]$."
+          "prompt": "Quel est l’ensemble des solutions de $\\sqrt{x + 2} \\geq x$ ?",
+          "options": ["$[-2 ; 2]$","$[0 ; 2]$","$[-2 ; 0]$","$]-\\infty ; 2]$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Premier cas : $x \\geq 0$ et $x + 2 \\geq x^2$, soit $[0 ; 2]$. Second cas : $x + 2 \\geq 0$ et $x \\leq 0$, soit $[-2 ; 0]$. La réunion est $[-2 ; 2]$."
         },
         {
           "id": "premiere_d_maths_numerique_l01_equations_inequations_second_degre_p07_q7",

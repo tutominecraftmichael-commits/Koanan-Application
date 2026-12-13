@@ -1219,14 +1219,10 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
           "exercise": {
             "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p05_q2",
             "type": "fill_words",
-            "prompt": "Entre deux plaques parallèles distantes de 10 cm et soumises à 10⁴ V, le champ vaut ___ V/m.",
-            "options": [
-              "10⁵",
-              "10³",
-              "10⁴"
-            ],
+            "prompt": "Entre deux plaques parallèles distantes de 4 cm et soumises à 2 000 V, le champ vaut ___ V/m.",
+            "options": ["5 × 10⁴","8 × 10¹","5 × 10²"],
             "correctAnswerIndex": 0,
-            "explanation": "E = U / d = 10⁴ / 0,1 = 10⁵ V/m."
+            "explanation": "E = U / d = 2 000 / 0,04 = 5 × 10⁴ V/m."
           }
         },
         {
@@ -1360,14 +1356,10 @@ export const PHYSIQUE_1ERE_CD_L02_ENERGIE_POTENTIELLE_ELECTROSTATIQUE: Curriculu
         {
           "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p05_q2",
           "type": "fill_words",
-          "prompt": "Entre deux plaques parallèles distantes de 10 cm et soumises à 10⁴ V, le champ vaut ___ V/m.",
-          "options": [
-            "10⁵",
-            "10³",
-            "10⁴"
-          ],
+          "prompt": "Entre deux plaques parallèles distantes de 4 cm et soumises à 2 000 V, le champ vaut ___ V/m.",
+          "options": ["5 × 10⁴","8 × 10¹","5 × 10²"],
           "correctAnswerIndex": 0,
-          "explanation": "E = U / d = 10⁴ / 0,1 = 10⁵ V/m."
+          "explanation": "E = U / d = 2 000 / 0,04 = 5 × 10⁴ V/m."
         },
         {
           "id": "premiere_c_physique_l02_energie_potentielle_electrostatique_p05_q3",

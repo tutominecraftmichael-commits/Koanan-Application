@@ -93,10 +93,10 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_numerique_l15_statistiques_p01_q3",
             "type": "fill_words",
-            "prompt": "Le centre de la classe $[30 ; 45[$ vaut ___.",
-            "options": ["$37{,}5$","$45$","$30$","$15$"],
+            "prompt": "Le centre de la classe $[45 ; 60[$ vaut ___.",
+            "options": ["$52{,}5$","$60$","$45$","$15$"],
             "correctAnswerIndex": 0,
-            "explanation": "$\\frac{30 + 45}{2} = 37{,}5$."
+            "explanation": "$\\frac{45 + 60}{2} = 52{,}5$."
           }
         },
         {
@@ -183,10 +183,10 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l15_statistiques_p01_q3",
           "type": "fill_words",
-          "prompt": "Le centre de la classe $[30 ; 45[$ vaut ___.",
-          "options": ["$37{,}5$","$45$","$30$","$15$"],
+          "prompt": "Le centre de la classe $[45 ; 60[$ vaut ___.",
+          "options": ["$52{,}5$","$60$","$45$","$15$"],
           "correctAnswerIndex": 0,
-          "explanation": "$\\frac{30 + 45}{2} = 37{,}5$."
+          "explanation": "$\\frac{45 + 60}{2} = 52{,}5$."
         },
         {
           "id": "premiere_d_maths_numerique_l15_statistiques_p01_q4",
@@ -507,15 +507,10 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_numerique_l15_statistiques_p03_q4",
             "type": "mcq",
-            "prompt": "Le rang $52$ étant compris entre $40$ et $72$, la médiane des absences appartient à la classe :",
-            "options": [
-              "$[5 ; 8[$",
-              "$[13 ; 14[$",
-              "$[1 ; 5[$",
-              "$[8 ; 13[$"
-            ],
+            "prompt": "Une série de $60$ absences a pour classes $[0 ; 2[$, $[2 ; 5[$, $[5 ; 9[$, $[9 ; 14[$, $[14 ; 20[$ et pour effectifs cumulés croissants $9$, $22$, $41$, $55$, $60$. La médiane appartient à la classe :",
+            "options": ["$[2 ; 5[$","$[9 ; 14[$","$[0 ; 2[$","$[5 ; 9[$"],
             "correctAnswerIndex": 3,
-            "explanation": "Les effectifs cumulés $40$ et $72$ encadrent $52$ : la classe correspondante est $[8 ; 13[$."
+            "explanation": "Le rang médian est $60 \\div 2 = 30$ : il est compris entre les cumuls $22$ et $41$, donc la médiane appartient à $[5 ; 9[$."
           }
         },
         {
@@ -589,15 +584,10 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l15_statistiques_p03_q4",
           "type": "mcq",
-          "prompt": "Le rang $52$ étant compris entre $40$ et $72$, la médiane des absences appartient à la classe :",
-          "options": [
-            "$[5 ; 8[$",
-            "$[13 ; 14[$",
-            "$[1 ; 5[$",
-            "$[8 ; 13[$"
-          ],
+          "prompt": "Une série de $60$ absences a pour classes $[0 ; 2[$, $[2 ; 5[$, $[5 ; 9[$, $[9 ; 14[$, $[14 ; 20[$ et pour effectifs cumulés croissants $9$, $22$, $41$, $55$, $60$. La médiane appartient à la classe :",
+          "options": ["$[2 ; 5[$","$[9 ; 14[$","$[0 ; 2[$","$[5 ; 9[$"],
           "correctAnswerIndex": 3,
-          "explanation": "Les effectifs cumulés $40$ et $72$ encadrent $52$ : la classe correspondante est $[8 ; 13[$."
+          "explanation": "Le rang médian est $60 \\div 2 = 30$ : il est compris entre les cumuls $22$ et $41$, donc la médiane appartient à $[5 ; 9[$."
         },
         {
           "id": "premiere_d_maths_numerique_l15_statistiques_p03_q5",
@@ -1107,15 +1097,10 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_numerique_l15_statistiques_p06_q3",
             "type": "mcq",
-            "prompt": "Pour $125$ élèves, les temps de sport hebdomadaires sont regroupés en classes $[0 ; 20[$, $[20 ; 40[$, $[40 ; 60[$, $[60 ; 100[$, $[100 ; 140[$, $[140 ; 200[$, d’effectifs $35$, $41$, $30$, $12$, $5$, $2$. La moyenne du temps de sport est :",
-            "options": [
-              "$35{,}00$ minutes",
-              "$49{,}80$ minutes",
-              "$125$ minutes",
-              "$39{,}84$ minutes"
-            ],
+            "prompt": "Pour $40$ élèves, les temps de sport hebdomadaires sont regroupés en classes $[0 ; 10[$, $[10 ; 20[$, $[20 ; 40[$, $[40 ; 60[$, d’effectifs $6$, $10$, $14$, $10$. La moyenne du temps de sport est :",
+            "options": ["$25$ minutes","$30$ minutes","$40$ minutes","$27{,}5$ minutes"],
             "correctAnswerIndex": 3,
-            "explanation": "La somme des produits vaut $4980$ pour $125$ élèves : la moyenne est $39{,}84$ minutes."
+            "explanation": "Centres $5$, $15$, $30$, $50$ ; somme des produits $6 \\times 5 + 10 \\times 15 + 14 \\times 30 + 10 \\times 50 = 30 + 150 + 420 + 500 = 1\\ 100$ ; moyenne $= \\frac{1\\ 100}{40} = 27{,}5$ minutes."
           }
         },
         {
@@ -1197,15 +1182,10 @@ export const MATHS_1ERE_D_L15_STATISTIQUES: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l15_statistiques_p06_q3",
           "type": "mcq",
-          "prompt": "Pour $125$ élèves, les temps de sport hebdomadaires sont regroupés en classes $[0 ; 20[$, $[20 ; 40[$, $[40 ; 60[$, $[60 ; 100[$, $[100 ; 140[$, $[140 ; 200[$, d’effectifs $35$, $41$, $30$, $12$, $5$, $2$. La moyenne du temps de sport est :",
-          "options": [
-            "$35{,}00$ minutes",
-            "$49{,}80$ minutes",
-            "$125$ minutes",
-            "$39{,}84$ minutes"
-          ],
+          "prompt": "Pour $40$ élèves, les temps de sport hebdomadaires sont regroupés en classes $[0 ; 10[$, $[10 ; 20[$, $[20 ; 40[$, $[40 ; 60[$, d’effectifs $6$, $10$, $14$, $10$. La moyenne du temps de sport est :",
+          "options": ["$25$ minutes","$30$ minutes","$40$ minutes","$27{,}5$ minutes"],
           "correctAnswerIndex": 3,
-          "explanation": "La somme des produits vaut $4980$ pour $125$ élèves : la moyenne est $39{,}84$ minutes."
+          "explanation": "Centres $5$, $15$, $30$, $50$ ; somme des produits $6 \\times 5 + 10 \\times 15 + 14 \\times 30 + 10 \\times 50 = 30 + 150 + 420 + 500 = 1\\ 100$ ; moyenne $= \\frac{1\\ 100}{40} = 27{,}5$ minutes."
         },
         {
           "id": "premiere_d_maths_numerique_l15_statistiques_p06_q4",

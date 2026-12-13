@@ -81,15 +81,10 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p01_q3",
             "type": "mcq",
-            "prompt": "Après simplification, le taux d’accroissement de $f(x) = x^2 - 2$ entre $3$ et $x$ vaut :",
-            "options": [
-              "$x - 3$",
-              "$x + 3$",
-              "$x^2 - 9$",
-              "$2x$"
-            ],
+            "prompt": "Après simplification, le taux d’accroissement de $f(x) = x^2 + 1$ entre $4$ et $x$ vaut :",
+            "options": ["$x - 4$","$x + 4$","$x^2 - 16$","$2x$"],
             "correctAnswerIndex": 1,
-            "explanation": "La factorisation de $x^2 - 9$ et la simplification par $x - 3$ laissent $x + 3$."
+            "explanation": "Le taux vaut $\\frac{(x^2 + 1) - 17}{x - 4} = \\frac{x^2 - 16}{x - 4}$ ; la factorisation $(x - 4)(x + 4)$ et la simplification par $x - 4$ laissent $x + 4$."
           }
         },
         {
@@ -203,15 +198,10 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p01_q3",
           "type": "mcq",
-          "prompt": "Après simplification, le taux d’accroissement de $f(x) = x^2 - 2$ entre $3$ et $x$ vaut :",
-          "options": [
-            "$x - 3$",
-            "$x + 3$",
-            "$x^2 - 9$",
-            "$2x$"
-          ],
+          "prompt": "Après simplification, le taux d’accroissement de $f(x) = x^2 + 1$ entre $4$ et $x$ vaut :",
+          "options": ["$x - 4$","$x + 4$","$x^2 - 16$","$2x$"],
           "correctAnswerIndex": 1,
-          "explanation": "La factorisation de $x^2 - 9$ et la simplification par $x - 3$ laissent $x + 3$."
+          "explanation": "Le taux vaut $\\frac{(x^2 + 1) - 17}{x - 4} = \\frac{x^2 - 16}{x - 4}$ ; la factorisation $(x - 4)(x + 4)$ et la simplification par $x - 4$ laissent $x + 4$."
         },
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p01_q4",
@@ -307,10 +297,10 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p02_q1",
             "type": "fill_words",
-            "prompt": "Le coefficient directeur de la tangente à la courbe de $f$ au point d'abscisse $x_0$ est ___.",
-            "options": ["$f'(x_0)$","$f(x_0)$","$x_0$","$0$"],
+            "prompt": "Si $f'(-1) = 4$, le coefficient directeur de la tangente à la courbe de $f$ au point d'abscisse $-1$ est ___.",
+            "options": ["$4$","$f(-1)$","$-1$","$0$"],
             "correctAnswerIndex": 0,
-            "explanation": "La pente de la tangente est le nombre dérivé $f'(x_0)$."
+            "explanation": "La pente de la tangente est le nombre dérivé : $f'(-1) = 4$."
           }
         },
         {
@@ -323,15 +313,10 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_numerique_l06_derivation_p02_q2",
             "type": "mcq",
-            "prompt": "Une équation de la tangente à la courbe de $f$ au point d’abscisse $x_0$ est :",
-            "options": [
-              "$y = f(x_0)(x - x_0) + f'(x_0)$",
-              "$y = f'(x_0)(x - x_0) + f(x_0)$",
-              "$y = f'(x) + f(x)$",
-              "$y = x_0(x - f(x_0)) + f'(x_0)$"
-            ],
+            "prompt": "On a $f(2) = -1$ et $f'(2) = 3$. Une équation de la tangente au point d’abscisse $2$ est :",
+            "options": ["$y = -(x - 2) + 3$","$y = 3x - 7$","$y = 3x - 1$","$y = 3x + 5$"],
             "correctAnswerIndex": 1,
-            "explanation": "Le coefficient directeur est $f'(x_0)$ et la droite passe par le point d’ordonnée $f(x_0)$."
+            "explanation": "$y = f'(2)(x - 2) + f(2) = 3(x - 2) - 1 = 3x - 7$."
           }
         },
         {
@@ -445,23 +430,18 @@ export const MATHS_1ERE_D_L06_DERIVATION: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p02_q1",
           "type": "fill_words",
-          "prompt": "Le coefficient directeur de la tangente à la courbe de $f$ au point d'abscisse $x_0$ est ___.",
-          "options": ["$f'(x_0)$","$f(x_0)$","$x_0$","$0$"],
+          "prompt": "Si $f'(-1) = 4$, le coefficient directeur de la tangente à la courbe de $f$ au point d'abscisse $-1$ est ___.",
+          "options": ["$4$","$f(-1)$","$-1$","$0$"],
           "correctAnswerIndex": 0,
-          "explanation": "La pente de la tangente est le nombre dérivé $f'(x_0)$."
+          "explanation": "La pente de la tangente est le nombre dérivé : $f'(-1) = 4$."
         },
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p02_q2",
           "type": "mcq",
-          "prompt": "Une équation de la tangente à la courbe de $f$ au point d’abscisse $x_0$ est :",
-          "options": [
-            "$y = f(x_0)(x - x_0) + f'(x_0)$",
-            "$y = f'(x_0)(x - x_0) + f(x_0)$",
-            "$y = f'(x) + f(x)$",
-            "$y = x_0(x - f(x_0)) + f'(x_0)$"
-          ],
+          "prompt": "On a $f(2) = -1$ et $f'(2) = 3$. Une équation de la tangente au point d’abscisse $2$ est :",
+          "options": ["$y = -(x - 2) + 3$","$y = 3x - 7$","$y = 3x - 1$","$y = 3x + 5$"],
           "correctAnswerIndex": 1,
-          "explanation": "Le coefficient directeur est $f'(x_0)$ et la droite passe par le point d’ordonnée $f(x_0)$."
+          "explanation": "$y = f'(2)(x - 2) + f(2) = 3(x - 2) - 1 = 3x - 7$."
         },
         {
           "id": "premiere_d_maths_numerique_l06_derivation_p02_q3",
