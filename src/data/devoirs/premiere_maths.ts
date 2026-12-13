@@ -8,6 +8,8 @@ import type { DevoirExercise } from '../../lib/curriculum/types';
 
 const S2 = 'premiere_c_maths_numerique_l01_equations_inequations_second_degre';
 const BA = 'premiere_c_maths_geometrie_l02_barycentre';
+const GF = 'premiere_c_maths_numerique_l03_generalites_fonctions';
+const DE = 'premiere_c_maths_numerique_l04_denombrement';
 /** Texte brut : les « \ » du LaTeX s'écrivent une seule fois. */
 const r = String.raw;
 
@@ -392,6 +394,390 @@ export const DEVOIRS: Record<string, DevoirExercise> = {
         ask: r`Sur quel ensemble $g$ est-elle définie ? Quelle est sa ligne de niveau $1$ ?`,
         steps: [r`$MB$ ne doit pas être nul : $g$ est définie sur le plan privé du point $B$.`, r`$\dfrac{MA}{MB}=1$ équivaut à $MA=MB$ : c’est la médiatrice de $[AB]$.`],
         check: { options: [r`Plan privé de $B$ ; médiatrice de $[AB]$`, r`Tout le plan ; cercle de centre $I$`, r`Plan privé de $A$ ; droite $(AB)$`, r`Plan privé de $B$ ; cercle de diamètre $[AB]$`], correct: 0 },
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // 1re C — Leçon 3 : Généralités sur les fonctions
+  // ===========================================================================
+  [`${GF}_p01`]: {
+    id: `${GF}_p01_devoir`,
+    statement: r`On considère les applications $f:\mathbb{R}\to\mathbb{R}$, $f(x)=3x-2$ ; $g:\mathbb{R}\to\mathbb{R}$, $g(x)=x^2$ ; $h:[0\,;+\infty[\to\mathbb{R}$, $h(x)=x^2+3$.`,
+    questions: [
+      {
+        ask: r`Calcule l’image de $-1$ par $f$, puis l’antécédent de $7$ par $f$.`,
+        steps: [r`$f(-1)=3\times(-1)-2=-5$.`, r`$3x-2=7$ donne $x=3$ : l’antécédent de $7$ est $3$.`],
+        check: { options: [r`$-5$ et $3$`, r`$-1$ et $7$`, r`$5$ et $3$`, r`$-5$ et $\dfrac{5}{3}$`], correct: 0 },
+      },
+      {
+        ask: r`Démontre que $f$ est injective.`,
+        steps: [r`Soient $a$ et $b$ réels tels que $f(a)=f(b)$ : $3a-2=3b-2$.`, r`Donc $3a=3b$, puis $a=b$ : $f$ est injective.`],
+        check: { options: [r`$f(a)=f(b)\Rightarrow a=b$`, r`$f(0)\neq f(1)$ suffit`, r`$f$ est croissante en un point`, r`$f(a)=f(b)\Rightarrow a=-b$`], correct: 0 },
+      },
+      {
+        ask: r`$g$ est-elle injective ? Justifie.`,
+        steps: [r`$g(-2)=4$ et $g(2)=4$ : le réel $4$ a deux antécédents, $-2$ et $2$.`, r`$g$ n’est donc pas injective.`],
+        check: { options: [r`Non : $4$ a deux antécédents, $-2$ et $2$`, r`Oui : $g(a)=g(b)\Rightarrow a=b$`, r`Non : $-1$ n’a pas d’antécédent`, r`Oui : c’est une fonction carré`], correct: 0 },
+      },
+      {
+        ask: r`Démontre que $h$ est injective.`,
+        steps: [r`Si $h(a)=h(b)$ avec $a\geq 0$, $b\geq 0$ : $a^2+3=b^2+3$, donc $a^2=b^2$.`, r`$a$ et $b$ étant positifs, $a=b$ : $h$ est injective.`],
+        check: { options: [r`$a^2=b^2$ et $a,b\geq 0$ donnent $a=b$`, r`$a^2=b^2$ donne toujours $a=b$`, r`$h$ n’est pas injective`, r`$h(a)=h(b)$ donne $a=-b$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${GF}_p02`]: {
+    id: `${GF}_p02_devoir`,
+    statement: r`On utilise la formule $x\mapsto x^2-4$ avec différents ensembles, et l’application $k:\mathbb{R}\to\mathbb{R}$, $k(x)=-2x+5$. On note $m:[0\,;+\infty[\to[-4\,;+\infty[$, $m(x)=x^2-4$.`,
+    questions: [
+      {
+        ask: r`L’application $\mathbb{R}\to\mathbb{R}$, $x\mapsto x^2-4$ est-elle surjective ?`,
+        steps: [r`$x^2-4=-5$ donne $x^2=-1$ : pas de solution réelle.`, r`$-5$ n’a pas d’antécédent : elle n’est pas surjective.`],
+        check: { options: [r`Non : $-5$ n’a pas d’antécédent`, r`Oui : tout réel a un antécédent`, r`Oui : $0$ a deux antécédents`, r`Non : $0$ a deux antécédents`], correct: 0 },
+      },
+      {
+        ask: r`L’application $\mathbb{R}\to[-4\,;+\infty[$, $x\mapsto x^2-4$ est-elle surjective ?`,
+        steps: [r`Pour $y\geq -4$, l’équation $x^2=y+4$ a au moins une solution car $y+4\geq 0$.`, r`Oui : tout élément de l’ensemble d’arrivée a au moins un antécédent.`],
+        check: { options: [r`Oui, car $y+4\geq 0$`, r`Non, car $-5$ n’a pas d’antécédent`, r`Non, car elle n’est pas injective`, r`Oui, car elle est bijective`], correct: 0 },
+      },
+      {
+        ask: r`Montre que $k$ est bijective et donne l’antécédent d’un réel $y$.`,
+        steps: [r`$-2x+5=y$ équivaut à $x=\dfrac{5-y}{2}$ : une solution et une seule.`, r`$k$ est bijective ; l’antécédent de $y$ est $\dfrac{5-y}{2}$.`],
+        check: { options: [r`$\dfrac{5-y}{2}$`, r`$\dfrac{y-5}{2}$`, r`$-2y+5$`, r`$\dfrac{y+5}{-2}$`], correct: 0 },
+      },
+      {
+        ask: r`$m$ est bijective. Quel est l’unique antécédent de $5$ par $m$ ?`,
+        steps: [r`$x^2-4=5$ donne $x^2=9$, donc $x=3$ ou $x=-3$.`, r`Seul $x=3$ est dans $[0\,;+\infty[$ : l’antécédent est $3$.`],
+        check: { options: [r`$3$`, r`$-3$`, r`$-3$ et $3$`, r`$\sqrt{5}$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${GF}_p03`]: {
+    id: `${GF}_p03_devoir`,
+    statement: r`On considère les bijections $f:\mathbb{R}\to\mathbb{R}$, $f(x)=2x+6$, et $g:[0\,;+\infty[\to[1\,;+\infty[$, $g(x)=x^2+1$. Le plan est muni d’un repère orthonormé.`,
+    questions: [
+      {
+        ask: r`Détermine la bijection réciproque de $f$.`,
+        steps: [r`$2x+6=y$ équivaut à $x=\dfrac{y-6}{2}$.`, r`$f^{-1}:\mathbb{R}\to\mathbb{R}$, $f^{-1}(x)=\dfrac{x-6}{2}$.`],
+        check: { options: [r`$f^{-1}(x)=\dfrac{x-6}{2}$`, r`$f^{-1}(x)=\dfrac{1}{2x+6}$`, r`$f^{-1}(x)=2x-6$`, r`$f^{-1}(x)=\dfrac{x+6}{2}$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $f^{-1}(10)$.`,
+        steps: [r`$f^{-1}(10)=\dfrac{10-6}{2}=2$.`, r`Vérification : $f(2)=4+6=10$.`],
+        check: { options: [r`$2$`, r`$26$`, r`$8$`, r`$\dfrac{1}{26}$`], correct: 0 },
+      },
+      {
+        ask: r`Détermine la bijection réciproque de $g$ (ensembles et formule).`,
+        steps: [r`Pour $y\geq 1$, $x^2+1=y$ donne $x=\sqrt{y-1}$ (on garde $x\geq 0$).`, r`$g^{-1}:[1\,;+\infty[\to[0\,;+\infty[$, $g^{-1}(x)=\sqrt{x-1}$.`],
+        check: { options: [r`De $[1\,;+\infty[$ vers $[0\,;+\infty[$ : $\sqrt{x-1}$`, r`De $[0\,;+\infty[$ vers $[1\,;+\infty[$ : $\sqrt{x}-1$`, r`De $[1\,;+\infty[$ vers $[0\,;+\infty[$ : $-\sqrt{x-1}$`, r`De $\mathbb{R}$ vers $\mathbb{R}$ : $x^2-1$`], correct: 0 },
+      },
+      {
+        ask: r`Le point $(1\,;8)$ est sur la courbe de $f$. Quel point correspondant est sur la courbe de $f^{-1}$ ?`,
+        steps: [r`Les deux courbes sont symétriques par rapport à la droite $y=x$ : on échange abscisse et ordonnée.`, r`Le point $(8\,;1)$, et en effet $f^{-1}(8)=1$.`],
+        check: { options: [r`$(8\,;1)$`, r`$(-1\,;-8)$`, r`$(1\,;-8)$`, r`$\left(1\,;\dfrac{1}{8}\right)$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${GF}_p04`]: {
+    id: `${GF}_p04_devoir`,
+    statement: r`On considère $f(x)=\sqrt{x-2}$ et $g(x)=\dfrac{1}{x-5}$, puis $u(x)=\dfrac{x+4}{x-1}$ et $v(x)=x-1$.`,
+    questions: [
+      {
+        ask: r`Détermine l’ensemble de définition de $f+g$.`,
+        steps: [r`$D_f=[2\,;+\infty[$ et $D_g=\mathbb{R}\setminus\{5\}$.`, r`$D_{f+g}=D_f\cap D_g=[2\,;5[\,\cup\,]5\,;+\infty[$.`],
+        check: { options: [r`$[2\,;5[\,\cup\,]5\,;+\infty[$`, r`$[2\,;+\infty[$`, r`$\mathbb{R}\setminus\{5\}$`, r`$]2\,;5[$`], correct: 0 },
+      },
+      {
+        ask: r`Détermine l’ensemble de définition de $\dfrac{g}{f}$.`,
+        steps: [r`Il faut $x\in D_f\cap D_g$ et $f(x)\neq 0$, c’est-à-dire $x\neq 2$.`, r`$D=]2\,;5[\,\cup\,]5\,;+\infty[$.`],
+        check: { options: [r`$]2\,;5[\,\cup\,]5\,;+\infty[$`, r`$[2\,;5[\,\cup\,]5\,;+\infty[$`, r`$]2\,;+\infty[$`, r`$\mathbb{R}\setminus\{2\,;5\}$`], correct: 0 },
+      },
+      {
+        ask: r`Simplifie $uv$ et donne son ensemble de définition.`,
+        steps: [r`$u(x)v(x)=\dfrac{x+4}{x-1}\times(x-1)=x+4$.`, r`Mais $u$ n’est pas définie en $1$ : $uv(x)=x+4$ sur $\mathbb{R}\setminus\{1\}$.`],
+        check: { options: [r`$x+4$ sur $\mathbb{R}\setminus\{1\}$`, r`$x+4$ sur $\mathbb{R}$`, r`$x-4$ sur $\mathbb{R}\setminus\{1\}$`, r`$x+4$ sur $\mathbb{R}\setminus\{-4\,;1\}$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est la restriction de $x\mapsto|x-3|$ à $[3\,;+\infty[$ ?`,
+        steps: [r`Pour $x\geq 3$, $x-3\geq 0$, donc $|x-3|=x-3$.`, r`La restriction est $x\mapsto x-3$ sur $[3\,;+\infty[$.`],
+        check: { options: [r`$x\mapsto x-3$`, r`$x\mapsto 3-x$`, r`$x\mapsto x+3$`, r`$x\mapsto|x|-3$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${GF}_p05`]: {
+    id: `${GF}_p05_devoir`,
+    statement: r`On considère $f(x)=x^2+9$ et $g(x)=6x$ sur $\mathbb{R}$, puis les fonctions $x\mapsto x$ et $x\mapsto x^2$ sur $[0\,;1]$, et enfin $x\mapsto x+\dfrac{1}{x}$ sur $]0\,;+\infty[$.`,
+    questions: [
+      {
+        ask: r`Calcule et factorise $f(x)-g(x)$.`,
+        steps: [r`$f(x)-g(x)=x^2-6x+9$.`, r`C’est une identité remarquable : $(x-3)^2$.`],
+        check: { options: [r`$(x-3)^2$`, r`$(x+3)^2$`, r`$(x-3)(x+3)$`, r`$x^2+6x+9$`], correct: 0 },
+      },
+      {
+        ask: r`Compare $f$ et $g$ sur $\mathbb{R}$.`,
+        steps: [r`$(x-3)^2\geq 0$ pour tout réel $x$, donc $f(x)\geq g(x)$.`, r`$f\geq g$ sur $\mathbb{R}$, avec égalité seulement en $x=3$.`],
+        check: { options: [r`$f\geq g$ sur $\mathbb{R}$`, r`$f\leq g$ sur $\mathbb{R}$`, r`$f\geq g$ seulement pour $x\geq 3$`, r`On ne peut pas comparer`], correct: 0 },
+      },
+      {
+        ask: r`Compare $x^2$ et $x$ sur $[0\,;1]$.`,
+        steps: [r`$x-x^2=x(1-x)$ ; sur $[0\,;1]$, $x\geq 0$ et $1-x\geq 0$, donc $x(1-x)\geq 0$.`, r`$x^2\leq x$ sur $[0\,;1]$.`],
+        check: { options: [r`$x^2\leq x$`, r`$x^2\geq x$`, r`$x^2=x$`, r`Cela dépend du point`], correct: 0 },
+      },
+      {
+        ask: r`Démontre que $x+\dfrac{1}{x}\geq 2$ pour tout $x>0$.`,
+        steps: [r`$x+\dfrac{1}{x}-2=\dfrac{x^2-2x+1}{x}=\dfrac{(x-1)^2}{x}$.`, r`Numérateur $\geq 0$, dénominateur $>0$ : la différence est positive ou nulle, d’où l’inégalité.`],
+        check: { options: [r`Car $x+\dfrac{1}{x}-2=\dfrac{(x-1)^2}{x}\geq 0$`, r`Car l’inégalité est vraie pour $x=1$`, r`Car $x\geq 1$`, r`Car $\dfrac{1}{x}\geq 1$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${GF}_p06`]: {
+    id: `${GF}_p06_devoir`,
+    statement: r`On considère $f(x)=x+3$ et $g(x)=x^2$ sur $\mathbb{R}$, puis $u(x)=\sqrt{x}$ et $v(x)=\dfrac{1}{x-4}$, et enfin $h(x)=\sqrt{2x+1}$.`,
+    questions: [
+      {
+        ask: r`Calcule $g\circ f(x)$.`,
+        steps: [r`On applique d’abord $f$ : $f(x)=x+3$.`, r`Puis $g$ : $g\circ f(x)=g(x+3)=(x+3)^2$.`],
+        check: { options: [r`$(x+3)^2$`, r`$x^2+3$`, r`$x^2+9$`, r`$3x^2$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $f\circ g(x)$, puis compare $g\circ f(1)$ et $f\circ g(1)$.`,
+        steps: [r`$f\circ g(x)=f(x^2)=x^2+3$.`, r`$g\circ f(1)=16$ et $f\circ g(1)=4$ : les deux composées sont différentes.`],
+        check: { options: [r`$x^2+3$ ; $16$ et $4$`, r`$(x+3)^2$ ; $16$ et $16$`, r`$x^2+3$ ; $4$ et $16$`, r`$x^2+9$ ; $16$ et $10$`], correct: 0 },
+      },
+      {
+        ask: r`Détermine l’ensemble de définition de $v\circ u$.`,
+        steps: [r`Il faut $x\geq 0$ (pour $u$) et $u(x)\neq 4$, soit $\sqrt{x}\neq 4$, c’est-à-dire $x\neq 16$.`, r`$D=[0\,;16[\,\cup\,]16\,;+\infty[$.`],
+        check: { options: [r`$[0\,;16[\,\cup\,]16\,;+\infty[$`, r`$[0\,;4[\,\cup\,]4\,;+\infty[$`, r`$\mathbb{R}\setminus\{4\}$`, r`$]0\,;+\infty[$`], correct: 0 },
+      },
+      {
+        ask: r`Écris $h$ comme une composée de deux fonctions simples.`,
+        steps: [r`On calcule d’abord $2x+1$, puis on prend la racine carrée.`, r`$h=q\circ p$ avec $p(x)=2x+1$ et $q(x)=\sqrt{x}$.`],
+        check: { options: [r`$q\circ p$ avec $p(x)=2x+1$, $q(x)=\sqrt{x}$`, r`$p\circ q$ avec $p(x)=2x+1$, $q(x)=\sqrt{x}$`, r`$q\circ p$ avec $p(x)=\sqrt{x}$, $q(x)=2x+1$`, r`Le produit de $2x+1$ par $\sqrt{x}$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${GF}_p07`]: {
+    id: `${GF}_p07_devoir`,
+    statement: r`Le plan est muni d’un repère orthonormé $(O\,;I\,;J)$. On note $(C_f)$ la courbe de $f(x)=x^2$ et $g(x)=(x+2)^2-5$. On considère aussi la fonction racine carrée, et une fonction $\varphi$ dont la courbe passe par $A(1\,;2)$.`,
+    questions: [
+      {
+        ask: r`Par quelle transformation obtient-on la courbe de $g$ à partir de $(C_f)$ ?`,
+        steps: [r`$g(x)=f(x-(-2))+(-5)$.`, r`C’est la translation de vecteur de coordonnées $(-2\,;-5)$.`],
+        check: { options: [r`Translation de vecteur $(-2\,;-5)$`, r`Translation de vecteur $(2\,;-5)$`, r`Translation de vecteur $(-2\,;5)$`, r`Symétrie d’axe $(OJ)$`], correct: 0 },
+      },
+      {
+        ask: r`Quel est le sommet de la parabole représentant $g$ ?`,
+        steps: [r`Le sommet de $(C_f)$ est $O(0\,;0)$.`, r`Son image par la translation est $(-2\,;-5)$.`],
+        check: { options: [r`$(-2\,;-5)$`, r`$(2\,;5)$`, r`$(2\,;-5)$`, r`$(0\,;-5)$`], correct: 0 },
+      },
+      {
+        ask: r`Comment obtient-on la courbe de $x\mapsto\sqrt{-x}$ à partir de celle de $x\mapsto\sqrt{x}$ ? Sur quel ensemble est-elle définie ?`,
+        steps: [r`$x\mapsto f(-x)$ : symétrie orthogonale d’axe $(OJ)$.`, r`Il faut $-x\geq 0$ : elle est définie sur $]-\infty\,;0]$.`],
+        check: { options: [r`Symétrie d’axe $(OJ)$ ; $]-\infty\,;0]$`, r`Symétrie d’axe $(OI)$ ; $[0\,;+\infty[$`, r`Symétrie de centre $O$ ; $\mathbb{R}$`, r`Symétrie d’axe $(OJ)$ ; $[0\,;+\infty[$`], correct: 0 },
+      },
+      {
+        ask: r`Quel point correspond à $A(1\,;2)$ sur la courbe de $x\mapsto-\varphi(-x)$ ?`,
+        steps: [r`La courbe de $x\mapsto-\varphi(-x)$ est l’image de celle de $\varphi$ par la symétrie de centre $O$.`, r`L’image de $A(1\,;2)$ est $(-1\,;-2)$.`],
+        check: { options: [r`$(-1\,;-2)$`, r`$(-1\,;2)$`, r`$(1\,;-2)$`, r`$(2\,;1)$`], correct: 0 },
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // 1re C — Leçon 4 : Dénombrement
+  // ===========================================================================
+  [`${DE}_p01`]: {
+    id: `${DE}_p01_devoir`,
+    statement: r`On donne $A=\{a\,;b\,;c\,;d\,;e\}$ et $B=\{c\,;e\,;f\,;g\}$. Dans une classe de $40$ élèves, $22$ jouent au football, $15$ au basket et $6$ pratiquent les deux sports.`,
+    questions: [
+      {
+        ask: r`Détermine $A\cap B$.`,
+        steps: [r`On garde les éléments communs aux deux ensembles.`, r`$A\cap B=\{c\,;e\}$.`],
+        check: { options: [r`$\{c\,;e\}$`, r`$\{a\,;b\,;d\}$`, r`$\{a\,;b\,;c\,;d\,;e\,;f\,;g\}$`, r`$\{c\}$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\mathrm{Card}(A\cup B)$ avec la formule.`,
+        steps: [r`$\mathrm{Card}(A\cup B)=5+4-2$.`, r`$\mathrm{Card}(A\cup B)=7$.`],
+        check: { options: [r`$7$`, r`$9$`, r`$2$`, r`$11$`], correct: 0 },
+      },
+      {
+        ask: r`Combien d’élèves pratiquent au moins l’un des deux sports ?`,
+        steps: [r`On note $\mathcal{F}$ les footballeurs et $\mathcal{K}$ les basketteurs : $\mathrm{Card}(\mathcal{F}\cup\mathcal{K})=22+15-6$.`, r`$31$ élèves.`],
+        check: { options: [r`$31$`, r`$37$`, r`$43$`, r`$25$`], correct: 0 },
+      },
+      {
+        ask: r`Combien d’élèves ne pratiquent aucun des deux sports ?`,
+        steps: [r`Ce sont les élèves du complémentaire de la réunion.`, r`$40-31=9$ élèves.`],
+        check: { options: [r`$9$`, r`$3$`, r`$18$`, r`$34$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${DE}_p02`]: {
+    id: `${DE}_p02_devoir`,
+    statement: r`On note $E=\{1\,;2\,;3\,;\dots\,;12\}$ et $A$ l’ensemble des multiples de $3$ appartenant à $E$. Dans un groupe de $50$ élèves, $18$ portent des lunettes.`,
+    questions: [
+      {
+        ask: r`Détermine $\bar A$, le complémentaire de $A$ dans $E$.`,
+        steps: [r`$A=\{3\,;6\,;9\,;12\}$.`, r`$\bar A=\{1\,;2\,;4\,;5\,;7\,;8\,;10\,;11\}$.`],
+        check: { options: [r`$\{1\,;2\,;4\,;5\,;7\,;8\,;10\,;11\}$`, r`$\{3\,;6\,;9\,;12\}$`, r`$\{2\,;4\,;6\,;8\,;10\,;12\}$`, r`$\{1\,;2\,;4\,;5\,;7\,;8\}$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\mathrm{Card}(\bar A)$ sans compter un par un.`,
+        steps: [r`$\mathrm{Card}(E)=\mathrm{Card}(A)+\mathrm{Card}(\bar A)$.`, r`$\mathrm{Card}(\bar A)=12-4=8$.`],
+        check: { options: [r`$8$`, r`$4$`, r`$16$`, r`$9$`], correct: 0 },
+      },
+      {
+        ask: r`Que valent $A\cap\bar A$ et $A\cup\bar A$ ?`,
+        steps: [r`Aucun élément n’est à la fois dans $A$ et hors de $A$ : $A\cap\bar A=\varnothing$.`, r`Réunis, ils redonnent tout l’ensemble : $A\cup\bar A=E$.`],
+        check: { options: [r`$\varnothing$ et $E$`, r`$E$ et $\varnothing$`, r`$A$ et $E$`, r`$\varnothing$ et $A$`], correct: 0 },
+      },
+      {
+        ask: r`Combien d’élèves du groupe ne portent pas de lunettes ?`,
+        steps: [r`C’est le cardinal du complémentaire dans le groupe.`, r`$50-18=32$ élèves.`],
+        check: { options: [r`$32$`, r`$68$`, r`$18$`, r`$22$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${DE}_p03`]: {
+    id: `${DE}_p03_devoir`,
+    statement: r`On donne $A=\{x\,;y\}$ et $B=\{1\,;2\,;3\}$. Un maquis propose $4$ entrées, $5$ plats et $3$ desserts.`,
+    questions: [
+      {
+        ask: r`Liste les éléments de $A\times B$. Combien y en a-t-il ?`,
+        steps: [r`$(x;1)$, $(x;2)$, $(x;3)$, $(y;1)$, $(y;2)$, $(y;3)$.`, r`$\mathrm{Card}(A\times B)=2\times 3=6$.`],
+        check: { options: [r`$6$`, r`$5$`, r`$8$`, r`$9$`], correct: 0 },
+      },
+      {
+        ask: r`Le couple $(1\,;x)$ appartient-il à $A\times B$ ?`,
+        steps: [r`Dans $A\times B$, le premier élément vient de $A$ et le second de $B$.`, r`Non : $(1\,;x)$ appartient à $B\times A$. L’ordre compte.`],
+        check: { options: [r`Non, il appartient à $B\times A$`, r`Oui, c’est le même que $(x\,;1)$`, r`Oui, car $1\in B$ et $x\in A$`, r`Non, car $1\notin B$`], correct: 0 },
+      },
+      {
+        ask: r`Combien de menus « entrée + plat » différents peut-on composer ?`,
+        steps: [r`Un menu est un couple (entrée ; plat).`, r`$4\times 5=20$ menus.`],
+        check: { options: [r`$20$`, r`$9$`, r`$45$`, r`$10$`], correct: 0 },
+      },
+      {
+        ask: r`Combien de menus « entrée + plat + dessert » ?`,
+        steps: [r`Un menu est un triplet (entrée ; plat ; dessert).`, r`$4\times 5\times 3=60$ menus.`],
+        check: { options: [r`$60$`, r`$12$`, r`$23$`, r`$120$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${DE}_p04`]: {
+    id: `${DE}_p04_devoir`,
+    statement: r`Un cadenas s’ouvre avec un code de $4$ chiffres (de $0$ à $9$). On forme aussi des « mots » de $3$ lettres (avec ou sans sens) avec les lettres A, B, C, D, E. Un QCM comporte $5$ questions, chacune avec $3$ réponses possibles. Enfin, $E=\{2\,;7\,;9\}$.`,
+    questions: [
+      {
+        ask: r`Combien de codes différents existe-t-il pour le cadenas ?`,
+        steps: [r`Un code est un $4$-uplet de l’ensemble des $10$ chiffres (répétitions permises).`, r`$10^4=10\,000$ codes.`],
+        check: { options: [r`$10\,000$`, r`$5\,040$`, r`$40$`, r`$210$`], correct: 0 },
+      },
+      {
+        ask: r`Combien de mots de $3$ lettres peut-on former ?`,
+        steps: [r`Un mot est un triplet de $\{A\,;B\,;C\,;D\,;E\}$, lettres répétables.`, r`$5^3=125$ mots.`],
+        check: { options: [r`$125$`, r`$60$`, r`$15$`, r`$243$`], correct: 0 },
+      },
+      {
+        ask: r`La liste $(2\,;2\,;7)$ est-elle un triplet de $E$ ?`,
+        steps: [r`Ses trois éléments appartiennent à $E$.`, r`Oui : dans un $p$-uplet, un élément peut être répété.`],
+        check: { options: ['Oui, la répétition est permise', 'Non, 2 est répété', 'Non, 9 manque', 'Oui, mais seulement si l’ordre ne compte pas'], correct: 0 },
+      },
+      {
+        ask: r`De combien de façons peut-on remplir la grille du QCM (une réponse par question) ?`,
+        steps: [r`Une grille remplie est un $5$-uplet de l’ensemble des $3$ réponses.`, r`$3^5=243$ façons.`],
+        check: { options: [r`$243$`, r`$125$`, r`$15$`, r`$60$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${DE}_p05`]: {
+    id: `${DE}_p05_devoir`,
+    statement: r`$10$ coureurs disputent une course ; on récompense les trois premiers (or, argent, bronze). On range aussi $5$ livres différents sur une étagère. Enfin, $E=\{2\,;5\,;8\,;9\}$.`,
+    questions: [
+      {
+        ask: r`Calcule $A_8^3$.`,
+        steps: [r`Produit de $3$ entiers consécutifs dont le plus grand est $8$.`, r`$A_8^3=8\times 7\times 6=336$.`],
+        check: { options: [r`$336$`, r`$56$`, r`$512$`, r`$24$`], correct: 0 },
+      },
+      {
+        ask: r`Combien de podiums différents sont possibles ?`,
+        steps: [r`Un podium est un arrangement de $3$ coureurs parmi $10$ (ordre important, pas de répétition).`, r`$A_{10}^3=10\times 9\times 8=720$.`],
+        check: { options: [r`$720$`, r`$120$`, r`$1\,000$`, r`$30$`], correct: 0 },
+      },
+      {
+        ask: r`De combien de façons peut-on ranger les $5$ livres ?`,
+        steps: [r`C’est une permutation des $5$ livres.`, r`$5!=5\times 4\times 3\times 2\times 1=120$.`],
+        check: { options: [r`$120$`, r`$25$`, r`$3\,125$`, r`$60$`], correct: 0 },
+      },
+      {
+        ask: r`La liste $(2\,;5\,;2)$ est-elle un arrangement d’éléments de $E$ ?`,
+        steps: [r`Dans un arrangement, les éléments sont deux à deux distincts.`, r`Non : $2$ apparaît deux fois.`],
+        check: { options: ['Non, 2 est répété', 'Oui, ce sont des éléments de E', 'Oui, l’ordre est respecté', 'Non, 8 et 9 manquent'], correct: 0 },
+      },
+    ],
+  },
+
+  [`${DE}_p06`]: {
+    id: `${DE}_p06_devoir`,
+    statement: r`Une classe doit choisir une délégation de $3$ élèves parmi $8$ volontaires. On forme aussi un comité de $2$ filles choisies parmi $5$ et d’$1$ garçon choisi parmi $4$.`,
+    questions: [
+      {
+        ask: r`Combien de délégations différentes sont possibles ?`,
+        steps: [r`L’ordre ne compte pas : c’est une combinaison de $3$ parmi $8$.`, r`$C_8^3=\dfrac{8\times 7\times 6}{3!}=\dfrac{336}{6}=56$.`],
+        check: { options: [r`$56$`, r`$336$`, r`$24$`, r`$512$`], correct: 0 },
+      },
+      {
+        ask: r`Les délégations {Awa, Koffi, Yao} et {Yao, Awa, Koffi} sont-elles différentes ?`,
+        steps: [r`Une combinaison est un ensemble : l’ordre d’écriture n’a pas d’importance.`, r`Non, c’est la même délégation.`],
+        check: { options: ['Non, c’est la même délégation', 'Oui, l’ordre change', 'Oui, Yao est en premier', 'Cela dépend du chef de délégation'], correct: 0 },
+      },
+      {
+        ask: r`Calcule $C_9^7$ en utilisant la symétrie.`,
+        steps: [r`$C_9^7=C_9^{9-7}=C_9^2$.`, r`$C_9^2=\dfrac{9\times 8}{2}=36$.`],
+        check: { options: [r`$36$`, r`$72$`, r`$63$`, r`$181\,440$`], correct: 0 },
+      },
+      {
+        ask: r`Combien de comités différents peut-on former ?`,
+        steps: [r`Filles : $C_5^2=10$ ; garçon : $C_4^1=4$.`, r`Principe multiplicatif : $10\times 4=40$ comités.`],
+        check: { options: [r`$40$`, r`$14$`, r`$84$`, r`$20$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${DE}_p07`]: {
+    id: `${DE}_p07_devoir`,
+    statement: r`Une urne contient $6$ boules numérotées de $1$ à $6$. On tire $2$ boules de trois façons : simultanément ; successivement sans remise ; successivement avec remise. On veut aussi développer $(x+2)^3$.`,
+    questions: [
+      {
+        ask: r`Combien de tirages simultanés sont possibles ?`,
+        steps: [r`L’ordre ne compte pas : combinaison.`, r`$C_6^2=\dfrac{6\times 5}{2}=15$.`],
+        check: { options: [r`$15$`, r`$30$`, r`$36$`, r`$12$`], correct: 0 },
+      },
+      {
+        ask: r`Combien de tirages successifs sans remise ?`,
+        steps: [r`Ordre et pas de répétition : arrangement.`, r`$A_6^2=6\times 5=30$.`],
+        check: { options: [r`$30$`, r`$15$`, r`$36$`, r`$11$`], correct: 0 },
+      },
+      {
+        ask: r`Combien de tirages successifs avec remise ?`,
+        steps: [r`Ordre et répétitions : $2$-uplets.`, r`$6^2=36$.`],
+        check: { options: [r`$36$`, r`$30$`, r`$12$`, r`$64$`], correct: 0 },
+      },
+      {
+        ask: r`Développe $(x+2)^3$ avec la formule du binôme.`,
+        steps: [r`Coefficients $C_3^0=1$, $C_3^1=3$, $C_3^2=3$, $C_3^3=1$ : $x^3+3x^2\times 2+3x\times 2^2+2^3$.`, r`$(x+2)^3=x^3+6x^2+12x+8$.`],
+        check: { options: [r`$x^3+6x^2+12x+8$`, r`$x^3+8$`, r`$x^3+3x^2+3x+8$`, r`$x^3+6x^2+6x+8$`], correct: 0 },
       },
     ],
   },
