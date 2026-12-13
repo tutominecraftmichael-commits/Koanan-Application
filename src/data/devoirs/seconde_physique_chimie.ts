@@ -12,6 +12,12 @@ const C2 = 'seconde_c_chimie_ch2';
 const P2 = 'seconde_c_physique_ch2';
 const C3 = 'seconde_c_chimie_ch3';
 const P3 = 'seconde_c_physique_ch3';
+const C4 = 'seconde_c_chimie_ch4';
+const P4 = 'seconde_c_physique_ch4';
+const C5 = 'seconde_c_chimie_ch5';
+const P5 = 'seconde_c_physique_ch5';
+const C6 = 'seconde_c_chimie_ch6';
+const P6 = 'seconde_c_physique_ch6';
 
 /** Texte brut : les « \ » du LaTeX s'écrivent une seule fois. */
 const r = String.raw;
@@ -872,6 +878,402 @@ export const DEVOIRS: Record<string, DevoirExercise> = {
         ask: r`On remplace le câble par un ressort de raideur $k=300$ N/m, parallèle au plan. De combien s’allonge-t-il ?`,
         steps: [r`Le ressort doit exercer la même force : $T=15$ N.`, r`$x=\dfrac{T}{k}=\dfrac{15}{300}=0{,}05$ m $=5$ cm.`],
         check: { options: [r`$5$ cm`, r`$20$ cm`, r`$0{,}5$ cm`, r`$8{,}7$ cm`], correct: 0 },
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // Chimie, leçon 4 : Ions et molécules (2nde C)
+  // ---------------------------------------------------------------------------
+  [`${C4}_p1`]: {
+    id: `${C4}_p1_devoir`,
+    statement: r`On donne : lithium Li ($Z=3$), soufre S ($Z=16$) et calcium Ca ($Z=20$, formule K² L⁸ M⁸ N²). Gaz rares : hélium ($Z=2$, K²) et argon ($Z=18$, K² L⁸ M⁸).`,
+    questions: [
+      {
+        ask: r`Quel ion forme le lithium ? Quelle règle respecte-t-il ?`,
+        steps: [r`Li : K² L¹. En perdant son électron externe, il obtient la structure K² de l’hélium.`, r`Il forme l’ion Li⁺ et respecte la règle du duet.`],
+        check: { options: ['Li⁺ ; règle du duet', 'Li⁻ ; règle de l’octet', 'Li³⁺ ; règle du duet', 'Li⁺ ; règle de l’octet'], correct: 0 },
+      },
+      {
+        ask: r`Quel ion forme le soufre ? Quelle est sa formule électronique ?`,
+        steps: [r`S : K² L⁸ M⁶. Il gagne $2$ électrons pour avoir $8$ électrons externes.`, r`Ion sulfure S²⁻ : K² L⁸ M⁸, la structure de l’argon.`],
+        check: { options: ['S²⁻ ; K² L⁸ M⁸', 'S²⁺ ; K² L⁸ M⁴', 'S⁶⁺ ; K² L⁸', 'S⁻ ; K² L⁸ M⁷'], correct: 0 },
+      },
+      {
+        ask: r`Combien d’électrons possèdent l’ion S²⁻ et l’ion Ca²⁺ ?`,
+        steps: [r`S²⁻ : $16+2=18$ électrons.`, r`Ca²⁺ : $20-2=18$ électrons. Les deux ont la structure de l’argon.`],
+        check: { options: ['18 et 18', '14 et 22', '18 et 22', '16 et 20'], correct: 0 },
+      },
+      {
+        ask: r`Combien de protons contient le noyau de l’ion S²⁻ ? Justifie.`,
+        steps: [r`Lors de la formation d’un ion, seul le cortège électronique change ; le noyau n’est pas modifié.`, r`L’ion S²⁻ garde $16$ protons.`],
+        check: { options: ['16', '18', '14', '32'], correct: 0 },
+      },
+    ],
+  },
+
+  [`${C4}_p2`]: {
+    id: `${C4}_p2_devoir`,
+    statement: r`Un composé ionique est électriquement neutre. On donne les ions : ammonium NH₄⁺, chlorure Cl⁻, aluminium Al³⁺, sulfate SO₄²⁻, calcium Ca²⁺, phosphate PO₄³⁻, magnésium Mg²⁺ et nitrate NO₃⁻.`,
+    questions: [
+      {
+        ask: r`Donne la formule et le nom du composé formé des ions NH₄⁺ et Cl⁻.`,
+        steps: [r`Charges $+1$ et $-1$ : un ion de chaque.`, r`NH₄Cl : chlorure d’ammonium.`],
+        check: { options: ['NH₄Cl, chlorure d’ammonium', 'NH₄Cl₂, chlorure d’ammonium', '(NH₄)₂Cl, ammoniac', 'NH₃Cl, chlorure d’azote'], correct: 0 },
+      },
+      {
+        ask: r`Donne la formule du sulfate d’aluminium.`,
+        steps: [r`Il faut autant de charges $+$ que de charges $-$ : $2\times(+3)=+6$ et $3\times(-2)=-6$.`, r`Formule : Al₂(SO₄)₃.`],
+        check: { options: ['Al₂(SO₄)₃', 'AlSO₄', 'Al₃(SO₄)₂', 'Al(SO₄)₃'], correct: 0 },
+      },
+      {
+        ask: r`Donne la formule du phosphate de calcium.`,
+        steps: [r`$3\times(+2)=+6$ et $2\times(-3)=-6$.`, r`Formule : Ca₃(PO₄)₂.`],
+        check: { options: ['Ca₃(PO₄)₂', 'CaPO₄', 'Ca₂(PO₄)₃', 'Ca(PO₄)₂'], correct: 0 },
+      },
+      {
+        ask: r`Donne la formule du nitrate de magnésium et vérifie son électroneutralité.`,
+        steps: [r`Mg²⁺ porte $+2$ ; il faut deux ions NO₃⁻ ($-1$ chacun).`, r`Mg(NO₃)₂ : $+2+2\times(-1)=0$.`],
+        check: { options: ['Mg(NO₃)₂', 'MgNO₃', 'Mg₂NO₃', 'Mg₂(NO₃)₃'], correct: 0 },
+      },
+    ],
+  },
+
+  [`${C4}_p3`]: {
+    id: `${C4}_p3_devoir`,
+    statement: r`On donne : hydrogène H ($Z=1$), azote N ($Z=7$), oxygène O ($Z=8$) et chlore Cl ($Z=17$). On étudie les molécules d’ammoniac NH₃, de dioxygène O₂ et de chlorure d’hydrogène HCl.`,
+    questions: [
+      {
+        ask: r`Combien de liaisons covalentes l’atome d’azote doit-il former ? Justifie.`,
+        steps: [r`N : K² L⁵, il a $5$ électrons externes et il lui en manque $3$ pour l’octet.`, r`Il met en commun $3$ électrons : sa valence est $3$, il forme $3$ liaisons.`],
+        check: { options: ['3', '5', '1', '8'], correct: 0 },
+      },
+      {
+        ask: r`Décris la représentation de Lewis de NH₃ et sa géométrie.`,
+        steps: [r`L’azote est lié à $3$ atomes H par $3$ liaisons simples et garde $1$ doublet non liant.`, r`Les $4$ doublets se repoussent : la molécule est pyramidale.`],
+        check: { options: ['3 liaisons N–H, 1 doublet non liant, pyramidale', '3 liaisons N–H, aucun doublet non liant, plane', '3 liaisons N–H, 2 doublets non liants, coudée', '1 liaison triple, linéaire'], correct: 0 },
+      },
+      {
+        ask: r`Quel type de liaison relie les deux atomes de la molécule O₂ ? Combien de doublets non liants porte chaque atome ?`,
+        steps: [r`O : K² L⁶, il lui manque $2$ électrons : les deux atomes mettent en commun $2$ paires, c’est une liaison double.`, r`Chaque O garde $2$ doublets non liants ($2+2\times 2=6$ électrons externes au départ).`],
+        check: { options: ['Liaison double ; 2 doublets non liants chacun', 'Liaison simple ; 3 doublets non liants chacun', 'Liaison triple ; 1 doublet non liant chacun', 'Liaison double ; aucun doublet non liant'], correct: 0 },
+      },
+      {
+        ask: r`Décris la représentation de Lewis de HCl.`,
+        steps: [r`H (valence $1$) et Cl (K² L⁸ M⁷, valence $1$) forment une liaison simple H–Cl.`, r`Le chlore garde $3$ doublets non liants ; l’hydrogène respecte le duet.`],
+        check: { options: ['Liaison simple, 3 doublets non liants sur Cl', 'Liaison double, 2 doublets non liants sur Cl', 'Liaison simple, aucun doublet non liant', 'Liaison ionique H⁺ Cl⁻'], correct: 0 },
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // Physique, leçon 4 : Principe de l'inertie (2nde C)
+  // ---------------------------------------------------------------------------
+  [`${P4}_p1_systemes_principe_inertie_mouvements`]: {
+    id: `${P4}_p1_systemes_principe_inertie_mouvements_devoir`,
+    statement: r`Un palet autoporteur glisse sur une table à coussin d’air horizontale, dans le référentiel terrestre (considéré comme galiléen). On enregistre la position de son centre d’inertie G toutes les $\tau=50$ ms : les points sont alignés et régulièrement espacés de $1{,}5$ cm. Le palet tourne aussi sur lui-même.`,
+    questions: [
+      {
+        ask: r`Le palet est-il un système pseudo-isolé ? Justifie.`,
+        steps: [r`Il est soumis à son poids $\vec P$ et à la réaction $\vec R$ du coussin d’air (frottements négligeables).`, r`Ces deux forces se compensent : $\vec P+\vec R=\vec 0$. Le palet est pseudo-isolé.`],
+        check: { options: [r`Oui : $\vec P+\vec R=\vec 0$`, r`Non : il est soumis à son poids`, r`Oui : il n’est soumis à aucune force`, r`Non : il tourne sur lui-même`], correct: 0 },
+      },
+      {
+        ask: r`Quel est le mouvement de G ? Calcule sa vitesse.`,
+        steps: [r`Points alignés et équidistants : mouvement rectiligne uniforme, comme le prévoit le principe de l’inertie.`, r`$v=\dfrac{0{,}015}{0{,}050}=0{,}30$ m/s.`],
+        check: { options: [r`Rectiligne uniforme, $0{,}30$ m/s`, r`Rectiligne uniforme, $0{,}075$ m/s`, r`Rectiligne accéléré, $0{,}30$ m/s`, r`Circulaire uniforme, $0{,}30$ m/s`], correct: 0 },
+      },
+      {
+        ask: r`Un point situé au bord du palet a-t-il aussi un mouvement rectiligne ?`,
+        steps: [r`Seul le centre d’inertie G a un mouvement rectiligne uniforme (mouvement d’ensemble).`, r`Le point du bord tourne aussi autour de G (mouvement propre) : sa trajectoire est courbe.`],
+        check: { options: ['Non : sa trajectoire est courbe', 'Oui : tous les points vont en ligne droite', 'Oui : il est immobile', 'Non : il est immobile'], correct: 0 },
+      },
+      {
+        ask: r`Quelle distance G parcourt-il en $5$ s ?`,
+        steps: [r`Le mouvement est uniforme : $d=v\,\Delta t$.`, r`$d=0{,}30\times 5=1{,}5$ m.`],
+        check: { options: [r`$1{,}5$ m`, r`$0{,}06$ m`, r`$7{,}5$ m`, r`$15$ m`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${P4}_p2_determination_centre_inertie_barycentre`]: {
+    id: `${P4}_p2_determination_centre_inertie_barycentre_devoir`,
+    statement: r`Deux petites billes A et B, de masses $m_A=300$ g et $m_B=900$ g, sont reliées par une tige de masse négligeable de longueur $AB=60$ cm. Par ailleurs, une barre de longueur $1{,}2$ m, de masse négligeable, porte une masse de $15$ kg à son extrémité gauche et une masse de $5$ kg à son extrémité droite.`,
+    questions: [
+      {
+        ask: r`À quelle distance de A se trouve le centre d’inertie G du système {A, B} ?`,
+        steps: [r`$m_A\,\overrightarrow{GA}+m_B\,\overrightarrow{GB}=\vec 0$ donne $AG=\dfrac{m_B}{m_A+m_B}\times AB$.`, r`$AG=\dfrac{900}{1\,200}\times 60=45$ cm.`],
+        check: { options: [r`$45$ cm`, r`$15$ cm`, r`$30$ cm`, r`$20$ cm`], correct: 0 },
+      },
+      {
+        ask: r`Où serait G si les deux billes avaient la même masse ?`,
+        steps: [r`Avec $m_A=m_B$, $\overrightarrow{GA}+\overrightarrow{GB}=\vec 0$.`, r`G est le milieu de $[AB]$.`],
+        check: { options: [r`Au milieu de $[AB]$`, r`En A`, r`En B`, r`Hors du segment $[AB]$`], correct: 0 },
+      },
+      {
+        ask: r`Où se trouve le centre d’inertie d’une plaque rectangulaire homogène ?`,
+        steps: [r`Pour un solide homogène, G est au centre de symétrie.`, r`Celui d’un rectangle est le point d’intersection de ses diagonales.`],
+        check: { options: ['À l’intersection des diagonales', 'À un sommet', 'Au milieu d’un côté', 'Hors de la plaque'], correct: 0 },
+      },
+      {
+        ask: r`À quelle distance de l’extrémité gauche faut-il placer l’appui pour que la barre reste horizontale ?`,
+        steps: [r`L’appui doit être sous le centre d’inertie : $x=\dfrac{5}{15+5}\times 1{,}2$ depuis la gauche.`, r`$x=0{,}30$ m (plus près de la masse la plus lourde).`],
+        check: { options: [r`$0{,}30$ m`, r`$0{,}90$ m`, r`$0{,}60$ m`, r`$0{,}40$ m`], correct: 0 },
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // Chimie, leçon 5 : Mole et grandeurs molaires (2nde C)
+  // ---------------------------------------------------------------------------
+  [`${C5}_p1`]: {
+    id: `${C5}_p1_devoir`,
+    statement: r`Constante d’Avogadro : $N_A=6{,}02\times 10^{23}$ mol⁻¹. Un clou contient $0{,}25$ mol d’atomes de fer. Un flacon contient $9{,}03\times 10^{23}$ molécules de dioxygène. Un verre contient $3{,}0$ mol de molécules d’eau H₂O.`,
+    questions: [
+      {
+        ask: r`Combien d’atomes de fer contient le clou ?`,
+        steps: [r`$N=n\times N_A=0{,}25\times 6{,}02\times 10^{23}$.`, r`$N\approx 1{,}5\times 10^{23}$ atomes.`],
+        check: { options: [r`$1{,}5\times 10^{23}$`, r`$2{,}4\times 10^{24}$`, r`$6{,}02\times 10^{23}$`, r`$4{,}2\times 10^{-25}$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle quantité de dioxygène contient le flacon ?`,
+        steps: [r`$n=\dfrac{N}{N_A}=\dfrac{9{,}03\times 10^{23}}{6{,}02\times 10^{23}}$.`, r`$n=1{,}5$ mol.`],
+        check: { options: [r`$1{,}5$ mol`, r`$0{,}67$ mol`, r`$5{,}4\times 10^{47}$ mol`, r`$3{,}0$ mol`], correct: 0 },
+      },
+      {
+        ask: r`Combien d’atomes d’hydrogène contient le verre d’eau ?`,
+        steps: [r`Chaque molécule H₂O contient $2$ atomes H : $n(\text{H})=2\times 3{,}0=6{,}0$ mol.`, r`$N(\text{H})=6{,}0\times 6{,}02\times 10^{23}\approx 3{,}6\times 10^{24}$ atomes.`],
+        check: { options: [r`$3{,}6\times 10^{24}$`, r`$1{,}8\times 10^{24}$`, r`$6{,}0\times 10^{23}$`, r`$5{,}4\times 10^{24}$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est l’unité de $N_A$ ? Pourquoi ?`,
+        steps: [r`$N_A=\dfrac{N}{n}$ : un nombre (sans unité) divisé par une quantité en mol.`, r`Son unité est donc mol⁻¹ (nombre d’entités par mole).`],
+        check: { options: ['mol⁻¹', 'mol', 'g/mol', 'Elle n’a pas d’unité'], correct: 0 },
+      },
+    ],
+  },
+
+  [`${C5}_p2`]: {
+    id: `${C5}_p2_devoir`,
+    statement: r`Masses molaires atomiques : $M(\text{H})=1$ g/mol ; $M(\text{C})=12$ g/mol ; $M(\text{O})=16$ g/mol ; $M(\text{Ca})=40$ g/mol.`,
+    questions: [
+      {
+        ask: r`Calcule la masse molaire du dioxyde de carbone CO₂.`,
+        steps: [r`$M(\text{CO}_2)=M(\text{C})+2\,M(\text{O})=12+2\times 16$.`, r`$M=44$ g/mol.`],
+        check: { options: [r`$44$ g/mol`, r`$28$ g/mol`, r`$40$ g/mol`, r`$60$ g/mol`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la masse molaire du glucose C₆H₁₂O₆.`,
+        steps: [r`$M=6\times 12+12\times 1+6\times 16=72+12+96$.`, r`$M=180$ g/mol.`],
+        check: { options: [r`$180$ g/mol`, r`$29$ g/mol`, r`$168$ g/mol`, r`$192$ g/mol`], correct: 0 },
+      },
+      {
+        ask: r`Quelle quantité de matière contient un sachet de $90$ g de glucose ?`,
+        steps: [r`$n=\dfrac{m}{M}=\dfrac{90}{180}$.`, r`$n=0{,}50$ mol.`],
+        check: { options: [r`$0{,}50$ mol`, r`$2{,}0$ mol`, r`$16\,200$ mol`, r`$0{,}20$ mol`], correct: 0 },
+      },
+      {
+        ask: r`Quelle masse de carbonate de calcium CaCO₃ faut-il peser pour avoir $0{,}30$ mol ?`,
+        steps: [r`$M(\text{CaCO}_3)=40+12+3\times 16=100$ g/mol.`, r`$m=n\times M=0{,}30\times 100=30$ g.`],
+        check: { options: [r`$30$ g`, r`$0{,}003$ g`, r`$333$ g`, r`$20{,}4$ g`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${C5}_p3`]: {
+    id: `${C5}_p3_devoir`,
+    statement: r`Volume molaire : $V_m=22{,}4$ L/mol dans les CNTP et $V_m=24$ L/mol dans les conditions du laboratoire. Densité d’un gaz par rapport à l’air : $d=\dfrac{M}{29}$. Données : $M(\text{N})=14$ g/mol ; $M(\text{O})=16$ g/mol ; $M(\text{Cl})=35{,}5$ g/mol.`,
+    questions: [
+      {
+        ask: r`Quelle quantité de matière contient un flacon de $6{,}72$ L de dioxygène dans les CNTP ?`,
+        steps: [r`$n=\dfrac{V}{V_m}=\dfrac{6{,}72}{22{,}4}$.`, r`$n=0{,}30$ mol.`],
+        check: { options: [r`$0{,}30$ mol`, r`$3{,}3$ mol`, r`$0{,}28$ mol`, r`$150$ mol`], correct: 0 },
+      },
+      {
+        ask: r`Quel volume occupent $0{,}25$ mol de diazote N₂ dans les conditions du laboratoire ?`,
+        steps: [r`$V=n\times V_m=0{,}25\times 24$.`, r`$V=6{,}0$ L. (D’après la loi d’Avogadro-Ampère, $0{,}25$ mol de n’importe quel gaz occuperaient ce même volume.)`],
+        check: { options: [r`$6{,}0$ L`, r`$5{,}6$ L`, r`$96$ L`, r`$0{,}010$ L`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la densité du dichlore Cl₂. Où s’accumule-t-il en cas de fuite ?`,
+        steps: [r`$M(\text{Cl}_2)=2\times 35{,}5=71$ g/mol, donc $d=\dfrac{71}{29}\approx 2{,}45$.`, r`$d>1$ : le dichlore est plus lourd que l’air, il s’accumule au sol.`],
+        check: { options: [r`$d\approx 2{,}45$ ; au sol`, r`$d\approx 1{,}22$ ; au sol`, r`$d\approx 2{,}45$ ; au plafond`, r`$d\approx 0{,}41$ ; au plafond`], correct: 0 },
+      },
+      {
+        ask: r`Un gaz a une densité $d=1{,}10$ par rapport à l’air. Calcule sa masse molaire. Parmi N₂, O₂ et Cl₂, lequel est-ce ?`,
+        steps: [r`$M=29\times d=29\times 1{,}10\approx 31{,}9$ g/mol, soit environ $32$ g/mol.`, r`$M(\text{O}_2)=2\times 16=32$ g/mol : c’est le dioxygène.`],
+        check: { options: [r`$32$ g/mol : O₂`, r`$28$ g/mol : N₂`, r`$71$ g/mol : Cl₂`, r`$26$ g/mol : N₂`], correct: 0 },
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // Physique, leçon 5 : Équilibre d'un solide mobile autour d'un axe fixe (2nde C)
+  // ---------------------------------------------------------------------------
+  [`${P5}_p1_effet_rotation_moment_force`]: {
+    id: `${P5}_p1_effet_rotation_moment_force_devoir`,
+    statement: r`Un mécanicien serre un écrou avec une clé : il exerce une force de $80$ N perpendiculaire au manche, à $0{,}45$ m de l’axe de l’écrou. Un apprenti utilise une clé plus courte et exerce sa force perpendiculairement à $0{,}30$ m de l’axe.`,
+    questions: [
+      {
+        ask: r`Calcule le moment de la force du mécanicien par rapport à l’axe de l’écrou.`,
+        steps: [r`$\mathcal M=F\times d$, où $d$ est le bras de levier (distance de l’axe à la droite d’action).`, r`$\mathcal M=80\times 0{,}45=36$ N·m.`],
+        check: { options: [r`$36$ N·m`, r`$177$ N·m`, r`$80$ N·m`, r`$3{,}6$ N·m`], correct: 0 },
+      },
+      {
+        ask: r`Quelle force l’apprenti doit-il exercer pour obtenir le même moment ?`,
+        steps: [r`$F'\times 0{,}30=36$.`, r`$F'=\dfrac{36}{0{,}30}=120$ N : plus le bras de levier est court, plus il faut forcer.`],
+        check: { options: [r`$120$ N`, r`$53$ N`, r`$10{,}8$ N`, r`$80$ N`], correct: 0 },
+      },
+      {
+        ask: r`Le mécanicien tire maintenant sur la clé dans l’axe du manche, vers l’écrou. Que vaut le moment ?`,
+        steps: [r`La droite d’action de la force passe alors par l’axe de rotation.`, r`Le bras de levier est nul : $\mathcal M=0$, la force ne fait pas tourner l’écrou.`],
+        check: { options: [r`$0$ N·m`, r`$36$ N·m`, r`$-36$ N·m`, r`$80$ N·m`], correct: 0 },
+      },
+      {
+        ask: r`Pour desserrer, il fait tourner la clé dans l’autre sens. Que devient le signe du moment ?`,
+        steps: [r`Le moment est une grandeur algébrique : on choisit un sens positif de rotation.`, r`Une force qui fait tourner dans le sens opposé a un moment de signe opposé.`],
+        check: { options: ['Il change de signe', 'Il garde le même signe', 'Il devient nul', 'Il double'], correct: 0 },
+      },
+    ],
+  },
+
+  [`${P5}_p2_theoreme_moments_conditions_generales`]: {
+    id: `${P5}_p2_theoreme_moments_conditions_generales_devoir`,
+    statement: r`1) Sur une balançoire à bascule horizontale, Awa ($30$ kg) est assise à $2{,}4$ m de l’axe et Yao ($45$ kg) de l’autre côté. 2) Une tenaille a des poignées de $30$ cm et des mâchoires de $3$ cm à partir de l’axe ; on serre les poignées avec une force de $150$ N perpendiculaire. 3) Une barrière homogène de $4$ m, de poids $80$ N, tourne autour d’un axe situé à une extrémité ; un contrepoids, placé de l’autre côté de l’axe à $0{,}50$ m, la maintient horizontale.`,
+    questions: [
+      {
+        ask: r`À quelle distance de l’axe Yao doit-il s’asseoir pour équilibrer la balançoire ?`,
+        steps: [r`Théorème des moments : $m_A\,g\times 2{,}4=m_Y\,g\times d$ (le $g$ se simplifie).`, r`$d=\dfrac{30\times 2{,}4}{45}=1{,}6$ m.`],
+        check: { options: [r`$1{,}6$ m`, r`$3{,}6$ m`, r`$2{,}4$ m`, r`$1{,}2$ m`], correct: 0 },
+      },
+      {
+        ask: r`Quelle force les mâchoires exercent-elles sur l’objet serré ?`,
+        steps: [r`Moments égaux : $150\times 30=F\times 3$.`, r`$F=1\,500$ N : la tenaille multiplie la force par $10$.`],
+        check: { options: [r`$1\,500$ N`, r`$15$ N`, r`$450$ N`, r`$4\,500$ N`], correct: 0 },
+      },
+      {
+        ask: r`Quelle force le contrepoids doit-il exercer ?`,
+        steps: [r`Le poids s’applique au milieu de la barrière, à $2$ m de l’axe : moment $80\times 2=160$ N·m.`, r`$F\times 0{,}50=160$, donc $F=320$ N.`],
+        check: { options: [r`$320$ N`, r`$160$ N`, r`$80$ N`, r`$640$ N`], correct: 0 },
+      },
+      {
+        ask: r`Quelles sont les deux conditions d’équilibre d’un solide mobile autour d’un axe fixe ?`,
+        steps: [r`La somme vectorielle des forces (y compris la réaction de l’axe) est nulle.`, r`La somme algébrique des moments par rapport à l’axe est nulle.`],
+        check: { options: ['Somme des forces nulle et somme des moments nulle', 'Somme des moments nulle seulement', 'Toutes les forces de même intensité', 'Somme des forces égale au poids'], correct: 0 },
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // Chimie, leçon 6 : Équation-bilan d'une réaction chimique (2nde C)
+  // ---------------------------------------------------------------------------
+  [`${C6}_p1`]: {
+    id: `${C6}_p1_devoir`,
+    statement: r`1) L’aluminium brûle dans le dioxygène pour donner de l’alumine Al₂O₃. 2) On brûle du propane C₃H₈ dans le dioxygène ; il se forme du dioxyde de carbone et de l’eau. On mélange $2{,}0$ mol de propane et $8{,}0$ mol de dioxygène.`,
+    questions: [
+      {
+        ask: r`Équilibre l’équation : … Al + … O₂ → … Al₂O₃.`,
+        steps: [r`Pour les O : $2\times 3=3\times 2$, donc $3$ O₂ et $2$ Al₂O₃.`, r`$2$ Al₂O₃ contiennent $4$ Al : 4 Al + 3 O₂ → 2 Al₂O₃.`],
+        check: { options: ['4 Al + 3 O₂ → 2 Al₂O₃', '2 Al + 3 O₂ → Al₂O₃', '2 Al + O₂ → Al₂O₃', '4 Al + 6 O₂ → 2 Al₂O₃'], correct: 0 },
+      },
+      {
+        ask: r`Équilibre l’équation de combustion du propane.`,
+        steps: [r`$3$ C donnent $3$ CO₂ ; $8$ H donnent $4$ H₂O.`, r`O à droite : $3\times 2+4=10$, soit $5$ O₂ : C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O.`],
+        check: { options: ['C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O', 'C₃H₈ + 3 O₂ → 3 CO₂ + 4 H₂O', 'C₃H₈ + 5 O₂ → 3 CO₂ + 8 H₂O', 'C₃H₈ + 7 O₂ → 3 CO₂ + 4 H₂O'], correct: 0 },
+      },
+      {
+        ask: r`Quel est le réactif limitant ? Quelle quantité de l’autre réactif reste-t-il ?`,
+        steps: [r`Pour brûler $2{,}0$ mol de propane, il faudrait $5\times 2{,}0=10$ mol de O₂ ; on n’en a que $8{,}0$ : O₂ est limitant.`, r`Propane consommé : $\dfrac{8{,}0}{5}=1{,}6$ mol ; il reste $2{,}0-1{,}6=0{,}4$ mol de propane.`],
+        check: { options: [r`O₂ ; il reste $0{,}4$ mol de propane`, r`Propane ; il reste $6{,}0$ mol de O₂`, r`O₂ ; il reste $1{,}6$ mol de propane`, r`Aucun : le mélange est stœchiométrique`], correct: 0 },
+      },
+      {
+        ask: r`Quelle quantité de dioxyde de carbone se forme ?`,
+        steps: [r`$1$ mol de propane donne $3$ mol de CO₂.`, r`$n(\text{CO}_2)=3\times 1{,}6=4{,}8$ mol.`],
+        check: { options: [r`$4{,}8$ mol`, r`$6{,}0$ mol`, r`$2{,}4$ mol`, r`$1{,}6$ mol`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${C6}_p2`]: {
+    id: `${C6}_p2_devoir`,
+    statement: r`1) On brûle $4{,}8$ g de magnésium dans $3{,}2$ g de dioxygène : 2 Mg + O₂ → 2 MgO ; les deux réactifs disparaissent entièrement. 2) On brûle $4$ L de propane gazeux : C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O (eau liquide) ; tous les volumes de gaz sont mesurés dans les mêmes conditions. L’air contient $20\,\%$ de dioxygène en volume.`,
+    questions: [
+      {
+        ask: r`Quelle masse d’oxyde de magnésium obtient-on ? Quelle loi utilises-tu ?`,
+        steps: [r`Loi de Lavoisier : la masse des produits est égale à la masse des réactifs consommés.`, r`$m(\text{MgO})=4{,}8+3{,}2=8{,}0$ g.`],
+        check: { options: [r`$8{,}0$ g ; loi de Lavoisier`, r`$1{,}6$ g ; loi de Lavoisier`, r`$16$ g ; loi d’Avogadro`, r`$4{,}8$ g ; conservation des éléments`], correct: 0 },
+      },
+      {
+        ask: r`Quel volume de dioxygène faut-il pour brûler le propane ?`,
+        steps: [r`Pour des gaz dans les mêmes conditions, les volumes sont proportionnels aux quantités de matière.`, r`$V(\text{O}_2)=5\times 4=20$ L.`],
+        check: { options: [r`$20$ L`, r`$4$ L`, r`$0{,}8$ L`, r`$12$ L`], correct: 0 },
+      },
+      {
+        ask: r`Quel volume d’air faut-il prélever ?`,
+        steps: [r`$20\,\%$ du volume d’air doit valoir $20$ L : $0{,}20\times V_{\text{air}}=20$.`, r`$V_{\text{air}}=100$ L.`],
+        check: { options: [r`$100$ L`, r`$4$ L`, r`$24$ L`, r`$400$ L`], correct: 0 },
+      },
+      {
+        ask: r`Quel volume de dioxyde de carbone se forme ?`,
+        steps: [r`$1$ volume de propane donne $3$ volumes de CO₂.`, r`$V(\text{CO}_2)=3\times 4=12$ L.`],
+        check: { options: [r`$12$ L`, r`$4$ L`, r`$16$ L`, r`$20$ L`], correct: 0 },
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // Physique, leçon 6 : Quantité de mouvement (2nde C)
+  // ---------------------------------------------------------------------------
+  [`${P6}_p1_vecteur_quantite_mouvement_solide_systeme`]: {
+    id: `${P6}_p1_vecteur_quantite_mouvement_solide_systeme_devoir`,
+    statement: r`1) Un ballon de $450$ g est frappé à $72$ km/h. 2) Sur un même axe orienté, un chariot A ($4{,}0$ kg) roule à $v_A=+3{,}0$ m/s et un chariot B ($2{,}0$ kg) roule à $v_B=-5{,}0$ m/s.`,
+    questions: [
+      {
+        ask: r`Calcule la quantité de mouvement du ballon.`,
+        steps: [r`$m=0{,}450$ kg et $v=\dfrac{72}{3{,}6}=20$ m/s.`, r`$p=m\,v=0{,}450\times 20=9{,}0$ kg·m/s.`],
+        check: { options: [r`$9{,}0$ kg·m/s`, r`$32\,400$ kg·m/s`, r`$32{,}4$ kg·m/s`, r`$0{,}9$ kg·m/s`], correct: 0 },
+      },
+      {
+        ask: r`Quelles sont la direction et le sens du vecteur quantité de mouvement du ballon ?`,
+        steps: [r`$\vec p=m\,\vec v$ avec $m>0$.`, r`$\vec p$ a la même direction et le même sens que le vecteur-vitesse.`],
+        check: { options: ['Ceux du vecteur-vitesse', 'Toujours verticale, vers le bas', 'Opposés au vecteur-vitesse', 'Perpendiculaires au vecteur-vitesse'], correct: 0 },
+      },
+      {
+        ask: r`Calcule la quantité de mouvement totale du système {A, B}.`,
+        steps: [r`$p=m_A\,v_A+m_B\,v_B=4{,}0\times 3{,}0+2{,}0\times(-5{,}0)$.`, r`$p=12-10=+2{,}0$ kg·m/s.`],
+        check: { options: [r`$+2{,}0$ kg·m/s`, r`$+22$ kg·m/s`, r`$-2{,}0$ kg·m/s`, r`$0$ kg·m/s`], correct: 0 },
+      },
+      {
+        ask: r`Déduis-en la vitesse du centre d’inertie G du système.`,
+        steps: [r`$\vec p=M\,\vec v_G$ avec $M=4{,}0+2{,}0=6{,}0$ kg.`, r`$v_G=\dfrac{2{,}0}{6{,}0}\approx+0{,}33$ m/s.`],
+        check: { options: [r`$0{,}33$ m/s`, r`$3{,}0$ m/s`, r`$12$ m/s`, r`$-1{,}0$ m/s`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${P6}_p2_conservation_quantite_mouvement_applications`]: {
+    id: `${P6}_p2_conservation_quantite_mouvement_applications_devoir`,
+    statement: r`1) Un fusil de $4{,}0$ kg, initialement immobile, tire horizontalement une balle de $20$ g à $400$ m/s. 2) Deux patineurs immobiles, A ($60$ kg) et B ($40$ kg), se repoussent sur une glace sans frottement ; B part à $1{,}2$ m/s. 3) Un camion de $3\,000$ kg roulant à $54$ km/h heurte une voiture immobile de $1\,000$ kg et reste accroché à elle.`,
+    questions: [
+      {
+        ask: r`À quelle condition la quantité de mouvement d’un système se conserve-t-elle ?`,
+        steps: [r`Il faut que le système soit isolé ou pseudo-isolé : la somme des forces extérieures est nulle.`, r`Alors $\vec p_{\text{avant}}=\vec p_{\text{après}}$.`],
+        check: { options: ['Le système est isolé ou pseudo-isolé', 'Le système est immobile', 'Les vitesses sont constantes', 'Les masses sont égales'], correct: 0 },
+      },
+      {
+        ask: r`Calcule la vitesse de recul du fusil.`,
+        steps: [r`Avant le tir : $\vec p=\vec 0$. Après : $m\,\vec v+M\,\vec V=\vec 0$.`, r`$V=\dfrac{0{,}020\times 400}{4{,}0}=2{,}0$ m/s, en sens opposé à la balle.`],
+        check: { options: [r`$2{,}0$ m/s, sens opposé à la balle`, r`$2{,}0$ m/s, même sens que la balle`, r`$80$ m/s, sens opposé`, r`$0{,}20$ m/s, sens opposé`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est la vitesse du patineur A ?`,
+        steps: [r`$m_A\,\vec v_A+m_B\,\vec v_B=\vec 0$.`, r`$v_A=\dfrac{40\times 1{,}2}{60}=0{,}80$ m/s, en sens opposé à B.`],
+        check: { options: [r`$0{,}80$ m/s, sens opposé à B`, r`$1{,}8$ m/s, sens opposé à B`, r`$1{,}2$ m/s, même sens que B`, r`$0{,}80$ m/s, même sens que B`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la vitesse de l’ensemble {camion + voiture} juste après le choc.`,
+        steps: [r`$54$ km/h $=15$ m/s. Conservation : $3\,000\times 15=(3\,000+1\,000)\times v$.`, r`$v=\dfrac{45\,000}{4\,000}=11{,}25$ m/s, soit environ $40{,}5$ km/h.`],
+        check: { options: [r`$11{,}25$ m/s`, r`$15$ m/s`, r`$45$ m/s`, r`$3{,}75$ m/s`], correct: 0 },
       },
     ],
   },
