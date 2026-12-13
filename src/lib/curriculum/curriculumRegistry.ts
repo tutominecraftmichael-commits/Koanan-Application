@@ -170,6 +170,7 @@ function packKeysFor(gradeLevel?: string | null, subjects?: readonly StemSubject
 const DEVOIR_LOADERS: Partial<Record<PackKey, () => Promise<{ DEVOIRS: Record<string, DevoirExercise> }>>> = {
   seconde_maths: () => import('../../data/devoirs/seconde_maths'),
   seconde_physique_chimie: () => import('../../data/devoirs/seconde_physique_chimie'),
+  premiere_maths: () => import('../../data/devoirs/premiere_maths'),
 };
 const devoirIndex = new Map<string, DevoirExercise>();
 
