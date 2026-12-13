@@ -23,11 +23,11 @@ registerHooks({
 
 const { getCurriculumChapters, loadAllCurriculum } = await import('../src/lib/curriculum/curriculumRegistry');
 await loadAllCurriculum();
-const { ENTD_L1_SUBJECT_IDS, SRIT_L1_SUBJECT_IDS } = await import('../src/lib/curriculum/lmdTracks');
+const { ENTD_L1_SUBJECT_IDS, ENTD_L2_SUBJECT_IDS, SRIT_L1_SUBJECT_IDS } = await import('../src/lib/curriculum/lmdTracks');
 
 const GRADES = ['6eme', '5eme', '4eme', '3eme', 'seconde_a', 'seconde_c', 'premiere_a1', 'premiere_a2', 'premiere_c', 'premiere_d', 'terminale_a1', 'terminale_a2', 'terminale_c', 'terminale_d'] as const;
 const SUBJECTS = ['maths', 'physique_chimie', 'svt', 'francais', 'histoire_geo', 'philosophie'] as const;
-const SUBJECTS_OF = (grade: string): readonly string[] => (grade === 'lmd_entd_l1' ? ENTD_L1_SUBJECT_IDS : grade === 'lmd_srit_l1' ? SRIT_L1_SUBJECT_IDS : SUBJECTS);
+const SUBJECTS_OF = (grade: string): readonly string[] => (grade === 'lmd_entd_l1' ? ENTD_L1_SUBJECT_IDS : grade === 'lmd_entd_l2' ? ENTD_L2_SUBJECT_IDS : grade === 'lmd_srit_l1' ? SRIT_L1_SUBJECT_IDS : SUBJECTS);
 // Histoire-Géo, Français, Philosophie : les nombres sont des dates ou des repères à retenir, pas des calculs.
 const CALC_SUBJECTS = (s: string) => !['histoire_geo', 'francais', 'philosophie'].includes(s);
 
@@ -82,7 +82,7 @@ const fresh: string[] = [];
 const seen = new Set<string>();
 let checked = 0;
 
-for (const grade of [...GRADES, 'lmd_entd_l1', 'lmd_srit_l1']) {
+for (const grade of [...GRADES, 'lmd_entd_l1', 'lmd_entd_l2', 'lmd_srit_l1']) {
   for (const subject of SUBJECTS_OF(grade)) {
     if (!CALC_SUBJECTS(subject)) continue;
     for (const chapter of getCurriculumChapters(subject as any, grade as any)) {

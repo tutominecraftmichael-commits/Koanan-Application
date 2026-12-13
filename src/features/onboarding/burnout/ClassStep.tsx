@@ -17,6 +17,7 @@ const LYCEE: Array<{ level: string; tone: Tone; icon: React.ElementType; options
 
 const UNIVERSITE: Array<{ id: CurriculumGradeLevel; label: string; hint: string }> = [
   { id: 'lmd_entd_l1', label: 'Licence 1 ENTD', hint: 'Économie numérique' },
+  { id: 'lmd_entd_l2', label: 'Licence 2 ENTD', hint: 'Économie numérique' },
   { id: 'lmd_srit_l1', label: 'Licence 1 SRIT', hint: 'Réseaux et télécoms' },
   { id: 'superieur_lmd', label: 'Autre licence', hint: 'Université ou grande école' },
   { id: 'superieur_bts', label: 'BTS ou prépa', hint: 'Brevet de technicien supérieur, classes prépa' },

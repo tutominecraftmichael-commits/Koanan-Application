@@ -25,6 +25,7 @@ export type CurriculumGradeLevel =
   | 'terminale_a' // Rétrocompatibilité
   // Supérieur (Filières LMD prédéfinies avec niveau + rétrocompatibilité)
   | 'lmd_entd_l1'
+  | 'lmd_entd_l2'
   | 'lmd_srit_l1'
   | 'superieur_lmd'
   | 'superieur_bts';
@@ -133,6 +134,13 @@ export const GRADE_LEVELS: GradeLevelMeta[] = [
     description: 'Économie Numérique et Transformation Digitale — Licence 1 (25 matières)',
   },
   {
+    id: 'lmd_entd_l2',
+    label: 'ENTD — Licence 2 (L2)',
+    category: 'superieur',
+    badge: 'ENTD L2',
+    description: 'Économie Numérique et Transformation Digitale — Licence 2',
+  },
+  {
     id: 'lmd_srit_l1',
     label: 'SRIT — Licence 1 (L1)',
     category: 'superieur',
@@ -203,7 +211,14 @@ export type LmdSubjectId =
   // Lot 7 : SRIT 1 — Économie, Droit & Anglais
   | 'lmd_analyse_economique'
   | 'lmd_intro_droit'
-  | 'lmd_anglais';
+  | 'lmd_anglais'
+  // Lot 8 : ENTD 2 (Licence 2) — d'autres matières arriveront
+  | 'lmd_analyse_convexe'
+  | 'lmd_droit_penal_affaires'
+  | 'lmd_marketing_digital'
+  | 'lmd_referencement_web'
+  | 'lmd_finances_publiques'
+  | 'lmd_environnement_numerique';
 
 export type StemSubjectId = LyceeSubjectId | LmdSubjectId;
 
@@ -218,6 +233,14 @@ export const LYCEE_SUBJECT_IDS: LyceeSubjectId[] = [
 
 export const LMD_SUBJECT_IDS: LmdSubjectId[] = [
   // Ordre prioritaire pour éviter toute collision entre intitulés proches
+  // ENTD 2 en tête : « analyse convexe », « droit pénal des affaires », « marketing digital »
+  // doivent passer avant « analyse », « droit », « marketing »
+  'lmd_analyse_convexe',
+  'lmd_droit_penal_affaires',
+  'lmd_referencement_web',
+  'lmd_marketing_digital',
+  'lmd_finances_publiques',
+  'lmd_environnement_numerique',
   'lmd_intro_droit_num',
   'lmd_droit_numerique',
   'lmd_intro_droit',
@@ -866,6 +889,92 @@ export const STEM_SUBJECTS: Record<StemSubjectId, StemSubjectMeta> = {
       '1com3100',
       '1com3200',
       '1lan3250',
+    ],
+  },
+  // ── ENTD 2 (Licence 2) ──
+  lmd_analyse_convexe: {
+    id: 'lmd_analyse_convexe',
+    name: 'Analyse convexe et optimisation',
+    color: '#2563EB',
+    iconName: 'Calculator',
+    aliases: [
+      'analyse convexe',
+      'analyse convexe et optimisation',
+      'optimisation',
+      'optimisation convexe',
+      'convexite',
+      'recherche operationnelle',
+    ],
+  },
+  lmd_droit_penal_affaires: {
+    id: 'lmd_droit_penal_affaires',
+    name: 'Droit pénal des affaires',
+    color: '#7C3AED',
+    iconName: 'BookOpen',
+    aliases: [
+      'droit penal des affaires',
+      'droit penal',
+      'droit penal affaires',
+      'droit penal economique',
+      'dpa',
+    ],
+  },
+  lmd_marketing_digital: {
+    id: 'lmd_marketing_digital',
+    name: 'Marketing digital',
+    color: '#EC4899',
+    iconName: 'BookOpen',
+    aliases: [
+      'marketing digital',
+      'marketing numerique',
+      'webmarketing',
+      'web marketing',
+      'e marketing',
+      'marketing',
+    ],
+  },
+  lmd_referencement_web: {
+    id: 'lmd_referencement_web',
+    name: 'Référencement web (SEO)',
+    color: '#0EA5E9',
+    iconName: 'BookOpen',
+    aliases: [
+      'referencement web',
+      'referencement naturel',
+      'referencement',
+      'seo',
+      'sea',
+      'seo sea',
+      'web analytics',
+    ],
+  },
+  lmd_finances_publiques: {
+    id: 'lmd_finances_publiques',
+    name: 'Finances publiques à l’ère du numérique',
+    color: '#059669',
+    iconName: 'BookOpen',
+    aliases: [
+      'finances publiques',
+      'finance publique',
+      'finances publiques a l ere du numerique',
+      'finance publique a l ere du numerique',
+      'fiscalite',
+      'budget de l etat',
+    ],
+  },
+  lmd_environnement_numerique: {
+    id: 'lmd_environnement_numerique',
+    name: 'Environnement, développement durable et numérique',
+    color: '#16A34A',
+    iconName: 'Dna',
+    aliases: [
+      'environnement developpement durable et numerique',
+      'environnement et developpement durable',
+      'developpement durable',
+      'environnement',
+      'numerique responsable',
+      'green it',
+      'edd',
     ],
   },
 };

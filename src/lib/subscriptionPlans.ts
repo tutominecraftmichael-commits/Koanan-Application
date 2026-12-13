@@ -162,7 +162,7 @@ export const DISPLAY_PLANS: DisplayPlan[] = [
     available: true,
     recommended: true,
     features: [
-      { title: 'Préparation aux devoirs (Seconde, Première, Terminale, Licence 1 ENTD et SRIT)', detail: 'Séries de 30 questions, sujets de 2 h au format officiel, copie corrigée sur 20.' },
+      { title: 'Préparation aux devoirs (Seconde, Première, Terminale, Licence 1 ENTD et SRIT, Licence 2 ENTD)', detail: 'Séries de 30 questions, sujets de 2 h au format officiel, copie corrigée sur 20.' },
       { title: 'Mode « Je ne comprends pas »', detail: 'KONE, le meilleur ami de KONAN, devient ton professeur particulier : il t’explique, te fait faire des exercices et vérifie que tu as compris. Toutes les matières, 30 messages par jour.' },
       { title: 'Énergie illimitée ∞', detail: 'Autant de séries d’exercices que tu veux.' },
       { title: 'Méthode Feynman à l’oral', detail: 'Explique ta leçon à voix haute, KONE te corrige : 3 vocaux par jour.' },

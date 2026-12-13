@@ -17,8 +17,8 @@ import { isSubjectHidden } from './subjectVisibility';
 // Toute lecture des cours doit être précédée de `await loadCurriculumFor(classe, [matières])` ;
 // les scripts de contrôle appellent loadAllCurriculum().
 // ============================================================================
-export type CurriculumLevel = 'seconde' | 'premiere' | 'terminale' | 'lmd_entd_l1' | 'lmd_srit_l1';
-const LEVELS: CurriculumLevel[] = ['seconde', 'premiere', 'terminale', 'lmd_entd_l1', 'lmd_srit_l1'];
+export type CurriculumLevel = 'seconde' | 'premiere' | 'terminale' | 'lmd_entd_l1' | 'lmd_entd_l2' | 'lmd_srit_l1';
+const LEVELS: CurriculumLevel[] = ['seconde', 'premiere', 'terminale', 'lmd_entd_l1', 'lmd_entd_l2', 'lmd_srit_l1'];
 const SUBJECT_ORDER: StemSubjectId[] = [
   'maths', 'physique_chimie', 'svt', 'francais', 'histoire_geo', 'philosophie',
   'lmd_algorithmique', 'lmd_algebre', 'lmd_analyse', 'lmd_logique_math', 'lmd_stat_descriptive', 'lmd_reseaux',
@@ -28,6 +28,7 @@ const SUBJECT_ORDER: StemSubjectId[] = [
   'lmd_structures_algebriques', 'lmd_geometrie_diff', 'lmd_analyse_2', 'lmd_archi_ordinateurs', 'lmd_algo_python',
   'lmd_optique_geometrique', 'lmd_pde', 'lmd_electrostatique', 'lmd_electrocinetique', 'lmd_electronique_fondamentale', 'lmd_electronique_numerique', 'lmd_mecanique_point',
   'lmd_analyse_economique', 'lmd_intro_droit', 'lmd_anglais',
+  'lmd_analyse_convexe', 'lmd_droit_penal_affaires', 'lmd_marketing_digital', 'lmd_referencement_web', 'lmd_finances_publiques', 'lmd_environnement_numerique',
 ];
 
 type LmdEntdPackKey =
@@ -39,7 +40,15 @@ type LmdSritPackKey =
   | 'lmd_srit_l1_maths_info'
   | 'lmd_srit_l1_physique_elec'
   | 'lmd_srit_l1_eco_droit_lang';
-type LmdPackKey = LmdEntdPackKey | LmdSritPackKey;
+/** ENTD 2 : un paquet par matière (les cours de Licence 2 sont longs, et d'autres matières arriveront). */
+type LmdEntd2PackKey =
+  | 'lmd_entd_l2_analyse_convexe'
+  | 'lmd_entd_l2_droit_penal'
+  | 'lmd_entd_l2_marketing_digital'
+  | 'lmd_entd_l2_referencement_web'
+  | 'lmd_entd_l2_finances_publiques'
+  | 'lmd_entd_l2_environnement';
+type LmdPackKey = LmdEntdPackKey | LmdEntd2PackKey | LmdSritPackKey;
 type LyceePackKey = `${'seconde' | 'premiere' | 'terminale'}_${'maths' | 'physique_chimie' | 'svt' | 'francais' | 'histoire_geo' | 'philosophie'}`;
 type PackKey = LyceePackKey | LmdPackKey;
 
@@ -86,13 +95,25 @@ const LMD_SUBJECT_PACK: Partial<Record<StemSubjectId, LmdPackKey>> = {
   lmd_analyse_economique: 'lmd_srit_l1_eco_droit_lang',
   lmd_intro_droit: 'lmd_srit_l1_eco_droit_lang',
   lmd_anglais: 'lmd_srit_l1_eco_droit_lang',
+  // ENTD L2
+  lmd_analyse_convexe: 'lmd_entd_l2_analyse_convexe',
+  lmd_droit_penal_affaires: 'lmd_entd_l2_droit_penal',
+  lmd_marketing_digital: 'lmd_entd_l2_marketing_digital',
+  lmd_referencement_web: 'lmd_entd_l2_referencement_web',
+  lmd_finances_publiques: 'lmd_entd_l2_finances_publiques',
+  lmd_environnement_numerique: 'lmd_entd_l2_environnement',
 };
+const ENTD2_PACKS: LmdEntd2PackKey[] = [
+  'lmd_entd_l2_analyse_convexe', 'lmd_entd_l2_droit_penal', 'lmd_entd_l2_marketing_digital',
+  'lmd_entd_l2_referencement_web', 'lmd_entd_l2_finances_publiques', 'lmd_entd_l2_environnement',
+];
 
 const ALL_PACK_ORDER: PackKey[] = [
   'seconde_maths', 'seconde_physique_chimie', 'seconde_svt', 'seconde_francais', 'seconde_histoire_geo',
   'premiere_maths', 'premiere_physique_chimie', 'premiere_svt', 'premiere_francais', 'premiere_histoire_geo', 'premiere_philosophie',
   'terminale_maths', 'terminale_physique_chimie', 'terminale_svt', 'terminale_francais', 'terminale_histoire_geo', 'terminale_philosophie',
   'lmd_entd_l1_maths_info', 'lmd_entd_l1_eco_finance', 'lmd_entd_l1_gestion_droit', 'lmd_entd_l1_comm_bureau',
+  ...ENTD2_PACKS,
   'lmd_srit_l1_maths_info', 'lmd_srit_l1_physique_elec', 'lmd_srit_l1_eco_droit_lang',
 ];
 
@@ -119,6 +140,12 @@ const PACK_LOADERS: Partial<Record<PackKey, () => Promise<{ CHAPTERS: Curriculum
   lmd_entd_l1_eco_finance: () => import('../../data/coursePacks/lmd_entd_l1_eco_finance'),
   lmd_entd_l1_gestion_droit: () => import('../../data/coursePacks/lmd_entd_l1_gestion_droit'),
   lmd_entd_l1_comm_bureau: () => import('../../data/coursePacks/lmd_entd_l1_comm_bureau'),
+  lmd_entd_l2_analyse_convexe: () => import('../../data/coursePacks/lmd_entd_l2_analyse_convexe'),
+  lmd_entd_l2_droit_penal: () => import('../../data/coursePacks/lmd_entd_l2_droit_penal'),
+  lmd_entd_l2_marketing_digital: () => import('../../data/coursePacks/lmd_entd_l2_marketing_digital'),
+  lmd_entd_l2_referencement_web: () => import('../../data/coursePacks/lmd_entd_l2_referencement_web'),
+  lmd_entd_l2_finances_publiques: () => import('../../data/coursePacks/lmd_entd_l2_finances_publiques'),
+  lmd_entd_l2_environnement: () => import('../../data/coursePacks/lmd_entd_l2_environnement'),
   lmd_srit_l1_maths_info: () => import('../../data/coursePacks/lmd_srit_l1_maths_info'),
   lmd_srit_l1_physique_elec: () => import('../../data/coursePacks/lmd_srit_l1_physique_elec'),
   lmd_srit_l1_eco_droit_lang: () => import('../../data/coursePacks/lmd_srit_l1_eco_droit_lang'),
@@ -144,6 +171,13 @@ function packKeysFor(gradeLevel?: string | null, subjects?: readonly StemSubject
     if (!subjects?.length) {
       return ['lmd_entd_l1_maths_info', 'lmd_entd_l1_eco_finance', 'lmd_entd_l1_gestion_droit', 'lmd_entd_l1_comm_bureau', 'lmd_srit_l1_eco_droit_lang'];
     }
+    const keys = subjects
+      .map((s) => LMD_SUBJECT_PACK[s])
+      .filter((k): k is LmdPackKey => Boolean(k));
+    return [...new Set(keys)];
+  }
+  if (level === 'lmd_entd_l2') {
+    if (!subjects?.length) return [...ENTD2_PACKS];
     const keys = subjects
       .map((s) => LMD_SUBJECT_PACK[s])
       .filter((k): k is LmdPackKey => Boolean(k));
