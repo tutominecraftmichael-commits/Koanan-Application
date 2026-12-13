@@ -7,6 +7,9 @@
 import type { DevoirExercise } from '../../lib/curriculum/types';
 
 const L01 = 'seconde_c_maths_geometrie_l01_vecteurs_points';
+const G = 'seconde_c_maths_geometrie';
+/** Texte brut : les « \ » du LaTeX s'écrivent une seule fois. */
+const r = String.raw;
 
 export const DEVOIRS: Record<string, DevoirExercise> = {
   // ---------------------------------------------------------------------------
@@ -260,6 +263,351 @@ export const DEVOIRS: Record<string, DevoirExercise> = {
           '$-18-3y=0\\iff y=-6$. Donc $M(7\\,;-6)$.',
         ],
         check: { options: ['$y=-6$', '$y=6$', '$y=-10$', '$y=\\dfrac{10}{3}$'], correct: 0 },
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // Leçon 2 : Symétries et translations (2nde C)
+  // ---------------------------------------------------------------------------
+  [`${G}_ch2_p1`]: {
+    id: `${G}_ch2_p1_devoir`,
+    statement: r`Le plan est muni d’un repère orthonormé. On donne $A(2\,;-1)$, $B(-3\,;4)$, $I(1\,;1)$ et le vecteur $\vec u(4\,;-2)$. On note $t$ la translation de vecteur $\vec u$ et $S_I$ la symétrie centrale de centre $I$.`,
+    questions: [
+      {
+        ask: r`Calcule les coordonnées de $A'=t(A)$.`,
+        steps: [
+          r`$A'=t(A)$ signifie $\vec{AA'}=\vec u$.`,
+          r`Donc $x_{A'}=x_A+4=2+4=6$ et $y_{A'}=y_A-2=-1-2=-3$.`,
+          r`$A'(6\,;-3)$.`,
+        ],
+        check: { options: [r`$A'(6\,;-3)$`, r`$A'(-2\,;1)$`, r`$A'(6\,;1)$`, r`$A'(2\,;-3)$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule les coordonnées de $B'=S_I(B)$.`,
+        steps: [
+          r`$B'=S_I(B)$ signifie que $I$ est le milieu de $[BB']$.`,
+          r`$x_I=\dfrac{x_B+x_{B'}}{2}$ donne $x_{B'}=2x_I-x_B=2-(-3)=5$.`,
+          r`$y_{B'}=2y_I-y_B=2-4=-2$. Donc $B'(5\,;-2)$.`,
+        ],
+        check: { options: [r`$B'(5\,;-2)$`, r`$B'(-1\,;2{,}5)$`, r`$B'(-7\,;6)$`, r`$B'(4\,;-3)$`], correct: 0 },
+      },
+      {
+        ask: r`Détermine les coordonnées du point $C$ tel que $t(C)=B$.`,
+        steps: [
+          r`$t(C)=B$ signifie $\vec{CB}=\vec u$, donc $C$ s’obtient en retranchant $\vec u$ à $B$.`,
+          r`$x_C=-3-4=-7$ et $y_C=4-(-2)=6$.`,
+          r`$C(-7\,;6)$.`,
+        ],
+        check: { options: [r`$C(-7\,;6)$`, r`$C(1\,;2)$`, r`$C(-7\,;2)$`, r`$C(7\,;-6)$`], correct: 0 },
+      },
+      {
+        ask: r`Quels sont les points invariants de $S_I$ ? Et ceux de $t$ ?`,
+        steps: [
+          r`$S_I(M)=M$ signifie que $I$ est le milieu de $[MM]$, donc $M=I$ : seul $I$ est invariant.`,
+          r`$t(M)=M$ signifie $\vec{MM}=\vec u$, soit $\vec u=\vec 0$ : impossible car $\vec u\neq\vec 0$.`,
+          r`Donc $t$ n’a aucun point invariant.`,
+        ],
+        check: { options: [r`$I$ seulement ; aucun pour $t$`, r`$I$ et $O$ ; aucun pour $t$`, r`$I$ seulement ; tous les points pour $t$`, 'Aucun ; aucun'], correct: 0 },
+      },
+    ],
+  },
+
+  [`${G}_ch2_p2`]: {
+    id: `${G}_ch2_p2_devoir`,
+    statement: r`Le plan est muni d’un repère orthonormé (unité : le cm). $(C)$ est le cercle de centre $\Omega(2\,;3)$ et de rayon $5$. $t$ est la translation de vecteur $\vec u(-4\,;1)$ et $S_I$ la symétrie centrale de centre $I(0\,;1)$. $ABC$ est un triangle d’aire $18$ cm² avec $AB=6$ cm. $(d)$ est la droite d’équation $y=2x-3$.`,
+    questions: [
+      {
+        ask: r`Détermine l’image du cercle $(C)$ par la translation $t$.`,
+        steps: [
+          r`Une translation conserve les distances : l’image d’un cercle est un cercle de même rayon.`,
+          r`Son centre est $t(\Omega)$ : $(2-4\,;3+1)=(-2\,;4)$.`,
+          r`Image : le cercle de centre $(-2\,;4)$ et de rayon $5$.`,
+        ],
+        check: { options: [r`Centre $(-2\,;4)$, rayon $5$`, r`Centre $(-2\,;4)$, rayon $10$`, r`Centre $(6\,;2)$, rayon $5$`, r`Centre $(-2\,;4)$, rayon $\sqrt{17}$`], correct: 0 },
+      },
+      {
+        ask: r`Détermine l’image du cercle $(C)$ par la symétrie $S_I$.`,
+        steps: [
+          r`Une symétrie centrale conserve les distances : même rayon $5$.`,
+          r`Centre : $S_I(\Omega)$, avec $I$ milieu : $(2\times 0-2\,;2\times 1-3)=(-2\,;-1)$.`,
+          r`Image : le cercle de centre $(-2\,;-1)$ et de rayon $5$.`,
+        ],
+        check: { options: [r`Centre $(-2\,;-1)$, rayon $5$`, r`Centre $(1\,;2)$, rayon $5$`, r`Centre $(-2\,;-1)$, rayon $2{,}5$`, r`Centre $(2\,;-1)$, rayon $5$`], correct: 0 },
+      },
+      {
+        ask: r`$A'B'C'$ est l’image du triangle $ABC$ par $S_I$. Donne son aire et la longueur $A'B'$.`,
+        steps: [
+          r`Une symétrie centrale est une isométrie : elle conserve les distances et les aires.`,
+          r`Donc $A'B'=AB=6$ cm et l’aire de $A'B'C'$ est $18$ cm².`,
+        ],
+        check: { options: ['$18$ cm² et $6$ cm', '$36$ cm² et $12$ cm', '$18$ cm² et $12$ cm', '$9$ cm² et $3$ cm'], correct: 0 },
+      },
+      {
+        ask: r`Un point $M$ décrit la droite $(d)$ et $N=S_I(M)$. Quel est le lieu du point $N$ ?`,
+        steps: [
+          r`Le lieu de $N$ est l’image de $(d)$ par $S_I$ : une droite parallèle à $(d)$, donc de coefficient directeur $2$.`,
+          r`$M(0\,;-3)\in(d)$ a pour image $N(0\,;2\times 1+3)=(0\,;5)$.`,
+          r`La droite de coefficient $2$ passant par $(0\,;5)$ : $y=2x+5$.`,
+        ],
+        check: { options: [r`La droite $y=2x+5$`, r`La droite $y=2x-3$`, r`La droite $y=-2x+5$`, r`La droite $y=2x+1$`], correct: 0 },
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // Leçon 3 : Droites et plans dans l'espace (2nde C)
+  // ---------------------------------------------------------------------------
+  [`${G}_ch3_p1`]: {
+    id: `${G}_ch3_p1_devoir`,
+    statement: r`$ABCDEFGH$ est un cube : la face $ABCD$ est en bas, la face $EFGH$ en haut, et $E$, $F$, $G$, $H$ sont respectivement au-dessus de $A$, $B$, $C$, $D$.`,
+    questions: [
+      {
+        ask: r`Quelle est la position relative des droites $(AE)$ et $(CG)$ ?`,
+        steps: [
+          r`$(AE)$ et $(CG)$ sont deux arêtes verticales du cube : $\vec{AE}=\vec{CG}$.`,
+          r`Elles sont coplanaires (plan $ACGE$) et n’ont aucun point commun.`,
+          r`Elles sont donc strictement parallèles.`,
+        ],
+        check: { options: ['Parallèles', 'Sécantes', 'Non coplanaires', 'Confondues'], correct: 0 },
+      },
+      {
+        ask: r`Quelle est la position relative des droites $(EG)$ et $(BD)$ ?`,
+        steps: [
+          r`$(EG)$ est dans le plan du haut $(EFG)$, $(BD)$ dans le plan du bas $(ABC)$ : ces plans sont parallèles, donc les droites n’ont aucun point commun.`,
+          r`$(EG)$ est parallèle à $(AC)$, qui n’est pas parallèle à $(BD)$ (diagonales du carré $ABCD$, sécantes).`,
+          r`Ni sécantes ni parallèles : elles sont non coplanaires.`,
+        ],
+        check: { options: ['Non coplanaires', 'Parallèles', 'Sécantes', 'Perpendiculaires et sécantes'], correct: 0 },
+      },
+      {
+        ask: r`Quelle est la position relative des droites $(AG)$ et $(CE)$ ?`,
+        steps: [
+          r`Les quatre points $A$, $C$, $G$, $E$ sont dans le plan $(ACGE)$ (rectangle diagonal du cube).`,
+          r`$(AG)$ et $(CE)$ sont les diagonales de ce rectangle.`,
+          r`Elles sont donc sécantes (en son centre, qui est aussi le centre du cube).`,
+        ],
+        check: { options: ['Sécantes', 'Parallèles', 'Non coplanaires', 'Confondues'], correct: 0 },
+      },
+      {
+        ask: r`Détermine l’intersection des plans $(ABG)$ et $(ADH)$.`,
+        steps: [
+          r`$\vec{AB}=\vec{HG}$, donc $ABGH$ est un rectangle : $H$ appartient au plan $(ABG)$.`,
+          r`$A$ et $H$ appartiennent aussi au plan $(ADH)$ (face $ADHE$).`,
+          r`Les deux plans sont distincts et ont en commun $A$ et $H$ : leur intersection est la droite $(AH)$.`,
+        ],
+        check: { options: [r`La droite $(AH)$`, r`La droite $(AD)$`, r`Le point $A$ seulement`, 'Ils sont parallèles'], correct: 0 },
+      },
+    ],
+  },
+
+  [`${G}_ch3_p2`]: {
+    id: `${G}_ch3_p2_devoir`,
+    statement: r`$SABCD$ est une pyramide de sommet $S$ dont la base $ABCD$ est un carré. $I$ est le milieu de $[SA]$ et $J$ le milieu de $[SB]$.`,
+    questions: [
+      {
+        ask: r`Démontre que les droites $(IJ)$ et $(AB)$ sont parallèles.`,
+        steps: [
+          r`Dans le triangle $SAB$, $I$ est le milieu de $[SA]$ et $J$ le milieu de $[SB]$.`,
+          r`D’après le théorème de la droite des milieux, $(IJ)\parallel(AB)$ et $IJ=\dfrac{AB}{2}$.`,
+        ],
+        check: { options: [r`Droite des milieux dans $SAB$`, r`Théorème du toit dans $SAB$`, r`$I$ et $J$ sont dans le plan $(ABC)$`, 'Thalès dans le carré $ABCD$'], correct: 0 },
+      },
+      {
+        ask: r`Déduis-en la position de la droite $(IJ)$ par rapport au plan $(ABC)$.`,
+        steps: [
+          r`$(IJ)$ est parallèle à la droite $(AB)$, qui est contenue dans le plan $(ABC)$.`,
+          r`Une droite parallèle à une droite d’un plan est parallèle à ce plan.`,
+          r`Et $I\notin(ABC)$ : $(IJ)$ est strictement parallèle au plan $(ABC)$.`,
+        ],
+        check: { options: [r`Parallèle au plan $(ABC)$`, r`Sécante au plan $(ABC)$`, r`Contenue dans le plan $(ABC)$`, 'On ne peut pas savoir'], correct: 0 },
+      },
+      {
+        ask: r`Détermine l’intersection des plans $(SAB)$ et $(SCD)$.`,
+        steps: [
+          r`$S$ est commun aux deux plans : ils sont sécants selon une droite $(\Delta)$ passant par $S$.`,
+          r`$(AB)\subset(SAB)$, $(CD)\subset(SCD)$ et $(AB)\parallel(CD)$ (côtés opposés du carré).`,
+          r`Théorème du toit : $(\Delta)$ est la droite passant par $S$ et parallèle à $(AB)$.`,
+        ],
+        check: { options: [r`La droite passant par $S$ parallèle à $(AB)$`, r`La droite $(SA)$`, r`Le point $S$ seulement`, r`La droite $(SC)$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est la nature de la section de la pyramide par le plan $(IJC)$ ?`,
+        steps: [
+          r`$(IJ)\parallel(AB)$ et $(AB)\parallel(CD)$, donc $(IJ)\parallel(CD)$.`,
+          r`Le plan $(IJC)$ contient $C$ et la direction de $(CD)$ : il contient donc toute la droite $(CD)$, et le point $D$.`,
+          r`La section est $IJCD$, avec $(IJ)\parallel(DC)$ et $IJ=\dfrac{AB}{2}\neq DC$ : c’est un trapèze.`,
+        ],
+        check: { options: [r`Un trapèze $IJCD$`, r`Un triangle $IJC$`, 'Un carré', 'Un parallélogramme'], correct: 0 },
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // Leçon 4 : Angles inscrits et relations métriques (2nde C)
+  // ---------------------------------------------------------------------------
+  [`${G}_ch4_p1`]: {
+    id: `${G}_ch4_p1_devoir`,
+    statement: r`$(C)$ est un cercle de centre $O$. $A$ et $B$ sont deux points de $(C)$ tels que l’angle au centre $\widehat{AOB}$ mesure $136°$. $M$ est un point de l’arc majeur $AB$ et $N$ un point de l’arc mineur $AB$. $[AA']$ est un diamètre de $(C)$ et $P$ un point de $(C)$ distinct de $A$ et de $A'$. Enfin, $RSTU$ est un quadrilatère convexe inscrit dans un autre cercle, avec $\widehat{RST}=74°$.`,
+    questions: [
+      {
+        ask: r`Calcule la mesure de l’angle inscrit $\widehat{AMB}$.`,
+        steps: [
+          r`$M$ est sur l’arc majeur : l’angle inscrit vaut la moitié de l’angle au centre qui intercepte le même arc.`,
+          r`$\widehat{AMB}=\dfrac{136°}{2}=68°$.`,
+        ],
+        check: { options: ['$68°$', '$136°$', '$44°$', '$112°$'], correct: 0 },
+      },
+      {
+        ask: r`Calcule la mesure de l’angle $\widehat{ANB}$.`,
+        steps: [
+          r`$A$, $M$, $B$, $N$ sont sur le cercle, dans cet ordre : $AMBN$ est un quadrilatère inscrit.`,
+          r`Ses angles opposés sont supplémentaires : $\widehat{ANB}=180°-\widehat{AMB}$.`,
+          r`$\widehat{ANB}=180°-68°=112°$.`,
+        ],
+        check: { options: ['$112°$', '$68°$', '$136°$', '$224°$'], correct: 0 },
+      },
+      {
+        ask: r`Calcule la mesure de l’angle $\widehat{TUR}$ du quadrilatère $RSTU$.`,
+        steps: [
+          r`$RSTU$ est inscrit dans un cercle : ses angles opposés sont supplémentaires.`,
+          r`L’angle opposé à $\widehat{RST}$ est $\widehat{TUR}$.`,
+          r`$\widehat{TUR}=180°-74°=106°$.`,
+        ],
+        check: { options: ['$106°$', '$74°$', '$116°$', '$37°$'], correct: 0 },
+      },
+      {
+        ask: r`Calcule la mesure de l’angle $\widehat{APA'}$.`,
+        steps: [
+          r`L’angle inscrit $\widehat{APA'}$ intercepte le diamètre $[AA']$.`,
+          r`Un angle inscrit qui intercepte un diamètre est droit.`,
+          r`$\widehat{APA'}=90°$ : le triangle $APA'$ est rectangle en $P$.`,
+        ],
+        check: { options: ['$90°$', '$180°$', '$45°$', '$68°$'], correct: 0 },
+      },
+    ],
+  },
+
+  [`${G}_ch4_p2`]: {
+    id: `${G}_ch4_p2_devoir`,
+    statement: r`Dans le triangle $ABC$, on note $b=AC=7$ cm, $c=AB=12$ cm et $\widehat{A}=30°$. Dans un autre triangle $MNP$, on note $m=NP=9$ cm, $n=MP$, $\widehat{M}=45°$ et $\widehat{N}=60°$. On rappelle : $\sin 30°=\dfrac12$, $\sin 45°=\dfrac{\sqrt2}{2}$, $\sin 60°=\dfrac{\sqrt3}{2}$.`,
+    questions: [
+      {
+        ask: r`Calcule l’aire du triangle $ABC$.`,
+        steps: [
+          r`$\mathcal{A}=\dfrac12\,b\,c\,\sin\widehat{A}$.`,
+          r`$\mathcal{A}=\dfrac12\times 7\times 12\times\dfrac12=\dfrac{84}{4}=21$ cm².`,
+        ],
+        check: { options: ['$21$ cm²', '$42$ cm²', '$84$ cm²', '$10{,}5$ cm²'], correct: 0 },
+      },
+      {
+        ask: r`Calcule la hauteur du triangle $ABC$ issue de $B$.`,
+        steps: [
+          r`La hauteur issue de $B$ tombe sur la droite $(AC)$ : $\mathcal{A}=\dfrac{AC\times h}{2}$.`,
+          r`$h=\dfrac{2\mathcal{A}}{AC}=\dfrac{2\times 21}{7}=6$ cm.`,
+        ],
+        check: { options: ['$6$ cm', '$3$ cm', '$12$ cm', '$3{,}5$ cm'], correct: 0 },
+      },
+      {
+        ask: r`Calcule le rayon $R$ du cercle circonscrit au triangle $MNP$.`,
+        steps: [
+          r`Théorème des sinus : $\dfrac{m}{\sin\widehat{M}}=2R$.`,
+          r`$2R=\dfrac{9}{\frac{\sqrt2}{2}}=\dfrac{18}{\sqrt2}=9\sqrt2$.`,
+          r`$R=\dfrac{9\sqrt2}{2}$ cm (environ $6{,}36$ cm).`,
+        ],
+        check: { options: [r`$\dfrac{9\sqrt2}{2}$ cm`, r`$9\sqrt2$ cm`, r`$\dfrac{9}{2}$ cm`, '$18$ cm'], correct: 0 },
+      },
+      {
+        ask: r`Calcule la longueur $n=MP$.`,
+        steps: [
+          r`Théorème des sinus : $\dfrac{n}{\sin\widehat{N}}=2R=9\sqrt2$.`,
+          r`$n=9\sqrt2\times\dfrac{\sqrt3}{2}=\dfrac{9\sqrt6}{2}$ cm (environ $11{,}0$ cm).`,
+        ],
+        check: { options: [r`$\dfrac{9\sqrt6}{2}$ cm`, r`$9\sqrt6$ cm`, r`$\dfrac{9\sqrt3}{2}$ cm`, r`$6\sqrt6$ cm`], correct: 0 },
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // Leçon 5 : Angles orientés et trigonométrie (2nde C)
+  // ---------------------------------------------------------------------------
+  [`${G}_ch5_p1`]: {
+    id: `${G}_ch5_p1_devoir`,
+    statement: r`Un cercle a pour rayon $R=4$ cm. Un angle géométrique mesure $150°$. Par ailleurs, $\vec u$, $\vec v$, $\vec w$ sont trois vecteurs non nuls tels que $(\vec u,\vec v)=\dfrac{2\pi}{7}\;[2\pi]$ et $(\vec v,\vec w)=-\dfrac{\pi}{3}\;[2\pi]$. Enfin, un angle orienté mesure $\dfrac{17\pi}{6}$.`,
+    questions: [
+      {
+        ask: r`Convertis $150°$ en radians.`,
+        steps: [
+          r`$\alpha=d\times\dfrac{\pi}{180}$.`,
+          r`$\alpha=150\times\dfrac{\pi}{180}=\dfrac{150\pi}{180}=\dfrac{5\pi}{6}$ rad.`,
+        ],
+        check: { options: [r`$\dfrac{5\pi}{6}$`, r`$\dfrac{3\pi}{4}$`, r`$\dfrac{5\pi}{3}$`, r`$\dfrac{2\pi}{3}$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la longueur de l’arc intercepté par un angle au centre de $150°$ sur ce cercle.`,
+        steps: [
+          r`$L=R\times\alpha$, avec $\alpha$ en radians.`,
+          r`$L=4\times\dfrac{5\pi}{6}=\dfrac{20\pi}{6}=\dfrac{10\pi}{3}$ cm (environ $10{,}5$ cm).`,
+        ],
+        check: { options: [r`$\dfrac{10\pi}{3}$ cm`, r`$\dfrac{5\pi}{24}$ cm`, r`$\dfrac{20\pi}{3}$ cm`, '$600$ cm'], correct: 0 },
+      },
+      {
+        ask: r`Détermine la mesure principale de l’angle orienté $\dfrac{17\pi}{6}$.`,
+        steps: [
+          r`On retire des tours ($2\pi=\dfrac{12\pi}{6}$) jusqu’à tomber dans $]-\pi\,;\pi]$.`,
+          r`$\dfrac{17\pi}{6}-\dfrac{12\pi}{6}=\dfrac{5\pi}{6}$.`,
+          r`$\dfrac{5\pi}{6}\in\,]-\pi\,;\pi]$ : c’est la mesure principale.`,
+        ],
+        check: { options: [r`$\dfrac{5\pi}{6}$`, r`$-\dfrac{\pi}{6}$`, r`$\dfrac{17\pi}{6}$`, r`$-\dfrac{7\pi}{6}$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule une mesure de l’angle orienté $(\vec u,\vec w)$.`,
+        steps: [
+          r`Relation de Chasles : $(\vec u,\vec w)=(\vec u,\vec v)+(\vec v,\vec w)\;[2\pi]$.`,
+          r`$(\vec u,\vec w)=\dfrac{2\pi}{7}-\dfrac{\pi}{3}=\dfrac{6\pi}{21}-\dfrac{7\pi}{21}=-\dfrac{\pi}{21}\;[2\pi]$.`,
+        ],
+        check: { options: [r`$-\dfrac{\pi}{21}$`, r`$\dfrac{\pi}{21}$`, r`$\dfrac{13\pi}{21}$`, r`$-\dfrac{13\pi}{21}$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${G}_ch5_p2`]: {
+    id: `${G}_ch5_p2_devoir`,
+    statement: r`$x$ est un réel de l’intervalle $\left]\dfrac{\pi}{2}\,;\pi\right[$ tel que $\sin x=\dfrac{5}{13}$. On considère aussi l’équation $\sin t=\dfrac{\sqrt2}{2}$, d’inconnue $t$ dans $]-\pi\,;\pi]$.`,
+    questions: [
+      {
+        ask: r`Calcule $\cos x$.`,
+        steps: [
+          r`$\cos^2x+\sin^2x=1$, donc $\cos^2x=1-\dfrac{25}{169}=\dfrac{144}{169}$.`,
+          r`$\cos x=\dfrac{12}{13}$ ou $\cos x=-\dfrac{12}{13}$.`,
+          r`$x\in\left]\dfrac{\pi}{2}\,;\pi\right[$ : le cosinus est négatif, donc $\cos x=-\dfrac{12}{13}$.`,
+        ],
+        check: { options: [r`$-\dfrac{12}{13}$`, r`$\dfrac{12}{13}$`, r`$\dfrac{8}{13}$`, r`$-\dfrac{8}{13}$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\tan x$.`,
+        steps: [
+          r`$\tan x=\dfrac{\sin x}{\cos x}=\dfrac{5}{13}\times\left(-\dfrac{13}{12}\right)$.`,
+          r`$\tan x=-\dfrac{5}{12}$.`,
+        ],
+        check: { options: [r`$-\dfrac{5}{12}$`, r`$\dfrac{5}{12}$`, r`$-\dfrac{12}{5}$`, r`$\dfrac{12}{5}$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\cos(\pi-x)$ et $\sin(-x)$.`,
+        steps: [
+          r`Angles supplémentaires : $\cos(\pi-x)=-\cos x=\dfrac{12}{13}$.`,
+          r`Angles opposés : $\sin(-x)=-\sin x=-\dfrac{5}{13}$.`,
+        ],
+        check: { options: [r`$\dfrac{12}{13}$ et $-\dfrac{5}{13}$`, r`$-\dfrac{12}{13}$ et $-\dfrac{5}{13}$`, r`$\dfrac{12}{13}$ et $\dfrac{5}{13}$`, r`$-\dfrac{12}{13}$ et $\dfrac{5}{13}$`], correct: 0 },
+      },
+      {
+        ask: r`Résous l’équation $\sin t=\dfrac{\sqrt2}{2}$ dans $]-\pi\,;\pi]$.`,
+        steps: [
+          r`$\sin\dfrac{\pi}{4}=\dfrac{\sqrt2}{2}$ : $t=\dfrac{\pi}{4}$ est une solution.`,
+          r`$\sin(\pi-t)=\sin t$ : $t=\pi-\dfrac{\pi}{4}=\dfrac{3\pi}{4}$ en est une autre.`,
+          r`Dans $]-\pi\,;\pi]$, les solutions sont $\dfrac{\pi}{4}$ et $\dfrac{3\pi}{4}$.`,
+        ],
+        check: { options: [r`$\dfrac{\pi}{4}$ et $\dfrac{3\pi}{4}$`, r`$\dfrac{\pi}{4}$ et $-\dfrac{\pi}{4}$`, r`$\dfrac{\pi}{4}$ seulement`, r`$\dfrac{3\pi}{4}$ et $-\dfrac{3\pi}{4}$`], correct: 0 },
       },
     ],
   },
