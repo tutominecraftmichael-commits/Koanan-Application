@@ -10,6 +10,8 @@ const S2 = 'premiere_c_maths_numerique_l01_equations_inequations_second_degre';
 const BA = 'premiere_c_maths_geometrie_l02_barycentre';
 const GF = 'premiere_c_maths_numerique_l03_generalites_fonctions';
 const DE = 'premiere_c_maths_numerique_l04_denombrement';
+const LC = 'premiere_c_maths_numerique_l05_limites_continuite';
+const AO = 'premiere_c_maths_geometrie_l06_angles_orientes';
 /** Texte brut : les « \ » du LaTeX s'écrivent une seule fois. */
 const r = String.raw;
 
@@ -778,6 +780,417 @@ export const DEVOIRS: Record<string, DevoirExercise> = {
         ask: r`Développe $(x+2)^3$ avec la formule du binôme.`,
         steps: [r`Coefficients $C_3^0=1$, $C_3^1=3$, $C_3^2=3$, $C_3^3=1$ : $x^3+3x^2\times 2+3x\times 2^2+2^3$.`, r`$(x+2)^3=x^3+6x^2+12x+8$.`],
         check: { options: [r`$x^3+6x^2+12x+8$`, r`$x^3+8$`, r`$x^3+3x^2+3x+8$`, r`$x^3+6x^2+6x+8$`], correct: 0 },
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // 1re C — Leçon 5 : Limites et continuité
+  // ===========================================================================
+  [`${LC}_p01`]: {
+    id: `${LC}_p01_devoir`,
+    statement: r`On considère $f(x)=3x+4$ et $g(x)=x^2-x$, définies sur $\mathbb{R}$.`,
+    questions: [
+      {
+        ask: r`Calcule $f(1{,}99)$ et $f(2{,}01)$. Que suggèrent ces valeurs ?`,
+        steps: [r`$f(1{,}99)=5{,}97+4=9{,}97$ et $f(2{,}01)=6{,}03+4=10{,}03$.`, r`Quand $x$ est proche de $2$, $f(x)$ est proche de $10$.`],
+        check: { options: [r`$9{,}97$ et $10{,}03$ : $f(x)$ s’approche de $10$`, r`$9{,}97$ et $10{,}03$ : $f(x)$ s’approche de $2$`, r`$5{,}97$ et $6{,}03$ : $f(x)$ s’approche de $6$`, r`$9{,}7$ et $10{,}3$ : $f(x)$ s’approche de $10$`], correct: 0 },
+      },
+      {
+        ask: r`Détermine $\lim_{x\to 2}f(x)$.`,
+        steps: [r`On remplace $x$ par $2$ : $3\times 2+4=10$.`, r`$\lim_{x\to 2}(3x+4)=10$.`],
+        check: { options: [r`$10$`, r`$6$`, r`$2$`, r`$7$`], correct: 0 },
+      },
+      {
+        ask: r`Détermine $\lim_{x\to -3}g(x)$.`,
+        steps: [r`$(-3)^2-(-3)=9+3$.`, r`$\lim_{x\to -3}g(x)=12$.`],
+        check: { options: [r`$12$`, r`$6$`, r`$-6$`, r`$-12$`], correct: 0 },
+      },
+      {
+        ask: r`Un élève affirme que $f$ tend vers $10$ et aussi vers $11$ quand $x$ tend vers $2$. A-t-il raison ?`,
+        steps: [r`Lorsqu’une fonction admet une limite en un point, cette limite est unique.`, r`Non : la seule limite est $10$.`],
+        check: { options: ['Non : la limite est unique', 'Oui : une fonction peut avoir deux limites', 'Oui : tout dépend du côté', 'Non : la limite est 11'], correct: 0 },
+      },
+    ],
+  },
+
+  [`${LC}_p02`]: {
+    id: `${LC}_p02_devoir`,
+    statement: r`On considère : $f(x)=x^2+1$ si $x\leq 2$ et $f(x)=3x-1$ si $x>2$ ; $g(x)=x+1$ si $x<0$ et $g(x)=x^2-1$ si $x\geq 0$ ; $h(x)=\dfrac{1}{x-3}$ sur $\mathbb{R}\setminus\{3\}$.`,
+    questions: [
+      {
+        ask: r`Calcule $f(2)$.`,
+        steps: [r`Pour $x=2$, on a $x\leq 2$ : on utilise $x^2+1$.`, r`$f(2)=4+1=5$.`],
+        check: { options: [r`$5$`, r`$7$`, r`$4$`, r`$3$`], correct: 0 },
+      },
+      {
+        ask: r`$f$ est-elle continue en $2$ ?`,
+        steps: [r`À gauche, $x^2+1$ tend vers $5$ ; à droite, $3x-1$ tend vers $3\times 2-1=5$.`, r`La limite en $2$ vaut $5=f(2)$ : $f$ est continue en $2$.`],
+        check: { options: [r`Oui : $\lim_{x\to 2}f(x)=f(2)=5$`, r`Non : il y a deux expressions`, r`Non : $f(2)=7$`, r`Oui : car $f$ est définie en $2$, cela suffit`], correct: 0 },
+      },
+      {
+        ask: r`$h$ est-elle continue en $3$ ? en $1$ ?`,
+        steps: [r`$h$ n’est pas définie en $3$ : elle n’y est pas continue.`, r`En $1$ : $h(1)=-\dfrac{1}{2}$ et $\lim_{x\to 1}h(x)=-\dfrac{1}{2}$ : continue en $1$.`],
+        check: { options: [r`Non en $3$ ; oui en $1$`, r`Oui en $3$ ; oui en $1$`, r`Non en $3$ ; non en $1$`, r`Oui en $3$ ; non en $1$`], correct: 0 },
+      },
+      {
+        ask: r`$g$ est-elle continue en $0$ ?`,
+        steps: [r`$g(0)=0^2-1=-1$ ; mais pour $x<0$ proche de $0$, $g(x)=x+1$ est proche de $1$.`, r`La courbe fait un saut en $0$ : $g$ n’est pas continue en $0$.`],
+        check: { options: [r`Non : $g(0)=-1$ mais $g(x)$ est proche de $1$ à gauche`, r`Oui : $g(0)=-1$`, r`Oui : les deux expressions valent $1$ en $0$`, r`Non : $g$ n’est pas définie en $0$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${LC}_p03`]: {
+    id: `${LC}_p03_devoir`,
+    statement: r`On utilise la continuité des fonctions élémentaires ($x\mapsto x^n$, $\sqrt{x}$, $|x|$, $\dfrac{1}{x}$…) et les opérations sur les fonctions continues.`,
+    questions: [
+      {
+        ask: r`Calcule $\lim_{x\to 81}\sqrt{x}$ et $\lim_{x\to -2{,}5}|x|$.`,
+        steps: [r`Ces fonctions sont continues : la limite est l’image.`, r`$\sqrt{81}=9$ et $|-2{,}5|=2{,}5$.`],
+        check: { options: [r`$9$ et $2{,}5$`, r`$81$ et $-2{,}5$`, r`$9$ et $-2{,}5$`, r`$40{,}5$ et $2{,}5$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\lim_{x\to 4}\left(x^3-2x+\sqrt{x}\right)$.`,
+        steps: [r`Somme de fonctions continues en $4$ : on substitue.`, r`$64-8+2=58$.`],
+        check: { options: [r`$58$`, r`$62$`, r`$54$`, r`$66$`], correct: 0 },
+      },
+      {
+        ask: r`Justifie que $\dfrac{x^2+1}{x+3}$ est continue en $2$ et calcule sa limite en $2$.`,
+        steps: [r`Numérateur et dénominateur sont continus, et $2+3=5\neq 0$.`, r`Limite : $\dfrac{4+1}{5}=1$.`],
+        check: { options: [r`Dénominateur non nul en $2$ ; limite $1$`, r`Dénominateur nul en $2$ ; pas de limite`, r`Dénominateur non nul ; limite $\dfrac{5}{3}$`, r`Numérateur nul ; limite $0$`], correct: 0 },
+      },
+      {
+        ask: r`Peut-on affirmer que $\dfrac{x+2}{x-1}$ est continue en $1$ ?`,
+        steps: [r`Le dénominateur s’annule en $1$.`, r`Non : le quotient n’est même pas défini en $1$.`],
+        check: { options: ['Non : le dénominateur s’annule en 1', 'Oui : x + 2 est continu', 'Oui : sa limite vaut 3', 'Non : le numérateur s’annule en 1'], correct: 0 },
+      },
+    ],
+  },
+
+  [`${LC}_p04`]: {
+    id: `${LC}_p04_devoir`,
+    statement: r`On considère $f(x)=x^2+2$ si $x\leq 2$ et $f(x)=4x-1$ si $x>2$, ainsi que $g(x)=\dfrac{|x|}{x}$ sur $\mathbb{R}^*$.`,
+    questions: [
+      {
+        ask: r`Calcule la limite à gauche de $f$ en $2$.`,
+        steps: [r`À gauche de $2$, on utilise $x^2+2$.`, r`$\lim_{x\to 2,\,x<2}f(x)=4+2=6$.`],
+        check: { options: [r`$6$`, r`$7$`, r`$4$`, r`$2$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la limite à droite de $f$ en $2$.`,
+        steps: [r`À droite de $2$, on utilise $4x-1$.`, r`$\lim_{x\to 2,\,x>2}f(x)=8-1=7$.`],
+        check: { options: [r`$7$`, r`$6$`, r`$8$`, r`$9$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle notation correspond à « la limite à droite de $f$ en $2$ vaut $7$ » ?`,
+        steps: [r`Le côté d’approche s’écrit sous la limite : $x>2$ pour la droite.`, r`$\lim_{x\to 2,\,x>2}f(x)=7$.`],
+        check: { options: [r`$\lim_{x\to 2,\,x>2}f(x)=7$`, r`$\lim_{x\to 2,\,x<2}f(x)=7$`, r`$\lim_{x\to 7}f(x)=2$`, r`$f(2)=7$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule les limites à gauche et à droite de $g$ en $0$.`,
+        steps: [r`Pour $x<0$, $|x|=-x$ donc $g(x)=-1$ ; pour $x>0$, $g(x)=1$.`, r`Limite à gauche : $-1$ ; limite à droite : $1$.`],
+        check: { options: [r`$-1$ à gauche et $1$ à droite`, r`$1$ à gauche et $-1$ à droite`, r`$0$ des deux côtés`, r`$1$ des deux côtés`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${LC}_p05`]: {
+    id: `${LC}_p05_devoir`,
+    statement: r`On considère $f(x)=\dfrac{x^2-1}{x+1}$ sur $\mathbb{R}\setminus\{-1\}$ ; $g$ définie par $g(x)=x+5$ si $x<2$, $g(2)=4$ et $g(x)=x^2+3$ si $x>2$ ; enfin $h(x)=2x+a$ si $x<3$ et $h(x)=x^2-1$ si $x\geq 3$, où $a$ est un réel.`,
+    questions: [
+      {
+        ask: r`Détermine la limite de $f$ en $-1$.`,
+        steps: [r`Pour $x\neq -1$ : $f(x)=\dfrac{(x-1)(x+1)}{x+1}=x-1$.`, r`Les limites à gauche et à droite valent $-2$ : $\lim_{x\to -1}f(x)=-2$.`],
+        check: { options: [r`$-2$`, r`$0$`, r`$2$`, r`Pas de limite`], correct: 0 },
+      },
+      {
+        ask: r`$g$ admet-elle une limite en $2$ ?`,
+        steps: [r`Limites à gauche et à droite : $2+5=7$ et $4+3=7$.`, r`$g$ est définie en $2$ et $g(2)=4\neq 7$ : $g$ n’admet pas de limite en $2$.`],
+        check: { options: [r`Non : les limites latérales valent $7$ mais $g(2)=4$`, r`Oui : elle vaut $7$`, r`Oui : elle vaut $4$`, r`Non : les limites latérales sont différentes`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $h(3)$ et la limite à gauche de $h$ en $3$ (en fonction de $a$).`,
+        steps: [r`$h(3)=9-1=8$ ; à droite, $x^2-1$ tend aussi vers $8$.`, r`À gauche : $2\times 3+a=6+a$.`],
+        check: { options: [r`$h(3)=8$ ; $6+a$`, r`$h(3)=6+a$ ; $8$`, r`$h(3)=8$ ; $3+a$`, r`$h(3)=9$ ; $6+a$`], correct: 0 },
+      },
+      {
+        ask: r`Pour quelle valeur de $a$ la fonction $h$ est-elle continue en $3$ ?`,
+        steps: [r`Il faut que les limites à gauche et à droite soient égales à $h(3)$ : $6+a=8$.`, r`$a=2$.`],
+        check: { options: [r`$a=2$`, r`$a=8$`, r`$a=-2$`, r`$a=14$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${LC}_p06`]: {
+    id: `${LC}_p06_devoir`,
+    statement: r`On donne $\lim_{x\to 1}f(x)=4$ et $\lim_{x\to 1}g(x)=-3$. On étudie aussi trois limites de fractions rationnelles.`,
+    questions: [
+      {
+        ask: r`Calcule les limites en $1$ de $f+g$, $fg$ et $\dfrac{f}{g}$.`,
+        steps: [r`$4+(-3)=1$ et $4\times(-3)=-12$.`, r`$\dfrac{4}{-3}=-\dfrac{4}{3}$ (le dénominateur a une limite non nulle).`],
+        check: { options: [r`$1$, $-12$ et $-\dfrac{4}{3}$`, r`$7$, $-12$ et $-\dfrac{3}{4}$`, r`$1$, $12$ et $\dfrac{4}{3}$`, r`$-1$, $-12$ et $-\dfrac{4}{3}$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\lim_{x\to 2}\dfrac{x^2+3x-1}{x+4}$.`,
+        steps: [r`La fraction est continue en $2$ (dénominateur $6\neq 0$) : on substitue.`, r`$\dfrac{4+6-1}{6}=\dfrac{9}{6}=\dfrac{3}{2}$.`],
+        check: { options: [r`$\dfrac{3}{2}$`, r`$\dfrac{9}{2}$`, r`$\dfrac{11}{6}$`, r`$2$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\lim_{x\to 4}\dfrac{x^2-16}{x-4}$.`,
+        steps: [r`Forme $\dfrac{0}{0}$ : on factorise $x^2-16=(x-4)(x+4)$.`, r`Pour $x\neq 4$, la fraction vaut $x+4$ : la limite est $8$.`],
+        check: { options: [r`$8$`, r`$0$`, r`$4$`, r`Pas de limite`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\lim_{x\to 2}\dfrac{x^2+x-6}{x^2-4}$.`,
+        steps: [r`$x^2+x-6=(x-2)(x+3)$ et $x^2-4=(x-2)(x+2)$.`, r`Après simplification : $\dfrac{x+3}{x+2}$, qui tend vers $\dfrac{5}{4}$.`],
+        check: { options: [r`$\dfrac{5}{4}$`, r`$\dfrac{3}{2}$`, r`$1$`, r`$0$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${LC}_p07`]: {
+    id: `${LC}_p07_devoir`,
+    statement: r`Une société facture l’eau consommée ($x$ en m³, coût $f(x)$ en francs CFA) : $f(x)=200x$ si $0\leq x\leq 10$ ; $f(x)=2\,000$ si $10<x<15$ ; $f(x)=150x-250$ si $15\leq x\leq 40$ ; $f(x)=5\,750+100(x-40)$ si $x>40$.`,
+    questions: [
+      {
+        ask: r`Calcule $f(10)$ et la limite à gauche de $f$ en $10$.`,
+        steps: [r`$f(10)=200\times 10=2\,000$.`, r`À gauche, $200x$ tend aussi vers $2\,000$.`],
+        check: { options: [r`$2\,000$ et $2\,000$`, r`$2\,000$ et $1\,500$`, r`$1\,750$ et $2\,000$`, r`$200$ et $2\,000$`], correct: 0 },
+      },
+      {
+        ask: r`$f$ est-elle continue en $10$ ?`,
+        steps: [r`À droite de $10$, $f$ est constante égale à $2\,000$.`, r`Limites à gauche et à droite égales à $f(10)=2\,000$ : oui, $f$ est continue en $10$.`],
+        check: { options: ['Oui', 'Non, la limite à droite vaut 2 250', 'Non, f n’est pas définie en 10', 'Non, il y a deux expressions'], correct: 0 },
+      },
+      {
+        ask: r`$f$ est-elle continue en $15$ ?`,
+        steps: [r`$f(15)=150\times 15-250=2\,000$ ; à droite, $150x-250$ tend vers $2\,000$.`, r`À gauche, la limite vaut $2\,000$ : $f$ est continue en $15$.`],
+        check: { options: [r`Oui : les trois valeurs valent $2\,000$`, r`Non : $f(15)=2\,250$`, r`Non : la limite à gauche vaut $3\,000$`, r`Oui : car $f$ est croissante`], correct: 0 },
+      },
+      {
+        ask: r`Combien paie un client qui consomme $50$ m³ ?`,
+        steps: [r`$50>40$ : $f(50)=5\,750+100\times(50-40)$.`, r`$f(50)=5\,750+1\,000=6\,750$ francs CFA.`],
+        check: { options: [r`$6\,750$ F`, r`$7\,250$ F`, r`$10\,000$ F`, r`$5\,750$ F`], correct: 0 },
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // 1re C — Leçon 6 : Angles orientés et trigonométrie
+  // ===========================================================================
+  [`${AO}_p01`]: {
+    id: `${AO}_p01_devoir`,
+    statement: r`On rappelle que la mesure principale d’un angle orienté est sa mesure dans $]-\pi\,;\pi]$, et que deux mesures d’un même angle diffèrent d’un multiple de $2\pi$.`,
+    questions: [
+      {
+        ask: r`Détermine la mesure principale de l’angle de mesure $\dfrac{17\pi}{4}$.`,
+        steps: [r`$\dfrac{17\pi}{4}=\dfrac{\pi}{4}+\dfrac{16\pi}{4}=\dfrac{\pi}{4}+2\times 2\pi$.`, r`Mesure principale : $\dfrac{\pi}{4}$.`],
+        check: { options: [r`$\dfrac{\pi}{4}$`, r`$-\dfrac{\pi}{4}$`, r`$\dfrac{3\pi}{4}$`, r`$\dfrac{17\pi}{4}$`], correct: 0 },
+      },
+      {
+        ask: r`Détermine la mesure principale de l’angle de mesure $-\dfrac{23\pi}{6}$.`,
+        steps: [r`On ajoute $2\times 2\pi=\dfrac{24\pi}{6}$ : $-\dfrac{23\pi}{6}+\dfrac{24\pi}{6}=\dfrac{\pi}{6}$.`, r`$\dfrac{\pi}{6}\in]-\pi\,;\pi]$ : c’est la mesure principale.`],
+        check: { options: [r`$\dfrac{\pi}{6}$`, r`$-\dfrac{\pi}{6}$`, r`$\dfrac{5\pi}{6}$`, r`$-\dfrac{11\pi}{6}$`], correct: 0 },
+      },
+      {
+        ask: r`Détermine la mesure principale de l’angle de mesure $\dfrac{31\pi}{3}$.`,
+        steps: [r`$\dfrac{31\pi}{3}=\dfrac{\pi}{3}+\dfrac{30\pi}{3}=\dfrac{\pi}{3}+5\times 2\pi$.`, r`Mesure principale : $\dfrac{\pi}{3}$.`],
+        check: { options: [r`$\dfrac{\pi}{3}$`, r`$-\dfrac{\pi}{3}$`, r`$\dfrac{2\pi}{3}$`, r`$\pi$`], correct: 0 },
+      },
+      {
+        ask: r`Les nombres $\dfrac{9\pi}{5}$ et $-\dfrac{\pi}{5}$ sont-ils des mesures du même angle orienté ?`,
+        steps: [r`$\dfrac{9\pi}{5}-\left(-\dfrac{\pi}{5}\right)=\dfrac{10\pi}{5}=2\pi$.`, r`Oui : ils diffèrent de $2\pi$, ils ont le même point image.`],
+        check: { options: [r`Oui : ils diffèrent de $2\pi$`, r`Non : ils diffèrent de $\pi$`, r`Non : l’un est négatif`, r`Oui : ils diffèrent de $\dfrac{8\pi}{5}$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${AO}_p02`]: {
+    id: `${AO}_p02_devoir`,
+    statement: r`Deux angles orientés $\hat\alpha$ et $\hat\beta$ ont pour mesures respectives $\dfrac{\pi}{4}$ et $-\dfrac{2\pi}{3}$. Par ailleurs, $\vec u$ et $\vec v$ sont deux vecteurs non nuls tels que le double de $(\vec u,\vec v)$ est l’angle plat.`,
+    questions: [
+      {
+        ask: r`Donne une mesure de $\hat\alpha+\hat\beta$.`,
+        steps: [r`$\dfrac{\pi}{4}-\dfrac{2\pi}{3}=\dfrac{3\pi}{12}-\dfrac{8\pi}{12}$.`, r`$=-\dfrac{5\pi}{12}$.`],
+        check: { options: [r`$-\dfrac{5\pi}{12}$`, r`$\dfrac{11\pi}{12}$`, r`$-\dfrac{\pi}{12}$`, r`$\dfrac{5\pi}{12}$`], correct: 0 },
+      },
+      {
+        ask: r`Donne une mesure de $\hat\alpha-\hat\beta$.`,
+        steps: [r`$\dfrac{\pi}{4}+\dfrac{2\pi}{3}=\dfrac{3\pi}{12}+\dfrac{8\pi}{12}$.`, r`$=\dfrac{11\pi}{12}$.`],
+        check: { options: [r`$\dfrac{11\pi}{12}$`, r`$-\dfrac{5\pi}{12}$`, r`$-\dfrac{11\pi}{12}$`, r`$\dfrac{5\pi}{12}$`], correct: 0 },
+      },
+      {
+        ask: r`Donne la mesure principale du double de $\hat\beta$.`,
+        steps: [r`$2\times\left(-\dfrac{2\pi}{3}\right)=-\dfrac{4\pi}{3}$, qui n’est pas dans $]-\pi\,;\pi]$.`, r`$-\dfrac{4\pi}{3}+2\pi=\dfrac{2\pi}{3}$.`],
+        check: { options: [r`$\dfrac{2\pi}{3}$`, r`$-\dfrac{4\pi}{3}$`, r`$-\dfrac{2\pi}{3}$`, r`$\dfrac{\pi}{3}$`], correct: 0 },
+      },
+      {
+        ask: r`Que peut-on dire de $\vec u$ et $\vec v$ ?`,
+        steps: [r`Le double est l’angle plat si et seulement si la mesure principale est $\dfrac{\pi}{2}$ ou $-\dfrac{\pi}{2}$.`, r`$\vec u$ et $\vec v$ sont orthogonaux.`],
+        check: { options: [r`Ils sont orthogonaux`, r`Ils sont colinéaires`, r`Ils sont égaux`, r`Ils sont opposés`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${AO}_p03`]: {
+    id: `${AO}_p03_devoir`,
+    statement: r`$\vec u$, $\vec v$ et $\vec w$ sont trois vecteurs non nuls tels que $(\vec u,\vec v)=\dfrac{\pi}{5}$ et $(\vec v,\vec w)=\dfrac{\pi}{3}$ (mesures en radians).`,
+    questions: [
+      {
+        ask: r`Détermine une mesure de $(\vec u,\vec w)$.`,
+        steps: [r`Chasles : $(\vec u,\vec w)=(\vec u,\vec v)+(\vec v,\vec w)$.`, r`$\dfrac{\pi}{5}+\dfrac{\pi}{3}=\dfrac{3\pi+5\pi}{15}=\dfrac{8\pi}{15}$.`],
+        check: { options: [r`$\dfrac{8\pi}{15}$`, r`$\dfrac{2\pi}{15}$`, r`$\dfrac{\pi}{8}$`, r`$-\dfrac{8\pi}{15}$`], correct: 0 },
+      },
+      {
+        ask: r`Détermine une mesure de $(\vec w,\vec u)$.`,
+        steps: [r`Inverser l’ordre change le signe : $(\vec w,\vec u)=-(\vec u,\vec w)$.`, r`$(\vec w,\vec u)=-\dfrac{8\pi}{15}$.`],
+        check: { options: [r`$-\dfrac{8\pi}{15}$`, r`$\dfrac{8\pi}{15}$`, r`$\dfrac{7\pi}{15}$`, r`$-\dfrac{2\pi}{15}$`], correct: 0 },
+      },
+      {
+        ask: r`Donne la mesure principale de $(-2\vec u,\vec v)$.`,
+        steps: [r`$-2<0$ : on ajoute l’angle plat, $(-2\vec u,\vec v)=\dfrac{\pi}{5}+\pi=\dfrac{6\pi}{5}$.`, r`$\dfrac{6\pi}{5}-2\pi=-\dfrac{4\pi}{5}$.`],
+        check: { options: [r`$-\dfrac{4\pi}{5}$`, r`$\dfrac{\pi}{5}$`, r`$\dfrac{6\pi}{5}$`, r`$-\dfrac{\pi}{5}$`], correct: 0 },
+      },
+      {
+        ask: r`Donne une mesure de $(-\vec u,-\vec v)$.`,
+        steps: [r`Chaque signe moins ajoute l’angle plat : $\dfrac{\pi}{5}+\pi+\pi=\dfrac{\pi}{5}+2\pi$.`, r`$(-\vec u,-\vec v)=(\vec u,\vec v)=\dfrac{\pi}{5}$.`],
+        check: { options: [r`$\dfrac{\pi}{5}$`, r`$-\dfrac{\pi}{5}$`, r`$\dfrac{6\pi}{5}$`, r`$-\dfrac{4\pi}{5}$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${AO}_p04`]: {
+    id: `${AO}_p04_devoir`,
+    statement: r`$A$ et $B$ sont deux points distincts d’un cercle de centre $O$, et $M$ un point du cercle distinct de $A$ et $B$. On sait que $(\overrightarrow{OA},\overrightarrow{OB})=\dfrac{\pi}{2}$. On rappelle : $(\overrightarrow{MA},\overrightarrow{MB})=\dfrac{1}{2}(\overrightarrow{OA},\overrightarrow{OB})$ ou $\dfrac{1}{2}(\overrightarrow{OA},\overrightarrow{OB})+\hat\pi$ selon la position de $M$.`,
+    questions: [
+      {
+        ask: r`Pour une position de $M$ donnant la forme sans angle plat, donne une mesure de $(\overrightarrow{MA},\overrightarrow{MB})$.`,
+        steps: [r`L’angle inscrit vaut la moitié de l’angle au centre.`, r`$\dfrac{1}{2}\times\dfrac{\pi}{2}=\dfrac{\pi}{4}$.`],
+        check: { options: [r`$\dfrac{\pi}{4}$`, r`$\pi$`, r`$\dfrac{\pi}{2}$`, r`$\dfrac{3\pi}{4}$`], correct: 0 },
+      },
+      {
+        ask: r`Pour l’autre position (forme avec angle plat), donne la mesure principale de $(\overrightarrow{MA},\overrightarrow{MB})$.`,
+        steps: [r`$\dfrac{\pi}{4}+\pi=\dfrac{5\pi}{4}$, qui dépasse $\pi$.`, r`$\dfrac{5\pi}{4}-2\pi=-\dfrac{3\pi}{4}$.`],
+        check: { options: [r`$-\dfrac{3\pi}{4}$`, r`$\dfrac{5\pi}{4}$`, r`$\dfrac{3\pi}{4}$`, r`$-\dfrac{\pi}{4}$`], correct: 0 },
+      },
+      {
+        ask: r`Sur un autre cercle, un angle inscrit mesure $\dfrac{\pi}{6}$ (forme sans angle plat). Quelle est la mesure de l’angle au centre correspondant ?`,
+        steps: [r`L’angle au centre est le double de l’angle inscrit.`, r`$2\times\dfrac{\pi}{6}=\dfrac{\pi}{3}$.`],
+        check: { options: [r`$\dfrac{\pi}{3}$`, r`$\dfrac{\pi}{12}$`, r`$\dfrac{\pi}{6}$`, r`$\dfrac{2\pi}{3}$`], correct: 0 },
+      },
+      {
+        ask: r`$A$, $B$, $C$, $D$ sont distincts, trois quelconques non alignés, avec $(\overrightarrow{CA},\overrightarrow{CB})=\dfrac{\pi}{3}$ et $(\overrightarrow{DA},\overrightarrow{DB})=\dfrac{\pi}{3}$. Sont-ils cocycliques ?`,
+        steps: [r`Condition : $2(\overrightarrow{CA},\overrightarrow{CB})=2(\overrightarrow{DA},\overrightarrow{DB})$.`, r`$2\times\dfrac{\pi}{3}=2\times\dfrac{\pi}{3}$ : oui, ils sont cocycliques.`],
+        check: { options: ['Oui, les doubles des angles sont égaux', 'Non, il faut des angles droits', 'Non, les angles sont aigus', 'On ne peut pas savoir'], correct: 0 },
+      },
+    ],
+  },
+
+  [`${AO}_p05`]: {
+    id: `${AO}_p05_devoir`,
+    statement: r`On utilise le cercle trigonométrique et les valeurs remarquables : $\cos\dfrac{\pi}{6}=\dfrac{\sqrt3}{2}$, $\sin\dfrac{\pi}{6}=\dfrac{1}{2}$, $\cos\dfrac{\pi}{3}=\dfrac{1}{2}$, $\sin\dfrac{\pi}{3}=\dfrac{\sqrt3}{2}$.`,
+    questions: [
+      {
+        ask: r`Quel est le point image de $\pi$ ? Déduis-en $\cos\pi$ et $\sin\pi$.`,
+        steps: [r`Le point image de $\pi$ est le point $I'(-1\,;0)$, diamétralement opposé à $I$.`, r`$\cos\pi=-1$ et $\sin\pi=0$.`],
+        check: { options: [r`$\cos\pi=-1$ et $\sin\pi=0$`, r`$\cos\pi=0$ et $\sin\pi=-1$`, r`$\cos\pi=1$ et $\sin\pi=0$`, r`$\cos\pi=0$ et $\sin\pi=1$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\tan\dfrac{\pi}{6}$.`,
+        steps: [r`$\tan\dfrac{\pi}{6}=\dfrac{1/2}{\sqrt3/2}=\dfrac{1}{\sqrt3}$.`, r`$=\dfrac{\sqrt3}{3}$.`],
+        check: { options: [r`$\dfrac{\sqrt3}{3}$`, r`$\sqrt3$`, r`$\dfrac{1}{2}$`, r`$\dfrac{\sqrt3}{2}$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\cos^2\dfrac{\pi}{3}+\sin^2\dfrac{\pi}{3}$.`,
+        steps: [r`$\left(\dfrac{1}{2}\right)^2+\left(\dfrac{\sqrt3}{2}\right)^2=\dfrac{1}{4}+\dfrac{3}{4}$.`, r`$=1$, comme pour tout angle (le point est sur le cercle de rayon $1$).`],
+        check: { options: [r`$1$`, r`$\dfrac{1+\sqrt3}{2}$`, r`$\dfrac{1}{2}$`, r`$2$`], correct: 0 },
+      },
+      {
+        ask: r`La tangente est-elle définie en $\dfrac{3\pi}{2}$ ?`,
+        steps: [r`$\dfrac{3\pi}{2}=\dfrac{\pi}{2}+\pi$ est de la forme $\dfrac{\pi}{2}+k\pi$ : $\cos\dfrac{3\pi}{2}=0$.`, r`Non, la tangente n’y est pas définie.`],
+        check: { options: [r`Non, car $\cos\dfrac{3\pi}{2}=0$`, r`Oui, elle vaut $0$`, r`Oui, elle vaut $-1$`, r`Non, car $\sin\dfrac{3\pi}{2}=0$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${AO}_p06`]: {
+    id: `${AO}_p06_devoir`,
+    statement: r`On utilise les formules des angles associés et les valeurs remarquables en $\dfrac{\pi}{6}$, $\dfrac{\pi}{4}$ et $\dfrac{\pi}{3}$.`,
+    questions: [
+      {
+        ask: r`Calcule $\cos\left(-\dfrac{\pi}{4}\right)$ et $\sin\left(-\dfrac{\pi}{6}\right)$.`,
+        steps: [r`$\cos(-\alpha)=\cos\alpha$ : $\cos\left(-\dfrac{\pi}{4}\right)=\dfrac{\sqrt2}{2}$.`, r`$\sin(-\alpha)=-\sin\alpha$ : $\sin\left(-\dfrac{\pi}{6}\right)=-\dfrac{1}{2}$.`],
+        check: { options: [r`$\dfrac{\sqrt2}{2}$ et $-\dfrac{1}{2}$`, r`$-\dfrac{\sqrt2}{2}$ et $-\dfrac{1}{2}$`, r`$\dfrac{\sqrt2}{2}$ et $\dfrac{1}{2}$`, r`$-\dfrac{\sqrt2}{2}$ et $\dfrac{1}{2}$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\cos\dfrac{5\pi}{6}$.`,
+        steps: [r`$\dfrac{5\pi}{6}=\pi-\dfrac{\pi}{6}$ et $\cos(\pi-\alpha)=-\cos\alpha$.`, r`$\cos\dfrac{5\pi}{6}=-\dfrac{\sqrt3}{2}$.`],
+        check: { options: [r`$-\dfrac{\sqrt3}{2}$`, r`$\dfrac{\sqrt3}{2}$`, r`$-\dfrac{1}{2}$`, r`$\dfrac{1}{2}$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\sin\dfrac{7\pi}{6}$.`,
+        steps: [r`$\dfrac{7\pi}{6}=\pi+\dfrac{\pi}{6}$ et $\sin(\pi+\alpha)=-\sin\alpha$.`, r`$\sin\dfrac{7\pi}{6}=-\dfrac{1}{2}$.`],
+        check: { options: [r`$-\dfrac{1}{2}$`, r`$\dfrac{1}{2}$`, r`$-\dfrac{\sqrt3}{2}$`, r`$\dfrac{\sqrt3}{2}$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\cos\left(\dfrac{\pi}{2}+\dfrac{\pi}{6}\right)$.`,
+        steps: [r`$\cos\left(\dfrac{\pi}{2}+\alpha\right)=-\sin\alpha$.`, r`$\cos\dfrac{2\pi}{3}=-\sin\dfrac{\pi}{6}=-\dfrac{1}{2}$.`],
+        check: { options: [r`$-\dfrac{1}{2}$`, r`$\dfrac{1}{2}$`, r`$-\dfrac{\sqrt3}{2}$`, r`$\dfrac{\sqrt3}{2}$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${AO}_p07`]: {
+    id: `${AO}_p07_devoir`,
+    statement: r`On remarque que $\dfrac{\pi}{12}=\dfrac{\pi}{3}-\dfrac{\pi}{4}$. Par ailleurs, $a$ est un réel tel que $\cos a=\dfrac{3}{5}$ et $\sin a=\dfrac{4}{5}$.`,
+    questions: [
+      {
+        ask: r`Calcule $\cos\dfrac{\pi}{12}$.`,
+        steps: [r`$\cos(p-q)=\cos p\cos q+\sin p\sin q$ : $\dfrac{1}{2}\times\dfrac{\sqrt2}{2}+\dfrac{\sqrt3}{2}\times\dfrac{\sqrt2}{2}$.`, r`$\cos\dfrac{\pi}{12}=\dfrac{\sqrt2+\sqrt6}{4}$.`],
+        check: { options: [r`$\dfrac{\sqrt6+\sqrt2}{4}$`, r`$\dfrac{\sqrt6-\sqrt2}{4}$`, r`$\dfrac{\sqrt2-\sqrt6}{4}$`, r`$\dfrac{1+\sqrt3}{2}$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\sin\dfrac{\pi}{12}$.`,
+        steps: [r`$\sin(p-q)=\sin p\cos q-\cos p\sin q$ : $\dfrac{\sqrt3}{2}\times\dfrac{\sqrt2}{2}-\dfrac{1}{2}\times\dfrac{\sqrt2}{2}$.`, r`$\sin\dfrac{\pi}{12}=\dfrac{\sqrt6-\sqrt2}{4}$.`],
+        check: { options: [r`$\dfrac{\sqrt6-\sqrt2}{4}$`, r`$\dfrac{\sqrt6+\sqrt2}{4}$`, r`$\dfrac{\sqrt2-\sqrt6}{4}$`, r`$\dfrac{\sqrt3-1}{2}$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\sin 2a$.`,
+        steps: [r`$\sin 2a=2\sin a\cos a$.`, r`$2\times\dfrac{4}{5}\times\dfrac{3}{5}=\dfrac{24}{25}$.`],
+        check: { options: [r`$\dfrac{24}{25}$`, r`$\dfrac{8}{5}$`, r`$\dfrac{12}{25}$`, r`$\dfrac{7}{25}$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\cos 2a$.`,
+        steps: [r`$\cos 2a=\cos^2 a-\sin^2 a$.`, r`$\dfrac{9}{25}-\dfrac{16}{25}=-\dfrac{7}{25}$.`],
+        check: { options: [r`$-\dfrac{7}{25}$`, r`$\dfrac{7}{25}$`, r`$\dfrac{6}{5}$`, r`$1$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${AO}_p08`]: {
+    id: `${AO}_p08_devoir`,
+    statement: r`Résous dans $\mathbb{R}$ : (E₁) $\cos x=\dfrac{\sqrt2}{2}$ ; (E₂) $\sin x=\dfrac{1}{2}$ ; (E₃) $\tan x=\sqrt3$. Puis résous dans $]-\pi\,;\pi]$ l’inéquation (I) $\cos x>\dfrac{1}{2}$. On note $k\in\mathbb{Z}$.`,
+    questions: [
+      {
+        ask: r`Résous (E₁).`,
+        steps: [r`$\dfrac{\sqrt2}{2}=\cos\dfrac{\pi}{4}$ : $\cos x=\cos\dfrac{\pi}{4}$.`, r`$x=\dfrac{\pi}{4}+2k\pi$ ou $x=-\dfrac{\pi}{4}+2k\pi$.`],
+        check: { options: [r`$\dfrac{\pi}{4}+2k\pi$ ou $-\dfrac{\pi}{4}+2k\pi$`, r`$\dfrac{\pi}{4}+2k\pi$ ou $\dfrac{3\pi}{4}+2k\pi$`, r`$\dfrac{\pi}{4}+k\pi$`, r`$\dfrac{\pi}{3}+2k\pi$ ou $-\dfrac{\pi}{3}+2k\pi$`], correct: 0 },
+      },
+      {
+        ask: r`Résous (E₂).`,
+        steps: [r`$\dfrac{1}{2}=\sin\dfrac{\pi}{6}$ : solutions $a$ et $\pi-a$.`, r`$x=\dfrac{\pi}{6}+2k\pi$ ou $x=\dfrac{5\pi}{6}+2k\pi$.`],
+        check: { options: [r`$\dfrac{\pi}{6}+2k\pi$ ou $\dfrac{5\pi}{6}+2k\pi$`, r`$\dfrac{\pi}{6}+2k\pi$ ou $-\dfrac{\pi}{6}+2k\pi$`, r`$\dfrac{\pi}{3}+2k\pi$ ou $\dfrac{2\pi}{3}+2k\pi$`, r`$\dfrac{\pi}{6}+k\pi$`], correct: 0 },
+      },
+      {
+        ask: r`Résous (E₃).`,
+        steps: [r`$\sqrt3=\tan\dfrac{\pi}{3}$.`, r`Une seule famille, de période $\pi$ : $x=\dfrac{\pi}{3}+k\pi$.`],
+        check: { options: [r`$\dfrac{\pi}{3}+k\pi$`, r`$\dfrac{\pi}{3}+2k\pi$`, r`$\dfrac{\pi}{6}+k\pi$`, r`$\dfrac{\pi}{3}+2k\pi$ ou $\dfrac{2\pi}{3}+2k\pi$`], correct: 0 },
+      },
+      {
+        ask: r`Résous (I) dans $]-\pi\,;\pi]$.`,
+        steps: [r`On cherche les points du cercle d’abscisse supérieure à $\dfrac{1}{2}$ ; les frontières sont $-\dfrac{\pi}{3}$ et $\dfrac{\pi}{3}$, exclues (inégalité stricte).`, r`$S=\left]-\dfrac{\pi}{3}\,;\dfrac{\pi}{3}\right[$.`],
+        check: { options: [r`$\left]-\dfrac{\pi}{3}\,;\dfrac{\pi}{3}\right[$`, r`$\left[-\dfrac{\pi}{3}\,;\dfrac{\pi}{3}\right]$`, r`$\left]\dfrac{\pi}{3}\,;\pi\right]$`, r`$\left]-\dfrac{\pi}{6}\,;\dfrac{\pi}{6}\right[$`], correct: 0 },
       },
     ],
   },
