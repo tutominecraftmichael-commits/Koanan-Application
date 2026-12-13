@@ -1149,6 +1149,35 @@ export interface CurriculumPoint {
   exercise?: InteractiveExercise; // Rétrocompatibilité
   formula?: PointFormula; // Formule principale unique (ancien format des fichiers 2de C, conservé pour compatibilité)
   structuredSteps?: StructuredLessonStep[]; // 8 étapes séquentielles 1-pour-1 (cours dédié + formule dédiée + QCM dédié)
+  /** « Exercice type devoir » à la fin de la mini-leçon (rangé à part : src/data/devoirs/<paquet>.ts). */
+  devoir?: DevoirExercise;
+}
+
+/**
+ * « Exercice type devoir » (fondateur, 2026-12-13 : les mini-leçons de 4-5 min sont trop courtes, l'élève doit
+ * vraiment travailler). À la fin de la mini-leçon : un énoncé comme au contrôle, 3 ou 4 questions à rédiger sur
+ * papier, puis la correction pas à pas ; pour chaque question, l'élève dit d'abord ce qu'il a trouvé (vérification).
+ * Règles : de NOUVELLES données (jamais les nombres de la fiche), énoncé autonome (toutes les données écrites,
+ * aucune figure absente), chaque résultat recalculé.
+ */
+export interface DevoirExercise {
+  /** Identifiant unique (« <id de la mini-leçon>_devoir »). */
+  id: string;
+  /** Énoncé complet : contexte et toutes les données. */
+  statement: string;
+  /** 3 ou 4 questions, dans l'ordre du devoir. */
+  questions: DevoirQuestion[];
+  /** Minutes conseillées sur papier (6 par défaut). */
+  minutes?: number;
+}
+
+export interface DevoirQuestion {
+  /** Consigne (« Calcule les coordonnées du vecteur AB. »). */
+  ask: string;
+  /** Correction pas à pas : une ligne par étape de rédaction. */
+  steps: string[];
+  /** Vérification « Qu'as-tu trouvé ? » : 3 ou 4 propositions, `correct` = index du résultat juste. */
+  check: { options: string[]; correct: number };
 }
 
 export interface CurriculumChapter {

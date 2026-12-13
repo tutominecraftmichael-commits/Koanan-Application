@@ -101,6 +101,15 @@ for (const [g, s] of PAIRS) {
         checkText(`${w} fiche`, st.paragraphText); checkText(`${w} astuce`, (st as { konanTip?: string }).konanTip);
         checkVisual(w, st.visualSchema); checkVisual(w, st.exercise?.courseVisualSchema); checkVisual(w, st.exercise?.visualSchema);
       }
+      // Exercice type devoir (2026-12-13) : énoncé, consignes, correction et propositions
+      if (p.devoir) {
+        checkText(`${w} devoir énoncé`, p.devoir.statement);
+        for (const q of p.devoir.questions) {
+          checkText(`${w} devoir consigne`, q.ask);
+          for (const s of q.steps) checkText(`${w} devoir correction`, s);
+          for (const o of q.check.options) checkText(`${w} devoir proposition`, o);
+        }
+      }
       for (const ex of p.exercises || []) {
         checkVisual(w, ex.courseVisualSchema); checkVisual(w, ex.visualSchema);
         checkText(`${w} question`, ex.prompt); checkText(`${w} explication`, ex.explanation);
