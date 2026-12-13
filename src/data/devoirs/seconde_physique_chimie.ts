@@ -27,6 +27,10 @@ const P9 = 'seconde_c_physique_ch9';
 const C10 = 'seconde_c_chimie_ch10';
 const P10 = 'seconde_c_physique_ch10';
 const C11 = 'seconde_c_chimie_ch11';
+const AC1 = 'seconde_a_chimie_ch1';
+const AP1 = 'seconde_a_physique_ch1';
+const AC2 = 'seconde_a_chimie_ch2';
+const AP2 = 'seconde_a_physique_ch2';
 
 /** Texte brut : les « \ » du LaTeX s'écrivent une seule fois. */
 const r = String.raw;
@@ -1796,6 +1800,396 @@ export const DEVOIRS: Record<string, DevoirExercise> = {
         ask: r`Quel volume de soude faudra-t-il verser dans le second dosage pour atteindre l’équivalence ?`,
         steps: [r`$V_{BE}=\dfrac{C_A\,V_A}{C_B}=\dfrac{0{,}050\times 20}{0{,}10}$.`, r`$V_{BE}=10$ mL.`],
         check: { options: [r`$10$ mL`, r`$40$ mL`, r`$20$ mL`, r`$1{,}0$ mL`], correct: 0 },
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // 2nde A — Chimie, leçon 1 : L'élément chimique
+  // ===========================================================================
+  [`${AC1}_p1`]: {
+    id: `${AC1}_p1_devoir`,
+    statement: r`Un élève réalise trois expériences. 1) Il chauffe dans l’air $2{,}54$ g de fil de cuivre : le cuivre se combine avec $0{,}64$ g de dioxygène. 2) Il chauffe le solide obtenu avec de la poudre de carbone et fait passer le gaz formé dans de l’eau de chaux. 3) Il plonge un clou en fer dans une solution bleue de sulfate de cuivre.`,
+    questions: [
+      {
+        ask: r`Quelle est la couleur du solide formé dans l’expérience 1 ? Écris l’équation-bilan.`,
+        steps: [r`Le cuivre rouge se recouvre d’oxyde de cuivre(II) CuO, de couleur noire.`, r`2 Cu + O₂ → 2 CuO.`],
+        check: { options: ['Noir ; 2 Cu + O₂ → 2 CuO', 'Bleu ; Cu + O₂ → CuO₂', 'Rouge ; 2 Cu + O₂ → 2 CuO', 'Vert ; Cu + O → CuO'], correct: 0 },
+      },
+      {
+        ask: r`Quelle masse d’oxyde de cuivre obtient-on dans l’expérience 1 ?`,
+        steps: [r`Loi de Lavoisier : la masse se conserve au cours d’une réaction chimique.`, r`$m(\text{CuO})=2{,}54+0{,}64=3{,}18$ g.`],
+        check: { options: [r`$3{,}18$ g`, r`$1{,}90$ g`, r`$2{,}54$ g`, r`$0{,}64$ g`], correct: 0 },
+      },
+      {
+        ask: r`Qu’observe-t-on dans l’expérience 2 ? Quel gaz se forme ?`,
+        steps: [r`Le solide noir redevient rouge : le carbone régénère le cuivre métal.`, r`Le gaz formé est le dioxyde de carbone CO₂ : il trouble l’eau de chaux.`],
+        check: { options: ['Cuivre rouge régénéré ; CO₂', 'Solide bleu ; O₂', 'Solide blanc ; H₂', 'Rien ne change ; aucun gaz'], correct: 0 },
+      },
+      {
+        ask: r`Qu’observe-t-on dans l’expérience 3 ? Que conclure de ces expériences ?`,
+        steps: [r`Un dépôt rouge de cuivre se forme sur le clou et la solution devient vert pâle (ions Fe²⁺).`, r`Le cuivre change de forme (métal, oxyde, ion) mais ne disparaît jamais : l’élément cuivre se conserve.`],
+        check: { options: ['Dépôt rouge ; l’élément cuivre se conserve', 'Dépôt rouge ; le fer devient du cuivre', 'Aucun dépôt ; le cuivre disparaît', 'Dépôt noir ; l’élément cuivre est détruit'], correct: 0 },
+      },
+    ],
+  },
+
+  [`${AC1}_p2`]: {
+    id: `${AC1}_p2_devoir`,
+    statement: r`On considère : le diazote N₂, l’ammoniac NH₃, le zinc Zn, le saccharose C₁₂H₂₂O₁₁, l’ozone O₃, le dioxygène O₂ et le chlorure de potassium KCl.`,
+    questions: [
+      {
+        ask: r`Quels sont les corps purs simples de la liste ?`,
+        steps: [r`Un corps pur simple ne contient qu’un seul élément.`, r`N₂, Zn, O₃ et O₂.`],
+        check: { options: ['N₂, Zn, O₃ et O₂', 'N₂ et Zn seulement', 'NH₃, KCl et C₁₂H₂₂O₁₁', 'Zn et KCl'], correct: 0 },
+      },
+      {
+        ask: r`Quels sont les corps purs composés ?`,
+        steps: [r`Un corps pur composé contient plusieurs éléments.`, r`NH₃ (N, H), C₁₂H₂₂O₁₁ (C, H, O) et KCl (K, Cl).`],
+        check: { options: ['NH₃, C₁₂H₂₂O₁₁ et KCl', 'N₂, O₂ et O₃', 'Zn et KCl', 'NH₃ seulement'], correct: 0 },
+      },
+      {
+        ask: r`Combien d’éléments et combien d’atomes contient une molécule de saccharose ?`,
+        steps: [r`Éléments : carbone, hydrogène et oxygène, soit $3$.`, r`Atomes : $12+22+11=45$.`],
+        check: { options: ['3 éléments ; 45 atomes', '3 éléments ; 3 atomes', '45 éléments ; 45 atomes', '2 éléments ; 34 atomes'], correct: 0 },
+      },
+      {
+        ask: r`Que représentent O₂ et O₃ l’un par rapport à l’autre ?`,
+        steps: [r`Ce sont deux corps simples différents formés du même élément, l’oxygène.`, r`On les appelle des variétés allotropiques de l’oxygène.`],
+        check: { options: ['Deux variétés du même élément oxygène', 'Deux éléments différents', 'Deux corps composés', 'Deux isotopes de l’azote'], correct: 0 },
+      },
+    ],
+  },
+
+  [`${AC1}_p3`]: {
+    id: `${AC1}_p3_devoir`,
+    statement: r`Le symbole d’un élément commence par une majuscule, suivie éventuellement d’une minuscule ; il vient souvent du nom latin. Noms latins utiles : argentum (argent), plumbum (plomb), stannum (étain).`,
+    questions: [
+      {
+        ask: r`Donne les symboles de l’argent, du plomb et de l’étain.`,
+        steps: [r`Argentum → Ag ; plumbum → Pb.`, r`Stannum → Sn.`],
+        check: { options: ['Ag, Pb, Sn', 'Ar, Pl, Et', 'AG, PB, SN', 'Ag, Po, St'], correct: 0 },
+      },
+      {
+        ask: r`Laquelle de ces écritures du chlore est correcte : Cl, CL, cl, cL ?`,
+        steps: [r`La première lettre est une majuscule, la seconde une minuscule.`, r`Seule l’écriture Cl est correcte.`],
+        check: { options: ['Cl', 'CL', 'cl', 'cL'], correct: 0 },
+      },
+      {
+        ask: r`Quelle différence y a-t-il entre « Cs » et « CS » ?`,
+        steps: [r`Cs (majuscule + minuscule) est le symbole d’un seul élément : le césium.`, r`CS (deux majuscules) associe deux éléments : le carbone C et le soufre S.`],
+        check: { options: ['Cs : un élément ; CS : deux éléments', 'Aucune différence', 'CS : un élément ; Cs : deux éléments', 'Les deux désignent le soufre'], correct: 0 },
+      },
+      {
+        ask: r`Le carbone, le calcium et le cadmium commencent tous par « C ». Quels sont leurs symboles ?`,
+        steps: [r`Le carbone garde la seule lettre C.`, r`On ajoute une minuscule pour les autres : Ca (calcium), Cd (cadmium).`],
+        check: { options: ['C, Ca, Cd', 'C, Cl, Cm', 'Ca, C, Cd', 'CA, CD, C'], correct: 0 },
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // 2nde A — Physique, leçon 1 : Le mouvement
+  // ===========================================================================
+  [`${AP1}_p1`]: {
+    id: `${AP1}_p1_devoir`,
+    statement: r`Yao est assis dans un taxi qui roule ; Ama l’attend, debout sur le trottoir. On veut aussi étudier un avion qui décolle, la Lune qui tourne autour de la Terre et la Terre qui tourne autour du Soleil.`,
+    questions: [
+      {
+        ask: r`Quel est l’état de Yao par rapport au taxi, puis par rapport à Ama ?`,
+        steps: [r`Par rapport au taxi, la position de Yao ne change pas : il est au repos.`, r`Par rapport à Ama, il s’éloigne : il est en mouvement. Le mouvement est relatif.`],
+        check: { options: ['Au repos, puis en mouvement', 'En mouvement dans les deux cas', 'Au repos dans les deux cas', 'En mouvement, puis au repos'], correct: 0 },
+      },
+      {
+        ask: r`Quel référentiel choisir pour étudier l’avion qui décolle ?`,
+        steps: [r`Le mouvement se fait près du sol et dure peu de temps.`, r`On choisit le référentiel terrestre.`],
+        check: { options: ['Terrestre', 'Géocentrique', 'Héliocentrique', 'Celui de l’avion'], correct: 0 },
+      },
+      {
+        ask: r`Quel référentiel choisir pour la Lune autour de la Terre ?`,
+        steps: [r`Pour un astre qui tourne autour de la Terre, on prend le référentiel centré sur la Terre.`, r`C’est le référentiel géocentrique.`],
+        check: { options: ['Géocentrique', 'Terrestre', 'Héliocentrique', 'Celui de la Lune'], correct: 0 },
+      },
+      {
+        ask: r`Quel référentiel choisir pour la Terre autour du Soleil ?`,
+        steps: [r`On prend le référentiel centré sur le Soleil, avec des axes dirigés vers des étoiles fixes.`, r`C’est le référentiel héliocentrique.`],
+        check: { options: ['Héliocentrique', 'Géocentrique', 'Terrestre', 'Celui de la Terre'], correct: 0 },
+      },
+    ],
+  },
+
+  [`${AP1}_p2`]: {
+    id: `${AP1}_p2_devoir`,
+    statement: r`Dans un repère orthonormé $(O\,;\vec i,\vec j)$ (unité : le mètre), un mobile se trouve au point $M(5\,;12)$. Un autre mobile passe de $M_1(-1\,;2)$ à $M_2(5\,;10)$. Par ailleurs, on observe l’extrémité d’une pale d’un ventilateur de plafond en marche.`,
+    questions: [
+      {
+        ask: r`Écris le vecteur-position $\overrightarrow{OM}$.`,
+        steps: [r`$\overrightarrow{OM}=x\,\vec i+y\,\vec j$.`, r`$\overrightarrow{OM}=5\,\vec i+12\,\vec j$.`],
+        check: { options: [r`$5\,\vec i+12\,\vec j$`, r`$12\,\vec i+5\,\vec j$`, r`$17\,\vec i$`, r`$5\,\vec i-12\,\vec j$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la distance $OM$.`,
+        steps: [r`$OM=\sqrt{5^2+12^2}=\sqrt{25+144}=\sqrt{169}$.`, r`$OM=13$ m.`],
+        check: { options: [r`$13$ m`, r`$17$ m`, r`$169$ m`, r`$7$ m`], correct: 0 },
+      },
+      {
+        ask: r`Donne les composantes du vecteur-déplacement $\overrightarrow{M_1M_2}$ et sa longueur.`,
+        steps: [r`$\overrightarrow{M_1M_2}\left(5-(-1)\,;10-2\right)=(6\,;8)$.`, r`Longueur : $\sqrt{36+64}=\sqrt{100}=10$ m.`],
+        check: { options: [r`$(6\,;8)$ ; $10$ m`, r`$(4\,;8)$ ; $12$ m`, r`$(6\,;8)$ ; $14$ m`, r`$(-6\,;-8)$ ; $-10$ m`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est la trajectoire de l’extrémité de la pale par rapport au plafond ?`,
+        steps: [r`L’extrémité reste à la même distance de l’axe de rotation.`, r`Sa trajectoire est un cercle : elle est circulaire.`],
+        check: { options: ['Circulaire', 'Rectiligne', 'Curviligne quelconque', 'Un point'], correct: 0 },
+      },
+    ],
+  },
+
+  [`${AP1}_p3`]: {
+    id: `${AP1}_p3_devoir`,
+    statement: r`1) Un car parcourt $45$ km en $30$ min. 2) Un cycliste roule à $15$ m/s. 3) Sur un enregistrement de durée $\tau=40$ ms entre deux points, on mesure $M_2M_4=4{,}8$ cm. On rappelle : $1$ m/s $=3{,}6$ km/h.`,
+    questions: [
+      {
+        ask: r`Calcule la vitesse moyenne du car en km/h, puis en m/s.`,
+        steps: [r`$V_m=\dfrac{45\text{ km}}{0{,}5\text{ h}}=90$ km/h.`, r`$\dfrac{90}{3{,}6}=25$ m/s.`],
+        check: { options: [r`$90$ km/h, soit $25$ m/s`, r`$1{,}5$ km/h, soit $0{,}42$ m/s`, r`$90$ km/h, soit $324$ m/s`, r`$22{,}5$ km/h, soit $6{,}25$ m/s`], correct: 0 },
+      },
+      {
+        ask: r`Convertis la vitesse du cycliste en km/h.`,
+        steps: [r`On multiplie par $3{,}6$.`, r`$15\times 3{,}6=54$ km/h.`],
+        check: { options: [r`$54$ km/h`, r`$4{,}2$ km/h`, r`$18{,}6$ km/h`, r`$540$ km/h`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la vitesse instantanée $v_3$ au point $M_3$.`,
+        steps: [r`$v_3=\dfrac{M_2M_4}{2\tau}=\dfrac{0{,}048}{0{,}080}$.`, r`$v_3=0{,}60$ m/s.`],
+        check: { options: [r`$0{,}60$ m/s`, r`$1{,}2$ m/s`, r`$0{,}12$ m/s`, r`$60$ m/s`], correct: 0 },
+      },
+      {
+        ask: r`Quelles sont la direction et le sens du vecteur-vitesse en $M_3$ ?`,
+        steps: [r`Le vecteur-vitesse est tangent à la trajectoire au point considéré.`, r`Il est orienté dans le sens du mouvement.`],
+        check: { options: ['Tangent à la trajectoire, dans le sens du mouvement', 'Perpendiculaire à la trajectoire', 'Toujours vertical', 'Tangent, dans le sens contraire du mouvement'], correct: 0 },
+      },
+    ],
+  },
+
+  [`${AP1}_p4`]: {
+    id: `${AP1}_p4_devoir`,
+    statement: r`1) Un palet laisse des points alignés, espacés régulièrement de $1{,}8$ cm, toutes les $\tau=50$ ms. 2) Pour une bille qui roule en ligne droite, on calcule $v_2=0{,}40$ m/s, $v_4=0{,}70$ m/s et $v_6=1{,}00$ m/s. 3) Un taxi freine en ligne droite pour s’arrêter.`,
+    questions: [
+      {
+        ask: r`Quel est le mouvement du palet ? Calcule sa vitesse.`,
+        steps: [r`Points alignés et équidistants : mouvement rectiligne uniforme.`, r`$v=\dfrac{0{,}018}{0{,}050}=0{,}36$ m/s.`],
+        check: { options: [r`MRU ; $0{,}36$ m/s`, r`MRU ; $0{,}9$ m/s`, r`Accéléré ; $0{,}36$ m/s`, r`MRU ; $36$ m/s`], correct: 0 },
+      },
+      {
+        ask: r`Quel est le mouvement de la bille ? Justifie.`,
+        steps: [r`$v_4-v_2=0{,}30$ m/s et $v_6-v_4=0{,}30$ m/s : la vitesse augmente toujours de la même quantité.`, r`Le mouvement est rectiligne uniformément varié (accéléré).`],
+        check: { options: ['Rectiligne uniformément accéléré', 'Rectiligne uniforme', 'Rectiligne ralenti', 'Circulaire uniforme'], correct: 0 },
+      },
+      {
+        ask: r`Quel est le mouvement du taxi pendant le freinage ?`,
+        steps: [r`Trajectoire droite et vitesse qui diminue.`, r`Mouvement rectiligne décéléré (ralenti).`],
+        check: { options: ['Rectiligne décéléré', 'Rectiligne accéléré', 'Rectiligne uniforme', 'Circulaire'], correct: 0 },
+      },
+      {
+        ask: r`Dans le mouvement de la bille, quelles caractéristiques du vecteur-vitesse restent les mêmes ?`,
+        steps: [r`La trajectoire est une droite : la direction ne change pas, et le sens non plus.`, r`Seule la norme (la valeur) change.`],
+        check: { options: ['La direction et le sens', 'La norme seulement', 'Toutes les caractéristiques', 'Aucune'], correct: 0 },
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // 2nde A — Chimie, leçon 2 : Structure de l'atome
+  // ===========================================================================
+  [`${AC2}_p1`]: {
+    id: `${AC2}_p1_devoir`,
+    statement: r`Le noyau d’un atome de fer contient $26$ protons. Charge élémentaire : $e=1{,}6\times 10^{-19}$ C. Le noyau d’un autre atome Y porte la charge $Q=+22{,}4\times 10^{-19}$ C.`,
+    questions: [
+      {
+        ask: r`Combien d’électrons possède l’atome de fer ?`,
+        steps: [r`Un atome est neutre : il a autant d’électrons que de protons.`, r`$26$ électrons.`],
+        check: { options: ['$26$', '$52$', '$13$', '$30$'], correct: 0 },
+      },
+      {
+        ask: r`Calcule la charge du noyau de fer.`,
+        steps: [r`$Q=26\times 1{,}6\times 10^{-19}$.`, r`$Q=41{,}6\times 10^{-19}=4{,}16\times 10^{-18}$ C.`],
+        check: { options: [r`$4{,}16\times 10^{-18}$ C`, r`$1{,}6\times 10^{-19}$ C`, r`$-4{,}16\times 10^{-18}$ C`, r`$2{,}6\times 10^{-18}$ C`], correct: 0 },
+      },
+      {
+        ask: r`Combien de protons contient le noyau de l’atome Y ?`,
+        steps: [r`$\dfrac{Q}{e}=\dfrac{22{,}4\times 10^{-19}}{1{,}6\times 10^{-19}}$.`, r`$14$ protons.`],
+        check: { options: ['$14$', '$22$', '$16$', '$224$'], correct: 0 },
+      },
+      {
+        ask: r`Quelle est la charge électrique totale de l’atome de fer ? Pourquoi ?`,
+        steps: [r`Charge des protons : $+4{,}16\times 10^{-18}$ C ; charge des électrons : $-4{,}16\times 10^{-18}$ C. Les neutrons ne sont pas chargés.`, r`Total : $0$ C. L’atome est électriquement neutre.`],
+        check: { options: [r`$0$ C : l’atome est neutre`, r`$+4{,}16\times 10^{-18}$ C`, r`$-4{,}16\times 10^{-18}$ C`, r`$+8{,}32\times 10^{-18}$ C`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${AC2}_p2`]: {
+    id: `${AC2}_p2_devoir`,
+    statement: r`On considère les nucléides ³¹₁₅P, ⁴⁰₂₀Ca, ¹⁶₈O et ¹⁸₈O. Données : $Z(\text{Mg})=12$, $Z(\text{Al})=13$, $Z(\text{Si})=14$.`,
+    questions: [
+      {
+        ask: r`Donne le nombre de protons et de neutrons du noyau ³¹₁₅P.`,
+        steps: [r`$Z=15$ protons.`, r`$N=A-Z=31-15=16$ neutrons.`],
+        check: { options: ['15 protons, 16 neutrons', '16 protons, 15 neutrons', '15 protons, 31 neutrons', '31 protons, 15 neutrons'], correct: 0 },
+      },
+      {
+        ask: r`Combien de neutrons contient le noyau ⁴⁰₂₀Ca ?`,
+        steps: [r`$N=40-20$.`, r`$N=20$ neutrons.`],
+        check: { options: ['20', '40', '60', '10'], correct: 0 },
+      },
+      {
+        ask: r`¹⁶₈O et ¹⁸₈O sont-ils des isotopes ? Justifie.`,
+        steps: [r`Même $Z=8$ : même élément, l’oxygène.`, r`$A$ différents ($16$ et $18$), donc $8$ et $10$ neutrons : ce sont des isotopes.`],
+        check: { options: [r`Oui : même $Z$, $A$ différents`, r`Non : $A$ différents`, r`Non : $Z$ différents`, r`Oui : même nombre de neutrons`], correct: 0 },
+      },
+      {
+        ask: r`Un atome a $14$ neutrons et $A=27$. Quel est son numéro atomique ? De quel élément s’agit-il ?`,
+        steps: [r`$Z=A-N=27-14=13$.`, r`$Z=13$ : c’est l’aluminium.`],
+        check: { options: [r`$Z=13$ : aluminium`, r`$Z=14$ : silicium`, r`$Z=41$ : inconnu`, r`$Z=12$ : magnésium`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${AC2}_p3`]: {
+    id: `${AC2}_p3_devoir`,
+    statement: r`Masse d’un nucléon : $m_p\approx m_n=1{,}67\times 10^{-27}$ kg. On étudie l’atome de carbone ¹²₆C. Le rayon d’un atome vaut environ $1{,}0\times 10^{-10}$ m et celui d’un noyau environ $2{,}5\times 10^{-15}$ m.`,
+    questions: [
+      {
+        ask: r`Où est concentrée la masse de l’atome ? Calcule la masse approchée d’un atome de carbone 12.`,
+        steps: [r`Presque toute la masse est dans le noyau (les électrons sont environ $1\,836$ fois plus légers qu’un nucléon).`, r`$m\approx A\times m_p=12\times 1{,}67\times 10^{-27}\approx 2{,}00\times 10^{-26}$ kg.`],
+        check: { options: [r`Dans le noyau ; $2{,}00\times 10^{-26}$ kg`, r`Dans les électrons ; $2{,}00\times 10^{-26}$ kg`, r`Dans le noyau ; $1{,}00\times 10^{-26}$ kg`, r`Dans le noyau ; $1{,}67\times 10^{-27}$ kg`], correct: 0 },
+      },
+      {
+        ask: r`Combien d’atomes contient un morceau de $12$ g de carbone 12 ?`,
+        steps: [r`$12$ g $=1{,}2\times 10^{-2}$ kg.`, r`$N=\dfrac{1{,}2\times 10^{-2}}{2{,}00\times 10^{-26}}=6{,}0\times 10^{23}$ atomes.`],
+        check: { options: [r`$6{,}0\times 10^{23}$`, r`$6{,}0\times 10^{24}$`, r`$2{,}4\times 10^{-25}$`, r`$1{,}2\times 10^{23}$`], correct: 0 },
+      },
+      {
+        ask: r`Combien de fois l’atome est-il plus grand que son noyau ?`,
+        steps: [r`$\dfrac{1{,}0\times 10^{-10}}{2{,}5\times 10^{-15}}=0{,}4\times 10^{5}$.`, r`Soit $4\times 10^4=40\,000$ fois.`],
+        check: { options: [r`$40\,000$ fois`, r`$4\,000$ fois`, r`$2{,}5\times 10^{25}$ fois`, r`$250$ fois`], correct: 0 },
+      },
+      {
+        ask: r`Si le noyau était un grain de sable de rayon $1$ mm, quel serait le rayon de l’atome ? Que conclure ?`,
+        steps: [r`$1\times 40\,000=40\,000$ mm $=40$ m.`, r`L’atome est essentiellement fait de vide : sa structure est lacunaire.`],
+        check: { options: [r`$40$ m ; structure lacunaire`, r`$4$ cm ; atome plein`, r`$40$ km ; structure lacunaire`, r`$40$ m ; atome plein`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${AC2}_p4`]: {
+    id: `${AC2}_p4_devoir`,
+    statement: r`Numéros atomiques : fluor $Z=9$, aluminium $Z=13$, phosphore $Z=15$. La couche K contient au plus $2$ électrons, la couche L au plus $8$.`,
+    questions: [
+      {
+        ask: r`Écris la formule électronique de l’aluminium. Combien a-t-il d’électrons externes ?`,
+        steps: [r`$13=2+8+3$ : Al : K² L⁸ M³.`, r`$3$ électrons sur la couche externe M.`],
+        check: { options: ['K² L⁸ M³ ; 3', 'K² L¹¹ ; 11', 'K³ L⁸ M² ; 2', 'K² L⁸ M³ ; 13'], correct: 0 },
+      },
+      {
+        ask: r`Écris la formule électronique du fluor.`,
+        steps: [r`$9=2+7$.`, r`F : K² L⁷.`],
+        check: { options: ['K² L⁷', 'K² L⁸ M¹', 'K⁹', 'K¹ L⁸'], correct: 0 },
+      },
+      {
+        ask: r`Décris la représentation de Lewis de l’atome de fluor.`,
+        steps: [r`$7$ électrons externes répartis sur $4$ côtés : $7=2+2+2+1$.`, r`$3$ doublets (tirets) et $1$ électron célibataire (point).`],
+        check: { options: ['3 doublets et 1 électron célibataire', '7 électrons célibataires', '2 doublets et 3 célibataires', '1 doublet et 5 célibataires'], correct: 0 },
+      },
+      {
+        ask: r`Écris la formule électronique du phosphore et décris sa représentation de Lewis.`,
+        steps: [r`$15=2+8+5$ : P : K² L⁸ M⁵.`, r`$5=2+1+1+1$ : $1$ doublet et $3$ électrons célibataires.`],
+        check: { options: ['K² L⁸ M⁵ ; 1 doublet et 3 célibataires', 'K² L⁸ M⁵ ; 5 célibataires', 'K² L¹³ ; 1 doublet', 'K² L⁸ M⁵ ; 2 doublets et 1 célibataire'], correct: 0 },
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // 2nde A — Physique, leçon 2 : Équilibre d'un solide soumis à deux forces
+  // ===========================================================================
+  [`${AP2}_p1`]: {
+    id: `${AP2}_p1_devoir`,
+    statement: r`1) Un solide est soumis à deux forces de $8$ N, opposées et portées par la même droite. 2) Un autre solide est soumis à deux forces opposées de même droite, de $12$ N et $9$ N. 3) On représente une force de $10$ N avec l’échelle $1$ cm pour $4$ N. 4) Un livre immobile sur une table a un poids de $12$ N.`,
+    questions: [
+      {
+        ask: r`Le premier solide peut-il être en équilibre ? Justifie.`,
+        steps: [r`Conditions : même droite d’action, sens opposés, même intensité, soit $\vec F_1+\vec F_2=\vec 0$.`, r`Les trois conditions sont remplies : oui.`],
+        check: { options: ['Oui, les trois conditions sont remplies', 'Non, les forces sont opposées', 'Non, il faut trois forces', 'Oui, mais seulement s’il bouge'], correct: 0 },
+      },
+      {
+        ask: r`Le deuxième solide est-il en équilibre ?`,
+        steps: [r`Les intensités sont différentes : $12$ N $\neq 9$ N.`, r`$\vec F_1+\vec F_2\neq\vec 0$ : il n’est pas en équilibre.`],
+        check: { options: [r`Non : $12\neq 9$`, r`Oui : même droite d’action`, r`Oui : sens opposés`, r`Non : les forces sont trop grandes`], correct: 0 },
+      },
+      {
+        ask: r`Quelle doit être la longueur de la flèche représentant $10$ N ?`,
+        steps: [r`Longueur $=\dfrac{10}{4}$.`, r`$2{,}5$ cm.`],
+        check: { options: [r`$2{,}5$ cm`, r`$40$ cm`, r`$4$ cm`, r`$0{,}4$ cm`], correct: 0 },
+      },
+      {
+        ask: r`Donne les caractéristiques de la réaction de la table sur le livre.`,
+        steps: [r`Le livre est en équilibre sous deux forces : $\vec P+\vec R=\vec 0$.`, r`$\vec R$ est verticale, vers le haut, d’intensité $12$ N.`],
+        check: { options: [r`Verticale, vers le haut, $12$ N`, r`Verticale, vers le bas, $12$ N`, r`Horizontale, $12$ N`, r`Verticale, vers le haut, $6$ N`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${AP2}_p2`]: {
+    id: `${AP2}_p2_devoir`,
+    statement: r`On prendra $g=10$ N/kg. 1) Un sac de riz de $2{,}5$ kg est posé sur une table horizontale. 2) Une boule de $250$ g est suspendue immobile à un fil. 3) Un bouchon de liège de $20$ g flotte, immobile, à la surface de l’eau. 4) Une caisse est immobile sur un plan incliné.`,
+    questions: [
+      {
+        ask: r`Calcule la réaction de la table sur le sac de riz.`,
+        steps: [r`$P=m\,g=2{,}5\times 10=25$ N.`, r`À l’équilibre, $R=P=25$ N (verticale, vers le haut).`],
+        check: { options: [r`$25$ N`, r`$2{,}5$ N`, r`$250$ N`, r`$0{,}25$ N`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la tension du fil et donne sa direction et son sens.`,
+        steps: [r`$P=0{,}250\times 10=2{,}5$ N, donc $T=2{,}5$ N.`, r`La tension est verticale, dirigée vers le haut (vers le point d’attache).`],
+        check: { options: [r`$2{,}5$ N, verticale vers le haut`, r`$2{,}5$ N, verticale vers le bas`, r`$2\,500$ N, verticale vers le haut`, r`$25$ N, horizontale`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la poussée d’Archimède sur le bouchon.`,
+        steps: [r`Le bouchon flotte en équilibre : $P_A=P=m\,g$.`, r`$P_A=0{,}020\times 10=0{,}20$ N, verticale vers le haut.`],
+        check: { options: [r`$0{,}20$ N`, r`$20$ N`, r`$2{,}0$ N`, r`$0$ N`], correct: 0 },
+      },
+      {
+        ask: r`La caisse pourrait-elle rester immobile si le plan était parfaitement lisse ? En quoi se décompose la réaction d’un plan rugueux ?`,
+        steps: [r`Sur un plan lisse, la réaction est perpendiculaire au plan : elle ne peut pas compenser le poids, la caisse glisse.`, r`Sur un plan rugueux, $\vec R=\vec R_N+\vec f$ : une réaction normale et une force de frottement.`],
+        check: { options: ['Non ; réaction normale + frottement', 'Oui ; réaction normale seulement', 'Non ; poids + tension', 'Oui ; frottement seulement'], correct: 0 },
+      },
+    ],
+  },
+
+  [`${AP2}_p3`]: {
+    id: `${AP2}_p3_devoir`,
+    statement: r`On observe quatre situations : un pendule (bille suspendue à un fil), un crayon tenu debout sur sa pointe, un ballon posé sur un sol plat et horizontal, et une planche suspendue à un clou.`,
+    questions: [
+      {
+        ask: r`Quel est le type d’équilibre du pendule ?`,
+        steps: [r`Écarté légèrement, il oscille puis revient à sa position.`, r`Équilibre stable.`],
+        check: { options: ['Stable', 'Instable', 'Indifférent', 'Aucun équilibre'], correct: 0 },
+      },
+      {
+        ask: r`Quel est le type d’équilibre du crayon sur sa pointe ?`,
+        steps: [r`Au moindre écart, il tombe et ne revient pas.`, r`Équilibre instable.`],
+        check: { options: ['Instable', 'Stable', 'Indifférent', 'Aucun équilibre'], correct: 0 },
+      },
+      {
+        ask: r`Quel est le type d’équilibre du ballon sur le sol plat ?`,
+        steps: [r`Déplacé, il reste en équilibre dans sa nouvelle position.`, r`Équilibre indifférent.`],
+        check: { options: ['Indifférent', 'Stable', 'Instable', 'Aucun équilibre'], correct: 0 },
+      },
+      {
+        ask: r`Où doit se trouver le centre de gravité de la planche pour que son équilibre soit stable ?`,
+        steps: [r`Le solide suspendu revient à sa position si son centre de gravité G est sous l’axe.`, r`G doit être sur la verticale de l’axe, en dessous de celui-ci.`],
+        check: { options: ['Sous l’axe de suspension', 'Au-dessus de l’axe', 'Sur l’axe exactement, toujours', 'N’importe où'], correct: 0 },
       },
     ],
   },
