@@ -16,6 +16,7 @@ const HO = 'seconde_c_maths_geometrie_l12_homothetie';
 const N4 = 'seconde_c_maths_numerique_ch4';
 const FE = 'seconde_c_maths_numerique_l13_fonctions_elementaires';
 const RO = 'seconde_c_maths_geometrie_l14_rotation';
+const SA = 'seconde_a_maths_ch1';
 /** Texte brut : les « \ » du LaTeX s'écrivent une seule fois. */
 const r = String.raw;
 
@@ -1954,6 +1955,171 @@ export const DEVOIRS: Record<string, DevoirExercise> = {
         ask: r`Quel est l’angle de la rotation $s$ ?`,
         steps: [r`Si $s(K)=L$ et $s(S)=T$, l’angle de $s$ est $\mathrm{Mes}(\overrightarrow{KS};\overrightarrow{LT})$.`, r`L’angle de $s$ est $-\dfrac{3\pi}{4}$.`],
         check: { options: [r`$-\dfrac{3\pi}{4}$`, r`$\dfrac{3\pi}{4}$`, r`$\dfrac{\pi}{4}$`, r`$-\dfrac{\pi}{4}$`], correct: 0 },
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // 2nde A — Leçon 1 : Calculs numériques
+  // ---------------------------------------------------------------------------
+  [`${SA}_p1`]: {
+    id: `${SA}_p1_devoir`,
+    statement: r`Calcule et donne chaque résultat sous forme de fraction irréductible : $A=\dfrac56+\dfrac34$ ; $B=3-\dfrac75$ ; $C=\dfrac{9}{10}\times\dfrac{5}{12}$ ; $D=\dfrac76\div\dfrac{14}{9}$.`,
+    questions: [
+      {
+        ask: r`Calcule $A$.`,
+        steps: [r`Dénominateur commun : $12$. $\dfrac56=\dfrac{10}{12}$ et $\dfrac34=\dfrac{9}{12}$.`, r`$A=\dfrac{10+9}{12}=\dfrac{19}{12}$.`],
+        check: { options: [r`$\dfrac{19}{12}$`, r`$\dfrac{8}{10}$`, r`$\dfrac{15}{24}$`, r`$\dfrac{19}{24}$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $B$.`,
+        steps: [r`On écrit $3$ avec le dénominateur $5$ : $3=\dfrac{15}{5}$.`, r`$B=\dfrac{15-7}{5}=\dfrac85$.`],
+        check: { options: [r`$\dfrac85$`, r`$-\dfrac45$`, r`$\dfrac{4}{5}$`, r`$\dfrac{22}{5}$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $C$.`,
+        steps: [r`On simplifie avant de multiplier : $\dfrac{9}{12}=\dfrac34$ et $\dfrac{5}{10}=\dfrac12$.`, r`$C=\dfrac34\times\dfrac12=\dfrac38$.`],
+        check: { options: [r`$\dfrac38$`, r`$\dfrac{45}{12}$`, r`$\dfrac{14}{22}$`, r`$\dfrac{54}{25}$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $D$.`,
+        steps: [r`Diviser par une fraction, c’est multiplier par son inverse : $D=\dfrac76\times\dfrac{9}{14}$.`, r`$\dfrac{7}{14}=\dfrac12$ et $\dfrac96=\dfrac32$, donc $D=\dfrac12\times\dfrac32=\dfrac34$.`],
+        check: { options: [r`$\dfrac34$`, r`$\dfrac{98}{54}$`, r`$\dfrac43$`, r`$\dfrac{49}{27}$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${SA}_p2`]: {
+    id: `${SA}_p2_devoir`,
+    statement: r`On donne $A=3^4\times 3^{-6}$, $B=\dfrac{2^9}{2^5}$ et $C=\left(2^3\right)^4\times 5^{12}$.`,
+    questions: [
+      {
+        ask: r`Écris $A$ sous forme de fraction irréductible.`,
+        steps: [r`Produit de même base : $3^4\times 3^{-6}=3^{4+(-6)}=3^{-2}$.`, r`$3^{-2}=\dfrac{1}{3^2}=\dfrac19$.`],
+        check: { options: [r`$\dfrac19$`, r`$-9$`, r`$\dfrac16$`, '$9$'], correct: 0 },
+      },
+      {
+        ask: r`Calcule $B$.`,
+        steps: [r`Quotient de même base : $\dfrac{2^9}{2^5}=2^{9-5}=2^4$.`, r`$B=16$.`],
+        check: { options: ['$16$', '$8$', '$32$', r`$2^{14}$`], correct: 0 },
+      },
+      {
+        ask: r`Écris $C$ sous la forme $10^n$.`,
+        steps: [r`Puissance d’une puissance : $\left(2^3\right)^4=2^{3\times 4}=2^{12}$.`, r`Puissance d’un produit : $2^{12}\times 5^{12}=(2\times 5)^{12}=10^{12}$.`],
+        check: { options: [r`$10^{12}$`, r`$10^{19}$`, r`$10^{24}$`, r`$10^{7}$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $-2^4$, $(-2)^4$ et $7^0$.`,
+        steps: [r`$-2^4=-(2\times 2\times 2\times 2)=-16$ : le signe moins n’est pas élevé à la puissance.`, r`$(-2)^4=(-2)\times(-2)\times(-2)\times(-2)=16$.`, r`$7^0=1$ (tout nombre non nul à la puissance $0$ vaut $1$).`],
+        check: { options: [r`$-16$ ; $16$ ; $1$`, r`$16$ ; $16$ ; $1$`, r`$-16$ ; $-16$ ; $0$`, r`$-8$ ; $16$ ; $7$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${SA}_p3`]: {
+    id: `${SA}_p3_devoir`,
+    statement: r`Donne la valeur exacte la plus simple de : $A=\sqrt{25\times 49}$ ; $B=\sqrt{48}$ ; $C=\sqrt{50}+3\sqrt2$ ; $D=\sqrt{36+64}$ et $E=\sqrt{36}+\sqrt{64}$.`,
+    questions: [
+      {
+        ask: r`Calcule $A$.`,
+        steps: [r`$\sqrt{a\times b}=\sqrt a\times\sqrt b$.`, r`$A=\sqrt{25}\times\sqrt{49}=5\times 7=35$.`],
+        check: { options: ['$35$', '$74$', '$1225$', '$12$'], correct: 0 },
+      },
+      {
+        ask: r`Écris $B$ sous la forme $a\sqrt b$, avec $b$ le plus petit possible.`,
+        steps: [r`Le plus grand carré qui divise $48$ est $16$ : $48=16\times 3$.`, r`$B=\sqrt{16}\times\sqrt3=4\sqrt3$.`],
+        check: { options: [r`$4\sqrt3$`, r`$2\sqrt{12}$`, r`$3\sqrt4$`, r`$16\sqrt3$`], correct: 0 },
+      },
+      {
+        ask: r`Écris $C$ sous la forme $a\sqrt2$.`,
+        steps: [r`$\sqrt{50}=\sqrt{25\times 2}=5\sqrt2$.`, r`$C=5\sqrt2+3\sqrt2=8\sqrt2$.`],
+        check: { options: [r`$8\sqrt2$`, r`$3\sqrt{52}$`, r`$15\sqrt2$`, r`$8\sqrt4$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $D$ et $E$. Sont-ils égaux ?`,
+        steps: [r`$D=\sqrt{100}=10$.`, r`$E=6+8=14$.`, r`$D\neq E$ : la racine carrée ne se distribue pas sur une somme.`],
+        check: { options: [r`$D=10$, $E=14$ : différents`, r`$D=E=14$`, r`$D=E=10$`, r`$D=14$, $E=10$ : différents`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${SA}_p4`]: {
+    id: `${SA}_p4_devoir`,
+    statement: r`Au marché, le prix du riz est proportionnel à sa masse : $4$ kg coûtent $2\,400$ F. Une classe de $45$ élèves compte $60\,\%$ de filles. Un lycée de $1\,200$ élèves compte $360$ élèves en série A.`,
+    questions: [
+      {
+        ask: r`Calcule le coefficient de proportionnalité $k$ (prix d’un kilogramme).`,
+        steps: [r`$k=\dfrac{y}{x}=\dfrac{2\,400}{4}=600$.`, r`Un kilogramme coûte $600$ F.`],
+        check: { options: [r`$600$ F`, r`$9\,600$ F`, r`$2\,396$ F`, r`$400$ F`], correct: 0 },
+      },
+      {
+        ask: r`Combien coûtent $7$ kg de riz ?`,
+        steps: [r`$y=k\times x=600\times 7$.`, r`$7$ kg coûtent $4\,200$ F.`],
+        check: { options: [r`$4\,200$ F`, r`$3\,000$ F`, r`$16\,800$ F`, r`$4\,800$ F`], correct: 0 },
+      },
+      {
+        ask: r`Combien y a-t-il de filles dans la classe ?`,
+        steps: [r`$60\,\%$ de $45$ : $45\times\dfrac{60}{100}=45\times 0{,}6$.`, r`Il y a $27$ filles.`],
+        check: { options: ['$27$', '$18$', '$60$', '$2{,}7$'], correct: 0 },
+      },
+      {
+        ask: r`Quel pourcentage des élèves du lycée est en série A ?`,
+        steps: [r`Pourcentage $=\dfrac{\text{partie}}{\text{total}}\times 100=\dfrac{360}{1\,200}\times 100$.`, r`$\dfrac{360}{1\,200}=0{,}3$, soit $30\,\%$.`],
+        check: { options: [r`$30\,\%$`, r`$36\,\%$`, r`$3{,}3\,\%$`, r`$12\,\%$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${SA}_p5`]: {
+    id: `${SA}_p5_devoir`,
+    statement: r`Un sac coûte $12\,000$ F CFA.`,
+    questions: [
+      {
+        ask: r`Quel est son prix après une augmentation de $25\,\%$ ?`,
+        steps: [r`Coefficient multiplicateur d’une hausse de $25\,\%$ : $1+\dfrac{25}{100}=1{,}25$.`, r`$12\,000\times 1{,}25=15\,000$ F CFA.`],
+        check: { options: [r`$15\,000$ F CFA`, r`$12\,025$ F CFA`, r`$3\,000$ F CFA`, r`$14\,500$ F CFA`], correct: 0 },
+      },
+      {
+        ask: r`Quel est son prix après une réduction de $25\,\%$ (à partir de $12\,000$ F CFA) ?`,
+        steps: [r`Coefficient multiplicateur : $1-0{,}25=0{,}75$.`, r`$12\,000\times 0{,}75=9\,000$ F CFA.`],
+        check: { options: [r`$9\,000$ F CFA`, r`$3\,000$ F CFA`, r`$11\,975$ F CFA`, r`$9\,600$ F CFA`], correct: 0 },
+      },
+      {
+        ask: r`Le prix augmente de $10\,\%$, puis baisse de $10\,\%$. Quel est le prix final ? Est-ce le prix de départ ?`,
+        steps: [r`On multiplie les coefficients : $1{,}10\times 0{,}90=0{,}99$.`, r`$12\,000\times 0{,}99=11\,880$ F CFA : ce n’est pas le prix de départ (baisse globale de $1\,\%$).`],
+        check: { options: [r`$11\,880$ F CFA : non`, r`$12\,000$ F CFA : oui`, r`$12\,120$ F CFA : non`, r`$10\,800$ F CFA : non`], correct: 0 },
+      },
+      {
+        ask: r`Le prix passe de $12\,000$ F CFA à $13\,800$ F CFA. Quel est le pourcentage d’augmentation ?`,
+        steps: [r`Augmentation : $13\,800-12\,000=1\,800$ F CFA.`, r`Taux : $\dfrac{1\,800}{12\,000}\times 100=15\,\%$ (coefficient $\dfrac{13\,800}{12\,000}=1{,}15$).`],
+        check: { options: [r`$15\,\%$`, r`$18\,\%$`, r`$1{,}15\,\%$`, r`$13\,\%$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${SA}_p6`]: {
+    id: `${SA}_p6_devoir`,
+    statement: r`On donne $\sqrt7\approx 2{,}645751$ et $\dfrac23\approx 0{,}666666$.`,
+    questions: [
+      {
+        ask: r`Donne un encadrement d’ordre $2$ de $\sqrt7$.`,
+        steps: [r`Un encadrement d’ordre $2$ a une amplitude de $10^{-2}=0{,}01$.`, r`On garde deux chiffres après la virgule : $2{,}64<\sqrt7<2{,}65$.`],
+        check: { options: [r`$2{,}64<\sqrt7<2{,}65$`, r`$2{,}6<\sqrt7<2{,}7$`, r`$2{,}645<\sqrt7<2{,}646$`, r`$2{,}65<\sqrt7<2{,}66$`], correct: 0 },
+      },
+      {
+        ask: r`Donne les approximations d’ordre $4$ de $\sqrt7$ par défaut et par excès.`,
+        steps: [r`Par défaut : on tronque après le $4^{\text{e}}$ chiffre, $2{,}6457$.`, r`Par excès : on ajoute $10^{-4}$, $2{,}6458$.`],
+        check: { options: [r`$2{,}6457$ et $2{,}6458$`, r`$2{,}6458$ et $2{,}6457$`, r`$2{,}6457$ et $2{,}6460$`, r`$2{,}645$ et $2{,}646$`], correct: 0 },
+      },
+      {
+        ask: r`Donne l’arrondi d’ordre $3$ de $\sqrt7$.`,
+        steps: [r`On regarde le $4^{\text{e}}$ chiffre après la virgule : $2{,}645\underline{7}$, c’est un $7\ge 5$.`, r`On prend la valeur par excès : $2{,}646$.`],
+        check: { options: [r`$2{,}646$`, r`$2{,}645$`, r`$2{,}65$`, r`$2{,}6458$`], correct: 0 },
+      },
+      {
+        ask: r`Donne l’approximation par défaut et l’arrondi d’ordre $2$ de $\dfrac23$.`,
+        steps: [r`Par défaut (on tronque) : $0{,}66$.`, r`Arrondi : le $3^{\text{e}}$ chiffre est un $6\ge 5$, donc on prend $0{,}67$.`],
+        check: { options: [r`$0{,}66$ et $0{,}67$`, r`$0{,}66$ et $0{,}66$`, r`$0{,}67$ et $0{,}67$`, r`$0{,}6$ et $0{,}7$`], correct: 0 },
       },
     ],
   },
