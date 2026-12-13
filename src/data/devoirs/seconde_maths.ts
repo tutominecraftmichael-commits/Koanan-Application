@@ -11,6 +11,8 @@ const G = 'seconde_c_maths_geometrie';
 const N1 = 'seconde_c_maths_numerique_ch1';
 const PS = 'seconde_c_maths_geometrie_l10_produit_scalaire';
 const N2 = 'seconde_c_maths_numerique_ch2';
+const EQ = 'seconde_c_maths_numerique_l11_equations_inequations';
+const HO = 'seconde_c_maths_geometrie_l12_homothetie';
 /** Texte brut : les « \ » du LaTeX s'écrivent une seule fois. */
 const r = String.raw;
 
@@ -1177,6 +1179,348 @@ export const DEVOIRS: Record<string, DevoirExercise> = {
           r`$S=\,]-\infty\,;-1[\,\cup\,]3\,;+\infty[$.`,
         ],
         check: { options: [r`$]-\infty\,;-1[\,\cup\,]3\,;+\infty[$`, r`$]-1\,;3[$`, r`$]-\infty\,;-1]\cup[3\,;+\infty[$`, r`$]3\,;+\infty[$`], correct: 0 },
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // Leçon 11 : Équations et inéquations dans ℝ (2nde C)
+  // ---------------------------------------------------------------------------
+  [`${EQ}_p01`]: {
+    id: `${EQ}_p01_devoir`,
+    statement: r`On considère les équations $(E)$ : « $x\in\mathbb R$, $x^2+2=3x$ », $(F)$ : « $x\in\mathbb R$, $\dfrac{2}{x-3}=x$ » et $(G)$ : « $x\in\mathbb R_-$, $x^2=16$ ».`,
+    questions: [
+      {
+        ask: r`Le nombre $2$ est-il solution de $(E)$ ? Justifie.`,
+        steps: [r`On remplace $x$ par $2$ dans chaque membre.`, r`Membre de gauche : $2^2+2=6$. Membre de droite : $3\times 2=6$.`, r`Les deux membres sont égaux : $2$ est solution de $(E)$.`],
+        check: { options: ['Oui : les deux membres valent $6$', 'Non : on trouve $6$ et $5$', 'Non : $2$ annule un membre', 'Oui : les deux membres valent $0$'], correct: 0 },
+      },
+      {
+        ask: r`Écris une équation équivalente à $(E)$ de la forme « … $=0$ », puis résous $(E)$.`,
+        steps: [r`$(E)\iff x^2-3x+2=0$.`, r`$x^2-3x+2=(x-1)(x-2)$ (on vérifie en développant : $x^2-2x-x+2$).`, r`Produit nul : $x=1$ ou $x=2$. $S_{\mathbb R}=\{1\,;2\}$.`],
+        check: { options: [r`$S_{\mathbb R}=\{1\,;2\}$`, r`$S_{\mathbb R}=\{2\}$`, r`$S_{\mathbb R}=\{-1\,;-2\}$`, r`$S_{\mathbb R}=\{1\,;3\}$`], correct: 0 },
+      },
+      {
+        ask: r`Donne l’ensemble de validité de $(F)$.`,
+        steps: [r`Le membre de gauche existe seulement si son dénominateur n’est pas nul : $x-3\neq 0$.`, r`Le membre de droite existe toujours. Ensemble de validité : $\mathbb R\setminus\{3\}$.`],
+        check: { options: [r`$\mathbb R\setminus\{3\}$`, r`$\mathbb R\setminus\{0\}$`, r`$\mathbb R\setminus\{-3\}$`, r`$\mathbb R$`], correct: 0 },
+      },
+      {
+        ask: r`Résous $(G)$ dans son référentiel.`,
+        steps: [r`Dans $\mathbb R$, $x^2=16$ a pour solutions $-4$ et $4$.`, r`Le référentiel est $\mathbb R_-$ : on ne garde que les nombres négatifs ou nuls.`, r`$S_{\mathbb R_-}=\{-4\}$.`],
+        check: { options: [r`$\{-4\}$`, r`$\{-4\,;4\}$`, r`$\{4\}$`, r`$\varnothing$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${EQ}_p02`]: {
+    id: `${EQ}_p02_devoir`,
+    statement: r`Résous dans $\mathbb R$ les équations suivantes : $(E_1)$ : $x^2+4x=6x+8$ ; $(E_2)$ : $(3x-6)(x+4)=0$ ; $(E_3)$ : $(t+3)^2=t^2+21$ ; $(E_4)$ : $x^3-3x^2-x+3=0$.`,
+    questions: [
+      {
+        ask: r`Résous $(E_1)$.`,
+        steps: [r`$(E_1)\iff x^2-2x-8=0$.`, r`Forme canonique : $x^2-2x-8=(x-1)^2-9=(x-1-3)(x-1+3)=(x-4)(x+2)$.`, r`Produit nul : $x=4$ ou $x=-2$. $S=\{-2\,;4\}$.`],
+        check: { options: [r`$\{-2\,;4\}$`, r`$\{2\,;-4\}$`, r`$\{-2\,;-4\}$`, r`$\{4\}$`], correct: 0 },
+      },
+      {
+        ask: r`Résous $(E_2)$.`,
+        steps: [r`Un produit est nul si et seulement si l’un de ses facteurs est nul.`, r`$3x-6=0\iff x=2$ ; $x+4=0\iff x=-4$.`, r`$S=\{-4\,;2\}$.`],
+        check: { options: [r`$\{-4\,;2\}$`, r`$\{4\,;-2\}$`, r`$\{-4\,;6\}$`, r`$\{2\}$`], correct: 0 },
+      },
+      {
+        ask: r`Résous $(E_3)$.`,
+        steps: [r`On développe : $t^2+6t+9=t^2+21$.`, r`Les $t^2$ s’éliminent : $6t=12$, donc $t=2$.`, r`$S=\{2\}$.`],
+        check: { options: [r`$\{2\}$`, r`$\{-2\}$`, r`$\{4\}$`, r`$\{2\,;-2\}$`], correct: 0 },
+      },
+      {
+        ask: r`Factorise le membre de gauche de $(E_4)$ en regroupant les termes, puis résous $(E_4)$.`,
+        steps: [r`$x^3-3x^2-x+3=x^2(x-3)-(x-3)=(x-3)(x^2-1)$.`, r`$x^2-1=(x-1)(x+1)$, donc $x^3-3x^2-x+3=(x-3)(x-1)(x+1)$.`, r`$S=\{-1\,;1\,;3\}$.`],
+        check: { options: [r`$\{-1\,;1\,;3\}$`, r`$\{3\}$`, r`$\{1\,;3\}$`, r`$\{-3\,;-1\,;1\}$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${EQ}_p03`]: {
+    id: `${EQ}_p03_devoir`,
+    statement: r`On considère les équations $(E)$ : $\dfrac{2}{x^2-9}=\dfrac{1}{x-3}$ et $(F)$ : $\dfrac{2}{x}=x+1$.`,
+    questions: [
+      {
+        ask: r`Donne l’ensemble de validité de $(E)$.`,
+        steps: [r`Il faut $x^2-9\neq 0$, soit $x\neq-3$ et $x\neq 3$, et $x-3\neq 0$, soit $x\neq 3$.`, r`Ensemble de validité : $\mathbb R\setminus\{-3\,;3\}$.`],
+        check: { options: [r`$\mathbb R\setminus\{-3\,;3\}$`, r`$\mathbb R\setminus\{3\}$`, r`$\mathbb R\setminus\{9\}$`, r`$\mathbb R\setminus\{-9\,;9\}$`], correct: 0 },
+      },
+      {
+        ask: r`Sur cet ensemble, écris $(E)$ sous la forme d’une équation sans fraction.`,
+        steps: [r`$\dfrac{a}{b}=\dfrac{c}{d}\iff ad=bc$.`, r`$(E)\iff 2(x-3)=1\times(x^2-9)$, soit $2(x-3)=x^2-9$.`],
+        check: { options: [r`$2(x-3)=x^2-9$`, r`$2(x^2-9)=x-3$`, r`$2=x^2-9$`, r`$2(x+3)=x-3$`], correct: 0 },
+      },
+      {
+        ask: r`Résous $(E)$.`,
+        steps: [
+          r`$x^2-9=(x-3)(x+3)$, donc $2(x-3)-(x-3)(x+3)=0\iff(x-3)\left[2-(x+3)\right]=0\iff(x-3)(-1-x)=0$.`,
+          r`Les candidats sont $3$ et $-1$. Or $3$ annule un dénominateur : on l’élimine.`,
+          r`Vérification pour $-1$ : $\dfrac{2}{-8}=-\dfrac14$ et $\dfrac{1}{-4}=-\dfrac14$. $S=\{-1\}$.`,
+        ],
+        check: { options: [r`$\{-1\}$`, r`$\{-1\,;3\}$`, r`$\{3\}$`, r`$\varnothing$`], correct: 0 },
+      },
+      {
+        ask: r`Résous $(F)$.`,
+        steps: [r`Validité : $x\neq 0$. Sur $\mathbb R\setminus\{0\}$, $(F)\iff 2=x(x+1)\iff x^2+x-2=0$.`, r`$x^2+x-2=(x+2)(x-1)$ : candidats $-2$ et $1$, tous deux différents de $0$.`, r`Vérification : $\dfrac{2}{-2}=-1=-2+1$ et $\dfrac21=2=1+1$. $S=\{-2\,;1\}$.`],
+        check: { options: [r`$\{-2\,;1\}$`, r`$\{2\,;-1\}$`, r`$\{1\}$`, r`$\{-2\,;0\,;1\}$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${EQ}_p04`]: {
+    id: `${EQ}_p04_devoir`,
+    statement: r`Résous dans $\mathbb R$ : $(E_1)$ : $|2x-1|=|x+4|$ ; $(E_2)$ : $|x+2|=5$ ; $(E_3)$ : $|x-3|=-2$ ; $(E_4)$ : $|x^2-2x|=3$.`,
+    questions: [
+      {
+        ask: r`Résous $(E_1)$.`,
+        steps: [r`$|f(x)|=|g(x)|\iff f(x)=g(x)$ ou $f(x)=-g(x)$.`, r`$2x-1=x+4\iff x=5$ ; $2x-1=-x-4\iff 3x=-3\iff x=-1$.`, r`$S=\{-1\,;5\}$.`],
+        check: { options: [r`$\{-1\,;5\}$`, r`$\{5\}$`, r`$\{1\,;-5\}$`, r`$\{-1\}$`], correct: 0 },
+      },
+      {
+        ask: r`Résous $(E_2)$.`,
+        steps: [r`$5>0$, donc $|x+2|=5\iff x+2=5$ ou $x+2=-5$.`, r`$x=3$ ou $x=-7$. $S=\{-7\,;3\}$.`],
+        check: { options: [r`$\{-7\,;3\}$`, r`$\{3\}$`, r`$\{-3\,;7\}$`, r`$\{-7\}$`], correct: 0 },
+      },
+      {
+        ask: r`Résous $(E_3)$.`,
+        steps: [r`Une valeur absolue est toujours positive ou nulle.`, r`Elle ne peut pas valoir $-2$ : $S=\varnothing$.`],
+        check: { options: [r`$\varnothing$`, r`$\{1\,;5\}$`, r`$\{1\}$`, r`$\{5\}$`], correct: 0 },
+      },
+      {
+        ask: r`Résous $(E_4)$.`,
+        steps: [
+          r`$(E_4)\iff x^2-2x=3$ ou $x^2-2x=-3$.`,
+          r`$x^2-2x-3=(x-3)(x+1)$ : solutions $3$ et $-1$.`,
+          r`$x^2-2x+3=(x-1)^2+2>0$ : aucune solution. Donc $S=\{-1\,;3\}$.`,
+        ],
+        check: { options: [r`$\{-1\,;3\}$`, r`$\{-1\,;1\,;3\}$`, r`$\{1\,;-3\}$`, r`$\varnothing$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${EQ}_p05`]: {
+    id: `${EQ}_p05_devoir`,
+    statement: r`Résous dans $\mathbb R$ les inéquations : $(I_1)$ : $3x^2+2x-5\ge 3x^2-4x+7$ ; $(I_2)$ : $-4x+1<9$ ; $(I_3)$ : $x^2<3x+10$ ; $(I_4)$ : $(x-1)(4-x)\ge 0$.`,
+    questions: [
+      {
+        ask: r`Résous $(I_1)$.`,
+        steps: [r`Les $3x^2$ s’éliminent : $2x-5\ge-4x+7$.`, r`$6x\ge 12$, donc $x\ge 2$ (on divise par $6>0$ : le sens ne change pas).`, r`$S=[2\,;+\infty[$.`],
+        check: { options: [r`$[2\,;+\infty[$`, r`$]2\,;+\infty[$`, r`$]-\infty\,;2]$`, r`$[-2\,;+\infty[$`], correct: 0 },
+      },
+      {
+        ask: r`Résous $(I_2)$.`,
+        steps: [r`$-4x<8$.`, r`On divise par $-4<0$ : le sens change, $x>-2$.`, r`$S=]-2\,;+\infty[$.`],
+        check: { options: [r`$]-2\,;+\infty[$`, r`$]-\infty\,;-2[$`, r`$]2\,;+\infty[$`, r`$[-2\,;+\infty[$`], correct: 0 },
+      },
+      {
+        ask: r`Résous $(I_3)$.`,
+        steps: [r`$(I_3)\iff x^2-3x-10<0$, et $x^2-3x-10=(x-5)(x+2)$.`, r`Le produit est négatif quand les facteurs sont de signes contraires : entre les racines $-2$ et $5$.`, r`Inégalité stricte : racines exclues. $S=]-2\,;5[$.`],
+        check: { options: [r`$]-2\,;5[$`, r`$[-2\,;5]$`, r`$]-\infty\,;-2[\,\cup\,]5\,;+\infty[$`, r`$]-5\,;2[$`], correct: 0 },
+      },
+      {
+        ask: r`Résous $(I_4)$.`,
+        steps: [r`$x-1$ s’annule en $1$ et est positif après ; $4-x$ s’annule en $4$ et est positif avant.`, r`Le produit est positif entre $1$ et $4$.`, r`Inégalité large : racines incluses. $S=[1\,;4]$.`],
+        check: { options: [r`$[1\,;4]$`, r`$]1\,;4[$`, r`$]-\infty\,;1]\cup[4\,;+\infty[$`, r`$[-4\,;-1]$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${EQ}_p06`]: {
+    id: `${EQ}_p06_devoir`,
+    statement: r`1) Résous dans $\mathbb R$ : $(I_1)$ : $\dfrac{x-4}{x+3}\le 0$ et $(I_2)$ : $\dfrac{3}{x-1}\ge 2$. 2) Une mère partage une somme $S$ : 20 % à Awa, $\dfrac13$ à Yao, $\dfrac16$ à Ama, et le reste, $450\,000$ F, à Koffi. 3) Un club loue une machine $60\,000$ F pour la journée et chaque affiche coûte $200$ F de papier. Pour $n$ affiches, le prix de revient d’une affiche est $\dfrac{60\,000+200n}{n}$ F.`,
+    questions: [
+      {
+        ask: r`Résous $(I_1)$.`,
+        steps: [r`$x-4$ s’annule en $4$ ; $x+3$ s’annule en $-3$ (valeur interdite).`, r`Le quotient est négatif quand numérateur et dénominateur sont de signes contraires : entre $-3$ et $4$.`, r`$4$ est inclus (inégalité large), $-3$ jamais. $S=]-3\,;4]$.`],
+        check: { options: [r`$]-3\,;4]$`, r`$[-3\,;4]$`, r`$]-3\,;4[$`, r`$]-\infty\,;-3[\,\cup\,[4\,;+\infty[$`], correct: 0 },
+      },
+      {
+        ask: r`Résous $(I_2)$.`,
+        steps: [
+          r`On ne multiplie pas par $x-1$ (signe inconnu). On écrit $\dfrac{3}{x-1}-2\ge 0\iff\dfrac{3-2(x-1)}{x-1}\ge 0\iff\dfrac{5-2x}{x-1}\ge 0$.`,
+          r`$5-2x$ s’annule en $\dfrac52$ (positif avant) ; $x-1$ s’annule en $1$ (valeur interdite, positif après).`,
+          r`Même signe entre $1$ et $\dfrac52$ : $S=\left]1\,;\dfrac52\right]$.`,
+        ],
+        check: { options: [r`$\left]1\,;\dfrac52\right]$`, r`$\left]-\infty\,;\dfrac52\right]$`, r`$\left[1\,;\dfrac52\right]$`, r`$\left]\dfrac52\,;+\infty\right[$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la somme $S$ partagée par la mère.`,
+        steps: [r`Les trois premières parts : $0{,}2+\dfrac13+\dfrac16=0{,}2+0{,}5=0{,}7$ de la somme.`, r`Koffi reçoit donc $0{,}3\,S=450\,000$.`, r`$S=\dfrac{450\,000}{0{,}3}=1\,500\,000$ F.`],
+        check: { options: [r`$1\,500\,000$ F`, r`$1\,350\,000$ F`, r`$642\,857$ F`, r`$900\,000$ F`], correct: 0 },
+      },
+      {
+        ask: r`Combien d’affiches faut-il imprimer au minimum pour que le prix de revient d’une affiche soit inférieur à $500$ F ?`,
+        steps: [r`$n>0$, donc $\dfrac{60\,000+200n}{n}<500\iff 60\,000+200n<500n$.`, r`$300n>60\,000\iff n>200$.`, r`$n$ est un entier : il faut au moins $201$ affiches.`],
+        check: { options: ['$201$', '$200$', '$120$', '$300$'], correct: 0 },
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // Leçon 12 : Homothétie (2nde C)
+  // ---------------------------------------------------------------------------
+  [`${HO}_p01`]: {
+    id: `${HO}_p01_devoir`,
+    statement: r`$A$, $B$, $C$ sont trois points d’une droite tels que $\overrightarrow{AC}=3\overrightarrow{AB}$. $E$, $F$, $G$ sont trois points tels que $2\overrightarrow{EG}+5\overrightarrow{FE}=\vec 0$. $O$ et $M$ sont deux points tels que $OM=2$ cm.`,
+    questions: [
+      {
+        ask: r`Quelle homothétie de centre $A$ transforme $B$ en $C$ ?`,
+        steps: [r`$h(A;k)(B)=C$ signifie $\overrightarrow{AC}=k\overrightarrow{AB}$.`, r`Ici $\overrightarrow{AC}=3\overrightarrow{AB}$ : c’est $h(A;3)$.`],
+        check: { options: [r`$h(A;3)$`, r`$h\left(A;\frac13\right)$`, r`$h(B;3)$`, r`$h(A;-3)$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est l’image de $C$ par $h\left(A;\frac13\right)$ ?`,
+        steps: [r`On cherche $C'$ tel que $\overrightarrow{AC'}=\dfrac13\overrightarrow{AC}$.`, r`$\dfrac13\overrightarrow{AC}=\dfrac13\times 3\overrightarrow{AB}=\overrightarrow{AB}$, donc $C'=B$.`],
+        check: { options: [r`$B$`, r`$C$`, r`$A$`, r`Le milieu de $[AC]$`], correct: 0 },
+      },
+      {
+        ask: r`Quel est le rapport de l’homothétie de centre $E$ qui transforme $F$ en $G$ ?`,
+        steps: [r`On cherche $k$ tel que $\overrightarrow{EG}=k\overrightarrow{EF}$.`, r`$2\overrightarrow{EG}=-5\overrightarrow{FE}=5\overrightarrow{EF}$, donc $\overrightarrow{EG}=\dfrac52\overrightarrow{EF}$.`, r`Le rapport vaut $\dfrac52$.`],
+        check: { options: [r`$\dfrac52$`, r`$-\dfrac52$`, r`$\dfrac25$`, r`$-\dfrac25$`], correct: 0 },
+      },
+      {
+        ask: r`$M'$ est l’image de $M$ par $h(O;-3)$. Calcule $OM'$ et précise où se trouve $M'$.`,
+        steps: [r`$\overrightarrow{OM'}=-3\overrightarrow{OM}$ : $M'$ est sur la droite $(OM)$, de l’autre côté de $O$ par rapport à $M$.`, r`$OM'=|-3|\times OM=3\times 2=6$ cm.`],
+        check: { options: [r`$6$ cm, de l’autre côté de $O$`, r`$6$ cm, du même côté que $M$`, r`$-6$ cm`, r`$\dfrac23$ cm, de l’autre côté de $O$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${HO}_p02`]: {
+    id: `${HO}_p02_devoir`,
+    statement: r`$h$ est l’homothétie de centre $O$ et de rapport $-2$ ; $A$ est un point tel que $OA=3$ cm et $A'=h(A)$. $ABCD$ est un trapèze tel que $\overrightarrow{DC}=\dfrac32\overrightarrow{AB}$ ; $h'$ est l’homothétie qui transforme $A$ en $D$ et $B$ en $C$. $I$, $J$, $K$ sont trois points alignés, $K$ sur la demi-droite $[IJ)$, avec $IJ=2$ et $IK=5$.`,
+    questions: [
+      {
+        ask: r`Où se trouve le point $A'$ ?`,
+        steps: [r`$\overrightarrow{OA'}=-2\overrightarrow{OA}$ : $O$, $A$, $A'$ sont alignés et les vecteurs sont de sens contraires.`, r`$A'$ est sur $(OA)$, de l’autre côté de $O$, avec $OA'=2\times 3=6$ cm.`],
+        check: { options: [r`Sur $(OA)$, de l’autre côté de $O$, à $6$ cm de $O$`, r`Sur $[OA)$, à $6$ cm de $O$`, r`Sur $(OA)$, à $1{,}5$ cm de $O$`, r`Hors de la droite $(OA)$`], correct: 0 },
+      },
+      {
+        ask: r`Quels sont les points invariants de $h$ ?`,
+        steps: [r`Le rapport $-2$ est différent de $1$.`, r`Une homothétie de rapport $k\neq 1$ n’a qu’un seul point invariant : son centre $O$.`],
+        check: { options: [r`Seulement $O$`, 'Tous les points', 'Aucun point', r`Les points de la droite $(OA)$`], correct: 0 },
+      },
+      {
+        ask: r`Comment trouve-t-on le centre de $h'$ ?`,
+        steps: [r`Le centre est aligné avec chaque point et son image : il est sur $(AD)$ et sur $(BC)$.`, r`C’est le point d’intersection des droites $(AD)$ et $(BC)$ (elles se coupent, car $\overrightarrow{DC}\neq\overrightarrow{AB}$).`],
+        check: { options: [r`À l’intersection de $(AD)$ et $(BC)$`, r`À l’intersection des diagonales $(AC)$ et $(BD)$`, r`Au milieu de $[AB]$`, r`Sur la droite $(AB)$`], correct: 0 },
+      },
+      {
+        ask: r`Quel est le rapport de l’homothétie de centre $I$ qui transforme $J$ en $K$ ?`,
+        steps: [r`$K$ est sur $[IJ)$ : $\overrightarrow{IK}$ et $\overrightarrow{IJ}$ sont de même sens, donc $k>0$.`, r`$k=\dfrac{IK}{IJ}=\dfrac52$.`],
+        check: { options: [r`$\dfrac52$`, r`$-\dfrac52$`, r`$\dfrac25$`, '$3$'], correct: 0 },
+      },
+    ],
+  },
+
+  [`${HO}_p03`]: {
+    id: `${HO}_p03_devoir`,
+    statement: r`$h$ est une homothétie de rapport $-3$ ; $h(P)=P'$ et $h(Q)=Q'$, avec $PQ=2{,}5$ cm. Une homothétie $h_1$ de rapport $\dfrac32$ transforme le triangle $RST$ en $R'S'T'$, avec $RS=4$, $RT=5$ et $ST=6$ (en cm). Une figure $\mathcal F$ a une aire de $10$ cm².`,
+    questions: [
+      {
+        ask: r`Quelle égalité de vecteurs relie $\overrightarrow{P'Q'}$ et $\overrightarrow{PQ}$ ?`,
+        steps: [r`Propriété fondamentale : $\overrightarrow{M'N'}=k\overrightarrow{MN}$.`, r`Ici $\overrightarrow{P'Q'}=-3\overrightarrow{PQ}$.`],
+        check: { options: [r`$\overrightarrow{P'Q'}=-3\overrightarrow{PQ}$`, r`$\overrightarrow{P'Q'}=3\overrightarrow{PQ}$`, r`$\overrightarrow{PQ}=-3\overrightarrow{P'Q'}$`, r`$\overrightarrow{P'Q'}=-\dfrac13\overrightarrow{PQ}$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $P'Q'$.`,
+        steps: [r`Une longueur est multipliée par $|k|$.`, r`$P'Q'=|-3|\times 2{,}5=7{,}5$ cm.`],
+        check: { options: [r`$7{,}5$ cm`, r`$-7{,}5$ cm`, r`$5{,}5$ cm`, r`$22{,}5$ cm`], correct: 0 },
+      },
+      {
+        ask: r`Calcule le périmètre du triangle $R'S'T'$.`,
+        steps: [r`Chaque côté est multiplié par $\dfrac32$ : $R'S'=6$, $R'T'=7{,}5$, $S'T'=9$.`, r`Périmètre : $6+7{,}5+9=22{,}5$ cm (c’est aussi $\dfrac32\times 15$).`],
+        check: { options: [r`$22{,}5$ cm`, r`$15$ cm`, r`$33{,}75$ cm`, r`$16{,}5$ cm`], correct: 0 },
+      },
+      {
+        ask: r`Calcule l’aire de l’image de $\mathcal F$ par $h$.`,
+        steps: [r`Une homothétie de rapport $k$ multiplie les aires par $k^2$.`, r`$(-3)^2=9$, donc l’aire image vaut $9\times 10=90$ cm².`],
+        check: { options: [r`$90$ cm²`, r`$30$ cm²`, r`$-30$ cm²`, r`$-90$ cm²`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${HO}_p04`]: {
+    id: `${HO}_p04_devoir`,
+    statement: r`$h$ est l’homothétie de centre $I$ et de rapport $-\dfrac23$. $(D)$ est une droite qui ne passe pas par $I$, et $A$ un point de $(D)$ ; $(\Delta)$ est une droite qui passe par $I$. $(C)$ est le cercle de centre $O$ et de rayon $6$ cm. $[EF]$ est un segment de longueur $9$ cm.`,
+    questions: [
+      {
+        ask: r`Comment construit-on l’image de $(D)$ ?`,
+        steps: [r`L’image d’une droite par une homothétie est une droite parallèle.`, r`On construit $A'=h(A)$, puis la parallèle à $(D)$ passant par $A'$.`],
+        check: { options: [r`La parallèle à $(D)$ passant par $h(A)$`, r`La perpendiculaire à $(D)$ passant par $h(A)$`, r`La droite $(D)$ elle-même`, r`La droite $(IA)$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est l’image de $(\Delta)$ ?`,
+        steps: [r`$I\in(\Delta)$ : pour tout $M$ de $(\Delta)$, $\overrightarrow{IM'}=-\dfrac23\overrightarrow{IM}$, donc $M'\in(\Delta)$.`, r`$(\Delta)$ est globalement invariante : son image est $(\Delta)$.`],
+        check: { options: [r`$(\Delta)$ elle-même`, r`Une parallèle distincte de $(\Delta)$`, r`La perpendiculaire à $(\Delta)$ en $I$`, r`Le point $I$`], correct: 0 },
+      },
+      {
+        ask: r`Décris l’image du cercle $(C)$.`,
+        steps: [r`Son centre est l’image du centre : $O'=h(O)$.`, r`Son rayon vaut $\left|-\dfrac23\right|\times 6=4$ cm.`],
+        check: { options: [r`Le cercle de centre $h(O)$ et de rayon $4$ cm`, r`Le cercle de centre $O$ et de rayon $4$ cm`, r`Le cercle de centre $h(O)$ et de rayon $9$ cm`, r`Le cercle de centre $I$ et de rayon $4$ cm`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est la longueur de l’image du segment $[EF]$ ?`,
+        steps: [r`L’image de $[EF]$ est le segment $[E'F']$, avec $E'=h(E)$ et $F'=h(F)$.`, r`$E'F'=\dfrac23\times 9=6$ cm.`],
+        check: { options: [r`$6$ cm`, r`$-6$ cm`, r`$13{,}5$ cm`, r`$4$ cm`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${HO}_p05`]: {
+    id: `${HO}_p05_devoir`,
+    statement: r`$ABC$ est un triangle avec $BC=12$ cm. $E$ et $F$ sont les points tels que $\overrightarrow{AE}=\dfrac14\overrightarrow{AB}$ et $\overrightarrow{AF}=\dfrac14\overrightarrow{AC}$. $K$ est le milieu de $[BC]$ et $L$ le milieu de $[EF]$. On note $h=h\left(A;\frac14\right)$. Par ailleurs, $PQRS$ est un parallélogramme de centre $M$.`,
+    questions: [
+      {
+        ask: r`Quelles sont les images de $B$ et de $C$ par $h$ ?`,
+        steps: [r`$\overrightarrow{AE}=\dfrac14\overrightarrow{AB}$, donc $h(B)=E$.`, r`$\overrightarrow{AF}=\dfrac14\overrightarrow{AC}$, donc $h(C)=F$.`],
+        check: { options: [r`$h(B)=E$ et $h(C)=F$`, r`$h(B)=F$ et $h(C)=E$`, r`$h(E)=B$ et $h(F)=C$`, r`$h(B)=K$ et $h(C)=L$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est l’image de $K$ par $h$ ?`,
+        steps: [r`Une homothétie conserve le milieu.`, r`$K$ est le milieu de $[BC]$, donc $h(K)$ est le milieu de $[h(B)h(C)]=[EF]$, soit $L$.`],
+        check: { options: [r`$L$`, r`$K$`, r`$E$`, r`Le milieu de $[AK]$`], correct: 0 },
+      },
+      {
+        ask: r`Que peux-tu dire des droites $(EF)$ et $(BC)$ ? Calcule $EF$.`,
+        steps: [r`L’image de $(BC)$ est $(EF)$ : elles sont parallèles.`, r`$EF=\dfrac14\times BC=\dfrac14\times 12=3$ cm.`],
+        check: { options: [r`Parallèles, $EF=3$ cm`, r`Perpendiculaires, $EF=3$ cm`, r`Parallèles, $EF=48$ cm`, r`Sécantes, $EF=4$ cm`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est l’image de $M$ par $h(P;2)$ ?`,
+        steps: [r`Les diagonales d’un parallélogramme se coupent en leur milieu : $M$ est le milieu de $[PR]$.`, r`Donc $\overrightarrow{PR}=2\overrightarrow{PM}$ : l’image de $M$ est $R$.`],
+        check: { options: [r`$R$`, r`$Q$`, r`$S$`, r`$P$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${HO}_p06`]: {
+    id: `${HO}_p06_devoir`,
+    statement: r`$ABC$ est un triangle, $A'$ le milieu de $[BC]$ et $G$ son centre de gravité, donc $\overrightarrow{AG}=\dfrac23\overrightarrow{AA'}$. $M$ et $N$ sont deux points distincts. Un logo de $6$ cm de haut doit être reproduit, par une homothétie, dans un cadre de $15$ cm de haut ; l’un de ses côtés mesure $4$ cm.`,
+    questions: [
+      {
+        ask: r`Quelle est l’homothétie de centre $G$ qui transforme $A$ en $A'$ ?`,
+        steps: [r`$G$ est aux deux tiers de $[AA']$ en partant de $A$ : $\overrightarrow{GA}=-\dfrac23\overrightarrow{AA'}$ et $\overrightarrow{GA'}=\dfrac13\overrightarrow{AA'}$.`, r`Donc $\overrightarrow{GA'}=-\dfrac12\overrightarrow{GA}$ : c’est $h\left(G;-\frac12\right)$.`],
+        check: { options: [r`$h\left(G;-\frac12\right)$`, r`$h\left(G;\frac12\right)$`, r`$h(G;-2)$`, r`$h\left(G;\frac23\right)$`], correct: 0 },
+      },
+      {
+        ask: r`Existe-t-il une homothétie de rapport $1$ qui transforme $M$ en $N$ ?`,
+        steps: [r`L’homothétie de rapport $1$ est l’identité : chaque point reste à sa place.`, r`Comme $N\neq M$, c’est impossible. (Une transformation qui envoie $M$ sur $N$ sans rien tourner ni agrandir est une translation.)`],
+        check: { options: [r`Non, car le rapport $1$ donne l’identité`, r`Oui, son centre est le milieu de $[MN]$`, r`Oui, son centre est $M$`, r`Oui, son centre est $N$`], correct: 0 },
+      },
+      {
+        ask: r`Quel est le plus grand rapport possible pour la reproduction du logo ?`,
+        steps: [r`La hauteur image vaut $k\times 6$ et doit rester au plus égale à $15$.`, r`$k\le\dfrac{15}{6}=\dfrac52$ : le plus grand rapport est $\dfrac52$.`],
+        check: { options: [r`$\dfrac52$`, r`$\dfrac25$`, '$9$', '$2$'], correct: 0 },
+      },
+      {
+        ask: r`Avec ce rapport, combien mesure l’image du côté de $4$ cm ?`,
+        steps: [r`Les longueurs sont multipliées par le rapport.`, r`$\dfrac52\times 4=10$ cm.`],
+        check: { options: [r`$10$ cm`, r`$1{,}6$ cm`, r`$25$ cm`, r`$6{,}5$ cm`], correct: 0 },
       },
     ],
   },
