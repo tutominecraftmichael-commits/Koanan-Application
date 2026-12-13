@@ -14,8 +14,11 @@ interface Props {
   onClose: () => void;
   /** Test réussi : ouvrir le chapitre (score et durée pour le serveur). */
   onPassed?: (result: { correct: number; total: number; seconds: number }) => void;
-  /** « practice » : entraînement d'un devoir ; « errors » : « Mes erreurs » (rien à débloquer, pas d'XP). */
-  variant?: 'unlock' | 'practice' | 'errors';
+  /**
+   * « practice » : entraînement d'un devoir ; « errors » : « Mes erreurs » (rien à débloquer, pas d'XP) ;
+   * « evening » : entraînement du soir, quand les mini-leçons prévues sont finies avant la fin du temps.
+   */
+  variant?: 'unlock' | 'practice' | 'errors' | 'evening';
   /** Matière (clé de carte) : le temps passé compte dans ses statistiques. */
   subjectKey?: string;
   /** « Mes erreurs » : matière et chapitre de chaque question (« Maths · Chapitre 3 »). */
@@ -30,7 +33,8 @@ interface Props {
  * KONAN sérieux (2026-12-12) : un seul bleu (la couleur de matière `color` n'est plus utilisée), sans mascotte.
  */
 export const UnlockTestView: React.FC<Props> = ({ test, onClose, onPassed, variant = 'unlock', subjectKey, questionLabels, onAnswer }) => {
-  const errors = variant === 'errors';
+  const evening = variant === 'evening';
+  const errors = variant === 'errors' || evening;
   const practice = variant === 'practice' || errors;
   const [phase, setPhase] = useState<'intro' | 'quiz' | 'result'>('intro');
   const [idx, setIdx] = useState(0);
@@ -91,7 +95,7 @@ export const UnlockTestView: React.FC<Props> = ({ test, onClose, onPassed, varia
       : `les chapitres ${nums.slice(0, -1).join(', ')} et ${nums[nums.length - 1]}`;
 
   return createPortal(
-    <div className="fixed inset-0 z-[90] flex flex-col bg-white dark:bg-[#0B1120]" role="dialog" aria-modal="true" aria-label={errors ? 'Mes erreurs' : practice ? 'Entraînement du devoir' : `Test pour débloquer le chapitre ${test.targetNumber}`}>
+    <div className="fixed inset-0 z-[90] flex flex-col bg-white dark:bg-[#0B1120]" role="dialog" aria-modal="true" aria-label={evening ? 'Entraînement du soir' : errors ? 'Mes erreurs' : practice ? 'Entraînement du devoir' : `Test pour débloquer le chapitre ${test.targetNumber}`}>
       {/* Barre du haut : quitter + progression */}
       <div className="flex items-center gap-3 px-4 pt-[max(0.75rem,env(safe-area-inset-top))] pb-3">
         <button type="button" onClick={requestClose} aria-label="Quitter le test" className="flex h-10 w-10 items-center justify-center rounded-lg text-slate-600 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800 cursor-pointer">
@@ -115,11 +119,13 @@ export const UnlockTestView: React.FC<Props> = ({ test, onClose, onPassed, varia
                 {errors ? 'Entraînement' : practice ? 'Devoir' : 'Test de déblocage'}
               </p>
               <h1 className="mt-2 text-[22px] font-bold text-slate-900 dark:text-white">
-                {errors ? 'Mes erreurs' : practice ? `Entraînement · ${test.targetTitle}` : `Débloquer le chapitre ${test.targetNumber}`}
+                {evening ? 'Entraînement du soir' : errors ? 'Mes erreurs' : practice ? `Entraînement · ${test.targetTitle}` : `Débloquer le chapitre ${test.targetNumber}`}
               </h1>
               {!practice && <p className="mt-1 text-[15px] font-medium text-slate-800 dark:text-slate-200"><MathRenderer text={test.targetTitle} /></p>}
               <p className="mt-4 text-[14px] leading-relaxed text-slate-700 dark:text-slate-300">
-                {errors
+                {evening
+                  ? <>{total} question{total > 1 ? 's' : ''} sur ce que tu as vu aujourd’hui et sur tes erreurs, sans la fiche sous les yeux. Pas de nouvelle leçon : tu consolides. Ce temps compte dans ta soirée de travail.</>
+                  : errors
                   ? <>{total} question{total > 1 ? 's' : ''} où tu t’es trompé, au hasard dans tes matières. Réponds juste : la question sort de ta liste d’erreurs.</>
                   : practice
                   ? <>{total} questions comme au devoir, sur {coveredText}. Vise au moins <strong className="text-slate-900 dark:text-white">{test.passMark}</strong> bonnes réponses ({Math.round((test.passMark / total) * 100)} %).</>
@@ -183,7 +189,18 @@ export const UnlockTestView: React.FC<Props> = ({ test, onClose, onPassed, varia
             <div className="pt-8 text-center">
               <p className="text-[12px] font-semibold uppercase tracking-[0.06em] text-slate-600 dark:text-slate-400">Résultat</p>
               <p className="mt-2 text-[40px] font-bold tabular-nums leading-none text-slate-900 dark:text-white">{correct}<span className="text-[22px] text-slate-500 dark:text-slate-400"> / {total}</span></p>
-              {errors ? (
+              {evening ? (
+                <>
+                  <h2 className={`mt-3 text-[20px] font-bold ${correct === total ? 'text-emerald-700 dark:text-emerald-300' : 'text-slate-900 dark:text-white'}`}>
+                    {correct === total ? 'Tout juste' : `${total - correct} question${total - correct > 1 ? 's' : ''} à revoir`}
+                  </h2>
+                  <p className="mx-auto mt-1 max-w-sm text-[13.5px] text-slate-600 dark:text-slate-400">
+                    {correct === total
+                      ? 'Ce que tu as vu aujourd’hui tient bien. Il te reste du temps ? Refais un tour depuis ton programme du jour.'
+                      : 'Les questions ratées reviennent dans « Mes erreurs ». Il te reste du temps ? Refais un tour depuis ton programme du jour.'}
+                  </p>
+                </>
+              ) : errors ? (
                 <>
                   <h2 className={`mt-3 text-[20px] font-bold ${passed ? 'text-emerald-700 dark:text-emerald-300' : 'text-slate-900 dark:text-white'}`}>
                     {correct === total ? 'Toutes corrigées' : correct > 0 ? `${correct} erreur${correct > 1 ? 's' : ''} rattrapée${correct > 1 ? 's' : ''}` : 'Aucune erreur rattrapée'}
