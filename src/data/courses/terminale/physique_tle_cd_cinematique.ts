@@ -396,14 +396,10 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l01_cinematique_p02_q4",
             "type": "fill_words",
-            "prompt": "Un mobile a pour équations x = 2t et y = −t² : à t = 0,5 s, sa vitesse vaut environ ___ m/s.",
-            "options": [
-              "2,24",
-              "2,00",
-              "1,00"
-            ],
+            "prompt": "Un mobile a pour équations x = 3t et y = −2t² (en mètres, t en secondes) : à t = 1 s, sa vitesse vaut ___ m/s.",
+            "options": ["5,00","3,00","4,00"],
             "correctAnswerIndex": 0,
-            "explanation": "vx = 2 et vy = −1, donc v = √5 ≈ 2,24 m/s."
+            "explanation": "vx = 3 m/s et vy = −4t = −4 m/s à t = 1 s, donc v = √(3² + 4²) = √25 = 5,00 m/s."
           }
         },
         {
@@ -521,14 +517,10 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l01_cinematique_p02_q4",
           "type": "fill_words",
-          "prompt": "Un mobile a pour équations x = 2t et y = −t² : à t = 0,5 s, sa vitesse vaut environ ___ m/s.",
-          "options": [
-            "2,24",
-            "2,00",
-            "1,00"
-          ],
+          "prompt": "Un mobile a pour équations x = 3t et y = −2t² (en mètres, t en secondes) : à t = 1 s, sa vitesse vaut ___ m/s.",
+          "options": ["5,00","3,00","4,00"],
           "correctAnswerIndex": 0,
-          "explanation": "vx = 2 et vy = −1, donc v = √5 ≈ 2,24 m/s."
+          "explanation": "vx = 3 m/s et vy = −4t = −4 m/s à t = 1 s, donc v = √(3² + 4²) = √25 = 5,00 m/s."
         },
         {
           "id": "terminale_c_physique_l01_cinematique_p02_q5",
@@ -1268,14 +1260,10 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l01_cinematique_p05_q4",
             "type": "fill_words",
-            "prompt": "Un avion décrit un cercle à 500 m/s constants avec une accélération de 100 m/s² : le rayon vaut ___.",
-            "options": [
-              "2 500 m",
-              "250 m",
-              "5 000 m"
-            ],
+            "prompt": "Un avion décrit un cercle à 300 m/s constants avec une accélération de 60 m/s² : le rayon vaut ___.",
+            "options": ["1 500 m","5 m","18 000 m"],
             "correctAnswerIndex": 0,
-            "explanation": "R = v² / a = 250 000 / 100 = 2 500 m."
+            "explanation": "En mouvement circulaire uniforme, a = v²/R, donc R = v²/a = 90 000 / 60 = 1 500 m."
           }
         },
         {
@@ -1393,14 +1381,10 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l01_cinematique_p05_q4",
           "type": "fill_words",
-          "prompt": "Un avion décrit un cercle à 500 m/s constants avec une accélération de 100 m/s² : le rayon vaut ___.",
-          "options": [
-            "2 500 m",
-            "250 m",
-            "5 000 m"
-          ],
+          "prompt": "Un avion décrit un cercle à 300 m/s constants avec une accélération de 60 m/s² : le rayon vaut ___.",
+          "options": ["1 500 m","5 m","18 000 m"],
           "correctAnswerIndex": 0,
-          "explanation": "R = v² / a = 250 000 / 100 = 2 500 m."
+          "explanation": "En mouvement circulaire uniforme, a = v²/R, donc R = v²/a = 90 000 / 60 = 1 500 m."
         },
         {
           "id": "terminale_c_physique_l01_cinematique_p05_q5",
@@ -1508,14 +1492,10 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l01_cinematique_p06_q2",
             "type": "fill_words",
-            "prompt": "Une auto part de l’arrêt en O avec une accélération constante de 6 m/s² : xA(t) = ___.",
-            "options": [
-              "3t²",
-              "6t²",
-              "6t"
-            ],
+            "prompt": "Une auto part de l’arrêt en O avec une accélération constante de 4 m/s² : xA(t) = ___.",
+            "options": ["2t²","4t²","4t"],
             "correctAnswerIndex": 0,
-            "explanation": "x = ½·a·t² = 3t²."
+            "explanation": "v0 = 0 et x0 = 0 : x = ½·a·t² = ½ × 4 × t² = 2t²."
           }
         },
         {
@@ -1649,14 +1629,10 @@ export const PHYSIQUE_TLE_CD_L01_CINEMATIQUE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l01_cinematique_p06_q2",
           "type": "fill_words",
-          "prompt": "Une auto part de l’arrêt en O avec une accélération constante de 6 m/s² : xA(t) = ___.",
-          "options": [
-            "3t²",
-            "6t²",
-            "6t"
-          ],
+          "prompt": "Une auto part de l’arrêt en O avec une accélération constante de 4 m/s² : xA(t) = ___.",
+          "options": ["2t²","4t²","4t"],
           "correctAnswerIndex": 0,
-          "explanation": "x = ½·a·t² = 3t²."
+          "explanation": "v0 = 0 et x0 = 0 : x = ½·a·t² = ½ × 4 × t² = 2t²."
         },
         {
           "id": "terminale_c_physique_l01_cinematique_p06_q3",

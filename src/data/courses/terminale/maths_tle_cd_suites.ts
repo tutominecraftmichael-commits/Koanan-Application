@@ -160,10 +160,10 @@ export const MATHS_TLE_CD_L09_SUITES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l09_suites_p01_q6",
             "type": "fill_words",
-            "prompt": "Un véhicule acheté $30\\ 000\\ 000$ F CFA perd $20\\%$ de sa valeur chaque année. Après $5$ ans, il vaut ___ F CFA.",
-            "options": ["$9\\ 830\\ 400$","$10\\ 000\\ 000$","$9\\ 000\\ 000$","$12\\ 000\\ 000$"],
+            "prompt": "Une machine achetée $12\\ 000\\ 000$ F CFA perd $25\\%$ de sa valeur chaque année. Après $3$ ans, elle vaut ___ F CFA.",
+            "options": ["$5\\ 062\\ 500$","$3\\ 000\\ 000$","$6\\ 750\\ 000$","$4\\ 000\\ 000$"],
             "correctAnswerIndex": 0,
-            "explanation": "Suite géométrique de raison $0{,}8$ : $30\\ 000\\ 000 \\times 0{,}8^5 = 9\\ 830\\ 400$."
+            "explanation": "Suite géométrique de raison $0{,}75$ : $12\\ 000\\ 000 \\times 0{,}75^3 = 12\\ 000\\ 000 \\times 0{,}421875 = 5\\ 062\\ 500$. Retirer $3$ fois $25\\%$ du prix de départ ($3\\ 000\\ 000$) serait faux."
           }
         },
         {
@@ -258,10 +258,10 @@ export const MATHS_TLE_CD_L09_SUITES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l09_suites_p01_q6",
           "type": "fill_words",
-          "prompt": "Un véhicule acheté $30\\ 000\\ 000$ F CFA perd $20\\%$ de sa valeur chaque année. Après $5$ ans, il vaut ___ F CFA.",
-          "options": ["$9\\ 830\\ 400$","$10\\ 000\\ 000$","$9\\ 000\\ 000$","$12\\ 000\\ 000$"],
+          "prompt": "Une machine achetée $12\\ 000\\ 000$ F CFA perd $25\\%$ de sa valeur chaque année. Après $3$ ans, elle vaut ___ F CFA.",
+          "options": ["$5\\ 062\\ 500$","$3\\ 000\\ 000$","$6\\ 750\\ 000$","$4\\ 000\\ 000$"],
           "correctAnswerIndex": 0,
-          "explanation": "Suite géométrique de raison $0{,}8$ : $30\\ 000\\ 000 \\times 0{,}8^5 = 9\\ 830\\ 400$."
+          "explanation": "Suite géométrique de raison $0{,}75$ : $12\\ 000\\ 000 \\times 0{,}75^3 = 12\\ 000\\ 000 \\times 0{,}421875 = 5\\ 062\\ 500$. Retirer $3$ fois $25\\%$ du prix de départ ($3\\ 000\\ 000$) serait faux."
         },
         {
           "id": "terminale_c_maths_numerique_l09_suites_p01_relier",
@@ -371,10 +371,10 @@ export const MATHS_TLE_CD_L09_SUITES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l09_suites_p02_q3",
             "type": "fill_words",
-            "prompt": "Pour $w_n = n^2 + 3n$, la différence $w_{n+1} - w_n$ vaut ___.",
-            "options": ["$2n + 4$","$2n + 3$","$2$","$-2n - 4$"],
+            "prompt": "Pour $w_n = n^2 - 5n$, la différence $w_{n+1} - w_n$ vaut ___.",
+            "options": ["$2n - 4$","$2n - 5$","$-4$","$2n + 4$"],
             "correctAnswerIndex": 0,
-            "explanation": "$(n + 1)^2 + 3(n + 1) - n^2 - 3n = 2n + 1 + 3 = 2n + 4 > 0$ : la suite est croissante."
+            "explanation": "$(n + 1)^2 - 5(n + 1) - n^2 + 5n = 2n + 1 - 5 = 2n - 4$ : strictement positive dès $n \\geq 3$."
           }
         },
         {
@@ -493,10 +493,10 @@ export const MATHS_TLE_CD_L09_SUITES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l09_suites_p02_q3",
           "type": "fill_words",
-          "prompt": "Pour $w_n = n^2 + 3n$, la différence $w_{n+1} - w_n$ vaut ___.",
-          "options": ["$2n + 4$","$2n + 3$","$2$","$-2n - 4$"],
+          "prompt": "Pour $w_n = n^2 - 5n$, la différence $w_{n+1} - w_n$ vaut ___.",
+          "options": ["$2n - 4$","$2n - 5$","$-4$","$2n + 4$"],
           "correctAnswerIndex": 0,
-          "explanation": "$(n + 1)^2 + 3(n + 1) - n^2 - 3n = 2n + 1 + 3 = 2n + 4 > 0$ : la suite est croissante."
+          "explanation": "$(n + 1)^2 - 5(n + 1) - n^2 + 5n = 2n + 1 - 5 = 2n - 4$ : strictement positive dès $n \\geq 3$."
         },
         {
           "id": "terminale_c_maths_numerique_l09_suites_p02_q4",

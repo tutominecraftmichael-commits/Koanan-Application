@@ -1789,14 +1789,10 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_chimie_l07_acide_fort_base_forte_p06_q2",
             "type": "fill_words",
-            "prompt": "Pour obtenir un pH de 11 à partir de 20 mL de potasse à 2 × 10⁻³ mol/L, on ajoute ___ mL d’eau.",
-            "options": [
-              "20",
-              "40",
-              "10"
-            ],
+            "prompt": "Pour obtenir un pH de 11 à partir de 10 mL de soude à 5 × 10⁻³ mol/L, on ajoute ___ mL d’eau.",
+            "options": ["40","50","10"],
             "correctAnswerIndex": 0,
-            "explanation": "Il faut passer à 10⁻³ mol/L, donc doubler le volume : 40 mL au total."
+            "explanation": "pH = 11 donne C₂ = 10⁻³ mol/L. V₂ = C₁V₁/C₂ = 5 × 10⁻³ × 10 / 10⁻³ = 50 mL au total, donc Ve = 50 − 10 = 40 mL d'eau."
           }
         },
         {
@@ -1964,14 +1960,10 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
         {
           "id": "terminale_c_chimie_l07_acide_fort_base_forte_p06_q2",
           "type": "fill_words",
-          "prompt": "Pour obtenir un pH de 11 à partir de 20 mL de potasse à 2 × 10⁻³ mol/L, on ajoute ___ mL d’eau.",
-          "options": [
-            "20",
-            "40",
-            "10"
-          ],
+          "prompt": "Pour obtenir un pH de 11 à partir de 10 mL de soude à 5 × 10⁻³ mol/L, on ajoute ___ mL d’eau.",
+          "options": ["40","50","10"],
           "correctAnswerIndex": 0,
-          "explanation": "Il faut passer à 10⁻³ mol/L, donc doubler le volume : 40 mL au total."
+          "explanation": "pH = 11 donne C₂ = 10⁻³ mol/L. V₂ = C₁V₁/C₂ = 5 × 10⁻³ × 10 / 10⁻³ = 50 mL au total, donc Ve = 50 − 10 = 40 mL d'eau."
         },
         {
           "id": "terminale_c_chimie_l07_acide_fort_base_forte_p06_q3",
@@ -2137,14 +2129,10 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_chimie_l07_acide_fort_base_forte_p07_q2",
             "type": "fill_words",
-            "prompt": "Une solution contient 50 mL de HCl, 75 mL de HNO₃, 0,6 mL de HBr gazeux dissous et 75 mL d’eau : son volume est de ___ mL.",
-            "options": [
-              "200",
-              "200,6",
-              "275"
-            ],
+            "prompt": "Une solution contient 30 mL de HCl, 45 mL de HNO₃, 1,2 mL de HBr gazeux dissous et 25 mL d’eau : son volume est de ___ mL.",
+            "options": ["100","101,2","75"],
             "correctAnswerIndex": 0,
-            "explanation": "Le gaz dissous ne compte pas dans le volume : 50 + 75 + 75 = 200 mL."
+            "explanation": "Le gaz dissous ne compte pas dans le volume ; on additionne tous les liquides, eau comprise : 30 + 45 + 25 = 100 mL."
           }
         },
         {
@@ -2189,15 +2177,10 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_chimie_l07_acide_fort_base_forte_p07_q4",
             "type": "mcq",
-            "prompt": "Dans S₁, $[H_3O^+] = 4,125 \\times 10^{-4}$ mol·L⁻¹. Que vaut $[OH^-]$ à 25 °C ?",
-            "options": [
-              "$2,42 \\times 10^{-19}$ mol·L⁻¹",
-              "$2,42 \\times 10^{-11}$ mol·L⁻¹",
-              "$4,125 \\times 10^{-4}$ mol·L⁻¹",
-              "$2,42 \\times 10^{-10}$ mol·L⁻¹"
-            ],
+            "prompt": "Dans une solution acide à 25 °C, $[H_3O^+] = 2,5 \\times 10^{-3}$ mol·L⁻¹. Que vaut $[OH^-]$ ?",
+            "options": ["$4 \\times 10^{-17}$ mol·L⁻¹","$4 \\times 10^{-12}$ mol·L⁻¹","$2,5 \\times 10^{-3}$ mol·L⁻¹","$4 \\times 10^{-11}$ mol·L⁻¹"],
             "correctAnswerIndex": 1,
-            "explanation": "$[OH^-] = 10^{-14}/(4,125 \\times 10^{-4}) = 2,42 \\times 10^{-11}$ mol·L⁻¹. L'exposant $-19$ vient d'une erreur de signe sur les puissances de 10."
+            "explanation": "$[OH^-] = \\frac{K_e}{[H_3O^+]} = \\frac{10^{-14}}{2,5 \\times 10^{-3}} = 0,4 \\times 10^{-11} = 4 \\times 10^{-12}$ mol·L⁻¹. L'exposant $-17$ vient d'une erreur de signe sur les puissances de 10."
           }
         },
         {
@@ -2232,15 +2215,10 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_chimie_l07_acide_fort_base_forte_p07_q6",
             "type": "mcq",
-            "prompt": "On ajoute de l'eau à S₁ (200 mL, $n(NO_3^-) = 7,5 \\times 10^{-6}$ mol) pour avoir $[NO_3^-] = 2 \\times 10^{-5}$ mol·L⁻¹. Quel volume d'eau faut-il ajouter ?",
-            "options": [
-              "175 mL",
-              "0,175 mL",
-              "375 mL",
-              "75 mL"
-            ],
+            "prompt": "On ajoute de l'eau à une solution S₁ (100 mL, $n(NO_3^-) = 3 \\times 10^{-5}$ mol) pour avoir $[NO_3^-] = 1,2 \\times 10^{-4}$ mol·L⁻¹. Quel volume d'eau faut-il ajouter ?",
+            "options": ["150 mL","0,15 mL","250 mL","100 mL"],
             "correctAnswerIndex": 0,
-            "explanation": "$V_{total} = 7,5 \\times 10^{-6}/(2 \\times 10^{-5}) = 0,375$ L, donc $V_e = 0,375 - 0,200 = 0,175$ L = 175 mL. 375 mL est le volume total, pas le volume d'eau ajouté."
+            "explanation": "$n(NO_3^-)$ ne change pas : $V_{total} = 3 \\times 10^{-5}/(1,2 \\times 10^{-4}) = 0,25$ L, donc $V_e = 0,250 - 0,100 = 0,150$ L = 150 mL. 250 mL est le volume total."
           }
         },
         {
@@ -2334,14 +2312,10 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
         {
           "id": "terminale_c_chimie_l07_acide_fort_base_forte_p07_q2",
           "type": "fill_words",
-          "prompt": "Une solution contient 50 mL de HCl, 75 mL de HNO₃, 0,6 mL de HBr gazeux dissous et 75 mL d’eau : son volume est de ___ mL.",
-          "options": [
-            "200",
-            "200,6",
-            "275"
-          ],
+          "prompt": "Une solution contient 30 mL de HCl, 45 mL de HNO₃, 1,2 mL de HBr gazeux dissous et 25 mL d’eau : son volume est de ___ mL.",
+          "options": ["100","101,2","75"],
           "correctAnswerIndex": 0,
-          "explanation": "Le gaz dissous ne compte pas dans le volume : 50 + 75 + 75 = 200 mL."
+          "explanation": "Le gaz dissous ne compte pas dans le volume ; on additionne tous les liquides, eau comprise : 30 + 45 + 25 = 100 mL."
         },
         {
           "id": "terminale_c_chimie_l07_acide_fort_base_forte_p07_q3",
@@ -2359,15 +2333,10 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
         {
           "id": "terminale_c_chimie_l07_acide_fort_base_forte_p07_q4",
           "type": "mcq",
-          "prompt": "Dans S₁, $[H_3O^+] = 4,125 \\times 10^{-4}$ mol·L⁻¹. Que vaut $[OH^-]$ à 25 °C ?",
-          "options": [
-            "$2,42 \\times 10^{-19}$ mol·L⁻¹",
-            "$2,42 \\times 10^{-11}$ mol·L⁻¹",
-            "$4,125 \\times 10^{-4}$ mol·L⁻¹",
-            "$2,42 \\times 10^{-10}$ mol·L⁻¹"
-          ],
+          "prompt": "Dans une solution acide à 25 °C, $[H_3O^+] = 2,5 \\times 10^{-3}$ mol·L⁻¹. Que vaut $[OH^-]$ ?",
+          "options": ["$4 \\times 10^{-17}$ mol·L⁻¹","$4 \\times 10^{-12}$ mol·L⁻¹","$2,5 \\times 10^{-3}$ mol·L⁻¹","$4 \\times 10^{-11}$ mol·L⁻¹"],
           "correctAnswerIndex": 1,
-          "explanation": "$[OH^-] = 10^{-14}/(4,125 \\times 10^{-4}) = 2,42 \\times 10^{-11}$ mol·L⁻¹. L'exposant $-19$ vient d'une erreur de signe sur les puissances de 10."
+          "explanation": "$[OH^-] = \\frac{K_e}{[H_3O^+]} = \\frac{10^{-14}}{2,5 \\times 10^{-3}} = 0,4 \\times 10^{-11} = 4 \\times 10^{-12}$ mol·L⁻¹. L'exposant $-17$ vient d'une erreur de signe sur les puissances de 10."
         },
         {
           "id": "terminale_c_chimie_l07_acide_fort_base_forte_p07_q5",
@@ -2385,15 +2354,10 @@ export const CHIMIE_TLE_CD_L07_ACIDE_FORT_BASE_FORTE: CurriculumChapter = {
         {
           "id": "terminale_c_chimie_l07_acide_fort_base_forte_p07_q6",
           "type": "mcq",
-          "prompt": "On ajoute de l'eau à S₁ (200 mL, $n(NO_3^-) = 7,5 \\times 10^{-6}$ mol) pour avoir $[NO_3^-] = 2 \\times 10^{-5}$ mol·L⁻¹. Quel volume d'eau faut-il ajouter ?",
-          "options": [
-            "175 mL",
-            "0,175 mL",
-            "375 mL",
-            "75 mL"
-          ],
+          "prompt": "On ajoute de l'eau à une solution S₁ (100 mL, $n(NO_3^-) = 3 \\times 10^{-5}$ mol) pour avoir $[NO_3^-] = 1,2 \\times 10^{-4}$ mol·L⁻¹. Quel volume d'eau faut-il ajouter ?",
+          "options": ["150 mL","0,15 mL","250 mL","100 mL"],
           "correctAnswerIndex": 0,
-          "explanation": "$V_{total} = 7,5 \\times 10^{-6}/(2 \\times 10^{-5}) = 0,375$ L, donc $V_e = 0,375 - 0,200 = 0,175$ L = 175 mL. 375 mL est le volume total, pas le volume d'eau ajouté."
+          "explanation": "$n(NO_3^-)$ ne change pas : $V_{total} = 3 \\times 10^{-5}/(1,2 \\times 10^{-4}) = 0,25$ L, donc $V_e = 0,250 - 0,100 = 0,150$ L = 150 mL. 250 mL est le volume total."
         },
         {
           "id": "terminale_c_chimie_l07_acide_fort_base_forte_p07_q7",

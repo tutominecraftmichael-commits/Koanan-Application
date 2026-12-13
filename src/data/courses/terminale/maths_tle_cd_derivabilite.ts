@@ -55,15 +55,10 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l03_derivabilite_p01_q1",
             "type": "mcq",
-            "prompt": "Que signifie « $f$ est dérivable à gauche en $x_0$ » ?",
-            "options": [
-              "$\\lim_{x \\to x_0^+} \\frac{f(x) - f(x_0)}{x - x_0}$ est finie",
-              "$\\lim_{x \\to x_0^-} \\frac{f(x) - f(x_0)}{x - x_0}$ existe et est finie",
-              "$f$ est continue en $x_0$",
-              "$f'(x_0) = 0$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "La dérivabilité à gauche en $x_0$ est l'existence (finie) de la limite du taux d'accroissement quand $x$ tend vers $x_0$ par valeurs inférieures."
+            "prompt": "Pour $f(x) = |x - 3|$, que vaut le nombre dérivé à gauche $f_g'(3)$ ?",
+            "options": ["$-1$","$1$","$0$","Il n'existe pas"],
+            "correctAnswerIndex": 0,
+            "explanation": "À gauche de $3$, $f(x) = 3 - x$ : le taux d'accroissement vaut $\\frac{(3 - x) - 0}{x - 3} = -1$. Sa limite quand $x$ tend vers $3^-$ est finie et vaut $-1$."
           }
         },
         {
@@ -193,15 +188,10 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p01_q1",
           "type": "mcq",
-          "prompt": "Que signifie « $f$ est dérivable à gauche en $x_0$ » ?",
-          "options": [
-            "$\\lim_{x \\to x_0^+} \\frac{f(x) - f(x_0)}{x - x_0}$ est finie",
-            "$\\lim_{x \\to x_0^-} \\frac{f(x) - f(x_0)}{x - x_0}$ existe et est finie",
-            "$f$ est continue en $x_0$",
-            "$f'(x_0) = 0$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "La dérivabilité à gauche en $x_0$ est l'existence (finie) de la limite du taux d'accroissement quand $x$ tend vers $x_0$ par valeurs inférieures."
+          "prompt": "Pour $f(x) = |x - 3|$, que vaut le nombre dérivé à gauche $f_g'(3)$ ?",
+          "options": ["$-1$","$1$","$0$","Il n'existe pas"],
+          "correctAnswerIndex": 0,
+          "explanation": "À gauche de $3$, $f(x) = 3 - x$ : le taux d'accroissement vaut $\\frac{(3 - x) - 0}{x - 3} = -1$. Sa limite quand $x$ tend vers $3^-$ est finie et vaut $-1$."
         },
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p01_q2",
@@ -320,15 +310,10 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l03_derivabilite_p02_q1",
             "type": "mcq",
-            "prompt": "Que vaut $(f \\circ g)'(x_0)$ quand $g$ est dérivable en $x_0$ et $f$ dérivable en $g(x_0)$ ?",
-            "options": [
-              "$f'(x_0) \\times g'(x_0)$",
-              "$g'(x_0) \\times f'(g(x_0))$",
-              "$f'(g(x_0))$ seulement",
-              "$g'(x_0)$ seulement"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "La dérivée d'une composée est $(f \\circ g)'(x_0) = g'(x_0) \\times f'(g(x_0))$ : on évalue $f'$ en $g(x_0)$ puis on multiplie par $g'(x_0)$."
+            "prompt": "Soit $g(x) = x^2 + 1$ et $f(u) = \\sqrt{u}$. Que vaut $(f \\circ g)'(2)$ ?",
+            "options": ["$\\frac{2}{\\sqrt{5}}$","$\\frac{1}{2\\sqrt{5}}$","$\\sqrt{2}$","$4$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$(f \\circ g)'(2) = g'(2) \\times f'(g(2))$ avec $g'(2) = 4$, $g(2) = 5$ et $f'(5) = \\frac{1}{2\\sqrt{5}}$ : $4 \\times \\frac{1}{2\\sqrt{5}} = \\frac{2}{\\sqrt{5}}$."
           }
         },
         {
@@ -357,10 +342,10 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l03_derivabilite_p02_q3",
             "type": "fill_words",
-            "prompt": "La dérivée de $f(x) = \\cos(x^2)$ est $f'(x)$ = ___.",
-            "options": ["$-2x \\sin(x^2)$","$-\\sin(x^2)$","$2x \\sin(x^2)$","$-\\sin(2x)$"],
+            "prompt": "La dérivée de $f(x) = \\sin(3x^2)$ est $f'(x)$ = ___.",
+            "options": ["$6x \\cos(3x^2)$","$\\cos(3x^2)$","$-6x \\cos(3x^2)$","$6x \\sin(3x^2)$"],
             "correctAnswerIndex": 0,
-            "explanation": "$(\\cos u)' = -u' \\sin u$ avec $u = x^2$ et $u' = 2x$."
+            "explanation": "$(\\sin u)' = u' \\cos u$ avec $u = 3x^2$ et $u' = 6x$."
           }
         },
         {
@@ -373,15 +358,10 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l03_derivabilite_p02_q4",
             "type": "mcq",
-            "prompt": "Pour $f(x) = (4x-1)\\sqrt{4x-1}$ et $x > \\frac{1}{4}$, que vaut $f'(x)$ ?",
-            "options": [
-              "$4\\sqrt{4x-1}$",
-              "$6\\sqrt{4x-1}$",
-              "$\\frac{3}{2}\\sqrt{4x-1}$",
-              "$12\\sqrt{4x-1}$"
-            ],
+            "prompt": "Pour $f(x) = (2x+5)\\sqrt{2x+5}$ et $x > -\\frac{5}{2}$, que vaut $f'(x)$ ?",
+            "options": ["$2\\sqrt{2x+5}$","$3\\sqrt{2x+5}$","$\\frac{3}{2}\\sqrt{2x+5}$","$6\\sqrt{2x+5}$"],
             "correctAnswerIndex": 1,
-            "explanation": "$f(x) = (4x-1)^{\\frac{3}{2}}$ donc $f'(x) = \\frac{3}{2} \\times 4 \\times (4x-1)^{\\frac{1}{2}} = 6\\sqrt{4x-1}$."
+            "explanation": "$f(x) = (2x+5)^{\\frac{3}{2}}$ donc $f'(x) = \\frac{3}{2} \\times 2 \\times (2x+5)^{\\frac{1}{2}} = 3\\sqrt{2x+5}$."
           }
         },
         {
@@ -458,15 +438,10 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p02_q1",
           "type": "mcq",
-          "prompt": "Que vaut $(f \\circ g)'(x_0)$ quand $g$ est dérivable en $x_0$ et $f$ dérivable en $g(x_0)$ ?",
-          "options": [
-            "$f'(x_0) \\times g'(x_0)$",
-            "$g'(x_0) \\times f'(g(x_0))$",
-            "$f'(g(x_0))$ seulement",
-            "$g'(x_0)$ seulement"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "La dérivée d'une composée est $(f \\circ g)'(x_0) = g'(x_0) \\times f'(g(x_0))$ : on évalue $f'$ en $g(x_0)$ puis on multiplie par $g'(x_0)$."
+          "prompt": "Soit $g(x) = x^2 + 1$ et $f(u) = \\sqrt{u}$. Que vaut $(f \\circ g)'(2)$ ?",
+          "options": ["$\\frac{2}{\\sqrt{5}}$","$\\frac{1}{2\\sqrt{5}}$","$\\sqrt{2}$","$4$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$(f \\circ g)'(2) = g'(2) \\times f'(g(2))$ avec $g'(2) = 4$, $g(2) = 5$ et $f'(5) = \\frac{1}{2\\sqrt{5}}$ : $4 \\times \\frac{1}{2\\sqrt{5}} = \\frac{2}{\\sqrt{5}}$."
         },
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p02_q2",
@@ -479,23 +454,18 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p02_q3",
           "type": "fill_words",
-          "prompt": "La dérivée de $f(x) = \\cos(x^2)$ est $f'(x)$ = ___.",
-          "options": ["$-2x \\sin(x^2)$","$-\\sin(x^2)$","$2x \\sin(x^2)$","$-\\sin(2x)$"],
+          "prompt": "La dérivée de $f(x) = \\sin(3x^2)$ est $f'(x)$ = ___.",
+          "options": ["$6x \\cos(3x^2)$","$\\cos(3x^2)$","$-6x \\cos(3x^2)$","$6x \\sin(3x^2)$"],
           "correctAnswerIndex": 0,
-          "explanation": "$(\\cos u)' = -u' \\sin u$ avec $u = x^2$ et $u' = 2x$."
+          "explanation": "$(\\sin u)' = u' \\cos u$ avec $u = 3x^2$ et $u' = 6x$."
         },
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p02_q4",
           "type": "mcq",
-          "prompt": "Pour $f(x) = (4x-1)\\sqrt{4x-1}$ et $x > \\frac{1}{4}$, que vaut $f'(x)$ ?",
-          "options": [
-            "$4\\sqrt{4x-1}$",
-            "$6\\sqrt{4x-1}$",
-            "$\\frac{3}{2}\\sqrt{4x-1}$",
-            "$12\\sqrt{4x-1}$"
-          ],
+          "prompt": "Pour $f(x) = (2x+5)\\sqrt{2x+5}$ et $x > -\\frac{5}{2}$, que vaut $f'(x)$ ?",
+          "options": ["$2\\sqrt{2x+5}$","$3\\sqrt{2x+5}$","$\\frac{3}{2}\\sqrt{2x+5}$","$6\\sqrt{2x+5}$"],
           "correctAnswerIndex": 1,
-          "explanation": "$f(x) = (4x-1)^{\\frac{3}{2}}$ donc $f'(x) = \\frac{3}{2} \\times 4 \\times (4x-1)^{\\frac{1}{2}} = 6\\sqrt{4x-1}$."
+          "explanation": "$f(x) = (2x+5)^{\\frac{3}{2}}$ donc $f'(x) = \\frac{3}{2} \\times 2 \\times (2x+5)^{\\frac{1}{2}} = 3\\sqrt{2x+5}$."
         },
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p02_q5",
@@ -616,15 +586,10 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l03_derivabilite_p03_q3",
             "type": "mcq",
-            "prompt": "Soit $\\varphi$ la réciproque de $\\tan$ sur $]-\\frac{\\pi}{2} ; \\frac{\\pi}{2}[$. Que vaut $\\varphi'(x)$ pour tout $x \\in \\mathbb{R}$ ?",
-            "options": [
-              "$1 + x^2$",
-              "$\\frac{1}{1+x^2}$",
-              "$1 - x^2$",
-              "$\\frac{1}{1-x^2}$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "$\\varphi'(x) = \\frac{1}{f'(\\varphi(x))} = \\frac{1}{1 + \\tan^2(\\varphi(x))} = \\frac{1}{1+x^2}$."
+            "prompt": "Soit $\\varphi$ la réciproque de $\\tan$ sur $]-\\frac{\\pi}{2} ; \\frac{\\pi}{2}[$. Que vaut $\\varphi'(2)$ ?",
+            "options": ["$\\frac{1}{5}$","$5$","$\\frac{1}{3}$","$-\\frac{1}{3}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$\\varphi'(x) = \\frac{1}{1 + \\tan^2(\\varphi(x))} = \\frac{1}{1 + x^2}$, donc $\\varphi'(2) = \\frac{1}{1 + 4} = \\frac{1}{5}$."
           }
         },
         {
@@ -669,15 +634,10 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l03_derivabilite_p03_q6",
             "type": "mcq",
-            "prompt": "Pour $f(x) = \\sqrt{\\frac{1-x}{1+x}}$, on a $f(0) = 1$ et $f'(0) = -1$. Que vaut $(f^{-1})'(1)$ ?",
-            "options": [
-              "$1$",
-              "$-1$",
-              "$0$",
-              "$f^{-1}$ n'est pas dérivable en $1$"
-            ],
+            "prompt": "Une bijection dérivable $f$ vérifie $f(2) = 5$ et $f'(2) = 4$. Que vaut $(f^{-1})'(5)$ ?",
+            "options": ["$4$","$\\frac{1}{4}$","$\\frac{1}{5}$","$f^{-1}$ n'est pas dérivable en $5$"],
             "correctAnswerIndex": 1,
-            "explanation": "$(f^{-1})'(1) = \\frac{1}{f'(0)} = \\frac{1}{-1} = -1$."
+            "explanation": "$f'(2) \\neq 0$, donc $(f^{-1})'(5) = \\frac{1}{f'(2)} = \\frac{1}{4}$."
           }
         },
         {
@@ -738,15 +698,10 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p03_q3",
           "type": "mcq",
-          "prompt": "Soit $\\varphi$ la réciproque de $\\tan$ sur $]-\\frac{\\pi}{2} ; \\frac{\\pi}{2}[$. Que vaut $\\varphi'(x)$ pour tout $x \\in \\mathbb{R}$ ?",
-          "options": [
-            "$1 + x^2$",
-            "$\\frac{1}{1+x^2}$",
-            "$1 - x^2$",
-            "$\\frac{1}{1-x^2}$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "$\\varphi'(x) = \\frac{1}{f'(\\varphi(x))} = \\frac{1}{1 + \\tan^2(\\varphi(x))} = \\frac{1}{1+x^2}$."
+          "prompt": "Soit $\\varphi$ la réciproque de $\\tan$ sur $]-\\frac{\\pi}{2} ; \\frac{\\pi}{2}[$. Que vaut $\\varphi'(2)$ ?",
+          "options": ["$\\frac{1}{5}$","$5$","$\\frac{1}{3}$","$-\\frac{1}{3}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$\\varphi'(x) = \\frac{1}{1 + \\tan^2(\\varphi(x))} = \\frac{1}{1 + x^2}$, donc $\\varphi'(2) = \\frac{1}{1 + 4} = \\frac{1}{5}$."
         },
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p03_q4",
@@ -767,15 +722,10 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p03_q6",
           "type": "mcq",
-          "prompt": "Pour $f(x) = \\sqrt{\\frac{1-x}{1+x}}$, on a $f(0) = 1$ et $f'(0) = -1$. Que vaut $(f^{-1})'(1)$ ?",
-          "options": [
-            "$1$",
-            "$-1$",
-            "$0$",
-            "$f^{-1}$ n'est pas dérivable en $1$"
-          ],
+          "prompt": "Une bijection dérivable $f$ vérifie $f(2) = 5$ et $f'(2) = 4$. Que vaut $(f^{-1})'(5)$ ?",
+          "options": ["$4$","$\\frac{1}{4}$","$\\frac{1}{5}$","$f^{-1}$ n'est pas dérivable en $5$"],
           "correctAnswerIndex": 1,
-          "explanation": "$(f^{-1})'(1) = \\frac{1}{f'(0)} = \\frac{1}{-1} = -1$."
+          "explanation": "$f'(2) \\neq 0$, donc $(f^{-1})'(5) = \\frac{1}{f'(2)} = \\frac{1}{4}$."
         },
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p03_relier",
@@ -918,15 +868,10 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l03_derivabilite_p04_q5",
             "type": "mcq",
-            "prompt": "Si $|k'(x)| < 0{,}2$ sur $[a ; b]$, dans quel intervalle se trouve $k(b)$ ?",
-            "options": [
-              "$]k(a) - 0{,}2 ; k(a) + 0{,}2[$",
-              "$]k(a) - 0{,}2(b-a) ; k(a) + 0{,}2(b-a)[$",
-              "$[k(a) ; k(a) + 0{,}2(b-a)]$",
-              "$]k(a) ; k(a) + 0{,}2[$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "$|k(b) - k(a)| < 0{,}2(b-a)$, donc $k(b) \\in ]k(a) - 0{,}2(b-a) ; k(a) + 0{,}2(b-a)[$."
+            "prompt": "$k$ est dérivable sur $[1 ; 5]$, $|k'(x)| < 0{,}5$ pour tout $x$ de $[1 ; 5]$ et $k(1) = 3$. Dans quel intervalle se trouve $k(5)$ ?",
+            "options": ["$]1 ; 5[$","$]2{,}5 ; 3{,}5[$","$]3 ; 5[$","$]-1 ; 7[$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Inégalité des accroissements finis : $|k(5) - k(1)| < 0{,}5 \\times (5 - 1) = 2$, donc $3 - 2 < k(5) < 3 + 2$."
           }
         },
         {
@@ -1024,15 +969,10 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p04_q5",
           "type": "mcq",
-          "prompt": "Si $|k'(x)| < 0{,}2$ sur $[a ; b]$, dans quel intervalle se trouve $k(b)$ ?",
-          "options": [
-            "$]k(a) - 0{,}2 ; k(a) + 0{,}2[$",
-            "$]k(a) - 0{,}2(b-a) ; k(a) + 0{,}2(b-a)[$",
-            "$[k(a) ; k(a) + 0{,}2(b-a)]$",
-            "$]k(a) ; k(a) + 0{,}2[$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "$|k(b) - k(a)| < 0{,}2(b-a)$, donc $k(b) \\in ]k(a) - 0{,}2(b-a) ; k(a) + 0{,}2(b-a)[$."
+          "prompt": "$k$ est dérivable sur $[1 ; 5]$, $|k'(x)| < 0{,}5$ pour tout $x$ de $[1 ; 5]$ et $k(1) = 3$. Dans quel intervalle se trouve $k(5)$ ?",
+          "options": ["$]1 ; 5[$","$]2{,}5 ; 3{,}5[$","$]3 ; 5[$","$]-1 ; 7[$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Inégalité des accroissements finis : $|k(5) - k(1)| < 0{,}5 \\times (5 - 1) = 2$, donc $3 - 2 < k(5) < 3 + 2$."
         },
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p04_q6",
@@ -1114,10 +1054,10 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l03_derivabilite_p05_q2",
             "type": "fill_words",
-            "prompt": "Pour $h(x) = x + \\sqrt{|x^2 - 1|}$, la droite asymptote à la courbe en $+\\infty$ a pour équation ___.",
-            "options": ["$y = 2x$","$y = x$","$y = 0$","$x = 1$"],
+            "prompt": "Pour $h(x) = 3x + \\sqrt{x^2 + 1}$, la droite asymptote à la courbe en $+\\infty$ a pour équation ___.",
+            "options": ["$y = 4x$","$y = 3x$","$y = 2x$","$y = x$"],
             "correctAnswerIndex": 0,
-            "explanation": "Pour $x$ grand, $\\sqrt{x^2 - 1} - x \\to 0$, donc $h(x) - 2x \\to 0$."
+            "explanation": "Pour $x > 0$ grand, $\\sqrt{x^2 + 1} - x = \\frac{1}{\\sqrt{x^2+1} + x} \\to 0$, donc $h(x) - 4x \\to 0$."
           }
         },
         {
@@ -1146,15 +1086,10 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l03_derivabilite_p05_q4",
             "type": "mcq",
-            "prompt": "Pour $f(x) = \\tan(\\frac{\\pi}{2}x)$, que vaut $f'(x)$ ?",
-            "options": [
-              "$\\frac{\\pi}{2}(1 + \\tan^2(\\frac{\\pi}{2}x))$",
-              "$1 + \\tan^2(\\frac{\\pi}{2}x)$",
-              "$\\frac{\\pi}{2}\\tan(\\frac{\\pi}{2}x)$",
-              "$\\frac{\\pi}{2}$"
-            ],
+            "prompt": "Pour $f(x) = \\tan(3x)$, que vaut $f'(x)$ ?",
+            "options": ["$3(1 + \\tan^2(3x))$","$1 + \\tan^2(3x)$","$3\\tan(3x)$","$3$"],
             "correctAnswerIndex": 0,
-            "explanation": "Avec $(\\tan u)' = u'(1 + \\tan^2 u)$ et $u = \\frac{\\pi}{2}x$, on a $f'(x) = \\frac{\\pi}{2}(1 + \\tan^2(\\frac{\\pi}{2}x))$."
+            "explanation": "Avec $(\\tan u)' = u'(1 + \\tan^2 u)$ et $u = 3x$, $u' = 3$ : $f'(x) = 3(1 + \\tan^2(3x))$."
           }
         },
         {
@@ -1244,10 +1179,10 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p05_q2",
           "type": "fill_words",
-          "prompt": "Pour $h(x) = x + \\sqrt{|x^2 - 1|}$, la droite asymptote à la courbe en $+\\infty$ a pour équation ___.",
-          "options": ["$y = 2x$","$y = x$","$y = 0$","$x = 1$"],
+          "prompt": "Pour $h(x) = 3x + \\sqrt{x^2 + 1}$, la droite asymptote à la courbe en $+\\infty$ a pour équation ___.",
+          "options": ["$y = 4x$","$y = 3x$","$y = 2x$","$y = x$"],
           "correctAnswerIndex": 0,
-          "explanation": "Pour $x$ grand, $\\sqrt{x^2 - 1} - x \\to 0$, donc $h(x) - 2x \\to 0$."
+          "explanation": "Pour $x > 0$ grand, $\\sqrt{x^2 + 1} - x = \\frac{1}{\\sqrt{x^2+1} + x} \\to 0$, donc $h(x) - 4x \\to 0$."
         },
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p05_q3",
@@ -1260,15 +1195,10 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p05_q4",
           "type": "mcq",
-          "prompt": "Pour $f(x) = \\tan(\\frac{\\pi}{2}x)$, que vaut $f'(x)$ ?",
-          "options": [
-            "$\\frac{\\pi}{2}(1 + \\tan^2(\\frac{\\pi}{2}x))$",
-            "$1 + \\tan^2(\\frac{\\pi}{2}x)$",
-            "$\\frac{\\pi}{2}\\tan(\\frac{\\pi}{2}x)$",
-            "$\\frac{\\pi}{2}$"
-          ],
+          "prompt": "Pour $f(x) = \\tan(3x)$, que vaut $f'(x)$ ?",
+          "options": ["$3(1 + \\tan^2(3x))$","$1 + \\tan^2(3x)$","$3\\tan(3x)$","$3$"],
           "correctAnswerIndex": 0,
-          "explanation": "Avec $(\\tan u)' = u'(1 + \\tan^2 u)$ et $u = \\frac{\\pi}{2}x$, on a $f'(x) = \\frac{\\pi}{2}(1 + \\tan^2(\\frac{\\pi}{2}x))$."
+          "explanation": "Avec $(\\tan u)' = u'(1 + \\tan^2 u)$ et $u = 3x$, $u' = 3$ : $f'(x) = 3(1 + \\tan^2(3x))$."
         },
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p05_q5",
@@ -1410,10 +1340,10 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l03_derivabilite_p06_q4",
             "type": "fill_words",
-            "prompt": "L'ensemble de définition de $f(x) = \\sqrt{\\frac{1 - x}{1 + x}}$ est ___.",
-            "options": ["$]-1 ; 1]$","$[-1 ; 1]$","$]-1 ; 1[$","$\\mathbb{R} \\setminus \\{-1\\}$"],
+            "prompt": "L'ensemble de définition de $f(x) = \\sqrt{\\frac{2 - x}{x + 3}}$ est ___.",
+            "options": ["$]-3 ; 2]$","$[-3 ; 2]$","$]-3 ; 2[$","$\\mathbb{R} \\setminus \\{-3\\}$"],
             "correctAnswerIndex": 0,
-            "explanation": "Il faut $x \\neq -1$ et $\\frac{1 - x}{1 + x} \\geq 0$, soit $-1 < x \\leq 1$."
+            "explanation": "Il faut $x \\neq -3$ et $\\frac{2 - x}{x + 3} \\geq 0$ : le quotient est positif ou nul pour $-3 < x \\leq 2$."
           }
         },
         {
@@ -1426,15 +1356,10 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l03_derivabilite_p06_q5",
             "type": "mcq",
-            "prompt": "La fonction $f(x) = \\sqrt{\\frac{1-x}{1+x}}$ est continue et strictement décroissante sur $]-1 ; 1]$. Sur quel intervalle réalise-t-elle une bijection ?",
-            "options": [
-              "Sur $[0 ; 1]$",
-              "Sur $[0 ; +\\infty[$",
-              "Sur $]-1 ; 1]$",
-              "Sur $\\mathbb{R}$"
-            ],
+            "prompt": "La fonction $g(x) = 1 + \\sqrt{\\frac{2-x}{x+3}}$ est continue et strictement décroissante sur $]-3 ; 2]$, avec $\\lim_{x \\to -3^+} g(x) = +\\infty$. Sur quel intervalle réalise-t-elle une bijection de $]-3 ; 2]$ ?",
+            "options": ["Sur $[0 ; +\\infty[$","Sur $[1 ; +\\infty[$","Sur $]-3 ; 2]$","Sur $\\mathbb{R}$"],
             "correctAnswerIndex": 1,
-            "explanation": "$f(]-1 ; 1]) = [0 ; +\\infty[$ car $\\lim_{x \\to -1^+} f(x) = +\\infty$ et $f(1) = 0$ : $f$ réalise une bijection de $]-1 ; 1]$ sur $[0 ; +\\infty[$."
+            "explanation": "$g(2) = 1 + 0 = 1$ et $\\lim_{x \\to -3^+} g(x) = +\\infty$ : $g(]-3 ; 2]) = [1 ; +\\infty[$."
           }
         },
         {
@@ -1524,23 +1449,18 @@ export const MATHS_TLE_CD_L03_DERIVABILITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p06_q4",
           "type": "fill_words",
-          "prompt": "L'ensemble de définition de $f(x) = \\sqrt{\\frac{1 - x}{1 + x}}$ est ___.",
-          "options": ["$]-1 ; 1]$","$[-1 ; 1]$","$]-1 ; 1[$","$\\mathbb{R} \\setminus \\{-1\\}$"],
+          "prompt": "L'ensemble de définition de $f(x) = \\sqrt{\\frac{2 - x}{x + 3}}$ est ___.",
+          "options": ["$]-3 ; 2]$","$[-3 ; 2]$","$]-3 ; 2[$","$\\mathbb{R} \\setminus \\{-3\\}$"],
           "correctAnswerIndex": 0,
-          "explanation": "Il faut $x \\neq -1$ et $\\frac{1 - x}{1 + x} \\geq 0$, soit $-1 < x \\leq 1$."
+          "explanation": "Il faut $x \\neq -3$ et $\\frac{2 - x}{x + 3} \\geq 0$ : le quotient est positif ou nul pour $-3 < x \\leq 2$."
         },
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p06_q5",
           "type": "mcq",
-          "prompt": "La fonction $f(x) = \\sqrt{\\frac{1-x}{1+x}}$ est continue et strictement décroissante sur $]-1 ; 1]$. Sur quel intervalle réalise-t-elle une bijection ?",
-          "options": [
-            "Sur $[0 ; 1]$",
-            "Sur $[0 ; +\\infty[$",
-            "Sur $]-1 ; 1]$",
-            "Sur $\\mathbb{R}$"
-          ],
+          "prompt": "La fonction $g(x) = 1 + \\sqrt{\\frac{2-x}{x+3}}$ est continue et strictement décroissante sur $]-3 ; 2]$, avec $\\lim_{x \\to -3^+} g(x) = +\\infty$. Sur quel intervalle réalise-t-elle une bijection de $]-3 ; 2]$ ?",
+          "options": ["Sur $[0 ; +\\infty[$","Sur $[1 ; +\\infty[$","Sur $]-3 ; 2]$","Sur $\\mathbb{R}$"],
           "correctAnswerIndex": 1,
-          "explanation": "$f(]-1 ; 1]) = [0 ; +\\infty[$ car $\\lim_{x \\to -1^+} f(x) = +\\infty$ et $f(1) = 0$ : $f$ réalise une bijection de $]-1 ; 1]$ sur $[0 ; +\\infty[$."
+          "explanation": "$g(2) = 1 + 0 = 1$ et $\\lim_{x \\to -3^+} g(x) = +\\infty$ : $g(]-3 ; 2]) = [1 ; +\\infty[$."
         },
         {
           "id": "terminale_c_maths_numerique_l03_derivabilite_p06_q6",

@@ -71,15 +71,10 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_probabilites_l02_probabilite_p01_q2",
             "type": "mcq",
-            "prompt": "Avec $p(E) = \\frac{1}{2}$, $p(F) = \\frac{3}{4}$ et $p(E \\cap F) = \\frac{2}{5}$, que vaut $P_E(F)$ ?",
-            "options": [
-              "$\\frac{2}{5}$",
-              "$\\frac{3}{5}$",
-              "$\\frac{4}{5}$",
-              "$\\frac{8}{15}$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "$P_E(F) = \\frac{p(E \\cap F)}{p(E)} = \\frac{2/5}{1/2} = \\frac{4}{5}$."
+            "prompt": "Avec $p(E) = \\frac{2}{3}$, $p(F) = \\frac{1}{2}$ et $p(E \\cap F) = \\frac{1}{4}$, que vaut $P_E(F)$ ?",
+            "options": ["$\\frac{1}{4}$","$\\frac{3}{8}$","$\\frac{1}{2}$","$\\frac{1}{6}$"],
+            "correctAnswerIndex": 1,
+            "explanation": "$P_E(F) = \\frac{p(E \\cap F)}{p(E)} = \\frac{1/4}{2/3} = \\frac{1}{4} \\times \\frac{3}{2} = \\frac{3}{8}$."
           }
         },
         {
@@ -201,15 +196,10 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p01_q2",
           "type": "mcq",
-          "prompt": "Avec $p(E) = \\frac{1}{2}$, $p(F) = \\frac{3}{4}$ et $p(E \\cap F) = \\frac{2}{5}$, que vaut $P_E(F)$ ?",
-          "options": [
-            "$\\frac{2}{5}$",
-            "$\\frac{3}{5}$",
-            "$\\frac{4}{5}$",
-            "$\\frac{8}{15}$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "$P_E(F) = \\frac{p(E \\cap F)}{p(E)} = \\frac{2/5}{1/2} = \\frac{4}{5}$."
+          "prompt": "Avec $p(E) = \\frac{2}{3}$, $p(F) = \\frac{1}{2}$ et $p(E \\cap F) = \\frac{1}{4}$, que vaut $P_E(F)$ ?",
+          "options": ["$\\frac{1}{4}$","$\\frac{3}{8}$","$\\frac{1}{2}$","$\\frac{1}{6}$"],
+          "correctAnswerIndex": 1,
+          "explanation": "$P_E(F) = \\frac{p(E \\cap F)}{p(E)} = \\frac{1/4}{2/3} = \\frac{1}{4} \\times \\frac{3}{2} = \\frac{3}{8}$."
         },
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p01_q3",
@@ -665,15 +655,10 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_probabilites_l02_probabilite_p03_q6",
             "type": "mcq",
-            "prompt": "Une enquête révèle que 25 % des élèves de terminale C aiment jouer au damier, ainsi qu'un tiers des élèves de terminale D. Au total, 3 élèves sur 10 aiment jouer au damier. Quelle est la proportion d'élèves de terminale D ?",
-            "options": [
-              "$\\frac{1}{3}$",
-              "$\\frac{3}{10}$",
-              "$\\frac{3}{5}$",
-              "$\\frac{2}{3}$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "La formule des probabilités totales donne $\\frac{3}{10} = \\frac{x}{12} + \\frac{1}{4}$, d'où $x = \\frac{3}{5}$, soit $60$ %."
+            "prompt": "Une enquête révèle que 40 % des élèves de terminale C aiment jouer au damier, ainsi qu'un quart des élèves de terminale D. Au total, 34 élèves sur 100 aiment jouer au damier. Quelle est la proportion d'élèves de terminale D ?",
+            "options": ["$\\frac{1}{4}$","$\\frac{2}{5}$","$\\frac{3}{5}$","$\\frac{17}{50}$"],
+            "correctAnswerIndex": 1,
+            "explanation": "Avec $x$ la proportion d'élèves de terminale D : $0{,}34 = \\frac{1}{4}x + 0{,}4(1 - x) = 0{,}4 - 0{,}15x$, d'où $x = \\frac{0{,}06}{0{,}15} = \\frac{2}{5}$, soit $40$ %."
           }
         },
         {
@@ -763,15 +748,10 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p03_q6",
           "type": "mcq",
-          "prompt": "Une enquête révèle que 25 % des élèves de terminale C aiment jouer au damier, ainsi qu'un tiers des élèves de terminale D. Au total, 3 élèves sur 10 aiment jouer au damier. Quelle est la proportion d'élèves de terminale D ?",
-          "options": [
-            "$\\frac{1}{3}$",
-            "$\\frac{3}{10}$",
-            "$\\frac{3}{5}$",
-            "$\\frac{2}{3}$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "La formule des probabilités totales donne $\\frac{3}{10} = \\frac{x}{12} + \\frac{1}{4}$, d'où $x = \\frac{3}{5}$, soit $60$ %."
+          "prompt": "Une enquête révèle que 40 % des élèves de terminale C aiment jouer au damier, ainsi qu'un quart des élèves de terminale D. Au total, 34 élèves sur 100 aiment jouer au damier. Quelle est la proportion d'élèves de terminale D ?",
+          "options": ["$\\frac{1}{4}$","$\\frac{2}{5}$","$\\frac{3}{5}$","$\\frac{17}{50}$"],
+          "correctAnswerIndex": 1,
+          "explanation": "Avec $x$ la proportion d'élèves de terminale D : $0{,}34 = \\frac{1}{4}x + 0{,}4(1 - x) = 0{,}4 - 0{,}15x$, d'où $x = \\frac{0{,}06}{0{,}15} = \\frac{2}{5}$, soit $40$ %."
         },
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p03_relier",
@@ -836,10 +816,10 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_probabilites_l02_probabilite_p04_q1",
             "type": "fill_words",
-            "prompt": "On tire $3$ boules d'une urne de $2$ blanches et $4$ rouges ; $X$ compte les blanches. Alors $X(\\Omega)$ = ___.",
-            "options": ["$\\{0 ; 1 ; 2\\}$","$\\{0 ; 1\\}$","$\\{1 ; 2 ; 3\\}$","$\\{0 ; 1 ; 2 ; 3\\}$"],
+            "prompt": "On tire $4$ boules d'une urne de $3$ blanches et $5$ rouges ; $X$ compte les rouges. Alors $X(\\Omega)$ = ___.",
+            "options": ["$\\{1 ; 2 ; 3 ; 4\\}$","$\\{0 ; 1 ; 2 ; 3 ; 4\\}$","$\\{0 ; 1 ; 2 ; 3\\}$","$\\{1 ; 2 ; 3 ; 4 ; 5\\}$"],
             "correctAnswerIndex": 0,
-            "explanation": "Il n'y a que $2$ boules blanches : on en tire $0$, $1$ ou $2$."
+            "explanation": "Il n'y a que $3$ blanches : parmi les $4$ boules tirées, il y a au moins $1$ rouge, et au plus $4$."
           }
         },
         {
@@ -873,15 +853,10 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_probabilites_l02_probabilite_p04_q3",
             "type": "mcq",
-            "prompt": "Urne de 2 boules blanches et 4 rouges, tirage simultané de 3 boules. Que vaut $P(X = 1)$ où $X$ est le nombre de boules blanches ?",
-            "options": [
-              "$\\frac{1}{5}$",
-              "$\\frac{1}{4}$",
-              "$\\frac{3}{5}$",
-              "$\\frac{4}{5}$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "$P(X = 1) = \\frac{C_2^1 \\times C_4^2}{C_6^3} = \\frac{2 \\times 6}{20} = \\frac{12}{20} = \\frac{3}{5}$."
+            "prompt": "Urne de 3 boules blanches et 5 rouges, tirage simultané de 3 boules. Que vaut $P(X = 1)$ où $X$ est le nombre de boules blanches ?",
+            "options": ["$\\frac{15}{28}$","$\\frac{3}{8}$","$\\frac{5}{28}$","$\\frac{1}{56}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$P(X = 1) = \\frac{C_3^1 \\times C_5^2}{C_8^3} = \\frac{3 \\times 10}{56} = \\frac{30}{56} = \\frac{15}{28}$."
           }
         },
         {
@@ -916,10 +891,10 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_probabilites_l02_probabilite_p04_q5",
             "type": "fill_words",
-            "prompt": "Un disque a dix morceaux : deux de $200$ s, trois de $240$ s, un de $260$ s et quatre de $280$ s, choisis au hasard. La probabilité de tomber sur un morceau de $240$ s est ___.",
-            "options": ["$\\frac{3}{10}$","$\\frac{1}{10}$","$\\frac{36}{125}$","$\\frac{4}{10}$"],
+            "prompt": "Une playlist a douze morceaux : cinq de $180$ s, quatre de $210$ s et trois de $300$ s, tous choisis avec la même probabilité. La probabilité de tomber sur un morceau de plus de $200$ s est ___.",
+            "options": ["$\\frac{7}{12}$","$\\frac{1}{12}$","$\\frac{4}{12}$","$\\frac{5}{12}$"],
             "correctAnswerIndex": 0,
-            "explanation": "$3$ morceaux favorables sur $10$ équiprobables."
+            "explanation": "Les morceaux de $210$ s et de $300$ s conviennent : $4 + 3 = 7$ morceaux favorables sur $12$ équiprobables. On ne pondère pas par la durée."
           }
         },
         {
@@ -975,10 +950,10 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p04_q1",
           "type": "fill_words",
-          "prompt": "On tire $3$ boules d'une urne de $2$ blanches et $4$ rouges ; $X$ compte les blanches. Alors $X(\\Omega)$ = ___.",
-          "options": ["$\\{0 ; 1 ; 2\\}$","$\\{0 ; 1\\}$","$\\{1 ; 2 ; 3\\}$","$\\{0 ; 1 ; 2 ; 3\\}$"],
+          "prompt": "On tire $4$ boules d'une urne de $3$ blanches et $5$ rouges ; $X$ compte les rouges. Alors $X(\\Omega)$ = ___.",
+          "options": ["$\\{1 ; 2 ; 3 ; 4\\}$","$\\{0 ; 1 ; 2 ; 3 ; 4\\}$","$\\{0 ; 1 ; 2 ; 3\\}$","$\\{1 ; 2 ; 3 ; 4 ; 5\\}$"],
           "correctAnswerIndex": 0,
-          "explanation": "Il n'y a que $2$ boules blanches : on en tire $0$, $1$ ou $2$."
+          "explanation": "Il n'y a que $3$ blanches : parmi les $4$ boules tirées, il y a au moins $1$ rouge, et au plus $4$."
         },
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p04_q2",
@@ -996,15 +971,10 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p04_q3",
           "type": "mcq",
-          "prompt": "Urne de 2 boules blanches et 4 rouges, tirage simultané de 3 boules. Que vaut $P(X = 1)$ où $X$ est le nombre de boules blanches ?",
-          "options": [
-            "$\\frac{1}{5}$",
-            "$\\frac{1}{4}$",
-            "$\\frac{3}{5}$",
-            "$\\frac{4}{5}$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "$P(X = 1) = \\frac{C_2^1 \\times C_4^2}{C_6^3} = \\frac{2 \\times 6}{20} = \\frac{12}{20} = \\frac{3}{5}$."
+          "prompt": "Urne de 3 boules blanches et 5 rouges, tirage simultané de 3 boules. Que vaut $P(X = 1)$ où $X$ est le nombre de boules blanches ?",
+          "options": ["$\\frac{15}{28}$","$\\frac{3}{8}$","$\\frac{5}{28}$","$\\frac{1}{56}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$P(X = 1) = \\frac{C_3^1 \\times C_5^2}{C_8^3} = \\frac{3 \\times 10}{56} = \\frac{30}{56} = \\frac{15}{28}$."
         },
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p04_q4",
@@ -1022,10 +992,10 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p04_q5",
           "type": "fill_words",
-          "prompt": "Un disque a dix morceaux : deux de $200$ s, trois de $240$ s, un de $260$ s et quatre de $280$ s, choisis au hasard. La probabilité de tomber sur un morceau de $240$ s est ___.",
-          "options": ["$\\frac{3}{10}$","$\\frac{1}{10}$","$\\frac{36}{125}$","$\\frac{4}{10}$"],
+          "prompt": "Une playlist a douze morceaux : cinq de $180$ s, quatre de $210$ s et trois de $300$ s, tous choisis avec la même probabilité. La probabilité de tomber sur un morceau de plus de $200$ s est ___.",
+          "options": ["$\\frac{7}{12}$","$\\frac{1}{12}$","$\\frac{4}{12}$","$\\frac{5}{12}$"],
           "correctAnswerIndex": 0,
-          "explanation": "$3$ morceaux favorables sur $10$ équiprobables."
+          "explanation": "Les morceaux de $210$ s et de $300$ s conviennent : $4 + 3 = 7$ morceaux favorables sur $12$ équiprobables. On ne pondère pas par la durée."
         },
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p04_q6",
@@ -1122,10 +1092,10 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_probabilites_l02_probabilite_p05_q2",
             "type": "fill_words",
-            "prompt": "Si $E(X) = 100$ et $E(X^2) = 207500$, alors la variance $V(X)$ vaut ___.",
-            "options": ["$197500$","$207500$","$10000$","$444$"],
+            "prompt": "Si $E(X) = 30$ et $E(X^2) = 1300$, alors la variance $V(X)$ vaut ___.",
+            "options": ["$400$","$1300$","$900$","$20$"],
             "correctAnswerIndex": 0,
-            "explanation": "$V(X) = E(X^2) - E(X)^2 = 207500 - 10000$."
+            "explanation": "$V(X) = E(X^2) - E(X)^2 = 1300 - 30^2 = 1300 - 900 = 400$ (et l'écart type vaut $20$)."
           }
         },
         {
@@ -1154,15 +1124,10 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_probabilites_l02_probabilite_p05_q4",
             "type": "mcq",
-            "prompt": "Dans le jeu de pile ou face, si le joueur paie $S$ francs quand il n'obtient que des « Pile », on a $E(X) = \\frac{1800 - S}{8}$. Quelle valeur de $S$ rend le jeu équitable ?",
-            "options": [
-              "$1000$",
-              "$1800$",
-              "$600$",
-              "$300$"
-            ],
+            "prompt": "Dans un jeu, le joueur paie $S$ francs quand il perd, et on trouve $E(X) = \\frac{2400 - 3S}{6}$. Quelle valeur de $S$ rend le jeu équitable ?",
+            "options": ["$2400$","$800$","$400$","$1200$"],
             "correctAnswerIndex": 1,
-            "explanation": "Le jeu est équitable quand $E(X) = 0$, soit $1800 - S = 0$, donc $S = 1800$ francs."
+            "explanation": "Le jeu est équitable quand $E(X) = 0$ : $2400 - 3S = 0$, donc $S = \\frac{2400}{3} = 800$ francs."
           }
         },
         {
@@ -1252,10 +1217,10 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p05_q2",
           "type": "fill_words",
-          "prompt": "Si $E(X) = 100$ et $E(X^2) = 207500$, alors la variance $V(X)$ vaut ___.",
-          "options": ["$197500$","$207500$","$10000$","$444$"],
+          "prompt": "Si $E(X) = 30$ et $E(X^2) = 1300$, alors la variance $V(X)$ vaut ___.",
+          "options": ["$400$","$1300$","$900$","$20$"],
           "correctAnswerIndex": 0,
-          "explanation": "$V(X) = E(X^2) - E(X)^2 = 207500 - 10000$."
+          "explanation": "$V(X) = E(X^2) - E(X)^2 = 1300 - 30^2 = 1300 - 900 = 400$ (et l'écart type vaut $20$)."
         },
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p05_q3",
@@ -1268,15 +1233,10 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p05_q4",
           "type": "mcq",
-          "prompt": "Dans le jeu de pile ou face, si le joueur paie $S$ francs quand il n'obtient que des « Pile », on a $E(X) = \\frac{1800 - S}{8}$. Quelle valeur de $S$ rend le jeu équitable ?",
-          "options": [
-            "$1000$",
-            "$1800$",
-            "$600$",
-            "$300$"
-          ],
+          "prompt": "Dans un jeu, le joueur paie $S$ francs quand il perd, et on trouve $E(X) = \\frac{2400 - 3S}{6}$. Quelle valeur de $S$ rend le jeu équitable ?",
+          "options": ["$2400$","$800$","$400$","$1200$"],
           "correctAnswerIndex": 1,
-          "explanation": "Le jeu est équitable quand $E(X) = 0$, soit $1800 - S = 0$, donc $S = 1800$ francs."
+          "explanation": "Le jeu est équitable quand $E(X) = 0$ : $2400 - 3S = 0$, donc $S = \\frac{2400}{3} = 800$ francs."
         },
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p05_q5",
@@ -1450,15 +1410,10 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_probabilites_l02_probabilite_p06_q5",
             "type": "mcq",
-            "prompt": "Pour la loi $-1000, 100, 300, 600$ (probabilités $\\frac{1}{8}, \\frac{3}{8}, \\frac{3}{8}, \\frac{1}{8}$), que vaut $F(200) = P(X \\leq 200)$ ?",
-            "options": [
-              "$\\frac{1}{8}$",
-              "$\\frac{1}{2}$",
-              "$\\frac{7}{8}$",
-              "$1$"
-            ],
+            "prompt": "$X$ prend les valeurs $-2$, $0$, $3$ et $5$ avec les probabilités $0{,}1$ ; $0{,}4$ ; $0{,}3$ et $0{,}2$. Que vaut $F(4) = P(X \\leq 4)$ ?",
+            "options": ["$0{,}5$","$0{,}8$","$0{,}3$","$1$"],
             "correctAnswerIndex": 1,
-            "explanation": "$F(200) = P(X \\leq 200) = P(X = -1000) + P(X = 100) = \\frac{1}{8} + \\frac{3}{8} = \\frac{1}{2}$."
+            "explanation": "$F(4) = P(X = -2) + P(X = 0) + P(X = 3) = 0{,}1 + 0{,}4 + 0{,}3 = 0{,}8$ : on cumule les valeurs inférieures ou égales à $4$."
           }
         },
         {
@@ -1556,15 +1511,10 @@ export const MATHS_TLE_CD_L02_PROBABILITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p06_q5",
           "type": "mcq",
-          "prompt": "Pour la loi $-1000, 100, 300, 600$ (probabilités $\\frac{1}{8}, \\frac{3}{8}, \\frac{3}{8}, \\frac{1}{8}$), que vaut $F(200) = P(X \\leq 200)$ ?",
-          "options": [
-            "$\\frac{1}{8}$",
-            "$\\frac{1}{2}$",
-            "$\\frac{7}{8}$",
-            "$1$"
-          ],
+          "prompt": "$X$ prend les valeurs $-2$, $0$, $3$ et $5$ avec les probabilités $0{,}1$ ; $0{,}4$ ; $0{,}3$ et $0{,}2$. Que vaut $F(4) = P(X \\leq 4)$ ?",
+          "options": ["$0{,}5$","$0{,}8$","$0{,}3$","$1$"],
           "correctAnswerIndex": 1,
-          "explanation": "$F(200) = P(X \\leq 200) = P(X = -1000) + P(X = 100) = \\frac{1}{8} + \\frac{3}{8} = \\frac{1}{2}$."
+          "explanation": "$F(4) = P(X = -2) + P(X = 0) + P(X = 3) = 0{,}1 + 0{,}4 + 0{,}3 = 0{,}8$ : on cumule les valeurs inférieures ou égales à $4$."
         },
         {
           "id": "terminale_c_maths_probabilites_l02_probabilite_p06_q6",

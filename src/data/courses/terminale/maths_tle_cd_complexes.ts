@@ -76,10 +76,10 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p01_q2",
             "type": "fill_words",
-            "prompt": "Sous forme algébrique, le produit $(2 - i)(3 + 2i)$ vaut ___.",
-            "options": ["$8 + i$","$6 + i$","$8 - i$","$4 + 7i$"],
+            "prompt": "Sous forme algébrique, le produit $(3 + i)(1 - 2i)$ vaut ___.",
+            "options": ["$5 - 5i$","$1 - 5i$","$5 + 5i$","$3 - 2i$"],
             "correctAnswerIndex": 0,
-            "explanation": "$6 + 4i - 3i - 2i^2 = 6 + i + 2 = 8 + i$."
+            "explanation": "$3 - 6i + i - 2i^2 = 3 - 5i + 2 = 5 - 5i$."
           }
         },
         {
@@ -92,15 +92,10 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p01_q3",
             "type": "mcq",
-            "prompt": "Que vaut $\\frac{2}{1 - 3i}$ sous forme algébrique ?",
-            "options": [
-              "$\\frac{1}{5} + \\frac{3}{5}i$",
-              "$\\frac{1}{5} - \\frac{3}{5}i$",
-              "$\\frac{2}{5} + \\frac{6}{5}i$",
-              "$2 + 6i$"
-            ],
+            "prompt": "Que vaut $\\frac{5}{2 + i}$ sous forme algébrique ?",
+            "options": ["$2 - i$","$2 + i$","$10 - 5i$","$\\frac{2}{5} - \\frac{1}{5}i$"],
             "correctAnswerIndex": 0,
-            "explanation": "$\\frac{2}{1 - 3i} = \\frac{2(1 + 3i)}{10} = \\frac{1}{5} + \\frac{3}{5}i$."
+            "explanation": "On multiplie par le conjugué : $\\frac{5(2 - i)}{(2 + i)(2 - i)} = \\frac{5(2 - i)}{5} = 2 - i$."
           }
         },
         {
@@ -145,15 +140,10 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p01_q6",
             "type": "mcq",
-            "prompt": "Que vaut $(1 - 2i)^5$ sous forme algébrique ?",
-            "options": [
-              "$41 + 38i$",
-              "$41 - 38i$",
-              "$1 + 32i$",
-              "$-39 + 38i$"
-            ],
+            "prompt": "Que vaut $(1 + i)^5$ sous forme algébrique ?",
+            "options": ["$-4 - 4i$","$4 + 4i$","$-4 + 4i$","$1 + 5i$"],
             "correctAnswerIndex": 0,
-            "explanation": "Par la formule du binôme : $(1 - 2i)^5 = 1 - 10i - 40 + 80i + 80 - 32i = 41 + 38i$."
+            "explanation": "$(1 + i)^2 = 2i$, donc $(1 + i)^4 = (2i)^2 = -4$ et $(1 + i)^5 = -4(1 + i) = -4 - 4i$."
           }
         },
         {
@@ -206,23 +196,18 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p01_q2",
           "type": "fill_words",
-          "prompt": "Sous forme algébrique, le produit $(2 - i)(3 + 2i)$ vaut ___.",
-          "options": ["$8 + i$","$6 + i$","$8 - i$","$4 + 7i$"],
+          "prompt": "Sous forme algébrique, le produit $(3 + i)(1 - 2i)$ vaut ___.",
+          "options": ["$5 - 5i$","$1 - 5i$","$5 + 5i$","$3 - 2i$"],
           "correctAnswerIndex": 0,
-          "explanation": "$6 + 4i - 3i - 2i^2 = 6 + i + 2 = 8 + i$."
+          "explanation": "$3 - 6i + i - 2i^2 = 3 - 5i + 2 = 5 - 5i$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p01_q3",
           "type": "mcq",
-          "prompt": "Que vaut $\\frac{2}{1 - 3i}$ sous forme algébrique ?",
-          "options": [
-            "$\\frac{1}{5} + \\frac{3}{5}i$",
-            "$\\frac{1}{5} - \\frac{3}{5}i$",
-            "$\\frac{2}{5} + \\frac{6}{5}i$",
-            "$2 + 6i$"
-          ],
+          "prompt": "Que vaut $\\frac{5}{2 + i}$ sous forme algébrique ?",
+          "options": ["$2 - i$","$2 + i$","$10 - 5i$","$\\frac{2}{5} - \\frac{1}{5}i$"],
           "correctAnswerIndex": 0,
-          "explanation": "$\\frac{2}{1 - 3i} = \\frac{2(1 + 3i)}{10} = \\frac{1}{5} + \\frac{3}{5}i$."
+          "explanation": "On multiplie par le conjugué : $\\frac{5(2 - i)}{(2 + i)(2 - i)} = \\frac{5(2 - i)}{5} = 2 - i$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p01_q4",
@@ -243,15 +228,10 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p01_q6",
           "type": "mcq",
-          "prompt": "Que vaut $(1 - 2i)^5$ sous forme algébrique ?",
-          "options": [
-            "$41 + 38i$",
-            "$41 - 38i$",
-            "$1 + 32i$",
-            "$-39 + 38i$"
-          ],
+          "prompt": "Que vaut $(1 + i)^5$ sous forme algébrique ?",
+          "options": ["$-4 - 4i$","$4 + 4i$","$-4 + 4i$","$1 + 5i$"],
           "correctAnswerIndex": 0,
-          "explanation": "Par la formule du binôme : $(1 - 2i)^5 = 1 - 10i - 40 + 80i + 80 - 32i = 41 + 38i$."
+          "explanation": "$(1 + i)^2 = 2i$, donc $(1 + i)^4 = (2i)^2 = -4$ et $(1 + i)^5 = -4(1 + i) = -4 - 4i$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p01_relier",
@@ -319,10 +299,10 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p02_q1",
             "type": "fill_words",
-            "prompt": "Le conjugué de $z = 1 + 3i$ est ___.",
-            "options": ["$1 - 3i$","$1 + 3i$","$-1 + 3i$","$-1 - 3i$"],
+            "prompt": "Le conjugué de $z = -4 + 5i$ est ___.",
+            "options": ["$-4 - 5i$","$4 - 5i$","$-4 + 5i$","$4 + 5i$"],
             "correctAnswerIndex": 0,
-            "explanation": "On change le signe de la partie imaginaire."
+            "explanation": "On change le signe de la partie imaginaire seulement : la partie réelle $-4$ reste."
           }
         },
         {
@@ -388,15 +368,10 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p02_q5",
             "type": "mcq",
-            "prompt": "Soit $z = \\frac{2 - 3i}{x + i}$ avec $x \\in \\mathbb{R}$. Pour quelle valeur de $x$ le nombre $z$ est-il réel ?",
-            "options": [
-              "$x = -\\frac{2}{3}$",
-              "$x = \\frac{3}{2}$",
-              "$x = 0$",
-              "$x = 1$"
-            ],
+            "prompt": "Soit $z = \\frac{1 + 2i}{x - i}$ avec $x \\in \\mathbb{R}$. Pour quelle valeur de $x$ le nombre $z$ est-il réel ?",
+            "options": ["$x = -\\frac{1}{2}$","$x = 2$","$x = 0$","$x = \\frac{1}{2}$"],
             "correctAnswerIndex": 0,
-            "explanation": "$z = \\frac{2x - 3}{x^2+1} - i\\frac{3x + 2}{x^2+1}$ : $z$ est réel quand $\\mathcal{Im}(z) = 0$, soit $3x + 2 = 0$, donc $x = -\\frac{2}{3}$."
+            "explanation": "$z = \\frac{(1 + 2i)(x + i)}{x^2 + 1} = \\frac{x - 2}{x^2 + 1} + i\\frac{2x + 1}{x^2 + 1}$ : $z$ est réel quand $2x + 1 = 0$, soit $x = -\\frac{1}{2}$."
           }
         },
         {
@@ -457,10 +432,10 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p02_q1",
           "type": "fill_words",
-          "prompt": "Le conjugué de $z = 1 + 3i$ est ___.",
-          "options": ["$1 - 3i$","$1 + 3i$","$-1 + 3i$","$-1 - 3i$"],
+          "prompt": "Le conjugué de $z = -4 + 5i$ est ___.",
+          "options": ["$-4 - 5i$","$4 - 5i$","$-4 + 5i$","$4 + 5i$"],
           "correctAnswerIndex": 0,
-          "explanation": "On change le signe de la partie imaginaire."
+          "explanation": "On change le signe de la partie imaginaire seulement : la partie réelle $-4$ reste."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p02_q2",
@@ -494,15 +469,10 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p02_q5",
           "type": "mcq",
-          "prompt": "Soit $z = \\frac{2 - 3i}{x + i}$ avec $x \\in \\mathbb{R}$. Pour quelle valeur de $x$ le nombre $z$ est-il réel ?",
-          "options": [
-            "$x = -\\frac{2}{3}$",
-            "$x = \\frac{3}{2}$",
-            "$x = 0$",
-            "$x = 1$"
-          ],
+          "prompt": "Soit $z = \\frac{1 + 2i}{x - i}$ avec $x \\in \\mathbb{R}$. Pour quelle valeur de $x$ le nombre $z$ est-il réel ?",
+          "options": ["$x = -\\frac{1}{2}$","$x = 2$","$x = 0$","$x = \\frac{1}{2}$"],
           "correctAnswerIndex": 0,
-          "explanation": "$z = \\frac{2x - 3}{x^2+1} - i\\frac{3x + 2}{x^2+1}$ : $z$ est réel quand $\\mathcal{Im}(z) = 0$, soit $3x + 2 = 0$, donc $x = -\\frac{2}{3}$."
+          "explanation": "$z = \\frac{(1 + 2i)(x + i)}{x^2 + 1} = \\frac{x - 2}{x^2 + 1} + i\\frac{2x + 1}{x^2 + 1}$ : $z$ est réel quand $2x + 1 = 0$, soit $x = -\\frac{1}{2}$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p02_q6",
@@ -598,10 +568,10 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p03_q2",
             "type": "fill_words",
-            "prompt": "Pour $A(2 + i)$ et $B(-4 + 7i)$, l'affixe du vecteur $\\overrightarrow{AB}$ est ___.",
-            "options": ["$-6 + 6i$","$6 - 6i$","$-2 + 8i$","$-6 - 6i$"],
+            "prompt": "Pour $A(1 - 3i)$ et $B(-2 + 4i)$, l'affixe du vecteur $\\overrightarrow{AB}$ est ___.",
+            "options": ["$-3 + 7i$","$3 - 7i$","$-1 + i$","$-3 - 7i$"],
             "correctAnswerIndex": 0,
-            "explanation": "$z_B - z_A = (-4 + 7i) - (2 + i) = -6 + 6i$."
+            "explanation": "$z_B - z_A = (-2 + 4i) - (1 - 3i) = -3 + 7i$."
           }
         },
         {
@@ -728,10 +698,10 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p03_q2",
           "type": "fill_words",
-          "prompt": "Pour $A(2 + i)$ et $B(-4 + 7i)$, l'affixe du vecteur $\\overrightarrow{AB}$ est ___.",
-          "options": ["$-6 + 6i$","$6 - 6i$","$-2 + 8i$","$-6 - 6i$"],
+          "prompt": "Pour $A(1 - 3i)$ et $B(-2 + 4i)$, l'affixe du vecteur $\\overrightarrow{AB}$ est ___.",
+          "options": ["$-3 + 7i$","$3 - 7i$","$-1 + i$","$-3 - 7i$"],
           "correctAnswerIndex": 0,
-          "explanation": "$z_B - z_A = (-4 + 7i) - (2 + i) = -6 + 6i$."
+          "explanation": "$z_B - z_A = (-2 + 4i) - (1 - 3i) = -3 + 7i$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p03_q3",
@@ -1148,10 +1118,10 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p05_q3",
             "type": "fill_words",
-            "prompt": "Dans $\\mathbb{C}$, l'ensemble des solutions de $z^2 + 5z - 14 = 0$ est ___.",
-            "options": ["$\\{-7 ; 2\\}$","$\\{7 ; -2\\}$","$\\{-7 ; -2\\}$","$\\{7 ; 2\\}$"],
+            "prompt": "Dans $\\mathbb{C}$, l'ensemble des solutions de $z^2 - 2z - 15 = 0$ est ___.",
+            "options": ["$\\{-3 ; 5\\}$","$\\{3 ; -5\\}$","$\\{-3 ; -5\\}$","$\\{3 ; 5\\}$"],
             "correctAnswerIndex": 0,
-            "explanation": "$\\Delta = 25 + 56 = 81$, d'où $z = \\frac{-5 \\pm 9}{2}$ : $2$ et $-7$."
+            "explanation": "$\\Delta = 4 + 60 = 64$, d'où $z = \\frac{2 \\pm 8}{2}$ : $5$ et $-3$."
           }
         },
         {
@@ -1164,15 +1134,10 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p05_q4",
             "type": "mcq",
-            "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{C}$ de $z^2 + 2iz + 3 = 0$ ?",
-            "options": [
-              "$\\{-3i ; i\\}$",
-              "$\\{3i ; -i\\}$",
-              "$\\{-3 ; 1\\}$",
-              "$\\{i\\}$"
-            ],
+            "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{C}$ de $z^2 - 4iz - 3 = 0$ ?",
+            "options": ["$\\{i ; 3i\\}$","$\\{-i ; -3i\\}$","$\\{1 ; 3\\}$","$\\{2i\\}$"],
             "correctAnswerIndex": 0,
-            "explanation": "$\\Delta = -16 = (4i)^2$ : les solutions sont $\\frac{-2i - 4i}{2} = -3i$ et $\\frac{-2i + 4i}{2} = i$."
+            "explanation": "$\\Delta = (-4i)^2 - 4 \\times (-3) = -16 + 12 = -4 = (2i)^2$ : les solutions sont $\\frac{4i - 2i}{2} = i$ et $\\frac{4i + 2i}{2} = 3i$."
           }
         },
         {
@@ -1185,15 +1150,10 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p05_q5",
             "type": "mcq",
-            "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{C}$ de $z^2 - (1 + i)z + 2 - i = 0$ ?",
-            "options": [
-              "$\\{-i ; 1 + 2i\\}$",
-              "$\\{i ; 1 - 2i\\}$",
-              "$\\{-1 ; 2i\\}$",
-              "$\\{1 + i ; 2 - i\\}$"
-            ],
+            "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{C}$ de $z^2 - 3z + 3 + i = 0$ ?",
+            "options": ["$\\{1 + i ; 2 - i\\}$","$\\{1 - i ; 2 + i\\}$","$\\{-1 - i ; -2 + i\\}$","$\\{3 ; i\\}$"],
             "correctAnswerIndex": 0,
-            "explanation": "$\\Delta = -8 + 6i$ a pour racine carrée $1 + 3i$ : les solutions sont $\\frac{1 + i \\pm (1 + 3i)}{2}$, soit $-i$ et $1 + 2i$."
+            "explanation": "$\\Delta = 9 - 4(3 + i) = -3 - 4i$, et $(1 - 2i)^2 = 1 - 4i - 4 = -3 - 4i$ : les solutions sont $\\frac{3 \\pm (1 - 2i)}{2}$, soit $2 - i$ et $1 + i$."
           }
         },
         {
@@ -1270,36 +1230,26 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p05_q3",
           "type": "fill_words",
-          "prompt": "Dans $\\mathbb{C}$, l'ensemble des solutions de $z^2 + 5z - 14 = 0$ est ___.",
-          "options": ["$\\{-7 ; 2\\}$","$\\{7 ; -2\\}$","$\\{-7 ; -2\\}$","$\\{7 ; 2\\}$"],
+          "prompt": "Dans $\\mathbb{C}$, l'ensemble des solutions de $z^2 - 2z - 15 = 0$ est ___.",
+          "options": ["$\\{-3 ; 5\\}$","$\\{3 ; -5\\}$","$\\{-3 ; -5\\}$","$\\{3 ; 5\\}$"],
           "correctAnswerIndex": 0,
-          "explanation": "$\\Delta = 25 + 56 = 81$, d'où $z = \\frac{-5 \\pm 9}{2}$ : $2$ et $-7$."
+          "explanation": "$\\Delta = 4 + 60 = 64$, d'où $z = \\frac{2 \\pm 8}{2}$ : $5$ et $-3$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p05_q4",
           "type": "mcq",
-          "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{C}$ de $z^2 + 2iz + 3 = 0$ ?",
-          "options": [
-            "$\\{-3i ; i\\}$",
-            "$\\{3i ; -i\\}$",
-            "$\\{-3 ; 1\\}$",
-            "$\\{i\\}$"
-          ],
+          "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{C}$ de $z^2 - 4iz - 3 = 0$ ?",
+          "options": ["$\\{i ; 3i\\}$","$\\{-i ; -3i\\}$","$\\{1 ; 3\\}$","$\\{2i\\}$"],
           "correctAnswerIndex": 0,
-          "explanation": "$\\Delta = -16 = (4i)^2$ : les solutions sont $\\frac{-2i - 4i}{2} = -3i$ et $\\frac{-2i + 4i}{2} = i$."
+          "explanation": "$\\Delta = (-4i)^2 - 4 \\times (-3) = -16 + 12 = -4 = (2i)^2$ : les solutions sont $\\frac{4i - 2i}{2} = i$ et $\\frac{4i + 2i}{2} = 3i$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p05_q5",
           "type": "mcq",
-          "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{C}$ de $z^2 - (1 + i)z + 2 - i = 0$ ?",
-          "options": [
-            "$\\{-i ; 1 + 2i\\}$",
-            "$\\{i ; 1 - 2i\\}$",
-            "$\\{-1 ; 2i\\}$",
-            "$\\{1 + i ; 2 - i\\}$"
-          ],
+          "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{C}$ de $z^2 - 3z + 3 + i = 0$ ?",
+          "options": ["$\\{1 + i ; 2 - i\\}$","$\\{1 - i ; 2 + i\\}$","$\\{-1 - i ; -2 + i\\}$","$\\{3 ; i\\}$"],
           "correctAnswerIndex": 0,
-          "explanation": "$\\Delta = -8 + 6i$ a pour racine carrée $1 + 3i$ : les solutions sont $\\frac{1 + i \\pm (1 + 3i)}{2}$, soit $-i$ et $1 + 2i$."
+          "explanation": "$\\Delta = 9 - 4(3 + i) = -3 - 4i$, et $(1 - 2i)^2 = 1 - 4i - 4 = -3 - 4i$ : les solutions sont $\\frac{3 \\pm (1 - 2i)}{2}$, soit $2 - i$ et $1 + i$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p05_q6",
@@ -1413,10 +1363,10 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l06_complexes_p06_q3",
             "type": "fill_words",
-            "prompt": "La valeur exacte de $\\cos\\frac{5\\pi}{12}$ est ___.",
-            "options": ["$\\frac{\\sqrt{3} - 1}{2\\sqrt{2}}$","$\\frac{\\sqrt{3} + 1}{2\\sqrt{2}}$","$\\frac{\\sqrt{3} - 1}{\\sqrt{2}}$","$\\frac{1}{2}$"],
+            "prompt": "Sachant que $\\frac{7\\pi}{12} = \\frac{\\pi}{3} + \\frac{\\pi}{4}$, la valeur exacte de $\\cos\\frac{7\\pi}{12}$ est ___.",
+            "options": ["$\\frac{\\sqrt{2} - \\sqrt{6}}{4}$","$\\frac{\\sqrt{6} - \\sqrt{2}}{4}$","$\\frac{\\sqrt{2} + \\sqrt{6}}{4}$","$-\\frac{1}{2}$"],
             "correctAnswerIndex": 0,
-            "explanation": "$\\cos\\left(\\frac{\\pi}{4} + \\frac{\\pi}{6}\\right) = \\frac{\\sqrt{2}}{2} \\cdot \\frac{\\sqrt{3}}{2} - \\frac{\\sqrt{2}}{2} \\cdot \\frac{1}{2} = \\frac{\\sqrt{3} - 1}{2\\sqrt{2}}$."
+            "explanation": "$\\cos\\frac{\\pi}{3}\\cos\\frac{\\pi}{4} - \\sin\\frac{\\pi}{3}\\sin\\frac{\\pi}{4} = \\frac{1}{2} \\cdot \\frac{\\sqrt{2}}{2} - \\frac{\\sqrt{3}}{2} \\cdot \\frac{\\sqrt{2}}{2} = \\frac{\\sqrt{2} - \\sqrt{6}}{4}$, négatif car $\\frac{7\\pi}{12} > \\frac{\\pi}{2}$."
           }
         },
         {
@@ -1535,10 +1485,10 @@ export const MATHS_TLE_CD_L06_COMPLEXES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p06_q3",
           "type": "fill_words",
-          "prompt": "La valeur exacte de $\\cos\\frac{5\\pi}{12}$ est ___.",
-          "options": ["$\\frac{\\sqrt{3} - 1}{2\\sqrt{2}}$","$\\frac{\\sqrt{3} + 1}{2\\sqrt{2}}$","$\\frac{\\sqrt{3} - 1}{\\sqrt{2}}$","$\\frac{1}{2}$"],
+          "prompt": "Sachant que $\\frac{7\\pi}{12} = \\frac{\\pi}{3} + \\frac{\\pi}{4}$, la valeur exacte de $\\cos\\frac{7\\pi}{12}$ est ___.",
+          "options": ["$\\frac{\\sqrt{2} - \\sqrt{6}}{4}$","$\\frac{\\sqrt{6} - \\sqrt{2}}{4}$","$\\frac{\\sqrt{2} + \\sqrt{6}}{4}$","$-\\frac{1}{2}$"],
           "correctAnswerIndex": 0,
-          "explanation": "$\\cos\\left(\\frac{\\pi}{4} + \\frac{\\pi}{6}\\right) = \\frac{\\sqrt{2}}{2} \\cdot \\frac{\\sqrt{3}}{2} - \\frac{\\sqrt{2}}{2} \\cdot \\frac{1}{2} = \\frac{\\sqrt{3} - 1}{2\\sqrt{2}}$."
+          "explanation": "$\\cos\\frac{\\pi}{3}\\cos\\frac{\\pi}{4} - \\sin\\frac{\\pi}{3}\\sin\\frac{\\pi}{4} = \\frac{1}{2} \\cdot \\frac{\\sqrt{2}}{2} - \\frac{\\sqrt{3}}{2} \\cdot \\frac{\\sqrt{2}}{2} = \\frac{\\sqrt{2} - \\sqrt{6}}{4}$, négatif car $\\frac{7\\pi}{12} > \\frac{\\pi}{2}$."
         },
         {
           "id": "terminale_c_maths_numerique_l06_complexes_p06_q4",

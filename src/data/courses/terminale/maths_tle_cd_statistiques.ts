@@ -79,15 +79,10 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p01_q2",
             "type": "mcq",
-            "prompt": "Dans l'étude des 100 ménages, combien de ménages ont deux enfants et occupent un appartement de quatre pièces ?",
-            "options": [
-              "$3$ ménages",
-              "$4$ ménages",
-              "$5$ ménages",
-              "$13$ ménages"
-            ],
+            "prompt": "Dans un tableau de contingence, $X$ est le nombre d'enfants (colonnes) et $Y$ le nombre de pièces (lignes). Sur la ligne $Y = 3$, on lit, pour $X = 0$, $1$, $2$ et $3$ : $5$, $12$, $9$ et $4$. Combien de ménages ont deux enfants et trois pièces ?",
+            "options": ["$9$ ménages","$12$ ménages","$4$ ménages","$30$ ménages"],
             "correctAnswerIndex": 0,
-            "explanation": "À l'intersection de la colonne X = 2 et de la ligne Y = 4, on lit 3 : 3 ménages ont deux enfants et quatre pièces."
+            "explanation": "On croise la colonne $X = 2$ et la ligne $Y = 3$ : on lit $9$."
           }
         },
         {
@@ -142,15 +137,10 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p01_q5",
             "type": "mcq",
-            "prompt": "Quelle est la série marginale du caractère $Y$ (nombre de pièces) dans l'étude des 100 ménages ?",
-            "options": [
-              "$11, 30, 38, 21$",
-              "$10, 19, 30, 23, 13, 5$",
-              "$6, 4, 1, 0, 0, 0$",
-              "$100, 100, 100, 100$"
-            ],
+            "prompt": "Un tableau de contingence a deux lignes ($Y = 1$ et $Y = 2$) et trois colonnes ($X = 0$, $1$, $2$). Ligne $Y = 1$ : $4$, $7$, $2$ ; ligne $Y = 2$ : $6$, $3$, $8$. Quelle est la série marginale du caractère $Y$ ?",
+            "options": ["$13, 17$","$10, 10, 10$","$4, 7, 2$","$30, 30$"],
             "correctAnswerIndex": 0,
-            "explanation": "En additionnant chaque ligne : Y = 1 donne 11, Y = 2 donne 30, Y = 3 donne 38, Y = 4 donne 21."
+            "explanation": "On additionne chaque ligne : $4 + 7 + 2 = 13$ pour $Y = 1$ et $6 + 3 + 8 = 17$ pour $Y = 2$ (total $30$). $10, 10, 10$ est la série marginale de $X$."
           }
         },
         {
@@ -219,15 +209,10 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p01_q2",
           "type": "mcq",
-          "prompt": "Dans l'étude des 100 ménages, combien de ménages ont deux enfants et occupent un appartement de quatre pièces ?",
-          "options": [
-            "$3$ ménages",
-            "$4$ ménages",
-            "$5$ ménages",
-            "$13$ ménages"
-          ],
+          "prompt": "Dans un tableau de contingence, $X$ est le nombre d'enfants (colonnes) et $Y$ le nombre de pièces (lignes). Sur la ligne $Y = 3$, on lit, pour $X = 0$, $1$, $2$ et $3$ : $5$, $12$, $9$ et $4$. Combien de ménages ont deux enfants et trois pièces ?",
+          "options": ["$9$ ménages","$12$ ménages","$4$ ménages","$30$ ménages"],
           "correctAnswerIndex": 0,
-          "explanation": "À l'intersection de la colonne X = 2 et de la ligne Y = 4, on lit 3 : 3 ménages ont deux enfants et quatre pièces."
+          "explanation": "On croise la colonne $X = 2$ et la ligne $Y = 3$ : on lit $9$."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p01_q3",
@@ -258,15 +243,10 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p01_q5",
           "type": "mcq",
-          "prompt": "Quelle est la série marginale du caractère $Y$ (nombre de pièces) dans l'étude des 100 ménages ?",
-          "options": [
-            "$11, 30, 38, 21$",
-            "$10, 19, 30, 23, 13, 5$",
-            "$6, 4, 1, 0, 0, 0$",
-            "$100, 100, 100, 100$"
-          ],
+          "prompt": "Un tableau de contingence a deux lignes ($Y = 1$ et $Y = 2$) et trois colonnes ($X = 0$, $1$, $2$). Ligne $Y = 1$ : $4$, $7$, $2$ ; ligne $Y = 2$ : $6$, $3$, $8$. Quelle est la série marginale du caractère $Y$ ?",
+          "options": ["$13, 17$","$10, 10, 10$","$4, 7, 2$","$30, 30$"],
           "correctAnswerIndex": 0,
-          "explanation": "En additionnant chaque ligne : Y = 1 donne 11, Y = 2 donne 30, Y = 3 donne 38, Y = 4 donne 21."
+          "explanation": "On additionne chaque ligne : $4 + 7 + 2 = 13$ pour $Y = 1$ et $6 + 3 + 8 = 17$ pour $Y = 2$ (total $30$). $10, 10, 10$ est la série marginale de $X$."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p01_q6",
@@ -368,15 +348,10 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p02_q2",
             "type": "mcq",
-            "prompt": "Quel est le point moyen du nuage des exploitations agricoles (X = 2, 2, 3, 4, 5, 6, 7, 7,6 ; Y = 14, 26, 31, 29, 44, 40, 54, 50) ?",
-            "options": [
-              "$G(4{,}575 ; 36)$",
-              "$G(36 ; 4{,}575)$",
-              "$G(4{,}575 ; 28{,}8)$",
-              "$G(5 ; 36)$"
-            ],
+            "prompt": "Quel est le point moyen du nuage de la série $X = 1, 3, 4, 6, 6$ ; $Y = 10, 14, 20, 22, 24$ ?",
+            "options": ["$G(4 ; 18)$","$G(18 ; 4)$","$G(4 ; 20)$","$G(5 ; 18)$"],
             "correctAnswerIndex": 0,
-            "explanation": "X̄ = 36,6/8 = 4,575 et Ȳ = 288/8 = 36 : le point moyen est G(4,575 ; 36)."
+            "explanation": "$\\bar{X} = \\frac{1 + 3 + 4 + 6 + 6}{5} = \\frac{20}{5} = 4$ et $\\bar{Y} = \\frac{10 + 14 + 20 + 22 + 24}{5} = \\frac{90}{5} = 18$."
           }
         },
         {
@@ -389,10 +364,10 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p02_q3",
             "type": "fill_words",
-            "prompt": "Pour la série $X$ : $1, 4, 7, 8, 10$ et $Y$ : $2, 7, 8, 10, 13$, le point moyen est ___.",
-            "options": ["$G(6 ; 8)$","$G(8 ; 6)$","$G(5 ; 8)$","$G(6 ; 10)$"],
+            "prompt": "Pour la série $X$ : $2, 5, 6, 9, 13$ et $Y$ : $3, 4, 8, 11, 19$, le point moyen est ___.",
+            "options": ["$G(7 ; 9)$","$G(9 ; 7)$","$G(6 ; 9)$","$G(7 ; 8)$"],
             "correctAnswerIndex": 0,
-            "explanation": "$\\bar{X} = \\frac{30}{5} = 6$ et $\\bar{Y} = \\frac{40}{5} = 8$."
+            "explanation": "$\\bar{X} = \\frac{35}{5} = 7$ et $\\bar{Y} = \\frac{45}{5} = 9$."
           }
         },
         {
@@ -437,15 +412,10 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p02_q6",
             "type": "mcq",
-            "prompt": "Pour le tableau X = 7, 3, 12, 8 et Y = 15, 20, 25, 30, quel est le poids moyen de cette population ?",
-            "options": [
-              "$22{,}5$",
-              "$12$",
-              "$25$",
-              "$7{,}5$"
-            ],
+            "prompt": "Pour le tableau $X$ (âge) $= 4, 9, 11, 6$ et $Y$ (poids en kg) $= 18, 24, 27, 31$, quel est le poids moyen de cette population ?",
+            "options": ["$25$","$7{,}5$","$27$","$24$"],
             "correctAnswerIndex": 0,
-            "explanation": "Le poids moyen est Ȳ = (15 + 20 + 25 + 30)/4 = 90/4 = 22,5."
+            "explanation": "Le poids moyen est $\\bar{Y} = \\frac{18 + 24 + 27 + 31}{4} = \\frac{100}{4} = 25$ kg ; $7{,}5$ est l'âge moyen $\\bar{X}$."
           }
         },
         {
@@ -498,23 +468,18 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p02_q2",
           "type": "mcq",
-          "prompt": "Quel est le point moyen du nuage des exploitations agricoles (X = 2, 2, 3, 4, 5, 6, 7, 7,6 ; Y = 14, 26, 31, 29, 44, 40, 54, 50) ?",
-          "options": [
-            "$G(4{,}575 ; 36)$",
-            "$G(36 ; 4{,}575)$",
-            "$G(4{,}575 ; 28{,}8)$",
-            "$G(5 ; 36)$"
-          ],
+          "prompt": "Quel est le point moyen du nuage de la série $X = 1, 3, 4, 6, 6$ ; $Y = 10, 14, 20, 22, 24$ ?",
+          "options": ["$G(4 ; 18)$","$G(18 ; 4)$","$G(4 ; 20)$","$G(5 ; 18)$"],
           "correctAnswerIndex": 0,
-          "explanation": "X̄ = 36,6/8 = 4,575 et Ȳ = 288/8 = 36 : le point moyen est G(4,575 ; 36)."
+          "explanation": "$\\bar{X} = \\frac{1 + 3 + 4 + 6 + 6}{5} = \\frac{20}{5} = 4$ et $\\bar{Y} = \\frac{10 + 14 + 20 + 22 + 24}{5} = \\frac{90}{5} = 18$."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p02_q3",
           "type": "fill_words",
-          "prompt": "Pour la série $X$ : $1, 4, 7, 8, 10$ et $Y$ : $2, 7, 8, 10, 13$, le point moyen est ___.",
-          "options": ["$G(6 ; 8)$","$G(8 ; 6)$","$G(5 ; 8)$","$G(6 ; 10)$"],
+          "prompt": "Pour la série $X$ : $2, 5, 6, 9, 13$ et $Y$ : $3, 4, 8, 11, 19$, le point moyen est ___.",
+          "options": ["$G(7 ; 9)$","$G(9 ; 7)$","$G(6 ; 9)$","$G(7 ; 8)$"],
           "correctAnswerIndex": 0,
-          "explanation": "$\\bar{X} = \\frac{30}{5} = 6$ et $\\bar{Y} = \\frac{40}{5} = 8$."
+          "explanation": "$\\bar{X} = \\frac{35}{5} = 7$ et $\\bar{Y} = \\frac{45}{5} = 9$."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p02_q4",
@@ -535,15 +500,10 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p02_q6",
           "type": "mcq",
-          "prompt": "Pour le tableau X = 7, 3, 12, 8 et Y = 15, 20, 25, 30, quel est le poids moyen de cette population ?",
-          "options": [
-            "$22{,}5$",
-            "$12$",
-            "$25$",
-            "$7{,}5$"
-          ],
+          "prompt": "Pour le tableau $X$ (âge) $= 4, 9, 11, 6$ et $Y$ (poids en kg) $= 18, 24, 27, 31$, quel est le poids moyen de cette population ?",
+          "options": ["$25$","$7{,}5$","$27$","$24$"],
           "correctAnswerIndex": 0,
-          "explanation": "Le poids moyen est Ȳ = (15 + 20 + 25 + 30)/4 = 90/4 = 22,5."
+          "explanation": "Le poids moyen est $\\bar{Y} = \\frac{18 + 24 + 27 + 31}{4} = \\frac{100}{4} = 25$ kg ; $7{,}5$ est l'âge moyen $\\bar{X}$."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p02_relier",
@@ -981,10 +941,10 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p04_q6",
             "type": "fill_words",
-            "prompt": "Le point moyen est $G(6 ; 9)$. La droite qui peut être la droite de régression de $Y$ en $X$ est ___.",
-            "options": ["$y = 2x - 3$","$y = -3x + 2$","$y = -2x - 3$","$y = 3x - 2$"],
+            "prompt": "Le point moyen est $G(4 ; 5)$. La droite qui peut être la droite de régression de $Y$ en $X$ est ___.",
+            "options": ["$y = 3x - 7$","$y = 2x + 5$","$y = -x + 4$","$y = 3x + 7$"],
             "correctAnswerIndex": 0,
-            "explanation": "La droite de régression passe par $G$ : $2 \\times 6 - 3 = 9$."
+            "explanation": "La droite de régression passe par $G$ : $3 \\times 4 - 7 = 5$. Les autres donnent $13$, $0$ et $19$ en $x = 4$."
           }
         },
         {
@@ -1079,10 +1039,10 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p04_q6",
           "type": "fill_words",
-          "prompt": "Le point moyen est $G(6 ; 9)$. La droite qui peut être la droite de régression de $Y$ en $X$ est ___.",
-          "options": ["$y = 2x - 3$","$y = -3x + 2$","$y = -2x - 3$","$y = 3x - 2$"],
+          "prompt": "Le point moyen est $G(4 ; 5)$. La droite qui peut être la droite de régression de $Y$ en $X$ est ___.",
+          "options": ["$y = 3x - 7$","$y = 2x + 5$","$y = -x + 4$","$y = 3x + 7$"],
           "correctAnswerIndex": 0,
-          "explanation": "La droite de régression passe par $G$ : $2 \\times 6 - 3 = 9$."
+          "explanation": "La droite de régression passe par $G$ : $3 \\times 4 - 7 = 5$. Les autres donnent $13$, $0$ et $19$ en $x = 4$."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p04_relier",
@@ -1151,10 +1111,10 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p05_q1",
             "type": "fill_words",
-            "prompt": "Avec la droite $y = 5{,}69x + 9{,}97$, le nombre d'exploitations estimé pour une superficie de $9$ ha est d'environ ___.",
-            "options": ["$61$","$62$","$52$","$70$"],
+            "prompt": "Avec la droite de régression $y = 4{,}2x + 12{,}5$, le nombre d'exploitations estimé pour une superficie de $7$ ha est d'environ ___.",
+            "options": ["$42$","$29$","$17$","$54$"],
             "correctAnswerIndex": 0,
-            "explanation": "$5{,}69 \\times 9 + 9{,}97 = 51{,}21 + 9{,}97 \\approx 61$."
+            "explanation": "$4{,}2 \\times 7 + 12{,}5 = 29{,}4 + 12{,}5 = 41{,}9 \\approx 42$."
           }
         },
         {
@@ -1289,10 +1249,10 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p05_q1",
           "type": "fill_words",
-          "prompt": "Avec la droite $y = 5{,}69x + 9{,}97$, le nombre d'exploitations estimé pour une superficie de $9$ ha est d'environ ___.",
-          "options": ["$61$","$62$","$52$","$70$"],
+          "prompt": "Avec la droite de régression $y = 4{,}2x + 12{,}5$, le nombre d'exploitations estimé pour une superficie de $7$ ha est d'environ ___.",
+          "options": ["$42$","$29$","$17$","$54$"],
           "correctAnswerIndex": 0,
-          "explanation": "$5{,}69 \\times 9 + 9{,}97 = 51{,}21 + 9{,}97 \\approx 61$."
+          "explanation": "$4{,}2 \\times 7 + 12{,}5 = 29{,}4 + 12{,}5 = 41{,}9 \\approx 42$."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p05_q2",
@@ -1470,15 +1430,10 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_statistiques_l11_statistiques_p06_q4",
             "type": "mcq",
-            "prompt": "Pour huit exploitations d'hévéa, on a $\\sum x_i y_i = 392$, $\\bar{X} = 5{,}63$ et $\\bar{Y} = 7{,}75$. Que vaut la covariance $COV(X, Y)$ ?",
-            "options": [
-              "$5{,}37$",
-              "$5{,}57$",
-              "$4{,}18$",
-              "$8{,}44$"
-            ],
+            "prompt": "Pour cinq exploitations, on a $\\sum x_i y_i = 170$, $\\bar{X} = 4$ et $\\bar{Y} = 8$. Que vaut la covariance $COV(X, Y)$ ?",
+            "options": ["$2$","$34$","$32$","$4$"],
             "correctAnswerIndex": 0,
-            "explanation": "Σx_i·y_i = 392, donc COV(X, Y) = 392/8 − 5,63×7,75 = 49 − 43,6325 ≈ 5,37."
+            "explanation": "$COV(X, Y) = \\frac{1}{n}\\sum x_i y_i - \\bar{X}\\bar{Y} = \\frac{170}{5} - 4 \\times 8 = 34 - 32 = 2$."
           }
         },
         {
@@ -1586,15 +1541,10 @@ export const MATHS_TLE_CD_L11_STATISTIQUES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p06_q4",
           "type": "mcq",
-          "prompt": "Pour huit exploitations d'hévéa, on a $\\sum x_i y_i = 392$, $\\bar{X} = 5{,}63$ et $\\bar{Y} = 7{,}75$. Que vaut la covariance $COV(X, Y)$ ?",
-          "options": [
-            "$5{,}37$",
-            "$5{,}57$",
-            "$4{,}18$",
-            "$8{,}44$"
-          ],
+          "prompt": "Pour cinq exploitations, on a $\\sum x_i y_i = 170$, $\\bar{X} = 4$ et $\\bar{Y} = 8$. Que vaut la covariance $COV(X, Y)$ ?",
+          "options": ["$2$","$34$","$32$","$4$"],
           "correctAnswerIndex": 0,
-          "explanation": "Σx_i·y_i = 392, donc COV(X, Y) = 392/8 − 5,63×7,75 = 49 − 43,6325 ≈ 5,37."
+          "explanation": "$COV(X, Y) = \\frac{1}{n}\\sum x_i y_i - \\bar{X}\\bar{Y} = \\frac{170}{5} - 4 \\times 8 = 34 - 32 = 2$."
         },
         {
           "id": "terminale_c_maths_statistiques_l11_statistiques_p06_q5",

@@ -427,14 +427,10 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l17_modele_corpusculaire_p02_q6",
             "type": "fill_words",
-            "prompt": "Dans le vide, la lumière visible s’étend d’environ 400 nm à ___ nm.",
-            "options": [
-              "700",
-              "1 000",
-              "550"
-            ],
+            "prompt": "La limite rouge du visible a une longueur d’onde de 700 nm dans le vide (c = 3 × 10⁸ m/s). Sa fréquence vaut environ ___ Hz.",
+            "options": ["4,3 × 10¹⁴","2,1 × 10⁻¹⁵","4,3 × 10⁸"],
             "correctAnswerIndex": 0,
-            "explanation": "En dessous : ultraviolet ; au-dessus : infrarouge."
+            "explanation": "ν = c/λ = 3 × 10⁸ / (7 × 10⁻⁷) ≈ 4,3 × 10¹⁴ Hz."
           }
         },
         {
@@ -536,14 +532,10 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l17_modele_corpusculaire_p02_q6",
           "type": "fill_words",
-          "prompt": "Dans le vide, la lumière visible s’étend d’environ 400 nm à ___ nm.",
-          "options": [
-            "700",
-            "1 000",
-            "550"
-          ],
+          "prompt": "La limite rouge du visible a une longueur d’onde de 700 nm dans le vide (c = 3 × 10⁸ m/s). Sa fréquence vaut environ ___ Hz.",
+          "options": ["4,3 × 10¹⁴","2,1 × 10⁻¹⁵","4,3 × 10⁸"],
           "correctAnswerIndex": 0,
-          "explanation": "En dessous : ultraviolet ; au-dessus : infrarouge."
+          "explanation": "ν = c/λ = 3 × 10⁸ / (7 × 10⁻⁷) ≈ 4,3 × 10¹⁴ Hz."
         },
         {
           "id": "terminale_c_physique_l17_modele_corpusculaire_p02_relier",
@@ -1510,14 +1502,10 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l17_modele_corpusculaire_p06_q4",
             "type": "fill_words",
-            "prompt": "Un atome d’énergie d’ionisation 5,14 eV reçoit un photon de 6 eV : l’électron arraché part avec ___ eV d’énergie cinétique.",
-            "options": [
-              "0,86",
-              "6",
-              "5,14"
-            ],
+            "prompt": "Un atome d’hydrogène, d’énergie d’ionisation 13,6 eV, reçoit un photon de 15 eV : l’électron arraché part avec ___ eV d’énergie cinétique.",
+            "options": ["1,4","15","13,6"],
             "correctAnswerIndex": 0,
-            "explanation": "6 − 5,14 = 0,86 eV."
+            "explanation": "15 eV dépasse l'énergie d'ionisation : l'excédent devient de l'énergie cinétique, 15 − 13,6 = 1,4 eV."
           }
         },
         {
@@ -1635,14 +1623,10 @@ export const PHYSIQUE_TLE_CD_L17_MODELE_CORPUSCULAIRE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l17_modele_corpusculaire_p06_q4",
           "type": "fill_words",
-          "prompt": "Un atome d’énergie d’ionisation 5,14 eV reçoit un photon de 6 eV : l’électron arraché part avec ___ eV d’énergie cinétique.",
-          "options": [
-            "0,86",
-            "6",
-            "5,14"
-          ],
+          "prompt": "Un atome d’hydrogène, d’énergie d’ionisation 13,6 eV, reçoit un photon de 15 eV : l’électron arraché part avec ___ eV d’énergie cinétique.",
+          "options": ["1,4","15","13,6"],
           "correctAnswerIndex": 0,
-          "explanation": "6 − 5,14 = 0,86 eV."
+          "explanation": "15 eV dépasse l'énergie d'ionisation : l'excédent devient de l'énergie cinétique, 15 − 13,6 = 1,4 eV."
         },
         {
           "id": "terminale_c_physique_l17_modele_corpusculaire_p06_q5",

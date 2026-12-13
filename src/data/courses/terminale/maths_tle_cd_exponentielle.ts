@@ -75,15 +75,10 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p01_q2",
             "type": "mcq",
-            "prompt": "Que valent $e^0$ et $e^1$ ?",
-            "options": [
-              "$e^0 = 0$ et $e^1 = 1$",
-              "$e^0 = 1$ et $e^1 = e$",
-              "$e^0 = 1$ et $e^1 = 1$",
-              "$e^0 = e$ et $e^1 = 1$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "$e^0 = 1$ et $e^1 = e$."
+            "prompt": "Que vaut $e^0 + \\ln(e^3)$ ?",
+            "options": ["$4$","$3$","$e + 3$","$1$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$e^0 = 1$ et $\\ln(e^y) = y$, donc $\\ln(e^3) = 3$ : la somme vaut $1 + 3 = 4$."
           }
         },
         {
@@ -112,10 +107,10 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p01_q4",
             "type": "fill_words",
-            "prompt": "Comme $e^{\\ln 3} = 3$, l'expression $e^{x + \\ln 3}$ est égale à ___.",
-            "options": ["$3e^x$","$e^{3x}$","$e^x + 3$"],
+            "prompt": "Comme $e^{\\ln 4} = 4$, l'expression $e^{x - \\ln 4}$ est égale à ___.",
+            "options": ["$\\frac{e^x}{4}$","$e^x - 4$","$-4e^x$"],
             "correctAnswerIndex": 0,
-            "explanation": "$e^{x + \\ln 3} = e^x \\times e^{\\ln 3} = 3e^x$."
+            "explanation": "$e^{x - \\ln 4} = \\frac{e^x}{e^{\\ln 4}} = \\frac{e^x}{4}$."
           }
         },
         {
@@ -205,15 +200,10 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p01_q2",
           "type": "mcq",
-          "prompt": "Que valent $e^0$ et $e^1$ ?",
-          "options": [
-            "$e^0 = 0$ et $e^1 = 1$",
-            "$e^0 = 1$ et $e^1 = e$",
-            "$e^0 = 1$ et $e^1 = 1$",
-            "$e^0 = e$ et $e^1 = 1$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "$e^0 = 1$ et $e^1 = e$."
+          "prompt": "Que vaut $e^0 + \\ln(e^3)$ ?",
+          "options": ["$4$","$3$","$e + 3$","$1$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$e^0 = 1$ et $\\ln(e^y) = y$, donc $\\ln(e^3) = 3$ : la somme vaut $1 + 3 = 4$."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p01_q3",
@@ -226,10 +216,10 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p01_q4",
           "type": "fill_words",
-          "prompt": "Comme $e^{\\ln 3} = 3$, l'expression $e^{x + \\ln 3}$ est égale à ___.",
-          "options": ["$3e^x$","$e^{3x}$","$e^x + 3$"],
+          "prompt": "Comme $e^{\\ln 4} = 4$, l'expression $e^{x - \\ln 4}$ est égale à ___.",
+          "options": ["$\\frac{e^x}{4}$","$e^x - 4$","$-4e^x$"],
           "correctAnswerIndex": 0,
-          "explanation": "$e^{x + \\ln 3} = e^x \\times e^{\\ln 3} = 3e^x$."
+          "explanation": "$e^{x - \\ln 4} = \\frac{e^x}{e^{\\ln 4}} = \\frac{e^x}{4}$."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p01_q5",
@@ -330,10 +320,10 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p02_q2",
             "type": "fill_words",
-            "prompt": "L'équation $e^{x-2} = 5$ a pour solution $x$ = ___.",
-            "options": ["$2 + \\ln 5$","$\\ln 5$","$2\\ln 5$","$5$"],
+            "prompt": "L'équation $e^{x+3} = 7$ a pour solution $x$ = ___.",
+            "options": ["$\\ln 7 - 3$","$\\ln 7$","$\\ln 7 + 3$","$4$"],
             "correctAnswerIndex": 0,
-            "explanation": "$x - 2 = \\ln 5$, donc $x = 2 + \\ln 5$."
+            "explanation": "$e^{x+3} = e^{\\ln 7}$ donne $x + 3 = \\ln 7$, donc $x = \\ln 7 - 3$."
           }
         },
         {
@@ -362,15 +352,10 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p02_q4",
             "type": "mcq",
-            "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $e^{2x} - 3e^x + 2 = 0$ ?",
-            "options": [
-              "$\\{0 ; \\ln 2\\}$",
-              "$\\{\\ln 2\\}$",
-              "$\\{0\\}$",
-              "$\\{1 ; 2\\}$"
-            ],
+            "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $e^{2x} - 5e^x + 4 = 0$ ?",
+            "options": ["$\\{0 ; \\ln 4\\}$","$\\{\\ln 4\\}$","$\\{0\\}$","$\\{1 ; 4\\}$"],
             "correctAnswerIndex": 0,
-            "explanation": "En posant $X = e^x$, on obtient $X^2 - 3X + 2 = 0$ : $X = 1$ ou $X = 2$, donc $x = 0$ ou $x = \\ln 2$."
+            "explanation": "En posant $X = e^x$ : $X^2 - 5X + 4 = (X - 1)(X - 4) = 0$, donc $e^x = 1$ ($x = 0$) ou $e^x = 4$ ($x = \\ln 4$)."
           }
         },
         {
@@ -383,15 +368,10 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p02_q5",
             "type": "mcq",
-            "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $e^{2x-1} < 8$ ?",
-            "options": [
-              "$\\left]-\\infty ; \\frac{1 + \\ln 8}{2}\\right[$",
-              "$\\left]\\frac{1 + \\ln 8}{2} ; +\\infty\\right[$",
-              "$\\left]-\\infty ; \\ln 8\\right[$",
-              "$\\left]0 ; \\frac{1 + \\ln 8}{2}\\right[$"
-            ],
+            "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $e^{3x+2} < 5$ ?",
+            "options": ["$\\left]-\\infty ; \\frac{\\ln 5 - 2}{3}\\right[$","$\\left]\\frac{\\ln 5 - 2}{3} ; +\\infty\\right[$","$\\left]-\\infty ; \\ln 5\\right[$","$\\left]-\\infty ; \\frac{\\ln 5 + 2}{3}\\right[$"],
             "correctAnswerIndex": 0,
-            "explanation": "$e^{2x-1} < 8 \\iff 2x - 1 < \\ln 8 \\iff x < \\frac{1 + \\ln 8}{2}$."
+            "explanation": "$e^{3x+2} < 5 \\iff 3x + 2 < \\ln 5 \\iff x < \\frac{\\ln 5 - 2}{3}$ ($\\ln$ est croissante, le sens est conservé)."
           }
         },
         {
@@ -404,15 +384,10 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p02_q6",
             "type": "mcq",
-            "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $e^{2x} - 5e^x + 6 \\geq 0$ ?",
-            "options": [
-              "$]-\\infty ; \\ln 2] \\cup [\\ln 3 ; +\\infty[$",
-              "$[\\ln 2 ; \\ln 3]$",
-              "$]-\\infty ; \\ln 3]$",
-              "$[\\ln 3 ; +\\infty[$"
-            ],
+            "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $e^{2x} - 6e^x + 8 > 0$ ?",
+            "options": ["$]-\\infty ; \\ln 2[ \\cup ]\\ln 4 ; +\\infty[$","$]\\ln 2 ; \\ln 4[$","$]-\\infty ; \\ln 4[$","$]\\ln 4 ; +\\infty[$"],
             "correctAnswerIndex": 0,
-            "explanation": "En posant $X = e^x$, $X^2 - 5X + 6 \\geq 0$ donne $X \\leq 2$ ou $X \\geq 3$, soit $x \\leq \\ln 2$ ou $x \\geq \\ln 3$."
+            "explanation": "Avec $X = e^x > 0$ : $X^2 - 6X + 8 = (X - 2)(X - 4) > 0$ pour $X < 2$ ou $X > 4$, soit $x < \\ln 2$ ou $x > \\ln 4$."
           }
         },
         {
@@ -460,10 +435,10 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p02_q2",
           "type": "fill_words",
-          "prompt": "L'équation $e^{x-2} = 5$ a pour solution $x$ = ___.",
-          "options": ["$2 + \\ln 5$","$\\ln 5$","$2\\ln 5$","$5$"],
+          "prompt": "L'équation $e^{x+3} = 7$ a pour solution $x$ = ___.",
+          "options": ["$\\ln 7 - 3$","$\\ln 7$","$\\ln 7 + 3$","$4$"],
           "correctAnswerIndex": 0,
-          "explanation": "$x - 2 = \\ln 5$, donc $x = 2 + \\ln 5$."
+          "explanation": "$e^{x+3} = e^{\\ln 7}$ donne $x + 3 = \\ln 7$, donc $x = \\ln 7 - 3$."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p02_q3",
@@ -476,41 +451,26 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p02_q4",
           "type": "mcq",
-          "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $e^{2x} - 3e^x + 2 = 0$ ?",
-          "options": [
-            "$\\{0 ; \\ln 2\\}$",
-            "$\\{\\ln 2\\}$",
-            "$\\{0\\}$",
-            "$\\{1 ; 2\\}$"
-          ],
+          "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $e^{2x} - 5e^x + 4 = 0$ ?",
+          "options": ["$\\{0 ; \\ln 4\\}$","$\\{\\ln 4\\}$","$\\{0\\}$","$\\{1 ; 4\\}$"],
           "correctAnswerIndex": 0,
-          "explanation": "En posant $X = e^x$, on obtient $X^2 - 3X + 2 = 0$ : $X = 1$ ou $X = 2$, donc $x = 0$ ou $x = \\ln 2$."
+          "explanation": "En posant $X = e^x$ : $X^2 - 5X + 4 = (X - 1)(X - 4) = 0$, donc $e^x = 1$ ($x = 0$) ou $e^x = 4$ ($x = \\ln 4$)."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p02_q5",
           "type": "mcq",
-          "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $e^{2x-1} < 8$ ?",
-          "options": [
-            "$\\left]-\\infty ; \\frac{1 + \\ln 8}{2}\\right[$",
-            "$\\left]\\frac{1 + \\ln 8}{2} ; +\\infty\\right[$",
-            "$\\left]-\\infty ; \\ln 8\\right[$",
-            "$\\left]0 ; \\frac{1 + \\ln 8}{2}\\right[$"
-          ],
+          "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $e^{3x+2} < 5$ ?",
+          "options": ["$\\left]-\\infty ; \\frac{\\ln 5 - 2}{3}\\right[$","$\\left]\\frac{\\ln 5 - 2}{3} ; +\\infty\\right[$","$\\left]-\\infty ; \\ln 5\\right[$","$\\left]-\\infty ; \\frac{\\ln 5 + 2}{3}\\right[$"],
           "correctAnswerIndex": 0,
-          "explanation": "$e^{2x-1} < 8 \\iff 2x - 1 < \\ln 8 \\iff x < \\frac{1 + \\ln 8}{2}$."
+          "explanation": "$e^{3x+2} < 5 \\iff 3x + 2 < \\ln 5 \\iff x < \\frac{\\ln 5 - 2}{3}$ ($\\ln$ est croissante, le sens est conservé)."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p02_q6",
           "type": "mcq",
-          "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $e^{2x} - 5e^x + 6 \\geq 0$ ?",
-          "options": [
-            "$]-\\infty ; \\ln 2] \\cup [\\ln 3 ; +\\infty[$",
-            "$[\\ln 2 ; \\ln 3]$",
-            "$]-\\infty ; \\ln 3]$",
-            "$[\\ln 3 ; +\\infty[$"
-          ],
+          "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $e^{2x} - 6e^x + 8 > 0$ ?",
+          "options": ["$]-\\infty ; \\ln 2[ \\cup ]\\ln 4 ; +\\infty[$","$]\\ln 2 ; \\ln 4[$","$]-\\infty ; \\ln 4[$","$]\\ln 4 ; +\\infty[$"],
           "correctAnswerIndex": 0,
-          "explanation": "En posant $X = e^x$, $X^2 - 5X + 6 \\geq 0$ donne $X \\leq 2$ ou $X \\geq 3$, soit $x \\leq \\ln 2$ ou $x \\geq \\ln 3$."
+          "explanation": "Avec $X = e^x > 0$ : $X^2 - 6X + 8 = (X - 2)(X - 4) > 0$ pour $X < 2$ ou $X > 4$, soit $x < \\ln 2$ ou $x > \\ln 4$."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p02_relier",
@@ -657,10 +617,10 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p03_q5",
             "type": "fill_words",
-            "prompt": "Pour $f(x) = (x - 2)e^x$, la dérivée $f'(x)$ vaut ___.",
-            "options": ["$(x - 1)e^x$","$(x - 2)e^x$","$(x - 3)e^x$","$xe^x$"],
+            "prompt": "Pour $f(x) = (2x + 3)e^x$, la dérivée $f'(x)$ vaut ___.",
+            "options": ["$(2x + 5)e^x$","$(2x + 3)e^x$","$2e^x$","$(2x + 1)e^x$"],
             "correctAnswerIndex": 0,
-            "explanation": "$f'(x) = 1 \\times e^x + (x - 2)e^x = (x - 1)e^x$."
+            "explanation": "$f'(x) = 2 \\times e^x + (2x + 3)e^x = (2x + 5)e^x$."
           }
         },
         {
@@ -763,10 +723,10 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p03_q5",
           "type": "fill_words",
-          "prompt": "Pour $f(x) = (x - 2)e^x$, la dérivée $f'(x)$ vaut ___.",
-          "options": ["$(x - 1)e^x$","$(x - 2)e^x$","$(x - 3)e^x$","$xe^x$"],
+          "prompt": "Pour $f(x) = (2x + 3)e^x$, la dérivée $f'(x)$ vaut ___.",
+          "options": ["$(2x + 5)e^x$","$(2x + 3)e^x$","$2e^x$","$(2x + 1)e^x$"],
           "correctAnswerIndex": 0,
-          "explanation": "$f'(x) = 1 \\times e^x + (x - 2)e^x = (x - 1)e^x$."
+          "explanation": "$f'(x) = 2 \\times e^x + (2x + 3)e^x = (2x + 5)e^x$."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p03_q6",
@@ -862,10 +822,10 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p04_q2",
             "type": "fill_words",
-            "prompt": "Sur $\\mathbb{R}$, la dérivée de $f(x) = e^{2\\cos x}$ est $f'(x)$ = ___.",
-            "options": ["$(-2\\sin x)e^{2\\cos x}$","$(2\\sin x)e^{2\\cos x}$","$(-2\\cos x)e^{2\\cos x}$","$e^{2\\cos x}$"],
+            "prompt": "Sur $\\mathbb{R}$, la dérivée de $f(x) = e^{3\\sin x}$ est $f'(x)$ = ___.",
+            "options": ["$(3\\cos x)e^{3\\sin x}$","$(-3\\cos x)e^{3\\sin x}$","$(3\\sin x)e^{3\\sin x}$","$e^{3\\sin x}$"],
             "correctAnswerIndex": 0,
-            "explanation": "$(e^u)' = u'e^u$ avec $u = 2\\cos x$ et $u' = -2\\sin x$."
+            "explanation": "$(e^u)' = u'e^u$ avec $u = 3\\sin x$ et $u' = 3\\cos x$."
           }
         },
         {
@@ -992,10 +952,10 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p04_q2",
           "type": "fill_words",
-          "prompt": "Sur $\\mathbb{R}$, la dérivée de $f(x) = e^{2\\cos x}$ est $f'(x)$ = ___.",
-          "options": ["$(-2\\sin x)e^{2\\cos x}$","$(2\\sin x)e^{2\\cos x}$","$(-2\\cos x)e^{2\\cos x}$","$e^{2\\cos x}$"],
+          "prompt": "Sur $\\mathbb{R}$, la dérivée de $f(x) = e^{3\\sin x}$ est $f'(x)$ = ___.",
+          "options": ["$(3\\cos x)e^{3\\sin x}$","$(-3\\cos x)e^{3\\sin x}$","$(3\\sin x)e^{3\\sin x}$","$e^{3\\sin x}$"],
           "correctAnswerIndex": 0,
-          "explanation": "$(e^u)' = u'e^u$ avec $u = 2\\cos x$ et $u' = -2\\sin x$."
+          "explanation": "$(e^u)' = u'e^u$ avec $u = 3\\sin x$ et $u' = 3\\cos x$."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p04_q3",
@@ -1105,10 +1065,10 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p05_q1",
             "type": "fill_words",
-            "prompt": "À l'aide de l'exponentielle népérienne, le nombre $5^x$ s'écrit ___.",
-            "options": ["$e^{x\\ln 5}$","$e^{5\\ln x}$","$\\ln(5x)$","$e^{\\ln 5}$"],
+            "prompt": "À l'aide de l'exponentielle népérienne, le nombre $(0{,}5)^x$ s'écrit ___.",
+            "options": ["$e^{-x\\ln 2}$","$e^{x\\ln 2}$","$e^{0{,}5\\ln x}$","$-e^{x\\ln 2}$"],
             "correctAnswerIndex": 0,
-            "explanation": "Pour $a > 0$, $a^x = e^{x\\ln a}$."
+            "explanation": "$(0{,}5)^x = e^{x\\ln 0{,}5}$ et $\\ln 0{,}5 = \\ln\\frac{1}{2} = -\\ln 2$ : $(0{,}5)^x = e^{-x\\ln 2}$."
           }
         },
         {
@@ -1142,10 +1102,10 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p05_q3",
             "type": "fill_words",
-            "prompt": "L'équation $2^{x-9} = 8^{3x+1}$ a pour solution $x$ = ___.",
-            "options": ["$-\\frac{3}{2}$","$\\frac{3}{2}$","$-3$","$3$"],
+            "prompt": "L'équation $3^{x+4} = 9^{x-1}$ a pour solution $x$ = ___.",
+            "options": ["$6$","$-6$","$2$","$5$"],
             "correctAnswerIndex": 0,
-            "explanation": "$8^{3x+1} = 2^{9x+3}$, donc $x - 9 = 9x + 3$ et $x = -\\frac{12}{8} = -\\frac{3}{2}$."
+            "explanation": "$9^{x-1} = 3^{2(x-1)}$, donc $x + 4 = 2x - 2$ et $x = 6$."
           }
         },
         {
@@ -1158,15 +1118,10 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p05_q4",
             "type": "mcq",
-            "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $(0{,}7)^{-x} < (0{,}7)^{-5x+1}$ ?",
-            "options": [
-              "$\\left]\\frac{1}{4} ; +\\infty\\right[$",
-              "$\\left]-\\infty ; \\frac{1}{4}\\right[$",
-              "$\\left]\\frac{1}{4} ; +\\infty\\right]$",
-              "$\\left[-\\frac{1}{4} ; +\\infty\\right[$"
-            ],
+            "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $(0{,}4)^{2x} > (0{,}4)^{x+3}$ ?",
+            "options": ["$]-\\infty ; 3[$","$]3 ; +\\infty[$","$]-\\infty ; 3]$","$]-3 ; +\\infty[$"],
             "correctAnswerIndex": 0,
-            "explanation": "Comme $0 < 0{,}7 < 1$, l'inégalité s'inverse : $-x > -5x + 1$, soit $x > \\frac{1}{4}$."
+            "explanation": "Comme $0 < 0{,}4 < 1$, la fonction $x \\mapsto (0{,}4)^x$ est décroissante : l'inégalité s'inverse, $2x < x + 3$, soit $x < 3$."
           }
         },
         {
@@ -1243,10 +1198,10 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p05_q1",
           "type": "fill_words",
-          "prompt": "À l'aide de l'exponentielle népérienne, le nombre $5^x$ s'écrit ___.",
-          "options": ["$e^{x\\ln 5}$","$e^{5\\ln x}$","$\\ln(5x)$","$e^{\\ln 5}$"],
+          "prompt": "À l'aide de l'exponentielle népérienne, le nombre $(0{,}5)^x$ s'écrit ___.",
+          "options": ["$e^{-x\\ln 2}$","$e^{x\\ln 2}$","$e^{0{,}5\\ln x}$","$-e^{x\\ln 2}$"],
           "correctAnswerIndex": 0,
-          "explanation": "Pour $a > 0$, $a^x = e^{x\\ln a}$."
+          "explanation": "$(0{,}5)^x = e^{x\\ln 0{,}5}$ et $\\ln 0{,}5 = \\ln\\frac{1}{2} = -\\ln 2$ : $(0{,}5)^x = e^{-x\\ln 2}$."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p05_q2",
@@ -1264,23 +1219,18 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p05_q3",
           "type": "fill_words",
-          "prompt": "L'équation $2^{x-9} = 8^{3x+1}$ a pour solution $x$ = ___.",
-          "options": ["$-\\frac{3}{2}$","$\\frac{3}{2}$","$-3$","$3$"],
+          "prompt": "L'équation $3^{x+4} = 9^{x-1}$ a pour solution $x$ = ___.",
+          "options": ["$6$","$-6$","$2$","$5$"],
           "correctAnswerIndex": 0,
-          "explanation": "$8^{3x+1} = 2^{9x+3}$, donc $x - 9 = 9x + 3$ et $x = -\\frac{12}{8} = -\\frac{3}{2}$."
+          "explanation": "$9^{x-1} = 3^{2(x-1)}$, donc $x + 4 = 2x - 2$ et $x = 6$."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p05_q4",
           "type": "mcq",
-          "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $(0{,}7)^{-x} < (0{,}7)^{-5x+1}$ ?",
-          "options": [
-            "$\\left]\\frac{1}{4} ; +\\infty\\right[$",
-            "$\\left]-\\infty ; \\frac{1}{4}\\right[$",
-            "$\\left]\\frac{1}{4} ; +\\infty\\right]$",
-            "$\\left[-\\frac{1}{4} ; +\\infty\\right[$"
-          ],
+          "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $(0{,}4)^{2x} > (0{,}4)^{x+3}$ ?",
+          "options": ["$]-\\infty ; 3[$","$]3 ; +\\infty[$","$]-\\infty ; 3]$","$]-3 ; +\\infty[$"],
           "correctAnswerIndex": 0,
-          "explanation": "Comme $0 < 0{,}7 < 1$, l'inégalité s'inverse : $-x > -5x + 1$, soit $x > \\frac{1}{4}$."
+          "explanation": "Comme $0 < 0{,}4 < 1$, la fonction $x \\mapsto (0{,}4)^x$ est décroissante : l'inégalité s'inverse, $2x < x + 3$, soit $x < 3$."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p05_q5",
@@ -1375,10 +1325,10 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p06_q2",
             "type": "fill_words",
-            "prompt": "Avec $P(t) = 1 - e^{-0{,}21t}$, pour que $90\\%$ de la population soit au courant, il faut ___ jours de publicité.",
-            "options": ["$11$","$7$","$21$","$90$"],
+            "prompt": "La proportion de la population au courant d'une offre après $t$ jours est $P(t) = 1 - e^{-0{,}3t}$. Pour que $95\\%$ de la population soit au courant, il faut ___ jours de publicité.",
+            "options": ["$10$","$9$","$20$","$95$"],
             "correctAnswerIndex": 0,
-            "explanation": "$e^{-0{,}21t} \\leq 0{,}1$ donne $t \\geq \\frac{\\ln 10}{0{,}21} \\approx 10{,}96$, soit $11$ jours."
+            "explanation": "$P(t) \\geq 0{,}95$ donne $e^{-0{,}3t} \\leq 0{,}05$, soit $t \\geq \\frac{\\ln 20}{0{,}3} \\approx 9{,}99$ : il faut $10$ jours."
           }
         },
         {
@@ -1407,15 +1357,10 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l07_exponentielle_p06_q4",
             "type": "mcq",
-            "prompt": "Au bout de combien d'années la population (modélisée par $10200e^{0{,}5n}$) dépassera-t-elle $20000$ habitants ?",
-            "options": [
-              "Dès la $1$ère année",
-              "Dès la $2$ème année",
-              "Dès la $5$ème année",
-              "Dès la $10$ème année"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "$10200e^{0{,}5n} > 20000$ donne $n > 2\\ln\\left(\\frac{200}{102}\\right) \\approx 1{,}35$ : c'est dès la $2$ème année."
+            "prompt": "Une population de $8000$ habitants évolue suivant $8000e^{0{,}2n}$, où $n$ est le nombre d'années. Au bout de combien d'années dépassera-t-elle $20000$ habitants ?",
+            "options": ["Dès la $1$ère année","Dès la $3$ème année","Dès la $5$ème année","Dès la $10$ème année"],
+            "correctAnswerIndex": 2,
+            "explanation": "$8000e^{0{,}2n} > 20000$ donne $e^{0{,}2n} > 2{,}5$, soit $n > 5\\ln(2{,}5) \\approx 4{,}58$ : c'est dès la $5$ème année."
           }
         },
         {
@@ -1505,10 +1450,10 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p06_q2",
           "type": "fill_words",
-          "prompt": "Avec $P(t) = 1 - e^{-0{,}21t}$, pour que $90\\%$ de la population soit au courant, il faut ___ jours de publicité.",
-          "options": ["$11$","$7$","$21$","$90$"],
+          "prompt": "La proportion de la population au courant d'une offre après $t$ jours est $P(t) = 1 - e^{-0{,}3t}$. Pour que $95\\%$ de la population soit au courant, il faut ___ jours de publicité.",
+          "options": ["$10$","$9$","$20$","$95$"],
           "correctAnswerIndex": 0,
-          "explanation": "$e^{-0{,}21t} \\leq 0{,}1$ donne $t \\geq \\frac{\\ln 10}{0{,}21} \\approx 10{,}96$, soit $11$ jours."
+          "explanation": "$P(t) \\geq 0{,}95$ donne $e^{-0{,}3t} \\leq 0{,}05$, soit $t \\geq \\frac{\\ln 20}{0{,}3} \\approx 9{,}99$ : il faut $10$ jours."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p06_q3",
@@ -1521,15 +1466,10 @@ export const MATHS_TLE_CD_L07_EXPONENTIELLE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p06_q4",
           "type": "mcq",
-          "prompt": "Au bout de combien d'années la population (modélisée par $10200e^{0{,}5n}$) dépassera-t-elle $20000$ habitants ?",
-          "options": [
-            "Dès la $1$ère année",
-            "Dès la $2$ème année",
-            "Dès la $5$ème année",
-            "Dès la $10$ème année"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "$10200e^{0{,}5n} > 20000$ donne $n > 2\\ln\\left(\\frac{200}{102}\\right) \\approx 1{,}35$ : c'est dès la $2$ème année."
+          "prompt": "Une population de $8000$ habitants évolue suivant $8000e^{0{,}2n}$, où $n$ est le nombre d'années. Au bout de combien d'années dépassera-t-elle $20000$ habitants ?",
+          "options": ["Dès la $1$ère année","Dès la $3$ème année","Dès la $5$ème année","Dès la $10$ème année"],
+          "correctAnswerIndex": 2,
+          "explanation": "$8000e^{0{,}2n} > 20000$ donne $e^{0{,}2n} > 2{,}5$, soit $n > 5\\ln(2{,}5) \\approx 4{,}58$ : c'est dès la $5$ème année."
         },
         {
           "id": "terminale_c_maths_numerique_l07_exponentielle_p06_q5",

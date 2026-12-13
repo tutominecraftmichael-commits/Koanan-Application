@@ -138,15 +138,10 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_chimie_l06_ph_p01_q5",
             "type": "mcq",
-            "prompt": "À 60 °C, le produit ionique de l'eau vaut :",
-            "options": [
-              "9,6 × 10⁻¹⁴",
-              "Exactement 10⁻¹⁴, comme à 25 °C",
-              "10⁻¹²",
-              "1"
-            ],
+            "prompt": "À 60 °C, le produit ionique de l'eau vaut Ke = 9,6 × 10⁻¹⁴. Dans l'eau pure à cette température, [H₃O⁺] = [OH⁻] vaut environ :",
+            "options": ["3,1 × 10⁻⁷ mol/L","10⁻⁷ mol/L","9,6 × 10⁻¹⁴ mol/L","4,8 × 10⁻¹⁴ mol/L"],
             "correctAnswerIndex": 0,
-            "explanation": "Ke dépend de la température : il vaut 10⁻¹⁴ à 25 °C mais 9,6 × 10⁻¹⁴ à 60 °C."
+            "explanation": "Dans l'eau pure, [H₃O⁺] = [OH⁻], donc [H₃O⁺]² = Ke et [H₃O⁺] = √(9,6 × 10⁻¹⁴) ≈ 3,1 × 10⁻⁷ mol/L : le pH neutre vaut environ 6,5 à 60 °C, et non 7."
           }
         },
         {
@@ -255,15 +250,10 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
         {
           "id": "terminale_c_chimie_l06_ph_p01_q5",
           "type": "mcq",
-          "prompt": "À 60 °C, le produit ionique de l'eau vaut :",
-          "options": [
-            "9,6 × 10⁻¹⁴",
-            "Exactement 10⁻¹⁴, comme à 25 °C",
-            "10⁻¹²",
-            "1"
-          ],
+          "prompt": "À 60 °C, le produit ionique de l'eau vaut Ke = 9,6 × 10⁻¹⁴. Dans l'eau pure à cette température, [H₃O⁺] = [OH⁻] vaut environ :",
+          "options": ["3,1 × 10⁻⁷ mol/L","10⁻⁷ mol/L","9,6 × 10⁻¹⁴ mol/L","4,8 × 10⁻¹⁴ mol/L"],
           "correctAnswerIndex": 0,
-          "explanation": "Ke dépend de la température : il vaut 10⁻¹⁴ à 25 °C mais 9,6 × 10⁻¹⁴ à 60 °C."
+          "explanation": "Dans l'eau pure, [H₃O⁺] = [OH⁻], donc [H₃O⁺]² = Ke et [H₃O⁺] = √(9,6 × 10⁻¹⁴) ≈ 3,1 × 10⁻⁷ mol/L : le pH neutre vaut environ 6,5 à 60 °C, et non 7."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p01_q6",
@@ -1273,15 +1263,10 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_chimie_l06_ph_p05_q5",
             "type": "mcq",
-            "prompt": "La quantité d'ions hydronium dans 100 mL de jus de citron (pH = 2,3) vaut environ :",
-            "options": [
-              "5,01 × 10⁻⁴ mol",
-              "5,01 × 10⁻³ mol",
-              "5,01 × 10⁻² mol",
-              "2,3 mol"
-            ],
+            "prompt": "Un soda a un pH de 3,0 à 25 °C. La quantité d'ions hydronium dans une canette de 200 mL vaut :",
+            "options": ["2 × 10⁻⁴ mol","10⁻³ mol","2 × 10⁻³ mol","3 mol"],
             "correctAnswerIndex": 0,
-            "explanation": "n = [H₃O⁺] × V = 5,01 × 10⁻³ × 0,100 ≈ 5,01 × 10⁻⁴ mol."
+            "explanation": "[H₃O⁺] = 10⁻³ mol/L, donc n = [H₃O⁺] × V = 10⁻³ × 0,200 = 2 × 10⁻⁴ mol."
           }
         },
         {
@@ -1390,15 +1375,10 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
         {
           "id": "terminale_c_chimie_l06_ph_p05_q5",
           "type": "mcq",
-          "prompt": "La quantité d'ions hydronium dans 100 mL de jus de citron (pH = 2,3) vaut environ :",
-          "options": [
-            "5,01 × 10⁻⁴ mol",
-            "5,01 × 10⁻³ mol",
-            "5,01 × 10⁻² mol",
-            "2,3 mol"
-          ],
+          "prompt": "Un soda a un pH de 3,0 à 25 °C. La quantité d'ions hydronium dans une canette de 200 mL vaut :",
+          "options": ["2 × 10⁻⁴ mol","10⁻³ mol","2 × 10⁻³ mol","3 mol"],
           "correctAnswerIndex": 0,
-          "explanation": "n = [H₃O⁺] × V = 5,01 × 10⁻³ × 0,100 ≈ 5,01 × 10⁻⁴ mol."
+          "explanation": "[H₃O⁺] = 10⁻³ mol/L, donc n = [H₃O⁺] × V = 10⁻³ × 0,200 = 2 × 10⁻⁴ mol."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p05_q6",
@@ -1539,15 +1519,10 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_chimie_l06_ph_p06_q4",
             "type": "mcq",
-            "prompt": "On mélange une solution de CaCl₂ qui apporte 0,182 mol d'ions Cl⁻ et une solution de KCl qui en apporte 0,403 mol ; le volume total est 1,1 L. La concentration totale en ions chlorure vaut environ :",
-            "options": [
-              "0,455 mol/L",
-              "0,576 mol/L",
-              "1,03 mol/L",
-              "0,53 mol/L"
-            ],
+            "prompt": "On mélange une solution de MgCl₂ qui apporte 0,24 mol d'ions Cl⁻ et une solution de NaCl qui en apporte 0,36 mol ; le volume total est 1,5 L. La concentration totale en ions chlorure vaut :",
+            "options": ["0,16 mol/L","0,24 mol/L","0,90 mol/L","0,40 mol/L"],
             "correctAnswerIndex": 3,
-            "explanation": "On additionne les quantités de Cl⁻ des deux solutions avant de diviser par le volume total : 0,585/1,1 ≈ 0,53 mol/L."
+            "explanation": "On additionne les quantités de Cl⁻ des deux solutions avant de diviser par le volume total : (0,24 + 0,36)/1,5 = 0,60/1,5 = 0,40 mol/L."
           }
         },
         {
@@ -1581,14 +1556,10 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_chimie_l06_ph_p06_q6",
             "type": "fill_words",
-            "prompt": "Dans une solution de FeCl₂ à 1 mol/L, la concentration des ions chlorure vaut ___.",
-            "options": [
-              "2 mol/L",
-              "1 mol/L",
-              "0,5 mol/L"
-            ],
+            "prompt": "Dans une solution de chlorure d'aluminium AlCl₃ à 0,2 mol/L, la concentration des ions chlorure vaut ___.",
+            "options": ["0,6 mol/L","0,2 mol/L","0,067 mol/L"],
             "correctAnswerIndex": 0,
-            "explanation": "FeCl₂ → Fe²⁺ + 2 Cl⁻."
+            "explanation": "AlCl₃ → Al³⁺ + 3 Cl⁻ : [Cl⁻] = 3 × 0,2 = 0,6 mol/L."
           }
         },
         {
@@ -1664,15 +1635,10 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
         {
           "id": "terminale_c_chimie_l06_ph_p06_q4",
           "type": "mcq",
-          "prompt": "On mélange une solution de CaCl₂ qui apporte 0,182 mol d'ions Cl⁻ et une solution de KCl qui en apporte 0,403 mol ; le volume total est 1,1 L. La concentration totale en ions chlorure vaut environ :",
-          "options": [
-            "0,455 mol/L",
-            "0,576 mol/L",
-            "1,03 mol/L",
-            "0,53 mol/L"
-          ],
+          "prompt": "On mélange une solution de MgCl₂ qui apporte 0,24 mol d'ions Cl⁻ et une solution de NaCl qui en apporte 0,36 mol ; le volume total est 1,5 L. La concentration totale en ions chlorure vaut :",
+          "options": ["0,16 mol/L","0,24 mol/L","0,90 mol/L","0,40 mol/L"],
           "correctAnswerIndex": 3,
-          "explanation": "On additionne les quantités de Cl⁻ des deux solutions avant de diviser par le volume total : 0,585/1,1 ≈ 0,53 mol/L."
+          "explanation": "On additionne les quantités de Cl⁻ des deux solutions avant de diviser par le volume total : (0,24 + 0,36)/1,5 = 0,60/1,5 = 0,40 mol/L."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p06_q5",
@@ -1690,14 +1656,10 @@ export const CHIMIE_TLE_CD_L06_PH: CurriculumChapter = {
         {
           "id": "terminale_c_chimie_l06_ph_p06_q6",
           "type": "fill_words",
-          "prompt": "Dans une solution de FeCl₂ à 1 mol/L, la concentration des ions chlorure vaut ___.",
-          "options": [
-            "2 mol/L",
-            "1 mol/L",
-            "0,5 mol/L"
-          ],
+          "prompt": "Dans une solution de chlorure d'aluminium AlCl₃ à 0,2 mol/L, la concentration des ions chlorure vaut ___.",
+          "options": ["0,6 mol/L","0,2 mol/L","0,067 mol/L"],
           "correctAnswerIndex": 0,
-          "explanation": "FeCl₂ → Fe²⁺ + 2 Cl⁻."
+          "explanation": "AlCl₃ → Al³⁺ + 3 Cl⁻ : [Cl⁻] = 3 × 0,2 = 0,6 mol/L."
         },
         {
           "id": "terminale_c_chimie_l06_ph_p06_relier",

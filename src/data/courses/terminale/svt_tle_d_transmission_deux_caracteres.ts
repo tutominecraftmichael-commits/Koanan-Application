@@ -926,14 +926,10 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_d_svt_l12_transmission_deux_caracteres_p04_q2",
             "type": "fill_words",
-            "prompt": "La F1 des pois produit quatre types de gamètes, chacun à ___ pour cent.",
-            "options": [
-              "25",
-              "50",
-              "100"
-            ],
+            "prompt": "Une F1 de pois double hétérozygote à gènes indépendants produit quatre types de gamètes en proportions égales. Sur 800 gamètes, chaque type en compte environ ___.",
+            "options": ["200","400","100"],
             "correctAnswerIndex": 0,
-            "explanation": "4 types équiprobables : 100 ÷ 4 = 25 %."
+            "explanation": "4 types équiprobables, soit 25 % chacun : 800 ÷ 4 = 200."
           }
         },
         {
@@ -1067,14 +1063,10 @@ export const SVT_TLE_D_L12_TRANSMISSION_DEUX_CARACTERES: CurriculumChapter = {
         {
           "id": "terminale_d_svt_l12_transmission_deux_caracteres_p04_q2",
           "type": "fill_words",
-          "prompt": "La F1 des pois produit quatre types de gamètes, chacun à ___ pour cent.",
-          "options": [
-            "25",
-            "50",
-            "100"
-          ],
+          "prompt": "Une F1 de pois double hétérozygote à gènes indépendants produit quatre types de gamètes en proportions égales. Sur 800 gamètes, chaque type en compte environ ___.",
+          "options": ["200","400","100"],
           "correctAnswerIndex": 0,
-          "explanation": "4 types équiprobables : 100 ÷ 4 = 25 %."
+          "explanation": "4 types équiprobables, soit 25 % chacun : 800 ÷ 4 = 200."
         },
         {
           "id": "terminale_d_svt_l12_transmission_deux_caracteres_p04_q3",

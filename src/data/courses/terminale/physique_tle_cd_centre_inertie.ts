@@ -1002,15 +1002,10 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l02_centre_inertie_p04_q6",
             "type": "mcq",
-            "prompt": "Un mobile part du repos en haut d'un banc de 2 m incliné à 30° et glisse sans frottement (g = 10 m/s²). Sa vitesse au point B, en bas du banc, vaut environ :",
-            "options": [
-              "2,2 m/s",
-              "4,5 m/s",
-              "10 m/s",
-              "20 m/s"
-            ],
+            "prompt": "Un mobile part du repos en haut d'un banc de 5 m incliné à 30° et glisse sans frottement (g = 10 m/s²). Sa vitesse en bas du banc vaut environ :",
+            "options": ["3,5 m/s","7,1 m/s","10 m/s","50 m/s"],
             "correctAnswerIndex": 1,
-            "explanation": "VB = √(2 × 10 × 2 × 0,5) = √20 ≈ 4,5 m/s."
+            "explanation": "Théorème de l'énergie cinétique : ½mV² = mgl·sinθ, donc V = √(2 × 10 × 5 × 0,5) = √50 ≈ 7,1 m/s."
           }
         },
         {
@@ -1111,15 +1106,10 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l02_centre_inertie_p04_q6",
           "type": "mcq",
-          "prompt": "Un mobile part du repos en haut d'un banc de 2 m incliné à 30° et glisse sans frottement (g = 10 m/s²). Sa vitesse au point B, en bas du banc, vaut environ :",
-          "options": [
-            "2,2 m/s",
-            "4,5 m/s",
-            "10 m/s",
-            "20 m/s"
-          ],
+          "prompt": "Un mobile part du repos en haut d'un banc de 5 m incliné à 30° et glisse sans frottement (g = 10 m/s²). Sa vitesse en bas du banc vaut environ :",
+          "options": ["3,5 m/s","7,1 m/s","10 m/s","50 m/s"],
           "correctAnswerIndex": 1,
-          "explanation": "VB = √(2 × 10 × 2 × 0,5) = √20 ≈ 4,5 m/s."
+          "explanation": "Théorème de l'énergie cinétique : ½mV² = mgl·sinθ, donc V = √(2 × 10 × 5 × 0,5) = √50 ≈ 7,1 m/s."
         },
         {
           "id": "terminale_c_physique_l02_centre_inertie_p04_relier",
@@ -1206,14 +1196,10 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l02_centre_inertie_p05_q2",
             "type": "fill_words",
-            "prompt": "Un véhicule part du repos et atteint 15 m/s après 500 m en mouvement uniformément varié : son accélération vaut ___ m/s².",
-            "options": [
-              "0,225",
-              "0,45",
-              "3,35"
-            ],
+            "prompt": "Un véhicule part du repos et atteint 20 m/s après 400 m en mouvement uniformément varié : son accélération vaut ___ m/s².",
+            "options": ["0,5","1","0,05"],
             "correctAnswerIndex": 0,
-            "explanation": "v² = 2·a·d, donc a = 225 / 1 000 = 0,225 m/s²."
+            "explanation": "Δv² = 2·a·Δx, donc a = 20² / (2 × 400) = 400 / 800 = 0,5 m/s²."
           }
         },
         {
@@ -1247,15 +1233,10 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l02_centre_inertie_p05_q4",
             "type": "mcq",
-            "prompt": "Un véhicule de 800 kg descend une côte inclinée de 20° avec une accélération de 0,225 m/s² (g = 9,8 m/s²). La résultante des forces de frottement vaut environ :",
-            "options": [
-              "250 N",
-              "25 N",
-              "800 N",
-              "2501,4 N"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "f = 800 × (9,8 × sin 20° − 0,225) = 800 × (3,352 − 0,225) ≈ 2501,4 N."
+            "prompt": "Un véhicule de 1 000 kg descend une côte inclinée de 10° avec une accélération de 0,5 m/s² (g = 9,8 m/s²). La résultante des forces de frottement vaut environ :",
+            "options": ["1 202 N","1 702 N","500 N","120 N"],
+            "correctAnswerIndex": 0,
+            "explanation": "f = m(g·sinα − ax) = 1 000 × (9,8 × sin 10° − 0,5) = 1 000 × (1,702 − 0,5) ≈ 1 202 N."
           }
         },
         {
@@ -1289,14 +1270,10 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l02_centre_inertie_p05_q6",
             "type": "fill_words",
-            "prompt": "Un véhicule de 800 kg roule à 15 m/s sur un sol horizontal, freiné seulement par 2 501,4 N de frottements : il s’arrête après environ ___.",
-            "options": [
-              "36 m",
-              "500 m",
-              "15 m"
-            ],
+            "prompt": "Un véhicule de 1 000 kg roule à 20 m/s sur un sol horizontal, freiné seulement par 1 202 N de frottements : il s’arrête après environ ___.",
+            "options": ["166 m","400 m","20 m"],
             "correctAnswerIndex": 0,
-            "explanation": "½ × 800 × 15² = 90 000 J ; 90 000 / 2 501,4 ≈ 36 m."
+            "explanation": "TEC : 0 − ½m·v² = −f·d. ½ × 1 000 × 20² = 200 000 J ; d = 200 000 / 1 202 ≈ 166 m."
           }
         },
         {
@@ -1347,14 +1324,10 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l02_centre_inertie_p05_q2",
           "type": "fill_words",
-          "prompt": "Un véhicule part du repos et atteint 15 m/s après 500 m en mouvement uniformément varié : son accélération vaut ___ m/s².",
-          "options": [
-            "0,225",
-            "0,45",
-            "3,35"
-          ],
+          "prompt": "Un véhicule part du repos et atteint 20 m/s après 400 m en mouvement uniformément varié : son accélération vaut ___ m/s².",
+          "options": ["0,5","1","0,05"],
           "correctAnswerIndex": 0,
-          "explanation": "v² = 2·a·d, donc a = 225 / 1 000 = 0,225 m/s²."
+          "explanation": "Δv² = 2·a·Δx, donc a = 20² / (2 × 400) = 400 / 800 = 0,5 m/s²."
         },
         {
           "id": "terminale_c_physique_l02_centre_inertie_p05_q3",
@@ -1372,15 +1345,10 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l02_centre_inertie_p05_q4",
           "type": "mcq",
-          "prompt": "Un véhicule de 800 kg descend une côte inclinée de 20° avec une accélération de 0,225 m/s² (g = 9,8 m/s²). La résultante des forces de frottement vaut environ :",
-          "options": [
-            "250 N",
-            "25 N",
-            "800 N",
-            "2501,4 N"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "f = 800 × (9,8 × sin 20° − 0,225) = 800 × (3,352 − 0,225) ≈ 2501,4 N."
+          "prompt": "Un véhicule de 1 000 kg descend une côte inclinée de 10° avec une accélération de 0,5 m/s² (g = 9,8 m/s²). La résultante des forces de frottement vaut environ :",
+          "options": ["1 202 N","1 702 N","500 N","120 N"],
+          "correctAnswerIndex": 0,
+          "explanation": "f = m(g·sinα − ax) = 1 000 × (9,8 × sin 10° − 0,5) = 1 000 × (1,702 − 0,5) ≈ 1 202 N."
         },
         {
           "id": "terminale_c_physique_l02_centre_inertie_p05_q5",
@@ -1398,14 +1366,10 @@ export const PHYSIQUE_TLE_CD_L02_CENTRE_INERTIE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l02_centre_inertie_p05_q6",
           "type": "fill_words",
-          "prompt": "Un véhicule de 800 kg roule à 15 m/s sur un sol horizontal, freiné seulement par 2 501,4 N de frottements : il s’arrête après environ ___.",
-          "options": [
-            "36 m",
-            "500 m",
-            "15 m"
-          ],
+          "prompt": "Un véhicule de 1 000 kg roule à 20 m/s sur un sol horizontal, freiné seulement par 1 202 N de frottements : il s’arrête après environ ___.",
+          "options": ["166 m","400 m","20 m"],
           "correctAnswerIndex": 0,
-          "explanation": "½ × 800 × 15² = 90 000 J ; 90 000 / 2 501,4 ≈ 36 m."
+          "explanation": "TEC : 0 − ½m·v² = −f·d. ½ × 1 000 × 20² = 200 000 J ; d = 200 000 / 1 202 ≈ 166 m."
         },
         {
           "id": "terminale_c_physique_l02_centre_inertie_p05_relier",

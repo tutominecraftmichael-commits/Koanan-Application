@@ -129,15 +129,10 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p01_q5",
             "type": "mcq",
-            "prompt": "Que vaut $\\lim_{x \\to -1} (-13)$ ?",
-            "options": [
-              "$13$",
-              "$-1$",
-              "$-13$",
-              "$0$"
-            ],
+            "prompt": "Que vaut $\\lim_{x \\to 4} (-7)$ ?",
+            "options": ["$7$","$4$","$-7$","$0$"],
             "correctAnswerIndex": 2,
-            "explanation": "La limite d'une constante $k$ est la constante $k$ elle-même, ici $-13$."
+            "explanation": "La limite d'une constante $k$ est la constante $k$ elle-même, quel que soit le point : ici $-7$."
           }
         },
         {
@@ -235,15 +230,10 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p01_q5",
           "type": "mcq",
-          "prompt": "Que vaut $\\lim_{x \\to -1} (-13)$ ?",
-          "options": [
-            "$13$",
-            "$-1$",
-            "$-13$",
-            "$0$"
-          ],
+          "prompt": "Que vaut $\\lim_{x \\to 4} (-7)$ ?",
+          "options": ["$7$","$4$","$-7$","$0$"],
           "correctAnswerIndex": 2,
-          "explanation": "La limite d'une constante $k$ est la constante $k$ elle-même, ici $-13$."
+          "explanation": "La limite d'une constante $k$ est la constante $k$ elle-même, quel que soit le point : ici $-7$."
         },
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p01_q6",
@@ -588,15 +578,10 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p03_q1",
             "type": "mcq",
-            "prompt": "Quel est l'ensemble de définition de $f(x) = \\frac{1}{x - 1}$ ?",
-            "options": [
-              "$]-\\infty ; 1[ \\cup ]1 ; +\\infty[$",
-              "$\\mathbb{R}$",
-              "$\\{1\\}$",
-              "$]0 ; +\\infty[$"
-            ],
+            "prompt": "Quel est l'ensemble de définition de $f(x) = \\frac{3}{x + 4}$ ?",
+            "options": ["$]-\\infty ; -4[ \\cup ]-4 ; +\\infty[$","$\\mathbb{R}$","$\\{-4\\}$","$]-4 ; +\\infty[$"],
             "correctAnswerIndex": 0,
-            "explanation": "Le dénominateur $x - 1$ s'annule en $1$ : il faut exclure $1$ de $\\mathbb{R}$."
+            "explanation": "Le dénominateur $x + 4$ s'annule en $-4$ : il faut exclure $-4$ de $\\mathbb{R}$."
           }
         },
         {
@@ -726,15 +711,10 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p03_q1",
           "type": "mcq",
-          "prompt": "Quel est l'ensemble de définition de $f(x) = \\frac{1}{x - 1}$ ?",
-          "options": [
-            "$]-\\infty ; 1[ \\cup ]1 ; +\\infty[$",
-            "$\\mathbb{R}$",
-            "$\\{1\\}$",
-            "$]0 ; +\\infty[$"
-          ],
+          "prompt": "Quel est l'ensemble de définition de $f(x) = \\frac{3}{x + 4}$ ?",
+          "options": ["$]-\\infty ; -4[ \\cup ]-4 ; +\\infty[$","$\\mathbb{R}$","$\\{-4\\}$","$]-4 ; +\\infty[$"],
           "correctAnswerIndex": 0,
-          "explanation": "Le dénominateur $x - 1$ s'annule en $1$ : il faut exclure $1$ de $\\mathbb{R}$."
+          "explanation": "Le dénominateur $x + 4$ s'annule en $-4$ : il faut exclure $-4$ de $\\mathbb{R}$."
         },
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p03_q2",
@@ -1697,15 +1677,10 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p07_q3",
             "type": "mcq",
-            "prompt": "Selon la leçon, $f(x_0)$ est un extremum relatif si et seulement si :",
-            "options": [
-              "$f'$ est positive en $x_0$",
-              "$f'$ s'annule en $x_0$ en changeant de signe",
-              "$f(x_0) = 0$",
-              "$f'$ s'annule en $x_0$ sans condition de signe"
-            ],
+            "prompt": "Une fonction $f$ vérifie $f'(2) = 0$, avec $f'$ négative sur $]-\\infty ; 2[$ et positive sur $]2 ; +\\infty[$. Que peut-on dire de $f(2)$ ?",
+            "options": ["$f(2)$ est un maximum relatif de $f$","$f(2)$ est un minimum relatif de $f$","$f(2)$ n'est pas un extremum","$f(2) = 0$"],
             "correctAnswerIndex": 1,
-            "explanation": "C'est la propriété admise de la leçon : annulation de la dérivée avec changement de signe."
+            "explanation": "$f'$ s'annule en $2$ en changeant de signe : c'est un extremum relatif. Elle passe du négatif au positif, $f$ décroît puis croît : $f(2)$ est un minimum relatif."
           }
         },
         {
@@ -1718,15 +1693,10 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p07_q4",
             "type": "mcq",
-            "prompt": "Sur quel intervalle la dérivée $f'(x) = \\frac{(x - 1)(x + 1)}{x^2}$ est-elle positive ?",
-            "options": [
-              "Sur $]0 ; 1[$",
-              "Sur $]-1 ; 0[$",
-              "Sur $]1 ; +\\infty[$",
-              "Sur aucun intervalle"
-            ],
+            "prompt": "Sur quel intervalle la dérivée $f'(x) = \\frac{(x - 2)(x + 3)}{x^2}$ est-elle positive ?",
+            "options": ["Sur $]0 ; 2[$","Sur $]-3 ; 0[$","Sur $]2 ; +\\infty[$","Sur aucun intervalle"],
             "correctAnswerIndex": 2,
-            "explanation": "Pour $x > 1$, les deux facteurs $x - 1$ et $x + 1$ sont positifs, donc $f'$ est positive sur $]1 ; +\\infty[$."
+            "explanation": "$x^2$ est positif hors de $0$. Pour $x > 2$, les deux facteurs $x - 2$ et $x + 3$ sont positifs, donc $f'$ est positive sur $]2 ; +\\infty[$ (et aussi sur $]-\\infty ; -3[$). Entre $-3$ et $2$, les facteurs sont de signes contraires."
           }
         },
         {
@@ -1755,15 +1725,10 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p07_q6",
             "type": "mcq",
-            "prompt": "Pour $f(x) = x - 2 + \\frac{1}{x}$, que vaut le maximum relatif atteint en $-1$ ?",
-            "options": [
-              "$0$",
-              "$-1$",
-              "$4$",
-              "$-4$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "En $-1$ : $-1 - 2 - 1 = -4$. La dérivée passe du positif au négatif : c'est un maximum relatif."
+            "prompt": "Pour $g(x) = x + 1 + \\frac{9}{x}$, $g$ est croissante sur $]-\\infty ; -3[$ puis décroissante sur $]-3 ; 0[$. Que vaut le maximum relatif atteint en $-3$ ?",
+            "options": ["$7$","$-5$","$-3$","$5$"],
+            "correctAnswerIndex": 1,
+            "explanation": "En $-3$ : $-3 + 1 + \\frac{9}{-3} = -3 + 1 - 3 = -5$. La dérivée passe du positif au négatif : c'est un maximum relatif."
           }
         },
         {
@@ -1819,28 +1784,18 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p07_q3",
           "type": "mcq",
-          "prompt": "Selon la leçon, $f(x_0)$ est un extremum relatif si et seulement si :",
-          "options": [
-            "$f'$ est positive en $x_0$",
-            "$f'$ s'annule en $x_0$ en changeant de signe",
-            "$f(x_0) = 0$",
-            "$f'$ s'annule en $x_0$ sans condition de signe"
-          ],
+          "prompt": "Une fonction $f$ vérifie $f'(2) = 0$, avec $f'$ négative sur $]-\\infty ; 2[$ et positive sur $]2 ; +\\infty[$. Que peut-on dire de $f(2)$ ?",
+          "options": ["$f(2)$ est un maximum relatif de $f$","$f(2)$ est un minimum relatif de $f$","$f(2)$ n'est pas un extremum","$f(2) = 0$"],
           "correctAnswerIndex": 1,
-          "explanation": "C'est la propriété admise de la leçon : annulation de la dérivée avec changement de signe."
+          "explanation": "$f'$ s'annule en $2$ en changeant de signe : c'est un extremum relatif. Elle passe du négatif au positif, $f$ décroît puis croît : $f(2)$ est un minimum relatif."
         },
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p07_q4",
           "type": "mcq",
-          "prompt": "Sur quel intervalle la dérivée $f'(x) = \\frac{(x - 1)(x + 1)}{x^2}$ est-elle positive ?",
-          "options": [
-            "Sur $]0 ; 1[$",
-            "Sur $]-1 ; 0[$",
-            "Sur $]1 ; +\\infty[$",
-            "Sur aucun intervalle"
-          ],
+          "prompt": "Sur quel intervalle la dérivée $f'(x) = \\frac{(x - 2)(x + 3)}{x^2}$ est-elle positive ?",
+          "options": ["Sur $]0 ; 2[$","Sur $]-3 ; 0[$","Sur $]2 ; +\\infty[$","Sur aucun intervalle"],
           "correctAnswerIndex": 2,
-          "explanation": "Pour $x > 1$, les deux facteurs $x - 1$ et $x + 1$ sont positifs, donc $f'$ est positive sur $]1 ; +\\infty[$."
+          "explanation": "$x^2$ est positif hors de $0$. Pour $x > 2$, les deux facteurs $x - 2$ et $x + 3$ sont positifs, donc $f'$ est positive sur $]2 ; +\\infty[$ (et aussi sur $]-\\infty ; -3[$). Entre $-3$ et $2$, les facteurs sont de signes contraires."
         },
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p07_q5",
@@ -1853,15 +1808,10 @@ export const MATHS_TLE_A_L01_FONCTIONS: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p07_q6",
           "type": "mcq",
-          "prompt": "Pour $f(x) = x - 2 + \\frac{1}{x}$, que vaut le maximum relatif atteint en $-1$ ?",
-          "options": [
-            "$0$",
-            "$-1$",
-            "$4$",
-            "$-4$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "En $-1$ : $-1 - 2 - 1 = -4$. La dérivée passe du positif au négatif : c'est un maximum relatif."
+          "prompt": "Pour $g(x) = x + 1 + \\frac{9}{x}$, $g$ est croissante sur $]-\\infty ; -3[$ puis décroissante sur $]-3 ; 0[$. Que vaut le maximum relatif atteint en $-3$ ?",
+          "options": ["$7$","$-5$","$-3$","$5$"],
+          "correctAnswerIndex": 1,
+          "explanation": "En $-3$ : $-3 + 1 + \\frac{9}{-3} = -3 + 1 - 3 = -5$. La dérivée passe du positif au négatif : c'est un maximum relatif."
         },
         {
           "id": "terminale_a1_maths_numerique_l01_fonctions_polynomes_rationnelles_p07_relier",

@@ -139,15 +139,10 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p01_q6",
             "type": "mcq",
-            "prompt": "Le nombre $6$ dans le tableau de contingence est l'effectif du couple :",
-            "options": [
-              "$(1 ; 0)$",
-              "$(0 ; 1)$",
-              "$(6 ; 1)$",
-              "$(0 ; 6)$"
-            ],
+            "prompt": "Dans un tableau de contingence, les lignes donnent les valeurs $2$ et $4$ de $X$, les colonnes les valeurs $1$, $3$ et $5$ de $Y$. L'effectif $9$ est sur la ligne de la valeur $4$ de $X$ et dans la colonne de la valeur $3$ de $Y$. C'est l'effectif du couple :",
+            "options": ["$(3 ; 4)$","$(4 ; 3)$","$(9 ; 3)$","$(4 ; 9)$"],
             "correctAnswerIndex": 1,
-            "explanation": "Le $6$ est sur la ligne de la valeur $0$ de $X$ et dans la colonne de la valeur $1$ de $Y$ : c'est l'effectif du couple $(0 ; 1)$."
+            "explanation": "Le couple se lit valeur de $X$ d'abord, valeur de $Y$ ensuite : $(4 ; 3)$. Le couple $(3 ; 4)$ n'existe pas, car $3$ n'est pas une valeur de $X$."
           }
         },
         {
@@ -237,15 +232,10 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p01_q6",
           "type": "mcq",
-          "prompt": "Le nombre $6$ dans le tableau de contingence est l'effectif du couple :",
-          "options": [
-            "$(1 ; 0)$",
-            "$(0 ; 1)$",
-            "$(6 ; 1)$",
-            "$(0 ; 6)$"
-          ],
+          "prompt": "Dans un tableau de contingence, les lignes donnent les valeurs $2$ et $4$ de $X$, les colonnes les valeurs $1$, $3$ et $5$ de $Y$. L'effectif $9$ est sur la ligne de la valeur $4$ de $X$ et dans la colonne de la valeur $3$ de $Y$. C'est l'effectif du couple :",
+          "options": ["$(3 ; 4)$","$(4 ; 3)$","$(9 ; 3)$","$(4 ; 9)$"],
           "correctAnswerIndex": 1,
-          "explanation": "Le $6$ est sur la ligne de la valeur $0$ de $X$ et dans la colonne de la valeur $1$ de $Y$ : c'est l'effectif du couple $(0 ; 1)$."
+          "explanation": "Le couple se lit valeur de $X$ d'abord, valeur de $Y$ ensuite : $(4 ; 3)$. Le couple $(3 ; 4)$ n'existe pas, car $3$ n'est pas une valeur de $X$."
         },
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p01_relier",
@@ -581,15 +571,10 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p03_q2",
             "type": "mcq",
-            "prompt": "Dans le nuage de points de la série des exploitations agricoles, le point d'abscisse $7{,}6$ a pour ordonnée :",
-            "options": [
-              "$54$",
-              "$50$",
-              "$44$",
-              "$40$"
-            ],
+            "prompt": "Une série associe à la superficie (en hectares) le nombre d'exploitations : $3$ ha pour $18$ exploitations, $4{,}5$ ha pour $32$, $6$ ha pour $41$. Quel point du nuage a pour abscisse $4{,}5$ ?",
+            "options": ["$(32 ; 4{,}5)$","$(4{,}5 ; 32)$","$(4{,}5 ; 18)$","$(4{,}5 ; 41)$"],
             "correctAnswerIndex": 1,
-            "explanation": "Dans la série, la superficie $7{,}6$ est associée au nombre d'exploitations $50$ : le point est $(7{,}6 ; 50)$."
+            "explanation": "L'abscisse est la superficie, l'ordonnée le nombre d'exploitations : la superficie $4{,}5$ est associée à $32$, d'où le point $(4{,}5 ; 32)$."
           }
         },
         {
@@ -711,15 +696,10 @@ export const MATHS_TLE_A_L06_STATISTIQUE: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p03_q2",
           "type": "mcq",
-          "prompt": "Dans le nuage de points de la série des exploitations agricoles, le point d'abscisse $7{,}6$ a pour ordonnée :",
-          "options": [
-            "$54$",
-            "$50$",
-            "$44$",
-            "$40$"
-          ],
+          "prompt": "Une série associe à la superficie (en hectares) le nombre d'exploitations : $3$ ha pour $18$ exploitations, $4{,}5$ ha pour $32$, $6$ ha pour $41$. Quel point du nuage a pour abscisse $4{,}5$ ?",
+          "options": ["$(32 ; 4{,}5)$","$(4{,}5 ; 32)$","$(4{,}5 ; 18)$","$(4{,}5 ; 41)$"],
           "correctAnswerIndex": 1,
-          "explanation": "Dans la série, la superficie $7{,}6$ est associée au nombre d'exploitations $50$ : le point est $(7{,}6 ; 50)$."
+          "explanation": "L'abscisse est la superficie, l'ordonnée le nombre d'exploitations : la superficie $4{,}5$ est associée à $32$, d'où le point $(4{,}5 ; 32)$."
         },
         {
           "id": "terminale_a1_maths_statistiques_l06_statistique_deux_variables_p03_q3",

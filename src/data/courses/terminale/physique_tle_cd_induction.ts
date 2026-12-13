@@ -132,15 +132,10 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l09_induction_p01_q5",
             "type": "mcq",
-            "prompt": "Une bobine plate de 50 spires, de rayon 2,5 cm, est placée dans un champ B = 0,02 T ; sa normale fait un angle de 30° avec B⃗. Le flux qui la traverse vaut, en valeur absolue :",
-            "options": [
-              "1,7 × 10⁻³ Wb",
-              "0,47 Wb",
-              "1,7 Wb",
-              "0,02 Wb"
-            ],
+            "prompt": "Une bobine plate de 200 spires, de rayon 3 cm, est placée dans un champ B = 0,05 T ; sa normale fait un angle de 60° avec B⃗. Le flux qui la traverse vaut, en valeur absolue :",
+            "options": ["1,4 × 10⁻² Wb","2,8 × 10⁻² Wb","1,4 Wb","0,05 Wb"],
             "correctAnswerIndex": 0,
-            "explanation": "Φ = N·B·π r²·cos 30° = 50 × 0,02 × π × 0,025² × 0,866 ≈ 1,7 × 10⁻³ Wb."
+            "explanation": "Φ = N·B·π r²·cos 60° = 200 × 0,05 × π × 0,03² × 0,5 ≈ 1,4 × 10⁻² Wb ; sans le cosinus on trouverait 2,8 × 10⁻² Wb."
           }
         },
         {
@@ -249,15 +244,10 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l09_induction_p01_q5",
           "type": "mcq",
-          "prompt": "Une bobine plate de 50 spires, de rayon 2,5 cm, est placée dans un champ B = 0,02 T ; sa normale fait un angle de 30° avec B⃗. Le flux qui la traverse vaut, en valeur absolue :",
-          "options": [
-            "1,7 × 10⁻³ Wb",
-            "0,47 Wb",
-            "1,7 Wb",
-            "0,02 Wb"
-          ],
+          "prompt": "Une bobine plate de 200 spires, de rayon 3 cm, est placée dans un champ B = 0,05 T ; sa normale fait un angle de 60° avec B⃗. Le flux qui la traverse vaut, en valeur absolue :",
+          "options": ["1,4 × 10⁻² Wb","2,8 × 10⁻² Wb","1,4 Wb","0,05 Wb"],
           "correctAnswerIndex": 0,
-          "explanation": "Φ = N·B·π r²·cos 30° = 50 × 0,02 × π × 0,025² × 0,866 ≈ 1,7 × 10⁻³ Wb."
+          "explanation": "Φ = N·B·π r²·cos 60° = 200 × 0,05 × π × 0,03² × 0,5 ≈ 1,4 × 10⁻² Wb ; sans le cosinus on trouverait 2,8 × 10⁻² Wb."
         },
         {
           "id": "terminale_c_physique_l09_induction_p01_q6",
@@ -697,15 +687,10 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l09_induction_p03_q5",
             "type": "mcq",
-            "prompt": "Une bobine de 100 spires, de rayon 4 cm, est traversée par un champ parallèle à son axe qui passe linéairement de 0,04 T à 0 en 0,1 s. La f.é.m. induite vaut :",
-            "options": [
-              "0,02 V",
-              "0,2 V",
-              "2 V",
-              "0 V dès le départ"
-            ],
+            "prompt": "Une bobine de 200 spires, de rayon 5 cm, est traversée par un champ parallèle à son axe qui passe linéairement de 0,1 T à 0 en 0,5 s. La f.é.m. induite vaut environ :",
+            "options": ["0,031 V","0,31 V","3,1 V","0 V dès le départ"],
             "correctAnswerIndex": 1,
-            "explanation": "e = −N·S·(ΔB/Δt) = −100 × π × 0,04² × (−0,04 / 0,1) ≈ 0,2 V."
+            "explanation": "e = −N·S·(ΔB/Δt) = −200 × π × 0,05² × (−0,1 / 0,5) ≈ 0,31 V, constante pendant la variation."
           }
         },
         {
@@ -814,15 +799,10 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l09_induction_p03_q5",
           "type": "mcq",
-          "prompt": "Une bobine de 100 spires, de rayon 4 cm, est traversée par un champ parallèle à son axe qui passe linéairement de 0,04 T à 0 en 0,1 s. La f.é.m. induite vaut :",
-          "options": [
-            "0,02 V",
-            "0,2 V",
-            "2 V",
-            "0 V dès le départ"
-          ],
+          "prompt": "Une bobine de 200 spires, de rayon 5 cm, est traversée par un champ parallèle à son axe qui passe linéairement de 0,1 T à 0 en 0,5 s. La f.é.m. induite vaut environ :",
+          "options": ["0,031 V","0,31 V","3,1 V","0 V dès le départ"],
           "correctAnswerIndex": 1,
-          "explanation": "e = −N·S·(ΔB/Δt) = −100 × π × 0,04² × (−0,04 / 0,1) ≈ 0,2 V."
+          "explanation": "e = −N·S·(ΔB/Δt) = −200 × π × 0,05² × (−0,1 / 0,5) ≈ 0,31 V, constante pendant la variation."
         },
         {
           "id": "terminale_c_physique_l09_induction_p03_q6",
@@ -984,14 +964,10 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l09_induction_p04_q5",
             "type": "fill_words",
-            "prompt": "Une tige de 25 cm glisse à 10 m/s sur des rails, dans un champ de 1 T perpendiculaire aux rails : e = ___.",
-            "options": [
-              "2,5 V",
-              "0,25 V",
-              "25 V"
-            ],
+            "prompt": "Une tige de 40 cm glisse à 5 m/s sur des rails, dans un champ de 0,5 T perpendiculaire aux rails : e = ___.",
+            "options": ["1 V","0,1 V","10 V"],
             "correctAnswerIndex": 0,
-            "explanation": "e = B·ℓ·v = 1 × 0,25 × 10 = 2,5 V."
+            "explanation": "e = B·ℓ·v = 0,5 × 0,40 × 5 = 1 V."
           }
         },
         {
@@ -1101,14 +1077,10 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l09_induction_p04_q5",
           "type": "fill_words",
-          "prompt": "Une tige de 25 cm glisse à 10 m/s sur des rails, dans un champ de 1 T perpendiculaire aux rails : e = ___.",
-          "options": [
-            "2,5 V",
-            "0,25 V",
-            "25 V"
-          ],
+          "prompt": "Une tige de 40 cm glisse à 5 m/s sur des rails, dans un champ de 0,5 T perpendiculaire aux rails : e = ___.",
+          "options": ["1 V","0,1 V","10 V"],
           "correctAnswerIndex": 0,
-          "explanation": "e = B·ℓ·v = 1 × 0,25 × 10 = 2,5 V."
+          "explanation": "e = B·ℓ·v = 0,5 × 0,40 × 5 = 1 V."
         },
         {
           "id": "terminale_c_physique_l09_induction_p04_q6",
@@ -1285,15 +1257,10 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l09_induction_p05_q6",
             "type": "mcq",
-            "prompt": "Un transformateur parfait abaisse la tension de 220 V à 24 V (k = 0,109) ; son primaire est parcouru par I₁ = 0,5 A. Le courant secondaire vaut :",
-            "options": [
-              "0,5 A",
-              "4,58 A",
-              "0,055 A",
-              "0,109 A"
-            ],
+            "prompt": "Un transformateur parfait abaisse la tension de 230 V à 12 V (k ≈ 0,052) ; son primaire est parcouru par I₁ = 0,2 A. Le courant secondaire vaut environ :",
+            "options": ["0,2 A","3,83 A","0,0104 A","0,052 A"],
             "correctAnswerIndex": 1,
-            "explanation": "I₂ = I₁/k = 0,5/0,109 ≈ 4,58 A : abaisser la tension d'un facteur 9 environ augmente le courant du même facteur."
+            "explanation": "Le rapport des courants est l'inverse de celui des tensions : I₂ = I₁ × 230/12 = 0,2 × 19,17 ≈ 3,83 A."
           }
         },
         {
@@ -1394,15 +1361,10 @@ export const PHYSIQUE_TLE_CD_L09_INDUCTION: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l09_induction_p05_q6",
           "type": "mcq",
-          "prompt": "Un transformateur parfait abaisse la tension de 220 V à 24 V (k = 0,109) ; son primaire est parcouru par I₁ = 0,5 A. Le courant secondaire vaut :",
-          "options": [
-            "0,5 A",
-            "4,58 A",
-            "0,055 A",
-            "0,109 A"
-          ],
+          "prompt": "Un transformateur parfait abaisse la tension de 230 V à 12 V (k ≈ 0,052) ; son primaire est parcouru par I₁ = 0,2 A. Le courant secondaire vaut environ :",
+          "options": ["0,2 A","3,83 A","0,0104 A","0,052 A"],
           "correctAnswerIndex": 1,
-          "explanation": "I₂ = I₁/k = 0,5/0,109 ≈ 4,58 A : abaisser la tension d'un facteur 9 environ augmente le courant du même facteur."
+          "explanation": "Le rapport des courants est l'inverse de celui des tensions : I₂ = I₁ × 230/12 = 0,2 × 19,17 ≈ 3,83 A."
         },
         {
           "id": "terminale_c_physique_l09_induction_p05_relier",

@@ -1531,15 +1531,10 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_chimie_l03_amines_p06_q4",
             "type": "mcq",
-            "prompt": "Parmi les composés suivants, lequel est une amine primaire de formule $\\mathrm{C_3H_9N}$ à chaîne ramifiée ?",
-            "options": [
-              "La propan-1-amine",
-              "La N-méthyléthylamine",
-              "La triméthylamine",
-              "La propan-2-amine"
-            ],
+            "prompt": "Parmi les composés suivants, lequel est une amine primaire de formule $\\mathrm{C_4H_{11}N}$ à chaîne ramifiée ?",
+            "options": ["La butan-1-amine","La N-méthylpropan-1-amine","La N,N-diméthyléthylamine","La 2-méthylpropan-2-amine"],
             "correctAnswerIndex": 3,
-            "explanation": "La propan-2-amine est primaire (–NH₂) et sa chaîne est ramifiée ; la N-méthyléthylamine est secondaire et la triméthylamine tertiaire."
+            "explanation": "La 2-méthylpropan-2-amine, (CH₃)₃C–NH₂, porte un groupe –NH₂ (primaire) sur une chaîne ramifiée. La butan-1-amine est linéaire, la N-méthylpropan-1-amine secondaire, la N,N-diméthyléthylamine tertiaire."
           }
         },
         {
@@ -1656,15 +1651,10 @@ export const CHIMIE_TLE_CD_L03_AMINES: CurriculumChapter = {
         {
           "id": "terminale_c_chimie_l03_amines_p06_q4",
           "type": "mcq",
-          "prompt": "Parmi les composés suivants, lequel est une amine primaire de formule $\\mathrm{C_3H_9N}$ à chaîne ramifiée ?",
-          "options": [
-            "La propan-1-amine",
-            "La N-méthyléthylamine",
-            "La triméthylamine",
-            "La propan-2-amine"
-          ],
+          "prompt": "Parmi les composés suivants, lequel est une amine primaire de formule $\\mathrm{C_4H_{11}N}$ à chaîne ramifiée ?",
+          "options": ["La butan-1-amine","La N-méthylpropan-1-amine","La N,N-diméthyléthylamine","La 2-méthylpropan-2-amine"],
           "correctAnswerIndex": 3,
-          "explanation": "La propan-2-amine est primaire (–NH₂) et sa chaîne est ramifiée ; la N-méthyléthylamine est secondaire et la triméthylamine tertiaire."
+          "explanation": "La 2-méthylpropan-2-amine, (CH₃)₃C–NH₂, porte un groupe –NH₂ (primaire) sur une chaîne ramifiée. La butan-1-amine est linéaire, la N-méthylpropan-1-amine secondaire, la N,N-diméthyléthylamine tertiaire."
         },
         {
           "id": "terminale_c_chimie_l03_amines_p06_q5",

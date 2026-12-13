@@ -630,15 +630,10 @@ export const MATHS_TLE_C_L16_SIMILITUDES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l16_similitudes_p03_q4",
             "type": "mcq",
-            "prompt": "Une similitude directe $s$ de rapport $\\frac{\\sqrt{2}}{2}$ envoie $A$ sur $D$ et $B$ sur $E$. Que vaut $DE$ ?",
-            "options": [
-              "$DE = AB$",
-              "$DE = \\frac{\\sqrt{2}}{2} AB$",
-              "$DE = 2 AB$",
-              "$DE = \\sqrt{2} AB$"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Les distances sont multipliées par le rapport : DE = (√2/2) AB."
+            "prompt": "Une similitude directe $s$ de rapport $3$ envoie $A$ sur $D$ et $B$ sur $E$, avec $AB = 4$ cm. Que vaut $DE$ ?",
+            "options": ["$12$ cm","$4$ cm","$36$ cm","$7$ cm"],
+            "correctAnswerIndex": 0,
+            "explanation": "Les distances sont multipliées par le rapport : $DE = 3 \\times 4 = 12$ cm."
           }
         },
         {
@@ -651,10 +646,10 @@ export const MATHS_TLE_C_L16_SIMILITUDES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l16_similitudes_p03_q5",
             "type": "fill_words",
-            "prompt": "Une similitude directe de rapport $\\frac{\\sqrt{2}}{2}$ multiplie les aires par ___.",
-            "options": ["$\\frac{1}{2}$","$\\frac{\\sqrt{2}}{2}$","$2$","$\\sqrt{2}$"],
+            "prompt": "Une similitude directe de rapport $3$ multiplie les aires par ___.",
+            "options": ["$9$","$3$","$6$","$\\sqrt{3}$"],
             "correctAnswerIndex": 0,
-            "explanation": "$k^2 = \\left(\\frac{\\sqrt{2}}{2}\\right)^2 = \\frac{2}{4} = \\frac{1}{2}$."
+            "explanation": "Les aires sont multipliées par $k^2 = 3^2 = 9$."
           }
         },
         {
@@ -667,15 +662,10 @@ export const MATHS_TLE_C_L16_SIMILITUDES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l16_similitudes_p03_q6",
             "type": "mcq",
-            "prompt": "On construit des triangles rectangles isocèles $IA_nA_{n+1}$ : chacun est l'image du précédent par une similitude directe de rapport $\\frac{\\sqrt{2}}{2}$, et le premier a pour aire $a_0 = 16$. Quelle expression donne l'aire $a_n$ ?",
-            "options": [
-              "$a_n = \\frac{16}{2^n}$",
-              "$a_n = 16 \\times 2^n$",
-              "$a_n = \\frac{16}{\\sqrt{2}^n}$",
-              "$a_n = 16$ pour tout $n$"
-            ],
+            "prompt": "On construit une suite de triangles : chacun est l'image du précédent par une similitude directe de rapport $\\frac{1}{3}$, et le premier a pour aire $a_0 = 27$. Quelle expression donne l'aire $a_n$ ?",
+            "options": ["$a_n = \\frac{27}{9^n}$","$a_n = \\frac{27}{3^n}$","$a_n = 27 \\times 9^n$","$a_n = 27$ pour tout $n$"],
             "correctAnswerIndex": 0,
-            "explanation": "Chaque étape multiplie l'aire par (√2/2)² = 1/2 : a_n = 16/2^n."
+            "explanation": "Chaque étape multiplie l'aire par $\\left(\\frac{1}{3}\\right)^2 = \\frac{1}{9}$ : suite géométrique de raison $\\frac{1}{9}$, $a_n = \\frac{27}{9^n}$."
           }
         },
         {
@@ -744,36 +734,26 @@ export const MATHS_TLE_C_L16_SIMILITUDES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_geometrie_l16_similitudes_p03_q4",
           "type": "mcq",
-          "prompt": "Une similitude directe $s$ de rapport $\\frac{\\sqrt{2}}{2}$ envoie $A$ sur $D$ et $B$ sur $E$. Que vaut $DE$ ?",
-          "options": [
-            "$DE = AB$",
-            "$DE = \\frac{\\sqrt{2}}{2} AB$",
-            "$DE = 2 AB$",
-            "$DE = \\sqrt{2} AB$"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Les distances sont multipliées par le rapport : DE = (√2/2) AB."
+          "prompt": "Une similitude directe $s$ de rapport $3$ envoie $A$ sur $D$ et $B$ sur $E$, avec $AB = 4$ cm. Que vaut $DE$ ?",
+          "options": ["$12$ cm","$4$ cm","$36$ cm","$7$ cm"],
+          "correctAnswerIndex": 0,
+          "explanation": "Les distances sont multipliées par le rapport : $DE = 3 \\times 4 = 12$ cm."
         },
         {
           "id": "terminale_c_maths_geometrie_l16_similitudes_p03_q5",
           "type": "fill_words",
-          "prompt": "Une similitude directe de rapport $\\frac{\\sqrt{2}}{2}$ multiplie les aires par ___.",
-          "options": ["$\\frac{1}{2}$","$\\frac{\\sqrt{2}}{2}$","$2$","$\\sqrt{2}$"],
+          "prompt": "Une similitude directe de rapport $3$ multiplie les aires par ___.",
+          "options": ["$9$","$3$","$6$","$\\sqrt{3}$"],
           "correctAnswerIndex": 0,
-          "explanation": "$k^2 = \\left(\\frac{\\sqrt{2}}{2}\\right)^2 = \\frac{2}{4} = \\frac{1}{2}$."
+          "explanation": "Les aires sont multipliées par $k^2 = 3^2 = 9$."
         },
         {
           "id": "terminale_c_maths_geometrie_l16_similitudes_p03_q6",
           "type": "mcq",
-          "prompt": "On construit des triangles rectangles isocèles $IA_nA_{n+1}$ : chacun est l'image du précédent par une similitude directe de rapport $\\frac{\\sqrt{2}}{2}$, et le premier a pour aire $a_0 = 16$. Quelle expression donne l'aire $a_n$ ?",
-          "options": [
-            "$a_n = \\frac{16}{2^n}$",
-            "$a_n = 16 \\times 2^n$",
-            "$a_n = \\frac{16}{\\sqrt{2}^n}$",
-            "$a_n = 16$ pour tout $n$"
-          ],
+          "prompt": "On construit une suite de triangles : chacun est l'image du précédent par une similitude directe de rapport $\\frac{1}{3}$, et le premier a pour aire $a_0 = 27$. Quelle expression donne l'aire $a_n$ ?",
+          "options": ["$a_n = \\frac{27}{9^n}$","$a_n = \\frac{27}{3^n}$","$a_n = 27 \\times 9^n$","$a_n = 27$ pour tout $n$"],
           "correctAnswerIndex": 0,
-          "explanation": "Chaque étape multiplie l'aire par (√2/2)² = 1/2 : a_n = 16/2^n."
+          "explanation": "Chaque étape multiplie l'aire par $\\left(\\frac{1}{3}\\right)^2 = \\frac{1}{9}$ : suite géométrique de raison $\\frac{1}{9}$, $a_n = \\frac{27}{9^n}$."
         },
         {
           "id": "terminale_c_maths_geometrie_l16_similitudes_p03_relier",
@@ -883,10 +863,10 @@ export const MATHS_TLE_C_L16_SIMILITUDES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l16_similitudes_p04_q3",
             "type": "fill_words",
-            "prompt": "Le centre de la similitude directe $z' = (1 - i)z - 3 + 2i$ a pour affixe ___.",
-            "options": ["$2 + 3i$","$-3 + 2i$","$1 - i$","$-2 - 3i$"],
+            "prompt": "Le centre de la similitude directe $z' = (1 + i)z + 2 - i$ a pour affixe ___.",
+            "options": ["$1 + 2i$","$2 - i$","$1 + i$","$-1 - 2i$"],
             "correctAnswerIndex": 0,
-            "explanation": "$z = (1 - i)z - 3 + 2i$ donne $iz = -3 + 2i$, donc $z = \\frac{-3 + 2i}{i} = 2 + 3i$."
+            "explanation": "Le centre est le point fixe : $z = (1 + i)z + 2 - i$ donne $-iz = 2 - i$, donc $z = \\frac{2 - i}{-i} = i(2 - i) = 1 + 2i$."
           }
         },
         {
@@ -1006,10 +986,10 @@ export const MATHS_TLE_C_L16_SIMILITUDES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_geometrie_l16_similitudes_p04_q3",
           "type": "fill_words",
-          "prompt": "Le centre de la similitude directe $z' = (1 - i)z - 3 + 2i$ a pour affixe ___.",
-          "options": ["$2 + 3i$","$-3 + 2i$","$1 - i$","$-2 - 3i$"],
+          "prompt": "Le centre de la similitude directe $z' = (1 + i)z + 2 - i$ a pour affixe ___.",
+          "options": ["$1 + 2i$","$2 - i$","$1 + i$","$-1 - 2i$"],
           "correctAnswerIndex": 0,
-          "explanation": "$z = (1 - i)z - 3 + 2i$ donne $iz = -3 + 2i$, donc $z = \\frac{-3 + 2i}{i} = 2 + 3i$."
+          "explanation": "Le centre est le point fixe : $z = (1 + i)z + 2 - i$ donne $-iz = 2 - i$, donc $z = \\frac{2 - i}{-i} = i(2 - i) = 1 + 2i$."
         },
         {
           "id": "terminale_c_maths_geometrie_l16_similitudes_p04_q4",

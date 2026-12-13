@@ -76,10 +76,10 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p01_q2",
             "type": "fill_words",
-            "prompt": "Pour $A = -1 + i\\sqrt{3}$, $B = 2$ et $C = -1 - i\\sqrt{3}$, la mesure principale de $(\\overrightarrow{BC} ; \\overrightarrow{BA})$ est ___.",
-            "options": ["$-\\frac{\\pi}{3}$","$\\frac{\\pi}{3}$","$\\frac{2\\pi}{3}$","$-\\frac{2\\pi}{3}$"],
+            "prompt": "Pour $A = 1 + 2i$, $B = 1$ et $C = 3$, la mesure principale de $(\\overrightarrow{BC} ; \\overrightarrow{BA})$ est ___.",
+            "options": ["$\\frac{\\pi}{2}$","$-\\frac{\\pi}{2}$","$\\frac{\\pi}{4}$","$\\pi$"],
             "correctAnswerIndex": 0,
-            "explanation": "$\\frac{z_A - z_B}{z_C - z_B} = \\frac{-3 + i\\sqrt{3}}{-3 - i\\sqrt{3}} = \\frac{1}{2} - i\\frac{\\sqrt{3}}{2} = e^{-i\\frac{\\pi}{3}}$."
+            "explanation": "$\\frac{z_A - z_B}{z_C - z_B} = \\frac{2i}{2} = i = e^{i\\frac{\\pi}{2}}$ : la mesure principale est $\\frac{\\pi}{2}$."
           }
         },
         {
@@ -206,10 +206,10 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p01_q2",
           "type": "fill_words",
-          "prompt": "Pour $A = -1 + i\\sqrt{3}$, $B = 2$ et $C = -1 - i\\sqrt{3}$, la mesure principale de $(\\overrightarrow{BC} ; \\overrightarrow{BA})$ est ___.",
-          "options": ["$-\\frac{\\pi}{3}$","$\\frac{\\pi}{3}$","$\\frac{2\\pi}{3}$","$-\\frac{2\\pi}{3}$"],
+          "prompt": "Pour $A = 1 + 2i$, $B = 1$ et $C = 3$, la mesure principale de $(\\overrightarrow{BC} ; \\overrightarrow{BA})$ est ___.",
+          "options": ["$\\frac{\\pi}{2}$","$-\\frac{\\pi}{2}$","$\\frac{\\pi}{4}$","$\\pi$"],
           "correctAnswerIndex": 0,
-          "explanation": "$\\frac{z_A - z_B}{z_C - z_B} = \\frac{-3 + i\\sqrt{3}}{-3 - i\\sqrt{3}} = \\frac{1}{2} - i\\frac{\\sqrt{3}}{2} = e^{-i\\frac{\\pi}{3}}$."
+          "explanation": "$\\frac{z_A - z_B}{z_C - z_B} = \\frac{2i}{2} = i = e^{i\\frac{\\pi}{2}}$ : la mesure principale est $\\frac{\\pi}{2}$."
         },
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p01_q3",
@@ -584,10 +584,10 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p03_q1",
             "type": "fill_words",
-            "prompt": "Pour $A = 5 + i$, $B = -2$, $C = 1 + i$ et $D = -4 - 2i$, le quotient $\\frac{z_D - z_A}{z_C - z_B}$ vaut ___.",
-            "options": ["$-3$","$3i$","$-3i$","$3$"],
+            "prompt": "Pour $A = 1 + 2i$, $B = 3$, $C = 5 + i$ et $D = -9 - 3i$, le quotient $\\frac{z_D - z_A}{z_C - z_B}$ vaut ___.",
+            "options": ["$-5$","$5i$","$-5i$","$5$"],
             "correctAnswerIndex": 0,
-            "explanation": "$\\frac{-9 - 3i}{3 + i} = -3$ : réel, donc $(AD)$ et $(BC)$ sont parallèles."
+            "explanation": "$z_D - z_A = -10 - 5i = -5(2 + i)$ et $z_C - z_B = 2 + i$ : le quotient vaut $-5$, réel non nul, donc $(AD)$ et $(BC)$ sont parallèles."
           }
         },
         {
@@ -616,10 +616,10 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p03_q3",
             "type": "fill_words",
-            "prompt": "Pour $A = -3 - i$, $B = -2 + 4i$, $C = 3 - i$ et $H = -2$, le quotient $\\frac{z_B - z_C}{z_H - z_A}$ vaut ___.",
-            "options": ["$5i$","$5$","$-5i$","$1 + i$"],
+            "prompt": "Pour $A = 1$, $B = 2 + 3i$, $C = 5 + i$ et $H = 3 + 3i$, le quotient $\\frac{z_B - z_C}{z_H - z_A}$ vaut ___.",
+            "options": ["$i$","$1$","$-i$","$-3 + 2i$"],
             "correctAnswerIndex": 0,
-            "explanation": "$\\frac{-5 + 5i}{1 + i} = 5i$ : imaginaire pur, donc $(AH) \\perp (BC)$."
+            "explanation": "$\\frac{-3 + 2i}{2 + 3i} = \\frac{(-3 + 2i)(2 - 3i)}{13} = \\frac{-6 + 9i + 4i + 6}{13} = i$ : imaginaire pur, donc $(AH) \\perp (BC)$."
           }
         },
         {
@@ -674,15 +674,10 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p03_q6",
             "type": "mcq",
-            "prompt": "Pour $A = 2 + i$, $B = 2 - i$, $C = 5 - 2i$, $D = 5 + 2i$, que vaut le birapport $\\frac{z_D - z_C}{z_D - z_A} : \\frac{z_B - z_C}{z_B - z_A}$ ?",
-            "options": [
-              "$-\\frac{4}{5}$",
-              "$-\\frac{2}{5}$",
-              "$\\frac{4}{5}i$",
-              "$-\\frac{4}{5}i$"
-            ],
+            "prompt": "Pour $A = 1$, $B = i$, $C = -1$, $D = -i$, que vaut le birapport $\\frac{z_D - z_C}{z_D - z_A} : \\frac{z_B - z_C}{z_B - z_A}$ ?",
+            "options": ["$-1$","$1$","$i$","$-i$"],
             "correctAnswerIndex": 0,
-            "explanation": "$\\frac{4i}{3 + i} : \\frac{-3 + i}{-2i} = \\frac{8}{-10} = -\\frac{4}{5} \\in \\mathbb{R}^*$ : les points sont cocycliques."
+            "explanation": "$\\frac{1 - i}{-1 - i} = i$ et $\\frac{1 + i}{-1 + i} = -i$, donc le birapport vaut $\\frac{i}{-i} = -1 \\in \\mathbb{R}^*$ : les quatre points sont cocycliques (sur le cercle de centre $O$ et de rayon $1$)."
           }
         },
         {
@@ -722,10 +717,10 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p03_q1",
           "type": "fill_words",
-          "prompt": "Pour $A = 5 + i$, $B = -2$, $C = 1 + i$ et $D = -4 - 2i$, le quotient $\\frac{z_D - z_A}{z_C - z_B}$ vaut ___.",
-          "options": ["$-3$","$3i$","$-3i$","$3$"],
+          "prompt": "Pour $A = 1 + 2i$, $B = 3$, $C = 5 + i$ et $D = -9 - 3i$, le quotient $\\frac{z_D - z_A}{z_C - z_B}$ vaut ___.",
+          "options": ["$-5$","$5i$","$-5i$","$5$"],
           "correctAnswerIndex": 0,
-          "explanation": "$\\frac{-9 - 3i}{3 + i} = -3$ : réel, donc $(AD)$ et $(BC)$ sont parallèles."
+          "explanation": "$z_D - z_A = -10 - 5i = -5(2 + i)$ et $z_C - z_B = 2 + i$ : le quotient vaut $-5$, réel non nul, donc $(AD)$ et $(BC)$ sont parallèles."
         },
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p03_q2",
@@ -738,10 +733,10 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p03_q3",
           "type": "fill_words",
-          "prompt": "Pour $A = -3 - i$, $B = -2 + 4i$, $C = 3 - i$ et $H = -2$, le quotient $\\frac{z_B - z_C}{z_H - z_A}$ vaut ___.",
-          "options": ["$5i$","$5$","$-5i$","$1 + i$"],
+          "prompt": "Pour $A = 1$, $B = 2 + 3i$, $C = 5 + i$ et $H = 3 + 3i$, le quotient $\\frac{z_B - z_C}{z_H - z_A}$ vaut ___.",
+          "options": ["$i$","$1$","$-i$","$-3 + 2i$"],
           "correctAnswerIndex": 0,
-          "explanation": "$\\frac{-5 + 5i}{1 + i} = 5i$ : imaginaire pur, donc $(AH) \\perp (BC)$."
+          "explanation": "$\\frac{-3 + 2i}{2 + 3i} = \\frac{(-3 + 2i)(2 - 3i)}{13} = \\frac{-6 + 9i + 4i + 6}{13} = i$ : imaginaire pur, donc $(AH) \\perp (BC)$."
         },
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p03_q4",
@@ -772,15 +767,10 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p03_q6",
           "type": "mcq",
-          "prompt": "Pour $A = 2 + i$, $B = 2 - i$, $C = 5 - 2i$, $D = 5 + 2i$, que vaut le birapport $\\frac{z_D - z_C}{z_D - z_A} : \\frac{z_B - z_C}{z_B - z_A}$ ?",
-          "options": [
-            "$-\\frac{4}{5}$",
-            "$-\\frac{2}{5}$",
-            "$\\frac{4}{5}i$",
-            "$-\\frac{4}{5}i$"
-          ],
+          "prompt": "Pour $A = 1$, $B = i$, $C = -1$, $D = -i$, que vaut le birapport $\\frac{z_D - z_C}{z_D - z_A} : \\frac{z_B - z_C}{z_B - z_A}$ ?",
+          "options": ["$-1$","$1$","$i$","$-i$"],
           "correctAnswerIndex": 0,
-          "explanation": "$\\frac{4i}{3 + i} : \\frac{-3 + i}{-2i} = \\frac{8}{-10} = -\\frac{4}{5} \\in \\mathbb{R}^*$ : les points sont cocycliques."
+          "explanation": "$\\frac{1 - i}{-1 - i} = i$ et $\\frac{1 + i}{-1 + i} = -i$, donc le birapport vaut $\\frac{i}{-i} = -1 \\in \\mathbb{R}^*$ : les quatre points sont cocycliques (sur le cercle de centre $O$ et de rayon $1$)."
         },
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p03_relier",
@@ -880,15 +870,10 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p04_q3",
             "type": "mcq",
-            "prompt": "Pour $A = -1 + i\\sqrt{3}$, $B = 2$, $C = -1 - i\\sqrt{3}$, que vaut $\\frac{z_A - z_B}{z_C - z_B}$ et qu'en déduit-on ?",
-            "options": [
-              "$e^{-i\\frac{\\pi}{3}}$ : le triangle $ABC$ est équilatéral",
-              "$e^{i\\frac{\\pi}{2}}$ : le triangle $ABC$ est rectangle isocèle",
-              "$i$ : le triangle $ABC$ est rectangle en $B$",
-              "$1$ : les points sont alignés"
-            ],
+            "prompt": "Pour $A = 0$, $B = 2$, $C = 1 + i\\sqrt{3}$, que vaut $\\frac{z_C - z_A}{z_B - z_A}$ et qu'en déduit-on ?",
+            "options": ["$e^{i\\frac{\\pi}{3}}$ : le triangle $ABC$ est équilatéral","$e^{i\\frac{\\pi}{2}}$ : le triangle $ABC$ est rectangle isocèle","$i$ : le triangle $ABC$ est rectangle en $B$","$1$ : les points sont alignés"],
             "correctAnswerIndex": 0,
-            "explanation": "$\\frac{1 - i\\sqrt{3}}{2} = \\cos\\left(-\\frac{\\pi}{3}\\right) + i\\sin\\left(-\\frac{\\pi}{3}\\right) = e^{-i\\frac{\\pi}{3}}$ : le triangle est équilatéral."
+            "explanation": "$\\frac{1 + i\\sqrt{3}}{2} = \\cos\\frac{\\pi}{3} + i\\sin\\frac{\\pi}{3} = e^{i\\frac{\\pi}{3}}$ : $AC = AB$ et l'angle en $A$ mesure $\\frac{\\pi}{3}$, le triangle est équilatéral."
           }
         },
         {
@@ -1002,15 +987,10 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p04_q3",
           "type": "mcq",
-          "prompt": "Pour $A = -1 + i\\sqrt{3}$, $B = 2$, $C = -1 - i\\sqrt{3}$, que vaut $\\frac{z_A - z_B}{z_C - z_B}$ et qu'en déduit-on ?",
-          "options": [
-            "$e^{-i\\frac{\\pi}{3}}$ : le triangle $ABC$ est équilatéral",
-            "$e^{i\\frac{\\pi}{2}}$ : le triangle $ABC$ est rectangle isocèle",
-            "$i$ : le triangle $ABC$ est rectangle en $B$",
-            "$1$ : les points sont alignés"
-          ],
+          "prompt": "Pour $A = 0$, $B = 2$, $C = 1 + i\\sqrt{3}$, que vaut $\\frac{z_C - z_A}{z_B - z_A}$ et qu'en déduit-on ?",
+          "options": ["$e^{i\\frac{\\pi}{3}}$ : le triangle $ABC$ est équilatéral","$e^{i\\frac{\\pi}{2}}$ : le triangle $ABC$ est rectangle isocèle","$i$ : le triangle $ABC$ est rectangle en $B$","$1$ : les points sont alignés"],
           "correctAnswerIndex": 0,
-          "explanation": "$\\frac{1 - i\\sqrt{3}}{2} = \\cos\\left(-\\frac{\\pi}{3}\\right) + i\\sin\\left(-\\frac{\\pi}{3}\\right) = e^{-i\\frac{\\pi}{3}}$ : le triangle est équilatéral."
+          "explanation": "$\\frac{1 + i\\sqrt{3}}{2} = \\cos\\frac{\\pi}{3} + i\\sin\\frac{\\pi}{3} = e^{i\\frac{\\pi}{3}}$ : $AC = AB$ et l'angle en $A$ mesure $\\frac{\\pi}{3}$, le triangle est équilatéral."
         },
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p04_q4",
@@ -1133,10 +1113,10 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p05_q2",
             "type": "fill_words",
-            "prompt": "Par la translation de vecteur d'affixe $1 - 2i$, le point $A$ d'affixe $3 - i$ a pour image le point d'affixe ___.",
-            "options": ["$4 - 3i$","$2 + i$","$4 + i$","$3 - 3i$"],
+            "prompt": "Par la translation de vecteur d'affixe $-2 + 3i$, le point $A$ d'affixe $4 + i$ a pour image le point d'affixe ___.",
+            "options": ["$2 + 4i$","$6 - 2i$","$-2 + 4i$","$2 - 2i$"],
             "correctAnswerIndex": 0,
-            "explanation": "$z' = z + 1 - 2i = 3 - i + 1 - 2i = 4 - 3i$."
+            "explanation": "$z' = z + b = 4 + i - 2 + 3i = 2 + 4i$."
           }
         },
         {
@@ -1186,15 +1166,10 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p05_q5",
             "type": "mcq",
-            "prompt": "Que vaut $e^{i\\frac{2\\pi}{3}}$ ?",
-            "options": [
-              "$-\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}$",
-              "$\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}$",
-              "$-\\frac{1}{2} - i\\frac{\\sqrt{3}}{2}$",
-              "$\\frac{\\sqrt{3}}{2} + \\frac{1}{2}i$"
-            ],
+            "prompt": "Que vaut $e^{-i\\frac{3\\pi}{4}}$ ?",
+            "options": ["$-\\frac{\\sqrt{2}}{2} - i\\frac{\\sqrt{2}}{2}$","$\\frac{\\sqrt{2}}{2} - i\\frac{\\sqrt{2}}{2}$","$-\\frac{\\sqrt{2}}{2} + i\\frac{\\sqrt{2}}{2}$","$-\\frac{1}{2} - i\\frac{\\sqrt{3}}{2}$"],
             "correctAnswerIndex": 0,
-            "explanation": "$e^{i\\frac{2\\pi}{3}} = \\cos\\frac{2\\pi}{3} + i\\sin\\frac{2\\pi}{3} = -\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}$."
+            "explanation": "$e^{-i\\frac{3\\pi}{4}} = \\cos\\left(-\\frac{3\\pi}{4}\\right) + i\\sin\\left(-\\frac{3\\pi}{4}\\right) = -\\frac{\\sqrt{2}}{2} - i\\frac{\\sqrt{2}}{2}$."
           }
         },
         {
@@ -1207,15 +1182,10 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p05_q6",
             "type": "mcq",
-            "prompt": "Quelle est l'affixe du point $C$, image de $A = -1 + 3i$ par la symétrie centrale de centre $J$ d'affixe $i$ ?",
-            "options": [
-              "$1 - i$",
-              "$-1 + i$",
-              "$1 + i$",
-              "$-1 - i$"
-            ],
+            "prompt": "Quelle est l'affixe du point $C$, image de $A = 2 - i$ par la symétrie centrale de centre $J$ d'affixe $1 + 2i$ ?",
+            "options": ["$5i$","$-5i$","$3 + i$","$1 - 3i$"],
             "correctAnswerIndex": 0,
-            "explanation": "$z_C = 2z_J - z_A = 2i - (-1 + 3i) = 1 - i$."
+            "explanation": "$J$ est le milieu de $[AC]$ : $z_C = 2z_J - z_A = 2 + 4i - (2 - i) = 5i$."
           }
         },
         {
@@ -1263,10 +1233,10 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p05_q2",
           "type": "fill_words",
-          "prompt": "Par la translation de vecteur d'affixe $1 - 2i$, le point $A$ d'affixe $3 - i$ a pour image le point d'affixe ___.",
-          "options": ["$4 - 3i$","$2 + i$","$4 + i$","$3 - 3i$"],
+          "prompt": "Par la translation de vecteur d'affixe $-2 + 3i$, le point $A$ d'affixe $4 + i$ a pour image le point d'affixe ___.",
+          "options": ["$2 + 4i$","$6 - 2i$","$-2 + 4i$","$2 - 2i$"],
           "correctAnswerIndex": 0,
-          "explanation": "$z' = z + 1 - 2i = 3 - i + 1 - 2i = 4 - 3i$."
+          "explanation": "$z' = z + b = 4 + i - 2 + 3i = 2 + 4i$."
         },
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p05_q3",
@@ -1292,28 +1262,18 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p05_q5",
           "type": "mcq",
-          "prompt": "Que vaut $e^{i\\frac{2\\pi}{3}}$ ?",
-          "options": [
-            "$-\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}$",
-            "$\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}$",
-            "$-\\frac{1}{2} - i\\frac{\\sqrt{3}}{2}$",
-            "$\\frac{\\sqrt{3}}{2} + \\frac{1}{2}i$"
-          ],
+          "prompt": "Que vaut $e^{-i\\frac{3\\pi}{4}}$ ?",
+          "options": ["$-\\frac{\\sqrt{2}}{2} - i\\frac{\\sqrt{2}}{2}$","$\\frac{\\sqrt{2}}{2} - i\\frac{\\sqrt{2}}{2}$","$-\\frac{\\sqrt{2}}{2} + i\\frac{\\sqrt{2}}{2}$","$-\\frac{1}{2} - i\\frac{\\sqrt{3}}{2}$"],
           "correctAnswerIndex": 0,
-          "explanation": "$e^{i\\frac{2\\pi}{3}} = \\cos\\frac{2\\pi}{3} + i\\sin\\frac{2\\pi}{3} = -\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}$."
+          "explanation": "$e^{-i\\frac{3\\pi}{4}} = \\cos\\left(-\\frac{3\\pi}{4}\\right) + i\\sin\\left(-\\frac{3\\pi}{4}\\right) = -\\frac{\\sqrt{2}}{2} - i\\frac{\\sqrt{2}}{2}$."
         },
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p05_q6",
           "type": "mcq",
-          "prompt": "Quelle est l'affixe du point $C$, image de $A = -1 + 3i$ par la symétrie centrale de centre $J$ d'affixe $i$ ?",
-          "options": [
-            "$1 - i$",
-            "$-1 + i$",
-            "$1 + i$",
-            "$-1 - i$"
-          ],
+          "prompt": "Quelle est l'affixe du point $C$, image de $A = 2 - i$ par la symétrie centrale de centre $J$ d'affixe $1 + 2i$ ?",
+          "options": ["$5i$","$-5i$","$3 + i$","$1 - 3i$"],
           "correctAnswerIndex": 0,
-          "explanation": "$z_C = 2z_J - z_A = 2i - (-1 + 3i) = 1 - i$."
+          "explanation": "$J$ est le milieu de $[AC]$ : $z_C = 2z_J - z_A = 2 + 4i - (2 - i) = 5i$."
         },
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p05_relier",
@@ -1440,15 +1400,10 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p06_q4",
             "type": "mcq",
-            "prompt": "Quelle est l'écriture complexe de la similitude directe $s$ telle que $s(A) = C$ et $s(B) = D$ avec $A = 2$, $B = 2 + 2i$, $C = 1 - 3i$, $D = -4i$ ?",
-            "options": [
-              "$z' = \\left(-\\frac{1}{2} + \\frac{1}{2}i\\right)z + 2 - 4i$",
-              "$z' = \\left(\\frac{1}{2} + \\frac{1}{2}i\\right)z + 2 - 4i$",
-              "$z' = \\left(-\\frac{1}{2} + \\frac{1}{2}i\\right)z - 2 + 4i$",
-              "$z' = (1 + i)z + 2 - 4i$"
-            ],
+            "prompt": "Quelle est l'écriture complexe de la similitude directe $s$ telle que $s(A) = C$ et $s(B) = D$ avec $A = 1$, $B = 2 + i$, $C = 1 + i$, $D = 2i$ ?",
+            "options": ["$z' = iz + 1$","$z' = -iz + 1$","$z' = iz - 1$","$z' = (1 + i)z$"],
             "correctAnswerIndex": 0,
-            "explanation": "En résolvant $2a + b = 1 - 3i$ et $(2 + 2i)a + b = -4i$, on trouve $a = -\\frac{1}{2} + \\frac{1}{2}i$ et $b = 2 - 4i$."
+            "explanation": "$a = \\frac{z_D - z_C}{z_B - z_A} = \\frac{-1 + i}{1 + i} = i$ et $b = z_C - a z_A = 1 + i - i = 1$ : $z' = iz + 1$."
           }
         },
         {
@@ -1559,15 +1514,10 @@ export const MATHS_TLE_CD_L08_COMPLEXES_GEOMETRIE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p06_q4",
           "type": "mcq",
-          "prompt": "Quelle est l'écriture complexe de la similitude directe $s$ telle que $s(A) = C$ et $s(B) = D$ avec $A = 2$, $B = 2 + 2i$, $C = 1 - 3i$, $D = -4i$ ?",
-          "options": [
-            "$z' = \\left(-\\frac{1}{2} + \\frac{1}{2}i\\right)z + 2 - 4i$",
-            "$z' = \\left(\\frac{1}{2} + \\frac{1}{2}i\\right)z + 2 - 4i$",
-            "$z' = \\left(-\\frac{1}{2} + \\frac{1}{2}i\\right)z - 2 + 4i$",
-            "$z' = (1 + i)z + 2 - 4i$"
-          ],
+          "prompt": "Quelle est l'écriture complexe de la similitude directe $s$ telle que $s(A) = C$ et $s(B) = D$ avec $A = 1$, $B = 2 + i$, $C = 1 + i$, $D = 2i$ ?",
+          "options": ["$z' = iz + 1$","$z' = -iz + 1$","$z' = iz - 1$","$z' = (1 + i)z$"],
           "correctAnswerIndex": 0,
-          "explanation": "En résolvant $2a + b = 1 - 3i$ et $(2 + 2i)a + b = -4i$, on trouve $a = -\\frac{1}{2} + \\frac{1}{2}i$ et $b = 2 - 4i$."
+          "explanation": "$a = \\frac{z_D - z_C}{z_B - z_A} = \\frac{-1 + i}{1 + i} = i$ et $b = z_C - a z_A = 1 + i - i = 1$ : $z' = iz + 1$."
         },
         {
           "id": "terminale_c_maths_geometrie_l08_complexes_geometrie_p06_q5",

@@ -447,15 +447,10 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_chimie_l04_acides_carboxyliques_p02_q6",
             "type": "mcq",
-            "prompt": "On fait réagir du chlorure de thionyle SOCl₂ sur 3 g d'acide éthanoïque (M = 60 g/mol). Avec un volume molaire de 24 L/mol, le volume de HCl dégagé est :",
-            "options": [
-              "0,6 L",
-              "1,2 L",
-              "2,4 L",
-              "12 L"
-            ],
+            "prompt": "On fait réagir du chlorure de thionyle SOCl₂ sur 7,4 g d'acide propanoïque (M = 74 g/mol). Avec un volume molaire de 24 L/mol, le volume de HCl dégagé est :",
+            "options": ["1,2 L","2,4 L","4,8 L","0,24 L"],
             "correctAnswerIndex": 1,
-            "explanation": "3 g ÷ 60 g/mol = 0,05 mol d'acide, qui donne 0,05 mol de HCl, soit 0,05 × 24 = 1,2 L."
+            "explanation": "7,4 g ÷ 74 g/mol = 0,1 mol d'acide, qui donne 0,1 mol de HCl, soit 0,1 × 24 = 2,4 L."
           }
         },
         {
@@ -556,15 +551,10 @@ export const CHIMIE_TLE_CD_L04_ACIDES_CARBOXYLIQUES: CurriculumChapter = {
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p02_q6",
           "type": "mcq",
-          "prompt": "On fait réagir du chlorure de thionyle SOCl₂ sur 3 g d'acide éthanoïque (M = 60 g/mol). Avec un volume molaire de 24 L/mol, le volume de HCl dégagé est :",
-          "options": [
-            "0,6 L",
-            "1,2 L",
-            "2,4 L",
-            "12 L"
-          ],
+          "prompt": "On fait réagir du chlorure de thionyle SOCl₂ sur 7,4 g d'acide propanoïque (M = 74 g/mol). Avec un volume molaire de 24 L/mol, le volume de HCl dégagé est :",
+          "options": ["1,2 L","2,4 L","4,8 L","0,24 L"],
           "correctAnswerIndex": 1,
-          "explanation": "3 g ÷ 60 g/mol = 0,05 mol d'acide, qui donne 0,05 mol de HCl, soit 0,05 × 24 = 1,2 L."
+          "explanation": "7,4 g ÷ 74 g/mol = 0,1 mol d'acide, qui donne 0,1 mol de HCl, soit 0,1 × 24 = 2,4 L."
         },
         {
           "id": "terminale_c_chimie_l04_acides_carboxyliques_p02_relier",

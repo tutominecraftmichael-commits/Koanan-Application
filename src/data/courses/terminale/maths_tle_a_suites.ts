@@ -59,15 +59,10 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p01_q1",
             "type": "mcq",
-            "prompt": "Une suite $(u_n)$ est arithmétique de raison $250$ avec $u_0 = 125$. Quelle relation la définit ?",
-            "options": [
-              "$u_{n+1} = 250u_n$",
-              "$u_{n+1} = u_n + 250$",
-              "$u_{n+1} = u_n + 125$",
-              "$u_{n+1} = u_n - 250$"
-            ],
+            "prompt": "Une suite $(u_n)$ est arithmétique de raison $-40$ avec $u_0 = 600$. Quelle relation la définit ?",
+            "options": ["$u_{n+1} = -40u_n$","$u_{n+1} = u_n - 40$","$u_{n+1} = u_n + 600$","$u_{n+1} = u_n + 40$"],
             "correctAnswerIndex": 1,
-            "explanation": "Pour une suite arithmétique, $u_{n+1} = u_n + r$ ; ici la raison vaut $250$, donc on ajoute $250$ à chaque terme."
+            "explanation": "Pour une suite arithmétique, $u_{n+1} = u_n + r$ ; ici $r = -40$, donc on retire $40$ à chaque terme."
           }
         },
         {
@@ -197,15 +192,10 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p01_q1",
           "type": "mcq",
-          "prompt": "Une suite $(u_n)$ est arithmétique de raison $250$ avec $u_0 = 125$. Quelle relation la définit ?",
-          "options": [
-            "$u_{n+1} = 250u_n$",
-            "$u_{n+1} = u_n + 250$",
-            "$u_{n+1} = u_n + 125$",
-            "$u_{n+1} = u_n - 250$"
-          ],
+          "prompt": "Une suite $(u_n)$ est arithmétique de raison $-40$ avec $u_0 = 600$. Quelle relation la définit ?",
+          "options": ["$u_{n+1} = -40u_n$","$u_{n+1} = u_n - 40$","$u_{n+1} = u_n + 600$","$u_{n+1} = u_n + 40$"],
           "correctAnswerIndex": 1,
-          "explanation": "Pour une suite arithmétique, $u_{n+1} = u_n + r$ ; ici la raison vaut $250$, donc on ajoute $250$ à chaque terme."
+          "explanation": "Pour une suite arithmétique, $u_{n+1} = u_n + r$ ; ici $r = -40$, donc on retire $40$ à chaque terme."
         },
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p01_q2",
@@ -438,10 +428,10 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p02_q7",
             "type": "fill_words",
-            "prompt": "De $u_1$ à $u_{26}$, il y a ___ termes consécutifs.",
-            "options": ["$26$","$25$","$27$","$24$"],
+            "prompt": "De $u_5$ à $u_{31}$, il y a ___ termes consécutifs.",
+            "options": ["$27$","$26$","$28$","$31$"],
             "correctAnswerIndex": 0,
-            "explanation": "$26 - 1 + 1 = 26$ termes."
+            "explanation": "$31 - 5 + 1 = 27$ termes : sans le « $+1$ », on en oublie un."
           }
         },
         {
@@ -549,10 +539,10 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p02_q7",
           "type": "fill_words",
-          "prompt": "De $u_1$ à $u_{26}$, il y a ___ termes consécutifs.",
-          "options": ["$26$","$25$","$27$","$24$"],
+          "prompt": "De $u_5$ à $u_{31}$, il y a ___ termes consécutifs.",
+          "options": ["$27$","$26$","$28$","$31$"],
           "correctAnswerIndex": 0,
-          "explanation": "$26 - 1 + 1 = 26$ termes."
+          "explanation": "$31 - 5 + 1 = 27$ termes : sans le « $+1$ », on en oublie un."
         },
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p02_relier",
@@ -963,15 +953,10 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p04_q5",
             "type": "mcq",
-            "prompt": "Pour une suite géométrique de raison $q \\neq 1$, la somme $v_0 + v_1 + \\cdots + v_n$ vaut :",
-            "options": [
-              "$v_0 \\times \\frac{1 - q^{n+1}}{1 - q}$",
-              "$v_0 \\times \\frac{1 - q^n}{1 - q}$",
-              "$(n + 1) \\times \\frac{v_0 + v_n}{2}$",
-              "$v_0 \\times \\frac{1 - q^{n+1}}{1 + q}$"
-            ],
+            "prompt": "Une suite géométrique a pour premier terme $v_0 = 3$ et pour raison $q = 2$. Que vaut $v_0 + v_1 + v_2 + v_3 + v_4$ ?",
+            "options": ["$93$","$45$","$48$","$189$"],
             "correctAnswerIndex": 0,
-            "explanation": "C'est la formule de la leçon, avec l'exposant $n + 1$ égal au nombre de termes. La formule avec la moyenne des termes extrêmes est celle des suites arithmétiques."
+            "explanation": "Il y a $5$ termes : $3 \\times \\frac{1 - 2^5}{1 - 2} = 3 \\times \\frac{-31}{-1} = 93$. Vérification : $3 + 6 + 12 + 24 + 48 = 93$."
           }
         },
         {
@@ -1000,15 +985,10 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p04_q7",
             "type": "mcq",
-            "prompt": "Pour la suite géométrique de raison $\\frac{1}{2}$ et de premier terme $v_1 = 48$, la somme $S_n = v_1 + \\cdots + v_n$ vaut :",
-            "options": [
-              "$48 \\left(1 - \\left(\\frac{1}{2}\\right)^n\\right)$",
-              "$96 \\left(\\frac{1}{2}\\right)^n$",
-              "$48n$",
-              "$96 \\left(1 - \\left(\\frac{1}{2}\\right)^n\\right)$"
-            ],
+            "prompt": "Pour la suite géométrique de raison $\\frac{1}{3}$ et de premier terme $v_1 = 30$, la somme $S_n = v_1 + \\cdots + v_n$ vaut :",
+            "options": ["$30 \\left(1 - \\left(\\frac{1}{3}\\right)^n\\right)$","$45 \\left(\\frac{1}{3}\\right)^n$","$30n$","$45 \\left(1 - \\left(\\frac{1}{3}\\right)^n\\right)$"],
             "correctAnswerIndex": 3,
-            "explanation": "$S_n = 48 \\times \\frac{1 - \\left(\\frac{1}{2}\\right)^n}{\\frac{1}{2}} = 96 \\left(1 - \\left(\\frac{1}{2}\\right)^n\\right)$ : diviser par $\\frac{1}{2}$ double le coefficient."
+            "explanation": "$S_n = 30 \\times \\frac{1 - \\left(\\frac{1}{3}\\right)^n}{1 - \\frac{1}{3}} = 30 \\times \\frac{3}{2} \\left(1 - \\left(\\frac{1}{3}\\right)^n\\right) = 45 \\left(1 - \\left(\\frac{1}{3}\\right)^n\\right)$."
           }
         },
         {
@@ -1090,15 +1070,10 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p04_q5",
           "type": "mcq",
-          "prompt": "Pour une suite géométrique de raison $q \\neq 1$, la somme $v_0 + v_1 + \\cdots + v_n$ vaut :",
-          "options": [
-            "$v_0 \\times \\frac{1 - q^{n+1}}{1 - q}$",
-            "$v_0 \\times \\frac{1 - q^n}{1 - q}$",
-            "$(n + 1) \\times \\frac{v_0 + v_n}{2}$",
-            "$v_0 \\times \\frac{1 - q^{n+1}}{1 + q}$"
-          ],
+          "prompt": "Une suite géométrique a pour premier terme $v_0 = 3$ et pour raison $q = 2$. Que vaut $v_0 + v_1 + v_2 + v_3 + v_4$ ?",
+          "options": ["$93$","$45$","$48$","$189$"],
           "correctAnswerIndex": 0,
-          "explanation": "C'est la formule de la leçon, avec l'exposant $n + 1$ égal au nombre de termes. La formule avec la moyenne des termes extrêmes est celle des suites arithmétiques."
+          "explanation": "Il y a $5$ termes : $3 \\times \\frac{1 - 2^5}{1 - 2} = 3 \\times \\frac{-31}{-1} = 93$. Vérification : $3 + 6 + 12 + 24 + 48 = 93$."
         },
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p04_q6",
@@ -1111,15 +1086,10 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p04_q7",
           "type": "mcq",
-          "prompt": "Pour la suite géométrique de raison $\\frac{1}{2}$ et de premier terme $v_1 = 48$, la somme $S_n = v_1 + \\cdots + v_n$ vaut :",
-          "options": [
-            "$48 \\left(1 - \\left(\\frac{1}{2}\\right)^n\\right)$",
-            "$96 \\left(\\frac{1}{2}\\right)^n$",
-            "$48n$",
-            "$96 \\left(1 - \\left(\\frac{1}{2}\\right)^n\\right)$"
-          ],
+          "prompt": "Pour la suite géométrique de raison $\\frac{1}{3}$ et de premier terme $v_1 = 30$, la somme $S_n = v_1 + \\cdots + v_n$ vaut :",
+          "options": ["$30 \\left(1 - \\left(\\frac{1}{3}\\right)^n\\right)$","$45 \\left(\\frac{1}{3}\\right)^n$","$30n$","$45 \\left(1 - \\left(\\frac{1}{3}\\right)^n\\right)$"],
           "correctAnswerIndex": 3,
-          "explanation": "$S_n = 48 \\times \\frac{1 - \\left(\\frac{1}{2}\\right)^n}{\\frac{1}{2}} = 96 \\left(1 - \\left(\\frac{1}{2}\\right)^n\\right)$ : diviser par $\\frac{1}{2}$ double le coefficient."
+          "explanation": "$S_n = 30 \\times \\frac{1 - \\left(\\frac{1}{3}\\right)^n}{1 - \\frac{1}{3}} = 30 \\times \\frac{3}{2} \\left(1 - \\left(\\frac{1}{3}\\right)^n\\right) = 45 \\left(1 - \\left(\\frac{1}{3}\\right)^n\\right)$."
         },
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p04_relier",
@@ -1297,15 +1267,10 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p05_q7",
             "type": "mcq",
-            "prompt": "Une promotion place $300000$ F CFA à $5\\%$ par mois. Au bout de combien de mois le capital dépasse-t-il $400000$ F CFA ?",
-            "options": [
-              "$40$ mois",
-              "$12$ mois",
-              "$20$ mois",
-              "$6$ mois"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le capital suit une suite géométrique de raison $1{,}05$ : $300000 \\times (1{,}05)^6 = 402028{,}69 > 400000$. L'option 1, arithmétique, demanderait $40$ mois."
+            "prompt": "Une coopérative place $200000$ F CFA à $3\\%$ par mois (intérêts composés). Au bout de combien de mois le capital dépasse-t-il $250000$ F CFA ?",
+            "options": ["$7$ mois","$8$ mois","$9$ mois","$12$ mois"],
+            "correctAnswerIndex": 1,
+            "explanation": "Le capital suit une suite géométrique de raison $1{,}03$ : $200000 \\times (1{,}03)^7 \\approx 245974{,}77 < 250000$ et $200000 \\times (1{,}03)^8 \\approx 253354{,}02 > 250000$. Il faut donc $8$ mois."
           }
         },
         {
@@ -1408,15 +1373,10 @@ export const MATHS_TLE_A_L05_SUITES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p05_q7",
           "type": "mcq",
-          "prompt": "Une promotion place $300000$ F CFA à $5\\%$ par mois. Au bout de combien de mois le capital dépasse-t-il $400000$ F CFA ?",
-          "options": [
-            "$40$ mois",
-            "$12$ mois",
-            "$20$ mois",
-            "$6$ mois"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le capital suit une suite géométrique de raison $1{,}05$ : $300000 \\times (1{,}05)^6 = 402028{,}69 > 400000$. L'option 1, arithmétique, demanderait $40$ mois."
+          "prompt": "Une coopérative place $200000$ F CFA à $3\\%$ par mois (intérêts composés). Au bout de combien de mois le capital dépasse-t-il $250000$ F CFA ?",
+          "options": ["$7$ mois","$8$ mois","$9$ mois","$12$ mois"],
+          "correctAnswerIndex": 1,
+          "explanation": "Le capital suit une suite géométrique de raison $1{,}03$ : $200000 \\times (1{,}03)^7 \\approx 245974{,}77 < 250000$ et $200000 \\times (1{,}03)^8 \\approx 253354{,}02 > 250000$. Il faut donc $8$ mois."
         },
         {
           "id": "terminale_a1_maths_numerique_l05_suites_numeriques_p05_relier",

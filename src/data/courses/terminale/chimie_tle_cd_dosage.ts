@@ -361,15 +361,10 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_chimie_l11_dosage_p02_q2",
             "type": "mcq",
-            "prompt": "Pour doser un vinaigre dilué, on place dans la burette une solution de soude de concentration Cb = 10⁻¹ mol/L. La concentration de cette solution de soude vaut :",
-            "options": [
-              "10⁻² mol/L",
-              "10⁻¹ mol/L",
-              "1 mol/L",
-              "Elle est inconnue"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "La soude est le réactif titrant : sa concentration doit être connue, ici Cb = 10⁻¹ mol/L."
+            "prompt": "Pour doser un vinaigre dilué, on prépare la soude de la burette en dissolvant 1,0 g de NaOH (M = 40 g/mol) dans 500 mL d'eau. La concentration de cette solution de soude vaut :",
+            "options": ["5 × 10⁻² mol/L","10⁻¹ mol/L","2 mol/L","2,5 × 10⁻² mol/L"],
+            "correctAnswerIndex": 0,
+            "explanation": "n = 1,0 / 40 = 0,025 mol, donc Cb = 0,025 / 0,500 = 5 × 10⁻² mol/L. La soude est le réactif titrant : sa concentration doit être connue."
           }
         },
         {
@@ -502,15 +497,10 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
         {
           "id": "terminale_c_chimie_l11_dosage_p02_q2",
           "type": "mcq",
-          "prompt": "Pour doser un vinaigre dilué, on place dans la burette une solution de soude de concentration Cb = 10⁻¹ mol/L. La concentration de cette solution de soude vaut :",
-          "options": [
-            "10⁻² mol/L",
-            "10⁻¹ mol/L",
-            "1 mol/L",
-            "Elle est inconnue"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "La soude est le réactif titrant : sa concentration doit être connue, ici Cb = 10⁻¹ mol/L."
+          "prompt": "Pour doser un vinaigre dilué, on prépare la soude de la burette en dissolvant 1,0 g de NaOH (M = 40 g/mol) dans 500 mL d'eau. La concentration de cette solution de soude vaut :",
+          "options": ["5 × 10⁻² mol/L","10⁻¹ mol/L","2 mol/L","2,5 × 10⁻² mol/L"],
+          "correctAnswerIndex": 0,
+          "explanation": "n = 1,0 / 40 = 0,025 mol, donc Cb = 0,025 / 0,500 = 5 × 10⁻² mol/L. La soude est le réactif titrant : sa concentration doit être connue."
         },
         {
           "id": "terminale_c_chimie_l11_dosage_p02_q3",
@@ -922,14 +912,10 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_chimie_l11_dosage_p04_q2",
             "type": "fill_words",
-            "prompt": "Va = 10 mL de vinaigre dilué sont dosés par de la soude à 10⁻¹ mol/L ; VbE = 13 mL. La concentration du vinaigre dilué vaut ___ mol/L.",
-            "options": [
-              "0,13",
-              "0,013",
-              "1,3"
-            ],
+            "prompt": "Va = 20 mL de vinaigre dilué sont dosés par de la soude à 10⁻¹ mol/L ; VbE = 15 mL. La concentration du vinaigre dilué vaut ___ mol/L.",
+            "options": ["0,075","0,75","0,0075"],
             "correctAnswerIndex": 0,
-            "explanation": "Ca = Cb × VbE / Va = 0,1 × 13 / 10 = 0,13 mol/L."
+            "explanation": "Ca = Cb × VbE / Va = 0,1 × 15 / 20 = 0,075 mol/L."
           }
         },
         {
@@ -942,15 +928,10 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_chimie_l11_dosage_p04_q3",
             "type": "mcq",
-            "prompt": "La concentration du vinaigre commercial (dilué 10 fois avant dosage) vaut :",
-            "options": [
-              "0,13 mol/L",
-              "0,013 mol/L",
-              "1,3 mol/L",
-              "13 mol/L"
-            ],
+            "prompt": "Un vinaigre commercial a été dilué 20 fois avant le dosage ; la solution diluée a pour concentration Ca = 0,075 mol/L. La concentration du vinaigre commercial vaut :",
+            "options": ["0,075 mol/L","0,15 mol/L","1,5 mol/L","15 mol/L"],
             "correctAnswerIndex": 2,
-            "explanation": "La solution dosée a été diluée 10 fois : C₀ = 10 × Ca = 10 × 0,13 = 1,3 mol/L."
+            "explanation": "Facteur de dilution 20 : C₀ = 20 × Ca = 20 × 0,075 = 1,5 mol/L."
           }
         },
         {
@@ -1063,27 +1044,18 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
         {
           "id": "terminale_c_chimie_l11_dosage_p04_q2",
           "type": "fill_words",
-          "prompt": "Va = 10 mL de vinaigre dilué sont dosés par de la soude à 10⁻¹ mol/L ; VbE = 13 mL. La concentration du vinaigre dilué vaut ___ mol/L.",
-          "options": [
-            "0,13",
-            "0,013",
-            "1,3"
-          ],
+          "prompt": "Va = 20 mL de vinaigre dilué sont dosés par de la soude à 10⁻¹ mol/L ; VbE = 15 mL. La concentration du vinaigre dilué vaut ___ mol/L.",
+          "options": ["0,075","0,75","0,0075"],
           "correctAnswerIndex": 0,
-          "explanation": "Ca = Cb × VbE / Va = 0,1 × 13 / 10 = 0,13 mol/L."
+          "explanation": "Ca = Cb × VbE / Va = 0,1 × 15 / 20 = 0,075 mol/L."
         },
         {
           "id": "terminale_c_chimie_l11_dosage_p04_q3",
           "type": "mcq",
-          "prompt": "La concentration du vinaigre commercial (dilué 10 fois avant dosage) vaut :",
-          "options": [
-            "0,13 mol/L",
-            "0,013 mol/L",
-            "1,3 mol/L",
-            "13 mol/L"
-          ],
+          "prompt": "Un vinaigre commercial a été dilué 20 fois avant le dosage ; la solution diluée a pour concentration Ca = 0,075 mol/L. La concentration du vinaigre commercial vaut :",
+          "options": ["0,075 mol/L","0,15 mol/L","1,5 mol/L","15 mol/L"],
           "correctAnswerIndex": 2,
-          "explanation": "La solution dosée a été diluée 10 fois : C₀ = 10 × Ca = 10 × 0,13 = 1,3 mol/L."
+          "explanation": "Facteur de dilution 20 : C₀ = 20 × Ca = 20 × 0,075 = 1,5 mol/L."
         },
         {
           "id": "terminale_c_chimie_l11_dosage_p04_q4",
@@ -1202,15 +1174,10 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_chimie_l11_dosage_p05_q2",
             "type": "mcq",
-            "prompt": "On dose 50,0 mL d'acide méthanoïque par la soude (CB = 0,10 mol/L). Sur la courbe pH = f(V), la méthode des tangentes parallèles place le point d'équivalence à une abscisse d'environ 21,5 mL. Le volume de soude versé à l'équivalence vaut donc :",
-            "options": [
-              "50 mL",
-              "21,5 mL",
-              "10 mL",
-              "43 mL"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "Le volume équivalent est l'abscisse du point E trouvé par la méthode des tangentes parallèles, ici environ 21,5 mL."
+            "prompt": "On dose 50,0 mL d'acide méthanoïque par la soude (CB = 0,10 mol/L) ; la méthode des tangentes parallèles donne VBE = 21,5 mL. La concentration de l'acide vaut :",
+            "options": ["0,043 mol/L","0,43 mol/L","0,10 mol/L","0,0215 mol/L"],
+            "correctAnswerIndex": 0,
+            "explanation": "À l'équivalence, CA·VA = CB·VBE : CA = 0,10 × 21,5 / 50,0 = 0,043 mol/L."
           }
         },
         {
@@ -1242,15 +1209,10 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_chimie_l11_dosage_p05_q4",
             "type": "mcq",
-            "prompt": "On dose VA = 10 mL d'un acide fort HA par une base forte (CB = 10⁻¹ mol/L) ; la courbe pH-métrique donne un volume équivalent de 11 mL. La concentration de l'acide vaut :",
-            "options": [
-              "0,10 mol/L",
-              "0,011 mol/L",
-              "1,1 mol/L",
-              "0,11 mol/L"
-            ],
+            "prompt": "On dose VA = 20 mL d'un acide fort HA par une base forte (CB = 5 × 10⁻² mol/L) ; la courbe pH-métrique donne un volume équivalent de 16 mL. La concentration de l'acide vaut :",
+            "options": ["0,05 mol/L","0,4 mol/L","0,025 mol/L","0,04 mol/L"],
             "correctAnswerIndex": 3,
-            "explanation": "Le volume équivalent lu sur la courbe (11 mL) donne CA = CB·VBE/VA = 0,11 mol/L."
+            "explanation": "CA = CB·VBE/VA = 5 × 10⁻² × 16 / 20 = 0,04 mol/L."
           }
         },
         {
@@ -1343,15 +1305,10 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
         {
           "id": "terminale_c_chimie_l11_dosage_p05_q2",
           "type": "mcq",
-          "prompt": "On dose 50,0 mL d'acide méthanoïque par la soude (CB = 0,10 mol/L). Sur la courbe pH = f(V), la méthode des tangentes parallèles place le point d'équivalence à une abscisse d'environ 21,5 mL. Le volume de soude versé à l'équivalence vaut donc :",
-          "options": [
-            "50 mL",
-            "21,5 mL",
-            "10 mL",
-            "43 mL"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "Le volume équivalent est l'abscisse du point E trouvé par la méthode des tangentes parallèles, ici environ 21,5 mL."
+          "prompt": "On dose 50,0 mL d'acide méthanoïque par la soude (CB = 0,10 mol/L) ; la méthode des tangentes parallèles donne VBE = 21,5 mL. La concentration de l'acide vaut :",
+          "options": ["0,043 mol/L","0,43 mol/L","0,10 mol/L","0,0215 mol/L"],
+          "correctAnswerIndex": 0,
+          "explanation": "À l'équivalence, CA·VA = CB·VBE : CA = 0,10 × 21,5 / 50,0 = 0,043 mol/L."
         },
         {
           "id": "terminale_c_chimie_l11_dosage_p05_q3",
@@ -1367,15 +1324,10 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
         {
           "id": "terminale_c_chimie_l11_dosage_p05_q4",
           "type": "mcq",
-          "prompt": "On dose VA = 10 mL d'un acide fort HA par une base forte (CB = 10⁻¹ mol/L) ; la courbe pH-métrique donne un volume équivalent de 11 mL. La concentration de l'acide vaut :",
-          "options": [
-            "0,10 mol/L",
-            "0,011 mol/L",
-            "1,1 mol/L",
-            "0,11 mol/L"
-          ],
+          "prompt": "On dose VA = 20 mL d'un acide fort HA par une base forte (CB = 5 × 10⁻² mol/L) ; la courbe pH-métrique donne un volume équivalent de 16 mL. La concentration de l'acide vaut :",
+          "options": ["0,05 mol/L","0,4 mol/L","0,025 mol/L","0,04 mol/L"],
           "correctAnswerIndex": 3,
-          "explanation": "Le volume équivalent lu sur la courbe (11 mL) donne CA = CB·VBE/VA = 0,11 mol/L."
+          "explanation": "CA = CB·VBE/VA = 5 × 10⁻² × 16 / 20 = 0,04 mol/L."
         },
         {
           "id": "terminale_c_chimie_l11_dosage_p05_q5",
@@ -1463,15 +1415,10 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_chimie_l11_dosage_p06_q1",
             "type": "mcq",
-            "prompt": "On dose 50 mL d'une solution d'acide benzoïque par la soude (Cb = 10⁻¹ mol/L) ; la phénolphtaléine vire pour 20 mL de soude versée. La concentration de la solution d'acide benzoïque vaut :",
-            "options": [
-              "4 × 10⁻² mol/L",
-              "4 × 10⁻¹ mol/L",
-              "2,5 × 10⁻² mol/L",
-              "10⁻¹ mol/L"
-            ],
+            "prompt": "On dose 25 mL d'une solution d'acide benzoïque par la soude (Cb = 5 × 10⁻² mol/L) ; la phénolphtaléine vire pour 12 mL de soude versée. La concentration de la solution d'acide benzoïque vaut :",
+            "options": ["2,4 × 10⁻² mol/L","2,4 × 10⁻¹ mol/L","5 × 10⁻² mol/L","1,04 × 10⁻¹ mol/L"],
             "correctAnswerIndex": 0,
-            "explanation": "Ca = Cb·VbE/Va = 10⁻¹ × 20 / 50 = 4 × 10⁻² mol/L."
+            "explanation": "Ca = Cb·VbE/Va = 5 × 10⁻² × 12 / 25 = 2,4 × 10⁻² mol/L."
           }
         },
         {
@@ -1524,14 +1471,10 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_chimie_l11_dosage_p06_q4",
             "type": "fill_words",
-            "prompt": "10 mL de vinaigre dilué sont dosés par de la potasse à 10⁻² mol/L ; VE = 11,5 mL. On trouve C₁ = ___ mol/L.",
-            "options": [
-              "1,15 × 10⁻²",
-              "1,15 × 10⁻³",
-              "1,15 × 10⁻¹"
-            ],
+            "prompt": "20 mL de vinaigre dilué sont dosés par de la potasse à 10⁻² mol/L ; VE = 17 mL. On trouve C₁ = ___ mol/L.",
+            "options": ["8,5 × 10⁻³","8,5 × 10⁻²","1,7 × 10⁻²"],
             "correctAnswerIndex": 0,
-            "explanation": "C₁ = 10⁻² × 11,5 / 10 = 1,15 × 10⁻² mol/L."
+            "explanation": "C₁ = C₂·VE/V₁ = 10⁻² × 17 / 20 = 8,5 × 10⁻³ mol/L."
           }
         },
         {
@@ -1612,15 +1555,10 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
         {
           "id": "terminale_c_chimie_l11_dosage_p06_q1",
           "type": "mcq",
-          "prompt": "On dose 50 mL d'une solution d'acide benzoïque par la soude (Cb = 10⁻¹ mol/L) ; la phénolphtaléine vire pour 20 mL de soude versée. La concentration de la solution d'acide benzoïque vaut :",
-          "options": [
-            "4 × 10⁻² mol/L",
-            "4 × 10⁻¹ mol/L",
-            "2,5 × 10⁻² mol/L",
-            "10⁻¹ mol/L"
-          ],
+          "prompt": "On dose 25 mL d'une solution d'acide benzoïque par la soude (Cb = 5 × 10⁻² mol/L) ; la phénolphtaléine vire pour 12 mL de soude versée. La concentration de la solution d'acide benzoïque vaut :",
+          "options": ["2,4 × 10⁻² mol/L","2,4 × 10⁻¹ mol/L","5 × 10⁻² mol/L","1,04 × 10⁻¹ mol/L"],
           "correctAnswerIndex": 0,
-          "explanation": "Ca = Cb·VbE/Va = 10⁻¹ × 20 / 50 = 4 × 10⁻² mol/L."
+          "explanation": "Ca = Cb·VbE/Va = 5 × 10⁻² × 12 / 25 = 2,4 × 10⁻² mol/L."
         },
         {
           "id": "terminale_c_chimie_l11_dosage_p06_q2",
@@ -1649,14 +1587,10 @@ export const CHIMIE_TLE_CD_L11_DOSAGE: CurriculumChapter = {
         {
           "id": "terminale_c_chimie_l11_dosage_p06_q4",
           "type": "fill_words",
-          "prompt": "10 mL de vinaigre dilué sont dosés par de la potasse à 10⁻² mol/L ; VE = 11,5 mL. On trouve C₁ = ___ mol/L.",
-          "options": [
-            "1,15 × 10⁻²",
-            "1,15 × 10⁻³",
-            "1,15 × 10⁻¹"
-          ],
+          "prompt": "20 mL de vinaigre dilué sont dosés par de la potasse à 10⁻² mol/L ; VE = 17 mL. On trouve C₁ = ___ mol/L.",
+          "options": ["8,5 × 10⁻³","8,5 × 10⁻²","1,7 × 10⁻²"],
           "correctAnswerIndex": 0,
-          "explanation": "C₁ = 10⁻² × 11,5 / 10 = 1,15 × 10⁻² mol/L."
+          "explanation": "C₁ = C₂·VE/V₁ = 10⁻² × 17 / 20 = 8,5 × 10⁻³ mol/L."
         },
         {
           "id": "terminale_c_chimie_l11_dosage_p06_q5",

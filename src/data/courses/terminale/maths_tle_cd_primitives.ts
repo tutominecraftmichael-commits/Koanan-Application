@@ -69,10 +69,10 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p01_q2",
             "type": "fill_words",
-            "prompt": "Une primitive sur $\\mathbb{R}$ de $f(x) = 3x^2 + 1$ est $F(x)$ = ___.",
-            "options": ["$x^3 + x - 9$","$6x$","$x^3 + 1$","$3x^2 + 1$"],
+            "prompt": "Une primitive sur $\\mathbb{R}$ de $f(x) = 4x^3 - 2$ est $F(x)$ = ___.",
+            "options": ["$x^4 - 2x + 7$","$12x^2$","$x^4 - 2$","$4x^3 - 2x$"],
             "correctAnswerIndex": 0,
-            "explanation": "$(x^3 + x - 9)' = 3x^2 + 1$ ; la constante $-9$ ne change rien."
+            "explanation": "$(x^4 - 2x + 7)' = 4x^3 - 2$ ; la constante $7$ ne change rien."
           }
         },
         {
@@ -199,10 +199,10 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p01_q2",
           "type": "fill_words",
-          "prompt": "Une primitive sur $\\mathbb{R}$ de $f(x) = 3x^2 + 1$ est $F(x)$ = ___.",
-          "options": ["$x^3 + x - 9$","$6x$","$x^3 + 1$","$3x^2 + 1$"],
+          "prompt": "Une primitive sur $\\mathbb{R}$ de $f(x) = 4x^3 - 2$ est $F(x)$ = ___.",
+          "options": ["$x^4 - 2x + 7$","$12x^2$","$x^4 - 2$","$4x^3 - 2x$"],
           "correctAnswerIndex": 0,
-          "explanation": "$(x^3 + x - 9)' = 3x^2 + 1$ ; la constante $-9$ ne change rien."
+          "explanation": "$(x^4 - 2x + 7)' = 4x^3 - 2$ ; la constante $7$ ne change rien."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p01_q3",
@@ -333,15 +333,10 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p02_q2",
             "type": "mcq",
-            "prompt": "Soit $f(x) = x^2 - x$ sur $\\mathbb{R}$. Laquelle de ces fonctions est une primitive de $f$ ?",
-            "options": [
-              "$G(x) = \\frac{x^3}{3} - \\frac{x^2}{2} - 29$",
-              "$G(x) = \\frac{x^3}{3} - \\frac{x^2}{2} - 29x$",
-              "$G(x) = x^3 - x^2$",
-              "$G(x) = \\frac{x^3}{3} + \\frac{x^2}{2}$"
-            ],
+            "prompt": "Soit $f(x) = x^3 + 2x$ sur $\\mathbb{R}$. Laquelle de ces fonctions est une primitive de $f$ ?",
+            "options": ["$G(x) = \\frac{x^4}{4} + x^2 + 15$","$G(x) = \\frac{x^4}{4} + x^2 + 15x$","$G(x) = 3x^2 + 2$","$G(x) = x^4 + x^2$"],
             "correctAnswerIndex": 0,
-            "explanation": "La dérivée de $\\frac{x^3}{3} - \\frac{x^2}{2} - 29$ est $x^2 - x = f(x)$ : c'est une primitive de $f$ (la constante $-29$ disparaît à la dérivation)."
+            "explanation": "La dérivée de $\\frac{x^4}{4} + x^2 + 15$ est $x^3 + 2x = f(x)$ : la constante $15$ disparaît à la dérivation, alors que $15x$ donnerait $+15$."
           }
         },
         {
@@ -354,10 +349,10 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p02_q3",
             "type": "fill_words",
-            "prompt": "Les primitives sur $]0 ; +\\infty[$ de $f(x) = -\\frac{1}{x^2}$ sont les fonctions $x \\mapsto$ ___ $+ c$, $c \\in \\mathbb{R}$.",
-            "options": ["$\\frac{1}{x}$","$-\\frac{1}{x}$","$\\frac{1}{x^2}$","$\\ln x$"],
+            "prompt": "Les primitives sur $]0 ; +\\infty[$ de $f(x) = \\frac{3}{x^4}$ sont les fonctions $x \\mapsto$ ___ $+ c$, $c \\in \\mathbb{R}$.",
+            "options": ["$-\\frac{1}{x^3}$","$\\frac{1}{x^3}$","$-\\frac{12}{x^5}$","$-\\frac{3}{x^3}$"],
             "correctAnswerIndex": 0,
-            "explanation": "$\\left(\\frac{1}{x}\\right)' = -\\frac{1}{x^2}$."
+            "explanation": "$\\left(-\\frac{1}{x^3}\\right)' = \\left(-x^{-3}\\right)' = 3x^{-4} = \\frac{3}{x^4}$."
           }
         },
         {
@@ -463,23 +458,18 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p02_q2",
           "type": "mcq",
-          "prompt": "Soit $f(x) = x^2 - x$ sur $\\mathbb{R}$. Laquelle de ces fonctions est une primitive de $f$ ?",
-          "options": [
-            "$G(x) = \\frac{x^3}{3} - \\frac{x^2}{2} - 29$",
-            "$G(x) = \\frac{x^3}{3} - \\frac{x^2}{2} - 29x$",
-            "$G(x) = x^3 - x^2$",
-            "$G(x) = \\frac{x^3}{3} + \\frac{x^2}{2}$"
-          ],
+          "prompt": "Soit $f(x) = x^3 + 2x$ sur $\\mathbb{R}$. Laquelle de ces fonctions est une primitive de $f$ ?",
+          "options": ["$G(x) = \\frac{x^4}{4} + x^2 + 15$","$G(x) = \\frac{x^4}{4} + x^2 + 15x$","$G(x) = 3x^2 + 2$","$G(x) = x^4 + x^2$"],
           "correctAnswerIndex": 0,
-          "explanation": "La dérivée de $\\frac{x^3}{3} - \\frac{x^2}{2} - 29$ est $x^2 - x = f(x)$ : c'est une primitive de $f$ (la constante $-29$ disparaît à la dérivation)."
+          "explanation": "La dérivée de $\\frac{x^4}{4} + x^2 + 15$ est $x^3 + 2x = f(x)$ : la constante $15$ disparaît à la dérivation, alors que $15x$ donnerait $+15$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p02_q3",
           "type": "fill_words",
-          "prompt": "Les primitives sur $]0 ; +\\infty[$ de $f(x) = -\\frac{1}{x^2}$ sont les fonctions $x \\mapsto$ ___ $+ c$, $c \\in \\mathbb{R}$.",
-          "options": ["$\\frac{1}{x}$","$-\\frac{1}{x}$","$\\frac{1}{x^2}$","$\\ln x$"],
+          "prompt": "Les primitives sur $]0 ; +\\infty[$ de $f(x) = \\frac{3}{x^4}$ sont les fonctions $x \\mapsto$ ___ $+ c$, $c \\in \\mathbb{R}$.",
+          "options": ["$-\\frac{1}{x^3}$","$\\frac{1}{x^3}$","$-\\frac{12}{x^5}$","$-\\frac{3}{x^3}$"],
           "correctAnswerIndex": 0,
-          "explanation": "$\\left(\\frac{1}{x}\\right)' = -\\frac{1}{x^2}$."
+          "explanation": "$\\left(-\\frac{1}{x^3}\\right)' = \\left(-x^{-3}\\right)' = 3x^{-4} = \\frac{3}{x^4}$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p02_q4",
@@ -596,15 +586,10 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p03_q2",
             "type": "mcq",
-            "prompt": "Quelles sont les primitives sur $]0 ; +\\infty[$ de $f(x) = \\frac{1}{x^5}$ ?",
-            "options": [
-              "$x \\mapsto -\\frac{1}{4x^4} + c$, où $c \\in \\mathbb{R}$",
-              "$x \\mapsto \\frac{1}{4x^4} + c$, où $c \\in \\mathbb{R}$",
-              "$x \\mapsto -\\frac{1}{5x^6} + c$, où $c \\in \\mathbb{R}$",
-              "$x \\mapsto -5x^{-6} + c$, où $c \\in \\mathbb{R}$"
-            ],
+            "prompt": "Quelles sont les primitives sur $]0 ; +\\infty[$ de $f(x) = \\frac{1}{x^3}$ ?",
+            "options": ["$x \\mapsto -\\frac{1}{2x^2} + c$, où $c \\in \\mathbb{R}$","$x \\mapsto \\frac{1}{2x^2} + c$, où $c \\in \\mathbb{R}$","$x \\mapsto -\\frac{1}{4x^4} + c$, où $c \\in \\mathbb{R}$","$x \\mapsto -3x^{-4} + c$, où $c \\in \\mathbb{R}$"],
             "correctAnswerIndex": 0,
-            "explanation": "$\\frac{1}{x^5} = x^{-5}$ : une primitive est $\\frac{1}{-4}x^{-4} = -\\frac{1}{4x^4}$."
+            "explanation": "$\\frac{1}{x^3} = x^{-3}$ : avec $r = -3$, une primitive est $\\frac{1}{-2}x^{-2} = -\\frac{1}{2x^2}$."
           }
         },
         {
@@ -726,15 +711,10 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p03_q2",
           "type": "mcq",
-          "prompt": "Quelles sont les primitives sur $]0 ; +\\infty[$ de $f(x) = \\frac{1}{x^5}$ ?",
-          "options": [
-            "$x \\mapsto -\\frac{1}{4x^4} + c$, où $c \\in \\mathbb{R}$",
-            "$x \\mapsto \\frac{1}{4x^4} + c$, où $c \\in \\mathbb{R}$",
-            "$x \\mapsto -\\frac{1}{5x^6} + c$, où $c \\in \\mathbb{R}$",
-            "$x \\mapsto -5x^{-6} + c$, où $c \\in \\mathbb{R}$"
-          ],
+          "prompt": "Quelles sont les primitives sur $]0 ; +\\infty[$ de $f(x) = \\frac{1}{x^3}$ ?",
+          "options": ["$x \\mapsto -\\frac{1}{2x^2} + c$, où $c \\in \\mathbb{R}$","$x \\mapsto \\frac{1}{2x^2} + c$, où $c \\in \\mathbb{R}$","$x \\mapsto -\\frac{1}{4x^4} + c$, où $c \\in \\mathbb{R}$","$x \\mapsto -3x^{-4} + c$, où $c \\in \\mathbb{R}$"],
           "correctAnswerIndex": 0,
-          "explanation": "$\\frac{1}{x^5} = x^{-5}$ : une primitive est $\\frac{1}{-4}x^{-4} = -\\frac{1}{4x^4}$."
+          "explanation": "$\\frac{1}{x^3} = x^{-3}$ : avec $r = -3$, une primitive est $\\frac{1}{-2}x^{-2} = -\\frac{1}{2x^2}$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p03_q3",
@@ -882,15 +862,10 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p04_q4",
             "type": "mcq",
-            "prompt": "Quelles sont les primitives sur $\\mathbb{R}$ de $f(x) = 8x^2 + 5x - 9$ ?",
-            "options": [
-              "$x \\mapsto \\frac{8}{3}x^3 + \\frac{5}{2}x^2 - 9x + c$, où $c \\in \\mathbb{R}$",
-              "$x \\mapsto 8x^3 + 5x^2 - 9x + c$, où $c \\in \\mathbb{R}$",
-              "$x \\mapsto \\frac{8}{3}x^3 + \\frac{5}{2}x^2 + 9x + c$, où $c \\in \\mathbb{R}$",
-              "$x \\mapsto \\frac{8}{3}x^3 - \\frac{5}{2}x^2 - 9x + c$, où $c \\in \\mathbb{R}$"
-            ],
+            "prompt": "Quelles sont les primitives sur $\\mathbb{R}$ de $f(x) = 6x^2 - 4x + 7$ ?",
+            "options": ["$x \\mapsto 2x^3 - 2x^2 + 7x + c$, où $c \\in \\mathbb{R}$","$x \\mapsto 6x^3 - 4x^2 + 7x + c$, où $c \\in \\mathbb{R}$","$x \\mapsto 2x^3 + 2x^2 + 7x + c$, où $c \\in \\mathbb{R}$","$x \\mapsto 2x^3 - 2x^2 + 7 + c$, où $c \\in \\mathbb{R}$"],
             "correctAnswerIndex": 0,
-            "explanation": "Terme à terme : $8x^2 \\mapsto \\frac{8}{3}x^3$, $5x \\mapsto \\frac{5}{2}x^2$, $-9 \\mapsto -9x$."
+            "explanation": "Terme à terme : $6x^2 \\mapsto \\frac{6}{3}x^3 = 2x^3$, $-4x \\mapsto -\\frac{4}{2}x^2 = -2x^2$, $7 \\mapsto 7x$."
           }
         },
         {
@@ -924,15 +899,10 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p04_q6",
             "type": "mcq",
-            "prompt": "Quelles sont les primitives sur $]0 ; +\\infty[$ de $f(x) = \\frac{2x^6 - 3x + 8}{2x^4}$ ?",
-            "options": [
-              "$x \\mapsto \\frac{x^3}{3} + \\frac{3}{4x^2} - \\frac{4}{3x^3} + c$, où $c \\in \\mathbb{R}$",
-              "$x \\mapsto \\frac{x^3}{3} - \\frac{3}{4x^2} + \\frac{4}{3x^3} + c$, où $c \\in \\mathbb{R}$",
-              "$x \\mapsto \\frac{x^3}{3} + \\frac{3}{2x^2} - \\frac{4}{3x^3} + c$, où $c \\in \\mathbb{R}$",
-              "$x \\mapsto x^3 + \\frac{3}{4x^2} - \\frac{4}{3x^3} + c$, où $c \\in \\mathbb{R}$"
-            ],
+            "prompt": "Quelles sont les primitives sur $]0 ; +\\infty[$ de $f(x) = \\frac{3x^5 + 2x - 6}{x^3}$ ?",
+            "options": ["$x \\mapsto x^3 - \\frac{2}{x} + \\frac{3}{x^2} + c$, où $c \\in \\mathbb{R}$","$x \\mapsto x^3 + \\frac{2}{x} - \\frac{3}{x^2} + c$, où $c \\in \\mathbb{R}$","$x \\mapsto x^3 - \\frac{2}{x} - \\frac{3}{x^2} + c$, où $c \\in \\mathbb{R}$","$x \\mapsto 3x^3 - \\frac{2}{x} + \\frac{3}{x^2} + c$, où $c \\in \\mathbb{R}$"],
             "correctAnswerIndex": 0,
-            "explanation": "On décompose $f(x) = x^2 - \\frac{3}{2}x^{-3} + 4x^{-4}$ puis on primitive terme à terme : $\\frac{x^3}{3} + \\frac{3}{4x^2} - \\frac{4}{3x^3} + c$."
+            "explanation": "On décompose $f(x) = 3x^2 + 2x^{-2} - 6x^{-3}$, puis terme à terme : $3x^2 \\mapsto x^3$, $2x^{-2} \\mapsto -\\frac{2}{x}$, $-6x^{-3} \\mapsto \\frac{3}{x^2}$."
           }
         },
         {
@@ -996,15 +966,10 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p04_q4",
           "type": "mcq",
-          "prompt": "Quelles sont les primitives sur $\\mathbb{R}$ de $f(x) = 8x^2 + 5x - 9$ ?",
-          "options": [
-            "$x \\mapsto \\frac{8}{3}x^3 + \\frac{5}{2}x^2 - 9x + c$, où $c \\in \\mathbb{R}$",
-            "$x \\mapsto 8x^3 + 5x^2 - 9x + c$, où $c \\in \\mathbb{R}$",
-            "$x \\mapsto \\frac{8}{3}x^3 + \\frac{5}{2}x^2 + 9x + c$, où $c \\in \\mathbb{R}$",
-            "$x \\mapsto \\frac{8}{3}x^3 - \\frac{5}{2}x^2 - 9x + c$, où $c \\in \\mathbb{R}$"
-          ],
+          "prompt": "Quelles sont les primitives sur $\\mathbb{R}$ de $f(x) = 6x^2 - 4x + 7$ ?",
+          "options": ["$x \\mapsto 2x^3 - 2x^2 + 7x + c$, où $c \\in \\mathbb{R}$","$x \\mapsto 6x^3 - 4x^2 + 7x + c$, où $c \\in \\mathbb{R}$","$x \\mapsto 2x^3 + 2x^2 + 7x + c$, où $c \\in \\mathbb{R}$","$x \\mapsto 2x^3 - 2x^2 + 7 + c$, où $c \\in \\mathbb{R}$"],
           "correctAnswerIndex": 0,
-          "explanation": "Terme à terme : $8x^2 \\mapsto \\frac{8}{3}x^3$, $5x \\mapsto \\frac{5}{2}x^2$, $-9 \\mapsto -9x$."
+          "explanation": "Terme à terme : $6x^2 \\mapsto \\frac{6}{3}x^3 = 2x^3$, $-4x \\mapsto -\\frac{4}{2}x^2 = -2x^2$, $7 \\mapsto 7x$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p04_q5",
@@ -1022,15 +987,10 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p04_q6",
           "type": "mcq",
-          "prompt": "Quelles sont les primitives sur $]0 ; +\\infty[$ de $f(x) = \\frac{2x^6 - 3x + 8}{2x^4}$ ?",
-          "options": [
-            "$x \\mapsto \\frac{x^3}{3} + \\frac{3}{4x^2} - \\frac{4}{3x^3} + c$, où $c \\in \\mathbb{R}$",
-            "$x \\mapsto \\frac{x^3}{3} - \\frac{3}{4x^2} + \\frac{4}{3x^3} + c$, où $c \\in \\mathbb{R}$",
-            "$x \\mapsto \\frac{x^3}{3} + \\frac{3}{2x^2} - \\frac{4}{3x^3} + c$, où $c \\in \\mathbb{R}$",
-            "$x \\mapsto x^3 + \\frac{3}{4x^2} - \\frac{4}{3x^3} + c$, où $c \\in \\mathbb{R}$"
-          ],
+          "prompt": "Quelles sont les primitives sur $]0 ; +\\infty[$ de $f(x) = \\frac{3x^5 + 2x - 6}{x^3}$ ?",
+          "options": ["$x \\mapsto x^3 - \\frac{2}{x} + \\frac{3}{x^2} + c$, où $c \\in \\mathbb{R}$","$x \\mapsto x^3 + \\frac{2}{x} - \\frac{3}{x^2} + c$, où $c \\in \\mathbb{R}$","$x \\mapsto x^3 - \\frac{2}{x} - \\frac{3}{x^2} + c$, où $c \\in \\mathbb{R}$","$x \\mapsto 3x^3 - \\frac{2}{x} + \\frac{3}{x^2} + c$, où $c \\in \\mathbb{R}$"],
           "correctAnswerIndex": 0,
-          "explanation": "On décompose $f(x) = x^2 - \\frac{3}{2}x^{-3} + 4x^{-4}$ puis on primitive terme à terme : $\\frac{x^3}{3} + \\frac{3}{4x^2} - \\frac{4}{3x^3} + c$."
+          "explanation": "On décompose $f(x) = 3x^2 + 2x^{-2} - 6x^{-3}$, puis terme à terme : $3x^2 \\mapsto x^3$, $2x^{-2} \\mapsto -\\frac{2}{x}$, $-6x^{-3} \\mapsto \\frac{3}{x^2}$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p04_relier",
@@ -1114,10 +1074,10 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p05_q2",
             "type": "fill_words",
-            "prompt": "Une primitive sur $\\mathbb{R}$ de $f(x) = 3\\sin 2x$ est ___.",
-            "options": ["$-\\frac{3}{2}\\cos 2x$","$\\frac{3}{2}\\cos 2x$","$-3\\cos 2x$","$-\\frac{3}{2}\\sin 2x$"],
+            "prompt": "Une primitive sur $\\mathbb{R}$ de $f(x) = 4\\cos 3x$ est ___.",
+            "options": ["$\\frac{4}{3}\\sin 3x$","$-\\frac{4}{3}\\sin 3x$","$12\\sin 3x$","$\\frac{4}{3}\\cos 3x$"],
             "correctAnswerIndex": 0,
-            "explanation": "$\\left(-\\frac{3}{2}\\cos 2x\\right)' = -\\frac{3}{2} \\times (-2\\sin 2x) = 3\\sin 2x$."
+            "explanation": "$\\cos(ax+b) \\mapsto \\frac{1}{a}\\sin(ax+b)$ avec $a = 3$ : $\\left(\\frac{4}{3}\\sin 3x\\right)' = \\frac{4}{3} \\times 3\\cos 3x = 4\\cos 3x$."
           }
         },
         {
@@ -1244,10 +1204,10 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p05_q2",
           "type": "fill_words",
-          "prompt": "Une primitive sur $\\mathbb{R}$ de $f(x) = 3\\sin 2x$ est ___.",
-          "options": ["$-\\frac{3}{2}\\cos 2x$","$\\frac{3}{2}\\cos 2x$","$-3\\cos 2x$","$-\\frac{3}{2}\\sin 2x$"],
+          "prompt": "Une primitive sur $\\mathbb{R}$ de $f(x) = 4\\cos 3x$ est ___.",
+          "options": ["$\\frac{4}{3}\\sin 3x$","$-\\frac{4}{3}\\sin 3x$","$12\\sin 3x$","$\\frac{4}{3}\\cos 3x$"],
           "correctAnswerIndex": 0,
-          "explanation": "$\\left(-\\frac{3}{2}\\cos 2x\\right)' = -\\frac{3}{2} \\times (-2\\sin 2x) = 3\\sin 2x$."
+          "explanation": "$\\cos(ax+b) \\mapsto \\frac{1}{a}\\sin(ax+b)$ avec $a = 3$ : $\\left(\\frac{4}{3}\\sin 3x\\right)' = \\frac{4}{3} \\times 3\\cos 3x = 4\\cos 3x$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p05_q3",
@@ -1358,10 +1318,10 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p06_q1",
             "type": "fill_words",
-            "prompt": "On a $C'(v) = -\\frac{300}{v^2} + \\frac{1}{3}$ et $C(60) = 25$. Donc $C(v)$ = ___.",
-            "options": ["$\\frac{300}{v} + \\frac{v}{3}$","$\\frac{300}{v} + 25$","$-\\frac{300}{v} + \\frac{v}{3}$","$\\frac{300}{v} - \\frac{v}{3}$"],
+            "prompt": "On a $C'(v) = -\\frac{200}{v^2} + \\frac{1}{4}$, donc $C(v) = \\frac{200}{v} + \\frac{v}{4} + k$, et l'on sait que $C(40) = 18$. La constante $k$ vaut ___.",
+            "options": ["$3$","$0$","$18$","$15$"],
             "correctAnswerIndex": 0,
-            "explanation": "$C(v) = \\frac{300}{v} + \\frac{v}{3} + k$ et $C(60) = 5 + 20 + k = 25$, donc $k = 0$."
+            "explanation": "$C(40) = \\frac{200}{40} + \\frac{40}{4} + k = 5 + 10 + k = 15 + k$. Or $C(40) = 18$, donc $k = 3$ et $C(v) = \\frac{200}{v} + \\frac{v}{4} + 3$."
           }
         },
         {
@@ -1374,10 +1334,10 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p06_q2",
             "type": "fill_words",
-            "prompt": "Un trajet de $1500$ km à la vitesse $v$ (km/h), avec un salaire horaire de $900$ F CFA : le salaire total du chauffeur vaut ___ F CFA.",
-            "options": ["$\\frac{1350000}{v}$","$\\frac{1500}{v}$","$900v$","$1350000v$"],
+            "prompt": "Un trajet de $1200$ km à la vitesse $v$ (km/h), avec un salaire horaire de $1000$ F CFA : le salaire total du chauffeur vaut ___ F CFA.",
+            "options": ["$\\frac{1200000}{v}$","$\\frac{1200}{v}$","$1000v$","$1200000v$"],
             "correctAnswerIndex": 0,
-            "explanation": "Durée $= \\frac{1500}{v}$ heures, donc salaire $= 900 \\times \\frac{1500}{v} = \\frac{1350000}{v}$."
+            "explanation": "Durée $= \\frac{1200}{v}$ heures, donc salaire $= 1000 \\times \\frac{1200}{v} = \\frac{1200000}{v}$."
           }
         },
         {
@@ -1390,15 +1350,10 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p06_q3",
             "type": "mcq",
-            "prompt": "Quel est le coût du carburant pour le trajet de $1500$ km en fonction de $v$ ?",
-            "options": [
-              "$9000\\left(\\frac{300}{v} + \\frac{v}{3}\\right)$",
-              "$600\\left(\\frac{300}{v} + \\frac{v}{3}\\right)$",
-              "$15\\left(\\frac{300}{v} + \\frac{v}{3}\\right)$",
-              "$9000\\left(\\frac{300}{v} - \\frac{v}{3}\\right)$"
-            ],
+            "prompt": "Un car consomme $C(v) = \\frac{300}{v} + \\frac{v}{3}$ litres aux $100$ km et le litre de gasoil coûte $650$ F CFA. Quel est le coût du carburant pour un trajet de $800$ km en fonction de $v$ ?",
+            "options": ["$5200\\left(\\frac{300}{v} + \\frac{v}{3}\\right)$","$650\\left(\\frac{300}{v} + \\frac{v}{3}\\right)$","$8\\left(\\frac{300}{v} + \\frac{v}{3}\\right)$","$5200\\left(\\frac{300}{v} - \\frac{v}{3}\\right)$"],
             "correctAnswerIndex": 0,
-            "explanation": "La consommation est $15C(v)$ litres et le litre coûte $600$ F CFA : $600 \\times 15C(v) = 9000\\left(\\frac{300}{v} + \\frac{v}{3}\\right)$."
+            "explanation": "$800$ km, c'est $8$ fois $100$ km : la consommation est $8C(v)$ litres, et $650 \\times 8 = 5200$ : coût $= 5200\\left(\\frac{300}{v} + \\frac{v}{3}\\right)$ F CFA."
           }
         },
         {
@@ -1448,15 +1403,10 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_primitives_p06_q6",
             "type": "mcq",
-            "prompt": "Quel est le coût total minimal du voyage, à la vitesse optimale d'environ $37$ km/h ?",
-            "options": [
-              "Environ $220500$ F CFA",
-              "Environ $1350000$ F CFA",
-              "Environ $4050000$ F CFA",
-              "Environ $3000$ F CFA"
-            ],
+            "prompt": "Le coût total d'un voyage est $P(v) = \\frac{2700000}{v} + 3000v$ (en F CFA, $v$ en km/h). Il est minimal pour $v = 30$ km/h. Que vaut ce coût minimal ?",
+            "options": ["$180000$ F CFA","$90000$ F CFA","$2700000$ F CFA","$3000$ F CFA"],
             "correctAnswerIndex": 0,
-            "explanation": "Le minimum de $P$ est $P(\\sqrt{1350}) \\approx 220500$ F CFA."
+            "explanation": "$P(30) = \\frac{2700000}{30} + 3000 \\times 30 = 90000 + 90000 = 180000$ F CFA."
           }
         },
         {
@@ -1496,31 +1446,26 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p06_q1",
           "type": "fill_words",
-          "prompt": "On a $C'(v) = -\\frac{300}{v^2} + \\frac{1}{3}$ et $C(60) = 25$. Donc $C(v)$ = ___.",
-          "options": ["$\\frac{300}{v} + \\frac{v}{3}$","$\\frac{300}{v} + 25$","$-\\frac{300}{v} + \\frac{v}{3}$","$\\frac{300}{v} - \\frac{v}{3}$"],
+          "prompt": "On a $C'(v) = -\\frac{200}{v^2} + \\frac{1}{4}$, donc $C(v) = \\frac{200}{v} + \\frac{v}{4} + k$, et l'on sait que $C(40) = 18$. La constante $k$ vaut ___.",
+          "options": ["$3$","$0$","$18$","$15$"],
           "correctAnswerIndex": 0,
-          "explanation": "$C(v) = \\frac{300}{v} + \\frac{v}{3} + k$ et $C(60) = 5 + 20 + k = 25$, donc $k = 0$."
+          "explanation": "$C(40) = \\frac{200}{40} + \\frac{40}{4} + k = 5 + 10 + k = 15 + k$. Or $C(40) = 18$, donc $k = 3$ et $C(v) = \\frac{200}{v} + \\frac{v}{4} + 3$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p06_q2",
           "type": "fill_words",
-          "prompt": "Un trajet de $1500$ km à la vitesse $v$ (km/h), avec un salaire horaire de $900$ F CFA : le salaire total du chauffeur vaut ___ F CFA.",
-          "options": ["$\\frac{1350000}{v}$","$\\frac{1500}{v}$","$900v$","$1350000v$"],
+          "prompt": "Un trajet de $1200$ km à la vitesse $v$ (km/h), avec un salaire horaire de $1000$ F CFA : le salaire total du chauffeur vaut ___ F CFA.",
+          "options": ["$\\frac{1200000}{v}$","$\\frac{1200}{v}$","$1000v$","$1200000v$"],
           "correctAnswerIndex": 0,
-          "explanation": "Durée $= \\frac{1500}{v}$ heures, donc salaire $= 900 \\times \\frac{1500}{v} = \\frac{1350000}{v}$."
+          "explanation": "Durée $= \\frac{1200}{v}$ heures, donc salaire $= 1000 \\times \\frac{1200}{v} = \\frac{1200000}{v}$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p06_q3",
           "type": "mcq",
-          "prompt": "Quel est le coût du carburant pour le trajet de $1500$ km en fonction de $v$ ?",
-          "options": [
-            "$9000\\left(\\frac{300}{v} + \\frac{v}{3}\\right)$",
-            "$600\\left(\\frac{300}{v} + \\frac{v}{3}\\right)$",
-            "$15\\left(\\frac{300}{v} + \\frac{v}{3}\\right)$",
-            "$9000\\left(\\frac{300}{v} - \\frac{v}{3}\\right)$"
-          ],
+          "prompt": "Un car consomme $C(v) = \\frac{300}{v} + \\frac{v}{3}$ litres aux $100$ km et le litre de gasoil coûte $650$ F CFA. Quel est le coût du carburant pour un trajet de $800$ km en fonction de $v$ ?",
+          "options": ["$5200\\left(\\frac{300}{v} + \\frac{v}{3}\\right)$","$650\\left(\\frac{300}{v} + \\frac{v}{3}\\right)$","$8\\left(\\frac{300}{v} + \\frac{v}{3}\\right)$","$5200\\left(\\frac{300}{v} - \\frac{v}{3}\\right)$"],
           "correctAnswerIndex": 0,
-          "explanation": "La consommation est $15C(v)$ litres et le litre coûte $600$ F CFA : $600 \\times 15C(v) = 9000\\left(\\frac{300}{v} + \\frac{v}{3}\\right)$."
+          "explanation": "$800$ km, c'est $8$ fois $100$ km : la consommation est $8C(v)$ litres, et $650 \\times 8 = 5200$ : coût $= 5200\\left(\\frac{300}{v} + \\frac{v}{3}\\right)$ F CFA."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p06_q4",
@@ -1546,15 +1491,10 @@ export const MATHS_TLE_CD_L04_PRIMITIVES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p06_q6",
           "type": "mcq",
-          "prompt": "Quel est le coût total minimal du voyage, à la vitesse optimale d'environ $37$ km/h ?",
-          "options": [
-            "Environ $220500$ F CFA",
-            "Environ $1350000$ F CFA",
-            "Environ $4050000$ F CFA",
-            "Environ $3000$ F CFA"
-          ],
+          "prompt": "Le coût total d'un voyage est $P(v) = \\frac{2700000}{v} + 3000v$ (en F CFA, $v$ en km/h). Il est minimal pour $v = 30$ km/h. Que vaut ce coût minimal ?",
+          "options": ["$180000$ F CFA","$90000$ F CFA","$2700000$ F CFA","$3000$ F CFA"],
           "correctAnswerIndex": 0,
-          "explanation": "Le minimum de $P$ est $P(\\sqrt{1350}) \\approx 220500$ F CFA."
+          "explanation": "$P(30) = \\frac{2700000}{30} + 3000 \\times 30 = 90000 + 90000 = 180000$ F CFA."
         },
         {
           "id": "terminale_c_maths_numerique_l04_primitives_p06_relier",

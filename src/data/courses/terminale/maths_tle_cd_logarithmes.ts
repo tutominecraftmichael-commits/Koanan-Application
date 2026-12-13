@@ -129,10 +129,10 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l05_logarithmes_p01_q5",
             "type": "fill_words",
-            "prompt": "Pour $x > 0$, l'inégalité $\\ln x < 0$ équivaut à ___.",
-            "options": ["$0 < x < 1$","$x > 1$","$x < 0$","$x = 1$"],
+            "prompt": "L'inégalité $\\ln(x - 2) < 0$ équivaut à ___.",
+            "options": ["$2 < x < 3$","$x > 3$","$x < 3$","$x = 3$"],
             "correctAnswerIndex": 0,
-            "explanation": "$\\ln$ est strictement croissante et $\\ln 1 = 0$."
+            "explanation": "$\\ln X < 0$ équivaut à $0 < X < 1$ : ici $0 < x - 2 < 1$, soit $2 < x < 3$."
           }
         },
         {
@@ -235,10 +235,10 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p01_q5",
           "type": "fill_words",
-          "prompt": "Pour $x > 0$, l'inégalité $\\ln x < 0$ équivaut à ___.",
-          "options": ["$0 < x < 1$","$x > 1$","$x < 0$","$x = 1$"],
+          "prompt": "L'inégalité $\\ln(x - 2) < 0$ équivaut à ___.",
+          "options": ["$2 < x < 3$","$x > 3$","$x < 3$","$x = 3$"],
           "correctAnswerIndex": 0,
-          "explanation": "$\\ln$ est strictement croissante et $\\ln 1 = 0$."
+          "explanation": "$\\ln X < 0$ équivaut à $0 < X < 1$ : ici $0 < x - 2 < 1$, soit $2 < x < 3$."
         },
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p01_q6",
@@ -595,10 +595,10 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l05_logarithmes_p03_q2",
             "type": "fill_words",
-            "prompt": "L'équation $\\ln x = 3$ a pour solution $x$ = ___.",
-            "options": ["$e^3$","$3$","$\\ln 3$","$3e$"],
+            "prompt": "L'équation $\\ln x = -2$ a pour solution $x$ = ___.",
+            "options": ["$e^{-2}$","$-2$","$-e^2$","$\\ln 2$"],
             "correctAnswerIndex": 0,
-            "explanation": "$\\ln x = 3 \\iff x = e^3$."
+            "explanation": "$\\ln x = -2$ équivaut à $x > 0$ et $x = e^{-2}$."
           }
         },
         {
@@ -611,15 +611,10 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l05_logarithmes_p03_q3",
             "type": "mcq",
-            "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $\\ln(x + 1) \\leq 2$ ?",
-            "options": [
-              "$]-1 ; e^2 - 1]$",
-              "$]-1 ; e^2]$",
-              "$[0 ; e^2 - 1]$",
-              "$]0 ; e^2 - 1]$"
-            ],
+            "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $\\ln(x - 3) \\leq 1$ ?",
+            "options": ["$]3 ; e + 3]$","$]3 ; e]$","$[3 ; e + 3]$","$]0 ; e + 3]$"],
             "correctAnswerIndex": 0,
-            "explanation": "$\\ln(x + 1) \\leq 2$ équivaut à $x > -1$ et $x + 1 \\leq e^2$, soit $-1 < x \\leq e^2 - 1$."
+            "explanation": "Il faut $x > 3$, et $\\ln(x - 3) \\leq \\ln e$ équivaut à $0 < x - 3 \\leq e$, soit $3 < x \\leq e + 3$."
           }
         },
         {
@@ -632,10 +627,10 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l05_logarithmes_p03_q4",
             "type": "fill_words",
-            "prompt": "L'ensemble des solutions de $(\\ln x)^2 - 3\\ln x - 4 = 0$ est ___.",
-            "options": ["$\\{e^{-1} ; e^4\\}$","$\\{-1 ; 4\\}$","$\\{e ; e^4\\}$","$\\{e^{-1} ; e^{-4}\\}$"],
+            "prompt": "L'ensemble des solutions de $(\\ln x)^2 - \\ln x - 6 = 0$ est ___.",
+            "options": ["$\\{e^{-2} ; e^3\\}$","$\\{-2 ; 3\\}$","$\\{e^2 ; e^{-3}\\}$","$\\{e^{-2} ; e^{-3}\\}$"],
             "correctAnswerIndex": 0,
-            "explanation": "Avec $X = \\ln x$ : $X^2 - 3X - 4 = (X + 1)(X - 4)$, donc $\\ln x = -1$ ou $\\ln x = 4$."
+            "explanation": "Avec $X = \\ln x$ : $X^2 - X - 6 = (X - 3)(X + 2)$, donc $\\ln x = 3$ ou $\\ln x = -2$, soit $x = e^3$ ou $x = e^{-2}$."
           }
         },
         {
@@ -648,15 +643,10 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l05_logarithmes_p03_q5",
             "type": "mcq",
-            "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $\\ln(x^2 - 4) = \\ln(3x)$ ?",
-            "options": [
-              "$\\{4\\}$",
-              "$\\{-1 ; 4\\}$",
-              "$\\{-1\\}$",
-              "$\\{2 ; 4\\}$"
-            ],
+            "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $\\ln(x^2 - 1) = \\ln(2x + 2)$ ?",
+            "options": ["$\\{3\\}$","$\\{-1 ; 3\\}$","$\\{-1\\}$","$\\{1 ; 3\\}$"],
             "correctAnswerIndex": 0,
-            "explanation": "L'équation se résout dans $]2 ; +\\infty[$ : $x^2 - 3x - 4 = 0$ donne $x = -1$ (rejetée) ou $x = 4$ (acceptée)."
+            "explanation": "Il faut $x^2 - 1 > 0$ et $2x + 2 > 0$, soit $x > 1$. Puis $x^2 - 1 = 2x + 2$ donne $x^2 - 2x - 3 = 0$ : $x = -1$ (rejetée) ou $x = 3$ (acceptée)."
           }
         },
         {
@@ -669,15 +659,10 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l05_logarithmes_p03_q6",
             "type": "mcq",
-            "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $\\ln(2x + 4) \\geq \\ln(6 - 2x)$ ?",
-            "options": [
-              "$[\\frac{1}{2} ; 3[$",
-              "$[\\frac{1}{2} ; +\\infty[$",
-              "$]-2 ; 3[$",
-              "$[\\frac{1}{2} ; 3]$"
-            ],
+            "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $\\ln(x + 5) \\geq \\ln(7 - x)$ ?",
+            "options": ["$[1 ; 7[$","$[1 ; +\\infty[$","$]-5 ; 7[$","$[1 ; 7]$"],
             "correctAnswerIndex": 0,
-            "explanation": "L'ensemble de validité est $]-2 ; 3[$ et $2x + 4 \\geq 6 - 2x$ donne $x \\geq \\frac{1}{2}$ : $S_{\\mathbb{R}} = [\\frac{1}{2} ; 3[$."
+            "explanation": "Il faut $x + 5 > 0$ et $7 - x > 0$ : $E = ]-5 ; 7[$. Puis $x + 5 \\geq 7 - x$ donne $x \\geq 1$ : $S_{\\mathbb{R}} = [1 ; 7[$."
           }
         },
         {
@@ -725,57 +710,42 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p03_q2",
           "type": "fill_words",
-          "prompt": "L'équation $\\ln x = 3$ a pour solution $x$ = ___.",
-          "options": ["$e^3$","$3$","$\\ln 3$","$3e$"],
+          "prompt": "L'équation $\\ln x = -2$ a pour solution $x$ = ___.",
+          "options": ["$e^{-2}$","$-2$","$-e^2$","$\\ln 2$"],
           "correctAnswerIndex": 0,
-          "explanation": "$\\ln x = 3 \\iff x = e^3$."
+          "explanation": "$\\ln x = -2$ équivaut à $x > 0$ et $x = e^{-2}$."
         },
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p03_q3",
           "type": "mcq",
-          "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $\\ln(x + 1) \\leq 2$ ?",
-          "options": [
-            "$]-1 ; e^2 - 1]$",
-            "$]-1 ; e^2]$",
-            "$[0 ; e^2 - 1]$",
-            "$]0 ; e^2 - 1]$"
-          ],
+          "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $\\ln(x - 3) \\leq 1$ ?",
+          "options": ["$]3 ; e + 3]$","$]3 ; e]$","$[3 ; e + 3]$","$]0 ; e + 3]$"],
           "correctAnswerIndex": 0,
-          "explanation": "$\\ln(x + 1) \\leq 2$ équivaut à $x > -1$ et $x + 1 \\leq e^2$, soit $-1 < x \\leq e^2 - 1$."
+          "explanation": "Il faut $x > 3$, et $\\ln(x - 3) \\leq \\ln e$ équivaut à $0 < x - 3 \\leq e$, soit $3 < x \\leq e + 3$."
         },
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p03_q4",
           "type": "fill_words",
-          "prompt": "L'ensemble des solutions de $(\\ln x)^2 - 3\\ln x - 4 = 0$ est ___.",
-          "options": ["$\\{e^{-1} ; e^4\\}$","$\\{-1 ; 4\\}$","$\\{e ; e^4\\}$","$\\{e^{-1} ; e^{-4}\\}$"],
+          "prompt": "L'ensemble des solutions de $(\\ln x)^2 - \\ln x - 6 = 0$ est ___.",
+          "options": ["$\\{e^{-2} ; e^3\\}$","$\\{-2 ; 3\\}$","$\\{e^2 ; e^{-3}\\}$","$\\{e^{-2} ; e^{-3}\\}$"],
           "correctAnswerIndex": 0,
-          "explanation": "Avec $X = \\ln x$ : $X^2 - 3X - 4 = (X + 1)(X - 4)$, donc $\\ln x = -1$ ou $\\ln x = 4$."
+          "explanation": "Avec $X = \\ln x$ : $X^2 - X - 6 = (X - 3)(X + 2)$, donc $\\ln x = 3$ ou $\\ln x = -2$, soit $x = e^3$ ou $x = e^{-2}$."
         },
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p03_q5",
           "type": "mcq",
-          "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $\\ln(x^2 - 4) = \\ln(3x)$ ?",
-          "options": [
-            "$\\{4\\}$",
-            "$\\{-1 ; 4\\}$",
-            "$\\{-1\\}$",
-            "$\\{2 ; 4\\}$"
-          ],
+          "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $\\ln(x^2 - 1) = \\ln(2x + 2)$ ?",
+          "options": ["$\\{3\\}$","$\\{-1 ; 3\\}$","$\\{-1\\}$","$\\{1 ; 3\\}$"],
           "correctAnswerIndex": 0,
-          "explanation": "L'équation se résout dans $]2 ; +\\infty[$ : $x^2 - 3x - 4 = 0$ donne $x = -1$ (rejetée) ou $x = 4$ (acceptée)."
+          "explanation": "Il faut $x^2 - 1 > 0$ et $2x + 2 > 0$, soit $x > 1$. Puis $x^2 - 1 = 2x + 2$ donne $x^2 - 2x - 3 = 0$ : $x = -1$ (rejetée) ou $x = 3$ (acceptée)."
         },
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p03_q6",
           "type": "mcq",
-          "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $\\ln(2x + 4) \\geq \\ln(6 - 2x)$ ?",
-          "options": [
-            "$[\\frac{1}{2} ; 3[$",
-            "$[\\frac{1}{2} ; +\\infty[$",
-            "$]-2 ; 3[$",
-            "$[\\frac{1}{2} ; 3]$"
-          ],
+          "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $\\ln(x + 5) \\geq \\ln(7 - x)$ ?",
+          "options": ["$[1 ; 7[$","$[1 ; +\\infty[$","$]-5 ; 7[$","$[1 ; 7]$"],
           "correctAnswerIndex": 0,
-          "explanation": "L'ensemble de validité est $]-2 ; 3[$ et $2x + 4 \\geq 6 - 2x$ donne $x \\geq \\frac{1}{2}$ : $S_{\\mathbb{R}} = [\\frac{1}{2} ; 3[$."
+          "explanation": "Il faut $x + 5 > 0$ et $7 - x > 0$ : $E = ]-5 ; 7[$. Puis $x + 5 \\geq 7 - x$ donne $x \\geq 1$ : $S_{\\mathbb{R}} = [1 ; 7[$."
         },
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p03_relier",
@@ -1154,10 +1124,10 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l05_logarithmes_p05_q4",
             "type": "fill_words",
-            "prompt": "Une primitive sur $\\mathbb{R}$ de $f(x) = \\frac{4x^3}{x^4+2}$ est ___.",
-            "options": ["$\\ln(x^4+2)$","$\\frac{1}{x^4+2}$","$4\\ln(x^4+2)$","$\\ln(4x^3)$"],
+            "prompt": "Une primitive sur $\\mathbb{R}$ de $f(x) = \\frac{2x}{x^2+5}$ est ___.",
+            "options": ["$\\ln(x^2+5)$","$\\frac{1}{x^2+5}$","$2\\ln(x^2+5)$","$\\ln(2x)$"],
             "correctAnswerIndex": 0,
-            "explanation": "$f = \\frac{u'}{u}$ avec $u = x^4 + 2 > 0$."
+            "explanation": "$f = \\frac{u'}{u}$ avec $u = x^2 + 5 > 0$ et $u' = 2x$ : une primitive est $\\ln(x^2 + 5)$."
           }
         },
         {
@@ -1170,15 +1140,10 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l05_logarithmes_p05_q5",
             "type": "mcq",
-            "prompt": "Quelle est une primitive sur $]9 ; +\\infty[$ de $f(x) = 2x - 7 + \\frac{4}{x-9}$ ?",
-            "options": [
-              "$x^2 - 7x + 4\\ln|x - 9|$",
-              "$x^2 - 7x + \\ln|x - 9|$",
-              "$x^2 + 7x + 4\\ln|x - 9|$",
-              "$2x^2 - 7x + 4\\ln|x - 9|$"
-            ],
+            "prompt": "Quelle est une primitive sur $]2 ; +\\infty[$ de $f(x) = 4x + 1 + \\frac{3}{x-2}$ ?",
+            "options": ["$2x^2 + x + 3\\ln|x - 2|$","$2x^2 + x + \\ln|x - 2|$","$4x^2 + x + 3\\ln|x - 2|$","$2x^2 - x + 3\\ln|x - 2|$"],
             "correctAnswerIndex": 0,
-            "explanation": "Terme à terme : $2x \\mapsto x^2$, $-7 \\mapsto -7x$, $\\frac{4}{x-9} \\mapsto 4\\ln|x-9|$."
+            "explanation": "Terme à terme : $4x \\mapsto 2x^2$, $1 \\mapsto x$, $\\frac{3}{x-2} \\mapsto 3\\ln|x-2|$ (forme $\\frac{u'}{u}$ avec $u(x) = x - 2$)."
           }
         },
         {
@@ -1268,23 +1233,18 @@ export const MATHS_TLE_CD_L05_LOGARITHMES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p05_q4",
           "type": "fill_words",
-          "prompt": "Une primitive sur $\\mathbb{R}$ de $f(x) = \\frac{4x^3}{x^4+2}$ est ___.",
-          "options": ["$\\ln(x^4+2)$","$\\frac{1}{x^4+2}$","$4\\ln(x^4+2)$","$\\ln(4x^3)$"],
+          "prompt": "Une primitive sur $\\mathbb{R}$ de $f(x) = \\frac{2x}{x^2+5}$ est ___.",
+          "options": ["$\\ln(x^2+5)$","$\\frac{1}{x^2+5}$","$2\\ln(x^2+5)$","$\\ln(2x)$"],
           "correctAnswerIndex": 0,
-          "explanation": "$f = \\frac{u'}{u}$ avec $u = x^4 + 2 > 0$."
+          "explanation": "$f = \\frac{u'}{u}$ avec $u = x^2 + 5 > 0$ et $u' = 2x$ : une primitive est $\\ln(x^2 + 5)$."
         },
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p05_q5",
           "type": "mcq",
-          "prompt": "Quelle est une primitive sur $]9 ; +\\infty[$ de $f(x) = 2x - 7 + \\frac{4}{x-9}$ ?",
-          "options": [
-            "$x^2 - 7x + 4\\ln|x - 9|$",
-            "$x^2 - 7x + \\ln|x - 9|$",
-            "$x^2 + 7x + 4\\ln|x - 9|$",
-            "$2x^2 - 7x + 4\\ln|x - 9|$"
-          ],
+          "prompt": "Quelle est une primitive sur $]2 ; +\\infty[$ de $f(x) = 4x + 1 + \\frac{3}{x-2}$ ?",
+          "options": ["$2x^2 + x + 3\\ln|x - 2|$","$2x^2 + x + \\ln|x - 2|$","$4x^2 + x + 3\\ln|x - 2|$","$2x^2 - x + 3\\ln|x - 2|$"],
           "correctAnswerIndex": 0,
-          "explanation": "Terme à terme : $2x \\mapsto x^2$, $-7 \\mapsto -7x$, $\\frac{4}{x-9} \\mapsto 4\\ln|x-9|$."
+          "explanation": "Terme à terme : $4x \\mapsto 2x^2$, $1 \\mapsto x$, $\\frac{3}{x-2} \\mapsto 3\\ln|x-2|$ (forme $\\frac{u'}{u}$ avec $u(x) = x - 2$)."
         },
         {
           "id": "terminale_c_maths_numerique_l05_logarithmes_p05_q6",

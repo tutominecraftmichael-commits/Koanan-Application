@@ -908,14 +908,10 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_chimie_l10_reactions_acidobasiques_p04_q1",
             "type": "fill_words",
-            "prompt": "Si le volume équivalent d’un dosage vaut 22,2 mL, le volume à la demi-équivalence vaut ___ mL.",
-            "options": [
-              "11,1",
-              "44,4",
-              "5,55"
-            ],
+            "prompt": "Si le volume équivalent d’un dosage vaut 18,4 mL, le volume à la demi-équivalence vaut ___ mL.",
+            "options": ["9,2","36,8","4,6"],
             "correctAnswerIndex": 0,
-            "explanation": "C’est la moitié du volume équivalent."
+            "explanation": "C’est la moitié du volume équivalent : 18,4 / 2 = 9,2 mL."
           }
         },
         {
@@ -1057,14 +1053,10 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
         {
           "id": "terminale_c_chimie_l10_reactions_acidobasiques_p04_q1",
           "type": "fill_words",
-          "prompt": "Si le volume équivalent d’un dosage vaut 22,2 mL, le volume à la demi-équivalence vaut ___ mL.",
-          "options": [
-            "11,1",
-            "44,4",
-            "5,55"
-          ],
+          "prompt": "Si le volume équivalent d’un dosage vaut 18,4 mL, le volume à la demi-équivalence vaut ___ mL.",
+          "options": ["9,2","36,8","4,6"],
           "correctAnswerIndex": 0,
-          "explanation": "C’est la moitié du volume équivalent."
+          "explanation": "C’est la moitié du volume équivalent : 18,4 / 2 = 9,2 mL."
         },
         {
           "id": "terminale_c_chimie_l10_reactions_acidobasiques_p04_q2",
@@ -1495,14 +1487,10 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_chimie_l10_reactions_acidobasiques_p06_q2",
             "type": "fill_words",
-            "prompt": "On ajoute de l’acide chlorhydrique à 0,4 mol/L à 40 mL d’ammoniac à 0,2 mol/L jusqu’à la demi-équivalence : il faut ___ d’acide.",
-            "options": [
-              "10 mL",
-              "20 mL",
-              "40 mL"
-            ],
+            "prompt": "On ajoute de l’acide chlorhydrique à 0,5 mol/L à 60 mL d’ammoniac à 0,1 mol/L jusqu’à la demi-équivalence : il faut ___ d’acide.",
+            "options": ["6 mL","12 mL","60 mL"],
             "correctAnswerIndex": 0,
-            "explanation": "8 mmol d’ammoniac ; la moitié, 4 mmol, est apportée par 4 / 0,4 = 10 mL."
+            "explanation": "6 mmol d’ammoniac ; la moitié, 3 mmol, est apportée par 3 / 0,5 = 6 mL d'acide (12 mL correspond à l'équivalence)."
           }
         },
         {
@@ -1636,14 +1624,10 @@ export const CHIMIE_TLE_CD_L10_REACTIONS_ACIDOBASIQUES: CurriculumChapter = {
         {
           "id": "terminale_c_chimie_l10_reactions_acidobasiques_p06_q2",
           "type": "fill_words",
-          "prompt": "On ajoute de l’acide chlorhydrique à 0,4 mol/L à 40 mL d’ammoniac à 0,2 mol/L jusqu’à la demi-équivalence : il faut ___ d’acide.",
-          "options": [
-            "10 mL",
-            "20 mL",
-            "40 mL"
-          ],
+          "prompt": "On ajoute de l’acide chlorhydrique à 0,5 mol/L à 60 mL d’ammoniac à 0,1 mol/L jusqu’à la demi-équivalence : il faut ___ d’acide.",
+          "options": ["6 mL","12 mL","60 mL"],
           "correctAnswerIndex": 0,
-          "explanation": "8 mmol d’ammoniac ; la moitié, 4 mmol, est apportée par 4 / 0,4 = 10 mL."
+          "explanation": "6 mmol d’ammoniac ; la moitié, 3 mmol, est apportée par 3 / 0,5 = 6 mL d'acide (12 mL correspond à l'équivalence)."
         },
         {
           "id": "terminale_c_chimie_l10_reactions_acidobasiques_p06_q3",

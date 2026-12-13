@@ -67,15 +67,10 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p01_q2",
             "type": "mcq",
-            "prompt": "Pour $h(x) = \\sqrt{4 + \\frac{2}{x^2+1}}$, quelle est la fonction intérieure $f$ dans la décomposition $h = g \\circ f$ ?",
-            "options": [
-              "$f(x) = \\sqrt{x}$",
-              "$f(x) = 4 + \\frac{2}{x^2+1}$",
-              "$f(x) = \\frac{2}{x^2+1}$",
-              "$f(x) = 4 + x^2$"
-            ],
+            "prompt": "Pour $h(x) = \\sqrt{5 - \\frac{3}{x^2+2}}$, quelle est la fonction intérieure $f$ dans la décomposition $h = g \\circ f$ ?",
+            "options": ["$f(x) = \\sqrt{x}$","$f(x) = 5 - \\frac{3}{x^2+2}$","$f(x) = \\frac{3}{x^2+2}$","$f(x) = 5 + x^2$"],
             "correctAnswerIndex": 1,
-            "explanation": "La fonction intérieure est celle qui est appliquée en premier : $f(x) = 4 + \\frac{2}{x^2+1}$, puis on applique la racine carrée $g(x) = \\sqrt{x}$."
+            "explanation": "La fonction intérieure est celle qu'on applique en premier : $f(x) = 5 - \\frac{3}{x^2+2}$, puis on applique la racine carrée $g(x) = \\sqrt{x}$."
           }
         },
         {
@@ -197,15 +192,10 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p01_q2",
           "type": "mcq",
-          "prompt": "Pour $h(x) = \\sqrt{4 + \\frac{2}{x^2+1}}$, quelle est la fonction intérieure $f$ dans la décomposition $h = g \\circ f$ ?",
-          "options": [
-            "$f(x) = \\sqrt{x}$",
-            "$f(x) = 4 + \\frac{2}{x^2+1}$",
-            "$f(x) = \\frac{2}{x^2+1}$",
-            "$f(x) = 4 + x^2$"
-          ],
+          "prompt": "Pour $h(x) = \\sqrt{5 - \\frac{3}{x^2+2}}$, quelle est la fonction intérieure $f$ dans la décomposition $h = g \\circ f$ ?",
+          "options": ["$f(x) = \\sqrt{x}$","$f(x) = 5 - \\frac{3}{x^2+2}$","$f(x) = \\frac{3}{x^2+2}$","$f(x) = 5 + x^2$"],
           "correctAnswerIndex": 1,
-          "explanation": "La fonction intérieure est celle qui est appliquée en premier : $f(x) = 4 + \\frac{2}{x^2+1}$, puis on applique la racine carrée $g(x) = \\sqrt{x}$."
+          "explanation": "La fonction intérieure est celle qu'on applique en premier : $f(x) = 5 - \\frac{3}{x^2+2}$, puis on applique la racine carrée $g(x) = \\sqrt{x}$."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p01_q3",
@@ -358,15 +348,10 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p02_q3",
             "type": "mcq",
-            "prompt": "Soit $f$ la fonction définie sur $\\mathbb{R}$ telle que $f(0) = 0$ et $f'(x) = \\frac{1}{1+x^2}$. Pour tout $x \\in [1 ; +\\infty[$, on a $f(1) \\leq f(x) \\leq -\\frac{1}{x} + 1 + f(1)$. Quel encadrement de la limite $\\ell$ de $f$ en $+\\infty$ obtient-on ?",
-            "options": [
-              "$0 \\leq \\ell \\leq 1$",
-              "$f(1) \\leq \\ell \\leq 1 + f(1)$",
-              "$\\ell \\leq f(1)$",
-              "$\\ell \\geq 1 + f(1)$"
-            ],
+            "prompt": "Une fonction $f$ est croissante sur $[2 ; +\\infty[$ et, pour tout $x \\geq 2$, $f(2) \\leq f(x) \\leq 3 - \\frac{4}{x} + f(2)$. Elle admet donc une limite finie $\\ell$ en $+\\infty$. Quel encadrement de $\\ell$ obtient-on ?",
+            "options": ["$0 \\leq \\ell \\leq 3$","$f(2) \\leq \\ell \\leq 3 + f(2)$","$\\ell \\leq f(2)$","$\\ell \\geq 3 + f(2)$"],
             "correctAnswerIndex": 1,
-            "explanation": "On a $f(1) \\leq f(x) \\leq 1 + f(1)$ pour $x \\geq 1$, donc à la limite $f(1) \\leq \\ell \\leq 1 + f(1)$."
+            "explanation": "Quand $x$ tend vers $+\\infty$, $-\\frac{4}{x}$ tend vers $0$ : à la limite, $f(2) \\leq \\ell \\leq 3 + f(2)$."
           }
         },
         {
@@ -480,15 +465,10 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p02_q3",
           "type": "mcq",
-          "prompt": "Soit $f$ la fonction définie sur $\\mathbb{R}$ telle que $f(0) = 0$ et $f'(x) = \\frac{1}{1+x^2}$. Pour tout $x \\in [1 ; +\\infty[$, on a $f(1) \\leq f(x) \\leq -\\frac{1}{x} + 1 + f(1)$. Quel encadrement de la limite $\\ell$ de $f$ en $+\\infty$ obtient-on ?",
-          "options": [
-            "$0 \\leq \\ell \\leq 1$",
-            "$f(1) \\leq \\ell \\leq 1 + f(1)$",
-            "$\\ell \\leq f(1)$",
-            "$\\ell \\geq 1 + f(1)$"
-          ],
+          "prompt": "Une fonction $f$ est croissante sur $[2 ; +\\infty[$ et, pour tout $x \\geq 2$, $f(2) \\leq f(x) \\leq 3 - \\frac{4}{x} + f(2)$. Elle admet donc une limite finie $\\ell$ en $+\\infty$. Quel encadrement de $\\ell$ obtient-on ?",
+          "options": ["$0 \\leq \\ell \\leq 3$","$f(2) \\leq \\ell \\leq 3 + f(2)$","$\\ell \\leq f(2)$","$\\ell \\geq 3 + f(2)$"],
           "correctAnswerIndex": 1,
-          "explanation": "On a $f(1) \\leq f(x) \\leq 1 + f(1)$ pour $x \\geq 1$, donc à la limite $f(1) \\leq \\ell \\leq 1 + f(1)$."
+          "explanation": "Quand $x$ tend vers $+\\infty$, $-\\frac{4}{x}$ tend vers $0$ : à la limite, $f(2) \\leq \\ell \\leq 3 + f(2)$."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p02_q4",
@@ -671,15 +651,10 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p03_q6",
             "type": "mcq",
-            "prompt": "Sur quel intervalle la fonction $h(x) = \\sqrt{x^2-1}$ est-elle continue d'après le cours ?",
-            "options": [
-              "Sur $\\mathbb{R}$ tout entier",
-              "Sur $]-\\infty ; -1]$",
-              "Sur $]-1 ; 1[$",
-              "Sur $]0 ; +\\infty[$ seulement"
-            ],
+            "prompt": "Sur lequel de ces intervalles la fonction $h(x) = \\sqrt{x^2 - 9}$ est-elle continue ?",
+            "options": ["Sur $\\mathbb{R}$ tout entier","Sur $[3 ; +\\infty[$","Sur $]-3 ; 3[$","Sur $[0 ; +\\infty[$"],
             "correctAnswerIndex": 1,
-            "explanation": "La fonction $x \\mapsto x^2-1$ est continue et positive sur $]-\\infty ; -1]$, donc $\\sqrt{x^2-1}$ y est continue."
+            "explanation": "$x \\mapsto x^2 - 9$ est continue et positive sur $[3 ; +\\infty[$ (et sur $]-\\infty ; -3]$), et la racine carrée est continue sur $[0 ; +\\infty[$ : $h$ y est continue. Entre $-3$ et $3$, $x^2 - 9$ est négatif."
           }
         },
         {
@@ -769,15 +744,10 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p03_q6",
           "type": "mcq",
-          "prompt": "Sur quel intervalle la fonction $h(x) = \\sqrt{x^2-1}$ est-elle continue d'après le cours ?",
-          "options": [
-            "Sur $\\mathbb{R}$ tout entier",
-            "Sur $]-\\infty ; -1]$",
-            "Sur $]-1 ; 1[$",
-            "Sur $]0 ; +\\infty[$ seulement"
-          ],
+          "prompt": "Sur lequel de ces intervalles la fonction $h(x) = \\sqrt{x^2 - 9}$ est-elle continue ?",
+          "options": ["Sur $\\mathbb{R}$ tout entier","Sur $[3 ; +\\infty[$","Sur $]-3 ; 3[$","Sur $[0 ; +\\infty[$"],
           "correctAnswerIndex": 1,
-          "explanation": "La fonction $x \\mapsto x^2-1$ est continue et positive sur $]-\\infty ; -1]$, donc $\\sqrt{x^2-1}$ y est continue."
+          "explanation": "$x \\mapsto x^2 - 9$ est continue et positive sur $[3 ; +\\infty[$ (et sur $]-\\infty ; -3]$), et la racine carrée est continue sur $[0 ; +\\infty[$ : $h$ y est continue. Entre $-3$ et $3$, $x^2 - 9$ est négatif."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p03_relier",
@@ -894,10 +864,10 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p04_q4",
             "type": "fill_words",
-            "prompt": "$f$ est continue et strictement décroissante sur $]0 ; +\\infty[$, avec $\\lim_{x \\to 0^+} f(x) = +\\infty$ et $\\lim_{x \\to +\\infty} f(x) = 1$. Alors $f(]0 ; +\\infty[)$ = ___.",
-            "options": ["$]1 ; +\\infty[$","$[1 ; +\\infty[$","$]-\\infty ; 1[$","$]0 ; 1[$"],
+            "prompt": "$f$ est continue et strictement décroissante sur $]2 ; +\\infty[$, avec $\\lim_{x \\to 2^+} f(x) = +\\infty$ et $\\lim_{x \\to +\\infty} f(x) = -3$. Alors $f(]2 ; +\\infty[)$ = ___.",
+            "options": ["$]-3 ; +\\infty[$","$[-3 ; +\\infty[$","$]-\\infty ; -3[$","$]2 ; +\\infty[$"],
             "correctAnswerIndex": 0,
-            "explanation": "Les deux bornes sont des limites non atteintes : l'intervalle est ouvert."
+            "explanation": "$f$ est décroissante : la limite en $+\\infty$ devient la borne inférieure. Les deux bornes sont des limites non atteintes, l'intervalle est ouvert : $]-3 ; +\\infty[$."
           }
         },
         {
@@ -910,15 +880,10 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p04_q5",
             "type": "mcq",
-            "prompt": "Une fonction $f$ est continue et strictement décroissante sur $[-1 ; 0[$, avec $f(-1) = 5$ et $\\lim_{x \\to 0^-} f(x) = 1$. Que vaut $f([-1 ; 0[)$ ?",
-            "options": [
-              "$[1 ; 5]$",
-              "$]1 ; 5]$",
-              "$[1 ; 5[$",
-              "$]1 ; 5[$"
-            ],
+            "prompt": "Une fonction $f$ est continue et strictement décroissante sur $[2 ; 6[$, avec $f(2) = 7$ et $\\lim_{x \\to 6^-} f(x) = -1$. Que vaut $f([2 ; 6[)$ ?",
+            "options": ["$[-1 ; 7]$","$]-1 ; 7]$","$[-1 ; 7[$","$]-1 ; 7[$"],
             "correctAnswerIndex": 1,
-            "explanation": "Pour une fonction décroissante, $f([-1 ; 0[) = ]\\lim_{x \\to 0^-} f(x) ; f(-1)] = ]1 ; 5]$."
+            "explanation": "Pour une fonction décroissante, $f([2 ; 6[) = ]\\lim_{x \\to 6^-} f(x) ; f(2)] = ]-1 ; 7]$ : la borne fermée $2$ donne la borne fermée $7$, la borne ouverte $6$ donne la borne ouverte $-1$."
           }
         },
         {
@@ -1008,23 +973,18 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p04_q4",
           "type": "fill_words",
-          "prompt": "$f$ est continue et strictement décroissante sur $]0 ; +\\infty[$, avec $\\lim_{x \\to 0^+} f(x) = +\\infty$ et $\\lim_{x \\to +\\infty} f(x) = 1$. Alors $f(]0 ; +\\infty[)$ = ___.",
-          "options": ["$]1 ; +\\infty[$","$[1 ; +\\infty[$","$]-\\infty ; 1[$","$]0 ; 1[$"],
+          "prompt": "$f$ est continue et strictement décroissante sur $]2 ; +\\infty[$, avec $\\lim_{x \\to 2^+} f(x) = +\\infty$ et $\\lim_{x \\to +\\infty} f(x) = -3$. Alors $f(]2 ; +\\infty[)$ = ___.",
+          "options": ["$]-3 ; +\\infty[$","$[-3 ; +\\infty[$","$]-\\infty ; -3[$","$]2 ; +\\infty[$"],
           "correctAnswerIndex": 0,
-          "explanation": "Les deux bornes sont des limites non atteintes : l'intervalle est ouvert."
+          "explanation": "$f$ est décroissante : la limite en $+\\infty$ devient la borne inférieure. Les deux bornes sont des limites non atteintes, l'intervalle est ouvert : $]-3 ; +\\infty[$."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p04_q5",
           "type": "mcq",
-          "prompt": "Une fonction $f$ est continue et strictement décroissante sur $[-1 ; 0[$, avec $f(-1) = 5$ et $\\lim_{x \\to 0^-} f(x) = 1$. Que vaut $f([-1 ; 0[)$ ?",
-          "options": [
-            "$[1 ; 5]$",
-            "$]1 ; 5]$",
-            "$[1 ; 5[$",
-            "$]1 ; 5[$"
-          ],
+          "prompt": "Une fonction $f$ est continue et strictement décroissante sur $[2 ; 6[$, avec $f(2) = 7$ et $\\lim_{x \\to 6^-} f(x) = -1$. Que vaut $f([2 ; 6[)$ ?",
+          "options": ["$[-1 ; 7]$","$]-1 ; 7]$","$[-1 ; 7[$","$]-1 ; 7[$"],
           "correctAnswerIndex": 1,
-          "explanation": "Pour une fonction décroissante, $f([-1 ; 0[) = ]\\lim_{x \\to 0^-} f(x) ; f(-1)] = ]1 ; 5]$."
+          "explanation": "Pour une fonction décroissante, $f([2 ; 6[) = ]\\lim_{x \\to 6^-} f(x) ; f(2)] = ]-1 ; 7]$ : la borne fermée $2$ donne la borne fermée $7$, la borne ouverte $6$ donne la borne ouverte $-1$."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p04_q6",
@@ -1106,15 +1066,10 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p05_q1",
             "type": "mcq",
-            "prompt": "Une fonction continue et strictement croissante sur $[0 ; +\\infty[$ vérifie $f([0 ; +\\infty[) = [0 ; 1[$. Que peut-on dire de $f$ ?",
-            "options": [
-              "C'est une bijection de $[0 ; +\\infty[$ sur $[0 ; 1[$",
-              "Elle n'est pas bijective",
-              "Elle est périodique",
-              "Elle est constante"
-            ],
+            "prompt": "Une fonction $f$ est continue et strictement décroissante sur $[1 ; 4]$, avec $f(1) = 6$ et $f(4) = -2$. Que peut-on dire de $f$ ?",
+            "options": ["C'est une bijection de $[1 ; 4]$ sur $[-2 ; 6]$","Elle n'est pas bijective","C'est une bijection de $[1 ; 4]$ sur $[1 ; 4]$","C'est une bijection de $[-2 ; 6]$ sur $[1 ; 4]$"],
             "correctAnswerIndex": 0,
-            "explanation": "Une fonction continue et strictement monotone sur un intervalle est une bijection de cet intervalle sur son image : ici $[0 ; 1[$."
+            "explanation": "Continue et strictement monotone sur un intervalle, $f$ est une bijection de cet intervalle sur son image. Décroissante : $f([1 ; 4]) = [f(4) ; f(1)] = [-2 ; 6]$."
           }
         },
         {
@@ -1127,15 +1082,10 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p05_q2",
             "type": "mcq",
-            "prompt": "La fonction $g(x) = -x^2 + 2x + 3$ est une bijection de $[1 ; 3]$ sur $[0 ; 4]$. Que vaut sa réciproque $g^{-1}(x)$ ?",
-            "options": [
-              "$1 + \\sqrt{4-x}$",
-              "$1 - \\sqrt{4-x}$",
-              "$-1 + \\sqrt{4-x}$",
-              "$\\sqrt{4-x}$"
-            ],
+            "prompt": "La fonction $g(x) = -x^2 + 4x + 1$ est une bijection de $[2 ; 5]$ sur $[-4 ; 5]$. Que vaut sa réciproque $g^{-1}(x)$ ?",
+            "options": ["$2 + \\sqrt{5-x}$","$2 - \\sqrt{5-x}$","$-2 + \\sqrt{5-x}$","$\\sqrt{5-x}$"],
             "correctAnswerIndex": 0,
-            "explanation": "On résout $y = -x^2 + 2x + 3$ pour $x \\in [1 ; 3]$ : $x = 1 + \\sqrt{4-y}$, donc $g^{-1}(x) = 1 + \\sqrt{4-x}$."
+            "explanation": "$g(x) = 5 - (x - 2)^2$. On résout $y = 5 - (x-2)^2$ avec $x - 2 \\geq 0$ : $x = 2 + \\sqrt{5-y}$, donc $g^{-1}(x) = 2 + \\sqrt{5-x}$."
           }
         },
         {
@@ -1201,10 +1151,10 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p05_q6",
             "type": "fill_words",
-            "prompt": "Pour $f(x) = 2x^3 + 3x - 1$, $f(0{,}3) \\approx -0{,}05$ et $f(0{,}4) \\approx 0{,}3$. La solution $\\alpha$ de $f(x) = 0$ vaut environ ___ à $10^{-1}$ près.",
-            "options": ["$0{,}3$","$0{,}2$","$0{,}4$","$0{,}5$"],
+            "prompt": "Pour $f(x) = x^3 + x - 1$, $f(0{,}6) \\approx -0{,}18$ et $f(0{,}7) \\approx 0{,}04$. Une valeur approchée par défaut à $10^{-1}$ près de la solution $\\alpha$ de $f(x) = 0$ est ___.",
+            "options": ["$0{,}6$","$0{,}5$","$0{,}7$","$0{,}8$"],
             "correctAnswerIndex": 0,
-            "explanation": "$f$ change de signe entre $0{,}3$ et $0{,}4$, donc $0{,}3 < \\alpha < 0{,}4$."
+            "explanation": "$f$ change de signe entre $0{,}6$ et $0{,}7$, donc $0{,}6 < \\alpha < 0{,}7$ : la valeur approchée par défaut à $10^{-1}$ près est $0{,}6$."
           }
         },
         {
@@ -1244,28 +1194,18 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p05_q1",
           "type": "mcq",
-          "prompt": "Une fonction continue et strictement croissante sur $[0 ; +\\infty[$ vérifie $f([0 ; +\\infty[) = [0 ; 1[$. Que peut-on dire de $f$ ?",
-          "options": [
-            "C'est une bijection de $[0 ; +\\infty[$ sur $[0 ; 1[$",
-            "Elle n'est pas bijective",
-            "Elle est périodique",
-            "Elle est constante"
-          ],
+          "prompt": "Une fonction $f$ est continue et strictement décroissante sur $[1 ; 4]$, avec $f(1) = 6$ et $f(4) = -2$. Que peut-on dire de $f$ ?",
+          "options": ["C'est une bijection de $[1 ; 4]$ sur $[-2 ; 6]$","Elle n'est pas bijective","C'est une bijection de $[1 ; 4]$ sur $[1 ; 4]$","C'est une bijection de $[-2 ; 6]$ sur $[1 ; 4]$"],
           "correctAnswerIndex": 0,
-          "explanation": "Une fonction continue et strictement monotone sur un intervalle est une bijection de cet intervalle sur son image : ici $[0 ; 1[$."
+          "explanation": "Continue et strictement monotone sur un intervalle, $f$ est une bijection de cet intervalle sur son image. Décroissante : $f([1 ; 4]) = [f(4) ; f(1)] = [-2 ; 6]$."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p05_q2",
           "type": "mcq",
-          "prompt": "La fonction $g(x) = -x^2 + 2x + 3$ est une bijection de $[1 ; 3]$ sur $[0 ; 4]$. Que vaut sa réciproque $g^{-1}(x)$ ?",
-          "options": [
-            "$1 + \\sqrt{4-x}$",
-            "$1 - \\sqrt{4-x}$",
-            "$-1 + \\sqrt{4-x}$",
-            "$\\sqrt{4-x}$"
-          ],
+          "prompt": "La fonction $g(x) = -x^2 + 4x + 1$ est une bijection de $[2 ; 5]$ sur $[-4 ; 5]$. Que vaut sa réciproque $g^{-1}(x)$ ?",
+          "options": ["$2 + \\sqrt{5-x}$","$2 - \\sqrt{5-x}$","$-2 + \\sqrt{5-x}$","$\\sqrt{5-x}$"],
           "correctAnswerIndex": 0,
-          "explanation": "On résout $y = -x^2 + 2x + 3$ pour $x \\in [1 ; 3]$ : $x = 1 + \\sqrt{4-y}$, donc $g^{-1}(x) = 1 + \\sqrt{4-x}$."
+          "explanation": "$g(x) = 5 - (x - 2)^2$. On résout $y = 5 - (x-2)^2$ avec $x - 2 \\geq 0$ : $x = 2 + \\sqrt{5-y}$, donc $g^{-1}(x) = 2 + \\sqrt{5-x}$."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p05_q3",
@@ -1299,10 +1239,10 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p05_q6",
           "type": "fill_words",
-          "prompt": "Pour $f(x) = 2x^3 + 3x - 1$, $f(0{,}3) \\approx -0{,}05$ et $f(0{,}4) \\approx 0{,}3$. La solution $\\alpha$ de $f(x) = 0$ vaut environ ___ à $10^{-1}$ près.",
-          "options": ["$0{,}3$","$0{,}2$","$0{,}4$","$0{,}5$"],
+          "prompt": "Pour $f(x) = x^3 + x - 1$, $f(0{,}6) \\approx -0{,}18$ et $f(0{,}7) \\approx 0{,}04$. Une valeur approchée par défaut à $10^{-1}$ près de la solution $\\alpha$ de $f(x) = 0$ est ___.",
+          "options": ["$0{,}6$","$0{,}5$","$0{,}7$","$0{,}8$"],
           "correctAnswerIndex": 0,
-          "explanation": "$f$ change de signe entre $0{,}3$ et $0{,}4$, donc $0{,}3 < \\alpha < 0{,}4$."
+          "explanation": "$f$ change de signe entre $0{,}6$ et $0{,}7$, donc $0{,}6 < \\alpha < 0{,}7$ : la valeur approchée par défaut à $10^{-1}$ près est $0{,}6$."
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p05_relier",
@@ -1466,15 +1406,10 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l01_limites_continuite_p06_q6",
             "type": "mcq",
-            "prompt": "La température d'un objet est $f(t) = \\frac{200}{t} + 10$ (en °C). Quelle est sa température après une très longue période de refroidissement ?",
-            "options": [
-              "$0$ °C",
-              "$10$ °C",
-              "$200$ °C",
-              "$210$ °C"
-            ],
+            "prompt": "La température d'un objet est $f(t) = \\frac{450}{t + 3} + 25$ (en °C, $t$ en minutes). Quelle est sa température après une très longue période de refroidissement ?",
+            "options": ["$0$ °C","$25$ °C","$450$ °C","$175$ °C"],
             "correctAnswerIndex": 1,
-            "explanation": "Quand $t$ tend vers $+\\infty$, $\\frac{200}{t}$ tend vers $0$ : la température tend vers $10$ °C."
+            "explanation": "Quand $t$ tend vers $+\\infty$, $\\frac{450}{t + 3}$ tend vers $0$ : la température tend vers $25$ °C. ($175$ °C est la température au départ, $f(0)$.)"
           }
         },
         {
@@ -1564,15 +1499,10 @@ export const MATHS_TLE_CD_L01_LIMITES_CONTINUITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p06_q6",
           "type": "mcq",
-          "prompt": "La température d'un objet est $f(t) = \\frac{200}{t} + 10$ (en °C). Quelle est sa température après une très longue période de refroidissement ?",
-          "options": [
-            "$0$ °C",
-            "$10$ °C",
-            "$200$ °C",
-            "$210$ °C"
-          ],
+          "prompt": "La température d'un objet est $f(t) = \\frac{450}{t + 3} + 25$ (en °C, $t$ en minutes). Quelle est sa température après une très longue période de refroidissement ?",
+          "options": ["$0$ °C","$25$ °C","$450$ °C","$175$ °C"],
           "correctAnswerIndex": 1,
-          "explanation": "Quand $t$ tend vers $+\\infty$, $\\frac{200}{t}$ tend vers $0$ : la température tend vers $10$ °C."
+          "explanation": "Quand $t$ tend vers $+\\infty$, $\\frac{450}{t + 3}$ tend vers $0$ : la température tend vers $25$ °C. ($175$ °C est la température au départ, $f(0)$.)"
         },
         {
           "id": "terminale_c_maths_numerique_l01_limites_continuite_p06_relier",

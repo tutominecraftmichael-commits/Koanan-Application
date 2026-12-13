@@ -1532,15 +1532,10 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_chimie_l01_alcools_p06_q3",
             "type": "mcq",
-            "prompt": "Parmi les composés suivants, lequel est un alcool isomère de formule $\\mathrm{C_4H_{10}O}$ ?",
-            "options": [
-              "La butanone",
-              "Le 2-méthylpropan-2-ol",
-              "Le butanal",
-              "L'acide butanoïque"
-            ],
+            "prompt": "Parmi les composés suivants, lequel est un alcool de formule $\\mathrm{C_5H_{12}O}$ ?",
+            "options": ["La pentan-2-one","Le pentan-2-ol","Le pentanal","L'acide pentanoïque"],
             "correctAnswerIndex": 1,
-            "explanation": "Le 2-méthylpropan-2-ol figure dans la liste des isomères alcools de $\\mathrm{C_4H_{10}O}$ ; la butanone, le butanal et l'acide butanoïque ont pour formule $\\mathrm{C_4H_8O}$ ou $\\mathrm{C_4H_8O_2}$."
+            "explanation": "Un alcool saturé a pour formule $\\mathrm{C_nH_{2n+2}O}$ : le pentan-2-ol, CH₃–CHOH–CH₂–CH₂–CH₃, est $\\mathrm{C_5H_{12}O}$. La pentan-2-one et le pentanal sont $\\mathrm{C_5H_{10}O}$, l'acide pentanoïque $\\mathrm{C_5H_{10}O_2}$."
           }
         },
         {
@@ -1665,15 +1660,10 @@ export const CHIMIE_TLE_CD_L01_ALCOOLS: CurriculumChapter = {
         {
           "id": "terminale_c_chimie_l01_alcools_p06_q3",
           "type": "mcq",
-          "prompt": "Parmi les composés suivants, lequel est un alcool isomère de formule $\\mathrm{C_4H_{10}O}$ ?",
-          "options": [
-            "La butanone",
-            "Le 2-méthylpropan-2-ol",
-            "Le butanal",
-            "L'acide butanoïque"
-          ],
+          "prompt": "Parmi les composés suivants, lequel est un alcool de formule $\\mathrm{C_5H_{12}O}$ ?",
+          "options": ["La pentan-2-one","Le pentan-2-ol","Le pentanal","L'acide pentanoïque"],
           "correctAnswerIndex": 1,
-          "explanation": "Le 2-méthylpropan-2-ol figure dans la liste des isomères alcools de $\\mathrm{C_4H_{10}O}$ ; la butanone, le butanal et l'acide butanoïque ont pour formule $\\mathrm{C_4H_8O}$ ou $\\mathrm{C_4H_8O_2}$."
+          "explanation": "Un alcool saturé a pour formule $\\mathrm{C_nH_{2n+2}O}$ : le pentan-2-ol, CH₃–CHOH–CH₂–CH₂–CH₃, est $\\mathrm{C_5H_{12}O}$. La pentan-2-one et le pentanal sont $\\mathrm{C_5H_{10}O}$, l'acide pentanoïque $\\mathrm{C_5H_{10}O_2}$."
         },
         {
           "id": "terminale_c_chimie_l01_alcools_p06_q4",

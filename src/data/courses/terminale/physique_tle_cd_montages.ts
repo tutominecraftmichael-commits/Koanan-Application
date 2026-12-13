@@ -656,14 +656,10 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l11_montages_p03_q3",
             "type": "fill_words",
-            "prompt": "Un dérivateur (RC = 10⁻³ s) reçoit une tension qui décroît linéairement de +2 V à −2 V en 2 ms : sa sortie vaut ___.",
-            "options": [
-              "+2 V",
-              "−2 V",
-              "0 V"
-            ],
+            "prompt": "Un dérivateur (RC = 5 × 10⁻⁴ s) reçoit une tension qui croît linéairement de −3 V à +3 V en 1 ms : sa sortie vaut ___.",
+            "options": ["−3 V","+3 V","0 V"],
             "correctAnswerIndex": 0,
-            "explanation": "Pente −2 000 V/s, donc uS = −RC × (−2 000) = +2 V."
+            "explanation": "Pente +6 V / 0,001 s = 6 000 V/s, donc uS = −RC × 6 000 = −5 × 10⁻⁴ × 6 000 = −3 V."
           }
         },
         {
@@ -789,14 +785,10 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l11_montages_p03_q3",
           "type": "fill_words",
-          "prompt": "Un dérivateur (RC = 10⁻³ s) reçoit une tension qui décroît linéairement de +2 V à −2 V en 2 ms : sa sortie vaut ___.",
-          "options": [
-            "+2 V",
-            "−2 V",
-            "0 V"
-          ],
+          "prompt": "Un dérivateur (RC = 5 × 10⁻⁴ s) reçoit une tension qui croît linéairement de −3 V à +3 V en 1 ms : sa sortie vaut ___.",
+          "options": ["−3 V","+3 V","0 V"],
           "correctAnswerIndex": 0,
-          "explanation": "Pente −2 000 V/s, donc uS = −RC × (−2 000) = +2 V."
+          "explanation": "Pente +6 V / 0,001 s = 6 000 V/s, donc uS = −RC × 6 000 = −5 × 10⁻⁴ × 6 000 = −3 V."
         },
         {
           "id": "terminale_c_physique_l11_montages_p03_q4",
@@ -1225,15 +1217,10 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l11_montages_p05_q3",
             "type": "mcq",
-            "prompt": "Un intégrateur (R = 5 kΩ) reçoit une entrée ue = −0,1 V ; la pente de sa tension de sortie vaut 400 V/s. La capacité du condensateur vaut :",
-            "options": [
-              "5 × 10⁻⁸ F",
-              "5 × 10⁻⁶ F",
-              "50 µF",
-              "5 × 10⁻³ F"
-            ],
+            "prompt": "Un intégrateur (R = 10 kΩ) reçoit une entrée ue = −0,2 V ; la pente de sa tension de sortie vaut 500 V/s. La capacité du condensateur vaut :",
+            "options": ["4 × 10⁻⁸ F","4 × 10⁻⁶ F","40 µF","4 × 10⁻³ F"],
             "correctAnswerIndex": 0,
-            "explanation": "Pente = −ue/(RC) donne C = 0,1/(400 × 5000) = 5 × 10⁻⁸ F."
+            "explanation": "Pente = −ue/(RC) donne C = 0,2/(500 × 10 000) = 4 × 10⁻⁸ F."
           }
         },
         {
@@ -1246,14 +1233,10 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l11_montages_p05_q4",
             "type": "fill_words",
-            "prompt": "Un signal se répète identique à lui-même toutes les 2 ms : sa fréquence vaut ___ Hz.",
-            "options": [
-              "500",
-              "50",
-              "2 000"
-            ],
+            "prompt": "Un signal se répète identique à lui-même toutes les 4 ms : sa fréquence vaut ___ Hz.",
+            "options": ["250","25","4 000"],
             "correctAnswerIndex": 0,
-            "explanation": "N = 1/T = 1 / 0,002 = 500 Hz."
+            "explanation": "N = 1/T = 1 / 0,004 = 250 Hz."
           }
         },
         {
@@ -1358,27 +1341,18 @@ export const PHYSIQUE_TLE_CD_L11_MONTAGES: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l11_montages_p05_q3",
           "type": "mcq",
-          "prompt": "Un intégrateur (R = 5 kΩ) reçoit une entrée ue = −0,1 V ; la pente de sa tension de sortie vaut 400 V/s. La capacité du condensateur vaut :",
-          "options": [
-            "5 × 10⁻⁸ F",
-            "5 × 10⁻⁶ F",
-            "50 µF",
-            "5 × 10⁻³ F"
-          ],
+          "prompt": "Un intégrateur (R = 10 kΩ) reçoit une entrée ue = −0,2 V ; la pente de sa tension de sortie vaut 500 V/s. La capacité du condensateur vaut :",
+          "options": ["4 × 10⁻⁸ F","4 × 10⁻⁶ F","40 µF","4 × 10⁻³ F"],
           "correctAnswerIndex": 0,
-          "explanation": "Pente = −ue/(RC) donne C = 0,1/(400 × 5000) = 5 × 10⁻⁸ F."
+          "explanation": "Pente = −ue/(RC) donne C = 0,2/(500 × 10 000) = 4 × 10⁻⁸ F."
         },
         {
           "id": "terminale_c_physique_l11_montages_p05_q4",
           "type": "fill_words",
-          "prompt": "Un signal se répète identique à lui-même toutes les 2 ms : sa fréquence vaut ___ Hz.",
-          "options": [
-            "500",
-            "50",
-            "2 000"
-          ],
+          "prompt": "Un signal se répète identique à lui-même toutes les 4 ms : sa fréquence vaut ___ Hz.",
+          "options": ["250","25","4 000"],
           "correctAnswerIndex": 0,
-          "explanation": "N = 1/T = 1 / 0,002 = 500 Hz."
+          "explanation": "N = 1/T = 1 / 0,004 = 250 Hz."
         },
         {
           "id": "terminale_c_physique_l11_montages_p05_q5",
