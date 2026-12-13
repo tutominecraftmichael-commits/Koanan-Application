@@ -13,6 +13,8 @@ const PS = 'seconde_c_maths_geometrie_l10_produit_scalaire';
 const N2 = 'seconde_c_maths_numerique_ch2';
 const EQ = 'seconde_c_maths_numerique_l11_equations_inequations';
 const HO = 'seconde_c_maths_geometrie_l12_homothetie';
+const N4 = 'seconde_c_maths_numerique_ch4';
+const FE = 'seconde_c_maths_numerique_l13_fonctions_elementaires';
 /** Texte brut : les « \ » du LaTeX s'écrivent une seule fois. */
 const r = String.raw;
 
@@ -1521,6 +1523,271 @@ export const DEVOIRS: Record<string, DevoirExercise> = {
         ask: r`Avec ce rapport, combien mesure l’image du côté de $4$ cm ?`,
         steps: [r`Les longueurs sont multipliées par le rapport.`, r`$\dfrac52\times 4=10$ cm.`],
         check: { options: [r`$10$ cm`, r`$1{,}6$ cm`, r`$25$ cm`, r`$6{,}5$ cm`], correct: 0 },
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // Numérique, leçon 4 : Statistique (2nde C)
+  // ---------------------------------------------------------------------------
+  [`${N4}_p1`]: {
+    id: `${N4}_p1_devoir`,
+    statement: r`On a relevé la durée du trajet (en minutes) de $40$ élèves : $6$ élèves dans la classe $[0\,;10[$, $10$ dans $[10\,;20[$, $14$ dans $[20\,;30[$, $8$ dans $[30\,;40[$ et $2$ dans $[40\,;50[$.`,
+    questions: [
+      {
+        ask: r`Calcule les effectifs cumulés croissants (ECC) de chaque classe.`,
+        steps: [r`On additionne les effectifs au fur et à mesure : $6$ ; $6+10=16$ ; $16+14=30$ ; $30+8=38$ ; $38+2=40$.`, r`Le dernier ECC est bien l’effectif total $N=40$.`],
+        check: { options: [r`$6$ ; $16$ ; $30$ ; $38$ ; $40$`, r`$6$ ; $10$ ; $14$ ; $8$ ; $2$`, r`$40$ ; $34$ ; $24$ ; $10$ ; $2$`, r`$6$ ; $16$ ; $30$ ; $36$ ; $40$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est la fréquence de la classe $[10\,;20[$ ?`,
+        steps: [r`$f=\dfrac{n}{N}=\dfrac{10}{40}=0{,}25$.`, r`Soit $25\,\%$.`],
+        check: { options: [r`$25\,\%$`, r`$10\,\%$`, r`$40\,\%$`, r`$16\,\%$`], correct: 0 },
+      },
+      {
+        ask: r`Combien d’élèves mettent au moins $30$ minutes ? (effectif cumulé décroissant à la borne $30$)`,
+        steps: [r`L’ECD à la borne $30$ compte les élèves des classes $[30\,;40[$ et $[40\,;50[$.`, r`$8+2=10$ élèves (c’est aussi $40-30$).`],
+        check: { options: ['$10$', '$30$', '$8$', '$38$'], correct: 0 },
+      },
+      {
+        ask: r`Dans quelle classe se trouve la médiane ? Sur le polygone des ECC, à quelle ordonnée la lit-on ?`,
+        steps: [r`On la lit à l’ordonnée $\dfrac N2=20$.`, r`L’ECC vaut $16$ à la borne $20$ et $30$ à la borne $30$ : il franchit $20$ dans la classe $[20\,;30[$.`],
+        check: { options: [r`$[20\,;30[$, ordonnée $20$`, r`$[10\,;20[$, ordonnée $20$`, r`$[20\,;30[$, ordonnée $40$`, r`$[30\,;40[$, ordonnée $20$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${N4}_p2`]: {
+    id: `${N4}_p2_devoir`,
+    statement: r`Les notes d’un devoir sont : $6$ (effectif $2$), $10$ (effectif $3$), $12$ (effectif $5$), $15$ (effectif $6$) et $18$ (effectif $4$), pour $N=20$ élèves. Pour une autre série, groupée en classes, la classe médiane est $[40\,;60[$, avec une fréquence cumulée croissante de $35\,\%$ en $40$ et de $60\,\%$ en $60$.`,
+    questions: [
+      {
+        ask: r`Calcule la moyenne des notes.`,
+        steps: [r`$\bar x=\dfrac{2\times 6+3\times 10+5\times 12+6\times 15+4\times 18}{20}$.`, r`$\bar x=\dfrac{12+30+60+90+72}{20}=\dfrac{264}{20}=13{,}2$.`],
+        check: { options: [r`$13{,}2$`, r`$12{,}2$`, r`$13{,}5$`, r`$12$`], correct: 0 },
+      },
+      {
+        ask: r`Quel est le mode de la série de notes ?`,
+        steps: [r`Le mode est la note qui a le plus grand effectif.`, r`La note $15$ a l’effectif $6$, le plus grand : $Mo=15$.`],
+        check: { options: ['$15$', '$12$', '$18$', '$6$'], correct: 0 },
+      },
+      {
+        ask: r`Détermine la médiane de la série de notes.`,
+        steps: [
+          r`$N=20$ est pair : la médiane est la moyenne de la $10^{\text{e}}$ et de la $11^{\text{e}}$ note, rangées dans l’ordre.`,
+          r`ECC : $2$ ; $5$ ; $10$ ; $16$ ; $20$. La $10^{\text{e}}$ note vaut $12$ et la $11^{\text{e}}$ vaut $15$.`,
+          r`$Me=\dfrac{12+15}{2}=13{,}5$.`,
+        ],
+        check: { options: [r`$13{,}5$`, r`$12$`, r`$15$`, r`$13{,}2$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la médiane de la seconde série par interpolation linéaire.`,
+        steps: [r`$Me=40+(60-40)\times\dfrac{50-35}{60-35}$.`, r`$Me=40+20\times\dfrac{15}{25}=40+12=52$.`],
+        check: { options: ['$52$', '$50$', '$55$', '$48$'], correct: 0 },
+      },
+    ],
+  },
+
+  [`${N4}_p3`]: {
+    id: `${N4}_p3_devoir`,
+    statement: r`On étudie la série de $5$ notes : $3$ ; $7$ ; $8$ ; $10$ ; $12$.`,
+    questions: [
+      {
+        ask: r`Calcule la moyenne et l’étendue de la série.`,
+        steps: [r`$\bar x=\dfrac{3+7+8+10+12}{5}=\dfrac{40}{5}=8$.`, r`$e=x_{\max}-x_{\min}=12-3=9$.`],
+        check: { options: [r`$\bar x=8$ et $e=9$`, r`$\bar x=8$ et $e=12$`, r`$\bar x=10$ et $e=9$`, r`$\bar x=8$ et $e=15$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule l’écart moyen.`,
+        steps: [r`Écarts à la moyenne en valeur absolue : $5$ ; $1$ ; $0$ ; $2$ ; $4$.`, r`Écart moyen : $\dfrac{5+1+0+2+4}{5}=\dfrac{12}{5}=2{,}4$.`],
+        check: { options: [r`$2{,}4$`, '$0$', r`$9{,}2$`, '$12$'], correct: 0 },
+      },
+      {
+        ask: r`Calcule la variance et l’écart-type (arrondi au centième).`,
+        steps: [
+          r`Carrés des écarts : $25$ ; $1$ ; $0$ ; $4$ ; $16$, de somme $46$. $V=\dfrac{46}{5}=9{,}2$.`,
+          r`Vérification (König-Huygens) : $\dfrac{9+49+64+100+144}{5}-8^2=73{,}2-64=9{,}2$.`,
+          r`$\sigma=\sqrt{9{,}2}\approx 3{,}03$.`,
+        ],
+        check: { options: [r`$V=9{,}2$ et $\sigma\approx 3{,}03$`, r`$V=46$ et $\sigma\approx 6{,}78$`, r`$V=9{,}2$ et $\sigma\approx 84{,}64$`, r`$V=2{,}4$ et $\sigma\approx 1{,}55$`], correct: 0 },
+      },
+      {
+        ask: r`Chaque note est multipliée par $2$, puis augmentée de $1$. Que devient l’écart-type ?`,
+        steps: [r`Ajouter $1$ à toutes les valeurs ne change pas la dispersion : l’écart-type ne bouge pas.`, r`Multiplier par $2$ multiplie l’écart-type par $2$ : $\sigma'=2\sigma\approx 6{,}07$.`],
+        check: { options: [r`$\sigma'=2\sigma\approx 6{,}07$`, r`$\sigma'=2\sigma+1\approx 7{,}07$`, r`$\sigma'=4\sigma\approx 12{,}13$`, r`Il ne change pas`], correct: 0 },
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // Leçon 13 : Étude de fonctions élémentaires (2nde C)
+  // ---------------------------------------------------------------------------
+  [`${FE}_p01`]: {
+    id: `${FE}_p01_devoir`,
+    statement: r`On considère $f(x)=|2x+8|$ ; $g$ définie par $g(x)=2x-1$ si $x<1$ et $g(x)=\sqrt x$ si $x\ge 1$ ; $k$ définie par $k(x)=-x+3$ si $x\le 2$ et $k(x)=4x-7$ si $x>2$.`,
+    questions: [
+      {
+        ask: r`$g$ est-elle affine par intervalles ? Justifie.`,
+        steps: [r`Sur chaque intervalle, l’expression doit être de la forme $ax+b$.`, r`Sur $[1\,;+\infty[$, $g(x)=\sqrt x$ n’est pas de cette forme : $g$ n’est pas affine par intervalles.`],
+        check: { options: [r`Non : $\sqrt x$ n’est pas affine`, r`Oui : elle a deux morceaux`, r`Non : $2x-1$ n’est pas affine`, r`Oui : elle est définie sur $\mathbb R$`], correct: 0 },
+      },
+      {
+        ask: r`Pour quelle valeur de $x$ l’expression $2x+8$ s’annule-t-elle ?`,
+        steps: [r`$2x+8=0\iff 2x=-8\iff x=-4$.`],
+        check: { options: ['$-4$', '$4$', '$-8$', '$-2$'], correct: 0 },
+      },
+      {
+        ask: r`Écris $f(x)$ sans valeur absolue sur chaque intervalle.`,
+        steps: [r`Pour $x\le-4$ : $2x+8\le 0$, donc $f(x)=-(2x+8)=-2x-8$.`, r`Pour $x\ge-4$ : $2x+8\ge 0$, donc $f(x)=2x+8$.`, r`$f$ est donc affine par intervalles.`],
+        check: { options: [r`$-2x-8$ si $x\le-4$ ; $2x+8$ si $x\ge-4$`, r`$2x+8$ si $x\le-4$ ; $-2x-8$ si $x\ge-4$`, r`$-2x+8$ si $x\le-4$ ; $2x+8$ si $x\ge-4$`, r`$2x+8$ pour tout $x$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $k(2)$ et $k(3)$.`,
+        steps: [r`$2\le 2$ : on prend $k(2)=-2+3=1$.`, r`$3>2$ : on prend $k(3)=4\times 3-7=5$.`],
+        check: { options: [r`$k(2)=1$ et $k(3)=5$`, r`$k(2)=1$ et $k(3)=0$`, r`$k(2)=1$ et $k(3)=-2$`, r`$k(2)=5$ et $k(3)=1$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${FE}_p02`]: {
+    id: `${FE}_p02_devoir`,
+    statement: r`La fonction $f$ est définie par : $f(x)=2x+3$ sur $]-\infty\,;-1]$, $f(x)=-x+5$ sur $]-1\,;3[$ et $f(x)=3x-12$ sur $[3\,;+\infty[$.`,
+    questions: [
+      {
+        ask: r`Calcule $f(5)$.`,
+        steps: [r`$5\in[3\,;+\infty[$ : on utilise $3x-12$.`, r`$f(5)=15-12=3$.`],
+        check: { options: ['$3$', '$0$', '$13$', '$-3$'], correct: 0 },
+      },
+      {
+        ask: r`Calcule $f(-1)$.`,
+        steps: [r`$-1$ appartient à $]-\infty\,;-1]$ (crochet fermé), pas à $]-1\,;3[$.`, r`$f(-1)=2\times(-1)+3=1$.`],
+        check: { options: ['$1$', '$6$', '$-15$', '$-1$'], correct: 0 },
+      },
+      {
+        ask: r`Calcule $f(0)$.`,
+        steps: [r`$0\in\,]-1\,;3[$ : on utilise $-x+5$.`, r`$f(0)=5$.`],
+        check: { options: ['$5$', '$3$', '$-12$', '$0$'], correct: 0 },
+      },
+      {
+        ask: r`Résous l’équation $f(x)=0$.`,
+        steps: [
+          r`Sur $]-\infty\,;-1]$ : $2x+3=0\iff x=-\dfrac32$, qui appartient bien à l’intervalle : on le garde.`,
+          r`Sur $]-1\,;3[$ : $-x+5=0\iff x=5$, qui n’est pas dans $]-1\,;3[$ : on le rejette.`,
+          r`Sur $[3\,;+\infty[$ : $3x-12=0\iff x=4$ : on le garde. $S=\left\{-\dfrac32\,;4\right\}$.`,
+        ],
+        check: { options: [r`$\left\{-\dfrac32\,;4\right\}$`, r`$\left\{-\dfrac32\,;4\,;5\right\}$`, r`$\{4\,;5\}$`, r`$\left\{\dfrac32\,;4\right\}$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${FE}_p03`]: {
+    id: `${FE}_p03_devoir`,
+    statement: r`$E(x)$ désigne la partie entière de $x$ : le plus grand entier inférieur ou égal à $x$.`,
+    questions: [
+      {
+        ask: r`Calcule $E(4{,}6)$ et $E(-3{,}2)$.`,
+        steps: [r`$4\le 4{,}6<5$, donc $E(4{,}6)=4$.`, r`$-4\le-3{,}2<-3$, donc $E(-3{,}2)=-4$ (et non $-3$).`],
+        check: { options: [r`$4$ et $-4$`, r`$4$ et $-3$`, r`$5$ et $-3$`, r`$4{,}6$ et $-3{,}2$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $E(-6)$ et $E\left(\sqrt{10}\right)$.`,
+        steps: [r`$-6$ est un entier : $E(-6)=-6$.`, r`$9<10<16$ donc $3<\sqrt{10}<4$ : $E\left(\sqrt{10}\right)=3$.`],
+        check: { options: [r`$-6$ et $3$`, r`$-7$ et $3$`, r`$-6$ et $10$`, r`$-6$ et $4$`], correct: 0 },
+      },
+      {
+        ask: r`Quels sont les réels $x$ tels que $E(x)=-2$ ?`,
+        steps: [r`$E(x)=z\iff z\le x<z+1$.`, r`$E(x)=-2\iff-2\le x<-1$ : $x\in[-2\,;-1[$.`],
+        check: { options: [r`$[-2\,;-1[$`, r`$]-3\,;-2]$`, r`$[-2\,;-1]$`, r`$]-2\,;-1[$`], correct: 0 },
+      },
+      {
+        ask: r`Résous l’équation $E(2x+1)=3$.`,
+        steps: [r`$E(2x+1)=3\iff 3\le 2x+1<4$.`, r`$\iff 2\le 2x<3\iff 1\le x<\dfrac32$.`, r`$S=\left[1\,;\dfrac32\right[$.`],
+        check: { options: [r`$\left[1\,;\dfrac32\right[$`, r`$[1\,;2[$`, r`$\left]1\,;\dfrac32\right]$`, r`$[3\,;4[$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${FE}_p04`]: {
+    id: `${FE}_p04_devoir`,
+    statement: r`On étudie la fonction carré $x\mapsto x^2$ et la fonction valeur absolue $x\mapsto|x|$.`,
+    questions: [
+      {
+        ask: r`Sans calculer, compare $(-5)^2$ et $(-4)^2$. Justifie.`,
+        steps: [r`$-5<-4\le 0$ et la fonction carré est strictement décroissante sur $]-\infty\,;0]$ : elle renverse l’ordre.`, r`Donc $(-5)^2>(-4)^2$ (en effet $25>16$).`],
+        check: { options: [r`$(-5)^2>(-4)^2$`, r`$(-5)^2<(-4)^2$`, r`$(-5)^2=(-4)^2$`, 'On ne peut pas comparer'], correct: 0 },
+      },
+      {
+        ask: r`On sait que $-3\le x\le-1$. Donne un encadrement de $x^2$.`,
+        steps: [r`Sur $[-3\,;-1]\subset\,]-\infty\,;0]$, la fonction carré est décroissante : l’ordre est renversé.`, r`$(-1)^2\le x^2\le(-3)^2$, soit $1\le x^2\le 9$.`],
+        check: { options: [r`$1\le x^2\le 9$`, r`$9\le x^2\le 1$`, r`$-9\le x^2\le-1$`, r`$0\le x^2\le 9$`], correct: 0 },
+      },
+      {
+        ask: r`On sait que $-2\le x\le 3$. Donne un encadrement de $x^2$.`,
+        steps: [r`L’intervalle contient $0$ : il faut couper en deux.`, r`Sur $[-2\,;0]$ : $0\le x^2\le 4$. Sur $[0\,;3]$ : $0\le x^2\le 9$.`, r`Donc $0\le x^2\le 9$ (et non $4\le x^2\le 9$).`],
+        check: { options: [r`$0\le x^2\le 9$`, r`$4\le x^2\le 9$`, r`$-4\le x^2\le 9$`, r`$0\le x^2\le 4$`], correct: 0 },
+      },
+      {
+        ask: r`On sait que $-4\le x\le 1$. Donne un encadrement de $|x|$.`,
+        steps: [r`Sur $[-4\,;0]$, $|x|=-x$ va de $4$ à $0$. Sur $[0\,;1]$, $|x|=x$ va de $0$ à $1$.`, r`La plus petite valeur est $0$ (en $x=0$), la plus grande est $4$ : $0\le|x|\le 4$.`],
+        check: { options: [r`$0\le|x|\le 4$`, r`$1\le|x|\le 4$`, r`$-4\le|x|\le 1$`, r`$0\le|x|\le 1$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${FE}_p05`]: {
+    id: `${FE}_p05_devoir`,
+    statement: r`On étudie les fonctions racine carrée $x\mapsto\sqrt x$, inverse $x\mapsto\dfrac1x$ et cube $x\mapsto x^3$.`,
+    questions: [
+      {
+        ask: r`On sait que $4\le x\le 9$. Donne un encadrement de $\sqrt x$.`,
+        steps: [r`La fonction racine carrée est strictement croissante sur $[0\,;+\infty[$ : elle conserve l’ordre.`, r`$\sqrt4\le\sqrt x\le\sqrt9$, soit $2\le\sqrt x\le 3$.`],
+        check: { options: [r`$2\le\sqrt x\le 3$`, r`$16\le\sqrt x\le 81$`, r`$3\le\sqrt x\le 2$`, r`$2\le\sqrt x\le 4{,}5$`], correct: 0 },
+      },
+      {
+        ask: r`On sait que $2\le x\le 5$. Donne un encadrement de $\dfrac1x$.`,
+        steps: [r`Sur $]0\,;+\infty[$, la fonction inverse est strictement décroissante : elle renverse l’ordre.`, r`$\dfrac15\le\dfrac1x\le\dfrac12$.`],
+        check: { options: [r`$\dfrac15\le\dfrac1x\le\dfrac12$`, r`$\dfrac12\le\dfrac1x\le\dfrac15$`, r`$-5\le\dfrac1x\le-2$`, r`$\dfrac12\le\dfrac1x\le 5$`], correct: 0 },
+      },
+      {
+        ask: r`On sait que $-4\le x\le-2$. Donne un encadrement de $\dfrac1x$.`,
+        steps: [r`Sur $]-\infty\,;0[$, la fonction inverse est aussi strictement décroissante.`, r`$\dfrac{1}{-2}\le\dfrac1x\le\dfrac{1}{-4}$, soit $-\dfrac12\le\dfrac1x\le-\dfrac14$.`],
+        check: { options: [r`$-\dfrac12\le\dfrac1x\le-\dfrac14$`, r`$-\dfrac14\le\dfrac1x\le-\dfrac12$`, r`$\dfrac14\le\dfrac1x\le\dfrac12$`, r`$2\le\dfrac1x\le 4$`], correct: 0 },
+      },
+      {
+        ask: r`On sait que $-1\le x\le 2$. Donne un encadrement de $x^3$.`,
+        steps: [r`La fonction cube est strictement croissante sur $\mathbb R$ : elle conserve l’ordre, même quand l’intervalle contient $0$.`, r`$(-1)^3\le x^3\le 2^3$, soit $-1\le x^3\le 8$.`],
+        check: { options: [r`$-1\le x^3\le 8$`, r`$0\le x^3\le 8$`, r`$1\le x^3\le 8$`, r`$-1\le x^3\le 6$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${FE}_p06`]: {
+    id: `${FE}_p06_devoir`,
+    statement: r`1) La fonction $f$ est définie sur $[-5\,;8]$ par : $f(x)=2x+6$ sur $[-5\,;-2]$ ; $f(x)=-x$ sur $]-2\,;2[$ ; $f(x)=-2$ sur $[2\,;4]$ ; $f(x)=1{,}5x-8$ sur $]4\,;8]$. 2) Un opérateur propose deux forfaits pour $x$ minutes de dépassement : forfait A : $2\,000+50x$ francs ; forfait B : $3\,500+20x$ francs.`,
+    questions: [
+      {
+        ask: r`Calcule $f(-4)$ et $f(6)$.`,
+        steps: [r`$-4\in[-5\,;-2]$ : $f(-4)=2\times(-4)+6=-2$.`, r`$6\in\,]4\,;8]$ : $f(6)=1{,}5\times 6-8=1$.`],
+        check: { options: [r`$f(-4)=-2$ et $f(6)=1$`, r`$f(-4)=4$ et $f(6)=1$`, r`$f(-4)=-2$ et $f(6)=-2$`, r`$f(-4)=14$ et $f(6)=-6$`], correct: 0 },
+      },
+      {
+        ask: r`Donne le sens de variation de $f$ sur $]-2\,;2[$ et les valeurs (exclues) entre lesquelles varie $f(x)$.`,
+        steps: [r`$f(x)=-x$ : le coefficient $-1$ est négatif, $f$ est strictement décroissante.`, r`$-(-2)=2$ et $-2$ : $f(x)$ varie entre $-2$ et $2$, bornes exclues.`],
+        check: { options: [r`Décroissante, $f(x)\in\,]-2\,;2[$`, r`Croissante, $f(x)\in\,]-2\,;2[$`, r`Décroissante, $f(x)\in[-2\,;2]$`, r`Constante, $f(x)=-2$`], correct: 0 },
+      },
+      {
+        ask: r`Résous l’équation $f(x)=0$.`,
+        steps: [
+          r`Sur $[-5\,;-2]$ : $2x+6=0\iff x=-3$ : convient. Sur $]-2\,;2[$ : $-x=0\iff x=0$ : convient.`,
+          r`Sur $[2\,;4]$ : $f(x)=-2\neq 0$ : pas de solution.`,
+          r`Sur $]4\,;8]$ : $1{,}5x=8\iff x=\dfrac{16}{3}\approx 5{,}33$ : convient. $S=\left\{-3\,;0\,;\dfrac{16}{3}\right\}$.`,
+        ],
+        check: { options: [r`$\left\{-3\,;0\,;\dfrac{16}{3}\right\}$`, r`$\{-3\,;0\}$`, r`$\left\{-3\,;\dfrac{16}{3}\right\}$`, r`$\left\{3\,;0\,;\dfrac{16}{3}\right\}$`], correct: 0 },
+      },
+      {
+        ask: r`À partir de combien de minutes de dépassement le forfait B est-il strictement moins cher que le forfait A ?`,
+        steps: [r`B moins cher que A $\iff 3\,500+20x<2\,000+50x\iff 1\,500<30x\iff x>50$.`, r`Le forfait B est moins cher au-delà de $50$ minutes (à $50$ min, les deux coûtent $4\,500$ F).`],
+        check: { options: [r`Au-delà de $50$ minutes`, r`Au-delà de $30$ minutes`, r`Au-delà de $75$ minutes`, r`Jamais`], correct: 0 },
       },
     ],
   },
