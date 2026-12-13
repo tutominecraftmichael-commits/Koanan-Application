@@ -12,6 +12,8 @@ const GF = 'premiere_c_maths_numerique_l03_generalites_fonctions';
 const DE = 'premiere_c_maths_numerique_l04_denombrement';
 const LC = 'premiere_c_maths_numerique_l05_limites_continuite';
 const AO = 'premiere_c_maths_geometrie_l06_angles_orientes';
+const EL = 'premiere_c_maths_numerique_l07_extension_limite';
+const CT = 'premiere_c_maths_geometrie_l08_composees_transformations';
 /** Texte brut : les « \ » du LaTeX s'écrivent une seule fois. */
 const r = String.raw;
 
@@ -1191,6 +1193,390 @@ export const DEVOIRS: Record<string, DevoirExercise> = {
         ask: r`Résous (I) dans $]-\pi\,;\pi]$.`,
         steps: [r`On cherche les points du cercle d’abscisse supérieure à $\dfrac{1}{2}$ ; les frontières sont $-\dfrac{\pi}{3}$ et $\dfrac{\pi}{3}$, exclues (inégalité stricte).`, r`$S=\left]-\dfrac{\pi}{3}\,;\dfrac{\pi}{3}\right[$.`],
         check: { options: [r`$\left]-\dfrac{\pi}{3}\,;\dfrac{\pi}{3}\right[$`, r`$\left[-\dfrac{\pi}{3}\,;\dfrac{\pi}{3}\right]$`, r`$\left]\dfrac{\pi}{3}\,;\pi\right]$`, r`$\left]-\dfrac{\pi}{6}\,;\dfrac{\pi}{6}\right[$`], correct: 0 },
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // 1re C — Leçon 7 : Extension de la notion de limite
+  // ===========================================================================
+  [`${EL}_p01`]: {
+    id: `${EL}_p01_devoir`,
+    statement: r`On étudie les limites, en un point, des fonctions $x\mapsto\dfrac{1}{(x-3)^2}$, $x\mapsto\dfrac{1}{x+1}$, $x\mapsto\dfrac{1}{(x-2)^5}$ et $x\mapsto\dfrac{5}{x^4}$.`,
+    questions: [
+      {
+        ask: r`Calcule $\lim_{x\to 3}\dfrac{1}{(x-3)^2}$.`,
+        steps: [r`L’exposant $2$ est pair : $(x-3)^2$ tend vers $0$ en restant positif, des deux côtés.`, r`La limite vaut $+\infty$.`],
+        check: { options: [r`$+\infty$`, r`$-\infty$`, r`$0$`, r`$+\infty$ à droite et $-\infty$ à gauche`], correct: 0 },
+      },
+      {
+        ask: r`Calcule les limites à gauche et à droite de $\dfrac{1}{x+1}$ en $-1$.`,
+        steps: [r`Pour $x<-1$, $x+1<0$ et tend vers $0$ : limite $-\infty$.`, r`Pour $x>-1$, $x+1>0$ et tend vers $0$ : limite $+\infty$.`],
+        check: { options: [r`$-\infty$ à gauche, $+\infty$ à droite`, r`$+\infty$ à gauche, $-\infty$ à droite`, r`$+\infty$ des deux côtés`, r`$0$ des deux côtés`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\lim_{x\to 2,\,x<2}\dfrac{1}{(x-2)^5}$.`,
+        steps: [r`Exposant $5$ impair : pour $x<2$, $(x-2)^5<0$ et tend vers $0$.`, r`La limite à gauche vaut $-\infty$.`],
+        check: { options: [r`$-\infty$`, r`$+\infty$`, r`$0$`, r`$\dfrac{1}{32}$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\lim_{x\to 0}\dfrac{5}{x^4}$.`,
+        steps: [r`$x^4$ tend vers $0$ en restant positif, donc $\dfrac{1}{x^4}$ tend vers $+\infty$.`, r`Multiplié par $5>0$ : la limite vaut $+\infty$.`],
+        check: { options: [r`$+\infty$`, r`$-\infty$`, r`$5$`, r`$0$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${EL}_p02`]: {
+    id: `${EL}_p02_devoir`,
+    statement: r`On considère $f(x)=\dfrac{2}{x-5}$ sur $\mathbb{R}\setminus\{5\}$, $g(x)=-\dfrac{1}{(x+3)^2}$ sur $\mathbb{R}\setminus\{-3\}$, et une fonction $k$ telle que $\lim_{x\to 2}k(x)=7$.`,
+    questions: [
+      {
+        ask: r`Calcule les limites de $f$ à gauche et à droite en $5$.`,
+        steps: [r`À gauche, $x-5\to 0$ avec $x-5<0$ : $\dfrac{2}{x-5}\to-\infty$.`, r`À droite, $x-5\to 0$ avec $x-5>0$ : $\dfrac{2}{x-5}\to+\infty$.`],
+        check: { options: [r`$-\infty$ à gauche, $+\infty$ à droite`, r`$+\infty$ à gauche, $-\infty$ à droite`, r`$2$ des deux côtés`, r`$+\infty$ des deux côtés`], correct: 0 },
+      },
+      {
+        ask: r`Quelle asymptote la courbe de $f$ admet-elle ?`,
+        steps: [r`Une limite infinie en $5$ suffit.`, r`La droite d’équation $x=5$ est asymptote verticale.`],
+        check: { options: [r`La droite $x=5$ (verticale)`, r`La droite $y=5$ (horizontale)`, r`La droite $y=2$`, r`Aucune`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\lim_{x\to -3}g(x)$. Quelle droite est asymptote à la courbe de $g$ ?`,
+        steps: [r`$(x+3)^2\to 0$ en restant positif, donc $\dfrac{1}{(x+3)^2}\to+\infty$ et $g(x)\to-\infty$.`, r`La droite d’équation $x=-3$ est asymptote verticale.`],
+        check: { options: [r`$-\infty$ ; la droite $x=-3$`, r`$+\infty$ ; la droite $x=-3$`, r`$-\infty$ ; la droite $y=-3$`, r`$0$ ; aucune`], correct: 0 },
+      },
+      {
+        ask: r`La droite d’équation $x=2$ est-elle asymptote verticale à la courbe de $k$ ?`,
+        steps: [r`Une asymptote verticale exige une limite infinie en $2$.`, r`Ici la limite vaut $7$, un réel : non.`],
+        check: { options: ['Non, la limite en 2 est finie', 'Oui, car k a une limite en 2', 'Oui, c’est la droite y = 7', 'Non, car k n’est pas définie en 2'], correct: 0 },
+      },
+    ],
+  },
+
+  [`${EL}_p03`]: {
+    id: `${EL}_p03_devoir`,
+    statement: r`On étudie les limites à l’infini des fonctions $x\mapsto x^4$, $x\mapsto x^9$, $x\mapsto\dfrac{1}{x^6}$, ainsi que $f(x)=3+\dfrac{1}{x}$ et $g(x)=\dfrac{1}{x^2}-2$ sur $\mathbb{R}^*$.`,
+    questions: [
+      {
+        ask: r`Calcule $\lim_{x\to -\infty}x^4$ et $\lim_{x\to -\infty}x^9$.`,
+        steps: [r`En $-\infty$, $x^n$ tend vers $+\infty$ si $n$ est pair, vers $-\infty$ si $n$ est impair.`, r`$x^4\to+\infty$ et $x^9\to-\infty$.`],
+        check: { options: [r`$+\infty$ et $-\infty$`, r`$-\infty$ et $+\infty$`, r`$+\infty$ et $+\infty$`, r`$-\infty$ et $-\infty$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\lim_{x\to -\infty}\dfrac{1}{x^6}$.`,
+        steps: [r`$x^6$ devient immense en valeur absolue.`, r`Son inverse tend vers $0$.`],
+        check: { options: [r`$0$`, r`$+\infty$`, r`$-\infty$`, r`$1$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\lim_{x\to +\infty}f(x)$. Interprète graphiquement.`,
+        steps: [r`$\dfrac{1}{x}\to 0$, donc $f(x)\to 3$.`, r`La droite d’équation $y=3$ est asymptote horizontale en $+\infty$.`],
+        check: { options: [r`$3$ ; asymptote $y=3$`, r`$+\infty$ ; asymptote $x=3$`, r`$3$ ; asymptote $x=3$`, r`$4$ ; asymptote $y=4$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\lim_{x\to -\infty}g(x)$. Quelle asymptote en déduis-tu ?`,
+        steps: [r`$\dfrac{1}{x^2}\to 0$, donc $g(x)\to-2$.`, r`La droite d’équation $y=-2$ est asymptote horizontale en $-\infty$.`],
+        check: { options: [r`$-2$ ; $y=-2$`, r`$+\infty$ ; $x=0$`, r`$-2$ ; $x=-2$`, r`$0$ ; $y=0$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${EL}_p04`]: {
+    id: `${EL}_p04_devoir`,
+    statement: r`On utilise les règles sur les limites de sommes et de produits, en transformant l’écriture quand la forme est indéterminée.`,
+    questions: [
+      {
+        ask: r`Calcule $\lim_{x\to +\infty}\left(x^2+\dfrac{1}{x}\right)$.`,
+        steps: [r`$x^2\to+\infty$ et $\dfrac{1}{x}\to 0$.`, r`La somme tend vers $+\infty$.`],
+        check: { options: [r`$+\infty$`, r`$0$`, r`$1$`, r`Forme indéterminée`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\lim_{x\to -\infty}(-3x^4)$.`,
+        steps: [r`$x^4\to+\infty$ en $-\infty$ (exposant pair).`, r`Produit par $-3<0$ : la limite vaut $-\infty$.`],
+        check: { options: [r`$-\infty$`, r`$+\infty$`, r`$-3$`, r`$0$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\lim_{x\to +\infty}(x^2-x)$.`,
+        steps: [r`Forme « $+\infty-\infty$ » : on factorise, $x^2-x=x(x-1)$.`, r`$x\to+\infty$ et $x-1\to+\infty$ : le produit tend vers $+\infty$.`],
+        check: { options: [r`$+\infty$`, r`$0$`, r`$-\infty$`, r`On ne peut pas conclure`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\lim_{x\to -\infty}\left(\dfrac{1}{x^2}\times x^5\right)$.`,
+        steps: [r`Forme « $0\times\infty$ » : on simplifie, $\dfrac{x^5}{x^2}=x^3$.`, r`$x^3\to-\infty$ en $-\infty$.`],
+        check: { options: [r`$-\infty$`, r`$+\infty$`, r`$0$`, r`$1$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${EL}_p05`]: {
+    id: `${EL}_p05_devoir`,
+    statement: r`On utilise les règles sur les limites de l’inverse et du quotient.`,
+    questions: [
+      {
+        ask: r`Calcule $\lim_{x\to 2}\dfrac{1}{x^2+1}$.`,
+        steps: [r`$x^2+1\to 5\neq 0$.`, r`L’inverse tend vers $\dfrac{1}{5}$.`],
+        check: { options: [r`$\dfrac{1}{5}$`, r`$5$`, r`$0$`, r`$\dfrac{1}{3}$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\lim_{x\to +\infty}\dfrac{1}{x^2+1}$.`,
+        steps: [r`$x^2+1\to+\infty$.`, r`Son inverse tend vers $0$.`],
+        check: { options: [r`$0$`, r`$1$`, r`$+\infty$`, r`$-\infty$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\lim_{x\to 1,\,x>1}\dfrac{1}{x^2-1}$.`,
+        steps: [r`Pour $x>1$, $x^2>1$ : $x^2-1$ tend vers $0$ en restant positif.`, r`L’inverse tend vers $+\infty$.`],
+        check: { options: [r`$+\infty$`, r`$-\infty$`, r`$0$`, r`$\dfrac{1}{2}$`], correct: 0 },
+      },
+      {
+        ask: r`En un point $a$, $f$ tend vers $-\infty$ et $g$ vers $4$. Vers quoi tend $\dfrac{f}{g}$ ?`,
+        steps: [r`$\dfrac{f}{g}=f\times\dfrac{1}{g}$ avec $\dfrac{1}{g}\to\dfrac{1}{4}>0$.`, r`Règle des signes : $\dfrac{f}{g}\to-\infty$.`],
+        check: { options: [r`$-\infty$`, r`$+\infty$`, r`$-\dfrac{1}{4}$`, r`$0$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${EL}_p06`]: {
+    id: `${EL}_p06_devoir`,
+    statement: r`Calcule les limites à l’infini suivantes, en ne gardant que les monômes de plus haut degré.`,
+    questions: [
+      {
+        ask: r`$\lim_{x\to +\infty}(2x^3-5x^4+x-1)$.`,
+        steps: [r`Le monôme de plus haut degré est $-5x^4$.`, r`$x^4\to+\infty$, donc $-5x^4\to-\infty$.`],
+        check: { options: [r`$-\infty$`, r`$+\infty$`, r`$-5$`, r`$2$`], correct: 0 },
+      },
+      {
+        ask: r`$\lim_{x\to +\infty}\dfrac{4x^2-x+1}{2x^2+3}$.`,
+        steps: [r`On garde $\dfrac{4x^2}{2x^2}=2$.`, r`La limite vaut $2$ (asymptote horizontale $y=2$).`],
+        check: { options: [r`$2$`, r`$+\infty$`, r`$\dfrac{1}{3}$`, r`$4$`], correct: 0 },
+      },
+      {
+        ask: r`$\lim_{x\to -\infty}\dfrac{x^3+2}{x-4}$.`,
+        steps: [r`On garde $\dfrac{x^3}{x}=x^2$.`, r`$x^2\to+\infty$ en $-\infty$.`],
+        check: { options: [r`$+\infty$`, r`$-\infty$`, r`$1$`, r`$-\dfrac{1}{2}$`], correct: 0 },
+      },
+      {
+        ask: r`$\lim_{x\to +\infty}\dfrac{5x+1}{x^3-2}$.`,
+        steps: [r`On garde $\dfrac{5x}{x^3}=\dfrac{5}{x^2}$.`, r`$\dfrac{5}{x^2}\to 0$.`],
+        check: { options: [r`$0$`, r`$5$`, r`$+\infty$`, r`$-\dfrac{1}{2}$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${EL}_p07`]: {
+    id: `${EL}_p07_devoir`,
+    statement: r`On considère $f(x)=3x-\sin(2x)$ et $g(x)=x^2+\cos x$, définies sur $\mathbb{R}$. On rappelle que $-1\leq\sin t\leq 1$ et $-1\leq\cos t\leq 1$ pour tout réel $t$.`,
+    questions: [
+      {
+        ask: r`Encadre $f(x)$ pour tout réel $x$.`,
+        steps: [r`$-1\leq\sin(2x)\leq 1$ donne $-1\leq-\sin(2x)\leq 1$.`, r`On ajoute $3x$ : $3x-1\leq f(x)\leq 3x+1$.`],
+        check: { options: [r`$3x-1\leq f(x)\leq 3x+1$`, r`$3x\leq f(x)\leq 3x+2$`, r`$-1\leq f(x)\leq 1$`, r`$3x-2\leq f(x)\leq 3x$`], correct: 0 },
+      },
+      {
+        ask: r`Déduis-en $\lim_{x\to +\infty}f(x)$.`,
+        steps: [r`On minore : $f(x)\geq 3x-1$ et $\lim_{x\to +\infty}(3x-1)=+\infty$.`, r`Par comparaison, $\lim_{x\to +\infty}f(x)=+\infty$.`],
+        check: { options: [r`$+\infty$`, r`$-\infty$`, r`$3$`, r`Pas de limite`], correct: 0 },
+      },
+      {
+        ask: r`Déduis-en $\lim_{x\to -\infty}f(x)$.`,
+        steps: [r`On majore : $f(x)\leq 3x+1$ et $\lim_{x\to -\infty}(3x+1)=-\infty$.`, r`Par comparaison, $\lim_{x\to -\infty}f(x)=-\infty$.`],
+        check: { options: [r`$-\infty$`, r`$+\infty$`, r`$-3$`, r`Pas de limite`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\lim_{x\to -\infty}g(x)$.`,
+        steps: [r`$\cos x\geq -1$, donc $g(x)\geq x^2-1$.`, r`$\lim_{x\to -\infty}(x^2-1)=+\infty$ : par comparaison, $g(x)\to+\infty$.`],
+        check: { options: [r`$+\infty$`, r`$-\infty$`, r`$1$`, r`Pas de limite`], correct: 0 },
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // 1re C — Leçon 8 : Composées de transformations
+  // ===========================================================================
+  [`${CT}_p01`]: {
+    id: `${CT}_p01_devoir`,
+    statement: r`Le plan est muni d’un repère orthonormé. On note $t_{\vec u}$ et $t_{\vec v}$ les translations de vecteurs $\vec u(3\,;-1)$ et $\vec v(-2\,;4)$, et $A(2\,;5)$.`,
+    questions: [
+      {
+        ask: r`Quelle est la nature de $t_{\vec u}\circ t_{\vec v}$ ? Donne les coordonnées de son vecteur.`,
+        steps: [r`C’est la translation de vecteur $\vec u+\vec v$.`, r`$\vec u+\vec v=(3-2\,;-1+4)=(1\,;3)$.`],
+        check: { options: [r`Translation de vecteur $(1\,;3)$`, r`Translation de vecteur $(5\,;-5)$`, r`Rotation de centre $O$`, r`Translation de vecteur $(-6\,;-4)$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule les coordonnées de l’image de $A$ par $t_{\vec u}$.`,
+        steps: [r`$x'=x+3$ et $y'=y-1$.`, r`$A'(5\,;4)$.`],
+        check: { options: [r`$(5\,;4)$`, r`$(-1\,;6)$`, r`$(6\,;-5)$`, r`$(5\,;6)$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule les coordonnées de l’image de $A$ par $t_{\vec u}\circ t_{\vec v}$.`,
+        steps: [r`On ajoute le vecteur $(1\,;3)$.`, r`$(2+1\,;5+3)=(3\,;8)$.`],
+        check: { options: [r`$(3\,;8)$`, r`$(1\,;2)$`, r`$(5\,;4)$`, r`$(0\,;9)$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est la transformation réciproque de $t_{\vec u}$ ?`,
+        steps: [r`La réciproque d’une translation est la translation de vecteur opposé.`, r`C’est la translation de vecteur $(-3\,;1)$.`],
+        check: { options: [r`La translation de vecteur $(-3\,;1)$`, r`La translation de vecteur $(3\,;-1)$`, r`La translation de vecteur $(-1\,;3)$`, r`La symétrie de centre $O$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${CT}_p02`]: {
+    id: `${CT}_p02_devoir`,
+    statement: r`$O$ est un point du plan. On note $r(O,\theta)$ la rotation de centre $O$ et d’angle $\theta$.`,
+    questions: [
+      {
+        ask: r`Détermine $r\left(O,\dfrac{\pi}{3}\right)\circ r\left(O,\dfrac{\pi}{6}\right)$.`,
+        steps: [r`Même centre : on additionne les angles.`, r`$\dfrac{\pi}{3}+\dfrac{\pi}{6}=\dfrac{\pi}{2}$ : c’est $r\left(O,\dfrac{\pi}{2}\right)$.`],
+        check: { options: [r`$r\left(O,\dfrac{\pi}{2}\right)$`, r`$r\left(O,\dfrac{\pi}{18}\right)$`, r`$r\left(O,\dfrac{\pi}{6}\right)$`, r`Une translation`], correct: 0 },
+      },
+      {
+        ask: r`Détermine $r\left(O,\dfrac{3\pi}{4}\right)\circ r\left(O,\dfrac{\pi}{2}\right)$ (mesure principale de l’angle).`,
+        steps: [r`$\dfrac{3\pi}{4}+\dfrac{\pi}{2}=\dfrac{5\pi}{4}$, qui dépasse $\pi$.`, r`$\dfrac{5\pi}{4}-2\pi=-\dfrac{3\pi}{4}$ : c’est $r\left(O,-\dfrac{3\pi}{4}\right)$.`],
+        check: { options: [r`$r\left(O,-\dfrac{3\pi}{4}\right)$`, r`$r\left(O,\dfrac{3\pi}{4}\right)$`, r`$r\left(O,\dfrac{\pi}{4}\right)$`, r`$r\left(O,\dfrac{3\pi}{8}\right)$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est la transformation réciproque de $r\left(O,\dfrac{\pi}{3}\right)$ ?`,
+        steps: [r`Même centre, angle opposé.`, r`$r\left(O,-\dfrac{\pi}{3}\right)$.`],
+        check: { options: [r`$r\left(O,-\dfrac{\pi}{3}\right)$`, r`$r\left(O,\dfrac{3}{\pi}\right)$`, r`$r\left(O,\dfrac{2\pi}{3}\right)$`, r`La symétrie de centre $O$`], correct: 0 },
+      },
+      {
+        ask: r`Détermine $r\left(O,\dfrac{2\pi}{3}\right)\circ r\left(O,\dfrac{4\pi}{3}\right)$.`,
+        steps: [r`$\dfrac{2\pi}{3}+\dfrac{4\pi}{3}=2\pi$ : c’est l’angle nul.`, r`La composée est la rotation d’angle nul : l’identité du plan.`],
+        check: { options: [r`L’identité du plan`, r`La symétrie de centre $O$`, r`Une translation non nulle`, r`$r(O,\pi)$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${CT}_p03`]: {
+    id: `${CT}_p03_devoir`,
+    statement: r`Dans un repère orthonormé direct, on donne $A(0\,;0)$ et $B(2\,;0)$. On note $r(P,\theta)$ la rotation de centre $P$ et d’angle $\theta$. On rappelle : si $r(A,\alpha)\circ r(B,\theta)$ est une translation, son vecteur est $\overrightarrow{BB'}$, où $B'$ est l’image de $B$ par $r(A,\alpha)$.`,
+    questions: [
+      {
+        ask: r`Quelle est la nature de $r\left(A,\dfrac{\pi}{2}\right)\circ r\left(B,-\dfrac{\pi}{2}\right)$ ?`,
+        steps: [r`Centres distincts et somme des angles $\dfrac{\pi}{2}-\dfrac{\pi}{2}=0$.`, r`C’est une translation.`],
+        check: { options: ['Une translation', 'Une rotation de centre A', 'Une symétrie centrale', 'L’identité'], correct: 0 },
+      },
+      {
+        ask: r`Donne les coordonnées du vecteur de cette translation.`,
+        steps: [r`L’image de $B(2\,;0)$ par le quart de tour direct de centre $A$ est $B'(0\,;2)$.`, r`$\overrightarrow{BB'}(0-2\,;2-0)=(-2\,;2)$.`],
+        check: { options: [r`$(-2\,;2)$`, r`$(2\,;-2)$`, r`$(0\,;2)$`, r`$(2\,;2)$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est la nature de $r\left(A,\dfrac{\pi}{3}\right)\circ r\left(B,\dfrac{\pi}{6}\right)$ ?`,
+        steps: [r`$\dfrac{\pi}{3}+\dfrac{\pi}{6}=\dfrac{\pi}{2}\neq 0$.`, r`C’est une rotation d’angle $\dfrac{\pi}{2}$.`],
+        check: { options: [r`Une rotation d’angle $\dfrac{\pi}{2}$`, r`Une translation`, r`Une rotation d’angle $\dfrac{\pi}{6}$`, r`Une rotation de centre $A$ d’angle $\dfrac{\pi}{3}$`], correct: 0 },
+      },
+      {
+        ask: r`Donne la mesure principale de l’angle de $r\left(A,\dfrac{5\pi}{6}\right)\circ r\left(B,\dfrac{\pi}{2}\right)$.`,
+        steps: [r`$\dfrac{5\pi}{6}+\dfrac{\pi}{2}=\dfrac{8\pi}{6}=\dfrac{4\pi}{3}$.`, r`$\dfrac{4\pi}{3}-2\pi=-\dfrac{2\pi}{3}$.`],
+        check: { options: [r`$-\dfrac{2\pi}{3}$`, r`$\dfrac{4\pi}{3}$`, r`$\dfrac{2\pi}{3}$`, r`$\dfrac{\pi}{3}$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${CT}_p04`]: {
+    id: `${CT}_p04_devoir`,
+    statement: r`Dans un repère d’origine $O$, on note $h(O,k)$ l’homothétie de centre $O$ et de rapport $k$, et $M(2\,;-4)$.`,
+    questions: [
+      {
+        ask: r`Détermine $h(O,3)\circ h\left(O,-\dfrac{1}{2}\right)$.`,
+        steps: [r`Même centre : on multiplie les rapports.`, r`$3\times\left(-\dfrac{1}{2}\right)=-\dfrac{3}{2}$ : c’est $h\left(O,-\dfrac{3}{2}\right)$.`],
+        check: { options: [r`$h\left(O,-\dfrac{3}{2}\right)$`, r`$h\left(O,\dfrac{5}{2}\right)$`, r`$h\left(O,-6\right)$`, r`$h\left(O,\dfrac{3}{2}\right)$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule les coordonnées de l’image de $M$ par cette composée.`,
+        steps: [r`$\overrightarrow{OM'}=-\dfrac{3}{2}\overrightarrow{OM}$.`, r`$M'\left(-\dfrac{3}{2}\times 2\,;-\dfrac{3}{2}\times(-4)\right)=(-3\,;6)$.`],
+        check: { options: [r`$(-3\,;6)$`, r`$(3\,;-6)$`, r`$(-3\,;-6)$`, r`$(5\,;-10)$`], correct: 0 },
+      },
+      {
+        ask: r`Détermine $h(O,2)\circ h\left(O,\dfrac{1}{2}\right)$.`,
+        steps: [r`$2\times\dfrac{1}{2}=1$.`, r`L’homothétie de rapport $1$ est l’identité du plan.`],
+        check: { options: [r`L’identité du plan`, r`$h\left(O,\dfrac{5}{2}\right)$`, r`Une translation non nulle`, r`La symétrie de centre $O$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est la transformation réciproque de $h(O,4)$ ?`,
+        steps: [r`Il faut un rapport $k'$ tel que $4\times k'=1$.`, r`C’est $h\left(O,\dfrac{1}{4}\right)$.`],
+        check: { options: [r`$h\left(O,\dfrac{1}{4}\right)$`, r`$h(O,-4)$`, r`$h\left(O,-\dfrac{1}{4}\right)$`, r`$h(O,4)$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${CT}_p05`]: {
+    id: `${CT}_p05_devoir`,
+    statement: r`Dans un repère, on donne $A(0\,;0)$ et $B(4\,;0)$. On note $h(P,k)$ l’homothétie de centre $P$ et de rapport $k$. On rappelle : si $h(A,k)\circ h(B,k')$ est une translation, son vecteur est $\overrightarrow{BB'}$, où $B'$ est l’image de $B$ par $h(A,k)$.`,
+    questions: [
+      {
+        ask: r`Quelle est la nature de $h(A,2)\circ h\left(B,\dfrac{1}{2}\right)$ ?`,
+        steps: [r`Centres différents et produit des rapports $2\times\dfrac{1}{2}=1$.`, r`C’est une translation.`],
+        check: { options: ['Une translation', 'Une homothétie de rapport 1', 'Une rotation', 'Une homothétie de rapport 5/2'], correct: 0 },
+      },
+      {
+        ask: r`Donne les coordonnées du vecteur de cette translation.`,
+        steps: [r`L’image de $B$ par $h(A,2)$ : $\overrightarrow{AB'}=2\overrightarrow{AB}$, soit $B'(8\,;0)$.`, r`$\overrightarrow{BB'}=(4\,;0)$.`],
+        check: { options: [r`$(4\,;0)$`, r`$(8\,;0)$`, r`$(-4\,;0)$`, r`$(2\,;0)$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est la nature de $h(A,-3)\circ h(B,2)$ ?`,
+        steps: [r`Produit des rapports : $-3\times 2=-6\neq 1$.`, r`C’est une homothétie de rapport $-6$.`],
+        check: { options: [r`Une homothétie de rapport $-6$`, r`Une homothétie de rapport $-1$`, r`Une translation`, r`Une homothétie de rapport $6$`], correct: 0 },
+      },
+      {
+        ask: r`Où se trouve le centre de cette homothétie ?`,
+        steps: [r`La droite $(AB)$ des centres est globalement invariante par la composée.`, r`Le centre appartient donc à la droite $(AB)$, ici l’axe des abscisses.`],
+        check: { options: [r`Sur la droite $(AB)$`, r`Au milieu de $[AB]$, toujours`, r`En $A$`, r`Hors de la droite $(AB)$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${CT}_p06`]: {
+    id: `${CT}_p06_devoir`,
+    statement: r`Dans un repère orthonormé, on considère les droites parallèles $(D)$ d’équation $x=1$ et $(D')$ d’équation $x=4$, et le point $M(0\,;2)$. On note $S_{(D)}$ et $S_{(D')}$ les symétries orthogonales d’axes $(D)$ et $(D')$.`,
+    questions: [
+      {
+        ask: r`Quelle est la nature de $S_{(D')}\circ S_{(D)}$ ?`,
+        steps: [r`Les axes sont parallèles.`, r`La composée de deux symétries orthogonales d’axes parallèles est une translation.`],
+        check: { options: ['Une translation', 'Une rotation', 'Une symétrie centrale', 'L’identité'], correct: 0 },
+      },
+      {
+        ask: r`Donne le vecteur de $S_{(D')}\circ S_{(D)}$.`,
+        steps: [r`$O(1\,;0)$ est sur $(D)$ ; son projeté orthogonal sur $(D')$ est $O'(4\,;0)$.`, r`Vecteur : $2\overrightarrow{OO'}=2(3\,;0)=(6\,;0)$.`],
+        check: { options: [r`$(6\,;0)$`, r`$(3\,;0)$`, r`$(-6\,;0)$`, r`$(5\,;0)$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule l’image de $M$ par $S_{(D')}\circ S_{(D)}$ et vérifie.`,
+        steps: [r`$S_{(D)}(M)=(2\,;2)$ puis $S_{(D')}$ envoie $(2\,;2)$ sur $(6\,;2)$.`, r`$M(0\,;2)$ devient $(6\,;2)$ : c’est bien la translation de vecteur $(6\,;0)$.`],
+        check: { options: [r`$(6\,;2)$`, r`$(2\,;2)$`, r`$(8\,;2)$`, r`$(-6\,;2)$`], correct: 0 },
+      },
+      {
+        ask: r`Donne le vecteur de $S_{(D)}\circ S_{(D')}$.`,
+        steps: [r`Inverser l’ordre remplace le vecteur par son opposé.`, r`$(-6\,;0)$.`],
+        check: { options: [r`$(-6\,;0)$`, r`$(6\,;0)$`, r`$(0\,;6)$`, r`$(-3\,;0)$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${CT}_p07`]: {
+    id: `${CT}_p07_devoir`,
+    statement: r`Dans un repère orthonormé direct d’origine $O$, on considère $(D)$ : $y=0$ (vecteur directeur $\vec u(1\,;0)$) et $(D')$ : $y=x$ (vecteur directeur $\vec v(1\,;1)$), sécantes en $O$, avec $(\vec u,\vec v)=\dfrac{\pi}{4}$. On note $S_{(D)}$ et $S_{(D')}$ les symétries orthogonales correspondantes.`,
+    questions: [
+      {
+        ask: r`Détermine $S_{(D')}\circ S_{(D)}$.`,
+        steps: [r`C’est la rotation de centre $O$ et d’angle $2(\vec u,\vec v)$.`, r`$2\times\dfrac{\pi}{4}=\dfrac{\pi}{2}$ : $r\left(O,\dfrac{\pi}{2}\right)$.`],
+        check: { options: [r`$r\left(O,\dfrac{\pi}{2}\right)$`, r`$r\left(O,\dfrac{\pi}{4}\right)$`, r`$r\left(O,-\dfrac{\pi}{2}\right)$`, r`Une translation`], correct: 0 },
+      },
+      {
+        ask: r`Calcule l’image de $M(3\,;0)$ par cette composée.`,
+        steps: [r`$M$ est sur $(D)$ : $S_{(D)}(M)=M$ ; la symétrie d’axe $y=x$ échange les coordonnées : $(0\,;3)$.`, r`On retrouve l’image de $(3\,;0)$ par le quart de tour direct de centre $O$ : $(0\,;3)$.`],
+        check: { options: [r`$(0\,;3)$`, r`$(0\,;-3)$`, r`$(-3\,;0)$`, r`$(3\,;3)$`], correct: 0 },
+      },
+      {
+        ask: r`Détermine $S_{(D)}\circ S_{(D')}$.`,
+        steps: [r`L’angle devient $2(\vec v,\vec u)=2\times\left(-\dfrac{\pi}{4}\right)$.`, r`C’est $r\left(O,-\dfrac{\pi}{2}\right)$.`],
+        check: { options: [r`$r\left(O,-\dfrac{\pi}{2}\right)$`, r`$r\left(O,\dfrac{\pi}{2}\right)$`, r`$r\left(O,-\dfrac{\pi}{4}\right)$`, r`La symétrie de centre $O$`], correct: 0 },
+      },
+      {
+        ask: r`Les axes $x=0$ et $y=0$ sont perpendiculaires en $O$. Quelle est la composée des deux symétries ? Quelle est l’image de $P(2\,;5)$ ?`,
+        steps: [r`Axes perpendiculaires : l’angle est l’angle plat, la composée est la symétrie de centre $O$.`, r`$P(2\,;5)$ a pour image $(-2\,;-5)$.`],
+        check: { options: [r`Symétrie de centre $O$ ; $(-2\,;-5)$`, r`Identité ; $(2\,;5)$`, r`Symétrie d’axe $y=x$ ; $(5\,;2)$`, r`Symétrie de centre $O$ ; $(-2\,;5)$`], correct: 0 },
       },
     ],
   },
