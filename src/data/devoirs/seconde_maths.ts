@@ -15,6 +15,7 @@ const EQ = 'seconde_c_maths_numerique_l11_equations_inequations';
 const HO = 'seconde_c_maths_geometrie_l12_homothetie';
 const N4 = 'seconde_c_maths_numerique_ch4';
 const FE = 'seconde_c_maths_numerique_l13_fonctions_elementaires';
+const RO = 'seconde_c_maths_geometrie_l14_rotation';
 /** Texte brut : les « \ » du LaTeX s'écrivent une seule fois. */
 const r = String.raw;
 
@@ -1788,6 +1789,171 @@ export const DEVOIRS: Record<string, DevoirExercise> = {
         ask: r`À partir de combien de minutes de dépassement le forfait B est-il strictement moins cher que le forfait A ?`,
         steps: [r`B moins cher que A $\iff 3\,500+20x<2\,000+50x\iff 1\,500<30x\iff x>50$.`, r`Le forfait B est moins cher au-delà de $50$ minutes (à $50$ min, les deux coûtent $4\,500$ F).`],
         check: { options: [r`Au-delà de $50$ minutes`, r`Au-delà de $30$ minutes`, r`Au-delà de $75$ minutes`, r`Jamais`], correct: 0 },
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // Leçon 14 : Rotation (2nde C)
+  // ---------------------------------------------------------------------------
+  [`${RO}_p01`]: {
+    id: `${RO}_p01_devoir`,
+    statement: r`$PQR$ est un triangle équilatéral direct : $PQ=PR$ et $\mathrm{Mes}(\overrightarrow{PQ};\overrightarrow{PR})=\dfrac{\pi}{3}$. $O$ et $M$ sont deux points tels que $OM=4$ cm.`,
+    questions: [
+      {
+        ask: r`Quelle rotation de centre $P$ transforme $Q$ en $R$ ?`,
+        steps: [r`$r(P;\alpha)(Q)=R$ signifie $PR=PQ$ et $\mathrm{Mes}(\overrightarrow{PQ};\overrightarrow{PR})=\alpha$.`, r`Ici $\alpha=\dfrac{\pi}{3}$ : c’est $r\left(P;\frac{\pi}{3}\right)$.`],
+        check: { options: [r`$r\left(P;\frac{\pi}{3}\right)$`, r`$r\left(P;-\frac{\pi}{3}\right)$`, r`$r\left(Q;\frac{\pi}{3}\right)$`, r`$r\left(P;\frac{2\pi}{3}\right)$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est l’image de $R$ par $r\left(P;-\frac{\pi}{3}\right)$ ?`,
+        steps: [r`$PQ=PR$ et $\mathrm{Mes}(\overrightarrow{PR};\overrightarrow{PQ})=-\dfrac{\pi}{3}$ (on lit l’angle dans l’autre sens).`, r`Donc l’image de $R$ est $Q$.`],
+        check: { options: [r`$Q$`, r`$R$`, r`$P$`, 'Un point hors du triangle'], correct: 0 },
+      },
+      {
+        ask: r`Une rotation a pour angle $\dfrac{7\pi}{4}$. Donne la mesure principale de cet angle.`,
+        steps: [r`La mesure principale est dans $]-\pi\,;\pi]$ : on retire un tour, $2\pi=\dfrac{8\pi}{4}$.`, r`$\dfrac{7\pi}{4}-\dfrac{8\pi}{4}=-\dfrac{\pi}{4}$.`],
+        check: { options: [r`$-\dfrac{\pi}{4}$`, r`$\dfrac{\pi}{4}$`, r`$\dfrac{3\pi}{4}$`, r`$\dfrac{7\pi}{4}$`], correct: 0 },
+      },
+      {
+        ask: r`$M'$ est l’image de $M$ par $r(O;\pi)$. Que représente $O$ pour $[MM']$, et combien vaut $MM'$ ?`,
+        steps: [r`$OM'=OM$ et l’angle est un demi-tour : $M'$ est de l’autre côté de $O$, sur la droite $(OM)$.`, r`$O$ est le milieu de $[MM']$ (c’est la symétrie de centre $O$), donc $MM'=2\times 4=8$ cm.`],
+        check: { options: [r`Le milieu, $MM'=8$ cm`, r`Le milieu, $MM'=4$ cm`, r`Une extrémité, $MM'=4$ cm`, r`Le milieu, $MM'=16$ cm`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${RO}_p02`]: {
+    id: `${RO}_p02_devoir`,
+    statement: r`$r$ est la rotation de centre $O$ et d’angle $\dfrac{3\pi}{4}$. $A$ est un point tel que $OA=5$ cm et $B=r(A)$. $s$ est une rotation inconnue telle que $s(E)=F$ et $s(G)=H$, avec $E\neq F$ et $G\neq H$.`,
+    questions: [
+      {
+        ask: r`Convertis l’angle de $r$ en degrés.`,
+        steps: [r`$\pi$ radians correspondent à $180°$.`, r`$\dfrac{3\pi}{4}=\dfrac{3\times 180°}{4}=135°$.`],
+        check: { options: [r`$135°$`, r`$120°$`, r`$45°$`, r`$270°$`], correct: 0 },
+      },
+      {
+        ask: r`Combien vaut $OB$ ? Sur quelle droite se trouve $O$ ?`,
+        steps: [r`Une rotation conserve la distance au centre : $OB=OA=5$ cm.`, r`$O$ est à égale distance de $A$ et de $B$ : il est sur la médiatrice de $[AB]$.`],
+        check: { options: [r`$OB=5$ cm ; médiatrice de $[AB]$`, r`$OB=5$ cm ; droite $(AB)$`, r`$OB=10$ cm ; médiatrice de $[AB]$`, r`$OB=\dfrac{15}{4}$ cm ; droite $(AB)$`], correct: 0 },
+      },
+      {
+        ask: r`Quels sont les points invariants de $r$ ?`,
+        steps: [r`L’angle $\dfrac{3\pi}{4}$ n’est pas nul.`, r`Une rotation d’angle non nul a un unique point invariant : son centre $O$.`],
+        check: { options: [r`Seulement $O$`, 'Tous les points', 'Aucun point', r`Les points du cercle de centre $O$`], correct: 0 },
+      },
+      {
+        ask: r`Comment trouve-t-on le centre de $s$ ?`,
+        steps: [r`Le centre est à égale distance de $E$ et $F$ : il est sur la médiatrice de $[EF]$.`, r`De même, il est sur la médiatrice de $[GH]$ : c’est l’intersection de ces deux médiatrices.`],
+        check: { options: [r`Intersection des médiatrices de $[EF]$ et de $[GH]$`, r`Intersection des droites $(EF)$ et $(GH)$`, r`Milieu de $[EG]$`, r`Intersection des droites $(EG)$ et $(FH)$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${RO}_p03`]: {
+    id: `${RO}_p03_devoir`,
+    statement: r`Une rotation $r$ d’angle $\dfrac{\pi}{2}$ transforme $M$ en $M'$ et $N$ en $N'$, avec $MN=7$ cm. Par ailleurs, $ABC$ est un triangle ; $AEB$ est rectangle isocèle en $A$ et direct ($AE=AB$, $\mathrm{Mes}(\overrightarrow{AE};\overrightarrow{AB})=\dfrac{\pi}{2}$) et $ACF$ est rectangle isocèle en $A$ et direct ($AC=AF$, $\mathrm{Mes}(\overrightarrow{AC};\overrightarrow{AF})=\dfrac{\pi}{2}$). On note $\rho=r\left(A;\frac{\pi}{2}\right)$.`,
+    questions: [
+      {
+        ask: r`Calcule $M'N'$ et donne $\mathrm{Mes}(\overrightarrow{MN};\overrightarrow{M'N'})$.`,
+        steps: [r`Une rotation conserve les distances : $M'N'=MN=7$ cm.`, r`Le vecteur $\overrightarrow{MN}$ tourne de l’angle de la rotation : $\mathrm{Mes}(\overrightarrow{MN};\overrightarrow{M'N'})=\dfrac{\pi}{2}$.`],
+        check: { options: [r`$7$ cm et $\dfrac{\pi}{2}$`, r`$7$ cm et $0$`, r`$14$ cm et $\dfrac{\pi}{2}$`, r`$7$ cm et $-\dfrac{\pi}{2}$`], correct: 0 },
+      },
+      {
+        ask: r`Quelles sont les images de $E$ et de $C$ par $\rho$ ?`,
+        steps: [r`$AB=AE$ et $\mathrm{Mes}(\overrightarrow{AE};\overrightarrow{AB})=\dfrac{\pi}{2}$ : $\rho(E)=B$.`, r`$AF=AC$ et $\mathrm{Mes}(\overrightarrow{AC};\overrightarrow{AF})=\dfrac{\pi}{2}$ : $\rho(C)=F$.`],
+        check: { options: [r`$\rho(E)=B$ et $\rho(C)=F$`, r`$\rho(E)=F$ et $\rho(C)=B$`, r`$\rho(B)=E$ et $\rho(F)=C$`, r`$\rho(E)=C$ et $\rho(B)=F$`], correct: 0 },
+      },
+      {
+        ask: r`Compare les longueurs $EC$ et $BF$.`,
+        steps: [r`$\rho$ transforme $E$ en $B$ et $C$ en $F$ : l’image du segment $[EC]$ est $[BF]$.`, r`Une rotation conserve les distances : $EC=BF$.`],
+        check: { options: [r`$EC=BF$`, r`$BF=2EC$`, r`$EC=BF\sqrt2$`, 'On ne peut pas comparer'], correct: 0 },
+      },
+      {
+        ask: r`Que peux-tu dire des droites $(EC)$ et $(BF)$ ?`,
+        steps: [r`Propriété fondamentale : $\mathrm{Mes}(\overrightarrow{EC};\overrightarrow{BF})=\dfrac{\pi}{2}$, l’angle de $\rho$.`, r`Les droites $(EC)$ et $(BF)$ sont perpendiculaires.`],
+        check: { options: ['Elles sont perpendiculaires', 'Elles sont parallèles', 'Elles sont confondues', r`Elles forment un angle de $\dfrac{\pi}{3}$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${RO}_p04`]: {
+    id: `${RO}_p04_devoir`,
+    statement: r`$r$ est la rotation de centre $I$ et d’angle $\dfrac{\pi}{6}$. $A$ et $B$ sont deux points tels que $AB=6$ cm, $A'=r(A)$ et $B'=r(B)$. $(\mathscr C)$ est le cercle de centre $O$ et de rayon $2{,}5$ cm. Enfin, $(\mathscr C')$ est le cercle de centre $K$ et de rayon $3$ cm ; pour tout point $M$ de $(\mathscr C')$, $AMN$ est un triangle équilatéral direct ($AM=AN$ et $\mathrm{Mes}(\overrightarrow{AM};\overrightarrow{AN})=\dfrac{\pi}{3}$).`,
+    questions: [
+      {
+        ask: r`Quelle est l’image de la droite $(AB)$ par $r$ ? Combien de points faut-il construire ?`,
+        steps: [r`Une droite est déterminée par deux de ses points.`, r`On construit $A'$ et $B'$ : l’image de $(AB)$ est la droite $(A'B')$.`],
+        check: { options: [r`$(A'B')$, avec deux points`, r`$(A'B')$, avec un seul point`, r`La parallèle à $(AB)$ passant par $A'$`, r`$(AB)$ elle-même`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est la longueur de l’image de $[AB]$ ?`,
+        steps: [r`L’image de $[AB]$ est $[A'B']$.`, r`Une rotation conserve les distances, quel que soit son angle : $A'B'=6$ cm.`],
+        check: { options: [r`$6$ cm`, r`$3$ cm`, r`$6\cos\dfrac{\pi}{6}$ cm`, r`$12$ cm`], correct: 0 },
+      },
+      {
+        ask: r`Décris l’image du cercle $(\mathscr C)$ par $r$.`,
+        steps: [r`On fait tourner le centre : le centre image est $r(O)$.`, r`Le rayon est conservé : $2{,}5$ cm.`],
+        check: { options: [r`Le cercle de centre $r(O)$ et de rayon $2{,}5$ cm`, r`Le cercle de centre $O$ et de rayon $2{,}5$ cm`, r`Le cercle de centre $I$ et de rayon $2{,}5$ cm`, r`Le cercle de centre $r(O)$ et de rayon $5$ cm`], correct: 0 },
+      },
+      {
+        ask: r`Quand $M$ parcourt $(\mathscr C')$, quel ensemble décrit $N$ ?`,
+        steps: [r`$AN=AM$ et $\mathrm{Mes}(\overrightarrow{AM};\overrightarrow{AN})=\dfrac{\pi}{3}$ : $N=r\left(A;\frac{\pi}{3}\right)(M)$.`, r`$N$ décrit l’image de $(\mathscr C')$ : le cercle de centre $K'=r\left(A;\frac{\pi}{3}\right)(K)$ et de rayon $3$ cm.`],
+        check: { options: [r`Le cercle de centre $r\left(A;\frac{\pi}{3}\right)(K)$ et de rayon $3$ cm`, r`Le cercle $(\mathscr C')$ lui-même`, r`Le cercle de centre $A$ et de rayon $3$ cm`, r`La droite $(AK)$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${RO}_p05`]: {
+    id: `${RO}_p05_devoir`,
+    statement: r`$ABCD$ est un carré de centre $O$, de sens direct : $\mathrm{Mes}(\overrightarrow{OA};\overrightarrow{OB})=\dfrac{\pi}{2}$. On note $r=r\left(O;\frac{\pi}{2}\right)$, de sorte que $r(A)=B$, $r(B)=C$, $r(C)=D$ et $r(D)=A$. $I$ est le milieu de $[AB]$ et $J$ celui de $[BC]$. Le triangle $OAB$ a une aire de $9$ cm².`,
+    questions: [
+      {
+        ask: r`Quelle est l’image du segment $[AB]$ par $r$ ?`,
+        steps: [r`$r(A)=B$ et $r(B)=C$.`, r`L’image de $[AB]$ est donc $[BC]$.`],
+        check: { options: [r`$[BC]$`, r`$[CD]$`, r`$[AB]$`, r`$[DA]$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est l’image de $I$ par $r$ ?`,
+        steps: [r`Une rotation conserve le milieu.`, r`$I$ est le milieu de $[AB]$, donc $r(I)$ est le milieu de $[BC]$ : $r(I)=J$.`],
+        check: { options: [r`$J$`, r`$I$`, r`$B$`, r`Le milieu de $[CD]$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est l’aire du triangle $OBC$ ? Justifie avec $r$.`,
+        steps: [r`$r(O)=O$, $r(A)=B$, $r(B)=C$ : l’image du triangle $OAB$ est $OBC$.`, r`Une rotation conserve les distances, donc les aires : aire $OBC=9$ cm².`],
+        check: { options: [r`$9$ cm²`, r`$18$ cm²`, r`$4{,}5$ cm²`, r`$36$ cm²`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est l’image de la diagonale $(AC)$ par $r$ ? Quelle est sa position par rapport à $(AC)$ ?`,
+        steps: [r`$r(A)=B$ et $r(C)=D$ : l’image de $(AC)$ est $(BD)$.`, r`L’angle de $r$ vaut $\dfrac{\pi}{2}$ : l’image fait un angle droit avec $(AC)$. $(BD)\perp(AC)$.`],
+        check: { options: [r`$(BD)$, perpendiculaire à $(AC)$`, r`$(BD)$, parallèle à $(AC)$`, r`$(AC)$ elle-même`, r`$(AB)$, perpendiculaire à $(AC)$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${RO}_p06`]: {
+    id: `${RO}_p06_devoir`,
+    statement: r`$OAB$ et $OBC$ sont deux triangles équilatéraux directs : $OA=OB=OC$, $\mathrm{Mes}(\overrightarrow{OA};\overrightarrow{OB})=\dfrac{\pi}{3}$ et $\mathrm{Mes}(\overrightarrow{OB};\overrightarrow{OC})=\dfrac{\pi}{3}$. Par ailleurs, $P$, $E$, $F$ sont trois points avec $PE=3$ cm et $PF=4$ cm. Enfin, une rotation $s$ vérifie $s(K)=L$ et $s(S)=T$, avec $\mathrm{Mes}(\overrightarrow{KS};\overrightarrow{LT})=-\dfrac{3\pi}{4}$.`,
+    questions: [
+      {
+        ask: r`Quel est l’angle de la rotation de centre $O$ qui envoie $A$ sur $C$ ?`,
+        steps: [r`$OC=OA$, et par Chasles : $\mathrm{Mes}(\overrightarrow{OA};\overrightarrow{OC})=\dfrac{\pi}{3}+\dfrac{\pi}{3}=\dfrac{2\pi}{3}$.`, r`L’angle est $\dfrac{2\pi}{3}$.`],
+        check: { options: [r`$\dfrac{2\pi}{3}$`, r`$\dfrac{\pi}{3}$`, r`$-\dfrac{2\pi}{3}$`, r`$\pi$`], correct: 0 },
+      },
+      {
+        ask: r`Quel est l’angle de la rotation de centre $O$ qui envoie $C$ sur $A$ ?`,
+        steps: [r`$\mathrm{Mes}(\overrightarrow{OC};\overrightarrow{OA})=-\mathrm{Mes}(\overrightarrow{OA};\overrightarrow{OC})$.`, r`L’angle est $-\dfrac{2\pi}{3}$.`],
+        check: { options: [r`$-\dfrac{2\pi}{3}$`, r`$\dfrac{2\pi}{3}$`, r`$-\dfrac{\pi}{3}$`, r`$\dfrac{4\pi}{3}$`], correct: 0 },
+      },
+      {
+        ask: r`Existe-t-il une rotation de centre $P$ qui envoie $E$ sur $F$ ?`,
+        steps: [r`Une rotation de centre $P$ conserve la distance à $P$ : il faudrait $PF=PE$.`, r`Or $PE=3$ cm et $PF=4$ cm : c’est impossible.`],
+        check: { options: [r`Non, car $PE\neq PF$`, r`Oui, d’angle $\dfrac{\pi}{2}$`, r`Oui, d’angle $\dfrac34$`, r`Oui, si $P$ est sur $(EF)$`], correct: 0 },
+      },
+      {
+        ask: r`Quel est l’angle de la rotation $s$ ?`,
+        steps: [r`Si $s(K)=L$ et $s(S)=T$, l’angle de $s$ est $\mathrm{Mes}(\overrightarrow{KS};\overrightarrow{LT})$.`, r`L’angle de $s$ est $-\dfrac{3\pi}{4}$.`],
+        check: { options: [r`$-\dfrac{3\pi}{4}$`, r`$\dfrac{3\pi}{4}$`, r`$\dfrac{\pi}{4}$`, r`$-\dfrac{\pi}{4}$`], correct: 0 },
       },
     ],
   },
