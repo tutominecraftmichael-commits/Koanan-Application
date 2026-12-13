@@ -1045,15 +1045,10 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p04_q5",
             "type": "mcq",
-            "prompt": "Lequel de ces nombres est congru à 47 modulo 5 ?",
-            "options": [
-              "15",
-              "12",
-              "43",
-              "49"
-            ],
+            "prompt": "Lequel de ces nombres est congru à 38 modulo 7 ?",
+            "options": ["14","24","40","30"],
             "correctAnswerIndex": 1,
-            "explanation": "47 et 12 ont le même reste, 2, dans la division par 5. Les restes de 15, 43 et 49 sont 0, 3 et 4."
+            "explanation": "38 = 5 × 7 + 3 et 24 = 3 × 7 + 3 : même reste, 3. Les restes de 14, 40 et 30 sont 0, 5 et 2."
           }
         },
         {
@@ -1193,15 +1188,10 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p04_q5",
           "type": "mcq",
-          "prompt": "Lequel de ces nombres est congru à 47 modulo 5 ?",
-          "options": [
-            "15",
-            "12",
-            "43",
-            "49"
-          ],
+          "prompt": "Lequel de ces nombres est congru à 38 modulo 7 ?",
+          "options": ["14","24","40","30"],
           "correctAnswerIndex": 1,
-          "explanation": "47 et 12 ont le même reste, 2, dans la division par 5. Les restes de 15, 43 et 49 sont 0, 3 et 4."
+          "explanation": "38 = 5 × 7 + 3 et 24 = 3 × 7 + 3 : même reste, 3. Les restes de 14, 40 et 30 sont 0, 5 et 2."
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p04_q6",
@@ -1420,15 +1410,10 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p05_q7",
             "type": "mcq",
-            "prompt": "Quelles sont les solutions de $x + 5 \\equiv 3 \\; [8]$ ?",
-            "options": [
-              "$x = 6 + 8k$, $k \\in \\mathbb{Z}$",
-              "$x = -2$ seulement",
-              "$x = 8 + 6k$, $k \\in \\mathbb{Z}$",
-              "$x \\equiv 2 \\; [8]$"
-            ],
+            "prompt": "Quelles sont les solutions de $x + 9 \\equiv 4 \\; [7]$ ?",
+            "options": ["$x = 2 + 7k$, $k \\in \\mathbb{Z}$","$x = -5$ seulement","$x = 7 + 2k$, $k \\in \\mathbb{Z}$","$x \\equiv 5 \\; [7]$"],
             "correctAnswerIndex": 0,
-            "explanation": "$x \\equiv 3 - 5 = -2 \\equiv 6 \\; [8]$. Il y a une infinité de solutions, pas seulement −2."
+            "explanation": "$x \\equiv 4 - 9 = -5 \\equiv 2 \\; [7]$. Il y a une infinité de solutions, pas seulement $-5$."
           }
         },
         {
@@ -1553,15 +1538,10 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p05_q7",
           "type": "mcq",
-          "prompt": "Quelles sont les solutions de $x + 5 \\equiv 3 \\; [8]$ ?",
-          "options": [
-            "$x = 6 + 8k$, $k \\in \\mathbb{Z}$",
-            "$x = -2$ seulement",
-            "$x = 8 + 6k$, $k \\in \\mathbb{Z}$",
-            "$x \\equiv 2 \\; [8]$"
-          ],
+          "prompt": "Quelles sont les solutions de $x + 9 \\equiv 4 \\; [7]$ ?",
+          "options": ["$x = 2 + 7k$, $k \\in \\mathbb{Z}$","$x = -5$ seulement","$x = 7 + 2k$, $k \\in \\mathbb{Z}$","$x \\equiv 5 \\; [7]$"],
           "correctAnswerIndex": 0,
-          "explanation": "$x \\equiv 3 - 5 = -2 \\equiv 6 \\; [8]$. Il y a une infinité de solutions, pas seulement −2."
+          "explanation": "$x \\equiv 4 - 9 = -5 \\equiv 2 \\; [7]$. Il y a une infinité de solutions, pas seulement $-5$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p05_q8",
@@ -1680,10 +1660,10 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p06_q3",
             "type": "fill_words",
-            "prompt": "En base $2$, le nombre $13$ s'écrit ___.",
-            "options": ["$1101$","$1011$","$111$","$1110$"],
+            "prompt": "En base $2$, le nombre $22$ s'écrit ___.",
+            "options": ["$10110$","$01101$","$11010$","$10011$"],
             "correctAnswerIndex": 0,
-            "explanation": "$13 = 8 + 4 + 1 = 1 \\times 2^3 + 1 \\times 2^2 + 0 \\times 2 + 1$."
+            "explanation": "Divisions successives : restes 0, 1, 1, 0, 1, lus de bas en haut : $10110$. Vérification : $16 + 4 + 2 = 22$."
           }
         },
         {
@@ -1849,10 +1829,10 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p06_q3",
           "type": "fill_words",
-          "prompt": "En base $2$, le nombre $13$ s'écrit ___.",
-          "options": ["$1101$","$1011$","$111$","$1110$"],
+          "prompt": "En base $2$, le nombre $22$ s'écrit ___.",
+          "options": ["$10110$","$01101$","$11010$","$10011$"],
           "correctAnswerIndex": 0,
-          "explanation": "$13 = 8 + 4 + 1 = 1 \\times 2^3 + 1 \\times 2^2 + 0 \\times 2 + 1$."
+          "explanation": "Divisions successives : restes 0, 1, 1, 0, 1, lus de bas en haut : $10110$. Vérification : $16 + 4 + 2 = 22$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p06_q4",
@@ -2331,10 +2311,10 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p08_q4",
             "type": "fill_words",
-            "prompt": "Pour montrer que $983$ est premier ($\\sqrt{983} \\approx 31{,}4$), on teste les nombres premiers jusqu'à ___.",
-            "options": ["$31$","$29$","$37$","$983$"],
+            "prompt": "Pour montrer que $1601$ est premier ($\\sqrt{1601} \\approx 40{,}01$), on teste les nombres premiers jusqu'à ___.",
+            "options": ["$37$","$31$","$41$","$40$"],
             "correctAnswerIndex": 0,
-            "explanation": "On teste les nombres premiers $p$ tels que $p^2 \\leq 983$ ; le dernier est $31$."
+            "explanation": "On teste les nombres premiers $p$ tels que $p^2 \\leq 1601$ : $37^2 = 1369 \\leq 1601$ mais $41^2 = 1681 > 1601$. Le dernier est $37$."
           }
         },
         {
@@ -2347,15 +2327,10 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p08_q5",
             "type": "mcq",
-            "prompt": "Quel est le plus petit diviseur premier de 2419 ?",
-            "options": [
-              "13",
-              "41",
-              "31",
-              "7"
-            ],
+            "prompt": "Quel est le plus petit diviseur premier de 1147 ?",
+            "options": ["7","31","13","37"],
             "correctAnswerIndex": 1,
-            "explanation": "$41 \\times 59 = 2419$. Ni 7, ni 13, ni 31 ne conviennent : $13 \\times 186 = 2418$ et $31 \\times 78 = 2418$, il reste 1."
+            "explanation": "$31 \\times 37 = 1147$. Aucun premier plus petit ne convient : par exemple $7 \\times 163 = 1141$ (reste 6) et $13 \\times 88 = 1144$ (reste 3)."
           }
         },
         {
@@ -2487,23 +2462,18 @@ export const MATHS_TLE_C_L04_DIVISIBILITE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p08_q4",
           "type": "fill_words",
-          "prompt": "Pour montrer que $983$ est premier ($\\sqrt{983} \\approx 31{,}4$), on teste les nombres premiers jusqu'à ___.",
-          "options": ["$31$","$29$","$37$","$983$"],
+          "prompt": "Pour montrer que $1601$ est premier ($\\sqrt{1601} \\approx 40{,}01$), on teste les nombres premiers jusqu'à ___.",
+          "options": ["$37$","$31$","$41$","$40$"],
           "correctAnswerIndex": 0,
-          "explanation": "On teste les nombres premiers $p$ tels que $p^2 \\leq 983$ ; le dernier est $31$."
+          "explanation": "On teste les nombres premiers $p$ tels que $p^2 \\leq 1601$ : $37^2 = 1369 \\leq 1601$ mais $41^2 = 1681 > 1601$. Le dernier est $37$."
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p08_q5",
           "type": "mcq",
-          "prompt": "Quel est le plus petit diviseur premier de 2419 ?",
-          "options": [
-            "13",
-            "41",
-            "31",
-            "7"
-          ],
+          "prompt": "Quel est le plus petit diviseur premier de 1147 ?",
+          "options": ["7","31","13","37"],
           "correctAnswerIndex": 1,
-          "explanation": "$41 \\times 59 = 2419$. Ni 7, ni 13, ni 31 ne conviennent : $13 \\times 186 = 2418$ et $31 \\times 78 = 2418$, il reste 1."
+          "explanation": "$31 \\times 37 = 1147$. Aucun premier plus petit ne convient : par exemple $7 \\times 163 = 1141$ (reste 6) et $13 \\times 88 = 1144$ (reste 3)."
         },
         {
           "id": "terminale_c_maths_numerique_l04_divisibilite_dans_z_p08_q6",

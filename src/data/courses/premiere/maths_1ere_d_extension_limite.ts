@@ -331,10 +331,10 @@ export const MATHS_1ERE_D_L08_EXTENSION_LIMITE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_numerique_l08_extension_limite_p02_q2",
             "type": "fill_words",
-            "prompt": "Pour $f(x) = \\frac{1}{x + 1}$, la droite d'équation ___ est asymptote verticale à la courbe.",
-            "options": ["$x = -1$","$x = 1$","$y = -1$","$y = 0$"],
+            "prompt": "Pour $f(x) = \\frac{2}{x - 3}$, la droite d'équation ___ est asymptote verticale à la courbe.",
+            "options": ["$x = 3$","$x = -3$","$y = 3$","$y = 0$"],
             "correctAnswerIndex": 0,
-            "explanation": "Le dénominateur s'annule en $-1$ et $f$ y a une limite infinie."
+            "explanation": "Le dénominateur s'annule en $3$ et $f$ y a une limite infinie."
           }
         },
         {
@@ -461,10 +461,10 @@ export const MATHS_1ERE_D_L08_EXTENSION_LIMITE: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l08_extension_limite_p02_q2",
           "type": "fill_words",
-          "prompt": "Pour $f(x) = \\frac{1}{x + 1}$, la droite d'équation ___ est asymptote verticale à la courbe.",
-          "options": ["$x = -1$","$x = 1$","$y = -1$","$y = 0$"],
+          "prompt": "Pour $f(x) = \\frac{2}{x - 3}$, la droite d'équation ___ est asymptote verticale à la courbe.",
+          "options": ["$x = 3$","$x = -3$","$y = 3$","$y = 0$"],
           "correctAnswerIndex": 0,
-          "explanation": "Le dénominateur s'annule en $-1$ et $f$ y a une limite infinie."
+          "explanation": "Le dénominateur s'annule en $3$ et $f$ y a une limite infinie."
         },
         {
           "id": "premiere_d_maths_numerique_l08_extension_limite_p02_q3",

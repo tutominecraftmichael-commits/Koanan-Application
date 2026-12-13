@@ -636,15 +636,10 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p03_q4",
             "type": "mcq",
-            "prompt": "Les primitives de $x \\mapsto x^r$ (avec $r \\neq -1$) sont :",
-            "options": [
-              "$x \\mapsto r x^{r-1} + c$",
-              "$x \\mapsto \\frac{x^{r-1}}{r-1} + c$",
-              "$x \\mapsto x^{r+1} + c$",
-              "$x \\mapsto \\frac{x^{r+1}}{r+1} + c$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Même règle que pour $x^n$ : $\\frac{x^{r+1}}{r+1} + c$."
+            "prompt": "Sur $]0 ; +\\infty[$, une primitive de $x \\mapsto x^{\\frac{3}{2}}$ est $x \\mapsto$ ___.",
+            "options": ["$\\frac{2}{5} x^{\\frac{5}{2}}$","$\\frac{3}{2} x^{\\frac{1}{2}}$","$\\frac{5}{2} x^{\\frac{5}{2}}$","$x^{\\frac{5}{2}}$"],
+            "correctAnswerIndex": 0,
+            "explanation": "Ici $r = \\frac{3}{2}$, donc $r + 1 = \\frac{5}{2}$ : $\\frac{x^{\\frac{5}{2}}}{\\frac{5}{2}} = \\frac{2}{5} x^{\\frac{5}{2}}$."
           }
         },
         {
@@ -673,10 +668,10 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p03_q6",
             "type": "fill_words",
-            "prompt": "Les primitives sur $]0 ; +\\infty[$ de $f(x) = x^2$ sont les fonctions $x \\mapsto$ ___ $+ c$.",
-            "options": ["$\\frac{1}{3} x^3$","$2x$","$\\frac{1}{2} x^2$","$x^3$"],
+            "prompt": "Les primitives sur $]0 ; +\\infty[$ de $f(x) = x^4$ sont les fonctions $x \\mapsto$ ___ $+ c$.",
+            "options": ["$\\frac{1}{5} x^5$","$4x^3$","$\\frac{1}{4} x^4$","$x^5$"],
             "correctAnswerIndex": 0,
-            "explanation": "$\\left(\\frac{1}{3} x^3\\right)' = x^2$."
+            "explanation": "$\\left(\\frac{1}{5} x^5\\right)' = \\frac{5}{5} x^4 = x^4$."
           }
         },
         {
@@ -750,15 +745,10 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p03_q4",
           "type": "mcq",
-          "prompt": "Les primitives de $x \\mapsto x^r$ (avec $r \\neq -1$) sont :",
-          "options": [
-            "$x \\mapsto r x^{r-1} + c$",
-            "$x \\mapsto \\frac{x^{r-1}}{r-1} + c$",
-            "$x \\mapsto x^{r+1} + c$",
-            "$x \\mapsto \\frac{x^{r+1}}{r+1} + c$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Même règle que pour $x^n$ : $\\frac{x^{r+1}}{r+1} + c$."
+          "prompt": "Sur $]0 ; +\\infty[$, une primitive de $x \\mapsto x^{\\frac{3}{2}}$ est $x \\mapsto$ ___.",
+          "options": ["$\\frac{2}{5} x^{\\frac{5}{2}}$","$\\frac{3}{2} x^{\\frac{1}{2}}$","$\\frac{5}{2} x^{\\frac{5}{2}}$","$x^{\\frac{5}{2}}$"],
+          "correctAnswerIndex": 0,
+          "explanation": "Ici $r = \\frac{3}{2}$, donc $r + 1 = \\frac{5}{2}$ : $\\frac{x^{\\frac{5}{2}}}{\\frac{5}{2}} = \\frac{2}{5} x^{\\frac{5}{2}}$."
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p03_q5",
@@ -771,10 +761,10 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p03_q6",
           "type": "fill_words",
-          "prompt": "Les primitives sur $]0 ; +\\infty[$ de $f(x) = x^2$ sont les fonctions $x \\mapsto$ ___ $+ c$.",
-          "options": ["$\\frac{1}{3} x^3$","$2x$","$\\frac{1}{2} x^2$","$x^3$"],
+          "prompt": "Les primitives sur $]0 ; +\\infty[$ de $f(x) = x^4$ sont les fonctions $x \\mapsto$ ___ $+ c$.",
+          "options": ["$\\frac{1}{5} x^5$","$4x^3$","$\\frac{1}{4} x^4$","$x^5$"],
           "correctAnswerIndex": 0,
-          "explanation": "$\\left(\\frac{1}{3} x^3\\right)' = x^2$."
+          "explanation": "$\\left(\\frac{1}{5} x^5\\right)' = \\frac{5}{5} x^4 = x^4$."
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p03_relier",
@@ -1434,10 +1424,10 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p06_q5",
             "type": "fill_words",
-            "prompt": "Pour $u(x) = x^2 + 3x - 1$, la dérivée $u'(x)$ vaut ___.",
-            "options": ["$2x + 3$","$2x - 1$","$x + 3$"],
+            "prompt": "Pour $u(x) = x^2 - 5x + 2$, la dérivée $u'(x)$ vaut ___.",
+            "options": ["$2x - 5$","$2x + 2$","$x - 5$"],
             "correctAnswerIndex": 0,
-            "explanation": "$(x^2)' + (3x)' + 0 = 2x + 3$."
+            "explanation": "$(x^2)' + (-5x)' + 0 = 2x - 5$ : c'est ce facteur qu'il faut trouver devant $e^{u(x)}$."
           }
         },
         {
@@ -1540,10 +1530,10 @@ export const MATHS_TLE_A_L08_PRIMITIVES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p06_q5",
           "type": "fill_words",
-          "prompt": "Pour $u(x) = x^2 + 3x - 1$, la dérivée $u'(x)$ vaut ___.",
-          "options": ["$2x + 3$","$2x - 1$","$x + 3$"],
+          "prompt": "Pour $u(x) = x^2 - 5x + 2$, la dérivée $u'(x)$ vaut ___.",
+          "options": ["$2x - 5$","$2x + 2$","$x - 5$"],
           "correctAnswerIndex": 0,
-          "explanation": "$(x^2)' + (3x)' + 0 = 2x + 3$."
+          "explanation": "$(x^2)' + (-5x)' + 0 = 2x - 5$ : c'est ce facteur qu'il faut trouver devant $e^{u(x)}$."
         },
         {
           "id": "terminale_a1_maths_numerique_l08_primitives_calcul_integral_p06_q6",

@@ -896,15 +896,10 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p04_q5",
             "type": "mcq",
-            "prompt": "On considère $f(x) = \\frac{x + 1}{x - 1}$ et $g(x) = x - 1$. Le produit $fg$ se simplifie en $x + 1$. Sur quel ensemble le produit $fg$ est-il défini ?",
-            "options": [
-              "$\\mathbb{R}$ entier",
-              "$\\mathbb{R} \\setminus \\{0\\}$",
-              "$\\mathbb{R} \\setminus \\{1\\}$",
-              "$\\{1\\}$"
-            ],
+            "prompt": "On considère $f(x) = \\frac{x + 3}{x + 2}$ et $g(x) = x + 2$. Le produit $fg$ se simplifie en $x + 3$. Sur quel ensemble le produit $fg$ est-il défini ?",
+            "options": ["$\\mathbb{R}$ entier","$\\mathbb{R} \\setminus \\{-3\\}$","$\\mathbb{R} \\setminus \\{-2\\}$","$\\{-2\\}$"],
             "correctAnswerIndex": 2,
-            "explanation": "La simplification ne rend pas la valeur $1$ admissible : le domaine reste celui de l'intersection."
+            "explanation": "La simplification ne rend pas la valeur $-2$ admissible : le domaine reste celui de $f$, soit $\\mathbb{R} \\setminus \\{-2\\}$."
           }
         },
         {
@@ -1002,15 +997,10 @@ export const MATHS_1ERE_C_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p04_q5",
           "type": "mcq",
-          "prompt": "On considère $f(x) = \\frac{x + 1}{x - 1}$ et $g(x) = x - 1$. Le produit $fg$ se simplifie en $x + 1$. Sur quel ensemble le produit $fg$ est-il défini ?",
-          "options": [
-            "$\\mathbb{R}$ entier",
-            "$\\mathbb{R} \\setminus \\{0\\}$",
-            "$\\mathbb{R} \\setminus \\{1\\}$",
-            "$\\{1\\}$"
-          ],
+          "prompt": "On considère $f(x) = \\frac{x + 3}{x + 2}$ et $g(x) = x + 2$. Le produit $fg$ se simplifie en $x + 3$. Sur quel ensemble le produit $fg$ est-il défini ?",
+          "options": ["$\\mathbb{R}$ entier","$\\mathbb{R} \\setminus \\{-3\\}$","$\\mathbb{R} \\setminus \\{-2\\}$","$\\{-2\\}$"],
           "correctAnswerIndex": 2,
-          "explanation": "La simplification ne rend pas la valeur $1$ admissible : le domaine reste celui de l'intersection."
+          "explanation": "La simplification ne rend pas la valeur $-2$ admissible : le domaine reste celui de $f$, soit $\\mathbb{R} \\setminus \\{-2\\}$."
         },
         {
           "id": "premiere_c_maths_numerique_l03_generalites_fonctions_p04_q6",

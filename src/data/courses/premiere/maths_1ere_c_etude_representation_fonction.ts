@@ -590,10 +590,10 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "exercise": {
             "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p03_q2",
             "type": "fill_words",
-            "prompt": "Pour l'axe $x = 3$, le symétrique de $x$ dans le critère $f(2a - x) = f(x)$ est ___.",
-            "options": ["$6 - x$","$3 - x$","$x - 3$"],
+            "prompt": "Pour l'axe $x = 5$, le symétrique de $x$ dans le critère $f(2a - x) = f(x)$ est ___.",
+            "options": ["$10 - x$","$5 - x$","$x - 5$"],
             "correctAnswerIndex": 0,
-            "explanation": "$2a - x = 2 \\times 3 - x = 6 - x$."
+            "explanation": "$2a - x = 2 \\times 5 - x = 10 - x$."
           }
         },
         {
@@ -720,10 +720,10 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p03_q2",
           "type": "fill_words",
-          "prompt": "Pour l'axe $x = 3$, le symétrique de $x$ dans le critère $f(2a - x) = f(x)$ est ___.",
-          "options": ["$6 - x$","$3 - x$","$x - 3$"],
+          "prompt": "Pour l'axe $x = 5$, le symétrique de $x$ dans le critère $f(2a - x) = f(x)$ est ___.",
+          "options": ["$10 - x$","$5 - x$","$x - 5$"],
           "correctAnswerIndex": 0,
-          "explanation": "$2a - x = 2 \\times 3 - x = 6 - x$."
+          "explanation": "$2a - x = 2 \\times 5 - x = 10 - x$."
         },
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p03_q3",
@@ -1124,15 +1124,10 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "exercise": {
             "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p05_q3",
             "type": "mcq",
-            "prompt": "Pour $f(x) = \\frac{2x^2 + 3x - 1}{x - 1}$, la forme réduite est :",
-            "options": [
-              "$f(x) = 2x + 5 + \\frac{4}{x - 1}$",
-              "$f(x) = 2x - 5 + \\frac{4}{x - 1}$",
-              "$f(x) = 2x + 5 + \\frac{1}{x - 1}$",
-              "$f(x) = 2x + 3 + \\frac{4}{x - 1}$"
-            ],
+            "prompt": "Pour $f(x) = \\frac{x^2 + 4x - 3}{x - 2}$, la forme réduite est :",
+            "options": ["$f(x) = x + 6 + \\frac{9}{x - 2}$","$f(x) = x - 6 + \\frac{9}{x - 2}$","$f(x) = x + 6 + \\frac{3}{x - 2}$","$f(x) = x + 2 + \\frac{9}{x - 2}$"],
             "correctAnswerIndex": 0,
-            "explanation": "La division de $2x^2 + 3x - 1$ par $x - 1$ donne le quotient $2x + 5$ et le reste $4$."
+            "explanation": "La division de $x^2 + 4x - 3$ par $x - 2$ donne le quotient $x + 6$ et le reste $9$ : $(x - 2)(x + 6) + 9 = x^2 + 4x - 3$."
           }
         },
         {
@@ -1246,15 +1241,10 @@ export const MATHS_1ERE_C_L11_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p05_q3",
           "type": "mcq",
-          "prompt": "Pour $f(x) = \\frac{2x^2 + 3x - 1}{x - 1}$, la forme réduite est :",
-          "options": [
-            "$f(x) = 2x + 5 + \\frac{4}{x - 1}$",
-            "$f(x) = 2x - 5 + \\frac{4}{x - 1}$",
-            "$f(x) = 2x + 5 + \\frac{1}{x - 1}$",
-            "$f(x) = 2x + 3 + \\frac{4}{x - 1}$"
-          ],
+          "prompt": "Pour $f(x) = \\frac{x^2 + 4x - 3}{x - 2}$, la forme réduite est :",
+          "options": ["$f(x) = x + 6 + \\frac{9}{x - 2}$","$f(x) = x - 6 + \\frac{9}{x - 2}$","$f(x) = x + 6 + \\frac{3}{x - 2}$","$f(x) = x + 2 + \\frac{9}{x - 2}$"],
           "correctAnswerIndex": 0,
-          "explanation": "La division de $2x^2 + 3x - 1$ par $x - 1$ donne le quotient $2x + 5$ et le reste $4$."
+          "explanation": "La division de $x^2 + 4x - 3$ par $x - 2$ donne le quotient $x + 6$ et le reste $9$ : $(x - 2)(x + 6) + 9 = x^2 + 4x - 3$."
         },
         {
           "id": "premiere_c_maths_numerique_l11_etude_representation_fonction_p05_q4",

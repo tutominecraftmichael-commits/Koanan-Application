@@ -398,16 +398,11 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_analyse2_ch1_p2_ex2',
               type: 'mcq',
               prompt:
-                'Quel est le développement limité à l’ordre 4 au voisinage de $0$ de $f(x) = \\frac{1}{\\cos x}$ ?',
-              options: [
-                '$1 + \\frac{x^2}{2} + \\frac{5x^4}{24} + o(x^4)$',
-                '$1 + \\frac{x^2}{2} - \\frac{x^4}{24} + o(x^4)$',
-                '$1 - \\frac{x^2}{2} + \\frac{5x^4}{24} + o(x^4)$',
-                '$1 + \\frac{x^2}{2} + \\frac{x^4}{4} + o(x^4)$',
-              ],
+                "Quel est le développement limité à l’ordre 3 au voisinage de $0$ de $f(x) = \\frac{1}{2 - x}$ ?",
+              options: ["$\\frac{1}{2} + \\frac{x}{4} + \\frac{x^2}{8} + \\frac{x^3}{16} + o(x^3)$","$\\frac{1}{2} - \\frac{x}{4} + \\frac{x^2}{8} - \\frac{x^3}{16} + o(x^3)$","$1 + \\frac{x}{2} + \\frac{x^2}{4} + \\frac{x^3}{8} + o(x^3)$","$\\frac{1}{2} + \\frac{x}{2} + \\frac{x^2}{2} + \\frac{x^3}{2} + o(x^3)$"],
               correctAnswerIndex: 0,
               explanation:
-                'On écrit $\\cos x = 1 - u$ avec $u = \\frac{x^2}{2} - \\frac{x^4}{24} + o(x^4)$. Alors $\\frac{1}{1-u} = 1 + u + u^2 + o(u^2) = 1 + \\left(\\frac{x^2}{2} - \\frac{x^4}{24}\\right) + \\frac{x^4}{4} + o(x^4) = 1 + \\frac{x^2}{2} + \\frac{5x^4}{24} + o(x^4)$.',
+                "On met $2$ en facteur : $\\frac{1}{2 - x} = \\frac{1}{2} \\cdot \\frac{1}{1 - x/2} = \\frac{1}{2}\\left(1 + \\frac{x}{2} + \\frac{x^2}{4} + \\frac{x^3}{8}\\right) + o(x^3) = \\frac{1}{2} + \\frac{x}{4} + \\frac{x^2}{8} + \\frac{x^3}{16} + o(x^3)$.",
               hint: 'N’oubliez pas le terme $+u^2 = +\\frac{x^4}{4} = +\\frac{6x^4}{24}$ qui s’ajoute à $-\\frac{x^4}{24}$.',
             },
           },
@@ -573,16 +568,11 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_analyse2_ch1_p2_ex6',
               type: 'mcq',
               prompt:
-                'Quel est le développement limité à l’ordre 1 au voisinage de $0$ de $f(x) = (1+x)^{1/x}$ ?',
-              options: [
-                '$e - \\frac{e}{2}x + o(x)$',
-                '$1 + x + o(x)$',
-                '$e + \\frac{e}{2}x + o(x)$',
-                '$e - \\frac{1}{2}x + o(x)$',
-              ],
+                "Quel est le développement limité à l’ordre 1 au voisinage de $0$ de $f(x) = (1+2x)^{1/x}$ ?",
+              options: ["$e^2 - 2e^2x + o(x)$","$e^2 + 2e^2x + o(x)$","$e - ex + o(x)$","$1 + 2x + o(x)$"],
               correctAnswerIndex: 0,
               explanation:
-                'On a $\\frac{\\ln(1+x)}{x} = \\frac{x - x^2/2 + o(x^2)}{x} = 1 - \\frac{x}{2} + o(x)$. D’où $(1+x)^{1/x} = e^{1 - x/2 + o(x)} = e \\cdot e^{-x/2 + o(x)} = e\\left(1 - \\frac{x}{2} + o(x)\\right) = e - \\frac{e}{2}x + o(x)$.',
+                "$\\frac{\\ln(1+2x)}{x} = \\frac{2x - 2x^2 + o(x^2)}{x} = 2 - 2x + o(x)$. D’où $(1+2x)^{1/x} = e^{2 - 2x + o(x)} = e^2 \\cdot e^{-2x + o(x)} = e^2(1 - 2x) + o(x) = e^2 - 2e^2x + o(x)$.",
               hint: 'Développez $\\ln(1+x)$ à l’ordre 2 pour qu’après division par $x$, l’exposant soit connu à l’ordre 1.',
             },
           },
@@ -1412,16 +1402,11 @@ export const ANALYSE_2_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_analyse2_ch2_p2_ex6',
               type: 'mcq',
               prompt:
-                'Quelle est une primitive sur $\\mathbb{R}$ de la fonction $f(x) = \\frac{1}{x^2 + 2x + 5}$ ?',
-              options: [
-                '$\\frac{1}{2}\\arctan\\left(\\frac{x + 1}{2}\\right)$',
-                '$\\arctan\\left(\\frac{x + 1}{2}\\right)$',
-                '$\\frac{1}{4}\\arctan\\left(\\frac{x + 1}{4}\\right)$',
-                '$\\frac{1}{2}\\ln(x^2 + 2x + 5)$',
-              ],
+                "Quelle est une primitive sur $\\mathbb{R}$ de la fonction $f(x) = \\frac{1}{x^2 - 4x + 13}$ ?",
+              options: ["$\\frac{1}{3}\\arctan\\left(\\frac{x - 2}{3}\\right)$","$\\arctan\\left(\\frac{x - 2}{3}\\right)$","$\\frac{1}{9}\\arctan\\left(\\frac{x - 2}{9}\\right)$","$\\frac{1}{3}\\arctan\\left(\\frac{x + 2}{3}\\right)$"],
               correctAnswerIndex: 0,
               explanation:
-                'La forme canonique est $x^2 + 2x + 5 = (x + 1)^2 + 2^2$. Avec $u = x + 1$ et $a = 2$, la formule $\\frac{1}{a}\\arctan\\left(\\frac{u}{a}\\right)$ donne $\\frac{1}{2}\\arctan\\left(\\frac{x+1}{2}\\right)$.',
+                "Forme canonique : $x^2 - 4x + 13 = (x - 2)^2 + 9 = (x - 2)^2 + 3^2$. Avec $u = x - 2$ et $a = 3$, $\\frac{1}{a}\\arctan\\left(\\frac{u}{a}\\right)$ donne $\\frac{1}{3}\\arctan\\left(\\frac{x - 2}{3}\\right)$.",
               hint: 'Écrivez $x^2 + 2x + 5 = (x+1)^2 + 2^2$ et appliquez $\\frac{1}{a}\\arctan(u/a)$ avec $a = 2$.',
             },
           },

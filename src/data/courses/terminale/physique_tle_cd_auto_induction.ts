@@ -417,15 +417,10 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p02_q5",
             "type": "mcq",
-            "prompt": "Un solénoïde de 100 spires, long de 40 cm, est parcouru par un courant de 100 mA. Le champ à l'intérieur vaut :",
-            "options": [
-              "3,14 × 10⁻⁵ T",
-              "3,14 × 10⁻³ T",
-              "6,1 × 10⁻³ T",
-              "1,97 T"
-            ],
+            "prompt": "Un solénoïde de 500 spires, long de 50 cm, est parcouru par un courant de 200 mA (μ₀ = 4π × 10⁻⁷ SI). Le champ à l'intérieur vaut environ :",
+            "options": ["2,51 × 10⁻⁴ T","2,51 × 10⁻² T","6,28 × 10⁻⁵ T","3,14 × 10⁻⁵ T"],
             "correctAnswerIndex": 0,
-            "explanation": "B = μ₀·(N/ℓ)·I = 4π × 10⁻⁷ × (100 / 0,40) × 0,1 ≈ 3,14 × 10⁻⁵ T."
+            "explanation": "B = μ₀·(N/ℓ)·I = 4π × 10⁻⁷ × (500 / 0,50) × 0,2 ≈ 2,51 × 10⁻⁴ T."
           }
         },
         {
@@ -534,15 +529,10 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l10_auto_induction_p02_q5",
           "type": "mcq",
-          "prompt": "Un solénoïde de 100 spires, long de 40 cm, est parcouru par un courant de 100 mA. Le champ à l'intérieur vaut :",
-          "options": [
-            "3,14 × 10⁻⁵ T",
-            "3,14 × 10⁻³ T",
-            "6,1 × 10⁻³ T",
-            "1,97 T"
-          ],
+          "prompt": "Un solénoïde de 500 spires, long de 50 cm, est parcouru par un courant de 200 mA (μ₀ = 4π × 10⁻⁷ SI). Le champ à l'intérieur vaut environ :",
+          "options": ["2,51 × 10⁻⁴ T","2,51 × 10⁻² T","6,28 × 10⁻⁵ T","3,14 × 10⁻⁵ T"],
           "correctAnswerIndex": 0,
-          "explanation": "B = μ₀·(N/ℓ)·I = 4π × 10⁻⁷ × (100 / 0,40) × 0,1 ≈ 3,14 × 10⁻⁵ T."
+          "explanation": "B = μ₀·(N/ℓ)·I = 4π × 10⁻⁷ × (500 / 0,50) × 0,2 ≈ 2,51 × 10⁻⁴ T."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p02_q6",
@@ -677,14 +667,10 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p03_q4",
             "type": "fill_words",
-            "prompt": "Une bobine de 12 mH est parcourue par un courant qui décroît à −6 A/s : sa f.é.m. d’auto-induction vaut ___.",
-            "options": [
-              "+72 mV",
-              "−72 mV",
-              "−48 mV"
-            ],
+            "prompt": "Une bobine de 25 mH est parcourue par un courant qui décroît à −8 A/s : sa f.é.m. d’auto-induction vaut ___.",
+            "options": ["+200 mV","−200 mV","+25 mV"],
             "correctAnswerIndex": 0,
-            "explanation": "e = −L·di/dt = −0,012 × (−6) = +0,072 V."
+            "explanation": "e = −L·di/dt = −0,025 × (−8) = +0,2 V = +200 mV."
           }
         },
         {
@@ -697,15 +683,10 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p03_q5",
             "type": "mcq",
-            "prompt": "Une bobine de 0,1 H est parcourue par un courant qui décroît à −6 A/s. La f.é.m. d'auto-induction pendant cette décroissance vaut :",
-            "options": [
-              "+0,6 V",
-              "−0,4 V",
-              "−0,6 V",
-              "0 V"
-            ],
+            "prompt": "Une bobine de 0,2 H est parcourue par un courant qui croît à 3 A/s. La f.é.m. d'auto-induction pendant cette croissance vaut :",
+            "options": ["−0,6 V","+0,6 V","−0,2 V","0 V"],
             "correctAnswerIndex": 0,
-            "explanation": "e = −0,1 × (−6) = +0,6 V : le signe positif traduit le soutien du courant par la bobine."
+            "explanation": "e = −L·di/dt = −0,2 × 3 = −0,6 V : le signe négatif traduit l'opposition de la bobine à la croissance du courant."
           }
         },
         {
@@ -802,27 +783,18 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l10_auto_induction_p03_q4",
           "type": "fill_words",
-          "prompt": "Une bobine de 12 mH est parcourue par un courant qui décroît à −6 A/s : sa f.é.m. d’auto-induction vaut ___.",
-          "options": [
-            "+72 mV",
-            "−72 mV",
-            "−48 mV"
-          ],
+          "prompt": "Une bobine de 25 mH est parcourue par un courant qui décroît à −8 A/s : sa f.é.m. d’auto-induction vaut ___.",
+          "options": ["+200 mV","−200 mV","+25 mV"],
           "correctAnswerIndex": 0,
-          "explanation": "e = −L·di/dt = −0,012 × (−6) = +0,072 V."
+          "explanation": "e = −L·di/dt = −0,025 × (−8) = +0,2 V = +200 mV."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p03_q5",
           "type": "mcq",
-          "prompt": "Une bobine de 0,1 H est parcourue par un courant qui décroît à −6 A/s. La f.é.m. d'auto-induction pendant cette décroissance vaut :",
-          "options": [
-            "+0,6 V",
-            "−0,4 V",
-            "−0,6 V",
-            "0 V"
-          ],
+          "prompt": "Une bobine de 0,2 H est parcourue par un courant qui croît à 3 A/s. La f.é.m. d'auto-induction pendant cette croissance vaut :",
+          "options": ["−0,6 V","+0,6 V","−0,2 V","0 V"],
           "correctAnswerIndex": 0,
-          "explanation": "e = −0,1 × (−6) = +0,6 V : le signe positif traduit le soutien du courant par la bobine."
+          "explanation": "e = −L·di/dt = −0,2 × 3 = −0,6 V : le signe négatif traduit l'opposition de la bobine à la croissance du courant."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p03_q6",
@@ -957,14 +929,10 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p04_q4",
             "type": "fill_words",
-            "prompt": "Une bobine (L = 0,5 H ; r = 8 Ω) est parcourue par i = 5 − 2,5t. À t = 1 s, la tension à ses bornes vaut ___.",
-            "options": [
-              "18,75 V",
-              "38,75 V",
-              "20 V"
-            ],
+            "prompt": "Une bobine (L = 0,2 H ; r = 10 Ω) est parcourue par i = 3 − 2t. À t = 1 s, la tension à ses bornes vaut ___.",
+            "options": ["9,6 V","10,4 V","30 V"],
             "correctAnswerIndex": 0,
-            "explanation": "u = r·i + L·di/dt = 8 × 2,5 + 0,5 × (−2,5) = 18,75 V."
+            "explanation": "À t = 1 s, i = 1 A et di/dt = −2 A/s : u = r·i + L·di/dt = 10 × 1 + 0,2 × (−2) = 9,6 V."
           }
         },
         {
@@ -977,15 +945,10 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p04_q5",
             "type": "mcq",
-            "prompt": "Une bobine de résistance r = 4 Ω et d'inductance L = 0,5 H est parcourue par un courant i = 0,63t (en ampères). La tension à ses bornes à t = 1 s vaut :",
-            "options": [
-              "2,835 V",
-              "0,63 V",
-              "4 V",
-              "0,315 V"
-            ],
+            "prompt": "Une bobine de résistance r = 6 Ω et d'inductance L = 0,4 H est parcourue par un courant i = 0,5t (en ampères). La tension à ses bornes à t = 2 s vaut :",
+            "options": ["6,2 V","6 V","0,2 V","3,2 V"],
             "correctAnswerIndex": 0,
-            "explanation": "u = 4 × 0,63 + 0,5 × 0,63 dans la correction, soit 2,835 V."
+            "explanation": "À t = 2 s, i = 1 A et di/dt = 0,5 A/s : u = r·i + L·di/dt = 6 × 1 + 0,4 × 0,5 = 6,2 V, les deux termes contribuent."
           }
         },
         {
@@ -1082,27 +1045,18 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l10_auto_induction_p04_q4",
           "type": "fill_words",
-          "prompt": "Une bobine (L = 0,5 H ; r = 8 Ω) est parcourue par i = 5 − 2,5t. À t = 1 s, la tension à ses bornes vaut ___.",
-          "options": [
-            "18,75 V",
-            "38,75 V",
-            "20 V"
-          ],
+          "prompt": "Une bobine (L = 0,2 H ; r = 10 Ω) est parcourue par i = 3 − 2t. À t = 1 s, la tension à ses bornes vaut ___.",
+          "options": ["9,6 V","10,4 V","30 V"],
           "correctAnswerIndex": 0,
-          "explanation": "u = r·i + L·di/dt = 8 × 2,5 + 0,5 × (−2,5) = 18,75 V."
+          "explanation": "À t = 1 s, i = 1 A et di/dt = −2 A/s : u = r·i + L·di/dt = 10 × 1 + 0,2 × (−2) = 9,6 V."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p04_q5",
           "type": "mcq",
-          "prompt": "Une bobine de résistance r = 4 Ω et d'inductance L = 0,5 H est parcourue par un courant i = 0,63t (en ampères). La tension à ses bornes à t = 1 s vaut :",
-          "options": [
-            "2,835 V",
-            "0,63 V",
-            "4 V",
-            "0,315 V"
-          ],
+          "prompt": "Une bobine de résistance r = 6 Ω et d'inductance L = 0,4 H est parcourue par un courant i = 0,5t (en ampères). La tension à ses bornes à t = 2 s vaut :",
+          "options": ["6,2 V","6 V","0,2 V","3,2 V"],
           "correctAnswerIndex": 0,
-          "explanation": "u = 4 × 0,63 + 0,5 × 0,63 dans la correction, soit 2,835 V."
+          "explanation": "À t = 2 s, i = 1 A et di/dt = 0,5 A/s : u = r·i + L·di/dt = 6 × 1 + 0,4 × 0,5 = 6,2 V, les deux termes contribuent."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p04_q6",
@@ -1265,15 +1219,10 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p05_q5",
             "type": "mcq",
-            "prompt": "Une bobine d'inductance L = 0,5 H est parcourue par un courant i = 0,63t (en ampères). L'énergie emmagasinée à t = 1 s vaut environ :",
-            "options": [
-              "9,92 × 10⁻² J",
-              "2,835 J",
-              "0,63 J",
-              "1 J"
-            ],
+            "prompt": "Une bobine d'inductance L = 0,4 H est parcourue par un courant i = 0,5t (en ampères). L'énergie emmagasinée à t = 2 s vaut :",
+            "options": ["0,2 J","0,4 J","6,2 J","0,05 J"],
             "correctAnswerIndex": 0,
-            "explanation": "E = ½·L·i² avec i(1) = 0,63 A donne 9,92 × 10⁻² J ; 2,835 V est la tension calculée à la question précédente."
+            "explanation": "À t = 2 s, i = 1 A : E = ½·L·i² = ½ × 0,4 × 1² = 0,2 J."
           }
         },
         {
@@ -1382,15 +1331,10 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l10_auto_induction_p05_q5",
           "type": "mcq",
-          "prompt": "Une bobine d'inductance L = 0,5 H est parcourue par un courant i = 0,63t (en ampères). L'énergie emmagasinée à t = 1 s vaut environ :",
-          "options": [
-            "9,92 × 10⁻² J",
-            "2,835 J",
-            "0,63 J",
-            "1 J"
-          ],
+          "prompt": "Une bobine d'inductance L = 0,4 H est parcourue par un courant i = 0,5t (en ampères). L'énergie emmagasinée à t = 2 s vaut :",
+          "options": ["0,2 J","0,4 J","6,2 J","0,05 J"],
           "correctAnswerIndex": 0,
-          "explanation": "E = ½·L·i² avec i(1) = 0,63 A donne 9,92 × 10⁻² J ; 2,835 V est la tension calculée à la question précédente."
+          "explanation": "À t = 2 s, i = 1 A : E = ½·L·i² = ½ × 0,4 × 1² = 0,2 J."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p05_q6",
@@ -1469,14 +1413,10 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p06_q1",
             "type": "fill_words",
-            "prompt": "Une bobine d’inductance 5 mH parcourue par un courant de 0,2 A a un flux propre de ___ Wb.",
-            "options": [
-              "10⁻³",
-              "1",
-              "0,2"
-            ],
+            "prompt": "Une bobine d’inductance 20 mH parcourue par un courant de 0,5 A a un flux propre de ___ Wb.",
+            "options": ["10⁻²","10","0,5"],
             "correctAnswerIndex": 0,
-            "explanation": "Φp = L·i = 5 × 10⁻³ × 0,2 = 10⁻³ Wb."
+            "explanation": "Φp = L·i = 20 × 10⁻³ × 0,5 = 10⁻² Wb (l'inductance doit être en henrys)."
           }
         },
         {
@@ -1489,15 +1429,10 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p06_q2",
             "type": "mcq",
-            "prompt": "Un solénoïde de 400 spires, long de 41,2 cm, est parcouru par un courant continu de 5 A. Le champ qu'il crée à l'intérieur vaut environ :",
-            "options": [
-              "3,14 × 10⁻⁵ T",
-              "6,1 × 10⁻³ T",
-              "3 × 10⁻³ T",
-              "1,97 T"
-            ],
+            "prompt": "Un solénoïde de 800 spires, long de 40 cm, est parcouru par un courant continu de 2 A (μ₀ = 4π × 10⁻⁷ SI). Le champ qu'il crée à l'intérieur vaut environ :",
+            "options": ["3,14 × 10⁻⁵ T","5,0 × 10⁻³ T","2,5 × 10⁻³ T","1,97 T"],
             "correctAnswerIndex": 1,
-            "explanation": "B = μ₀·(N/ℓ)·I = 4π × 10⁻⁷ × (400 / 0,412) × 5 ≈ 6,1 × 10⁻³ T."
+            "explanation": "B = μ₀·(N/ℓ)·I = 4π × 10⁻⁷ × (800 / 0,40) × 2 ≈ 5,0 × 10⁻³ T."
           }
         },
         {
@@ -1510,14 +1445,10 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l10_auto_induction_p06_q3",
             "type": "fill_words",
-            "prompt": "Une bobine de 10⁻³ H, de résistance négligeable, est parcourue par un courant qui décroît à −200 A/s : u = ___.",
-            "options": [
-              "−0,2 V",
-              "+0,2 V",
-              "0 V"
-            ],
+            "prompt": "Une bobine de 2 × 10⁻³ H, de résistance négligeable, est parcourue par un courant qui décroît à −150 A/s : u = ___.",
+            "options": ["−0,3 V","+0,3 V","0 V"],
             "correctAnswerIndex": 0,
-            "explanation": "u = L·di/dt = 10⁻³ × (−200) = −0,2 V."
+            "explanation": "u = L·di/dt = 2 × 10⁻³ × (−150) = −0,3 V."
           }
         },
         {
@@ -1618,39 +1549,26 @@ export const PHYSIQUE_TLE_CD_L10_AUTO_INDUCTION: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l10_auto_induction_p06_q1",
           "type": "fill_words",
-          "prompt": "Une bobine d’inductance 5 mH parcourue par un courant de 0,2 A a un flux propre de ___ Wb.",
-          "options": [
-            "10⁻³",
-            "1",
-            "0,2"
-          ],
+          "prompt": "Une bobine d’inductance 20 mH parcourue par un courant de 0,5 A a un flux propre de ___ Wb.",
+          "options": ["10⁻²","10","0,5"],
           "correctAnswerIndex": 0,
-          "explanation": "Φp = L·i = 5 × 10⁻³ × 0,2 = 10⁻³ Wb."
+          "explanation": "Φp = L·i = 20 × 10⁻³ × 0,5 = 10⁻² Wb (l'inductance doit être en henrys)."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p06_q2",
           "type": "mcq",
-          "prompt": "Un solénoïde de 400 spires, long de 41,2 cm, est parcouru par un courant continu de 5 A. Le champ qu'il crée à l'intérieur vaut environ :",
-          "options": [
-            "3,14 × 10⁻⁵ T",
-            "6,1 × 10⁻³ T",
-            "3 × 10⁻³ T",
-            "1,97 T"
-          ],
+          "prompt": "Un solénoïde de 800 spires, long de 40 cm, est parcouru par un courant continu de 2 A (μ₀ = 4π × 10⁻⁷ SI). Le champ qu'il crée à l'intérieur vaut environ :",
+          "options": ["3,14 × 10⁻⁵ T","5,0 × 10⁻³ T","2,5 × 10⁻³ T","1,97 T"],
           "correctAnswerIndex": 1,
-          "explanation": "B = μ₀·(N/ℓ)·I = 4π × 10⁻⁷ × (400 / 0,412) × 5 ≈ 6,1 × 10⁻³ T."
+          "explanation": "B = μ₀·(N/ℓ)·I = 4π × 10⁻⁷ × (800 / 0,40) × 2 ≈ 5,0 × 10⁻³ T."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p06_q3",
           "type": "fill_words",
-          "prompt": "Une bobine de 10⁻³ H, de résistance négligeable, est parcourue par un courant qui décroît à −200 A/s : u = ___.",
-          "options": [
-            "−0,2 V",
-            "+0,2 V",
-            "0 V"
-          ],
+          "prompt": "Une bobine de 2 × 10⁻³ H, de résistance négligeable, est parcourue par un courant qui décroît à −150 A/s : u = ___.",
+          "options": ["−0,3 V","+0,3 V","0 V"],
           "correctAnswerIndex": 0,
-          "explanation": "u = L·di/dt = 10⁻³ × (−200) = −0,2 V."
+          "explanation": "u = L·di/dt = 2 × 10⁻³ × (−150) = −0,3 V."
         },
         {
           "id": "terminale_c_physique_l10_auto_induction_p06_q4",

@@ -644,15 +644,10 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_numerique_l03_generalites_fonctions_p03_q6",
             "type": "mcq",
-            "prompt": "Pour $f(x) = 1 - x^2$ vers $]-\\infty ; 1]$, un antécédent de $b$ est :",
-            "options": [
-              "$\\sqrt{1 - b}$",
-              "$1 - b$",
-              "$b - 1$",
-              "Il n’y en a jamais"
-            ],
+            "prompt": "Pour l’application $f$ de $\\mathbb{R}$ vers $]-\\infty ; 4]$ définie par $f(x) = 4 - x^2$, un antécédent de $b$ est :",
+            "options": ["$\\sqrt{4 - b}$","$4 - b$","$b - 4$","Il n’y en a jamais"],
             "correctAnswerIndex": 0,
-            "explanation": "On résout $x^2 = 1 - b$, possible car $b \\leq 1$."
+            "explanation": "On résout $4 - x^2 = b$, soit $x^2 = 4 - b$, possible car $b \\leq 4$ : $x = \\sqrt{4 - b}$ convient."
           }
         },
         {
@@ -742,15 +737,10 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l03_generalites_fonctions_p03_q6",
           "type": "mcq",
-          "prompt": "Pour $f(x) = 1 - x^2$ vers $]-\\infty ; 1]$, un antécédent de $b$ est :",
-          "options": [
-            "$\\sqrt{1 - b}$",
-            "$1 - b$",
-            "$b - 1$",
-            "Il n’y en a jamais"
-          ],
+          "prompt": "Pour l’application $f$ de $\\mathbb{R}$ vers $]-\\infty ; 4]$ définie par $f(x) = 4 - x^2$, un antécédent de $b$ est :",
+          "options": ["$\\sqrt{4 - b}$","$4 - b$","$b - 4$","Il n’y en a jamais"],
           "correctAnswerIndex": 0,
-          "explanation": "On résout $x^2 = 1 - b$, possible car $b \\leq 1$."
+          "explanation": "On résout $4 - x^2 = b$, soit $x^2 = 4 - b$, possible car $b \\leq 4$ : $x = \\sqrt{4 - b}$ convient."
         },
         {
           "id": "premiere_d_maths_numerique_l03_generalites_fonctions_p03_relier",
@@ -1121,15 +1111,10 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_numerique_l03_generalites_fonctions_p05_q2",
             "type": "mcq",
-            "prompt": "Quelle est la bijection réciproque de $f(x) = x^2$ de $]-\\infty ; 0]$ vers $[0 ; +\\infty[$ ?",
-            "options": [
-              "$f^{-1}(x) = \\sqrt{x}$",
-              "$f^{-1}(x) = x^2$",
-              "$f^{-1}(x) = -\\sqrt{x}$",
-              "$f^{-1}(x) = -x^2$"
-            ],
+            "prompt": "Quelle est la bijection réciproque de $f(x) = x^2 + 1$ de $[0 ; +\\infty[$ vers $[1 ; +\\infty[$ ?",
+            "options": ["$f^{-1}(x) = -\\sqrt{x - 1}$","$f^{-1}(x) = x^2 - 1$","$f^{-1}(x) = \\sqrt{x - 1}$","$f^{-1}(x) = \\sqrt{x} - 1$"],
             "correctAnswerIndex": 2,
-            "explanation": "L’antécédent de $x \\geq 0$ est négatif ou nul : $f^{-1}(x) = -\\sqrt{x}$."
+            "explanation": "On résout $x^2 + 1 = y$ avec $x \\geq 0$ : $x = \\sqrt{y - 1}$, donc $f^{-1}(x) = \\sqrt{x - 1}$."
           }
         },
         {
@@ -1251,15 +1236,10 @@ export const MATHS_1ERE_D_L03_GENERALITES_FONCTIONS: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l03_generalites_fonctions_p05_q2",
           "type": "mcq",
-          "prompt": "Quelle est la bijection réciproque de $f(x) = x^2$ de $]-\\infty ; 0]$ vers $[0 ; +\\infty[$ ?",
-          "options": [
-            "$f^{-1}(x) = \\sqrt{x}$",
-            "$f^{-1}(x) = x^2$",
-            "$f^{-1}(x) = -\\sqrt{x}$",
-            "$f^{-1}(x) = -x^2$"
-          ],
+          "prompt": "Quelle est la bijection réciproque de $f(x) = x^2 + 1$ de $[0 ; +\\infty[$ vers $[1 ; +\\infty[$ ?",
+          "options": ["$f^{-1}(x) = -\\sqrt{x - 1}$","$f^{-1}(x) = x^2 - 1$","$f^{-1}(x) = \\sqrt{x - 1}$","$f^{-1}(x) = \\sqrt{x} - 1$"],
           "correctAnswerIndex": 2,
-          "explanation": "L’antécédent de $x \\geq 0$ est négatif ou nul : $f^{-1}(x) = -\\sqrt{x}$."
+          "explanation": "On résout $x^2 + 1 = y$ avec $x \\geq 0$ : $x = \\sqrt{y - 1}$, donc $f^{-1}(x) = \\sqrt{x - 1}$."
         },
         {
           "id": "premiere_d_maths_numerique_l03_generalites_fonctions_p05_q3",

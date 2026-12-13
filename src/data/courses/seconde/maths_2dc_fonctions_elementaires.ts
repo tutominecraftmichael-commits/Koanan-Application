@@ -589,14 +589,10 @@ export const MATHS_2DC_NUM_L13_FONCTIONS_ELEMENTAIRES: CurriculumChapter = {
           "exercise": {
             "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p03_q3",
             "type": "fill_words",
-            "prompt": "$E(x)$ est le plus grand entier inférieur ou égal à $x$. Donc $E(-4{,}02)=$ ___.",
-            "options": [
-              "$-5$",
-              "$-4$",
-              "$4$"
-            ],
+            "prompt": "$E(x)$ est le plus grand entier inférieur ou égal à $x$. Donc $E(-2{,}7)=$ ___.",
+            "options": ["$-3$","$-2$","$2$"],
             "correctAnswerIndex": 0,
-            "explanation": "$-5\\le-4{,}02<-4$."
+            "explanation": "$-3\\le-2{,}7<-2$."
           }
         },
         {
@@ -669,15 +665,10 @@ export const MATHS_2DC_NUM_L13_FONCTIONS_ELEMENTAIRES: CurriculumChapter = {
           "exercise": {
             "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p03_q7",
             "type": "mcq",
-            "prompt": "$E(x)$ désigne la partie entière de $x$ (le plus grand entier inférieur ou égal à $x$). Combien vaut $E(-0{,}5)$ ?",
-            "options": [
-              "$0$",
-              "$-1$",
-              "$-0{,}5$",
-              "$1$"
-            ],
+            "prompt": "$E(x)$ désigne la partie entière de $x$ (le plus grand entier inférieur ou égal à $x$). Combien vaut $E(-1{,}3)$ ?",
+            "options": ["$-1$","$-2$","$-1{,}3$","$1$"],
             "correctAnswerIndex": 1,
-            "explanation": "$0$ est plus grand que $-0{,}5$ : la partie entière est $-1$."
+            "explanation": "$-2\\le-1{,}3<-1$ : la partie entière est $-2$ (et non $-1$, qui est plus grand que $-1{,}3$)."
           }
         }
       ],
@@ -711,14 +702,10 @@ export const MATHS_2DC_NUM_L13_FONCTIONS_ELEMENTAIRES: CurriculumChapter = {
         {
           "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p03_q3",
           "type": "fill_words",
-          "prompt": "$E(x)$ est le plus grand entier inférieur ou égal à $x$. Donc $E(-4{,}02)=$ ___.",
-          "options": [
-            "$-5$",
-            "$-4$",
-            "$4$"
-          ],
+          "prompt": "$E(x)$ est le plus grand entier inférieur ou égal à $x$. Donc $E(-2{,}7)=$ ___.",
+          "options": ["$-3$","$-2$","$2$"],
           "correctAnswerIndex": 0,
-          "explanation": "$-5\\le-4{,}02<-4$."
+          "explanation": "$-3\\le-2{,}7<-2$."
         },
         {
           "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p03_q4",
@@ -759,15 +746,10 @@ export const MATHS_2DC_NUM_L13_FONCTIONS_ELEMENTAIRES: CurriculumChapter = {
         {
           "id": "seconde_c_maths_numerique_l13_fonctions_elementaires_p03_q7",
           "type": "mcq",
-          "prompt": "$E(x)$ désigne la partie entière de $x$ (le plus grand entier inférieur ou égal à $x$). Combien vaut $E(-0{,}5)$ ?",
-          "options": [
-            "$0$",
-            "$-1$",
-            "$-0{,}5$",
-            "$1$"
-          ],
+          "prompt": "$E(x)$ désigne la partie entière de $x$ (le plus grand entier inférieur ou égal à $x$). Combien vaut $E(-1{,}3)$ ?",
+          "options": ["$-1$","$-2$","$-1{,}3$","$1$"],
           "correctAnswerIndex": 1,
-          "explanation": "$0$ est plus grand que $-0{,}5$ : la partie entière est $-1$."
+          "explanation": "$-2\\le-1{,}3<-1$ : la partie entière est $-2$ (et non $-1$, qui est plus grand que $-1{,}3$)."
         }
       ]
     },

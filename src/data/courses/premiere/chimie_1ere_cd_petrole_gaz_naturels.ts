@@ -712,15 +712,10 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p03_q6",
             "type": "mcq",
-            "prompt": "Le craquage de 1 mol de butane (58 g) donne 0,6 mol de méthylpropène (M = 56 g/mol) et des produits secondaires. Le pourcentage en masse du méthylpropène parmi les produits est de :",
-            "options": [
-              "$11{,}03\\ \\%$",
-              "$28{,}96\\ \\%$",
-              "$2{,}07\\ \\%$",
-              "$57{,}93\\ \\%$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Le méthylpropène, produit de la voie à 60 %, est majoritaire ; $2{,}07\\ \\%$ est le dihydrogène, $28{,}96\\ \\%$ le propène et $11{,}03\\ \\%$ le méthane."
+            "prompt": "Le craquage de 1 mol de butane (58 g) donne 0,5 mol de propène (M = 42 g/mol), 0,5 mol de méthane et d'autres produits. Le pourcentage en masse du propène parmi les produits est d'environ :",
+            "options": ["$36{,}2\\ \\%$","$50\\ \\%$","$72{,}4\\ \\%$","$13{,}8\\ \\%$"],
+            "correctAnswerIndex": 0,
+            "explanation": "La masse des produits est celle du butane craqué, 58 g (conservation de la masse) ; le propène pèse $0{,}5 \\times 42 = 21$ g, soit $\\frac{21}{58} \\approx 36{,}2\\ \\%$."
           }
         },
         {
@@ -821,15 +816,10 @@ export const CHIMIE_1ERE_CD_L04_PETROLE_GAZ_NATURELS: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p03_q6",
           "type": "mcq",
-          "prompt": "Le craquage de 1 mol de butane (58 g) donne 0,6 mol de méthylpropène (M = 56 g/mol) et des produits secondaires. Le pourcentage en masse du méthylpropène parmi les produits est de :",
-          "options": [
-            "$11{,}03\\ \\%$",
-            "$28{,}96\\ \\%$",
-            "$2{,}07\\ \\%$",
-            "$57{,}93\\ \\%$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Le méthylpropène, produit de la voie à 60 %, est majoritaire ; $2{,}07\\ \\%$ est le dihydrogène, $28{,}96\\ \\%$ le propène et $11{,}03\\ \\%$ le méthane."
+          "prompt": "Le craquage de 1 mol de butane (58 g) donne 0,5 mol de propène (M = 42 g/mol), 0,5 mol de méthane et d'autres produits. Le pourcentage en masse du propène parmi les produits est d'environ :",
+          "options": ["$36{,}2\\ \\%$","$50\\ \\%$","$72{,}4\\ \\%$","$13{,}8\\ \\%$"],
+          "correctAnswerIndex": 0,
+          "explanation": "La masse des produits est celle du butane craqué, 58 g (conservation de la masse) ; le propène pèse $0{,}5 \\times 42 = 21$ g, soit $\\frac{21}{58} \\approx 36{,}2\\ \\%$."
         },
         {
           "id": "premiere_c_chimie_l04_petrole_gaz_naturels_p03_relier",

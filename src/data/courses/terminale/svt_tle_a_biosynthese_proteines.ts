@@ -656,14 +656,10 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_svt_l07_biosynthese_proteines_p03_q4",
             "type": "fill_words",
-            "prompt": "Les 61 codons sens correspondent à ___ acides aminés.",
-            "options": [
-              "20",
-              "61",
-              "64"
-            ],
+            "prompt": "La leucine est codée par 6 codons différents : le code génétique est dit ___.",
+            "options": ["redondant","non ambigu","universel"],
             "correctAnswerIndex": 0,
-            "explanation": "61 codons pour 20 acides aminés : plusieurs codons désignent souvent le même acide aminé."
+            "explanation": "Plusieurs codons pour un même acide aminé : c'est la redondance du code (61 codons sens pour 20 acides aminés)."
           }
         },
         {
@@ -781,14 +777,10 @@ export const SVT_TLE_A_L07_BIOSYNTHESE_PROTEINES: CurriculumChapter = {
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p03_q4",
           "type": "fill_words",
-          "prompt": "Les 61 codons sens correspondent à ___ acides aminés.",
-          "options": [
-            "20",
-            "61",
-            "64"
-          ],
+          "prompt": "La leucine est codée par 6 codons différents : le code génétique est dit ___.",
+          "options": ["redondant","non ambigu","universel"],
           "correctAnswerIndex": 0,
-          "explanation": "61 codons pour 20 acides aminés : plusieurs codons désignent souvent le même acide aminé."
+          "explanation": "Plusieurs codons pour un même acide aminé : c'est la redondance du code (61 codons sens pour 20 acides aminés)."
         },
         {
           "id": "terminale_a1_svt_l07_biosynthese_proteines_p03_q5",

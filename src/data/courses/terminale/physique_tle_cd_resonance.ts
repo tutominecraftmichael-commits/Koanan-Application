@@ -377,15 +377,10 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l14_resonance_p02_q3",
             "type": "mcq",
-            "prompt": "La fréquence de résonance du circuit étudié (L = 0,1 H ; C = 5700 nF) vaut environ :",
-            "options": [
-              "50 Hz",
-              "100 Hz",
-              "211 Hz",
-              "500 Hz"
-            ],
+            "prompt": "Un circuit RLC série comporte L = 0,2 H et C = 2 µF. Sa fréquence de résonance vaut environ :",
+            "options": ["50 Hz","126 Hz","252 Hz","500 Hz"],
             "correctAnswerIndex": 2,
-            "explanation": "N₀ = 1/(2π√(0,1 × 5,7 × 10⁻⁶)) ≈ 210,9 Hz, et les deux courbes (R = 36 Ω et R = 200 Ω) culminent bien vers 211 Hz."
+            "explanation": "N₀ = 1/(2π√(LC)) = 1/(2π√(0,2 × 2 × 10⁻⁶)) = 1/(2π × 6,32 × 10⁻⁴) ≈ 252 Hz."
           }
         },
         {
@@ -437,15 +432,10 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l14_resonance_p02_q6",
             "type": "mcq",
-            "prompt": "Un circuit RLC série comporte R = 10 Ω et une bobine L = 0,1 H ; il est alimenté à 50 Hz. La capacité qui le met en résonance à cette fréquence vaut environ :",
-            "options": [
-              "10 µF",
-              "101 µF",
-              "1 µF",
-              "5700 nF"
-            ],
+            "prompt": "Un circuit RLC série comporte R = 10 Ω et une bobine L = 0,5 H ; il est alimenté à 50 Hz. La capacité qui le met en résonance à cette fréquence vaut environ :",
+            "options": ["10 µF","20,3 µF","101 µF","203 µF"],
             "correctAnswerIndex": 1,
-            "explanation": "LC·ω² = 1 donne C = 1/(L·4π²N²) = 1/(0,1 × 4π² × 50²) ≈ 101 µF."
+            "explanation": "LC·ω² = 1 donne C = 1/(L·4π²N²) = 1/(0,5 × 4π² × 50²) ≈ 2,03 × 10⁻⁵ F = 20,3 µF."
           }
         },
         {
@@ -510,15 +500,10 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l14_resonance_p02_q3",
           "type": "mcq",
-          "prompt": "La fréquence de résonance du circuit étudié (L = 0,1 H ; C = 5700 nF) vaut environ :",
-          "options": [
-            "50 Hz",
-            "100 Hz",
-            "211 Hz",
-            "500 Hz"
-          ],
+          "prompt": "Un circuit RLC série comporte L = 0,2 H et C = 2 µF. Sa fréquence de résonance vaut environ :",
+          "options": ["50 Hz","126 Hz","252 Hz","500 Hz"],
           "correctAnswerIndex": 2,
-          "explanation": "N₀ = 1/(2π√(0,1 × 5,7 × 10⁻⁶)) ≈ 210,9 Hz, et les deux courbes (R = 36 Ω et R = 200 Ω) culminent bien vers 211 Hz."
+          "explanation": "N₀ = 1/(2π√(LC)) = 1/(2π√(0,2 × 2 × 10⁻⁶)) = 1/(2π × 6,32 × 10⁻⁴) ≈ 252 Hz."
         },
         {
           "id": "terminale_c_physique_l14_resonance_p02_q4",
@@ -546,15 +531,10 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l14_resonance_p02_q6",
           "type": "mcq",
-          "prompt": "Un circuit RLC série comporte R = 10 Ω et une bobine L = 0,1 H ; il est alimenté à 50 Hz. La capacité qui le met en résonance à cette fréquence vaut environ :",
-          "options": [
-            "10 µF",
-            "101 µF",
-            "1 µF",
-            "5700 nF"
-          ],
+          "prompt": "Un circuit RLC série comporte R = 10 Ω et une bobine L = 0,5 H ; il est alimenté à 50 Hz. La capacité qui le met en résonance à cette fréquence vaut environ :",
+          "options": ["10 µF","20,3 µF","101 µF","203 µF"],
           "correctAnswerIndex": 1,
-          "explanation": "LC·ω² = 1 donne C = 1/(L·4π²N²) = 1/(0,1 × 4π² × 50²) ≈ 101 µF."
+          "explanation": "LC·ω² = 1 donne C = 1/(L·4π²N²) = 1/(0,5 × 4π² × 50²) ≈ 2,03 × 10⁻⁵ F = 20,3 µF."
         },
         {
           "id": "terminale_c_physique_l14_resonance_p02_relier",
@@ -723,15 +703,10 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l14_resonance_p03_q6",
             "type": "mcq",
-            "prompt": "Dans un circuit RLC série, le condensateur a pour capacité C = 6,1 µF ; u et i sont en phase pour N₀ = 148 Hz. L'inductance de la bobine vaut environ :",
-            "options": [
-              "0,019 H",
-              "0,19 H",
-              "1,9 H",
-              "0,1 H"
-            ],
+            "prompt": "Dans un circuit RLC série, le condensateur a pour capacité C = 10 µF ; u et i sont en phase pour N₀ = 100 Hz. L'inductance de la bobine vaut environ :",
+            "options": ["0,025 H","0,25 H","2,5 H","0,1 H"],
             "correctAnswerIndex": 1,
-            "explanation": "L = 1/(C·4π²N₀²) = 1/(6,1 × 10⁻⁶ × 4π² × 148²) ≈ 0,19 H."
+            "explanation": "En phase : résonance, LC·ω₀² = 1. L = 1/(C·4π²N₀²) = 1/(10⁻⁵ × 4π² × 100²) ≈ 0,25 H."
           }
         },
         {
@@ -832,15 +807,10 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l14_resonance_p03_q6",
           "type": "mcq",
-          "prompt": "Dans un circuit RLC série, le condensateur a pour capacité C = 6,1 µF ; u et i sont en phase pour N₀ = 148 Hz. L'inductance de la bobine vaut environ :",
-          "options": [
-            "0,019 H",
-            "0,19 H",
-            "1,9 H",
-            "0,1 H"
-          ],
+          "prompt": "Dans un circuit RLC série, le condensateur a pour capacité C = 10 µF ; u et i sont en phase pour N₀ = 100 Hz. L'inductance de la bobine vaut environ :",
+          "options": ["0,025 H","0,25 H","2,5 H","0,1 H"],
           "correctAnswerIndex": 1,
-          "explanation": "L = 1/(C·4π²N₀²) = 1/(6,1 × 10⁻⁶ × 4π² × 148²) ≈ 0,19 H."
+          "explanation": "En phase : résonance, LC·ω₀² = 1. L = 1/(C·4π²N₀²) = 1/(10⁻⁵ × 4π² × 100²) ≈ 0,25 H."
         },
         {
           "id": "terminale_c_physique_l14_resonance_p03_relier",
@@ -928,14 +898,10 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l14_resonance_p04_q2",
             "type": "fill_words",
-            "prompt": "Un RLC série a ses fréquences de coupure à 180 Hz et 240 Hz : sa bande passante vaut ___ Hz.",
-            "options": [
-              "60",
-              "30",
-              "210"
-            ],
+            "prompt": "Un RLC série a ses fréquences de coupure à 455 Hz et 545 Hz : sa bande passante vaut ___ Hz.",
+            "options": ["90","45","500"],
             "correctAnswerIndex": 0,
-            "explanation": "ΔN = 240 − 180 = 60 Hz."
+            "explanation": "ΔN = N₂ − N₁ = 545 − 455 = 90 Hz."
           }
         },
         {
@@ -1069,14 +1035,10 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l14_resonance_p04_q2",
           "type": "fill_words",
-          "prompt": "Un RLC série a ses fréquences de coupure à 180 Hz et 240 Hz : sa bande passante vaut ___ Hz.",
-          "options": [
-            "60",
-            "30",
-            "210"
-          ],
+          "prompt": "Un RLC série a ses fréquences de coupure à 455 Hz et 545 Hz : sa bande passante vaut ___ Hz.",
+          "options": ["90","45","500"],
           "correctAnswerIndex": 0,
-          "explanation": "ΔN = 240 − 180 = 60 Hz."
+          "explanation": "ΔN = N₂ − N₁ = 545 − 455 = 90 Hz."
         },
         {
           "id": "terminale_c_physique_l14_resonance_p04_q3",
@@ -1291,14 +1253,10 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l14_resonance_p05_q6",
             "type": "fill_words",
-            "prompt": "Un RLC série résonne à 260 Hz avec une bande passante de 21 Hz : son facteur de qualité vaut environ ___.",
-            "options": [
-              "12,38",
-              "0,08",
-              "281"
-            ],
+            "prompt": "Un RLC série résonne à 400 Hz avec une bande passante de 25 Hz : son facteur de qualité vaut ___.",
+            "options": ["16","0,0625","425"],
             "correctAnswerIndex": 0,
-            "explanation": "Q = 260 / 21 ≈ 12,38."
+            "explanation": "Q = N₀/ΔN = 400 / 25 = 16."
           }
         },
         {
@@ -1400,14 +1358,10 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l14_resonance_p05_q6",
           "type": "fill_words",
-          "prompt": "Un RLC série résonne à 260 Hz avec une bande passante de 21 Hz : son facteur de qualité vaut environ ___.",
-          "options": [
-            "12,38",
-            "0,08",
-            "281"
-          ],
+          "prompt": "Un RLC série résonne à 400 Hz avec une bande passante de 25 Hz : son facteur de qualité vaut ___.",
+          "options": ["16","0,0625","425"],
           "correctAnswerIndex": 0,
-          "explanation": "Q = 260 / 21 ≈ 12,38."
+          "explanation": "Q = N₀/ΔN = 400 / 25 = 16."
         },
         {
           "id": "terminale_c_physique_l14_resonance_p05_relier",
@@ -1531,14 +1485,10 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l14_resonance_p06_q4",
             "type": "fill_words",
-            "prompt": "Une bobine alimentée en continu sous 15 V est traversée par 2,0 A : sa résistance interne vaut ___ Ω.",
-            "options": [
-              "7,5",
-              "30",
-              "0,13"
-            ],
+            "prompt": "Une bobine alimentée en continu sous 12 V est traversée par 1,5 A : sa résistance interne vaut ___ Ω.",
+            "options": ["8","18","0,125"],
             "correctAnswerIndex": 0,
-            "explanation": "En continu, la bobine se comporte comme une résistance : r = 15 / 2 = 7,5 Ω."
+            "explanation": "En continu, la bobine se comporte comme sa seule résistance : r = U/I = 12 / 1,5 = 8 Ω."
           }
         },
         {
@@ -1656,14 +1606,10 @@ export const PHYSIQUE_TLE_CD_L14_RESONANCE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l14_resonance_p06_q4",
           "type": "fill_words",
-          "prompt": "Une bobine alimentée en continu sous 15 V est traversée par 2,0 A : sa résistance interne vaut ___ Ω.",
-          "options": [
-            "7,5",
-            "30",
-            "0,13"
-          ],
+          "prompt": "Une bobine alimentée en continu sous 12 V est traversée par 1,5 A : sa résistance interne vaut ___ Ω.",
+          "options": ["8","18","0,125"],
           "correctAnswerIndex": 0,
-          "explanation": "En continu, la bobine se comporte comme une résistance : r = 15 / 2 = 7,5 Ω."
+          "explanation": "En continu, la bobine se comporte comme sa seule résistance : r = U/I = 12 / 1,5 = 8 Ω."
         },
         {
           "id": "terminale_c_physique_l14_resonance_p06_q5",

@@ -709,15 +709,10 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l04_champs_g_e_p03_q5",
             "type": "mcq",
-            "prompt": "Un projectile est lancé à v₀ = 200 m/s sous un angle α = 20° (g = 9,8 N/kg, frottements négligés). La hauteur maximale atteinte au-dessus du point de lancement vaut environ :",
-            "options": [
-              "238,7 m",
-              "23,87 m",
-              "2 500 m",
-              "866 m"
-            ],
+            "prompt": "Un projectile est lancé à v₀ = 50 m/s sous un angle α = 30° (g = 9,8 N/kg, frottements négligés). La hauteur maximale atteinte au-dessus du point de lancement vaut environ :",
+            "options": ["31,9 m","63,8 m","220,9 m","3,19 m"],
             "correctAnswerIndex": 0,
-            "explanation": "h = v₀²·sin²α/(2g) = 40 000 × 0,117 / 19,6 ≈ 238,7 m."
+            "explanation": "h = v₀²·sin²α/(2g) = 2 500 × 0,25 / 19,6 ≈ 31,9 m ; 220,9 m est la portée v₀²·sin 2α/g."
           }
         },
         {
@@ -826,15 +821,10 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l04_champs_g_e_p03_q5",
           "type": "mcq",
-          "prompt": "Un projectile est lancé à v₀ = 200 m/s sous un angle α = 20° (g = 9,8 N/kg, frottements négligés). La hauteur maximale atteinte au-dessus du point de lancement vaut environ :",
-          "options": [
-            "238,7 m",
-            "23,87 m",
-            "2 500 m",
-            "866 m"
-          ],
+          "prompt": "Un projectile est lancé à v₀ = 50 m/s sous un angle α = 30° (g = 9,8 N/kg, frottements négligés). La hauteur maximale atteinte au-dessus du point de lancement vaut environ :",
+          "options": ["31,9 m","63,8 m","220,9 m","3,19 m"],
           "correctAnswerIndex": 0,
-          "explanation": "h = v₀²·sin²α/(2g) = 40 000 × 0,117 / 19,6 ≈ 238,7 m."
+          "explanation": "h = v₀²·sin²α/(2g) = 2 500 × 0,25 / 19,6 ≈ 31,9 m ; 220,9 m est la portée v₀²·sin 2α/g."
         },
         {
           "id": "terminale_c_physique_l04_champs_g_e_p03_q6",
@@ -973,14 +963,10 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l04_champs_g_e_p04_q4",
             "type": "fill_words",
-            "prompt": "Pour une tension de 120 V entre des plaques distantes de 3 cm, le champ vaut ___ V/m.",
-            "options": [
-              "4 000",
-              "40",
-              "360"
-            ],
+            "prompt": "Pour une tension de 250 V entre des plaques distantes de 5 cm, le champ vaut ___ V/m.",
+            "options": ["5 000","50","1 250"],
             "correctAnswerIndex": 0,
-            "explanation": "E = 120 / 0,03 = 4 000 V/m."
+            "explanation": "E = U/d = 250 / 0,05 = 5 000 V/m (la distance doit être en mètres)."
           }
         },
         {
@@ -1098,14 +1084,10 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l04_champs_g_e_p04_q4",
           "type": "fill_words",
-          "prompt": "Pour une tension de 120 V entre des plaques distantes de 3 cm, le champ vaut ___ V/m.",
-          "options": [
-            "4 000",
-            "40",
-            "360"
-          ],
+          "prompt": "Pour une tension de 250 V entre des plaques distantes de 5 cm, le champ vaut ___ V/m.",
+          "options": ["5 000","50","1 250"],
           "correctAnswerIndex": 0,
-          "explanation": "E = 120 / 0,03 = 4 000 V/m."
+          "explanation": "E = U/d = 250 / 0,05 = 5 000 V/m (la distance doit être en mètres)."
         },
         {
           "id": "terminale_c_physique_l04_champs_g_e_p04_q5",
@@ -1259,15 +1241,10 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l04_champs_g_e_p05_q4",
             "type": "mcq",
-            "prompt": "Un électron (e = 1,6 × 10⁻¹⁹ C ; m = 9,1 × 10⁻³¹ kg) entre à v₀ = 1,30 × 10⁷ m/s entre deux plaques de longueur l = 5 cm, distantes de d = 2 cm, sous U = 100 V. Son déplacement vertical à la sortie vaut :",
-            "options": [
-              "6,5 cm",
-              "4,55 cm",
-              "2,27 cm",
-              "6,5 mm"
-            ],
+            "prompt": "Un électron (e = 1,6 × 10⁻¹⁹ C ; m = 9,1 × 10⁻³¹ kg) entre à v₀ = 2,0 × 10⁷ m/s entre deux plaques de longueur l = 4 cm, distantes de d = 2 cm, sous U = 150 V. Son déplacement vertical à la sortie vaut :",
+            "options": ["2,6 cm","1,3 mm","5,3 mm","2,6 mm"],
             "correctAnswerIndex": 3,
-            "explanation": "yM = e·U·l²/(2·m·d·v₀²) = (1,6 × 10⁻¹⁹ × 100 × 0,05²) / (2 × 9,1 × 10⁻³¹ × 0,02 × (1,3 × 10⁷)²) ≈ 6,5 × 10⁻³ m = 6,5 mm."
+            "explanation": "yM = e·U·l²/(2·m·d·v₀²) = (1,6 × 10⁻¹⁹ × 150 × 0,04²) / (2 × 9,1 × 10⁻³¹ × 0,02 × (2,0 × 10⁷)²) ≈ 2,6 × 10⁻³ m = 2,6 mm."
           }
         },
         {
@@ -1384,15 +1361,10 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l04_champs_g_e_p05_q4",
           "type": "mcq",
-          "prompt": "Un électron (e = 1,6 × 10⁻¹⁹ C ; m = 9,1 × 10⁻³¹ kg) entre à v₀ = 1,30 × 10⁷ m/s entre deux plaques de longueur l = 5 cm, distantes de d = 2 cm, sous U = 100 V. Son déplacement vertical à la sortie vaut :",
-          "options": [
-            "6,5 cm",
-            "4,55 cm",
-            "2,27 cm",
-            "6,5 mm"
-          ],
+          "prompt": "Un électron (e = 1,6 × 10⁻¹⁹ C ; m = 9,1 × 10⁻³¹ kg) entre à v₀ = 2,0 × 10⁷ m/s entre deux plaques de longueur l = 4 cm, distantes de d = 2 cm, sous U = 150 V. Son déplacement vertical à la sortie vaut :",
+          "options": ["2,6 cm","1,3 mm","5,3 mm","2,6 mm"],
           "correctAnswerIndex": 3,
-          "explanation": "yM = e·U·l²/(2·m·d·v₀²) = (1,6 × 10⁻¹⁹ × 100 × 0,05²) / (2 × 9,1 × 10⁻³¹ × 0,02 × (1,3 × 10⁷)²) ≈ 6,5 × 10⁻³ m = 6,5 mm."
+          "explanation": "yM = e·U·l²/(2·m·d·v₀²) = (1,6 × 10⁻¹⁹ × 150 × 0,04²) / (2 × 9,1 × 10⁻³¹ × 0,02 × (2,0 × 10⁷)²) ≈ 2,6 × 10⁻³ m = 2,6 mm."
         },
         {
           "id": "terminale_c_physique_l04_champs_g_e_p05_q5",
@@ -1586,15 +1558,10 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l04_champs_g_e_p06_q6",
             "type": "mcq",
-            "prompt": "Des électrons de vitesse v₀ = 2,11 × 10⁷ m/s sont déviés par des plaques de longueur l = 8 cm, distantes de d = 3 cm, sous U = 120 V ; l'écran est à L = 18 cm du centre des plaques. La déflexion du spot vaut :",
-            "options": [
-              "2,27 cm",
-              "6,5 mm",
-              "14,57°",
-              "356,1 V"
-            ],
+            "prompt": "Des électrons de vitesse v₀ = 2,0 × 10⁷ m/s sont déviés par des plaques de longueur l = 5 cm, distantes de d = 2 cm, sous U = 100 V ; l'écran est à L = 20 cm du centre des plaques (e = 1,6 × 10⁻¹⁹ C ; m = 9,1 × 10⁻³¹ kg). La déflexion du spot vaut environ :",
+            "options": ["2,20 cm","1,10 cm","4,40 cm","0,22 mm"],
             "correctAnswerIndex": 0,
-            "explanation": "Y = e·l·L·U/(m·d·v₀²) = (1,6 × 10⁻¹⁹ × 0,08 × 0,18 × 120) / (9,1 × 10⁻³¹ × 0,03 × (2,11 × 10⁷)²) ≈ 2,27 × 10⁻² m."
+            "explanation": "Y = e·l·L·U/(m·d·v₀²) = (1,6 × 10⁻¹⁹ × 0,05 × 0,20 × 100) / (9,1 × 10⁻³¹ × 0,02 × (2,0 × 10⁷)²) ≈ 2,20 × 10⁻² m."
           }
         },
         {
@@ -1695,15 +1662,10 @@ export const PHYSIQUE_TLE_CD_L04_CHAMPS_G_E: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l04_champs_g_e_p06_q6",
           "type": "mcq",
-          "prompt": "Des électrons de vitesse v₀ = 2,11 × 10⁷ m/s sont déviés par des plaques de longueur l = 8 cm, distantes de d = 3 cm, sous U = 120 V ; l'écran est à L = 18 cm du centre des plaques. La déflexion du spot vaut :",
-          "options": [
-            "2,27 cm",
-            "6,5 mm",
-            "14,57°",
-            "356,1 V"
-          ],
+          "prompt": "Des électrons de vitesse v₀ = 2,0 × 10⁷ m/s sont déviés par des plaques de longueur l = 5 cm, distantes de d = 2 cm, sous U = 100 V ; l'écran est à L = 20 cm du centre des plaques (e = 1,6 × 10⁻¹⁹ C ; m = 9,1 × 10⁻³¹ kg). La déflexion du spot vaut environ :",
+          "options": ["2,20 cm","1,10 cm","4,40 cm","0,22 mm"],
           "correctAnswerIndex": 0,
-          "explanation": "Y = e·l·L·U/(m·d·v₀²) = (1,6 × 10⁻¹⁹ × 0,08 × 0,18 × 120) / (9,1 × 10⁻³¹ × 0,03 × (2,11 × 10⁷)²) ≈ 2,27 × 10⁻² m."
+          "explanation": "Y = e·l·L·U/(m·d·v₀²) = (1,6 × 10⁻¹⁹ × 0,05 × 0,20 × 100) / (9,1 × 10⁻³¹ × 0,02 × (2,0 × 10⁷)²) ≈ 2,20 × 10⁻² m."
         },
         {
           "id": "terminale_c_physique_l04_champs_g_e_p06_relier",

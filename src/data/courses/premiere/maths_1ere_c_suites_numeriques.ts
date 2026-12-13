@@ -89,10 +89,10 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_numerique_l15_suites_numeriques_p01_q3",
             "type": "fill_words",
-            "prompt": "Pour $U_n = -5n + n^2$, le terme $U_2$ vaut ___.",
-            "options": ["$-6$","$0$","$4$","$-4$"],
+            "prompt": "Pour $U_n = n^2 - 3n + 1$, le terme $U_4$ vaut ___.",
+            "options": ["$5$","$29$","$-3$","$1$"],
             "correctAnswerIndex": 0,
-            "explanation": "$U_2 = -5 \\times 2 + 2^2 = -10 + 4 = -6$."
+            "explanation": "$U_4 = 4^2 - 3 \\times 4 + 1 = 16 - 12 + 1 = 5$."
           }
         },
         {
@@ -211,10 +211,10 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p01_q3",
           "type": "fill_words",
-          "prompt": "Pour $U_n = -5n + n^2$, le terme $U_2$ vaut ___.",
-          "options": ["$-6$","$0$","$4$","$-4$"],
+          "prompt": "Pour $U_n = n^2 - 3n + 1$, le terme $U_4$ vaut ___.",
+          "options": ["$5$","$29$","$-3$","$1$"],
           "correctAnswerIndex": 0,
-          "explanation": "$U_2 = -5 \\times 2 + 2^2 = -10 + 4 = -6$."
+          "explanation": "$U_4 = 4^2 - 3 \\times 4 + 1 = 16 - 12 + 1 = 5$."
         },
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p01_q4",
@@ -641,10 +641,10 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_numerique_l15_suites_numeriques_p03_q5",
             "type": "fill_words",
-            "prompt": "La suite est définie par $U_0 = 1$ et $U_{n+1} = 2U_n + 1$. Après $1$, $3$ et $7$, le terme suivant est ___.",
-            "options": ["$15$","$9$","$14$","$11$"],
+            "prompt": "La suite est définie par $U_0 = 2$ et $U_{n+1} = 3U_n - 1$. Après $2$, $5$ et $14$, le terme suivant est ___.",
+            "options": ["$41$","$42$","$43$","$27$"],
             "correctAnswerIndex": 0,
-            "explanation": "$U_3 = 2 \\times 7 + 1 = 15$."
+            "explanation": "$U_3 = 3 \\times 14 - 1 = 41$."
           }
         },
         {
@@ -747,10 +747,10 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p03_q5",
           "type": "fill_words",
-          "prompt": "La suite est définie par $U_0 = 1$ et $U_{n+1} = 2U_n + 1$. Après $1$, $3$ et $7$, le terme suivant est ___.",
-          "options": ["$15$","$9$","$14$","$11$"],
+          "prompt": "La suite est définie par $U_0 = 2$ et $U_{n+1} = 3U_n - 1$. Après $2$, $5$ et $14$, le terme suivant est ___.",
+          "options": ["$41$","$42$","$43$","$27$"],
           "correctAnswerIndex": 0,
-          "explanation": "$U_3 = 2 \\times 7 + 1 = 15$."
+          "explanation": "$U_3 = 3 \\times 14 - 1 = 41$."
         },
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p03_q6",
@@ -848,10 +848,10 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_numerique_l15_suites_numeriques_p04_q2",
             "type": "fill_words",
-            "prompt": "La raison de la suite arithmétique de terme général $U_n = \\frac{1}{2}n - 3$ est ___.",
-            "options": ["$\\frac{1}{2}$","$-3$","$2$","$-\\frac{1}{2}$"],
+            "prompt": "La raison de la suite arithmétique de terme général $U_n = -\\frac{2}{3}n + 4$ est ___.",
+            "options": ["$-\\frac{2}{3}$","$4$","$\\frac{2}{3}$","$-\\frac{3}{2}$"],
             "correctAnswerIndex": 0,
-            "explanation": "$U_{n+1} - U_n = \\frac{1}{2}$ : c'est le coefficient de $n$."
+            "explanation": "$U_{n+1} - U_n = -\\frac{2}{3}$ : c'est le coefficient de $n$."
           }
         },
         {
@@ -884,10 +884,10 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_numerique_l15_suites_numeriques_p04_q4",
             "type": "fill_words",
-            "prompt": "La suite arithmétique de raison $-4$ et de premier terme $U_0 = 5$ a pour terme général $U_n$ = ___.",
-            "options": ["$5 - 4n$","$5 + 4n$","$-4 + 5n$","$9 - 4n$"],
+            "prompt": "La suite arithmétique de raison $3$ et de premier terme $U_0 = -7$ a pour terme général $U_n$ = ___.",
+            "options": ["$-7 + 3n$","$-7 - 3n$","$3 - 7n$","$-4 + 3n$"],
             "correctAnswerIndex": 0,
-            "explanation": "$U_n = U_0 + n \\times r = 5 + n \\times (-4) = 5 - 4n$."
+            "explanation": "$U_n = U_0 + n \\times r = -7 + 3n$."
           }
         },
         {
@@ -982,10 +982,10 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p04_q2",
           "type": "fill_words",
-          "prompt": "La raison de la suite arithmétique de terme général $U_n = \\frac{1}{2}n - 3$ est ___.",
-          "options": ["$\\frac{1}{2}$","$-3$","$2$","$-\\frac{1}{2}$"],
+          "prompt": "La raison de la suite arithmétique de terme général $U_n = -\\frac{2}{3}n + 4$ est ___.",
+          "options": ["$-\\frac{2}{3}$","$4$","$\\frac{2}{3}$","$-\\frac{3}{2}$"],
           "correctAnswerIndex": 0,
-          "explanation": "$U_{n+1} - U_n = \\frac{1}{2}$ : c'est le coefficient de $n$."
+          "explanation": "$U_{n+1} - U_n = -\\frac{2}{3}$ : c'est le coefficient de $n$."
         },
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p04_q3",
@@ -998,10 +998,10 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p04_q4",
           "type": "fill_words",
-          "prompt": "La suite arithmétique de raison $-4$ et de premier terme $U_0 = 5$ a pour terme général $U_n$ = ___.",
-          "options": ["$5 - 4n$","$5 + 4n$","$-4 + 5n$","$9 - 4n$"],
+          "prompt": "La suite arithmétique de raison $3$ et de premier terme $U_0 = -7$ a pour terme général $U_n$ = ___.",
+          "options": ["$-7 + 3n$","$-7 - 3n$","$3 - 7n$","$-4 + 3n$"],
           "correctAnswerIndex": 0,
-          "explanation": "$U_n = U_0 + n \\times r = 5 + n \\times (-4) = 5 - 4n$."
+          "explanation": "$U_n = U_0 + n \\times r = -7 + 3n$."
         },
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p04_q5",
@@ -1182,15 +1182,10 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_numerique_l15_suites_numeriques_p05_q6",
             "type": "mcq",
-            "prompt": "Une suite arithmétique $(U_n)$ a pour raison $9$ et $U_3 = 25$. Que vaut la somme des termes d’indices $3$ à $77$ ?",
-            "options": [
-              "$25\\ 100$",
-              "$28\\ 600$",
-              "$26\\ 000$",
-              "$26\\ 850$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Les termes extrêmes sont $U_3 = 25$ et $U_{77} = 691$ ; on calcule $75 \\times \\frac{25 + 691}{2} = 75 \\times 358 = 26\\ 850$."
+            "prompt": "Une suite arithmétique $(U_n)$ a pour raison $4$ et $U_2 = 10$. Que vaut la somme des termes d’indices $2$ à $41$ ?",
+            "options": ["$3\\ 432$","$3\\ 520$","$3\\ 608$","$1\\ 760$"],
+            "correctAnswerIndex": 1,
+            "explanation": "Il y a $41 - 2 + 1 = 40$ termes ; $U_{41} = 10 + 39 \\times 4 = 166$ ; la somme vaut $40 \\times \\frac{10 + 166}{2} = 40 \\times 88 = 3\\ 520$."
           }
         },
         {
@@ -1280,15 +1275,10 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p05_q6",
           "type": "mcq",
-          "prompt": "Une suite arithmétique $(U_n)$ a pour raison $9$ et $U_3 = 25$. Que vaut la somme des termes d’indices $3$ à $77$ ?",
-          "options": [
-            "$25\\ 100$",
-            "$28\\ 600$",
-            "$26\\ 000$",
-            "$26\\ 850$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Les termes extrêmes sont $U_3 = 25$ et $U_{77} = 691$ ; on calcule $75 \\times \\frac{25 + 691}{2} = 75 \\times 358 = 26\\ 850$."
+          "prompt": "Une suite arithmétique $(U_n)$ a pour raison $4$ et $U_2 = 10$. Que vaut la somme des termes d’indices $2$ à $41$ ?",
+          "options": ["$3\\ 432$","$3\\ 520$","$3\\ 608$","$1\\ 760$"],
+          "correctAnswerIndex": 1,
+          "explanation": "Il y a $41 - 2 + 1 = 40$ termes ; $U_{41} = 10 + 39 \\times 4 = 166$ ; la somme vaut $40 \\times \\frac{10 + 166}{2} = 40 \\times 88 = 3\\ 520$."
         },
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p05_relier",
@@ -1378,10 +1368,10 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_numerique_l15_suites_numeriques_p06_q2",
             "type": "fill_words",
-            "prompt": "La raison de la suite géométrique de terme général $V_n = 3 \\times \\left(\\frac{1}{4}\\right)^n$ est ___.",
-            "options": ["$\\frac{1}{4}$","$3$","$4$","$\\frac{1}{3}$"],
+            "prompt": "La raison de la suite géométrique de terme général $V_n = 5 \\times \\left(\\frac{2}{3}\\right)^n$ est ___.",
+            "options": ["$\\frac{2}{3}$","$5$","$\\frac{3}{2}$","$\\frac{10}{3}$"],
             "correctAnswerIndex": 0,
-            "explanation": "$V_{n+1} = \\frac{1}{4} \\times V_n$ : la raison est $\\frac{1}{4}$."
+            "explanation": "$V_{n+1} = \\frac{2}{3} \\times V_n$ : la raison est $\\frac{2}{3}$."
           }
         },
         {
@@ -1512,10 +1502,10 @@ export const MATHS_1ERE_C_L15_SUITES_NUMERIQUES: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p06_q2",
           "type": "fill_words",
-          "prompt": "La raison de la suite géométrique de terme général $V_n = 3 \\times \\left(\\frac{1}{4}\\right)^n$ est ___.",
-          "options": ["$\\frac{1}{4}$","$3$","$4$","$\\frac{1}{3}$"],
+          "prompt": "La raison de la suite géométrique de terme général $V_n = 5 \\times \\left(\\frac{2}{3}\\right)^n$ est ___.",
+          "options": ["$\\frac{2}{3}$","$5$","$\\frac{3}{2}$","$\\frac{10}{3}$"],
           "correctAnswerIndex": 0,
-          "explanation": "$V_{n+1} = \\frac{1}{4} \\times V_n$ : la raison est $\\frac{1}{4}$."
+          "explanation": "$V_{n+1} = \\frac{2}{3} \\times V_n$ : la raison est $\\frac{2}{3}$."
         },
         {
           "id": "premiere_c_maths_numerique_l15_suites_numeriques_p06_q3",

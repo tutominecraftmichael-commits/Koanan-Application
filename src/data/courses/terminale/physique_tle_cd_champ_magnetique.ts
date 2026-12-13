@@ -1195,14 +1195,10 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p05_q2",
             "type": "fill_words",
-            "prompt": "La perméabilité du vide vaut μ₀ = 4π × ___ SI.",
-            "options": [
-              "10⁻⁷",
-              "10⁷",
-              "10⁹"
-            ],
+            "prompt": "Un solénoïde de 500 spires par mètre est parcouru par 4 A (μ₀ = 4π × 10⁻⁷ SI). Le champ intérieur vaut B ≈ 2,5 × ___ T.",
+            "options": ["10⁻³","10⁻⁷","10³"],
             "correctAnswerIndex": 0,
-            "explanation": "Elle intervient dans B = μ₀·n·I."
+            "explanation": "B = μ₀·n·I = 4π × 10⁻⁷ × 500 × 4 ≈ 2,5 × 10⁻³ T : quelques millitesla."
           }
         },
         {
@@ -1215,15 +1211,10 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p05_q3",
             "type": "mcq",
-            "prompt": "Le champ créé par un solénoïde de 1000 spires/m parcouru par 2,0 A vaut environ :",
-            "options": [
-              "2,5 T",
-              "2,5 × 10⁻⁶ T",
-              "2,5 × 10⁻³ T",
-              "25 T"
-            ],
+            "prompt": "Le champ créé par un solénoïde de 2000 spires/m parcouru par 0,5 A vaut environ (μ₀ = 4π × 10⁻⁷ SI) :",
+            "options": ["1,26 T","1,26 × 10⁻⁶ T","1,26 × 10⁻³ T","12,6 T"],
             "correctAnswerIndex": 2,
-            "explanation": "B = μ₀·n·I avec μ₀ = 4π × 10⁻⁷ : le résultat est de l'ordre de 2,5 mT."
+            "explanation": "B = μ₀·n·I = 4π × 10⁻⁷ × 2000 × 0,5 ≈ 1,26 × 10⁻³ T."
           }
         },
         {
@@ -1336,27 +1327,18 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p05_q2",
           "type": "fill_words",
-          "prompt": "La perméabilité du vide vaut μ₀ = 4π × ___ SI.",
-          "options": [
-            "10⁻⁷",
-            "10⁷",
-            "10⁹"
-          ],
+          "prompt": "Un solénoïde de 500 spires par mètre est parcouru par 4 A (μ₀ = 4π × 10⁻⁷ SI). Le champ intérieur vaut B ≈ 2,5 × ___ T.",
+          "options": ["10⁻³","10⁻⁷","10³"],
           "correctAnswerIndex": 0,
-          "explanation": "Elle intervient dans B = μ₀·n·I."
+          "explanation": "B = μ₀·n·I = 4π × 10⁻⁷ × 500 × 4 ≈ 2,5 × 10⁻³ T : quelques millitesla."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p05_q3",
           "type": "mcq",
-          "prompt": "Le champ créé par un solénoïde de 1000 spires/m parcouru par 2,0 A vaut environ :",
-          "options": [
-            "2,5 T",
-            "2,5 × 10⁻⁶ T",
-            "2,5 × 10⁻³ T",
-            "25 T"
-          ],
+          "prompt": "Le champ créé par un solénoïde de 2000 spires/m parcouru par 0,5 A vaut environ (μ₀ = 4π × 10⁻⁷ SI) :",
+          "options": ["1,26 T","1,26 × 10⁻⁶ T","1,26 × 10⁻³ T","12,6 T"],
           "correctAnswerIndex": 2,
-          "explanation": "B = μ₀·n·I avec μ₀ = 4π × 10⁻⁷ : le résultat est de l'ordre de 2,5 mT."
+          "explanation": "B = μ₀·n·I = 4π × 10⁻⁷ × 2000 × 0,5 ≈ 1,26 × 10⁻³ T."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p05_q4",
@@ -1561,15 +1543,10 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l06_champ_magnetique_p06_q6",
             "type": "mcq",
-            "prompt": "Au centre d'un solénoïde dont l'axe est perpendiculaire au champ terrestre (Bh = 2 × 10⁻⁵ T), une aiguille dévie de 30° quand le courant passe. Le champ créé par le solénoïde vaut environ :",
-            "options": [
-              "1,15 × 10⁻⁵ T",
-              "2,3 × 10⁻⁵ T",
-              "2 × 10⁻⁵ T",
-              "1,57 × 10⁻² T"
-            ],
+            "prompt": "Au centre d'un solénoïde dont l'axe est perpendiculaire au champ terrestre (Bh = 2 × 10⁻⁵ T), une aiguille dévie de 60° quand le courant passe. Le champ créé par le solénoïde vaut environ :",
+            "options": ["3,46 × 10⁻⁵ T","1,15 × 10⁻⁵ T","4 × 10⁻⁵ T","2 × 10⁻⁵ T"],
             "correctAnswerIndex": 0,
-            "explanation": "B₀ = Bh·tan(30°) = 1,15 × 10⁻⁵ T ; 2,3 × 10⁻⁵ T est le champ résultant, somme vectorielle des deux champs."
+            "explanation": "B₀ = Bh·tan 60° = 2 × 10⁻⁵ × 1,732 ≈ 3,46 × 10⁻⁵ T ; 4 × 10⁻⁵ T est le champ résultant √(B₀² + Bh²)."
           }
         },
         {
@@ -1670,15 +1647,10 @@ export const PHYSIQUE_TLE_CD_L06_CHAMP_MAGNETIQUE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p06_q6",
           "type": "mcq",
-          "prompt": "Au centre d'un solénoïde dont l'axe est perpendiculaire au champ terrestre (Bh = 2 × 10⁻⁵ T), une aiguille dévie de 30° quand le courant passe. Le champ créé par le solénoïde vaut environ :",
-          "options": [
-            "1,15 × 10⁻⁵ T",
-            "2,3 × 10⁻⁵ T",
-            "2 × 10⁻⁵ T",
-            "1,57 × 10⁻² T"
-          ],
+          "prompt": "Au centre d'un solénoïde dont l'axe est perpendiculaire au champ terrestre (Bh = 2 × 10⁻⁵ T), une aiguille dévie de 60° quand le courant passe. Le champ créé par le solénoïde vaut environ :",
+          "options": ["3,46 × 10⁻⁵ T","1,15 × 10⁻⁵ T","4 × 10⁻⁵ T","2 × 10⁻⁵ T"],
           "correctAnswerIndex": 0,
-          "explanation": "B₀ = Bh·tan(30°) = 1,15 × 10⁻⁵ T ; 2,3 × 10⁻⁵ T est le champ résultant, somme vectorielle des deux champs."
+          "explanation": "B₀ = Bh·tan 60° = 2 × 10⁻⁵ × 1,732 ≈ 3,46 × 10⁻⁵ T ; 4 × 10⁻⁵ T est le champ résultant √(B₀² + Bh²)."
         },
         {
           "id": "terminale_c_physique_l06_champ_magnetique_p06_relier",

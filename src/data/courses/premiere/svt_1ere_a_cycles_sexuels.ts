@@ -146,15 +146,10 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p01_q6",
             "type": "fill_words",
-            "prompt": "Pour un cycle régulier de 28 jours, la phase folliculaire dure ___ jours.",
-            "options": [
-              "14",
-              "28",
-              "7",
-              "21"
-            ],
+            "prompt": "Pour un cycle régulier de 32 jours, l'ovulation a lieu vers le ___ jour (la phase lutéinique dure toujours environ 14 jours).",
+            "options": ["18e","16e","14e","32e"],
             "correctAnswerIndex": 0,
-            "explanation": "Dans un cycle de 28 jours, la phase folliculaire va du 1er au 14e jour (ovulation) ; la phase lutéinique occupe les 14 derniers jours."
+            "explanation": "La phase lutéinique dure environ 14 jours : l'ovulation a lieu vers le 32 − 14 = 18e jour."
           }
         },
         {
@@ -256,15 +251,10 @@ export const SVT_1ERE_A_L04_CYCLES_SEXUELS: CurriculumChapter = {
         {
           "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p01_q6",
           "type": "fill_words",
-          "prompt": "Pour un cycle régulier de 28 jours, la phase folliculaire dure ___ jours.",
-          "options": [
-            "14",
-            "28",
-            "7",
-            "21"
-          ],
+          "prompt": "Pour un cycle régulier de 32 jours, l'ovulation a lieu vers le ___ jour (la phase lutéinique dure toujours environ 14 jours).",
+          "options": ["18e","16e","14e","32e"],
           "correctAnswerIndex": 0,
-          "explanation": "Dans un cycle de 28 jours, la phase folliculaire va du 1er au 14e jour (ovulation) ; la phase lutéinique occupe les 14 derniers jours."
+          "explanation": "La phase lutéinique dure environ 14 jours : l'ovulation a lieu vers le 32 − 14 = 18e jour."
         },
         {
           "id": "premiere_a1_svt_l04_cycles_sexuels_femme_p01_relier",

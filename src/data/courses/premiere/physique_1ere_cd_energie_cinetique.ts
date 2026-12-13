@@ -112,14 +112,10 @@ export const PHYSIQUE_1ERE_CD_L07_ENERGIE_CINETIQUE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_physique_l07_energie_cinetique_p01_q4",
             "type": "fill_words",
-            "prompt": "Une bille de 250 g qui roule à 2 m/s a une énergie cinétique de ___ J.",
-            "options": [
-              "0,5",
-              "1",
-              "0,25"
-            ],
+            "prompt": "Une bille de 400 g qui roule à 3 m/s a une énergie cinétique de ___ J.",
+            "options": ["1,8","3,6","0,6"],
             "correctAnswerIndex": 0,
-            "explanation": "Ec = ½ × 0,25 × 2² = 0,5 J."
+            "explanation": "Ec = ½ × 0,4 × 3² = 1,8 J."
           }
         },
         {
@@ -237,14 +233,10 @@ export const PHYSIQUE_1ERE_CD_L07_ENERGIE_CINETIQUE: CurriculumChapter = {
         {
           "id": "premiere_c_physique_l07_energie_cinetique_p01_q4",
           "type": "fill_words",
-          "prompt": "Une bille de 250 g qui roule à 2 m/s a une énergie cinétique de ___ J.",
-          "options": [
-            "0,5",
-            "1",
-            "0,25"
-          ],
+          "prompt": "Une bille de 400 g qui roule à 3 m/s a une énergie cinétique de ___ J.",
+          "options": ["1,8","3,6","0,6"],
           "correctAnswerIndex": 0,
-          "explanation": "Ec = ½ × 0,25 × 2² = 0,5 J."
+          "explanation": "Ec = ½ × 0,4 × 3² = 1,8 J."
         },
         {
           "id": "premiere_c_physique_l07_energie_cinetique_p01_q5",
@@ -692,15 +684,10 @@ export const PHYSIQUE_1ERE_CD_L07_ENERGIE_CINETIQUE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_physique_l07_energie_cinetique_p03_q4",
             "type": "mcq",
-            "prompt": "Pour $J_\\Delta = 6 \\times 10^{-1}$ kg·m² et $\\omega = 0{,}5$ rad/s, l’énergie cinétique de rotation vaut :",
-            "options": [
-              "$0{,}15$ J",
-              "$7{,}5 \\times 10^{-2}$ J",
-              "$0{,}3$ J",
-              "$1{,}5 \\times 10^{-2}$ J"
-            ],
+            "prompt": "Pour $J_\\Delta = 0{,}2$ kg·m² et $\\omega = 3$ rad/s, l’énergie cinétique de rotation vaut :",
+            "options": ["$0{,}3$ J","$0{,}9$ J","$1{,}8$ J","$0{,}6$ J"],
             "correctAnswerIndex": 1,
-            "explanation": "$E_c = \\frac{1}{2} \\times 0{,}6 \\times (0{,}5)^2 = 0{,}3 \\times 0{,}25 = 7{,}5 \\times 10^{-2}$ J."
+            "explanation": "$E_c = \\frac{1}{2} \\times 0{,}2 \\times 3^2 = 0{,}1 \\times 9 = 0{,}9$ J."
           }
         },
         {
@@ -817,15 +804,10 @@ export const PHYSIQUE_1ERE_CD_L07_ENERGIE_CINETIQUE: CurriculumChapter = {
         {
           "id": "premiere_c_physique_l07_energie_cinetique_p03_q4",
           "type": "mcq",
-          "prompt": "Pour $J_\\Delta = 6 \\times 10^{-1}$ kg·m² et $\\omega = 0{,}5$ rad/s, l’énergie cinétique de rotation vaut :",
-          "options": [
-            "$0{,}15$ J",
-            "$7{,}5 \\times 10^{-2}$ J",
-            "$0{,}3$ J",
-            "$1{,}5 \\times 10^{-2}$ J"
-          ],
+          "prompt": "Pour $J_\\Delta = 0{,}2$ kg·m² et $\\omega = 3$ rad/s, l’énergie cinétique de rotation vaut :",
+          "options": ["$0{,}3$ J","$0{,}9$ J","$1{,}8$ J","$0{,}6$ J"],
           "correctAnswerIndex": 1,
-          "explanation": "$E_c = \\frac{1}{2} \\times 0{,}6 \\times (0{,}5)^2 = 0{,}3 \\times 0{,}25 = 7{,}5 \\times 10^{-2}$ J."
+          "explanation": "$E_c = \\frac{1}{2} \\times 0{,}2 \\times 3^2 = 0{,}1 \\times 9 = 0{,}9$ J."
         },
         {
           "id": "premiere_c_physique_l07_energie_cinetique_p03_q5",

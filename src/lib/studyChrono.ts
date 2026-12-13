@@ -4,8 +4,9 @@
  * - Compte seulement pendant une mini-leçon / un test, appli visible, et si l'élève a touché l'écran
  *   dans les 2 dernières minutes (sinon il est en pause automatique). Jamais affiché pendant la leçon,
  *   jamais bloquant : il sert aux statistiques (minutes par jour) et à la suggestion de pause.
- * - Après 45 min de travail continu, ou quand les erreurs s'accumulent d'un coup tard le soir,
- *   KONAN propose « Pause 5 min » / « Je continue » (rien n'est imposé).
+ * - Au bout du bloc de travail du rythme (25 min ou 50 min), la pause est OBLIGATOIRE (2026-12-13) :
+ *   elle commence à la fin de la mini-leçon en cours. Erreurs en série tard le soir : simple proposition
+ *   « Pause 5 min » / « Je continue ».
  * - Plus de 5 min sans travailler = une vraie pause : le compteur de travail continu repart de zéro.
  */
 import { localYmd } from './curriculum/reviewMemory';
@@ -56,6 +57,9 @@ interface ChronoStore {
   cont: number; // secondes de travail continu
   lastAt: number; // dernier instant compté (ms)
   nextNudge: number; // seuil de travail continu pour la prochaine suggestion
+  /** Pause en cours : fin (ms) et durée (min), gardées si l'appli est fermée puis rouverte. */
+  pauseEnd?: number;
+  pauseLen?: number;
 }
 
 const KEY = (uid: string) => `konan_v2_studytime_${uid}`;
@@ -73,7 +77,16 @@ let listening = false;
 function read(): ChronoStore {
   try {
     const p = JSON.parse(localStorage.getItem(KEY(uid)) || 'null');
-    if (p && typeof p.days === 'object') return { days: p.days, subj: p.subj && typeof p.subj === 'object' ? p.subj : {}, cont: Number(p.cont) || 0, lastAt: Number(p.lastAt) || 0, nextNudge: Number(p.nextNudge) || workSec };
+    if (p && typeof p.days === 'object') {
+      return {
+        days: p.days,
+        subj: p.subj && typeof p.subj === 'object' ? p.subj : {},
+        cont: Number(p.cont) || 0,
+        lastAt: Number(p.lastAt) || 0,
+        nextNudge: Number(p.nextNudge) || workSec,
+        ...(Number(p.pauseEnd) > 0 ? { pauseEnd: Number(p.pauseEnd), pauseLen: Number(p.pauseLen) || 5 } : {}),
+      };
+    }
   } catch {
     // illisible
   }
@@ -87,8 +100,14 @@ function write(s: ChronoStore): void {
   try { localStorage.setItem(KEY(uid), JSON.stringify(s)); } catch { /* stockage plein */ }
 }
 
+/**
+ * `mandatory` (fondateur, 2026-12-13 : « bosser 50 min / pause 10, est-ce que c'est vraiment fait ? ») :
+ * la pause du rythme (25/5, 50/10) est OBLIGATOIRE, l'élève ne peut plus la sauter. La suggestion
+ * « erreurs en série tard le soir » reste une simple proposition.
+ */
 function emit(reason: BreakReason, minutes: number): void {
-  try { window.dispatchEvent(new CustomEvent(BREAK_EVENT, { detail: { reason, minutes, pause: pauseMinutes, method: rhythmMethod } })); } catch { /* pas de fenêtre */ }
+  const mandatory = reason === 'long' && rhythmMethod !== null;
+  try { window.dispatchEvent(new CustomEvent(BREAK_EVENT, { detail: { reason, minutes, pause: pauseMinutes, method: rhythmMethod, mandatory } })); } catch { /* pas de fenêtre */ }
 }
 
 const markInput = () => { lastInput = Date.now(); };
@@ -103,6 +122,7 @@ function ensureListening(): void {
 export function tickChrono(now = Date.now(), visible = true): void {
   if (!sources.size || !visible || now < pausedUntil || now - lastInput > IDLE_MS) return;
   const s = read();
+  if (s.pauseEnd && now < s.pauseEnd) { pausedUntil = s.pauseEnd; return; } // pause commencée avant de rouvrir l'appli
   if (s.lastAt && now - s.lastAt > NATURAL_BREAK_MS) {
     s.cont = 0;
     s.nextNudge = workSec;
@@ -179,11 +199,26 @@ export function takeStudyBreak(minutes = 5, now = Date.now()): void {
   const s = read();
   s.cont = 0;
   s.nextNudge = workSec;
+  s.pauseEnd = pausedUntil;
+  s.pauseLen = minutes;
   write(s);
 }
 export function endStudyBreak(): void {
   pausedUntil = 0;
   lastInput = Date.now();
+  const s = read();
+  if (s.pauseEnd) {
+    delete s.pauseEnd;
+    delete s.pauseLen;
+    write(s);
+  }
+}
+
+/** Pause encore en cours (appli rouverte pendant la pause) : secondes restantes et durée, sinon null. */
+export function currentStudyBreak(userId?: string, now = Date.now()): { leftSec: number; minutes: number } | null {
+  const s = userId ? readFor(userId) : read();
+  if (!s.pauseEnd || now >= s.pauseEnd) return null;
+  return { leftSec: Math.ceil((s.pauseEnd - now) / 1000), minutes: s.pauseLen || 5 };
 }
 
 /** Minutes de travail réel : aujourd'hui et les 7 derniers jours (aujourd'hui en dernier). */

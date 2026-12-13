@@ -1344,16 +1344,11 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             exercise: {
               id: 'lmd_entd_l1_stat_ch2_p3_q1',
               type: 'mcq',
-              prompt: 'Quelle proportion exacte des observations d’une série statistique est toujours comprise à l’intérieur du **rectangle central** $[Q_1 ; Q_3]$ d’une boîte à moustaches ?',
-              options: [
-                '$25\\%$',
-                '$50\\%$',
-                '$75\\%$',
-                '$95\\%$',
-              ],
-              correctAnswerIndex: 1,
+              prompt: "Une série compte $240$ salaires. Environ combien de salaires sont inférieurs ou égaux au troisième quartile $Q_3$ ?",
+              options: ["$60$","$120$","$180$","$240$"],
+              correctAnswerIndex: 2,
               explanation:
-                '$Q_1$ marque la barre des $25\\%$ et $Q_3$ celle des $75\\%$ : entre $Q_1$ et $Q_3$ se situent donc exactement $75\\% - 25\\% = 50\\%$ des observations.',
+                "$Q_3$ laisse $75\\%$ des observations en dessous : $0{,}75 \\times 240 = 180$ salaires. ($120$ correspond à la médiane, $60$ à $Q_1$.)",
             },
           },
           {
@@ -2589,16 +2584,11 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             exercise: {
               id: 'lmd_entd_l1_stat_ch4_p1_q4',
               type: 'mcq',
-              prompt: 'Dans un tableau de contingence portant sur $n = 200$ individus, la ligne 1 totalise $n_{1\\bullet} = 80$ et la colonne 2 totalise $n_{\\bullet 2} = 50$. Quel devrait être l’effectif théorique $e_{12}$ dans la case $(1, 2)$ sous hypothèse d’**indépendance** ?',
-              options: [
-                '$15$',
-                '$20$',
-                '$25$',
-                '$40$',
-              ],
+              prompt: "Dans un tableau de contingence portant sur $n = 300$ individus, la ligne 1 totalise $n_{1\\bullet} = 120$ et la colonne 2 totalise $n_{\\bullet 2} = 75$. Quel devrait être l’effectif théorique $e_{12}$ dans la case $(1, 2)$ sous hypothèse d’**indépendance** ?",
+              options: ["$25$","$30$","$45$","$40$"],
               correctAnswerIndex: 1,
               explanation:
-                'Sous indépendance, $e_{12} = \\frac{n_{1\\bullet} \\times n_{\\bullet 2}}{n} = \\frac{80 \\times 50}{200} = \\frac{4\\,000}{200} = 20$.',
+                "Sous indépendance, $e_{12} = \\frac{n_{1\\bullet} \\times n_{\\bullet 2}}{n} = \\frac{120 \\times 75}{300} = \\frac{9\\,000}{300} = 30$.",
             },
           },
           {
@@ -2803,16 +2793,11 @@ export const STAT_DESCRIPTIVE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             exercise: {
               id: 'lmd_entd_l1_stat_ch4_p2_q4',
               type: 'mcq',
-              prompt: 'Si tous les couples observés $(x_i, y_i)$ vérifient exactement la relation $y_i = -3x_i + 15$ (avec $\\sigma_X > 0$), que vaut le coefficient de corrélation linéaire $r(X, Y)$ ?',
-              options: [
-                '$-3$',
-                '$-1$',
-                '$+1$',
-                '$0$',
-              ],
-              correctAnswerIndex: 1,
+              prompt: "Une série double vérifie $\\mathrm{Cov}(X, Y) = 6$, $\\sigma_X = 2$ et $\\sigma_Y = 5$. Que vaut le coefficient de corrélation linéaire $r(X, Y)$ ?",
+              options: ["$0{,}6$","$6$","$0{,}3$","$1{,}2$"],
+              correctAnswerIndex: 0,
               explanation:
-                'Tous les points sont parfaitement alignés sur une droite de pente strictement négative ($a = -3 < 0$), donc $r(X, Y) = -1$ (quelle que soit la valeur numérique de la pente, seul son signe détermine $+1$ ou $-1$ !).',
+                "$r = \\frac{\\mathrm{Cov}(X, Y)}{\\sigma_X \\sigma_Y} = \\frac{6}{2 \\times 5} = 0{,}6$ : liaison linéaire croissante modérée ($0{,}3 \\le |r| < 0{,}7$). Un $r$ supérieur à $1$ est impossible.",
             },
           },
           {

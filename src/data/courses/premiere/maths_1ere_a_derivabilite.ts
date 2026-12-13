@@ -387,15 +387,10 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p02_q5",
             "type": "mcq",
-            "prompt": "Quelle est la dérivée de la fonction $x \\mapsto -120x$ sur $\\mathbb{R}$ ?",
-            "options": [
-              "$x \\mapsto 0$",
-              "$x \\mapsto -120x$",
-              "$x \\mapsto 120$",
-              "$x \\mapsto -120$"
-            ],
+            "prompt": "Quelle est la dérivée de la fonction $x \\mapsto 75x$ sur $\\mathbb{R}$ ?",
+            "options": ["$x \\mapsto 0$","$x \\mapsto 75x$","$x \\mapsto -75$","$x \\mapsto 75$"],
             "correctAnswerIndex": 3,
-            "explanation": "La dérivée de $x \\mapsto ax + b$ est $a$ : ici la dérivée est la constante $-120$."
+            "explanation": "La dérivée de $x \\mapsto ax + b$ est $a$ : ici la dérivée est la constante $75$."
           }
         },
         {
@@ -493,15 +488,10 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p02_q5",
           "type": "mcq",
-          "prompt": "Quelle est la dérivée de la fonction $x \\mapsto -120x$ sur $\\mathbb{R}$ ?",
-          "options": [
-            "$x \\mapsto 0$",
-            "$x \\mapsto -120x$",
-            "$x \\mapsto 120$",
-            "$x \\mapsto -120$"
-          ],
+          "prompt": "Quelle est la dérivée de la fonction $x \\mapsto 75x$ sur $\\mathbb{R}$ ?",
+          "options": ["$x \\mapsto 0$","$x \\mapsto 75x$","$x \\mapsto -75$","$x \\mapsto 75$"],
           "correctAnswerIndex": 3,
-          "explanation": "La dérivée de $x \\mapsto ax + b$ est $a$ : ici la dérivée est la constante $-120$."
+          "explanation": "La dérivée de $x \\mapsto ax + b$ est $a$ : ici la dérivée est la constante $75$."
         },
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p02_q6",
@@ -868,10 +858,10 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p04_q3",
             "type": "fill_words",
-            "prompt": "Pour $f(x) = -x^3 + 1$, on a $f'(1) =$ ___.",
-            "options": ["$-3$","$3$","$0$"],
+            "prompt": "Pour $f(x) = -x^3 + 1$, on a $f'(2) =$ ___.",
+            "options": ["$-12$","$12$","$-6$"],
             "correctAnswerIndex": 0,
-            "explanation": "$f'(x) = -3x^2$, donc $f'(1) = -3$."
+            "explanation": "$f'(x) = -3x^2$, donc $f'(2) = -3 \\times 4 = -12$."
           }
         },
         {
@@ -990,10 +980,10 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p04_q3",
           "type": "fill_words",
-          "prompt": "Pour $f(x) = -x^3 + 1$, on a $f'(1) =$ ___.",
-          "options": ["$-3$","$3$","$0$"],
+          "prompt": "Pour $f(x) = -x^3 + 1$, on a $f'(2) =$ ___.",
+          "options": ["$-12$","$12$","$-6$"],
           "correctAnswerIndex": 0,
-          "explanation": "$f'(x) = -3x^2$, donc $f'(1) = -3$."
+          "explanation": "$f'(x) = -3x^2$, donc $f'(2) = -3 \\times 4 = -12$."
         },
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p04_q4",
@@ -1342,15 +1332,10 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p06_q1",
             "type": "mcq",
-            "prompt": "Quelles sont les deux conditions pour qu'une fonction dérivable admette un extremum relatif en $x_0$ ?",
-            "options": [
-              "$f$ s'annule en $x_0$ et change de signe",
-              "$f'$ s'annule en $x_0$ et change de signe",
-              "$f'$ est positive partout",
-              "$f(x_0) = 0$ seulement"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "La propriété porte sur la dérivée : elle doit s'annuler en $x_0$ et changer de signe."
+            "prompt": "La dérivée d'une fonction $f$ s'annule en $2$ en passant du positif au négatif. Que peut-on dire de $f$ en $2$ ?",
+            "options": ["$f$ admet un maximum relatif en $2$","$f$ admet un minimum relatif en $2$","$f$ n'a pas d'extremum en $2$","$f(2) = 0$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$f'$ s'annule en $2$ et change de signe : c'est un extremum relatif. Comme $f'$ passe du positif au négatif, $f$ croît puis décroît : c'est un maximum."
           }
         },
         {
@@ -1432,15 +1417,10 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p06_q6",
             "type": "mcq",
-            "prompt": "Sur $[-3 ; 4]$, la dérivée d'une fonction $g$ s'annule en $-1$ en passant du négatif au positif, et s'annule en $1$ sans changer de signe. En quel point $g$ admet-elle un extremum relatif ?",
-            "options": [
-              "En $1$",
-              "En $-1$",
-              "En $4$",
-              "En aucun point"
-            ],
+            "prompt": "Sur $[-4 ; 5]$, la dérivée d'une fonction $g$ s'annule en $0$ sans changer de signe, et s'annule en $3$ en passant du positif au négatif. En quel point $g$ admet-elle un extremum relatif ?",
+            "options": ["En $0$","En $3$","En $5$","En aucun point"],
             "correctAnswerIndex": 1,
-            "explanation": "En $-1$, la dérivée s'annule et change de signe ; en $1$, elle s'annule sans changer de signe."
+            "explanation": "En $3$, la dérivée s'annule et change de signe ; en $0$, elle s'annule sans changer de signe."
           }
         },
         {
@@ -1480,15 +1460,10 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p06_q1",
           "type": "mcq",
-          "prompt": "Quelles sont les deux conditions pour qu'une fonction dérivable admette un extremum relatif en $x_0$ ?",
-          "options": [
-            "$f$ s'annule en $x_0$ et change de signe",
-            "$f'$ s'annule en $x_0$ et change de signe",
-            "$f'$ est positive partout",
-            "$f(x_0) = 0$ seulement"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "La propriété porte sur la dérivée : elle doit s'annuler en $x_0$ et changer de signe."
+          "prompt": "La dérivée d'une fonction $f$ s'annule en $2$ en passant du positif au négatif. Que peut-on dire de $f$ en $2$ ?",
+          "options": ["$f$ admet un maximum relatif en $2$","$f$ admet un minimum relatif en $2$","$f$ n'a pas d'extremum en $2$","$f(2) = 0$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$f'$ s'annule en $2$ et change de signe : c'est un extremum relatif. Comme $f'$ passe du positif au négatif, $f$ croît puis décroît : c'est un maximum."
         },
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p06_q2",
@@ -1530,15 +1505,10 @@ export const MATHS_1ERE_A_L04_DERIVABILITE: CurriculumChapter = {
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p06_q6",
           "type": "mcq",
-          "prompt": "Sur $[-3 ; 4]$, la dérivée d'une fonction $g$ s'annule en $-1$ en passant du négatif au positif, et s'annule en $1$ sans changer de signe. En quel point $g$ admet-elle un extremum relatif ?",
-          "options": [
-            "En $1$",
-            "En $-1$",
-            "En $4$",
-            "En aucun point"
-          ],
+          "prompt": "Sur $[-4 ; 5]$, la dérivée d'une fonction $g$ s'annule en $0$ sans changer de signe, et s'annule en $3$ en passant du positif au négatif. En quel point $g$ admet-elle un extremum relatif ?",
+          "options": ["En $0$","En $3$","En $5$","En aucun point"],
           "correctAnswerIndex": 1,
-          "explanation": "En $-1$, la dérivée s'annule et change de signe ; en $1$, elle s'annule sans changer de signe."
+          "explanation": "En $3$, la dérivée s'annule et change de signe ; en $0$, elle s'annule sans changer de signe."
         },
         {
           "id": "premiere_a1_maths_numerique_l04_derivabilite_etude_fonctions_p06_relier",

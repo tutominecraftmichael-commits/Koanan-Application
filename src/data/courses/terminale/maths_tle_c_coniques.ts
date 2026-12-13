@@ -919,15 +919,10 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l07_coniques_p04_q5",
             "type": "mcq",
-            "prompt": "Quelle hyperbole de centre $O$ a pour directrice $(D) : x = \\frac{9}{5}$ ?",
-            "options": [
-              "$\\frac{x^2}{16} - \\frac{y^2}{9} = 1$",
-              "$\\frac{x^2}{9} - \\frac{y^2}{4} = 1$",
-              "$\\frac{y^2}{16} - \\frac{x^2}{9} = 1$",
-              "$\\frac{x^2}{9} - \\frac{y^2}{16} = 1$"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "Pour $\\frac{x^2}{9} - \\frac{y^2}{16} = 1$, on a $a = 3$, $b = 4$, $c = 5$ et la directrice est $x = \\frac{a^2}{c} = \\frac{9}{5}$."
+            "prompt": "Quelle hyperbole de centre $O$ et de foyer $F(5 ; 0)$ a pour directrice $(D) : x = \\frac{16}{5}$ ?",
+            "options": ["$\\frac{x^2}{16} - \\frac{y^2}{9} = 1$","$\\frac{x^2}{9} - \\frac{y^2}{16} = 1$","$\\frac{x^2}{16} - \\frac{y^2}{25} = 1$","$\\frac{y^2}{16} - \\frac{x^2}{9} = 1$"],
+            "correctAnswerIndex": 0,
+            "explanation": "$c = 5$ et $\\frac{a^2}{c} = \\frac{16}{5}$ donnent $a^2 = 16$, puis $b^2 = c^2 - a^2 = 25 - 16 = 9$ : $\\frac{x^2}{16} - \\frac{y^2}{9} = 1$."
           }
         },
         {
@@ -1025,15 +1020,10 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_geometrie_l07_coniques_p04_q5",
           "type": "mcq",
-          "prompt": "Quelle hyperbole de centre $O$ a pour directrice $(D) : x = \\frac{9}{5}$ ?",
-          "options": [
-            "$\\frac{x^2}{16} - \\frac{y^2}{9} = 1$",
-            "$\\frac{x^2}{9} - \\frac{y^2}{4} = 1$",
-            "$\\frac{y^2}{16} - \\frac{x^2}{9} = 1$",
-            "$\\frac{x^2}{9} - \\frac{y^2}{16} = 1$"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "Pour $\\frac{x^2}{9} - \\frac{y^2}{16} = 1$, on a $a = 3$, $b = 4$, $c = 5$ et la directrice est $x = \\frac{a^2}{c} = \\frac{9}{5}$."
+          "prompt": "Quelle hyperbole de centre $O$ et de foyer $F(5 ; 0)$ a pour directrice $(D) : x = \\frac{16}{5}$ ?",
+          "options": ["$\\frac{x^2}{16} - \\frac{y^2}{9} = 1$","$\\frac{x^2}{9} - \\frac{y^2}{16} = 1$","$\\frac{x^2}{16} - \\frac{y^2}{25} = 1$","$\\frac{y^2}{16} - \\frac{x^2}{9} = 1$"],
+          "correctAnswerIndex": 0,
+          "explanation": "$c = 5$ et $\\frac{a^2}{c} = \\frac{16}{5}$ donnent $a^2 = 16$, puis $b^2 = c^2 - a^2 = 25 - 16 = 9$ : $\\frac{x^2}{16} - \\frac{y^2}{9} = 1$."
         },
         {
           "id": "terminale_c_maths_geometrie_l07_coniques_p04_q6",
@@ -1109,10 +1099,10 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l07_coniques_p05_q1",
             "type": "fill_words",
-            "prompt": "La parabole $y^2 = 2ax$, avec $a > 0$, a pour foyer ___.",
-            "options": ["$F(\\frac{a}{2} ; 0)$","$F(0 ; \\frac{a}{2})$","$F(-\\frac{a}{2} ; 0)$","$F(a ; 0)$"],
+            "prompt": "La parabole $y^2 = 6x$ a pour foyer ___.",
+            "options": ["$F(\\frac{3}{2} ; 0)$","$F(3 ; 0)$","$F(0 ; \\frac{3}{2})$","$F(-\\frac{3}{2} ; 0)$"],
             "correctAnswerIndex": 0,
-            "explanation": "$y^2 = 2px$ avec $p = a$ : le foyer est $F(\\frac{p}{2} ; 0)$."
+            "explanation": "$y^2 = 2ax$ avec $2a = 6$, donc $a = 3$ : le foyer est $F(\\frac{a}{2} ; 0) = F(\\frac{3}{2} ; 0)$."
           }
         },
         {
@@ -1248,10 +1238,10 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_geometrie_l07_coniques_p05_q1",
           "type": "fill_words",
-          "prompt": "La parabole $y^2 = 2ax$, avec $a > 0$, a pour foyer ___.",
-          "options": ["$F(\\frac{a}{2} ; 0)$","$F(0 ; \\frac{a}{2})$","$F(-\\frac{a}{2} ; 0)$","$F(a ; 0)$"],
+          "prompt": "La parabole $y^2 = 6x$ a pour foyer ___.",
+          "options": ["$F(\\frac{3}{2} ; 0)$","$F(3 ; 0)$","$F(0 ; \\frac{3}{2})$","$F(-\\frac{3}{2} ; 0)$"],
           "correctAnswerIndex": 0,
-          "explanation": "$y^2 = 2px$ avec $p = a$ : le foyer est $F(\\frac{p}{2} ; 0)$."
+          "explanation": "$y^2 = 2ax$ avec $2a = 6$, donc $a = 3$ : le foyer est $F(\\frac{a}{2} ; 0) = F(\\frac{3}{2} ; 0)$."
         },
         {
           "id": "terminale_c_maths_geometrie_l07_coniques_p05_q2",
@@ -1428,10 +1418,10 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l07_coniques_p06_q4",
             "type": "fill_words",
-            "prompt": "Le centre de l'ellipse $\\frac{(x + 1)^2}{4} + \\frac{y^2}{3} = 1$ est ___.",
-            "options": ["$\\Omega(-1 ; 0)$","$\\Omega(1 ; 0)$","$O(0 ; 0)$","$\\Omega(0 ; -1)$"],
+            "prompt": "Le centre de l'ellipse $\\frac{(x - 2)^2}{9} + \\frac{(y + 3)^2}{4} = 1$ est ___.",
+            "options": ["$\\Omega(2 ; -3)$","$\\Omega(-2 ; 3)$","$O(0 ; 0)$","$\\Omega(3 ; 2)$"],
             "correctAnswerIndex": 0,
-            "explanation": "$(x + 1)^2 = (x - (-1))^2$ : le centre a pour abscisse $-1$ et pour ordonnée $0$."
+            "explanation": "$(x - 2)^2$ donne $x_0 = 2$ et $(y + 3)^2 = (y - (-3))^2$ donne $y_0 = -3$."
           }
         },
         {
@@ -1460,15 +1450,10 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l07_coniques_p06_q6",
             "type": "mcq",
-            "prompt": "L'ellipse de la piscine a un demi-grand axe $a = 2$ à l'échelle $\\frac{1}{100}$. Quelle est la longueur réelle correspondante ?",
-            "options": [
-              "$2$ unités",
-              "$20$ unités",
-              "$200$ unités",
-              "$0,02$ unité"
-            ],
+            "prompt": "Sur un plan à l'échelle $\\frac{1}{50}$, l'ellipse d'un bassin a un demi-grand axe $a = 3{,}5$. Quelle est la longueur réelle correspondante ?",
+            "options": ["$3{,}5$ unités","$70$ unités","$175$ unités","$0{,}07$ unité"],
             "correctAnswerIndex": 2,
-            "explanation": "À l'échelle $\\frac{1}{100}$, une unité du plan vaut $100$ unités réelles : $2 \\times 100 = 200$ unités."
+            "explanation": "À l'échelle $\\frac{1}{50}$, une unité du plan vaut $50$ unités réelles : $3{,}5 \\times 50 = 175$ unités."
           }
         },
         {
@@ -1542,10 +1527,10 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_geometrie_l07_coniques_p06_q4",
           "type": "fill_words",
-          "prompt": "Le centre de l'ellipse $\\frac{(x + 1)^2}{4} + \\frac{y^2}{3} = 1$ est ___.",
-          "options": ["$\\Omega(-1 ; 0)$","$\\Omega(1 ; 0)$","$O(0 ; 0)$","$\\Omega(0 ; -1)$"],
+          "prompt": "Le centre de l'ellipse $\\frac{(x - 2)^2}{9} + \\frac{(y + 3)^2}{4} = 1$ est ___.",
+          "options": ["$\\Omega(2 ; -3)$","$\\Omega(-2 ; 3)$","$O(0 ; 0)$","$\\Omega(3 ; 2)$"],
           "correctAnswerIndex": 0,
-          "explanation": "$(x + 1)^2 = (x - (-1))^2$ : le centre a pour abscisse $-1$ et pour ordonnée $0$."
+          "explanation": "$(x - 2)^2$ donne $x_0 = 2$ et $(y + 3)^2 = (y - (-3))^2$ donne $y_0 = -3$."
         },
         {
           "id": "terminale_c_maths_geometrie_l07_coniques_p06_q5",
@@ -1558,15 +1543,10 @@ export const MATHS_TLE_C_L07_CONIQUES: CurriculumChapter = {
         {
           "id": "terminale_c_maths_geometrie_l07_coniques_p06_q6",
           "type": "mcq",
-          "prompt": "L'ellipse de la piscine a un demi-grand axe $a = 2$ à l'échelle $\\frac{1}{100}$. Quelle est la longueur réelle correspondante ?",
-          "options": [
-            "$2$ unités",
-            "$20$ unités",
-            "$200$ unités",
-            "$0,02$ unité"
-          ],
+          "prompt": "Sur un plan à l'échelle $\\frac{1}{50}$, l'ellipse d'un bassin a un demi-grand axe $a = 3{,}5$. Quelle est la longueur réelle correspondante ?",
+          "options": ["$3{,}5$ unités","$70$ unités","$175$ unités","$0{,}07$ unité"],
           "correctAnswerIndex": 2,
-          "explanation": "À l'échelle $\\frac{1}{100}$, une unité du plan vaut $100$ unités réelles : $2 \\times 100 = 200$ unités."
+          "explanation": "À l'échelle $\\frac{1}{50}$, une unité du plan vaut $50$ unités réelles : $3{,}5 \\times 50 = 175$ unités."
         },
         {
           "id": "terminale_c_maths_geometrie_l07_coniques_p06_relier",

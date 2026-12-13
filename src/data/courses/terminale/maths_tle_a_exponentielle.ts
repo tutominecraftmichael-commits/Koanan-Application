@@ -144,15 +144,10 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p01_q6",
             "type": "mcq",
-            "prompt": "Que vaut $D = e^{-\\ln 2}$ ?",
-            "options": [
-              "$2$",
-              "$1$",
-              "$\\frac{1}{2}$",
-              "$-2$"
-            ],
+            "prompt": "Que vaut $e^{-\\ln 5}$ ?",
+            "options": ["$5$","$1$","$\\frac{1}{5}$","$-5$"],
             "correctAnswerIndex": 2,
-            "explanation": "$e^{-\\ln 2} = e^{\\ln\\left(\\frac{1}{2}\\right)} = \\frac{1}{2}$."
+            "explanation": "$-\\ln 5 = \\ln\\left(\\frac{1}{5}\\right)$, donc $e^{-\\ln 5} = e^{\\ln\\left(\\frac{1}{5}\\right)} = \\frac{1}{5}$."
           }
         },
         {
@@ -242,15 +237,10 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p01_q6",
           "type": "mcq",
-          "prompt": "Que vaut $D = e^{-\\ln 2}$ ?",
-          "options": [
-            "$2$",
-            "$1$",
-            "$\\frac{1}{2}$",
-            "$-2$"
-          ],
+          "prompt": "Que vaut $e^{-\\ln 5}$ ?",
+          "options": ["$5$","$1$","$\\frac{1}{5}$","$-5$"],
           "correctAnswerIndex": 2,
-          "explanation": "$e^{-\\ln 2} = e^{\\ln\\left(\\frac{1}{2}\\right)} = \\frac{1}{2}$."
+          "explanation": "$-\\ln 5 = \\ln\\left(\\frac{1}{5}\\right)$, donc $e^{-\\ln 5} = e^{\\ln\\left(\\frac{1}{5}\\right)} = \\frac{1}{5}$."
         },
         {
           "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p01_relier",
@@ -986,15 +976,10 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p04_q7",
             "type": "mcq",
-            "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $e^{2x} - 5 e^x + 6 \\geq 0$ ?",
-            "options": [
-              "$[\\ln 2 ; \\ln 3]$",
-              "$]-\\infty ; 2] \\cup [3 ; +\\infty[$",
-              "$]-\\infty ; \\ln 2] \\cup [\\ln 3 ; +\\infty[$",
-              "$[2 ; 3]$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "$e^x \\leq 2$ équivaut à $x \\leq \\ln 2$ et $e^x \\geq 3$ équivaut à $x \\geq \\ln 3$ : $S_{\\mathbb{R}} = ]-\\infty ; \\ln 2] \\cup [\\ln 3 ; +\\infty[$."
+            "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $e^{2x} - 4 e^x + 3 \\leq 0$ ?",
+            "options": ["$[0 ; \\ln 3]$","$[1 ; 3]$","$]-\\infty ; 0] \\cup [\\ln 3 ; +\\infty[$","$[e ; e^3]$"],
+            "correctAnswerIndex": 0,
+            "explanation": "On pose $X = e^x > 0$ : $X^2 - 4X + 3 = (X - 1)(X - 3) \\leq 0$ pour $1 \\leq X \\leq 3$. Donc $1 \\leq e^x \\leq 3$, soit $0 \\leq x \\leq \\ln 3$ : $S_{\\mathbb{R}} = [0 ; \\ln 3]$."
           }
         },
         {
@@ -1097,15 +1082,10 @@ export const MATHS_TLE_A_L04_EXPONENTIELLE: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p04_q7",
           "type": "mcq",
-          "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $e^{2x} - 5 e^x + 6 \\geq 0$ ?",
-          "options": [
-            "$[\\ln 2 ; \\ln 3]$",
-            "$]-\\infty ; 2] \\cup [3 ; +\\infty[$",
-            "$]-\\infty ; \\ln 2] \\cup [\\ln 3 ; +\\infty[$",
-            "$[2 ; 3]$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "$e^x \\leq 2$ équivaut à $x \\leq \\ln 2$ et $e^x \\geq 3$ équivaut à $x \\geq \\ln 3$ : $S_{\\mathbb{R}} = ]-\\infty ; \\ln 2] \\cup [\\ln 3 ; +\\infty[$."
+          "prompt": "Quel est l'ensemble des solutions dans $\\mathbb{R}$ de $e^{2x} - 4 e^x + 3 \\leq 0$ ?",
+          "options": ["$[0 ; \\ln 3]$","$[1 ; 3]$","$]-\\infty ; 0] \\cup [\\ln 3 ; +\\infty[$","$[e ; e^3]$"],
+          "correctAnswerIndex": 0,
+          "explanation": "On pose $X = e^x > 0$ : $X^2 - 4X + 3 = (X - 1)(X - 3) \\leq 0$ pour $1 \\leq X \\leq 3$. Donc $1 \\leq e^x \\leq 3$, soit $0 \\leq x \\leq \\ln 3$ : $S_{\\mathbb{R}} = [0 ; \\ln 3]$."
         },
         {
           "id": "terminale_a1_maths_numerique_l04_fonction_exponentielle_p04_relier",

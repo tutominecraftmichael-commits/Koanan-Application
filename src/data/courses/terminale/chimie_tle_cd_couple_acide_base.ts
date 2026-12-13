@@ -623,15 +623,10 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_chimie_l09_couple_acide_base_p03_q1",
             "type": "mcq",
-            "prompt": "On mélange 10 mL d'acide éthanoïque à 10⁻¹ mol/L et 40 mL d'éthanoate de sodium à 10⁻¹ mol/L. Dans le mélange, la concentration des ions éthanoate vaut :",
-            "options": [
-              "$8 \\times 10^{-2}$ mol/L",
-              "$10^{-1}$ mol/L",
-              "$2 \\times 10^{-3}$ mol/L",
-              "$4 \\times 10^{-2}$ mol/L"
-            ],
+            "prompt": "On mélange 30 mL d'acide éthanoïque à 10⁻¹ mol/L et 20 mL d'éthanoate de sodium à 10⁻¹ mol/L. Dans le mélange, la concentration des ions éthanoate vaut :",
+            "options": ["$4 \\times 10^{-2}$ mol/L","$6 \\times 10^{-2}$ mol/L","$10^{-1}$ mol/L","$2 \\times 10^{-3}$ mol/L"],
             "correctAnswerIndex": 0,
-            "explanation": "[CH₃COO⁻] ≈ [Na⁺] = CbVb/(Va + Vb) = 10⁻¹ × 40 / 50 = 8 × 10⁻² mol/L."
+            "explanation": "[CH₃COO⁻] ≈ [Na⁺] = CbVb/(Va + Vb) = 10⁻¹ × 20 / 50 = 4 × 10⁻² mol/L ; 6 × 10⁻² mol/L est la concentration de l'acide."
           }
         },
         {
@@ -772,15 +767,10 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
         {
           "id": "terminale_c_chimie_l09_couple_acide_base_p03_q1",
           "type": "mcq",
-          "prompt": "On mélange 10 mL d'acide éthanoïque à 10⁻¹ mol/L et 40 mL d'éthanoate de sodium à 10⁻¹ mol/L. Dans le mélange, la concentration des ions éthanoate vaut :",
-          "options": [
-            "$8 \\times 10^{-2}$ mol/L",
-            "$10^{-1}$ mol/L",
-            "$2 \\times 10^{-3}$ mol/L",
-            "$4 \\times 10^{-2}$ mol/L"
-          ],
+          "prompt": "On mélange 30 mL d'acide éthanoïque à 10⁻¹ mol/L et 20 mL d'éthanoate de sodium à 10⁻¹ mol/L. Dans le mélange, la concentration des ions éthanoate vaut :",
+          "options": ["$4 \\times 10^{-2}$ mol/L","$6 \\times 10^{-2}$ mol/L","$10^{-1}$ mol/L","$2 \\times 10^{-3}$ mol/L"],
           "correctAnswerIndex": 0,
-          "explanation": "[CH₃COO⁻] ≈ [Na⁺] = CbVb/(Va + Vb) = 10⁻¹ × 40 / 50 = 8 × 10⁻² mol/L."
+          "explanation": "[CH₃COO⁻] ≈ [Na⁺] = CbVb/(Va + Vb) = 10⁻¹ × 20 / 50 = 4 × 10⁻² mol/L ; 6 × 10⁻² mol/L est la concentration de l'acide."
         },
         {
           "id": "terminale_c_chimie_l09_couple_acide_base_p03_q2",
@@ -1005,14 +995,10 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_chimie_l09_couple_acide_base_p04_q6",
             "type": "fill_words",
-            "prompt": "Le bleu de bromothymol passe du jaune au bleu entre pH 6 et pH ___.",
-            "options": [
-              "7,6",
-              "4,4",
-              "10"
-            ],
+            "prompt": "Pour repérer une équivalence à pH 9, l'indicateur dont la zone de virage contient 9 est ___.",
+            "options": ["la phénolphtaléine","l'hélianthine","le bleu de bromothymol"],
             "correctAnswerIndex": 0,
-            "explanation": "Sa zone de virage est 6 – 7,6."
+            "explanation": "Zones de virage : hélianthine 3,1–4,4 ; bleu de bromothymol 6–7,6 ; phénolphtaléine 8,2–10. Seule la phénolphtaléine contient 9."
           }
         },
         {
@@ -1114,14 +1100,10 @@ export const CHIMIE_TLE_CD_L09_COUPLE_ACIDE_BASE: CurriculumChapter = {
         {
           "id": "terminale_c_chimie_l09_couple_acide_base_p04_q6",
           "type": "fill_words",
-          "prompt": "Le bleu de bromothymol passe du jaune au bleu entre pH 6 et pH ___.",
-          "options": [
-            "7,6",
-            "4,4",
-            "10"
-          ],
+          "prompt": "Pour repérer une équivalence à pH 9, l'indicateur dont la zone de virage contient 9 est ___.",
+          "options": ["la phénolphtaléine","l'hélianthine","le bleu de bromothymol"],
           "correctAnswerIndex": 0,
-          "explanation": "Sa zone de virage est 6 – 7,6."
+          "explanation": "Zones de virage : hélianthine 3,1–4,4 ; bleu de bromothymol 6–7,6 ; phénolphtaléine 8,2–10. Seule la phénolphtaléine contient 9."
         },
         {
           "id": "terminale_c_chimie_l09_couple_acide_base_p04_relier",

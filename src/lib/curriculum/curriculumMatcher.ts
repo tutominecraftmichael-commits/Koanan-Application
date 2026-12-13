@@ -75,6 +75,12 @@ function parseGradeStrict(clean: string): CurriculumGradeLevel | null {
   if (/\b(5eme|5e|cinquieme)\b/.test(clean)) return '5eme';
   if (/\b(6eme|6e|sixieme)\b/.test(clean)) return '6eme';
   if (
+    /\blmd entd l2\b|\bentd\s*(?:l\s*)?2\b/.test(clean)
+    || ((/\bentd\b/.test(clean) || clean.includes('economie numerique')) && /\b(?:l\s*2|licence\s*2)\b/.test(clean))
+  ) {
+    return 'lmd_entd_l2';
+  }
+  if (
     /\blmd entd l1\b|\bentd\s*(?:l\s*)?1\b/.test(clean)
     || ((/\bentd\b/.test(clean) || clean.includes('economie numerique')) && /\b(?:l\s*1|licence\s*1)\b/.test(clean))
   ) {
@@ -97,6 +103,7 @@ const GRADE_LABELS: Partial<Record<CurriculumGradeLevel, string>> = {
   premiere_a: 'Première A', premiere_a1: 'Première A1', premiere_a2: 'Première A2', premiere_c: 'Première C', premiere_d: 'Première D',
   terminale_a: 'Terminale A', terminale_a1: 'Terminale A1', terminale_a2: 'Terminale A2', terminale_c: 'Terminale C', terminale_d: 'Terminale D',
   lmd_entd_l1: 'ENTD — Licence 1 (L1)',
+  lmd_entd_l2: 'ENTD — Licence 2 (L2)',
   lmd_srit_l1: 'SRIT — Licence 1 (L1)',
   superieur_bts: 'BTS', superieur_lmd: 'Université (LMD)',
 };
@@ -124,7 +131,7 @@ const EXACT_GRADE_IDS: CurriculumGradeLevel[] = [
   'seconde_c', 'seconde_a',
   'premiere_c', 'premiere_d', 'premiere_a1', 'premiere_a2', 'premiere_a',
   'terminale_c', 'terminale_d', 'terminale_a1', 'terminale_a2', 'terminale_a',
-  'lmd_entd_l1', 'lmd_srit_l1',
+  'lmd_entd_l1', 'lmd_entd_l2', 'lmd_srit_l1',
   'superieur_bts', 'superieur_lmd'
 ];
 
@@ -188,6 +195,12 @@ function resolveGradeLevelInternal(rawLevel: string | undefined, strict: boolean
   }
 
   // Supérieur (Filières LMD prédéfinies puis générique BTS / LMD)
+  if (
+    /\blmd entd l2\b|\bentd\s*(?:l\s*)?2\b/.test(clean)
+    || ((/\bentd\b/.test(clean) || clean.includes('economie numerique')) && /\b(?:l\s*2|licence\s*2)\b/.test(clean))
+  ) {
+    return 'lmd_entd_l2';
+  }
   if (
     /\blmd entd l1\b|\bentd\s*(?:l\s*)?1\b/.test(clean)
     || ((/\bentd\b/.test(clean) || clean.includes('economie numerique')) && /\b(?:l\s*1|licence\s*1)\b/.test(clean))

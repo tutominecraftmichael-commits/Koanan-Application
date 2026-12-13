@@ -1457,16 +1457,11 @@ export const DROIT_NUMERIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_entd_l1_droit_numerique_ch3_p1_q1',
               type: 'mcq',
               prompt:
-                'Quel texte législatif constitue le socle actualisé encadrant les réseaux et services de communications électroniques en Côte d’Ivoire depuis 2024 ?',
-              options: [
-                'La Loi n° 2024-352 du 6 juin 2024 relative aux Communications Électroniques',
-                'La Loi n° 2016-555 sur le droit d’auteur et les droits voisins',
-                'L’Arrêté n° 511 sur le profil du DPO',
-                'La Convention de Budapest de 2001 uniquement',
-              ],
+                "Un opérateur mobile ne respecte pas les débits annoncés à ses abonnés. Qui peut le mettre en demeure et le sanctionner sur le fondement de la loi relative aux Communications Électroniques ?",
+              options: ["L’ARTCI, l’autorité de régulation des télécommunications","La BCEAO","Le Comité de Bâle","Seul le client lésé, par un procès"],
               correctAnswerIndex: 0,
               explanation:
-                'La Loi n° 2024-352 du 6 juin 2024 modernise et encadre l’ensemble des activités de communications électroniques en Côte d’Ivoire.',
+                "La loi sur les Communications Électroniques confie la régulation des opérateurs à l’ARTCI, qui peut mettre en demeure et sanctionner (qualité de service, débits, coupures). La BCEAO et le Comité de Bâle relèvent de la banque.",
             },
           },
           {

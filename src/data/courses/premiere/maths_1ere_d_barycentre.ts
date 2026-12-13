@@ -1446,15 +1446,10 @@ export const MATHS_1ERE_D_L07_BARYCENTRE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_geometrie_l07_barycentre_p06_q6",
             "type": "mcq",
-            "prompt": "Pour la ligne de niveau $3$ de $M \\mapsto \\frac{MA}{MB}$, le rayon du cercle obtenu est :",
-            "options": [
-              "$GB$",
-              "$3GB$",
-              "$9GB$",
-              "$0$"
-            ],
+            "prompt": "Pour la ligne de niveau $2$ de $M \\mapsto \\frac{MA}{MB}$, on utilise le barycentre $G$ de $(A, 1)$ et $(B, -4)$. Le rayon du cercle obtenu est :",
+            "options": ["$GB$","$2GB$","$4GB$","$0$"],
             "correctAnswerIndex": 1,
-            "explanation": "On obtient $MG = 3GB$ : le rayon vaut $3GB$, avec pour centre le barycentre $G$ de $(A, 1)$ et $(B, -9)$."
+            "explanation": "$MA^2 - 4MB^2 = -3MG^2 + GA^2 - 4GB^2$ avec $GA = 4GB$ : on obtient $-3MG^2 + 12GB^2 = 0$, soit $MG^2 = 4GB^2$ et $MG = 2GB$ : le rayon vaut $2GB$."
           }
         },
         {
@@ -1544,15 +1539,10 @@ export const MATHS_1ERE_D_L07_BARYCENTRE: CurriculumChapter = {
         {
           "id": "premiere_d_maths_geometrie_l07_barycentre_p06_q6",
           "type": "mcq",
-          "prompt": "Pour la ligne de niveau $3$ de $M \\mapsto \\frac{MA}{MB}$, le rayon du cercle obtenu est :",
-          "options": [
-            "$GB$",
-            "$3GB$",
-            "$9GB$",
-            "$0$"
-          ],
+          "prompt": "Pour la ligne de niveau $2$ de $M \\mapsto \\frac{MA}{MB}$, on utilise le barycentre $G$ de $(A, 1)$ et $(B, -4)$. Le rayon du cercle obtenu est :",
+          "options": ["$GB$","$2GB$","$4GB$","$0$"],
           "correctAnswerIndex": 1,
-          "explanation": "On obtient $MG = 3GB$ : le rayon vaut $3GB$, avec pour centre le barycentre $G$ de $(A, 1)$ et $(B, -9)$."
+          "explanation": "$MA^2 - 4MB^2 = -3MG^2 + GA^2 - 4GB^2$ avec $GA = 4GB$ : on obtient $-3MG^2 + 12GB^2 = 0$, soit $MG^2 = 4GB^2$ et $MG = 2GB$ : le rayon vaut $2GB$."
         },
         {
           "id": "premiere_d_maths_geometrie_l07_barycentre_p06_relier",

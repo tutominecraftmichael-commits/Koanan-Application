@@ -124,15 +124,10 @@ export const MATHS_2DC_NUM_L11_EQUATIONS_INEQUATIONS: CurriculumChapter = {
           "exercise": {
             "id": "seconde_c_maths_numerique_l11_equations_inequations_p01_q5",
             "type": "mcq",
-            "prompt": "Quelle équation est équivalente à $x^2-1=x+1$ ?",
-            "options": [
-              "$x^2+x-2=0$",
-              "$x^2-x-2=0$",
-              "$x^2-x=0$",
-              "$x^2-x+2=0$"
-            ],
+            "prompt": "Quelle équation est équivalente à $x^2+3=4x$ ?",
+            "options": ["$x^2+4x+3=0$","$x^2-4x+3=0$","$x^2-4x=0$","$x^2-4x-3=0$"],
             "correctAnswerIndex": 1,
-            "explanation": "On passe tout dans le membre de gauche : $x^2-1-x-1=0$."
+            "explanation": "On passe tout dans le membre de gauche : $x^2-4x+3=0$."
           }
         },
         {
@@ -230,15 +225,10 @@ export const MATHS_2DC_NUM_L11_EQUATIONS_INEQUATIONS: CurriculumChapter = {
         {
           "id": "seconde_c_maths_numerique_l11_equations_inequations_p01_q5",
           "type": "mcq",
-          "prompt": "Quelle équation est équivalente à $x^2-1=x+1$ ?",
-          "options": [
-            "$x^2+x-2=0$",
-            "$x^2-x-2=0$",
-            "$x^2-x=0$",
-            "$x^2-x+2=0$"
-          ],
+          "prompt": "Quelle équation est équivalente à $x^2+3=4x$ ?",
+          "options": ["$x^2+4x+3=0$","$x^2-4x+3=0$","$x^2-4x=0$","$x^2-4x-3=0$"],
           "correctAnswerIndex": 1,
-          "explanation": "On passe tout dans le membre de gauche : $x^2-1-x-1=0$."
+          "explanation": "On passe tout dans le membre de gauche : $x^2-4x+3=0$."
         },
         {
           "id": "seconde_c_maths_numerique_l11_equations_inequations_p01_q6",

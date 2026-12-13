@@ -97,14 +97,10 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p01_q3",
             "type": "fill_words",
-            "prompt": "Une tension sinusoïdale d’amplitude 311 V a une valeur efficace de ___ V.",
-            "options": [
-              "220",
-              "311",
-              "622"
-            ],
+            "prompt": "Une tension sinusoïdale d’amplitude 17 V a une valeur efficace d’environ ___ V.",
+            "options": ["12","17","24"],
             "correctAnswerIndex": 0,
-            "explanation": "U = Um / √2 = 311 / 1,414 ≈ 220 V."
+            "explanation": "U = Um / √2 = 17 / 1,414 ≈ 12 V."
           }
         },
         {
@@ -230,14 +226,10 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l13_rlc_p01_q3",
           "type": "fill_words",
-          "prompt": "Une tension sinusoïdale d’amplitude 311 V a une valeur efficace de ___ V.",
-          "options": [
-            "220",
-            "311",
-            "622"
-          ],
+          "prompt": "Une tension sinusoïdale d’amplitude 17 V a une valeur efficace d’environ ___ V.",
+          "options": ["12","17","24"],
           "correctAnswerIndex": 0,
-          "explanation": "U = Um / √2 = 311 / 1,414 ≈ 220 V."
+          "explanation": "U = Um / √2 = 17 / 1,414 ≈ 12 V."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p01_q4",
@@ -1254,14 +1246,10 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p05_q4",
             "type": "fill_words",
-            "prompt": "Un RLC série a R = 1 000 Ω et Lω − 1/(Cω) = 1 411 Ω : son impédance vaut environ ___ Ω.",
-            "options": [
-              "1 729",
-              "2 411",
-              "1 411"
-            ],
+            "prompt": "Un RLC série a R = 300 Ω et Lω − 1/(Cω) = 400 Ω : son impédance vaut ___ Ω.",
+            "options": ["500","700","400"],
             "correctAnswerIndex": 0,
-            "explanation": "Z = √(1 000² + 1 411²) ≈ 1 729 Ω."
+            "explanation": "Z = √(300² + 400²) = √250 000 = 500 Ω (on n'additionne pas R et l'écart réactif)."
           }
         },
         {
@@ -1274,15 +1262,10 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p05_q5",
             "type": "mcq",
-            "prompt": "Dans un circuit RLC série parcouru par I = 5,8 mA, on a Lω = 1570 Ω et 1/(Cω) = 159 Ω. Les tensions efficaces aux bornes de la bobine et du condensateur valent :",
-            "options": [
-              "UL = 9 V et UC = 0,9 V",
-              "UL = 0,9 V et UC = 9 V",
-              "UL = UC = 5,8 V",
-              "UL = UC = 10 V"
-            ],
+            "prompt": "Dans un circuit RLC série parcouru par I = 20 mA, on a Lω = 600 Ω et 1/(Cω) = 250 Ω. Les tensions efficaces aux bornes de la bobine et du condensateur valent :",
+            "options": ["UL = 12 V et UC = 5 V","UL = 5 V et UC = 12 V","UL = UC = 7 V","UL = UC = 17 V"],
             "correctAnswerIndex": 0,
-            "explanation": "UL = Lω·I = 1570 × 0,0058 ≈ 9 V et UC = I/(Cω) = 159 × 0,0058 ≈ 0,9 V ; UR vaut 5,8 V."
+            "explanation": "UL = Lω·I = 600 × 0,020 = 12 V et UC = I/(Cω) = 250 × 0,020 = 5 V."
           }
         },
         {
@@ -1379,27 +1362,18 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l13_rlc_p05_q4",
           "type": "fill_words",
-          "prompt": "Un RLC série a R = 1 000 Ω et Lω − 1/(Cω) = 1 411 Ω : son impédance vaut environ ___ Ω.",
-          "options": [
-            "1 729",
-            "2 411",
-            "1 411"
-          ],
+          "prompt": "Un RLC série a R = 300 Ω et Lω − 1/(Cω) = 400 Ω : son impédance vaut ___ Ω.",
+          "options": ["500","700","400"],
           "correctAnswerIndex": 0,
-          "explanation": "Z = √(1 000² + 1 411²) ≈ 1 729 Ω."
+          "explanation": "Z = √(300² + 400²) = √250 000 = 500 Ω (on n'additionne pas R et l'écart réactif)."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p05_q5",
           "type": "mcq",
-          "prompt": "Dans un circuit RLC série parcouru par I = 5,8 mA, on a Lω = 1570 Ω et 1/(Cω) = 159 Ω. Les tensions efficaces aux bornes de la bobine et du condensateur valent :",
-          "options": [
-            "UL = 9 V et UC = 0,9 V",
-            "UL = 0,9 V et UC = 9 V",
-            "UL = UC = 5,8 V",
-            "UL = UC = 10 V"
-          ],
+          "prompt": "Dans un circuit RLC série parcouru par I = 20 mA, on a Lω = 600 Ω et 1/(Cω) = 250 Ω. Les tensions efficaces aux bornes de la bobine et du condensateur valent :",
+          "options": ["UL = 12 V et UC = 5 V","UL = 5 V et UC = 12 V","UL = UC = 7 V","UL = UC = 17 V"],
           "correctAnswerIndex": 0,
-          "explanation": "UL = Lω·I = 1570 × 0,0058 ≈ 9 V et UC = I/(Cω) = 159 × 0,0058 ≈ 0,9 V ; UR vaut 5,8 V."
+          "explanation": "UL = Lω·I = 600 × 0,020 = 12 V et UC = I/(Cω) = 250 × 0,020 = 5 V."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p05_q6",
@@ -1521,14 +1495,10 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p06_q3",
             "type": "fill_words",
-            "prompt": "La tension maximale aux bornes d’un résistor de 40 Ω vaut 2 V : l’intensité maximale vaut ___ A.",
-            "options": [
-              "0,05",
-              "0,5",
-              "80"
-            ],
+            "prompt": "La tension maximale aux bornes d’un résistor de 100 Ω vaut 3 V : l’intensité maximale vaut ___ A.",
+            "options": ["0,03","0,3","300"],
             "correctAnswerIndex": 0,
-            "explanation": "Im = 2 / 40 = 0,05 A."
+            "explanation": "u = R·i, donc Im = U1m / R1 = 3 / 100 = 0,03 A."
           }
         },
         {
@@ -1560,15 +1530,10 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l13_rlc_p06_q5",
             "type": "mcq",
-            "prompt": "Un dipôle RC série (R = 40 Ω), alimenté à la pulsation ω = 400 rad/s, a une impédance Z = 100 Ω. La capacité du condensateur vaut environ :",
-            "options": [
-              "2,73 × 10⁻⁵ F",
-              "5,0 µF",
-              "2,73 × 10⁻³ F",
-              "100 µF"
-            ],
+            "prompt": "Un dipôle RC série (R = 60 Ω), alimenté à la pulsation ω = 500 rad/s, a une impédance Z = 100 Ω. La capacité du condensateur vaut :",
+            "options": ["2,5 × 10⁻⁵ F","5,0 µF","2,5 × 10⁻³ F","100 µF"],
             "correctAnswerIndex": 0,
-            "explanation": "1/(Cω) = √(Z² − R²) = √(100² − 40²) ≈ 91,7 Ω, donc C = 1/(400 × 91,7) ≈ 2,73 × 10⁻⁵ F."
+            "explanation": "1/(Cω) = √(Z² − R²) = √(100² − 60²) = 80 Ω, donc C = 1/(500 × 80) = 2,5 × 10⁻⁵ F."
           }
         },
         {
@@ -1654,14 +1619,10 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l13_rlc_p06_q3",
           "type": "fill_words",
-          "prompt": "La tension maximale aux bornes d’un résistor de 40 Ω vaut 2 V : l’intensité maximale vaut ___ A.",
-          "options": [
-            "0,05",
-            "0,5",
-            "80"
-          ],
+          "prompt": "La tension maximale aux bornes d’un résistor de 100 Ω vaut 3 V : l’intensité maximale vaut ___ A.",
+          "options": ["0,03","0,3","300"],
           "correctAnswerIndex": 0,
-          "explanation": "Im = 2 / 40 = 0,05 A."
+          "explanation": "u = R·i, donc Im = U1m / R1 = 3 / 100 = 0,03 A."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p06_q4",
@@ -1677,15 +1638,10 @@ export const PHYSIQUE_TLE_CD_L13_RLC: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l13_rlc_p06_q5",
           "type": "mcq",
-          "prompt": "Un dipôle RC série (R = 40 Ω), alimenté à la pulsation ω = 400 rad/s, a une impédance Z = 100 Ω. La capacité du condensateur vaut environ :",
-          "options": [
-            "2,73 × 10⁻⁵ F",
-            "5,0 µF",
-            "2,73 × 10⁻³ F",
-            "100 µF"
-          ],
+          "prompt": "Un dipôle RC série (R = 60 Ω), alimenté à la pulsation ω = 500 rad/s, a une impédance Z = 100 Ω. La capacité du condensateur vaut :",
+          "options": ["2,5 × 10⁻⁵ F","5,0 µF","2,5 × 10⁻³ F","100 µF"],
           "correctAnswerIndex": 0,
-          "explanation": "1/(Cω) = √(Z² − R²) = √(100² − 40²) ≈ 91,7 Ω, donc C = 1/(400 × 91,7) ≈ 2,73 × 10⁻⁵ F."
+          "explanation": "1/(Cω) = √(Z² − R²) = √(100² − 60²) = 80 Ω, donc C = 1/(500 × 80) = 2,5 × 10⁻⁵ F."
         },
         {
           "id": "terminale_c_physique_l13_rlc_p06_q6",

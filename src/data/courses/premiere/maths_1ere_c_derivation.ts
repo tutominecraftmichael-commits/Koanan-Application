@@ -306,10 +306,10 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_numerique_l09_derivation_p02_q1",
             "type": "fill_words",
-            "prompt": "Si $f$ est dérivable en $x_0$, le coefficient directeur de la tangente en $x_0$ est ___.",
-            "options": ["$f^\\prime(x_0)$","$f(x_0)$","$x_0$"],
+            "prompt": "Si $f^\\prime(2) = -3$, le coefficient directeur de la tangente à la courbe de $f$ au point d'abscisse $2$ est ___.",
+            "options": ["$-3$","$2$","$f(2)$"],
             "correctAnswerIndex": 0,
-            "explanation": "C'est l'interprétation graphique du nombre dérivé."
+            "explanation": "Le coefficient directeur de la tangente en $x_0$ est le nombre dérivé $f^\\prime(x_0)$ : ici $f^\\prime(2) = -3$."
           }
         },
         {
@@ -322,15 +322,10 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_numerique_l09_derivation_p02_q2",
             "type": "mcq",
-            "prompt": "Une équation de la tangente au point d’abscisse $x_0$ est :",
-            "options": [
-              "$y = f(x_0)(x - x_0) + f^\\prime(x_0)$",
-              "$y = x_0(x - x_0) + f(x_0)$",
-              "$y = f^\\prime(x_0)(x - x_0) + f(x_0)$",
-              "$y = f^\\prime(x_0) + f(x_0)$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "On retient la forme $y = f^\\prime(x_0)(x - x_0) + f(x_0)$."
+            "prompt": "On a $f(1) = 4$ et $f^\\prime(1) = 2$. Une équation de la tangente au point d’abscisse $1$ est :",
+            "options": ["$y = 4(x - 1) + 2$","$y = 2x + 2$","$y = 2x + 4$","$y = 2x - 1$"],
+            "correctAnswerIndex": 1,
+            "explanation": "$y = f^\\prime(1)(x - 1) + f(1) = 2(x - 1) + 4 = 2x + 2$."
           }
         },
         {
@@ -444,23 +439,18 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p02_q1",
           "type": "fill_words",
-          "prompt": "Si $f$ est dérivable en $x_0$, le coefficient directeur de la tangente en $x_0$ est ___.",
-          "options": ["$f^\\prime(x_0)$","$f(x_0)$","$x_0$"],
+          "prompt": "Si $f^\\prime(2) = -3$, le coefficient directeur de la tangente à la courbe de $f$ au point d'abscisse $2$ est ___.",
+          "options": ["$-3$","$2$","$f(2)$"],
           "correctAnswerIndex": 0,
-          "explanation": "C'est l'interprétation graphique du nombre dérivé."
+          "explanation": "Le coefficient directeur de la tangente en $x_0$ est le nombre dérivé $f^\\prime(x_0)$ : ici $f^\\prime(2) = -3$."
         },
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p02_q2",
           "type": "mcq",
-          "prompt": "Une équation de la tangente au point d’abscisse $x_0$ est :",
-          "options": [
-            "$y = f(x_0)(x - x_0) + f^\\prime(x_0)$",
-            "$y = x_0(x - x_0) + f(x_0)$",
-            "$y = f^\\prime(x_0)(x - x_0) + f(x_0)$",
-            "$y = f^\\prime(x_0) + f(x_0)$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "On retient la forme $y = f^\\prime(x_0)(x - x_0) + f(x_0)$."
+          "prompt": "On a $f(1) = 4$ et $f^\\prime(1) = 2$. Une équation de la tangente au point d’abscisse $1$ est :",
+          "options": ["$y = 4(x - 1) + 2$","$y = 2x + 2$","$y = 2x + 4$","$y = 2x - 1$"],
+          "correctAnswerIndex": 1,
+          "explanation": "$y = f^\\prime(1)(x - 1) + f(1) = 2(x - 1) + 4 = 2x + 2$."
         },
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p02_q3",
@@ -848,15 +838,10 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_numerique_l09_derivation_p04_q2",
             "type": "mcq",
-            "prompt": "La fonction dérivée de $g(x) = x^3$ est :",
-            "options": [
-              "$x \\mapsto x^2$",
-              "$x \\mapsto 3x$",
-              "$x \\mapsto \\frac{x^4}{4}$",
-              "$x \\mapsto 3x^2$"
-            ],
+            "prompt": "La fonction dérivée de $g(x) = x^5$ est :",
+            "options": ["$x \\mapsto x^4$","$x \\mapsto 5x$","$x \\mapsto \\frac{x^6}{6}$","$x \\mapsto 5x^4$"],
             "correctAnswerIndex": 3,
-            "explanation": "D’après l’exemple traité par la définition, $g^\\prime(x_0) = 3x_0^2$ pour tout réel $x_0$."
+            "explanation": "La dérivée de $x \\mapsto x^n$ est $x \\mapsto nx^{n-1}$ : ici $5x^4$."
           }
         },
         {
@@ -978,15 +963,10 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p04_q2",
           "type": "mcq",
-          "prompt": "La fonction dérivée de $g(x) = x^3$ est :",
-          "options": [
-            "$x \\mapsto x^2$",
-            "$x \\mapsto 3x$",
-            "$x \\mapsto \\frac{x^4}{4}$",
-            "$x \\mapsto 3x^2$"
-          ],
+          "prompt": "La fonction dérivée de $g(x) = x^5$ est :",
+          "options": ["$x \\mapsto x^4$","$x \\mapsto 5x$","$x \\mapsto \\frac{x^6}{6}$","$x \\mapsto 5x^4$"],
           "correctAnswerIndex": 3,
-          "explanation": "D’après l’exemple traité par la définition, $g^\\prime(x_0) = 3x_0^2$ pour tout réel $x_0$."
+          "explanation": "La dérivée de $x \\mapsto x^n$ est $x \\mapsto nx^{n-1}$ : ici $5x^4$."
         },
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p04_q3",
@@ -1146,15 +1126,10 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_numerique_l09_derivation_p05_q4",
             "type": "mcq",
-            "prompt": "Pour $f(x) = x^3 + \\frac{1}{x} + \\cos x$, $f^\\prime(x)$ vaut :",
-            "options": [
-              "$3x^2 - \\frac{1}{x^2} - \\sin x$",
-              "$3x^2 + \\frac{1}{x^2} - \\sin x$",
-              "$3x^2 - \\frac{1}{x^2} + \\sin x$",
-              "$x^2 - \\frac{1}{x^2} - \\sin x$"
-            ],
+            "prompt": "Pour $f(x) = x^4 - \\frac{1}{x} + \\sin x$, $f^\\prime(x)$ vaut :",
+            "options": ["$4x^3 + \\frac{1}{x^2} + \\cos x$","$4x^3 - \\frac{1}{x^2} + \\cos x$","$4x^3 + \\frac{1}{x^2} - \\cos x$","$x^3 + \\frac{1}{x^2} + \\cos x$"],
             "correctAnswerIndex": 0,
-            "explanation": "Terme à terme : $3x^2$, puis $-\\frac{1}{x^2}$ pour l’inverse, puis $-\\sin x$ pour le cosinus."
+            "explanation": "Terme à terme : $4x^3$, puis $+\\frac{1}{x^2}$ (la dérivée de $-\\frac{1}{x}$), puis $\\cos x$ pour le sinus."
           }
         },
         {
@@ -1260,15 +1235,10 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p05_q4",
           "type": "mcq",
-          "prompt": "Pour $f(x) = x^3 + \\frac{1}{x} + \\cos x$, $f^\\prime(x)$ vaut :",
-          "options": [
-            "$3x^2 - \\frac{1}{x^2} - \\sin x$",
-            "$3x^2 + \\frac{1}{x^2} - \\sin x$",
-            "$3x^2 - \\frac{1}{x^2} + \\sin x$",
-            "$x^2 - \\frac{1}{x^2} - \\sin x$"
-          ],
+          "prompt": "Pour $f(x) = x^4 - \\frac{1}{x} + \\sin x$, $f^\\prime(x)$ vaut :",
+          "options": ["$4x^3 + \\frac{1}{x^2} + \\cos x$","$4x^3 - \\frac{1}{x^2} + \\cos x$","$4x^3 + \\frac{1}{x^2} - \\cos x$","$x^3 + \\frac{1}{x^2} + \\cos x$"],
           "correctAnswerIndex": 0,
-          "explanation": "Terme à terme : $3x^2$, puis $-\\frac{1}{x^2}$ pour l’inverse, puis $-\\sin x$ pour le cosinus."
+          "explanation": "Terme à terme : $4x^3$, puis $+\\frac{1}{x^2}$ (la dérivée de $-\\frac{1}{x}$), puis $\\cos x$ pour le sinus."
         },
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p05_q5",
@@ -1404,15 +1374,10 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_numerique_l09_derivation_p06_q4",
             "type": "mcq",
-            "prompt": "Sur quel intervalle $f^\\prime$ est-elle négative pour $f(x) = x^3 - 3x$ ?",
-            "options": [
-              "Sur $]-\\infty ; -1[$",
-              "Sur $]1 ; +\\infty[$",
-              "Sur $]-1 ; 1[$",
-              "Sur $\\mathbb{R}$ entier"
-            ],
+            "prompt": "Sur quel intervalle $f^\\prime$ est-elle négative pour $f(x) = x^3 - 12x$ ?",
+            "options": ["Sur $]-\\infty ; -2[$","Sur $]2 ; +\\infty[$","Sur $]-2 ; 2[$","Sur $\\mathbb{R}$ entier"],
             "correctAnswerIndex": 2,
-            "explanation": "Entre les racines $-1$ et $1$ de $3(x + 1)(x - 1)$, le produit est négatif."
+            "explanation": "$f^\\prime(x) = 3x^2 - 12 = 3(x + 2)(x - 2)$ : entre les racines $-2$ et $2$, le produit est négatif."
           }
         },
         {
@@ -1518,15 +1483,10 @@ export const MATHS_1ERE_C_L09_DERIVATION: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p06_q4",
           "type": "mcq",
-          "prompt": "Sur quel intervalle $f^\\prime$ est-elle négative pour $f(x) = x^3 - 3x$ ?",
-          "options": [
-            "Sur $]-\\infty ; -1[$",
-            "Sur $]1 ; +\\infty[$",
-            "Sur $]-1 ; 1[$",
-            "Sur $\\mathbb{R}$ entier"
-          ],
+          "prompt": "Sur quel intervalle $f^\\prime$ est-elle négative pour $f(x) = x^3 - 12x$ ?",
+          "options": ["Sur $]-\\infty ; -2[$","Sur $]2 ; +\\infty[$","Sur $]-2 ; 2[$","Sur $\\mathbb{R}$ entier"],
           "correctAnswerIndex": 2,
-          "explanation": "Entre les racines $-1$ et $1$ de $3(x + 1)(x - 1)$, le produit est négatif."
+          "explanation": "$f^\\prime(x) = 3x^2 - 12 = 3(x + 2)(x - 2)$ : entre les racines $-2$ et $2$, le produit est négatif."
         },
         {
           "id": "premiere_c_maths_numerique_l09_derivation_p06_q5",

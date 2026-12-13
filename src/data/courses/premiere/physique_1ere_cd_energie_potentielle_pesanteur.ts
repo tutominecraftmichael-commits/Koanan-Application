@@ -117,15 +117,10 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
           "exercise": {
             "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p01_q4",
             "type": "mcq",
-            "prompt": "Le travail du poids d’un solide passant de l’altitude $z_1$ à l’altitude $z_2$ vaut :",
-            "options": [
-              "$m g (z_2 - z_1)$",
-              "$m g z_1 z_2$",
-              "$m g (z_1 - z_2)$",
-              "$m g (z_1 + z_2)$"
-            ],
+            "prompt": "Un solide de 2 kg passe de l’altitude $z_1 = 8$ m à l’altitude $z_2 = 3$ m (g = 10 N/kg). Le travail de son poids vaut :",
+            "options": ["$-100$ J","$220$ J","$100$ J","$60$ J"],
             "correctAnswerIndex": 2,
-            "explanation": "$W_{12}(\\vec{P}) = m g (z_1 - z_2) = m g z_1 - m g z_2$ : il est positif en descente, quand $z_1$ dépasse $z_2$."
+            "explanation": "$W_{12}(\\vec{P}) = m g (z_1 - z_2) = 2 \\times 10 \\times (8 - 3) = 100$ J : il est positif, le solide descend."
           }
         },
         {
@@ -138,14 +133,10 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
           "exercise": {
             "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p01_q5",
             "type": "fill_words",
-            "prompt": "Un objet de 500 g situé à 20 m d’altitude (g = 10 N/kg, référence au sol) a une énergie potentielle de ___ J.",
-            "options": [
-              "100",
-              "10",
-              "200"
-            ],
+            "prompt": "Un objet de 2 kg situé à 15 m d’altitude (g = 10 N/kg, référence au sol) a une énergie potentielle de ___ J.",
+            "options": ["300","30","150"],
             "correctAnswerIndex": 0,
-            "explanation": "Ep = m g z = 0,5 × 10 × 20 = 100 J."
+            "explanation": "Ep = m g z = 2 × 10 × 15 = 300 J."
           }
         },
         {
@@ -242,27 +233,18 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p01_q4",
           "type": "mcq",
-          "prompt": "Le travail du poids d’un solide passant de l’altitude $z_1$ à l’altitude $z_2$ vaut :",
-          "options": [
-            "$m g (z_2 - z_1)$",
-            "$m g z_1 z_2$",
-            "$m g (z_1 - z_2)$",
-            "$m g (z_1 + z_2)$"
-          ],
+          "prompt": "Un solide de 2 kg passe de l’altitude $z_1 = 8$ m à l’altitude $z_2 = 3$ m (g = 10 N/kg). Le travail de son poids vaut :",
+          "options": ["$-100$ J","$220$ J","$100$ J","$60$ J"],
           "correctAnswerIndex": 2,
-          "explanation": "$W_{12}(\\vec{P}) = m g (z_1 - z_2) = m g z_1 - m g z_2$ : il est positif en descente, quand $z_1$ dépasse $z_2$."
+          "explanation": "$W_{12}(\\vec{P}) = m g (z_1 - z_2) = 2 \\times 10 \\times (8 - 3) = 100$ J : il est positif, le solide descend."
         },
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p01_q5",
           "type": "fill_words",
-          "prompt": "Un objet de 500 g situé à 20 m d’altitude (g = 10 N/kg, référence au sol) a une énergie potentielle de ___ J.",
-          "options": [
-            "100",
-            "10",
-            "200"
-          ],
+          "prompt": "Un objet de 2 kg situé à 15 m d’altitude (g = 10 N/kg, référence au sol) a une énergie potentielle de ___ J.",
+          "options": ["300","30","150"],
           "correctAnswerIndex": 0,
-          "explanation": "Ep = m g z = 0,5 × 10 × 20 = 100 J."
+          "explanation": "Ep = m g z = 2 × 10 × 15 = 300 J."
         },
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p01_q6",
@@ -401,15 +383,10 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
           "exercise": {
             "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p02_q4",
             "type": "mcq",
-            "prompt": "Avec $g = 10$ N/kg, l’énergie potentielle d’un objet de 500 g situé à 20 m d’altitude, par rapport au fond d’un puits de profondeur 10 m, vaut :",
-            "options": [
-              "150 J",
-              "100 J",
-              "50 J",
-              "0 J"
-            ],
+            "prompt": "Avec $g = 10$ N/kg, l’énergie potentielle d’un objet de 2 kg situé à 15 m d’altitude, par rapport au fond d’un puits de profondeur 5 m, vaut :",
+            "options": ["400 J","300 J","200 J","0 J"],
             "correctAnswerIndex": 0,
-            "explanation": "$E_p = 0{,}5 \\times 10 \\times (20 - (-10)) = 150$ J : la référence plus basse augmente la valeur."
+            "explanation": "$E_p = 2 \\times 10 \\times (15 - (-5)) = 400$ J : la référence plus basse augmente la valeur."
           }
         },
         {
@@ -526,15 +503,10 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p02_q4",
           "type": "mcq",
-          "prompt": "Avec $g = 10$ N/kg, l’énergie potentielle d’un objet de 500 g situé à 20 m d’altitude, par rapport au fond d’un puits de profondeur 10 m, vaut :",
-          "options": [
-            "150 J",
-            "100 J",
-            "50 J",
-            "0 J"
-          ],
+          "prompt": "Avec $g = 10$ N/kg, l’énergie potentielle d’un objet de 2 kg situé à 15 m d’altitude, par rapport au fond d’un puits de profondeur 5 m, vaut :",
+          "options": ["400 J","300 J","200 J","0 J"],
           "correctAnswerIndex": 0,
-          "explanation": "$E_p = 0{,}5 \\times 10 \\times (20 - (-10)) = 150$ J : la référence plus basse augmente la valeur."
+          "explanation": "$E_p = 2 \\times 10 \\times (15 - (-5)) = 400$ J : la référence plus basse augmente la valeur."
         },
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p02_q5",
@@ -669,14 +641,10 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
           "exercise": {
             "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p03_q3",
             "type": "fill_words",
-            "prompt": "Un objet de 500 g s’élève de 20 m (g = 10 N/kg) : le travail de son poids vaut ___ J.",
-            "options": [
-              "−100",
-              "100",
-              "0"
-            ],
+            "prompt": "Un objet de 3 kg s’élève de 4 m (g = 10 N/kg) : le travail de son poids vaut ___ J.",
+            "options": ["−120","120","0"],
             "correctAnswerIndex": 0,
-            "explanation": "Le poids s’oppose à la montée : son travail est résistant, −0,5 × 10 × 20 = −100 J."
+            "explanation": "Le poids s’oppose à la montée : son travail est résistant, −3 × 10 × 4 = −120 J."
           }
         },
         {
@@ -729,15 +697,10 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
           "exercise": {
             "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p03_q6",
             "type": "mcq",
-            "prompt": "Un palet de 500 g est lancé vers le haut d’un plan incliné de 15° et parcourt L = 1,5 m de $M_0$ à $M_1$ (g = 9,8 N/kg). Sa variation d’énergie potentielle entre $M_0$ et $M_1$ vaut environ :",
-            "options": [
-              "$7{,}35$ J",
-              "$1{,}9$ J",
-              "$0{,}5$ J",
-              "$-1{,}9$ J"
-            ],
+            "prompt": "Un palet de 400 g est lancé vers le haut d’un plan incliné de 20° et parcourt L = 2 m de $M_0$ à $M_1$ (g = 9,8 N/kg, sin 20° ≈ 0,342). Sa variation d’énergie potentielle entre $M_0$ et $M_1$ vaut environ :",
+            "options": ["$7{,}84$ J","$2{,}7$ J","$0{,}8$ J","$-2{,}7$ J"],
             "correctAnswerIndex": 1,
-            "explanation": "$\\Delta E_p = m g L \\sin 15° \\approx 1{,}9$ J, positive car le palet monte ; la somme des travaux vaut son opposé."
+            "explanation": "$\\Delta E_p = m g L \\sin 20° = 0{,}4 \\times 9{,}8 \\times 2 \\times 0{,}342 \\approx 2{,}7$ J, positive car le palet monte."
           }
         },
         {
@@ -802,14 +765,10 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p03_q3",
           "type": "fill_words",
-          "prompt": "Un objet de 500 g s’élève de 20 m (g = 10 N/kg) : le travail de son poids vaut ___ J.",
-          "options": [
-            "−100",
-            "100",
-            "0"
-          ],
+          "prompt": "Un objet de 3 kg s’élève de 4 m (g = 10 N/kg) : le travail de son poids vaut ___ J.",
+          "options": ["−120","120","0"],
           "correctAnswerIndex": 0,
-          "explanation": "Le poids s’oppose à la montée : son travail est résistant, −0,5 × 10 × 20 = −100 J."
+          "explanation": "Le poids s’oppose à la montée : son travail est résistant, −3 × 10 × 4 = −120 J."
         },
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p03_q4",
@@ -838,15 +797,10 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p03_q6",
           "type": "mcq",
-          "prompt": "Un palet de 500 g est lancé vers le haut d’un plan incliné de 15° et parcourt L = 1,5 m de $M_0$ à $M_1$ (g = 9,8 N/kg). Sa variation d’énergie potentielle entre $M_0$ et $M_1$ vaut environ :",
-          "options": [
-            "$7{,}35$ J",
-            "$1{,}9$ J",
-            "$0{,}5$ J",
-            "$-1{,}9$ J"
-          ],
+          "prompt": "Un palet de 400 g est lancé vers le haut d’un plan incliné de 20° et parcourt L = 2 m de $M_0$ à $M_1$ (g = 9,8 N/kg, sin 20° ≈ 0,342). Sa variation d’énergie potentielle entre $M_0$ et $M_1$ vaut environ :",
+          "options": ["$7{,}84$ J","$2{,}7$ J","$0{,}8$ J","$-2{,}7$ J"],
           "correctAnswerIndex": 1,
-          "explanation": "$\\Delta E_p = m g L \\sin 15° \\approx 1{,}9$ J, positive car le palet monte ; la somme des travaux vaut son opposé."
+          "explanation": "$\\Delta E_p = m g L \\sin 20° = 0{,}4 \\times 9{,}8 \\times 2 \\times 0{,}342 \\approx 2{,}7$ J, positive car le palet monte."
         },
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p03_relier",
@@ -1016,15 +970,10 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
           "exercise": {
             "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p04_q6",
             "type": "mcq",
-            "prompt": "Pour le ressort de longueur à vide 20 cm comprimé jusqu’à mesurer 10 cm, la déformation x à utiliser dans la formule vaut :",
-            "options": [
-              "20 cm",
-              "$0{,}1$ m",
-              "30 cm",
-              "10 cm convertis en $0{,}01$ m"
-            ],
+            "prompt": "Un ressort de longueur à vide 15 cm est étiré jusqu’à mesurer 22 cm. La déformation x à utiliser dans la formule vaut :",
+            "options": ["22 cm","$0{,}07$ m","37 cm","15 cm convertis en $0{,}15$ m"],
             "correctAnswerIndex": 1,
-            "explanation": "La déformation est l’écart entre la longueur actuelle et la longueur à vide : 20 cm moins 10 cm, soit $0{,}1$ m."
+            "explanation": "La déformation est l’écart entre la longueur actuelle et la longueur à vide : 22 cm moins 15 cm, soit 7 cm = $0{,}07$ m."
           }
         },
         {
@@ -1125,15 +1074,10 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p04_q6",
           "type": "mcq",
-          "prompt": "Pour le ressort de longueur à vide 20 cm comprimé jusqu’à mesurer 10 cm, la déformation x à utiliser dans la formule vaut :",
-          "options": [
-            "20 cm",
-            "$0{,}1$ m",
-            "30 cm",
-            "10 cm convertis en $0{,}01$ m"
-          ],
+          "prompt": "Un ressort de longueur à vide 15 cm est étiré jusqu’à mesurer 22 cm. La déformation x à utiliser dans la formule vaut :",
+          "options": ["22 cm","$0{,}07$ m","37 cm","15 cm convertis en $0{,}15$ m"],
           "correctAnswerIndex": 1,
-          "explanation": "La déformation est l’écart entre la longueur actuelle et la longueur à vide : 20 cm moins 10 cm, soit $0{,}1$ m."
+          "explanation": "La déformation est l’écart entre la longueur actuelle et la longueur à vide : 22 cm moins 15 cm, soit 7 cm = $0{,}07$ m."
         },
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p04_relier",
@@ -1258,15 +1202,10 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
           "exercise": {
             "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p05_q4",
             "type": "mcq",
-            "prompt": "Un touriste de 80 kg monte du sol (0 m) au sommet d’une montagne (1 500 m), avec g = 10 N/kg. La variation de son énergie potentielle entre le sol et le sommet vaut, quelle que soit la référence :",
-            "options": [
-              "$1{,}2 \\times 10^{6}$ J",
-              "$5{,}2 \\times 10^{5}$ J",
-              "$6{,}8 \\times 10^{5}$ J",
-              "0 J"
-            ],
+            "prompt": "Une randonneuse de 60 kg monte d’un village situé à 200 m d’altitude jusqu’à un sommet à 1 700 m (g = 10 N/kg). La variation de son énergie potentielle vaut, quelle que soit la référence :",
+            "options": ["$9 \\times 10^{5}$ J","$1{,}02 \\times 10^{6}$ J","$1{,}2 \\times 10^{5}$ J","0 J"],
             "correctAnswerIndex": 0,
-            "explanation": "$\\Delta E_p = m g (z_{sommet} - z_{sol}) = 80 \\times 10 \\times 1500 = 1{,}2 \\times 10^{6}$ J, quelle que soit la référence."
+            "explanation": "$\\Delta E_p = m g (z_{arrivée} - z_{départ}) = 60 \\times 10 \\times (1700 - 200) = 9 \\times 10^{5}$ J, quelle que soit la référence."
           }
         },
         {
@@ -1279,15 +1218,10 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
           "exercise": {
             "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p05_q5",
             "type": "mcq",
-            "prompt": "Un pendule est formé d’une sphère de 200 g suspendue à un fil de 90 cm, écartée de 30° de la verticale (g = 10 N/kg). Avec la position verticale comme origine des énergies potentielles, l’énergie potentielle de pesanteur de la sphère au départ vaut :",
-            "options": [
-              "$0{,}18$ J",
-              "$0{,}2412$ J",
-              "$1{,}8$ J",
-              "0 J"
-            ],
+            "prompt": "Un pendule est formé d’une sphère de 500 g suspendue à un fil de 1,2 m, écartée de 60° de la verticale (g = 10 N/kg). Avec la position verticale comme origine des énergies potentielles, l’énergie potentielle de pesanteur de la sphère au départ vaut :",
+            "options": ["$6$ J","$3$ J","$0{,}3$ J","0 J"],
             "correctAnswerIndex": 1,
-            "explanation": "$E_p = m g L (1 - \\cos 30°) = 0{,}2 \\times 10 \\times 0{,}9 \\times (1 - 0{,}866) \\approx 0{,}2412$ J."
+            "explanation": "$E_p = m g L (1 - \\cos 60°) = 0{,}5 \\times 10 \\times 1{,}2 \\times 0{,}5 = 3$ J."
           }
         },
         {
@@ -1383,28 +1317,18 @@ export const PHYSIQUE_1ERE_CD_L08_ENERGIE_POTENTIELLE_PESANTEUR: CurriculumChapt
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p05_q4",
           "type": "mcq",
-          "prompt": "Un touriste de 80 kg monte du sol (0 m) au sommet d’une montagne (1 500 m), avec g = 10 N/kg. La variation de son énergie potentielle entre le sol et le sommet vaut, quelle que soit la référence :",
-          "options": [
-            "$1{,}2 \\times 10^{6}$ J",
-            "$5{,}2 \\times 10^{5}$ J",
-            "$6{,}8 \\times 10^{5}$ J",
-            "0 J"
-          ],
+          "prompt": "Une randonneuse de 60 kg monte d’un village situé à 200 m d’altitude jusqu’à un sommet à 1 700 m (g = 10 N/kg). La variation de son énergie potentielle vaut, quelle que soit la référence :",
+          "options": ["$9 \\times 10^{5}$ J","$1{,}02 \\times 10^{6}$ J","$1{,}2 \\times 10^{5}$ J","0 J"],
           "correctAnswerIndex": 0,
-          "explanation": "$\\Delta E_p = m g (z_{sommet} - z_{sol}) = 80 \\times 10 \\times 1500 = 1{,}2 \\times 10^{6}$ J, quelle que soit la référence."
+          "explanation": "$\\Delta E_p = m g (z_{arrivée} - z_{départ}) = 60 \\times 10 \\times (1700 - 200) = 9 \\times 10^{5}$ J, quelle que soit la référence."
         },
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p05_q5",
           "type": "mcq",
-          "prompt": "Un pendule est formé d’une sphère de 200 g suspendue à un fil de 90 cm, écartée de 30° de la verticale (g = 10 N/kg). Avec la position verticale comme origine des énergies potentielles, l’énergie potentielle de pesanteur de la sphère au départ vaut :",
-          "options": [
-            "$0{,}18$ J",
-            "$0{,}2412$ J",
-            "$1{,}8$ J",
-            "0 J"
-          ],
+          "prompt": "Un pendule est formé d’une sphère de 500 g suspendue à un fil de 1,2 m, écartée de 60° de la verticale (g = 10 N/kg). Avec la position verticale comme origine des énergies potentielles, l’énergie potentielle de pesanteur de la sphère au départ vaut :",
+          "options": ["$6$ J","$3$ J","$0{,}3$ J","0 J"],
           "correctAnswerIndex": 1,
-          "explanation": "$E_p = m g L (1 - \\cos 30°) = 0{,}2 \\times 10 \\times 0{,}9 \\times (1 - 0{,}866) \\approx 0{,}2412$ J."
+          "explanation": "$E_p = m g L (1 - \\cos 60°) = 0{,}5 \\times 10 \\times 1{,}2 \\times 0{,}5 = 3$ J."
         },
         {
           "id": "premiere_c_physique_l08_energie_potentielle_pesanteur_p05_q6",

@@ -3328,18 +3328,18 @@ Exemples :
         {
           id: 'seconde_c_chimie_ch2_p4_ex1',
           type: 'mcq',
-          prompt: "Quel est le nombre maximal d'électrons que peut contenir la couche K (n = 1) ?",
-          options: ['2 électrons', '8 électrons', '18 électrons', '4 électrons'],
+          prompt: "L'atome d'oxygène a pour numéro atomique Z = 8. Combien d'électrons porte sa couche L ?",
+          options: ["6 électrons","8 électrons","2 électrons","4 électrons"],
           correctAnswerIndex: 0,
-          explanation: "Selon la règle des 2n², pour n = 1, le nombre maximal est 2 × 1² = 2 électrons."
+          explanation: "Structure (K)²(L)⁶ : la couche K est pleine avec 2 électrons, les 8 − 2 = 6 autres vont sur la couche L."
         },
         {
           id: 'seconde_c_chimie_ch2_p4_ex2',
           type: 'mcq',
-          prompt: "Quel est le nombre maximal d'électrons que peut contenir la couche L (n = 2) ?",
-          options: ['8 électrons', '2 électrons', '18 électrons', '32 électrons'],
+          prompt: "Quelle est la structure électronique de l'atome de magnésium (Z = 12) ?",
+          options: ["(K)²(L)⁸(M)²","(K)²(L)¹⁰","(K)²(L)⁶(M)⁴","(K)⁸(L)⁴"],
           correctAnswerIndex: 0,
-          explanation: "Pour la couche L (n = 2), la capacité maximale est 2 × 2² = 2 × 4 = 8 électrons."
+          explanation: "K se remplit avec 2 électrons, L avec 8 ; il reste 12 − 10 = 2 électrons sur M : (K)²(L)⁸(M)²."
         },
         {
           id: 'seconde_c_chimie_ch2_p4_ex3',
@@ -4653,28 +4653,18 @@ export const chimie2deCMoleEtGrandeursMolairesChapter: CurriculumChapter = {
         {
           id: 'seconde_c_chimie_ch5_p2_ex2',
           type: 'mcq',
-          prompt: "On donne M(H) = 1 g/mol et M(O) = 16 g/mol. Quelle est la masse molaire moléculaire de l'eau H₂O ?",
-          options: [
-            "18 g/mol",
-            "17 g/mol",
-            "34 g/mol",
-            "16 g/mol",
-          ],
+          prompt: "On donne M(N) = 14 g/mol et M(H) = 1 g/mol. Quelle est la masse molaire moléculaire de l'ammoniac NH₃ ?",
+          options: ["17 g/mol","15 g/mol","42 g/mol","18 g/mol"],
           correctAnswerIndex: 0,
-          explanation: "M(H₂O) = 2 × 1 + 16 = 18 g/mol.",
+          explanation: "M(NH₃) = 14 + 3 × 1 = 17 g/mol.",
         },
         {
           id: 'seconde_c_chimie_ch5_p2_ex3',
           type: 'mcq',
-          prompt: "Quelle est la masse molaire moléculaire du dioxyde de carbone CO₂ sachant que M(C) = 12 g/mol et M(O) = 16 g/mol ?",
-          options: [
-            "44 g/mol",
-            "28 g/mol",
-            "32 g/mol",
-            "40 g/mol",
-          ],
+          prompt: "Quelle est la masse molaire moléculaire de l'éthane C₂H₆ sachant que M(C) = 12 g/mol et M(H) = 1 g/mol ?",
+          options: ["30 g/mol","18 g/mol","78 g/mol","14 g/mol"],
           correctAnswerIndex: 0,
-          explanation: "M(CO₂) = 12 + 2 × 16 = 12 + 32 = 44 g/mol.",
+          explanation: "M(C₂H₆) = 2 × 12 + 6 × 1 = 24 + 6 = 30 g/mol.",
         },
         {
           id: 'seconde_c_chimie_ch5_p2_ex4',
@@ -5134,15 +5124,10 @@ export const chimie2deCEquationBilanChapter: CurriculumChapter = {
         {
           "id": "seconde_c_chimie_ch6_p2_ex2",
           "type": "mcq",
-          "prompt": "On chauffe 10 g de calcaire CaCO₃ qui se décompose en 5,6 g d'oxyde de calcium CaO et un dégagement de dioxyde de carbone CO₂. Quelle est la masse de CO₂ dégagée ?",
-          "options": [
-            "4,4 g",
-            "5,6 g",
-            "10 g",
-            "15,6 g"
-          ],
+          "prompt": "On chauffe 25 g de calcaire CaCO₃ qui se décompose en 14 g d'oxyde de calcium CaO et un dégagement de dioxyde de carbone CO₂. Quelle est la masse de CO₂ dégagée ?",
+          "options": ["11 g","14 g","25 g","39 g"],
           "correctAnswerIndex": 0,
-          "explanation": "D'après la loi de Lavoisier : m(CaCO₃) = m(CaO) + m(CO₂). Donc m(CO₂) = 10 - 5,6 = 4,4 g."
+          "explanation": "D'après la loi de Lavoisier : m(CaCO₃) = m(CaO) + m(CO₂). Donc m(CO₂) = 25 − 14 = 11 g."
         },
         {
           "id": "seconde_c_chimie_ch6_p2_ex3",
@@ -5460,15 +5445,10 @@ export const chimie2deCChlorureSodiumChapter: CurriculumChapter = {
         {
           "id": "seconde_c_chimie_ch7_p2_ex4",
           "type": "mcq",
-          "prompt": "Sachant que r(Na⁺) = 100 pm et r(Cl⁻) = 180 pm, quelle est la longueur de l'arête a de la maille élémentaire ?",
-          "options": [
-            "560 pm",
-            "280 pm",
-            "360 pm",
-            "200 pm"
-          ],
+          "prompt": "Le chlorure de potassium KCl a la même structure cristalline que NaCl. Sachant que r(K⁺) = 133 pm et r(Cl⁻) = 181 pm, quelle est la longueur de l'arête a de sa maille ?",
+          "options": ["628 pm","314 pm","362 pm","266 pm"],
           "correctAnswerIndex": 0,
-          "explanation": "Sur l'arête, a = 2 x [r(Na⁺) + r(Cl⁻)] = 2 x (100 + 180) = 2 x 280 = 560 pm."
+          "explanation": "Sur l'arête, a = 2 × [r(K⁺) + r(Cl⁻)] = 2 × (133 + 181) = 2 × 314 = 628 pm."
         },
         {
           "id": "seconde_c_chimie_ch7_p2_ex5",
@@ -6429,15 +6409,10 @@ export const chimie2deCSolutionsAcidesBasiquesChapter: CurriculumChapter = {
         {
           "id": "seconde_c_chimie_ch10_p2_ex2",
           "type": "mcq",
-          "prompt": "Quelle est la valeur du produit ionique de l'eau pure Ke = [H₃O⁺] × [OH⁻] à la température de 25 °C ?",
-          "options": [
-            "10⁻¹⁴",
-            "10⁻⁷",
-            "10¹⁴",
-            "1,0"
-          ],
+          "prompt": "À 25 °C, une solution aqueuse a une concentration [H₃O⁺] = 10⁻³ mol/L. Que vaut sa concentration [OH⁻] ?",
+          "options": ["10⁻¹¹ mol/L","10⁻³ mol/L","10¹¹ mol/L","10⁻¹⁷ mol/L"],
           "correctAnswerIndex": 0,
-          "explanation": "À 25 °C, le produit des concentrations molaires des ions hydronium et hydroxyde dans toute solution aqueuse est constant et vaut Ke = 10⁻¹⁴."
+          "explanation": "Ke = [H₃O⁺] × [OH⁻] = 10⁻¹⁴, donc [OH⁻] = 10⁻¹⁴ / 10⁻³ = 10⁻¹¹ mol/L (solution acide)."
         },
         {
           "id": "seconde_c_chimie_ch10_p2_ex3",

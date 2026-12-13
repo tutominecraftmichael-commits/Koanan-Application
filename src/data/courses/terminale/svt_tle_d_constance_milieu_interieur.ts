@@ -1163,15 +1163,10 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
           "exercise": {
             "id": "terminale_d_svt_l05_constance_milieu_interieur_p05_q2",
             "type": "mcq",
-            "prompt": "Au bout de 28 minutes après l’injection de chlorure de sodium, la diurèse vaut environ :",
-            "options": [
-              "4,3 centimètres cubes par minute, inchangée",
-              "1 centimètre cube par minute",
-              "3,80 centimètres cubes par minute exactement depuis le début",
-              "0 centimètre cube par minute définitivement"
-            ],
+            "prompt": "Avant l’injection de chlorure de sodium, la diurèse est d’environ 4,3 centimètres cubes par minute ; 28 minutes après, elle n’est plus que d’environ 1 centimètre cube par minute. De combien a-t-elle diminué ?",
+            "options": ["5,3 centimètres cubes par minute","3,3 centimètres cubes par minute","1 centimètre cube par minute","4,3 centimètres cubes par minute"],
             "correctAnswerIndex": 1,
-            "explanation": "Analyse du graphe de la régulation du sodium."
+            "explanation": "4,3 − 1 = 3,3 centimètres cubes par minute : l’injection de sel fait chuter fortement la diurèse avant qu’elle ne remonte."
           }
         },
         {
@@ -1304,15 +1299,10 @@ export const SVT_TLE_D_L05_CONSTANCE_MILIEU_INTERIEUR: CurriculumChapter = {
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p05_q2",
           "type": "mcq",
-          "prompt": "Au bout de 28 minutes après l’injection de chlorure de sodium, la diurèse vaut environ :",
-          "options": [
-            "4,3 centimètres cubes par minute, inchangée",
-            "1 centimètre cube par minute",
-            "3,80 centimètres cubes par minute exactement depuis le début",
-            "0 centimètre cube par minute définitivement"
-          ],
+          "prompt": "Avant l’injection de chlorure de sodium, la diurèse est d’environ 4,3 centimètres cubes par minute ; 28 minutes après, elle n’est plus que d’environ 1 centimètre cube par minute. De combien a-t-elle diminué ?",
+          "options": ["5,3 centimètres cubes par minute","3,3 centimètres cubes par minute","1 centimètre cube par minute","4,3 centimètres cubes par minute"],
           "correctAnswerIndex": 1,
-          "explanation": "Analyse du graphe de la régulation du sodium."
+          "explanation": "4,3 − 1 = 3,3 centimètres cubes par minute : l’injection de sel fait chuter fortement la diurèse avant qu’elle ne remonte."
         },
         {
           "id": "terminale_d_svt_l05_constance_milieu_interieur_p05_q3",

@@ -1051,16 +1051,11 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_entd_l1_algebre_ch2_p1_q2',
               type: 'mcq',
               prompt:
-                'Sans calculatrice, parmi les nombres suivants, lequel est divisible par **$12$** ?',
-              options: [
-                '$17\\,661$',
-                '$13\\,110$',
-                '$156\\,009$',
-                '$302\\,328$',
-              ],
+                "Sans calculatrice, parmi les nombres suivants, lequel est divisible par **$12$** ?",
+              options: ["$25\\,734$","$18\\,018$","$31\\,412$","$41\\,316$"],
               correctAnswerIndex: 3,
               explanation:
-                'Un entier est divisible par $12$ ssi il est divisible par $3$ et par $4$. Pour $302\\,328$, la somme des chiffres vaut $3+0+2+3+2+8 = 18$ (multiple de $3$) et les 2 derniers chiffres forment $28 = 4 \\times 7$ (multiple de $4$). $17\\,661$ et $156\\,009$ sont impairs ; $13\\,110$ finit par $10$, non multiple de $4$.',
+                "Divisible par $12$ ssi divisible par $3$ et par $4$. Pour $41\\,316$ : $4+1+3+1+6 = 15$ (multiple de $3$) et $16 = 4 \\times 4$. $25\\,734$ et $18\\,018$ finissent par $34$ et $18$, non multiples de $4$ ; $31\\,412$ a une somme de chiffres $11$, non multiple de $3$.",
             },
           },
           {
@@ -3383,16 +3378,11 @@ export const ALGEBRE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_entd_l1_algebre_ch4_p3_q3',
               type: 'mcq',
               prompt:
-                'Soit $j = e^{2i\\pi/3}$. Que vaut l’expression $(1 + j)^{2025}$ ?',
-              options: [
-                '$1$',
-                '$-1$',
-                '$j$',
-                '$-j^2$',
-              ],
-              correctAnswerIndex: 1,
+                "Soit $j = e^{2i\\pi/3}$. Que vaut l’expression $(1 + j)^{2024}$ ?",
+              options: ["$1$","$-1$","$j$","$-j^2$"],
+              correctAnswerIndex: 2,
               explanation:
-                'Comme $1 + j + j^2 = 0$, on a $1 + j = -j^2$. Donc $(1 + j)^{2025} = (-j^2)^{2025} = (-1)^{2025} j^{4050}$. Or $4050 = 3 \\times 1350$, donc $j^{4050} = (j^3)^{1350} = 1$, et $(-1)^{2025} = -1$. D’où $(1 + j)^{2025} = -1$.',
+                "$1 + j + j^2 = 0$ donne $1 + j = -j^2$. Donc $(1 + j)^{2024} = (-1)^{2024} j^{4048} = j^{4048}$. Or $4048 = 3 \\times 1349 + 1$, donc $j^{4048} = (j^3)^{1349} \\times j = j$.",
             },
           },
           {

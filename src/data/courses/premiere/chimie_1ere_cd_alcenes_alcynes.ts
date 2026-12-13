@@ -397,15 +397,10 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_chimie_l02_alcenes_alcynes_p02_q4",
             "type": "mcq",
-            "prompt": "Le (E)-but-2-ène est aussi appelé :",
-            "options": [
-              "Cis-but-2-ène",
-              "But-2-yne",
-              "Trans-but-2-ène",
-              "Cyclobutane"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "E correspond à la disposition trans : les méthyles sont de côtés opposés."
+            "prompt": "Le (Z)-pent-2-ène est aussi appelé :",
+            "options": ["Cis-pent-2-ène","Pent-2-yne","Trans-pent-2-ène","Cyclopentane"],
+            "correctAnswerIndex": 0,
+            "explanation": "Z correspond à la disposition cis : les deux groupes portés par la double liaison sont du même côté."
           }
         },
         {
@@ -522,15 +517,10 @@ export const CHIMIE_1ERE_CD_L02_ALCENES_ALCYNES: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l02_alcenes_alcynes_p02_q4",
           "type": "mcq",
-          "prompt": "Le (E)-but-2-ène est aussi appelé :",
-          "options": [
-            "Cis-but-2-ène",
-            "But-2-yne",
-            "Trans-but-2-ène",
-            "Cyclobutane"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "E correspond à la disposition trans : les méthyles sont de côtés opposés."
+          "prompt": "Le (Z)-pent-2-ène est aussi appelé :",
+          "options": ["Cis-pent-2-ène","Pent-2-yne","Trans-pent-2-ène","Cyclopentane"],
+          "correctAnswerIndex": 0,
+          "explanation": "Z correspond à la disposition cis : les deux groupes portés par la double liaison sont du même côté."
         },
         {
           "id": "premiere_c_chimie_l02_alcenes_alcynes_p02_q5",

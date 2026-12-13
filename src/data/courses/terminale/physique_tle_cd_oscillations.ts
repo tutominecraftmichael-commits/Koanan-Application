@@ -687,14 +687,10 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l05_oscillations_p03_q4",
             "type": "fill_words",
-            "prompt": "Pour x = 2 × 10⁻²·cos(40πt − π/6), la fréquence propre vaut N₀ = ___ Hz.",
-            "options": [
-              "20",
-              "40",
-              "0,05"
-            ],
+            "prompt": "Pour x = 3 × 10⁻²·cos(50πt + π/3), la fréquence propre vaut N₀ = ___ Hz.",
+            "options": ["25","50","0,04"],
             "correctAnswerIndex": 0,
-            "explanation": "ω₀ = 40π rad/s, donc N₀ = ω₀ / 2π = 20 Hz."
+            "explanation": "ω₀ = 50π rad/s, donc N₀ = ω₀ / 2π = 25 Hz (et T₀ = 0,04 s)."
           }
         },
         {
@@ -812,14 +808,10 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l05_oscillations_p03_q4",
           "type": "fill_words",
-          "prompt": "Pour x = 2 × 10⁻²·cos(40πt − π/6), la fréquence propre vaut N₀ = ___ Hz.",
-          "options": [
-            "20",
-            "40",
-            "0,05"
-          ],
+          "prompt": "Pour x = 3 × 10⁻²·cos(50πt + π/3), la fréquence propre vaut N₀ = ___ Hz.",
+          "options": ["25","50","0,04"],
           "correctAnswerIndex": 0,
-          "explanation": "ω₀ = 40π rad/s, donc N₀ = ω₀ / 2π = 20 Hz."
+          "explanation": "ω₀ = 50π rad/s, donc N₀ = ω₀ / 2π = 25 Hz (et T₀ = 0,04 s)."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p03_q5",
@@ -994,15 +986,10 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l05_oscillations_p04_q5",
             "type": "mcq",
-            "prompt": "Un oscillateur de pulsation propre ω₀ = 7,85 rad/s passe par sa position d'équilibre (x₀ = 0) à t = 0 avec une vitesse de valeur 0,5 m/s. L'amplitude de ses oscillations vaut :",
-            "options": [
-              "Xm = 0,064 m",
-              "Xm = 0,5 m",
-              "Xm = 7,85 m",
-              "Xm = 0,8 m"
-            ],
+            "prompt": "Un oscillateur de pulsation propre ω₀ = 12,5 rad/s passe par sa position d'équilibre (x₀ = 0) à t = 0 avec une vitesse de valeur 0,75 m/s. L'amplitude de ses oscillations vaut :",
+            "options": ["Xm = 0,06 m","Xm = 0,75 m","Xm = 12,5 m","Xm = 0,5 m"],
             "correctAnswerIndex": 0,
-            "explanation": "En x₀ = 0, la vitesse est maximale : |v₀| = ω₀·Xm, donc Xm = 0,5/7,85 ≈ 0,064 m ; 0,8 s est la période propre T₀."
+            "explanation": "En x₀ = 0, la vitesse est maximale : |v₀| = ω₀·Xm, donc Xm = 0,75/12,5 = 0,06 m ; 0,5 s est environ la période propre T₀ = 2π/12,5."
           }
         },
         {
@@ -1111,15 +1098,10 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l05_oscillations_p04_q5",
           "type": "mcq",
-          "prompt": "Un oscillateur de pulsation propre ω₀ = 7,85 rad/s passe par sa position d'équilibre (x₀ = 0) à t = 0 avec une vitesse de valeur 0,5 m/s. L'amplitude de ses oscillations vaut :",
-          "options": [
-            "Xm = 0,064 m",
-            "Xm = 0,5 m",
-            "Xm = 7,85 m",
-            "Xm = 0,8 m"
-          ],
+          "prompt": "Un oscillateur de pulsation propre ω₀ = 12,5 rad/s passe par sa position d'équilibre (x₀ = 0) à t = 0 avec une vitesse de valeur 0,75 m/s. L'amplitude de ses oscillations vaut :",
+          "options": ["Xm = 0,06 m","Xm = 0,75 m","Xm = 12,5 m","Xm = 0,5 m"],
           "correctAnswerIndex": 0,
-          "explanation": "En x₀ = 0, la vitesse est maximale : |v₀| = ω₀·Xm, donc Xm = 0,5/7,85 ≈ 0,064 m ; 0,8 s est la période propre T₀."
+          "explanation": "En x₀ = 0, la vitesse est maximale : |v₀| = ω₀·Xm, donc Xm = 0,75/12,5 = 0,06 m ; 0,5 s est environ la période propre T₀ = 2π/12,5."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p04_q6",
@@ -1259,15 +1241,10 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l05_oscillations_p05_q4",
             "type": "mcq",
-            "prompt": "Un oscillateur (m = 0,1 kg, k = 10 N/m) est, à t = 0, en x₀ = 2 cm avec une vitesse de 0,2 m/s. Son énergie mécanique vaut :",
-            "options": [
-              "4 × 10⁻³ J",
-              "4 J",
-              "2 × 10⁻³ J",
-              "0,28 J"
-            ],
+            "prompt": "Un oscillateur (m = 0,2 kg, k = 20 N/m) est, à t = 0, en x₀ = 3 cm avec une vitesse de 0,4 m/s. Son énergie mécanique vaut :",
+            "options": ["2,5 × 10⁻² J","1,6 × 10⁻² J","9 × 10⁻³ J","25 J"],
             "correctAnswerIndex": 0,
-            "explanation": "E₀ = ½·m·v₀² + ½·k·x₀² = ½ × 0,1 × 0,2² + ½ × 10 × 0,02² = 4 × 10⁻³ J ; 0,28 est la vitesse à l'équilibre, en m/s."
+            "explanation": "E₀ = ½·m·v₀² + ½·k·x₀² = ½ × 0,2 × 0,4² + ½ × 20 × 0,03² = 0,016 + 0,009 = 2,5 × 10⁻² J."
           }
         },
         {
@@ -1384,15 +1361,10 @@ export const PHYSIQUE_TLE_CD_L05_OSCILLATIONS: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l05_oscillations_p05_q4",
           "type": "mcq",
-          "prompt": "Un oscillateur (m = 0,1 kg, k = 10 N/m) est, à t = 0, en x₀ = 2 cm avec une vitesse de 0,2 m/s. Son énergie mécanique vaut :",
-          "options": [
-            "4 × 10⁻³ J",
-            "4 J",
-            "2 × 10⁻³ J",
-            "0,28 J"
-          ],
+          "prompt": "Un oscillateur (m = 0,2 kg, k = 20 N/m) est, à t = 0, en x₀ = 3 cm avec une vitesse de 0,4 m/s. Son énergie mécanique vaut :",
+          "options": ["2,5 × 10⁻² J","1,6 × 10⁻² J","9 × 10⁻³ J","25 J"],
           "correctAnswerIndex": 0,
-          "explanation": "E₀ = ½·m·v₀² + ½·k·x₀² = ½ × 0,1 × 0,2² + ½ × 10 × 0,02² = 4 × 10⁻³ J ; 0,28 est la vitesse à l'équilibre, en m/s."
+          "explanation": "E₀ = ½·m·v₀² + ½·k·x₀² = ½ × 0,2 × 0,4² + ½ × 20 × 0,03² = 0,016 + 0,009 = 2,5 × 10⁻² J."
         },
         {
           "id": "terminale_c_physique_l05_oscillations_p05_q5",

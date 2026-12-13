@@ -590,16 +590,11 @@ export const ALGO_PYTHON_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'srit_py_c1_p3_q5',
               type: 'mcq',
               prompt:
-                'Combien de tours effectue la boucle :\n`for i in range(5):`\n`    i = i + 10` ?',
-              options: [
-                '5 tours',
-                '1 seul tour',
-                '0 tour',
-                'Une boucle infinie',
-              ],
+                "Combien de tours effectue la boucle :\n`for i in range(2, 9):`\n`    i = i * 3` ?",
+              options: ["7 tours","8 tours","2 tours","Une boucle infinie"],
               correctAnswerIndex: 0,
               explanation:
-                'À chaque nouvelle itération, la boucle for réaffecte à i la valeur suivante produite par l\'itérateur range(5) (0, 1, 2, 3, 4), ignorant la modification i = i + 10 effectuée à la fin du tour précédent.',
+                "range(2, 9) produit 2, 3, 4, 5, 6, 7, 8 : 7 valeurs. À chaque tour, la boucle for réaffecte i à la valeur suivante de l’itérateur, en ignorant i = i * 3.",
             },
           },
           {

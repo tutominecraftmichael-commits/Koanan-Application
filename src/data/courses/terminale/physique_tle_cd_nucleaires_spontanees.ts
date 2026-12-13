@@ -1493,15 +1493,10 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l18_nucleaires_spontanees_p06_q3",
             "type": "mcq",
-            "prompt": "L'activité initiale de l'échantillon de 1 mg de césium 137 (T = 8,25 × 10⁸ s) vaut environ :",
-            "options": [
-              "1 180 Bq",
-              "1350 désintégrations par minute",
-              "3,69 × 10⁹ Bq",
-              "0,13 par an"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "N₀ = (1 × 10⁻³/137) × 6,02 × 10²³ ≈ 4,4 × 10¹⁸ noyaux ; λ = ln 2/T ≈ 8,4 × 10⁻¹⁰ s⁻¹ ; A₀ = λ·N₀ ≈ 3,69 × 10⁹ Bq."
+            "prompt": "Un échantillon contient 1 mg de cobalt 60 (M = 60 g/mol ; T = 1,66 × 10⁸ s ; Nₐ = 6,02 × 10²³ mol⁻¹). Son activité initiale vaut environ :",
+            "options": ["4,2 × 10¹⁰ Bq","3,69 × 10⁹ Bq","1,0 × 10¹⁹ Bq","4,2 × 10⁻⁹ Bq"],
+            "correctAnswerIndex": 0,
+            "explanation": "N₀ = (1 × 10⁻³/60) × 6,02 × 10²³ ≈ 1,0 × 10¹⁹ noyaux ; λ = ln 2/T ≈ 4,2 × 10⁻⁹ s⁻¹ ; A₀ = λ·N₀ ≈ 4,2 × 10¹⁰ Bq."
           }
         },
         {
@@ -1533,15 +1528,10 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l18_nucleaires_spontanees_p06_q5",
             "type": "mcq",
-            "prompt": "Un bois ancien donne 212 désintégrations par minute, un bois jeune de même masse 1350 (période du carbone 14 : 5590 ans). L'âge du bois ancien est de :",
-            "options": [
-              "14 930 ans",
-              "5 590 ans",
-              "1 350 ans",
-              "212 ans"
-            ],
+            "prompt": "Un bois ancien donne 340 désintégrations par minute, un bois jeune de même masse 1360 (période du carbone 14 : 5590 ans). L'âge du bois ancien est de :",
+            "options": ["11 180 ans","5 590 ans","22 360 ans","1 360 ans"],
             "correctAnswerIndex": 0,
-            "explanation": "t = (5590/ln 2) × ln(1350/212) ≈ 14 930 ans ; 5 590 ans n'est que la période."
+            "explanation": "1360/340 = 4 = 2² : l'activité a été divisée par 2 deux fois, donc t = 2T = 11 180 ans. Avec la formule : t = (5590/ln 2) × ln 4 = 11 180 ans."
           }
         },
         {
@@ -1554,15 +1544,10 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l18_nucleaires_spontanees_p06_q6",
             "type": "mcq",
-            "prompt": "La période du carbone 14 vaut T = 5590 ans. Sa constante radioactive vaut environ :",
-            "options": [
-              "0,13 par an",
-              "3,93 × 10⁻¹² s⁻¹",
-              "5,81 × 10⁻⁸ s⁻¹",
-              "3,69 × 10⁹ Bq"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "λ = ln 2/T avec T = 5590 × 3,15 × 10⁷ s ≈ 1,76 × 10¹¹ s : λ ≈ 3,93 × 10⁻¹² s⁻¹ (5,81 × 10⁻⁸ s⁻¹ est la constante du polonium 210)."
+            "prompt": "La période du radon 222 vaut T = 3,8 jours. Sa constante radioactive vaut environ :",
+            "options": ["2,1 × 10⁻⁶ s⁻¹","3,93 × 10⁻¹² s⁻¹","1,8 × 10⁻¹ s⁻¹","5,5 jours"],
+            "correctAnswerIndex": 0,
+            "explanation": "λ = ln 2/T avec T = 3,8 × 86 400 s ≈ 3,28 × 10⁵ s : λ ≈ 2,1 × 10⁻⁶ s⁻¹. 0,18 est la valeur par jour, pas par seconde."
           }
         },
         {
@@ -1626,15 +1611,10 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p06_q3",
           "type": "mcq",
-          "prompt": "L'activité initiale de l'échantillon de 1 mg de césium 137 (T = 8,25 × 10⁸ s) vaut environ :",
-          "options": [
-            "1 180 Bq",
-            "1350 désintégrations par minute",
-            "3,69 × 10⁹ Bq",
-            "0,13 par an"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "N₀ = (1 × 10⁻³/137) × 6,02 × 10²³ ≈ 4,4 × 10¹⁸ noyaux ; λ = ln 2/T ≈ 8,4 × 10⁻¹⁰ s⁻¹ ; A₀ = λ·N₀ ≈ 3,69 × 10⁹ Bq."
+          "prompt": "Un échantillon contient 1 mg de cobalt 60 (M = 60 g/mol ; T = 1,66 × 10⁸ s ; Nₐ = 6,02 × 10²³ mol⁻¹). Son activité initiale vaut environ :",
+          "options": ["4,2 × 10¹⁰ Bq","3,69 × 10⁹ Bq","1,0 × 10¹⁹ Bq","4,2 × 10⁻⁹ Bq"],
+          "correctAnswerIndex": 0,
+          "explanation": "N₀ = (1 × 10⁻³/60) × 6,02 × 10²³ ≈ 1,0 × 10¹⁹ noyaux ; λ = ln 2/T ≈ 4,2 × 10⁻⁹ s⁻¹ ; A₀ = λ·N₀ ≈ 4,2 × 10¹⁰ Bq."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p06_q4",
@@ -1650,28 +1630,18 @@ export const PHYSIQUE_TLE_CD_L18_NUCLEAIRES_SPONTANEES: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p06_q5",
           "type": "mcq",
-          "prompt": "Un bois ancien donne 212 désintégrations par minute, un bois jeune de même masse 1350 (période du carbone 14 : 5590 ans). L'âge du bois ancien est de :",
-          "options": [
-            "14 930 ans",
-            "5 590 ans",
-            "1 350 ans",
-            "212 ans"
-          ],
+          "prompt": "Un bois ancien donne 340 désintégrations par minute, un bois jeune de même masse 1360 (période du carbone 14 : 5590 ans). L'âge du bois ancien est de :",
+          "options": ["11 180 ans","5 590 ans","22 360 ans","1 360 ans"],
           "correctAnswerIndex": 0,
-          "explanation": "t = (5590/ln 2) × ln(1350/212) ≈ 14 930 ans ; 5 590 ans n'est que la période."
+          "explanation": "1360/340 = 4 = 2² : l'activité a été divisée par 2 deux fois, donc t = 2T = 11 180 ans. Avec la formule : t = (5590/ln 2) × ln 4 = 11 180 ans."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p06_q6",
           "type": "mcq",
-          "prompt": "La période du carbone 14 vaut T = 5590 ans. Sa constante radioactive vaut environ :",
-          "options": [
-            "0,13 par an",
-            "3,93 × 10⁻¹² s⁻¹",
-            "5,81 × 10⁻⁸ s⁻¹",
-            "3,69 × 10⁹ Bq"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "λ = ln 2/T avec T = 5590 × 3,15 × 10⁷ s ≈ 1,76 × 10¹¹ s : λ ≈ 3,93 × 10⁻¹² s⁻¹ (5,81 × 10⁻⁸ s⁻¹ est la constante du polonium 210)."
+          "prompt": "La période du radon 222 vaut T = 3,8 jours. Sa constante radioactive vaut environ :",
+          "options": ["2,1 × 10⁻⁶ s⁻¹","3,93 × 10⁻¹² s⁻¹","1,8 × 10⁻¹ s⁻¹","5,5 jours"],
+          "correctAnswerIndex": 0,
+          "explanation": "λ = ln 2/T avec T = 3,8 × 86 400 s ≈ 3,28 × 10⁵ s : λ ≈ 2,1 × 10⁻⁶ s⁻¹. 0,18 est la valeur par jour, pas par seconde."
         },
         {
           "id": "terminale_c_physique_l18_nucleaires_spontanees_p06_relier",

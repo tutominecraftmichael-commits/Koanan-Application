@@ -926,10 +926,10 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_numerique_l04_limites_continuite_p04_q6",
             "type": "fill_words",
-            "prompt": "Avec $f(x) = x^2$ si $x \\leq 3$ et $f(x) = 2x + 1$ si $x > 3$, on calcule la limite à droite en $3$ avec l'expression ___.",
-            "options": ["$2x + 1$","$x^2$","$x + 3$"],
+            "prompt": "Avec $f(x) = 3x - 1$ si $x < 2$ et $f(x) = x^2 + 1$ si $x \\geq 2$, on calcule la limite à gauche en $2$ avec l'expression ___.",
+            "options": ["$3x - 1$","$x^2 + 1$","$x - 2$"],
             "correctAnswerIndex": 0,
-            "explanation": "À droite de $3$, $x > 3$ : c'est l'expression $2x + 1$ qui s'applique."
+            "explanation": "À gauche de $2$, $x < 2$ : c'est l'expression $3x - 1$ qui s'applique."
           }
         },
         {
@@ -1024,10 +1024,10 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l04_limites_continuite_p04_q6",
           "type": "fill_words",
-          "prompt": "Avec $f(x) = x^2$ si $x \\leq 3$ et $f(x) = 2x + 1$ si $x > 3$, on calcule la limite à droite en $3$ avec l'expression ___.",
-          "options": ["$2x + 1$","$x^2$","$x + 3$"],
+          "prompt": "Avec $f(x) = 3x - 1$ si $x < 2$ et $f(x) = x^2 + 1$ si $x \\geq 2$, on calcule la limite à gauche en $2$ avec l'expression ___.",
+          "options": ["$3x - 1$","$x^2 + 1$","$x - 2$"],
           "correctAnswerIndex": 0,
-          "explanation": "À droite de $3$, $x > 3$ : c'est l'expression $2x + 1$ qui s'applique."
+          "explanation": "À gauche de $2$, $x < 2$ : c'est l'expression $3x - 1$ qui s'applique."
         },
         {
           "id": "premiere_d_maths_numerique_l04_limites_continuite_p04_relier",
@@ -1445,15 +1445,10 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_numerique_l04_limites_continuite_p06_q6",
             "type": "mcq",
-            "prompt": "Que vaut la limite en $-2$ de $\\frac{x^2 - 4}{x + 2}$ ?",
-            "options": [
-              "$0$",
-              "$4$",
-              "$-2$",
-              "$-4$"
-            ],
+            "prompt": "Que vaut la limite en $5$ de $\\frac{x^2 - 25}{x - 5}$ ?",
+            "options": ["$0$","$5$","$25$","$10$"],
             "correctAnswerIndex": 3,
-            "explanation": "Après simplification, $\\frac{x^2 - 4}{x + 2} = x - 2$, donc la limite vaut $(-2) - 2 = -4$."
+            "explanation": "Après simplification, $\\frac{x^2 - 25}{x - 5} = x + 5$, donc la limite vaut $5 + 5 = 10$."
           }
         },
         {
@@ -1543,15 +1538,10 @@ export const MATHS_1ERE_D_L04_LIMITES_CONTINUITE: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l04_limites_continuite_p06_q6",
           "type": "mcq",
-          "prompt": "Que vaut la limite en $-2$ de $\\frac{x^2 - 4}{x + 2}$ ?",
-          "options": [
-            "$0$",
-            "$4$",
-            "$-2$",
-            "$-4$"
-          ],
+          "prompt": "Que vaut la limite en $5$ de $\\frac{x^2 - 25}{x - 5}$ ?",
+          "options": ["$0$","$5$","$25$","$10$"],
           "correctAnswerIndex": 3,
-          "explanation": "Après simplification, $\\frac{x^2 - 4}{x + 2} = x - 2$, donc la limite vaut $(-2) - 2 = -4$."
+          "explanation": "Après simplification, $\\frac{x^2 - 25}{x - 5} = x + 5$, donc la limite vaut $5 + 5 = 10$."
         },
         {
           "id": "premiere_d_maths_numerique_l04_limites_continuite_p06_relier",

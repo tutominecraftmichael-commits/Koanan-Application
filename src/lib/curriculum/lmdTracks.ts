@@ -58,6 +58,16 @@ export const ENTD_L1_SUBJECT_IDS: StemSubjectId[] = [
   'lmd_anglais',
 ];
 
+/** ENTD 2 (Licence 2) — 2026-12-13 : 6 matières reçues, d'autres arriveront (ajouter ici + types.ts + pack). */
+export const ENTD_L2_SUBJECT_IDS: StemSubjectId[] = [
+  'lmd_analyse_convexe',
+  'lmd_droit_penal_affaires',
+  'lmd_marketing_digital',
+  'lmd_referencement_web',
+  'lmd_finances_publiques',
+  'lmd_environnement_numerique',
+];
+
 export const SRIT_L1_SUBJECT_IDS: StemSubjectId[] = [
   'lmd_logique_math',
   'lmd_structures_algebriques',
@@ -96,6 +106,14 @@ export const LMD_TRACKS: LmdTrackDefinition[] = [
         gradeLevel: 'lmd_entd_l1',
         hasCourses: true,
         subjectIds: ENTD_L1_SUBJECT_IDS,
+      },
+      {
+        level: 'l2',
+        shortLabel: 'L2',
+        fullLabel: 'Licence 2 (L2)',
+        gradeLevel: 'lmd_entd_l2',
+        hasCourses: true,
+        subjectIds: ENTD_L2_SUBJECT_IDS,
       },
     ],
   },

@@ -1014,15 +1014,10 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_chimie_l05_composes_oxygenes_p04_q6",
             "type": "mcq",
-            "prompt": "Dans la butan-2-one, le groupe C=O est porté par :",
-            "options": [
-              "Le carbone n°1",
-              "Le carbone n°2",
-              "Le carbone n°4",
-              "Un carbone de ramification"
-            ],
+            "prompt": "Dans la pentan-3-one, le groupe C=O est porté par :",
+            "options": ["Le carbone n°1","Le carbone n°3","Le carbone n°5","Un carbone de ramification"],
             "correctAnswerIndex": 1,
-            "explanation": "L'indice placé avant « one » est celui du carbone fonctionnel : ici 2."
+            "explanation": "L'indice placé avant « one » est celui du carbone fonctionnel : ici 3 (CH₃–CH₂–CO–CH₂–CH₃)."
           }
         },
         {
@@ -1123,15 +1118,10 @@ export const CHIMIE_1ERE_CD_L05_COMPOSES_OXYGENES: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p04_q6",
           "type": "mcq",
-          "prompt": "Dans la butan-2-one, le groupe C=O est porté par :",
-          "options": [
-            "Le carbone n°1",
-            "Le carbone n°2",
-            "Le carbone n°4",
-            "Un carbone de ramification"
-          ],
+          "prompt": "Dans la pentan-3-one, le groupe C=O est porté par :",
+          "options": ["Le carbone n°1","Le carbone n°3","Le carbone n°5","Un carbone de ramification"],
           "correctAnswerIndex": 1,
-          "explanation": "L'indice placé avant « one » est celui du carbone fonctionnel : ici 2."
+          "explanation": "L'indice placé avant « one » est celui du carbone fonctionnel : ici 3 (CH₃–CH₂–CO–CH₂–CH₃)."
         },
         {
           "id": "premiere_c_chimie_l05_composes_oxygenes_p04_relier",

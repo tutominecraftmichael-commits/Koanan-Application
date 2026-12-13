@@ -17,6 +17,12 @@ export const LMD_COMMON_RULES = [
   'Fournis un corrigé complet, rigoureux et détaillé étape par étape pour chaque question.',
 ];
 
+/** Licence 2 (ENTD 2) : mêmes règles, niveau L2. */
+export const LMD_L2_RULES = [
+  'Niveau Licence 2 universitaire (LMD) : ton académique rigoureux, clair et professionnel, vouvoiement ou impératif direct (« Calculez », « Démontrez », « Analysez », « Qualifiez »).',
+  ...LMD_COMMON_RULES.slice(1),
+];
+
 export const LMD_ENTD_L1_TEMPLATES = {
   // =========================================================================
   // LOT 1 — MATHÉMATIQUES, INFORMATIQUE & RÉSEAUX
@@ -1398,6 +1404,219 @@ export const LMD_ENTD_L1_TEMPLATES = {
     notesClasse: {
       lmd_srit_l1: 'SRIT L1 (1COM3100 / 1COM3200) : English tenses (Present, Past, Present Perfect, Future), irregular verbs, modals, conditionals, Passive Voice, Reported Speech, Parts of Speech and IT/Telecom technical vocabulary.',
       lmd_entd_l1: 'ENTD L1 (1LAN3250) : English tenses, modals, conditionals, Passive Voice, Reported Speech, Parts of Speech and Business/Digital Economy vocabulary.',
+    },
+    exemples: [],
+  },
+
+  // =========================================================================
+  // ENTD 2 (LICENCE 2) — 2026-12-13
+  // =========================================================================
+  lmd_analyse_convexe: {
+    matiere: 'Analyse convexe et optimisation',
+    duree: '2 h',
+    source: 'Format universitaire Licence 2 — Épreuve d’Analyse convexe et optimisation (2 h, /20)',
+    reglesMatiere: [
+      ...LMD_L2_RULES,
+      'Toutes les expressions mathématiques en LaTeX ($...$). Exiger des justifications complètes : gradient, matrice hessienne, définie positivité (mineurs principaux ou valeurs propres), conditions du premier et du second ordre, multiplicateurs de Lagrange.',
+    ],
+    exercices: [
+      {
+        numero: 1,
+        points: 4,
+        nature: 'Questions de cours — topologie et convexité',
+        consignes: '4 affirmations courtes (1 pt chacune) à justifier : ouvert, fermé, borné, compact de $\\mathbb{R}^n$, ensemble convexe, fonction convexe ou strictement convexe, théorème de Weierstrass. Chaque réponse est prouvée ou réfutée par un contre-exemple.',
+      },
+      {
+        numero: 2,
+        points: 5,
+        nature: 'Convexité d’une fonction de deux variables',
+        consignes: 'Pour une fonction $f(x, y)$ polynomiale de degré 2 ou 3 : calcul du gradient et de la hessienne, étude de son signe (mineurs principaux), conclusion sur la convexité de $f$ sur $\\mathbb{R}^2$ ou sur un domaine donné.',
+      },
+      {
+        numero: 3,
+        points: 6,
+        nature: 'Optimisation sans contrainte',
+        consignes: 'Recherche des points critiques d’une fonction de deux variables, nature de chacun (minimum local, maximum local, point selle) par la hessienne, puis discussion du caractère global grâce à la convexité. Contexte économique possible (coût ou profit d’une entreprise).',
+      },
+      {
+        numero: 4,
+        points: 5,
+        nature: 'Optimisation avec contrainte d’égalité (Lagrange)',
+        consignes: 'Problème économique concret (maximiser une utilité ou minimiser un coût sous contrainte budgétaire ou de production) : écriture du lagrangien, conditions du premier ordre, résolution du système, vérification par la hessienne bordée et interprétation du multiplicateur.',
+      },
+    ],
+    notesClasse: {
+      lmd_entd_l2: 'ENTD L2 : rappels topologiques dans R^n, ensembles et fonctions convexes, gradient et hessienne, optimisation sans contrainte, contraintes d’égalité (Lagrange, hessienne bordée), méthodes numériques (gradient, Newton).',
+    },
+    exemples: [],
+  },
+
+  lmd_droit_penal_affaires: {
+    matiere: 'Droit pénal des affaires',
+    duree: '2 h',
+    source: 'Format universitaire Licence 2 — Épreuve de Droit pénal des affaires (2 h, /20)',
+    reglesMatiere: [
+      ...LMD_L2_RULES,
+      'Pas de LaTeX ni de signe $ : texte juridique clair. Exiger la méthode du cas pratique : faits, problème de droit, règle (élément légal, matériel, moral), application, solution et peines encourues.',
+    ],
+    exercices: [
+      {
+        numero: 1,
+        points: 4,
+        nature: 'Questions de cours',
+        consignes: '4 questions courtes (1 pt chacune) : principe de légalité, éléments constitutifs de l’infraction, responsabilité pénale des personnes morales, différence entre deux infractions voisines (escroquerie et abus de confiance, vol et recel, faux et usage de faux).',
+      },
+      {
+        numero: 2,
+        points: 8,
+        nature: 'Cas pratique — infractions contre les biens dans l’entreprise',
+        consignes: 'Scénario concret dans une société commerciale (paiement mobile, comptable, gérant, client) : qualifier les faits (escroquerie, abus de confiance, vol, recel, faux), identifier les auteurs, complices et la personne morale éventuellement responsable, et indiquer les peines encourues.',
+      },
+      {
+        numero: 3,
+        points: 8,
+        nature: 'Cas pratique — droit pénal des sociétés et criminalité économique',
+        consignes: 'Scénario impliquant un dirigeant de société (abus de biens sociaux, infractions liées à la constitution ou à l’information sociale, banqueroute, corruption, blanchiment ou cybercriminalité) : qualification, conditions de chaque infraction, procédure et preuve (cadre OHADA et organes de lutte), solution motivée.',
+      },
+    ],
+    notesClasse: {
+      lmd_entd_l2: 'ENTD L2 : sources et légalité, constitution de l’infraction et responsabilité, escroquerie, abus de confiance, vol, recel, faux, infractions liées aux sociétés, abus de biens sociaux, difficultés des entreprises, corruption, blanchiment, cybercriminalité, preuve.',
+    },
+    exemples: [],
+  },
+
+  lmd_marketing_digital: {
+    matiere: 'Marketing digital',
+    duree: '2 h',
+    source: 'Format universitaire Licence 2 — Épreuve de Marketing digital (2 h, /20)',
+    reglesMatiere: [
+      ...LMD_L2_RULES,
+      'Texte clair ; calculs simples (taux de conversion, taux d’ouverture, coût par clic, retour sur investissement) écrits en LaTeX ($...$) seulement quand il y a une formule.',
+    ],
+    exercices: [
+      {
+        numero: 1,
+        points: 5,
+        nature: 'Questions de cours',
+        consignes: '5 questions courtes (1 pt chacune) : définition et évolution du marketing digital, ses caractéristiques (interactivité, mesurabilité, ciblage, personnalisation), différences avec le marketing traditionnel, inbound et outbound, SEO et SEA.',
+      },
+      {
+        numero: 2,
+        points: 7,
+        nature: 'Étude de cas — stratégie inbound ou outbound',
+        consignes: 'Une entreprise locale (boutique en ligne, start-up, PME de services) veut se faire connaître : analyser sa situation, choisir entre inbound, outbound ou une combinaison des deux en justifiant, et proposer les actions concrètes à chaque étape (attirer, convertir, conclure, fidéliser).',
+      },
+      {
+        numero: 3,
+        points: 8,
+        nature: 'Exercice chiffré — canaux et indicateurs',
+        consignes: 'À partir de données chiffrées données dans l’énoncé (campagne SEA, campagne d’emailing, trafic issu du SEO) : calculer des indicateurs (taux d’ouverture, taux de clic, taux de conversion, coût par acquisition, retour sur investissement), comparer les canaux et recommander le plus rentable.',
+      },
+    ],
+    notesClasse: {
+      lmd_entd_l2: 'ENTD L2 : généralités du marketing digital et transformation numérique, inbound et outbound marketing, outils et canaux (SEO, SEA, email marketing), tendances.',
+    },
+    exemples: [],
+  },
+
+  lmd_referencement_web: {
+    matiere: 'Référencement web (SEO, SEA et Web Analytics)',
+    duree: '2 h',
+    source: 'Format universitaire Licence 2 — Épreuve de Référencement web (2 h, /20)',
+    reglesMatiere: [
+      ...LMD_L2_RULES,
+      'Texte clair. Les balises HTML sont écrites en texte (ex. balise title, balise meta description, balise h1) ; indicateurs chiffrés en LaTeX ($...$) seulement quand il y a une formule.',
+    ],
+    exercices: [
+      {
+        numero: 1,
+        points: 5,
+        nature: 'Questions de cours',
+        consignes: '5 questions courtes (1 pt chacune) : fonctionnement d’un moteur de recherche (exploration, indexation, classement), recherche sémantique, les trois piliers du SEO (technique, éditorial, popularité), différence SEO et SEA, Core Web Vitals.',
+      },
+      {
+        numero: 2,
+        points: 7,
+        nature: 'Audit SEO d’une page',
+        consignes: 'Une page web d’entreprise est décrite en texte (titre, description, titres, images sans texte alternatif, adresse, temps de chargement) : relever les erreurs de référencement, proposer pour chacune la correction (balise title, meta description, hiérarchie des titres, attribut alt, URL lisible, performance) et justifier.',
+      },
+      {
+        numero: 3,
+        points: 8,
+        nature: 'Web Analytics — indicateurs et plan de marquage',
+        consignes: 'À partir de statistiques de visite données dans l’énoncé (sessions, pages vues, taux de rebond, conversions, sources de trafic) : calculer et interpréter des KPI, proposer un plan de marquage simple (événements à suivre) et un modèle d’attribution adapté, puis recommander deux actions.',
+      },
+    ],
+    notesClasse: {
+      lmd_entd_l2: 'ENTD L2 : évolution du web, moteurs de recherche et recherche sémantique, SEO technique, éditorial et popularité, HTML pour le SEO, JavaScript SEO et performances, outils, Web Analytics (KPI, plan de marquage, attribution).',
+    },
+    exemples: [],
+  },
+
+  lmd_finances_publiques: {
+    matiere: 'Finances publiques à l’ère du numérique',
+    duree: '2 h',
+    source: 'Format universitaire Licence 2 — Épreuve de Finances publiques (2 h, /20)',
+    reglesMatiere: [
+      ...LMD_L2_RULES,
+      'Texte clair ; calculs budgétaires (solde, taux de pression fiscale, part d’une dépense) en LaTeX ($...$) seulement quand il y a une formule.',
+    ],
+    exercices: [
+      {
+        numero: 1,
+        points: 5,
+        nature: 'Questions de cours',
+        consignes: '5 questions courtes (1 pt chacune) : définition et champ des finances publiques, principes budgétaires, étapes du cycle budgétaire, catégories de recettes et de dépenses publiques, apports du numérique (e-impôts, paiement mobile, budget-programme).',
+      },
+      {
+        numero: 2,
+        points: 7,
+        nature: 'Exercice chiffré — budget de l’État',
+        consignes: 'Un budget simplifié est donné en chiffres dans l’énoncé (recettes fiscales et non fiscales, dépenses de fonctionnement et d’investissement, service de la dette, PIB) : calculer le solde budgétaire, le taux de pression fiscale et la part de chaque dépense, puis commenter la situation.',
+      },
+      {
+        numero: 3,
+        points: 8,
+        nature: 'Dissertation ou étude de cas — numérisation des finances publiques',
+        consignes: 'Analyser l’effet de la numérisation (déclaration et paiement en ligne des impôts, dédouanement électronique, paiement mobile, gestion budgétaire informatisée) sur les recettes, la transparence et la lutte contre la fraude : avantages, limites et propositions, plan structuré.',
+      },
+    ],
+    notesClasse: {
+      lmd_entd_l2: 'ENTD L2 : introduction aux finances publiques, budget et cycle budgétaire, fiscalité et recettes, dépense publique, numérisation de la gestion budgétaire, digitalisation de la fiscalité, de la douane et du recouvrement.',
+    },
+    exemples: [],
+  },
+
+  lmd_environnement_numerique: {
+    matiere: 'Environnement, développement durable et numérique',
+    duree: '2 h',
+    source: 'Format universitaire Licence 2 — Épreuve d’Environnement, développement durable et numérique (2 h, /20)',
+    reglesMatiere: [
+      ...LMD_L2_RULES,
+      'Texte clair ; calculs d’empreinte (énergie, CO2) en LaTeX ($...$) seulement quand il y a une formule.',
+    ],
+    exercices: [
+      {
+        numero: 1,
+        points: 5,
+        nature: 'Questions de cours',
+        consignes: '5 questions courtes (1 pt chacune) : définitions de l’environnement et du développement durable, rapport Brundtland, les trois piliers, objectifs de développement durable, règles de gestion durable des ressources, double relation entre numérique et environnement.',
+      },
+      {
+        numero: 2,
+        points: 7,
+        nature: 'Exercice chiffré — empreinte du numérique',
+        consignes: 'À partir de données chiffrées données dans l’énoncé (consommation d’un appareil, nombre d’heures d’usage, facteur d’émission, durée de vie d’un équipement) : calculer une consommation d’énergie et une empreinte carbone, comparer deux usages et proposer des gestes de sobriété numérique.',
+      },
+      {
+        numero: 3,
+        points: 8,
+        nature: 'Étude de cas — numérique responsable dans une organisation',
+        consignes: 'Une entreprise ou une école veut réduire l’impact de son parc informatique : analyser la fabrication, l’usage et la fin de vie des équipements (déchets électroniques), proposer un plan de numérique responsable (allongement de la durée de vie, reconditionnement, collecte, écoconception) et justifier.',
+      },
+    ],
+    notesClasse: {
+      lmd_entd_l2: 'ENTD L2 : environnement et développement durable (Brundtland, ODD, règles de gestion des ressources), double relation numérique et environnement, empreinte du numérique et de l’IA, sobriété, déchets électroniques et numérique responsable.',
     },
     exemples: [],
   },

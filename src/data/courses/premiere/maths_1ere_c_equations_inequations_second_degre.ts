@@ -51,15 +51,10 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
           "exercise": {
             "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p01_q1",
             "type": "mcq",
-            "prompt": "Le discriminant du polynôme $P(x) = ax^2 + bx + c$ est :",
-            "options": [
-              "$\\Delta = b^2 + 4ac$",
-              "$\\Delta = b^2 - 4ac$",
-              "$\\Delta = 4ac - b^2$",
-              "$\\Delta = b - 4ac$"
-            ],
+            "prompt": "Le discriminant du polynôme $P(x) = 3x^2 - 5x + 2$ est :",
+            "options": ["$\\Delta = 49$","$\\Delta = 1$","$\\Delta = -1$","$\\Delta = 19$"],
             "correctAnswerIndex": 1,
-            "explanation": "Par définition, $\\Delta = b^2 - 4ac$."
+            "explanation": "$\\Delta = b^2 - 4ac = (-5)^2 - 4 \\times 3 \\times 2 = 25 - 24 = 1$."
           }
         },
         {
@@ -189,15 +184,10 @@ export const MATHS_1ERE_C_L01_EQUATIONS_INEQUATIONS_SECOND_DEGRE: CurriculumChap
         {
           "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p01_q1",
           "type": "mcq",
-          "prompt": "Le discriminant du polynôme $P(x) = ax^2 + bx + c$ est :",
-          "options": [
-            "$\\Delta = b^2 + 4ac$",
-            "$\\Delta = b^2 - 4ac$",
-            "$\\Delta = 4ac - b^2$",
-            "$\\Delta = b - 4ac$"
-          ],
+          "prompt": "Le discriminant du polynôme $P(x) = 3x^2 - 5x + 2$ est :",
+          "options": ["$\\Delta = 49$","$\\Delta = 1$","$\\Delta = -1$","$\\Delta = 19$"],
           "correctAnswerIndex": 1,
-          "explanation": "Par définition, $\\Delta = b^2 - 4ac$."
+          "explanation": "$\\Delta = b^2 - 4ac = (-5)^2 - 4 \\times 3 \\times 2 = 25 - 24 = 1$."
         },
         {
           "id": "premiere_c_maths_numerique_l01_equations_inequations_second_degre_p01_q2",

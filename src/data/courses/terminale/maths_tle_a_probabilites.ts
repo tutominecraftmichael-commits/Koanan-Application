@@ -651,10 +651,10 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_probabilites_l02_probabilites_p03_q4",
             "type": "fill_words",
-            "prompt": "Un dé pipé vérifie $P(1) = P(3) = P(4) = \\frac{1}{8}$ et $P(2) = P(6) = \\frac{1}{4}$. On en déduit $P(5)$ = ___.",
-            "options": ["$\\frac{1}{8}$","$\\frac{1}{4}$","$\\frac{3}{8}$","$\\frac{1}{2}$"],
+            "prompt": "Un dé pipé vérifie $P(1) = P(2) = \\frac{1}{6}$ et $P(3) = P(4) = P(5) = \\frac{1}{8}$. On en déduit $P(6)$ = ___.",
+            "options": ["$\\frac{7}{24}$","$\\frac{1}{6}$","$\\frac{5}{24}$","$\\frac{1}{8}$"],
             "correctAnswerIndex": 0,
-            "explanation": "$P(5) = 1 - \\frac{3}{8} - \\frac{2}{4} = \\frac{1}{8}$."
+            "explanation": "La somme des probabilités vaut $1$ : $P(6) = 1 - \\frac{2}{6} - \\frac{3}{8} = \\frac{24}{24} - \\frac{8}{24} - \\frac{9}{24} = \\frac{7}{24}$."
           }
         },
         {
@@ -765,10 +765,10 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_probabilites_l02_probabilites_p03_q4",
           "type": "fill_words",
-          "prompt": "Un dé pipé vérifie $P(1) = P(3) = P(4) = \\frac{1}{8}$ et $P(2) = P(6) = \\frac{1}{4}$. On en déduit $P(5)$ = ___.",
-          "options": ["$\\frac{1}{8}$","$\\frac{1}{4}$","$\\frac{3}{8}$","$\\frac{1}{2}$"],
+          "prompt": "Un dé pipé vérifie $P(1) = P(2) = \\frac{1}{6}$ et $P(3) = P(4) = P(5) = \\frac{1}{8}$. On en déduit $P(6)$ = ___.",
+          "options": ["$\\frac{7}{24}$","$\\frac{1}{6}$","$\\frac{5}{24}$","$\\frac{1}{8}$"],
           "correctAnswerIndex": 0,
-          "explanation": "$P(5) = 1 - \\frac{3}{8} - \\frac{2}{4} = \\frac{1}{8}$."
+          "explanation": "La somme des probabilités vaut $1$ : $P(6) = 1 - \\frac{2}{6} - \\frac{3}{8} = \\frac{24}{24} - \\frac{8}{24} - \\frac{9}{24} = \\frac{7}{24}$."
         },
         {
           "id": "terminale_a1_maths_probabilites_l02_probabilites_p03_q5",
@@ -910,10 +910,10 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_probabilites_l02_probabilites_p04_q4",
             "type": "fill_words",
-            "prompt": "Le nombre de tirages simultanés de $4$ pièces parmi $30$ est ___.",
-            "options": ["$27405$","$657720$","$120$","$30$"],
+            "prompt": "Le nombre de tirages simultanés de $3$ pièces parmi $20$ est ___.",
+            "options": ["$1140$","$6840$","$60$","$20$"],
             "correctAnswerIndex": 0,
-            "explanation": "$C_{30}^4 = \\frac{30 \\times 29 \\times 28 \\times 27}{24} = 27405$."
+            "explanation": "$C_{20}^3 = \\frac{20 \\times 19 \\times 18}{3 \\times 2 \\times 1} = \\frac{6840}{6} = 1140$. Le nombre $6840$ compterait les tirages avec ordre."
           }
         },
         {
@@ -1024,10 +1024,10 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_probabilites_l02_probabilites_p04_q4",
           "type": "fill_words",
-          "prompt": "Le nombre de tirages simultanés de $4$ pièces parmi $30$ est ___.",
-          "options": ["$27405$","$657720$","$120$","$30$"],
+          "prompt": "Le nombre de tirages simultanés de $3$ pièces parmi $20$ est ___.",
+          "options": ["$1140$","$6840$","$60$","$20$"],
           "correctAnswerIndex": 0,
-          "explanation": "$C_{30}^4 = \\frac{30 \\times 29 \\times 28 \\times 27}{24} = 27405$."
+          "explanation": "$C_{20}^3 = \\frac{20 \\times 19 \\times 18}{3 \\times 2 \\times 1} = \\frac{6840}{6} = 1140$. Le nombre $6840$ compterait les tirages avec ordre."
         },
         {
           "id": "terminale_a1_maths_probabilites_l02_probabilites_p04_q5",
@@ -1143,10 +1143,10 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_probabilites_l02_probabilites_p05_q2",
             "type": "fill_words",
-            "prompt": "On lance un dé ; $X = 0$ si le nombre est pair, $X = 1$ s'il est impair. L'ensemble $\\Omega'$ des valeurs de $X$ est ___.",
-            "options": ["$\\{0 ; 1\\}$","$\\{1 ; 2 ; 3 ; 4 ; 5 ; 6\\}$","$\\{0\\}$","$\\{2 ; 4 ; 6\\}$"],
+            "prompt": "On lance un dé ; $X = 2$ si le nombre obtenu est un multiple de $3$, $X = -1$ sinon. L'ensemble $\\Omega'$ des valeurs de $X$ est ___.",
+            "options": ["$\\{-1 ; 2\\}$","$\\{3 ; 6\\}$","$\\{1 ; 2 ; 3 ; 4 ; 5 ; 6\\}$","$\\{2\\}$"],
             "correctAnswerIndex": 0,
-            "explanation": "$X$ ne prend que les valeurs $0$ et $1$."
+            "explanation": "Les faces $3$ et $6$ donnent $X = 2$, les autres $X = -1$ : $X$ ne prend que les valeurs $-1$ et $2$."
           }
         },
         {
@@ -1273,10 +1273,10 @@ export const MATHS_TLE_A_L02_PROBABILITES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_probabilites_l02_probabilites_p05_q2",
           "type": "fill_words",
-          "prompt": "On lance un dé ; $X = 0$ si le nombre est pair, $X = 1$ s'il est impair. L'ensemble $\\Omega'$ des valeurs de $X$ est ___.",
-          "options": ["$\\{0 ; 1\\}$","$\\{1 ; 2 ; 3 ; 4 ; 5 ; 6\\}$","$\\{0\\}$","$\\{2 ; 4 ; 6\\}$"],
+          "prompt": "On lance un dé ; $X = 2$ si le nombre obtenu est un multiple de $3$, $X = -1$ sinon. L'ensemble $\\Omega'$ des valeurs de $X$ est ___.",
+          "options": ["$\\{-1 ; 2\\}$","$\\{3 ; 6\\}$","$\\{1 ; 2 ; 3 ; 4 ; 5 ; 6\\}$","$\\{2\\}$"],
           "correctAnswerIndex": 0,
-          "explanation": "$X$ ne prend que les valeurs $0$ et $1$."
+          "explanation": "Les faces $3$ et $6$ donnent $X = 2$, les autres $X = -1$ : $X$ ne prend que les valeurs $-1$ et $2$."
         },
         {
           "id": "terminale_a1_maths_probabilites_l02_probabilites_p05_q3",

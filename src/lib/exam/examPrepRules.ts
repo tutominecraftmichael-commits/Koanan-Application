@@ -32,6 +32,7 @@ export const EXAM_PREP_GRADES = [
   'terminale_c',
   'terminale_d',
   'lmd_entd_l1',
+  'lmd_entd_l2',
   'lmd_srit_l1',
 ] as const;
 
@@ -57,6 +58,7 @@ export const LITERARY_EXAM_SUBJECTS = [
   'lmd_ecriture_creative',
   'lmd_intro_droit',
   'lmd_anglais',
+  'lmd_droit_penal_affaires',
 ] as const;
 
 /** Fenêtre de préparation : KONAN prépare l'épreuve à partir de J-14. */
@@ -122,6 +124,8 @@ export function examSubjectKeyOf(subject: Pick<Subject, 'examSubjectKey'> & { na
   if (direct.isStemSubject && direct.stemSubjectId) return direct.stemSubjectId;
   const lmdEntd = matchSubjectToStemCurriculum(subject.name, 'lmd_entd_l1');
   if (lmdEntd.isStemSubject && lmdEntd.stemSubjectId) return lmdEntd.stemSubjectId;
+  const lmdEntd2 = matchSubjectToStemCurriculum(subject.name, 'lmd_entd_l2');
+  if (lmdEntd2.isStemSubject && lmdEntd2.stemSubjectId) return lmdEntd2.stemSubjectId;
   const lmdSrit = matchSubjectToStemCurriculum(subject.name, 'lmd_srit_l1');
   return lmdSrit.isStemSubject ? lmdSrit.stemSubjectId : undefined;
 }

@@ -592,10 +592,10 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p03_q3",
             "type": "fill_words",
-            "prompt": "Pour le couple $(-1 ; 1)$, l'expression $x + y - 2$ vaut ___.",
-            "options": ["$-2$","$0$","$2$"],
+            "prompt": "Pour le couple $(3 ; -4)$, l'expression $x + y - 2$ vaut ___.",
+            "options": ["$-3$","$5$","$-1$"],
             "correctAnswerIndex": 0,
-            "explanation": "$-1 + 1 - 2 = -2$."
+            "explanation": "$3 + (-4) - 2 = -3$."
           }
         },
         {
@@ -714,10 +714,10 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
         {
           "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p03_q3",
           "type": "fill_words",
-          "prompt": "Pour le couple $(-1 ; 1)$, l'expression $x + y - 2$ vaut ___.",
-          "options": ["$-2$","$0$","$2$"],
+          "prompt": "Pour le couple $(3 ; -4)$, l'expression $x + y - 2$ vaut ___.",
+          "options": ["$-3$","$5$","$-1$"],
           "correctAnswerIndex": 0,
-          "explanation": "$-1 + 1 - 2 = -2$."
+          "explanation": "$3 + (-4) - 2 = -3$."
         },
         {
           "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p03_q4",
@@ -1151,15 +1151,10 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p05_q6",
             "type": "mcq",
-            "prompt": "Un père dispose de $10$ mètres de tissu ; une chemise nécessite $1$ mètre et un pantalon $1{,}2$ mètre. Pour limiter les déchets, il retient $5$ chemises et $4$ pantalons, soit le couple $(5 ; 4)$. Quelle quantité de tissu utilise-t-il ?",
-            "options": [
-              "$10$ mètres exactement",
-              "$8{,}8$ mètres",
-              "$9{,}8$ mètres",
-              "$6{,}2$ mètres"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Avec $5$ chemises et $4$ pantalons, le tissu utilisé est très proche des $10$ mètres disponibles : $9{,}8$ mètres d'après la correction."
+            "prompt": "Un père dispose de $10$ mètres de tissu ; une chemise nécessite $1$ mètre et un pantalon $1{,}2$ mètre. Quelle quantité de tissu utilisent $2$ chemises et $6$ pantalons ?",
+            "options": ["$9{,}2$ mètres","$8{,}4$ mètres","$9{,}8$ mètres","$7{,}2$ mètres"],
+            "correctAnswerIndex": 0,
+            "explanation": "$2 \\times 1 + 6 \\times 1{,}2 = 2 + 7{,}2 = 9{,}2$ mètres : c'est moins que les $10$ mètres disponibles, le couple $(2 ; 6)$ est possible."
           }
         },
         {
@@ -1249,15 +1244,10 @@ export const MATHS_1ERE_A_L07_SYSTEMES_INEQUATIONS: CurriculumChapter = {
         {
           "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p05_q6",
           "type": "mcq",
-          "prompt": "Un père dispose de $10$ mètres de tissu ; une chemise nécessite $1$ mètre et un pantalon $1{,}2$ mètre. Pour limiter les déchets, il retient $5$ chemises et $4$ pantalons, soit le couple $(5 ; 4)$. Quelle quantité de tissu utilise-t-il ?",
-          "options": [
-            "$10$ mètres exactement",
-            "$8{,}8$ mètres",
-            "$9{,}8$ mètres",
-            "$6{,}2$ mètres"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Avec $5$ chemises et $4$ pantalons, le tissu utilisé est très proche des $10$ mètres disponibles : $9{,}8$ mètres d'après la correction."
+          "prompt": "Un père dispose de $10$ mètres de tissu ; une chemise nécessite $1$ mètre et un pantalon $1{,}2$ mètre. Quelle quantité de tissu utilisent $2$ chemises et $6$ pantalons ?",
+          "options": ["$9{,}2$ mètres","$8{,}4$ mètres","$9{,}8$ mètres","$7{,}2$ mètres"],
+          "correctAnswerIndex": 0,
+          "explanation": "$2 \\times 1 + 6 \\times 1{,}2 = 2 + 7{,}2 = 9{,}2$ mètres : c'est moins que les $10$ mètres disponibles, le couple $(2 ; 6)$ est possible."
         },
         {
           "id": "premiere_a1_maths_numerique_l07_systemes_inequations_lineaires_p05_relier",

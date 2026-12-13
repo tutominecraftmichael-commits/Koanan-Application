@@ -678,14 +678,10 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l08_loi_laplace_p03_q4",
             "type": "fill_words",
-            "prompt": "Un conducteur de 0,4 m parcouru par 12 A fait un angle de 30° avec un champ de 0,25 T : la force vaut ___ N.",
-            "options": [
-              "0,6",
-              "1,2",
-              "2,4"
-            ],
+            "prompt": "Un conducteur de 0,3 m parcouru par 10 A fait un angle de 30° avec un champ de 0,2 T : la force vaut ___ N.",
+            "options": ["0,3","0,6","0,52"],
             "correctAnswerIndex": 0,
-            "explanation": "F = I·ℓ·B·sin α = 12 × 0,4 × 0,25 × 0,5 = 0,6 N."
+            "explanation": "F = I·ℓ·B·sin α = 10 × 0,3 × 0,2 × 0,5 = 0,3 N, la moitié de la valeur maximale 0,6 N."
           }
         },
         {
@@ -698,15 +694,10 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l08_loi_laplace_p03_q5",
             "type": "mcq",
-            "prompt": "Un conducteur de longueur d = 20 cm, parcouru par un courant I = 500 mA, est placé perpendiculairement à un champ uniforme B = 0,4 T. La force de Laplace vaut :",
-            "options": [
-              "0,04 N",
-              "0,4 N",
-              "4 N",
-              "0,004 N"
-            ],
+            "prompt": "Un conducteur de longueur d = 15 cm, parcouru par un courant I = 2 A, est placé perpendiculairement à un champ uniforme B = 0,1 T. La force de Laplace vaut :",
+            "options": ["0,03 N","0,3 N","3 N","0,0023 N"],
             "correctAnswerIndex": 0,
-            "explanation": "F = I·d·B = 0,5 × 0,20 × 0,4 = 0,04 N. Attention : 0,004 est la valeur du moment F·d/2 (en N·m), pas celle de la force."
+            "explanation": "F = I·d·B = 2 × 0,15 × 0,1 = 0,03 N. Attention : 0,0023 est environ le moment F·d/2 (en N·m), pas la force."
           }
         },
         {
@@ -803,27 +794,18 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l08_loi_laplace_p03_q4",
           "type": "fill_words",
-          "prompt": "Un conducteur de 0,4 m parcouru par 12 A fait un angle de 30° avec un champ de 0,25 T : la force vaut ___ N.",
-          "options": [
-            "0,6",
-            "1,2",
-            "2,4"
-          ],
+          "prompt": "Un conducteur de 0,3 m parcouru par 10 A fait un angle de 30° avec un champ de 0,2 T : la force vaut ___ N.",
+          "options": ["0,3","0,6","0,52"],
           "correctAnswerIndex": 0,
-          "explanation": "F = I·ℓ·B·sin α = 12 × 0,4 × 0,25 × 0,5 = 0,6 N."
+          "explanation": "F = I·ℓ·B·sin α = 10 × 0,3 × 0,2 × 0,5 = 0,3 N, la moitié de la valeur maximale 0,6 N."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p03_q5",
           "type": "mcq",
-          "prompt": "Un conducteur de longueur d = 20 cm, parcouru par un courant I = 500 mA, est placé perpendiculairement à un champ uniforme B = 0,4 T. La force de Laplace vaut :",
-          "options": [
-            "0,04 N",
-            "0,4 N",
-            "4 N",
-            "0,004 N"
-          ],
+          "prompt": "Un conducteur de longueur d = 15 cm, parcouru par un courant I = 2 A, est placé perpendiculairement à un champ uniforme B = 0,1 T. La force de Laplace vaut :",
+          "options": ["0,03 N","0,3 N","3 N","0,0023 N"],
           "correctAnswerIndex": 0,
-          "explanation": "F = I·d·B = 0,5 × 0,20 × 0,4 = 0,04 N. Attention : 0,004 est la valeur du moment F·d/2 (en N·m), pas celle de la force."
+          "explanation": "F = I·d·B = 2 × 0,15 × 0,1 = 0,03 N. Attention : 0,0023 est environ le moment F·d/2 (en N·m), pas la force."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p03_q6",
@@ -979,14 +961,10 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l08_loi_laplace_p04_q5",
             "type": "fill_words",
-            "prompt": "Balance de Cotton à bras égaux : ℓ = 3 cm, I = 8 A, B = 0,5 T, g = 10 N/kg. La masse d’équilibre vaut ___ kg.",
-            "options": [
-              "0,012",
-              "0,12",
-              "1,2"
-            ],
+            "prompt": "Balance de Cotton à bras égaux : ℓ = 4 cm, I = 5 A, B = 0,2 T, g = 10 N/kg. La masse d’équilibre vaut ___ kg.",
+            "options": ["0,004","0,04","0,4"],
             "correctAnswerIndex": 0,
-            "explanation": "m = I·ℓ·B / g = 8 × 0,03 × 0,5 / 10 = 0,012 kg."
+            "explanation": "m = I·ℓ·B / g = 5 × 0,04 × 0,2 / 10 = 0,004 kg, soit 4 g."
           }
         },
         {
@@ -999,15 +977,10 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l08_loi_laplace_p04_q6",
             "type": "mcq",
-            "prompt": "Avec une balance de Cotton (bras égaux, ℓ = 2,9 cm, g = 10 N/kg), on relève l'intensité d'équilibre I pour plusieurs masses m : la courbe I = f(m) est une droite passant par l'origine, de coefficient k = 1600 A/kg. La valeur du champ magnétique vaut :",
-            "options": [
-              "0,5 T",
-              "0,215 T",
-              "1600 T",
-              "0,04 T"
-            ],
+            "prompt": "Avec une balance de Cotton (bras égaux, ℓ = 2,5 cm, g = 10 N/kg), on relève l'intensité d'équilibre I pour plusieurs masses m : la courbe I = f(m) est une droite passant par l'origine, de coefficient k = 2000 A/kg. La valeur du champ magnétique vaut :",
+            "options": ["0,5 T","0,2 T","2000 T","0,05 T"],
             "correctAnswerIndex": 1,
-            "explanation": "I·ℓ·B = m·g donne I = (g/(ℓ·B))·m, donc k = g/(ℓ·B) et B = g/(k·ℓ) = 10/(1600 × 0,029) ≈ 0,215 T."
+            "explanation": "I·ℓ·B = m·g donne I = (g/(ℓ·B))·m, donc k = g/(ℓ·B) et B = g/(k·ℓ) = 10/(2000 × 0,025) = 0,2 T."
           }
         },
         {
@@ -1096,27 +1069,18 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l08_loi_laplace_p04_q5",
           "type": "fill_words",
-          "prompt": "Balance de Cotton à bras égaux : ℓ = 3 cm, I = 8 A, B = 0,5 T, g = 10 N/kg. La masse d’équilibre vaut ___ kg.",
-          "options": [
-            "0,012",
-            "0,12",
-            "1,2"
-          ],
+          "prompt": "Balance de Cotton à bras égaux : ℓ = 4 cm, I = 5 A, B = 0,2 T, g = 10 N/kg. La masse d’équilibre vaut ___ kg.",
+          "options": ["0,004","0,04","0,4"],
           "correctAnswerIndex": 0,
-          "explanation": "m = I·ℓ·B / g = 8 × 0,03 × 0,5 / 10 = 0,012 kg."
+          "explanation": "m = I·ℓ·B / g = 5 × 0,04 × 0,2 / 10 = 0,004 kg, soit 4 g."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p04_q6",
           "type": "mcq",
-          "prompt": "Avec une balance de Cotton (bras égaux, ℓ = 2,9 cm, g = 10 N/kg), on relève l'intensité d'équilibre I pour plusieurs masses m : la courbe I = f(m) est une droite passant par l'origine, de coefficient k = 1600 A/kg. La valeur du champ magnétique vaut :",
-          "options": [
-            "0,5 T",
-            "0,215 T",
-            "1600 T",
-            "0,04 T"
-          ],
+          "prompt": "Avec une balance de Cotton (bras égaux, ℓ = 2,5 cm, g = 10 N/kg), on relève l'intensité d'équilibre I pour plusieurs masses m : la courbe I = f(m) est une droite passant par l'origine, de coefficient k = 2000 A/kg. La valeur du champ magnétique vaut :",
+          "options": ["0,5 T","0,2 T","2000 T","0,05 T"],
           "correctAnswerIndex": 1,
-          "explanation": "I·ℓ·B = m·g donne I = (g/(ℓ·B))·m, donc k = g/(ℓ·B) et B = g/(k·ℓ) = 10/(1600 × 0,029) ≈ 0,215 T."
+          "explanation": "I·ℓ·B = m·g donne I = (g/(ℓ·B))·m, donc k = g/(ℓ·B) et B = g/(k·ℓ) = 10/(2000 × 0,025) = 0,2 T."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p04_relier",
@@ -1507,14 +1471,10 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l08_loi_laplace_p06_q3",
             "type": "fill_words",
-            "prompt": "Une tige OA de 20 cm et 10 g, mobile autour d’un axe horizontal en O, est entièrement dans un champ de 5 × 10⁻² T et parcourue par 5 A (g = 10 N/kg). À l’équilibre, elle fait avec la verticale un angle de ___.",
-            "options": [
-              "30°",
-              "45°",
-              "60°"
-            ],
+            "prompt": "Une tige OA de 20 cm et 40 g, mobile autour d’un axe horizontal en O, est entièrement dans un champ de 5 × 10⁻² T et parcourue par 10 A (g = 10 N/kg). On admet I·ℓ·B = m·g·sin α. À l’équilibre, elle fait avec la verticale un angle d’environ ___.",
+            "options": ["14,5°","30°","75,5°"],
             "correctAnswerIndex": 0,
-            "explanation": "sin α = I·ℓ·B / (m·g) = 0,05 / 0,1 = 0,5."
+            "explanation": "sin α = I·ℓ·B / (m·g) = (10 × 0,2 × 0,05) / (0,04 × 10) = 0,1 / 0,4 = 0,25, donc α ≈ 14,5°."
           }
         },
         {
@@ -1527,15 +1487,10 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l08_loi_laplace_p06_q4",
             "type": "mcq",
-            "prompt": "Une tige de masse 20 g, mobile autour d'un axe horizontal, est plongée dans un champ B = 0,5 T ; la partie parcourue par le courant descend sur une hauteur h = 5 cm sous l'axe. L'équilibre des moments donne I = m·g·sin(2α)/(2·h·B). Pour une inclinaison α = 10°, le courant vaut environ :",
-            "options": [
-              "1,36 A",
-              "5 A",
-              "0,5 A",
-              "13,6 A"
-            ],
+            "prompt": "Une tige de masse 20 g, mobile autour d'un axe horizontal, est plongée dans un champ B = 0,5 T ; la partie parcourue par le courant descend sur une hauteur h = 5 cm sous l'axe (g = 10 N/kg). L'équilibre des moments donne I = m·g·sin(2α)/(2·h·B). Pour une inclinaison α = 15°, le courant vaut :",
+            "options": ["2 A","1,36 A","0,2 A","20 A"],
             "correctAnswerIndex": 0,
-            "explanation": "Avec m = 0,02 kg, sin 20° ≈ 0,34, h = 0,05 m et B = 0,5 T, la formule donne environ 1,36 A (et non 13,6 A : attention aux conversions en kg et en m)."
+            "explanation": "sin 30° = 0,5 : I = 0,02 × 10 × 0,5 / (2 × 0,05 × 0,5) = 0,1 / 0,05 = 2 A (masses en kg, longueurs en m)."
           }
         },
         {
@@ -1640,27 +1595,18 @@ export const PHYSIQUE_TLE_CD_L08_LOI_LAPLACE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l08_loi_laplace_p06_q3",
           "type": "fill_words",
-          "prompt": "Une tige OA de 20 cm et 10 g, mobile autour d’un axe horizontal en O, est entièrement dans un champ de 5 × 10⁻² T et parcourue par 5 A (g = 10 N/kg). À l’équilibre, elle fait avec la verticale un angle de ___.",
-          "options": [
-            "30°",
-            "45°",
-            "60°"
-          ],
+          "prompt": "Une tige OA de 20 cm et 40 g, mobile autour d’un axe horizontal en O, est entièrement dans un champ de 5 × 10⁻² T et parcourue par 10 A (g = 10 N/kg). On admet I·ℓ·B = m·g·sin α. À l’équilibre, elle fait avec la verticale un angle d’environ ___.",
+          "options": ["14,5°","30°","75,5°"],
           "correctAnswerIndex": 0,
-          "explanation": "sin α = I·ℓ·B / (m·g) = 0,05 / 0,1 = 0,5."
+          "explanation": "sin α = I·ℓ·B / (m·g) = (10 × 0,2 × 0,05) / (0,04 × 10) = 0,1 / 0,4 = 0,25, donc α ≈ 14,5°."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p06_q4",
           "type": "mcq",
-          "prompt": "Une tige de masse 20 g, mobile autour d'un axe horizontal, est plongée dans un champ B = 0,5 T ; la partie parcourue par le courant descend sur une hauteur h = 5 cm sous l'axe. L'équilibre des moments donne I = m·g·sin(2α)/(2·h·B). Pour une inclinaison α = 10°, le courant vaut environ :",
-          "options": [
-            "1,36 A",
-            "5 A",
-            "0,5 A",
-            "13,6 A"
-          ],
+          "prompt": "Une tige de masse 20 g, mobile autour d'un axe horizontal, est plongée dans un champ B = 0,5 T ; la partie parcourue par le courant descend sur une hauteur h = 5 cm sous l'axe (g = 10 N/kg). L'équilibre des moments donne I = m·g·sin(2α)/(2·h·B). Pour une inclinaison α = 15°, le courant vaut :",
+          "options": ["2 A","1,36 A","0,2 A","20 A"],
           "correctAnswerIndex": 0,
-          "explanation": "Avec m = 0,02 kg, sin 20° ≈ 0,34, h = 0,05 m et B = 0,5 T, la formule donne environ 1,36 A (et non 13,6 A : attention aux conversions en kg et en m)."
+          "explanation": "sin 30° = 0,5 : I = 0,02 × 10 × 0,5 / (2 × 0,05 × 0,5) = 0,1 / 0,05 = 2 A (masses en kg, longueurs en m)."
         },
         {
           "id": "terminale_c_physique_l08_loi_laplace_p06_q5",

@@ -682,14 +682,10 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_chimie_l07_esterification_hydrolyse_p03_q4",
             "type": "fill_words",
-            "prompt": "On mélange 1 mol d’ester et 1 mol d’eau. À l’état final, il reste ___ mol d’ester.",
-            "options": [
-              "0,67",
-              "0,33",
-              "0"
-            ],
+            "prompt": "On mélange 2 mol d’ester et 2 mol d’eau (mélange équimolaire). À l’état final, il reste ___ mol d’ester.",
+            "options": ["1,34","0,66","2"],
             "correctAnswerIndex": 0,
-            "explanation": "L’hydrolyse est limitée : seulement 0,33 mol d’ester réagit."
+            "explanation": "En mélange équimolaire, l’hydrolyse ne transforme qu’environ un tiers de l’ester (0,33 × 2 = 0,66 mol) : il reste 2 − 0,66 = 1,34 mol d’ester."
           }
         },
         {
@@ -807,14 +803,10 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l07_esterification_hydrolyse_p03_q4",
           "type": "fill_words",
-          "prompt": "On mélange 1 mol d’ester et 1 mol d’eau. À l’état final, il reste ___ mol d’ester.",
-          "options": [
-            "0,67",
-            "0,33",
-            "0"
-          ],
+          "prompt": "On mélange 2 mol d’ester et 2 mol d’eau (mélange équimolaire). À l’état final, il reste ___ mol d’ester.",
+          "options": ["1,34","0,66","2"],
           "correctAnswerIndex": 0,
-          "explanation": "L’hydrolyse est limitée : seulement 0,33 mol d’ester réagit."
+          "explanation": "En mélange équimolaire, l’hydrolyse ne transforme qu’environ un tiers de l’ester (0,33 × 2 = 0,66 mol) : il reste 2 − 0,66 = 1,34 mol d’ester."
         },
         {
           "id": "premiere_c_chimie_l07_esterification_hydrolyse_p03_q5",
@@ -1209,15 +1201,10 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_chimie_l07_esterification_hydrolyse_p05_q2",
             "type": "mcq",
-            "prompt": "Un mélange équimolaire d'1 mol d'acide et d'1 mol d'alcool donne $0{,}67$ mol d'ester. Le rendement est :",
-            "options": [
-              "33 pour cent",
-              "50 pour cent",
-              "67 pour cent",
-              "100 pour cent"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "Le quotient de $0{,}67$ mol d'ester formé par 1 mol d'acide initial vaut $0{,}67$, soit 67 pour cent."
+            "prompt": "On mélange 1 mol d'acide et 1 mol d'alcool ; à un instant donné, avant l'équilibre, il s'est formé $0{,}60$ mol d'ester. Le rendement à cet instant est :",
+            "options": ["40 pour cent","60 pour cent","67 pour cent","100 pour cent"],
+            "correctAnswerIndex": 1,
+            "explanation": "Rendement = ester formé ÷ acide initial = 0,60 ÷ 1 = 0,60, soit 60 pour cent (l'équilibre, à 67 pour cent, n'est pas encore atteint)."
           }
         },
         {
@@ -1230,15 +1217,10 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_chimie_l07_esterification_hydrolyse_p05_q3",
             "type": "mcq",
-            "prompt": "On mélange 1 mol d'ester et 1 mol d'eau ; à l'équilibre, il s'est formé 0,33 mol d'acide. Le rendement de l'hydrolyse vaut :",
-            "options": [
-              "67 pour cent",
-              "33 pour cent",
-              "50 pour cent",
-              "0 pour cent"
-            ],
-            "correctAnswerIndex": 1,
-            "explanation": "La quantité d'acide formé est de $0{,}33$ mol pour 1 mol d'ester initial : le rendement vaut $0{,}33$, soit 33 pour cent."
+            "prompt": "On mélange 0,5 mol d'ester et 0,5 mol d'eau ; au bout d'une heure, il s'est formé 0,10 mol d'acide. Le rendement de l'hydrolyse à cet instant vaut :",
+            "options": ["20 pour cent","33 pour cent","10 pour cent","50 pour cent"],
+            "correctAnswerIndex": 0,
+            "explanation": "Rendement = acide formé ÷ ester initial = 0,10 ÷ 0,5 = 0,20, soit 20 pour cent (l'équilibre n'est pas encore atteint)."
           }
         },
         {
@@ -1350,28 +1332,18 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l07_esterification_hydrolyse_p05_q2",
           "type": "mcq",
-          "prompt": "Un mélange équimolaire d'1 mol d'acide et d'1 mol d'alcool donne $0{,}67$ mol d'ester. Le rendement est :",
-          "options": [
-            "33 pour cent",
-            "50 pour cent",
-            "67 pour cent",
-            "100 pour cent"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "Le quotient de $0{,}67$ mol d'ester formé par 1 mol d'acide initial vaut $0{,}67$, soit 67 pour cent."
+          "prompt": "On mélange 1 mol d'acide et 1 mol d'alcool ; à un instant donné, avant l'équilibre, il s'est formé $0{,}60$ mol d'ester. Le rendement à cet instant est :",
+          "options": ["40 pour cent","60 pour cent","67 pour cent","100 pour cent"],
+          "correctAnswerIndex": 1,
+          "explanation": "Rendement = ester formé ÷ acide initial = 0,60 ÷ 1 = 0,60, soit 60 pour cent (l'équilibre, à 67 pour cent, n'est pas encore atteint)."
         },
         {
           "id": "premiere_c_chimie_l07_esterification_hydrolyse_p05_q3",
           "type": "mcq",
-          "prompt": "On mélange 1 mol d'ester et 1 mol d'eau ; à l'équilibre, il s'est formé 0,33 mol d'acide. Le rendement de l'hydrolyse vaut :",
-          "options": [
-            "67 pour cent",
-            "33 pour cent",
-            "50 pour cent",
-            "0 pour cent"
-          ],
-          "correctAnswerIndex": 1,
-          "explanation": "La quantité d'acide formé est de $0{,}33$ mol pour 1 mol d'ester initial : le rendement vaut $0{,}33$, soit 33 pour cent."
+          "prompt": "On mélange 0,5 mol d'ester et 0,5 mol d'eau ; au bout d'une heure, il s'est formé 0,10 mol d'acide. Le rendement de l'hydrolyse à cet instant vaut :",
+          "options": ["20 pour cent","33 pour cent","10 pour cent","50 pour cent"],
+          "correctAnswerIndex": 0,
+          "explanation": "Rendement = acide formé ÷ ester initial = 0,10 ÷ 0,5 = 0,20, soit 20 pour cent (l'équilibre n'est pas encore atteint)."
         },
         {
           "id": "premiere_c_chimie_l07_esterification_hydrolyse_p05_q4",
@@ -1510,15 +1482,10 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_chimie_l07_esterification_hydrolyse_p06_q3",
             "type": "mcq",
-            "prompt": "On mélange 5 mol d'eau et 1 mol de butanoate d'éthyle ; à l'équilibre, il s'est formé 0,7 mol d'acide. Le rendement de l'hydrolyse vaut :",
-            "options": [
-              "33 pour cent",
-              "50 pour cent",
-              "70 pour cent",
-              "100 pour cent"
-            ],
+            "prompt": "On mélange 20 mol d'eau et 2 mol de butanoate d'éthyle ; à l'équilibre, il s'est formé 1,7 mol d'acide. Le rendement de l'hydrolyse vaut :",
+            "options": ["33 pour cent","70 pour cent","85 pour cent","100 pour cent"],
             "correctAnswerIndex": 2,
-            "explanation": "La quantité d'acide formé est de $0{,}7$ mol pour 1 mol d'ester initial : le rendement vaut $0{,}70$, soit 70 pour cent."
+            "explanation": "Rendement = acide formé ÷ ester initial = 1,7 ÷ 2 = 0,85, soit 85 pour cent : un plus grand excès d'eau déplace encore l'équilibre."
           }
         },
         {
@@ -1643,15 +1610,10 @@ export const CHIMIE_1ERE_CD_L07_ESTERIFICATION_HYDROLYSE: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l07_esterification_hydrolyse_p06_q3",
           "type": "mcq",
-          "prompt": "On mélange 5 mol d'eau et 1 mol de butanoate d'éthyle ; à l'équilibre, il s'est formé 0,7 mol d'acide. Le rendement de l'hydrolyse vaut :",
-          "options": [
-            "33 pour cent",
-            "50 pour cent",
-            "70 pour cent",
-            "100 pour cent"
-          ],
+          "prompt": "On mélange 20 mol d'eau et 2 mol de butanoate d'éthyle ; à l'équilibre, il s'est formé 1,7 mol d'acide. Le rendement de l'hydrolyse vaut :",
+          "options": ["33 pour cent","70 pour cent","85 pour cent","100 pour cent"],
           "correctAnswerIndex": 2,
-          "explanation": "La quantité d'acide formé est de $0{,}7$ mol pour 1 mol d'ester initial : le rendement vaut $0{,}70$, soit 70 pour cent."
+          "explanation": "Rendement = acide formé ÷ ester initial = 1,7 ÷ 2 = 0,85, soit 85 pour cent : un plus grand excès d'eau déplace encore l'équilibre."
         },
         {
           "id": "premiere_c_chimie_l07_esterification_hydrolyse_p06_q4",

@@ -703,14 +703,10 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l15_puissance_p03_q5",
             "type": "fill_words",
-            "prompt": "À la résonance, un RLC série (résistor 10 Ω, bobine de 2 Ω) est parcouru par 2 A : il consomme ___ W.",
-            "options": [
-              "48",
-              "24",
-              "96"
-            ],
+            "prompt": "À la résonance, un RLC série (résistor 15 Ω, bobine de 5 Ω) est parcouru par 1,5 A : il consomme ___ W.",
+            "options": ["45","30","90"],
             "correctAnswerIndex": 0,
-            "explanation": "P = (10 + 2) × 2² = 48 W."
+            "explanation": "Toute la puissance est dissipée dans les résistances : P = (15 + 5) × 1,5² = 20 × 2,25 = 45 W."
           }
         },
         {
@@ -820,14 +816,10 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l15_puissance_p03_q5",
           "type": "fill_words",
-          "prompt": "À la résonance, un RLC série (résistor 10 Ω, bobine de 2 Ω) est parcouru par 2 A : il consomme ___ W.",
-          "options": [
-            "48",
-            "24",
-            "96"
-          ],
+          "prompt": "À la résonance, un RLC série (résistor 15 Ω, bobine de 5 Ω) est parcouru par 1,5 A : il consomme ___ W.",
+          "options": ["45","30","90"],
           "correctAnswerIndex": 0,
-          "explanation": "P = (10 + 2) × 2² = 48 W."
+          "explanation": "Toute la puissance est dissipée dans les résistances : P = (15 + 5) × 1,5² = 20 × 2,25 = 45 W."
         },
         {
           "id": "terminale_c_physique_l15_puissance_p03_q6",
@@ -948,14 +940,10 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l15_puissance_p04_q3",
             "type": "fill_words",
-            "prompt": "À puissance fournie égale, les pertes par effet Joule avec cos φ = 0,6 sont ___ fois celles avec cos φ = 0,9.",
-            "options": [
-              "2,25",
-              "1,5",
-              "0,44"
-            ],
+            "prompt": "À puissance fournie égale, les pertes par effet Joule dans la ligne avec cos φ = 0,5 sont ___ fois celles avec cos φ = 1.",
+            "options": ["4","2","0,25"],
             "correctAnswerIndex": 0,
-            "explanation": "I est 1,5 fois plus grand, et les pertes varient comme I² : 1,5² = 2,25."
+            "explanation": "I = P/(U·cos φ) est 2 fois plus grand avec cos φ = 0,5, et les pertes varient comme I² : 2² = 4."
           }
         },
         {
@@ -968,15 +956,10 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l15_puissance_p04_q4",
             "type": "mcq",
-            "prompt": "Un circuit inductif (R = 20 Ω ; L = 0,048 H) est alimenté à 50 Hz. La capacité à placer en série pour ramener son facteur de puissance à 1 vaut environ :",
-            "options": [
-              "1 µF",
-              "5 µF",
-              "0,048 F",
-              "2,1 × 10⁻⁴ F"
-            ],
+            "prompt": "Un circuit inductif (R = 20 Ω ; L = 0,1 H) est alimenté à 50 Hz. La capacité à placer en série pour ramener son facteur de puissance à 1 vaut environ :",
+            "options": ["1 µF","5 µF","0,1 F","1,0 × 10⁻⁴ F"],
             "correctAnswerIndex": 3,
-            "explanation": "cos φ = 1 correspond à la résonance LCω² = 1 : C = 1/(0,048 × (100π)²) ≈ 2,1 × 10⁻⁴ F."
+            "explanation": "cos φ = 1 à la résonance : LCω² = 1, donc C = 1/(L·ω²) = 1/(0,1 × (100π)²) ≈ 1,0 × 10⁻⁴ F."
           }
         },
         {
@@ -989,14 +972,10 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l15_puissance_p04_q5",
             "type": "fill_words",
-            "prompt": "Un circuit consomme 0,3 W sous 6 V avec 0,1 A : son facteur de puissance vaut ___.",
-            "options": [
-              "0,5",
-              "1",
-              "0,3"
-            ],
+            "prompt": "Un appareil consomme 46 W sous 230 V avec 0,25 A : son facteur de puissance vaut ___.",
+            "options": ["0,8","1","0,2"],
             "correctAnswerIndex": 0,
-            "explanation": "cos φ = P / (U·I) = 0,3 / 0,6 = 0,5."
+            "explanation": "cos φ = P / (U·I) = 46 / (230 × 0,25) = 46 / 57,5 = 0,8."
           }
         },
         {
@@ -1081,39 +1060,26 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l15_puissance_p04_q3",
           "type": "fill_words",
-          "prompt": "À puissance fournie égale, les pertes par effet Joule avec cos φ = 0,6 sont ___ fois celles avec cos φ = 0,9.",
-          "options": [
-            "2,25",
-            "1,5",
-            "0,44"
-          ],
+          "prompt": "À puissance fournie égale, les pertes par effet Joule dans la ligne avec cos φ = 0,5 sont ___ fois celles avec cos φ = 1.",
+          "options": ["4","2","0,25"],
           "correctAnswerIndex": 0,
-          "explanation": "I est 1,5 fois plus grand, et les pertes varient comme I² : 1,5² = 2,25."
+          "explanation": "I = P/(U·cos φ) est 2 fois plus grand avec cos φ = 0,5, et les pertes varient comme I² : 2² = 4."
         },
         {
           "id": "terminale_c_physique_l15_puissance_p04_q4",
           "type": "mcq",
-          "prompt": "Un circuit inductif (R = 20 Ω ; L = 0,048 H) est alimenté à 50 Hz. La capacité à placer en série pour ramener son facteur de puissance à 1 vaut environ :",
-          "options": [
-            "1 µF",
-            "5 µF",
-            "0,048 F",
-            "2,1 × 10⁻⁴ F"
-          ],
+          "prompt": "Un circuit inductif (R = 20 Ω ; L = 0,1 H) est alimenté à 50 Hz. La capacité à placer en série pour ramener son facteur de puissance à 1 vaut environ :",
+          "options": ["1 µF","5 µF","0,1 F","1,0 × 10⁻⁴ F"],
           "correctAnswerIndex": 3,
-          "explanation": "cos φ = 1 correspond à la résonance LCω² = 1 : C = 1/(0,048 × (100π)²) ≈ 2,1 × 10⁻⁴ F."
+          "explanation": "cos φ = 1 à la résonance : LCω² = 1, donc C = 1/(L·ω²) = 1/(0,1 × (100π)²) ≈ 1,0 × 10⁻⁴ F."
         },
         {
           "id": "terminale_c_physique_l15_puissance_p04_q5",
           "type": "fill_words",
-          "prompt": "Un circuit consomme 0,3 W sous 6 V avec 0,1 A : son facteur de puissance vaut ___.",
-          "options": [
-            "0,5",
-            "1",
-            "0,3"
-          ],
+          "prompt": "Un appareil consomme 46 W sous 230 V avec 0,25 A : son facteur de puissance vaut ___.",
+          "options": ["0,8","1","0,2"],
           "correctAnswerIndex": 0,
-          "explanation": "cos φ = P / (U·I) = 0,3 / 0,6 = 0,5."
+          "explanation": "cos φ = P / (U·I) = 46 / (230 × 0,25) = 46 / 57,5 = 0,8."
         },
         {
           "id": "terminale_c_physique_l15_puissance_p04_q6",
@@ -1270,14 +1236,10 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l15_puissance_p05_q5",
             "type": "fill_words",
-            "prompt": "Le réseau de grand transport de l’électricité utilise des tensions de 225 000 à ___ V.",
-            "options": [
-              "400 000",
-              "230",
-              "12 000"
-            ],
+            "prompt": "Une ligne transporte 100 MW (cos φ = 1). Sous la très haute tension de 400 000 V, l’intensité vaut 250 A ; sous la moyenne tension de 20 000 V, elle vaudrait ___ A.",
+            "options": ["5 000","250","12,5"],
             "correctAnswerIndex": 0,
-            "explanation": "C’est la très haute tension."
+            "explanation": "I = P/U = 10⁸ / (2 × 10⁴) = 5 000 A, 20 fois plus : les pertes en R·I² seraient 400 fois plus grandes. C’est pourquoi on transporte sous très haute tension."
           }
         },
         {
@@ -1387,14 +1349,10 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l15_puissance_p05_q5",
           "type": "fill_words",
-          "prompt": "Le réseau de grand transport de l’électricité utilise des tensions de 225 000 à ___ V.",
-          "options": [
-            "400 000",
-            "230",
-            "12 000"
-          ],
+          "prompt": "Une ligne transporte 100 MW (cos φ = 1). Sous la très haute tension de 400 000 V, l’intensité vaut 250 A ; sous la moyenne tension de 20 000 V, elle vaudrait ___ A.",
+          "options": ["5 000","250","12,5"],
           "correctAnswerIndex": 0,
-          "explanation": "C’est la très haute tension."
+          "explanation": "I = P/U = 10⁸ / (2 × 10⁴) = 5 000 A, 20 fois plus : les pertes en R·I² seraient 400 fois plus grandes. C’est pourquoi on transporte sous très haute tension."
         },
         {
           "id": "terminale_c_physique_l15_puissance_p05_q6",
@@ -1495,14 +1453,10 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l15_puissance_p06_q2",
             "type": "fill_words",
-            "prompt": "Un RLC série (L = 1 H ; C = 4 µF ; R = 500 Ω) sous 220 V consomme au maximum P₀ = ___ W.",
-            "options": [
-              "96,8",
-              "48",
-              "220"
-            ],
+            "prompt": "Un RLC série (L = 0,5 H ; C = 8 µF ; R = 460 Ω) sous 230 V consomme au maximum P₀ = ___ W.",
+            "options": ["115","57,5","230"],
             "correctAnswerIndex": 0,
-            "explanation": "À la résonance, P₀ = U²/R = 48 400 / 500 = 96,8 W."
+            "explanation": "À la résonance, Z = R et P₀ = U²/R = 52 900 / 460 = 115 W."
           }
         },
         {
@@ -1636,14 +1590,10 @@ export const PHYSIQUE_TLE_CD_L15_PUISSANCE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l15_puissance_p06_q2",
           "type": "fill_words",
-          "prompt": "Un RLC série (L = 1 H ; C = 4 µF ; R = 500 Ω) sous 220 V consomme au maximum P₀ = ___ W.",
-          "options": [
-            "96,8",
-            "48",
-            "220"
-          ],
+          "prompt": "Un RLC série (L = 0,5 H ; C = 8 µF ; R = 460 Ω) sous 230 V consomme au maximum P₀ = ___ W.",
+          "options": ["115","57,5","230"],
           "correctAnswerIndex": 0,
-          "explanation": "À la résonance, P₀ = U²/R = 48 400 / 500 = 96,8 W."
+          "explanation": "À la résonance, Z = R et P₀ = U²/R = 52 900 / 460 = 115 W."
         },
         {
           "id": "terminale_c_physique_l15_puissance_p06_q3",

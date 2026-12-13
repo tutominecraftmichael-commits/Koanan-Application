@@ -336,10 +336,10 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p02_q2",
             "type": "fill_words",
-            "prompt": "Un vecteur normal au plan $(P) : 2x + y + 2z - 6 = 0$ est ___.",
-            "options": ["$\\vec{n}(2 ; 1 ; 2)$","$\\vec{n}(2 ; 1 ; -6)$","$\\vec{n}(1 ; 2 ; 2)$","$\\vec{n}(6 ; 2 ; 1)$"],
+            "prompt": "Un vecteur normal au plan $(P) : 3x - y + 4z + 5 = 0$ est ___.",
+            "options": ["$\\vec{n}(3 ; -1 ; 4)$","$\\vec{n}(3 ; -1 ; 5)$","$\\vec{n}(-1 ; 3 ; 4)$","$\\vec{n}(3 ; 1 ; 4)$"],
             "correctAnswerIndex": 0,
-            "explanation": "Les coefficients de $x$, $y$ et $z$ donnent un vecteur normal."
+            "explanation": "Les coefficients de $x$, $y$ et $z$ donnent un vecteur normal : $(3 ; -1 ; 4)$. Le $5$ ne compte pas."
           }
         },
         {
@@ -466,10 +466,10 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p02_q2",
           "type": "fill_words",
-          "prompt": "Un vecteur normal au plan $(P) : 2x + y + 2z - 6 = 0$ est ___.",
-          "options": ["$\\vec{n}(2 ; 1 ; 2)$","$\\vec{n}(2 ; 1 ; -6)$","$\\vec{n}(1 ; 2 ; 2)$","$\\vec{n}(6 ; 2 ; 1)$"],
+          "prompt": "Un vecteur normal au plan $(P) : 3x - y + 4z + 5 = 0$ est ___.",
+          "options": ["$\\vec{n}(3 ; -1 ; 4)$","$\\vec{n}(3 ; -1 ; 5)$","$\\vec{n}(-1 ; 3 ; 4)$","$\\vec{n}(3 ; 1 ; 4)$"],
           "correctAnswerIndex": 0,
-          "explanation": "Les coefficients de $x$, $y$ et $z$ donnent un vecteur normal."
+          "explanation": "Les coefficients de $x$, $y$ et $z$ donnent un vecteur normal : $(3 ; -1 ; 4)$. Le $5$ ne compte pas."
         },
         {
           "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p02_q3",
@@ -894,15 +894,10 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p04_q4",
             "type": "mcq",
-            "prompt": "La droite $(D)$ a pour représentation $x = 2 - t$, $y = 3 - t$, $z = t$. Laquelle de ces représentations définit la même droite ?",
-            "options": [
-              "$x = 1 + s$, $y = 2 + s$, $z = 1 - s$",
-              "$x = 2 + s$, $y = 3 + s$, $z = s$",
-              "$x = 2 - s$, $y = 3 - s$, $z = -s$",
-              "$x = 1 - s$, $y = 2 + s$, $z = 1 + s$"
-            ],
+            "prompt": "La droite $(D)$ a pour représentation $x = 1 + 2t$, $y = -t$, $z = 3 + t$. Laquelle de ces représentations définit la même droite ?",
+            "options": ["$x = 3 - 2s$, $y = -1 + s$, $z = 4 - s$","$x = 1 + 2s$, $y = s$, $z = 3 + s$","$x = 3 + 2s$, $y = 1 - s$, $z = 4 + s$","$x = 1 - 2s$, $y = -s$, $z = 3 - s$"],
             "correctAnswerIndex": 0,
-            "explanation": "Le point $(1 ; 2 ; 1)$ appartient à $(D)$ (pour $t = 1$) et le vecteur $(1 ; 1 ; -1)$ est colinéaire à $(-1 ; -1 ; 1)$ : la représentation $x = 1 + s$, $y = 2 + s$, $z = 1 - s$ définit la même droite."
+            "explanation": "Pour $t = 1$, le point $(3 ; -1 ; 4)$ est sur $(D)$, et le vecteur $(-2 ; 1 ; -1)$ est colinéaire à $(2 ; -1 ; 1)$ : c'est la même droite."
           }
         },
         {
@@ -931,10 +926,10 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p04_q6",
             "type": "fill_words",
-            "prompt": "Pour la droite $x = 2 - t$, $y = 3 - t$, $z = t$, le paramètre $t = 2$ donne le point ___.",
-            "options": ["$(0 ; 1 ; 2)$","$(4 ; 5 ; 2)$","$(2 ; 3 ; 0)$","$(1 ; 2 ; 1)$"],
+            "prompt": "Pour la droite $x = 1 + 2t$, $y = -t$, $z = 3 + t$, le paramètre $t = -2$ donne le point ___.",
+            "options": ["$(-3 ; 2 ; 1)$","$(5 ; -2 ; 5)$","$(1 ; 0 ; 3)$","$(-3 ; -2 ; 1)$"],
             "correctAnswerIndex": 0,
-            "explanation": "$x = 2 - 2 = 0$, $y = 3 - 2 = 1$ et $z = 2$."
+            "explanation": "$x = 1 + 2 \\times (-2) = -3$, $y = -(-2) = 2$ et $z = 3 - 2 = 1$."
           }
         },
         {
@@ -1008,15 +1003,10 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p04_q4",
           "type": "mcq",
-          "prompt": "La droite $(D)$ a pour représentation $x = 2 - t$, $y = 3 - t$, $z = t$. Laquelle de ces représentations définit la même droite ?",
-          "options": [
-            "$x = 1 + s$, $y = 2 + s$, $z = 1 - s$",
-            "$x = 2 + s$, $y = 3 + s$, $z = s$",
-            "$x = 2 - s$, $y = 3 - s$, $z = -s$",
-            "$x = 1 - s$, $y = 2 + s$, $z = 1 + s$"
-          ],
+          "prompt": "La droite $(D)$ a pour représentation $x = 1 + 2t$, $y = -t$, $z = 3 + t$. Laquelle de ces représentations définit la même droite ?",
+          "options": ["$x = 3 - 2s$, $y = -1 + s$, $z = 4 - s$","$x = 1 + 2s$, $y = s$, $z = 3 + s$","$x = 3 + 2s$, $y = 1 - s$, $z = 4 + s$","$x = 1 - 2s$, $y = -s$, $z = 3 - s$"],
           "correctAnswerIndex": 0,
-          "explanation": "Le point $(1 ; 2 ; 1)$ appartient à $(D)$ (pour $t = 1$) et le vecteur $(1 ; 1 ; -1)$ est colinéaire à $(-1 ; -1 ; 1)$ : la représentation $x = 1 + s$, $y = 2 + s$, $z = 1 - s$ définit la même droite."
+          "explanation": "Pour $t = 1$, le point $(3 ; -1 ; 4)$ est sur $(D)$, et le vecteur $(-2 ; 1 ; -1)$ est colinéaire à $(2 ; -1 ; 1)$ : c'est la même droite."
         },
         {
           "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p04_q5",
@@ -1029,10 +1019,10 @@ export const MATHS_TLE_C_L05_GEOMETRIE_ESPACE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p04_q6",
           "type": "fill_words",
-          "prompt": "Pour la droite $x = 2 - t$, $y = 3 - t$, $z = t$, le paramètre $t = 2$ donne le point ___.",
-          "options": ["$(0 ; 1 ; 2)$","$(4 ; 5 ; 2)$","$(2 ; 3 ; 0)$","$(1 ; 2 ; 1)$"],
+          "prompt": "Pour la droite $x = 1 + 2t$, $y = -t$, $z = 3 + t$, le paramètre $t = -2$ donne le point ___.",
+          "options": ["$(-3 ; 2 ; 1)$","$(5 ; -2 ; 5)$","$(1 ; 0 ; 3)$","$(-3 ; -2 ; 1)$"],
           "correctAnswerIndex": 0,
-          "explanation": "$x = 2 - 2 = 0$, $y = 3 - 2 = 1$ et $z = 2$."
+          "explanation": "$x = 1 + 2 \\times (-2) = -3$, $y = -(-2) = 2$ et $z = 3 - 2 = 1$."
         },
         {
           "id": "terminale_c_maths_geometrie_l05_geometrie_espace_p04_relier",

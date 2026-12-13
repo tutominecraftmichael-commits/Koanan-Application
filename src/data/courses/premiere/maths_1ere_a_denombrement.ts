@@ -66,15 +66,10 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
           "exercise": {
             "id": "premiere_a1_maths_numerique_l02_denombrement_p01_q2",
             "type": "mcq",
-            "prompt": "Pour $E = \\{1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7\\}$ et $A = \\{1 ; 4 ; 7\\}$, quel est le complémentaire de $A$ dans $E$ ?",
-            "options": [
-              "$\\{2 ; 3 ; 5 ; 6\\}$",
-              "$\\{1 ; 4 ; 7\\}$",
-              "$\\{1 ; 2 ; 3\\}$",
-              "$\\{4 ; 5 ; 6 ; 7\\}$"
-            ],
+            "prompt": "Pour $E = \\{1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8\\}$ et $A = \\{2 ; 3 ; 8\\}$, quel est le complémentaire de $A$ dans $E$ ?",
+            "options": ["$\\{1 ; 4 ; 5 ; 6 ; 7\\}$","$\\{2 ; 3 ; 8\\}$","$\\{1 ; 4 ; 5\\}$","$\\{4 ; 5 ; 6 ; 7 ; 8\\}$"],
             "correctAnswerIndex": 0,
-            "explanation": "On garde les éléments de $E$ qui ne sont pas dans $A$ : $2$, $3$, $5$ et $6$."
+            "explanation": "On garde les éléments de $E$ qui ne sont pas dans $A$ : $1$, $4$, $5$, $6$ et $7$."
           }
         },
         {
@@ -196,15 +191,10 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
         {
           "id": "premiere_a1_maths_numerique_l02_denombrement_p01_q2",
           "type": "mcq",
-          "prompt": "Pour $E = \\{1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7\\}$ et $A = \\{1 ; 4 ; 7\\}$, quel est le complémentaire de $A$ dans $E$ ?",
-          "options": [
-            "$\\{2 ; 3 ; 5 ; 6\\}$",
-            "$\\{1 ; 4 ; 7\\}$",
-            "$\\{1 ; 2 ; 3\\}$",
-            "$\\{4 ; 5 ; 6 ; 7\\}$"
-          ],
+          "prompt": "Pour $E = \\{1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8\\}$ et $A = \\{2 ; 3 ; 8\\}$, quel est le complémentaire de $A$ dans $E$ ?",
+          "options": ["$\\{1 ; 4 ; 5 ; 6 ; 7\\}$","$\\{2 ; 3 ; 8\\}$","$\\{1 ; 4 ; 5\\}$","$\\{4 ; 5 ; 6 ; 7 ; 8\\}$"],
           "correctAnswerIndex": 0,
-          "explanation": "On garde les éléments de $E$ qui ne sont pas dans $A$ : $2$, $3$, $5$ et $6$."
+          "explanation": "On garde les éléments de $E$ qui ne sont pas dans $A$ : $1$, $4$, $5$, $6$ et $7$."
         },
         {
           "id": "premiere_a1_maths_numerique_l02_denombrement_p01_q3",
@@ -638,14 +628,9 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
             "id": "premiere_a1_maths_numerique_l02_denombrement_p03_q5",
             "type": "mcq",
             "prompt": "Avec $A = \\{0 ; 1 ; 2 ; 3 ; 4 ; 5\\}$, lequel de ces triplets est une $3$-liste de $A$ ?",
-            "options": [
-              "$(1 ; 0 ; 6)$",
-              "$(3 ; 9 ; 2)$",
-              "$(4 ; 4 ; 0)$",
-              "$(8 ; 3 ; 1)$"
-            ],
+            "options": ["$(7 ; 1 ; 0)$","$(3 ; 6 ; 2)$","$(2 ; 2 ; 5)$","$(1 ; 9 ; 4)$"],
             "correctAnswerIndex": 2,
-            "explanation": "Tous ses éléments sont dans $A$, répétition permise : $(4 ; 4 ; 0)$ est une $3$-liste de $A$."
+            "explanation": "Tous ses éléments sont dans $A$, répétition permise : $(2 ; 2 ; 5)$ est une $3$-liste de $A$."
           }
         },
         {
@@ -659,12 +644,7 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
             "id": "premiere_a1_maths_numerique_l02_denombrement_p03_q6",
             "type": "mcq",
             "prompt": "Avec $A = \\{0 ; 1 ; 2 ; 3 ; 4 ; 5\\}$, laquelle de ces propositions est une $5$-liste de $A$ ?",
-            "options": [
-              "$(0 ; 0 ; 0 ; 0 ; 0)$",
-              "$(9 ; 2 ; 2 ; 3 ; 5)$",
-              "$(0 ; 1 ; 1 ; 6 ; 4)$",
-              "$(1 ; 2 ; 3 ; 4)$"
-            ],
+            "options": ["$(3 ; 1 ; 3 ; 5 ; 0)$","$(7 ; 2 ; 2 ; 3 ; 5)$","$(0 ; 1 ; 1 ; 8 ; 4)$","$(1 ; 2 ; 3 ; 4)$"],
             "correctAnswerIndex": 0,
             "explanation": "Ses cinq éléments sont tous dans $A$ : c'est une $5$-liste, les répétitions étant permises."
           }
@@ -744,25 +724,15 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
           "id": "premiere_a1_maths_numerique_l02_denombrement_p03_q5",
           "type": "mcq",
           "prompt": "Avec $A = \\{0 ; 1 ; 2 ; 3 ; 4 ; 5\\}$, lequel de ces triplets est une $3$-liste de $A$ ?",
-          "options": [
-            "$(1 ; 0 ; 6)$",
-            "$(3 ; 9 ; 2)$",
-            "$(4 ; 4 ; 0)$",
-            "$(8 ; 3 ; 1)$"
-          ],
+          "options": ["$(7 ; 1 ; 0)$","$(3 ; 6 ; 2)$","$(2 ; 2 ; 5)$","$(1 ; 9 ; 4)$"],
           "correctAnswerIndex": 2,
-          "explanation": "Tous ses éléments sont dans $A$, répétition permise : $(4 ; 4 ; 0)$ est une $3$-liste de $A$."
+          "explanation": "Tous ses éléments sont dans $A$, répétition permise : $(2 ; 2 ; 5)$ est une $3$-liste de $A$."
         },
         {
           "id": "premiere_a1_maths_numerique_l02_denombrement_p03_q6",
           "type": "mcq",
           "prompt": "Avec $A = \\{0 ; 1 ; 2 ; 3 ; 4 ; 5\\}$, laquelle de ces propositions est une $5$-liste de $A$ ?",
-          "options": [
-            "$(0 ; 0 ; 0 ; 0 ; 0)$",
-            "$(9 ; 2 ; 2 ; 3 ; 5)$",
-            "$(0 ; 1 ; 1 ; 6 ; 4)$",
-            "$(1 ; 2 ; 3 ; 4)$"
-          ],
+          "options": ["$(3 ; 1 ; 3 ; 5 ; 0)$","$(7 ; 2 ; 2 ; 3 ; 5)$","$(0 ; 1 ; 1 ; 8 ; 4)$","$(1 ; 2 ; 3 ; 4)$"],
           "correctAnswerIndex": 0,
           "explanation": "Ses cinq éléments sont tous dans $A$ : c'est une $5$-liste, les répétitions étant permises."
         },
@@ -844,12 +814,7 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
             "id": "premiere_a1_maths_numerique_l02_denombrement_p04_q2",
             "type": "mcq",
             "prompt": "Avec $E = \\{0 ; 1 ; 3 ; 4\\}$, lequel de ces uplets est un arrangement de $4$ éléments de $E$ ?",
-            "options": [
-              "$(1 ; 4 ; 3 ; 1)$",
-              "$(0 ; 4 ; 1 ; 3)$",
-              "$(0 ; 1 ; 1 ; 3)$",
-              "$(0 ; 0 ; 1 ; 3)$"
-            ],
+            "options": ["$(4 ; 3 ; 3 ; 0)$","$(3 ; 0 ; 4 ; 1)$","$(1 ; 1 ; 0 ; 4)$","$(0 ; 3 ; 0 ; 1)$"],
             "correctAnswerIndex": 1,
             "explanation": "Ses quatre éléments sont deux à deux distincts : c'est un arrangement ; les autres répètent un élément."
           }
@@ -974,12 +939,7 @@ export const MATHS_1ERE_A_L02_DENOMBREMENT: CurriculumChapter = {
           "id": "premiere_a1_maths_numerique_l02_denombrement_p04_q2",
           "type": "mcq",
           "prompt": "Avec $E = \\{0 ; 1 ; 3 ; 4\\}$, lequel de ces uplets est un arrangement de $4$ éléments de $E$ ?",
-          "options": [
-            "$(1 ; 4 ; 3 ; 1)$",
-            "$(0 ; 4 ; 1 ; 3)$",
-            "$(0 ; 1 ; 1 ; 3)$",
-            "$(0 ; 0 ; 1 ; 3)$"
-          ],
+          "options": ["$(4 ; 3 ; 3 ; 0)$","$(3 ; 0 ; 4 ; 1)$","$(1 ; 1 ; 0 ; 4)$","$(0 ; 3 ; 0 ; 1)$"],
           "correctAnswerIndex": 1,
           "explanation": "Ses quatre éléments sont deux à deux distincts : c'est un arrangement ; les autres répètent un élément."
         },

@@ -75,10 +75,10 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p01_q2",
             "type": "fill_words",
-            "prompt": "Dans le système $\\begin{cases} x - 2y = 3 \\\\ x + y = -3 \\end{cases}$, on isole $x$ dans la première équation : $x$ = ___.",
-            "options": ["$3 + 2y$","$3 - 2y$","$2y - 3$","$-3 - 2y$"],
+            "prompt": "Dans le système $\\begin{cases} x + 4y = 7 \\\\ 2x - y = 5 \\end{cases}$, on isole $x$ dans la première équation : $x$ = ___.",
+            "options": ["$7 - 4y$","$7 + 4y$","$4y - 7$","$5 + y$"],
             "correctAnswerIndex": 0,
-            "explanation": "$x - 2y = 3$ donne $x = 3 + 2y$."
+            "explanation": "$x + 4y = 7$ donne $x = 7 - 4y$, qu'on remplace ensuite dans la seconde équation."
           }
         },
         {
@@ -205,10 +205,10 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p01_q2",
           "type": "fill_words",
-          "prompt": "Dans le système $\\begin{cases} x - 2y = 3 \\\\ x + y = -3 \\end{cases}$, on isole $x$ dans la première équation : $x$ = ___.",
-          "options": ["$3 + 2y$","$3 - 2y$","$2y - 3$","$-3 - 2y$"],
+          "prompt": "Dans le système $\\begin{cases} x + 4y = 7 \\\\ 2x - y = 5 \\end{cases}$, on isole $x$ dans la première équation : $x$ = ___.",
+          "options": ["$7 - 4y$","$7 + 4y$","$4y - 7$","$5 + y$"],
           "correctAnswerIndex": 0,
-          "explanation": "$x - 2y = 3$ donne $x = 3 + 2y$."
+          "explanation": "$x + 4y = 7$ donne $x = 7 - 4y$, qu'on remplace ensuite dans la seconde équation."
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p01_q3",
@@ -1901,10 +1901,10 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p08_q2",
             "type": "fill_words",
-            "prompt": "La solution du système $\\begin{cases} x + y = 2 \\\\ \\ln x + \\ln y = 0 \\end{cases}$ est ___.",
-            "options": ["$(1 ; 1)$","$(2 ; 0)$","$(3 ; -1)$","$(e ; e - 1)$"],
+            "prompt": "Les solutions du système $\\begin{cases} x + y = 5 \\\\ \\ln x + \\ln y = \\ln 6 \\end{cases}$ sont ___.",
+            "options": ["$(2 ; 3)$ et $(3 ; 2)$","$(1 ; 4)$ et $(4 ; 1)$","$(1 ; 6)$ et $(6 ; 1)$","$(-2 ; -3)$"],
             "correctAnswerIndex": 0,
-            "explanation": "$\\ln(xy) = 0$ donne $xy = 1$ ; avec $x + y = 2$, on obtient $x = y = 1$."
+            "explanation": "Avec $x > 0$ et $y > 0$, $\\ln x + \\ln y = \\ln(xy)$ donne $xy = 6$. Avec $x + y = 5$, $x$ et $y$ sont les racines de $X^2 - 5X + 6 = 0$, soit $2$ et $3$."
           }
         },
         {
@@ -2031,10 +2031,10 @@ export const MATHS_TLE_A_L07_SYSTEMES: CurriculumChapter = {
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p08_q2",
           "type": "fill_words",
-          "prompt": "La solution du système $\\begin{cases} x + y = 2 \\\\ \\ln x + \\ln y = 0 \\end{cases}$ est ___.",
-          "options": ["$(1 ; 1)$","$(2 ; 0)$","$(3 ; -1)$","$(e ; e - 1)$"],
+          "prompt": "Les solutions du système $\\begin{cases} x + y = 5 \\\\ \\ln x + \\ln y = \\ln 6 \\end{cases}$ sont ___.",
+          "options": ["$(2 ; 3)$ et $(3 ; 2)$","$(1 ; 4)$ et $(4 ; 1)$","$(1 ; 6)$ et $(6 ; 1)$","$(-2 ; -3)$"],
           "correctAnswerIndex": 0,
-          "explanation": "$\\ln(xy) = 0$ donne $xy = 1$ ; avec $x + y = 2$, on obtient $x = y = 1$."
+          "explanation": "Avec $x > 0$ et $y > 0$, $\\ln x + \\ln y = \\ln(xy)$ donne $xy = 6$. Avec $x + y = 5$, $x$ et $y$ sont les racines de $X^2 - 5X + 6 = 0$, soit $2$ et $3$."
         },
         {
           "id": "terminale_a1_maths_numerique_l07_systemes_lineaires_p08_q3",

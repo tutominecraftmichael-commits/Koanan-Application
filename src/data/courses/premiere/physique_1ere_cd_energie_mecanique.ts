@@ -132,15 +132,10 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_physique_l09_energie_mecanique_p01_q5",
             "type": "mcq",
-            "prompt": "À la position $A_8$, l’énergie potentielle de la bille vaut :",
-            "options": [
-              "$0{,}65 \\times 10^{-3}$ J",
-              "$3{,}11 \\times 10^{-3}$ J",
-              "$2{,}46 \\times 10^{-3}$ J",
-              "0 J"
-            ],
+            "prompt": "Au cours d’une chute libre, l’énergie mécanique d’une bille reste égale à $3{,}11 \\times 10^{-3}$ J. À une position où son énergie cinétique vaut $1{,}80 \\times 10^{-3}$ J, son énergie potentielle vaut :",
+            "options": ["$1{,}31 \\times 10^{-3}$ J","$4{,}91 \\times 10^{-3}$ J","$1{,}80 \\times 10^{-3}$ J","0 J"],
             "correctAnswerIndex": 0,
-            "explanation": "C’est la valeur de la ligne $E_p$ du tableau en $A_8$ ; $2{,}46 \\times 10^{-3}$ J est son énergie cinétique à cette position."
+            "explanation": "L’énergie mécanique se conserve : $E_p = E_m - E_c = 3{,}11 \\times 10^{-3} - 1{,}80 \\times 10^{-3} = 1{,}31 \\times 10^{-3}$ J."
           }
         },
         {
@@ -249,15 +244,10 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p01_q5",
           "type": "mcq",
-          "prompt": "À la position $A_8$, l’énergie potentielle de la bille vaut :",
-          "options": [
-            "$0{,}65 \\times 10^{-3}$ J",
-            "$3{,}11 \\times 10^{-3}$ J",
-            "$2{,}46 \\times 10^{-3}$ J",
-            "0 J"
-          ],
+          "prompt": "Au cours d’une chute libre, l’énergie mécanique d’une bille reste égale à $3{,}11 \\times 10^{-3}$ J. À une position où son énergie cinétique vaut $1{,}80 \\times 10^{-3}$ J, son énergie potentielle vaut :",
+          "options": ["$1{,}31 \\times 10^{-3}$ J","$4{,}91 \\times 10^{-3}$ J","$1{,}80 \\times 10^{-3}$ J","0 J"],
           "correctAnswerIndex": 0,
-          "explanation": "C’est la valeur de la ligne $E_p$ du tableau en $A_8$ ; $2{,}46 \\times 10^{-3}$ J est son énergie cinétique à cette position."
+          "explanation": "L’énergie mécanique se conserve : $E_p = E_m - E_c = 3{,}11 \\times 10^{-3} - 1{,}80 \\times 10^{-3} = 1{,}31 \\times 10^{-3}$ J."
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p01_q6",
@@ -422,14 +412,10 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_physique_l09_energie_mecanique_p02_q5",
             "type": "fill_words",
-            "prompt": "Un solide de 200 g est à 4 m du sol et se déplace à 1,25 m/s (g = 10 N/kg, référence au sol). Son énergie mécanique vaut ___ J.",
-            "options": [
-              "8,16",
-              "8",
-              "7,84"
-            ],
+            "prompt": "Un solide de 500 g est à 2 m du sol et se déplace à 4 m/s (g = 10 N/kg, référence au sol). Son énergie mécanique vaut ___ J.",
+            "options": ["14","10","6"],
             "correctAnswerIndex": 0,
-            "explanation": "Ep = 0,2 × 10 × 4 = 8 J ; Ec = ½ × 0,2 × 1,25² ≈ 0,16 J ; Em ≈ 8,16 J."
+            "explanation": "Ep = 0,5 × 10 × 2 = 10 J ; Ec = ½ × 0,5 × 4² = 4 J ; Em = 14 J."
           }
         },
         {
@@ -539,14 +525,10 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p02_q5",
           "type": "fill_words",
-          "prompt": "Un solide de 200 g est à 4 m du sol et se déplace à 1,25 m/s (g = 10 N/kg, référence au sol). Son énergie mécanique vaut ___ J.",
-          "options": [
-            "8,16",
-            "8",
-            "7,84"
-          ],
+          "prompt": "Un solide de 500 g est à 2 m du sol et se déplace à 4 m/s (g = 10 N/kg, référence au sol). Son énergie mécanique vaut ___ J.",
+          "options": ["14","10","6"],
           "correctAnswerIndex": 0,
-          "explanation": "Ep = 0,2 × 10 × 4 = 8 J ; Ec = ½ × 0,2 × 1,25² ≈ 0,16 J ; Em ≈ 8,16 J."
+          "explanation": "Ep = 0,5 × 10 × 2 = 10 J ; Ec = ½ × 0,5 × 4² = 4 J ; Em = 14 J."
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p02_q6",
@@ -708,15 +690,10 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_physique_l09_energie_mecanique_p03_q5",
             "type": "mcq",
-            "prompt": "Un rocher de 300 kg se détache sans vitesse d'une falaise, à 240 m au-dessus du niveau de la mer pris comme référence (g = 10 N/kg). Son énergie mécanique initiale vaut :",
-            "options": [
-              "720 kJ",
-              "540 kJ",
-              "180 kJ",
-              "240 kJ"
-            ],
+            "prompt": "Un rocher de 150 kg se détache sans vitesse d'une falaise, à 80 m au-dessus du niveau de la mer pris comme référence (g = 10 N/kg). Son énergie mécanique initiale vaut :",
+            "options": ["120 kJ","12 kJ","1 200 kJ","80 kJ"],
             "correctAnswerIndex": 0,
-            "explanation": "$E_{mi} = m g H = 300 \\times 10 \\times 240 = 720 \\times 10^{3}$ J, soit 720 kJ."
+            "explanation": "$E_{mi} = m g H = 150 \\times 10 \\times 80 = 120 \\times 10^{3}$ J, soit 120 kJ."
           }
         },
         {
@@ -825,15 +802,10 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p03_q5",
           "type": "mcq",
-          "prompt": "Un rocher de 300 kg se détache sans vitesse d'une falaise, à 240 m au-dessus du niveau de la mer pris comme référence (g = 10 N/kg). Son énergie mécanique initiale vaut :",
-          "options": [
-            "720 kJ",
-            "540 kJ",
-            "180 kJ",
-            "240 kJ"
-          ],
+          "prompt": "Un rocher de 150 kg se détache sans vitesse d'une falaise, à 80 m au-dessus du niveau de la mer pris comme référence (g = 10 N/kg). Son énergie mécanique initiale vaut :",
+          "options": ["120 kJ","12 kJ","1 200 kJ","80 kJ"],
           "correctAnswerIndex": 0,
-          "explanation": "$E_{mi} = m g H = 300 \\times 10 \\times 240 = 720 \\times 10^{3}$ J, soit 720 kJ."
+          "explanation": "$E_{mi} = m g H = 150 \\times 10 \\times 80 = 120 \\times 10^{3}$ J, soit 120 kJ."
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p03_q6",
@@ -975,14 +947,10 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_physique_l09_energie_mecanique_p04_q4",
             "type": "fill_words",
-            "prompt": "Un cube a une énergie mécanique de 9,8 J en B, puis parcourt 2 m à l’horizontale avec une force de frottement de 3,92 N. En C, son énergie mécanique vaut ___ J.",
-            "options": [
-              "1,96",
-              "7,84",
-              "9,8"
-            ],
+            "prompt": "Un cube a une énergie mécanique de 12 J en B, puis parcourt 1,5 m à l’horizontale avec une force de frottement de 4 N. En C, son énergie mécanique vaut ___ J.",
+            "options": ["6","4","12"],
             "correctAnswerIndex": 0,
-            "explanation": "Em(C) = 9,8 − 3,92 × 2 = 1,96 J."
+            "explanation": "Em(C) = 12 − 4 × 1,5 = 6 J."
           }
         },
         {
@@ -995,15 +963,10 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_physique_l09_energie_mecanique_p04_q5",
             "type": "mcq",
-            "prompt": "Un cube de 1 kg arrive en bas d'un plan incliné CD sans frottements avec une énergie mécanique de 1,96 J (énergie potentielle nulle en C, g = 9,8 N/kg). La hauteur à laquelle il fait demi-tour vaut :",
-            "options": [
-              "0,2 m",
-              "0,5 m",
-              "1 m",
-              "2 m"
-            ],
+            "prompt": "Un cube de 2 kg arrive en bas d'un plan incliné sans frottements avec une énergie mécanique de 6 J (énergie potentielle nulle en bas, g = 10 N/kg). La hauteur à laquelle il fait demi-tour vaut :",
+            "options": ["0,3 m","0,6 m","3 m","0,03 m"],
             "correctAnswerIndex": 0,
-            "explanation": "Au point d'arrêt, Em = m g h₂ : h₂ = 1,96/(1 × 9,8) = 0,2 m."
+            "explanation": "Au point d'arrêt, Em = m g h : h = 6 / (2 × 10) = 0,3 m."
           }
         },
         {
@@ -1100,27 +1063,18 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p04_q4",
           "type": "fill_words",
-          "prompt": "Un cube a une énergie mécanique de 9,8 J en B, puis parcourt 2 m à l’horizontale avec une force de frottement de 3,92 N. En C, son énergie mécanique vaut ___ J.",
-          "options": [
-            "1,96",
-            "7,84",
-            "9,8"
-          ],
+          "prompt": "Un cube a une énergie mécanique de 12 J en B, puis parcourt 1,5 m à l’horizontale avec une force de frottement de 4 N. En C, son énergie mécanique vaut ___ J.",
+          "options": ["6","4","12"],
           "correctAnswerIndex": 0,
-          "explanation": "Em(C) = 9,8 − 3,92 × 2 = 1,96 J."
+          "explanation": "Em(C) = 12 − 4 × 1,5 = 6 J."
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p04_q5",
           "type": "mcq",
-          "prompt": "Un cube de 1 kg arrive en bas d'un plan incliné CD sans frottements avec une énergie mécanique de 1,96 J (énergie potentielle nulle en C, g = 9,8 N/kg). La hauteur à laquelle il fait demi-tour vaut :",
-          "options": [
-            "0,2 m",
-            "0,5 m",
-            "1 m",
-            "2 m"
-          ],
+          "prompt": "Un cube de 2 kg arrive en bas d'un plan incliné sans frottements avec une énergie mécanique de 6 J (énergie potentielle nulle en bas, g = 10 N/kg). La hauteur à laquelle il fait demi-tour vaut :",
+          "options": ["0,3 m","0,6 m","3 m","0,03 m"],
           "correctAnswerIndex": 0,
-          "explanation": "Au point d'arrêt, Em = m g h₂ : h₂ = 1,96/(1 × 9,8) = 0,2 m."
+          "explanation": "Au point d'arrêt, Em = m g h : h = 6 / (2 × 10) = 0,3 m."
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p04_q6",
@@ -1223,14 +1177,10 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_physique_l09_energie_mecanique_p05_q2",
             "type": "fill_words",
-            "prompt": "Une boule de 500 g lancée à 5 m/s depuis 3 m de hauteur (g = 10 N/kg, référence au sol) a une énergie mécanique de ___ J.",
-            "options": [
-              "21,25",
-              "15",
-              "6,25"
-            ],
+            "prompt": "Une boule de 200 g lancée à 10 m/s depuis 5 m de hauteur (g = 10 N/kg, référence au sol) a une énergie mécanique de ___ J.",
+            "options": ["20","10","15"],
             "correctAnswerIndex": 0,
-            "explanation": "Ec = ½ × 0,5 × 5² = 6,25 J ; Ep = 0,5 × 10 × 3 = 15 J ; Em = 21,25 J."
+            "explanation": "Ec = ½ × 0,2 × 10² = 10 J ; Ep = 0,2 × 10 × 5 = 10 J ; Em = 20 J."
           }
         },
         {
@@ -1364,14 +1314,10 @@ export const PHYSIQUE_1ERE_CD_L09_ENERGIE_MECANIQUE: CurriculumChapter = {
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p05_q2",
           "type": "fill_words",
-          "prompt": "Une boule de 500 g lancée à 5 m/s depuis 3 m de hauteur (g = 10 N/kg, référence au sol) a une énergie mécanique de ___ J.",
-          "options": [
-            "21,25",
-            "15",
-            "6,25"
-          ],
+          "prompt": "Une boule de 200 g lancée à 10 m/s depuis 5 m de hauteur (g = 10 N/kg, référence au sol) a une énergie mécanique de ___ J.",
+          "options": ["20","10","15"],
           "correctAnswerIndex": 0,
-          "explanation": "Ec = ½ × 0,5 × 5² = 6,25 J ; Ep = 0,5 × 10 × 3 = 15 J ; Em = 21,25 J."
+          "explanation": "Ec = ½ × 0,2 × 10² = 10 J ; Ep = 0,2 × 10 × 5 = 10 J ; Em = 20 J."
         },
         {
           "id": "premiere_c_physique_l09_energie_mecanique_p05_q3",

@@ -710,10 +710,10 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_numerique_l12_suites_numeriques_p04_q2",
             "type": "fill_words",
-            "prompt": "La suite définie par $U_n = \\frac{1}{2}n - 3$ est arithmétique de raison ___.",
-            "options": ["$\\frac{1}{2}$","$-3$","$-\\frac{1}{2}$","$2$"],
+            "prompt": "La suite définie par $U_n = -\\frac{3}{4}n + 2$ est arithmétique de raison ___.",
+            "options": ["$-\\frac{3}{4}$","$2$","$\\frac{3}{4}$","$-\\frac{4}{3}$"],
             "correctAnswerIndex": 0,
-            "explanation": "$U_{n+1} - U_n = \\frac{1}{2}$."
+            "explanation": "$U_{n+1} - U_n = -\\frac{3}{4}$ : c'est le coefficient de $n$."
           }
         },
         {
@@ -763,15 +763,10 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_numerique_l12_suites_numeriques_p04_q5",
             "type": "mcq",
-            "prompt": "La suite arithmétique de raison $-4$ et de premier terme $U_0 = 5$ a pour terme général :",
-            "options": [
-              "$U_n = 5 + 4n$",
-              "$U_n = -4 + 5n$",
-              "$U_n = 5 - 4n$",
-              "$U_n = 9 - 4n$"
-            ],
+            "prompt": "La suite arithmétique de raison $6$ et de premier terme $U_0 = -2$ a pour terme général :",
+            "options": ["$U_n = -2 - 6n$","$U_n = 6 - 2n$","$U_n = -2 + 6n$","$U_n = 4 + 6n$"],
             "correctAnswerIndex": 2,
-            "explanation": "On applique $U_n = U_0 + nr$ : $U_n = 5 + (-4)n = 5 - 4n$."
+            "explanation": "On applique $U_n = U_0 + nr$ : $U_n = -2 + 6n$."
           }
         },
         {
@@ -784,10 +779,10 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_numerique_l12_suites_numeriques_p04_q6",
             "type": "fill_words",
-            "prompt": "Une suite arithmétique de raison $r$ et de premier terme $U_1$ a pour terme général $U_n = U_1 +$ ___.",
-            "options": ["$(n - 1)r$","$nr$","$(n + 1)r$","$r^{n - 1}$"],
+            "prompt": "Une suite arithmétique a pour premier terme $U_1 = 4$ et pour raison $3$. Son terme $U_{10}$ vaut ___.",
+            "options": ["$31$","$34$","$28$","$40$"],
             "correctAnswerIndex": 0,
-            "explanation": "De $U_1$ à $U_n$, il y a $n - 1$ pas de raison $r$."
+            "explanation": "$U_{10} = U_1 + (10 - 1) \\times 3 = 4 + 27 = 31$ (et non $4 + 30 = 34$)."
           }
         }
       ],
@@ -808,10 +803,10 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p04_q2",
           "type": "fill_words",
-          "prompt": "La suite définie par $U_n = \\frac{1}{2}n - 3$ est arithmétique de raison ___.",
-          "options": ["$\\frac{1}{2}$","$-3$","$-\\frac{1}{2}$","$2$"],
+          "prompt": "La suite définie par $U_n = -\\frac{3}{4}n + 2$ est arithmétique de raison ___.",
+          "options": ["$-\\frac{3}{4}$","$2$","$\\frac{3}{4}$","$-\\frac{4}{3}$"],
           "correctAnswerIndex": 0,
-          "explanation": "$U_{n+1} - U_n = \\frac{1}{2}$."
+          "explanation": "$U_{n+1} - U_n = -\\frac{3}{4}$ : c'est le coefficient de $n$."
         },
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p04_q3",
@@ -837,23 +832,18 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p04_q5",
           "type": "mcq",
-          "prompt": "La suite arithmétique de raison $-4$ et de premier terme $U_0 = 5$ a pour terme général :",
-          "options": [
-            "$U_n = 5 + 4n$",
-            "$U_n = -4 + 5n$",
-            "$U_n = 5 - 4n$",
-            "$U_n = 9 - 4n$"
-          ],
+          "prompt": "La suite arithmétique de raison $6$ et de premier terme $U_0 = -2$ a pour terme général :",
+          "options": ["$U_n = -2 - 6n$","$U_n = 6 - 2n$","$U_n = -2 + 6n$","$U_n = 4 + 6n$"],
           "correctAnswerIndex": 2,
-          "explanation": "On applique $U_n = U_0 + nr$ : $U_n = 5 + (-4)n = 5 - 4n$."
+          "explanation": "On applique $U_n = U_0 + nr$ : $U_n = -2 + 6n$."
         },
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p04_q6",
           "type": "fill_words",
-          "prompt": "Une suite arithmétique de raison $r$ et de premier terme $U_1$ a pour terme général $U_n = U_1 +$ ___.",
-          "options": ["$(n - 1)r$","$nr$","$(n + 1)r$","$r^{n - 1}$"],
+          "prompt": "Une suite arithmétique a pour premier terme $U_1 = 4$ et pour raison $3$. Son terme $U_{10}$ vaut ___.",
+          "options": ["$31$","$34$","$28$","$40$"],
           "correctAnswerIndex": 0,
-          "explanation": "De $U_1$ à $U_n$, il y a $n - 1$ pas de raison $r$."
+          "explanation": "$U_{10} = U_1 + (10 - 1) \\times 3 = 4 + 27 = 31$ (et non $4 + 30 = 34$)."
         }
       ]
     },
@@ -931,10 +921,10 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_numerique_l12_suites_numeriques_p05_q3",
             "type": "fill_words",
-            "prompt": "La somme $U_3 + U_4 + \\ldots + U_{77}$ comporte ___ termes.",
-            "options": ["$75$","$77$","$74$","$80$"],
+            "prompt": "La somme $U_5 + U_6 + \\ldots + U_{40}$ comporte ___ termes.",
+            "options": ["$36$","$35$","$40$","$45$"],
             "correctAnswerIndex": 0,
-            "explanation": "$77 - 3 + 1 = 75$ termes."
+            "explanation": "$40 - 5 + 1 = 36$ termes."
           }
         },
         {
@@ -968,15 +958,10 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_numerique_l12_suites_numeriques_p05_q5",
             "type": "mcq",
-            "prompt": "La somme $2 + 4 + 6 + \\ldots + 2n$ vaut :",
-            "options": [
-              "$n^2$",
-              "$n(n + 1)$",
-              "$2n(n + 1)$",
-              "$(n + 1)^2$"
-            ],
+            "prompt": "La somme $2 + 4 + 6 + \\ldots + 40$ vaut :",
+            "options": ["$400$","$420$","$840$","$441$"],
             "correctAnswerIndex": 1,
-            "explanation": "Il y a $n$ termes et la demi-somme des extrêmes est $n + 1$ : le produit donne $n(n + 1)$ (exemple de la leçon)."
+            "explanation": "Il y a $20$ termes et la demi-somme des extrêmes vaut $\\frac{2 + 40}{2} = 21$ : la somme vaut $20 \\times 21 = 420$."
           }
         },
         {
@@ -1021,10 +1006,10 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p05_q3",
           "type": "fill_words",
-          "prompt": "La somme $U_3 + U_4 + \\ldots + U_{77}$ comporte ___ termes.",
-          "options": ["$75$","$77$","$74$","$80$"],
+          "prompt": "La somme $U_5 + U_6 + \\ldots + U_{40}$ comporte ___ termes.",
+          "options": ["$36$","$35$","$40$","$45$"],
           "correctAnswerIndex": 0,
-          "explanation": "$77 - 3 + 1 = 75$ termes."
+          "explanation": "$40 - 5 + 1 = 36$ termes."
         },
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p05_q4",
@@ -1042,15 +1027,10 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p05_q5",
           "type": "mcq",
-          "prompt": "La somme $2 + 4 + 6 + \\ldots + 2n$ vaut :",
-          "options": [
-            "$n^2$",
-            "$n(n + 1)$",
-            "$2n(n + 1)$",
-            "$(n + 1)^2$"
-          ],
+          "prompt": "La somme $2 + 4 + 6 + \\ldots + 40$ vaut :",
+          "options": ["$400$","$420$","$840$","$441$"],
           "correctAnswerIndex": 1,
-          "explanation": "Il y a $n$ termes et la demi-somme des extrêmes est $n + 1$ : le produit donne $n(n + 1)$ (exemple de la leçon)."
+          "explanation": "Il y a $20$ termes et la demi-somme des extrêmes vaut $\\frac{2 + 40}{2} = 21$ : la somme vaut $20 \\times 21 = 420$."
         },
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p05_q6",
@@ -1120,10 +1100,10 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_numerique_l12_suites_numeriques_p06_q2",
             "type": "fill_words",
-            "prompt": "La suite définie par $U_0 = 3$ et $U_{n+1} = \\frac{1}{2}U_n$ est géométrique de raison ___.",
-            "options": ["$\\frac{1}{2}$","$3$","$2$","$-\\frac{1}{2}$"],
+            "prompt": "La suite définie par $U_0 = 5$ et $U_{n+1} = -3U_n$ est géométrique de raison ___.",
+            "options": ["$-3$","$5$","$3$","$-\\frac{1}{3}$"],
             "correctAnswerIndex": 0,
-            "explanation": "Chaque terme est multiplié par $\\frac{1}{2}$ : c'est la raison."
+            "explanation": "Chaque terme est multiplié par $-3$ : c'est la raison."
           }
         },
         {
@@ -1136,15 +1116,10 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_numerique_l12_suites_numeriques_p06_q3",
             "type": "mcq",
-            "prompt": "La suite définie par $V_n = 3\\left(\\frac{1}{4}\\right)^n$ est géométrique de raison :",
-            "options": [
-              "$3$",
-              "$\\frac{1}{4}$",
-              "$4$",
-              "$\\frac{1}{3}$"
-            ],
+            "prompt": "La suite définie par $V_n = 2 \\times 5^n$ est géométrique de raison :",
+            "options": ["$2$","$5$","$10$","$\\frac{1}{5}$"],
             "correctAnswerIndex": 1,
-            "explanation": "Le facteur qui se répète à chaque pas est $\\frac{1}{4}$ : $V_{n+1} = \\frac{1}{4}V_n$ (exemple de la leçon)."
+            "explanation": "Le facteur qui se répète à chaque pas est $5$ : $V_{n+1} = 2 \\times 5^{n+1} = 5V_n$."
           }
         },
         {
@@ -1218,23 +1193,18 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p06_q2",
           "type": "fill_words",
-          "prompt": "La suite définie par $U_0 = 3$ et $U_{n+1} = \\frac{1}{2}U_n$ est géométrique de raison ___.",
-          "options": ["$\\frac{1}{2}$","$3$","$2$","$-\\frac{1}{2}$"],
+          "prompt": "La suite définie par $U_0 = 5$ et $U_{n+1} = -3U_n$ est géométrique de raison ___.",
+          "options": ["$-3$","$5$","$3$","$-\\frac{1}{3}$"],
           "correctAnswerIndex": 0,
-          "explanation": "Chaque terme est multiplié par $\\frac{1}{2}$ : c'est la raison."
+          "explanation": "Chaque terme est multiplié par $-3$ : c'est la raison."
         },
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p06_q3",
           "type": "mcq",
-          "prompt": "La suite définie par $V_n = 3\\left(\\frac{1}{4}\\right)^n$ est géométrique de raison :",
-          "options": [
-            "$3$",
-            "$\\frac{1}{4}$",
-            "$4$",
-            "$\\frac{1}{3}$"
-          ],
+          "prompt": "La suite définie par $V_n = 2 \\times 5^n$ est géométrique de raison :",
+          "options": ["$2$","$5$","$10$","$\\frac{1}{5}$"],
           "correctAnswerIndex": 1,
-          "explanation": "Le facteur qui se répète à chaque pas est $\\frac{1}{4}$ : $V_{n+1} = \\frac{1}{4}V_n$ (exemple de la leçon)."
+          "explanation": "Le facteur qui se répète à chaque pas est $5$ : $V_{n+1} = 2 \\times 5^{n+1} = 5V_n$."
         },
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p06_q4",
@@ -1343,10 +1313,10 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_numerique_l12_suites_numeriques_p07_q3",
             "type": "fill_words",
-            "prompt": "La somme $U_k + U_{k+1} + \\ldots + U_{k+p}$ comporte ___ termes.",
-            "options": ["$p + 1$","$p$","$p - 1$","$k + p$"],
+            "prompt": "La somme $U_4 + U_5 + \\ldots + U_{12}$ d'une suite géométrique comporte ___ termes.",
+            "options": ["$9$","$8$","$12$","$16$"],
             "correctAnswerIndex": 0,
-            "explanation": "$(k + p) - k + 1 = p + 1$ termes."
+            "explanation": "$12 - 4 + 1 = 9$ termes : dans la formule, l'exposant de la raison au numérateur est donc $9$."
           }
         },
         {
@@ -1454,10 +1424,10 @@ export const MATHS_1ERE_D_L12_SUITES_NUMERIQUES: CurriculumChapter = {
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p07_q3",
           "type": "fill_words",
-          "prompt": "La somme $U_k + U_{k+1} + \\ldots + U_{k+p}$ comporte ___ termes.",
-          "options": ["$p + 1$","$p$","$p - 1$","$k + p$"],
+          "prompt": "La somme $U_4 + U_5 + \\ldots + U_{12}$ d'une suite géométrique comporte ___ termes.",
+          "options": ["$9$","$8$","$12$","$16$"],
           "correctAnswerIndex": 0,
-          "explanation": "$(k + p) - k + 1 = p + 1$ termes."
+          "explanation": "$12 - 4 + 1 = 9$ termes : dans la formule, l'exposant de la raison au numérateur est donc $9$."
         },
         {
           "id": "premiere_d_maths_numerique_l12_suites_numeriques_p07_q4",

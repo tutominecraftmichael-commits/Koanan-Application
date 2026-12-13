@@ -52,15 +52,10 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_geometrie_l10_angles_orientes_p01_q1",
             "type": "mcq",
-            "prompt": "Un angle orienté a pour mesure principale $\\frac{\\pi}{3}$. Lequel de ces nombres est aussi une mesure de cet angle ?",
-            "options": [
-              "$\\frac{4\\pi}{3}$",
-              "$\\frac{11\\pi}{3}$",
-              "$-\\frac{\\pi}{3}$",
-              "$\\frac{7\\pi}{3}$"
-            ],
+            "prompt": "Un angle orienté a pour mesure principale $\\frac{\\pi}{4}$. Lequel de ces nombres est aussi une mesure de cet angle ?",
+            "options": ["$\\frac{5\\pi}{4}$","$\\frac{7\\pi}{4}$","$-\\frac{\\pi}{4}$","$\\frac{9\\pi}{4}$"],
             "correctAnswerIndex": 3,
-            "explanation": "Les mesures sont de la forme $\\frac{\\pi}{3} + 2k\\pi$ : avec $k = 1$, on obtient $\\frac{7\\pi}{3}$. Les autres nombres ne s’écrivent pas sous cette forme."
+            "explanation": "Les mesures sont de la forme $\\frac{\\pi}{4} + 2k\\pi$ : avec $k = 1$, on obtient $\\frac{9\\pi}{4}$. Les autres nombres ne s’écrivent pas sous cette forme."
           }
         },
         {
@@ -142,15 +137,10 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_geometrie_l10_angles_orientes_p01_q6",
             "type": "mcq",
-            "prompt": "Quelle est la mesure principale de l’angle orienté dont une mesure est $-\\frac{37\\pi}{3}$ ?",
-            "options": [
-              "$-\\frac{\\pi}{3}$",
-              "$\\frac{\\pi}{3}$",
-              "$-\\frac{2\\pi}{3}$",
-              "$\\frac{5\\pi}{3}$"
-            ],
+            "prompt": "Quelle est la mesure principale de l’angle orienté dont une mesure est $\\frac{29\\pi}{6}$ ?",
+            "options": ["$\\frac{5\\pi}{6}$","$-\\frac{5\\pi}{6}$","$\\frac{\\pi}{6}$","$\\frac{29\\pi}{6}$"],
             "correctAnswerIndex": 0,
-            "explanation": "On écrit $-\\frac{37\\pi}{3} = -\\frac{\\pi}{3} - 12\\pi$ : la mesure principale est $-\\frac{\\pi}{3}$."
+            "explanation": "On écrit $\\frac{29\\pi}{6} = \\frac{5\\pi}{6} + 2 \\times 2\\pi$ : la mesure principale est $\\frac{5\\pi}{6}$."
           }
         },
         {
@@ -190,15 +180,10 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p01_q1",
           "type": "mcq",
-          "prompt": "Un angle orienté a pour mesure principale $\\frac{\\pi}{3}$. Lequel de ces nombres est aussi une mesure de cet angle ?",
-          "options": [
-            "$\\frac{4\\pi}{3}$",
-            "$\\frac{11\\pi}{3}$",
-            "$-\\frac{\\pi}{3}$",
-            "$\\frac{7\\pi}{3}$"
-          ],
+          "prompt": "Un angle orienté a pour mesure principale $\\frac{\\pi}{4}$. Lequel de ces nombres est aussi une mesure de cet angle ?",
+          "options": ["$\\frac{5\\pi}{4}$","$\\frac{7\\pi}{4}$","$-\\frac{\\pi}{4}$","$\\frac{9\\pi}{4}$"],
           "correctAnswerIndex": 3,
-          "explanation": "Les mesures sont de la forme $\\frac{\\pi}{3} + 2k\\pi$ : avec $k = 1$, on obtient $\\frac{7\\pi}{3}$. Les autres nombres ne s’écrivent pas sous cette forme."
+          "explanation": "Les mesures sont de la forme $\\frac{\\pi}{4} + 2k\\pi$ : avec $k = 1$, on obtient $\\frac{9\\pi}{4}$. Les autres nombres ne s’écrivent pas sous cette forme."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p01_q2",
@@ -240,15 +225,10 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p01_q6",
           "type": "mcq",
-          "prompt": "Quelle est la mesure principale de l’angle orienté dont une mesure est $-\\frac{37\\pi}{3}$ ?",
-          "options": [
-            "$-\\frac{\\pi}{3}$",
-            "$\\frac{\\pi}{3}$",
-            "$-\\frac{2\\pi}{3}$",
-            "$\\frac{5\\pi}{3}$"
-          ],
+          "prompt": "Quelle est la mesure principale de l’angle orienté dont une mesure est $\\frac{29\\pi}{6}$ ?",
+          "options": ["$\\frac{5\\pi}{6}$","$-\\frac{5\\pi}{6}$","$\\frac{\\pi}{6}$","$\\frac{29\\pi}{6}$"],
           "correctAnswerIndex": 0,
-          "explanation": "On écrit $-\\frac{37\\pi}{3} = -\\frac{\\pi}{3} - 12\\pi$ : la mesure principale est $-\\frac{\\pi}{3}$."
+          "explanation": "On écrit $\\frac{29\\pi}{6} = \\frac{5\\pi}{6} + 2 \\times 2\\pi$ : la mesure principale est $\\frac{5\\pi}{6}$."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p01_relier",
@@ -959,10 +939,10 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_geometrie_l10_angles_orientes_p04_q4",
             "type": "fill_words",
-            "prompt": "La valeur de $\\cos\\frac{\\pi}{6}$ est ___.",
-            "options": ["$\\frac{\\sqrt{3}}{2}$","$\\frac{1}{2}$","$\\frac{\\sqrt{2}}{2}$","$1$"],
+            "prompt": "La valeur de $\\tan\\frac{\\pi}{3} \\times \\tan\\frac{\\pi}{6}$ est ___.",
+            "options": ["$1$","$3$","$\\frac{1}{3}$","$\\sqrt{3}$"],
             "correctAnswerIndex": 0,
-            "explanation": "Valeur remarquable : $\\cos\\frac{\\pi}{6} = \\frac{\\sqrt{3}}{2}$ (et $\\sin\\frac{\\pi}{6} = \\frac{1}{2}$)."
+            "explanation": "$\\tan\\frac{\\pi}{3} = \\sqrt{3}$ et $\\tan\\frac{\\pi}{6} = \\frac{1}{\\sqrt{3}}$ : le produit vaut $1$."
           }
         },
         {
@@ -1073,10 +1053,10 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p04_q4",
           "type": "fill_words",
-          "prompt": "La valeur de $\\cos\\frac{\\pi}{6}$ est ___.",
-          "options": ["$\\frac{\\sqrt{3}}{2}$","$\\frac{1}{2}$","$\\frac{\\sqrt{2}}{2}$","$1$"],
+          "prompt": "La valeur de $\\tan\\frac{\\pi}{3} \\times \\tan\\frac{\\pi}{6}$ est ___.",
+          "options": ["$1$","$3$","$\\frac{1}{3}$","$\\sqrt{3}$"],
           "correctAnswerIndex": 0,
-          "explanation": "Valeur remarquable : $\\cos\\frac{\\pi}{6} = \\frac{\\sqrt{3}}{2}$ (et $\\sin\\frac{\\pi}{6} = \\frac{1}{2}$)."
+          "explanation": "$\\tan\\frac{\\pi}{3} = \\sqrt{3}$ et $\\tan\\frac{\\pi}{6} = \\frac{1}{\\sqrt{3}}$ : le produit vaut $1$."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p04_q5",
@@ -1205,15 +1185,10 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_geometrie_l10_angles_orientes_p05_q3",
             "type": "mcq",
-            "prompt": "Que vaut $\\cos\\frac{4\\pi}{3}$ ?",
-            "options": [
-              "$\\frac{1}{2}$",
-              "$-\\frac{1}{2}$",
-              "$\\frac{\\sqrt{3}}{2}$",
-              "$-\\frac{\\sqrt{3}}{2}$"
-            ],
+            "prompt": "Que vaut $\\sin\\frac{5\\pi}{4}$ ?",
+            "options": ["$\\frac{\\sqrt{2}}{2}$","$-\\frac{\\sqrt{2}}{2}$","$-\\frac{1}{2}$","$\\frac{1}{2}$"],
             "correctAnswerIndex": 1,
-            "explanation": "On écrit $\\frac{4\\pi}{3} = \\pi + \\frac{\\pi}{3}$ : le cosinus change de signe, $\\cos\\frac{4\\pi}{3} = -\\cos\\frac{\\pi}{3} = -\\frac{1}{2}$."
+            "explanation": "On écrit $\\frac{5\\pi}{4} = \\pi + \\frac{\\pi}{4}$ : le sinus change de signe, $\\sin\\frac{5\\pi}{4} = -\\sin\\frac{\\pi}{4} = -\\frac{\\sqrt{2}}{2}$."
           }
         },
         {
@@ -1226,15 +1201,10 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_geometrie_l10_angles_orientes_p05_q4",
             "type": "mcq",
-            "prompt": "Que vaut $\\cos\\frac{3\\pi}{4}$ ?",
-            "options": [
-              "$\\frac{\\sqrt{2}}{2}$",
-              "$-\\frac{\\sqrt{2}}{2}$",
-              "$\\frac{1}{2}$",
-              "$-\\frac{\\sqrt{3}}{2}$"
-            ],
+            "prompt": "Que vaut $\\cos\\frac{5\\pi}{6}$ ?",
+            "options": ["$\\frac{\\sqrt{3}}{2}$","$-\\frac{\\sqrt{3}}{2}$","$-\\frac{1}{2}$","$\\frac{1}{2}$"],
             "correctAnswerIndex": 1,
-            "explanation": "On écrit $\\frac{3\\pi}{4} = \\frac{\\pi}{2} + \\frac{\\pi}{4}$ : $\\cos\\frac{3\\pi}{4} = -\\sin\\frac{\\pi}{4} = -\\frac{\\sqrt{2}}{2}$."
+            "explanation": "On écrit $\\frac{5\\pi}{6} = \\frac{\\pi}{2} + \\frac{\\pi}{3}$ : $\\cos\\frac{5\\pi}{6} = -\\sin\\frac{\\pi}{3} = -\\frac{\\sqrt{3}}{2}$."
           }
         },
         {
@@ -1263,10 +1233,10 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_geometrie_l10_angles_orientes_p05_q6",
             "type": "fill_words",
-            "prompt": "Pour tout réel $a$, $\\cos^2 a - \\sin^2 a$ est égal à ___.",
-            "options": ["$\\cos 2a$","$\\sin 2a$","$1$","$2\\cos^2 a$"],
+            "prompt": "Sachant que $\\cos a = \\frac{3}{5}$, on a $\\cos 2a =$ ___.",
+            "options": ["$-\\frac{7}{25}$","$\\frac{7}{25}$","$\\frac{6}{5}$","$\\frac{9}{25}$"],
             "correctAnswerIndex": 0,
-            "explanation": "Formule de duplication : $\\cos 2a = \\cos^2 a - \\sin^2 a$."
+            "explanation": "$\\cos 2a = 2\\cos^2 a - 1 = 2 \\times \\frac{9}{25} - 1 = \\frac{18}{25} - 1 = -\\frac{7}{25}$."
           }
         },
         {
@@ -1279,15 +1249,10 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
           "exercise": {
             "id": "premiere_d_maths_geometrie_l10_angles_orientes_p05_q7",
             "type": "mcq",
-            "prompt": "Pour tout réel $a$, $2\\sin^2 a$ est égal à :",
-            "options": [
-              "$1 + \\cos 2a$",
-              "$1 - \\cos 2a$",
-              "$4\\sin a$",
-              "$2\\cos^2 a$"
-            ],
+            "prompt": "Sachant que $\\cos 2a = \\frac{1}{3}$, que vaut $\\sin^2 a$ ?",
+            "options": ["$\\frac{2}{3}$","$\\frac{1}{3}$","$\\frac{1}{6}$","$\\frac{4}{3}$"],
             "correctAnswerIndex": 1,
-            "explanation": "De $\\sin^2 a = \\frac{1 - \\cos 2a}{2}$, on tire $2\\sin^2 a = 1 - \\cos 2a$."
+            "explanation": "$\\sin^2 a = \\frac{1 - \\cos 2a}{2} = \\frac{1 - \\frac{1}{3}}{2} = \\frac{\\frac{2}{3}}{2} = \\frac{1}{3}$."
           }
         },
         {
@@ -1348,28 +1313,18 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p05_q3",
           "type": "mcq",
-          "prompt": "Que vaut $\\cos\\frac{4\\pi}{3}$ ?",
-          "options": [
-            "$\\frac{1}{2}$",
-            "$-\\frac{1}{2}$",
-            "$\\frac{\\sqrt{3}}{2}$",
-            "$-\\frac{\\sqrt{3}}{2}$"
-          ],
+          "prompt": "Que vaut $\\sin\\frac{5\\pi}{4}$ ?",
+          "options": ["$\\frac{\\sqrt{2}}{2}$","$-\\frac{\\sqrt{2}}{2}$","$-\\frac{1}{2}$","$\\frac{1}{2}$"],
           "correctAnswerIndex": 1,
-          "explanation": "On écrit $\\frac{4\\pi}{3} = \\pi + \\frac{\\pi}{3}$ : le cosinus change de signe, $\\cos\\frac{4\\pi}{3} = -\\cos\\frac{\\pi}{3} = -\\frac{1}{2}$."
+          "explanation": "On écrit $\\frac{5\\pi}{4} = \\pi + \\frac{\\pi}{4}$ : le sinus change de signe, $\\sin\\frac{5\\pi}{4} = -\\sin\\frac{\\pi}{4} = -\\frac{\\sqrt{2}}{2}$."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p05_q4",
           "type": "mcq",
-          "prompt": "Que vaut $\\cos\\frac{3\\pi}{4}$ ?",
-          "options": [
-            "$\\frac{\\sqrt{2}}{2}$",
-            "$-\\frac{\\sqrt{2}}{2}$",
-            "$\\frac{1}{2}$",
-            "$-\\frac{\\sqrt{3}}{2}$"
-          ],
+          "prompt": "Que vaut $\\cos\\frac{5\\pi}{6}$ ?",
+          "options": ["$\\frac{\\sqrt{3}}{2}$","$-\\frac{\\sqrt{3}}{2}$","$-\\frac{1}{2}$","$\\frac{1}{2}$"],
           "correctAnswerIndex": 1,
-          "explanation": "On écrit $\\frac{3\\pi}{4} = \\frac{\\pi}{2} + \\frac{\\pi}{4}$ : $\\cos\\frac{3\\pi}{4} = -\\sin\\frac{\\pi}{4} = -\\frac{\\sqrt{2}}{2}$."
+          "explanation": "On écrit $\\frac{5\\pi}{6} = \\frac{\\pi}{2} + \\frac{\\pi}{3}$ : $\\cos\\frac{5\\pi}{6} = -\\sin\\frac{\\pi}{3} = -\\frac{\\sqrt{3}}{2}$."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p05_q5",
@@ -1382,23 +1337,18 @@ export const MATHS_1ERE_D_L10_ANGLES_ORIENTES: CurriculumChapter = {
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p05_q6",
           "type": "fill_words",
-          "prompt": "Pour tout réel $a$, $\\cos^2 a - \\sin^2 a$ est égal à ___.",
-          "options": ["$\\cos 2a$","$\\sin 2a$","$1$","$2\\cos^2 a$"],
+          "prompt": "Sachant que $\\cos a = \\frac{3}{5}$, on a $\\cos 2a =$ ___.",
+          "options": ["$-\\frac{7}{25}$","$\\frac{7}{25}$","$\\frac{6}{5}$","$\\frac{9}{25}$"],
           "correctAnswerIndex": 0,
-          "explanation": "Formule de duplication : $\\cos 2a = \\cos^2 a - \\sin^2 a$."
+          "explanation": "$\\cos 2a = 2\\cos^2 a - 1 = 2 \\times \\frac{9}{25} - 1 = \\frac{18}{25} - 1 = -\\frac{7}{25}$."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p05_q7",
           "type": "mcq",
-          "prompt": "Pour tout réel $a$, $2\\sin^2 a$ est égal à :",
-          "options": [
-            "$1 + \\cos 2a$",
-            "$1 - \\cos 2a$",
-            "$4\\sin a$",
-            "$2\\cos^2 a$"
-          ],
+          "prompt": "Sachant que $\\cos 2a = \\frac{1}{3}$, que vaut $\\sin^2 a$ ?",
+          "options": ["$\\frac{2}{3}$","$\\frac{1}{3}$","$\\frac{1}{6}$","$\\frac{4}{3}$"],
           "correctAnswerIndex": 1,
-          "explanation": "De $\\sin^2 a = \\frac{1 - \\cos 2a}{2}$, on tire $2\\sin^2 a = 1 - \\cos 2a$."
+          "explanation": "$\\sin^2 a = \\frac{1 - \\cos 2a}{2} = \\frac{1 - \\frac{1}{3}}{2} = \\frac{\\frac{2}{3}}{2} = \\frac{1}{3}$."
         },
         {
           "id": "premiere_d_maths_geometrie_l10_angles_orientes_p05_relier",

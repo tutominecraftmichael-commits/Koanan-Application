@@ -107,15 +107,10 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l02_barycentre_p01_q4",
             "type": "mcq",
-            "prompt": "Soit $G = \\text{bar}\\{(A ; -2), (B ; 1), (C ; 3)\\}$. Que vaut $\\overrightarrow{AG}$ ?",
-            "options": [
-              "$\\frac{1}{2}\\overrightarrow{AB} + \\frac{3}{2}\\overrightarrow{AC}$",
-              "$-\\frac{1}{2}\\overrightarrow{AB} - \\frac{3}{2}\\overrightarrow{AC}$",
-              "$2\\overrightarrow{AB} + 3\\overrightarrow{AC}$",
-              "$\\overrightarrow{AB} + \\overrightarrow{AC}$"
-            ],
+            "prompt": "Soit $G = \\text{bar}\\{(A ; 1), (B ; 2), (C ; -1)\\}$. Que vaut $\\overrightarrow{AG}$ ?",
+            "options": ["$\\overrightarrow{AB} - \\frac{1}{2}\\overrightarrow{AC}$","$2\\overrightarrow{AB} - \\overrightarrow{AC}$","$-\\overrightarrow{AB} + \\frac{1}{2}\\overrightarrow{AC}$","$\\frac{1}{2}\\overrightarrow{AB} - \\frac{1}{4}\\overrightarrow{AC}$"],
             "correctAnswerIndex": 0,
-            "explanation": "On a $-2\\overrightarrow{GA} + \\overrightarrow{GB} + 3\\overrightarrow{GC} = \\overrightarrow{0}$. Avec Chasles, $\\overrightarrow{GB} = \\overrightarrow{GA} + \\overrightarrow{AB}$ et $\\overrightarrow{GC} = \\overrightarrow{GA} + \\overrightarrow{AC}$, ce qui donne $2\\overrightarrow{GA} + \\overrightarrow{AB} + 3\\overrightarrow{AC} = \\overrightarrow{0}$, donc $\\overrightarrow{AG} = \\frac{1}{2}\\overrightarrow{AB} + \\frac{3}{2}\\overrightarrow{AC}$."
+            "explanation": "$\\overrightarrow{GA} + 2\\overrightarrow{GB} - \\overrightarrow{GC} = \\overrightarrow{0}$. Avec Chasles, $\\overrightarrow{GB} = \\overrightarrow{GA} + \\overrightarrow{AB}$ et $\\overrightarrow{GC} = \\overrightarrow{GA} + \\overrightarrow{AC}$ : $2\\overrightarrow{GA} + 2\\overrightarrow{AB} - \\overrightarrow{AC} = \\overrightarrow{0}$, donc $\\overrightarrow{AG} = \\overrightarrow{AB} - \\frac{1}{2}\\overrightarrow{AC}$."
           }
         },
         {
@@ -149,10 +144,10 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l02_barycentre_p01_q6",
             "type": "fill_words",
-            "prompt": "Si $G$ est le barycentre de $(A ; 1)$ et $(B ; 3)$, alors $\\overrightarrow{AG}$ = ___.",
-            "options": ["$\\frac{3}{4}\\overrightarrow{AB}$","$\\frac{1}{4}\\overrightarrow{AB}$","$\\frac{1}{3}\\overrightarrow{AB}$","$\\overrightarrow{AB}$"],
+            "prompt": "Si $G$ est le barycentre de $(A ; 2)$ et $(B ; 3)$, alors $\\overrightarrow{AG}$ = ___.",
+            "options": ["$\\frac{3}{5}\\overrightarrow{AB}$","$\\frac{2}{5}\\overrightarrow{AB}$","$\\frac{2}{3}\\overrightarrow{AB}$","$\\frac{3}{2}\\overrightarrow{AB}$"],
             "correctAnswerIndex": 0,
-            "explanation": "$\\overrightarrow{AG} = \\frac{3}{1 + 3}\\overrightarrow{AB} = \\frac{3}{4}\\overrightarrow{AB}$."
+            "explanation": "$\\overrightarrow{AG} = \\frac{\\beta}{\\alpha + \\beta}\\overrightarrow{AB} = \\frac{3}{2 + 3}\\overrightarrow{AB} = \\frac{3}{5}\\overrightarrow{AB}$."
           }
         },
         {
@@ -221,15 +216,10 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_geometrie_l02_barycentre_p01_q4",
           "type": "mcq",
-          "prompt": "Soit $G = \\text{bar}\\{(A ; -2), (B ; 1), (C ; 3)\\}$. Que vaut $\\overrightarrow{AG}$ ?",
-          "options": [
-            "$\\frac{1}{2}\\overrightarrow{AB} + \\frac{3}{2}\\overrightarrow{AC}$",
-            "$-\\frac{1}{2}\\overrightarrow{AB} - \\frac{3}{2}\\overrightarrow{AC}$",
-            "$2\\overrightarrow{AB} + 3\\overrightarrow{AC}$",
-            "$\\overrightarrow{AB} + \\overrightarrow{AC}$"
-          ],
+          "prompt": "Soit $G = \\text{bar}\\{(A ; 1), (B ; 2), (C ; -1)\\}$. Que vaut $\\overrightarrow{AG}$ ?",
+          "options": ["$\\overrightarrow{AB} - \\frac{1}{2}\\overrightarrow{AC}$","$2\\overrightarrow{AB} - \\overrightarrow{AC}$","$-\\overrightarrow{AB} + \\frac{1}{2}\\overrightarrow{AC}$","$\\frac{1}{2}\\overrightarrow{AB} - \\frac{1}{4}\\overrightarrow{AC}$"],
           "correctAnswerIndex": 0,
-          "explanation": "On a $-2\\overrightarrow{GA} + \\overrightarrow{GB} + 3\\overrightarrow{GC} = \\overrightarrow{0}$. Avec Chasles, $\\overrightarrow{GB} = \\overrightarrow{GA} + \\overrightarrow{AB}$ et $\\overrightarrow{GC} = \\overrightarrow{GA} + \\overrightarrow{AC}$, ce qui donne $2\\overrightarrow{GA} + \\overrightarrow{AB} + 3\\overrightarrow{AC} = \\overrightarrow{0}$, donc $\\overrightarrow{AG} = \\frac{1}{2}\\overrightarrow{AB} + \\frac{3}{2}\\overrightarrow{AC}$."
+          "explanation": "$\\overrightarrow{GA} + 2\\overrightarrow{GB} - \\overrightarrow{GC} = \\overrightarrow{0}$. Avec Chasles, $\\overrightarrow{GB} = \\overrightarrow{GA} + \\overrightarrow{AB}$ et $\\overrightarrow{GC} = \\overrightarrow{GA} + \\overrightarrow{AC}$ : $2\\overrightarrow{GA} + 2\\overrightarrow{AB} - \\overrightarrow{AC} = \\overrightarrow{0}$, donc $\\overrightarrow{AG} = \\overrightarrow{AB} - \\frac{1}{2}\\overrightarrow{AC}$."
         },
         {
           "id": "terminale_c_maths_geometrie_l02_barycentre_p01_q5",
@@ -247,10 +237,10 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_geometrie_l02_barycentre_p01_q6",
           "type": "fill_words",
-          "prompt": "Si $G$ est le barycentre de $(A ; 1)$ et $(B ; 3)$, alors $\\overrightarrow{AG}$ = ___.",
-          "options": ["$\\frac{3}{4}\\overrightarrow{AB}$","$\\frac{1}{4}\\overrightarrow{AB}$","$\\frac{1}{3}\\overrightarrow{AB}$","$\\overrightarrow{AB}$"],
+          "prompt": "Si $G$ est le barycentre de $(A ; 2)$ et $(B ; 3)$, alors $\\overrightarrow{AG}$ = ___.",
+          "options": ["$\\frac{3}{5}\\overrightarrow{AB}$","$\\frac{2}{5}\\overrightarrow{AB}$","$\\frac{2}{3}\\overrightarrow{AB}$","$\\frac{3}{2}\\overrightarrow{AB}$"],
           "correctAnswerIndex": 0,
-          "explanation": "$\\overrightarrow{AG} = \\frac{3}{1 + 3}\\overrightarrow{AB} = \\frac{3}{4}\\overrightarrow{AB}$."
+          "explanation": "$\\overrightarrow{AG} = \\frac{\\beta}{\\alpha + \\beta}\\overrightarrow{AB} = \\frac{3}{2 + 3}\\overrightarrow{AB} = \\frac{3}{5}\\overrightarrow{AB}$."
         },
         {
           "id": "terminale_c_maths_geometrie_l02_barycentre_p01_relier",
@@ -621,15 +611,10 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l02_barycentre_p03_q3",
             "type": "mcq",
-            "prompt": "Soit $G_{AB} = \\text{bar}\\{(A ; 2), (B ; 3)\\}$. Quel système définit le même barycentre que $\\text{bar}\\{(A ; 2), (B ; 3), (C ; 1)\\}$ ?",
-            "options": [
-              "$\\text{bar}\\{(G_{AB} ; 2), (C ; 1)\\}$",
-              "$\\text{bar}\\{(G_{AB} ; 5), (C ; 1)\\}$",
-              "$\\text{bar}\\{(G_{AB} ; 1), (C ; 5)\\}$",
-              "$\\text{bar}\\{(G_{AB} ; 3), (C ; 2)\\}$"
-            ],
+            "prompt": "Soit $G_{AB} = \\text{bar}\\{(A ; 4), (B ; -1)\\}$. Quel système définit le même barycentre que $\\text{bar}\\{(A ; 4), (B ; -1), (C ; 2)\\}$ ?",
+            "options": ["$\\text{bar}\\{(G_{AB} ; 4), (C ; 2)\\}$","$\\text{bar}\\{(G_{AB} ; 3), (C ; 2)\\}$","$\\text{bar}\\{(G_{AB} ; 5), (C ; 2)\\}$","$\\text{bar}\\{(G_{AB} ; 2), (C ; 3)\\}$"],
             "correctAnswerIndex": 1,
-            "explanation": "Le barycentre partiel $G_{AB}$ porte la somme des coefficients de $A$ et $B$, soit $2 + 3 = 5$ : le système est $\\text{bar}\\{(G_{AB} ; 5), (C ; 1)\\}$."
+            "explanation": "Le barycentre partiel $G_{AB}$ porte la somme des coefficients de $A$ et $B$ : $4 + (-1) = 3$. Le système est $\\text{bar}\\{(G_{AB} ; 3), (C ; 2)\\}$."
           }
         },
         {
@@ -642,15 +627,10 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_geometrie_l02_barycentre_p03_q4",
             "type": "mcq",
-            "prompt": "Dans un repère, $A(1 ; 2)$ et $B(4 ; 6)$. Que vaut l'ordonnée de $G = \\text{bar}\\{(A ; 2), (B ; 3)\\}$ ?",
-            "options": [
-              "$\\frac{14}{5}$",
-              "$4$",
-              "$\\frac{22}{5}$",
-              "$\\frac{11}{2}$"
-            ],
-            "correctAnswerIndex": 2,
-            "explanation": "$y_G = \\frac{2 \\times 2 + 3 \\times 6}{2 + 3} = \\frac{22}{5}$."
+            "prompt": "Dans un repère, $A(3 ; -1)$ et $B(-2 ; 4)$. Que vaut l'abscisse de $G = \\text{bar}\\{(A ; 1), (B ; 4)\\}$ ?",
+            "options": ["$3$","$-1$","$-5$","$\\frac{1}{5}$"],
+            "correctAnswerIndex": 1,
+            "explanation": "$x_G = \\frac{1 \\times 3 + 4 \\times (-2)}{1 + 4} = \\frac{3 - 8}{5} = -1$."
           }
         },
         {
@@ -743,28 +723,18 @@ export const MATHS_TLE_C_L02_BARYCENTRE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_geometrie_l02_barycentre_p03_q3",
           "type": "mcq",
-          "prompt": "Soit $G_{AB} = \\text{bar}\\{(A ; 2), (B ; 3)\\}$. Quel système définit le même barycentre que $\\text{bar}\\{(A ; 2), (B ; 3), (C ; 1)\\}$ ?",
-          "options": [
-            "$\\text{bar}\\{(G_{AB} ; 2), (C ; 1)\\}$",
-            "$\\text{bar}\\{(G_{AB} ; 5), (C ; 1)\\}$",
-            "$\\text{bar}\\{(G_{AB} ; 1), (C ; 5)\\}$",
-            "$\\text{bar}\\{(G_{AB} ; 3), (C ; 2)\\}$"
-          ],
+          "prompt": "Soit $G_{AB} = \\text{bar}\\{(A ; 4), (B ; -1)\\}$. Quel système définit le même barycentre que $\\text{bar}\\{(A ; 4), (B ; -1), (C ; 2)\\}$ ?",
+          "options": ["$\\text{bar}\\{(G_{AB} ; 4), (C ; 2)\\}$","$\\text{bar}\\{(G_{AB} ; 3), (C ; 2)\\}$","$\\text{bar}\\{(G_{AB} ; 5), (C ; 2)\\}$","$\\text{bar}\\{(G_{AB} ; 2), (C ; 3)\\}$"],
           "correctAnswerIndex": 1,
-          "explanation": "Le barycentre partiel $G_{AB}$ porte la somme des coefficients de $A$ et $B$, soit $2 + 3 = 5$ : le système est $\\text{bar}\\{(G_{AB} ; 5), (C ; 1)\\}$."
+          "explanation": "Le barycentre partiel $G_{AB}$ porte la somme des coefficients de $A$ et $B$ : $4 + (-1) = 3$. Le système est $\\text{bar}\\{(G_{AB} ; 3), (C ; 2)\\}$."
         },
         {
           "id": "terminale_c_maths_geometrie_l02_barycentre_p03_q4",
           "type": "mcq",
-          "prompt": "Dans un repère, $A(1 ; 2)$ et $B(4 ; 6)$. Que vaut l'ordonnée de $G = \\text{bar}\\{(A ; 2), (B ; 3)\\}$ ?",
-          "options": [
-            "$\\frac{14}{5}$",
-            "$4$",
-            "$\\frac{22}{5}$",
-            "$\\frac{11}{2}$"
-          ],
-          "correctAnswerIndex": 2,
-          "explanation": "$y_G = \\frac{2 \\times 2 + 3 \\times 6}{2 + 3} = \\frac{22}{5}$."
+          "prompt": "Dans un repère, $A(3 ; -1)$ et $B(-2 ; 4)$. Que vaut l'abscisse de $G = \\text{bar}\\{(A ; 1), (B ; 4)\\}$ ?",
+          "options": ["$3$","$-1$","$-5$","$\\frac{1}{5}$"],
+          "correctAnswerIndex": 1,
+          "explanation": "$x_G = \\frac{1 \\times 3 + 4 \\times (-2)}{1 + 4} = \\frac{3 - 8}{5} = -1$."
         },
         {
           "id": "terminale_c_maths_geometrie_l02_barycentre_p03_q5",

@@ -1270,14 +1270,10 @@ export const SVT_TLE_D_L08_DEVENIR_CELLULES_SEXUELLES: CurriculumChapter = {
           "exercise": {
             "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p05_q2",
             "type": "fill_words",
-            "prompt": "L’embryon s’accole à la muqueuse utérine le 6e ou le ___ jour après la fécondation.",
-            "options": [
-              "7e",
-              "11e",
-              "2e"
-            ],
+            "prompt": "Chez une femme, la fécondation a lieu le 14e jour du cycle. L’embryon s’accole à la muqueuse utérine 6 à 7 jours après la fécondation, soit vers le ___ jour du cycle.",
+            "options": ["20e ou 21e","6e ou 7e","14e"],
             "correctAnswerIndex": 0,
-            "explanation": "Accolement : 6e–7e jour ; fin de la nidation : 11e jour."
+            "explanation": "14 + 6 = 20 et 14 + 7 = 21 : l’accolement se fait vers le 20e ou le 21e jour du cycle."
           }
         },
         {
@@ -1432,14 +1428,10 @@ export const SVT_TLE_D_L08_DEVENIR_CELLULES_SEXUELLES: CurriculumChapter = {
         {
           "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p05_q2",
           "type": "fill_words",
-          "prompt": "L’embryon s’accole à la muqueuse utérine le 6e ou le ___ jour après la fécondation.",
-          "options": [
-            "7e",
-            "11e",
-            "2e"
-          ],
+          "prompt": "Chez une femme, la fécondation a lieu le 14e jour du cycle. L’embryon s’accole à la muqueuse utérine 6 à 7 jours après la fécondation, soit vers le ___ jour du cycle.",
+          "options": ["20e ou 21e","6e ou 7e","14e"],
           "correctAnswerIndex": 0,
-          "explanation": "Accolement : 6e–7e jour ; fin de la nidation : 11e jour."
+          "explanation": "14 + 6 = 20 et 14 + 7 = 21 : l’accolement se fait vers le 20e ou le 21e jour du cycle."
         },
         {
           "id": "terminale_d_svt_l08_devenir_cellules_sexuelles_p05_q3",

@@ -588,15 +588,10 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_geometrie_l02_barycentre_p03_q2",
             "type": "mcq",
-            "prompt": "Si $K$ est le barycentre de $(C, 3)$ et $(D, 1)$, alors $3\\overrightarrow{MC} + \\overrightarrow{MD}$ est égal à :",
-            "options": [
-              "$2\\overrightarrow{MK}$",
-              "$3\\overrightarrow{MK}$",
-              "$4\\overrightarrow{MK}$",
-              "$\\overrightarrow{MK}$"
-            ],
+            "prompt": "Si $K$ est le barycentre de $(C, 2)$ et $(D, 5)$, alors $2\\overrightarrow{MC} + 5\\overrightarrow{MD}$ est égal à :",
+            "options": ["$3\\overrightarrow{MK}$","$5\\overrightarrow{MK}$","$7\\overrightarrow{MK}$","$10\\overrightarrow{MK}$"],
             "correctAnswerIndex": 2,
-            "explanation": "La somme des coefficients est $3 + 1 = 4$, d'où le coefficient $4$ devant $\\overrightarrow{MK}$."
+            "explanation": "La somme des coefficients est $2 + 5 = 7$, d'où le coefficient $7$ devant $\\overrightarrow{MK}$."
           }
         },
         {
@@ -718,15 +713,10 @@ export const MATHS_1ERE_C_L02_BARYCENTRE: CurriculumChapter = {
         {
           "id": "premiere_c_maths_geometrie_l02_barycentre_p03_q2",
           "type": "mcq",
-          "prompt": "Si $K$ est le barycentre de $(C, 3)$ et $(D, 1)$, alors $3\\overrightarrow{MC} + \\overrightarrow{MD}$ est égal à :",
-          "options": [
-            "$2\\overrightarrow{MK}$",
-            "$3\\overrightarrow{MK}$",
-            "$4\\overrightarrow{MK}$",
-            "$\\overrightarrow{MK}$"
-          ],
+          "prompt": "Si $K$ est le barycentre de $(C, 2)$ et $(D, 5)$, alors $2\\overrightarrow{MC} + 5\\overrightarrow{MD}$ est égal à :",
+          "options": ["$3\\overrightarrow{MK}$","$5\\overrightarrow{MK}$","$7\\overrightarrow{MK}$","$10\\overrightarrow{MK}$"],
           "correctAnswerIndex": 2,
-          "explanation": "La somme des coefficients est $3 + 1 = 4$, d'où le coefficient $4$ devant $\\overrightarrow{MK}$."
+          "explanation": "La somme des coefficients est $2 + 5 = 7$, d'où le coefficient $7$ devant $\\overrightarrow{MK}$."
         },
         {
           "id": "premiere_c_maths_geometrie_l02_barycentre_p03_q3",

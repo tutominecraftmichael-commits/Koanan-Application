@@ -119,15 +119,10 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
             {
                 "id": "seconde_c_maths_numerique_ch1_p1_ex8",
                 "type": "mcq",
-                "prompt": "Soit k(x) = 2x³ − 5. Quelle est l'image de −1 par k ?",
-                "options": [
-                    "−7",
-                    "−3",
-                    "7",
-                    "3"
-                ],
+                "prompt": "Soit k(x) = 2x³ − 5. Quelle est l'image de −2 par k ?",
+                "options": ["−21","11","−11","−17"],
                 "correctAnswerIndex": 0,
-                "explanation": "k(−1) = 2(−1)³ − 5 = 2(−1) − 5 = −2 − 5 = −7."
+                "explanation": "k(−2) = 2(−2)³ − 5 = 2(−8) − 5 = −16 − 5 = −21."
             }
         ],
         "formulas": [
@@ -328,15 +323,10 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "exercise": {
                     "id": "seconde_c_maths_numerique_ch1_p1_ex8",
                     "type": "mcq",
-                    "prompt": "Soit k(x) = 2x³ − 5. Quelle est l'image de −1 par k ?",
-                    "options": [
-                        "−7",
-                        "−3",
-                        "7",
-                        "3"
-                    ],
+                    "prompt": "Soit k(x) = 2x³ − 5. Quelle est l'image de −2 par k ?",
+                    "options": ["−21","11","−11","−17"],
                     "correctAnswerIndex": 0,
-                    "explanation": "k(−1) = 2(−1)³ − 5 = 2(−1) − 5 = −2 − 5 = −7."
+                    "explanation": "k(−2) = 2(−2)³ − 5 = 2(−8) − 5 = −16 − 5 = −21."
                 }
             }
         ]
@@ -704,10 +694,10 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
             {
               "id": "seconde_c_maths_numerique_ch1_p3_ex2",
               "type": "fill_words",
-              "prompt": "L’ensemble de définition de g(x) = 1 / (3x + 9) est Dg = ___.",
-              "options": ["ℝ \\ {−3}","ℝ \\ {3}","ℝ \\ {0}"],
+              "prompt": "L’ensemble de définition de g(x) = 1 / (4x − 12) est Dg = ___.",
+              "options": ["ℝ \\ {3}","ℝ \\ {−3}","ℝ \\ {0}"],
               "correctAnswerIndex": 0,
-              "explanation": "3x + 9 = 0 pour x = −3 : c’est la seule valeur interdite."
+              "explanation": "4x − 12 = 0 pour x = 3 : c’est la seule valeur interdite."
             },
             {
                 "id": "seconde_c_maths_numerique_ch1_p3_ex3",
@@ -754,28 +744,18 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
             {
                 "id": "seconde_c_maths_numerique_ch1_p3_ex7",
                 "type": "mcq",
-                "prompt": "Quel est l'ensemble de définition de h(x) = (2x − 3) / (2x + 1) ?",
-                "options": [
-                    "Dh = ℝ \\ {−1/2}",
-                    "Dh = ℝ \\ {1/2}",
-                    "Dh = ℝ \\ {3/2}",
-                    "Dh = ]−1/2 ; +∞["
-                ],
+                "prompt": "Quel est l'ensemble de définition de h(x) = (x + 4) / (3x − 2) ?",
+                "options": ["Dh = ℝ \\ {2/3}","Dh = ℝ \\ {−2/3}","Dh = ℝ \\ {−4}","Dh = ]2/3 ; +∞["],
                 "correctAnswerIndex": 0,
-                "explanation": "2x + 1 = 0 ⇔ 2x = −1 ⇔ x = −1/2. Dh = ℝ \\ {−1/2}."
+                "explanation": "3x − 2 = 0 ⇔ 3x = 2 ⇔ x = 2/3. Dh = ℝ \\ {2/3}."
             },
             {
                 "id": "seconde_c_maths_numerique_ch1_p3_ex8",
                 "type": "mcq",
-                "prompt": "Soit f(x) = (x + 3) / (x² − 5x + 6). Quel est le domaine Df ?",
-                "options": [
-                    "Df = ℝ \\ {2 ; 3}",
-                    "Df = ℝ \\ {−2 ; −3}",
-                    "Df = ℝ \\ {−3}",
-                    "Df = [2 ; 3]"
-                ],
+                "prompt": "Soit f(x) = (x − 1) / (x² − 7x + 10). Quel est le domaine Df ?",
+                "options": ["Df = ℝ \\ {2 ; 5}","Df = ℝ \\ {−2 ; −5}","Df = ℝ \\ {1}","Df = [2 ; 5]"],
                 "correctAnswerIndex": 0,
-                "explanation": "x² − 5x + 6 = (x − 2)(x − 3). Le dénominateur s'annule en 2 et 3, donc Df = ℝ \\ {2 ; 3}."
+                "explanation": "x² − 7x + 10 = (x − 2)(x − 5). Le dénominateur s'annule en 2 et 5, donc Df = ℝ \\ {2 ; 5}."
             }
         ],
         "formulas": [
@@ -829,10 +809,10 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "exercise": {
                   "id": "seconde_c_maths_numerique_ch1_p3_ex2",
                   "type": "fill_words",
-                  "prompt": "L’ensemble de définition de g(x) = 1 / (3x + 9) est Dg = ___.",
-                  "options": ["ℝ \\ {−3}","ℝ \\ {3}","ℝ \\ {0}"],
+                  "prompt": "L’ensemble de définition de g(x) = 1 / (4x − 12) est Dg = ___.",
+                  "options": ["ℝ \\ {3}","ℝ \\ {−3}","ℝ \\ {0}"],
                   "correctAnswerIndex": 0,
-                  "explanation": "3x + 9 = 0 pour x = −3 : c’est la seule valeur interdite."
+                  "explanation": "4x − 12 = 0 pour x = 3 : c’est la seule valeur interdite."
                 }
             },
             {
@@ -949,15 +929,10 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "exercise": {
                     "id": "seconde_c_maths_numerique_ch1_p3_ex7",
                     "type": "mcq",
-                    "prompt": "Quel est l'ensemble de définition de h(x) = (2x − 3) / (2x + 1) ?",
-                    "options": [
-                        "Dh = ℝ \\ {−1/2}",
-                        "Dh = ℝ \\ {1/2}",
-                        "Dh = ℝ \\ {3/2}",
-                        "Dh = ]−1/2 ; +∞["
-                    ],
+                    "prompt": "Quel est l'ensemble de définition de h(x) = (x + 4) / (3x − 2) ?",
+                    "options": ["Dh = ℝ \\ {2/3}","Dh = ℝ \\ {−2/3}","Dh = ℝ \\ {−4}","Dh = ]2/3 ; +∞["],
                     "correctAnswerIndex": 0,
-                    "explanation": "2x + 1 = 0 ⇔ 2x = −1 ⇔ x = −1/2. Dh = ℝ \\ {−1/2}."
+                    "explanation": "3x − 2 = 0 ⇔ 3x = 2 ⇔ x = 2/3. Dh = ℝ \\ {2/3}."
                 }
             },
             {
@@ -976,15 +951,10 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "exercise": {
                     "id": "seconde_c_maths_numerique_ch1_p3_ex8",
                     "type": "mcq",
-                    "prompt": "Soit f(x) = (x + 3) / (x² − 5x + 6). Quel est le domaine Df ?",
-                    "options": [
-                        "Df = ℝ \\ {2 ; 3}",
-                        "Df = ℝ \\ {−2 ; −3}",
-                        "Df = ℝ \\ {−3}",
-                        "Df = [2 ; 3]"
-                    ],
+                    "prompt": "Soit f(x) = (x − 1) / (x² − 7x + 10). Quel est le domaine Df ?",
+                    "options": ["Df = ℝ \\ {2 ; 5}","Df = ℝ \\ {−2 ; −5}","Df = ℝ \\ {1}","Df = [2 ; 5]"],
                     "correctAnswerIndex": 0,
-                    "explanation": "x² − 5x + 6 = (x − 2)(x − 3). Le dénominateur s'annule en 2 et 3, donc Df = ℝ \\ {2 ; 3}."
+                    "explanation": "x² − 7x + 10 = (x − 2)(x − 5). Le dénominateur s'annule en 2 et 5, donc Df = ℝ \\ {2 ; 5}."
                 }
             }
         ]
@@ -1015,36 +985,26 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
             {
               "id": "seconde_c_maths_numerique_ch1_p4_ex1",
               "type": "fill_words",
-              "prompt": "L’ensemble de définition de f(x) = √(3x − 6) est Df = ___.",
-              "options": ["[2 ; +∞[","]2 ; +∞[","]−∞ ; 2]"],
+              "prompt": "L’ensemble de définition de f(x) = √(2x − 6) est Df = ___.",
+              "options": ["[3 ; +∞[","]3 ; +∞[","]−∞ ; 3]"],
               "correctAnswerIndex": 0,
-              "explanation": "3x − 6 ≥ 0 donne x ≥ 2 ; la borne 2 est incluse car √0 = 0."
+              "explanation": "2x − 6 ≥ 0 donne x ≥ 3 ; la borne 3 est incluse car √0 = 0."
             },
             {
                 "id": "seconde_c_maths_numerique_ch1_p4_ex2",
                 "type": "mcq",
-                "prompt": "Quel est l'ensemble de définition de g(x) = √(10 − 2x) ?",
-                "options": [
-                    "Dg = ]−∞ ; 5]",
-                    "Dg = [5 ; +∞[",
-                    "Dg = ]−∞ ; −5]",
-                    "Dg = ℝ \\ {5}"
-                ],
+                "prompt": "Quel est l'ensemble de définition de g(x) = √(12 − 3x) ?",
+                "options": ["Dg = ]−∞ ; 4]","Dg = [4 ; +∞[","Dg = ]−∞ ; −4]","Dg = ℝ \\ {4}"],
                 "correctAnswerIndex": 0,
-                "explanation": "10 − 2x ≥ 0 ⇔ −2x ≥ −10 ⇔ x ≤ 5 (attention : division par −2 inverse le sens de l'inégalité). Dg = ]−∞ ; 5]."
+                "explanation": "12 − 3x ≥ 0 ⇔ −3x ≥ −12 ⇔ x ≤ 4 (diviser par −3 inverse le sens de l'inégalité). Dg = ]−∞ ; 4]."
             },
             {
                 "id": "seconde_c_maths_numerique_ch1_p4_ex3",
                 "type": "mcq",
-                "prompt": "Soit h(x) = √(x² − 16). Quel est l'ensemble de définition Dh ?",
-                "options": [
-                    "Dh = ]−∞ ; −4] ∪ [4 ; +∞[",
-                    "Dh = [−4 ; 4]",
-                    "Dh = [4 ; +∞[",
-                    "Dh = ℝ \\ {−4 ; 4}"
-                ],
+                "prompt": "Soit h(x) = √(x² − 9). Quel est l'ensemble de définition Dh ?",
+                "options": ["Dh = ]−∞ ; −3] ∪ [3 ; +∞[","Dh = [−3 ; 3]","Dh = [3 ; +∞[","Dh = ℝ \\ {−3 ; 3}"],
                 "correctAnswerIndex": 0,
-                "explanation": "x² − 16 ≥ 0 ⇔ (x − 4)(x + 4) ≥ 0. Le trinôme est positif à l'extérieur des racines : Dh = ]−∞ ; −4] ∪ [4 ; +∞[."
+                "explanation": "x² − 9 ≥ 0 ⇔ (x − 3)(x + 3) ≥ 0. Le trinôme est positif à l'extérieur des racines : Dh = ]−∞ ; −3] ∪ [3 ; +∞[."
             },
             {
               "id": "seconde_c_maths_numerique_ch1_p4_ex4",
@@ -1083,10 +1043,10 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
             {
               "id": "seconde_c_maths_numerique_ch1_p4_ex7",
               "type": "fill_words",
-              "prompt": "L’ensemble de définition de g(x) = √(4x + 12) est Dg = ___.",
-              "options": ["[−3 ; +∞[","]−3 ; +∞[","[3 ; +∞["],
+              "prompt": "L’ensemble de définition de g(x) = √(5x + 10) est Dg = ___.",
+              "options": ["[−2 ; +∞[","]−2 ; +∞[","[2 ; +∞["],
               "correctAnswerIndex": 0,
-              "explanation": "4x + 12 ≥ 0 donne x ≥ −3, borne incluse."
+              "explanation": "5x + 10 ≥ 0 donne x ≥ −2, borne incluse."
             },
             {
                 "id": "seconde_c_maths_numerique_ch1_p4_ex8",
@@ -1126,10 +1086,10 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "exercise": {
                   "id": "seconde_c_maths_numerique_ch1_p4_ex1",
                   "type": "fill_words",
-                  "prompt": "L’ensemble de définition de f(x) = √(3x − 6) est Df = ___.",
-                  "options": ["[2 ; +∞[","]2 ; +∞[","]−∞ ; 2]"],
+                  "prompt": "L’ensemble de définition de f(x) = √(2x − 6) est Df = ___.",
+                  "options": ["[3 ; +∞[","]3 ; +∞[","]−∞ ; 3]"],
                   "correctAnswerIndex": 0,
-                  "explanation": "3x − 6 ≥ 0 donne x ≥ 2 ; la borne 2 est incluse car √0 = 0."
+                  "explanation": "2x − 6 ≥ 0 donne x ≥ 3 ; la borne 3 est incluse car √0 = 0."
                 }
             },
             {
@@ -1148,15 +1108,10 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "exercise": {
                     "id": "seconde_c_maths_numerique_ch1_p4_ex2",
                     "type": "mcq",
-                    "prompt": "Quel est l'ensemble de définition de g(x) = √(10 − 2x) ?",
-                    "options": [
-                        "Dg = ]−∞ ; 5]",
-                        "Dg = [5 ; +∞[",
-                        "Dg = ]−∞ ; −5]",
-                        "Dg = ℝ \\ {5}"
-                    ],
+                    "prompt": "Quel est l'ensemble de définition de g(x) = √(12 − 3x) ?",
+                    "options": ["Dg = ]−∞ ; 4]","Dg = [4 ; +∞[","Dg = ]−∞ ; −4]","Dg = ℝ \\ {4}"],
                     "correctAnswerIndex": 0,
-                    "explanation": "10 − 2x ≥ 0 ⇔ −2x ≥ −10 ⇔ x ≤ 5 (attention : division par −2 inverse le sens de l'inégalité). Dg = ]−∞ ; 5]."
+                    "explanation": "12 − 3x ≥ 0 ⇔ −3x ≥ −12 ⇔ x ≤ 4 (diviser par −3 inverse le sens de l'inégalité). Dg = ]−∞ ; 4]."
                 }
             },
             {
@@ -1175,15 +1130,10 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "exercise": {
                     "id": "seconde_c_maths_numerique_ch1_p4_ex3",
                     "type": "mcq",
-                    "prompt": "Soit h(x) = √(x² − 16). Quel est l'ensemble de définition Dh ?",
-                    "options": [
-                        "Dh = ]−∞ ; −4] ∪ [4 ; +∞[",
-                        "Dh = [−4 ; 4]",
-                        "Dh = [4 ; +∞[",
-                        "Dh = ℝ \\ {−4 ; 4}"
-                    ],
+                    "prompt": "Soit h(x) = √(x² − 9). Quel est l'ensemble de définition Dh ?",
+                    "options": ["Dh = ]−∞ ; −3] ∪ [3 ; +∞[","Dh = [−3 ; 3]","Dh = [3 ; +∞[","Dh = ℝ \\ {−3 ; 3}"],
                     "correctAnswerIndex": 0,
-                    "explanation": "x² − 16 ≥ 0 ⇔ (x − 4)(x + 4) ≥ 0. Le trinôme est positif à l'extérieur des racines : Dh = ]−∞ ; −4] ∪ [4 ; +∞[."
+                    "explanation": "x² − 9 ≥ 0 ⇔ (x − 3)(x + 3) ≥ 0. Le trinôme est positif à l'extérieur des racines : Dh = ]−∞ ; −3] ∪ [3 ; +∞[."
                 }
             },
             {
@@ -1278,10 +1228,10 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "exercise": {
                   "id": "seconde_c_maths_numerique_ch1_p4_ex7",
                   "type": "fill_words",
-                  "prompt": "L’ensemble de définition de g(x) = √(4x + 12) est Dg = ___.",
-                  "options": ["[−3 ; +∞[","]−3 ; +∞[","[3 ; +∞["],
+                  "prompt": "L’ensemble de définition de g(x) = √(5x + 10) est Dg = ___.",
+                  "options": ["[−2 ; +∞[","]−2 ; +∞[","[2 ; +∞["],
                   "correctAnswerIndex": 0,
-                  "explanation": "4x + 12 ≥ 0 donne x ≥ −3, borne incluse."
+                  "explanation": "5x + 10 ≥ 0 donne x ≥ −2, borne incluse."
                 }
             },
             {
@@ -1347,15 +1297,10 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
             {
                 "id": "seconde_c_maths_numerique_ch1_p5_ex2",
                 "type": "mcq",
-                "prompt": "Quel est l'ensemble de définition de g(x) = (3x − 2) / √(6 − 2x) ?",
-                "options": [
-                    "Dg = ]−∞ ; 3[",
-                    "Dg = ]−∞ ; 3]",
-                    "Dg = ]3 ; +∞[",
-                    "Dg = ℝ \\ {3}"
-                ],
+                "prompt": "Quel est l'ensemble de définition de g(x) = (x + 1) / √(8 − 2x) ?",
+                "options": ["Dg = ]−∞ ; 4[","Dg = ]−∞ ; 4]","Dg = ]4 ; +∞[","Dg = ℝ \\ {4}"],
                 "correctAnswerIndex": 0,
-                "explanation": "6 − 2x > 0 ⇔ −2x > −6 ⇔ x < 3. Dg = ]−∞ ; 3[."
+                "explanation": "8 − 2x > 0 ⇔ −2x > −8 ⇔ x < 4 (racine au dénominateur : inégalité stricte). Dg = ]−∞ ; 4[."
             },
             {
                 "id": "seconde_c_maths_numerique_ch1_p5_ex3",
@@ -1402,15 +1347,10 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
             {
                 "id": "seconde_c_maths_numerique_ch1_p5_ex7",
                 "type": "mcq",
-                "prompt": "Soit g(x) = √(2x + 6) / √(x − 1). Quel est l'ensemble de définition Dg ?",
-                "options": [
-                    "Dg = ]1 ; +∞[",
-                    "Dg = [−3 ; +∞[",
-                    "Dg = [−3 ; 1[ ∪ ]1 ; +∞[",
-                    "Dg = [1 ; +∞["
-                ],
+                "prompt": "Soit g(x) = √(3x + 6) / √(x − 2). Quel est l'ensemble de définition Dg ?",
+                "options": ["Dg = ]2 ; +∞[","Dg = [−2 ; +∞[","Dg = [−2 ; 2[ ∪ ]2 ; +∞[","Dg = [2 ; +∞["],
                 "correctAnswerIndex": 0,
-                "explanation": "2x + 6 ≥ 0 (x ≥ −3) et x − 1 > 0 (x > 1). L'intersection de [−3 ; +∞[ et ]1 ; +∞[ donne Dg = ]1 ; +∞[."
+                "explanation": "3x + 6 ≥ 0 (x ≥ −2) et x − 2 > 0 (x > 2). L'intersection de [−2 ; +∞[ et ]2 ; +∞[ donne Dg = ]2 ; +∞[."
             },
             {
                 "id": "seconde_c_maths_numerique_ch1_p5_ex8",
@@ -1472,15 +1412,10 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "exercise": {
                     "id": "seconde_c_maths_numerique_ch1_p5_ex2",
                     "type": "mcq",
-                    "prompt": "Quel est l'ensemble de définition de g(x) = (3x − 2) / √(6 − 2x) ?",
-                    "options": [
-                        "Dg = ]−∞ ; 3[",
-                        "Dg = ]−∞ ; 3]",
-                        "Dg = ]3 ; +∞[",
-                        "Dg = ℝ \\ {3}"
-                    ],
+                    "prompt": "Quel est l'ensemble de définition de g(x) = (x + 1) / √(8 − 2x) ?",
+                    "options": ["Dg = ]−∞ ; 4[","Dg = ]−∞ ; 4]","Dg = ]4 ; +∞[","Dg = ℝ \\ {4}"],
                     "correctAnswerIndex": 0,
-                    "explanation": "6 − 2x > 0 ⇔ −2x > −6 ⇔ x < 3. Dg = ]−∞ ; 3[."
+                    "explanation": "8 − 2x > 0 ⇔ −2x > −8 ⇔ x < 4 (racine au dénominateur : inégalité stricte). Dg = ]−∞ ; 4[."
                 }
             },
             {
@@ -1597,15 +1532,10 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "exercise": {
                     "id": "seconde_c_maths_numerique_ch1_p5_ex7",
                     "type": "mcq",
-                    "prompt": "Soit g(x) = √(2x + 6) / √(x − 1). Quel est l'ensemble de définition Dg ?",
-                    "options": [
-                        "Dg = ]1 ; +∞[",
-                        "Dg = [−3 ; +∞[",
-                        "Dg = [−3 ; 1[ ∪ ]1 ; +∞[",
-                        "Dg = [1 ; +∞["
-                    ],
+                    "prompt": "Soit g(x) = √(3x + 6) / √(x − 2). Quel est l'ensemble de définition Dg ?",
+                    "options": ["Dg = ]2 ; +∞[","Dg = [−2 ; +∞[","Dg = [−2 ; 2[ ∪ ]2 ; +∞[","Dg = [2 ; +∞["],
                     "correctAnswerIndex": 0,
-                    "explanation": "2x + 6 ≥ 0 (x ≥ −3) et x − 1 > 0 (x > 1). L'intersection de [−3 ; +∞[ et ]1 ; +∞[ donne Dg = ]1 ; +∞[."
+                    "explanation": "3x + 6 ≥ 0 (x ≥ −2) et x − 2 > 0 (x > 2). L'intersection de [−2 ; +∞[ et ]2 ; +∞[ donne Dg = ]2 ; +∞[."
                 }
             },
             {
@@ -1663,23 +1593,18 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
             {
               "id": "seconde_c_maths_numerique_ch1_p6_ex1",
               "type": "fill_words",
-              "prompt": "Si f(x) = 3x² − 4x + 1, alors f(−3) = ___.",
-              "options": ["40","16","−14"],
+              "prompt": "Si f(x) = 3x² − 4x + 1, alors f(−2) = ___.",
+              "options": ["21","5","−3"],
               "correctAnswerIndex": 0,
-              "explanation": "f(−3) = 3 × 9 + 12 + 1 = 40."
+              "explanation": "f(−2) = 3 × (−2)² − 4 × (−2) + 1 = 12 + 8 + 1 = 21."
             },
             {
                 "id": "seconde_c_maths_numerique_ch1_p6_ex2",
                 "type": "mcq",
-                "prompt": "Soit g(x) = (2x − 1) / (x + 3). Quelle est l'image de −1 par g ?",
-                "options": [
-                    "−3/2",
-                    "3/2",
-                    "−1",
-                    "1/2"
-                ],
+                "prompt": "Soit g(x) = (2x − 1) / (x + 3). Quelle est l'image de −2 par g ?",
+                "options": ["−5","5","−3","−1"],
                 "correctAnswerIndex": 0,
-                "explanation": "g(−1) = (2(−1) − 1) / (−1 + 3) = (−2 − 1) / 2 = −3/2."
+                "explanation": "g(−2) = (2(−2) − 1) / (−2 + 3) = (−4 − 1) / 1 = −5."
             },
             {
               "id": "seconde_c_maths_numerique_ch1_p6_ex3",
@@ -1726,28 +1651,18 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
             {
                 "id": "seconde_c_maths_numerique_ch1_p6_ex7",
                 "type": "mcq",
-                "prompt": "Soit f(x) = −2x² + 3x − 7. Quelle est l'image de 0 par f ?",
-                "options": [
-                    "−7",
-                    "0",
-                    "−6",
-                    "3"
-                ],
+                "prompt": "Soit f(x) = 4x² − x + 9. Quelle est l'image de 0 par f ?",
+                "options": ["9","0","4","13"],
                 "correctAnswerIndex": 0,
-                "explanation": "f(0) = −2(0)² + 3(0) − 7 = −7 (le terme constant du polynôme)."
+                "explanation": "f(0) = 4(0)² − 0 + 9 = 9 (le terme constant du polynôme)."
             },
             {
                 "id": "seconde_c_maths_numerique_ch1_p6_ex8",
                 "type": "mcq",
-                "prompt": "Soit g(x) = (x + 1)² − (x − 1)². Quelle est l'image de 5 par g ?",
-                "options": [
-                    "20",
-                    "24",
-                    "16",
-                    "36"
-                ],
+                "prompt": "Soit g(x) = (x + 2)² − (x − 2)². Quelle est l'image de 3 par g ?",
+                "options": ["24","16","8","30"],
                 "correctAnswerIndex": 0,
-                "explanation": "g(x) = (x² + 2x + 1) − (x² − 2x + 1) = 4x. Donc g(5) = 4(5) = 20."
+                "explanation": "g(x) = (x² + 4x + 4) − (x² − 4x + 4) = 8x. Donc g(3) = 8 × 3 = 24."
             }
         ],
         "formulas": [
@@ -1774,10 +1689,10 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "exercise": {
                   "id": "seconde_c_maths_numerique_ch1_p6_ex1",
                   "type": "fill_words",
-                  "prompt": "Si f(x) = 3x² − 4x + 1, alors f(−3) = ___.",
-                  "options": ["40","16","−14"],
+                  "prompt": "Si f(x) = 3x² − 4x + 1, alors f(−2) = ___.",
+                  "options": ["21","5","−3"],
                   "correctAnswerIndex": 0,
-                  "explanation": "f(−3) = 3 × 9 + 12 + 1 = 40."
+                  "explanation": "f(−2) = 3 × (−2)² − 4 × (−2) + 1 = 12 + 8 + 1 = 21."
                 }
             },
             {
@@ -1796,15 +1711,10 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "exercise": {
                     "id": "seconde_c_maths_numerique_ch1_p6_ex2",
                     "type": "mcq",
-                    "prompt": "Soit g(x) = (2x − 1) / (x + 3). Quelle est l'image de −1 par g ?",
-                    "options": [
-                        "−3/2",
-                        "3/2",
-                        "−1",
-                        "1/2"
-                    ],
+                    "prompt": "Soit g(x) = (2x − 1) / (x + 3). Quelle est l'image de −2 par g ?",
+                    "options": ["−5","5","−3","−1"],
                     "correctAnswerIndex": 0,
-                    "explanation": "g(−1) = (2(−1) − 1) / (−1 + 3) = (−2 − 1) / 2 = −3/2."
+                    "explanation": "g(−2) = (2(−2) − 1) / (−2 + 3) = (−4 − 1) / 1 = −5."
                 }
             },
             {
@@ -1921,15 +1831,10 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "exercise": {
                     "id": "seconde_c_maths_numerique_ch1_p6_ex7",
                     "type": "mcq",
-                    "prompt": "Soit f(x) = −2x² + 3x − 7. Quelle est l'image de 0 par f ?",
-                    "options": [
-                        "−7",
-                        "0",
-                        "−6",
-                        "3"
-                    ],
+                    "prompt": "Soit f(x) = 4x² − x + 9. Quelle est l'image de 0 par f ?",
+                    "options": ["9","0","4","13"],
                     "correctAnswerIndex": 0,
-                    "explanation": "f(0) = −2(0)² + 3(0) − 7 = −7 (le terme constant du polynôme)."
+                    "explanation": "f(0) = 4(0)² − 0 + 9 = 9 (le terme constant du polynôme)."
                 }
             },
             {
@@ -1948,15 +1853,10 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "exercise": {
                     "id": "seconde_c_maths_numerique_ch1_p6_ex8",
                     "type": "mcq",
-                    "prompt": "Soit g(x) = (x + 1)² − (x − 1)². Quelle est l'image de 5 par g ?",
-                    "options": [
-                        "20",
-                        "24",
-                        "16",
-                        "36"
-                    ],
+                    "prompt": "Soit g(x) = (x + 2)² − (x − 2)². Quelle est l'image de 3 par g ?",
+                    "options": ["24","16","8","30"],
                     "correctAnswerIndex": 0,
-                    "explanation": "g(x) = (x² + 2x + 1) − (x² − 2x + 1) = 4x. Donc g(5) = 4(5) = 20."
+                    "explanation": "g(x) = (x² + 4x + 4) − (x² − 4x + 4) = 8x. Donc g(3) = 8 × 3 = 24."
                 }
             }
         ]
@@ -2008,15 +1908,10 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
             {
                 "id": "seconde_c_maths_numerique_ch1_p7_ex3",
                 "type": "mcq",
-                "prompt": "Soit h(x) = (3x + 2) / (x − 4) définie sur ℝ \\ {4}. Quel est l'antécédent de 2 par h ?",
-                "options": [
-                    "−10",
-                    "10",
-                    "−6",
-                    "6"
-                ],
+                "prompt": "Soit h(x) = (2x + 1) / (x − 3) définie sur ℝ \\ {3}. Quel est l'antécédent de 5 par h ?",
+                "options": ["16/3","−16/3","14/3","4"],
                 "correctAnswerIndex": 0,
-                "explanation": "(3x + 2) / (x − 4) = 2 ⇔ 3x + 2 = 2(x − 4) = 2x − 8 ⇔ x = −10. Comme −10 ≠ 4, −10 est l'unique antécédent."
+                "explanation": "(2x + 1) / (x − 3) = 5 ⇔ 2x + 1 = 5(x − 3) = 5x − 15 ⇔ 16 = 3x ⇔ x = 16/3. Comme 16/3 ≠ 3, 16/3 est l'unique antécédent."
             },
             {
               "id": "seconde_c_maths_numerique_ch1_p7_ex4",
@@ -2029,10 +1924,10 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
             {
               "id": "seconde_c_maths_numerique_ch1_p7_ex5",
               "type": "fill_words",
-              "prompt": "Si k(x) = √(2x + 1), l’antécédent de 5 par k est ___.",
-              "options": ["12","2","24"],
+              "prompt": "Si k(x) = √(2x + 1), l’antécédent de 3 par k est ___.",
+              "options": ["4","1","9"],
               "correctAnswerIndex": 0,
-              "explanation": "√(2x + 1) = 5 donne 2x + 1 = 25, donc x = 12."
+              "explanation": "√(2x + 1) = 3 donne 2x + 1 = 9, donc x = 4."
             },
             {
                 "id": "seconde_c_maths_numerique_ch1_p7_ex6",
@@ -2147,15 +2042,10 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "exercise": {
                     "id": "seconde_c_maths_numerique_ch1_p7_ex3",
                     "type": "mcq",
-                    "prompt": "Soit h(x) = (3x + 2) / (x − 4) définie sur ℝ \\ {4}. Quel est l'antécédent de 2 par h ?",
-                    "options": [
-                        "−10",
-                        "10",
-                        "−6",
-                        "6"
-                    ],
+                    "prompt": "Soit h(x) = (2x + 1) / (x − 3) définie sur ℝ \\ {3}. Quel est l'antécédent de 5 par h ?",
+                    "options": ["16/3","−16/3","14/3","4"],
                     "correctAnswerIndex": 0,
-                    "explanation": "(3x + 2) / (x − 4) = 2 ⇔ 3x + 2 = 2(x − 4) = 2x − 8 ⇔ x = −10. Comme −10 ≠ 4, −10 est l'unique antécédent."
+                    "explanation": "(2x + 1) / (x − 3) = 5 ⇔ 2x + 1 = 5(x − 3) = 5x − 15 ⇔ 16 = 3x ⇔ x = 16/3. Comme 16/3 ≠ 3, 16/3 est l'unique antécédent."
                 }
             },
             {
@@ -2196,10 +2086,10 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "exercise": {
                   "id": "seconde_c_maths_numerique_ch1_p7_ex5",
                   "type": "fill_words",
-                  "prompt": "Si k(x) = √(2x + 1), l’antécédent de 5 par k est ___.",
-                  "options": ["12","2","24"],
+                  "prompt": "Si k(x) = √(2x + 1), l’antécédent de 3 par k est ___.",
+                  "options": ["4","1","9"],
                   "correctAnswerIndex": 0,
-                  "explanation": "√(2x + 1) = 5 donne 2x + 1 = 25, donc x = 12."
+                  "explanation": "√(2x + 1) = 3 donne 2x + 1 = 9, donc x = 4."
                 }
             },
             {
@@ -2340,10 +2230,10 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
             {
               "id": "seconde_c_maths_numerique_ch1_p8_ex4",
               "type": "fill_words",
-              "prompt": "La droite d’équation y = 3 représente la fonction ___.",
-              "options": ["constante f(x) = 3","linéaire f(x) = 3x","affine f(x) = x + 3"],
+              "prompt": "La droite d’équation y = −2 représente la fonction ___.",
+              "options": ["constante f(x) = −2","linéaire f(x) = −2x","affine f(x) = x − 2"],
               "correctAnswerIndex": 0,
-              "explanation": "Chaque abscisse x a pour ordonnée 3 : c’est la fonction constante égale à 3."
+              "explanation": "Chaque abscisse x a pour ordonnée −2 : c’est la fonction constante égale à −2."
             },
             {
                 "id": "seconde_c_maths_numerique_ch1_p8_ex5",
@@ -2493,10 +2383,10 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "exercise": {
                   "id": "seconde_c_maths_numerique_ch1_p8_ex4",
                   "type": "fill_words",
-                  "prompt": "La droite d’équation y = 3 représente la fonction ___.",
-                  "options": ["constante f(x) = 3","linéaire f(x) = 3x","affine f(x) = x + 3"],
+                  "prompt": "La droite d’équation y = −2 représente la fonction ___.",
+                  "options": ["constante f(x) = −2","linéaire f(x) = −2x","affine f(x) = x − 2"],
                   "correctAnswerIndex": 0,
-                  "explanation": "Chaque abscisse x a pour ordonnée 3 : c’est la fonction constante égale à 3."
+                  "explanation": "Chaque abscisse x a pour ordonnée −2 : c’est la fonction constante égale à −2."
                 }
             },
             {
@@ -2960,10 +2850,10 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
             {
               "id": "seconde_c_maths_numerique_ch1_p10_ex1",
               "type": "fill_words",
-              "prompt": "Pour f(x) = 3x − 2, strictement croissante, f([1 ; 4]) = ___.",
-              "options": ["[1 ; 10]","[−2 ; 10]","[3 ; 12]"],
+              "prompt": "Pour f(x) = 3x − 2, strictement croissante, f([2 ; 5]) = ___.",
+              "options": ["[4 ; 13]","[2 ; 5]","[6 ; 15]"],
               "correctAnswerIndex": 0,
-              "explanation": "f(1) = 1 et f(4) = 10 ; f croissante conserve l’ordre, donc f([1 ; 4]) = [1 ; 10]."
+              "explanation": "f(2) = 4 et f(5) = 13 ; f croissante conserve l’ordre, donc f([2 ; 5]) = [4 ; 13]."
             },
             {
                 "id": "seconde_c_maths_numerique_ch1_p10_ex2",
@@ -3071,10 +2961,10 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "exercise": {
                   "id": "seconde_c_maths_numerique_ch1_p10_ex1",
                   "type": "fill_words",
-                  "prompt": "Pour f(x) = 3x − 2, strictement croissante, f([1 ; 4]) = ___.",
-                  "options": ["[1 ; 10]","[−2 ; 10]","[3 ; 12]"],
+                  "prompt": "Pour f(x) = 3x − 2, strictement croissante, f([2 ; 5]) = ___.",
+                  "options": ["[4 ; 13]","[2 ; 5]","[6 ; 15]"],
                   "correctAnswerIndex": 0,
-                  "explanation": "f(1) = 1 et f(4) = 10 ; f croissante conserve l’ordre, donc f([1 ; 4]) = [1 ; 10]."
+                  "explanation": "f(2) = 4 et f(5) = 13 ; f croissante conserve l’ordre, donc f([2 ; 5]) = [4 ; 13]."
                 }
             },
             {
@@ -3692,10 +3582,10 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
             {
               "id": "seconde_c_maths_numerique_ch1_p12_ex8",
               "type": "fill_words",
-              "prompt": "Si f est croissante sur [0 ; 4] avec f(0) = −2 et f(4) = 5, alors pour x ∈ [0 ; 4] : ___.",
-              "options": ["−2 ≤ f(x) ≤ 5","0 ≤ f(x) ≤ 4","f(x) ≥ 5"],
+              "prompt": "Si f est croissante sur [1 ; 6] avec f(1) = −3 et f(6) = 4, alors pour x ∈ [1 ; 6] : ___.",
+              "options": ["−3 ≤ f(x) ≤ 4","1 ≤ f(x) ≤ 6","f(x) ≥ 4"],
               "correctAnswerIndex": 0,
-              "explanation": "0 ≤ x ≤ 4 et f croissante donnent f(0) ≤ f(x) ≤ f(4)."
+              "explanation": "1 ≤ x ≤ 6 et f croissante donnent f(1) ≤ f(x) ≤ f(6)."
             }
         ],
         "formulas": [
@@ -3901,10 +3791,10 @@ export const maths2deCFonctionsGeneralitesChapter: CurriculumChapter = {
                 "exercise": {
                   "id": "seconde_c_maths_numerique_ch1_p12_ex8",
                   "type": "fill_words",
-                  "prompt": "Si f est croissante sur [0 ; 4] avec f(0) = −2 et f(4) = 5, alors pour x ∈ [0 ; 4] : ___.",
-                  "options": ["−2 ≤ f(x) ≤ 5","0 ≤ f(x) ≤ 4","f(x) ≥ 5"],
+                  "prompt": "Si f est croissante sur [1 ; 6] avec f(1) = −3 et f(6) = 4, alors pour x ∈ [1 ; 6] : ___.",
+                  "options": ["−3 ≤ f(x) ≤ 4","1 ≤ f(x) ≤ 6","f(x) ≥ 4"],
                   "correctAnswerIndex": 0,
-                  "explanation": "0 ≤ x ≤ 4 et f croissante donnent f(0) ≤ f(x) ≤ f(4)."
+                  "explanation": "1 ≤ x ≤ 6 et f croissante donnent f(1) ≤ f(x) ≤ f(6)."
                 }
             }
         ]

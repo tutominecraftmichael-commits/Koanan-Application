@@ -170,6 +170,9 @@ import { EXAM_PREP_DURATIONS, formatExactDurationFrench, isTerminaleExamGrade } 
 import { daysUntil, homeworkTitle, markMockDone, mockSessionId, requestOpenHomework, type HomeworkItem, type MockMode } from './lib/homework';
 import { localYmd as localYmdOf } from './lib/curriculum/reviewMemory';
 import { setWorkRhythm } from './lib/studyChrono';
+import { requestEvening } from './lib/eveningProgramme';
+// Entraînement du soir (leçons du programme finies avant la fin du temps) et refus d'une nouvelle leçon
+const EveningPracticeHost = lazyView(() => import('./features/v2/EveningPractice').then(m => m.EveningPracticeHost));
 import type { SubjectCardModel } from './lib/curriculum/mastery';
 
 export function App() {
@@ -2701,7 +2704,24 @@ export function App() {
    * Valide la séance, incrémente les statistiques et affiche la célébration avec le temps exact réalisé.
    */
   /** KONAN V2 : lance UNE mini-leçon choisie à l'accueil ou sur la carte d'une matière. */
-  const handleLaunchMapLesson = ({ card, volet, pointId }: LaunchLessonArgs) => {
+  /**
+   * Soirée en minutes réelles (fondateur, 2026-12-13, option A) : une NOUVELLE mini-leçon ne s'ouvre pas
+   * quand le programme du soir est fait (entraînement à la place) ou que la ligne de cette matière est finie.
+   */
+  const handleLaunchMapLesson = (args: LaunchLessonArgs) => {
+    const uid = state.userAccount?.googleId || 'local_student';
+    const rhythm = state.preferences?.burnoutPlan;
+    if (!rhythm) { openMapLesson(args); return; }
+    void import('./lib/eveningGuard')
+      .then(({ checkNewLessonTonight }) => {
+        const refusal = checkNewLessonTonight(uid, rhythm, args.card, args.pointId);
+        if (refusal) requestEvening(refusal);
+        else openMapLesson(args);
+      })
+      .catch(() => openMapLesson(args));
+  };
+
+  const openMapLesson = ({ card, volet, pointId }: LaunchLessonArgs) => {
     const grade = canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw));
     if (!grade) {
       showToast('Indique ta classe exacte (ex : Tle D) depuis ton profil pour ouvrir tes cours.', 6000);
@@ -3587,7 +3607,18 @@ export function App() {
         <BreakSuggestion
           userId={state.userAccount?.googleId || 'local_student'}
           suppressed={Boolean(activeTutorSession && !activeTutorSession.focusPointId && ['pomodoro', 'time_blocking', 'deep_work'].includes(String(activeTutorSession.pacingMethod || '')))}
+          // Pause obligatoire du rythme : elle attend la fin de la mini-leçon en cours
+          inLesson={activeView === 'tutor' && Boolean(activeTutorSession)}
         />
+      )}
+      {(state.userAccount?.isLoggedIn || state.isDemoMode) && (
+        <Suspense fallback={null}>
+          <EveningPracticeHost
+            userId={state.userAccount?.googleId || 'local_student'}
+            grade={canonicalGradeLevel(tryResolveGradeLevel(studentGradeRaw)) || null}
+            onToast={(m) => showToast(m, 4000)}
+          />
+        </Suspense>
       )}
 
       {/* KONAN sérieux (fondateur, 2026-12-12) : plus de peluche KONÉ flottante sur les écrans. KONÉ reste dans la

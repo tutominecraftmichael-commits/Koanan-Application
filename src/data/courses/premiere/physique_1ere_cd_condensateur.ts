@@ -412,14 +412,10 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_physique_l04_condensateur_p02_q5",
             "type": "fill_words",
-            "prompt": "Un condensateur chargé sous 5 V porte une charge de 0,5 µC : sa capacité vaut ___ µF.",
-            "options": [
-              "0,1",
-              "2,5",
-              "10"
-            ],
+            "prompt": "Un condensateur chargé sous 12 V porte une charge de 6 µC : sa capacité vaut ___ µF.",
+            "options": ["0,5","72","2"],
             "correctAnswerIndex": 0,
-            "explanation": "C = q / U = 0,5 / 5 = 0,1 µF."
+            "explanation": "C = q / U = 6 / 12 = 0,5 µF."
           }
         },
         {
@@ -529,14 +525,10 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
         {
           "id": "premiere_c_physique_l04_condensateur_p02_q5",
           "type": "fill_words",
-          "prompt": "Un condensateur chargé sous 5 V porte une charge de 0,5 µC : sa capacité vaut ___ µF.",
-          "options": [
-            "0,1",
-            "2,5",
-            "10"
-          ],
+          "prompt": "Un condensateur chargé sous 12 V porte une charge de 6 µC : sa capacité vaut ___ µF.",
+          "options": ["0,5","72","2"],
           "correctAnswerIndex": 0,
-          "explanation": "C = q / U = 0,5 / 5 = 0,1 µF."
+          "explanation": "C = q / U = 6 / 12 = 0,5 µF."
         },
         {
           "id": "premiere_c_physique_l04_condensateur_p02_q6",
@@ -1022,15 +1014,10 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_physique_l04_condensateur_p04_q5",
             "type": "mcq",
-            "prompt": "La capacité équivalente aux trois condensateurs en série (2 µF ; 0,5 µF ; 1,5 µF) vaut environ :",
-            "options": [
-              "4 µF",
-              "0,32 µF",
-              "1,33 µF",
-              "0,5 µF"
-            ],
+            "prompt": "La capacité équivalente à trois condensateurs en série (3 µF ; 6 µF ; 2 µF) vaut :",
+            "options": ["11 µF","1 µF","2 µF","0,5 µF"],
             "correctAnswerIndex": 1,
-            "explanation": "L'inverse de Ceq vaut 0,5 + 2 + 0,667 ≈ 3,17 µF⁻¹, donc Ceq ≈ 0,32 µF."
+            "explanation": "L'inverse de Ceq vaut 1/3 + 1/6 + 1/2 = 1 µF⁻¹, donc Ceq = 1 µF."
           }
         },
         {
@@ -1043,15 +1030,10 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_physique_l04_condensateur_p04_q6",
             "type": "mcq",
-            "prompt": "Un condensateur C1 = 3 µF est monté en série avec l'ensemble de deux condensateurs C2 = 2 µF et C3 = 4 µF montés en dérivation. La capacité équivalente de l'association vaut :",
-            "options": [
-              "9 µF",
-              "6 µF",
-              "2 µF",
-              "1,09 µF"
-            ],
+            "prompt": "Un condensateur C1 = 30 µF est monté en série avec l'ensemble de deux condensateurs C2 = 2 µF et C3 = 8 µF montés en dérivation. La capacité équivalente de l'association vaut :",
+            "options": ["40 µF","10 µF","7,5 µF","1,09 µF"],
             "correctAnswerIndex": 2,
-            "explanation": "C2 et C3 en dérivation donnent 6 µF ; en série avec 3 µF : (3 × 6) divisé par (3 + 6) = 2 µF."
+            "explanation": "C2 et C3 en dérivation donnent 2 + 8 = 10 µF ; en série avec 30 µF : (30 × 10) divisé par (30 + 10) = 300 / 40 = 7,5 µF."
           }
         },
         {
@@ -1139,28 +1121,18 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
         {
           "id": "premiere_c_physique_l04_condensateur_p04_q5",
           "type": "mcq",
-          "prompt": "La capacité équivalente aux trois condensateurs en série (2 µF ; 0,5 µF ; 1,5 µF) vaut environ :",
-          "options": [
-            "4 µF",
-            "0,32 µF",
-            "1,33 µF",
-            "0,5 µF"
-          ],
+          "prompt": "La capacité équivalente à trois condensateurs en série (3 µF ; 6 µF ; 2 µF) vaut :",
+          "options": ["11 µF","1 µF","2 µF","0,5 µF"],
           "correctAnswerIndex": 1,
-          "explanation": "L'inverse de Ceq vaut 0,5 + 2 + 0,667 ≈ 3,17 µF⁻¹, donc Ceq ≈ 0,32 µF."
+          "explanation": "L'inverse de Ceq vaut 1/3 + 1/6 + 1/2 = 1 µF⁻¹, donc Ceq = 1 µF."
         },
         {
           "id": "premiere_c_physique_l04_condensateur_p04_q6",
           "type": "mcq",
-          "prompt": "Un condensateur C1 = 3 µF est monté en série avec l'ensemble de deux condensateurs C2 = 2 µF et C3 = 4 µF montés en dérivation. La capacité équivalente de l'association vaut :",
-          "options": [
-            "9 µF",
-            "6 µF",
-            "2 µF",
-            "1,09 µF"
-          ],
+          "prompt": "Un condensateur C1 = 30 µF est monté en série avec l'ensemble de deux condensateurs C2 = 2 µF et C3 = 8 µF montés en dérivation. La capacité équivalente de l'association vaut :",
+          "options": ["40 µF","10 µF","7,5 µF","1,09 µF"],
           "correctAnswerIndex": 2,
-          "explanation": "C2 et C3 en dérivation donnent 6 µF ; en série avec 3 µF : (3 × 6) divisé par (3 + 6) = 2 µF."
+          "explanation": "C2 et C3 en dérivation donnent 2 + 8 = 10 µF ; en série avec 30 µF : (30 × 10) divisé par (30 + 10) = 300 / 40 = 7,5 µF."
         },
         {
           "id": "premiere_c_physique_l04_condensateur_p04_relier",
@@ -1325,14 +1297,10 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_physique_l04_condensateur_p05_q6",
             "type": "fill_words",
-            "prompt": "Un condensateur de 5 µF chargé sous 100 V est relié à un ensemble déchargé de 5 µF : la tension commune devient ___ V.",
-            "options": [
-              "50",
-              "100",
-              "25"
-            ],
+            "prompt": "Un condensateur de 2 µF chargé sous 120 V est relié à un ensemble déchargé de 4 µF : la tension commune devient ___ V.",
+            "options": ["40","60","120"],
             "correctAnswerIndex": 0,
-            "explanation": "La charge 5 × 10⁻⁴ C se répartit sur 10 µF : U = 5 × 10⁻⁴ / 10⁻⁵ = 50 V."
+            "explanation": "La charge 2 × 120 = 240 µC se répartit sur 2 + 4 = 6 µF : U = 240 / 6 = 40 V."
           }
         },
         {
@@ -1434,14 +1402,10 @@ export const PHYSIQUE_1ERE_CD_L04_CONDENSATEUR: CurriculumChapter = {
         {
           "id": "premiere_c_physique_l04_condensateur_p05_q6",
           "type": "fill_words",
-          "prompt": "Un condensateur de 5 µF chargé sous 100 V est relié à un ensemble déchargé de 5 µF : la tension commune devient ___ V.",
-          "options": [
-            "50",
-            "100",
-            "25"
-          ],
+          "prompt": "Un condensateur de 2 µF chargé sous 120 V est relié à un ensemble déchargé de 4 µF : la tension commune devient ___ V.",
+          "options": ["40","60","120"],
           "correctAnswerIndex": 0,
-          "explanation": "La charge 5 × 10⁻⁴ C se répartit sur 10 µF : U = 5 × 10⁻⁴ / 10⁻⁵ = 50 V."
+          "explanation": "La charge 2 × 120 = 240 µC se répartit sur 2 + 4 = 6 µF : U = 240 / 6 = 40 V."
         },
         {
           "id": "premiere_c_physique_l04_condensateur_p05_relier",

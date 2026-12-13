@@ -615,10 +615,10 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "exercise": {
             "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p03_q3",
             "type": "fill_words",
-            "prompt": "On résout le système formé de $x + 2y = 5$ et $3x - y = -2$. Le déterminant $D_x$, obtenu en remplaçant la colonne des coefficients de $x$ par celle des seconds membres, vaut ___.",
-            "options": ["$-1$","$-17$","$-7$","$1$"],
+            "prompt": "On résout le système formé de $2x + y = 7$ et $x - 3y = 0$. Le déterminant $D_x$, obtenu en remplaçant la colonne des coefficients de $x$ par celle des seconds membres, vaut ___.",
+            "options": ["$-21$","$-7$","$21$","$3$"],
             "correctAnswerIndex": 0,
-            "explanation": "$D_x = 5 \\times (-1) - (-2) \\times 2 = -5 + 4 = -1$."
+            "explanation": "$D_x = 7 \\times (-3) - 0 \\times 1 = -21$ (et $D = -7$, d'où $x = \\frac{-21}{-7} = 3$)."
           }
         },
         {
@@ -737,10 +737,10 @@ export const MATHS_1ERE_C_L13_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         {
           "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p03_q3",
           "type": "fill_words",
-          "prompt": "On résout le système formé de $x + 2y = 5$ et $3x - y = -2$. Le déterminant $D_x$, obtenu en remplaçant la colonne des coefficients de $x$ par celle des seconds membres, vaut ___.",
-          "options": ["$-1$","$-17$","$-7$","$1$"],
+          "prompt": "On résout le système formé de $2x + y = 7$ et $x - 3y = 0$. Le déterminant $D_x$, obtenu en remplaçant la colonne des coefficients de $x$ par celle des seconds membres, vaut ___.",
+          "options": ["$-21$","$-7$","$21$","$3$"],
           "correctAnswerIndex": 0,
-          "explanation": "$D_x = 5 \\times (-1) - (-2) \\times 2 = -5 + 4 = -1$."
+          "explanation": "$D_x = 7 \\times (-3) - 0 \\times 1 = -21$ (et $D = -7$, d'où $x = \\frac{-21}{-7} = 3$)."
         },
         {
           "id": "premiere_c_maths_numerique_l13_systemes_equations_lineaires_p03_q4",

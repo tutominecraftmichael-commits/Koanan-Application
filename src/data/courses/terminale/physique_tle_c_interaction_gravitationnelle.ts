@@ -74,14 +74,10 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
           "exercise": {
             "id": "terminale_c_physique_l03_interaction_gravitationnelle_p01_q2",
             "type": "fill_words",
-            "prompt": "La constante gravitationnelle vaut G = 6,67 × ___ N·m²·kg⁻².",
-            "options": [
-              "10⁻¹¹",
-              "10¹¹",
-              "10⁻¹⁹"
-            ],
+            "prompt": "Deux masses de 100 kg sont à 1 m l’une de l’autre (G = 6,67 × 10⁻¹¹ N·m²·kg⁻²). La force d’attraction vaut ___ N.",
+            "options": ["6,67 × 10⁻⁷","6,67 × 10⁻⁹","6,67 × 10⁻¹¹"],
             "correctAnswerIndex": 0,
-            "explanation": "Elle est très petite : l’attraction n’est sensible qu’avec des masses énormes."
+            "explanation": "F = G·m·m′/d² = 6,67 × 10⁻¹¹ × 100 × 100 / 1² = 6,67 × 10⁻⁷ N : une force minuscule, l’attraction n’est sensible qu’avec des masses énormes."
           }
         },
         {
@@ -215,14 +211,10 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
         {
           "id": "terminale_c_physique_l03_interaction_gravitationnelle_p01_q2",
           "type": "fill_words",
-          "prompt": "La constante gravitationnelle vaut G = 6,67 × ___ N·m²·kg⁻².",
-          "options": [
-            "10⁻¹¹",
-            "10¹¹",
-            "10⁻¹⁹"
-          ],
+          "prompt": "Deux masses de 100 kg sont à 1 m l’une de l’autre (G = 6,67 × 10⁻¹¹ N·m²·kg⁻²). La force d’attraction vaut ___ N.",
+          "options": ["6,67 × 10⁻⁷","6,67 × 10⁻⁹","6,67 × 10⁻¹¹"],
           "correctAnswerIndex": 0,
-          "explanation": "Elle est très petite : l’attraction n’est sensible qu’avec des masses énormes."
+          "explanation": "F = G·m·m′/d² = 6,67 × 10⁻¹¹ × 100 × 100 / 1² = 6,67 × 10⁻⁷ N : une force minuscule, l’attraction n’est sensible qu’avec des masses énormes."
         },
         {
           "id": "terminale_c_physique_l03_interaction_gravitationnelle_p01_q3",
@@ -398,15 +390,10 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
           "exercise": {
             "id": "terminale_c_physique_l03_interaction_gravitationnelle_p02_q4",
             "type": "mcq",
-            "prompt": "La Terre a pour masse mT = 5,98 × 10²⁴ kg et pour rayon RT = 6370 km (G = 6,67 × 10⁻¹¹ SI). Le champ gravitationnel terrestre à 100 km d'altitude vaut environ :",
-            "options": [
-              "9,83 N/kg",
-              "0,224 N/kg",
-              "2,6 × 10⁻³ N/kg",
-              "9,53 N/kg"
-            ],
-            "correctAnswerIndex": 3,
-            "explanation": "gz = G·mT/(RT + Z)² = 9,53 N/kg, légèrement inférieur au 9,83 N/kg de la surface."
+            "prompt": "La Terre a pour masse mT = 5,98 × 10²⁴ kg et pour rayon RT = 6370 km (G = 6,67 × 10⁻¹¹ SI). Le champ gravitationnel terrestre à 400 km d'altitude vaut environ :",
+            "options": ["9,83 N/kg","8,70 N/kg","0,87 N/kg","2,6 × 10⁻³ N/kg"],
+            "correctAnswerIndex": 1,
+            "explanation": "gz = G·mT/(RT + Z)² = 6,67 × 10⁻¹¹ × 5,98 × 10²⁴ / (6,77 × 10⁶)² ≈ 8,70 N/kg, plus faible qu'au sol."
           }
         },
         {
@@ -440,15 +427,10 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
           "exercise": {
             "id": "terminale_c_physique_l03_interaction_gravitationnelle_p02_q6",
             "type": "mcq",
-            "prompt": "On prend MT = 6 × 10²⁴ kg et RT = 6,4 × 10³ km (G = 6,67 × 10⁻¹¹ SI). Le champ terrestre au sol vaut :",
-            "options": [
-              "9,83 m/s²",
-              "9,77 m/s²",
-              "10,5 m/s²",
-              "2,6 × 10⁻³ m/s²"
-            ],
+            "prompt": "La planète Mars a pour masse M = 6,42 × 10²³ kg et pour rayon R = 3,39 × 10³ km (G = 6,67 × 10⁻¹¹ SI). Le champ gravitationnel à sa surface vaut :",
+            "options": ["9,77 m/s²","3,73 m/s²","1,26 m/s²","37,3 m/s²"],
             "correctAnswerIndex": 1,
-            "explanation": "g₀ = G·MT/RT² = 6,67 × 10⁻¹¹ × 6 × 10²⁴ / (6,4 × 10⁶)² ≈ 9,77 m/s²."
+            "explanation": "g₀ = G·M/R² = 6,67 × 10⁻¹¹ × 6,42 × 10²³ / (3,39 × 10⁶)² ≈ 3,73 m/s² (le rayon doit être en mètres)."
           }
         },
         {
@@ -523,15 +505,10 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
         {
           "id": "terminale_c_physique_l03_interaction_gravitationnelle_p02_q4",
           "type": "mcq",
-          "prompt": "La Terre a pour masse mT = 5,98 × 10²⁴ kg et pour rayon RT = 6370 km (G = 6,67 × 10⁻¹¹ SI). Le champ gravitationnel terrestre à 100 km d'altitude vaut environ :",
-          "options": [
-            "9,83 N/kg",
-            "0,224 N/kg",
-            "2,6 × 10⁻³ N/kg",
-            "9,53 N/kg"
-          ],
-          "correctAnswerIndex": 3,
-          "explanation": "gz = G·mT/(RT + Z)² = 9,53 N/kg, légèrement inférieur au 9,83 N/kg de la surface."
+          "prompt": "La Terre a pour masse mT = 5,98 × 10²⁴ kg et pour rayon RT = 6370 km (G = 6,67 × 10⁻¹¹ SI). Le champ gravitationnel terrestre à 400 km d'altitude vaut environ :",
+          "options": ["9,83 N/kg","8,70 N/kg","0,87 N/kg","2,6 × 10⁻³ N/kg"],
+          "correctAnswerIndex": 1,
+          "explanation": "gz = G·mT/(RT + Z)² = 6,67 × 10⁻¹¹ × 5,98 × 10²⁴ / (6,77 × 10⁶)² ≈ 8,70 N/kg, plus faible qu'au sol."
         },
         {
           "id": "terminale_c_physique_l03_interaction_gravitationnelle_p02_q5",
@@ -549,15 +526,10 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
         {
           "id": "terminale_c_physique_l03_interaction_gravitationnelle_p02_q6",
           "type": "mcq",
-          "prompt": "On prend MT = 6 × 10²⁴ kg et RT = 6,4 × 10³ km (G = 6,67 × 10⁻¹¹ SI). Le champ terrestre au sol vaut :",
-          "options": [
-            "9,83 m/s²",
-            "9,77 m/s²",
-            "10,5 m/s²",
-            "2,6 × 10⁻³ m/s²"
-          ],
+          "prompt": "La planète Mars a pour masse M = 6,42 × 10²³ kg et pour rayon R = 3,39 × 10³ km (G = 6,67 × 10⁻¹¹ SI). Le champ gravitationnel à sa surface vaut :",
+          "options": ["9,77 m/s²","3,73 m/s²","1,26 m/s²","37,3 m/s²"],
           "correctAnswerIndex": 1,
-          "explanation": "g₀ = G·MT/RT² = 6,67 × 10⁻¹¹ × 6 × 10²⁴ / (6,4 × 10⁶)² ≈ 9,77 m/s²."
+          "explanation": "g₀ = G·M/R² = 6,67 × 10⁻¹¹ × 6,42 × 10²³ / (3,39 × 10⁶)² ≈ 3,73 m/s² (le rayon doit être en mètres)."
         },
         {
           "id": "terminale_c_physique_l03_interaction_gravitationnelle_p02_relier",
@@ -1534,14 +1506,10 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
           "exercise": {
             "id": "terminale_c_physique_l03_interaction_gravitationnelle_p06_q4",
             "type": "fill_words",
-            "prompt": "Pour les satellites d’Uranus, T²/r³ = 6,66 × 10⁻¹⁵ s²/m³ (G = 6,67 × 10⁻¹¹ SI). La masse d’Uranus vaut environ ___ kg.",
-            "options": [
-              "8,88 × 10²⁵",
-              "5,98 × 10²⁴",
-              "1,26 × 10²¹"
-            ],
+            "prompt": "Pour les satellites de Jupiter, T²/r³ = 3,1 × 10⁻¹⁶ s²/m³ (G = 6,67 × 10⁻¹¹ SI). La masse de Jupiter vaut environ ___ kg.",
+            "options": ["1,91 × 10²⁷","8,88 × 10²⁵","5,98 × 10²⁴"],
             "correctAnswerIndex": 0,
-            "explanation": "M = 4π² / (G × T²/r³) ≈ 8,88 × 10²⁵ kg."
+            "explanation": "Troisième loi de Kepler : T²/r³ = 4π²/(G·M), donc M = 4π² / (G × T²/r³) = 39,48 / (6,67 × 10⁻¹¹ × 3,1 × 10⁻¹⁶) ≈ 1,91 × 10²⁷ kg."
           }
         },
         {
@@ -1659,14 +1627,10 @@ export const PHYSIQUE_TLE_C_L03_INTERACTION_GRAVITATIONNELLE: CurriculumChapter 
         {
           "id": "terminale_c_physique_l03_interaction_gravitationnelle_p06_q4",
           "type": "fill_words",
-          "prompt": "Pour les satellites d’Uranus, T²/r³ = 6,66 × 10⁻¹⁵ s²/m³ (G = 6,67 × 10⁻¹¹ SI). La masse d’Uranus vaut environ ___ kg.",
-          "options": [
-            "8,88 × 10²⁵",
-            "5,98 × 10²⁴",
-            "1,26 × 10²¹"
-          ],
+          "prompt": "Pour les satellites de Jupiter, T²/r³ = 3,1 × 10⁻¹⁶ s²/m³ (G = 6,67 × 10⁻¹¹ SI). La masse de Jupiter vaut environ ___ kg.",
+          "options": ["1,91 × 10²⁷","8,88 × 10²⁵","5,98 × 10²⁴"],
           "correctAnswerIndex": 0,
-          "explanation": "M = 4π² / (G × T²/r³) ≈ 8,88 × 10²⁵ kg."
+          "explanation": "Troisième loi de Kepler : T²/r³ = 4π²/(G·M), donc M = 4π² / (G × T²/r³) = 39,48 / (6,67 × 10⁻¹¹ × 3,1 × 10⁻¹⁶) ≈ 1,91 × 10²⁷ kg."
         },
         {
           "id": "terminale_c_physique_l03_interaction_gravitationnelle_p06_q5",

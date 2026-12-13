@@ -75,10 +75,10 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p01_q2",
             "type": "fill_words",
-            "prompt": "Le PPCM de $4$ et $6$ est ___.",
-            "options": ["$12$","$2$","$6$","$24$"],
+            "prompt": "Le PPCM de $6$ et $10$ est ___.",
+            "options": ["$30$","$2$","$60$","$10$"],
             "correctAnswerIndex": 0,
-            "explanation": "Multiples de $6$ : $6$, $12$… ; $12$ est le premier qui est aussi multiple de $4$."
+            "explanation": "Multiples de $10$ : $10$, $20$, $30$… ; $30$ est le premier qui est aussi multiple de $6$."
           }
         },
         {
@@ -91,15 +91,10 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p01_q3",
             "type": "mcq",
-            "prompt": "Quel est l'ensemble $6\\mathbb{Z} \\cap 15\\mathbb{Z}$ ?",
-            "options": [
-              "$90\\mathbb{Z}$",
-              "$30\\mathbb{Z}$",
-              "$15\\mathbb{Z}$",
-              "$6\\mathbb{Z}$"
-            ],
+            "prompt": "Quel est l'ensemble $8\\mathbb{Z} \\cap 12\\mathbb{Z}$ ?",
+            "options": ["$96\\mathbb{Z}$","$24\\mathbb{Z}$","$12\\mathbb{Z}$","$8\\mathbb{Z}$"],
             "correctAnswerIndex": 1,
-            "explanation": "$\\text{PPCM}(6 ; 15) = 30$ : les multiples communs à 6 et 15 sont les multiples de 30, donc $6\\mathbb{Z} \\cap 15\\mathbb{Z} = 30\\mathbb{Z}$."
+            "explanation": "$\\text{PPCM}(8 ; 12) = 24$ : les multiples communs à $8$ et $12$ sont les multiples de $24$."
           }
         },
         {
@@ -144,15 +139,10 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p01_q6",
             "type": "mcq",
-            "prompt": "Quel est le PPCM de $48$ et $12$ ?",
-            "options": [
-              "$12$",
-              "$48$",
-              "$60$",
-              "$576$"
-            ],
+            "prompt": "Quel est le PPCM de $75$ et $25$ ?",
+            "options": ["$25$","$75$","$100$","$1875$"],
             "correctAnswerIndex": 1,
-            "explanation": "48 est un multiple de 12 : $\\text{PPCM}(48 ; 12) = 48$."
+            "explanation": "$75 = 3 \\times 25$ est un multiple de $25$ : $\\text{PPCM}(75 ; 25) = 75$."
           }
         },
         {
@@ -205,23 +195,18 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p01_q2",
           "type": "fill_words",
-          "prompt": "Le PPCM de $4$ et $6$ est ___.",
-          "options": ["$12$","$2$","$6$","$24$"],
+          "prompt": "Le PPCM de $6$ et $10$ est ___.",
+          "options": ["$30$","$2$","$60$","$10$"],
           "correctAnswerIndex": 0,
-          "explanation": "Multiples de $6$ : $6$, $12$… ; $12$ est le premier qui est aussi multiple de $4$."
+          "explanation": "Multiples de $10$ : $10$, $20$, $30$… ; $30$ est le premier qui est aussi multiple de $6$."
         },
         {
           "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p01_q3",
           "type": "mcq",
-          "prompt": "Quel est l'ensemble $6\\mathbb{Z} \\cap 15\\mathbb{Z}$ ?",
-          "options": [
-            "$90\\mathbb{Z}$",
-            "$30\\mathbb{Z}$",
-            "$15\\mathbb{Z}$",
-            "$6\\mathbb{Z}$"
-          ],
+          "prompt": "Quel est l'ensemble $8\\mathbb{Z} \\cap 12\\mathbb{Z}$ ?",
+          "options": ["$96\\mathbb{Z}$","$24\\mathbb{Z}$","$12\\mathbb{Z}$","$8\\mathbb{Z}$"],
           "correctAnswerIndex": 1,
-          "explanation": "$\\text{PPCM}(6 ; 15) = 30$ : les multiples communs à 6 et 15 sont les multiples de 30, donc $6\\mathbb{Z} \\cap 15\\mathbb{Z} = 30\\mathbb{Z}$."
+          "explanation": "$\\text{PPCM}(8 ; 12) = 24$ : les multiples communs à $8$ et $12$ sont les multiples de $24$."
         },
         {
           "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p01_q4",
@@ -242,15 +227,10 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p01_q6",
           "type": "mcq",
-          "prompt": "Quel est le PPCM de $48$ et $12$ ?",
-          "options": [
-            "$12$",
-            "$48$",
-            "$60$",
-            "$576$"
-          ],
+          "prompt": "Quel est le PPCM de $75$ et $25$ ?",
+          "options": ["$25$","$75$","$100$","$1875$"],
           "correctAnswerIndex": 1,
-          "explanation": "48 est un multiple de 12 : $\\text{PPCM}(48 ; 12) = 48$."
+          "explanation": "$75 = 3 \\times 25$ est un multiple de $25$ : $\\text{PPCM}(75 ; 25) = 75$."
         },
         {
           "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p01_relier",
@@ -870,10 +850,10 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p04_q2",
             "type": "fill_words",
-            "prompt": "Le PPCM de $18$ et $15$ est ___.",
-            "options": ["$90$","$45$","$270$","$30$"],
+            "prompt": "Sachant que $\\text{PGCD}(24 ; 20) = 4$, le PPCM de $24$ et $20$ est ___.",
+            "options": ["$120$","$60$","$480$","$40$"],
             "correctAnswerIndex": 0,
-            "explanation": "$\\text{PPCM} = \\frac{18 \\times 15}{\\text{PGCD}(18 ; 15)} = \\frac{270}{3} = 90$."
+            "explanation": "$\\text{PPCM} = \\frac{24 \\times 20}{\\text{PGCD}(24 ; 20)} = \\frac{480}{4} = 120$."
           }
         },
         {
@@ -902,15 +882,10 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p04_q4",
             "type": "mcq",
-            "prompt": "Quelles sont les solutions de $3x - 5y = -2$ dans $\\mathbb{Z} \\times \\mathbb{Z}$ ?",
-            "options": [
-              "$\\{(1 + 5k ; 1 + 3k), k \\in \\mathbb{Z}\\}$",
-              "$\\{(1 + 3k ; 1 + 5k), k \\in \\mathbb{Z}\\}$",
-              "$\\{(5k ; 3k), k \\in \\mathbb{Z}\\}$",
-              "Aucune solution"
-            ],
+            "prompt": "Quelles sont les solutions de $2x - 7y = 3$ dans $\\mathbb{Z} \\times \\mathbb{Z}$ ?",
+            "options": ["$\\{(5 + 7k ; 1 + 2k), k \\in \\mathbb{Z}\\}$","$\\{(5 + 2k ; 1 + 7k), k \\in \\mathbb{Z}\\}$","$\\{(7k ; 2k), k \\in \\mathbb{Z}\\}$","Aucune solution"],
             "correctAnswerIndex": 0,
-            "explanation": "La solution particulière (1 ; 1) donne les solutions générales x = 1 + 5k et y = 1 + 3k."
+            "explanation": "$(5 ; 1)$ est une solution particulière : $10 - 7 = 3$. Avec $d = 1$, les solutions sont $x = 5 + 7k$ et $y = 1 + 2k$ (vérification : $2(5 + 7k) - 7(1 + 2k) = 3$)."
           }
         },
         {
@@ -944,10 +919,10 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p04_q6",
             "type": "fill_words",
-            "prompt": "Dans $\\mathbb{Z} \\times \\mathbb{Z}$, les solutions de $3x - 5y = 0$ sont les couples ___, avec $k \\in \\mathbb{Z}$.",
-            "options": ["$(5k ; 3k)$","$(3k ; 5k)$","$(8k ; 3k)$","$(-15k ; 2k)$"],
+            "prompt": "Dans $\\mathbb{Z} \\times \\mathbb{Z}$, les solutions de $4x - 6y = 0$ sont les couples ___, avec $k \\in \\mathbb{Z}$.",
+            "options": ["$(3k ; 2k)$","$(2k ; 3k)$","$(6k ; -4k)$","$(k ; k)$"],
             "correctAnswerIndex": 0,
-            "explanation": "$3x = 5y$ avec $3$ et $5$ premiers entre eux : $5$ divise $x$, donc $x = 5k$ et $y = 3k$."
+            "explanation": "$d = \\text{PGCD}(4 ; 6) = 2$ : l'équation devient $2x = 3y$, avec $2$ et $3$ premiers entre eux. Donc $3$ divise $x$ : $x = 3k$ et $y = 2k$."
           }
         },
         {
@@ -1000,10 +975,10 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p04_q2",
           "type": "fill_words",
-          "prompt": "Le PPCM de $18$ et $15$ est ___.",
-          "options": ["$90$","$45$","$270$","$30$"],
+          "prompt": "Sachant que $\\text{PGCD}(24 ; 20) = 4$, le PPCM de $24$ et $20$ est ___.",
+          "options": ["$120$","$60$","$480$","$40$"],
           "correctAnswerIndex": 0,
-          "explanation": "$\\text{PPCM} = \\frac{18 \\times 15}{\\text{PGCD}(18 ; 15)} = \\frac{270}{3} = 90$."
+          "explanation": "$\\text{PPCM} = \\frac{24 \\times 20}{\\text{PGCD}(24 ; 20)} = \\frac{480}{4} = 120$."
         },
         {
           "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p04_q3",
@@ -1016,15 +991,10 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p04_q4",
           "type": "mcq",
-          "prompt": "Quelles sont les solutions de $3x - 5y = -2$ dans $\\mathbb{Z} \\times \\mathbb{Z}$ ?",
-          "options": [
-            "$\\{(1 + 5k ; 1 + 3k), k \\in \\mathbb{Z}\\}$",
-            "$\\{(1 + 3k ; 1 + 5k), k \\in \\mathbb{Z}\\}$",
-            "$\\{(5k ; 3k), k \\in \\mathbb{Z}\\}$",
-            "Aucune solution"
-          ],
+          "prompt": "Quelles sont les solutions de $2x - 7y = 3$ dans $\\mathbb{Z} \\times \\mathbb{Z}$ ?",
+          "options": ["$\\{(5 + 7k ; 1 + 2k), k \\in \\mathbb{Z}\\}$","$\\{(5 + 2k ; 1 + 7k), k \\in \\mathbb{Z}\\}$","$\\{(7k ; 2k), k \\in \\mathbb{Z}\\}$","Aucune solution"],
           "correctAnswerIndex": 0,
-          "explanation": "La solution particulière (1 ; 1) donne les solutions générales x = 1 + 5k et y = 1 + 3k."
+          "explanation": "$(5 ; 1)$ est une solution particulière : $10 - 7 = 3$. Avec $d = 1$, les solutions sont $x = 5 + 7k$ et $y = 1 + 2k$ (vérification : $2(5 + 7k) - 7(1 + 2k) = 3$)."
         },
         {
           "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p04_q5",
@@ -1042,10 +1012,10 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p04_q6",
           "type": "fill_words",
-          "prompt": "Dans $\\mathbb{Z} \\times \\mathbb{Z}$, les solutions de $3x - 5y = 0$ sont les couples ___, avec $k \\in \\mathbb{Z}$.",
-          "options": ["$(5k ; 3k)$","$(3k ; 5k)$","$(8k ; 3k)$","$(-15k ; 2k)$"],
+          "prompt": "Dans $\\mathbb{Z} \\times \\mathbb{Z}$, les solutions de $4x - 6y = 0$ sont les couples ___, avec $k \\in \\mathbb{Z}$.",
+          "options": ["$(3k ; 2k)$","$(2k ; 3k)$","$(6k ; -4k)$","$(k ; k)$"],
           "correctAnswerIndex": 0,
-          "explanation": "$3x = 5y$ avec $3$ et $5$ premiers entre eux : $5$ divise $x$, donc $x = 5k$ et $y = 3k$."
+          "explanation": "$d = \\text{PGCD}(4 ; 6) = 2$ : l'équation devient $2x = 3y$, avec $2$ et $3$ premiers entre eux. Donc $3$ divise $x$ : $x = 3k$ et $y = 2k$."
         },
         {
           "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p04_relier",
@@ -1177,15 +1147,10 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p05_q5",
             "type": "mcq",
-            "prompt": "Une solution particulière de $17x - 33y = 5$ est :",
-            "options": [
-              "$(2 ; 1)$",
-              "$(10 ; 5)$",
-              "$(32 ; 16)$",
-              "$(85 ; 165)$"
-            ],
+            "prompt": "Une solution particulière de $17x - 33y = 3$ est :",
+            "options": ["$(2 ; 1)$","$(6 ; 3)$","$(3 ; 6)$","$(51 ; 99)$"],
             "correctAnswerIndex": 1,
-            "explanation": "17×10 − 33×5 = 170 − 165 = 5 : le couple (10 ; 5) est une solution particulière de 17x − 33y = 5."
+            "explanation": "$(2 ; 1)$ est solution de $17x - 33y = 1$ ; on multiplie par $3$ : $17 \\times 6 - 33 \\times 3 = 102 - 99 = 3$."
           }
         },
         {
@@ -1283,15 +1248,10 @@ export const MATHS_TLE_C_L11_PPCM_PGCD: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p05_q5",
           "type": "mcq",
-          "prompt": "Une solution particulière de $17x - 33y = 5$ est :",
-          "options": [
-            "$(2 ; 1)$",
-            "$(10 ; 5)$",
-            "$(32 ; 16)$",
-            "$(85 ; 165)$"
-          ],
+          "prompt": "Une solution particulière de $17x - 33y = 3$ est :",
+          "options": ["$(2 ; 1)$","$(6 ; 3)$","$(3 ; 6)$","$(51 ; 99)$"],
           "correctAnswerIndex": 1,
-          "explanation": "17×10 − 33×5 = 170 − 165 = 5 : le couple (10 ; 5) est une solution particulière de 17x − 33y = 5."
+          "explanation": "$(2 ; 1)$ est solution de $17x - 33y = 1$ ; on multiplie par $3$ : $17 \\times 6 - 33 \\times 3 = 102 - 99 = 3$."
         },
         {
           "id": "terminale_c_maths_numerique_l11_ppcm_pgcd_p05_q6",

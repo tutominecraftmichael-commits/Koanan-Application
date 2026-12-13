@@ -336,10 +336,10 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_numerique_l07_extension_limite_p02_q2",
             "type": "fill_words",
-            "prompt": "Pour $f(x) = \\frac{1}{x + 1}$, la droite asymptote verticale à la courbe est ___.",
-            "options": ["$x = -1$","$x = 1$","$y = -1$"],
+            "prompt": "Pour $f(x) = \\frac{1}{x - 4}$, la droite asymptote verticale à la courbe est ___.",
+            "options": ["$x = 4$","$x = -4$","$y = 4$"],
             "correctAnswerIndex": 0,
-            "explanation": "Le dénominateur s'annule en $-1$, où $f$ a des limites infinies."
+            "explanation": "Le dénominateur s'annule en $4$, où $f$ a des limites infinies."
           }
         },
         {
@@ -466,10 +466,10 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l07_extension_limite_p02_q2",
           "type": "fill_words",
-          "prompt": "Pour $f(x) = \\frac{1}{x + 1}$, la droite asymptote verticale à la courbe est ___.",
-          "options": ["$x = -1$","$x = 1$","$y = -1$"],
+          "prompt": "Pour $f(x) = \\frac{1}{x - 4}$, la droite asymptote verticale à la courbe est ___.",
+          "options": ["$x = 4$","$x = -4$","$y = 4$"],
           "correctAnswerIndex": 0,
-          "explanation": "Le dénominateur s'annule en $-1$, où $f$ a des limites infinies."
+          "explanation": "Le dénominateur s'annule en $4$, où $f$ a des limites infinies."
         },
         {
           "id": "premiere_c_maths_numerique_l07_extension_limite_p02_q3",
@@ -1484,10 +1484,10 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_maths_numerique_l07_extension_limite_p06_q7",
             "type": "fill_words",
-            "prompt": "On a $\\lim_{x \\to +\\infty} \\frac{60x + 40}{x + 10} =$ ___.",
-            "options": ["$60$","$40$","$+\\infty$"],
+            "prompt": "On a $\\lim_{x \\to +\\infty} \\frac{45x - 7}{3x + 2} =$ ___.",
+            "options": ["$15$","$45$","$+\\infty$"],
             "correctAnswerIndex": 0,
-            "explanation": "Quotient des termes de plus haut degré : $\\frac{60x}{x} = 60$."
+            "explanation": "Quotient des termes de plus haut degré : $\\frac{45x}{3x} = 15$."
           }
         },
         {
@@ -1595,10 +1595,10 @@ export const MATHS_1ERE_C_L07_EXTENSION_LIMITE: CurriculumChapter = {
         {
           "id": "premiere_c_maths_numerique_l07_extension_limite_p06_q7",
           "type": "fill_words",
-          "prompt": "On a $\\lim_{x \\to +\\infty} \\frac{60x + 40}{x + 10} =$ ___.",
-          "options": ["$60$","$40$","$+\\infty$"],
+          "prompt": "On a $\\lim_{x \\to +\\infty} \\frac{45x - 7}{3x + 2} =$ ___.",
+          "options": ["$15$","$45$","$+\\infty$"],
           "correctAnswerIndex": 0,
-          "explanation": "Quotient des termes de plus haut degré : $\\frac{60x}{x} = 60$."
+          "explanation": "Quotient des termes de plus haut degré : $\\frac{45x}{3x} = 15$."
         },
         {
           "id": "premiere_c_maths_numerique_l07_extension_limite_p06_relier",

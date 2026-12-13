@@ -138,15 +138,10 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_chimie_l09_couples_dosage_p01_q5",
             "type": "mcq",
-            "prompt": "En milieu acide, les ions fer II $Fe^{2+}$ sont oxydés en ions $Fe^{3+}$ par les ions permanganate $MnO_4^-$, qui sont réduits en ions $Mn^{2+}$. Dans cette réaction, quel est l'oxydant ?",
-            "options": [
-              "$MnO_4^-$",
-              "$Fe^{2+}$",
-              "$Fe^{3+}$",
-              "$H^+$"
-            ],
+            "prompt": "Les ions cuivre II $Cu^{2+}$ oxydent le zinc métallique $Zn$ en ions $Zn^{2+}$ et sont réduits en cuivre $Cu$. Dans cette réaction, quel est le réducteur ?",
+            "options": ["$Zn$","$Cu^{2+}$","$Zn^{2+}$","$Cu$"],
             "correctAnswerIndex": 0,
-            "explanation": "L'oxydant est l'espèce qui capte les électrons et qui est réduite : c'est $MnO_4^-$."
+            "explanation": "Le réducteur est l'espèce qui cède des électrons et qui est oxydée : c'est le zinc $Zn$."
           }
         },
         {
@@ -255,15 +250,10 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p01_q5",
           "type": "mcq",
-          "prompt": "En milieu acide, les ions fer II $Fe^{2+}$ sont oxydés en ions $Fe^{3+}$ par les ions permanganate $MnO_4^-$, qui sont réduits en ions $Mn^{2+}$. Dans cette réaction, quel est l'oxydant ?",
-          "options": [
-            "$MnO_4^-$",
-            "$Fe^{2+}$",
-            "$Fe^{3+}$",
-            "$H^+$"
-          ],
+          "prompt": "Les ions cuivre II $Cu^{2+}$ oxydent le zinc métallique $Zn$ en ions $Zn^{2+}$ et sont réduits en cuivre $Cu$. Dans cette réaction, quel est le réducteur ?",
+          "options": ["$Zn$","$Cu^{2+}$","$Zn^{2+}$","$Cu$"],
           "correctAnswerIndex": 0,
-          "explanation": "L'oxydant est l'espèce qui capte les électrons et qui est réduite : c'est $MnO_4^-$."
+          "explanation": "Le réducteur est l'espèce qui cède des électrons et qui est oxydée : c'est le zinc $Zn$."
         },
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p01_q6",
@@ -1256,15 +1246,10 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
           "exercise": {
             "id": "premiere_c_chimie_l09_couples_dosage_p05_q4",
             "type": "mcq",
-            "prompt": "On dissout $0{,}2$ g de $KMnO_4$ ($M = 158$ g par mol) dans 100 mL d'eau. La concentration de cette solution de permanganate vaut :",
-            "options": [
-              "$0{,}0126$ mol par litre",
-              "$0{,}126$ mol par litre",
-              "$1{,}26$ mol par litre",
-              "$0{,}00126$ mol par litre"
-            ],
+            "prompt": "On dissout $0{,}79$ g de $KMnO_4$ ($M = 158$ g par mol) dans 250 mL d'eau. La concentration de cette solution de permanganate vaut :",
+            "options": ["$0{,}02$ mol par litre","$0{,}2$ mol par litre","$0{,}005$ mol par litre","$0{,}0032$ mol par litre"],
             "correctAnswerIndex": 0,
-            "explanation": "Elle s'obtient par $C = \\frac{m}{M \\times V}$ avec une masse molaire de 158 g par mol et un volume de $0{,}1$ L."
+            "explanation": "$C = \\frac{m}{M \\times V} = \\frac{0{,}79}{158 \\times 0{,}25} = 0{,}02$ mol par litre."
           }
         },
         {
@@ -1381,15 +1366,10 @@ export const CHIMIE_1ERE_CD_L09_COUPLES_DOSAGE: CurriculumChapter = {
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p05_q4",
           "type": "mcq",
-          "prompt": "On dissout $0{,}2$ g de $KMnO_4$ ($M = 158$ g par mol) dans 100 mL d'eau. La concentration de cette solution de permanganate vaut :",
-          "options": [
-            "$0{,}0126$ mol par litre",
-            "$0{,}126$ mol par litre",
-            "$1{,}26$ mol par litre",
-            "$0{,}00126$ mol par litre"
-          ],
+          "prompt": "On dissout $0{,}79$ g de $KMnO_4$ ($M = 158$ g par mol) dans 250 mL d'eau. La concentration de cette solution de permanganate vaut :",
+          "options": ["$0{,}02$ mol par litre","$0{,}2$ mol par litre","$0{,}005$ mol par litre","$0{,}0032$ mol par litre"],
           "correctAnswerIndex": 0,
-          "explanation": "Elle s'obtient par $C = \\frac{m}{M \\times V}$ avec une masse molaire de 158 g par mol et un volume de $0{,}1$ L."
+          "explanation": "$C = \\frac{m}{M \\times V} = \\frac{0{,}79}{158 \\times 0{,}25} = 0{,}02$ mol par litre."
         },
         {
           "id": "premiere_c_chimie_l09_couples_dosage_p05_q5",

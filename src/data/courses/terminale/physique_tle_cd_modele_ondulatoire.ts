@@ -392,14 +392,10 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l16_modele_ondulatoire_p02_q4",
             "type": "fill_words",
-            "prompt": "Une fente de 0,200 mm donne, sur un écran à 2,00 m, une tache centrale de 12,6 mm : λ = ___ nm.",
-            "options": [
-              "630",
-              "543",
-              "750"
-            ],
+            "prompt": "Une fente de 0,1 mm donne, sur un écran à 1,5 m, une tache centrale de 18 mm : λ = ___ nm.",
+            "options": ["600","630","1 200"],
             "correctAnswerIndex": 0,
-            "explanation": "λ = L·a / (2D) = 12,6 × 10⁻³ × 0,2 × 10⁻³ / 4 = 630 nm."
+            "explanation": "L = 2λD/a, donc λ = L·a / (2D) = 18 × 10⁻³ × 0,1 × 10⁻³ / 3 = 6 × 10⁻⁷ m = 600 nm."
           }
         },
         {
@@ -517,14 +513,10 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p02_q4",
           "type": "fill_words",
-          "prompt": "Une fente de 0,200 mm donne, sur un écran à 2,00 m, une tache centrale de 12,6 mm : λ = ___ nm.",
-          "options": [
-            "630",
-            "543",
-            "750"
-          ],
+          "prompt": "Une fente de 0,1 mm donne, sur un écran à 1,5 m, une tache centrale de 18 mm : λ = ___ nm.",
+          "options": ["600","630","1 200"],
           "correctAnswerIndex": 0,
-          "explanation": "λ = L·a / (2D) = 12,6 × 10⁻³ × 0,2 × 10⁻³ / 4 = 630 nm."
+          "explanation": "L = 2λD/a, donc λ = L·a / (2D) = 18 × 10⁻³ × 0,1 × 10⁻³ / 3 = 6 × 10⁻⁷ m = 600 nm."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p02_q5",
@@ -972,14 +964,10 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_physique_l16_modele_ondulatoire_p04_q5",
             "type": "fill_words",
-            "prompt": "Fentes d’Young : a = 0,2 mm, D = 1 m, 3e frange brillante à 7,5 mm de la frange centrale. λ = ___ µm.",
-            "options": [
-              "0,5",
-              "0,6",
-              "2,5"
-            ],
+            "prompt": "Fentes d’Young : a = 0,5 mm, D = 2 m, 4e frange brillante à 9,6 mm de la frange centrale. λ = ___ µm.",
+            "options": ["0,6","0,48","2,4"],
             "correctAnswerIndex": 0,
-            "explanation": "i = 2,5 mm, donc λ = i·a / D = 0,5 µm."
+            "explanation": "La 4e frange brillante est à 4i : i = 9,6 / 4 = 2,4 mm, donc λ = i·a / D = 2,4 × 10⁻³ × 0,5 × 10⁻³ / 2 = 0,6 × 10⁻⁶ m = 0,6 µm."
           }
         },
         {
@@ -1089,14 +1077,10 @@ export const PHYSIQUE_TLE_CD_L16_MODELE_ONDULATOIRE: CurriculumChapter = {
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p04_q5",
           "type": "fill_words",
-          "prompt": "Fentes d’Young : a = 0,2 mm, D = 1 m, 3e frange brillante à 7,5 mm de la frange centrale. λ = ___ µm.",
-          "options": [
-            "0,5",
-            "0,6",
-            "2,5"
-          ],
+          "prompt": "Fentes d’Young : a = 0,5 mm, D = 2 m, 4e frange brillante à 9,6 mm de la frange centrale. λ = ___ µm.",
+          "options": ["0,6","0,48","2,4"],
           "correctAnswerIndex": 0,
-          "explanation": "i = 2,5 mm, donc λ = i·a / D = 0,5 µm."
+          "explanation": "La 4e frange brillante est à 4i : i = 9,6 / 4 = 2,4 mm, donc λ = i·a / D = 2,4 × 10⁻³ × 0,5 × 10⁻³ / 2 = 0,6 × 10⁻⁶ m = 0,6 µm."
         },
         {
           "id": "terminale_c_physique_l16_modele_ondulatoire_p04_q6",

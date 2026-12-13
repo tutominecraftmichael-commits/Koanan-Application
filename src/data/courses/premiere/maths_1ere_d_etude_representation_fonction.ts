@@ -585,15 +585,10 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "exercise": {
             "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p03_q2",
             "type": "mcq",
-            "prompt": "Pour démontrer que la droite $x = 3$ est un axe de symétrie de la courbe de $f(x) = -2(x - 3)^2 + 5$, on montre que :",
-            "options": [
-              "$f(-x) = f(x)$",
-              "$f(3) = 5$ seulement",
-              "$f(6 - x) + f(x) = 10$",
-              "$f(6 - x) = f(x)$"
-            ],
+            "prompt": "Pour démontrer que la droite $x = -1$ est un axe de symétrie de la courbe de $f(x) = (x + 1)^2 - 4$, on montre que :",
+            "options": ["$f(-x) = f(x)$","$f(-1) = -4$ seulement","$f(-2 - x) + f(x) = -8$","$f(-2 - x) = f(x)$"],
             "correctAnswerIndex": 3,
-            "explanation": "Avec $a = 3$, la condition d’axe est $f(2a - x) = f(x)$, soit $f(6 - x) = f(x)$."
+            "explanation": "Avec $a = -1$, la condition d’axe est $f(2a - x) = f(x)$, soit $f(-2 - x) = f(x)$."
           }
         },
         {
@@ -606,10 +601,10 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "exercise": {
             "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p03_q3",
             "type": "fill_words",
-            "prompt": "Le point $A(a ; b)$ est un centre de symétrie de $(C_f)$ si, pour tout $x \\in D_f$, $2a - x \\in D_f$ et $f(2a - x) + f(x)$ = ___.",
-            "options": ["$2b$","$b$","$2a$","$0$"],
+            "prompt": "Pour démontrer que $A(1 ; 3)$ est un centre de symétrie de $(C_f)$, on vérifie que pour tout $x \\in D_f$, $2 - x \\in D_f$ et $f(2 - x) + f(x)$ = ___.",
+            "options": ["$6$","$3$","$2$","$0$"],
             "correctAnswerIndex": 0,
-            "explanation": "Le milieu des points d'abscisses $x$ et $2a - x$ doit être $A$ : la moyenne des ordonnées vaut $b$."
+            "explanation": "La condition est $f(2a - x) + f(x) = 2b$ ; avec $a = 1$ et $b = 3$ : $f(2 - x) + f(x) = 6$."
           }
         },
         {
@@ -715,23 +710,18 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p03_q2",
           "type": "mcq",
-          "prompt": "Pour démontrer que la droite $x = 3$ est un axe de symétrie de la courbe de $f(x) = -2(x - 3)^2 + 5$, on montre que :",
-          "options": [
-            "$f(-x) = f(x)$",
-            "$f(3) = 5$ seulement",
-            "$f(6 - x) + f(x) = 10$",
-            "$f(6 - x) = f(x)$"
-          ],
+          "prompt": "Pour démontrer que la droite $x = -1$ est un axe de symétrie de la courbe de $f(x) = (x + 1)^2 - 4$, on montre que :",
+          "options": ["$f(-x) = f(x)$","$f(-1) = -4$ seulement","$f(-2 - x) + f(x) = -8$","$f(-2 - x) = f(x)$"],
           "correctAnswerIndex": 3,
-          "explanation": "Avec $a = 3$, la condition d’axe est $f(2a - x) = f(x)$, soit $f(6 - x) = f(x)$."
+          "explanation": "Avec $a = -1$, la condition d’axe est $f(2a - x) = f(x)$, soit $f(-2 - x) = f(x)$."
         },
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p03_q3",
           "type": "fill_words",
-          "prompt": "Le point $A(a ; b)$ est un centre de symétrie de $(C_f)$ si, pour tout $x \\in D_f$, $2a - x \\in D_f$ et $f(2a - x) + f(x)$ = ___.",
-          "options": ["$2b$","$b$","$2a$","$0$"],
+          "prompt": "Pour démontrer que $A(1 ; 3)$ est un centre de symétrie de $(C_f)$, on vérifie que pour tout $x \\in D_f$, $2 - x \\in D_f$ et $f(2 - x) + f(x)$ = ___.",
+          "options": ["$6$","$3$","$2$","$0$"],
           "correctAnswerIndex": 0,
-          "explanation": "Le milieu des points d'abscisses $x$ et $2a - x$ doit être $A$ : la moyenne des ordonnées vaut $b$."
+          "explanation": "La condition est $f(2a - x) + f(x) = 2b$ ; avec $a = 1$ et $b = 3$ : $f(2 - x) + f(x) = 6$."
         },
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p03_q4",
@@ -865,15 +855,10 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "exercise": {
             "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p04_q3",
             "type": "mcq",
-            "prompt": "Pour $f(x) = \\sin(2x)$, le calcul de $f(x + \\pi)$ donne :",
-            "options": [
-              "$\\sin(2x + \\pi)$",
-              "$-\\sin(2x)$",
-              "$\\sin(2x)$",
-              "$2\\sin(x)$"
-            ],
+            "prompt": "Pour $f(x) = \\cos(4x)$, le calcul de $f\\left(x + \\frac{\\pi}{2}\\right)$ donne :",
+            "options": ["$\\cos\\left(4x + \\frac{\\pi}{2}\\right)$","$-\\cos(4x)$","$\\cos(4x)$","$4\\cos(x)$"],
             "correctAnswerIndex": 2,
-            "explanation": "On obtient $\\sin(2x + 2\\pi) = \\sin(2x)$ : la période $\\pi$ est justifiée."
+            "explanation": "$f\\left(x + \\frac{\\pi}{2}\\right) = \\cos(4x + 2\\pi) = \\cos(4x)$ : la période $\\frac{\\pi}{2}$ est justifiée."
           }
         },
         {
@@ -923,10 +908,10 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "exercise": {
             "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p04_q6",
             "type": "fill_words",
-            "prompt": "Une période de la fonction $f(x) = \\cos\\left(3x - \\frac{\\pi}{5}\\right)$ est ___.",
-            "options": ["$\\frac{2\\pi}{3}$","$2\\pi$","$3$","$\\frac{\\pi}{3}$"],
+            "prompt": "Une période de la fonction $f(x) = \\sin\\left(5x + \\frac{\\pi}{4}\\right)$ est ___.",
+            "options": ["$\\frac{2\\pi}{5}$","$2\\pi$","$5$","$\\frac{\\pi}{5}$"],
             "correctAnswerIndex": 0,
-            "explanation": "Pour $\\cos(ax + b)$, une période est $\\frac{2\\pi}{a}$, ici $\\frac{2\\pi}{3}$."
+            "explanation": "Pour $\\sin(ax + b)$, une période est $\\frac{2\\pi}{a}$, ici $\\frac{2\\pi}{5}$."
           }
         },
         {
@@ -987,15 +972,10 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p04_q3",
           "type": "mcq",
-          "prompt": "Pour $f(x) = \\sin(2x)$, le calcul de $f(x + \\pi)$ donne :",
-          "options": [
-            "$\\sin(2x + \\pi)$",
-            "$-\\sin(2x)$",
-            "$\\sin(2x)$",
-            "$2\\sin(x)$"
-          ],
+          "prompt": "Pour $f(x) = \\cos(4x)$, le calcul de $f\\left(x + \\frac{\\pi}{2}\\right)$ donne :",
+          "options": ["$\\cos\\left(4x + \\frac{\\pi}{2}\\right)$","$-\\cos(4x)$","$\\cos(4x)$","$4\\cos(x)$"],
           "correctAnswerIndex": 2,
-          "explanation": "On obtient $\\sin(2x + 2\\pi) = \\sin(2x)$ : la période $\\pi$ est justifiée."
+          "explanation": "$f\\left(x + \\frac{\\pi}{2}\\right) = \\cos(4x + 2\\pi) = \\cos(4x)$ : la période $\\frac{\\pi}{2}$ est justifiée."
         },
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p04_q4",
@@ -1021,10 +1001,10 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p04_q6",
           "type": "fill_words",
-          "prompt": "Une période de la fonction $f(x) = \\cos\\left(3x - \\frac{\\pi}{5}\\right)$ est ___.",
-          "options": ["$\\frac{2\\pi}{3}$","$2\\pi$","$3$","$\\frac{\\pi}{3}$"],
+          "prompt": "Une période de la fonction $f(x) = \\sin\\left(5x + \\frac{\\pi}{4}\\right)$ est ___.",
+          "options": ["$\\frac{2\\pi}{5}$","$2\\pi$","$5$","$\\frac{\\pi}{5}$"],
           "correctAnswerIndex": 0,
-          "explanation": "Pour $\\cos(ax + b)$, une période est $\\frac{2\\pi}{a}$, ici $\\frac{2\\pi}{3}$."
+          "explanation": "Pour $\\sin(ax + b)$, une période est $\\frac{2\\pi}{a}$, ici $\\frac{2\\pi}{5}$."
         },
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p04_relier",
@@ -1108,10 +1088,10 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "exercise": {
             "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p05_q2",
             "type": "fill_words",
-            "prompt": "La fonction $f(x) = \\frac{2x^2 + 3x - 1}{x - 1}$ s'écrit $f(x)$ = ___ $+ \\frac{4}{x - 1}$.",
-            "options": ["$2x + 5$","$2x - 5$","$x + 5$","$2x + 3$"],
+            "prompt": "La fonction $f(x) = \\frac{3x^2 - x + 2}{x + 1}$ s'écrit $f(x)$ = ___ $+ \\frac{6}{x + 1}$.",
+            "options": ["$3x - 4$","$3x + 4$","$3x - 1$","$x - 4$"],
             "correctAnswerIndex": 0,
-            "explanation": "$(2x + 5)(x - 1) + 4 = 2x^2 + 3x - 5 + 4 = 2x^2 + 3x - 1$."
+            "explanation": "$(3x - 4)(x + 1) + 6 = 3x^2 - x - 4 + 6 = 3x^2 - x + 2$."
           }
         },
         {
@@ -1238,10 +1218,10 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p05_q2",
           "type": "fill_words",
-          "prompt": "La fonction $f(x) = \\frac{2x^2 + 3x - 1}{x - 1}$ s'écrit $f(x)$ = ___ $+ \\frac{4}{x - 1}$.",
-          "options": ["$2x + 5$","$2x - 5$","$x + 5$","$2x + 3$"],
+          "prompt": "La fonction $f(x) = \\frac{3x^2 - x + 2}{x + 1}$ s'écrit $f(x)$ = ___ $+ \\frac{6}{x + 1}$.",
+          "options": ["$3x - 4$","$3x + 4$","$3x - 1$","$x - 4$"],
           "correctAnswerIndex": 0,
-          "explanation": "$(2x + 5)(x - 1) + 4 = 2x^2 + 3x - 5 + 4 = 2x^2 + 3x - 1$."
+          "explanation": "$(3x - 4)(x + 1) + 6 = 3x^2 - x - 4 + 6 = 3x^2 - x + 2$."
         },
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p05_q3",
@@ -1387,10 +1367,10 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "exercise": {
             "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p06_q3",
             "type": "fill_words",
-            "prompt": "Pour $f(x) = x^3 - 3x - 1$, la tangente à la courbe au point d'abscisse $0$ a pour équation $y$ = ___.",
-            "options": ["$-3x - 1$","$3x - 1$","$-3x + 1$","$x - 1$"],
+            "prompt": "Pour $f(x) = x^3 - 3x - 1$, la tangente à la courbe au point d'abscisse $2$ a pour équation $y$ = ___.",
+            "options": ["$9x - 17$","$9x + 1$","$9x - 19$","$x - 17$"],
             "correctAnswerIndex": 0,
-            "explanation": "$f(0) = -1$ et $f'(x) = 3x^2 - 3$, donc $f'(0) = -3$ : $y = -3x - 1$."
+            "explanation": "$f(2) = 1$ et $f'(x) = 3x^2 - 3$, donc $f'(2) = 9$ : $y = 9(x - 2) + 1 = 9x - 17$."
           }
         },
         {
@@ -1440,15 +1420,10 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
           "exercise": {
             "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p06_q6",
             "type": "mcq",
-            "prompt": "Le coût de production de $x$ ampoules est $U(x) = x - 10 + \\frac{900}{x}$ pour $x \\in [10 ; 100]$, avec $U’(x) = \\frac{(x - 30)(x + 30)}{x^2}$. Combien d’ampoules faut-il fabriquer pour que ce coût soit minimal ?",
-            "options": [
-              "$10$",
-              "$50$",
-              "$30$",
-              "$100$"
-            ],
+            "prompt": "Le coût de production de $x$ ampoules est $U(x) = x - 5 + \\frac{400}{x}$ pour $x \\in [5 ; 60]$, avec $U’(x) = \\frac{(x - 20)(x + 20)}{x^2}$. Combien d’ampoules faut-il fabriquer pour que ce coût soit minimal ?",
+            "options": ["$5$","$35$","$20$","$60$"],
             "correctAnswerIndex": 2,
-            "explanation": "La dérivée s’annule en $30$ et change de signe de moins à plus : le coût minimal est atteint pour $30$ ampoules."
+            "explanation": "La dérivée s’annule en $20$ et change de signe de moins à plus : le coût minimal ($U(20) = 35$) est atteint pour $20$ ampoules."
           }
         },
         {
@@ -1509,10 +1484,10 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p06_q3",
           "type": "fill_words",
-          "prompt": "Pour $f(x) = x^3 - 3x - 1$, la tangente à la courbe au point d'abscisse $0$ a pour équation $y$ = ___.",
-          "options": ["$-3x - 1$","$3x - 1$","$-3x + 1$","$x - 1$"],
+          "prompt": "Pour $f(x) = x^3 - 3x - 1$, la tangente à la courbe au point d'abscisse $2$ a pour équation $y$ = ___.",
+          "options": ["$9x - 17$","$9x + 1$","$9x - 19$","$x - 17$"],
           "correctAnswerIndex": 0,
-          "explanation": "$f(0) = -1$ et $f'(x) = 3x^2 - 3$, donc $f'(0) = -3$ : $y = -3x - 1$."
+          "explanation": "$f(2) = 1$ et $f'(x) = 3x^2 - 3$, donc $f'(2) = 9$ : $y = 9(x - 2) + 1 = 9x - 17$."
         },
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p06_q4",
@@ -1538,15 +1513,10 @@ export const MATHS_1ERE_D_L09_ETUDE_REPRESENTATION_FONCTION: CurriculumChapter =
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p06_q6",
           "type": "mcq",
-          "prompt": "Le coût de production de $x$ ampoules est $U(x) = x - 10 + \\frac{900}{x}$ pour $x \\in [10 ; 100]$, avec $U’(x) = \\frac{(x - 30)(x + 30)}{x^2}$. Combien d’ampoules faut-il fabriquer pour que ce coût soit minimal ?",
-          "options": [
-            "$10$",
-            "$50$",
-            "$30$",
-            "$100$"
-          ],
+          "prompt": "Le coût de production de $x$ ampoules est $U(x) = x - 5 + \\frac{400}{x}$ pour $x \\in [5 ; 60]$, avec $U’(x) = \\frac{(x - 20)(x + 20)}{x^2}$. Combien d’ampoules faut-il fabriquer pour que ce coût soit minimal ?",
+          "options": ["$5$","$35$","$20$","$60$"],
           "correctAnswerIndex": 2,
-          "explanation": "La dérivée s’annule en $30$ et change de signe de moins à plus : le coût minimal est atteint pour $30$ ampoules."
+          "explanation": "La dérivée s’annule en $20$ et change de signe de moins à plus : le coût minimal ($U(20) = 35$) est atteint pour $20$ ampoules."
         },
         {
           "id": "premiere_d_maths_numerique_l09_etude_representation_fonction_p06_relier",

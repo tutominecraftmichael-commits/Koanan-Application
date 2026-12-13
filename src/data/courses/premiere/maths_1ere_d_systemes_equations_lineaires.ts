@@ -331,10 +331,10 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p02_q5",
             "type": "fill_words",
-            "prompt": "Pour le système formé des équations $x + 2y - 5 = 0$ et $3x - y + 2 = 0$, le déterminant $D_x$ vaut ___.",
-            "options": ["$-1$","$-7$","$-17$","$7$"],
+            "prompt": "Pour le système formé des équations $x + y - 4 = 0$ et $2x - 3y + 2 = 0$, le déterminant $D_x$ vaut ___.",
+            "options": ["$-10$","$-5$","$10$","$2$"],
             "correctAnswerIndex": 0,
-            "explanation": "Seconds membres $5$ et $-2$ : $D_x = 5 \\times (-1) - (-2) \\times 2 = -1$."
+            "explanation": "Seconds membres $4$ et $-2$ : $D_x = 4 \\times (-3) - (-2) \\times 1 = -12 + 2 = -10$ (et $D = -5$, d'où $x = 2$)."
           }
         },
         {
@@ -426,10 +426,10 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p02_q5",
           "type": "fill_words",
-          "prompt": "Pour le système formé des équations $x + 2y - 5 = 0$ et $3x - y + 2 = 0$, le déterminant $D_x$ vaut ___.",
-          "options": ["$-1$","$-7$","$-17$","$7$"],
+          "prompt": "Pour le système formé des équations $x + y - 4 = 0$ et $2x - 3y + 2 = 0$, le déterminant $D_x$ vaut ___.",
+          "options": ["$-10$","$-5$","$10$","$2$"],
           "correctAnswerIndex": 0,
-          "explanation": "Seconds membres $5$ et $-2$ : $D_x = 5 \\times (-1) - (-2) \\times 2 = -1$."
+          "explanation": "Seconds membres $4$ et $-2$ : $D_x = 4 \\times (-3) - (-2) \\times 1 = -12 + 2 = -10$ (et $D = -5$, d'où $x = 2$)."
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p02_q6",
@@ -525,10 +525,10 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p03_q3",
             "type": "fill_words",
-            "prompt": "La solution du système formé des équations $x + 2y - 5 = 0$ et $x - y + 1 = 0$ est le couple ___.",
-            "options": ["$(1 ; 2)$","$(2 ; 1)$","$(-1 ; 2)$","$(1 ; -2)$"],
+            "prompt": "La solution du système formé des équations $x + y - 5 = 0$ et $x - 2y + 1 = 0$ est le couple ___.",
+            "options": ["$(3 ; 2)$","$(2 ; 3)$","$(-3 ; 2)$","$(3 ; -2)$"],
             "correctAnswerIndex": 0,
-            "explanation": "Vérification : $1 + 4 - 5 = 0$ et $1 - 2 + 1 = 0$."
+            "explanation": "En retranchant les équations, $3y - 6 = 0$, donc $y = 2$ et $x = 3$. Vérification : $3 + 2 - 5 = 0$ et $3 - 4 + 1 = 0$."
           }
         },
         {
@@ -562,15 +562,10 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p03_q5",
             "type": "mcq",
-            "prompt": "Le point d’intersection des droites d’un système est $A(1 ; 2)$. Le couple solution est :",
-            "options": [
-              "$(1 ; 2)$",
-              "$(2 ; 1)$",
-              "$(2 ; 2)$",
-              "$(1 ; 1)$"
-            ],
+            "prompt": "Le point d’intersection des droites d’un système est $B(-3 ; 4)$. Le couple solution est :",
+            "options": ["$(-3 ; 4)$","$(4 ; -3)$","$(3 ; 4)$","$(-3 ; -4)$"],
             "correctAnswerIndex": 0,
-            "explanation": "On lit l’abscisse puis l’ordonnée : $x = 1$ et $y = 2$, soit le couple $(1 ; 2)$."
+            "explanation": "On lit l’abscisse puis l’ordonnée : $x = -3$ et $y = 4$, soit le couple $(-3 ; 4)$."
           }
         },
         {
@@ -615,10 +610,10 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p03_q3",
           "type": "fill_words",
-          "prompt": "La solution du système formé des équations $x + 2y - 5 = 0$ et $x - y + 1 = 0$ est le couple ___.",
-          "options": ["$(1 ; 2)$","$(2 ; 1)$","$(-1 ; 2)$","$(1 ; -2)$"],
+          "prompt": "La solution du système formé des équations $x + y - 5 = 0$ et $x - 2y + 1 = 0$ est le couple ___.",
+          "options": ["$(3 ; 2)$","$(2 ; 3)$","$(-3 ; 2)$","$(3 ; -2)$"],
           "correctAnswerIndex": 0,
-          "explanation": "Vérification : $1 + 4 - 5 = 0$ et $1 - 2 + 1 = 0$."
+          "explanation": "En retranchant les équations, $3y - 6 = 0$, donc $y = 2$ et $x = 3$. Vérification : $3 + 2 - 5 = 0$ et $3 - 4 + 1 = 0$."
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p03_q4",
@@ -636,15 +631,10 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p03_q5",
           "type": "mcq",
-          "prompt": "Le point d’intersection des droites d’un système est $A(1 ; 2)$. Le couple solution est :",
-          "options": [
-            "$(1 ; 2)$",
-            "$(2 ; 1)$",
-            "$(2 ; 2)$",
-            "$(1 ; 1)$"
-          ],
+          "prompt": "Le point d’intersection des droites d’un système est $B(-3 ; 4)$. Le couple solution est :",
+          "options": ["$(-3 ; 4)$","$(4 ; -3)$","$(3 ; 4)$","$(-3 ; -4)$"],
           "correctAnswerIndex": 0,
-          "explanation": "On lit l’abscisse puis l’ordonnée : $x = 1$ et $y = 2$, soit le couple $(1 ; 2)$."
+          "explanation": "On lit l’abscisse puis l’ordonnée : $x = -3$ et $y = 4$, soit le couple $(-3 ; 4)$."
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p03_q6",
@@ -904,10 +894,10 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p05_q2",
             "type": "fill_words",
-            "prompt": "Dans le système formé de $x - 2y - 3z = -9$, $2x + 5y - 3z = 0$ et $x + y + 2z = 9$, on remplace $x$ par $2y + 3z - 9$. La deuxième équation devient ___.",
-            "options": ["$9y + 3z = 18$","$3y + 5z = 18$","$9y - 3z = 18$","$5y + 3z = 9$"],
+            "prompt": "Dans le système formé de $x + y + z = 6$, $2x - y + z = 3$ et $x + 2y - z = 2$, on remplace $x$ par $6 - y - z$. La deuxième équation devient ___.",
+            "options": ["$3y + z = 9$","$y - 2z = -4$","$3y - z = 9$","$-3y + z = 3$"],
             "correctAnswerIndex": 0,
-            "explanation": "$2(2y + 3z - 9) + 5y - 3z = 9y + 3z - 18 = 0$."
+            "explanation": "$2(6 - y - z) - y + z = 12 - 3y - z = 3$, soit $3y + z = 9$."
           }
         },
         {
@@ -936,10 +926,10 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p05_q4",
             "type": "fill_words",
-            "prompt": "Le triplet solution du système formé des équations $x - 2y - 3z = -9$, $2x + 5y - 3z = 0$ et $x + y + 2z = 9$ est ___.",
-            "options": ["$(2 ; 1 ; 3)$","$(1 ; 2 ; 3)$","$(2 ; 3 ; 1)$","$(3 ; 1 ; 2)$"],
+            "prompt": "Le triplet solution du système formé des équations $x + y + z = 6$, $2x - y + z = 3$ et $x + 2y - z = 2$ est ___.",
+            "options": ["$(1 ; 2 ; 3)$","$(3 ; 2 ; 1)$","$(2 ; 1 ; 3)$","$(1 ; 3 ; 2)$"],
             "correctAnswerIndex": 0,
-            "explanation": "$y = 1$, $z = 3$, puis $x = 2 + 9 - 9 = 2$."
+            "explanation": "La substitution donne $3y + z = 9$ et $y - 2z = -4$, d'où $y = 2$ et $z = 3$, puis $x = 6 - 2 - 3 = 1$."
           }
         },
         {
@@ -952,15 +942,10 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p05_q5",
             "type": "mcq",
-            "prompt": "Le triplet $(2 ; 1 ; 3)$ vérifie la deuxième équation $2x + 5y - 3z = 0$ car le calcul donne :",
-            "options": [
-              "$4 + 5 - 9 = 0$",
-              "$2 + 5 - 3 = 4$",
-              "$4 + 5 + 9 = 18$",
-              "$2 - 5 - 9 = -12$"
-            ],
+            "prompt": "Le triplet $(1 ; 2 ; 3)$ vérifie l’équation $2x - y + z = 3$ car le calcul donne :",
+            "options": ["$2 - 2 + 3 = 3$","$1 - 2 + 3 = 2$","$2 + 2 + 3 = 7$","$2 - 2 - 3 = -3$"],
             "correctAnswerIndex": 0,
-            "explanation": "On remplace : $2 \\times 2 + 5 \\times 1 - 3 \\times 3 = 4 + 5 - 9 = 0$ ; l’équation est bien vérifiée."
+            "explanation": "On remplace : $2 \\times 1 - 2 + 3 = 3$ ; l’équation est bien vérifiée."
           }
         },
         {
@@ -1002,10 +987,10 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p05_q2",
           "type": "fill_words",
-          "prompt": "Dans le système formé de $x - 2y - 3z = -9$, $2x + 5y - 3z = 0$ et $x + y + 2z = 9$, on remplace $x$ par $2y + 3z - 9$. La deuxième équation devient ___.",
-          "options": ["$9y + 3z = 18$","$3y + 5z = 18$","$9y - 3z = 18$","$5y + 3z = 9$"],
+          "prompt": "Dans le système formé de $x + y + z = 6$, $2x - y + z = 3$ et $x + 2y - z = 2$, on remplace $x$ par $6 - y - z$. La deuxième équation devient ___.",
+          "options": ["$3y + z = 9$","$y - 2z = -4$","$3y - z = 9$","$-3y + z = 3$"],
           "correctAnswerIndex": 0,
-          "explanation": "$2(2y + 3z - 9) + 5y - 3z = 9y + 3z - 18 = 0$."
+          "explanation": "$2(6 - y - z) - y + z = 12 - 3y - z = 3$, soit $3y + z = 9$."
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p05_q3",
@@ -1018,23 +1003,18 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p05_q4",
           "type": "fill_words",
-          "prompt": "Le triplet solution du système formé des équations $x - 2y - 3z = -9$, $2x + 5y - 3z = 0$ et $x + y + 2z = 9$ est ___.",
-          "options": ["$(2 ; 1 ; 3)$","$(1 ; 2 ; 3)$","$(2 ; 3 ; 1)$","$(3 ; 1 ; 2)$"],
+          "prompt": "Le triplet solution du système formé des équations $x + y + z = 6$, $2x - y + z = 3$ et $x + 2y - z = 2$ est ___.",
+          "options": ["$(1 ; 2 ; 3)$","$(3 ; 2 ; 1)$","$(2 ; 1 ; 3)$","$(1 ; 3 ; 2)$"],
           "correctAnswerIndex": 0,
-          "explanation": "$y = 1$, $z = 3$, puis $x = 2 + 9 - 9 = 2$."
+          "explanation": "La substitution donne $3y + z = 9$ et $y - 2z = -4$, d'où $y = 2$ et $z = 3$, puis $x = 6 - 2 - 3 = 1$."
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p05_q5",
           "type": "mcq",
-          "prompt": "Le triplet $(2 ; 1 ; 3)$ vérifie la deuxième équation $2x + 5y - 3z = 0$ car le calcul donne :",
-          "options": [
-            "$4 + 5 - 9 = 0$",
-            "$2 + 5 - 3 = 4$",
-            "$4 + 5 + 9 = 18$",
-            "$2 - 5 - 9 = -12$"
-          ],
+          "prompt": "Le triplet $(1 ; 2 ; 3)$ vérifie l’équation $2x - y + z = 3$ car le calcul donne :",
+          "options": ["$2 - 2 + 3 = 3$","$1 - 2 + 3 = 2$","$2 + 2 + 3 = 7$","$2 - 2 - 3 = -3$"],
           "correctAnswerIndex": 0,
-          "explanation": "On remplace : $2 \\times 2 + 5 \\times 1 - 3 \\times 3 = 4 + 5 - 9 = 0$ ; l’équation est bien vérifiée."
+          "explanation": "On remplace : $2 \\times 1 - 2 + 3 = 3$ ; l’équation est bien vérifiée."
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p05_q6",
@@ -1096,15 +1076,10 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p06_q2",
             "type": "mcq",
-            "prompt": "Dans le système formé de $x - 5y - 7z = 3$ ($L_1$), $5x + 3y + z = 3$ ($L_2$) et $3x + y - 2z = -1$ ($L_3$), quelle équation donne la combinaison $L_2 - 5L_1$ ?",
-            "options": [
-              "$28y + 36z = -12$",
-              "$14y + 18z = -6$",
-              "$16y + 19z = -10$",
-              "$-22z = -44$"
-            ],
+            "prompt": "Dans le système formé de $x + 2y - z = 1$ ($L_1$), $3x - y + 2z = 11$ ($L_2$) et $2x + 3y + z = 10$ ($L_3$), quelle équation donne la combinaison $L_2 - 3L_1$ ?",
+            "options": ["$-7y + 5z = 8$","$-y + 3z = 8$","$5y + 5z = 14$","$-7y - z = 8$"],
             "correctAnswerIndex": 0,
-            "explanation": "On calcule ligne à ligne : $x$ disparaît, $3y + 25y = 28y$, $z + 35z = 36z$ et $3 - 15 = -12$ (exemple de la leçon)."
+            "explanation": "On calcule ligne à ligne : $x$ disparaît, $-y - 6y = -7y$, $2z + 3z = 5z$ et $11 - 3 = 8$."
           }
         },
         {
@@ -1175,15 +1150,10 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p06_q6",
             "type": "mcq",
-            "prompt": "Le triplet solution du système formé des équations $x - 5y - 7z = 3$, $5x + 3y + z = 3$ et $3x + y - 2z = -1$ est :",
-            "options": [
-              "$(2 ; 3 ; 2)$",
-              "$(2 ; -3 ; -2)$",
-              "$(2 ; -3 ; 2)$",
-              "$(-2 ; -3 ; 2)$"
-            ],
+            "prompt": "Le triplet solution du système formé des équations $x + 2y - z = 1$, $3x - y + 2z = 11$ et $2x + 3y + z = 10$ est :",
+            "options": ["$(2 ; -1 ; 3)$","$(2 ; 1 ; -3)$","$(2 ; 1 ; 3)$","$(1 ; 2 ; 3)$"],
             "correctAnswerIndex": 2,
-            "explanation": "La remontée donne $z = 2$, $y = -3$ puis $x = 2$ : le triplet est $(2 ; -3 ; 2)$ (exemple de la leçon, revérifié dans les trois équations)."
+            "explanation": "Le pivot donne $-7y + 5z = 8$ et $-y + 3z = 8$, d'où $z = 3$ et $y = 1$, puis $x = 1 - 2 + 3 = 2$ : le triplet $(2 ; 1 ; 3)$ vérifie les trois équations."
           }
         },
         {
@@ -1215,15 +1185,10 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p06_q2",
           "type": "mcq",
-          "prompt": "Dans le système formé de $x - 5y - 7z = 3$ ($L_1$), $5x + 3y + z = 3$ ($L_2$) et $3x + y - 2z = -1$ ($L_3$), quelle équation donne la combinaison $L_2 - 5L_1$ ?",
-          "options": [
-            "$28y + 36z = -12$",
-            "$14y + 18z = -6$",
-            "$16y + 19z = -10$",
-            "$-22z = -44$"
-          ],
+          "prompt": "Dans le système formé de $x + 2y - z = 1$ ($L_1$), $3x - y + 2z = 11$ ($L_2$) et $2x + 3y + z = 10$ ($L_3$), quelle équation donne la combinaison $L_2 - 3L_1$ ?",
+          "options": ["$-7y + 5z = 8$","$-y + 3z = 8$","$5y + 5z = 14$","$-7y - z = 8$"],
           "correctAnswerIndex": 0,
-          "explanation": "On calcule ligne à ligne : $x$ disparaît, $3y + 25y = 28y$, $z + 35z = 36z$ et $3 - 15 = -12$ (exemple de la leçon)."
+          "explanation": "On calcule ligne à ligne : $x$ disparaît, $-y - 6y = -7y$, $2z + 3z = 5z$ et $11 - 3 = 8$."
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p06_q3",
@@ -1262,15 +1227,10 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p06_q6",
           "type": "mcq",
-          "prompt": "Le triplet solution du système formé des équations $x - 5y - 7z = 3$, $5x + 3y + z = 3$ et $3x + y - 2z = -1$ est :",
-          "options": [
-            "$(2 ; 3 ; 2)$",
-            "$(2 ; -3 ; -2)$",
-            "$(2 ; -3 ; 2)$",
-            "$(-2 ; -3 ; 2)$"
-          ],
+          "prompt": "Le triplet solution du système formé des équations $x + 2y - z = 1$, $3x - y + 2z = 11$ et $2x + 3y + z = 10$ est :",
+          "options": ["$(2 ; -1 ; 3)$","$(2 ; 1 ; -3)$","$(2 ; 1 ; 3)$","$(1 ; 2 ; 3)$"],
           "correctAnswerIndex": 2,
-          "explanation": "La remontée donne $z = 2$, $y = -3$ puis $x = 2$ : le triplet est $(2 ; -3 ; 2)$ (exemple de la leçon, revérifié dans les trois équations)."
+          "explanation": "Le pivot donne $-7y + 5z = 8$ et $-y + 3z = 8$, d'où $z = 3$ et $y = 1$, puis $x = 1 - 2 + 3 = 2$ : le triplet $(2 ; 1 ; 3)$ vérifie les trois équations."
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p06_q7",
@@ -1348,15 +1308,10 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
           "exercise": {
             "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p07_q3",
             "type": "mcq",
-            "prompt": "Un fermier possède $x$ canards, $y$ lapins et $z$ dromadaires, avec au moins $16$ lapins. La résolution du système de trois équations donne $x = 27$, $y = 19$ et $z = 0$. Le fermier possède :",
-            "options": [
-              "$27$ canards, $19$ lapins et $0$ dromadaire",
-              "$19$ canards, $27$ lapins et $0$ dromadaire",
-              "$27$ canards, $16$ lapins et $3$ dromadaires",
-              "$26$ canards, $19$ lapins et $1$ dromadaire"
-            ],
+            "prompt": "Un fermier possède des canards et des lapins : $20$ têtes et $56$ pattes en tout. Combien a-t-il de lapins ?",
+            "options": ["$8$ lapins","$12$ lapins","$14$ lapins","$10$ lapins"],
             "correctAnswerIndex": 0,
-            "explanation": "$x = 27$ canards, $y = 19$ lapins et $z = 0$ dromadaire, avec $19 \\geq 16$ : la condition sur les lapins est remplie."
+            "explanation": "Avec $x$ canards et $y$ lapins : $x + y = 20$ et $2x + 4y = 56$. En retranchant deux fois la première équation, $2y = 16$, donc $y = 8$ lapins (et $12$ canards)."
           }
         },
         {
@@ -1459,15 +1414,10 @@ export const MATHS_1ERE_D_L11_SYSTEMES_EQUATIONS_LINEAIRES: CurriculumChapter = 
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p07_q3",
           "type": "mcq",
-          "prompt": "Un fermier possède $x$ canards, $y$ lapins et $z$ dromadaires, avec au moins $16$ lapins. La résolution du système de trois équations donne $x = 27$, $y = 19$ et $z = 0$. Le fermier possède :",
-          "options": [
-            "$27$ canards, $19$ lapins et $0$ dromadaire",
-            "$19$ canards, $27$ lapins et $0$ dromadaire",
-            "$27$ canards, $16$ lapins et $3$ dromadaires",
-            "$26$ canards, $19$ lapins et $1$ dromadaire"
-          ],
+          "prompt": "Un fermier possède des canards et des lapins : $20$ têtes et $56$ pattes en tout. Combien a-t-il de lapins ?",
+          "options": ["$8$ lapins","$12$ lapins","$14$ lapins","$10$ lapins"],
           "correctAnswerIndex": 0,
-          "explanation": "$x = 27$ canards, $y = 19$ lapins et $z = 0$ dromadaire, avec $19 \\geq 16$ : la condition sur les lapins est remplie."
+          "explanation": "Avec $x$ canards et $y$ lapins : $x + y = 20$ et $2x + 4y = 56$. En retranchant deux fois la première équation, $2y = 16$, donc $y = 8$ lapins (et $12$ canards)."
         },
         {
           "id": "premiere_d_maths_numerique_l11_systemes_equations_lineaires_p07_q4",

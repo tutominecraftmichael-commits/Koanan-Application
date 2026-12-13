@@ -907,16 +907,11 @@ export const STRUCTURES_ALGEBRIQUES_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'srit_l1_sa_c2_p1_s1',
               type: 'mcq',
               prompt:
-                'Dans un anneau quelconque $(A, +, \\times)$ non nécessairement commutatif, que vaut toujours le développement de $(a + b)^2$ pour $(a,b) \\in A^2$ ?',
-              options: [
-                '$a^2 + ab + ba + b^2$',
-                '$a^2 + 2ab + b^2$',
-                '$a^2 + b^2$',
-                '$a^2 + 2ba + b^2$',
-              ],
+                "Dans un anneau quelconque $(A, +, \\times)$ non nécessairement commutatif, que vaut toujours le produit $(a - b)(a + b)$ pour $(a,b) \\in A^2$ ?",
+              options: ["$a^2 + ab - ba - b^2$","$a^2 - b^2$","$a^2 - ab + ba - b^2$","$a^2 - 2ab - b^2$"],
               correctAnswerIndex: 0,
               explanation:
-                'Par distributivité, $(a+b)(a+b) = a(a+b) + b(a+b) = a^2 + ab + ba + b^2$. On ne peut regrouper $ab + ba$ en $2ab$ que si $a$ et $b$ commutent ($ab = ba$).',
+                "Par distributivité, $(a - b)(a + b) = a(a + b) - b(a + b) = a^2 + ab - ba - b^2$. On ne retrouve $a^2 - b^2$ que si $ab = ba$.",
               hint: 'Appliquez la distributivité sans supposer que $ab = ba$.',
             },
           },
@@ -975,16 +970,11 @@ export const STRUCTURES_ALGEBRIQUES_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'srit_l1_sa_c2_p1_s3',
               type: 'mcq',
               prompt:
-                'Quel est le groupe des éléments inversibles $(\\mathbb{Z}[i])^\\times$ de l’anneau des entiers de Gauss $\\mathbb{Z}[i] = \\{a + ib \\mid (a,b) \\in \\mathbb{Z}^2\\}$ ?',
-              options: [
-                '$\\{1, -1, i, -i\\}$',
-                '$\\{1, -1\\}$',
-                '$\\mathbb{Z}[i] \\setminus \\{0\\}$',
-                '$\\{a + ib \\in \\mathbb{Z}[i] \\mid a^2 + b^2 > 0\\}$',
-              ],
-              correctAnswerIndex: 0,
+                "Lequel de ces entiers de Gauss est inversible dans l’anneau $\\mathbb{Z}[i] = \\{a + ib \\mid (a,b) \\in \\mathbb{Z}^2\\}$ ?",
+              options: ["$1 + i$","$2$","$-i$","$3 - 2i$"],
+              correctAnswerIndex: 2,
               explanation:
-                'Si $(a+ib)(c+id) = 1$, en passant au module au carré on a $(a^2+b^2)(c^2+d^2) = 1$ dans $\\mathbb{N}$, donc $a^2+b^2 = 1$, ce qui donne $(a,b) \\in \\{(\\pm 1, 0), (0, \\pm 1)\\}$, soit $\\{1, -1, i, -i\\}$.',
+                "$a + ib$ est inversible ssi $a^2 + b^2 = 1$. Pour $-i$ : $0^2 + (-1)^2 = 1$, et $(-i) \\times i = 1$. Pour $1 + i$ on trouve $2$, pour $2$ on trouve $4$, pour $3 - 2i$ on trouve $13$.",
               hint: 'Utilisez la multiplicativité de la norme $N(a+ib) = a^2 + b^2 \\in \\mathbb{N}$.',
             },
           },
@@ -2212,16 +2202,11 @@ export const STRUCTURES_ALGEBRIQUES_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'srit_l1_sa_c3_p3_s2',
               type: 'mcq',
               prompt:
-                'Quel est l’ordre de multiplicité du pôle $\\alpha = 2$ pour la fraction rationnelle $F(X) = \\dfrac{X^2 - 4}{(X - 2)^4 (X + 1)}$ ?',
-              options: [
-                'Pôle d’ordre $3$',
-                'Pôle d’ordre $4$',
-                'Pôle d’ordre $2$',
-                'Pôle simple (d’ordre $1$)',
-              ],
+                "Quel est l’ordre de multiplicité du pôle $\\alpha = 3$ pour la fraction rationnelle $F(X) = \\dfrac{X^2 - 9}{(X - 3)^5 (X + 2)}$ ?",
+              options: ["Pôle d’ordre $4$","Pôle d’ordre $5$","Pôle d’ordre $3$","Pôle simple (d’ordre $1$)"],
               correctAnswerIndex: 0,
               explanation:
-                'On met d’abord $F$ sous forme irréductible : comme $X^2 - 4 = (X - 2)(X + 2)$, on simplifie par $X - 2$ pour obtenir $F(X) = \\frac{X + 2}{(X - 2)^3 (X + 1)}$. Comme $2 + 2 = 4 \\neq 0$, $\\alpha = 2$ est un pôle d’ordre $3$.',
+                "$X^2 - 9 = (X - 3)(X + 3)$ : on simplifie par $X - 3$, d’où $F(X) = \\frac{X + 3}{(X - 3)^4 (X + 2)}$. Comme $3 + 3 = 6 \\neq 0$, $\\alpha = 3$ est un pôle d’ordre $4$.",
               hint: 'Factorisez d’abord $X^2 - 4 = (X-2)(X+2)$ et simplifiez par $X - 2$.',
             },
           },

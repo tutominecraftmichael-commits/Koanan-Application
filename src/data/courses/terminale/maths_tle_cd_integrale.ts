@@ -82,10 +82,10 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l10_integrale_p01_q2",
             "type": "fill_words",
-            "prompt": "L'intégrale $I = \\int_0^1 x^2 dx$ vaut ___.",
-            "options": ["$\\frac{1}{3}$","$1$","$3$","$\\frac{1}{2}$"],
+            "prompt": "L'intégrale $I = \\int_1^2 x^3 dx$ vaut ___.",
+            "options": ["$\\frac{15}{4}$","$4$","$\\frac{7}{3}$","$\\frac{1}{4}$"],
             "correctAnswerIndex": 0,
-            "explanation": "$\\left[\\frac{x^3}{3}\\right]_0^1 = \\frac{1}{3} - 0$."
+            "explanation": "$\\left[\\frac{x^4}{4}\\right]_1^2 = \\frac{16}{4} - \\frac{1}{4} = \\frac{15}{4}$."
           }
         },
         {
@@ -212,10 +212,10 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l10_integrale_p01_q2",
           "type": "fill_words",
-          "prompt": "L'intégrale $I = \\int_0^1 x^2 dx$ vaut ___.",
-          "options": ["$\\frac{1}{3}$","$1$","$3$","$\\frac{1}{2}$"],
+          "prompt": "L'intégrale $I = \\int_1^2 x^3 dx$ vaut ___.",
+          "options": ["$\\frac{15}{4}$","$4$","$\\frac{7}{3}$","$\\frac{1}{4}$"],
           "correctAnswerIndex": 0,
-          "explanation": "$\\left[\\frac{x^3}{3}\\right]_0^1 = \\frac{1}{3} - 0$."
+          "explanation": "$\\left[\\frac{x^4}{4}\\right]_1^2 = \\frac{16}{4} - \\frac{1}{4} = \\frac{15}{4}$."
         },
         {
           "id": "terminale_c_maths_numerique_l10_integrale_p01_q3",
@@ -873,15 +873,10 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l10_integrale_p04_q1",
             "type": "mcq",
-            "prompt": "Que vaut $I = \\int_0^1 \\frac{e^x}{1 + e^x}dx$ ?",
-            "options": [
-              "$\\ln\\left(\\frac{1 + e}{2}\\right)$",
-              "$\\ln(1 + e)$",
-              "$\\ln 2$",
-              "$1$"
-            ],
+            "prompt": "Que vaut $I = \\int_0^2 \\frac{2x}{x^2 + 1}dx$ ?",
+            "options": ["$\\ln 5$","$\\ln 4$","$\\frac{4}{5}$","$2$"],
             "correctAnswerIndex": 0,
-            "explanation": "f est de la forme u'/u avec u(x) = 1 + e^x : une primitive est ln(1 + e^x), donc I = ln(1+e) − ln 2 = ln((1+e)/2)."
+            "explanation": "$f = \\frac{u'}{u}$ avec $u(x) = x^2 + 1$ : une primitive est $\\ln(x^2 + 1)$, donc $I = \\ln 5 - \\ln 1 = \\ln 5$."
           }
         },
         {
@@ -1011,15 +1006,10 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l10_integrale_p04_q1",
           "type": "mcq",
-          "prompt": "Que vaut $I = \\int_0^1 \\frac{e^x}{1 + e^x}dx$ ?",
-          "options": [
-            "$\\ln\\left(\\frac{1 + e}{2}\\right)$",
-            "$\\ln(1 + e)$",
-            "$\\ln 2$",
-            "$1$"
-          ],
+          "prompt": "Que vaut $I = \\int_0^2 \\frac{2x}{x^2 + 1}dx$ ?",
+          "options": ["$\\ln 5$","$\\ln 4$","$\\frac{4}{5}$","$2$"],
           "correctAnswerIndex": 0,
-          "explanation": "f est de la forme u'/u avec u(x) = 1 + e^x : une primitive est ln(1 + e^x), donc I = ln(1+e) − ln 2 = ln((1+e)/2)."
+          "explanation": "$f = \\frac{u'}{u}$ avec $u(x) = x^2 + 1$ : une primitive est $\\ln(x^2 + 1)$, donc $I = \\ln 5 - \\ln 1 = \\ln 5$."
         },
         {
           "id": "terminale_c_maths_numerique_l10_integrale_p04_q2",
@@ -1200,15 +1190,10 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l10_integrale_p05_q4",
             "type": "mcq",
-            "prompt": "Unités : $2$ cm sur l'axe des abscisses et $4$ cm sur l'axe des ordonnées. Quelle est, en cm², l'aire limitée par la courbe de $f(x) = -x^2$, l'axe des abscisses et les droites $x = 1$ et $x = 3$ ?",
-            "options": [
-              "$\\frac{208}{3}$ cm²",
-              "$\\frac{26}{3}$ cm²",
-              "$208$ cm²",
-              "$26$ cm²"
-            ],
+            "prompt": "Unités : $3$ cm sur l'axe des abscisses et $2$ cm sur l'axe des ordonnées. Quelle est, en cm², l'aire limitée par la courbe de $f(x) = -x^2$, l'axe des abscisses et les droites $x = 0$ et $x = 2$ ?",
+            "options": ["$16$ cm²","$\\frac{8}{3}$ cm²","$48$ cm²","$6$ cm²"],
             "correctAnswerIndex": 0,
-            "explanation": "L'aire vaut ∫₁³ x² dx = 26/3 u.a. ; l'unité d'aire est 2×4 = 8 cm², donc A = (26/3)×8 = 208/3 cm²."
+            "explanation": "$f$ est négative : l'aire vaut $\\int_0^2 x^2 dx = \\left[\\frac{x^3}{3}\\right]_0^2 = \\frac{8}{3}$ u.a. L'unité d'aire vaut $3 \\times 2 = 6$ cm², donc $\\mathcal{A} = \\frac{8}{3} \\times 6 = 16$ cm²."
           }
         },
         {
@@ -1238,15 +1223,10 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
           "exercise": {
             "id": "terminale_c_maths_numerique_l10_integrale_p05_q6",
             "type": "mcq",
-            "prompt": "La partie parabolique de la terrasse est délimitée par la parabole $y = -x^2 + 4$ et le segment $[AB]$ avec $A(-2 ; 0)$ et $B(2 ; 0)$. Comment s'écrit son aire $A_1$ ?",
-            "options": [
-              "$A_1 = \\int_{-2}^2 (-x^2 + 4)dx$",
-              "$A_1 = \\int_0^2 (-x^2 + 4)dx$",
-              "$A_1 = \\int_{-2}^2 (x^2 - 4)dx$",
-              "$A_1 = 2\\int_{-2}^2 (-x^2 + 4)dx$"
-            ],
+            "prompt": "Une partie d'un jardin est délimitée par la parabole $y = -x^2 + 9$ et le segment $[AB]$ avec $A(-3 ; 0)$ et $B(3 ; 0)$. Comment s'écrit son aire $A_1$, en unités d'aire ?",
+            "options": ["$A_1 = \\int_{-3}^3 (-x^2 + 9)dx$","$A_1 = \\int_0^3 (-x^2 + 9)dx$","$A_1 = \\int_{-3}^3 (x^2 - 9)dx$","$A_1 = 2\\int_{-3}^3 (-x^2 + 9)dx$"],
             "correctAnswerIndex": 0,
-            "explanation": "L'aire sous la parabole entre x = −2 et x = 2 est A₁ = ∫_{−2}² (−x²+4)dx."
+            "explanation": "Entre $x = -3$ et $x = 3$, la parabole est au-dessus de l'axe ($-x^2 + 9 \\geq 0$) : l'aire est $\\int_{-3}^3 (-x^2 + 9)dx$ (elle vaut $36$ u.a.)."
           }
         },
         {
@@ -1315,15 +1295,10 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l10_integrale_p05_q4",
           "type": "mcq",
-          "prompt": "Unités : $2$ cm sur l'axe des abscisses et $4$ cm sur l'axe des ordonnées. Quelle est, en cm², l'aire limitée par la courbe de $f(x) = -x^2$, l'axe des abscisses et les droites $x = 1$ et $x = 3$ ?",
-          "options": [
-            "$\\frac{208}{3}$ cm²",
-            "$\\frac{26}{3}$ cm²",
-            "$208$ cm²",
-            "$26$ cm²"
-          ],
+          "prompt": "Unités : $3$ cm sur l'axe des abscisses et $2$ cm sur l'axe des ordonnées. Quelle est, en cm², l'aire limitée par la courbe de $f(x) = -x^2$, l'axe des abscisses et les droites $x = 0$ et $x = 2$ ?",
+          "options": ["$16$ cm²","$\\frac{8}{3}$ cm²","$48$ cm²","$6$ cm²"],
           "correctAnswerIndex": 0,
-          "explanation": "L'aire vaut ∫₁³ x² dx = 26/3 u.a. ; l'unité d'aire est 2×4 = 8 cm², donc A = (26/3)×8 = 208/3 cm²."
+          "explanation": "$f$ est négative : l'aire vaut $\\int_0^2 x^2 dx = \\left[\\frac{x^3}{3}\\right]_0^2 = \\frac{8}{3}$ u.a. L'unité d'aire vaut $3 \\times 2 = 6$ cm², donc $\\mathcal{A} = \\frac{8}{3} \\times 6 = 16$ cm²."
         },
         {
           "id": "terminale_c_maths_numerique_l10_integrale_p05_q5",
@@ -1336,15 +1311,10 @@ export const MATHS_TLE_CD_L10_INTEGRALE: CurriculumChapter = {
         {
           "id": "terminale_c_maths_numerique_l10_integrale_p05_q6",
           "type": "mcq",
-          "prompt": "La partie parabolique de la terrasse est délimitée par la parabole $y = -x^2 + 4$ et le segment $[AB]$ avec $A(-2 ; 0)$ et $B(2 ; 0)$. Comment s'écrit son aire $A_1$ ?",
-          "options": [
-            "$A_1 = \\int_{-2}^2 (-x^2 + 4)dx$",
-            "$A_1 = \\int_0^2 (-x^2 + 4)dx$",
-            "$A_1 = \\int_{-2}^2 (x^2 - 4)dx$",
-            "$A_1 = 2\\int_{-2}^2 (-x^2 + 4)dx$"
-          ],
+          "prompt": "Une partie d'un jardin est délimitée par la parabole $y = -x^2 + 9$ et le segment $[AB]$ avec $A(-3 ; 0)$ et $B(3 ; 0)$. Comment s'écrit son aire $A_1$, en unités d'aire ?",
+          "options": ["$A_1 = \\int_{-3}^3 (-x^2 + 9)dx$","$A_1 = \\int_0^3 (-x^2 + 9)dx$","$A_1 = \\int_{-3}^3 (x^2 - 9)dx$","$A_1 = 2\\int_{-3}^3 (-x^2 + 9)dx$"],
           "correctAnswerIndex": 0,
-          "explanation": "L'aire sous la parabole entre x = −2 et x = 2 est A₁ = ∫_{−2}² (−x²+4)dx."
+          "explanation": "Entre $x = -3$ et $x = 3$, la parabole est au-dessus de l'axe ($-x^2 + 9 \\geq 0$) : l'aire est $\\int_{-3}^3 (-x^2 + 9)dx$ (elle vaut $36$ u.a.)."
         },
         {
           "id": "terminale_c_maths_numerique_l10_integrale_p05_relier",
