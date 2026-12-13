@@ -13,6 +13,7 @@ import { PROGRAM_COUNTRY } from '../../../lib/country';
 import { setCurriculumCountry } from '../../../lib/curriculum/subjectVisibility';
 import type { CurriculumGradeLevel } from '../../../lib/curriculum/types';
 import type { UserAccount } from '../../../types';
+import { useTheme } from '../../../context/ThemeContext';
 import { ClassStep } from './ClassStep';
 import { fetchDiagnostic } from './diagnostic';
 import { EdtStep } from './EdtStep';
@@ -47,6 +48,17 @@ export const BurnoutOnboarding: React.FC<BurnoutOnboardingProps> = ({ onOpenLogi
   const [grade, setGrade] = useState<CurriculumGradeLevel | null>(null);
   const [country, setCountry] = useState(PROGRAM_COUNTRY);
   const [diag, setDiag] = useState<{ key: string; causes: string[] | null; loading: boolean } | null>(null);
+  const { setTheme } = useTheme();
+
+  // Barre du haut du téléphone bleu ciel pendant l'accueil (comme le fond), couleur de l'appli ensuite
+  useEffect(() => {
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta && !document.getElementById('konan-splash')) meta.setAttribute('content', '#DCEBFF');
+    return () => {
+      const app = meta?.getAttribute('data-app-color');
+      if (meta && app && !document.getElementById('konan-splash')) meta.setAttribute('content', app);
+    };
+  }, []);
 
   const loads = useMemo(() => weekLoads(week), [week]);
   const schoolHours = useMemo(() => heavyDaysSchoolHours(loads), [loads]);
@@ -97,6 +109,9 @@ export const BurnoutOnboarding: React.FC<BurnoutOnboardingProps> = ({ onOpenLogi
     if (!plan || !grade) return;
     const payload = await buildOnboardingPayload({ week, grade, country, plan, studentName: profile.name });
     try { sessionStorage.setItem(PENDING_ONBOARDING_PAYLOAD_KEY, JSON.stringify(payload)); } catch { /* stockage indisponible */ }
+    // Fondateur, 2026-12-13 : après l'accueil bleu ciel, l'appli s'ouvre en mode jour (passage doux) ;
+    // l'élève peut repasser en mode nuit dans son profil. Seulement pour un compte créé ici.
+    setTheme('light');
     // Même ordre que l'ancien accueil : l'appli lit d'abord le parcours enregistré, puis l'applique
     onLoginSuccess(profile);
     onComplete(payload);
