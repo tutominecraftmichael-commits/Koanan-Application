@@ -1559,16 +1559,11 @@ export const PDE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_pde_c2_p3_s5',
               type: 'mcq',
               prompt:
-                'Des trous minoritaires sont injectés en $x = 0$ avec un excès $\\Delta p(0)$ dans un barreau de type N semi-infini ($x \\ge 0$) de longueur de diffusion $L_p$. Quelle est l’expression du profil stationnaire $\\Delta p(x)$ ?',
-              options: [
-                '$\\Delta p(x) = \\Delta p(0)\\,\\exp\\left(-\\frac{x}{L_p}\\right)$',
-                '$\\Delta p(x) = \\Delta p(0)\\,\\exp\\left(+\\frac{x}{L_p}\\right)$',
-                '$\\Delta p(x) = \\Delta p(0)\\left(1 - \\frac{x}{L_p}\\right)$',
-                '$\\Delta p(x) = \\frac{\\Delta p(0)}{1 + (x/L_p)^2}$',
-              ],
+                "Dans un barreau de type N semi-infini, l’excès de trous injectés suit $\\Delta p(x) = \\Delta p(0)\\,\\exp\\left(-\\frac{x}{L_p}\\right)$. À quelle distance $x$ l’excès a-t-il diminué de moitié ?",
+              options: ["$x = L_p \\ln 2 \\approx 0{,}69\\,L_p$","$x = \\frac{L_p}{2}$","$x = L_p$","$x = 2L_p$"],
               correctAnswerIndex: 0,
               explanation:
-                'La solution générale de $\\frac{d^2(\\Delta p)}{dx^2} - \\frac{\\Delta p}{L_p^2} = 0$ est $A e^{-x/L_p} + B e^{+x/L_p}$. La condition physique $\\Delta p(+\\infty) = 0$ impose $B = 0$, et la condition en $x=0$ donne $A = \\Delta p(0)$.',
+                "On veut $\\exp\\left(-\\frac{x}{L_p}\\right) = \\frac{1}{2}$, soit $\\frac{x}{L_p} = \\ln 2$, donc $x = L_p \\ln 2 \\approx 0{,}69\\,L_p$. En $x = L_p$, il ne reste qu’environ 37 %.",
               hint: 'La concentration en excès doit rester bornée et tendre vers $0$ quand $x \\to +\\infty$.',
             },
           },
@@ -1785,16 +1780,11 @@ export const PDE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_pde_c3_p1_s3',
               type: 'mcq',
               prompt:
-                'Quelle est l’expression de la barrière de potentiel interne $V_0$ (potentiel de diffusion) d’une jonction PN à l’équilibre thermodynamique ?',
-              options: [
-                '$V_0 = U_T \\ln\\left(\\frac{N_A N_D}{n_i^2}\\right)$',
-                '$V_0 = U_T \\ln\\left(\\frac{N_A + N_D}{n_i}\\right)$',
-                '$V_0 = \\frac{q}{2\\varepsilon_s}(N_A + N_D)$',
-                '$V_0 = U_T \\exp\\left(\\frac{N_A N_D}{n_i^2}\\right)$',
-              ],
+                "Pour une jonction PN à l’équilibre, on donne $U_T = 26\\text{ mV}$ et $\\frac{N_A N_D}{n_i^2} = 10^{12}$ (avec $\\ln 10 \\approx 2{,}3$). Que vaut la barrière de potentiel $V_0 = U_T \\ln\\left(\\frac{N_A N_D}{n_i^2}\\right)$ ?",
+              options: ["$0{,}72\\text{ V}$","$0{,}31\\text{ V}$","$0{,}026\\text{ V}$","$27{,}6\\text{ V}$"],
               correctAnswerIndex: 0,
               explanation:
-                'L’intégration de $J_p = 0$ entre la zone P ($p_{P0} = N_A$) et la zone N ($p_{N0} = n_i^2 / N_D$) donne $V_0 = V_N - V_P = U_T \\ln(p_{P0}/p_{N0}) = U_T \\ln\\left(\\frac{N_A N_D}{n_i^2}\\right)$.',
+                "$\\ln(10^{12}) = 12 \\times 2{,}3 = 27{,}6$, donc $V_0 = 0{,}026 \\times 27{,}6 \\approx 0{,}72\\text{ V}$ (un ordre de grandeur typique du silicium).",
               hint: 'C’est le produit du potentiel thermique $U_T$ par le logarithme népérien de $\\frac{N_A N_D}{n_i^2}$.',
             },
           },
@@ -2062,16 +2052,11 @@ export const PDE_SRIT_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_srit_l1_pde_c3_p2_s3',
               type: 'mcq',
               prompt:
-                'De combien faut-il augmenter la tension directe $V$ aux bornes d’une jonction PN idéale ($\\eta = 1$) à $T = 300\\text{ K}$ ($U_T = 26\\text{ mV}$) pour multiplier son courant direct $I$ par un facteur $10$ ? On donne $\\ln(10) \\approx 2{,}3$.',
-              options: [
-                '$\\Delta V = U_T \\ln(10) \\approx 60\\text{ mV}$',
-                '$\\Delta V = 10 \\times U_T = 260\\text{ mV}$',
-                '$\\Delta V = 0{,}7\\text{ V}$',
-                '$\\Delta V = 26\\text{ mV}$',
-              ],
+                "De combien faut-il augmenter la tension directe $V$ aux bornes d’une jonction PN idéale ($\\eta = 1$) à $T = 300\\text{ K}$ ($U_T = 26\\text{ mV}$) pour multiplier son courant direct $I$ par un facteur $100$ ? On donne $\\ln(100) \\approx 4{,}6$.",
+              options: ["$\\Delta V = U_T \\ln(100) \\approx 120\\text{ mV}$","$\\Delta V = 100 \\times U_T = 2\\,600\\text{ mV}$","$\\Delta V = U_T \\ln(10) \\approx 60\\text{ mV}$","$\\Delta V = 26\\text{ mV}$"],
               correctAnswerIndex: 0,
               explanation:
-                'En polarisation directe, $I \\approx I_s e^{V/U_T}$. Pour avoir $\\frac{I_2}{I_1} = e^{(V_2 - V_1)/U_T} = 10$, il faut $\\Delta V = V_2 - V_1 = U_T \\ln(10) \\approx 26\\text{ mV} \\times 2{,}3 \\approx 60\\text{ mV}$.',
+                "$\\frac{I_2}{I_1} = e^{\\Delta V/U_T} = 100$ donne $\\Delta V = U_T \\ln(100) \\approx 26\\text{ mV} \\times 4{,}6 \\approx 120\\text{ mV}$ : deux fois le pas de 60 mV qui multiplie par 10.",
               hint: 'Résous $e^{\\Delta V / U_T} = 10$.',
             },
           },

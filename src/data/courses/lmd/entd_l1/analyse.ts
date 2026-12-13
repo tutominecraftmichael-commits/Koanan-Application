@@ -825,11 +825,11 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_entd_l1_analyse_ch1_p3_q6',
               type: 'mcq',
               prompt:
-                'Que vaut $E(-4{,}1) + E(4{,}1) + E(-3) + E(3)$ ?',
-              options: ['$0$', '$-1$', '$-2$', '$1$'],
-              correctAnswerIndex: 1,
+                "Que vaut $E(-7{,}25) + E(7{,}25) + E(-6)$ ?",
+              options: ["$-7$","$-6$","$-8$","$-1$"],
+              correctAnswerIndex: 0,
               explanation:
-                'Comme $4{,}1 \\notin \\mathbb{Z}$, $E(-4{,}1) = -5$ et $E(4{,}1) = 4$, donc $E(-4{,}1) + E(4{,}1) = -1$. Comme $3 \\in \\mathbb{Z}$, $E(-3) + E(3) = -3 + 3 = 0$. La somme totale vaut $-1 + 0 = -1$.',
+                "$7{,}25 \\notin \\mathbb{Z}$ : $E(-7{,}25) = -8$ et $E(7{,}25) = 7$, leur somme vaut $-1$. Comme $-6 \\in \\mathbb{Z}$, $E(-6) = -6$. Total : $-1 - 6 = -7$.",
             },
           },
           {
@@ -1281,16 +1281,11 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_entd_l1_analyse_ch2_p2_q3',
               type: 'mcq',
               prompt:
-                'Pour $u_n = \\sum_{k=0}^n \\frac{1}{k!}$ et $v_n = u_n + \\frac{1}{n!}$, que vaut $v_{n+1} - v_n$ ?',
-              options: [
-                '$\\frac{1}{(n+1)!}$',
-                '$\\frac{1 - n}{(n+1)!}$',
-                '$-\\frac{1}{(n+1)!}$',
-                '$\\frac{n - 1}{(n+1)!}$',
-              ],
-              correctAnswerIndex: 1,
+                "Pour $u_n = \\sum_{k=0}^n \\frac{1}{k!}$ et $w_n = u_n + \\frac{1}{n \\cdot n!}$ ($n \\geqslant 1$), que vaut $w_{n+1} - w_n$ ?",
+              options: ["$-\\frac{1}{n(n+1)(n+1)!}$","$\\frac{1 - n}{(n+1)!}$","$\\frac{1}{(n+1)!}$","$\\frac{1}{n(n+1)(n+1)!}$"],
+              correctAnswerIndex: 0,
               explanation:
-                '$v_{n+1} - v_n = (u_{n+1} - u_n) + \\frac{1}{(n+1)!} - \\frac{1}{n!} = \\frac{1}{(n+1)!} + \\frac{1}{(n+1)!} - \\frac{n+1}{(n+1)!} = \\frac{2 - n - 1}{(n+1)!} = \\frac{1 - n}{(n+1)!} \\leqslant 0$ pour $n \\geqslant 1$.',
+                "$w_{n+1} - w_n = \\frac{1}{(n+1)!} + \\frac{1}{(n+1)(n+1)!} - \\frac{1}{n \\cdot n!}$. Au dénominateur commun $n(n+1)(n+1)!$, avec $\\frac{1}{n \\cdot n!} = \\frac{(n+1)^2}{n(n+1)(n+1)!}$ : numérateur $n(n+1) + n - (n+1)^2 = -1$. Donc $w_{n+1} - w_n = -\\frac{1}{n(n+1)(n+1)!} < 0$ : $(w_n)$ décroît.",
             },
           },
           {
@@ -1950,16 +1945,11 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_entd_l1_analyse_ch3_p1_q6',
               type: 'mcq',
               prompt:
-                'Pour démontrer par la définition $(\\varepsilon, \\eta)$ que $\\lim_{x \\to 0^+} \\sqrt{x} = 0$, quel choix de $\\eta_\\varepsilon > 0$ garantit $0 < x < \\eta_\\varepsilon \\implies \\sqrt{x} < \\varepsilon$ pour tout $\\varepsilon > 0$ ?',
-              options: [
-                '$\\eta_\\varepsilon = \\varepsilon$',
-                '$\\eta_\\varepsilon = \\sqrt{\\varepsilon}$',
-                '$\\eta_\\varepsilon = \\varepsilon^2$',
-                '$\\eta_\\varepsilon = 2\\varepsilon$',
-              ],
+                "Pour démontrer par la définition $(\\varepsilon, \\eta)$ que $\\lim_{x \\to 0^+} \\sqrt[3]{x} = 0$, quel choix de $\\eta_\\varepsilon > 0$ garantit $0 < x < \\eta_\\varepsilon \\implies \\sqrt[3]{x} < \\varepsilon$ pour tout $\\varepsilon > 0$ ?",
+              options: ["$\\eta_\\varepsilon = \\varepsilon$","$\\eta_\\varepsilon = \\sqrt[3]{\\varepsilon}$","$\\eta_\\varepsilon = \\varepsilon^3$","$\\eta_\\varepsilon = 3\\varepsilon$"],
               correctAnswerIndex: 2,
               explanation:
-                'Si $0 < x < \\varepsilon^2$, alors par croissance stricte de la racine carrée sur $\\mathbb{R}_+$, $\\sqrt{x} < \\sqrt{\\varepsilon^2} = \\varepsilon$. Attention : pour $\\varepsilon = 0{,}01$, $\\eta = \\varepsilon$ ne suffirait pas car $\\sqrt{0{,}009} \\approx 0{,}095 > 0{,}01$ !',
+                "Si $0 < x < \\varepsilon^3$, la racine cubique étant strictement croissante, $\\sqrt[3]{x} < \\sqrt[3]{\\varepsilon^3} = \\varepsilon$. Avec $\\eta = \\varepsilon$ et $\\varepsilon = 0{,}001$, on aurait $\\sqrt[3]{0{,}0009} \\approx 0{,}097 > 0{,}001$.",
             },
           },
         ],
@@ -3792,16 +3782,11 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_entd_l1_analyse_ch5_p2_q1',
               type: 'mcq',
               prompt:
-                'Quel est l’ensemble image (valeurs prises) de la fonction $\\arccos$ définie sur $[-1, 1]$ ?',
-              options: [
-                '$\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$',
-                '$[0, \\pi]$',
-                '$\\left]-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right[$',
-                '$[-1, 1]$',
-              ],
+                "Que vaut $\\arccos\\left(-\\frac{1}{2}\\right)$ ?",
+              options: ["$-\\frac{\\pi}{3}$","$\\frac{2\\pi}{3}$","$\\frac{\\pi}{3}$","$-\\frac{2\\pi}{3}$"],
               correctAnswerIndex: 1,
               explanation:
-                'La fonction $\\cos$ réalise une bijection strictement décroissante de $[0, \\pi]$ sur $[-1, 1]$, donc sa réciproque $\\arccos$ envoie $[-1, 1]$ bijectivement sur $[0, \\pi]$.',
+                "$\\arccos$ prend ses valeurs dans $[0, \\pi]$ : on cherche $\\theta \\in [0, \\pi]$ avec $\\cos\\theta = -\\frac{1}{2}$, soit $\\theta = \\frac{2\\pi}{3}$. Les valeurs négatives sont exclues.",
             },
           },
           {
@@ -3936,16 +3921,11 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_entd_l1_analyse_ch5_p2_q5',
               type: 'mcq',
               prompt:
-                'Pour $x = -2$, quelle est la valeur exacte de $\\arctan(x) + \\arctan\\left(\\frac{1}{x}\\right)$ ?',
-              options: [
-                '$\\frac{\\pi}{2}$',
-                '$-\\frac{\\pi}{2}$',
-                '$0$',
-                '$\\pi$',
-              ],
-              correctAnswerIndex: 1,
+                "Quelle est la valeur exacte de $\\sin\\left(\\arccos \\frac{3}{5}\\right)$ ?",
+              options: ["$\\frac{4}{5}$","$-\\frac{4}{5}$","$\\frac{3}{5}$","$\\frac{16}{25}$"],
+              correctAnswerIndex: 0,
               explanation:
-                'La fonction $h(x) = \\arctan(x) + \\arctan(1/x)$ a une dérivée nulle sur $]-\\infty, 0[$ et sur $]0, +\\infty[$, donc elle est constante sur chacun de ces deux intervalles. Comme $x = -2 < 0$, $h(-2) = h(-1) = \\arctan(-1) + \\arctan(-1) = -\\frac{\\pi}{4} - \\frac{\\pi}{4} = -\\frac{\\pi}{2}$.',
+                "$\\arccos \\frac{3}{5} \\in [0, \\pi]$, où $\\sin \\geqslant 0$ : $\\sin(\\arccos x) = \\sqrt{1 - x^2} = \\sqrt{1 - \\frac{9}{25}} = \\sqrt{\\frac{16}{25}} = \\frac{4}{5}$.",
             },
           },
           {
@@ -4261,16 +4241,11 @@ export const ANALYSE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_entd_l1_analyse_ch5_p3_q6',
               type: 'mcq',
               prompt:
-                'Quelle est la dérivée de la fonction $f(x) = \\operatorname{argth}(x) = \\frac{1}{2}\\ln\\left(\\frac{1 + x}{1 - x}\\right)$ sur $]-1, 1[$ ?',
-              options: [
-                '$\\frac{1}{1 + x^2}$',
-                '$\\frac{1}{1 - x^2}$',
-                '$\\frac{1}{\\sqrt{1 - x^2}}$',
-                '$\\frac{2}{1 - x^2}$',
-              ],
-              correctAnswerIndex: 1,
+                "Quelle est la dérivée de la fonction $f(x) = \\operatorname{argth}(2x)$ sur $\\left]-\\frac{1}{2}, \\frac{1}{2}\\right[$ ?",
+              options: ["$\\frac{2}{1 - 4x^2}$","$\\frac{1}{1 - 4x^2}$","$\\frac{2}{1 - 2x^2}$","$\\frac{2}{\\sqrt{1 - 4x^2}}$"],
+              correctAnswerIndex: 0,
               explanation:
-                'En écrivant $f(x) = \\frac{1}{2}[\\ln(1 + x) - \\ln(1 - x)]$, on dérive : $f’(x) = \\frac{1}{2}\\left(\\frac{1}{1 + x} - \\frac{-1}{1 - x}\\right) = \\frac{1}{2}\\left(\\frac{(1 - x) + (1 + x)}{1 - x^2}\\right) = \\frac{1}{1 - x^2}$.',
+                "$(\\operatorname{argth} u)' = \\frac{u'}{1 - u^2}$ avec $u = 2x$, $u' = 2$ : $f'(x) = \\frac{2}{1 - (2x)^2} = \\frac{2}{1 - 4x^2}$.",
             },
           },
         ],

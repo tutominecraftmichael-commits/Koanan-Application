@@ -1118,11 +1118,11 @@ export const ASSURANCE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_entd_l1_assurance_ch2_p2_q4',
               type: 'mcq',
               prompt:
-                'Pour K ~ Poisson(λ = 2) modélisant des catastrophes annuelles (e⁻² ≈ 0,1353), quelle est la probabilité qu’au moins 3 sinistres majeurs surviennent dans l’année ?',
-              options: ['13,53 %', '27,07 %', '32,33 %', '67,67 %'],
+                "Pour K ~ Poisson(λ = 1) modélisant des sinistres annuels (e⁻¹ ≈ 0,3679), quelle est la probabilité qu’au moins 2 sinistres surviennent dans l’année ?",
+              options: ["36,79 %","73,58 %","26,42 %","8,03 %"],
               correctAnswerIndex: 2,
               explanation:
-                'P(K ≤ 2) = e⁻²(1 + 2 + 2²/2) = 5e⁻² ≈ 0,6767. Donc P(K ≥ 3) = 1 − 0,6767 = 0,3233 soit 32,33 %.',
+                "P(K ≤ 1) = P(0) + P(1) = e⁻¹ + 1 × e⁻¹ = 2e⁻¹ ≈ 0,7358. Donc P(K ≥ 2) = 1 − 0,7358 = 0,2642, soit 26,42 %.",
             },
           },
           {

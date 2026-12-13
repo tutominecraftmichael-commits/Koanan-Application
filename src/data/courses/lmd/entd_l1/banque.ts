@@ -1408,16 +1408,11 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_entd_l1_banque_ch2_p3_q3',
               type: 'mcq',
               prompt:
-                'Une banque accorde 200 milliards FCFA de crédits à 8 % et collecte 150 milliards FCFA de dépôts rémunérés à 3 %. Quelle est sa marge d’intermédiation ?',
-              options: [
-                '5 milliards FCFA',
-                '10 milliards FCFA',
-                '11,5 milliards FCFA',
-                '20,5 milliards FCFA',
-              ],
-              correctAnswerIndex: 2,
+                "Une banque accorde 300 milliards FCFA de crédits à 9 % et collecte 240 milliards FCFA de dépôts rémunérés à 2,5 %. Quelle est sa marge d’intermédiation ?",
+              options: ["19,5 milliards FCFA","21 milliards FCFA","27 milliards FCFA","33 milliards FCFA"],
+              correctAnswerIndex: 1,
               explanation:
-                'Produits d’intérêts = 200 × 8 % = 16 Md. Charges d’intérêts = 150 × 3 % = 4,5 Md. Marge = 16 − 4,5 = 11,5 milliards FCFA.',
+                "Produits d’intérêts = 300 × 9 % = 27 Md. Charges d’intérêts = 240 × 2,5 % = 6 Md. Marge = 27 − 6 = 21 milliards FCFA. (6,5 % × 300 = 19,5 serait faux : les volumes diffèrent.)",
             },
           },
           {
@@ -1511,16 +1506,11 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_entd_l1_banque_ch2_p3_q6',
               type: 'mcq',
               prompt:
-                'Une banque possède 850 milliards FCFA de dépôts et 680 milliards FCFA de crédits. Quel volume de crédits supplémentaires doit-elle accorder (à dépôts inchangés) pour porter son taux d’intermédiation à 90 % ?',
-              options: [
-                '42,5 milliards FCFA',
-                '85 milliards FCFA',
-                '170 milliards FCFA',
-                '765 milliards FCFA',
-              ],
+                "Une banque possède 600 milliards FCFA de dépôts et 450 milliards FCFA de crédits. Quel volume de crédits supplémentaires doit-elle accorder (à dépôts inchangés) pour porter son taux d’intermédiation à 85 % ?",
+              options: ["30 milliards FCFA","60 milliards FCFA","90 milliards FCFA","510 milliards FCFA"],
               correctAnswerIndex: 1,
               explanation:
-                'Volume cible à 90 % = 850 × 0,90 = 765 milliards FCFA. Supplément nécessaire = 765 − 680 = 85 milliards FCFA.',
+                "Volume cible = 600 × 0,85 = 510 milliards FCFA. Supplément = 510 − 450 = 60 milliards FCFA (le taux actuel est 450/600 = 75 %).",
             },
           },
         ],
@@ -1588,11 +1578,11 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_entd_l1_banque_ch2_p4_q1',
               type: 'mcq',
               prompt:
-                'Une banque réalise un résultat net de 20 milliards FCFA avec un total d’actif de 600 milliards FCFA. Quel est son ROA ?',
-              options: ['1,20 %', '3,33 %', '12,00 %', '30,00 %'],
+                "Une banque réalise un résultat net de 9 milliards FCFA avec un total d’actif de 450 milliards FCFA. Quel est son ROA ?",
+              options: ["0,50 %","2,00 %","5,00 %","20,00 %"],
               correctAnswerIndex: 1,
               explanation:
-                'ROA = (20 / 600) × 100 = 1/30 × 100 ≈ 3,33 %.',
+                "ROA = (9 / 450) × 100 = 0,02 × 100 = 2,00 % : une rentabilité solide pour une banque.",
             },
           },
           {
@@ -2210,11 +2200,11 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_entd_l1_banque_ch3_p2_q5',
               type: 'mcq',
               prompt:
-                'Une banque accorde un prêt de 10 000 000 FCFA et détient 1 000 000 FCFA de réserves (Actif = 11 000 000 FCFA). Au Passif, elle a 800 000 FCFA de capital, 7 000 000 FCFA d’emprunt interbancaire et 1 200 000 FCFA d’emprunt obligataire. Quel complément de ressource manque-t-il pour équilibrer le bilan ?',
-              options: ['500 000 FCFA', '1 000 000 FCFA', '2 000 000 FCFA', '3 000 000 FCFA'],
-              correctAnswerIndex: 2,
+                "Une banque accorde un prêt de 15 000 000 FCFA et détient 2 000 000 FCFA de réserves. Au Passif, elle a 1 500 000 FCFA de capital, 9 000 000 FCFA d’emprunt interbancaire et 3 500 000 FCFA d’emprunt obligataire. Quel complément de ressource manque-t-il pour équilibrer le bilan ?",
+              options: ["2 000 000 FCFA","3 000 000 FCFA","3 500 000 FCFA","1 500 000 FCFA"],
+              correctAnswerIndex: 1,
               explanation:
-                'Actif total = 10 000 000 + 1 000 000 = 11 000 000 FCFA. Passif recensé = 800 000 + 7 000 000 + 1 200 000 = 9 000 000 FCFA. Il manque 2 000 000 FCFA.',
+                "Actif total = 15 000 000 + 2 000 000 = 17 000 000 FCFA. Passif recensé = 1 500 000 + 9 000 000 + 3 500 000 = 14 000 000 FCFA. Il manque 3 000 000 FCFA.",
             },
           },
           {
@@ -2410,16 +2400,11 @@ export const BANQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_entd_l1_banque_ch3_p3_q3',
               type: 'mcq',
               prompt:
-                'Une banque de l’UMOA affiche 200 milliards FCFA d’actifs pondérés par les risques (RWA). Quel est le montant minimal de fonds propres réglementaires qu’elle doit détenir pour respecter la norme de solvabilité de 11,5 % ?',
-              options: [
-                '11,5 milliards FCFA',
-                '20 milliards FCFA',
-                '23 milliards FCFA',
-                '40 milliards FCFA',
-              ],
+                "Une banque de l’UMOA affiche 340 milliards FCFA d’actifs pondérés par les risques (RWA). Quel est le montant minimal de fonds propres réglementaires qu’elle doit détenir pour respecter la norme de solvabilité de 11,5 % ?",
+              options: ["11,5 milliards FCFA","34 milliards FCFA","39,1 milliards FCFA","340 milliards FCFA"],
               correctAnswerIndex: 2,
               explanation:
-                '200 milliards × 11,5 % = 23 milliards FCFA de fonds propres réglementaires minimums.',
+                "340 milliards × 11,5 % = 340 × 0,115 = 39,1 milliards FCFA de fonds propres réglementaires minimums.",
             },
           },
           {

@@ -1554,16 +1554,11 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch3_p1_q2',
               type: 'mcq',
-              prompt: 'Quel mode de service **LLC (IEEE 802.2)** fonctionne en mode **non connecté avec acquittement de trame**, spécialement conçu pour les réseaux industriels ?',
-              options: [
-                'LLC1',
-                'LLC2',
-                'LLC3',
-                'CSMA/CD',
-              ],
+              prompt: "Dans la norme IEEE 802.2, comment fonctionne le service LLC de type 3, utilisé par les réseaux industriels ?",
+              options: ["En mode non connecté, sans acquittement","En mode connecté, avec acquittement et contrôle de flux","En mode non connecté, avec acquittement de trame","Par accès aléatoire avec détection de collision"],
               correctAnswerIndex: 2,
               explanation:
-                '`LLC1` est non connecté sans acquittement ; `LLC2` est connecté avec acquittement et contrôle de flux ; `LLC3` est non connecté avec acquittement de trame, créé pour les réseaux industriels.',
+                "LLC1 : non connecté sans acquittement ; LLC2 : connecté avec acquittement, séquence et flux ; LLC3 : non connecté avec acquittement de trame, pour confirmer un ordre sans établir de session. La détection de collision relève de la sous-couche MAC (CSMA/CD).",
             },
           },
           {
@@ -2056,16 +2051,11 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch3_p3_q4',
               type: 'mcq',
-              prompt: 'Quelle norme IEEE définit l’étiquetage (*tagging*) de 4 octets permettant de faire transiter plusieurs VLANs simultanément sur un lien **Trunk** entre deux switches ?',
-              options: [
-                'IEEE 802.3',
-                'IEEE 802.11',
-                'IEEE 802.1Q',
-                'IEEE 802.5',
-              ],
-              correctAnswerIndex: 2,
+              prompt: "Une trame Ethernet de 1 400 octets part d’un port Access et passe sur un lien Trunk IEEE 802.1Q. Quelle est sa taille sur le lien Trunk ?",
+              options: ["1 404 octets","1 400 octets","1 412 octets","1 522 octets"],
+              correctAnswerIndex: 0,
               explanation:
-                'La norme **IEEE 802.1Q** insère un marqueur de 4 octets (incluant l’identifiant VLAN sur 12 bits) dans les trames Ethernet circulant sur un lien Trunk inter-switches.',
+                "Sur le Trunk, le switch insère l’étiquette 802.1Q de 4 octets : 1 400 + 4 = 1 404 octets. Le switch d’arrivée la retire avant de livrer la trame au port Access. 1 522 octets est seulement la taille maximale.",
             },
           },
           {
@@ -2584,16 +2574,11 @@ export const RESEAUX_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             exercise: {
               id: 'lmd_entd_l1_reseaux_ch4_p2_q5',
               type: 'mcq',
-              prompt: 'Dans le sous-réseau **`172.16.16.0/20`** (`255.255.240.0`), quelle est l’**adresse de broadcast** exacte ?',
-              options: [
-                '172.16.16.255',
-                '172.16.31.255',
-                '172.16.32.0',
-                '172.16.255.255',
-              ],
+              prompt: "Dans le sous-réseau **`10.20.64.0/19`** (`255.255.224.0`), quelle est l’**adresse de broadcast** exacte ?",
+              options: ["10.20.64.255","10.20.95.255","10.20.96.0","10.20.255.255"],
               correctAnswerIndex: 1,
               explanation:
-                'Sur le 3e octet (`240`), le pas vaut $256 - 240 = 16$. Le sous-réseau courant commence à `172.16.16.0`, le suivant commence à `172.16.32.0`. L’adresse juste avant est **`172.16.31.255`** (broadcast).',
+                "Sur le 3e octet (`224`), le pas vaut $256 - 224 = 32$. Le sous-réseau commence à `10.20.64.0`, le suivant à `10.20.96.0` : l’adresse juste avant, **`10.20.95.255`**, est le broadcast.",
             },
           },
           {

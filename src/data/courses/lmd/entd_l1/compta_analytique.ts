@@ -803,16 +803,11 @@ export const COMPTA_ANALYTIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
               id: 'lmd_entd_l1_compta_analytique_ch2_p1_q2',
               type: 'mcq',
               prompt:
-                'Au début du mois, le stock de farine est de 320 kg. Durant le mois, 390 kg entrent en magasin et 440 kg sortent vers la boulangerie. Quel doit être le stock final théorique ?',
-              options: [
-                '370 kg',
-                '270 kg',
-                '710 kg',
-                '170 kg',
-              ],
+                "Au début du mois, le stock de riz est de 250 kg. Durant le mois, 480 kg entrent en magasin et 515 kg sortent vers la cantine. Quel doit être le stock final théorique ?",
+              options: ["285 kg","215 kg","730 kg","1 245 kg"],
               correctAnswerIndex: 1,
               explanation:
-                'SF théorique = SI + Entrées − Sorties = 320 + 390 − 440 = 270 kg.',
+                "SF théorique = SI + Entrées − Sorties = 250 + 480 − 515 = 215 kg.",
             },
           },
           {

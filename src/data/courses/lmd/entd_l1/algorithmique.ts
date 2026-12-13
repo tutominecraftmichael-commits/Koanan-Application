@@ -1174,16 +1174,11 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             exercise: {
               id: 'lmd_entd_l1_algo_ch2_p2_q3',
               type: 'mcq',
-              prompt: 'Dans l’algorithme `Tarifs` (`SI q > 60 → 55 SINONSI q > 30 → 70 SINONSI q > 10 → 80 SINONSI q > 5 → 90 SINON → 100`), quel prix unitaire obtient-on pour `q = 30` exactement ?',
-              options: [
-                '55',
-                '70',
-                '80',
-                '90',
-              ],
-              correctAnswerIndex: 2,
+              prompt: "Dans l’algorithme `Tarifs` (`SI q > 60 → 55 SINONSI q > 30 → 70 SINONSI q > 10 → 80 SINONSI q > 5 → 90 SINON → 100`), quel prix unitaire obtient-on pour `q = 10` exactement ?",
+              options: ["55","70","80","90"],
+              correctAnswerIndex: 3,
               explanation:
-                'Pour `q = 30` : `30 > 60` est FAUX ; `30 > 30` est FAUX (inégalité stricte `>`) ; `30 > 10` est VRAI → on applique `PRIX_3 = 80`.',
+                "Pour `q = 10` : `10 > 60`, `10 > 30` et `10 > 10` sont FAUX (inégalité stricte `>`) ; `10 > 5` est VRAI → on applique `PRIX_2 = 90`.",
             },
           },
           {
@@ -3578,16 +3573,11 @@ export const ALGORITHMIQUE_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             exercise: {
               id: 'lmd_entd_l1_algo_ch5_p3_q3',
               type: 'mcq',
-              prompt: 'Soit la fonction récursive `U(0) = 4` et `U(n) = 5 * U(n - 1) + 9` pour `n > 0`. Quelle valeur exacte retourne `U(2)` ?',
-              options: [
-                '29',
-                '145',
-                '154',
-                '779',
-              ],
+              prompt: "Soit la fonction récursive `V(0) = 2` et `V(n) = 3 * V(n - 1) - 1` pour `n > 0`. Quelle valeur exacte retourne `V(3)` ?",
+              options: ["14","40","41","122"],
               correctAnswerIndex: 2,
               explanation:
-                '`U(0) = 4` ; `U(1) = 5 × 4 + 9 = 29` ; `U(2) = 5 × 29 + 9 = 145 + 9 = 154`.',
+                "`V(0) = 2` ; `V(1) = 3 × 2 − 1 = 5` ; `V(2) = 3 × 5 − 1 = 14` ; `V(3) = 3 × 14 − 1 = 41`.",
             },
           },
           {

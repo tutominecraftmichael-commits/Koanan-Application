@@ -490,10 +490,10 @@ export const MICRO_PRODUCTEUR_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             exercise: {
               id: `${C5}_p3_q4`,
               type: 'mcq',
-              prompt: 'Pour $PT(x) = 12x^2 - x^3$, on a $Pm = 24x - 3x^2$ et $PM = 12x - x^2$. Que vaut l’élasticité de la production par rapport à $x$ pour $x = 4$ ?',
-              options: ['$1{,}5$', '$0{,}67$', '$16$', '$48$'],
+              prompt: 'Pour $PT(x) = 12x^2 - x^3$, on a $Pm = 24x - 3x^2$ et $PM = 12x - x^2$. Que vaut l’élasticité de la production par rapport à $x$ pour $x = 2$ ?',
+              options: ['$1{,}8$', '$0{,}56$', '$36$', '$20$'],
               correctAnswerIndex: 0,
-              explanation: 'En $x = 4$ : $Pm = 96 - 48 = 48$ et $PM = 48 - 16 = 32$ ; $e = Pm/PM = 48/32 = 1{,}5$.',
+              explanation: 'En $x = 2$ : $Pm = 48 - 12 = 36$ et $PM = 24 - 4 = 20$ ; $e = Pm/PM = 36/20 = 1{,}8$ : +1 % de facteur donne +1,8 % de production.',
             },
           },
           {
@@ -509,10 +509,10 @@ export const MICRO_PRODUCTEUR_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             exercise: {
               id: `${C5}_p3_q5`,
               type: 'mcq',
-              prompt: 'Le facteur 2 étant fixé à 1, la production est $y = (y_1 - \\alpha)^{1/2}$ pour $y_1 > \\alpha$. Quelle est l’élasticité de la production par rapport au facteur 1 ?',
-              options: ['$\\dfrac{y_1}{2(y_1 - \\alpha)}$', '$\\dfrac{2(y_1 - \\alpha)}{y_1}$', '$\\dfrac{1}{2}$', '$\\dfrac{y_1 - \\alpha}{2 y_1}$'],
+              prompt: 'Le facteur 2 étant fixé à 1, la production est $y = (y_1 - \\alpha)^{1/2}$ avec $\\alpha = 4$. Quelle est l’élasticité de la production par rapport au facteur 1 pour $y_1 = 12$ ?',
+              options: ['$0{,}75$', '$1{,}33$', '$0{,}5$', '$1{,}5$'],
               correctAnswerIndex: 0,
-              explanation: '$Pm_1 = \\dfrac{1}{2(y_1 - \\alpha)^{1/2}}$ et $PM_1 = \\dfrac{(y_1 - \\alpha)^{1/2}}{y_1}$ ; leur quotient vaut $\\dfrac{y_1}{2(y_1 - \\alpha)}$.',
+              explanation: '$e = \\dfrac{Pm_1}{PM_1} = \\dfrac{y_1}{2(y_1 - \\alpha)} = \\dfrac{12}{2 \\times 8} = 0{,}75$.',
             },
           },
           {
@@ -1096,10 +1096,10 @@ export const MICRO_PRODUCTEUR_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             exercise: {
               id: `${C7}_p1_q2`,
               type: 'mcq',
-              prompt: 'Le coût total d’une entreprise est $C(y) = y^2 + 3y + 4$. Quel est son coût variable moyen ?',
-              options: ['$y + 3$', '$y + 3 + \\dfrac{4}{y}$', '$2y + 3$', '$\\dfrac{4}{y}$'],
+              prompt: 'Le coût total d’une entreprise est $C(y) = 2y^2 + 5y + 18$. Quel est son coût variable moyen ?',
+              options: ['$2y + 5$', '$2y + 5 + \\dfrac{18}{y}$', '$4y + 5$', '$\\dfrac{18}{y}$'],
               correctAnswerIndex: 0,
-              explanation: '$CV = y^2 + 3y$, donc $CVM = \\dfrac{y^2 + 3y}{y} = y + 3$. ($y + 3 + 4/y$ est le coût moyen total.)',
+              explanation: 'Le coût fixe est $18$, donc $CV = 2y^2 + 5y$ et $CVM = \\dfrac{2y^2 + 5y}{y} = 2y + 5$. ($2y + 5 + 18/y$ est le coût moyen total, $4y + 5$ le coût marginal.)',
             },
           },
           {
@@ -1311,10 +1311,10 @@ export const MICRO_PRODUCTEUR_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             exercise: {
               id: `${C7}_p2_q4`,
               type: 'mcq',
-              prompt: 'Une entreprise en concurrence parfaite a pour coût total $C(y) = y^2 + 3y + 4$, et donc $Cm = 2y + 3$. Quelle est sa fonction d’offre pour un prix $P \\geq 3$ ?',
-              options: ['$y = \\dfrac{P - 3}{2}$', '$y = 2P + 3$', '$y = \\dfrac{P}{2} + 3$', '$y = P - 7$'],
+              prompt: 'Une entreprise en concurrence parfaite a pour coût total $C(y) = 2y^2 + 5y + 18$, et donc $Cm = 4y + 5$. Quelle est sa fonction d’offre pour un prix $P \\geq 5$ ?',
+              options: ['$y = \\dfrac{P - 5}{4}$', '$y = 4P + 5$', '$y = \\dfrac{P}{4} + 5$', '$y = P - 9$'],
               correctAnswerIndex: 0,
-              explanation: 'On égalise prix et coût marginal : $P = 2y + 3$, d’où $y = \\dfrac{P - 3}{2}$ (et $y = 0$ sous le seuil de fermeture $P = 3$).',
+              explanation: 'On égalise prix et coût marginal : $P = 4y + 5$, d’où $y = \\dfrac{P - 5}{4}$ (et $y = 0$ sous le seuil de fermeture $P = 5$, minimum du $CVM = 2y + 5$).',
             },
           },
           {
@@ -1331,10 +1331,10 @@ export const MICRO_PRODUCTEUR_ENTD_L1_CHAPTERS: CurriculumChapter[] = [
             exercise: {
               id: `${C7}_p2_q5`,
               type: 'mcq',
-              prompt: 'La fonction d’offre d’une entreprise est $y = \\dfrac{P - 3}{2}$ pour $P \\geq 3$. Que vaut l’élasticité-prix de l’offre pour $P = 9$ ?',
-              options: ['$1{,}5$', '$0{,}5$', '$3$', '$0{,}67$'],
+              prompt: 'La fonction d’offre d’une entreprise est $y = \\dfrac{P - 5}{4}$ pour $P \\geq 5$. Que vaut l’élasticité-prix de l’offre pour $P = 13$ ?',
+              options: ['$1{,}625$', '$0{,}25$', '$6{,}5$', '$0{,}62$'],
               correctAnswerIndex: 0,
-              explanation: 'Pour $P = 9$, $y = 3$ ; $e = \\dfrac{dy}{dP} \\times \\dfrac{P}{y} = \\dfrac{1}{2} \\times \\dfrac{9}{3} = 1{,}5$.',
+              explanation: 'Pour $P = 13$, $y = 2$ ; $e = \\dfrac{dy}{dP} \\times \\dfrac{P}{y} = \\dfrac{1}{4} \\times \\dfrac{13}{2} = 1{,}625$ : offre élastique.',
             },
           },
           {
