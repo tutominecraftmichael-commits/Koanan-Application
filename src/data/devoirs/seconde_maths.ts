@@ -9,6 +9,8 @@ import type { DevoirExercise } from '../../lib/curriculum/types';
 const L01 = 'seconde_c_maths_geometrie_l01_vecteurs_points';
 const G = 'seconde_c_maths_geometrie';
 const N1 = 'seconde_c_maths_numerique_ch1';
+const PS = 'seconde_c_maths_geometrie_l10_produit_scalaire';
+const N2 = 'seconde_c_maths_numerique_ch2';
 /** Texte brut : les « \ » du LaTeX s'écrivent une seule fois. */
 const r = String.raw;
 
@@ -941,6 +943,240 @@ export const DEVOIRS: Record<string, DevoirExercise> = {
         ask: r`Donne un encadrement de $h(x)$ pour $x\in[-3\,;4]$.`,
         steps: [r`Pour $-3\le x\le 4$, $h$ croissante conserve l’ordre : $h(-3)\le h(x)\le h(4)$.`, r`Donc $-6\le h(x)\le 9$.`],
         check: { options: [r`$-6\le h(x)\le 9$`, r`$-3\le h(x)\le 4$`, r`$9\le h(x)\le -6$`, r`$-6\le h(x)\le 4$`], correct: 0 },
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // Leçon 10 : Produit scalaire (2nde C)
+  // ---------------------------------------------------------------------------
+  [`${PS}_p01`]: {
+    id: `${PS}_p01_devoir`,
+    statement: r`$\vec u$ et $\vec v$ sont deux vecteurs tels que $\|\vec u\|=5$, $\|\vec v\|=4$ et $(\vec u,\vec v)=\dfrac{\pi}{3}$. $\vec a$ et $\vec b$ sont colinéaires de sens contraires, avec $\|\vec a\|=3$ et $\|\vec b\|=8$. Dans le triangle $ABC$, $AB=6$, $AC=5$ et $\widehat{BAC}=\dfrac{3\pi}{4}$. On rappelle : $\cos\dfrac{\pi}{3}=\dfrac12$ et $\cos\dfrac{3\pi}{4}=-\dfrac{\sqrt2}{2}$.`,
+    questions: [
+      {
+        ask: r`Calcule $\vec u\cdot\vec v$.`,
+        steps: [r`$\vec u\cdot\vec v=\|\vec u\|\times\|\vec v\|\times\cos(\vec u,\vec v)$.`, r`$\vec u\cdot\vec v=5\times 4\times\dfrac12=10$.`],
+        check: { options: ['$10$', '$20$', r`$10\sqrt3$`, '$5$'], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\vec a\cdot\vec b$.`,
+        steps: [r`Sens contraires : l’angle vaut $\pi$ et $\cos\pi=-1$.`, r`$\vec a\cdot\vec b=-\|\vec a\|\times\|\vec b\|=-3\times 8=-24$.`],
+        check: { options: ['$-24$', '$24$', '$0$', '$-11$'], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\vec{AB}\cdot\vec{AC}$.`,
+        steps: [r`$\vec{AB}\cdot\vec{AC}=AB\times AC\times\cos\widehat{BAC}$.`, r`$\vec{AB}\cdot\vec{AC}=6\times 5\times\left(-\dfrac{\sqrt2}{2}\right)=-15\sqrt2$.`, r`Négatif, comme prévu : l’angle est obtus.`],
+        check: { options: [r`$-15\sqrt2$`, r`$15\sqrt2$`, '$-15$', r`$-30\sqrt2$`], correct: 0 },
+      },
+      {
+        ask: r`Peut-on avoir $\vec u\cdot\vec v=21$ avec $\|\vec u\|=5$ et $\|\vec v\|=4$ ? Justifie.`,
+        steps: [r`Toujours : $|\vec u\cdot\vec v|\le\|\vec u\|\times\|\vec v\|$, car $-1\le\cos\le 1$.`, r`Ici $\|\vec u\|\times\|\vec v\|=20$ : le produit scalaire reste entre $-20$ et $20$.`, r`$21>20$ : impossible.`],
+        check: { options: [r`Non, car $|\vec u\cdot\vec v|\le 20$`, 'Oui, si l’angle est nul', 'Non, car un produit scalaire est toujours négatif', 'Oui, sans condition'], correct: 0 },
+      },
+    ],
+  },
+
+  [`${PS}_p02`]: {
+    id: `${PS}_p02_devoir`,
+    statement: r`$ABCD$ est un rectangle avec $AB=6$ et $AD=4$ (les sommets dans cet ordre).`,
+    questions: [
+      {
+        ask: r`Calcule $\vec{AC}^{\,2}$.`,
+        steps: [r`$\vec{AC}^{\,2}=AC^2$.`, r`Le triangle $ABC$ est rectangle en $B$ : $AC^2=AB^2+BC^2=36+16=52$.`],
+        check: { options: ['$52$', '$10$', '$100$', r`$\sqrt{52}$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\vec{AB}\cdot\vec{AC}$ par projection orthogonale.`,
+        steps: [r`Le projeté orthogonal de $C$ sur $(AB)$ est $B$ (car $(BC)\perp(AB)$).`, r`$\vec{AB}\cdot\vec{AC}=\vec{AB}\cdot\vec{AB}=AB^2=36$.`],
+        check: { options: ['$36$', '$52$', '$24$', '$0$'], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\vec{AB}\cdot\vec{AD}$.`,
+        steps: [r`Le projeté orthogonal de $D$ sur $(AB)$ est $A$ lui-même.`, r`$\vec{AB}\cdot\vec{AD}=\overline{AB}\times\overline{AA}=6\times 0=0$.`],
+        check: { options: ['$0$', '$24$', '$10$', '$-24$'], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\vec{AB}\cdot\vec{CA}$.`,
+        steps: [r`$\vec{CA}=-\vec{AC}$.`, r`$\vec{AB}\cdot\vec{CA}=-\vec{AB}\cdot\vec{AC}=-36$.`],
+        check: { options: ['$-36$', '$36$', '$-52$', '$0$'], correct: 0 },
+      },
+    ],
+  },
+
+  [`${PS}_p03`]: {
+    id: `${PS}_p03_devoir`,
+    statement: r`$ABC$ est un triangle et $M$ un point distinct de $B$ tel que $\vec{AM}\cdot\vec{AC}=7$ et $\vec{AB}\cdot\vec{AC}=7$. $EFGH$ est un losange. $P$ est un point tel que $\vec{PE}\cdot\vec{PG}=0$.`,
+    questions: [
+      {
+        ask: r`Calcule $\vec{MB}\cdot\vec{AC}$.`,
+        steps: [r`Chasles : $\vec{MB}=\vec{MA}+\vec{AB}$.`, r`$\vec{MB}\cdot\vec{AC}=\vec{MA}\cdot\vec{AC}+\vec{AB}\cdot\vec{AC}=-\vec{AM}\cdot\vec{AC}+\vec{AB}\cdot\vec{AC}$.`, r`$\vec{MB}\cdot\vec{AC}=-7+7=0$.`],
+        check: { options: ['$0$', '$14$', '$7$', '$-14$'], correct: 0 },
+      },
+      {
+        ask: r`Que peux-tu en déduire pour les droites $(MB)$ et $(AC)$ ?`,
+        steps: [r`$M\neq B$ et $A\neq C$, et $\vec{MB}\cdot\vec{AC}=0$.`, r`Les vecteurs sont orthogonaux : $(MB)\perp(AC)$.`],
+        check: { options: ['Elles sont perpendiculaires', 'Elles sont parallèles', 'Elles sont confondues', 'On ne peut rien dire'], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\vec{EG}\cdot\vec{FH}$.`,
+        steps: [r`$[EG]$ et $[FH]$ sont les diagonales du losange $EFGH$.`, r`Les diagonales d’un losange sont perpendiculaires.`, r`Donc $\vec{EG}\cdot\vec{FH}=0$.`],
+        check: { options: ['$0$', r`$EG\times FH$`, r`$-EG\times FH$`, '$1$'], correct: 0 },
+      },
+      {
+        ask: r`Sur quel ensemble se trouve le point $P$ ?`,
+        steps: [r`$\vec{PE}\cdot\vec{PG}=0$ avec $E\neq G$ : l’angle $\widehat{EPG}$ est droit (ou $P=E$, ou $P=G$).`, r`$P$ appartient au cercle de diamètre $[EG]$.`],
+        check: { options: [r`Le cercle de diamètre $[EG]$`, r`La médiatrice de $[EG]$`, r`La droite $(EG)$`, r`Le cercle de centre $E$ passant par $G$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${PS}_p04`]: {
+    id: `${PS}_p04_devoir`,
+    statement: r`$\vec u$ et $\vec v$ sont deux vecteurs tels que $\|\vec u\|=4$, $\|\vec v\|=3$ et $\vec u\cdot\vec v=-2$.`,
+    questions: [
+      {
+        ask: r`Calcule $(-2\vec u)\cdot(3\vec v)$.`,
+        steps: [r`$(k\vec u)\cdot(k'\vec v)=kk'(\vec u\cdot\vec v)$.`, r`$(-2\vec u)\cdot(3\vec v)=-6\times(-2)=12$.`],
+        check: { options: ['$12$', '$-12$', '$6$', '$-6$'], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\|\vec u+\vec v\|^2$.`,
+        steps: [r`$\|\vec u+\vec v\|^2=\vec u^{\,2}+2\,\vec u\cdot\vec v+\vec v^{\,2}$.`, r`$=16+2\times(-2)+9=21$.`],
+        check: { options: ['$21$', '$25$', '$29$', '$17$'], correct: 0 },
+      },
+      {
+        ask: r`Calcule $(\vec u-\vec v)\cdot(\vec u+\vec v)$.`,
+        steps: [r`$(\vec u-\vec v)\cdot(\vec u+\vec v)=\vec u^{\,2}-\vec v^{\,2}$.`, r`$=16-9=7$.`],
+        check: { options: ['$7$', '$25$', '$-7$', '$1$'], correct: 0 },
+      },
+      {
+        ask: r`Calcule $(3\vec u+\vec v)\cdot(\vec u-2\vec v)$.`,
+        steps: [
+          r`On développe : $3\vec u^{\,2}-6\,\vec u\cdot\vec v+\vec v\cdot\vec u-2\vec v^{\,2}$.`,
+          r`$=3\times 16-6\times(-2)+(-2)-2\times 9$.`,
+          r`$=48+12-2-18=40$.`,
+        ],
+        check: { options: ['$40$', '$56$', '$28$', '$36$'], correct: 0 },
+      },
+    ],
+  },
+
+  [`${PS}_p05`]: {
+    id: `${PS}_p05_devoir`,
+    statement: r`Dans le triangle $ABC$ : $AB=7$, $AC=5$ et $BC=6$ ; $A'$ est le milieu de $[BC]$. Dans le triangle $DEF$ : $DE=4$, $DF=6$ et $\widehat{EDF}=\dfrac{2\pi}{3}$, avec $\cos\dfrac{2\pi}{3}=-\dfrac12$.`,
+    questions: [
+      {
+        ask: r`Calcule $\vec{AB}\cdot\vec{AC}$.`,
+        steps: [r`$\vec{AB}\cdot\vec{AC}=\dfrac12\left(AB^2+AC^2-BC^2\right)$.`, r`$=\dfrac12(49+25-36)=\dfrac{38}{2}=19$.`],
+        check: { options: ['$19$', '$38$', '$12$', '$-19$'], correct: 0 },
+      },
+      {
+        ask: r`Déduis-en $\cos\widehat{BAC}$.`,
+        steps: [r`$\vec{AB}\cdot\vec{AC}=AB\times AC\times\cos\widehat{BAC}$.`, r`$\cos\widehat{BAC}=\dfrac{19}{7\times 5}=\dfrac{19}{35}$.`],
+        check: { options: [r`$\dfrac{19}{35}$`, r`$\dfrac{35}{19}$`, r`$\dfrac{19}{38}$`, r`$\dfrac12$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la longueur $EF$.`,
+        steps: [r`Al-Kashi : $EF^2=DE^2+DF^2-2\times DE\times DF\times\cos\widehat{EDF}$.`, r`$EF^2=16+36-2\times 4\times 6\times\left(-\dfrac12\right)=52+24=76$.`, r`$EF=\sqrt{76}=2\sqrt{19}$ (environ $8{,}7$).`],
+        check: { options: [r`$2\sqrt{19}$`, r`$2\sqrt7$`, r`$\sqrt{52}$`, '$76$'], correct: 0 },
+      },
+      {
+        ask: r`Calcule la longueur de la médiane $AA'$.`,
+        steps: [r`Théorème de la médiane : $AB^2+AC^2=2AA'^2+\dfrac{BC^2}{2}$.`, r`$74=2AA'^2+18$, donc $AA'^2=28$.`, r`$AA'=\sqrt{28}=2\sqrt7$.`],
+        check: { options: [r`$2\sqrt7$`, '$28$', r`$\sqrt{37}$`, r`$\sqrt{56}$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${PS}_p06`]: {
+    id: `${PS}_p06_devoir`,
+    statement: r`Le plan est muni d’une base orthonormée. On donne $A(2\,;1)$, $B(5\,;3)$, $C(1\,;5)$, $\vec u(4\,;-1)$ et $\vec v(2\,;8)$.`,
+    questions: [
+      {
+        ask: r`Calcule $\vec u\cdot\vec v$. Que peux-tu en conclure ?`,
+        steps: [r`$\vec u\cdot\vec v=xx'+yy'=4\times 2+(-1)\times 8=8-8=0$.`, r`Les vecteurs $\vec u$ et $\vec v$ sont orthogonaux.`],
+        check: { options: ['$0$ : orthogonaux', '$0$ : colinéaires', '$16$ : orthogonaux', '$-8$ : ni l’un ni l’autre'], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\vec{AB}\cdot\vec{AC}$.`,
+        steps: [r`$\vec{AB}(3\,;2)$ et $\vec{AC}(-1\,;4)$.`, r`$\vec{AB}\cdot\vec{AC}=3\times(-1)+2\times 4=-3+8=5$.`],
+        check: { options: ['$5$', '$11$', '$-5$', '$13$'], correct: 0 },
+      },
+      {
+        ask: r`Déduis-en une valeur approchée de l’angle $\widehat{BAC}$ au degré près.`,
+        steps: [r`$AB=\sqrt{9+4}=\sqrt{13}$ et $AC=\sqrt{1+16}=\sqrt{17}$.`, r`$\cos\widehat{BAC}=\dfrac{5}{\sqrt{13}\times\sqrt{17}}=\dfrac{5}{\sqrt{221}}\approx 0{,}336$.`, r`À la calculatrice : $\widehat{BAC}\approx 70°$.`],
+        check: { options: ['$70°$', '$20°$', '$110°$', '$34°$'], correct: 0 },
+      },
+      {
+        ask: r`Détermine le réel $m$ pour que le vecteur $\vec w(m\,;3)$ soit orthogonal à $\vec u$.`,
+        steps: [r`$\vec w\perp\vec u\iff\vec w\cdot\vec u=0$.`, r`$4m+3\times(-1)=0\iff 4m=3\iff m=\dfrac34$.`],
+        check: { options: [r`$\dfrac34$`, r`$-\dfrac34$`, r`$\dfrac43$`, '$12$'], correct: 0 },
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // Numérique, leçon 2 : Polynômes et fractions rationnelles (2nde C)
+  // ---------------------------------------------------------------------------
+  [`${N2}_p1`]: {
+    id: `${N2}_p1_devoir`,
+    statement: r`On considère les trinômes $P(x)=2x^2-12x+10$ et $Q(x)=x^2+4x+7$.`,
+    questions: [
+      {
+        ask: r`Écris $P(x)$ sous forme canonique.`,
+        steps: [r`On factorise par $a=2$ : $P(x)=2(x^2-6x)+10$.`, r`$x^2-6x=(x-3)^2-9$.`, r`$P(x)=2\left[(x-3)^2-9\right]+10=2(x-3)^2-18+10=2(x-3)^2-8$.`],
+        check: { options: [r`$2(x-3)^2-8$`, r`$2(x-3)^2+10$`, r`$(x-6)^2-26$`, r`$2(x+3)^2-8$`], correct: 0 },
+      },
+      {
+        ask: r`Factorise $P(x)$.`,
+        steps: [r`$\Delta=b^2-4ac=144-80=64>0$ : deux racines.`, r`$x_1=\dfrac{12-8}{4}=1$ et $x_2=\dfrac{12+8}{4}=5$.`, r`$P(x)=a(x-x_1)(x-x_2)=2(x-1)(x-5)$.`],
+        check: { options: [r`$2(x-1)(x-5)$`, r`$(x-1)(x-5)$`, r`$2(x+1)(x+5)$`, r`$(2x-1)(x-5)$`], correct: 0 },
+      },
+      {
+        ask: r`$Q(x)$ a-t-il des racines ? Quel est son signe ?`,
+        steps: [r`$\Delta=16-28=-12<0$ : aucune racine réelle.`, r`Le trinôme garde le signe de $a=1>0$ : $Q(x)>0$ pour tout réel $x$.`],
+        check: { options: [r`Aucune racine, $Q(x)>0$ pour tout $x$`, 'Deux racines distinctes', r`Une racine double $-2$`, r`Aucune racine, $Q(x)<0$ pour tout $x$`], correct: 0 },
+      },
+      {
+        ask: r`Quel est l’extremum de $P$ sur $\mathbb{R}$ ?`,
+        steps: [r`$P(x)=2(x-3)^2-8$ avec $2(x-3)^2\ge 0$.`, r`Donc $P(x)\ge -8$, avec égalité pour $x=3$.`, r`$P$ admet un minimum égal à $-8$ en $x=3$ ($a>0$ : parabole tournée vers le haut).`],
+        check: { options: [r`Minimum $-8$ en $x=3$`, r`Maximum $-8$ en $x=3$`, r`Minimum $10$ en $x=0$`, r`Minimum $-8$ en $x=-3$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${N2}_p2`]: {
+    id: `${N2}_p2_devoir`,
+    statement: r`On considère $P(x)=x^3-2x^2-5x+6$, $F(x)=\dfrac{x^2-16}{3x+12}$ et $G(x)=\dfrac{2x-6}{x+1}$.`,
+    questions: [
+      {
+        ask: r`Vérifie que $3$ est une racine de $P$.`,
+        steps: [r`$P(3)=27-2\times 9-5\times 3+6=27-18-15+6$.`, r`$P(3)=0$ : $3$ est racine, donc $P(x)$ est factorisable par $(x-3)$.`],
+        check: { options: [r`$P(3)=0$`, r`$P(3)=6$`, r`$P(3)=-12$`, r`$P(3)=3$`], correct: 0 },
+      },
+      {
+        ask: r`Factorise complètement $P(x)$.`,
+        steps: [
+          r`On cherche $P(x)=(x-3)(x^2+bx+c)$. En développant : $x^3+(b-3)x^2+(c-3b)x-3c$.`,
+          r`Identification : $b-3=-2$ donc $b=1$ ; $-3c=6$ donc $c=-2$ (et $c-3b=-5$ : correct).`,
+          r`$x^2+x-2=(x-1)(x+2)$. Donc $P(x)=(x-3)(x-1)(x+2)$.`,
+        ],
+        check: { options: [r`$(x-3)(x-1)(x+2)$`, r`$(x-3)(x+1)(x-2)$`, r`$(x+3)(x-1)(x+2)$`, r`$(x-3)(x^2+x+2)$`], correct: 0 },
+      },
+      {
+        ask: r`Donne l’ensemble de définition de $F$, puis simplifie $F(x)$.`,
+        steps: [r`$3x+12=0\iff x=-4$ : $D_F=\mathbb{R}\setminus\{-4\}$.`, r`Pour $x\neq-4$ : $F(x)=\dfrac{(x-4)(x+4)}{3(x+4)}=\dfrac{x-4}{3}$.`],
+        check: { options: [r`$\dfrac{x-4}{3}$ sur $\mathbb{R}\setminus\{-4\}$`, r`$\dfrac{x+4}{3}$ sur $\mathbb{R}\setminus\{-4\}$`, r`$x-4$ sur $\mathbb{R}$`, r`$\dfrac{x-4}{3x}$ sur $\mathbb{R}\setminus\{0\}$`], correct: 0 },
+      },
+      {
+        ask: r`Résous l’inéquation $G(x)>0$.`,
+        steps: [
+          r`$2x-6$ s’annule en $3$ ; $x+1$ s’annule en $-1$ (valeur interdite, double barre).`,
+          r`Tableau de signes : $G(x)>0$ quand les deux facteurs ont le même signe, soit $x<-1$ ou $x>3$.`,
+          r`$S=\,]-\infty\,;-1[\,\cup\,]3\,;+\infty[$.`,
+        ],
+        check: { options: [r`$]-\infty\,;-1[\,\cup\,]3\,;+\infty[$`, r`$]-1\,;3[$`, r`$]-\infty\,;-1]\cup[3\,;+\infty[$`, r`$]3\,;+\infty[$`], correct: 0 },
       },
     ],
   },
