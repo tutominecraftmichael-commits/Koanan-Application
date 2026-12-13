@@ -14,6 +14,8 @@ const LC = 'premiere_c_maths_numerique_l05_limites_continuite';
 const AO = 'premiere_c_maths_geometrie_l06_angles_orientes';
 const EL = 'premiere_c_maths_numerique_l07_extension_limite';
 const CT = 'premiere_c_maths_geometrie_l08_composees_transformations';
+const DV = 'premiere_c_maths_numerique_l09_derivation';
+const PR = 'premiere_c_maths_numerique_l10_probabilite';
 /** Texte brut : les « \ » du LaTeX s'écrivent une seule fois. */
 const r = String.raw;
 
@@ -1577,6 +1579,363 @@ export const DEVOIRS: Record<string, DevoirExercise> = {
         ask: r`Les axes $x=0$ et $y=0$ sont perpendiculaires en $O$. Quelle est la composée des deux symétries ? Quelle est l’image de $P(2\,;5)$ ?`,
         steps: [r`Axes perpendiculaires : l’angle est l’angle plat, la composée est la symétrie de centre $O$.`, r`$P(2\,;5)$ a pour image $(-2\,;-5)$.`],
         check: { options: [r`Symétrie de centre $O$ ; $(-2\,;-5)$`, r`Identité ; $(2\,;5)$`, r`Symétrie d’axe $y=x$ ; $(5\,;2)$`, r`Symétrie de centre $O$ ; $(-2\,;5)$`], correct: 0 },
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // 1re C — Leçon 9 : Dérivation
+  // ===========================================================================
+  [`${DV}_p01`]: {
+    id: `${DV}_p01_devoir`,
+    statement: r`On considère $f(x)=x^2+3x$, $g(x)=\dfrac{3}{x}$ sur $\mathbb{R}^*$ et $h(x)=|x|$.`,
+    questions: [
+      {
+        ask: r`Écris et simplifie le taux d’accroissement de $f$ en $1$.`,
+        steps: [r`$f(1)=4$ : $\dfrac{f(x)-f(1)}{x-1}=\dfrac{x^2+3x-4}{x-1}$.`, r`$x^2+3x-4=(x-1)(x+4)$ : le taux vaut $x+4$ pour $x\neq 1$.`],
+        check: { options: [r`$x+4$`, r`$x+3$`, r`$x-4$`, r`$2x+3$`], correct: 0 },
+      },
+      {
+        ask: r`Déduis-en que $f$ est dérivable en $1$ et donne $f'(1)$.`,
+        steps: [r`$\lim_{x\to 1}(x+4)=5$, limite finie.`, r`$f$ est dérivable en $1$ et $f'(1)=5$.`],
+        check: { options: [r`$f'(1)=5$`, r`$f'(1)=4$`, r`$f'(1)=1$`, r`$f$ n’est pas dérivable en $1$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $g'(1)$ à l’aide du taux d’accroissement.`,
+        steps: [r`$\dfrac{\frac{3}{x}-3}{x-1}=\dfrac{3(1-x)}{x(x-1)}=-\dfrac{3}{x}$ pour $x\neq 1$.`, r`$\lim_{x\to 1}\left(-\dfrac{3}{x}\right)=-3$ : $g'(1)=-3$.`],
+        check: { options: [r`$-3$`, r`$3$`, r`$-\dfrac{1}{3}$`, r`$0$`], correct: 0 },
+      },
+      {
+        ask: r`$h$ est-elle dérivable en $0$ ?`,
+        steps: [r`Le taux en $0$ vaut $\dfrac{|x|}{x}$ : $-1$ pour $x<0$ et $1$ pour $x>0$.`, r`Les limites à gauche et à droite sont différentes : $h$ n’est pas dérivable en $0$.`],
+        check: { options: [r`Non : le taux tend vers $-1$ à gauche et $1$ à droite`, r`Oui : $h'(0)=0$`, r`Oui : $h'(0)=1$`, r`Non : $h$ n’est pas continue en $0$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${DV}_p02`]: {
+    id: `${DV}_p02_devoir`,
+    statement: r`On considère $f(x)=x^2-4x+1$, dont on admet que la dérivée est $f'(x)=2x-4$. On note $(T)$ la tangente à la courbe de $f$ au point d’abscisse $3$.`,
+    questions: [
+      {
+        ask: r`Calcule $f(3)$ et $f'(3)$.`,
+        steps: [r`$f(3)=9-12+1=-2$.`, r`$f'(3)=6-4=2$.`],
+        check: { options: [r`$f(3)=-2$ et $f'(3)=2$`, r`$f(3)=2$ et $f'(3)=-2$`, r`$f(3)=-2$ et $f'(3)=6$`, r`$f(3)=4$ et $f'(3)=2$`], correct: 0 },
+      },
+      {
+        ask: r`Écris une équation de $(T)$.`,
+        steps: [r`$y=f'(3)(x-3)+f(3)=2(x-3)-2$.`, r`$y=2x-8$.`],
+        check: { options: [r`$y=2x-8$`, r`$y=-2x+4$`, r`$y=2x-2$`, r`$y=-2x+8$`], correct: 0 },
+      },
+      {
+        ask: r`Le point $E(5\,;2)$ appartient-il à $(T)$ ?`,
+        steps: [r`Pour $x=5$ : $2\times 5-8=2$.`, r`Oui, $E$ appartient à $(T)$.`],
+        check: { options: ['Oui', r`Non, car $2\times 5-8=0$`, r`Non, car $E$ n’est pas sur la courbe`, r`Oui, car $f(5)=2$`], correct: 0 },
+      },
+      {
+        ask: r`En quel point la courbe a-t-elle une tangente horizontale ? Donne l’équation de cette tangente.`,
+        steps: [r`Tangente horizontale : $f'(x)=0$, soit $2x-4=0$, donc $x=2$.`, r`$f(2)=4-8+1=-3$ : la tangente a pour équation $y=-3$.`],
+        check: { options: [r`En $x=2$ ; $y=-3$`, r`En $x=0$ ; $y=1$`, r`En $x=2$ ; $y=0$`, r`En $x=4$ ; $y=1$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${DV}_p03`]: {
+    id: `${DV}_p03_devoir`,
+    statement: r`On considère $f(x)=|x-2|$, puis $g$ définie par $g(x)=x+1$ si $x<0$ et $g(x)=x^2+3$ si $x\geq 0$, et enfin $h(x)=x^3$ sur $\mathbb{R}$.`,
+    questions: [
+      {
+        ask: r`$f$ est-elle continue en $2$ ?`,
+        steps: [r`$\lim_{x\to 2}|x-2|=0=f(2)$.`, r`Oui, $f$ est continue en $2$.`],
+        check: { options: ['Oui', r`Non, car $f(2)=0$`, r`Non, car $f$ a un angle en $2$`, r`On ne peut pas savoir`], correct: 0 },
+      },
+      {
+        ask: r`$f$ est-elle dérivable en $2$ ?`,
+        steps: [r`Le taux $\dfrac{|x-2|}{x-2}$ vaut $-1$ si $x<2$ et $1$ si $x>2$.`, r`Pas de limite commune : $f$ n’est pas dérivable en $2$, bien qu’elle soit continue.`],
+        check: { options: [r`Non : le taux tend vers $-1$ et vers $1$`, r`Oui : $f'(2)=0$`, r`Oui, car elle est continue en $2$`, r`Oui : $f'(2)=1$`], correct: 0 },
+      },
+      {
+        ask: r`$g$ est-elle dérivable en $0$ ?`,
+        steps: [r`À gauche, $g(x)\to 1$ ; or $g(0)=3$ : $g$ n’est pas continue en $0$.`, r`Une fonction non continue en un point n’y est pas dérivable : non.`],
+        check: { options: [r`Non, car $g$ n’est pas continue en $0$`, r`Oui, car $g$ est définie en $0$`, r`Oui : $g'(0)=1$`, r`Oui : $g'(0)=0$`], correct: 0 },
+      },
+      {
+        ask: r`$h$ est dérivable en $5$. Que peut-on en déduire ?`,
+        steps: [r`« Dérivable en $x_0$ » implique « continue en $x_0$ ».`, r`$h$ est continue en $5$.`],
+        check: { options: [r`$h$ est continue en $5$`, r`$h$ n’est pas continue en $5$`, r`$h'(5)=0$`, r`Rien`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${DV}_p04`]: {
+    id: `${DV}_p04_devoir`,
+    statement: r`Calcule les dérivées suivantes avec les formules des fonctions de référence : $x\mapsto x^6$, $x\mapsto 7x-2$, $x\mapsto\dfrac{1}{x^3}$, $x\mapsto\sqrt{x}$ et $x\mapsto\sin x$.`,
+    questions: [
+      {
+        ask: r`Donne la dérivée de $x\mapsto x^6$ et celle de $x\mapsto 7x-2$.`,
+        steps: [r`$(x^n)'=nx^{n-1}$ : $(x^6)'=6x^5$.`, r`$(ax+b)'=a$ : $(7x-2)'=7$.`],
+        check: { options: [r`$6x^5$ et $7$`, r`$6x^6$ et $7x$`, r`$5x^6$ et $7$`, r`$6x^5$ et $-2$`], correct: 0 },
+      },
+      {
+        ask: r`Donne la dérivée de $x\mapsto\dfrac{1}{x^3}$ sur $\mathbb{R}^*$.`,
+        steps: [r`$\left(\dfrac{1}{x^n}\right)'=-\dfrac{n}{x^{n+1}}$ avec $n=3$.`, r`$-\dfrac{3}{x^4}$.`],
+        check: { options: [r`$-\dfrac{3}{x^4}$`, r`$\dfrac{3}{x^2}$`, r`$-\dfrac{1}{3x^2}$`, r`$-\dfrac{3}{x^2}$`], correct: 0 },
+      },
+      {
+        ask: r`Où la racine carrée est-elle dérivable ? Calcule sa dérivée en $4$.`,
+        steps: [r`Sur $]0\,;+\infty[$, de dérivée $\dfrac{1}{2\sqrt{x}}$.`, r`En $4$ : $\dfrac{1}{2\times 2}=\dfrac{1}{4}$.`],
+        check: { options: [r`Sur $]0\,;+\infty[$ ; $\dfrac{1}{4}$`, r`Sur $[0\,;+\infty[$ ; $\dfrac{1}{4}$`, r`Sur $]0\,;+\infty[$ ; $2$`, r`Sur $\mathbb{R}$ ; $\dfrac{1}{2}$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule le nombre dérivé de la fonction sinus en $\dfrac{\pi}{3}$.`,
+        steps: [r`$\sin'=\cos$.`, r`$\cos\dfrac{\pi}{3}=\dfrac{1}{2}$.`],
+        check: { options: [r`$\dfrac{1}{2}$`, r`$\dfrac{\sqrt3}{2}$`, r`$-\dfrac{\sqrt3}{2}$`, r`$-\dfrac{1}{2}$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${DV}_p05`]: {
+    id: `${DV}_p05_devoir`,
+    statement: r`Calcule les dérivées de : $f(x)=2x^3-5x+\dfrac{1}{x}$ sur $\mathbb{R}^*$ ; $g(x)=\dfrac{x+1}{x-2}$ sur $\mathbb{R}\setminus\{2\}$ ; $u(x)=x\sin x$ sur $\mathbb{R}$ ; $h(x)=\sqrt{4x-1}$ sur $\left]\dfrac{1}{4}\,;+\infty\right[$.`,
+    questions: [
+      {
+        ask: r`Calcule $f'(x)$.`,
+        steps: [r`On dérive terme à terme : $(2x^3)'=6x^2$, $(-5x)'=-5$, $\left(\dfrac{1}{x}\right)'=-\dfrac{1}{x^2}$.`, r`$f'(x)=6x^2-5-\dfrac{1}{x^2}$.`],
+        check: { options: [r`$6x^2-5-\dfrac{1}{x^2}$`, r`$6x^2-5+\dfrac{1}{x^2}$`, r`$6x^3-5x-\dfrac{1}{x^2}$`, r`$2x^2-5-\dfrac{1}{x}$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $g'(x)$.`,
+        steps: [r`$\left(\dfrac{u}{v}\right)'=\dfrac{u'v-uv'}{v^2}$ : $\dfrac{1\times(x-2)-(x+1)\times 1}{(x-2)^2}$.`, r`$g'(x)=\dfrac{-3}{(x-2)^2}$.`],
+        check: { options: [r`$\dfrac{-3}{(x-2)^2}$`, r`$\dfrac{3}{(x-2)^2}$`, r`$\dfrac{2x-1}{(x-2)^2}$`, r`$1$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $u'(x)$.`,
+        steps: [r`$(vw)'=v'w+vw'$ avec $v(x)=x$ et $w(x)=\sin x$.`, r`$u'(x)=\sin x+x\cos x$.`],
+        check: { options: [r`$\sin x+x\cos x$`, r`$\cos x$`, r`$x\cos x$`, r`$\sin x-x\cos x$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $h'(x)$.`,
+        steps: [r`$\left(\sqrt{ax+b}\right)'=\dfrac{a}{2\sqrt{ax+b}}$ avec $a=4$.`, r`$h'(x)=\dfrac{4}{2\sqrt{4x-1}}=\dfrac{2}{\sqrt{4x-1}}$.`],
+        check: { options: [r`$\dfrac{2}{\sqrt{4x-1}}$`, r`$\dfrac{1}{2\sqrt{4x-1}}$`, r`$\dfrac{4}{\sqrt{4x-1}}$`, r`$2\sqrt{4x-1}$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${DV}_p06`]: {
+    id: `${DV}_p06_devoir`,
+    statement: r`On considère $f(x)=x^3-6x^2+9x$ et $g(x)=x^3+x$, définies sur $\mathbb{R}$.`,
+    questions: [
+      {
+        ask: r`Calcule et factorise $f'(x)$.`,
+        steps: [r`$f'(x)=3x^2-12x+9=3(x^2-4x+3)$.`, r`$x^2-4x+3$ a pour racines $1$ et $3$ : $f'(x)=3(x-1)(x-3)$.`],
+        check: { options: [r`$3(x-1)(x-3)$`, r`$3(x+1)(x+3)$`, r`$(x-1)(x-3)$`, r`$3x(x-4)$`], correct: 0 },
+      },
+      {
+        ask: r`Étudie le signe de $f'(x)$.`,
+        steps: [r`Trinôme de coefficient $3>0$ : négatif entre ses racines.`, r`$f'(x)<0$ sur $]1\,;3[$ et $f'(x)>0$ sur $]-\infty\,;1[\cup]3\,;+\infty[$.`],
+        check: { options: [r`Négatif sur $]1\,;3[$, positif ailleurs (sauf en $1$ et $3$)`, r`Positif sur $]1\,;3[$, négatif ailleurs`, r`Toujours positif`, r`Négatif sur $]-\infty\,;1[$`], correct: 0 },
+      },
+      {
+        ask: r`Donne le sens de variation de $f$.`,
+        steps: [r`$f$ est croissante quand $f'\geq 0$, décroissante quand $f'\leq 0$.`, r`$f$ croissante sur $]-\infty\,;1]$, décroissante sur $[1\,;3]$, croissante sur $[3\,;+\infty[$.`],
+        check: { options: [r`Croissante, décroissante sur $[1\,;3]$, puis croissante`, r`Décroissante, croissante sur $[1\,;3]$, puis décroissante`, r`Croissante sur $\mathbb{R}$`, r`Décroissante sur $\mathbb{R}$`], correct: 0 },
+      },
+      {
+        ask: r`Étudie le sens de variation de $g$.`,
+        steps: [r`$g'(x)=3x^2+1>0$ pour tout réel $x$.`, r`$g$ est strictement croissante sur $\mathbb{R}$.`],
+        check: { options: [r`Strictement croissante sur $\mathbb{R}$`, r`Strictement décroissante sur $\mathbb{R}$`, r`Décroissante puis croissante`, r`Constante`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${DV}_p07`]: {
+    id: `${DV}_p07_devoir`,
+    statement: r`On reprend $f(x)=x^3-6x^2+9x$, avec $f'(x)=3(x-1)(x-3)$. Par ailleurs, un enclos rectangulaire a un périmètre de $20$ m ; on note $x$ la longueur d’un côté (en m), avec $0<x<10$.`,
+    questions: [
+      {
+        ask: r`Quel extremum relatif $f$ admet-elle en $1$ ?`,
+        steps: [r`$f'$ s’annule en $1$ en passant du signe plus au signe moins : maximum relatif.`, r`$f(1)=1-6+9=4$.`],
+        check: { options: [r`Un maximum relatif égal à $4$`, r`Un minimum relatif égal à $4$`, r`Un maximum relatif égal à $1$`, r`Aucun extremum`], correct: 0 },
+      },
+      {
+        ask: r`Quel extremum relatif $f$ admet-elle en $3$ ?`,
+        steps: [r`$f'$ s’annule en $3$ en passant du moins au plus : minimum relatif.`, r`$f(3)=27-54+27=0$.`],
+        check: { options: [r`Un minimum relatif égal à $0$`, r`Un maximum relatif égal à $0$`, r`Un minimum relatif égal à $3$`, r`Un minimum relatif égal à $4$`], correct: 0 },
+      },
+      {
+        ask: r`Exprime l’aire $A(x)$ de l’enclos, puis calcule $A'(x)$.`,
+        steps: [r`L’autre côté mesure $\dfrac{20-2x}{2}=10-x$, donc $A(x)=x(10-x)=10x-x^2$.`, r`$A'(x)=10-2x$.`],
+        check: { options: [r`$A(x)=x(10-x)$ ; $A'(x)=10-2x$`, r`$A(x)=x(20-x)$ ; $A'(x)=20-2x$`, r`$A(x)=2x+20$ ; $A'(x)=2$`, r`$A(x)=x(10-x)$ ; $A'(x)=10-x$`], correct: 0 },
+      },
+      {
+        ask: r`Pour quelle valeur de $x$ l’aire est-elle maximale ? Quelle est cette aire ?`,
+        steps: [r`$A'(x)=0$ pour $x=5$ ; $A'$ passe du plus au moins : maximum.`, r`$A(5)=5\times 5=25$ m² : l’enclos est un carré.`],
+        check: { options: [r`$x=5$ ; $25$ m²`, r`$x=10$ ; $0$ m²`, r`$x=5$ ; $50$ m²`, r`$x=4$ ; $24$ m²`], correct: 0 },
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // 1re C — Leçon 10 : Probabilité
+  // ===========================================================================
+  [`${PR}_p01`]: {
+    id: `${PR}_p01_devoir`,
+    statement: r`On réalise trois expériences : 1) tirer une boule d’un sac contenant une boule rouge (R), une verte (V) et une bleue (B) ; 2) lancer une pièce (P ou F) puis un dé tétraédrique numéroté de $1$ à $4$ ; 3) lancer trois fois une pièce.`,
+    questions: [
+      {
+        ask: r`Écris l’univers de l’expérience 1.`,
+        steps: [r`Chaque couleur est un résultat possible.`, r`$U=\{R\,;V\,;B\}$.`],
+        check: { options: [r`$\{R\,;V\,;B\}$`, r`$\{R\}$`, r`$\{1\,;2\,;3\}$`, r`$\{(R,V)\,;(V,B)\}$`], correct: 0 },
+      },
+      {
+        ask: r`Combien d’éventualités compte l’expérience 2 ? Donne un exemple.`,
+        steps: [r`Une éventualité est un couple (pièce ; dé) : $2\times 4=8$ éventualités.`, r`Par exemple $(P\,;3)$.`],
+        check: { options: [r`$8$ ; par exemple $(P\,;3)$`, r`$6$ ; par exemple $(P\,;3)$`, r`$8$ ; par exemple $(3\,;5)$`, r`$4$ ; par exemple $P$`], correct: 0 },
+      },
+      {
+        ask: r`Combien d’éventualités compte l’expérience 3 ?`,
+        steps: [r`Chaque éventualité est un triplet de $\{P\,;F\}$.`, r`$2^3=8$ éventualités.`],
+        check: { options: [r`$8$`, r`$6$`, r`$3$`, r`$9$`], correct: 0 },
+      },
+      {
+        ask: r`Au lancer d’un dé à six faces, « obtenir un nombre pair » est-il une éventualité ?`,
+        steps: [r`Une éventualité est un seul résultat possible.`, r`Non : c’est un ensemble de trois éventualités, $\{2\,;4\,;6\}$ (un événement).`],
+        check: { options: ['Non, c’est un événement de 3 éventualités', 'Oui, c’est une éventualité', 'Non, c’est l’univers', 'Oui, c’est un événement impossible'], correct: 0 },
+      },
+    ],
+  },
+
+  [`${PR}_p02`]: {
+    id: `${PR}_p02_devoir`,
+    statement: r`On lance un dé équilibré à huit faces numérotées de $1$ à $8$. On considère : $A$ « obtenir $9$ » ; $B$ « obtenir un nombre inférieur ou égal à $8$ » ; $C$ « obtenir $5$ » ; $D$ « obtenir un multiple de $3$ ».`,
+    questions: [
+      {
+        ask: r`Quel est le type de l’événement $A$ ?`,
+        steps: [r`Aucune face ne porte $9$ : $A=\varnothing$.`, r`$A$ est l’événement impossible.`],
+        check: { options: ['Impossible', 'Certain', 'Élémentaire', 'Contraire de B'], correct: 0 },
+      },
+      {
+        ask: r`Quel est le type de l’événement $B$ ?`,
+        steps: [r`Toutes les faces vérifient « $\leq 8$ » : $B=U$.`, r`$B$ est l’événement certain.`],
+        check: { options: ['Certain', 'Impossible', 'Élémentaire', 'Incompatible avec U'], correct: 0 },
+      },
+      {
+        ask: r`Quel est le type de l’événement $C$ ?`,
+        steps: [r`$C=\{5\}$ contient une seule éventualité.`, r`$C$ est un événement élémentaire.`],
+        check: { options: ['Élémentaire', 'Certain', 'Impossible', 'Contraire'], correct: 0 },
+      },
+      {
+        ask: r`Écris $D$ en extension. L’éventualité $4$ réalise-t-elle $D$ ?`,
+        steps: [r`Multiples de $3$ entre $1$ et $8$ : $D=\{3\,;6\}$.`, r`$4\notin D$ : non, $4$ ne réalise pas $D$.`],
+        check: { options: [r`$\{3\,;6\}$ ; non`, r`$\{3\,;6\,;9\}$ ; non`, r`$\{3\,;6\}$ ; oui`, r`$\{0\,;3\,;6\}$ ; non`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${PR}_p03`]: {
+    id: `${PR}_p03_devoir`,
+    statement: r`On lance un dé à six faces. On considère $A$ « obtenir un nombre pair », $B$ « obtenir un nombre supérieur ou égal à $4$ » et $C$ « obtenir $1$ ».`,
+    questions: [
+      {
+        ask: r`Écris $A$ et $B$ en extension, puis $A\cap B$.`,
+        steps: [r`$A=\{2\,;4\,;6\}$ et $B=\{4\,;5\,;6\}$.`, r`$A\cap B=\{4\,;6\}$.`],
+        check: { options: [r`$\{4\,;6\}$`, r`$\{2\,;4\,;5\,;6\}$`, r`$\{6\}$`, r`$\{2\,;5\}$`], correct: 0 },
+      },
+      {
+        ask: r`Détermine $A\cup B$.`,
+        steps: [r`On réunit les éléments de $A$ et de $B$, sans répétition.`, r`$A\cup B=\{2\,;4\,;5\,;6\}$.`],
+        check: { options: [r`$\{2\,;4\,;5\,;6\}$`, r`$\{4\,;6\}$`, r`$\{2\,;4\,;4\,;5\,;6\,;6\}$`, r`$\{1\,;3\}$`], correct: 0 },
+      },
+      {
+        ask: r`Détermine $\overline{A}$.`,
+        steps: [r`Ce sont les éventualités qui ne réalisent pas $A$.`, r`$\overline{A}=\{1\,;3\,;5\}$ (« obtenir un nombre impair »).`],
+        check: { options: [r`$\{1\,;3\,;5\}$`, r`$\{2\,;4\,;6\}$`, r`$\{1\,;2\,;3\}$`, r`$\varnothing$`], correct: 0 },
+      },
+      {
+        ask: r`$A$ et $C$ sont-ils incompatibles ?`,
+        steps: [r`$A\cap C=\{2\,;4\,;6\}\cap\{1\}=\varnothing$.`, r`Oui, ils sont incompatibles.`],
+        check: { options: [r`Oui, car $A\cap C=\varnothing$`, r`Non, car $A\cup C\neq U$`, r`Non, car $C$ est élémentaire`, r`Oui, car $A\cup C=U$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${PR}_p04`]: {
+    id: `${PR}_p04_devoir`,
+    statement: r`Un dé truqué donne les probabilités suivantes : $P(1)=0{,}1$ ; $P(2)=0{,}2$ ; $P(3)=0{,}1$ ; $P(4)=0{,}2$ ; $P(5)=0{,}15$ ; $P(6)=p$. On note $A$ « obtenir un nombre pair » et $B$ « obtenir $5$ ou $6$ ».`,
+    questions: [
+      {
+        ask: r`Calcule $p$.`,
+        steps: [r`La somme des probabilités vaut $1$ : $0{,}1+0{,}2+0{,}1+0{,}2+0{,}15+p=1$.`, r`$0{,}75+p=1$, donc $p=0{,}25$.`],
+        check: { options: [r`$0{,}25$`, r`$0{,}15$`, r`$0{,}75$`, r`$0{,}2$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $P(A)$.`,
+        steps: [r`$P(A)=P(2)+P(4)+P(6)$.`, r`$=0{,}2+0{,}2+0{,}25=0{,}65$.`],
+        check: { options: [r`$0{,}65$`, r`$0{,}5$`, r`$0{,}35$`, r`$0{,}6$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $P(\overline{A})$.`,
+        steps: [r`$P(\overline{A})=1-P(A)$.`, r`$=1-0{,}65=0{,}35$.`],
+        check: { options: [r`$0{,}35$`, r`$0{,}65$`, r`$0{,}5$`, r`$0{,}45$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $P(A\cup B)$.`,
+        steps: [r`$P(B)=0{,}15+0{,}25=0{,}4$ et $A\cap B=\{6\}$, donc $P(A\cap B)=0{,}25$.`, r`$P(A\cup B)=0{,}65+0{,}4-0{,}25=0{,}8$.`],
+        check: { options: [r`$0{,}8$`, r`$1{,}05$`, r`$0{,}55$`, r`$0{,}9$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${PR}_p05`]: {
+    id: `${PR}_p05_devoir`,
+    statement: r`1) Un sachet contient $20$ jetons indiscernables au toucher, numérotés de $1$ à $20$ ; on en tire un. 2) On lance un dé tétraédrique équilibré (faces $1$ à $4$). 3) Un dé à six faces est truqué : la face $6$ a la probabilité $\dfrac{1}{3}$ et les cinq autres faces ont la même probabilité.`,
+    questions: [
+      {
+        ask: r`L’expérience 1 est-elle en situation d’équiprobabilité ? Quelle est la probabilité de chaque jeton ?`,
+        steps: [r`« Indiscernables au toucher » : tous les jetons ont la même chance.`, r`$\mathrm{Card}(U)=20$ : chaque jeton a la probabilité $\dfrac{1}{20}$.`],
+        check: { options: [r`Oui ; $\dfrac{1}{20}$`, r`Non ; $\dfrac{1}{20}$`, r`Oui ; $\dfrac{1}{2}$`, r`Oui ; $20$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est la probabilité de chaque face du dé tétraédrique ?`,
+        steps: [r`Dé équilibré : équiprobabilité sur $4$ faces.`, r`Chaque face a la probabilité $\dfrac{1}{4}$.`],
+        check: { options: [r`$\dfrac{1}{4}$`, r`$\dfrac{1}{6}$`, r`$\dfrac{1}{3}$`, r`$4$`], correct: 0 },
+      },
+      {
+        ask: r`Dans l’expérience 3, quelle est la probabilité de la face $1$ ? Y a-t-il équiprobabilité ?`,
+        steps: [r`Les cinq autres faces se partagent $1-\dfrac{1}{3}=\dfrac{2}{3}$ : chacune a $\dfrac{2}{3}\div 5=\dfrac{2}{15}$.`, r`$\dfrac{2}{15}\neq\dfrac{1}{3}$ : pas d’équiprobabilité.`],
+        check: { options: [r`$\dfrac{2}{15}$ ; non`, r`$\dfrac{1}{6}$ ; oui`, r`$\dfrac{2}{3}$ ; non`, r`$\dfrac{1}{5}$ ; non`], correct: 0 },
+      },
+      {
+        ask: r`Dans l’expérience 3, calcule la probabilité d’obtenir un nombre pair.`,
+        steps: [r`$P(2)+P(4)+P(6)=\dfrac{2}{15}+\dfrac{2}{15}+\dfrac{5}{15}$.`, r`$=\dfrac{9}{15}=\dfrac{3}{5}$.`],
+        check: { options: [r`$\dfrac{3}{5}$`, r`$\dfrac{1}{2}$`, r`$\dfrac{4}{15}$`, r`$\dfrac{7}{15}$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${PR}_p06`]: {
+    id: `${PR}_p06_devoir`,
+    statement: r`Une urne contient $10$ boules indiscernables au toucher : $5$ rouges, $3$ vertes et $2$ blanches. Par ailleurs, deux événements $A$ et $B$ d’une autre expérience vérifient $P(A)=0{,}4$, $P(B)=0{,}35$ et $P(A\cap B)=0{,}1$.`,
+    questions: [
+      {
+        ask: r`On tire une boule. Quelle est la probabilité qu’elle soit rouge ?`,
+        steps: [r`Équiprobabilité : $P=\dfrac{\text{cas favorables}}{\text{cas possibles}}=\dfrac{5}{10}$.`, r`$P=\dfrac{1}{2}$.`],
+        check: { options: [r`$\dfrac{1}{2}$`, r`$\dfrac{1}{5}$`, r`$\dfrac{5}{3}$`, r`$\dfrac{1}{3}$`], correct: 0 },
+      },
+      {
+        ask: r`On tire une boule. Quelle est la probabilité qu’elle ne soit pas blanche ?`,
+        steps: [r`$P(\text{blanche})=\dfrac{2}{10}=\dfrac{1}{5}$.`, r`$P(\text{non blanche})=1-\dfrac{1}{5}=\dfrac{4}{5}$.`],
+        check: { options: [r`$\dfrac{4}{5}$`, r`$\dfrac{1}{5}$`, r`$\dfrac{3}{5}$`, r`$\dfrac{1}{2}$`], correct: 0 },
+      },
+      {
+        ask: r`On tire simultanément $2$ boules. Quelle est la probabilité d’obtenir $2$ boules rouges ?`,
+        steps: [r`Cas possibles : $C_{10}^2=45$ ; cas favorables : $C_5^2=10$.`, r`$P=\dfrac{10}{45}=\dfrac{2}{9}$.`],
+        check: { options: [r`$\dfrac{2}{9}$`, r`$\dfrac{1}{4}$`, r`$\dfrac{1}{2}$`, r`$\dfrac{1}{9}$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $P(A\cup B)$.`,
+        steps: [r`$P(A\cup B)=P(A)+P(B)-P(A\cap B)$.`, r`$=0{,}4+0{,}35-0{,}1=0{,}65$.`],
+        check: { options: [r`$0{,}65$`, r`$0{,}75$`, r`$0{,}85$`, r`$0{,}14$`], correct: 0 },
       },
     ],
   },
