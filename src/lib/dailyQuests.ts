@@ -11,7 +11,9 @@
  * - Les quêtes du jour sont figées à leur premier calcul : elles ne changent pas dans la journée.
  * - Récompense : un coffre par quête finie, tiré et donné par le serveur.
  */
-import type { ClassSlot, Subject } from '../types';
+import type { BurnoutPlan, ClassSlot, Subject } from '../types';
+import { eveningSession, lessonsCapacity, SESSION_MINUTES_PER_LESSON, subjectWeight } from './burnout/weekPlan';
+import { readRebalance } from './burnout/dailyRule';
 import type { CurriculumGradeLevel } from './curriculum/types';
 import type { SubjectCardModel } from './curriculum/mastery';
 import { matchSubjectToStemCurriculum } from './curriculum/curriculumMatcher';
@@ -135,6 +137,31 @@ export interface QuestInput {
   seed: string;
   /** Devoirs de J-7 à J-1 (le plus proche d'abord), avec la préparation des chapitres du devoir en %. */
   homework?: { id: string; subjectKey: string; kind: HomeworkKind; date: string; readiness: number }[];
+  /** Priorité de la matière dans la série (C : maths/physique…), par carte : départage à travail égal, comme l'aperçu de l'accueil. */
+  weights?: Record<string, number>;
+  /** Soir de semaine avec le rythme validé à l'accueil : temps de travail du créneau et rattrapage du soir. */
+  session?: { workMinutes: number; catchUpMinutes: number } | null;
+}
+
+/**
+ * Programme du soir ajusté au créneau validé (accueil anti-burnout, 2026-12-12) :
+ * - le rattrapage (« Rééquilibrer sans stress ») ajoute des mini-leçons, la première ligne d'abord (7 au plus) ;
+ * - le total ne dépasse pas ce qui tient dans le créneau (4 au moins par ligne : minimum du serveur).
+ */
+export function fitToSession(quests: DailyQuest[], capacity: number, extraLessons: number): DailyQuest[] {
+  const t = quests.map((q) => q.target);
+  let extra = Math.max(0, extraLessons);
+  for (let i = 0; i < t.length && extra > 0; i++) {
+    const add = Math.min(extra, QUEST_MAX_LESSONS - t[i]);
+    if (add > 0) { t[i] += add; extra -= add; }
+  }
+  while (t.reduce((a, b) => a + b, 0) > capacity) {
+    let k = -1;
+    for (let i = 0; i < t.length; i++) if (t[i] > QUEST_MIN_LESSONS && (k < 0 || t[i] > t[k])) k = i;
+    if (k < 0) break;
+    t[k]--;
+  }
+  return quests.map((q, i) => (t[i] === q.target ? q : { ...q, target: t[i] }));
 }
 
 /** Quête d'un devoir : 4 à 7 mini-leçons selon la préparation de SES chapitres. */
@@ -154,7 +181,11 @@ function homeworkQuest(card: QuestInput['cards'][number], hw: NonNullable<QuestI
 /** Les quêtes du jour (calcul pur, testé à part). */
 export function buildDailyQuests(input: QuestInput): QuestDay {
   const { today, classDays, seed } = input;
-  const count = isWeekend(today) ? WEEKEND_QUEST_COUNT : QUEST_COUNT;
+  // Soir de semaine avec un rythme validé : 2 lignes seulement si le créneau en contient au moins 2 × 4 mini-leçons
+  const session = !isWeekend(today) && input.session ? input.session : null;
+  const capacity = session ? lessonsCapacity(session.workMinutes + session.catchUpMinutes) : Infinity;
+  const count = isWeekend(today) ? WEEKEND_QUEST_COUNT : capacity < 2 * QUEST_MIN_LESSONS ? 1 : QUEST_COUNT;
+  const weights = input.weights || {};
   // Avec un emploi du temps : SEULEMENT ses matières (fondateur, 2026-12-10 : « Algorithmique » n'est pas dans
   // mon EDT, pourquoi on me la propose ?). Sans emploi du temps : toutes les matières de la classe.
   const hasTimetable = Object.keys(classDays).length > 0;
@@ -164,7 +195,7 @@ export function buildDailyQuests(input: QuestInput): QuestDay {
   const pool = open.length >= count ? open : cards;
   const tie = (key: string) => hash(`${seed}|${today}|${key}`);
   const leastWorked = (minutes: Record<string, number>) => (a: { key: string }, b: { key: string }) =>
-    (minutes[a.key] || 0) - (minutes[b.key] || 0) || tie(a.key) - tie(b.key);
+    (minutes[a.key] || 0) - (minutes[b.key] || 0) || (weights[b.key] ?? 1) - (weights[a.key] ?? 1) || tie(a.key) - tie(b.key);
 
   // Devoirs proches d'abord : ils PRENNENT la place de quêtes de révision (il reste toujours au moins une révision)
   const hwQuests: DailyQuest[] = [];
@@ -199,10 +230,7 @@ export function buildDailyQuests(input: QuestInput): QuestDay {
   }
 
   const weekMinutes = Object.values(input.minutes7).reduce((a, v) => a + (Number(v) || 0), 0);
-  return {
-    ymd: today,
-    fromTimetable: hasTimetable,
-    quests: [...hwQuests, ...chosen.map(({ card, reason }) => ({
+  const quests: DailyQuest[] = [...hwQuests, ...chosen.map(({ card, reason }) => ({
       id: `${today}:${card.key}`,
       subjectKey: card.key,
       title: card.title,
@@ -210,7 +238,11 @@ export function buildDailyQuests(input: QuestInput): QuestDay {
       glyph: card.glyph,
       target: revisionTarget(card.percent, weekMinutes, hash(`size|${seed}|${today}|${card.key}`)),
       reason,
-    }))],
+    }))];
+  return {
+    ymd: today,
+    fromTimetable: hasTimetable,
+    quests: session ? fitToSession(quests, capacity, Math.round(session.catchUpMinutes / SESSION_MINUTES_PER_LESSON)) : quests,
   };
 }
 
@@ -237,10 +269,58 @@ function writeJson(key: string, value: unknown): void {
 }
 
 /** Quêtes du jour de l'élève : calculées une fois par jour puis gardées telles quelles. */
+export interface QuestTimetable {
+  subjects: Subject[];
+  classSlots: ClassSlot[];
+  grade: CurriculumGradeLevel | null;
+  /** Rythme validé à l'accueil anti-burnout (créneau, méthode, jours chargés) */
+  rhythm?: BurnoutPlan | null;
+}
+
+/** Priorité de chaque carte dans la série de l'élève (départage à travail égal). */
+function weightsOf(cards: SubjectCardModel[], grade: CurriculumGradeLevel | null): Record<string, number> {
+  return Object.fromEntries(cards.map((c) => [c.key, subjectWeight(c.title, grade || '')]));
+}
+
+/** Créneau du soir `ymd` (lundi → vendredi) et rattrapage prévu ce soir-là ; null sans rythme ou le week-end. */
+function sessionInput(uid: string, rhythm: BurnoutPlan | null | undefined, ymd: string): QuestInput['session'] {
+  if (!rhythm) return null;
+  const evening = eveningSession(rhythm, weekdayOf(ymd));
+  if (!evening) return null;
+  const catchUp = (readRebalance(uid)?.plan || []).find((c) => c.ymd === ymd)?.minutes || 0;
+  return { workMinutes: evening.workMinutes, catchUpMinutes: catchUp };
+}
+
+function rhythmContext(rhythm: BurnoutPlan | null | undefined, session: QuestInput['session']): string {
+  if (!rhythm) return '';
+  return `${rhythm.start}-${rhythm.end}-${rhythm.pauseStyle}-${rhythm.heavyDayCap ?? ''}-${rhythm.heavyDays.join('')}-${session?.catchUpMinutes ?? 0}`;
+}
+
+/**
+ * Programme prévu pour un autre soir de la semaine (tableau de l'onglet EDT) : même calcul que les quêtes,
+ * avec le travail fait jusqu'ici. Aujourd'hui : utiliser getDailyQuests (programme figé de la journée).
+ */
+export function predictEveningQuests(uid: string, cards: SubjectCardModel[], timetable: QuestTimetable, ymd: string): DailyQuest[] {
+  if (!cards.length) return [];
+  const classDays = classDaysByCard(cards, timetable.subjects, timetable.classSlots, timetable.grade);
+  const now = localYmd();
+  return buildDailyQuests({
+    today: ymd,
+    cards,
+    classDays,
+    minutes7: getMinutesBySubject(uid, 7, now),
+    minutes14: getMinutesBySubject(uid, 14, now),
+    seed: uid,
+    homework: homeworkInput(uid, Object.keys(classDays).length ? cards.filter((c) => classDays[c.key]?.length) : cards, ymd),
+    weights: weightsOf(cards, timetable.grade),
+    session: sessionInput(uid, timetable.rhythm, ymd),
+  }).quests;
+}
+
 export function getDailyQuests(
   uid: string,
   cards: SubjectCardModel[],
-  timetable: { subjects: Subject[]; classSlots: ClassSlot[]; grade: CurriculumGradeLevel | null },
+  timetable: QuestTimetable,
   today: string = localYmd(),
 ): QuestDay | null {
   const classDays = classDaysByCard(cards, timetable.subjects, timetable.classSlots, timetable.grade);
@@ -251,7 +331,9 @@ export function getDailyQuests(
     setTimeout(() => pruneHomeworkOutsideTimetable(uid, keep), 0);
   }
   const homework = homeworkInput(uid, Object.keys(classDays).length ? cards.filter((c) => classDays[c.key]?.length) : cards, today);
-  const context = questContext(cards, classDays, timetable.grade);
+  const session = sessionInput(uid, timetable.rhythm, today);
+  // Rythme modifié ou rattrapage ajouté : le programme du soir est recalculé
+  const context = `${questContext(cards, classDays, timetable.grade)}|${rhythmContext(timetable.rhythm, session)}`;
   const saved = readJson<QuestDay>(DAY_KEY(uid));
   const savedToday = saved && saved.ymd === today && Array.isArray(saved.quests) && saved.quests.length ? saved : null;
   // Fondateur, 2026-12-12 : nouvel emploi du temps, matière ajoutée ou retirée, autre classe (lycée → LMD) :
@@ -272,6 +354,8 @@ export function getDailyQuests(
       minutes14: getMinutesBySubject(uid, 14, today),
       seed: uid,
       homework,
+      weights: weightsOf(cards, timetable.grade),
+      session,
     }),
     context,
   };

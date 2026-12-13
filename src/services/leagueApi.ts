@@ -72,6 +72,6 @@ export const DIVISION_STYLES: Record<number, { name: string; badge: string; ring
   1: { name: 'Bronze', badge: 'bg-amber-800', ring: 'ring-amber-700/40', text: 'text-amber-800 dark:text-amber-400' },
   2: { name: 'Argent', badge: 'bg-slate-400', ring: 'ring-slate-400/50', text: 'text-slate-600 dark:text-slate-300' },
   3: { name: 'Gold', badge: 'bg-yellow-500', ring: 'ring-yellow-500/50', text: 'text-yellow-700 dark:text-yellow-300' },
-  4: { name: 'Diamant', badge: 'bg-blue-600', ring: 'ring-blue-500/50', text: 'text-blue-700 dark:text-blue-300' },
+  4: { name: 'Diamant', badge: 'bg-blue-600', ring: 'ring-blue-500/50', text: 'text-blue-600 dark:text-blue-300' },
   5: { name: 'Perle', badge: 'bg-pink-500', ring: 'ring-pink-500/50', text: 'text-pink-700 dark:text-pink-300' },
 };

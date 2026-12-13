@@ -57,7 +57,7 @@ export const SubjectBackpack: React.FC<{
         onClick={() => { click(); setOpen((o) => !o); }}
         aria-label={`Mes matières : ${cards.length}`}
         aria-expanded={open}
-        className="flex shrink-0 items-center gap-1 rounded-xl px-1 py-0.5 text-[17px] font-black tabular-nums text-blue-700 active:scale-95 dark:text-blue-300 cursor-pointer"
+        className="flex shrink-0 items-center gap-1 rounded-xl px-1 py-0.5 text-[17px] font-black tabular-nums text-blue-600 active:scale-95 dark:text-blue-300 cursor-pointer"
       >
         <BackpackIcon size={30} />
         <span>{cards.length}</span>

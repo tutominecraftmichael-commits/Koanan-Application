@@ -1,0 +1,126 @@
+/**
+ * Étape 5a de l'accueil anti-burnout : la classe (et le pays, discret).
+ * Seconde, Première A/C/D, Terminale A/C/D, Université (licence ENTD / SRIT, autre licence, BTS ou prépa).
+ * La classe lue sur l'emploi du temps est proposée d'office.
+ */
+import React, { useState } from 'react';
+import { ArrowLeft, Check, GraduationCap, Library, School, Sprout } from 'lucide-react';
+import { IconTile, KB_BG, KB_CARD, KB_PRIMARY, type Tone } from './ui';
+import type { CurriculumGradeLevel } from '../../../lib/curriculum/types';
+import { COUNTRIES } from '../../../lib/country';
+
+const LYCEE: Array<{ level: string; tone: Tone; icon: React.ElementType; options: Array<{ id: CurriculumGradeLevel; label: string }> }> = [
+  { level: 'Seconde', tone: 'emerald', icon: Sprout, options: [{ id: 'seconde_a', label: 'A' }, { id: 'seconde_c', label: 'C' }] },
+  { level: 'Première', tone: 'violet', icon: School, options: [{ id: 'premiere_a1', label: 'A1' }, { id: 'premiere_a2', label: 'A2' }, { id: 'premiere_c', label: 'C' }, { id: 'premiere_d', label: 'D' }] },
+  { level: 'Terminale', tone: 'blue', icon: GraduationCap, options: [{ id: 'terminale_a1', label: 'A1' }, { id: 'terminale_a2', label: 'A2' }, { id: 'terminale_c', label: 'C' }, { id: 'terminale_d', label: 'D' }] },
+];
+
+const UNIVERSITE: Array<{ id: CurriculumGradeLevel; label: string; hint: string }> = [
+  { id: 'lmd_entd_l1', label: 'Licence 1 ENTD', hint: 'Économie numérique' },
+  { id: 'lmd_srit_l1', label: 'Licence 1 SRIT', hint: 'Réseaux et télécoms' },
+  { id: 'superieur_lmd', label: 'Autre licence', hint: 'Université ou grande école' },
+  { id: 'superieur_bts', label: 'BTS ou prépa', hint: 'Brevet de technicien supérieur, classes prépa' },
+];
+
+const isUniversity = (g: CurriculumGradeLevel | null) => Boolean(g && UNIVERSITE.some((u) => u.id === g));
+
+export const ClassStep: React.FC<{
+  initialGrade: CurriculumGradeLevel | null;
+  initialCountry: string;
+  onBack: () => void;
+  onDone: (grade: CurriculumGradeLevel, country: string) => void;
+}> = ({ initialGrade, initialCountry, onBack, onDone }) => {
+  const [grade, setGrade] = useState<CurriculumGradeLevel | null>(initialGrade);
+  const [uni, setUni] = useState(isUniversity(initialGrade));
+  const [country, setCountry] = useState(initialCountry);
+
+  const chip = (selected: boolean) =>
+    `flex h-12 min-w-[56px] flex-1 items-center justify-center rounded-xl border-2 text-[15px] font-extrabold transition-colors cursor-pointer ${
+      selected ? 'border-blue-600 bg-blue-600 text-white shadow-[0_3px_0_#1E40AF]' : 'border-[#E2E8F0] bg-white text-[#0F172A] shadow-[0_3px_0_#E2E8F0] hover:border-blue-300'
+    }`;
+
+  return (
+    <div className={`flex min-h-[100dvh] flex-col ${KB_BG}`}>
+      <div className="flex items-center px-4 pt-[max(0.75rem,env(safe-area-inset-top))]">
+        <button type="button" onClick={onBack} aria-label="Retour" className="flex h-10 w-10 items-center justify-center rounded-xl text-[#64748B] hover:bg-slate-100 cursor-pointer">
+          <ArrowLeft className="h-5 w-5" />
+        </button>
+      </div>
+      <div className="kb-stagger mx-auto flex w-full max-w-md flex-1 flex-col px-5 pb-32 pt-3">
+        <h1 className="m-0 text-[27px] font-extrabold leading-tight tracking-tight text-[#0F172A]">Tu es en quelle classe ?</h1>
+        <p className="m-0 mt-2 text-[15px] leading-snug text-[#64748B]">Pour te donner les bonnes matières et le programme de ta série.</p>
+
+        <div className="kb-stagger mt-6 space-y-4">
+          {LYCEE.map((row) => (
+            <div key={row.level} className={`p-3.5 ${KB_CARD}`}>
+              <p className="m-0 mb-2.5 flex items-center gap-2.5 text-[15px] font-extrabold text-[#0F172A]"><IconTile tone={row.tone} icon={row.icon} size={32} />{row.level}</p>
+              <div className="flex gap-2">
+                {row.options.map((o) => (
+                  <button key={o.id} type="button" aria-pressed={grade === o.id} aria-label={`${row.level} ${o.label}`} onClick={() => { setGrade(o.id); setUni(false); }} className={chip(grade === o.id)}>
+                    {o.label}
+                  </button>
+                ))}
+              </div>
+            </div>
+          ))}
+
+          <div className={`p-3.5 ${KB_CARD}`}>
+            <p className="m-0 mb-2.5 flex items-center gap-2.5 text-[15px] font-extrabold text-[#0F172A]"><IconTile tone="amber" icon={Library} size={32} />Après le bac</p>
+            <button
+              type="button"
+              aria-expanded={uni}
+              onClick={() => { setUni(true); if (!isUniversity(grade)) setGrade(null); }}
+              className={`${chip(uni)} w-full`}
+            >
+              Université
+            </button>
+            {uni && (
+              <ul className="kb-stagger m-0 mt-2 list-none space-y-2 p-0">
+                {UNIVERSITE.map((u) => (
+                  <li key={u.id}>
+                    <button
+                      type="button"
+                      aria-pressed={grade === u.id}
+                      onClick={() => setGrade(u.id)}
+                      className={`flex w-full items-center gap-3 rounded-xl border-2 px-4 py-3 text-left transition-colors cursor-pointer ${grade === u.id ? 'border-blue-600 bg-blue-50' : 'border-[#E2E8F0] bg-white hover:border-blue-300'}`}
+                    >
+                      <span className="min-w-0 flex-1">
+                        <span className="block text-[15px] font-semibold text-[#0F172A]">{u.label}</span>
+                        <span className="block text-[13px] text-[#64748B]">{u.hint}</span>
+                      </span>
+                      {grade === u.id && <Check className="h-5 w-5 shrink-0 text-blue-600" strokeWidth={3} />}
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </div>
+        </div>
+
+        <label className={`mt-4 flex items-center justify-between gap-3 px-4 py-3 ${KB_CARD}`}>
+          <span className="text-[14px] text-[#64748B]">Pays</span>
+          <select
+            value={country}
+            onChange={(e) => setCountry(e.target.value)}
+            className="max-w-[60%] cursor-pointer appearance-none bg-transparent text-right text-[15px] font-semibold text-[#0F172A] outline-none"
+          >
+            {COUNTRIES.map((c) => <option key={c.code} value={c.code}>{c.name}</option>)}
+          </select>
+        </label>
+      </div>
+
+      <div className="kb-dock fixed inset-x-0 bottom-0 z-30 border-t border-slate-100 bg-white/95 px-5 pb-[max(1rem,env(safe-area-inset-bottom))] pt-3 backdrop-blur">
+        <div className="mx-auto max-w-md">
+          <button
+            type="button"
+            disabled={!grade}
+            onClick={() => grade && onDone(grade, country)}
+            className={KB_PRIMARY}
+          >
+            Voir ma semaine
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+};

@@ -1,9 +1,8 @@
 import React, { useMemo, useState } from 'react';
-import { ArrowLeft, ChevronRight, Sparkles } from 'lucide-react';
+import { ArrowLeft, ChevronRight } from 'lucide-react';
 import type { SubjectCardModel } from '../../lib/curriculum/mastery';
 import { getMinutesBySubject, getSubjectMinutes } from '../../lib/studyChrono';
 import { localYmd } from '../../lib/curriculum/reviewMemory';
-import { SubjectGlyph } from './SubjectGlyph';
 import { useSubjectCards } from './useSubjectCards';
 import type { CurriculumGradeLevel } from '../../lib/curriculum/types';
 import type { ClassSlot, Subject } from '../../types';
@@ -194,34 +193,33 @@ export const SubjectStatsView: React.FC<{ userId: string; card: SubjectCardModel
   return (
     <div>
       <BackButton label={backLabel} onClick={onBack} />
-      <header className="mb-3 flex items-center gap-3">
-        <SubjectGlyph glyph={card.glyph} color={card.color} />
+      <header className="mb-3 px-1">
         <div className="min-w-0">
-          <h1 className="truncate text-[19px] font-extrabold text-slate-900 dark:text-white">Statistiques · {card.title}</h1>
+          <h1 className="text-[20px] font-bold text-slate-900 dark:text-white">Statistiques · {card.title}</h1>
           {card.tracks.length > 1 && (
-            <p className="text-[12.5px] font-semibold text-slate-500 dark:text-slate-400">{card.tracks.map((t) => t.name).join(' + ')}</p>
+            <p className="text-[13px] text-slate-600 dark:text-slate-400">{card.tracks.map((t) => t.name).join(' + ')}</p>
           )}
         </div>
       </header>
 
-      <section className="rounded-2xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
+      <section className="rounded-xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
         <div className="flex items-start gap-3">
           <div className="min-w-0 flex-1">
-            <h2 className="text-[13px] font-extrabold text-slate-900 dark:text-white">Temps d’étude cette semaine</h2>
-            <p className="mt-0.5 text-[24px] font-black leading-tight tabular-nums text-slate-900 dark:text-white">{formatMinutes(total)}</p>
-            <p className={`text-[12.5px] font-bold ${diff > 0 ? 'text-emerald-700 dark:text-emerald-400' : 'text-slate-500 dark:text-slate-400'}`}>{compare}</p>
+            <h2 className="text-[12px] font-semibold uppercase tracking-[0.06em] text-slate-600 dark:text-slate-400">Temps d’étude cette semaine</h2>
+            <p className="mt-1 text-[24px] font-bold leading-tight tabular-nums text-slate-900 dark:text-white">{formatMinutes(total)}</p>
+            <p className={`text-[13px] font-medium ${diff > 0 ? 'text-emerald-700 dark:text-emerald-400' : 'text-slate-600 dark:text-slate-400'}`}>{compare}</p>
           </div>
           {/* XP gagnés au total dans la matière, à côté de la courbe */}
-          <div className="shrink-0 rounded-xl border border-amber-200 bg-amber-50 px-3 py-2 text-center dark:border-amber-400/30 dark:bg-amber-400/10">
-            <p className="flex items-center justify-center gap-1 text-[10.5px] font-extrabold uppercase tracking-wider text-amber-800 dark:text-amber-300"><Sparkles className="h-3 w-3" />XP gagnés</p>
-            <p className="text-[22px] font-black leading-tight tabular-nums text-slate-900 dark:text-white">{xp}</p>
-            <p className="text-[10.5px] font-semibold text-slate-500 dark:text-slate-400">au total</p>
+          <div className="shrink-0 rounded-lg border border-slate-200 px-3 py-2 text-center dark:border-slate-800">
+            <p className="text-[12px] text-slate-600 dark:text-slate-400">XP gagnés</p>
+            <p className="text-[22px] font-bold leading-tight tabular-nums text-slate-900 dark:text-white">{xp}</p>
+            <p className="text-[11px] text-slate-600 dark:text-slate-400">au total</p>
           </div>
         </div>
         <div className="mt-3">
-          <WeekCompareChart thisWeek={thisWeek} lastWeek={lastWeek} todayIdx={todayIdx} color={card.color} label={`Temps d’étude en ${card.title} : cette semaine et la semaine dernière`} />
+          <WeekCompareChart thisWeek={thisWeek} lastWeek={lastWeek} todayIdx={todayIdx} color="#2563EB" label={`Temps d’étude en ${card.title} : cette semaine et la semaine dernière`} />
         </div>
-        <p className="mt-2 text-[12px] font-semibold text-slate-500 dark:text-slate-400">Seul le temps où tu travailles vraiment est compté.</p>
+        <p className="mt-2 text-[12.5px] text-slate-600 dark:text-slate-400">Seul le temps où tu travailles vraiment est compté.</p>
       </section>
     </div>
   );
@@ -254,10 +252,10 @@ export const AllSubjectsStatsView: React.FC<{
       {onBack && <BackButton label="Matières" onClick={onBack} />}
       <header className="mb-3 flex items-end justify-between gap-3 px-1">
         <div>
-          <h1 className="text-[20px] font-extrabold tracking-tight text-slate-900 dark:text-white">Mes statistiques</h1>
-          <p className="text-[13px] font-semibold text-slate-500 dark:text-slate-400">Heures passées dans chaque matière</p>
+          <h1 className="text-[22px] font-bold tracking-tight text-slate-900 dark:text-white">Mes statistiques</h1>
+          <p className="text-[13px] text-slate-600 dark:text-slate-400">Heures passées dans chaque matière</p>
         </div>
-        <div role="tablist" aria-label="Période" className="flex shrink-0 rounded-xl bg-slate-100 p-1 dark:bg-slate-800/70">
+        <div role="tablist" aria-label="Période" className="flex shrink-0 rounded-lg border border-slate-200 bg-slate-100 p-1 dark:border-slate-800 dark:bg-slate-800/70">
           {([7, 0] as const).map((p) => (
             <button
               key={p}
@@ -265,7 +263,7 @@ export const AllSubjectsStatsView: React.FC<{
               role="tab"
               aria-selected={period === p}
               onClick={() => setPeriod(p)}
-              className={`rounded-lg px-2.5 py-1 text-[12px] font-extrabold cursor-pointer ${period === p ? 'bg-white text-slate-900 shadow-sm dark:bg-slate-900 dark:text-white' : 'text-slate-500 dark:text-slate-400'}`}
+              className={`min-h-[32px] rounded-md px-2.5 py-1 text-[12.5px] font-semibold cursor-pointer ${period === p ? 'bg-white text-slate-900 shadow-sm dark:bg-slate-900 dark:text-white' : 'text-slate-600 dark:text-slate-400'}`}
             >
               {p ? '7 jours' : 'Depuis le début'}
             </button>
@@ -273,9 +271,9 @@ export const AllSubjectsStatsView: React.FC<{
         </div>
       </header>
 
-      <section className="rounded-2xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
-        <p className="text-[13px] font-semibold text-slate-600 dark:text-slate-300">
-          Total : <span className="font-black tabular-nums text-slate-900 dark:text-white">{formatMinutes(total)}</span>
+      <section className="rounded-xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
+        <p className="text-[13.5px] text-slate-700 dark:text-slate-300">
+          Total : <span className="font-bold tabular-nums text-slate-900 dark:text-white">{formatMinutes(total)}</span>
         </p>
         {items.length >= 3 && (
           <div className="mt-1">
@@ -286,7 +284,7 @@ export const AllSubjectsStatsView: React.FC<{
           <p className="mt-1 text-center text-[12.5px] leading-snug text-slate-500 dark:text-slate-400">Fais une mini-leçon : la figure se remplit avec le temps passé dans chaque matière.</p>
         )}
         {!fromTimetable && (
-          <p className="mt-2 rounded-xl bg-sky-50 px-3 py-2 text-center text-[12.5px] font-semibold leading-snug text-sky-800 dark:bg-sky-400/10 dark:text-sky-300">
+          <p className="mt-2 rounded-lg border border-blue-200 bg-blue-50 px-3 py-2 text-[13px] leading-snug text-slate-800 dark:border-blue-800/60 dark:bg-blue-950/30 dark:text-slate-200">
             Importe ton emploi du temps (onglet EDT) : la figure montrera toutes tes matières, même celles pas encore travaillées.
           </p>
         )}
@@ -296,14 +294,14 @@ export const AllSubjectsStatsView: React.FC<{
             <li key={r.key}>
               <button type="button" onClick={() => onOpenSubject(r.key)} className="group flex w-full items-center gap-2.5 px-1 py-2 text-left hover:bg-slate-50 dark:hover:bg-slate-800/60 cursor-pointer">
                 <span className="h-2.5 w-2.5 shrink-0 rounded-full" style={{ backgroundColor: r.color }} aria-hidden="true" />
-                <span className="min-w-0 flex-1 truncate text-[13px] font-bold text-slate-800 dark:text-slate-100">{r.title}</span>
-                <span className="shrink-0 text-[13px] font-extrabold tabular-nums text-slate-800 dark:text-slate-100">{formatMinutes(r.min)}</span>
+                <span className="min-w-0 flex-1 truncate text-[14px] font-medium text-slate-800 dark:text-slate-100">{r.title}</span>
+                <span className="shrink-0 text-[13.5px] font-semibold tabular-nums text-slate-900 dark:text-slate-100">{formatMinutes(r.min)}</span>
                 <ChevronRight className="h-4 w-4 shrink-0 text-slate-300 group-hover:text-slate-500 dark:text-slate-600" aria-hidden="true" />
               </button>
             </li>
           ))}
         </ul>
-        {ranked.length > 0 && <p className="mt-2 text-[12px] font-semibold text-slate-500 dark:text-slate-400">Touche une matière pour voir sa courbe et ses XP.</p>}
+        {ranked.length > 0 && <p className="mt-2 text-[12.5px] text-slate-600 dark:text-slate-400">Touche une matière pour voir sa courbe et ses XP.</p>}
       </section>
     </div>
   );

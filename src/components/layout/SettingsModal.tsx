@@ -13,10 +13,10 @@ import {
   GraduationCap,
   Save
 } from 'lucide-react';
-import { Zap, Sun, Moon, Palette, Crown, Target, Gem } from 'lucide-react';
+import { Zap, Sun, Moon, Crown, Target, Gem } from 'lucide-react';
 import { studyGoalInfo } from '../../lib/studyGoals';
-import { AnimatedAvatar } from '../../features/avatar/AnimatedAvatar';
-import type { AvatarConfig } from '../../lib/avatar/avatarCatalog';
+import { ProfilePhoto } from '../../features/profile/ProfilePhoto';
+import { getDisplayAvatar } from '../../lib/avatar';
 import type { UserAccount, AcademicGoal } from '../../types';
 import { Button } from '../ui/Button';
 import { DeleteAccountSection } from './DeleteAccountSection';
@@ -62,10 +62,6 @@ interface SettingsModalProps {
   }) => void;
   /** Pays enregistré (absent = ancien compte = Côte d'Ivoire) */
   country?: string;
-  /** Configuration d'avatar animé personnalisé + bouton d'ouverture de l'éditeur */
-  avatarConfig?: AvatarConfig | null;
-  hasCustomizedAvatar?: boolean;
-  onOpenAvatarEditor?: () => void;
   onExportData?: () => void;
   onImportData?: () => void;
   onResetData?: () => void;
@@ -108,9 +104,6 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
   onLogout,
   onDeleteAccount,
   onUpdateProfile,
-  avatarConfig,
-  hasCustomizedAvatar = false,
-  onOpenAvatarEditor,
   onExportData,
   onImportData,
   onResetData,
@@ -245,44 +238,10 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
 
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 dark:bg-slate-950/60 dark:border-slate-800/80 space-y-4">
               
-              {/* Profil : avatar animé centré, anneau doré pour Pro, nom, classe et bouton Personnaliser mon personnage */}
+              {/* Profil : photo (changée depuis la page Profil), nom, classe */}
               <div className="flex flex-col items-center text-center gap-2 pb-4 border-b border-slate-200 dark:border-white/10">
-                <div className="flex flex-col items-center gap-2">
-                  <button
-                    type="button"
-                    onClick={() => onOpenAvatarEditor?.()}
-                    disabled={!onOpenAvatarEditor}
-                    aria-label="Personnaliser mon personnage"
-                    className={`relative rounded-full p-[3px] shrink-0 cursor-pointer group focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-900 disabled:cursor-default ${
-                      currentPlan === 'free' ? 'bg-slate-200 dark:bg-white/15' : 'bg-[conic-gradient(from_210deg,#F5C451,#FDE68A,#B7791F,#F5C451)]'
-                    }`}
-                  >
-                    <AnimatedAvatar
-                      config={avatarConfig}
-                      seed={userAccount?.konanId || displayName}
-                      size={88}
-                      showCustomizeBadge={!hasCustomizedAvatar}
-                      alt={displayName}
-                    />
-                  </button>
-                  {onOpenAvatarEditor && (
-                    <button
-                      type="button"
-                      onClick={onOpenAvatarEditor}
-                      className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-sky-500 hover:bg-sky-400 text-white text-xs font-black shadow-sm cursor-pointer transition-colors"
-                    >
-                      <Palette className="w-3.5 h-3.5" />
-                      <span>Personnaliser mon personnage</span>
-                    </button>
-                  )}
-                </div>
-                <h4 className={`text-[22px] font-extrabold tracking-tight leading-snug break-words ${
-                  currentPlan === 'plus'
-                    ? 'plus-multicolor-shimmer-text'
-                    : currentPlan === 'pro'
-                    ? 'gold-shimmer-text'
-                    : 'text-slate-900 dark:text-white'
-                }`}>{displayName}</h4>
+                <ProfilePhoto name={displayName} src={getDisplayAvatar(userAccount)} size={80} />
+                <h4 className="text-[20px] font-semibold leading-snug break-words text-slate-900 dark:text-white">{displayName}</h4>
                 <p className="text-[13px] text-slate-600 dark:text-slate-400 break-words">
                   {editFiliere || academicLevel || userAccount?.academicLevel || 'Classe non renseignée'}
                   {userAccount?.konanId ? <> · KONAN ID <span className="font-mono">{userAccount.konanId}</span></> : null}

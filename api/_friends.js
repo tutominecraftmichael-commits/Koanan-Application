@@ -111,8 +111,11 @@ export async function publicCards(db, uids) {
 
 /** Ce qu'un élève voit d'un autre (fiche publique), selon le lien entre eux et les réglages de l'autre. */
 function cardFor(card, relation) {
-  const base = { konanId: card.konanId, name: card.name, avatar: card.avatar, avatarConfig: card.avatarConfig || null, classLabel: card.classLabel || '', online: Boolean(card.online), relation };
-  // Profil réservé aux amis : un inconnu ne voit que le nom, la photo et l'ID
+  // KONAN sérieux (2026-12-12) : la photo de profil n'est envoyée qu'aux amis (élèves souvent mineurs) ;
+  // les autres voient les initiales du nom
+  const photo = relation === 'friend' || relation === 'self' ? card.avatar : '';
+  const base = { konanId: card.konanId, name: card.name, avatar: photo, avatarConfig: card.avatarConfig || null, classLabel: card.classLabel || '', online: Boolean(card.online), relation };
+  // Profil réservé aux amis : un inconnu ne voit que le nom, les initiales et l'ID
   if (card.profileVisibility === 'friends' && relation !== 'friend' && relation !== 'self') return { ...base, limited: true, canRequest: card.allowRequests && relation === 'none' };
   return { ...base, totalXp: card.totalXp, friendsCount: card.friendsCount, tier: card.tier, division: card.division, streak: card.streak || 0, litToday: Boolean(card.litToday), canRequest: card.allowRequests && relation === 'none' };
 }

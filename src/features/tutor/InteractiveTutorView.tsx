@@ -4,12 +4,10 @@
 import React, { useState, useEffect, useMemo, useRef } from 'react';
 import {
   Sparkles,
-  Award,
   CheckCircle2,
   AlertCircle,
   ArrowRight,
   Check,
-  Target,
   Brain,
   BookOpen,
 
@@ -40,7 +38,6 @@ import type {
   TutorPointSessionItem,
   TutorSessionPayload
 } from '../../lib/curriculum/types';
-import { STEM_SUBJECTS } from '../../lib/curriculum/types';
 import {
   buildFocusedPointPayload,
   buildTutorSessionPayload,
@@ -61,7 +58,6 @@ import { isLyceeGrade } from '../../lib/curriculum/types';
 import { OralStoryCard } from './OralStoryCard';
 import { InteractiveLabCard } from './InteractiveLabCard';
 import { getOralStoryForPoint, hasHeardStory, markStoryHeard } from './storyBuilder';
-import { KonanMascot } from '../../components/common/KonanMascot';
 import { afterShine } from '../../lib/shineClick';
 import { getCurriculumChapters, loadCurriculumFor } from '../../lib/curriculum/curriculumRegistry';
 import { shuffleExerciseOptions } from '../../lib/curriculum/optionShuffle';
@@ -69,7 +65,6 @@ import { soundFX } from '../../lib/audioEffects';
 import { lessonXp, lessonXpAfterMistakes } from '../../lib/gamification/gamification';
 import { POMODORO_BREAK_MIN, pomodoroPlan } from '../../lib/pomodoro';
 import { reportStudyAnswer, startStudyActivity, subjectCardKey } from '../../lib/studyChrono';
-import { KonanCube } from '../../components/common/KonanCube';
 import { ChaptersInProgressNote } from '../../components/common/ChaptersInProgressNote';
 import { EMPTY_SUBJECT_KONAN_MESSAGE } from '../../lib/contentNotices';
 import { findReviewExercise, forgetReview, getDueReviews, recordReviewAnswer } from '../../lib/curriculum/reviewMemory';
@@ -142,32 +137,35 @@ interface ProgressiveCourseSlice {
   stepKind?: StepKind;
 }
 
-/** Code couleur pédagogique des cartes de cours (validé sur la maquette). */
+/**
+ * Type de chaque carte de cours. KONAN sérieux (2026-12-12) : cartes blanches pour tous les types,
+ * seul le petit libellé change ; le « Piège d'examen » reste en orange pour être repéré.
+ */
 const STEP_KIND_STYLE: Record<StepKind, { label: string; card: string; chip: string }> = {
   definition: {
     label: 'Définition',
-    card: 'bg-blue-50/70 dark:bg-blue-950/30 border-blue-300 dark:border-blue-700/70',
-    chip: 'bg-blue-600 text-white dark:bg-blue-500',
+    card: 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800',
+    chip: 'text-blue-800 dark:text-blue-300',
   },
   propriete: {
     label: 'Propriété / formule',
-    card: 'bg-violet-50/70 dark:bg-violet-950/30 border-violet-300 dark:border-violet-700/70',
-    chip: 'bg-violet-600 text-white dark:bg-violet-500',
+    card: 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800',
+    chip: 'text-blue-800 dark:text-blue-300',
   },
   methode: {
     label: 'Méthode',
-    card: 'bg-emerald-50/70 dark:bg-emerald-950/30 border-emerald-300 dark:border-emerald-700/70',
-    chip: 'bg-emerald-600 text-white dark:bg-emerald-500',
+    card: 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800',
+    chip: 'text-blue-800 dark:text-blue-300',
   },
   piege: {
     label: "Piège d'examen",
-    card: 'bg-orange-50/70 dark:bg-orange-950/30 border-orange-300 dark:border-orange-700/70',
-    chip: 'bg-orange-600 text-white dark:bg-orange-500',
+    card: 'bg-orange-50/60 dark:bg-orange-950/20 border-orange-300 dark:border-orange-800/70',
+    chip: 'text-orange-800 dark:text-orange-300',
   },
   exemple: {
     label: 'Exemple',
-    card: 'bg-slate-50 dark:bg-slate-900 border-slate-300 dark:border-slate-700',
-    chip: 'bg-slate-600 text-white dark:bg-slate-500',
+    card: 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800',
+    chip: 'text-slate-700 dark:text-slate-300',
   },
 };
 
@@ -182,47 +180,34 @@ const PedagogicalParagraph: React.FC<{ text: string }> = ({ text }) => {
 
   const lines = text.split('\n').map(l => l.trim()).filter(Boolean);
 
+  // KONAN sérieux (2026-12-12) : texte de cours lisible (15 px), noir sur blanc, termes en gras, sans couleurs vives
   return (
-    <div className="space-y-3 text-xs sm:text-sm leading-relaxed">
+    <div className="space-y-3 text-[15px] leading-[1.65] text-slate-800 dark:text-slate-200">
       {lines.map((line, lIdx) => {
         // Détection de titre numéroté (ex: "1. Vitesse moyenne :")
         const isNumberedTitle = /^[1-4]\.\s+/.test(line);
         if (isNumberedTitle) {
-          const num = line.match(/^[1-4]/)?.[0] || '1';
-          const titleContent = line.replace(/^[1-4]\.\s+/, '');
           return (
-            <div
-              key={lIdx}
-              className="text-sm sm:text-base font-black text-slate-900 dark:text-white pt-1 flex items-center gap-2"
-            >
-              <span className="w-6 h-6 rounded-lg bg-sky-400/15 text-sky-800 dark:text-sky-300 flex items-center justify-center text-xs font-black shrink-0">
-                {num}
-              </span>
-              <span><MathRenderer text={titleContent} /></span>
-            </div>
+            <h3 key={lIdx} className="pt-1 text-[16px] font-semibold text-slate-900 dark:text-white">
+              <MathRenderer text={line} />
+            </h3>
           );
         }
 
-        // Détection d'une loi fondamentale, d'un théorème ou du principe d'inertie (CODE COULEUR VIOLET OBLIGATOIRE)
+        // Loi fondamentale, théorème, principe d'inertie : encadré gris, avec son libellé
         const isFundamentalLaw = /(?:1ère|2ème|3ème)\s+loi|principe d'inertie|théorème|loi fondamentale|loi de newton|condition d'équilibre/i.test(line);
         if (isFundamentalLaw) {
           return (
-            <div
-              key={lIdx}
-              className="p-3.5 my-2 rounded-2xl bg-purple-50/90 dark:bg-purple-950/40 border-2 border-purple-200 dark:border-purple-800/60 text-purple-950 dark:text-purple-100 font-medium shadow-2xs space-y-1.5"
-            >
-              <div className="flex items-center gap-1.5 text-purple-700 dark:text-purple-300 text-[11px] font-black uppercase tracking-wider">
-                <Sparkles className="w-3.5 h-3.5 text-purple-600 dark:text-purple-400" />
-                <span>Loi Fondamentale & Propriété Clé</span>
-              </div>
-              <div className="leading-relaxed">
+            <div key={lIdx} className="px-4 py-3 my-1 rounded-lg bg-slate-50 dark:bg-slate-950/40 border border-slate-200 dark:border-slate-800 space-y-1">
+              <div className="text-[12px] font-semibold uppercase tracking-[0.06em] text-slate-600 dark:text-slate-400">Loi ou propriété</div>
+              <div className="text-slate-900 dark:text-slate-100">
                 <MathRenderer text={line.startsWith('-') ? line.slice(1).trim() : line} />
               </div>
             </div>
           );
         }
 
-        // Détection de définition ou notion clé (CODE COULEUR BLEU OBLIGATOIRE)
+        // Puce : « terme : définition » (terme en gras) ou simple puce
         if (line.startsWith('-') || line.startsWith('•')) {
           const cleanLine = line.replace(/^[-•]\s*/, '');
           const colonIdx = cleanLine.indexOf(':');
@@ -232,12 +217,10 @@ const PedagogicalParagraph: React.FC<{ text: string }> = ({ text }) => {
             const definition = cleanLine.slice(colonIdx + 1).trim();
 
             return (
-              <div key={lIdx} className="flex items-start gap-2 text-slate-700 dark:text-slate-200">
-                <span className="w-1.5 h-1.5 rounded-full bg-blue-500 shrink-0 mt-2" />
-                <div className="leading-relaxed font-medium">
-                  <span className="text-blue-600 dark:text-blue-400 font-extrabold mr-1.5">
-                    <MathRenderer text={term} /> :
-                  </span>
+              <div key={lIdx} className="flex items-start gap-2.5">
+                <span className="w-1.5 h-1.5 rounded-full bg-slate-400 dark:bg-slate-500 shrink-0 mt-[0.6em]" aria-hidden="true" />
+                <div className="min-w-0">
+                  <strong className="font-semibold text-slate-900 dark:text-white mr-1"><MathRenderer text={term} /> :</strong>
                   <MathRenderer text={definition} />
                 </div>
               </div>
@@ -245,18 +228,16 @@ const PedagogicalParagraph: React.FC<{ text: string }> = ({ text }) => {
           }
 
           return (
-            <div key={lIdx} className="flex items-start gap-2 text-slate-700 dark:text-slate-200">
-              <span className="w-1.5 h-1.5 rounded-full bg-sky-400 shrink-0 mt-2" />
-              <div className="leading-relaxed font-medium">
-                <MathRenderer text={cleanLine} />
-              </div>
+            <div key={lIdx} className="flex items-start gap-2.5">
+              <span className="w-1.5 h-1.5 rounded-full bg-slate-400 dark:bg-slate-500 shrink-0 mt-[0.6em]" aria-hidden="true" />
+              <div className="min-w-0"><MathRenderer text={cleanLine} /></div>
             </div>
           );
         }
 
         // Paragraphe classique
         return (
-          <p key={lIdx} className="text-slate-700 dark:text-slate-200 leading-relaxed font-medium">
+          <p key={lIdx}>
             <MathRenderer text={line} />
           </p>
         );
@@ -348,7 +329,7 @@ function buildProgressiveCourseSlice(
       stepTitle: fallbackTitle,
       paragraphText: paragraph,
       formula: dedicatedFormula,
-      konanTip: `L'Astuce du Professeur Konan : ${cleanExplanation.split('.')[0] || point.keyRule || "Bien lire chaque proposition avant de valider !"}`,
+      konanTip: `${cleanExplanation.split('.')[0] || point.keyRule || "Bien lire chaque proposition avant de valider !"}`,
       keyRule: point.keyRule,
       visualSchema: exercise.courseVisualSchema ?? (stepIndex === 1 ? point.visualSchema : undefined),
     };
@@ -720,7 +701,6 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
     refreshSessionPayload(activeSubCategory);
   };
 
-  const subjectMeta = STEM_SUBJECTS[stemSubjectId];
   const items = sessionPayload?.itemsToReview || [];
   const currentItem: TutorPointSessionItem | undefined = items[activeItemIndex];
   const currentPoint = currentItem?.point;
@@ -876,7 +856,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
         setTotalFirstTryCorrect(prev => prev + 1);
       }
       try {
-        soundFX.playCorrectCombo(nextStreak);
+        soundFX.playCorrect();
       } catch {
         // Safe fail
       }
@@ -1073,9 +1053,6 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   // Célébration globale (la progression a déjà été enregistrée mini-leçon par mini-leçon).
   // L'alternance n'avance qu'ici, quand la séance est entièrement terminée.
   const handleSessionCelebration = () => {
-    try {
-      soundFX.playGrandCheer();
-    } catch {}
     markSessionAlternation(userId, stemSubjectId, gradeLevel, activeSubCategory);
     alternationDoneRef.current = true;
     setPhase('session_celebration');
@@ -1303,19 +1280,18 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   const blocksTotal = pomo ? pomo.breaksAtWorkMinutes.length + 1 : 0;
   const pomodoroBreakOverlay = shortBreakEndsAt !== null ? (
     <div className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-slate-950/60 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-label="Pause Pomodoro">
-      <div className="w-full max-w-sm rounded-3xl bg-white dark:bg-slate-900 border-2 border-sky-300 dark:border-sky-700 p-5 text-center space-y-4 animate-in slide-in-from-bottom-6 duration-300">
-        <div className="flex justify-center"><KonanMascot pose="pause" size={110} /></div>
+      <div className="w-full max-w-sm rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5 text-center space-y-4">
         <div className="space-y-1">
-          <p className="text-[11px] font-black uppercase tracking-[0.2em] text-sky-700 dark:text-sky-300">Pomodoro · bloc {breaksDoneRef.current} sur {blocksTotal} terminé</p>
-          <h3 className="text-lg font-black text-slate-900 dark:text-white">Pause ! Repose ton cerveau</h3>
+          <p className="text-[12px] font-semibold uppercase tracking-[0.06em] text-slate-600 dark:text-slate-400">Pomodoro · bloc {breaksDoneRef.current} sur {blocksTotal} terminé</p>
+          <h3 className="text-[18px] font-bold text-slate-900 dark:text-white">Pause</h3>
           <p className="text-sm text-slate-600 dark:text-slate-300">Lève-toi, bois de l’eau, regarde au loin. Pas d’écran pendant la pause : tu retiendras mieux.</p>
         </div>
-        <p className="text-4xl font-black font-mono tabular-nums text-slate-900 dark:text-white">{fmtClock(shortBreakLeftSec)}</p>
+        <p className="text-4xl font-semibold font-mono tabular-nums text-slate-900 dark:text-white">{fmtClock(shortBreakLeftSec)}</p>
         <button
           type="button"
           disabled={shortBreakLeftSec > 0}
           onClick={() => setShortBreakEndsAt(null)}
-          className="w-full py-3.5 rounded-2xl font-black uppercase tracking-wide bg-sky-500 text-white shadow-[0_4px_0_#0369A1] active:translate-y-1 disabled:opacity-50 disabled:cursor-not-allowed disabled:active:translate-y-0 cursor-pointer"
+          className="w-full h-12 rounded-lg font-semibold bg-blue-600 hover:bg-blue-700 text-white disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer"
         >
           {shortBreakLeftSec > 0 ? 'Pause en cours…' : 'Reprendre la leçon'}
         </button>
@@ -1338,26 +1314,25 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   /** « Tu veux vraiment abandonner ? » : KONAN triste, ABANDONNER en rouge. La place dans la leçon est gardée. */
   const quitConfirm = showQuitConfirm ? (
     <div className="fixed inset-0 z-[60] flex items-end sm:items-center justify-center bg-slate-950/50 p-4" role="dialog" aria-modal="true" aria-labelledby="quit-title">
-      <div className="w-full max-w-sm rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5 text-center space-y-4 shadow-2xl animate-in slide-in-from-bottom-6 duration-300">
-        <div className="flex justify-center"><KonanMascot pose="sad" size={120} /></div>
+      <div className="w-full max-w-sm rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5 space-y-4 shadow-xl">
         <div className="space-y-1">
-          <h3 id="quit-title" className="text-lg font-black text-slate-900 dark:text-white">Tu veux vraiment abandonner ?</h3>
-          <p className="text-sm text-slate-600 dark:text-slate-300">Tu es en plein dans ta mini-leçon. Si tu pars, tu reprendras à cette question la prochaine fois.</p>
+          <h3 id="quit-title" className="text-[18px] font-bold text-slate-900 dark:text-white">Quitter la leçon ?</h3>
+          <p className="text-[14px] text-slate-700 dark:text-slate-300">Ta place est gardée : tu reprendras à cette question la prochaine fois.</p>
         </div>
         <div className="grid gap-2">
           <button
             type="button"
             onClick={() => { try { soundFX.playClick(); } catch {} setShowQuitConfirm(false); }}
-            className="w-full py-3 rounded-2xl bg-blue-600 hover:bg-blue-700 text-white font-black uppercase tracking-wide shadow-[0_4px_0_#1E40AF] active:translate-y-1 cursor-pointer"
+            className="w-full h-12 rounded-lg bg-blue-600 hover:bg-blue-700 text-white font-semibold cursor-pointer"
           >
             Continuer la leçon
           </button>
           <button
             type="button"
             onClick={() => { setShowQuitConfirm(false); onExit(); }}
-            className="w-full py-3 rounded-2xl bg-red-600 hover:bg-red-700 text-white font-black uppercase tracking-wide shadow-[0_4px_0_#991B1B] active:translate-y-1 cursor-pointer"
+            className="w-full h-12 rounded-lg border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-200 font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer"
           >
-            Abandonner
+            Quitter
           </button>
         </div>
       </div>
@@ -1367,17 +1342,16 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   /** Règle des 2 minutes : « Tu t'es lancé ! Tu continues ? » */
   const kickPrompt = showKickPrompt ? (
     <div className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-slate-950/50 p-4" role="dialog" aria-modal="true">
-      <div className="w-full max-w-sm rounded-3xl bg-white dark:bg-slate-900 border-2 border-emerald-300 dark:border-emerald-700 p-5 text-center space-y-4 animate-in slide-in-from-bottom-6 duration-300">
-        <div className="flex justify-center"><KonanMascot pose="jump" size={120} /></div>
+      <div className="w-full max-w-sm rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5 space-y-4">
         <div className="space-y-1">
-          <h3 className="text-lg font-black text-slate-900 dark:text-white">Bravo, tu t’es lancé !</h3>
-          <p className="text-sm text-slate-600 dark:text-slate-300">Le plus dur, c’était de commencer. Et c’est fait. Tu continues ?</p>
+          <h3 className="text-[18px] font-bold text-slate-900 dark:text-white">Deux minutes de travail</h3>
+          <p className="text-[14px] text-slate-700 dark:text-slate-300">Le plus dur, c’était de commencer. Tu continues la leçon ?</p>
         </div>
         <div className="grid gap-2">
-          <button type="button" onClick={() => setShowKickPrompt(false)} className="w-full py-3 rounded-2xl bg-emerald-500 hover:bg-emerald-400 text-white font-black uppercase shadow-[0_4px_0_#15803D] active:translate-y-1 cursor-pointer">
+          <button type="button" onClick={() => setShowKickPrompt(false)} className="w-full h-12 rounded-lg bg-blue-600 hover:bg-blue-700 text-white font-semibold cursor-pointer">
             Je continue
           </button>
-          <button type="button" onClick={onExit} className="w-full py-2.5 rounded-2xl text-slate-600 dark:text-slate-300 font-bold text-sm hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer">
+          <button type="button" onClick={onExit} className="w-full h-11 rounded-lg text-slate-700 dark:text-slate-300 font-semibold text-[14px] hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer">
             J’arrête là pour l’instant
           </button>
         </div>
@@ -1392,11 +1366,8 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   if (noContentAvailable) {
     return (
       <div className="max-w-md mx-auto py-12 px-4 text-center space-y-5">
-        <div className="flex justify-center">
-          <KonanCube size={64} showStars={false} glow={true} />
-        </div>
         <div className="space-y-2">
-          <span className="inline-block text-[11px] font-black uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-sky-400/15 text-sky-800 dark:text-sky-300">
+          <span className="inline-block text-[12px] font-semibold uppercase tracking-[0.06em] text-slate-600 dark:text-slate-400">
             {subjectTitle}
           </span>
           <h2 className="text-xl sm:text-2xl font-black text-slate-900 dark:text-white leading-tight">
@@ -1412,9 +1383,9 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
             try { soundFX.playClick(); } catch {}
             onExit();
           }}
-          className="w-full py-3 rounded-2xl bg-sky-400 hover:bg-slate-700 text-slate-950 font-black text-sm transition-colors cursor-pointer shadow-sm"
+          className="w-full h-12 rounded-lg bg-blue-600 hover:bg-blue-700 text-white font-semibold text-[15px] transition-colors cursor-pointer"
         >
-          Retour au tableau de bord
+          Retour à l’accueil
         </button>
       </div>
     );
@@ -1426,14 +1397,11 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   if (needsVoletChoice) {
     return (
       <div className="fixed inset-0 z-50 bg-slate-950/85 backdrop-blur-md flex items-center justify-center p-4 overflow-y-auto">
-        <div className="max-w-xl w-full bg-white dark:bg-slate-900 border-2 border-sky-200 dark:border-sky-400/40 rounded-3xl p-6 sm:p-8 shadow-2xl space-y-6 animate-in zoom-in-95 duration-200 my-auto">
+        <div className="max-w-xl w-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl p-6 sm:p-8 shadow-xl space-y-6 my-auto">
           {/* En-tête */}
           <div className="flex items-center gap-4">
-            <div className="shrink-0">
-              <KonanCube size={56} showStars={true} glow={true} />
-            </div>
             <div className="min-w-0 flex-1">
-              <span className="text-[11px] font-black uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-sky-400/15 text-sky-800 dark:text-sky-300">
+              <span className="text-[12px] font-semibold uppercase tracking-[0.06em] text-slate-600 dark:text-slate-400">
                 {subjectTitle} • Première séance
               </span>
               <h2 className="text-xl sm:text-2xl font-black text-slate-900 dark:text-white leading-tight mt-1">
@@ -1595,16 +1563,13 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   if (showChapterSelector) {
     return (
       <div className="fixed inset-0 z-50 bg-slate-950/85 backdrop-blur-md flex items-center justify-center p-4 overflow-y-auto">
-        <div className="max-w-xl w-full bg-white dark:bg-slate-900 border-2 border-sky-200 dark:border-sky-400/40 rounded-3xl p-6 sm:p-8 shadow-2xl space-y-5 animate-in zoom-in-95 duration-200 my-auto">
+        <div className="max-w-xl w-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl p-6 sm:p-8 shadow-xl space-y-5 my-auto">
           {/* En-tête */}
           <div className="flex items-start justify-between gap-4">
             <div className="flex items-center gap-4">
-              <div className="shrink-0">
-                <KonanCube size={54} showStars={false} glow={true} />
-              </div>
               <div className="min-w-0 flex-1">
                 <div className="flex items-center gap-2 flex-wrap">
-                  <span className="text-[11px] font-black uppercase tracking-wider px-2 py-0.5 rounded-full bg-sky-400/15 text-sky-800 dark:text-sky-300">
+                  <span className="text-[12px] font-semibold uppercase tracking-[0.06em] text-slate-600 dark:text-slate-400">
                     {subjectTitle} • {subCategoryLabel}
                   </span>
                   <span className="text-[11px] font-semibold text-slate-500 dark:text-slate-400">
@@ -1629,10 +1594,8 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
 
           {/* Bannière d'alternance obligatoire (Règle 2) */}
           {isSecondSessionAlternance ? (
-            <div className="p-4 rounded-2xl bg-gradient-to-r from-sky-50 to-purple-50 dark:from-slate-950/60 dark:to-purple-950/50 border-2 border-sky-300 dark:border-slate-700 flex items-center gap-3.5 shadow-sm">
-              <div className="w-10 h-10 rounded-xl bg-sky-400 text-slate-950 flex items-center justify-center shrink-0 shadow-sm">
-                <RefreshCw className="w-5 h-5 animate-spin-slow" />
-              </div>
+            <div className="px-4 py-3 rounded-lg bg-slate-50 dark:bg-slate-950/40 border border-slate-200 dark:border-slate-800 flex items-center gap-3">
+              <RefreshCw className="w-5 h-5 shrink-0 text-slate-600 dark:text-slate-400" aria-hidden="true" />
               <div className="space-y-0.5">
                 <div className="text-[11px] font-black uppercase tracking-wider text-sky-800 dark:text-sky-300">
                   Alternance obligatoire
@@ -1814,7 +1777,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
               onClick={() => selectedChapter && handleConfirmInitialChapter(selectedChapter.id)}
               className={`px-6 py-2.5 rounded-xl font-black text-xs transition-all flex items-center gap-2 ${
                 selectedChapter !== null
-                  ? 'bg-gradient-to-r from-sky-400 via-blue-600 to-slate-700 text-white shadow-lg shadow-sky-400/30 hover:from-sky-400 hover:to-blue-500 cursor-pointer active:scale-95'
+                  ? 'bg-blue-600 hover:bg-blue-700 text-white cursor-pointer'
                   : 'bg-slate-200 dark:bg-slate-800 text-slate-400 dark:text-slate-500 cursor-not-allowed border border-slate-300 dark:border-slate-700'
               }`}
             >
@@ -1868,30 +1831,27 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
     const doneCount = Math.min(items.length, recordedPointIdsRef.current.size);
     const leftCount = Math.max(1, items.length - doneCount);
     return (
-      <div className="max-w-md mx-auto py-10 px-4 text-center space-y-5 animate-in zoom-in-95 duration-300">
-        <div className="flex justify-center">
-          <KonanMascot pose={timeUpCounted ? 'pause' : 'sad'} size={150} />
-        </div>
+      <div className="max-w-md mx-auto py-10 px-4 text-center space-y-5">
         {timeUpCounted ? (
           <>
             <div className="space-y-2">
-              <h2 className="text-2xl font-black text-slate-900 dark:text-white">{workedMin} minute{workedMin > 1 ? 's' : ''} de vrai travail !</h2>
+              <h2 className="text-[22px] font-bold text-slate-900 dark:text-white">{workedMin} minute{workedMin > 1 ? 's' : ''} de travail</h2>
               <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
                 Pause ! {POMODORO_PAUSE_SEC / 60} minutes, bois de l’eau et repose tes yeux.
                 {(isTwoVoletLabel(subCategoryLabel)) ? ` La prochaine fois, on passera à l’autre volet ; et quand ${subCategoryLabel} reviendra, tu reprendras exactement là où tu t’es arrêté.` : ' La prochaine fois, tu reprendras exactement là où tu t’es arrêté.'}
               </p>
-              <p className="text-sm font-black text-amber-700 dark:text-amber-300">
+              <p className="text-[14px] font-semibold text-slate-800 dark:text-slate-200">
                 {sessionScorePct !== null ? `Score du premier coup : ${sessionScorePct} % · ` : ''}
                 {mistakeCount} erreur{mistakeCount > 1 ? 's' : ''} · +{sessionXp} XP
               </p>
             </div>
-            <div className="inline-flex items-center justify-center px-6 py-3 rounded-2xl bg-sky-50 dark:bg-sky-950/50 border-2 border-sky-200 dark:border-sky-800 text-3xl font-black font-mono text-sky-700 dark:text-sky-300 tabular-nums">
+            <div className="inline-flex items-center justify-center px-6 py-3 rounded-lg border border-slate-200 dark:border-slate-800 text-3xl font-semibold font-mono text-slate-900 dark:text-white tabular-nums">
               {fmtClock(pauseLeft)}
             </div>
             <button
               type="button"
               onClick={afterShine(handleFinishAndExit)}
-              className="relative overflow-hidden konan-btn-shine w-full py-4 rounded-2xl font-black uppercase tracking-wide active:translate-y-1 cursor-pointer konan-btn"
+              className="w-full h-12 rounded-lg text-[16px] cursor-pointer konan-btn"
             >
               {pauseLeft > 0 ? 'Terminer la séance' : 'Pause terminée : matière suivante'}
             </button>
@@ -1899,7 +1859,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
         ) : (
           <>
             <div className="space-y-2">
-              <h2 className="text-xl font-black text-slate-900 dark:text-white">Le temps est écoulé</h2>
+              <h2 className="text-[20px] font-bold text-slate-900 dark:text-white">Le temps est écoulé</h2>
               <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
                 Mini-leçons faites : <strong className="text-slate-900 dark:text-white">{doneCount} sur {items.length}</strong>.
                 Pour que la séance compte, il te reste <strong className="text-slate-900 dark:text-white">{leftCount} mini-leçon{leftCount > 1 ? 's' : ''}</strong>.
@@ -1908,14 +1868,14 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
             <button
               type="button"
               onClick={afterShine(handleKeepGoing)}
-              className="relative overflow-hidden konan-btn-shine w-full py-4 rounded-2xl font-black uppercase tracking-wide active:translate-y-1 cursor-pointer konan-btn"
+              className="w-full h-12 rounded-lg text-[16px] cursor-pointer konan-btn"
             >
               Finir {leftCount > 1 ? `mes ${leftCount} mini-leçons` : 'ma mini-leçon'}
             </button>
             <button
               type="button"
               onClick={onExit}
-              className="w-full py-3.5 rounded-2xl bg-slate-100 dark:bg-slate-800 border-2 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 font-black uppercase tracking-wide text-sm cursor-pointer"
+              className="w-full h-12 rounded-lg border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-200 font-semibold text-[15px] hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer"
             >
               M’arrêter ici
             </button>
@@ -1930,79 +1890,70 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
 
   if (phase === 'session_celebration') {
     return (
-      <div className="max-w-2xl mx-auto py-6 sm:py-10 px-4 space-y-6 text-center animate-in zoom-in-95 duration-300">
-        {/* Danse de la victoire (VictoryDance) mise de côté le 2026-12-01 à la demande du fondateur : badge d'origine */}
-        <div className="relative inline-block">
-          <div className="absolute -inset-4 rounded-full bg-emerald-500/20 blur-xl animate-pulse" />
-          <div className="w-20 h-20 sm:w-24 sm:h-24 mx-auto rounded-3xl flex items-center justify-center relative bg-emerald-500 text-white shadow-[0_5px_0_#047857]">
-            <Award className="w-10 h-10 sm:w-12 sm:h-12 stroke-[2.5]" />
-          </div>
-        </div>
-
+      <div className="max-w-2xl mx-auto py-6 sm:py-10 px-4 space-y-5">
+        {/* KONAN sérieux (2026-12-12) : bilan sobre, sans badge animé */}
         <div className="space-y-2">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 dark:bg-emerald-500/20 text-emerald-700 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-500/30 text-xs font-black uppercase tracking-wider">
-            <Check className="w-4 h-4 stroke-[3]" />
-            <span>Séance validée • {subCategoryLabel}</span>
-          </div>
-          <h1 className="text-2xl sm:text-4xl font-black text-slate-900 dark:text-white tracking-tight">
-            {mistakeCount === 0 ? 'Sans aucune erreur !' : 'Séance terminée'}
+          <p className="flex items-center gap-1.5 text-[12px] font-semibold uppercase tracking-[0.06em] text-emerald-800 dark:text-emerald-300">
+            <Check className="w-4 h-4" aria-hidden="true" />
+            <span>Séance terminée · {subCategoryLabel}</span>
+          </p>
+          <h1 className="text-[24px] sm:text-[28px] font-bold text-slate-900 dark:text-white tracking-tight">
+            {mistakeCount === 0 ? 'Séance sans erreur' : 'Bilan de la séance'}
           </h1>
-          <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 max-w-lg mx-auto leading-relaxed">
-            Tu as fait tes <strong>{items.length} mini-leçon{items.length > 1 ? 's' : ''}</strong>.{' '}
+          <p className="text-[14px] text-slate-700 dark:text-slate-300 leading-relaxed">
+            Tu as fait tes <strong>{items.length} leçon{items.length > 1 ? 's' : ''}</strong>.{' '}
             {isTwoVoletLabel(subCategoryLabel)
-              ? 'Lors de ta prochaine séance, Konan passera automatiquement à l’autre volet de ton programme !'
-              : 'Lors de ta prochaine séance, tu continueras exactement là où tu t’es arrêté !'}
+              ? 'À la prochaine séance, KONAN passe à l’autre volet de ton programme.'
+              : 'À la prochaine séance, tu reprendras là où tu t’es arrêté.'}
           </p>
         </div>
 
         {/* Bilan honnête : score du premier coup, erreurs (rattrapage compris) et XP */}
-        <div className="grid grid-cols-3 gap-2 text-center">
-          <div className="p-3 rounded-2xl bg-white dark:bg-slate-900 border-2 border-slate-200 dark:border-slate-700">
-            <p className="text-[10px] font-black uppercase tracking-wider text-slate-500 dark:text-slate-400">Score</p>
-            <p className="text-2xl font-black text-slate-900 dark:text-white tabular-nums">{sessionScorePct === null ? '—' : `${sessionScorePct} %`}</p>
-            <p className="text-[10px] text-slate-500 dark:text-slate-400">du premier coup</p>
+        <div className="grid grid-cols-3 divide-x divide-slate-200 dark:divide-slate-800 rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-center">
+          <div className="px-2 py-3">
+            <p className="text-[12px] text-slate-600 dark:text-slate-400">Score</p>
+            <p className="text-[20px] font-bold text-slate-900 dark:text-white tabular-nums">{sessionScorePct === null ? '—' : `${sessionScorePct} %`}</p>
+            <p className="text-[11px] text-slate-600 dark:text-slate-400">du premier coup</p>
           </div>
-          <div className="p-3 rounded-2xl bg-white dark:bg-slate-900 border-2 border-slate-200 dark:border-slate-700">
-            <p className="text-[10px] font-black uppercase tracking-wider text-slate-500 dark:text-slate-400">Erreurs</p>
-            <p className={`text-2xl font-black tabular-nums ${mistakeCount ? 'text-rose-600 dark:text-rose-400' : 'text-emerald-600 dark:text-emerald-400'}`}>{mistakeCount}</p>
-            <p className="text-[10px] text-slate-500 dark:text-slate-400">rattrapage compris</p>
+          <div className="px-2 py-3">
+            <p className="text-[12px] text-slate-600 dark:text-slate-400">Erreurs</p>
+            <p className={`text-[20px] font-bold tabular-nums ${mistakeCount ? 'text-orange-700 dark:text-orange-300' : 'text-slate-900 dark:text-white'}`}>{mistakeCount}</p>
+            <p className="text-[11px] text-slate-600 dark:text-slate-400">rattrapage compris</p>
           </div>
-          <div className="p-3 rounded-2xl bg-amber-50 dark:bg-amber-500/10 border-2 border-amber-200 dark:border-amber-500/30">
-            <p className="text-[10px] font-black uppercase tracking-wider text-amber-700 dark:text-amber-300">XP gagnés</p>
-            <p className="text-2xl font-black text-amber-700 dark:text-amber-300 tabular-nums">+{sessionXp}</p>
-            <p className="text-[10px] text-amber-700/80 dark:text-amber-300/80">{mistakeCount ? `${sessionBaseXp} − ${sessionBaseXp - sessionXp}` : `sur ${sessionBaseXp}`}</p>
+          <div className="px-2 py-3">
+            <p className="text-[12px] text-slate-600 dark:text-slate-400">XP</p>
+            <p className="text-[20px] font-bold text-slate-900 dark:text-white tabular-nums">+{sessionXp}</p>
+            <p className="text-[11px] text-slate-600 dark:text-slate-400">{mistakeCount ? `${sessionBaseXp} − ${sessionBaseXp - sessionXp}` : `sur ${sessionBaseXp}`}</p>
           </div>
         </div>
         {mistakeCount > 0 && (
-          <p className="text-xs text-slate-600 dark:text-slate-300">Chaque erreur retire 1 XP. KONAN te reposera les questions ratées lors des prochaines révisions.</p>
+          <p className="text-[12.5px] text-slate-600 dark:text-slate-400">Chaque erreur retire 1 XP. Les questions ratées reviendront dans tes révisions.</p>
         )}
 
         {/* Récapitulatif des points maîtrisés */}
-        <div className="p-4 sm:p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-left space-y-3 shadow-sm">
-          <span className="text-xs font-extrabold uppercase tracking-wider text-slate-500 dark:text-slate-400">
-            Mini-leçons faites aujourd'hui ({items.length}) — réussite du premier coup :
-          </span>
+        <div className="p-4 sm:p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3">
+          <h2 className="text-[12px] font-semibold uppercase tracking-[0.06em] text-slate-600 dark:text-slate-400">
+            Leçons faites ({items.length}) · réussite du premier coup
+          </h2>
           <div className="space-y-2">
             {items.map((item, idx) => {
               const score = pointScores[item.point.id];
               const pct = score && score.total ? Math.round((score.firstTry / score.total) * 100) : null;
               const tone = pct === null || pct === 100
-                ? 'text-emerald-600 dark:text-emerald-400'
-                : pct >= 70 ? 'text-amber-600 dark:text-amber-400' : 'text-rose-600 dark:text-rose-400';
+                ? 'text-emerald-700 dark:text-emerald-400'
+                : pct >= 70 ? 'text-slate-800 dark:text-slate-200' : 'text-orange-700 dark:text-orange-300';
               return (
                 <div
                   key={item.point.id || idx}
-                  className="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-700/60 text-xs"
+                  className="flex items-center justify-between py-2 border-b border-slate-100 dark:border-slate-800 last:border-b-0 text-[13.5px]"
                 >
                   <div className="flex items-center gap-2 min-w-0 flex-1">
-                    <div className="w-5 h-5 rounded-full bg-emerald-500 text-white flex items-center justify-center shrink-0">
-                      <Check className="w-3 h-3 stroke-[3]" />
-                    </div>
-                    <span className="font-extrabold text-slate-800 dark:text-slate-200 break-words min-w-0">
-                      {item.point.title}
+                    <Check className="w-4 h-4 text-emerald-700 dark:text-emerald-400 shrink-0" aria-hidden="true" />
+                    <span className="font-medium text-slate-800 dark:text-slate-200 break-words min-w-0">
+                      <MathRenderer text={item.point.title} />
                     </span>
                   </div>
-                  <span className={`font-mono font-black shrink-0 pl-2 ${tone}`}>
+                  <span className={`tabular-nums font-semibold shrink-0 pl-2 ${tone}`}>
                     {score ? `${score.firstTry}/${score.total} · ${pct} %` : 'faite'}
                   </span>
                 </div>
@@ -2015,10 +1966,10 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
           <button
             type="button"
             onClick={afterShine(handleFinishAndExit)}
-            className="relative overflow-hidden konan-btn-shine w-full sm:w-auto px-8 py-4 rounded-2xl font-black text-sm sm:text-base tracking-wide uppercase active:translate-y-1 transition-all cursor-pointer flex items-center justify-center gap-2 mx-auto konan-btn"
+            className="w-full h-12 rounded-lg text-[16px] cursor-pointer flex items-center justify-center gap-2 konan-btn"
           >
-            <span>Valider et Enregistrer dans mon planning</span>
-            <ArrowRight className="w-5 h-5" />
+            <span>Enregistrer et terminer</span>
+            <ArrowRight className="w-5 h-5" aria-hidden="true" />
           </button>
 
           {onOpenMiniGames && (
@@ -2063,34 +2014,28 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
     ];
 
     return (
-      <div className="max-w-2xl mx-auto py-6 sm:py-10 px-4 space-y-6 text-center animate-in zoom-in-95 duration-300">
+      <div className="max-w-2xl mx-auto py-4 sm:py-8 px-4 space-y-5 text-left">
         {quitConfirm}
         <div className="flex justify-start -mt-2 -mb-4">{quitButton}</div>
         {/* Top bar avec alternance */}
-        <div className="flex flex-col items-center gap-2 pb-3 border-b border-slate-200/80 dark:border-slate-800">
-          <div className="flex items-center gap-2">
-            <span
-              className="w-2.5 h-2.5 rounded-full shrink-0"
-              style={{ backgroundColor: subjectMeta.color }}
-            />
-            <span className="text-xs font-black uppercase tracking-wider text-slate-600 dark:text-slate-400">
-              {subjectTitle} • {subCategoryLabel} • Ch. {currentItem.chapterOrder} • {chapterPositionLabel(currentItem)}
-            </span>
-          </div>
+        <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-200 dark:border-slate-800">
+          <span className="text-[12.5px] text-slate-600 dark:text-slate-400">
+            {subjectTitle} · {subCategoryLabel} · Chapitre {currentItem.chapterOrder}
+          </span>
           {/* Chrono sur sa propre ligne : toujours visible en entier */}
           {pomodoroPill}
         </div>
 
         {/* Reprise : la séance précédente de ce volet s'était arrêtée au milieu de cette mini-leçon */}
         {resumeRef.current && resumeRef.current.pointId === currentPoint.id && (
-          <div className="p-3 rounded-2xl bg-sky-50 dark:bg-sky-950/40 border border-sky-200 dark:border-sky-800 text-sm font-bold text-sky-900 dark:text-sky-100">
+          <div className="px-4 py-3 rounded-lg bg-blue-50 dark:bg-blue-950/30 border border-blue-200 dark:border-blue-800/60 text-[14px] text-slate-900 dark:text-slate-100">
             Tu reprends là où tu t’étais arrêté : étape {Math.min(resumeRef.current.exerciseIndex + 1, numQuestions)} sur {numQuestions}.
           </div>
         )}
 
         {/* Pomodoro / Time Blocking : la règle du jeu en une ligne */}
         {workLimitSec && activeItemIndex === 0 && (
-          <div className="p-3.5 rounded-2xl bg-rose-50/80 dark:bg-rose-950/30 border border-rose-200 dark:border-rose-800/60 text-left text-xs sm:text-sm text-rose-900 dark:text-rose-100 font-semibold leading-relaxed">
+          <div className="px-4 py-3 rounded-lg bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-[13.5px] text-slate-800 dark:text-slate-200 leading-relaxed">
             <strong>{isTimeBlocking ? 'Séance Time Blocking :' : 'Séance Pomodoro :'}</strong>{' '}
             {pomo && pomo.breaksAtWorkMinutes.length > 0
               ? <>{pomo.breaksAtWorkMinutes.length + 1} blocs de travail (25 min au plus) séparés par {POMODORO_BREAK_MIN} minutes de pause, soit {pomo.workMinutes} minutes de vrai travail, puis {POMODORO_PAUSE_SEC / 60} minutes de pause à la fin.</>
@@ -2102,45 +2047,41 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
 
         {/* Feynman : la règle du jeu en une ligne */}
         {isFeynman && activeItemIndex === 0 && (
-          <div className="p-3.5 rounded-2xl bg-amber-50/80 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800/60 text-left text-xs sm:text-sm text-amber-900 dark:text-amber-100 font-semibold leading-relaxed">
+          <div className="px-4 py-3 rounded-lg bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-[13.5px] text-slate-800 dark:text-slate-200 leading-relaxed">
             <strong>Séance Feynman :</strong> à la fin de chaque leçon, tu l’expliques avec tes mots, à l’oral ou par écrit. KONE, le meilleur ami de KONAN, te dit si c’est juste, clair et simple.
           </div>
         )}
 
-        {/* Mascotte KonanCube animée */}
-        <div className="relative inline-block my-2">
-          <div className="absolute -inset-4 rounded-full bg-sky-400/20 blur-xl animate-pulse" />
-          <div className="relative transform hover:scale-105 transition-transform duration-300 cursor-pointer">
-            <KonanCube size={72} showStars={true} glow={true} />
-          </div>
-        </div>
 
         {/* Titres */}
         <div className="space-y-2">
           <button
             type="button"
             onClick={() => setShowChapterSelector(true)}
-            className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sky-50 hover:bg-sky-100 dark:bg-slate-950/60 dark:hover:bg-slate-900/70 border border-sky-200/80 dark:border-slate-800/60 text-sky-800 dark:text-sky-300 text-xs font-bold cursor-pointer transition-colors"
+            className="inline-flex items-center gap-2 text-left text-[13.5px] font-medium text-slate-700 hover:text-blue-600 dark:text-slate-300 dark:hover:text-blue-300 cursor-pointer"
             title="Changer de chapitre"
           >
-            <span>Ch. {currentItem.chapterOrder} : {currentItem.chapterTitle}</span>
-            <span className="text-[10px] text-sky-700 font-normal underline dark:text-sky-300">Changer ▾</span>
+            <span>Chapitre {currentItem.chapterOrder} : <MathRenderer text={currentItem.chapterTitle} /></span>
+            <span className="text-[12.5px] text-blue-600 underline dark:text-blue-400">Changer</span>
           </button>
+          <p className="text-[12.5px] font-semibold uppercase tracking-[0.06em] text-slate-600 dark:text-slate-400">
+            Leçon {currentItem.pointIndexInChapter + 1} sur {currentItem.totalPointsInChapter}
+          </p>
           {currentItem.isReview && (
-            <p className="text-xs sm:text-sm font-bold text-amber-700 dark:text-amber-300">
+            <p className="text-[13.5px] font-medium text-slate-700 dark:text-slate-300">
               Révision : tu as déjà vu cette leçon. Je la remets pour que tu la retiennes (en priorité celles où tu as fait des erreurs).
             </p>
           )}
-          <h1 className="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white tracking-tight leading-tight">
-            {currentPoint.title}
+          <h1 className="text-[24px] sm:text-[28px] font-bold text-slate-900 dark:text-white tracking-tight leading-tight">
+            <MathRenderer text={currentPoint.title} />
           </h1>
         </div>
 
         {/* Méthode de la séance, expliquée en une ligne */}
         {isActiveRecall && (
-          <div className="p-3.5 rounded-2xl bg-violet-50/80 dark:bg-violet-950/40 border border-violet-200 dark:border-violet-700/60 text-left flex items-start gap-3">
-            <Brain className="w-5 h-5 text-violet-600 dark:text-violet-300 shrink-0 mt-0.5" />
-            <p className="text-xs sm:text-sm text-violet-900 dark:text-violet-100 font-semibold leading-relaxed">
+          <div className="px-4 py-3 rounded-lg bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-start gap-3">
+            <Brain className="w-5 h-5 text-slate-600 dark:text-slate-400 shrink-0 mt-0.5" aria-hidden="true" />
+            <p className="text-[13.5px] text-slate-800 dark:text-slate-200 leading-relaxed">
               <strong>Séance Rappel actif :</strong> quand une notion a déjà été vue, je te pose la question avant de te montrer la fiche.
               Et à la fin de la leçon, tu te testes de mémoire sur 3 questions.
             </p>
@@ -2148,15 +2089,14 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
         )}
 
         {/* Objectifs clés */}
-        <div className="p-4 sm:p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-left space-y-3 shadow-xs">
-          <span className="text-xs font-black uppercase tracking-wider text-slate-500 dark:text-slate-400 flex items-center gap-2">
-            <Brain className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
-            <span>Ce que tu vas maîtriser dans cette séance (Objectifs clés) :</span>
-          </span>
+        <div className="p-4 sm:p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3">
+          <h2 className="text-[12px] font-semibold uppercase tracking-[0.06em] text-slate-600 dark:text-slate-400">
+            Objectifs de la leçon
+          </h2>
           <ul className="space-y-2.5">
             {objectives.map((obj, i) => (
-              <li key={i} className="flex items-start gap-2.5 text-xs sm:text-sm text-slate-800 dark:text-slate-200 font-semibold">
-                <CheckCircle2 className="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" />
+              <li key={i} className="flex items-start gap-2.5 text-[14px] text-slate-800 dark:text-slate-200">
+                <span className="w-5 shrink-0 text-right font-semibold tabular-nums text-slate-500 dark:text-slate-400">{i + 1}.</span>
                 {/* Phrase complète, formules dessinées (jamais de « $ » ni de « … ») */}
                 <span className="min-w-0 break-words"><MathRenderer text={obj} /></span>
               </li>
@@ -2177,10 +2117,10 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                 startLearningAt(0, currentPoint, Boolean(currentItem?.isReview));
               })();
             }}
-            className="w-full sm:w-auto px-8 py-4 rounded-2xl font-black text-sm sm:text-base tracking-wide uppercase active:translate-y-1 transition-all cursor-pointer flex items-center justify-center gap-3 mx-auto relative overflow-hidden konan-btn-shine konan-btn"
+            className="w-full h-12 rounded-lg bg-blue-600 hover:bg-blue-700 text-white dark:bg-blue-600 dark:hover:bg-blue-500 text-[16px] font-semibold cursor-pointer flex items-center justify-center gap-2"
           >
-            <span>C'est parti ! Commencer la leçon</span>
-            <ArrowRight className="w-5 h-5" />
+            <span>Commencer la leçon</span>
+            <ArrowRight className="w-5 h-5" aria-hidden="true" />
           </button>
         </div>
       </div>
@@ -2193,8 +2133,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   if (!currentItem || !currentPoint) {
     return (
       <div className="max-w-md mx-auto py-16 text-center space-y-4">
-        <KonanCube size={60} showStars={false} glow={true} />
-        <p className="text-sm font-bold text-slate-600 dark:text-slate-300">
+        <p className="text-[14px] text-slate-600 dark:text-slate-300">
           Chargement du programme officiel de {subCategoryLabel}...
         </p>
       </div>
@@ -2221,28 +2160,22 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
         {kickPrompt}
         {pomodoroBreakOverlay}
         {quitConfirm}
-        <div className="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-slate-100 dark:border-slate-800/60">
-          <div className="flex items-center gap-2 min-w-0">
-            {quitButton}
-            <span
-              className="w-2.5 h-2.5 rounded-full shrink-0"
-              style={{ backgroundColor: subjectMeta.color }}
-            />
-            <span className="text-xs font-extrabold uppercase tracking-wide text-slate-700 dark:text-slate-300 break-words min-w-0">
-              {subjectTitle} • {subCategoryLabel} • Ch. {currentItem.chapterOrder} • {chapterPositionLabel(currentItem)}
-            </span>
+        <header className="flex items-center gap-3 pb-3 border-b border-slate-200 dark:border-slate-800">
+          {quitButton}
+          <div className="min-w-0 flex-1">
+            <p className="text-[12px] text-slate-600 dark:text-slate-400 break-words">
+              {subjectTitle} · {subCategoryLabel} · Chapitre {currentItem.chapterOrder} : {currentItem.chapterTitle}
+            </p>
+            <p className="mt-0.5 text-[15px] font-semibold text-slate-900 dark:text-white break-words">
+              Leçon {currentItem.pointIndexInChapter + 1} sur {currentItem.totalPointsInChapter} : <MathRenderer text={currentPoint.title} />
+            </p>
           </div>
-          <div className="flex items-center gap-2 shrink-0">
-            {pomodoroPill}
-            <span className="px-2.5 py-1 rounded-xl bg-blue-500/10 border border-blue-500/20 text-blue-600 dark:text-blue-400 text-xs font-black tabular-nums whitespace-nowrap">
-              Leçon {sessionLessonNumber}/{sessionLessonTotal}
-            </span>
-          </div>
-        </div>
+          {pomodoroPill}
+        </header>
         <OralStoryCard
           key={`story-${currentPoint.id}`}
           story={storySpec}
-          finishLabel="J'ai lu l'histoire · Passer aux questions"
+          finishLabel="J’ai lu le récit · Passer aux questions"
           onFinishStory={() => {
             markStoryHeard(userId, currentPoint.id);
             setPhase('learning');
@@ -2253,115 +2186,68 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   }
 
   return (
-    <div className="max-w-3xl mx-auto py-4 sm:py-6 px-3 sm:px-6 space-y-4">
-      {/* KONAN réagit (inactivité, réponses au hasard, série de bonnes réponses…) */}
+    <div className="max-w-2xl mx-auto py-3 sm:py-6 px-4 sm:px-6 space-y-4">
+      {/* KONAN réagit (inactivité, réponses au hasard…) */}
       <KonanCoachBubble message={coach.message} onDismiss={coach.dismiss} onAction={coach.imHere} />
       {kickPrompt}
       {pomodoroBreakOverlay}
       {quitConfirm}
-      {/* 1. BARRE DE PROGRESSION STYLE DUOLINGO (TOP) : toute la largeur, bien visible sur téléphone */}
-      <div className="space-y-2 w-full pb-1">
-        <div className="flex items-center gap-2.5 w-full">
+      {/* 1. EN-TÊTE SOBRE (maquette « KONAN sérieux ») : fermer, matière · chapitre, titre de la leçon, étape, barre fine */}
+      <header className="w-full border-b border-slate-200 dark:border-slate-800 pb-3">
+        <div className="flex items-center gap-3 w-full">
           {quitButton}
-          {/* Barre de progression continue Style Duolingo (dynamique selon le combo) */}
-          <div className="flex-1 min-w-0 h-4 sm:h-5 bg-slate-200 dark:bg-slate-900 rounded-full overflow-hidden border border-slate-300 dark:border-slate-800/80 p-0.5 shadow-inner">
-            <div
-              className={`h-full rounded-full transition-all duration-500 ease-out relative shadow-sm ${
-                correctStreak >= 5
-                  ? 'bg-gradient-to-r from-emerald-400 to-amber-400'
-                  : correctStreak >= 3
-                    ? 'bg-gradient-to-r from-emerald-400 to-teal-300'
-                    : 'bg-emerald-400'
-              }`}
-              style={{ width: `${Math.min(100, Math.max(0, (barDone / barTotal) * 100))}%` }}
-            >
-              <div className="absolute top-0.5 left-2 right-2 h-1 bg-white/35 rounded-full" />
-            </div>
+          <div className="min-w-0 flex-1">
+            <p className="text-[12px] text-slate-600 dark:text-slate-400 break-words">
+              {phase === 'warmup'
+                ? `${subjectTitle} · ${subCategoryLabel} · Révision du jour`
+                : `${subjectTitle} · ${subCategoryLabel} · Chapitre ${currentItem.chapterOrder} : ${currentItem.chapterTitle}`}
+            </p>
+            <p className="mt-0.5 text-[15px] font-semibold text-slate-900 dark:text-white break-words">
+              {phase === 'warmup' ? 'Questions déjà vues' : <>Leçon {currentItem.pointIndexInChapter + 1} sur {currentItem.totalPointsInChapter} : <MathRenderer text={currentPoint.title} /></>}
+            </p>
           </div>
-
-          {correctStreak >= 2 && (
-            <div
-              key={correctStreak}
-              className={`konan-combo-pop shrink-0 px-2.5 py-1 rounded-xl border text-xs font-black tabular-nums whitespace-nowrap ${
-                correctStreak >= 5
-                  ? 'bg-amber-500/15 border-amber-400/50 text-amber-700 dark:text-amber-300'
-                  : correctStreak >= 3
-                    ? 'bg-orange-500/15 border-orange-400/40 text-orange-700 dark:text-orange-300'
-                    : 'bg-emerald-500/15 border-emerald-400/40 text-emerald-700 dark:text-emerald-300'
-              }`}
-              title={`${correctStreak} bonnes réponses d’affilée`}
-            >
-              {correctStreak >= 5
-                ? `${correctStreak} d’affilée ⚡`
-                : correctStreak >= 3
-                  ? `${correctStreak} d’affilée 🔥`
-                  : `${correctStreak}×`}
-            </div>
-          )}
-
-          {/* Leçon de la séance (ex. « Leçon 1/3 ») : la barre, elle, avance avec les étapes de la leçon en cours */}
-          <div
-            className="shrink-0 px-2.5 py-1 rounded-xl bg-blue-500/10 border border-blue-500/20 text-blue-600 dark:text-blue-400 text-xs font-black tabular-nums whitespace-nowrap"
-            title={`Mini-leçons de cette séance : ${sessionLessonTotal}`}
-          >
-            Leçon {sessionLessonNumber}/{sessionLessonTotal}
-          </div>
-        </div>
-        {/* Chrono (Pomodoro / Time Blocking) sur sa propre ligne : jamais caché ni coupé */}
-        {pomodoroPill && <div className="flex justify-end">{pomodoroPill}</div>}
-      </div>
-
-      {/* 2. FIL D'ARIANE / CONTEXTE DE LA LEÇON */}
-      <div className="flex items-center justify-between text-xs text-slate-500 dark:text-slate-400 px-1 pb-1 border-b border-slate-100 dark:border-slate-800/60">
-        <div className="flex items-center gap-2 break-words min-w-0">
-          <span
-            className="w-2.5 h-2.5 rounded-full shrink-0"
-            style={{ backgroundColor: subjectMeta.color }}
-          />
-          <span className="font-extrabold uppercase tracking-wide text-slate-700 dark:text-slate-300 break-words min-w-0">
-            {phase === 'warmup'
-              ? `${subjectTitle} • ${subCategoryLabel} • Révision du jour`
-              : `${subjectTitle} • ${subCategoryLabel} • Ch. ${currentItem.chapterOrder} • ${chapterPositionLabel(currentItem)}`}
+          <span className="shrink-0 text-[13px] tabular-nums text-slate-600 dark:text-slate-400" title={phase === 'warmup' || phase === 'recall' ? 'Questions de mémoire' : 'Étapes de la leçon'}>
+            {phase === 'warmup' || phase === 'recall' ? `${Math.min(barDone + 1, barTotal)} / ${barTotal}` : `${activeStepIndex + 1} / ${totalSteps}`}
           </span>
         </div>
-
-        <div className="flex items-center gap-3 shrink-0">
-          {(phase === 'warmup' || phase === 'recall') && (
-            <span className="px-2 py-0.5 rounded-full bg-violet-500/15 border border-violet-500/30 text-violet-700 dark:text-violet-300 text-[10px] font-black uppercase tracking-wider flex items-center gap-1">
-              <Brain className="w-3 h-3" />
-              <span>{phase === 'warmup' ? 'Révision espacée' : 'Rappel de mémoire'}</span>
-            </span>
-          )}
-          {phase === 'catchup' && (
-            <span className="px-2 py-0.5 rounded-full bg-amber-500/15 border border-amber-500/30 text-amber-700 dark:text-amber-300 text-[10px] font-black uppercase tracking-wider flex items-center gap-1 animate-pulse">
-              <RotateCcw className="w-3 h-3" />
-              <span>Rattrapage</span>
-            </span>
-          )}
-
-          {phase !== 'warmup' && phase !== 'recall' && (
-            <div className="flex items-center gap-1.5 font-bold text-sky-700 dark:text-sky-400">
-              <Target className="w-3.5 h-3.5" />
-              <span>Étape {activeStepIndex + 1}/{totalSteps}</span>
-            </div>
-          )}
+        <div className="mt-2.5 h-1 w-full rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden" role="progressbar" aria-valuemin={0} aria-valuemax={barTotal} aria-valuenow={barDone} aria-label="Avancement de la leçon">
+          <div className="h-full rounded-full bg-blue-600 dark:bg-blue-500 transition-[width] duration-300" style={{ width: `${Math.min(100, Math.max(0, (barDone / barTotal) * 100))}%` }} />
         </div>
-      </div>
+        {/* Séance de plusieurs leçons, méthode en cours, chrono : une ligne discrète */}
+        {(sessionLessonTotal > 1 || phase === 'warmup' || phase === 'recall' || phase === 'catchup' || pomodoroPill) && (
+          <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-[12px] text-slate-600 dark:text-slate-400">
+            {sessionLessonTotal > 1 && <span>Leçon {sessionLessonNumber} sur {sessionLessonTotal} de la séance</span>}
+            {(phase === 'warmup' || phase === 'recall') && (
+              <span className="inline-flex items-center gap-1 font-medium text-slate-700 dark:text-slate-300">
+                <Brain className="w-3.5 h-3.5" aria-hidden="true" />
+                {phase === 'warmup' ? 'Méthode : révision espacée' : 'Méthode : rappel actif'}
+              </span>
+            )}
+            {phase === 'catchup' && (
+              <span className="inline-flex items-center gap-1 font-medium text-orange-800 dark:text-orange-300">
+                <RotateCcw className="w-3.5 h-3.5" aria-hidden="true" />
+                Rattrapage des questions ratées
+              </span>
+            )}
+            {pomodoroPill && <span className="ml-auto">{pomodoroPill}</span>}
+          </div>
+        )}
+      </header>
 
       {/* =================================================================== */}
       {/* MODE DUOLINGO : 1 SEUL POINT DE COURS -> 1 QCM -> SUIVANT           */}
       {/* =================================================================== */}
       {questionPhase && activeExercise && activeCourseSlice && (
-        <div className="space-y-4 animate-in fade-in slide-in-from-bottom-2 duration-200">
+        <div className="space-y-4">
           {/* Question DE MÉMOIRE : la fiche reste cachée tant que l'élève n'a pas répondu */}
           {retrievalMode && !isAnswerChecked && (
-            <div className="p-3.5 rounded-2xl bg-violet-50/80 dark:bg-violet-950/40 border border-violet-200 dark:border-violet-700/60 flex items-center gap-3">
-              <Brain className="w-5 h-5 text-violet-600 dark:text-violet-300 shrink-0" />
-              <p className="text-xs sm:text-sm font-bold text-violet-900 dark:text-violet-100 leading-snug">
+            <div className="px-4 py-3 rounded-lg bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-center gap-3">
+              <Brain className="w-5 h-5 text-slate-600 dark:text-slate-400 shrink-0" aria-hidden="true" />
+              <p className="text-[13.5px] text-slate-800 dark:text-slate-200 leading-snug">
                 {phase === 'warmup'
                   ? 'Révision du jour : une question déjà vue revient. Réponds de mémoire, sans regarder le cours.'
                   : phase === 'recall'
-                  ? 'Rappel de mémoire : sans regarder la fiche, montre ce que tu as retenu de cette leçon.'
+                  ? 'Rappel actif : sans regarder la fiche, montre ce que tu as retenu de cette leçon. C’est ce qui fixe la leçon dans ta mémoire.'
                   : 'De mémoire d’abord : réponds sans la fiche. Elle s’affichera si tu te trompes.'}
               </p>
             </div>
@@ -2376,38 +2262,29 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                   try { soundFX.playClick(); } catch {}
                   setPhase('story');
                 }}
-                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-amber-300/80 dark:border-amber-400/35 bg-amber-50/90 dark:bg-amber-950/30 text-amber-900 dark:text-amber-200 text-xs font-extrabold hover:bg-amber-100 dark:hover:bg-amber-950/50 cursor-pointer"
+                className="inline-flex items-center gap-1.5 min-h-[40px] px-3 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-800 dark:text-slate-200 text-[13px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer"
               >
-                <BookOpen className="w-3.5 h-3.5" />
-                <span>Relire l’histoire</span>
+                <BookOpen className="w-4 h-4" aria-hidden="true" />
+                <span>Relire le récit</span>
               </button>
             </div>
           )}
 
           {/* PARTIE 1 : LA CARTE DE COURS PROGRESSIVE (1 POINT À LA FOIS OU ÉNONCÉ D'EXERCICE) */}
           {showCourseCard && (
-          <div className={`p-4 sm:p-6 rounded-2xl border-2 space-y-4 shadow-sm ${
+          <div className={`p-4 sm:p-6 rounded-xl border space-y-4 ${
             activeCourseSlice.stepKind
               ? STEP_KIND_STYLE[activeCourseSlice.stepKind].card
-              : 'bg-white dark:bg-slate-900 border-sky-100 dark:border-slate-800'
+              : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800'
           }`}>
-            <div className="flex items-center justify-between gap-2 border-b border-slate-200/70 dark:border-slate-800 pb-3">
-              <div className="flex items-center gap-2 text-sky-700 dark:text-sky-400 min-w-0">
-                {activeCourseSlice.stepKind ? (
-                  <span className={`text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded-full shrink-0 ${STEP_KIND_STYLE[activeCourseSlice.stepKind].chip}`}>
-                    {STEP_KIND_STYLE[activeCourseSlice.stepKind].label}
-                  </span>
-                ) : (
-                  <BookOpen className="w-4 h-4 shrink-0" />
-                )}
-                <span className="text-[11px] font-black uppercase tracking-wider break-words min-w-0">
-                  {retrievalMode ? `Rappel du cours · ${activeCourseSlice.stepBadge}` : activeCourseSlice.stepBadge}
-                </span>
-              </div>
-              {!retrievalMode && (
-                <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-sky-50 dark:bg-slate-950/60 text-sky-800 dark:text-sky-300">
-                  Étape {activeStepIndex + 1} / {totalSteps}
-                </span>
+            <div className="space-y-1 min-w-0">
+              <p className={`text-[12px] font-semibold uppercase tracking-[0.06em] ${activeCourseSlice.stepKind ? STEP_KIND_STYLE[activeCourseSlice.stepKind].chip : 'text-slate-600 dark:text-slate-400'}`}>
+                {retrievalMode ? 'Rappel du cours' : activeCourseSlice.stepKind ? STEP_KIND_STYLE[activeCourseSlice.stepKind].label : 'Cours'}
+              </p>
+              {activeCourseSlice.stepTitle && (
+                <h2 className="text-[19px] font-bold leading-snug text-slate-900 dark:text-white break-words">
+                  {phase !== 'warmup' && phase !== 'recall' ? `${activeStepIndex + 1}. ` : ''}<MathRenderer text={activeCourseSlice.stepTitle} />
+                </h2>
               )}
             </div>
 
@@ -2437,31 +2314,25 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
 
             {/* Point clé / Règle d'or de l'étape si présente */}
             {activeCourseSlice.keyRule && (
-              <div className="p-3 rounded-xl bg-emerald-50/90 dark:bg-emerald-950/30 border border-emerald-300/80 dark:border-emerald-500/35 space-y-1">
-                <div className="text-[10.5px] font-black uppercase tracking-wider text-emerald-800 dark:text-emerald-300">
+              <div className="px-4 py-3.5 rounded-lg bg-blue-50 dark:bg-blue-950/30 border border-blue-200 dark:border-blue-800/60 space-y-1.5">
+                <div className="text-[12px] font-semibold uppercase tracking-[0.06em] text-blue-800 dark:text-blue-300">
                   À retenir
                 </div>
-                <p className="text-xs sm:text-sm text-emerald-950 dark:text-emerald-100 font-semibold leading-relaxed">
+                <p className="text-[15px] text-slate-900 dark:text-slate-100 font-medium leading-relaxed">
                   <MathRenderer text={activeCourseSlice.keyRule} />
                 </p>
               </div>
             )}
 
-            {/* Astuce Konan si présente */}
+            {/* Conseil du professeur si présent */}
             {activeCourseSlice.konanTip && (
-              <div className="p-3.5 rounded-2xl bg-gradient-to-r from-sky-50/90 to-cyan-50/70 dark:from-slate-950/40 dark:to-cyan-950/20 border border-sky-200/80 dark:border-sky-400/30 flex items-start gap-3 shadow-2xs">
-                <div className="shrink-0 pt-0.5">
-                  <KonanCube size={40} showStars={true} glow={true} />
-                </div>
-                <div className="space-y-1 min-w-0 flex-1">
-                  <span className="text-[11px] font-black uppercase tracking-wider text-sky-800 dark:text-sky-300 flex items-center gap-1.5">
-                    <Sparkles className="w-3 h-3 text-amber-500 fill-amber-500" />
-                    <span>L'Astuce du Professeur Konan</span>
-                  </span>
-                  <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-200 font-medium leading-relaxed">
-                    <MathRenderer text={activeCourseSlice.konanTip} />
-                  </p>
-                </div>
+              <div className="px-4 py-3.5 rounded-lg bg-slate-50 dark:bg-slate-950/40 border border-slate-200 dark:border-slate-800 space-y-1.5">
+                <span className="block text-[12px] font-semibold uppercase tracking-[0.06em] text-slate-600 dark:text-slate-400">
+                  Conseil du professeur
+                </span>
+                <p className="text-[14px] text-slate-800 dark:text-slate-200 leading-relaxed">
+                  <MathRenderer text={activeCourseSlice.konanTip} />
+                </p>
               </div>
             )}
           </div>
@@ -2481,53 +2352,35 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                 ].filter(Boolean).join('\n').slice(0, 1800);
                 onNotUnderstood({ matiere: subjectTitle, notion: point?.title || subjectTitle, reference });
               }}
-              className="w-full sm:w-auto sm:ml-auto flex items-center justify-center gap-2 px-4 py-2.5 rounded-2xl border-2 border-sky-200 dark:border-sky-400/40 bg-white dark:bg-slate-900 text-sky-800 dark:text-sky-200 text-sm font-extrabold hover:bg-sky-50 dark:hover:bg-sky-400/10 cursor-pointer"
+              className="w-full flex items-center justify-center gap-2 min-h-[44px] px-4 rounded-lg text-blue-600 dark:text-blue-400 text-[14px] font-semibold hover:bg-blue-50 dark:hover:bg-blue-950/30 cursor-pointer"
             >
-              <HelpCircle className="w-4 h-4" strokeWidth={2.4} /> Je ne comprends pas cette étape
+              <HelpCircle className="w-4 h-4" strokeWidth={2} aria-hidden="true" /> Je ne comprends pas : demander à KONÉ
             </button>
           )}
 
-          {/* PARTIE 2 (charte Excellence, comme la maquette) : la mascotte pose la question, réponses A-D à relief */}
-          <div className="space-y-4">
+          {/* PARTIE 2 (maquette « KONAN sérieux ») : la question, posée simplement, puis les réponses */}
+          <div className="space-y-4 border-t border-slate-200 dark:border-slate-800 pt-4">
             <div className="flex items-center justify-between gap-2">
-              <span className="text-[10.5px] font-bold uppercase tracking-[0.22em] text-amber-800 dark:text-[#F5C451]">
+              <span className="text-[12px] font-semibold uppercase tracking-[0.06em] text-slate-600 dark:text-slate-400">
                 {phase === 'warmup'
-                  ? `Révision ${warmupIndex + 1}/${warmupItems.length} · De mémoire`
+                  ? `Révision ${warmupIndex + 1} sur ${warmupItems.length} · de mémoire`
                   : phase === 'recall'
-                  ? `Rappel ${recallIndex + 1}/${recallSteps.length} · De mémoire`
-                  : activeCourseSlice.stepBadge
-                  ? `${activeCourseSlice.stepBadge} · Question`
-                  : `Question ${activeStepIndex + 1}/${totalSteps}`}
+                  ? `Rappel ${recallIndex + 1} sur ${recallSteps.length} · de mémoire`
+                  : isTrueFalse
+                  ? `Question ${activeStepIndex + 1} sur ${totalSteps} · Vrai ou faux`
+                  : `Question ${activeStepIndex + 1} sur ${totalSteps}`}
               </span>
               {phase === 'catchup' && (
-                <span className="px-2.5 py-1 rounded-full bg-orange-100 text-orange-800 dark:bg-orange-400/15 dark:text-orange-300 text-[11px] font-extrabold uppercase tracking-wider flex items-center gap-1.5">
-                  <RotateCcw className="w-3.5 h-3.5" />
+                <span className="text-[12px] font-semibold uppercase tracking-[0.06em] text-orange-800 dark:text-orange-300 flex items-center gap-1">
+                  <RotateCcw className="w-3.5 h-3.5" aria-hidden="true" />
                   <span>Rattrapage</span>
                 </span>
               )}
             </div>
 
-            {/* La mascotte et la question dans une bulle */}
-            <div className="flex items-end gap-2.5">
-              <div className="shrink-0 -mb-1">
-                <KonanMascot
-                  key={isAnswerChecked ? `ans-${activeStepIndex}-${isAnswerCorrect ? 'ok' : 'ko'}` : 'idle'}
-                  pose={
-                    isAnswerChecked
-                      ? (isAnswerCorrect ? (correctStreak >= 5 ? 'done' : 'jump') : 'encourage')
-                      : (selectedOptionIndex !== null ? 'notes' : 'idle')
-                  }
-                  size={64}
-                />
-              </div>
-              <div className="flex-1 min-w-0 px-4 py-3.5 rounded-[18px] rounded-bl-[4px] bg-white dark:bg-slate-900 border border-slate-200 dark:border-white/10 text-[15px] leading-relaxed font-semibold text-slate-900 dark:text-white">
-                {isFillWords
-                  ? 'Complète la phrase avec le bon mot.'
-                  : isTrueFalse
-                    ? <><span className="block text-[12px] font-extrabold uppercase tracking-wider text-violet-700 dark:text-violet-300">Vrai ou faux ?</span><MathRenderer text={activeExercise.prompt} /></>
-                    : <MathRenderer text={activeExercise.prompt} />}
-              </div>
-            </div>
+            <p className="text-[16px] leading-relaxed font-medium text-slate-900 dark:text-white">
+              {isFillWords ? 'Complète la phrase avec le bon mot.' : <MathRenderer text={activeExercise.prompt} />}
+            </p>
 
             {/* Phrase à compléter : le mot choisi se place dans le trou ; les mots proposés en étiquettes */}
             {isFillWords && (() => {
@@ -2538,12 +2391,12 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                 ? 'border-dashed border-slate-300 dark:border-white/25 text-transparent'
                 : isAnswerChecked
                   ? (isAnswerCorrect ? 'border-emerald-500 bg-emerald-50 text-emerald-800 dark:bg-emerald-400/15 dark:text-emerald-200' : 'border-orange-400 bg-orange-50 text-orange-800 dark:bg-orange-400/15 dark:text-orange-200 line-through')
-                  : 'border-sky-400 bg-sky-50 text-sky-800 dark:bg-sky-400/15 dark:text-sky-200';
+                  : 'border-blue-600 bg-blue-50 text-blue-900 dark:border-blue-400 dark:bg-blue-400/15 dark:text-blue-100';
               return (
                 <div className="space-y-4">
-                  <div className="rounded-2xl border border-slate-200 bg-white px-4 py-4 text-[16.5px] font-semibold leading-[2.1] text-slate-900 dark:border-white/10 dark:bg-slate-900 dark:text-white">
+                  <div className="rounded-lg border border-slate-200 bg-white px-4 py-4 text-[16px] font-medium leading-[2.1] text-slate-900 dark:border-slate-800 dark:bg-slate-900 dark:text-white">
                     <MathRenderer text={before} />
-                    <span className={`mx-1 inline-flex min-w-[96px] items-center justify-center rounded-xl border-2 px-2.5 py-0.5 align-middle text-[15px] font-extrabold leading-snug ${slotTone}`}>
+                    <span className={`mx-1 inline-flex min-w-[96px] items-center justify-center rounded-md border-2 px-2.5 py-0.5 align-middle text-[15px] font-semibold leading-snug ${slotTone}`}>
                       {picked ? <MathRenderer text={picked} /> : '·'}
                     </span>
                     <MathRenderer text={after} />
@@ -2553,10 +2406,10 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                       const isSelected = selectedOptionIndex === oIdx;
                       const isRight = isAnswerChecked && oIdx === activeExercise.correctAnswerIndex;
                       const tone = isRight
-                        ? 'border-emerald-500 bg-emerald-50 text-emerald-900 shadow-[0_3px_0_#047857] dark:bg-emerald-400/15 dark:text-emerald-100'
+                        ? 'border-emerald-600 bg-emerald-50 text-emerald-900 dark:border-emerald-400 dark:bg-emerald-400/15 dark:text-emerald-100'
                         : isSelected
-                          ? 'border-slate-200 bg-slate-100 text-slate-400 shadow-none dark:border-white/10 dark:bg-slate-800 dark:text-slate-500'
-                          : 'border-slate-200 bg-white text-slate-900 shadow-[0_3px_0_rgba(15,23,42,0.1)] hover:border-sky-300 dark:border-white/15 dark:bg-slate-900 dark:text-white';
+                          ? 'border-slate-200 bg-slate-100 text-slate-500 dark:border-slate-800 dark:bg-slate-800 dark:text-slate-500'
+                          : 'border-slate-300 bg-white text-slate-900 hover:border-blue-400 dark:border-slate-700 dark:bg-slate-900 dark:text-white';
                       return (
                         <button
                           key={oIdx}
@@ -2565,7 +2418,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                           aria-checked={isSelected}
                           disabled={isAnswerChecked}
                           onClick={() => handleSelectOption(oIdx)}
-                          className={`rounded-xl border-2 px-4 py-2.5 text-[15px] font-bold transition-all cursor-pointer disabled:cursor-default select-none touch-manipulation active:translate-y-[2px] ${tone} ${isRight ? 'konan-tile-pop' : ''}`}
+                          className={`min-h-[44px] rounded-lg border px-4 py-2 text-[15px] font-medium transition-colors cursor-pointer disabled:cursor-default select-none touch-manipulation ${tone}`}
                         >
                           <MathRenderer text={opt} />
                         </button>
@@ -2585,14 +2438,14 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                   const isWrongPick = isAnswerChecked && isSelected && !isAnswerCorrect;
                   const isTrue = /^vrai/i.test(opt);
                   const tone = isRight
-                    ? 'border-emerald-500 bg-emerald-50 text-emerald-900 shadow-[0_4px_0_#047857] dark:bg-emerald-400/15 dark:text-emerald-100'
+                    ? 'border-emerald-600 bg-emerald-50 text-emerald-900 dark:border-emerald-400 dark:bg-emerald-400/15 dark:text-emerald-100'
                     : isWrongPick
-                      ? 'border-orange-400 bg-orange-50 text-orange-900 shadow-[0_4px_0_#C2410C] dark:bg-orange-400/15 dark:text-orange-100'
+                      ? 'border-orange-500 bg-orange-50 text-orange-900 dark:border-orange-400 dark:bg-orange-400/15 dark:text-orange-100'
                       : isAnswerChecked
-                        ? 'border-slate-200 bg-white text-slate-400 opacity-60 dark:border-white/10 dark:bg-slate-900'
+                        ? 'border-slate-200 bg-white text-slate-500 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-500'
                         : isSelected
-                          ? 'border-sky-400 bg-sky-50 text-sky-900 shadow-[0_4px_0_#0369A1] dark:bg-sky-400/15 dark:text-sky-100'
-                          : 'border-slate-200 bg-white text-slate-900 shadow-[0_4px_0_rgba(15,23,42,0.1)] hover:border-sky-300 dark:border-white/15 dark:bg-slate-900 dark:text-white';
+                          ? 'border-blue-600 bg-blue-50 text-blue-900 dark:border-blue-400 dark:bg-blue-400/15 dark:text-blue-100'
+                          : 'border-slate-300 bg-white text-slate-900 hover:border-blue-400 dark:border-slate-700 dark:bg-slate-900 dark:text-white';
                   return (
                     <button
                       key={oIdx}
@@ -2601,9 +2454,9 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                       aria-checked={isSelected}
                       disabled={isAnswerChecked}
                       onClick={() => handleSelectOption(oIdx)}
-                      className={`flex flex-col items-center justify-center gap-1.5 rounded-2xl border-2 py-5 text-[17px] font-black transition-all cursor-pointer disabled:cursor-default select-none touch-manipulation active:translate-y-[2px] ${tone} ${isRight ? 'konan-tile-pop' : isWrongPick ? 'konan-tile-nudge' : ''}`}
+                      className={`flex items-center justify-center gap-2 rounded-lg border-2 min-h-[56px] py-3 text-[16px] font-semibold transition-colors cursor-pointer disabled:cursor-default select-none touch-manipulation ${tone}`}
                     >
-                      <span className={`flex h-10 w-10 items-center justify-center rounded-full text-[22px] ${isTrue ? 'bg-emerald-100 text-emerald-700 dark:bg-emerald-400/20 dark:text-emerald-300' : 'bg-rose-100 text-rose-700 dark:bg-rose-400/20 dark:text-rose-300'}`} aria-hidden="true">
+                      <span className="text-[18px] leading-none text-slate-600 dark:text-slate-400" aria-hidden="true">
                         {isTrue ? '✓' : '✗'}
                       </span>
                       {opt}
@@ -2639,20 +2492,20 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                   const isRight = isAnswerChecked && oIdx === activeExercise.correctAnswerIndex;
                   const isWrongPick = isAnswerChecked && isSelected && !isAnswerCorrect;
                   const tile = isRight
-                    ? 'bg-emerald-50 dark:bg-emerald-400/[0.12] border-emerald-500 dark:border-emerald-400 shadow-[0_3px_0_#047857] text-slate-900 dark:text-white font-bold'
+                    ? 'bg-emerald-50 dark:bg-emerald-400/[0.12] border-emerald-600 dark:border-emerald-400 text-slate-900 dark:text-white font-medium'
                     : isWrongPick
-                    ? 'bg-orange-50 dark:bg-orange-400/[0.12] border-orange-400 shadow-[0_3px_0_#C2410C] text-slate-900 dark:text-white font-bold'
+                    ? 'bg-orange-50 dark:bg-orange-400/[0.12] border-orange-500 dark:border-orange-400 text-slate-900 dark:text-white font-medium'
                     : isAnswerChecked
-                    ? 'bg-white dark:bg-slate-900 border-slate-200 dark:border-white/10 text-slate-500 dark:text-slate-500 opacity-60'
+                    ? 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 text-slate-500 dark:text-slate-500'
                     : isSelected
-                    ? 'bg-sky-50 dark:bg-sky-400/[0.12] border-sky-400 shadow-[0_3px_0_#0369A1] text-slate-900 dark:text-white font-bold'
-                    : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-white/10 shadow-[0_3px_0_rgba(15,23,42,0.08)] dark:shadow-[0_3px_0_rgba(255,255,255,0.06)] text-slate-900 dark:text-white font-semibold hover:border-sky-300 dark:hover:border-sky-400/60';
+                    ? 'bg-blue-50 dark:bg-blue-400/[0.12] border-blue-600 dark:border-blue-400 text-slate-900 dark:text-white font-medium'
+                    : 'bg-white dark:bg-slate-900 border-slate-300 dark:border-slate-700 text-slate-900 dark:text-white hover:border-blue-400 dark:hover:border-blue-400/60';
                   const key = isRight
-                    ? 'bg-emerald-500 dark:bg-emerald-400 text-white dark:text-[#052E1F] border-transparent'
+                    ? 'bg-emerald-600 dark:bg-emerald-400 text-white dark:text-[#052E1F] border-transparent'
                     : isWrongPick
-                    ? 'bg-orange-400 text-[#431407] border-transparent'
+                    ? 'bg-orange-500 text-white border-transparent'
                     : isSelected && !isAnswerChecked
-                    ? 'bg-sky-400 text-slate-950 border-transparent'
+                    ? 'bg-blue-600 text-white border-transparent'
                     : 'border-slate-300 dark:border-white/20 text-slate-500 dark:text-slate-400';
                   return (
                     <button
@@ -2662,10 +2515,10 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                       aria-checked={isSelected}
                       disabled={isAnswerChecked}
                       onClick={() => handleSelectOption(oIdx)}
-                      className={`w-full flex items-center gap-3 px-3.5 py-3 rounded-2xl border-2 text-left text-[15px] transition-all cursor-pointer disabled:cursor-default select-none touch-manipulation active:translate-y-[2px] ${tile} ${isRight ? 'konan-tile-pop' : isWrongPick ? 'konan-tile-nudge' : ''}`}
+                      className={`w-full min-h-[48px] flex items-center gap-3 px-3.5 py-3 rounded-lg border-2 text-left text-[15px] transition-colors cursor-pointer disabled:cursor-default select-none touch-manipulation ${tile}`}
                     >
-                      <span className={`w-7 h-7 rounded-[9px] border-[1.5px] text-[13px] font-extrabold flex items-center justify-center shrink-0 pointer-events-none ${key}`}>
-                        {isRight ? <CheckCircle2 className="w-4 h-4 stroke-[3]" /> : letter}
+                      <span className={`w-7 h-7 rounded-md border text-[13px] font-semibold flex items-center justify-center shrink-0 pointer-events-none ${key}`}>
+                        {isRight ? <CheckCircle2 className="w-4 h-4 stroke-[2.5]" /> : letter}
                       </span>
                       <span className="leading-snug min-w-0 pointer-events-none"><MathRenderer text={opt} /></span>
                     </button>
@@ -2680,10 +2533,10 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                 type="button"
                 disabled={selectedOptionIndex === null}
                 onClick={handleVerifyAnswer}
-                className={`w-full h-14 rounded-2xl text-[15px] font-extrabold tracking-wide transition-all flex items-center justify-center select-none ${
+                className={`w-full h-12 rounded-lg text-[16px] font-semibold transition-colors flex items-center justify-center select-none ${
                   selectedOptionIndex !== null
-                    ? 'konan-btn cursor-pointer'
-                    : 'bg-slate-200 dark:bg-slate-900 text-slate-500 dark:text-slate-500 border border-slate-300 dark:border-white/10 cursor-not-allowed'
+                    ? 'bg-blue-600 hover:bg-blue-700 text-white dark:bg-blue-600 dark:hover:bg-blue-500 cursor-pointer'
+                    : 'bg-slate-100 dark:bg-slate-900 text-slate-500 dark:text-slate-500 border border-slate-200 dark:border-slate-800 cursor-not-allowed'
                 }`}
               >
                 {selectedOptionIndex === null
@@ -2698,66 +2551,47 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
             {isAnswerChecked && <div aria-hidden="true" className="h-64" />}
           </div>
 
-          {/* Bandeau qui monte du bas, comme la maquette : vert si juste, orange sinon */}
+          {/* Correction en bas de l'écran : bordure verte si juste, orange sinon ; texte sobre, sans série ni emoji */}
           {isAnswerChecked && (() => {
             const firstTry = isAnswerCorrect && phase !== 'catchup' && !missedIndices.includes(activeStepIndex);
             const label = phase === 'warmup' || phase === 'recall'
-              ? (isLastQuestionOfPhase ? (phase === 'warmup' ? 'Passer à la leçon du jour' : 'Terminer la mini-leçon') : 'Question suivante')
+              ? (isLastQuestionOfPhase ? (phase === 'warmup' ? 'Passer à la leçon du jour' : 'Terminer la leçon') : 'Question suivante')
               : phase === 'catchup'
               ? (isAnswerCorrect ? 'Continuer le rattrapage' : 'Question suivante')
               : isAnswerCorrect
-              ? (activeStepIndex === totalSteps - 1 ? 'Terminer la mini-leçon' : 'Continuer')
-              : (activeStepIndex === totalSteps - 1 ? 'Passer au rattrapage' : 'J’ai compris');
+              ? (activeStepIndex === totalSteps - 1 ? 'Terminer la leçon' : 'Continuer')
+              : (activeStepIndex === totalSteps - 1 ? 'Passer au rattrapage' : 'J’ai compris, continuer');
             return (
               <div
                 role="status"
-                className={`fixed inset-x-0 bottom-0 z-[60] border-t-2 animate-in slide-in-from-bottom-6 duration-200 ${
-                  isAnswerCorrect
-                    ? 'bg-emerald-50 border-emerald-500 dark:bg-[#0E2A22] dark:border-emerald-400'
-                    : 'bg-orange-50 border-orange-400 dark:bg-[#2A1A0E] dark:border-orange-400'
+                className={`fixed inset-x-0 bottom-0 z-[60] bg-white dark:bg-slate-900 border-t-4 shadow-[0_-8px_24px_rgba(15,23,42,0.08)] ${
+                  isAnswerCorrect ? 'border-emerald-600 dark:border-emerald-400' : 'border-orange-500 dark:border-orange-400'
                 }`}
               >
-                <div className="max-w-3xl mx-auto px-5 pt-5 pb-[max(1.5rem,env(safe-area-inset-bottom))] space-y-3">
-                  <div className="flex items-center gap-3">
-                    <span className={`w-10 h-10 rounded-full flex items-center justify-center shrink-0 ${isAnswerCorrect ? 'bg-emerald-500 dark:bg-emerald-400' : 'bg-orange-400'}`}>
-                      {isAnswerCorrect
-                        ? <CheckCircle2 className="w-6 h-6 text-white dark:text-[#052E1F] stroke-[2.6]" />
-                        : <AlertCircle className="w-6 h-6 text-[#431407] stroke-[2.6]" />}
-                    </span>
-                    <div className="min-w-0">
-                      <p className={`text-xl font-extrabold ${isAnswerCorrect ? 'text-emerald-800 dark:text-emerald-300' : 'text-orange-800 dark:text-orange-300'}`}>
-                        {isAnswerCorrect ? (firstTry ? 'Exact, du premier coup !' : 'Exact !') : 'Pas tout à fait…'}
-                      </p>
-                      {isAnswerCorrect && correctStreak >= 2 && (
-                        <p className="text-xs font-extrabold text-emerald-700 dark:text-emerald-200">
-                          {correctStreak >= 5
-                            ? `${correctStreak} d’affilée ⚡ · Imbattable !`
-                            : correctStreak >= 3
-                              ? `${correctStreak} d’affilée 🔥`
-                              : `${correctStreak} bonnes réponses d’affilée`}
-                        </p>
-                      )}
-                    </div>
+                <div className="max-w-2xl mx-auto px-5 pt-4 pb-[max(1.25rem,env(safe-area-inset-bottom))] space-y-3">
+                  <div className="flex items-center gap-2.5">
+                    {isAnswerCorrect
+                      ? <CheckCircle2 className="w-6 h-6 shrink-0 text-emerald-700 dark:text-emerald-400" aria-hidden="true" />
+                      : <AlertCircle className="w-6 h-6 shrink-0 text-orange-700 dark:text-orange-400" aria-hidden="true" />}
+                    <p className={`text-[18px] font-bold ${isAnswerCorrect ? 'text-emerald-800 dark:text-emerald-300' : 'text-orange-800 dark:text-orange-300'}`}>
+                      {isAnswerCorrect ? (firstTry ? 'Bonne réponse, du premier coup.' : 'Bonne réponse.') : 'Réponse incorrecte.'}
+                    </p>
                   </div>
-                  <div className={`text-sm leading-relaxed max-h-40 overflow-y-auto ${isAnswerCorrect ? 'text-emerald-900 dark:text-emerald-50' : 'text-orange-950 dark:text-orange-50'}`}>
+                  <div className="text-[14px] leading-relaxed max-h-44 overflow-y-auto text-slate-800 dark:text-slate-200">
                     {!isAnswerCorrect && isMatchExercise && (
-                      <p className="font-bold mb-1">
+                      <p className="font-semibold mb-1">
                         {matchMistakes} liaison{matchMistakes > 1 ? 's' : ''} fausse{matchMistakes > 1 ? 's' : ''} avant de tout relier. Les bonnes paires sont tracées en vert.
                       </p>
                     )}
                     {!isAnswerCorrect && !isMatchExercise && activeExercise.options && activeExercise.correctAnswerIndex !== undefined && (
-                      <p className="font-bold mb-1">Bonne réponse : <MathRenderer text={activeExercise.options[activeExercise.correctAnswerIndex]} /></p>
+                      <p className="font-semibold mb-1">La bonne réponse : <MathRenderer text={activeExercise.options[activeExercise.correctAnswerIndex]} /></p>
                     )}
                     <MathRenderer text={activeExercise.explanation} />
                   </div>
                   <button
                     type="button"
                     onClick={handleContinueAfterFeedback}
-                    className={`w-full h-14 rounded-2xl text-[15px] font-extrabold tracking-wide cursor-pointer flex items-center justify-center gap-2 select-none active:translate-y-[3px] transition-transform ${
-                      isAnswerCorrect
-                        ? 'bg-emerald-400 hover:bg-emerald-300 text-[#052E1F] shadow-[0_4px_0_#047857]'
-                        : 'bg-orange-400 hover:bg-orange-300 text-[#431407] shadow-[0_4px_0_#C2410C]'
-                    }`}
+                    className="w-full h-12 rounded-lg text-[16px] font-semibold cursor-pointer flex items-center justify-center gap-2 select-none bg-blue-600 hover:bg-blue-700 text-white dark:bg-blue-600 dark:hover:bg-blue-500"
                   >
                     {label}
                   </button>
@@ -2808,99 +2642,80 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
       })()}
 
       {phase === 'point_celebration' && currentItem && (() => {
-        // Charte Excellence : « vivant dans la victoire » — mascotte qui saute, confettis, chiffres honnêtes
+        // KONAN sérieux (2026-12-12) : un bilan net, sans confettis ni mascotte ; les chiffres restent honnêtes
         const missedCount = new Set(missedIndices).size;
         const firstTry = pointExercises.length - missedCount;
         const remainingInChapter = currentItem.totalPointsInChapter - (currentItem.pointIndexInChapter + 1);
         const isLastOfSession = activeItemIndex >= items.length - 1;
         return (
-          <div className="relative overflow-hidden rounded-[28px] bg-white dark:bg-[#0A0F1C] border border-slate-200 dark:border-white/10 px-5 pt-6 pb-6 sm:px-8 text-center animate-in zoom-in-95 duration-200 shadow-xl dark:shadow-none">
-            {/* Lueur bleue et confettis : seulement ici, dans la victoire */}
-            <div aria-hidden="true" className="pointer-events-none absolute left-1/2 top-6 -translate-x-1/2 w-72 h-72 rounded-full bg-[radial-gradient(circle,rgba(56,189,248,0.22),rgba(56,189,248,0)_68%)]" />
-            <span aria-hidden="true" className="absolute left-[16%] top-[70px] w-2.5 h-[18px] rounded-[3px] bg-[#F5C451] -rotate-[24deg]" />
-            <span aria-hidden="true" className="absolute right-[18%] top-[56px] w-2.5 h-[18px] rounded-[3px] bg-emerald-400 rotate-[28deg]" />
-            <span aria-hidden="true" className="absolute left-[24%] top-[190px] w-3 h-3 rounded-full bg-orange-400" />
-            <span aria-hidden="true" className="absolute right-[22%] top-[176px] w-2 h-4 rounded-[3px] bg-sky-400 -rotate-[40deg]" />
-            <span aria-hidden="true" className="absolute left-[38%] top-[30px] w-2 h-2 rounded-full bg-pink-400" />
-            <span aria-hidden="true" className="absolute right-[34%] top-[26px] w-2 h-[15px] rounded-[3px] bg-[#F5C451] rotate-[52deg]" />
+          <div className="rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 px-5 pt-6 pb-6 sm:px-8 space-y-5">
+            <div className="space-y-2">
+              <p className="flex items-center gap-1.5 text-[12px] font-semibold uppercase tracking-[0.06em] text-emerald-800 dark:text-emerald-300">
+                <CheckCircle2 className="w-4 h-4" aria-hidden="true" />
+                Leçon terminée{items.length > 1 ? ` · ${activeItemIndex + 1} sur ${items.length} de la séance` : ''}
+              </p>
+              <h2 className="text-[22px] font-bold leading-snug text-slate-900 dark:text-white">
+                <MathRenderer text={currentPoint?.title || ''} />
+              </h2>
+              <p className="text-[14px] text-slate-700 dark:text-slate-300">
+                {currentItem.isLastPointOfChapter
+                  ? `C’était la dernière leçon du chapitre « ${currentItem.chapterTitle} ».`
+                  : `Il reste ${remainingInChapter} leçon${remainingInChapter > 1 ? 's' : ''} dans le chapitre « ${currentItem.chapterTitle} ».`}
+              </p>
+            </div>
 
-            <div className="relative space-y-4">
-              <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-emerald-100 text-emerald-800 dark:bg-emerald-400/15 dark:text-emerald-300 text-[11px] font-extrabold uppercase tracking-[0.16em]">
-                Mini-leçon validée · {activeItemIndex + 1}/{items.length} de la séance
-              </span>
-
-              <div className="flex justify-center -mb-1">
-                <KonanMascot pose="jump" size={150} />
-              </div>
-
-              <div className="space-y-1.5">
-                <h2 className="text-2xl sm:text-[28px] font-extrabold tracking-tight leading-tight text-slate-900 dark:text-white">
-                  {currentPoint?.title}, c’est acquis !
-                </h2>
-                <p className="text-sm text-slate-600 dark:text-slate-400 max-w-md mx-auto">
-                  {currentItem.isLastPointOfChapter
-                    ? `C’était la dernière mini-leçon du chapitre « ${currentItem.chapterTitle} ».`
-                    : `Plus que ${remainingInChapter} mini-leçon${remainingInChapter > 1 ? 's' : ''} pour finir le chapitre « ${currentItem.chapterTitle} ».`}
-                </p>
-              </div>
-
-              {pointExercises.length > 0 && (
-                <div className="grid grid-cols-3 gap-2.5 max-w-md mx-auto">
-                  <div className="rounded-2xl px-2 py-3 bg-slate-50 dark:bg-slate-900 border-[1.5px] border-emerald-300 dark:border-emerald-400/50">
-                    <span className="block text-[10px] font-extrabold uppercase tracking-[0.14em] text-emerald-700 dark:text-emerald-300">Questions</span>
-                    <span className="block text-[22px] font-extrabold tabular-nums text-slate-900 dark:text-white">{firstTry}/{pointExercises.length}</span>
-                    <span className="block text-[11px] text-slate-600 dark:text-slate-400">réussies du 1er coup</span>
-                  </div>
-                  {/* XP de la séance (vrais chiffres : barème de la séance moins 1 XP par erreur, rattrapage compris) */}
-                  <div className="rounded-2xl px-2 py-3 bg-slate-50 dark:bg-slate-900 border-[1.5px] border-amber-300 dark:border-[#F5C451]/55">
-                    <span className="block text-[10px] font-extrabold uppercase tracking-[0.14em] text-amber-800 dark:text-[#F5C451]">XP</span>
-                    <span className="block text-[22px] font-extrabold tabular-nums text-slate-900 dark:text-white">+{sessionXp}</span>
-                    <span className="block text-[11px] text-slate-600 dark:text-slate-400">{mistakeCount ? `${sessionBaseXp} − ${mistakeCount} erreur${mistakeCount > 1 ? 's' : ''}` : 'séance sans erreur'}</span>
-                  </div>
-                  <div className={`rounded-2xl px-2 py-3 bg-slate-50 dark:bg-slate-900 border-[1.5px] ${missedCount ? 'border-orange-300 dark:border-orange-400/50' : 'border-emerald-300 dark:border-emerald-400/50'}`}>
-                    <span className={`block text-[10px] font-extrabold uppercase tracking-[0.14em] ${missedCount ? 'text-orange-700 dark:text-orange-300' : 'text-emerald-700 dark:text-emerald-300'}`}>Erreur{missedCount > 1 ? 's' : ''}</span>
-                    <span className="block text-[22px] font-extrabold tabular-nums text-slate-900 dark:text-white">{missedCount}</span>
-                    <span className="block text-[11px] text-slate-600 dark:text-slate-400">{missedCount ? (missedCount > 1 ? 'rattrapées' : 'rattrapée') : 'parfait !'}</span>
-                  </div>
+            {pointExercises.length > 0 && (
+              <dl className="grid grid-cols-3 divide-x divide-slate-200 dark:divide-slate-800 rounded-lg border border-slate-200 dark:border-slate-800 text-center">
+                <div className="px-2 py-3">
+                  <dt className="text-[12px] text-slate-600 dark:text-slate-400">Du premier coup</dt>
+                  <dd className="mt-0.5 text-[20px] font-bold tabular-nums text-slate-900 dark:text-white">{firstTry}/{pointExercises.length}</dd>
                 </div>
-              )}
+                {/* XP de la séance (vrais chiffres : barème de la séance moins 1 XP par erreur, rattrapage compris) : ils comptent pour la ligue */}
+                <div className="px-2 py-3">
+                  <dt className="text-[12px] text-slate-600 dark:text-slate-400">XP</dt>
+                  <dd className="mt-0.5 text-[20px] font-bold tabular-nums text-slate-900 dark:text-white">+{sessionXp}</dd>
+                </div>
+                <div className="px-2 py-3">
+                  <dt className="text-[12px] text-slate-600 dark:text-slate-400">Erreur{missedCount > 1 ? 's' : ''}</dt>
+                  <dd className={`mt-0.5 text-[20px] font-bold tabular-nums ${missedCount ? 'text-orange-700 dark:text-orange-300' : 'text-slate-900 dark:text-white'}`}>{missedCount}</dd>
+                </div>
+              </dl>
+            )}
+            {mistakeCount > 0 && (
+              <p className="-mt-2 text-[12.5px] text-slate-600 dark:text-slate-400">{sessionBaseXp} XP moins 1 XP par erreur. Les questions ratées reviendront dans tes révisions.</p>
+            )}
 
-              {/* KONAN Pro : méthode Feynman à la demande, après chaque mini-leçon */}
-              {canExplain && !isFeynman && currentPoint && !explainedPointIds.has(currentPoint.id) && (
-                <div className="konan-hairline mx-auto max-w-md rounded-[20px] bg-slate-50 dark:bg-slate-900 border border-amber-300 dark:border-[#F5C451]/45 p-4 text-left space-y-2.5">
-                  <div className="flex items-center justify-between">
-                    <p className="text-[15px] font-extrabold text-slate-900 dark:text-white flex items-center gap-2">
-                      <Mic className="w-[18px] h-[18px] text-amber-700 dark:text-[#F5C451]" /> Explique à KONE
-                    </p>
-                    <span className="px-2 py-0.5 rounded-full border border-amber-400 dark:border-[#F5C451]/50 text-amber-800 dark:text-[#F5C451] text-[10px] font-extrabold tracking-[0.12em]">PRO</span>
-                  </div>
-                  <p className="text-[13px] text-slate-600 dark:text-slate-400 leading-relaxed">
-                    Explique la notion avec tes mots, à l’oral ou par écrit. KONE, le meilleur ami de KONAN, te dit en quelques secondes si c’est juste, clair et simple.
+            {/* KONAN Pro : méthode Feynman à la demande, après chaque leçon */}
+            {canExplain && !isFeynman && currentPoint && !explainedPointIds.has(currentPoint.id) && (
+              <div className="rounded-lg border border-slate-200 dark:border-slate-800 p-4 space-y-2.5">
+                <div className="flex items-center justify-between gap-2">
+                  <p className="text-[15px] font-semibold text-slate-900 dark:text-white flex items-center gap-2">
+                    <Mic className="w-[18px] h-[18px] text-slate-600 dark:text-slate-400" aria-hidden="true" /> Explique la leçon à KONÉ
                   </p>
-                  <button type="button" onClick={() => setPhase('feynman')} className="konan-btn-gold w-full h-[46px] text-sm cursor-pointer">
-                    <Mic className="w-4 h-4" /> J’explique (environ 1 minute)
-                  </button>
+                  <span className="px-2 py-0.5 rounded border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-300 text-[11px] font-semibold">PRO</span>
                 </div>
-              )}
-
-              <div className="pt-1 max-w-md mx-auto">
-                <button
-                  type="button"
-                  onClick={afterShine(handleContinueToNextLesson)}
-                  className="relative overflow-hidden konan-btn-shine konan-btn w-full h-14 text-[15px] cursor-pointer"
-                >
-                  <span className="flex items-center gap-2">
-                    {currentItem.isLastPointOfChapter && !currentItem.isReview
-                      ? 'Continuer'
-                      : !isLastOfSession
-                        ? `Mini-leçon suivante`
-                        : `Terminer la séance (${items.length} mini-leçon${items.length > 1 ? 's' : ''})`}
-                    {(!isLastOfSession || (currentItem.isLastPointOfChapter && !currentItem.isReview)) && <ArrowRight className="w-4 h-4 stroke-[2.5]" />}
-                  </span>
+                <p className="text-[13.5px] text-slate-700 dark:text-slate-300 leading-relaxed">
+                  Explique la notion avec tes mots, à l’oral ou par écrit. KONÉ te dit si c’est juste, clair et complet.
+                </p>
+                <button type="button" onClick={() => setPhase('feynman')} className="w-full h-11 rounded-lg border border-blue-600 dark:border-blue-400 text-blue-600 dark:text-blue-300 text-[14px] font-semibold hover:bg-blue-50 dark:hover:bg-blue-950/30 flex items-center justify-center gap-2 cursor-pointer">
+                  <Mic className="w-4 h-4" aria-hidden="true" /> J’explique (environ 1 minute)
                 </button>
-                {/* Compteur de la SÉANCE, séparé du compteur du chapitre (pastille du haut) */}
-                <p className="mt-2 text-xs text-slate-500 dark:text-slate-400">Séance du jour : {activeItemIndex + 1} mini-leçon{activeItemIndex + 1 > 1 ? 's' : ''} faite{activeItemIndex + 1 > 1 ? 's' : ''} sur {items.length}</p>
               </div>
+            )}
+
+            <div>
+              <button
+                type="button"
+                onClick={afterShine(handleContinueToNextLesson)}
+                className="w-full h-12 rounded-lg bg-blue-600 hover:bg-blue-700 text-white dark:bg-blue-600 dark:hover:bg-blue-500 text-[16px] font-semibold flex items-center justify-center gap-2 cursor-pointer"
+              >
+                {currentItem.isLastPointOfChapter && !currentItem.isReview
+                  ? 'Continuer'
+                  : !isLastOfSession
+                    ? 'Leçon suivante'
+                    : items.length > 1 ? `Terminer la séance (${items.length} leçons)` : 'Terminer'}
+                {(!isLastOfSession || (currentItem.isLastPointOfChapter && !currentItem.isReview)) && <ArrowRight className="w-4 h-4" aria-hidden="true" />}
+              </button>
             </div>
           </div>
         );

@@ -14,7 +14,8 @@ import {
 import type { ActiveAppView, UserAccount, PlusInvitationNotification } from '../../types';
 import type { FriendCard, FriendNotice, FriendQuest, QuestNotice } from '../../services/friendsApi';
 import { GoldCoinIcon } from '../../features/gamification/GoldCoin';
-import { AnimatedAvatar } from '../../features/avatar/AnimatedAvatar';
+import { ProfilePhoto } from '../../features/profile/ProfilePhoto';
+import { getDisplayAvatar } from '../../lib/avatar';
 import type { AvatarConfig } from '../../lib/avatar/avatarCatalog';
 import { Badge } from '../ui/Badge';
 import { KonanCube } from '../common/KonanCube';
@@ -28,7 +29,7 @@ import {
   AnimatedSubjectsIcon,
   AnimatedScheduleIcon,
 } from '../common/AnimatedNavIcons';
-import { BarChart3, Infinity as InfinityIcon, MoreHorizontal, Settings2, Store, UserRound, Zap } from 'lucide-react';
+import { BarChart3, BookOpen, CalendarDays, Home, Infinity as InfinityIcon, MoreHorizontal, Settings2, Store, UserRound, Zap } from 'lucide-react';
 import { CandleIcon } from '../../features/v2/CandleIcon';
 import { CANDLE_EVENT, getCandleSnapshot, type CandleSnapshot } from '../../lib/candle';
 
@@ -110,7 +111,7 @@ const FriendNoticeItem: React.FC<{ notice: FriendNotice; onRespond?: (konanId: s
   return (
     <div className={`w-full p-3 rounded-xl border flex items-start gap-2.5 shadow-sm text-left ${tone}`}>
       <button type="button" onClick={onOpen} className="shrink-0 cursor-pointer" aria-label={`Voir ${who}`}>
-        <AnimatedAvatar config={notice.from.avatarConfig} seed={notice.from.konanId || who} size={34} alt={who} />
+        <ProfilePhoto name={who} src={notice.from.avatar} size={34} />
       </button>
       <span className="min-w-0 flex-1">
         <span className="flex items-center justify-between gap-1">
@@ -181,13 +182,13 @@ const QuestNoticeItem: React.FC<{
         : notice.kind === 'quest_declined'
           ? 'Quête déclinée'
           : notice.kind === 'quest_completed'
-            ? `Quête réussie · +${notice.rewardGold} pièces d’or`
+            ? 'Quête réussie'
             : 'Encouragement · Quête';
 
   return (
     <div className={`w-full p-3 rounded-xl border flex items-start gap-2.5 shadow-sm text-left ${tone}`}>
       <button type="button" onClick={onOpen} className="shrink-0 cursor-pointer" aria-label={`Ouvrir la quête avec ${who}`}>
-        <AnimatedAvatar seed={notice.fromKonanId || who} size={34} alt={who} />
+        <ProfilePhoto name={who} size={34} />
       </button>
       <span className="min-w-0 flex-1">
         <span className="flex items-center justify-between gap-1">
@@ -296,30 +297,12 @@ export interface NavbarProps {
   leagueDivision?: number | null;
 }
 
-/** Icône KONAN (le cube) pour l'onglet Accueil de la barre du bas. */
-const KonanTabIcon: React.FC<{ isActive?: boolean; className?: string }> = ({ isActive }) => (
-  // Le cube de la maquette (charte Excellence) : trois faces, sans contour
-  <svg width={isActive ? 26 : 24} height={isActive ? 26 : 24} viewBox="0 0 120 120" aria-hidden="true" style={{ opacity: isActive ? 1 : 0.75 }}>
-    <polygon points="60,14 104,38 60,62 16,38" fill="#BAE6FD" />
-    <polygon points="16,38 60,62 60,110 16,86" fill="#38BDF8" />
-    <polygon points="60,62 104,38 104,86 60,110" fill="#0284C7" />
-  </svg>
-);
-const lucideTab = (Icon: React.FC<{ className?: string; strokeWidth?: number }>) =>
-  ({ className }: { isActive?: boolean; className?: string }) => <Icon className={className} strokeWidth={2.2} />;
 const LEAGUE_BADGE_BY_DIVISION: Record<number, string> = {
   1: '/league-badges/bronze.webp?v=3',
   2: '/league-badges/argent.webp?v=3',
   3: '/league-badges/gold.webp?v=3',
   4: '/league-badges/diamant.webp?v=3',
   5: '/league-badges/perle.webp?v=3',
-};
-const LEAGUE_ACTIVE_TEXT_BY_DIVISION: Record<number, string> = {
-  1: 'text-amber-800 dark:text-amber-400',
-  2: 'text-slate-600 dark:text-slate-200',
-  3: 'text-amber-600 dark:text-[#F5C451]',
-  4: 'text-sky-600 dark:text-sky-300',
-  5: 'text-pink-600 dark:text-pink-300',
 };
 const makeLeagueTabIcon = (division?: number | null): React.FC<{ isActive?: boolean; className?: string }> => {
   const src = LEAGUE_BADGE_BY_DIVISION[division || 1] || LEAGUE_BADGE_BY_DIVISION[1];
@@ -336,12 +319,9 @@ const makeLeagueTabIcon = (division?: number | null): React.FC<{ isActive?: bool
     />
   );
 };
-const ScheduleTabIcon = lucideTab(Clock);
 
 const SEEN_NOTIFICATIONS_KEY = 'konan_seen_notification_ids';
-// Fil de la communauté (onglet Notifications) : chargé seulement quand on l'ouvre
 const StreakPage = React.lazy(() => import('../../features/v2/StreakPage').then((m) => ({ default: m.StreakPage })));
-const ActivityFeed = React.lazy(() => import('../../features/v2/ActivityFeed').then((m) => ({ default: m.ActivityFeed })));
 
 export const Navbar: React.FC<NavbarProps> = ({
   activeView,
@@ -375,14 +355,11 @@ export const Navbar: React.FC<NavbarProps> = ({
   onClearFriendNotices,
   onOpenFriends,
   onOpenProfile,
-  avatarConfig = null,
-  hasCustomizedAvatar = false,
   gold = null,
   onOpenShop,
   questNotices = [],
   incomingQuests = [],
   onRespondQuest,
-  subjectBackpack,
   onOpenQuest,
   onRefreshNotifications,
   onAcceptInvitation,
@@ -493,7 +470,7 @@ export const Navbar: React.FC<NavbarProps> = ({
         fromAvatar: inv.partner.avatar || '',
         targetXp: inv.targetXp,
         rewardGold: inv.rewardGold,
-        message: `${inv.partner.name} te propose une quête de 6 jours : récoltez ${inv.targetXp.toLocaleString('fr-FR')} XP ensemble pour gagner +${inv.rewardGold} pièces d’or chacun !`,
+        message: `${inv.partner.name} te propose une quête de 6 jours : récoltez ${inv.targetXp.toLocaleString('fr-FR')} XP ensemble.`,
         pending: true,
       });
     }
@@ -577,12 +554,11 @@ export const Navbar: React.FC<NavbarProps> = ({
     { id: 'schedule' as ActiveAppView, label: t('navSchedule', lang), component: AnimatedScheduleIcon, icon: AnimatedScheduleIcon },
   ];
 
-  // Barre du bas (téléphone) : Accueil, Ligue, EDT, Notifications, « … » (2026-12-09 : la cloche remplace
-  // « Matières », que le sac à dos à côté de l'avatar remplace)
-  const mobileItems: Array<{ id: ActiveAppView; label: string; icon: React.FC<{ isActive?: boolean; className?: string }> }> = [
-    { id: 'dashboard', label: 'Accueil', icon: KonanTabIcon },
-    { id: 'league', label: 'Ligue', icon: LeagueTabIcon },
-    { id: 'schedule', label: 'EDT', icon: ScheduleTabIcon },
+  // Barre du bas (téléphone), KONAN sérieux (2026-12-12) : Accueil, Matières, EDT (+ Profil, bouton à part)
+  const mobileItems: Array<{ id: ActiveAppView; label: string; icon: React.ComponentType<{ className?: string; strokeWidth?: number }> }> = [
+    { id: 'dashboard', label: 'Accueil', icon: Home },
+    { id: 'matieres', label: 'Matières', icon: BookOpen },
+    { id: 'schedule', label: 'EDT', icon: CalendarDays },
   ];
   const moreViews: ActiveAppView[] = ['analytics', 'subjects'];
   const isMoreActive = moreViews.includes(activeView);
@@ -624,34 +600,11 @@ export const Navbar: React.FC<NavbarProps> = ({
         {/* Main Navbar Top Row */}
         <div className="flex items-center justify-between h-14 sm:h-[68px] gap-1.5 sm:gap-4">
           
-          {/* Téléphone, dans l'appli : avatar animé en haut à gauche (ouvre le profil et la personnalisation) */}
-          {isAppView && userAccount?.isLoggedIn && (
+          {/* KONAN sérieux (fondateur, 2026-12-12) : sur téléphone, plus d'avatar ni de sac à dos en haut ;
+              le profil et les matières sont dans la barre du bas. Le logo reste visible. */}
+          <div className="flex items-center shrink-0 min-w-0">
             <button
-              type="button"
-              onClick={() => { soundFX.playCheckmarkPop(); (onOpenProfile || onOpenSettings)?.(); }}
-              aria-label="Mon profil"
-              className="lg:hidden shrink-0 rounded-full cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-400"
-            >
-              <AnimatedAvatar
-                config={avatarConfig}
-                seed={_konanId || displayName}
-                size={36}
-                className="ring-2 ring-sky-400/70 shadow-sm"
-                showCustomizeBadge={!hasCustomizedAvatar}
-                alt="Mon personnage"
-              />
-            </button>
-          )}
-
-          {/* Sac à dos des matières, juste à côté de l'avatar (téléphone) */}
-          {isAppView && userAccount?.isLoggedIn && subjectBackpack && (
-            <div className="lg:hidden mr-auto ml-1 flex items-center">{subjectBackpack}</div>
-          )}
-
-          {/* Logo & Brand (sur téléphone, remplacé par la photo de profil une fois dans l'appli) */}
-          <div className={`items-center shrink-0 min-w-0 ${isAppView && userAccount?.isLoggedIn ? 'hidden lg:flex' : 'flex'}`}>
-            <button
-              onClick={() => onNavigate('landing')}
+              onClick={() => onNavigate(isAppView && (userAccount?.isLoggedIn || isDemoMode) ? 'dashboard' : 'landing')}
               className="flex items-center gap-2 sm:gap-3 group text-left cursor-pointer focus:outline-none shrink-0"
               title="Retour à l'accueil KONAN"
             >
@@ -790,7 +743,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                       setIsBellRinging(true);
                       setTimeout(() => setIsBellRinging(false), 800);
                     }}
-                    className="group relative p-1.5 sm:p-2 rounded-xl border text-xs font-semibold transition-all cursor-pointer hidden sm:flex items-center justify-center bg-slate-100 text-slate-700 border-slate-200 hover:text-slate-900 hover:border-slate-300 dark:bg-slate-900/80 dark:text-slate-300 dark:border-slate-800 dark:hover:text-white dark:hover:border-slate-700 active:scale-95 shrink-0"
+                    className="group relative p-2 rounded-xl border text-xs font-semibold transition-all cursor-pointer flex items-center justify-center min-h-[40px] min-w-[40px] bg-slate-100 text-slate-700 border-slate-200 hover:text-slate-900 hover:border-slate-300 dark:bg-slate-900/80 dark:text-slate-300 dark:border-slate-800 dark:hover:text-white dark:hover:border-slate-700 active:scale-95 shrink-0"
                     title={hasUnreadNotifications ? 'Nouvelles notifications non lues' : 'Notifications'}
                     aria-label={hasUnreadNotifications ? 'Notifications (non lues)' : 'Notifications'}
                   >
@@ -1138,12 +1091,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                           </div>
                         )}
 
-                        {/* Fil de la communauté : réussites du monde entier (chargé à part) */}
-                        <div className="pt-3">
-                          <Suspense fallback={null}>
-                            <ActivityFeed isLoggedIn={Boolean(userAccount?.isLoggedIn)} />
-                          </Suspense>
-                        </div>
+                        {/* KONAN sérieux (fondateur, 2026-12-12) : le fil de la communauté n'est plus affiché */}
                       </div>
                     </div>,
                     document.body
@@ -1158,14 +1106,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                       title="Voir mon profil"
                       className="hidden lg:flex items-center gap-1 sm:gap-2 hover:opacity-90 transition-opacity cursor-pointer text-left shrink-0"
                     >
-                      <AnimatedAvatar
-                        config={avatarConfig}
-                        seed={_konanId || displayName}
-                        size={34}
-                        className="ring-1 ring-sky-400/50 shadow-xs shrink-0"
-                        showCustomizeBadge={!hasCustomizedAvatar}
-                        alt={displayName}
-                      />
+                      <ProfilePhoto name={displayName} src={getDisplayAvatar(userAccount)} size={34} />
                       <div className="hidden xl:block">
                         <p className={`text-xs font-bold leading-tight truncate max-w-[120px] ${
                           effectivePlan === 'plus'
@@ -1190,7 +1131,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                           else if (onViewPricing) onViewPricing();
                           else onNavigate('landing');
                         }}
-                        className="inline-flex items-center gap-1 px-1.5 sm:px-2.5 py-0.5 rounded-full text-[9px] sm:text-[10px] font-black uppercase tracking-wider shrink-0 shadow-xs border bg-gradient-to-r from-amber-500/20 via-sky-400/20 to-cyan-500/20 text-amber-700 dark:text-amber-300 border-amber-500/40 hover:scale-105 active:scale-95 transition-transform cursor-pointer"
+                        className="hidden lg:inline-flex items-center gap-1 px-1.5 sm:px-2.5 py-0.5 rounded-full text-[9px] sm:text-[10px] font-black uppercase tracking-wider shrink-0 shadow-xs border bg-gradient-to-r from-amber-500/20 via-sky-400/20 to-cyan-500/20 text-amber-700 dark:text-amber-300 border-amber-500/40 hover:scale-105 active:scale-95 transition-transform cursor-pointer"
                         title="KONAN Plus actif : voir les abonnements"
                         aria-label="KONAN Plus actif : voir les abonnements"
                       >
@@ -1205,7 +1146,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                           if (onOpenPlans) onOpenPlans();
                           else if (onViewPricing) onViewPricing();
                         }}
-                        className="inline-flex items-center gap-1 px-1.5 sm:px-2.5 py-0.5 rounded-full text-[9px] sm:text-[10px] font-black uppercase tracking-wider shrink-0 shadow-sm border bg-gradient-to-r from-amber-400 via-amber-300 to-yellow-400 text-slate-950 border-amber-300/80 hover:scale-105 active:scale-95 transition-transform cursor-pointer"
+                        className="hidden lg:inline-flex items-center gap-1 px-1.5 sm:px-2.5 py-0.5 rounded-full text-[9px] sm:text-[10px] font-black uppercase tracking-wider shrink-0 shadow-sm border bg-gradient-to-r from-amber-400 via-amber-300 to-yellow-400 text-slate-950 border-amber-300/80 hover:scale-105 active:scale-95 transition-transform cursor-pointer"
                         title="KONAN Pro actif : voir les abonnements"
                         aria-label="KONAN Pro actif : voir les abonnements"
                       >
@@ -1292,73 +1233,42 @@ export const Navbar: React.FC<NavbarProps> = ({
         aria-label="Navigation principale mobile"
         className="lg:hidden fixed bottom-0 left-0 right-0 z-50 bg-white dark:bg-[#0D1322] border-t border-slate-200 dark:border-white/[0.07] px-2 pb-safe"
       >
-        {/* Barre du bas de la maquette : icône + libellé, l'onglet actif dans sa couleur (Planning bleu, Accueil blanc, Ligue or) */}
-        <div className="grid grid-cols-5 items-center max-w-md mx-auto h-[68px]">
+        {/* KONAN sérieux (fondateur, 2026-12-12) : Accueil · Matières · EDT · Profil. La ligue, les statistiques
+            et les réglages sont dans Profil ; les notifications sous la cloche, en haut. */}
+        <div className="grid grid-cols-4 items-center max-w-md mx-auto h-[64px]">
           {mobileItems.map((item) => {
             const Icon = item.icon;
             const isActive = activeView === item.id && !isNotificationsOpen;
-            const activeColor = item.id === 'league'
-              ? (LEAGUE_ACTIVE_TEXT_BY_DIVISION[leagueDivision || 1] || 'text-amber-700 dark:text-[#F5C451]')
-              : item.id === 'dashboard'
-                ? 'text-slate-900 dark:text-white'
-                : 'text-sky-700 dark:text-[#38BDF8]';
             return (
               <button
                 key={`bottom-${item.id}`}
                 type="button"
                 aria-current={isActive ? 'page' : undefined}
                 onClick={() => {
-                  soundFX.playCheckmarkPop();
-                  if (!userAccount?.isLoggedIn && !isDemoMode) {
-                    onNavigate('auth');
-                  } else {
-                    onNavigate(item.id);
-                  }
+                  setIsNotificationsOpen(false);
+                  if (!userAccount?.isLoggedIn && !isDemoMode) onNavigate('auth');
+                  else onNavigate(item.id);
                 }}
-                className={`flex flex-col items-center justify-center gap-[3px] w-full h-full cursor-pointer transition-colors ${
-                  isActive ? `${activeColor} font-extrabold` : 'text-slate-500 dark:text-[#8B96A8] font-bold hover:text-slate-800 dark:hover:text-slate-200'
+                className={`flex flex-col items-center justify-center gap-1 w-full h-full cursor-pointer transition-colors ${
+                  isActive ? 'text-blue-600 dark:text-blue-400 font-semibold' : 'text-slate-500 dark:text-slate-400 font-medium hover:text-slate-800 dark:hover:text-slate-200'
                 }`}
               >
-                <Icon isActive={isActive} className="w-[22px] h-[22px]" />
-                <span className="text-[10px] leading-none tracking-tight truncate max-w-full">{item.label}</span>
+                <Icon className="w-[22px] h-[22px]" strokeWidth={isActive ? 2.3 : 1.9} />
+                <span className="text-[11px] leading-none">{item.label}</span>
               </button>
             );
           })}
-          {/* Notifications : mes notifications + fil de la communauté (page entière) */}
           <button
             type="button"
             onClick={() => {
-              soundFX.playCheckmarkPop();
+              setIsNotificationsOpen(false);
               if (!userAccount?.isLoggedIn && !isDemoMode) { onNavigate('auth'); return; }
-              setIsNotificationsOpen(true);
-              onRefreshNotifications?.();
+              (onOpenProfile || onOpenSettings)?.();
             }}
-            aria-current={isNotificationsOpen ? 'page' : undefined}
-            aria-label={hasUnreadNotifications ? 'Notifications (non lues)' : 'Notifications'}
-            className={`flex flex-col items-center justify-center gap-[3px] w-full h-full cursor-pointer transition-colors ${
-              isNotificationsOpen ? 'text-amber-600 dark:text-amber-300 font-extrabold' : 'text-slate-500 dark:text-[#8B96A8] font-bold hover:text-slate-800 dark:hover:text-slate-200'
-            }`}
+            className="flex flex-col items-center justify-center gap-1 w-full h-full cursor-pointer transition-colors text-slate-500 dark:text-slate-400 font-medium hover:text-slate-800 dark:hover:text-slate-200"
           >
-            <span className="relative">
-              <Bell className={`w-[22px] h-[22px] ${isBellRinging && !isNotificationsOpen ? 'animate-bell-ring text-amber-500' : ''}`} strokeWidth={2.2} />
-              {hasUnreadNotifications && !isNotificationsOpen && (
-                <span className="absolute -top-0.5 -right-0.5 h-2.5 w-2.5 rounded-full bg-rose-500 ring-2 ring-white dark:ring-[#0D1322]" aria-hidden="true" />
-              )}
-            </span>
-            <span className="text-[10px] leading-none tracking-tight">Notifications</span>
-          </button>
-          {/* « … » : tableau de bord, planning, stats, réglages des matières, boutique, profil */}
-          <button
-            type="button"
-            onClick={() => { soundFX.playCheckmarkPop(); setIsMoreOpen(true); }}
-            aria-haspopup="dialog"
-            aria-current={isMoreActive ? 'page' : undefined}
-            className={`flex flex-col items-center justify-center gap-[3px] w-full h-full cursor-pointer transition-colors ${
-              isMoreActive ? 'text-sky-700 dark:text-[#38BDF8] font-extrabold' : 'text-slate-500 dark:text-[#8B96A8] font-bold hover:text-slate-800 dark:hover:text-slate-200'
-            }`}
-          >
-            <MoreHorizontal className="w-[22px] h-[22px]" strokeWidth={2.4} />
-            <span className="text-[10px] leading-none tracking-tight">Plus</span>
+            <UserRound className="w-[22px] h-[22px]" strokeWidth={1.9} />
+            <span className="text-[11px] leading-none">Profil</span>
           </button>
         </div>
       </nav>

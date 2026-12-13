@@ -14,23 +14,31 @@ export const LONG_WORK_SEC = 45 * 60;
 /**
  * Rythme de travail selon la méthode choisie dans l'EDT (2026-12-10) : Pomodoro = pause de 5 min toutes les
  * 25 min ; Time Blocking = 15 min toutes les 75 min ; sinon 5 min après 45 min.
+ * Accueil anti-burnout (2026-12-12) : blocs 50/10 = pause de 10 min toutes les 50 min.
  */
 let workSec = LONG_WORK_SEC;
 let pauseMinutes = 5;
-let rhythmMethod: 'pomodoro' | 'time_blocking' | null = null;
+type RhythmMethod = 'pomodoro' | 'blocks_50_10' | 'time_blocking';
+const RHYTHMS: Record<RhythmMethod, { work: number; pause: number }> = {
+  pomodoro: { work: 25, pause: 5 },
+  blocks_50_10: { work: 50, pause: 10 },
+  time_blocking: { work: 75, pause: 15 },
+};
+let rhythmMethod: RhythmMethod | null = null;
 export function setWorkRhythm(method: string | null | undefined): void {
-  const next = method === 'pomodoro' ? 'pomodoro' : method === 'time_blocking' || method === 'deep_work' ? 'time_blocking' : null;
+  const next: RhythmMethod | null = method === 'pomodoro' || method === 'blocks_50_10' ? method
+    : method === 'time_blocking' || method === 'deep_work' ? 'time_blocking' : null;
   if (next === rhythmMethod) return;
   rhythmMethod = next;
-  workSec = next === 'pomodoro' ? 25 * 60 : next === 'time_blocking' ? 75 * 60 : LONG_WORK_SEC;
-  pauseMinutes = next === 'time_blocking' ? 15 : 5;
+  workSec = next ? RHYTHMS[next].work * 60 : LONG_WORK_SEC;
+  pauseMinutes = next ? RHYTHMS[next].pause : 5;
   try {
     const s = read();
     s.nextNudge = Math.max(workSec, s.cont + 60);
     write(s);
   } catch { /* stockage indisponible */ }
 }
-export function workRhythm(): { workMinutes: number; pauseMinutes: number; method: 'pomodoro' | 'time_blocking' | null } {
+export function workRhythm(): { workMinutes: number; pauseMinutes: number; method: RhythmMethod | null } {
   return { workMinutes: Math.round(workSec / 60), pauseMinutes, method: rhythmMethod };
 }
 const SNOOZE_SEC = 20 * 60;

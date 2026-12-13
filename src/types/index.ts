@@ -80,6 +80,30 @@ export interface BlockedTimeSlot {
   endTime: string;
 }
 
+/**
+ * Rythme validé à l'accueil anti-burnout (2026-12-12). Heures en minutes depuis minuit ; le soir peut
+ * dépasser 1440 (0 h 30 = 1470). Jours : 0 = lundi.
+ */
+export interface BurnoutPlan {
+  /** Indice au verdict, puis après la négociation (8-98) */
+  initialScore: number;
+  score: number;
+  /** Créneau de révision du soir */
+  start: number;
+  end: number;
+  pauseStyle: 'marathon' | 'when_tired' | 'pomodoro_25_5' | 'blocks_50_10';
+  /** Pause après les cours (minutes) */
+  breakMinutes: number;
+  /** Révision maximale les jours chargés (heures), null = pas de plafond */
+  heavyDayCap: number | null;
+  heavyDays: number[];
+  lightDays: number[];
+  sleepTarget: number;
+  wake: number;
+  bedtime: number;
+  validatedAt: string;
+}
+
 export interface StudyPreferences {
   studentName: string;
   academicLevel: string;
@@ -89,6 +113,8 @@ export interface StudyPreferences {
   targetDailyStudyMinutes: number;
   /** KONAN V2 (lot E) : organisation facultative des séances (rythme par jour). Absent = mode libre. */
   v2Organizer?: { enabled: boolean; rhythm: 15 | 30 | 60; updatedAt: string };
+  /** Accueil anti-burnout : rythme négocié par l'élève (sa méthode de pause devient celle de l'appli). */
+  burnoutPlan?: BurnoutPlan;
   chronotype: Chronotype;
   pacing: StudyPacing;
   combinedPacings?: StudyPacing[]; // Option KONAN PRO : jusqu'à 3 méthodes combinées simultanément

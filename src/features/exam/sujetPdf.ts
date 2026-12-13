@@ -93,7 +93,7 @@ export async function downloadSujetPdf(element: HTMLElement, options: { fileName
         svg.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
         svg.setAttribute('width', String(w));
         svg.setAttribute('height', String(h));
-        (svg as SVGSVGElement).style.fontFamily = "'Plus Jakarta Sans', Arial, sans-serif";
+        (svg as SVGSVGElement).style.fontFamily = "'IBM Plex Sans', Arial, sans-serif";
         const img = doc.createElement('img');
         img.src = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(new XMLSerializer().serializeToString(svg))}`;
         img.width = w;

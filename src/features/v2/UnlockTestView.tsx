@@ -3,7 +3,6 @@ import { createPortal } from 'react-dom';
 import { Check, ClipboardList, Lock, Unlock, X } from 'lucide-react';
 import type { UnlockTest } from '../../lib/curriculum/unlockTest';
 import { MathRenderer, VisualSchemaRenderer } from '../../components/common/MathRenderer';
-import { KonanMascot } from '../../components/common/KonanMascot';
 import { soundFX } from '../../lib/audioEffects';
 import { reportStudyAnswer, startStudyActivity } from '../../lib/studyChrono';
 
@@ -28,8 +27,9 @@ interface Props {
 /**
  * KONAN V2 (lot C) : test de déblocage plein écran. Une question à la fois, correction immédiate,
  * réussite à 80 %. Lisible en mode jour et en mode nuit.
+ * KONAN sérieux (2026-12-12) : un seul bleu (la couleur de matière `color` n'est plus utilisée), sans mascotte.
  */
-export const UnlockTestView: React.FC<Props> = ({ test, color, onClose, onPassed, variant = 'unlock', subjectKey, questionLabels, onAnswer }) => {
+export const UnlockTestView: React.FC<Props> = ({ test, onClose, onPassed, variant = 'unlock', subjectKey, questionLabels, onAnswer }) => {
   const errors = variant === 'errors';
   const practice = variant === 'practice' || errors;
   const [phase, setPhase] = useState<'intro' | 'quiz' | 'result'>('intro');
@@ -49,7 +49,6 @@ export const UnlockTestView: React.FC<Props> = ({ test, color, onClose, onPassed
   useEffect(() => {
     if (phase !== 'result' || !passed || reported.current) return;
     reported.current = true;
-    sfx(() => soundFX.playVictoryJingle());
     onPassed?.({ correct, total, seconds: Math.round((Date.now() - startedAt.current) / 1000) });
   }, [phase, passed, correct, total, onPassed]);
 
@@ -70,7 +69,6 @@ export const UnlockTestView: React.FC<Props> = ({ test, color, onClose, onPassed
   };
 
   const next = () => {
-    sfx(() => soundFX.playClick());
     if (idx + 1 >= total) {
       setPhase('result');
       return;
@@ -96,39 +94,40 @@ export const UnlockTestView: React.FC<Props> = ({ test, color, onClose, onPassed
     <div className="fixed inset-0 z-[90] flex flex-col bg-white dark:bg-[#0B1120]" role="dialog" aria-modal="true" aria-label={errors ? 'Mes erreurs' : practice ? 'Entraînement du devoir' : `Test pour débloquer le chapitre ${test.targetNumber}`}>
       {/* Barre du haut : quitter + progression */}
       <div className="flex items-center gap-3 px-4 pt-[max(0.75rem,env(safe-area-inset-top))] pb-3">
-        <button type="button" onClick={requestClose} aria-label="Quitter le test" className="rounded-lg p-1.5 text-slate-500 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800 cursor-pointer">
-          <X className="h-6 w-6" />
+        <button type="button" onClick={requestClose} aria-label="Quitter le test" className="flex h-10 w-10 items-center justify-center rounded-lg text-slate-600 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800 cursor-pointer">
+          <X className="h-6 w-6" strokeWidth={2} />
         </button>
-        <div className="h-3 flex-1 overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800">
+        <div className="h-1 flex-1 overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800">
           <div
-            className="h-full rounded-full transition-all duration-500"
-            style={{ width: `${phase === 'intro' ? 0 : phase === 'result' ? 100 : ((idx + (answered ? 1 : 0)) / total) * 100}%`, backgroundColor: color }}
+            className="h-full rounded-full bg-blue-600 transition-[width] duration-300 dark:bg-blue-500"
+            style={{ width: `${phase === 'intro' ? 0 : phase === 'result' ? 100 : ((idx + (answered ? 1 : 0)) / total) * 100}%` }}
           />
         </div>
-        {phase === 'quiz' && <span className="text-[13px] font-extrabold tabular-nums text-slate-600 dark:text-slate-300">{idx + 1}/{total}</span>}
+        {phase === 'quiz' && <span className="text-[13px] tabular-nums text-slate-600 dark:text-slate-400">{idx + 1} / {total}</span>}
       </div>
 
       <div className="flex-1 overflow-y-auto px-4 pb-6">
         <div className="mx-auto w-full max-w-xl">
           {phase === 'intro' && (
-            <div className="pt-6 text-center">
-              <span className="mx-auto flex h-16 w-16 items-center justify-center rounded-full" style={{ backgroundColor: `${color}1A`, color }}>
-                {practice ? <ClipboardList className="h-7 w-7" /> : <Lock className="h-7 w-7" />}
-              </span>
-              <h1 className="mt-4 text-[21px] font-extrabold text-slate-900 dark:text-white">
+            <div className="pt-4">
+              <p className="flex items-center gap-1.5 text-[12px] font-semibold uppercase tracking-[0.06em] text-slate-600 dark:text-slate-400">
+                {practice ? <ClipboardList className="h-4 w-4" aria-hidden="true" /> : <Lock className="h-4 w-4" aria-hidden="true" />}
+                {errors ? 'Entraînement' : practice ? 'Devoir' : 'Test de déblocage'}
+              </p>
+              <h1 className="mt-2 text-[22px] font-bold text-slate-900 dark:text-white">
                 {errors ? 'Mes erreurs' : practice ? `Entraînement · ${test.targetTitle}` : `Débloquer le chapitre ${test.targetNumber}`}
               </h1>
-              {!practice && <p className="mx-auto mt-1 max-w-sm text-[14px] font-semibold text-slate-700 dark:text-slate-200"><MathRenderer text={test.targetTitle} /></p>}
-              <p className="mx-auto mt-4 max-w-sm text-[13.5px] leading-snug text-slate-600 dark:text-slate-400">
+              {!practice && <p className="mt-1 text-[15px] font-medium text-slate-800 dark:text-slate-200"><MathRenderer text={test.targetTitle} /></p>}
+              <p className="mt-4 text-[14px] leading-relaxed text-slate-700 dark:text-slate-300">
                 {errors
                   ? <>{total} question{total > 1 ? 's' : ''} où tu t’es trompé, au hasard dans tes matières. Réponds juste : la question sort de ta liste d’erreurs.</>
                   : practice
                   ? <>{total} questions comme au devoir, sur {coveredText}. Vise au moins <strong className="text-slate-900 dark:text-white">{test.passMark}</strong> bonnes réponses ({Math.round((test.passMark / total) * 100)} %).</>
                   : <>{total} questions sur {coveredText}. Réussis-en au moins <strong className="text-slate-900 dark:text-white">{test.passMark}</strong> ({Math.round((test.passMark / total) * 100)} %) pour l’ouvrir.</>}
               </p>
-              <ul className="mx-auto mt-4 max-w-sm space-y-1.5 text-left">
+              <ul className="mt-4 divide-y divide-slate-100 rounded-lg border border-slate-200 dark:divide-slate-800 dark:border-slate-800">
                 {test.covered.map((c) => (
-                  <li key={c.number} className="flex gap-2 rounded-xl bg-slate-50 px-3 py-2 text-[13px] font-semibold text-slate-700 dark:bg-slate-800/60 dark:text-slate-200">
+                  <li key={c.number} className="flex gap-2 px-3.5 py-2.5 text-[14px] text-slate-800 dark:text-slate-200">
                     <span className="tabular-nums text-slate-500 dark:text-slate-400">{c.number}.</span>
                     <span className="min-w-0"><MathRenderer text={c.title} /></span>
                   </li>
@@ -140,9 +139,9 @@ export const UnlockTestView: React.FC<Props> = ({ test, color, onClose, onPassed
           {phase === 'quiz' && q && (
             <div className="pt-2">
               {questionLabels?.[idx] && (
-                <p className="mb-2 text-[11.5px] font-extrabold uppercase tracking-wider" style={{ color }}>{questionLabels[idx]}</p>
+                <p className="mb-2 text-[12px] font-semibold uppercase tracking-[0.06em] text-slate-600 dark:text-slate-400">{questionLabels[idx]}</p>
               )}
-              <div className="text-[16px] font-bold leading-relaxed text-slate-900 dark:text-white">
+              <div className="text-[16px] font-medium leading-relaxed text-slate-900 dark:text-white">
                 <MathRenderer text={q.prompt} />
               </div>
               {q.visualSchema && <div className="mt-3"><VisualSchemaRenderer schema={q.visualSchema} /></div>}
@@ -156,14 +155,14 @@ export const UnlockTestView: React.FC<Props> = ({ test, color, onClose, onPassed
                       type="button"
                       onClick={() => choose(i)}
                       disabled={answered}
-                      className={`w-full rounded-2xl border-2 px-4 py-3 text-left text-[14.5px] font-semibold transition-colors cursor-pointer disabled:cursor-default ${
+                      className={`w-full min-h-[48px] rounded-lg border-2 px-4 py-3 text-left text-[15px] transition-colors cursor-pointer disabled:cursor-default ${
                         good
-                          ? 'border-emerald-500 bg-emerald-50 text-emerald-900 dark:bg-emerald-500/15 dark:text-emerald-100'
+                          ? 'border-emerald-600 bg-emerald-50 text-emerald-900 dark:border-emerald-400 dark:bg-emerald-500/15 dark:text-emerald-100'
                           : bad
-                            ? 'border-red-500 bg-red-50 text-red-900 dark:bg-red-500/15 dark:text-red-100'
+                            ? 'border-orange-500 bg-orange-50 text-orange-900 dark:border-orange-400 dark:bg-orange-500/15 dark:text-orange-100'
                             : answered
                               ? 'border-slate-200 text-slate-500 dark:border-slate-800 dark:text-slate-500'
-                              : 'border-slate-200 text-slate-800 hover:border-slate-300 hover:bg-slate-50 dark:border-slate-700 dark:text-slate-100 dark:hover:bg-slate-800'
+                              : 'border-slate-300 text-slate-900 hover:border-blue-400 dark:border-slate-700 dark:text-slate-100 dark:hover:border-blue-400/60'
                       }`}
                     >
                       <MathRenderer text={opt} />
@@ -172,8 +171,8 @@ export const UnlockTestView: React.FC<Props> = ({ test, color, onClose, onPassed
                 })}
               </div>
               {answered && q.explanation && (
-                <div className={`mt-4 rounded-2xl px-4 py-3 text-[13.5px] leading-relaxed ${isRight ? 'bg-emerald-50 text-emerald-900 dark:bg-emerald-500/10 dark:text-emerald-100' : 'bg-red-50 text-red-900 dark:bg-red-500/10 dark:text-red-100'}`}>
-                  <p className="mb-1 font-extrabold">{isRight ? 'Bonne réponse !' : 'Pas tout à fait.'}</p>
+                <div className={`mt-4 rounded-lg border px-4 py-3 text-[14px] leading-relaxed text-slate-800 dark:text-slate-200 ${isRight ? 'border-emerald-300 bg-emerald-50/60 dark:border-emerald-800 dark:bg-emerald-500/10' : 'border-orange-300 bg-orange-50/60 dark:border-orange-800 dark:bg-orange-500/10'}`}>
+                  <p className={`mb-1 font-semibold ${isRight ? 'text-emerald-800 dark:text-emerald-300' : 'text-orange-800 dark:text-orange-300'}`}>{isRight ? 'Bonne réponse.' : 'Réponse incorrecte.'}</p>
                   <MathRenderer text={q.explanation} />
                 </div>
               )}
@@ -181,24 +180,24 @@ export const UnlockTestView: React.FC<Props> = ({ test, color, onClose, onPassed
           )}
 
           {phase === 'result' && (
-            <div className="pt-6 text-center">
-              <div className="flex justify-center"><KonanMascot pose={passed ? 'jump' : 'sad'} size={130} /></div>
-              <p className="mt-3 text-[40px] font-black tabular-nums leading-none text-slate-900 dark:text-white">{correct}<span className="text-[22px] text-slate-500 dark:text-slate-400"> / {total}</span></p>
+            <div className="pt-8 text-center">
+              <p className="text-[12px] font-semibold uppercase tracking-[0.06em] text-slate-600 dark:text-slate-400">Résultat</p>
+              <p className="mt-2 text-[40px] font-bold tabular-nums leading-none text-slate-900 dark:text-white">{correct}<span className="text-[22px] text-slate-500 dark:text-slate-400"> / {total}</span></p>
               {errors ? (
                 <>
-                  <h2 className={`mt-3 text-[20px] font-extrabold ${passed ? 'text-emerald-700 dark:text-emerald-300' : 'text-slate-900 dark:text-white'}`}>
-                    {correct === total ? 'Toutes corrigées !' : correct > 0 ? `${correct} erreur${correct > 1 ? 's' : ''} rattrapée${correct > 1 ? 's' : ''}` : 'Pas encore…'}
+                  <h2 className={`mt-3 text-[20px] font-bold ${passed ? 'text-emerald-700 dark:text-emerald-300' : 'text-slate-900 dark:text-white'}`}>
+                    {correct === total ? 'Toutes corrigées' : correct > 0 ? `${correct} erreur${correct > 1 ? 's' : ''} rattrapée${correct > 1 ? 's' : ''}` : 'Aucune erreur rattrapée'}
                   </h2>
                   <p className="mx-auto mt-1 max-w-sm text-[13.5px] text-slate-600 dark:text-slate-400">
                     {correct === total
-                      ? 'Bravo. Tes réponses justes sortent de ta liste d’erreurs.'
+                      ? 'Tes réponses justes sortent de ta liste d’erreurs.'
                       : 'Les questions encore ratées restent dans ta liste : tu les reverras à ton prochain entraînement.'}
                   </p>
                 </>
               ) : practice ? (
                 <>
-                  <h2 className={`mt-3 text-[20px] font-extrabold ${passed ? 'text-emerald-700 dark:text-emerald-300' : 'text-slate-900 dark:text-white'}`}>
-                    {passed ? 'Prêt pour le devoir !' : 'Encore un effort'}
+                  <h2 className={`mt-3 text-[20px] font-bold ${passed ? 'text-emerald-700 dark:text-emerald-300' : 'text-slate-900 dark:text-white'}`}>
+                    {passed ? 'Prêt pour le devoir' : 'Pas encore prêt'}
                   </h2>
                   <p className="mx-auto mt-1 max-w-sm text-[13.5px] text-slate-600 dark:text-slate-400">
                     {passed
@@ -208,8 +207,8 @@ export const UnlockTestView: React.FC<Props> = ({ test, color, onClose, onPassed
                 </>
               ) : passed ? (
                 <>
-                  <h2 className="mt-3 flex items-center justify-center gap-2 text-[20px] font-extrabold text-emerald-700 dark:text-emerald-300">
-                    <Unlock className="h-5 w-5" /> Chapitre {test.targetNumber} débloqué !
+                  <h2 className="mt-3 flex items-center justify-center gap-2 text-[20px] font-bold text-emerald-700 dark:text-emerald-300">
+                    <Unlock className="h-5 w-5" aria-hidden="true" /> Chapitre {test.targetNumber} débloqué
                   </h2>
                   <p className="mx-auto mt-1 max-w-sm text-[13.5px] text-slate-600 dark:text-slate-400">
                     +{correct} XP. Les chapitres sautés restent ouverts pour réviser quand tu veux.
@@ -217,7 +216,7 @@ export const UnlockTestView: React.FC<Props> = ({ test, color, onClose, onPassed
                 </>
               ) : (
                 <>
-                  <h2 className="mt-3 text-[20px] font-extrabold text-slate-900 dark:text-white">Pas encore…</h2>
+                  <h2 className="mt-3 text-[20px] font-bold text-slate-900 dark:text-white">Test non réussi</h2>
                   <p className="mx-auto mt-1 max-w-sm text-[13.5px] text-slate-600 dark:text-slate-400">
                     Il fallait {test.passMark} bonnes réponses. Révise {coveredText} avec les mini-leçons, puis retente le test.
                   </p>
@@ -232,7 +231,7 @@ export const UnlockTestView: React.FC<Props> = ({ test, color, onClose, onPassed
       <div className="border-t border-slate-200 px-4 pt-3 pb-[max(1rem,env(safe-area-inset-bottom))] dark:border-slate-800">
         <div className="mx-auto w-full max-w-xl">
           {phase === 'intro' && (
-            <button type="button" onClick={() => { sfx(() => soundFX.playClick()); startedAt.current = Date.now(); setPhase('quiz'); }} className="w-full rounded-2xl py-3.5 text-[15px] font-black uppercase tracking-wide text-white cursor-pointer" style={{ backgroundColor: color }}>
+            <button type="button" onClick={() => { startedAt.current = Date.now(); setPhase('quiz'); }} className="h-12 w-full rounded-lg bg-blue-600 text-[16px] font-semibold text-white hover:bg-blue-700 dark:bg-blue-600 dark:hover:bg-blue-500 cursor-pointer">
               {errors ? 'Commencer' : 'Commencer le test'}
             </button>
           )}
@@ -241,15 +240,14 @@ export const UnlockTestView: React.FC<Props> = ({ test, color, onClose, onPassed
               type="button"
               onClick={next}
               disabled={!answered}
-              className="flex w-full items-center justify-center gap-2 rounded-2xl py-3.5 text-[15px] font-black uppercase tracking-wide text-white disabled:bg-slate-200 disabled:text-slate-500 dark:disabled:bg-slate-800 dark:disabled:text-slate-500 cursor-pointer disabled:cursor-default"
-              style={answered ? { backgroundColor: isRight ? '#16A34A' : '#DC2626' } : undefined}
+              className="flex h-12 w-full items-center justify-center gap-2 rounded-lg bg-blue-600 text-[16px] font-semibold text-white hover:bg-blue-700 disabled:bg-slate-100 disabled:text-slate-500 dark:bg-blue-600 dark:hover:bg-blue-500 dark:disabled:bg-slate-800 dark:disabled:text-slate-500 cursor-pointer disabled:cursor-default"
             >
-              {answered && isRight && <Check className="h-5 w-5" strokeWidth={3} />}
+              {answered && isRight && <Check className="h-5 w-5" aria-hidden="true" />}
               {idx + 1 >= total ? 'Voir mon résultat' : 'Continuer'}
             </button>
           )}
           {phase === 'result' && (
-            <button type="button" onClick={onClose} className="w-full rounded-2xl py-3.5 text-[15px] font-black uppercase tracking-wide text-white cursor-pointer" style={{ backgroundColor: passed ? '#16A34A' : color }}>
+            <button type="button" onClick={onClose} className="h-12 w-full rounded-lg bg-blue-600 text-[16px] font-semibold text-white hover:bg-blue-700 dark:bg-blue-600 dark:hover:bg-blue-500 cursor-pointer">
               {errors ? 'Terminer' : practice ? 'Retour au devoir' : passed ? 'Voir le chapitre' : 'Retour aux chapitres'}
             </button>
           )}
@@ -258,20 +256,19 @@ export const UnlockTestView: React.FC<Props> = ({ test, color, onClose, onPassed
 
       {confirmQuit && (
         <div className="fixed inset-0 z-[95] flex items-end justify-center bg-slate-950/50 p-4 sm:items-center" role="dialog" aria-modal="true" aria-labelledby="unlock-quit">
-          <div className="w-full max-w-sm space-y-4 rounded-3xl border border-slate-200 bg-white p-5 text-center shadow-2xl dark:border-slate-800 dark:bg-slate-900">
-            <div className="flex justify-center"><KonanMascot pose="sad" size={110} /></div>
+          <div className="w-full max-w-sm space-y-4 rounded-xl border border-slate-200 bg-white p-5 shadow-xl dark:border-slate-800 dark:bg-slate-900">
             <div className="space-y-1">
-              <h3 id="unlock-quit" className="text-lg font-black text-slate-900 dark:text-white">Tu veux vraiment abandonner ?</h3>
-              <p className="text-sm text-slate-600 dark:text-slate-300">
+              <h3 id="unlock-quit" className="text-[18px] font-bold text-slate-900 dark:text-white">Quitter le test ?</h3>
+              <p className="text-[14px] text-slate-700 dark:text-slate-300">
                 {errors ? 'Tes réponses déjà données sont gardées. Tu pourras reprendre plus tard.' : practice ? 'Tu pourras refaire l’entraînement plus tard.' : 'Le chapitre restera verrouillé. Tu pourras retenter le test plus tard.'}
               </p>
             </div>
             <div className="grid gap-2">
-              <button type="button" onClick={() => setConfirmQuit(false)} className="w-full rounded-2xl bg-blue-600 py-3 font-black uppercase tracking-wide text-white shadow-[0_4px_0_#1E40AF] hover:bg-blue-700 cursor-pointer">
+              <button type="button" onClick={() => setConfirmQuit(false)} className="h-12 w-full rounded-lg bg-blue-600 font-semibold text-white hover:bg-blue-700 cursor-pointer">
                 Continuer le test
               </button>
-              <button type="button" onClick={onClose} className="w-full rounded-2xl bg-red-600 py-3 font-black uppercase tracking-wide text-white shadow-[0_4px_0_#991B1B] hover:bg-red-700 cursor-pointer">
-                Abandonner
+              <button type="button" onClick={onClose} className="h-12 w-full rounded-lg border border-slate-300 font-semibold text-slate-800 hover:bg-slate-50 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800 cursor-pointer">
+                Quitter
               </button>
             </div>
           </div>

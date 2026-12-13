@@ -15,6 +15,12 @@
   --color-konan-blue-deep: #0369A1;
   --color-konan-gold: #F5C451;
   --color-konan-gold-deep: #A16207;
+  /* Bleu KONAN (fondateur, 2026-12-12) : #2563EB, un seul bleu dans toute l'appli (valeurs exactes,
+     Tailwind v4 donnerait sinon #155DFC / #1447E6) */
+  --color-blue-50: #EFF6FF;
+  --color-blue-600: #2563EB;
+  --color-blue-700: #1D4ED8;
+  --color-blue-800: #1E40AF;
 }
 
 /* ---------------------------------------------------------------------------
@@ -35,15 +41,17 @@
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
-  border-radius: 1rem;
-  background: #38BDF8;
-  color: #04121F;
-  font-weight: 800;
-  letter-spacing: 0.02em;
-  box-shadow: 0 4px 0 #0369A1;
-  transition: transform 120ms ease, box-shadow 120ms ease, background-color 120ms ease;
-  &:hover { background: #7DD3FC; }
-  &:active { transform: translateY(3px); box-shadow: 0 1px 0 #0369A1; }
+  /* KONAN sérieux (2026-12-12) : bouton plat, un seul bleu, sans relief ni majuscules */
+  border-radius: 0.625rem;
+  background: #2563EB;
+  color: #FFFFFF;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+  box-shadow: none;
+  transition: background-color 120ms ease;
+  &:hover { background: #1D4ED8; }
+  &:active { background: #1E40AF; }
   &:disabled { opacity: 0.5; cursor: not-allowed; }
 }
 /* Bouton « excellence » : or (KONAN Pro, récompenses) */
@@ -52,15 +60,15 @@
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
-  border-radius: 1rem;
-  background: #F5C451;
-  color: #1A1203;
-  font-weight: 800;
-  letter-spacing: 0.02em;
-  box-shadow: 0 4px 0 #A16207;
-  transition: transform 120ms ease, box-shadow 120ms ease, background-color 120ms ease;
-  &:hover { background: #F8D47A; }
-  &:active { transform: translateY(3px); box-shadow: 0 1px 0 #A16207; }
+  border-radius: 0.625rem;
+  background: #0F172A;
+  color: #FFFFFF;
+  font-weight: 600;
+  letter-spacing: 0;
+  box-shadow: none;
+  transition: background-color 120ms ease;
+  &:hover { background: #1E293B; }
+  &:active { background: #334155; }
 }
 /* Carte importante : un fil d'or en haut */
 @utility konan-hairline {
@@ -80,8 +88,8 @@
 
 @layer base {
   :root {
-    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
-    --font-mono: 'JetBrains Mono', monospace;
+    --font-sans: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'IBM Plex Mono', monospace;
     --safe-top: env(safe-area-inset-top, 0px);
     --safe-bottom: env(safe-area-inset-bottom, 0px);
     --safe-left: env(safe-area-inset-left, 0px);
@@ -1254,9 +1262,10 @@ a, button, [role="button"], input, select, textarea, label {
   touch-action: manipulation;
 }
 
-/* Bouton immobile avec un reflet de lumière qui le traverse (donne envie de cliquer, sans sautiller) */
+/* Bouton immobile avec un reflet de lumière qui le traverse (donne envie de cliquer, sans sautiller)
+   KONAN sérieux (2026-12-12) : reflets désactivés partout (voir la règle « content: none » plus bas). */
 .konan-btn-shine::after {
-  content: "";
+  content: none;
   position: absolute;
   inset: 0;
   background: linear-gradient(110deg, transparent 30%, rgba(255, 255, 255, 0.55) 50%, transparent 70%);
@@ -1274,7 +1283,7 @@ a, button, [role="button"], input, select, textarea, label {
 }
 /* Au toucher : une barre de lumière nette traverse le bouton (blanche ; orange pour le rattrapage) */
 .konan-btn-shine::before {
-  content: "";
+  content: none;
   position: absolute;
   top: -25%;
   bottom: -25%;
@@ -2222,4 +2231,97 @@ select,
 .konan-trophy-sheen-perle {
   background: linear-gradient(90deg, transparent 0%, rgba(249, 168, 212, 0.72) 42%, rgba(255, 255, 255, 0.92) 54%, rgba(253, 230, 138, 0.72) 66%, transparent 100%);
   animation: konan-trophy-sheen-sweep 2.8s ease-in-out infinite;
+}
+
+/* ==========================================================================
+   Accueil anti-burnout (2026-12-12) : toujours en clair, anime (transform + opacity uniquement)
+   ========================================================================== */
+/* Mode clair force : l'appli demarre en sombre, et les regles globales du mode sombre
+   (fond des boutons au survol / au toucher) peignaient du noir sous des textes sombres. */
+.kb-light { color-scheme: light; }
+html.dark .kb-light .hover\:bg-slate-50:hover, .dark .kb-light .hover\:bg-slate-50:hover { background-color: #F8FAFC !important; }
+html.dark .kb-light .hover\:bg-slate-100:hover, .dark .kb-light .hover\:bg-slate-100:hover { background-color: #F1F5F9 !important; }
+html.dark .kb-light .hover\:bg-slate-200:hover, .dark .kb-light .hover\:bg-slate-200:hover { background-color: #E2E8F0 !important; }
+html.dark .kb-light .hover\:bg-white:hover, .dark .kb-light .hover\:bg-white:hover { background-color: #FFFFFF !important; }
+html.dark .kb-light .active\:bg-slate-50:active, .dark .kb-light .active\:bg-slate-50:active { background-color: #F8FAFC !important; }
+html.dark .kb-light .active\:bg-slate-100:active, .dark .kb-light .active\:bg-slate-100:active { background-color: #F1F5F9 !important; }
+html.dark .kb-light .active\:bg-slate-200:active, .dark .kb-light .active\:bg-slate-200:active { background-color: #E2E8F0 !important; }
+html.dark .kb-light .active\:bg-white:active, .dark .kb-light .active\:bg-white:active { background-color: #FFFFFF !important; }
+
+/* Toucher : chaque bouton s'enfonce un peu */
+.kb-light button { transition-property: transform, background-color, border-color, color, opacity, box-shadow; transition-duration: 160ms; transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1); }
+.kb-light button:active:not(:disabled) { transform: scale(0.97); }
+
+@keyframes kb-in { from { opacity: 0; transform: translate3d(0, 12px, 0); } to { opacity: 1; transform: none; } }
+@keyframes kb-rise { from { opacity: 0; transform: translate3d(0, 18px, 0); } to { opacity: 1; transform: none; } }
+@keyframes kb-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes kb-fade-out { to { opacity: 0; } }
+.kb-screen { animation: kb-in 300ms cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+/* Les elements d'un ecran arrivent l'un apres l'autre */
+.kb-stagger > * { animation: kb-rise 460ms cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+.kb-stagger > *:nth-child(1) { animation-delay: 30ms; }
+.kb-stagger > *:nth-child(2) { animation-delay: 90ms; }
+.kb-stagger > *:nth-child(3) { animation-delay: 150ms; }
+.kb-stagger > *:nth-child(4) { animation-delay: 210ms; }
+.kb-stagger > *:nth-child(5) { animation-delay: 270ms; }
+.kb-stagger > *:nth-child(6) { animation-delay: 330ms; }
+.kb-stagger > *:nth-child(7) { animation-delay: 390ms; }
+.kb-stagger > *:nth-child(8) { animation-delay: 450ms; }
+.kb-stagger > *:nth-child(9) { animation-delay: 510ms; }
+.kb-stagger > *:nth-child(n+10) { animation-delay: 570ms; }
+/* Carte qui s'en va (acceptee ou refusee) */
+@keyframes kb-leave { to { opacity: 0; transform: translate3d(0, -10px, 0) scale(0.96); } }
+.kb-leave { animation: kb-leave 240ms cubic-bezier(0.4, 0, 1, 1) both; pointer-events: none; }
+@keyframes kb-leave-up { 0% { transform: none; } 35% { opacity: 1; transform: scale(1.02); } 100% { opacity: 0; transform: translate3d(0, -24px, 0) scale(0.94); } }
+.kb-leave-up { animation: kb-leave-up 240ms cubic-bezier(0.4, 0, 1, 1) both; pointer-events: none; }
+/* Barre du bas (bouton principal) qui monte apres le contenu ; bulle de KONAN */
+@keyframes kb-dock-in { from { opacity: 0; transform: translate3d(0, 100%, 0); } to { opacity: 1; transform: none; } }
+.kb-dock { animation: kb-dock-in 420ms cubic-bezier(0.22, 1, 0.36, 1) 260ms backwards; }
+@keyframes kb-toast-in { 0% { opacity: 0; transform: translate3d(0, 16px, 0) scale(0.92); } 70% { opacity: 1; transform: translate3d(0, -2px, 0) scale(1.02); } 100% { opacity: 1; transform: none; } }
+.kb-toast { animation: kb-toast-in 420ms cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+/* Barre qui se remplit de gauche a droite */
+@keyframes kb-grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+.kb-grow { transform-origin: left center; animation: kb-grow 700ms cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+/* Barre verticale qui monte (mini semaine de la premiere page) */
+@keyframes kb-grow-y { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+.kb-grow-y { transform-origin: center bottom; animation: kb-grow-y 650ms cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+.kb-grow-down { transform-origin: center top; animation: kb-grow-y 650ms cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+/* Bande devoilee de gauche a droite (blocs de travail d'un soir) */
+@keyframes kb-reveal { from { clip-path: inset(0 100% 0 0 round 9999px); } to { clip-path: inset(0 0 0 0 round 9999px); } }
+.kb-reveal { animation: kb-reveal 900ms cubic-bezier(0.65, 0, 0.35, 1) backwards; }
+/* Fin des animations : `backwards` (et non `both`) pour que la pression des boutons (scale) reste active ensuite */
+/* Cercle du verdict : petit rebond une fois le score atteint */
+@keyframes kb-ring-pop { 0% { transform: scale(1); } 45% { transform: scale(1.05); } 100% { transform: scale(1); } }
+.kb-ring-pop { animation: kb-ring-pop 420ms cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+/* KONAN entre en sautillant */
+@keyframes kb-mascot-in { 0% { opacity: 0; transform: translate3d(0, 14px, 0) scale(0.8); } 70% { opacity: 1; transform: translate3d(0, -3px, 0) scale(1.04); } 100% { opacity: 1; transform: none; } }
+.kb-mascot-in { animation: kb-mascot-in 520ms cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+
+/* Curseur tactile : piste fine, gros pouce bleu facile a attraper */
+.kb-range { -webkit-appearance: none; appearance: none; height: 32px; background: transparent; cursor: pointer; touch-action: pan-y; }
+.kb-range::-webkit-slider-runnable-track { height: 6px; border-radius: 9999px; background: #E2E8F0; }
+.kb-range::-moz-range-track { height: 6px; border-radius: 9999px; background: #E2E8F0; }
+.kb-range::-webkit-slider-thumb { -webkit-appearance: none; width: 28px; height: 28px; margin-top: -11px; border-radius: 9999px; background: #2563EB; border: 4px solid #FFFFFF; box-shadow: 0 1px 4px rgba(15, 23, 42, 0.25); transition: transform 160ms; }
+.kb-range:active::-webkit-slider-thumb { transform: scale(1.15); }
+.kb-range::-moz-range-thumb { width: 22px; height: 22px; border-radius: 9999px; background: #2563EB; border: 4px solid #FFFFFF; box-shadow: 0 1px 4px rgba(15, 23, 42, 0.25); }
+.kb-range:focus-visible { outline: 2px solid #2563EB; outline-offset: 4px; border-radius: 8px; }
+
+/* Lecture de l'emploi du temps : barres qui respirent ; feuille qui monte du bas */
+@keyframes kb-bar-pulse { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+.kb-bar-pulse { animation: kb-bar-pulse 1.1s ease-in-out infinite; }
+@keyframes kb-sheet-in { from { transform: translate3d(0, 100%, 0); } to { transform: none; } }
+.kb-sheet { animation: kb-sheet-in 300ms cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+/* L'ecart du risque rebondit a chaque geste */
+@keyframes kb-pop { 0% { transform: scale(0.85); opacity: 0.6; } 60% { transform: scale(1.08); opacity: 1; } 100% { transform: scale(1); } }
+.kb-pop { animation: kb-pop 280ms cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+
+/* Animations reduites (reglage du telephone, souvent active par l'economiseur de batterie) :
+   on garde des fondus doux (aucun deplacement), pour que rien n'apparaisse d'un bloc. */
+@media (prefers-reduced-motion: reduce) {
+  .kb-screen, .kb-stagger > *, .kb-mascot-in, .kb-pop { animation-name: kb-fade; }
+  .kb-sheet, .kb-dock, .kb-toast { animation-name: kb-fade; }
+  .kb-leave, .kb-leave-up { animation-name: kb-fade-out; }
+  .kb-grow, .kb-grow-y, .kb-grow-down, .kb-reveal { animation-name: kb-fade; }
+  .kb-ring-pop, .kb-bar-pulse { animation: none; }
+  .kb-light button:active:not(:disabled) { transform: none; }
 }
