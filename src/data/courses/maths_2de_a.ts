@@ -439,10 +439,10 @@ export const maths2deACalculsNumeriquesChapter: CurriculumChapter = {
         {
           id: "seconde_a_maths_ch1_p4_ex5",
           type: "fill_words",
-          prompt: "Une classe de 60 élèves compte 30 % de garçons, soit ___ garçons.",
-          options: ["18","15","20"],
+          prompt: "Une classe de 50 élèves compte 40 % de filles, soit ___ filles.",
+          options: ["20","25","12,5"],
           correctAnswerIndex: 0,
-          explanation: "60 × 30/100 = 18.",
+          explanation: "50 × 40/100 = 20.",
         },
         {
           id: 'seconde_a_maths_ch1_p4_ex6',
@@ -643,10 +643,10 @@ export const maths2deACalculsNumeriquesChapter: CurriculumChapter = {
         {
           id: "seconde_a_maths_ch1_p6_ex2",
           type: "fill_words",
-          prompt: "√2 ≈ 1,414213. Son approximation d’ordre 3 par défaut est ___.",
-          options: ["1,414","1,415","1,413"],
+          prompt: "√3 ≈ 1,732050. Son approximation d’ordre 3 par défaut est ___.",
+          options: ["1,732","1,733","1,731"],
           correctAnswerIndex: 0,
-          explanation: "On garde 3 décimales sans arrondir vers le haut.",
+          explanation: "On garde 3 décimales sans arrondir vers le haut : 1,732.",
         },
         {
           id: "seconde_a_maths_ch1_p6_ex3",
@@ -675,10 +675,10 @@ export const maths2deACalculsNumeriquesChapter: CurriculumChapter = {
         {
           id: 'seconde_a_maths_ch1_p6_ex6',
           type: 'mcq',
-          prompt: 'Quel est l’arrondi d’ordre 3 de √2 ≈ 1,414213 ?',
-          options: ['1,413', '1,414', '1,415', '1,410'],
+          prompt: "Quel est l’arrondi d’ordre 3 de π ≈ 3,141592 ?",
+          options: ["3,141","3,142","3,140","3,15"],
           correctAnswerIndex: 1,
-          explanation: 'Le 4e chiffre après la virgule est 2 (inférieur à 5), donc l’arrondi est la valeur par défaut : 1,414.',
+          explanation: "Le 4e chiffre après la virgule est 5 : l’arrondi est la valeur par excès, 3,142.",
         },
         {
           id: "seconde_a_maths_ch1_p6_ex7",

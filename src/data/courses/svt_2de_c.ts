@@ -6029,15 +6029,10 @@ export const svt2deCEvolutionEquipementChromosomiqueChapter: CurriculumChapter =
         },
         {
           "id": "svt_2c_c10_p1_q4",
-          "prompt": "D'après les règles de Chargaff, quel rapport est toujours égal à 1 dans une molécule d'ADN bicaténaire ?",
-          "options": [
-            "(A + G) / (T + C) = 1",
-            "(A + T) / (G + C) = 1",
-            "(A + C) / (T + C) = 2",
-            "A / G = 1"
-          ],
+          "prompt": "Un fragment d'ADN bicaténaire contient 30 % d'adénine (A). Quel est son pourcentage de guanine (G) ?",
+          "options": ["20 %","30 %","70 %","40 %"],
           "correctAnswerIndex": 0,
-          "explanation": "Comme A = T et G = C, la somme des purines (A+G) égale toujours la somme des pyrimidines (T+C), d'où (A+G)/(T+C) = 1.",
+          "explanation": "A = T = 30 %, donc A + T = 60 % ; il reste 40 % pour G + C, et comme G = C, G = 20 %.",
           "type": "mcq"
         },
         {

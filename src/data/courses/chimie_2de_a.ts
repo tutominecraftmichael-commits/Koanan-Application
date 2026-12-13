@@ -909,18 +909,18 @@ Exemples :
         {
           id: 'seconde_a_chimie_ch2_p4_ex1',
           type: 'mcq',
-          prompt: "Quel est le nombre maximal d'électrons que peut contenir la couche K (n = 1) ?",
-          options: ['2 électrons', '8 électrons', '18 électrons', '4 électrons'],
+          prompt: "L'atome d'oxygène a pour numéro atomique Z = 8. Combien d'électrons porte sa couche L ?",
+          options: ["6 électrons","8 électrons","2 électrons","4 électrons"],
           correctAnswerIndex: 0,
-          explanation: "Selon la règle des 2n², pour n = 1, le nombre maximal est 2 × 1² = 2 électrons."
+          explanation: "Structure (K)²(L)⁶ : la couche K est pleine avec 2 électrons, les 8 − 2 = 6 autres vont sur la couche L."
         },
         {
           id: 'seconde_a_chimie_ch2_p4_ex2',
           type: 'mcq',
-          prompt: "Quel est le nombre maximal d'électrons que peut contenir la couche L (n = 2) ?",
-          options: ['8 électrons', '2 électrons', '18 électrons', '32 électrons'],
+          prompt: "Quelle est la structure électronique de l'atome de magnésium (Z = 12) ?",
+          options: ["(K)²(L)⁸(M)²","(K)²(L)¹⁰","(K)²(L)⁶(M)⁴","(K)⁸(L)⁴"],
           correctAnswerIndex: 0,
-          explanation: "Pour la couche L (n = 2), la capacité maximale est 2 × 2² = 2 × 4 = 8 électrons."
+          explanation: "K se remplit avec 2 électrons, L avec 8 ; il reste 12 − 10 = 2 électrons sur M : (K)²(L)⁸(M)²."
         },
         {
           id: 'seconde_a_chimie_ch2_p4_ex3',
@@ -2234,28 +2234,18 @@ export const chimie2deAMoleEtGrandeursMolairesChapter: CurriculumChapter = {
         {
           id: 'seconde_a_chimie_ch5_p2_ex2',
           type: 'mcq',
-          prompt: "On donne M(H) = 1 g/mol et M(O) = 16 g/mol. Quelle est la masse molaire moléculaire de l'eau H₂O ?",
-          options: [
-            "18 g/mol",
-            "17 g/mol",
-            "34 g/mol",
-            "16 g/mol",
-          ],
+          prompt: "On donne M(N) = 14 g/mol et M(H) = 1 g/mol. Quelle est la masse molaire moléculaire de l'ammoniac NH₃ ?",
+          options: ["17 g/mol","15 g/mol","42 g/mol","18 g/mol"],
           correctAnswerIndex: 0,
-          explanation: "M(H₂O) = 2 × 1 + 16 = 18 g/mol.",
+          explanation: "M(NH₃) = 14 + 3 × 1 = 17 g/mol.",
         },
         {
           id: 'seconde_a_chimie_ch5_p2_ex3',
           type: 'mcq',
-          prompt: "Quelle est la masse molaire moléculaire du dioxyde de carbone CO₂ sachant que M(C) = 12 g/mol et M(O) = 16 g/mol ?",
-          options: [
-            "44 g/mol",
-            "28 g/mol",
-            "32 g/mol",
-            "40 g/mol",
-          ],
+          prompt: "Quelle est la masse molaire moléculaire de l'éthane C₂H₆ sachant que M(C) = 12 g/mol et M(H) = 1 g/mol ?",
+          options: ["30 g/mol","18 g/mol","78 g/mol","14 g/mol"],
           correctAnswerIndex: 0,
-          explanation: "M(CO₂) = 12 + 2 × 16 = 12 + 32 = 44 g/mol.",
+          explanation: "M(C₂H₆) = 2 × 12 + 6 × 1 = 24 + 6 = 30 g/mol.",
         },
         {
           id: 'seconde_a_chimie_ch5_p2_ex4',
@@ -2928,15 +2918,10 @@ Le rendement s'exprime sous forme décimale (ex : 0,75) ou en pourcentage (ex : 
         {
           id: 'seconde_a_chimie_ch6_p3_ex3',
           type: 'mcq',
-          prompt: "Sachant que M(Al₂O₃) = 102 g/mol, quelle est la masse d'alumine produite par 0,10 mol de Al₂O₃ ?",
-          options: [
-            "10,2 g",
-            "102 g",
-            "20,4 g",
-            "5,1 g",
-          ],
+          prompt: "Sachant que M(Al₂O₃) = 102 g/mol, quelle est la masse de 0,25 mol d'alumine Al₂O₃ produite ?",
+          options: ["25,5 g","102 g","51 g","12,75 g"],
           correctAnswerIndex: 0,
-          explanation: "m = n × M = 0,10 × 102 = 10,2 g.",
+          explanation: "m = n × M = 0,25 × 102 = 25,5 g.",
         },
         {
           id: 'seconde_a_chimie_ch6_p3_ex4',

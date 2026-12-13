@@ -762,15 +762,10 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
             {
                 "id": "seconde_c_physique_ch1_p3_ex2",
                 "type": "mcq",
-                "prompt": "Quelle est la norme du vecteur-position pour un point M de coordonnées x = 6 m et y = 8 m ?",
-                "options": [
-                    "10 m",
-                    "14 m",
-                    "48 m",
-                    "2 m"
-                ],
+                "prompt": "Quelle est la norme du vecteur-position pour un point M de coordonnées x = 5 m et y = 12 m ?",
+                "options": ["13 m","17 m","60 m","7 m"],
                 "correctAnswerIndex": 0,
-                "explanation": "||OM|| = √(6² + 8²) = √(36 + 64) = √100 = 10 m."
+                "explanation": "||OM|| = √(5² + 12²) = √(25 + 144) = √169 = 13 m."
             },
             {
                 "id": "seconde_c_physique_ch1_p3_ex3",
@@ -801,28 +796,18 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
             {
                 "id": "seconde_c_physique_ch1_p3_ex5",
                 "type": "mcq",
-                "prompt": "À t1, le mobile est en M1(2 ; 3) et à t2 il est en M2(5 ; 7). Quelles sont les coordonnées du vecteur déplacement M1M2 ?",
-                "options": [
-                    "(3 ; 4)",
-                    "(7 ; 10)",
-                    "(−3 ; −4)",
-                    "(10 ; 21)"
-                ],
+                "prompt": "À t1, le mobile est en M1(1 ; 4) et à t2 il est en M2(7 ; 12). Quelles sont les coordonnées du vecteur déplacement M1M2 ?",
+                "options": ["(6 ; 8)","(8 ; 16)","(−6 ; −8)","(7 ; 48)"],
                 "correctAnswerIndex": 0,
-                "explanation": "M1M2 a pour coordonnées (x2 − x1 ; y2 − y1) = (5 − 2 ; 7 − 3) = (3 ; 4)."
+                "explanation": "M1M2 a pour coordonnées (x2 − x1 ; y2 − y1) = (7 − 1 ; 12 − 4) = (6 ; 8)."
             },
             {
                 "id": "seconde_c_physique_ch1_p3_ex6",
                 "type": "mcq",
-                "prompt": "Quelle est la longueur du déplacement ||M1M2|| entre M1(2 ; 3) et M2(5 ; 7) ?",
-                "options": [
-                    "5 m",
-                    "7 m",
-                    "1 m",
-                    "25 m"
-                ],
+                "prompt": "Quelle est la longueur du déplacement ||M1M2|| entre M1(2 ; 1) et M2(10 ; 16) ?",
+                "options": ["17 m","23 m","7 m","289 m"],
                 "correctAnswerIndex": 0,
-                "explanation": "||M1M2|| = √(3² + 4²) = √25 = 5 m."
+                "explanation": "M1M2 a pour coordonnées (10 − 2 ; 16 − 1) = (8 ; 15), donc ||M1M2|| = √(8² + 15²) = √(64 + 225) = √289 = 17 m."
             },
             {
                 "id": "seconde_c_physique_ch1_p3_ex7",
@@ -840,15 +825,10 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
             {
                 "id": "seconde_c_physique_ch1_p3_ex8",
                 "type": "mcq",
-                "prompt": "Si à un instant t, OM = −4·i, quelle est la distance du mobile à l'origine O ?",
-                "options": [
-                    "4 m",
-                    "−4 m",
-                    "16 m",
-                    "0 m"
-                ],
+                "prompt": "Si à un instant t, OM = −7·i, quelle est la distance du mobile à l'origine O ?",
+                "options": ["7 m","−7 m","49 m","0 m"],
                 "correctAnswerIndex": 0,
-                "explanation": "Une distance est toujours une grandeur positive égale à la norme : ||OM|| = |−4| = 4 m."
+                "explanation": "Une distance est toujours positive, égale à la norme : ||OM|| = |−7| = 7 m."
             }
         ],
         "formulas": [
@@ -902,15 +882,10 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
                 "exercise": {
                     "id": "seconde_c_physique_ch1_p3_ex2",
                     "type": "mcq",
-                    "prompt": "Quelle est la norme du vecteur-position pour un point M de coordonnées x = 6 m et y = 8 m ?",
-                    "options": [
-                        "10 m",
-                        "14 m",
-                        "48 m",
-                        "2 m"
-                    ],
+                    "prompt": "Quelle est la norme du vecteur-position pour un point M de coordonnées x = 5 m et y = 12 m ?",
+                    "options": ["13 m","17 m","60 m","7 m"],
                     "correctAnswerIndex": 0,
-                    "explanation": "||OM|| = √(6² + 8²) = √(36 + 64) = √100 = 10 m."
+                    "explanation": "||OM|| = √(5² + 12²) = √(25 + 144) = √169 = 13 m."
                 }
             },
             {
@@ -983,15 +958,10 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
                 "exercise": {
                     "id": "seconde_c_physique_ch1_p3_ex5",
                     "type": "mcq",
-                    "prompt": "À t1, le mobile est en M1(2 ; 3) et à t2 il est en M2(5 ; 7). Quelles sont les coordonnées du vecteur déplacement M1M2 ?",
-                    "options": [
-                        "(3 ; 4)",
-                        "(7 ; 10)",
-                        "(−3 ; −4)",
-                        "(10 ; 21)"
-                    ],
+                    "prompt": "À t1, le mobile est en M1(1 ; 4) et à t2 il est en M2(7 ; 12). Quelles sont les coordonnées du vecteur déplacement M1M2 ?",
+                    "options": ["(6 ; 8)","(8 ; 16)","(−6 ; −8)","(7 ; 48)"],
                     "correctAnswerIndex": 0,
-                    "explanation": "M1M2 a pour coordonnées (x2 − x1 ; y2 − y1) = (5 − 2 ; 7 − 3) = (3 ; 4)."
+                    "explanation": "M1M2 a pour coordonnées (x2 − x1 ; y2 − y1) = (7 − 1 ; 12 − 4) = (6 ; 8)."
                 }
             },
             {
@@ -1010,15 +980,10 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
                 "exercise": {
                     "id": "seconde_c_physique_ch1_p3_ex6",
                     "type": "mcq",
-                    "prompt": "Quelle est la longueur du déplacement ||M1M2|| entre M1(2 ; 3) et M2(5 ; 7) ?",
-                    "options": [
-                        "5 m",
-                        "7 m",
-                        "1 m",
-                        "25 m"
-                    ],
+                    "prompt": "Quelle est la longueur du déplacement ||M1M2|| entre M1(2 ; 1) et M2(10 ; 16) ?",
+                    "options": ["17 m","23 m","7 m","289 m"],
                     "correctAnswerIndex": 0,
-                    "explanation": "||M1M2|| = √(3² + 4²) = √25 = 5 m."
+                    "explanation": "M1M2 a pour coordonnées (10 − 2 ; 16 − 1) = (8 ; 15), donc ||M1M2|| = √(8² + 15²) = √(64 + 225) = √289 = 17 m."
                 }
             },
             {
@@ -1064,15 +1029,10 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
                 "exercise": {
                     "id": "seconde_c_physique_ch1_p3_ex8",
                     "type": "mcq",
-                    "prompt": "Si à un instant t, OM = −4·i, quelle est la distance du mobile à l'origine O ?",
-                    "options": [
-                        "4 m",
-                        "−4 m",
-                        "16 m",
-                        "0 m"
-                    ],
+                    "prompt": "Si à un instant t, OM = −7·i, quelle est la distance du mobile à l'origine O ?",
+                    "options": ["7 m","−7 m","49 m","0 m"],
                     "correctAnswerIndex": 0,
-                    "explanation": "Une distance est toujours une grandeur positive égale à la norme : ||OM|| = |−4| = 4 m."
+                    "explanation": "Une distance est toujours positive, égale à la norme : ||OM|| = |−7| = 7 m."
                 }
             }
         ]
@@ -1168,15 +1128,10 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
             {
                 "id": "seconde_c_physique_ch1_p4_ex6",
                 "type": "mcq",
-                "prompt": "Un mobile part à t1 = 3,4 s et arrive à t2 = 8,9 s. Quelle est la durée du trajet Δt ?",
-                "options": [
-                    "5,5 s",
-                    "12,3 s",
-                    "3,4 s",
-                    "8,9 s"
-                ],
+                "prompt": "Un mobile part à t1 = 2,7 s et arrive à t2 = 9,1 s. Quelle est la durée du trajet Δt ?",
+                "options": ["6,4 s","11,8 s","2,7 s","9,1 s"],
                 "correctAnswerIndex": 0,
-                "explanation": "Δt = t2 − t1 = 8,9 − 3,4 = 5,5 s."
+                "explanation": "Δt = t2 − t1 = 9,1 − 2,7 = 6,4 s."
             },
             {
                 "id": "seconde_c_physique_ch1_p4_ex7",
@@ -1364,15 +1319,10 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
                 "exercise": {
                     "id": "seconde_c_physique_ch1_p4_ex6",
                     "type": "mcq",
-                    "prompt": "Un mobile part à t1 = 3,4 s et arrive à t2 = 8,9 s. Quelle est la durée du trajet Δt ?",
-                    "options": [
-                        "5,5 s",
-                        "12,3 s",
-                        "3,4 s",
-                        "8,9 s"
-                    ],
+                    "prompt": "Un mobile part à t1 = 2,7 s et arrive à t2 = 9,1 s. Quelle est la durée du trajet Δt ?",
+                    "options": ["6,4 s","11,8 s","2,7 s","9,1 s"],
                     "correctAnswerIndex": 0,
-                    "explanation": "Δt = t2 − t1 = 8,9 − 3,4 = 5,5 s."
+                    "explanation": "Δt = t2 − t1 = 9,1 − 2,7 = 6,4 s."
                 }
             },
             {
@@ -1483,15 +1433,10 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
             {
                 "id": "seconde_c_physique_ch1_p5_ex3",
                 "type": "mcq",
-                "prompt": "Un véhicule parcourt 600 mètres en 30 secondes. Quelle est sa vitesse moyenne en m/s ?",
-                "options": [
-                    "20 m/s",
-                    "200 m/s",
-                    "18 m/s",
-                    "180 m/s"
-                ],
+                "prompt": "Un véhicule parcourt 450 mètres en 25 secondes. Quelle est sa vitesse moyenne en m/s ?",
+                "options": ["18 m/s","180 m/s","11 250 m/s","1,8 m/s"],
                 "correctAnswerIndex": 0,
-                "explanation": "Vm = d / Δt = 600 / 30 = 20 m/s."
+                "explanation": "Vm = d / Δt = 450 / 25 = 18 m/s."
             },
             {
                 "id": "seconde_c_physique_ch1_p5_ex4",
@@ -1509,15 +1454,10 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
             {
                 "id": "seconde_c_physique_ch1_p5_ex5",
                 "type": "mcq",
-                "prompt": "Un mobile roule à la vitesse moyenne constante de 15 m/s pendant 40 secondes. Quelle distance parcourt-il ?",
-                "options": [
-                    "600 m",
-                    "2,67 m",
-                    "55 m",
-                    "25 m"
-                ],
+                "prompt": "Un mobile roule à la vitesse moyenne constante de 12 m/s pendant 35 secondes. Quelle distance parcourt-il ?",
+                "options": ["420 m","2,9 m","47 m","42 m"],
                 "correctAnswerIndex": 0,
-                "explanation": "d = Vm × Δt = 15 × 40 = 600 m."
+                "explanation": "d = Vm × Δt = 12 × 35 = 420 m."
             },
             {
                 "id": "seconde_c_physique_ch1_p5_ex6",
@@ -1637,15 +1577,10 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
                 "exercise": {
                     "id": "seconde_c_physique_ch1_p5_ex3",
                     "type": "mcq",
-                    "prompt": "Un véhicule parcourt 600 mètres en 30 secondes. Quelle est sa vitesse moyenne en m/s ?",
-                    "options": [
-                        "20 m/s",
-                        "200 m/s",
-                        "18 m/s",
-                        "180 m/s"
-                    ],
+                    "prompt": "Un véhicule parcourt 450 mètres en 25 secondes. Quelle est sa vitesse moyenne en m/s ?",
+                    "options": ["18 m/s","180 m/s","11 250 m/s","1,8 m/s"],
                     "correctAnswerIndex": 0,
-                    "explanation": "Vm = d / Δt = 600 / 30 = 20 m/s."
+                    "explanation": "Vm = d / Δt = 450 / 25 = 18 m/s."
                 }
             },
             {
@@ -1691,15 +1626,10 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
                 "exercise": {
                     "id": "seconde_c_physique_ch1_p5_ex5",
                     "type": "mcq",
-                    "prompt": "Un mobile roule à la vitesse moyenne constante de 15 m/s pendant 40 secondes. Quelle distance parcourt-il ?",
-                    "options": [
-                        "600 m",
-                        "2,67 m",
-                        "55 m",
-                        "25 m"
-                    ],
+                    "prompt": "Un mobile roule à la vitesse moyenne constante de 12 m/s pendant 35 secondes. Quelle distance parcourt-il ?",
+                    "options": ["420 m","2,9 m","47 m","42 m"],
                     "correctAnswerIndex": 0,
-                    "explanation": "d = Vm × Δt = 15 × 40 = 600 m."
+                    "explanation": "d = Vm × Δt = 12 × 35 = 420 m."
                 }
             },
             {
@@ -1837,28 +1767,18 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
             {
                 "id": "seconde_c_physique_ch1_p6_ex3",
                 "type": "mcq",
-                "prompt": "Une moto roule à 72 km/h. Quelle est sa vitesse en m/s ?",
-                "options": [
-                    "20 m/s",
-                    "259,2 m/s",
-                    "2 m/s",
-                    "7,2 m/s"
-                ],
+                "prompt": "Une moto roule à 54 km/h. Quelle est sa vitesse en m/s ?",
+                "options": ["15 m/s","194,4 m/s","5,4 m/s","1,5 m/s"],
                 "correctAnswerIndex": 0,
-                "explanation": "72 / 3,6 = 20 m/s."
+                "explanation": "54 / 3,6 = 15 m/s."
             },
             {
                 "id": "seconde_c_physique_ch1_p6_ex4",
                 "type": "mcq",
-                "prompt": "Un guépard sprinte à 30 m/s. Quelle est sa vitesse en km/h ?",
-                "options": [
-                    "108 km/h",
-                    "8,33 km/h",
-                    "300 km/h",
-                    "83,3 km/h"
-                ],
+                "prompt": "Un guépard sprinte à 25 m/s. Quelle est sa vitesse en km/h ?",
+                "options": ["90 km/h","6,94 km/h","250 km/h","69,4 km/h"],
                 "correctAnswerIndex": 0,
-                "explanation": "Pour passer de m/s en km/h, on multiplie par 3,6 : 30 × 3,6 = 108 km/h."
+                "explanation": "Pour passer de m/s en km/h, on multiplie par 3,6 : 25 × 3,6 = 90 km/h."
             },
             {
                 "id": "seconde_c_physique_ch1_p6_ex5",
@@ -1876,41 +1796,26 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
             {
                 "id": "seconde_c_physique_ch1_p6_ex6",
                 "type": "mcq",
-                "prompt": "Sur autoroute à 120 km/h, quelle distance parcourt un véhicule en 1 seconde ?",
-                "options": [
-                    "33,3 m",
-                    "120 m",
-                    "12 m",
-                    "3,33 m"
-                ],
+                "prompt": "Sur une route à 90 km/h, quelle distance parcourt un véhicule en 1 seconde ?",
+                "options": ["25 m","90 m","9 m","2,5 m"],
                 "correctAnswerIndex": 0,
-                "explanation": "120 / 3,6 ≈ 33,33 m/s, ce qui signifie 33,3 mètres parcourus en une seconde."
+                "explanation": "90 / 3,6 = 25 m/s : le véhicule parcourt 25 mètres en une seconde."
             },
             {
                 "id": "seconde_c_physique_ch1_p6_ex7",
                 "type": "mcq",
-                "prompt": "Un piéton marche à 1,5 m/s. Quelle est sa vitesse en km/h ?",
-                "options": [
-                    "5,4 km/h",
-                    "0,42 km/h",
-                    "15 km/h",
-                    "54 km/h"
-                ],
+                "prompt": "Un piéton marche à 2 m/s. Quelle est sa vitesse en km/h ?",
+                "options": ["7,2 km/h","0,56 km/h","20 km/h","72 km/h"],
                 "correctAnswerIndex": 0,
-                "explanation": "1,5 × 3,6 = 5,4 km/h."
+                "explanation": "2 × 3,6 = 7,2 km/h."
             },
             {
                 "id": "seconde_c_physique_ch1_p6_ex8",
                 "type": "mcq",
-                "prompt": "Un avion de ligne vole à 900 km/h. Combien de mètres parcourt-il chaque seconde ?",
-                "options": [
-                    "250 m",
-                    "90 m",
-                    "2 500 m",
-                    "324 m"
-                ],
+                "prompt": "Un avion vole à 720 km/h. Combien de mètres parcourt-il chaque seconde ?",
+                "options": ["200 m","72 m","2 000 m","2 592 m"],
                 "correctAnswerIndex": 0,
-                "explanation": "900 / 3,6 = 250 m/s, soit 250 mètres par seconde."
+                "explanation": "720 / 3,6 = 200 m/s, soit 200 mètres par seconde."
             }
         ],
         "formulas": [
@@ -1991,15 +1896,10 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
                 "exercise": {
                     "id": "seconde_c_physique_ch1_p6_ex3",
                     "type": "mcq",
-                    "prompt": "Une moto roule à 72 km/h. Quelle est sa vitesse en m/s ?",
-                    "options": [
-                        "20 m/s",
-                        "259,2 m/s",
-                        "2 m/s",
-                        "7,2 m/s"
-                    ],
+                    "prompt": "Une moto roule à 54 km/h. Quelle est sa vitesse en m/s ?",
+                    "options": ["15 m/s","194,4 m/s","5,4 m/s","1,5 m/s"],
                     "correctAnswerIndex": 0,
-                    "explanation": "72 / 3,6 = 20 m/s."
+                    "explanation": "54 / 3,6 = 15 m/s."
                 }
             },
             {
@@ -2018,15 +1918,10 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
                 "exercise": {
                     "id": "seconde_c_physique_ch1_p6_ex4",
                     "type": "mcq",
-                    "prompt": "Un guépard sprinte à 30 m/s. Quelle est sa vitesse en km/h ?",
-                    "options": [
-                        "108 km/h",
-                        "8,33 km/h",
-                        "300 km/h",
-                        "83,3 km/h"
-                    ],
+                    "prompt": "Un guépard sprinte à 25 m/s. Quelle est sa vitesse en km/h ?",
+                    "options": ["90 km/h","6,94 km/h","250 km/h","69,4 km/h"],
                     "correctAnswerIndex": 0,
-                    "explanation": "Pour passer de m/s en km/h, on multiplie par 3,6 : 30 × 3,6 = 108 km/h."
+                    "explanation": "Pour passer de m/s en km/h, on multiplie par 3,6 : 25 × 3,6 = 90 km/h."
                 }
             },
             {
@@ -2072,15 +1967,10 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
                 "exercise": {
                     "id": "seconde_c_physique_ch1_p6_ex6",
                     "type": "mcq",
-                    "prompt": "Sur autoroute à 120 km/h, quelle distance parcourt un véhicule en 1 seconde ?",
-                    "options": [
-                        "33,3 m",
-                        "120 m",
-                        "12 m",
-                        "3,33 m"
-                    ],
+                    "prompt": "Sur une route à 90 km/h, quelle distance parcourt un véhicule en 1 seconde ?",
+                    "options": ["25 m","90 m","9 m","2,5 m"],
                     "correctAnswerIndex": 0,
-                    "explanation": "120 / 3,6 ≈ 33,33 m/s, ce qui signifie 33,3 mètres parcourus en une seconde."
+                    "explanation": "90 / 3,6 = 25 m/s : le véhicule parcourt 25 mètres en une seconde."
                 }
             },
             {
@@ -2099,15 +1989,10 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
                 "exercise": {
                     "id": "seconde_c_physique_ch1_p6_ex7",
                     "type": "mcq",
-                    "prompt": "Un piéton marche à 1,5 m/s. Quelle est sa vitesse en km/h ?",
-                    "options": [
-                        "5,4 km/h",
-                        "0,42 km/h",
-                        "15 km/h",
-                        "54 km/h"
-                    ],
+                    "prompt": "Un piéton marche à 2 m/s. Quelle est sa vitesse en km/h ?",
+                    "options": ["7,2 km/h","0,56 km/h","20 km/h","72 km/h"],
                     "correctAnswerIndex": 0,
-                    "explanation": "1,5 × 3,6 = 5,4 km/h."
+                    "explanation": "2 × 3,6 = 7,2 km/h."
                 }
             },
             {
@@ -2126,15 +2011,10 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
                 "exercise": {
                     "id": "seconde_c_physique_ch1_p6_ex8",
                     "type": "mcq",
-                    "prompt": "Un avion de ligne vole à 900 km/h. Combien de mètres parcourt-il chaque seconde ?",
-                    "options": [
-                        "250 m",
-                        "90 m",
-                        "2 500 m",
-                        "324 m"
-                    ],
+                    "prompt": "Un avion vole à 720 km/h. Combien de mètres parcourt-il chaque seconde ?",
+                    "options": ["200 m","72 m","2 000 m","2 592 m"],
                     "correctAnswerIndex": 0,
-                    "explanation": "900 / 3,6 = 250 m/s, soit 250 mètres par seconde."
+                    "explanation": "720 / 3,6 = 200 m/s, soit 200 mètres par seconde."
                 }
             }
         ]
@@ -2217,15 +2097,10 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
             {
                 "id": "seconde_c_physique_ch1_p7_ex5",
                 "type": "mcq",
-                "prompt": "Quelle durée sépare les positions M2 et M4 sur un enregistrement à intervalle τ = 20 ms ?",
-                "options": [
-                    "40 ms = 0,04 s",
-                    "20 ms",
-                    "80 ms",
-                    "0,2 s"
-                ],
+                "prompt": "Quelle durée sépare les positions M1 et M4 sur un enregistrement à intervalle τ = 40 ms ?",
+                "options": ["120 ms = 0,12 s","40 ms","160 ms","80 ms"],
                 "correctAnswerIndex": 0,
-                "explanation": "Entre M2 et M4, il y a 2 intervalles de durée τ : Δt = 2τ = 2 × 20 ms = 40 ms = 0,04 s."
+                "explanation": "Entre M1 et M4, il y a 3 intervalles de durée τ : Δt = 3τ = 3 × 40 ms = 120 ms = 0,12 s."
             },
             {
                 "id": "seconde_c_physique_ch1_p7_ex6",
@@ -2399,15 +2274,10 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
                 "exercise": {
                     "id": "seconde_c_physique_ch1_p7_ex5",
                     "type": "mcq",
-                    "prompt": "Quelle durée sépare les positions M2 et M4 sur un enregistrement à intervalle τ = 20 ms ?",
-                    "options": [
-                        "40 ms = 0,04 s",
-                        "20 ms",
-                        "80 ms",
-                        "0,2 s"
-                    ],
+                    "prompt": "Quelle durée sépare les positions M1 et M4 sur un enregistrement à intervalle τ = 40 ms ?",
+                    "options": ["120 ms = 0,12 s","40 ms","160 ms","80 ms"],
                     "correctAnswerIndex": 0,
-                    "explanation": "Entre M2 et M4, il y a 2 intervalles de durée τ : Δt = 2τ = 2 × 20 ms = 40 ms = 0,04 s."
+                    "explanation": "Entre M1 et M4, il y a 3 intervalles de durée τ : Δt = 3τ = 3 × 40 ms = 120 ms = 0,12 s."
                 }
             },
             {
@@ -2532,15 +2402,10 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
             {
                 "id": "seconde_c_physique_ch1_p8_ex2",
                 "type": "mcq",
-                "prompt": "Sur un enregistrement avec τ = 50 ms, la distance réelle M2M4 vaut 8,0 cm. Quelle est la vitesse instantanée v3 au point M3 ?",
-                "options": [
-                    "0,80 m/s",
-                    "80 m/s",
-                    "1,6 m/s",
-                    "0,08 m/s"
-                ],
+                "prompt": "Sur un enregistrement avec τ = 40 ms, la distance réelle M2M4 vaut 6,0 cm. Quelle est la vitesse instantanée v3 au point M3 ?",
+                "options": ["0,75 m/s","75 m/s","1,5 m/s","0,075 m/s"],
                 "correctAnswerIndex": 0,
-                "explanation": "8,0 cm = 0,080 m ; 2τ = 2 × 50 ms = 100 ms = 0,10 s. D'où v3 = 0,080 / 0,10 = 0,80 m/s."
+                "explanation": "6,0 cm = 0,060 m ; 2τ = 2 × 40 ms = 80 ms = 0,080 s. D'où v3 = 0,060 / 0,080 = 0,75 m/s."
             },
             {
                 "id": "seconde_c_physique_ch1_p8_ex3",
@@ -2558,15 +2423,10 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
             {
                 "id": "seconde_c_physique_ch1_p8_ex4",
                 "type": "mcq",
-                "prompt": "Sur un enregistrement avec τ = 20 ms, la distance réelle M0M2 vaut 4,0 cm. Quelle est la vitesse v1 ?",
-                "options": [
-                    "1,0 m/s",
-                    "2,0 m/s",
-                    "0,1 m/s",
-                    "0,5 m/s"
-                ],
+                "prompt": "Sur un enregistrement avec τ = 30 ms, la distance réelle M0M2 vaut 3,6 cm. Quelle est la vitesse v1 ?",
+                "options": ["0,60 m/s","1,2 m/s","0,06 m/s","0,30 m/s"],
                 "correctAnswerIndex": 0,
-                "explanation": "M0M2 = 0,040 m ; 2τ = 2 × 0,020 s = 0,040 s. v1 = 0,040 / 0,040 = 1,0 m/s."
+                "explanation": "M0M2 = 0,036 m ; 2τ = 2 × 0,030 s = 0,060 s. v1 = 0,036 / 0,060 = 0,60 m/s."
             },
             {
                 "id": "seconde_c_physique_ch1_p8_ex5",
@@ -2584,15 +2444,10 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
             {
                 "id": "seconde_c_physique_ch1_p8_ex6",
                 "type": "mcq",
-                "prompt": "Si l'échelle d'un schéma est 1/10 (1 cm sur le papier représente 10 cm dans la réalité), que vaut la distance réelle pour 3 cm mesurés ?",
-                "options": [
-                    "30 cm = 0,30 m",
-                    "3 cm = 0,03 m",
-                    "0,3 cm",
-                    "300 cm"
-                ],
+                "prompt": "Si l'échelle d'un schéma est 1/20 (1 cm sur le papier représente 20 cm dans la réalité), que vaut la distance réelle pour 4,5 cm mesurés ?",
+                "options": ["90 cm = 0,90 m","4,5 cm = 0,045 m","0,225 cm","45 cm = 0,45 m"],
                 "correctAnswerIndex": 0,
-                "explanation": "Distance réelle = distance mesurée × 10 = 3 cm × 10 = 30 cm = 0,30 m."
+                "explanation": "Distance réelle = distance mesurée × 20 = 4,5 cm × 20 = 90 cm = 0,90 m."
             },
             {
                 "id": "seconde_c_physique_ch1_p8_ex7",
@@ -2610,15 +2465,10 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
             {
                 "id": "seconde_c_physique_ch1_p8_ex8",
                 "type": "mcq",
-                "prompt": "Sur un enregistrement avec τ = 25 ms, M3M5 = 15 cm. Quelle est la vitesse instantanée v4 en m/s ?",
-                "options": [
-                    "3,0 m/s",
-                    "6,0 m/s",
-                    "0,3 m/s",
-                    "15 m/s"
-                ],
+                "prompt": "Sur un enregistrement avec τ = 20 ms, M3M5 = 10 cm. Quelle est la vitesse instantanée v4 en m/s ?",
+                "options": ["2,5 m/s","5,0 m/s","0,25 m/s","10 m/s"],
                 "correctAnswerIndex": 0,
-                "explanation": "M3M5 = 0,15 m ; 2τ = 2 × 0,025 s = 0,050 s. v4 = 0,15 / 0,050 = 3,0 m/s."
+                "explanation": "M3M5 = 0,10 m ; 2τ = 2 × 0,020 s = 0,040 s. v4 = 0,10 / 0,040 = 2,5 m/s."
             }
         ],
         "formulas": [
@@ -2672,15 +2522,10 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
                 "exercise": {
                     "id": "seconde_c_physique_ch1_p8_ex2",
                     "type": "mcq",
-                    "prompt": "Sur un enregistrement avec τ = 50 ms, la distance réelle M2M4 vaut 8,0 cm. Quelle est la vitesse instantanée v3 au point M3 ?",
-                    "options": [
-                        "0,80 m/s",
-                        "80 m/s",
-                        "1,6 m/s",
-                        "0,08 m/s"
-                    ],
+                    "prompt": "Sur un enregistrement avec τ = 40 ms, la distance réelle M2M4 vaut 6,0 cm. Quelle est la vitesse instantanée v3 au point M3 ?",
+                    "options": ["0,75 m/s","75 m/s","1,5 m/s","0,075 m/s"],
                     "correctAnswerIndex": 0,
-                    "explanation": "8,0 cm = 0,080 m ; 2τ = 2 × 50 ms = 100 ms = 0,10 s. D'où v3 = 0,080 / 0,10 = 0,80 m/s."
+                    "explanation": "6,0 cm = 0,060 m ; 2τ = 2 × 40 ms = 80 ms = 0,080 s. D'où v3 = 0,060 / 0,080 = 0,75 m/s."
                 }
             },
             {
@@ -2726,15 +2571,10 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
                 "exercise": {
                     "id": "seconde_c_physique_ch1_p8_ex4",
                     "type": "mcq",
-                    "prompt": "Sur un enregistrement avec τ = 20 ms, la distance réelle M0M2 vaut 4,0 cm. Quelle est la vitesse v1 ?",
-                    "options": [
-                        "1,0 m/s",
-                        "2,0 m/s",
-                        "0,1 m/s",
-                        "0,5 m/s"
-                    ],
+                    "prompt": "Sur un enregistrement avec τ = 30 ms, la distance réelle M0M2 vaut 3,6 cm. Quelle est la vitesse v1 ?",
+                    "options": ["0,60 m/s","1,2 m/s","0,06 m/s","0,30 m/s"],
                     "correctAnswerIndex": 0,
-                    "explanation": "M0M2 = 0,040 m ; 2τ = 2 × 0,020 s = 0,040 s. v1 = 0,040 / 0,040 = 1,0 m/s."
+                    "explanation": "M0M2 = 0,036 m ; 2τ = 2 × 0,030 s = 0,060 s. v1 = 0,036 / 0,060 = 0,60 m/s."
                 }
             },
             {
@@ -2780,15 +2620,10 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
                 "exercise": {
                     "id": "seconde_c_physique_ch1_p8_ex6",
                     "type": "mcq",
-                    "prompt": "Si l'échelle d'un schéma est 1/10 (1 cm sur le papier représente 10 cm dans la réalité), que vaut la distance réelle pour 3 cm mesurés ?",
-                    "options": [
-                        "30 cm = 0,30 m",
-                        "3 cm = 0,03 m",
-                        "0,3 cm",
-                        "300 cm"
-                    ],
+                    "prompt": "Si l'échelle d'un schéma est 1/20 (1 cm sur le papier représente 20 cm dans la réalité), que vaut la distance réelle pour 4,5 cm mesurés ?",
+                    "options": ["90 cm = 0,90 m","4,5 cm = 0,045 m","0,225 cm","45 cm = 0,45 m"],
                     "correctAnswerIndex": 0,
-                    "explanation": "Distance réelle = distance mesurée × 10 = 3 cm × 10 = 30 cm = 0,30 m."
+                    "explanation": "Distance réelle = distance mesurée × 20 = 4,5 cm × 20 = 90 cm = 0,90 m."
                 }
             },
             {
@@ -2834,15 +2669,10 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
                 "exercise": {
                     "id": "seconde_c_physique_ch1_p8_ex8",
                     "type": "mcq",
-                    "prompt": "Sur un enregistrement avec τ = 25 ms, M3M5 = 15 cm. Quelle est la vitesse instantanée v4 en m/s ?",
-                    "options": [
-                        "3,0 m/s",
-                        "6,0 m/s",
-                        "0,3 m/s",
-                        "15 m/s"
-                    ],
+                    "prompt": "Sur un enregistrement avec τ = 20 ms, M3M5 = 10 cm. Quelle est la vitesse instantanée v4 en m/s ?",
+                    "options": ["2,5 m/s","5,0 m/s","0,25 m/s","10 m/s"],
                     "correctAnswerIndex": 0,
-                    "explanation": "M3M5 = 0,15 m ; 2τ = 2 × 0,025 s = 0,050 s. v4 = 0,15 / 0,050 = 3,0 m/s."
+                    "explanation": "M3M5 = 0,10 m ; 2τ = 2 × 0,020 s = 0,040 s. v4 = 0,10 / 0,040 = 2,5 m/s."
                 }
             }
         ]
@@ -2900,15 +2730,10 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
             {
                 "id": "seconde_c_physique_ch1_p9_ex3",
                 "type": "mcq",
-                "prompt": "Avec l'échelle 1 cm ⟷ 2 m/s, quelle longueur mesure la flèche d'un vecteur-vitesse de norme 6 m/s ?",
-                "options": [
-                    "3 cm",
-                    "12 cm",
-                    "6 cm",
-                    "0,33 cm"
-                ],
+                "prompt": "Avec l'échelle 1 cm ⟷ 5 m/s, quelle longueur mesure la flèche d'un vecteur-vitesse de norme 20 m/s ?",
+                "options": ["4 cm","100 cm","20 cm","0,25 cm"],
                 "correctAnswerIndex": 0,
-                "explanation": "Longueur = 6 / 2 = 3 cm."
+                "explanation": "Longueur = 20 / 5 = 4 cm."
             },
             {
                 "id": "seconde_c_physique_ch1_p9_ex4",
@@ -2952,15 +2777,10 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
             {
                 "id": "seconde_c_physique_ch1_p9_ex7",
                 "type": "mcq",
-                "prompt": "Avec une échelle 1 cm ⟷ 0,2 m/s, une flèche mesurant 4,5 cm correspond à quelle vitesse réelle ?",
-                "options": [
-                    "0,9 m/s",
-                    "22,5 m/s",
-                    "4,5 m/s",
-                    "0,45 m/s"
-                ],
+                "prompt": "Avec une échelle 1 cm ⟷ 0,5 m/s, une flèche mesurant 3,2 cm correspond à quelle vitesse réelle ?",
+                "options": ["1,6 m/s","6,4 m/s","3,2 m/s","0,16 m/s"],
                 "correctAnswerIndex": 0,
-                "explanation": "Vitesse = 4,5 × 0,2 = 0,9 m/s."
+                "explanation": "Vitesse = 3,2 × 0,5 = 1,6 m/s."
             },
             {
                 "id": "seconde_c_physique_ch1_p9_ex8",
@@ -3054,15 +2874,10 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
                 "exercise": {
                     "id": "seconde_c_physique_ch1_p9_ex3",
                     "type": "mcq",
-                    "prompt": "Avec l'échelle 1 cm ⟷ 2 m/s, quelle longueur mesure la flèche d'un vecteur-vitesse de norme 6 m/s ?",
-                    "options": [
-                        "3 cm",
-                        "12 cm",
-                        "6 cm",
-                        "0,33 cm"
-                    ],
+                    "prompt": "Avec l'échelle 1 cm ⟷ 5 m/s, quelle longueur mesure la flèche d'un vecteur-vitesse de norme 20 m/s ?",
+                    "options": ["4 cm","100 cm","20 cm","0,25 cm"],
                     "correctAnswerIndex": 0,
-                    "explanation": "Longueur = 6 / 2 = 3 cm."
+                    "explanation": "Longueur = 20 / 5 = 4 cm."
                 }
             },
             {
@@ -3162,15 +2977,10 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
                 "exercise": {
                     "id": "seconde_c_physique_ch1_p9_ex7",
                     "type": "mcq",
-                    "prompt": "Avec une échelle 1 cm ⟷ 0,2 m/s, une flèche mesurant 4,5 cm correspond à quelle vitesse réelle ?",
-                    "options": [
-                        "0,9 m/s",
-                        "22,5 m/s",
-                        "4,5 m/s",
-                        "0,45 m/s"
-                    ],
+                    "prompt": "Avec une échelle 1 cm ⟷ 0,5 m/s, une flèche mesurant 3,2 cm correspond à quelle vitesse réelle ?",
+                    "options": ["1,6 m/s","6,4 m/s","3,2 m/s","0,16 m/s"],
                     "correctAnswerIndex": 0,
-                    "explanation": "Vitesse = 4,5 × 0,2 = 0,9 m/s."
+                    "explanation": "Vitesse = 3,2 × 0,5 = 1,6 m/s."
                 }
             },
             {
@@ -3306,15 +3116,10 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
             {
                 "id": "seconde_c_physique_ch1_p10_ex7",
                 "type": "mcq",
-                "prompt": "Si la vitesse d'un mobile en MRU est v = 12 m/s, quelle distance parcourt-il en 25 secondes ?",
-                "options": [
-                    "300 m",
-                    "2,08 m",
-                    "37 m",
-                    "125 m"
-                ],
+                "prompt": "Si la vitesse d'un mobile en MRU est v = 8 m/s, quelle distance parcourt-il en 45 secondes ?",
+                "options": ["360 m","5,6 m","53 m","36 m"],
                 "correctAnswerIndex": 0,
-                "explanation": "d = v × t = 12 × 25 = 300 m."
+                "explanation": "d = v × t = 8 × 45 = 360 m."
             },
             {
                 "id": "seconde_c_physique_ch1_p10_ex8",
@@ -3516,15 +3321,10 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
                 "exercise": {
                     "id": "seconde_c_physique_ch1_p10_ex7",
                     "type": "mcq",
-                    "prompt": "Si la vitesse d'un mobile en MRU est v = 12 m/s, quelle distance parcourt-il en 25 secondes ?",
-                    "options": [
-                        "300 m",
-                        "2,08 m",
-                        "37 m",
-                        "125 m"
-                    ],
+                    "prompt": "Si la vitesse d'un mobile en MRU est v = 8 m/s, quelle distance parcourt-il en 45 secondes ?",
+                    "options": ["360 m","5,6 m","53 m","36 m"],
                     "correctAnswerIndex": 0,
-                    "explanation": "d = v × t = 12 × 25 = 300 m."
+                    "explanation": "d = v × t = 8 × 45 = 360 m."
                 }
             },
             {
@@ -4014,28 +3814,18 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
             {
                 "id": "seconde_c_physique_ch1_p12_ex7",
                 "type": "mcq",
-                "prompt": "Un disque tourne à 300 tours par minute. Quelle est sa fréquence en Hertz (tours par seconde) ?",
-                "options": [
-                    "5 Hz",
-                    "300 Hz",
-                    "18 000 Hz",
-                    "50 Hz"
-                ],
+                "prompt": "Un disque tourne à 1 200 tours par minute. Quelle est sa fréquence en Hertz (tours par seconde) ?",
+                "options": ["20 Hz","1 200 Hz","72 000 Hz","2 Hz"],
                 "correctAnswerIndex": 0,
-                "explanation": "N = 300 / 60 s = 5 tours par seconde = 5 Hz."
+                "explanation": "N = 1 200 / 60 s = 20 tours par seconde = 20 Hz."
             },
             {
                 "id": "seconde_c_physique_ch1_p12_ex8",
                 "type": "mcq",
-                "prompt": "Un point sur la circonférence d'un cercle de rayon R = 0,5 m tourne avec une période T = 2,0 s. Que vaut sa vitesse (avec π ≈ 3,14) ?",
-                "options": [
-                    "1,57 m/s",
-                    "3,14 m/s",
-                    "0,5 m/s",
-                    "6,28 m/s"
-                ],
+                "prompt": "Un point sur la circonférence d'un cercle de rayon R = 0,40 m tourne avec une période T = 0,50 s. Que vaut sa vitesse (avec π ≈ 3,14) ?",
+                "options": ["5,0 m/s","2,5 m/s","0,80 m/s","10 m/s"],
                 "correctAnswerIndex": 0,
-                "explanation": "v = 2πR / T = 2 × 3,14 × 0,5 / 2,0 = 3,14 / 2,0 = 1,57 m/s."
+                "explanation": "v = 2πR / T = 2 × 3,14 × 0,40 / 0,50 = 2,512 / 0,50 ≈ 5,0 m/s."
             }
         ],
         "formulas": [
@@ -4224,15 +4014,10 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
                 "exercise": {
                     "id": "seconde_c_physique_ch1_p12_ex7",
                     "type": "mcq",
-                    "prompt": "Un disque tourne à 300 tours par minute. Quelle est sa fréquence en Hertz (tours par seconde) ?",
-                    "options": [
-                        "5 Hz",
-                        "300 Hz",
-                        "18 000 Hz",
-                        "50 Hz"
-                    ],
+                    "prompt": "Un disque tourne à 1 200 tours par minute. Quelle est sa fréquence en Hertz (tours par seconde) ?",
+                    "options": ["20 Hz","1 200 Hz","72 000 Hz","2 Hz"],
                     "correctAnswerIndex": 0,
-                    "explanation": "N = 300 / 60 s = 5 tours par seconde = 5 Hz."
+                    "explanation": "N = 1 200 / 60 s = 20 tours par seconde = 20 Hz."
                 }
             },
             {
@@ -4251,15 +4036,10 @@ export const physique2deCLeMouvementChapter: CurriculumChapter = {
                 "exercise": {
                     "id": "seconde_c_physique_ch1_p12_ex8",
                     "type": "mcq",
-                    "prompt": "Un point sur la circonférence d'un cercle de rayon R = 0,5 m tourne avec une période T = 2,0 s. Que vaut sa vitesse (avec π ≈ 3,14) ?",
-                    "options": [
-                        "1,57 m/s",
-                        "3,14 m/s",
-                        "0,5 m/s",
-                        "6,28 m/s"
-                    ],
+                    "prompt": "Un point sur la circonférence d'un cercle de rayon R = 0,40 m tourne avec une période T = 0,50 s. Que vaut sa vitesse (avec π ≈ 3,14) ?",
+                    "options": ["5,0 m/s","2,5 m/s","0,80 m/s","10 m/s"],
                     "correctAnswerIndex": 0,
-                    "explanation": "v = 2πR / T = 2 × 3,14 × 0,5 / 2,0 = 3,14 / 2,0 = 1,57 m/s."
+                    "explanation": "v = 2πR / T = 2 × 3,14 × 0,40 / 0,50 = 2,512 / 0,50 ≈ 5,0 m/s."
                 }
             }
         ]
@@ -6600,15 +6380,10 @@ export const physique2deCDipolesPassifsChapter: CurriculumChapter = {
         {
           "id": "seconde_c_physique_ch9_p1_ex8",
           "type": "mcq",
-          "prompt": "Un voltmètre mesure U = 12 V aux bornes d'un résistor et un ampèremètre indique I = 0,24 A. Quelle est la puissance P dissipée par effet Joule ?",
-          "options": [
-            "2,88 W",
-            "50 W",
-            "0,02 W",
-            "144 W"
-          ],
+          "prompt": "Un voltmètre mesure U = 9,0 V aux bornes d'un résistor et un ampèremètre indique I = 0,15 A. Quelle est la puissance P dissipée par effet Joule ?",
+          "options": ["1,35 W","60 W","0,017 W","81 W"],
           "correctAnswerIndex": 0,
-          "explanation": "P = U × I = 12 V × 0,24 A = 2,88 W (ou P = R·I² = 50 × 0,24² = 2,88 W)."
+          "explanation": "P = U × I = 9,0 V × 0,15 A = 1,35 W."
         }
       ]
     },

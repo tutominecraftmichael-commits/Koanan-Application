@@ -99,7 +99,10 @@ function isCalculationQuestion(exercise: InteractiveExercise, subjectId: string)
   const correct = String(exercise.options?.[exercise.correctAnswerIndex ?? 0] ?? '');
   if (!/\d/.test(correct)) return false;
   if (subjectId === 'maths') return true;
-  return /calcul|combien|simplifi|[ée]cri[st]|valeur|quel(le)? (volume|masse|quantit|concentration|densit|vitesse|distance|intensit|prix|nombre)|arrondi|approximation|encadrement|pourcentage|imc|formule [ée]lectronique|structure [ée]lectronique|configuration [ée]lectronique/i.test(exercise.prompt || '');
+  // Physique-chimie (2026-12-13) : une réponse chiffrée à partir de données chiffrées est toujours un calcul
+  // (« Quelle est la masse… », « Quelle est la puissance… » n'étaient pas reconnus : la fiche montrait le résultat).
+  if (subjectId === 'physique_chimie' && /\d/.test(exercise.prompt || '')) return true;
+  return /calcul|combien|simplifi|[ée]cri[st]|valeur|quel(le)? (est )?(la |le |l'|l’)?(volume|masse|quantit|concentration|densit|vitesse|distance|intensit|prix|nombre|puissance|[ée]nergie|tension|r[ée]sistance|dur[ée]e|fr[ée]quence|p[ée]riode|longueur|surface|taux|proportion)|arrondi|approximation|encadrement|pourcentage|imc|formule [ée]lectronique|structure [ée]lectronique|configuration [ée]lectronique/i.test(exercise.prompt || '');
 }
 
 function buildGroundedStep(

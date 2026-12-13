@@ -838,15 +838,10 @@ export const MATHS_2DC_GEO_L10_PRODUIT_SCALAIRE: CurriculumChapter = {
           "exercise": {
             "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p04_q3",
             "type": "mcq",
-            "prompt": "$\\|\\vec u\\|=2$, $\\|\\vec v\\|=3$ et $\\vec u\\cdot\\vec v=1$. Que vaut $(2\\vec u+\\vec v)\\cdot(\\vec u-\\vec v)$ ?",
-            "options": [
-              "$-4$",
-              "$2$",
-              "$-2$",
-              "$-10$"
-            ],
+            "prompt": "$\\|\\vec u\\|=3$, $\\|\\vec v\\|=1$ et $\\vec u\\cdot\\vec v=2$. Que vaut $(2\\vec u+\\vec v)\\cdot(\\vec u-\\vec v)$ ?",
+            "options": ["$11$","$19$","$15$","$6$"],
             "correctAnswerIndex": 2,
-            "explanation": "$8-2+1-9=-2$."
+            "explanation": "$2\\vec u^{\\,2}-2\\vec u\\cdot\\vec v+\\vec v\\cdot\\vec u-\\vec v^{\\,2}=2\\times9-4+2-1=15$."
           }
         },
         {
@@ -960,15 +955,10 @@ export const MATHS_2DC_GEO_L10_PRODUIT_SCALAIRE: CurriculumChapter = {
         {
           "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p04_q3",
           "type": "mcq",
-          "prompt": "$\\|\\vec u\\|=2$, $\\|\\vec v\\|=3$ et $\\vec u\\cdot\\vec v=1$. Que vaut $(2\\vec u+\\vec v)\\cdot(\\vec u-\\vec v)$ ?",
-          "options": [
-            "$-4$",
-            "$2$",
-            "$-2$",
-            "$-10$"
-          ],
+          "prompt": "$\\|\\vec u\\|=3$, $\\|\\vec v\\|=1$ et $\\vec u\\cdot\\vec v=2$. Que vaut $(2\\vec u+\\vec v)\\cdot(\\vec u-\\vec v)$ ?",
+          "options": ["$11$","$19$","$15$","$6$"],
           "correctAnswerIndex": 2,
-          "explanation": "$8-2+1-9=-2$."
+          "explanation": "$2\\vec u^{\\,2}-2\\vec u\\cdot\\vec v+\\vec v\\cdot\\vec u-\\vec v^{\\,2}=2\\times9-4+2-1=15$."
         },
         {
           "id": "seconde_c_maths_geometrie_l10_produit_scalaire_p04_q4",
