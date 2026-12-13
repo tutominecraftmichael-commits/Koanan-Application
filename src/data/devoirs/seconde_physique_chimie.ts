@@ -8,6 +8,10 @@ import type { DevoirExercise } from '../../lib/curriculum/types';
 
 const C1 = 'seconde_c_chimie_ch1';
 const P1 = 'seconde_c_physique_ch1';
+const C2 = 'seconde_c_chimie_ch2';
+const P2 = 'seconde_c_physique_ch2';
+const C3 = 'seconde_c_chimie_ch3';
+const P3 = 'seconde_c_physique_ch3';
 
 /** Texte brut : les « \ » du LaTeX s'écrivent une seule fois. */
 const r = String.raw;
@@ -559,6 +563,315 @@ export const DEVOIRS: Record<string, DevoirExercise> = {
         ask: r`Le vecteur-vitesse de $A$ est-il constant ? Comment est-il orienté par rapport au rayon ?`,
         steps: [r`Sa norme est constante, mais sa direction change à chaque instant : le vecteur-vitesse n’est pas constant.`, r`Il est tangent au cercle, donc perpendiculaire au rayon en $A$.`],
         check: { options: ['Non ; il est perpendiculaire au rayon', 'Oui ; il est perpendiculaire au rayon', 'Non ; il est dirigé selon le rayon', 'Oui ; il est dirigé vers le centre'], correct: 0 },
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // Chimie, leçon 2 : Structure de l'atome (2nde C)
+  // ---------------------------------------------------------------------------
+  [`${C2}_p1`]: {
+    id: `${C2}_p1_devoir`,
+    statement: r`Le noyau d’un atome d’aluminium contient $13$ protons. Charge élémentaire : $e=1{,}6\times 10^{-19}$ C. Le noyau d’un autre atome X porte une charge $Q=+12{,}8\times 10^{-19}$ C.`,
+    questions: [
+      {
+        ask: r`Combien d’électrons possède l’atome d’aluminium ? Justifie.`,
+        steps: [r`Un atome est électriquement neutre : il a autant d’électrons que de protons.`, r`L’atome d’aluminium possède $13$ électrons.`],
+        check: { options: ['$13$', '$26$', '$14$', '$0$'], correct: 0 },
+      },
+      {
+        ask: r`Calcule la charge du noyau d’aluminium.`,
+        steps: [r`Chaque proton porte $+e$ : $Q=13\times 1{,}6\times 10^{-19}$.`, r`$Q=20{,}8\times 10^{-19}=2{,}08\times 10^{-18}$ C.`],
+        check: { options: [r`$2{,}08\times 10^{-18}$ C`, r`$1{,}6\times 10^{-19}$ C`, r`$-2{,}08\times 10^{-18}$ C`, r`$8{,}1\times 10^{-19}$ C`], correct: 0 },
+      },
+      {
+        ask: r`Combien de protons contient le noyau de l’atome X ?`,
+        steps: [r`Nombre de protons $=\dfrac{Q}{e}=\dfrac{12{,}8\times 10^{-19}}{1{,}6\times 10^{-19}}$.`, r`$X$ possède $8$ protons.`],
+        check: { options: ['$8$', '$12$', '$16$', '$128$'], correct: 0 },
+      },
+      {
+        ask: r`Quelle est la charge du cortège électronique de l’aluminium, puis la charge totale de l’atome ?`,
+        steps: [r`$13$ électrons de charge $-e$ : $-13\times 1{,}6\times 10^{-19}=-2{,}08\times 10^{-18}$ C.`, r`Charge totale : $+2{,}08\times 10^{-18}-2{,}08\times 10^{-18}=0$ C.`],
+        check: { options: [r`$-2{,}08\times 10^{-18}$ C ; $0$ C`, r`$+2{,}08\times 10^{-18}$ C ; $0$ C`, r`$-2{,}08\times 10^{-18}$ C ; $+2{,}08\times 10^{-18}$ C`, r`$0$ C ; $0$ C`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${C2}_p2`]: {
+    id: `${C2}_p2_devoir`,
+    statement: r`On considère les nucléides ⁵⁶₂₆Fe, ²⁷₁₃Al, ²⁴₁₂Mg et ²⁶₁₂Mg. Données : $Z(\text{N})=7$, $Z(\text{O})=8$, $Z(\text{P})=15$, $Z(\text{S})=16$.`,
+    questions: [
+      {
+        ask: r`Donne la composition du noyau ⁵⁶₂₆Fe et le nombre d’électrons de l’atome.`,
+        steps: [r`$Z=26$ protons et $N=A-Z=56-26=30$ neutrons.`, r`L’atome est neutre : $26$ électrons.`],
+        check: { options: [r`$26$ protons, $30$ neutrons, $26$ électrons`, r`$26$ protons, $56$ neutrons, $26$ électrons`, r`$30$ protons, $26$ neutrons, $30$ électrons`, r`$56$ protons, $26$ neutrons, $56$ électrons`], correct: 0 },
+      },
+      {
+        ask: r`Combien de neutrons contient le noyau ²⁷₁₃Al ?`,
+        steps: [r`$N=A-Z=27-13$.`, r`$N=14$ neutrons.`],
+        check: { options: ['$14$', '$13$', '$27$', '$40$'], correct: 0 },
+      },
+      {
+        ask: r`²⁴₁₂Mg et ²⁶₁₂Mg sont-ils des isotopes ? Justifie.`,
+        steps: [r`Ils ont le même $Z=12$ (même élément magnésium) et des $A$ différents.`, r`Ils ont donc des nombres de neutrons différents ($12$ et $14$) : ce sont des isotopes.`],
+        check: { options: [r`Oui : même $Z$, $A$ différents`, r`Non : leurs $A$ sont différents`, r`Oui : même $A$, $Z$ différents`, r`Non : leurs nombres de neutrons sont égaux`], correct: 0 },
+      },
+      {
+        ask: r`Un atome possède $16$ neutrons et un nombre de masse $A=31$. Quel est son numéro atomique ? De quel élément s’agit-il ?`,
+        steps: [r`$Z=A-N=31-16=15$.`, r`D’après les données, $Z=15$ correspond au phosphore P.`],
+        check: { options: [r`$Z=15$ : phosphore`, r`$Z=16$ : soufre`, r`$Z=47$ : inconnu`, r`$Z=15$ : azote`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${C2}_p3`]: {
+    id: `${C2}_p3_devoir`,
+    statement: r`Masse d’un nucléon : $m_n\approx m_p=1{,}67\times 10^{-27}$ kg. On étudie l’atome d’aluminium ²⁷₁₃Al. Le rayon de cet atome vaut environ $1{,}2\times 10^{-10}$ m et celui de son noyau environ $4{,}0\times 10^{-15}$ m.`,
+    questions: [
+      {
+        ask: r`Calcule la masse approchée d’un atome d’aluminium.`,
+        steps: [r`La masse des électrons est négligeable : $m\approx A\times m_p$.`, r`$m\approx 27\times 1{,}67\times 10^{-27}\approx 4{,}51\times 10^{-26}$ kg.`],
+        check: { options: [r`$4{,}51\times 10^{-26}$ kg`, r`$2{,}17\times 10^{-26}$ kg`, r`$4{,}51\times 10^{-27}$ kg`, r`$1{,}67\times 10^{-27}$ kg`], correct: 0 },
+      },
+      {
+        ask: r`Combien d’atomes d’aluminium contient une feuille de $1{,}0$ g ?`,
+        steps: [r`$1{,}0$ g $=1{,}0\times 10^{-3}$ kg.`, r`$N=\dfrac{1{,}0\times 10^{-3}}{4{,}51\times 10^{-26}}\approx 2{,}2\times 10^{22}$ atomes.`],
+        check: { options: [r`$2{,}2\times 10^{22}$`, r`$4{,}5\times 10^{-23}$`, r`$2{,}2\times 10^{25}$`, r`$6{,}0\times 10^{23}$`], correct: 0 },
+      },
+      {
+        ask: r`Combien de fois le rayon de l’atome est-il plus grand que celui du noyau ?`,
+        steps: [r`$\dfrac{1{,}2\times 10^{-10}}{4{,}0\times 10^{-15}}=0{,}3\times 10^{5}$.`, r`Soit $3\times 10^{4}=30\,000$ fois.`],
+        check: { options: [r`$30\,000$ fois`, r`$300$ fois`, r`$3\times 10^{25}$ fois`, r`$100\,000$ fois`], correct: 0 },
+      },
+      {
+        ask: r`Si le noyau avait la taille d’une bille de rayon $2$ cm, quel serait le rayon de l’atome ? Que peux-tu en conclure ?`,
+        steps: [r`On multiplie par le même rapport : $2\times 30\,000=60\,000$ cm $=600$ m.`, r`Entre le noyau et les électrons, il y a surtout du vide : la structure de l’atome est lacunaire.`],
+        check: { options: [r`$600$ m ; l’atome est surtout fait de vide`, r`$6$ m ; l’atome est plein`, r`$60$ cm ; l’atome est surtout fait de vide`, r`$600$ m ; le noyau occupe tout l’atome`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${C2}_p4`]: {
+    id: `${C2}_p4_devoir`,
+    statement: r`On donne les numéros atomiques : sodium $Z=11$, soufre $Z=16$ et azote $Z=7$. La couche K contient au plus $2$ électrons, la couche L au plus $8$.`,
+    questions: [
+      {
+        ask: r`Écris la formule électronique de l’atome de sodium.`,
+        steps: [r`On remplit K ($2$ électrons), puis L ($8$), il reste $11-10=1$ électron pour M.`, r`Na : K² L⁸ M¹.`],
+        check: { options: ['K² L⁸ M¹', 'K² L⁹', 'K¹ L⁸ M²', 'K² L⁷ M²'], correct: 0 },
+      },
+      {
+        ask: r`Écris la formule électronique du soufre. Combien a-t-il d’électrons externes ?`,
+        steps: [r`$16=2+8+6$ : S : K² L⁸ M⁶.`, r`La couche externe M porte $6$ électrons.`],
+        check: { options: ['K² L⁸ M⁶ ; 6 électrons externes', 'K² L⁸ M⁶ ; 16 électrons externes', 'K² L⁶ M⁸ ; 8 électrons externes', 'K² L⁸ M⁶ ; 8 électrons externes'], correct: 0 },
+      },
+      {
+        ask: r`Décris la représentation de Lewis de l’atome de soufre.`,
+        steps: [r`On place les $6$ électrons externes sur les $4$ côtés du symbole S : un par côté d’abord, puis on complète par paires, soit $6=2+2+1+1$.`, r`On obtient $2$ doublets (tirets) et $2$ électrons célibataires (points).`],
+        check: { options: ['2 doublets et 2 électrons célibataires', '3 doublets', '6 électrons célibataires', '1 doublet et 4 électrons célibataires'], correct: 0 },
+      },
+      {
+        ask: r`Écris la formule électronique de l’azote et décris sa représentation de Lewis.`,
+        steps: [r`$7=2+5$ : N : K² L⁵, soit $5$ électrons externes.`, r`$5=2+1+1+1$ : $1$ doublet et $3$ électrons célibataires.`],
+        check: { options: ['K² L⁵ ; 1 doublet et 3 célibataires', 'K² L⁵ ; 2 doublets et 1 célibataire', 'K² L⁵ ; 5 célibataires', 'K¹ L⁶ ; 3 doublets'], correct: 0 },
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // Physique, leçon 2 : Actions mécaniques ou forces (2nde C)
+  // ---------------------------------------------------------------------------
+  [`${P2}_p1_effets_force_ressort`]: {
+    id: `${P2}_p1_effets_force_ressort_devoir`,
+    statement: r`Un ressort R₁ a une longueur à vide $l_0=15$ cm et une constante de raideur $k=40$ N/m ; il est accroché verticalement à un support. Un autre ressort R₂, de longueur à vide $20$ cm, mesure $23$ cm quand on le tire avec une force de $9$ N.`,
+    questions: [
+      {
+        ask: r`On tire sur R₁ avec une force de $2{,}4$ N. Calcule son allongement et sa nouvelle longueur.`,
+        steps: [r`$T=k\,x$, donc $x=\dfrac{T}{k}=\dfrac{2{,}4}{40}=0{,}060$ m $=6{,}0$ cm.`, r`$l=l_0+x=15+6=21$ cm.`],
+        check: { options: [r`$6{,}0$ cm ; $21$ cm`, r`$96$ cm ; $111$ cm`, r`$6{,}0$ cm ; $9$ cm`, r`$0{,}6$ cm ; $15{,}6$ cm`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la constante de raideur de R₂.`,
+        steps: [r`Allongement : $x=23-20=3$ cm $=0{,}030$ m.`, r`$k=\dfrac{T}{x}=\dfrac{9}{0{,}030}=300$ N/m.`],
+        check: { options: [r`$300$ N/m`, r`$3$ N/m`, r`$0{,}39$ N/m`, r`$27$ N/m`], correct: 0 },
+      },
+      {
+        ask: r`Quelle force faut-il exercer pour que R₁ mesure $25$ cm ?`,
+        steps: [r`$x=25-15=10$ cm $=0{,}10$ m.`, r`$T=k\,x=40\times 0{,}10=4$ N.`],
+        check: { options: [r`$4$ N`, r`$10$ N`, r`$400$ N`, r`$1$ N`], correct: 0 },
+      },
+      {
+        ask: r`Un objet est suspendu immobile à R₁. Donne les caractéristiques de la tension exercée par le ressort sur l’objet.`,
+        steps: [r`Point d’application : le point d’attache de l’objet au ressort. Direction : la verticale (l’axe du ressort).`, r`Sens : vers le haut (le ressort retient l’objet). Intensité : $T=k\,x$, mesurable au dynamomètre.`],
+        check: { options: ['Point d’attache, verticale, vers le haut, T = kx', 'Centre de gravité, verticale, vers le bas, T = kx', 'Point d’attache, horizontale, vers le haut, T = k/x', 'Point d’attache, verticale, vers le bas, T = kl₀'], correct: 0 },
+      },
+    ],
+  },
+
+  [`${P2}_p2_actions_reparties_archimede_actions_reciproques`]: {
+    id: `${P2}_p2_actions_reparties_archimede_actions_reciproques_devoir`,
+    statement: r`On prendra $g=10$ N/kg et la masse volumique de l’eau $\rho=1\,000$ kg/m³. Un caillou de masse $0{,}60$ kg est suspendu à un dynamomètre ; complètement immergé dans l’eau, le dynamomètre indique $4{,}2$ N. Par ailleurs, un livre de masse $1{,}5$ kg est posé sur une table.`,
+    questions: [
+      {
+        ask: r`Calcule le poids du caillou. Quelles sont les caractéristiques de cette force ?`,
+        steps: [r`$P=m\,g=0{,}60\times 10=6{,}0$ N.`, r`Force à distance répartie dans le volume, appliquée au centre de gravité, verticale, vers le bas.`],
+        check: { options: [r`$6{,}0$ N, verticale vers le bas`, r`$0{,}06$ N, verticale vers le bas`, r`$6{,}0$ N, verticale vers le haut`, r`$60$ N, verticale vers le bas`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la poussée d’Archimède subie par le caillou.`,
+        steps: [r`Le poids apparent (indication du dynamomètre dans l’eau) vaut $P_{\text{app}}=P-P_A$.`, r`$P_A=P-P_{\text{app}}=6{,}0-4{,}2=1{,}8$ N.`],
+        check: { options: [r`$1{,}8$ N`, r`$10{,}2$ N`, r`$4{,}2$ N`, r`$0{,}70$ N`], correct: 0 },
+      },
+      {
+        ask: r`Déduis-en le volume du caillou.`,
+        steps: [r`$P_A=\rho\,V\,g$, donc $V=\dfrac{P_A}{\rho\,g}=\dfrac{1{,}8}{1\,000\times 10}$.`, r`$V=1{,}8\times 10^{-4}$ m³ $=180$ cm³.`],
+        check: { options: [r`$180$ cm³`, r`$18$ cm³`, r`$1\,800$ cm³`, r`$0{,}18$ cm³`], correct: 0 },
+      },
+      {
+        ask: r`Compare la force exercée par le livre sur la table et celle exercée par la table sur le livre.`,
+        steps: [r`Principe des actions réciproques : $\vec F_{\text{livre/table}}=-\vec F_{\text{table/livre}}$.`, r`Même droite d’action et même intensité, $m\,g=15$ N, mais sens opposés et points d’application différents (l’une sur la table, l’autre sur le livre).`],
+        check: { options: [r`Même intensité $15$ N, sens opposés, appliquées sur deux corps différents`, r`La table pousse plus fort : $30$ N`, r`Elles s’annulent car elles s’appliquent sur le livre`, r`Même sens, $15$ N chacune`], correct: 0 },
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // Chimie, leçon 3 : Classification périodique (2nde C)
+  // ---------------------------------------------------------------------------
+  [`${C3}_p1`]: {
+    id: `${C3}_p1_devoir`,
+    statement: r`On donne les numéros atomiques : lithium $Z=3$, oxygène $Z=8$, phosphore $Z=15$, chlore $Z=17$. Le nombre de couches occupées donne la ligne (période), le nombre d’électrons de la couche externe donne la colonne.`,
+    questions: [
+      {
+        ask: r`Situe le phosphore dans la classification périodique.`,
+        steps: [r`$15=2+8+5$ : P : K² L⁸ M⁵.`, r`$3$ couches : 3ᵉ ligne ; $5$ électrons externes : 5ᵉ colonne.`],
+        check: { options: ['3ᵉ ligne, 5ᵉ colonne', '5ᵉ ligne, 3ᵉ colonne', '3ᵉ ligne, 15ᵉ colonne', '2ᵉ ligne, 5ᵉ colonne'], correct: 0 },
+      },
+      {
+        ask: r`Situe le lithium dans la classification périodique.`,
+        steps: [r`$3=2+1$ : Li : K² L¹.`, r`$2$ couches : 2ᵉ ligne ; $1$ électron externe : 1ʳᵉ colonne.`],
+        check: { options: ['2ᵉ ligne, 1ʳᵉ colonne', '1ʳᵉ ligne, 2ᵉ colonne', '2ᵉ ligne, 3ᵉ colonne', '3ᵉ ligne, 1ʳᵉ colonne'], correct: 0 },
+      },
+      {
+        ask: r`Un élément est situé dans la 2ᵉ ligne et la 6ᵉ colonne. Quel est son numéro atomique ? Lequel est-ce ?`,
+        steps: [r`2ᵉ ligne : couches K et L ; 6ᵉ colonne : $6$ électrons sur L. Formule : K² L⁶.`, r`$Z=2+6=8$ : c’est l’oxygène.`],
+        check: { options: [r`$Z=8$ : oxygène`, r`$Z=12$ : inconnu`, r`$Z=6$ : carbone`, r`$Z=16$ : soufre`], correct: 0 },
+      },
+      {
+        ask: r`Les nucléides ³⁵₁₇Cl et ³⁷₁₇Cl occupent-ils la même case ? Justifie.`,
+        steps: [r`Les éléments sont classés par numéro atomique $Z$ croissant ; une case correspond à une valeur de $Z$.`, r`Les deux ont $Z=17$ : ce sont des isotopes, ils occupent la même case.`],
+        check: { options: [r`Oui : même $Z=17$`, r`Non : leurs $A$ diffèrent`, r`Non : ils sont dans deux colonnes voisines`, r`Oui : même nombre de neutrons`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${C3}_p2`]: {
+    id: `${C3}_p2_devoir`,
+    statement: r`On donne : potassium K ($Z=19$, formule K² L⁸ M⁸ N¹) et magnésium Mg ($Z=12$). On dépose un petit morceau de potassium dans une cuve d’eau contenant quelques gouttes de phénolphtaléine (incolore en milieu neutre, rose en milieu basique).`,
+    questions: [
+      {
+        ask: r`À quelle famille appartient le potassium ? Quel ion forme-t-il ?`,
+        steps: [r`Il a $1$ électron externe : il est dans la 1ʳᵉ colonne, famille des métaux alcalins.`, r`Il perd cet électron pour avoir la structure du gaz rare précédent : ion K⁺.`],
+        check: { options: ['Alcalins ; K⁺', 'Alcalino-terreux ; K²⁺', 'Halogènes ; K⁻', 'Gaz rares ; aucun ion'], correct: 0 },
+      },
+      {
+        ask: r`Écris la formule électronique du magnésium. À quelle famille appartient-il et quel ion forme-t-il ?`,
+        steps: [r`$12=2+8+2$ : Mg : K² L⁸ M².`, r`$2$ électrons externes : famille des alcalino-terreux ; il perd $2$ électrons : ion Mg²⁺.`],
+        check: { options: ['K² L⁸ M² ; alcalino-terreux ; Mg²⁺', 'K² L⁸ M² ; alcalins ; Mg⁺', 'K² L¹⁰ ; gaz rares ; aucun ion', 'K² L⁸ M² ; alcalino-terreux ; Mg²⁻'], correct: 0 },
+      },
+      {
+        ask: r`Que se passe-t-il dans la cuve ? Écris l’équation de la réaction.`,
+        steps: [r`Le potassium réagit violemment avec l’eau : dégagement de dihydrogène et la phénolphtaléine devient rose (solution basique, ions OH⁻).`, r`2 K + 2 H₂O → 2 K⁺ + 2 OH⁻ + H₂.`],
+        check: { options: ['Dihydrogène et solution basique (rose) ; 2 K + 2 H₂O → 2 K⁺ + 2 OH⁻ + H₂', 'Dioxygène et solution acide ; K + H₂O → K⁺ + O₂', 'Aucune réaction ; le potassium est inerte', 'Dichlore et solution rose ; 2 K + Cl₂ → 2 KCl'], correct: 0 },
+      },
+      {
+        ask: r`Parmi Li, Na, Ca et K, lequel n’est pas un métal alcalin ?`,
+        steps: [r`Li, Na et K ont $1$ électron externe : ce sont des alcalins.`, r`Ca ($Z=20$ : K² L⁸ M⁸ N²) a $2$ électrons externes : c’est un alcalino-terreux.`],
+        check: { options: ['Ca', 'Li', 'Na', 'K'], correct: 0 },
+      },
+    ],
+  },
+
+  [`${C3}_p3`]: {
+    id: `${C3}_p3_devoir`,
+    statement: r`On donne : fluor F ($Z=9$), néon Ne ($Z=10$), sodium Na ($Z=11$), calcium Ca ($Z=20$, il forme l’ion Ca²⁺) et chlore Cl ($Z=17$).`,
+    questions: [
+      {
+        ask: r`Écris la formule électronique du fluor. À quelle famille appartient-il et quel ion forme-t-il ?`,
+        steps: [r`$9=2+7$ : F : K² L⁷, soit $7$ électrons externes : famille des halogènes.`, r`Il gagne $1$ électron pour respecter l’octet : ion fluorure F⁻.`],
+        check: { options: ['K² L⁷ ; halogènes ; F⁻', 'K² L⁷ ; halogènes ; F⁺', 'K² L⁸ ; gaz rares ; aucun ion', 'K¹ L⁸ ; alcalins ; F⁺'], correct: 0 },
+      },
+      {
+        ask: r`Pourquoi le néon ne forme-t-il pas d’ion ?`,
+        steps: [r`$10=2+8$ : Ne : K² L⁸, sa couche externe est saturée (octet).`, r`Il est déjà stable : c’est un gaz rare, chimiquement inerte.`],
+        check: { options: ['Sa couche externe est saturée (octet)', 'Il a 1 électron externe', 'Il est trop lourd', 'Il a autant de protons que de neutrons'], correct: 0 },
+      },
+      {
+        ask: r`Donne la formule du composé formé de Na⁺ et F⁻, puis de celui formé de Ca²⁺ et Cl⁻.`,
+        steps: [r`Le composé est neutre : $1$ Na⁺ pour $1$ F⁻, formule NaF.`, r`$1$ Ca²⁺ ($+2$) pour $2$ Cl⁻ ($-2$) : formule CaCl₂.`],
+        check: { options: ['NaF et CaCl₂', 'NaF₂ et CaCl', 'Na₂F et CaCl₂', 'NaF et Ca₂Cl'], correct: 0 },
+      },
+      {
+        ask: r`Sous quelle forme trouve-t-on le fluor et le néon à l’état de corps simples ?`,
+        steps: [r`Les halogènes forment des molécules diatomiques : difluor F₂.`, r`Les gaz rares sont monoatomiques : Ne.`],
+        check: { options: ['F₂ (diatomique) et Ne (monoatomique)', 'F (monoatomique) et Ne₂ (diatomique)', 'F₂ et Ne₂', 'F et Ne, tous deux monoatomiques'], correct: 0 },
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // Physique, leçon 3 : Équilibre d'un solide soumis à deux puis trois forces (2nde C)
+  // ---------------------------------------------------------------------------
+  [`${P3}_p1_equilibre_deux_forces_types`]: {
+    id: `${P3}_p1_equilibre_deux_forces_types_devoir`,
+    statement: r`On prendra $g=9{,}8$ N/kg. Une lampe de masse $1{,}2$ kg est suspendue, immobile, à un fil vertical. La même lampe est ensuite posée sur une table horizontale. Une caisse est immobile sur un plan incliné rugueux : la réaction normale du plan vaut $R_N=12$ N et la force de frottement $f=5$ N.`,
+    questions: [
+      {
+        ask: r`Calcule la tension du fil.`,
+        steps: [r`La lampe est en équilibre sous deux forces : son poids et la tension. $\vec P+\vec T=\vec 0$, donc $T=P$.`, r`$T=m\,g=1{,}2\times 9{,}8\approx 11{,}8$ N.`],
+        check: { options: [r`$11{,}8$ N`, r`$1{,}2$ N`, r`$8{,}2$ N`, r`$0{,}12$ N`], correct: 0 },
+      },
+      {
+        ask: r`Donne les caractéristiques de la réaction de la table sur la lampe.`,
+        steps: [r`Deux forces : $\vec P+\vec R=\vec 0$, même droite d’action et même intensité.`, r`$\vec R$ est verticale, vers le haut, d’intensité $11{,}8$ N.`],
+        check: { options: [r`Verticale, vers le haut, $11{,}8$ N`, r`Verticale, vers le bas, $11{,}8$ N`, r`Horizontale, $11{,}8$ N`, r`Verticale, vers le haut, $1{,}2$ N`], correct: 0 },
+      },
+      {
+        ask: r`Calcule l’intensité de la réaction totale du plan incliné sur la caisse.`,
+        steps: [r`$\vec R=\vec R_N+\vec f$, avec $\vec R_N\perp\vec f$.`, r`$R=\sqrt{12^2+5^2}=\sqrt{144+25}=\sqrt{169}=13$ N.`],
+        check: { options: [r`$13$ N`, r`$17$ N`, r`$7$ N`, r`$169$ N`], correct: 0 },
+      },
+      {
+        ask: r`Un cône est posé en équilibre sur sa pointe. De quel type d’équilibre s’agit-il ?`,
+        steps: [r`Au moindre écart, le cône tombe et ne revient pas à sa position.`, r`C’est un équilibre instable.`],
+        check: { options: ['Instable', 'Stable', 'Indifférent', 'Ce n’est pas un équilibre'], correct: 0 },
+      },
+    ],
+  },
+
+  [`${P3}_p2_equilibre_trois_forces_statique`]: {
+    id: `${P3}_p2_equilibre_trois_forces_statique_devoir`,
+    statement: r`Un chariot de masse $m=3{,}0$ kg est maintenu immobile sur un plan incliné parfaitement lisse, faisant un angle $\alpha=30°$ avec l’horizontale, par un câble parallèle au plan. On prendra $g=10$ N/kg, $\sin 30°=0{,}5$ et $\cos 30°\approx 0{,}866$.`,
+    questions: [
+      {
+        ask: r`Quelles forces s’exercent sur le chariot ? Quelles conditions vérifient-elles ?`,
+        steps: [r`Trois forces : le poids $\vec P$, la tension du câble $\vec T$ et la réaction du plan $\vec R$ (perpendiculaire au plan, car il est lisse).`, r`À l’équilibre : elles sont coplanaires, leurs droites d’action sont concourantes et $\vec P+\vec T+\vec R=\vec 0$.`],
+        check: { options: ['P, T, R : coplanaires, concourantes, somme nulle', 'P, T, R, f : somme nulle', 'P et T seulement : même droite d’action', 'P, T, R : parallèles et de même intensité'], correct: 0 },
+      },
+      {
+        ask: r`Calcule la tension du câble.`,
+        steps: [r`Projection sur l’axe parallèle au plan : $T-m\,g\,\sin\alpha=0$.`, r`$T=3{,}0\times 10\times 0{,}5=15$ N.`],
+        check: { options: [r`$15$ N`, r`$26$ N`, r`$30$ N`, r`$1{,}5$ N`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la réaction du plan.`,
+        steps: [r`Projection sur l’axe perpendiculaire au plan : $R-m\,g\,\cos\alpha=0$.`, r`$R=30\times 0{,}866\approx 26$ N.`],
+        check: { options: [r`$26$ N`, r`$15$ N`, r`$30$ N`, r`$35$ N`], correct: 0 },
+      },
+      {
+        ask: r`On remplace le câble par un ressort de raideur $k=300$ N/m, parallèle au plan. De combien s’allonge-t-il ?`,
+        steps: [r`Le ressort doit exercer la même force : $T=15$ N.`, r`$x=\dfrac{T}{k}=\dfrac{15}{300}=0{,}05$ m $=5$ cm.`],
+        check: { options: [r`$5$ cm`, r`$20$ cm`, r`$0{,}5$ cm`, r`$8{,}7$ cm`], correct: 0 },
       },
     ],
   },
