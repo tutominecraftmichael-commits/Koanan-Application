@@ -8,6 +8,7 @@ import type { DevoirExercise } from '../../lib/curriculum/types';
 
 const L01 = 'seconde_c_maths_geometrie_l01_vecteurs_points';
 const G = 'seconde_c_maths_geometrie';
+const N1 = 'seconde_c_maths_numerique_ch1';
 /** Texte brut : les « \ » du LaTeX s'écrivent une seule fois. */
 const r = String.raw;
 
@@ -608,6 +609,338 @@ export const DEVOIRS: Record<string, DevoirExercise> = {
           r`Dans $]-\pi\,;\pi]$, les solutions sont $\dfrac{\pi}{4}$ et $\dfrac{3\pi}{4}$.`,
         ],
         check: { options: [r`$\dfrac{\pi}{4}$ et $\dfrac{3\pi}{4}$`, r`$\dfrac{\pi}{4}$ et $-\dfrac{\pi}{4}$`, r`$\dfrac{\pi}{4}$ seulement`, r`$\dfrac{3\pi}{4}$ et $-\dfrac{3\pi}{4}$`], correct: 0 },
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // Numérique, leçon 1 : Généralités sur les fonctions (2nde C)
+  // ---------------------------------------------------------------------------
+  [`${N1}_p1_definition_image_antecedent`]: {
+    id: `${N1}_p1_definition_image_antecedent_devoir`,
+    statement: r`On considère les fonctions $f$ et $g$ définies sur $\mathbb{R}$ par $f(x)=5-2x$ et $g(x)=x^2-16$.`,
+    questions: [
+      {
+        ask: r`Calcule l’image de $-3$ par $f$.`,
+        steps: [r`$f(-3)=5-2\times(-3)=5+6=11$.`],
+        check: { options: ['$11$', '$-1$', '$1$', '$-11$'], correct: 0 },
+      },
+      {
+        ask: r`Détermine l’antécédent de $-7$ par $f$.`,
+        steps: [r`On résout $f(x)=-7$ : $5-2x=-7$.`, r`$-2x=-12$, donc $x=6$.`, r`Vérification : $f(6)=5-12=-7$.`],
+        check: { options: ['$6$', '$-1$', '$19$', '$-6$'], correct: 0 },
+      },
+      {
+        ask: r`Détermine les antécédents de $0$ par $g$.`,
+        steps: [r`On résout $x^2-16=0$, soit $x^2=16$.`, r`$x=4$ ou $x=-4$.`, r`$0$ a deux antécédents : $-4$ et $4$.`],
+        check: { options: ['$-4$ et $4$', '$4$ seulement', '$16$', '$-16$ et $16$'], correct: 0 },
+      },
+      {
+        ask: r`Le nombre $-20$ a-t-il des antécédents par $g$ ?`,
+        steps: [r`On résout $x^2-16=-20$, soit $x^2=-4$.`, r`Un carré n’est jamais négatif : pas de solution réelle.`, r`$-20$ n’a aucun antécédent par $g$.`],
+        check: { options: ['Aucun antécédent', '$-2$ et $2$', '$2$ seulement', '$-4$'], correct: 0 },
+      },
+    ],
+  },
+
+  [`${N1}_p2_ensemble_definition_polynomes`]: {
+    id: `${N1}_p2_ensemble_definition_polynomes_devoir`,
+    statement: r`On considère les fonctions $f(x)=(2x-1)(x+3)-x^3$ et $g(x)=\dfrac{x^2-7}{3}$.`,
+    questions: [
+      {
+        ask: r`Détermine l’ensemble de définition $D_f$.`,
+        steps: [r`$f$ ne contient ni dénominateur variable ni racine carrée : c’est une fonction polynôme.`, r`Une fonction polynôme est définie pour tout réel : $D_f=\mathbb{R}=\,]-\infty\,;+\infty[$.`],
+        check: { options: [r`$\mathbb{R}$`, r`$\mathbb{R}\setminus\left\{\frac12\,;-3\right\}$`, r`$[0\,;+\infty[$`, r`$\mathbb{R}\setminus\{0\}$`], correct: 0 },
+      },
+      {
+        ask: r`Développe et réduis $f(x)$.`,
+        steps: [r`$(2x-1)(x+3)=2x^2+6x-x-3=2x^2+5x-3$.`, r`$f(x)=2x^2+5x-3-x^3=-x^3+2x^2+5x-3$.`],
+        check: { options: [r`$-x^3+2x^2+5x-3$`, r`$-x^3+2x^2+7x-3$`, r`$x^3+2x^2+5x-3$`, r`$-x^3+2x^2+5x+3$`], correct: 0 },
+      },
+      {
+        ask: r`Donne le degré de $f$ et son coefficient dominant.`,
+        steps: [r`Le terme de plus haut degré de $f(x)=-x^3+2x^2+5x-3$ est $-x^3$.`, r`Degré $3$, coefficient dominant $-1$.`],
+        check: { options: ['Degré $3$, coefficient $-1$', 'Degré $2$, coefficient $2$', 'Degré $3$, coefficient $1$', 'Degré $4$, coefficient $-1$'], correct: 0 },
+      },
+      {
+        ask: r`Détermine l’ensemble de définition $D_g$.`,
+        steps: [r`On divise par $3$, un nombre constant non nul : aucune valeur de $x$ n’est interdite.`, r`$g(x)=\dfrac13x^2-\dfrac73$ est un polynôme : $D_g=\mathbb{R}$.`],
+        check: { options: [r`$\mathbb{R}$`, r`$\mathbb{R}\setminus\{3\}$`, r`$\mathbb{R}\setminus\{-\sqrt7\,;\sqrt7\}$`, r`$[\sqrt7\,;+\infty[$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${N1}_p3_ensemble_definition_rationnelles`]: {
+    id: `${N1}_p3_ensemble_definition_rationnelles_devoir`,
+    statement: r`Détermine l’ensemble de définition de chacune des fonctions $f(x)=\dfrac{x+2}{5x+15}$, $g(x)=\dfrac{3}{x^2-16}$, $h(x)=\dfrac{x-2}{x^2-5x+6}$ et $k(x)=\dfrac{x}{x^2+1}$.`,
+    questions: [
+      {
+        ask: r`Ensemble de définition de $f$.`,
+        steps: [r`Valeur interdite : $5x+15=0$, soit $x=-3$.`, r`$D_f=\mathbb{R}\setminus\{-3\}$.`],
+        check: { options: [r`$\mathbb{R}\setminus\{-3\}$`, r`$\mathbb{R}\setminus\{3\}$`, r`$\mathbb{R}\setminus\{-15\}$`, r`$\mathbb{R}\setminus\{-2\,;-3\}$`], correct: 0 },
+      },
+      {
+        ask: r`Ensemble de définition de $g$.`,
+        steps: [r`$x^2-16=0\iff x^2=16\iff x=-4$ ou $x=4$.`, r`$D_g=\mathbb{R}\setminus\{-4\,;4\}$.`],
+        check: { options: [r`$\mathbb{R}\setminus\{-4\,;4\}$`, r`$\mathbb{R}\setminus\{4\}$`, r`$\mathbb{R}\setminus\{16\}$`, r`$\mathbb{R}$`], correct: 0 },
+      },
+      {
+        ask: r`Ensemble de définition de $h$.`,
+        steps: [r`$x^2-5x+6=(x-2)(x-3)$ (vérifie en développant : $x^2-3x-2x+6$).`, r`Le dénominateur s’annule pour $x=2$ et $x=3$.`, r`$D_h=\mathbb{R}\setminus\{2\,;3\}$, même si $x-2$ se simplifie ensuite.`],
+        check: { options: [r`$\mathbb{R}\setminus\{2\,;3\}$`, r`$\mathbb{R}\setminus\{3\}$`, r`$\mathbb{R}\setminus\{-2\,;-3\}$`, r`$\mathbb{R}\setminus\{2\}$`], correct: 0 },
+      },
+      {
+        ask: r`Ensemble de définition de $k$.`,
+        steps: [r`Pour tout réel $x$, $x^2\ge 0$, donc $x^2+1\ge 1>0$.`, r`Le dénominateur ne s’annule jamais : $D_k=\mathbb{R}$.`],
+        check: { options: [r`$\mathbb{R}$`, r`$\mathbb{R}\setminus\{-1\}$`, r`$\mathbb{R}\setminus\{-1\,;1\}$`, r`$\mathbb{R}\setminus\{0\}$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${N1}_p4_ensemble_definition_radicaux`]: {
+    id: `${N1}_p4_ensemble_definition_radicaux_devoir`,
+    statement: r`Détermine l’ensemble de définition de chacune des fonctions $f(x)=\sqrt{3x-12}$, $g(x)=\sqrt{10-2x}$, $h(x)=\sqrt{x^2-16}$ et $k(x)=\sqrt{25-x^2}$.`,
+    questions: [
+      {
+        ask: r`Ensemble de définition de $f$.`,
+        steps: [r`Condition : $3x-12\ge 0$.`, r`$3x\ge 12$, donc $x\ge 4$.`, r`$D_f=[4\,;+\infty[$.`],
+        check: { options: [r`$[4\,;+\infty[$`, r`$]4\,;+\infty[$`, r`$[12\,;+\infty[$`, r`$]-\infty\,;4]$`], correct: 0 },
+      },
+      {
+        ask: r`Ensemble de définition de $g$.`,
+        steps: [r`Condition : $10-2x\ge 0$.`, r`$-2x\ge -10$ ; on divise par $-2$ (négatif) : le sens change, $x\le 5$.`, r`$D_g=\,]-\infty\,;5]$.`],
+        check: { options: [r`$]-\infty\,;5]$`, r`$[5\,;+\infty[$`, r`$]-\infty\,;5[$`, r`$]-\infty\,;-5]$`], correct: 0 },
+      },
+      {
+        ask: r`Ensemble de définition de $h$.`,
+        steps: [r`Condition : $x^2-16\ge 0$, soit $x^2\ge 16$.`, r`C’est vrai pour $x\le -4$ ou $x\ge 4$.`, r`$D_h=\,]-\infty\,;-4]\cup[4\,;+\infty[$.`],
+        check: { options: [r`$]-\infty\,;-4]\cup[4\,;+\infty[$`, r`$[-4\,;4]$`, r`$[4\,;+\infty[$`, r`$[16\,;+\infty[$`], correct: 0 },
+      },
+      {
+        ask: r`Ensemble de définition de $k$.`,
+        steps: [r`Condition : $25-x^2\ge 0$, soit $x^2\le 25$.`, r`C’est vrai pour $-5\le x\le 5$.`, r`$D_k=[-5\,;5]$.`],
+        check: { options: [r`$[-5\,;5]$`, r`$]-\infty\,;-5]\cup[5\,;+\infty[$`, r`$[0\,;5]$`, r`$]-5\,;5[$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${N1}_p5_ensemble_definition_combines`]: {
+    id: `${N1}_p5_ensemble_definition_combines_devoir`,
+    statement: r`Détermine l’ensemble de définition de chacune des fonctions $f(x)=\dfrac{2}{\sqrt{x+5}}$, $g(x)=\dfrac{x-1}{\sqrt{12-3x}}$, $h(x)=\dfrac{\sqrt{x-1}}{x-4}$ et $k(x)=\dfrac{1}{\sqrt{x^2-36}}$.`,
+    questions: [
+      {
+        ask: r`Ensemble de définition de $f$.`,
+        steps: [r`La racine est au dénominateur : il faut $x+5>0$ (strictement, car $\sqrt0=0$ est interdit au dénominateur).`, r`$x>-5$, donc $D_f=\,]-5\,;+\infty[$.`],
+        check: { options: [r`$]-5\,;+\infty[$`, r`$[-5\,;+\infty[$`, r`$]5\,;+\infty[$`, r`$\mathbb{R}\setminus\{-5\}$`], correct: 0 },
+      },
+      {
+        ask: r`Ensemble de définition de $g$.`,
+        steps: [r`Il faut $12-3x>0$.`, r`$-3x>-12$, donc $x<4$ (division par $-3$ : le sens change).`, r`$D_g=\,]-\infty\,;4[$.`],
+        check: { options: [r`$]-\infty\,;4[$`, r`$]-\infty\,;4]$`, r`$]4\,;+\infty[$`, r`$]-\infty\,;1[\cup]1\,;4[$`], correct: 0 },
+      },
+      {
+        ask: r`Ensemble de définition de $h$.`,
+        steps: [r`Deux conditions : $x-1\ge 0$ (racine) et $x-4\neq 0$ (dénominateur).`, r`$x\ge 1$ et $x\neq 4$.`, r`$D_h=[1\,;4[\,\cup\,]4\,;+\infty[$.`],
+        check: { options: [r`$[1\,;4[\,\cup\,]4\,;+\infty[$`, r`$]1\,;4[\,\cup\,]4\,;+\infty[$`, r`$[1\,;+\infty[$`, r`$\mathbb{R}\setminus\{4\}$`], correct: 0 },
+      },
+      {
+        ask: r`Ensemble de définition de $k$.`,
+        steps: [r`Il faut $x^2-36>0$, soit $x^2>36$.`, r`C’est vrai pour $x<-6$ ou $x>6$.`, r`$D_k=\,]-\infty\,;-6[\,\cup\,]6\,;+\infty[$.`],
+        check: { options: [r`$]-\infty\,;-6[\,\cup\,]6\,;+\infty[$`, r`$]-\infty\,;-6]\cup[6\,;+\infty[$`, r`$]-6\,;6[$`, r`$]6\,;+\infty[$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${N1}_p6_calcul_algebrique_images`]: {
+    id: `${N1}_p6_calcul_algebrique_images_devoir`,
+    statement: r`On considère $f(x)=2x^2-5x+3$, $g(x)=\dfrac{3x+1}{x-4}$ (pour $x\neq 4$), $h(x)=-x^2+4x$ et $k(x)=\sqrt{5x+1}$ (pour $x\ge-\frac15$).`,
+    questions: [
+      {
+        ask: r`Calcule $f(-3)$.`,
+        steps: [r`On remplace $x$ par $(-3)$, avec les parenthèses : $f(-3)=2\times(-3)^2-5\times(-3)+3$.`, r`$(-3)^2=9$, donc $f(-3)=18+15+3=36$.`],
+        check: { options: ['$36$', '$6$', '$0$', '$24$'], correct: 0 },
+      },
+      {
+        ask: r`Calcule $g(-1)$.`,
+        steps: [r`$g(-1)=\dfrac{3\times(-1)+1}{-1-4}=\dfrac{-2}{-5}$.`, r`$g(-1)=\dfrac25$.`],
+        check: { options: [r`$\dfrac25$`, r`$-\dfrac25$`, r`$\dfrac45$`, r`$-\dfrac23$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $h(-2)$.`,
+        steps: [r`Attention : $-x^2$ signifie $-(x^2)$.`, r`$h(-2)=-(-2)^2+4\times(-2)=-4-8=-12$.`],
+        check: { options: ['$-12$', '$-4$', '$4$', '$12$'], correct: 0 },
+      },
+      {
+        ask: r`Calcule $k(3)$.`,
+        steps: [r`$k(3)=\sqrt{5\times 3+1}=\sqrt{16}$.`, r`$k(3)=4$.`],
+        check: { options: ['$4$', '$16$', r`$\sqrt{15}$`, '$2$'], correct: 0 },
+      },
+    ],
+  },
+
+  [`${N1}_p7_recherche_algebrique_antecedents`]: {
+    id: `${N1}_p7_recherche_algebrique_antecedents_devoir`,
+    statement: r`On considère $f(x)=6x-7$, $g(x)=3x^2-48$, $h(x)=\dfrac{3x-1}{x+2}$ (pour $x\neq-2$) et $k(x)=x^2-10x+25$.`,
+    questions: [
+      {
+        ask: r`Détermine l’antécédent de $11$ par $f$.`,
+        steps: [r`$6x-7=11\iff 6x=18\iff x=3$.`, r`Vérification : $f(3)=18-7=11$.`],
+        check: { options: ['$3$', r`$\dfrac23$`, '$59$', '$-3$'], correct: 0 },
+      },
+      {
+        ask: r`Détermine les antécédents de $0$ par $g$.`,
+        steps: [r`$3x^2-48=0\iff x^2=16$.`, r`$x=-4$ ou $x=4$.`],
+        check: { options: ['$-4$ et $4$', '$4$ seulement', '$-16$ et $16$', '$16$'], correct: 0 },
+      },
+      {
+        ask: r`Détermine l’antécédent de $2$ par $h$.`,
+        steps: [r`$\dfrac{3x-1}{x+2}=2$ avec $x\neq-2$ : $3x-1=2(x+2)=2x+4$.`, r`$x=5$, qui est bien différent de $-2$.`, r`Vérification : $h(5)=\dfrac{14}{7}=2$.`],
+        check: { options: ['$5$', '$-5$', '$3$', r`$\dfrac{5}{3}$`], correct: 0 },
+      },
+      {
+        ask: r`Détermine les antécédents de $0$ par $k$.`,
+        steps: [r`On reconnaît une identité remarquable : $x^2-10x+25=(x-5)^2$.`, r`$(x-5)^2=0\iff x=5$.`, r`$0$ a un seul antécédent : $5$.`],
+        check: { options: ['$5$ seulement', '$-5$ et $5$', '$25$', '$-5$ seulement'], correct: 0 },
+      },
+    ],
+  },
+
+  [`${N1}_p8_courbe_droite_verticale`]: {
+    id: `${N1}_p8_courbe_droite_verticale_devoir`,
+    statement: r`Dans un repère du plan, on considère quatre ensembles de points : $(\Gamma_1)$, la droite d’équation $x=-3$ ; $(\Gamma_2)$, la droite d’équation $y=5$ ; $(\Gamma_3)$, le cercle de centre $O$ et de rayon $2$ ; $(\Gamma_4)$, la courbe d’équation $y=x^2-1$.`,
+    questions: [
+      {
+        ask: r`$(\Gamma_1)$ est-elle la courbe représentative d’une fonction ? Justifie.`,
+        steps: [r`Test de la droite verticale : la droite d’équation $x=-3$ coupe $(\Gamma_1)$ en une infinité de points (elle est confondue avec elle).`, r`Une fonction associe UNE seule image à $-3$ : $(\Gamma_1)$ ne représente pas une fonction.`],
+        check: { options: ['Non : la verticale $x=-3$ la coupe en une infinité de points', 'Oui : la fonction constante égale à $-3$', 'Oui : la fonction $x\\mapsto -3x$', 'Non : elle ne passe pas par l’origine'], correct: 0 },
+      },
+      {
+        ask: r`$(\Gamma_2)$ représente-t-elle une fonction ? Si oui, laquelle ?`,
+        steps: [r`Toute droite verticale coupe $(\Gamma_2)$ en un seul point (d’ordonnée $5$).`, r`C’est la courbe de la fonction constante $x\mapsto 5$.`],
+        check: { options: [r`Oui : la fonction constante $x\mapsto 5$`, r`Oui : la fonction $x\mapsto 5x$`, 'Non : elle est horizontale', r`Oui : la fonction $x\mapsto x+5$`], correct: 0 },
+      },
+      {
+        ask: r`$(\Gamma_3)$ représente-t-elle une fonction ? Justifie avec une droite verticale bien choisie.`,
+        steps: [r`La droite verticale $x=0$ coupe le cercle en $(0\,;2)$ et en $(0\,;-2)$.`, r`Le nombre $0$ aurait deux images : $(\Gamma_3)$ ne représente pas une fonction.`],
+        check: { options: [r`Non : $x=0$ la coupe en $(0\,;2)$ et $(0\,;-2)$`, 'Oui : un cercle est une courbe fermée', r`Non : $x=3$ ne la coupe pas`, r`Oui : la fonction $x\mapsto 2$`], correct: 0 },
+      },
+      {
+        ask: r`$(\Gamma_4)$ est la courbe de quelle fonction ? Calcule l’ordonnée de son point d’abscisse $-2$.`,
+        steps: [r`$(\Gamma_4)$ est la courbe de $f:x\mapsto x^2-1$ (toute verticale la coupe une seule fois).`, r`$f(-2)=(-2)^2-1=4-1=3$.`],
+        check: { options: [r`$f(x)=x^2-1$ ; ordonnée $3$`, r`$f(x)=x^2-1$ ; ordonnée $-5$`, r`$f(x)=x^2-1$ ; ordonnée $5$`, 'Ce n’est pas une fonction'], correct: 0 },
+      },
+    ],
+  },
+
+  [`${N1}_p9_lecture_graphique_images_antecedents`]: {
+    id: `${N1}_p9_lecture_graphique_images_antecedents_devoir`,
+    statement: r`Une fonction $f$ est définie sur $[-4\,;5]$. Sa courbe $(C_f)$ est formée des segments qui relient, dans l’ordre, les points $A(-4\,;3)$, $B(-2\,;0)$, $C(0\,;-2)$, $D(2\,;0)$, $E(3\,;1)$ et $F(5\,;4)$. Trace-la sur ta feuille pour répondre.`,
+    questions: [
+      {
+        ask: r`Donne $f(0)$ et l’image de $3$ par $f$.`,
+        steps: [r`Le point de $(C_f)$ d’abscisse $0$ est $C(0\,;-2)$ : $f(0)=-2$.`, r`Le point d’abscisse $3$ est $E(3\,;1)$ : $f(3)=1$.`],
+        check: { options: [r`$f(0)=-2$ et $f(3)=1$`, r`$f(0)=0$ et $f(3)=1$`, r`$f(0)=-2$ et $f(3)=3$`, r`$f(0)=2$ et $f(3)=1$`], correct: 0 },
+      },
+      {
+        ask: r`Résous graphiquement l’équation $f(x)=0$.`,
+        steps: [r`On cherche les abscisses des points de $(C_f)$ situés sur l’axe des abscisses.`, r`Ce sont $B(-2\,;0)$ et $D(2\,;0)$.`, r`$S=\{-2\,;2\}$.`],
+        check: { options: [r`$S=\{-2\,;2\}$`, r`$S=\{-2\}$`, r`$S=\{0\}$`, r`$S=\{-2\,;0\,;2\}$`], correct: 0 },
+      },
+      {
+        ask: r`Résous l’équation $f(x)=3$.`,
+        steps: [
+          r`Sur $[-4\,;-2]$, $f$ descend de $3$ à $0$ : seule solution $x=-4$.`,
+          r`Sur $[3\,;5]$, le segment $[EF]$ monte de $1$ à $4$ : pente $\dfrac{4-1}{5-3}=\dfrac32$, donc $f(x)=1+\dfrac32(x-3)$.`,
+          r`$1+\dfrac32(x-3)=3\iff x-3=\dfrac43\iff x=\dfrac{13}{3}$. Ailleurs, $f$ reste sous $3$.`,
+          r`$S=\left\{-4\,;\dfrac{13}{3}\right\}$.`,
+        ],
+        check: { options: [r`$S=\left\{-4\,;\dfrac{13}{3}\right\}$`, r`$S=\{-4\}$`, r`$S=\{-4\,;5\}$`, r`$S=\{3\}$`], correct: 0 },
+      },
+      {
+        ask: r`Résous l’inéquation $f(x)<0$.`,
+        steps: [r`On cherche les abscisses des points de $(C_f)$ situés strictement sous l’axe des abscisses.`, r`C’est la partie entre $B$ et $D$ (bornes exclues, car $f(-2)=f(2)=0$).`, r`$S=\,]-2\,;2[$.`],
+        check: { options: [r`$S=\,]-2\,;2[$`, r`$S=[-2\,;2]$`, r`$S=\,]-4\,;-2[\,\cup\,]2\,;5]$`, r`$S=\,]0\,;2[$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${N1}_p10_images_directes_reciproques`]: {
+    id: `${N1}_p10_images_directes_reciproques_devoir`,
+    statement: r`On considère $f(x)=-3x+4$ (strictement décroissante sur $\mathbb{R}$) et $g(x)=x^2$ définie sur $\mathbb{R}$.`,
+    questions: [
+      {
+        ask: r`Détermine l’image directe $f([-1\,;2])$.`,
+        steps: [r`$f$ est décroissante : elle inverse l’ordre des bornes.`, r`$f(2)=-6+4=-2$ et $f(-1)=3+4=7$.`, r`$f([-1\,;2])=[-2\,;7]$.`],
+        check: { options: [r`$[-2\,;7]$`, r`$[7\,;-2]$`, r`$[1\,;10]$`, r`$[-7\,;2]$`], correct: 0 },
+      },
+      {
+        ask: r`Détermine l’image directe $g([-3\,;1])$.`,
+        steps: [r`$0\in[-3\,;1]$ et $g(0)=0$ : c’est la plus petite image.`, r`La plus grande : $g(-3)=9$ (car $g(1)=1$).`, r`$g([-3\,;1])=[0\,;9]$ (et non $[1\,;9]$).`],
+        check: { options: [r`$[0\,;9]$`, r`$[1\,;9]$`, r`$[-9\,;1]$`, r`$[9\,;1]$`], correct: 0 },
+      },
+      {
+        ask: r`Détermine l’image réciproque $g^{-1}([1\,;16])$.`,
+        steps: [r`On cherche les $x$ tels que $1\le x^2\le 16$.`, r`$x^2\ge1$ : $x\le-1$ ou $x\ge1$ ; $x^2\le 16$ : $-4\le x\le 4$.`, r`$g^{-1}([1\,;16])=[-4\,;-1]\cup[1\,;4]$.`],
+        check: { options: [r`$[-4\,;-1]\cup[1\,;4]$`, r`$[1\,;4]$`, r`$[1\,;256]$`, r`$[-4\,;4]$`], correct: 0 },
+      },
+      {
+        ask: r`Détermine l’image réciproque $g^{-1}(]-\infty\,;-2])$.`,
+        steps: [r`On cherche les $x$ tels que $x^2\le -2$.`, r`Un carré n’est jamais négatif : aucun réel ne convient.`, r`$g^{-1}(]-\infty\,;-2])=\varnothing$.`],
+        check: { options: [r`$\varnothing$`, r`$]-\infty\,;-\sqrt2]$`, r`$[-\sqrt2\,;\sqrt2]$`, r`$]-\infty\,;4]$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${N1}_p11_egalite_de_deux_fonctions`]: {
+    id: `${N1}_p11_egalite_de_deux_fonctions_devoir`,
+    statement: r`On considère $f(x)=\dfrac{x^2-9}{x+3}$ et $g(x)=x-3$, ainsi que $u(x)=\sqrt{(x-1)^2}$ et $v(x)=x-1$.`,
+    questions: [
+      {
+        ask: r`Donne les ensembles de définition $D_f$ et $D_g$.`,
+        steps: [r`$f$ : le dénominateur s’annule pour $x=-3$, donc $D_f=\mathbb{R}\setminus\{-3\}$.`, r`$g$ est affine : $D_g=\mathbb{R}$.`],
+        check: { options: [r`$D_f=\mathbb{R}\setminus\{-3\}$ et $D_g=\mathbb{R}$`, r`$D_f=\mathbb{R}\setminus\{3\}$ et $D_g=\mathbb{R}$`, r`$D_f=D_g=\mathbb{R}$`, r`$D_f=\mathbb{R}\setminus\{-3\,;3\}$ et $D_g=\mathbb{R}$`], correct: 0 },
+      },
+      {
+        ask: r`Les fonctions $f$ et $g$ sont-elles égales ? Justifie.`,
+        steps: [r`Deux fonctions égales ont le même ensemble de définition ET les mêmes images.`, r`Ici $D_f\neq D_g$ ($g$ est définie en $-3$, pas $f$).`, r`Donc $f$ et $g$ ne sont pas égales.`],
+        check: { options: ['Non : leurs ensembles de définition sont différents', 'Oui : l’expression se simplifie', 'Oui : elles ont la même courbe', 'Non : elles n’ont jamais la même image'], correct: 0 },
+      },
+      {
+        ask: r`Démontre que $f$ et $g$ sont égales sur $\mathbb{R}\setminus\{-3\}$.`,
+        steps: [r`Pour $x\neq-3$ : $x^2-9=(x-3)(x+3)$.`, r`$f(x)=\dfrac{(x-3)(x+3)}{x+3}=x-3=g(x)$.`, r`Même ensemble ($\mathbb{R}\setminus\{-3\}$) et mêmes images : égales sur cet ensemble.`],
+        check: { options: [r`$x^2-9=(x-3)(x+3)$, on simplifie par $x+3\neq0$`, r`$x^2-9=(x-3)^2$`, r`$x^2-9=(x-9)(x+1)$`, r`On simplifie par $x$`], correct: 0 },
+      },
+      {
+        ask: r`Sur quel plus grand intervalle les fonctions $u$ et $v$ sont-elles égales ?`,
+        steps: [r`Pour tout réel, $\sqrt{a^2}=|a|$ : $u(x)=|x-1|$.`, r`$|x-1|=x-1\iff x-1\ge 0\iff x\ge 1$.`, r`$u$ et $v$ sont égales sur $[1\,;+\infty[$.`],
+        check: { options: [r`$[1\,;+\infty[$`, r`$\mathbb{R}$`, r`$]1\,;+\infty[$`, r`$]-\infty\,;1]$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${N1}_p12_sens_variation_extrema`]: {
+    id: `${N1}_p12_sens_variation_extrema_devoir`,
+    statement: r`On considère $f(x)=-2(x+1)^2+8$ et $g(x)=3(x-2)^2-5$, définies sur $\mathbb{R}$. Une fonction $h$ est strictement croissante sur $[-3\,;4]$, avec $h(-3)=-6$ et $h(4)=9$.`,
+    questions: [
+      {
+        ask: r`Démontre que $f$ admet un extremum, et précise-le.`,
+        steps: [r`Pour tout $x$, $(x+1)^2\ge 0$, donc $-2(x+1)^2\le 0$.`, r`Donc $f(x)\le 8$, et $f(-1)=8$.`, r`$f$ admet un maximum égal à $8$, atteint en $x=-1$.`],
+        check: { options: [r`Maximum $8$ en $x=-1$`, r`Minimum $8$ en $x=-1$`, r`Maximum $8$ en $x=1$`, r`Maximum $-2$ en $x=-1$`], correct: 0 },
+      },
+      {
+        ask: r`Démontre que $g$ admet un extremum, et précise-le.`,
+        steps: [r`Pour tout $x$, $3(x-2)^2\ge 0$, donc $g(x)\ge -5$.`, r`$g(2)=-5$.`, r`$g$ admet un minimum égal à $-5$, atteint en $x=2$.`],
+        check: { options: [r`Minimum $-5$ en $x=2$`, r`Maximum $-5$ en $x=2$`, r`Minimum $-5$ en $x=-2$`, r`Minimum $3$ en $x=2$`], correct: 0 },
+      },
+      {
+        ask: r`Compare $h(-1)$ et $h(2)$.`,
+        steps: [r`$-1$ et $2$ sont dans $[-3\,;4]$ et $-1<2$.`, r`$h$ est strictement croissante : elle conserve l’ordre.`, r`Donc $h(-1)<h(2)$.`],
+        check: { options: [r`$h(-1)<h(2)$`, r`$h(-1)>h(2)$`, r`$h(-1)=h(2)$`, 'On ne peut pas comparer'], correct: 0 },
+      },
+      {
+        ask: r`Donne un encadrement de $h(x)$ pour $x\in[-3\,;4]$.`,
+        steps: [r`Pour $-3\le x\le 4$, $h$ croissante conserve l’ordre : $h(-3)\le h(x)\le h(4)$.`, r`Donc $-6\le h(x)\le 9$.`],
+        check: { options: [r`$-6\le h(x)\le 9$`, r`$-3\le h(x)\le 4$`, r`$9\le h(x)\le -6$`, r`$-6\le h(x)\le 4$`], correct: 0 },
       },
     ],
   },
