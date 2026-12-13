@@ -310,11 +310,24 @@ export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlo
 
       {/* Méthode de travail : automatique, rien à choisir */}
       <section className={`${card} px-4 py-3.5`} aria-label="Ta méthode de travail">
-        <h2 className="text-[15px] font-bold text-slate-900 dark:text-white">Ta méthode de travail</h2>
-        <p className="mt-1.5 text-[13.5px] leading-relaxed text-slate-700 dark:text-slate-300">
-          Appliquée automatiquement dans chaque leçon : révision espacée des questions ratées, rappel actif en fin de leçon, {rhythmPlan?.pauseStyle === 'blocks_50_10' ? 'pause de 10 min proposée toutes les 50 min' : 'pause de 5 min proposée toutes les 25 min'}.
-          {canExplain ? ' Avec Pro, tu peux aussi expliquer la leçon à KONÉ à la fin.' : ''}
-        </p>
+        <h2 className="text-[15px] font-bold text-slate-900 dark:text-white">Tes méthodes de travail</h2>
+        <p className="mt-0.5 text-[12.5px] text-slate-600 dark:text-slate-400">Appliquées automatiquement, rien à régler.</p>
+        {/* Fondateur, 2026-12-13 : l'élève voit le nom des méthodes qu'il utilise */}
+        <ul className="mt-2.5 space-y-2">
+          {[
+            rhythmPlan?.pauseStyle === 'blocks_50_10'
+              ? { name: 'Blocs de 50 min', text: '50 min de travail, puis 10 min de pause (le chrono te le propose).' }
+              : { name: 'Pomodoro', text: '25 min de travail, puis 5 min de pause (le chrono te le propose).' },
+            ...(rhythmPlan ? [{ name: 'Créneau fixe (time blocking)', text: 'Chaque soir de semaine au même moment : c’est la séance KONAN du tableau.' }] : []),
+            { name: 'Rappel actif', text: 'À la fin de chaque mini-leçon, tu réponds de mémoire, sans regarder le cours.' },
+            { name: 'Révision espacée', text: 'Tes questions ratées reviennent quelques jours plus tard, au bon moment.' },
+            ...(canExplain ? [{ name: 'Méthode Feynman', text: 'Explique la leçon à KONÉ avec tes mots, à la fin.' }] : []),
+          ].map((m) => (
+            <li key={m.name} className="text-[13.5px] leading-snug text-slate-700 dark:text-slate-300">
+              <span className="font-semibold text-slate-900 dark:text-white">{m.name}</span> : {m.text}
+            </li>
+          ))}
+        </ul>
       </section>
 
       {!isDemoMode && (

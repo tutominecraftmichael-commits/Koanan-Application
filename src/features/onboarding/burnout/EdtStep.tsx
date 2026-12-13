@@ -12,11 +12,15 @@ import type { StructuredTimetableResult } from '../../../services/geminiExtracti
 import { formatClock, formatHours, schoolDayLoads, type SchoolDayLoad } from '../../../lib/burnout/burnoutScore';
 import { demoEdt, EdtReadError, parseEdtText, readEdtFile, type EdtReadResult } from './edtExtract';
 import { DAY_NAMES, type EdtFormat, type SchoolWeek } from './model';
+import { KonanMascot } from '../../../components/common/KonanMascot';
+import { KB_BG, KB_CARD, KB_PRIMARY } from './ui';
 
 type Screen = 'import' | 'analysis' | 'review' | 'manual';
 
-const PRIMARY = 'h-14 w-full rounded-2xl bg-blue-600 text-[16px] font-semibold text-white transition-colors hover:bg-blue-700 active:bg-blue-800 disabled:opacity-40 cursor-pointer';
-const SECONDARY = 'h-12 w-full rounded-2xl border border-slate-200 bg-white text-[15px] font-semibold text-blue-600 transition-colors hover:bg-slate-50 cursor-pointer';
+const PRIMARY = KB_PRIMARY;
+const SECONDARY = 'h-12 w-full rounded-2xl border-2 border-[#E2E8F0] bg-white text-[15px] font-bold text-blue-600 shadow-[0_3px_0_#E2E8F0] hover:bg-blue-50 active:translate-y-[2px] active:shadow-none cursor-pointer';
+/** Mini semaine décorative de la première page : une couleur par jour, comme les matières de l'appli */
+const WEEK_COLORS = ['#2563EB', '#7C3AED', '#0D9488', '#F59E0B', '#E11D48', '#0284C7'];
 
 const toMin = (hhmm: string) => {
   const m = /^(\d{1,2}):(\d{2})/.exec(hhmm || '');
@@ -63,7 +67,7 @@ const ImportScreen: React.FC<{
     if (f) onFile(f);
   };
   return (
-    <div className="flex min-h-[100dvh] flex-col bg-white">
+    <div className={`flex min-h-[100dvh] flex-col ${KB_BG}`}>
       <TopBar
         onBack={onBack}
         right={onLogin && (
@@ -73,16 +77,17 @@ const ImportScreen: React.FC<{
         )}
       />
       <div className="kb-stagger mx-auto flex w-full max-w-md flex-1 flex-col px-5 pb-[max(1rem,env(safe-area-inset-bottom))] pt-4">
-        <h1 className="m-0 text-[26px] font-semibold leading-tight text-[#0F172A]">Montre-moi ta semaine</h1>
+        <div className="flex justify-center"><span className="kb-mascot-in inline-flex"><KonanMascot pose="wave" size={104} /></span></div>
+        <h1 className="m-0 mt-2 text-[28px] font-extrabold leading-tight tracking-tight text-[#0F172A]">Montre-moi ta semaine</h1>
         <p className="m-0 mt-2 text-[15px] leading-snug text-[#64748B]">Une photo de ton emploi du temps suffit. Je lis tes cours pour voir tes journées les plus lourdes.</p>
 
-        <div className="mt-8 rounded-3xl border border-slate-200 bg-slate-50 p-4">
+        <div className={`mt-6 rounded-3xl p-4 ${KB_CARD}`}>
           {/* Mini semaine décorative */}
           <div aria-hidden="true" className="mb-4 flex h-20 items-end justify-between gap-2 px-2">
             {[0.55, 0.9, 0.5, 0.85, 0.6, 0.3].map((h, i) => (
               <div key={i} className="flex flex-1 flex-col items-center gap-1.5">
-                <div className="kb-grow-y w-full rounded-md bg-blue-600/15" style={{ height: `${h * 56}px`, animationDelay: `${250 + i * 70}ms` }} />
-                <span className="text-[10px] font-medium text-[#64748B]">{DAY_NAMES[i].slice(0, 3)}</span>
+                <div className="kb-grow-y w-full rounded-lg" style={{ height: `${h * 56}px`, background: WEEK_COLORS[i], opacity: 0.85, animationDelay: `${250 + i * 70}ms` }} />
+                <span className="text-[10.5px] font-bold text-[#475569]">{DAY_NAMES[i].slice(0, 3)}</span>
               </div>
             ))}
           </div>
@@ -153,7 +158,7 @@ const AnalysisScreen: React.FC<{ loads: SchoolDayLoad[] | null; onFinished: () =
   const heavy = new Set([...(loads || [])].sort((a, b) => b.hours - a.hours).slice(0, 2).map((d) => d.day));
 
   return (
-    <div className="flex min-h-[100dvh] flex-col items-center justify-center bg-white px-6" aria-live="polite">
+    <div className={`flex min-h-[100dvh] flex-col items-center justify-center px-6 ${KB_BG}`} aria-live="polite">
       <div className="kb-screen w-full max-w-xs">
         <div aria-hidden="true" className="flex h-36 items-end justify-between gap-2.5">
           {days.map((d, i) => {
@@ -163,7 +168,7 @@ const AnalysisScreen: React.FC<{ loads: SchoolDayLoad[] | null; onFinished: () =
             const isHeavy = done && phase >= 1 && heavy.has(d);
             return (
               <div key={d} className="flex flex-1 flex-col items-center gap-2">
-                <div className="relative h-28 w-full overflow-hidden rounded-lg bg-slate-100">
+                <div className="relative h-28 w-full overflow-hidden rounded-lg bg-white shadow-inner">
                   <div
                     className={`absolute inset-x-0 bottom-0 h-full origin-bottom rounded-lg ${isHeavy ? 'bg-blue-600' : 'bg-blue-600/30'} ${done ? '' : 'kb-bar-pulse'}`}
                     style={{ transform: `scaleY(${scale})`, transition: `transform 700ms cubic-bezier(0.22, 1, 0.36, 1) ${done ? i * 60 : 0}ms, background-color 400ms`, animationDelay: `${i * 120}ms` }}
@@ -284,10 +289,10 @@ const ReviewScreen: React.FC<{
   const classes = ai?.classes || [];
 
   return (
-    <div className="flex min-h-[100dvh] flex-col bg-white">
+    <div className={`flex min-h-[100dvh] flex-col ${KB_BG}`}>
       <TopBar onBack={onRetake} />
       <div className="kb-stagger mx-auto flex w-full max-w-md flex-1 flex-col px-5 pb-[max(1rem,env(safe-area-inset-bottom))] pt-2">
-        <h1 className="m-0 text-[24px] font-semibold leading-tight text-[#0F172A]">Vérifie ta semaine</h1>
+        <h1 className="m-0 text-[25px] font-extrabold leading-tight tracking-tight text-[#0F172A]">Vérifie ta semaine</h1>
         <p className="m-0 mt-1.5 text-[14.5px] text-[#64748B]">Touche un cours pour le corriger.</p>
 
         {classes.length > 1 && (
@@ -304,7 +309,7 @@ const ReviewScreen: React.FC<{
           </div>
         )}
 
-        <div className="mt-4 rounded-2xl bg-slate-50 px-4 py-3">
+        <div className={`mt-4 px-4 py-3 ${KB_CARD}`}>
           <p className="m-0 text-[14.5px] text-[#0F172A]"><b className="font-semibold">{schedule.slots.length} cours</b> · {formatHours(weekHours)} par semaine</p>
           {heavy.length > 0 && (
             <p className="m-0 mt-0.5 text-[13.5px] text-[#64748B]">
@@ -324,10 +329,10 @@ const ReviewScreen: React.FC<{
             return (
               <section key={day}>
                 <div className="flex items-baseline justify-between">
-                  <h2 className="m-0 text-[14px] font-semibold text-[#0F172A]">{DAY_NAMES[day]}</h2>
+                  <h2 className="m-0 text-[14.5px] font-extrabold text-[#0F172A]">{DAY_NAMES[day]}</h2>
                   {dl && <span className="text-[12.5px] tabular-nums text-[#64748B]">{formatHours(dl.hours)} de cours</span>}
                 </div>
-                <ul className="m-0 mt-1.5 list-none divide-y divide-slate-100 overflow-hidden rounded-2xl border border-slate-200 p-0">
+                <ul className={`m-0 mt-1.5 list-none divide-y divide-slate-100 overflow-hidden p-0 ${KB_CARD}`}>
                   {daySlots.map((s) => (
                     <li key={s.id}>
                       <button type="button" onClick={() => setDraft({ id: s.id, day: s.dayOfWeek, subject: s.subjectName, start: s.startTime, end: s.endTime })}
@@ -381,14 +386,14 @@ const ManualScreen: React.FC<{ initial?: { hoursPerDay: number; endMinutes: numb
   const [hours, setHours] = useState(initial?.hoursPerDay ?? 7);
   const [end, setEnd] = useState<number | null>(initial?.endMinutes ?? null);
   return (
-    <div className="flex min-h-[100dvh] flex-col bg-white">
+    <div className={`flex min-h-[100dvh] flex-col ${KB_BG}`}>
       <TopBar onBack={onBack} />
       <div className="kb-stagger mx-auto flex w-full max-w-md flex-1 flex-col px-5 pb-[max(1rem,env(safe-area-inset-bottom))] pt-4">
-        <h1 className="m-0 text-[24px] font-semibold leading-tight text-[#0F172A]">Pas de souci</h1>
+        <h1 className="m-0 text-[25px] font-extrabold leading-tight tracking-tight text-[#0F172A]">Pas de souci</h1>
         <p className="m-0 mt-1.5 text-[15px] text-[#64748B]">Donne-moi juste tes horaires moyens. Tu pourras ajouter ta photo plus tard.</p>
 
         <p className="m-0 mt-8 text-[16px] font-medium text-[#0F172A]">Tu as cours combien d’heures par jour ?</p>
-        <p className="m-0 mt-3 text-center text-[34px] font-semibold tabular-nums text-[#0F172A]">{formatHours(hours)}</p>
+        <p className="m-0 mt-3 text-center text-[38px] font-extrabold tabular-nums text-violet-600">{formatHours(hours)}</p>
         <input type="range" min={3} max={10} step={0.5} value={hours} onChange={(e) => setHours(Number(e.target.value))}
           aria-label="Heures de cours par jour" aria-valuetext={formatHours(hours)} className="kb-range mt-3 w-full" />
         <div className="mt-1 flex justify-between text-[13px] text-[#64748B]"><span>3 h</span><span>10 h</span></div>
@@ -397,7 +402,7 @@ const ManualScreen: React.FC<{ initial?: { hoursPerDay: number; endMinutes: numb
         <div className="kb-stagger mt-3 grid grid-cols-3 gap-2">
           {END_CHOICES.map((m) => (
             <button key={m} type="button" onClick={() => setEnd(m)} aria-pressed={end === m}
-              className={`h-12 rounded-2xl border text-[15px] font-medium transition-colors cursor-pointer ${end === m ? 'border-blue-600 bg-blue-50 text-blue-700' : 'border-slate-200 bg-slate-50 text-[#0F172A]'}`}>
+              className={`h-12 rounded-2xl border text-[15px] font-medium transition-colors cursor-pointer ${end === m ? 'border-blue-600 bg-blue-50 text-blue-700' : 'border-[#E2E8F0] bg-white text-[#0F172A] shadow-[0_2px_0_#E2E8F0]'}`}>
               {formatClock(m)}
             </button>
           ))}

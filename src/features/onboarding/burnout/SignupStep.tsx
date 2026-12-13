@@ -4,7 +4,15 @@
  * (l'élève est alors invité à se connecter).
  */
 import React, { useState } from 'react';
-import { ArrowLeft, Eye, EyeOff, Mail } from 'lucide-react';
+import { ArrowLeft, CalendarDays, Eye, EyeOff, HeartPulse, Mail, Smartphone } from 'lucide-react';
+import { KonanMascot } from '../../../components/common/KonanMascot';
+import { IconTile, KB_BG, KB_CARD, KB_PRIMARY, type Tone } from './ui';
+
+const BENEFITS: Array<{ icon: React.ElementType; tone: Tone; text: string }> = [
+  { icon: CalendarDays, tone: 'blue', text: 'Ton planning du soir, prêt chaque jour' },
+  { icon: HeartPulse, tone: 'rose', text: 'Ton indice de surcharge suivi semaine après semaine' },
+  { icon: Smartphone, tone: 'violet', text: 'Tout te suit sur tes appareils' },
+];
 import type { UserAccount } from '../../../types';
 import { checkNewPassword, signInWithGoogleReal, signUpWithEmailReal } from '../../../lib/firebase';
 import { generateKonanId } from '../../../lib/konanId';
@@ -110,15 +118,23 @@ export const SignupStep: React.FC<{
   const input = 'h-12 w-full rounded-xl border border-slate-200 bg-white px-3.5 text-[16px] text-[#0F172A] outline-none placeholder:text-slate-400 focus:border-blue-600';
 
   return (
-    <div className="flex min-h-[100dvh] flex-col bg-white">
+    <div className={`flex min-h-[100dvh] flex-col ${KB_BG}`}>
       <div className="flex items-center px-4 pt-[max(0.75rem,env(safe-area-inset-top))]">
         <button type="button" onClick={onBack} aria-label="Retour" className="flex h-10 w-10 items-center justify-center rounded-xl text-[#64748B] hover:bg-slate-100 cursor-pointer">
           <ArrowLeft className="h-5 w-5" />
         </button>
       </div>
       <div className="kb-stagger mx-auto flex w-full max-w-md flex-1 flex-col px-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] pt-3">
-        <h1 className="m-0 text-[26px] font-semibold leading-tight text-[#0F172A]">Garde ton rythme</h1>
-        <p className="m-0 mt-2 text-[15px] leading-snug text-[#64748B]">Crée ton compte : ton planning et ton indice te suivent sur tous tes appareils.</p>
+        <div className="flex justify-center"><span className="kb-mascot-in inline-flex"><KonanMascot pose="jump" size={96} /></span></div>
+        <h1 className="m-0 mt-2 text-[27px] font-extrabold leading-tight tracking-tight text-[#0F172A]">Garde ton rythme</h1>
+        <p className="m-0 mt-2 text-[15px] leading-snug text-[#64748B]">Crée ton compte pour garder tout ce qu’on vient de régler.</p>
+        <ul className="kb-stagger m-0 mt-4 list-none space-y-2 p-0">
+          {BENEFITS.map((b) => (
+            <li key={b.text} className={`flex items-center gap-3 px-3.5 py-2.5 text-[14px] font-semibold text-[#0F172A] ${KB_CARD}`}>
+              <IconTile tone={b.tone} icon={b.icon} size={36} />{b.text}
+            </li>
+          ))}
+        </ul>
 
         {error && (
           <div role="alert" className="kb-pop mt-5 rounded-xl bg-red-50 px-3.5 py-3 text-[14px] text-red-700">
@@ -134,10 +150,10 @@ export const SignupStep: React.FC<{
         <div className="kb-stagger mt-auto space-y-3 pt-8">
           {!withEmail ? (
             <>
-              <button type="button" disabled={busy} onClick={google} className="flex h-14 w-full items-center justify-center gap-2.5 rounded-2xl border border-slate-200 bg-white text-[16px] font-semibold text-[#0F172A] transition-colors hover:bg-slate-50 disabled:opacity-60 cursor-pointer">
+              <button type="button" disabled={busy} onClick={google} className="flex h-14 w-full items-center justify-center gap-2.5 rounded-2xl border-2 border-[#E2E8F0] bg-white text-[16px] font-bold text-[#0F172A] shadow-[0_4px_0_#E2E8F0] hover:bg-slate-50 active:translate-y-[3px] active:shadow-none disabled:opacity-60 cursor-pointer">
                 <GoogleIcon /> {busy ? 'Connexion…' : 'Continuer avec Google'}
               </button>
-              <button type="button" disabled={busy} onClick={() => { setWithEmail(true); setError(null); }} className="flex h-14 w-full items-center justify-center gap-2.5 rounded-2xl bg-blue-600 text-[16px] font-semibold text-white transition-colors hover:bg-blue-700 active:bg-blue-800 disabled:opacity-60 cursor-pointer">
+              <button type="button" disabled={busy} onClick={() => { setWithEmail(true); setError(null); }} className={`flex items-center justify-center gap-2.5 ${KB_PRIMARY}`}>
                 <Mail className="h-5 w-5" /> Continuer avec un email
               </button>
             </>
@@ -150,7 +166,7 @@ export const SignupStep: React.FC<{
                   {showPassword ? <EyeOff className="h-5 w-5" /> : <Eye className="h-5 w-5" />}
                 </button>
               </div>
-              <button type="submit" disabled={busy} className="h-14 w-full rounded-2xl bg-blue-600 text-[16px] font-semibold text-white transition-colors hover:bg-blue-700 active:bg-blue-800 disabled:opacity-60 cursor-pointer">
+              <button type="submit" disabled={busy} className={KB_PRIMARY}>
                 {busy ? 'Création du compte…' : 'Créer mon compte'}
               </button>
               <button type="button" onClick={() => { setWithEmail(false); setError(null); }} className="h-11 w-full rounded-xl text-[14px] font-medium text-[#64748B] hover:text-[#0F172A] cursor-pointer">

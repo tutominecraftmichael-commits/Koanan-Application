@@ -3,7 +3,8 @@
  * Un soir = un créneau, ses blocs de travail, et la matière à revoir (celle du prochain cours, ou la priorité de la série).
  */
 import React, { useMemo } from 'react';
-import { ArrowLeft, Moon } from 'lucide-react';
+import { ArrowLeft, BookOpen, Moon, ShieldCheck, Timer } from 'lucide-react';
+import { IconTile, KB_BG, KB_CARD, KB_PRIMARY } from './ui';
 import { KonanMascot } from '../../../components/common/KonanMascot';
 import { AnimatedNumber } from './BurnoutRing';
 import { ZONE_STYLE, formatClock, formatHours, zoneOf } from '../../../lib/burnout/burnoutScore';
@@ -13,8 +14,8 @@ import type { BurnoutPlan, ClassSlot, Subject } from '../../../types';
 import { DAY_NAMES } from './model';
 
 const METHOD: Record<BurnoutPlan['pauseStyle'], string> = {
-  pomodoro_25_5: '25 min de travail, 5 min de pause',
-  blocks_50_10: '50 min de travail, 10 min de pause',
+  pomodoro_25_5: 'Pomodoro : 25 min de travail, 5 min de pause',
+  blocks_50_10: 'Blocs de 50 min : 50 min de travail, 10 min de pause',
   marathon: 'Sans pause',
   when_tired: 'Pause quand la fatigue arrive',
 };
@@ -32,37 +33,40 @@ export const PlanPreview: React.FC<{
   const longest = Math.max(60, ...days.map((d) => d.minutes));
 
   return (
-    <div className="flex min-h-[100dvh] flex-col bg-white">
+    <div className={`flex min-h-[100dvh] flex-col ${KB_BG}`}>
       <div className="flex items-center px-4 pt-[max(0.75rem,env(safe-area-inset-top))]">
         <button type="button" onClick={onBack} aria-label="Retour" className="flex h-10 w-10 items-center justify-center rounded-xl text-[#64748B] hover:bg-slate-100 cursor-pointer">
           <ArrowLeft className="h-5 w-5" />
         </button>
       </div>
       <div className="kb-stagger mx-auto w-full max-w-md px-5 pb-32 pt-3">
-        <h1 className="m-0 text-[26px] font-semibold leading-tight text-[#0F172A]">Ta semaine avec KONAN</h1>
+        <h1 className="m-0 text-[27px] font-extrabold leading-tight tracking-tight text-[#0F172A]">Ta semaine avec KONAN</h1>
         <p className="m-0 mt-2 text-[15px] leading-snug text-[#64748B]">Le rythme que tu as validé, jour par jour.</p>
 
         <div className="kb-stagger mt-5 grid grid-cols-3 gap-2">
-          <div className="rounded-xl bg-slate-50 px-3 py-2.5">
-            <p className="m-0 text-[12px] text-[#64748B]">Risque</p>
+          <div className={`px-3 py-2.5 ${KB_CARD}`}>
+            <IconTile tone="emerald" icon={ShieldCheck} size={30} />
+            <p className="m-0 mt-1.5 text-[12px] font-semibold text-[#64748B]">Risque</p>
             <p className="m-0 text-[17px] font-semibold tabular-nums" style={{ color: zone.color }}><AnimatedNumber value={plan.score} startFrom={plan.initialScore} durationMs={1100} /> %</p>
           </div>
-          <div className="rounded-xl bg-slate-50 px-3 py-2.5">
-            <p className="m-0 text-[12px] text-[#64748B]">Révision</p>
+          <div className={`px-3 py-2.5 ${KB_CARD}`}>
+            <IconTile tone="violet" icon={BookOpen} size={30} />
+            <p className="m-0 mt-1.5 text-[12px] font-semibold text-[#64748B]">Révision</p>
             <p className="m-0 text-[17px] font-semibold text-[#0F172A]">{formatHours((plan.end - plan.start) / 60)}</p>
           </div>
-          <div className="rounded-xl bg-slate-50 px-3 py-2.5">
-            <p className="m-0 text-[12px] text-[#64748B]">Coucher</p>
+          <div className={`px-3 py-2.5 ${KB_CARD}`}>
+            <IconTile tone="indigo" icon={Moon} size={30} />
+            <p className="m-0 mt-1.5 text-[12px] font-semibold text-[#64748B]">Coucher</p>
             <p className="m-0 text-[17px] font-semibold text-[#0F172A]">{formatClock(plan.bedtime)}</p>
           </div>
         </div>
-        <p className="m-0 mt-2 text-[13.5px] text-[#64748B]">Méthode : {METHOD[plan.pauseStyle]}</p>
+        <p className={`m-0 mt-2 flex items-center gap-2.5 px-3 py-2.5 text-[13.5px] font-semibold text-[#0F172A] ${KB_CARD}`}><IconTile tone="rose" icon={Timer} size={30} />{METHOD[plan.pauseStyle]}</p>
 
         <ul className="kb-stagger m-0 mt-5 list-none space-y-2 p-0">
           {days.map((d, di) => (
-            <li key={d.day} className="rounded-2xl border border-slate-200 px-4 py-3">
+            <li key={d.day} className={`px-4 py-3 ${KB_CARD}`}>
               <div className="flex items-baseline justify-between gap-3">
-                <span className="text-[15px] font-semibold text-[#0F172A]">{DAY_NAMES[d.day]}</span>
+                <span className="text-[15.5px] font-extrabold text-[#0F172A]">{DAY_NAMES[d.day]}</span>
                 <span className="text-[14px] tabular-nums text-[#0F172A]">{windowLabel(d.start, d.end)}</span>
               </div>
               {/* Le soir en blocs : bleu = travail, clair = pause */}
@@ -83,7 +87,7 @@ export const PlanPreview: React.FC<{
               {d.subjects.length > 0 && (
                 <div className="mt-1.5 flex flex-wrap gap-1.5">
                   {d.subjects.map((s) => (
-                    <span key={s.id} className="inline-flex items-center gap-1.5 rounded-full bg-slate-50 px-2.5 py-1 text-[13px] text-[#0F172A]">
+                    <span key={s.id} className="inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[13px] font-semibold text-[#0F172A]" style={{ background: `${s.color || '#2563EB'}1F` }}>
                       <span className="h-2 w-2 rounded-full" style={{ background: s.color || '#2563EB' }} />
                       {s.name}
                     </span>
@@ -94,14 +98,14 @@ export const PlanPreview: React.FC<{
           ))}
         </ul>
 
-        <div className="mt-3 flex items-start gap-2.5 rounded-2xl bg-slate-50 px-4 py-3 text-[13.5px] leading-snug text-[#64748B]">
-          <Moon className="mt-0.5 h-4 w-4 shrink-0" />
+        <div className={`mt-3 flex items-center gap-3 px-4 py-3 text-[13.5px] leading-snug text-[#475569] ${KB_CARD}`}>
+          <IconTile tone="sky" icon={Moon} size={34} />
           <span>Week-end : on reprend tes questions ratées de la semaine, sans dépasser ton heure de coucher.</span>
         </div>
 
         <div className="mt-5 flex items-center gap-3">
-          <span className="kb-mascot-in inline-flex" style={{ animationDelay: '500ms' }}><KonanMascot pose="cta" size={48} /></span>
-          <p className="m-0 flex-1 rounded-2xl rounded-tl-sm bg-slate-50 px-3.5 py-2.5 text-[14.5px] text-[#0F172A]">
+          <span className="kb-mascot-in inline-flex" style={{ animationDelay: '500ms' }}><KonanMascot pose="cta" size={64} /></span>
+          <p className={`m-0 flex-1 rounded-tl-sm px-3.5 py-2.5 text-[14.5px] font-semibold text-[#0F172A] ${KB_CARD}`}>
             {plan.score <= 35 ? 'Ta semaine tient la route. On la garde ?' : 'C’est un bon début. Tu pourras l’alléger quand tu veux.'}
           </p>
         </div>
@@ -109,7 +113,7 @@ export const PlanPreview: React.FC<{
 
       <div className="kb-dock fixed inset-x-0 bottom-0 z-30 border-t border-slate-100 bg-white/95 px-5 pb-[max(1rem,env(safe-area-inset-bottom))] pt-3 backdrop-blur">
         <div className="mx-auto max-w-md">
-          <button type="button" onClick={onContinue} className="h-14 w-full rounded-2xl bg-blue-600 text-[16px] font-semibold text-white transition-colors hover:bg-blue-700 active:bg-blue-800 cursor-pointer">
+          <button type="button" onClick={onContinue} className={KB_PRIMARY}>
             Garder ce rythme
           </button>
         </div>

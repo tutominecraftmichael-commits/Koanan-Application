@@ -33,8 +33,8 @@ const FOLD_PX = 26;
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
 const METHOD: Record<BurnoutPlan['pauseStyle'], string> = {
-  pomodoro_25_5: 'pause de 5 min toutes les 25 min',
-  blocks_50_10: 'pause de 10 min toutes les 50 min',
+  pomodoro_25_5: 'méthode Pomodoro (pause de 5 min toutes les 25 min)',
+  blocks_50_10: 'blocs de 50 min (pause de 10 min entre deux)',
   marathon: 'sans pause',
   when_tired: 'pause quand la fatigue arrive',
 };
@@ -360,7 +360,7 @@ const EveningDetail: React.FC<{ evening: Evening; plan: BurnoutPlan; isToday: bo
       {(evening.status === 'today' || evening.status === 'future') && (
         <>
           <p className="mt-0.5 text-[13px] text-slate-600 dark:text-slate-400">
-            {evening.blocks} · {METHOD[plan.pauseStyle]}{evening.capped ? ' · jour chargé : séance courte' : ''}
+            {evening.blocks} · {METHOD[plan.pauseStyle]}{evening.capped ? ' · jour chargé : séance courte' : ''} · rappel actif et révision espacée dans chaque leçon
           </p>
           {evening.catchUp > 0 && (
             <p className="mt-1.5 rounded-lg bg-amber-50 px-2.5 py-1.5 text-[12.5px] text-amber-900 dark:bg-amber-500/10 dark:text-amber-200">+{evening.catchUp} min de rattrapage (séance ratée rééquilibrée)</p>

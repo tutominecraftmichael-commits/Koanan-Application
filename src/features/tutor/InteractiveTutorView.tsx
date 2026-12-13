@@ -2220,7 +2220,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
             {(phase === 'warmup' || phase === 'recall') && (
               <span className="inline-flex items-center gap-1 font-medium text-slate-700 dark:text-slate-300">
                 <Brain className="w-3.5 h-3.5" aria-hidden="true" />
-                {phase === 'warmup' ? 'Révision espacée' : 'Rappel de mémoire'}
+                {phase === 'warmup' ? 'Méthode : révision espacée' : 'Méthode : rappel actif'}
               </span>
             )}
             {phase === 'catchup' && (
@@ -2247,7 +2247,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                 {phase === 'warmup'
                   ? 'Révision du jour : une question déjà vue revient. Réponds de mémoire, sans regarder le cours.'
                   : phase === 'recall'
-                  ? 'Rappel de mémoire : sans regarder la fiche, montre ce que tu as retenu de cette leçon.'
+                  ? 'Rappel actif : sans regarder la fiche, montre ce que tu as retenu de cette leçon. C’est ce qui fixe la leçon dans ta mémoire.'
                   : 'De mémoire d’abord : réponds sans la fiche. Elle s’affichera si tu te trompes.'}
               </p>
             </div>

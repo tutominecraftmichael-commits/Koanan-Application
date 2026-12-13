@@ -4,7 +4,8 @@
  * La classe n'est PAS demandée ici (dernière question du parcours).
  */
 import React, { useState } from 'react';
-import { ArrowLeft } from 'lucide-react';
+import { ArrowLeft, BedDouble, BookOpen, Check, Coffee, Hourglass, Moon } from 'lucide-react';
+import { IconTile, KB_BG, KB_CARD, KB_PRIMARY, TONES, type Tone } from './ui';
 import type { EndTimeChoice, PauseStyle, StartDelayChoice } from '../../../lib/burnout/burnoutScore';
 import { formatHours } from '../../../lib/burnout/burnoutScore';
 
@@ -28,12 +29,16 @@ type ChoiceQuestion<K extends keyof HabitAnswers> = {
   kind: 'choice';
   key: K;
   title: string;
+  tone: Tone;
+  icon: React.ElementType;
   options: Array<{ value: HabitAnswers[K]; label: string; hint?: string }>;
 };
 type SliderQuestion<K extends keyof HabitAnswers> = {
   kind: 'slider';
   key: K;
   title: string;
+  tone: Tone;
+  icon: React.ElementType;
   min: number;
   max: number;
   step: number;
@@ -47,6 +52,8 @@ const QUESTIONS: Question[] = [
   {
     kind: 'choice',
     key: 'startDelay',
+    tone: 'sky',
+    icon: Hourglass,
     title: 'En général, tu commences à réviser combien de temps après la fin des cours ?',
     options: [
       { value: 'immediate', label: 'Tout de suite', hint: 'Moins de 30 min' },
@@ -57,6 +64,8 @@ const QUESTIONS: Question[] = [
   {
     kind: 'slider',
     key: 'revisionHours',
+    tone: 'violet',
+    icon: BookOpen,
     title: 'Combien de temps tu révises un soir de semaine normal ?',
     min: 0.5,
     max: 4,
@@ -68,6 +77,8 @@ const QUESTIONS: Question[] = [
   {
     kind: 'choice',
     key: 'endTime',
+    tone: 'indigo',
+    icon: Moon,
     title: 'Tu t’arrêtes de bosser vers quelle heure ?',
     options: [
       { value: 'before_2130', label: 'Avant 21 h 30' },
@@ -79,6 +90,8 @@ const QUESTIONS: Question[] = [
   {
     kind: 'choice',
     key: 'pauseStyle',
+    tone: 'amber',
+    icon: Coffee,
     title: 'Pendant que tu bosses, tu gères comment tes pauses ?',
     options: [
       { value: 'marathon', label: 'J’enchaîne tout d’un coup' },
@@ -89,6 +102,8 @@ const QUESTIONS: Question[] = [
   {
     kind: 'slider',
     key: 'sleepHours',
+    tone: 'teal',
+    icon: BedDouble,
     title: 'En semaine, tu dors combien d’heures par nuit en moyenne ?',
     min: 4,
     max: 9,
@@ -135,7 +150,7 @@ export const HabitQuestions: React.FC<{
   };
 
   return (
-    <div className="flex min-h-[100dvh] flex-col bg-white">
+    <div className={`flex min-h-[100dvh] flex-col ${KB_BG}`}>
       <div className="mx-auto flex w-full max-w-md items-center gap-3 px-4 pt-[max(0.75rem,env(safe-area-inset-top))]">
         <button
           type="button"
@@ -146,17 +161,18 @@ export const HabitQuestions: React.FC<{
         >
           <ArrowLeft className="h-5 w-5" />
         </button>
-        <div className="h-1 flex-1 overflow-hidden rounded-full bg-slate-100" role="progressbar" aria-valuemin={0} aria-valuemax={QUESTIONS.length} aria-valuenow={index + 1} aria-label={`Question ${index + 1} sur ${QUESTIONS.length}`}>
+        <div className="h-2.5 flex-1 overflow-hidden rounded-full bg-white/80 shadow-inner" role="progressbar" aria-valuemin={0} aria-valuemax={QUESTIONS.length} aria-valuenow={index + 1} aria-label={`Question ${index + 1} sur ${QUESTIONS.length}`}>
           <div
             className="h-full w-full origin-left rounded-full bg-blue-600"
             style={{ transform: `scaleX(${(index + 1) / QUESTIONS.length})`, transition: 'transform 500ms cubic-bezier(0.22, 1, 0.36, 1)' }}
           />
         </div>
-        <span className="w-10 shrink-0 text-right text-[12px] tabular-nums text-[#64748B]">{index + 1}/{QUESTIONS.length}</span>
+        <span className="w-10 shrink-0 text-right text-[12px] font-bold tabular-nums text-[#475569]">{index + 1}/{QUESTIONS.length}</span>
       </div>
 
       <div key={index} className={`${leaving ? 'kb-leave' : 'kb-stagger'} mx-auto flex w-full max-w-md flex-1 flex-col px-5 pb-[max(1rem,env(safe-area-inset-bottom))] pt-8`}>
-        <h1 className="m-0 text-[22px] font-semibold leading-snug text-[#0F172A]">{q.title}</h1>
+        <IconTile tone={q.tone} icon={q.icon} size={56} solid className="kb-mascot-in" />
+        <h1 className="m-0 mt-4 text-[23px] font-extrabold leading-snug tracking-tight text-[#0F172A]">{q.title}</h1>
 
         {q.kind === 'choice' ? (
           <div className="kb-stagger mt-7 space-y-2.5">
@@ -168,22 +184,26 @@ export const HabitQuestions: React.FC<{
                   type="button"
                   onClick={() => pick(q.key, opt.value)}
                   aria-pressed={selected}
-                  className={`flex w-full items-center justify-between gap-3 rounded-2xl border px-4 py-4 text-left transition-colors cursor-pointer ${selected
-                    ? 'border-blue-600 bg-blue-50'
-                    : 'border-slate-200 bg-slate-50 hover:border-slate-300'}`}
+                  className={`flex w-full items-center justify-between gap-3 rounded-2xl border-2 px-4 py-4 text-left shadow-[0_2px_0_#E2E8F0] transition-colors cursor-pointer ${selected
+                    ? 'border-blue-600 bg-blue-50 shadow-[0_2px_0_#2563EB]'
+                    : 'border-[#E2E8F0] bg-white hover:border-blue-300'}`}
                 >
-                  <span className={`text-[16px] font-medium ${selected ? 'text-blue-700' : 'text-[#0F172A]'}`}>{opt.label}</span>
-                  {opt.hint && <span className="shrink-0 text-[13px] text-[#64748B]">{opt.hint}</span>}
+                  <span className="min-w-0 flex-1">
+                    <span className={`block text-[16px] font-bold ${selected ? 'text-blue-700' : 'text-[#0F172A]'}`}>{opt.label}</span>
+                    {opt.hint && <span className="block text-[13px] text-[#64748B]">{opt.hint}</span>}
+                  </span>
+                  <span className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full border-2 ${selected ? 'border-blue-600 bg-blue-600 text-white' : 'border-slate-300 bg-white'}`}>
+                    {selected && <Check className="h-3.5 w-3.5" strokeWidth={3.5} />}
+                  </span>
                 </button>
               );
             })}
           </div>
         ) : (
           <>
-            <div className="mt-10 text-center">
-              <p className="m-0 text-[40px] font-semibold tabular-nums text-[#0F172A]">{q.format(answers[q.key])}</p>
-            </div>
-            <div className="mt-8">
+            <div className={`mt-8 px-5 pb-4 pt-6 text-center ${KB_CARD}`}>
+              <p className="m-0 text-[42px] font-extrabold tabular-nums" style={{ color: TONES[q.tone].fg }}>{q.format(answers[q.key])}</p>
+            <div className="mt-4">
               <input
                 type="range"
                 min={q.min}
@@ -200,11 +220,12 @@ export const HabitQuestions: React.FC<{
                 <span>{q.maxLabel}</span>
               </div>
             </div>
+            </div>
             <div className="mt-auto pt-8">
               <button
                 type="button"
                 onClick={() => goNext(answers)}
-                className="h-14 w-full rounded-2xl bg-blue-600 text-[16px] font-semibold text-white transition-colors hover:bg-blue-700 active:bg-blue-800 cursor-pointer"
+                className={KB_PRIMARY}
               >
                 Continuer
               </button>

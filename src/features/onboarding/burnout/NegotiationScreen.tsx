@@ -7,7 +7,17 @@
  * Rien n'est imposé : aucune séance n'est placée sans l'accord de l'élève.
  */
 import React, { useMemo, useState } from 'react';
-import { Check, RotateCcw, SlidersHorizontal, X } from 'lucide-react';
+import { BedDouble, BookOpen, Check, Clock, Coffee, RotateCcw, SlidersHorizontal, Timer, X } from 'lucide-react';
+import { IconTile, KB_BG, KB_CARD, KB_PRIMARY, type Tone } from './ui';
+
+/** Une couleur et une icône par type de proposition (comme les matières dans l'appli). */
+const CARD_LOOK: Record<CardId, { icon: React.ElementType; tone: Tone }> = {
+  evening: { icon: Clock, tone: 'indigo' },
+  method: { icon: Timer, tone: 'rose' },
+  heavy: { icon: BookOpen, tone: 'violet' },
+  break: { icon: Coffee, tone: 'amber' },
+  sleep: { icon: BedDouble, tone: 'teal' },
+};
 import { KonanMascot } from '../../../components/common/KonanMascot';
 import { formatClock, formatHours, zoneOf, ZONE_STYLE } from '../../../lib/burnout/burnoutScore';
 import {
@@ -58,9 +68,10 @@ const ProposalCard: React.FC<{
   onRefuse: () => void;
   onToggle: () => void;
 }> = ({ card, expanded, leaving = null, onOption, onAccept, onRefuse, onToggle }) => (
-  <li className={`rounded-2xl border p-4 transition-colors duration-200 ${leaving === 'accept' ? 'kb-leave-up border-emerald-300 bg-emerald-50' : leaving === 'refuse' ? 'kb-leave border-slate-200 bg-white' : 'border-slate-200 bg-white'}`}>
-    <div className="flex items-start justify-between gap-3">
-      <p className="m-0 text-[16px] font-semibold leading-snug text-[#0F172A]">{card.title}</p>
+  <li className={`rounded-2xl border p-4 shadow-[0_1px_3px_rgba(15,23,42,0.06)] transition-colors duration-200 ${leaving === 'accept' ? 'kb-leave-up border-emerald-300 bg-emerald-50' : leaving === 'refuse' ? 'kb-leave border-[#E2E8F0] bg-white' : 'border-[#E2E8F0] bg-white'}`}>
+    <div className="flex items-center justify-between gap-3">
+      <IconTile tone={CARD_LOOK[card.id].tone} icon={CARD_LOOK[card.id].icon} size={42} />
+      <p className="m-0 min-w-0 flex-1 text-[16px] font-extrabold leading-snug text-[#0F172A]">{card.title}</p>
       <GainPill gain={card.gain} />
     </div>
     <p className="m-0 mt-1.5 text-[14.5px] leading-snug text-[#0F172A]">{frPunct(card.detail)}</p>
@@ -81,7 +92,7 @@ const ProposalCard: React.FC<{
         className="h-11 rounded-xl border border-slate-200 bg-white text-[14px] font-medium text-blue-600 hover:bg-slate-50 disabled:opacity-40 cursor-pointer">
         {expanded ? 'Fermer' : 'Modifier'}
       </button>
-      <button type="button" onClick={onAccept} className="h-11 rounded-xl bg-blue-600 text-[14px] font-semibold text-white hover:bg-blue-700 cursor-pointer">Accepter</button>
+      <button type="button" onClick={onAccept} className="h-11 rounded-xl bg-blue-600 text-[14px] font-bold text-white shadow-[0_3px_0_#1E40AF] hover:bg-blue-700 active:translate-y-[2px] active:shadow-[0_1px_0_#1E40AF] cursor-pointer">Accepter</button>
     </div>
   </li>
 );
@@ -189,7 +200,7 @@ export const NegotiationScreen: React.FC<{
   const deltaTone = delta < 0 ? 'bg-emerald-50 text-emerald-700' : delta > 0 ? 'bg-red-50 text-red-700' : 'bg-slate-100 text-[#64748B]';
 
   return (
-    <div className="min-h-[100dvh] bg-white">
+    <div className={`min-h-[100dvh] ${KB_BG}`}>
       {/* En-tête fixe : risque en direct */}
       <div className="fixed inset-x-0 top-0 z-30 border-b border-slate-100 bg-white/95 pt-[env(safe-area-inset-top)] backdrop-blur">
         <div className="mx-auto flex max-w-md items-center gap-3 px-5 py-2.5">
@@ -213,7 +224,7 @@ export const NegotiationScreen: React.FC<{
       </div>
 
       <div className="kb-stagger mx-auto max-w-md px-5 pb-36 pt-[calc(env(safe-area-inset-top)+5.5rem)]">
-        <h1 className="m-0 text-[24px] font-semibold leading-tight text-[#0F172A]">On l’ajuste ensemble</h1>
+        <h1 className="m-0 text-[25px] font-extrabold leading-tight tracking-tight text-[#0F172A]">On l’ajuste ensemble</h1>
         <p className="m-0 mt-1.5 text-[14.5px] text-[#64748B]">Accepte, refuse ou modifie chaque proposition. Rien n’est imposé.</p>
 
         {consequence && (
@@ -235,7 +246,7 @@ export const NegotiationScreen: React.FC<{
           ))}
         </ul>
         {cards.length === 0 && (
-          <p className="m-0 mt-5 rounded-2xl bg-slate-50 px-4 py-3.5 text-[14.5px] text-[#0F172A]">
+          <p className={`m-0 mt-5 px-4 py-3.5 text-[14.5px] text-[#0F172A] ${KB_CARD}`}>
             {score <= 35 ? 'Plus de proposition : ton rythme est bien réglé.' : 'Tu as vu toutes les propositions. Tu peux encore régler ton créneau ci-dessous.'}
           </p>
         )}
@@ -246,10 +257,10 @@ export const NegotiationScreen: React.FC<{
         )}
 
         {/* Mon rythme actuel, réglable à la main */}
-        <section className="mt-6 rounded-2xl bg-slate-50 p-4">
+        <section className={`mt-6 p-4 ${KB_CARD}`}>
           <div className="flex items-center justify-between">
-            <h2 className="m-0 text-[15px] font-semibold text-[#0F172A]">Ton rythme</h2>
-            <button type="button" onClick={() => setSheet(true)} className="inline-flex items-center gap-1.5 rounded-lg px-2 py-1 text-[13.5px] font-semibold text-blue-600 hover:bg-white cursor-pointer">
+            <h2 className="m-0 text-[15px] font-extrabold text-[#0F172A]">Ton rythme</h2>
+            <button type="button" onClick={() => setSheet(true)} className="inline-flex items-center gap-1.5 rounded-lg px-2 py-1 text-[13.5px] font-semibold text-blue-600 hover:bg-blue-50 cursor-pointer">
               <SlidersHorizontal className="h-4 w-4" /> Régler mon créneau
             </button>
           </div>
@@ -267,7 +278,7 @@ export const NegotiationScreen: React.FC<{
             <h2 className="m-0 text-[13px] font-medium uppercase tracking-[0.08em] text-[#64748B]">Accepté</h2>
             <ul className="m-0 mt-2 list-none space-y-1.5 p-0">
               {accepted.map(({ e, gain, i }) => (
-                <li key={i} className="kb-pop flex items-center gap-2.5 rounded-xl border border-slate-200 px-3.5 py-2.5">
+                <li key={i} className={`kb-pop flex items-center gap-2.5 px-3.5 py-2.5 ${KB_CARD}`}>
                   <Check className="h-4 w-4 shrink-0 text-emerald-600" strokeWidth={3} />
                   <span className="min-w-0 flex-1 text-[14px] leading-snug text-[#0F172A]">{(e as Extract<NegEvent, { type: 'card' }>).title}</span>
                   {gain !== 0 && <GainPill gain={gain} />}
@@ -290,7 +301,7 @@ export const NegotiationScreen: React.FC<{
 
       <div className="kb-dock fixed inset-x-0 bottom-0 z-30 border-t border-slate-100 bg-white/95 px-5 pb-[max(1rem,env(safe-area-inset-bottom))] pt-3 backdrop-blur">
         <div className="mx-auto max-w-md">
-          <button type="button" onClick={() => onValidate(finalizeRhythm(rhythm, ctx, initialScore))} className="h-14 w-full rounded-2xl bg-blue-600 text-[16px] font-semibold text-white transition-colors hover:bg-blue-700 active:bg-blue-800 cursor-pointer">
+          <button type="button" onClick={() => onValidate(finalizeRhythm(rhythm, ctx, initialScore))} className={KB_PRIMARY}>
             Valider mon rythme
           </button>
         </div>
