@@ -18,6 +18,15 @@ const C5 = 'seconde_c_chimie_ch5';
 const P5 = 'seconde_c_physique_ch5';
 const C6 = 'seconde_c_chimie_ch6';
 const P6 = 'seconde_c_physique_ch6';
+const C7 = 'seconde_c_chimie_ch7';
+const P7 = 'seconde_c_physique_ch7';
+const C8 = 'seconde_c_chimie_ch8';
+const P8 = 'seconde_c_physique_ch8';
+const C9 = 'seconde_c_chimie_ch9';
+const P9 = 'seconde_c_physique_ch9';
+const C10 = 'seconde_c_chimie_ch10';
+const P10 = 'seconde_c_physique_ch10';
+const C11 = 'seconde_c_chimie_ch11';
 
 /** Texte brut : les « \ » du LaTeX s'écrivent une seule fois. */
 const r = String.raw;
@@ -1274,6 +1283,519 @@ export const DEVOIRS: Record<string, DevoirExercise> = {
         ask: r`Calcule la vitesse de l’ensemble {camion + voiture} juste après le choc.`,
         steps: [r`$54$ km/h $=15$ m/s. Conservation : $3\,000\times 15=(3\,000+1\,000)\times v$.`, r`$v=\dfrac{45\,000}{4\,000}=11{,}25$ m/s, soit environ $40{,}5$ km/h.`],
         check: { options: [r`$11{,}25$ m/s`, r`$15$ m/s`, r`$45$ m/s`, r`$3{,}75$ m/s`], correct: 0 },
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // Chimie, leçon 7 : Le chlorure de sodium solide (2nde C)
+  // ---------------------------------------------------------------------------
+  [`${C7}_p1`]: {
+    id: `${C7}_p1_devoir`,
+    statement: r`Dans la maille cubique du chlorure de sodium, les ions Cl⁻ occupent les $8$ sommets et les centres des $6$ faces ; les ions Na⁺ occupent les milieux des $12$ arêtes et le centre du cube. Rayons ioniques : $r(\text{Na}^+)=0{,}095$ nm et $r(\text{Cl}^-)=0{,}181$ nm ; les ions Na⁺ et Cl⁻ voisins sont en contact le long des arêtes.`,
+    questions: [
+      {
+        ask: r`Quelle fraction d’un ion appartient à la maille s’il est placé à un sommet, au milieu d’une arête, au centre d’une face, au centre du cube ?`,
+        steps: [r`Un sommet est partagé entre $8$ mailles, une arête entre $4$, une face entre $2$ ; le centre n’est pas partagé.`, r`Fractions : $\dfrac18$ ; $\dfrac14$ ; $\dfrac12$ ; $1$.`],
+        check: { options: [r`$\dfrac18$ ; $\dfrac14$ ; $\dfrac12$ ; $1$`, r`$\dfrac14$ ; $\dfrac12$ ; $\dfrac18$ ; $1$`, r`$\dfrac18$ ; $\dfrac12$ ; $\dfrac14$ ; $1$`, r`$1$ ; $1$ ; $1$ ; $1$`], correct: 0 },
+      },
+      {
+        ask: r`Combien d’ions Cl⁻ et d’ions Na⁺ appartiennent en propre à la maille ?`,
+        steps: [r`Cl⁻ : $8\times\dfrac18+6\times\dfrac12=1+3=4$.`, r`Na⁺ : $12\times\dfrac14+1=3+1=4$.`],
+        check: { options: ['4 Cl⁻ et 4 Na⁺', '14 Cl⁻ et 13 Na⁺', '1 Cl⁻ et 1 Na⁺', '8 Cl⁻ et 4 Na⁺'], correct: 0 },
+      },
+      {
+        ask: r`Pourquoi la formule statistique est-elle NaCl ? Quelle est la coordinence de chaque ion ?`,
+        steps: [r`La maille contient autant d’ions Na⁺ que d’ions Cl⁻ (rapport $1:1$) : on écrit le plus petit rapport, NaCl.`, r`Chaque ion est entouré de $6$ ions de signe opposé : coordinence $6$.`],
+        check: { options: ['Rapport 1 : 1 ; coordinence 6', 'Rapport 4 : 4 ; coordinence 4', 'Rapport 1 : 1 ; coordinence 8', 'Rapport 1 : 2 ; coordinence 6'], correct: 0 },
+      },
+      {
+        ask: r`Calcule la longueur $a$ de l’arête de la maille.`,
+        steps: [r`Le long d’une arête : un Cl⁻ au sommet, un Na⁺ au milieu, un Cl⁻ à l’autre sommet, en contact. $a=2\,r(\text{Na}^+)+2\,r(\text{Cl}^-)$.`, r`$a=2\times(0{,}095+0{,}181)=0{,}552$ nm.`],
+        check: { options: [r`$0{,}552$ nm`, r`$0{,}276$ nm`, r`$0{,}362$ nm`, r`$1{,}104$ nm`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${C7}_p2`]: {
+    id: `${C7}_p2_devoir`,
+    statement: r`La maille cubique du chlorure de sodium contient $4$ ions Na⁺ et $4$ ions Cl⁻ ; son arête mesure $a=0{,}564$ nm $=5{,}64\times 10^{-8}$ cm. Données : $M(\text{NaCl})=58{,}5$ g/mol ; $N_A=6{,}02\times 10^{23}$ mol⁻¹.`,
+    questions: [
+      {
+        ask: r`Calcule la masse d’une maille.`,
+        steps: [r`La maille contient $4$ « motifs » NaCl : $m=\dfrac{4\times M}{N_A}=\dfrac{4\times 58{,}5}{6{,}02\times 10^{23}}$.`, r`$m\approx 3{,}89\times 10^{-22}$ g.`],
+        check: { options: [r`$3{,}89\times 10^{-22}$ g`, r`$9{,}72\times 10^{-23}$ g`, r`$2{,}34\times 10^{2}$ g`, r`$1{,}41\times 10^{26}$ g`], correct: 0 },
+      },
+      {
+        ask: r`Calcule le volume d’une maille en cm³.`,
+        steps: [r`$V=a^3=\left(5{,}64\times 10^{-8}\right)^3$.`, r`$V\approx 1{,}79\times 10^{-22}$ cm³.`],
+        check: { options: [r`$1{,}79\times 10^{-22}$ cm³`, r`$3{,}18\times 10^{-15}$ cm³`, r`$1{,}69\times 10^{-7}$ cm³`, r`$1{,}79\times 10^{-24}$ cm³`], correct: 0 },
+      },
+      {
+        ask: r`Déduis-en la masse volumique du chlorure de sodium.`,
+        steps: [r`$\rho=\dfrac{m}{V}=\dfrac{3{,}89\times 10^{-22}}{1{,}79\times 10^{-22}}$.`, r`$\rho\approx 2{,}17$ g/cm³.`],
+        check: { options: [r`$2{,}17$ g/cm³`, r`$0{,}46$ g/cm³`, r`$21{,}7$ g/cm³`, r`$1{,}00$ g/cm³`], correct: 0 },
+      },
+      {
+        ask: r`Le sel solide conduit-il le courant ? Et le sel fondu ou dissous dans l’eau ?`,
+        steps: [r`Dans le cristal, les ions sont fixés par l’attraction électrostatique : ils ne peuvent pas se déplacer, le solide est isolant.`, r`Fondu (vers $801$ °C) ou dissous, les ions deviennent mobiles : il conduit le courant.`],
+        check: { options: ['Solide : non ; fondu ou dissous : oui', 'Solide : oui ; dissous : non', 'Jamais', 'Toujours'], correct: 0 },
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // Physique, leçon 7 : Intensité d'un courant continu (2nde C)
+  // ---------------------------------------------------------------------------
+  [`${P7}_p1_quantite_electricite_mesure_ampèremetre`]: {
+    id: `${P7}_p1_quantite_electricite_mesure_ampèremetre_devoir`,
+    statement: r`Charge élémentaire : $e=1{,}6\times 10^{-19}$ C. 1) Un fil est traversé par $2{,}5\times 10^{20}$ électrons. 2) Un moteur est traversé par $540$ C en $3$ minutes. 3) Un ampèremètre à aiguille possède les calibres $5$ A, $1$ A et $200$ mA et une échelle de $100$ divisions ; sur le calibre $1$ A, l’aiguille s’arrête sur la division $62$. 4) Une lampe est traversée par un courant de $0{,}80$ A.`,
+    questions: [
+      {
+        ask: r`Calcule la quantité d’électricité transportée dans le fil.`,
+        steps: [r`$Q=N\times e=2{,}5\times 10^{20}\times 1{,}6\times 10^{-19}$.`, r`$Q=40$ C.`],
+        check: { options: [r`$40$ C`, r`$4{,}0$ C`, r`$1{,}6\times 10^{39}$ C`, r`$400$ C`], correct: 0 },
+      },
+      {
+        ask: r`Calcule l’intensité du courant dans le moteur.`,
+        steps: [r`$\Delta t=3\times 60=180$ s.`, r`$I=\dfrac{Q}{\Delta t}=\dfrac{540}{180}=3{,}0$ A.`],
+        check: { options: [r`$3{,}0$ A`, r`$180$ A`, r`$1\,620$ A`, r`$0{,}33$ A`], correct: 0 },
+      },
+      {
+        ask: r`Quelle intensité l’ampèremètre mesure-t-il ? Le calibre $1$ A est-il le mieux adapté ?`,
+        steps: [r`$I=\text{calibre}\times\dfrac{\text{lecture}}{\text{nombre de divisions}}=1\times\dfrac{62}{100}=0{,}62$ A.`, r`$0{,}62$ A dépasse $200$ mA : le plus petit calibre utilisable est bien $1$ A.`],
+        check: { options: [r`$0{,}62$ A ; oui`, r`$62$ A ; oui`, r`$0{,}62$ A ; non, il faut $200$ mA`, r`$3{,}1$ A ; non, il faut $5$ A`], correct: 0 },
+      },
+      {
+        ask: r`Combien d’électrons traversent le filament de la lampe chaque seconde ?`,
+        steps: [r`En $1$ s, $Q=I\times 1=0{,}80$ C.`, r`$N=\dfrac{Q}{e}=\dfrac{0{,}80}{1{,}6\times 10^{-19}}=5{,}0\times 10^{18}$ électrons.`],
+        check: { options: [r`$5{,}0\times 10^{18}$`, r`$1{,}3\times 10^{-19}$`, r`$5{,}0\times 10^{19}$`, r`$8{,}0\times 10^{18}$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${P7}_p2_proprietes_courant_loi_des_noeuds`]: {
+    id: `${P7}_p2_proprietes_courant_loi_des_noeuds_devoir`,
+    statement: r`1) Un générateur débite $I=2{,}0$ A dans trois lampes en dérivation ; on mesure $I_1=0{,}70$ A et $I_2=0{,}45$ A. 2) En un nœud N arrivent $I_a=3{,}0$ A et $I_b=5{,}0$ A ; en repartent $I_c=2{,}0$ A, $I_d=1{,}5$ A et $I_e$. 3) Une pile alimente en série un résistor, une lampe et un moteur. 4) Quatre branches identiques sont montées en dérivation et le courant principal vaut $1{,}2$ A.`,
+    questions: [
+      {
+        ask: r`Calcule l’intensité $I_3$ dans la troisième lampe.`,
+        steps: [r`Loi des nœuds : $I=I_1+I_2+I_3$.`, r`$I_3=2{,}0-0{,}70-0{,}45=0{,}85$ A.`],
+        check: { options: [r`$0{,}85$ A`, r`$3{,}15$ A`, r`$1{,}15$ A`, r`$0{,}67$ A`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $I_e$.`,
+        steps: [r`Somme des courants qui arrivent $=$ somme de ceux qui repartent : $3{,}0+5{,}0=2{,}0+1{,}5+I_e$.`, r`$I_e=8{,}0-3{,}5=4{,}5$ A.`],
+        check: { options: [r`$4{,}5$ A`, r`$11{,}5$ A`, r`$4{,}0$ A`, r`$3{,}5$ A`], correct: 0 },
+      },
+      {
+        ask: r`Comment varie l’intensité le long du circuit série ?`,
+        steps: [r`Il n’y a pas de nœud : le courant n’a qu’un seul chemin.`, r`L’intensité est la même en tout point du circuit série.`],
+        check: { options: ['Elle est la même partout', 'Elle diminue après chaque dipôle', 'Elle augmente après chaque dipôle', 'Elle est nulle après le moteur'], correct: 0 },
+      },
+      {
+        ask: r`Quelle intensité traverse chacune des quatre branches identiques ?`,
+        steps: [r`Les branches identiques se partagent également le courant principal.`, r`$\dfrac{1{,}2}{4}=0{,}30$ A par branche.`],
+        check: { options: [r`$0{,}30$ A`, r`$1{,}2$ A`, r`$4{,}8$ A`, r`$0{,}60$ A`], correct: 0 },
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // Chimie, leçon 8 : Solutions aqueuses ioniques (2nde C)
+  // ---------------------------------------------------------------------------
+  [`${C8}_p1_dissolution_thermique_solubilite`]: {
+    id: `${C8}_p1_dissolution_thermique_solubilite_devoir`,
+    statement: r`1) En dissolvant du nitrate de potassium KNO₃ dans l’eau, la température passe de $25$ °C à $21$ °C. 2) À $20$ °C, la solubilité du chlorure de sodium vaut $s=360$ g/L ; on verse $25$ g de sel dans $50$ mL d’eau à $20$ °C.`,
+    questions: [
+      {
+        ask: r`Comment qualifie-t-on la dissolution du nitrate de potassium ?`,
+        steps: [r`La température baisse : la dissolution prend de la chaleur au milieu.`, r`Elle est endothermique.`],
+        check: { options: ['Endothermique', 'Exothermique', 'Athermique', 'Explosive'], correct: 0 },
+      },
+      {
+        ask: r`Quelle masse maximale de sel peut-on dissoudre dans les $50$ mL d’eau ?`,
+        steps: [r`$m_{\max}=s\times V=360\times 0{,}050$.`, r`$m_{\max}=18$ g.`],
+        check: { options: [r`$18$ g`, r`$7{,}2$ g`, r`$180$ g`, r`$25$ g`], correct: 0 },
+      },
+      {
+        ask: r`Quelle masse de sel reste au fond du bécher ? La solution est-elle saturée ?`,
+        steps: [r`$25-18=7$ g de sel ne se dissolvent pas.`, r`La solution contient la masse maximale dissoute : elle est saturée.`],
+        check: { options: [r`$7$ g ; oui, saturée`, r`$0$ g ; non`, r`$7$ g ; non`, r`$18$ g ; oui, saturée`], correct: 0 },
+      },
+      {
+        ask: r`Pourquoi la solution de sel conduit-elle le courant, alors que l’eau pure le conduit très peu ?`,
+        steps: [r`Lors de la dissolution, le cristal se dissocie et les ions Na⁺ et Cl⁻ sont hydratés, puis dispersés dans l’eau.`, r`Ces ions mobiles transportent le courant ; l’eau pure en contient très peu.`],
+        check: { options: ['Elle contient des ions mobiles', 'Elle contient des électrons libres', 'Le sel est un métal', 'L’eau salée est plus chaude'], correct: 0 },
+      },
+    ],
+  },
+
+  [`${C8}_p2_concentrations_electroneutralite_electrolyse`]: {
+    id: `${C8}_p2_concentrations_electroneutralite_electrolyse_devoir`,
+    statement: r`1) On dissout $11{,}7$ g de chlorure de sodium ($M=58{,}5$ g/mol) dans de l’eau pour obtenir $500$ mL de solution. 2) Une solution de chlorure de calcium CaCl₂ a une concentration $C=0{,}15$ mol/L. 3) On électrolyse une solution de chlorure de sodium avec des électrodes de graphite.`,
+    questions: [
+      {
+        ask: r`Calcule la concentration molaire de la solution de chlorure de sodium.`,
+        steps: [r`$n=\dfrac{11{,}7}{58{,}5}=0{,}20$ mol.`, r`$C=\dfrac{n}{V}=\dfrac{0{,}20}{0{,}500}=0{,}40$ mol/L.`],
+        check: { options: [r`$0{,}40$ mol/L`, r`$0{,}20$ mol/L`, r`$0{,}10$ mol/L`, r`$23{,}4$ mol/L`], correct: 0 },
+      },
+      {
+        ask: r`Calcule sa concentration massique.`,
+        steps: [r`$C_m=C\times M=0{,}40\times 58{,}5$ (ou $\dfrac{11{,}7}{0{,}500}$).`, r`$C_m=23{,}4$ g/L.`],
+        check: { options: [r`$23{,}4$ g/L`, r`$5{,}85$ g/L`, r`$11{,}7$ g/L`, r`$146$ g/L`], correct: 0 },
+      },
+      {
+        ask: r`Donne les concentrations des ions dans la solution de chlorure de calcium et vérifie l’électroneutralité.`,
+        steps: [r`CaCl₂ → Ca²⁺ + 2 Cl⁻ : $[\text{Ca}^{2+}]=0{,}15$ mol/L et $[\text{Cl}^-]=0{,}30$ mol/L.`, r`Électroneutralité : $2\,[\text{Ca}^{2+}]=[\text{Cl}^-]$, soit $0{,}30=0{,}30$.`],
+        check: { options: [r`$0{,}15$ et $0{,}30$ mol/L ; $2[\text{Ca}^{2+}]=[\text{Cl}^-]$`, r`$0{,}15$ et $0{,}15$ mol/L ; $[\text{Ca}^{2+}]=[\text{Cl}^-]$`, r`$0{,}30$ et $0{,}15$ mol/L ; $[\text{Ca}^{2+}]=2[\text{Cl}^-]$`, r`$0{,}075$ et $0{,}15$ mol/L ; $2[\text{Ca}^{2+}]=[\text{Cl}^-]$`], correct: 0 },
+      },
+      {
+        ask: r`Qu’observe-t-on à chaque électrode lors de l’électrolyse ?`,
+        steps: [r`À l’anode ($+$) : dégagement de dichlore Cl₂, qui décolore l’indigo.`, r`À la cathode ($-$) : dégagement de dihydrogène H₂ et formation d’ions OH⁻ (la phénolphtaléine rosit).`],
+        check: { options: ['Anode : Cl₂ ; cathode : H₂ et OH⁻', 'Anode : H₂ ; cathode : Cl₂', 'Anode : O₂ ; cathode : dépôt de sodium', 'Aucun dégagement gazeux'], correct: 0 },
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // Physique, leçon 8 : Tension électrique (2nde C)
+  // ---------------------------------------------------------------------------
+  [`${P8}_p1_notion_tension_lois_tensions_continues`]: {
+    id: `${P8}_p1_notion_tension_lois_tensions_continues_devoir`,
+    statement: r`1) Dans un circuit, le potentiel du point A vaut $V_A=7{,}5$ V et celui du point B vaut $V_B=1{,}5$ V. 2) Quatre lampes identiques sont montées en série aux bornes d’un générateur de $9{,}0$ V. 3) Dans une portion de circuit, $U_{AB}=4{,}0$ V et $U_{BC}=2{,}5$ V. 4) Un interrupteur est monté en série avec une lampe aux bornes d’une pile de $6{,}0$ V.`,
+    questions: [
+      {
+        ask: r`Calcule $U_{AB}$ puis $U_{BA}$.`,
+        steps: [r`$U_{AB}=V_A-V_B=7{,}5-1{,}5=6{,}0$ V.`, r`$U_{BA}=-U_{AB}=-6{,}0$ V.`],
+        check: { options: [r`$6{,}0$ V et $-6{,}0$ V`, r`$9{,}0$ V et $-9{,}0$ V`, r`$-6{,}0$ V et $6{,}0$ V`, r`$6{,}0$ V et $6{,}0$ V`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est la tension aux bornes de chaque lampe ?`,
+        steps: [r`En série, les tensions s’additionnent : $4\,U=9{,}0$ V.`, r`$U=2{,}25$ V par lampe.`],
+        check: { options: [r`$2{,}25$ V`, r`$9{,}0$ V`, r`$36$ V`, r`$4{,}5$ V`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $U_{AC}$ puis $U_{CA}$.`,
+        steps: [r`Additivité des tensions : $U_{AC}=U_{AB}+U_{BC}=4{,}0+2{,}5=6{,}5$ V.`, r`$U_{CA}=-6{,}5$ V.`],
+        check: { options: [r`$6{,}5$ V et $-6{,}5$ V`, r`$1{,}5$ V et $-1{,}5$ V`, r`$-6{,}5$ V et $6{,}5$ V`, r`$6{,}5$ V et $6{,}5$ V`], correct: 0 },
+      },
+      {
+        ask: r`Quelle tension mesure-t-on aux bornes de l’interrupteur ouvert, puis fermé ?`,
+        steps: [r`Ouvert : aucun courant, la lampe a une tension nulle et toute la tension de la pile se retrouve aux bornes de l’interrupteur, $6{,}0$ V.`, r`Fermé : l’interrupteur se comporte comme un fil, sa tension est nulle.`],
+        check: { options: [r`$6{,}0$ V puis $0$ V`, r`$0$ V puis $6{,}0$ V`, r`$0$ V dans les deux cas`, r`$3{,}0$ V dans les deux cas`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${P8}_p2_visualisation_oscilloscope_sinusoidale`]: {
+    id: `${P8}_p2_visualisation_oscilloscope_sinusoidale_devoir`,
+    statement: r`1) Une tension continue est observée avec la sensibilité verticale $5$ V/div : le spot est dévié de $2{,}4$ divisions vers le bas. 2) Une tension sinusoïdale est observée avec la sensibilité $2$ V/div et la base de temps $2$ ms/div : une période occupe $5$ divisions et le sommet de la courbe est à $3$ divisions au-dessus de l’axe central. 3) Un signal a une fréquence de $250$ Hz.`,
+    questions: [
+      {
+        ask: r`Quelle est la valeur de la tension continue ?`,
+        steps: [r`$U=\text{déviation}\times\text{sensibilité}$, avec un signe moins car le spot descend.`, r`$U=-2{,}4\times 5=-12$ V.`],
+        check: { options: [r`$-12$ V`, r`$12$ V`, r`$-2{,}1$ V`, r`$-7{,}4$ V`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la période et la fréquence de la tension sinusoïdale.`,
+        steps: [r`$T=5\times 2=10$ ms $=0{,}010$ s.`, r`$N=\dfrac1T=\dfrac{1}{0{,}010}=100$ Hz.`],
+        check: { options: [r`$10$ ms et $100$ Hz`, r`$2{,}5$ ms et $400$ Hz`, r`$10$ ms et $10$ Hz`, r`$7$ ms et $143$ Hz`], correct: 0 },
+      },
+      {
+        ask: r`Calcule sa tension maximale et sa tension efficace.`,
+        steps: [r`$U_{\max}=3\times 2=6{,}0$ V.`, r`$U_{\text{eff}}=\dfrac{U_{\max}}{\sqrt2}=\dfrac{6{,}0}{1{,}414}\approx 4{,}24$ V.`],
+        check: { options: [r`$6{,}0$ V et $4{,}24$ V`, r`$6{,}0$ V et $8{,}5$ V`, r`$12$ V et $8{,}5$ V`, r`$3{,}0$ V et $2{,}1$ V`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la période du signal de $250$ Hz. Sur combien de divisions s’étale une période avec la base de temps $1$ ms/div ?`,
+        steps: [r`$T=\dfrac1N=\dfrac{1}{250}=0{,}004$ s $=4$ ms.`, r`Nombre de divisions : $\dfrac{4}{1}=4$ divisions.`],
+        check: { options: [r`$4$ ms ; $4$ divisions`, r`$0{,}4$ ms ; $0{,}4$ division`, r`$4$ ms ; $250$ divisions`, r`$25$ ms ; $25$ divisions`], correct: 0 },
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // Chimie, leçon 9 : Tests d'identification de quelques ions (2nde C)
+  // ---------------------------------------------------------------------------
+  [`${C9}_p1_couleurs_flamme_cations`]: {
+    id: `${C9}_p1_couleurs_flamme_cations_devoir`,
+    statement: r`On dispose de trois solutions incolores ou colorées, notées S₁, S₂ et S₃. On y ajoute quelques gouttes de soude (Na⁺ + OH⁻). S₁ donne un précipité rouille ; S₂ donne un précipité vert ; S₃ donne un précipité blanc gélatineux. Par ailleurs, un sel inconnu colore la flamme du bec Bunsen en jaune-orangé.`,
+    questions: [
+      {
+        ask: r`Quel cation contient S₁ ? Écris l’équation de la précipitation.`,
+        steps: [r`Le précipité rouille est l’hydroxyde de fer(III) : S₁ contient Fe³⁺.`, r`Fe³⁺ + 3 OH⁻ → Fe(OH)₃.`],
+        check: { options: ['Fe³⁺ ; Fe³⁺ + 3 OH⁻ → Fe(OH)₃', 'Fe²⁺ ; Fe²⁺ + 2 OH⁻ → Fe(OH)₂', 'Cu²⁺ ; Cu²⁺ + 2 OH⁻ → Cu(OH)₂', 'Fe³⁺ ; Fe³⁺ + OH⁻ → FeOH'], correct: 0 },
+      },
+      {
+        ask: r`Quel cation contient S₂ ? Écris l’équation.`,
+        steps: [r`Le précipité vert est l’hydroxyde de fer(II) : S₂ contient Fe²⁺.`, r`Fe²⁺ + 2 OH⁻ → Fe(OH)₂.`],
+        check: { options: ['Fe²⁺ ; Fe²⁺ + 2 OH⁻ → Fe(OH)₂', 'Fe³⁺ ; Fe³⁺ + 3 OH⁻ → Fe(OH)₃', 'Zn²⁺ ; Zn²⁺ + 2 OH⁻ → Zn(OH)₂', 'Cu²⁺ ; Cu²⁺ + 2 OH⁻ → Cu(OH)₂'], correct: 0 },
+      },
+      {
+        ask: r`S₃ contient des ions aluminium. Écris l’équation de la précipitation.`,
+        steps: [r`L’ion Al³⁺ porte $3$ charges positives : il lui faut $3$ ions OH⁻.`, r`Al³⁺ + 3 OH⁻ → Al(OH)₃ (précipité blanc).`],
+        check: { options: ['Al³⁺ + 3 OH⁻ → Al(OH)₃', 'Al³⁺ + OH⁻ → AlOH', 'Al²⁺ + 2 OH⁻ → Al(OH)₂', 'Al + 3 OH⁻ → Al(OH)₃'], correct: 0 },
+      },
+      {
+        ask: r`Quel ion révèle la flamme jaune-orangé ?`,
+        steps: [r`Le test de flamme caractérise certains cations par leur couleur.`, r`La couleur jaune-orangé est celle des ions sodium Na⁺.`],
+        check: { options: ['Na⁺', 'Cu²⁺', 'K⁺', 'Fe³⁺'], correct: 0 },
+      },
+    ],
+  },
+
+  [`${C9}_p2_anions_degagement_gazeux`]: {
+    id: `${C9}_p2_anions_degagement_gazeux_devoir`,
+    statement: r`Réactifs disponibles : nitrate d’argent (Ag⁺ + NO₃⁻), chlorure de baryum (Ba²⁺ + 2 Cl⁻), soude, acide chlorhydrique et eau de chaux. Une solution A donne un précipité bleu avec la soude et un précipité blanc avec le chlorure de baryum. Une solution B donne un précipité rouille avec la soude et un précipité blanc qui noircit à la lumière avec le nitrate d’argent.`,
+    questions: [
+      {
+        ask: r`Quel réactif permet de mettre en évidence les ions chlorure ? Écris l’équation.`,
+        steps: [r`Les ions Cl⁻ donnent avec Ag⁺ un précipité blanc de chlorure d’argent, qui noircit à la lumière.`, r`Ag⁺ + Cl⁻ → AgCl.`],
+        check: { options: ['Nitrate d’argent ; Ag⁺ + Cl⁻ → AgCl', 'Chlorure de baryum ; Ba²⁺ + Cl⁻ → BaCl', 'Soude ; OH⁻ + Cl⁻ → ClOH', 'Eau de chaux ; Ca²⁺ + 2 Cl⁻ → CaCl₂'], correct: 0 },
+      },
+      {
+        ask: r`Quelle est la solution A ?`,
+        steps: [r`Précipité bleu avec la soude : ions Cu²⁺. Précipité blanc avec Ba²⁺ : ions SO₄²⁻ (BaSO₄).`, r`A est une solution de sulfate de cuivre(II) CuSO₄.`],
+        check: { options: ['Sulfate de cuivre(II)', 'Chlorure de cuivre(II)', 'Sulfate de fer(III)', 'Nitrate de cuivre(II)'], correct: 0 },
+      },
+      {
+        ask: r`Quelle est la solution B ?`,
+        steps: [r`Précipité rouille avec la soude : ions Fe³⁺. Précipité blanc noircissant avec Ag⁺ : ions Cl⁻.`, r`B est une solution de chlorure de fer(III) FeCl₃.`],
+        check: { options: ['Chlorure de fer(III)', 'Chlorure de fer(II)', 'Sulfate de fer(III)', 'Chlorure de sodium'], correct: 0 },
+      },
+      {
+        ask: r`Comment montrer qu’une poudre blanche est un carbonate ?`,
+        steps: [r`On y verse de l’acide chlorhydrique : une effervescence se produit (dégagement de dioxyde de carbone).`, r`On fait barboter le gaz dans l’eau de chaux : elle se trouble.`],
+        check: { options: ['Acide chlorhydrique : effervescence ; le gaz trouble l’eau de chaux', 'Soude : précipité bleu', 'Nitrate d’argent : précipité blanc', 'Flamme : couleur verte'], correct: 0 },
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // Physique, leçon 9 : Quelques dipôles passifs (2nde C)
+  // ---------------------------------------------------------------------------
+  [`${P9}_p1_conducteur_ohmique_loi_ohm_associations`]: {
+    id: `${P9}_p1_conducteur_ohmique_loi_ohm_associations_devoir`,
+    statement: r`Code des couleurs : noir $0$, marron $1$, rouge $2$, orange $3$, jaune $4$, vert $5$, bleu $6$, violet $7$, gris $8$, blanc $9$ (les deux premiers anneaux donnent les chiffres, le troisième la puissance de $10$). 1) Un conducteur ohmique de $220$ Ω est traversé par $25$ mA. 2) On associe $R_1=47$ Ω et $R_2=33$ Ω en série, puis $R_3=60$ Ω et $R_4=40$ Ω en dérivation. 3) Une résistance porte les anneaux jaune, violet, rouge.`,
+    questions: [
+      {
+        ask: r`Calcule la tension aux bornes du conducteur de $220$ Ω.`,
+        steps: [r`Loi d’Ohm : $U=R\,I$ avec $I=0{,}025$ A.`, r`$U=220\times 0{,}025=5{,}5$ V.`],
+        check: { options: [r`$5{,}5$ V`, r`$5\,500$ V`, r`$8{,}8$ V`, r`$0{,}11$ V`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la résistance équivalente de $R_1$ et $R_2$ en série.`,
+        steps: [r`En série, les résistances s’additionnent.`, r`$R=47+33=80$ Ω.`],
+        check: { options: [r`$80$ Ω`, r`$19$ Ω`, r`$14$ Ω`, r`$1\,551$ Ω`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la résistance équivalente de $R_3$ et $R_4$ en dérivation.`,
+        steps: [r`$\dfrac1R=\dfrac{1}{60}+\dfrac{1}{40}=\dfrac{2+3}{120}=\dfrac{5}{120}$.`, r`$R=\dfrac{120}{5}=24$ Ω (plus petite que chacune des deux).`],
+        check: { options: [r`$24$ Ω`, r`$100$ Ω`, r`$50$ Ω`, r`$20$ Ω`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est la valeur de la résistance jaune, violet, rouge ?`,
+        steps: [r`Jaune $=4$, violet $=7$ : on lit $47$. Rouge $=2$ : on multiplie par $10^2$.`, r`$R=47\times 100=4\,700$ Ω $=4{,}7$ kΩ.`],
+        check: { options: [r`$4{,}7$ kΩ`, r`$472$ Ω`, r`$47$ Ω`, r`$47$ kΩ`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${P9}_p2_dipoles_non_lineaires_diodes_lampe`]: {
+    id: `${P9}_p2_dipoles_non_lineaires_diodes_lampe_devoir`,
+    statement: r`1) Une diode au silicium a une tension de seuil $U_s=0{,}6$ V. 2) Une diode Zener a une tension de seuil directe de $0{,}7$ V et une tension Zener $U_Z=5{,}1$ V. 3) Pour une lampe à incandescence, on mesure $I=0{,}20$ A sous $U=2{,}0$ V, puis $I=0{,}40$ A sous $U=6{,}0$ V.`,
+    questions: [
+      {
+        ask: r`La diode au silicium est polarisée en sens direct sous $0{,}4$ V. Est-elle passante ?`,
+        steps: [r`En sens direct, la diode ne laisse passer le courant que si $U>U_s$.`, r`$0{,}4<0{,}6$ V : elle est bloquée, $I=0$.`],
+        check: { options: [r`Non : $0{,}4<0{,}6$ V, $I=0$`, r`Oui : elle est en sens direct`, r`Oui, avec $I=0{,}4$ A`, r`Non : elle est en sens inverse`], correct: 0 },
+      },
+      {
+        ask: r`La même diode est montée en sens inverse sous $5$ V. Que vaut le courant ?`,
+        steps: [r`En sens inverse (sous la tension de claquage), une diode ordinaire bloque le courant.`, r`$I\approx 0$.`],
+        check: { options: [r`$I\approx 0$`, r`$I=5$ A`, r`$I=0{,}6$ A`, r`$I$ très grand`], correct: 0 },
+      },
+      {
+        ask: r`Quelle tension apparaît aux bornes de la diode Zener lorsqu’elle conduit en sens inverse ?`,
+        steps: [r`En inverse, au-delà de la tension Zener, la diode conduit en gardant une tension presque constante.`, r`$U=U_Z=5{,}1$ V : elle sert à stabiliser une tension.`],
+        check: { options: [r`$5{,}1$ V`, r`$0{,}7$ V`, r`$5{,}8$ V`, r`$0$ V`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la résistance de la lampe dans les deux cas. Pourquoi sa caractéristique n’est-elle pas une droite ?`,
+        steps: [r`$R_1=\dfrac{2{,}0}{0{,}20}=10$ Ω et $R_2=\dfrac{6{,}0}{0{,}40}=15$ Ω.`, r`La résistance du filament augmente quand il chauffe : $U$ n’est pas proportionnelle à $I$.`],
+        check: { options: [r`$10$ Ω puis $15$ Ω ; le filament chauffe`, r`$10$ Ω dans les deux cas ; dipôle linéaire`, r`$0{,}1$ Ω puis $0{,}07$ Ω ; le filament refroidit`, r`$15$ Ω puis $10$ Ω ; le filament chauffe`], correct: 0 },
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // Chimie, leçon 10 : Solutions acides et basiques. Mesure de pH (2nde C)
+  // ---------------------------------------------------------------------------
+  [`${C10}_p1_acide_chlorhydrique_soude_reactions`]: {
+    id: `${C10}_p1_acide_chlorhydrique_soude_reactions_devoir`,
+    statement: r`On dispose d’une solution d’acide chlorhydrique, d’une solution d’hydroxyde de sodium (soude), de bleu de bromothymol (BBT), de phénolphtaléine, de grenaille de zinc et de copeaux de cuivre.`,
+    questions: [
+      {
+        ask: r`Quelles couleurs prend le BBT dans l’acide chlorhydrique et dans la soude ? Et la phénolphtaléine dans la soude ?`,
+        steps: [r`BBT : jaune en milieu acide, bleu en milieu basique.`, r`Phénolphtaléine : rose en milieu basique.`],
+        check: { options: ['Jaune ; bleu ; rose', 'Bleu ; jaune ; incolore', 'Vert ; vert ; rose', 'Jaune ; bleu ; incolore'], correct: 0 },
+      },
+      {
+        ask: r`On verse de l’acide chlorhydrique sur du zinc. Quel gaz se dégage ? Écris l’équation.`,
+        steps: [r`Le zinc est attaqué par les ions hydronium ; il se dégage du dihydrogène (petite détonation à la flamme).`, r`Zn + 2 H₃O⁺ → Zn²⁺ + H₂ + 2 H₂O.`],
+        check: { options: ['H₂ ; Zn + 2 H₃O⁺ → Zn²⁺ + H₂ + 2 H₂O', 'O₂ ; Zn + H₃O⁺ → Zn⁺ + O₂', 'Cl₂ ; Zn + 2 Cl⁻ → ZnCl₂', 'CO₂ ; Zn + 2 H₃O⁺ → Zn²⁺ + CO₂'], correct: 0 },
+      },
+      {
+        ask: r`Que se passe-t-il avec le cuivre ?`,
+        steps: [r`Le cuivre n’est pas attaqué par l’acide chlorhydrique dilué.`, r`Aucune réaction, aucun dégagement gazeux.`],
+        check: { options: ['Rien : il n’est pas attaqué', 'Il se dégage du dihydrogène', 'La solution devient bleue', 'Il se forme un dépôt rouge'], correct: 0 },
+      },
+      {
+        ask: r`Écris l’équation de la dissolution du chlorure d’hydrogène gazeux HCl dans l’eau.`,
+        steps: [r`HCl cède un proton H⁺ à une molécule d’eau.`, r`HCl + H₂O → H₃O⁺ + Cl⁻ : c’est l’acide chlorhydrique.`],
+        check: { options: ['HCl + H₂O → H₃O⁺ + Cl⁻', 'HCl + H₂O → H₂ + HClO', 'HCl → H + Cl', 'HCl + H₂O → OH⁻ + H₂Cl⁺'], correct: 0 },
+      },
+    ],
+  },
+
+  [`${C10}_p2_definition_ph_echelle_dilution`]: {
+    id: `${C10}_p2_definition_ph_echelle_dilution_devoir`,
+    statement: r`À $25$ °C : $\text{pH}=-\log[\text{H}_3\text{O}^+]$ et $[\text{H}_3\text{O}^+]\times[\text{OH}^-]=10^{-14}$. Une solution S₁ a $[\text{H}_3\text{O}^+]=10^{-5}$ mol/L. Une solution de soude S₂ a $[\text{OH}^-]=10^{-3}$ mol/L. Une solution d’acide chlorhydrique S₃ a un pH égal à $3$.`,
+    questions: [
+      {
+        ask: r`Quel est le pH de S₁ ? Quelle est sa nature ?`,
+        steps: [r`$\text{pH}=-\log 10^{-5}=5$.`, r`$5<7$ : S₁ est acide.`],
+        check: { options: ['pH = 5 ; acide', 'pH = 5 ; basique', 'pH = 9 ; basique', 'pH = −5 ; acide'], correct: 0 },
+      },
+      {
+        ask: r`Calcule $[\text{OH}^-]$ dans S₁.`,
+        steps: [r`$[\text{OH}^-]=\dfrac{10^{-14}}{10^{-5}}$.`, r`$[\text{OH}^-]=10^{-9}$ mol/L.`],
+        check: { options: [r`$10^{-9}$ mol/L`, r`$10^{-5}$ mol/L`, r`$10^{9}$ mol/L`, r`$10^{-19}$ mol/L`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $[\text{H}_3\text{O}^+]$ et le pH de S₂.`,
+        steps: [r`$[\text{H}_3\text{O}^+]=\dfrac{10^{-14}}{10^{-3}}=10^{-11}$ mol/L.`, r`$\text{pH}=11$ : la solution est basique.`],
+        check: { options: [r`$10^{-11}$ mol/L ; pH $=11$`, r`$10^{-3}$ mol/L ; pH $=3$`, r`$10^{-11}$ mol/L ; pH $=3$`, r`$10^{-17}$ mol/L ; pH $=17$`], correct: 0 },
+      },
+      {
+        ask: r`On dilue S₃ $100$ fois. Quel est le nouveau pH ?`,
+        steps: [r`$[\text{H}_3\text{O}^+]$ passe de $10^{-3}$ à $10^{-3}\div 100=10^{-5}$ mol/L.`, r`Le pH passe de $3$ à $5$ : il se rapproche de $7$ sans le dépasser.`],
+        check: { options: ['5', '1', '300', '7'], correct: 0 },
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // Physique, leçon 10 : Dipôle actif, point de fonctionnement (2nde C)
+  // ---------------------------------------------------------------------------
+  [`${P10}_p1_caracteristique_pile_fem_resistance_interne`]: {
+    id: `${P10}_p1_caracteristique_pile_fem_resistance_interne_devoir`,
+    statement: r`1) Une pile a une f.é.m. $E=6{,}0$ V et une résistance interne $r=1{,}5$ Ω ; elle débite $I=0{,}40$ A. 2) La caractéristique d’un générateur a pour équation $U_{PN}=9-0{,}5\,I$ (unités SI). 3) Une batterie a une tension à vide de $12{,}6$ V ; quand elle débite $8{,}0$ A, sa tension vaut $12{,}0$ V.`,
+    questions: [
+      {
+        ask: r`Calcule la tension aux bornes de la pile.`,
+        steps: [r`$U_{PN}=E-r\,I=6{,}0-1{,}5\times 0{,}40$.`, r`$U_{PN}=6{,}0-0{,}60=5{,}4$ V.`],
+        check: { options: [r`$5{,}4$ V`, r`$6{,}6$ V`, r`$6{,}0$ V`, r`$3{,}6$ V`], correct: 0 },
+      },
+      {
+        ask: r`Calcule l’intensité de court-circuit de cette pile.`,
+        steps: [r`En court-circuit, $U_{PN}=0$, donc $E=r\,I_{cc}$.`, r`$I_{cc}=\dfrac{E}{r}=\dfrac{6{,}0}{1{,}5}=4{,}0$ A.`],
+        check: { options: [r`$4{,}0$ A`, r`$9{,}0$ A`, r`$0{,}25$ A`, r`$15$ A`], correct: 0 },
+      },
+      {
+        ask: r`Donne la f.é.m. et la résistance interne du générateur de la question 2.`,
+        steps: [r`Par identification avec $U_{PN}=E-r\,I$ :`, r`$E=9$ V et $r=0{,}5$ Ω.`],
+        check: { options: [r`$E=9$ V ; $r=0{,}5$ Ω`, r`$E=0{,}5$ V ; $r=9$ Ω`, r`$E=9$ V ; $r=-0{,}5$ Ω`, r`$E=4{,}5$ V ; $r=0{,}5$ Ω`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la résistance interne de la batterie.`,
+        steps: [r`La tension à vide est la f.é.m. : $E=12{,}6$ V.`, r`$r=\dfrac{E-U}{I}=\dfrac{12{,}6-12{,}0}{8{,}0}=0{,}075$ Ω.`],
+        check: { options: [r`$0{,}075$ Ω`, r`$1{,}5$ Ω`, r`$0{,}6$ Ω`, r`$13{,}3$ Ω`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${P10}_p2_point_fonctionnement_loi_de_pouillet`]: {
+    id: `${P10}_p2_point_fonctionnement_loi_de_pouillet_devoir`,
+    statement: r`1) Une pile ($E=6{,}0$ V, $r=2{,}0$ Ω) alimente un résistor $R=10$ Ω. 2) Deux piles identiques ($E=4{,}5$ V, $r=1{,}0$ Ω chacune), montées en série dans le même sens, alimentent un résistor de $7{,}0$ Ω.`,
+    questions: [
+      {
+        ask: r`Calcule l’intensité du courant dans le circuit 1.`,
+        steps: [r`Loi de Pouillet : $I=\dfrac{E}{R+r}=\dfrac{6{,}0}{10+2{,}0}$.`, r`$I=0{,}50$ A.`],
+        check: { options: [r`$0{,}50$ A`, r`$0{,}60$ A`, r`$3{,}0$ A`, r`$0{,}75$ A`], correct: 0 },
+      },
+      {
+        ask: r`Quelles sont les coordonnées du point de fonctionnement du circuit 1 ?`,
+        steps: [r`$U_F=E-r\,I_F=6{,}0-2{,}0\times 0{,}50=5{,}0$ V (on vérifie : $R\,I_F=10\times 0{,}50=5{,}0$ V).`, r`Point de fonctionnement : $(I_F\,;U_F)=(0{,}50$ A $;5{,}0$ V$)$.`],
+        check: { options: [r`$(0{,}50$ A $;5{,}0$ V$)$`, r`$(0{,}50$ A $;6{,}0$ V$)$`, r`$(0{,}60$ A $;6{,}0$ V$)$`, r`$(3{,}0$ A $;0$ V$)$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule l’intensité dans le circuit 2.`,
+        steps: [r`En série concordante, les f.é.m. et les résistances internes s’additionnent : $9{,}0$ V et $2{,}0$ Ω.`, r`$I=\dfrac{9{,}0}{7{,}0+2{,}0}=1{,}0$ A.`],
+        check: { options: [r`$1{,}0$ A`, r`$0{,}50$ A`, r`$0{,}56$ A`, r`$1{,}3$ A`], correct: 0 },
+      },
+      {
+        ask: r`Dans le circuit 1, on remplace $R$ par une résistance plus grande. Comment évoluent $I_F$ et $U_F$ ?`,
+        steps: [r`$I=\dfrac{E}{R+r}$ diminue quand $R$ augmente.`, r`$U_F=E-r\,I_F$ augmente et se rapproche de $E$.`],
+        check: { options: [r`$I_F$ diminue, $U_F$ augmente`, r`$I_F$ augmente, $U_F$ diminue`, r`Les deux augmentent`, r`Rien ne change`], correct: 0 },
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------------------
+  // Chimie, leçon 11 : Réaction acido-basique. Dosage (2nde C)
+  // ---------------------------------------------------------------------------
+  [`${C11}_p1_caracteristiques_reaction_bilan`]: {
+    id: `${C11}_p1_caracteristiques_reaction_bilan_devoir`,
+    statement: r`On mélange $V_A=15$ mL d’acide chlorhydrique de concentration $C_A=0{,}20$ mol/L et $V_B=20$ mL de soude de concentration $C_B=0{,}10$ mol/L, en présence de quelques gouttes de BBT.`,
+    questions: [
+      {
+        ask: r`Quelles sont les caractéristiques de cette réaction ? Écris son équation-bilan.`,
+        steps: [r`La réaction est rapide, totale et exothermique (la température s’élève).`, r`H₃O⁺ + OH⁻ → 2 H₂O (Na⁺ et Cl⁻ sont spectateurs).`],
+        check: { options: ['Rapide, totale, exothermique ; H₃O⁺ + OH⁻ → 2 H₂O', 'Lente, limitée, endothermique ; H₃O⁺ + OH⁻ → 2 H₂O', 'Rapide, totale, exothermique ; Na⁺ + Cl⁻ → NaCl', 'Rapide, limitée, athermique ; H⁺ + OH⁻ → H₂O₂'], correct: 0 },
+      },
+      {
+        ask: r`Calcule les quantités initiales d’ions H₃O⁺ et OH⁻.`,
+        steps: [r`$n(\text{H}_3\text{O}^+)=C_A\,V_A=0{,}20\times 0{,}015=3{,}0\times 10^{-3}$ mol.`, r`$n(\text{OH}^-)=C_B\,V_B=0{,}10\times 0{,}020=2{,}0\times 10^{-3}$ mol.`],
+        check: { options: [r`$3{,}0\times 10^{-3}$ et $2{,}0\times 10^{-3}$ mol`, r`$3{,}0$ et $2{,}0$ mol`, r`$2{,}0\times 10^{-3}$ et $3{,}0\times 10^{-3}$ mol`, r`$1{,}3\times 10^{-2}$ et $2{,}0\times 10^{-3}$ mol`], correct: 0 },
+      },
+      {
+        ask: r`Quel ion est en excès, de combien ? Quelle est la couleur du BBT ?`,
+        steps: [r`Les ions réagissent mole à mole : il reste $3{,}0\times 10^{-3}-2{,}0\times 10^{-3}=1{,}0\times 10^{-3}$ mol de H₃O⁺.`, r`Le mélange final est acide : le BBT est jaune.`],
+        check: { options: [r`H₃O⁺, $1{,}0\times 10^{-3}$ mol ; jaune`, r`OH⁻, $1{,}0\times 10^{-3}$ mol ; bleu`, r`Aucun ; vert`, r`H₃O⁺, $5{,}0\times 10^{-3}$ mol ; jaune`], correct: 0 },
+      },
+      {
+        ask: r`On refait le mélange en proportions exactes, puis on évapore l’eau. Que recueille-t-on ?`,
+        steps: [r`À la neutralisation exacte, il ne reste en solution que les ions Na⁺ et Cl⁻.`, r`Après évaporation, on recueille des cristaux de chlorure de sodium NaCl.`],
+        check: { options: ['Du chlorure de sodium', 'De la soude', 'Rien', 'Du chlorure d’hydrogène'], correct: 0 },
+      },
+    ],
+  },
+
+  [`${C11}_p2_dosage_principe_equivalence_calculs`]: {
+    id: `${C11}_p2_dosage_principe_equivalence_calculs_devoir`,
+    statement: r`On dose $V_A=25$ mL d’une solution d’acide chlorhydrique de concentration inconnue $C_A$ par une solution de soude de concentration $C_B=0{,}080$ mol/L, en présence de BBT. Le virage se produit pour $V_{BE}=12{,}5$ mL. Dans un second dosage, on veut doser $20$ mL d’acide de concentration $0{,}050$ mol/L par une soude à $0{,}10$ mol/L.`,
+    questions: [
+      {
+        ask: r`Définis l’équivalence de ce dosage.`,
+        steps: [r`À l’équivalence, les réactifs ont été mélangés dans les proportions de l’équation.`, r`$n(\text{OH}^-)_{\text{versé}}=n(\text{H}_3\text{O}^+)_{\text{initial}}$, soit $C_A\,V_A=C_B\,V_{BE}$.`],
+        check: { options: [r`$n(\text{OH}^-)$ versé $=n(\text{H}_3\text{O}^+)$ initial`, r`Le volume de soude égale le volume d’acide`, r`Le pH vaut $0$`, r`Toute la soude de la burette est versée`], correct: 0 },
+      },
+      {
+        ask: r`Quel changement de couleur signale l’équivalence ? Où place-t-on la soude ?`,
+        steps: [r`La solution titrante (soude, de concentration connue) est dans la burette.`, r`Le BBT passe du jaune (acide) au vert à l’équivalence.`],
+        check: { options: ['Jaune → vert ; soude dans la burette', 'Bleu → jaune ; soude dans le bécher', 'Incolore → rose ; soude dans le bécher', 'Vert → bleu ; acide dans la burette'], correct: 0 },
+      },
+      {
+        ask: r`Calcule la concentration $C_A$ de l’acide.`,
+        steps: [r`$C_A=\dfrac{C_B\,V_{BE}}{V_A}=\dfrac{0{,}080\times 12{,}5}{25}$.`, r`$C_A=0{,}040$ mol/L.`],
+        check: { options: [r`$0{,}040$ mol/L`, r`$0{,}16$ mol/L`, r`$0{,}080$ mol/L`, r`$0{,}40$ mol/L`], correct: 0 },
+      },
+      {
+        ask: r`Quel volume de soude faudra-t-il verser dans le second dosage pour atteindre l’équivalence ?`,
+        steps: [r`$V_{BE}=\dfrac{C_A\,V_A}{C_B}=\dfrac{0{,}050\times 20}{0{,}10}$.`, r`$V_{BE}=10$ mL.`],
+        check: { options: [r`$10$ mL`, r`$40$ mL`, r`$20$ mL`, r`$1{,}0$ mL`], correct: 0 },
       },
     ],
   },
