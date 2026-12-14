@@ -8,6 +8,26 @@ import { Maximize2 } from 'lucide-react';
 import { enterSessionFullscreen, isFullscreenSupported, isInFullscreen } from '../../lib/fullscreen';
 import { CANDLE_EVENT, getCandleSnapshot, type CandleSnapshot } from '../../lib/candle';
 import { CandleIcon } from '../v2/CandleIcon';
+import { KonanMascot, type KonanMascotPose } from '../../components/common/KonanMascot';
+
+/**
+ * KONAN parle (fondateur 2026-12-14 : « c'est lui qui explique les leçons ») : le personnage à gauche,
+ * sa phrase dans une bulle dont la pointe va vers lui. La pose change selon le moment (explique, réfléchit, bien joué…).
+ */
+export const KonanSays: React.FC<{ pose: KonanMascotPose; size?: number; children: React.ReactNode; className?: string }> = ({ pose, size = 78, children, className = '' }) => (
+  <div className={`flex items-end gap-2 ${className}`}>
+    <span className="shrink-0 -mb-1">
+      <KonanMascot pose={pose} size={size} />
+    </span>
+    <div className="relative mb-3 min-w-0 flex-1 rounded-2xl border-2 border-slate-200 bg-white px-4 py-3 shadow-[0_4px_14px_rgba(37,99,235,0.08)] dark:border-white/10 dark:bg-slate-900">
+      <span
+        aria-hidden="true"
+        className="absolute -left-[9px] bottom-4 h-4 w-4 rotate-45 border-b-2 border-l-2 border-slate-200 bg-white dark:border-white/10 dark:bg-slate-900"
+      />
+      <div className="relative">{children}</div>
+    </div>
+  </div>
+);
 
 /** Barre d'avancement de la leçon : épaisse, arrondie, reflet clair, avance en douceur. */
 export const LessonProgressBar: React.FC<{ done: number; total: number; tone?: 'blue' | 'orange' }> = ({ done, total, tone = 'blue' }) => {

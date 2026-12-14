@@ -74,7 +74,8 @@ import { pullLearning, startLearningSync } from '../../lib/curriculum/learningCl
 import { MathRenderer, VisualSchemaRenderer, SmartKeyFormulaBox } from '../../components/common/MathRenderer';
 import { MatchPairsExercise } from './MatchPairsExercise';
 import { ChapterTransitionScreen } from './ChapterTransitionScreen';
-import { FullscreenReturnIcon, LessonFlame, LessonProgressBar, LessonStreakLine } from './lessonUi';
+import { FullscreenReturnIcon, KonanSays, LessonFlame, LessonProgressBar, LessonStreakLine } from './lessonUi';
+import { KonanMascot } from '../../components/common/KonanMascot';
 
 export interface InteractiveTutorViewProps {
   userId: string;
@@ -1937,6 +1938,8 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
       <div className="k-stagger max-w-2xl mx-auto py-6 sm:py-10 px-4 space-y-5">
         {/* Design « aube » (lot 2, 2026-12-14) : bilan clair (la flamme s'est déjà allumée à la fin de la leçon) */}
         <div className="space-y-2 text-center pt-2">
+          {/* KONAN (fondateur 2026-12-14) : bras en l'air pour la fin de la séance */}
+          <div className="flex justify-center"><KonanMascot pose={mistakeCount === 0 ? 'jump' : 'done'} size={128} /></div>
           <LessonStreakLine uid={userId} />
           <p className="flex items-center justify-center gap-1.5 text-[12px] font-black uppercase tracking-[0.09em] text-emerald-700 dark:text-emerald-300">
             <Check className="w-4 h-4" aria-hidden="true" />
@@ -2113,15 +2116,21 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
           <p className="k-label">
             Leçon {currentItem.pointIndexInChapter + 1} sur {currentItem.totalPointsInChapter}
           </p>
-          {currentItem.isReview && (
-            <p className="text-[13.5px] font-medium text-slate-700 dark:text-slate-300">
-              Révision : tu as déjà vu cette leçon. Je la remets pour que tu la retiennes (en priorité celles où tu as fait des erreurs).
-            </p>
-          )}
           <h1 className="font-display text-[27px] sm:text-[32px] font-black text-slate-900 dark:text-white tracking-tight leading-[1.12]">
             <MathRenderer text={currentPoint.title} />
           </h1>
         </div>
+
+        {/* KONAN accueille l'élève : c'est lui qui explique la leçon (fondateur 2026-12-14) */}
+        <KonanSays pose={activeItemIndex === 0 && !currentItem.isReview ? 'wave' : 'explain'} size={92}>
+          <p className="text-[15px] font-semibold leading-snug text-slate-900 dark:text-white">
+            {currentItem.isReview
+              ? 'Révision : tu as déjà vu cette leçon. Je la remets pour que tu la retiennes (en priorité celles où tu as fait des erreurs).'
+              : activeItemIndex === 0
+                ? 'Salut ! Je t’explique cette leçon étape par étape : tu lis la fiche, puis tu réponds à ma question.'
+                : 'Leçon suivante ! Même méthode : une fiche, puis une question.'}
+          </p>
+        </KonanSays>
 
         {/* Méthode de la séance, expliquée en une ligne */}
         {isActiveRecall && (
@@ -2323,7 +2332,15 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
           <div className={`k-card p-4 sm:p-6 space-y-4 ${
             activeCourseSlice.stepKind === 'piege' ? '!bg-orange-50 !border-orange-300 dark:!bg-orange-950/30 dark:!border-orange-800/70' : ''
           }`}>
-            <div className="space-y-1.5 min-w-0">
+            {/* KONAN explique la fiche (fondateur 2026-12-14) : sa pose suit le type d'étape */}
+            <div className="flex items-end gap-3">
+            <span className="shrink-0 -mb-1 -ml-1">
+              <KonanMascot
+                pose={retrievalMode ? 'explain' : activeCourseSlice.stepKind === 'exemple' ? 'encourage' : activeCourseSlice.stepKind === 'piege' ? 'whoa' : 'explain'}
+                size={60}
+              />
+            </span>
+            <div className="space-y-1.5 min-w-0 flex-1">
               <p className={`inline-flex rounded-full px-2.5 py-1 text-[11.5px] font-black uppercase tracking-[0.08em] ${
                 activeCourseSlice.stepKind === 'piege'
                   ? 'bg-orange-100 text-orange-800 dark:bg-orange-500/20 dark:text-orange-200'
@@ -2338,6 +2355,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                   {phase !== 'warmup' && phase !== 'recall' ? `${activeStepIndex + 1}. ` : ''}<MathRenderer text={activeCourseSlice.stepTitle} />
                 </h2>
               )}
+            </div>
             </div>
 
             {/* Contenu structuré avec le code couleur pédagogique Bleu / Violet (Liaison 1-pour-1 avec le QCM) */}
@@ -2430,9 +2448,12 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
               )}
             </div>
 
-            <p className="text-[17px] leading-relaxed font-semibold text-slate-900 dark:text-white">
-              {isFillWords ? 'Complète la phrase avec le bon mot.' : <MathRenderer text={activeExercise.prompt} />}
-            </p>
+            {/* KONAN pose la question (avant : l'ancien cube) ; il réagit quand l'élève a répondu */}
+            <KonanSays pose={!isAnswerChecked ? 'notes' : isAnswerCorrect ? 'done' : 'encourage'} size={76}>
+              <p className="text-[17px] leading-relaxed font-semibold text-slate-900 dark:text-white">
+                {isFillWords ? 'Complète la phrase avec le bon mot.' : <MathRenderer text={activeExercise.prompt} />}
+              </p>
+            </KonanSays>
 
             {/* Phrase à compléter : le mot choisi se place dans le trou ; les mots proposés en étiquettes */}
             {isFillWords && (() => {
@@ -2696,7 +2717,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
       })()}
 
       {phase === 'point_celebration' && currentItem && (() => {
-        // KONAN sérieux (2026-12-12) : un bilan net, sans confettis ni mascotte ; les chiffres restent honnêtes
+        // Bilan net, sans confettis ; les chiffres restent honnêtes. KONAN (dessiné, 2026-12-14) félicite en une phrase.
         const missedCount = new Set(missedIndices).size;
         const firstTry = pointExercises.length - missedCount;
         const remainingInChapter = currentItem.totalPointsInChapter - (currentItem.pointIndexInChapter + 1);
@@ -2720,6 +2741,15 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                   : `Il reste ${remainingInChapter} leçon${remainingInChapter > 1 ? 's' : ''} dans le chapitre « ${currentItem.chapterTitle} ».`}
               </p>
             </div>
+
+            {/* KONAN félicite (fondateur 2026-12-14 : il est là souvent) */}
+            <KonanSays pose={missedCount === 0 ? 'jump' : 'done'} size={84}>
+              <p className="text-[15px] font-semibold leading-snug text-slate-900 dark:text-white">
+                {missedCount === 0
+                  ? 'Sans faute ! Tu as bien compris cette leçon.'
+                  : 'Bien joué, leçon validée ! Tu as corrigé tes erreurs en cours de route.'}
+              </p>
+            </KonanSays>
 
             {pointExercises.length > 0 && (
               <dl className="grid grid-cols-3 gap-2.5 text-center">

@@ -12,7 +12,7 @@
  * des phrases qui changent à chaque fois, jamais de moquerie ni d'insulte.
  */
 import React, { useCallback, useEffect, useRef, useState } from 'react';
-import { type KonanMascotPose } from '../../components/common/KonanMascot';
+import { KonanMascot, type KonanMascotPose } from '../../components/common/KonanMascot';
 
 export type CoachKind = 'idle' | 'idle_long' | 'random' | 'struggle' | 'streak' | 'back' | 'here';
 
@@ -200,7 +200,7 @@ export function useKonanCoach(active: boolean) {
   return { message, dismiss, imHere, questionShown, answered, markActivity, isIdle };
 }
 
-/** Message discret en bas de l'écran (inactivité, réponses au hasard…), sans mascotte ni animation. */
+/** Message discret en bas de l'écran (inactivité, réponses au hasard…), dit par KONAN (fondateur 2026-12-14). */
 export const KonanCoachBubble: React.FC<{ message: CoachMessage | null; onDismiss: () => void; onAction: () => void }> = ({ message, onDismiss, onAction }) => {
   if (!message) return null;
   return (
@@ -210,9 +210,10 @@ export const KonanCoachBubble: React.FC<{ message: CoachMessage | null; onDismis
     >
       <div
         role="status"
-        className="pointer-events-auto w-full max-w-md flex items-start gap-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 shadow-lg px-4 py-3"
+        className="pointer-events-auto w-full max-w-md flex items-start gap-3 rounded-2xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 shadow-lg px-3 py-3"
         onClick={(e) => { if ((e.target as HTMLElement).closest('button')) return; onDismiss(); }}
       >
+        <span className="shrink-0 self-end -mb-1"><KonanMascot pose={message.pose} size={52} /></span>
         <div className="flex-1 min-w-0 space-y-2">
           <p className="text-[14px] font-medium text-slate-900 dark:text-white leading-snug">{message.text}</p>
           {message.action && (
