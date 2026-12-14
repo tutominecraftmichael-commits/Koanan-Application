@@ -16,6 +16,8 @@ const D7 = 'premiere_d_maths_geometrie_l07_barycentre';
 const D8 = 'premiere_d_maths_numerique_l08_extension_limite';
 const D9 = 'premiere_d_maths_numerique_l09_etude_representation_fonction';
 const D10 = 'premiere_d_maths_geometrie_l10_angles_orientes';
+const D11 = 'premiere_d_maths_numerique_l11_systemes_equations_lineaires';
+const D12 = 'premiere_d_maths_numerique_l12_suites_numeriques';
 /** Texte brut : les « \ » du LaTeX s'écrivent une seule fois. */
 const r = String.raw;
 
@@ -1909,6 +1911,390 @@ export const DEVOIRS_1D: Record<string, DevoirExercise> = {
         ask: r`Résous $\sin x\geq\dfrac{\sqrt{2}}{2}$ dans $[0 ; 2\pi]$.`,
         steps: [r`Les points d’ordonnée $\dfrac{\sqrt{2}}{2}$ sont les images de $\dfrac{\pi}{4}$ et $\dfrac{3\pi}{4}$.`, r`Ordonnée supérieure ou égale, bornes incluses : $S=\left[\dfrac{\pi}{4} ; \dfrac{3\pi}{4}\right]$.`],
         check: { options: [r`$\left[\dfrac{\pi}{4} ; \dfrac{3\pi}{4}\right]$`, r`$\left]\dfrac{\pi}{4} ; \dfrac{3\pi}{4}\right[$`, r`$\left[0 ; \dfrac{\pi}{4}\right]$`, r`$\left[\dfrac{3\pi}{4} ; 2\pi\right]$`], correct: 0 },
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // 1re D — Leçon 11 : Systèmes d’équations linéaires dans R2 et R3
+  // ===========================================================================
+  [`${D11}_p01`]: {
+    id: `${D11}_p01_devoir`,
+    statement: r`On considère le système $(S_1)$ formé de $4x-3y=2$ et de $2x+5y=7$, et le système $(S_2)$ formé de $2x-6y=3$ et de $-x+3y=1$.`,
+    questions: [
+      {
+        ask: r`Calcule le déterminant de $(S_1)$.`,
+        steps: [r`Déterminant $ab^\prime-a^\prime b$ avec $a=4$, $b=-3$, $a^\prime=2$, $b^\prime=5$.`, r`$4\times 5-2\times(-3)=20+6=26$.`],
+        check: { options: [r`$26$`, r`$14$`, r`$-26$`, r`$23$`], correct: 0 },
+      },
+      {
+        ask: r`Combien de solutions $(S_1)$ admet-il ?`,
+        steps: [r`Son déterminant vaut $26\neq 0$.`, r`Il admet un unique couple solution.`],
+        check: { options: [r`Une seule`, r`Aucune`, r`Une infinité`, r`Deux`], correct: 0 },
+      },
+      {
+        ask: r`Calcule le déterminant de $(S_2)$.`,
+        steps: [r`$a=2$, $b=-6$, $a^\prime=-1$, $b^\prime=3$.`, r`$2\times 3-(-1)\times(-6)=6-6=0$.`],
+        check: { options: [r`$0$`, r`$12$`, r`$-12$`, r`$6$`], correct: 0 },
+      },
+      {
+        ask: r`Le couple $\left(\dfrac{3}{2} ; 0\right)$ vérifie la première équation de $(S_2)$. Combien de solutions $(S_2)$ admet-il ?`,
+        steps: [r`Dans la deuxième : $-\dfrac{3}{2}+0=-\dfrac{3}{2}\neq 1$ ; le couple ne la vérifie pas.`, r`Déterminant nul et équations non équivalentes : aucune solution (en multipliant la deuxième par $-2$, on obtient $2x-6y=-2$, incompatible avec $2x-6y=3$).`],
+        check: { options: [r`Aucune`, r`Une seule`, r`Une infinité`, r`Le couple $\left(\dfrac{3}{2} ; 0\right)$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D11}_p02`]: {
+    id: `${D11}_p02_devoir`,
+    statement: r`On résout le système formé de $3x+2y=7$ et de $x-y=4$.`,
+    questions: [
+      {
+        ask: r`Pour la substitution, quelle expression de $x$ tire-t-on de la deuxième équation ?`,
+        steps: [r`$x-y=4$.`, r`On ajoute $y$ aux deux membres : $x=y+4$.`],
+        check: { options: [r`$x=y+4$`, r`$x=4-y$`, r`$x=\dfrac{7-2y}{3}$`, r`$x=y-4$`], correct: 0 },
+      },
+      {
+        ask: r`En remplaçant dans la première équation, que vaut $y$ ?`,
+        steps: [r`$3(y+4)+2y=7$ donne $5y+12=7$.`, r`$5y=-5$, donc $y=-1$.`],
+        check: { options: [r`$-1$`, r`$1$`, r`$\dfrac{19}{5}$`, r`$-5$`], correct: 0 },
+      },
+      {
+        ask: r`Avec la méthode des déterminants, calcule $D_x$.`,
+        steps: [r`On remplace la colonne des coefficients de $x$ par les seconds membres : $D_x=7\times(-1)-4\times 2$.`, r`$D_x=-7-8=-15$ (et $D=3\times(-1)-1\times 2=-5$).`],
+        check: { options: [r`$-15$`, r`$1$`, r`$-5$`, r`$15$`], correct: 0 },
+      },
+      {
+        ask: r`Quel est le couple solution du système ?`,
+        steps: [r`$x=\dfrac{D_x}{D}=\dfrac{-15}{-5}=3$ et $y=-1$.`, r`Vérification : $9-2=7$ et $3-(-1)=4$.`],
+        check: { options: [r`$(3 ; -1)$`, r`$(-1 ; 3)$`, r`$(5 ; 1)$`, r`$(3 ; 1)$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D11}_p03`]: {
+    id: `${D11}_p03_devoir`,
+    statement: r`Dans un repère orthonormé, on étudie graphiquement trois systèmes : $(S_1)$ formé de $x+y-1=0$ et de $x-y+5=0$ ; $(S_2)$ formé de $2x+y=1$ et de $4x+2y=5$ ; $(S_3)$ formé de $x-2y=3$ et de $-2x+4y=-6$.`,
+    questions: [
+      {
+        ask: r`Les droites de $(S_1)$ se coupent en un point. Quelles sont ses coordonnées ?`,
+        steps: [r`En ajoutant les deux équations : $2x+4=0$, soit $x=-2$.`, r`Puis $y=1-x=3$ : le point est $(-2 ; 3)$.`],
+        check: { options: [r`$(-2 ; 3)$`, r`$(3 ; -2)$`, r`$(2 ; -1)$`, r`$(-3 ; 2)$`], correct: 0 },
+      },
+      {
+        ask: r`Quel est alors l’ensemble des solutions de $(S_1)$ ?`,
+        steps: [r`Droites sécantes : un seul point commun.`, r`La solution est le couple $(-2 ; 3)$, abscisse d’abord.`],
+        check: { options: [r`$\{(-2 ; 3)\}$`, r`$\{(3 ; -2)\}$`, r`L’ensemble vide`, r`Une infinité de couples`], correct: 0 },
+      },
+      {
+        ask: r`Comment sont les droites de $(S_2)$, et combien de solutions a-t-il ?`,
+        steps: [r`Déterminant $2\times 2-4\times 1=0$ ; la deuxième équation équivaut à $2x+y=2{,}5$.`, r`Droites parallèles distinctes : aucune solution.`],
+        check: { options: [r`Parallèles distinctes ; aucune`, r`Confondues ; une infinité`, r`Sécantes ; une seule`, r`Perpendiculaires ; une seule`], correct: 0 },
+      },
+      {
+        ask: r`Comment sont les droites de $(S_3)$, et combien de solutions a-t-il ?`,
+        steps: [r`La deuxième équation est la première multipliée par $-2$.`, r`Droites confondues : une infinité de solutions.`],
+        check: { options: [r`Confondues ; une infinité`, r`Parallèles distinctes ; aucune`, r`Sécantes ; une seule`, r`Sécantes ; deux`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D11}_p04`]: {
+    id: `${D11}_p04_devoir`,
+    statement: r`On résout dans $\mathbb{R}^3$ le système triangulaire formé de $2x+y-z=3$, de $3y+2z=5$ et de $4z=-8$.`,
+    questions: [
+      {
+        ask: r`Quelle inconnue calcule-t-on en premier ?`,
+        steps: [r`La dernière équation ne contient que $z$.`, r`On commence par $z$, puis on remonte.`],
+        check: { options: [r`$z$`, r`$x$`, r`$y$`, r`Les trois en même temps`], correct: 0 },
+      },
+      {
+        ask: r`Que vaut $z$ ?`,
+        steps: [r`$4z=-8$.`, r`$z=-2$.`],
+        check: { options: [r`$-2$`, r`$2$`, r`$-12$`, r`$-\dfrac{1}{2}$`], correct: 0 },
+      },
+      {
+        ask: r`Que vaut $y$ ?`,
+        steps: [r`$3y+2\times(-2)=5$, soit $3y-4=5$.`, r`$3y=9$, donc $y=3$.`],
+        check: { options: [r`$3$`, r`$\dfrac{1}{3}$`, r`$-3$`, r`$1$`], correct: 0 },
+      },
+      {
+        ask: r`Quel est le triplet solution ?`,
+        steps: [r`$2x+3-(-2)=3$ donne $2x+5=3$, soit $x=-1$.`, r`Le triplet $(x ; y ; z)$ est $(-1 ; 3 ; -2)$.`],
+        check: { options: [r`$(-1 ; 3 ; -2)$`, r`$(-2 ; 3 ; -1)$`, r`$(1 ; 3 ; -2)$`, r`$(-1 ; -2 ; 3)$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D11}_p05`]: {
+    id: `${D11}_p05_devoir`,
+    statement: r`On résout par substitution le système formé de $x+y+z=2$, de $2x-y+3z=9$ et de $x+2y-z=-3$. On pose $x=2-y-z$.`,
+    questions: [
+      {
+        ask: r`Que devient la deuxième équation ?`,
+        steps: [r`$2(2-y-z)-y+3z=9$ donne $4-3y+z=9$.`, r`Soit $-3y+z=5$.`],
+        check: { options: [r`$-3y+z=5$`, r`$-y+z=5$`, r`$-3y+5z=9$`, r`$3y+z=13$`], correct: 0 },
+      },
+      {
+        ask: r`Que devient la troisième équation ?`,
+        steps: [r`$(2-y-z)+2y-z=-3$ donne $2+y-2z=-3$.`, r`Soit $y-2z=-5$.`],
+        check: { options: [r`$y-2z=-5$`, r`$y-2z=-1$`, r`$3y-2z=-5$`, r`$y=-5$`], correct: 0 },
+      },
+      {
+        ask: r`Résous le système réduit formé de $-3y+z=5$ et de $y-2z=-5$.`,
+        steps: [r`$z=5+3y$, puis $y-2(5+3y)=-5$ donne $-5y-10=-5$.`, r`$y=-1$ et $z=5-3=2$.`],
+        check: { options: [r`$y=-1$ et $z=2$`, r`$y=1$ et $z=8$`, r`$y=-1$ et $z=-2$`, r`$y=2$ et $z=-1$`], correct: 0 },
+      },
+      {
+        ask: r`Quel est le triplet solution ?`,
+        steps: [r`$x=2-(-1)-2=1$.`, r`Vérification : $2+1+6=9$ et $1-2-2=-3$. Le triplet est $(1 ; -1 ; 2)$.`],
+        check: { options: [r`$(1 ; -1 ; 2)$`, r`$(2 ; -1 ; 1)$`, r`$(-1 ; 1 ; 2)$`, r`$(1 ; 2 ; -1)$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D11}_p06`]: {
+    id: `${D11}_p06_devoir`,
+    statement: r`On applique le pivot de Gauss au système formé de $x+y-z=0$ $(L_1)$, de $2x-y+z=6$ $(L_2)$ et de $3x+2y+2z=14$ $(L_3)$.`,
+    questions: [
+      {
+        ask: r`Quelle équation donne la combinaison $L_2-2L_1$ ?`,
+        steps: [r`$(2-2)x+(-1-2)y+(1+2)z=6-0$.`, r`$-3y+3z=6$, soit $-y+z=2$ après division par $3$.`],
+        check: { options: [r`$-3y+3z=6$`, r`$-3y-z=6$`, r`$y+3z=6$`, r`$-3y+3z=0$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle équation donne la combinaison $L_3-3L_1$ ?`,
+        steps: [r`$(3-3)x+(2-3)y+(2+3)z=14-0$.`, r`$-y+5z=14$.`],
+        check: { options: [r`$-y+5z=14$`, r`$-y-z=14$`, r`$5y+5z=14$`, r`$-y+5z=0$`], correct: 0 },
+      },
+      {
+        ask: r`En éliminant $y$ entre $-y+z=2$ et $-y+5z=14$, que vaut $z$ ?`,
+        steps: [r`La différence des deux équations donne $4z=12$.`, r`$z=3$.`],
+        check: { options: [r`$3$`, r`$4$`, r`$\dfrac{7}{3}$`, r`$-3$`], correct: 0 },
+      },
+      {
+        ask: r`Quel est le triplet solution ?`,
+        steps: [r`$-y+3=2$ donne $y=1$ ; puis $x+1-3=0$ donne $x=2$.`, r`Vérification dans $L_3$ : $6+2+6=14$. Le triplet est $(2 ; 1 ; 3)$.`],
+        check: { options: [r`$(2 ; 1 ; 3)$`, r`$(3 ; 1 ; 2)$`, r`$(1 ; 2 ; 3)$`, r`$(2 ; -1 ; 3)$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D11}_p07`]: {
+    id: `${D11}_p07_devoir`,
+    statement: r`Un éleveur a des poules et des chèvres : on compte $30$ têtes et $84$ pattes en tout. On note $x$ le nombre de poules et $y$ le nombre de chèvres. Par ailleurs, on cherche la parabole d’équation $y=ax^2+bx+c$ passant par $A(0 ; 2)$, $B(1 ; 5)$ et $C(-1 ; 3)$.`,
+    questions: [
+      {
+        ask: r`Quelle équation traduit le comptage des pattes ?`,
+        steps: [r`Une poule a $2$ pattes, une chèvre $4$.`, r`$2x+4y=84$.`],
+        check: { options: [r`$2x+4y=84$`, r`$4x+2y=84$`, r`$x+y=84$`, r`$2x+4y=30$`], correct: 0 },
+      },
+      {
+        ask: r`Combien l’éleveur a-t-il de chèvres ?`,
+        steps: [r`$x=30-y$, donc $2(30-y)+4y=84$, soit $60+2y=84$.`, r`$y=12$ chèvres (et $18$ poules).`],
+        check: { options: [r`$12$`, r`$18$`, r`$21$`, r`$6$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle équation donne le passage de la parabole par $A(0 ; 2)$ ?`,
+        steps: [r`On remplace $x$ par $0$ et $y$ par $2$.`, r`$a\times 0+b\times 0+c=2$, soit $c=2$.`],
+        check: { options: [r`$c=2$`, r`$a+b+c=2$`, r`$2a=0$`, r`$a-b+c=2$`], correct: 0 },
+      },
+      {
+        ask: r`Quels sont les coefficients de la parabole ?`,
+        steps: [r`$B$ donne $a+b+2=5$, soit $a+b=3$ ; $C$ donne $a-b+2=3$, soit $a-b=1$.`, r`$a=2$, $b=1$, $c=2$ : $y=2x^2+x+2$.`],
+        check: { options: [r`$a=2$, $b=1$, $c=2$`, r`$a=1$, $b=2$, $c=2$`, r`$a=2$, $b=-1$, $c=2$`, r`$a=3$, $b=0$, $c=2$`], correct: 0 },
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // 1re D — Leçon 12 : Suites numériques
+  // ===========================================================================
+  [`${D12}_p01`]: {
+    id: `${D12}_p01_devoir`,
+    statement: r`On considère la fonction $f$ définie sur $\mathbb{R}$ par $f(x)=x^3$, la fonction $u$ définie sur $\mathbb{N}$ par $u(n)=\dfrac{n}{n+2}$, et la suite $(U_n)$ de terme général $U_n=n^2-3n$, $n\in\mathbb{N}$.`,
+    questions: [
+      {
+        ask: r`Laquelle des fonctions $f$ et $u$ est une suite numérique ?`,
+        steps: [r`Une suite est une fonction de $\mathbb{N}$ vers $\mathbb{R}$.`, r`$u$ est définie sur $\mathbb{N}$ : c’est une suite ; $f$ est définie sur $\mathbb{R}$ : ce n’en est pas une.`],
+        check: { options: [r`$u$ seulement`, r`$f$ seulement`, r`Les deux`, r`Aucune`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $U_5$.`,
+        steps: [r`$U_5=5^2-3\times 5$.`, r`$U_5=25-15=10$.`],
+        check: { options: [r`$10$`, r`$40$`, r`$-10$`, r`$4$`], correct: 0 },
+      },
+      {
+        ask: r`Exprime $U_{n+1}$ en fonction de $n$.`,
+        steps: [r`$U_{n+1}=(n+1)^2-3(n+1)=n^2+2n+1-3n-3$.`, r`$U_{n+1}=n^2-n-2$.`],
+        check: { options: [r`$n^2-n-2$`, r`$n^2-3n+1$`, r`$n^2-n+4$`, r`$n^2+2n-2$`], correct: 0 },
+      },
+      {
+        ask: r`Pour quels entiers naturels $n$ a-t-on $U_n=0$ ?`,
+        steps: [r`$n^2-3n=n(n-3)=0$.`, r`$n=0$ ou $n=3$.`],
+        check: { options: [r`$n=0$ ou $n=3$`, r`$n=3$ seulement`, r`$n=0$ seulement`, r`Aucun`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D12}_p02`]: {
+    id: `${D12}_p02_devoir`,
+    statement: r`On considère la suite $(W_n)$ définie par $W_n=8-4\left(\dfrac{1}{2}\right)^n$, et la suite $(V_n)$ définie par $V_0=3$ et $V_{n+1}=3V_n-4$ pour tout $n\in\mathbb{N}$.`,
+    questions: [
+      {
+        ask: r`Calcule $W_0$.`,
+        steps: [r`$\left(\dfrac{1}{2}\right)^0=1$.`, r`$W_0=8-4=4$.`],
+        check: { options: [r`$4$`, r`$8$`, r`$6$`, r`$0$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $W_3$.`,
+        steps: [r`$\left(\dfrac{1}{2}\right)^3=\dfrac{1}{8}$, donc $W_3=8-\dfrac{4}{8}$.`, r`$W_3=8-\dfrac{1}{2}=\dfrac{15}{2}$.`],
+        check: { options: [r`$\dfrac{15}{2}$`, r`$\dfrac{13}{2}$`, r`$2$`, r`$\dfrac{31}{4}$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $V_1$.`,
+        steps: [r`$V_1=3V_0-4$.`, r`$V_1=9-4=5$.`],
+        check: { options: [r`$5$`, r`$9$`, r`$-1$`, r`$11$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $V_3$.`,
+        steps: [r`$V_2=3\times 5-4=11$.`, r`$V_3=3\times 11-4=29$.`],
+        check: { options: [r`$29$`, r`$11$`, r`$33$`, r`$23$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D12}_p03`]: {
+    id: `${D12}_p03_devoir`,
+    statement: r`On considère la suite $(U_n)$ définie par $U_n=3-2n$, et la suite $(T_n)$ définie par $T_0=6$ et $T_{n+1}=f(T_n)$ avec $f(x)=\dfrac{x}{2}+1$.`,
+    questions: [
+      {
+        ask: r`Calcule $U_2$.`,
+        steps: [r`$U_2=3-2\times 2$.`, r`$U_2=-1$.`],
+        check: { options: [r`$-1$`, r`$1$`, r`$-4$`, r`$7$`], correct: 0 },
+      },
+      {
+        ask: r`Sur quelle droite sont placés les points de coordonnées $(n ; U_n)$ ?`,
+        steps: [r`$U_n=g(n)$ avec $g(x)=-2x+3$.`, r`Les points sont sur la droite d’équation $y=-2x+3$.`],
+        check: { options: [r`$y=-2x+3$`, r`$y=3x-2$`, r`$y=x$`, r`$y=2x+3$`], correct: 0 },
+      },
+      {
+        ask: r`Pour représenter $(T_n)$, quelle droite auxiliaire trace-t-on avec la courbe de $f$ ?`,
+        steps: [r`On reporte chaque terme sur l’axe des abscisses grâce à la première bissectrice.`, r`C’est la droite d’équation $y=x$.`],
+        check: { options: [r`$y=x$`, r`$y=-x$`, r`$y=\dfrac{x}{2}+1$`, r`$x=0$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $T_2$.`,
+        steps: [r`$T_1=\dfrac{6}{2}+1=4$.`, r`$T_2=\dfrac{4}{2}+1=3$.`],
+        check: { options: [r`$3$`, r`$4$`, r`$2{,}5$`, r`$7$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D12}_p04`]: {
+    id: `${D12}_p04_devoir`,
+    statement: r`On considère la suite $(A_n)$ définie par $A_n=5n-7$ ; la suite arithmétique $(B_n)$ de raison $-3$ et de premier terme $B_0=10$ ; la suite arithmétique $(C_n)$ de premier terme $C_1=7$ et de raison $4$ ; enfin une suite arithmétique $(D_n)$ telle que $D_3=11$ et $D_8=31$.`,
+    questions: [
+      {
+        ask: r`Quelle est la raison de $(A_n)$ ?`,
+        steps: [r`$A_{n+1}=5(n+1)-7=A_n+5$.`, r`La raison est $5$ (et $A_0=-7$).`],
+        check: { options: [r`$5$`, r`$-7$`, r`$7$`, r`$-5$`], correct: 0 },
+      },
+      {
+        ask: r`Donne le terme général de $(B_n)$.`,
+        steps: [r`$B_n=B_0+nr$.`, r`$B_n=10-3n$.`],
+        check: { options: [r`$10-3n$`, r`$-3+10n$`, r`$10+3n$`, r`$13-3n$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $C_{15}$.`,
+        steps: [r`Le premier terme est $C_1$ : $C_{15}=C_1+(15-1)\times 4$.`, r`$C_{15}=7+56=63$.`],
+        check: { options: [r`$63$`, r`$67$`, r`$60$`, r`$59$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est la raison de $(D_n)$ ?`,
+        steps: [r`$D_8=D_3+(8-3)r$, soit $31=11+5r$.`, r`$5r=20$, donc $r=4$.`],
+        check: { options: [r`$4$`, r`$5$`, r`$20$`, r`$\dfrac{20}{11}$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D12}_p05`]: {
+    id: `${D12}_p05_devoir`,
+    statement: r`On calcule des sommes de termes consécutifs de suites arithmétiques. $(U_n)$ est la suite arithmétique de raison $3$ et de premier terme $U_0=1$.`,
+    questions: [
+      {
+        ask: r`Calcule $1+2+3+\ldots+150$.`,
+        steps: [r`$150$ termes, d’extrêmes $1$ et $150$.`, r`$150\times\dfrac{1+150}{2}=75\times 151=11\ 325$.`],
+        check: { options: [r`$11\ 325$`, r`$22\ 650$`, r`$11\ 250$`, r`$11\ 475$`], correct: 0 },
+      },
+      {
+        ask: r`Combien de termes comporte la somme $U_4+U_5+\ldots+U_{30}$ ?`,
+        steps: [r`De $U_k$ à $U_j$ : $j-k+1$ termes.`, r`$30-4+1=27$.`],
+        check: { options: [r`$27$`, r`$26$`, r`$30$`, r`$34$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $U_4+U_5+\ldots+U_{30}$.`,
+        steps: [r`$U_4=1+4\times 3=13$ et $U_{30}=1+30\times 3=91$.`, r`$27\times\dfrac{13+91}{2}=27\times 52=1\ 404$.`],
+        check: { options: [r`$1\ 404$`, r`$1\ 352$`, r`$2\ 808$`, r`$1\ 456$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $1+3+5+\ldots+39$.`,
+        steps: [r`Raison $2$ : $\dfrac{39-1}{2}+1=20$ termes.`, r`$20\times\dfrac{1+39}{2}=20\times 20=400$.`],
+        check: { options: [r`$400$`, r`$380$`, r`$420$`, r`$800$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D12}_p06`]: {
+    id: `${D12}_p06_devoir`,
+    statement: r`On considère la suite $(U_n)$ définie par $U_0=4$ et $U_{n+1}=-2U_n$ ; la suite $(V_n)$ définie par $V_n=7\times 3^n$ ; la suite géométrique $(W_n)$ de premier terme $W_1=5$ et de raison $2$ ; enfin une suite géométrique $(T_n)$ à termes positifs telle que $T_2=12$ et $T_4=108$.`,
+    questions: [
+      {
+        ask: r`Calcule $U_3$.`,
+        steps: [r`Suite géométrique de raison $-2$ : $U_3=(-2)^3\times U_0$.`, r`$U_3=-8\times 4=-32$.`],
+        check: { options: [r`$-32$`, r`$32$`, r`$-24$`, r`$-16$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est la raison de $(V_n)$ ?`,
+        steps: [r`$V_{n+1}=7\times 3^{n+1}=3\times 7\times 3^n$.`, r`$V_{n+1}=3V_n$ : la raison est $3$.`],
+        check: { options: [r`$3$`, r`$7$`, r`$21$`, r`$10$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $W_6$.`,
+        steps: [r`$W_n=W_1\times 2^{n-1}$, donc $W_6=5\times 2^5$.`, r`$W_6=5\times 32=160$.`],
+        check: { options: [r`$160$`, r`$320$`, r`$15$`, r`$80$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est la raison de $(T_n)$ ?`,
+        steps: [r`$T_4=q^2\times T_2$, soit $108=12q^2$, d’où $q^2=9$.`, r`Termes positifs : $q=3$.`],
+        check: { options: [r`$3$`, r`$9$`, r`$-3$`, r`$48$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D12}_p07`]: {
+    id: `${D12}_p07_devoir`,
+    statement: r`On calcule des sommes de termes de suites géométriques. Par ailleurs, un atelier produit $20\ 000$ objets la première année, puis sa production augmente de $5\,\%$ chaque année.`,
+    questions: [
+      {
+        ask: r`Calcule $1+2+2^2+\ldots+2^9$.`,
+        steps: [r`Premier terme $1$, raison $2$, $10$ termes.`, r`$1\times\dfrac{1-2^{10}}{1-2}=\dfrac{-1\ 023}{-1}=1\ 023$.`],
+        check: { options: [r`$1\ 023$`, r`$511$`, r`$1\ 024$`, r`$2\ 047$`], correct: 0 },
+      },
+      {
+        ask: r`Combien de termes comporte la somme $U_3+U_4+\ldots+U_{10}$ ?`,
+        steps: [r`De $U_3$ à $U_{10}$ : $10-3+1$ termes.`, r`$8$ termes.`],
+        check: { options: [r`$8$`, r`$7$`, r`$10$`, r`$13$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\dfrac{1}{2}+\dfrac{1}{2^2}+\ldots+\dfrac{1}{2^6}$.`,
+        steps: [r`Premier terme $\dfrac{1}{2}$, raison $\dfrac{1}{2}$, $6$ termes : $\dfrac{1}{2}\times\dfrac{1-\left(\frac{1}{2}\right)^6}{1-\frac{1}{2}}$.`, r`$=1-\dfrac{1}{64}=\dfrac{63}{64}$.`],
+        check: { options: [r`$\dfrac{63}{64}$`, r`$\dfrac{31}{32}$`, r`$\dfrac{127}{128}$`, r`$\dfrac{63}{32}$`], correct: 0 },
+      },
+      {
+        ask: r`Combien d’objets l’atelier produit-il deux ans après la première année ?`,
+        steps: [r`Une hausse de $5\,\%$ multiplie par $1{,}05$ : raison $1{,}05$.`, r`$20\ 000\times 1{,}05^2=20\ 000\times 1{,}1025=22\ 050$.`],
+        check: { options: [r`$22\ 050$`, r`$22\ 000$`, r`$21\ 000$`, r`$24\ 000$`], correct: 0 },
       },
     ],
   },
