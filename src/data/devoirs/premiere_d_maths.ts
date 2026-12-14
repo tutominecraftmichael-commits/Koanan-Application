@@ -12,6 +12,8 @@ const D3 = 'premiere_d_maths_numerique_l03_generalites_fonctions';
 const D4 = 'premiere_d_maths_numerique_l04_limites_continuite';
 const D5 = 'premiere_d_maths_numerique_l05_probabilite';
 const D6 = 'premiere_d_maths_numerique_l06_derivation';
+const D7 = 'premiere_d_maths_geometrie_l07_barycentre';
+const D8 = 'premiere_d_maths_numerique_l08_extension_limite';
 /** Texte brut : les « \ » du LaTeX s'écrivent une seule fois. */
 const r = String.raw;
 
@@ -1164,6 +1166,363 @@ export const DEVOIRS_1D: Record<string, DevoirExercise> = {
         ask: r`$k^\prime(0)=0$. La fonction $k(x)=x^3$ a-t-elle un extremum relatif en $0$ ?`,
         steps: [r`$k^\prime(x)=3x^2$ est positive des deux côtés de $0$ : pas de changement de signe.`, r`Non : $k$ est croissante, sans extremum en $0$.`],
         check: { options: [r`Non, car $k^\prime$ ne change pas de signe`, r`Oui, un minimum égal à $0$`, r`Oui, un maximum égal à $0$`, r`Oui, car $k^\prime(0)=0$`], correct: 0 },
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // 1re D — Leçon 7 : Barycentre
+  // ===========================================================================
+  [`${D7}_p01`]: {
+    id: `${D7}_p01_devoir`,
+    statement: r`$A$ et $B$ sont deux points distincts du plan. Un point $G$ vérifie $3\overrightarrow{GA}-2\overrightarrow{BG}=\vec{0}$. On note $H=\mathrm{bar}\{(A, 1) ; (B, -3)\}$ et on considère aussi le système $\{(A, 5) ; (B, -5)\}$.`,
+    questions: [
+      {
+        ask: r`De quel système $G$ est-il le barycentre ?`,
+        steps: [r`$-2\overrightarrow{BG}=2\overrightarrow{GB}$ : l’égalité devient $3\overrightarrow{GA}+2\overrightarrow{GB}=\vec{0}$.`, r`$3+2=5\neq 0$ : $G=\mathrm{bar}\{(A, 3) ; (B, 2)\}$.`],
+        check: { options: [r`$\{(A, 3) ; (B, 2)\}$`, r`$\{(A, 3) ; (B, -2)\}$`, r`$\{(A, 2) ; (B, 3)\}$`, r`Il n’existe pas`], correct: 0 },
+      },
+      {
+        ask: r`Exprime $\overrightarrow{AG}$ en fonction de $\overrightarrow{AB}$.`,
+        steps: [r`$\overrightarrow{AG}=\dfrac{b}{a+b}\overrightarrow{AB}$ avec $a=3$, $b=2$.`, r`$\overrightarrow{AG}=\dfrac{2}{5}\overrightarrow{AB}$ : $G$ est sur le segment $[AB]$.`],
+        check: { options: [r`$\dfrac{2}{5}\overrightarrow{AB}$`, r`$\dfrac{3}{5}\overrightarrow{AB}$`, r`$\dfrac{2}{3}\overrightarrow{AB}$`, r`$2\overrightarrow{AB}$`], correct: 0 },
+      },
+      {
+        ask: r`Exprime $\overrightarrow{AH}$ en fonction de $\overrightarrow{AB}$. $H$ est-il sur le segment $[AB]$ ?`,
+        steps: [r`$\overrightarrow{AH}=\dfrac{-3}{1+(-3)}\overrightarrow{AB}=\dfrac{3}{2}\overrightarrow{AB}$.`, r`Coefficients de signes contraires : $H$ est sur $(AB)$, hors du segment $[AB]$.`],
+        check: { options: [r`$\dfrac{3}{2}\overrightarrow{AB}$ ; non`, r`$-\dfrac{3}{2}\overrightarrow{AB}$ ; non`, r`$\dfrac{3}{4}\overrightarrow{AB}$ ; oui`, r`$3\overrightarrow{AB}$ ; non`], correct: 0 },
+      },
+      {
+        ask: r`Le système $\{(A, 5) ; (B, -5)\}$ a-t-il un barycentre ?`,
+        steps: [r`La somme des coefficients vaut $5+(-5)=0$.`, r`Il n’y a pas de barycentre.`],
+        check: { options: [r`Non, la somme des coefficients est nulle`, r`Oui, le milieu de $[AB]$`, r`Oui, le point $A$`, r`Oui, le point $B$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D7}_p02`]: {
+    id: `${D7}_p02_devoir`,
+    statement: r`On considère $G=\mathrm{bar}\{(A, 3) ; (B, 9)\}$, $K=\mathrm{bar}\{(A, 4) ; (B, -6)\}$ et $I=\mathrm{bar}\{(A, -2) ; (B, -2)\}$. Sur une droite graduée, les projetés de $A$ et $B$ ont pour abscisses $0$ et $8$.`,
+    questions: [
+      {
+        ask: r`Écris $G$ avec les coefficients les plus simples.`,
+        steps: [r`On divise les deux coefficients par $k=3$.`, r`$G=\mathrm{bar}\{(A, 1) ; (B, 3)\}$.`],
+        check: { options: [r`$\mathrm{bar}\{(A, 1) ; (B, 3)\}$`, r`$\mathrm{bar}\{(A, 1) ; (B, 9)\}$`, r`$\mathrm{bar}\{(A, 3) ; (B, 1)\}$`, r`$\mathrm{bar}\{(A, 0) ; (B, 6)\}$`], correct: 0 },
+      },
+      {
+        ask: r`On veut écrire $K$ avec le coefficient $3$ pour $B$. Quel coefficient faut-il donner à $A$ ?`,
+        steps: [r`$3=k\times(-6)$ donne $k=-\dfrac{1}{2}$.`, r`Coefficient de $A$ : $-\dfrac{1}{2}\times 4=-2$.`],
+        check: { options: [r`$-2$`, r`$2$`, r`$1$`, r`$-\dfrac{1}{2}$`], correct: 0 },
+      },
+      {
+        ask: r`Quel point est $I$ ?`,
+        steps: [r`Les coefficients sont égaux et non nuls.`, r`$I$ est l’isobarycentre de $A$ et $B$ : le milieu de $[AB]$.`],
+        check: { options: [r`Le milieu de $[AB]$`, r`Le point $A$`, r`Il n’existe pas`, r`Le symétrique de $A$ par rapport à $B$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est l’abscisse du projeté $G^\prime$ de $G$ sur la droite graduée ?`,
+        steps: [r`$G^\prime=\mathrm{bar}\{(A^\prime, 1) ; (B^\prime, 3)\}$ : on garde les mêmes coefficients.`, r`$x_{G^\prime}=\dfrac{1\times 0+3\times 8}{4}=6$.`],
+        check: { options: [r`$6$`, r`$2$`, r`$4$`, r`$24$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D7}_p03`]: {
+    id: `${D7}_p03_devoir`,
+    statement: r`On considère $K=\mathrm{bar}\{(C, 2) ; (D, 5)\}$. Dans un repère, on donne $A(2 ; -1)$ et $B(5 ; 3)$.`,
+    questions: [
+      {
+        ask: r`Réduis la somme $2\overrightarrow{MC}+5\overrightarrow{MD}$ pour tout point $M$.`,
+        steps: [r`$a\overrightarrow{MA}+b\overrightarrow{MB}=(a+b)\overrightarrow{MG}$.`, r`$2\overrightarrow{MC}+5\overrightarrow{MD}=7\overrightarrow{MK}$.`],
+        check: { options: [r`$7\overrightarrow{MK}$`, r`$3\overrightarrow{MK}$`, r`$10\overrightarrow{MK}$`, r`$\overrightarrow{MK}$`], correct: 0 },
+      },
+      {
+        ask: r`Que vaut $3\overrightarrow{MA}-3\overrightarrow{MB}$ pour tout point $M$ ?`,
+        steps: [r`La somme des coefficients est nulle : on ne peut pas réduire avec un barycentre.`, r`$3(\overrightarrow{MA}-\overrightarrow{MB})=3\overrightarrow{BA}$, vecteur indépendant de $M$.`],
+        check: { options: [r`$3\overrightarrow{BA}$`, r`$\vec{0}$`, r`$6\overrightarrow{MA}$`, r`$3\overrightarrow{AB}$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule les coordonnées de $G=\mathrm{bar}\{(A, 2) ; (B, 1)\}$.`,
+        steps: [r`$x_G=\dfrac{2\times 2+1\times 5}{3}=3$.`, r`$y_G=\dfrac{2\times(-1)+1\times 3}{3}=\dfrac{1}{3}$.`],
+        check: { options: [r`$\left(3 ; \dfrac{1}{3}\right)$`, r`$(9 ; 1)$`, r`$\left(\dfrac{7}{2} ; 1\right)$`, r`$\left(4 ; \dfrac{5}{3}\right)$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule les coordonnées de $L=\mathrm{bar}\{(A, 3) ; (B, -1)\}$.`,
+        steps: [r`Somme des coefficients : $2$. $x_L=\dfrac{6-5}{2}=\dfrac{1}{2}$.`, r`$y_L=\dfrac{-3-3}{2}=-3$.`],
+        check: { options: [r`$\left(\dfrac{1}{2} ; -3\right)$`, r`$(1 ; -6)$`, r`$\left(\dfrac{11}{2} ; 0\right)$`, r`$\left(\dfrac{1}{4} ; -\dfrac{3}{2}\right)$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D7}_p04`]: {
+    id: `${D7}_p04_devoir`,
+    statement: r`Un point $G$ vérifie $2\overrightarrow{AG}+\overrightarrow{GB}+3\overrightarrow{GC}=\vec{0}$. Dans un repère, on donne $A(0 ; 0)$, $B(4 ; 0)$ et $C(0 ; 6)$.`,
+    questions: [
+      {
+        ask: r`De quel système $G$ est-il le barycentre ?`,
+        steps: [r`$2\overrightarrow{AG}=-2\overrightarrow{GA}$ : l’égalité devient $-2\overrightarrow{GA}+\overrightarrow{GB}+3\overrightarrow{GC}=\vec{0}$.`, r`Somme $-2+1+3=2\neq 0$ : $G=\mathrm{bar}\{(A, -2) ; (B, 1) ; (C, 3)\}$.`],
+        check: { options: [r`$\{(A, -2) ; (B, 1) ; (C, 3)\}$`, r`$\{(A, 2) ; (B, 1) ; (C, 3)\}$`, r`$\{(A, -2) ; (B, -1) ; (C, 3)\}$`, r`Il n’existe pas`], correct: 0 },
+      },
+      {
+        ask: r`Exprime $\overrightarrow{AG}$ en fonction de $\overrightarrow{AB}$ et $\overrightarrow{AC}$.`,
+        steps: [r`$\overrightarrow{AG}=\dfrac{b}{a+b+c}\overrightarrow{AB}+\dfrac{c}{a+b+c}\overrightarrow{AC}$ avec une somme égale à $2$.`, r`$\overrightarrow{AG}=\dfrac{1}{2}\overrightarrow{AB}+\dfrac{3}{2}\overrightarrow{AC}$.`],
+        check: { options: [r`$\dfrac{1}{2}\overrightarrow{AB}+\dfrac{3}{2}\overrightarrow{AC}$`, r`$\overrightarrow{AB}+3\overrightarrow{AC}$`, r`$\dfrac{1}{6}\overrightarrow{AB}+\dfrac{1}{2}\overrightarrow{AC}$`, r`$-\overrightarrow{AB}+\dfrac{3}{2}\overrightarrow{AC}$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule les coordonnées du centre de gravité du triangle $ABC$.`,
+        steps: [r`C’est l’isobarycentre : moyenne des coordonnées.`, r`$\left(\dfrac{0+4+0}{3} ; \dfrac{0+0+6}{3}\right)=\left(\dfrac{4}{3} ; 2\right)$.`],
+        check: { options: [r`$\left(\dfrac{4}{3} ; 2\right)$`, r`$(2 ; 3)$`, r`$(4 ; 6)$`, r`$\left(\dfrac{4}{3} ; 3\right)$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule les coordonnées de $E=\mathrm{bar}\{(A, 1) ; (B, 2) ; (C, 1)\}$.`,
+        steps: [r`Somme des coefficients : $4$. $x_E=\dfrac{0+8+0}{4}=2$.`, r`$y_E=\dfrac{0+0+6}{4}=\dfrac{3}{2}$.`],
+        check: { options: [r`$\left(2 ; \dfrac{3}{2}\right)$`, r`$\left(\dfrac{8}{3} ; 2\right)$`, r`$(2 ; 6)$`, r`$\left(1 ; \dfrac{3}{2}\right)$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D7}_p05`]: {
+    id: `${D7}_p05_devoir`,
+    statement: r`On considère $G=\mathrm{bar}\{(A, 2) ; (B, 2) ; (C, 1)\}$ et $H$ le milieu de $[AB]$. Un point $P$ vérifie $2\overrightarrow{PA}+\overrightarrow{PB}-\overrightarrow{PC}+3\overrightarrow{PD}=\vec{0}$. Enfin, $EFRS$ est un parallélogramme avec $E(0 ; 0)$, $F(6 ; 0)$, $R(8 ; 4)$ et $S(2 ; 4)$.`,
+    questions: [
+      {
+        ask: r`Par quel point pondéré peut-on remplacer $(A, 2)$ et $(B, 2)$ dans le calcul de $G$ ?`,
+        steps: [r`$H=\mathrm{bar}\{(A, 2) ; (B, 2)\}$, barycentre partiel.`, r`On le remplace par $(H, 2+2)=(H, 4)$.`],
+        check: { options: [r`$(H, 4)$`, r`$(H, 2)$`, r`$(H, 1)$`, r`$(H, 5)$`], correct: 0 },
+      },
+      {
+        ask: r`Déduis-en $\overrightarrow{HG}$ en fonction de $\overrightarrow{HC}$.`,
+        steps: [r`$G=\mathrm{bar}\{(H, 4) ; (C, 1)\}$.`, r`$\overrightarrow{HG}=\dfrac{1}{5}\overrightarrow{HC}$.`],
+        check: { options: [r`$\dfrac{1}{5}\overrightarrow{HC}$`, r`$\dfrac{4}{5}\overrightarrow{HC}$`, r`$\dfrac{1}{4}\overrightarrow{HC}$`, r`$5\overrightarrow{HC}$`], correct: 0 },
+      },
+      {
+        ask: r`Réduis $2\overrightarrow{MA}+\overrightarrow{MB}-\overrightarrow{MC}+3\overrightarrow{MD}$ pour tout point $M$.`,
+        steps: [r`$P=\mathrm{bar}\{(A, 2) ; (B, 1) ; (C, -1) ; (D, 3)\}$, de somme $5$.`, r`La somme vaut $5\overrightarrow{MP}$.`],
+        check: { options: [r`$5\overrightarrow{MP}$`, r`$7\overrightarrow{MP}$`, r`$\overrightarrow{MP}$`, r`$\vec{0}$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule les coordonnées de l’isobarycentre de $E$, $F$, $R$, $S$.`,
+        steps: [r`$\left(\dfrac{0+6+8+2}{4} ; \dfrac{0+0+4+4}{4}\right)=(4 ; 2)$.`, r`C’est le centre du parallélogramme (milieu de $[ER]$ : $(4 ; 2)$ ✓).`],
+        check: { options: [r`$(4 ; 2)$`, r`$(3 ; 2)$`, r`$(4 ; 4)$`, r`$(16 ; 8)$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D7}_p06`]: {
+    id: `${D7}_p06_devoir`,
+    statement: r`$O$ est un point du plan et $f(M)=OM$. Par ailleurs, $A$ et $B$ sont deux points tels que $AB=8$ ; $G$ est le milieu de $[AB]$, et on admet que $MA^2+MB^2=2MG^2+32$ pour tout point $M$.`,
+    questions: [
+      {
+        ask: r`Quelle est la ligne de niveau $5$ de $f$ ? et la ligne de niveau $-2$ ?`,
+        steps: [r`$OM=5$ : cercle de centre $O$ et de rayon $5$.`, r`Une distance n’est jamais négative : la ligne de niveau $-2$ est vide.`],
+        check: { options: [r`Un cercle de rayon $5$ ; l’ensemble vide`, r`Un cercle de rayon $5$ ; un cercle de rayon $2$`, r`Un disque ; l’ensemble vide`, r`Le point $O$ ; l’ensemble vide`], correct: 0 },
+      },
+      {
+        ask: r`Détermine la ligne de niveau $50$ de $M\mapsto MA^2+MB^2$.`,
+        steps: [r`$2MG^2+32=50$ donne $MG^2=9$.`, r`$MG=3$ : cercle de centre $G$ et de rayon $3$.`],
+        check: { options: [r`Le cercle de centre $G$ et de rayon $3$`, r`Le cercle de centre $G$ et de rayon $9$`, r`Le cercle de centre $A$ et de rayon $3$`, r`L’ensemble vide`], correct: 0 },
+      },
+      {
+        ask: r`Détermine la ligne de niveau $20$ de $M\mapsto MA^2+MB^2$.`,
+        steps: [r`$2MG^2+32=20$ donne $MG^2=-6$.`, r`Impossible : la ligne de niveau $20$ est vide.`],
+        check: { options: [r`L’ensemble vide`, r`Le point $G$`, r`Le cercle de rayon $\sqrt{6}$`, r`La médiatrice de $[AB]$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est la ligne de niveau $1$ de $M\mapsto\dfrac{MA}{MB}$ ?`,
+        steps: [r`$\dfrac{MA}{MB}=1$ équivaut à $MA=MB$.`, r`C’est la médiatrice du segment $[AB]$.`],
+        check: { options: [r`La médiatrice de $[AB]$`, r`La droite $(AB)$`, r`Le cercle de diamètre $[AB]$`, r`Le point $G$ seulement`], correct: 0 },
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // 1re D — Leçon 8 : Extension de la notion de limite
+  // ===========================================================================
+  [`${D8}_p01`]: {
+    id: `${D8}_p01_devoir`,
+    statement: r`On étudie des limites infinies en un réel, pour des fonctions de la forme $\dfrac{k}{(x-a)^n}$.`,
+    questions: [
+      {
+        ask: r`Calcule $\lim\limits_{x\to 3}\dfrac{1}{(x-3)^4}$.`,
+        steps: [r`Exposant pair : $(x-3)^4$ tend vers $0$ en restant positif.`, r`La limite vaut $+\infty$ des deux côtés.`],
+        check: { options: [r`$+\infty$`, r`$-\infty$`, r`$0$`, r`$+\infty$ à droite, $-\infty$ à gauche`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\lim\limits_{x\to -1,\ x<-1}\dfrac{1}{(x+1)^3}$.`,
+        steps: [r`Pour $x<-1$, $x+1<0$, donc $(x+1)^3<0$ (exposant impair) et tend vers $0$.`, r`La limite vaut $-\infty$.`],
+        check: { options: [r`$-\infty$`, r`$+\infty$`, r`$0$`, r`$-1$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\lim\limits_{x\to 2,\ x>2}\dfrac{1}{x-2}$.`,
+        steps: [r`Juste à droite de $2$, $x-2$ est petit et positif.`, r`Son inverse tend vers $+\infty$.`],
+        check: { options: [r`$+\infty$`, r`$-\infty$`, r`$0$`, r`$\dfrac{1}{2}$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\lim\limits_{x\to 0}\dfrac{-5}{x^2}$.`,
+        steps: [r`$\dfrac{1}{x^2}$ tend vers $+\infty$ (exposant pair).`, r`On multiplie par $-5<0$ : la limite vaut $-\infty$.`],
+        check: { options: [r`$-\infty$`, r`$+\infty$`, r`$-5$`, r`$0$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D8}_p02`]: {
+    id: `${D8}_p02_devoir`,
+    statement: r`On considère $f(x)=\dfrac{3}{x-5}$ sur $\mathbb{R}\setminus\{5\}$ et $g(x)=\dfrac{1}{(x+4)^2}$ sur $\mathbb{R}\setminus\{-4\}$. Une autre fonction $h$ vérifie $\lim\limits_{x\to 2}h(x)=-\infty$.`,
+    questions: [
+      {
+        ask: r`Calcule la limite de $f$ à droite en $5$ et donne l’asymptote correspondante.`,
+        steps: [r`Pour $x>5$, $x-5$ est petit et positif : $\dfrac{3}{x-5}$ tend vers $+\infty$.`, r`La droite d’équation $x=5$ est asymptote verticale.`],
+        check: { options: [r`$+\infty$ ; asymptote $x=5$`, r`$-\infty$ ; asymptote $y=5$`, r`$0$ ; asymptote $y=0$`, r`$+\infty$ ; asymptote $y=5$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la limite de $f$ à gauche en $5$.`,
+        steps: [r`Pour $x<5$, $x-5$ est petit et négatif.`, r`$\dfrac{3}{x-5}$ tend vers $-\infty$.`],
+        check: { options: [r`$-\infty$`, r`$+\infty$`, r`$0$`, r`$3$`], correct: 0 },
+      },
+      {
+        ask: r`La courbe de $g$ admet-elle une asymptote verticale ? Laquelle ?`,
+        steps: [r`$(x+4)^2$ tend vers $0$ en restant positif : $g$ tend vers $+\infty$ en $-4$.`, r`La droite d’équation $x=-4$ est asymptote verticale.`],
+        check: { options: [r`Oui, la droite $x=-4$`, r`Oui, la droite $x=4$`, r`Oui, la droite $y=-4$`, r`Non`], correct: 0 },
+      },
+      {
+        ask: r`Que traduit graphiquement $\lim\limits_{x\to 2}h(x)=-\infty$ ?`,
+        steps: [r`Une limite infinie en un réel donne une asymptote verticale.`, r`La droite d’équation $x=2$ est asymptote verticale à la courbe de $h$.`],
+        check: { options: [r`La droite $x=2$ est asymptote verticale`, r`La droite $y=2$ est asymptote horizontale`, r`La droite $x=2$ est asymptote horizontale`, r`La courbe passe par $(2 ; 0)$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D8}_p03`]: {
+    id: `${D8}_p03_devoir`,
+    statement: r`On calcule des limites à l’infini de fonctions élémentaires, et on interprète graphiquement.`,
+    questions: [
+      {
+        ask: r`Calcule $\lim\limits_{x\to -\infty}x^4$.`,
+        steps: [r`L’exposant $4$ est pair.`, r`La limite vaut $+\infty$.`],
+        check: { options: [r`$+\infty$`, r`$-\infty$`, r`$0$`, r`$4$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\lim\limits_{x\to -\infty}x^9$.`,
+        steps: [r`L’exposant $9$ est impair.`, r`La limite vaut $-\infty$.`],
+        check: { options: [r`$-\infty$`, r`$+\infty$`, r`$0$`, r`$9$`], correct: 0 },
+      },
+      {
+        ask: r`Pour $f(x)=3+\dfrac{1}{x^2}$, calcule la limite en $+\infty$ et donne l’asymptote.`,
+        steps: [r`$\dfrac{1}{x^2}$ tend vers $0$, donc $f(x)$ tend vers $3$.`, r`La droite d’équation $y=3$ est asymptote horizontale en $+\infty$.`],
+        check: { options: [r`$3$ ; $y=3$`, r`$+\infty$ ; aucune`, r`$0$ ; $y=0$`, r`$3$ ; $x=3$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\lim\limits_{x\to -\infty}\dfrac{1}{x^6}$.`,
+        steps: [r`$x^6$ tend vers $+\infty$ en valeur absolue.`, r`Son inverse tend vers $0$ (quelle que soit la parité).`],
+        check: { options: [r`$0$`, r`$+\infty$`, r`$-\infty$`, r`$1$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D8}_p04`]: {
+    id: `${D8}_p04_devoir`,
+    statement: r`On calcule des limites de sommes et de produits de fonctions, en repérant les formes indéterminées.`,
+    questions: [
+      {
+        ask: r`Calcule $\lim\limits_{x\to +\infty}\left(x^2+\dfrac{1}{x}\right)$.`,
+        steps: [r`$x^2$ tend vers $+\infty$ et $\dfrac{1}{x}$ tend vers $0$.`, r`La somme tend vers $+\infty$.`],
+        check: { options: [r`$+\infty$`, r`$0$`, r`$1$`, r`Forme indéterminée`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\lim\limits_{x\to -\infty}(-3x^5)$.`,
+        steps: [r`$x^5$ tend vers $-\infty$ (exposant impair).`, r`On multiplie par $-3<0$ : la limite vaut $+\infty$.`],
+        check: { options: [r`$+\infty$`, r`$-\infty$`, r`$-3$`, r`$0$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\lim\limits_{x\to -\infty}(x^4\times x^3)$.`,
+        steps: [r`$x^4$ tend vers $+\infty$ et $x^3$ vers $-\infty$.`, r`Règle des signes : le produit tend vers $-\infty$.`],
+        check: { options: [r`$-\infty$`, r`$+\infty$`, r`$0$`, r`Forme indéterminée`], correct: 0 },
+      },
+      {
+        ask: r`$\lim\limits_{x\to +\infty}(x^2-x)$ est une forme « $+\infty-\infty$ ». Lève l’indétermination.`,
+        steps: [r`On factorise : $x^2-x=x(x-1)$.`, r`$x$ et $x-1$ tendent vers $+\infty$ : la limite vaut $+\infty$.`],
+        check: { options: [r`$+\infty$`, r`$0$`, r`$-\infty$`, r`On ne peut pas conclure`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D8}_p05`]: {
+    id: `${D8}_p05_devoir`,
+    statement: r`On calcule des limites d’inverses et de quotients. Par ailleurs, deux fonctions vérifient $\lim\limits_{x\to 0}f(x)=-\infty$ et $\lim\limits_{x\to 0}g(x)=4$.`,
+    questions: [
+      {
+        ask: r`Calcule $\lim\limits_{x\to 2}\dfrac{1}{x^2+1}$.`,
+        steps: [r`$x^2+1$ tend vers $5\neq 0$.`, r`L’inverse tend vers $\dfrac{1}{5}$.`],
+        check: { options: [r`$\dfrac{1}{5}$`, r`$5$`, r`$\dfrac{1}{3}$`, r`$0$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\lim\limits_{x\to +\infty}\dfrac{1}{x^3+2}$.`,
+        steps: [r`$x^3+2$ tend vers $+\infty$.`, r`Son inverse tend vers $0$.`],
+        check: { options: [r`$0$`, r`$\dfrac{1}{2}$`, r`$+\infty$`, r`$-\infty$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\lim\limits_{x\to 1,\ x>1}\dfrac{1}{1-x}$.`,
+        steps: [r`Pour $x>1$, $1-x$ tend vers $0$ en restant négatif.`, r`L’inverse tend vers $-\infty$.`],
+        check: { options: [r`$-\infty$`, r`$+\infty$`, r`$0$`, r`$1$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\lim\limits_{x\to 0}\dfrac{f(x)}{g(x)}$.`,
+        steps: [r`$\dfrac{f}{g}=f\times\dfrac{1}{g}$, avec $\dfrac{1}{g}$ qui tend vers $\dfrac{1}{4}>0$.`, r`$-\infty$ fois un nombre positif : $-\infty$.`],
+        check: { options: [r`$-\infty$`, r`$+\infty$`, r`$-\dfrac{1}{4}$`, r`Forme indéterminée`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D8}_p06`]: {
+    id: `${D8}_p06_devoir`,
+    statement: r`On calcule des limites à l’infini de polynômes et de fonctions rationnelles à l’aide des termes de plus haut degré.`,
+    questions: [
+      {
+        ask: r`Calcule $\lim\limits_{x\to +\infty}(2x^3-5x^4+x)$.`,
+        steps: [r`Terme de plus haut degré : $-5x^4$.`, r`$x^4$ tend vers $+\infty$, donc $-5x^4$ tend vers $-\infty$.`],
+        check: { options: [r`$-\infty$`, r`$+\infty$`, r`$0$`, r`$-5$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\lim\limits_{x\to -\infty}\dfrac{4x^3-x^2+1}{2x^3+7}$ et interprète.`,
+        steps: [r`Quotient des termes de plus haut degré : $\dfrac{4x^3}{2x^3}=2$.`, r`La limite vaut $2$ : la droite $y=2$ est asymptote horizontale en $-\infty$.`],
+        check: { options: [r`$2$ ; asymptote $y=2$`, r`$+\infty$ ; aucune`, r`$\dfrac{1}{7}$ ; asymptote $y=\dfrac{1}{7}$`, r`$-\infty$ ; aucune`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\lim\limits_{x\to +\infty}\dfrac{x^2+1}{3x-2}$.`,
+        steps: [r`$\dfrac{x^2}{3x}=\dfrac{x}{3}$.`, r`$\dfrac{x}{3}$ tend vers $+\infty$.`],
+        check: { options: [r`$+\infty$`, r`$\dfrac{1}{3}$`, r`$0$`, r`$-\dfrac{1}{2}$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\lim\limits_{x\to -\infty}\dfrac{5x+1}{x^2+4}$.`,
+        steps: [r`$\dfrac{5x}{x^2}=\dfrac{5}{x}$.`, r`$\dfrac{5}{x}$ tend vers $0$.`],
+        check: { options: [r`$0$`, r`$5$`, r`$-\infty$`, r`$\dfrac{1}{4}$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D8}_p07`]: {
+    id: `${D8}_p07_devoir`,
+    statement: r`On considère $f(x)=3x+\sin x$ sur $\mathbb{R}$. Par ailleurs, une fonction $h$ vérifie seulement $h(x)\leq x^2$ pour tout réel $x$.`,
+    questions: [
+      {
+        ask: r`Encadre $f(x)$ pour tout réel $x$.`,
+        steps: [r`$-1\leq\sin x\leq 1$.`, r`Donc $3x-1\leq f(x)\leq 3x+1$.`],
+        check: { options: [r`$3x-1\leq f(x)\leq 3x+1$`, r`$-1\leq f(x)\leq 1$`, r`$3x\leq f(x)\leq 3x+3$`, r`$2x\leq f(x)\leq 4x$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\lim\limits_{x\to +\infty}f(x)$.`,
+        steps: [r`$f(x)\geq 3x-1$ et $3x-1$ tend vers $+\infty$.`, r`Par comparaison (minoration), $f$ tend vers $+\infty$.`],
+        check: { options: [r`$+\infty$`, r`$-\infty$`, r`$3$`, r`Pas de limite`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\lim\limits_{x\to -\infty}f(x)$.`,
+        steps: [r`$f(x)\leq 3x+1$ et $3x+1$ tend vers $-\infty$.`, r`Par comparaison (majoration), $f$ tend vers $-\infty$.`],
+        check: { options: [r`$-\infty$`, r`$+\infty$`, r`$-3$`, r`Pas de limite`], correct: 0 },
+      },
+      {
+        ask: r`Que peut-on dire de la limite de $h$ en $+\infty$ ?`,
+        steps: [r`$h$ est majorée par $x^2$, qui tend vers $+\infty$.`, r`Une majoration par une fonction qui tend vers $+\infty$ ne permet aucune conclusion.`],
+        check: { options: [r`On ne peut rien conclure`, r`Elle vaut $+\infty$`, r`Elle vaut $-\infty$`, r`Elle vaut $0$`], correct: 0 },
       },
     ],
   },
