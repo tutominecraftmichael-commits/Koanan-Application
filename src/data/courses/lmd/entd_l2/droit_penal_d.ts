@@ -1,10 +1,211 @@
 import type { CurriculumChapter } from '../../../../lib/curriculum/types';
 import { makePoint, qcm, relier, relierStep, trou, vraiFaux } from './_helpers';
+import { barres, plan, processus, pyramide } from './_figures';
 
 const C9 = 'lmd_entd_l2_droit_penal_ch9';
 const C10 = 'lmd_entd_l2_droit_penal_ch10';
 const C11 = 'lmd_entd_l2_droit_penal_ch11';
 const C12 = 'lmd_entd_l2_droit_penal_ch12';
+
+// Schémas dessinés par le code : ils reprennent le contenu de la carte, sans résoudre la question.
+const FIG = {
+  corruption: plan(
+    'Les deux faces de la corruption',
+    'Celui qui propose ou accorde l’avantage commet une corruption active ; l’agent qui le sollicite ou l’accepte, une corruption passive. Chaque comportement est puni pour lui-même.',
+    {
+      xMin: -0.5, xMax: 12.5, yMin: -1.4, yMax: 2.6, pas: 0, axes: false, hauteur: 200,
+      zones: [
+        { pts: [[0, 0], [4, 0], [4, 2], [0, 2]], color: 'orange', opacity: 0.7 },
+        { pts: [[8, 0], [12, 0], [12, 2], [8, 2]], color: 'violet', opacity: 0.7 },
+      ],
+      segments: [
+        { a: [4.2, 1.45], b: [7.75, 1.45], color: 'orange', arrow: true, width: 2.5 },
+        { a: [7.8, 0.55], b: [4.25, 0.55], color: 'violet', arrow: true, width: 2.5 },
+      ],
+      textes: [
+        { at: [2, 1.15], text: 'Corrupteur', color: 'orange', bold: true, size: 13 },
+        { at: [2, 0.55], text: 'propose, accorde', color: 'orange' },
+        { at: [10, 1.15], text: 'Agent', color: 'violet', bold: true, size: 13 },
+        { at: [10, 0.55], text: 'sollicite, accepte', color: 'violet' },
+        { at: [6, 1.8], text: 'avantage indu', color: 'orange', bold: true },
+        { at: [6, -0.2], text: 'acte ou abstention', color: 'violet', bold: true },
+        { at: [2, -0.95], text: 'corruption active', color: 'orange', bold: true, size: 12 },
+        { at: [10, -0.95], text: 'corruption passive', color: 'violet', bold: true, size: 12 },
+      ],
+    },
+  ),
+  elementsCorruption: pyramide(
+    'Ce qu’il faut prouver',
+    'Les quatre éléments s’établissent un par un ; l’avantage peut profiter à un tiers.',
+    {
+      style: 'stack',
+      layers: [
+        { badge: '1', title: 'L’avantage indu', subtitle: 'et son destinataire, qui peut être un tiers', color: 'orange' },
+        { badge: '2', title: 'La fonction de l’agent', color: 'blue' },
+        { badge: '3', title: 'L’acte ou l’abstention recherchés', color: 'violet' },
+        { badge: '4', title: 'L’intention', color: 'slate' },
+      ],
+    },
+  ),
+  trafic: plan(
+    'Les trois rôles du trafic d’influence',
+    'La personne payée ne décide pas : elle vend son influence, réelle ou supposée, sur celui qui décide.',
+    {
+      xMin: -0.5, xMax: 12.5, yMin: -1.1, yMax: 5.4, pas: 0, axes: false, hauteur: 260,
+      zones: [
+        { pts: [[0, 0], [4, 0], [4, 1.6], [0, 1.6]], color: 'orange', opacity: 0.7 },
+        { pts: [[8, 0], [12, 0], [12, 1.6], [8, 1.6]], color: 'violet', opacity: 0.7 },
+        { pts: [[4, 3.4], [8, 3.4], [8, 5], [4, 5]], color: 'blue', opacity: 0.7 },
+      ],
+      segments: [
+        { a: [4.2, 0.8], b: [7.75, 0.8], color: 'orange', arrow: true, width: 2.5 },
+        { a: [10, 1.8], b: [8.1, 3.3], color: 'violet', arrow: true, dashed: true, width: 2.5 },
+      ],
+      textes: [
+        { at: [2, 0.95], text: 'Celui qui paie', color: 'orange', bold: true, size: 12 },
+        { at: [10, 0.95], text: 'L’intermédiaire', color: 'violet', bold: true, size: 12 },
+        { at: [6, 4.35], text: 'Le décideur', color: 'blue', bold: true, size: 12 },
+        { at: [6, 3.85], text: 'ne reçoit rien', color: 'blue' },
+        { at: [6, 0.3], text: 'paie l’influence', color: 'orange', bold: true },
+        { at: [11.2, 2.7], text: 'promet d’influencer', color: 'violet', bold: true },
+        { at: [10, -0.6], text: 'influence réelle ou supposée', color: 'violet' },
+      ],
+    },
+  ),
+  origine: processus(
+    'Du crime d’origine au blanchiment',
+    'Le blanchiment porte sur le produit d’une autre infraction, même commise par la même personne (autoblanchiment). Aucune condamnation préalable n’est exigée, mais l’origine doit être établie par les faits.',
+    {
+      direction: 'horizontal',
+      steps: [
+        { label: 'Infraction d’origine', sublabel: 'escroquerie, corruption…', kind: 'start', color: 'orange' },
+        { label: 'Produit', sublabel: 'fonds ou biens obtenus', kind: 'process', color: 'slate' },
+        { label: 'Blanchiment', sublabel: 'convertir, dissimuler, acquérir, détenir', kind: 'end', color: 'violet' },
+      ],
+    },
+  ),
+  phases: processus(
+    'Le modèle en trois phases',
+    'Un modèle pour comprendre, pas une condition légale : il n’est pas nécessaire de prouver les trois phases.',
+    {
+      direction: 'horizontal',
+      steps: [
+        { label: 'Placement', sublabel: 'introduire les fonds dans un circuit', kind: 'start', color: 'orange' },
+        { label: 'Empilement', sublabel: 'multiplier les opérations pour brouiller les liens', kind: 'process', color: 'violet' },
+        { label: 'Intégration', sublabel: 'apparence économique régulière', kind: 'end', color: 'green' },
+      ],
+    },
+  ),
+  soupcon: processus(
+    'Le parcours d’une déclaration de soupçon',
+    'La déclaration est un renseignement, pas une accusation : elle reste confidentielle et seules les juridictions jugent.',
+    {
+      direction: 'vertical',
+      steps: [
+        { label: 'L’assujetti repère une opération inhabituelle', kind: 'start', color: 'blue' },
+        { label: 'Déclaration à la cellule de renseignement financier', sublabel: 'confidentielle : le client n’est pas informé', kind: 'process', color: 'violet' },
+        { label: 'Analyse et transmission éventuelle', kind: 'process', color: 'orange' },
+        { label: 'Enquête, poursuite, jugement', sublabel: 'par les autorités judiciaires', kind: 'end', color: 'green' },
+      ],
+    },
+  ),
+  amendeBlanchiment: barres(
+    'Blanchiment : une amende au triple (millions F CFA)',
+    'Exemple : pour 5 millions F CFA blanchis, l’amende encourue par une personne physique est 3 × 5 = 15 millions, en plus de 3 à 7 ans d’emprisonnement, sans sursis.',
+    {
+      bars: [
+        { label: 'Fonds blanchis', value: 5, color: 'slate', annotation: '5' },
+        { label: 'Amende encourue', value: 15, color: 'orange', annotation: '3 × 5 = 15' },
+      ],
+    },
+  ),
+  dic: pyramide(
+    'Trois propriétés des données',
+    'Ces notions techniques orientent l’analyse ; la qualification légale vient ensuite du texte.',
+    {
+      style: 'stack',
+      layers: [
+        { badge: 'D', title: 'Disponibilité', subtitle: 'atteinte par la suppression d’un fichier', color: 'blue' },
+        { badge: 'I', title: 'Intégrité', subtitle: 'atteinte par l’altération d’une donnée', color: 'violet' },
+        { badge: 'C', title: 'Confidentialité', subtitle: 'atteinte par la communication à un tiers', color: 'orange' },
+      ],
+    },
+  ),
+  actes: processus(
+    'Découper un dossier numérique',
+    'Chaque acte est qualifié séparément, puis les qualifications sont articulées entre elles.',
+    {
+      direction: 'horizontal',
+      steps: [
+        { label: 'Accès au système', sublabel: 'atteinte au système ?', kind: 'start', color: 'blue' },
+        { label: 'Extraction ou modification', sublabel: 'atteinte aux données ?', kind: 'process', color: 'violet' },
+        { label: 'Obtention d’un paiement', sublabel: 'infraction patrimoniale ?', kind: 'end', color: 'orange' },
+      ],
+    },
+  ),
+  faussOrdre: processus(
+    'Anatomie d’un faux ordre de virement',
+    'On distingue chaque étape ; l’agent trompé qui exécute de bonne foi est une victime du procédé, sauf preuve de sa connaissance.',
+    {
+      direction: 'vertical',
+      steps: [
+        { label: 'Compromission', sublabel: 'messagerie ou accès détourné', kind: 'start', color: 'slate' },
+        { label: 'Message trompeur', sublabel: 'se fait passer pour la direction ou un fournisseur', kind: 'process', color: 'orange' },
+        { label: 'Modification', sublabel: 'coordonnées bancaires changées', kind: 'process', color: 'violet' },
+        { label: 'Paiement', sublabel: 'traces d’authentification et circuit des fonds à suivre', kind: 'end', color: 'blue' },
+      ],
+    },
+  ),
+  actions: pyramide(
+    'Punir et réparer : deux actions',
+    'Une plainte, une enquête ou une poursuite ne sont pas une condamnation ; et réparer le dommage n’éteint pas forcément l’action publique.',
+    {
+      style: 'stack',
+      layers: [
+        { badge: 'P', title: 'Action publique', subtitle: 'appliquer la loi pénale : la peine', color: 'violet' },
+        { badge: 'C', title: 'Action civile', subtitle: 'réparer le dommage : les dommages-intérêts', color: 'green' },
+      ],
+    },
+  ),
+  institutions: pyramide(
+    'Chaque institution, sa fonction',
+    'Seules les juridictions jugent et condamnent ; les autres institutions renseignent, préviennent ou transmettent.',
+    {
+      style: 'stack',
+      layers: [
+        { badge: '1', title: 'Collecte d’information financière', subtitle: 'cellule de renseignement financier', color: 'blue' },
+        { badge: '2', title: 'Prévention', subtitle: 'autorité anticorruption', color: 'violet' },
+        { badge: '3', title: 'Enquête et poursuite', subtitle: 'autorités judiciaires', color: 'orange' },
+        { badge: '4', title: 'Jugement', subtitle: 'juridictions pénales : elles seules condamnent', color: 'green' },
+      ],
+    },
+  ),
+  casPratique: processus(
+    'La méthode du cas pratique',
+    'Cinq étapes dans l’ordre ; si un fait manque, on raisonne par hypothèses au lieu de l’inventer.',
+    {
+      direction: 'vertical',
+      steps: [
+        { label: '1. Retenir les faits utiles', kind: 'start', color: 'blue' },
+        { label: '2. Poser la question juridique', kind: 'process', color: 'violet' },
+        { label: '3. Présenter la règle', kind: 'process', color: 'orange' },
+        { label: '4. L’appliquer à chaque fait', kind: 'process', color: 'slate' },
+        { label: '5. Conclure', kind: 'end', color: 'green' },
+      ],
+    },
+  ),
+  faitUnique: barres(
+    'Un même fait, deux qualifications (années de prison)',
+    'Exemple : un fait unique relève d’une qualification punie de 2 ans au plus et d’une autre punie de 5 ans au plus. Seules les peines de la plus sévère s’appliquent : 5 ans au plus, pas 7.',
+    {
+      bars: [
+        { label: 'Qualification A', value: 2, color: 'slate', annotation: '2 ans' },
+        { label: 'Qualification B', value: 5, color: 'orange', annotation: '5 ans' },
+        { label: 'Peine maximale', value: 5, color: 'green', annotation: '5 ans, pas 2 + 5' },
+      ],
+    },
+  ),
+};
 
 // ==========================================================================
 // CHAPITRE 9 : LA CORRUPTION ET LES INFRACTIONS ASSIMILÉES
@@ -76,6 +277,7 @@ export const DROIT_PENAL_CH9: CurriculumChapter = {
             "La corruption active est le fait de proposer ou d’accorder l’avantage indu.\n" +
             "• **Elle vise** celui qui offre ou paie.\n" +
             "• **Elle se combine** souvent avec une corruption passive de l’autre côté.",
+          visualSchema: FIG.corruption,
           exercise: trou(
             `${C9}_p1_q2`,
             "Celui qui propose ou accorde un avantage indu à un agent public commet une corruption ___.",
@@ -96,6 +298,7 @@ export const DROIT_PENAL_CH9: CurriculumChapter = {
             "• **La fonction** de l’agent.\n" +
             "• **L’acte ou l’abstention** recherchés.\n" +
             "• **L’intention**.",
+          visualSchema: FIG.elementsCorruption,
           exercise: vraiFaux(
             `${C9}_p1_q3`,
             "Vrai ou faux : il n’y a pas de corruption si l’avantage a été versé à la société d’un proche de l’agent plutôt que sur le compte de l’agent lui-même.",
@@ -225,6 +428,7 @@ export const DROIT_PENAL_CH9: CurriculumChapter = {
             "Le trafic d’influence consiste à monnayer une influence réelle ou supposée.\n" +
             "• **La personne payée** promet d’influencer le décideur, pas de décider elle-même.\n" +
             "• **Trois rôles** : celui qui décide, celui qui prétend influencer, celui qui paie.",
+          visualSchema: FIG.trafic,
           exercise: qcm(
             `${C9}_p2_q1`,
             "Une personne sans pouvoir de décision se fait payer en promettant d’intervenir auprès d’un ministre pour faire attribuer un marché. Quelle qualification examiner ?",
@@ -432,6 +636,7 @@ export const DROIT_PENAL_CH10: CurriculumChapter = {
             "• **Exemples** : escroquerie, corruption.\n" +
             "• **Autoblanchiment** : on peut blanchir le produit de sa propre infraction.\n" +
             "• **Pas de condamnation préalable** exigée, mais l’origine doit être établie par les faits.",
+          visualSchema: FIG.origine,
           exercise: vraiFaux(
             `${C10}_p1_q2`,
             "Vrai ou faux : on ne peut poursuivre pour blanchiment que si l’auteur de l’infraction d’origine a déjà été condamné.",
@@ -470,6 +675,7 @@ export const DROIT_PENAL_CH10: CurriculumChapter = {
             "• **Empilement** : multiplier les opérations pour brouiller les liens.\n" +
             "• **Intégration** : donner une apparence économique régulière.\n" +
             "• **Ce modèle** n’est pas un élément légal à prouver en entier.",
+          visualSchema: FIG.phases,
           exercise: qcm(
             `${C10}_p1_q4`,
             "Des fonds illicites passent successivement par cinq sociétés au moyen de factures croisées, afin de rendre leur origine impossible à suivre. Quelle phase est illustrée ?",
@@ -637,6 +843,7 @@ export const DROIT_PENAL_CH10: CurriculumChapter = {
             "• **Elle ne suppose pas** que le professionnel ait prouvé une culpabilité.\n" +
             "• **C’est un mécanisme** de renseignement, distinct du jugement.\n" +
             "• **Elle est confidentielle** : ne pas en informer le client.",
+          visualSchema: FIG.soupcon,
           exercise: qcm(
             `${C10}_p2_q4`,
             "Un professionnel assujetti a fait une déclaration de soupçon sur un client. Le client lui demande s’il a fait l’objet d’une déclaration. Que doit faire le professionnel ?",
@@ -661,6 +868,7 @@ export const DROIT_PENAL_CH10: CurriculumChapter = {
             "• **Trois à sept ans** d’emprisonnement.\n" +
             "• **Amende** égale au triple de la valeur des biens ou fonds concernés.\n" +
             "• **Sursis exclu** pour le blanchiment ; aggravations, confiscation et régime des personnes morales ont leurs règles.",
+          visualSchema: FIG.amendeBlanchiment,
           exercise: qcm(
             `${C10}_p2_q5`,
             "Une personne a blanchi 12 millions de francs CFA. Quelle amende encourt-elle selon la règle générale ?",
@@ -803,6 +1011,7 @@ export const DROIT_PENAL_CH11: CurriculumChapter = {
             "• **Disponibilité** : atteinte par la suppression d’un fichier.\n" +
             "• **Intégrité** : atteinte par l’altération d’une donnée.\n" +
             "• **Confidentialité** : atteinte par la communication à un tiers.",
+          visualSchema: FIG.dic,
           exercise: trou(
             `${C11}_p1_q3`,
             "Modifier frauduleusement un montant dans une base de données porte atteinte à l’___ de cette donnée.",
@@ -861,6 +1070,7 @@ export const DROIT_PENAL_CH11: CurriculumChapter = {
             "• **Extraction** ou **modification** de données.\n" +
             "• **Obtention** d’un paiement.\n" +
             "• **Chaque acte** est qualifié séparément, puis les qualifications sont articulées.",
+          visualSchema: FIG.actes,
           exercise: qcm(
             `${C11}_p1_q6`,
             "Un pirate s’introduit dans un système, modifie une facture et obtient un paiement. Comment procéder ?",
@@ -1035,6 +1245,7 @@ export const DROIT_PENAL_CH11: CurriculumChapter = {
             "• **Distinguer** la compromission, le message trompeur, la modification et le paiement.\n" +
             "• **L’agent trompé** qui exécute n’est pas automatiquement complice.\n" +
             "• **Les traces** d’authentification et le circuit des fonds orientent l’enquête.",
+          visualSchema: FIG.faussOrdre,
           exercise: vraiFaux(
             `${C11}_p2_q6`,
             "Vrai ou faux : le comptable qui exécute de bonne foi un faux ordre de virement, croyant qu’il vient de sa direction, est automatiquement complice de la fraude.",
@@ -1116,6 +1327,7 @@ export const DROIT_PENAL_CH12: CurriculumChapter = {
             "• **Action publique** : application de la loi pénale.\n" +
             "• **Action civile** : réparation du dommage.\n" +
             "• **Une plainte**, une enquête ou une poursuite ne sont pas une condamnation.",
+          visualSchema: FIG.actions,
           exercise: trou(
             `${C12}_p1_q1`,
             "L’action ___ vise la réparation du dommage subi par la victime.",
@@ -1201,6 +1413,7 @@ export const DROIT_PENAL_CH12: CurriculumChapter = {
             "• **Collecte d’information** financière (cellule de renseignement).\n" +
             "• **Prévention** (autorité anticorruption).\n" +
             "• **Enquête**, **poursuite** et **jugement**, qui relèvent des autorités judiciaires.",
+          visualSchema: FIG.institutions,
           exercise: vraiFaux(
             `${C12}_p1_q5`,
             "Vrai ou faux : la cellule de renseignement financier peut prononcer elle-même une condamnation pour blanchiment.",
@@ -1354,6 +1567,7 @@ export const DROIT_PENAL_CH12: CurriculumChapter = {
             "• **3** : présenter la règle.\n" +
             "• **4** : l’appliquer à chaque fait.\n" +
             "• **5** : conclure.",
+          visualSchema: FIG.casPratique,
           exercise: qcm(
             `${C12}_p2_q4`,
             "Dans la méthode du cas pratique, que fait-on juste après avoir posé la question juridique ?",
@@ -1461,6 +1675,7 @@ export const DROIT_PENAL_CH12: CurriculumChapter = {
             "• **Plusieurs qualifications** possibles si leurs éléments sont distincts.\n" +
             "• **Une seule poursuite**.\n" +
             "• **Seules les peines** de la qualification la plus sévère sont prononcées.",
+          visualSchema: FIG.faitUnique,
           exercise: qcm(
             `${C12}_p3_q1`,
             "Un même fait reçoit deux qualifications : l’une punie de trois ans au plus, l’autre de six ans au plus. Quelle peine maximale d’emprisonnement peut être prononcée ?",

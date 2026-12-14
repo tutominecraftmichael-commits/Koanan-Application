@@ -1,10 +1,204 @@
 import type { CurriculumChapter } from '../../../../lib/curriculum/types';
 import { makePoint, qcm, relier, relierStep, trou, vraiFaux } from './_helpers';
+import { barres, courbe, plan, processus, pyramide } from './_figures';
 
 const C5 = 'lmd_entd_l2_droit_penal_ch5';
 const C6 = 'lmd_entd_l2_droit_penal_ch6';
 const C7 = 'lmd_entd_l2_droit_penal_ch7';
 const C8 = 'lmd_entd_l2_droit_penal_ch8';
+
+// Schémas dessinés par le code : ils reprennent le contenu de la carte, sans résoudre la question.
+const FIG = {
+  faux: processus(
+    'Les trois conditions du faux',
+    'Une simple inexactitude ne suffit pas : il faut une altération volontaire, dans un document qui a une portée juridique, pouvant causer le préjudice exigé.',
+    {
+      direction: 'horizontal',
+      steps: [
+        { label: 'Altération volontaire de la vérité', kind: 'start', color: 'orange' },
+        { label: 'Dans un document à portée juridique', sublabel: 'facture, contrat, pièce bancaire', kind: 'process', color: 'blue' },
+        { label: 'Pouvant causer un préjudice', kind: 'end', color: 'violet' },
+      ],
+    },
+  ),
+  deuxFaux: pyramide(
+    'Faux matériel ou faux intellectuel',
+    'Le faux matériel se voit sur le document lui-même ; le faux intellectuel se cache dans un document d’apparence parfaitement régulière.',
+    {
+      style: 'stack',
+      layers: [
+        { badge: 'M', title: 'Faux matériel : la fabrication', subtitle: 'signature imitée, montant modifié, clause ajoutée, document entièrement créé', color: 'orange' },
+        { badge: 'I', title: 'Faux intellectuel : le contenu', subtitle: 'bonne forme, vraie signature, mais des faits volontairement inexacts', color: 'violet' },
+      ],
+    },
+  ),
+  troisRoles: pyramide(
+    'Une même fausse facture, plusieurs rôles possibles',
+    'La fausse facture relève du faux et de l’usage de faux ; selon ce qu’elle a servi à faire, une autre qualification s’y ajoute. On applique ensuite les règles de concours, sans additionner mécaniquement les peines.',
+    {
+      style: 'stack',
+      layers: [
+        { badge: '1', title: 'Elle provoque un paiement', subtitle: 'escroquerie possible', color: 'orange' },
+        { badge: '2', title: 'Elle justifie une dépense déjà décidée', subtitle: 'abus de biens sociaux possible', color: 'violet' },
+        { badge: '3', title: 'Elle dissimule un mouvement de fonds', subtitle: 'blanchiment possible', color: 'blue' },
+      ],
+    },
+  ),
+  quatrePieces: processus(
+    'Rapprocher les quatre pièces d’un achat',
+    'Chaque paiement doit s’appuyer sur une commande, une livraison et une facture cohérentes. Une pièce qui manque ou ne concorde pas signale une anomalie à expliquer.',
+    {
+      direction: 'horizontal',
+      steps: [
+        { label: 'Bon de commande', kind: 'start', color: 'blue' },
+        { label: 'Livraison', kind: 'process', color: 'violet' },
+        { label: 'Facture', kind: 'process', color: 'orange' },
+        { label: 'Paiement', kind: 'end', color: 'green' },
+      ],
+    },
+  ),
+  irregularite: pyramide(
+    'De l’irrégularité à la fraude',
+    'Seule la simulation intentionnelle oriente vers une infraction de constitution ; les deux premiers cas restent en principe civils ou administratifs.',
+    {
+      style: 'stack',
+      layers: [
+        { badge: '1', title: 'Formalité omise', subtitle: 'question civile ou administrative', color: 'slate' },
+        { badge: '2', title: 'Erreur d’évaluation de bonne foi', subtitle: 'pas une fraude', color: 'blue' },
+        { badge: '3', title: 'Simulation intentionnelle', subtitle: 'peut relever du pénal', color: 'orange' },
+      ],
+    },
+  ),
+  valeurApport: courbe(
+    'La valeur se juge au jour de l’apport',
+    'Exemple : un bien apporté pour sa valeur réelle de 100 millions F CFA perd 40 % deux ans plus tard. Cette baisse du marché ne rend pas l’apport frauduleux ; on recherche ce qui était connu à la date de l’apport.',
+    {
+      xMin: 0, xMax: 4, yMin: 0, yMax: 120, xStep: 1, yStep: 20, xLabel: 'années', yLabel: 'valeur',
+      curves: [
+        { label: 'valeur de marché du bien', color: 'blue', pieces: [{ expr: '100', from: 0, to: 1 }, { expr: '120-20*x', from: 1, to: 3 }, { expr: '60', from: 3, to: 4 }] },
+      ],
+      horizontalLines: [{ y: 100, label: 'valeur retenue à l’apport', color: 'green' }],
+      points: [
+        { x: 0, y: 100, label: 'apport : valeur juste', color: 'green' },
+        { x: 3, y: 60, label: 'baisse ultérieure', color: 'orange' },
+      ],
+    },
+  ),
+  dividende: barres(
+    'Trésorerie n’est pas bénéfice (millions F CFA)',
+    'Exemple : 12 millions F CFA en banque, dont 10 empruntés, mais seulement 2 millions de bénéfice distribuable. Le dividende ne peut pas dépasser ces 2 millions.',
+    {
+      bars: [
+        { label: 'Trésorerie disponible', value: 12, color: 'slate', annotation: '12 (dont 10 empruntés)' },
+        { label: 'Bénéfice distribuable', value: 2, color: 'green', annotation: '2 : plafond du dividende' },
+      ],
+    },
+  ),
+  bilan: barres(
+    'Des comptes maquillés (millions F CFA)',
+    'Exemple : 15 millions F CFA de créances fictives gonflent l’actif, une dette omise de 15 millions réduit le passif. Les comptes publiés donnent une image trop favorable.',
+    {
+      bars: [
+        { label: 'Actif réel', value: 80, color: 'blue', annotation: '80' },
+        { label: 'Actif publié', value: 95, color: 'orange', annotation: '95 : +15 fictifs' },
+        { label: 'Passif réel', value: 70, color: 'blue', annotation: '70' },
+        { label: 'Passif publié', value: 55, color: 'orange', annotation: '55 : dette omise' },
+      ],
+    },
+  ),
+  patrimoines: plan(
+    'Deux patrimoines distincts',
+    'La société a son propre patrimoine. Le dirigeant le gère, il ne le possède pas : l’utiliser à des fins personnelles est un usage déloyal.',
+    {
+      xMin: 0, xMax: 12, yMin: -0.6, yMax: 4.6, pas: 0, axes: false, hauteur: 230,
+      cercles: [
+        { c: [2.8, 2], r: 1.8, color: 'green', fill: true },
+        { c: [9.2, 2], r: 1.8, color: 'blue', fill: true },
+      ],
+      segments: [{ a: [4.7, 2.2], b: [7.2, 2.2], color: 'red', dashed: true, arrow: true, width: 2.5 }],
+      textes: [
+        { at: [2.8, 2.3], text: 'Patrimoine', color: 'green', bold: true, size: 12 },
+        { at: [2.8, 1.7], text: 'de la société', color: 'green', bold: true, size: 12 },
+        { at: [9.2, 2.3], text: 'Patrimoine', color: 'blue', bold: true, size: 12 },
+        { at: [9.2, 1.7], text: 'du dirigeant', color: 'blue', bold: true, size: 12 },
+        { at: [6, 2.9], text: 'usage personnel', color: 'red', bold: true },
+        { at: [6, 1.4], text: 'interdit', color: 'red', bold: true },
+        { at: [6, -0.2], text: 'gérer n’est pas posséder', color: 'slate', bold: true, size: 12 },
+      ],
+    },
+  ),
+  garantie: processus(
+    'Engager la signature de la société',
+    'Quand la société garantit la dette personnelle du dirigeant, elle prend un risque dès la signature, même si la banque ne lui demande jamais de payer.',
+    {
+      direction: 'horizontal',
+      steps: [
+        { label: 'Prêt personnel', sublabel: 'la banque prête au dirigeant', kind: 'start', color: 'blue' },
+        { label: 'Garantie de la société', sublabel: 'son crédit est engagé', kind: 'process', color: 'orange' },
+        { label: 'Risque imposé', sublabel: 'dès la signature, sans décaissement', kind: 'end', color: 'violet' },
+      ],
+    },
+  ),
+  filtreAbs: processus(
+    'Mauvaise gestion ou abus de biens sociaux ?',
+    'L’abus ne sanctionne pas l’échec : il faut réunir les trois conditions, l’une après l’autre.',
+    {
+      direction: 'vertical',
+      steps: [
+        { label: 'Usage contraire à l’intérêt social ?', kind: 'decision', color: 'blue', branchLabel: 'Non', branchTarget: 'décision de gestion, même risquée' },
+        { label: 'Finalité interdite ?', sublabel: 'fins personnelles, ou société où le dirigeant est intéressé', kind: 'decision', color: 'violet', branchLabel: 'Non', branchTarget: 'pas d’abus de biens sociaux' },
+        { label: 'Mauvaise foi prouvée ?', kind: 'decision', color: 'orange', branchLabel: 'Non', branchTarget: 'pas d’infraction' },
+        { label: 'Abus de biens sociaux', sublabel: 'les trois conditions sont réunies', kind: 'end', color: 'green' },
+      ],
+    },
+  ),
+  procedures: pyramide(
+    'Les procédures collectives OHADA',
+    'Plus la situation de l’entreprise est grave, plus la procédure est lourde ; des mesures peuvent aussi viser le dirigeant.',
+    {
+      style: 'stack',
+      layers: [
+        { badge: '1', title: 'Procédures préventives', subtitle: 'conciliation, règlement préventif', color: 'green' },
+        { badge: '2', title: 'Redressement judiciaire', subtitle: 'sauver l’entreprise', color: 'orange' },
+        { badge: '3', title: 'Liquidation des biens', subtitle: 'réaliser l’actif pour payer les créanciers', color: 'violet' },
+      ],
+    },
+  ),
+  cessation: barres(
+    'Tester la cessation des paiements (millions F CFA)',
+    'Exemple : 12 millions F CFA de dettes échues, dont 2 avec un délai accordé, soit 10 millions exigibles ; 4 millions disponibles et 3 de crédit mobilisable, soit 7 millions. 7 < 10 : cessation des paiements.',
+    {
+      bars: [
+        { label: 'Passif exigible', value: 10, color: 'orange', annotation: '12 − 2 = 10' },
+        { label: 'Ressources mobilisables', value: 7, color: 'blue', annotation: '4 + 3 = 7' },
+      ],
+    },
+  ),
+  banqueroute: barres(
+    'Banqueroute simple et frauduleuse',
+    'Banqueroute simple : 3 mois à 2 ans et 300 000 à 1 000 000 F CFA. Banqueroute frauduleuse : 1 à 5 ans et 1 à 3 millions F CFA.',
+    {
+      yLabel: 'Emprisonnement maximal',
+      unit: 'ans',
+      bars: [
+        { label: 'Banqueroute simple', value: 2, color: 'blue', annotation: '2 ans' },
+        { label: 'Banqueroute frauduleuse', value: 5, color: 'orange', annotation: '5 ans' },
+      ],
+    },
+  ),
+  troisMecanismes: pyramide(
+    'Trois mécanismes à ne pas confondre',
+    'Ils peuvent se cumuler, chacun selon sa nature et ses propres conditions.',
+    {
+      style: 'stack',
+      layers: [
+        { badge: 'P', title: 'Banqueroute', subtitle: 'infraction pénale', color: 'orange' },
+        { badge: 'S', title: 'Faillite personnelle', subtitle: 'sanction professionnelle des procédures collectives', color: 'violet' },
+        { badge: 'R', title: 'Action en responsabilité', subtitle: 'faire supporter une dette au dirigeant', color: 'blue' },
+      ],
+    },
+  ),
+};
 
 // ==========================================================================
 // CHAPITRE 5 : LE FAUX ET L'USAGE DE FAUX DANS LES AFFAIRES
@@ -59,6 +253,7 @@ export const DROIT_PENAL_CH5: CurriculumChapter = {
             "• **Altération volontaire** de la vérité.\n" +
             "• **Dans un document** ayant une portée juridique (facture, contrat, pièce bancaire).\n" +
             "• **Pouvant causer** le préjudice exigé par la loi.",
+          visualSchema: FIG.faux,
           exercise: vraiFaux(
             `${C5}_p1_q1`,
             "Vrai ou faux : toute inexactitude dans un document, même sans portée juridique, constitue un faux.",
@@ -119,6 +314,7 @@ export const DROIT_PENAL_CH5: CurriculumChapter = {
             "• **Le document semble régulier** : bonne forme, vraie signature.\n" +
             "• **Mais il rapporte volontairement** des faits inexacts.\n" +
             "• **Exemple** : une facture authentique pour une prestation inexistante.",
+          visualSchema: FIG.deuxFaux,
           exercise: qcm(
             `${C5}_p1_q4`,
             "Un prestataire établit, avec son vrai papier à en-tête et sa vraie signature, une facture pour une mission qu’il n’a jamais réalisée. De quelle forme de faux s’agit-il ?",
@@ -264,6 +460,7 @@ export const DROIT_PENAL_CH5: CurriculumChapter = {
             "• **Justifier une dépense** déjà décidée : abus de biens sociaux possible.\n" +
             "• **Dissimuler** un mouvement de fonds : blanchiment possible.\n" +
             "• **Puis** appliquer les règles de concours, sans additionner mécaniquement les peines.",
+          visualSchema: FIG.troisRoles,
           exercise: qcm(
             `${C5}_p2_q3`,
             "Un dirigeant fait établir une fausse facture pour justifier en comptabilité un paiement qu’il s’est fait à lui-même avec les fonds de la société. Quelles qualifications examiner ?",
@@ -288,6 +485,7 @@ export const DROIT_PENAL_CH5: CurriculumChapter = {
             "• **Examiner** l’original, les versions successives, les signataires, les métadonnées.\n" +
             "• **Rapprocher** bon de commande, livraison, facture et paiement.\n" +
             "• **Conserver** les pièces sans les modifier.",
+          visualSchema: FIG.quatrePieces,
           exercise: qcm(
             `${C5}_p2_q4`,
             "Quel rapprochement permet le mieux de repérer une facture de complaisance ?",
@@ -458,6 +656,7 @@ export const DROIT_PENAL_CH6: CurriculumChapter = {
             "• **Formalité omise** : souvent une question civile ou administrative.\n" +
             "• **Erreur d’évaluation** de bonne foi : pas une fraude.\n" +
             "• **Simulation intentionnelle** : peut relever du pénal.",
+          visualSchema: FIG.irregularite,
           exercise: vraiFaux(
             `${C6}_p1_q3`,
             "Vrai ou faux : l’oubli d’une formalité lors de la création d’une société suffit à constituer une infraction pénale de constitution.",
@@ -498,6 +697,7 @@ export const DROIT_PENAL_CH6: CurriculumChapter = {
             "La valeur s’apprécie au moment de l’apport.\n" +
             "• **Une baisse ultérieure** du marché ne prouve pas une estimation frauduleuse.\n" +
             "• **Il faut montrer** ce que les intervenants savaient à la date de l’apport.",
+          visualSchema: FIG.valeurApport,
           exercise: vraiFaux(
             `${C6}_p1_q5`,
             "Vrai ou faux : si un bien apporté perd la moitié de sa valeur trois ans après la création de la société, l’apport était forcément frauduleusement surévalué.",
@@ -586,6 +786,7 @@ export const DROIT_PENAL_CH6: CurriculumChapter = {
             "• **Ce n’est pas** la trésorerie disponible.\n" +
             "• **Une société** peut avoir des fonds empruntés sans aucun bénéfice.\n" +
             "• **Des liquidités** ne justifient pas, à elles seules, une distribution.",
+          visualSchema: FIG.dividende,
           exercise: qcm(
             `${C6}_p2_q1`,
             "Une société a 30 millions de francs CFA sur son compte, tous issus d’un prêt, et a subi une perte sur l’exercice. Peut-elle distribuer un dividende ?",
@@ -776,6 +977,7 @@ export const DROIT_PENAL_CH6: CurriculumChapter = {
             "• **Créances fictives** : gonflent l’actif.\n" +
             "• **Dette omise** : minore le passif.\n" +
             "• **Écriture déplacée** volontairement : change la perception du résultat.",
+          visualSchema: FIG.bilan,
           exercise: qcm(
             `${C6}_p3_q2`,
             "Une société inscrit dans ses comptes des créances sur des clients qui n’existent pas. Quel est l’effet de cette manipulation ?",
@@ -946,6 +1148,7 @@ export const DROIT_PENAL_CH7: CurriculumChapter = {
             "La société a un patrimoine distinct de celui de ses associés et dirigeants.\n" +
             "• **Gérer** n’est pas posséder.\n" +
             "• **L’abus de biens sociaux** protège cette autonomie contre les usages déloyaux des dirigeants.",
+          visualSchema: FIG.patrimoines,
           exercise: vraiFaux(
             `${C7}_p1_q1`,
             "Vrai ou faux : un associé majoritaire qui dirige sa société peut utiliser librement les fonds sociaux comme s’ils étaient les siens.",
@@ -1043,6 +1246,7 @@ export const DROIT_PENAL_CH7: CurriculumChapter = {
             "Une garantie n’est pas licite parce qu’elle n’a pas été appelée.\n" +
             "• **Le risque** est imposé à la société dès la signature.\n" +
             "• **Analyser** les conditions de la garantie, l’intérêt poursuivi et la connaissance de l’auteur.",
+          visualSchema: FIG.garantie,
           exercise: vraiFaux(
             `${C7}_p1_q6`,
             "Vrai ou faux : tant que la banque n’a pas demandé à la société de payer, la caution donnée pour la dette personnelle du dirigeant ne peut pas constituer un abus du crédit social.",
@@ -1126,6 +1330,7 @@ export const DROIT_PENAL_CH7: CurriculumChapter = {
             "L’abus de biens sociaux ne sanctionne pas toute mauvaise gestion.\n" +
             "• **Une décision risquée** prise pour l’activité peut être légitime, même si elle échoue.\n" +
             "• **Il faut** un usage contraire à l’intérêt social, une finalité interdite et la mauvaise foi.",
+          visualSchema: FIG.filtreAbs,
           exercise: qcm(
             `${C7}_p2_q2`,
             "Un gérant investit les fonds de sa société dans un nouveau marché prometteur qui échoue finalement. Est-ce un abus de biens sociaux ?",
@@ -1297,6 +1502,7 @@ export const DROIT_PENAL_CH8: CurriculumChapter = {
             "• **Le redressement judiciaire**.\n" +
             "• **La liquidation des biens**.\n" +
             "• **Des mesures** visant le patrimoine du dirigeant, ses fonctions ou sa responsabilité pénale.",
+          visualSchema: FIG.procedures,
           exercise: qcm(
             `${C8}_p1_q1`,
             "Laquelle de ces procédures n’appartient PAS au droit des procédures collectives OHADA ?",
@@ -1334,6 +1540,7 @@ export const DROIT_PENAL_CH8: CurriculumChapter = {
             "• **Passif exigible** : les dettes échues, hors délais accordés.\n" +
             "• **Ressources** : disponible + crédits mobilisables.\n" +
             "• **Comparer** : si les ressources sont inférieures, il y a cessation des paiements.",
+          visualSchema: FIG.cessation,
           exercise: qcm(
             `${C8}_p1_q3`,
             "Une entreprise a 20 millions de francs CFA de dettes échues, 5 millions en caisse et en banque, un crédit mobilisable de 3 millions, et un créancier lui accorde un délai sur 4 millions de dettes. Est-elle en cessation des paiements ?",
@@ -1506,6 +1713,7 @@ export const DROIT_PENAL_CH8: CurriculumChapter = {
             "• **Fabrication** d’un passif fictif.\n" +
             "• **Manipulations** documentaires, comme la destruction de registres.\n" +
             "• **Peine** : un à cinq ans et 1 à 3 millions de francs CFA.",
+          visualSchema: FIG.banqueroute,
           exercise: qcm(
             `${C8}_p2_q3`,
             "Après la cessation des paiements, un dirigeant fait reconnaître par sa société une dette inexistante au profit d’un ami. Quel acte de banqueroute frauduleuse est en cause ?",
@@ -1561,6 +1769,7 @@ export const DROIT_PENAL_CH8: CurriculumChapter = {
             "• **Faillite personnelle** : sanction professionnelle des procédures collectives.\n" +
             "• **Action en responsabilité** : faire supporter une dette au dirigeant.\n" +
             "• **Le cumul** respecte la nature et les conditions de chacun.",
+          visualSchema: FIG.troisMecanismes,
           exercise: qcm(
             `${C8}_p2_q6`,
             "Quelle est la nature de la faillite personnelle ?",

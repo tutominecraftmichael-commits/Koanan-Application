@@ -1,7 +1,167 @@
 import type { CurriculumChapter } from '../../../../lib/curriculum/types';
 import { makePoint, qcm, relier, relierStep, trou, vraiFaux } from './_helpers';
+import { barres, chaines, echanges, emboites, entonnoir, etoile, frise, matrice, processus, pyramide } from './_figures';
 
 const C = 'lmd_entd_l2_marketing_digital_ch1';
+
+// Schémas dessinés par le code : contenu de la carte, jamais les données de la question.
+const FIG = {
+  perimetre: etoile(
+    'Le périmètre du marketing digital',
+    'Les réseaux sociaux ne sont qu’un canal parmi d’autres : le marketing digital rassemble tous ces canaux et outils numériques.',
+    'Marketing\ndigital',
+    [
+      { label: 'Réseaux\nsociaux', color: 'violet' },
+      { label: 'Publicité\nen ligne', color: 'orange' },
+      { label: 'Référencement', color: 'green' },
+      { label: 'E-mail', color: 'blue' },
+      { label: 'Sites Internet', color: 'slate' },
+      { label: 'Analyse\ndes données', color: 'violet' },
+      { label: 'Relation client\nnumérique', color: 'orange' },
+    ],
+  ),
+  place: emboites(
+    'Une composante du marketing',
+    'Le marketing digital est inclus dans le marketing : mêmes finalités, mais des moyens numériques qui permettent d’interagir et de mesurer.',
+    [
+      { label: 'Marketing', sub: 'finalités : comprendre le marché, créer de la valeur,\nsatisfaire les clients, contribuer à la performance', color: 'slate' },
+      { label: 'Marketing digital', sub: 'moyens numériques :\ninteraction directe et mesure fine', color: 'blue' },
+    ],
+  ),
+  six: pyramide('Les six caractéristiques : I-M-C-P-A-R', 'Une initiale par caractéristique, à réciter dans l’ordre.', {
+    style: 'stack',
+    layers: [
+      { badge: 'I', title: 'Interactivité', subtitle: 'le client réagit, questionne, laisse un avis', color: 'blue' },
+      { badge: 'M', title: 'Mesurabilité', subtitle: 'visites, clics, devis et ventes sont comptés', color: 'violet' },
+      { badge: 'C', title: 'Ciblage', subtitle: 'des catégories de publics choisies', color: 'orange' },
+      { badge: 'P', title: 'Personnalisation', subtitle: 'contenus adaptés à chaque client', color: 'green' },
+      { badge: 'A', title: 'Accessibilité', subtitle: 'au-delà de sa zone géographique', color: 'blue' },
+      { badge: 'R', title: 'Rapidité', subtitle: 'diffuser, tester, ajuster vite', color: 'violet' },
+    ],
+  }),
+  cibler: echanges(
+    'Ciblage ou personnalisation ?',
+    'Le ciblage choisit les destinataires ; la personnalisation adapte le contenu reçu par chacun. Les deux dépendent des données et des autorisations.',
+    [
+      { titre: 'Ciblage : on choisit À QUI on parle', gauche: 'Entreprise', droite: 'Une catégorie\nde public', aller: 'un même message', couleurs: ['blue', 'orange'] },
+      { titre: 'Personnalisation : on adapte CE QUE chacun reçoit', gauche: 'Entreprise', droite: 'Chaque\npersonne', aller: 'contenu adapté', couleurs: ['blue', 'green'] },
+    ],
+  ),
+  evolution: frise('L’évolution du marketing digital', 'Des dates indicatives : chaque pays et chaque secteur avance à son rythme.', [
+    { date: '1990', label: 'Internet\ncommercial :\npremiers sites', color: 'slate' },
+    { date: '2000', label: 'Web\nparticipatif :\nmoteurs, blogs,\ne-commerce', color: 'blue' },
+    { date: '2010', label: 'Mobile et\nréseaux sociaux :\npublicité ciblée', color: 'violet' },
+    { date: '2020', label: 'IA et\nautomatisation', color: 'orange' },
+  ]),
+  descendante: echanges(
+    'De la communication descendante au dialogue',
+    'Hier, l’entreprise parlait et le public écoutait ; aujourd’hui, le public répond.',
+    [
+      { titre: 'Années 1990 : communication descendante', gauche: 'Entreprise', droite: 'Public', aller: 'page fixe', couleurs: ['slate', 'slate'] },
+      { titre: 'Aujourd’hui : communication bidirectionnelle', gauche: 'Entreprise', droite: 'Public', aller: 'messages', retour: 'commentaires, avis', couleurs: ['blue', 'orange'] },
+    ],
+  ),
+  communication: matrice('Traditionnel et digital : deux critères', 'Pour chaque critère, la case de gauche décrit le traditionnel, celle de droite le digital.', {
+    topLeft: { title: 'Communication — traditionnel', items: ['souvent descendante', 'l’entreprise parle'], color: 'slate' },
+    topRight: { title: 'Communication — digital', items: ['interactive et bidirectionnelle', 'le public répond'], color: 'blue' },
+    bottomLeft: { title: 'Ciblage — traditionnel', items: ['large ou géographique', 'toute une ville'], color: 'slate' },
+    bottomRight: { title: 'Ciblage — digital', items: ['plus précis selon les données', 'âge, intérêts, comportements'], color: 'blue' },
+  }),
+  quatreCriteres: pyramide('Coût, mesure, ajustement, portée', 'Quatre critères qui complètent la comparaison entre traditionnel et digital.', {
+    style: 'stack',
+    layers: [
+      { badge: '1', title: 'Coût', subtitle: 'traditionnel : parfois élevé · digital : variable', color: 'orange' },
+      { badge: '2', title: 'Mesure', subtitle: 'traditionnel : estimée · digital : en temps réel ou presque', color: 'violet' },
+      { badge: '3', title: 'Ajustement', subtitle: 'traditionnel : long et coûteux · digital : rapide', color: 'blue' },
+      { badge: '4', title: 'Portée', subtitle: 'traditionnel : locale à nationale · digital : potentiellement internationale', color: 'green' },
+    ],
+  }),
+  forcesLimites: matrice('Forces et limites de chaque approche', 'Aucune approche n’est parfaite : on choisit selon le public visé.', {
+    topLeft: { title: 'Forces — traditionnel', items: ['visibilité dans l’espace public', 'touche les personnes peu connectées', 'proximité du terrain'], color: 'green' },
+    topRight: { title: 'Forces — digital', items: ['dialogue direct, audiences ciblées', 'mesure et optimisation', 'budget de départ limité'], color: 'green' },
+    bottomLeft: { title: 'Limites — traditionnel', items: ['coût de certaines campagnes', 'ventes difficiles à mesurer', 'supports longs à modifier'], color: 'orange' },
+    bottomRight: { title: 'Limites — digital', items: ['concurrence, dépendance aux plateformes', 'fraude, piratage, avis négatifs', 'contenus à produire sans cesse'], color: 'orange' },
+  }),
+  combiner: processus('Combiner les deux approches', 'Exemple du salon de coiffure : chaque canal est choisi pour le public qu’il atteint le mieux, puis les résultats décident du budget.', {
+    direction: 'vertical',
+    steps: [
+      { label: 'Choisir chaque canal pour son public', kind: 'start', color: 'blue' },
+      { label: 'Affiche devant le local', sublabel: 'traditionnel : proximité', kind: 'process', color: 'slate' },
+      { label: 'Vidéos des réalisations', sublabel: 'digital : ciblage et mesure', kind: 'process', color: 'violet' },
+      { label: 'Comparer les résultats de chaque canal', kind: 'process', color: 'orange' },
+      { label: 'Répartir le budget', kind: 'end', color: 'green' },
+    ],
+  }),
+  avantages: etoile(
+    'Les six avantages du marketing digital',
+    'Six avantages, de A à F ; à l’examen, on parle de barrières financières « réduites », jamais supprimées.',
+    'Avantages du\nmarketing digital',
+    [
+      { label: 'A. Barrières\nfinancières réduites', color: 'green' },
+      { label: 'B. Visibilité\naccrue', color: 'blue' },
+      { label: 'C. Meilleur\nciblage', color: 'violet' },
+      { label: 'D. Mesure des\nperformances', color: 'orange' },
+      { label: 'E. Fidélisation', color: 'green' },
+      { label: 'F. Connaissance\ndu marché', color: 'slate' },
+    ],
+  ),
+  taux: entonnoir(
+    'Du regard à la commande',
+    'À chaque étage, une partie du public seulement passe à l’étage suivant ; les deux taux mesurent ces passages.',
+    [{ label: 'Impressions' }, { label: 'Clics' }, { label: 'Visites' }, { label: 'Commandes' }],
+    [
+      { apres: 0, text: 'Taux de clics\n= clics ÷ impressions\n× 100' },
+      { apres: 2, text: 'Taux de conversion\n= commandes ÷ visites\n× 100' },
+    ],
+  ),
+  roas: barres('ROAS = ventes attribuées ÷ dépense (en milliers de FCFA)', 'Exemple de la carte : 300 000 FCFA de ventes pour 100 000 FCFA de publicité donnent un ROAS de 3.', {
+    bars: [
+      { label: 'Dépense publicitaire', value: 100, color: 'orange', annotation: '100' },
+      { label: 'Ventes attribuées', value: 300, color: 'green', annotation: '300 : ROAS = 3' },
+    ],
+  }),
+  troisNotions: emboites('Trois niveaux, du plus étroit au plus large', 'La numérisation est une étape de la digitalisation, elle-même une partie de la transformation numérique.', [
+    { label: 'Transformation numérique', sub: 'toute l’entreprise évolue', color: 'violet' },
+    { label: 'Digitalisation des processus', sub: 'une activité améliorée par des outils', color: 'blue' },
+    { label: 'Numérisation', sub: 'information convertie en fichier', color: 'green' },
+  ]),
+  cinqDimensions: etoile(
+    'Les cinq dimensions de la transformation numérique',
+    'La transformation touche toute l’entreprise, pas seulement la vente.',
+    'Transformation\nnumérique',
+    [
+      { label: 'Commerciale', color: 'orange' },
+      { label: 'Relation client', color: 'blue' },
+      { label: 'Prise de décision', color: 'violet' },
+      { label: 'Opérationnelle', color: 'green' },
+      { label: 'Humaine et\norganisationnelle', color: 'slate' },
+    ],
+    'violet',
+  ),
+  sixEtapes: processus('Conduire une transformation numérique', 'Six étapes, de l’état des lieux à l’amélioration continue.', {
+    direction: 'vertical',
+    steps: [
+      { label: '1. Diagnostic', sublabel: 'difficultés, besoins, outils, ressources', kind: 'start', color: 'blue' },
+      { label: '2. Objectifs', sublabel: 'ventes, délais de traitement…', kind: 'process', color: 'blue' },
+      { label: '3. Outils adaptés', sublabel: 'budget, besoins, facilité, sécurité', kind: 'process', color: 'violet' },
+      { label: '4. Formation des équipes', kind: 'process', color: 'violet' },
+      { label: '5. Mise en œuvre progressive', sublabel: 'tester, corriger, étendre', kind: 'process', color: 'orange' },
+      { label: '6. Mesure des résultats', sublabel: 'avant / après, puis amélioration continue', kind: 'end', color: 'green' },
+    ],
+  }),
+  indicateurs: chaines(
+    'Chaque solution a son indicateur',
+    'On lit chaque ligne de gauche à droite : le problème, la solution numérique choisie, puis l’indicateur qui dira si elle fonctionne.',
+    ['Problème', 'Solution', 'Indicateur'],
+    [
+      ['Faible visibilité', 'Publications\nrégulières', 'Portée et visites\ndu profil'],
+      ['Peu de commandes\nà distance', 'Catalogue et\ncommande en ligne', 'Commandes\nreçues'],
+      ['Erreurs de stock', 'Outil partagé\nde suivi', 'Nombre d’erreurs\nde stock'],
+      ['Réclamations\nmal suivies', 'Outil de\ncentralisation', 'Délai moyen\nde réponse'],
+      ['Faible fidélisation', 'Programme\nde fidélité', 'Taux de réachat'],
+    ],
+  ),
+};
 
 // ==========================================================================
 // CHAPITRE 1 : GÉNÉRALITÉS SUR LE MARKETING DIGITAL
@@ -57,6 +217,7 @@ export const MARKETING_DIGITAL_CH1: CurriculumChapter = {
             "• **Ses buts** : faire connaître une offre, attirer des prospects, fidéliser les clients, développer les ventes.\n" +
             "• **Son périmètre** : réseaux sociaux, mais aussi publicité en ligne, référencement, e-mail, sites Internet, analyse des données et relation client numérique.\n" +
             "• **Sa place** : c’est une composante du marketing, avec les mêmes finalités (comprendre le marché, créer de la valeur, satisfaire le client).",
+          visualSchema: FIG.perimetre,
           keyRule:
             "Réduire le marketing digital aux réseaux sociaux est une erreur classique : c’est un ensemble de canaux et d’outils.",
           exercise: qcm(
@@ -83,6 +244,7 @@ export const MARKETING_DIGITAL_CH1: CurriculumChapter = {
             "• **Finalités identiques** : comprendre le marché, créer de la valeur, satisfaire les clients, contribuer à la performance.\n" +
             "• **Moyens différents** : technologies, plateformes et canaux numériques pour concevoir, promouvoir, distribuer et améliorer les offres.\n" +
             "• **Apports propres** : l’interaction directe avec le public et la mesure fine des résultats.",
+          visualSchema: FIG.place,
           exercise: trou(
             `${C}_p1_q2`,
             "Le marketing digital poursuit les mêmes finalités que le marketing classique ; sa particularité réside surtout dans les ___ utilisés.",
@@ -105,6 +267,7 @@ export const MARKETING_DIGITAL_CH1: CurriculumChapter = {
             "• **Personnalisation** : contenus et offres adaptés aux intérêts et au parcours de chaque client, si les données et autorisations le permettent.\n" +
             "• **Accessibilité** : on communique au-delà de sa zone géographique, selon ses capacités logistiques.\n" +
             "• **Rapidité** : on diffuse, on teste et on ajuste une campagne en peu de temps.",
+          visualSchema: FIG.six,
           konanTip:
             "Pour retenir les six : « I-M-C-P-A-R » (Interactivité, Mesurabilité, Ciblage, Personnalisation, Accessibilité, Rapidité).",
           exercise: qcm(
@@ -126,6 +289,7 @@ export const MARKETING_DIGITAL_CH1: CurriculumChapter = {
             "• **Ciblage** : choisir À QUI on envoie le message (une catégorie de public : âge, ville, centre d’intérêt).\n" +
             "• **Personnalisation** : adapter CE QUE reçoit chaque personne (contenu ou offre selon ses intérêts ou son parcours).\n" +
             "• **Limite commune** : les deux dépendent des données disponibles et des autorisations de la personne.",
+          visualSchema: FIG.cibler,
           exercise: vraiFaux(
             `${C}_p1_q4`,
             "Vrai ou faux : un site de vente qui affiche à chaque visiteur des chaussures proches de celles qu’il a déjà consultées pratique la personnalisation.",
@@ -145,6 +309,7 @@ export const MARKETING_DIGITAL_CH1: CurriculumChapter = {
             "• **Années 2000 — Web participatif** : moteurs de recherche, blogs, commerce électronique, grandes communautés en ligne.\n" +
             "• **Années 2010 — mobile et réseaux sociaux** : smartphones, applications, vidéo en ligne, publicité ciblée.\n" +
             "• **Années 2020 — IA et automatisation** : IA générative, assistants conversationnels, campagnes automatisées ; la vie privée et la qualité des contenus deviennent des préoccupations fortes.",
+          visualSchema: FIG.evolution,
           keyRule:
             "Ces dates sont indicatives : les technologies se diffusent à des rythmes différents selon les pays, les secteurs et les entreprises.",
           exercise: qcm(
@@ -166,6 +331,7 @@ export const MARKETING_DIGITAL_CH1: CurriculumChapter = {
             "• **Avant** : une page d’information fixe, sans réponse possible du visiteur.\n" +
             "• **Aujourd’hui** : commentaires, messageries et avis rendent la communication bidirectionnelle.\n" +
             "Exemple : une page web de 1998 qui présente seulement l’adresse et les horaires d’un magasin est typique de la communication descendante.",
+          visualSchema: FIG.descendante,
           exercise: trou(
             `${C}_p1_q6`,
             "Dans les années 1990, avec les premiers sites d’entreprise, la communication était principalement ___.",
@@ -264,6 +430,7 @@ export const MARKETING_DIGITAL_CH1: CurriculumChapter = {
             "Deux critères montrent bien la différence.\n" +
             "• **Communication** : souvent descendante en traditionnel (l’entreprise parle), interactive et bidirectionnelle en digital (le public répond).\n" +
             "• **Ciblage** : souvent large ou géographique en traditionnel (toute une ville), plus précis en digital selon les données disponibles (âge, intérêts, comportements).",
+          visualSchema: FIG.communication,
           exercise: trou(
             `${C}_p2_q2`,
             "En marketing traditionnel, le ciblage est souvent large ou ___, alors qu’en digital il peut être plus précis selon les données.",
@@ -284,6 +451,7 @@ export const MARKETING_DIGITAL_CH1: CurriculumChapter = {
             "• **Mesure** : souvent indirecte ou estimée en traditionnel, indicateurs numériques en temps réel ou presque en digital.\n" +
             "• **Ajustement** : modifier une affiche ou un spot est long et coûteux ; une campagne digitale se corrige vite.\n" +
             "• **Portée** : locale, régionale ou nationale en traditionnel ; potentiellement internationale en digital.",
+          visualSchema: FIG.quatreCriteres,
           exercise: vraiFaux(
             `${C}_p2_q3`,
             "Vrai ou faux : une entreprise qui a imprimé 5 000 affiches peut en changer le message aussi vite et à aussi faible coût qu’une annonce en ligne.",
@@ -324,6 +492,7 @@ export const MARKETING_DIGITAL_CH1: CurriculumChapter = {
             "Aucune approche n’est parfaite.\n" +
             "• **Limites du traditionnel** : coût de certaines campagnes, difficulté à mesurer précisément les ventes générées, temps nécessaire pour modifier les supports.\n" +
             "• **Limites du digital** : concurrence élevée, dépendance aux plateformes, risques de fraude ou de piratage, commentaires négatifs visibles de tous, obligation de produire régulièrement des contenus pertinents.",
+          visualSchema: FIG.forcesLimites,
           exercise: qcm(
             `${C}_p2_q5`,
             "Un réseau social change ses règles et la page d’une boutique perd la moitié de ses vues en un mois. Quelle limite du marketing digital cette situation illustre-t-elle ?",
@@ -348,6 +517,7 @@ export const MARKETING_DIGITAL_CH1: CurriculumChapter = {
             "• **Principe** : choisir chaque canal pour le public qu’il atteint le mieux.\n" +
             "• **Exemple** : un salon de coiffure pose une affiche devant son local (proximité) et publie ses réalisations en vidéo (ciblage, mesure).\n" +
             "• **Suivi** : on compare ensuite les résultats de chaque canal pour répartir le budget.",
+          visualSchema: FIG.combiner,
           exercise: trou(
             `${C}_p2_q6`,
             "Une stratégie marketing efficace peut ___ les médias traditionnels et les canaux numériques.",
@@ -425,6 +595,7 @@ export const MARKETING_DIGITAL_CH1: CurriculumChapter = {
             "• **D. Mesure des performances** : visiteurs, interactions, clics, demandes, commandes, coût d’acquisition.\n" +
             "• **E. Fidélisation** : newsletters, programmes de fidélité, messages de suivi.\n" +
             "• **F. Connaissance du marché** : avis, commentaires et questions révèlent les attentes.",
+          visualSchema: FIG.avantages,
           exercise: qcm(
             `${C}_p3_q1`,
             "Un restaurant lit chaque semaine les commentaires de ses clients en ligne et découvre une forte demande de plats sans piment. Quel avantage du marketing digital exploite-t-il ?",
@@ -489,6 +660,7 @@ export const MARKETING_DIGITAL_CH1: CurriculumChapter = {
             "• **Taux de clics (CTR)** : clics divisés par impressions, multipliés par 100. Il mesure l’attrait de l’annonce.\n" +
             "• **Taux de conversion** : actions attendues (commandes, inscriptions) divisées par les visites, multipliées par 100. Il mesure l’efficacité de la page et de l’offre.\n" +
             "Exemple : 300 clics pour 10 000 impressions donnent un CTR de 3 % ; 40 commandes pour 1 000 visites donnent un taux de conversion de 4 %.",
+          visualSchema: FIG.taux,
           formula: {
             name: 'Les deux taux',
             formula: '\\text{CTR} = \\dfrac{\\text{clics}}{\\text{impressions}} \\times 100 \\qquad \\text{TC} = \\dfrac{\\text{conversions}}{\\text{visites}} \\times 100',
@@ -513,6 +685,7 @@ export const MARKETING_DIGITAL_CH1: CurriculumChapter = {
             "• **Coût d’acquisition client (CAC)** : dépense divisée par le nombre de nouveaux clients.\n" +
             "• **ROAS** : chiffre d’affaires attribué à la publicité divisé par la dépense publicitaire.\n" +
             "Exemple : 20 000 FCFA pour 400 clics donnent un CPC de 50 FCFA ; 300 000 FCFA de ventes pour 100 000 FCFA de publicité donnent un ROAS de 3.",
+          visualSchema: FIG.roas,
           formula: {
             name: 'Coûts et retour',
             formula: '\\text{CPC} = \\dfrac{\\text{dépense}}{\\text{clics}} \\qquad \\text{CAC} = \\dfrac{\\text{dépense}}{\\text{nouveaux clients}} \\qquad \\text{ROAS} = \\dfrac{\\text{CA attribué}}{\\text{dépense}}',
@@ -634,6 +807,7 @@ export const MARKETING_DIGITAL_CH1: CurriculumChapter = {
             "• **Numérisation** : convertir une information analogique en format numérique. Exemple : scanner une facture papier.\n" +
             "• **Digitalisation des processus** : utiliser des outils numériques pour améliorer une activité. Exemple : automatiser la facturation et le suivi des commandes.\n" +
             "• **Transformation numérique** : faire évoluer toute l’entreprise. Exemple : passer d’un magasin physique à un modèle boutique + commandes en ligne + paiement numérique + livraison.",
+          visualSchema: FIG.troisNotions,
           exercise: trou(
             `${C}_p4_q2`,
             "Photographier les anciens registres de ventes pour les conserver sous forme de fichiers relève de la ___.",
@@ -655,6 +829,7 @@ export const MARKETING_DIGITAL_CH1: CurriculumChapter = {
             "• **Prise de décision** : tableaux de bord et outils d’analyse (ventes, stocks, campagnes, satisfaction).\n" +
             "• **Opérationnelle** : logiciels de gestion, paiements numériques, suivi des stocks.\n" +
             "• **Humaine et organisationnelle** : nouvelles compétences et méthodes, usage responsable des outils.",
+          visualSchema: FIG.cinqDimensions,
           exercise: qcm(
             `${C}_p4_q3`,
             "Une quincaillerie adopte un logiciel qui met à jour ses stocks à chaque vente et accepte le paiement mobile. À quelle dimension de la transformation numérique ce changement appartient-il surtout ?",
@@ -700,6 +875,7 @@ export const MARKETING_DIGITAL_CH1: CurriculumChapter = {
             "• **4. Formation des équipes** : préparer les salariés aux nouveaux outils et méthodes.\n" +
             "• **5. Mise en œuvre progressive** : tester sur une activité limitée, corriger, puis étendre.\n" +
             "• **6. Mesure des résultats** : comparer avant et après, puis améliorer en continu.",
+          visualSchema: FIG.sixEtapes,
           exercise: qcm(
             `${C}_p4_q5`,
             "Une pharmacie teste d’abord son nouveau système de commande en ligne sur une seule catégorie de produits, recueille les remarques et corrige les problèmes avant de l’étendre. Quelle étape applique-t-elle ?",
@@ -726,6 +902,7 @@ export const MARKETING_DIGITAL_CH1: CurriculumChapter = {
             "• **Erreurs de stock** → outil partagé de suivi → nombre d’erreurs de stock.\n" +
             "• **Réclamations mal suivies** → outil de centralisation → délai moyen de réponse.\n" +
             "• **Faible fidélisation** → programme de fidélité → taux de réachat.",
+          visualSchema: FIG.indicateurs,
           exercise: trou(
             `${C}_p4_q6`,
             "Pour savoir si un programme de fidélité fonctionne, l’indicateur le plus adapté est le taux de ___.",

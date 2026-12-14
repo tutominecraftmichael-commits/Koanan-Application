@@ -1,7 +1,116 @@
 import type { CurriculumChapter } from '../../../../lib/curriculum/types';
 import { makePoint, qcm, relier, relierStep, trou, vraiFaux } from './_helpers';
+import { courbe, param, plan, processus } from './_figures';
 
 const C4 = 'lmd_entd_l2_analyse_convexe_ch4';
+
+// Figures dessinées par le code : elles reprennent les nombres de la carte, jamais ceux de la question.
+const FIG = {
+  tangent: plan(
+    'Gradient et direction tangente',
+    'Sur la contrainte x + y = 12, au point (6 ; 6) : le gradient (1 ; 1) est perpendiculaire à la droite, la direction d = (1 ; −1) glisse le long de la contrainte.',
+    {
+      xMin: 0, xMax: 12.5, yMin: 0, yMax: 12.5, pas: 2,
+      droites: [{ a: 1, b: 1, c: 12, color: 'blue', label: 'x + y = 12', labelAt: [10.2, 3.2] }],
+      segments: [
+        { a: [6, 6], b: [8.6, 8.6], color: 'green', arrow: true, label: '∇g = (1 ; 1)', labelAt: [9.6, 9.6] },
+        { a: [6, 6], b: [8.6, 3.4], color: 'orange', arrow: true, label: 'd = (1 ; −1)', labelAt: [9.8, 2.2] },
+        { a: [6, 6], b: [3.4, 8.6], color: 'orange', arrow: true, label: '−d', labelAt: [3, 9.5] },
+        { a: [6.5, 6.5], b: [7, 6], color: 'slate', width: 1.5 },
+        { a: [6.5, 5.5], b: [7, 6], color: 'slate', width: 1.5 },
+      ],
+      points: [{ at: [6, 6], label: '(6 ; 6)', color: 'slate', dx: -52, dy: 4 }],
+    },
+  ),
+  hyperboles: plan(
+    'Une selle dans le plan, un maximum sur la contrainte',
+    'Le long de la droite x + y = 6, xy = 9 − (x − 3)² : la courbe de niveau xy = 9 touche la droite en (3 ; 3), la courbe xy = 4 la coupe deux fois. Sur la contrainte, le maximum vaut 9.',
+    {
+      xMin: 0, xMax: 8, yMin: 0, yMax: 8, pas: 1,
+      droites: [{ a: 1, b: 1, c: 6, color: 'blue' }],
+      textes: [{ at: [6.2, 7.4], text: 'droite x + y = 6', color: 'blue', bold: true }],
+      courbes: [
+        { pts: param((t) => t, (t) => 9 / t, 1.13, 8), color: 'orange', label: 'xy = 9', labelAt: [6.9, 1.9] },
+        { pts: param((t) => t, (t) => 4 / t, 0.5, 8), color: 'violet', dashed: true, label: 'xy = 4', labelAt: [7.2, 0.95] },
+      ],
+      points: [{ at: [3, 3], label: 'maximum (3 ; 3)', color: 'green' }],
+    },
+  ),
+  methode: processus(
+    'La méthode complète en un coup d’œil',
+    'Chaque problème avec contraintes d’égalité suit le même chemin, de la formulation à la conclusion chiffrée.',
+    {
+      direction: 'vertical',
+      steps: [
+        { label: 'Formuler', sublabel: 'existence, régularité des contraintes', kind: 'start', color: 'blue' },
+        { label: 'Lagrangien et premier ordre', sublabel: 'candidats, points non admissibles écartés', kind: 'process', color: 'violet' },
+        { label: 'Second ordre', sublabel: 'hessienne bordée ou réduite', kind: 'process', color: 'orange' },
+        { label: 'Local ou global ?', sublabel: 'convexité, substitution, comparaison', kind: 'decision', color: 'slate' },
+        { label: 'Conclure', sublabel: 'valeur chiffrée, avec unités', kind: 'end', color: 'green' },
+      ],
+    },
+  ),
+  cloture: plan(
+    'Rectangle adossé à un mur',
+    'Avec 60 m de clôture sur trois côtés (2x + y = 60), Lagrange donne y = 2x : 15 m de profondeur, 30 m le long du mur, soit 450 m².',
+    {
+      xMin: -4, xMax: 36, yMin: -4, yMax: 19, pas: 0, axes: false,
+      zones: [{ pts: [[2, 0], [32, 0], [32, 15], [2, 15]], color: 'green', label: 'aire 450 m²', labelAt: [17, 7.5], opacity: 0.6 }],
+      segments: [
+        { a: [-2, 15], b: [36, 15], color: 'slate', width: 7 },
+        { a: [2, 15], b: [2, 0], color: 'orange', width: 3.5 },
+        { a: [2, 0], b: [32, 0], color: 'orange', width: 3.5 },
+        { a: [32, 0], b: [32, 15], color: 'orange', width: 3.5 },
+      ],
+      textes: [
+        { at: [17, 17.2], text: 'mur (pas de clôture)', color: 'slate', bold: true },
+        { at: [-1.4, 7.5], text: 'x = 15 m', color: 'orange', bold: true },
+        { at: [35.4, 7.5], text: 'x = 15 m', color: 'orange', bold: true },
+        { at: [17, -2.4], text: 'y = 30 m', color: 'orange', bold: true },
+      ],
+    },
+  ),
+  budget: plan(
+    'Droite de budget et courbe de niveau tangente',
+    'Maximiser ln x + ln y sous x + y = 10 (a = b = 1) : la courbe de niveau xy = 25 touche la droite de budget en (5 ; 5), moitié du budget pour chaque bien. Les niveaux plus bas, comme xy = 16, la coupent.',
+    {
+      xMin: 0, xMax: 11, yMin: 0, yMax: 11, pas: 1,
+      droites: [{ a: 1, b: 1, c: 10, color: 'blue' }],
+      textes: [{ at: [8.4, 10.2], text: 'droite x + y = 10', color: 'blue', bold: true }],
+      courbes: [
+        { pts: param((t) => t, (t) => 25 / t, 2.28, 11), color: 'green', label: 'xy = 25', labelAt: [9.4, 3.4] },
+        { pts: param((t) => t, (t) => 16 / t, 1.46, 11), color: 'violet', dashed: true, label: 'xy = 16', labelAt: [10, 1] },
+      ],
+      points: [{ at: [5, 5], label: 'optimum (5 ; 5)', color: 'green' }],
+    },
+  ),
+  multiplicateur: courbe(
+    'Valeur optimale et multiplicateur',
+    'V(B) = 2B² ÷ 3 : en B = 12, la tangente a pour pente V′(12) = 16 = −λ*. Une unité de contrainte en plus coûte donc environ 16.',
+    {
+      xMin: 0, xMax: 15, yMin: 0, yMax: 160, xStep: 1, yStep: 20, xLabel: 'B', yLabel: 'V',
+      curves: [
+        { label: 'V(B) = 2B² ÷ 3', color: 'blue', pieces: [{ expr: '2*x^2/3', from: 0, to: 15 }] },
+        { label: 'tangente de pente 16', color: 'orange', pieces: [{ expr: '16*x-96', from: 7.5, to: 15 }] },
+      ],
+      points: [{ x: 12, y: 96, label: '(12 ; 96)', color: 'orange' }],
+    },
+  ),
+  marge: plan(
+    'Programme linéaire : l’optimum est un sommet',
+    'Marge 350x + 600y avec 10x + 20y ≤ 480 et x ≤ 40 : la droite de niveau « marge = 16 400 » (pointillés) touche la zone admissible au sommet (40 ; 4).',
+    {
+      xMin: 0, xMax: 50, yMin: 0, yMax: 28, pas: 5,
+      zones: [{ pts: [[0, 0], [40, 0], [40, 4], [0, 24]], color: 'blue', label: 'admissible', labelAt: [15, 7] }],
+      droites: [
+        { a: 10, b: 20, c: 480, color: 'blue', label: '10x + 20y = 480', labelAt: [10, 13.5] },
+        { a: 1, b: 0, c: 40, color: 'slate', dashed: true, label: 'x = 40', labelAt: [44, 25] },
+        { a: 350, b: 600, c: 16400, color: 'orange', dashed: true, label: 'marge = 16 400', labelAt: [33, 12.5] },
+      ],
+      points: [{ at: [40, 4], label: 'optimum (40 ; 4)', color: 'green', dx: 6, dy: -10 }],
+    },
+  ),
+};
 
 // ==========================================================================
 // CHAPITRE 4 : OPTIMISATION AVEC CONTRAINTES D'ÉGALITÉ
@@ -104,6 +213,7 @@ export const ANALYSE_CONVEXE_CH4: CurriculumChapter = {
             "• **Dimension** : n − m.\n" +
             "• **Exemple** : pour x + y = 12, d₁ + d₂ = 0, soit d = t(1 ; −1).\n" +
             "• **Sur une contrainte courbe**, la tangente ne décrit les déplacements qu’au premier ordre.",
+          visualSchema: FIG.tangent,
           exercise: qcm(
             `${C4}_p1_q3`,
             "Quelle direction engendre l’espace tangent de la contrainte 2x + 3y = 12 ?",
@@ -309,6 +419,7 @@ export const ANALYSE_CONVEXE_CH4: CurriculumChapter = {
             "• **Exemple** : xy a une hessienne indéfinie, pourtant xy sous x + y = 6 a un maximum en (3 ; 3).\n" +
             "• **Sylvester** ne s’applique pas à B : son premier coefficient est nul.\n" +
             "• **Seule compte** la courbure le long de la contrainte.",
+          visualSchema: FIG.hyperboles,
           exercise: vraiFaux(
             `${C4}_p2_q5`,
             "Vrai ou faux : comme la hessienne ordinaire de f(x, y) = xy est indéfinie, le problème « maximiser xy sous x + y = 6 » ne peut pas avoir de maximum.",
@@ -495,6 +606,7 @@ export const ANALYSE_CONVEXE_CH4: CurriculumChapter = {
             "• **4-5** : construire L, résoudre le premier ordre, éliminer les points non admissibles.\n" +
             "• **6** : second ordre (bordée ou réduite).\n" +
             "• **7-8** : portée locale ou globale, puis conclusion chiffrée avec unités.",
+          visualSchema: FIG.methode,
           exercise: qcm(
             `${C4}_p3_q6`,
             "Dans la méthode complète, que fait-on juste après avoir résolu le système du premier ordre et éliminé les points non admissibles ?",
@@ -591,6 +703,7 @@ export const ANALYSE_CONVEXE_CH4: CurriculumChapter = {
             "• **Programme** : maximiser xy sous 2x + y = longueur de clôture.\n" +
             "• **Lagrange** : y = 2x.\n" +
             "• **Exemple** : 60 m donnent 15 m × 30 m, soit 450 m².",
+          visualSchema: FIG.cloture,
           exercise: qcm(
             `${C4}_p4_q2`,
             "Un rectangle adossé à un mur est clôturé sur trois côtés (deux largeurs x et une longueur y) avec 80 m de clôture. Quelle est l’aire maximale ?",
@@ -629,6 +742,7 @@ export const ANALYSE_CONVEXE_CH4: CurriculumChapter = {
             "• **Solution** : x* = aM ÷ (p(a + b)) et y* = bM ÷ (q(a + b)).\n" +
             "• **Ce sont des modèles pédagogiques**, pas des lois du comportement.",
           formula: { name: 'Allocation', formula: 'x^* = \\dfrac{aM}{p(a+b)}, \\quad y^* = \\dfrac{bM}{q(a+b)}' },
+          visualSchema: FIG.budget,
           exercise: qcm(
             `${C4}_p4_q4`,
             "Quelle est la solution de « maximiser 2 ln x + ln y sous x + y = 9 », avec x > 0 et y > 0 ?",
@@ -649,6 +763,7 @@ export const ANALYSE_CONVEXE_CH4: CurriculumChapter = {
             "• **Relation** : V′(B) = −λ*(B) avec la convention L = f + λg.\n" +
             "• **À B = 12** : une unité de plus coûte environ 16.",
           formula: { name: 'Sensibilité', formula: "V'(B) = -\\lambda^*(B)" },
+          visualSchema: FIG.multiplicateur,
           exercise: qcm(
             `${C4}_p4_q5`,
             "Pour le coût x² + 2y² sous x + y = B, le coût optimal vaut V(B) = 2B² ÷ 3. Environ de combien augmente-t-il quand B passe de 9 à 10 ?",
@@ -668,6 +783,7 @@ export const ANALYSE_CONVEXE_CH4: CurriculumChapter = {
             "• **Exemple** : 350x + 600y = 30(10x + 20y) + 50x ≤ 30 × 480 + 50 × 40.\n" +
             "• **Si un point admissible atteint la borne**, il est optimal.\n" +
             "• **Vérifier** ensuite chaque ressource : certaines restent inutilisées.",
+          visualSchema: FIG.marge,
           exercise: qcm(
             `${C4}_p4_q6`,
             "Une marge vaut 300x + 500y, avec 10x + 20y ≤ 400, x ≤ 30 et x, y ≥ 0. En écrivant 300x + 500y = 25(10x + 20y) + 50x, quelle borne obtient-on, et quel point l’atteint ?",

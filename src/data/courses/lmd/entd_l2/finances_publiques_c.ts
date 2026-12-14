@@ -1,5 +1,191 @@
 import type { CurriculumChapter } from '../../../../lib/curriculum/types';
 import { makePoint, qcm, relier, relierStep, trou, vraiFaux } from './_helpers';
+import { chaines, echanges, entonnoir, etoile, frise, processus, pyramide } from './_figures';
+
+// Schémas dessinés par le code : contenu de la carte, jamais les données de la question.
+const FIG = {
+  integre: etoile(
+    'Un système intégré',
+    'Tous les acteurs du budget travaillent sur la même base : chaque opération est tracée et les crédits sont contrôlés en temps réel.',
+    'Base de données\ncommune',
+    [
+      { label: 'Préparation', color: 'blue' },
+      { label: 'Exécution', color: 'violet' },
+      { label: 'Comptabilité', color: 'green' },
+      { label: 'Clôture', color: 'orange' },
+    ],
+  ),
+  systemes: frise('Les systèmes successifs', 'Du suivi de l’exécution à la gestion complète du budget-programme.', [
+    { date: 'Dès 2000', label: 'SIGFiP, complété\npar le SIGBUD', color: 'slate' },
+    { date: '2021', label: 'SIGOBE\nbudget-programme', color: 'blue' },
+    { date: '2023', label: 'SIGOBE\nétendu', color: 'violet' },
+    { date: 'Janvier 2024', label: 'loi de finances\nexécutable\ndans le système', color: 'green' },
+  ]),
+  controlesDemat: chaines(
+    'Un contrôle automatique à chaque étape',
+    'La chaîne dématérialisée remplace le papier et trace chaque visa.',
+    ['Étape', 'Contrôle automatique'],
+    [
+      ['Engagement', 'crédit disponible, imputation'],
+      ['Visa', 'régularité, pièces jointes'],
+      ['Liquidation', 'commande, livraison, facture'],
+      ['Ordonnancement', 'cohérence avec les étapes\nprécédentes'],
+      ['Paiement', 'pièces, identité bancaire\ndu créancier'],
+    ],
+    ['slate', 'blue'],
+  ),
+  paiement: processus('Sécuriser le paiement', 'Le système bloque un fraudeur qui remplacerait le numéro de compte du fournisseur par le sien.', {
+    direction: 'vertical',
+    steps: [
+      { label: 'Ordre de paiement', kind: 'start', color: 'slate' },
+      { label: 'Le compte est-il celui enregistré pour ce fournisseur ?', kind: 'decision', color: 'violet', branchLabel: 'Non', branchTarget: 'paiement bloqué' },
+      { label: 'Règlement rapide et tracé', kind: 'end', color: 'green' },
+    ],
+  }),
+  risquesSI: etoile(
+    'Les risques d’un système budgétaire',
+    'Le numérique ajoute ses propres risques à ceux de la dépense.',
+    'Système\nbudgétaire',
+    [
+      { label: 'Pannes', color: 'orange' },
+      { label: 'Cyberattaques,\nfuites', color: 'violet' },
+      { label: 'Droits d’accès\nmal gérés', color: 'blue' },
+      { label: 'Données de\nmauvaise qualité', color: 'slate' },
+      { label: 'Dépendance\nà un prestataire', color: 'green' },
+    ],
+    'orange',
+  ),
+  parades: chaines(
+    'À chaque risque, sa parade',
+    'Les mesures de maîtrise se combinent avec la formation des utilisateurs.',
+    ['Risque', 'Parade'],
+    [
+      ['Pannes', 'sauvegardes, site de secours,\nprocédure dégradée'],
+      ['Cyberattaques', 'authentification renforcée,\nmises à jour, surveillance'],
+      ['Droits d’accès', 'profils séparés,\nrevue des habilitations'],
+      ['Qualité des données', 'contrôles de saisie,\nformation'],
+    ],
+    ['orange', 'green'],
+  ),
+  open: chaines(
+    'PDF ou données ouvertes ?',
+    'Le budget ouvert publie des données complètes, à temps, accessibles et réutilisables.',
+    ['Publication', 'Lisible par machine', 'Open data'],
+    [
+      ['PDF scanné', 'non', 'non'],
+      ['Tableur, CSV,\nformat ouvert', 'oui', 'oui'],
+    ],
+    ['slate', 'blue', 'green'],
+  ),
+  huitDocs: frise('Les huit documents budgétaires clés', 'L’enquête sur le budget ouvert vérifie qu’ils sont publiés, deux par moment du cycle.', [
+    { date: 'Avant le vote', label: 'déclaration préalable,\nproposition\nde l’exécutif', color: 'blue' },
+    { date: 'Le vote', label: 'loi de finances\nadoptée, budget\ncitoyen', color: 'violet' },
+    { date: 'Pendant', label: 'rapports en cours\nd’année, examen\nà mi-parcours', color: 'orange' },
+    { date: 'Après', label: 'rapport de fin\nd’année, rapport\nd’audit', color: 'green' },
+  ]),
+  initiatives: etoile(
+    'Les initiatives de transparence',
+    'Le budget citoyen est publié depuis 2019, vulgarisé avec la société civile.',
+    'Transparence\nbudgétaire',
+    [
+      { label: 'Portail de\ndonnées ouvertes', color: 'blue' },
+      { label: 'Budget citoyen\ndepuis 2019', color: 'green' },
+      { label: 'Partenariat\ninternational', color: 'violet' },
+    ],
+    'green',
+  ),
+  criteres: pyramide('Les cinq critères d’un jeu de données', 'On passe chaque fichier au crible des cinq questions.', {
+    style: 'stack',
+    layers: [
+      { badge: '1', title: 'Exhaustivité', subtitle: 'tout le périmètre est-il couvert ?', color: 'blue' },
+      { badge: '2', title: 'Actualité', subtitle: 'est-il à jour ?', color: 'violet' },
+      { badge: '3', title: 'Format', subtitle: 'est-il lisible par machine ?', color: 'orange' },
+      { badge: '4', title: 'Granularité', subtitle: 'descend-il au programme et à l’action ?', color: 'slate' },
+      { badge: '5', title: 'Réutilisabilité', subtitle: 'variables documentées, licence claire ?', color: 'green' },
+    ],
+  }),
+  teleproc: echanges('Le portail de téléprocédures', 'Sans déplacement, de façon sécurisée, avec l’historique du dossier.', [
+    { gauche: 'Entreprise', droite: 'Portail\nfiscal', aller: 'déclaration, paiement', retour: 'historique, justificatifs', couleurs: ['slate', 'blue'] },
+  ]),
+  parcours: processus('Le parcours du contribuable en ligne', 'Six étapes, de l’activation du compte au suivi du dossier.', {
+    direction: 'vertical',
+    steps: [
+      { label: '1. Identification', sublabel: 'compte activé', kind: 'start', color: 'slate' },
+      { label: '2. Authentification', sublabel: 'identifiants sécurisés', kind: 'process', color: 'blue' },
+      { label: '3. Télédéclaration', sublabel: 'cohérence automatique des montants', kind: 'process', color: 'violet' },
+      { label: '4. Validation', sublabel: 'signature électronique, accusé de réception', kind: 'process', color: 'orange' },
+      { label: '5. Télépaiement', sublabel: 'montant et référence exacts', kind: 'process', color: 'blue' },
+      { label: '6. Suivi', sublabel: 'historique et justificatifs', kind: 'end', color: 'green' },
+    ],
+  }),
+  fne: etoile(
+    'La certification d’une facture électronique',
+    'Elle s’émet depuis un logiciel de gestion, une plateforme web ou une application mobile.',
+    'Facture\ncertifiée',
+    [
+      { label: 'Numéro fiscal\nen temps réel', color: 'blue' },
+      { label: 'QR code', color: 'violet' },
+      { label: 'Cachet fiscal\nélectronique', color: 'green' },
+    ],
+    'violet',
+  ),
+  recoupement: echanges('Le recoupement de la TVA', 'Les deux montants deviennent comparables : fausses factures et ventes non déclarées apparaissent.', [
+    { gauche: 'Fournisseur', droite: 'Administration\nfiscale', aller: 'TVA collectée', couleurs: ['slate', 'blue'] },
+    { gauche: 'Client', droite: 'Administration\nfiscale', aller: 'TVA déduite', couleurs: ['slate', 'blue'] },
+  ]),
+  ecart: chaines(
+    'Un écart repéré par recoupement',
+    'Exemple de la carte : l’écart de 1 440 000 − 540 000 = 900 000 FCFA déclenche un contrôle ciblé.',
+    ['Déclarant', 'Montant HT', 'TVA à 18 %'],
+    [
+      ['Client', '8 000 000', 'déduite :\n1 440 000'],
+      ['Fournisseur', '3 000 000', 'collectée :\n540 000'],
+    ],
+    ['slate', 'blue', 'orange'],
+  ),
+  progressif: frise('Un déploiement progressif', 'Imposer tout d’un coup à tous risquerait de pousser les petits vers l’informel.', [
+    { date: 'D’abord', label: 'grandes\nentreprises', color: 'blue' },
+    { date: 'Ensuite', label: 'petites entreprises,\naccompagnées', color: 'violet' },
+    { date: 'Pour tous', label: 'outils compatibles\net formation', color: 'green' },
+  ]),
+  guichet: echanges('Le guichet unique électronique', 'Un point de dépôt unique au lieu de plusieurs administrations.', [
+    { gauche: 'Opérateur', droite: 'Guichet\nunique', aller: 'documents', couleurs: ['slate', 'blue'] },
+    { gauche: 'Guichet\nunique', droite: 'Système de\ndédouanement', aller: 'dossier', retour: 'droits et taxes', couleurs: ['blue', 'violet'] },
+  ]),
+  dedouanement: processus('Les étapes d’une importation', 'Du dossier préalable à l’enlèvement de la marchandise.', {
+    direction: 'vertical',
+    steps: [
+      { label: '1. Dossier préalable', sublabel: 'documents, autorisations : guichet unique', kind: 'start', color: 'blue' },
+      { label: '2. Classification et valeur', sublabel: 'rapport final de classification et de valeur', kind: 'process', color: 'violet' },
+      { label: '3. Déclaration en douane', sublabel: 'par le transitaire, dans le système', kind: 'process', color: 'orange' },
+      { label: '4. Liquidation et paiement', sublabel: 'droits et taxes, avec la banque', kind: 'process', color: 'slate' },
+      { label: '5. Contrôle puis enlèvement', sublabel: 'documentaire, scanner, physique', kind: 'end', color: 'green' },
+    ],
+  }),
+  recouvrement: processus('Le recouvrement par paiement mobile', 'Six étapes, de l’avis de paiement au justificatif.', {
+    direction: 'vertical',
+    steps: [
+      { label: '1. Avis de paiement', sublabel: 'montant et référence', kind: 'start', color: 'slate' },
+      { label: '2. Choix du canal', sublabel: 'banque, carte, mobile', kind: 'process', color: 'blue' },
+      { label: '3. Paiement', sublabel: 'confirmation en temps réel', kind: 'process', color: 'violet' },
+      { label: '4. Notification', sublabel: 'rapprochement automatique', kind: 'process', color: 'orange' },
+      { label: '5. Reversement au Trésor', sublabel: 'comptabilisation', kind: 'process', color: 'blue' },
+      { label: '6. Justificatif', sublabel: 'mise à jour du dossier', kind: 'end', color: 'green' },
+    ],
+  }),
+  indicateurs: entonnoir(
+    'Le taux de télédéclaration',
+    'Exemple de la carte : la part des déclarations déposées en ligne.',
+    [{ label: '12 000 déclarations' }, { label: '9 000 en ligne' }],
+    [{ apres: 0, text: 'taux = 9 000 ÷ 12 000\n= 75 %' }],
+  ),
+  cout: entonnoir(
+    'Le coût de collecte',
+    'Exemple de la carte : plus le coût est faible, plus le recouvrement est efficace.',
+    [{ label: 'recettes : 400 millions' }, { label: 'coûts : 2 millions' }],
+    [{ apres: 0, text: 'coût = 2 ÷ 400 × 100\n= 0,5 %' }],
+  ),
+};
 
 const C5 = 'lmd_entd_l2_finances_publiques_ch5';
 const C6 = 'lmd_entd_l2_finances_publiques_ch6';
@@ -56,6 +242,7 @@ export const FINANCES_PUBLIQUES_CH5: CurriculumChapter = {
             "Un système intégré relie tous les acteurs du budget autour d’une base de données commune.\n" +
             "• **Couvre** : préparation, exécution, comptabilité et clôture.\n" +
             "• **Objectifs** : tracer chaque opération, contrôler les crédits en temps réel, produire rapidement des états fiables.",
+          visualSchema: FIG.integre,
           exercise: qcm(
             `${C5}_p1_q1`,
             "Quel est l’un des objectifs principaux d’un système intégré de gestion des finances publiques ?",
@@ -81,6 +268,7 @@ export const FINANCES_PUBLIQUES_CH5: CurriculumChapter = {
             "• **SIGBUD** : complément du SIGFiP pour préparer le budget annuel, transféré au SIGFiP après le vote.\n" +
             "• **SIGOBE** (2021, étendu en 2023) : élaboration, exécution et clôture du budget-programme.\n" +
             "• **Arrêté de janvier 2024** : la loi de finances promulguée est rendue exécutable directement dans le SIGOBE.",
+          visualSchema: FIG.systemes,
           exercise: trou(
             `${C5}_p1_q2`,
             "Le système mis en place en 2021 pour gérer l’élaboration, l’exécution et la clôture du budget-programme s’appelle le ___.",
@@ -102,6 +290,7 @@ export const FINANCES_PUBLIQUES_CH5: CurriculumChapter = {
             "• **Liquidation** : rapprochement commande, livraison, facture ; moins d’erreurs.\n" +
             "• **Ordonnancement** : cohérence avec engagement et liquidation ; fin du papier.\n" +
             "• **Paiement** : pièces et identité bancaire du créancier ; règlement rapide et tracé.",
+          visualSchema: FIG.controlesDemat,
           exercise: qcm(
             `${C5}_p1_q3`,
             "Dans une chaîne de la dépense dématérialisée, quel contrôle automatique est effectué au moment de la liquidation ?",
@@ -126,6 +315,7 @@ export const FINANCES_PUBLIQUES_CH5: CurriculumChapter = {
             "• **Risque évité** : un fraudeur remplace le numéro de compte du fournisseur par le sien.\n" +
             "• **Contrôle** : le compte bancaire doit correspondre à celui enregistré pour ce fournisseur.\n" +
             "• **Gain** : règlement rapide et tracé, fraude plus difficile.",
+          visualSchema: FIG.paiement,
           exercise: vraiFaux(
             `${C5}_p1_q4`,
             "Vrai ou faux : dans une chaîne dématérialisée, le contrôle de l’identité bancaire du créancier au moment du paiement aide à éviter les détournements vers un faux compte.",
@@ -145,6 +335,7 @@ export const FINANCES_PUBLIQUES_CH5: CurriculumChapter = {
             "• **Cyberattaques et fuites** de données.\n" +
             "• **Droits d’accès mal gérés** : un même agent qui peut engager et valider.\n" +
             "• **Données de mauvaise qualité**, dépendance envers un prestataire, besoin de formation.",
+          visualSchema: FIG.risquesSI,
           exercise: qcm(
             `${C5}_p1_q5`,
             "Dans un système budgétaire, un agent dispose des droits pour créer un engagement ET pour le valider lui-même. Quel principe est menacé ?",
@@ -170,6 +361,7 @@ export const FINANCES_PUBLIQUES_CH5: CurriculumChapter = {
             "• **Cyberattaques** : authentification forte, mises à jour, surveillance.\n" +
             "• **Droits d’accès** : profils séparés, revue régulière des habilitations.\n" +
             "• **Qualité des données** : contrôles de saisie, formation des utilisateurs.",
+          visualSchema: FIG.parades,
           exercise: trou(
             `${C5}_p1_q6`,
             "Pour éviter qu’un pirate se connecte avec un simple mot de passe volé, on impose une authentification ___.",
@@ -236,6 +428,7 @@ export const FINANCES_PUBLIQUES_CH5: CurriculumChapter = {
             "Un budget ouvert publie ses documents et ses données de façon complète, à temps, accessible et réutilisable.\n" +
             "• **Open data budgétaire** : des fichiers exploitables (tableurs, formats ouverts), pas seulement des PDF.\n" +
             "• **Utilisateurs** : chercheurs, médias, citoyens.",
+          visualSchema: FIG.open,
           exercise: vraiFaux(
             `${C5}_p2_q1`,
             "Vrai ou faux : publier le budget uniquement sous forme de PDF scannés suffit pour parler d’open data budgétaire.",
@@ -255,6 +448,7 @@ export const FINANCES_PUBLIQUES_CH5: CurriculumChapter = {
             "• **Le vote** : loi de finances adoptée, budget citoyen.\n" +
             "• **Pendant l’exécution** : rapports en cours d’année, examen à mi-parcours.\n" +
             "• **Après** : rapport de fin d’année, rapport d’audit.",
+          visualSchema: FIG.huitDocs,
           exercise: qcm(
             `${C5}_p2_q2`,
             "Parmi les huit documents de l’enquête sur le budget ouvert, lequel présente les conclusions de l’institution supérieure de contrôle ?",
@@ -274,6 +468,7 @@ export const FINANCES_PUBLIQUES_CH5: CurriculumChapter = {
             "• **Portail de données ouvertes**.\n" +
             "• **Budget citoyen** publié depuis 2019, vulgarisé avec la société civile.\n" +
             "• **Partenariat pour un gouvernement ouvert** : engagements internationaux de transparence.",
+          visualSchema: FIG.initiatives,
           exercise: trou(
             `${C5}_p2_q3`,
             "Le partenariat international dans lequel des États prennent des engagements de transparence s’appelle le Partenariat pour un gouvernement ___.",
@@ -333,6 +528,7 @@ export const FINANCES_PUBLIQUES_CH5: CurriculumChapter = {
             "• **Format** : est-il lisible par machine ?\n" +
             "• **Granularité** : descend-il au programme et à l’action ?\n" +
             "• **Réutilisabilité** : variables documentées, licence claire ?",
+          visualSchema: FIG.criteres,
           exercise: qcm(
             `${C5}_p2_q6`,
             "Un fichier CSV à jour, complet et détaillé par action est publié, mais sans aucune explication des colonnes ni licence d’utilisation. Quel critère reste à améliorer ?",
@@ -414,6 +610,7 @@ export const FINANCES_PUBLIQUES_CH6: CurriculumChapter = {
             "Le portail de téléprocédures fiscales permet de déclarer et de payer ses impôts en ligne.\n" +
             "• **Avantages** : sans déplacement, sécurisé, avec l’historique du dossier.\n" +
             "• **Identifiant** : le numéro de compte contribuable.",
+          visualSchema: FIG.teleproc,
           exercise: trou(
             `${C6}_p1_q1`,
             "Sur le portail de téléprocédures fiscales, le contribuable est identifié par son numéro de compte ___.",
@@ -436,6 +633,7 @@ export const FINANCES_PUBLIQUES_CH6: CurriculumChapter = {
             "• **4. Validation** : signature électronique, accusé de réception.\n" +
             "• **5. Télépaiement** : ordre de virement, montant et référence exacts.\n" +
             "• **6. Suivi** : historique et justificatifs.",
+          visualSchema: FIG.parcours,
           exercise: qcm(
             `${C6}_p1_q2`,
             "À quelle étape du parcours de téléprocédure le contribuable obtient-il un accusé de réception daté de son dépôt ?",
@@ -455,6 +653,7 @@ export const FINANCES_PUBLIQUES_CH6: CurriculumChapter = {
             "• **Déploiement** : progressif en 2025, d’abord le régime réel normal, puis les régimes simplifiés et les micro-entreprises.\n" +
             "• **Certification** : numéro fiscal généré en temps réel, QR code, cachet fiscal électronique.\n" +
             "• **Émission** : logiciel de gestion intégré, plateforme web ou application mobile.",
+          visualSchema: FIG.fne,
           exercise: qcm(
             `${C6}_p1_q3`,
             "Quel élément ne fait PAS partie de la certification d’une facture normalisée électronique ?",
@@ -480,6 +679,7 @@ export const FINANCES_PUBLIQUES_CH6: CurriculumChapter = {
             "• **Recoupement** : TVA collectée par le fournisseur et TVA déduite par le client deviennent comparables.\n" +
             "• **Fraude plus difficile** : fausses factures et ventes non déclarées apparaissent.\n" +
             "• **Pour l’entreprise** : exigence de conformité et outils compatibles.",
+          visualSchema: FIG.recoupement,
           exercise: vraiFaux(
             `${C6}_p1_q4`,
             "Vrai ou faux : avec la facture normalisée électronique, l’administration peut comparer la TVA collectée par un fournisseur avec la TVA déduite par son client.",
@@ -497,6 +697,7 @@ export const FINANCES_PUBLIQUES_CH6: CurriculumChapter = {
             "On compare la TVA déduite par le client et celle déclarée par le fournisseur.\n" +
             "• **Exemple** : client 8 000 000 HT, TVA déduite 1 440 000 ; fournisseur 3 000 000 HT déclarés, TVA collectée 540 000.\n" +
             "• **Écart** : 1 440 000 − 540 000 = 900 000 FCFA, qui déclenche un contrôle ciblé.",
+          visualSchema: FIG.ecart,
           exercise: qcm(
             `${C6}_p1_q5`,
             "Un client déduit la TVA sur 4 000 000 FCFA hors taxe d’achats auprès d’un fournisseur, qui n’a déclaré que 2 500 000 FCFA de ventes à ce client, au taux de 18 %. Quel est l’écart de TVA repéré ?",
@@ -517,6 +718,7 @@ export const FINANCES_PUBLIQUES_CH6: CurriculumChapter = {
             "• **Formation** : savoir émettre une facture certifiée.\n" +
             "• **Déploiement progressif** : commencer par les grandes entreprises, accompagner ensuite les petites.\n" +
             "• **Piège** : imposer d’un coup à tous, au risque de pousser les petits vers l’informel.",
+          visualSchema: FIG.progressif,
           exercise: trou(
             `${C6}_p1_q6`,
             "La facture normalisée électronique a été déployée par étapes, en commençant par les entreprises du régime ___ normal.",
@@ -586,6 +788,7 @@ export const FINANCES_PUBLIQUES_CH6: CurriculumChapter = {
             "Le guichet unique électronique centralise les formalités d’import et d’export.\n" +
             "• **Principe** : l’opérateur dépose ses documents en un point unique, au lieu de passer par plusieurs administrations.\n" +
             "• **Lien** : il est relié au système de dédouanement automatisé, qui traite les déclarations et calcule les droits et taxes.",
+          visualSchema: FIG.guichet,
           exercise: vraiFaux(
             `${C6}_p2_q1`,
             "Vrai ou faux : grâce au guichet unique électronique, un importateur dépose ses documents en un seul point au lieu de se rendre dans plusieurs administrations.",
@@ -606,6 +809,7 @@ export const FINANCES_PUBLIQUES_CH6: CurriculumChapter = {
             "• **3. Déclaration en douane** : le transitaire, dans le système de dédouanement.\n" +
             "• **4. Liquidation et paiement** des droits et taxes, avec la banque.\n" +
             "• **5. Contrôle** (documentaire, scanner, physique) puis enlèvement.",
+          visualSchema: FIG.dedouanement,
           exercise: qcm(
             `${C6}_p2_q2`,
             "Quel acteur dépose en principe la déclaration en douane dans le système de dédouanement pour le compte de l’importateur ?",
@@ -628,6 +832,7 @@ export const FINANCES_PUBLIQUES_CH6: CurriculumChapter = {
             "• **4.** Notification à l’administration et rapprochement automatique.\n" +
             "• **5.** Reversement au Trésor et comptabilisation.\n" +
             "• **6.** Justificatif et mise à jour du dossier.",
+          visualSchema: FIG.recouvrement,
           exercise: trou(
             `${C6}_p2_q3`,
             "Pour que l’administration puisse rapprocher automatiquement un paiement mobile du bon contribuable, chaque avis de paiement doit porter une référence ___.",
@@ -670,6 +875,7 @@ export const FINANCES_PUBLIQUES_CH6: CurriculumChapter = {
             "• **Taux de télédéclaration** : déclarations en ligne ÷ déclarations totales ; exemple 9 000 ÷ 12 000 = 75 %.\n" +
             "• **Coût de collecte** : coûts ÷ recettes collectées ; exemple 2 millions ÷ 400 millions = 0,5 %.\n" +
             "• **Autres** : délai entre échéance et encaissement, taux d’erreurs et de rejets.",
+          visualSchema: FIG.indicateurs,
           formula: { name: 'Taux de télédéclaration', formula: '\\dfrac{\\text{déclarations en ligne}}{\\text{déclarations totales}} \\times 100' },
           exercise: qcm(
             `${C6}_p2_q5`,
@@ -690,6 +896,7 @@ export const FINANCES_PUBLIQUES_CH6: CurriculumChapter = {
             "• **Formule** : coûts de collecte ÷ recettes collectées × 100.\n" +
             "• **Lecture** : plus il est faible, plus le recouvrement est efficace.\n" +
             "• **Intérêt** : comparer un canal numérique et un guichet physique.",
+          visualSchema: FIG.cout,
           formula: { name: 'Coût de collecte', formula: '\\dfrac{\\text{coûts de collecte}}{\\text{recettes collectées}} \\times 100' },
           exercise: qcm(
             `${C6}_p2_q6`,

@@ -1,8 +1,365 @@
 import type { CurriculumChapter } from '../../../../lib/curriculum/types';
 import { makePoint, qcm, relier, relierStep, trou, vraiFaux } from './_helpers';
+import { barres, chaines, droiteNum, echanges, emboites, etoile, frise, matrice, param, plan, processus, pyramide } from './_figures';
 
 const C1 = 'lmd_entd_l2_finances_publiques_ch1';
 const C2 = 'lmd_entd_l2_finances_publiques_ch2';
+
+// Schémas dessinés par le code : contenu de la carte, jamais les données de la question.
+type Pt = [number, number];
+const rect = (x1: number, y1: number, x2: number, y2: number): Pt[] => [[x1, y1], [x2, y1], [x2, y2], [x1, y2]];
+const FIG = {
+  personnes: etoile(
+    'Les personnes publiques',
+    'Les finances publiques régissent les ressources et les dépenses des personnes morales de droit public.',
+    'Finances\npubliques',
+    [
+      { label: 'État', color: 'blue' },
+      { label: 'Collectivités\nterritoriales', color: 'violet' },
+      { label: 'Organismes de\nsécurité sociale', color: 'green' },
+      { label: 'Établissements\npublics', color: 'orange' },
+    ],
+  ),
+  perimetre: pyramide('Le périmètre des finances publiques', 'Cinq catégories d’acteurs publics, du cœur de l’État jusqu’au secteur public élargi.', {
+    style: 'stack',
+    layers: [
+      { badge: '1', title: 'État', subtitle: 'ministères, institutions ; budget général voté par le Parlement', color: 'blue' },
+      { badge: '2', title: 'Collectivités territoriales', subtitle: 'communes, régions, districts ; budgets propres, tutelle', color: 'violet' },
+      { badge: '3', title: 'Établissements publics et agences', subtitle: 'universités, hôpitaux ; subventions et tutelle', color: 'orange' },
+      { badge: '4', title: 'Organismes de sécurité sociale', subtitle: 'prévoyance sociale, retraite, assurance maladie', color: 'green' },
+      { badge: '5', title: 'Entreprises publiques', subtitle: 'logique commerciale : secteur public élargi', color: 'slate' },
+    ],
+  }),
+  musgrave: etoile(
+    'Les trois fonctions de Musgrave',
+    'Richard Musgrave (1959) : trois raisons pour l’État d’intervenir financièrement.',
+    'Intervention\nde l’État',
+    [
+      { label: 'Allocation\nce que le marché\nfournit mal', color: 'blue' },
+      { label: 'Redistribution\nréduire les\ninégalités', color: 'green' },
+      { label: 'Stabilisation\namortir les chocs', color: 'orange' },
+    ],
+    'slate',
+  ),
+  publicPrive: chaines(
+    'Finances publiques ou finances privées',
+    'Cinq critères opposent une personne publique à une entreprise ou un ménage.',
+    ['Critère', 'Public', 'Privé'],
+    [
+      ['Finalité', 'intérêt général', 'profit, bien-être\nindividuel'],
+      ['Ressources', 'impôts, dons,\nemprunts', 'ventes, revenus,\ncrédit'],
+      ['Engagement', 'dans la limite\ndes crédits votés', 'selon la\ntrésorerie'],
+      ['Contrôle', 'Parlement, Cour\ndes comptes, citoyens', 'actionnaires,\ncommissaires aux comptes'],
+    ],
+    ['slate', 'blue', 'orange'],
+  ),
+  elargi: emboites('Le secteur public élargi', 'Les entreprises publiques vendent des biens ou des services : elles s’ajoutent à l’administration, qui vit des prélèvements obligatoires.', [
+    { label: 'Secteur public élargi', sub: 'ajoute les entreprises publiques', color: 'slate' },
+    { label: 'Administration', sub: 'vit des prélèvements\nobligatoires', color: 'blue' },
+  ]),
+  stabilisation: plan('La fonction de stabilisation', 'Face à un choc temporaire, l’État soutient l’activité le temps de la crise : la chute est moins profonde.', {
+    xMin: 0,
+    xMax: 10,
+    yMin: 0,
+    yMax: 7.5,
+    pas: 0,
+    hauteur: 260,
+    xLabel: 'temps',
+    yLabel: 'activité',
+    courbes: [
+      { pts: param((t) => t, (t) => 6 - 4 * Math.exp(-((t - 5) ** 2) / 2), 0.3, 9.7), color: 'orange', dashed: true, width: 2 },
+      { pts: param((t) => t, (t) => 6 - 1.6 * Math.exp(-((t - 5) ** 2) / 2), 0.3, 9.7), color: 'green', width: 2.5 },
+    ],
+    segments: [{ a: [5, 7.2], b: [5, 6.3], color: 'slate', arrow: true }],
+    textes: [
+      { at: [5, 7.35], text: 'choc', color: 'slate', bold: true },
+      { at: [5, 1.4], text: 'sans soutien', color: 'orange', bold: true },
+      { at: [8.2, 6.7], text: 'avec soutien de l’État', color: 'green', bold: true },
+    ],
+  }),
+  annualite: frise('Un marché de route sur 3 ans', 'Exemple de la carte : l’engagement global est autorisé dès l’année 1, les paiements sont votés chaque année.', [
+    { date: 'Année 1', label: 'autorisation\nd’engagement globale\n+ crédits de paiement', color: 'blue' },
+    { date: 'Année 2', label: 'crédits de\npaiement', color: 'green' },
+    { date: 'Année 3', label: 'crédits de\npaiement', color: 'green' },
+  ]),
+  insincere: processus('Un budget insincère', 'Des hypothèses prudentes, proches des prévisions indépendantes, évitent ce scénario.', {
+    direction: 'vertical',
+    steps: [
+      { label: 'Croissance surestimée', kind: 'start', color: 'orange' },
+      { label: 'Recettes prévues gonflées, déficit masqué', kind: 'process', color: 'orange' },
+      { label: 'En cours d’année, les recettes manquent', kind: 'process', color: 'slate' },
+      { label: 'Loi de finances rectificative ou coupes', kind: 'end', color: 'slate' },
+    ],
+  }),
+  directives: etoile(
+    'Les directives de l’UEMOA de 2009',
+    'Un cadre harmonisé que chaque État membre transpose dans ses textes nationaux.',
+    'Directives\n2009',
+    [
+      { label: 'Lois de\nfinances', color: 'blue' },
+      { label: 'Comptabilité\npublique', color: 'violet' },
+      { label: 'Nomenclature\nbudgétaire', color: 'green' },
+      { label: 'Plan comptable\nde l’État', color: 'orange' },
+      { label: 'Code de\ntransparence', color: 'slate' },
+    ],
+  ),
+  cadre: frise('Du cadre communautaire au budget-programme', 'La Constitution fonde les pouvoirs budgétaires ; les textes nationaux transposent les directives.', [
+    { date: '2009', label: 'directives\nde l’UEMOA', color: 'violet' },
+    { date: '2014', label: 'loi organique\nrelative aux lois\nde finances', color: 'blue' },
+    { date: 'Janvier 2020', label: 'budget-programme\nappliqué', color: 'green' },
+  ]),
+  solde: droiteNum('Solde budgétaire rapporté au PIB (en %)', 'Exemple de la carte : −1 250 ÷ 50 000 = −2,5 % ; le critère est respecté tant que le solde reste au-dessus de −3 %.', {
+    min: -6,
+    max: 0,
+    pas: 1,
+    intervalles: [
+      { from: -6, to: -3, color: 'orange', label: 'non respecté' },
+      { from: -3, to: 0, color: 'green', label: 'respecté' },
+    ],
+    points: [{ x: -2.5, color: 'blue', below: 'exemple' }],
+  }),
+  dette: droiteNum('Encours de la dette rapporté au PIB (en %)', 'Exemple de la carte : 30 000 ÷ 50 000 = 60 % ; le plafond est de 70 %.', {
+    min: 0,
+    max: 100,
+    pas: 10,
+    intervalles: [
+      { from: 0, to: 70, color: 'green', label: 'respecté' },
+      { from: 70, to: 100, color: 'orange', label: 'dépassé' },
+    ],
+    points: [{ x: 60, color: 'blue', below: 'exemple' }],
+  }),
+  inflation: droiteNum('Taux d’inflation annuel (en %)', 'Exemple de la carte : l’IPC passe de 100 à 102,5, soit (102,5 − 100) ÷ 100 = 2,5 %, sous le plafond de 3 %.', {
+    min: 0,
+    max: 6,
+    pas: 1,
+    intervalles: [
+      { from: 0, to: 3, color: 'green', label: 'respecté' },
+      { from: 3, to: 6, color: 'orange', label: 'dépassé' },
+    ],
+    points: [{ x: 2.5, color: 'blue', below: 'exemple' }],
+  }),
+  masse: droiteNum('Masse salariale rapportée aux recettes fiscales (en %)', 'Exemple de la carte : 2 200 ÷ 6 600 ≈ 33,3 %, juste sous le plafond de 35 %.', {
+    min: 0,
+    max: 50,
+    pas: 5,
+    intervalles: [
+      { from: 0, to: 35, color: 'green', label: 'respecté' },
+      { from: 35, to: 50, color: 'orange', label: 'dépassé' },
+    ],
+    points: [{ x: 33.3, color: 'blue', below: 'exemple' }],
+  }),
+  pression: droiteNum('Pression fiscale (en % du PIB)', 'Exemple de la carte : 6 600 ÷ 50 000 = 13,2 %, sous le minimum : l’assiette est trop étroite.', {
+    min: 0,
+    max: 30,
+    pas: 5,
+    intervalles: [
+      { from: 0, to: 20, color: 'orange', label: 'insuffisant' },
+      { from: 20, to: 30, color: 'green', label: 'atteint' },
+    ],
+    points: [{ x: 13.2, color: 'blue', below: 'exemple' }],
+  }),
+  primaire: chaines(
+    'Le solde primaire (en milliards de FCFA)',
+    'Exemple de la carte : le solde primaire est négatif, l’État emprunte même pour payer ses intérêts et la dette s’alourdit.',
+    ['Recettes totales', 'Dépenses hors intérêts', 'Solde primaire'],
+    [['9 000', '10 250 − 900\n= 9 350', '9 000 − 9 350\n= −350']],
+    ['green', 'orange', 'slate'],
+  ),
+  ministeres: echanges('Préparer le budget', 'L’Économie et le Plan cadrent ; le Budget prépare la loi de finances et pilote son exécution.', [
+    { gauche: 'Économie\net Plan', droite: 'Budget\n(DGBF)', aller: 'cadrage', couleurs: ['violet', 'blue'] },
+  ]),
+  argent: echanges('Encaisser et payer', 'Les impôts et les douanes encaissent ; le Trésor, comptable de l’État, paie et gère la trésorerie.', [
+    { gauche: 'Entreprises,\nménages', droite: 'Direction\ndes impôts', aller: 'impôts intérieurs', couleurs: ['slate', 'blue'] },
+    { gauche: 'Importateurs', droite: 'Direction\ndes douanes', aller: 'droits et taxes', couleurs: ['slate', 'violet'] },
+    { gauche: 'Trésor\npublic', droite: 'Fournisseurs,\nagents', aller: 'paiements', couleurs: ['green', 'slate'] },
+  ]),
+  controleurs: chaines(
+    'Autoriser et contrôler',
+    'Le Parlement autorise et contrôle ; la Cour des comptes juge et évalue après coup.',
+    ['Institution', 'Rôle', 'Outils'],
+    [
+      ['Parlement', 'autorise et\ncontrôle', 'loi de finances,\nloi de règlement'],
+      ['Cour des comptes', 'contrôle\njuridictionnel', 'jugement des comptes,\nrapports'],
+    ],
+    ['slate', 'blue', 'green'],
+  ),
+  separation: echanges('Celui qui décide, celui qui paie', 'Les deux fonctions sont incompatibles : une même personne ne peut pas les exercer.', [
+    { gauche: 'Ordonnateur\ndécide', droite: 'Comptable\npublic paie', aller: 'mandat', couleurs: ['blue', 'green'] },
+  ]),
+  responsable: processus('Le contrôle du comptable', 'S’il paie une dépense irrégulière, il peut devoir la rembourser sur ses propres deniers.', {
+    direction: 'vertical',
+    steps: [
+      { label: 'Mandat reçu de l’ordonnateur', kind: 'start', color: 'blue' },
+      { label: 'Les pièces sont-elles régulières ?', kind: 'decision', color: 'violet', branchLabel: 'Non', branchTarget: 'il refuse de payer' },
+      { label: 'Il paie le fournisseur', kind: 'end', color: 'green' },
+    ],
+  }),
+  lois: frise('Trois lois de finances pour un exercice', 'La LFI et la LFR prévoient et autorisent ; la loi de règlement constate.', [
+    { date: 'Avant le 1er janvier', label: 'LFI\nprévoit et autorise', color: 'blue' },
+    { date: 'En cours d’année', label: 'LFR\ncorrige si besoin', color: 'orange' },
+    { date: 'Après la clôture', label: 'loi de règlement\nconstate', color: 'green' },
+  ]),
+  quatreAngles: chaines(
+    'Une dépense, quatre lectures',
+    'Exemple de la carte : achat de manuels scolaires par le ministère de l’Éducation.',
+    ['Question', 'Classification', 'Réponse'],
+    [
+      ['Qui dépense ?', 'administrative', 'ministère de\nl’Éducation'],
+      ['Quelle nature ?', 'économique', 'biens et\nservices'],
+      ['Pour quelle fonction ?', 'fonctionnelle', 'éducation'],
+      ['Pour quel résultat ?', 'par programme', '« Réussite\nau primaire »'],
+    ],
+    ['slate', 'blue', 'green'],
+  ),
+  classifications: matrice('Quelle classification pour quelle question ?', 'On choisit la lecture du budget selon ce que l’on cherche.', {
+    topLeft: { title: 'Administrative', items: ['Qui est responsable ?'], color: 'blue' },
+    topRight: { title: 'Économique', items: ['Salaires ou investissement ?'], color: 'violet' },
+    bottomLeft: { title: 'Fonctionnelle', items: ['Quelles priorités sociales ?'], color: 'orange' },
+    bottomRight: { title: 'Par programme', items: ['Les résultats sont-ils atteints ?'], color: 'green' },
+  }),
+  programme: etoile(
+    'Ce que porte un programme',
+    'Un programme regroupe des actions qui concourent à une même politique publique.',
+    'Programme',
+    [
+      { label: 'Objectifs', color: 'blue' },
+      { label: 'Indicateurs', color: 'green' },
+      { label: 'Responsable', color: 'orange' },
+    ],
+    'violet',
+  ),
+  niveaux: pyramide('Les trois niveaux du budget-programme', 'Du programme, qui porte la politique publique, jusqu’à l’action où l’on engage les dépenses.', {
+    style: 'stack',
+    layers: [
+      { badge: '1', title: 'Programme', subtitle: 'politique publique, objectifs, indicateurs', color: 'violet' },
+      { badge: '2', title: 'Budget opérationnel de programme', subtitle: 'déclinaison pour une structure ou un territoire', color: 'blue' },
+      { badge: '3', title: 'Action ou activité', subtitle: 'niveau où l’on engage les dépenses', color: 'green' },
+    ],
+  }),
+  aeCp: chaines(
+    'Deux plafonds votés',
+    'Exemple de la carte : marché de route de 900 millions de FCFA sur 3 ans.',
+    ['Plafond', 'Autorise à…', 'Exemple'],
+    [
+      ['Autorisations\nd’engagement', 'signer contrats\net marchés', '900 millions\nen année 1'],
+      ['Crédits de\npaiement', 'payer dans\nl’année', 'une part\nchaque année'],
+    ],
+    ['slate', 'blue', 'green'],
+  ),
+  echeancier: barres('Échéancier des crédits de paiement (en millions de FCFA)', 'Exemple de la carte : 900 millions d’AE ; la dernière année reçoit 900 − 200 − 400 = 300 millions.', {
+    bars: [
+      { label: 'Année 1', value: 200, color: 'blue', annotation: '200' },
+      { label: 'Année 2', value: 400, color: 'blue', annotation: '400' },
+      { label: 'Année 3', value: 300, color: 'green', annotation: '300' },
+    ],
+  }),
+  arrieres: processus('Engager n’est pas payer', 'Toutes les AE peuvent être là sans les CP de l’année : les paiements prennent du retard.', {
+    direction: 'vertical',
+    steps: [
+      { label: 'AE disponibles : le contrat est signé', kind: 'start', color: 'blue' },
+      { label: 'Les CP de l’année suffisent-ils ?', kind: 'decision', color: 'violet', branchLabel: 'Non', branchTarget: 'paiements retardés, arriérés' },
+      { label: 'L’entreprise est payée', kind: 'end', color: 'green' },
+    ],
+  }),
+  roles: chaines(
+    'Qui rend compte de quoi ?',
+    'Chaque niveau du budget-programme a son responsable.',
+    ['Responsable', 'Rôle'],
+    [
+      ['Responsable\nde programme', 'fixe les objectifs,\nrend compte des résultats'],
+      ['Responsable\nde BOP', 'met en œuvre\nlocalement'],
+      ['Gestionnaires\nde crédits', 'engagent les dépenses\nau niveau des actions'],
+    ],
+    ['violet', 'blue'],
+  ),
+  cycleBudget: frise('Les quatre étapes du cycle budgétaire', 'Le contrôle intervient avant, pendant et après l’exécution.', [
+    { date: '1. Élaboration', label: 'février →\nseptembre', color: 'blue' },
+    { date: '2. Vote', label: 'octobre →\ndécembre', color: 'violet' },
+    { date: '3. Exécution', label: '1er janvier →\n31 décembre', color: 'green' },
+    { date: '4. Contrôle', label: 'avant, pendant,\naprès', color: 'orange' },
+  ]),
+  elaboration: processus('L’élaboration du budget', 'De l’hypothèse de croissance au projet de loi de finances.', {
+    direction: 'vertical',
+    steps: [
+      { label: 'Cadrage macroéconomique', sublabel: 'croissance, inflation, recettes, déficit soutenable', kind: 'start', color: 'blue' },
+      { label: 'DPBEP', sublabel: 'plafonds sur trois ans, débat d’orientation budgétaire', kind: 'process', color: 'violet' },
+      { label: 'Lettre de cadrage, conférences budgétaires', sublabel: 'chaque ministère présente ses besoins', kind: 'process', color: 'orange' },
+      { label: 'Arbitrage final', kind: 'process', color: 'slate' },
+      { label: 'Projet adopté en Conseil des ministres', kind: 'end', color: 'green' },
+    ],
+  }),
+  limitatif: plan('Crédit limitatif, crédit évaluatif', 'Le crédit limitatif est la règle ; le crédit évaluatif peut être dépassé pour honorer une obligation.', {
+    xMin: 0,
+    xMax: 20,
+    yMin: 0,
+    yMax: 10,
+    pas: 0,
+    axes: false,
+    hauteur: 250,
+    zones: [
+      { pts: rect(3, 1, 7, 6), color: 'green' },
+      { pts: rect(14, 1, 17.5, 8.2), color: 'orange' },
+    ],
+    segments: [
+      { a: [1.5, 6.5], b: [8.5, 6.5], color: 'red', dashed: true, width: 2 },
+      { a: [11.5, 6.5], b: [18.5, 6.5], color: 'red', dashed: true, width: 2 },
+      { a: [1, 1], b: [19, 1], color: 'slate', width: 1.5 },
+    ],
+    textes: [
+      { at: [5, 7.1], text: 'crédit voté', color: 'red', size: 10 },
+      { at: [15.75, 9], text: 'dépassement possible', color: 'orange', size: 10, bold: true },
+      { at: [12.4, 7.1], text: 'crédit voté', color: 'red', size: 10 },
+      { at: [5, 0.3], text: 'Limitatif : règle générale', color: 'green', bold: true },
+      { at: [15, 0.3], text: 'Évaluatif : service de la dette', color: 'orange', bold: true },
+    ],
+  }),
+  phases: chaines(
+    'La chaîne de la dépense',
+    'Les trois premières phases relèvent de l’ordonnateur ; le comptable public contrôle puis paie.',
+    ['Phase', 'Acteur', 'Pièce'],
+    [
+      ['1. Engagement', 'ordonnateur', 'bon de commande'],
+      ['2. Liquidation', 'ordonnateur', 'service fait vérifié'],
+      ['3. Ordonnancement', 'ordonnateur', 'mandat de paiement'],
+      ['4. Paiement', 'comptable public', 'virement après contrôle'],
+    ],
+    ['slate', 'blue', 'green'],
+  ),
+  parlement: frise('Le Parlement contrôle à trois moments', 'Ses commissions des finances et ses assemblées suivent le budget de bout en bout.', [
+    { date: 'Avant', label: 'vote de la loi\nde finances,\namendements', color: 'blue' },
+    { date: 'Pendant', label: 'questions,\nauditions\ndes ministres', color: 'violet' },
+    { date: 'Après', label: 'vote de la loi\nde règlement', color: 'green' },
+  ]),
+  visa: processus('Le contrôle a priori', 'Il empêche une dépense irrégulière avant qu’elle ne soit engagée.', {
+    direction: 'vertical',
+    steps: [
+      { label: 'Projet d’engagement', kind: 'start', color: 'slate' },
+      { label: 'Crédit disponible, bonne imputation, pièces complètes ?', kind: 'decision', color: 'violet', branchLabel: 'Non', branchTarget: 'refus de visa' },
+      { label: 'Visa : la dépense peut être engagée', kind: 'end', color: 'green' },
+    ],
+  }),
+  interneExterne: chaines(
+    'Inspection ou Cour des comptes ?',
+    'Deux contrôles a posteriori de nature différente.',
+    ['Contrôleur', 'Nature', 'Résultat'],
+    [
+      ['Inspections\ngénérales', 'interne,\nnon juridictionnel', 'rapports d’audit,\nrecommandations'],
+      ['Cour des\ncomptes', 'externe,\njuridictionnel', 'jugement\ndes comptes'],
+    ],
+    ['slate', 'blue', 'green'],
+  ),
+  moments: chaines(
+    'Chaque contrôle à son moment',
+    'Avant, pendant ou après l’exécution du budget.',
+    ['Moment', 'Contrôles'],
+    [
+      ['Avant l’engagement', 'contrôle financier (visa)'],
+      ['Pendant l’exécution', 'questions parlementaires,\ncontrôle citoyen'],
+      ['Après l’exécution', 'Cour des comptes, inspections,\nloi de règlement'],
+    ],
+    ['slate', 'blue'],
+  ),
+};
 
 // ==========================================================================
 // CHAPITRE 1 : INTRODUCTION AUX FINANCES PUBLIQUES
@@ -55,6 +412,7 @@ export const FINANCES_PUBLIQUES_CH1: CurriculumChapter = {
             "Les finances publiques sont l’ensemble des règles et des opérations financières qui régissent les ressources et les dépenses des personnes morales de droit public.\n" +
             "• **Personnes publiques** : État, collectivités territoriales, établissements publics, organismes de sécurité sociale.\n" +
             "• **Trois visages** : une technique (budget, comptabilité, trésorerie), un instrument de politique économique, un objet de contrôle démocratique.",
+          visualSchema: FIG.personnes,
           exercise: qcm(
             `${C1}_p1_q1`,
             "Laquelle de ces entités n’est PAS une personne morale de droit public dont s’occupent les finances publiques ?",
@@ -81,6 +439,7 @@ export const FINANCES_PUBLIQUES_CH1: CurriculumChapter = {
             "• **Établissements publics nationaux (EPN) et agences** : universités, hôpitaux ; subventions et tutelle.\n" +
             "• **Organismes de sécurité sociale** : financés par cotisations.\n" +
             "• **Entreprises publiques** : logique commerciale, l’État actionnaire (secteur public élargi).",
+          visualSchema: FIG.perimetre,
           exercise: trou(
             `${C1}_p1_q2`,
             "Les organismes de sécurité sociale sont principalement financés par des ___.",
@@ -100,6 +459,7 @@ export const FINANCES_PUBLIQUES_CH1: CurriculumChapter = {
             "• **Allocation** : financer ce que le marché fournit mal (routes, sécurité, santé publique).\n" +
             "• **Redistribution** : réduire les inégalités (transferts, filets sociaux, impôt progressif).\n" +
             "• **Stabilisation** : amortir les chocs conjoncturels (baisse du prix d’une matière première, choc énergétique, crise sanitaire).",
+          visualSchema: FIG.musgrave,
           exercise: qcm(
             `${C1}_p1_q3`,
             "L’État instaure un impôt dont le taux augmente avec le revenu et finance des bourses pour les étudiants modestes. Quelle fonction de Musgrave est principalement servie ?",
@@ -121,6 +481,7 @@ export const FINANCES_PUBLIQUES_CH1: CurriculumChapter = {
             "• **Contrainte** : autorisation budgétaire, équilibre, dette soutenable contre rentabilité et solvabilité.\n" +
             "• **Engagement** : dans la limite des crédits votés contre selon la trésorerie.\n" +
             "• **Contrôle** : Parlement, Cour des comptes, citoyens contre actionnaires, commissaires aux comptes.",
+          visualSchema: FIG.publicPrive,
           exercise: vraiFaux(
             `${C1}_p1_q4`,
             "Vrai ou faux : comme une entreprise, un ministère peut engager une dépense dès lors qu’il a de l’argent disponible en trésorerie, même sans crédit voté.",
@@ -139,6 +500,7 @@ export const FINANCES_PUBLIQUES_CH1: CurriculumChapter = {
             "• **Logique** : commerciale, elles vendent des biens ou services.\n" +
             "• **Lien avec l’État** : il est actionnaire.\n" +
             "• **Classement** : elles forment le secteur public élargi, distinct de l’administration qui vit des prélèvements obligatoires.",
+          visualSchema: FIG.elargi,
           exercise: trou(
             `${C1}_p1_q5`,
             "Dans une société d’État, qui suit une logique commerciale, l’État joue le rôle d’___.",
@@ -157,6 +519,7 @@ export const FINANCES_PUBLIQUES_CH1: CurriculumChapter = {
             "La stabilisation intervient face à un choc temporaire.\n" +
             "• **Exemple** : une crise sanitaire fait chuter l’activité ; l’État soutient les entreprises et les ménages le temps de la crise.\n" +
             "• **Exemple** : le prix d’un produit exporté s’effondre ; l’État maintient ses investissements pour éviter une récession.",
+          visualSchema: FIG.stabilisation,
           exercise: qcm(
             `${C1}_p1_q6`,
             "Pendant une forte hausse mondiale du prix du pétrole, l’État subventionne temporairement le carburant pour éviter une chute de l’activité. Quelle fonction de Musgrave est en jeu ?",
@@ -220,6 +583,7 @@ export const FINANCES_PUBLIQUES_CH1: CurriculumChapter = {
             "Le budget est voté pour un exercice d’un an, du 1er janvier au 31 décembre.\n" +
             "• **Aménagements** : autorisations d’engagement et crédits de paiement pluriannuels, reports, loi de finances rectificative.\n" +
             "• **Exemple** : un marché de route sur 3 ans reçoit une autorisation d’engagement globale, puis des crédits de paiement chaque année.",
+          visualSchema: FIG.annualite,
           exercise: qcm(
             `${C1}_p2_q1`,
             "Un hôpital public doit être construit en 4 ans. Comment le principe d’annualité est-il aménagé pour ce projet ?",
@@ -280,6 +644,7 @@ export const FINANCES_PUBLIQUES_CH1: CurriculumChapter = {
             "• **Exemple** : surestimer la croissance pour afficher plus de recettes et masquer un déficit.\n" +
             "• **Conséquence** : en cours d’année, les recettes manquent et il faut une loi de finances rectificative ou des coupes.\n" +
             "• **Règle** : hypothèses prudentes, proches des prévisions indépendantes.",
+          visualSchema: FIG.insincere,
           exercise: qcm(
             `${C1}_p2_q4`,
             "Un projet de budget suppose que le prix mondial de la matière première exportée par le pays doublera l’an prochain, sans aucune étude à l’appui. Quel principe est menacé ?",
@@ -298,6 +663,7 @@ export const FINANCES_PUBLIQUES_CH1: CurriculumChapter = {
             "Les finances publiques des États membres de l’UEMOA suivent un cadre harmonisé adopté en 2009 sous forme de directives.\n" +
             "• **Contenu** : lois de finances, règlement général sur la comptabilité publique, nomenclature budgétaire, plan comptable de l’État, TOFE (tableau des opérations financières de l’État), code de transparence.\n" +
             "• **Transposition** : chaque État les intègre dans ses textes nationaux.",
+          visualSchema: FIG.directives,
           exercise: trou(
             `${C1}_p2_q5`,
             "Le tableau harmonisé qui présente les opérations financières de l’État au sein de l’UEMOA s’appelle le ___.",
@@ -317,6 +683,7 @@ export const FINANCES_PUBLIQUES_CH1: CurriculumChapter = {
             "• **Constitution** : fondement des pouvoirs budgétaires.\n" +
             "• **Loi organique relative aux lois de finances (2014)** : transpose les directives de l’UEMOA et fonde le passage au budget-programme.\n" +
             "• **Budget-programme** : appliqué depuis janvier 2020.",
+          visualSchema: FIG.cadre,
           exercise: qcm(
             `${C1}_p2_q6`,
             "Quel texte national a transposé les directives de l’UEMOA de 2009 et fondé le passage au budget-programme ?",
@@ -393,6 +760,7 @@ export const FINANCES_PUBLIQUES_CH1: CurriculumChapter = {
             "Le solde budgétaire global, dons compris, est égal aux recettes totales moins les dépenses totales.\n" +
             "• **Critère** : solde rapporté au PIB supérieur ou égal à −3 %.\n" +
             "• **Exemple** : solde −1 250 pour un PIB de 50 000 donne −1 250 ÷ 50 000 = −2,5 % : respecté.",
+          visualSchema: FIG.solde,
           formula: { name: 'Solde', formula: '\\dfrac{\\text{recettes} - \\text{dépenses}}{\\text{PIB}} \\geq -3\\,\\%' },
           exercise: qcm(
             `${C1}_p3_q1`,
@@ -417,6 +785,7 @@ export const FINANCES_PUBLIQUES_CH1: CurriculumChapter = {
             "L’encours de la dette est le capital emprunté moins le capital déjà remboursé.\n" +
             "• **Critère** : dette rapportée au PIB au plus égale à 70 %.\n" +
             "• **Exemple** : dette 30 000 pour un PIB de 50 000 donne 60 % : respecté.",
+          visualSchema: FIG.dette,
           formula: { name: 'Taux d’endettement', formula: '\\dfrac{\\text{encours de la dette}}{\\text{PIB}} \\leq 70\\,\\%' },
           exercise: qcm(
             `${C1}_p3_q2`,
@@ -437,6 +806,7 @@ export const FINANCES_PUBLIQUES_CH1: CurriculumChapter = {
             "• **Formule** : (IPC de l’année − IPC de l’année précédente) ÷ IPC de l’année précédente.\n" +
             "• **Critère** : au plus 3 %.\n" +
             "• **Exemple** : l’IPC passe de 100 à 102,5 ; inflation = 2,5 ÷ 100 = 2,5 % : respecté.",
+          visualSchema: FIG.inflation,
           formula: { name: 'Inflation', formula: '\\text{inflation} = \\dfrac{\\text{IPC}_t - \\text{IPC}_{t-1}}{\\text{IPC}_{t-1}}' },
           exercise: qcm(
             `${C1}_p3_q3`,
@@ -456,6 +826,7 @@ export const FINANCES_PUBLIQUES_CH1: CurriculumChapter = {
             "La masse salariale = salaires de base + primes et indemnités + heures supplémentaires.\n" +
             "• **Critère** : masse salariale au plus égale à 35 % des recettes fiscales.\n" +
             "• **Exemple** : 2 200 de masse salariale pour 6 600 de recettes fiscales donnent environ 33,3 % : respecté.",
+          visualSchema: FIG.masse,
           formula: { name: 'Masse salariale', formula: '\\dfrac{\\text{masse salariale}}{\\text{recettes fiscales}} \\leq 35\\,\\%' },
           exercise: qcm(
             `${C1}_p3_q4`,
@@ -476,6 +847,7 @@ export const FINANCES_PUBLIQUES_CH1: CurriculumChapter = {
             "• **Critère** : au moins 20 %.\n" +
             "• **Exemple** : 6 600 de recettes fiscales pour un PIB de 50 000 donnent 13,2 % : non respecté.\n" +
             "• **Lecture** : une pression fiscale faible signale souvent une assiette étroite (informel, exonérations).",
+          visualSchema: FIG.pression,
           formula: { name: 'Pression fiscale', formula: '\\text{pression fiscale} = \\dfrac{\\text{recettes fiscales}}{\\text{PIB}} \\geq 20\\,\\%' },
           exercise: trou(
             `${C1}_p3_q5`,
@@ -496,6 +868,7 @@ export const FINANCES_PUBLIQUES_CH1: CurriculumChapter = {
             "• **Formule** : recettes totales − (dépenses totales − intérêts).\n" +
             "• **Exemple** : 9 000 − (10 250 − 900) = −350.\n" +
             "• **Lecture** : solde primaire négatif, l’État emprunte même pour payer ses intérêts, la dette s’alourdit ; positif, il dégage de quoi payer une partie des intérêts.",
+          visualSchema: FIG.primaire,
           formula: { name: 'Solde primaire', formula: '\\text{solde primaire} = \\text{recettes} - (\\text{dépenses} - \\text{intérêts})' },
           exercise: qcm(
             `${C1}_p3_q6`,
@@ -562,6 +935,7 @@ export const FINANCES_PUBLIQUES_CH1: CurriculumChapter = {
             "Deux ministères préparent le budget.\n" +
             "• **Ministère chargé du Budget (DGBF)** : prépare la loi de finances, pilote l’exécution, suit les programmes.\n" +
             "• **Ministère chargé de l’Économie et du Plan** : cadrage macroéconomique (croissance, inflation), planification du développement.",
+          visualSchema: FIG.ministeres,
           exercise: qcm(
             `${C1}_p4_q1`,
             "Quelle administration est chargée de préparer la loi de finances et de piloter l’exécution budgétaire ?",
@@ -586,6 +960,7 @@ export const FINANCES_PUBLIQUES_CH1: CurriculumChapter = {
             "• **Trésor public** : comptable de l’État ; paie, tient la comptabilité, gère la trésorerie, émet des titres publics.\n" +
             "• **Direction générale des impôts (DGI)** : assiette, contrôle et recouvrement des impôts intérieurs.\n" +
             "• **Direction générale des douanes (DGD)** : droits et taxes à l’importation, lutte contre la fraude, facilitation des échanges.",
+          visualSchema: FIG.argent,
           exercise: trou(
             `${C1}_p4_q2`,
             "Le comptable de l’État, qui paie les dépenses et gère la trésorerie, est le ___ public.",
@@ -604,6 +979,7 @@ export const FINANCES_PUBLIQUES_CH1: CurriculumChapter = {
             "Deux institutions autorisent et contrôlent.\n" +
             "• **Parlement** : vote la loi de finances et la loi de règlement ; contrôle par ses commissions des finances, ses questions et ses auditions.\n" +
             "• **Cour des comptes** : contrôle juridictionnel et évaluation ; jugement des comptes, rapports sur l’exécution du budget.",
+          visualSchema: FIG.controleurs,
           exercise: vraiFaux(
             `${C1}_p4_q3`,
             "Vrai ou faux : la Cour des comptes juge les comptes des comptables publics et publie des rapports sur l’exécution du budget.",
@@ -622,6 +998,7 @@ export const FINANCES_PUBLIQUES_CH1: CurriculumChapter = {
             "• **Ordonnateur** : décide la dépense ; il engage, liquide et ordonnance.\n" +
             "• **Comptable public** : contrôle la régularité des pièces, puis paie.\n" +
             "• **Incompatibilité** : une même personne ne peut pas exercer les deux fonctions, afin de prévenir la fraude.",
+          visualSchema: FIG.separation,
           exercise: qcm(
             `${C1}_p4_q4`,
             "Dans la dépense publique, quel acteur engage, liquide et ordonnance la dépense ?",
@@ -641,6 +1018,7 @@ export const FINANCES_PUBLIQUES_CH1: CurriculumChapter = {
             "• **Responsabilité personnelle et pécuniaire** : s’il paie une dépense irrégulière, il peut devoir rembourser sur ses propres deniers.\n" +
             "• **Conséquence** : il vérifie la régularité des pièces avant tout paiement.\n" +
             "• **Piège** : croire que le comptable juge l’opportunité de la dépense ; il contrôle sa régularité, la décision appartient à l’ordonnateur.",
+          visualSchema: FIG.responsable,
           exercise: trou(
             `${C1}_p4_q5`,
             "Le comptable public engage sa responsabilité personnelle et ___ : il peut devoir rembourser un paiement irrégulier.",
@@ -747,6 +1125,7 @@ export const FINANCES_PUBLIQUES_CH2: CurriculumChapter = {
             "• **Loi de finances initiale (LFI)** : prévoit et autorise recettes et dépenses ; votée avant le début de l’exercice.\n" +
             "• **Loi de finances rectificative (LFR)** : corrige la LFI en cours d’année, si nécessaire.\n" +
             "• **Loi de règlement** : constate les résultats définitifs et arrête les comptes, après la clôture.",
+          visualSchema: FIG.lois,
           exercise: qcm(
             `${C2}_p1_q1`,
             "En juillet, une forte baisse imprévue des recettes douanières oblige le gouvernement à revoir son budget de l’année. Quel texte doit-il faire voter ?",
@@ -820,6 +1199,7 @@ export const FINANCES_PUBLIQUES_CH2: CurriculumChapter = {
             "Une même dépense se lit sous quatre angles.\n" +
             "• **Exemple** : achat de manuels scolaires par le ministère de l’Éducation, programme « Réussite au primaire ».\n" +
             "• **Administrative** : ministère de l’Éducation. **Nature** : biens et services. **Fonction** : éducation. **Programme** : « Réussite au primaire ».",
+          visualSchema: FIG.quatreAngles,
           exercise: qcm(
             `${C2}_p1_q5`,
             "Le ministère des Transports paie les intérêts d’un emprunt contracté pour construire une autoroute. Dans la classification économique par nature, comment se classe ce paiement ?",
@@ -840,6 +1220,7 @@ export const FINANCES_PUBLIQUES_CH2: CurriculumChapter = {
             "• **Combien pour les salaires ou l’investissement ?** : économique.\n" +
             "• **Quelles priorités sociales ?** : fonctionnelle.\n" +
             "• **Les résultats sont-ils atteints ?** : par programme.",
+          visualSchema: FIG.classifications,
           exercise: vraiFaux(
             `${C2}_p1_q6`,
             "Vrai ou faux : pour savoir si une politique publique atteint ses objectifs, la classification administrative suffit.",
@@ -904,6 +1285,7 @@ export const FINANCES_PUBLIQUES_CH2: CurriculumChapter = {
             "• **Application** : depuis janvier 2020.\n" +
             "• **Programme** : ensemble cohérent d’actions concourant à une politique publique.\n" +
             "• **Chaque programme a** : des objectifs, des indicateurs et un responsable.",
+          visualSchema: FIG.programme,
           exercise: qcm(
             `${C2}_p2_q1`,
             "Qu’est-ce qui caractérise un programme dans un budget-programme ?",
@@ -928,6 +1310,7 @@ export const FINANCES_PUBLIQUES_CH2: CurriculumChapter = {
             "• **Programme** : politique publique, objectifs et indicateurs ; responsable de programme.\n" +
             "• **Budget opérationnel de programme (BOP)** : déclinaison du programme pour une structure ou un territoire ; responsable de BOP.\n" +
             "• **Action ou activité** : niveau où l’on engage les dépenses ; gestionnaires de crédits.",
+          visualSchema: FIG.niveaux,
           exercise: trou(
             `${C2}_p2_q2`,
             "La déclinaison d’un programme au niveau d’une région ou d’une structure s’appelle le budget opérationnel de programme, ou ___.",
@@ -947,6 +1330,7 @@ export const FINANCES_PUBLIQUES_CH2: CurriculumChapter = {
             "• **Autorisations d’engagement (AE)** : plafond des engagements juridiques (contrats, marchés), même payés sur plusieurs années.\n" +
             "• **Crédits de paiement (CP)** : plafond des paiements de l’année.\n" +
             "• **Exemple** : marché de route de 900 millions sur 3 ans ; 900 millions d’AE en année 1, puis des CP chaque année.",
+          visualSchema: FIG.aeCp,
           exercise: qcm(
             `${C2}_p2_q3`,
             "Un ministère signe un contrat de construction d’un lycée de 600 millions de FCFA payable sur 2 ans. Quel montant d’autorisations d’engagement faut-il au moment de la signature ?",
@@ -965,6 +1349,7 @@ export const FINANCES_PUBLIQUES_CH2: CurriculumChapter = {
             "La somme des CP finit par égaler les AE.\n" +
             "• **Méthode** : CP de la dernière année = AE totales − CP déjà ouverts.\n" +
             "• **Exemple** : 900 millions d’AE ; CP de 200 puis 400 millions ; reste 900 − 200 − 400 = 300 millions en année 3.",
+          visualSchema: FIG.echeancier,
           exercise: qcm(
             `${C2}_p2_q4`,
             "Un marché de 1,2 milliard de FCFA sur 4 ans reçoit des crédits de paiement de 350 millions, 300 millions puis 250 millions les trois premières années. Quel montant de CP reste à ouvrir la quatrième année ?",
@@ -984,6 +1369,7 @@ export const FINANCES_PUBLIQUES_CH2: CurriculumChapter = {
             "• **AE** : autorisent à signer.\n" +
             "• **CP** : autorisent à payer dans l’année.\n" +
             "• **Piège** : un projet peut avoir toutes ses AE mais manquer de CP, ce qui retarde les paiements aux entreprises et crée des arriérés.",
+          visualSchema: FIG.arrieres,
           exercise: vraiFaux(
             `${C2}_p2_q5`,
             "Vrai ou faux : disposer des autorisations d’engagement suffit pour payer les entreprises dans l’année.",
@@ -1003,6 +1389,7 @@ export const FINANCES_PUBLIQUES_CH2: CurriculumChapter = {
             "• **Responsable de BOP** : met en œuvre localement.\n" +
             "• **Gestionnaires de crédits** : engagent les dépenses au niveau des actions.\n" +
             "• **Intérêt** : savoir qui rend compte de chaque résultat.",
+          visualSchema: FIG.roles,
           exercise: qcm(
             `${C2}_p2_q6`,
             "Au niveau de quelle composante du budget-programme les dépenses sont-elles concrètement engagées par les gestionnaires de crédits ?",
@@ -1068,6 +1455,7 @@ export const FINANCES_PUBLIQUES_CH2: CurriculumChapter = {
             "• **2. Vote** (octobre à décembre) : Parlement, commissions, séance publique, promulgation.\n" +
             "• **3. Exécution** (1er janvier au 31 décembre) : engagements, paiements, recouvrements.\n" +
             "• **4. Contrôle** (avant, pendant, après) : rapports, loi de règlement, décharge.",
+          visualSchema: FIG.cycleBudget,
           exercise: qcm(
             `${C2}_p3_q1`,
             "Pendant quelle période le Parlement examine-t-il et vote-t-il en principe le projet de loi de finances ?",
@@ -1088,6 +1476,7 @@ export const FINANCES_PUBLIQUES_CH2: CurriculumChapter = {
             "• **DPBEP** : plafonds de dépenses sur trois ans, débat d’orientation budgétaire.\n" +
             "• **Lettre de cadrage et conférences budgétaires** : chaque ministère présente ses besoins, la direction du budget arbitre.\n" +
             "• **Arbitrage final** puis adoption du projet en Conseil des ministres.",
+          visualSchema: FIG.elaboration,
           exercise: trou(
             `${C2}_p3_q2`,
             "Le document qui fixe les plafonds de dépenses sur trois ans et fait l’objet d’un débat d’orientation budgétaire s’appelle le ___.",
@@ -1107,6 +1496,7 @@ export const FINANCES_PUBLIQUES_CH2: CurriculumChapter = {
             "• **Crédit limitatif** : ne peut pas être dépassé ; c’est la règle générale.\n" +
             "• **Crédit évaluatif** : peut être dépassé pour honorer une obligation, par exemple le service de la dette.\n" +
             "• **Piège** : croire que tous les crédits peuvent être dépassés en cas de besoin.",
+          visualSchema: FIG.limitatif,
           exercise: vraiFaux(
             `${C2}_p3_q3`,
             "Vrai ou faux : les crédits destinés au service de la dette sont évaluatifs et peuvent être dépassés pour honorer les échéances.",
@@ -1162,6 +1552,7 @@ export const FINANCES_PUBLIQUES_CH2: CurriculumChapter = {
             "• **2. Liquidation** : service fait vérifié.\n" +
             "• **3. Ordonnancement** : mandat de paiement.\n" +
             "• **4. Paiement** : virement après contrôle.",
+          visualSchema: FIG.phases,
           exercise: qcm(
             `${C2}_p3_q6`,
             "Quel est l’ordre correct des phases de la dépense publique ?",
@@ -1232,6 +1623,7 @@ export const FINANCES_PUBLIQUES_CH2: CurriculumChapter = {
             "• **Pendant** : questions, auditions des ministres.\n" +
             "• **Après** : vote de la loi de règlement.\n" +
             "• **Acteurs** : commissions des finances et assemblées.",
+          visualSchema: FIG.parlement,
           exercise: qcm(
             `${C2}_p4_q1`,
             "À quel moment le Parlement vote-t-il la loi de règlement ?",
@@ -1270,6 +1662,7 @@ export const FINANCES_PUBLIQUES_CH2: CurriculumChapter = {
             "• **Acteurs** : contrôle financier, contrôle budgétaire.\n" +
             "• **Résultat** : visa ou refus de visa.\n" +
             "• **Intérêt** : empêcher une dépense irrégulière avant qu’elle ne soit engagée (crédit indisponible, mauvaise imputation, pièce manquante).",
+          visualSchema: FIG.visa,
           exercise: qcm(
             `${C2}_p4_q3`,
             "Un engagement de dépense est bloqué parce que le contrôleur financier constate qu’il n’y a plus de crédit disponible sur la ligne. De quel contrôle s’agit-il ?",
@@ -1294,6 +1687,7 @@ export const FINANCES_PUBLIQUES_CH2: CurriculumChapter = {
             "• **Acteurs** : inspections générales (des finances, des ministères).\n" +
             "• **Résultat** : rapports d’audit et recommandations.\n" +
             "• **Différence avec la Cour des comptes** : contrôle interne à l’administration, non juridictionnel.",
+          visualSchema: FIG.interneExterne,
           exercise: vraiFaux(
             `${C2}_p4_q4`,
             "Vrai ou faux : une inspection générale des finances exerce un contrôle juridictionnel, comme la Cour des comptes.",
@@ -1331,6 +1725,7 @@ export const FINANCES_PUBLIQUES_CH2: CurriculumChapter = {
             "• **Avant l’engagement** : contrôle financier (visa).\n" +
             "• **Pendant l’exécution** : questions et auditions parlementaires, contrôle citoyen.\n" +
             "• **Après l’exécution** : Cour des comptes, inspections, loi de règlement.",
+          visualSchema: FIG.moments,
           exercise: qcm(
             `${C2}_p4_q6`,
             "Un journal d’investigation révèle qu’un marché public a été payé deux fois et alerte l’opinion. Quel type de contrôle cela illustre-t-il ?",

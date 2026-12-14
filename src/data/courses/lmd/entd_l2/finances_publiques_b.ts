@@ -1,5 +1,303 @@
 import type { CurriculumChapter } from '../../../../lib/curriculum/types';
 import { makePoint, qcm, relier, relierStep, trou, vraiFaux } from './_helpers';
+import { barres, chaines, droiteNum, echanges, entonnoir, etoile, frise, plan, processus } from './_figures';
+
+// Schémas dessinés par le code : contenu de la carte, jamais les données de la question.
+type Pt = [number, number];
+const rect = (x1: number, y1: number, x2: number, y2: number): Pt[] => [[x1, y1], [x2, y1], [x2, y2], [x1, y2]];
+const FIG = {
+  recettes: etoile(
+    'Les quatre catégories de recettes',
+    'Seuls les emprunts doivent être remboursés ; les trois autres catégories sont des ressources définitives.',
+    'Recettes\npubliques',
+    [
+      { label: 'Recettes fiscales\nsans contrepartie', color: 'blue' },
+      { label: 'Recettes\nnon fiscales', color: 'violet' },
+      { label: 'Dons\nsans remboursement', color: 'green' },
+      { label: 'Emprunts\nà rembourser', color: 'orange' },
+    ],
+  ),
+  impot: echanges('L’impôt : sans contrepartie directe', 'On ne paie pas l’impôt en échange d’un service précis : il finance l’ensemble des dépenses.', [
+    { gauche: 'Entreprises,\nménages', droite: 'Budget\nde l’État', aller: 'impôt', couleurs: ['slate', 'blue'] },
+    { gauche: 'Budget\nde l’État', droite: 'Toutes les\ndépenses publiques', aller: 'finance', couleurs: ['blue', 'green'] },
+  ]),
+  taxeRedevance: chaines(
+    'Impôt, taxe ou redevance ?',
+    'Plus le lien avec un service est direct, plus on s’éloigne de l’impôt.',
+    ['Prélèvement', 'Lien avec un service'],
+    [
+      ['Impôt', 'aucun service précis'],
+      ['Taxe', 'service ou activité\ndéterminée'],
+      ['Redevance', 'contrepartie directe,\nproportionnée à l’usage'],
+    ],
+    ['slate', 'blue'],
+  ),
+  cotisation: echanges('La cotisation ouvre des droits', 'Celui qui cotise acquiert des droits, à la différence du contribuable.', [
+    { gauche: 'Salarié,\nemployeur', droite: 'Caisse\nsociale', aller: 'versement mensuel', retour: 'pension, soins', couleurs: ['slate', 'green'] },
+  ]),
+  emprunt: echanges('L’emprunt : une ressource à rendre', 'L’emprunt finance le budget mais n’enrichit pas l’État : capital et intérêts reviennent au prêteur.', [
+    { gauche: 'Prêteurs,\npartenaires', droite: 'État', aller: 'fonds prêtés', retour: 'capital + intérêts', couleurs: ['slate', 'orange'] },
+  ]),
+  don: chaines(
+    'Don ou prêt ?',
+    'Un prêt, même à taux faible, doit être remboursé ; un don, jamais.',
+    ['Ressource', 'Destination', 'À rembourser ?'],
+    [
+      ['Appui budgétaire', 'budget général', 'non'],
+      ['Don-projet', 'un projet précis', 'non'],
+      ['Prêt', 'budget ou projet', 'oui'],
+    ],
+    ['slate', 'blue', 'green'],
+  ),
+  is: chaines(
+    'L’impôt sur les sociétés',
+    'Exemple de la carte : la société déclare chaque année et verse des acomptes.',
+    ['Bénéfice fiscal', 'Taux', 'Impôt'],
+    [['40 000 000 FCFA', '× 25 %', '10 000 000 FCFA']],
+    ['slate', 'blue', 'green'],
+  ),
+  tva: chaines(
+    'TVA collectée, TVA déductible',
+    'Exemple de la carte, au taux de 18 % : à payer 1 800 000 − 1 080 000 = 720 000 FCFA.',
+    ['Montant HT', 'Taux', 'TVA'],
+    [
+      ['ventes :\n10 000 000', '× 18 %', 'collectée :\n1 800 000'],
+      ['achats :\n6 000 000', '× 18 %', 'déductible :\n1 080 000'],
+    ],
+    ['slate', 'blue', 'green'],
+  ),
+  redevable: echanges('Qui supporte la TVA ?', 'L’entreprise collecte et reverse ; c’est le consommateur final qui supporte la TVA.', [
+    { gauche: 'Consommateur\nfinal', droite: 'Entreprise', aller: 'prix TTC', couleurs: ['orange', 'slate'] },
+    { gauche: 'Entreprise', droite: 'Direction\ndes impôts', aller: 'collectée − déductible', couleurs: ['slate', 'blue'] },
+  ]),
+  its: chaines(
+    'Salaires et importations',
+    'Deux grands prélèvements, deux rythmes de paiement.',
+    ['Prélèvement', 'Assiette', 'Paiement'],
+    [
+      ['Impôt sur les\nsalaires (ITS)', 'rémunération, barème\nprogressif par tranches', 'retenue à la source,\nchaque mois'],
+      ['Droits de\ndouane', 'valeur en douane,\ntarif de 0 à 35 %', 'à chaque\nimportation'],
+    ],
+    ['slate', 'blue', 'green'],
+  ),
+  plateformes: entonnoir(
+    'L’impôt des plateformes en ligne',
+    'Exemple de la carte : l’impôt revient à 3 % du chiffre d’affaires réalisé dans le pays.',
+    [{ label: 'CA : 200 millions' }, { label: 'bénéfice : 20 millions' }, { label: 'impôt : 6 millions' }],
+    [
+      { apres: 0, text: 'bénéfice forfaitaire\n= 10 % du CA' },
+      { apres: 1, text: 'impôt = 30 %\ndu bénéfice' },
+    ],
+  ),
+  seuil: droiteNum('Chiffre d’affaires annuel dans le pays (en millions de FCFA)', 'Le seuil de 50 millions conditionne l’imposition forfaitaire des plateformes.', {
+    min: 0,
+    max: 100,
+    pas: 25,
+    intervalles: [
+      { from: 0, to: 50, color: 'slate', label: 'non concernée' },
+      { from: 50, to: 100, color: 'orange', label: 'impôt de 3 % du CA' },
+    ],
+    points: [{ x: 50, color: 'orange', below: 'seuil' }],
+  }),
+  pressionCalc: chaines(
+    'Calculer la pression fiscale',
+    'Exemple de la carte (en milliards de FCFA) ; le repère de l’UEMOA est d’au moins 20 %.',
+    ['Recettes fiscales', 'PIB', 'Pression fiscale'],
+    [['6 600', '÷ 50 000', '× 100 = 13,2 %']],
+    ['blue', 'slate', 'orange'],
+  ),
+  assiette: plan('Hausser le taux ou élargir l’assiette ?', 'Impôt = assiette × taux : largeur = assiette, hauteur = taux. Élargir l’assiette fait payer ceux qui échappent à l’impôt.', {
+    xMin: 0,
+    xMax: 20,
+    yMin: 0,
+    yMax: 10,
+    pas: 0,
+    axes: false,
+    hauteur: 250,
+    zones: [
+      { pts: rect(1, 1, 7.5, 4.5), color: 'blue' },
+      { pts: rect(1, 4.5, 7.5, 7), color: 'orange' },
+      { pts: rect(11, 1, 17.5, 4.5), color: 'blue' },
+      { pts: rect(17.5, 1, 19.5, 4.5), color: 'green' },
+    ],
+    textes: [
+      { at: [4.25, 9.2], text: 'Hausser le taux', color: 'orange', bold: true, size: 12 },
+      { at: [4.25, 8.1], text: 'pèse sur ceux qui paient déjà', color: 'orange', size: 10 },
+      { at: [4.25, 5.75], text: 'hausse', color: 'orange', bold: true },
+      { at: [4.25, 2.75], text: 'impôt actuel', color: 'blue' },
+      { at: [15.25, 9.2], text: 'Élargir l’assiette', color: 'green', bold: true, size: 12 },
+      { at: [15.25, 8.1], text: 'répartit mieux l’effort', color: 'green', size: 10 },
+      { at: [14.25, 2.75], text: 'impôt actuel', color: 'blue' },
+      { at: [18.5, 5.2], text: 'nouveaux', color: 'green', bold: true, size: 10 },
+      { at: [4.25, 0.3], text: 'assiette', color: 'slate', size: 10 },
+      { at: [15.25, 0.3], text: 'assiette élargie', color: 'slate', size: 10 },
+    ],
+  }),
+  leviers: etoile(
+    'Six leviers pour élargir l’assiette',
+    'Chaque levier a son point de vigilance.',
+    'Élargir\nl’assiette',
+    [
+      { label: 'Formalisation', color: 'blue' },
+      { label: 'Facture\nélectronique', color: 'violet' },
+      { label: 'Économie\nnumérique', color: 'green' },
+      { label: 'Fiscalité\nfoncière', color: 'orange' },
+      { label: 'Lutte contre\nla fraude', color: 'slate' },
+      { label: 'Revue des\nexonérations', color: 'blue' },
+    ],
+    'green',
+  ),
+  levier: droiteNum('Pression fiscale avant et après le levier (en % du PIB)', 'Exemple de la carte : 600 milliards d’exonérations récupérées font passer de 6 600 ÷ 50 000 = 13,2 % à 7 200 ÷ 50 000 = 14,4 %.', {
+    min: 10,
+    max: 20,
+    pas: 2,
+    intervalles: [{ from: 13.2, to: 14.4, color: 'green', label: '+1,2 point' }],
+    points: [
+      { x: 13.2, color: 'slate', below: 'avant' },
+      { x: 14.4, color: 'green', below: 'après' },
+    ],
+  }),
+  natures: chaines(
+    'Trois natures de dépenses',
+    'La dette est une charge obligatoire ; le fonctionnement est rigide ; l’investissement prépare l’avenir.',
+    ['Nature', 'Exemples', 'Trait'],
+    [
+      ['Fonctionnement', 'salaires, carburant,\nfournitures', 'rigidité\nélevée'],
+      ['Investissement', 'routes, écoles,\néquipements', 'soutient la\ncroissance'],
+      ['Dette', 'intérêts,\ncapital', 'charge\nobligatoire'],
+    ],
+    ['slate', 'blue', 'green'],
+  ),
+  rigidite: plan('Quand les recettes baissent', 'Salaires et dette sont rigides : c’est l’investissement qui est coupé en premier, au détriment de la croissance future.', {
+    xMin: 0,
+    xMax: 20,
+    yMin: 0,
+    yMax: 10.5,
+    pas: 0,
+    axes: false,
+    hauteur: 260,
+    zones: [
+      { pts: rect(3, 1, 8, 5), color: 'slate' },
+      { pts: rect(3, 5, 8, 7), color: 'violet' },
+      { pts: rect(3, 7, 8, 9.5), color: 'green' },
+      { pts: rect(12, 1, 17, 5), color: 'slate' },
+      { pts: rect(12, 5, 17, 7), color: 'violet' },
+      { pts: rect(12, 7, 17, 7.8), color: 'green' },
+    ],
+    segments: [{ a: [8.6, 8.4], b: [11.4, 8.4], color: 'orange', arrow: true, width: 2 }],
+    textes: [
+      { at: [5.5, 3], text: 'masse salariale', color: 'slate', bold: true },
+      { at: [5.5, 6], text: 'dette', color: 'violet', bold: true },
+      { at: [5.5, 8.25], text: 'investissement', color: 'green', bold: true },
+      { at: [14.5, 3], text: 'masse salariale', color: 'slate', bold: true },
+      { at: [14.5, 6], text: 'dette', color: 'violet', bold: true },
+      { at: [14.5, 8.6], text: 'investissement coupé', color: 'orange', bold: true },
+      { at: [5.5, 0.3], text: 'Avant la crise', color: 'slate', bold: true },
+      { at: [14.5, 0.3], text: 'Recettes en baisse', color: 'slate', bold: true },
+    ],
+  }),
+  chaineResultats: processus('La chaîne de résultats d’un programme d’eau potable', 'Exemple de la carte : on suit la dépense des moyens jusqu’au changement durable.', {
+    direction: 'vertical',
+    steps: [
+      { label: 'Intrants', sublabel: 'crédits, personnel, matériel de forage', kind: 'start', color: 'slate' },
+      { label: 'Activités', sublabel: 'marchés, travaux de forage', kind: 'process', color: 'blue' },
+      { label: 'Extrants', sublabel: 'nombre de forages', kind: 'process', color: 'violet' },
+      { label: 'Effets', sublabel: 'taux d’accès à l’eau potable', kind: 'process', color: 'orange' },
+      { label: 'Impact', sublabel: 'moins de maladies liées à l’eau', kind: 'end', color: 'green' },
+    ],
+  }),
+  extrantEffet: chaines(
+    'Pour qui le changement se produit-il ?',
+    'Exemples de la carte, dans l’éducation.',
+    ['Maillon', 'Qui change ?', 'Exemple'],
+    [
+      ['Extrant', 'ce que produit\nl’administration', 'classes\nconstruites'],
+      ['Effet', 'les\nbénéficiaires', 'élèves qui\nsavent lire'],
+      ['Impact', 'la société,\ndurablement', 'moins d’abandon\nscolaire'],
+    ],
+    ['slate', 'blue', 'green'],
+  ),
+  performance: frise('Les outils de la performance dans l’année', 'On fixe des cibles, on en discute en cours de route, puis on compare les résultats aux cibles.', [
+    { date: 'Début d’année', label: 'PAP\nobjectifs, indicateurs,\ncibles', color: 'blue' },
+    { date: 'En cours d’année', label: 'dialogue\nde gestion', color: 'violet' },
+    { date: 'Fin d’année', label: 'RAP\nrésultats\ncomparés aux cibles', color: 'green' },
+  ]),
+  fongibilite: plan('La fongibilité asymétrique', 'Le responsable de programme déplace ses crédits entre natures, sauf vers le personnel : la masse salariale, rigide, ne doit pas grossir au détriment du reste.', {
+    xMin: 0,
+    xMax: 20,
+    yMin: 0,
+    yMax: 10,
+    pas: 0,
+    axes: false,
+    hauteur: 250,
+    zones: [
+      { pts: rect(7, 7, 13, 9.4), color: 'violet' },
+      { pts: rect(0.5, 0.8, 7.5, 3.2), color: 'blue' },
+      { pts: rect(12.5, 0.8, 19.5, 3.2), color: 'green' },
+    ],
+    segments: [
+      { a: [8, 6.8], b: [5, 3.5], color: 'green', arrow: true, width: 2 },
+      { a: [7.8, 2], b: [12.2, 2], color: 'green', arrow: true, width: 2 },
+      { a: [15, 3.5], b: [12, 6.8], color: 'red', arrow: true, dashed: true, width: 2 },
+    ],
+    textes: [
+      { at: [10, 8.2], text: 'Personnel', color: 'violet', bold: true, size: 12 },
+      { at: [4, 2], text: 'Fonctionnement', color: 'blue', bold: true, size: 12 },
+      { at: [16, 2], text: 'Investissement', color: 'green', bold: true, size: 12 },
+      { at: [4.6, 5.4], text: 'autorisé', color: 'green', bold: true },
+      { at: [10, 2.7], text: 'autorisé', color: 'green', bold: true, size: 10 },
+      { at: [15.6, 5.4], text: 'interdit', color: 'red', bold: true },
+    ],
+  }),
+  tauxExec: entonnoir(
+    'Le taux de paiement',
+    'Exemple de la carte ; on calcule de même les taux d’engagement, de liquidation et d’ordonnancement sur la dotation.',
+    [{ label: 'dotation : 500 millions' }, { label: 'payé : 250 millions' }],
+    [{ apres: 0, text: 'taux = 250 ÷ 500\n= 50 %' }],
+  ),
+  physique: barres('Exécution physique : nombre de forages', 'Exemple de la carte : 45 ÷ 60 = 75 %. Un taux de paiement élevé avec une exécution physique faible signale un problème d’efficacité.', {
+    bars: [
+      { label: 'Cible', value: 60, color: 'slate', annotation: '60' },
+      { label: 'Réalisé', value: 45, color: 'blue', annotation: '45 (75 %)' },
+    ],
+  }),
+  delai: barres('Jours entre la liquidation et le paiement', 'Exemple de la carte : délai moyen (30 + 45 + 60) ÷ 3 = 45 jours ; un délai qui s’allonge annonce des arriérés.', {
+    bars: [
+      { label: 'Facture 1', value: 30, color: 'green', annotation: '30 j' },
+      { label: 'Facture 2', value: 45, color: 'blue', annotation: '45 j' },
+      { label: 'Facture 3', value: 60, color: 'orange', annotation: '60 j' },
+    ],
+  }),
+  controles: etoile(
+    'Les contrôles de la dépense',
+    'Avant, pendant et après : la dépense est contrôlée à plusieurs niveaux.',
+    'Contrôle de\nla dépense',
+    [
+      { label: 'A priori\nvisa, régularité', color: 'blue' },
+      { label: 'Interne\ninspections, audit', color: 'violet' },
+      { label: 'A posteriori\nCour des comptes', color: 'green' },
+      { label: 'Marchés publics\nrégulation', color: 'orange' },
+      { label: 'Citoyen\nbudget citoyen', color: 'slate' },
+    ],
+    'slate',
+  ),
+  arrieres: barres('Liquidé ou payé ? (en millions de FCFA)', 'Exemple de la carte : l’écart de 300 − 250 = 50 millions signale des arriérés possibles.', {
+    bars: [
+      { label: 'Factures liquidées', value: 300, color: 'slate', annotation: '300' },
+      { label: 'Factures payées', value: 250, color: 'green', annotation: '250' },
+    ],
+  }),
+  risques: chaines(
+    'Deux risques et leurs remèdes',
+    'On les prévient dès le début de l’année.',
+    ['Risque', 'Signe', 'Remède'],
+    [
+      ['Sous-exécution de\nl’investissement', 'marchés retardés,\nclôture précipitée', 'planifier les marchés\ndès janvier'],
+      ['Dépenses hors\nprocédure', 'hors du circuit\nnormal', 'contrôle automatique\ndes crédits'],
+    ],
+    ['slate', 'orange', 'green'],
+  ),
+};
 
 const C3 = 'lmd_entd_l2_finances_publiques_ch3';
 const C4 = 'lmd_entd_l2_finances_publiques_ch4';
@@ -57,6 +355,7 @@ export const FINANCES_PUBLIQUES_CH3: CurriculumChapter = {
             "• **Recettes non fiscales** : domaine, redevances, dividendes, amendes, péages, cessions.\n" +
             "• **Dons** : ressources sans remboursement (appuis budgétaires, dons-projets).\n" +
             "• **Emprunts** : ressources de financement à rembourser.",
+          visualSchema: FIG.recettes,
           exercise: qcm(
             `${C3}_p1_q1`,
             "Les péages perçus sur une autoroute publique et les dividendes d’une entreprise publique appartiennent à quelle catégorie de recettes ?",
@@ -75,6 +374,7 @@ export const FINANCES_PUBLIQUES_CH3: CurriculumChapter = {
             "L’impôt est un prélèvement obligatoire sans contrepartie directe.\n" +
             "• **Exemples** : impôt sur les sociétés, TVA.\n" +
             "• **Sans contrepartie** : on ne paie pas l’impôt en échange d’un service précis ; il finance l’ensemble des dépenses publiques.",
+          visualSchema: FIG.impot,
           exercise: vraiFaux(
             `${C3}_p1_q2`,
             "Vrai ou faux : une entreprise qui paie l’impôt sur les sociétés reçoit en échange un service public précis et proportionnel à son paiement.",
@@ -92,6 +392,7 @@ export const FINANCES_PUBLIQUES_CH3: CurriculumChapter = {
             "Deux prélèvements liés à un service.\n" +
             "• **Taxe** : liée à un service ou à une activité déterminée ; le mot est aussi utilisé pour certains impôts (TVA).\n" +
             "• **Redevance** : paiement en contrepartie directe d’un service rendu, proportionné à l’usage (redevance d’usage d’une infrastructure).",
+          visualSchema: FIG.taxeRedevance,
           exercise: trou(
             `${C3}_p1_q3`,
             "Le paiement versé en contrepartie directe d’un service rendu, comme l’usage d’une infrastructure publique, s’appelle une ___.",
@@ -110,6 +411,7 @@ export const FINANCES_PUBLIQUES_CH3: CurriculumChapter = {
             "La cotisation sociale ouvre droit à des prestations.\n" +
             "• **Exemples** : cotisations de retraite, d’assurance maladie, de prévoyance sociale.\n" +
             "• **Différence avec l’impôt** : celui qui cotise acquiert des droits (pension, remboursement de soins).",
+          visualSchema: FIG.cotisation,
           exercise: qcm(
             `${C3}_p1_q4`,
             "Un salarié verse chaque mois une part de son salaire à la caisse de retraite, ce qui lui ouvre droit à une pension future. De quel prélèvement s’agit-il ?",
@@ -129,6 +431,7 @@ export const FINANCES_PUBLIQUES_CH3: CurriculumChapter = {
             "• **Ressource de financement** : obligations du Trésor, prêts des partenaires.\n" +
             "• **À rembourser** : capital et intérêts.\n" +
             "• **Piège** : additionner emprunts et impôts comme s’il s’agissait de recettes de même nature.",
+          visualSchema: FIG.emprunt,
           exercise: vraiFaux(
             `${C3}_p1_q5`,
             "Vrai ou faux : le produit d’une émission d’obligations du Trésor est une recette définitive de l’État, au même titre que la TVA.",
@@ -147,6 +450,7 @@ export const FINANCES_PUBLIQUES_CH3: CurriculumChapter = {
             "• **Appui budgétaire** : versé au budget général.\n" +
             "• **Don-projet** : affecté à un projet précis (un hôpital, un réseau d’eau).\n" +
             "• **Différence avec un prêt** : un prêt, même à taux faible, doit être remboursé.",
+          visualSchema: FIG.don,
           exercise: trou(
             `${C3}_p1_q6`,
             "Un partenaire finance la construction d’un centre de santé sans demander de remboursement : c’est un ___-projet.",
@@ -217,6 +521,7 @@ export const FINANCES_PUBLIQUES_CH3: CurriculumChapter = {
             "• **Taux de droit commun** : 25 %.\n" +
             "• **Redevable** : la société ; déclaration annuelle avec acomptes.\n" +
             "• **Exemple** : bénéfice de 40 000 000 FCFA, IS = 25 % × 40 000 000 = 10 000 000 FCFA.",
+          visualSchema: FIG.is,
           exercise: qcm(
             `${C3}_p2_q1`,
             "Une société réalise un bénéfice fiscal de 12 000 000 FCFA. Au taux de droit commun de 25 %, quel est le montant de son impôt sur les sociétés ?",
@@ -236,6 +541,7 @@ export const FINANCES_PUBLIQUES_CH3: CurriculumChapter = {
             "• **Formule** : TVA collectée sur les ventes − TVA déductible sur les achats.\n" +
             "• **Taux normal** : 18 % ; taux réduits (9 %) et exonérations selon la loi.\n" +
             "• **Exemple** : ventes HT 10 000 000, collectée 1 800 000 ; achats HT 6 000 000, déductible 1 080 000 ; à payer 720 000 FCFA.",
+          visualSchema: FIG.tva,
           formula: { name: 'TVA à payer', formula: '\\text{TVA à payer} = \\text{TVA collectée} - \\text{TVA déductible}' },
           exercise: qcm(
             `${C3}_p2_q2`,
@@ -255,6 +561,7 @@ export const FINANCES_PUBLIQUES_CH3: CurriculumChapter = {
             "La TVA est supportée par le consommateur final.\n" +
             "• **L’entreprise** n’est qu’un collecteur : elle encaisse la TVA de ses clients et la reverse, déduction faite de celle payée sur ses achats.\n" +
             "• **Conséquence** : les entreprises informelles font perdre de la recette à l’État et ne peuvent pas déduire la TVA sur leurs achats.",
+          visualSchema: FIG.redevable,
           exercise: vraiFaux(
             `${C3}_p2_q3`,
             "Vrai ou faux : la TVA est finalement supportée par le consommateur final, l’entreprise ne faisant que la collecter et la reverser.",
@@ -272,6 +579,7 @@ export const FINANCES_PUBLIQUES_CH3: CurriculumChapter = {
             "Deux autres grands prélèvements.\n" +
             "• **Impôt sur les traitements et salaires (ITS)** : rémunération du salarié, barème progressif par tranches ; retenu chaque mois par l’employeur.\n" +
             "• **Droits de douane** : valeur en douane des marchandises importées ; tarif extérieur commun de l’UEMOA, tranches de 0 à 35 % ; payés par l’importateur à chaque opération.",
+          visualSchema: FIG.its,
           exercise: trou(
             `${C3}_p2_q4`,
             "L’impôt sur les traitements et salaires est retenu chaque mois sur le salaire par l’___, qui le reverse à l’administration.",
@@ -292,6 +600,7 @@ export const FINANCES_PUBLIQUES_CH3: CurriculumChapter = {
             "• **Bénéfice forfaitaire** : 10 % de ce chiffre d’affaires.\n" +
             "• **Impôt** : 30 % du bénéfice forfaitaire, soit 3 % du chiffre d’affaires.\n" +
             "• **Exemple** : CA de 200 millions, bénéfice forfaitaire 20 millions, impôt 6 millions.",
+          visualSchema: FIG.plateformes,
           formula: { name: 'Plateformes', formula: '\\text{impôt} = 30\\,\\% \\times 10\\,\\% \\times \\text{CA} = 3\\,\\% \\times \\text{CA}' },
           exercise: qcm(
             `${C3}_p2_q5`,
@@ -312,6 +621,7 @@ export const FINANCES_PUBLIQUES_CH3: CurriculumChapter = {
             "• **Au-dessus** : impôt de 3 % du chiffre d’affaires réalisé dans le pays.\n" +
             "• **En dessous** : la plateforme n’est pas concernée par ce régime.\n" +
             "• **Taxes de comportement** : par exemple 5 FCFA par kilogramme d’emballage en verre ou en métal à usage unique, les emballages réutilisables étant exonérés.",
+          visualSchema: FIG.seuil,
           exercise: vraiFaux(
             `${C3}_p2_q6`,
             "Vrai ou faux : une plateforme en ligne étrangère qui réalise 35 millions de FCFA de chiffre d’affaires annuel dans le pays doit payer l’impôt forfaitaire de 3 % de son chiffre d’affaires.",
@@ -378,6 +688,7 @@ export const FINANCES_PUBLIQUES_CH3: CurriculumChapter = {
             "• **Formule** : recettes fiscales ÷ PIB × 100.\n" +
             "• **Exemple** : 6 600 ÷ 50 000 = 13,2 %.\n" +
             "• **Repère UEMOA** : au moins 20 %.",
+          visualSchema: FIG.pressionCalc,
           formula: { name: 'Pression fiscale', formula: '\\dfrac{\\text{recettes fiscales}}{\\text{PIB}} \\times 100' },
           exercise: qcm(
             `${C3}_p3_q1`,
@@ -417,6 +728,7 @@ export const FINANCES_PUBLIQUES_CH3: CurriculumChapter = {
             "• **Hausse des taux** : pèse sur les contribuables déjà déclarés, pousse à la fraude et à l’informel.\n" +
             "• **Élargissement de l’assiette** : fait payer ceux qui échappent à l’impôt, répartit mieux l’effort.\n" +
             "• **Règle** : d’abord élargir l’assiette, ensuite seulement envisager les taux.",
+          visualSchema: FIG.assiette,
           exercise: qcm(
             `${C3}_p3_q3`,
             "Pour augmenter ses recettes, un État hésite entre relever le taux de TVA et faire entrer dans l’impôt les nombreuses entreprises informelles. Quelle approche est recommandée ?",
@@ -441,6 +753,7 @@ export const FINANCES_PUBLIQUES_CH3: CurriculumChapter = {
             "• **Formalisation** : identifiant fiscal, régimes simplifiés pour micro-entreprises ; vigilance : coût de conformité perçu comme trop élevé.\n" +
             "• **Digitalisation de la preuve** : facture normalisée électronique, téléprocédures, recoupements ; vigilance : fracture numérique, protection des données.\n" +
             "• **Économie numérique** : TVA sur les services numériques de non-résidents, plateformes ; vigilance : coopération internationale.",
+          visualSchema: FIG.leviers,
           exercise: qcm(
             `${C3}_p3_q4`,
             "Quel point de vigilance accompagne la digitalisation de la preuve fiscale, comme la facture électronique obligatoire ?",
@@ -484,6 +797,7 @@ export const FINANCES_PUBLIQUES_CH3: CurriculumChapter = {
             "• **Exemple** : PIB 50 000, recettes fiscales 6 600, exonérations récupérées 600.\n" +
             "• **Avant** : 6 600 ÷ 50 000 = 13,2 %.\n" +
             "• **Après** : (6 600 + 600) ÷ 50 000 = 14,4 %.",
+          visualSchema: FIG.levier,
           exercise: qcm(
             `${C3}_p3_q6`,
             "Un pays a un PIB de 20 000 milliards de FCFA et 3 200 milliards de recettes fiscales. Grâce à la facture électronique, il récupère 400 milliards de TVA. Quelle devient sa pression fiscale ?",
@@ -566,6 +880,7 @@ export const FINANCES_PUBLIQUES_CH4: CurriculumChapter = {
             "• **Fonctionnement** : salaires, carburant, fournitures, transferts courants ; effet durable faible, rigidité élevée.\n" +
             "• **Investissement** : routes, écoles, centrales, équipements ; soutient la croissance, dépend de la capacité d’exécution.\n" +
             "• **Dette** : intérêts et amortissement du capital ; charge obligatoire qui réduit les marges de manœuvre.",
+          visualSchema: FIG.natures,
           exercise: qcm(
             `${C4}_p1_q1`,
             "La construction d’un pont et l’achat d’un scanner médical pour un hôpital public relèvent de quelle nature de dépense ?",
@@ -585,6 +900,7 @@ export const FINANCES_PUBLIQUES_CH4: CurriculumChapter = {
             "• **Masse salariale** : on ne licencie pas facilement des agents publics.\n" +
             "• **Dette** : les échéances doivent être honorées.\n" +
             "• **Conséquence** : en cas de crise, l’investissement est souvent coupé en premier, ce qui freine la croissance future.",
+          visualSchema: FIG.rigidite,
           exercise: vraiFaux(
             `${C4}_p1_q2`,
             "Vrai ou faux : la masse salariale publique est une dépense très flexible, que l’État peut réduire rapidement en cas de baisse des recettes.",
@@ -605,6 +921,7 @@ export const FINANCES_PUBLIQUES_CH4: CurriculumChapter = {
             "• **Extrants** (qu’obtient-on directement ?) : nombre de forages.\n" +
             "• **Effets** (quel changement pour les bénéficiaires ?) : taux d’accès à l’eau potable.\n" +
             "• **Impact** (quel changement durable ?) : moins de maladies liées à l’eau.",
+          visualSchema: FIG.chaineResultats,
           exercise: qcm(
             `${C4}_p1_q3`,
             "Dans un programme de vaccination, « 150 000 enfants vaccinés » correspond à quel maillon de la chaîne de résultats ?",
@@ -624,6 +941,7 @@ export const FINANCES_PUBLIQUES_CH4: CurriculumChapter = {
             "• **Extrant** : ce que produit l’administration (forages, classes construites, enseignants formés).\n" +
             "• **Effet** : le changement pour les bénéficiaires (accès à l’eau, élèves qui savent lire).\n" +
             "• **Impact** : le changement durable dans la société (santé, abandon scolaire).",
+          visualSchema: FIG.extrantEffet,
           exercise: trou(
             `${C4}_p1_q4`,
             "Dans un programme d’électrification rurale, la hausse du taux de ménages ayant accès à l’électricité est un ___ du programme.",
@@ -643,6 +961,7 @@ export const FINANCES_PUBLIQUES_CH4: CurriculumChapter = {
             "• **Projet annuel de performance (PAP)** : objectifs, indicateurs et cibles de l’année.\n" +
             "• **Rapport annuel de performance (RAP)** : résultats réalisés comparés aux cibles.\n" +
             "• **Dialogue de gestion** : échanges entre responsable de programme, BOP et gestionnaires sur les moyens et les résultats.",
+          visualSchema: FIG.performance,
           exercise: qcm(
             `${C4}_p1_q5`,
             "Quel document compare, en fin d’année, les résultats réalisés par un programme aux cibles fixées ?",
@@ -662,6 +981,7 @@ export const FINANCES_PUBLIQUES_CH4: CurriculumChapter = {
             "• **Autorisé** : déplacer des crédits entre natures d’un même programme (des fournitures vers l’investissement, ou du personnel vers le fonctionnement).\n" +
             "• **Interdit** : augmenter les crédits de personnel à partir d’autres natures.\n" +
             "• **Pourquoi** : éviter que la masse salariale, rigide, ne grossisse au détriment du reste.",
+          visualSchema: FIG.fongibilite,
           exercise: vraiFaux(
             `${C4}_p1_q6`,
             "Vrai ou faux : grâce à la fongibilité asymétrique, un responsable de programme peut utiliser des crédits d’investissement pour augmenter les crédits de personnel.",
@@ -734,6 +1054,7 @@ export const FINANCES_PUBLIQUES_CH4: CurriculumChapter = {
             "• **Taux d’ordonnancement** : ordonnancements ÷ dotation.\n" +
             "• **Taux de paiement** : paiements ÷ dotation.\n" +
             "• **Exemple** : 250 millions payés sur une dotation de 500 millions, taux de paiement 50 %.",
+          visualSchema: FIG.tauxExec,
           formula: { name: 'Taux d’exécution', formula: '\\text{taux} = \\dfrac{\\text{montant de la phase}}{\\text{dotation}} \\times 100' },
           exercise: qcm(
             `${C4}_p2_q1`,
@@ -754,6 +1075,7 @@ export const FINANCES_PUBLIQUES_CH4: CurriculumChapter = {
             "• **Formule** : réalisé ÷ cible de l’extrant.\n" +
             "• **Exemple** : 45 forages réalisés pour une cible de 60, soit 75 %.\n" +
             "• **Intérêt** : un taux de paiement élevé avec une exécution physique faible signale un problème d’efficacité.",
+          visualSchema: FIG.physique,
           formula: { name: 'Exécution physique', formula: '\\text{taux physique} = \\dfrac{\\text{réalisé}}{\\text{cible}} \\times 100' },
           exercise: qcm(
             `${C4}_p2_q2`,
@@ -774,6 +1096,7 @@ export const FINANCES_PUBLIQUES_CH4: CurriculumChapter = {
             "• **Définition** : nombre moyen de jours entre la liquidation et le paiement.\n" +
             "• **Exemple** : trois factures payées en 30, 45 et 60 jours ; délai moyen (30 + 45 + 60) ÷ 3 = 45 jours.\n" +
             "• **Lecture** : un délai qui s’allonge annonce des arriérés.",
+          visualSchema: FIG.delai,
           exercise: qcm(
             `${C4}_p2_q3`,
             "Trois factures liquidées ont été payées respectivement 20, 40 et 90 jours après leur liquidation. Quel est le délai moyen de paiement ?",
@@ -795,6 +1118,7 @@ export const FINANCES_PUBLIQUES_CH4: CurriculumChapter = {
             "• **A posteriori** : Cour des comptes, Parlement (loi de règlement).\n" +
             "• **Marchés publics** : mise en concurrence, ouverture transparente des offres, autorité de régulation.\n" +
             "• **Citoyen** : budget citoyen, signalements, observatoires.",
+          visualSchema: FIG.controles,
           exercise: trou(
             `${C4}_p2_q4`,
             "Dans les marchés publics, les règles de mise en ___ obligent à comparer plusieurs offres avant de choisir un fournisseur.",
@@ -814,6 +1138,7 @@ export const FINANCES_PUBLIQUES_CH4: CurriculumChapter = {
             "• **Repérage** : écart entre liquidations et paiements.\n" +
             "• **Exemple** : 300 millions liquidés, 250 millions payés ; 50 millions d’arriérés possibles.\n" +
             "• **Conséquence** : les entreprises fournisseurs manquent de trésorerie et peuvent faire faillite.",
+          visualSchema: FIG.arrieres,
           exercise: qcm(
             `${C4}_p2_q5`,
             "Un ministère a liquidé 720 millions de FCFA de factures, mais n’en a payé que 540 millions à la fin de l’année. Quel montant risque de constituer des arriérés intérieurs ?",
@@ -833,6 +1158,7 @@ export const FINANCES_PUBLIQUES_CH4: CurriculumChapter = {
             "• **Sous-exécution de l’investissement** : engagements tardifs, marchés retardés, clôture précipitée en fin d’année.\n" +
             "• **Dépenses hors procédure** : engagements pris sans crédit disponible, en dehors du circuit normal.\n" +
             "• **Remèdes** : planification des marchés dès le début d’année, contrôle automatique de la disponibilité des crédits.",
+          visualSchema: FIG.risques,
           exercise: vraiFaux(
             `${C4}_p2_q6`,
             "Vrai ou faux : un engagement signé alors qu’aucun crédit n’est disponible sur la ligne budgétaire est une dépense hors procédure.",
