@@ -8,6 +8,8 @@ import type { DevoirExercise } from '../../lib/curriculum/types';
 
 const D1 = 'premiere_d_maths_numerique_l01_equations_inequations_second_degre';
 const D2 = 'premiere_d_maths_numerique_l02_denombrement';
+const D3 = 'premiere_d_maths_numerique_l03_generalites_fonctions';
+const D4 = 'premiere_d_maths_numerique_l04_limites_continuite';
 /** Texte brut : les « \ » du LaTeX s'écrivent une seule fois. */
 const r = String.raw;
 
@@ -419,6 +421,390 @@ export const DEVOIRS_1D: Record<string, DevoirExercise> = {
         ask: r`Dans le développement de $(2+x)^3$, quel est le coefficient de $x$ ?`,
         steps: [r`Le terme en $x$ est $C_3^1\times 2^2\times x$.`, r`$3\times 4=12$ : $(2+x)^3=8+12x+6x^2+x^3$.`],
         check: { options: [r`$12$`, r`$6$`, r`$3$`, r`$8$`], correct: 0 },
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // 1re D — Leçon 3 : Généralités sur les fonctions
+  // ===========================================================================
+  [`${D3}_p01`]: {
+    id: `${D3}_p01_devoir`,
+    statement: r`On considère l’application $h$ de $\mathbb{R}$ dans $\mathbb{R}$ définie par $h(x)=x^2-3$. Par ailleurs, on définit une correspondance $k$ de $\{1 ; 2 ; 3 ; 4\}$ vers $\{a ; b ; c\}$ par : $1$ est associé à $a$, $2$ à $b$, $3$ à $a$, et $4$ n’est associé à aucun élément.`,
+    questions: [
+      {
+        ask: r`Calcule l’image de $-2$ par $h$.`,
+        steps: [r`$h(-2)=(-2)^2-3$.`, r`$=4-3=1$.`],
+        check: { options: [r`$1$`, r`$-7$`, r`$7$`, r`$-1$`], correct: 0 },
+      },
+      {
+        ask: r`Détermine les antécédents de $6$ par $h$.`,
+        steps: [r`$x^2-3=6$ donne $x^2=9$.`, r`$x=-3$ ou $x=3$ : deux antécédents.`],
+        check: { options: [r`$-3$ et $3$`, r`$3$ seulement`, r`$33$`, r`$\sqrt{3}$ et $-\sqrt{3}$`], correct: 0 },
+      },
+      {
+        ask: r`Détermine les antécédents de $0$ par $h$.`,
+        steps: [r`$x^2-3=0$ donne $x^2=3$.`, r`$x=-\sqrt{3}$ ou $x=\sqrt{3}$.`],
+        check: { options: [r`$-\sqrt{3}$ et $\sqrt{3}$`, r`$-3$ et $3$`, r`$0$`, r`Aucun`], correct: 0 },
+      },
+      {
+        ask: r`La correspondance $k$ est-elle une application ?`,
+        steps: [r`Une application associe à chaque élément de départ exactement une image.`, r`$4$ n’a pas d’image : $k$ n’est pas une application (le fait que $1$ et $3$ aient la même image n’est pas un problème).`],
+        check: { options: [r`Non, car $4$ n’a pas d’image`, r`Non, car $1$ et $3$ ont la même image`, r`Oui`, r`Oui, car $c$ n’a pas d’antécédent`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D3}_p02`]: {
+    id: `${D3}_p02_devoir`,
+    statement: r`On considère $f(x)=3x-7$ de $\mathbb{R}$ dans $\mathbb{R}$, $g(x)=\dfrac{x+2}{x-3}$ de $\mathbb{R}\setminus\{3\}$ dans $\mathbb{R}$, $h(x)=x^2$ de $\mathbb{R}$ dans $\mathbb{R}$ et $k(x)=\sqrt{x-1}$ de $[1 ; +\infty[$ dans $\mathbb{R}$.`,
+    questions: [
+      {
+        ask: r`Montre que $f$ est injective.`,
+        steps: [r`Si $f(a)=f(b)$, alors $3a-7=3b-7$, donc $3a=3b$.`, r`Donc $a=b$ : $f$ est injective.`],
+        check: { options: [r`$f(a)=f(b)$ entraîne $a=b$`, r`$f(0)=-7$`, r`$f$ est croissante sur $[0 ; 1]$ seulement`, r`$f$ prend des valeurs négatives`], correct: 0 },
+      },
+      {
+        ask: r`Pour $g$, l’égalité $g(a)=g(b)$ donne après produit en croix $(a+2)(b-3)=(b+2)(a-3)$. À quoi aboutit-on ?`,
+        steps: [r`$ab-3a+2b-6=ab-3b+2a-6$.`, r`$-5a=-5b$, donc $a=b$ : $g$ est injective.`],
+        check: { options: [r`$-5a=-5b$, donc $a=b$`, r`$a=-b$`, r`$ab=6$`, r`$a+b=1$`], correct: 0 },
+      },
+      {
+        ask: r`$h$ est-elle injective ?`,
+        steps: [r`$h(2)=4$ et $h(-2)=4$ : $4$ a deux antécédents.`, r`$h$ n’est pas injective.`],
+        check: { options: [r`Non, car $h(2)=h(-2)$`, r`Oui, car $h(0)=0$`, r`Oui, car $x^2\geq 0$`, r`Non, car $h(-1)<0$`], correct: 0 },
+      },
+      {
+        ask: r`Montre que $k$ est injective par la méthode de l’équation.`,
+        steps: [r`$\sqrt{x-1}=y$ : si $y<0$, aucune solution ; si $y\geq 0$, $x=y^2+1$, une seule solution.`, r`Toujours au plus une solution : $k$ est injective.`],
+        check: { options: [r`$k(x)=y$ a au plus une solution`, r`$k(x)=y$ a toujours deux solutions`, r`$k(x)=y$ a toujours une solution`, r`$k(1)=0$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D3}_p03`]: {
+    id: `${D3}_p03_devoir`,
+    statement: r`On considère $f(x)=x^2-4$ de $\mathbb{R}$ dans $[-4 ; +\infty[$, $g(x)=x^2$ de $\mathbb{R}$ dans $\mathbb{R}$, et $h(x)=2-x^2$ de $\mathbb{R}$ dans $]-\infty ; 2]$.`,
+    questions: [
+      {
+        ask: r`Détermine les antécédents de $5$ par $f$.`,
+        steps: [r`$x^2-4=5$ donne $x^2=9$.`, r`$x=-3$ ou $x=3$.`],
+        check: { options: [r`$-3$ et $3$`, r`$3$ seulement`, r`$1$ et $-1$`, r`$\sqrt{5}$`], correct: 0 },
+      },
+      {
+        ask: r`Montre que $f$ est surjective.`,
+        steps: [r`Pour $y\geq -4$, $x^2=y+4\geq 0$.`, r`$x=\sqrt{y+4}$ convient : tout $y$ de l’arrivée a au moins un antécédent.`],
+        check: { options: [r`Tout $y\geq -4$ a l’antécédent $\sqrt{y+4}$`, r`$f(0)=-4$ suffit`, r`$f$ est injective`, r`$f(x)\geq 0$ pour tout $x$`], correct: 0 },
+      },
+      {
+        ask: r`$g$ est-elle surjective ?`,
+        steps: [r`$x^2=-1$ n’a pas de solution réelle.`, r`$-1$ n’a pas d’antécédent : $g$ n’est pas surjective.`],
+        check: { options: [r`Non, $-1$ n’a pas d’antécédent`, r`Oui`, r`Non, $4$ a deux antécédents`, r`Oui, car $g(0)=0$`], correct: 0 },
+      },
+      {
+        ask: r`Pour $b\leq 2$, donne les antécédents de $b$ par $h$.`,
+        steps: [r`$2-x^2=b$ donne $x^2=2-b\geq 0$.`, r`$x=\sqrt{2-b}$ ou $x=-\sqrt{2-b}$ : $h$ est surjective.`],
+        check: { options: [r`$\sqrt{2-b}$ et $-\sqrt{2-b}$`, r`$\sqrt{b-2}$ et $-\sqrt{b-2}$`, r`$2-b$`, r`$\sqrt{2+b}$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D3}_p04`]: {
+    id: `${D3}_p04_devoir`,
+    statement: r`On considère $f(x)=2x+5$ de $\mathbb{R}$ dans $\mathbb{R}$, et $g(x)=x^2+4x+1$, d’abord de $[-2 ; +\infty[$ dans $[-3 ; +\infty[$, puis de $\mathbb{R}$ dans $\mathbb{R}$.`,
+    questions: [
+      {
+        ask: r`Résous $f(x)=y$ pour $y$ réel.`,
+        steps: [r`$2x+5=y$ donne $2x=y-5$.`, r`$x=\dfrac{y-5}{2}$, unique solution.`],
+        check: { options: [r`$x=\dfrac{y-5}{2}$`, r`$x=\dfrac{y+5}{2}$`, r`$x=2y+5$`, r`$x=\dfrac{y}{2}-5$`], correct: 0 },
+      },
+      {
+        ask: r`$f$ est-elle bijective ?`,
+        steps: [r`Tout réel $y$ a un unique antécédent $\dfrac{y-5}{2}$.`, r`$f$ est bijective de $\mathbb{R}$ dans $\mathbb{R}$.`],
+        check: { options: [r`Oui`, r`Non, elle n’est pas surjective`, r`Non, elle n’est pas injective`, r`Seulement sur $[0 ; +\infty[$`], correct: 0 },
+      },
+      {
+        ask: r`Écris $g(x)=(x+2)^2-3$ et donne l’antécédent de $y\geq -3$ dans $[-2 ; +\infty[$.`,
+        steps: [r`$(x+2)^2=y+3$, avec $x+2\geq 0$.`, r`$x+2=\sqrt{y+3}$, donc $x=-2+\sqrt{y+3}$ : $g$ est bijective sur ces ensembles.`],
+        check: { options: [r`$-2+\sqrt{y+3}$`, r`$-2-\sqrt{y+3}$`, r`$2+\sqrt{y-3}$`, r`$\sqrt{y+3}$`], correct: 0 },
+      },
+      {
+        ask: r`De $\mathbb{R}$ dans $\mathbb{R}$, $g$ est-elle bijective ? Calcule $g(0)$ et $g(-4)$.`,
+        steps: [r`$g(0)=1$ et $g(-4)=16-16+1=1$.`, r`$1$ a deux antécédents : $g$ n’est pas injective, donc pas bijective.`],
+        check: { options: [r`Non : $g(0)=g(-4)=1$`, r`Oui`, r`Non : $g(0)=0$`, r`Oui, car $g$ est un polynôme`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D3}_p05`]: {
+    id: `${D3}_p05_devoir`,
+    statement: r`On considère la bijection $f$ de $\mathbb{R}$ dans $\mathbb{R}$ définie par $f(x)=3x-2$, et la bijection $g$ de $[0 ; +\infty[$ dans $[-1 ; +\infty[$ définie par $g(x)=x^2-1$.`,
+    questions: [
+      {
+        ask: r`Détermine $f^{-1}(x)$.`,
+        steps: [r`$3y-2=x$ donne $y=\dfrac{x+2}{3}$.`, r`$f^{-1}(x)=\dfrac{x+2}{3}$.`],
+        check: { options: [r`$\dfrac{x+2}{3}$`, r`$\dfrac{1}{3x-2}$`, r`$3x+2$`, r`$\dfrac{x-2}{3}$`], correct: 0 },
+      },
+      {
+        ask: r`Détermine $g^{-1}(x)$ pour $x\geq -1$.`,
+        steps: [r`$y^2-1=x$ avec $y\geq 0$ donne $y^2=x+1$.`, r`$y=\sqrt{x+1}$ : $g^{-1}(x)=\sqrt{x+1}$.`],
+        check: { options: [r`$\sqrt{x+1}$`, r`$-\sqrt{x+1}$`, r`$\sqrt{x}+1$`, r`$x^2+1$`], correct: 0 },
+      },
+      {
+        ask: r`Le point $(2 ; 3)$ est sur la courbe de $g$. Quel point de la courbe de $g^{-1}$ lui correspond ?`,
+        steps: [r`Les deux courbes sont symétriques par rapport à la droite $y=x$ : on échange les coordonnées.`, r`Point $(3 ; 2)$ ; contrôle : $\sqrt{3+1}=2$.`],
+        check: { options: [r`$(3 ; 2)$`, r`$(-2 ; -3)$`, r`$(2 ; -3)$`, r`$(3 ; -2)$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $f^{-1}(4)$ et $\dfrac{1}{f(4)}$. Sont-ils égaux ?`,
+        steps: [r`$f^{-1}(4)=\dfrac{4+2}{3}=2$ ; $f(4)=10$, donc $\dfrac{1}{f(4)}=\dfrac{1}{10}$.`, r`Non : $f^{-1}$ n’est pas la fonction inverse $\dfrac{1}{f}$.`],
+        check: { options: [r`$2$ et $\dfrac{1}{10}$ : non`, r`$2$ et $2$ : oui`, r`$\dfrac{1}{10}$ et $\dfrac{1}{10}$ : oui`, r`$10$ et $\dfrac{1}{10}$ : non`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D3}_p06`]: {
+    id: `${D3}_p06_devoir`,
+    statement: r`On considère $f(x)=|x-3|+1$ sur $\mathbb{R}$, puis $u(x)=\sqrt{x+2}$, $v(x)=\dfrac{1}{x-1}$, $p(x)=x+4$ et $q(x)=x^2-9$.`,
+    questions: [
+      {
+        ask: r`Donne la restriction de $f$ à $[3 ; +\infty[$.`,
+        steps: [r`Sur $[3 ; +\infty[$, $x-3\geq 0$, donc $|x-3|=x-3$.`, r`$f(x)=x-3+1=x-2$.`],
+        check: { options: [r`$x\mapsto x-2$`, r`$x\mapsto 4-x$`, r`$x\mapsto x+4$`, r`$x\mapsto x-3$`], correct: 0 },
+      },
+      {
+        ask: r`Donne la restriction de $f$ à $]-\infty ; 3]$.`,
+        steps: [r`Sur $]-\infty ; 3]$, $x-3\leq 0$, donc $|x-3|=3-x$.`, r`$f(x)=3-x+1=4-x$.`],
+        check: { options: [r`$x\mapsto 4-x$`, r`$x\mapsto x-2$`, r`$x\mapsto 2-x$`, r`$x\mapsto -x-2$`], correct: 0 },
+      },
+      {
+        ask: r`Détermine l’ensemble de définition de $u+v$.`,
+        steps: [r`$D_u=[-2 ; +\infty[$ et $D_v=\mathbb{R}\setminus\{1\}$.`, r`$D_{u+v}=D_u\cap D_v=[-2 ; 1[\cup]1 ; +\infty[$.`],
+        check: { options: [r`$[-2 ; 1[\cup]1 ; +\infty[$`, r`$[-2 ; +\infty[$`, r`$\mathbb{R}\setminus\{1\}$`, r`$]-2 ; 1[$`], correct: 0 },
+      },
+      {
+        ask: r`Détermine l’ensemble de définition de $\dfrac{p}{q}$.`,
+        steps: [r`$p$ et $q$ sont définis sur $\mathbb{R}$ ; il faut en plus $q(x)\neq 0$.`, r`$x^2-9=0$ pour $x=\pm 3$ : $D=\mathbb{R}\setminus\{-3 ; 3\}$.`],
+        check: { options: [r`$\mathbb{R}\setminus\{-3 ; 3\}$`, r`$\mathbb{R}\setminus\{-4\}$`, r`$\mathbb{R}\setminus\{9\}$`, r`$\mathbb{R}$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D3}_p07`]: {
+    id: `${D3}_p07_devoir`,
+    statement: r`On compare et on compose des fonctions définies par $f(x)=x+1$, $g(x)=x^2$, $s(x)=\sqrt{x}$ et $t(x)=x-2$.`,
+    questions: [
+      {
+        ask: r`Compare $x^2+4$ et $4x$ pour tout réel $x$.`,
+        steps: [r`$x^2+4-4x=(x-2)^2\geq 0$.`, r`Donc $x^2+4\geq 4x$ pour tout réel $x$.`],
+        check: { options: [r`$x^2+4\geq 4x$`, r`$x^2+4\leq 4x$`, r`Cela dépend de $x$`, r`$x^2+4=4x$`], correct: 0 },
+      },
+      {
+        ask: r`Compare $g$ et la fonction $x\mapsto x$ sur $[0 ; 1]$.`,
+        steps: [r`$x-x^2=x(1-x)$, positif sur $[0 ; 1]$.`, r`Donc $x^2\leq x$ sur $[0 ; 1]$ : $g$ est au-dessous de $x\mapsto x$.`],
+        check: { options: [r`$g(x)\leq x$ sur $[0 ; 1]$`, r`$g(x)\geq x$ sur $[0 ; 1]$`, r`$g(x)=x$ sur $[0 ; 1]$`, r`On ne peut pas comparer`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $g\circ f(x)$ et $f\circ g(x)$.`,
+        steps: [r`$g\circ f(x)=g(x+1)=(x+1)^2$.`, r`$f\circ g(x)=f(x^2)=x^2+1$ : les deux composées sont différentes.`],
+        check: { options: [r`$(x+1)^2$ et $x^2+1$`, r`$x^2+1$ et $(x+1)^2$`, r`$(x+1)^2$ dans les deux cas`, r`$x^2+x$ et $x^3+1$`], correct: 0 },
+      },
+      {
+        ask: r`Détermine l’ensemble de définition de $s\circ t$.`,
+        steps: [r`$x\in D_t=\mathbb{R}$ et il faut $t(x)=x-2\in D_s=[0 ; +\infty[$.`, r`$x-2\geq 0$ : $D_{s\circ t}=[2 ; +\infty[$.`],
+        check: { options: [r`$[2 ; +\infty[$`, r`$[0 ; +\infty[$`, r`$[-2 ; +\infty[$`, r`$\mathbb{R}$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D3}_p08`]: {
+    id: `${D3}_p08_devoir`,
+    statement: r`Dans un repère $(O, I, J)$, $(C)$ est la courbe de $f(x)=x^2$. Par ailleurs, une fonction $\varphi$ a une courbe qui passe par le point $A(2 ; 5)$.`,
+    questions: [
+      {
+        ask: r`Comment obtient-on la courbe de $x\mapsto(x+2)^2$ à partir de $(C)$ ?`,
+        steps: [r`$(x+2)^2=f(x-(-2))$ : c’est $f(x-a)$ avec $a=-2$.`, r`Translation de vecteur $-2\overrightarrow{OI}$ : on décale de $2$ unités vers la gauche.`],
+        check: { options: [r`Translation de $2$ unités vers la gauche`, r`Translation de $2$ unités vers la droite`, r`Translation de $2$ unités vers le haut`, r`Symétrie d’axe $(OJ)$`], correct: 0 },
+      },
+      {
+        ask: r`Comment obtient-on la courbe de $x\mapsto x^2-3$ ?`,
+        steps: [r`C’est $f(x)+b$ avec $b=-3$.`, r`Translation de vecteur $-3\overrightarrow{OJ}$ : $3$ unités vers le bas.`],
+        check: { options: [r`Translation de $3$ unités vers le bas`, r`Translation de $3$ unités vers la droite`, r`Translation de $3$ unités vers le haut`, r`Symétrie d’axe $(OI)$`], correct: 0 },
+      },
+      {
+        ask: r`Par quelle translation obtient-on la courbe de $x\mapsto(x-1)^2+4$ ?`,
+        steps: [r`C’est $f(x-1)+4$.`, r`Translation de vecteur de coordonnées $(1 ; 4)$.`],
+        check: { options: [r`Vecteur $(1 ; 4)$`, r`Vecteur $(-1 ; 4)$`, r`Vecteur $(4 ; 1)$`, r`Vecteur $(1 ; -4)$`], correct: 0 },
+      },
+      {
+        ask: r`Quel point de la courbe de $x\mapsto-\varphi(-x)$ correspond à $A(2 ; 5)$ ?`,
+        steps: [r`La courbe de $-\varphi(-x)$ est l’image de celle de $\varphi$ par la symétrie de centre $O$.`, r`$A(2 ; 5)$ a pour image $(-2 ; -5)$.`],
+        check: { options: [r`$(-2 ; -5)$`, r`$(-2 ; 5)$`, r`$(2 ; -5)$`, r`$(5 ; 2)$`], correct: 0 },
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // 1re D — Leçon 4 : Limites et continuité
+  // ===========================================================================
+  [`${D4}_p01`]: {
+    id: `${D4}_p01_devoir`,
+    statement: r`On étudie le comportement de quelques fonctions polynômes quand $x$ se rapproche d’un réel donné.`,
+    questions: [
+      {
+        ask: r`Calcule $\lim\limits_{x\to 3}(x^2+1)$.`,
+        steps: [r`Quand $x$ se rapproche de $3$, $x^2+1$ se rapproche de $3^2+1$.`, r`La limite vaut $10$.`],
+        check: { options: [r`$10$`, r`$7$`, r`$9$`, r`$4$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\lim\limits_{x\to -1}(4x+7)$.`,
+        steps: [r`On remplace $x$ par $-1$.`, r`$4\times(-1)+7=3$.`],
+        check: { options: [r`$3$`, r`$11$`, r`$-3$`, r`$7$`], correct: 0 },
+      },
+      {
+        ask: r`Pour $f(x)=x^3$, on calcule $f(1{,}99)\approx 7{,}88$ et $f(2{,}01)\approx 8{,}12$. Quelle est la limite de $f$ en $2$ ?`,
+        steps: [r`Plus $x$ est proche de $2$, plus $x^3$ est proche de $2^3$.`, r`$\lim\limits_{x\to 2}x^3=8$.`],
+        check: { options: [r`$8$`, r`$6$`, r`$7{,}88$`, r`$4$`], correct: 0 },
+      },
+      {
+        ask: r`Une fonction peut-elle avoir pour limite $3$ et $5$ au même point $a$ ?`,
+        steps: [r`La limite d’une fonction en un point, lorsqu’elle existe, est unique.`, r`Non.`],
+        check: { options: [r`Non, la limite est unique`, r`Oui, si la fonction est un polynôme`, r`Oui, une à gauche et une à droite, c’est la même chose`, r`Oui, toujours`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D4}_p02`]: {
+    id: `${D4}_p02_devoir`,
+    statement: r`On considère la fonction $f$ définie par $f(x)=x^2-1$ si $x\leq 2$ et $f(x)=3x-3$ si $x>2$, et la fonction $g(x)=\dfrac{1}{x-4}$, définie sur $\mathbb{R}\setminus\{4\}$.`,
+    questions: [
+      {
+        ask: r`Calcule $f(2)$.`,
+        steps: [r`$2\leq 2$ : on utilise la première expression.`, r`$f(2)=4-1=3$.`],
+        check: { options: [r`$3$`, r`$5$`, r`$1$`, r`$4$`], correct: 0 },
+      },
+      {
+        ask: r`Vers quoi tend $f(x)$ quand $x$ tend vers $2$ par valeurs supérieures ?`,
+        steps: [r`Pour $x>2$, $f(x)=3x-3$.`, r`$3\times 2-3=3$.`],
+        check: { options: [r`$3$`, r`$6$`, r`$0$`, r`$9$`], correct: 0 },
+      },
+      {
+        ask: r`$f$ est-elle continue en $2$ ?`,
+        steps: [r`À gauche, $x^2-1$ tend vers $3$ ; à droite, $3x-3$ tend vers $3$.`, r`La limite en $2$ vaut $3=f(2)$ : $f$ est continue en $2$.`],
+        check: { options: [r`Oui`, r`Non, la courbe fait un saut`, r`Non, $f$ n’est pas définie en $2$`, r`On ne peut pas savoir`], correct: 0 },
+      },
+      {
+        ask: r`$g$ est-elle continue en $4$ ?`,
+        steps: [r`$g$ n’est pas définie en $4$.`, r`Elle ne peut donc pas être continue en $4$.`],
+        check: { options: [r`Non, elle n’y est pas définie`, r`Oui`, r`Oui, sa limite est $0$`, r`Non, car $g(4)=0$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D4}_p03`]: {
+    id: `${D4}_p03_devoir`,
+    statement: r`On utilise la continuité des fonctions élémentaires et des opérations sur les fonctions continues.`,
+    questions: [
+      {
+        ask: r`Calcule $\lim\limits_{x\to 16}\sqrt{x}$.`,
+        steps: [r`$x\mapsto\sqrt{x}$ est continue en $16$.`, r`La limite est $\sqrt{16}=4$.`],
+        check: { options: [r`$4$`, r`$8$`, r`$256$`, r`$16$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\lim\limits_{x\to\frac{\pi}{3}}\cos x$.`,
+        steps: [r`Le cosinus est continu sur $\mathbb{R}$.`, r`La limite est $\cos\dfrac{\pi}{3}=\dfrac{1}{2}$.`],
+        check: { options: [r`$\dfrac{1}{2}$`, r`$\dfrac{\sqrt{3}}{2}$`, r`$0$`, r`$1$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\lim\limits_{x\to 9}(x^2+\sqrt{x})$.`,
+        steps: [r`Somme de deux fonctions continues en $9$ : la somme est continue en $9$.`, r`$81+3=84$.`],
+        check: { options: [r`$84$`, r`$90$`, r`$81$`, r`$12$`], correct: 0 },
+      },
+      {
+        ask: r`$h(x)=\dfrac{x+1}{x-2}$ est-elle continue en $0$ ? en $2$ ?`,
+        steps: [r`En $0$, le dénominateur vaut $-2\neq 0$ : continue, $h(0)=-\dfrac{1}{2}$.`, r`En $2$, le dénominateur s’annule : $h$ n’y est pas définie, donc pas continue.`],
+        check: { options: [r`En $0$ oui, en $2$ non`, r`En $0$ non, en $2$ oui`, r`Oui aux deux points`, r`Non aux deux points`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D4}_p04`]: {
+    id: `${D4}_p04_devoir`,
+    statement: r`On considère la fonction $f$ définie par $f(x)=x^2+1$ si $x<2$ et $f(x)=3x-2$ si $x\geq 2$.`,
+    questions: [
+      {
+        ask: r`Quelle expression utilise-t-on pour la limite à gauche en $2$ ? Calcule cette limite.`,
+        steps: [r`À gauche, $x<2$ : on utilise $x^2+1$.`, r`La limite à gauche vaut $4+1=5$.`],
+        check: { options: [r`$x^2+1$ ; $5$`, r`$3x-2$ ; $4$`, r`$x^2+1$ ; $4$`, r`$3x-2$ ; $5$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la limite à droite de $f$ en $2$.`,
+        steps: [r`À droite, $x>2$ : on utilise $3x-2$.`, r`$3\times 2-2=4$.`],
+        check: { options: [r`$4$`, r`$5$`, r`$6$`, r`$2$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $f(2)$.`,
+        steps: [r`$2\geq 2$ : expression $3x-2$.`, r`$f(2)=4$.`],
+        check: { options: [r`$4$`, r`$5$`, r`$3$`, r`$0$`], correct: 0 },
+      },
+      {
+        ask: r`Comment s’écrit la limite à gauche de $f$ en $2$ ?`,
+        steps: [r`La condition sous la limite indique le côté d’approche.`, r`À gauche : $\lim\limits_{x\to 2,\ x<2}f(x)=5$.`],
+        check: { options: [r`$\lim\limits_{x\to 2,\ x<2}f(x)=5$`, r`$\lim\limits_{x\to 2,\ x>2}f(x)=5$`, r`$\lim\limits_{x\to 2,\ x<2}f(x)=4$`, r`$\lim\limits_{x\to 5}f(x)=2$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D4}_p05`]: {
+    id: `${D4}_p05_devoir`,
+    statement: r`On considère $g$ définie par $g(x)=2x+1$ si $x<1$ et $g(x)=x^2+2$ si $x\geq 1$. Par ailleurs, une fonction $k$ vérifie $k(0)=1$, et ses limites à gauche et à droite en $0$ valent toutes deux $4$.`,
+    questions: [
+      {
+        ask: r`Calcule la limite à gauche de $g$ en $1$.`,
+        steps: [r`Pour $x<1$, $g(x)=2x+1$.`, r`$2\times 1+1=3$.`],
+        check: { options: [r`$3$`, r`$2$`, r`$1$`, r`$4$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la limite à droite de $g$ en $1$ et $g(1)$.`,
+        steps: [r`Pour $x\geq 1$, $g(x)=x^2+2$.`, r`Limite à droite : $3$ ; et $g(1)=1+2=3$.`],
+        check: { options: [r`$3$ et $3$`, r`$2$ et $3$`, r`$3$ et $2$`, r`$1$ et $3$`], correct: 0 },
+      },
+      {
+        ask: r`$g$ est-elle continue en $1$ ?`,
+        steps: [r`Les limites à gauche et à droite valent $3$, et $g(1)=3$.`, r`Les trois valeurs coïncident : $g$ est continue en $1$.`],
+        check: { options: [r`Oui`, r`Non, les limites latérales diffèrent`, r`Non, $g(1)$ n’existe pas`, r`On ne peut pas conclure`], correct: 0 },
+      },
+      {
+        ask: r`La fonction $k$ admet-elle une limite en $0$ ?`,
+        steps: [r`$k$ est définie en $0$ : il faudrait des limites latérales égales à $k(0)=1$.`, r`Elles valent $4\neq 1$ : $k$ n’admet pas de limite en $0$.`],
+        check: { options: [r`Non, car $4\neq k(0)$`, r`Oui, elle vaut $4$`, r`Oui, elle vaut $1$`, r`Oui, elle vaut $\dfrac{5}{2}$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D4}_p06`]: {
+    id: `${D4}_p06_devoir`,
+    statement: r`On sait que $\lim\limits_{x\to 2}f(x)=3$ et $\lim\limits_{x\to 2}g(x)=-4$. On calcule aussi d’autres limites par substitution ou par factorisation.`,
+    questions: [
+      {
+        ask: r`Calcule $\lim\limits_{x\to 2}(f\times g)(x)$.`,
+        steps: [r`La limite d’un produit est le produit des limites.`, r`$3\times(-4)=-12$.`],
+        check: { options: [r`$-12$`, r`$-1$`, r`$12$`, r`$7$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\lim\limits_{x\to 2}\dfrac{f(x)}{g(x)}$.`,
+        steps: [r`La limite de $g$ est $-4\neq 0$ : on peut diviser.`, r`$\dfrac{3}{-4}=-\dfrac{3}{4}$.`],
+        check: { options: [r`$-\dfrac{3}{4}$`, r`$-\dfrac{4}{3}$`, r`$\dfrac{3}{4}$`, r`$-1$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\lim\limits_{x\to 1}\dfrac{x^2+3x-1}{x+3}$.`,
+        steps: [r`Le dénominateur vaut $4\neq 0$ en $1$ : substitution.`, r`$\dfrac{1+3-1}{4}=\dfrac{3}{4}$.`],
+        check: { options: [r`$\dfrac{3}{4}$`, r`$\dfrac{5}{4}$`, r`$\dfrac{3}{2}$`, r`$-\dfrac{1}{4}$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\lim\limits_{x\to 2}\dfrac{x^2+x-6}{x-2}$.`,
+        steps: [r`Substitution directe : $\dfrac{0}{0}$. On factorise : $x^2+x-6=(x-2)(x+3)$.`, r`Pour $x\neq 2$, le quotient vaut $x+3$, qui tend vers $5$.`],
+        check: { options: [r`$5$`, r`$0$`, r`$3$`, r`Pas de limite`], correct: 0 },
       },
     ],
   },
