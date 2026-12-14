@@ -10,6 +10,8 @@ const D1 = 'premiere_d_maths_numerique_l01_equations_inequations_second_degre';
 const D2 = 'premiere_d_maths_numerique_l02_denombrement';
 const D3 = 'premiere_d_maths_numerique_l03_generalites_fonctions';
 const D4 = 'premiere_d_maths_numerique_l04_limites_continuite';
+const D5 = 'premiere_d_maths_numerique_l05_probabilite';
+const D6 = 'premiere_d_maths_numerique_l06_derivation';
 /** Texte brut : les « \ » du LaTeX s'écrivent une seule fois. */
 const r = String.raw;
 
@@ -805,6 +807,363 @@ export const DEVOIRS_1D: Record<string, DevoirExercise> = {
         ask: r`Calcule $\lim\limits_{x\to 2}\dfrac{x^2+x-6}{x-2}$.`,
         steps: [r`Substitution directe : $\dfrac{0}{0}$. On factorise : $x^2+x-6=(x-2)(x+3)$.`, r`Pour $x\neq 2$, le quotient vaut $x+3$, qui tend vers $5$.`],
         check: { options: [r`$5$`, r`$0$`, r`$3$`, r`Pas de limite`], correct: 0 },
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // 1re D — Leçon 5 : Probabilité
+  // ===========================================================================
+  [`${D5}_p01`]: {
+    id: `${D5}_p01_devoir`,
+    statement: r`On étudie trois expériences : (1) on lance une pièce de monnaie puis un dé tétraédrique dont les faces sont numérotées de $1$ à $4$ ; (2) on tire simultanément $2$ boules d’une urne contenant $5$ boules numérotées de $1$ à $5$, indiscernables au toucher ; (3) on prend le stylo bleu parmi trois stylos de couleurs différentes posés en vue sur une table.`,
+    questions: [
+      {
+        ask: r`Laquelle de ces trois expériences n’est pas aléatoire ?`,
+        steps: [r`Une expérience est aléatoire si l’on connaît les résultats possibles sans connaître d’avance le résultat.`, r`En (3), on sait d’avance qu’on obtient le stylo bleu : ce n’est pas aléatoire.`],
+        check: { options: [r`L’expérience (3)`, r`L’expérience (1)`, r`L’expérience (2)`, r`Aucune`], correct: 0 },
+      },
+      {
+        ask: r`Combien d’éventualités compte l’univers de l’expérience (1) ?`,
+        steps: [r`Chaque éventualité est un couple (pièce ; dé) : $2$ choix puis $4$ choix.`, r`$2\times 4=8$ éventualités.`],
+        check: { options: [r`$8$`, r`$6$`, r`$16$`, r`$4$`], correct: 0 },
+      },
+      {
+        ask: r`Lequel de ces couples est une éventualité de l’expérience (1) : $(F ; 3)$, $(3 ; P)$, $(F ; 5)$ ?`,
+        steps: [r`Le premier élément est $P$ ou $F$, le second un entier de $1$ à $4$.`, r`$(F ; 3)$ convient ; $(3 ; P)$ est dans le mauvais ordre et $5$ n’existe pas sur le dé.`],
+        check: { options: [r`$(F ; 3)$`, r`$(3 ; P)$`, r`$(F ; 5)$`, r`Aucun`], correct: 0 },
+      },
+      {
+        ask: r`Combien d’éventualités compte l’univers de l’expérience (2) ?`,
+        steps: [r`Une éventualité est une paire de boules, sans ordre : combinaison.`, r`$C_5^2=10$ éventualités.`],
+        check: { options: [r`$10$`, r`$20$`, r`$25$`, r`$5$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D5}_p02`]: {
+    id: `${D5}_p02_devoir`,
+    statement: r`On lance un dé à $8$ faces numérotées de $1$ à $8$. On considère $A$ : « obtenir un multiple de $3$ », $B$ : « obtenir $9$ », $C$ : « obtenir un nombre inférieur ou égal à $8$ ». Par ailleurs, on lance deux pièces et on note $D$ : « obtenir deux faces identiques ».`,
+    questions: [
+      {
+        ask: r`Écris l’événement $A$ en extension.`,
+        steps: [r`Multiples de $3$ entre $1$ et $8$.`, r`$A=\{3 ; 6\}$.`],
+        check: { options: [r`$\{3 ; 6\}$`, r`$\{3 ; 6 ; 9\}$`, r`$\{3\}$`, r`$\{1 ; 3 ; 6\}$`], correct: 0 },
+      },
+      {
+        ask: r`Quel est le type de l’événement $B$ ?`,
+        steps: [r`Aucune face ne porte $9$ : $B=\emptyset$.`, r`$B$ est un événement impossible.`],
+        check: { options: [r`Impossible`, r`Certain`, r`Élémentaire`, r`Contraire de $A$`], correct: 0 },
+      },
+      {
+        ask: r`Quel est le type de l’événement $C$ ?`,
+        steps: [r`Toutes les faces portent un nombre inférieur ou égal à $8$ : $C=U$.`, r`$C$ est un événement certain.`],
+        check: { options: [r`Certain`, r`Impossible`, r`Élémentaire`, r`Incompatible avec $A$`], correct: 0 },
+      },
+      {
+        ask: r`Écris $D$ en extension. Est-ce un événement élémentaire ?`,
+        steps: [r`$D=\{(P, P) ; (F, F)\}$.`, r`$D$ contient deux éventualités : ce n’est pas un singleton, donc pas élémentaire.`],
+        check: { options: [r`$\{(P, P) ; (F, F)\}$ ; non`, r`$\{(P, P)\}$ ; oui`, r`$\{(P, F) ; (F, P)\}$ ; non`, r`$\{(P, P) ; (F, F)\}$ ; oui`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D5}_p03`]: {
+    id: `${D5}_p03_devoir`,
+    statement: r`On lance un dé numéroté de $1$ à $6$. On considère $A$ : « obtenir un nombre pair », $B$ : « obtenir un nombre supérieur ou égal à $4$ » et $C$ : « obtenir $1$ ».`,
+    questions: [
+      {
+        ask: r`Écris l’événement « $A$ et $B$ ».`,
+        steps: [r`$A=\{2 ; 4 ; 6\}$ et $B=\{4 ; 5 ; 6\}$.`, r`$A\cap B=\{4 ; 6\}$.`],
+        check: { options: [r`$\{4 ; 6\}$`, r`$\{2 ; 4 ; 5 ; 6\}$`, r`$\{6\}$`, r`$\emptyset$`], correct: 0 },
+      },
+      {
+        ask: r`Écris l’événement « $A$ ou $B$ ».`,
+        steps: [r`On réunit les éventualités de $A$ et de $B$.`, r`$A\cup B=\{2 ; 4 ; 5 ; 6\}$.`],
+        check: { options: [r`$\{2 ; 4 ; 5 ; 6\}$`, r`$\{4 ; 6\}$`, r`$\{2 ; 4 ; 4 ; 5 ; 6 ; 6\}$`, r`$\{1 ; 3\}$`], correct: 0 },
+      },
+      {
+        ask: r`Écris l’événement contraire de $A$.`,
+        steps: [r`Ce sont les éventualités qui ne réalisent pas $A$.`, r`$\bar{A}=\{1 ; 3 ; 5\}$ : « obtenir un nombre impair ».`],
+        check: { options: [r`$\{1 ; 3 ; 5\}$`, r`$\{2 ; 4 ; 6\}$`, r`$\{1 ; 2 ; 3\}$`, r`$\emptyset$`], correct: 0 },
+      },
+      {
+        ask: r`Les événements $A$ et $C$ sont-ils incompatibles ? et $A$ et $B$ ?`,
+        steps: [r`$A\cap C=\emptyset$ : $A$ et $C$ sont incompatibles.`, r`$A\cap B=\{4 ; 6\}\neq\emptyset$ : $A$ et $B$ ne le sont pas.`],
+        check: { options: [r`$A$ et $C$ oui ; $A$ et $B$ non`, r`$A$ et $C$ non ; $A$ et $B$ oui`, r`Oui dans les deux cas`, r`Non dans les deux cas`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D5}_p04`]: {
+    id: `${D5}_p04_devoir`,
+    statement: r`Un dé truqué numéroté de $1$ à $6$ vérifie : $P(\{1\})=P(\{2\})=P(\{3\})=0{,}1$ et $P(\{4\})=P(\{5\})=0{,}2$. On note $A$ : « obtenir un nombre pair » et $B$ : « obtenir un nombre supérieur ou égal à $4$ ».`,
+    questions: [
+      {
+        ask: r`Calcule $P(\{6\})$.`,
+        steps: [r`La somme des probabilités des six faces vaut $1$.`, r`$P(\{6\})=1-(0{,}1\times 3+0{,}2\times 2)=1-0{,}7=0{,}3$.`],
+        check: { options: [r`$0{,}3$`, r`$0{,}1$`, r`$0{,}2$`, r`$0{,}7$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $P(A)$.`,
+        steps: [r`$P(A)=P(\{2\})+P(\{4\})+P(\{6\})$.`, r`$=0{,}1+0{,}2+0{,}3=0{,}6$.`],
+        check: { options: [r`$0{,}6$`, r`$0{,}5$`, r`$0{,}4$`, r`$0{,}3$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $P(A\cup B)$ avec la formule, sachant $P(B)=0{,}7$.`,
+        steps: [r`$A\cap B=\{4 ; 6\}$, donc $P(A\cap B)=0{,}2+0{,}3=0{,}5$.`, r`$P(A\cup B)=0{,}6+0{,}7-0{,}5=0{,}8$.`],
+        check: { options: [r`$0{,}8$`, r`$1{,}3$`, r`$0{,}5$`, r`$0{,}9$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la probabilité de l’événement contraire de $A$.`,
+        steps: [r`$P(\bar{A})=1-P(A)$.`, r`$=1-0{,}6=0{,}4$.`],
+        check: { options: [r`$0{,}4$`, r`$0{,}6$`, r`$0{,}3$`, r`$0{,}5$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D5}_p05`]: {
+    id: `${D5}_p05_devoir`,
+    statement: r`Un sac contient $12$ jetons indiscernables au toucher, numérotés de $1$ à $12$. On tire un jeton au hasard. Par ailleurs, on dispose d’un dé truqué dont la face $6$ sort plus souvent que les autres.`,
+    questions: [
+      {
+        ask: r`Le tirage est-il en situation d’équiprobabilité ? Quelle est la probabilité de chaque jeton ?`,
+        steps: [r`« Indiscernables au toucher » : tous les jetons ont la même chance.`, r`$Card(U)=12$ : chaque jeton a la probabilité $\dfrac{1}{12}$.`],
+        check: { options: [r`Oui ; $\dfrac{1}{12}$`, r`Non ; $\dfrac{1}{12}$`, r`Oui ; $\dfrac{1}{2}$`, r`Oui ; $12$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la probabilité de tirer un multiple de $4$.`,
+        steps: [r`Cas favorables : $4$, $8$, $12$, soit $3$ cas sur $12$.`, r`$P=\dfrac{3}{12}=\dfrac{1}{4}$.`],
+        check: { options: [r`$\dfrac{1}{4}$`, r`$\dfrac{1}{3}$`, r`$\dfrac{4}{12}$`, r`$\dfrac{1}{12}$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la probabilité de tirer un nombre premier.`,
+        steps: [r`Nombres premiers entre $1$ et $12$ : $2$, $3$, $5$, $7$, $11$.`, r`$P=\dfrac{5}{12}$.`],
+        check: { options: [r`$\dfrac{5}{12}$`, r`$\dfrac{1}{2}$`, r`$\dfrac{6}{12}$`, r`$\dfrac{4}{12}$`], correct: 0 },
+      },
+      {
+        ask: r`Pour le dé truqué, peut-on calculer la probabilité d’obtenir $6$ par « cas favorables sur cas possibles » ?`,
+        steps: [r`Les faces n’ont pas la même probabilité : pas d’équiprobabilité.`, r`Non : le quotient des cardinaux ne s’applique pas.`],
+        check: { options: [r`Non, ce n’est pas une situation d’équiprobabilité`, r`Oui, elle vaut $\dfrac{1}{6}$`, r`Oui, elle vaut $\dfrac{1}{2}$`, r`Oui, toujours`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D5}_p06`]: {
+    id: `${D5}_p06_devoir`,
+    statement: r`(1) Une roue a $10$ secteurs équiprobables : $5$ font perdre, $3$ font gagner $1\,000$ F et $2$ font gagner $5\,000$ F. (2) On lance deux fois de suite un dé équilibré à $6$ faces. (3) Dans un groupe de $8$ élèves, on choisit au hasard un comité de $3$ élèves ; Awa et Yao font partie du groupe.`,
+    questions: [
+      {
+        ask: r`(1) Quelle est la probabilité de gagner de l’argent ?`,
+        steps: [r`Les événements « gagner $1\,000$ F » et « gagner $5\,000$ F » sont incompatibles.`, r`$\dfrac{3}{10}+\dfrac{2}{10}=\dfrac{5}{10}=\dfrac{1}{2}$.`],
+        check: { options: [r`$\dfrac{1}{2}$`, r`$\dfrac{3}{10}$`, r`$\dfrac{1}{5}$`, r`$\dfrac{2}{5}$`], correct: 0 },
+      },
+      {
+        ask: r`(2) Quelle est la probabilité que la somme des deux nombres vaille $7$ ?`,
+        steps: [r`$36$ couples possibles ; favorables : $(1;6)$, $(2;5)$, $(3;4)$, $(4;3)$, $(5;2)$, $(6;1)$.`, r`$P=\dfrac{6}{36}=\dfrac{1}{6}$.`],
+        check: { options: [r`$\dfrac{1}{6}$`, r`$\dfrac{7}{36}$`, r`$\dfrac{1}{12}$`, r`$\dfrac{1}{3}$`], correct: 0 },
+      },
+      {
+        ask: r`(3) Combien de comités différents peut-on former ?`,
+        steps: [r`Un comité est un sous-ensemble de $3$ élèves parmi $8$.`, r`$C_8^3=56$.`],
+        check: { options: [r`$56$`, r`$336$`, r`$24$`, r`$512$`], correct: 0 },
+      },
+      {
+        ask: r`(3) Quelle est la probabilité qu’Awa et Yao fassent tous les deux partie du comité ?`,
+        steps: [r`Il reste $1$ élève à choisir parmi les $6$ autres : $C_6^1=6$ comités favorables.`, r`$P=\dfrac{6}{56}=\dfrac{3}{28}$.`],
+        check: { options: [r`$\dfrac{3}{28}$`, r`$\dfrac{1}{4}$`, r`$\dfrac{2}{8}$`, r`$\dfrac{1}{56}$`], correct: 0 },
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // 1re D — Leçon 6 : Dérivation
+  // ===========================================================================
+  [`${D6}_p01`]: {
+    id: `${D6}_p01_devoir`,
+    statement: r`On considère $f(x)=x^2+3x$, $g(x)=\dfrac{1}{x}$ pour $x\neq 0$, et $h(x)=|x|$. On calcule des nombres dérivés à l’aide du taux d’accroissement.`,
+    questions: [
+      {
+        ask: r`Simplifie le taux d’accroissement de $f$ entre $1$ et $x$ ($x\neq 1$).`,
+        steps: [r`$\dfrac{f(x)-f(1)}{x-1}=\dfrac{x^2+3x-4}{x-1}=\dfrac{(x-1)(x+4)}{x-1}$.`, r`Le taux vaut $x+4$.`],
+        check: { options: [r`$x+4$`, r`$x+3$`, r`$x-4$`, r`$2x+3$`], correct: 0 },
+      },
+      {
+        ask: r`Déduis-en $f^\prime(1)$.`,
+        steps: [r`Quand $x$ tend vers $1$, $x+4$ tend vers $5$.`, r`$f^\prime(1)=5$.`],
+        check: { options: [r`$5$`, r`$4$`, r`$1$`, r`$3$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $g^\prime(2)$ par le taux d’accroissement.`,
+        steps: [r`$\dfrac{\frac{1}{x}-\frac{1}{2}}{x-2}=\dfrac{2-x}{2x(x-2)}=-\dfrac{1}{2x}$.`, r`Quand $x$ tend vers $2$ : $g^\prime(2)=-\dfrac{1}{4}$.`],
+        check: { options: [r`$-\dfrac{1}{4}$`, r`$\dfrac{1}{4}$`, r`$-\dfrac{1}{2}$`, r`$\dfrac{1}{2}$`], correct: 0 },
+      },
+      {
+        ask: r`Le taux d’accroissement de $h$ en $0$ vaut $\dfrac{|x|}{x}$. $h$ est-elle dérivable en $0$ ?`,
+        steps: [r`Pour $x>0$ il vaut $1$ ; pour $x<0$ il vaut $-1$.`, r`Pas de limite unique en $0$ : $h$ n’est pas dérivable en $0$.`],
+        check: { options: [r`Non, le taux n’a pas de limite en $0$`, r`Oui, $h^\prime(0)=0$`, r`Oui, $h^\prime(0)=1$`, r`Non, $h$ n’est pas définie en $0$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D6}_p02`]: {
+    id: `${D6}_p02_devoir`,
+    statement: r`On considère $f(x)=x^2-4x+1$ sur $\mathbb{R}$, de dérivée $f^\prime(x)=2x-4$, et sa courbe $(C)$.`,
+    questions: [
+      {
+        ask: r`Calcule $f(3)$ et $f^\prime(3)$.`,
+        steps: [r`$f(3)=9-12+1=-2$.`, r`$f^\prime(3)=6-4=2$.`],
+        check: { options: [r`$f(3)=-2$ ; $f^\prime(3)=2$`, r`$f(3)=2$ ; $f^\prime(3)=-2$`, r`$f(3)=-2$ ; $f^\prime(3)=6$`, r`$f(3)=4$ ; $f^\prime(3)=2$`], correct: 0 },
+      },
+      {
+        ask: r`Détermine une équation de la tangente à $(C)$ au point d’abscisse $3$.`,
+        steps: [r`$y=f^\prime(3)(x-3)+f(3)=2(x-3)-2$.`, r`$y=2x-8$.`],
+        check: { options: [r`$y=2x-8$`, r`$y=2x-2$`, r`$y=-2x+4$`, r`$y=2x+4$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est la tangente à $(C)$ au point d’abscisse $2$ ?`,
+        steps: [r`$f^\prime(2)=0$ : la tangente est horizontale.`, r`$f(2)=4-8+1=-3$ : tangente d’équation $y=-3$.`],
+        check: { options: [r`$y=-3$`, r`$x=2$`, r`$y=0$`, r`$y=2x-3$`], correct: 0 },
+      },
+      {
+        ask: r`Le point $(5 ; 2)$ appartient-il à la tangente au point d’abscisse $3$ ?`,
+        steps: [r`On remplace $x$ par $5$ dans $y=2x-8$.`, r`$2\times 5-8=2$ : oui.`],
+        check: { options: [r`Oui`, r`Non, on trouve $y=-2$`, r`Non, on trouve $y=10$`, r`Non, le point est sur $(C)$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D6}_p03`]: {
+    id: `${D6}_p03_devoir`,
+    statement: r`On considère $f$ définie par $f(x)=x+1$ si $x<0$ et $f(x)=3$ si $x\geq 0$, puis $g(x)=|x-2|$ sur $\mathbb{R}$.`,
+    questions: [
+      {
+        ask: r`$f$ est-elle continue en $0$ ?`,
+        steps: [r`À gauche, $x+1$ tend vers $1$ ; or $f(0)=3$.`, r`$1\neq 3$ : $f$ n’est pas continue en $0$.`],
+        check: { options: [r`Non`, r`Oui`, r`Oui, car $f(0)=3$`, r`On ne peut pas savoir`], correct: 0 },
+      },
+      {
+        ask: r`$f$ est-elle dérivable en $0$ ?`,
+        steps: [r`Une fonction dérivable en un point y est continue.`, r`$f$ n’est pas continue en $0$, donc elle n’y est pas dérivable.`],
+        check: { options: [r`Non, car elle n’est pas continue en $0$`, r`Oui, $f^\prime(0)=0$`, r`Oui, $f^\prime(0)=1$`, r`On ne peut pas conclure`], correct: 0 },
+      },
+      {
+        ask: r`$g$ est continue en $2$. Est-elle dérivable en $2$ ?`,
+        steps: [r`Taux en $2$ : $\dfrac{|x-2|}{x-2}$, qui vaut $1$ à droite et $-1$ à gauche.`, r`Pas de limite : $g$ est continue mais pas dérivable en $2$.`],
+        check: { options: [r`Non : continue mais pas dérivable`, r`Oui, $g^\prime(2)=0$`, r`Oui, $g^\prime(2)=1$`, r`Non, elle n’est pas continue`], correct: 0 },
+      },
+      {
+        ask: r`Une fonction $k$ vérifie $k^\prime(5)=2$. Que peut-on dire de $k$ en $5$ ?`,
+        steps: [r`$k$ est dérivable en $5$.`, r`Donc $k$ est continue en $5$.`],
+        check: { options: [r`$k$ est continue en $5$`, r`$k(5)=2$`, r`$k$ n’est pas continue en $5$`, r`Rien`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D6}_p04`]: {
+    id: `${D6}_p04_devoir`,
+    statement: r`On utilise les dérivées des fonctions de référence : $(x^n)^\prime=nx^{n-1}$, $(\sqrt{x})^\prime=\dfrac{1}{2\sqrt{x}}$ sur $]0 ; +\infty[$, $(\sin x)^\prime=\cos x$ et $(\cos x)^\prime=-\sin x$.`,
+    questions: [
+      {
+        ask: r`Donne la dérivée de $x\mapsto x^5$.`,
+        steps: [r`$n=5$ : $nx^{n-1}=5x^4$.`, r`La dérivée est $x\mapsto 5x^4$.`],
+        check: { options: [r`$5x^4$`, r`$4x^5$`, r`$x^4$`, r`$5x^5$`], correct: 0 },
+      },
+      {
+        ask: r`Pour $f(x)=x^7$, calcule $f^\prime(1)$.`,
+        steps: [r`$f^\prime(x)=7x^6$.`, r`$f^\prime(1)=7$.`],
+        check: { options: [r`$7$`, r`$1$`, r`$6$`, r`$42$`], correct: 0 },
+      },
+      {
+        ask: r`Pour $s(x)=\sqrt{x}$, calcule $s^\prime(9)$.`,
+        steps: [r`$s^\prime(9)=\dfrac{1}{2\sqrt{9}}$.`, r`$=\dfrac{1}{6}$.`],
+        check: { options: [r`$\dfrac{1}{6}$`, r`$\dfrac{1}{3}$`, r`$\dfrac{1}{18}$`, r`$6$`], correct: 0 },
+      },
+      {
+        ask: r`Pour $c(x)=\cos x$, calcule $c^\prime\!\left(\dfrac{\pi}{2}\right)$.`,
+        steps: [r`$c^\prime(x)=-\sin x$.`, r`$c^\prime\!\left(\dfrac{\pi}{2}\right)=-\sin\dfrac{\pi}{2}=-1$.`],
+        check: { options: [r`$-1$`, r`$1$`, r`$0$`, r`$-\dfrac{\pi}{2}$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D6}_p05`]: {
+    id: `${D6}_p05_devoir`,
+    statement: r`Calcule les dérivées des fonctions $f(x)=4x^3-2x+7$, $g(x)=(2x+1)(x^2-3)$, $h(x)=\dfrac{3x-1}{x+2}$ pour $x\neq -2$, et $k(x)=\sqrt{4x+1}$ pour $x>-\dfrac{1}{4}$.`,
+    questions: [
+      {
+        ask: r`Calcule $f^\prime(x)$.`,
+        steps: [r`On dérive terme à terme : $4\times 3x^2-2+0$.`, r`$f^\prime(x)=12x^2-2$.`],
+        check: { options: [r`$12x^2-2$`, r`$12x^2-2x$`, r`$4x^2-2$`, r`$12x^2+5$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $g^\prime(x)$.`,
+        steps: [r`$(uv)^\prime=u^\prime v+uv^\prime$ : $2(x^2-3)+(2x+1)\times 2x$.`, r`$=2x^2-6+4x^2+2x=6x^2+2x-6$.`],
+        check: { options: [r`$6x^2+2x-6$`, r`$4x$`, r`$2x^2+2x-6$`, r`$6x^2-6$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $h^\prime(x)$.`,
+        steps: [r`$\dfrac{u^\prime v-uv^\prime}{v^2}=\dfrac{3(x+2)-(3x-1)\times 1}{(x+2)^2}$.`, r`$=\dfrac{7}{(x+2)^2}$.`],
+        check: { options: [r`$\dfrac{7}{(x+2)^2}$`, r`$\dfrac{5}{(x+2)^2}$`, r`$\dfrac{-7}{(x+2)^2}$`, r`$3$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $k^\prime(x)$.`,
+        steps: [r`$(\sqrt{ax+b})^\prime=\dfrac{a}{2\sqrt{ax+b}}$ avec $a=4$.`, r`$k^\prime(x)=\dfrac{4}{2\sqrt{4x+1}}=\dfrac{2}{\sqrt{4x+1}}$.`],
+        check: { options: [r`$\dfrac{2}{\sqrt{4x+1}}$`, r`$\dfrac{1}{2\sqrt{4x+1}}$`, r`$\dfrac{4}{\sqrt{4x+1}}$`, r`$2\sqrt{4x+1}$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D6}_p06`]: {
+    id: `${D6}_p06_devoir`,
+    statement: r`On étudie les variations de $f(x)=x^3-12x+1$ sur $\mathbb{R}$, puis de $g(x)=-2x+5$ sur $[0 ; 1]$.`,
+    questions: [
+      {
+        ask: r`Calcule et factorise $f^\prime(x)$.`,
+        steps: [r`$f^\prime(x)=3x^2-12$.`, r`$=3(x^2-4)=3(x-2)(x+2)$.`],
+        check: { options: [r`$3(x-2)(x+2)$`, r`$3(x-4)(x+4)$`, r`$3x(x-4)$`, r`$(x-2)(x+6)$`], correct: 0 },
+      },
+      {
+        ask: r`Sur quel intervalle $f$ est-elle strictement décroissante ?`,
+        steps: [r`$f^\prime(x)<0$ entre les racines $-2$ et $2$ (coefficient $3>0$).`, r`$f$ est strictement décroissante sur $[-2 ; 2]$.`],
+        check: { options: [r`$[-2 ; 2]$`, r`$]-\infty ; -2]$`, r`$[2 ; +\infty[$`, r`$[0 ; 4]$`], correct: 0 },
+      },
+      {
+        ask: r`Sur quels intervalles $f$ est-elle strictement croissante ?`,
+        steps: [r`$f^\prime(x)>0$ à l’extérieur des racines.`, r`$]-\infty ; -2]$ et $[2 ; +\infty[$.`],
+        check: { options: [r`$]-\infty ; -2]$ et $[2 ; +\infty[$`, r`$[-2 ; 2]$`, r`$\mathbb{R}$`, r`$[0 ; +\infty[$`], correct: 0 },
+      },
+      {
+        ask: r`$g$ est positive sur $[0 ; 1]$. Est-elle croissante sur cet intervalle ?`,
+        steps: [r`$g^\prime(x)=-2<0$.`, r`$g$ est strictement décroissante sur $[0 ; 1]$, bien qu’elle soit positive.`],
+        check: { options: [r`Non, elle est décroissante car $g^\prime=-2$`, r`Oui, car elle est positive`, r`Oui, car $g(0)=5$`, r`Elle est constante`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D6}_p07`]: {
+    id: `${D6}_p07_devoir`,
+    statement: r`La fonction $f(x)=x^3-12x+1$ a pour dérivée $f^\prime(x)=3(x-2)(x+2)$. Par ailleurs, on cherche le rectangle d’aire maximale parmi les rectangles de périmètre $20$ cm, et on étudie $k(x)=x^3$.`,
+    questions: [
+      {
+        ask: r`Quel extremum relatif $f$ admet-elle en $-2$ ?`,
+        steps: [r`$f^\prime$ s’annule en $-2$ et passe du signe plus au signe moins : maximum relatif.`, r`$f(-2)=-8+24+1=17$.`],
+        check: { options: [r`Un maximum relatif égal à $17$`, r`Un minimum relatif égal à $17$`, r`Un maximum relatif égal à $-15$`, r`Aucun`], correct: 0 },
+      },
+      {
+        ask: r`Quel extremum relatif $f$ admet-elle en $2$ ?`,
+        steps: [r`$f^\prime$ s’annule en $2$ et passe du signe moins au signe plus : minimum relatif.`, r`$f(2)=8-24+1=-15$.`],
+        check: { options: [r`Un minimum relatif égal à $-15$`, r`Un maximum relatif égal à $-15$`, r`Un minimum relatif égal à $17$`, r`Aucun`], correct: 0 },
+      },
+      {
+        ask: r`Un rectangle de périmètre $20$ cm a un côté $x$ (en cm, $0<x<10$). Pour quelle valeur de $x$ son aire est-elle maximale ?`,
+        steps: [r`L’autre côté vaut $10-x$ : $A(x)=x(10-x)=10x-x^2$ et $A^\prime(x)=10-2x$.`, r`$A^\prime$ s’annule en $5$ en passant de $+$ à $-$ : aire maximale $A(5)=25$ cm², pour un carré.`],
+        check: { options: [r`$x=5$ ; aire $25$ cm²`, r`$x=10$ ; aire $100$ cm²`, r`$x=4$ ; aire $24$ cm²`, r`$x=5$ ; aire $50$ cm²`], correct: 0 },
+      },
+      {
+        ask: r`$k^\prime(0)=0$. La fonction $k(x)=x^3$ a-t-elle un extremum relatif en $0$ ?`,
+        steps: [r`$k^\prime(x)=3x^2$ est positive des deux côtés de $0$ : pas de changement de signe.`, r`Non : $k$ est croissante, sans extremum en $0$.`],
+        check: { options: [r`Non, car $k^\prime$ ne change pas de signe`, r`Oui, un minimum égal à $0$`, r`Oui, un maximum égal à $0$`, r`Oui, car $k^\prime(0)=0$`], correct: 0 },
       },
     ],
   },
