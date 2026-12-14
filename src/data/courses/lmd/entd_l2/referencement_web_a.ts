@@ -1,8 +1,385 @@
 import type { CurriculumChapter } from '../../../../lib/curriculum/types';
 import { makePoint, qcm, relier, relierStep, trou, vraiFaux } from './_helpers';
+import { chaines, echanges, etoile, frise, lien, matrice, param, plan, processus, pyramide } from './_figures';
 
 const C1 = 'lmd_entd_l2_referencement_web_ch1';
 const C2 = 'lmd_entd_l2_referencement_web_ch2';
+
+// Schémas dessinés par le code : contenu de la carte, jamais les données de la question.
+const NOEUD = 11;
+const FIG = {
+  internet: etoile(
+    'Internet et ses services',
+    'Internet transporte les données ; le Web n’est que l’un des services qui fonctionnent dessus.',
+    'Internet\nréseaux mondiaux',
+    [
+      { label: 'Web\nHTTP, URL, HTML', color: 'blue' },
+      { label: 'Messagerie\nélectronique', color: 'violet' },
+      { label: 'Transfert\nde fichiers', color: 'orange' },
+      { label: 'Visioconférence', color: 'green' },
+    ],
+    'slate',
+  ),
+  siteApi: echanges('Site, application Web et API', 'Le site présente des pages, l’application ajoute interaction et données, l’API relie deux logiciels sans passer par une page.', [
+    { titre: 'Site Web : des pages sous un même domaine', gauche: 'Internaute', droite: 'Site Web', aller: 'consulte des pages', couleurs: ['slate', 'blue'] },
+    { titre: 'Application Web : interaction, données, logique', gauche: 'Utilisateur', droite: 'Application', aller: 'réserve, paie', retour: 'compte mis à jour', couleurs: ['slate', 'violet'] },
+    { titre: 'API : un logiciel en interroge un autre', gauche: 'Logiciel A', droite: 'Logiciel B', aller: 'requête', retour: 'données', couleurs: ['orange', 'green'] },
+  ]),
+  wcag: matrice('Les quatre principes des WCAG', 'Un site accessible est aussi plus facile à comprendre pour les moteurs, qui lisent le code et non l’apparence.', {
+    topLeft: { title: 'Perceptible', items: ['texte alternatif des images', 'sous-titres des vidéos'], color: 'blue' },
+    topRight: { title: 'Utilisable', items: ['navigation qui fonctionne', 'y compris au clavier'], color: 'violet' },
+    bottomLeft: { title: 'Compréhensible', items: ['informations claires', 'interface claire'], color: 'orange' },
+    bottomRight: { title: 'Robuste', items: ['lisible par de multiples navigateurs', 'et technologies d’assistance'], color: 'green' },
+  }),
+  liens: chaines(
+    'Un intitulé de lien qui dit où il mène',
+    'Double bénéfice : la personne qui utilise un lecteur d’écran comprend la destination, et le moteur comprend le sujet de la page liée.',
+    ['Intitulé du lien', 'Ce que l’on comprend'],
+    [
+      ['« cliquez ici »', 'rien sur la destination'],
+      ['« Consulter le programme\nde la formation comptable »', 'la destination et le sujet\nde la page liée'],
+    ],
+    ['slate', 'green'],
+  ),
+  etapesWeb: frise('Les grandes étapes du Web', 'Le Web a changé de nature plusieurs fois ; « Web 3.0 » a plusieurs sens.', [
+    { date: 'Web 1.0', label: 'pages statiques,\npublication\ncentralisée', color: 'slate' },
+    { date: 'Web 2.0', label: 'participation,\nréseaux sociaux,\navis', color: 'blue' },
+    { date: 'Web 3.0', label: 'Web sémantique\nou Web\ndécentralisé', color: 'violet' },
+    { date: 'Aujourd’hui', label: 'IA, cloud, edge,\ndonnées,\npersonnalisation', color: 'orange' },
+  ]),
+  cdn: plan('Le principe d’un CDN', 'Les contenus sont copiés sur des serveurs répartis ; chaque internaute est servi par le point le plus proche, ce qui accélère l’affichage.', {
+    xMin: 0,
+    xMax: 20,
+    yMin: 0,
+    yMax: 10,
+    pas: 0,
+    axes: false,
+    hauteur: 260,
+    zones: [{ pts: [[0.4, 3.8], [4.6, 3.8], [4.6, 6.2], [0.4, 6.2]], color: 'slate' }],
+    segments: [
+      { ...lien([4.6, 5.6], [10, 8.3], 0, 1.1), color: 'slate', dashed: true, arrow: true, width: 2 },
+      { ...lien([4.6, 5], [10, 5], 0, 1.1), color: 'slate', dashed: true, arrow: true, width: 2 },
+      { ...lien([4.6, 4.4], [10, 1.7], 0, 1.1), color: 'slate', dashed: true, arrow: true, width: 2 },
+      { ...lien([10, 8.3], [16.5, 8.3], 1.1, 0.6), color: 'violet', arrow: true },
+      { ...lien([10, 5], [16.5, 5], 1.1, 0.6), color: 'violet', arrow: true },
+      { ...lien([10, 1.7], [16.5, 1.7], 1.1, 0.6), color: 'violet', arrow: true },
+    ],
+    cercles: [
+      { c: [10, 8.3], r: 1, color: 'violet', fill: true },
+      { c: [10, 5], r: 1, color: 'violet', fill: true },
+      { c: [10, 1.7], r: 1, color: 'violet', fill: true },
+    ],
+    points: [
+      { at: [16.5, 8.3], label: 'internaute', color: 'blue', dx: 10, dy: 4 },
+      { at: [16.5, 5], label: 'internaute', color: 'blue', dx: 10, dy: 4 },
+      { at: [16.5, 1.7], label: 'internaute', color: 'blue', dx: 10, dy: 4 },
+    ],
+    textes: [
+      { at: [2.5, 5.35], text: 'Serveur', bold: true },
+      { at: [2.5, 4.45], text: 'd’origine', bold: true },
+      { at: [10, 8.0], text: 'CDN', color: 'violet', bold: true },
+      { at: [10, 4.7], text: 'CDN', color: 'violet', bold: true },
+      { at: [10, 1.4], text: 'CDN', color: 'violet', bold: true },
+      { at: [6.3, 9.4], text: 'copie des contenus', size: 10 },
+      { at: [13.3, 9.4], text: 'livraison proche', size: 10, color: 'violet' },
+    ],
+  }),
+  decentralise: plan('Distribué n’est pas décentralisé', 'À gauche, des machines réparties mais pilotées par un seul fournisseur (le cloud) ; à droite, aucun acteur ne contrôle l’ensemble.', {
+    xMin: 0,
+    xMax: 22,
+    yMin: 0,
+    yMax: 11,
+    pas: 0,
+    axes: false,
+    hauteur: 280,
+    zones: [{ pts: [[2.3, 8.2], [8.7, 8.2], [8.7, 10], [2.3, 10]], color: 'orange' }],
+    segments: [
+      ...[1.6, 4, 6.4, 8.8].map((x) => ({ a: [5.5, 8.2] as [number, number], b: [x, 4.2] as [number, number], color: 'orange' as const, width: 2 })),
+      ...(
+        [
+          [[16.5, 8.5], [13.65, 6.43]],
+          [[13.65, 6.43], [14.74, 3.07]],
+          [[14.74, 3.07], [18.26, 3.07]],
+          [[18.26, 3.07], [19.35, 6.43]],
+          [[19.35, 6.43], [16.5, 8.5]],
+          [[16.5, 8.5], [14.74, 3.07]],
+          [[16.5, 8.5], [18.26, 3.07]],
+          [[13.65, 6.43], [19.35, 6.43]],
+        ] as [number, number][][]
+      ).map(([a, b]) => ({ a: a as [number, number], b: b as [number, number], color: 'green' as const, width: 2 })),
+    ],
+    points: [
+      ...[1.6, 4, 6.4, 8.8].map((x) => ({ at: [x, 3.6] as [number, number], color: 'blue' as const, r: NOEUD - 2 })),
+      ...([[16.5, 8.5], [13.65, 6.43], [14.74, 3.07], [18.26, 3.07], [19.35, 6.43]] as [number, number][]).map((at) => ({ at, color: 'green' as const, r: NOEUD - 2 })),
+    ],
+    textes: [
+      { at: [5.5, 9.1], text: 'un seul fournisseur', color: 'orange', bold: true },
+      { at: [5.2, 1.9], text: 'Cloud : distribué,', color: 'blue', bold: true },
+      { at: [5.2, 0.9], text: 'mais contrôle central', color: 'blue', bold: true },
+      { at: [16.5, 1.9], text: 'Décentralisé :', color: 'green', bold: true },
+      { at: [16.5, 0.9], text: 'pas d’acteur central', color: 'green', bold: true },
+    ],
+  }),
+  cookies: echanges('Cookie tiers et données first-party', 'La protection de la vie privée réduit le suivi de site en site ; la mesure repose davantage sur le consentement et les données du site lui-même.', [
+    { titre: 'Cookie tiers : de plus en plus bloqué', gauche: 'Internaute', droite: 'Autre\ndomaine', aller: 'suivi de site en site', couleurs: ['slate', 'orange'] },
+    { titre: 'Données first-party : collectées par le site lui-même', gauche: 'Visiteurs', droite: 'Site visité', aller: 'avec consentement', couleurs: ['slate', 'green'] },
+  ]),
+  rgpd: pyramide('Trois principes de protection des données', 'Le RGPD européen sert de référence à beaucoup de lois nationales.', {
+    style: 'stack',
+    layers: [
+      { badge: '1', title: 'Minimisation', subtitle: 'ne collecter que le nécessaire pour la finalité', color: 'blue' },
+      { badge: '2', title: 'Transparence', subtitle: 'dire quelles données et pourquoi', color: 'violet' },
+      { badge: '3', title: 'Droits des personnes', subtitle: 'accès, rectification, opposition, effacement', color: 'green' },
+    ],
+  }),
+  lieux: etoile(
+    'Où l’on cherche aujourd’hui',
+    'Les parcours se fragmentent entre plusieurs plateformes ; la confiance et les preuves (avis, sources) deviennent décisives.',
+    'Recherche\nd’information',
+    [
+      { label: 'Moteurs\nde recherche', color: 'blue' },
+      { label: 'Réseaux\nsociaux', color: 'violet' },
+      { label: 'Marketplaces', color: 'orange' },
+      { label: 'Assistants\nvocaux', color: 'green' },
+      { label: 'Assistants\nconversationnels', color: 'slate' },
+    ],
+  ),
+  referencer: pyramide('Référencer, c’est cinq choses à la fois', 'Une visibilité sans rapport avec l’offre n’a pas de valeur.', {
+    style: 'stack',
+    layers: [
+      { badge: '1', title: 'Rendre découvrable', color: 'blue' },
+      { badge: '2', title: 'Faciliter exploration et indexation', color: 'blue' },
+      { badge: '3', title: 'Améliorer la compréhension', subtitle: 'par les systèmes', color: 'violet' },
+      { badge: '4', title: 'Accroître la visibilité', subtitle: 'pour des intentions pertinentes', color: 'orange' },
+      { badge: '5', title: 'Relier visibilité, utilité et objectifs', subtitle: 'de l’internaute et de l’entreprise', color: 'green' },
+    ],
+  }),
+  familles: etoile(
+    'Cinq familles qui travaillent ensemble',
+    'Chacune agit sur une forme de visibilité ou sur sa mesure.',
+    'Référencement',
+    [
+      { label: 'SEO\nrésultats naturels', color: 'green' },
+      { label: 'SEA\npublicité', color: 'orange' },
+      { label: 'SMO\nmédias sociaux', color: 'violet' },
+      { label: 'Marketing\nde contenu', color: 'blue' },
+      { label: 'Web Analytics\nmesure', color: 'slate' },
+    ],
+  ),
+  moteur: processus('Les cinq étapes d’un moteur', 'Le rendu permet au moteur de voir la page comme un navigateur avant de l’indexer.', {
+    direction: 'vertical',
+    steps: [
+      { label: '1. Exploration', sublabel: 'découverte des URL', kind: 'start', color: 'blue' },
+      { label: '2. Rendu', sublabel: 'exécution du CSS et du JavaScript', kind: 'process', color: 'blue' },
+      { label: '3. Indexation', sublabel: 'organisation dans l’index', kind: 'process', color: 'violet' },
+      { label: '4. Classement', sublabel: 'pertinence pour une requête', kind: 'process', color: 'orange' },
+      { label: '5. Restitution', sublabel: 'liens, extraits, cartes, réponse générée', kind: 'end', color: 'green' },
+    ],
+  }),
+  exploration: plan('Les robots suivent les liens', 'Le robot part d’une page connue et suit les liens internes ; une page vers laquelle aucun lien ne pointe (page orpheline) est mal découverte.', {
+    xMin: 0,
+    xMax: 20,
+    yMin: 0,
+    yMax: 10,
+    pas: 0,
+    axes: false,
+    hauteur: 270,
+    segments: [
+      { ...lien([2.5, 5], [8, 8.3]), color: 'blue', arrow: true },
+      { ...lien([2.5, 5], [8, 1.7]), color: 'blue', arrow: true },
+      { ...lien([8, 8.3], [13.5, 5]), color: 'blue', arrow: true },
+      { ...lien([8, 1.7], [13.5, 5]), color: 'blue', arrow: true },
+    ],
+    points: [
+      { at: [2.5, 5], color: 'blue', r: NOEUD },
+      { at: [8, 8.3], color: 'blue', r: NOEUD },
+      { at: [8, 1.7], color: 'blue', r: NOEUD },
+      { at: [13.5, 5], color: 'blue', r: NOEUD },
+      { at: [18, 8.3], color: 'orange', r: NOEUD, hollow: true },
+    ],
+    textes: [
+      { at: [2.5, 3.4], text: 'Accueil', color: 'blue', bold: true },
+      { at: [8, 9.7], text: 'Page A', color: 'blue', bold: true },
+      { at: [8, 0.2], text: 'Page B', color: 'blue', bold: true },
+      { at: [13.5, 3.4], text: 'Page C', color: 'blue', bold: true },
+      { at: [18, 6.6], text: 'Page orpheline', color: 'orange', bold: true },
+      { at: [18, 5.7], text: 'aucun lien vers elle', color: 'orange', size: 10 },
+    ],
+  }),
+  lots: chaines(
+    'Deux modes d’exploration',
+    'Les moteurs modernes utilisent l’exploration incrémentale.',
+    ['Mode', 'Fonctionnement', 'Bilan'],
+    [
+      ['Par lots', 'recharge tout\nà chaque cycle', 'très coûteux,\nsurtout historique'],
+      ['Incrémentale', 'ne recharge que\nce qui a changé', 'plus rapide,\nplus efficace'],
+    ],
+    ['slate', 'blue', 'green'],
+  ),
+  canonique: plan('Plusieurs URL, une version canonique', 'Quand plusieurs adresses affichent le même contenu, le moteur retient une version de référence ; le site peut l’indiquer lui-même.', {
+    xMin: 0,
+    xMax: 20,
+    yMin: 0,
+    yMax: 10,
+    pas: 0,
+    axes: false,
+    hauteur: 250,
+    zones: [
+      { pts: [[0.5, 7.4], [7.5, 7.4], [7.5, 9.2], [0.5, 9.2]], color: 'slate' },
+      { pts: [[0.5, 4.1], [7.5, 4.1], [7.5, 5.9], [0.5, 5.9]], color: 'slate' },
+      { pts: [[0.5, 0.8], [7.5, 0.8], [7.5, 2.6], [0.5, 2.6]], color: 'slate' },
+      { pts: [[12.5, 3.6], [19.5, 3.6], [19.5, 6.4], [12.5, 6.4]], color: 'green' },
+    ],
+    segments: [
+      { a: [7.6, 8.3], b: [12.4, 5.6], color: 'slate', arrow: true, width: 2 },
+      { a: [7.6, 5], b: [12.4, 5], color: 'slate', arrow: true, width: 2 },
+      { a: [7.6, 1.7], b: [12.4, 4.4], color: 'slate', arrow: true, width: 2 },
+    ],
+    textes: [
+      { at: [4, 8.0], text: 'URL 1', bold: true },
+      { at: [4, 4.7], text: 'URL 2', bold: true },
+      { at: [4, 1.4], text: 'URL 3', bold: true },
+      { at: [4, 3.1], text: 'même contenu', size: 10, color: 'orange', bold: true },
+      { at: [16, 5.25], text: 'Version canonique', color: 'green', bold: true },
+      { at: [16, 4.3], text: 'URL de référence', color: 'green' },
+    ],
+  }),
+  pagerank: plan('Un lien est un vote, partagé entre les liens sortants', 'La page A transmet sa valeur à un seul lien ; la page B, qui fait quatre liens, partage la sienne en quatre parts.', {
+    xMin: 0,
+    xMax: 20,
+    yMin: 0,
+    yMax: 10,
+    pas: 0,
+    axes: false,
+    hauteur: 270,
+    segments: [
+      { ...lien([3, 8.3], [16, 6]), color: 'blue', arrow: true, width: 3 },
+      { ...lien([3, 3.2], [16, 6]), color: 'violet', arrow: true, width: 2 },
+      { ...lien([3, 3.2], [8, 0.8], 0.8, 0.6), color: 'violet', arrow: true, width: 2 },
+      { ...lien([3, 3.2], [12, 0.8], 0.8, 0.6), color: 'violet', arrow: true, width: 2 },
+      { ...lien([3, 3.2], [16, 0.8], 0.8, 0.6), color: 'violet', arrow: true, width: 2 },
+    ],
+    points: [
+      { at: [3, 8.3], color: 'blue', r: NOEUD },
+      { at: [3, 3.2], color: 'violet', r: NOEUD },
+      { at: [16, 6], color: 'green', r: NOEUD + 2 },
+      { at: [8, 0.8], color: 'slate', r: 7 },
+      { at: [12, 0.8], color: 'slate', r: 7 },
+      { at: [16, 0.8], color: 'slate', r: 7 },
+    ],
+    textes: [
+      { at: [3, 9.7], text: 'Page A : 1 lien', color: 'blue', bold: true },
+      { at: [3, 4.7], text: 'Page B : 4 liens', color: 'violet', bold: true },
+      { at: [16, 7.6], text: 'Ta page', color: 'green', bold: true },
+      { at: [10, 8.1], text: 'PR(A) en entier', color: 'blue', bold: true },
+      { at: [10.5, 5.5], text: 'PR(B) ÷ 4 par lien', color: 'violet', bold: true },
+    ],
+  }),
+  calcul: processus('Calculer un PageRank simplifié', 'La formule historique simplifiée ; d est le facteur d’amortissement.', {
+    direction: 'vertical',
+    steps: [
+      { label: '1. Une part par page qui pointe vers la page étudiée', sublabel: 'son PageRank ÷ son nombre de liens sortants', kind: 'start', color: 'blue' },
+      { label: '2. Additionner ces parts', kind: 'process', color: 'violet' },
+      { label: '3. PR = (1 − d) + d × somme', sublabel: 'd = 0,85 sauf indication contraire', kind: 'end', color: 'green' },
+    ],
+  }),
+  signaux: etoile(
+    'Le PageRank, un signal parmi d’autres',
+    'Les liens restent des signaux de découverte et de confiance, mais le classement mêle beaucoup d’autres signaux.',
+    'Classement',
+    [
+      { label: 'Contenu', color: 'green' },
+      { label: 'Expérience\nutilisateur', color: 'blue' },
+      { label: 'Signaux\nd’usage', color: 'orange' },
+      { label: 'Intelligence\nartificielle', color: 'violet' },
+      { label: 'Liens\n(PageRank)', color: 'slate' },
+    ],
+    'slate',
+  ),
+  lexical: chaines(
+    'Des mots au sens',
+    'La recherche sémantique trouve des pages pertinentes même sans les mots exacts de la requête.',
+    ['Recherche', 'Ce que le moteur compare'],
+    [
+      ['Lexicale', 'les mêmes mots dans la\nrequête et dans la page'],
+      ['Sémantique', 'le sens, le contexte, l’intention,\nles entités et leurs relations'],
+    ],
+    ['slate', 'violet'],
+  ),
+  entites: chaines(
+    'Des entités et leurs relations',
+    'Le moteur reconnaît des « choses » identifiables et les liens qui les unissent.',
+    ['Entité', 'Relation', 'Entité'],
+    [
+      ['un auteur', 'auteur de', 'un livre'],
+      ['un monument', 'situé à', 'une ville'],
+      ['un produit', 'fabriqué par', 'une entreprise'],
+    ],
+    ['blue', 'slate', 'green'],
+  ),
+  embedding: plan('Des vecteurs de sens', 'Chaque texte devient un vecteur ; la recherche vectorielle renvoie les documents dont le vecteur est le plus proche de celui de la requête.', {
+    xMin: -0.5,
+    xMax: 9,
+    yMin: -0.5,
+    yMax: 7.5,
+    xLabel: 'dim. 1',
+    yLabel: 'dim. 2',
+    segments: [
+      { a: [0, 0], b: [5, 6], color: 'blue', arrow: true, width: 3 },
+      { a: [0, 0], b: [6, 5.2], color: 'green', arrow: true, width: 2.5 },
+      { a: [0, 0], b: [8, 1.2], color: 'orange', arrow: true, width: 2.5 },
+    ],
+    textes: [
+      { at: [4.3, 6.7], text: 'requête', color: 'blue', bold: true },
+      { at: [7.3, 4.6], text: 'document proche', color: 'green', bold: true },
+      { at: [7.3, 1.9], text: 'document éloigné', color: 'orange', bold: true },
+    ],
+  }),
+  cosinus: plan('La similarité cosinus', 'Exemple de la carte : u = (3 ; 4) et v = (4 ; 3) font un petit angle θ ; plus le cosinus est proche de 1, plus les sens sont proches.', {
+    xMin: -0.5,
+    xMax: 5.5,
+    yMin: -0.5,
+    yMax: 5.5,
+    segments: [
+      { a: [0, 0], b: [3, 4], color: 'blue', arrow: true, width: 3 },
+      { a: [0, 0], b: [4, 3], color: 'violet', arrow: true, width: 3 },
+    ],
+    courbes: [{ pts: param((t) => 1.4 * Math.cos(t), (t) => 1.4 * Math.sin(t), Math.atan2(3, 4), Math.atan2(4, 3), 20), color: 'orange', width: 2.5 }],
+    textes: [
+      { at: [2.5, 4.4], text: 'u (3 ; 4)', color: 'blue', bold: true },
+      { at: [4.6, 2.55], text: 'v (4 ; 3)', color: 'violet', bold: true },
+      { at: [1.55, 1.45], text: 'θ', color: 'orange', bold: true, size: 13 },
+      { at: [3.4, 5.2], text: 'cos θ = 24 ÷ (5 × 5) = 0,96', color: 'slate', bold: true },
+    ],
+  }),
+  jalons: frise('Trois jalons de l’IA dans la recherche', 'Ce ne sont pas un algorithme unique : les systèmes de recherche sont composites.', [
+    { date: '2015', label: 'RankBrain :\nrequêtes\ninconnues', color: 'blue' },
+    { date: '2019', label: 'BERT :\ncontexte\ndes mots', color: 'violet' },
+    { date: '2021', label: 'MUM :\nmultitâche,\nmultimodal,\nmultilingue', color: 'orange' },
+  ]),
+  multimodal: etoile(
+    'Une requête sous plusieurs formes',
+    'Une image peut servir de requête ; décrire les contenus multimédias (texte alternatif, légendes, transcriptions) les rend compréhensibles.',
+    'Requête',
+    [
+      { label: 'Texte', color: 'blue' },
+      { label: 'Image', color: 'violet' },
+      { label: 'Voix', color: 'orange' },
+      { label: 'Vidéo', color: 'green' },
+      { label: 'Données\nstructurées', color: 'slate' },
+    ],
+  ),
+  rag: processus('Le RAG en cinq temps', 'La réponse est fondée sur des documents retrouvés, puis contrôlée.', {
+    direction: 'vertical',
+    steps: [
+      { label: '1. Récupérer des documents pertinents', sublabel: 'souvent par recherche vectorielle', kind: 'start', color: 'blue' },
+      { label: '2. Injecter les passages dans le contexte', kind: 'process', color: 'blue' },
+      { label: '3. Générer une réponse fondée sur eux', kind: 'process', color: 'violet' },
+      { label: '4. Contrôler les sources et leur fraîcheur', kind: 'process', color: 'orange' },
+      { label: '5. Évaluer récupération et génération', sublabel: 'séparément', kind: 'end', color: 'green' },
+    ],
+  }),
+};
 
 // ==========================================================================
 // CHAPITRE 1 : ÉVOLUTION DU WEB ET DES USAGES
@@ -55,6 +432,7 @@ export const REFERENCEMENT_WEB_CH1: CurriculumChapter = {
             "• **Internet** : infrastructure mondiale de réseaux qui transporte les données.\n" +
             "• **Web** : un service qui fonctionne sur Internet, fondé sur HTTP (échange navigateur-serveur), les URL (adresses), le HTML (structure des pages) et le navigateur.\n" +
             "• **Autres services d’Internet** : messagerie électronique, transfert de fichiers, visioconférence.",
+          visualSchema: FIG.internet,
           exercise: qcm(
             `${C1}_p1_q1`,
             "Quelle affirmation est exacte ?",
@@ -79,6 +457,7 @@ export const REFERENCEMENT_WEB_CH1: CurriculumChapter = {
             "• **Site Web** : ensemble de pages et de ressources (images, styles, scripts) sous un même domaine.\n" +
             "• **Application Web** : ajoute interaction, données et logique métier (réserver, payer, gérer un compte).\n" +
             "• **API** : interface d’échange entre systèmes ; un logiciel en interroge un autre sans passer par une page.",
+          visualSchema: FIG.siteApi,
           exercise: trou(
             `${C1}_p1_q2`,
             "Un service de paiement mobile transmet automatiquement la confirmation d’un achat au logiciel d’une boutique grâce à une ___.",
@@ -124,6 +503,7 @@ export const REFERENCEMENT_WEB_CH1: CurriculumChapter = {
             "• **Utilisable** : composants et navigation fonctionnent, y compris au clavier.\n" +
             "• **Compréhensible** : informations et interface claires.\n" +
             "• **Robuste** : contenu interprétable par de multiples navigateurs et technologies d’assistance.",
+          visualSchema: FIG.wcag,
           exercise: qcm(
             `${C1}_p1_q4`,
             "Ajouter un texte alternatif décrivant chaque image informative d’une page répond d’abord à quel principe WCAG ?",
@@ -161,6 +541,7 @@ export const REFERENCEMENT_WEB_CH1: CurriculumChapter = {
             "• **À éviter** : « cliquez ici », « en savoir plus » répétés partout.\n" +
             "• **À préférer** : « Consulter le programme de la formation comptable ».\n" +
             "• **Double bénéfice** : la personne qui utilise un lecteur d’écran comprend la destination, et le moteur comprend le sujet de la page liée.",
+          visualSchema: FIG.liens,
           exercise: trou(
             `${C1}_p1_q6`,
             "Un lien intitulé « Voir nos tarifs de livraison » est plus ___ qu’un lien « cliquez ici ».",
@@ -227,6 +608,7 @@ export const REFERENCEMENT_WEB_CH1: CurriculumChapter = {
             "• **Web 2.0** : participation, réseaux sociaux, avis, contenus générés par les utilisateurs.\n" +
             "• **Web 3.0** : notion polysémique — Web sémantique (données compréhensibles par les machines) ou Web décentralisé.\n" +
             "• **Web contemporain** : IA, cloud, edge, données et personnalisation.",
+          visualSchema: FIG.etapesWeb,
           exercise: qcm(
             `${C1}_p2_q1`,
             "Une plateforme où les voyageurs publient eux-mêmes leurs avis et photos d’hôtels est typique de quelle étape du Web ?",
@@ -247,6 +629,7 @@ export const REFERENCEMENT_WEB_CH1: CurriculumChapter = {
             "• **Cloud** ; **CDN** (Content Delivery Network) : réseau de serveurs qui livre les contenus depuis un point proche de l’internaute ; **edge computing** : traitements au plus près de l’utilisateur.\n" +
             "• **Serverless** : le code s’exécute à la demande chez un fournisseur (AWS, Google Cloud, Azure), sans gérer de serveur.\n" +
             "• **SSR, SSG, ISR** (techniques de rendu des pages), **PWA** (applications Web installables).",
+          visualSchema: FIG.cdn,
           exercise: trou(
             `${C1}_p2_q2`,
             "Un réseau de serveurs répartis qui livre les images d’un site depuis un point proche de l’internaute s’appelle un ___.",
@@ -267,6 +650,7 @@ export const REFERENCEMENT_WEB_CH1: CurriculumChapter = {
             "• **Décentralisé** : le contrôle ou la gouvernance n’est pas concentré chez un seul acteur.\n" +
             "• **Blockchain** : registre distribué dont les écritures sont validées par consensus.\n" +
             "Un site hébergé dans le cloud est distribué techniquement, mais il reste contrôlé par un fournisseur : il n’est pas décentralisé.",
+          visualSchema: FIG.decentralise,
           exercise: vraiFaux(
             `${C1}_p2_q3`,
             "Vrai ou faux : héberger son site chez un grand fournisseur de cloud suffit à le rendre décentralisé.",
@@ -286,6 +670,7 @@ export const REFERENCEMENT_WEB_CH1: CurriculumChapter = {
             "• **Données first-party** : collectées directement par le site auprès de ses propres visiteurs.\n" +
             "• **Consentement et finalités explicites**, **mesure côté serveur**.\n" +
             "• **Privacy Sandbox** : approche de Google, évolutive et non universelle.",
+          visualSchema: FIG.cookies,
           exercise: qcm(
             `${C1}_p2_q4`,
             "Une librairie en ligne enregistre, avec l’accord de ses clients, les livres qu’ils ont achetés sur son propre site. De quel type de données s’agit-il ?",
@@ -311,6 +696,7 @@ export const REFERENCEMENT_WEB_CH1: CurriculumChapter = {
             "• **Transparence** : expliquer clairement quelles données sont collectées et pourquoi.\n" +
             "• **Droits** : accès, rectification, opposition, effacement.\n" +
             "De nombreux pays d’Afrique de l’Ouest ont aussi leur propre loi de protection des données personnelles.",
+          visualSchema: FIG.rgpd,
           exercise: trou(
             `${C1}_p2_q5`,
             "Ne collecter que les données réellement nécessaires à l’objectif poursuivi correspond au principe de ___.",
@@ -331,6 +717,7 @@ export const REFERENCEMENT_WEB_CH1: CurriculumChapter = {
             "• **Formats** : voix, image et vidéo de plus en plus utilisés.\n" +
             "• **Attentes** : rapidité, accessibilité, personnalisation.\n" +
             "• **Parcours** fragmentés entre plusieurs plateformes ; **confiance et preuve** (avis, sources) décisives.",
+          visualSchema: FIG.lieux,
           exercise: qcm(
             `${C1}_p2_q6`,
             "Une étudiante découvre un sac sur un réseau social, compare son prix sur une marketplace, lit des avis sur un forum puis l’achète sur le site de la marque. Que montre ce parcours ?",
@@ -418,6 +805,7 @@ export const REFERENCEMENT_WEB_CH2: CurriculumChapter = {
             "• Améliorer sa **compréhension** par les systèmes.\n" +
             "• Accroître sa **visibilité** pour des intentions pertinentes.\n" +
             "• Relier cette visibilité à l’**utilité** pour l’internaute et aux **objectifs** de l’entreprise.",
+          visualSchema: FIG.referencer,
           exercise: vraiFaux(
             `${C2}_p1_q1`,
             "Vrai ou faux : le référencement vise seulement à obtenir le plus grand nombre de visites possible, quel que soit leur intérêt pour l’entreprise.",
@@ -438,6 +826,7 @@ export const REFERENCEMENT_WEB_CH2: CurriculumChapter = {
             "• **SMO** (Social Media Optimization) : visibilité via les médias sociaux.\n" +
             "• **Marketing de contenu** : répondre aux besoins d’information du public.\n" +
             "• **Web Analytics** : mesurer et interpréter le comportement des visiteurs.",
+          visualSchema: FIG.familles,
           exercise: qcm(
             `${C2}_p1_q2`,
             "Une marque optimise ses profils et ses publications sur les réseaux sociaux pour y être plus visible. Quelle famille du référencement est concernée ?",
@@ -459,6 +848,7 @@ export const REFERENCEMENT_WEB_CH2: CurriculumChapter = {
             "• **3. Indexation** : organisation de l’information dans l’index.\n" +
             "• **4. Classement** : estimation de la pertinence pour une requête.\n" +
             "• **5. Restitution** : affichage de la réponse (liens, extraits, cartes, réponse générée).",
+          visualSchema: FIG.moteur,
           exercise: trou(
             `${C2}_p1_q3`,
             "L’étape où le moteur exécute le JavaScript d’une page pour voir son contenu final s’appelle le ___.",
@@ -479,6 +869,7 @@ export const REFERENCEMENT_WEB_CH2: CurriculumChapter = {
             "• **robots.txt** : contrôle certaines explorations (zones autorisées ou non).\n" +
             "• **Cohérence** : ne pas proposer dans le sitemap une page interdite par robots.txt.\n" +
             "• **Liens internes** : une page sans aucun lien vers elle (page orpheline) est mal découverte.",
+          visualSchema: FIG.exploration,
           exercise: qcm(
             `${C2}_p1_q4`,
             "Une page figure dans le sitemap d’un site. Que peut-on en conclure ?",
@@ -503,6 +894,7 @@ export const REFERENCEMENT_WEB_CH2: CurriculumChapter = {
             "• **Par lots (batch crawling)** : exploration par cycles, réindexation globale ; très coûteuse, surtout historique.\n" +
             "• **Incrémentale** : mise à jour continue ; le robot compare le site actuel avec l’historique enregistré et ne recharge que ce qui a changé ; plus rapide et plus efficace.\n" +
             "Les moteurs modernes utilisent l’exploration incrémentale.",
+          visualSchema: FIG.lots,
           exercise: trou(
             `${C2}_p1_q5`,
             "Le robot qui compare l’état actuel d’un site avec son historique pour ne recharger que les pages modifiées pratique l’exploration ___.",
@@ -594,6 +986,7 @@ export const REFERENCEMENT_WEB_CH2: CurriculumChapter = {
             "• **Doublons** : quand plusieurs URL affichent le même contenu, le moteur choisit une **version canonique** (version de référence).\n" +
             "• **Rendu** et ressources pris en compte.\n" +
             "• **Aucune garantie** : une page peut ne pas être indexée, et indexation ne veut pas dire bon positionnement.",
+          visualSchema: FIG.canonique,
           exercise: trou(
             `${C2}_p2_q1`,
             "Quand plusieurs adresses affichent le même contenu, le moteur retient une version de référence appelée version ___.",
@@ -614,6 +1007,7 @@ export const REFERENCEMENT_WEB_CH2: CurriculumChapter = {
             "• **Un vote pèse plus** s’il vient d’une page elle-même importante.\n" +
             "• **Une page qui fait beaucoup de liens** partage sa valeur entre eux : chacun en transmet moins.\n" +
             "• **Facteur d’amortissement** d, souvent 0,85.",
+          visualSchema: FIG.pagerank,
           formula: {
             name: 'PageRank (formule historique simplifiée)',
             formula: '\\text{PR}(A) = (1-d) + d\\sum_{i}\\dfrac{\\text{PR}(T_i)}{C(T_i)}',
@@ -643,6 +1037,7 @@ export const REFERENCEMENT_WEB_CH2: CurriculumChapter = {
             "• **1.** Pour chaque page qui fait un lien vers la page étudiée, diviser son PageRank par son nombre de liens sortants.\n" +
             "• **2.** Additionner ces parts.\n" +
             "• **3.** Calculer (1 − d) + d × somme, avec d = 0,85 sauf indication contraire.",
+          visualSchema: FIG.calcul,
           exercise: qcm(
             `${C2}_p2_q3`,
             "La page Q reçoit un seul lien, venant de la page R dont le PageRank vaut 1,2 et qui fait 3 liens sortants. Avec d = 0,85, que vaut PR(Q) par la formule historique simplifiée ?",
@@ -664,6 +1059,7 @@ export const REFERENCEMENT_WEB_CH2: CurriculumChapter = {
             "• **Des signaux d’usage** comptent.\n" +
             "• **L’intelligence artificielle** influence les résultats, et les systèmes évoluent sans cesse.\n" +
             "Les liens restent des signaux de découverte et de confiance.",
+          visualSchema: FIG.signaux,
           exercise: vraiFaux(
             `${C2}_p2_q4`,
             "Vrai ou faux : aujourd’hui, le classement de Google se résume au calcul du PageRank.",
@@ -683,6 +1079,7 @@ export const REFERENCEMENT_WEB_CH2: CurriculumChapter = {
             "• **Recherche sémantique** : sens, contexte et intention.\n" +
             "• **Entités et relations** : personnes, lieux, produits, organisations et leurs liens.\n" +
             "• **Formulations variées** comprises ; pertinence au-delà de la présence exacte des mots.",
+          visualSchema: FIG.lexical,
           exercise: qcm(
             `${C2}_p2_q5`,
             "Un internaute tape « médicament pour faire baisser la fièvre d’un enfant » et obtient une page qui parle de « traitement antipyrétique pédiatrique » sans reprendre ses mots. Quel type de recherche l’explique ?",
@@ -702,6 +1099,7 @@ export const REFERENCEMENT_WEB_CH2: CurriculumChapter = {
             "• **Exemples** : une ville, un monument, une entreprise, un auteur, un produit.\n" +
             "• **Relations** : « auteur de », « situé à », « fabriqué par ».\n" +
             "• **Usage** : dans « horaires du musée des civilisations », le moteur reconnaît l’entité « musée » et l’intention « connaître les horaires ».",
+          visualSchema: FIG.entites,
           exercise: trou(
             `${C2}_p2_q6`,
             "Une personne, un lieu, un produit ou une organisation que le moteur sait identifier s’appelle une ___.",
@@ -774,6 +1172,7 @@ export const REFERENCEMENT_WEB_CH2: CurriculumChapter = {
             "• **Idée** : des textes de sens proche ont des vecteurs proches.\n" +
             "• **Recherche vectorielle** : on compare le vecteur de la requête à ceux des documents d’une base spécialisée et on renvoie les plus proches.\n" +
             "• **Limites** : contexte mal saisi, biais des données d’apprentissage, qualité des données.",
+          visualSchema: FIG.embedding,
           exercise: trou(
             `${C2}_p3_q1`,
             "La représentation d’un texte par un vecteur de nombres qui capture son sens s’appelle un ___.",
@@ -795,6 +1194,7 @@ export const REFERENCEMENT_WEB_CH2: CurriculumChapter = {
             "• **Similarité** : produit scalaire divisé par le produit des normes.\n" +
             "• **Lecture** : 1 = même direction (sens très proche) ; 0 = vecteurs orthogonaux (aucun rapport).\n" +
             "Exemple : u = (3 ; 4), v = (4 ; 3) : 24 ÷ (5 × 5) = 0,96.",
+          visualSchema: FIG.cosinus,
           formula: {
             name: 'Similarité cosinus',
             formula: '\\cos(\\vec u, \\vec v) = \\dfrac{\\vec u \\cdot \\vec v}{\\lVert \\vec u \\rVert \\times \\lVert \\vec v \\rVert}',
@@ -819,6 +1219,7 @@ export const REFERENCEMENT_WEB_CH2: CurriculumChapter = {
             "• **BERT (2019)** : compréhension du langage naturel et du contexte des mots.\n" +
             "• **MUM (2021)** : approche multitâche, multimodale et multilingue annoncée.\n" +
             "Ce ne sont pas un algorithme unique de classement : les systèmes de recherche sont composites.",
+          visualSchema: FIG.jalons,
           exercise: qcm(
             `${C2}_p3_q3`,
             "Quel jalon, présenté en 2019, a amélioré la compréhension du contexte des mots dans une phrase ?",
@@ -839,6 +1240,7 @@ export const REFERENCEMENT_WEB_CH2: CurriculumChapter = {
             "• **Une image peut servir de requête** (photographier une plante pour la reconnaître).\n" +
             "• **Une requête peut combiner** texte et image.\n" +
             "• **Conséquence** : décrire les contenus multimédias (texte alternatif, légendes, transcriptions, métadonnées).",
+          visualSchema: FIG.multimodal,
           exercise: vraiFaux(
             `${C2}_p3_q4`,
             "Vrai ou faux : dans la recherche multimodale, décrire ses images et ses vidéos par des textes alternatifs, des légendes et des transcriptions aide les moteurs à les comprendre.",
@@ -878,6 +1280,7 @@ export const REFERENCEMENT_WEB_CH2: CurriculumChapter = {
             "• **3. Générer** une réponse fondée sur ces passages.\n" +
             "• **4. Contrôler** les sources et leur fraîcheur.\n" +
             "• **5. Évaluer** séparément la récupération et la génération.",
+          visualSchema: FIG.rag,
           exercise: trou(
             `${C2}_p3_q6`,
             "Dans un système RAG, avant de générer la réponse, on commence par ___ des documents pertinents.",

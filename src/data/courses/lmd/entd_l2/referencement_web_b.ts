@@ -1,7 +1,367 @@
 import type { CurriculumChapter } from '../../../../lib/curriculum/types';
 import { makePoint, qcm, relier, relierStep, trou, vraiFaux } from './_helpers';
+import { chaines, echanges, etoile, param, plan, processus, pyramide } from './_figures';
 
 const C3 = 'lmd_entd_l2_referencement_web_ch3';
+
+// Schémas dessinés par le code : contenu de la carte, jamais les données de la question.
+type Pt = [number, number];
+const rect = (x1: number, y1: number, x2: number, y2: number): Pt[] => [[x1, y1], [x2, y1], [x2, y2], [x1, y2]];
+const FIG = {
+  serp: plan('Les blocs d’une SERP moderne', 'La première position organique peut se retrouver sous une réponse générée, des annonces et une carte : on vise le bloc adapté à sa page.', {
+    xMin: 0,
+    xMax: 20,
+    yMin: 0,
+    yMax: 14,
+    pas: 0,
+    axes: false,
+    hauteur: 330,
+    zones: [
+      { pts: rect(0.5, 12.9, 19.5, 13.8), color: 'slate' },
+      { pts: rect(0.5, 10.7, 19.5, 12.5), color: 'violet' },
+      { pts: rect(0.5, 8.9, 19.5, 10.3), color: 'orange' },
+      { pts: rect(0.5, 6.3, 19.5, 8.5), color: 'green' },
+      { pts: rect(0.5, 4.6, 19.5, 5.9), color: 'blue' },
+      { pts: rect(0.5, 2.0, 19.5, 4.2), color: 'blue' },
+      { pts: rect(0.5, 0.2, 19.5, 1.6), color: 'slate' },
+    ],
+    textes: [
+      { at: [10, 13.15], text: 'requête de l’internaute', size: 10 },
+      { at: [10, 11.4], text: 'Réponse générée par IA', color: 'violet', bold: true },
+      { at: [10, 9.4], text: 'Annonce (SEA) : résultat sponsorisé', color: 'orange', bold: true },
+      { at: [10, 7.2], text: 'Carte et fiches locales', color: 'green', bold: true },
+      { at: [10, 5.05], text: 'Résultat organique', color: 'blue', bold: true },
+      { at: [10, 3.3], text: 'Résultat organique + extrait enrichi', color: 'blue', bold: true },
+      { at: [10, 2.45], text: 'étoiles, prix, questions fréquentes', color: 'blue', size: 10 },
+      { at: [10, 0.7], text: 'Vidéos, images, actualités', bold: true },
+    ],
+  }),
+  profondeur: plan('La profondeur de clic', 'On compte les clics depuis l’accueil ; les pages importantes doivent se trouver à trois clics au plus.', {
+    xMin: 0,
+    xMax: 20,
+    yMin: 0,
+    yMax: 10,
+    pas: 0,
+    axes: false,
+    hauteur: 260,
+    zones: [
+      { pts: rect(0.1, 4.4, 4.3, 5.6), color: 'blue' },
+      { pts: rect(5.3, 6.4, 9.5, 7.6), color: 'violet' },
+      { pts: rect(5.3, 2.4, 9.5, 3.6), color: 'violet' },
+      { pts: rect(10.5, 6.4, 14.7, 7.6), color: 'orange' },
+      { pts: rect(10.5, 2.4, 14.7, 3.6), color: 'orange' },
+      { pts: rect(15.7, 6.4, 19.9, 7.6), color: 'green' },
+    ],
+    segments: [
+      { a: [4.3, 5.2], b: [5.3, 6.8], color: 'slate', arrow: true, width: 2 },
+      { a: [4.3, 4.8], b: [5.3, 3.2], color: 'slate', arrow: true, width: 2 },
+      { a: [9.5, 7], b: [10.5, 7], color: 'slate', arrow: true, width: 2 },
+      { a: [9.5, 3], b: [10.5, 3], color: 'slate', arrow: true, width: 2 },
+      { a: [14.7, 7], b: [15.7, 7], color: 'slate', arrow: true, width: 2 },
+    ],
+    textes: [
+      { at: [2.2, 9.2], text: 'départ', bold: true },
+      { at: [7.4, 9.2], text: '1 clic', bold: true },
+      { at: [12.6, 9.2], text: '2 clics', bold: true },
+      { at: [17.8, 9.2], text: '3 clics', bold: true },
+      { at: [2.2, 4.8], text: 'Accueil', color: 'blue', bold: true, size: 10 },
+      { at: [7.4, 6.8], text: 'Formations', color: 'violet', bold: true, size: 10 },
+      { at: [7.4, 2.8], text: 'Blog', color: 'violet', bold: true, size: 10 },
+      { at: [12.6, 6.8], text: 'Comptabilité', color: 'orange', bold: true, size: 10 },
+      { at: [12.6, 2.8], text: 'Articles', color: 'orange', bold: true, size: 10 },
+      { at: [17.8, 6.8], text: 'Programme', color: 'green', bold: true, size: 10 },
+      { at: [10, 0.6], text: 'pages importantes : trois clics au plus', color: 'green', bold: true },
+    ],
+  }),
+  url: chaines(
+    'Une URL qui décrit la page',
+    'Mots en minuscules séparés par des tirets, sans mots inutiles ni paramètres obscurs.',
+    ['Adresse', 'Ce qu’on en comprend'],
+    [
+      ['domaine/blog/\nconseils-entretien-climatiseur', 'claire : le sujet de la page\net sa place dans le site'],
+      ['domaine/index.php?\np=8841&cat=3', 'obscure : des paramètres\nsans signification'],
+    ],
+    ['slate', 'blue'],
+  ),
+  enTete: chaines(
+    'L’en-tête : la carte d’identité de la page',
+    'Ces balises du head ne s’affichent pas dans la page, mais le moteur les lit en premier.',
+    ['Balise du head', 'Rôle'],
+    [
+      ['title', 'titre affiché dans les résultats ;\nunique et descriptif'],
+      ['meta description', 'résumé qui donne envie de cliquer'],
+      ['link canonical', 'URL officielle de la page'],
+      ['meta robots', 'index ou noindex'],
+    ],
+    ['violet', 'blue'],
+  ),
+  corps: plan('Les trois zones du corps de la page', 'Le contenu propre à la page va dans main ; header et footer, répétés sur tout le site, pèsent peu pour le sujet de la page.', {
+    xMin: 0,
+    xMax: 20,
+    yMin: 0,
+    yMax: 12,
+    pas: 0,
+    axes: false,
+    hauteur: 290,
+    zones: [
+      { pts: rect(0.5, 0.3, 19.5, 11.7), color: 'slate', opacity: 0.3 },
+      { pts: rect(1, 9.6, 19, 11.2), color: 'slate' },
+      { pts: rect(1, 3.4, 19, 9.0), color: 'blue' },
+      { pts: rect(1, 0.8, 19, 2.8), color: 'slate' },
+    ],
+    textes: [
+      { at: [10, 10.2], text: 'header : logo, menu de navigation', bold: true },
+      { at: [10, 6.6], text: 'main : contenu principal et unique', color: 'blue', bold: true, size: 12 },
+      { at: [10, 5.5], text: 'zone prioritaire pour le SEO', color: 'blue' },
+      { at: [10, 1.95], text: 'footer : mentions légales, contact', bold: true },
+      { at: [10, 1.1], text: 'répété sur tout le site : peu de poids', size: 10 },
+    ],
+  }),
+  titres: plan('Le plan de la page : h1 à h6', 'Un seul h1 ; on descend d’un niveau à la fois, sans en sauter. La taille des caractères se règle en CSS.', {
+    xMin: 0,
+    xMax: 22,
+    yMin: 0,
+    yMax: 11,
+    pas: 0,
+    axes: false,
+    hauteur: 280,
+    zones: [
+      { pts: rect(1, 9.6, 21, 10.8), color: 'violet' },
+      { pts: rect(2.4, 8.0, 21, 9.2), color: 'blue' },
+      { pts: rect(3.8, 6.6, 21, 7.6), color: 'green' },
+      { pts: rect(3.8, 5.2, 21, 6.2), color: 'green' },
+      { pts: rect(2.4, 3.6, 21, 4.8), color: 'blue' },
+      { pts: rect(3.8, 2.2, 21, 3.2), color: 'green' },
+    ],
+    textes: [
+      { at: [11, 9.95], text: 'h1 : titre principal (un seul par page)', color: 'violet', bold: true },
+      { at: [11.7, 8.35], text: 'h2 : grande partie', color: 'blue', bold: true },
+      { at: [12.4, 6.85], text: 'h3 : sous-partie', color: 'green' },
+      { at: [12.4, 5.45], text: 'h3 : sous-partie', color: 'green' },
+      { at: [11.7, 3.95], text: 'h2 : grande partie', color: 'blue', bold: true },
+      { at: [12.4, 2.45], text: 'h3 : sous-partie', color: 'green' },
+      { at: [11, 0.9], text: 'chaque niveau s’emboîte dans le précédent', size: 10 },
+    ],
+  }),
+  imagesLiens: chaines(
+    'Donner du contexte aux images et aux liens',
+    'Le texte alternatif sert au moteur comme aux lecteurs d’écran ; l’intitulé d’un lien doit être explicite.',
+    ['Balise', 'Rôle'],
+    [
+      ['img avec alt', 'texte alternatif :\nce que montre l’image'],
+      ['a avec href', 'lien interne ou externe,\nintitulé explicite'],
+      ['p, ul, strong', 'paragraphes, listes,\nmots mis en valeur'],
+    ],
+    ['violet', 'blue'],
+  ),
+  tableau: plan('Un tableau de données bien balisé', 'Chaque partie a sa balise ; les intitulés sont des th, plus explicites qu’un td mis en gras.', {
+    xMin: 0.5,
+    xMax: 19,
+    yMin: 4.2,
+    yMax: 11.8,
+    pas: 0,
+    axes: false,
+    hauteur: 220,
+    zones: [
+      ...[1, 5.67, 10.33].map((x) => ({ pts: rect(x, 8.8, x + 4.67, 10.2), color: 'violet' as const })),
+      ...[1, 5.67, 10.33].map((x) => ({ pts: rect(x, 7.4, x + 4.67, 8.8), color: 'blue' as const })),
+      ...[1, 5.67, 10.33].map((x) => ({ pts: rect(x, 6.0, x + 4.67, 7.4), color: 'blue' as const })),
+      ...[1, 5.67, 10.33].map((x) => ({ pts: rect(x, 4.6, x + 4.67, 6.0), color: 'green' as const })),
+    ],
+    textes: [
+      { at: [8, 11.1], text: 'caption : titre du tableau', color: 'slate', bold: true },
+      { at: [3.33, 9.3], text: 'th : Formation', color: 'violet', bold: true, size: 10 },
+      { at: [8, 9.3], text: 'th : Durée', color: 'violet', bold: true, size: 10 },
+      { at: [12.67, 9.3], text: 'th : Tarif', color: 'violet', bold: true, size: 10 },
+      ...[7.9, 6.5].flatMap((y) => [3.33, 8, 12.67].map((x) => ({ at: [x, y] as Pt, text: 'td', color: 'blue' as const, size: 10 }))),
+      { at: [3.33, 5.1], text: 'Total', color: 'green', bold: true, size: 10 },
+      { at: [8, 5.1], text: 'td', color: 'green', size: 10 },
+      { at: [12.67, 5.1], text: 'td', color: 'green', size: 10 },
+      { at: [17.6, 9.3], text: 'thead', color: 'violet', bold: true },
+      { at: [17.6, 7.2], text: 'tbody', color: 'blue', bold: true },
+      { at: [17.6, 5.1], text: 'tfoot', color: 'green', bold: true },
+    ],
+  }),
+  fusion: plan('Fusionner des cellules', 'Exemple de la carte : « Débutant », commun à deux modules, occupe deux lignes (rowspan = 2) ; « Contenu » couvre deux colonnes (colspan = 2).', {
+    xMin: 0.5,
+    xMax: 16.5,
+    yMin: 3.4,
+    yMax: 10,
+    pas: 0,
+    axes: false,
+    hauteur: 210,
+    zones: [
+      { pts: rect(1, 7.6, 6, 9), color: 'violet' },
+      { pts: rect(6, 7.6, 16, 9), color: 'violet' },
+      { pts: rect(1, 4.8, 6, 7.6), color: 'orange' },
+      { pts: rect(6, 6.2, 11, 7.6), color: 'blue' },
+      { pts: rect(11, 6.2, 16, 7.6), color: 'blue' },
+      { pts: rect(6, 4.8, 11, 6.2), color: 'blue' },
+      { pts: rect(11, 4.8, 16, 6.2), color: 'blue' },
+    ],
+    textes: [
+      { at: [3.5, 8.1], text: 'Niveau', color: 'violet', bold: true },
+      { at: [11, 8.1], text: 'Contenu', color: 'violet', bold: true },
+      { at: [3.5, 6.0], text: 'Débutant', color: 'orange', bold: true },
+      { at: [8.5, 6.7], text: 'Module 1', color: 'blue', size: 10 },
+      { at: [13.5, 6.7], text: 'en ligne', color: 'blue', size: 10 },
+      { at: [8.5, 5.3], text: 'Module 2', color: 'blue', size: 10 },
+      { at: [13.5, 5.3], text: 'en salle', color: 'blue', size: 10 },
+      { at: [11, 9.4], text: 'colspan = 2', color: 'violet', bold: true },
+      { at: [3.5, 4.1], text: 'rowspan = 2', color: 'orange', bold: true },
+    ],
+  }),
+  onPage: pyramide('Les six règles du SEO on-page', 'Chaque page se règle point par point.', {
+    style: 'stack',
+    layers: [
+      { badge: '1', title: 'Title unique et descriptif', color: 'violet' },
+      { badge: '2', title: 'Hiérarchie h1 à h6 cohérente', color: 'blue' },
+      { badge: '3', title: 'Contenu utile et bien structuré', color: 'green' },
+      { badge: '4', title: 'Liens internes explicites', color: 'orange' },
+      { badge: '5', title: 'Images décrites et compressées', color: 'slate' },
+      { badge: '6', title: 'Attributs alt, médias en contexte', color: 'blue' },
+    ],
+  }),
+  editorial: processus('La démarche du SEO éditorial', 'On part du besoin réel de l’utilisateur, jusqu’à la mise à jour des contenus importants.', {
+    direction: 'vertical',
+    steps: [
+      { label: 'Identifier le besoin derrière la requête', kind: 'start', color: 'blue' },
+      { label: 'Répondre à la question ou permettre la tâche', kind: 'process', color: 'blue' },
+      { label: 'Organiser selon le parcours', sublabel: 'découvrir, comparer, décider', kind: 'process', color: 'violet' },
+      { label: 'Prouver', sublabel: 'exemples, chiffres, témoignages, limites de l’offre', kind: 'process', color: 'orange' },
+      { label: 'Mettre à jour les contenus importants', kind: 'end', color: 'green' },
+    ],
+  }),
+  requetes: chaines(
+    'Une requête, un type de contenu',
+    'Exemple de la carte : la même entreprise de climatisation produit trois contenus différents.',
+    ['Requête', 'Intention', 'Contenu'],
+    [
+      ['« comment entretenir\nun climatiseur »', 'informationnelle', 'guide\npas à pas'],
+      ['« meilleur climatiseur\nbasse consommation »', 'commerciale', 'comparatif\nhonnête'],
+      ['« acheter climatiseur\n12 000 BTU »', 'transactionnelle', 'fiche produit,\nprix, achat'],
+    ],
+    ['slate', 'violet', 'green'],
+  ),
+  codes: chaines(
+    'Les principaux codes HTTP',
+    'Le serveur répond à chaque demande par un code : 2xx tout va bien, 3xx redirection, 4xx page absente, 5xx problème du serveur.',
+    ['Code', 'Signification'],
+    [
+      ['200', 'la page existe et s’affiche'],
+      ['301 / 302', 'redirection permanente / temporaire'],
+      ['404 / 410', 'introuvable / supprimée définitivement'],
+      ['500 / 503', 'erreur du serveur / maintenance'],
+    ],
+    ['slate', 'blue'],
+  ),
+  redirections: echanges('301 ou 302 ?', 'À éviter : les chaînes de redirections (A vers B vers C) et les boucles.', [
+    { titre: '301 : déménagement définitif', gauche: 'Ancienne\nURL', droite: 'Nouvelle\nURL', aller: 'signaux transmis', couleurs: ['slate', 'green'] },
+    { titre: '302 : changement provisoire', gauche: 'Page\nen travaux', droite: 'Page\ntemporaire', aller: 'retour prévu', couleurs: ['slate', 'orange'] },
+  ]),
+  audit: processus('Avant tout audit : deux questions', 'Crawlabilité d’abord, indexabilité ensuite ; les variantes avec paramètres renvoient par canonical vers la version de référence.', {
+    direction: 'vertical',
+    steps: [
+      { label: 'Une page du site', kind: 'start', color: 'slate' },
+      { label: 'Les robots peuvent-ils y accéder ?', kind: 'decision', color: 'blue', branchLabel: 'Non', branchTarget: 'corriger robots.txt, liens ou serveur' },
+      { label: 'Peut-elle être indexée ?', kind: 'decision', color: 'violet', branchLabel: 'Non', branchTarget: 'noindex, canonique vers une autre page ou contenu illisible' },
+      { label: 'Page indexable', kind: 'end', color: 'green' },
+    ],
+  }),
+  schema: chaines(
+    'Des données structurées pour décrire des entités',
+    'Vocabulaire Schema.org, souvent écrit en JSON-LD ; on décrit fidèlement ce qui est visible, sans garantie d’extrait enrichi.',
+    ['Entité', 'Propriétés décrites'],
+    [
+      ['Recette', 'temps de cuisson, note'],
+      ['Entreprise locale', 'adresse, horaires'],
+      ['Événement', 'date, lieu'],
+    ],
+    ['violet', 'blue'],
+  ),
+  local: etoile(
+    'Le SEO local',
+    'À éviter : des dizaines de pages identiques où seul le nom de la ville change.',
+    'SEO\nlocal',
+    [
+      { label: 'Nom, adresse, téléphone\nidentiques partout', color: 'blue' },
+      { label: 'Fiche d’établissement\ncomplète', color: 'green' },
+      { label: 'Avis suivis\net réponses', color: 'orange' },
+      { label: 'Pages des zones\nréellement desservies', color: 'violet' },
+    ],
+    'green',
+  ),
+  hreflang: echanges('Relier les versions linguistiques', 'Chaque version renvoie vers les autres, de façon réciproque ; chaque internaute voit la version dans sa langue.', [
+    { titre: 'Deux versions d’une même page', gauche: 'Version\nfrançaise', droite: 'Version\nanglaise', aller: 'hreflang « en »', retour: 'hreflang « fr »', couleurs: ['blue', 'violet'] },
+  ]),
+  volume: plan('Volume ou valeur commerciale ?', 'Le volume dit combien de personnes cherchent ; la valeur commerciale dit si ces recherches produisent des conversions rentables.', {
+    xMin: 0,
+    xMax: 10,
+    yMin: 0,
+    yMax: 10,
+    pas: 0,
+    xLabel: 'volume',
+    yLabel: 'valeur commerciale',
+    hauteur: 280,
+    points: [
+      { at: [8, 2], color: 'orange', r: 7 },
+      { at: [2, 8], color: 'green', r: 7 },
+    ],
+    textes: [
+      { at: [7.2, 3.5], text: 'vague, très recherchée', color: 'orange', bold: true },
+      { at: [7.2, 2.8], text: 'rapporte peu', color: 'orange' },
+      { at: [5.4, 8.3], text: 'rare et précise', color: 'green', bold: true },
+      { at: [5.4, 7.6], text: 'convertit beaucoup', color: 'green' },
+    ],
+  }),
+  campagne: processus('Les six éléments d’une campagne SEA', 'De l’objectif jusqu’à l’action attendue sur la landing page.', {
+    direction: 'vertical',
+    steps: [
+      { label: 'Objectif', sublabel: 'ce que l’on veut obtenir', kind: 'start', color: 'blue' },
+      { label: 'Mots-clés', sublabel: 'les recherches visées', kind: 'process', color: 'blue' },
+      { label: 'Annonce', sublabel: 'le message affiché', kind: 'process', color: 'violet' },
+      { label: 'Budget', kind: 'process', color: 'orange' },
+      { label: 'Landing page', sublabel: 'la page qui reçoit le clic', kind: 'process', color: 'violet' },
+      { label: 'Conversion', sublabel: 'devis, inscription, achat', kind: 'end', color: 'green' },
+    ],
+  }),
+  couts: pyramide('Trois modèles de coût', 'Chaque modèle divise le coût de la campagne par une quantité différente.', {
+    style: 'stack',
+    layers: [
+      { badge: 'CPC', title: 'Coût par clic', subtitle: 'coût ÷ nombre de clics', color: 'blue' },
+      { badge: 'CPM', title: 'Coût pour mille impressions', subtitle: 'coût ÷ impressions × 1 000', color: 'violet' },
+      { badge: 'CPA', title: 'Coût par action', subtitle: 'coût ÷ nombre d’actions obtenues', color: 'orange' },
+    ],
+  }),
+  seoSea: pyramide('SEO et SEA : quatre différences', 'Le SEA achète une visibilité immédiate ; le SEO construit une visibilité durable.', {
+    style: 'stack',
+    layers: [
+      { badge: '1', title: 'Coût', subtitle: 'SEO : pas de paiement au clic · SEA : payant', color: 'orange' },
+      { badge: '2', title: 'Horizon', subtitle: 'SEO : long terme · SEA : court terme', color: 'blue' },
+      { badge: '3', title: 'Durée', subtitle: 'SEO : durable · SEA : s’arrête avec le budget', color: 'violet' },
+      { badge: '4', title: 'Apport', subtitle: 'SEO : crédibilité · SEA : visibilité immédiate', color: 'green' },
+    ],
+  }),
+  combiner: plan('SEA pour démarrer, SEO pour durer', 'Allure générale : le SEA apporte des visites dès le lancement et s’arrête avec le budget ; le SEO monte lentement puis s’installe.', {
+    xMin: 0,
+    xMax: 12,
+    yMin: 0,
+    yMax: 8,
+    pas: 0,
+    xLabel: 'temps',
+    yLabel: 'visites',
+    hauteur: 260,
+    courbes: [
+      { pts: [[0, 0], [0.6, 5], [6, 5], [6.4, 0.25], [12, 0.25]], color: 'orange', width: 3 },
+      { pts: param((t) => t, (t) => 6 / (1 + Math.exp(-(t - 6) * 0.9)), 0, 12, 60), color: 'green', width: 3 },
+    ],
+    textes: [
+      { at: [3.2, 5.6], text: 'SEA : visites immédiates', color: 'orange', bold: true },
+      { at: [7.9, 1.0], text: 'fin du budget', color: 'orange' },
+      { at: [9.2, 6.8], text: 'SEO : lent puis durable', color: 'green', bold: true },
+    ],
+  }),
+};
 
 // ==========================================================================
 // CHAPITRE 3 : SEO TECHNIQUE, ÉDITORIAL ET MARKETING (avec le HTML pour le SEO)
@@ -55,6 +415,7 @@ export const REFERENCEMENT_WEB_CH3: CurriculumChapter = {
             "• **Extraits enrichis** grâce aux données structurées (étoiles, prix, questions fréquentes).\n" +
             "• **Modules** : cartes et fiches locales, vidéos, images, actualités.\n" +
             "• **Réponses générées par IA**.",
+          visualSchema: FIG.serp,
           exercise: qcm(
             `${C3}_p1_q1`,
             "Sous un résultat de recette, on voit une note de 4,5 étoiles et le temps de préparation. Comment appelle-t-on ce type de résultat ?",
@@ -111,6 +472,7 @@ export const REFERENCEMENT_WEB_CH3: CurriculumChapter = {
             "• **Méthode** : partir de l’accueil et compter chaque clic jusqu’à la page.\n" +
             "• **Repère** : viser trois clics au plus pour les pages importantes.\n" +
             "• **Pourquoi** : une page enfouie est moins explorée par les robots et moins trouvée par les visiteurs.",
+          visualSchema: FIG.profondeur,
           exercise: qcm(
             `${C3}_p1_q4`,
             "Pour atteindre la fiche d’un produit, il faut cliquer sur : Boutique, puis Électroménager, puis Réfrigérateurs, puis le produit. Quelle est la profondeur de clic de cette fiche ?",
@@ -130,6 +492,7 @@ export const REFERENCEMENT_WEB_CH3: CurriculumChapter = {
             "• **Bonne URL** : domaine/blog/conseils-entretien-climatiseur.\n" +
             "• **Mauvaise URL** : domaine/index.php?p=8841&cat=3.\n" +
             "• **Règles** : mots en minuscules séparés par des tirets, pas de mots inutiles, pas de paramètres obscurs.",
+          visualSchema: FIG.url,
           exercise: qcm(
             `${C3}_p1_q5`,
             "Quelle URL respecte le mieux une architecture claire pour une page sur les formations en marketing ?",
@@ -256,6 +619,7 @@ export const REFERENCEMENT_WEB_CH3: CurriculumChapter = {
             "• **Lien canonical** : indique l’URL officielle de la page, pour éviter le contenu dupliqué (une même fiche produit accessible par plusieurs adresses).\n" +
             "• **Meta robots** : autorise ou interdit l’indexation, avec les valeurs index ou noindex.\n" +
             "Exemple : une page de remerciement après commande peut être en noindex, car elle n’a aucun intérêt dans les résultats.",
+          visualSchema: FIG.enTete,
           exercise: trou(
             `${C3}_p2_q3`,
             "Pour demander qu’une page ne soit pas indexée, on place dans sa balise meta robots la valeur ___.",
@@ -275,6 +639,7 @@ export const REFERENCEMENT_WEB_CH3: CurriculumChapter = {
             "• **header** : en-tête du site (logo, menu nav) ; ces liens servent à naviguer, pas à définir le sujet de la page.\n" +
             "• **main** : contenu principal et unique de la page, zone prioritaire pour le SEO.\n" +
             "• **footer** : pied de page (mentions légales, contact, liens secondaires) ; moins de poids SEO, car il est répété sur tout le site.",
+          visualSchema: FIG.corps,
           exercise: qcm(
             `${C3}_p2_q4`,
             "Une entreprise place la description détaillée de son service uniquement dans le pied de page de chaque page. Pourquoi est-ce une mauvaise idée pour le SEO ?",
@@ -299,6 +664,7 @@ export const REFERENCEMENT_WEB_CH3: CurriculumChapter = {
             "• **Un seul h1** par page : le titre principal.\n" +
             "• **h2** pour les grandes parties, **h3** pour les sous-parties, et ainsi de suite, sans sauter de niveau.\n" +
             "• **Piège** : utiliser un titre h1 juste pour écrire en gros ; la taille se règle en CSS, le niveau de titre exprime la structure.",
+          visualSchema: FIG.titres,
           exercise: vraiFaux(
             `${C3}_p2_q5`,
             "Vrai ou faux : pour bien référencer une page, il est conseillé d’y mettre plusieurs titres h1 afin d’insister sur les mots importants.",
@@ -317,6 +683,7 @@ export const REFERENCEMENT_WEB_CH3: CurriculumChapter = {
             "• **img avec attribut alt** : le texte alternatif permet au moteur (et aux lecteurs d’écran) de comprendre l’image.\n" +
             "• **a avec href** : liens internes et externes ; l’intitulé du lien doit être explicite.\n" +
             "• **p, ul, strong** : paragraphes, listes à puces et mots-clés mis en valeur.",
+          visualSchema: FIG.imagesLiens,
           exercise: trou(
             `${C3}_p2_q6`,
             "L’attribut qui décrit le contenu d’une image pour les moteurs et les lecteurs d’écran s’appelle ___.",
@@ -400,6 +767,7 @@ export const REFERENCEMENT_WEB_CH3: CurriculumChapter = {
             "• **caption** : titre du tableau, pour que le moteur sache de quoi il parle.\n" +
             "• **thead, tbody, tfoot** : en-tête, données, bilan ou total.\n" +
             "• **th** (table header) : intitulé de colonne ou de ligne, bien plus explicite qu’une cellule td mise en gras.",
+          visualSchema: FIG.tableau,
           exercise: trou(
             `${C3}_p3_q2`,
             "Pour donner un titre à un tableau afin que le moteur comprenne de quoi il parle, on utilise la balise ___.",
@@ -419,6 +787,7 @@ export const REFERENCEMENT_WEB_CH3: CurriculumChapter = {
             "• **colspan égal à X** : fusionne X colonnes horizontalement (une catégorie qui regroupe plusieurs sous-colonnes).\n" +
             "• **rowspan égal à Y** : fusionne Y lignes verticalement (un critère commun à plusieurs lignes).\n" +
             "Exemple : un niveau « Débutant » commun à deux modules occupe une cellule avec rowspan égal à 2.",
+          visualSchema: FIG.fusion,
           exercise: qcm(
             `${C3}_p3_q3`,
             "Dans un tableau d’horaires, l’intitulé « Matinée » doit couvrir trois colonnes côte à côte (8 h, 9 h, 10 h). Quel attribut utiliser sur sa cellule ?",
@@ -441,6 +810,7 @@ export const REFERENCEMENT_WEB_CH3: CurriculumChapter = {
             "• **Liens internes** explicites.\n" +
             "• **Images** décrites et compressées pour accélérer l’affichage.\n" +
             "• **Attributs alt** et médias placés dans leur contexte.",
+          visualSchema: FIG.onPage,
           exercise: qcm(
             `${C3}_p3_q4`,
             "Un site de 40 pages utilise exactement le même title « Bienvenue » sur toutes ses pages. Quelle règle on-page est enfreinte ?",
@@ -467,6 +837,7 @@ export const REFERENCEMENT_WEB_CH3: CurriculumChapter = {
             "• **Organiser** le contenu selon le parcours (découvrir, comparer, décider).\n" +
             "• **Prouver** : exemples, chiffres, témoignages, et aussi les limites de l’offre.\n" +
             "• **Mettre à jour** les contenus importants.",
+          visualSchema: FIG.editorial,
           exercise: trou(
             `${C3}_p3_q5`,
             "En SEO éditorial, un bon contenu apporte des preuves, des exemples et aussi les ___ de l’offre, pour gagner la confiance.",
@@ -486,6 +857,7 @@ export const REFERENCEMENT_WEB_CH3: CurriculumChapter = {
             "• **« comment entretenir un climatiseur »** (informationnelle) : un guide pas à pas.\n" +
             "• **« meilleur climatiseur basse consommation »** (commerciale) : un comparatif honnête.\n" +
             "• **« acheter climatiseur 12 000 BTU »** (transactionnelle) : une fiche produit avec prix, livraison et bouton d’achat.",
+          visualSchema: FIG.requetes,
           exercise: qcm(
             `${C3}_p3_q6`,
             "Pour la requête « comment préparer son entretien d’embauche », quel contenu un cabinet de recrutement doit-il proposer ?",
@@ -559,6 +931,7 @@ export const REFERENCEMENT_WEB_CH3: CurriculumChapter = {
             "• **301** : redirection permanente ; **302** : redirection temporaire.\n" +
             "• **404** : page introuvable ; **410** : page supprimée définitivement.\n" +
             "• **500** : erreur du serveur ; **503** : service momentanément indisponible (maintenance).",
+          visualSchema: FIG.codes,
           exercise: qcm(
             `${C3}_p4_q1`,
             "Un internaute clique sur un lien vers une page qui n’existe plus et le serveur répond « page introuvable ». Quel code HTTP est renvoyé ?",
@@ -578,6 +951,7 @@ export const REFERENCEMENT_WEB_CH3: CurriculumChapter = {
             "• **301 (permanente)** : la page a définitivement changé d’adresse ; ses signaux passent à la nouvelle URL.\n" +
             "• **302 (temporaire)** : changement provisoire (page en travaux, promotion de quelques jours).\n" +
             "• **À éviter** : chaînes de redirections (A vers B vers C) et boucles.",
+          visualSchema: FIG.redirections,
           exercise: trou(
             `${C3}_p4_q2`,
             "Quand une page change définitivement d’adresse, on redirige l’ancienne URL vers la nouvelle avec une redirection ___.",
@@ -597,6 +971,7 @@ export const REFERENCEMENT_WEB_CH3: CurriculumChapter = {
             "• **Crawlabilité** : les robots peuvent-ils accéder à la page (robots.txt, liens, serveur) ?\n" +
             "• **Indexabilité** : la page peut-elle être indexée (pas de noindex, pas de canonique vers une autre page, contenu lisible) ?\n" +
             "• **Canoniques** : quand une fiche est accessible par plusieurs URL (paramètres de tri ou de suivi), le lien canonical désigne la version de référence.",
+          visualSchema: FIG.audit,
           exercise: qcm(
             `${C3}_p4_q3`,
             "La même fiche produit s’ouvre à trois adresses : sans paramètre, avec un tri par prix et avec un code de suivi publicitaire. Que faire pour éviter le contenu dupliqué ?",
@@ -622,6 +997,7 @@ export const REFERENCEMENT_WEB_CH3: CurriculumChapter = {
             "• **Exemples** : recette (temps de cuisson, note), entreprise locale (adresse, horaires), événement (date, lieu).\n" +
             "• **Effet** : interprétation facilitée, extraits enrichis possibles.\n" +
             "• **Règles** : décrire fidèlement ce qui est visible et rester cohérent.",
+          visualSchema: FIG.schema,
           exercise: vraiFaux(
             `${C3}_p4_q4`,
             "Vrai ou faux : ajouter des données structurées Schema.org garantit automatiquement l’affichage d’étoiles et d’extraits enrichis dans les résultats.",
@@ -641,6 +1017,7 @@ export const REFERENCEMENT_WEB_CH3: CurriculumChapter = {
             "• **Fiche d’établissement** complète, avis suivis et réponses.\n" +
             "• **Pages adaptées** aux zones réellement desservies.\n" +
             "• **À éviter** : les pages géographiques artificielles (des dizaines de pages identiques où seul le nom de la ville change).",
+          visualSchema: FIG.local,
           exercise: qcm(
             `${C3}_p4_q5`,
             "Un plombier crée 80 pages identiques intitulées « Plombier à » suivi d’un nom de quartier différent, sans aucun contenu propre. Comment juger cette pratique ?",
@@ -665,6 +1042,7 @@ export const REFERENCEMENT_WEB_CH3: CurriculumChapter = {
             "• **Attribut hreflang** : indique au moteur les variantes linguistiques ou régionales d’une même page (fr, en…).\n" +
             "• **But** : montrer à chaque internaute la version dans sa langue.\n" +
             "• **Règle** : chaque version renvoie vers les autres, de façon réciproque.",
+          visualSchema: FIG.hreflang,
           exercise: trou(
             `${C3}_p4_q6`,
             "Pour signaler au moteur que deux pages sont les versions française et anglaise d’un même contenu, on utilise l’attribut ___.",
@@ -751,6 +1129,7 @@ export const REFERENCEMENT_WEB_CH3: CurriculumChapter = {
             "• **Volume** : nombre approximatif de recherches.\n" +
             "• **Valeur commerciale** : capacité à produire des conversions rentables.\n" +
             "• **Piège** : un mot-clé très recherché et vague peut rapporter peu ; une requête rare et précise peut convertir beaucoup.",
+          visualSchema: FIG.volume,
           exercise: vraiFaux(
             `${C3}_p5_q2`,
             "Vrai ou faux : le mot-clé qui a le plus grand volume de recherche est toujours celui qui rapporte le plus de clients.",
@@ -772,6 +1151,7 @@ export const REFERENCEMENT_WEB_CH3: CurriculumChapter = {
             "• **Budget** : ce que l’on accepte de dépenser.\n" +
             "• **Landing page** : la page qui reçoit le clic.\n" +
             "• **Conversion** : l’action attendue (devis, inscription, achat).",
+          visualSchema: FIG.campagne,
           exercise: qcm(
             `${C3}_p5_q3`,
             "Dans une campagne SEA, comment s’appelle la page sur laquelle arrive l’internaute après avoir cliqué sur l’annonce ?",
@@ -791,6 +1171,7 @@ export const REFERENCEMENT_WEB_CH3: CurriculumChapter = {
             "• **CPC** (coût par clic) : coût divisé par le nombre de clics.\n" +
             "• **CPM** (coût pour mille impressions) : coût divisé par les impressions, multiplié par 1 000.\n" +
             "• **CPA** (coût par action) : coût divisé par le nombre d’actions obtenues (inscriptions, achats).",
+          visualSchema: FIG.couts,
           formula: {
             name: 'Les trois modèles',
             formula: '\\text{CPC} = \\dfrac{\\text{coût}}{\\text{clics}} \\qquad \\text{CPM} = \\dfrac{\\text{coût}}{\\text{impressions}} \\times 1\\,000 \\qquad \\text{CPA} = \\dfrac{\\text{coût}}{\\text{actions}}',
@@ -820,6 +1201,7 @@ export const REFERENCEMENT_WEB_CH3: CurriculumChapter = {
             "• **Horizon** : SEO long terme ; SEA court terme.\n" +
             "• **Durée** : SEO durable ; SEA s’arrête dès la fin du budget.\n" +
             "• **Apport** : SEO crédibilité ; SEA visibilité immédiate.",
+          visualSchema: FIG.seoSea,
           exercise: trou(
             `${C3}_p5_q5`,
             "Quand le budget d’une campagne SEA est épuisé, les annonces cessent d’être diffusées : la visibilité du SEA est donc ___ au budget.",
@@ -839,6 +1221,7 @@ export const REFERENCEMENT_WEB_CH3: CurriculumChapter = {
             "• **Le SEA teste vite** : en quelques semaines, il montre quels mots-clés apportent des conversions.\n" +
             "• **Le SEO installe dans la durée** : on écrit ensuite des contenus solides sur ces mots-clés rentables.\n" +
             "• **Résultat** : moins de dépenses publicitaires à long terme, sans perdre de visibilité au lancement.",
+          visualSchema: FIG.combiner,
           exercise: qcm(
             `${C3}_p5_q6`,
             "Une start-up lance son site demain et n’a encore aucune visibilité naturelle. Quelle combinaison est la plus logique ?",

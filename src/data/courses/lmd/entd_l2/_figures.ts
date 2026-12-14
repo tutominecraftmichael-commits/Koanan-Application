@@ -60,7 +60,8 @@ export interface PlanSpec {
   /** Lignes brisées fines (courbes échantillonnées : ellipses, hyperboles, trajectoires). */
   courbes?: { pts: P[]; color?: Couleur; dashed?: boolean; width?: number; label?: string; labelAt?: P }[];
   cercles?: { c: P; r: number; color?: Couleur; fill?: boolean; dashed?: boolean; label?: string; labelAt?: P }[];
-  points?: { at: P; label?: string; color?: Couleur; hollow?: boolean; dx?: number; dy?: number }[];
+  /** r : rayon en pixels (4,5 par défaut) ; un gros point sert de nœud dans un graphe. */
+  points?: { at: P; label?: string; color?: Couleur; hollow?: boolean; dx?: number; dy?: number; r?: number }[];
   textes?: { at: P; text: string; color?: Couleur; size?: number; bold?: boolean }[];
 }
 
@@ -163,7 +164,7 @@ export function plan(title: string, caption: string, s: PlanSpec): PointVisualSc
   // Points
   for (const p of s.points || []) {
     const c = p.color || 'slate';
-    out.push(`<circle cx="${n2(X(p.at[0]))}" cy="${n2(Y(p.at[1]))}" r="4.5" fill="${p.hollow ? '#FFFFFF' : INK[c]}" stroke="${INK[c]}" stroke-width="2"/>`);
+    out.push(`<circle cx="${n2(X(p.at[0]))}" cy="${n2(Y(p.at[1]))}" r="${p.r ?? 4.5}" fill="${p.hollow ? '#FFFFFF' : INK[c]}" stroke="${INK[c]}" stroke-width="2"/>`);
     if (p.label) out.push(label(X(p.at[0]) + (p.dx ?? 8), Y(p.at[1]) + (p.dy ?? -8), p.label, INK[c], 11, true, 'start'));
   }
   for (const t of s.textes || []) out.push(label(X(t.at[0]), Y(t.at[1]), t.text, INK[t.color || 'slate'], t.size ?? 11, t.bold ?? false));
@@ -407,6 +408,14 @@ export function echanges(
   });
   out.push('</svg>');
   return { type: 'geometry_svg', title, caption, svgContent: out.join('') };
+}
+
+/** Flèche de a vers b, raccourcie de da au départ et db à l'arrivée (pour ne pas entrer dans les nœuds). */
+export function lien(a: P, b: P, da = 0.8, db = 0.8): { a: P; b: P } {
+  const L = Math.hypot(b[0] - a[0], b[1] - a[1]);
+  const ux = (b[0] - a[0]) / L;
+  const uy = (b[1] - a[1]) / L;
+  return { a: [a[0] + ux * da, a[1] + uy * da], b: [b[0] - ux * db, b[1] - uy * db] };
 }
 
 /** Points d'une ellipse de centre (cx ; cy) et de demi-axes a (horizontal) et b (vertical). */

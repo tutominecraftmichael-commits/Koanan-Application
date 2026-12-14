@@ -1,5 +1,358 @@
 import type { CurriculumChapter } from '../../../../lib/curriculum/types';
 import { makePoint, qcm, relier, relierStep, trou, vraiFaux } from './_helpers';
+import { barres, chaines, droiteNum, echanges, emboites, entonnoir, etoile, frise, plan, processus, pyramide } from './_figures';
+
+// Schémas dessinés par le code : contenu de la carte, jamais les données de la question.
+type Pt = [number, number];
+const rect = (x1: number, y1: number, x2: number, y2: number): Pt[] => [[x1, y1], [x2, y1], [x2, y2], [x1, y2]];
+const FIG = {
+  risques: etoile(
+    'Cinq risques d’un site en JavaScript',
+    'Le moteur doit exécuter le script pour voir la page : tout ce qui n’existe qu’après exécution est fragile.',
+    'Site en\nJavaScript',
+    [
+      { label: 'Contenu absent\ndu HTML initial', color: 'orange' },
+      { label: 'Liens créés\naprès exécution', color: 'violet' },
+      { label: 'Métadonnées\ndynamiques', color: 'blue' },
+      { label: 'Rendu coûteux\nou retardé', color: 'slate' },
+      { label: 'Erreurs\nJavaScript', color: 'orange' },
+    ],
+    'orange',
+  ),
+  liens: chaines(
+    'Vrai lien ou faux lien ?',
+    'Les robots découvrent les pages en suivant les vrais liens.',
+    ['Élément', 'Nature', 'Pour le robot'],
+    [
+      ['balise a\navec href', 'vrai lien', 'il suit le lien'],
+      ['bouton qui change\nde page par script', 'faux lien', 'page mal\ndécouverte'],
+    ],
+    ['slate', 'blue', 'green'],
+  ),
+  rendu: echanges('Rendu côté client ou côté serveur', 'En CSR, le robot reçoit un HTML presque vide ; en SSR, il reçoit tout le contenu tout de suite.', [
+    { titre: 'CSR : le navigateur construit la page', gauche: 'Serveur', droite: 'Navigateur\nou robot', aller: 'HTML presque vide', couleurs: ['slate', 'orange'] },
+    { titre: 'SSR : le serveur construit la page', gauche: 'Serveur', droite: 'Navigateur\nou robot', aller: 'HTML complet', couleurs: ['slate', 'green'] },
+  ]),
+  statique: chaines(
+    'Deux modes statiques',
+    'Une PWA, qui se comporte comme une application, doit elle aussi rester lisible par les robots.',
+    ['Mode', 'Construction', 'Atout'],
+    [
+      ['SSG', 'une fois, à la\nmise en ligne', 'très rapide ;\ncontenus stables'],
+      ['ISR', 'reconstruit régulièrement\nou à la demande', 'rapide et\nrafraîchi'],
+    ],
+    ['slate', 'blue', 'green'],
+  ),
+  choixRendu: processus('Choisir le rendu selon la page', 'Le rôle de la page décide du mode de rendu.', {
+    direction: 'vertical',
+    steps: [
+      { label: 'Une page du site', kind: 'start', color: 'slate' },
+      { label: 'Doit-elle être référencée ?', kind: 'decision', color: 'blue', branchLabel: 'Non', branchTarget: 'espace privé après connexion : CSR possible' },
+      { label: 'Son contenu est-il stable ?', kind: 'decision', color: 'violet', branchLabel: 'Non', branchTarget: 'stock, prix : SSR ou ISR' },
+      { label: 'Article, page de service : SSG', kind: 'end', color: 'green' },
+    ],
+  }),
+  lcp: droiteNum('LCP : le chargement', 'Temps d’affichage du plus grand élément visible, en secondes : bon jusqu’à 2,5 s.', {
+    min: 0,
+    max: 5,
+    pas: 1,
+    intervalles: [
+      { from: 0, to: 2.5, color: 'green', label: 'bon' },
+      { from: 2.5, to: 5, color: 'orange', label: 'à corriger' },
+    ],
+    points: [{ x: 2.5, color: 'slate', below: '2,5 s' }],
+  }),
+  inp: droiteNum('INP : la réactivité', 'Délai entre une interaction et la mise à jour visible, en millisecondes : bon jusqu’à 200 ms.', {
+    min: 0,
+    max: 500,
+    pas: 100,
+    intervalles: [
+      { from: 0, to: 200, color: 'green', label: 'bon' },
+      { from: 200, to: 500, color: 'orange', label: 'à corriger' },
+    ],
+    points: [{ x: 200, color: 'slate', below: '200 ms' }],
+  }),
+  cls: droiteNum('CLS : la stabilité', 'Score sans unité des décalages inattendus de la mise en page : bon jusqu’à 0,1.', {
+    min: 0,
+    max: 0.3,
+    pas: 0.1,
+    intervalles: [
+      { from: 0, to: 0.1, color: 'green', label: 'bon' },
+      { from: 0.1, to: 0.3, color: 'orange', label: 'à corriger' },
+    ],
+    points: [{ x: 0.1, color: 'slate', below: '0,1' }],
+  }),
+  labo: chaines(
+    'Laboratoire ou terrain ?',
+    'Un bon score de laboratoire ne garantit pas une bonne expérience réelle.',
+    ['Source', 'Conditions', 'Usage'],
+    [
+      ['Laboratoire', 'simulées et contrôlées\n(Lighthouse)', 'diagnostiquer,\ntester une correction'],
+      ['Terrain', 'vrais utilisateurs,\ntéléphones et réseaux', 'juger l’expérience\nréelle'],
+    ],
+    ['slate', 'blue', 'green'],
+  ),
+  remedes: chaines(
+    'À chaque indicateur, ses remèdes',
+    'On corrige l’indicateur qui dépasse son seuil.',
+    ['Indicateur', 'Remèdes'],
+    [
+      ['LCP', 'images compressées, serveur rapide,\nCDN et mise en cache'],
+      ['INP', 'moins de JavaScript lourd,\nlongues tâches découpées'],
+      ['CLS', 'dimensions des images,\nplace réservée aux publicités'],
+    ],
+    ['slate', 'blue'],
+  ),
+  rapport: chaines(
+    'Lire un rapport : valeur, seuil, verdict',
+    'Exemple de la carte : seule la réactivité pose problème.',
+    ['Valeur mesurée', 'Seuil', 'Verdict'],
+    [
+      ['LCP = 2,1 s', 'bon jusqu’à 2,5 s', 'bon'],
+      ['INP = 340 ms', 'bon jusqu’à 200 ms', 'à corriger'],
+      ['CLS = 0,08', 'bon jusqu’à 0,1', 'bon'],
+    ],
+    ['slate', 'blue', 'green'],
+  ),
+  outils: etoile(
+    'Les cinq outils du référenceur',
+    'Chaque outil répond à une question différente.',
+    'Audit\nSEO',
+    [
+      { label: 'Search Console\nvisibilité Google', color: 'blue' },
+      { label: 'Analytics 4\ncomportement', color: 'green' },
+      { label: 'Google Ads,\nKeyword Planner', color: 'orange' },
+      { label: 'Screaming Frog\nexploration', color: 'violet' },
+      { label: 'Lighthouse,\nPageSpeed Insights', color: 'slate' },
+    ],
+  ),
+  ctr: entonnoir(
+    'Le taux de clics dans la Search Console',
+    'Exemple de la carte ; un CTR faible pour une bonne position signale souvent un title ou une description peu engageants.',
+    [{ label: '20 000 impressions' }, { label: '300 clics' }],
+    [{ apres: 0, text: 'CTR = 300 ÷ 20 000\n× 100 = 1,5 %' }],
+  ),
+  ga4: etoile(
+    'GA4 : tout est événement',
+    'Chaque action du visiteur est un événement, accompagné de paramètres.',
+    'Événements\nGA4',
+    [
+      { label: 'Vue de page', color: 'blue' },
+      { label: 'Clic', color: 'violet' },
+      { label: 'Défilement', color: 'orange' },
+      { label: 'Formulaire', color: 'green' },
+      { label: 'Achat', color: 'slate' },
+    ],
+    'green',
+  ),
+  engagee: processus('Quand une session est-elle engagée ?', 'Une seule des trois conditions suffit.', {
+    direction: 'vertical',
+    steps: [
+      { label: 'Une session', kind: 'start', color: 'slate' },
+      { label: 'Dure-t-elle plus de 10 secondes ?', kind: 'decision', color: 'blue', branchLabel: 'Oui', branchTarget: 'session engagée' },
+      { label: 'Compte-t-elle au moins deux pages vues ?', kind: 'decision', color: 'violet', branchLabel: 'Oui', branchTarget: 'session engagée' },
+      { label: 'Contient-elle une conversion ?', kind: 'decision', color: 'orange', branchLabel: 'Oui', branchTarget: 'session engagée' },
+      { label: 'Sinon : session non engagée', kind: 'end', color: 'slate' },
+    ],
+  }),
+  avantApres: plan('Avant le clic, après le clic', 'La Search Console voit ce qui se passe dans la recherche Google ; GA4 voit ce que font les visiteurs une fois sur le site.', {
+    xMin: 0,
+    xMax: 20,
+    yMin: 0,
+    yMax: 8,
+    pas: 0,
+    axes: false,
+    hauteur: 230,
+    zones: [
+      { pts: rect(0.5, 1.5, 9.3, 6.5), color: 'blue' },
+      { pts: rect(10.7, 1.5, 19.5, 6.5), color: 'green' },
+    ],
+    segments: [
+      { a: [0.5, 0.7], b: [19.5, 0.7], color: 'slate', arrow: true, width: 2 },
+      { a: [10, 0.3], b: [10, 7.0], color: 'orange', dashed: true, width: 2 },
+    ],
+    textes: [
+      { at: [10, 7.4], text: 'clic', color: 'orange', bold: true },
+      { at: [4.9, 5.6], text: 'Avant le clic', color: 'blue', bold: true },
+      { at: [4.9, 4.6], text: 'Search Console', color: 'blue', bold: true, size: 12 },
+      { at: [4.9, 3.6], text: 'impressions, positions,', color: 'blue' },
+      { at: [4.9, 2.8], text: 'indexation', color: 'blue' },
+      { at: [4.9, 1.95], text: 'recherche Google seulement', color: 'blue', size: 10 },
+      { at: [15.1, 5.6], text: 'Après le clic', color: 'green', bold: true },
+      { at: [15.1, 4.6], text: 'GA4', color: 'green', bold: true, size: 12 },
+      { at: [15.1, 3.6], text: 'comportement,', color: 'green' },
+      { at: [15.1, 2.8], text: 'conversions', color: 'green' },
+      { at: [15.1, 1.95], text: 'toutes les sources', color: 'green', size: 10 },
+    ],
+  }),
+  frog: etoile(
+    'Ce que relève Screaming Frog',
+    'Il parcourt le site comme un robot et liste toutes les URL trouvées.',
+    'Screaming\nFrog',
+    [
+      { label: 'Titres, descriptions,\ndirectives', color: 'blue' },
+      { label: 'Codes HTTP,\nredirections', color: 'orange' },
+      { label: 'Liens internes,\npages orphelines', color: 'violet' },
+      { label: 'Exports vers\nun tableur', color: 'green' },
+    ],
+    'violet',
+  ),
+  orphelines: plan('Repérer les pages orphelines', 'On croise les URL trouvées en suivant les liens avec celles du sitemap ou de GA4 : celles qui ne sont jamais atteintes par les liens sont orphelines.', {
+    xMin: 0,
+    xMax: 20,
+    yMin: 0,
+    yMax: 10,
+    pas: 0,
+    axes: false,
+    hauteur: 260,
+    cercles: [
+      { c: [7.5, 4.8], r: 3.9, color: 'blue', fill: true },
+      { c: [12.5, 4.8], r: 3.9, color: 'orange', fill: true },
+    ],
+    textes: [
+      { at: [6, 9.4], text: 'URL trouvées par les liens', color: 'blue', bold: true },
+      { at: [14.5, 9.4], text: 'URL du sitemap ou de GA4', color: 'orange', bold: true },
+      { at: [5.4, 4.6], text: 'reliées', color: 'blue' },
+      { at: [10, 4.6], text: 'les deux', size: 10 },
+      { at: [14.3, 5.0], text: 'orphelines', color: 'orange', bold: true, size: 12 },
+      { at: [14.3, 4.1], text: 'jamais atteintes', color: 'orange', size: 10 },
+    ],
+  }),
+  lighthouse: etoile(
+    'Les quatre catégories de Lighthouse',
+    'Chaque catégorie reçoit une note sur 100 ; ce sont des données de laboratoire, avec un diagnostic des ressources à améliorer.',
+    'Lighthouse\nnote sur 100',
+    [
+      { label: 'Performance', color: 'blue' },
+      { label: 'Accessibilité', color: 'violet' },
+      { label: 'SEO', color: 'green' },
+      { label: 'Bonnes pratiques', color: 'orange' },
+    ],
+    'slate',
+  ),
+  psi: pyramide('Ce que montre PageSpeed Insights', 'Service en ligne de Google : on voit à la fois le diagnostic et l’expérience réelle.', {
+    style: 'stack',
+    layers: [
+      { badge: '1', title: 'Analyse Lighthouse', subtitle: 'données de laboratoire : le diagnostic', color: 'blue' },
+      { badge: '2', title: 'Données de terrain', subtitle: 'vrais utilisateurs, si la page a assez de trafic', color: 'green' },
+    ],
+  }),
+  modeles: plan('Corriger un modèle de page', 'Toutes les pages d’un même modèle partagent les mêmes défauts : corriger le modèle les améliore toutes d’un coup, puis on mesure avant et après.', {
+    xMin: 0,
+    xMax: 20,
+    yMin: 0,
+    yMax: 10,
+    pas: 0,
+    axes: false,
+    hauteur: 250,
+    zones: [
+      { pts: rect(0.5, 3.8, 6, 6.2), color: 'violet' },
+      ...[10, 12, 14, 16, 18].flatMap((x) => [7.2, 4.5, 1.8].map((y) => ({ pts: rect(x - 0.6, y - 0.75, x + 0.6, y + 0.75), color: 'blue' as const }))),
+    ],
+    segments: [
+      { a: [6.1, 5.4], b: [9.1, 7.2], color: 'violet', arrow: true, width: 2 },
+      { a: [6.1, 5], b: [9.1, 4.5], color: 'violet', arrow: true, width: 2 },
+      { a: [6.1, 4.6], b: [9.1, 1.8], color: 'violet', arrow: true, width: 2 },
+    ],
+    textes: [
+      { at: [3.25, 5.2], text: 'Modèle', color: 'violet', bold: true },
+      { at: [3.25, 4.3], text: 'fiche produit', color: 'violet' },
+      { at: [14, 9.3], text: 'des centaines de fiches', color: 'blue', bold: true },
+    ],
+  }),
+  quelOutil: chaines(
+    'Une question, un outil',
+    'Chaque question du référenceur a son outil.',
+    ['Question', 'Outil'],
+    [
+      ['Ma page est-elle indexée ?', 'Search Console'],
+      ['Combien remplissent le formulaire ?', 'GA4'],
+      ['Quelles pages renvoient une 404 ?', 'Screaming Frog'],
+      ['Pourquoi ma page est-elle lente ?', 'Lighthouse ou PageSpeed Insights'],
+      ['Quels mots-clés viser en publicité ?', 'Keyword Planner'],
+    ],
+    ['slate', 'blue'],
+  ),
+  kpi: emboites('Métriques et KPI', 'Toute mesure est une métrique ; seule celle qui est liée à un objectif, avec une cible et une échéance, devient un KPI. Les métriques de vanité flattent sans servir l’objectif.', [
+    { label: 'Métriques', sub: 'sessions, pages vues, abonnés…', color: 'slate' },
+    { label: 'KPI', sub: 'liée à un objectif,\navec une cible et une échéance', color: 'green' },
+  ]),
+  conversion: entonnoir(
+    'Le taux de conversion',
+    'Exemple de la carte : la part des sessions qui aboutissent à l’action attendue.',
+    [{ label: '2 000 sessions' }, { label: '40 demandes de devis' }],
+    [{ apres: 0, text: 'taux = 40 ÷ 2 000\n× 100 = 2 %' }],
+  ),
+  roles: etoile(
+    'À qui sert le plan de marquage ?',
+    'On le rédige avant d’installer les outils, puis on le tient à jour à chaque évolution du site.',
+    'Plan de\nmarquage',
+    [
+      { label: 'Marketing\nce qu’il veut savoir', color: 'orange' },
+      { label: 'Développeurs\nce qu’ils installent', color: 'blue' },
+      { label: 'Analystes\nce qu’ils lisent', color: 'green' },
+    ],
+    'violet',
+  ),
+  marquage: processus('Les six rubriques d’un plan de marquage', 'De ce que l’on veut savoir jusqu’au test de chaque événement.', {
+    direction: 'vertical',
+    steps: [
+      { label: 'Objectifs', sublabel: 'ce que l’on veut savoir', kind: 'start', color: 'blue' },
+      { label: 'Événements', sublabel: 'formulaire, clic sur le téléphone, téléchargement', kind: 'process', color: 'blue' },
+      { label: 'Paramètres', sublabel: 'nom du formulaire, page, montant', kind: 'process', color: 'violet' },
+      { label: 'Nommage', sublabel: 'court, en minuscules, toujours identique', kind: 'process', color: 'violet' },
+      { label: 'Consentement', sublabel: 'ne mesurer que ce qui est accepté', kind: 'process', color: 'orange' },
+      { label: 'Recette', sublabel: 'tester chaque événement avant de l’utiliser', kind: 'end', color: 'green' },
+    ],
+  }),
+  nommage: chaines(
+    'Un nom unique par action',
+    'Exemple de la carte : trois noms pour la même action éclatent les rapports.',
+    ['Nommage', 'Dans les rapports'],
+    [
+      ['« Formulaire OK », « envoi form »,\n« FORM-SUBMIT »', 'trois lignes séparées,\ntotal faux'],
+      ['un seul nom en minuscules,\nnoté dans le plan', 'une seule ligne,\ntotal juste'],
+    ],
+    ['slate', 'blue'],
+  ),
+  attribution: frise('Premier clic et dernier clic', 'Exemple de parcours de la carte avant l’achat : chaque modèle donne tout le mérite à un seul point de contact.', [
+    { date: 'Réseau social', label: 'premier clic :\n100 % ici', color: 'violet' },
+    { date: 'Recherche', label: 'point de\ncontact', color: 'slate' },
+    { date: 'Email', label: 'point de\ncontact', color: 'slate' },
+    { date: 'Visite directe', label: 'dernier clic :\n100 % ici', color: 'orange' },
+  ]),
+  position: barres('Modèle basé sur la position (en milliers de FCFA)', 'Exemple de la carte : vente de 100 000 FCFA, quatre contacts. Avec le modèle linéaire, chacun recevrait 25 000 FCFA.', {
+    bars: [
+      { label: '1er contact', value: 40, color: 'violet', annotation: '40 (40 %)' },
+      { label: '2e contact', value: 10, color: 'slate', annotation: '10 (10 %)' },
+      { label: '3e contact', value: 10, color: 'slate', annotation: '10 (10 %)' },
+      { label: 'Dernier contact', value: 40, color: 'orange', annotation: '40 (40 %)' },
+    ],
+  }),
+  limites: etoile(
+    'Les limites de l’attribution',
+    'L’attribution reste imparfaite : elle montre des corrélations, pas des causes.',
+    'Attribution',
+    [
+      { label: 'Plusieurs\nappareils', color: 'blue' },
+      { label: 'Consentement,\nfin des cookies tiers', color: 'violet' },
+      { label: 'Influences\nhors ligne', color: 'orange' },
+      { label: 'Corrélation,\npas causalité', color: 'slate' },
+    ],
+    'slate',
+  ),
+  audit: processus('Mener un audit intégrateur', 'L’audit rassemble tout le cours ; les priorités se fixent selon l’impact et l’effort.', {
+    direction: 'vertical',
+    steps: [
+      { label: '1. Objectif et publics', kind: 'start', color: 'blue' },
+      { label: '2. Visibilité', sublabel: 'Search Console, SERP', kind: 'process', color: 'blue' },
+      { label: '3. Technique', sublabel: 'Screaming Frog, codes HTTP, rendu, Core Web Vitals', kind: 'process', color: 'violet' },
+      { label: '4. Contenu et intention', kind: 'process', color: 'violet' },
+      { label: '5. Mesure', sublabel: 'KPI, plan de marquage, consentement', kind: 'process', color: 'orange' },
+      { label: '6. Priorités', sublabel: 'impact et effort, documentation, avant / après', kind: 'end', color: 'green' },
+    ],
+  }),
+};
 
 const C4 = 'lmd_entd_l2_referencement_web_ch4';
 const C5 = 'lmd_entd_l2_referencement_web_ch5';
@@ -58,6 +411,7 @@ export const REFERENCEMENT_WEB_CH4: CurriculumChapter = {
             "• **Métadonnées dynamiques** (title, description, canonical modifiés par le script).\n" +
             "• **Rendu coûteux ou retardé** pour le moteur.\n" +
             "• **Erreurs JavaScript** qui bloquent la découvrabilité.",
+          visualSchema: FIG.risques,
           exercise: qcm(
             `${C4}_p1_q1`,
             "Quand on affiche le code source reçu d’une page, on ne voit qu’un conteneur vide et un fichier script, alors que la page affichée à l’écran est pleine de texte. Quel risque SEO cela montre-t-il ?",
@@ -82,6 +436,7 @@ export const REFERENCEMENT_WEB_CH4: CurriculumChapter = {
             "• **Vrai lien** : balise a avec un attribut href qui contient l’adresse.\n" +
             "• **Faux lien** : bouton ou zone cliquable qui change de page uniquement par JavaScript.\n" +
             "• **Conséquence** : les pages atteintes seulement par de faux liens restent mal découvertes.",
+          visualSchema: FIG.liens,
           exercise: vraiFaux(
             `${C4}_p1_q2`,
             "Vrai ou faux : un bouton qui change de page uniquement grâce à du JavaScript, sans balise a ni attribut href, est suivi par les robots aussi bien qu’un lien classique.",
@@ -99,6 +454,7 @@ export const REFERENCEMENT_WEB_CH4: CurriculumChapter = {
             "Deux façons de construire la page.\n" +
             "• **CSR** (Client-Side Rendering) : le navigateur reçoit un HTML presque vide et construit la page ; risqué pour le SEO.\n" +
             "• **SSR** (Server-Side Rendering) : le serveur construit le HTML complet à chaque demande ; le robot reçoit tout le contenu tout de suite.",
+          visualSchema: FIG.rendu,
           exercise: trou(
             `${C4}_p1_q3`,
             "Le mode de rendu dans lequel le serveur construit le HTML complet de la page à chaque demande s’appelle le ___.",
@@ -118,6 +474,7 @@ export const REFERENCEMENT_WEB_CH4: CurriculumChapter = {
             "• **SSG** (Static Site Generation) : pages construites une fois, à la mise en ligne, puis servies très vite ; idéal pour les contenus qui changent peu.\n" +
             "• **ISR** (Incremental Static Regeneration) : pages statiques reconstruites régulièrement ou à la demande ; vitesse du SSG et fraîcheur proche du SSR.\n" +
             "• **PWA** : site qui se comporte comme une application (installation, hors ligne), qui doit rester lisible par les robots.",
+          visualSchema: FIG.statique,
           exercise: qcm(
             `${C4}_p1_q4`,
             "Un site d’actualités veut des pages servies très vite, mais mises à jour toutes les dix minutes sans tout reconstruire. Quel mode de rendu convient le mieux ?",
@@ -137,6 +494,7 @@ export const REFERENCEMENT_WEB_CH4: CurriculumChapter = {
             "• **Page à référencer qui change souvent** (stock, prix) : SSR ou ISR.\n" +
             "• **Page à référencer stable** (article, page de service) : SSG.\n" +
             "• **Espace privé après connexion** (tableau de bord client) : CSR possible, car ces pages n’ont pas à être indexées.",
+          visualSchema: FIG.choixRendu,
           exercise: qcm(
             `${C4}_p1_q5`,
             "Pour quelle page le rendu côté client (CSR) pose-t-il le moins de problème de référencement ?",
@@ -226,6 +584,7 @@ export const REFERENCEMENT_WEB_CH4: CurriculumChapter = {
             "• **Élément mesuré** : grande image, vidéo d’en-tête ou bloc de texte principal.\n" +
             "• **Bon seuil** : inférieur ou égal à 2,5 secondes.\n" +
             "• **Causes d’un mauvais LCP** : images trop lourdes, serveur lent, scripts qui bloquent l’affichage.",
+          visualSchema: FIG.lcp,
           exercise: qcm(
             `${C4}_p2_q1`,
             "Sur une page d’accueil, la grande photo principale s’affiche en 4,1 secondes. Quel indicateur est concerné et est-il bon ?",
@@ -251,6 +610,7 @@ export const REFERENCEMENT_WEB_CH4: CurriculumChapter = {
             "• **Bon seuil** : inférieur ou égal à 200 millisecondes.\n" +
             "• **Historique** : l’INP a remplacé le FID en 2024.\n" +
             "• **Cause fréquente d’un mauvais INP** : trop de JavaScript exécuté en même temps.",
+          visualSchema: FIG.inp,
           exercise: trou(
             `${C4}_p2_q2`,
             "Un utilisateur appuie sur « Ajouter au panier » et la page ne réagit visiblement qu’après 600 ms : c’est l’indicateur ___ qui est mauvais.",
@@ -270,6 +630,7 @@ export const REFERENCEMENT_WEB_CH4: CurriculumChapter = {
             "• **Exemple** : on veut toucher un bouton, mais une publicité se charge au-dessus et le bouton descend.\n" +
             "• **Bon seuil** : inférieur ou égal à 0,1 (score sans unité).\n" +
             "• **Remède** : indiquer les dimensions des images et réserver la place des publicités et des bannières.",
+          visualSchema: FIG.cls,
           exercise: vraiFaux(
             `${C4}_p2_q3`,
             "Vrai ou faux : une page dont le CLS vaut 0,05 a une bonne stabilité visuelle.",
@@ -288,6 +649,7 @@ export const REFERENCEMENT_WEB_CH4: CurriculumChapter = {
             "• **Laboratoire** : environnement simulé et contrôlé (Lighthouse) ; utile pour diagnostiquer et tester une correction.\n" +
             "• **Terrain** : vrais utilisateurs, vrais téléphones, vrais réseaux (repris dans PageSpeed Insights et la Search Console).\n" +
             "• **Piège** : un bon score de laboratoire ne garantit pas une bonne expérience réelle, par exemple si les visiteurs ont des téléphones d’entrée de gamme et un réseau lent.",
+          visualSchema: FIG.labo,
           exercise: qcm(
             `${C4}_p2_q4`,
             "Un développeur obtient 98 sur 100 en performance dans Lighthouse sur son ordinateur puissant, mais les données de terrain de ses visiteurs sont mauvaises. Comment l’expliquer ?",
@@ -312,6 +674,7 @@ export const REFERENCEMENT_WEB_CH4: CurriculumChapter = {
             "• **LCP** : compresser les images, formats modernes, serveur rapide, CDN et mise en cache.\n" +
             "• **INP** : réduire et différer le JavaScript lourd, découper les longues tâches.\n" +
             "• **CLS** : indiquer les dimensions des images, réserver la place des publicités, éviter d’insérer du contenu au-dessus de ce qui est déjà affiché.",
+          visualSchema: FIG.remedes,
           exercise: qcm(
             `${C4}_p2_q5`,
             "Sur une page d’article, le texte saute vers le bas quand une bannière publicitaire apparaît en haut. Quelle correction est la plus adaptée ?",
@@ -337,6 +700,7 @@ export const REFERENCEMENT_WEB_CH4: CurriculumChapter = {
             "• **INP** : bon jusqu’à 200 ms.\n" +
             "• **CLS** : bon jusqu’à 0,1.\n" +
             "Exemple : LCP = 2,1 s (bon), INP = 340 ms (à corriger), CLS = 0,08 (bon) : seule la réactivité pose problème.",
+          visualSchema: FIG.rapport,
           exercise: qcm(
             `${C4}_p2_q6`,
             "Une page obtient sur le terrain : LCP = 2,9 s, INP = 120 ms, CLS = 0,02. Quel indicateur faut-il corriger en priorité ?",
@@ -423,6 +787,7 @@ export const REFERENCEMENT_WEB_CH5: CurriculumChapter = {
             "• **Google Ads et Keyword Planner** : publicité et idées de mots-clés.\n" +
             "• **Screaming Frog SEO Spider** : exploration technique du site.\n" +
             "• **Lighthouse et PageSpeed Insights** : performances et qualité des pages.",
+          visualSchema: FIG.outils,
           exercise: qcm(
             `${C5}_p1_q1`,
             "Quel outil permet de savoir combien de fois les pages d’un site ont été affichées dans les résultats de Google et sur quelles requêtes ?",
@@ -463,6 +828,7 @@ export const REFERENCEMENT_WEB_CH5: CurriculumChapter = {
             "• **Formule** : clics divisés par impressions, multiplié par 100.\n" +
             "• **Exemple** : 300 clics pour 20 000 impressions donnent 300 ÷ 20 000 × 100 = 1,5 %.\n" +
             "• **Lecture** : un CTR faible pour une bonne position signale souvent un title ou une description peu engageants.",
+          visualSchema: FIG.ctr,
           formula: { name: 'Taux de clics', formula: '\\text{CTR} = \\dfrac{\\text{clics}}{\\text{impressions}} \\times 100' },
           exercise: qcm(
             `${C5}_p1_q3`,
@@ -484,6 +850,7 @@ export const REFERENCEMENT_WEB_CH5: CurriculumChapter = {
             "• **Utilisateurs, sessions et engagement**.\n" +
             "• **Conversions et événements clés**.\n" +
             "• **Acquisition et parcours** : d’où viennent les visiteurs et ce qu’ils font.",
+          visualSchema: FIG.ga4,
           exercise: vraiFaux(
             `${C5}_p1_q4`,
             "Vrai ou faux : dans Google Analytics 4, les actions des visiteurs (vue de page, clic, envoi de formulaire) sont toutes enregistrées sous forme d’événements.",
@@ -502,6 +869,7 @@ export const REFERENCEMENT_WEB_CH5: CurriculumChapter = {
             "• **Session engagée** : dure plus de 10 secondes, ou compte au moins deux pages vues, ou contient une conversion.\n" +
             "• **Acquisition** : source des visiteurs (recherche organique, publicité, réseaux sociaux, accès direct, sites référents).\n" +
             "• **Consentement et gouvernance** : respecter le choix des visiteurs et limiter l’accès et la durée de conservation des données.",
+          visualSchema: FIG.engagee,
           exercise: qcm(
             `${C5}_p1_q5`,
             "Un visiteur arrive sur une page, la lit pendant 45 secondes puis quitte le site sans cliquer. Selon la définition de GA4, cette session est-elle engagée ?",
@@ -526,6 +894,7 @@ export const REFERENCEMENT_WEB_CH5: CurriculumChapter = {
             "• **Search Console** : avant le clic, uniquement pour la recherche Google (impressions, positions, indexation).\n" +
             "• **GA4** : après le clic, pour toutes les sources (comportement, conversions).\n" +
             "• **Piège** : chercher les positions dans GA4, ou le taux de conversion dans la Search Console.",
+          visualSchema: FIG.avantApres,
           exercise: trou(
             `${C5}_p1_q6`,
             "Pour connaître la position moyenne d’une page sur Google, on consulte la Search Console ; pour connaître ses conversions, on consulte ___.",
@@ -591,6 +960,7 @@ export const REFERENCEMENT_WEB_CH5: CurriculumChapter = {
             "• **Codes HTTP et redirections**.\n" +
             "• **Liens internes** et, selon la configuration, **pages orphelines**.\n" +
             "• **Exports** pour une analyse complémentaire dans un tableur.",
+          visualSchema: FIG.frog,
           exercise: qcm(
             `${C5}_p2_q1`,
             "Quel outil explore toutes les URL d’un site pour relever les pages en erreur 404, les titles en double et les chaînes de redirections ?",
@@ -610,6 +980,7 @@ export const REFERENCEMENT_WEB_CH5: CurriculumChapter = {
             "• **Méthode** : comparer les URL trouvées en suivant les liens avec celles du sitemap ou de GA4.\n" +
             "• **Résultat** : les URL présentes dans le sitemap ou GA4 mais jamais atteintes par les liens sont orphelines.\n" +
             "• **Action** : les relier depuis des pages proches, ou les supprimer si elles n’ont plus d’intérêt.",
+          visualSchema: FIG.orphelines,
           exercise: vraiFaux(
             `${C5}_p2_q2`,
             "Vrai ou faux : pour détecter les pages orphelines, Screaming Frog doit être relié à une autre source, comme le sitemap ou GA4, car en suivant seulement les liens il ne peut pas atteindre ces pages.",
@@ -628,6 +999,7 @@ export const REFERENCEMENT_WEB_CH5: CurriculumChapter = {
             "• **Performance**, **accessibilité**, **SEO**, **bonnes pratiques**.\n" +
             "• **Données de laboratoire** : mesure simulée et contrôlée.\n" +
             "• **Diagnostic** des ressources et opportunités (images à compresser, scripts à différer).",
+          visualSchema: FIG.lighthouse,
           exercise: trou(
             `${C5}_p2_q3`,
             "Lighthouse note une page en performance, accessibilité, SEO et bonnes ___.",
@@ -647,6 +1019,7 @@ export const REFERENCEMENT_WEB_CH5: CurriculumChapter = {
             "• **Il reprend l’analyse Lighthouse** (données de laboratoire).\n" +
             "• **Il peut ajouter des données de terrain** issues des vrais utilisateurs, si la page a assez de trafic.\n" +
             "• **Avantage** : voir à la fois le diagnostic et l’expérience réelle.",
+          visualSchema: FIG.psi,
           exercise: qcm(
             `${C5}_p2_q4`,
             "Quel avantage PageSpeed Insights apporte-t-il par rapport à un simple audit Lighthouse ?",
@@ -671,6 +1044,7 @@ export const REFERENCEMENT_WEB_CH5: CurriculumChapter = {
             "• **Par modèle de page** : accueil, catégorie, fiche produit, article ; toutes les pages d’un modèle partagent les mêmes défauts.\n" +
             "• **Dans le temps** : mesurer avant et après chaque correction pour prouver l’effet.\n" +
             "• **Exemple** : corriger le modèle « fiche produit » améliore d’un coup des centaines de pages.",
+          visualSchema: FIG.modeles,
           exercise: qcm(
             `${C5}_p2_q5`,
             "Une boutique de 3 000 fiches produits veut améliorer ses performances. Quelle démarche est la plus efficace ?",
@@ -697,6 +1071,7 @@ export const REFERENCEMENT_WEB_CH5: CurriculumChapter = {
             "• **« Quelles pages renvoient une erreur 404 ? »** : Screaming Frog.\n" +
             "• **« Pourquoi ma page est-elle lente ? »** : Lighthouse ou PageSpeed Insights.\n" +
             "• **« Quels mots-clés viser en publicité ? »** : Keyword Planner.",
+          visualSchema: FIG.quelOutil,
           exercise: qcm(
             `${C5}_p2_q6`,
             "Un responsable veut savoir pourquoi sa page d’accueil s’affiche lentement et quelles ressources la ralentissent. Quel outil choisir ?",
@@ -782,6 +1157,7 @@ export const REFERENCEMENT_WEB_CH6: CurriculumChapter = {
             "• **KPI** (indicateur clé de performance) : métrique liée à un objectif, avec une cible et une échéance.\n" +
             "• **Exemple** : « taux de conversion des demandes de devis à 3 % d’ici juin ».\n" +
             "• **Métrique de vanité** : flatteuse (abonnés, pages vues) mais sans lien direct avec l’objectif.",
+          visualSchema: FIG.kpi,
           exercise: qcm(
             `${C6}_p1_q1`,
             "Une entreprise veut augmenter ses ventes en ligne. Quel indicateur est le meilleur KPI ?",
@@ -805,6 +1181,7 @@ export const REFERENCEMENT_WEB_CH6: CurriculumChapter = {
             "Le taux de conversion mesure la part des sessions qui aboutissent à l’action attendue.\n" +
             "• **Formule** : conversions divisées par sessions, multiplié par 100.\n" +
             "• **Exemple** : 40 demandes de devis pour 2 000 sessions donnent 40 ÷ 2 000 × 100 = 2 %.",
+          visualSchema: FIG.conversion,
           formula: {
             name: 'Taux de conversion',
             formula: '\\text{taux de conversion} = \\dfrac{\\text{conversions}}{\\text{sessions}} \\times 100',
@@ -828,6 +1205,7 @@ export const REFERENCEMENT_WEB_CH6: CurriculumChapter = {
             "• **Pourquoi** : sans lui, les données sont incomplètes, incohérentes et inexploitables.\n" +
             "• **Qui l’utilise** : le marketing (ce qu’il veut savoir), les développeurs (ce qu’ils installent), les analystes (ce qu’ils lisent).\n" +
             "• **Quand** : avant la mise en place des outils, puis à chaque évolution du site.",
+          visualSchema: FIG.roles,
           exercise: vraiFaux(
             `${C6}_p1_q3`,
             "Vrai ou faux : le plan de marquage se rédige une fois les outils installés, pour décrire après coup ce qui a été mesuré.",
@@ -849,6 +1227,7 @@ export const REFERENCEMENT_WEB_CH6: CurriculumChapter = {
             "• **Nommage** : noms courts, en minuscules, toujours construits de la même façon.\n" +
             "• **Consentement** : ne mesurer que ce que le visiteur a accepté.\n" +
             "• **Recette** : tester chaque événement avant de l’utiliser.",
+          visualSchema: FIG.marquage,
           exercise: trou(
             `${C6}_p1_q4`,
             "Dans un plan de marquage, la phase qui consiste à tester que chaque événement remonte correctement avant d’analyser les données s’appelle la ___.",
@@ -868,6 +1247,7 @@ export const REFERENCEMENT_WEB_CH6: CurriculumChapter = {
             "• **Exemple de piège** : « Formulaire OK », « envoi form » et « FORM-SUBMIT » pour la même action, sur trois pages.\n" +
             "• **Conséquence** : trois lignes séparées dans les rapports, total faux.\n" +
             "• **Règle** : un nom unique par action, en minuscules, construit toujours de la même façon, et noté dans le plan.",
+          visualSchema: FIG.nommage,
           exercise: qcm(
             `${C6}_p1_q5`,
             "Sur un site, l’envoi du formulaire de contact porte trois noms différents selon les pages. Quelle conséquence pour l’analyse ?",
@@ -956,6 +1336,7 @@ export const REFERENCEMENT_WEB_CH6: CurriculumChapter = {
             "• **Attribution** : répartir le mérite de la conversion entre ces canaux.\n" +
             "• **Dernier clic** : 100 % au dernier canal avant l’achat.\n" +
             "• **Premier clic** : 100 % au canal qui a fait découvrir la marque.",
+          visualSchema: FIG.attribution,
           exercise: qcm(
             `${C6}_p2_q1`,
             "Une cliente découvre une marque par une vidéo sponsorisée, revient par une recherche Google, puis achète après avoir cliqué dans un email. Avec le modèle du dernier clic, quel canal reçoit tout le mérite ?",
@@ -975,6 +1356,7 @@ export const REFERENCEMENT_WEB_CH6: CurriculumChapter = {
             "• **Linéaire** : parts égales entre tous les points de contact (montant divisé par le nombre de contacts).\n" +
             "• **Basé sur la position** : 40 % au premier, 40 % au dernier, 20 % partagés entre ceux du milieu.\n" +
             "• **Exemple** : vente de 100 000 FCFA, quatre contacts ; position : 40 000, 10 000, 10 000, 40 000 ; linéaire : 25 000 chacun.",
+          visualSchema: FIG.position,
           exercise: qcm(
             `${C6}_p2_q2`,
             "Une vente de 50 000 FCFA arrive après trois contacts : réseau social, puis recherche Google, puis email. Avec le modèle basé sur la position (40 %, 20 %, 40 %), quel mérite reçoit la recherche Google ?",
@@ -1014,6 +1396,7 @@ export const REFERENCEMENT_WEB_CH6: CurriculumChapter = {
             "• **Consentement et fin des cookies tiers** : des trous dans les parcours.\n" +
             "• **Hors ligne** : bouche-à-oreille, affiche ou conseil d’un ami restent invisibles.\n" +
             "• **Corrélation, pas causalité** : un canal présent dans le parcours n’a pas forcément causé l’achat.",
+          visualSchema: FIG.limites,
           exercise: qcm(
             `${C6}_p2_q4`,
             "Un client voit une affiche dans la rue, puis tape directement l’adresse du site et achète. Que retiendra un outil d’attribution en ligne ?",
@@ -1041,6 +1424,7 @@ export const REFERENCEMENT_WEB_CH6: CurriculumChapter = {
             "• **4. Contenu** et intention de recherche.\n" +
             "• **5. Mesure** : KPI, plan de marquage, consentement.\n" +
             "• **6. Priorités** selon l’impact et l’effort, documentation, mesure avant et après.",
+          visualSchema: FIG.audit,
           exercise: qcm(
             `${C6}_p2_q5`,
             "Un audit trouve trois problèmes : 200 fiches produits non indexables (impact fort, correction rapide), un logo un peu flou (impact faible) et une refonte complète souhaitée (impact incertain, effort énorme). Par quoi commencer ?",
