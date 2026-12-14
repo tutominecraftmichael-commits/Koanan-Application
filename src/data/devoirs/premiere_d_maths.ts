@@ -14,6 +14,8 @@ const D5 = 'premiere_d_maths_numerique_l05_probabilite';
 const D6 = 'premiere_d_maths_numerique_l06_derivation';
 const D7 = 'premiere_d_maths_geometrie_l07_barycentre';
 const D8 = 'premiere_d_maths_numerique_l08_extension_limite';
+const D9 = 'premiere_d_maths_numerique_l09_etude_representation_fonction';
+const D10 = 'premiere_d_maths_geometrie_l10_angles_orientes';
 /** Texte brut : les « \ » du LaTeX s'écrivent une seule fois. */
 const r = String.raw;
 
@@ -1523,6 +1525,390 @@ export const DEVOIRS_1D: Record<string, DevoirExercise> = {
         ask: r`Que peut-on dire de la limite de $h$ en $+\infty$ ?`,
         steps: [r`$h$ est majorée par $x^2$, qui tend vers $+\infty$.`, r`Une majoration par une fonction qui tend vers $+\infty$ ne permet aucune conclusion.`],
         check: { options: [r`On ne peut rien conclure`, r`Elle vaut $+\infty$`, r`Elle vaut $-\infty$`, r`Elle vaut $0$`], correct: 0 },
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // 1re D — Leçon 9 : Étude et représentation graphique d’une fonction
+  // ===========================================================================
+  [`${D9}_p01`]: {
+    id: `${D9}_p01_devoir`,
+    statement: r`On considère $f(x)=\dfrac{5}{2+x^2}$ et $g(x)=x^4-3|x|+2$, définies sur $\mathbb{R}$, ainsi que $h(x)=\dfrac{x^2}{x+3}$. Une fonction $p$, paire et définie sur $\mathbb{R}$, vérifie $p(2)=7$.`,
+    questions: [
+      {
+        ask: r`La fonction $f$ est-elle paire ?`,
+        steps: [r`$D_f=\mathbb{R}$ est symétrique par rapport à $0$.`, r`$(-x)^2=x^2$ donne $f(-x)=\dfrac{5}{2+x^2}=f(x)$ : $f$ est paire.`],
+        check: { options: [r`Oui`, r`Non, elle est impaire`, r`Non, ni paire ni impaire`, r`On ne peut pas savoir`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $g(-x)$.`,
+        steps: [r`$(-x)^4=x^4$ et $|-x|=|x|$.`, r`$g(-x)=x^4-3|x|+2=g(x)$ : $g$ est paire.`],
+        check: { options: [r`$x^4-3|x|+2$`, r`$-x^4+3|x|-2$`, r`$x^4+3|x|+2$`, r`$-x^4-3|x|+2$`], correct: 0 },
+      },
+      {
+        ask: r`La fonction $h$ est-elle paire ?`,
+        steps: [r`$D_h=\mathbb{R}\setminus\{-3\}$ : $3\in D_h$ mais $-3\notin D_h$.`, r`$D_h$ n’est pas symétrique par rapport à $0$ : $h$ n’est ni paire ni impaire.`],
+        check: { options: [r`Non, ni paire ni impaire`, r`Oui`, r`Non, elle est impaire`, r`Oui, car $(-x)^2=x^2$`], correct: 0 },
+      },
+      {
+        ask: r`Que vaut $p(-2)$ ?`,
+        steps: [r`$p$ est paire : $p(-2)=p(2)$.`, r`$p(-2)=7$ ; sa courbe est symétrique par rapport à l’axe des ordonnées.`],
+        check: { options: [r`$7$`, r`$-7$`, r`$0$`, r`$\dfrac{1}{7}$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D9}_p02`]: {
+    id: `${D9}_p02_devoir`,
+    statement: r`On considère, sur $\mathbb{R}$, $f(x)=x^3-4x$, $g(x)=\dfrac{2x}{x^2+3}$ et $h(x)=x^3+1$. Une fonction $k$, impaire et définie sur $\mathbb{R}$, vérifie $k(3)=-5$.`,
+    questions: [
+      {
+        ask: r`Calcule $f(-x)$ et conclus.`,
+        steps: [r`$f(-x)=(-x)^3-4(-x)=-x^3+4x$.`, r`$-x^3+4x=-(x^3-4x)=-f(x)$ : $f$ est impaire.`],
+        check: { options: [r`$-f(x)$ : $f$ est impaire`, r`$f(x)$ : $f$ est paire`, r`$x^3+4x$ : ni paire ni impaire`, r`$-x^3-4x$ : ni paire ni impaire`], correct: 0 },
+      },
+      {
+        ask: r`La fonction $g$ est-elle impaire ?`,
+        steps: [r`$D_g=\mathbb{R}$ car $x^2+3>0$. $g(-x)=\dfrac{-2x}{x^2+3}$.`, r`$g(-x)=-g(x)$ : $g$ est impaire.`],
+        check: { options: [r`Oui`, r`Non, elle est paire`, r`Non, ni paire ni impaire`, r`Non, car $D_g$ n’est pas symétrique`], correct: 0 },
+      },
+      {
+        ask: r`La fonction $h$ est-elle impaire ?`,
+        steps: [r`$h(-x)=-x^3+1$, alors que $-h(x)=-x^3-1$.`, r`$h(-x)$ n’est ni $h(x)$ ni $-h(x)$ : $h$ n’est ni paire ni impaire.`],
+        check: { options: [r`Non, ni paire ni impaire`, r`Oui`, r`Non, elle est paire`, r`Oui, car $x^3$ est impaire`], correct: 0 },
+      },
+      {
+        ask: r`Que vaut $k(-3)$ ?`,
+        steps: [r`$k$ est impaire : $k(-3)=-k(3)$.`, r`$k(-3)=5$ ; sa courbe est symétrique par rapport à l’origine $O$.`],
+        check: { options: [r`$5$`, r`$-5$`, r`$0$`, r`$-\dfrac{1}{5}$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D9}_p03`]: {
+    id: `${D9}_p03_devoir`,
+    statement: r`On considère $f(x)=3(x+2)^2-1$, $u(x)=x^2+6x+4$ et $g(x)=(x+1)^3+2$ sur $\mathbb{R}$, ainsi que $q(x)=2+\dfrac{3}{x-1}$ sur $\mathbb{R}\setminus\{1\}$.`,
+    questions: [
+      {
+        ask: r`Pour montrer que la droite d’équation $x=-2$ est un axe de symétrie de la courbe de $f$, quelle égalité établit-on ?`,
+        steps: [r`Avec $a=-2$, on a $2a-x=-4-x$.`, r`On montre $f(-4-x)=f(x)$ : en effet $(-4-x+2)^2=(x+2)^2$.`],
+        check: { options: [r`$f(-4-x)=f(x)$`, r`$f(4-x)=f(x)$`, r`$f(-4-x)+f(x)=-2$`, r`$f(-x)=f(x)$`], correct: 0 },
+      },
+      {
+        ask: r`On pose $v(x)=u(x-3)$. Développe $v(x)$.`,
+        steps: [r`$v(x)=(x-3)^2+6(x-3)+4=x^2-6x+9+6x-18+4$.`, r`$v(x)=x^2-5$ est paire : la droite $x=-3$ est un axe de symétrie de la courbe de $u$.`],
+        check: { options: [r`$x^2-5$`, r`$x^2+5$`, r`$x^2-12x+31$`, r`$x^2-13$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $g(-2-x)+g(x)$.`,
+        steps: [r`$g(-2-x)=(-1-x)^3+2=-(x+1)^3+2$.`, r`La somme vaut $4=2\times 2$ : $A(-1 ; 2)$ est centre de symétrie.`],
+        check: { options: [r`$4$`, r`$2$`, r`$0$`, r`$2(x+1)^3+4$`], correct: 0 },
+      },
+      {
+        ask: r`Quel point est centre de symétrie de la courbe de $q$ ?`,
+        steps: [r`$q(2-x)+q(x)=2+\dfrac{3}{1-x}+2+\dfrac{3}{x-1}=4$.`, r`$4=2\times 2$ avec $a=1$ : le centre est $A(1 ; 2)$.`],
+        check: { options: [r`$A(1 ; 2)$`, r`$A(2 ; 1)$`, r`$A(1 ; 4)$`, r`$O(0 ; 0)$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D9}_p04`]: {
+    id: `${D9}_p04_devoir`,
+    statement: r`On considère $f(x)=\cos(3x)$, $g(x)=\sin\left(\dfrac{x}{2}+\dfrac{\pi}{3}\right)$ et $h(x)=\tan(2x)$. Une fonction $p$ définie sur $\mathbb{R}$ est périodique de période $5$ et vérifie $p(1)=3$.`,
+    questions: [
+      {
+        ask: r`Quelle est la période de $f$ ?`,
+        steps: [r`$f\left(x+\dfrac{2\pi}{3}\right)=\cos(3x+2\pi)$.`, r`Le cosinus est $2\pi$-périodique : la période est $\dfrac{2\pi}{3}$.`],
+        check: { options: [r`$\dfrac{2\pi}{3}$`, r`$6\pi$`, r`$2\pi$`, r`$\dfrac{\pi}{3}$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est la période de $g$ ?`,
+        steps: [r`$g(x+4\pi)=\sin\left(\dfrac{x}{2}+2\pi+\dfrac{\pi}{3}\right)$.`, r`Le sinus est $2\pi$-périodique : la période est $4\pi$.`],
+        check: { options: [r`$4\pi$`, r`$\pi$`, r`$2\pi$`, r`$\dfrac{2\pi}{3}$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est la période de $h$ ?`,
+        steps: [r`$h\left(x+\dfrac{\pi}{2}\right)=\tan(2x+\pi)$.`, r`La tangente est $\pi$-périodique : la période est $\dfrac{\pi}{2}$.`],
+        check: { options: [r`$\dfrac{\pi}{2}$`, r`$\pi$`, r`$2\pi$`, r`$4\pi$`], correct: 0 },
+      },
+      {
+        ask: r`Que vaut $p(16)$ ?`,
+        steps: [r`$16=1+3\times 5$ : $p(16)=p(1+3T)$.`, r`Tout multiple de la période est une période : $p(16)=p(1)=3$.`],
+        check: { options: [r`$3$`, r`$48$`, r`$15$`, r`On ne peut pas savoir`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D9}_p05`]: {
+    id: `${D9}_p05_devoir`,
+    statement: r`On considère $f(x)=\dfrac{x^2+2x-1}{x-3}$ sur $\mathbb{R}\setminus\{3\}$, et $g(x)=-4+\dfrac{1}{x^2}$ sur $\mathbb{R}^*$.`,
+    questions: [
+      {
+        ask: r`Détermine les réels $a$, $b$, $c$ tels que $f(x)=ax+b+\dfrac{c}{x-3}$.`,
+        steps: [r`Division euclidienne : $x^2+2x-1=(x-3)(x+5)+14$.`, r`Vérification : $(x-3)(x+5)=x^2+2x-15$, et $-15+14=-1$. Donc $a=1$, $b=5$, $c=14$.`],
+        check: { options: [r`$a=1$, $b=5$, $c=14$`, r`$a=1$, $b=-1$, $c=2$`, r`$a=1$, $b=2$, $c=-1$`, r`$a=1$, $b=5$, $c=-16$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle droite est asymptote oblique à la courbe de $f$, et en quels infinis ?`,
+        steps: [r`$f(x)-(x+5)=\dfrac{14}{x-3}$ tend vers $0$ en $+\infty$ et en $-\infty$.`, r`La droite $y=x+5$ est asymptote en $+\infty$ et en $-\infty$.`],
+        check: { options: [r`$y=x+5$, en $+\infty$ et en $-\infty$`, r`$y=x+5$, en $+\infty$ seulement`, r`$y=x-3$, en $+\infty$ et en $-\infty$`, r`$x=3$, en $+\infty$`], correct: 0 },
+      },
+      {
+        ask: r`Sur $]3 ; +\infty[$, la courbe de $f$ est-elle au-dessus ou au-dessous de cette droite ?`,
+        steps: [r`On étudie le signe de $f(x)-(x+5)=\dfrac{14}{x-3}$.`, r`Pour $x>3$, il est positif : la courbe est au-dessus de la droite.`],
+        check: { options: [r`Au-dessus`, r`Au-dessous`, r`Elles se coupent en $x=4$`, r`Elles sont confondues`], correct: 0 },
+      },
+      {
+        ask: r`La droite d’équation $y=-4$ est-elle une asymptote oblique à la courbe de $g$ ?`,
+        steps: [r`$g(x)-(-4)=\dfrac{1}{x^2}$ tend vers $0$ à l’infini.`, r`Mais le coefficient directeur est nul : c’est une asymptote horizontale, pas oblique.`],
+        check: { options: [r`Non, c’est une asymptote horizontale`, r`Oui, en $+\infty$ seulement`, r`Oui, en $+\infty$ et en $-\infty$`, r`Non, c’est une asymptote verticale`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D9}_p06`]: {
+    id: `${D9}_p06_devoir`,
+    statement: r`On étudie $f(x)=x^3-12x+3$ sur $\mathbb{R}$. Par ailleurs, le coût moyen de fabrication de $x$ objets est $C(x)=x-4+\dfrac{100}{x}$ pour $x\in[2 ; 40]$, avec $C^\prime(x)=\dfrac{(x-10)(x+10)}{x^2}$.`,
+    questions: [
+      {
+        ask: r`Calcule $f^\prime(x)$ et factorise-la.`,
+        steps: [r`$f^\prime(x)=3x^2-12$.`, r`$f^\prime(x)=3(x^2-4)=3(x-2)(x+2)$.`],
+        check: { options: [r`$3(x-2)(x+2)$`, r`$3(x-4)(x+4)$`, r`$3x^2-12x$`, r`$(x-2)(x+2)$`], correct: 0 },
+      },
+      {
+        ask: r`Sur quel intervalle $f$ est-elle décroissante ?`,
+        steps: [r`$3(x-2)(x+2)$ est négatif entre ses racines $-2$ et $2$.`, r`$f$ est décroissante sur $[-2 ; 2]$, croissante ailleurs.`],
+        check: { options: [r`$[-2 ; 2]$`, r`$]-\infty ; -2]$`, r`$[2 ; +\infty[$`, r`$[-4 ; 4]$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule le maximum local de $f$.`,
+        steps: [r`$f$ croît puis décroît en $-2$ : maximum local en $-2$.`, r`$f(-2)=-8+24+3=19$.`],
+        check: { options: [r`$19$`, r`$-13$`, r`$3$`, r`$-5$`], correct: 0 },
+      },
+      {
+        ask: r`Pour combien d’objets le coût moyen est-il minimal, et que vaut-il ?`,
+        steps: [r`Sur $[2 ; 40]$, $C^\prime$ est négative avant $10$ et positive après : minimum en $x=10$.`, r`$C(10)=10-4+\dfrac{100}{10}=16$.`],
+        check: { options: [r`$10$ objets, coût $16$`, r`$10$ objets, coût $6$`, r`$40$ objets, coût $38{,}5$`, r`$2$ objets, coût $48$`], correct: 0 },
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // 1re D — Leçon 10 : Angles orientés et trigonométrie
+  // ===========================================================================
+  [`${D10}_p01`]: {
+    id: `${D10}_p01_devoir`,
+    statement: r`On cherche des mesures principales d’angles orientés, c’est-à-dire des mesures dans $]-\pi ; \pi]$.`,
+    questions: [
+      {
+        ask: r`Un angle orienté a pour mesure principale $\dfrac{\pi}{5}$. Lequel de ces nombres est aussi une mesure de cet angle ?`,
+        steps: [r`Les mesures sont de la forme $\dfrac{\pi}{5}+2k\pi$.`, r`Avec $k=1$ : $\dfrac{\pi}{5}+\dfrac{10\pi}{5}=\dfrac{11\pi}{5}$.`],
+        check: { options: [r`$\dfrac{11\pi}{5}$`, r`$\dfrac{6\pi}{5}$`, r`$-\dfrac{\pi}{5}$`, r`$\dfrac{9\pi}{5}$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est la mesure principale de l’angle de mesure $-\dfrac{45\pi}{4}$ ?`,
+        steps: [r`On ajoute $12\pi=\dfrac{48\pi}{4}$ (soit $6\times 2\pi$).`, r`$-\dfrac{45\pi}{4}+\dfrac{48\pi}{4}=\dfrac{3\pi}{4}$, qui est dans $]-\pi ; \pi]$.`],
+        check: { options: [r`$\dfrac{3\pi}{4}$`, r`$-\dfrac{3\pi}{4}$`, r`$\dfrac{\pi}{4}$`, r`$-\dfrac{\pi}{4}$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est la mesure principale de l’angle de mesure $\dfrac{31\pi}{6}$ ?`,
+        steps: [r`On retire $6\pi=\dfrac{36\pi}{6}$ (soit $3\times 2\pi$).`, r`$\dfrac{31\pi}{6}-\dfrac{36\pi}{6}=-\dfrac{5\pi}{6}$, qui est dans $]-\pi ; \pi]$.`],
+        check: { options: [r`$-\dfrac{5\pi}{6}$`, r`$\dfrac{7\pi}{6}$`, r`$\dfrac{5\pi}{6}$`, r`$\dfrac{\pi}{6}$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est la mesure principale de l’angle de mesure $\dfrac{100\pi}{3}$ ?`,
+        steps: [r`$\dfrac{100}{3}\approx 33{,}3$ : on retire $34\pi=\dfrac{102\pi}{3}$ (soit $17\times 2\pi$).`, r`$\dfrac{100\pi}{3}-\dfrac{102\pi}{3}=-\dfrac{2\pi}{3}$.`],
+        check: { options: [r`$-\dfrac{2\pi}{3}$`, r`$\dfrac{\pi}{3}$`, r`$\dfrac{2\pi}{3}$`, r`$\dfrac{4\pi}{3}$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D10}_p02`]: {
+    id: `${D10}_p02_devoir`,
+    statement: r`$\vec{u}$, $\vec{v}$ et $\vec{w}$ sont trois vecteurs non nuls. $\dfrac{\pi}{5}$ est une mesure de $(\vec{u}, \vec{v})$, $\dfrac{\pi}{3}$ une mesure de $(\vec{v}, \vec{w})$.`,
+    questions: [
+      {
+        ask: r`Donne une mesure de $(\vec{u}, \vec{w})$.`,
+        steps: [r`Chasles : $(\vec{u}, \vec{w})=(\vec{u}, \vec{v})+(\vec{v}, \vec{w})$.`, r`$\dfrac{\pi}{5}+\dfrac{\pi}{3}=\dfrac{3\pi+5\pi}{15}=\dfrac{8\pi}{15}$.`],
+        check: { options: [r`$\dfrac{8\pi}{15}$`, r`$\dfrac{2\pi}{15}$`, r`$\dfrac{\pi}{8}$`, r`$\dfrac{2\pi}{8}$`], correct: 0 },
+      },
+      {
+        ask: r`Donne une mesure de $(\vec{v}, \vec{u})$.`,
+        steps: [r`$(\vec{v}, \vec{u})=-(\vec{u}, \vec{v})$.`, r`Une mesure est $-\dfrac{\pi}{5}$.`],
+        check: { options: [r`$-\dfrac{\pi}{5}$`, r`$\dfrac{\pi}{5}$`, r`$\dfrac{4\pi}{5}$`, r`$\pi-\dfrac{\pi}{5}$`], correct: 0 },
+      },
+      {
+        ask: r`Donne une mesure de $(3\vec{u}, \vec{v})$.`,
+        steps: [r`Un coefficient strictement positif ne change pas l’angle.`, r`$(3\vec{u}, \vec{v})=(\vec{u}, \vec{v})$ : une mesure est $\dfrac{\pi}{5}$.`],
+        check: { options: [r`$\dfrac{\pi}{5}$`, r`$\dfrac{3\pi}{5}$`, r`$\dfrac{6\pi}{5}$`, r`$-\dfrac{\pi}{5}$`], correct: 0 },
+      },
+      {
+        ask: r`Donne une mesure de $(-4\vec{u}, \vec{v})$.`,
+        steps: [r`Un coefficient négatif ajoute un angle plat : $(-4\vec{u}, \vec{v})=\hat{\pi}+(\vec{u}, \vec{v})$.`, r`$\pi+\dfrac{\pi}{5}=\dfrac{6\pi}{5}$.`],
+        check: { options: [r`$\dfrac{6\pi}{5}$`, r`$\dfrac{\pi}{5}$`, r`$-\dfrac{\pi}{5}$`, r`$\dfrac{4\pi}{5}$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D10}_p03`]: {
+    id: `${D10}_p03_devoir`,
+    statement: r`$\hat{\alpha}$ est un angle orienté de mesure $\dfrac{2\pi}{3}$. $(\mathcal{C})$ est un cercle de centre $O$ passant par deux points distincts $A$ et $B$, et $M$ est un point de $(\mathcal{C})$ distinct de $A$ et $B$. Enfin, $P$, $Q$, $R$, $S$ sont quatre points distincts, trois à trois non alignés.`,
+    questions: [
+      {
+        ask: r`Quelle est la mesure principale du double $2\hat{\alpha}$ ?`,
+        steps: [r`Une mesure du double est $2\times\dfrac{2\pi}{3}=\dfrac{4\pi}{3}$.`, r`$\dfrac{4\pi}{3}-2\pi=-\dfrac{2\pi}{3}$, dans $]-\pi ; \pi]$.`],
+        check: { options: [r`$-\dfrac{2\pi}{3}$`, r`$\dfrac{4\pi}{3}$`, r`$\dfrac{2\pi}{3}$`, r`$\dfrac{\pi}{3}$`], correct: 0 },
+      },
+      {
+        ask: r`Un angle $\hat{\beta}$ vérifie $2\hat{\beta}=2\times\dfrac{\hat{\pi}}{6}$. Quelles peuvent être ses mesures principales ?`,
+        steps: [r`$2\hat{\beta}=2\hat{\gamma}$ équivaut à $\hat{\beta}=\hat{\gamma}$ ou $\hat{\beta}=\hat{\gamma}+\hat{\pi}$.`, r`$\dfrac{\pi}{6}$ ou $\dfrac{\pi}{6}+\pi=\dfrac{7\pi}{6}$, de mesure principale $-\dfrac{5\pi}{6}$.`],
+        check: { options: [r`$\dfrac{\pi}{6}$ ou $-\dfrac{5\pi}{6}$`, r`$\dfrac{\pi}{6}$ seulement`, r`$\dfrac{\pi}{6}$ ou $-\dfrac{\pi}{6}$`, r`$\dfrac{\pi}{3}$ ou $-\dfrac{2\pi}{3}$`], correct: 0 },
+      },
+      {
+        ask: r`$\dfrac{3\pi}{10}$ est une mesure de $(\overrightarrow{MA}, \overrightarrow{MB})$. Donne une mesure de $(\overrightarrow{OA}, \overrightarrow{OB})$.`,
+        steps: [r`Pour $M$ sur le cercle : $2(\overrightarrow{MA}, \overrightarrow{MB})=(\overrightarrow{OA}, \overrightarrow{OB})$.`, r`$2\times\dfrac{3\pi}{10}=\dfrac{3\pi}{5}$.`],
+        check: { options: [r`$\dfrac{3\pi}{5}$`, r`$\dfrac{3\pi}{20}$`, r`$\dfrac{3\pi}{10}$`, r`$\dfrac{6\pi}{5}$`], correct: 0 },
+      },
+      {
+        ask: r`$\dfrac{\pi}{7}$ est une mesure de $(\overrightarrow{RP}, \overrightarrow{RQ})$ et $-\dfrac{6\pi}{7}$ une mesure de $(\overrightarrow{SP}, \overrightarrow{SQ})$. Les points $P$, $Q$, $R$, $S$ sont-ils cocycliques ?`,
+        steps: [r`Les doubles ont pour mesures $\dfrac{2\pi}{7}$ et $-\dfrac{12\pi}{7}=\dfrac{2\pi}{7}-2\pi$.`, r`$2(\overrightarrow{RP}, \overrightarrow{RQ})=2(\overrightarrow{SP}, \overrightarrow{SQ})$ : les points sont cocycliques.`],
+        check: { options: [r`Oui, les doubles des angles sont égaux`, r`Non, les angles sont différents`, r`Non, les angles sont opposés`, r`On ne peut pas savoir`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D10}_p04`]: {
+    id: `${D10}_p04_devoir`,
+    statement: r`On travaille sur le cercle trigonométrique. On sait que $\sin\dfrac{\pi}{3}=\dfrac{\sqrt{3}}{2}$ et $\cos\dfrac{\pi}{3}=\dfrac{1}{2}$. Un angle de mesure $\alpha$, avec $0<\alpha<\dfrac{\pi}{2}$, vérifie $\cos\alpha=\dfrac{4}{5}$.`,
+    questions: [
+      {
+        ask: r`Le point image de $\dfrac{\pi}{2}$ est $J(0 ; 1)$. Que valent $\cos\dfrac{\pi}{2}$ et $\sin\dfrac{\pi}{2}$ ?`,
+        steps: [r`Le cosinus est l’abscisse du point image, le sinus son ordonnée.`, r`$\cos\dfrac{\pi}{2}=0$ et $\sin\dfrac{\pi}{2}=1$.`],
+        check: { options: [r`$0$ et $1$`, r`$1$ et $0$`, r`$0$ et $0$`, r`$1$ et $1$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\tan\dfrac{\pi}{3}$.`,
+        steps: [r`$\tan\dfrac{\pi}{3}=\dfrac{\sin\frac{\pi}{3}}{\cos\frac{\pi}{3}}=\dfrac{\sqrt{3}}{2}\times\dfrac{2}{1}$.`, r`$\tan\dfrac{\pi}{3}=\sqrt{3}$.`],
+        check: { options: [r`$\sqrt{3}$`, r`$\dfrac{\sqrt{3}}{3}$`, r`$\dfrac{\sqrt{3}}{4}$`, r`$1$`], correct: 0 },
+      },
+      {
+        ask: r`Pour lequel de ces réels la tangente n’est-elle pas définie ?`,
+        steps: [r`La tangente n’existe pas pour $\dfrac{\pi}{2}+k\pi$, où le cosinus est nul.`, r`$\dfrac{3\pi}{2}=\dfrac{\pi}{2}+\pi$ : la tangente n’y est pas définie.`],
+        check: { options: [r`$\dfrac{3\pi}{2}$`, r`$\pi$`, r`$\dfrac{\pi}{4}$`, r`$0$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\tan\alpha$.`,
+        steps: [r`$\sin^2\alpha=1-\dfrac{16}{25}=\dfrac{9}{25}$ et $\sin\alpha>0$, donc $\sin\alpha=\dfrac{3}{5}$.`, r`$\tan\alpha=\dfrac{3/5}{4/5}=\dfrac{3}{4}$.`],
+        check: { options: [r`$\dfrac{3}{4}$`, r`$\dfrac{4}{3}$`, r`$\dfrac{3}{5}$`, r`$\dfrac{4}{5}$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D10}_p05`]: {
+    id: `${D10}_p05_devoir`,
+    statement: r`On utilise les valeurs remarquables : $\cos\dfrac{\pi}{3}=\dfrac{1}{2}$, $\sin\dfrac{\pi}{3}=\dfrac{\sqrt{3}}{2}$, $\cos\dfrac{\pi}{6}=\dfrac{\sqrt{3}}{2}$, $\sin\dfrac{\pi}{6}=\dfrac{1}{2}$, $\cos\dfrac{\pi}{4}=\sin\dfrac{\pi}{4}=\dfrac{\sqrt{2}}{2}$. Un réel $a$ vérifie $\sin a=\dfrac{1}{3}$.`,
+    questions: [
+      {
+        ask: r`Calcule $\cos\dfrac{2\pi}{3}$.`,
+        steps: [r`$\dfrac{2\pi}{3}=\pi-\dfrac{\pi}{3}$ et $\cos(\pi-x)=-\cos x$.`, r`$\cos\dfrac{2\pi}{3}=-\dfrac{1}{2}$.`],
+        check: { options: [r`$-\dfrac{1}{2}$`, r`$\dfrac{1}{2}$`, r`$-\dfrac{\sqrt{3}}{2}$`, r`$\dfrac{\sqrt{3}}{2}$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\sin\dfrac{7\pi}{6}$.`,
+        steps: [r`$\dfrac{7\pi}{6}=\pi+\dfrac{\pi}{6}$ et $\sin(\pi+x)=-\sin x$.`, r`$\sin\dfrac{7\pi}{6}=-\dfrac{1}{2}$.`],
+        check: { options: [r`$-\dfrac{1}{2}$`, r`$\dfrac{1}{2}$`, r`$-\dfrac{\sqrt{3}}{2}$`, r`$\dfrac{\sqrt{3}}{2}$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\cos\dfrac{\pi}{12}$ en écrivant $\dfrac{\pi}{12}=\dfrac{\pi}{3}-\dfrac{\pi}{4}$.`,
+        steps: [r`$\cos(a-b)=\cos a\cos b+\sin a\sin b=\dfrac{1}{2}\times\dfrac{\sqrt{2}}{2}+\dfrac{\sqrt{3}}{2}\times\dfrac{\sqrt{2}}{2}$.`, r`$\cos\dfrac{\pi}{12}=\dfrac{\sqrt{2}+\sqrt{6}}{4}$.`],
+        check: { options: [r`$\dfrac{\sqrt{2}+\sqrt{6}}{4}$`, r`$\dfrac{\sqrt{6}-\sqrt{2}}{4}$`, r`$\dfrac{1+\sqrt{3}}{2}$`, r`$\dfrac{\sqrt{2}}{4}$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\cos 2a$.`,
+        steps: [r`$\cos 2a=1-2\sin^2 a$.`, r`$1-2\times\dfrac{1}{9}=\dfrac{7}{9}$.`],
+        check: { options: [r`$\dfrac{7}{9}$`, r`$\dfrac{1}{9}$`, r`$\dfrac{2}{3}$`, r`$-\dfrac{7}{9}$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D10}_p06`]: {
+    id: `${D10}_p06_devoir`,
+    statement: r`Dans un repère orthonormé $(O, I, J)$, on étudie les fonctions sinus, cosinus et tangente, ainsi que $f(x)=\sin(3x+1)$ sur $\mathbb{R}$.`,
+    questions: [
+      {
+        ask: r`Le réel $\dfrac{3\pi}{2}$ appartient-il à l’ensemble de définition de la tangente ?`,
+        steps: [r`La tangente est définie sur $\mathbb{R}$ privé des $\dfrac{\pi}{2}+k\pi$, $k\in\mathbb{Z}$.`, r`$\dfrac{3\pi}{2}=\dfrac{\pi}{2}+\pi$ : il est exclu.`],
+        check: { options: [r`Non`, r`Oui`, r`Oui, et $\tan\dfrac{3\pi}{2}=0$`, r`Oui, et $\tan\dfrac{3\pi}{2}=-1$`], correct: 0 },
+      },
+      {
+        ask: r`On trace la courbe de la tangente sur $\left]-\dfrac{\pi}{2} ; \dfrac{\pi}{2}\right[$. Par quelles translations complète-t-on le tracé ?`,
+        steps: [r`La tangente est $\pi$-périodique.`, r`On utilise les vecteurs $\pi\overrightarrow{OI}$ et $-\pi\overrightarrow{OI}$.`],
+        check: { options: [r`$\pi\overrightarrow{OI}$ et $-\pi\overrightarrow{OI}$`, r`$2\pi\overrightarrow{OI}$ et $-2\pi\overrightarrow{OI}$`, r`$\pi\overrightarrow{OJ}$ et $-\pi\overrightarrow{OJ}$`, r`$\dfrac{\pi}{2}\overrightarrow{OI}$ seulement`], correct: 0 },
+      },
+      {
+        ask: r`La courbe de la fonction cosinus admet quel élément de symétrie ?`,
+        steps: [r`$\cos(-x)=\cos x$ : la fonction cosinus est paire.`, r`Sa courbe est symétrique par rapport à l’axe des ordonnées $(OJ)$.`],
+        check: { options: [r`L’axe $(OJ)$`, r`L’origine $O$`, r`L’axe $(OI)$`, r`Aucun`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est la période de $f$ ?`,
+        steps: [r`$f\left(x+\dfrac{2\pi}{3}\right)=\sin(3x+2\pi+1)$.`, r`Le sinus est $2\pi$-périodique : la période est $\dfrac{2\pi}{3}$.`],
+        check: { options: [r`$\dfrac{2\pi}{3}$`, r`$2\pi$`, r`$6\pi$`, r`$\dfrac{\pi}{3}$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D10}_p07`]: {
+    id: `${D10}_p07_devoir`,
+    statement: r`On résout dans $\mathbb{R}$ des équations trigonométriques ($k\in\mathbb{Z}$). On sait que $\sin\dfrac{\pi}{6}=\dfrac{1}{2}$, $\tan\dfrac{\pi}{3}=\sqrt{3}$ et $\cos\dfrac{\pi}{4}=\sin\dfrac{\pi}{4}=\dfrac{\sqrt{2}}{2}$.`,
+    questions: [
+      {
+        ask: r`Résous $\sin x=\dfrac{1}{2}$.`,
+        steps: [r`$\sin x=\sin\dfrac{\pi}{6}$ : $x=\dfrac{\pi}{6}+2k\pi$ ou $x=\pi-\dfrac{\pi}{6}+2k\pi$.`, r`$x=\dfrac{\pi}{6}+2k\pi$ ou $x=\dfrac{5\pi}{6}+2k\pi$.`],
+        check: { options: [r`$\dfrac{\pi}{6}+2k\pi$ ou $\dfrac{5\pi}{6}+2k\pi$`, r`$\dfrac{\pi}{6}+2k\pi$ ou $-\dfrac{\pi}{6}+2k\pi$`, r`$\dfrac{\pi}{6}+k\pi$`, r`$\dfrac{\pi}{3}+2k\pi$ ou $\dfrac{2\pi}{3}+2k\pi$`], correct: 0 },
+      },
+      {
+        ask: r`Résous $\tan x=\sqrt{3}$.`,
+        steps: [r`$\tan x=\tan\dfrac{\pi}{3}$.`, r`Une seule famille, de pas $\pi$ : $x=\dfrac{\pi}{3}+k\pi$.`],
+        check: { options: [r`$\dfrac{\pi}{3}+k\pi$`, r`$\dfrac{\pi}{3}+2k\pi$`, r`$\dfrac{\pi}{6}+k\pi$`, r`$\dfrac{\pi}{3}+2k\pi$ ou $-\dfrac{\pi}{3}+2k\pi$`], correct: 0 },
+      },
+      {
+        ask: r`Pour résoudre $\cos x+\sin x=1$, par quel nombre factorise-t-on le membre de gauche ?`,
+        steps: [r`Ici $a=1$ et $b=1$ : on factorise par $\sqrt{a^2+b^2}$.`, r`$\sqrt{1+1}=\sqrt{2}$, et $\cos x+\sin x=\sqrt{2}\cos\left(x-\dfrac{\pi}{4}\right)$.`],
+        check: { options: [r`$\sqrt{2}$`, r`$2$`, r`$1$`, r`$\dfrac{\sqrt{2}}{2}$`], correct: 0 },
+      },
+      {
+        ask: r`Donne les solutions de $\cos x+\sin x=1$.`,
+        steps: [r`$\cos\left(x-\dfrac{\pi}{4}\right)=\dfrac{1}{\sqrt{2}}=\cos\dfrac{\pi}{4}$, donc $x-\dfrac{\pi}{4}=\pm\dfrac{\pi}{4}+2k\pi$.`, r`$x=\dfrac{\pi}{2}+2k\pi$ ou $x=2k\pi$ (vérification : $\cos 0+\sin 0=1$).`],
+        check: { options: [r`$\dfrac{\pi}{2}+2k\pi$ ou $2k\pi$`, r`$\dfrac{\pi}{4}+2k\pi$`, r`$\dfrac{\pi}{4}+k\pi$`, r`$\pi+2k\pi$ ou $2k\pi$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D10}_p08`]: {
+    id: `${D10}_p08_devoir`,
+    statement: r`On résout des inéquations trigonométriques sur le cercle trigonométrique. On sait que $\cos\dfrac{\pi}{3}=\dfrac{1}{2}$ et $\sin\dfrac{\pi}{4}=\sin\dfrac{3\pi}{4}=\dfrac{\sqrt{2}}{2}$.`,
+    questions: [
+      {
+        ask: r`Dans $]-\pi ; \pi]$, quels points du cercle ont pour abscisse $\dfrac{1}{2}$ ?`,
+        steps: [r`$\cos x=\dfrac{1}{2}$ donne $x=\dfrac{\pi}{3}$ ou $x=-\dfrac{\pi}{3}$ dans $]-\pi ; \pi]$.`, r`Ce sont les images de $-\dfrac{\pi}{3}$ et de $\dfrac{\pi}{3}$.`],
+        check: { options: [r`Les images de $-\dfrac{\pi}{3}$ et $\dfrac{\pi}{3}$`, r`Les images de $\dfrac{\pi}{3}$ et $\dfrac{2\pi}{3}$`, r`Les images de $\dfrac{\pi}{6}$ et $\dfrac{5\pi}{6}$`, r`L’image de $\dfrac{\pi}{3}$ seulement`], correct: 0 },
+      },
+      {
+        ask: r`Résous $\cos x>\dfrac{1}{2}$ dans $]-\pi ; \pi]$.`,
+        steps: [r`Les points d’abscisse strictement supérieure à $\dfrac{1}{2}$ forment le petit arc autour de $I$.`, r`Bornes exclues : $S=\left]-\dfrac{\pi}{3} ; \dfrac{\pi}{3}\right[$.`],
+        check: { options: [r`$\left]-\dfrac{\pi}{3} ; \dfrac{\pi}{3}\right[$`, r`$\left[-\dfrac{\pi}{3} ; \dfrac{\pi}{3}\right]$`, r`$\left]\dfrac{\pi}{3} ; \pi\right]$`, r`$\left]-\pi ; -\dfrac{\pi}{3}\right[$`], correct: 0 },
+      },
+      {
+        ask: r`Le réel $\dfrac{\pi}{3}$ est-il solution de $\cos x>\dfrac{1}{2}$ ?`,
+        steps: [r`$\cos\dfrac{\pi}{3}=\dfrac{1}{2}$ exactement.`, r`L’inégalité est stricte : $\dfrac{\pi}{3}$ n’est pas solution.`],
+        check: { options: [r`Non`, r`Oui`, r`Oui, c’est une borne`, r`On ne peut pas savoir`], correct: 0 },
+      },
+      {
+        ask: r`Résous $\sin x\geq\dfrac{\sqrt{2}}{2}$ dans $[0 ; 2\pi]$.`,
+        steps: [r`Les points d’ordonnée $\dfrac{\sqrt{2}}{2}$ sont les images de $\dfrac{\pi}{4}$ et $\dfrac{3\pi}{4}$.`, r`Ordonnée supérieure ou égale, bornes incluses : $S=\left[\dfrac{\pi}{4} ; \dfrac{3\pi}{4}\right]$.`],
+        check: { options: [r`$\left[\dfrac{\pi}{4} ; \dfrac{3\pi}{4}\right]$`, r`$\left]\dfrac{\pi}{4} ; \dfrac{3\pi}{4}\right[$`, r`$\left[0 ; \dfrac{\pi}{4}\right]$`, r`$\left[\dfrac{3\pi}{4} ; 2\pi\right]$`], correct: 0 },
       },
     ],
   },
