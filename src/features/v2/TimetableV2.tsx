@@ -319,8 +319,9 @@ export const TimetableV2: React.FC<Props> = ({ userId, grade, subjects, classSlo
               ? { name: 'Blocs de 50 min', text: '50 min de travail, puis 10 min de pause (le chrono te le propose).' }
               : { name: 'Pomodoro', text: '25 min de travail, puis 5 min de pause (le chrono te le propose).' },
             ...(rhythmPlan ? [{ name: 'Créneau fixe (time blocking)', text: 'Chaque soir de semaine au même moment : c’est la séance KONAN du tableau.' }] : []),
-            { name: 'Rappel actif', text: 'À la fin de chaque mini-leçon, tu réponds de mémoire, sans regarder le cours.' },
-            { name: 'Révision espacée', text: 'Tes questions ratées reviennent quelques jours plus tard, au bon moment.' },
+            // Fondateur 2026-12-14 : dire ce qui se passe vraiment, simplement
+            { name: 'Tes erreurs reviennent', text: 'Une question ratée revient à la fin de la leçon, puis le lendemain dans « Révisions ».' },
+            { name: 'Révisions', text: 'Ce que tu as réussi revient 1, 3, 7, puis 14 jours plus tard, sans la fiche : c’est comme ça qu’on n’oublie pas avant le devoir.' },
             ...(canExplain ? [{ name: 'Méthode Feynman', text: 'Explique la leçon à KONÉ avec tes mots, à la fin.' }] : []),
           ].map((m) => (
             <li key={m.name} className="text-[13.5px] leading-snug text-slate-700 dark:text-slate-300">

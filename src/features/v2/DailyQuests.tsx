@@ -1,5 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { CalendarPlus, Check } from 'lucide-react';
+import { CalendarPlus, Check, RotateCcw } from 'lucide-react';
+import { REVISION_SIZE } from '../../lib/curriculum/dailyRevision';
+import { useRevisionCount } from './useRevisionCount';
 import type { BurnoutPlan, ClassSlot, Subject } from '../../types';
 import { RHYTHM_EVENT } from '../../lib/burnout/dailyRule';
 import type { CurriculumGradeLevel } from '../../lib/curriculum/types';
@@ -192,14 +194,14 @@ const EveningTime: React.FC<{ minutes: number; goal: number; phase: ReturnType<t
       {phase === 'practice' && (
         <>
           <p className="mt-2 text-[12.5px] leading-snug text-slate-600 dark:text-slate-400">
-            Mini-leçons faites. Il reste {left} min : entraîne-toi sur ce que tu as vu aujourd’hui et sur tes erreurs (pas de nouvelle leçon ce soir).
+            Mini-leçons faites. Il reste {left} min : révise ce que tu as déjà vu, tes erreurs d’abord (pas de nouvelle leçon ce soir).
           </p>
           <button
             type="button"
             onClick={() => { play(() => soundFX.playClick()); requestEvening({ kind: 'practice' }); }}
             className="mt-2 h-11 w-full rounded-lg bg-blue-600 text-[14.5px] font-semibold text-white hover:bg-blue-700 dark:bg-blue-600 dark:hover:bg-blue-500 cursor-pointer"
           >
-            S’entraîner · encore {left} min
+            Réviser · encore {left} min
           </button>
         </>
       )}
@@ -210,6 +212,33 @@ const EveningTime: React.FC<{ minutes: number; goal: number; phase: ReturnType<t
         <p className="mt-2 text-[12.5px] text-slate-600 dark:text-slate-400">Ton temps de ce soir est fait. Termine la mini-leçon en cours puis repose-toi : le reste du programme peut attendre demain.</p>
       )}
     </div>
+  );
+};
+
+/**
+ * « Révisions » (fondateur, 2026-12-14) : les questions déjà vues qui arrivent à leur date (ratées : le lendemain ;
+ * réussies : 1, 3, 7, 14, 30 jours plus tard). Rien si aucune n'est due. Même série que la tuile de Mes matières.
+ */
+const RevisionRow: React.FC<{ userId: string; grade: CurriculumGradeLevel | null; refreshKey: unknown }> = ({ userId, grade, refreshKey }) => {
+  const { cards } = useSubjectCards(userId, grade);
+  const subjectIds = useMemo(() => [...new Set((cards || []).map((c) => c.subjectId))], [cards]);
+  const count = useRevisionCount(userId, grade, subjectIds, refreshKey);
+  if (!count) return null;
+  return (
+    <button
+      type="button"
+      onClick={() => { play(() => soundFX.playClick()); requestEvening({ kind: 'practice' }); }}
+      className="flex w-full items-center gap-3 border-t border-slate-100 py-3 text-left dark:border-slate-800 cursor-pointer"
+    >
+      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-rose-100 text-rose-600 dark:bg-rose-500/15 dark:text-rose-300" aria-hidden="true">
+        <RotateCcw className="h-5 w-5" />
+      </span>
+      <span className="min-w-0 flex-1">
+        <span className="block text-[14.5px] font-semibold text-slate-900 dark:text-white">Révisions : {Math.min(count, REVISION_SIZE)} question{Math.min(count, REVISION_SIZE) > 1 ? 's' : ''}</span>
+        <span className="block text-[12.5px] text-slate-600 dark:text-slate-400">Déjà vues, à revoir aujourd’hui pour ne pas les oublier</span>
+      </span>
+      <span className="shrink-0 rounded-full bg-blue-600 px-3.5 py-1.5 text-[13px] font-bold" style={{ color: '#FFFFFF' }}>Réviser</span>
+    </button>
   );
 };
 
@@ -234,6 +263,7 @@ export const DailyQuestsCard: React.FC<TimetableProps & { onImportSchedule?: () 
       <ul className="divide-y divide-slate-100 dark:divide-slate-800">
         {quests.map((q) => <QuestRow key={q.id} quest={q} onOpen={q.homework ? openHomework : undefined} />)}
       </ul>
+      {phase !== 'practice' && <RevisionRow userId={props.userId} grade={props.grade} refreshKey={quests} />}
       {goal && <EveningTime minutes={minutes} goal={goal} phase={phase} />}
       {noTimetable && props.onImportSchedule && (
         <button

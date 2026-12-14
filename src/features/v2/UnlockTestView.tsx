@@ -15,10 +15,10 @@ interface Props {
   /** Test réussi : ouvrir le chapitre (score et durée pour le serveur). */
   onPassed?: (result: { correct: number; total: number; seconds: number }) => void;
   /**
-   * « practice » : entraînement d'un devoir ; « errors » : « Mes erreurs » (rien à débloquer, pas d'XP) ;
-   * « evening » : entraînement du soir, quand les mini-leçons prévues sont finies avant la fin du temps.
+   * « practice » : entraînement d'un devoir ; « revision » : « Révisions » (questions déjà vues arrivées à leur
+   * date, rien à débloquer, pas d'XP — remplace « Mes erreurs » et l'entraînement du soir, 2026-12-14).
    */
-  variant?: 'unlock' | 'practice' | 'errors' | 'evening';
+  variant?: 'unlock' | 'practice' | 'revision';
   /** Matière (clé de carte) : le temps passé compte dans ses statistiques. */
   subjectKey?: string;
   /** « Mes erreurs » : matière et chapitre de chaque question (« Maths · Chapitre 3 »). */
@@ -33,8 +33,7 @@ interface Props {
  * KONAN sérieux (2026-12-12) : un seul bleu (la couleur de matière `color` n'est plus utilisée), sans mascotte.
  */
 export const UnlockTestView: React.FC<Props> = ({ test, onClose, onPassed, variant = 'unlock', subjectKey, questionLabels, onAnswer }) => {
-  const evening = variant === 'evening';
-  const errors = variant === 'errors' || evening;
+  const errors = variant === 'revision';
   const practice = variant === 'practice' || errors;
   const [phase, setPhase] = useState<'intro' | 'quiz' | 'result'>('intro');
   const [idx, setIdx] = useState(0);
@@ -95,7 +94,7 @@ export const UnlockTestView: React.FC<Props> = ({ test, onClose, onPassed, varia
       : `les chapitres ${nums.slice(0, -1).join(', ')} et ${nums[nums.length - 1]}`;
 
   return createPortal(
-    <div className="fixed inset-0 z-[90] flex flex-col bg-white dark:bg-[#0B1120]" role="dialog" aria-modal="true" aria-label={evening ? 'Entraînement du soir' : errors ? 'Mes erreurs' : practice ? 'Entraînement du devoir' : `Test pour débloquer le chapitre ${test.targetNumber}`}>
+    <div className="fixed inset-0 z-[90] flex flex-col bg-white dark:bg-[#0B1120]" role="dialog" aria-modal="true" aria-label={errors ? 'Révisions' : practice ? 'Entraînement du devoir' : `Test pour débloquer le chapitre ${test.targetNumber}`}>
       {/* Barre du haut : quitter + progression */}
       <div className="flex items-center gap-3 px-4 pt-[max(0.75rem,env(safe-area-inset-top))] pb-3">
         <button type="button" onClick={requestClose} aria-label="Quitter le test" className="flex h-10 w-10 items-center justify-center rounded-lg text-slate-600 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800 cursor-pointer">
@@ -116,29 +115,27 @@ export const UnlockTestView: React.FC<Props> = ({ test, onClose, onPassed, varia
             <div className="pt-4">
               <p className="flex items-center gap-1.5 text-[12px] font-semibold uppercase tracking-[0.06em] text-slate-600 dark:text-slate-400">
                 {practice ? <ClipboardList className="h-4 w-4" aria-hidden="true" /> : <Lock className="h-4 w-4" aria-hidden="true" />}
-                {errors ? 'Entraînement' : practice ? 'Devoir' : 'Test de déblocage'}
+                {errors ? 'Déjà vu' : practice ? 'Devoir' : 'Test de déblocage'}
               </p>
               <h1 className="mt-2 text-[22px] font-bold text-slate-900 dark:text-white">
-                {evening ? 'Entraînement du soir' : errors ? 'Mes erreurs' : practice ? `Entraînement · ${test.targetTitle}` : `Débloquer le chapitre ${test.targetNumber}`}
+                {errors ? 'Révisions' : practice ? `Entraînement · ${test.targetTitle}` : `Débloquer le chapitre ${test.targetNumber}`}
               </h1>
               {!practice && <p className="mt-1 text-[15px] font-medium text-slate-800 dark:text-slate-200"><MathRenderer text={test.targetTitle} /></p>}
               <p className="mt-4 text-[14px] leading-relaxed text-slate-700 dark:text-slate-300">
-                {evening
-                  ? <>{total} question{total > 1 ? 's' : ''} sur ce que tu as vu aujourd’hui et sur tes erreurs, sans la fiche sous les yeux. Pas de nouvelle leçon : tu consolides. Ce temps compte dans ta soirée de travail.</>
-                  : errors
-                  ? <>{total} question{total > 1 ? 's' : ''} où tu t’es trompé, au hasard dans tes matières. Réponds juste : la question sort de ta liste d’erreurs.</>
+                {errors
+                  ? <>{total} question{total > 1 ? 's' : ''} de tes leçons, sans la fiche sous les yeux : tes erreurs d’abord, puis ce qu’il est temps de revoir pour ne pas l’oublier. Ce temps compte dans ta soirée de travail.</>
                   : practice
                   ? <>{total} questions comme au devoir, sur {coveredText}. Vise au moins <strong className="text-slate-900 dark:text-white">{test.passMark}</strong> bonnes réponses ({Math.round((test.passMark / total) * 100)} %).</>
                   : <>{total} questions sur {coveredText}. Réussis-en au moins <strong className="text-slate-900 dark:text-white">{test.passMark}</strong> ({Math.round((test.passMark / total) * 100)} %) pour l’ouvrir.</>}
               </p>
-              <ul className="mt-4 divide-y divide-slate-100 rounded-lg border border-slate-200 dark:divide-slate-800 dark:border-slate-800">
+              {test.covered.length > 0 && <ul className="mt-4 divide-y divide-slate-100 rounded-lg border border-slate-200 dark:divide-slate-800 dark:border-slate-800">
                 {test.covered.map((c) => (
                   <li key={c.number} className="flex gap-2 px-3.5 py-2.5 text-[14px] text-slate-800 dark:text-slate-200">
                     <span className="tabular-nums text-slate-500 dark:text-slate-400">{c.number}.</span>
                     <span className="min-w-0"><MathRenderer text={c.title} /></span>
                   </li>
                 ))}
-              </ul>
+              </ul>}
             </div>
           )}
 
@@ -189,26 +186,16 @@ export const UnlockTestView: React.FC<Props> = ({ test, onClose, onPassed, varia
             <div className="pt-8 text-center">
               <p className="text-[12px] font-semibold uppercase tracking-[0.06em] text-slate-600 dark:text-slate-400">Résultat</p>
               <p className="mt-2 text-[40px] font-bold tabular-nums leading-none text-slate-900 dark:text-white">{correct}<span className="text-[22px] text-slate-500 dark:text-slate-400"> / {total}</span></p>
-              {evening ? (
+              {errors ? (
                 <>
                   <h2 className={`mt-3 text-[20px] font-bold ${correct === total ? 'text-emerald-700 dark:text-emerald-300' : 'text-slate-900 dark:text-white'}`}>
                     {correct === total ? 'Tout juste' : `${total - correct} question${total - correct > 1 ? 's' : ''} à revoir`}
                   </h2>
+                  {/* Expliqué simplement, sans nom de méthode (fondateur 2026-12-14) */}
                   <p className="mx-auto mt-1 max-w-sm text-[13.5px] text-slate-600 dark:text-slate-400">
                     {correct === total
-                      ? 'Ce que tu as vu aujourd’hui tient bien. Il te reste du temps ? Refais un tour depuis ton programme du jour.'
-                      : 'Les questions ratées reviennent dans « Mes erreurs ». Il te reste du temps ? Refais un tour depuis ton programme du jour.'}
-                  </p>
-                </>
-              ) : errors ? (
-                <>
-                  <h2 className={`mt-3 text-[20px] font-bold ${passed ? 'text-emerald-700 dark:text-emerald-300' : 'text-slate-900 dark:text-white'}`}>
-                    {correct === total ? 'Toutes corrigées' : correct > 0 ? `${correct} erreur${correct > 1 ? 's' : ''} rattrapée${correct > 1 ? 's' : ''}` : 'Aucune erreur rattrapée'}
-                  </h2>
-                  <p className="mx-auto mt-1 max-w-sm text-[13.5px] text-slate-600 dark:text-slate-400">
-                    {correct === total
-                      ? 'Tes réponses justes sortent de ta liste d’erreurs.'
-                      : 'Les questions encore ratées restent dans ta liste : tu les reverras à ton prochain entraînement.'}
+                      ? 'Bien retenu. Ces questions reviendront dans quelques jours, pour vérifier que tu t’en souviens toujours.'
+                      : 'Les questions ratées reviennent demain. Celles que tu as réussies reviendront dans quelques jours.'}
                   </p>
                 </>
               ) : practice ? (
@@ -277,7 +264,7 @@ export const UnlockTestView: React.FC<Props> = ({ test, onClose, onPassed, varia
             <div className="space-y-1">
               <h3 id="unlock-quit" className="text-[18px] font-bold text-slate-900 dark:text-white">Quitter le test ?</h3>
               <p className="text-[14px] text-slate-700 dark:text-slate-300">
-                {errors ? 'Tes réponses déjà données sont gardées. Tu pourras reprendre plus tard.' : practice ? 'Tu pourras refaire l’entraînement plus tard.' : 'Le chapitre restera verrouillé. Tu pourras retenter le test plus tard.'}
+                {errors ? 'Tes réponses déjà données sont gardées. Le reste t’attendra dans « Révisions ».' : practice ? 'Tu pourras refaire l’entraînement plus tard.' : 'Le chapitre restera verrouillé. Tu pourras retenter le test plus tard.'}
               </p>
             </div>
             <div className="grid gap-2">

@@ -145,11 +145,11 @@ export const DISPLAY_PLANS: DisplayPlan[] = [
       { title: 'Ton emploi du temps importé', detail: 'PDF, photo ou texte : 3 imports.' },
       { title: 'Ton planning de révision', detail: 'Créé pour ta classe, avec tes matières et coefficients.' },
       { title: 'Cours guidés du programme officiel', detail: 'De la Seconde à la Terminale : mini-leçons, QCM et rattrapage de tes erreurs.' },
-      { title: 'KONAN retient tes erreurs', detail: 'Il te les repose au bon moment (révision espacée).' },
+      { title: 'KONAN retient tes erreurs', detail: 'Il te les repose au bon moment, dans « Révisions ».' },
       { title: 'Notifications avant chaque séance', detail: 'Un seul bouton à toucher : « Activer les notifications ».' },
       { title: 'Ligue de la semaine', detail: 'Gagne des XP et affronte 30 élèves, de Bronze à Perle.' },
       { title: 'Séries d’exercices', detail: 'Avec 25 ⚡ d’énergie (−5 ⚡ par série, l’énergie se recharge).' },
-      { title: '1 méthode à la fois', detail: 'Pomodoro, Rappel actif ou Règle des 2 minutes.' },
+      { title: 'Un rythme de travail réglé pour toi', detail: 'Des pauses au bon moment, rien à choisir.' },
     ],
   },
   {

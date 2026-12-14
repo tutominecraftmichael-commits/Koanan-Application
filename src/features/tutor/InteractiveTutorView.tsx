@@ -114,7 +114,6 @@ type LessonPhase =
   | 'feynman' // Feynman : « Explique-le simplement » (oral ou écrit) après la mini-leçon
   | 'time_up' // Pomodoro : temps de travail écoulé → pause, puis matière suivante
   | 'warmup' // Révision du jour : questions dues (révision espacée), de mémoire, avant la leçon
-  | 'recall' // Rappel actif : 3 questions de la mini-leçon, de mémoire, fiche cachée
   | 'intro' // Écran d'introduction animé de la mini-leçon (Présentation, Enjeu Bac/BEPC, Objectifs)
   | 'story' // Histoire-Géo (toutes classes) : récit oral d'abord, puis questions seules sans paragraphes
   | 'learning' // Défilement continu : Cours progressif + Test de compréhension immédiat
@@ -475,9 +474,6 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   // Révision espacée : questions « à revoir aujourd'hui » posées avant la leçon
   const [warmupItems, setWarmupItems] = useState<WarmupItem[]>([]);
   const [warmupIndex, setWarmupIndex] = useState<number>(0);
-  // Rappel actif : étapes de la mini-leçon reposées de mémoire à la fin
-  const [recallSteps, setRecallSteps] = useState<number[]>([]);
-  const [recallIndex, setRecallIndex] = useState<number>(0);
   // Pomodoro : secondes de vrai travail (le chrono s'arrête si l'élève quitte l'appli ou ne fait plus rien)
   const [workSeconds, setWorkSeconds] = useState<number>(0);
   // Le compte à rebours ne démarre qu'au clic sur « Commencer la leçon » (pas pendant l'accueil ni la révision du jour)
@@ -733,21 +729,14 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
     if (phase === 'catchup') {
       return catchupQueue[currentCatchupQueueIndex] ?? 0;
     }
-    if (phase === 'recall') return recallSteps[recallIndex] ?? 0;
     if (phase === 'warmup') return warmupItem?.stepIndex ?? 0;
     return exerciseIndex;
-  }, [phase, exerciseIndex, catchupQueue, currentCatchupQueueIndex, recallSteps, recallIndex, warmupItem]);
+  }, [phase, exerciseIndex, catchupQueue, currentCatchupQueueIndex, warmupItem]);
 
   // Exercice de compréhension associé à l'étape active
   const activeExercise: InteractiveExercise | undefined = useMemo(() => {
     if (phase === 'warmup') {
       return warmupItem ? shuffleExerciseOptions(warmupItem.exercise) : undefined;
-    }
-    if (phase === 'recall') {
-      // Même question, mais propositions dans un autre ordre (on ne retient pas la position, on retient la notion)
-      const exercise = pointExercises[activeStepIndex];
-      if (!exercise) return undefined;
-      return { ...shuffleExerciseOptions({ ...exercise, id: `${exercise.id}::rappel` }), id: exercise.id };
     }
     if (phase === 'learning' || phase === 'catchup') {
       const exercise = pointExercises[activeStepIndex];
@@ -773,20 +762,21 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
 
   /**
    * Question posée DE MÉMOIRE (fiche cachée tant que l'élève n'a pas répondu ; montrée en cas d'erreur) :
-   * révision du jour, rappel de fin de mini-leçon, et en Rappel actif : rattrapage et mini-leçons déjà vues.
+   * révision du jour, questions ratées qui reviennent en fin de leçon, et leçons déjà vues.
+   * (2026-12-14 : plus de « rappel de fin » de 3 questions après le rattrapage : une question ratée revenait 3 fois.)
    */
-  const retrievalMode = phase === 'warmup' || phase === 'recall'
+  const retrievalMode = phase === 'warmup'
     || (isActiveRecall && (phase === 'catchup' || Boolean(currentItem?.isReview)));
   // Histoire-Géo (toutes classes) : fini les paragraphes de cours classiques ; l'histoire est racontée avant, puis questions seules.
   const showCourseCard = isHistoireGeo ? false : (!retrievalMode || (isAnswerChecked && !isAnswerCorrect));
 
   // KONAN réagit au comportement de l'élève pendant les questions
-  const questionPhase = phase === 'learning' || phase === 'catchup' || phase === 'warmup' || phase === 'recall';
+  const questionPhase = phase === 'learning' || phase === 'catchup' || phase === 'warmup';
   const coach = useKonanCoach(questionPhase);
   const { questionShown } = coach;
   useEffect(() => {
     if (questionPhase && activeExercise) questionShown();
-  }, [questionPhase, activeExercise?.id, activeStepIndex, warmupIndex, recallIndex, questionShown]);
+  }, [questionPhase, activeExercise?.id, activeStepIndex, warmupIndex, questionShown]);
 
   const subCategoryLabel = getSubCategoryName(activeSubCategory, gradeLevel);
 
@@ -846,7 +836,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
       };
       if (phase === 'warmup' && warmupItem) {
         recordReviewAnswer(userId, { subject: stemSubjectId, grade: gradeLevel, subCategory: activeSubCategory, chapterId: warmupItem.chapterId, pointId: warmupItem.point.id }, warmupItem.exercise.id, isCorrect, undefined, undefined, details);
-      } else if ((phase === 'learning' || phase === 'recall') && currentItem && currentPoint) {
+      } else if (phase === 'learning' && currentItem && currentPoint) {
         recordReviewAnswer(userId, { subject: stemSubjectId, grade: gradeLevel, subCategory: activeSubCategory, chapterId: currentItem.chapterId, pointId: currentPoint.id }, activeExercise.id, isCorrect, undefined, undefined, details);
       }
     } catch {
@@ -895,12 +885,6 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
       else setPhase('intro');
       return;
     }
-    if (phase === 'recall') {
-      if (recallIndex < recallSteps.length - 1) setRecallIndex(prev => prev + 1);
-      else handleMiniLessonValidated();
-      return;
-    }
-
     if (phase === 'learning') {
       if (exerciseIndex < pointExercises.length - 1) {
         setExerciseIndex(prev => prev + 1);
@@ -929,22 +913,11 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   };
 
   /**
-   * Fin des étapes d'une mini-leçon. En Rappel actif, l'élève se teste d'abord de mémoire sur 3 questions
-   * de la leçon (fiche cachée), en commençant par celles qu'il avait ratées.
+   * Fin des étapes d'une mini-leçon (questions ratées déjà revues au rattrapage).
+   * Fondateur 2026-12-14 : plus de « rappel de fin » de 3 questions juste après — une question ratée revenait
+   * 3 fois en 5 minutes. Se souvenir se travaille quelques jours plus tard, dans « Révisions » (dailyRevision.ts).
    */
   const finishMiniLesson = () => {
-    if (isActiveRecall && pointExercises.length >= 3) {
-      const missedFirst = [...missedIndices];
-      const others = pointExercises.map((_, i) => i).filter((i) => !missedFirst.includes(i));
-      // Ordre stable mais varié selon la leçon (pas toujours les 3 premières étapes)
-      const seed = (currentPoint?.id || '').split('').reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
-      others.sort((a, b) => ((a * 7 + seed) % 11) - ((b * 7 + seed) % 11));
-      const steps = [...missedFirst, ...others].slice(0, 3);
-      setRecallSteps(steps);
-      setRecallIndex(0);
-      setPhase('recall');
-      return;
-    }
     if (isFeynman) {
       if (startDevoirIfAny('feynman')) return;
       // La mini-leçon est acquise (enregistrée tout de suite), puis l'élève l'explique avec ses mots
@@ -1148,7 +1121,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   // =========================================================================
   // POMODORO : chrono de VRAI travail, fin de séance, pause
   // =========================================================================
-  const timedPhase = phase === 'warmup' || phase === 'intro' || phase === 'story' || phase === 'learning' || phase === 'catchup' || phase === 'recall' || phase === 'point_celebration' || phase === 'chapter_transition' || phase === 'feynman';
+  const timedPhase = phase === 'warmup' || phase === 'intro' || phase === 'story' || phase === 'learning' || phase === 'catchup' || phase === 'point_celebration' || phase === 'chapter_transition' || phase === 'feynman';
   const { isIdle: coachIdle } = coach;
   useEffect(() => {
     if (!workLimitSec || !timedPhase || !timerStarted || overtime || shortBreakEndsAt !== null) return;
@@ -1162,7 +1135,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
 
   // Pause Pomodoro au bout de chaque bloc de 25 min de vrai travail (sauf le dernier bloc, suivi de la fin).
   // Déclenchée seulement dans l'écran principal de la leçon (jamais au milieu de l'intro ou d'un oral Feynman).
-  const breakablePhase = phase === 'learning' || phase === 'catchup' || phase === 'recall' || phase === 'warmup' || phase === 'point_celebration';
+  const breakablePhase = phase === 'learning' || phase === 'catchup' || phase === 'warmup' || phase === 'point_celebration';
   useEffect(() => {
     if (!pomo || overtime || shortBreakEndsAt !== null || !breakablePhase) return;
     const next = pomo.breaksAtWorkMinutes[breaksDoneRef.current];
@@ -1200,8 +1173,6 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
       saveResumeBookmark(userId, stemSubjectId, gradeLevel, activeSubCategory, {
         pointId: currentPoint.id, exerciseIndex: nextIndex, mastered, missed, savedAt: new Date().toISOString(),
       });
-    } else if (phase === 'recall') {
-      recordPointDone(); // toutes les étapes étaient faites : la mini-leçon compte
     }
   };
 
@@ -2124,26 +2095,14 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
         {/* KONAN accueille l'élève : c'est lui qui explique la leçon (fondateur 2026-12-14) */}
         <KonanSays pose={activeItemIndex === 0 && !currentItem.isReview ? 'wave' : 'explain'} size={92}>
           <p className="text-[15px] font-semibold leading-snug text-slate-900 dark:text-white">
+            {/* Fondateur 2026-12-14 : plus aucun nom de méthode (« Rappel actif »…), des phrases simples */}
             {currentItem.isReview
-              ? 'Révision : tu as déjà vu cette leçon. Je la remets pour que tu la retiennes (en priorité celles où tu as fait des erreurs).'
+              ? 'Tu as déjà vu cette leçon. Cette fois, essaie de répondre sans la fiche : elle s’affiche si tu te trompes.'
               : activeItemIndex === 0
-                ? 'Salut ! Je t’explique cette leçon étape par étape : tu lis la fiche, puis tu réponds à ma question.'
+                ? 'Salut ! Je t’explique cette leçon étape par étape : tu lis la fiche, puis tu réponds à ma question. Tes erreurs reviennent à la fin.'
                 : 'Leçon suivante ! Même méthode : une fiche, puis une question.'}
           </p>
         </KonanSays>
-
-        {/* Méthode de la séance, expliquée en une ligne */}
-        {isActiveRecall && (
-          <div className="px-4 py-3.5 rounded-2xl bg-blue-50 dark:bg-blue-500/10 border border-blue-100 dark:border-blue-400/20 flex items-start gap-3">
-            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-blue-600 text-white" aria-hidden="true">
-              <Brain className="w-5 h-5" />
-            </span>
-            <p className="text-[13.5px] text-slate-800 dark:text-slate-200 leading-relaxed">
-              <strong>Séance Rappel actif :</strong> quand une notion a déjà été vue, je te pose la question avant de te montrer la fiche.
-              Et à la fin de la leçon, tu te testes de mémoire sur 3 questions.
-            </p>
-          </div>
-        )}
 
         {/* Objectifs clés */}
         <div className="k-card p-5 space-y-3.5">
@@ -2200,9 +2159,9 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
   const totalSteps = pointExercises.length || 8;
   // Barre de progression : la révision du jour et le rappel de mémoire ont leur propre compteur
   const answeredNow = isAnswerChecked ? 1 : 0;
-  const barDone = phase === 'warmup' ? warmupIndex + answeredNow : phase === 'recall' ? recallIndex + answeredNow : masteredIndices.length;
-  const barTotal = phase === 'warmup' ? Math.max(1, warmupItems.length) : phase === 'recall' ? Math.max(1, recallSteps.length) : totalSteps;
-  const isLastQuestionOfPhase = phase === 'warmup' ? warmupIndex >= warmupItems.length - 1 : phase === 'recall' ? recallIndex >= recallSteps.length - 1 : false;
+  const barDone = phase === 'warmup' ? warmupIndex + answeredNow : masteredIndices.length;
+  const barTotal = phase === 'warmup' ? Math.max(1, warmupItems.length) : totalSteps;
+  const isLastQuestionOfPhase = phase === 'warmup' ? warmupIndex >= warmupItems.length - 1 : false;
   // Mini-leçons de CETTE séance (25 min : 3 ; 45 min : 4-5 ; 75 min : 6-7) : c'est ce compteur que l'élève doit voir.
   // Avant, seul « 1 / 8 » s'affichait (les 8 étapes de la leçon en cours) avec « 8/8 requis » :
   // l'élève croyait devoir faire 8 leçons en 25 min.
@@ -2255,8 +2214,8 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
         <div className="flex items-center gap-3 w-full">
           {quitButton}
           <LessonProgressBar done={barDone} total={barTotal} tone={phase === 'catchup' ? 'orange' : 'blue'} />
-          <span className="shrink-0 font-display text-[14px] font-black tabular-nums text-slate-600 dark:text-slate-300" title={phase === 'warmup' || phase === 'recall' ? 'Questions de mémoire' : 'Étapes de la leçon'}>
-            {phase === 'warmup' || phase === 'recall' ? `${Math.min(barDone + 1, barTotal)} / ${barTotal}` : `${activeStepIndex + 1} / ${totalSteps}`}
+          <span className="shrink-0 font-display text-[14px] font-black tabular-nums text-slate-600 dark:text-slate-300" title={phase === 'warmup' ? 'Questions déjà vues' : 'Étapes de la leçon'}>
+            {phase === 'warmup' ? `${Math.min(barDone + 1, barTotal)} / ${barTotal}` : `${activeStepIndex + 1} / ${totalSteps}`}
           </span>
           <FullscreenReturnIcon />
         </div>
@@ -2271,19 +2230,13 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
           </p>
         </div>
         {/* Séance de plusieurs leçons, méthode en cours, chrono : une ligne discrète */}
-        {(sessionLessonTotal > 1 || phase === 'warmup' || phase === 'recall' || phase === 'catchup' || pomodoroPill) && (
+        {(sessionLessonTotal > 1 || phase === 'catchup' || pomodoroPill) && (
           <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-[12px] text-slate-600 dark:text-slate-400">
             {sessionLessonTotal > 1 && <span>Leçon {sessionLessonNumber} sur {sessionLessonTotal} de la séance</span>}
-            {(phase === 'warmup' || phase === 'recall') && (
-              <span className="inline-flex items-center gap-1 font-medium text-slate-700 dark:text-slate-300">
-                <Brain className="w-3.5 h-3.5" aria-hidden="true" />
-                {phase === 'warmup' ? 'Méthode : révision espacée' : 'Méthode : rappel actif'}
-              </span>
-            )}
             {phase === 'catchup' && (
               <span className="inline-flex items-center gap-1 font-medium text-orange-800 dark:text-orange-300">
                 <RotateCcw className="w-3.5 h-3.5" aria-hidden="true" />
-                Rattrapage des questions ratées
+                Tes erreurs reviennent
               </span>
             )}
             {pomodoroPill && <span className="ml-auto">{pomodoroPill}</span>}
@@ -2302,10 +2255,10 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
               <Brain className="w-5 h-5 text-slate-600 dark:text-slate-400 shrink-0" aria-hidden="true" />
               <p className="text-[13.5px] text-slate-800 dark:text-slate-200 leading-snug">
                 {phase === 'warmup'
-                  ? 'Révision du jour : une question déjà vue revient. Réponds de mémoire, sans regarder le cours.'
-                  : phase === 'recall'
-                  ? 'Rappel actif : sans regarder la fiche, montre ce que tu as retenu de cette leçon. C’est ce qui fixe la leçon dans ta mémoire.'
-                  : 'De mémoire d’abord : réponds sans la fiche. Elle s’affichera si tu te trompes.'}
+                  ? 'Une question déjà vue revient : réponds sans regarder le cours.'
+                  : phase === 'catchup'
+                  ? 'Tu t’étais trompé ici : réessaie sans la fiche. Elle s’affiche si tu te trompes encore.'
+                  : 'Tu as déjà vu cette leçon : réponds sans la fiche. Elle s’affiche si tu te trompes.'}
               </p>
             </div>
           )}
@@ -2352,7 +2305,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
               </p>
               {activeCourseSlice.stepTitle && (
                 <h2 className="font-display text-[20px] font-extrabold leading-snug text-slate-900 dark:text-white break-words">
-                  {phase !== 'warmup' && phase !== 'recall' ? `${activeStepIndex + 1}. ` : ''}<MathRenderer text={activeCourseSlice.stepTitle} />
+                  {phase !== 'warmup' ? `${activeStepIndex + 1}. ` : ''}<MathRenderer text={activeCourseSlice.stepTitle} />
                 </h2>
               )}
             </div>
@@ -2433,9 +2386,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
             <div className="flex items-center justify-between gap-2">
               <span className="k-label">
                 {phase === 'warmup'
-                  ? `Révision ${warmupIndex + 1} sur ${warmupItems.length} · de mémoire`
-                  : phase === 'recall'
-                  ? `Rappel ${recallIndex + 1} sur ${recallSteps.length} · de mémoire`
+                  ? `Révision ${warmupIndex + 1} sur ${warmupItems.length}`
                   : isTrueFalse
                   ? `Question ${activeStepIndex + 1} sur ${totalSteps} · Vrai ou faux`
                   : `Question ${activeStepIndex + 1} sur ${totalSteps}`}
@@ -2547,7 +2498,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
             {/* Exercice « Relier » : deux colonnes, un trait se dessine pour chaque bonne paire */}
             {isMatchExercise && (
               <MatchPairsExercise
-                key={`${phase}-${activeExercise.id}-${activeStepIndex}-${warmupIndex}-${recallIndex}-${currentCatchupQueueIndex}-${catchupQueue.length}-${attemptNonce}`}
+                key={`${phase}-${activeExercise.id}-${activeStepIndex}-${warmupIndex}-${currentCatchupQueueIndex}-${catchupQueue.length}-${attemptNonce}`}
                 pairs={activeExercise.pairs!}
                 seed={activeExercise.id}
                 locked={isAnswerChecked}
@@ -2626,13 +2577,16 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
           {/* Correction en bas de l'écran : bordure verte si juste, orange sinon ; texte sobre, sans série ni emoji */}
           {isAnswerChecked && (() => {
             const firstTry = isAnswerCorrect && phase !== 'catchup' && !missedIndices.includes(activeStepIndex);
-            const label = phase === 'warmup' || phase === 'recall'
-              ? (isLastQuestionOfPhase ? (phase === 'warmup' ? 'Passer à la leçon du jour' : 'Terminer la leçon') : 'Question suivante')
+            // Libellés honnêtes : « Terminer la leçon » seulement quand c'est vraiment la fin
+            const lastStep = activeStepIndex === totalSteps - 1;
+            const errorsPending = missedIndices.length > 0 || !isAnswerCorrect;
+            const label = phase === 'warmup'
+              ? (isLastQuestionOfPhase ? 'Passer à la leçon du jour' : 'Question suivante')
               : phase === 'catchup'
-              ? (isAnswerCorrect ? 'Continuer le rattrapage' : 'Question suivante')
+              ? (isAnswerCorrect ? (catchupQueue.length <= 1 ? 'Terminer la leçon' : 'Erreur suivante') : 'Question suivante')
               : isAnswerCorrect
-              ? (activeStepIndex === totalSteps - 1 ? 'Terminer la leçon' : 'Continuer')
-              : (activeStepIndex === totalSteps - 1 ? 'Passer au rattrapage' : 'J’ai compris, continuer');
+              ? (lastStep ? (errorsPending ? 'Revoir mes erreurs' : 'Terminer la leçon') : 'Continuer')
+              : (lastStep ? 'Revoir mes erreurs' : 'J’ai compris, continuer');
             return (
               // Design « aube » (lot 2) : bandeau teinté vert ou orange qui glisse depuis le bas, bouton de la même couleur
               <div
