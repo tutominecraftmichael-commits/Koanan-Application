@@ -20,6 +20,8 @@ const ET = 'premiere_c_maths_numerique_l11_etude_representation_fonction';
 const OS = 'premiere_c_maths_geometrie_l12_orthogonalite_espace';
 const SY = 'premiere_c_maths_numerique_l13_systemes_equations_lineaires';
 const SU = 'premiere_c_maths_numerique_l15_suites_numeriques';
+const VE = 'premiere_c_maths_geometrie_l16_vecteurs_espace';
+const ST = 'premiere_c_maths_numerique_l17_statistiques';
 /** Cube décrit en toutes lettres (aucune figure affichée). */
 const CUBE = 'Dans le cube $ABCDEFGH$, la face $ABCD$ est en bas, la face $EFGH$ en haut, et les arêtes verticales sont $[AE]$, $[BF]$, $[CG]$ et $[DH]$.';
 /** Texte brut : les « \ » du LaTeX s'écrivent une seule fois. */
@@ -2629,6 +2631,390 @@ export const DEVOIRS: Record<string, DevoirExercise> = {
         ask: r`Partie B : au bout de combien d’années la valeur passe-t-elle sous $40\ 000$ francs ?`,
         steps: [r`$P_1=45\ 000$, $P_2=40\ 500$, $P_3=36\ 450$.`, r`Elle passe sous $40\ 000$ francs au bout de $3$ ans.`],
         check: { options: [r`$3$ ans`, r`$2$ ans`, r`$4$ ans`, r`$5$ ans`], correct: 0 },
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // 1re C — Leçon 16 : Vecteurs de l’espace
+  // ===========================================================================
+  [`${VE}_p01`]: {
+    id: `${VE}_p01_devoir`,
+    statement: r`$ABCD$ est un parallélogramme de l’espace ; $I$ est le milieu de $[AB]$ et $J$ le milieu de $[DC]$. Pour un réel $k$, on note $M_k$ le point tel que $\overrightarrow{AM_k}=k\overrightarrow{AB}$.`,
+    questions: [
+      {
+        ask: r`Exprime $\overrightarrow{JC}$ en fonction de $\overrightarrow{AI}$.`,
+        steps: [r`$\overrightarrow{JC}=\dfrac{1}{2}\overrightarrow{DC}$ et $\overrightarrow{DC}=\overrightarrow{AB}$, donc $\overrightarrow{JC}=\dfrac{1}{2}\overrightarrow{AB}$.`, r`Or $\overrightarrow{AI}=\dfrac{1}{2}\overrightarrow{AB}$ : $\overrightarrow{JC}=\overrightarrow{AI}$ (coefficient $1$).`],
+        check: { options: [r`$\overrightarrow{JC}=\overrightarrow{AI}$`, r`$\overrightarrow{JC}=2\overrightarrow{AI}$`, r`$\overrightarrow{JC}=-\overrightarrow{AI}$`, r`$\overrightarrow{JC}=\dfrac{1}{2}\overrightarrow{AI}$`], correct: 0 },
+      },
+      {
+        ask: r`Trouve le réel $k$ tel que $\overrightarrow{AB}=k\overrightarrow{IB}$.`,
+        steps: [r`$I$ milieu de $[AB]$ : $\overrightarrow{IB}=\dfrac{1}{2}\overrightarrow{AB}$.`, r`Donc $\overrightarrow{AB}=2\overrightarrow{IB}$ : $k=2$.`],
+        check: { options: [r`$k=2$`, r`$k=\dfrac{1}{2}$`, r`$k=-2$`, r`$k=1$`], correct: 0 },
+      },
+      {
+        ask: r`Quel est l’ensemble des points $M_k$ lorsque $k$ parcourt $[0 ; +\infty[$ ?`,
+        steps: [r`$\overrightarrow{AM_k}=k\overrightarrow{AB}$ avec $k\geq 0$ : on part de $A$ dans le sens de $B$.`, r`C’est la demi-droite d’origine $A$ passant par $B$.`],
+        check: { options: [r`La demi-droite d’origine $A$ passant par $B$`, r`La droite $(AB)$`, r`Le segment $[AB]$`, r`Le point $B$ seulement`], correct: 0 },
+      },
+      {
+        ask: r`Le point $M_{-2}$ appartient-il au segment $[AB]$ ? à la droite $(AB)$ ?`,
+        steps: [r`$k=-2$ n’est pas dans $[0 ; 1]$ : $M_{-2}$ n’est pas sur le segment.`, r`Tout réel $k$ donne un point de la droite $(AB)$ : $M_{-2}\in(AB)$.`],
+        check: { options: [r`Pas au segment, mais à la droite`, r`Au segment et à la droite`, r`Ni au segment ni à la droite`, r`Au segment seulement`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${VE}_p02`]: {
+    id: `${VE}_p02_devoir`,
+    statement: r`$ABCDEFGH$ est un pavé droit : la face $ABCD$ est en bas, la face $EFGH$ en haut, et les arêtes verticales $[AE]$, $[BF]$, $[CG]$, $[DH]$ sont perpendiculaires au plan de base $(ABC)$. Ses faces sont des rectangles.`,
+    questions: [
+      {
+        ask: r`$\vec{u}$ dirige $(AE)$ et $\vec{v}$ dirige $(CD)$. Ces vecteurs sont-ils orthogonaux ?`,
+        steps: [r`$(AE)$ est perpendiculaire au plan $(ABC)$, qui contient $(CD)$.`, r`Donc $(AE)\perp(CD)$, et $\vec{u}\perp\vec{v}$.`],
+        check: { options: [r`Oui`, r`Non, car $(AE)$ et $(CD)$ ne se coupent pas`, r`Non, ils sont colinéaires`, r`On ne peut pas savoir`], correct: 0 },
+      },
+      {
+        ask: r`Les droites $(AE)$ et $(CD)$ sont-elles sécantes ? Cela change-t-il la conclusion ?`,
+        steps: [r`$(AE)$ et $(CD)$ ne sont pas coplanaires : elles ne se coupent pas.`, r`L’orthogonalité ne demande aucun point de rencontre : la conclusion reste valable.`],
+        check: { options: [r`Non sécantes ; la conclusion reste vraie`, r`Sécantes en $A$`, r`Non sécantes ; donc pas orthogonales`, r`Sécantes en $D$`], correct: 0 },
+      },
+      {
+        ask: r`Les vecteurs $\overrightarrow{AB}$ et $\overrightarrow{FG}$ sont-ils orthogonaux ?`,
+        steps: [r`$\overrightarrow{FG}=\overrightarrow{BC}$, car $BCGF$ est un rectangle.`, r`$(AB)\perp(BC)$ dans le rectangle $ABCD$ : $\overrightarrow{AB}\perp\overrightarrow{FG}$.`],
+        check: { options: [r`Oui, car $\overrightarrow{FG}=\overrightarrow{BC}$ et $(AB)\perp(BC)$`, r`Non, car ils ne sont pas dans la même face`, r`Non, car ils sont égaux`, r`Oui, car $F$ et $G$ sont en haut`], correct: 0 },
+      },
+      {
+        ask: r`Les vecteurs $\overrightarrow{AB}$ et $\overrightarrow{HG}$ sont-ils orthogonaux ?`,
+        steps: [r`$\overrightarrow{HG}=\overrightarrow{DC}=\overrightarrow{AB}$ : les deux vecteurs sont égaux, non nuls.`, r`Ils sont colinéaires, pas orthogonaux.`],
+        check: { options: [r`Non : ils sont égaux, donc colinéaires`, r`Oui`, r`Oui, car ils sont dans deux faces différentes`, r`Non : ils sont opposés`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${VE}_p03`]: {
+    id: `${VE}_p03_devoir`,
+    statement: CUBE + r` On note $I$ le milieu de $[EF]$. Par ailleurs, dans une base de l’espace, on considère $\vec{u}(1 ; 0 ; 1)$, $\vec{v}(0 ; 1 ; 1)$, $\vec{w}(2 ; 3 ; 5)$ et $\vec{t}(1 ; 1 ; 0)$.`,
+    questions: [
+      {
+        ask: r`Décompose $\overrightarrow{AI}$ à l’aide de $\overrightarrow{AB}$ et $\overrightarrow{AE}$.`,
+        steps: [r`$\overrightarrow{AI}=\overrightarrow{AE}+\overrightarrow{EI}$ et $\overrightarrow{EI}=\dfrac{1}{2}\overrightarrow{EF}=\dfrac{1}{2}\overrightarrow{AB}$.`, r`$\overrightarrow{AI}=\dfrac{1}{2}\overrightarrow{AB}+\overrightarrow{AE}$.`],
+        check: { options: [r`$\dfrac{1}{2}\overrightarrow{AB}+\overrightarrow{AE}$`, r`$\overrightarrow{AB}+\dfrac{1}{2}\overrightarrow{AE}$`, r`$\dfrac{1}{2}\overrightarrow{AB}-\overrightarrow{AE}$`, r`$\overrightarrow{AB}+\overrightarrow{AE}$`], correct: 0 },
+      },
+      {
+        ask: r`Que peut-on en déduire pour les vecteurs $\overrightarrow{AB}$, $\overrightarrow{AE}$ et $\overrightarrow{AI}$ ?`,
+        steps: [r`$\overrightarrow{AB}$ et $\overrightarrow{AE}$ ne sont pas colinéaires, et $\overrightarrow{AI}$ est leur combinaison linéaire.`, r`Les trois vecteurs sont coplanaires : $I$ appartient au plan $(A, \overrightarrow{AB}, \overrightarrow{AE})$.`],
+        check: { options: [r`Ils sont coplanaires`, r`Ils forment une base`, r`Ils sont colinéaires`, r`Ils sont deux à deux orthogonaux`], correct: 0 },
+      },
+      {
+        ask: r`Montre que $\vec{w}$ est une combinaison linéaire de $\vec{u}$ et $\vec{v}$.`,
+        steps: [r`$a\vec{u}+b\vec{v}=(a ; b ; a+b)$ : on prend $a=2$, $b=3$.`, r`Troisième coordonnée : $2+3=5$ ✓, donc $\vec{w}=2\vec{u}+3\vec{v}$ : $\vec{u}$, $\vec{v}$, $\vec{w}$ sont coplanaires.`],
+        check: { options: [r`$\vec{w}=2\vec{u}+3\vec{v}$`, r`$\vec{w}=3\vec{u}+2\vec{v}$`, r`$\vec{w}=2\vec{u}+5\vec{v}$`, r`Ce n’est pas possible`], correct: 0 },
+      },
+      {
+        ask: r`Les vecteurs $\vec{u}$, $\vec{v}$ et $\vec{t}$ sont-ils coplanaires ?`,
+        steps: [r`$a\vec{u}+b\vec{v}=(1 ; 1 ; 0)$ impose $a=1$, $b=1$, puis $a+b=0$.`, r`Or $1+1=2\neq 0$ : impossible ; les trois vecteurs ne sont pas coplanaires.`],
+        check: { options: [r`Non`, r`Oui, $\vec{t}=\vec{u}+\vec{v}$`, r`Oui, $\vec{t}=\vec{u}-\vec{v}$`, r`Oui, deux vecteurs suffisent`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${VE}_p04`]: {
+    id: `${VE}_p04_devoir`,
+    statement: r`Dans une base $(\vec{i}, \vec{j}, \vec{k})$ de l’espace, on considère $\vec{u}(1 ; -2 ; 0)$ et $\vec{v}(3 ; 1 ; -1)$.`,
+    questions: [
+      {
+        ask: r`Calcule les coordonnées de $\vec{u}+\vec{v}$.`,
+        steps: [r`On ajoute les coordonnées de même rang.`, r`$(1+3 ; -2+1 ; 0-1)=(4 ; -1 ; -1)$.`],
+        check: { options: [r`$(4 ; -1 ; -1)$`, r`$(4 ; -3 ; -1)$`, r`$(-2 ; -3 ; 1)$`, r`$(3 ; -2 ; 0)$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule les coordonnées de $2\vec{u}-\vec{v}$.`,
+        steps: [r`$2\vec{u}=(2 ; -4 ; 0)$.`, r`$2\vec{u}-\vec{v}=(2-3 ; -4-1 ; 0+1)=(-1 ; -5 ; 1)$.`],
+        check: { options: [r`$(-1 ; -5 ; 1)$`, r`$(-1 ; -3 ; -1)$`, r`$(5 ; -3 ; -1)$`, r`$(-1 ; -5 ; -1)$`], correct: 0 },
+      },
+      {
+        ask: r`Quelles sont les coordonnées du vecteur $\vec{w}=2\vec{i}-\vec{j}+5\vec{k}$ ?`,
+        steps: [r`Les coordonnées sont les coefficients, dans l’ordre de la base.`, r`$\vec{w}(2 ; -1 ; 5)$.`],
+        check: { options: [r`$(2 ; -1 ; 5)$`, r`$(5 ; -1 ; 2)$`, r`$(2 ; 1 ; 5)$`, r`$(2 ; -1 ; 0)$`], correct: 0 },
+      },
+      {
+        ask: r`Le vecteur $\vec{s}(-2 ; 4 ; 0)$ est-il colinéaire à $\vec{u}$ ? et $\vec{v}$ est-il colinéaire à $\vec{u}$ ?`,
+        steps: [r`$-2\vec{u}=(-2 ; 4 ; 0)=\vec{s}$ : $\vec{s}$ est colinéaire à $\vec{u}$.`, r`Pour $\vec{v}$ : $3=k\times 1$ donne $k=3$, mais $3\times(-2)=-6\neq 1$ : pas colinéaire.`],
+        check: { options: [r`$\vec{s}$ oui, $\vec{v}$ non`, r`$\vec{s}$ non, $\vec{v}$ oui`, r`Les deux oui`, r`Les deux non`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${VE}_p05`]: {
+    id: `${VE}_p05_devoir`,
+    statement: CUBE + r` L’arête mesure $1$ et on utilise le repère orthonormé $(A ; \overrightarrow{AB}, \overrightarrow{AD}, \overrightarrow{AE})$. On note $I$ le milieu de $[CG]$.`,
+    questions: [
+      {
+        ask: r`Quelles sont les coordonnées du point $F$ ?`,
+        steps: [r`$\overrightarrow{AF}=\overrightarrow{AB}+\overrightarrow{BF}=\overrightarrow{AB}+\overrightarrow{AE}$.`, r`Donc $F(1 ; 0 ; 1)$.`],
+        check: { options: [r`$(1 ; 0 ; 1)$`, r`$(1 ; 1 ; 0)$`, r`$(0 ; 1 ; 1)$`, r`$(1 ; 1 ; 1)$`], correct: 0 },
+      },
+      {
+        ask: r`Quelles sont les coordonnées de $I$, milieu de $[CG]$ ?`,
+        steps: [r`$C(1 ; 1 ; 0)$ et $G(1 ; 1 ; 1)$.`, r`$I\left(1 ; 1 ; \dfrac{1}{2}\right)$ ; sa cote est $\dfrac{1}{2}$.`],
+        check: { options: [r`$\left(1 ; 1 ; \dfrac{1}{2}\right)$`, r`$\left(\dfrac{1}{2} ; 1 ; 1\right)$`, r`$\left(1 ; \dfrac{1}{2} ; 1\right)$`, r`$(1 ; 1 ; 1)$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule les coordonnées du vecteur $\overrightarrow{EC}$.`,
+        steps: [r`$E(0 ; 0 ; 1)$ et $C(1 ; 1 ; 0)$.`, r`$\overrightarrow{EC}=(1-0 ; 1-0 ; 0-1)=(1 ; 1 ; -1)$.`],
+        check: { options: [r`$(1 ; 1 ; -1)$`, r`$(-1 ; -1 ; 1)$`, r`$(1 ; 1 ; 1)$`, r`$(1 ; -1 ; 1)$`], correct: 0 },
+      },
+      {
+        ask: r`Le triplet $(\overrightarrow{AB}, \overrightarrow{AD}, 2\overrightarrow{AE})$ est-il une base orthonormée ?`,
+        steps: [r`Les trois vecteurs sont deux à deux orthogonaux : la base est orthogonale.`, r`Mais $2\overrightarrow{AE}$ a pour norme $2$, pas $1$ : elle n’est pas orthonormée.`],
+        check: { options: [r`Orthogonale, mais pas orthonormée`, r`Orthonormée`, r`Ni orthogonale ni orthonormée`, r`Ce n’est pas une base`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${VE}_p06`]: {
+    id: `${VE}_p06_devoir`,
+    statement: r`Dans une base orthonormée de l’espace, on considère $\vec{u}(2 ; -1 ; 3)$, $\vec{v}(1 ; 4 ; 2)$ et $\vec{w}(3 ; 0 ; -2)$. Par ailleurs, $ABCDEFGH$ est un cube d’arête $3$, de face inférieure $ABCD$ et de face supérieure $EFGH$, avec $E$ au-dessus de $A$, $F$ au-dessus de $B$ et $G$ au-dessus de $C$.`,
+    questions: [
+      {
+        ask: r`Calcule $\vec{u}\cdot\vec{v}$.`,
+        steps: [r`On ajoute les produits des coordonnées de même rang.`, r`$2\times 1+(-1)\times 4+3\times 2=2-4+6=4$.`],
+        check: { options: [r`$4$`, r`$12$`, r`$-4$`, r`$8$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la norme de $\vec{u}$.`,
+        steps: [r`$\|\vec{u}\|^2=2^2+(-1)^2+3^2=4+1+9=14$.`, r`$\|\vec{u}\|=\sqrt{14}$.`],
+        check: { options: [r`$\sqrt{14}$`, r`$14$`, r`$4$`, r`$\sqrt{12}$`], correct: 0 },
+      },
+      {
+        ask: r`Les vecteurs $\vec{u}$ et $\vec{w}$ sont-ils orthogonaux ?`,
+        steps: [r`$\vec{u}\cdot\vec{w}=2\times 3+(-1)\times 0+3\times(-2)=6+0-6$.`, r`$\vec{u}\cdot\vec{w}=0$ : ils sont orthogonaux.`],
+        check: { options: [r`Oui, leur produit scalaire est nul`, r`Non, leur produit scalaire vaut $12$`, r`Non, ils sont colinéaires`, r`Oui, car $\vec{w}$ a une coordonnée nulle`], correct: 0 },
+      },
+      {
+        ask: r`Dans le cube d’arête $3$, calcule $\overrightarrow{AB}\cdot\overrightarrow{AG}$.`,
+        steps: [r`$\overrightarrow{AG}=\overrightarrow{AB}+\overrightarrow{BC}+\overrightarrow{CG}$, et $\overrightarrow{BC}$, $\overrightarrow{CG}$ sont orthogonaux à $\overrightarrow{AB}$.`, r`$\overrightarrow{AB}\cdot\overrightarrow{AG}=AB^2+0+0=9$.`],
+        check: { options: [r`$9$`, r`$27$`, r`$0$`, r`$3\sqrt{3}$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${VE}_p07`]: {
+    id: `${VE}_p07_devoir`,
+    statement: r`Dans un repère orthonormé de l’espace, on considère les points $A(1 ; 2 ; -1)$, $B(3 ; 0 ; 0)$ et $C(2 ; 4 ; 1)$.`,
+    questions: [
+      {
+        ask: r`Calcule les coordonnées de $\overrightarrow{AB}$ et la distance $AB$.`,
+        steps: [r`$\overrightarrow{AB}=(3-1 ; 0-2 ; 0+1)=(2 ; -2 ; 1)$.`, r`$AB=\sqrt{4+4+1}=\sqrt{9}=3$.`],
+        check: { options: [r`$(2 ; -2 ; 1)$ ; $AB=3$`, r`$(2 ; -2 ; -1)$ ; $AB=3$`, r`$(2 ; 2 ; 1)$ ; $AB=9$`, r`$(4 ; 2 ; -1)$ ; $AB=\sqrt{21}$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la distance $AC$.`,
+        steps: [r`$\overrightarrow{AC}=(1 ; 2 ; 2)$.`, r`$AC=\sqrt{1+4+4}=3$.`],
+        check: { options: [r`$3$`, r`$\sqrt{5}$`, r`$9$`, r`$5$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\overrightarrow{AB}\cdot\overrightarrow{AC}$. Quelle est la nature du triangle $ABC$ ?`,
+        steps: [r`$\overrightarrow{AB}\cdot\overrightarrow{AC}=2\times 1+(-2)\times 2+1\times 2=0$ : angle droit en $A$.`, r`Avec $AB=AC=3$, le triangle est rectangle isocèle en $A$.`],
+        check: { options: [r`$0$ ; rectangle isocèle en $A$`, r`$0$ ; équilatéral`, r`$2$ ; isocèle en $A$`, r`$-2$ ; quelconque`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $BC$ de deux façons.`,
+        steps: [r`Pythagore : $BC^2=3^2+3^2=18$, donc $BC=3\sqrt{2}$.`, r`Contrôle : $\overrightarrow{BC}=(-1 ; 4 ; 1)$ et $1+16+1=18$.`],
+        check: { options: [r`$3\sqrt{2}$`, r`$6$`, r`$\sqrt{6}$`, r`$18$`], correct: 0 },
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // 1re C — Leçon 17 : Statistiques
+  // ===========================================================================
+  [`${ST}_p01`]: {
+    id: `${ST}_p01_devoir`,
+    statement: r`Une série statistique est regroupée en quatre classes : $[0 ; 10[$ d’effectif $8$, $[10 ; 30[$ d’effectif $24$, $[30 ; 40[$ d’effectif $18$ et $[40 ; 60[$ d’effectif $10$.`,
+    questions: [
+      {
+        ask: r`Donne l’amplitude et le centre de la classe $[10 ; 30[$.`,
+        steps: [r`Amplitude : $30-10=20$.`, r`Centre : $\dfrac{10+30}{2}=20$.`],
+        check: { options: [r`Amplitude $20$ ; centre $20$`, r`Amplitude $10$ ; centre $20$`, r`Amplitude $20$ ; centre $15$`, r`Amplitude $30$ ; centre $10$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la densité de la classe $[30 ; 40[$.`,
+        steps: [r`Densité $=\dfrac{\text{effectif}}{\text{amplitude}}=\dfrac{18}{10}$.`, r`$=1{,}8$.`],
+        check: { options: [r`$1{,}8$`, r`$18$`, r`$0{,}45$`, r`$0{,}9$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la densité des classes $[0 ; 10[$, $[10 ; 30[$ et $[40 ; 60[$.`,
+        steps: [r`$\dfrac{8}{10}=0{,}8$ ; $\dfrac{24}{20}=1{,}2$.`, r`$\dfrac{10}{20}=0{,}5$.`],
+        check: { options: [r`$0{,}8$ ; $1{,}2$ ; $0{,}5$`, r`$0{,}8$ ; $2{,}4$ ; $1$`, r`$8$ ; $24$ ; $10$`, r`$0{,}8$ ; $1{,}2$ ; $0{,}25$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle classe est la plus « concentrée » ? Est-ce celle de plus grand effectif ?`,
+        steps: [r`La plus grande densité est $1{,}8$, pour $[30 ; 40[$.`, r`Le plus grand effectif ($24$) est celui de $[10 ; 30[$ : avec des amplitudes différentes, on compare les densités.`],
+        check: { options: [r`$[30 ; 40[$ ; non`, r`$[10 ; 30[$ ; oui`, r`$[40 ; 60[$ ; non`, r`$[0 ; 10[$ ; oui`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${ST}_p02`]: {
+    id: `${ST}_p02_devoir`,
+    statement: r`Partie A : les notes de $40$ élèves sont regroupées en classes de même amplitude : $[0 ; 4[$ d’effectif $5$, $[4 ; 8[$ d’effectif $12$, $[8 ; 12[$ d’effectif $15$ et $[12 ; 16[$ d’effectif $8$. Partie B : une autre série a deux classes, $[0 ; 10[$ d’effectif $20$ et $[10 ; 15[$ d’effectif $15$.`,
+    questions: [
+      {
+        ask: r`Partie A : quelle est la classe modale ?`,
+        steps: [r`Les classes ont toutes l’amplitude $4$ : on compare directement les effectifs.`, r`L’effectif maximal est $15$ : la classe modale est $[8 ; 12[$.`],
+        check: { options: [r`$[8 ; 12[$`, r`$[4 ; 8[$`, r`$[12 ; 16[$`, r`$[0 ; 4[$`], correct: 0 },
+      },
+      {
+        ask: r`Partie A : calcule la somme des produits des effectifs par les centres.`,
+        steps: [r`Centres : $2$, $6$, $10$, $14$.`, r`$5\times 2+12\times 6+15\times 10+8\times 14=10+72+150+112=344$.`],
+        check: { options: [r`$344$`, r`$320$`, r`$360$`, r`$296$`], correct: 0 },
+      },
+      {
+        ask: r`Partie A : calcule la moyenne de la série.`,
+        steps: [r`$\bar{x}=\dfrac{344}{40}$.`, r`$\bar{x}=8{,}6$.`],
+        check: { options: [r`$8{,}6$`, r`$8{,}0$`, r`$86$`, r`$10$`], correct: 0 },
+      },
+      {
+        ask: r`Partie B : quelle est la classe modale ?`,
+        steps: [r`Densités : $\dfrac{20}{10}=2$ et $\dfrac{15}{5}=3$.`, r`La densité maximale est $3$ : la classe modale est $[10 ; 15[$, malgré son plus petit effectif.`],
+        check: { options: [r`$[10 ; 15[$`, r`$[0 ; 10[$`, r`Les deux`, r`Aucune`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${ST}_p03`]: {
+    id: `${ST}_p03_devoir`,
+    statement: r`Une série de $80$ valeurs est regroupée en classes : $[0 ; 5[$ d’effectif $10$, $[5 ; 10[$ d’effectif $22$, $[10 ; 15[$ d’effectif $28$ et $[15 ; 20[$ d’effectif $20$. On donne les résultats arrondis au centième.`,
+    questions: [
+      {
+        ask: r`Donne les effectifs cumulés croissants.`,
+        steps: [r`$10$, puis $10+22=32$, puis $32+28=60$.`, r`Puis $60+20=80$.`],
+        check: { options: [r`$10$ ; $32$ ; $60$ ; $80$`, r`$10$ ; $22$ ; $28$ ; $20$`, r`$10$ ; $32$ ; $50$ ; $80$`, r`$80$ ; $70$ ; $48$ ; $20$`], correct: 0 },
+      },
+      {
+        ask: r`Dans quelle classe se trouve la médiane ? Calcule-la par interpolation linéaire.`,
+        steps: [r`Rang $40$ : entre $32$ et $60$, donc dans $[10 ; 15[$.`, r`$Me=10+5\times\dfrac{40-32}{60-32}=10+\dfrac{40}{28}\approx 11{,}43$.`],
+        check: { options: [r`$[10 ; 15[$ ; environ $11{,}43$`, r`$[5 ; 10[$ ; environ $8{,}64$`, r`$[10 ; 15[$ ; environ $12{,}5$`, r`$[10 ; 15[$ ; environ $11{,}67$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule le premier quartile.`,
+        steps: [r`Rang $20$ : entre $10$ et $32$, donc dans $[5 ; 10[$.`, r`$Q_1=5+5\times\dfrac{20-10}{32-10}=5+\dfrac{50}{22}\approx 7{,}27$.`],
+        check: { options: [r`Environ $7{,}27$`, r`Environ $5{,}45$`, r`$10$`, r`Environ $7{,}5$`], correct: 0 },
+      },
+      {
+        ask: r`Détermine le troisième quartile.`,
+        steps: [r`Rang $60$ : c’est exactement l’effectif cumulé atteint à la fin de $[10 ; 15[$.`, r`$Q_3=15$.`],
+        check: { options: [r`$15$`, r`$17{,}5$`, r`$12{,}5$`, r`$16$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${ST}_p04`]: {
+    id: `${ST}_p04_devoir`,
+    statement: r`Une série est donnée en fréquences : $[0 ; 2[$ de fréquence $0{,}10$, $[2 ; 6[$ de fréquence $0{,}40$, $[6 ; 8[$ de fréquence $0{,}30$ et $[8 ; 12[$ de fréquence $0{,}20$. On veut construire son histogramme des fréquences.`,
+    questions: [
+      {
+        ask: r`Quelle est la hauteur du rectangle de la classe $[2 ; 6[$ ?`,
+        steps: [r`La hauteur est la densité : fréquence divisée par l’amplitude.`, r`$\dfrac{0{,}40}{4}=0{,}10$.`],
+        check: { options: [r`$0{,}10$`, r`$0{,}40$`, r`$1{,}6$`, r`$0{,}20$`], correct: 0 },
+      },
+      {
+        ask: r`Quel rectangle est le plus haut ? Est-ce la classe de plus grande fréquence ?`,
+        steps: [r`Densités : $0{,}05$ ; $0{,}10$ ; $0{,}15$ ; $0{,}05$.`, r`Le plus haut est celui de $[6 ; 8[$ ; la plus grande fréquence est celle de $[2 ; 6[$ : non.`],
+        check: { options: [r`$[6 ; 8[$ ; non`, r`$[2 ; 6[$ ; oui`, r`$[8 ; 12[$ ; non`, r`$[6 ; 8[$ ; oui`], correct: 0 },
+      },
+      {
+        ask: r`Quel point du polygone des fréquences correspond à la classe $[6 ; 8[$ ?`,
+        steps: [r`On prend le milieu du côté supérieur du rectangle.`, r`Abscisse : le centre $7$ ; ordonnée : la hauteur $0{,}15$ ; point $(7 ; 0{,}15)$.`],
+        check: { options: [r`$(7 ; 0{,}15)$`, r`$(7 ; 0{,}30)$`, r`$(6 ; 0{,}15)$`, r`$(8 ; 0{,}30)$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule les fréquences cumulées croissantes et lis la médiane sur la courbe cumulative.`,
+        steps: [r`$0{,}10$ ; $0{,}50$ ; $0{,}80$ ; $1$.`, r`La courbe passe par $(6 ; 0{,}5)$ : la médiane vaut $6$.`],
+        check: { options: [r`La médiane vaut $6$`, r`La médiane vaut $4$`, r`La médiane vaut $7$`, r`La médiane vaut $0{,}5$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${ST}_p05`]: {
+    id: `${ST}_p05_devoir`,
+    statement: r`Le temps de trajet de $20$ élèves, en minutes, est regroupé en classes : $[0 ; 10[$ d’effectif $4$, $[10 ; 20[$ d’effectif $10$ et $[20 ; 30[$ d’effectif $6$.`,
+    questions: [
+      {
+        ask: r`Calcule le temps moyen $\bar{x}$.`,
+        steps: [r`Centres $5$, $15$, $25$ : $4\times 5+10\times 15+6\times 25=20+150+150=320$.`, r`$\bar{x}=\dfrac{320}{20}=16$ minutes.`],
+        check: { options: [r`$16$ minutes`, r`$15$ minutes`, r`$320$ minutes`, r`$18$ minutes`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\dfrac{1}{20}\sum n_i c_i^2$, la moyenne des carrés des centres.`,
+        steps: [r`$4\times 25+10\times 225+6\times 625=100+2\ 250+3\ 750=6\ 100$.`, r`$\dfrac{6\ 100}{20}=305$.`],
+        check: { options: [r`$305$`, r`$6\ 100$`, r`$256$`, r`$275$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la variance $V$.`,
+        steps: [r`$V=\dfrac{1}{20}\sum n_i c_i^2-\bar{x}^2=305-16^2$.`, r`$V=305-256=49$.`],
+        check: { options: [r`$49$`, r`$289$`, r`$305$`, r`$7$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule l’écart type $\sigma$.`,
+        steps: [r`$\sigma=\sqrt{V}=\sqrt{49}$.`, r`$\sigma=7$ minutes.`],
+        check: { options: [r`$7$ minutes`, r`$49$ minutes`, r`$24{,}5$ minutes`, r`$4$ minutes`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${ST}_p06`]: {
+    id: `${ST}_p06_devoir`,
+    statement: r`Une série de $20$ valeurs est regroupée en classes : $[0 ; 10[$ d’effectif $6$, $[10 ; 20[$ d’effectif $8$ et $[20 ; 30[$ d’effectif $6$.`,
+    questions: [
+      {
+        ask: r`Calcule la moyenne de la série.`,
+        steps: [r`$6\times 5+8\times 15+6\times 25=30+120+150=300$.`, r`$\bar{x}=\dfrac{300}{20}=15$.`],
+        check: { options: [r`$15$`, r`$10$`, r`$16$`, r`$300$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule l’écart absolu moyen $e_m$.`,
+        steps: [r`Écarts absolus des centres à $15$ : $10$, $0$, $10$ ; $\sum n_i|c_i-\bar{x}|=60+0+60=120$.`, r`$e_m=\dfrac{120}{20}=6$.`],
+        check: { options: [r`$6$`, r`$10$`, r`$0$`, r`$120$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule le premier quartile $Q_1$ et le troisième quartile $Q_3$ par interpolation linéaire.`,
+        steps: [r`Cumulés : $6$, $14$, $20$. Rang $5$ dans $[0 ; 10[$ : $Q_1=10\times\dfrac{5}{6}=\dfrac{25}{3}\approx 8{,}33$.`, r`Rang $15$ dans $[20 ; 30[$ : $Q_3=20+10\times\dfrac{15-14}{6}=\dfrac{65}{3}\approx 21{,}67$.`],
+        check: { options: [r`$Q_1\approx 8{,}33$ ; $Q_3\approx 21{,}67$`, r`$Q_1=5$ ; $Q_3=25$`, r`$Q_1\approx 8{,}33$ ; $Q_3=20$`, r`$Q_1=10$ ; $Q_3=20$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule l’écart interquartile et interprète-le.`,
+        steps: [r`$Q_3-Q_1=\dfrac{65}{3}-\dfrac{25}{3}=\dfrac{40}{3}\approx 13{,}33$.`, r`La moitié centrale des valeurs est comprise dans un intervalle de largeur environ $13{,}33$.`],
+        check: { options: [r`Environ $13{,}33$ ; largeur de la moitié centrale`, r`$30$ ; étendue de la série`, r`$6$ ; distance moyenne à la moyenne`, r`Environ $13{,}33$ ; moyenne de la série`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${ST}_p07`]: {
+    id: `${ST}_p07_devoir`,
+    statement: r`Une coopérative remplit des sacs de $25$ kg. Une machine est retenue si trois conditions sont réunies : moyenne entre $24{,}8$ et $25{,}2$ kg, écart type inférieur à $0{,}5$ kg, et au moins $85$ % des sacs dans l’intervalle $[24{,}7 ; 25{,}3]$. La machine A a une moyenne de $24{,}96$ kg, un écart type de $0{,}31$ kg et $88$ % de sacs dans l’intervalle. Pour la machine B, $50$ sacs donnent : $[24{,}5 ; 24{,}7[$ : $5$ sacs ; $[24{,}7 ; 24{,}9[$ : $10$ ; $[24{,}9 ; 25{,}1[$ : $20$ ; $[25{,}1 ; 25{,}3[$ : $10$ ; $[25{,}3 ; 25{,}5[$ : $5$.`,
+    questions: [
+      {
+        ask: r`Calcule la moyenne de la machine B.`,
+        steps: [r`Centres : $24{,}6$ ; $24{,}8$ ; $25$ ; $25{,}2$ ; $25{,}4$, d’effectifs symétriques $5$, $10$, $20$, $10$, $5$.`, r`$\dfrac{5\times 24{,}6+10\times 24{,}8+20\times 25+10\times 25{,}2+5\times 25{,}4}{50}=\dfrac{1\ 250}{50}=25$ kg.`],
+        check: { options: [r`$25$ kg`, r`$24{,}9$ kg`, r`$25{,}1$ kg`, r`$24{,}96$ kg`], correct: 0 },
+      },
+      {
+        ask: r`Calcule l’écart type de la machine B.`,
+        steps: [r`Écarts à $25$ : $\pm 0{,}4$ et $\pm 0{,}2$ ; $\sum n_i(c_i-25)^2=2\times 5\times 0{,}16+2\times 10\times 0{,}04=1{,}6+0{,}8=2{,}4$.`, r`$V=\dfrac{2{,}4}{50}=0{,}048$ et $\sigma=\sqrt{0{,}048}\approx 0{,}22$ kg.`],
+        check: { options: [r`Environ $0{,}22$ kg`, r`Environ $0{,}048$ kg`, r`Environ $0{,}49$ kg`, r`$2{,}4$ kg`], correct: 0 },
+      },
+      {
+        ask: r`Quelle proportion des sacs de B est dans l’intervalle $[24{,}7 ; 25{,}3]$ ?`,
+        steps: [r`Les bornes coïncident avec des bornes de classes : on prend les classes de $24{,}7$ à $25{,}3$.`, r`$10+20+10=40$ sacs sur $50$, soit $80$ %.`],
+        check: { options: [r`$80$ %`, r`$90$ %`, r`$40$ %`, r`$100$ %`], correct: 0 },
+      },
+      {
+        ask: r`Quelle machine faut-il retenir ?`,
+        steps: [r`B : moyenne et écart type conformes, mais $80$ % $<85$ % : B n’est pas retenue.`, r`A : $24{,}96$ est dans l’intervalle, $0{,}31<0{,}5$ et $88$ % $\geq 85$ % : on retient A.`],
+        check: { options: [r`La machine A`, r`La machine B`, r`Les deux`, r`Aucune`], correct: 0 },
       },
     ],
   },
