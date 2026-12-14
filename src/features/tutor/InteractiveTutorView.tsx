@@ -74,7 +74,7 @@ import { pullLearning, startLearningSync } from '../../lib/curriculum/learningCl
 import { MathRenderer, VisualSchemaRenderer, SmartKeyFormulaBox } from '../../components/common/MathRenderer';
 import { MatchPairsExercise } from './MatchPairsExercise';
 import { ChapterTransitionScreen } from './ChapterTransitionScreen';
-import { FullscreenReturnIcon, LessonProgressBar } from './lessonUi';
+import { FullscreenReturnIcon, LessonFlame, LessonProgressBar, LessonStreakLine } from './lessonUi';
 
 export interface InteractiveTutorViewProps {
   userId: string;
@@ -1934,14 +1934,15 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
 
   if (phase === 'session_celebration') {
     return (
-      <div className="max-w-2xl mx-auto py-6 sm:py-10 px-4 space-y-5">
-        {/* KONAN sérieux (2026-12-12) : bilan sobre, sans badge animé */}
-        <div className="space-y-2">
-          <p className="flex items-center gap-1.5 text-[12px] font-semibold uppercase tracking-[0.06em] text-emerald-800 dark:text-emerald-300">
+      <div className="k-stagger max-w-2xl mx-auto py-6 sm:py-10 px-4 space-y-5">
+        {/* Design « aube » (lot 2, 2026-12-14) : bilan clair (la flamme s'est déjà allumée à la fin de la leçon) */}
+        <div className="space-y-2 text-center pt-2">
+          <LessonStreakLine uid={userId} />
+          <p className="flex items-center justify-center gap-1.5 text-[12px] font-black uppercase tracking-[0.09em] text-emerald-700 dark:text-emerald-300">
             <Check className="w-4 h-4" aria-hidden="true" />
             <span>Séance terminée · {subCategoryLabel}</span>
           </p>
-          <h1 className="text-[24px] sm:text-[28px] font-bold text-slate-900 dark:text-white tracking-tight">
+          <h1 className="font-display text-[27px] sm:text-[31px] font-black leading-tight text-slate-900 dark:text-white">
             {mistakeCount === 0 ? 'Séance sans erreur' : 'Bilan de la séance'}
           </h1>
           <p className="text-[14px] text-slate-700 dark:text-slate-300 leading-relaxed">
@@ -1953,20 +1954,20 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
         </div>
 
         {/* Bilan honnête : score du premier coup, erreurs (rattrapage compris) et XP */}
-        <div className="grid grid-cols-3 divide-x divide-slate-200 dark:divide-slate-800 rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-center">
-          <div className="px-2 py-3">
-            <p className="text-[12px] text-slate-600 dark:text-slate-400">Score</p>
-            <p className="text-[20px] font-bold text-slate-900 dark:text-white tabular-nums">{sessionScorePct === null ? '—' : `${sessionScorePct} %`}</p>
+        <div className="grid grid-cols-3 gap-2.5 text-center">
+          <div className="rounded-2xl border-2 border-emerald-500 bg-emerald-50 px-2 py-2.5 dark:border-emerald-400/60 dark:bg-emerald-400/10">
+            <p className="text-[11.5px] font-black uppercase tracking-wide text-emerald-700 dark:text-emerald-300">Score</p>
+            <p className="font-display text-[22px] font-black text-slate-900 dark:text-white tabular-nums">{sessionScorePct === null ? '—' : `${sessionScorePct} %`}</p>
             <p className="text-[11px] text-slate-600 dark:text-slate-400">du premier coup</p>
           </div>
-          <div className="px-2 py-3">
-            <p className="text-[12px] text-slate-600 dark:text-slate-400">Erreurs</p>
-            <p className={`text-[20px] font-bold tabular-nums ${mistakeCount ? 'text-orange-700 dark:text-orange-300' : 'text-slate-900 dark:text-white'}`}>{mistakeCount}</p>
+          <div className={`rounded-2xl border-2 px-2 py-2.5 ${mistakeCount ? 'border-orange-400 bg-orange-50 dark:border-orange-400/60 dark:bg-orange-400/10' : 'border-slate-300 bg-white/60 dark:border-white/15 dark:bg-white/5'}`}>
+            <p className={`text-[11.5px] font-black uppercase tracking-wide ${mistakeCount ? 'text-orange-700 dark:text-orange-300' : 'text-slate-500 dark:text-slate-400'}`}>Erreurs</p>
+            <p className="font-display text-[22px] font-black tabular-nums text-slate-900 dark:text-white">{mistakeCount}</p>
             <p className="text-[11px] text-slate-600 dark:text-slate-400">rattrapage compris</p>
           </div>
-          <div className="px-2 py-3">
-            <p className="text-[12px] text-slate-600 dark:text-slate-400">XP</p>
-            <p className="text-[20px] font-bold text-slate-900 dark:text-white tabular-nums">+{sessionXp}</p>
+          <div className="rounded-2xl border-2 border-amber-400 bg-amber-50 px-2 py-2.5 dark:border-amber-400/60 dark:bg-amber-400/10">
+            <p className="text-[11.5px] font-black uppercase tracking-wide text-amber-700 dark:text-amber-300">XP</p>
+            <p className="font-display text-[22px] font-black text-slate-900 dark:text-white tabular-nums">+{sessionXp}</p>
             <p className="text-[11px] text-slate-600 dark:text-slate-400">{mistakeCount ? `${sessionBaseXp} − ${sessionBaseXp - sessionXp}` : `sur ${sessionBaseXp}`}</p>
           </div>
         </div>
@@ -1975,8 +1976,8 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
         )}
 
         {/* Récapitulatif des points maîtrisés */}
-        <div className="p-4 sm:p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3">
-          <h2 className="text-[12px] font-semibold uppercase tracking-[0.06em] text-slate-600 dark:text-slate-400">
+        <div className="k-card p-4 sm:p-5 space-y-3">
+          <h2 className="k-label">
             Leçons faites ({items.length}) · réussite du premier coup
           </h2>
           <div className="space-y-2">
@@ -2010,7 +2011,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
           <button
             type="button"
             onClick={afterShine(handleFinishAndExit)}
-            className="w-full h-12 rounded-lg text-[16px] cursor-pointer flex items-center justify-center gap-2 konan-btn"
+            className="k-btn"
           >
             <span>Enregistrer et terminer</span>
             <ArrowRight className="w-5 h-5" aria-hidden="true" />
@@ -2701,16 +2702,19 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
         const remainingInChapter = currentItem.totalPointsInChapter - (currentItem.pointIndexInChapter + 1);
         const isLastOfSession = activeItemIndex >= items.length - 1;
         return (
-          <div className="rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 px-5 pt-6 pb-6 sm:px-8 space-y-5">
-            <div className="space-y-2">
-              <p className="flex items-center gap-1.5 text-[12px] font-semibold uppercase tracking-[0.06em] text-emerald-800 dark:text-emerald-300">
+          // Design « aube » (lot 2, 2026-12-14) : le moment « film » de la fin de leçon, la flamme bleue s'allume
+          <div className="k-stagger space-y-5 pt-2">
+            <div className="space-y-3 text-center">
+              <LessonFlame uid={userId} />
+              <LessonStreakLine uid={userId} />
+              <p className="flex items-center justify-center gap-1.5 text-[12px] font-black uppercase tracking-[0.09em] text-emerald-700 dark:text-emerald-300">
                 <CheckCircle2 className="w-4 h-4" aria-hidden="true" />
                 Leçon terminée{items.length > 1 ? ` · ${activeItemIndex + 1} sur ${items.length} de la séance` : ''}
               </p>
-              <h2 className="text-[22px] font-bold leading-snug text-slate-900 dark:text-white">
+              <h2 className="font-display text-[25px] font-black leading-tight text-slate-900 dark:text-white">
                 <MathRenderer text={currentPoint?.title || ''} />
               </h2>
-              <p className="text-[14px] text-slate-700 dark:text-slate-300">
+              <p className="text-[14px] text-slate-600 dark:text-slate-300">
                 {currentItem.isLastPointOfChapter
                   ? `C’était la dernière leçon du chapitre « ${currentItem.chapterTitle} ».`
                   : `Il reste ${remainingInChapter} leçon${remainingInChapter > 1 ? 's' : ''} dans le chapitre « ${currentItem.chapterTitle} ».`}
@@ -2718,19 +2722,19 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
             </div>
 
             {pointExercises.length > 0 && (
-              <dl className="grid grid-cols-3 divide-x divide-slate-200 dark:divide-slate-800 rounded-lg border border-slate-200 dark:border-slate-800 text-center">
-                <div className="px-2 py-3">
-                  <dt className="text-[12px] text-slate-600 dark:text-slate-400">Du premier coup</dt>
-                  <dd className="mt-0.5 text-[20px] font-bold tabular-nums text-slate-900 dark:text-white">{firstTry}/{pointExercises.length}</dd>
+              <dl className="grid grid-cols-3 gap-2.5 text-center">
+                <div className="rounded-2xl border-2 border-emerald-500 bg-emerald-50 px-2 pb-2.5 pt-2 dark:border-emerald-400/60 dark:bg-emerald-400/10">
+                  <dt className="text-[11.5px] font-black uppercase tracking-wide text-emerald-700 dark:text-emerald-300">Premier coup</dt>
+                  <dd className="mt-1 font-display text-[22px] font-black tabular-nums text-slate-900 dark:text-white">{firstTry}/{pointExercises.length}</dd>
                 </div>
                 {/* XP de la séance (vrais chiffres : barème de la séance moins 1 XP par erreur, rattrapage compris) : ils comptent pour la ligue */}
-                <div className="px-2 py-3">
-                  <dt className="text-[12px] text-slate-600 dark:text-slate-400">XP</dt>
-                  <dd className="mt-0.5 text-[20px] font-bold tabular-nums text-slate-900 dark:text-white">+{sessionXp}</dd>
+                <div className="rounded-2xl border-2 border-amber-400 bg-amber-50 px-2 pb-2.5 pt-2 dark:border-amber-400/60 dark:bg-amber-400/10">
+                  <dt className="text-[11.5px] font-black uppercase tracking-wide text-amber-700 dark:text-amber-300">XP</dt>
+                  <dd className="mt-1 font-display text-[22px] font-black tabular-nums text-slate-900 dark:text-white">+{sessionXp}</dd>
                 </div>
-                <div className="px-2 py-3">
-                  <dt className="text-[12px] text-slate-600 dark:text-slate-400">Erreur{missedCount > 1 ? 's' : ''}</dt>
-                  <dd className={`mt-0.5 text-[20px] font-bold tabular-nums ${missedCount ? 'text-orange-700 dark:text-orange-300' : 'text-slate-900 dark:text-white'}`}>{missedCount}</dd>
+                <div className={`rounded-2xl border-2 px-2 pb-2.5 pt-2 ${missedCount ? 'border-orange-400 bg-orange-50 dark:border-orange-400/60 dark:bg-orange-400/10' : 'border-slate-300 bg-white/60 dark:border-white/15 dark:bg-white/5'}`}>
+                  <dt className={`text-[11.5px] font-black uppercase tracking-wide ${missedCount ? 'text-orange-700 dark:text-orange-300' : 'text-slate-500 dark:text-slate-400'}`}>Erreur{missedCount > 1 ? 's' : ''}</dt>
+                  <dd className="mt-1 font-display text-[22px] font-black tabular-nums text-slate-900 dark:text-white">{missedCount}</dd>
                 </div>
               </dl>
             )}
@@ -2740,7 +2744,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
 
             {/* KONAN Pro : méthode Feynman à la demande, après chaque leçon */}
             {canExplain && !isFeynman && currentPoint && !explainedPointIds.has(currentPoint.id) && (
-              <div className="rounded-lg border border-slate-200 dark:border-slate-800 p-4 space-y-2.5">
+              <div className="k-card p-4 space-y-2.5">
                 <div className="flex items-center justify-between gap-2">
                   <p className="text-[15px] font-semibold text-slate-900 dark:text-white flex items-center gap-2">
                     <Mic className="w-[18px] h-[18px] text-slate-600 dark:text-slate-400" aria-hidden="true" /> Explique la leçon à KONÉ
@@ -2760,7 +2764,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
               <button
                 type="button"
                 onClick={afterShine(handleContinueToNextLesson)}
-                className="w-full h-12 rounded-lg bg-blue-600 hover:bg-blue-700 text-white dark:bg-blue-600 dark:hover:bg-blue-500 text-[16px] font-semibold flex items-center justify-center gap-2 cursor-pointer"
+                className="k-btn"
               >
                 {currentItem.isLastPointOfChapter && !currentItem.isReview
                   ? 'Continuer'

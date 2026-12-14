@@ -3635,8 +3635,9 @@ export function App() {
         </ViewErrorBoundary>
       </main>
 
-      {/* Séance sortie du plein écran (bouton retour, geste) : petit bouton pour y revenir, jamais bloquant */}
-      {inSessionView && !isFullscreenNow && isFullscreenSupported() && (
+      {/* Séance sortie du plein écran (bouton retour, geste) : petit bouton pour y revenir, jamais bloquant.
+          Mini-leçon : l'icône est dans l'en-tête de la leçon (lot 2 « aube »), le bouton flottant cachait « Continuer ». */}
+      {inSessionView && activeView !== 'tutor' && !isFullscreenNow && isFullscreenSupported() && (
         <button
           type="button"
           onClick={enterSessionFullscreen}
