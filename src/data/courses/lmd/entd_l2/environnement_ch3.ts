@@ -1,5 +1,174 @@
 import type { CurriculumChapter } from '../../../../lib/curriculum/types';
 import { makePoint, qcm, relier, relierStep, trou, vraiFaux } from './_helpers';
+import { chaines, droiteNum, echanges, etoile, plan, processus } from './_figures';
+
+// Schémas dessinés par le code : contenu de la carte, jamais les données de la question.
+const FIG = {
+  tiers: chaines(
+    'Les trois tiers physiques du numérique',
+    'Le « cloud » repose sur du matériel : le numérique pèse environ 3 à 4 % des émissions mondiales de gaz à effet de serre.',
+    ['Terminaux', 'Réseaux', 'Centres de données'],
+    [['smartphones,\nordinateurs,\nobjets connectés', 'antennes, fibre,\ncâbles sous-marins', 'serveurs,\nstockage,\nclimatisation']],
+    ['blue', 'violet', 'orange'],
+  ),
+  materiel: echanges('Le nuage est fait de matière', 'Une photo « dans le cloud » occupe des disques alimentés et refroidis en permanence.', [
+    { gauche: 'Photo\n« dans le nuage »', droite: 'Centre de\ndonnées', aller: 'stockée sur disques', retour: 'électricité, froid', couleurs: ['blue', 'orange'] },
+  ]),
+  cycleVie: processus('Le cycle de vie d’un équipement numérique', 'Cinq étapes, de la mine au réemploi ou à l’abandon.', {
+    direction: 'vertical',
+    steps: [
+      { label: '1. Extraction', sublabel: 'cuivre, cobalt, lithium, terres rares, or', kind: 'start', color: 'slate' },
+      { label: '2. Fabrication', sublabel: 'étape la plus émettrice pour les terminaux', kind: 'process', color: 'orange' },
+      { label: '3. Transport', sublabel: 'distribution mondiale', kind: 'process', color: 'blue' },
+      { label: '4. Usage', sublabel: 'électricité, selon le mix du pays', kind: 'process', color: 'violet' },
+      { label: '5. Fin de vie', sublabel: 'réemploi, recyclage ou abandon', kind: 'end', color: 'green' },
+    ],
+  }),
+  dureeVie: chaines(
+    'Garder plus longtemps (kg équivalent CO₂)',
+    'Exemple de la carte : fabrication 60 kg, usage 4 kg par an ; la fabrication est répartie sur plus d’années.',
+    ['Durée', 'Empreinte totale', 'Par an'],
+    [
+      ['2 ans', '60 + 2 × 4 = 68', '68 ÷ 2 = 34'],
+      ['4 ans', '60 + 4 × 4 = 76', '76 ÷ 4 = 19'],
+    ],
+    ['slate', 'blue', 'green'],
+  ),
+  impacts: etoile(
+    'Au-delà du carbone',
+    'Le carbone n’est qu’une partie de l’impact du numérique.',
+    'Impacts du\nnumérique',
+    [
+      { label: 'Carbone', color: 'slate' },
+      { label: 'Métaux\ncobalt, manganèse,\ngraphite', color: 'orange' },
+      { label: 'Eau\nrefroidissement,\npuces', color: 'blue' },
+      { label: 'Toxicité\nsols et eaux', color: 'violet' },
+    ],
+    'slate',
+  ),
+  mix: chaines(
+    'Le même serveur, deux pays',
+    'L’impact de l’usage dépend de la façon dont l’électricité est produite.',
+    ['Électricité surtout…', 'Chaque kilowattheure'],
+    [
+      ['thermique : charbon,\ngaz, fioul', 'émet beaucoup'],
+      ['hydraulique\nou solaire', 'émet peu'],
+    ],
+    ['slate', 'orange'],
+  ),
+  conso: droiteNum('Consommation des centres de données (en TWh par an)', 'Agence internationale de l’énergie (2025) : l’IA est le principal moteur de la hausse.', {
+    min: 0,
+    max: 1000,
+    pas: 200,
+    intervalles: [{ from: 415, to: 945, color: 'orange', label: 'hausse projetée' }],
+    points: [
+      { x: 415, color: 'blue', below: '2024 : 415' },
+      { x: 945, color: 'orange', below: '2030 : 945' },
+    ],
+  }),
+  deuxMoments: chaines(
+    'Les deux moments de l’impact d’une IA',
+    'S’y ajoutent l’eau de refroidissement et le renouvellement rapide des processeurs.',
+    ['Moment', 'Coût'],
+    [
+      ['Entraînement', 'élevé, mais ponctuel :\ndes semaines de calcul'],
+      ['Utilisation', 'faible par requête,\nmais des milliards de requêtes'],
+    ],
+    ['slate', 'violet'],
+  ),
+  cumul: plan('L’usage finit par dominer', 'Un impact minuscule répété des milliards de fois devient énorme : le cumul de l’usage dépasse le coût ponctuel de l’entraînement.', {
+    xMin: 0,
+    xMax: 10,
+    yMin: 0,
+    yMax: 8,
+    pas: 0,
+    hauteur: 260,
+    xLabel: 'temps',
+    yLabel: 'énergie cumulée',
+    segments: [
+      { a: [0.4, 0], b: [0.4, 3], color: 'orange', width: 2.5 },
+      { a: [0.4, 3], b: [9.6, 3], color: 'orange', width: 2.5 },
+      { a: [0.4, 0], b: [9.6, 7.4], color: 'violet', width: 2.5 },
+    ],
+    textes: [
+      { at: [7.6, 2.4], text: 'entraînement (ponctuel)', color: 'orange', bold: true },
+      { at: [6.6, 6.6], text: 'utilisation (cumul)', color: 'violet', bold: true },
+    ],
+  }),
+  pue: chaines(
+    'Calculer le PUE',
+    'Exemple de la carte : toujours au moins 1 ; plus il est proche de 1, moins on gaspille.',
+    ['Énergie totale', 'Énergie informatique', 'PUE'],
+    [['1 300 MWh', '÷ 1 000 MWh', '= 1,3']],
+    ['slate', 'blue', 'green'],
+  ),
+  climat: chaines(
+    'Climat et mix électrique',
+    'Héberger les données près des utilisateurs est un atout, mais l’empreinte locale dépend de ces deux facteurs.',
+    ['Facteur', 'Effet'],
+    [
+      ['Climat chaud', 'plus de refroidissement,\nPUE plus difficile à réduire'],
+      ['Mix électrique', 'un bon PUE au charbon peut\némettre plus qu’un PUE moyen\nà l’hydroélectricité'],
+    ],
+    ['orange', 'slate'],
+  ),
+  deuxCentres: droiteNum('Comparer deux centres : le PUE', 'Exemple de la carte : A gaspille moins d’énergie, mais B, alimenté surtout à l’hydraulique, peut émettre moins de CO₂.', {
+    min: 1,
+    max: 2,
+    pas: 0.5,
+    points: [
+      { x: 1.3, color: 'orange', label: 'A : 1,3', below: 'gaz' },
+      { x: 1.6, color: 'blue', label: 'B : 1,6', below: 'hydraulique' },
+    ],
+  }),
+  rebond: processus('Quand l’efficacité ne suffit pas', 'Paradoxe de Jevons : il faut aussi interroger les usages (sobriété).', {
+    direction: 'vertical',
+    steps: [
+      { label: 'Les réseaux consomment moins par gigaoctet', kind: 'start', color: 'green' },
+      { label: 'La vidéo en haute définition explose', kind: 'process', color: 'orange' },
+      { label: 'Le gain d’efficacité est annulé', kind: 'end', color: 'slate' },
+    ],
+  }),
+  calcRebond: chaines(
+    'Consommation totale = par unité × volume',
+    'Exemple de la carte : le gain par gigaoctet est plus qu’effacé par la hausse des usages.',
+    ['Par gigaoctet', 'Volume d’usage', 'Total'],
+    [['divisée par 2 :\n× 0,5', 'multiplié\npar 3', '0,5 × 3 = 1,5 :\nhausse de 50 %']],
+    ['green', 'orange', 'slate'],
+  ),
+  obsolescence: etoile(
+    'Les formes d’obsolescence',
+    'L’obsolescence programmée, durée de vie délibérément réduite, est un délit dans certains pays.',
+    'Appareil\nobsolète',
+    [
+      { label: 'Technique\npièce irremplaçable', color: 'orange' },
+      { label: 'Logicielle\nmises à jour\nincompatibles', color: 'blue' },
+      { label: 'Psychologique\nmode, marketing', color: 'violet' },
+      { label: 'Programmée\ndurée réduite exprès', color: 'slate' },
+    ],
+    'slate',
+  ),
+  remedes: chaines(
+    'Repérer la cause, choisir le remède',
+    'Exemples de la carte.',
+    ['Cause', 'Forme', 'Remède'],
+    [
+      ['batterie collée,\nimpossible à changer', 'technique', 'appareils réparables,\npièces détachées'],
+      ['application refusée\nsur un vieux système', 'logicielle', 'mises à jour\nassurées longtemps'],
+    ],
+    ['slate', 'orange', 'green'],
+  ),
+  paradoxe: chaines(
+    'Le paradoxe de la dématérialisation',
+    'Dématérialiser évite certains impacts mais en déplace d’autres : le bilan net se calcule.',
+    ['Ce que l’on évite', 'Ce que l’on déplace'],
+    [
+      ['papier, impressions,\ncourrier', 'terminaux et\nleur fabrication'],
+      ['déplacements,\nstocks physiques', 'réseaux, centres\nde données'],
+    ],
+    ['green', 'orange'],
+  ),
+};
 
 const C3 = 'lmd_entd_l2_environnement_ch3';
 
@@ -55,6 +224,7 @@ export const ENVIRONNEMENT_CH3: CurriculumChapter = {
             "• **Réseaux** : antennes, fibre, routeurs, câbles sous-marins.\n" +
             "• **Centres de données** : serveurs, stockage et climatisation.\n" +
             "Le numérique pèse environ 3 à 4 % des émissions mondiales de gaz à effet de serre.",
+          visualSchema: FIG.tiers,
           exercise: qcm(
             `${C3}_p1_q1`,
             "Les antennes relais, la fibre optique et les câbles sous-marins appartiennent à quel tiers du numérique ?",
@@ -73,6 +243,7 @@ export const ENVIRONNEMENT_CH3: CurriculumChapter = {
             "Le mot « cloud » (nuage) fait croire à un numérique sans matière.\n" +
             "• **Réalité** : chaque photo stockée « dans le nuage » occupe des disques dans un centre de données, alimenté et refroidi en permanence.\n" +
             "• **Ordre de grandeur** : environ 3 à 4 % des émissions mondiales de gaz à effet de serre.",
+          visualSchema: FIG.materiel,
           exercise: vraiFaux(
             `${C3}_p1_q2`,
             "Vrai ou faux : les fichiers stockés « dans le cloud » n’ont aucun impact environnemental, car ils sont immatériels.",
@@ -93,6 +264,7 @@ export const ENVIRONNEMENT_CH3: CurriculumChapter = {
             "• **3. Transport** : distribution mondiale.\n" +
             "• **4. Usage** : électricité, impact selon le mix électrique du pays.\n" +
             "• **5. Fin de vie** : réemploi, recyclage ou abandon.",
+          visualSchema: FIG.cycleVie,
           exercise: trou(
             `${C3}_p1_q3`,
             "Pour un smartphone ou un ordinateur portable, l’étape du cycle de vie la plus émettrice est la ___.",
@@ -111,6 +283,7 @@ export const ENVIRONNEMENT_CH3: CurriculumChapter = {
             "On répartit l’empreinte de fabrication sur les années d’utilisation.\n" +
             "• **Méthode** : (fabrication + nombre d’années × usage annuel) ÷ nombre d’années.\n" +
             "• **Exemple** : fabrication 60 kg, usage 4 kg par an ; sur 2 ans : 68 ÷ 2 = 34 kg par an ; sur 4 ans : 76 ÷ 4 = 19 kg par an.",
+          visualSchema: FIG.dureeVie,
           exercise: qcm(
             `${C3}_p1_q4`,
             "Un ordinateur portable a une empreinte de fabrication de 250 kg équivalent CO₂ et de 10 kg par an pour son usage. Quelle est son empreinte par année d’utilisation s’il est gardé 5 ans ?",
@@ -130,6 +303,7 @@ export const ENVIRONNEMENT_CH3: CurriculumChapter = {
             "• **Métaux** : épuisement des ressources, liens avec les pays miniers africains (cobalt, manganèse, graphite).\n" +
             "• **Eau** : refroidissement des centres de données, fabrication des puces.\n" +
             "• **Toxicité** : pollution des sols et des eaux à l’extraction et en fin de vie.",
+          visualSchema: FIG.impacts,
           exercise: qcm(
             `${C3}_p1_q5`,
             "La fabrication des puces électroniques et le refroidissement des centres de données exercent surtout une pression sur quelle ressource ?",
@@ -149,6 +323,7 @@ export const ENVIRONNEMENT_CH3: CurriculumChapter = {
             "• **Mix surtout thermique** (charbon, gaz, fioul) : chaque kilowattheure émet beaucoup.\n" +
             "• **Mix surtout hydraulique ou solaire** : chaque kilowattheure émet peu.\n" +
             "• **Conséquence** : le même serveur, utilisé de la même façon, a une empreinte d’usage différente selon le pays.",
+          visualSchema: FIG.mix,
           exercise: trou(
             `${C3}_p1_q6`,
             "La part du charbon, du gaz, de l’hydraulique et du solaire dans la production d’électricité d’un pays s’appelle son ___ électrique.",
@@ -216,6 +391,7 @@ export const ENVIRONNEMENT_CH3: CurriculumChapter = {
             "• **2024** : environ 415 TWh consommés par les centres de données.\n" +
             "• **Part** : près de 1,5 % de la consommation mondiale d’électricité.\n" +
             "• **2030** : environ 945 TWh projetés, l’IA étant le principal moteur.",
+          visualSchema: FIG.conso,
           exercise: qcm(
             `${C3}_p2_q1`,
             "La consommation des centres de données doit passer d’environ 415 TWh en 2024 à environ 945 TWh en 2030. Par combien est-elle à peu près multipliée ?",
@@ -236,6 +412,7 @@ export const ENVIRONNEMENT_CH3: CurriculumChapter = {
             "• **Utilisation (inférence)** : chaque requête consomme peu, mais il y a des milliards de requêtes.\n" +
             "• **Au total** : l’inférence finit par peser plus que l’entraînement.\n" +
             "S’y ajoutent l’eau de refroidissement et le renouvellement rapide des processeurs.",
+          visualSchema: FIG.deuxMoments,
           exercise: trou(
             `${C3}_p2_q2`,
             "La phase où une IA déjà entraînée répond aux requêtes des utilisateurs s’appelle l’___.",
@@ -255,6 +432,7 @@ export const ENVIRONNEMENT_CH3: CurriculumChapter = {
             "• **Piège** : ne regarder que l’entraînement, spectaculaire mais ponctuel.\n" +
             "• **Réalité** : l’usage quotidien, multiplié par des milliards de requêtes, finit par dominer.\n" +
             "• **Leçon** : chaque usage inutile d’une IA a un coût environnemental.",
+          visualSchema: FIG.cumul,
           exercise: vraiFaux(
             `${C3}_p2_q3`,
             "Vrai ou faux : comme chaque requête à une IA consomme très peu, l’utilisation des IA a un impact négligeable par rapport à leur entraînement.",
@@ -273,6 +451,7 @@ export const ENVIRONNEMENT_CH3: CurriculumChapter = {
             "• **Formule** : énergie totale du centre ÷ énergie des équipements informatiques.\n" +
             "• **Lecture** : toujours au moins égal à 1 ; plus il est proche de 1, moins on gaspille.\n" +
             "• **Exemple** : 1 300 MWh au total pour 1 000 MWh informatiques donnent un PUE de 1,3.",
+          visualSchema: FIG.pue,
           formula: {
             name: 'PUE',
             formula: '\\text{PUE} = \\dfrac{\\text{énergie totale du centre}}{\\text{énergie des équipements informatiques}}',
@@ -296,6 +475,7 @@ export const ENVIRONNEMENT_CH3: CurriculumChapter = {
             "• **Climat chaud** : besoins de refroidissement plus élevés, PUE plus difficile à réduire.\n" +
             "• **Mix électrique** : un bon PUE alimenté au charbon peut émettre plus qu’un PUE moyen alimenté à l’hydroélectricité.\n" +
             "• **Souveraineté numérique** : héberger les données près des utilisateurs est un atout, mais l’empreinte locale dépend du climat et du mix.",
+          visualSchema: FIG.climat,
           exercise: qcm(
             `${C3}_p2_q5`,
             "Pourquoi est-il plus difficile d’obtenir un PUE proche de 1 dans un pays tropical ?",
@@ -320,6 +500,7 @@ export const ENVIRONNEMENT_CH3: CurriculumChapter = {
             "• **Centre A** : PUE 1,3, électricité surtout au gaz.\n" +
             "• **Centre B** : PUE 1,6, électricité surtout hydraulique.\n" +
             "• **Conclusion** : A gaspille moins d’énergie, mais B peut émettre moins de CO₂, car son électricité est peu carbonée.",
+          visualSchema: FIG.deuxCentres,
           exercise: trou(
             `${C3}_p2_q6`,
             "Un centre de données dont le PUE est de 1,1 est plus ___ qu’un centre dont le PUE est de 1,7.",
@@ -387,6 +568,7 @@ export const ENVIRONNEMENT_CH3: CurriculumChapter = {
             "• **Définition** : un gain d’efficacité peut être annulé par la hausse des usages qu’il provoque.\n" +
             "• **Exemple** : les réseaux consomment moins par gigaoctet, mais la vidéo en haute définition a explosé.\n" +
             "• **Leçon** : l’efficacité ne suffit pas, il faut aussi interroger les usages (sobriété).",
+          visualSchema: FIG.rebond,
           exercise: trou(
             `${C3}_p3_q1`,
             "Le phénomène par lequel un gain d’efficacité est annulé par la hausse des usages qu’il provoque s’appelle l’effet ___.",
@@ -405,6 +587,7 @@ export const ENVIRONNEMENT_CH3: CurriculumChapter = {
             "On multiplie les deux évolutions.\n" +
             "• **Formule** : consommation totale = consommation par unité × volume d’usage.\n" +
             "• **Exemple** : consommation par gigaoctet divisée par 2 (× 0,5), volume multiplié par 3 ; total : 0,5 × 3 = 1,5, soit une hausse de 50 %.",
+          visualSchema: FIG.calcRebond,
           formula: {
             name: 'Effet rebond',
             formula: '\\text{consommation totale} = \\text{consommation par unité} \\times \\text{volume d’usage}',
@@ -429,6 +612,7 @@ export const ENVIRONNEMENT_CH3: CurriculumChapter = {
             "• **Logicielle** : les mises à jour ne sont plus compatibles avec l’appareil.\n" +
             "• **Psychologique** : la mode et le marketing poussent à renouveler.\n" +
             "• **Obsolescence programmée** : durée de vie délibérément réduite, un délit dans certains pays.",
+          visualSchema: FIG.obsolescence,
           exercise: qcm(
             `${C3}_p3_q3`,
             "Une tablette fonctionne parfaitement, mais sa propriétaire la remplace parce qu’une publicité présente le nouveau modèle comme indispensable. De quelle obsolescence s’agit-il ?",
@@ -448,6 +632,7 @@ export const ENVIRONNEMENT_CH3: CurriculumChapter = {
             "• **Batterie collée impossible à changer** : obsolescence technique.\n" +
             "• **Application bancaire qui refuse de s’installer sur un vieux système** : obsolescence logicielle.\n" +
             "• **Remèdes** : appareils réparables, pièces détachées disponibles, mises à jour assurées longtemps.",
+          visualSchema: FIG.remedes,
           exercise: trou(
             `${C3}_p3_q4`,
             "Un ordinateur en bon état devient inutilisable parce que les nouvelles versions du système ne sont plus compatibles avec lui : c’est une obsolescence ___.",
@@ -467,6 +652,7 @@ export const ENVIRONNEMENT_CH3: CurriculumChapter = {
             "• **Ce que l’on évite** : papier, impressions, courrier, déplacements (paiement par mobile), stocks physiques.\n" +
             "• **Ce que l’on déplace** : vers les terminaux et leur fabrication, vers les réseaux et les centres de données, avec des usages multipliés.\n" +
             "• **Règle** : le bilan net doit être calculé, pas supposé.",
+          visualSchema: FIG.paradoxe,
           exercise: vraiFaux(
             `${C3}_p3_q5`,
             "Vrai ou faux : remplacer un service papier par un service numérique est toujours meilleur pour l’environnement.",

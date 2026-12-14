@@ -1,5 +1,173 @@
 import type { CurriculumChapter } from '../../../../lib/curriculum/types';
 import { makePoint, qcm, relier, relierStep, trou, vraiFaux } from './_helpers';
+import { chaines, cycle, echanges, entonnoir, etoile, frise, plan, processus, pyramide } from './_figures';
+
+// Schémas dessinés par le code : contenu de la carte, jamais les données de la question.
+type Pt = [number, number];
+const rect = (x1: number, y1: number, x2: number, y2: number): Pt[] => [[x1, y1], [x2, y1], [x2, y2], [x1, y2]];
+const FIG = {
+  flux: entonnoir(
+    'Le flux mondial des déchets électroniques',
+    'Rapport mondial de l’UNITAR et de l’UIT (2024) : l’essentiel du flux échappe à une filière documentée.',
+    [{ label: 'environ 62 millions de tonnes' }, { label: 'environ 1/5 documenté' }],
+    [{ apres: 0, text: 'produites dans\nle monde en 2022' }],
+  ),
+  part: plan('Ce qui échappe au recyclage documenté', 'Exemple de la carte : 40 000 tonnes produites donnent 8 000 tonnes documentées et 32 000 tonnes non documentées.', {
+    xMin: 0,
+    xMax: 20,
+    yMin: 0,
+    yMax: 6,
+    pas: 0,
+    axes: false,
+    hauteur: 150,
+    zones: [
+      { pts: rect(1, 2, 4.6, 4.4), color: 'green' },
+      { pts: rect(4.6, 2, 19, 4.4), color: 'orange' },
+    ],
+    textes: [
+      { at: [2.8, 3.2], text: '20 %', color: 'green', bold: true, size: 12 },
+      { at: [11.8, 3.2], text: '80 % : non documenté', color: 'orange', bold: true, size: 12 },
+      { at: [2.8, 5.1], text: 'documenté', color: 'green', size: 10 },
+      { at: [2.8, 1.2], text: '8 000 t', color: 'green', size: 10 },
+      { at: [11.8, 1.2], text: '32 000 t', color: 'orange', size: 10 },
+    ],
+  }),
+  substances: pyramide('Un flux dangereux et précieux', 'L’enjeu : récupérer la valeur sans exposer les travailleurs ni polluer les milieux.', {
+    style: 'stack',
+    layers: [
+      { badge: '1', title: 'Substances dangereuses', subtitle: 'plomb, mercure, cadmium, retardateurs de flamme bromés', color: 'orange' },
+      { badge: '2', title: 'Métaux précieux', subtitle: 'or, argent, cuivre, palladium', color: 'green' },
+    ],
+  }),
+  mineUrbaine: chaines(
+    'La mine urbaine',
+    'Une ressource pour l’économie locale, sans ouvrir de nouvelles mines.',
+    ['Source', 'Métaux'],
+    [
+      ['minerai extrait\nd’une mine', 'parfois moins\nconcentrés'],
+      ['téléphones\nrecyclés', 'parfois plus d’or\npar tonne'],
+    ],
+    ['slate', 'orange'],
+  ),
+  informel: processus('La filière informelle', 'Les fumées toxiques menacent la santé des travailleurs et des riverains.', {
+    direction: 'vertical',
+    steps: [
+      { label: 'Équipements d’occasion importés', sublabel: 'parfois proches de la fin de vie', kind: 'start', color: 'slate' },
+      { label: 'Démantèlement manuel', sublabel: 'brûlage des câbles à l’air libre', kind: 'process', color: 'orange' },
+      { label: 'Fumées toxiques, sols et eaux pollués', kind: 'end', color: 'orange' },
+    ],
+  }),
+  integrer: chaines(
+    'Chasser ou intégrer les réparateurs ?',
+    'L’informel crée des revenus et des compétences de réparation.',
+    ['Réponse', 'Effet'],
+    [
+      ['interdire, chasser', 'revenu perdu, activité\npoursuivie ailleurs'],
+      ['filière formelle', 'formation, protection,\ncollecte, prix juste'],
+    ],
+    ['slate', 'green'],
+  ),
+  lineaire: frise('L’économie linéaire', 'On consomme sans cesse de nouvelles ressources et les déchets augmentent.', [
+    { date: 'Ressources', label: 'extraction\nde minerais', color: 'slate' },
+    { date: 'Production', label: 'fabrication', color: 'blue' },
+    { date: 'Consommation', label: 'achat,\nutilisation', color: 'violet' },
+    { date: 'Déchet', label: 'ordinateur\nusagé', color: 'orange' },
+  ]),
+  circulaire: cycle('L’économie circulaire', 'Préserver la valeur le plus longtemps possible ; le recyclage n’intervient qu’en dernier.', {
+    centerLabel: 'Boucle',
+    centerSublabel: 'ordinateur',
+    nodes: [
+      { title: 'Utilisation', color: 'blue' },
+      { title: 'Collecte, diagnostic', color: 'slate' },
+      { title: 'Réparation, reconditionnement', color: 'violet' },
+      { title: 'Nouvel utilisateur', color: 'green' },
+    ],
+  }),
+  hierarchie: pyramide('La hiérarchie des modes de traitement', 'Du meilleur au pire : l’élimination n’est qu’un dernier recours.', {
+    style: 'stack',
+    layers: [
+      { badge: '1', title: 'Prévention', subtitle: 'ne pas produire le déchet', color: 'green' },
+      { badge: '2', title: 'Réemploi', subtitle: 'réparation, don, revente', color: 'green' },
+      { badge: '3', title: 'Remise à neuf', subtitle: 'reconditionnement', color: 'blue' },
+      { badge: '4', title: 'Recyclage', subtitle: 'récupération des matières', color: 'blue' },
+      { badge: '5', title: 'Valorisation énergétique', color: 'orange' },
+      { badge: '6', title: 'Élimination', subtitle: 'en dernier recours', color: 'slate' },
+    ],
+  }),
+  rep: echanges('La responsabilité élargie du producteur', 'Principe pollueur-payeur : elle finance la collecte et incite à l’écoconception.', [
+    { gauche: 'Fabricant ou\nimportateur', droite: 'Collecte et\ntraitement', aller: 'prend en charge', couleurs: ['blue', 'green'] },
+  ]),
+  incitatif: chaines(
+    'L’effet incitatif de la REP',
+    'Le producteur qui paie la fin de vie conçoit autrement.',
+    ['Avant', 'Avec la REP'],
+    [
+      ['produit collé', 'vis plutôt que colle'],
+      ['impossible\nà démonter', 'matériaux faciles\nà séparer'],
+      ['fin de vie\ncoûteuse', 'pièces détachées\ndisponibles'],
+    ],
+    ['slate', 'green'],
+  ),
+  responsable: etoile(
+    'Les dimensions du numérique responsable',
+    'Réduire les impacts négatifs tout en maximisant les bénéfices.',
+    'Numérique\nresponsable',
+    [
+      { label: 'Environnementale\ncarbone, ressources,\ndéchets', color: 'green' },
+      { label: 'Sociale\ntravail, accessibilité,\ninclusion', color: 'violet' },
+      { label: 'Économique\ncoûts, durée de vie,\nréparation', color: 'blue' },
+    ],
+    'slate',
+  ),
+  greenIt: etoile(
+    'Le Green IT',
+    'Réduire l’empreinte du numérique lui-même.',
+    'Green IT',
+    [
+      { label: 'Écoconception\ndes services', color: 'blue' },
+      { label: 'Achats\nresponsables', color: 'violet' },
+      { label: 'Durée de vie\nallongée', color: 'green' },
+    ],
+    'green',
+  ),
+  itForGreen: etoile(
+    'L’IT for Green',
+    'Utiliser le numérique pour réduire d’autres impacts.',
+    'IT for Green',
+    [
+      { label: 'Réseaux électriques\nintelligents', color: 'blue' },
+      { label: 'Traçabilité des\nmatières premières', color: 'orange' },
+      { label: 'Télétravail,\nvisioconférence', color: 'violet' },
+    ],
+    'green',
+  ),
+  deuxApproches: chaines(
+    'Green IT ou IT for Green ?',
+    'Les deux se complètent : un outil IT for Green doit lui-même être conçu selon le Green IT.',
+    ['Approche', 'Ce que l’on verdit'],
+    [
+      ['Green IT', 'le numérique lui-même :\nappareils, serveurs, logiciels'],
+      ['IT for Green', 'autre chose, grâce au numérique :\nénergie, transport, agriculture'],
+    ],
+    ['slate', 'green'],
+  ),
+  sobriete: processus('Le besoin avant l’efficacité', 'Un gain d’efficacité peut être annulé par l’effet rebond : on interroge d’abord l’usage.', {
+    direction: 'vertical',
+    steps: [
+      { label: 'Un nouvel usage numérique', kind: 'start', color: 'slate' },
+      { label: 'En ai-je vraiment besoin ?', kind: 'decision', color: 'violet', branchLabel: 'Non', branchTarget: 'y renoncer' },
+      { label: 'Le rendre plus efficace', kind: 'end', color: 'green' },
+    ],
+  }),
+  gestes: pyramide('Tous les gestes ne se valent pas', 'La fabrication domine l’empreinte : garder ses appareils plus longtemps passe en premier.', {
+    style: 'stack',
+    layers: [
+      { badge: '1', title: 'Le plus efficace', subtitle: 'allonger la durée de vie des équipements', color: 'green' },
+      { badge: '2', title: 'Ensuite', subtitle: 'réparer, acheter reconditionné, limiter le nombre d’appareils', color: 'blue' },
+      { badge: '3', title: 'Utiles aussi', subtitle: 'qualité vidéo adaptée, tri des données, pas d’envois en double', color: 'slate' },
+    ],
+  }),
+};
 
 const C4 = 'lmd_entd_l2_environnement_ch4';
 
@@ -55,6 +223,7 @@ export const ENVIRONNEMENT_CH4: CurriculumChapter = {
             "• **Volume** : environ 62 millions de tonnes produites dans le monde en 2022.\n" +
             "• **Collecte** : seulement un cinquième environ collecté et recyclé de manière documentée.\n" +
             "• **Source** : rapport mondial de l’UNITAR et de l’UIT (2024).",
+          visualSchema: FIG.flux,
           exercise: qcm(
             `${C4}_p1_q1`,
             "Que signifie le sigle DEEE ?",
@@ -79,6 +248,7 @@ export const ENVIRONNEMENT_CH4: CurriculumChapter = {
             "• **Part documentée** : environ un cinquième, soit 20 %.\n" +
             "• **Part non documentée** : environ quatre cinquièmes, soit 80 %.\n" +
             "• **Exemple** : 40 000 tonnes produites donnent 8 000 tonnes documentées et 32 000 tonnes non documentées.",
+          visualSchema: FIG.part,
           exercise: qcm(
             `${C4}_p1_q2`,
             "Une ville produit 15 000 tonnes de déchets électroniques par an, dont 20 % sont recyclés de manière documentée. Quelle quantité échappe à la filière documentée ?",
@@ -98,6 +268,7 @@ export const ENVIRONNEMENT_CH4: CurriculumChapter = {
             "• **Dangereuses** : plomb, mercure, cadmium, retardateurs de flamme bromés.\n" +
             "• **Précieuses** : or, argent, cuivre, palladium.\n" +
             "• **Enjeu** : récupérer la valeur sans exposer les travailleurs ni polluer les milieux.",
+          visualSchema: FIG.substances,
           exercise: trou(
             `${C4}_p1_q3`,
             "Parmi les substances contenues dans les déchets électroniques, le ___ est un métal précieux que l’on cherche à récupérer.",
@@ -117,6 +288,7 @@ export const ENVIRONNEMENT_CH4: CurriculumChapter = {
             "• **Idée** : certains métaux y sont parfois plus concentrés que dans les minerais extraits des mines.\n" +
             "• **Conséquence** : recycler un téléphone peut fournir plus d’or par tonne que d’exploiter un gisement.\n" +
             "• **Intérêt** : une ressource pour l’économie locale, sans ouvrir de nouvelles mines.",
+          visualSchema: FIG.mineUrbaine,
           exercise: vraiFaux(
             `${C4}_p1_q4`,
             "Vrai ou faux : on parle de « mine urbaine » parce que certains métaux sont parfois plus concentrés dans les déchets électroniques que dans les minerais.",
@@ -135,6 +307,7 @@ export const ENVIRONNEMENT_CH4: CurriculumChapter = {
             "• **Importations d’occasion** : équipements venus d’Europe et d’Asie, parfois proches de la fin de vie.\n" +
             "• **Traitement largement informel** : démantèlement manuel, brûlage des câbles pour récupérer le cuivre.\n" +
             "• **Effets** : fumées toxiques, sols et eaux pollués, santé des travailleurs et des riverains menacée.",
+          visualSchema: FIG.informel,
           exercise: qcm(
             `${C4}_p1_q5`,
             "Pourquoi le brûlage des câbles à l’air libre est-il pratiqué dans le traitement informel des déchets électroniques ?",
@@ -159,6 +332,7 @@ export const ENVIRONNEMENT_CH4: CurriculumChapter = {
             "• **Mauvaise réponse** : interdire et chasser les réparateurs, qui perdent leur revenu et continuent ailleurs.\n" +
             "• **Bonne réponse** : les intégrer dans une filière formelle.\n" +
             "• **Mesures** : formation, équipements de protection, points de collecte, rachat des matières à un prix juste, statut simplifié.",
+          visualSchema: FIG.integrer,
           exercise: trou(
             `${C4}_p1_q6`,
             "Face aux réparateurs et démanteleurs informels, la stratégie recommandée est de les ___ dans une filière formelle plutôt que de les éliminer.",
@@ -225,6 +399,7 @@ export const ENVIRONNEMENT_CH4: CurriculumChapter = {
             "• **Chaîne** : ressources naturelles, production, consommation, déchet.\n" +
             "• **Exemple** : extraction de minerais, fabrication, achat, utilisation, ordinateur usagé, déchet.\n" +
             "• **Problème** : on consomme sans cesse de nouvelles ressources et les déchets augmentent.",
+          visualSchema: FIG.lineaire,
           exercise: vraiFaux(
             `${C4}_p2_q1`,
             "Vrai ou faux : dans l’économie linéaire, un produit en fin d’utilisation devient un déchet, et l’on extrait de nouvelles ressources pour fabriquer le suivant.",
@@ -243,6 +418,7 @@ export const ENVIRONNEMENT_CH4: CurriculumChapter = {
             "• **Boucle** : production, utilisation, réemploi, réparation ou reconditionnement, nouvelle utilisation, puis recyclage en dernier.\n" +
             "• **Exemple** : ordinateur usagé, collecte, diagnostic, réparation, reconditionnement, nouvel utilisateur.\n" +
             "• **Idée centrale** : préserver la valeur le plus longtemps possible, retarder le moment où le produit devient un déchet.",
+          visualSchema: FIG.circulaire,
           exercise: qcm(
             `${C4}_p2_q2`,
             "Quelle est l’idée centrale de l’économie circulaire ?",
@@ -270,6 +446,7 @@ export const ENVIRONNEMENT_CH4: CurriculumChapter = {
             "• **4. Recyclage** : récupération des matières.\n" +
             "• **5. Valorisation énergétique**.\n" +
             "• **6. Élimination** : en dernier recours.",
+          visualSchema: FIG.hierarchie,
           exercise: trou(
             `${C4}_p2_q3`,
             "Dans la hiérarchie des modes de traitement, l’option placée tout en haut, avant même le réemploi, est la ___.",
@@ -314,6 +491,7 @@ export const ENVIRONNEMENT_CH4: CurriculumChapter = {
             "• **Effet 1** : elle finance la collecte et le traitement.\n" +
             "• **Effet 2** : elle incite à l’écoconception (produits plus durables et recyclables).\n" +
             "• **Mise en œuvre** : adoptée pour les DEEE dans de nombreux pays par voie réglementaire.",
+          visualSchema: FIG.rep,
           exercise: trou(
             `${C4}_p2_q5`,
             "Avec la responsabilité élargie du producteur, c’est le metteur sur le marché qui ___ la gestion de la fin de vie de ses produits.",
@@ -333,6 +511,7 @@ export const ENVIRONNEMENT_CH4: CurriculumChapter = {
             "• **Avant** : produit collé, impossible à démonter, coûteux à recycler.\n" +
             "• **Avec la REP** : vis plutôt que colle, matériaux faciles à séparer, pièces détachées disponibles.\n" +
             "• **Résultat** : produits plus durables, fin de vie moins coûteuse pour le producteur.",
+          visualSchema: FIG.incitatif,
           exercise: qcm(
             `${C4}_p2_q6`,
             "Pourquoi la REP incite-t-elle les fabricants à écoconcevoir leurs produits ?",
@@ -403,6 +582,7 @@ export const ENVIRONNEMENT_CH4: CurriculumChapter = {
             "• **Dimension environnementale** : carbone, ressources, déchets.\n" +
             "• **Dimension sociale** : conditions de travail, accessibilité, inclusion.\n" +
             "• **Dimension économique** : coûts maîtrisés, durée de vie, emplois de réparation.",
+          visualSchema: FIG.responsable,
           exercise: qcm(
             `${C4}_p3_q1`,
             "Le numérique responsable comporte trois dimensions. Lesquelles ?",
@@ -427,6 +607,7 @@ export const ENVIRONNEMENT_CH4: CurriculumChapter = {
             "• **Écoconception des services** : pages légères, vidéos moins lourdes, code efficace.\n" +
             "• **Achats responsables** : matériel reconditionné, réparable, labellisé.\n" +
             "• **Durée de vie allongée** des équipements.",
+          visualSchema: FIG.greenIt,
           exercise: trou(
             `${C4}_p3_q2`,
             "Concevoir un site web plus léger pour qu’il consomme moins de données et d’énergie relève du Green ___.",
@@ -446,6 +627,7 @@ export const ENVIRONNEMENT_CH4: CurriculumChapter = {
             "• **Réseaux électriques intelligents** : mieux équilibrer production et consommation.\n" +
             "• **Traçabilité** : prouver l’origine d’une matière première.\n" +
             "• **Télétravail et visioconférence** : éviter des déplacements.",
+          visualSchema: FIG.itForGreen,
           exercise: qcm(
             `${C4}_p3_q3`,
             "Une plateforme numérique permet de suivre chaque sac de cacao depuis la parcelle pour prouver qu’il ne vient pas d’une zone déforestée. De quelle approche s’agit-il ?",
@@ -465,6 +647,7 @@ export const ENVIRONNEMENT_CH4: CurriculumChapter = {
             "• **Green IT** : l’objet à verdir est le numérique (ses appareils, ses serveurs, ses logiciels).\n" +
             "• **IT for Green** : le numérique est l’outil pour verdir autre chose (énergie, transport, agriculture).\n" +
             "• **Les deux se complètent** : un outil IT for Green doit lui-même être conçu selon le Green IT.",
+          visualSchema: FIG.deuxApproches,
           exercise: vraiFaux(
             `${C4}_p3_q4`,
             "Vrai ou faux : acheter des ordinateurs reconditionnés pour une administration est un exemple d’IT for Green.",
@@ -482,6 +665,7 @@ export const ENVIRONNEMENT_CH4: CurriculumChapter = {
             "La sobriété numérique consiste à interroger le besoin avant de chercher l’efficacité.\n" +
             "• **Questions** : ai-je besoin de ce nouvel appareil ? de cette vidéo en très haute définition ? de ces fichiers en double ?\n" +
             "• **Pourquoi avant l’efficacité** : un gain d’efficacité peut être annulé par l’effet rebond ; la sobriété agit sur les usages.",
+          visualSchema: FIG.sobriete,
           exercise: trou(
             `${C4}_p3_q5`,
             "La démarche qui consiste à se demander si un usage numérique est vraiment nécessaire, avant de chercher à le rendre plus efficace, s’appelle la ___ numérique.",
@@ -501,6 +685,7 @@ export const ENVIRONNEMENT_CH4: CurriculumChapter = {
             "• **Le plus efficace** : allonger la durée de vie des équipements, puisque la fabrication domine l’empreinte.\n" +
             "• **Ensuite** : réparer, acheter reconditionné, limiter le nombre d’appareils.\n" +
             "• **Utiles aussi** : adapter la qualité vidéo, faire le tri dans ses données, éviter les envois en double.",
+          visualSchema: FIG.gestes,
           exercise: qcm(
             `${C4}_p3_q6`,
             "Parmi ces gestes, lequel réduit le plus l’empreinte environnementale d’un utilisateur de smartphone ?",

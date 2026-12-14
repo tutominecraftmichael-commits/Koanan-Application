@@ -1,5 +1,252 @@
 import type { CurriculumChapter } from '../../../../lib/curriculum/types';
 import { makePoint, qcm, relier, relierStep, trou, vraiFaux } from './_helpers';
+import { chaines, droiteNum, echanges, ellipse, emboites, etoile, frise, plan, processus, pyramide } from './_figures';
+
+// Schémas dessinés par le code : contenu de la carte, jamais les données de la question.
+type Pt = [number, number];
+const rect = (x1: number, y1: number, x2: number, y2: number): Pt[] => [[x1, y1], [x2, y1], [x2, y2], [x1, y2]];
+const rond = (cx: number, cy: number) => ellipse(cx, cy, 5, 5);
+const FIG = {
+  milieux: etoile(
+    'Les trois milieux de l’environnement',
+    'Éléments naturels et humains, et leurs interactions, qui conditionnent la vie.',
+    'Environnement',
+    [
+      { label: 'Milieu physique\nair, eau, sols, climat', color: 'blue' },
+      { label: 'Milieu biologique\nfaune, flore', color: 'green' },
+      { label: 'Milieu humain\nvilles, patrimoine', color: 'orange' },
+    ],
+    'slate',
+  ),
+  enveloppes: plan('Les quatre enveloppes de la Terre', 'La biosphère, zone où la vie existe, se trouve à l’interface des trois autres enveloppes.', {
+    xMin: 0,
+    xMax: 20,
+    yMin: -0.6,
+    yMax: 14.6,
+    pas: 0,
+    axes: false,
+    hauteur: 290,
+    zones: [
+      { pts: rond(7, 9), color: 'orange', opacity: 0.4 },
+      { pts: rond(13, 9), color: 'blue', opacity: 0.4 },
+      { pts: rond(10, 4.6), color: 'violet', opacity: 0.4 },
+    ],
+    textes: [
+      { at: [5.2, 10.6], text: 'Lithosphère', color: 'orange', bold: true },
+      { at: [5.2, 9.6], text: 'sols, roches', color: 'orange', size: 10 },
+      { at: [14.8, 10.6], text: 'Hydrosphère', color: 'blue', bold: true },
+      { at: [14.8, 9.6], text: 'eaux, glaces', color: 'blue', size: 10 },
+      { at: [10, 2.4], text: 'Atmosphère', color: 'violet', bold: true },
+      { at: [10, 1.4], text: 'air, climat', color: 'violet', size: 10 },
+      { at: [10, 7.6], text: 'biosphère', color: 'green', bold: true, size: 12 },
+    ],
+  }),
+  biosphere: etoile(
+    'Le fonctionnement de la biosphère',
+    'Perturber un cycle, par exemple en rejetant trop de carbone, déséquilibre toute la biosphère.',
+    'Biosphère',
+    [
+      { label: 'Énergie solaire\nle moteur', color: 'orange' },
+      { label: 'Cycle\nde l’eau', color: 'blue' },
+      { label: 'Cycle\ndu carbone', color: 'slate' },
+      { label: 'Cycle\nde l’azote', color: 'violet' },
+    ],
+    'green',
+  ),
+  services: echanges('Les trois services de l’environnement', 'Le regard de l’économiste : l’environnement fournit, absorbe et entretient la vie.', [
+    { gauche: 'Environnement', droite: 'Activités\nhumaines', aller: 'source : ressources', retour: 'puits : déchets', couleurs: ['green', 'slate'] },
+    { gauche: 'Environnement', droite: 'Activités\nhumaines', aller: 'support de vie', couleurs: ['green', 'slate'] },
+  ]),
+  gratuit: processus('Pourquoi ces services sont surexploités', 'Croire qu’un service gratuit n’a pas de valeur est un piège : sa disparition coûte souvent très cher.', {
+    direction: 'vertical',
+    steps: [
+      { label: 'Personne ne paie la pollinisation ni l’air', kind: 'start', color: 'green' },
+      { label: 'Le service est utilisé sans limite', kind: 'process', color: 'orange' },
+      { label: 'Il est surexploité', kind: 'process', color: 'orange' },
+      { label: 'Sa disparition coûte très cher', kind: 'end', color: 'slate' },
+    ],
+  }),
+  casConcrets: chaines(
+    'Relier chaque apport à son service',
+    'Exemples de la carte.',
+    ['Apport', 'Service'],
+    [
+      ['pêche en lagune', 'source'],
+      ['forêt qui stocke le carbone\nrejeté par les véhicules', 'puits'],
+      ['abeilles qui pollinisent\nles vergers', 'support de vie'],
+    ],
+    ['slate', 'green'],
+  ),
+  brundtland: echanges('Le développement durable selon le rapport Brundtland', 'Satisfaire les besoins des générations actuelles sans empêcher les générations futures de satisfaire les leurs ; priorité aux plus démunis.', [
+    { gauche: 'Générations\nactuelles', droite: 'Générations\nfutures', aller: 'sans les priver', couleurs: ['blue', 'green'] },
+  ]),
+  alertes: frise('Les premières alertes', 'De la protection de la nature à la définition du développement durable.', [
+    { date: '1948', label: 'première ONG\nde protection\nde la nature', color: 'green' },
+    { date: '1972', label: 'Stockholm,\nrapport Meadows,\nPNUE', color: 'blue' },
+    { date: '1980', label: 'l’expression\napparaît', color: 'violet' },
+    { date: '1987', label: 'rapport\nBrundtland', color: 'orange' },
+  ]),
+  rioOdd: frise('De Rio aux ODD', 'Vingt-trois ans de sommets jusqu’à l’Agenda 2030 et l’Accord de Paris.', [
+    { date: '1992', label: 'Rio,\nAgenda 21', color: 'green' },
+    { date: '2000', label: 'OMD', color: 'blue' },
+    { date: '2002', label: 'Johannesburg', color: 'slate' },
+    { date: '2012', label: 'Rio+20', color: 'violet' },
+    { date: '2015', label: 'Agenda 2030,\nCOP21', color: 'orange' },
+  ]),
+  omdOdd: chaines(
+    'OMD ou ODD ?',
+    'Deux programmes successifs de l’ONU : les ODD sont universels.',
+    ['Programme', 'Objectifs', 'Concerne'],
+    [
+      ['OMD (2000)', '8, pour 2015', 'surtout pauvreté\net santé'],
+      ['ODD (2015)', '17, pour 2030', 'tous les pays :\néconomie, société,\nenvironnement'],
+    ],
+    ['slate', 'blue', 'green'],
+  ),
+  spheres: plan('Les trois sphères du développement durable', 'Seule l’intersection des trois sphères est durable.', {
+    xMin: 0,
+    xMax: 20,
+    yMin: -0.6,
+    yMax: 14.6,
+    pas: 0,
+    axes: false,
+    hauteur: 290,
+    zones: [
+      { pts: rond(7, 9), color: 'blue', opacity: 0.4 },
+      { pts: rond(13, 9), color: 'orange', opacity: 0.4 },
+      { pts: rond(10, 4.6), color: 'green', opacity: 0.4 },
+    ],
+    textes: [
+      { at: [5, 10.4], text: 'Économique', color: 'blue', bold: true },
+      { at: [15, 10.4], text: 'Sociale', color: 'orange', bold: true },
+      { at: [10, 1.6], text: 'Environnementale', color: 'green', bold: true },
+      { at: [10, 12.2], text: 'équitable', color: 'slate', size: 10, bold: true },
+      { at: [6.8, 5.6], text: 'viable', color: 'slate', size: 10, bold: true },
+      { at: [13.2, 5.6], text: 'vivable', color: 'slate', size: 10, bold: true },
+      { at: [10, 7.8], text: 'durable', color: 'violet', size: 12, bold: true },
+    ],
+  }),
+  situer: chaines(
+    'Situer un projet dans les sphères',
+    'Exemples de la carte : on vérifie chaque sphère l’une après l’autre.',
+    ['Projet', 'Sphères', 'Verdict'],
+    [
+      ['ferme solaire rentable\nqui exproprie sans\ncompensation', 'économique,\nenvironnementale', 'viable,\npas équitable'],
+      ['parc public gratuit\net arboré', 'sociale,\nenvironnementale', 'vivable'],
+    ],
+    ['slate', 'blue', 'green'],
+  ),
+  faible: plan('La durabilité faible', 'Le capital naturel peut être remplacé par du capital produit, tant que le stock total ne diminue pas.', {
+    xMin: 0,
+    xMax: 20,
+    yMin: 0,
+    yMax: 11,
+    pas: 0,
+    axes: false,
+    hauteur: 250,
+    zones: [
+      { pts: rect(3, 1, 8, 7), color: 'green' },
+      { pts: rect(3, 7, 8, 9), color: 'slate' },
+      { pts: rect(12, 1, 17, 3), color: 'green' },
+      { pts: rect(12, 3, 17, 9), color: 'slate' },
+    ],
+    segments: [
+      { a: [1.5, 9.5], b: [18.5, 9.5], color: 'orange', dashed: true, width: 2 },
+      { a: [8.5, 5], b: [11.5, 5], color: 'slate', arrow: true, width: 2 },
+    ],
+    textes: [
+      { at: [10, 10.2], text: 'capital total constant', color: 'orange', bold: true },
+      { at: [5.5, 4], text: 'capital naturel', color: 'green', bold: true },
+      { at: [5.5, 8], text: 'capital produit', color: 'slate', bold: true },
+      { at: [14.5, 2], text: 'capital naturel', color: 'green', bold: true },
+      { at: [14.5, 6], text: 'capital produit', color: 'slate', bold: true },
+      { at: [10, 5.8], text: 'revenus', color: 'slate', size: 10 },
+      { at: [10, 4.2], text: 'réinvestis', color: 'slate', size: 10 },
+      { at: [5.5, 0.3], text: 'avant', color: 'slate', bold: true },
+      { at: [14.5, 0.3], text: 'après', color: 'slate', bold: true },
+    ],
+  }),
+  forte: emboites('La durabilité forte', 'Une partie du capital naturel est irremplaçable : on la préserve en tant que telle.', [
+    { label: 'Capital naturel', sub: 'en partie remplaçable', color: 'green' },
+    { label: 'Capital naturel critique', sub: 'climat, biodiversité,\nforêt primaire', color: 'orange' },
+  ]),
+  deuxVisions: chaines(
+    'L’argent du cacao compense-t-il la forêt ?',
+    'Question type de la carte : les deux visions répondent différemment.',
+    ['Vision', 'Réponse', 'Pourquoi'],
+    [
+      ['Durabilité\nfaible', 'oui', 'si les revenus sont\nréinvestis'],
+      ['Durabilité\nforte', 'non', 'forêt primaire :\ncapital critique'],
+    ],
+    ['slate', 'blue', 'green'],
+  ),
+  reglesDaly: pyramide('Les trois règles d’un environnement durable', 'Chaque type de ressource ou de rejet a sa limite.', {
+    style: 'stack',
+    layers: [
+      { badge: '1', title: 'Ressources renouvelables', subtitle: 'ne pas prélever plus que ce qui se régénère', color: 'green' },
+      { badge: '2', title: 'Pollutions', subtitle: 'ne pas rejeter plus que ce que les milieux absorbent', color: 'blue' },
+      { badge: '3', title: 'Ressources non renouvelables', subtitle: 'les épuiser au rythme des substituts créés', color: 'orange' },
+    ],
+  }),
+  prelevement: droiteNum('Prélèvement de poissons (en tonnes par an)', 'Exemple de la carte : 450 − 300 = 150 tonnes de trop ; le quota doit rester au plus égal à la régénération.', {
+    min: 0,
+    max: 500,
+    pas: 100,
+    intervalles: [
+      { from: 0, to: 300, color: 'green', label: 'durable' },
+      { from: 300, to: 500, color: 'orange', label: 'surexploitation' },
+    ],
+    points: [
+      { x: 300, color: 'green', below: 'régénération' },
+      { x: 450, color: 'orange', below: 'prélèvement' },
+    ],
+  }),
+  nonRenouv: frise('Épuiser au rythme des substituts', 'Exemple de la carte : quand le gisement sera épuisé, le relais sera prêt.', [
+    { date: 'Aujourd’hui', label: 'pétrole exploité,\nrevenus investis\ndans le solaire', color: 'slate' },
+    { date: 'Ensuite', label: 'solaire et éolien\nen croissance', color: 'blue' },
+    { date: 'Épuisement', label: 'les renouvelables\nprennent le relais', color: 'green' },
+  ]),
+  odd: pyramide('Les ODD en chiffres', 'Adoptés à New York en septembre 2015 : pauvreté, inégalités, climat, environnement, prospérité, paix et justice.', {
+    style: 'stack',
+    layers: [
+      { badge: '17', title: 'objectifs interconnectés', color: 'blue' },
+      { badge: '169', title: 'cibles à atteindre d’ici 2030', color: 'violet' },
+      { badge: '193', title: 'États membres de l’ONU engagés', color: 'green' },
+    ],
+  }),
+  oddNum: etoile(
+    'Les ODD au cœur du numérique',
+    'Quatre objectifs concernent directement l’économie numérique.',
+    'Économie\nnumérique',
+    [
+      { label: 'ODD 9\ninfrastructures', color: 'blue' },
+      { label: 'ODD 12\ndéchets électroniques', color: 'orange' },
+      { label: 'ODD 13\nempreinte carbone', color: 'green' },
+      { label: 'ODD 16\ndroit, régulation', color: 'violet' },
+    ],
+    'slate',
+  ),
+  double: chaines(
+    'La double relation du numérique',
+    'Le bilan net n’est jamais acquis : il dépend des choix techniques, économiques et juridiques.',
+    ['Rôle', 'Exemples'],
+    [
+      ['Source de pressions', 'métaux, électricité des réseaux,\ndéchets électroniques'],
+      ['Outil de protection', 'observation de la Terre,\ngestion de l’énergie, alertes'],
+    ],
+    ['orange', 'green'],
+  ),
+  metiers: chaines(
+    'Deux métiers pour un numérique durable',
+    'Tous deux transforment les contraintes environnementales en innovations.',
+    ['Métier', 'Missions'],
+    [
+      ['Économiste du\nnumérique', 'chiffrer impacts et externalités,\nconcevoir taxes et REP'],
+      ['Juriste des TIC', 'conformité environnementale,\ncontrats responsables'],
+    ],
+    ['slate', 'blue'],
+  ),
+};
 
 const C1 = 'lmd_entd_l2_environnement_ch1';
 
@@ -56,6 +303,7 @@ export const ENVIRONNEMENT_CH1: CurriculumChapter = {
             "• **Milieu physique** : air, eau, sols, climat.\n" +
             "• **Milieu biologique** : faune, flore, écosystèmes.\n" +
             "• **Milieu humain** : villes, infrastructures, patrimoine.",
+          visualSchema: FIG.milieux,
           exercise: qcm(
             `${C1}_p1_q1`,
             "Un quartier historique, ses routes et ses bâtiments anciens appartiennent à quel milieu de l’environnement ?",
@@ -76,6 +324,7 @@ export const ENVIRONNEMENT_CH1: CurriculumChapter = {
             "• **Hydrosphère** : océans, lagunes, fleuves, nappes et glaces.\n" +
             "• **Atmosphère** : air, filtre du rayonnement solaire, climat.\n" +
             "• **Biosphère** : zone où la vie existe, à l’interface des trois autres.",
+          visualSchema: FIG.enveloppes,
           exercise: trou(
             `${C1}_p1_q2`,
             "Les nappes souterraines, les fleuves et les océans font partie de l’___.",
@@ -95,6 +344,7 @@ export const ENVIRONNEMENT_CH1: CurriculumChapter = {
             "• **Moteur** : l’énergie solaire.\n" +
             "• **Grands cycles** : cycle de l’eau, cycle du carbone, cycle de l’azote.\n" +
             "• **Conséquence** : perturber un cycle (rejeter trop de carbone, par exemple) déséquilibre toute la biosphère.",
+          visualSchema: FIG.biosphere,
           exercise: vraiFaux(
             `${C1}_p1_q3`,
             "Vrai ou faux : la biosphère fonctionne grâce à l’énergie solaire et aux grands cycles de l’eau, du carbone et de l’azote.",
@@ -113,6 +363,7 @@ export const ENVIRONNEMENT_CH1: CurriculumChapter = {
             "• **Source** : il fournit des ressources (bois, eau, poissons, minerais, terres agricoles).\n" +
             "• **Puits** : il absorbe les déchets (CO₂ dans l’atmosphère, eaux usées dans une lagune).\n" +
             "• **Support de vie** : climat stable, pollinisation, paysages, santé.",
+          visualSchema: FIG.services,
           exercise: qcm(
             `${C1}_p1_q4`,
             "Une usine rejette ses eaux de lavage dans une rivière qui les dilue et les transporte. Quel service de l’environnement l’usine utilise-t-elle ?",
@@ -132,6 +383,7 @@ export const ENVIRONNEMENT_CH1: CurriculumChapter = {
             "• **Exemple** : personne ne paie pour la pollinisation des abeilles ni pour l’air qu’il respire.\n" +
             "• **Conséquence** : ce qui est gratuit est utilisé sans limite, donc surexploité.\n" +
             "• **Piège** : croire qu’un service gratuit n’a pas de valeur ; sa disparition coûte souvent très cher.",
+          visualSchema: FIG.gratuit,
           exercise: trou(
             `${C1}_p1_q5`,
             "Les services rendus par l’environnement sont surexploités parce qu’ils n’ont pas de ___ de marché.",
@@ -151,6 +403,7 @@ export const ENVIRONNEMENT_CH1: CurriculumChapter = {
             "• **Pêche en lagune** : source.\n" +
             "• **Forêt qui stocke le carbone rejeté par les véhicules** : puits.\n" +
             "• **Abeilles qui pollinisent les vergers** : support de vie.",
+          visualSchema: FIG.casConcrets,
           exercise: qcm(
             `${C1}_p1_q6`,
             "Des insectes pollinisent gratuitement les champs de café d’une région. Quel service de l’environnement est rendu ?",
@@ -216,6 +469,7 @@ export const ENVIRONNEMENT_CH1: CurriculumChapter = {
             "• **Définition** : un développement qui satisfait les besoins des générations actuelles sans empêcher les générations futures de satisfaire les leurs.\n" +
             "• **Idée 1** : priorité aux besoins des plus démunis.\n" +
             "• **Idée 2** : l’environnement impose des limites à la croissance.",
+          visualSchema: FIG.brundtland,
           exercise: qcm(
             `${C1}_p2_q1`,
             "En quelle année le rapport Brundtland a-t-il donné la définition fondatrice du développement durable ?",
@@ -236,6 +490,7 @@ export const ENVIRONNEMENT_CH1: CurriculumChapter = {
             "• **1972** : conférence de Stockholm, rapport Meadows (« une croissance infinie est-elle possible dans un monde fini ? »), création du PNUE.\n" +
             "• **1980** : première apparition de l’expression « développement durable ».\n" +
             "• **1987** : rapport Brundtland.",
+          visualSchema: FIG.alertes,
           exercise: trou(
             `${C1}_p2_q2`,
             "Le rapport de 1972 qui se demandait si une croissance infinie était possible dans un monde fini est le rapport ___.",
@@ -257,6 +512,7 @@ export const ENVIRONNEMENT_CH1: CurriculumChapter = {
             "• **2002** : Johannesburg (Rio+10).\n" +
             "• **2012** : Rio+20, lancement des ODD.\n" +
             "• **2015** : Agenda 2030, 17 ODD, 169 cibles, 193 États ; Accord de Paris (COP21).",
+          visualSchema: FIG.rioOdd,
           exercise: qcm(
             `${C1}_p2_q3`,
             "Combien d’Objectifs de développement durable (ODD) ont été adoptés en 2015 dans l’Agenda 2030 ?",
@@ -276,6 +532,7 @@ export const ENVIRONNEMENT_CH1: CurriculumChapter = {
             "• **OMD (2000)** : 8 objectifs du millénaire, surtout tournés vers la pauvreté et la santé, à atteindre en 2015.\n" +
             "• **ODD (2015)** : 17 objectifs pour 2030, qui concernent tous les pays et relient économie, société et environnement.\n" +
             "• **Piège** : croire que les ODD ne concernent que les pays pauvres ; ils sont universels.",
+          visualSchema: FIG.omdOdd,
           exercise: vraiFaux(
             `${C1}_p2_q4`,
             "Vrai ou faux : les ODD de 2015 ne concernent que les pays en développement, comme les OMD de l’an 2000.",
@@ -295,6 +552,7 @@ export const ENVIRONNEMENT_CH1: CurriculumChapter = {
             "• **Viable** : économique et environnemental, produire sans épuiser.\n" +
             "• **Vivable** : social et environnemental, un cadre de vie sain.\n" +
             "• **Durable** : les trois à la fois, seule l’intersection centrale.",
+          visualSchema: FIG.spheres,
           exercise: trou(
             `${C1}_p2_q5`,
             "Un projet à la fois économique et environnemental, qui produit sans épuiser les ressources, est dit ___.",
@@ -314,6 +572,7 @@ export const ENVIRONNEMENT_CH1: CurriculumChapter = {
             "• **Une ferme solaire rentable qui exproprie des familles sans compensation** : économique et environnementale, donc viable, mais pas équitable.\n" +
             "• **Un parc public gratuit et arboré** : social et environnemental, donc vivable.\n" +
             "• **Durable** seulement si les trois sphères sont respectées ensemble.",
+          visualSchema: FIG.situer,
           exercise: qcm(
             `${C1}_p2_q6`,
             "Une coopérative agricole est rentable, paie équitablement ses membres et cultive sans pesticides en préservant les sols. Comment qualifier ce projet ?",
@@ -380,6 +639,7 @@ export const ENVIRONNEMENT_CH1: CurriculumChapter = {
             "• **Idée** : le capital naturel peut être remplacé par du capital produit (machines, bâtiments, savoir).\n" +
             "• **Règle** : le stock total de capital ne doit pas diminuer.\n" +
             "• **Exemple** : épuiser un gisement est acceptable si ses revenus sont réinvestis (écoles, routes).",
+          visualSchema: FIG.faible,
           exercise: qcm(
             `${C1}_p3_q1`,
             "Selon la durabilité faible, quelle condition rend acceptable l’épuisement d’une mine ?",
@@ -404,6 +664,7 @@ export const ENVIRONNEMENT_CH1: CurriculumChapter = {
             "• **Idée** : une partie du capital naturel est irremplaçable, le capital naturel critique (climat, biodiversité, forêt primaire).\n" +
             "• **Règle** : préserver ce capital critique en tant que tel.\n" +
             "• **Exemple** : la rente pétrolière peut financer des écoles, mais aucune usine ne remplace une forêt primaire.",
+          visualSchema: FIG.forte,
           exercise: trou(
             `${C1}_p3_q2`,
             "L’économiste associé à la durabilité forte et à l’idée d’un capital naturel irremplaçable est Herman ___.",
@@ -422,6 +683,7 @@ export const ENVIRONNEMENT_CH1: CurriculumChapter = {
             "Question type : l’argent du cacao planté après une déforestation compense-t-il la perte de la forêt ?\n" +
             "• **Durabilité faible** : oui, si les revenus sont réinvestis et que le capital total ne baisse pas.\n" +
             "• **Durabilité forte** : non, une forêt primaire fait partie du capital critique (biodiversité, climat) qu’aucun capital produit ne remplace.",
+          visualSchema: FIG.deuxVisions,
           exercise: vraiFaux(
             `${C1}_p3_q3`,
             "Vrai ou faux : selon la durabilité forte, les revenus tirés d’une plantation peuvent toujours compenser la destruction d’une forêt primaire.",
@@ -440,6 +702,7 @@ export const ENVIRONNEMENT_CH1: CurriculumChapter = {
             "• **Renouvelables** : ne pas prélever plus que ce qui se régénère (bois, poissons).\n" +
             "• **Pollutions** : ne pas rejeter plus que ce que les milieux absorbent.\n" +
             "• **Non renouvelables** : les épuiser au rythme où l’on crée des substituts renouvelables.",
+          visualSchema: FIG.reglesDaly,
           exercise: qcm(
             `${C1}_p3_q4`,
             "Une forêt produit chaque année 2 000 mètres cubes de bois nouveau, et l’on en coupe 2 600. Quelle règle de Daly est enfreinte ?",
@@ -464,6 +727,7 @@ export const ENVIRONNEMENT_CH1: CurriculumChapter = {
             "• **Méthode** : comparer le prélèvement à la régénération annuelle.\n" +
             "• **Exemple** : un stock de poissons se renouvelle de 300 tonnes par an ; on prélève 450 tonnes, soit 150 tonnes de trop.\n" +
             "• **Correction** : fixer un quota égal au plus à la régénération.",
+          visualSchema: FIG.prelevement,
           exercise: qcm(
             `${C1}_p3_q5`,
             "Une nappe d’eau souterraine se recharge de 80 000 mètres cubes par an. On en pompe 110 000. De combien faut-il réduire le pompage pour respecter la règle des renouvelables ?",
@@ -483,6 +747,7 @@ export const ENVIRONNEMENT_CH1: CurriculumChapter = {
             "• **Règle** : l’épuiser au rythme où l’on crée des substituts renouvelables.\n" +
             "• **Exemple** : un pays qui exploite du pétrole investit une partie de ses revenus dans le solaire et l’éolien.\n" +
             "• **Résultat** : quand le gisement sera épuisé, le substitut sera prêt.",
+          visualSchema: FIG.nonRenouv,
           exercise: trou(
             `${C1}_p3_q6`,
             "Selon Daly, on épuise une ressource non renouvelable au rythme où l’on crée des ___ renouvelables.",
@@ -550,6 +815,7 @@ export const ENVIRONNEMENT_CH1: CurriculumChapter = {
             "• **169 cibles** à atteindre d’ici 2030.\n" +
             "• **193 États** membres de l’ONU engagés.\n" +
             "• **Défis traités** : pauvreté, inégalités, climat, dégradation de l’environnement, prospérité, paix et justice.",
+          visualSchema: FIG.odd,
           exercise: qcm(
             `${C1}_p4_q1`,
             "Les OMD de l’an 2000 comptaient 8 objectifs ; les ODD de 2015 en comptent 17. Combien d’objectifs de plus les ODD comptent-ils ?",
@@ -570,6 +836,7 @@ export const ENVIRONNEMENT_CH1: CurriculumChapter = {
             "• **ODD 12** : consommation et production responsables (déchets électroniques).\n" +
             "• **ODD 13** : lutte contre les changements climatiques (empreinte carbone).\n" +
             "• **ODD 16** : paix, justice et institutions efficaces (droit et régulation).",
+          visualSchema: FIG.oddNum,
           exercise: trou(
             `${C1}_p4_q2`,
             "La réduction des déchets électroniques se rattache surtout à l’ODD ___, consommation et production responsables.",
@@ -617,6 +884,7 @@ export const ENVIRONNEMENT_CH1: CurriculumChapter = {
             "• **Source de pressions** : extraction de métaux et fabrication, électricité des réseaux et des centres de données, déchets électroniques.\n" +
             "• **Outil de protection** : observation de la Terre, traçabilité, gestion de l’énergie, alertes climatiques, données ouvertes.\n" +
             "• **Bilan net** : jamais acquis, il dépend des choix techniques, économiques et juridiques.",
+          visualSchema: FIG.double,
           exercise: vraiFaux(
             `${C1}_p4_q4`,
             "Vrai ou faux : un projet numérique destiné à protéger l’environnement a forcément un bilan environnemental positif.",
@@ -659,6 +927,7 @@ export const ENVIRONNEMENT_CH1: CurriculumChapter = {
             "• **Économiste du numérique** : chiffrer impacts et externalités, comparer coûts et bénéfices, concevoir taxes, REP et tarifs incitatifs.\n" +
             "• **Juriste des TIC** : assurer la conformité environnementale, rédiger des contrats responsables, accompagner les régulateurs.\n" +
             "• **Tous deux** : refuser l’écoblanchiment et transformer les contraintes en innovations.",
+          visualSchema: FIG.metiers,
           exercise: trou(
             `${C1}_p4_q6`,
             "Présenter comme écologique un produit ou une entreprise qui ne l’est pas s’appelle l’___.",
