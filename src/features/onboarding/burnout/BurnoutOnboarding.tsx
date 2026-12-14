@@ -14,6 +14,7 @@ import { setCurriculumCountry } from '../../../lib/curriculum/subjectVisibility'
 import type { CurriculumGradeLevel } from '../../../lib/curriculum/types';
 import type { UserAccount } from '../../../types';
 import { useTheme } from '../../../context/ThemeContext';
+import { LandingFilm } from '../../landing/film/LandingFilm';
 import { ClassStep } from './ClassStep';
 import { fetchDiagnostic } from './diagnostic';
 import { EdtStep } from './EdtStep';
@@ -28,7 +29,7 @@ import {
   type OnboardingPayload,
 } from './payload';
 
-type Step = 'edt' | 'questions' | 'verdict' | 'negotiation' | 'class' | 'preview' | 'signup';
+type Step = 'film' | 'edt' | 'questions' | 'verdict' | 'negotiation' | 'class' | 'preview' | 'signup';
 
 export interface BurnoutOnboardingProps {
   /** Élève qui a déjà un compte : page de connexion */
@@ -40,7 +41,8 @@ export interface BurnoutOnboardingProps {
 }
 
 export const BurnoutOnboarding: React.FC<BurnoutOnboardingProps> = ({ onOpenLogin, onLoginSuccess, onComplete }) => {
-  const [step, setStep] = useState<Step>('edt');
+  // Fondateur, 2026-12-14 : le visiteur arrive d'abord sur le « film » (landing), puis le parcours commence
+  const [step, setStep] = useState<Step>('film');
   const [week, setWeek] = useState<SchoolWeek | null>(null);
   const [answers, setAnswers] = useState<HabitAnswers | null>(null);
   const [rhythm, setRhythm] = useState<NegotiatedRhythm | null>(null);
@@ -109,14 +111,19 @@ export const BurnoutOnboarding: React.FC<BurnoutOnboardingProps> = ({ onOpenLogi
     if (!plan || !grade) return;
     const payload = await buildOnboardingPayload({ week, grade, country, plan, studentName: profile.name });
     try { sessionStorage.setItem(PENDING_ONBOARDING_PAYLOAD_KEY, JSON.stringify(payload)); } catch { /* stockage indisponible */ }
-    // Fondateur, 2026-12-13 : après l'accueil bleu ciel, l'appli s'ouvre en mode jour (passage doux) ;
-    // l'élève peut repasser en mode nuit dans son profil. Seulement pour un compte créé ici.
-    setTheme('light');
+    // Fondateur, 2026-12-14 : le thème suit l'heure (mode nuit la nuit, mode jour le jour), comme le ciel de l'accueil ;
+    // l'élève peut imposer le jour ou la nuit dans son profil.
+    setTheme('auto');
     // Même ordre que l'ancien accueil : l'appli lit d'abord le parcours enregistré, puis l'applique
     onLoginSuccess(profile);
     onComplete(payload);
     markOnboardingInProgress(false);
   };
+
+  // Le film a ses propres couleurs (nuit puis jour) : hors de l'habillage clair de l'accueil
+  if (step === 'film') {
+    return <LandingFilm onStart={() => setStep('edt')} onLogin={onOpenLogin} />;
+  }
 
   const screen = (() => {
   if (step === 'edt') {

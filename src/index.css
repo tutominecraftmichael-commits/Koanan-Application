@@ -21,6 +21,8 @@
   --color-blue-600: #2563EB;
   --color-blue-700: #1D4ED8;
   --color-blue-800: #1E40AF;
+  /* Titres arrondis et épais (design « aube », 2026-12-14) : classe font-display */
+  --font-display: 'Nunito', 'IBM Plex Sans', system-ui, sans-serif;
 }
 
 /* ---------------------------------------------------------------------------
@@ -950,9 +952,14 @@ html.light .bg-\[\#070B13\]\/95 {
   color: #0F172A !important;
 }
 
-html.light header {
+/* Barres du haut seulement : les titres de page (<header> dans <main>) restent transparents sur le fond « aube » */
+html.light header:not(main header) {
   background-color: rgba(255, 255, 255, 0.92) !important;
   border-color: rgba(226, 232, 240, 0.8) !important;
+}
+/* Barre du haut de l'appli : teinte du ciel du matin (design « aube ») */
+html.light header.sticky.top-0:not(main header) {
+  background-color: rgba(227, 234, 243, 0.88) !important;
 }
 
 html.light nav.bg-slate-900\/90,
@@ -2324,4 +2331,143 @@ html.dark .kb-light .active\:bg-white:active, .dark .kb-light .active\:bg-white:
   .kb-grow, .kb-grow-y, .kb-grow-down, .kb-reveal { animation-name: kb-fade; }
   .kb-ring-pop, .kb-bar-pulse { animation: none; }
   .kb-light button:active:not(:disabled) { transform: none; }
+}
+
+/* ---------------------------------------------------------------------------
+   Design « aube » (fondateur, 2026-12-14) : l'interieur de l'appli dans la langue du film.
+   Jour = l'aube (bleu ciel, cartes blanches nettes) ; nuit = la chambre du film (bleu nuit).
+   Seulement transform et opacity animes ; mouvement reduit respecte.
+   --------------------------------------------------------------------------- */
+/* Fond des pages de l'appli : ciel du matin en haut, qui se fond dans le blanc */
+.k-app-bg {
+  background:
+    radial-gradient(140% 52% at 50% -8%, #CFDDF1 0%, rgba(207, 221, 241, 0) 62%),
+    linear-gradient(180deg, #E3EAF3 0%, #E7ECF3 38%, #E7ECF3 100%);
+}
+.dark .k-app-bg {
+  background:
+    radial-gradient(140% 52% at 50% -8%, rgba(37, 99, 235, 0.26) 0%, rgba(37, 99, 235, 0) 62%),
+    linear-gradient(180deg, #08112A 0%, #070D1C 40%, #070D1C 100%);
+}
+
+/* Carte blanche nette, ombre bleutee tres douce */
+.k-card {
+  border-radius: 22px;
+  background: #F6F8FB;
+  border: 1px solid #D6DFEB;
+  box-shadow: 0 1px 0 rgba(15, 23, 42, 0.03), 0 12px 32px -20px rgba(30, 64, 175, 0.35);
+}
+.dark .k-card {
+  background: #0E1830;
+  border-color: rgba(148, 178, 255, 0.10);
+  box-shadow: 0 12px 32px -22px rgba(0, 0, 0, 0.8);
+}
+button.k-card, a.k-card { transition: transform 160ms cubic-bezier(0.22, 1, 0.36, 1); }
+button.k-card:active, a.k-card:active { transform: scale(0.98); }
+
+/* Petit titre en capitales, bleu KONAN */
+.k-label {
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: #2563EB;
+}
+.dark .k-label { color: #7FB2FF; }
+
+/* Bouton principal : relief qui s'enfonce au toucher (comme dans l'accueil et le film) */
+.k-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  width: 100%; min-height: 54px; padding: 0 18px;
+  border-radius: 16px;
+  background: #2563EB; color: #FFFFFF;
+  font-family: var(--font-display); font-weight: 800; font-size: 17px; letter-spacing: 0.01em;
+  box-shadow: 0 4px 0 #1E40AF;
+  transition: transform 120ms ease, box-shadow 120ms ease, background-color 160ms ease;
+  cursor: pointer;
+}
+.k-btn:hover { background: #1D4ED8; }
+.k-btn:active { transform: translateY(3px); box-shadow: 0 1px 0 #1E40AF; }
+
+/* Barre de progression : la partie remplie (largeur fixe) arrive en glissant depuis la gauche (transform) */
+.k-bar { position: relative; height: 10px; border-radius: 999px; background: #DCE4EF; overflow: hidden; }
+.dark .k-bar { background: rgba(148, 178, 255, 0.12); }
+.k-bar > i {
+  position: absolute; left: 0; top: 0; bottom: 0; border-radius: inherit;
+  animation: k-bar-fill 900ms cubic-bezier(0.22, 1, 0.36, 1) 250ms backwards;
+}
+.k-bar > i::after {
+  content: ''; position: absolute; left: 6px; right: 6px; top: 2px; height: 3px; border-radius: 999px;
+  background: rgba(255, 255, 255, 0.35);
+}
+@keyframes k-bar-fill { from { transform: translate3d(-100%, 0, 0); } }
+
+/* Entree d'une page : fondu seul (aucun transform : les fenetres « fixed » restent a leur place) */
+.k-view > * { animation: k-fade 260ms ease-out backwards; }
+@keyframes k-fade { from { opacity: 0; } }
+
+/* Les blocs d'une page arrivent l'un apres l'autre, en montant un peu */
+.k-stagger > * { animation: k-rise 520ms cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+.k-stagger > *:nth-child(2) { animation-delay: 60ms; }
+.k-stagger > *:nth-child(3) { animation-delay: 120ms; }
+.k-stagger > *:nth-child(4) { animation-delay: 180ms; }
+.k-stagger > *:nth-child(5) { animation-delay: 240ms; }
+.k-stagger > *:nth-child(n+6) { animation-delay: 300ms; }
+@keyframes k-rise { from { opacity: 0; transform: translate3d(0, 14px, 0); } }
+
+/* Flamme de la bougie : halo qui respire doucement */
+.k-glow { animation: k-glow 3.2s ease-in-out infinite; }
+@keyframes k-glow { 0%, 100% { opacity: 0.55; transform: scale(0.94); } 50% { opacity: 1; transform: scale(1.06); } }
+
+/* Etoiles du ciel de nuit (en-tete de l'accueil le soir) */
+.k-twinkle { animation: k-twinkle 3.6s ease-in-out infinite; }
+@keyframes k-twinkle { 0%, 100% { opacity: 0.25; } 50% { opacity: 0.9; } }
+
+/* Onglet actif de la barre du bas : la pastille apparait en grandissant */
+.k-tab-pill { animation: k-tab-pill 300ms cubic-bezier(0.34, 1.56, 0.64, 1) backwards; }
+@keyframes k-tab-pill { from { opacity: 0; transform: scale(0.6); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .k-stagger > *, .k-tab-pill { animation-name: k-fade; }
+  .k-bar > i { animation: none; }
+  .k-glow, .k-twinkle { animation: none; }
+  .k-btn:active, button.k-card:active, a.k-card:active { transform: none; }
+}
+/* Mode jour adouci (fondateur, 2026-12-14 : « le mode jour aveugle les yeux ») : plus de blanc pur dans l'appli.
+   Fond gris-bleu clair, surfaces blanc casse ; les encarts clairs restent un ton en dessous des cartes. */
+html.light body { background-color: #E7ECF3; }
+html.light .bg-white:not(.k-keep-white) { background-color: #F6F8FB; }
+html.light .bg-white\/90 { background-color: rgba(246, 248, 251, 0.9); }
+html.light .bg-slate-50 { background-color: #EDF1F6; }
+html.light .bg-\[\#F9FAFB\] { background-color: #E7ECF3; }
+
+/* Accueil : prénom Pro (doré) et Plus (multicolore) en version lumineuse, lisible sur le ciel */
+.k-hero .gold-shimmer-text {
+  background-image: linear-gradient(90deg, #F59E0B 0%, #FBBF24 22%, #FDE68A 44%, #FEF9C3 50%, #FDE68A 56%, #FBBF24 78%, #F59E0B 100%);
+  font-weight: 900;
+  filter: drop-shadow(0 1px 6px rgba(253, 230, 138, 0.35));
+}
+.k-hero .plus-multicolor-shimmer-text {
+  background-image: linear-gradient(90deg, #D8B4FE 0%, #93C5FD 8.33%, #67E8F9 16.66%, #6EE7B7 25%, #FDE047 33.33%, #FDA4AF 41.66%, #D8B4FE 50%, #93C5FD 58.33%, #67E8F9 66.66%, #6EE7B7 75%, #FDE047 83.33%, #FDA4AF 91.66%, #D8B4FE 100%);
+  font-weight: 900;
+  filter: drop-shadow(0 1px 6px rgba(255, 255, 255, 0.25));
+}
+
+/* Étoiles filantes du ciel de nuit : une traînée qui file vers le bas à gauche, puis repos */
+.k-shoot {
+  position: absolute; height: 2px; border-radius: 999px;
+  background: linear-gradient(90deg, #FFFFFF 0%, rgba(255, 255, 255, 0.55) 30%, rgba(255, 255, 255, 0) 100%);
+  opacity: 0;
+  transform: rotate(-32deg) translate3d(0, 0, 0);
+  transform-origin: left center;
+  animation: k-shoot 12s linear infinite backwards;
+}
+@keyframes k-shoot {
+  0% { opacity: 0; transform: rotate(-32deg) translate3d(0, 0, 0); }
+  1% { opacity: 1; }
+  7% { opacity: 0; transform: rotate(-32deg) translate3d(-260px, 0, 0); }
+  100% { opacity: 0; transform: rotate(-32deg) translate3d(-260px, 0, 0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .k-shoot { animation: none; display: none; }
 }

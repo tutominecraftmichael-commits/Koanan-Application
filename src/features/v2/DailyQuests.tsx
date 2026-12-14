@@ -226,9 +226,9 @@ export const DailyQuestsCard: React.FC<TimetableProps & { onImportSchedule?: () 
   const minutes = goal ? getStudyMinutes(props.userId).today : 0;
   const phase = eveningPhase(quests, goal, minutes);
   return (
-    <section className="mt-4 rounded-xl border border-slate-200 bg-white px-4 pt-3.5 pb-3 dark:border-slate-800 dark:bg-slate-900" aria-label="Programme du jour">
+    <section className="k-card px-5 pt-4 pb-3" aria-label="Programme du jour">
       <div className="flex items-baseline justify-between">
-        <h2 className="text-[16px] font-bold text-slate-900 dark:text-white">Programme du jour</h2>
+        <h2 className="font-display text-[18px] font-black text-slate-900 dark:text-white">Programme du jour</h2>
         <span className="text-[12.5px] font-semibold tabular-nums text-slate-600 dark:text-slate-400">{done} / {quests.length} fait{done > 1 ? 's' : ''}</span>
       </div>
       <ul className="divide-y divide-slate-100 dark:divide-slate-800">

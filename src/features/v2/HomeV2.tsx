@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { CalendarPlus, ChevronRight, MessageCircleQuestion, Trophy } from 'lucide-react';
+import { CalendarPlus, ChevronRight, MessageCircleQuestion, Play, Trophy } from 'lucide-react';
 import type { CurriculumGradeLevel } from '../../lib/curriculum/types';
 import type { PointNode, SubjectCardModel } from '../../lib/curriculum/mastery';
 import { MathRenderer } from '../../components/common/MathRenderer';
@@ -10,6 +10,9 @@ import { DailyQuestsCard } from './DailyQuests';
 import { buildRevisionPlan, daysUntil, HOMEWORK_EVENT, HOMEWORK_KIND_LABEL, listHomework, whenLabel, type HomeworkItem } from '../../lib/homework';
 import type { BurnoutPlan, ClassSlot, Subject } from '../../types';
 import { RhythmCard } from './RhythmCard';
+import { HomeHero } from './HomeHero';
+import { SubjectTile } from './SubjectGlyph';
+import { IconTile } from '../onboarding/burnout/ui';
 
 /**
  * Accueil, KONAN sérieux (fondateur, 2026-12-12 ; maquette « KONAN sérieux » validée) :
@@ -18,6 +21,8 @@ import { RhythmCard } from './RhythmCard';
  * 3. le programme du jour ;
  * 4. une ligne pour la ligue, une ligne pour poser une question à KONÉ (Pro / Plus).
  * Plus de mascotte qui parle, de bulle ni de chemin façon jeu : le chemin complet du chapitre est dans Matières.
+ * Design « aube » (fondateur, 2026-12-14) : en-tête au ciel de l'heure avec la peluche KONAN qui suit le doigt
+ * (sans parler), cartes blanches nettes, gros bouton en relief, blocs qui arrivent l'un après l'autre.
  */
 
 interface Props {
@@ -43,6 +48,8 @@ interface Props {
   onAskKone?: () => void;
   /** Rythme validé à l'accueil anti-burnout : carte « Ton rythme » (règle du jour) */
   rhythmPlan?: BurnoutPlan;
+  /** Offre de l'élève : prénom doré (Pro) ou multicolore (Plus) dans l'en-tête */
+  planTier?: 'free' | 'pro' | 'plus';
 }
 
 /** Matière affichée à l'accueil : la dernière travaillée, sinon la première qui a une leçon à faire. */
@@ -76,12 +83,9 @@ function useNextHomework(userId: string): HomeworkItem | null {
   }, [userId, tick]);
 }
 
-const cardBox = 'rounded-xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900';
-const label = 'text-[12px] font-semibold uppercase tracking-[0.06em] text-slate-600 dark:text-slate-400';
-
 export const HomeV2: React.FC<Props> = ({
   userId, grade, studentName, classLabel, onLaunchLesson, onOpenSubject, subjects, classSlots, onImportSchedule,
-  onOpenHomework, onOpenSchedule, league, onOpenLeague, onAskKone, rhythmPlan,
+  onOpenHomework, onOpenSchedule, league, onOpenLeague, onAskKone, rhythmPlan, planTier,
 }) => {
   const { cards, failed, refresh } = useSubjectCards(userId, grade);
   const [key] = useState<string | null>(() => readLastSubject());
@@ -118,61 +122,59 @@ export const HomeV2: React.FC<Props> = ({
   const started = Boolean(chapter?.points.some((p) => p.status === 'done'));
 
   return (
-    <div className="mx-auto w-full max-w-xl space-y-4 pb-28">
-      {/* Bonjour */}
-      <header className="px-1">
-        <h1 className="text-[22px] font-bold tracking-tight text-slate-900 dark:text-white">{firstName ? `Bonjour ${firstName}` : 'Bonjour'}</h1>
-        {classLabel && <p className="mt-0.5 text-[13.5px] text-slate-600 dark:text-slate-400">{classLabel}</p>}
-      </header>
+    <div className="k-stagger mx-auto w-full max-w-xl space-y-4">
+      {/* Ciel de l'heure, bonjour, bougie du jour et peluche KONAN */}
+      <HomeHero userId={userId} firstName={firstName} classLabel={classLabel} plan={planTier} />
 
       {/* Ton rythme : indice du jour, séances ratées, rattrapage */}
       {rhythmPlan && <RhythmCard userId={userId} plan={rhythmPlan} />}
 
       {/* À travailler maintenant */}
-      <section className={`${cardBox} p-4`} aria-label="À travailler maintenant">
-        <p className={label}>À travailler maintenant</p>
+      <section className="k-card p-5" aria-label="À travailler maintenant">
+        <div className="flex items-center gap-3.5">
+          <SubjectTile glyph={card.glyph} color={card.color} size={54} />
+          <div className="min-w-0">
+            <p className="k-label">À travailler maintenant</p>
+            <p className="mt-0.5 line-clamp-2 font-display text-[19px] font-black leading-tight text-slate-900 dark:text-white">{subjectLine}</p>
+          </div>
+        </div>
         {track.positioned && chapter ? (
           <>
-            <h2 className="mt-2 text-[19px] font-bold leading-snug text-slate-900 dark:text-white">
-              {subjectLine} · <MathRenderer text={chapter.title} />
+            <p className="mt-4 text-[12.5px] font-bold text-slate-500 dark:text-slate-400">Chapitre {chapter.number}</p>
+            <h2 className="mt-0.5 font-display text-[21px] font-extrabold leading-snug text-slate-900 dark:text-white">
+              <MathRenderer text={chapter.title} />
             </h2>
             {point && (
-              <p className="mt-1 text-[14px] text-slate-700 dark:text-slate-300">
-                Leçon {point.index + 1} sur {chapter.points.length} : <MathRenderer text={point.title} />
+              <p className="mt-1.5 text-[14px] leading-snug text-slate-600 dark:text-slate-300">
+                Leçon {point.index + 1} sur {chapter.points.length} · <MathRenderer text={point.title} />
               </p>
             )}
-            <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={chapter.percent} aria-label="Maîtrise du chapitre">
-              <div className="h-full rounded-full bg-blue-600 dark:bg-blue-500" style={{ width: `${chapter.percent}%` }} />
+            <div className="mt-4 flex items-center gap-3">
+              <div className="k-bar flex-1" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={chapter.percent} aria-label="Maîtrise du chapitre">
+                {chapter.percent > 0 && <i style={{ width: `${chapter.percent}%`, background: card.color }} />}
+              </div>
+              <span className="shrink-0 font-display text-[15px] font-black tabular-nums" style={{ color: card.color }}>{chapter.percent} %</span>
             </div>
-            <p className="mt-1.5 text-[12.5px] text-slate-600 dark:text-slate-400">Chapitre {chapter.number} maîtrisé à {chapter.percent} %</p>
             {point ? (
-              <button
-                type="button"
-                onClick={() => launch(point.id)}
-                className="mt-4 w-full rounded-lg bg-blue-600 py-3.5 text-[16px] font-semibold text-white hover:bg-blue-700 dark:bg-blue-600 dark:hover:bg-blue-500 cursor-pointer"
-              >
+              <button type="button" onClick={() => launch(point.id)} className="k-btn mt-5">
+                <Play className="h-[18px] w-[18px] fill-current" aria-hidden="true" />
                 {started ? 'Continuer la leçon' : 'Commencer la leçon'}
               </button>
             ) : null}
             <button
               type="button"
               onClick={() => onOpenSubject(card.key)}
-              className="mt-2 w-full py-2 text-[14px] font-semibold text-blue-600 hover:underline dark:text-blue-400 cursor-pointer"
+              className="mt-3 w-full py-1.5 text-[14px] font-bold text-blue-600 hover:underline dark:text-blue-300 cursor-pointer"
             >
               Voir toutes les leçons du chapitre
             </button>
           </>
         ) : (
           <>
-            <h2 className="mt-2 text-[19px] font-bold leading-snug text-slate-900 dark:text-white">{subjectLine}</h2>
-            <p className="mt-1 text-[14px] leading-relaxed text-slate-700 dark:text-slate-300">
+            <p className="mt-4 text-[14.5px] leading-relaxed text-slate-700 dark:text-slate-300">
               Ton prof en est à quel chapitre ? Réponds une fois : KONAN ouvre les chapitres déjà vus en classe.
             </p>
-            <button
-              type="button"
-              onClick={() => setProfOpen(true)}
-              className="mt-4 w-full rounded-lg bg-blue-600 py-3.5 text-[16px] font-semibold text-white hover:bg-blue-700 dark:bg-blue-600 dark:hover:bg-blue-500 cursor-pointer"
-            >
+            <button type="button" onClick={() => setProfOpen(true)} className="k-btn mt-5">
               Répondre
             </button>
           </>
@@ -180,11 +182,11 @@ export const HomeV2: React.FC<Props> = ({
       </section>
 
       {/* Prochain devoir */}
-      <section className={`${cardBox} p-4`} aria-label="Prochain devoir">
-        <div className="flex items-baseline justify-between gap-3">
-          <h2 className="text-[15px] font-bold text-slate-900 dark:text-white">Prochain devoir</h2>
+      <section className="k-card p-5" aria-label="Prochain devoir">
+        <div className="flex items-center justify-between gap-3">
+          <h2 className="font-display text-[18px] font-black text-slate-900 dark:text-white">Prochain devoir</h2>
           {onOpenSchedule && (
-            <button type="button" onClick={onOpenSchedule} className="text-[13px] font-semibold text-blue-600 hover:underline dark:text-blue-400 cursor-pointer">
+            <button type="button" onClick={onOpenSchedule} className="text-[13px] font-bold text-blue-600 hover:underline dark:text-blue-300 cursor-pointer">
               Mes devoirs
             </button>
           )}
@@ -193,30 +195,36 @@ export const HomeV2: React.FC<Props> = ({
           <button
             type="button"
             onClick={() => onOpenHomework?.(homework.subjectKey, homework.id)}
-            className="mt-2 block w-full text-left cursor-pointer"
+            className="mt-3 flex w-full items-center gap-3.5 text-left cursor-pointer"
           >
-            <p className="text-[15px] font-semibold text-slate-900 dark:text-white">
-              {HOMEWORK_KIND_LABEL[homework.kind]} de {homeworkCard?.title || homework.subjectTitle || 'matière'}
-            </p>
-            <p className="mt-0.5 text-[13px] text-slate-600 dark:text-slate-400">{whenLabel(homework.date)}</p>
-            {readiness !== null && (
-              <div className="mt-2.5 flex items-center gap-3">
-                <div className="h-1.5 flex-1 overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800">
-                  <div className="h-full rounded-full bg-amber-600 dark:bg-amber-500" style={{ width: `${readiness}%` }} />
-                </div>
-                <span className="shrink-0 text-[13px] font-semibold text-amber-800 dark:text-amber-400">Prêt à {readiness} %</span>
-              </div>
-            )}
+            <DateTile ymd={homework.date} />
+            <span className="block min-w-0 flex-1">
+              <span className="block text-[15.5px] font-bold leading-snug text-slate-900 dark:text-white">
+                {HOMEWORK_KIND_LABEL[homework.kind]} de {homeworkCard?.title || homework.subjectTitle || 'matière'}
+              </span>
+              <span className="mt-0.5 block text-[13px] text-slate-600 dark:text-slate-400">{whenLabel(homework.date)}</span>
+              {readiness !== null && (
+                <span className="mt-2 flex items-center gap-2.5">
+                  <span className="k-bar block flex-1" style={{ height: 8 }}>
+                    {readiness > 0 && <i style={{ width: `${readiness}%`, background: '#F59E0B' }} />}
+                  </span>
+                  <span className="shrink-0 text-[12.5px] font-bold text-amber-700 dark:text-amber-400">Prêt à {readiness} %</span>
+                </span>
+              )}
+            </span>
+            <ChevronRight className="h-5 w-5 shrink-0 text-slate-400" aria-hidden="true" />
           </button>
         ) : (
           <button
             type="button"
             onClick={onOpenSchedule}
             disabled={!onOpenSchedule}
-            className="mt-2 flex w-full items-center gap-3 text-left cursor-pointer disabled:cursor-default"
+            className="mt-3 flex w-full items-center gap-3 rounded-2xl border border-dashed border-blue-200 bg-blue-50/70 px-3.5 py-3 text-left cursor-pointer disabled:cursor-default dark:border-blue-400/25 dark:bg-blue-500/10"
           >
-            <CalendarPlus className="h-5 w-5 shrink-0 text-blue-600 dark:text-blue-400" aria-hidden="true" />
-            <span className="text-[13.5px] text-slate-700 dark:text-slate-300">
+            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-white text-blue-600 shadow-sm dark:bg-white/10 dark:text-blue-300">
+              <CalendarPlus className="h-5 w-5" aria-hidden="true" />
+            </span>
+            <span className="text-[13.5px] leading-snug text-slate-700 dark:text-slate-300">
               Un devoir ou une interro à venir ? Note-le dans l’EDT : KONAN prépare ton plan de révision.
             </span>
           </button>
@@ -228,24 +236,23 @@ export const HomeV2: React.FC<Props> = ({
         <DailyQuestsCard userId={userId} grade={grade} subjects={subjects} classSlots={classSlots} rhythmPlan={rhythmPlan} onImportSchedule={onImportSchedule} onOpenHomework={onOpenHomework} />
       )}
 
-      {/* Ligue et KONÉ : des lignes discrètes */}
+      {/* Ligue et KONÉ : deux tuiles */}
       {(league && onOpenLeague) || onAskKone ? (
-        <div className={`${cardBox} divide-y divide-slate-100 dark:divide-slate-800`}>
+        <div className="grid grid-cols-2 gap-3">
           {league && onOpenLeague && (
-            <button type="button" onClick={onOpenLeague} className="flex w-full items-center gap-3 px-4 py-3.5 text-left hover:bg-slate-50 dark:hover:bg-slate-800/60 cursor-pointer">
-              <Trophy className="h-5 w-5 shrink-0 text-slate-600 dark:text-slate-400" aria-hidden="true" />
-              <span className="min-w-0 flex-1 text-[14px] text-slate-800 dark:text-slate-200">
-                <strong className="font-semibold">Ligue {league.divisionName}</strong>
-                {league.rank ? ` · ${league.rank}${league.rank === 1 ? 'er' : 'e'} sur ${league.size} cette semaine` : ''}
+            <button type="button" onClick={onOpenLeague} className={`k-card flex flex-col items-start p-4 text-left cursor-pointer ${onAskKone ? '' : 'col-span-2'}`}>
+              <IconTile tone="amber" icon={Trophy} size={42} />
+              <span className="mt-3 font-display text-[16px] font-black leading-tight text-slate-900 dark:text-white">Ligue {league.divisionName}</span>
+              <span className="mt-0.5 text-[12.5px] leading-snug text-slate-600 dark:text-slate-400">
+                {league.rank ? `${league.rank}${league.rank === 1 ? 'er' : 'e'} sur ${league.size} cette semaine` : 'Classement de la semaine'}
               </span>
-              <ChevronRight className="h-4 w-4 shrink-0 text-slate-400" aria-hidden="true" />
             </button>
           )}
           {onAskKone && (
-            <button type="button" onClick={onAskKone} className="flex w-full items-center gap-3 px-4 py-3.5 text-left hover:bg-slate-50 dark:hover:bg-slate-800/60 cursor-pointer">
-              <MessageCircleQuestion className="h-5 w-5 shrink-0 text-slate-600 dark:text-slate-400" aria-hidden="true" />
-              <span className="min-w-0 flex-1 text-[14px] text-slate-800 dark:text-slate-200">Poser une question à KONÉ</span>
-              <ChevronRight className="h-4 w-4 shrink-0 text-slate-400" aria-hidden="true" />
+            <button type="button" onClick={onAskKone} className={`k-card flex flex-col items-start p-4 text-left cursor-pointer ${league && onOpenLeague ? '' : 'col-span-2'}`}>
+              <IconTile tone="violet" icon={MessageCircleQuestion} size={42} />
+              <span className="mt-3 font-display text-[16px] font-black leading-tight text-slate-900 dark:text-white">Demander à KONÉ</span>
+              <span className="mt-0.5 text-[12.5px] leading-snug text-slate-600 dark:text-slate-400">Une question sur un cours</span>
             </button>
           )}
         </div>
@@ -264,6 +271,18 @@ export const HomeV2: React.FC<Props> = ({
   );
 };
 
+/** Date d'un devoir en petite page de calendrier : jour de la semaine en haut, numéro en grand. */
+const DateTile: React.FC<{ ymd: string }> = ({ ymd }) => {
+  const [y, m, d] = ymd.split('-').map(Number);
+  const date = new Date(y, (m || 1) - 1, d || 1);
+  const day = date.toLocaleDateString('fr-FR', { weekday: 'short' }).replace('.', '').toUpperCase();
+  return (
+    <span className="flex w-[52px] shrink-0 flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white text-center shadow-sm dark:border-white/10 dark:bg-white/5" aria-hidden="true">
+      <span className="bg-orange-500 py-0.5 text-[10.5px] font-black tracking-wider text-white">{day}</span>
+      <span className="py-1 font-display text-[22px] font-black leading-none text-slate-900 dark:text-white" style={{ paddingTop: 6, paddingBottom: 7 }}>{d}</span>
+    </span>
+  );
+};
 const Notice: React.FC<{ title: string; text: string }> = ({ title, text }) => (
   <div className="mx-auto mt-10 max-w-sm rounded-xl border border-slate-200 bg-white p-6 text-center dark:border-slate-800 dark:bg-slate-900">
     <h2 className="text-[17px] font-bold text-slate-900 dark:text-white">{title}</h2>

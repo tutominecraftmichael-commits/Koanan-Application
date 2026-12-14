@@ -6,6 +6,7 @@
  */
 import type { DevoirExercise } from '../../lib/curriculum/types';
 import { DEVOIRS_1D } from './premiere_d_maths';
+import { DEVOIRS_1A } from './premiere_a_maths';
 
 const S2 = 'premiere_c_maths_numerique_l01_equations_inequations_second_degre';
 const BA = 'premiere_c_maths_geometrie_l02_barycentre';
@@ -3022,4 +3023,6 @@ export const DEVOIRS: Record<string, DevoirExercise> = {
 
   // 1re D : fichier séparé (premiere_d_maths.ts), même paquet.
   ...DEVOIRS_1D,
+  // 1re A : fichier séparé (premiere_a_maths.ts), même paquet.
+  ...DEVOIRS_1A,
 };

@@ -593,7 +593,7 @@ export const Navbar: React.FC<NavbarProps> = ({
       <header className={`sticky top-0 z-40 w-full transition-all pt-safe ${
       activeView === 'landing' 
         ? 'bg-[#F9FAFB]/90 dark:bg-[#0A0E1A]/85 backdrop-blur-xl lg:border-b lg:border-slate-200/80 lg:dark:border-white/[0.08]' 
-        : 'lg:border-b lg:border-slate-200/80 lg:dark:border-slate-800/80 bg-white/95 dark:bg-slate-950/95 backdrop-blur-2xl'
+        : 'lg:border-b lg:border-slate-200/80 lg:dark:border-slate-800/80 bg-[#F3F8FF]/80 dark:bg-[#08112A]/80 backdrop-blur-xl'
     }`}>
       <div className="max-w-7xl mx-auto px-2.5 sm:px-6 lg:px-8">
         
@@ -623,7 +623,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               )}
               <div className="min-w-0">
                 <div className="flex items-center gap-1.5">
-                  <span className="font-extrabold text-sm sm:text-lg tracking-tight text-slate-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-300 transition-colors">
+                  <span className="font-display font-black text-[17px] sm:text-xl tracking-[0.04em] text-slate-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-300 transition-colors">
                     KONAN
                   </span>
                   <Badge variant="cyan" size="sm" className="hidden sm:inline-flex text-[10px] px-1.5 py-0">v1.0</Badge>
@@ -693,11 +693,13 @@ export const Navbar: React.FC<NavbarProps> = ({
                 onClick={() => { soundFX.playCheckmarkPop(); setIsStreakOpen(true); }}
                 aria-label={`Série : ${candle.streak} jour${candle.streak > 1 ? 's' : ''}. Bougie ${candle.litToday ? 'allumée' : 'éteinte'} aujourd'hui. Ouvrir la page Série`}
                 title={candle.litToday ? 'Bougie allumée aujourd’hui' : 'Une mini-leçon allume ta bougie'}
-                className={`flex items-center gap-1 px-1 text-[17px] font-black tabular-nums cursor-pointer active:scale-95 ${
-                  candle.litToday ? 'text-sky-600 dark:text-sky-300' : 'text-slate-400 dark:text-slate-500'
+                className={`flex items-center gap-0.5 h-10 pl-1.5 pr-3 rounded-full border font-display text-[17px] font-black tabular-nums cursor-pointer transition-transform active:scale-95 ${
+                  candle.litToday
+                    ? 'bg-sky-50 border-sky-200 text-sky-700 dark:bg-sky-400/10 dark:border-sky-400/30 dark:text-sky-300'
+                    : 'bg-white/80 border-slate-200 text-slate-500 dark:bg-white/[0.04] dark:border-white/10 dark:text-slate-400'
                 }`}
               >
-                <CandleIcon level={candle.level} size={30} />
+                <CandleIcon level={candle.level} size={28} />
                 <span>{candle.streak}</span>
               </button>
               {isStreakOpen && (
@@ -743,7 +745,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                       setIsBellRinging(true);
                       setTimeout(() => setIsBellRinging(false), 800);
                     }}
-                    className="group relative p-2 rounded-xl border text-xs font-semibold transition-all cursor-pointer flex items-center justify-center min-h-[40px] min-w-[40px] bg-slate-100 text-slate-700 border-slate-200 hover:text-slate-900 hover:border-slate-300 dark:bg-slate-900/80 dark:text-slate-300 dark:border-slate-800 dark:hover:text-white dark:hover:border-slate-700 active:scale-95 shrink-0"
+                    className="group relative p-2 rounded-full border text-xs font-semibold transition-all cursor-pointer flex items-center justify-center min-h-[40px] min-w-[40px] bg-white/80 text-slate-700 border-slate-200 hover:text-slate-900 hover:border-slate-300 dark:bg-white/[0.04] dark:text-slate-300 dark:border-white/10 dark:hover:text-white dark:hover:border-white/20 active:scale-95 shrink-0"
                     title={hasUnreadNotifications ? 'Nouvelles notifications non lues' : 'Notifications'}
                     aria-label={hasUnreadNotifications ? 'Notifications (non lues)' : 'Notifications'}
                   >
@@ -1231,11 +1233,12 @@ export const Navbar: React.FC<NavbarProps> = ({
       <nav 
         role="navigation"
         aria-label="Navigation principale mobile"
-        className="lg:hidden fixed bottom-0 left-0 right-0 z-50 bg-white dark:bg-[#0D1322] border-t border-slate-200 dark:border-white/[0.07] px-2 pb-safe"
+        className="lg:hidden fixed bottom-0 left-0 right-0 z-50 px-3 pb-[max(0.6rem,env(safe-area-inset-bottom))] pointer-events-none"
       >
         {/* KONAN sérieux (fondateur, 2026-12-12) : Accueil · Matières · EDT · Profil. La ligue, les statistiques
-            et les réglages sont dans Profil ; les notifications sous la cloche, en haut. */}
-        <div className="grid grid-cols-4 items-center max-w-md mx-auto h-[64px]">
+            et les réglages sont dans Profil ; les notifications sous la cloche, en haut.
+            Design « aube » (2026-12-14) : barre flottante arrondie, l'onglet actif dans une pastille bleue. */}
+        <div className="pointer-events-auto grid grid-cols-4 items-center max-w-md mx-auto h-[66px] px-1.5 rounded-[24px] border border-slate-200/90 bg-white/90 shadow-[0_14px_34px_-14px_rgba(30,64,175,0.35)] backdrop-blur-xl dark:border-white/10 dark:bg-[#0E1830]/90 dark:shadow-[0_14px_34px_-12px_rgba(0,0,0,0.85)]">
           {mobileItems.map((item) => {
             const Icon = item.icon;
             const isActive = activeView === item.id && !isNotificationsOpen;
@@ -1249,12 +1252,15 @@ export const Navbar: React.FC<NavbarProps> = ({
                   if (!userAccount?.isLoggedIn && !isDemoMode) onNavigate('auth');
                   else onNavigate(item.id);
                 }}
-                className={`flex flex-col items-center justify-center gap-1 w-full h-full cursor-pointer transition-colors ${
-                  isActive ? 'text-blue-600 dark:text-blue-400 font-semibold' : 'text-slate-500 dark:text-slate-400 font-medium hover:text-slate-800 dark:hover:text-slate-200'
+                className={`relative flex flex-col items-center justify-center gap-1 w-full h-full cursor-pointer transition-colors active:scale-95 ${
+                  isActive ? 'text-blue-600 dark:text-blue-300' : 'text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200'
                 }`}
               >
-                <Icon className="w-[22px] h-[22px]" strokeWidth={isActive ? 2.3 : 1.9} />
-                <span className="text-[11px] leading-none">{item.label}</span>
+                <span className="relative flex h-8 w-14 items-center justify-center">
+                  {isActive && <span className="k-tab-pill absolute inset-0 rounded-full bg-blue-100 dark:bg-blue-500/20" aria-hidden="true" />}
+                  <Icon className="relative w-[22px] h-[22px]" strokeWidth={isActive ? 2.4 : 1.9} />
+                </span>
+                <span className={`font-display text-[11.5px] leading-none ${isActive ? 'font-black' : 'font-bold'}`}>{item.label}</span>
               </button>
             );
           })}
@@ -1265,10 +1271,12 @@ export const Navbar: React.FC<NavbarProps> = ({
               if (!userAccount?.isLoggedIn && !isDemoMode) { onNavigate('auth'); return; }
               (onOpenProfile || onOpenSettings)?.();
             }}
-            className="flex flex-col items-center justify-center gap-1 w-full h-full cursor-pointer transition-colors text-slate-500 dark:text-slate-400 font-medium hover:text-slate-800 dark:hover:text-slate-200"
+            className="flex flex-col items-center justify-center gap-1 w-full h-full cursor-pointer transition-colors active:scale-95 text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200"
           >
-            <UserRound className="w-[22px] h-[22px]" strokeWidth={1.9} />
-            <span className="text-[11px] leading-none">Profil</span>
+            <span className="flex h-8 w-14 items-center justify-center">
+              <UserRound className="w-[22px] h-[22px]" strokeWidth={1.9} />
+            </span>
+            <span className="font-display text-[11.5px] font-bold leading-none">Profil</span>
           </button>
         </div>
       </nav>
