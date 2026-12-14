@@ -1,7 +1,173 @@
 import type { CurriculumChapter } from '../../../../lib/curriculum/types';
 import { makePoint, qcm, relier, relierStep, trou, vraiFaux } from './_helpers';
+import { chaines, entonnoir, etoile, frise, matrice, processus, pyramide } from './_figures';
 
 const C = 'lmd_entd_l2_marketing_digital_ch4';
+
+// Schémas dessinés par le code : contenu de la carte, jamais les données de la question.
+const FIG = {
+  parcours: pyramide('Les réseaux sociaux à chaque étape du parcours client', 'De la découverte de la marque jusqu’à la recommandation par des clients satisfaits.', {
+    style: 'stack',
+    layers: [
+      { badge: '1', title: 'Notoriété', subtitle: 'faire connaître une marque ou un produit', color: 'blue' },
+      { badge: '2', title: 'Considération', subtitle: 'informer, démontrer la valeur, rassurer', color: 'violet' },
+      { badge: '3', title: 'Conversion', subtitle: 'devis, inscriptions, ventes', color: 'orange' },
+      { badge: '4', title: 'Fidélisation', subtitle: 'maintenir la relation, achats répétés', color: 'green' },
+      { badge: '5', title: 'Recommandation', subtitle: 'des clients satisfaits devenus ambassadeurs', color: 'slate' },
+    ],
+  }),
+  plateformes: matrice('Le positionnement de quatre réseaux', 'Chaque réseau a son public et ses formats.', {
+    topLeft: { title: 'Facebook', items: ['communauté, proximité', 'pages, groupes, événements'], color: 'blue' },
+    topRight: { title: 'Instagram', items: ['image de marque, inspiration', 'Reels, Stories, carrousels'], color: 'violet' },
+    bottomLeft: { title: 'TikTok', items: ['vidéo courte, créativité', 'accroche immédiate, format vertical'], color: 'orange' },
+    bottomRight: { title: 'LinkedIn', items: ['expertise, relations professionnelles', 'développement commercial B2B'], color: 'slate' },
+  }),
+  choixReseaux: etoile(
+    'Cinq critères pour choisir ses réseaux',
+    'Mieux vaut un seul réseau bien tenu que cinq réseaux mal tenus.',
+    'Choisir\nses réseaux',
+    [
+      { label: 'La cible', color: 'blue' },
+      { label: 'Les objectifs', color: 'violet' },
+      { label: 'Le type\nde contenu', color: 'orange' },
+      { label: 'Le budget', color: 'green' },
+      { label: 'Les ressources\ndisponibles', color: 'slate' },
+    ],
+  ),
+  influenceurs: frise('Quatre catégories d’influenceurs', 'De la plus petite communauté à la plus grande portée ; les seuils d’abonnés varient selon les marchés et les secteurs.', [
+    { date: 'Nano', label: 'petites\ncommunautés :\nproximité,\nauthenticité', color: 'green' },
+    { date: 'Micro', label: 'audiences\nciblées :\nexpertise sur\nun thème', color: 'blue' },
+    { date: 'Macro', label: 'grande portée :\nnotoriété', color: 'violet' },
+    { date: 'Célébrités', label: 'visibilité élevée,\ncoûts et\nexigences élevés', color: 'orange' },
+  ]),
+  engagement: entonnoir(
+    'Évaluer une collaboration',
+    'Le nombre d’abonnés ne suffit pas : on suit la portée, l’engagement réel, puis les résultats et le coût par acquisition.',
+    [{ label: 'Portée' }, { label: 'Interactions' }, { label: 'Clics' }, { label: 'Leads' }, { label: 'Conversions' }],
+    [{ apres: 0, text: 'taux d’engagement\n= interactions\n÷ portée × 100' }],
+  ),
+  publication: etoile(
+    'Les cinq questions d’une publication performante',
+    'On alterne ensuite contenus éducatifs, démonstrations, preuves sociales et offres, puis on ajuste selon les résultats.',
+    'Une\npublication',
+    [
+      { label: 'À qui ?', color: 'blue' },
+      { label: 'Quel problème\nrésout-elle ?', color: 'violet' },
+      { label: 'Quel format ?', color: 'orange' },
+      { label: 'Quelle action\nattendue ?', color: 'green' },
+      { label: 'Comment\nmesurer ?', color: 'slate' },
+    ],
+    'violet',
+  ),
+  applicationsIa: matrice('Les quatre applications de l’IA en marketing', 'L’IA aide à travailler plus vite, à comprendre les clients et à adapter les communications.', {
+    topLeft: { title: 'Création de contenu', items: ['idées, calendriers, e-mails', 'variantes d’annonces'], color: 'violet' },
+    topRight: { title: 'Analyse des données', items: ['interactions, tendances', 'prévision des besoins'], color: 'blue' },
+    bottomLeft: { title: 'Recommandation', items: ['produits, contenus, offres', 'selon les préférences observées'], color: 'orange' },
+    bottomRight: { title: 'Assistance client', items: ['questions fréquentes', 'orientation, qualification'], color: 'green' },
+  }),
+  niveaux: frise('Quatre niveaux de personnalisation', 'Du plus simple au plus poussé ; le niveau prédictif exige des données pertinentes et fiables.', [
+    { date: 'Simple', label: 'le prénom du\ndestinataire', color: 'slate' },
+    { date: 'Segment', label: 'une offre\npar groupe\nde clients', color: 'blue' },
+    { date: 'Comportement', label: 'selon les\ninteractions\nprécédentes', color: 'violet' },
+    { date: 'Prédictive', label: 'estimer les\nbesoins futurs', color: 'orange' },
+  ]),
+  sansIa: chaines(
+    'Personnaliser par segment, sans IA',
+    'Exemple de l’organisme de formation : contenu, argumentaire et appel à l’action changent pour chaque segment.',
+    ['Segment', 'Message adapté'],
+    [
+      ['Jeunes diplômés', 'formations pratiques et certifications'],
+      ['Responsables commerciaux', 'négociation et prospection'],
+      ['Dirigeants', 'programme d’équipe'],
+    ],
+    ['slate', 'blue'],
+  ),
+  campagneIa: processus('Créer une campagne avec l’IA', 'L’outil propose ; l’humain vérifie les informations, les prix et les promesses avant toute diffusion.', {
+    direction: 'vertical',
+    steps: [
+      { label: '1. Objectif chiffré', kind: 'start', color: 'blue' },
+      { label: '2. Cible', sublabel: 'fonction, secteur, besoins, freins', kind: 'process', color: 'blue' },
+      { label: '3. Contexte précis donné à l’outil', sublabel: 'entreprise, offre, positionnement, ton', kind: 'process', color: 'violet' },
+      { label: '4. Plusieurs propositions', sublabel: 'messages, titres, formats par canal', kind: 'process', color: 'violet' },
+      { label: '5. Vérifier et adapter', sublabel: 'informations, prix, promesses, ton, conformité', kind: 'process', color: 'orange' },
+      { label: '6. Mesurer', sublabel: 'clics, prospects qualifiés, conversions', kind: 'end', color: 'green' },
+    ],
+  }),
+  consigne: chaines(
+    'Ce qu’on donne à l’IA décide de ce qu’elle produit',
+    'Une demande précise donne des propositions plus justes, qu’il faut quand même vérifier.',
+    ['Demande', 'Résultat'],
+    [
+      ['Vague : « écris une publicité\npour mon restaurant »', 'texte banal'],
+      ['Précise : plats phares, prix réels,\nclientèle, ton, action attendue', 'propositions plus justes,\nà vérifier'],
+    ],
+    ['slate', 'green'],
+  ),
+  automation: chaines(
+    'Un événement, une action automatique',
+    'Non pas plus de messages, mais le bon message, au bon moment, à la bonne personne.',
+    ['Événement', 'Action automatique'],
+    [
+      ['Téléchargement d’un guide', 'e-mail envoyé'],
+      ['Demande de devis', 'transmise au bon commercial'],
+      ['Événement à venir', 'rappel envoyé'],
+      ['Achat', 'enquête de satisfaction'],
+    ],
+    ['orange', 'blue'],
+  ),
+  crm: etoile(
+    'Ce que contient une fiche CRM',
+    'Le CRM centralise les informations sur les prospects et les clients.',
+    'Fiche\nCRM',
+    [
+      { label: 'Coordonnées', color: 'blue' },
+      { label: 'Origine\ndu prospect', color: 'orange' },
+      { label: 'Intérêts', color: 'violet' },
+      { label: 'Historique\ndes échanges', color: 'green' },
+      { label: 'Statut\ncommercial', color: 'slate' },
+      { label: 'Montant\npotentiel', color: 'orange' },
+      { label: 'Prochaines\nactions', color: 'blue' },
+    ],
+    'blue',
+  ),
+  crmVsAuto: matrice('CRM ou marketing automation ?', 'Deux outils complémentaires ; un CRM peut intégrer de l’automatisation, et inversement.', {
+    topLeft: { title: 'CRM — fonction', items: ['organiser la relation client', 'et le suivi commercial'], color: 'blue' },
+    topRight: { title: 'Automation — fonction', items: ['automatiser les communications', 'et actions marketing'], color: 'violet' },
+    bottomLeft: { title: 'CRM — utilisateurs', items: ['commerciaux, service client, direction', 'ex. : suivre une négociation'], color: 'blue' },
+    bottomRight: { title: 'Automation — utilisateurs', items: ['marketing et acquisition', 'ex. : séquence d’e-mails'], color: 'violet' },
+  }),
+  scenario: processus('Scénario d’un organisme de formation', 'Le logiciel enchaîne les étapes ; le conseiller n’intervient que pour les demandes qualifiées.', {
+    direction: 'vertical',
+    steps: [
+      { label: '1. Acquisition', sublabel: 'formulaire pour obtenir le programme', kind: 'start', color: 'blue' },
+      { label: '2. Enregistrement dans le CRM', sublabel: 'coordonnées, source, formation demandée', kind: 'process', color: 'blue' },
+      { label: '3. Réponse automatique', sublabel: 'programme et informations pratiques', kind: 'process', color: 'violet' },
+      { label: '4. Qualification', sublabel: 'besoin et disponibilité', kind: 'process', color: 'violet' },
+      { label: '5. Suivi commercial', sublabel: 'tâche de rappel pour un conseiller', kind: 'process', color: 'orange' },
+      { label: '6. Mesure et amélioration', kind: 'end', color: 'green' },
+    ],
+  }),
+  kpi: entonnoir(
+    'Les taux clés du dispositif',
+    'Coût par lead = dépenses de campagne ÷ leads obtenus ; on suit aussi le délai de traitement des demandes.',
+    [{ label: 'Prospects obtenus' }, { label: 'Prospects qualifiés' }, { label: 'Prospects suivis' }, { label: 'Clients' }],
+    [
+      { apres: 0, text: 'taux de qualification\n= qualifiés ÷ obtenus\n× 100' },
+      { apres: 2, text: 'transformation\n= clients ÷ suivis\n× 100' },
+    ],
+  ),
+  miseEnOeuvre: pyramide('Mettre en œuvre proprement', 'On définit le parcours client avant de paramétrer le logiciel.', {
+    style: 'stack',
+    layers: [
+      { badge: '1', title: 'Données nettoyées', subtitle: 'et mises à jour régulièrement', color: 'blue' },
+      { badge: '2', title: 'Parcours client défini', subtitle: 'avant le paramétrage', color: 'violet' },
+      { badge: '3', title: 'Scénarios simples', subtitle: 'au démarrage', color: 'orange' },
+      { badge: '4', title: 'Consentement respecté', subtitle: 'désabonnements et préférences', color: 'green' },
+      { badge: '5', title: 'Accès limité', subtitle: 'aux personnes autorisées', color: 'slate' },
+      { badge: '6', title: 'Tests et vérifications', subtitle: 'avant le lancement, puis régulièrement', color: 'blue' },
+    ],
+  }),
+};
 
 // ==========================================================================
 // CHAPITRE 4 : TENDANCES EN MARKETING DIGITAL
@@ -62,6 +228,7 @@ export const MARKETING_DIGITAL_CH4: CurriculumChapter = {
             "• **Conversion** : générer devis, inscriptions ou ventes.\n" +
             "• **Fidélisation** : maintenir la relation, encourager les achats répétés.\n" +
             "• **Recommandation** : transformer les clients satisfaits en ambassadeurs.",
+          visualSchema: FIG.parcours,
           exercise: qcm(
             `${C}_p1_q1`,
             "Une marque de cosmétiques partage sur son compte les avis détaillés de clientes qui ont testé un sérum, pour rassurer celles qui hésitent. À quelle étape du parcours client cette action correspond-elle ?",
@@ -82,6 +249,7 @@ export const MARKETING_DIGITAL_CH4: CurriculumChapter = {
             "• **Instagram** : image de marque, inspiration, mise en valeur des produits (Reels, Stories, carrousels).\n" +
             "• **TikTok** : vidéo courte, créativité, découverte ; accroche immédiate, format vertical.\n" +
             "• **LinkedIn** : expertise, relations professionnelles, développement commercial B2B.",
+          visualSchema: FIG.plateformes,
           exercise: qcm(
             `${C}_p1_q2`,
             "Un cabinet de conseil veut attirer des directeurs financiers d’entreprises en publiant des études de cas chiffrées. Quel réseau correspond le mieux à cet objectif ?",
@@ -101,6 +269,7 @@ export const MARKETING_DIGITAL_CH4: CurriculumChapter = {
             "• **Règle** : il ne faut pas être présent partout par principe.\n" +
             "• **Critères de choix** : la cible, les objectifs, le type de contenu, le budget et les ressources disponibles.\n" +
             "• **Exemple** : une entreprise B2B qui n’a qu’une personne pour la communication fera mieux sur un seul réseau bien choisi que sur cinq réseaux mal tenus.",
+          visualSchema: FIG.choixReseaux,
           exercise: vraiFaux(
             `${C}_p1_q3`,
             "Vrai ou faux : pour réussir, une entreprise doit obligatoirement être active sur tous les réseaux sociaux existants.",
@@ -121,6 +290,7 @@ export const MARKETING_DIGITAL_CH4: CurriculumChapter = {
             "• **Macro-influenceurs** : grande portée, potentiel de notoriété.\n" +
             "• **Célébrités et très grands créateurs** : visibilité élevée, mais coûts et exigences plus importants.\n" +
             "Les seuils d’abonnés varient selon les marchés et les secteurs.",
+          visualSchema: FIG.influenceurs,
           exercise: trou(
             `${C}_p1_q4`,
             "Un créateur suivi par une audience ciblée, reconnu pour son expertise sur un thème précis, est un ___-influenceur.",
@@ -140,6 +310,7 @@ export const MARKETING_DIGITAL_CH4: CurriculumChapter = {
             "• **Critères** : adéquation de l’audience avec la cible, qualité et cohérence des contenus, engagement réel, crédibilité, coût total et résultats attendus, transparence des partenariats.\n" +
             "• **Indicateurs** : portée, taux d’engagement, clics, leads, conversions, coût par acquisition.\n" +
             "• **Taux d’engagement** : interactions rapportées à une base clairement définie (par exemple la portée), multipliées par 100.",
+          visualSchema: FIG.engagement,
           formula: {
             name: 'Taux d’engagement (base : portée)',
             formula: '\\text{TE} = \\dfrac{\\text{interactions}}{\\text{portée}} \\times 100',
@@ -166,6 +337,7 @@ export const MARKETING_DIGITAL_CH4: CurriculumChapter = {
             "• **Quelle action** attend-on du public ?\n" +
             "• **Comment mesure-t-on** le résultat ?\n" +
             "Pour démarrer, on alterne contenus éducatifs, démonstrations de produits, preuves sociales et offres commerciales, puis on ajuste selon les résultats observés.",
+          visualSchema: FIG.publication,
           exercise: trou(
             `${C}_p1_q6`,
             "Une répartition éditoriale de départ doit être ajustée aux ___ observés, et non appliquée comme une règle universelle.",
@@ -253,6 +425,7 @@ export const MARKETING_DIGITAL_CH4: CurriculumChapter = {
             "• **Analyse des données** : interactions, comparaison des campagnes, tendances, prévision des besoins.\n" +
             "• **Recommandation et personnalisation** : produits, contenus ou offres selon les préférences observées.\n" +
             "• **Assistance client** : questions fréquentes, orientation, qualification des demandes.",
+          visualSchema: FIG.applicationsIa,
           exercise: qcm(
             `${C}_p2_q2`,
             "Le site d’une banque propose un assistant qui répond jour et nuit aux questions fréquentes sur l’ouverture de compte et oriente les visiteurs vers le bon conseiller. Quelle application de l’IA est utilisée ?",
@@ -273,6 +446,7 @@ export const MARKETING_DIGITAL_CH4: CurriculumChapter = {
             "• **Par segment** : offres différentes pour nouveaux clients et clients fidèles.\n" +
             "• **Comportementale** : messages adaptés aux interactions précédentes.\n" +
             "• **Prédictive** : estimer les besoins futurs à partir de données pertinentes et fiables.",
+          visualSchema: FIG.niveaux,
           exercise: qcm(
             `${C}_p2_q3`,
             "Un supermarché en ligne estime, d’après le rythme d’achat d’un client, qu’il aura bientôt besoin de lait pour bébé et lui envoie une offre avant qu’il en manque. Quel niveau de personnalisation est-ce ?",
@@ -292,6 +466,7 @@ export const MARKETING_DIGITAL_CH4: CurriculumChapter = {
             "• **Une bonne segmentation** et des données fiables améliorent déjà fortement la pertinence.\n" +
             "• **Exemple** : un organisme de formation écrit trois messages — formations pratiques et certifications pour les jeunes diplômés, négociation et prospection pour les responsables commerciaux, programme d’équipe pour les dirigeants.\n" +
             "• **Idée clé** : on adapte contenu, argumentaire et appel à l’action à chaque segment.",
+          visualSchema: FIG.sansIa,
           exercise: trou(
             `${C}_p2_q4`,
             "Même sans IA, une ___ bien conçue et des données fiables peuvent améliorer la pertinence des campagnes.",
@@ -314,6 +489,7 @@ export const MARKETING_DIGITAL_CH4: CurriculumChapter = {
             "• **4. Plusieurs propositions** : messages, titres, formats par canal.\n" +
             "• **5. Vérifier et adapter** : informations, prix, promesses, ton, conformité.\n" +
             "• **6. Mesurer** : clics, prospects qualifiés, conversions.",
+          visualSchema: FIG.campagneIa,
           exercise: qcm(
             `${C}_p2_q5`,
             "Un assistant IA a rédigé une annonce qui promet « livraison gratuite partout », alors que l’entreprise ne livre gratuitement que dans une seule ville. Quelle étape de la démarche permet d’éviter cette erreur ?",
@@ -338,6 +514,7 @@ export const MARKETING_DIGITAL_CH4: CurriculumChapter = {
             "• **Demande vague** : « écris une publicité pour mon restaurant » donne un texte banal.\n" +
             "• **Demande précise** : nom du restaurant, plats phares, prix réels, clientèle visée (employés de bureau à midi), ton souhaité, action attendue (réserver par message).\n" +
             "• **Résultat** : des propositions plus justes, qu’il faudra quand même vérifier.",
+          visualSchema: FIG.consigne,
           exercise: vraiFaux(
             `${C}_p2_q6`,
             "Vrai ou faux : plus le contexte fourni à l’outil d’IA est précis (offre, cible, positionnement, ton), plus les propositions obtenues sont pertinentes.",
@@ -410,6 +587,7 @@ export const MARKETING_DIGITAL_CH4: CurriculumChapter = {
             "• **Buts** : gagner du temps, assurer un suivi régulier, mieux qualifier, mieux convertir.\n" +
             "• **Exemples** : e-mail après téléchargement d’un guide, demande de devis transmise au bon commercial, rappel avant un événement, enquête de satisfaction après achat.\n" +
             "• **Principe** : non pas plus de messages, mais le bon message, au bon moment, à la bonne personne.",
+          visualSchema: FIG.automation,
           exercise: vraiFaux(
             `${C}_p3_q1`,
             "Vrai ou faux : le marketing automation consiste surtout à envoyer le plus grand nombre possible de messages à tous les contacts.",
@@ -429,6 +607,7 @@ export const MARKETING_DIGITAL_CH4: CurriculumChapter = {
             "• **Intérêts** : produits ou services qui l’intéressent.\n" +
             "• **Historique** des échanges et rendez-vous, **statut** commercial, **montant** potentiel.\n" +
             "• **Prochaines actions** à effectuer.",
+          visualSchema: FIG.crm,
           exercise: trou(
             `${C}_p3_q2`,
             "Dans un CRM, l’information « est venu par une publicité sur un réseau social » renseigne l’___ du prospect.",
@@ -448,6 +627,7 @@ export const MARKETING_DIGITAL_CH4: CurriculumChapter = {
             "• **CRM** : organiser la relation client et le suivi commercial ; utilisé par les commerciaux, le service client, la direction ; exemple : suivre une négociation en cours.\n" +
             "• **Marketing automation** : automatiser les communications et actions marketing ; utilisé par le marketing et l’acquisition ; exemple : séquence d’e-mails selon les interactions.\n" +
             "• **Nuance** : un CRM peut intégrer de l’automatisation, et inversement ; les limites varient selon les logiciels.",
+          visualSchema: FIG.crmVsAuto,
           exercise: qcm(
             `${C}_p3_q3`,
             "Une commerciale consulte la fiche d’un client pour voir l’historique de ses rendez-vous et l’état de la négociation en cours. Quel outil utilise-t-elle d’abord ?",
@@ -470,6 +650,7 @@ export const MARKETING_DIGITAL_CH4: CurriculumChapter = {
             "• **4. Qualification** : besoin et disponibilité identifiés.\n" +
             "• **5. Suivi commercial** : un conseiller reçoit une tâche de rappel pour les demandes qualifiées.\n" +
             "• **6. Mesure et amélioration** : demandes, rendez-vous, inscriptions, coûts.",
+          visualSchema: FIG.scenario,
           exercise: qcm(
             `${C}_p3_q4`,
             "Dans ce scénario, à quelle étape un conseiller reçoit-il une tâche pour rappeler les prospects dont la demande est qualifiée ?",
@@ -491,6 +672,7 @@ export const MARKETING_DIGITAL_CH4: CurriculumChapter = {
             "• **Coût par lead** = dépenses de campagne ÷ nombre de leads obtenus.\n" +
             "• **Délai de traitement** : temps entre la réception d’une demande et sa prise en charge.\n" +
             "Les taux d’ouverture se lisent avec prudence ; on privilégie aussi clics, réponses et conversions.",
+          visualSchema: FIG.kpi,
           formula: {
             name: 'Coût par lead',
             formula: '\\text{CPL} = \\dfrac{\\text{dépenses de campagne}}{\\text{leads obtenus}}',
@@ -522,6 +704,7 @@ export const MARKETING_DIGITAL_CH4: CurriculumChapter = {
             "• **Consentement**, désabonnements et préférences respectés.\n" +
             "• **Accès aux données** limité aux personnes autorisées.\n" +
             "• **Tests** avant le lancement, **vérifications** régulières ensuite.",
+          visualSchema: FIG.miseEnOeuvre,
           exercise: trou(
             `${C}_p3_q6`,
             "Avant de paramétrer le logiciel, il faut d’abord définir les étapes du ___ client.",

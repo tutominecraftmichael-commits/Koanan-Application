@@ -214,6 +214,201 @@ export function droiteNum(title: string, caption: string, s: DroiteNumSpec): Poi
   return { type: 'geometry_svg', title, caption, svgContent: out.join('') };
 }
 
+// --------------------------------------------------------------------------
+// Schémas dessinés (matières non mathématiques) : '\n' coupe une étiquette en lignes.
+// --------------------------------------------------------------------------
+const svgOpen = (W: number, H: number) =>
+  `<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg" class="w-full max-w-md mx-auto" font-family="sans-serif">` +
+  '<defs><marker id="kfd" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L10 5 L0 9 z" fill="#334155"/></marker></defs>';
+
+/** Texte sur plusieurs lignes, centré verticalement sur y. */
+function bloc(x: number, y: number, text: string, color: string, size: number, bold: boolean, anchor: 'start' | 'middle' | 'end' = 'middle'): string {
+  const ls = text.split('\n');
+  const lh = size + 3;
+  const y0 = y - ((ls.length - 1) * lh) / 2 + size * 0.35;
+  return ls.map((l, i) => label(x, y0 + i * lh, l, color, size, bold, anchor)).join('');
+}
+const largeur = (text: string, size: number) => Math.max(...text.split('\n').map((l) => l.length)) * size * 0.56;
+const boite = (x: number, y: number, w: number, h: number, c: Couleur, r = 10) =>
+  `<rect x="${n2(x)}" y="${n2(y)}" width="${n2(w)}" height="${n2(h)}" rx="${r}" fill="${FILL[c]}" stroke="${INK[c]}" stroke-width="2"/>`;
+const fleche = (x1: number, y1: number, x2: number, y2: number, double = false) =>
+  `<line x1="${n2(x1)}" y1="${n2(y1)}" x2="${n2(x2)}" y2="${n2(y2)}" stroke="#334155" stroke-width="1.8" marker-end="url(#kfd)"${double ? ' marker-start="url(#kfd)"' : ''}/>`;
+
+/** Étoile : une notion au centre, ses composantes autour. */
+export function etoile(title: string, caption: string, centre: string, branches: { label: string; color?: Couleur }[], couleur: Couleur = 'blue'): PointVisualSchema {
+  const W = 440;
+  const H = 320;
+  const cx = 220;
+  const cy = 160;
+  const out = [svgOpen(W, H)];
+  const n = branches.length;
+  const pos = branches.map((b, i) => {
+    const a = -Math.PI / 2 + (2 * Math.PI * i) / n;
+    const w = Math.max(84, largeur(b.label, 11) + 18);
+    const h = b.label.split('\n').length * 14 + 12;
+    let x = cx + 158 * Math.cos(a);
+    const y = cy + 118 * Math.sin(a);
+    x = Math.min(Math.max(x, w / 2 + 4), W - w / 2 - 4);
+    return { x, y, w, h };
+  });
+  for (const p of pos) out.push(`<line x1="${cx}" y1="${cy}" x2="${n2(p.x)}" y2="${n2(p.y)}" stroke="#94A3B8" stroke-width="2"/>`);
+  const wc = Math.max(110, largeur(centre, 12) + 24);
+  const hc = centre.split('\n').length * 15 + 18;
+  out.push(boite(cx - wc / 2, cy - hc / 2, wc, hc, couleur, hc / 2));
+  out.push(bloc(cx, cy, centre, INK[couleur], 12, true));
+  branches.forEach((b, i) => {
+    const p = pos[i];
+    const c = b.color || 'slate';
+    out.push(boite(p.x - p.w / 2, p.y - p.h / 2, p.w, p.h, c, 8));
+    out.push(bloc(p.x, p.y, b.label, INK[c], 11, true));
+  });
+  out.push('</svg>');
+  return { type: 'geometry_svg', title, caption, svgContent: out.join('') };
+}
+
+/** Frise chronologique : repères au-dessus de l'axe, descriptions en dessous. */
+export function frise(title: string, caption: string, etapes: { date: string; label: string; color?: Couleur }[]): PointVisualSchema {
+  const W = 440;
+  const maxL = Math.max(...etapes.map((e) => e.label.split('\n').length));
+  const H = 96 + maxL * 14;
+  const yA = 52;
+  const out = [svgOpen(W, H)];
+  out.push(fleche(14, yA, W - 10, yA));
+  const pasX = (W - 40) / etapes.length;
+  etapes.forEach((e, i) => {
+    const x = 20 + pasX * (i + 0.5);
+    const c = e.color || 'blue';
+    out.push(`<circle cx="${n2(x)}" cy="${yA}" r="7" fill="${INK[c]}" stroke="#FFFFFF" stroke-width="2"/>`);
+    out.push(bloc(x, yA - 22, e.date, INK[c], 12, true));
+    out.push(bloc(x, yA + 26 + ((e.label.split('\n').length - 1) * 14) / 2, e.label, '#334155', 10.5, false));
+  });
+  out.push('</svg>');
+  return { type: 'geometry_svg', title, caption, svgContent: out.join('') };
+}
+
+/** Cercles emboîtés : du plus large (premier) au plus étroit (dernier). */
+export function emboites(title: string, caption: string, niveaux: { label: string; sub?: string; color?: Couleur }[]): PointVisualSchema {
+  const W = 440;
+  const H = 300;
+  const cx = 220;
+  const out = [svgOpen(W, H)];
+  const n = niveaux.length;
+  const dy = Math.min(46, 250 / (2 * n));
+  niveaux.forEach((nv, i) => {
+    const c = nv.color || (['slate', 'blue', 'violet', 'orange', 'green'] as Couleur[])[i % 5];
+    const ry = 142 - i * dy;
+    const rx = 212 - i * (dy * 1.35);
+    const cy = H - 8 - ry;
+    out.push(`<ellipse cx="${cx}" cy="${n2(cy)}" rx="${n2(rx)}" ry="${n2(ry)}" fill="${FILL[c]}" stroke="${INK[c]}" stroke-width="2"/>`);
+  });
+  niveaux.forEach((nv, i) => {
+    const c = nv.color || (['slate', 'blue', 'violet', 'orange', 'green'] as Couleur[])[i % 5];
+    const ry = 142 - i * dy;
+    const top = H - 8 - 2 * ry;
+    const last = i === n - 1;
+    const k = nv.sub ? nv.sub.split('\n').length : 0;
+    const y = last ? top + ry - (k * 13) / 2 : top + 18;
+    out.push(bloc(cx, y, nv.label, INK[c], 12, true));
+    if (nv.sub) out.push(bloc(cx, y + 10 + (k * 13) / 2, nv.sub, '#475569', 10, false));
+  });
+  out.push('</svg>');
+  return { type: 'geometry_svg', title, caption, svgContent: out.join('') };
+}
+
+/** Entonnoir : étages de plus en plus étroits, notes à droite entre deux étages. */
+export function entonnoir(
+  title: string,
+  caption: string,
+  etages: { label: string; color?: Couleur }[],
+  notes: { apres: number; text: string }[] = [],
+): PointVisualSchema {
+  const W = 440;
+  const hE = 44;
+  const g = 6;
+  const n = etages.length;
+  const H = 20 + n * (hE + g);
+  const cx = notes.length ? 160 : 220;
+  const w0 = notes.length ? 290 : 380;
+  const w1 = notes.length ? 110 : 150;
+  const wAt = (y: number) => w0 - ((w0 - w1) * y) / (n * (hE + g));
+  const out = [svgOpen(W, H)];
+  etages.forEach((e, i) => {
+    const c = e.color || (['blue', 'violet', 'orange', 'green', 'slate'] as Couleur[])[i % 5];
+    const yT = 10 + i * (hE + g);
+    const a = wAt(yT - 10) / 2;
+    const b = wAt(yT - 10 + hE) / 2;
+    out.push(`<polygon points="${n2(cx - a)},${yT} ${n2(cx + a)},${yT} ${n2(cx + b)},${yT + hE} ${n2(cx - b)},${yT + hE}" fill="${FILL[c]}" stroke="${INK[c]}" stroke-width="2" stroke-linejoin="round"/>`);
+    out.push(bloc(cx, yT + hE / 2, e.label, INK[c], 12, true));
+  });
+  for (const nt of notes) {
+    const y = 10 + (nt.apres + 1) * (hE + g) - g / 2;
+    const xE = cx + wAt(y - 10) / 2;
+    out.push(`<line x1="${n2(xE + 4)}" y1="${n2(y)}" x2="${n2(cx + w0 / 2 - 6)}" y2="${n2(y)}" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="4 3"/>`);
+    out.push(bloc(cx + w0 / 2, y, nt.text, '#334155', 10.5, true, 'start'));
+  }
+  out.push('</svg>');
+  return { type: 'geometry_svg', title, caption, svgContent: out.join('') };
+}
+
+/** Lignes de cases reliées par des flèches (ex. problème → solution → indicateur). */
+export function chaines(title: string, caption: string, entetes: string[], lignes: string[][], couleurs: Couleur[] = ['orange', 'blue', 'green']): PointVisualSchema {
+  const W = 440;
+  const k = entetes.length;
+  const gap = 20;
+  const wC = (W - 12 - gap * (k - 1)) / k;
+  const hs = lignes.map((l) => Math.max(...l.map((t) => t.split('\n').length)) * 13 + 14);
+  const H = 34 + hs.reduce((s, h) => s + h + 8, 0);
+  const out = [svgOpen(W, H)];
+  const xAt = (j: number) => 6 + j * (wC + gap);
+  entetes.forEach((e, j) => out.push(bloc(xAt(j) + wC / 2, 16, e, INK[couleurs[j % couleurs.length]], 11.5, true)));
+  let y = 32;
+  lignes.forEach((l, i) => {
+    l.forEach((t, j) => {
+      const c = couleurs[j % couleurs.length];
+      out.push(boite(xAt(j), y, wC, hs[i], c, 8));
+      out.push(bloc(xAt(j) + wC / 2, y + hs[i] / 2, t, '#1E293B', 10.5, false));
+      if (j < l.length - 1) out.push(fleche(xAt(j) + wC + 2, y + hs[i] / 2, xAt(j + 1) - 2, y + hs[i] / 2));
+    });
+    y += hs[i] + 8;
+  });
+  out.push('</svg>');
+  return { type: 'geometry_svg', title, caption, svgContent: out.join('') };
+}
+
+/** Deux acteurs (boîtes) et les flèches qui les relient, sur une ou plusieurs rangées. */
+export function echanges(
+  title: string,
+  caption: string,
+  rangees: { titre?: string; gauche: string; droite: string; aller?: string; retour?: string; couleurs?: [Couleur, Couleur] }[],
+): PointVisualSchema {
+  const W = 440;
+  const hR = 92;
+  const H = rangees.length * hR + 6;
+  const out = [svgOpen(W, H)];
+  rangees.forEach((r, i) => {
+    const y0 = i * hR + 6;
+    const [cg, cd] = r.couleurs || (['blue', 'orange'] as [Couleur, Couleur]);
+    if (r.titre) out.push(bloc(W / 2, y0 + 8, r.titre, '#334155', 11.5, true));
+    const yB = y0 + 22;
+    const hB = 52;
+    out.push(boite(10, yB, 130, hB, cg));
+    out.push(bloc(75, yB + hB / 2, r.gauche, INK[cg], 12, true));
+    out.push(boite(W - 140, yB, 130, hB, cd));
+    out.push(bloc(W - 75, yB + hB / 2, r.droite, INK[cd], 12, true));
+    if (r.retour) {
+      out.push(fleche(146, yB + 16, W - 146, yB + 16));
+      out.push(fleche(W - 146, yB + 38, 146, yB + 38));
+      if (r.aller) out.push(bloc(W / 2, yB + 6, r.aller, '#334155', 10, true));
+      out.push(bloc(W / 2, yB + 49, r.retour, '#334155', 10, true));
+    } else {
+      out.push(fleche(146, yB + hB / 2, W - 146, yB + hB / 2));
+      if (r.aller) out.push(bloc(W / 2, yB + hB / 2 - 12, r.aller, '#334155', 10, true));
+    }
+  });
+  out.push('</svg>');
+  return { type: 'geometry_svg', title, caption, svgContent: out.join('') };
+}
+
 /** Points d'une ellipse de centre (cx ; cy) et de demi-axes a (horizontal) et b (vertical). */
 export function ellipse(cx: number, cy: number, a: number, b: number, n = 72): P[] {
   return Array.from({ length: n + 1 }, (_, i) => {

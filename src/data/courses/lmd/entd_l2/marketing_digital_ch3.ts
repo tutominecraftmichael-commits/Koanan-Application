@@ -1,7 +1,241 @@
 import type { CurriculumChapter } from '../../../../lib/curriculum/types';
 import { makePoint, qcm, relier, relierStep, trou, vraiFaux } from './_helpers';
+import { chaines, entonnoir, etoile, frise, matrice, plan, processus, pyramide } from './_figures';
 
 const C = 'lmd_entd_l2_marketing_digital_ch3';
+
+// Schémas dessinés par le code : contenu de la carte, jamais les données de la question.
+const FIG = {
+  objectifs: etoile(
+    'Les six objectifs du SEO',
+    'Le SEO cherche des visiteurs qui correspondent à l’offre, plus que le simple volume.',
+    'Objectifs\ndu SEO',
+    [
+      { label: 'Visibilité\nen ligne', color: 'blue' },
+      { label: 'Trafic qualifié', color: 'green' },
+      { label: 'Notoriété', color: 'violet' },
+      { label: 'Prospects\net ventes', color: 'orange' },
+      { label: 'Moins de dépendance\nà la publicité payante', color: 'slate' },
+      { label: 'Expérience\nutilisateur', color: 'blue' },
+    ],
+    'green',
+  ),
+  moteur: processus('Les trois étapes d’un moteur de recherche', 'Des robots explorent, le moteur indexe, puis il classe les pages à chaque recherche.', {
+    direction: 'vertical',
+    steps: [
+      { label: '1. Exploration (crawling)', sublabel: 'des robots parcourent les pages et suivent les liens', kind: 'start', color: 'blue' },
+      { label: '2. Indexation', sublabel: 'le moteur analyse et peut enregistrer la page', kind: 'process', color: 'violet' },
+      { label: '3. Classement', sublabel: 'à chaque recherche, les pages pertinentes sont triées', kind: 'end', color: 'green' },
+    ],
+  }),
+  filtres: processus('Trois étapes qui ne s’enchaînent pas automatiquement', 'Être exploré ne garantit pas d’être indexé ; être indexé ne garantit pas une bonne position.', {
+    direction: 'vertical',
+    steps: [
+      { label: 'La page est accessible aux robots', kind: 'start', color: 'blue' },
+      { label: 'Le moteur juge-t-il le contenu utile et non dupliqué ?', kind: 'decision', color: 'violet', branchLabel: 'Non', branchTarget: 'la page n’est pas indexée' },
+      { label: 'La page est indexée : elle est éligible', kind: 'process', color: 'violet' },
+      { label: 'Est-elle jugée plus pertinente que les autres ?', kind: 'decision', color: 'orange', branchLabel: 'Non', branchTarget: 'elle apparaît loin dans les résultats' },
+      { label: 'Bonne position dans les résultats', kind: 'end', color: 'green' },
+    ],
+  }),
+  technique: etoile(
+    'Les leviers du SEO technique',
+    'Ils facilitent l’exploration, l’indexation et l’usage du site ; robots.txt ne protège pas, à lui seul, les informations confidentielles.',
+    'SEO\ntechnique',
+    [
+      { label: 'Vitesse de\nchargement', color: 'orange' },
+      { label: 'Adaptation\naux mobiles', color: 'blue' },
+      { label: 'URL lisibles', color: 'green' },
+      { label: 'Sitemap XML', color: 'violet' },
+      { label: 'Fichier\nrobots.txt', color: 'slate' },
+      { label: 'HTTPS', color: 'green' },
+      { label: 'Gestion\ndes erreurs', color: 'orange' },
+    ],
+    'slate',
+  ),
+  intentions: matrice('Les quatre intentions de recherche', 'Le contenu de la page doit correspondre à l’intention de l’internaute.', {
+    topLeft: { title: 'Informationnelle', items: ['apprendre, comprendre', '« comment fonctionne… ? »'], color: 'blue' },
+    topRight: { title: 'Navigationnelle', items: ['trouver un site', 'ou une marque précis'], color: 'slate' },
+    bottomLeft: { title: 'Commerciale', items: ['comparer avant d’acheter', '« meilleure formation… »'], color: 'orange' },
+    bottomRight: { title: 'Transactionnelle', items: ['réaliser une action', '« s’inscrire à… »'], color: 'green' },
+  }),
+  balises: plan('Titre, description et structure d’une page', 'En haut, ce que le moteur peut afficher dans ses résultats ; en dessous, la structure de la page : H1, puis H2, puis H3.', {
+    xMin: 0,
+    xMax: 22,
+    yMin: 0,
+    yMax: 15,
+    pas: 0,
+    axes: false,
+    zones: [
+      { pts: [[0.5, 12.2], [21.5, 12.2], [21.5, 14.8], [0.5, 14.8]], color: 'slate', opacity: 0.6 },
+      { pts: [[0.5, 0.3], [21.5, 0.3], [21.5, 11.7], [0.5, 11.7]], color: 'slate', opacity: 0.35 },
+      { pts: [[1.2, 9.8], [20.8, 9.8], [20.8, 11.1], [1.2, 11.1]], color: 'violet' },
+      { pts: [[2.4, 7.9], [20.8, 7.9], [20.8, 9.2], [2.4, 9.2]], color: 'blue' },
+      { pts: [[3.8, 6.3], [20.8, 6.3], [20.8, 7.4], [3.8, 7.4]], color: 'green' },
+      { pts: [[3.8, 4.7], [20.8, 4.7], [20.8, 5.8], [3.8, 5.8]], color: 'green' },
+      { pts: [[2.4, 2.8], [20.8, 2.8], [20.8, 4.1], [2.4, 4.1]], color: 'blue' },
+      { pts: [[3.8, 1.0], [20.8, 1.0], [20.8, 2.2], [3.8, 2.2]], color: 'green' },
+    ],
+    textes: [
+      { at: [11, 14.0], text: 'balise title → titre affiché dans les résultats', color: 'blue', bold: true },
+      { at: [11, 12.9], text: 'méta-description → résumé possible sous le titre', color: 'slate' },
+      { at: [11, 10.25], text: 'H1 : titre principal de la page', color: 'violet', bold: true },
+      { at: [11.6, 8.35], text: 'H2 : grande partie', color: 'blue', bold: true },
+      { at: [12.3, 6.65], text: 'H3 : sous-partie', color: 'green' },
+      { at: [12.3, 5.05], text: 'H3 : sous-partie', color: 'green' },
+      { at: [11.6, 3.25], text: 'H2 : grande partie', color: 'blue', bold: true },
+      { at: [12.3, 1.4], text: 'H3 : sous-partie', color: 'green' },
+    ],
+  }),
+  offPage: etoile(
+    'Le SEO off-page : la réputation hors du site',
+    'Les liens de sites pertinents et fiables comptent ; l’achat massif de liens peut être sanctionné.',
+    'Réputation\nhors du site',
+    [
+      { label: 'Backlinks\nde sites fiables', color: 'blue' },
+      { label: 'Relations publiques\nnumériques', color: 'violet' },
+      { label: 'Mentions\nde la marque', color: 'orange' },
+      { label: 'Référencement\nlocal', color: 'green' },
+    ],
+    'violet',
+  ),
+  mesureSeo: entonnoir(
+    'Les indicateurs organiques',
+    'Le nombre de visites ne s’interprète jamais seul : beaucoup de visiteurs peuvent donner peu de ventes. On suit aussi la position moyenne.',
+    [{ label: 'Impressions organiques' }, { label: 'Clics organiques' }, { label: 'Conversions' }],
+    [
+      { apres: 0, text: 'CTR = clics\n÷ impressions × 100' },
+      { apres: 1, text: 'conversions et\nrevenus organiques' },
+    ],
+  ),
+  outilsSeo: chaines(
+    'À chaque question, son outil',
+    'On lit chaque ligne de gauche à droite : la question que l’on se pose, puis l’outil qui y répond.',
+    ['Question', 'Outil'],
+    [
+      ['Pages indexées ? impressions, clics ?', 'Google Search Console'],
+      ['Visites, événements, conversions ?', 'Google Analytics 4'],
+      ['Quels mots-clés viser ?', 'Google Keyword Planner'],
+      ['L’intérêt pour un sujet évolue-t-il ?', 'Google Trends'],
+      ['Problèmes techniques du site ?', 'Screaming Frog'],
+      ['Concurrents et liens ?', 'Ahrefs, Semrush'],
+      ['Chargement assez rapide ?', 'PageSpeed Insights'],
+    ],
+    ['slate', 'blue'],
+  ),
+  ads: processus('Monter une campagne Google Ads', 'Sept temps ; à l’enchère, la pertinence de l’annonce et la page de destination comptent aussi, pas seulement le montant.', {
+    direction: 'vertical',
+    steps: [
+      { label: '1. Objectif', kind: 'start', color: 'blue' },
+      { label: '2. Type de campagne', kind: 'process', color: 'blue' },
+      { label: '3. Mots-clés ou audiences', kind: 'process', color: 'violet' },
+      { label: '4. Annonces', kind: 'process', color: 'violet' },
+      { label: '5. Budget et enchères', kind: 'process', color: 'orange' },
+      { label: '6. Page de destination', kind: 'process', color: 'orange' },
+      { label: '7. Lancement et suivi', kind: 'end', color: 'green' },
+    ],
+  }),
+  types: etoile(
+    'Les types de campagne',
+    'Le type de campagne suit l’objectif.',
+    'Types de\ncampagne',
+    [
+      { label: 'Réseau de Recherche\nintentions précises', color: 'blue' },
+      { label: 'Display\nnotoriété', color: 'violet' },
+      { label: 'Vidéo\nnotamment YouTube', color: 'orange' },
+      { label: 'Shopping\nimage, prix, vendeur', color: 'green' },
+      { label: 'Applications\ninstallations', color: 'slate' },
+    ],
+    'orange',
+  ),
+  correspondances: frise('Du ciblage le plus restrictif au plus étendu', 'On surveille ensuite les recherches réellement déclenchées et on exclut les termes sans rapport avec l’offre.', [
+    { date: 'Exacte', label: 'recherches de\nmême intention', color: 'green' },
+    { date: 'Expression', label: 'l’expression ou\nune variante\nde même sens', color: 'blue' },
+    { date: 'Large', label: 'contexte et\nintention estimée', color: 'orange' },
+  ]),
+  encheres: pyramide('Trois sigles de coût', 'Les stratégies d’enchères visent les clics, les conversions, un CPA cible ou un ROAS cible.', {
+    style: 'stack',
+    layers: [
+      { badge: 'CPC', title: 'Coût par clic', subtitle: 'on paie quand l’internaute clique', color: 'blue' },
+      { badge: 'CPM', title: 'Coût pour mille impressions', subtitle: 'coût de mille affichages : visibilité', color: 'violet' },
+      { badge: 'CPA', title: 'Coût par acquisition', subtitle: 'coût moyen d’une conversion : surtout un indicateur', color: 'orange' },
+    ],
+  }),
+  seaMesure: entonnoir(
+    'Lire les indicateurs du SEA',
+    'Le ROAS (valeur des conversions ÷ dépenses) n’est pas le bénéfice net.',
+    [{ label: 'Impressions' }, { label: 'Clics' }, { label: 'Conversions' }],
+    [
+      { apres: 0, text: 'CTR = clics\n÷ impressions × 100' },
+      { apres: 1, text: 'conversion = conversions\n÷ clics × 100\nCPA = dépenses\n÷ conversions' },
+    ],
+  ),
+  emails: etoile(
+    'Les types d’e-mails marketing',
+    'Les messages transactionnels, comme une confirmation de commande, se distinguent des messages promotionnels.',
+    'Email\nmarketing',
+    [
+      { label: 'Newsletter\nrégulière', color: 'blue' },
+      { label: 'Promotionnel\noffre, réduction', color: 'orange' },
+      { label: 'Bienvenue\nnouvel abonné', color: 'green' },
+      { label: 'Relance\npanier, prospect', color: 'violet' },
+      { label: 'Fidélisation\nconseils, avantages', color: 'slate' },
+    ],
+  ),
+  liste: matrice('Une liste de contacts légitime', 'La qualité de la liste décide du succès de l’email marketing.', {
+    topLeft: { title: 'Méthodes recommandées', items: ['formulaire, inscription volontaire', 'événement, demande d’informations'], color: 'green' },
+    topRight: { title: 'À éviter', items: ['acheter ou récupérer des listes', 'sans base légitime'], color: 'orange' },
+    bottomLeft: { title: 'Toujours', items: ['gérer ses préférences', 'pouvoir se désabonner'], color: 'blue' },
+    bottomRight: { title: 'Risques d’une liste achetée', items: ['plaintes, mauvaise délivrabilité', 'réputation, données personnelles'], color: 'orange' },
+  }),
+  segments: etoile(
+    'Segmenter la base de contacts',
+    'Chaque groupe reçoit un message pertinent, au lieu d’un message identique pour tous.',
+    'Base de\ncontacts',
+    [
+      { label: 'Type de client', color: 'blue' },
+      { label: 'Achats', color: 'violet' },
+      { label: 'Intérêts', color: 'orange' },
+      { label: 'Localisation', color: 'green' },
+      { label: 'Date\nd’inscription', color: 'slate' },
+      { label: 'Étape\ndu parcours', color: 'blue' },
+    ],
+    'slate',
+  ),
+  scenario: processus('Construire un scénario automatisé', 'L’automatisation fait gagner du temps mais ne remplace pas une stratégie pertinente.', {
+    direction: 'vertical',
+    steps: [
+      { label: '1. Définir l’objectif', kind: 'start', color: 'blue' },
+      { label: '2. Identifier les destinataires', kind: 'process', color: 'blue' },
+      { label: '3. Définir le déclencheur', sublabel: 'l’événement qui fait partir le message', kind: 'process', color: 'orange' },
+      { label: '4. Créer les messages', kind: 'process', color: 'violet' },
+      { label: '5. Tester le scénario', kind: 'process', color: 'violet' },
+      { label: '6. Mesurer et améliorer', kind: 'end', color: 'green' },
+    ],
+  }),
+  emailMesure: entonnoir(
+    'Les indicateurs de l’email marketing',
+    'Chaque taux = effectif concerné ÷ base choisie (souvent les messages délivrés) × 100. On suit aussi désabonnements, plaintes et revenu attribué.',
+    [{ label: 'Envoyés' }, { label: 'Délivrés' }, { label: 'Ouverts' }, { label: 'Clics' }, { label: 'Conversions' }],
+    [
+      { apres: 0, text: 'délivrabilité' },
+      { apres: 1, text: 'taux d’ouverture\nà lire avec prudence' },
+      { apres: 2, text: 'taux de clics' },
+      { apres: 3, text: 'taux de conversion' },
+    ],
+  ),
+  leviers: chaines(
+    'Trois leviers complémentaires',
+    'Ils interviennent à des étapes différentes du parcours client.',
+    ['Levier', 'Caractéristique', 'Rôle'],
+    [
+      ['SEO', 'visibilité naturelle,\neffets durables', 'attire\ndurablement'],
+      ['SEA', 'visibilité achetée,\nrésultats rapides', 'accélère'],
+      ['Email', 'relation directe\navec des inscrits', 'accompagne\net fidélise'],
+    ],
+    ['slate', 'blue', 'green'],
+  ),
+};
 
 // ==========================================================================
 // CHAPITRE 3 : OUTILS ET CANAUX DU MARKETING DIGITAL (SEO, SEA, EMAIL)
@@ -85,6 +319,7 @@ export const MARKETING_DIGITAL_CH3: CurriculumChapter = {
             "• **Prospects et ventes** : devis, inscriptions, rendez-vous, achats.\n" +
             "• **Moins de dépendance à la publicité payante** : diversifier les sources de trafic.\n" +
             "• **Expérience utilisateur** : pages claires, rapides, accessibles.",
+          visualSchema: FIG.objectifs,
           exercise: trou(
             `${C}_p1_q2`,
             "Des visites venant de personnes susceptibles d’être intéressées par l’offre forment un trafic ___.",
@@ -104,6 +339,7 @@ export const MARKETING_DIGITAL_CH3: CurriculumChapter = {
             "• **1. Exploration (crawling)** : des robots parcourent les pages accessibles et suivent les liens.\n" +
             "• **2. Indexation** : le moteur analyse les contenus et peut enregistrer les pages dans son index.\n" +
             "• **3. Classement** : à chaque recherche, il sélectionne et classe les pages jugées pertinentes selon de nombreux critères.",
+          visualSchema: FIG.moteur,
           exercise: qcm(
             `${C}_p1_q3`,
             "Comment s’appelle l’étape où les robots d’un moteur de recherche parcourent le Web en suivant les liens pour découvrir des pages ?",
@@ -123,6 +359,7 @@ export const MARKETING_DIGITAL_CH3: CurriculumChapter = {
             "• **Une page accessible** n’est pas forcément indexée (le moteur peut juger son contenu inutile ou en double).\n" +
             "• **Une page indexée** n’apparaît pas forcément en bonne position.\n" +
             "• **Le rôle du SEO** : améliorer les conditions de découverte, de compréhension et de classement des pages.",
+          visualSchema: FIG.filtres,
           exercise: vraiFaux(
             `${C}_p1_q4`,
             "Vrai ou faux : dès qu’une page est enregistrée dans l’index d’un moteur, elle apparaît en première page des résultats.",
@@ -166,6 +403,7 @@ export const MARKETING_DIGITAL_CH3: CurriculumChapter = {
             "• **Fichier robots.txt** : indique aux robots les zones qu’ils peuvent explorer ; il ne protège pas, à lui seul, les informations confidentielles.\n" +
             "• **HTTPS** : protège les échanges entre navigateur et site ; indispensable avec des données personnelles ou de paiement.\n" +
             "• **Gestion des erreurs** : pages supprimées, liens cassés, redirections incorrectes, repérés par un audit technique.",
+          visualSchema: FIG.technique,
           exercise: trou(
             `${C}_p1_q6`,
             "Le fichier qui répertorie les URL importantes d’un site pour aider les moteurs à les découvrir est le sitemap ___.",
@@ -238,6 +476,7 @@ export const MARKETING_DIGITAL_CH3: CurriculumChapter = {
             "• **Commerciale** : comparer avant d’acheter (« meilleure formation en marketing digital »).\n" +
             "• **Transactionnelle** : réaliser une action (« s’inscrire à une formation en ligne »).\n" +
             "Le contenu doit correspondre à l’intention.",
+          visualSchema: FIG.intentions,
           exercise: qcm(
             `${C}_p2_q1`,
             "Un internaute tape « acheter un billet de bus en ligne pour demain ». Quelle est l’intention de sa recherche ?",
@@ -257,6 +496,7 @@ export const MARKETING_DIGITAL_CH3: CurriculumChapter = {
             "• **Balise title** : indique le sujet de la page ; elle peut apparaître comme titre dans les résultats.\n" +
             "• **Méta-description** : résume la page ; le moteur peut l’utiliser ou choisir un autre extrait.\n" +
             "• **Balises de titres** : H1 = titre principal, H2 = grandes parties, H3 = sous-parties. Une structure claire facilite la lecture.",
+          visualSchema: FIG.balises,
           exercise: trou(
             `${C}_p2_q2`,
             "Dans une page bien structurée, le titre principal est placé dans la balise ___.",
@@ -295,6 +535,7 @@ export const MARKETING_DIGITAL_CH3: CurriculumChapter = {
             "• **Relations publiques numériques** : études, interviews, analyses, médias spécialisés.\n" +
             "• **Mentions de la marque** : citations sur des sites professionnels ou médias locaux, même sans lien.\n" +
             "• **Référencement local** : fiche d’établissement à jour (adresse, horaires, coordonnées, services, photos authentiques, réponses aux avis), informations cohérentes partout.",
+          visualSchema: FIG.offPage,
           exercise: qcm(
             `${C}_p2_q4`,
             "Un journal économique reconnu publie un article qui renvoie par un lien vers le site d’une start-up. Comment appelle-t-on ce lien du point de vue de la start-up ?",
@@ -315,6 +556,7 @@ export const MARKETING_DIGITAL_CH3: CurriculumChapter = {
             "• **Clics organiques** et **CTR** = clics ÷ impressions × 100.\n" +
             "• **Position moyenne**, **trafic organique**, **conversions** et **revenus organiques**.\n" +
             "Le nombre de visites ne s’interprète jamais seul : beaucoup de visiteurs peuvent donner peu de ventes.",
+          visualSchema: FIG.mesureSeo,
           formula: {
             name: 'CTR organique',
             formula: '\\text{CTR} = \\dfrac{\\text{clics organiques}}{\\text{impressions organiques}} \\times 100',
@@ -340,6 +582,7 @@ export const MARKETING_DIGITAL_CH3: CurriculumChapter = {
             "• **Google Keyword Planner** : idées de mots-clés. **Google Trends** : évolution de l’intérêt pour un sujet.\n" +
             "• **Screaming Frog** : exploration du site et problèmes techniques. **Ahrefs, Semrush** : mots-clés, concurrents, liens.\n" +
             "• **PageSpeed Insights** : performance de chargement.",
+          visualSchema: FIG.outilsSeo,
           exercise: trou(
             `${C}_p2_q6`,
             "Pour vérifier si ses pages sont indexées et combien de clics elles reçoivent dans Google, on utilise Google Search ___.",
@@ -441,6 +684,7 @@ export const MARKETING_DIGITAL_CH3: CurriculumChapter = {
             "Une campagne se monte en sept temps : objectif, type de campagne, mots-clés ou audiences, annonces, budget et enchères, page de destination, lancement et suivi.\n" +
             "• **L’enchère** : un système décide quelles annonces s’affichent et dans quel ordre.\n" +
             "• **Pas seulement l’argent** : la pertinence de l’annonce et l’expérience de la page de destination comptent aussi.",
+          visualSchema: FIG.ads,
           exercise: vraiFaux(
             `${C}_p3_q2`,
             "Vrai ou faux : sur Google Ads, l’annonceur qui propose l’enchère la plus élevée obtient toujours la meilleure place, quelle que soit la qualité de son annonce.",
@@ -461,6 +705,7 @@ export const MARKETING_DIGITAL_CH3: CurriculumChapter = {
             "• **Vidéo** : annonces vidéo, notamment sur YouTube.\n" +
             "• **Shopping** : image, prix et vendeur du produit, adapté à l’e-commerce.\n" +
             "• **Applications** : installations et actions dans une application mobile.",
+          visualSchema: FIG.types,
           exercise: qcm(
             `${C}_p3_q3`,
             "Une boutique en ligne veut que ses chaussures apparaissent avec leur photo et leur prix quand on cherche un modèle. Quel type de campagne choisir ?",
@@ -481,6 +726,7 @@ export const MARKETING_DIGITAL_CH3: CurriculumChapter = {
             "• **Expression exacte** : recherches qui reprennent l’expression ou une variante de même sens.\n" +
             "• **Requête large** : ciblage étendu, fondé sur le contexte et l’intention estimée.\n" +
             "• **Mots-clés à exclure** : on surveille les termes réellement déclencheurs et on écarte ceux sans rapport (par exemple « gratuit » pour une offre payante).",
+          visualSchema: FIG.correspondances,
           exercise: trou(
             `${C}_p3_q4`,
             "Un centre qui vend des formations payantes peut ajouter « gratuit » à sa liste de mots-clés à ___ pour éviter des clics inutiles.",
@@ -501,6 +747,7 @@ export const MARKETING_DIGITAL_CH3: CurriculumChapter = {
             "• **CPC (coût par clic)** : on paie quand l’internaute clique.\n" +
             "• **CPM (coût pour mille impressions)** : coût de mille affichages, utilisé pour la visibilité.\n" +
             "• **CPA (coût par acquisition)** : coût moyen d’une conversion ; c’est surtout un indicateur, pas forcément un mode de facturation.",
+          visualSchema: FIG.encheres,
           formula: {
             name: 'Coût pour mille impressions',
             formula: '\\text{CPM} = \\dfrac{\\text{dépenses}}{\\text{impressions}} \\times 1\\,000',
@@ -524,6 +771,7 @@ export const MARKETING_DIGITAL_CH3: CurriculumChapter = {
             "• **Bonne page** : titre cohérent avec l’annonce, offre claire, informations vérifiables, formulaire simple, appel à l’action visible, adaptée au mobile, rapide, éléments rassurants.\n" +
             "• **Indicateurs** : CTR, CPC moyen, taux de conversion = conversions ÷ clics × 100, CPA = dépenses ÷ conversions, ROAS = valeur des conversions ÷ dépenses.\n" +
             "• **Attention** : le ROAS n’est pas le bénéfice net.",
+          visualSchema: FIG.seaMesure,
           exercise: qcm(
             `${C}_p3_q6`,
             "Une agence immobilière dépense 120 000 FCFA en SEA et obtient 1 500 clics, mais seulement 15 demandes de visite. Quel est son CPA, et que faut-il vérifier en priorité ?",
@@ -602,6 +850,7 @@ export const MARKETING_DIGITAL_CH3: CurriculumChapter = {
             "• **E-mail de relance** : panier abandonné, prospect intéressé.\n" +
             "• **E-mail de fidélisation** : conseils, avantages, recommandations.\n" +
             "Les messages transactionnels (confirmation de commande) se distinguent des messages promotionnels.",
+          visualSchema: FIG.emails,
           exercise: qcm(
             `${C}_p4_q1`,
             "Un client a mis deux pagnes dans son panier sur un site, puis a quitté le site sans payer. Le lendemain, il reçoit un message qui lui rappelle son panier. De quel type d’e-mail s’agit-il ?",
@@ -621,6 +870,7 @@ export const MARKETING_DIGITAL_CH3: CurriculumChapter = {
             "• **Méthodes recommandées** : formulaire sur le site, inscription volontaire à la newsletter, formulaire lors d’un événement, demande d’informations, relation commerciale existante quand la loi le permet.\n" +
             "• **À éviter** : acheter ou récupérer des listes sans base légitime (plaintes, mauvaise délivrabilité, réputation abîmée, non-respect des données personnelles).\n" +
             "• **Toujours** : permettre de gérer ses préférences et de se désabonner.",
+          visualSchema: FIG.liste,
           exercise: vraiFaux(
             `${C}_p4_q2`,
             "Vrai ou faux : acheter un fichier de 50 000 adresses e-mail à un inconnu est un bon moyen de lancer rapidement une campagne efficace.",
@@ -641,6 +891,7 @@ export const MARKETING_DIGITAL_CH3: CurriculumChapter = {
             "• **Objet clair et honnête**, jamais trompeur.\n" +
             "• **Contenu utile** : l’essentiel au début, paragraphes courts, liens vérifiés.\n" +
             "• **Une action principale** (CTA), **lecture sur mobile**, **fréquence adaptée**, **respect de la réglementation**.",
+          visualSchema: FIG.segments,
           exercise: trou(
             `${C}_p4_q3`,
             "Répartir ses contacts en groupes selon leurs achats ou leurs intérêts pour envoyer des messages plus pertinents s’appelle la ___.",
@@ -660,6 +911,7 @@ export const MARKETING_DIGITAL_CH3: CurriculumChapter = {
             "• **Exemples** : e-mail de bienvenue, séquence de maturation des prospects, relance de panier abandonné, suivi après achat, réactivation des inactifs.\n" +
             "• **Six étapes** : définir l’objectif, identifier les destinataires, définir le déclencheur, créer les messages, tester le scénario, mesurer et améliorer.\n" +
             "• **Limite** : l’automatisation fait gagner du temps mais ne remplace pas une stratégie pertinente.",
+          visualSchema: FIG.scenario,
           exercise: qcm(
             `${C}_p4_q4`,
             "Dans un scénario automatisé, « l’inscription d’une personne à la newsletter » qui fait partir l’e-mail de bienvenue joue le rôle de :",
@@ -682,6 +934,7 @@ export const MARKETING_DIGITAL_CH3: CurriculumChapter = {
             "• **Taux de désabonnement** et **taux de plaintes pour spam** (qui nuit à la réputation de l’expéditeur).\n" +
             "• **Revenu attribué aux e-mails**.\n" +
             "Un taux se calcule en divisant l’effectif concerné par la base choisie (souvent les messages délivrés), puis en multipliant par 100.",
+          visualSchema: FIG.emailMesure,
           exercise: qcm(
             `${C}_p4_q5`,
             "Une newsletter est délivrée à 6 000 destinataires ; 90 d’entre eux cliquent sur le lien de l’offre. Quel est le taux de clics calculé sur les messages délivrés ?",
@@ -702,6 +955,7 @@ export const MARKETING_DIGITAL_CH3: CurriculumChapter = {
             "• **SEA** : visibilité achetée, audiences ciblées, résultats rapides, effets liés à la poursuite des dépenses.\n" +
             "• **Email** : relation directe avec des contacts inscrits, personnalisation et fidélisation.\n" +
             "• **Combinaison** : le SEO attire durablement, le SEA accélère, l’email accompagne et fidélise.",
+          visualSchema: FIG.leviers,
           exercise: trou(
             `${C}_p4_q6`,
             "Dans un parcours digital combiné, le SEO attire durablement, le SEA accélère la visibilité et l’email marketing accompagne et ___.",

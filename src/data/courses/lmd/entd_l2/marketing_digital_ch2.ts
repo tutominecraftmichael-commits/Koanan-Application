@@ -1,7 +1,186 @@
 import type { CurriculumChapter } from '../../../../lib/curriculum/types';
 import { makePoint, qcm, relier, relierStep, trou, vraiFaux } from './_helpers';
+import { chaines, echanges, entonnoir, etoile, matrice, processus, pyramide } from './_figures';
 
 const C = 'lmd_entd_l2_marketing_digital_ch2';
+
+// Schémas dessinés par le code : contenu de la carte, jamais les données de la question.
+const FIG = {
+  inbound: echanges(
+    'Interrompre ou attirer ?',
+    'La publicité classique interrompt le public ; l’inbound suscite l’intérêt pour que le client découvre lui-même l’entreprise.',
+    [
+      { titre: 'Publicité classique : l’entreprise interrompt', gauche: 'Entreprise', droite: 'Public', aller: 'message imposé', couleurs: ['slate', 'slate'] },
+      { titre: 'Inbound : le client vient de lui-même', gauche: 'Client\npotentiel', droite: 'Entreprise', aller: 'trouve un contenu utile', couleurs: ['orange', 'blue'] },
+    ],
+  ),
+  persona: matrice('Les quatre rubriques du buyer persona', 'Le persona est un profil imaginé du client idéal ; il sert à écrire des contenus qui répondent à ses vraies préoccupations.', {
+    topLeft: { title: 'Identité', items: ['âge', 'situation professionnelle', 'localisation'], color: 'blue' },
+    topRight: { title: 'Besoins', items: ['attentes', 'difficultés rencontrées'], color: 'green' },
+    bottomLeft: { title: 'Comportement', items: ['recherche d’information', 'critères de décision d’achat'], color: 'violet' },
+    bottomRight: { title: 'Freins', items: ['objections', 'obstacles à l’achat'], color: 'orange' },
+  }),
+  contenus: etoile(
+    'Les formats de contenu',
+    'Quel que soit le format, le contenu doit être pertinent, compréhensible, fiable et adapté au niveau du public.',
+    'Contenu à\nvaleur ajoutée',
+    [
+      { label: 'Articles\nde blog', color: 'blue' },
+      { label: 'Vidéos\nexplicatives', color: 'violet' },
+      { label: 'Infographies', color: 'orange' },
+      { label: 'Livres blancs\net guides', color: 'green' },
+      { label: 'Études de cas', color: 'slate' },
+      { label: 'Podcasts', color: 'blue' },
+      { label: 'Webinaires', color: 'violet' },
+      { label: 'Newsletters', color: 'orange' },
+    ],
+    'green',
+  ),
+  reseaux: chaines(
+    'Un réseau social, deux usages',
+    'Le réseau n’est ni inbound ni outbound par nature : c’est l’usage qui décide.',
+    ['Usage', 'Exemples', 'Stratégie'],
+    [
+      ['Attirer et\ndialoguer', 'conseils, témoignages,\nréponses, directs', 'Inbound'],
+      ['Pousser une offre\nvers une audience', 'publicités payantes\nciblées', 'Outbound'],
+    ],
+    ['slate', 'blue', 'violet'],
+  ),
+  atterrissage: processus('Du contenu au prospect', 'Le bouton d’appel à l’action mène à une page dédiée à une seule offre ; le formulaire transforme le visiteur en prospect, dans le respect des données personnelles.', {
+    direction: 'vertical',
+    steps: [
+      { label: 'Le visiteur lit un contenu', sublabel: 'article, vidéo, publication', kind: 'start', color: 'slate' },
+      { label: 'Appel à l’action (CTA)', sublabel: 'une seule action claire et visible', kind: 'process', color: 'orange' },
+      { label: 'Page d’atterrissage', sublabel: 'l’offre et ses bénéfices', kind: 'process', color: 'blue' },
+      { label: 'Formulaire court', sublabel: 'information, consentement si nécessaire', kind: 'process', color: 'violet' },
+      { label: 'Le visiteur devient prospect', kind: 'end', color: 'green' },
+    ],
+  }),
+  nurturing: processus('Entretenir le prospect pas à pas', 'Des contenus de plus en plus proches de la décision, sans pousser trop tôt à l’achat.', {
+    direction: 'vertical',
+    steps: [
+      { label: 'Le prospect découvre l’entreprise', sublabel: 'il compare, veut comprendre, évalue le prix', kind: 'start', color: 'slate' },
+      { label: 'Conseils pratiques, guides détaillés', kind: 'process', color: 'blue' },
+      { label: 'Études de cas, démonstrations, témoignages', kind: 'process', color: 'violet' },
+      { label: 'Informations commerciales', kind: 'process', color: 'orange' },
+      { label: 'Le prospect est prêt à décider', kind: 'end', color: 'green' },
+    ],
+  }),
+  quatreEtapes: entonnoir(
+    'Les quatre étapes de l’inbound',
+    'Chaque étape fait passer une partie du public à l’étage suivant ; en pratique, le parcours n’est pas toujours linéaire.',
+    [{ label: 'Inconnus' }, { label: 'Visiteurs' }, { label: 'Prospects' }, { label: 'Clients' }, { label: 'Clients fidèles' }],
+    [
+      { apres: 0, text: '1. Attirer\nSEO, articles, vidéos' },
+      { apres: 1, text: '2. Convertir\nformulaires, guides' },
+      { apres: 2, text: '3. Conclure\nsuivi, démonstrations' },
+      { apres: 3, text: '4. Fidéliser\nservice, newsletters' },
+    ],
+  ),
+  mesures: pyramide('Trois familles d’indicateurs', 'Chaque taux de conversion = effectif de l’étape suivante ÷ effectif de l’étape précédente × 100.', {
+    style: 'stack',
+    layers: [
+      { badge: '1', title: 'Trafic', subtitle: 'visiteurs du site, trafic venant des moteurs', color: 'blue' },
+      { badge: '2', title: 'Conversion', subtitle: 'visiteurs → prospects, nombre de prospects, prospects → clients', color: 'violet' },
+      { badge: '3', title: 'Valeur', subtitle: 'coût d’acquisition, chiffre d’affaires, fidélisation', color: 'green' },
+    ],
+  }),
+  outils: etoile(
+    'La boîte à outils de l’inbound',
+    'Chaque outil a son rôle : attirer, entretenir la relation, suivre les contacts ou mesurer.',
+    'Outils de\nl’inbound',
+    [
+      { label: 'Site Internet', color: 'blue' },
+      { label: 'Blog', color: 'violet' },
+      { label: 'SEO', color: 'green' },
+      { label: 'Réseaux\nsociaux', color: 'orange' },
+      { label: 'Email\nmarketing', color: 'blue' },
+      { label: 'CRM', color: 'violet' },
+      { label: 'Marketing\nautomation', color: 'green' },
+      { label: 'Outils\nd’analyse', color: 'slate' },
+    ],
+  ),
+  outbound: echanges(
+    'Qui fait le premier pas ?',
+    'En inbound, le prospect découvre l’entreprise ; en outbound, l’entreprise va activement à sa rencontre.',
+    [
+      { titre: 'Inbound : le prospect vient', gauche: 'Prospect', droite: 'Entreprise', aller: 'contenu, recherche', couleurs: ['orange', 'blue'] },
+      { titre: 'Outbound : l’entreprise va vers lui', gauche: 'Entreprise', droite: 'Prospect', aller: 'publicité, appel, e-mail', couleurs: ['blue', 'orange'] },
+    ],
+  ),
+  principes: pyramide('Les six principes de l’outbound', 'Du choix de la cible jusqu’au suivi des résultats.', {
+    style: 'stack',
+    layers: [
+      { badge: '1', title: 'Ciblage', subtitle: 'âge, lieu, intérêts, secteur, fonction du décideur…', color: 'blue' },
+      { badge: '2', title: 'Message', subtitle: 'clair, convaincant, adapté', color: 'violet' },
+      { badge: '3', title: 'Prospection directe', subtitle: 'téléphone, face-à-face, e-mail, salons', color: 'orange' },
+      { badge: '4', title: 'Répétition', subtitle: 'aide à mémoriser ; l’excès lasse', color: 'slate' },
+      { badge: '5', title: 'Incitation à l’action', color: 'green' },
+      { badge: '6', title: 'Suivi des performances', color: 'blue' },
+    ],
+  }),
+  canaux: etoile(
+    'Les six canaux de l’outbound',
+    'L’entreprise prend l’initiative du contact par l’un de ces canaux.',
+    'Canaux de\nl’outbound',
+    [
+      { label: 'Publicité\ntraditionnelle', color: 'slate' },
+      { label: 'Prospection\ntéléphonique', color: 'blue' },
+      { label: 'Emailing\ncommercial', color: 'violet' },
+      { label: 'Salons\net foires', color: 'orange' },
+      { label: 'Publicité\nnumérique payante', color: 'green' },
+      { label: 'Vente directe', color: 'blue' },
+    ],
+    'orange',
+  ),
+  usage: chaines(
+    'Classer selon l’usage',
+    'Le même moteur de recherche sert l’une ou l’autre stratégie : tout dépend de la manière de l’utiliser.',
+    ['Action', 'Usage', 'Stratégie'],
+    [
+      ['Annonce payante\nsur un moteur', 'pousser une offre\nde façon proactive', 'Outbound'],
+      ['Article optimisé\npour le référencement', 'être trouvé par\nl’internaute qui cherche', 'Inbound'],
+    ],
+    ['slate', 'blue', 'violet'],
+  ),
+  campagne: processus('Dérouler une campagne d’outbound', 'Six étapes ; la mesure sert à améliorer le ciblage, le message ou les canaux.', {
+    direction: 'vertical',
+    steps: [
+      { label: '1. Objectifs', sublabel: 'ventes, rendez-vous, nouveau marché', kind: 'start', color: 'blue' },
+      { label: '2. Cible', kind: 'process', color: 'blue' },
+      { label: '3. Canaux', sublabel: 'les plus adaptés au public', kind: 'process', color: 'violet' },
+      { label: '4. Message', sublabel: 'offre, avantages, action attendue', kind: 'process', color: 'violet' },
+      { label: '5. Lancement', kind: 'process', color: 'orange' },
+      { label: '6. Mesure et ajustement', kind: 'end', color: 'green' },
+    ],
+  }),
+  comparer: pyramide('Inbound et outbound : quatre critères', 'Les deux stratégies servent le développement commercial, mais pas de la même façon.', {
+    style: 'stack',
+    layers: [
+      { badge: '1', title: 'Logique', subtitle: 'inbound : attirer · outbound : aller vers le prospect', color: 'blue' },
+      { badge: '2', title: 'Point de départ', subtitle: 'inbound : besoin du prospect · outbound : initiative de l’entreprise', color: 'violet' },
+      { badge: '3', title: 'Délai', subtitle: 'inbound : progressif · outbound : parfois plus rapide', color: 'orange' },
+      { badge: '4', title: 'Durée des effets', subtitle: 'inbound : longue · outbound : celle de la campagne', color: 'green' },
+    ],
+  }),
+  avantagesLimites: matrice('Avantages et limites des deux stratégies', 'L’inbound est durable mais lent ; l’outbound est rapide et contrôlé, mais coûteux et parfois mal reçu.', {
+    topLeft: { title: 'Inbound — avantages', items: ['prospects déjà intéressés', 'confiance, effets durables', 'aide à la fidélisation'], color: 'green' },
+    topRight: { title: 'Outbound — avantages', items: ['visibilité rapide', 'contrôle du budget et du message', 'mesure assez directe'], color: 'green' },
+    bottomLeft: { title: 'Inbound — limites', items: ['résultats parfois lents', 'contenus à produire sans cesse', 'dépendance aux algorithmes'], color: 'orange' },
+    bottomRight: { title: 'Outbound — limites', items: ['coûts élevés, rejet si intrusif', 'effet qui s’arrête avec la campagne', 'contraintes réglementaires'], color: 'orange' },
+  }),
+  methode: processus('Choisir ou combiner : la méthode', 'Les indicateurs suivent les objectifs : pour gagner des clients, les vues ne suffisent pas.', {
+    direction: 'vertical',
+    steps: [
+      { label: '1. Objectifs', sublabel: 'notoriété, prospects, ventes, fidélisation…', kind: 'start', color: 'blue' },
+      { label: '2. Public cible', sublabel: 'comment il s’informe, décide, achète', kind: 'process', color: 'blue' },
+      { label: '3. Budget et ressources', sublabel: 'argent, compétences, temps, outils', kind: 'process', color: 'violet' },
+      { label: '4. Canaux adaptés', kind: 'process', color: 'violet' },
+      { label: '5. Indicateurs liés aux objectifs', kind: 'process', color: 'orange' },
+      { label: '6. Tester, mesurer, améliorer', kind: 'end', color: 'green' },
+    ],
+  }),
+};
 
 // ==========================================================================
 // CHAPITRE 2 : STRATÉGIES D’INBOUND ET D’OUTBOUND MARKETING
@@ -57,6 +236,7 @@ export const MARKETING_DIGITAL_CH2: CurriculumChapter = {
             "• **Constat de départ** : les consommateurs s’informent avant d’acheter (moteurs, réseaux sociaux, blogs, vidéos, avis).\n" +
             "• **Principe** : être présent au bon endroit, au bon moment, avec le bon contenu.\n" +
             "• **Différence** : la publicité classique interrompt ; l’inbound suscite l’intérêt pour que le client découvre lui-même l’entreprise.",
+          visualSchema: FIG.inbound,
           exercise: qcm(
             `${C}_p1_q1`,
             "Un cabinet comptable publie chaque semaine un article gratuit sur la déclaration des impôts des petites entreprises ; des lecteurs le contactent ensuite pour un devis. De quelle stratégie s’agit-il ?",
@@ -104,6 +284,7 @@ export const MARKETING_DIGITAL_CH2: CurriculumChapter = {
             "• **Comportement** : habitudes de recherche d’information, critères de décision d’achat.\n" +
             "• **Freins** : objections et obstacles à l’achat.\n" +
             "Le persona permet d’écrire des contenus adaptés aux préoccupations réelles du client.",
+          visualSchema: FIG.persona,
           exercise: qcm(
             `${C}_p1_q3`,
             "En préparant le buyer persona d’une auto-école, l’équipe note : « a peur de ne pas réussir le code du premier coup ». Dans quelle rubrique du persona cette information se range-t-elle ?",
@@ -128,6 +309,7 @@ export const MARKETING_DIGITAL_CH2: CurriculumChapter = {
             "• **Son rôle** : informer, conseiller, éduquer, divertir ou aider à résoudre un problème.\n" +
             "• **Ses formats** : articles de blog, vidéos explicatives, infographies, livres blancs et guides pratiques, études de cas, podcasts, webinaires, newsletters, publications sociales.\n" +
             "• **Ses qualités** : pertinent, compréhensible, fiable, adapté au niveau de connaissance du public.",
+          visualSchema: FIG.contenus,
           exercise: vraiFaux(
             `${C}_p1_q4`,
             "Vrai ou faux : en inbound marketing, un contenu doit avant tout vanter le produit, même s’il ne répond à aucune question du public.",
@@ -165,6 +347,7 @@ export const MARKETING_DIGITAL_CH2: CurriculumChapter = {
             "• **Usage inbound** : publier des conseils, présenter les produits, partager des témoignages, répondre aux questions, organiser des directs, encourager les échanges.\n" +
             "• **Usage outbound** : diffuser des publicités payantes ciblées qui poussent une offre vers une audience.\n" +
             "Le choix du réseau (Facebook, Instagram, LinkedIn, TikTok, YouTube) dépend du public cible et des objectifs.",
+          visualSchema: FIG.reseaux,
           exercise: qcm(
             `${C}_p1_q6`,
             "Une salle de sport achète une publicité payante qui s’affiche dans le fil d’actualité de femmes de 25 à 40 ans de sa ville. Comment classer cette action ?",
@@ -257,6 +440,7 @@ export const MARKETING_DIGITAL_CH2: CurriculumChapter = {
             "• **Rôle** : présenter une offre précise et recueillir les informations utiles grâce à un formulaire.\n" +
             "• **Contenu** : l’offre, ses bénéfices, un formulaire court.\n" +
             "• **Règle** : la collecte de données respecte la protection des données personnelles (information de la personne, consentement si nécessaire).",
+          visualSchema: FIG.atterrissage,
           exercise: qcm(
             `${C}_p2_q2`,
             "Quelle est la fonction principale d’une page d’atterrissage dans une stratégie inbound ?",
@@ -281,6 +465,7 @@ export const MARKETING_DIGITAL_CH2: CurriculumChapter = {
             "• **Pourquoi** : un prospect qui découvre l’entreprise compare encore, veut comprendre le produit ou évaluer le prix.\n" +
             "• **Comment** : lui envoyer progressivement conseils pratiques, guides détaillés, études de cas, démonstrations, témoignages, informations commerciales.\n" +
             "• **Esprit** : l’aider à avancer dans sa réflexion sans le pousser trop tôt à l’achat.",
+          visualSchema: FIG.nurturing,
           exercise: vraiFaux(
             `${C}_p2_q3`,
             "Vrai ou faux : le lead nurturing consiste à appeler le prospect tous les jours jusqu’à ce qu’il achète.",
@@ -301,6 +486,7 @@ export const MARKETING_DIGITAL_CH2: CurriculumChapter = {
             "• **3. Conclure** : transformer les prospects en clients (suivi commercial, démonstrations, offres personnalisées, lead nurturing).\n" +
             "• **4. Fidéliser et satisfaire** : relation durable (service client, conseils après-vente, newsletters, fidélité).\n" +
             "En pratique, le parcours n’est pas toujours linéaire.",
+          visualSchema: FIG.quatreEtapes,
           exercise: qcm(
             `${C}_p2_q4`,
             "Une agence de voyages propose une visioconférence personnalisée aux prospects qui ont déjà téléchargé sa brochure, pour finaliser leur réservation. À quelle étape de l’inbound se situe cette action ?",
@@ -321,6 +507,7 @@ export const MARKETING_DIGITAL_CH2: CurriculumChapter = {
             "• **Conversion** : taux de conversion des visiteurs en prospects, nombre de prospects, taux de conversion des prospects en clients.\n" +
             "• **Valeur** : coût d’acquisition client, chiffre d’affaires généré, taux de fidélisation.\n" +
             "Chaque taux de conversion se calcule en divisant l’effectif de l’étape suivante par celui de l’étape précédente, puis en multipliant par 100.",
+          visualSchema: FIG.mesures,
           exercise: qcm(
             `${C}_p2_q5`,
             "Un site de recettes reçoit 8 000 visiteurs dans le mois ; 320 s’abonnent à sa newsletter. Quel est le taux de conversion des visiteurs en prospects ?",
@@ -343,6 +530,7 @@ export const MARKETING_DIGITAL_CH2: CurriculumChapter = {
             "• **CRM** : centraliser et suivre les informations sur prospects et clients.\n" +
             "• **Marketing automation** : automatiser certaines communications et tâches.\n" +
             "• **Outils d’analyse** : mesurer trafic, conversions et performances.",
+          visualSchema: FIG.outils,
           exercise: trou(
             `${C}_p2_q6`,
             "L’outil qui centralise et suit les informations sur les prospects et les clients s’appelle le ___.",
@@ -413,6 +601,7 @@ export const MARKETING_DIGITAL_CH2: CurriculumChapter = {
             "L’outbound marketing (marketing sortant) : l’entreprise prend l’initiative de communiquer avec des personnes ou des organisations.\n" +
             "• **Moyens** : publicité, démarchage téléphonique, courrier commercial, emailing, prospection directe.\n" +
             "• **Différence avec l’inbound** : en inbound, le prospect découvre l’entreprise par un contenu ou une recherche ; en outbound, l’entreprise va activement à sa rencontre.",
+          visualSchema: FIG.outbound,
           exercise: trou(
             `${C}_p3_q1`,
             "L’outbound marketing est aussi appelé marketing ___.",
@@ -459,6 +648,7 @@ export const MARKETING_DIGITAL_CH2: CurriculumChapter = {
             "• **Prospection directe** : téléphone, face-à-face, e-mail, LinkedIn, salons, rendez-vous.\n" +
             "• **Répétition** : renforce la mémorisation, mais l’excès lasse.\n" +
             "• **Incitation à l’action** et **suivi des performances**.",
+          visualSchema: FIG.principes,
           exercise: vraiFaux(
             `${C}_p3_q3`,
             "Vrai ou faux : en outbound, plus on répète une publicité, mieux c’est, sans aucun risque pour l’image de l’entreprise.",
@@ -480,6 +670,7 @@ export const MARKETING_DIGITAL_CH2: CurriculumChapter = {
             "• **Salons et foires** : présenter les produits, rencontrer des prospects, nouer des partenariats.\n" +
             "• **Publicité numérique payante** : annonces sur moteurs, publicités sur réseaux sociaux, bannières.\n" +
             "• **Vente directe** : en magasin, en visite ou en rendez-vous.",
+          visualSchema: FIG.canaux,
           exercise: qcm(
             `${C}_p3_q4`,
             "Un fabricant de matériel agricole loue un stand dans une grande foire pour présenter ses machines et rencontrer des acheteurs. Quel canal outbound utilise-t-il ?",
@@ -504,6 +695,7 @@ export const MARKETING_DIGITAL_CH2: CurriculumChapter = {
             "• **Annonce payante sur un moteur de recherche**, diffusée de façon proactive pour pousser une offre : outbound.\n" +
             "• **Article optimisé pour le référencement naturel**, trouvé par l’internaute qui cherche : inbound.\n" +
             "• **Règle** : la distinction dépend de la manière dont le canal est utilisé, et non du canal seul.",
+          visualSchema: FIG.usage,
           exercise: trou(
             `${C}_p3_q5`,
             "La distinction entre inbound et outbound dépend surtout de l’___ du canal, et non du canal lui-même.",
@@ -526,6 +718,7 @@ export const MARKETING_DIGITAL_CH2: CurriculumChapter = {
             "• **4. Message** : l’offre, ses avantages, l’action attendue.\n" +
             "• **5. Lancement** : diffuser ou démarcher.\n" +
             "• **6. Mesure et ajustement** : améliorer ciblage, message ou canaux.",
+          visualSchema: FIG.campagne,
           exercise: qcm(
             `${C}_p3_q6`,
             "Après un mois de démarchage, une entreprise constate que ses appels aboutissent peu et décide de mieux sélectionner les entreprises appelées. Quelle étape de la campagne applique-t-elle ?",
@@ -600,6 +793,7 @@ export const MARKETING_DIGITAL_CH2: CurriculumChapter = {
             "• **Point de départ** : inbound = besoin exprimé par le prospect ; outbound = initiative de l’entreprise.\n" +
             "• **Délai** : inbound souvent progressif ; outbound parfois plus rapide.\n" +
             "• **Durée des effets** : un contenu inbound peut produire longtemps ; l’effet outbound suit la durée des campagnes.",
+          visualSchema: FIG.comparer,
           exercise: qcm(
             `${C}_p4_q1`,
             "Quelle différence est correcte entre inbound et outbound marketing ?",
@@ -641,6 +835,7 @@ export const MARKETING_DIGITAL_CH2: CurriculumChapter = {
             "L’outbound est rapide et contrôlé, mais coûteux et parfois mal reçu.\n" +
             "• **Avantages** : visibilité rapide, contrôle du calendrier, du budget, de la cible et du message, prospection active, lancement de produits, mesure assez directe, adapté aux marchés peu actifs en ligne.\n" +
             "• **Limites** : coûts élevés, rejet des sollicitations jugées intrusives, effet qui s’arrête avec la campagne, inefficacité si le ciblage est mauvais, saturation publicitaire, contraintes réglementaires (prospection, données, cookies).",
+          visualSchema: FIG.avantagesLimites,
           exercise: vraiFaux(
             `${C}_p4_q3`,
             "Vrai ou faux : quand une campagne publicitaire payante s’arrête, la visibilité qu’elle apportait peut diminuer rapidement.",
@@ -705,6 +900,7 @@ export const MARKETING_DIGITAL_CH2: CurriculumChapter = {
             "• **4. Canaux adaptés** aux habitudes du public.\n" +
             "• **5. Indicateurs** liés aux objectifs : pour gagner des clients, les vues ne suffisent pas.\n" +
             "• **6. Tester, mesurer, améliorer** : comparer messages, canaux et segments.",
+          visualSchema: FIG.methode,
           exercise: qcm(
             `${C}_p4_q6`,
             "Une entreprise veut gagner de nouveaux clients et juge sa campagne uniquement sur le nombre de vues de ses vidéos. Quelle erreur commet-elle ?",
