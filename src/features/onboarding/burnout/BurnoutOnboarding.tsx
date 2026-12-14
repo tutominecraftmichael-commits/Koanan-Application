@@ -111,9 +111,9 @@ export const BurnoutOnboarding: React.FC<BurnoutOnboardingProps> = ({ onOpenLogi
     if (!plan || !grade) return;
     const payload = await buildOnboardingPayload({ week, grade, country, plan, studentName: profile.name });
     try { sessionStorage.setItem(PENDING_ONBOARDING_PAYLOAD_KEY, JSON.stringify(payload)); } catch { /* stockage indisponible */ }
-    // Fondateur, 2026-12-13 : après l'accueil bleu ciel, l'appli s'ouvre en mode jour (passage doux) ;
-    // l'élève peut repasser en mode nuit dans son profil. Seulement pour un compte créé ici.
-    setTheme('light');
+    // Fondateur, 2026-12-14 : le thème suit l'heure (mode nuit la nuit, mode jour le jour), comme le ciel de l'accueil ;
+    // l'élève peut imposer le jour ou la nuit dans son profil.
+    setTheme('auto');
     // Même ordre que l'ancien accueil : l'appli lit d'abord le parcours enregistré, puis l'applique
     onLoginSuccess(profile);
     onComplete(payload);

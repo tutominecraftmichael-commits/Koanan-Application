@@ -2088,6 +2088,12 @@ export function App() {
     demo.studentName = 'Awa';
     demo.preferences = { ...(demo.preferences || {}), gradeLevel: grade } as typeof demo.preferences;
     if (demo.userAccount) demo.userAccount = { ...demo.userAccount, name: 'Awa Koné', gradeLevel: grade } as typeof demo.userAccount;
+    // &offre=pro ou &offre=plus : voir le prénom doré ou multicolore
+    const offre = new URLSearchParams(window.location.search).get('offre');
+    if (offre === 'pro' || offre === 'plus') {
+      demo.planTier = offre;
+      if (demo.userAccount) demo.userAccount = { ...demo.userAccount, planTier: offre };
+    }
     setState(demo);
     setActiveView('dashboard');
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -3226,6 +3232,7 @@ export function App() {
             classLabel={effectiveClassLabel}
             onOpenSchedule={() => setActiveView('schedule')}
             rhythmPlan={state.isDemoMode ? undefined : state.preferences?.burnoutPlan}
+            planTier={effectivePlanTier}
             league={leagueBoard?.eligible ? (() => {
               const me = leagueBoard.rows.find((r) => r.me);
               return { divisionName: leagueBoard.divisionName, rank: me?.rank ?? null, size: leagueBoard.rows.length };

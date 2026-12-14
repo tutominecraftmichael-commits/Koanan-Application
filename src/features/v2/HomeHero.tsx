@@ -8,8 +8,9 @@ import React, { useEffect, useState } from 'react';
 import { CANDLE_EVENT, getCandleSnapshot, type CandleSnapshot } from '../../lib/candle';
 import { CandleIcon } from './CandleIcon';
 import { LookingPlush } from '../landing/film/LookingPlush';
+import { dayPhaseAt, greetingAt, type DayPhase } from '../../lib/dayPhase';
 
-type SkyKind = 'night' | 'dawn' | 'day' | 'dusk';
+type SkyKind = DayPhase;
 
 const SKY: Record<SkyKind, { bg: string; glow: string }> = {
   night: { bg: 'linear-gradient(165deg, #070F26 0%, #11245A 58%, #1E3A8A 100%)', glow: 'rgba(147, 197, 253, 0.35)' },
@@ -18,19 +19,15 @@ const SKY: Record<SkyKind, { bg: string; glow: string }> = {
   dusk: { bg: 'linear-gradient(172deg, #172554 0%, #4338CA 50%, #F08A6C 100%)', glow: 'rgba(255, 186, 140, 0.6)' },
 };
 
-function skyAt(hour: number): SkyKind {
-  // Aperçu en développement seulement : ?ciel=night|dawn|day|dusk
-  if (import.meta.env.DEV) { const forced = new URLSearchParams(window.location.search).get('ciel'); if (forced && forced in SKY) return forced as SkyKind; }
-  if (hour >= 21 || hour < 5) return 'night';
-  if (hour < 8) return 'dawn';
-  if (hour < 17) return 'day';
-  return 'dusk';
-}
-
-/** Étoiles fixes (positions en %), seulement la nuit et au crépuscule. */
+/** Étoiles fixes (positions en %), la nuit et au crépuscule. */
 const STARS = [
   [8, 18, 2], [17, 42, 1.5], [26, 12, 1.5], [34, 30, 2], [45, 9, 1.5], [52, 36, 1.5], [61, 16, 2],
   [70, 8, 1.5], [12, 64, 1.5], [40, 58, 1.5], [57, 66, 1.5], [24, 80, 1.5],
+] as const;
+
+/** Étoiles filantes : départ (x %, y %), retard (s), longueur de la traînée (px). */
+const SHOOTING = [
+  [78, 6, 1.5, 84], [52, 2, 6.2, 64], [92, 30, 10.4, 72],
 ] as const;
 
 function useCandle(uid: string): CandleSnapshot {
@@ -50,12 +47,14 @@ function useCandle(uid: string): CandleSnapshot {
 
 /** L'heure change pendant que l'appli est ouverte : le ciel suit (vérifié chaque minute). */
 function useHour(): number {
+  // Aperçu en développement seulement : ?heure=22 (ciel et salutation de cette heure-là)
+  const forced = import.meta.env.DEV ? Number(new URLSearchParams(window.location.search).get('heure') ?? NaN) : NaN;
   const [hour, setHour] = useState(() => new Date().getHours());
   useEffect(() => {
     const t = window.setInterval(() => setHour(new Date().getHours()), 60_000);
     return () => window.clearInterval(t);
   }, []);
-  return hour;
+  return Number.isFinite(forced) ? forced : hour;
 }
 
 /** Phrase courte (la pastille partage la ligne avec la peluche). */
@@ -65,20 +64,24 @@ function candleLine(c: CandleSnapshot): string {
   return 'Allume ta bougie';
 }
 
-export const HomeHero: React.FC<{ userId: string; firstName: string; classLabel?: string }> = ({ userId, firstName, classLabel }) => {
+/** Offre de l'élève : le prénom est doré (Pro) ou multicolore (Plus), comme dans le reste de l'appli. */
+export type HeroPlan = 'free' | 'pro' | 'plus';
+
+export const HomeHero: React.FC<{ userId: string; firstName: string; classLabel?: string; plan?: HeroPlan }> = ({ userId, firstName, classLabel, plan = 'free' }) => {
   const hour = useHour();
-  const kind = skyAt(hour);
+  const kind = dayPhaseAt(hour);
   const sky = SKY[kind];
   const candle = useCandle(userId);
-  const hello = hour >= 18 || hour < 5 ? 'Bonsoir' : 'Bonjour';
+  const hello = greetingAt(hour);
   const date = new Date().toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' });
   const dateLabel = date.charAt(0).toUpperCase() + date.slice(1);
   const starry = kind === 'night' || kind === 'dusk';
+  const nameClass = plan === 'plus' ? 'plus-multicolor-shimmer-text' : plan === 'pro' ? 'gold-shimmer-text' : '';
 
   return (
     <section
       aria-label="Bienvenue"
-      className="relative isolate overflow-hidden rounded-[28px] px-5 pb-5 pt-5 text-white shadow-[0_18px_40px_-22px_rgba(30,64,175,0.75)]"
+      className="k-hero relative isolate overflow-hidden rounded-[28px] px-5 pb-5 pt-5 text-white shadow-[0_18px_40px_-22px_rgba(30,64,175,0.75)]"
       style={{ background: sky.bg, minHeight: 176 }}
     >
       {/* Ciel : astre et halo, étoiles la nuit */}
@@ -103,14 +106,20 @@ export const HomeHero: React.FC<{ userId: string; firstName: string; classLabel?
             style={{ left: `${x}%`, top: `${y}%`, width: r, height: r, animationDelay: `${(i % 5) * 0.7}s` }}
           />
         ))}
+        {/* La nuit : quelques étoiles filantes, de temps en temps (chacune à son rythme) */}
+        {kind === 'night' && SHOOTING.map(([x, y, delay, len], i) => (
+          <span key={`shoot-${i}`} className="k-shoot" style={{ left: `${x}%`, top: `${y}%`, width: len, animationDelay: `${delay}s` }} />
+        ))}
         {/* Horizon doux en bas du ciel */}
         <div className="absolute inset-x-0 bottom-0 h-16" style={{ background: 'linear-gradient(180deg, rgba(255,255,255,0), rgba(255,255,255,0.10))' }} />
       </div>
 
       <div className="relative pr-[118px]">
         <p className="text-[13px] font-semibold text-white/80">{dateLabel}</p>
-        <h1 className="mt-1 font-display text-[28px] font-black leading-[1.08] tracking-tight [text-shadow:0_2px_12px_rgba(7,15,38,0.25)]">
-          {firstName ? `${hello} ${firstName}` : hello}
+        <h1 className="mt-1 font-display text-[28px] font-black leading-[1.08] tracking-tight">
+          {hello}
+          {/* Prénom doré (Pro) ou multicolore (Plus), comme dans le reste de l'appli */}
+          {firstName && <> <span className={nameClass}>{firstName}</span></>}
         </h1>
         {classLabel && (
           // Pas de text-white ici : le filet du mode jour (index.css) foncerait le texte ; la couleur vient de la section

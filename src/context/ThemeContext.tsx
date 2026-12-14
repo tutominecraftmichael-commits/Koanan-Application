@@ -1,33 +1,59 @@
 import React, { createContext, useContext, useState, useEffect } from 'react';
+import { autoThemeAt } from '../lib/dayPhase';
 
+/** Thème affiché. */
 export type ThemeMode = 'dark' | 'light';
+/**
+ * Choix de l'élève (fondateur, 2026-12-14) : « auto » suit l'heure (mode nuit la nuit, mode jour le jour),
+ * comme le ciel de l'accueil, pour ne plus avoir de mode nuit en plein jour ni l'inverse. Par défaut : auto.
+ * L'élève peut toujours imposer le jour ou la nuit dans les paramètres.
+ */
+export type ThemePreference = 'auto' | ThemeMode;
 
 interface ThemeContextType {
   theme: ThemeMode;
+  preference: ThemePreference;
   toggleTheme: () => void;
-  setTheme: (mode: ThemeMode) => void;
+  setTheme: (mode: ThemePreference) => void;
   isLight: boolean;
 }
 
 const ThemeContext = createContext<ThemeContextType>({
   theme: 'dark',
+  preference: 'auto',
   toggleTheme: () => {},
   setTheme: () => {},
   isLight: false,
 });
 
-const THEME_STORAGE_KEY = 'konan_theme_mode';
+// Nouvelle clé : l'ancienne (konan_theme_mode) était enregistrée même sans choix de l'élève ;
+// tout le monde repart donc en « automatique », et un vrai choix est gardé ensuite.
+const THEME_PREF_KEY = 'konan_theme_pref_v2';
+
+const nowTheme = (): ThemeMode => autoThemeAt(new Date().getHours());
 
 export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-  const [theme, setThemeState] = useState<ThemeMode>(() => {
+  const [preference, setPreference] = useState<ThemePreference>(() => {
     try {
-      const saved = localStorage.getItem(THEME_STORAGE_KEY);
-      if (saved === 'light' || saved === 'dark') {
-        return saved;
-      }
+      const saved = localStorage.getItem(THEME_PREF_KEY);
+      if (saved === 'light' || saved === 'dark' || saved === 'auto') return saved;
     } catch {}
-    return 'dark'; // Mode sombre par défaut
+    return 'auto';
   });
+  // En automatique : l'heure est relue chaque minute et quand l'appli revient au premier plan
+  const [autoTheme, setAutoTheme] = useState<ThemeMode>(nowTheme);
+  useEffect(() => {
+    if (preference !== 'auto') return;
+    const refresh = () => setAutoTheme(nowTheme());
+    refresh();
+    const timer = window.setInterval(refresh, 60_000);
+    document.addEventListener('visibilitychange', refresh);
+    return () => {
+      window.clearInterval(timer);
+      document.removeEventListener('visibilitychange', refresh);
+    };
+  }, [preference]);
+  const theme: ThemeMode = preference === 'auto' ? autoTheme : preference;
 
   // Pendant l'écran d'ouverture (bleu ciel), la barre du haut reste bleu ciel :
   // la couleur du thème est mémorisée et appliquée quand l'écran disparaît.
@@ -47,7 +73,7 @@ export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ childre
       document.body.classList.remove('dark');
       document.body.classList.add('light');
       document.body.setAttribute('data-theme', 'light');
-      setStatusBarColor('#F9FAFB');
+      setStatusBarColor('#E7ECF3');
     } else {
       root.classList.remove('light');
       root.classList.add('dark');
@@ -59,24 +85,27 @@ export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ childre
     }
   };
 
-  // Immediate synchronous execution on mount/render
   useEffect(() => {
     applyTheme(theme);
-    try {
-      localStorage.setItem(THEME_STORAGE_KEY, theme);
-    } catch {}
   }, [theme]);
 
+  useEffect(() => {
+    try {
+      localStorage.setItem(THEME_PREF_KEY, preference);
+    } catch {}
+  }, [preference]);
+
+  /** Bascule rapide : impose le contraire de ce qui est affiché. */
   const toggleTheme = () => {
-    setThemeState(prev => (prev === 'dark' ? 'light' : 'dark'));
+    setPreference(theme === 'dark' ? 'light' : 'dark');
   };
 
-  const setTheme = (mode: ThemeMode) => {
-    setThemeState(mode);
+  const setTheme = (mode: ThemePreference) => {
+    setPreference(mode);
   };
 
   return (
-    <ThemeContext.Provider value={{ theme, toggleTheme, setTheme, isLight: theme === 'light' }}>
+    <ThemeContext.Provider value={{ theme, preference, toggleTheme, setTheme, isLight: theme === 'light' }}>
       {children}
     </ThemeContext.Provider>
   );

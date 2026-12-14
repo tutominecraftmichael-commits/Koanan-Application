@@ -48,6 +48,8 @@ interface Props {
   onAskKone?: () => void;
   /** Rythme validé à l'accueil anti-burnout : carte « Ton rythme » (règle du jour) */
   rhythmPlan?: BurnoutPlan;
+  /** Offre de l'élève : prénom doré (Pro) ou multicolore (Plus) dans l'en-tête */
+  planTier?: 'free' | 'pro' | 'plus';
 }
 
 /** Matière affichée à l'accueil : la dernière travaillée, sinon la première qui a une leçon à faire. */
@@ -83,7 +85,7 @@ function useNextHomework(userId: string): HomeworkItem | null {
 
 export const HomeV2: React.FC<Props> = ({
   userId, grade, studentName, classLabel, onLaunchLesson, onOpenSubject, subjects, classSlots, onImportSchedule,
-  onOpenHomework, onOpenSchedule, league, onOpenLeague, onAskKone, rhythmPlan,
+  onOpenHomework, onOpenSchedule, league, onOpenLeague, onAskKone, rhythmPlan, planTier,
 }) => {
   const { cards, failed, refresh } = useSubjectCards(userId, grade);
   const [key] = useState<string | null>(() => readLastSubject());
@@ -122,7 +124,7 @@ export const HomeV2: React.FC<Props> = ({
   return (
     <div className="k-stagger mx-auto w-full max-w-xl space-y-4">
       {/* Ciel de l'heure, bonjour, bougie du jour et peluche KONAN */}
-      <HomeHero userId={userId} firstName={firstName} classLabel={classLabel} />
+      <HomeHero userId={userId} firstName={firstName} classLabel={classLabel} plan={planTier} />
 
       {/* Ton rythme : indice du jour, séances ratées, rattrapage */}
       {rhythmPlan && <RhythmCard userId={userId} plan={rhythmPlan} />}

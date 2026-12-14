@@ -13,7 +13,7 @@ import {
   GraduationCap,
   Save
 } from 'lucide-react';
-import { Zap, Sun, Moon, Crown, Target, Gem } from 'lucide-react';
+import { Zap, Sun, Moon, Crown, Target, Gem, Clock3 } from 'lucide-react';
 import { studyGoalInfo } from '../../lib/studyGoals';
 import { ProfilePhoto } from '../../features/profile/ProfilePhoto';
 import { getDisplayAvatar } from '../../lib/avatar';
@@ -128,7 +128,7 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
 }) => {
   const [lang] = useLanguage();
   const lockedUntil = nextNameChangeAt(nameChangedAt);
-  const { toggleTheme, isLight } = useTheme();
+  const { setTheme, isLight, preference: themePreference } = useTheme();
 
   // Local form state for editable profile fields only (name, filiere)
   const [editName, setEditName] = useState('');
@@ -587,44 +587,43 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
                   Apparence & Couleur de Fond
                 </span>
                 <p className="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">
-                  Basculez entre le mode sombre (fond noir d'origine) et le mode clair (fond blanc).
+                  Automatique : suit l'heure de la journée. Ou impose le mode jour ou le mode nuit.
                 </p>
               </div>
             </div>
 
-            <div className="grid grid-cols-2 gap-2.5 p-1 rounded-2xl bg-slate-100 border border-slate-200 dark:bg-slate-950/70 dark:border-slate-800">
-              <button
-                type="button"
-                onClick={() => {
-                  if (isLight) toggleTheme();
-                  soundFX.playCheckmarkPop();
-                }}
-                className={`flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl text-xs font-bold transition-all cursor-pointer ${
-                  !isLight
-                    ? 'bg-slate-900 text-white ring-1 ring-white/15 shadow-sm'
-                    : 'text-slate-600 hover:text-slate-900 hover:bg-slate-200 dark:text-slate-400 dark:hover:text-white dark:hover:bg-slate-900/60'
-                }`}
-              >
-                <Moon className="w-4 h-4 text-sky-700 dark:text-sky-300" />
-                <span>Mode Sombre</span>
-              </button>
-
-              <button
-                type="button"
-                onClick={() => {
-                  if (!isLight) toggleTheme();
-                  soundFX.playCheckmarkPop();
-                }}
-                className={`flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl text-xs font-bold transition-all cursor-pointer ${
-                  isLight
-                    ? 'bg-gradient-to-r from-amber-500 to-yellow-500 text-white shadow-md shadow-amber-950/30'
-                    : 'text-slate-600 hover:text-slate-900 hover:bg-slate-200 dark:text-slate-400 dark:hover:text-white dark:hover:bg-slate-900/60'
-                }`}
-              >
-                <Sun className="w-4 h-4 text-amber-200" />
-                <span>Mode Clair</span>
-              </button>
+            {/* Fondateur, 2026-12-14 : « Automatique » (par défaut) suit l'heure, comme le ciel de l'accueil */}
+            <div className="grid grid-cols-3 gap-1.5 p-1 rounded-2xl bg-slate-100 border border-slate-200 dark:bg-slate-950/70 dark:border-slate-800">
+              {([
+                { mode: 'auto' as const, label: 'Automatique', Icon: Clock3 },
+                { mode: 'light' as const, label: 'Jour', Icon: Sun },
+                { mode: 'dark' as const, label: 'Nuit', Icon: Moon },
+              ]).map(({ mode, label, Icon }) => {
+                const active = themePreference === mode;
+                return (
+                  <button
+                    key={mode}
+                    type="button"
+                    aria-pressed={active}
+                    onClick={() => {
+                      setTheme(mode);
+                      soundFX.playCheckmarkPop();
+                    }}
+                    className={`flex items-center justify-center gap-1.5 py-2.5 px-2 rounded-xl text-xs font-bold transition-all cursor-pointer ${
+                      active
+                        ? 'bg-blue-600 text-white shadow-sm'
+                        : 'text-slate-600 hover:text-slate-900 hover:bg-slate-200 dark:text-slate-400 dark:hover:text-white dark:hover:bg-slate-900/60'
+                    }`}
+                  >
+                    <Icon className="w-4 h-4 shrink-0" />
+                    <span>{label}</span>
+                  </button>
+                );
+              })}
             </div>
+            <p className="text-[11px] text-slate-500 dark:text-slate-400">
+              {themePreference === 'auto' ? 'Mode nuit de 19 h à 5 h, mode jour le reste du temps.' : 'Mode imposé : il ne change plus avec l’heure.'}
+            </p>
           </div>
 
           {/* SECTION 2: GESTION DES DONNÉES */}
