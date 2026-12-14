@@ -184,6 +184,10 @@ export function App() {
   const [activeView, setActiveViewState] = useState<ActiveAppView>('landing');
   // Vrai tant qu'on ne sait pas encore si l'élève est déjà connecté (Firebase restaure la session)
   const [authPending, setAuthPending] = useState<boolean>(true);
+  // Fondateur, 2026-12-14 (« comme Duolingo ») : un élève déjà connecté ne voit JAMAIS l'accueil (le film).
+  // Vrai dès que Firebase reconnaît sa session et tant que son espace n'est pas affiché : l'écran
+  // d'ouverture KONAN reste en place, puis on passe directement à l'espace.
+  const [sessionRouting, setSessionRouting] = useState(false);
   // Changement de page en « transition » : la page actuelle reste affichée (avec ses animations)
   // jusqu'à ce que la suivante soit prête, sans écran de chargement intermédiaire.
   const setActiveView = useCallback((view: ActiveAppView) => {
@@ -1399,6 +1403,8 @@ export function App() {
         setAuthPending(false);
         return;
       }
+      // Session reconnue : l'accueil ne s'affiche pas, l'élève va droit à son espace
+      if (firebaseUser) setSessionRouting(true);
       if (firebaseUser && (!state.userAccount?.isLoggedIn || state.isDemoMode)) {
         const profile: UserAccount = {
           name: firebaseUser.displayName || firebaseUser.email?.split('@')[0] || 'Étudiant',
@@ -1447,10 +1453,20 @@ export function App() {
     };
   }, []);
 
-  // Écran d'ouverture « KONAN » (index.html) : retiré dès que l'accueil ou le tableau de bord est prêt
+  // Élève connecté en route vers son espace : dès qu'il a quitté l'accueil, l'accueil redevient normal
+  // (déconnexion plus tard → le film) ; filet de sécurité : si l'espace ne s'ouvre pas en 10 s, on montre l'accueil
   useEffect(() => {
-    if (!authPending || activeView !== 'landing') (window as Window & { __konanHideSplash?: () => void }).__konanHideSplash?.();
-  }, [authPending, activeView]);
+    if (!sessionRouting) return;
+    if (activeView !== 'landing') { setSessionRouting(false); return; }
+    const t = setTimeout(() => setSessionRouting(false), 10_000);
+    return () => clearTimeout(t);
+  }, [sessionRouting, activeView]);
+
+  // Écran d'ouverture « KONAN » (index.html) : retiré dès que l'accueil ou le tableau de bord est prêt
+  // (pas pendant le passage direct d'un élève connecté vers son espace)
+  useEffect(() => {
+    if ((!authPending && !sessionRouting) || activeView !== 'landing') (window as Window & { __konanHideSplash?: () => void }).__konanHideSplash?.();
+  }, [authPending, sessionRouting, activeView]);
 
   const showToast = (msg: string, duration = 5000) => {
     // Purge absolue de tous les émojis pour une interface sobre, élégante et professionnelle
@@ -3100,8 +3116,8 @@ export function App() {
         )}
 
         {/* Accueil anti-burnout : emploi du temps, 5 questions, verdict, négociation, classe, semaine, inscription */}
-        {activeView === 'landing' && authPending && !state.userAccount?.isLoggedIn && <ViewLoader />}
-        {activeView === 'landing' && !authPending && (
+        {activeView === 'landing' && (authPending || sessionRouting) && <ViewLoader />}
+        {activeView === 'landing' && !authPending && !sessionRouting && (
           <BurnoutOnboarding
             onOpenLogin={() => setActiveView('auth')}
             onLoginSuccess={(user) => { handleLoginSuccess(user); }}

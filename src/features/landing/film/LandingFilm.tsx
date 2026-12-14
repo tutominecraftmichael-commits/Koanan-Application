@@ -18,6 +18,7 @@ import React, { useEffect, useRef } from 'react';
 import { Bell, Gamepad2, MessageCircle, Moon, PlayCircle, Check, ChevronRight, ArrowRight } from 'lucide-react';
 import { KonanMascot } from '../../../components/common/KonanMascot';
 import { TONES, type Tone } from '../../onboarding/burnout/ui';
+import { FilmFeatures } from './FilmFeatures';
 
 export interface LandingFilmProps {
   /** « Commencer » : le parcours d'accueil (emploi du temps, questions…) */
@@ -551,7 +552,8 @@ export const LandingFilm: React.FC<LandingFilmProps> = ({ onStart, onLogin }) =>
     return () => { if (meta && before) meta.setAttribute('content', before); };
   }, []);
 
-  const skip = () => document.getElementById('kf-fin')?.scrollIntoView({ behavior: 'smooth' });
+  // « Passer » : le film s'arrête, on arrive sur « Comment ça marche »
+  const skip = () => document.getElementById('kf-features')?.scrollIntoView({ behavior: 'smooth' });
 
   return (
     <div ref={rootRef} className="kf-root" data-film-scroller="">
@@ -569,6 +571,7 @@ export const LandingFilm: React.FC<LandingFilmProps> = ({ onStart, onLogin }) =>
       <SceneChaos />
       <SceneDaily />
       <SceneExam />
+      <FilmFeatures />
       <FinalCredits onStart={onStart} onLogin={onLogin} />
     </div>
   );
