@@ -50,6 +50,8 @@ export interface PlanSpec {
   pas?: number;
   /** Axes affichés (vrai par défaut). */
   axes?: boolean;
+  /** Hauteur du dessin en pixels (300 par défaut) : plus petite pour une frise. */
+  hauteur?: number;
   xLabel?: string;
   yLabel?: string;
   zones?: { pts: P[]; color?: Couleur; label?: string; labelAt?: P; opacity?: number }[];
@@ -65,7 +67,7 @@ export interface PlanSpec {
 /** Repère orthonormé (même échelle sur les deux axes) dessiné en SVG. */
 export function plan(title: string, caption: string, s: PlanSpec): PointVisualSchema {
   const W = 440;
-  const H = 300;
+  const H = s.hauteur ?? 300;
   const m = 30;
   const k = Math.min((W - 2 * m) / (s.xMax - s.xMin), (H - 2 * m) / (s.yMax - s.yMin));
   const ox = (W - k * (s.xMax - s.xMin)) / 2;

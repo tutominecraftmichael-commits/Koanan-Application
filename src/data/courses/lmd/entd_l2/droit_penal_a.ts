@@ -1,8 +1,143 @@
 import type { CurriculumChapter } from '../../../../lib/curriculum/types';
 import { makePoint, qcm, relier, relierStep, trou, vraiFaux } from './_helpers';
+import { barres, matrice, processus, pyramide } from './_figures';
 
 const C1 = 'lmd_entd_l2_droit_penal_ch1';
 const C2 = 'lmd_entd_l2_droit_penal_ch2';
+
+// Schémas dessinés par le code : ils reprennent le contenu de la carte, sans résoudre la question.
+const FIG = {
+  deuxConditions: matrice(
+    'Deux conditions cumulatives',
+    'Un comportement relève du droit pénal des affaires seulement s’il réunit les deux conditions : un lien avec l’activité économique ET un texte qui le sanctionne pénalement.',
+    {
+      topLeft: { title: 'Droit pénal des affaires', items: ['lien économique : oui', 'texte pénal : oui'], color: 'green' },
+      topRight: { title: 'Pas d’infraction', items: ['lien économique : oui', 'texte pénal : non → voies civiles'], color: 'slate' },
+      bottomLeft: { title: 'Droit pénal général', items: ['lien économique : non', 'texte pénal : oui'], color: 'violet' },
+      bottomRight: { title: 'Hors du droit pénal', items: ['lien économique : non', 'texte pénal : non'], color: 'slate' },
+    },
+  ),
+  manquement: processus(
+    'Manquement ou infraction ?',
+    'Une règle du droit des affaires est violée : tout dépend de l’existence d’un texte qui sanctionne pénalement ce comportement.',
+    {
+      direction: 'vertical',
+      steps: [
+        { label: 'Une règle du droit des affaires est violée', kind: 'start', color: 'blue' },
+        { label: 'Un texte sanctionne-t-il pénalement ce comportement ?', kind: 'decision', color: 'violet', branchLabel: 'Non', branchTarget: 'nullité, restitution ou responsabilité civile' },
+        { label: 'Oui : infraction pénale', sublabel: 'élément légal présent, on examine les autres éléments', kind: 'end', color: 'green' },
+      ],
+    },
+  ),
+  ohada: processus(
+    'Le partage du travail OHADA',
+    'Pour une infraction du droit OHADA, on lit ensemble deux textes : l’Acte uniforme décrit le comportement, la loi nationale de l’État partie fixe la peine.',
+    {
+      direction: 'horizontal',
+      steps: [
+        { label: 'Acte uniforme', sublabel: 'définit le comportement incriminé (art. 5 du Traité)', kind: 'start', color: 'blue' },
+        { label: 'Loi nationale de sanction', sublabel: 'fixe la peine dans chaque État partie', kind: 'process', color: 'violet' },
+        { label: 'Qualification complète', sublabel: 'comportement + peine, version applicable aux faits', kind: 'end', color: 'green' },
+      ],
+    },
+  ),
+  vieDuneLoi: processus(
+    'Du projet à la loi applicable',
+    'Seule une loi adoptée, promulguée et entrée en vigueur peut fonder une condamnation. Un communiqué, un cours ou un projet ne crée pas la règle.',
+    {
+      direction: 'vertical',
+      steps: [
+        { label: 'Projet de réforme', sublabel: 'annoncé, discuté : aucune force obligatoire', kind: 'start', color: 'slate' },
+        { label: 'Adoption', sublabel: 'le texte est voté', kind: 'process', color: 'blue' },
+        { label: 'Promulgation', sublabel: 'le texte devient exécutoire', kind: 'process', color: 'violet' },
+        { label: 'Entrée en vigueur', sublabel: 'à partir de cette date, il peut fonder une condamnation', kind: 'end', color: 'green' },
+      ],
+    },
+  ),
+  tempsLoi: matrice(
+    'La loi pénale dans le temps',
+    'Une loi nouvelle s’applique toujours aux faits commis après son entrée en vigueur. Pour les faits antérieurs, seule la loi plus douce s’applique, et seulement s’ils ne sont pas définitivement jugés.',
+    {
+      topLeft: { title: 'Loi plus douce, faits antérieurs', items: ['s’applique s’ils ne sont pas définitivement jugés'], color: 'green' },
+      topRight: { title: 'Loi plus douce, faits postérieurs', items: ['s’applique : application normale'], color: 'green' },
+      bottomLeft: { title: 'Loi plus sévère, faits antérieurs', items: ['ne s’applique pas : non-rétroactivité'], color: 'orange' },
+      bottomRight: { title: 'Loi plus sévère, faits postérieurs', items: ['s’applique : application normale'], color: 'green' },
+    },
+  ),
+  troisElements: pyramide(
+    'Les trois éléments de toute infraction',
+    'Pour qualifier une infraction, on vérifie les trois éléments, l’un après l’autre.',
+    {
+      style: 'stack',
+      layers: [
+        { badge: '1', title: 'Élément légal', subtitle: 'le texte qui définit et sanctionne', color: 'blue' },
+        { badge: '2', title: 'Élément matériel', subtitle: 'le comportement interdit, et si le texte l’exige son résultat et le lien de causalité', color: 'violet' },
+        { badge: '3', title: 'Élément moral', subtitle: 'volonté, connaissance, mauvaise foi, parfois imprudence', color: 'orange' },
+      ],
+    },
+  ),
+  iterCriminis: processus(
+    'Du projet à l’infraction consommée',
+    'Les actes préparatoires ne sont pas punis ; la tentative commence avec l’exécution. Pour un délit, la tentative n’est punissable que si un texte le prévoit.',
+    {
+      direction: 'vertical',
+      steps: [
+        { label: 'Actes préparatoires', sublabel: 'non punissables, sauf s’ils sont eux-mêmes une infraction', kind: 'start', color: 'slate' },
+        { label: 'Commencement d’exécution', kind: 'process', color: 'blue' },
+        { label: 'Interrompu ou manqué par une cause extérieure ?', kind: 'decision', color: 'violet', branchLabel: 'Oui', branchTarget: 'tentative' },
+        { label: 'Non : infraction consommée', sublabel: 'tous les éléments sont réunis', kind: 'end', color: 'green' },
+      ],
+    },
+  ),
+  participants: matrice(
+    'Ce que la personne a fait, ce qu’elle savait',
+    'Le poste ne décide pas : on regarde pour chaque personne son acte et sa connaissance du montage.',
+    {
+      topLeft: { title: 'Auteur', items: ['réalise l’infraction, ou incite par des instructions', 'en sachant'], color: 'orange' },
+      topRight: { title: 'Pas de responsabilité', items: ['exécute un ordre apparemment régulier', 'sans savoir'], color: 'green' },
+      bottomLeft: { title: 'Complice', items: ['fournit un moyen ou aide l’auteur', 'en sachant : mêmes peines encourues'], color: 'violet' },
+      bottomRight: { title: 'Pas complice', items: ['aide matériellement', 'sans connaître la fraude'], color: 'green' },
+    },
+  ),
+  delegation: processus(
+    'Contrôler une délégation de pouvoirs',
+    'Un document intitulé « délégation » ne suffit pas : on vérifie chaque point dans l’ordre.',
+    {
+      direction: 'vertical',
+      steps: [
+        { label: 'Objet précis et délégation réelle', kind: 'start', color: 'blue' },
+        { label: 'Délégataire compétent, doté de moyens', kind: 'process', color: 'violet' },
+        { label: 'Implication personnelle du délégant', sublabel: 'a-t-il lui-même participé aux faits ?', kind: 'process', color: 'orange' },
+        { label: 'Régime de l’infraction', sublabel: 'admet-il l’effet invoqué ?', kind: 'end', color: 'green' },
+      ],
+    },
+  ),
+  personneMorale: processus(
+    'Engager la responsabilité d’une personne morale',
+    'Les trois conditions sont cumulatives. L’État et ses démembrements sont exclus ; la responsabilité de la société s’ajoute à celle des personnes physiques.',
+    {
+      direction: 'horizontal',
+      steps: [
+        { label: 'Infraction constituée', kind: 'start', color: 'blue' },
+        { label: 'Commise par un organe ou un représentant', kind: 'process', color: 'violet' },
+        { label: 'Pour le compte de la personne morale', kind: 'process', color: 'orange' },
+        { label: 'Personne morale responsable', sublabel: 'en plus du dirigeant auteur ou complice', kind: 'end', color: 'green' },
+      ],
+    },
+  ),
+  amende: barres(
+    'Amende maximale : personne physique et personne morale',
+    'Exemple : si une personne physique encourt au plus 1 000 000 F CFA, une personne morale peut encourir jusqu’à 5 fois plus, soit 5 000 000 F CFA (règle générale, sauf texte spécial).',
+    {
+      yLabel: 'Amende maximale',
+      unit: 'million F CFA',
+      bars: [
+        { label: 'Personne physique', value: 1, color: 'blue', annotation: '1 million' },
+        { label: 'Personne morale', value: 5, color: 'orange', annotation: '× 5 = 5 millions' },
+      ],
+    },
+  ),
+};
 
 // ==========================================================================
 // CHAPITRE 1 : LA MATIÈRE, LES SOURCES ET LE PRINCIPE DE LÉGALITÉ
@@ -56,6 +191,7 @@ export const DROIT_PENAL_CH1: CurriculumChapter = {
             "• **Condition 1** : un lien avec une activité économique.\n" +
             "• **Condition 2** : un texte qui sanctionne pénalement le comportement.\n" +
             "• **Domaine transversal**, pas un code unique.",
+          visualSchema: FIG.deuxConditions,
           exercise: qcm(
             `${C1}_p1_q1`,
             "Quelles sont les deux conditions qui rattachent un comportement au droit pénal des affaires ?",
@@ -115,6 +251,7 @@ export const DROIT_PENAL_CH1: CurriculumChapter = {
             "Le droit des affaires organise les opérations licites ; le droit pénal ne vise que les interdictions pénalement sanctionnées.\n" +
             "• **Un manquement** peut entraîner une nullité, une restitution ou une responsabilité civile.\n" +
             "• **Sans texte pénal**, il n’y a pas d’infraction.",
+          visualSchema: FIG.manquement,
           exercise: vraiFaux(
             `${C1}_p1_q4`,
             "Vrai ou faux : toute violation d’une règle du droit des sociétés constitue une infraction pénale.",
@@ -262,6 +399,7 @@ export const DROIT_PENAL_CH1: CurriculumChapter = {
             "• **Acte uniforme** : définit le comportement incriminé (article 5 du Traité).\n" +
             "• **État partie** : fixe la sanction par une loi nationale.\n" +
             "• **Article 10** : les Actes uniformes sont directement applicables et écartent les règles internes contraires.",
+          visualSchema: FIG.ohada,
           exercise: qcm(
             `${C1}_p2_q3`,
             "Pour une infraction prévue par un Acte uniforme OHADA, où trouve-t-on la peine applicable ?",
@@ -305,6 +443,7 @@ export const DROIT_PENAL_CH1: CurriculumChapter = {
             "• **Un projet de réforme** ne s’applique pas comme une loi : adoption, promulgation et entrée en vigueur se distinguent.\n" +
             "• **Un communiqué** renseigne, **un cours** explique : ni l’un ni l’autre ne crée la règle.\n" +
             "• **Une décision étrangère** ne prouve pas la jurisprudence nationale.",
+          visualSchema: FIG.vieDuneLoi,
           exercise: vraiFaux(
             `${C1}_p2_q5`,
             "Vrai ou faux : un projet de loi annoncé par un communiqué officiel peut servir de base à une condamnation pénale.",
@@ -452,6 +591,7 @@ export const DROIT_PENAL_CH1: CurriculumChapter = {
             "• **Infraction supprimée** par une loi nouvelle : plus de poursuite ni de jugement.\n" +
             "• **Loi moins sévère** : s’applique aux faits non encore définitivement jugés.\n" +
             "• **Loi plus sévère** : ne s’applique pas aux faits antérieurs à son entrée en vigueur.",
+          visualSchema: FIG.tempsLoi,
           exercise: qcm(
             `${C1}_p3_q4`,
             "Une loi nouvelle augmente la peine d’une infraction. S’applique-t-elle à des faits commis avant son entrée en vigueur ?",
@@ -580,6 +720,7 @@ export const DROIT_PENAL_CH2: CurriculumChapter = {
             "• **Légal** : le texte qui permet de qualifier.\n" +
             "• **Matériel** : le comportement interdit (et, si exigé, son résultat et le lien de causalité).\n" +
             "• **Moral** : l’état d’esprit requis (volonté, connaissance, mauvaise foi, parfois imprudence).",
+          visualSchema: FIG.troisElements,
           exercise: qcm(
             `${C2}_p1_q1`,
             "Dans une escroquerie, la remise de fonds obtenue par de fausses attestations relève de quel élément de l’infraction ?",
@@ -660,6 +801,7 @@ export const DROIT_PENAL_CH2: CurriculumChapter = {
             "• **Actes préparatoires** : non punissables, sauf s’ils sont eux-mêmes une infraction.\n" +
             "• **Tentative** : commencement d’exécution interrompu ou manqué pour une cause indépendante de la volonté de l’auteur.\n" +
             "• **Tentative de délit** : punissable seulement si un texte le prévoit.",
+          visualSchema: FIG.iterCriminis,
           exercise: vraiFaux(
             `${C2}_p1_q5`,
             "Vrai ou faux : la tentative de n’importe quel délit est toujours punissable.",
@@ -809,6 +951,7 @@ export const DROIT_PENAL_CH2: CurriculumChapter = {
             "• **Pour chaque personne** : qu’a-t-elle fait ? que savait-elle ?\n" +
             "• **Un comptable** peut enregistrer une opération sans connaître la fraude.\n" +
             "• **Un employé** qui exécute un ordre apparemment régulier sans savoir n’est pas complice.",
+          visualSchema: FIG.participants,
           exercise: vraiFaux(
             `${C2}_p2_q4`,
             "Vrai ou faux : une assistante qui saisit un virement à partir d’un ordre apparemment régulier, sans connaître la fraude, est complice du seul fait de cette saisie.",
@@ -827,6 +970,7 @@ export const DROIT_PENAL_CH2: CurriculumChapter = {
             "• **Vérifier** son objet, sa réalité, la compétence et les moyens du délégataire.\n" +
             "• **Examiner** l’implication personnelle du délégant.\n" +
             "• **Contrôler** que le régime de l’infraction admet l’effet invoqué.",
+          visualSchema: FIG.delegation,
           exercise: qcm(
             `${C2}_p2_q5`,
             "Un dirigeant poursuivi produit un document intitulé « délégation de pouvoirs ». Que faut-il vérifier ?",
@@ -921,6 +1065,7 @@ export const DROIT_PENAL_CH2: CurriculumChapter = {
             "• **Une infraction** est constituée.\n" +
             "• **Elle est commise** par un organe ou un représentant.\n" +
             "• **Pour le compte** de la personne morale.",
+          visualSchema: FIG.personneMorale,
           exercise: qcm(
             `${C2}_p3_q1`,
             "Laquelle de ces conditions n’est PAS exigée pour engager la responsabilité pénale d’une société ?",
@@ -979,6 +1124,7 @@ export const DROIT_PENAL_CH2: CurriculumChapter = {
             "L’amende est la seule peine principale prévue par l’article général.\n" +
             "• **Plafond** : jusqu’à cinq fois le maximum prévu pour une personne physique.\n" +
             "• **Les textes spéciaux** peuvent prévoir d’autres règles.",
+          visualSchema: FIG.amende,
           exercise: qcm(
             `${C2}_p3_q4`,
             "Pour une infraction, une personne physique encourt une amende maximale de 2 000 000 de francs CFA. Quelle amende maximale encourt une société responsable de cette infraction, selon la règle générale ?",

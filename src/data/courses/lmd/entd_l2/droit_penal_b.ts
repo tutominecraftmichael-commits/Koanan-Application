@@ -1,8 +1,164 @@
 import type { CurriculumChapter } from '../../../../lib/curriculum/types';
 import { makePoint, qcm, relier, relierStep, trou, vraiFaux } from './_helpers';
+import { barres, plan, processus, pyramide } from './_figures';
 
 const C3 = 'lmd_entd_l2_droit_penal_ch3';
 const C4 = 'lmd_entd_l2_droit_penal_ch4';
+
+// Schémas dessinés par le code : ils reprennent le contenu de la carte, sans résoudre la question.
+const FIG = {
+  escroquerie: processus(
+    'La chaîne de l’escroquerie',
+    'Chaque maillon doit être prouvé, et dans cet ordre : le procédé vient d’abord, c’est lui qui détermine la victime à remettre.',
+    {
+      direction: 'horizontal',
+      steps: [
+        { label: 'Procédé frauduleux', sublabel: 'prévu par la loi', kind: 'start', color: 'orange' },
+        { label: 'Victime trompée', sublabel: 'sa décision est déterminée par la fraude', kind: 'process', color: 'violet' },
+        { label: 'Remise', sublabel: 'valeur, bien ou acte patrimonial', kind: 'end', color: 'blue' },
+      ],
+    },
+  ),
+  procedes: pyramide(
+    'Les procédés frauduleux prévus par le texte',
+    'Chaque acte relevé dans le dossier est rattaché à l’un de ces procédés, puis on explique son rôle dans la décision de la victime.',
+    {
+      style: 'stack',
+      layers: [
+        { badge: '1', title: 'Faux nom', subtitle: 'une identité utilisée pour tromper', color: 'blue' },
+        { badge: '2', title: 'Fausse qualité', subtitle: 'une fonction ou une situation mensongèrement revendiquée', color: 'violet' },
+        { badge: '3', title: 'Abus de qualité vraie', subtitle: 'une fonction réelle utilisée pour rendre la tromperie crédible', color: 'orange' },
+        { badge: '4', title: 'Manœuvres frauduleuses', subtitle: 'mise en scène, tiers complice, ensemble de faux documents', color: 'green' },
+      ],
+    },
+  ),
+  chronologie: plan(
+    'La chronologie décide',
+    'Le procédé doit précéder la remise et la provoquer. Une falsification faite après le paiement, pour masquer l’emploi des fonds, relève d’une autre infraction.',
+    {
+      xMin: -0.4, xMax: 12.8, yMin: -1.6, yMax: 2.4, pas: 0, axes: false, hauteur: 180,
+      segments: [
+        { a: [-0.2, 0], b: [12.6, 0], color: 'slate', arrow: true, width: 2 },
+        { a: [0.8, 0.75], b: [6, 0.75], color: 'orange', width: 5 },
+        { a: [6, 0.75], b: [11.2, 0.75], color: 'violet', width: 5 },
+      ],
+      points: [
+        { at: [0.8, 0], color: 'orange' },
+        { at: [3.4, 0], color: 'orange' },
+        { at: [6, 0], color: 'blue' },
+        { at: [8.6, 0], color: 'violet' },
+        { at: [11.2, 0], color: 'slate' },
+      ],
+      textes: [
+        { at: [3.4, 1.95], text: 'avant la remise :', color: 'orange', bold: true },
+        { at: [3.4, 1.4], text: 'escroquerie possible', color: 'orange', bold: true },
+        { at: [8.6, 1.95], text: 'après la remise :', color: 'violet', bold: true },
+        { at: [8.6, 1.4], text: 'autre infraction', color: 'violet', bold: true },
+        { at: [0.8, -0.7], text: 'projet' },
+        { at: [3.4, -0.7], text: 'documents' },
+        { at: [3.4, -1.25], text: 'trompeurs' },
+        { at: [6, -0.7], text: 'paiement', color: 'blue', bold: true },
+        { at: [6, -1.25], text: '(remise)', color: 'blue' },
+        { at: [8.6, -0.7], text: 'fausses factures' },
+        { at: [8.6, -1.25], text: 'pour masquer' },
+        { at: [11.2, -0.7], text: 'découverte' },
+      ],
+    },
+  ),
+  ordre: processus(
+    'Qualifier une escroquerie : l’ordre conseillé',
+    'On suit les quatre étapes dans l’ordre, sans sauter à la conclusion.',
+    {
+      direction: 'vertical',
+      steps: [
+        { label: '1. Procédé frauduleux et chronologie', kind: 'start', color: 'orange' },
+        { label: '2. Remise et préjudice', kind: 'process', color: 'blue' },
+        { label: '3. Intention au moment de la remise', kind: 'process', color: 'violet' },
+        { label: '4. Autres qualifications et cumul justifié', sublabel: 'faux, usage de faux', kind: 'end', color: 'green' },
+      ],
+    },
+  ),
+  peinesEscroquerie: barres(
+    'Escroquerie : emprisonnement maximal',
+    'Principe : 1 à 5 ans et 300 000 à 3 000 000 F CFA d’amende. En cas d’appel au public pour l’émission de titres : jusqu’à 10 ans et 10 000 000 F CFA. La tentative est punissable.',
+    {
+      yLabel: 'Emprisonnement maximal',
+      unit: 'ans',
+      bars: [
+        { label: 'Escroquerie simple', value: 5, color: 'blue', annotation: '5 ans' },
+        { label: 'Appel au public (titres)', value: 10, color: 'orange', annotation: '10 ans' },
+      ],
+    },
+  ),
+  abusConfiance: processus(
+    'La chaîne de l’abus de confiance',
+    'Au départ, la remise est régulière ; l’infraction naît de l’usage contraire à l’obligation acceptée.',
+    {
+      direction: 'horizontal',
+      steps: [
+        { label: 'Remise régulière', sublabel: 'bien remis et accepté', kind: 'start', color: 'green' },
+        { label: 'Obligation', sublabel: 'rendre, représenter ou faire un usage déterminé', kind: 'process', color: 'blue' },
+        { label: 'Détourné, dissipé ou détruit', sublabel: 'au préjudice d’autrui', kind: 'end', color: 'orange' },
+      ],
+    },
+  ),
+  momentFraude: plan(
+    'Où se place la fraude ?',
+    'Escroquerie : la fraude vient avant et provoque la remise. Abus de confiance : la remise est régulière, la fraude vient après, dans l’usage du bien.',
+    {
+      xMin: -4.6, xMax: 9, yMin: -2.2, yMax: 2.8, pas: 0, axes: false, hauteur: 210,
+      segments: [
+        { a: [0, 1.5], b: [8.6, 1.5], color: 'slate', width: 1.5, arrow: true },
+        { a: [0, -1], b: [8.6, -1], color: 'slate', width: 1.5, arrow: true },
+        { a: [2.3, 1.5], b: [4.6, 1.5], color: 'orange', arrow: true, width: 3 },
+        { a: [2.3, -1], b: [5.6, -1], color: 'green', width: 3 },
+      ],
+      points: [
+        { at: [2, 1.5], color: 'red' },
+        { at: [5, 1.5], color: 'blue' },
+        { at: [2, -1], color: 'blue' },
+        { at: [6, -1], color: 'red' },
+      ],
+      textes: [
+        { at: [-2.4, 1.62], text: 'Escroquerie', color: 'orange', bold: true, size: 12 },
+        { at: [-2.4, -0.88], text: 'Abus de confiance', color: 'green', bold: true, size: 12 },
+        { at: [2, 2.15], text: 'fraude', color: 'red', bold: true },
+        { at: [5, 2.15], text: 'remise', color: 'blue', bold: true },
+        { at: [3.5, 0.75], text: 'provoque', color: 'orange' },
+        { at: [2, -0.35], text: 'remise régulière', color: 'blue', bold: true },
+        { at: [6, -0.35], text: 'détournement', color: 'red', bold: true },
+        { at: [4, -1.7], text: 'usage conforme', color: 'green' },
+        { at: [8.4, 0.25], text: 'temps', color: 'slate' },
+      ],
+    },
+  ),
+  qualification: processus(
+    'Choisir la qualification',
+    'Chaque infraction répond à une question préalable ; une fois la piste choisie, chaque élément doit encore être prouvé.',
+    {
+      direction: 'vertical',
+      steps: [
+        { label: 'Un bien est passé aux mains de l’auteur', kind: 'start', color: 'blue' },
+        { label: 'Le bien lui a-t-il été remis ?', kind: 'decision', color: 'violet', branchLabel: 'Non, il l’a pris', branchTarget: 'vol (soustraction frauduleuse)' },
+        { label: 'La remise a-t-elle été provoquée par un procédé frauduleux ?', kind: 'decision', color: 'orange', branchLabel: 'Oui', branchTarget: 'escroquerie' },
+        { label: 'Remise régulière avec une obligation, puis détournement', sublabel: 'abus de confiance', kind: 'process', color: 'green' },
+        { label: 'Un tiers détient ou profite ensuite du bien en connaissant son origine', sublabel: 'recel', kind: 'end', color: 'slate' },
+      ],
+    },
+  ),
+  recel: processus(
+    'Le recel suit une autre infraction',
+    'Il faut établir l’origine délictueuse du bien ET la connaissance qu’en avait le receleur ; un prix bas n’est qu’un indice.',
+    {
+      direction: 'horizontal',
+      steps: [
+        { label: 'Crime ou délit d’origine', kind: 'start', color: 'orange' },
+        { label: 'Chose ou produit obtenu', kind: 'process', color: 'slate' },
+        { label: 'Détenir, dissimuler, transmettre ou en bénéficier', sublabel: 'en connaissant l’origine', kind: 'end', color: 'violet' },
+      ],
+    },
+  ),
+};
 
 // ==========================================================================
 // CHAPITRE 3 : L'ESCROQUERIE
@@ -55,6 +211,7 @@ export const DROIT_PENAL_CH3: CurriculumChapter = {
             "L’escroquerie consiste à déterminer une victime à remettre une valeur ou à consentir un acte patrimonial.\n" +
             "• **Par un procédé frauduleux** prévu par la loi.\n" +
             "• **La question décisive** : la remise a-t-elle été obtenue grâce à la fraude ?",
+          visualSchema: FIG.escroquerie,
           exercise: trou(
             `${C3}_p1_q1`,
             "Dans l’escroquerie, la victime est déterminée à remettre une valeur par un ___ frauduleux prévu par la loi.",
@@ -151,6 +308,7 @@ export const DROIT_PENAL_CH3: CurriculumChapter = {
             "• **Lister** les actes précis : documents, mises en scène, interventions de tiers, qualité invoquée.\n" +
             "• **Rattacher** chaque acte à un procédé prévu par le texte.\n" +
             "• **Expliquer** son rôle dans la décision de la victime.",
+          visualSchema: FIG.procedes,
           exercise: qcm(
             `${C3}_p1_q6`,
             "Pour démontrer le procédé frauduleux d’une escroquerie, quelle est la première chose à faire ?",
@@ -240,6 +398,7 @@ export const DROIT_PENAL_CH3: CurriculumChapter = {
             "• **Établir la chronologie** : projet, documents remis, vérifications, paiement, découverte.\n" +
             "• **Une falsification postérieure** au paiement, pour masquer l’emploi des fonds, ne prouve pas l’escroquerie initiale.\n" +
             "• **Elle peut** relever d’une autre infraction.",
+          visualSchema: FIG.chronologie,
           exercise: qcm(
             `${C3}_p2_q2`,
             "Un gestionnaire reçoit des fonds d’un client de façon parfaitement régulière, puis fabrique de fausses factures pour masquer qu’il les a dépensés. L’escroquerie est-elle établie pour la remise initiale ?",
@@ -305,6 +464,7 @@ export const DROIT_PENAL_CH3: CurriculumChapter = {
             "• **Principe** : un à cinq ans d’emprisonnement et une amende de 300 000 à 3 000 000 de francs CFA.\n" +
             "• **Appel au public** pour l’émission de titres : jusqu’à dix ans et 10 000 000 de francs CFA.\n" +
             "• **La tentative** est expressément punissable.",
+          visualSchema: FIG.peinesEscroquerie,
           exercise: qcm(
             `${C3}_p2_q5`,
             "Dans quel cas l’escroquerie fait-elle encourir une peine aggravée ?",
@@ -330,6 +490,7 @@ export const DROIT_PENAL_CH3: CurriculumChapter = {
             "• **2** : la remise et le préjudice.\n" +
             "• **3** : l’intention au moment de la remise.\n" +
             "• **4** : les autres qualifications (faux, usage de faux) et leur cumul justifié.",
+          visualSchema: FIG.ordre,
           exercise: trou(
             `${C3}_p2_q6`,
             "Pour qualifier une escroquerie, on commence par le procédé frauduleux et la ___, puis on établit la remise et l’intention.",
@@ -414,6 +575,7 @@ export const DROIT_PENAL_CH4: CurriculumChapter = {
             "• **À charge** de le rendre, de le représenter ou d’en faire un usage déterminé.\n" +
             "• **Puis** détourné, dissipé ou détruit au préjudice d’autrui.\n" +
             "• **La remise** est régulière au départ : c’est ce qui le distingue de l’escroquerie.",
+          visualSchema: FIG.abusConfiance,
           exercise: trou(
             `${C4}_p1_q1`,
             "Dans l’abus de confiance, le bien a été remis régulièrement à charge de le rendre, de le représenter ou d’en faire un ___ déterminé.",
@@ -624,6 +786,7 @@ export const DROIT_PENAL_CH4: CurriculumChapter = {
             "• **À dissimuler, détenir ou transmettre** une chose provenant d’un crime ou d’un délit, ou à servir d’intermédiaire.\n" +
             "• **À bénéficier sciemment** du produit d’un crime ou d’un délit.\n" +
             "• **Clé** : la connaissance de l’origine illicite.",
+          visualSchema: FIG.recel,
           exercise: vraiFaux(
             `${C4}_p2_q3`,
             "Vrai ou faux : profiter sciemment d’argent provenant d’un délit, sans détenir soi-même le bien d’origine, peut constituer un recel.",
@@ -667,6 +830,7 @@ export const DROIT_PENAL_CH4: CurriculumChapter = {
             "• **Abus de confiance** : bien confié avec une obligation ?\n" +
             "• **Vol** : soustraction frauduleuse ?\n" +
             "• **Recel** : bien provenant d’une infraction ?",
+          visualSchema: FIG.qualification,
           exercise: qcm(
             `${C4}_p2_q5`,
             "Une personne se fait remettre un véhicule en présentant une fausse carte de concessionnaire, puis disparaît avec. Quelle qualification examiner en priorité ?",
@@ -691,6 +855,7 @@ export const DROIT_PENAL_CH4: CurriculumChapter = {
             "• **Escroquerie** : la fraude provoque la remise.\n" +
             "• **Abus de confiance** : la remise est régulière, la fraude vient après, dans l’usage.\n" +
             "• **Exemple** : un mandataire qui encaisse régulièrement puis garde l’argent commet un abus de confiance.",
+          visualSchema: FIG.momentFraude,
           exercise: vraiFaux(
             `${C4}_p2_q6`,
             "Vrai ou faux : un agent immobilier qui reçoit régulièrement une caution pour le compte du propriétaire, puis la garde pour lui, commet une escroquerie.",
