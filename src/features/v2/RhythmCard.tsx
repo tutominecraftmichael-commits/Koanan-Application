@@ -69,9 +69,9 @@ export const RhythmCard: React.FC<{ userId: string; plan: BurnoutPlan }> = ({ us
   const r = status.rebalanced.length;
 
   return (
-    <section className="rounded-xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900" aria-label="Ton rythme">
+    <section className="k-card p-5" aria-label="Ton rythme">
       <div className="flex items-baseline justify-between gap-3">
-        <p className="text-[12px] font-semibold uppercase tracking-[0.06em] text-slate-600 dark:text-slate-400">Ton rythme</p>
+        <p className="k-label">Ton rythme</p>
         <p className="text-[13px] text-slate-600 dark:text-slate-400">
           Indice de surcharge{' '}
           <strong className="text-[16px] font-bold tabular-nums" style={{ color: zone.color }}>{status.score} %</strong>

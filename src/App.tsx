@@ -2076,6 +2076,23 @@ export function App() {
     setActiveView('dashboard');
   };
 
+  // Aperçu du design, en développement seulement (jamais en ligne) : /?apercu=terminale_d ouvre la démo
+  // sur cette classe, pour faire des captures sans compte. Vite retire ce bloc du site publié.
+  const apercuDoneRef = useRef(false);
+  useEffect(() => {
+    if (!import.meta.env.DEV || apercuDoneRef.current) return;
+    const grade = new URLSearchParams(window.location.search).get('apercu');
+    if (!grade) return;
+    apercuDoneRef.current = true;
+    const demo = createInitialStateFromPreset('cs-engineering');
+    demo.studentName = 'Awa';
+    demo.preferences = { ...(demo.preferences || {}), gradeLevel: grade } as typeof demo.preferences;
+    if (demo.userAccount) demo.userAccount = { ...demo.userAccount, name: 'Awa Koné', gradeLevel: grade } as typeof demo.userAccount;
+    setState(demo);
+    setActiveView('dashboard');
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
   /**
    * Logout handler:
    * Disconnects Firebase / Demo and resets to clean unauthenticated Guest state (ZERO demo courses).
@@ -3022,7 +3039,9 @@ export function App() {
   };
 
   return (
-    <div className="min-h-screen bg-[#F9FAFB] dark:bg-[#0A0F1C] text-[#0F172A] dark:text-slate-100 flex flex-col selection:bg-sky-300 selection:text-slate-950 w-full max-w-full overflow-x-hidden transition-colors duration-300">
+    <div className={`min-h-screen bg-[#F9FAFB] dark:bg-[#0A0F1C] text-[#0F172A] dark:text-slate-100 flex flex-col selection:bg-sky-300 selection:text-slate-950 w-full max-w-full overflow-x-hidden transition-colors duration-300 ${
+      activeView !== 'landing' && activeView !== 'admin' && activeView !== 'auth' ? 'k-app-bg' : ''
+    }`}>
 
       {/* Hidden file input for JSON configuration backup imports */}
       <input
@@ -3099,7 +3118,7 @@ export function App() {
       {/* Main View Container */}
       <main className={`flex-1 w-full mx-auto overflow-x-hidden ${activeView === 'landing' || activeView === 'admin' || activeView === 'tutor'
         ? 'max-w-full p-0'
-        : 'max-w-7xl px-3 sm:px-6 lg:px-8 py-4 sm:py-8 pb-24 lg:pb-8'
+        : 'k-view max-w-7xl px-3 sm:px-6 lg:px-8 py-4 sm:py-8 pb-28 lg:pb-8'
         }`}>
         <ViewErrorBoundary resetKey={activeView}>
         <Suspense fallback={<ViewLoader />}>

@@ -48,7 +48,8 @@ export const LookingPlush: React.FC<{ size: number; className?: string; debug?: 
 
   useEffect(() => {
     const box = boxRef.current;
-    if (!box || debug) return;
+    // Animations réduites (réglage du téléphone) : la peluche reste immobile
+    if (!box || debug || window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return;
     const target = { x: 0, y: 0 };
     const cur = { x: 0, y: 0 };
     let lastPointer = 0;
