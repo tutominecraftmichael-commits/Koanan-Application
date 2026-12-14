@@ -16,6 +16,10 @@ const EL = 'premiere_c_maths_numerique_l07_extension_limite';
 const CT = 'premiere_c_maths_geometrie_l08_composees_transformations';
 const DV = 'premiere_c_maths_numerique_l09_derivation';
 const PR = 'premiere_c_maths_numerique_l10_probabilite';
+const ET = 'premiere_c_maths_numerique_l11_etude_representation_fonction';
+const OS = 'premiere_c_maths_geometrie_l12_orthogonalite_espace';
+/** Cube décrit en toutes lettres (aucune figure affichée). */
+const CUBE = 'Dans le cube $ABCDEFGH$, la face $ABCD$ est en bas, la face $EFGH$ en haut, et les arêtes verticales sont $[AE]$, $[BF]$, $[CG]$ et $[DH]$.';
 /** Texte brut : les « \ » du LaTeX s'écrivent une seule fois. */
 const r = String.raw;
 
@@ -1936,6 +1940,336 @@ export const DEVOIRS: Record<string, DevoirExercise> = {
         ask: r`Calcule $P(A\cup B)$.`,
         steps: [r`$P(A\cup B)=P(A)+P(B)-P(A\cap B)$.`, r`$=0{,}4+0{,}35-0{,}1=0{,}65$.`],
         check: { options: [r`$0{,}65$`, r`$0{,}75$`, r`$0{,}85$`, r`$0{,}14$`], correct: 0 },
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // 1re C — Leçon 11 : Étude et représentation graphique d’une fonction
+  // ===========================================================================
+  [`${ET}_p01`]: {
+    id: `${ET}_p01_devoir`,
+    statement: r`On considère $f(x)=\dfrac{x^2-1}{x^2+4}$, définie sur $\mathbb{R}$, et $g(x)=\dfrac{x^2}{x-2}$, définie sur $\mathbb{R}\setminus\{2\}$.`,
+    questions: [
+      {
+        ask: r`Étudie la parité de $f$.`,
+        steps: [r`$D_f=\mathbb{R}$ : pour tout $x$, $-x\in D_f$.`, r`$f(-x)=\dfrac{(-x)^2-1}{(-x)^2+4}=\dfrac{x^2-1}{x^2+4}=f(x)$ : $f$ est paire.`],
+        check: { options: [r`$f$ est paire`, r`$f$ est impaire`, r`$f$ n’est ni paire ni impaire`, r`$f$ est paire et impaire`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $f(3)$, puis déduis-en $f(-3)$ sans nouveau calcul.`,
+        steps: [r`$f(3)=\dfrac{9-1}{9+4}=\dfrac{8}{13}$.`, r`$f$ est paire, donc $f(-3)=f(3)=\dfrac{8}{13}$.`],
+        check: { options: [r`$\dfrac{8}{13}$`, r`$-\dfrac{8}{13}$`, r`$\dfrac{10}{13}$`, r`$\dfrac{8}{5}$`], correct: 0 },
+      },
+      {
+        ask: r`La fonction $g$ peut-elle être paire ou impaire ?`,
+        steps: [r`$-2\in D_g$, mais son opposé $2$ n’appartient pas à $D_g$.`, r`$D_g$ n’est pas symétrique par rapport à $0$ : $g$ n’est ni paire ni impaire.`],
+        check: { options: [r`Non : $D_g$ n’est pas symétrique par rapport à $0$`, r`Oui, elle est paire car $x^2$ est paire`, r`Oui, elle est impaire`, r`On ne peut pas savoir`], correct: 0 },
+      },
+      {
+        ask: r`Sur quel intervalle suffit-il d’étudier $f$, et comment compléter sa courbe ?`,
+        steps: [r`$f$ est paire : on l’étudie sur $[0 ; +\infty[$.`, r`On complète par la symétrie par rapport à l’axe des ordonnées $(OJ)$.`],
+        check: { options: [r`Sur $[0 ; +\infty[$, puis symétrie par rapport à $(OJ)$`, r`Sur $[0 ; +\infty[$, puis symétrie par rapport à $O$`, r`Sur $]-\infty ; 0]$, puis translation`, r`Sur $\mathbb{R}$ tout entier obligatoirement`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${ET}_p02`]: {
+    id: `${ET}_p02_devoir`,
+    statement: r`On considère $f(x)=\dfrac{x^3}{x^2+2}$ et $g(x)=x^3+1$, toutes deux définies sur $\mathbb{R}$.`,
+    questions: [
+      {
+        ask: r`Calcule $f(-x)$ et conclus sur la parité de $f$.`,
+        steps: [r`$f(-x)=\dfrac{(-x)^3}{(-x)^2+2}=\dfrac{-x^3}{x^2+2}$.`, r`$f(-x)=-f(x)$ et $D_f=\mathbb{R}$ est symétrique : $f$ est impaire.`],
+        check: { options: [r`$f$ est impaire`, r`$f$ est paire`, r`$f$ n’est ni paire ni impaire`, r`$f$ est périodique`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $f(1)$, puis déduis-en $f(-1)$.`,
+        steps: [r`$f(1)=\dfrac{1}{1+2}=\dfrac{1}{3}$.`, r`$f$ est impaire : $f(-1)=-f(1)=-\dfrac{1}{3}$.`],
+        check: { options: [r`$-\dfrac{1}{3}$`, r`$\dfrac{1}{3}$`, r`$-1$`, r`$-\dfrac{1}{2}$`], correct: 0 },
+      },
+      {
+        ask: r`Étudie la parité de $g$.`,
+        steps: [r`$g(-x)=-x^3+1$, tandis que $-g(x)=-x^3-1$.`, r`$g(-x)\neq g(x)$ et $g(-x)\neq -g(x)$ (par exemple en $x=1$) : $g$ n’est ni paire ni impaire.`],
+        check: { options: [r`$g$ n’est ni paire ni impaire`, r`$g$ est impaire car $x^3$ l’est`, r`$g$ est paire`, r`$g$ est paire et impaire`], correct: 0 },
+      },
+      {
+        ask: r`Quel élément de symétrie possède la courbe de $f$ dans un repère ?`,
+        steps: [r`Une fonction impaire a une courbe symétrique par rapport à l’origine.`, r`Le point $O$ est centre de symétrie de la courbe de $f$.`],
+        check: { options: [r`Le point $O$, centre de symétrie`, r`L’axe $(OJ)$`, r`La droite $y=x$`, r`Aucun`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${ET}_p03`]: {
+    id: `${ET}_p03_devoir`,
+    statement: r`On considère $f(x)=x^2-6x+1$, définie sur $\mathbb{R}$, et $g(x)=\dfrac{2x+1}{x-1}$, définie sur $\mathbb{R}\setminus\{1\}$. On admet que $g(x)=2+\dfrac{3}{x-1}$.`,
+    questions: [
+      {
+        ask: r`Quel est le symétrique de $x$ par rapport à $3$ ?`,
+        steps: [r`Le symétrique de $x$ par rapport à $a$ est $2a-x$.`, r`Avec $a=3$ : $6-x$.`],
+        check: { options: [r`$6-x$`, r`$3-x$`, r`$x-6$`, r`$-3x$`], correct: 0 },
+      },
+      {
+        ask: r`Montre que la droite d’équation $x=3$ est un axe de symétrie de la courbe de $f$.`,
+        steps: [r`$6-x\in\mathbb{R}$ et $f(6-x)=(6-x)^2-6(6-x)+1=36-12x+x^2-36+6x+1$.`, r`$f(6-x)=x^2-6x+1=f(x)$ : la droite $x=3$ est un axe de symétrie.`],
+        check: { options: [r`$f(6-x)=f(x)$`, r`$f(6-x)=-f(x)$`, r`$f(6-x)+f(x)=6$`, r`$f(6-x)=f(x)+6$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $g(2-x)+g(x)$ pour $x\neq 1$.`,
+        steps: [r`$2-x\neq 1$ et $g(2-x)=2+\dfrac{3}{1-x}=2-\dfrac{3}{x-1}$.`, r`$g(2-x)+g(x)=2-\dfrac{3}{x-1}+2+\dfrac{3}{x-1}=4$.`],
+        check: { options: [r`$4$`, r`$2$`, r`$0$`, r`$\dfrac{6}{x-1}$`], correct: 0 },
+      },
+      {
+        ask: r`Déduis-en un centre de symétrie de la courbe de $g$.`,
+        steps: [r`Le critère est $g(2a-x)+g(x)=2b$, ici avec $a=1$ et $2b=4$.`, r`Donc $b=2$ : le point $A(1 ; 2)$ est centre de symétrie.`],
+        check: { options: [r`$A(1 ; 2)$`, r`$A(1 ; 4)$`, r`$A(2 ; 1)$`, r`$A(0 ; 2)$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${ET}_p04`]: {
+    id: `${ET}_p04_devoir`,
+    statement: r`On considère les fonctions définies sur $\mathbb{R}$ par $f(x)=\cos(3x)$ et $g(x)=\sin\!\left(\dfrac{x}{2}\right)$. On rappelle que $\cos$ et $\sin$ sont périodiques de période $2\pi$.`,
+    questions: [
+      {
+        ask: r`Montre que $f$ est périodique de période $\dfrac{2\pi}{3}$.`,
+        steps: [r`$x\pm\dfrac{2\pi}{3}\in\mathbb{R}$ et $f\!\left(x+\dfrac{2\pi}{3}\right)=\cos(3x+2\pi)$.`, r`$=\cos(3x)=f(x)$ : $f$ est $\dfrac{2\pi}{3}$-périodique.`],
+        check: { options: [r`$f\!\left(x+\dfrac{2\pi}{3}\right)=\cos(3x+2\pi)=f(x)$`, r`$f\!\left(x+\dfrac{2\pi}{3}\right)=\cos(3x)+2\pi$`, r`$f\!\left(x+\dfrac{2\pi}{3}\right)=-f(x)$`, r`$f\!\left(x+\dfrac{2\pi}{3}\right)=\cos\!\left(3x+\dfrac{2\pi}{3}\right)$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est la période de $g$ ?`,
+        steps: [r`$g(x+T)=\sin\!\left(\dfrac{x}{2}+\dfrac{T}{2}\right)$ : il faut $\dfrac{T}{2}=2\pi$.`, r`Donc $T=4\pi$.`],
+        check: { options: [r`$4\pi$`, r`$\pi$`, r`$2\pi$`, r`$\dfrac{\pi}{2}$`], correct: 0 },
+      },
+      {
+        ask: r`Sans calcul, que vaut $f(x+2\pi)$ ?`,
+        steps: [r`$2\pi=3\times\dfrac{2\pi}{3}$ : c’est un multiple entier de la période.`, r`Donc $f(x+2\pi)=f(x)$.`],
+        check: { options: [r`$f(x)$`, r`$f(x)+2\pi$`, r`$-f(x)$`, r`$3f(x)$`], correct: 0 },
+      },
+      {
+        ask: r`Sur quel intervalle suffit-il d’étudier $f$ ?`,
+        steps: [r`On étudie $f$ sur un intervalle de longueur une période, par exemple $\left[0 ; \dfrac{2\pi}{3}\right[$.`, r`On complète la courbe par translations horizontales de $\pm\dfrac{2\pi}{3}$.`],
+        check: { options: [r`$\left[0 ; \dfrac{2\pi}{3}\right[$`, r`$[0 ; 2\pi[$ obligatoirement`, r`$[0 ; 3[$`, r`$\left[0 ; \dfrac{\pi}{3}\right[$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${ET}_p05`]: {
+    id: `${ET}_p05_devoir`,
+    statement: r`On considère $f(x)=\dfrac{x^2+x+1}{x+2}$, définie sur $\mathbb{R}\setminus\{-2\}$, et sa courbe $(C_f)$.`,
+    questions: [
+      {
+        ask: r`Écris $f(x)$ sous la forme $ax+b+\dfrac{c}{x+2}$.`,
+        steps: [r`Division : $x^2+x+1=(x+2)(x-1)+3$, car $(x+2)(x-1)=x^2+x-2$.`, r`Donc $f(x)=x-1+\dfrac{3}{x+2}$.`],
+        check: { options: [r`$x-1+\dfrac{3}{x+2}$`, r`$x+1+\dfrac{3}{x+2}$`, r`$x-1-\dfrac{1}{x+2}$`, r`$x+3+\dfrac{7}{x+2}$`], correct: 0 },
+      },
+      {
+        ask: r`Montre que la droite $(\Delta)$ d’équation $y=x-1$ est asymptote à $(C_f)$ en $+\infty$ et en $-\infty$.`,
+        steps: [r`$f(x)-(x-1)=\dfrac{3}{x+2}$.`, r`$\lim\limits_{x\to\pm\infty}\dfrac{3}{x+2}=0$ : $(\Delta)$ est asymptote oblique aux deux infinis.`],
+        check: { options: [r`Car $f(x)-(x-1)=\dfrac{3}{x+2}$ tend vers $0$`, r`Car $f(x)$ tend vers $+\infty$`, r`Car $f(-2)$ n’existe pas`, r`Car le coefficient de $x$ vaut $1$`], correct: 0 },
+      },
+      {
+        ask: r`Étudie la position de $(C_f)$ par rapport à $(\Delta)$ sur $]-2 ; +\infty[$, puis sur $]-\infty ; -2[$.`,
+        steps: [r`Le signe de $f(x)-(x-1)=\dfrac{3}{x+2}$ est celui de $x+2$.`, r`Sur $]-2 ; +\infty[$ : positif, courbe au-dessus ; sur $]-\infty ; -2[$ : négatif, courbe en dessous.`],
+        check: { options: [r`Au-dessus puis en dessous`, r`En dessous puis au-dessus`, r`Toujours au-dessus`, r`Toujours en dessous`], correct: 0 },
+      },
+      {
+        ask: r`$(C_f)$ admet-elle une autre asymptote ? Laquelle ?`,
+        steps: [r`En $-2$, $\dfrac{3}{x+2}$ tend vers l’infini alors que $x-1$ tend vers $-3$.`, r`La droite d’équation $x=-2$ est asymptote verticale.`],
+        check: { options: [r`La droite $x=-2$`, r`La droite $y=-2$`, r`La droite $y=1$`, r`Aucune autre`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${ET}_p06`]: {
+    id: `${ET}_p06_devoir`,
+    statement: r`Partie A : on étudie $f(x)=\dfrac{3x+2}{x-1}$ sur $\mathbb{R}\setminus\{1\}$ ; on admet que $f(x)=3+\dfrac{5}{x-1}$. Partie B : le coût de production de $x$ objets est $C(x)=x+\dfrac{400}{x}$, en milliers de francs, pour $x$ dans $[5 ; 50]$.`,
+    questions: [
+      {
+        ask: r`Partie A : calcule les limites de $f$ en $\pm\infty$ et donne l’asymptote horizontale.`,
+        steps: [r`$\dfrac{5}{x-1}$ tend vers $0$ en $\pm\infty$, donc $f(x)$ tend vers $3$.`, r`La droite d’équation $y=3$ est asymptote horizontale aux deux infinis.`],
+        check: { options: [r`$3$ ; $y=3$`, r`$2$ ; $y=2$`, r`$-2$ ; $y=-2$`, r`$+\infty$ ; aucune`], correct: 0 },
+      },
+      {
+        ask: r`Partie A : calcule $f^\prime(x)$ et donne le sens de variation de $f$.`,
+        steps: [r`$f^\prime(x)=\dfrac{3(x-1)-(3x+2)}{(x-1)^2}=\dfrac{-5}{(x-1)^2}$.`, r`$f^\prime(x)<0$ : $f$ est décroissante sur $]-\infty ; 1[$ et sur $]1 ; +\infty[$.`],
+        check: { options: [r`$\dfrac{-5}{(x-1)^2}$ ; décroissante sur chaque intervalle`, r`$\dfrac{5}{(x-1)^2}$ ; croissante sur chaque intervalle`, r`$\dfrac{-1}{(x-1)^2}$ ; décroissante`, r`$3$ ; croissante`], correct: 0 },
+      },
+      {
+        ask: r`Partie A : vérifie que $A(1 ; 3)$ est centre de symétrie de la courbe.`,
+        steps: [r`$f(2-x)=3+\dfrac{5}{1-x}=3-\dfrac{5}{x-1}$.`, r`$f(2-x)+f(x)=6=2\times 3$ : $A(1 ; 3)$ est centre de symétrie, au croisement des asymptotes.`],
+        check: { options: [r`$f(2-x)+f(x)=6$`, r`$f(2-x)=f(x)$`, r`$f(2-x)+f(x)=3$`, r`$f(2-x)+f(x)=0$`], correct: 0 },
+      },
+      {
+        ask: r`Partie B : pour quel nombre d’objets le coût est-il minimal, et quel est ce coût ?`,
+        steps: [r`$C^\prime(x)=1-\dfrac{400}{x^2}=\dfrac{(x-20)(x+20)}{x^2}$ : négative sur $[5 ; 20]$, positive sur $[20 ; 50]$.`, r`Minimum en $x=20$ : $C(20)=20+\dfrac{400}{20}=40$ milliers de francs.`],
+        check: { options: [r`$20$ objets ; $40$ milliers de francs`, r`$40$ objets ; $20$ milliers de francs`, r`$20$ objets ; $20$ milliers de francs`, r`$5$ objets ; $85$ milliers de francs`], correct: 0 },
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // 1re C — Leçon 12 : Orthogonalité dans l’espace
+  // ===========================================================================
+  [`${OS}_p01`]: {
+    id: `${OS}_p01_devoir`,
+    statement: CUBE + r` Toutes ses faces sont des carrés.`,
+    questions: [
+      {
+        ask: r`Les droites $(AB)$ et $(CG)$ sont-elles orthogonales ? Perpendiculaires ?`,
+        steps: [r`$(AB)$ est parallèle à $(DC)$, et $(DC)\perp(CG)$ dans le carré $DCGH$ : donc $(AB)\perp(CG)$.`, r`$(AB)$ et $(CG)$ ne sont pas sécantes : elles sont orthogonales, mais pas perpendiculaires.`],
+        check: { options: [r`Orthogonales, mais pas perpendiculaires`, r`Perpendiculaires`, r`Parallèles`, r`Ni orthogonales ni parallèles`], correct: 0 },
+      },
+      {
+        ask: r`Montre que $(BF)$ et $(EH)$ sont orthogonales.`,
+        steps: [r`$(BF)$ est parallèle à $(AE)$.`, r`$(AE)\perp(EH)$ dans le carré $ADHE$ : une parallèle à $(AE)$ est orthogonale à $(EH)$, donc $(BF)\perp(EH)$.`],
+        check: { options: [r`Car $(BF)\parallel(AE)$ et $(AE)\perp(EH)$`, r`Car $(BF)$ et $(EH)$ sont sécantes`, r`Car $(BF)\parallel(EH)$`, r`Car $(EH)\parallel(AE)$`], correct: 0 },
+      },
+      {
+        ask: r`$(AB)$ et $(AD)$ sont toutes deux orthogonales à $(AE)$. Sont-elles parallèles ?`,
+        steps: [r`$(AB)$ et $(AD)$ se coupent en $A$.`, r`Non : dans l’espace, deux droites orthogonales à une même troisième ne sont pas forcément parallèles.`],
+        check: { options: [r`Non, elles sont sécantes en $A$`, r`Oui, comme en géométrie plane`, r`Oui, car elles sont dans le même plan`, r`On ne peut pas savoir`], correct: 0 },
+      },
+      {
+        ask: r`Sachant que $(AB)\perp(CG)$, que peut-on dire de $(AB)$ et $(DH)$ ?`,
+        steps: [r`$(DH)$ est parallèle à $(CG)$.`, r`Toute droite orthogonale à l’une de deux parallèles est orthogonale à l’autre : $(AB)\perp(DH)$.`],
+        check: { options: [r`Elles sont orthogonales`, r`Elles sont parallèles`, r`Elles sont sécantes`, r`Elles sont confondues`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${OS}_p02`]: {
+    id: `${OS}_p02_devoir`,
+    statement: CUBE + r` Toutes ses faces sont des carrés ; on rappelle que les diagonales d’un carré sont perpendiculaires.`,
+    questions: [
+      {
+        ask: r`Montre que $(BF)$ est perpendiculaire au plan $(ABC)$.`,
+        steps: [r`$(BF)\perp(BA)$ dans le carré $ABFE$ et $(BF)\perp(BC)$ dans le carré $BCGF$.`, r`$(BA)$ et $(BC)$ sont sécantes en $B$ et incluses dans $(ABC)$ : $(BF)\perp(ABC)$.`],
+        check: { options: [r`$(BF)$ est orthogonale à $(BA)$ et $(BC)$, sécantes en $B$`, r`$(BF)$ est orthogonale à $(AB)$ seulement`, r`$(BF)$ est parallèle à $(AE)$`, r`$(BF)$ coupe le plan en $B$`], correct: 0 },
+      },
+      {
+        ask: r`Déduis-en la position de $(BF)$ par rapport à la diagonale $(AC)$.`,
+        steps: [r`$(AC)$ est incluse dans le plan $(ABC)$.`, r`Une droite perpendiculaire à un plan est orthogonale à toute droite de ce plan : $(BF)\perp(AC)$.`],
+        check: { options: [r`$(BF)\perp(AC)$`, r`$(BF)\parallel(AC)$`, r`$(BF)$ et $(AC)$ sont sécantes`, r`On ne peut rien dire`], correct: 0 },
+      },
+      {
+        ask: r`Montre que $(AC)$ est perpendiculaire au plan $(BDF)$.`,
+        steps: [r`$(AC)\perp(BD)$ (diagonales du carré $ABCD$) et $(AC)\perp(BF)$.`, r`$(BD)$ et $(BF)$ sont sécantes en $B$ dans $(BDF)$ : $(AC)\perp(BDF)$.`],
+        check: { options: [r`Car $(AC)\perp(BD)$ et $(AC)\perp(BF)$, sécantes en $B$`, r`Car $(AC)\perp(BD)$ seulement`, r`Car $(AC)\parallel(BF)$`, r`Car $(AC)$ coupe $(BD)$`], correct: 0 },
+      },
+      {
+        ask: r`Déduis-en que les droites $(AC)$ et $(DF)$ sont orthogonales.`,
+        steps: [r`$(DF)$ est incluse dans le plan $(BDF)$.`, r`$(AC)\perp(BDF)$, donc $(AC)$ est orthogonale à $(DF)$.`],
+        check: { options: [r`$(DF)\subset(BDF)$ et $(AC)\perp(BDF)$`, r`$(DF)\parallel(AC)$`, r`$(DF)$ et $(AC)$ sont sécantes`, r`$(DF)\perp(BD)$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${OS}_p03`]: {
+    id: `${OS}_p03_devoir`,
+    statement: CUBE + r` On admet que $(BF)$ est perpendiculaire au plan $(ABC)$ et que $(AE)$ est perpendiculaire au plan $(EFG)$.`,
+    questions: [
+      {
+        ask: r`Montre que $(CG)$ est perpendiculaire au plan $(ABC)$.`,
+        steps: [r`$(CG)$ est parallèle à $(BF)$.`, r`Si deux droites sont parallèles, tout plan perpendiculaire à l’une l’est à l’autre : $(CG)\perp(ABC)$.`],
+        check: { options: [r`Car $(CG)\parallel(BF)$ et $(BF)\perp(ABC)$`, r`Car $(CG)$ coupe $(ABC)$ en $C$`, r`Car $(CG)\perp(BF)$`, r`Car $(CG)\parallel(ABC)$`], correct: 0 },
+      },
+      {
+        ask: r`On montre de même que $(AE)\perp(ABC)$. Que peut-on dire de $(AE)$ et $(CG)$ ?`,
+        steps: [r`$(AE)$ et $(CG)$ sont perpendiculaires au même plan $(ABC)$.`, r`Deux droites perpendiculaires à un même plan sont parallèles : $(AE)\parallel(CG)$.`],
+        check: { options: [r`Elles sont parallèles`, r`Elles sont perpendiculaires`, r`Elles sont sécantes`, r`Elles sont orthogonales`], correct: 0 },
+      },
+      {
+        ask: r`Les plans $(ABC)$ et $(EFG)$ sont perpendiculaires à $(AE)$. Que peut-on en conclure ?`,
+        steps: [r`Deux plans perpendiculaires à une même droite sont parallèles.`, r`Donc $(ABC)\parallel(EFG)$.`],
+        check: { options: [r`$(ABC)\parallel(EFG)$`, r`$(ABC)\perp(EFG)$`, r`Les plans sont sécants`, r`$(AE)$ est incluse dans $(ABC)$`], correct: 0 },
+      },
+      {
+        ask: r`Déduis-en la position de $(CG)$ par rapport au plan $(EFG)$.`,
+        steps: [r`$(CG)\perp(ABC)$ et $(ABC)\parallel(EFG)$.`, r`Toute droite perpendiculaire à l’un de deux plans parallèles l’est à l’autre : $(CG)\perp(EFG)$.`],
+        check: { options: [r`$(CG)\perp(EFG)$`, r`$(CG)\parallel(EFG)$`, r`$(CG)$ est incluse dans $(EFG)$`, r`On ne peut rien dire`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${OS}_p04`]: {
+    id: `${OS}_p04_devoir`,
+    statement: CUBE + r` On admet que $(BF)\perp(ABC)$ et que la diagonale $(AC)$ est perpendiculaire au plan $(BDF)$.`,
+    questions: [
+      {
+        ask: r`Montre que les plans $(BDF)$ et $(ABC)$ sont perpendiculaires.`,
+        steps: [r`$(BF)$ est incluse dans le plan $(BDF)$.`, r`$(BF)\perp(ABC)$ : le plan $(BDF)$ contient une droite perpendiculaire à $(ABC)$, donc $(BDF)\perp(ABC)$.`],
+        check: { options: [r`$(BDF)$ contient $(BF)$, perpendiculaire à $(ABC)$`, r`$(BDF)$ contient $(BD)$, incluse dans $(ABC)$`, r`Les deux plans ont le point $B$ en commun`, r`$(BF)\parallel(ABC)$`], correct: 0 },
+      },
+      {
+        ask: r`Les plans $(ACG)$ et $(BDF)$ sont-ils perpendiculaires ?`,
+        steps: [r`$(AC)$ est incluse dans le plan $(ACG)$.`, r`$(AC)\perp(BDF)$ : oui, $(ACG)\perp(BDF)$.`],
+        check: { options: [r`Oui, grâce à la droite témoin $(AC)$`, r`Non, ils sont parallèles`, r`Oui, grâce à la droite $(BD)$`, r`On ne peut pas savoir`], correct: 0 },
+      },
+      {
+        ask: r`Le plan $(EFG)$ est parallèle à $(ABC)$. Quelle est sa position par rapport à $(BDF)$ ?`,
+        steps: [r`$(BDF)\perp(ABC)$ et $(EFG)\parallel(ABC)$.`, r`Tout plan parallèle à l’un de deux plans perpendiculaires est perpendiculaire à l’autre : $(EFG)\perp(BDF)$.`],
+        check: { options: [r`Perpendiculaire à $(BDF)$`, r`Parallèle à $(BDF)$`, r`Confondu avec $(BDF)$`, r`Ni l’un ni l’autre`], correct: 0 },
+      },
+      {
+        ask: r`Les plans $(ABF)$ et $(BCG)$ se coupent suivant $(BF)$. Montre que $(ABC)$ est perpendiculaire à ces deux plans.`,
+        steps: [r`Un plan est perpendiculaire à deux plans sécants si et seulement s’il est perpendiculaire à leur droite d’intersection.`, r`$(ABC)\perp(BF)$ : donc $(ABC)\perp(ABF)$ et $(ABC)\perp(BCG)$.`],
+        check: { options: [r`Car $(ABC)$ est perpendiculaire à leur intersection $(BF)$`, r`Car $(ABC)$ contient le point $B$`, r`Car $(ABF)\parallel(BCG)$`, r`Car $(AB)\perp(BC)$ seulement`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${OS}_p05`]: {
+    id: `${OS}_p05_devoir`,
+    statement: CUBE + r` L’arête du cube mesure $4$ cm.`,
+    questions: [
+      {
+        ask: r`Quel est le projeté orthogonal de $G$ sur le plan $(ABC)$ ? Quelle est la distance de $G$ à ce plan ?`,
+        steps: [r`$(GC)$ est perpendiculaire au plan $(ABC)$ et le coupe en $C$.`, r`Le projeté est $C$ et la distance vaut $GC=4$ cm.`],
+        check: { options: [r`$C$ ; $4$ cm`, r`$A$ ; $4\sqrt{2}$ cm`, r`$B$ ; $4$ cm`, r`$C$ ; $0$ cm`], correct: 0 },
+      },
+      {
+        ask: r`Quel est le projeté orthogonal de $F$ sur le plan $(ADH)$ ?`,
+        steps: [r`$(FE)$ est perpendiculaire au plan $(ADH)$ : elle est orthogonale à $(EA)$ et $(EH)$, sécantes en $E$.`, r`$(FE)$ coupe ce plan en $E$ : le projeté de $F$ est $E$.`],
+        check: { options: [r`$E$`, r`$A$`, r`$H$`, r`$D$`], correct: 0 },
+      },
+      {
+        ask: r`Quel est le projeté orthogonal de $C$ sur la droite $(BF)$, et la distance de $C$ à cette droite ?`,
+        steps: [r`Le plan passant par $C$ et perpendiculaire à $(BF)$ est le plan $(ABC)$ ; il coupe $(BF)$ en $B$.`, r`Le projeté est $B$ et la distance vaut $CB=4$ cm.`],
+        check: { options: [r`$B$ ; $4$ cm`, r`$F$ ; $4\sqrt{2}$ cm`, r`$B$ ; $4\sqrt{2}$ cm`, r`$G$ ; $4$ cm`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la distance du point $G$ à la droite $(AE)$.`,
+        steps: [r`Le plan passant par $G$ et perpendiculaire à $(AE)$ est $(EFG)$ ; il coupe $(AE)$ en $E$.`, r`La distance est $GE$, diagonale du carré $EFGH$ : $GE=4\sqrt{2}$ cm.`],
+        check: { options: [r`$4\sqrt{2}$ cm`, r`$4$ cm`, r`$8$ cm`, r`$4\sqrt{3}$ cm`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${OS}_p06`]: {
+    id: `${OS}_p06_devoir`,
+    statement: CUBE + r` L’arête du cube mesure $4$ cm. On note $p$ la projection orthogonale sur le plan $(ABC)$, et $M$ le milieu de $[EF]$.`,
+    questions: [
+      {
+        ask: r`Quelle est l’image de la droite $(CG)$ par $p$ ?`,
+        steps: [r`$(CG)$ est perpendiculaire au plan $(ABC)$.`, r`Son image est le singleton $\{C\}$.`],
+        check: { options: [r`Le singleton $\{C\}$`, r`La droite $(CG)$`, r`La droite $(BC)$`, r`Le segment $[AC]$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est l’image du segment $[EG]$ par $p$ ?`,
+        steps: [r`$(EG)$ n’est pas perpendiculaire à $(ABC)$, et $p(E)=A$, $p(G)=C$.`, r`L’image de $[EG]$ est le segment $[AC]$.`],
+        check: { options: [r`Le segment $[AC]$`, r`Le point $A$`, r`Le segment $[BD]$`, r`La droite $(EG)$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est l’image de $M$, milieu de $[EF]$ ?`,
+        steps: [r`$(EF)$ n’est pas perpendiculaire à $(ABC)$, $p(E)=A$ et $p(F)=B$.`, r`La projection conserve le milieu : $p(M)$ est le milieu de $[AB]$.`],
+        check: { options: [r`Le milieu de $[AB]$`, r`Le point $A$`, r`Le centre du carré $ABCD$`, r`Le milieu de $[CD]$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est la longueur de l’image du segment $[DG]$ ? Est-elle égale à $DG$ ?`,
+        steps: [r`$p(D)=D$ et $p(G)=C$ : l’image est $[DC]$, de longueur $4$ cm.`, r`$DG=4\sqrt{2}$ cm (diagonale du carré $DCGH$) : la projection ne conserve pas les longueurs.`],
+        check: { options: [r`$4$ cm ; non, car $DG=4\sqrt{2}$ cm`, r`$4\sqrt{2}$ cm ; oui`, r`$0$ cm ; non`, r`$8$ cm ; non`], correct: 0 },
       },
     ],
   },
