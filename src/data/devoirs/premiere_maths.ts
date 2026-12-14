@@ -5,6 +5,7 @@
  * puis `npm run check:cours`.
  */
 import type { DevoirExercise } from '../../lib/curriculum/types';
+import { DEVOIRS_1D } from './premiere_d_maths';
 
 const S2 = 'premiere_c_maths_numerique_l01_equations_inequations_second_degre';
 const BA = 'premiere_c_maths_geometrie_l02_barycentre';
@@ -16,6 +17,14 @@ const EL = 'premiere_c_maths_numerique_l07_extension_limite';
 const CT = 'premiere_c_maths_geometrie_l08_composees_transformations';
 const DV = 'premiere_c_maths_numerique_l09_derivation';
 const PR = 'premiere_c_maths_numerique_l10_probabilite';
+const ET = 'premiere_c_maths_numerique_l11_etude_representation_fonction';
+const OS = 'premiere_c_maths_geometrie_l12_orthogonalite_espace';
+const SY = 'premiere_c_maths_numerique_l13_systemes_equations_lineaires';
+const SU = 'premiere_c_maths_numerique_l15_suites_numeriques';
+const VE = 'premiere_c_maths_geometrie_l16_vecteurs_espace';
+const ST = 'premiere_c_maths_numerique_l17_statistiques';
+/** Cube décrit en toutes lettres (aucune figure affichée). */
+const CUBE = 'Dans le cube $ABCDEFGH$, la face $ABCD$ est en bas, la face $EFGH$ en haut, et les arêtes verticales sont $[AE]$, $[BF]$, $[CG]$ et $[DH]$.';
 /** Texte brut : les « \ » du LaTeX s'écrivent une seule fois. */
 const r = String.raw;
 
@@ -1939,4 +1948,1078 @@ export const DEVOIRS: Record<string, DevoirExercise> = {
       },
     ],
   },
+
+  // ===========================================================================
+  // 1re C — Leçon 11 : Étude et représentation graphique d’une fonction
+  // ===========================================================================
+  [`${ET}_p01`]: {
+    id: `${ET}_p01_devoir`,
+    statement: r`On considère $f(x)=\dfrac{x^2-1}{x^2+4}$, définie sur $\mathbb{R}$, et $g(x)=\dfrac{x^2}{x-2}$, définie sur $\mathbb{R}\setminus\{2\}$.`,
+    questions: [
+      {
+        ask: r`Étudie la parité de $f$.`,
+        steps: [r`$D_f=\mathbb{R}$ : pour tout $x$, $-x\in D_f$.`, r`$f(-x)=\dfrac{(-x)^2-1}{(-x)^2+4}=\dfrac{x^2-1}{x^2+4}=f(x)$ : $f$ est paire.`],
+        check: { options: [r`$f$ est paire`, r`$f$ est impaire`, r`$f$ n’est ni paire ni impaire`, r`$f$ est paire et impaire`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $f(3)$, puis déduis-en $f(-3)$ sans nouveau calcul.`,
+        steps: [r`$f(3)=\dfrac{9-1}{9+4}=\dfrac{8}{13}$.`, r`$f$ est paire, donc $f(-3)=f(3)=\dfrac{8}{13}$.`],
+        check: { options: [r`$\dfrac{8}{13}$`, r`$-\dfrac{8}{13}$`, r`$\dfrac{10}{13}$`, r`$\dfrac{8}{5}$`], correct: 0 },
+      },
+      {
+        ask: r`La fonction $g$ peut-elle être paire ou impaire ?`,
+        steps: [r`$-2\in D_g$, mais son opposé $2$ n’appartient pas à $D_g$.`, r`$D_g$ n’est pas symétrique par rapport à $0$ : $g$ n’est ni paire ni impaire.`],
+        check: { options: [r`Non : $D_g$ n’est pas symétrique par rapport à $0$`, r`Oui, elle est paire car $x^2$ est paire`, r`Oui, elle est impaire`, r`On ne peut pas savoir`], correct: 0 },
+      },
+      {
+        ask: r`Sur quel intervalle suffit-il d’étudier $f$, et comment compléter sa courbe ?`,
+        steps: [r`$f$ est paire : on l’étudie sur $[0 ; +\infty[$.`, r`On complète par la symétrie par rapport à l’axe des ordonnées $(OJ)$.`],
+        check: { options: [r`Sur $[0 ; +\infty[$, puis symétrie par rapport à $(OJ)$`, r`Sur $[0 ; +\infty[$, puis symétrie par rapport à $O$`, r`Sur $]-\infty ; 0]$, puis translation`, r`Sur $\mathbb{R}$ tout entier obligatoirement`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${ET}_p02`]: {
+    id: `${ET}_p02_devoir`,
+    statement: r`On considère $f(x)=\dfrac{x^3}{x^2+2}$ et $g(x)=x^3+1$, toutes deux définies sur $\mathbb{R}$.`,
+    questions: [
+      {
+        ask: r`Calcule $f(-x)$ et conclus sur la parité de $f$.`,
+        steps: [r`$f(-x)=\dfrac{(-x)^3}{(-x)^2+2}=\dfrac{-x^3}{x^2+2}$.`, r`$f(-x)=-f(x)$ et $D_f=\mathbb{R}$ est symétrique : $f$ est impaire.`],
+        check: { options: [r`$f$ est impaire`, r`$f$ est paire`, r`$f$ n’est ni paire ni impaire`, r`$f$ est périodique`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $f(1)$, puis déduis-en $f(-1)$.`,
+        steps: [r`$f(1)=\dfrac{1}{1+2}=\dfrac{1}{3}$.`, r`$f$ est impaire : $f(-1)=-f(1)=-\dfrac{1}{3}$.`],
+        check: { options: [r`$-\dfrac{1}{3}$`, r`$\dfrac{1}{3}$`, r`$-1$`, r`$-\dfrac{1}{2}$`], correct: 0 },
+      },
+      {
+        ask: r`Étudie la parité de $g$.`,
+        steps: [r`$g(-x)=-x^3+1$, tandis que $-g(x)=-x^3-1$.`, r`$g(-x)\neq g(x)$ et $g(-x)\neq -g(x)$ (par exemple en $x=1$) : $g$ n’est ni paire ni impaire.`],
+        check: { options: [r`$g$ n’est ni paire ni impaire`, r`$g$ est impaire car $x^3$ l’est`, r`$g$ est paire`, r`$g$ est paire et impaire`], correct: 0 },
+      },
+      {
+        ask: r`Quel élément de symétrie possède la courbe de $f$ dans un repère ?`,
+        steps: [r`Une fonction impaire a une courbe symétrique par rapport à l’origine.`, r`Le point $O$ est centre de symétrie de la courbe de $f$.`],
+        check: { options: [r`Le point $O$, centre de symétrie`, r`L’axe $(OJ)$`, r`La droite $y=x$`, r`Aucun`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${ET}_p03`]: {
+    id: `${ET}_p03_devoir`,
+    statement: r`On considère $f(x)=x^2-6x+1$, définie sur $\mathbb{R}$, et $g(x)=\dfrac{2x+1}{x-1}$, définie sur $\mathbb{R}\setminus\{1\}$. On admet que $g(x)=2+\dfrac{3}{x-1}$.`,
+    questions: [
+      {
+        ask: r`Quel est le symétrique de $x$ par rapport à $3$ ?`,
+        steps: [r`Le symétrique de $x$ par rapport à $a$ est $2a-x$.`, r`Avec $a=3$ : $6-x$.`],
+        check: { options: [r`$6-x$`, r`$3-x$`, r`$x-6$`, r`$-3x$`], correct: 0 },
+      },
+      {
+        ask: r`Montre que la droite d’équation $x=3$ est un axe de symétrie de la courbe de $f$.`,
+        steps: [r`$6-x\in\mathbb{R}$ et $f(6-x)=(6-x)^2-6(6-x)+1=36-12x+x^2-36+6x+1$.`, r`$f(6-x)=x^2-6x+1=f(x)$ : la droite $x=3$ est un axe de symétrie.`],
+        check: { options: [r`$f(6-x)=f(x)$`, r`$f(6-x)=-f(x)$`, r`$f(6-x)+f(x)=6$`, r`$f(6-x)=f(x)+6$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $g(2-x)+g(x)$ pour $x\neq 1$.`,
+        steps: [r`$2-x\neq 1$ et $g(2-x)=2+\dfrac{3}{1-x}=2-\dfrac{3}{x-1}$.`, r`$g(2-x)+g(x)=2-\dfrac{3}{x-1}+2+\dfrac{3}{x-1}=4$.`],
+        check: { options: [r`$4$`, r`$2$`, r`$0$`, r`$\dfrac{6}{x-1}$`], correct: 0 },
+      },
+      {
+        ask: r`Déduis-en un centre de symétrie de la courbe de $g$.`,
+        steps: [r`Le critère est $g(2a-x)+g(x)=2b$, ici avec $a=1$ et $2b=4$.`, r`Donc $b=2$ : le point $A(1 ; 2)$ est centre de symétrie.`],
+        check: { options: [r`$A(1 ; 2)$`, r`$A(1 ; 4)$`, r`$A(2 ; 1)$`, r`$A(0 ; 2)$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${ET}_p04`]: {
+    id: `${ET}_p04_devoir`,
+    statement: r`On considère les fonctions définies sur $\mathbb{R}$ par $f(x)=\cos(3x)$ et $g(x)=\sin\!\left(\dfrac{x}{2}\right)$. On rappelle que $\cos$ et $\sin$ sont périodiques de période $2\pi$.`,
+    questions: [
+      {
+        ask: r`Montre que $f$ est périodique de période $\dfrac{2\pi}{3}$.`,
+        steps: [r`$x\pm\dfrac{2\pi}{3}\in\mathbb{R}$ et $f\!\left(x+\dfrac{2\pi}{3}\right)=\cos(3x+2\pi)$.`, r`$=\cos(3x)=f(x)$ : $f$ est $\dfrac{2\pi}{3}$-périodique.`],
+        check: { options: [r`$f\!\left(x+\dfrac{2\pi}{3}\right)=\cos(3x+2\pi)=f(x)$`, r`$f\!\left(x+\dfrac{2\pi}{3}\right)=\cos(3x)+2\pi$`, r`$f\!\left(x+\dfrac{2\pi}{3}\right)=-f(x)$`, r`$f\!\left(x+\dfrac{2\pi}{3}\right)=\cos\!\left(3x+\dfrac{2\pi}{3}\right)$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est la période de $g$ ?`,
+        steps: [r`$g(x+T)=\sin\!\left(\dfrac{x}{2}+\dfrac{T}{2}\right)$ : il faut $\dfrac{T}{2}=2\pi$.`, r`Donc $T=4\pi$.`],
+        check: { options: [r`$4\pi$`, r`$\pi$`, r`$2\pi$`, r`$\dfrac{\pi}{2}$`], correct: 0 },
+      },
+      {
+        ask: r`Sans calcul, que vaut $f(x+2\pi)$ ?`,
+        steps: [r`$2\pi=3\times\dfrac{2\pi}{3}$ : c’est un multiple entier de la période.`, r`Donc $f(x+2\pi)=f(x)$.`],
+        check: { options: [r`$f(x)$`, r`$f(x)+2\pi$`, r`$-f(x)$`, r`$3f(x)$`], correct: 0 },
+      },
+      {
+        ask: r`Sur quel intervalle suffit-il d’étudier $f$ ?`,
+        steps: [r`On étudie $f$ sur un intervalle de longueur une période, par exemple $\left[0 ; \dfrac{2\pi}{3}\right[$.`, r`On complète la courbe par translations horizontales de $\pm\dfrac{2\pi}{3}$.`],
+        check: { options: [r`$\left[0 ; \dfrac{2\pi}{3}\right[$`, r`$[0 ; 2\pi[$ obligatoirement`, r`$[0 ; 3[$`, r`$\left[0 ; \dfrac{\pi}{3}\right[$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${ET}_p05`]: {
+    id: `${ET}_p05_devoir`,
+    statement: r`On considère $f(x)=\dfrac{x^2+x+1}{x+2}$, définie sur $\mathbb{R}\setminus\{-2\}$, et sa courbe $(C_f)$.`,
+    questions: [
+      {
+        ask: r`Écris $f(x)$ sous la forme $ax+b+\dfrac{c}{x+2}$.`,
+        steps: [r`Division : $x^2+x+1=(x+2)(x-1)+3$, car $(x+2)(x-1)=x^2+x-2$.`, r`Donc $f(x)=x-1+\dfrac{3}{x+2}$.`],
+        check: { options: [r`$x-1+\dfrac{3}{x+2}$`, r`$x+1+\dfrac{3}{x+2}$`, r`$x-1-\dfrac{1}{x+2}$`, r`$x+3+\dfrac{7}{x+2}$`], correct: 0 },
+      },
+      {
+        ask: r`Montre que la droite $(\Delta)$ d’équation $y=x-1$ est asymptote à $(C_f)$ en $+\infty$ et en $-\infty$.`,
+        steps: [r`$f(x)-(x-1)=\dfrac{3}{x+2}$.`, r`$\lim\limits_{x\to\pm\infty}\dfrac{3}{x+2}=0$ : $(\Delta)$ est asymptote oblique aux deux infinis.`],
+        check: { options: [r`Car $f(x)-(x-1)=\dfrac{3}{x+2}$ tend vers $0$`, r`Car $f(x)$ tend vers $+\infty$`, r`Car $f(-2)$ n’existe pas`, r`Car le coefficient de $x$ vaut $1$`], correct: 0 },
+      },
+      {
+        ask: r`Étudie la position de $(C_f)$ par rapport à $(\Delta)$ sur $]-2 ; +\infty[$, puis sur $]-\infty ; -2[$.`,
+        steps: [r`Le signe de $f(x)-(x-1)=\dfrac{3}{x+2}$ est celui de $x+2$.`, r`Sur $]-2 ; +\infty[$ : positif, courbe au-dessus ; sur $]-\infty ; -2[$ : négatif, courbe en dessous.`],
+        check: { options: [r`Au-dessus puis en dessous`, r`En dessous puis au-dessus`, r`Toujours au-dessus`, r`Toujours en dessous`], correct: 0 },
+      },
+      {
+        ask: r`$(C_f)$ admet-elle une autre asymptote ? Laquelle ?`,
+        steps: [r`En $-2$, $\dfrac{3}{x+2}$ tend vers l’infini alors que $x-1$ tend vers $-3$.`, r`La droite d’équation $x=-2$ est asymptote verticale.`],
+        check: { options: [r`La droite $x=-2$`, r`La droite $y=-2$`, r`La droite $y=1$`, r`Aucune autre`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${ET}_p06`]: {
+    id: `${ET}_p06_devoir`,
+    statement: r`Partie A : on étudie $f(x)=\dfrac{3x+2}{x-1}$ sur $\mathbb{R}\setminus\{1\}$ ; on admet que $f(x)=3+\dfrac{5}{x-1}$. Partie B : le coût de production de $x$ objets est $C(x)=x+\dfrac{400}{x}$, en milliers de francs, pour $x$ dans $[5 ; 50]$.`,
+    questions: [
+      {
+        ask: r`Partie A : calcule les limites de $f$ en $\pm\infty$ et donne l’asymptote horizontale.`,
+        steps: [r`$\dfrac{5}{x-1}$ tend vers $0$ en $\pm\infty$, donc $f(x)$ tend vers $3$.`, r`La droite d’équation $y=3$ est asymptote horizontale aux deux infinis.`],
+        check: { options: [r`$3$ ; $y=3$`, r`$2$ ; $y=2$`, r`$-2$ ; $y=-2$`, r`$+\infty$ ; aucune`], correct: 0 },
+      },
+      {
+        ask: r`Partie A : calcule $f^\prime(x)$ et donne le sens de variation de $f$.`,
+        steps: [r`$f^\prime(x)=\dfrac{3(x-1)-(3x+2)}{(x-1)^2}=\dfrac{-5}{(x-1)^2}$.`, r`$f^\prime(x)<0$ : $f$ est décroissante sur $]-\infty ; 1[$ et sur $]1 ; +\infty[$.`],
+        check: { options: [r`$\dfrac{-5}{(x-1)^2}$ ; décroissante sur chaque intervalle`, r`$\dfrac{5}{(x-1)^2}$ ; croissante sur chaque intervalle`, r`$\dfrac{-1}{(x-1)^2}$ ; décroissante`, r`$3$ ; croissante`], correct: 0 },
+      },
+      {
+        ask: r`Partie A : vérifie que $A(1 ; 3)$ est centre de symétrie de la courbe.`,
+        steps: [r`$f(2-x)=3+\dfrac{5}{1-x}=3-\dfrac{5}{x-1}$.`, r`$f(2-x)+f(x)=6=2\times 3$ : $A(1 ; 3)$ est centre de symétrie, au croisement des asymptotes.`],
+        check: { options: [r`$f(2-x)+f(x)=6$`, r`$f(2-x)=f(x)$`, r`$f(2-x)+f(x)=3$`, r`$f(2-x)+f(x)=0$`], correct: 0 },
+      },
+      {
+        ask: r`Partie B : pour quel nombre d’objets le coût est-il minimal, et quel est ce coût ?`,
+        steps: [r`$C^\prime(x)=1-\dfrac{400}{x^2}=\dfrac{(x-20)(x+20)}{x^2}$ : négative sur $[5 ; 20]$, positive sur $[20 ; 50]$.`, r`Minimum en $x=20$ : $C(20)=20+\dfrac{400}{20}=40$ milliers de francs.`],
+        check: { options: [r`$20$ objets ; $40$ milliers de francs`, r`$40$ objets ; $20$ milliers de francs`, r`$20$ objets ; $20$ milliers de francs`, r`$5$ objets ; $85$ milliers de francs`], correct: 0 },
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // 1re C — Leçon 12 : Orthogonalité dans l’espace
+  // ===========================================================================
+  [`${OS}_p01`]: {
+    id: `${OS}_p01_devoir`,
+    statement: CUBE + r` Toutes ses faces sont des carrés.`,
+    questions: [
+      {
+        ask: r`Les droites $(AB)$ et $(CG)$ sont-elles orthogonales ? Perpendiculaires ?`,
+        steps: [r`$(AB)$ est parallèle à $(DC)$, et $(DC)\perp(CG)$ dans le carré $DCGH$ : donc $(AB)\perp(CG)$.`, r`$(AB)$ et $(CG)$ ne sont pas sécantes : elles sont orthogonales, mais pas perpendiculaires.`],
+        check: { options: [r`Orthogonales, mais pas perpendiculaires`, r`Perpendiculaires`, r`Parallèles`, r`Ni orthogonales ni parallèles`], correct: 0 },
+      },
+      {
+        ask: r`Montre que $(BF)$ et $(EH)$ sont orthogonales.`,
+        steps: [r`$(BF)$ est parallèle à $(AE)$.`, r`$(AE)\perp(EH)$ dans le carré $ADHE$ : une parallèle à $(AE)$ est orthogonale à $(EH)$, donc $(BF)\perp(EH)$.`],
+        check: { options: [r`Car $(BF)\parallel(AE)$ et $(AE)\perp(EH)$`, r`Car $(BF)$ et $(EH)$ sont sécantes`, r`Car $(BF)\parallel(EH)$`, r`Car $(EH)\parallel(AE)$`], correct: 0 },
+      },
+      {
+        ask: r`$(AB)$ et $(AD)$ sont toutes deux orthogonales à $(AE)$. Sont-elles parallèles ?`,
+        steps: [r`$(AB)$ et $(AD)$ se coupent en $A$.`, r`Non : dans l’espace, deux droites orthogonales à une même troisième ne sont pas forcément parallèles.`],
+        check: { options: [r`Non, elles sont sécantes en $A$`, r`Oui, comme en géométrie plane`, r`Oui, car elles sont dans le même plan`, r`On ne peut pas savoir`], correct: 0 },
+      },
+      {
+        ask: r`Sachant que $(AB)\perp(CG)$, que peut-on dire de $(AB)$ et $(DH)$ ?`,
+        steps: [r`$(DH)$ est parallèle à $(CG)$.`, r`Toute droite orthogonale à l’une de deux parallèles est orthogonale à l’autre : $(AB)\perp(DH)$.`],
+        check: { options: [r`Elles sont orthogonales`, r`Elles sont parallèles`, r`Elles sont sécantes`, r`Elles sont confondues`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${OS}_p02`]: {
+    id: `${OS}_p02_devoir`,
+    statement: CUBE + r` Toutes ses faces sont des carrés ; on rappelle que les diagonales d’un carré sont perpendiculaires.`,
+    questions: [
+      {
+        ask: r`Montre que $(BF)$ est perpendiculaire au plan $(ABC)$.`,
+        steps: [r`$(BF)\perp(BA)$ dans le carré $ABFE$ et $(BF)\perp(BC)$ dans le carré $BCGF$.`, r`$(BA)$ et $(BC)$ sont sécantes en $B$ et incluses dans $(ABC)$ : $(BF)\perp(ABC)$.`],
+        check: { options: [r`$(BF)$ est orthogonale à $(BA)$ et $(BC)$, sécantes en $B$`, r`$(BF)$ est orthogonale à $(AB)$ seulement`, r`$(BF)$ est parallèle à $(AE)$`, r`$(BF)$ coupe le plan en $B$`], correct: 0 },
+      },
+      {
+        ask: r`Déduis-en la position de $(BF)$ par rapport à la diagonale $(AC)$.`,
+        steps: [r`$(AC)$ est incluse dans le plan $(ABC)$.`, r`Une droite perpendiculaire à un plan est orthogonale à toute droite de ce plan : $(BF)\perp(AC)$.`],
+        check: { options: [r`$(BF)\perp(AC)$`, r`$(BF)\parallel(AC)$`, r`$(BF)$ et $(AC)$ sont sécantes`, r`On ne peut rien dire`], correct: 0 },
+      },
+      {
+        ask: r`Montre que $(AC)$ est perpendiculaire au plan $(BDF)$.`,
+        steps: [r`$(AC)\perp(BD)$ (diagonales du carré $ABCD$) et $(AC)\perp(BF)$.`, r`$(BD)$ et $(BF)$ sont sécantes en $B$ dans $(BDF)$ : $(AC)\perp(BDF)$.`],
+        check: { options: [r`Car $(AC)\perp(BD)$ et $(AC)\perp(BF)$, sécantes en $B$`, r`Car $(AC)\perp(BD)$ seulement`, r`Car $(AC)\parallel(BF)$`, r`Car $(AC)$ coupe $(BD)$`], correct: 0 },
+      },
+      {
+        ask: r`Déduis-en que les droites $(AC)$ et $(DF)$ sont orthogonales.`,
+        steps: [r`$(DF)$ est incluse dans le plan $(BDF)$.`, r`$(AC)\perp(BDF)$, donc $(AC)$ est orthogonale à $(DF)$.`],
+        check: { options: [r`$(DF)\subset(BDF)$ et $(AC)\perp(BDF)$`, r`$(DF)\parallel(AC)$`, r`$(DF)$ et $(AC)$ sont sécantes`, r`$(DF)\perp(BD)$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${OS}_p03`]: {
+    id: `${OS}_p03_devoir`,
+    statement: CUBE + r` On admet que $(BF)$ est perpendiculaire au plan $(ABC)$ et que $(AE)$ est perpendiculaire au plan $(EFG)$.`,
+    questions: [
+      {
+        ask: r`Montre que $(CG)$ est perpendiculaire au plan $(ABC)$.`,
+        steps: [r`$(CG)$ est parallèle à $(BF)$.`, r`Si deux droites sont parallèles, tout plan perpendiculaire à l’une l’est à l’autre : $(CG)\perp(ABC)$.`],
+        check: { options: [r`Car $(CG)\parallel(BF)$ et $(BF)\perp(ABC)$`, r`Car $(CG)$ coupe $(ABC)$ en $C$`, r`Car $(CG)\perp(BF)$`, r`Car $(CG)\parallel(ABC)$`], correct: 0 },
+      },
+      {
+        ask: r`On montre de même que $(AE)\perp(ABC)$. Que peut-on dire de $(AE)$ et $(CG)$ ?`,
+        steps: [r`$(AE)$ et $(CG)$ sont perpendiculaires au même plan $(ABC)$.`, r`Deux droites perpendiculaires à un même plan sont parallèles : $(AE)\parallel(CG)$.`],
+        check: { options: [r`Elles sont parallèles`, r`Elles sont perpendiculaires`, r`Elles sont sécantes`, r`Elles sont orthogonales`], correct: 0 },
+      },
+      {
+        ask: r`Les plans $(ABC)$ et $(EFG)$ sont perpendiculaires à $(AE)$. Que peut-on en conclure ?`,
+        steps: [r`Deux plans perpendiculaires à une même droite sont parallèles.`, r`Donc $(ABC)\parallel(EFG)$.`],
+        check: { options: [r`$(ABC)\parallel(EFG)$`, r`$(ABC)\perp(EFG)$`, r`Les plans sont sécants`, r`$(AE)$ est incluse dans $(ABC)$`], correct: 0 },
+      },
+      {
+        ask: r`Déduis-en la position de $(CG)$ par rapport au plan $(EFG)$.`,
+        steps: [r`$(CG)\perp(ABC)$ et $(ABC)\parallel(EFG)$.`, r`Toute droite perpendiculaire à l’un de deux plans parallèles l’est à l’autre : $(CG)\perp(EFG)$.`],
+        check: { options: [r`$(CG)\perp(EFG)$`, r`$(CG)\parallel(EFG)$`, r`$(CG)$ est incluse dans $(EFG)$`, r`On ne peut rien dire`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${OS}_p04`]: {
+    id: `${OS}_p04_devoir`,
+    statement: CUBE + r` On admet que $(BF)\perp(ABC)$ et que la diagonale $(AC)$ est perpendiculaire au plan $(BDF)$.`,
+    questions: [
+      {
+        ask: r`Montre que les plans $(BDF)$ et $(ABC)$ sont perpendiculaires.`,
+        steps: [r`$(BF)$ est incluse dans le plan $(BDF)$.`, r`$(BF)\perp(ABC)$ : le plan $(BDF)$ contient une droite perpendiculaire à $(ABC)$, donc $(BDF)\perp(ABC)$.`],
+        check: { options: [r`$(BDF)$ contient $(BF)$, perpendiculaire à $(ABC)$`, r`$(BDF)$ contient $(BD)$, incluse dans $(ABC)$`, r`Les deux plans ont le point $B$ en commun`, r`$(BF)\parallel(ABC)$`], correct: 0 },
+      },
+      {
+        ask: r`Les plans $(ACG)$ et $(BDF)$ sont-ils perpendiculaires ?`,
+        steps: [r`$(AC)$ est incluse dans le plan $(ACG)$.`, r`$(AC)\perp(BDF)$ : oui, $(ACG)\perp(BDF)$.`],
+        check: { options: [r`Oui, grâce à la droite témoin $(AC)$`, r`Non, ils sont parallèles`, r`Oui, grâce à la droite $(BD)$`, r`On ne peut pas savoir`], correct: 0 },
+      },
+      {
+        ask: r`Le plan $(EFG)$ est parallèle à $(ABC)$. Quelle est sa position par rapport à $(BDF)$ ?`,
+        steps: [r`$(BDF)\perp(ABC)$ et $(EFG)\parallel(ABC)$.`, r`Tout plan parallèle à l’un de deux plans perpendiculaires est perpendiculaire à l’autre : $(EFG)\perp(BDF)$.`],
+        check: { options: [r`Perpendiculaire à $(BDF)$`, r`Parallèle à $(BDF)$`, r`Confondu avec $(BDF)$`, r`Ni l’un ni l’autre`], correct: 0 },
+      },
+      {
+        ask: r`Les plans $(ABF)$ et $(BCG)$ se coupent suivant $(BF)$. Montre que $(ABC)$ est perpendiculaire à ces deux plans.`,
+        steps: [r`Un plan est perpendiculaire à deux plans sécants si et seulement s’il est perpendiculaire à leur droite d’intersection.`, r`$(ABC)\perp(BF)$ : donc $(ABC)\perp(ABF)$ et $(ABC)\perp(BCG)$.`],
+        check: { options: [r`Car $(ABC)$ est perpendiculaire à leur intersection $(BF)$`, r`Car $(ABC)$ contient le point $B$`, r`Car $(ABF)\parallel(BCG)$`, r`Car $(AB)\perp(BC)$ seulement`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${OS}_p05`]: {
+    id: `${OS}_p05_devoir`,
+    statement: CUBE + r` L’arête du cube mesure $4$ cm.`,
+    questions: [
+      {
+        ask: r`Quel est le projeté orthogonal de $G$ sur le plan $(ABC)$ ? Quelle est la distance de $G$ à ce plan ?`,
+        steps: [r`$(GC)$ est perpendiculaire au plan $(ABC)$ et le coupe en $C$.`, r`Le projeté est $C$ et la distance vaut $GC=4$ cm.`],
+        check: { options: [r`$C$ ; $4$ cm`, r`$A$ ; $4\sqrt{2}$ cm`, r`$B$ ; $4$ cm`, r`$C$ ; $0$ cm`], correct: 0 },
+      },
+      {
+        ask: r`Quel est le projeté orthogonal de $F$ sur le plan $(ADH)$ ?`,
+        steps: [r`$(FE)$ est perpendiculaire au plan $(ADH)$ : elle est orthogonale à $(EA)$ et $(EH)$, sécantes en $E$.`, r`$(FE)$ coupe ce plan en $E$ : le projeté de $F$ est $E$.`],
+        check: { options: [r`$E$`, r`$A$`, r`$H$`, r`$D$`], correct: 0 },
+      },
+      {
+        ask: r`Quel est le projeté orthogonal de $C$ sur la droite $(BF)$, et la distance de $C$ à cette droite ?`,
+        steps: [r`Le plan passant par $C$ et perpendiculaire à $(BF)$ est le plan $(ABC)$ ; il coupe $(BF)$ en $B$.`, r`Le projeté est $B$ et la distance vaut $CB=4$ cm.`],
+        check: { options: [r`$B$ ; $4$ cm`, r`$F$ ; $4\sqrt{2}$ cm`, r`$B$ ; $4\sqrt{2}$ cm`, r`$G$ ; $4$ cm`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la distance du point $G$ à la droite $(AE)$.`,
+        steps: [r`Le plan passant par $G$ et perpendiculaire à $(AE)$ est $(EFG)$ ; il coupe $(AE)$ en $E$.`, r`La distance est $GE$, diagonale du carré $EFGH$ : $GE=4\sqrt{2}$ cm.`],
+        check: { options: [r`$4\sqrt{2}$ cm`, r`$4$ cm`, r`$8$ cm`, r`$4\sqrt{3}$ cm`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${OS}_p06`]: {
+    id: `${OS}_p06_devoir`,
+    statement: CUBE + r` L’arête du cube mesure $4$ cm. On note $p$ la projection orthogonale sur le plan $(ABC)$, et $M$ le milieu de $[EF]$.`,
+    questions: [
+      {
+        ask: r`Quelle est l’image de la droite $(CG)$ par $p$ ?`,
+        steps: [r`$(CG)$ est perpendiculaire au plan $(ABC)$.`, r`Son image est le singleton $\{C\}$.`],
+        check: { options: [r`Le singleton $\{C\}$`, r`La droite $(CG)$`, r`La droite $(BC)$`, r`Le segment $[AC]$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est l’image du segment $[EG]$ par $p$ ?`,
+        steps: [r`$(EG)$ n’est pas perpendiculaire à $(ABC)$, et $p(E)=A$, $p(G)=C$.`, r`L’image de $[EG]$ est le segment $[AC]$.`],
+        check: { options: [r`Le segment $[AC]$`, r`Le point $A$`, r`Le segment $[BD]$`, r`La droite $(EG)$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est l’image de $M$, milieu de $[EF]$ ?`,
+        steps: [r`$(EF)$ n’est pas perpendiculaire à $(ABC)$, $p(E)=A$ et $p(F)=B$.`, r`La projection conserve le milieu : $p(M)$ est le milieu de $[AB]$.`],
+        check: { options: [r`Le milieu de $[AB]$`, r`Le point $A$`, r`Le centre du carré $ABCD$`, r`Le milieu de $[CD]$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est la longueur de l’image du segment $[DG]$ ? Est-elle égale à $DG$ ?`,
+        steps: [r`$p(D)=D$ et $p(G)=C$ : l’image est $[DC]$, de longueur $4$ cm.`, r`$DG=4\sqrt{2}$ cm (diagonale du carré $DCGH$) : la projection ne conserve pas les longueurs.`],
+        check: { options: [r`$4$ cm ; non, car $DG=4\sqrt{2}$ cm`, r`$4\sqrt{2}$ cm ; oui`, r`$0$ cm ; non`, r`$8$ cm ; non`], correct: 0 },
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // 1re C — Leçon 13 : Systèmes d’équations linéaires dans R2 et R3
+  // ===========================================================================
+  [`${SY}_p01`]: {
+    id: `${SY}_p01_devoir`,
+    statement: r`On considère le système $(S_1)$ formé de $4x-3y=2$ et $2x+5y=14$, le système $(S_2)$ formé de $3x-2y+1=0$ et $6x-4y+5=0$, et, pour un réel $m$, le système $(S_m)$ formé de $mx+2y=1$ et $3x+6y=4$.`,
+    questions: [
+      {
+        ask: r`Calcule le déterminant $D_1$ de $(S_1)$.`,
+        steps: [r`$a=4$, $b=-3$, $a^\prime=2$, $b^\prime=5$.`, r`$D_1=ab^\prime-a^\prime b=4\times 5-2\times(-3)=20+6=26$.`],
+        check: { options: [r`$26$`, r`$14$`, r`$-26$`, r`$2$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule le déterminant $D_2$ de $(S_2)$.`,
+        steps: [r`On lit $a=3$, $b=-2$, $a^\prime=6$, $b^\prime=-4$ (les constantes ne servent pas).`, r`$D_2=3\times(-4)-6\times(-2)=-12+12=0$.`],
+        check: { options: [r`$0$`, r`$-24$`, r`$24$`, r`$-12$`], correct: 0 },
+      },
+      {
+        ask: r`On écrit $(S_1)$ en commençant par l’équation $2x+5y=14$. Que devient le déterminant ?`,
+        steps: [r`Nouveau calcul : $2\times(-3)-4\times 5=-6-20$.`, r`On obtient $-26$ : échanger les lignes change le signe.`],
+        check: { options: [r`$-26$`, r`$26$`, r`$0$`, r`$14$`], correct: 0 },
+      },
+      {
+        ask: r`Pour quelle valeur de $m$ le déterminant de $(S_m)$ est-il nul ?`,
+        steps: [r`$D=m\times 6-3\times 2=6m-6$.`, r`$6m-6=0$ donne $m=1$.`],
+        check: { options: [r`$m=1$`, r`$m=-1$`, r`$m=6$`, r`$m=\dfrac{1}{2}$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${SY}_p02`]: {
+    id: `${SY}_p02_devoir`,
+    statement: r`On considère trois systèmes d’inconnues $(x ; y)$ : $(S_1)$ formé de $x+3y=4$ et $2x-y=1$ ; $(S_2)$ formé de $2x-4y=6$ et $-x+2y=-3$ ; $(S_3)$ formé de $2x-4y=6$ et $-x+2y=5$.`,
+    questions: [
+      {
+        ask: r`Calcule le déterminant de $(S_1)$. Combien de solutions ce système admet-il ?`,
+        steps: [r`$D=1\times(-1)-2\times 3=-1-6=-7$.`, r`$D\neq 0$ : le système admet une unique solution.`],
+        check: { options: [r`$D=-7$ ; une unique solution`, r`$D=7$ ; aucune solution`, r`$D=0$ ; une infinité`, r`$D=-5$ ; une unique solution`], correct: 0 },
+      },
+      {
+        ask: r`Calcule le déterminant de $(S_2)$. Peut-on conclure directement ?`,
+        steps: [r`$D=2\times 2-(-1)\times(-4)=4-4=0$.`, r`$D=0$ : aucune solution ou une infinité ; il faut tester un couple.`],
+        check: { options: [r`$D=0$ ; non, il faut tester un couple`, r`$D=0$ ; oui, aucune solution`, r`$D=8$ ; une unique solution`, r`$D=0$ ; oui, une unique solution`], correct: 0 },
+      },
+      {
+        ask: r`Le couple $(3 ; 0)$ vérifie la première équation de $(S_2)$. Teste-le dans la deuxième et conclus.`,
+        steps: [r`$-3+2\times 0=-3$ : la deuxième équation est vérifiée.`, r`$D=0$ et un couple vérifie les deux équations : $(S_2)$ admet une infinité de solutions.`],
+        check: { options: [r`Une infinité de solutions`, r`Aucune solution`, r`La seule solution $(3 ; 0)$`, r`Deux solutions`], correct: 0 },
+      },
+      {
+        ask: r`$(S_3)$ a aussi un déterminant nul. Combien de solutions admet-il ?`,
+        steps: [r`$(3 ; 0)$ vérifie $2x-4y=6$ mais $-3+0=-3\neq 5$.`, r`Le couple ne vérifie pas la deuxième équation : $(S_3)$ n’admet aucune solution.`],
+        check: { options: [r`Aucune solution`, r`Une infinité de solutions`, r`Une unique solution`, r`Le couple $(3 ; 0)$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${SY}_p03`]: {
+    id: `${SY}_p03_devoir`,
+    statement: r`On veut résoudre, par la méthode des déterminants, le système formé de $3x+2y=7$ et $x-4y=7$.`,
+    questions: [
+      {
+        ask: r`Calcule le déterminant $D$ du système.`,
+        steps: [r`$D=3\times(-4)-1\times 2$.`, r`$D=-12-2=-14$, non nul.`],
+        check: { options: [r`$-14$`, r`$-10$`, r`$14$`, r`$-12$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $D_x$, obtenu en remplaçant la colonne des coefficients de $x$ par celle des seconds membres.`,
+        steps: [r`$D_x=7\times(-4)-7\times 2$.`, r`$D_x=-28-14=-42$.`],
+        check: { options: [r`$-42$`, r`$-14$`, r`$42$`, r`$-28$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $D_y$.`,
+        steps: [r`$D_y=3\times 7-1\times 7$.`, r`$D_y=21-7=14$.`],
+        check: { options: [r`$14$`, r`$-14$`, r`$28$`, r`$0$`], correct: 0 },
+      },
+      {
+        ask: r`Donne la solution du système et vérifie-la.`,
+        steps: [r`$x=\dfrac{D_x}{D}=\dfrac{-42}{-14}=3$ et $y=\dfrac{D_y}{D}=\dfrac{14}{-14}=-1$.`, r`Vérification : $9-2=7$ et $3+4=7$.`],
+        check: { options: [r`$(3 ; -1)$`, r`$(-3 ; 1)$`, r`$(3 ; 1)$`, r`$(-1 ; 3)$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${SY}_p04`]: {
+    id: `${SY}_p04_devoir`,
+    statement: r`On considère le système $(S_1)$ formé de $x+3y=5$ et $2x-y=3$, puis le système $(S_2)$ formé de $3x+2y=12$ et $5x-2y=4$.`,
+    questions: [
+      {
+        ask: r`Par substitution dans $(S_1)$ : exprime $x$ en fonction de $y$ à l’aide de la première équation.`,
+        steps: [r`On isole $x$ dans $x+3y=5$.`, r`$x=5-3y$.`],
+        check: { options: [r`$x=5-3y$`, r`$x=5+3y$`, r`$x=\dfrac{3+y}{2}$`, r`$x=3y-5$`], correct: 0 },
+      },
+      {
+        ask: r`Remplace $x$ dans la deuxième équation et calcule $y$.`,
+        steps: [r`$2(5-3y)-y=3$, soit $10-7y=3$.`, r`$-7y=-7$, donc $y=1$.`],
+        check: { options: [r`$y=1$`, r`$y=-1$`, r`$y=\dfrac{13}{7}$`, r`$y=2$`], correct: 0 },
+      },
+      {
+        ask: r`Donne la solution de $(S_1)$ et vérifie-la dans les deux équations.`,
+        steps: [r`$x=5-3\times 1=2$.`, r`Vérification : $2+3=5$ et $4-1=3$ : la solution est $(2 ; 1)$.`],
+        check: { options: [r`$(2 ; 1)$`, r`$(1 ; 2)$`, r`$(8 ; -1)$`, r`$(2 ; -1)$`], correct: 0 },
+      },
+      {
+        ask: r`Résous $(S_2)$ par combinaison, puis interprète graphiquement.`,
+        steps: [r`En ajoutant les deux équations : $8x=16$, donc $x=2$ ; puis $6+2y=12$ donne $y=3$.`, r`Les droites d’équations $3x+2y=12$ et $5x-2y=4$ se coupent au point de coordonnées $(2 ; 3)$.`],
+        check: { options: [r`$(2 ; 3)$, point d’intersection des deux droites`, r`$(3 ; 2)$, point d’intersection des deux droites`, r`$(2 ; 3)$, mais les droites sont parallèles`, r`$(16 ; 8)$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${SY}_p05`]: {
+    id: `${SY}_p05_devoir`,
+    statement: r`On considère le système triangulaire $(T)$ formé de $x+y-z=2$, $2y+z=7$ et $4z=12$, puis le système $(S)$ formé de $x+y+z=7$, $x-y+2z=9$ et $2x+y-z=1$.`,
+    questions: [
+      {
+        ask: r`Par quelle équation commence-t-on la résolution de $(T)$ ? Calcule $z$.`,
+        steps: [r`On commence par la dernière équation, qui ne contient que $z$.`, r`$4z=12$ donne $z=3$.`],
+        check: { options: [r`La dernière ; $z=3$`, r`La première ; $z=2$`, r`La dernière ; $z=8$`, r`La deuxième ; $z=7$`], correct: 0 },
+      },
+      {
+        ask: r`Termine la résolution de $(T)$.`,
+        steps: [r`$2y+3=7$ donne $y=2$.`, r`$x+2-3=2$ donne $x=3$ : la solution est $(3 ; 2 ; 3)$.`],
+        check: { options: [r`$(3 ; 2 ; 3)$`, r`$(2 ; 2 ; 3)$`, r`$(3 ; 5 ; 3)$`, r`$(1 ; 2 ; 3)$`], correct: 0 },
+      },
+      {
+        ask: r`Dans $(S)$, on remplace $x=7-y-z$ dans les deux autres équations. Quel système en $y$ et $z$ obtient-on ?`,
+        steps: [r`$(7-y-z)-y+2z=9$ donne $-2y+z=2$.`, r`$2(7-y-z)+y-z=1$ donne $-y-3z=-13$.`],
+        check: { options: [r`$-2y+z=2$ et $-y-3z=-13$`, r`$-2y+z=9$ et $-y-3z=1$`, r`$2y+z=2$ et $y+3z=13$`, r`$-2y+3z=2$ et $-y-z=-13$`], correct: 0 },
+      },
+      {
+        ask: r`Résous ce système, puis donne la solution de $(S)$.`,
+        steps: [r`$y=13-3z$, puis $-2(13-3z)+z=2$, soit $7z=28$ : $z=4$, puis $y=1$.`, r`$x=7-1-4=2$ ; vérification : $2+1+4=7$, $2-1+8=9$, $4+1-4=1$.`],
+        check: { options: [r`$(2 ; 1 ; 4)$`, r`$(1 ; 2 ; 4)$`, r`$(2 ; 4 ; 1)$`, r`$(4 ; 1 ; 2)$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${SY}_p06`]: {
+    id: `${SY}_p06_devoir`,
+    statement: r`On résout par le pivot de Gauss le système formé des lignes $L_1 : x+2y-z=3$, $L_2 : 2x+y+z=6$ et $L_3 : 3x-y+2z=7$.`,
+    questions: [
+      {
+        ask: r`Quelle ligne obtient-on en remplaçant $L_2$ par $L_2-2L_1$ ?`,
+        steps: [r`$(2x+y+z)-2(x+2y-z)=2x+y+z-2x-4y+2z$.`, r`$-3y+3z=6-6=0$.`],
+        check: { options: [r`$-3y+3z=0$`, r`$-3y-z=0$`, r`$5y-z=12$`, r`$-3y+3z=12$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle ligne obtient-on en remplaçant $L_3$ par $L_3-3L_1$ ?`,
+        steps: [r`$(3x-y+2z)-3(x+2y-z)=-7y+5z$.`, r`Second membre : $7-9=-2$, donc $-7y+5z=-2$.`],
+        check: { options: [r`$-7y+5z=-2$`, r`$5y-z=-2$`, r`$-7y-z=16$`, r`$-7y+5z=16$`], correct: 0 },
+      },
+      {
+        ask: r`Élimine $y$ entre ces deux nouvelles lignes, $-3y+3z=0$ et $-7y+5z=-2$, et calcule $z$.`,
+        steps: [r`$3\times(-7y+5z)-7\times(-3y+3z)=-21y+15z+21y-21z=-6z$.`, r`Second membre : $3\times(-2)-7\times 0=-6$ ; donc $-6z=-6$ et $z=1$.`],
+        check: { options: [r`$z=1$`, r`$z=-1$`, r`$z=6$`, r`$z=2$`], correct: 0 },
+      },
+      {
+        ask: r`Remonte le système et donne la solution.`,
+        steps: [r`$-3y+3=0$ donne $y=1$.`, r`$x+2-1=3$ donne $x=2$ : la solution est $(2 ; 1 ; 1)$.`],
+        check: { options: [r`$(2 ; 1 ; 1)$`, r`$(1 ; 1 ; 2)$`, r`$(2 ; -1 ; 1)$`, r`$(3 ; 1 ; 1)$`], correct: 0 },
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // 1re C — Leçon 15 : Suites numériques
+  // ===========================================================================
+  [`${SU}_p01`]: {
+    id: `${SU}_p01_devoir`,
+    statement: r`On considère la suite $(U_n)$ définie sur $\mathbb{N}$ par $U_n=n^2-4n+3$.`,
+    questions: [
+      {
+        ask: r`Calcule les cinq premiers termes $U_0$, $U_1$, $U_2$, $U_3$ et $U_4$.`,
+        steps: [r`$U_0=3$, $U_1=1-4+3=0$, $U_2=4-8+3=-1$.`, r`$U_3=9-12+3=0$, $U_4=16-16+3=3$.`],
+        check: { options: [r`$3$ ; $0$ ; $-1$ ; $0$ ; $3$`, r`$3$ ; $0$ ; $-1$ ; $-2$ ; $-3$`, r`$0$ ; $3$ ; $-1$ ; $0$ ; $3$`, r`$3$ ; $1$ ; $-1$ ; $0$ ; $3$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule le terme d’indice $10$.`,
+        steps: [r`$U_{10}=10^2-4\times 10+3$.`, r`$=100-40+3=63$.`],
+        check: { options: [r`$63$`, r`$143$`, r`$57$`, r`$60$`], correct: 0 },
+      },
+      {
+        ask: r`Quels indices donnent un terme nul ? Que montre ce résultat ?`,
+        steps: [r`$U_1=0$ et $U_3=0$.`, r`Deux indices différents peuvent donner la même valeur : l’indice est une position, pas une valeur.`],
+        check: { options: [r`$1$ et $3$ : deux positions, même valeur`, r`$0$ seulement`, r`$0$ et $4$`, r`Aucun indice`], correct: 0 },
+      },
+      {
+        ask: r`Exprime $U_{n+1}$ en fonction de $n$.`,
+        steps: [r`$U_{n+1}=(n+1)^2-4(n+1)+3=n^2+2n+1-4n-4+3$.`, r`$U_{n+1}=n^2-2n$ (contrôle : $n=1$ donne $-1=U_2$).`],
+        check: { options: [r`$n^2-2n$`, r`$n^2-4n+4$`, r`$U_n+1$`, r`$n^2-2n+3$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${SU}_p02`]: {
+    id: `${SU}_p02_devoir`,
+    statement: r`On considère la suite $(W_n)$ définie par $W_n=8\times\left(\dfrac{1}{2}\right)^n-3$, et la suite $(V_n)$ définie par $V_0=3$ et, pour tout entier $n$, $V_{n+1}=3V_n-4$.`,
+    questions: [
+      {
+        ask: r`Laquelle des deux suites est définie par une formule explicite ? Calcule son terme $W_0$.`,
+        steps: [r`$(W_n)$ s’exprime directement en fonction de $n$ : formule explicite.`, r`$W_0=8\times 1-3=5$.`],
+        check: { options: [r`$(W_n)$ ; $W_0=5$`, r`$(V_n)$ ; $V_0=3$`, r`$(W_n)$ ; $W_0=8$`, r`$(W_n)$ ; $W_0=-3$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $W_3$.`,
+        steps: [r`$\left(\dfrac{1}{2}\right)^3=\dfrac{1}{8}$, donc $W_3=8\times\dfrac{1}{8}-3$.`, r`$W_3=1-3=-2$.`],
+        check: { options: [r`$-2$`, r`$1$`, r`$\dfrac{1}{8}$`, r`$-\dfrac{3}{2}$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $V_1$ et $V_2$.`,
+        steps: [r`$V_1=3\times 3-4=5$.`, r`$V_2=3\times 5-4=11$.`],
+        check: { options: [r`$5$ et $11$`, r`$5$ et $15$`, r`$9$ et $23$`, r`$5$ et $7$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $V_3$. Pouvait-on l’obtenir sans calculer $V_2$ ?`,
+        steps: [r`$V_3=3\times 11-4=29$.`, r`Non : avec une récurrence, on avance pas à pas depuis $V_0$.`],
+        check: { options: [r`$29$ ; non`, r`$29$ ; oui`, r`$33$ ; non`, r`$5$ ; oui`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${SU}_p03`]: {
+    id: `${SU}_p03_devoir`,
+    statement: r`On considère la suite explicite $U_n=4-n$, et la suite $(V_n)$ définie par $V_0=1$ et $V_{n+1}=\dfrac{1}{2}V_n+2$, associée à la fonction $f(x)=\dfrac{1}{2}x+2$.`,
+    questions: [
+      {
+        ask: r`Quels points représentent $U_0$, $U_1$ et $U_2$ dans un repère ?`,
+        steps: [r`$U_0=4$, $U_1=3$, $U_2=2$.`, r`Ce sont les points isolés $(0 ; 4)$, $(1 ; 3)$ et $(2 ; 2)$ de la droite $y=4-x$.`],
+        check: { options: [r`$(0 ; 4)$, $(1 ; 3)$, $(2 ; 2)$`, r`$(4 ; 0)$, $(3 ; 1)$, $(2 ; 2)$`, r`$(0 ; 4)$, $(1 ; 5)$, $(2 ; 6)$`, r`Toute la droite $y=4-x$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $V_1$, $V_2$ et $V_3$.`,
+        steps: [r`$V_1=\dfrac{1}{2}+2=\dfrac{5}{2}$ ; $V_2=\dfrac{5}{4}+2=\dfrac{13}{4}$.`, r`$V_3=\dfrac{13}{8}+2=\dfrac{29}{8}$.`],
+        check: { options: [r`$\dfrac{5}{2}$ ; $\dfrac{13}{4}$ ; $\dfrac{29}{8}$`, r`$\dfrac{5}{2}$ ; $\dfrac{9}{2}$ ; $\dfrac{13}{2}$`, r`$3$ ; $\dfrac{7}{2}$ ; $\dfrac{15}{4}$`, r`$\dfrac{5}{2}$ ; $\dfrac{13}{4}$ ; $\dfrac{21}{8}$`], correct: 0 },
+      },
+      {
+        ask: r`Dans la construction graphique de $(V_n)$, à quoi sert la droite d’équation $y=x$ ?`,
+        steps: [r`On lit $V_1=f(V_0)$ en ordonnée sur la courbe de $f$.`, r`La droite $y=x$ permet de reporter cette valeur sur l’axe des abscisses pour recommencer.`],
+        check: { options: [r`À reporter chaque terme sur l’axe des abscisses`, r`À calculer $f(0)$`, r`À relier tous les termes`, r`À trouver la raison`], correct: 0 },
+      },
+      {
+        ask: r`En quel point la droite $y=\dfrac{1}{2}x+2$ coupe-t-elle la droite $y=x$ ?`,
+        steps: [r`$\dfrac{1}{2}x+2=x$ donne $\dfrac{1}{2}x=2$.`, r`$x=4$ : le point est $(4 ; 4)$ ; la construction montre les termes $1$, $\dfrac{5}{2}$, $\dfrac{13}{4}$, $\dfrac{29}{8}$ qui se rapprochent de $4$.`],
+        check: { options: [r`$(4 ; 4)$`, r`$(2 ; 2)$`, r`$(0 ; 2)$`, r`$(-4 ; -4)$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${SU}_p04`]: {
+    id: `${SU}_p04_devoir`,
+    statement: r`Toutes les suites de cet exercice sont arithmétiques. On considère d’abord la suite de terme général $U_n=5n-2$.`,
+    questions: [
+      {
+        ask: r`Montre que $(U_n)$ est arithmétique ; donne sa raison et son premier terme.`,
+        steps: [r`$U_{n+1}-U_n=5(n+1)-2-(5n-2)=5$.`, r`Raison $r=5$, premier terme $U_0=-2$.`],
+        check: { options: [r`$r=5$ ; $U_0=-2$`, r`$r=-2$ ; $U_0=5$`, r`$r=5$ ; $U_0=3$`, r`$r=3$ ; $U_0=-2$`], correct: 0 },
+      },
+      {
+        ask: r`Une suite arithmétique $(A_n)$ a pour premier terme $A_0=4$ et pour raison $-3$. Calcule $A_{10}$.`,
+        steps: [r`$A_n=A_0+n\times r=4-3n$.`, r`$A_{10}=4-30=-26$.`],
+        check: { options: [r`$-26$`, r`$-30$`, r`$34$`, r`$-23$`], correct: 0 },
+      },
+      {
+        ask: r`Une suite arithmétique $(B_n)$ de raison $2$ vérifie $B_3=10$. Donne son terme général.`,
+        steps: [r`$B_n=B_3+(n-3)\times 2=10+2n-6$.`, r`$B_n=2n+4$.`],
+        check: { options: [r`$B_n=2n+4$`, r`$B_n=2n+10$`, r`$B_n=10n+2$`, r`$B_n=2n+7$`], correct: 0 },
+      },
+      {
+        ask: r`Une suite arithmétique $(C_n)$ vérifie $C_4=11$ et $C_9=26$. Calcule sa raison.`,
+        steps: [r`Cinq pas séparent les indices $4$ et $9$ : $C_9=C_4+5r$.`, r`$5r=26-11=15$, donc $r=3$.`],
+        check: { options: [r`$3$`, r`$15$`, r`$5$`, r`$\dfrac{15}{13}$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${SU}_p05`]: {
+    id: `${SU}_p05_devoir`,
+    statement: r`Rappel : la somme de termes consécutifs d’une suite arithmétique vaut le nombre de termes multiplié par la demi-somme des termes extrêmes.`,
+    questions: [
+      {
+        ask: r`Combien de termes compte la somme $U_5+U_6+\dots+U_{40}$ ?`,
+        steps: [r`De l’indice $k$ à l’indice $j$, il y a $j-k+1$ termes.`, r`$40-5+1=36$ termes.`],
+        check: { options: [r`$36$`, r`$35$`, r`$40$`, r`$45$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la somme des entiers de $1$ à $100$.`,
+        steps: [r`$100$ termes, de premier terme $1$ et de dernier terme $100$.`, r`$S=100\times\dfrac{1+100}{2}=5\ 050$.`],
+        check: { options: [r`$5\ 050$`, r`$10\ 100$`, r`$5\ 000$`, r`$4\ 950$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la somme des multiples de $3$ compris entre $3$ et $300$.`,
+        steps: [r`$3$, $6$, …, $300$ : suite arithmétique de raison $3$, avec $100$ termes.`, r`$S=100\times\dfrac{3+300}{2}=15\ 150$.`],
+        check: { options: [r`$15\ 150$`, r`$15\ 000$`, r`$30\ 300$`, r`$14\ 850$`], correct: 0 },
+      },
+      {
+        ask: r`Une suite arithmétique a pour premier terme $U_0=2$ et pour raison $5$. Calcule $U_0+U_1+\dots+U_{19}$.`,
+        steps: [r`$20$ termes et $U_{19}=2+19\times 5=97$.`, r`$S=20\times\dfrac{2+97}{2}=10\times 99=990$.`],
+        check: { options: [r`$990$`, r`$1\ 980$`, r`$945$`, r`$1\ 040$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${SU}_p06`]: {
+    id: `${SU}_p06_devoir`,
+    statement: r`Toutes les suites de cet exercice sont géométriques. On considère d’abord la suite de terme général $V_n=4\times 3^n$.`,
+    questions: [
+      {
+        ask: r`Montre que $(V_n)$ est géométrique ; donne sa raison et son premier terme.`,
+        steps: [r`$V_{n+1}=4\times 3^{n+1}=3\times(4\times 3^n)=3V_n$.`, r`Raison $q=3$, premier terme $V_0=4$.`],
+        check: { options: [r`$q=3$ ; $V_0=4$`, r`$q=4$ ; $V_0=3$`, r`$q=3$ ; $V_0=12$`, r`$q=12$ ; $V_0=4$`], correct: 0 },
+      },
+      {
+        ask: r`Une suite géométrique $(A_n)$ a pour premier terme $A_0=5$ et pour raison $2$. Calcule $A_6$.`,
+        steps: [r`$A_n=A_0\times q^n=5\times 2^n$.`, r`$A_6=5\times 64=320$.`],
+        check: { options: [r`$320$`, r`$160$`, r`$60$`, r`$17$`], correct: 0 },
+      },
+      {
+        ask: r`Une suite géométrique $(B_n)$ vérifie $B_1=6$ et a pour raison $-\dfrac{1}{2}$. Calcule $B_4$.`,
+        steps: [r`$B_4=B_1\times q^{3}=6\times\left(-\dfrac{1}{2}\right)^3$.`, r`$=6\times\left(-\dfrac{1}{8}\right)=-\dfrac{3}{4}$.`],
+        check: { options: [r`$-\dfrac{3}{4}$`, r`$\dfrac{3}{4}$`, r`$-\dfrac{3}{8}$`, r`$\dfrac{3}{8}$`], correct: 0 },
+      },
+      {
+        ask: r`Une suite géométrique $(C_n)$ vérifie $C_2=12$ et $C_4=48$. Quelles sont les raisons possibles ?`,
+        steps: [r`Deux multiplications séparent les indices : $C_4=q^2\times C_2$, donc $q^2=\dfrac{48}{12}=4$.`, r`$q=2$ ou $q=-2$ : les deux conviennent.`],
+        check: { options: [r`$2$ ou $-2$`, r`$2$ seulement`, r`$4$`, r`$36$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${SU}_p07`]: {
+    id: `${SU}_p07_devoir`,
+    statement: r`Rappel : si $q\neq 1$, la somme de $n$ termes consécutifs d’une suite géométrique de premier terme $a$ et de raison $q$ vaut $a\times\dfrac{1-q^n}{1-q}$. Partie B : un appareil vaut $50\ 000$ francs neuf, et sa valeur baisse de $10$ % chaque année.`,
+    questions: [
+      {
+        ask: r`Calcule $1+2+4+\dots+2^9$.`,
+        steps: [r`Somme géométrique de premier terme $1$, de raison $2$, avec $10$ termes (exposants $0$ à $9$).`, r`$S=\dfrac{1-2^{10}}{1-2}=\dfrac{1-1\ 024}{-1}=1\ 023$.`],
+        check: { options: [r`$1\ 023$`, r`$511$`, r`$1\ 024$`, r`$2\ 047$`], correct: 0 },
+      },
+      {
+        ask: r`Pour $U_n=3\times\left(\dfrac{1}{2}\right)^n$, calcule $U_0+U_1+U_2+U_3+U_4$.`,
+        steps: [r`$5$ termes, premier terme $3$, raison $\dfrac{1}{2}$ : $S=3\times\dfrac{1-\frac{1}{32}}{\frac{1}{2}}$.`, r`$S=6\times\dfrac{31}{32}=\dfrac{93}{16}$.`],
+        check: { options: [r`$\dfrac{93}{16}$`, r`$\dfrac{45}{8}$`, r`$6$`, r`$\dfrac{189}{32}$`], correct: 0 },
+      },
+      {
+        ask: r`Partie B : quelle est la raison de la suite des valeurs annuelles $(P_n)$, avec $P_0=50\ 000$ ?`,
+        steps: [r`Une baisse de $10$ % multiplie la valeur par $1-\dfrac{10}{100}$.`, r`La raison est $0{,}9$ : $P_n=50\ 000\times 0{,}9^n$.`],
+        check: { options: [r`$0{,}9$`, r`$0{,}1$`, r`$-5\ 000$`, r`$1{,}1$`], correct: 0 },
+      },
+      {
+        ask: r`Partie B : au bout de combien d’années la valeur passe-t-elle sous $40\ 000$ francs ?`,
+        steps: [r`$P_1=45\ 000$, $P_2=40\ 500$, $P_3=36\ 450$.`, r`Elle passe sous $40\ 000$ francs au bout de $3$ ans.`],
+        check: { options: [r`$3$ ans`, r`$2$ ans`, r`$4$ ans`, r`$5$ ans`], correct: 0 },
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // 1re C — Leçon 16 : Vecteurs de l’espace
+  // ===========================================================================
+  [`${VE}_p01`]: {
+    id: `${VE}_p01_devoir`,
+    statement: r`$ABCD$ est un parallélogramme de l’espace ; $I$ est le milieu de $[AB]$ et $J$ le milieu de $[DC]$. Pour un réel $k$, on note $M_k$ le point tel que $\overrightarrow{AM_k}=k\overrightarrow{AB}$.`,
+    questions: [
+      {
+        ask: r`Exprime $\overrightarrow{JC}$ en fonction de $\overrightarrow{AI}$.`,
+        steps: [r`$\overrightarrow{JC}=\dfrac{1}{2}\overrightarrow{DC}$ et $\overrightarrow{DC}=\overrightarrow{AB}$, donc $\overrightarrow{JC}=\dfrac{1}{2}\overrightarrow{AB}$.`, r`Or $\overrightarrow{AI}=\dfrac{1}{2}\overrightarrow{AB}$ : $\overrightarrow{JC}=\overrightarrow{AI}$ (coefficient $1$).`],
+        check: { options: [r`$\overrightarrow{JC}=\overrightarrow{AI}$`, r`$\overrightarrow{JC}=2\overrightarrow{AI}$`, r`$\overrightarrow{JC}=-\overrightarrow{AI}$`, r`$\overrightarrow{JC}=\dfrac{1}{2}\overrightarrow{AI}$`], correct: 0 },
+      },
+      {
+        ask: r`Trouve le réel $k$ tel que $\overrightarrow{AB}=k\overrightarrow{IB}$.`,
+        steps: [r`$I$ milieu de $[AB]$ : $\overrightarrow{IB}=\dfrac{1}{2}\overrightarrow{AB}$.`, r`Donc $\overrightarrow{AB}=2\overrightarrow{IB}$ : $k=2$.`],
+        check: { options: [r`$k=2$`, r`$k=\dfrac{1}{2}$`, r`$k=-2$`, r`$k=1$`], correct: 0 },
+      },
+      {
+        ask: r`Quel est l’ensemble des points $M_k$ lorsque $k$ parcourt $[0 ; +\infty[$ ?`,
+        steps: [r`$\overrightarrow{AM_k}=k\overrightarrow{AB}$ avec $k\geq 0$ : on part de $A$ dans le sens de $B$.`, r`C’est la demi-droite d’origine $A$ passant par $B$.`],
+        check: { options: [r`La demi-droite d’origine $A$ passant par $B$`, r`La droite $(AB)$`, r`Le segment $[AB]$`, r`Le point $B$ seulement`], correct: 0 },
+      },
+      {
+        ask: r`Le point $M_{-2}$ appartient-il au segment $[AB]$ ? à la droite $(AB)$ ?`,
+        steps: [r`$k=-2$ n’est pas dans $[0 ; 1]$ : $M_{-2}$ n’est pas sur le segment.`, r`Tout réel $k$ donne un point de la droite $(AB)$ : $M_{-2}\in(AB)$.`],
+        check: { options: [r`Pas au segment, mais à la droite`, r`Au segment et à la droite`, r`Ni au segment ni à la droite`, r`Au segment seulement`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${VE}_p02`]: {
+    id: `${VE}_p02_devoir`,
+    statement: r`$ABCDEFGH$ est un pavé droit : la face $ABCD$ est en bas, la face $EFGH$ en haut, et les arêtes verticales $[AE]$, $[BF]$, $[CG]$, $[DH]$ sont perpendiculaires au plan de base $(ABC)$. Ses faces sont des rectangles.`,
+    questions: [
+      {
+        ask: r`$\vec{u}$ dirige $(AE)$ et $\vec{v}$ dirige $(CD)$. Ces vecteurs sont-ils orthogonaux ?`,
+        steps: [r`$(AE)$ est perpendiculaire au plan $(ABC)$, qui contient $(CD)$.`, r`Donc $(AE)\perp(CD)$, et $\vec{u}\perp\vec{v}$.`],
+        check: { options: [r`Oui`, r`Non, car $(AE)$ et $(CD)$ ne se coupent pas`, r`Non, ils sont colinéaires`, r`On ne peut pas savoir`], correct: 0 },
+      },
+      {
+        ask: r`Les droites $(AE)$ et $(CD)$ sont-elles sécantes ? Cela change-t-il la conclusion ?`,
+        steps: [r`$(AE)$ et $(CD)$ ne sont pas coplanaires : elles ne se coupent pas.`, r`L’orthogonalité ne demande aucun point de rencontre : la conclusion reste valable.`],
+        check: { options: [r`Non sécantes ; la conclusion reste vraie`, r`Sécantes en $A$`, r`Non sécantes ; donc pas orthogonales`, r`Sécantes en $D$`], correct: 0 },
+      },
+      {
+        ask: r`Les vecteurs $\overrightarrow{AB}$ et $\overrightarrow{FG}$ sont-ils orthogonaux ?`,
+        steps: [r`$\overrightarrow{FG}=\overrightarrow{BC}$, car $BCGF$ est un rectangle.`, r`$(AB)\perp(BC)$ dans le rectangle $ABCD$ : $\overrightarrow{AB}\perp\overrightarrow{FG}$.`],
+        check: { options: [r`Oui, car $\overrightarrow{FG}=\overrightarrow{BC}$ et $(AB)\perp(BC)$`, r`Non, car ils ne sont pas dans la même face`, r`Non, car ils sont égaux`, r`Oui, car $F$ et $G$ sont en haut`], correct: 0 },
+      },
+      {
+        ask: r`Les vecteurs $\overrightarrow{AB}$ et $\overrightarrow{HG}$ sont-ils orthogonaux ?`,
+        steps: [r`$\overrightarrow{HG}=\overrightarrow{DC}=\overrightarrow{AB}$ : les deux vecteurs sont égaux, non nuls.`, r`Ils sont colinéaires, pas orthogonaux.`],
+        check: { options: [r`Non : ils sont égaux, donc colinéaires`, r`Oui`, r`Oui, car ils sont dans deux faces différentes`, r`Non : ils sont opposés`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${VE}_p03`]: {
+    id: `${VE}_p03_devoir`,
+    statement: CUBE + r` On note $I$ le milieu de $[EF]$. Par ailleurs, dans une base de l’espace, on considère $\vec{u}(1 ; 0 ; 1)$, $\vec{v}(0 ; 1 ; 1)$, $\vec{w}(2 ; 3 ; 5)$ et $\vec{t}(1 ; 1 ; 0)$.`,
+    questions: [
+      {
+        ask: r`Décompose $\overrightarrow{AI}$ à l’aide de $\overrightarrow{AB}$ et $\overrightarrow{AE}$.`,
+        steps: [r`$\overrightarrow{AI}=\overrightarrow{AE}+\overrightarrow{EI}$ et $\overrightarrow{EI}=\dfrac{1}{2}\overrightarrow{EF}=\dfrac{1}{2}\overrightarrow{AB}$.`, r`$\overrightarrow{AI}=\dfrac{1}{2}\overrightarrow{AB}+\overrightarrow{AE}$.`],
+        check: { options: [r`$\dfrac{1}{2}\overrightarrow{AB}+\overrightarrow{AE}$`, r`$\overrightarrow{AB}+\dfrac{1}{2}\overrightarrow{AE}$`, r`$\dfrac{1}{2}\overrightarrow{AB}-\overrightarrow{AE}$`, r`$\overrightarrow{AB}+\overrightarrow{AE}$`], correct: 0 },
+      },
+      {
+        ask: r`Que peut-on en déduire pour les vecteurs $\overrightarrow{AB}$, $\overrightarrow{AE}$ et $\overrightarrow{AI}$ ?`,
+        steps: [r`$\overrightarrow{AB}$ et $\overrightarrow{AE}$ ne sont pas colinéaires, et $\overrightarrow{AI}$ est leur combinaison linéaire.`, r`Les trois vecteurs sont coplanaires : $I$ appartient au plan $(A, \overrightarrow{AB}, \overrightarrow{AE})$.`],
+        check: { options: [r`Ils sont coplanaires`, r`Ils forment une base`, r`Ils sont colinéaires`, r`Ils sont deux à deux orthogonaux`], correct: 0 },
+      },
+      {
+        ask: r`Montre que $\vec{w}$ est une combinaison linéaire de $\vec{u}$ et $\vec{v}$.`,
+        steps: [r`$a\vec{u}+b\vec{v}=(a ; b ; a+b)$ : on prend $a=2$, $b=3$.`, r`Troisième coordonnée : $2+3=5$ ✓, donc $\vec{w}=2\vec{u}+3\vec{v}$ : $\vec{u}$, $\vec{v}$, $\vec{w}$ sont coplanaires.`],
+        check: { options: [r`$\vec{w}=2\vec{u}+3\vec{v}$`, r`$\vec{w}=3\vec{u}+2\vec{v}$`, r`$\vec{w}=2\vec{u}+5\vec{v}$`, r`Ce n’est pas possible`], correct: 0 },
+      },
+      {
+        ask: r`Les vecteurs $\vec{u}$, $\vec{v}$ et $\vec{t}$ sont-ils coplanaires ?`,
+        steps: [r`$a\vec{u}+b\vec{v}=(1 ; 1 ; 0)$ impose $a=1$, $b=1$, puis $a+b=0$.`, r`Or $1+1=2\neq 0$ : impossible ; les trois vecteurs ne sont pas coplanaires.`],
+        check: { options: [r`Non`, r`Oui, $\vec{t}=\vec{u}+\vec{v}$`, r`Oui, $\vec{t}=\vec{u}-\vec{v}$`, r`Oui, deux vecteurs suffisent`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${VE}_p04`]: {
+    id: `${VE}_p04_devoir`,
+    statement: r`Dans une base $(\vec{i}, \vec{j}, \vec{k})$ de l’espace, on considère $\vec{u}(1 ; -2 ; 0)$ et $\vec{v}(3 ; 1 ; -1)$.`,
+    questions: [
+      {
+        ask: r`Calcule les coordonnées de $\vec{u}+\vec{v}$.`,
+        steps: [r`On ajoute les coordonnées de même rang.`, r`$(1+3 ; -2+1 ; 0-1)=(4 ; -1 ; -1)$.`],
+        check: { options: [r`$(4 ; -1 ; -1)$`, r`$(4 ; -3 ; -1)$`, r`$(-2 ; -3 ; 1)$`, r`$(3 ; -2 ; 0)$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule les coordonnées de $2\vec{u}-\vec{v}$.`,
+        steps: [r`$2\vec{u}=(2 ; -4 ; 0)$.`, r`$2\vec{u}-\vec{v}=(2-3 ; -4-1 ; 0+1)=(-1 ; -5 ; 1)$.`],
+        check: { options: [r`$(-1 ; -5 ; 1)$`, r`$(-1 ; -3 ; -1)$`, r`$(5 ; -3 ; -1)$`, r`$(-1 ; -5 ; -1)$`], correct: 0 },
+      },
+      {
+        ask: r`Quelles sont les coordonnées du vecteur $\vec{w}=2\vec{i}-\vec{j}+5\vec{k}$ ?`,
+        steps: [r`Les coordonnées sont les coefficients, dans l’ordre de la base.`, r`$\vec{w}(2 ; -1 ; 5)$.`],
+        check: { options: [r`$(2 ; -1 ; 5)$`, r`$(5 ; -1 ; 2)$`, r`$(2 ; 1 ; 5)$`, r`$(2 ; -1 ; 0)$`], correct: 0 },
+      },
+      {
+        ask: r`Le vecteur $\vec{s}(-2 ; 4 ; 0)$ est-il colinéaire à $\vec{u}$ ? et $\vec{v}$ est-il colinéaire à $\vec{u}$ ?`,
+        steps: [r`$-2\vec{u}=(-2 ; 4 ; 0)=\vec{s}$ : $\vec{s}$ est colinéaire à $\vec{u}$.`, r`Pour $\vec{v}$ : $3=k\times 1$ donne $k=3$, mais $3\times(-2)=-6\neq 1$ : pas colinéaire.`],
+        check: { options: [r`$\vec{s}$ oui, $\vec{v}$ non`, r`$\vec{s}$ non, $\vec{v}$ oui`, r`Les deux oui`, r`Les deux non`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${VE}_p05`]: {
+    id: `${VE}_p05_devoir`,
+    statement: CUBE + r` L’arête mesure $1$ et on utilise le repère orthonormé $(A ; \overrightarrow{AB}, \overrightarrow{AD}, \overrightarrow{AE})$. On note $I$ le milieu de $[CG]$.`,
+    questions: [
+      {
+        ask: r`Quelles sont les coordonnées du point $F$ ?`,
+        steps: [r`$\overrightarrow{AF}=\overrightarrow{AB}+\overrightarrow{BF}=\overrightarrow{AB}+\overrightarrow{AE}$.`, r`Donc $F(1 ; 0 ; 1)$.`],
+        check: { options: [r`$(1 ; 0 ; 1)$`, r`$(1 ; 1 ; 0)$`, r`$(0 ; 1 ; 1)$`, r`$(1 ; 1 ; 1)$`], correct: 0 },
+      },
+      {
+        ask: r`Quelles sont les coordonnées de $I$, milieu de $[CG]$ ?`,
+        steps: [r`$C(1 ; 1 ; 0)$ et $G(1 ; 1 ; 1)$.`, r`$I\left(1 ; 1 ; \dfrac{1}{2}\right)$ ; sa cote est $\dfrac{1}{2}$.`],
+        check: { options: [r`$\left(1 ; 1 ; \dfrac{1}{2}\right)$`, r`$\left(\dfrac{1}{2} ; 1 ; 1\right)$`, r`$\left(1 ; \dfrac{1}{2} ; 1\right)$`, r`$(1 ; 1 ; 1)$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule les coordonnées du vecteur $\overrightarrow{EC}$.`,
+        steps: [r`$E(0 ; 0 ; 1)$ et $C(1 ; 1 ; 0)$.`, r`$\overrightarrow{EC}=(1-0 ; 1-0 ; 0-1)=(1 ; 1 ; -1)$.`],
+        check: { options: [r`$(1 ; 1 ; -1)$`, r`$(-1 ; -1 ; 1)$`, r`$(1 ; 1 ; 1)$`, r`$(1 ; -1 ; 1)$`], correct: 0 },
+      },
+      {
+        ask: r`Le triplet $(\overrightarrow{AB}, \overrightarrow{AD}, 2\overrightarrow{AE})$ est-il une base orthonormée ?`,
+        steps: [r`Les trois vecteurs sont deux à deux orthogonaux : la base est orthogonale.`, r`Mais $2\overrightarrow{AE}$ a pour norme $2$, pas $1$ : elle n’est pas orthonormée.`],
+        check: { options: [r`Orthogonale, mais pas orthonormée`, r`Orthonormée`, r`Ni orthogonale ni orthonormée`, r`Ce n’est pas une base`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${VE}_p06`]: {
+    id: `${VE}_p06_devoir`,
+    statement: r`Dans une base orthonormée de l’espace, on considère $\vec{u}(2 ; -1 ; 3)$, $\vec{v}(1 ; 4 ; 2)$ et $\vec{w}(3 ; 0 ; -2)$. Par ailleurs, $ABCDEFGH$ est un cube d’arête $3$, de face inférieure $ABCD$ et de face supérieure $EFGH$, avec $E$ au-dessus de $A$, $F$ au-dessus de $B$ et $G$ au-dessus de $C$.`,
+    questions: [
+      {
+        ask: r`Calcule $\vec{u}\cdot\vec{v}$.`,
+        steps: [r`On ajoute les produits des coordonnées de même rang.`, r`$2\times 1+(-1)\times 4+3\times 2=2-4+6=4$.`],
+        check: { options: [r`$4$`, r`$12$`, r`$-4$`, r`$8$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la norme de $\vec{u}$.`,
+        steps: [r`$\|\vec{u}\|^2=2^2+(-1)^2+3^2=4+1+9=14$.`, r`$\|\vec{u}\|=\sqrt{14}$.`],
+        check: { options: [r`$\sqrt{14}$`, r`$14$`, r`$4$`, r`$\sqrt{12}$`], correct: 0 },
+      },
+      {
+        ask: r`Les vecteurs $\vec{u}$ et $\vec{w}$ sont-ils orthogonaux ?`,
+        steps: [r`$\vec{u}\cdot\vec{w}=2\times 3+(-1)\times 0+3\times(-2)=6+0-6$.`, r`$\vec{u}\cdot\vec{w}=0$ : ils sont orthogonaux.`],
+        check: { options: [r`Oui, leur produit scalaire est nul`, r`Non, leur produit scalaire vaut $12$`, r`Non, ils sont colinéaires`, r`Oui, car $\vec{w}$ a une coordonnée nulle`], correct: 0 },
+      },
+      {
+        ask: r`Dans le cube d’arête $3$, calcule $\overrightarrow{AB}\cdot\overrightarrow{AG}$.`,
+        steps: [r`$\overrightarrow{AG}=\overrightarrow{AB}+\overrightarrow{BC}+\overrightarrow{CG}$, et $\overrightarrow{BC}$, $\overrightarrow{CG}$ sont orthogonaux à $\overrightarrow{AB}$.`, r`$\overrightarrow{AB}\cdot\overrightarrow{AG}=AB^2+0+0=9$.`],
+        check: { options: [r`$9$`, r`$27$`, r`$0$`, r`$3\sqrt{3}$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${VE}_p07`]: {
+    id: `${VE}_p07_devoir`,
+    statement: r`Dans un repère orthonormé de l’espace, on considère les points $A(1 ; 2 ; -1)$, $B(3 ; 0 ; 0)$ et $C(2 ; 4 ; 1)$.`,
+    questions: [
+      {
+        ask: r`Calcule les coordonnées de $\overrightarrow{AB}$ et la distance $AB$.`,
+        steps: [r`$\overrightarrow{AB}=(3-1 ; 0-2 ; 0+1)=(2 ; -2 ; 1)$.`, r`$AB=\sqrt{4+4+1}=\sqrt{9}=3$.`],
+        check: { options: [r`$(2 ; -2 ; 1)$ ; $AB=3$`, r`$(2 ; -2 ; -1)$ ; $AB=3$`, r`$(2 ; 2 ; 1)$ ; $AB=9$`, r`$(4 ; 2 ; -1)$ ; $AB=\sqrt{21}$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la distance $AC$.`,
+        steps: [r`$\overrightarrow{AC}=(1 ; 2 ; 2)$.`, r`$AC=\sqrt{1+4+4}=3$.`],
+        check: { options: [r`$3$`, r`$\sqrt{5}$`, r`$9$`, r`$5$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\overrightarrow{AB}\cdot\overrightarrow{AC}$. Quelle est la nature du triangle $ABC$ ?`,
+        steps: [r`$\overrightarrow{AB}\cdot\overrightarrow{AC}=2\times 1+(-2)\times 2+1\times 2=0$ : angle droit en $A$.`, r`Avec $AB=AC=3$, le triangle est rectangle isocèle en $A$.`],
+        check: { options: [r`$0$ ; rectangle isocèle en $A$`, r`$0$ ; équilatéral`, r`$2$ ; isocèle en $A$`, r`$-2$ ; quelconque`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $BC$ de deux façons.`,
+        steps: [r`Pythagore : $BC^2=3^2+3^2=18$, donc $BC=3\sqrt{2}$.`, r`Contrôle : $\overrightarrow{BC}=(-1 ; 4 ; 1)$ et $1+16+1=18$.`],
+        check: { options: [r`$3\sqrt{2}$`, r`$6$`, r`$\sqrt{6}$`, r`$18$`], correct: 0 },
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // 1re C — Leçon 17 : Statistiques
+  // ===========================================================================
+  [`${ST}_p01`]: {
+    id: `${ST}_p01_devoir`,
+    statement: r`Une série statistique est regroupée en quatre classes : $[0 ; 10[$ d’effectif $8$, $[10 ; 30[$ d’effectif $24$, $[30 ; 40[$ d’effectif $18$ et $[40 ; 60[$ d’effectif $10$.`,
+    questions: [
+      {
+        ask: r`Donne l’amplitude et le centre de la classe $[10 ; 30[$.`,
+        steps: [r`Amplitude : $30-10=20$.`, r`Centre : $\dfrac{10+30}{2}=20$.`],
+        check: { options: [r`Amplitude $20$ ; centre $20$`, r`Amplitude $10$ ; centre $20$`, r`Amplitude $20$ ; centre $15$`, r`Amplitude $30$ ; centre $10$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la densité de la classe $[30 ; 40[$.`,
+        steps: [r`Densité $=\dfrac{\text{effectif}}{\text{amplitude}}=\dfrac{18}{10}$.`, r`$=1{,}8$.`],
+        check: { options: [r`$1{,}8$`, r`$18$`, r`$0{,}45$`, r`$0{,}9$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la densité des classes $[0 ; 10[$, $[10 ; 30[$ et $[40 ; 60[$.`,
+        steps: [r`$\dfrac{8}{10}=0{,}8$ ; $\dfrac{24}{20}=1{,}2$.`, r`$\dfrac{10}{20}=0{,}5$.`],
+        check: { options: [r`$0{,}8$ ; $1{,}2$ ; $0{,}5$`, r`$0{,}8$ ; $2{,}4$ ; $1$`, r`$8$ ; $24$ ; $10$`, r`$0{,}8$ ; $1{,}2$ ; $0{,}25$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle classe est la plus « concentrée » ? Est-ce celle de plus grand effectif ?`,
+        steps: [r`La plus grande densité est $1{,}8$, pour $[30 ; 40[$.`, r`Le plus grand effectif ($24$) est celui de $[10 ; 30[$ : avec des amplitudes différentes, on compare les densités.`],
+        check: { options: [r`$[30 ; 40[$ ; non`, r`$[10 ; 30[$ ; oui`, r`$[40 ; 60[$ ; non`, r`$[0 ; 10[$ ; oui`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${ST}_p02`]: {
+    id: `${ST}_p02_devoir`,
+    statement: r`Partie A : les notes de $40$ élèves sont regroupées en classes de même amplitude : $[0 ; 4[$ d’effectif $5$, $[4 ; 8[$ d’effectif $12$, $[8 ; 12[$ d’effectif $15$ et $[12 ; 16[$ d’effectif $8$. Partie B : une autre série a deux classes, $[0 ; 10[$ d’effectif $20$ et $[10 ; 15[$ d’effectif $15$.`,
+    questions: [
+      {
+        ask: r`Partie A : quelle est la classe modale ?`,
+        steps: [r`Les classes ont toutes l’amplitude $4$ : on compare directement les effectifs.`, r`L’effectif maximal est $15$ : la classe modale est $[8 ; 12[$.`],
+        check: { options: [r`$[8 ; 12[$`, r`$[4 ; 8[$`, r`$[12 ; 16[$`, r`$[0 ; 4[$`], correct: 0 },
+      },
+      {
+        ask: r`Partie A : calcule la somme des produits des effectifs par les centres.`,
+        steps: [r`Centres : $2$, $6$, $10$, $14$.`, r`$5\times 2+12\times 6+15\times 10+8\times 14=10+72+150+112=344$.`],
+        check: { options: [r`$344$`, r`$320$`, r`$360$`, r`$296$`], correct: 0 },
+      },
+      {
+        ask: r`Partie A : calcule la moyenne de la série.`,
+        steps: [r`$\bar{x}=\dfrac{344}{40}$.`, r`$\bar{x}=8{,}6$.`],
+        check: { options: [r`$8{,}6$`, r`$8{,}0$`, r`$86$`, r`$10$`], correct: 0 },
+      },
+      {
+        ask: r`Partie B : quelle est la classe modale ?`,
+        steps: [r`Densités : $\dfrac{20}{10}=2$ et $\dfrac{15}{5}=3$.`, r`La densité maximale est $3$ : la classe modale est $[10 ; 15[$, malgré son plus petit effectif.`],
+        check: { options: [r`$[10 ; 15[$`, r`$[0 ; 10[$`, r`Les deux`, r`Aucune`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${ST}_p03`]: {
+    id: `${ST}_p03_devoir`,
+    statement: r`Une série de $80$ valeurs est regroupée en classes : $[0 ; 5[$ d’effectif $10$, $[5 ; 10[$ d’effectif $22$, $[10 ; 15[$ d’effectif $28$ et $[15 ; 20[$ d’effectif $20$. On donne les résultats arrondis au centième.`,
+    questions: [
+      {
+        ask: r`Donne les effectifs cumulés croissants.`,
+        steps: [r`$10$, puis $10+22=32$, puis $32+28=60$.`, r`Puis $60+20=80$.`],
+        check: { options: [r`$10$ ; $32$ ; $60$ ; $80$`, r`$10$ ; $22$ ; $28$ ; $20$`, r`$10$ ; $32$ ; $50$ ; $80$`, r`$80$ ; $70$ ; $48$ ; $20$`], correct: 0 },
+      },
+      {
+        ask: r`Dans quelle classe se trouve la médiane ? Calcule-la par interpolation linéaire.`,
+        steps: [r`Rang $40$ : entre $32$ et $60$, donc dans $[10 ; 15[$.`, r`$Me=10+5\times\dfrac{40-32}{60-32}=10+\dfrac{40}{28}\approx 11{,}43$.`],
+        check: { options: [r`$[10 ; 15[$ ; environ $11{,}43$`, r`$[5 ; 10[$ ; environ $8{,}64$`, r`$[10 ; 15[$ ; environ $12{,}5$`, r`$[10 ; 15[$ ; environ $11{,}67$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule le premier quartile.`,
+        steps: [r`Rang $20$ : entre $10$ et $32$, donc dans $[5 ; 10[$.`, r`$Q_1=5+5\times\dfrac{20-10}{32-10}=5+\dfrac{50}{22}\approx 7{,}27$.`],
+        check: { options: [r`Environ $7{,}27$`, r`Environ $5{,}45$`, r`$10$`, r`Environ $7{,}5$`], correct: 0 },
+      },
+      {
+        ask: r`Détermine le troisième quartile.`,
+        steps: [r`Rang $60$ : c’est exactement l’effectif cumulé atteint à la fin de $[10 ; 15[$.`, r`$Q_3=15$.`],
+        check: { options: [r`$15$`, r`$17{,}5$`, r`$12{,}5$`, r`$16$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${ST}_p04`]: {
+    id: `${ST}_p04_devoir`,
+    statement: r`Une série est donnée en fréquences : $[0 ; 2[$ de fréquence $0{,}10$, $[2 ; 6[$ de fréquence $0{,}40$, $[6 ; 8[$ de fréquence $0{,}30$ et $[8 ; 12[$ de fréquence $0{,}20$. On veut construire son histogramme des fréquences.`,
+    questions: [
+      {
+        ask: r`Quelle est la hauteur du rectangle de la classe $[2 ; 6[$ ?`,
+        steps: [r`La hauteur est la densité : fréquence divisée par l’amplitude.`, r`$\dfrac{0{,}40}{4}=0{,}10$.`],
+        check: { options: [r`$0{,}10$`, r`$0{,}40$`, r`$1{,}6$`, r`$0{,}20$`], correct: 0 },
+      },
+      {
+        ask: r`Quel rectangle est le plus haut ? Est-ce la classe de plus grande fréquence ?`,
+        steps: [r`Densités : $0{,}05$ ; $0{,}10$ ; $0{,}15$ ; $0{,}05$.`, r`Le plus haut est celui de $[6 ; 8[$ ; la plus grande fréquence est celle de $[2 ; 6[$ : non.`],
+        check: { options: [r`$[6 ; 8[$ ; non`, r`$[2 ; 6[$ ; oui`, r`$[8 ; 12[$ ; non`, r`$[6 ; 8[$ ; oui`], correct: 0 },
+      },
+      {
+        ask: r`Quel point du polygone des fréquences correspond à la classe $[6 ; 8[$ ?`,
+        steps: [r`On prend le milieu du côté supérieur du rectangle.`, r`Abscisse : le centre $7$ ; ordonnée : la hauteur $0{,}15$ ; point $(7 ; 0{,}15)$.`],
+        check: { options: [r`$(7 ; 0{,}15)$`, r`$(7 ; 0{,}30)$`, r`$(6 ; 0{,}15)$`, r`$(8 ; 0{,}30)$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule les fréquences cumulées croissantes et lis la médiane sur la courbe cumulative.`,
+        steps: [r`$0{,}10$ ; $0{,}50$ ; $0{,}80$ ; $1$.`, r`La courbe passe par $(6 ; 0{,}5)$ : la médiane vaut $6$.`],
+        check: { options: [r`La médiane vaut $6$`, r`La médiane vaut $4$`, r`La médiane vaut $7$`, r`La médiane vaut $0{,}5$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${ST}_p05`]: {
+    id: `${ST}_p05_devoir`,
+    statement: r`Le temps de trajet de $20$ élèves, en minutes, est regroupé en classes : $[0 ; 10[$ d’effectif $4$, $[10 ; 20[$ d’effectif $10$ et $[20 ; 30[$ d’effectif $6$.`,
+    questions: [
+      {
+        ask: r`Calcule le temps moyen $\bar{x}$.`,
+        steps: [r`Centres $5$, $15$, $25$ : $4\times 5+10\times 15+6\times 25=20+150+150=320$.`, r`$\bar{x}=\dfrac{320}{20}=16$ minutes.`],
+        check: { options: [r`$16$ minutes`, r`$15$ minutes`, r`$320$ minutes`, r`$18$ minutes`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $\dfrac{1}{20}\sum n_i c_i^2$, la moyenne des carrés des centres.`,
+        steps: [r`$4\times 25+10\times 225+6\times 625=100+2\ 250+3\ 750=6\ 100$.`, r`$\dfrac{6\ 100}{20}=305$.`],
+        check: { options: [r`$305$`, r`$6\ 100$`, r`$256$`, r`$275$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la variance $V$.`,
+        steps: [r`$V=\dfrac{1}{20}\sum n_i c_i^2-\bar{x}^2=305-16^2$.`, r`$V=305-256=49$.`],
+        check: { options: [r`$49$`, r`$289$`, r`$305$`, r`$7$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule l’écart type $\sigma$.`,
+        steps: [r`$\sigma=\sqrt{V}=\sqrt{49}$.`, r`$\sigma=7$ minutes.`],
+        check: { options: [r`$7$ minutes`, r`$49$ minutes`, r`$24{,}5$ minutes`, r`$4$ minutes`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${ST}_p06`]: {
+    id: `${ST}_p06_devoir`,
+    statement: r`Une série de $20$ valeurs est regroupée en classes : $[0 ; 10[$ d’effectif $6$, $[10 ; 20[$ d’effectif $8$ et $[20 ; 30[$ d’effectif $6$.`,
+    questions: [
+      {
+        ask: r`Calcule la moyenne de la série.`,
+        steps: [r`$6\times 5+8\times 15+6\times 25=30+120+150=300$.`, r`$\bar{x}=\dfrac{300}{20}=15$.`],
+        check: { options: [r`$15$`, r`$10$`, r`$16$`, r`$300$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule l’écart absolu moyen $e_m$.`,
+        steps: [r`Écarts absolus des centres à $15$ : $10$, $0$, $10$ ; $\sum n_i|c_i-\bar{x}|=60+0+60=120$.`, r`$e_m=\dfrac{120}{20}=6$.`],
+        check: { options: [r`$6$`, r`$10$`, r`$0$`, r`$120$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule le premier quartile $Q_1$ et le troisième quartile $Q_3$ par interpolation linéaire.`,
+        steps: [r`Cumulés : $6$, $14$, $20$. Rang $5$ dans $[0 ; 10[$ : $Q_1=10\times\dfrac{5}{6}=\dfrac{25}{3}\approx 8{,}33$.`, r`Rang $15$ dans $[20 ; 30[$ : $Q_3=20+10\times\dfrac{15-14}{6}=\dfrac{65}{3}\approx 21{,}67$.`],
+        check: { options: [r`$Q_1\approx 8{,}33$ ; $Q_3\approx 21{,}67$`, r`$Q_1=5$ ; $Q_3=25$`, r`$Q_1\approx 8{,}33$ ; $Q_3=20$`, r`$Q_1=10$ ; $Q_3=20$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule l’écart interquartile et interprète-le.`,
+        steps: [r`$Q_3-Q_1=\dfrac{65}{3}-\dfrac{25}{3}=\dfrac{40}{3}\approx 13{,}33$.`, r`La moitié centrale des valeurs est comprise dans un intervalle de largeur environ $13{,}33$.`],
+        check: { options: [r`Environ $13{,}33$ ; largeur de la moitié centrale`, r`$30$ ; étendue de la série`, r`$6$ ; distance moyenne à la moyenne`, r`Environ $13{,}33$ ; moyenne de la série`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${ST}_p07`]: {
+    id: `${ST}_p07_devoir`,
+    statement: r`Une coopérative remplit des sacs de $25$ kg. Une machine est retenue si trois conditions sont réunies : moyenne entre $24{,}8$ et $25{,}2$ kg, écart type inférieur à $0{,}5$ kg, et au moins $85$ % des sacs dans l’intervalle $[24{,}7 ; 25{,}3]$. La machine A a une moyenne de $24{,}96$ kg, un écart type de $0{,}31$ kg et $88$ % de sacs dans l’intervalle. Pour la machine B, $50$ sacs donnent : $[24{,}5 ; 24{,}7[$ : $5$ sacs ; $[24{,}7 ; 24{,}9[$ : $10$ ; $[24{,}9 ; 25{,}1[$ : $20$ ; $[25{,}1 ; 25{,}3[$ : $10$ ; $[25{,}3 ; 25{,}5[$ : $5$.`,
+    questions: [
+      {
+        ask: r`Calcule la moyenne de la machine B.`,
+        steps: [r`Centres : $24{,}6$ ; $24{,}8$ ; $25$ ; $25{,}2$ ; $25{,}4$, d’effectifs symétriques $5$, $10$, $20$, $10$, $5$.`, r`$\dfrac{5\times 24{,}6+10\times 24{,}8+20\times 25+10\times 25{,}2+5\times 25{,}4}{50}=\dfrac{1\ 250}{50}=25$ kg.`],
+        check: { options: [r`$25$ kg`, r`$24{,}9$ kg`, r`$25{,}1$ kg`, r`$24{,}96$ kg`], correct: 0 },
+      },
+      {
+        ask: r`Calcule l’écart type de la machine B.`,
+        steps: [r`Écarts à $25$ : $\pm 0{,}4$ et $\pm 0{,}2$ ; $\sum n_i(c_i-25)^2=2\times 5\times 0{,}16+2\times 10\times 0{,}04=1{,}6+0{,}8=2{,}4$.`, r`$V=\dfrac{2{,}4}{50}=0{,}048$ et $\sigma=\sqrt{0{,}048}\approx 0{,}22$ kg.`],
+        check: { options: [r`Environ $0{,}22$ kg`, r`Environ $0{,}048$ kg`, r`Environ $0{,}49$ kg`, r`$2{,}4$ kg`], correct: 0 },
+      },
+      {
+        ask: r`Quelle proportion des sacs de B est dans l’intervalle $[24{,}7 ; 25{,}3]$ ?`,
+        steps: [r`Les bornes coïncident avec des bornes de classes : on prend les classes de $24{,}7$ à $25{,}3$.`, r`$10+20+10=40$ sacs sur $50$, soit $80$ %.`],
+        check: { options: [r`$80$ %`, r`$90$ %`, r`$40$ %`, r`$100$ %`], correct: 0 },
+      },
+      {
+        ask: r`Quelle machine faut-il retenir ?`,
+        steps: [r`B : moyenne et écart type conformes, mais $80$ % $<85$ % : B n’est pas retenue.`, r`A : $24{,}96$ est dans l’intervalle, $0{,}31<0{,}5$ et $88$ % $\geq 85$ % : on retient A.`],
+        check: { options: [r`La machine A`, r`La machine B`, r`Les deux`, r`Aucune`], correct: 0 },
+      },
+    ],
+  },
+
+  // 1re D : fichier séparé (premiere_d_maths.ts), même paquet.
+  ...DEVOIRS_1D,
 };
