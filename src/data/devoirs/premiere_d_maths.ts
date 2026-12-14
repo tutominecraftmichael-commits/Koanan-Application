@@ -18,6 +18,11 @@ const D9 = 'premiere_d_maths_numerique_l09_etude_representation_fonction';
 const D10 = 'premiere_d_maths_geometrie_l10_angles_orientes';
 const D11 = 'premiere_d_maths_numerique_l11_systemes_equations_lineaires';
 const D12 = 'premiere_d_maths_numerique_l12_suites_numeriques';
+const D13 = 'premiere_d_maths_geometrie_l13_orthogonalite_espace';
+const D15 = 'premiere_d_maths_numerique_l15_statistiques';
+
+/** Le cube décrit en mots (aucune figure affichée). */
+const CUBE = 'Dans le cube $ABCDEFGH$, la face $ABCD$ est en bas, la face $EFGH$ en haut, et les arêtes verticales sont $[AE]$, $[BF]$, $[CG]$ et $[DH]$.';
 /** Texte brut : les « \ » du LaTeX s'écrivent une seule fois. */
 const r = String.raw;
 
@@ -2295,6 +2300,363 @@ export const DEVOIRS_1D: Record<string, DevoirExercise> = {
         ask: r`Combien d’objets l’atelier produit-il deux ans après la première année ?`,
         steps: [r`Une hausse de $5\,\%$ multiplie par $1{,}05$ : raison $1{,}05$.`, r`$20\ 000\times 1{,}05^2=20\ 000\times 1{,}1025=22\ 050$.`],
         check: { options: [r`$22\ 050$`, r`$22\ 000$`, r`$21\ 000$`, r`$24\ 000$`], correct: 0 },
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // 1re D — Leçon 13 : Orthogonalité dans l’espace
+  // ===========================================================================
+  [`${D13}_p01`]: {
+    id: `${D13}_p01_devoir`,
+    statement: `${CUBE} On étudie des droites orthogonales de ce cube.`,
+    questions: [
+      {
+        ask: r`Pourquoi les droites $(BF)$ et $(DC)$ sont-elles orthogonales ?`,
+        steps: [r`$(CG)$ est parallèle à $(BF)$, et $(CG)$ est perpendiculaire à $(DC)$ dans la face carrée $CDHG$.`, r`La définition s’applique avec les droites auxiliaires $(CG)$ et $(DC)$.`],
+        check: { options: [r`$(CG)$ est parallèle à $(BF)$ et perpendiculaire à $(DC)$`, r`$(BF)$ et $(DC)$ sont sécantes en $C$`, r`$(BF)$ et $(DC)$ sont parallèles`, r`$(AB)$ est parallèle à $(BF)$`], correct: 0 },
+      },
+      {
+        ask: r`Les droites $(BF)$ et $(DC)$ sont-elles perpendiculaires ?`,
+        steps: [r`Perpendiculaires veut dire orthogonales ET sécantes.`, r`$(BF)$ et $(DC)$ ne se coupent pas : elles sont orthogonales, pas perpendiculaires.`],
+        check: { options: [r`Non, elles ne sont pas sécantes`, r`Oui, car elles sont orthogonales`, r`Oui, elles se coupent en $C$`, r`Non, elles sont parallèles`], correct: 0 },
+      },
+      {
+        ask: r`$(AB)$ est orthogonale à $(DH)$, et $(CG)$ est parallèle à $(DH)$. Que dire de $(AB)$ et $(CG)$ ?`,
+        steps: [r`Toute droite parallèle à l’une de deux droites orthogonales est orthogonale à l’autre.`, r`$(CG)$ est orthogonale à $(AB)$.`],
+        check: { options: [r`Elles sont orthogonales`, r`Elles sont parallèles`, r`Elles sont sécantes`, r`On ne peut rien dire`], correct: 0 },
+      },
+      {
+        ask: r`$(AB)$ et $(AD)$ sont toutes deux orthogonales à $(AE)$. Sont-elles parallèles ?`,
+        steps: [r`Dans l’espace, deux droites orthogonales à une même troisième ne sont pas forcément parallèles.`, r`Ici, $(AB)$ et $(AD)$ se coupent en $A$ : elles ne sont pas parallèles.`],
+        check: { options: [r`Non, elles sont sécantes en $A$`, r`Oui, comme dans le plan`, r`Oui, car elles sont orthogonales à $(AE)$`, r`Non, elles sont confondues`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D13}_p02`]: {
+    id: `${D13}_p02_devoir`,
+    statement: `${CUBE} On étudie des droites perpendiculaires à des plans de ce cube.`,
+    questions: [
+      {
+        ask: r`À quelles deux droites sécantes du plan $(ABC)$ la droite $(CG)$ est-elle orthogonale ?`,
+        steps: [r`Les faces $BCGF$ et $CDHG$ sont des carrés : $(CG)\perp(CB)$ et $(CG)\perp(CD)$.`, r`$(CB)$ et $(CD)$ sont sécantes en $C$ et incluses dans $(ABC)$ : $(CG)\perp(ABC)$.`],
+        check: { options: [r`$(CB)$ et $(CD)$`, r`$(CB)$ et $(AD)$`, r`$(AB)$ et $(DC)$`, r`$(GH)$ et $(GF)$`], correct: 0 },
+      },
+      {
+        ask: r`Que dire des droites $(CG)$ et $(BD)$ ?`,
+        steps: [r`$(CG)$ est perpendiculaire au plan $(ABC)$, qui contient $(BD)$.`, r`Une droite perpendiculaire à un plan est orthogonale à toute droite de ce plan : $(CG)$ et $(BD)$ sont orthogonales.`],
+        check: { options: [r`Elles sont orthogonales`, r`Elles sont parallèles`, r`Elles sont sécantes en $B$`, r`On ne peut rien dire`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est l’unique droite passant par $F$ et perpendiculaire au plan $(ABC)$ ?`,
+        steps: [r`$(BF)$ est orthogonale à $(BA)$ et à $(BC)$, sécantes en $B$ dans $(ABC)$.`, r`Par un point, il passe une seule perpendiculaire à un plan : c’est $(FB)$.`],
+        check: { options: [r`$(FB)$`, r`$(FA)$`, r`$(FC)$`, r`$(FG)$`], correct: 0 },
+      },
+      {
+        ask: r`Quel est l’unique plan passant par $E$ et perpendiculaire à la droite $(EF)$ ?`,
+        steps: [r`$(EF)$ est orthogonale à $(EH)$ et à $(EA)$, sécantes en $E$.`, r`Le plan $(EHA)$, c’est-à-dire la face $ADHE$, est perpendiculaire à $(EF)$.`],
+        check: { options: [r`Le plan $(EHA)$`, r`Le plan $(EFG)$`, r`Le plan $(EFB)$`, r`Le plan $(ABC)$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D13}_p03`]: {
+    id: `${D13}_p03_devoir`,
+    statement: `${CUBE} On sait que $(CG)$ est perpendiculaire au plan $(ABC)$ et que les plans $(ABC)$ et $(EFG)$ sont parallèles.`,
+    questions: [
+      {
+        ask: r`$(BF)$ est parallèle à $(CG)$. Que dire de $(BF)$ et du plan $(ABC)$ ?`,
+        steps: [r`Si deux droites sont parallèles et que l’une est perpendiculaire à un plan, l’autre l’est aussi.`, r`$(BF)$ est perpendiculaire au plan $(ABC)$.`],
+        check: { options: [r`$(BF)$ est perpendiculaire à $(ABC)$`, r`$(BF)$ est parallèle à $(ABC)$`, r`$(BF)$ est incluse dans $(ABC)$`, r`On ne peut rien dire`], correct: 0 },
+      },
+      {
+        ask: r`$(AE)$ et $(CG)$ sont toutes deux perpendiculaires au plan $(EFG)$. Que peut-on en conclure ?`,
+        steps: [r`Deux droites perpendiculaires à un même plan sont parallèles.`, r`$(AE)$ et $(CG)$ sont parallèles.`],
+        check: { options: [r`$(AE)$ et $(CG)$ sont parallèles`, r`$(AE)$ et $(CG)$ sont perpendiculaires`, r`$(AE)$ et $(CG)$ sont sécantes`, r`$(AE)$ et $(CG)$ sont orthogonales`], correct: 0 },
+      },
+      {
+        ask: r`$(DH)$ est perpendiculaire au plan $(ABC)$. Que dire de $(DH)$ et du plan $(EFG)$ ?`,
+        steps: [r`Les plans $(ABC)$ et $(EFG)$ sont parallèles.`, r`Toute droite perpendiculaire à l’un est perpendiculaire à l’autre : $(DH)\perp(EFG)$.`],
+        check: { options: [r`$(DH)$ est perpendiculaire à $(EFG)$`, r`$(DH)$ est parallèle à $(EFG)$`, r`$(DH)$ est incluse dans $(EFG)$`, r`On ne peut rien dire`], correct: 0 },
+      },
+      {
+        ask: r`Les plans $(ABC)$ et $(EFG)$ sont tous deux perpendiculaires à la droite $(AE)$. Que peut-on en conclure ?`,
+        steps: [r`Deux plans perpendiculaires à une même droite sont parallèles.`, r`Les plans $(ABC)$ et $(EFG)$ sont parallèles (ce qu’on savait déjà).`],
+        check: { options: [r`Ils sont parallèles`, r`Ils sont perpendiculaires`, r`Ils sont sécants selon $(AE)$`, r`On ne peut rien dire`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D13}_p04`]: {
+    id: `${D13}_p04_devoir`,
+    statement: `${CUBE} On sait que $(CG)$ et $(BF)$ sont perpendiculaires au plan $(ABC)$, et que $(DH)$ est parallèle à $(CG)$.`,
+    questions: [
+      {
+        ask: r`Quelle droite permet de montrer que les plans $(BCG)$ et $(ABC)$ sont perpendiculaires ?`,
+        steps: [r`Deux plans sont perpendiculaires si l’un contient une droite orthogonale à l’autre.`, r`$(CG)$ est incluse dans $(BCG)$ et perpendiculaire à $(ABC)$.`],
+        check: { options: [r`$(CG)$`, r`$(BC)$`, r`$(AB)$`, r`$(EH)$`], correct: 0 },
+      },
+      {
+        ask: r`Les plans $(ABC)$ et $(BCG)$ sont perpendiculaires, et $(DH)$ est perpendiculaire à $(ABC)$. Que dire de $(DH)$ et du plan $(BCG)$ ?`,
+        steps: [r`Si deux plans sont perpendiculaires, toute droite perpendiculaire à l’un est parallèle à l’autre.`, r`$(DH)$ est parallèle au plan $(BCG)$ (elle est parallèle à $(CG)$).`],
+        check: { options: [r`$(DH)$ est parallèle au plan $(BCG)$`, r`$(DH)$ est perpendiculaire au plan $(BCG)$`, r`$(DH)$ coupe le plan $(BCG)$ en $C$`, r`On ne peut rien dire`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est la droite d’intersection des plans $(ABF)$ et $(BCG)$ ?`,
+        steps: [r`Les points $B$ et $F$ appartiennent aux deux plans.`, r`L’intersection est la droite $(BF)$.`],
+        check: { options: [r`$(BF)$`, r`$(BC)$`, r`$(AB)$`, r`$(CG)$`], correct: 0 },
+      },
+      {
+        ask: r`Le plan $(ABC)$ est perpendiculaire à $(BF)$. Que dire de $(ABC)$ et des plans $(ABF)$ et $(BCG)$ ?`,
+        steps: [r`Un plan est perpendiculaire à deux plans sécants si et seulement s’il est perpendiculaire à leur droite d’intersection.`, r`$(BF)$ est cette intersection : $(ABC)$ est perpendiculaire aux deux plans.`],
+        check: { options: [r`Il est perpendiculaire aux deux`, r`Il est parallèle aux deux`, r`Il est perpendiculaire à $(ABF)$ seulement`, r`On ne peut rien dire`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D13}_p05`]: {
+    id: `${D13}_p05_devoir`,
+    statement: `${CUBE} L’arête du cube mesure $4$ cm. On note $p$ la projection orthogonale sur le plan $(ABC)$.`,
+    questions: [
+      {
+        ask: r`Quelle est l’image $p(G)$ du point $G$ ?`,
+        steps: [r`La perpendiculaire au plan $(ABC)$ passant par $G$ est $(GC)$.`, r`Elle coupe le plan en $C$ : $p(G)=C$.`],
+        check: { options: [r`$C$`, r`$B$`, r`$D$`, r`$G$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est l’image $p(A)$ du point $A$ ?`,
+        steps: [r`$A$ appartient déjà au plan $(ABC)$.`, r`Un point du plan est son propre projeté : $p(A)=A$.`],
+        check: { options: [r`$A$`, r`$E$`, r`$B$`, r`$D$`], correct: 0 },
+      },
+      {
+        ask: r`Quel est le projeté orthogonal de $G$ sur la droite $(AB)$ ?`,
+        steps: [r`Le plan $(BCG)$ passe par $G$ et est perpendiculaire à $(AB)$, car $(AB)\perp(BC)$ et $(AB)\perp(BF)$.`, r`Ce plan coupe $(AB)$ en $B$ : le projeté est $B$.`],
+        check: { options: [r`$B$`, r`$A$`, r`$C$`, r`Le milieu de $[AB]$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est la distance du point $G$ à la droite $(AB)$ ?`,
+        steps: [r`C’est la distance $GB$, diagonale de la face carrée $BCGF$.`, r`$GB=\sqrt{4^2+4^2}=4\sqrt{2}$ cm.`],
+        check: { options: [r`$4\sqrt{2}$ cm`, r`$4$ cm`, r`$4\sqrt{3}$ cm`, r`$8$ cm`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D13}_p06`]: {
+    id: `${D13}_p06_devoir`,
+    statement: `${CUBE} $I$ est le centre du carré $EFGH$ et $J$ le centre du carré $ABCD$. On projette orthogonalement sur le plan $(ABC)$, puis sur le plan $(ABF)$.`,
+    questions: [
+      {
+        ask: r`Quelle est l’image de la droite $(CG)$ par la projection sur $(ABC)$ ?`,
+        steps: [r`$(CG)$ est perpendiculaire au plan $(ABC)$.`, r`Son image est un singleton : le point $C$.`],
+        check: { options: [r`Le point $C$`, r`La droite $(BC)$`, r`Le segment $[CG]$`, r`La droite $(CG)$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est l’image du segment $[EG]$ par la projection sur $(ABC)$ ?`,
+        steps: [r`$E$ se projette en $A$ et $G$ en $C$.`, r`$(EG)$ n’est pas perpendiculaire au plan : l’image est le segment $[AC]$.`],
+        check: { options: [r`Le segment $[AC]$`, r`Le segment $[BD]$`, r`Le point $J$`, r`Le segment $[EG]$`], correct: 0 },
+      },
+      {
+        ask: r`Quel est le projeté de $I$ sur le plan $(ABC)$ ?`,
+        steps: [r`$I$ est le milieu de $[EG]$, dont l’image est $[AC]$.`, r`La projection conserve le milieu : le projeté est le milieu de $[AC]$, c’est-à-dire $J$.`],
+        check: { options: [r`Le point $J$`, r`Le point $A$`, r`Le point $C$`, r`Le point $I$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est l’image du segment $[DG]$ par la projection orthogonale sur le plan $(ABF)$ ?`,
+        steps: [r`$(DA)$ et $(GF)$ sont perpendiculaires au plan $(ABF)$ : $D$ se projette en $A$ et $G$ en $F$.`, r`L’image est le segment $[AF]$.`],
+        check: { options: [r`Le segment $[AF]$`, r`Le segment $[BE]$`, r`Le segment $[DG]$`, r`Le point $A$`], correct: 0 },
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // 1re D — Leçon 15 : Statistiques
+  // ===========================================================================
+  [`${D15}_p01`]: {
+    id: `${D15}_p01_devoir`,
+    statement: r`Une série est regroupée en classes. Voici chaque classe avec son effectif : $[0 ; 10[$ : $8$ ; $[10 ; 15[$ : $12$ ; $[15 ; 20[$ : $15$ ; $[20 ; 40[$ : $20$.`,
+    questions: [
+      {
+        ask: r`Quel est l’effectif total $N$ ?`,
+        steps: [r`On additionne les effectifs.`, r`$N=8+12+15+20=55$.`],
+        check: { options: [r`$55$`, r`$40$`, r`$4$`, r`$50$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est l’amplitude de la classe $[20 ; 40[$ ?`,
+        steps: [r`Amplitude = borne supérieure − borne inférieure.`, r`$40-20=20$.`],
+        check: { options: [r`$20$`, r`$30$`, r`$40$`, r`$60$`], correct: 0 },
+      },
+      {
+        ask: r`Quel est le centre de la classe $[10 ; 15[$ ?`,
+        steps: [r`Centre = moyenne des deux bornes.`, r`$\dfrac{10+15}{2}=12{,}5$.`],
+        check: { options: [r`$12{,}5$`, r`$5$`, r`$12$`, r`$25$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est la densité de la classe $[20 ; 40[$ ?`,
+        steps: [r`Densité = effectif ÷ amplitude.`, r`$\dfrac{20}{20}=1$ (alors que $[15 ; 20[$ a une densité de $3$).`],
+        check: { options: [r`$1$`, r`$20$`, r`$0{,}5$`, r`$400$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D15}_p02`]: {
+    id: `${D15}_p02_devoir`,
+    statement: r`Une série est regroupée en classes. Voici chaque classe avec son effectif : $[0 ; 4[$ : $6$ ; $[4 ; 6[$ : $10$ ; $[6 ; 10[$ : $12$ ; $[10 ; 20[$ : $12$. L’effectif total est $40$.`,
+    questions: [
+      {
+        ask: r`Calcule la densité de la classe $[4 ; 6[$.`,
+        steps: [r`Amplitude $6-4=2$.`, r`Densité $\dfrac{10}{2}=5$.`],
+        check: { options: [r`$5$`, r`$10$`, r`$2$`, r`$2{,}5$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est la classe modale ?`,
+        steps: [r`Densités : $\dfrac{6}{4}=1{,}5$ ; $5$ ; $\dfrac{12}{4}=3$ ; $\dfrac{12}{10}=1{,}2$.`, r`La densité maximale est $5$ : classe modale $[4 ; 6[$, même si son effectif n’est pas le plus grand.`],
+        check: { options: [r`$[4 ; 6[$`, r`$[6 ; 10[$`, r`$[10 ; 20[$`, r`$[0 ; 4[$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la somme des produits $n_i c_i$ (effectif × centre).`,
+        steps: [r`Centres : $2$, $5$, $8$, $15$. Produits : $12$, $50$, $96$, $180$.`, r`Somme : $12+50+96+180=338$.`],
+        check: { options: [r`$338$`, r`$300$`, r`$298$`, r`$378$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la moyenne de la série.`,
+        steps: [r`Moyenne $=\dfrac{338}{40}$.`, r`Moyenne $=8{,}45$.`],
+        check: { options: [r`$8{,}45$`, r`$7{,}5$`, r`$10$`, r`$84{,}5$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D15}_p03`]: {
+    id: `${D15}_p03_devoir`,
+    statement: r`Une série continue est regroupée en classes. Voici chaque classe avec son effectif : $[0 ; 5[$ : $10$ ; $[5 ; 10[$ : $20$ ; $[10 ; 20[$ : $40$ ; $[20 ; 30[$ : $10$.`,
+    questions: [
+      {
+        ask: r`À quelle ordonnée lit-on la médiane sur la courbe cumulative des effectifs ?`,
+        steps: [r`Effectif total : $10+20+40+10=80$.`, r`On lit la médiane à la moitié : $40$.`],
+        check: { options: [r`$40$`, r`$80$`, r`$20$`, r`$50$`], correct: 0 },
+      },
+      {
+        ask: r`Quels sont les effectifs cumulés croissants ?`,
+        steps: [r`On additionne pas à pas : $10$, $10+20=30$, $30+40=70$, $70+10=80$.`, r`Effectifs cumulés : $10$ ; $30$ ; $70$ ; $80$.`],
+        check: { options: [r`$10$ ; $30$ ; $70$ ; $80$`, r`$10$ ; $20$ ; $40$ ; $10$`, r`$80$ ; $70$ ; $50$ ; $10$`, r`$10$ ; $30$ ; $60$ ; $80$`], correct: 0 },
+      },
+      {
+        ask: r`À quelle classe appartient la médiane ?`,
+        steps: [r`Le rang $40$ est entre le $30$e et le $70$e rang.`, r`La médiane est dans la classe $[10 ; 20[$.`],
+        check: { options: [r`$[10 ; 20[$`, r`$[5 ; 10[$`, r`$[20 ; 30[$`, r`$[0 ; 5[$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la médiane par interpolation linéaire.`,
+        steps: [r`$M=10+\dfrac{40-30}{70-30}\times(20-10)=10+\dfrac{10}{40}\times 10$.`, r`$M=12{,}5$.`],
+        check: { options: [r`$12{,}5$`, r`$15$`, r`$10{,}25$`, r`$13{,}75$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D15}_p04`]: {
+    id: `${D15}_p04_devoir`,
+    statement: r`Une série continue est regroupée en classes. Voici chaque classe avec son effectif : $[0 ; 4[$ : $20$ ; $[4 ; 8[$ : $40$ ; $[8 ; 12[$ : $80$ ; $[12 ; 20[$ : $20$. Les effectifs cumulés croissants sont $20$ ; $60$ ; $140$ ; $160$.`,
+    questions: [
+      {
+        ask: r`Quels rangs correspondent au premier et au troisième quartile ?`,
+        steps: [r`Effectif total $160$ : un quart vaut $40$, trois quarts valent $120$.`, r`$Q_1$ au rang $40$, $Q_3$ au rang $120$.`],
+        check: { options: [r`$40$ et $120$`, r`$120$ et $40$`, r`$25$ et $75$`, r`$40$ et $80$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $Q_1$ par interpolation linéaire.`,
+        steps: [r`Le rang $40$ est entre $20$ et $60$ : classe $[4 ; 8[$.`, r`$Q_1=4+\dfrac{40-20}{60-20}\times 4=4+2=6$.`],
+        check: { options: [r`$6$`, r`$5$`, r`$4$`, r`$7$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule $Q_3$ par interpolation linéaire.`,
+        steps: [r`Le rang $120$ est entre $60$ et $140$ : classe $[8 ; 12[$.`, r`$Q_3=8+\dfrac{120-60}{140-60}\times 4=8+3=11$.`],
+        check: { options: [r`$11$`, r`$12$`, r`$10$`, r`$9$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule l’écart interquartile.`,
+        steps: [r`Écart interquartile $=Q_3-Q_1$.`, r`$11-6=5$ : la moitié centrale des valeurs est entre $6$ et $11$.`],
+        check: { options: [r`$5$`, r`$20$`, r`$17$`, r`$8{,}5$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D15}_p05`]: {
+    id: `${D15}_p05_devoir`,
+    statement: r`Une série est regroupée en classes. Voici chaque classe avec sa fréquence : $[0 ; 2[$ : $0{,}2$ ; $[2 ; 3[$ : $0{,}3$ ; $[3 ; 6[$ : $0{,}3$ ; $[6 ; 8[$ : $0{,}2$. On veut tracer l’histogramme et la courbe cumulative.`,
+    questions: [
+      {
+        ask: r`À quoi les hauteurs des rectangles de l’histogramme sont-elles proportionnelles ?`,
+        steps: [r`Les largeurs suivent les amplitudes, les aires suivent les fréquences.`, r`Les hauteurs sont donc proportionnelles aux densités.`],
+        check: { options: [r`Aux densités des classes`, r`Aux fréquences des classes`, r`Aux amplitudes des classes`, r`Aux centres des classes`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est la densité de fréquence de la classe $[2 ; 3[$ ?`,
+        steps: [r`Amplitude $3-2=1$.`, r`Densité $\dfrac{0{,}3}{1}=0{,}3$ (contre $\dfrac{0{,}3}{3}=0{,}1$ pour $[3 ; 6[$).`],
+        check: { options: [r`$0{,}3$`, r`$0{,}1$`, r`$3$`, r`$0{,}15$`], correct: 0 },
+      },
+      {
+        ask: r`Quelles sont les fréquences cumulées croissantes ?`,
+        steps: [r`On additionne pas à pas : $0{,}2$ ; $0{,}5$ ; $0{,}8$ ; $1$.`, r`La courbe cumulative croissante finit à $1$.`],
+        check: { options: [r`$0{,}2$ ; $0{,}5$ ; $0{,}8$ ; $1$`, r`$0{,}2$ ; $0{,}3$ ; $0{,}3$ ; $0{,}2$`, r`$1$ ; $0{,}8$ ; $0{,}5$ ; $0{,}2$`, r`$0{,}2$ ; $0{,}5$ ; $0{,}6$ ; $0{,}8$`], correct: 0 },
+      },
+      {
+        ask: r`Quelle est la médiane de cette série ?`,
+        steps: [r`La fréquence cumulée vaut exactement $0{,}5$ à la borne $3$.`, r`La médiane est $3$.`],
+        check: { options: [r`$3$`, r`$4{,}5$`, r`$2{,}5$`, r`$4$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D15}_p06`]: {
+    id: `${D15}_p06_devoir`,
+    statement: r`Une série est regroupée en classes. Voici chaque classe avec son effectif : $[0 ; 4[$ : $5$ ; $[4 ; 8[$ : $10$ ; $[8 ; 12[$ : $5$. L’effectif total est $20$.`,
+    questions: [
+      {
+        ask: r`Calcule la moyenne.`,
+        steps: [r`Centres : $2$, $6$, $10$. Produits : $10$, $60$, $50$.`, r`Moyenne $=\dfrac{120}{20}=6$.`],
+        check: { options: [r`$6$`, r`$5$`, r`$40$`, r`$6{,}5$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la somme des produits $n_i c_i^2$.`,
+        steps: [r`$5\times 4=20$ ; $10\times 36=360$ ; $5\times 100=500$.`, r`Somme : $880$.`],
+        check: { options: [r`$880$`, r`$140$`, r`$720$`, r`$1\ 760$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule la variance.`,
+        steps: [r`$V=\dfrac{880}{20}-6^2=44-36$.`, r`$V=8$.`],
+        check: { options: [r`$8$`, r`$44$`, r`$38$`, r`$2{,}83$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule l’écart type.`,
+        steps: [r`$\sigma=\sqrt{V}=\sqrt{8}$.`, r`$\sigma=2\sqrt{2}\approx 2{,}83$.`],
+        check: { options: [r`$2\sqrt{2}\approx 2{,}83$`, r`$4$`, r`$64$`, r`$8$`], correct: 0 },
+      },
+    ],
+  },
+
+  [`${D15}_p07`]: {
+    id: `${D15}_p07_devoir`,
+    statement: r`Une série continue est regroupée en classes. Voici chaque classe avec son effectif : $[0 ; 10[$ : $4$ ; $[10 ; 20[$ : $8$ ; $[20 ; 30[$ : $8$. L’effectif total est $20$ et la moyenne vaut $17$.`,
+    questions: [
+      {
+        ask: r`Quel est l’écart absolu du centre de la classe $[20 ; 30[$ par rapport à la moyenne ?`,
+        steps: [r`Le centre est $25$.`, r`$|25-17|=8$.`],
+        check: { options: [r`$8$`, r`$25$`, r`$13$`, r`$-8$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule l’écart absolu moyen.`,
+        steps: [r`Écarts : $|5-17|=12$, $|15-17|=2$, $8$ ; produits : $48$, $16$, $64$, de somme $128$.`, r`$e_m=\dfrac{128}{20}=6{,}4$.`],
+        check: { options: [r`$6{,}4$`, r`$7{,}33$`, r`$22$`, r`$12{,}8$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule le premier quartile par interpolation linéaire.`,
+        steps: [r`Effectifs cumulés : $4$ ; $12$ ; $20$. Rang $\dfrac{20}{4}=5$, dans $[10 ; 20[$.`, r`$Q_1=10+\dfrac{5-4}{12-4}\times 10=11{,}25$.`],
+        check: { options: [r`$11{,}25$`, r`$12{,}5$`, r`$5$`, r`$10{,}5$`], correct: 0 },
+      },
+      {
+        ask: r`Calcule l’écart interquartile.`,
+        steps: [r`Rang $15$, dans $[20 ; 30[$ : $Q_3=20+\dfrac{15-12}{20-12}\times 10=23{,}75$.`, r`$Q_3-Q_1=23{,}75-11{,}25=12{,}5$ (à ne pas confondre avec l’étendue, $30$).`],
+        check: { options: [r`$12{,}5$`, r`$30$`, r`$23{,}75$`, r`$15$`], correct: 0 },
       },
     ],
   },
