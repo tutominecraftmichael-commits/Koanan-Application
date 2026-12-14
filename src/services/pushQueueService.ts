@@ -40,6 +40,8 @@ export interface PlannedAlert {
   isRattrapage: boolean;
   /** Rappel du soir à J-3, J-2, J-1 d'un devoir de « Mes devoirs » : KONAN en parle. */
   devoir?: { matiere: string; type: 'devoir' | 'interro' | 'examen'; dansJours: number };
+  /** Étudiant (LMD, BTS) : rappel « bougie + quête » seulement, jamais le programme du jour. */
+  etudiant?: boolean;
 }
 
 export interface AlertPlanInput {
@@ -48,6 +50,8 @@ export interface AlertPlanInput {
   classSlots: ClassSlot[];
   preferences: StudyPreferences;
   cycleCompletedDate?: string;
+  /** Étudiant (LMD, BTS) : un seul rappel par jour, bougie et quête, sans alerte de séance. */
+  etudiant?: boolean;
 }
 
 const MINUTE = 60 * 1000;
@@ -141,7 +145,10 @@ export function planAlerts(
   const out: PlannedAlert[] = [];
   // Mode libre (aucune séance à heure fixe) : un rappel par jour, à 18 h puis à l'heure habituelle de l'élève.
   // Le serveur ne l'envoie pas si l'élève a déjà fait une mini-leçon ce jour-là (bougie allumée).
-  const freeMode = !(input.studySessions || []).some((s) => s && !s.isExpired);
+  // Étudiants (LMD, BTS, fondateur 2026-12-14) : toujours ce rappel-là, « viens allumer ta bougie et faire ta
+  // quête », jamais d'alerte de séance ni de devoir (pas de programme du jour dans leurs notifications).
+  const etudiant = Boolean(input.etudiant);
+  const freeMode = etudiant || !(input.studySessions || []).some((s) => s && !s.isExpired);
   const reminderTime = freeMode ? usualStudyTime() : '';
 
   for (let d = 0; d < days; d++) {
@@ -154,9 +161,10 @@ export function planAlerts(
     if (freeMode) {
       const sendAt = atLocal(ymd, reminderTime);
       if (sendAt >= minSendAt) {
-        const hw = homeworkToRemind(uid, ymd);
+        const hw = etudiant ? null : homeworkToRemind(uid, ymd);
         out.push({
           ...(hw ? { devoir: { matiere: hw.item.subjectTitle || '', type: hw.item.kind, dansJours: hw.daysLeft } } : {}),
+          ...(etudiant ? { etudiant: true } : {}),
           id: alertDocId(uid, FREE_REMINDER_ID, ymd, 'rappel'),
           key: `${FREE_REMINDER_ID}_${ymd}_rappel`,
           kind: 'rappel', situation: ALERT_KINDS.rappel.situation, sendAt,
@@ -267,6 +275,7 @@ function envelopeOf(uid: string, a: PlannedAlert) {
     rattrapageA: a.rattrapageA,
     isRattrapage: a.isRattrapage,
     ...(a.devoir ? { devoir: a.devoir } : {}),
+    ...(a.etudiant ? { etudiant: true } : {}),
   };
 }
 

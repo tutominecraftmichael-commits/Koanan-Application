@@ -102,6 +102,8 @@ export function cleanEnvelope(data, uid, nowMs = Date.now()) {
     : null;
   return {
     ...(devoir ? { devoir } : {}),
+    // Étudiant (LMD, BTS) : rappel « bougie + quête » seulement (voir isEtudiantUser dans _konanVoice.js)
+    ...(data.kind === 'rappel' && data.etudiant === true ? { etudiant: true } : {}),
     userId: uid,
     v: Number(data.v) === 3 ? 3 : 2,
     kind: data.kind,

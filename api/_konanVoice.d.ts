@@ -12,6 +12,8 @@ export interface KonanAlert {
   rattrapageA?: string | null;
   isRattrapage?: boolean;
   date?: string;
+  /** Étudiant (LMD, BTS) : rappel « bougie + quête » seulement. */
+  etudiant?: boolean;
 }
 
 export interface KonanStudentContext {
@@ -34,11 +36,16 @@ export interface KonanStudentContext {
   moment: 'matin' | 'après-midi' | 'soir' | 'nuit';
   /** KONAN Plus : objectif de l'élève (target_12 | target_16 | major_promotion), ajouté par le serveur. */
   objectif?: string;
+  /** Étudiant (LMD, BTS) : on ne parle que de la bougie et de la quête du jour. */
+  etudiant?: boolean;
 }
 
 export const SITUATIONS: { AVANT: '5_MIN_AVANT'; RETARD: 'RETARD_15_MIN'; MANQUEE: 'SEANCE_MANQUEE'; RAPPEL: 'RAPPEL_JOUR' };
 export const ALERT_KINDS: Record<KonanAlertKind, { situation: KonanSituation; label: string }>;
 export const FREE_REMINDER_ID: string;
+export function isEtudiantLevel(level: string | null | undefined): boolean;
+export function isEtudiantUser(user: unknown): boolean;
+export function etudiantMessageOk(text: string): boolean;
 export const EXAM_URGENCY_ENABLED: boolean;
 export const DEFAULT_TIMEZONE: string;
 export const KONAN_SYSTEM_INSTRUCTION: string;
