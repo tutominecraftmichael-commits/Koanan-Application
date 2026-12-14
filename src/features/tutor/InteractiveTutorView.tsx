@@ -5,7 +5,6 @@ import React, { useState, useEffect, useMemo, useRef } from 'react';
 import {
   Sparkles,
   CheckCircle2,
-  AlertCircle,
   ArrowRight,
   Check,
   Brain,
@@ -75,6 +74,7 @@ import { pullLearning, startLearningSync } from '../../lib/curriculum/learningCl
 import { MathRenderer, VisualSchemaRenderer, SmartKeyFormulaBox } from '../../components/common/MathRenderer';
 import { MatchPairsExercise } from './MatchPairsExercise';
 import { ChapterTransitionScreen } from './ChapterTransitionScreen';
+import { FullscreenReturnIcon, LessonProgressBar } from './lessonUi';
 
 export interface InteractiveTutorViewProps {
   userId: string;
@@ -2058,16 +2058,17 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
     ];
 
     return (
-      <div className="max-w-2xl mx-auto py-4 sm:py-8 px-4 space-y-5 text-left">
+      <div className="k-stagger max-w-2xl mx-auto py-3 sm:py-8 px-4 space-y-5 text-left">
         {quitConfirm}
-        <div className="flex justify-start -mt-2 -mb-4">{quitButton}</div>
-        {/* Top bar avec alternance */}
-        <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-200 dark:border-slate-800">
-          <span className="text-[12.5px] text-slate-600 dark:text-slate-400">
+        {/* Design « aube » (lot 2) : fermer, matière et chapitre sur la même ligne (le X ne chevauche plus le texte) */}
+        <div className="flex items-center gap-2">
+          {quitButton}
+          <span className="min-w-0 flex-1 text-[12.5px] font-semibold text-slate-500 dark:text-slate-400">
             {subjectTitle} · {subCategoryLabel} · Chapitre {currentItem.chapterOrder}
           </span>
-          {/* Chrono sur sa propre ligne : toujours visible en entier */}
+          {/* Chrono : toujours visible en entier */}
           {pomodoroPill}
+          <FullscreenReturnIcon />
         </div>
 
         {/* Reprise : la séance précédente de ce volet s'était arrêtée au milieu de cette mini-leçon */}
@@ -2108,7 +2109,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
             <span>Chapitre {currentItem.chapterOrder} : <MathRenderer text={currentItem.chapterTitle} /></span>
             <span className="text-[12.5px] text-blue-600 underline dark:text-blue-400">Changer</span>
           </button>
-          <p className="text-[12.5px] font-semibold uppercase tracking-[0.06em] text-slate-600 dark:text-slate-400">
+          <p className="k-label">
             Leçon {currentItem.pointIndexInChapter + 1} sur {currentItem.totalPointsInChapter}
           </p>
           {currentItem.isReview && (
@@ -2116,15 +2117,17 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
               Révision : tu as déjà vu cette leçon. Je la remets pour que tu la retiennes (en priorité celles où tu as fait des erreurs).
             </p>
           )}
-          <h1 className="text-[24px] sm:text-[28px] font-bold text-slate-900 dark:text-white tracking-tight leading-tight">
+          <h1 className="font-display text-[27px] sm:text-[32px] font-black text-slate-900 dark:text-white tracking-tight leading-[1.12]">
             <MathRenderer text={currentPoint.title} />
           </h1>
         </div>
 
         {/* Méthode de la séance, expliquée en une ligne */}
         {isActiveRecall && (
-          <div className="px-4 py-3 rounded-lg bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-start gap-3">
-            <Brain className="w-5 h-5 text-slate-600 dark:text-slate-400 shrink-0 mt-0.5" aria-hidden="true" />
+          <div className="px-4 py-3.5 rounded-2xl bg-blue-50 dark:bg-blue-500/10 border border-blue-100 dark:border-blue-400/20 flex items-start gap-3">
+            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-blue-600 text-white" aria-hidden="true">
+              <Brain className="w-5 h-5" />
+            </span>
             <p className="text-[13.5px] text-slate-800 dark:text-slate-200 leading-relaxed">
               <strong>Séance Rappel actif :</strong> quand une notion a déjà été vue, je te pose la question avant de te montrer la fiche.
               Et à la fin de la leçon, tu te testes de mémoire sur 3 questions.
@@ -2133,14 +2136,14 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
         )}
 
         {/* Objectifs clés */}
-        <div className="p-4 sm:p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3">
-          <h2 className="text-[12px] font-semibold uppercase tracking-[0.06em] text-slate-600 dark:text-slate-400">
+        <div className="k-card p-5 space-y-3.5">
+          <h2 className="k-label">
             Objectifs de la leçon
           </h2>
-          <ul className="space-y-2.5">
+          <ul className="space-y-3">
             {objectives.map((obj, i) => (
-              <li key={i} className="flex items-start gap-2.5 text-[14px] text-slate-800 dark:text-slate-200">
-                <span className="w-5 shrink-0 text-right font-semibold tabular-nums text-slate-500 dark:text-slate-400">{i + 1}.</span>
+              <li key={i} className="flex items-start gap-3 text-[14.5px] leading-snug text-slate-800 dark:text-slate-200">
+                <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-blue-100 font-display text-[13px] font-black tabular-nums text-blue-700 dark:bg-blue-500/20 dark:text-blue-200">{i + 1}</span>
                 {/* Phrase complète, formules dessinées (jamais de « $ » ni de « … ») */}
                 <span className="min-w-0 break-words"><MathRenderer text={obj} /></span>
               </li>
@@ -2161,7 +2164,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                 startLearningAt(0, currentPoint, Boolean(currentItem?.isReview));
               })();
             }}
-            className="w-full h-12 rounded-lg bg-blue-600 hover:bg-blue-700 text-white dark:bg-blue-600 dark:hover:bg-blue-500 text-[16px] font-semibold cursor-pointer flex items-center justify-center gap-2"
+            className="k-btn"
           >
             <span>Commencer la leçon</span>
             <ArrowRight className="w-5 h-5" aria-hidden="true" />
@@ -2237,25 +2240,25 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
       {pomodoroBreakOverlay}
       {quitConfirm}
       {/* 1. EN-TÊTE SOBRE (maquette « KONAN sérieux ») : fermer, matière · chapitre, titre de la leçon, étape, barre fine */}
-      <header className="w-full border-b border-slate-200 dark:border-slate-800 pb-3">
+      {/* Design « aube » (lot 2, 2026-12-14) : fermer, grosse barre d'avancement, compteur ; puis le titre de la leçon */}
+      <header className="w-full pb-1">
         <div className="flex items-center gap-3 w-full">
           {quitButton}
-          <div className="min-w-0 flex-1">
-            <p className="text-[12px] text-slate-600 dark:text-slate-400 break-words">
-              {phase === 'warmup'
-                ? `${subjectTitle} · ${subCategoryLabel} · Révision du jour`
-                : `${subjectTitle} · ${subCategoryLabel} · Chapitre ${currentItem.chapterOrder} : ${currentItem.chapterTitle}`}
-            </p>
-            <p className="mt-0.5 text-[15px] font-semibold text-slate-900 dark:text-white break-words">
-              {phase === 'warmup' ? 'Questions déjà vues' : <>Leçon {currentItem.pointIndexInChapter + 1} sur {currentItem.totalPointsInChapter} : <MathRenderer text={currentPoint.title} /></>}
-            </p>
-          </div>
-          <span className="shrink-0 text-[13px] tabular-nums text-slate-600 dark:text-slate-400" title={phase === 'warmup' || phase === 'recall' ? 'Questions de mémoire' : 'Étapes de la leçon'}>
+          <LessonProgressBar done={barDone} total={barTotal} tone={phase === 'catchup' ? 'orange' : 'blue'} />
+          <span className="shrink-0 font-display text-[14px] font-black tabular-nums text-slate-600 dark:text-slate-300" title={phase === 'warmup' || phase === 'recall' ? 'Questions de mémoire' : 'Étapes de la leçon'}>
             {phase === 'warmup' || phase === 'recall' ? `${Math.min(barDone + 1, barTotal)} / ${barTotal}` : `${activeStepIndex + 1} / ${totalSteps}`}
           </span>
+          <FullscreenReturnIcon />
         </div>
-        <div className="mt-2.5 h-1 w-full rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden" role="progressbar" aria-valuemin={0} aria-valuemax={barTotal} aria-valuenow={barDone} aria-label="Avancement de la leçon">
-          <div className="h-full rounded-full bg-blue-600 dark:bg-blue-500 transition-[width] duration-300" style={{ width: `${Math.min(100, Math.max(0, (barDone / barTotal) * 100))}%` }} />
+        <div className="mt-3 min-w-0">
+          <p className="text-[12px] font-semibold text-slate-500 dark:text-slate-400 break-words">
+            {phase === 'warmup'
+              ? `${subjectTitle} · ${subCategoryLabel} · Révision du jour`
+              : `${subjectTitle} · ${subCategoryLabel} · Chapitre ${currentItem.chapterOrder} : ${currentItem.chapterTitle}`}
+          </p>
+          <p className="mt-0.5 font-display text-[17px] font-extrabold leading-snug text-slate-900 dark:text-white break-words">
+            {phase === 'warmup' ? 'Questions déjà vues' : <>Leçon {currentItem.pointIndexInChapter + 1} sur {currentItem.totalPointsInChapter} : <MathRenderer text={currentPoint.title} /></>}
+          </p>
         </div>
         {/* Séance de plusieurs leçons, méthode en cours, chrono : une ligne discrète */}
         {(sessionLessonTotal > 1 || phase === 'warmup' || phase === 'recall' || phase === 'catchup' || pomodoroPill) && (
@@ -2316,17 +2319,21 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
 
           {/* PARTIE 1 : LA CARTE DE COURS PROGRESSIVE (1 POINT À LA FOIS OU ÉNONCÉ D'EXERCICE) */}
           {showCourseCard && (
-          <div className={`p-4 sm:p-6 rounded-xl border space-y-4 ${
-            activeCourseSlice.stepKind
-              ? STEP_KIND_STYLE[activeCourseSlice.stepKind].card
-              : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800'
+          <div className={`k-card p-4 sm:p-6 space-y-4 ${
+            activeCourseSlice.stepKind === 'piege' ? '!bg-orange-50 !border-orange-300 dark:!bg-orange-950/30 dark:!border-orange-800/70' : ''
           }`}>
-            <div className="space-y-1 min-w-0">
-              <p className={`text-[12px] font-semibold uppercase tracking-[0.06em] ${activeCourseSlice.stepKind ? STEP_KIND_STYLE[activeCourseSlice.stepKind].chip : 'text-slate-600 dark:text-slate-400'}`}>
+            <div className="space-y-1.5 min-w-0">
+              <p className={`inline-flex rounded-full px-2.5 py-1 text-[11.5px] font-black uppercase tracking-[0.08em] ${
+                activeCourseSlice.stepKind === 'piege'
+                  ? 'bg-orange-100 text-orange-800 dark:bg-orange-500/20 dark:text-orange-200'
+                  : activeCourseSlice.stepKind === 'exemple'
+                    ? 'bg-slate-200/70 text-slate-700 dark:bg-white/10 dark:text-slate-200'
+                    : 'bg-blue-100 text-blue-800 dark:bg-blue-500/20 dark:text-blue-200'
+              }`}>
                 {retrievalMode ? 'Rappel du cours' : activeCourseSlice.stepKind ? STEP_KIND_STYLE[activeCourseSlice.stepKind].label : 'Cours'}
               </p>
               {activeCourseSlice.stepTitle && (
-                <h2 className="text-[19px] font-bold leading-snug text-slate-900 dark:text-white break-words">
+                <h2 className="font-display text-[20px] font-extrabold leading-snug text-slate-900 dark:text-white break-words">
                   {phase !== 'warmup' && phase !== 'recall' ? `${activeStepIndex + 1}. ` : ''}<MathRenderer text={activeCourseSlice.stepTitle} />
                 </h2>
               )}
@@ -2403,9 +2410,9 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
           )}
 
           {/* PARTIE 2 (maquette « KONAN sérieux ») : la question, posée simplement, puis les réponses */}
-          <div className="space-y-4 border-t border-slate-200 dark:border-slate-800 pt-4">
+          <div className="space-y-4 pt-2">
             <div className="flex items-center justify-between gap-2">
-              <span className="text-[12px] font-semibold uppercase tracking-[0.06em] text-slate-600 dark:text-slate-400">
+              <span className="k-label">
                 {phase === 'warmup'
                   ? `Révision ${warmupIndex + 1} sur ${warmupItems.length} · de mémoire`
                   : phase === 'recall'
@@ -2422,7 +2429,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
               )}
             </div>
 
-            <p className="text-[16px] leading-relaxed font-medium text-slate-900 dark:text-white">
+            <p className="text-[17px] leading-relaxed font-semibold text-slate-900 dark:text-white">
               {isFillWords ? 'Complète la phrase avec le bon mot.' : <MathRenderer text={activeExercise.prompt} />}
             </p>
 
@@ -2438,7 +2445,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                   : 'border-blue-600 bg-blue-50 text-blue-900 dark:border-blue-400 dark:bg-blue-400/15 dark:text-blue-100';
               return (
                 <div className="space-y-4">
-                  <div className="rounded-lg border border-slate-200 bg-white px-4 py-4 text-[16px] font-medium leading-[2.1] text-slate-900 dark:border-slate-800 dark:bg-slate-900 dark:text-white">
+                  <div className="k-card px-4 py-4 text-[16px] font-medium leading-[2.1] text-slate-900 dark:text-white">
                     <MathRenderer text={before} />
                     <span className={`mx-1 inline-flex min-w-[96px] items-center justify-center rounded-md border-2 px-2.5 py-0.5 align-middle text-[15px] font-semibold leading-snug ${slotTone}`}>
                       {picked ? <MathRenderer text={picked} /> : '·'}
@@ -2450,10 +2457,10 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                       const isSelected = selectedOptionIndex === oIdx;
                       const isRight = isAnswerChecked && oIdx === activeExercise.correctAnswerIndex;
                       const tone = isRight
-                        ? 'border-emerald-600 bg-emerald-50 text-emerald-900 dark:border-emerald-400 dark:bg-emerald-400/15 dark:text-emerald-100'
+                        ? 'k-tile-ok'
                         : isSelected
-                          ? 'border-slate-200 bg-slate-100 text-slate-500 dark:border-slate-800 dark:bg-slate-800 dark:text-slate-500'
-                          : 'border-slate-300 bg-white text-slate-900 hover:border-blue-400 dark:border-slate-700 dark:bg-slate-900 dark:text-white';
+                          ? 'k-tile-used'
+                          : 'k-tile';
                       return (
                         <button
                           key={oIdx}
@@ -2462,7 +2469,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                           aria-checked={isSelected}
                           disabled={isAnswerChecked}
                           onClick={() => handleSelectOption(oIdx)}
-                          className={`min-h-[44px] rounded-lg border px-4 py-2 text-[15px] font-medium transition-colors cursor-pointer disabled:cursor-default select-none touch-manipulation ${tone}`}
+                          className={`min-h-[46px] rounded-xl px-4 py-2 text-[15.5px] font-semibold cursor-pointer disabled:cursor-default select-none touch-manipulation ${tone}`}
                         >
                           <MathRenderer text={opt} />
                         </button>
@@ -2482,14 +2489,14 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                   const isWrongPick = isAnswerChecked && isSelected && !isAnswerCorrect;
                   const isTrue = /^vrai/i.test(opt);
                   const tone = isRight
-                    ? 'border-emerald-600 bg-emerald-50 text-emerald-900 dark:border-emerald-400 dark:bg-emerald-400/15 dark:text-emerald-100'
+                    ? 'k-tile-ok'
                     : isWrongPick
-                      ? 'border-orange-500 bg-orange-50 text-orange-900 dark:border-orange-400 dark:bg-orange-400/15 dark:text-orange-100'
+                      ? 'k-tile-bad'
                       : isAnswerChecked
-                        ? 'border-slate-200 bg-white text-slate-500 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-500'
+                        ? 'k-tile k-tile-off'
                         : isSelected
-                          ? 'border-blue-600 bg-blue-50 text-blue-900 dark:border-blue-400 dark:bg-blue-400/15 dark:text-blue-100'
-                          : 'border-slate-300 bg-white text-slate-900 hover:border-blue-400 dark:border-slate-700 dark:bg-slate-900 dark:text-white';
+                          ? 'k-tile-sel'
+                          : 'k-tile';
                   return (
                     <button
                       key={oIdx}
@@ -2498,9 +2505,9 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                       aria-checked={isSelected}
                       disabled={isAnswerChecked}
                       onClick={() => handleSelectOption(oIdx)}
-                      className={`flex items-center justify-center gap-2 rounded-lg border-2 min-h-[56px] py-3 text-[16px] font-semibold transition-colors cursor-pointer disabled:cursor-default select-none touch-manipulation ${tone}`}
+                      className={`flex items-center justify-center gap-2 rounded-2xl min-h-[60px] py-3 font-display text-[17px] font-extrabold cursor-pointer disabled:cursor-default select-none touch-manipulation ${tone}`}
                     >
-                      <span className="text-[18px] leading-none text-slate-600 dark:text-slate-400" aria-hidden="true">
+                      <span className={`text-[18px] leading-none ${isTrue ? 'text-emerald-600 dark:text-emerald-400' : 'text-orange-600 dark:text-orange-400'}`} aria-hidden="true">
                         {isTrue ? '✓' : '✗'}
                       </span>
                       {opt}
@@ -2535,22 +2542,23 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                   const letter = String.fromCharCode(65 + oIdx);
                   const isRight = isAnswerChecked && oIdx === activeExercise.correctAnswerIndex;
                   const isWrongPick = isAnswerChecked && isSelected && !isAnswerCorrect;
+                  // Design « aube » (lot 2) : tuiles à relief façon Duolingo (bleu choisi, vert juste, orange faux)
                   const tile = isRight
-                    ? 'bg-emerald-50 dark:bg-emerald-400/[0.12] border-emerald-600 dark:border-emerald-400 text-slate-900 dark:text-white font-medium'
+                    ? 'k-tile-ok font-semibold'
                     : isWrongPick
-                    ? 'bg-orange-50 dark:bg-orange-400/[0.12] border-orange-500 dark:border-orange-400 text-slate-900 dark:text-white font-medium'
+                    ? 'k-tile-bad font-semibold'
                     : isAnswerChecked
-                    ? 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 text-slate-500 dark:text-slate-500'
+                    ? 'k-tile k-tile-off'
                     : isSelected
-                    ? 'bg-blue-50 dark:bg-blue-400/[0.12] border-blue-600 dark:border-blue-400 text-slate-900 dark:text-white font-medium'
-                    : 'bg-white dark:bg-slate-900 border-slate-300 dark:border-slate-700 text-slate-900 dark:text-white hover:border-blue-400 dark:hover:border-blue-400/60';
+                    ? 'k-tile-sel font-semibold'
+                    : 'k-tile';
                   const key = isRight
                     ? 'bg-emerald-600 dark:bg-emerald-400 text-white dark:text-[#052E1F] border-transparent'
                     : isWrongPick
                     ? 'bg-orange-500 text-white border-transparent'
                     : isSelected && !isAnswerChecked
                     ? 'bg-blue-600 text-white border-transparent'
-                    : 'border-slate-300 dark:border-white/20 text-slate-500 dark:text-slate-400';
+                    : 'border-slate-300 bg-white/70 dark:border-white/20 dark:bg-white/5 text-slate-500 dark:text-slate-400';
                   return (
                     <button
                       key={oIdx}
@@ -2559,9 +2567,9 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                       aria-checked={isSelected}
                       disabled={isAnswerChecked}
                       onClick={() => handleSelectOption(oIdx)}
-                      className={`w-full min-h-[48px] flex items-center gap-3 px-3.5 py-3 rounded-lg border-2 text-left text-[15px] transition-colors cursor-pointer disabled:cursor-default select-none touch-manipulation ${tile}`}
+                      className={`w-full min-h-[54px] flex items-center gap-3 px-3.5 py-3 rounded-2xl text-left text-[15.5px] cursor-pointer disabled:cursor-default select-none touch-manipulation ${tile}`}
                     >
-                      <span className={`w-7 h-7 rounded-md border text-[13px] font-semibold flex items-center justify-center shrink-0 pointer-events-none ${key}`}>
+                      <span className={`w-8 h-8 rounded-xl border font-display text-[14px] font-black flex items-center justify-center shrink-0 pointer-events-none ${key}`}>
                         {isRight ? <CheckCircle2 className="w-4 h-4 stroke-[2.5]" /> : letter}
                       </span>
                       <span className="leading-snug min-w-0 pointer-events-none"><MathRenderer text={opt} /></span>
@@ -2577,11 +2585,9 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                 type="button"
                 disabled={selectedOptionIndex === null}
                 onClick={handleVerifyAnswer}
-                className={`w-full h-12 rounded-lg text-[16px] font-semibold transition-colors flex items-center justify-center select-none ${
-                  selectedOptionIndex !== null
-                    ? 'bg-blue-600 hover:bg-blue-700 text-white dark:bg-blue-600 dark:hover:bg-blue-500 cursor-pointer'
-                    : 'bg-slate-100 dark:bg-slate-900 text-slate-500 dark:text-slate-500 border border-slate-200 dark:border-slate-800 cursor-not-allowed'
-                }`}
+                className={selectedOptionIndex !== null
+                  ? 'k-btn select-none'
+                  : 'w-full min-h-[54px] rounded-2xl font-display text-[16px] font-extrabold flex items-center justify-center select-none bg-slate-200/80 text-slate-500 dark:bg-white/[0.06] dark:text-slate-500 cursor-not-allowed'}
               >
                 {selectedOptionIndex === null
                   ? (isFillWords ? 'Choisis un mot' : 'Choisis une réponse')
@@ -2606,22 +2612,25 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
               ? (activeStepIndex === totalSteps - 1 ? 'Terminer la leçon' : 'Continuer')
               : (activeStepIndex === totalSteps - 1 ? 'Passer au rattrapage' : 'J’ai compris, continuer');
             return (
+              // Design « aube » (lot 2) : bandeau teinté vert ou orange qui glisse depuis le bas, bouton de la même couleur
               <div
                 role="status"
-                className={`fixed inset-x-0 bottom-0 z-[60] bg-white dark:bg-slate-900 border-t-4 shadow-[0_-8px_24px_rgba(15,23,42,0.08)] ${
-                  isAnswerCorrect ? 'border-emerald-600 dark:border-emerald-400' : 'border-orange-500 dark:border-orange-400'
+                className={`k-sheet-up fixed inset-x-0 bottom-0 z-[60] rounded-t-[26px] border-t-2 shadow-[0_-12px_32px_rgba(15,23,42,0.12)] ${
+                  isAnswerCorrect
+                    ? 'bg-[#E9F9EF] border-emerald-300 dark:bg-[#0B2A1C] dark:border-emerald-500/40'
+                    : 'bg-[#FFF1E6] border-orange-300 dark:bg-[#2E1708] dark:border-orange-500/40'
                 }`}
               >
                 <div className="max-w-2xl mx-auto px-5 pt-4 pb-[max(1.25rem,env(safe-area-inset-bottom))] space-y-3">
                   <div className="flex items-center gap-2.5">
-                    {isAnswerCorrect
-                      ? <CheckCircle2 className="w-6 h-6 shrink-0 text-emerald-700 dark:text-emerald-400" aria-hidden="true" />
-                      : <AlertCircle className="w-6 h-6 shrink-0 text-orange-700 dark:text-orange-400" aria-hidden="true" />}
-                    <p className={`text-[18px] font-bold ${isAnswerCorrect ? 'text-emerald-800 dark:text-emerald-300' : 'text-orange-800 dark:text-orange-300'}`}>
+                    <span className={`k-pop flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-white ${isAnswerCorrect ? 'bg-emerald-600' : 'bg-orange-500'}`} aria-hidden="true">
+                      {isAnswerCorrect ? <Check className="w-5 h-5" strokeWidth={3} /> : <X className="w-5 h-5" strokeWidth={3} />}
+                    </span>
+                    <p className={`font-display text-[20px] font-black ${isAnswerCorrect ? 'text-emerald-800 dark:text-emerald-300' : 'text-orange-800 dark:text-orange-300'}`}>
                       {isAnswerCorrect ? (firstTry ? 'Bonne réponse, du premier coup.' : 'Bonne réponse.') : 'Réponse incorrecte.'}
                     </p>
                   </div>
-                  <div className="text-[14px] leading-relaxed max-h-44 overflow-y-auto text-slate-800 dark:text-slate-200">
+                  <div className={`text-[14px] leading-relaxed max-h-44 overflow-y-auto ${isAnswerCorrect ? 'text-emerald-950 dark:text-emerald-50' : 'text-orange-950 dark:text-orange-50'}`}>
                     {!isAnswerCorrect && isMatchExercise && (
                       <p className="font-semibold mb-1">
                         {matchMistakes} liaison{matchMistakes > 1 ? 's' : ''} fausse{matchMistakes > 1 ? 's' : ''} avant de tout relier. Les bonnes paires sont tracées en vert.
@@ -2635,7 +2644,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                   <button
                     type="button"
                     onClick={handleContinueAfterFeedback}
-                    className="w-full h-12 rounded-lg text-[16px] font-semibold cursor-pointer flex items-center justify-center gap-2 select-none bg-blue-600 hover:bg-blue-700 text-white dark:bg-blue-600 dark:hover:bg-blue-500"
+                    className={`k-btn select-none ${isAnswerCorrect ? 'k-btn-green' : 'k-btn-orange'}`}
                   >
                     {label}
                   </button>
