@@ -1,7 +1,206 @@
 import type { CurriculumChapter } from '../../../../lib/curriculum/types';
 import { makePoint, qcm, relier, relierStep, trou, vraiFaux } from './_helpers';
+import { courbe, droiteNum, plan } from './_figures';
 
 const C2 = 'lmd_entd_l2_analyse_convexe_ch2';
+
+// Parabole y = x² échantillonnée (pour l’épigraphe).
+const PARABOLE: [number, number][] = Array.from({ length: 25 }, (_, i) => {
+  const x = -3 + i * 0.25;
+  return [x, x * x];
+});
+
+const FIG = {
+  convexe: plan(
+    'Ensemble convexe et ensemble non convexe',
+    'À gauche, tout segment entre deux points reste dans l’ensemble : il est convexe. À droite, le segment [x, y] sort de l’ensemble en forme de C : il n’est pas convexe.',
+    {
+      xMin: 0, xMax: 14, yMin: 0, yMax: 6.5, pas: 0, axes: false,
+      zones: [
+        { pts: [[1, 1], [4, 0.5], [6, 2.5], [5, 5.5], [2, 5.5], [0.5, 3]], color: 'blue', label: 'convexe', labelAt: [3.6, 1.4] },
+        { pts: [[8, 0.5], [13, 0.5], [13, 2], [9.6, 2], [9.6, 4.2], [13, 4.2], [13, 5.7], [8, 5.7]], color: 'orange', label: 'non convexe', labelAt: [8.9, 6.3] },
+      ],
+      segments: [
+        { a: [1.6, 2], b: [4.6, 4.6], color: 'green' },
+        { a: [12, 1.2], b: [12, 5], color: 'red', dashed: true },
+      ],
+      points: [
+        { at: [1.6, 2], label: 'x', color: 'green', dx: -14, dy: 4 },
+        { at: [4.6, 4.6], label: 'y', color: 'green' },
+        { at: [12, 1.2], label: 'x', color: 'red' },
+        { at: [12, 5], label: 'y', color: 'red' },
+      ],
+      textes: [{ at: [12.2, 3.2], text: 'sort !', color: 'red', bold: true }],
+    },
+  ),
+  triangle: plan(
+    'Le triangle budgétaire, intersection de trois demi-plans',
+    'x ≥ 0, y ≥ 0 et x + y ≤ 10 : le mélange z de A = (2 ; 6) et B = (8 ; 2) pour t = 1 ÷ 4 vaut (3,5 ; 5) et reste dans le triangle.',
+    {
+      xMin: 0, xMax: 11, yMin: 0, yMax: 11, pas: 1,
+      zones: [{ pts: [[0, 0], [10, 0], [0, 10]], color: 'blue' }],
+      droites: [{ a: 1, b: 1, c: 10, color: 'violet', label: 'x + y = 10', labelAt: [7.4, 4.4] }],
+      segments: [{ a: [2, 6], b: [8, 2], color: 'green' }],
+      points: [
+        { at: [2, 6], label: 'A', color: 'green' },
+        { at: [8, 2], label: 'B', color: 'green' },
+        { at: [3.5, 5], label: 'z = (3,5 ; 5)', color: 'orange', dx: -40, dy: 22 },
+      ],
+    },
+  ),
+  union: droiteNum(
+    'Une union d’intervalles n’est pas convexe',
+    '1 et 3 appartiennent à [0 ; 1] ∪ [3 ; 4], mais leur milieu 2 n’y appartient pas.',
+    {
+      min: -1, max: 5,
+      intervalles: [
+        { from: 0, to: 1, color: 'blue' },
+        { from: 3, to: 4, color: 'blue' },
+      ],
+      points: [
+        { x: 1, color: 'blue', label: '1' },
+        { x: 3, color: 'blue', label: '3' },
+        { x: 2, color: 'red', hollow: true, label: '2 : absent', below: 'milieu' },
+      ],
+    },
+  ),
+  zone: plan(
+    'Construire une zone admissible',
+    'x ≥ 0, y ≥ 0, x + y ≤ 6 et x + 3y ≤ 12 : on trace les deux frontières, l’origine vérifie les deux inégalités, on garde l’intersection. Sommets : (0 ; 0), (6 ; 0), (3 ; 3) et (0 ; 4).',
+    {
+      xMin: 0, xMax: 12.5, yMin: 0, yMax: 7, pas: 1,
+      zones: [{ pts: [[0, 0], [6, 0], [3, 3], [0, 4]], color: 'green', label: 'zone admissible', labelAt: [2.2, 1.6] }],
+      droites: [
+        { a: 1, b: 1, c: 6, color: 'blue', label: 'x + y = 6', labelAt: [1.9, 5.3] },
+        { a: 1, b: 3, c: 12, color: 'violet', label: 'x + 3y = 12', labelAt: [9.4, 1.4] },
+      ],
+      points: [
+        { at: [0, 0], label: 'O testé', color: 'slate' },
+        { at: [3, 3], label: '(3 ; 3)', color: 'green' },
+      ],
+    },
+  ),
+  enveloppe: plan(
+    'Enveloppe convexe d’un ensemble de points',
+    'L’enveloppe convexe des cinq points est le quadrilatère formé par les quatre points extérieurs ; le point intérieur (4 ; 3) est un mélange des autres.',
+    {
+      xMin: 0, xMax: 8, yMin: 0, yMax: 7, pas: 1,
+      zones: [{ pts: [[1, 1], [6, 0.5], [7, 4], [3, 6]], color: 'violet' }],
+      points: [
+        { at: [1, 1], color: 'violet' },
+        { at: [6, 0.5], color: 'violet' },
+        { at: [7, 4], color: 'violet' },
+        { at: [3, 6], color: 'violet' },
+        { at: [4, 3], label: 'intérieur', color: 'orange' },
+      ],
+    },
+  ),
+  polytope: plan(
+    'Un polytope : fermé et borné',
+    'La zone x ≥ 0, y ≥ 0, 2x + y ≤ 8 est le triangle de sommets (0 ; 0), (4 ; 0) et (0 ; 8) : compacte, elle garantit l’existence d’un optimum pour un coût continu.',
+    {
+      xMin: 0, xMax: 6, yMin: 0, yMax: 9, pas: 1,
+      zones: [{ pts: [[0, 0], [4, 0], [0, 8]], color: 'blue', label: 'polytope', labelAt: [1.3, 2.4] }],
+      droites: [{ a: 2, b: 1, c: 8, color: 'violet', label: '2x + y = 8', labelAt: [3.8, 3] }],
+    },
+  ),
+  corde: courbe(
+    'Une fonction convexe reste sous ses cordes',
+    'Pour f(x) = x², entre −1 et 3 : au milieu x = 1, la courbe vaut 1 alors que la corde vaut 5.',
+    {
+      xMin: -2, xMax: 4, yMin: -1, yMax: 16, xStep: 1, yStep: 2,
+      curves: [
+        { label: 'y = x²', color: 'blue', pieces: [{ expr: 'x^2', from: -2, to: 4 }] },
+        { label: 'corde', color: 'orange', pieces: [{ expr: '2x+3', from: -1, to: 3 }] },
+      ],
+      points: [
+        { x: -1, y: 1, color: 'orange' },
+        { x: 3, y: 9, color: 'orange' },
+        { x: 1, y: 1, label: 'f(1) = 1', color: 'blue' },
+        { x: 1, y: 5, label: 'corde : 5', color: 'orange' },
+      ],
+    },
+  ),
+  concave: courbe(
+    'Une fonction concave reste au-dessus de ses cordes',
+    'Pour √x, entre 1 et 9, la courbe passe au-dessus de la corde : rendements décroissants.',
+    {
+      xMin: 0, xMax: 10, yMin: 0, yMax: 4, xStep: 1, yStep: 1,
+      curves: [
+        { label: 'y = √x', color: 'green', pieces: [{ expr: 'sqrt(x)', from: 0, to: 10 }] },
+        { label: 'corde', color: 'orange', pieces: [{ expr: '0.25x+0.75', from: 1, to: 9 }] },
+      ],
+      points: [
+        { x: 1, y: 1, color: 'orange' },
+        { x: 9, y: 3, color: 'orange' },
+      ],
+    },
+  ),
+  epigraphe: plan(
+    'L’épigraphe : la région au-dessus du graphe',
+    'L’épigraphe de x² (zone colorée) est un ensemble convexe : x² est une fonction convexe.',
+    {
+      xMin: -3, xMax: 3, yMin: 0, yMax: 9, pas: 1,
+      zones: [{ pts: PARABOLE, color: 'blue', label: 'épigraphe : s ≥ x²', labelAt: [0, 6] }],
+      points: [{ at: [0, 0], label: 'y = x²', color: 'blue', dx: 10, dy: -4 }],
+    },
+  ),
+  tangente: courbe(
+    'La courbe est au-dessus de ses tangentes',
+    'Pour f(x) = x², la tangente en x = 1 est y = 2x − 1 : elle minore f partout.',
+    {
+      xMin: -2, xMax: 4, yMin: -3, yMax: 12, xStep: 1, yStep: 2,
+      curves: [
+        { label: 'y = x²', color: 'blue', pieces: [{ expr: 'x^2', from: -2, to: 3.5 }] },
+        { label: 'y = 2x − 1', color: 'violet', pieces: [{ expr: '2x-1', from: -1, to: 4 }] },
+      ],
+      points: [{ x: 1, y: 1, label: 'contact (1 ; 1)', color: 'violet' }],
+    },
+  ),
+  niveaux: plan(
+    'Courbes de niveau d’une fonction strictement convexe',
+    'Les niveaux de (x − 8)² + (y − 6)² sont des cercles centrés en (8 ; 6) : le gradient y est nul, c’est le minimum global.',
+    {
+      xMin: 0, xMax: 14, yMin: 0, yMax: 12, pas: 2,
+      cercles: [
+        { c: [8, 6], r: 1, color: 'blue' },
+        { c: [8, 6], r: 2, color: 'blue' },
+        { c: [8, 6], r: 3, color: 'blue' },
+        { c: [8, 6], r: 4, color: 'blue', dashed: true },
+      ],
+      points: [{ at: [8, 6], label: 'minimum (8 ; 6)', color: 'green' }],
+    },
+  ),
+  maximum: courbe(
+    'Le maximum de deux fonctions convexes',
+    '|x| est le maximum des droites y = x et y = −x : la partie haute (en bleu) est convexe.',
+    {
+      xMin: -4, xMax: 4, yMin: -4, yMax: 4, xStep: 1, yStep: 1,
+      curves: [
+        { label: 'y = x', color: 'slate', pieces: [{ expr: 'x', from: -4, to: 4 }] },
+        { label: 'y = −x', color: 'slate', pieces: [{ expr: '-x', from: -4, to: 4 }] },
+        { label: 'y = |x|', color: 'blue', pieces: [{ expr: 'abs(x)', from: -4, to: 4 }] },
+      ],
+    },
+  ),
+  jensen: courbe(
+    'Jensen : f(moyenne) ≤ moyenne des f',
+    'Coût x², charges 2 et 8 : la charge moyenne 5 coûte 25, alors que le coût moyen vaut 34 (milieu de la corde).',
+    {
+      xMin: 0, xMax: 9, yMin: 0, yMax: 80, xStep: 1, yStep: 10,
+      curves: [
+        { label: 'y = x²', color: 'blue', pieces: [{ expr: 'x^2', from: 0, to: 8.9 }] },
+        { label: 'corde', color: 'orange', pieces: [{ expr: '10x-16', from: 2, to: 8 }] },
+      ],
+      points: [
+        { x: 2, y: 4, color: 'orange' },
+        { x: 8, y: 64, color: 'orange' },
+        { x: 5, y: 25, label: 'f(5) = 25', color: 'blue' },
+        { x: 5, y: 34, label: 'coût moyen 34', color: 'orange' },
+      ],
+    },
+  ),
+};
 
 // ==========================================================================
 // CHAPITRE 2 : ENSEMBLES CONVEXES ET FONCTIONS CONVEXES
@@ -78,6 +277,7 @@ export const ANALYSE_CONVEXE_CH2: CurriculumChapter = {
             "• **Image** : on ne sort jamais de C en allant tout droit d’un point à un autre.\n" +
             "• **Exemples** : demi-plan, droite, boule, triangle budgétaire.\n" +
             "• **Contre-exemple** : une couronne ou un ensemble en forme de croissant.",
+          visualSchema: FIG.convexe,
           exercise: trou(
             `${C2}_p1_q2`,
             "Un ensemble est convexe lorsque le ___ joignant deux quelconques de ses points reste entièrement dans l’ensemble.",
@@ -97,6 +297,7 @@ export const ANALYSE_CONVEXE_CH2: CurriculumChapter = {
             "• **Demi-plan** ax + by ≤ c : convexe.\n" +
             "• **Conséquence** : un ensemble défini par des contraintes linéaires est convexe.\n" +
             "• **Triangle budgétaire** : intersection de x ≥ 0, y ≥ 0 et x + y ≤ 10.",
+          visualSchema: FIG.triangle,
           exercise: vraiFaux(
             `${C2}_p1_q3`,
             "Vrai ou faux : l’ensemble des plans (x, y) vérifiant x ≥ 0, y ≥ 0, x + 2y ≤ 12 et 3x + y ≤ 15 est convexe.",
@@ -114,6 +315,7 @@ export const ANALYSE_CONVEXE_CH2: CurriculumChapter = {
             "Une union de convexes n’est en général pas convexe.\n" +
             "• **Exemple** : [0 ; 1] ∪ [3 ; 4] contient 1 et 3 mais pas leur milieu 2.\n" +
             "• **Méthode** : pour prouver la non-convexité, il suffit d’exhiber deux points et un point du segment hors de l’ensemble.",
+          visualSchema: FIG.union,
           exercise: qcm(
             `${C2}_p1_q4`,
             "Pourquoi l’ensemble [−2 ; 0] ∪ [5 ; 6] n’est-il pas convexe ?",
@@ -156,6 +358,7 @@ export const ANALYSE_CONVEXE_CH2: CurriculumChapter = {
             "• **Tracer** chaque droite frontière (par deux points, souvent les intersections avec les axes).\n" +
             "• **Tester** un point simple, souvent l’origine, pour choisir le bon côté.\n" +
             "• **Garder** l’intersection des côtés retenus ; les sommets sont les intersections de deux frontières.",
+          visualSchema: FIG.zone,
           exercise: qcm(
             `${C2}_p1_q6`,
             "Quels sont les sommets de la zone x ≥ 0, y ≥ 0, 3x + y ≤ 9 ?",
@@ -270,6 +473,7 @@ export const ANALYSE_CONVEXE_CH2: CurriculumChapter = {
             "• **Description** : toutes les combinaisons convexes de points de S.\n" +
             "• **Trois points non alignés** : leur enveloppe est le triangle qu’ils forment.\n" +
             "• **Interprétation** : tous les mélanges possibles de quelques plans de référence.",
+          visualSchema: FIG.enveloppe,
           exercise: qcm(
             `${C2}_p2_q3`,
             "Quelle est l’enveloppe convexe des quatre points (0 ; 0), (5 ; 0), (5 ; 5) et (0 ; 5) ?",
@@ -294,6 +498,7 @@ export const ANALYSE_CONVEXE_CH2: CurriculumChapter = {
             "• **Weierstrass** : toute fonction continue y atteint son minimum et son maximum.\n" +
             "• **Exemple** : la zone x ≥ 0, y ≥ 0, 2x + y ≤ 8 est un triangle compact.\n" +
             "• **Sans borne** (quadrant entier), l’existence n’est plus garantie.",
+          visualSchema: FIG.polytope,
           exercise: vraiFaux(
             `${C2}_p2_q4`,
             "Vrai ou faux : une fonction continue de coût admet forcément un minimum sur le polyèdre non borné {x ≥ 0, y ≥ 0}.",
@@ -413,6 +618,7 @@ export const ANALYSE_CONVEXE_CH2: CurriculumChapter = {
             "• **Strictement convexe** : inégalité stricte pour x ≠ y et t entre 0 et 1 exclus.\n" +
             "• **Économie** : coût marginal croissant.",
           formula: { name: 'Inégalité de convexité', formula: 'f((1-t)x + ty) \\le (1-t)f(x) + t f(y)' },
+          visualSchema: FIG.corde,
           exercise: qcm(
             `${C2}_p3_q1`,
             "Pour f(x) = x², x = 0 et y = 6, que valent f au milieu et la moyenne des valeurs f(0) et f(6) ?",
@@ -432,6 +638,7 @@ export const ANALYSE_CONVEXE_CH2: CurriculumChapter = {
             "• **Géométrie** : la courbe est au-dessus de ses cordes.\n" +
             "• **Économie** : rendements décroissants (gain de visibilité, utilité).\n" +
             "• **Optimisation** : maximiser f concave revient à minimiser −f convexe.",
+          visualSchema: FIG.concave,
           exercise: trou(
             `${C2}_p3_q2`,
             "Une fonction f est concave lorsque la fonction ___ est convexe.",
@@ -507,6 +714,7 @@ export const ANALYSE_CONVEXE_CH2: CurriculumChapter = {
             "• **Image** : la région située au-dessus du graphe.\n" +
             "• **Équivalence** : f est convexe si et seulement si son épigraphe est convexe.\n" +
             "• **Intérêt** : on passe d’une question sur une fonction à une question sur un ensemble.",
+          visualSchema: FIG.epigraphe,
           exercise: trou(
             `${C2}_p3_q6`,
             "Une fonction est convexe si et seulement si son ___, la région située au-dessus de son graphe, est un ensemble convexe.",
@@ -629,6 +837,7 @@ export const ANALYSE_CONVEXE_CH2: CurriculumChapter = {
             "• **Plusieurs variables** : F(y) ≥ F(x) + ∇F(x) · (y − x).\n" +
             "• **Conséquence** : la tangente fournit une minoration globale.",
           formula: { name: 'Inégalité du gradient', formula: 'F(y) \\ge F(x) + \\nabla F(x)^T (y-x)' },
+          visualSchema: FIG.tangente,
           exercise: qcm(
             `${C2}_p4_q3`,
             "Pour f(x) = x², la tangente en x = 3 est y = 9 + 6(x − 3). Quelle minoration obtient-on pour f(5) ?",
@@ -649,6 +858,7 @@ export const ANALYSE_CONVEXE_CH2: CurriculumChapter = {
             "• **Si F est strictement convexe**, ce minimum est unique.\n" +
             "• **Exemple** : (x − 8)² + (y − 6)² a son minimum global en (8 ; 6).\n" +
             "• **Sans convexité**, un gradient nul peut être un maximum ou un col.",
+          visualSchema: FIG.niveaux,
           exercise: qcm(
             `${C2}_p4_q4`,
             "Quel est le minimum global de la fonction strictement convexe F(x, y) = (x + 2)² + (y − 5)² ?",
@@ -780,6 +990,7 @@ export const ANALYSE_CONVEXE_CH2: CurriculumChapter = {
             "• **Exemple** : |x| = max(x, −x).\n" +
             "• **Application** : un risque « pire des scénarios » formé de coûts convexes reste convexe.\n" +
             "• **Attention** : le minimum de deux fonctions convexes n’est pas convexe en général.",
+          visualSchema: FIG.maximum,
           exercise: trou(
             `${C2}_p5_q2`,
             "La fonction valeur absolue |x| est convexe car elle s’écrit comme le ___ des deux fonctions affines x et −x.",
@@ -818,6 +1029,7 @@ export const ANALYSE_CONVEXE_CH2: CurriculumChapter = {
             "• **Exemple** : coût x², charges 2 et 8 : f(5) = 25 contre un coût moyen de 34.\n" +
             "• **Lecture** : avec un coût convexe, les fluctuations coûtent cher.",
           formula: { name: 'Jensen', formula: 'f\\Big(\\sum \\lambda_i x_i\\Big) \\le \\sum \\lambda_i f(x_i)' },
+          visualSchema: FIG.jensen,
           exercise: qcm(
             `${C2}_p5_q4`,
             "Avec un coût f(x) = x² et deux charges égales à 1 et 7, que valent le coût de la charge moyenne et le coût moyen ?",

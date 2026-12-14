@@ -1,7 +1,154 @@
 import type { CurriculumChapter } from '../../../../lib/curriculum/types';
 import { makePoint, qcm, relier, relierStep, trou, vraiFaux } from './_helpers';
+import { courbe, ellipse, plan, processus } from './_figures';
 
 const C5 = 'lmd_entd_l2_analyse_convexe_ch5';
+
+// Figures dessinées par le code : elles reprennent les nombres de la carte, jamais ceux de la question.
+const FIG = {
+  descente: courbe(
+    'Trois pas de descente de gradient',
+    'f(x) = (x − 3)², x₀ = 0 et α = 1 ÷ 4 : x₁ = 1,5, x₂ = 2,25, x₃ = 2,625. À chaque pas, l’écart à 3 est divisé par 2 et f diminue.',
+    {
+      xMin: -0.5, xMax: 6.5, yMin: 0, yMax: 10, xStep: 1, yStep: 2, xLabel: 'x', yLabel: 'y',
+      curves: [{ label: 'f(x) = (x − 3)²', color: 'blue', pieces: [{ expr: '(x-3)^2', from: -0.5, to: 6.5 }] }],
+      points: [
+        { x: 0, y: 9, label: 'x₀', color: 'orange' },
+        { x: 1.5, y: 2.25, label: 'x₁', color: 'orange' },
+        { x: 2.25, y: 0.5625, label: 'x₂', color: 'orange' },
+        { x: 2.625, y: 0.140625, label: 'x₃', color: 'green' },
+      ],
+    },
+  ),
+  pas: courbe(
+    'Le pas décide de tout',
+    'Écart xₖ − 3 pour f(x) = (x − 3)² depuis x₀ = 0 : il est multiplié par 1 − 2α à chaque pas. α = 0,4 : facteur 0,2, convergence ; α = 1 : facteur −1, la suite alterne entre 0 et 6 ; α = 1,1 : facteur −1,2, divergence.',
+    {
+      xMin: 0, xMax: 4, yMin: -8, yMax: 8, xStep: 1, yStep: 2, xLabel: 'k', yLabel: 'xₖ − 3',
+      curves: [
+        {
+          label: 'α = 0,4 : converge',
+          color: 'green',
+          pieces: [
+            { expr: '-3+2.4*x', from: 0, to: 1 },
+            { expr: '0.48*x-1.08', from: 1, to: 2 },
+            { expr: '0.096*x-0.312', from: 2, to: 3 },
+            { expr: '0.0192*x-0.0816', from: 3, to: 4 },
+          ],
+        },
+        {
+          label: 'α = 1 : alterne',
+          color: 'orange',
+          pieces: [
+            { expr: '-3+6*x', from: 0, to: 1 },
+            { expr: '9-6*x', from: 1, to: 2 },
+            { expr: '6*x-15', from: 2, to: 3 },
+            { expr: '21-6*x', from: 3, to: 4 },
+          ],
+        },
+        {
+          label: 'α = 1,1 : diverge',
+          color: 'violet',
+          pieces: [
+            { expr: '-3+6.6*x', from: 0, to: 1 },
+            { expr: '11.52-7.92*x', from: 1, to: 2 },
+            { expr: '9.504*x-23.328', from: 2, to: 3 },
+            { expr: '39.4064-11.4048*x', from: 3, to: 4 },
+          ],
+        },
+      ],
+      horizontalLines: [{ y: 0, label: 'cible : écart nul', color: 'slate' }],
+    },
+  ),
+  direction: plan(
+    'Les directions de descente forment un demi-plan',
+    'En un point où ∇f = (1 ; 2), les directions d avec ∇f · d < 0 sont du côté opposé au gradient (zone colorée). −∇f = (−1 ; −2) en fait partie.',
+    {
+      xMin: -4, xMax: 4, yMin: -3, yMax: 3, pas: 1,
+      zones: [{ pts: [[-4, 2], [4, -2], [4, -3], [-4, -3]], color: 'orange', label: 'directions de descente', labelAt: [1.9, -2.4], opacity: 0.55 }],
+      droites: [{ a: 1, b: 2, c: 0, color: 'slate', dashed: true, label: '∇f · d = 0', labelAt: [-2.7, 2.2] }],
+      segments: [
+        { a: [0, 0], b: [1, 2], color: 'green', arrow: true, label: '∇f = (1 ; 2)', labelAt: [2.2, 2.2] },
+        { a: [0, 0], b: [-1, -2], color: 'orange', arrow: true, label: '−∇f', labelAt: [-1.7, -2.2] },
+      ],
+    },
+  ),
+  armijo: courbe(
+    'Le seuil d’Armijo',
+    'f(x) = (x − 3)² en x = 0, direction d = 6, donc ∇f · d = −36 ; avec c = 0,25 le seuil est 9 − 9α. Un pas est accepté tant que la courbe bleue reste sous la droite orange : ici α ≤ 0,75.',
+    {
+      xMin: 0, xMax: 1, yMin: -2, yMax: 10, xStep: 0.25, yStep: 2, xLabel: 'α',
+      curves: [
+        { label: 'f(x + αd)', color: 'blue', pieces: [{ expr: '(6*x-3)^2', from: 0, to: 1 }] },
+        { label: 'premier ordre : 9 − 36α', color: 'violet', pieces: [{ expr: '9-36*x', from: 0, to: 0.3 }] },
+        { label: 'seuil d’Armijo : 9 − 9α', color: 'orange', pieces: [{ expr: '9-9*x', from: 0, to: 1 }] },
+      ],
+      verticalLines: [{ x: 0.75, label: 'α ≤ 0,75 accepté', color: 'green' }],
+    },
+  ),
+  reductions: processus(
+    'La recherche par réductions',
+    'On part d’un pas α₀ et on le multiplie par β (entre 0 et 1) tant qu’il ne convient pas, avec une limite d’essais.',
+    {
+      direction: 'vertical',
+      steps: [
+        { label: 'Essayer α = α₀', kind: 'start', color: 'blue' },
+        { label: 'Le point x + αd est-il dans le domaine et vérifie-t-il Armijo ?', kind: 'decision', color: 'violet', branchLabel: 'Non', branchTarget: 'α devient βα, puis on réessaie' },
+        { label: 'Oui : pas accepté', sublabel: 'au-delà de la limite d’essais : échec signalé', kind: 'end', color: 'green' },
+      ],
+    },
+  ),
+  newton1: courbe(
+    'Newton : minimiser le modèle de Taylor',
+    'f(x) = x⁴ + x² ÷ 2 en x₀ = 1 : f′(1) = 5, f″(1) = 13. Le modèle quadratique (orange) a son minimum en 1 − 5 ÷ 13 = 8 ÷ 13 ≈ 0,62 : c’est x₁.',
+    {
+      xMin: -0.5, xMax: 1.3, yMin: 0, yMax: 2.5, xStep: 0.25, yStep: 0.5, xLabel: 'x', yLabel: 'y',
+      curves: [
+        { label: 'f(x) = x⁴ + x² ÷ 2', color: 'blue', pieces: [{ expr: 'x^4+x^2/2', from: -0.5, to: 1.15 }] },
+        { label: 'modèle de Taylor en 1', color: 'orange', pieces: [{ expr: '1.5+5*(x-1)+6.5*(x-1)^2', from: 0.15, to: 1.15 }] },
+      ],
+      points: [
+        { x: 1, y: 1.5, label: 'x₀ = 1', color: 'slate' },
+        { x: 0.6154, y: 0.5385, label: 'min du modèle', color: 'orange' },
+        { x: 0.6154, y: 0.3327, label: 'x₁ = 8 ÷ 13', color: 'green' },
+      ],
+    },
+  ),
+  newtonQuad: plan(
+    'Sur une quadratique, Newton arrive en un pas',
+    'f = (x − 3)² + 2(y − 2)² depuis (0 ; 0) : Newton va droit au minimum (3 ; 2) ; un pas de gradient (α = 0,25) s’arrête en (1,5 ; 2).',
+    {
+      xMin: -1.5, xMax: 8, yMin: -1.5, yMax: 5.5, pas: 1,
+      courbes: [
+        { pts: ellipse(3, 2, Math.sqrt(17), Math.sqrt(8.5)), color: 'slate', dashed: true },
+        { pts: ellipse(3, 2, 1.5, Math.sqrt(1.125)), color: 'slate', dashed: true },
+      ],
+      segments: [
+        { a: [0, 0], b: [2.85, 1.9], color: 'green', arrow: true, label: 'Newton : un pas', labelAt: [3.4, 0.4] },
+        { a: [0, 0], b: [1.38, 1.84], color: 'violet', arrow: true, label: 'gradient', labelAt: [0, 2.3] },
+      ],
+      points: [
+        { at: [0, 0], color: 'slate' },
+        { at: [3, 2], label: 'minimum (3 ; 2)', color: 'green' },
+        { at: [1.5, 2], color: 'violet' },
+      ],
+    },
+  ),
+  limites: courbe(
+    'Newton peut diverger loin du minimum',
+    'f(x) = √(1 + x²), strictement convexe, minimum en 0. Newton à pas entier donne xₖ₊₁ = −xₖ³ : depuis x₀ = 1,2, x₁ ≈ −1,73 puis x₂ ≈ 5,16. Les itérés s’éloignent en changeant de côté.',
+    {
+      xMin: -6, xMax: 6, yMin: 0, yMax: 6.5, xStep: 1, yStep: 1, xLabel: 'x', yLabel: 'y',
+      curves: [{ label: 'f(x) = √(1 + x²)', color: 'blue', pieces: [{ expr: 'sqrt(1+x^2)', from: -6, to: 6 }] }],
+      points: [
+        { x: 1.2, y: 1.562, label: 'x₀', color: 'orange' },
+        { x: -1.728, y: 1.997, label: 'x₁', color: 'orange' },
+        { x: 5.16, y: 5.256, label: 'x₂', color: 'violet' },
+        { x: 0, y: 1, label: 'minimum', color: 'green' },
+      ],
+    },
+  ),
+};
 
 // ==========================================================================
 // CHAPITRE 5 : INTRODUCTION AUX MÉTHODES NUMÉRIQUES
@@ -61,6 +208,7 @@ export const ANALYSE_CONVEXE_CH5: CurriculumChapter = {
             "• **Une variable** : xₖ₊₁ = xₖ − αf′(xₖ).\n" +
             "• **Exemple** : f = (x − 3)², x₀ = 0, α = 1 ÷ 4 : x₁ = 1,5.",
           formula: { name: 'Descente de gradient', formula: 'x_{k+1} = x_k - \\alpha f\'(x_k)' },
+          visualSchema: FIG.descente,
           exercise: qcm(
             `${C5}_p1_q1`,
             "Pour f(x) = x², avec x₀ = 4 et le pas α = 0,25, que valent x₁ et x₂ ?",
@@ -98,6 +246,7 @@ export const ANALYSE_CONVEXE_CH5: CurriculumChapter = {
             "• **Pour (x − 3)²** : xₖ₊₁ − 3 = (1 − 2α)(xₖ − 3), convergence si 0 < α < 1.\n" +
             "• **α = 1** : la suite alterne entre 0 et 6 ; **α > 1** : elle diverge.\n" +
             "• **Un pas** qui convient à une fonction n’est pas bon pour toutes.",
+          visualSchema: FIG.pas,
           exercise: qcm(
             `${C5}_p1_q3`,
             "Pour f(x) = 4(x − 1)², l’itération s’écrit xₖ₊₁ − 1 = (1 − 8α)(xₖ − 1). Pour quels pas la convergence est-elle garantie pour tout point initial ?",
@@ -224,6 +373,7 @@ export const ANALYSE_CONVEXE_CH5: CurriculumChapter = {
             "d est une direction de descente en x si ∇f(x) · d < 0.\n" +
             "• **Exemple** : d = −∇f(x) dès que le gradient est non nul.\n" +
             "• **Sens** : f diminue au premier ordre quand on avance un peu dans la direction d.",
+          visualSchema: FIG.direction,
           formula: { name: 'Direction de descente', formula: '\\nabla f(x)^T d < 0' },
           exercise: qcm(
             `${C5}_p2_q1`,
@@ -243,6 +393,7 @@ export const ANALYSE_CONVEXE_CH5: CurriculumChapter = {
             "Un pas α vérifie Armijo si f(x + αd) ≤ f(x) + cα ∇f(x) · d, avec 0 < c < 1.\n" +
             "• **Sens** : la baisse obtenue doit être au moins une fraction c de la baisse prévue au premier ordre.\n" +
             "• **c** est un choix d’implémentation (souvent très petit).",
+          visualSchema: FIG.armijo,
           formula: { name: 'Armijo', formula: 'f(x+\\alpha d) \\le f(x) + c\\,\\alpha\\,\\nabla f(x)^T d' },
           exercise: trou(
             `${C5}_p2_q2`,
@@ -282,6 +433,7 @@ export const ANALYSE_CONVEXE_CH5: CurriculumChapter = {
             "• **Essayer** α = α₀.\n" +
             "• **Tant que** le point sort du domaine ou que Armijo échoue : α devient βα.\n" +
             "• **Prévoir** une limite de réductions et signaler un échec.",
+          visualSchema: FIG.reductions,
           exercise: qcm(
             `${C5}_p2_q4`,
             "Avec α₀ = 2 et β = 0,5, les essais α = 2 puis α = 1 sont refusés. Quel pas essaie-t-on ensuite ?",
@@ -408,6 +560,7 @@ export const ANALYSE_CONVEXE_CH5: CurriculumChapter = {
             "En une variable : xₖ₊₁ = xₖ − f′(xₖ) ÷ f″(xₖ), si f″(xₖ) ≠ 0.\n" +
             "• **Exemple** : x⁴ + x² ÷ 2 depuis 1 donne 8 ÷ 13.\n" +
             "• **Contrôle** : vérifier que f diminue.",
+          visualSchema: FIG.newton1,
           formula: { name: 'Newton (une variable)', formula: "x_{k+1} = x_k - \\dfrac{f'(x_k)}{f''(x_k)}" },
           exercise: qcm(
             `${C5}_p3_q2`,
@@ -427,6 +580,7 @@ export const ANALYSE_CONVEXE_CH5: CurriculumChapter = {
             "Pour une quadratique de hessienne définie positive, le modèle de Taylor est exact.\n" +
             "• **Conséquence** : un pas entier atteint le minimum en une seule étape.\n" +
             "• **Exemple** : (x − 3)² + 2(y − 2)², d = (3 − x ; 2 − y).",
+          visualSchema: FIG.newtonQuad,
           exercise: qcm(
             `${C5}_p3_q3`,
             "Pour f(x, y) = (x − 1)² + 3(y + 2)², que donne un pas entier de Newton depuis le point (5 ; 5) ?",
@@ -470,6 +624,7 @@ export const ANALYSE_CONVEXE_CH5: CurriculumChapter = {
             "• **Loin** : même une fonction strictement convexe peut faire diverger le pas entier.\n" +
             "• **Exemple** : √(1 + x²) donne xₖ₊₁ = −xₖ³.\n" +
             "• **Remèdes** : amortissement, recherche d’Armijo, régularisation H + τI.",
+          visualSchema: FIG.limites,
           exercise: qcm(
             `${C5}_p3_q5`,
             "Pour f(x) = √(1 + x²), Newton à pas entier donne xₖ₊₁ = −xₖ³. Depuis x₀ = 1,5, que vaut x₁ et que conclure ?",

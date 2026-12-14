@@ -1,7 +1,126 @@
 import type { CurriculumChapter } from '../../../../lib/curriculum/types';
 import { makePoint, qcm, relier, relierStep, trou, vraiFaux } from './_helpers';
+import { courbe, plan } from './_figures';
 
 const C3 = 'lmd_entd_l2_analyse_convexe_ch3';
+
+const FIG = {
+  bord: courbe(
+    'Un minimum au bord, sans dérivée nulle',
+    'f(x) = x sur [0 ; 1] : le minimum est atteint en 0, au bord, alors que f′(0) = 1 n’est pas nul.',
+    {
+      xMin: -0.5, xMax: 1.5, yMin: -0.5, yMax: 1.5, xStep: 0.5, yStep: 0.5,
+      curves: [{ label: 'y = x sur [0 ; 1]', color: 'blue', pieces: [{ expr: 'x', from: 0, to: 1, includeFrom: true, includeTo: true }] }],
+      points: [{ x: 0, y: 0, label: 'minimum au bord', color: 'green' }],
+    },
+  ),
+  niveaux: plan(
+    'Courbes de niveau d’une perte',
+    'F(x, y) = (x − 8)² + (y − 6)² : la courbe F = c est le cercle de centre (8 ; 6) et de rayon √c. Plus on se rapproche du centre, plus la perte est faible.',
+    {
+      xMin: 0, xMax: 14, yMin: 0, yMax: 12, pas: 2,
+      cercles: [
+        { c: [8, 6], r: 2, color: 'blue', label: 'F = 4', labelAt: [8, 8.5] },
+        { c: [8, 6], r: 4, color: 'violet', label: 'F = 16', labelAt: [8, 10.5] },
+      ],
+      points: [{ at: [8, 6], label: '(8 ; 6) : perte nulle', color: 'green' }],
+    },
+  ),
+  selle: courbe(
+    'Un point selle : deux courbures opposées',
+    'f(x, y) = x² − y² en (0 ; 0) : sur l’axe des x, f = x² monte des deux côtés ; sur l’axe des y, f = −y² descend. Ni minimum ni maximum : un point selle.',
+    {
+      xMin: -2, xMax: 2, yMin: -4, yMax: 4, xStep: 1, yStep: 1, xLabel: 'x ou y',
+      curves: [
+        { label: 'sur l’axe des x : x²', color: 'blue', pieces: [{ expr: 'x^2', from: -2, to: 2 }] },
+        { label: 'sur l’axe des y : −y²', color: 'orange', pieces: [{ expr: '-x^2', from: -2, to: 2 }] },
+      ],
+      points: [{ x: 0, y: 0, label: 'selle', color: 'violet' }],
+    },
+  ),
+  plusieurs: courbe(
+    'Plusieurs points critiques de natures différentes',
+    'Coupe y = 0 de (x² − 1)² + y² : deux minimums en x = −1 et x = 1, et en x = 0 un point qui est un maximum sur cette coupe mais un minimum dans la direction y : un point selle.',
+    {
+      xMin: -1.8, xMax: 1.8, yMin: -0.5, yMax: 5.5, xStep: 0.5, yStep: 1,
+      curves: [{ label: 'y = (x² − 1)²', color: 'blue', pieces: [{ expr: '(x^2-1)^2', from: -1.8, to: 1.8 }] }],
+      points: [
+        { x: -1, y: 0, label: 'minimum', color: 'green' },
+        { x: 1, y: 0, label: 'minimum', color: 'green' },
+        { x: 0, y: 1, label: 'selle', color: 'violet' },
+      ],
+    },
+  ),
+  localGlobal: courbe(
+    'Minimum local, mais pas global',
+    'f(x) = x³ − 3x : x = 1 est un minimum local strict (valeur −2), mais f descend vers −∞ à gauche, donc ce minimum n’est pas global.',
+    {
+      xMin: -2.5, xMax: 2.5, yMin: -9, yMax: 9, xStep: 0.5, yStep: 2,
+      curves: [{ label: 'y = x³ − 3x', color: 'blue', pieces: [{ expr: 'x^3-3x', from: -2.5, to: 2.5 }] }],
+      points: [{ x: 1, y: -2, label: 'minimum local (1 ; −2)', color: 'green' }],
+    },
+  ),
+  exp: courbe(
+    'Strictement convexe, sans minimum atteint',
+    'eˣ est strictement convexe et s’approche de 0 vers la gauche sans jamais l’atteindre : son infimum 0 n’est pas un minimum.',
+    {
+      xMin: -4, xMax: 2, yMin: -0.5, yMax: 7.5, xStep: 1, yStep: 1,
+      curves: [{ label: 'y = eˣ', color: 'blue', pieces: [{ expr: 'exp(x)', from: -4, to: 2 }] }],
+      horizontalLines: [{ y: 0, label: 'infimum 0, jamais atteint', color: 'orange' }],
+    },
+  ),
+  benefice: courbe(
+    'Maximiser un bénéfice concave',
+    'Π(q) = −3q² + 90q − 100 : la courbe est en cloche (Π″ = −6 < 0) ; le sommet est en q = 15, pour un bénéfice de 575.',
+    {
+      xMin: 0, xMax: 30, yMin: -150, yMax: 650, xStep: 5, yStep: 100, xLabel: 'q', yLabel: 'Π',
+      curves: [{ label: 'Π(q)', color: 'green', pieces: [{ expr: '-3x^2+90x-100', from: 0, to: 30 }] }],
+      points: [{ x: 15, y: 575, label: 'maximum (15 ; 575)', color: 'green' }],
+    },
+  ),
+  plafond: courbe(
+    'Un optimum bloqué par un plafond',
+    'N(x) = 80 ln(1 + x) − 10x culmine en x = 7 ; avec le plafond x ≤ 4, N est encore croissante, et l’optimum est au bord x = 4.',
+    {
+      xMin: 0, xMax: 12, yMin: 0, yMax: 110, xStep: 1, yStep: 20,
+      curves: [{ label: 'N(x)', color: 'blue', pieces: [{ expr: '80*ln(1+x)-10*x', from: 0, to: 12 }] }],
+      verticalLines: [{ x: 4, label: 'plafond x = 4', color: 'orange' }],
+      points: [
+        { x: 7, y: 96.4, label: 'sommet libre x = 7', color: 'slate' },
+        { x: 4, y: 88.8, label: 'optimum sous plafond', color: 'orange' },
+      ],
+    },
+  ),
+  coutMoyen: courbe(
+    'Minimiser un coût moyen',
+    'A(q) = q + 36 ÷ q : la charge fixe répartie domine pour q petit, le terme q pour q grand ; le minimum est en q = 6, de valeur 12.',
+    {
+      xMin: 0, xMax: 15, yMin: 0, yMax: 30, xStep: 1, yStep: 5, xLabel: 'q', yLabel: 'A',
+      curves: [{ label: 'A(q) = q + 36 ÷ q', color: 'blue', pieces: [{ expr: 'x+36/x', from: 1.5, to: 15 }] }],
+      points: [{ x: 6, y: 12, label: 'minimum (6 ; 12)', color: 'green' }],
+    },
+  ),
+  moindresCarres: plan(
+    'Droite des moindres carrés et résidus',
+    'Données t = 0, 1, 2, 3 et y = 2, 3, 5, 6 : les équations normales 4a + 6b = 16 et 6a + 14b = 31 donnent la droite 1,9 + 1,4t. Les petits traits rouges sont les résidus (−0,1 ; 0,3 ; −0,3 ; 0,1), dont on minimise la moyenne des carrés.',
+    {
+      xMin: -0.5, xMax: 4, yMin: 0, yMax: 7.5, pas: 1, xLabel: 't',
+      droites: [{ a: -1.4, b: 1, c: 1.9, color: 'blue', label: 'y = 1,9 + 1,4t', labelAt: [3.1, 7.1] }],
+      segments: [
+        { a: [0, 2], b: [0, 1.9], color: 'red', width: 4 },
+        { a: [1, 3], b: [1, 3.3], color: 'red', width: 4 },
+        { a: [2, 5], b: [2, 4.7], color: 'red', width: 4 },
+        { a: [3, 6], b: [3, 6.1], color: 'red', width: 4 },
+      ],
+      points: [
+        { at: [0, 2], color: 'orange' },
+        { at: [1, 3], color: 'orange' },
+        { at: [2, 5], color: 'orange' },
+        { at: [3, 6], color: 'orange' },
+      ],
+    },
+  ),
+};
 
 // ==========================================================================
 // CHAPITRE 3 : OPTIMISATION SANS CONTRAINTES
@@ -96,6 +215,7 @@ export const ANALYSE_CONVEXE_CH3: CurriculumChapter = {
             "La condition f′ = 0 ne concerne que les points intérieurs.\n" +
             "• **Exemple** : f(x) = x sur [0 ; 1] atteint son minimum en 0, alors que f′(0) = 1.\n" +
             "• **Réflexe** : sur un domaine fermé, étudier aussi le bord.",
+          visualSchema: FIG.bord,
           exercise: qcm(
             `${C3}_p1_q3`,
             "Où la fonction f(x) = 3x + 1 atteint-elle son minimum sur [2 ; 5] ?",
@@ -140,6 +260,7 @@ export const ANALYSE_CONVEXE_CH3: CurriculumChapter = {
             "• **Pour (x − 8)² + (y − 6)²** : cercles de centre (8 ; 6) et de rayon √c.\n" +
             "• **Se rapprocher du centre** réduit la perte.\n" +
             "• **Le gradient** est orthogonal aux courbes de niveau.",
+          visualSchema: FIG.niveaux,
           exercise: trou(
             `${C3}_p1_q5`,
             "Pour F(x, y) = (x − 1)² + (y + 2)², la courbe de niveau F = 9 est un cercle de centre (1 ; −2) et de rayon ___.",
@@ -275,6 +396,7 @@ export const ANALYSE_CONVEXE_CH3: CurriculumChapter = {
             "• **x² + 2y²** : minimum, courbures 2 et 4.\n" +
             "• **−x² − 2y²** : maximum.\n" +
             "• **x² − y²** : point selle, positive sur un axe, négative sur l’autre.",
+          visualSchema: FIG.selle,
           exercise: qcm(
             `${C3}_p2_q3`,
             "Quelle est la nature du point critique (0 ; 0) de f(x, y) = 3x² − 5y² ?",
@@ -312,6 +434,7 @@ export const ANALYSE_CONVEXE_CH3: CurriculumChapter = {
             "• **Exemple** : (x² − 1)² + y², points critiques (−1 ; 0), (0 ; 0), (1 ; 0).\n" +
             "• **En (±1 ; 0)** : minimums ; **en (0 ; 0)** : selle.\n" +
             "• **Méthode** : classer chaque point, puis comparer les valeurs.",
+          visualSchema: FIG.plusieurs,
           exercise: qcm(
             `${C3}_p2_q5`,
             "Pour f(x, y) = (x² − 4)² + y², dont les points critiques sont (−2 ; 0), (0 ; 0) et (2 ; 0), que peut-on dire ?",
@@ -335,6 +458,7 @@ export const ANALYSE_CONVEXE_CH3: CurriculumChapter = {
             "Le second ordre ne donne qu’une conclusion locale.\n" +
             "• **Pour la globalité** : convexité, comparaison des valeurs, ou minoration directe (f ≥ 0).\n" +
             "• **Un minimum local strict** peut ne pas être global si la fonction descend ailleurs.",
+          visualSchema: FIG.localGlobal,
           exercise: vraiFaux(
             `${C3}_p2_q6`,
             "Vrai ou faux : un minimum local strict obtenu par le test de la hessienne est toujours un minimum global.",
@@ -422,6 +546,7 @@ export const ANALYSE_CONVEXE_CH3: CurriculumChapter = {
             "La convexité aide à certifier un minimum, pas à le faire exister.\n" +
             "• **Exemple** : eˣ est strictement convexe sur ℝ, mais son infimum 0 n’est jamais atteint.\n" +
             "• **L’existence** vient d’ailleurs : compacité, coercivité ou candidat explicite.",
+          visualSchema: FIG.exp,
           exercise: vraiFaux(
             `${C3}_p3_q2`,
             "Vrai ou faux : une fonction strictement convexe sur ℝ atteint toujours son minimum.",
@@ -440,6 +565,7 @@ export const ANALYSE_CONVEXE_CH3: CurriculumChapter = {
             "• **Vérifier** la concavité : Π″ < 0.\n" +
             "• **Résoudre** Π′(q) = 0 et vérifier que la solution est dans le domaine.\n" +
             "• **Exemple** : Π(q) = −3q² + 90q − 100, q* = 15, Π = 575.",
+          visualSchema: FIG.benefice,
           exercise: qcm(
             `${C3}_p3_q3`,
             "Un bénéfice vaut Π(q) = −2q² + 80q − 150 (milliers de FCFA) pour 0 ≤ q ≤ 40. Quel est le bénéfice maximal ?",
@@ -459,6 +585,7 @@ export const ANALYSE_CONVEXE_CH3: CurriculumChapter = {
             "• **Exemple** : N(x) = 80 ln(1 + x) − 10x, N′ = 0 en x = 7.\n" +
             "• **Avec x ≤ 4** : N est encore croissante, l’optimum est 4, au bord.\n" +
             "• **Règle** : si le point critique sort du domaine, l’optimum est au bord le plus proche.",
+          visualSchema: FIG.plafond,
           exercise: qcm(
             `${C3}_p3_q4`,
             "Un gain net vaut N(x) = 60 ln(1 + x) − 12x pour x ≥ 0. Où est son maximum, et que devient-il si l’on impose x ≤ 3 ?",
@@ -483,6 +610,7 @@ export const ANALYSE_CONVEXE_CH3: CurriculumChapter = {
             "• **Exemple** : A(q) = q + 36 ÷ q, A′ = 1 − 36 ÷ q².\n" +
             "• **Minimum** en q = 6, valeur 12.\n" +
             "• **Certificat** : A(q) − 12 = (q − 6)² ÷ q ≥ 0 pour q > 0.",
+          visualSchema: FIG.coutMoyen,
           exercise: qcm(
             `${C3}_p3_q5`,
             "Quel est le minimum du coût moyen A(q) = q + 49 ÷ q pour q > 0 ?",
@@ -638,6 +766,7 @@ export const ANALYSE_CONVEXE_CH3: CurriculumChapter = {
             "• **Écrire** ma + bΣtᵢ = Σyᵢ et aΣtᵢ + bΣtᵢ² = Σtᵢyᵢ.\n" +
             "• **Résoudre** le système 2 × 2.\n" +
             "• **Exemple** : 4a + 6b = 16, 6a + 14b = 31, d’où a = 1,9 et b = 1,4.",
+          visualSchema: FIG.moindresCarres,
           exercise: qcm(
             `${C3}_p4_q4`,
             "Pour t = 0, 1, 2 et y = 1, 4, 4, les équations normales sont 3a + 3b = 9 et 3a + 5b = 12. Quelle est la droite ajustée ?",

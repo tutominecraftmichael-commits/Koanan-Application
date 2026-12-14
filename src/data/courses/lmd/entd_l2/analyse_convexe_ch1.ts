@@ -1,7 +1,172 @@
 import type { CurriculumChapter } from '../../../../lib/curriculum/types';
 import { makePoint, qcm, relier, relierStep, trou, vraiFaux } from './_helpers';
+import { ellipse, param, plan } from './_figures';
 
 const C1 = 'lmd_entd_l2_analyse_convexe_ch1';
+
+const FIG = {
+  scalaire: plan(
+    'Deux vecteurs orthogonaux',
+    'a = (1 ; 1) et d = (2 ; −2) : ⟨a, d⟩ = 2 − 2 = 0, les vecteurs sont perpendiculaires ; se déplacer selon d garde x₁ + x₂ constant.',
+    {
+      xMin: -1, xMax: 4, yMin: -3, yMax: 3, pas: 1, xLabel: 'x₁', yLabel: 'x₂',
+      segments: [
+        { a: [0, 0], b: [1, 1], color: 'blue', arrow: true },
+        { a: [0, 0], b: [2, -2], color: 'orange', arrow: true },
+      ],
+      courbes: [{ pts: [[0.25, 0.25], [0.5, 0], [0.25, -0.25]], color: 'slate', width: 1.5 }],
+      textes: [
+        { at: [1.6, 1.3], text: 'a = (1 ; 1)', color: 'blue', bold: true },
+        { at: [2.9, -2.2], text: 'd = (2 ; −2)', color: 'orange', bold: true },
+        { at: [2.6, 0.6], text: '⟨a, d⟩ = 0', color: 'violet', bold: true, size: 12 },
+      ],
+    },
+  ),
+  normes: plan(
+    'Les boules unité des trois normes',
+    '‖x‖₁ ≤ 1 est un losange, ‖x‖₂ ≤ 1 un disque, ‖x‖∞ ≤ 1 un carré : le losange est dans le disque, lui-même dans le carré, ce qui traduit ‖x‖∞ ≤ ‖x‖₂ ≤ ‖x‖₁.',
+    {
+      xMin: -1.5, xMax: 3.4, yMin: -1.5, yMax: 1.5, pas: 0.5, xLabel: 'x₁', yLabel: 'x₂',
+      courbes: [
+        { pts: [[1, 1], [-1, 1], [-1, -1], [1, -1], [1, 1]], color: 'green', width: 2.5 },
+        { pts: [[1, 0], [0, 1], [-1, 0], [0, -1], [1, 0]], color: 'orange', width: 2.5 },
+      ],
+      cercles: [{ c: [0, 0], r: 1, color: 'blue' }],
+      textes: [
+        { at: [2.4, 1.25], text: 'carré : norme ∞', color: 'green', bold: true },
+        { at: [2.4, 0.85], text: 'disque : norme 2', color: 'blue', bold: true },
+        { at: [2.4, 0.45], text: 'losange : norme 1', color: 'orange', bold: true },
+      ],
+    },
+  ),
+  distance: plan(
+    'Distance euclidienne entre deux plans d’action',
+    'A = (2 ; 5) et B = (5 ; 1) : B − A = (3 ; −4), donc d₂(A, B) = √(9 + 16) = 5, l’hypoténuse du triangle rectangle de côtés 3 et 4.',
+    {
+      xMin: 0, xMax: 7, yMin: 0, yMax: 6, pas: 1,
+      segments: [
+        { a: [2, 5], b: [5, 1], color: 'blue', width: 3 },
+        { a: [2, 5], b: [2, 1], color: 'slate', dashed: true },
+        { a: [2, 1], b: [5, 1], color: 'slate', dashed: true },
+      ],
+      points: [
+        { at: [2, 5], label: 'A', color: 'blue' },
+        { at: [5, 1], label: 'B', color: 'blue' },
+      ],
+      textes: [
+        { at: [4.3, 3.4], text: 'd₂ = 5', color: 'blue', bold: true, size: 13 },
+        { at: [1.6, 3.1], text: '4', color: 'slate', bold: true },
+        { at: [3.5, 0.6], text: '3', color: 'slate', bold: true },
+      ],
+    },
+  ),
+  boules: plan(
+    'Boule ouverte et boule fermée',
+    'À gauche, la boule ouverte ‖x − a‖ < r : le bord (en pointillés) n’en fait pas partie. À droite, la boule fermée ‖x − a‖ ≤ r contient son bord.',
+    {
+      xMin: -0.5, xMax: 9, yMin: -0.6, yMax: 4, pas: 0, axes: false,
+      cercles: [
+        { c: [2, 1.5], r: 1.5, color: 'blue', fill: true, dashed: true },
+        { c: [6.5, 1.5], r: 1.5, color: 'green', fill: true },
+      ],
+      segments: [
+        { a: [2, 1.5], b: [3.5, 1.5], color: 'slate', width: 1.5 },
+        { a: [6.5, 1.5], b: [8, 1.5], color: 'slate', width: 1.5 },
+      ],
+      points: [
+        { at: [2, 1.5], label: 'a', color: 'blue', dx: -4, dy: 16 },
+        { at: [6.5, 1.5], label: 'a', color: 'green', dx: -4, dy: 16 },
+      ],
+      textes: [
+        { at: [2.8, 1.8], text: 'r', color: 'slate', bold: true },
+        { at: [7.3, 1.8], text: 'r', color: 'slate', bold: true },
+        { at: [2, 3.5], text: 'ouverte : <', color: 'blue', bold: true, size: 12 },
+        { at: [6.5, 3.5], text: 'fermée : ≤', color: 'green', bold: true, size: 12 },
+      ],
+    },
+  ),
+  position: plan(
+    'Intérieur, frontière, extérieur',
+    'Pour x ≥ 0, y ≥ 0, x + y ≤ 10 : (3 ; 3) vérifie tout strictement (intérieur), (6 ; 4) sature x + y = 10 (frontière), (8 ; 5) viole x + y ≤ 10 (extérieur).',
+    {
+      xMin: 0, xMax: 11, yMin: 0, yMax: 11, pas: 1,
+      zones: [{ pts: [[0, 0], [10, 0], [0, 10]], color: 'blue' }],
+      points: [
+        { at: [3, 3], label: 'intérieur', color: 'green' },
+        { at: [6, 4], label: 'frontière', color: 'orange' },
+        { at: [8, 5], label: 'extérieur', color: 'red' },
+      ],
+    },
+  ),
+  chemins: plan(
+    'Une limite doit être la même par tous les chemins',
+    'F(x, y) = xy ÷ (x² + y²) : en arrivant vers (0 ; 0) par l’axe y = 0, F vaut 0 ; par la droite y = x, F vaut 1 ÷ 2. Les deux valeurs diffèrent : pas de limite en (0 ; 0).',
+    {
+      xMin: -1, xMax: 4, yMin: -1.5, yMax: 3.5, pas: 1,
+      segments: [
+        { a: [3.6, 0], b: [0.25, 0], color: 'blue', arrow: true, width: 3 },
+        { a: [3.1, 3.1], b: [0.25, 0.25], color: 'orange', arrow: true, width: 3 },
+      ],
+      points: [{ at: [0, 0], color: 'red', hollow: true }],
+      textes: [
+        { at: [2.4, -0.6], text: 'chemin y = 0 : F = 0', color: 'blue', bold: true },
+        { at: [1.2, 2.3], text: 'chemin y = x : F = 1 ÷ 2', color: 'orange', bold: true },
+      ],
+    },
+  ),
+  gradient: plan(
+    'Gradient, plus forte descente et ligne de niveau',
+    'f(x, y) = x² + y² au point a = (3 ; 4) : ∇f(a) = (6 ; 8) est perpendiculaire à la ligne de niveau ; −∇f(a) donne la plus forte descente ; le long de la ligne de niveau, la dérivée directionnelle est nulle.',
+    {
+      xMin: -1, xMax: 7, yMin: -1, yMax: 7, pas: 1,
+      cercles: [
+        { c: [0, 0], r: 3, color: 'slate', dashed: true },
+        { c: [0, 0], r: 5, color: 'blue' },
+      ],
+      segments: [
+        { a: [3, 4], b: [4.2, 5.6], color: 'green', arrow: true, width: 3 },
+        { a: [3, 4], b: [1.8, 2.4], color: 'red', arrow: true, width: 3 },
+        { a: [3, 4], b: [4.44, 2.92], color: 'violet', arrow: true, width: 2 },
+      ],
+      points: [{ at: [3, 4], label: 'a', color: 'slate', dx: -14, dy: -6 }],
+      textes: [
+        { at: [4.6, 6.1], text: '∇f(a)', color: 'green', bold: true, size: 12 },
+        { at: [1.2, 1.9], text: '−∇f(a)', color: 'red', bold: true, size: 12 },
+        { at: [5.4, 2.6], text: 'tangente : 0', color: 'violet', bold: true },
+        { at: [5.6, 0.5], text: 'f = 25', color: 'blue', bold: true },
+      ],
+    },
+  ),
+  formes: plan(
+    'Lignes de niveau : forme définie positive ou indéfinie',
+    'À gauche, q(x, y) = x² + 2y², définie positive : ses lignes de niveau sont des ellipses autour d’un minimum. À droite, q(x, y) = x² − y², indéfinie : des hyperboles, avec un col au centre.',
+    {
+      xMin: -7, xMax: 7, yMin: -3, yMax: 3.6, pas: 0, axes: false,
+      courbes: [
+        { pts: ellipse(-4, 0, 2, Math.SQRT2), color: 'blue' },
+        { pts: ellipse(-4, 0, 1, Math.SQRT1_2), color: 'blue' },
+        { pts: param((t) => 4 + Math.cosh(t), (t) => Math.sinh(t), -1.5, 1.5), color: 'orange' },
+        { pts: param((t) => 4 - Math.cosh(t), (t) => Math.sinh(t), -1.5, 1.5), color: 'orange' },
+        { pts: param((t) => 4 + Math.sinh(t), (t) => Math.cosh(t), -1.5, 1.5), color: 'violet' },
+        { pts: param((t) => 4 + Math.sinh(t), (t) => -Math.cosh(t), -1.5, 1.5), color: 'violet' },
+      ],
+      segments: [
+        { a: [1.7, -2.3], b: [6.3, 2.3], color: 'slate', dashed: true, width: 1.2 },
+        { a: [1.7, 2.3], b: [6.3, -2.3], color: 'slate', dashed: true, width: 1.2 },
+      ],
+      points: [
+        { at: [-4, 0], color: 'green' },
+        { at: [4, 0], color: 'red' },
+      ],
+      textes: [
+        { at: [-4, 3.1], text: 'définie positive : ellipses', color: 'blue', bold: true, size: 12 },
+        { at: [4, 3.1], text: 'indéfinie : hyperboles', color: 'orange', bold: true, size: 12 },
+        { at: [-4, -2], text: 'minimum au centre', color: 'green', bold: true },
+        { at: [4.9, -0.35], text: 'col', color: 'red', bold: true },
+      ],
+    },
+  ),
+};
 
 // ==========================================================================
 // CHAPITRE 1 : RAPPELS ET FONDATIONS TOPOLOGIQUES
@@ -84,6 +249,7 @@ export const ANALYSE_CONVEXE_CH1: CurriculumChapter = {
             "• **Orthogonaux** : produit scalaire nul.\n" +
             "• **Exemple** : a = (1, 1), d = (2, −2) ; ⟨a, d⟩ = 2 − 2 = 0, le déplacement d garde le budget x₁ + x₂ constant.",
           formula: { name: 'Produit scalaire', formula: '\\langle x, y \\rangle = x_1 y_1 + x_2 y_2 + \\dots + x_n y_n' },
+          visualSchema: FIG.scalaire,
           exercise: qcm(
             `${C1}_p1_q2`,
             "Calculer le produit scalaire de u = (2, 3) et v = (4, −1).",
@@ -104,6 +270,7 @@ export const ANALYSE_CONVEXE_CH1: CurriculumChapter = {
             "• **Norme 2** : ‖x‖₂ = racine de la somme des xᵢ².\n" +
             "• **Norme infinie** : ‖x‖∞ = plus grand |xᵢ|.\n" +
             "• **Exemple** : x = (3, −4) donne 7, 5 et 4.",
+          visualSchema: FIG.normes,
           formula: { name: 'Normes', formula: '\\|x\\|_1 = \\sum_i |x_i| \\qquad \\|x\\|_2 = \\sqrt{\\sum_i x_i^2} \\qquad \\|x\\|_\\infty = \\max_i |x_i|' },
           exercise: qcm(
             `${C1}_p1_q3`,
@@ -124,6 +291,7 @@ export const ANALYSE_CONVEXE_CH1: CurriculumChapter = {
             "• **Propriétés** : positive, symétrique, nulle seulement si x = y, inégalité triangulaire.\n" +
             "• **Exemple** : A = (2, 5), B = (5, 1) ; B − A = (3, −4) ; d₂ = 5.\n" +
             "• **Unité** : celle des coordonnées, ce n’est pas un bénéfice.",
+          visualSchema: FIG.distance,
           exercise: qcm(
             `${C1}_p1_q4`,
             "Deux plans d’action sont P = (1, 2) et Q = (7, 10). Quelle est la distance euclidienne d₂(P, Q) ?",
@@ -227,6 +395,7 @@ export const ANALYSE_CONVEXE_CH1: CurriculumChapter = {
             "• **Boule ouverte** B(a, r) : points x tels que ‖x − a‖ < r ; boule fermée avec ≤.\n" +
             "• **Ouvert** : chaque point possède une boule contenue dans l’ensemble.\n" +
             "• **Fermé** : complémentaire ouvert ; il contient les limites de ses suites convergentes.",
+          visualSchema: FIG.boules,
           exercise: vraiFaux(
             `${C1}_p2_q1`,
             "Vrai ou faux : le quadrant strictement positif {x > 0, y > 0} est fermé, car il contient la limite de la suite (1 ÷ k, 2 ÷ k).",
@@ -246,6 +415,7 @@ export const ANALYSE_CONVEXE_CH1: CurriculumChapter = {
             "• **Frontière** : le point est admissible et au moins une inégalité est une égalité.\n" +
             "• **Extérieur** : au moins une inégalité est violée.\n" +
             "• **Exemple** : pour x ≥ 0, y ≥ 0, x + y ≤ 10, le point (6, 4) est sur la frontière.",
+          visualSchema: FIG.position,
           exercise: qcm(
             `${C1}_p2_q2`,
             "On considère K = {x ≥ 0, y ≥ 0, 2x + y ≤ 8}. Où se situe le point (2, 4) ?",
@@ -391,6 +561,7 @@ export const ANALYSE_CONVEXE_CH1: CurriculumChapter = {
             "• **Exemple** : F(x, y) = xy ÷ (x² + y²) vaut 0 sur y = 0 et 1 ÷ 2 sur y = x.\n" +
             "• **Conclusion** : pas de limite en (0, 0).\n" +
             "• **Piège** : tester seulement les deux axes ne suffit pas.",
+          visualSchema: FIG.chemins,
           exercise: vraiFaux(
             `${C1}_p3_q1`,
             "Vrai ou faux : si une fonction de deux variables tend vers la même valeur le long de l’axe des x et le long de l’axe des y, elle admet forcément une limite en (0, 0).",
@@ -429,6 +600,7 @@ export const ANALYSE_CONVEXE_CH1: CurriculumChapter = {
             "• **Négative** : f diminue.\n" +
             "• **Plus forte descente** : d = −∇f(a), quand le gradient est non nul.",
           formula: { name: 'Dérivée directionnelle', formula: 'D_d f(a) = \\nabla f(a)^T d' },
+          visualSchema: FIG.gradient,
           exercise: qcm(
             `${C1}_p3_q3`,
             "En un point a, le gradient d’un coût vaut ∇f(a) = (4, −3). Quelle est la dérivée dans la direction d = (1, 2), et que conclure ?",
@@ -631,6 +803,7 @@ export const ANALYSE_CONVEXE_CH1: CurriculumChapter = {
             "• **Définie négative** : a < 0 et ac − b² > 0.\n" +
             "• **Indéfinie** : ac − b² < 0.\n" +
             "• **Piège** : le déterminant seul ne distingue pas positive et négative.",
+          visualSchema: FIG.formes,
           exercise: qcm(
             `${C1}_p4_q4`,
             "Comment se classe la matrice symétrique H de lignes (−3, 1) et (1, −2) ?",
