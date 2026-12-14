@@ -50,11 +50,11 @@ const STEPS: Array<{ icon: React.ElementType; tone: Tone; title: string; text: s
   { icon: Flame, tone: 'sky', title: 'Révise chaque jour, allume ta bougie', text: 'Une mini-leçon, un exercice type devoir, une quête : ta bougie s’allume et ta série grandit.' },
 ];
 
-const FEATURES: Array<{ icon: React.ElementType; tone: Tone; title: string; text: string; badge?: string }> = [
+const FEATURES: Array<{ icon: React.ElementType; tone: Tone; title: string; text: string }> = [
   { icon: BookOpen, tone: 'blue', title: 'Des cours complets', text: 'Le programme de ta classe, découpé en mini-leçons claires, avec des schémas.' },
   { icon: PenLine, tone: 'orange', title: 'Exercices type devoir', text: 'Tu cherches sur papier, puis la correction avance pas à pas pour vérifier chaque étape.' },
   { icon: Timer, tone: 'amber', title: 'Devoirs blancs', text: 'Avant un devoir, entraîne-toi sur un sujet complet et chronométré, comme le jour J.' },
-  { icon: MessageCircleQuestion, tone: 'violet', title: '« Je ne comprends pas »', text: 'Ton tuteur t’explique autrement, à l’écrit ou à l’oral, jusqu’à ce que ce soit clair.', badge: 'Pro' },
+  { icon: MessageCircleQuestion, tone: 'violet', title: '« Je ne comprends pas »', text: 'Ton tuteur t’explique autrement, à l’écrit ou à l’oral, jusqu’à ce que ce soit clair.' },
   { icon: Flame, tone: 'sky', title: 'Bougie et quêtes', text: 'Une série à garder allumée et des quêtes adaptées à ta semaine de cours.' },
   { icon: Trophy, tone: 'emerald', title: 'La ligue de la semaine', text: 'Gagne de l’XP en révisant et monte de division avec les autres élèves.' },
 ];
@@ -106,10 +106,7 @@ export const FilmFeatures: React.FC = () => {
           <div className="kff-grid" style={{ marginTop: 30 }}>
             {FEATURES.map((f, i) => (
               <div key={f.title} className="kff-reveal kff-card" style={{ transitionDelay: `${(i % 3) * 90}ms`, background: '#FFFFFF', border: '1px solid #E2E8F0', borderRadius: 20, padding: 20, boxShadow: '0 1px 3px rgba(15,23,42,.06)' }}>
-                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-                  <IconTile tone={f.tone} icon={f.icon} size={46} />
-                  {f.badge && <span style={{ fontSize: 12, fontWeight: 900, color: '#FFFFFF', background: '#2563EB', borderRadius: 999, padding: '4px 10px' }}>{f.badge}</span>}
-                </div>
+                <IconTile tone={f.tone} icon={f.icon} size={46} />
                 <div style={{ marginTop: 14, fontWeight: 800, fontSize: 18 }}>{f.title}</div>
                 <div style={{ marginTop: 6, color: '#475569', fontSize: 15, lineHeight: 1.55 }}>{f.text}</div>
               </div>
