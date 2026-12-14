@@ -2433,6 +2433,65 @@ button.k-card:active, a.k-card:active { transform: scale(0.98); }
   .k-glow, .k-twinkle { animation: none; }
   .k-btn:active, button.k-card:active, a.k-card:active { transform: none; }
 }
+/* ===== Design « aube », lot 2 : la mini-leçon (fondateur 2026-12-14) ===== */
+
+/* Tuiles de réponse à relief (QCM, vrai/faux, mots à placer) : bleu choisi, vert juste, orange faux */
+.k-tile, .k-tile-sel, .k-tile-ok, .k-tile-bad, .k-tile-used {
+  border: 2px solid #CBD5E1;
+  background: #F6F8FB;
+  color: #0F172A;
+  box-shadow: 0 3px 0 #CBD5E1;
+  transition: transform 110ms ease, box-shadow 110ms ease, background-color 160ms ease, border-color 160ms ease;
+}
+.k-tile:not(:disabled):hover { background: #EEF3FA; }
+.k-tile:not(:disabled):active, .k-tile-sel:not(:disabled):active { transform: translateY(2px); box-shadow: 0 1px 0 #CBD5E1; }
+.k-tile-sel { border-color: #2563EB; background: #EAF2FF; color: #1E3A8A; box-shadow: 0 3px 0 #2563EB; }
+.k-tile-sel:not(:disabled):active { box-shadow: 0 1px 0 #2563EB; }
+.k-tile-ok { border-color: #22C55E; background: #E9F9EF; color: #14532D; box-shadow: 0 3px 0 #16A34A; }
+.k-tile-bad { border-color: #F97316; background: #FFF1E6; color: #7C2D12; box-shadow: 0 3px 0 #EA580C; }
+.k-tile-off { opacity: 0.5; box-shadow: none; }
+/* Mot déjà posé dans la phrase : sa place reste en creux, grisée */
+.k-tile-used { border-color: #DCE3EC; background: #DCE3EC; color: transparent; box-shadow: none; }
+.k-tile-used * { color: transparent !important; }
+.dark .k-tile { border-color: rgba(148, 178, 255, 0.20); background: #0E1830; color: #E2E8F0; box-shadow: 0 3px 0 rgba(148, 178, 255, 0.20); }
+.dark .k-tile:not(:disabled):hover { background: #13203D; }
+.dark .k-tile:not(:disabled):active { box-shadow: 0 1px 0 rgba(148, 178, 255, 0.20); }
+.dark .k-tile-sel { border-color: #60A5FA; background: rgba(37, 99, 235, 0.18); color: #DBEAFE; box-shadow: 0 3px 0 #3B82F6; }
+.dark .k-tile-ok { border-color: #4ADE80; background: rgba(34, 197, 94, 0.14); color: #BBF7D0; box-shadow: 0 3px 0 #16A34A; }
+.dark .k-tile-bad { border-color: #FB923C; background: rgba(249, 115, 22, 0.14); color: #FED7AA; box-shadow: 0 3px 0 #EA580C; }
+.dark .k-tile-used { border-color: rgba(148, 178, 255, 0.10); background: rgba(148, 178, 255, 0.10); }
+
+/* Bouton du bandeau de correction : vert si juste, orange sinon */
+.k-btn.k-btn-green { background: #16A34A; box-shadow: 0 4px 0 #15803D; }
+.k-btn.k-btn-green:hover { background: #15803D; }
+.k-btn.k-btn-green:active { box-shadow: 0 1px 0 #15803D; }
+.k-btn.k-btn-orange { background: #EA580C; box-shadow: 0 4px 0 #C2410C; }
+.k-btn.k-btn-orange:hover { background: #C2410C; }
+.k-btn.k-btn-orange:active { box-shadow: 0 1px 0 #C2410C; }
+
+/* Bandeau de correction qui monte depuis le bas ; l'icône rebondit une fois */
+.k-sheet-up { animation: k-sheet-up 280ms cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+@keyframes k-sheet-up { from { transform: translate3d(0, 100%, 0); } }
+.k-pop { animation: k-pop 420ms cubic-bezier(0.34, 1.56, 0.64, 1) 120ms backwards; }
+@keyframes k-pop { from { opacity: 0; transform: scale(0.3); } }
+
+/* Fin de leçon, le moment « film » : la bougie surgit, le halo bleu s'allume puis respire, un anneau s'élargit */
+.k-flame-halo {
+  background: radial-gradient(circle, rgba(56, 189, 248, 0.45) 0%, rgba(37, 99, 235, 0.18) 45%, rgba(37, 99, 235, 0) 70%);
+  animation: k-flame-halo-in 700ms cubic-bezier(0.22, 1, 0.36, 1) 200ms backwards, k-glow 3.2s ease-in-out 900ms infinite;
+}
+@keyframes k-flame-halo-in { from { opacity: 0; transform: scale(0.4); } }
+.k-flame-ring { opacity: 0; animation: k-flame-ring 1.1s ease-out 350ms; }
+@keyframes k-flame-ring { 0% { opacity: 0.9; transform: scale(0.5); } 100% { opacity: 0; transform: scale(1.25); } }
+.k-flame-pop { display: inline-flex; animation: k-flame-pop 650ms cubic-bezier(0.34, 1.56, 0.64, 1) backwards; }
+@keyframes k-flame-pop { 0% { opacity: 0; transform: scale(0.4) translate3d(0, 16px, 0); } 100% { opacity: 1; transform: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .k-sheet-up, .k-pop, .k-flame-pop, .k-flame-ring { animation: none; }
+  .k-flame-halo { animation: none; }
+  .k-tile:not(:disabled):active, .k-tile-sel:not(:disabled):active { transform: none; }
+}
+
 /* Mode jour adouci (fondateur, 2026-12-14 : « le mode jour aveugle les yeux ») : plus de blanc pur dans l'appli.
    Fond gris-bleu clair, surfaces blanc casse ; les encarts clairs restent un ton en dessous des cartes. */
 html.light body { background-color: #E7ECF3; }

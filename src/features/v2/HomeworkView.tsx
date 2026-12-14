@@ -21,7 +21,7 @@ import {
 import { questProgress, savedDailyQuests } from '../../lib/dailyQuests';
 import { hasSujetTemplate } from '../../lib/exam/examPrepRules';
 import { MathRenderer } from '../../components/common/MathRenderer';
-import { MasteryBar } from './SubjectGlyph';
+import { IconTile } from '../onboarding/burnout/ui';
 
 /** KONAN sérieux (2026-12-12) : un seul bleu pour toutes les matières, plus de sons de clic. */
 const ACCENT = '#2563EB';
@@ -93,19 +93,19 @@ export const HomeworkView: React.FC<Props> = ({ userId, grade: _grade, card, ini
   }
 
   return (
-    <div>
+    <div className="k-stagger">
       <BackButton label={card.title} onClick={() => { click(); onBack(); }} />
       <header className="mb-4 flex items-center gap-3 px-1">
         <div className="min-w-0">
-          <h1 className="text-[21px] font-semibold tracking-tight text-slate-900 dark:text-white">Mes devoirs</h1>
-          <p className="text-[13px] font-semibold text-slate-500 dark:text-slate-400">{card.title} · un plan de révision pour chaque devoir</p>
+          <h1 className="font-display text-[27px] font-black leading-tight text-slate-900 dark:text-white">Mes devoirs</h1>
+          <p className="text-[13.5px] text-slate-600 dark:text-slate-400">{card.title} · un plan de révision pour chaque devoir</p>
         </div>
       </header>
 
       {items.length === 0 ? (
-        <section className="rounded-xl border border-dashed border-slate-300 bg-slate-50 p-6 text-center dark:border-slate-700 dark:bg-slate-900/60">
-          <ClipboardList className="mx-auto h-7 w-7" style={{ color: ACCENT }} />
-          <h2 className="mt-2 text-[16px] font-semibold text-slate-900 dark:text-white">Aucun devoir prévu</h2>
+        <section className="k-card p-6 text-center">
+          <IconTile tone="amber" icon={ClipboardList} size={52} className="mx-auto" />
+          <h2 className="mt-3 font-display text-[19px] font-black text-slate-900 dark:text-white">Aucun devoir prévu</h2>
           <p className="mx-auto mt-1 max-w-xs text-[13px] leading-snug text-slate-600 dark:text-slate-400">
             Ajoute la date de ton prochain devoir et ses chapitres : KONAN te dit quoi réviser chaque jour.
           </p>
@@ -120,22 +120,22 @@ export const HomeworkView: React.FC<Props> = ({ userId, grade: _grade, card, ini
                 <button
                   type="button"
                   onClick={() => { click(); setScreen({ kind: 'detail', id: h.id }); }}
-                  className="flex w-full items-center gap-3 rounded-xl border border-slate-200 bg-white p-3.5 text-left shadow-[0_1px_2px_rgba(15,23,42,0.05)] dark:border-slate-800 dark:bg-slate-900 cursor-pointer"
+                  className="k-card flex w-full items-center gap-3.5 p-3.5 text-left cursor-pointer"
                 >
-                  <DateBadge ymd={h.date} color={ACCENT} muted={past} />
+                  <DateBadge ymd={h.date} muted={past} />
                   <span className="min-w-0 flex-1">
                     <span className="flex items-baseline justify-between gap-2">
-                      <span className="truncate text-[15px] font-semibold text-slate-900 dark:text-white">{HOMEWORK_KIND_LABEL[h.kind]}</span>
-                      <span className={`shrink-0 text-[12.5px] font-semibold ${past ? 'text-slate-400' : plan.daysLeft <= 2 ? 'text-orange-600 dark:text-orange-400' : 'text-slate-600 dark:text-slate-300'}`}>
+                      <span className="truncate font-display text-[17px] font-black text-slate-900 dark:text-white">{HOMEWORK_KIND_LABEL[h.kind]}</span>
+                      <span className={`shrink-0 text-[12.5px] font-bold ${past ? 'text-slate-400' : plan.daysLeft <= 2 ? 'text-orange-600 dark:text-orange-400' : 'text-slate-600 dark:text-slate-300'}`}>
                         {whenLabel(h.date)}
                       </span>
                     </span>
-                    <span className="mt-0.5 block truncate text-[12.5px] font-semibold text-slate-500 dark:text-slate-400">
-                      {h.chapterIds.length} chapitre{h.chapterIds.length > 1 ? 's' : ''} · maîtrise {plan.readiness} %
+                    <span className="mt-0.5 block truncate text-[12.5px] text-slate-600 dark:text-slate-400">
+                      {h.chapterIds.length} chapitre{h.chapterIds.length > 1 ? 's' : ''} · maîtrise <span className="font-bold text-amber-700 dark:text-amber-400">{plan.readiness} %</span>
                     </span>
-                    <MasteryBar percent={plan.readiness} color={ACCENT} className="mt-2" />
+                    <Bar percent={plan.readiness} color={READY} className="mt-2" />
                   </span>
-                  <ChevronRight className="h-[18px] w-[18px] shrink-0 text-slate-400" aria-hidden="true" />
+                  <ChevronRight className="h-5 w-5 shrink-0 text-slate-400" aria-hidden="true" />
                 </button>
               </li>
             );
@@ -146,10 +146,9 @@ export const HomeworkView: React.FC<Props> = ({ userId, grade: _grade, card, ini
       <button
         type="button"
         onClick={() => { click(); setScreen({ kind: 'edit' }); }}
-        className="mt-4 flex w-full items-center justify-center gap-2 rounded-xl py-3.5 text-[14px] font-semibold text-white shadow-sm cursor-pointer"
-        style={{ backgroundColor: ACCENT }}
+        className="k-btn mt-4"
       >
-        <Plus className="h-5 w-5" /> Ajouter un devoir
+        <Plus className="h-5 w-5" strokeWidth={3} /> Ajouter un devoir
       </button>
     </div>
   );
@@ -183,37 +182,36 @@ const HomeworkDetail: React.FC<{
   const targetCount = quest ? quest.target : plan.targetToday;
 
   return (
-    <div>
+    <div className="k-stagger">
       <BackButton label="Mes devoirs" onClick={onBack} />
 
-      <section className="rounded-xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
-        <div className="flex items-start gap-3">
-          <DateBadge ymd={hw.date} color={ACCENT} muted={past} />
+      <section className="k-card p-4 sm:p-5">
+        <div className="flex items-start gap-3.5">
+          <DateBadge ymd={hw.date} muted={past} />
           <div className="min-w-0 flex-1">
-            <p className="text-[11px] font-bold uppercase tracking-[0.12em]" style={{ color: ACCENT }}>{card.title}</p>
-            <h1 className="text-[19px] font-semibold leading-tight text-slate-900 dark:text-white">{HOMEWORK_KIND_LABEL[hw.kind]} · {whenLabel(hw.date).toLowerCase()}</h1>
+            <p className="k-label">{card.title}</p>
+            <h1 className="font-display text-[22px] font-black leading-tight text-slate-900 dark:text-white">{HOMEWORK_KIND_LABEL[hw.kind]} · {whenLabel(hw.date).toLowerCase()}</h1>
             <p className="mt-0.5 text-[12.5px] font-semibold capitalize text-slate-500 dark:text-slate-400">{dateLabel(hw.date)}</p>
           </div>
-          <button type="button" onClick={onEdit} aria-label="Modifier le devoir" className="rounded-lg p-2 text-slate-500 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800 cursor-pointer">
+          <button type="button" onClick={onEdit} aria-label="Modifier le devoir" className="flex h-10 w-10 items-center justify-center rounded-full text-slate-500 hover:bg-slate-200/60 dark:text-slate-400 dark:hover:bg-white/10 cursor-pointer">
             <Pencil className="h-[18px] w-[18px]" />
           </button>
         </div>
         {/* Ce % vient des leçons déjà faites dans ces chapitres (fondateur : « 45 % alors que je n'ai rien fait ») */}
         <div className="mt-4 flex items-end justify-between gap-3">
           <div className="min-w-0">
-            <p className="text-[12px] font-semibold uppercase tracking-[0.06em] text-slate-600 dark:text-slate-400">Maîtrise des chapitres</p>
+            <p className="text-[12px] font-black uppercase tracking-[0.08em] text-slate-600 dark:text-slate-400">Maîtrise des chapitres</p>
             <p className="text-[11.5px] font-semibold text-slate-500 dark:text-slate-400">d’après tes leçons déjà faites</p>
           </div>
-          <p className="shrink-0 text-[24px] font-bold leading-none tabular-nums text-slate-900 dark:text-white">{plan.readiness}<span className="text-[15px]"> %</span></p>
+          <p className="shrink-0 font-display text-[28px] font-black leading-none tabular-nums text-amber-600 dark:text-amber-400">{plan.readiness}<span className="text-[16px]"> %</span></p>
         </div>
-        <MasteryBar percent={plan.readiness} color={ACCENT} className="mt-2" />
+        <Bar percent={plan.readiness} color={READY} height={10} className="mt-2.5" />
         {/* UN gros bouton clair pour commencer à réviser (la 1re leçon du jour) */}
         {!past && plan.daysLeft >= 1 && plan.today.length > 0 && (
           <button
             type="button"
             onClick={() => { click(); onLaunch(plan.today[0].volet, plan.today[0].point.id); }}
-            className="mt-4 flex w-full items-center justify-center gap-2 rounded-xl py-3.5 text-[15px] font-bold text-white cursor-pointer"
-            style={{ backgroundColor: ACCENT, boxShadow: 'none' }}
+            className="k-btn mt-4"
           >
             <Play className="h-5 w-5 fill-current" /> {doneCount > 0 ? 'Continuer la révision' : 'Commencer la révision'}
           </button>
@@ -221,27 +219,27 @@ const HomeworkDetail: React.FC<{
       </section>
 
       {plan.lockedChapters.length > 0 && (
-        <section className="mt-3 rounded-xl border border-amber-300 bg-amber-50 p-3.5 dark:border-amber-500/40 dark:bg-amber-500/10">
-          <p className="text-[13px] font-bold text-amber-900 dark:text-amber-100">Chapitre encore verrouillé : débloque-le pour le réviser.</p>
+        <section className="mt-3 rounded-[22px] border-2 border-amber-300 bg-amber-50 p-3.5 dark:border-amber-500/40 dark:bg-amber-500/10">
+          <p className="text-[13.5px] font-bold text-amber-900 dark:text-amber-100">Chapitre encore verrouillé : débloque-le pour le réviser.</p>
           {plan.lockedChapters.map((c) => (
             <button
               key={c.id}
               type="button"
               onClick={() => { click(); const v = voletOf(c.id); if (v) onUnlock(v, c, () => {}); }}
-              className="mt-2 flex w-full items-center gap-2 rounded-xl bg-white px-3 py-2.5 text-left text-[13px] font-bold text-slate-800 dark:bg-slate-900 dark:text-slate-100 cursor-pointer"
+              className="mt-2 flex w-full items-center gap-2 rounded-2xl bg-white/80 px-3 py-2.5 text-left text-[13.5px] font-bold text-slate-800 shadow-[0_2px_0_rgba(180,83,9,0.25)] dark:bg-white/5 dark:text-slate-100 cursor-pointer"
             >
               <Lock className="h-4 w-4 shrink-0 text-amber-600" />
               <span className="min-w-0 flex-1 truncate">{c.number}. <MathRenderer text={c.title} /></span>
-              <span className="shrink-0 text-[12px] font-semibold" style={{ color: ACCENT }}>Test 80 %</span>
+              <span className="shrink-0 rounded-full bg-blue-600/10 px-2.5 py-0.5 text-[12px] font-black text-blue-700 dark:bg-blue-400/15 dark:text-blue-300">Test 80 %</span>
             </button>
           ))}
         </section>
       )}
 
       {/* Aujourd'hui */}
-      <section className="mt-3 rounded-xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
-        <h2 className="flex items-center gap-2 text-[15px] font-semibold text-slate-900 dark:text-white">
-          <Target className="h-[18px] w-[18px]" style={{ color: ACCENT }} /> Aujourd’hui
+      <section className="k-card mt-3 p-4 sm:p-5">
+        <h2 className="flex items-center gap-2.5 font-display text-[18px] font-black text-slate-900 dark:text-white">
+          <IconTile tone="blue" icon={Target} size={34} /> Aujourd’hui
         </h2>
         {past ? (
           <p className="mt-2 text-[13.5px] leading-snug text-slate-600 dark:text-slate-400">Ce devoir est passé. Bonne chance pour les résultats !</p>
@@ -267,9 +265,9 @@ const HomeworkDetail: React.FC<{
                   <button
                     type="button"
                     onClick={() => { click(); onLaunch(x.volet, x.point.id); }}
-                    className="flex w-full items-center gap-3 rounded-xl border border-slate-200 px-3 py-2.5 text-left hover:bg-slate-50 dark:border-slate-700 dark:hover:bg-slate-800 cursor-pointer"
+                    className="k-tile flex w-full items-center gap-3 rounded-2xl px-3 py-2.5 text-left cursor-pointer"
                   >
-                    <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-white" style={{ backgroundColor: ACCENT }}>
+                    <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full" style={{ backgroundColor: ACCENT, color: '#FFFFFF', boxShadow: 'inset 0 -3px 0 rgba(0,0,0,0.2)' }}>
                       <Play className="h-4 w-4 fill-current" />
                     </span>
                     <span className="min-w-0 flex-1">
@@ -293,9 +291,9 @@ const HomeworkDetail: React.FC<{
 
       {/* Devoir blanc : comme l'ancienne préparation (30 questions, ou sujet complet de 2 h certains jours) */}
       {!past && plan.daysLeft >= 1 && onMock && (
-        <section className="mt-3 rounded-xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900" aria-label="Devoir blanc">
-          <h2 className="flex items-center gap-2 text-[15px] font-semibold text-slate-900 dark:text-white">
-            <ClipboardList className="h-[18px] w-[18px]" style={{ color: ACCENT }} /> Devoir blanc
+        <section className="k-card mt-3 p-4 sm:p-5" aria-label="Devoir blanc">
+          <h2 className="flex items-center gap-2.5 font-display text-[18px] font-black text-slate-900 dark:text-white">
+            <IconTile tone="violet" icon={ClipboardList} size={34} /> Devoir blanc
           </h2>
           <p className="mt-0.5 text-[12.5px] font-semibold text-slate-500 dark:text-slate-400">Sur les chapitres du devoir, sans regarder le cours.</p>
           <div className={`mt-3 grid gap-2 ${canSujet ? 'grid-cols-2' : 'grid-cols-1'}`}>
@@ -330,7 +328,7 @@ const HomeworkDetail: React.FC<{
           <button
             type="button"
             onClick={() => { click(); onPhoto(); }}
-            className="flex w-full items-center justify-center gap-2 rounded-xl border border-slate-200 bg-white py-3 text-[13.5px] font-semibold text-slate-800 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:hover:bg-slate-800 cursor-pointer"
+            className="k-tile flex w-full min-h-[50px] items-center justify-center gap-2 rounded-2xl py-3 text-[14px] font-bold cursor-pointer"
           >
             <Camera className="h-[18px] w-[18px]" /> Ta copie est rendue ? Corrige-la en photo
           </button>
@@ -340,15 +338,15 @@ const HomeworkDetail: React.FC<{
 
       {/* Chapitres du devoir */}
       <section className="mt-4">
-        <h2 className="px-1 pb-2 text-[12px] font-semibold uppercase tracking-[0.06em] text-slate-600 dark:text-slate-400">Chapitres du devoir</h2>
+        <h2 className="k-label px-1 pb-2">Chapitres du devoir</h2>
         <ul className="space-y-2">
           {plan.chapters.map((c) => (
-            <li key={c.id} className="rounded-xl border border-slate-200 bg-white px-3.5 py-3 dark:border-slate-800 dark:bg-slate-900">
-              <p className="text-[13.5px] font-bold text-slate-900 dark:text-white">{c.number}. <MathRenderer text={c.title} /></p>
+            <li key={c.id} className="k-card px-4 py-3">
+              <p className="text-[14px] font-bold text-slate-900 dark:text-white">{c.number}. <MathRenderer text={c.title} /></p>
               {c.status !== 'locked' && (
-                <span className="mt-1.5 flex items-center gap-2">
-                  <MasteryBar percent={c.percent} color={ACCENT} className="flex-1" />
-                  <span className="w-9 shrink-0 text-right text-[12px] font-semibold tabular-nums text-slate-600 dark:text-slate-300">{c.percent} %</span>
+                <span className="mt-2 flex items-center gap-2.5">
+                  <Bar percent={c.percent} color={card.color} className="flex-1" />
+                  <span className="w-9 shrink-0 text-right text-[12px] font-black tabular-nums text-slate-600 dark:text-slate-300">{c.percent} %</span>
                 </span>
               )}
             </li>
@@ -395,30 +393,30 @@ export const HomeworkEditor: React.FC<{
   };
 
   return (
-    <div>
+    <div className="k-stagger">
       <BackButton label={cancelLabel || 'Annuler'} onClick={onCancel} />
-      <h1 className="mb-4 px-1 text-[21px] font-semibold tracking-tight text-slate-900 dark:text-white">
+      <h1 className="mb-4 px-1 font-display text-[25px] font-black leading-tight text-slate-900 dark:text-white">
         {initial ? 'Modifier le devoir' : 'Nouveau devoir'} <span className="text-slate-400 dark:text-slate-500">· {card.title}</span>
       </h1>
 
-      <section className="rounded-xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
-        <p className="text-[12px] font-semibold uppercase tracking-[0.06em] text-slate-600 dark:text-slate-400">Type</p>
-        <div className="mt-2 grid grid-cols-3 gap-1.5 rounded-xl bg-slate-100 p-1 dark:bg-slate-800/70">
+      <section className="k-card p-4 sm:p-5">
+        <p className="k-label">Type</p>
+        <div className="mt-2 grid grid-cols-3 gap-1 rounded-2xl bg-slate-200/70 p-1 dark:bg-white/[0.06]">
           {KINDS.map((k) => (
             <button
               key={k}
               type="button"
               onClick={() => { click(); setKind(k); }}
               aria-pressed={kind === k}
-              className={`rounded-lg py-2 text-[13px] font-semibold cursor-pointer ${kind === k ? 'bg-white text-slate-900 shadow-sm dark:bg-slate-900 dark:text-white' : 'text-slate-500 dark:text-slate-400'}`}
+              className={`min-h-[42px] rounded-xl font-display text-[14px] font-extrabold cursor-pointer ${kind === k ? 'bg-[#F6F8FB] text-slate-900 shadow-[0_2px_0_rgba(15,23,42,0.08)] dark:bg-[#1A2A4D] dark:text-white' : 'text-slate-600 dark:text-slate-400'}`}
             >
               {HOMEWORK_KIND_LABEL[k]}
             </button>
           ))}
         </div>
 
-        <label htmlFor="hw-date" className="mt-4 block text-[12px] font-semibold uppercase tracking-[0.06em] text-slate-600 dark:text-slate-400">Date</label>
-        <div className="mt-2 flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-3 dark:border-slate-700 dark:bg-slate-950">
+        <label htmlFor="hw-date" className="k-label mt-4 block">Date</label>
+        <div className="mt-2 flex items-center gap-2 rounded-2xl border-2 border-slate-300 bg-white/70 px-3 focus-within:border-blue-600 dark:border-white/15 dark:bg-white/5 dark:focus-within:border-blue-400">
           <CalendarDays className="h-[18px] w-[18px] shrink-0 text-slate-500" />
           <input
             id="hw-date"
@@ -432,17 +430,17 @@ export const HomeworkEditor: React.FC<{
         {date && date < today && <p className="mt-1.5 text-[12px] font-semibold text-red-600 dark:text-red-400">Choisis une date à venir.</p>}
       </section>
 
-      <section className="mt-3 rounded-xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
-        <p className="text-[12px] font-semibold uppercase tracking-[0.06em] text-slate-600 dark:text-slate-400">Chapitres du devoir</p>
+      <section className="k-card mt-3 p-4 sm:p-5">
+        <p className="k-label">Chapitres du devoir</p>
         {card.tracks.map((t) => (
           <div key={t.volet} className="mt-2">
-            {card.tracks.length > 1 && <p className="px-1 pb-1 pt-1 text-[12px] font-semibold text-slate-700 dark:text-slate-200">{t.name}</p>}
+            {card.tracks.length > 1 && <p className="px-1 pb-1 pt-1 font-display text-[14px] font-extrabold text-slate-700 dark:text-slate-200">{t.name}</p>}
             {!t.positioned ? (
-              <p className="rounded-xl bg-slate-50 px-3 py-2.5 text-[12.5px] text-slate-600 dark:bg-slate-800/60 dark:text-slate-300">
+              <p className="rounded-2xl border-2 border-dashed border-slate-300 px-3 py-2.5 text-[12.5px] text-slate-600 dark:border-white/15 dark:text-slate-300">
                 Réponds d’abord à « Où en est ton prof ? » pour ce volet (menu ⋮ de la matière).
               </p>
             ) : (
-              <ul className="space-y-1">
+              <ul className="space-y-1.5">
                 {t.chapters.map((c) => {
                   const on = selected.includes(c.id);
                   const locked = c.status === 'locked';
@@ -452,14 +450,11 @@ export const HomeworkEditor: React.FC<{
                         type="button"
                         onClick={() => toggle(c)}
                         aria-pressed={on}
-                        className={`flex w-full items-center gap-3 rounded-xl border px-3 py-2.5 text-left transition-colors cursor-pointer ${
-                          on ? 'border-transparent' : 'border-slate-200 hover:bg-slate-50 dark:border-slate-800 dark:hover:bg-slate-800/60'
-                        }`}
-                        style={on ? { backgroundColor: `${ACCENT}14`, boxShadow: `inset 0 0 0 2px ${ACCENT}` } : undefined}
+                        className={`flex w-full items-center gap-3 rounded-2xl px-3 py-2.5 text-left transition-colors cursor-pointer ${on ? 'k-tile-sel' : 'k-tile'}`}
                       >
                         <span
-                          className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-md border-2 ${on ? 'border-transparent text-white' : locked ? 'border-slate-300 text-slate-400 dark:border-slate-600' : 'border-slate-300 dark:border-slate-600'}`}
-                          style={on ? { backgroundColor: ACCENT } : undefined}
+                          className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-lg border-2 ${on ? 'border-transparent' : locked ? 'border-slate-300 text-slate-400 dark:border-slate-600' : 'border-slate-300 dark:border-slate-600'}`}
+                          style={on ? { backgroundColor: ACCENT, color: '#FFFFFF' } : undefined}
                         >
                           {on ? <Check className="h-4 w-4" strokeWidth={3} /> : locked ? <Lock className="h-3 w-3" /> : null}
                         </span>
@@ -468,7 +463,7 @@ export const HomeworkEditor: React.FC<{
                         </span>
                       </button>
                       {lockedAsk === c.id && (
-                        <div className="mx-1 mb-1 mt-1.5 rounded-xl bg-slate-50 px-3 py-2.5 dark:bg-slate-800/60">
+                        <div className="mx-1 mb-1 mt-1.5 rounded-2xl border-2 border-dashed border-slate-300 px-3 py-2.5 dark:border-white/15">
                           <p className="text-[12.5px] leading-snug text-slate-600 dark:text-slate-300">
                             {onUnlock
                               ? 'Ce chapitre est encore verrouillé sur KONAN. Réussis son test de déblocage (80 %) pour l’ajouter à ton devoir.'
@@ -481,8 +476,7 @@ export const HomeworkEditor: React.FC<{
                               setLockedAsk(null);
                               onUnlock(t.volet, c, () => setSelected((s) => (s.includes(c.id) ? s : [...s, c.id])));
                             }}
-                            className="mt-2 flex w-full items-center justify-center gap-2 rounded-xl py-2.5 text-[13px] font-semibold text-white cursor-pointer"
-                            style={{ backgroundColor: ACCENT }}
+                            className="k-btn mt-2 !min-h-[46px] !text-[15px]"
                           >
                             <Unlock className="h-4 w-4" /> Passer le test de déblocage
                           </button>}
@@ -501,8 +495,9 @@ export const HomeworkEditor: React.FC<{
         type="button"
         disabled={!canSave}
         onClick={() => onSave({ kind, date, chapterIds: selected })}
-        className="mt-4 w-full rounded-xl py-3.5 text-[15px] font-bold text-white shadow-sm disabled:bg-slate-200 disabled:text-slate-500 dark:disabled:bg-slate-800 dark:disabled:text-slate-500 cursor-pointer disabled:cursor-default"
-        style={canSave ? { backgroundColor: ACCENT } : undefined}
+        className={canSave
+          ? 'k-btn mt-4'
+          : 'mt-4 flex w-full min-h-[54px] items-center justify-center rounded-2xl bg-slate-200/80 font-display text-[16px] font-extrabold text-slate-500 dark:bg-white/[0.06] dark:text-slate-500 cursor-default'}
       >
         {initial ? 'Enregistrer' : 'Créer mon plan de révision'}
       </button>
@@ -513,8 +508,8 @@ export const HomeworkEditor: React.FC<{
       {onDelete && (
         confirmDelete ? (
           <div className="mt-4 flex gap-2">
-            <button type="button" onClick={() => setConfirmDelete(false)} className="flex-1 rounded-xl border border-slate-200 py-2.5 text-[13px] font-bold text-slate-700 dark:border-slate-700 dark:text-slate-200 cursor-pointer">Garder</button>
-            <button type="button" onClick={onDelete} className="flex-1 rounded-xl bg-red-600 py-2.5 text-[13px] font-semibold text-white hover:bg-red-700 cursor-pointer">Supprimer</button>
+            <button type="button" onClick={() => setConfirmDelete(false)} className="k-tile min-h-[48px] flex-1 rounded-2xl text-[14px] font-bold cursor-pointer">Garder</button>
+            <button type="button" onClick={onDelete} className="min-h-[48px] flex-1 rounded-2xl bg-red-600 text-[14px] font-bold text-white shadow-[0_3px_0_#B91C1C] hover:bg-red-700 active:translate-y-[2px] active:shadow-[0_1px_0_#B91C1C] cursor-pointer">Supprimer</button>
           </div>
         ) : (
           <button type="button" onClick={() => { click(); setConfirmDelete(true); }} className="mx-auto mt-4 flex items-center gap-1.5 rounded-lg px-2 py-1.5 text-[13px] font-bold text-red-600 hover:bg-red-50 dark:text-red-400 dark:hover:bg-red-500/10 cursor-pointer">
@@ -532,39 +527,46 @@ const MockButton: React.FC<{ icon: React.ReactNode; title: string; hint: string;
   <button
     type="button"
     onClick={onClick}
-    className="relative flex flex-col items-start gap-1 rounded-xl border-2 border-slate-200 px-3 py-3 text-left transition-colors hover:bg-slate-50 dark:border-slate-700 dark:hover:bg-slate-800/60 cursor-pointer"
-    style={{ borderColor: suggested && !done ? color : undefined }}
+    className={`relative flex flex-col items-start gap-1 rounded-2xl px-3.5 py-3 text-left cursor-pointer ${suggested && !done ? 'k-tile-sel' : 'k-tile'}`}
   >
     <span className="flex w-full items-center justify-between gap-2" style={{ color }}>
       {icon}
       {done ? (
-        <span className="inline-flex items-center gap-0.5 rounded-md bg-emerald-50 px-1.5 py-0.5 text-[10.5px] font-semibold text-emerald-700 dark:bg-emerald-500/15 dark:text-emerald-300"><Check className="h-3 w-3" strokeWidth={3} />Fait</span>
+        <span className="inline-flex items-center gap-0.5 rounded-full bg-emerald-100 px-2 py-0.5 text-[10.5px] font-black text-emerald-700 dark:bg-emerald-500/15 dark:text-emerald-300"><Check className="h-3 w-3" strokeWidth={3} />Fait</span>
       ) : suggested ? (
-        <span className="rounded-md px-1.5 py-0.5 text-[10.5px] font-semibold text-white" style={{ backgroundColor: color }}>Conseillé</span>
+        <span className="rounded-full px-2 py-0.5 text-[10.5px] font-black" style={{ backgroundColor: color, color: '#FFFFFF' }}>Conseillé</span>
       ) : null}
     </span>
-    <span className="text-[14px] font-semibold text-slate-900 dark:text-white">{title}</span>
+    <span className="font-display text-[16px] font-black text-slate-900 dark:text-white">{title}</span>
     <span className="text-[12px] font-semibold text-slate-500 dark:text-slate-400">{hint}</span>
   </button>
 );
 
 const BackButton: React.FC<{ label: string; onClick: () => void }> = ({ label, onClick }) => (
-  <button type="button" onClick={onClick} className="mb-3 inline-flex items-center gap-1.5 rounded-lg px-1 py-1 text-[13px] font-bold text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white cursor-pointer">
+  <button type="button" onClick={onClick} className="mb-3 inline-flex min-h-[40px] items-center gap-1.5 rounded-full px-1 text-[14px] font-bold text-slate-700 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white cursor-pointer">
     <ArrowLeft className="h-4 w-4" /> {label}
   </button>
 );
 
+/** Préparation au devoir : la même couleur ambre qu'à l'accueil (« Prochain devoir »). */
+const READY = '#F59E0B';
+
+/** Barre arrondie, partie remplie qui arrive en glissant (design « aube »). */
+const Bar: React.FC<{ percent: number; color: string; className?: string; height?: number }> = ({ percent, color, className = '', height = 8 }) => (
+  <span className={`k-bar block w-full ${className}`} style={{ height }} aria-hidden="true">
+    {percent > 0 && <i style={{ width: `${Math.max(4, Math.min(100, percent))}%`, background: color }} />}
+  </span>
+);
+
 const MONTHS = ['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.', 'déc.'];
 
-const DateBadge: React.FC<{ ymd: string; color: string; muted?: boolean }> = ({ ymd, color, muted }) => {
+/** Petite page de calendrier (mois en bandeau orange, comme « Prochain devoir » à l'accueil). */
+const DateBadge: React.FC<{ ymd: string; muted?: boolean }> = ({ ymd, muted }) => {
   const [, m, d] = ymd.split('-').map(Number);
   return (
-    <span
-      className={`flex h-12 w-12 shrink-0 flex-col items-center justify-center rounded-xl border-2 ${muted ? 'border-slate-200 text-slate-400 dark:border-slate-700 dark:text-slate-500' : ''}`}
-      style={muted ? undefined : { borderColor: color, color }}
-    >
-      <span className="text-[17px] font-bold leading-none tabular-nums">{d}</span>
-      <span className="mt-0.5 text-[10px] font-semibold uppercase leading-none">{MONTHS[(m || 1) - 1]}</span>
+    <span className={`flex w-[52px] shrink-0 flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white text-center shadow-sm dark:border-white/10 dark:bg-white/5 ${muted ? 'opacity-60' : ''}`} aria-hidden="true">
+      <span className={`py-0.5 text-[10px] font-black uppercase tracking-wider ${muted ? 'bg-slate-400' : 'bg-orange-500'}`} style={{ color: '#FFFFFF' }}>{MONTHS[(m || 1) - 1]}</span>
+      <span className="font-display text-[22px] font-black leading-none tabular-nums text-slate-900 dark:text-white" style={{ paddingTop: 6, paddingBottom: 7 }}>{d}</span>
     </span>
   );
 };

@@ -1,22 +1,41 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { createPortal } from 'react-dom';
-import { CheckCircle2, ChevronLeft, ChevronRight, Clock, Share2, X } from 'lucide-react';
-import { CANDLE_EVENT, getBestStreak, getCandleSnapshot, litDays, type CandleSnapshot } from '../../lib/candle';
+import {
+  Award,
+  CalendarDays,
+  CheckCircle2,
+  ChevronLeft,
+  ChevronRight,
+  Clock,
+  Flame,
+  Share2,
+  Sparkles,
+  X,
+} from 'lucide-react';
+import {
+  CANDLE_EVENT,
+  getBestStreak,
+  getCandleHistory,
+  getCandleSnapshot,
+  litDays,
+  type CandleSnapshot,
+} from '../../lib/candle';
 import { localYmd } from '../../lib/curriculum/reviewMemory';
 import { soundFX } from '../../lib/audioEffects';
 
 /**
- * Page « Série » (fondateur, 2026-12-10) : on touche la bougie en haut de l'écran.
- * - Personnelle : grande bougie de KONAN dessinée (cire qui coule, SANS animation), nombre de jours d'affilée,
- *   carte « allume ta bougie aujourd'hui », palier suivant, le mot de KONAN, calendrier du mois (jours allumés
- *   reliés en bandes bleues).
- * - « Entre amis » : retiré pour l'instant (2026-12-10). Le serveur envoie toujours `streak` / `litToday`
- *   dans les fiches d'amis (api/_friends.js) ; l'ancien onglet est dans l'historique git (8a9d13a).
+ * Page « Série & Régularité » — Design propre à KONAN (charte Excellence : encre #0A0F1C, ardoise #131B2C,
+ * bleu KONAN #38BDF8, or #F5C451).
+ * Calendrier individuel par tuiles (zéro bande Duolingo) avec intensité selon le nombre de matières
+ * validées chaque jour (1, 2, 3+ Grande Flamme) et inspection interactive au toucher.
  */
 
 const MILESTONES = [3, 7, 14, 30, 50, 100, 150, 200, 365];
-const MONTHS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
-const WEEK = ['L', 'M', 'M', 'J', 'V', 'S', 'D'];
+const MONTHS = [
+  'Janvier', 'Février', 'Mars', 'Avril', 'Mai', 'Juin',
+  'Juillet', 'Août', 'Septembre', 'Octobre', 'Novembre', 'Décembre',
+];
+const WEEK = ['Lun', 'Mar', 'Mer', 'Jeu', 'Ven', 'Sam', 'Dim'];
 const KONAN_WORDS = [
   'Une mini-leçon par jour vaut mieux que dix la veille de l’examen.',
   'Ta bougie ne demande pas beaucoup : un peu de travail, chaque jour.',
@@ -30,6 +49,18 @@ const pad = (n: number) => String(n).padStart(2, '0');
 const ymdOf = (y: number, m: number, d: number) => `${y}-${pad(m + 1)}-${pad(d)}`;
 const click = () => { try { soundFX.playClick(); } catch { /* son indisponible */ } };
 
+const SUBJECT_LABELS: Record<string, string> = {
+  maths: 'Mathématiques',
+  physique_chimie: 'Physique-Chimie',
+  svt: 'SVT',
+  francais: 'Français',
+  histoire_geo: 'Histoire-Géo',
+  philosophie: 'Philosophie',
+  anglais: 'Anglais',
+};
+const formatSubjectName = (key: string) =>
+  SUBJECT_LABELS[key] || key.replace(/_/g, ' ').replace(/^\w/, (c) => c.toUpperCase());
+
 /**
  * Grosse bougie de KONAN, bien dessinée et immobile : bougie pilier bleue, cire fondue qui coule en gouttes
  * sur les côtés, flaque de cire sur le bougeoir en laiton. Allumée : flamme bleue ; éteinte : mèche noire.
@@ -37,7 +68,6 @@ const click = () => { try { soundFX.playClick(); } catch { /* son indisponible *
 export const BigCandle: React.FC<{ lit: boolean; height?: number }> = ({ lit, height = 190 }) => {
   const id = React.useId().replace(/:/g, '');
   const u = (n: string) => `url(#${n}${id})`;
-  // Éteinte : mêmes formes, couleurs passées (comme la flamme grise d'une série pas encore prolongée)
   const wax = lit ? ['#38BDF8', '#BAE6FD', '#F0F9FF', '#7DD3FC', '#1D4ED8'] : ['#CBD5E1', '#E2E8F0', '#F8FAFC', '#CBD5E1', '#94A3B8'];
   const drip = lit ? '#E0F2FE' : '#F1F5F9';
   const dripShade = lit ? '#93C5FD' : '#CBD5E1';
@@ -64,7 +94,6 @@ export const BigCandle: React.FC<{ lit: boolean; height?: number }> = ({ lit, he
         </radialGradient>
       </defs>
 
-      {/* Halo et flamme (allumée) */}
       {lit && <circle cx="60" cy="34" r="40" fill={u('g')} />}
       {lit && (
         <g>
@@ -78,23 +107,17 @@ export const BigCandle: React.FC<{ lit: boolean; height?: number }> = ({ lit, he
           <path d="M61 46 C57 40 65 36 60 30 C56 25 62 21 60 16" />
         </g>
       )}
-      {/* Mèche */}
       <path d="M60 64 Q58.5 58 61 52" stroke="#1E293B" strokeWidth="3" strokeLinecap="round" fill="none" />
 
-      {/* Bougeoir en laiton */}
       <ellipse cx="60" cy="180" rx="54" ry="8" fill="#0F172A" opacity="0.12" />
       <path d="M8 168 Q8 160 60 160 Q112 160 112 168 L108 174 Q104 180 60 180 Q16 180 12 174 Z" fill={u('b')} stroke={outline} strokeWidth="2.5" strokeLinejoin="round" />
       <ellipse cx="60" cy="164" rx="48" ry="7" fill={lit ? '#FDE68A' : '#E2E8F0'} stroke={outline} strokeWidth="2" />
 
-      {/* Flaque de cire au pied */}
       <path d="M22 165 Q20 160 30 160 L90 160 Q101 160 98 165 Q94 169 84 167 Q78 170 70 167 Q60 171 50 167 Q40 170 34 167 Q24 169 22 165 Z" fill={u('d')} stroke={outline} strokeWidth="2" strokeLinejoin="round" />
 
-      {/* Corps de la bougie */}
       <path d="M30 70 V158 Q30 164 60 164 Q90 164 90 158 V70 Z" fill={u('w')} stroke={outline} strokeWidth="3" strokeLinejoin="round" />
-      {/* Reflet */}
       <rect x="40" y="92" width="5" height="56" rx="2.5" fill="#FFFFFF" opacity="0.55" />
 
-      {/* Dessus fondu, puis la cire qui coule en gouttes sur les côtés */}
       <path
         d="M28 70 Q28 62 60 62 Q92 62 92 70
            L92 84 Q92 90 89 90 Q86 90 86 84 L86 78
@@ -107,93 +130,285 @@ export const BigCandle: React.FC<{ lit: boolean; height?: number }> = ({ lit, he
         strokeWidth="2.5"
         strokeLinejoin="round"
       />
-      {/* Gouttes détachées, plus bas sur le corps */}
       <path d="M42.5 131 Q45.5 135 45.5 137.5 Q45.5 140.5 42.5 140.5 Q39.5 140.5 39.5 137.5 Q39.5 135 42.5 131 Z" fill={u('d')} stroke={outline} strokeWidth="2" />
       <path d="M78.5 116 Q81 119.5 81 121.5 Q81 124 78.5 124 Q76 124 76 121.5 Q76 119.5 78.5 116 Z" fill={u('d')} stroke={outline} strokeWidth="2" />
-      {/* Petits reflets sur les coulures */}
       <path d="M41 84 V114" stroke="#FFFFFF" strokeWidth="2" strokeLinecap="round" opacity="0.7" />
       <path d="M77.5 84 V102" stroke="#FFFFFF" strokeWidth="2" strokeLinecap="round" opacity="0.7" />
-      {/* Cuvette de cire fondue autour de la mèche */}
       <ellipse cx="60" cy="68" rx="24" ry="4.5" fill={lit ? '#BFDBFE' : '#E2E8F0'} stroke={outline} strokeWidth="2" />
       {lit && <ellipse cx="60" cy="67" rx="16" ry="2.4" fill="#FFFFFF" opacity="0.7" />}
     </svg>
   );
 };
 
-/** Calendrier du mois : jours allumés reliés en bandes bleues (par semaine), aujourd'hui entouré. */
-const StreakCalendar: React.FC<{ lit: Set<string> }> = ({ lit }) => {
+/**
+ * Calendrier KONAN « Journal de Régularité » :
+ * - Tuiles individuelles (aucune bande continue façon Duolingo)
+ * - Intensité visuelle liée au nombre de matières travaillées (1, 2, 3+ Grande Flamme or & bleu)
+ * - Sélection d'un jour pour voir le détail exact de l'activité
+ */
+const KonanStreakCalendar: React.FC<{
+  lit: Set<string>;
+  history: Record<string, string[]>;
+}> = ({ lit, history }) => {
   const today = localYmd();
-  const [ty, tm] = today.split('-').map(Number);
+  const [ty, tm, td] = today.split('-').map(Number);
   const [view, setView] = useState({ y: ty, m: tm - 1 });
+  const [selectedYmd, setSelectedYmd] = useState<string>(today);
+
   const first = new Date(view.y, view.m, 1);
   const offset = (first.getDay() + 6) % 7;
   const days = new Date(view.y, view.m + 1, 0).getDate();
-  const cells: (number | null)[] = [...Array.from({ length: offset }, () => null), ...Array.from({ length: days }, (_, i) => i + 1)];
+  const cells: (number | null)[] = [
+    ...Array.from({ length: offset }, () => null),
+    ...Array.from({ length: days }, (_, i) => i + 1),
+  ];
   while (cells.length % 7) cells.push(null);
-  const isLit = (d: number | null) => d !== null && lit.has(ymdOf(view.y, view.m, d));
+
   const canNext = view.y < ty || (view.y === ty && view.m < tm - 1);
-  const litCount = Array.from({ length: days }, (_, i) => i + 1).filter((d) => isLit(d)).length;
-  const move = (k: number) => { click(); setView(({ y, m }) => { const n = new Date(y, m + k, 1); return { y: n.getFullYear(), m: n.getMonth() }; }); };
+  const elapsedDaysInMonth =
+    view.y === ty && view.m === tm - 1
+      ? td
+      : view.y < ty || (view.y === ty && view.m < tm - 1)
+        ? days
+        : 0;
+  const litCount = Array.from({ length: days }, (_, i) => i + 1).filter((d) =>
+    lit.has(ymdOf(view.y, view.m, d)),
+  ).length;
+  const regularityPct = elapsedDaysInMonth > 0 ? Math.min(100, Math.round((litCount / elapsedDaysInMonth) * 100)) : 0;
+
+  const move = (k: number) => {
+    click();
+    setView(({ y, m }) => {
+      const n = new Date(y, m + k, 1);
+      return { y: n.getFullYear(), m: n.getMonth() };
+    });
+  };
+
+  const selectedSubjects = history[selectedYmd] || [];
+  const selectedLit = lit.has(selectedYmd);
+  const selectedDateLabel = useMemo(() => {
+    const [sy, sm, sd] = selectedYmd.split('-').map(Number);
+    if (!sy || !sm || !sd) return selectedYmd;
+    return `${sd} ${MONTHS[sm - 1]} ${sy}`;
+  }, [selectedYmd]);
 
   return (
-    <div className="rounded-3xl border-2 border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
-      <div className="mb-3 flex items-center justify-between">
-        <button type="button" onClick={() => move(-1)} aria-label="Mois précédent" className="rounded-full p-1.5 text-slate-500 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800 cursor-pointer"><ChevronLeft className="h-6 w-6" /></button>
+    <div className="konan-hairline rounded-3xl border border-slate-200/90 bg-white p-4 sm:p-5 shadow-sm dark:border-white/10 dark:bg-slate-900">
+      {/* En-tête du mois + métriques de régularité */}
+      <div className="mb-4 flex items-center justify-between gap-2">
+        <button
+          type="button"
+          onClick={() => move(-1)}
+          aria-label="Mois précédent"
+          className="flex h-9 w-9 items-center justify-center rounded-xl border border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100 dark:border-white/10 dark:bg-slate-950/60 dark:text-slate-200 dark:hover:bg-slate-800 cursor-pointer transition-colors"
+        >
+          <ChevronLeft className="h-5 w-5" />
+        </button>
+
         <div className="text-center">
-          <p className="text-[17px] font-black text-slate-900 dark:text-white">{MONTHS[view.m]} {view.y}</p>
-          <p className="text-[12px] font-bold text-slate-500 dark:text-slate-400">{litCount} jour{litCount > 1 ? 's' : ''} allumé{litCount > 1 ? 's' : ''}</p>
+          <div className="flex items-center justify-center gap-1.5">
+            <CalendarDays className="h-4 w-4 text-sky-600 dark:text-[#38BDF8]" />
+            <p className="text-[17px] font-black tracking-tight text-slate-900 dark:text-white">
+              {MONTHS[view.m]} {view.y}
+            </p>
+          </div>
+          <div className="mt-1 flex items-center justify-center gap-2 text-[11px] font-bold">
+            <span className="rounded-md bg-sky-50 px-2 py-0.5 text-sky-700 dark:bg-sky-500/15 dark:text-sky-300">
+              {litCount} jour{litCount > 1 ? 's' : ''} allumé{litCount > 1 ? 's' : ''}
+            </span>
+            <span className="rounded-md bg-amber-50 px-2 py-0.5 text-[#8A5A00] dark:bg-[#F5C451]/15 dark:text-[#F5C451]">
+              Régularité {regularityPct} %
+            </span>
+          </div>
         </div>
-        <button type="button" onClick={() => canNext && move(1)} disabled={!canNext} aria-label="Mois suivant" className="rounded-full p-1.5 text-slate-500 hover:bg-slate-100 disabled:opacity-30 dark:text-slate-400 dark:hover:bg-slate-800 cursor-pointer disabled:cursor-default"><ChevronRight className="h-6 w-6" /></button>
+
+        <button
+          type="button"
+          onClick={() => canNext && move(1)}
+          disabled={!canNext}
+          aria-label="Mois suivant"
+          className="flex h-9 w-9 items-center justify-center rounded-xl border border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100 disabled:opacity-30 dark:border-white/10 dark:bg-slate-950/60 dark:text-slate-200 dark:hover:bg-slate-800 cursor-pointer disabled:cursor-default transition-colors"
+        >
+          <ChevronRight className="h-5 w-5" />
+        </button>
       </div>
-      <div className="grid grid-cols-7 text-center">
-        {WEEK.map((w, i) => <span key={i} className="pb-2 text-[13px] font-extrabold text-slate-400 dark:text-slate-500">{w}</span>)}
+
+      {/* Jours de la semaine */}
+      <div className="mb-2 grid grid-cols-7 gap-1.5 text-center">
+        {WEEK.map((w, i) => (
+          <span
+            key={i}
+            className={`text-[11px] font-extrabold uppercase tracking-wider ${
+              i >= 5 ? 'text-[#8A5A00]/80 dark:text-[#F5C451]/70' : 'text-slate-400 dark:text-slate-500'
+            }`}
+          >
+            {w}
+          </span>
+        ))}
+      </div>
+
+      {/* Grille de tuiles architecturales KONAN */}
+      <div className="grid grid-cols-7 gap-1.5">
         {cells.map((d, i) => {
-          const on = isLit(d);
-          const col = i % 7;
-          const prev = col > 0 && isLit(cells[i - 1]);
-          const next = col < 6 && isLit(cells[i + 1]);
-          const isToday = d !== null && ymdOf(view.y, view.m, d) === today;
+          if (d === null) {
+            return <div key={i} className="h-11 rounded-xl" aria-hidden="true" />;
+          }
+          const ymd = ymdOf(view.y, view.m, d);
+          const isLit = lit.has(ymd);
+          const subjectsCount = (history[ymd] || []).length;
+          const level = isLit ? Math.max(1, Math.min(3, subjectsCount)) : 0;
+          const isToday = ymd === today;
+          const isFuture = ymd > today;
+          const isSelected = ymd === selectedYmd;
+
+          let tileStyle =
+            'border-slate-200/70 bg-slate-50/90 text-slate-500 hover:border-slate-300 dark:border-white/[0.06] dark:bg-slate-950/55 dark:text-slate-400 dark:hover:border-white/15';
+          if (isFuture) {
+            tileStyle =
+              'border-transparent bg-slate-50/40 text-slate-300 dark:bg-white/[0.02] dark:text-slate-700 cursor-default';
+          } else if (level >= 3) {
+            tileStyle =
+              'border-[#F5C451]/80 bg-gradient-to-br from-sky-500/25 via-sky-500/15 to-[#F5C451]/25 text-slate-950 shadow-[0_2px_10px_rgba(245,196,81,0.18)] dark:border-[#F5C451]/70 dark:from-[#38BDF8]/25 dark:via-[#0284C7]/25 dark:to-[#F5C451]/25 dark:text-white';
+          } else if (level === 2) {
+            tileStyle =
+              'border-sky-400 bg-sky-500/20 text-sky-950 shadow-[0_2px_8px_rgba(56,189,248,0.16)] dark:border-[#38BDF8]/70 dark:bg-[#38BDF8]/20 dark:text-white';
+          } else if (level === 1) {
+            tileStyle =
+              'border-sky-300/90 bg-sky-500/10 text-sky-900 dark:border-[#38BDF8]/40 dark:bg-[#38BDF8]/12 dark:text-sky-100';
+          }
+
           return (
-            <div key={i} className="relative flex h-11 items-center justify-center">
-              {on && (
-                <span
-                  className="absolute inset-y-1 bg-gradient-to-b from-sky-400 to-blue-600"
-                  style={{
-                    left: prev ? 0 : 4, right: next ? 0 : 4,
-                    borderTopLeftRadius: prev ? 0 : 999, borderBottomLeftRadius: prev ? 0 : 999,
-                    borderTopRightRadius: next ? 0 : 999, borderBottomRightRadius: next ? 0 : 999,
-                  }}
-                  aria-hidden="true"
-                />
-              )}
-              {!on && isToday && <span className="absolute h-9 w-9 rounded-full bg-slate-200 dark:bg-slate-700" aria-hidden="true" />}
-              {d !== null && (
-                <span className={`relative text-[15px] font-black tabular-nums ${on ? 'text-white' : isToday ? 'text-slate-800 dark:text-white' : 'text-slate-400 dark:text-slate-500'}`}>
-                  {d}
+            <button
+              key={i}
+              type="button"
+              disabled={isFuture}
+              onClick={() => {
+                click();
+                setSelectedYmd(ymd);
+              }}
+              aria-label={`${d} ${MONTHS[view.m]} ${view.y}${isLit ? ' — Bougie allumée' : ''}`}
+              aria-pressed={isSelected}
+              className={`relative flex h-11 flex-col items-center justify-center rounded-xl border transition-all ${
+                isFuture ? '' : 'cursor-pointer active:scale-95'
+              } ${tileStyle} ${
+                isToday ? 'ring-2 ring-[#F5C451] ring-offset-1 ring-offset-white dark:ring-offset-slate-900' : ''
+              } ${isSelected && !isToday ? 'ring-2 ring-sky-400 dark:ring-[#38BDF8]' : ''}`}
+            >
+              <span className="text-[13px] font-black tabular-nums leading-none">{d}</span>
+
+              {/* Indicateur d'intensité KONAN sous le chiffre (1, 2 ou 3 points / flamme or) */}
+              {!isFuture && (
+                <span className="mt-1 flex items-center gap-0.5" aria-hidden="true">
+                  {level === 0 ? (
+                    <span className="h-1 w-1 rounded-full bg-slate-300/70 dark:bg-slate-700" />
+                  ) : level >= 3 ? (
+                    <>
+                      <span className="h-1.5 w-1.5 rounded-full bg-[#38BDF8]" />
+                      <span className="h-1.5 w-1.5 rounded-full bg-[#38BDF8]" />
+                      <span className="h-1.5 w-1.5 rounded-full bg-[#F5C451]" />
+                    </>
+                  ) : (
+                    Array.from({ length: level }).map((_, idx) => (
+                      <span key={idx} className="h-1.5 w-1.5 rounded-full bg-sky-500 dark:bg-[#38BDF8]" />
+                    ))
+                  )}
                 </span>
               )}
-            </div>
+            </button>
           );
         })}
+      </div>
+
+      {/* Détail du jour sélectionné */}
+      <div className="mt-4 rounded-2xl border border-slate-200/80 bg-slate-50/80 px-3.5 py-2.5 dark:border-white/[0.07] dark:bg-slate-950/60">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <span className="text-xs font-black text-slate-800 dark:text-slate-100">
+            {selectedYmd === today ? `Aujourd’hui · ${selectedDateLabel}` : selectedDateLabel}
+          </span>
+          {selectedLit ? (
+            <span className="inline-flex items-center gap-1 rounded-full bg-sky-500/15 px-2 py-0.5 text-[10.5px] font-extrabold text-sky-700 dark:text-[#38BDF8]">
+              <Flame className="h-3 w-3" />
+              Bougie allumée
+            </span>
+          ) : (
+            <span className="text-[11px] font-semibold text-slate-400 dark:text-slate-500">
+              Repos / aucune séance
+            </span>
+          )}
+        </div>
+        {selectedSubjects.length > 0 ? (
+          <p className="mt-1 text-[11.5px] font-semibold text-slate-600 dark:text-slate-300">
+            Matières travaillées :{' '}
+            <span className="font-bold text-slate-900 dark:text-white">
+              {selectedSubjects.map(formatSubjectName).join(' · ')}
+            </span>
+          </p>
+        ) : selectedLit ? (
+          <p className="mt-1 text-[11.5px] font-semibold text-slate-600 dark:text-slate-300">
+            Journée validée dans ta série officielle KONAN.
+          </p>
+        ) : null}
+      </div>
+
+      {/* Légende compacte */}
+      <div className="mt-3 flex flex-wrap items-center justify-between gap-2 text-[10.5px] font-bold text-slate-500 dark:text-slate-400">
+        <span className="inline-flex items-center gap-1.5">
+          <span className="inline-flex items-center gap-0.5">
+            <span className="h-1.5 w-1.5 rounded-full bg-sky-500 dark:bg-[#38BDF8]" />
+          </span>
+          1 matière
+        </span>
+        <span className="inline-flex items-center gap-1.5">
+          <span className="inline-flex items-center gap-0.5">
+            <span className="h-1.5 w-1.5 rounded-full bg-sky-500 dark:bg-[#38BDF8]" />
+            <span className="h-1.5 w-1.5 rounded-full bg-sky-500 dark:bg-[#38BDF8]" />
+          </span>
+          2 matières
+        </span>
+        <span className="inline-flex items-center gap-1.5">
+          <span className="inline-flex items-center gap-0.5">
+            <span className="h-1.5 w-1.5 rounded-full bg-[#38BDF8]" />
+            <span className="h-1.5 w-1.5 rounded-full bg-[#F5C451]" />
+          </span>
+          3+ Grande flamme
+        </span>
+        <span className="inline-flex items-center gap-1.5">
+          <span className="h-2.5 w-2.5 rounded-sm ring-2 ring-[#F5C451]" />
+          Aujourd’hui
+        </span>
       </div>
     </div>
   );
 };
 
-export const StreakPage: React.FC<{ uid: string; onClose: () => void; onStartLesson: () => void }> = ({ uid, onClose, onStartLesson }) => {
+export const StreakPage: React.FC<{ uid: string; onClose: () => void; onStartLesson: () => void }> = ({
+  uid,
+  onClose,
+  onStartLesson,
+}) => {
   const [snap, setSnap] = useState<CandleSnapshot>(() => getCandleSnapshot(uid));
   useEffect(() => {
     const update = () => setSnap(getCandleSnapshot(uid));
     window.addEventListener(CANDLE_EVENT, update);
     return () => window.removeEventListener(CANDLE_EVENT, update);
   }, [uid]);
+
   const best = getBestStreak(uid);
   const lit = useMemo(() => litDays(uid), [uid, snap.streak, snap.litToday]);
+  const history = useMemo(() => getCandleHistory(uid), [uid, snap.streak, snap.litToday, snap.subjectsToday]);
+
   const nextMilestone = MILESTONES.find((m) => m > snap.streak) ?? snap.streak + 100;
   const prevMilestone = [...MILESTONES].reverse().find((m) => m <= snap.streak) ?? 0;
   const progress = Math.round((100 * (snap.streak - prevMilestone)) / Math.max(1, nextMilestone - prevMilestone));
   const word = KONAN_WORDS[Number(localYmd().replace(/-/g, '')) % KONAN_WORDS.length];
-  const accent = snap.litToday ? '#0284C7' : '#94A3B8';
+  const levelLabel =
+    snap.level >= 3
+      ? 'Grande flamme (×3)'
+      : snap.level === 2
+        ? 'Flamme vive (×2)'
+        : snap.level === 1
+          ? 'Étincelle allumée'
+          : 'En attente aujourd’hui';
 
   const share = async () => {
     click();
@@ -205,83 +420,156 @@ export const StreakPage: React.FC<{ uid: string; onClose: () => void; onStartLes
   };
 
   return createPortal(
-    <div className="fixed inset-0 z-[60] overflow-y-auto bg-white dark:bg-slate-950" role="dialog" aria-modal="true" aria-label="Série">
-      <div className={`${snap.litToday ? 'bg-sky-50 dark:bg-sky-950/40' : 'bg-slate-100 dark:bg-slate-900'} pt-[env(safe-area-inset-top)]`}>
-        <div className="mx-auto max-w-xl">
-          <header className="flex h-14 items-center justify-between px-3">
-            <button type="button" onClick={() => { click(); onClose(); }} aria-label="Fermer" className="rounded-full p-2 text-slate-700 hover:bg-black/5 dark:text-slate-200 dark:hover:bg-white/10 cursor-pointer"><X className="h-7 w-7" /></button>
-            <h1 className="text-[19px] font-black text-slate-900 dark:text-white">Série</h1>
-            <button type="button" onClick={share} aria-label="Partager ma série" className="rounded-full p-2 text-slate-700 hover:bg-black/5 dark:text-slate-200 dark:hover:bg-white/10 cursor-pointer"><Share2 className="h-6 w-6" /></button>
-          </header>
-          {/* Onglet « Entre amis » retiré pour l'instant (fondateur, 2026-12-10) */}
-          <div className="border-t-2 border-slate-200 dark:border-slate-800" />
-          {(
-            <div className="px-4 pb-6 pt-4">
-              <div className="flex items-center justify-between gap-2">
-                <div className="min-w-0">
-                  <span className="inline-block rounded-lg px-2.5 py-1 text-[12px] font-black uppercase tracking-wide text-white" style={{ backgroundColor: accent }}>La bougie de KONAN</span>
-                  <p
-                    className="mt-2 text-[86px] font-black leading-none tabular-nums text-white"
-                    style={{ textShadow: [-4, 0, 4].flatMap((x) => [-4, 0, 4].map((y) => `${x}px ${y}px 0 ${accent}`)).join(',') }}
-                  >
-                    {snap.streak}
-                  </p>
-                  <p className="mt-2 text-[26px] font-black leading-tight" style={{ color: accent }}>jour{snap.streak > 1 ? 's' : ''} d’affilée !</p>
-                  <p className="mt-1 text-[13px] font-bold text-slate-500 dark:text-slate-400">Record : {best} jour{best > 1 ? 's' : ''}</p>
-                </div>
-                <div className="shrink-0 pr-1"><BigCandle lit={snap.litToday} height={215} /></div>
-              </div>
-
-              <div className="mt-5 flex items-start gap-3 rounded-3xl bg-white p-4 shadow-sm dark:bg-slate-900">
-                {snap.litToday
-                  ? <CheckCircle2 className="mt-0.5 h-9 w-9 shrink-0 text-sky-500" />
-                  : <Clock className="mt-0.5 h-9 w-9 shrink-0 text-amber-500" />}
-                <div className="min-w-0">
-                  <p className="text-[16px] font-semibold leading-snug text-slate-800 dark:text-slate-100">
-                    {snap.litToday
-                      ? `Ta bougie est allumée aujourd’hui. Reviens demain pour passer à ${snap.streak + 1} jours !`
-                      : 'Termine une mini-leçon aujourd’hui pour garder ta bougie allumée !'}
-                  </p>
-                  {!snap.litToday && (
-                    <button type="button" onClick={() => { click(); onStartLesson(); }} className="mt-2 text-[15px] font-black uppercase tracking-wide text-sky-600 dark:text-sky-300 cursor-pointer">
-                      Commencer la leçon
-                    </button>
-                  )}
-                </div>
-              </div>
-            </div>
-          )}
-        </div>
+    <div
+      className="fixed inset-0 z-[60] overflow-y-auto bg-[#F9FAFB] dark:bg-[#0A0F1C]"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Régularité et Bougie KONAN"
+    >
+      {/* Barre supérieure sobre aux couleurs KONAN */}
+      <div className="sticky top-0 z-20 border-b border-slate-200/80 bg-[#F9FAFB]/95 pt-[env(safe-area-inset-top)] backdrop-blur-md dark:border-white/[0.07] dark:bg-[#0A0F1C]/95">
+        <header className="mx-auto flex h-14 max-w-xl items-center justify-between px-3">
+          <button
+            type="button"
+            onClick={() => { click(); onClose(); }}
+            aria-label="Fermer"
+            className="flex h-10 w-10 items-center justify-center rounded-xl text-slate-700 hover:bg-slate-200/60 dark:text-slate-200 dark:hover:bg-white/10 cursor-pointer"
+          >
+            <X className="h-6 w-6" />
+          </button>
+          <div className="text-center">
+            <span className="konan-kicker block">Carnet d’étude</span>
+            <h1 className="text-[16px] font-black leading-tight text-slate-900 dark:text-white">
+              Bougie &amp; Régularité
+            </h1>
+          </div>
+          <button
+            type="button"
+            onClick={share}
+            aria-label="Partager ma série"
+            className="flex h-10 w-10 items-center justify-center rounded-xl text-slate-700 hover:bg-slate-200/60 dark:text-slate-200 dark:hover:bg-white/10 cursor-pointer"
+          >
+            <Share2 className="h-5 w-5" />
+          </button>
+        </header>
       </div>
 
-      <div className="mx-auto max-w-xl px-4 pb-[max(2rem,env(safe-area-inset-bottom))]">
-        <>
-            {/* Palier suivant */}
-            <section className="mt-6">
-              <div className="flex items-baseline justify-between">
-                <h2 className="text-[20px] font-black text-slate-900 dark:text-white">Prochain palier</h2>
-                <span className="text-[14px] font-black text-sky-600 dark:text-sky-300">{nextMilestone} jours</span>
+      <div className="mx-auto max-w-xl space-y-5 px-4 pb-[max(2.5rem,env(safe-area-inset-bottom))] pt-4">
+        {/* Carte héro KONAN Excellence (remplace l'ancien bloc façon Duolingo) */}
+        <section className="konan-hairline relative overflow-hidden rounded-3xl border border-slate-200/90 bg-white p-5 shadow-sm dark:border-white/10 dark:bg-[#131B2C]">
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute -right-10 -top-10 h-44 w-44 rounded-full blur-3xl"
+            style={{
+              background: snap.litToday
+                ? 'radial-gradient(circle, rgba(56,189,248,0.22) 0%, rgba(245,196,81,0.10) 55%, transparent 75%)'
+                : 'radial-gradient(circle, rgba(148,163,184,0.14) 0%, transparent 70%)',
+            }}
+          />
+
+          <div className="relative flex items-center justify-between gap-4">
+            <div className="min-w-0 flex-1 space-y-3">
+              <div>
+                <span className="konan-kicker">La bougie de KONAN</span>
+                <div className="mt-1 flex items-baseline gap-2.5">
+                  <span className="text-5xl sm:text-6xl font-black tracking-tight tabular-nums text-slate-900 dark:text-white">
+                    {snap.streak}
+                  </span>
+                  <span className="text-lg font-extrabold text-sky-700 dark:text-[#38BDF8]">
+                    jour{snap.streak > 1 ? 's' : ''} d’affilée
+                  </span>
+                </div>
               </div>
-              <div className="mt-2 h-4 overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800">
-                <div className="h-full rounded-full bg-gradient-to-r from-sky-400 to-blue-600" style={{ width: `max(${progress}%, ${snap.streak > prevMilestone ? 16 : 0}px)` }} />
+
+              {/* 2 indicateurs clés KONAN : Record + Puissance du jour */}
+              <div className="flex flex-wrap gap-2">
+                <span className="inline-flex items-center gap-1.5 rounded-xl border border-amber-200/80 bg-amber-50/90 px-2.5 py-1 text-[11px] font-extrabold text-[#8A5A00] dark:border-[#F5C451]/30 dark:bg-[#F5C451]/10 dark:text-[#F5C451]">
+                  <Award className="h-3.5 w-3.5" />
+                  Record : {best} j
+                </span>
+                <span className="inline-flex items-center gap-1.5 rounded-xl border border-sky-200/80 bg-sky-50/90 px-2.5 py-1 text-[11px] font-extrabold text-sky-800 dark:border-[#38BDF8]/30 dark:bg-[#38BDF8]/10 dark:text-[#38BDF8]">
+                  <Sparkles className="h-3.5 w-3.5" />
+                  {levelLabel}
+                </span>
               </div>
-              <p className="mt-1.5 text-[13px] font-semibold text-slate-500 dark:text-slate-400">
-                Encore {nextMilestone - snap.streak} jour{nextMilestone - snap.streak > 1 ? 's' : ''} : tes amis verront ta réussite dans la Communauté.
+            </div>
+
+            <div className="shrink-0">
+              <BigCandle lit={snap.litToday} height={158} />
+            </div>
+          </div>
+
+          {/* Statut du jour */}
+          <div className="mt-4 flex items-center justify-between gap-3 rounded-2xl border border-slate-200/80 bg-slate-50/90 px-3.5 py-3 dark:border-white/[0.07] dark:bg-[#0A0F1C]/75">
+            <div className="flex items-start gap-2.5 min-w-0">
+              {snap.litToday ? (
+                <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-sky-600 dark:text-[#38BDF8]" />
+              ) : (
+                <Clock className="mt-0.5 h-5 w-5 shrink-0 text-[#A16207] dark:text-[#F5C451]" />
+              )}
+              <p className="text-xs sm:text-[13px] font-semibold leading-snug text-slate-700 dark:text-slate-200">
+                {snap.litToday
+                  ? `Bougie allumée aujourd’hui (${snap.subjectsToday} matière${snap.subjectsToday > 1 ? 's' : ''}). Reviens demain pour passer à ${snap.streak + 1} jours.`
+                  : 'Termine une mini-leçon aujourd’hui pour allumer ta bougie et prolonger ta série.'}
               </p>
-            </section>
+            </div>
+            {!snap.litToday && (
+              <button
+                type="button"
+                onClick={() => { click(); onStartLesson(); }}
+                className="konan-btn shrink-0 px-3.5 py-2 text-xs"
+              >
+                Allumer
+              </button>
+            )}
+          </div>
+        </section>
 
-            {/* Le mot de KONAN */}
-            <section className="mt-6 flex items-start gap-3 rounded-3xl border-2 border-sky-200 bg-sky-50 p-4 dark:border-sky-500/30 dark:bg-sky-500/10">
-              <img src="/konan-logo.png" alt="" className="h-11 w-11 shrink-0 rounded-full bg-[#091427] object-contain" />
-              <div className="min-w-0">
-                <p className="text-[12px] font-black uppercase tracking-wide text-sky-700 dark:text-sky-300">Le mot de KONAN</p>
-                <p className="mt-0.5 text-[15px] font-semibold leading-snug text-slate-800 dark:text-slate-100">{word}</p>
-              </div>
-            </section>
+        {/* Calendrier KONAN propre */}
+        <section>
+          <div className="mb-2.5 flex items-baseline justify-between px-1">
+            <h2 className="text-[17px] font-black tracking-tight text-slate-900 dark:text-white">
+              Calendrier de régularité
+            </h2>
+            <span className="text-[11px] font-bold text-slate-500 dark:text-slate-400">
+              Touche un jour pour voir les détails
+            </span>
+          </div>
+          <KonanStreakCalendar lit={lit} history={history} />
+        </section>
 
-            <h2 className="mb-3 mt-7 text-[22px] font-black text-slate-900 dark:text-white">Calendrier de série</h2>
-            <StreakCalendar lit={lit} />
-        </>
+        {/* Prochain palier d'excellence */}
+        <section className="rounded-3xl border border-slate-200/90 bg-white p-4 shadow-sm dark:border-white/10 dark:bg-[#131B2C]">
+          <div className="flex items-baseline justify-between">
+            <span className="konan-kicker">Prochain palier</span>
+            <span className="text-xs font-black text-sky-700 dark:text-[#38BDF8]">
+              Objectif {nextMilestone} jours
+            </span>
+          </div>
+          <div className="mt-2.5 h-3 overflow-hidden rounded-full bg-slate-200 dark:bg-[#0A0F1C]">
+            <div
+              className="h-full rounded-full bg-gradient-to-r from-[#38BDF8] to-[#F5C451]"
+              style={{ width: `max(${progress}%, ${snap.streak > prevMilestone ? 14 : 0}px)` }}
+            />
+          </div>
+          <div className="mt-2 flex items-center justify-between text-[11.5px] font-semibold text-slate-500 dark:text-slate-400">
+            <span>
+              Encore {nextMilestone - snap.streak} jour{nextMilestone - snap.streak > 1 ? 's' : ''} avant le palier {nextMilestone} j
+            </span>
+            <span className="tabular-nums font-extrabold text-slate-700 dark:text-slate-200">{progress} %</span>
+          </div>
+        </section>
+
+        {/* Le mot de KONAN */}
+        <section className="flex items-start gap-3 rounded-3xl border border-sky-200/90 bg-sky-50/80 p-4 dark:border-[#38BDF8]/25 dark:bg-[#38BDF8]/10">
+          <img src="/konan-logo.png" alt="" className="h-10 w-10 shrink-0 rounded-full bg-[#091427] object-contain" />
+          <div className="min-w-0">
+            <p className="konan-kicker">Le mot de KONAN</p>
+            <p className="mt-1 text-[13.5px] font-semibold leading-snug text-slate-800 dark:text-slate-100">
+              {word}
+            </p>
+          </div>
+        </section>
       </div>
     </div>,
     document.body,

@@ -15,6 +15,8 @@ import { classDaysByCard } from '../../lib/dailyQuests';
 import { buildErrorTraining, recordErrorTrainingAnswer, wrongEntries, type ErrorQuestion } from '../../lib/curriculum/errorTraining';
 import type { ReviewEntry } from '../../lib/curriculum/reviewMemory';
 import type { ClassSlot, Subject } from '../../types';
+import { SubjectTile } from './SubjectGlyph';
+import { IconTile } from '../onboarding/burnout/ui';
 
 /** Test de déblocage réussi : XP et vérification par le serveur (App). */
 export interface UnlockPassedArgs {
@@ -184,64 +186,70 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
         />
       ) : (
         <>
-          {/* Maquette « KONAN sérieux » : titre, deux raccourcis, puis la liste des matières */}
+          {/* Design « aube », lot 3 (2026-12-14) : titre, deux tuiles raccourcis, une carte par matière (tuile à sa couleur) */}
+          <div className="k-stagger">
           <header className="mb-4 px-1">
-            <h1 className="text-[22px] font-bold tracking-tight text-slate-900 dark:text-white">Mes matières</h1>
-            {classLabel && <p className="mt-0.5 text-[13px] text-slate-600 dark:text-slate-400">Programme officiel · {classLabel}</p>}
+            <h1 className="font-display text-[27px] font-black leading-tight text-slate-900 dark:text-white">Mes matières</h1>
+            {classLabel && <p className="mt-0.5 text-[13.5px] text-slate-600 dark:text-slate-400">Programme officiel · {classLabel}</p>}
           </header>
 
-          <div className="mb-4 grid grid-cols-2 gap-2.5">
+          <div className="mb-4 grid grid-cols-2 gap-3">
             {/* « Mes erreurs » : 15 questions ratées au hasard, toutes matières (fondateur, 2026-12-10) */}
             <button
               type="button"
               onClick={() => void openErrors()}
               disabled={errorsBusy}
-              className="min-h-[64px] rounded-xl border border-slate-200 bg-white px-3.5 py-3 text-left hover:bg-slate-50 disabled:opacity-60 dark:border-slate-800 dark:bg-slate-900 dark:hover:bg-slate-800 cursor-pointer"
+              className="k-card flex items-center gap-3 p-3.5 text-left disabled:opacity-60 cursor-pointer"
             >
-              <span className={`block text-[19px] font-bold tabular-nums ${errorCount > 0 ? 'text-red-700 dark:text-red-400' : 'text-slate-900 dark:text-white'}`}>
-                {errorsBusy ? '…' : errorCount > 99 ? '99+' : errorCount}
-              </span>
-              <span className="mt-0.5 flex items-center gap-1.5 text-[13px] font-medium text-slate-800 dark:text-slate-200">
-                <RotateCcw className="h-3.5 w-3.5 text-slate-500" aria-hidden="true" /> Mes erreurs
+              <IconTile tone="rose" icon={RotateCcw} size={42} />
+              <span className="min-w-0">
+                <span className={`block font-display text-[22px] font-black leading-none tabular-nums ${errorCount > 0 ? 'text-rose-600 dark:text-rose-400' : 'text-slate-900 dark:text-white'}`}>
+                  {errorsBusy ? '…' : errorCount > 99 ? '99+' : errorCount}
+                </span>
+                <span className="mt-1 block text-[13px] font-bold text-slate-700 dark:text-slate-300">Mes erreurs</span>
               </span>
             </button>
             <button
               type="button"
               onClick={() => setStats('all')}
-              className="min-h-[64px] rounded-xl border border-slate-200 bg-white px-3.5 py-3 text-left hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-900 dark:hover:bg-slate-800 cursor-pointer"
+              className="k-card flex items-center gap-3 p-3.5 text-left cursor-pointer"
             >
-              <span className="block text-[19px] font-bold tabular-nums text-slate-900 dark:text-white">{averagePercent} %</span>
-              <span className="mt-0.5 flex items-center gap-1.5 text-[13px] font-medium text-slate-800 dark:text-slate-200">
-                <BarChart3 className="h-3.5 w-3.5 text-slate-500" aria-hidden="true" /> Statistiques
+              <IconTile tone="blue" icon={BarChart3} size={42} />
+              <span className="min-w-0">
+                <span className="block font-display text-[22px] font-black leading-none tabular-nums text-slate-900 dark:text-white">{averagePercent} %</span>
+                <span className="mt-1 block text-[13px] font-bold text-slate-700 dark:text-slate-300">Statistiques</span>
               </span>
             </button>
           </div>
 
-          <ul className="divide-y divide-slate-100 overflow-visible rounded-xl border border-slate-200 bg-white dark:divide-slate-800 dark:border-slate-800 dark:bg-slate-900">
+          <ul className="space-y-2.5">
             {cards.map((card) => (
-              <li key={card.key} className="relative flex items-stretch">
+              <li key={card.key} className="k-card relative flex items-stretch">
                 <button
                   type="button"
                   onClick={() => setSelectedKey(card.key)}
-                  className="min-w-0 flex-1 py-3.5 pl-4 text-left hover:bg-slate-50 dark:hover:bg-slate-800/60 cursor-pointer first:rounded-tl-xl"
+                  className="flex min-w-0 flex-1 items-center gap-3.5 rounded-l-[22px] py-3.5 pl-3.5 text-left cursor-pointer"
                 >
-                  <span className="flex items-baseline justify-between gap-2">
-                    <span className="truncate text-[15px] font-semibold text-slate-900 dark:text-white">{card.title}</span>
-                    <span className="shrink-0 text-[13px] font-semibold tabular-nums text-blue-600 dark:text-blue-400">{card.percent} %</span>
-                  </span>
-                  <span className="mt-0.5 block truncate text-[13px] text-slate-600 dark:text-slate-400">
-                    {card.next
-                      ? <>Ch. {card.next.chapterNumber} · <MathRenderer text={card.next.chapterTitle} /></>
-                      : card.started
-                        ? card.positioned ? 'Programme parcouru · révise quand tu veux' : 'Un volet attend ta réponse'
-                        : 'Ton prof en est à quel chapitre ? Réponds pour commencer'}
-                  </span>
-                  <ThinBar percent={card.percent} className="mt-2" />
-                  {upcoming[card.key] && (
-                    <span className="mt-2 inline-flex items-center gap-1 text-[12px] font-medium text-amber-800 dark:text-amber-300">
-                      <ClipboardList className="h-3.5 w-3.5" aria-hidden="true" /> {upcoming[card.key]}
+                  <SubjectTile glyph={card.glyph} color={card.color} size={50} />
+                  <span className="min-w-0 flex-1">
+                    <span className="flex items-baseline justify-between gap-2">
+                      <span className="truncate font-display text-[17px] font-black text-slate-900 dark:text-white">{card.title}</span>
+                      <span className="shrink-0 font-display text-[14px] font-black tabular-nums dark:brightness-150" style={{ color: card.color }}>{card.percent} %</span>
                     </span>
-                  )}
+                    <span className="mt-0.5 block truncate text-[13px] text-slate-600 dark:text-slate-400">
+                      {card.next
+                        ? <>Ch. {card.next.chapterNumber} · <MathRenderer text={card.next.chapterTitle} /></>
+                        : card.started
+                          ? card.positioned ? 'Programme parcouru · révise quand tu veux' : 'Un volet attend ta réponse'
+                          : 'Ton prof en est à quel chapitre ? Réponds pour commencer'}
+                    </span>
+                    <ColorBar percent={card.percent} color={card.color} className="mt-2" />
+                    {upcoming[card.key] && (
+                      <span className="mt-2 inline-flex items-center gap-1 rounded-full bg-amber-100 px-2.5 py-0.5 text-[12px] font-bold text-amber-800 dark:bg-amber-400/15 dark:text-amber-300">
+                        <ClipboardList className="h-3.5 w-3.5" aria-hidden="true" /> {upcoming[card.key]}
+                      </span>
+                    )}
+                  </span>
                 </button>
                 <div className="flex items-center pr-1.5">
                   <button
@@ -249,7 +257,7 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
                     onClick={(e) => { e.stopPropagation(); setMenuKey(menuKey === card.key ? null : card.key); }}
                     aria-label={`Options ${card.title}`}
                     aria-expanded={menuKey === card.key}
-                    className="flex h-10 w-10 items-center justify-center rounded-lg text-slate-500 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800 cursor-pointer"
+                    className="flex h-10 w-10 items-center justify-center rounded-full text-slate-500 hover:bg-slate-200/60 dark:text-slate-400 dark:hover:bg-white/10 cursor-pointer"
                   >
                     <MoreVertical className="h-[18px] w-[18px]" />
                   </button>
@@ -266,6 +274,7 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
               </li>
             ))}
           </ul>
+          </div>
         </>
       )}
 
@@ -310,10 +319,10 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
   );
 };
 
-/** Barre fine bleue, sans animation (KONAN sérieux). */
-const ThinBar: React.FC<{ percent: number; className?: string }> = ({ percent, className = '' }) => (
-  <span className={`block h-1 w-full overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800 ${className}`} aria-hidden="true">
-    <span className="block h-full rounded-full bg-blue-600 dark:bg-blue-500" style={{ width: `${Math.max(0, Math.min(100, percent))}%` }} />
+/** Barre arrondie à la couleur de la matière ; la partie remplie arrive en glissant (design « aube »). */
+const ColorBar: React.FC<{ percent: number; color: string; className?: string; height?: number }> = ({ percent, color, className = '', height = 8 }) => (
+  <span className={`k-bar block w-full ${className}`} style={{ height }} aria-hidden="true">
+    {percent > 0 && <i style={{ width: `${Math.max(4, Math.min(100, percent))}%`, background: color }} />}
   </span>
 );
 
@@ -331,9 +340,9 @@ const CardMenu: React.FC<{ onClose: () => void; /** Absent : matière hors de l'
       document.removeEventListener('keydown', onKey);
     };
   }, [onClose]);
-  const item = 'flex w-full min-h-[44px] items-center gap-2.5 px-3.5 py-2.5 text-left text-[14px] font-medium text-slate-800 hover:bg-slate-50 dark:text-slate-200 dark:hover:bg-slate-800 cursor-pointer';
+  const item = 'flex w-full min-h-[46px] items-center gap-2.5 rounded-xl px-3 py-2.5 text-left text-[14.5px] font-bold text-slate-800 hover:bg-slate-200/60 dark:text-slate-200 dark:hover:bg-white/10 cursor-pointer';
   return (
-    <div ref={ref} role="menu" className="absolute right-2 top-[calc(100%-6px)] z-30 w-60 overflow-hidden rounded-lg border border-slate-200 bg-white py-1 shadow-lg dark:border-slate-700 dark:bg-slate-900">
+    <div ref={ref} role="menu" className="k-pop absolute right-2 top-[calc(100%-6px)] z-30 w-60 origin-top-right overflow-hidden rounded-2xl border border-[#D6DFEB] bg-[#F6F8FB] p-1.5 shadow-[0_16px_40px_-12px_rgba(30,64,175,0.35)] dark:border-white/10 dark:bg-[#13203D] dark:shadow-[0_16px_40px_-12px_rgba(0,0,0,0.8)]">
       {onHomework && (
         <button type="button" role="menuitem" onClick={onHomework} className={item}>
           <ClipboardList className="h-4 w-4 text-slate-500" aria-hidden="true" />
@@ -383,49 +392,51 @@ const SubjectMap: React.FC<{
     setOpenChapter(openChapter === c.id ? null : c.id);
   };
 
-  const linkBtn = 'inline-flex min-h-[40px] items-center gap-1.5 rounded-lg px-2.5 text-[13px] font-semibold text-blue-600 hover:bg-blue-50 dark:text-blue-400 dark:hover:bg-blue-950/30 cursor-pointer';
+  // Design « aube », lot 3 : petites pastilles d'action à la couleur de la matière
+  const linkBtn = 'inline-flex min-h-[38px] items-center gap-1.5 rounded-full border-2 border-slate-200 bg-white/60 px-3.5 text-[13px] font-bold text-slate-800 hover:bg-white dark:border-white/10 dark:bg-white/5 dark:text-slate-100 dark:hover:bg-white/10 cursor-pointer';
 
   return (
-    <div>
-      <button type="button" onClick={onBack} className="mb-3 inline-flex min-h-[40px] items-center gap-1.5 rounded-lg px-1 text-[14px] font-medium text-slate-700 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white cursor-pointer">
+    <div className="k-stagger">
+      <button type="button" onClick={onBack} className="mb-3 inline-flex min-h-[40px] items-center gap-1.5 rounded-full px-1 text-[14px] font-bold text-slate-700 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white cursor-pointer">
         <ArrowLeft className="h-4 w-4" aria-hidden="true" /> Mes matières
       </button>
 
       {/* En-tête de la matière */}
-      <section className="rounded-xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
-        <div className="flex items-start justify-between gap-3">
-          <div className="min-w-0">
-            <h1 className="text-[20px] font-bold leading-snug text-slate-900 dark:text-white">{card.title}</h1>
+      <section className="k-card p-4 sm:p-5">
+        <div className="flex items-center gap-3.5">
+          <SubjectTile glyph={card.glyph} color={card.color} size={58} />
+          <div className="min-w-0 flex-1">
+            <h1 className="font-display text-[24px] font-black leading-tight text-slate-900 dark:text-white">{card.title}</h1>
             <p className="mt-0.5 text-[13px] text-slate-600 dark:text-slate-400">
               {card.chaptersDone} chapitre{card.chaptersDone > 1 ? 's' : ''} terminé{card.chaptersDone > 1 ? 's' : ''} sur {card.chaptersTotal}
             </p>
           </div>
           <p className="shrink-0 text-right">
-            <span className="block text-[22px] font-bold leading-none tabular-nums text-slate-900 dark:text-white">{card.percent} %</span>
-            <span className="mt-1 block text-[12px] text-slate-600 dark:text-slate-400">maîtrise</span>
+            <span className="block font-display text-[26px] font-black leading-none tabular-nums dark:brightness-150" style={{ color: card.color }}>{card.percent} %</span>
+            <span className="mt-1 block text-[11.5px] font-bold uppercase tracking-wide text-slate-500 dark:text-slate-400">maîtrise</span>
           </p>
         </div>
-        <ThinBar percent={card.percent} className="mt-3.5" />
-        <div className="-mx-2.5 mt-2 flex flex-wrap">
+        <ColorBar percent={card.percent} color={card.color} height={10} className="mt-4" />
+        <div className="mt-3.5 flex flex-wrap gap-2">
           {onHomework && (
             <button type="button" onClick={onHomework} className={linkBtn}>
-              <ClipboardList className="h-4 w-4" aria-hidden="true" /> Mes devoirs
+              <ClipboardList className="h-4 w-4 text-amber-600 dark:text-amber-400" aria-hidden="true" /> Mes devoirs
             </button>
           )}
           <button type="button" onClick={onStats} className={linkBtn}>
-            <BarChart3 className="h-4 w-4" aria-hidden="true" /> Statistiques
+            <BarChart3 className="h-4 w-4 text-blue-600 dark:text-blue-400" aria-hidden="true" /> Statistiques
           </button>
           {track.positioned && (
             <button type="button" onClick={onAskProf} className={linkBtn}>
-              <MapPin className="h-4 w-4" aria-hidden="true" /> Mon prof a avancé
+              <MapPin className="h-4 w-4 text-emerald-600 dark:text-emerald-400" aria-hidden="true" /> Mon prof a avancé
             </button>
           )}
         </div>
       </section>
 
-      {/* Volets (ex. Numérique / Géométrie) */}
+      {/* Volets (ex. Numérique / Géométrie) : interrupteur arrondi, l'onglet choisi en pastille */}
       {card.tracks.length > 1 && (
-        <div role="tablist" className="mt-3 grid grid-cols-2 gap-1 rounded-lg border border-slate-200 bg-slate-100 p-1 dark:border-slate-800 dark:bg-slate-800/70">
+        <div role="tablist" className="mt-3 grid grid-cols-2 gap-1 rounded-2xl bg-slate-200/70 p-1 dark:bg-white/[0.06]">
           {card.tracks.map((t, i) => (
             <button
               key={t.volet}
@@ -433,76 +444,81 @@ const SubjectMap: React.FC<{
               role="tab"
               aria-selected={i === trackIdx}
               onClick={() => setTrackIdx(i)}
-              className={`min-h-[40px] rounded-md text-[13.5px] font-semibold transition-colors cursor-pointer ${
-                i === trackIdx ? 'bg-white text-slate-900 shadow-sm dark:bg-slate-900 dark:text-white' : 'text-slate-600 dark:text-slate-400'
+              className={`min-h-[42px] rounded-xl font-display text-[14.5px] font-extrabold transition-colors cursor-pointer ${
+                i === trackIdx ? 'bg-[#F6F8FB] text-slate-900 shadow-[0_2px_0_rgba(15,23,42,0.08)] dark:bg-[#1A2A4D] dark:text-white' : 'text-slate-600 dark:text-slate-400'
               }`}
             >
-              {t.name} <span className="font-medium tabular-nums text-slate-500 dark:text-slate-400">{t.percent} %</span>
+              {t.name} <span className="font-bold tabular-nums opacity-70">{t.percent} %</span>
             </button>
           ))}
         </div>
       )}
 
       {!track.positioned ? (
-        <section className="mt-3 rounded-xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
-          <h2 className="text-[16px] font-bold text-slate-900 dark:text-white">Ton prof en est à quel chapitre ?</h2>
+        <section className="k-card mt-3 p-5">
+          <h2 className="font-display text-[19px] font-black text-slate-900 dark:text-white">Ton prof en est à quel chapitre ?</h2>
           <p className="mt-1 text-[14px] leading-relaxed text-slate-700 dark:text-slate-300">
             KONAN ouvre les chapitres déjà vus en classe et te propose la bonne leçon.
           </p>
-          <button type="button" onClick={onAskProf} className="mt-4 h-11 w-full rounded-lg bg-blue-600 text-[15px] font-semibold text-white hover:bg-blue-700 dark:bg-blue-600 dark:hover:bg-blue-500 cursor-pointer">
+          <button type="button" onClick={onAskProf} className="k-btn mt-4">
             Répondre
           </button>
         </section>
       ) : (
-        <ol className="mt-3 divide-y divide-slate-100 overflow-hidden rounded-xl border border-slate-200 bg-white dark:divide-slate-800 dark:border-slate-800 dark:bg-slate-900">
+        <ol className="mt-3 space-y-2.5">
           {track.chapters.map((c) => {
             const isOpen = openChapter === c.id;
             const locked = c.status === 'locked';
+            const current = c.status === 'current';
             return (
-              <li key={c.id}>
+              <li key={c.id} className={`k-card overflow-hidden ${current ? '!border-2' : ''}`} style={current ? { borderColor: card.color } : undefined}>
                 <button
                   type="button"
                   onClick={() => toggleChapter(c)}
                   aria-expanded={!locked ? isOpen : undefined}
-                  className="flex w-full items-center gap-3 px-4 py-3.5 text-left hover:bg-slate-50 dark:hover:bg-slate-800/60 cursor-pointer"
+                  className="flex w-full items-center gap-3 px-4 py-3.5 text-left cursor-pointer"
                 >
                   <span
-                    className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-[13px] font-semibold tabular-nums ${
-                      c.status === 'done'
-                        ? 'bg-blue-600 text-white dark:bg-blue-600'
-                        : c.status === 'current'
-                          ? 'border-2 border-blue-600 text-blue-800 dark:border-blue-400 dark:text-blue-300'
-                          : locked
-                            ? 'bg-slate-100 text-slate-500 dark:bg-slate-800 dark:text-slate-500'
-                            : 'border border-slate-300 text-slate-700 dark:border-slate-600 dark:text-slate-200'
+                    className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-full font-display text-[15px] font-black tabular-nums ${
+                      locked
+                        ? 'bg-slate-200 text-slate-500 dark:bg-white/10 dark:text-slate-500'
+                        : c.status === 'done' || current
+                          ? ''
+                          : 'border-2 border-slate-300 text-slate-700 dark:border-white/20 dark:text-slate-200'
                     }`}
+                    style={c.status === 'done'
+                      ? { background: card.color, color: '#FFFFFF', boxShadow: 'inset 0 -3px 0 rgba(0,0,0,0.18)' }
+                      : current ? { border: `3px solid ${card.color}`, color: card.color } : undefined}
                   >
-                    {c.status === 'done' ? <Check className="h-4 w-4" strokeWidth={2.5} aria-label="terminé" /> : locked ? <Lock className="h-3.5 w-3.5" aria-label="verrouillé" /> : c.number}
+                    {c.status === 'done' ? <Check className="h-5 w-5" strokeWidth={3} aria-label="terminé" /> : locked ? <Lock className="h-4 w-4" aria-label="verrouillé" /> : c.number}
                   </span>
                   <span className="min-w-0 flex-1">
-                    <span className={`block text-[14.5px] font-semibold leading-snug ${locked ? 'text-slate-500 dark:text-slate-500' : 'text-slate-900 dark:text-white'}`}>
-                      <span className="font-medium text-slate-500 dark:text-slate-400">Ch. {c.number} · </span><MathRenderer text={c.title} />
+                    <span className={`block text-[12px] font-black uppercase tracking-wide ${locked ? 'text-slate-400 dark:text-slate-500' : 'text-slate-500 dark:text-slate-400'}`}>
+                      Chapitre {c.number}{current ? ' · en cours' : ''}
+                    </span>
+                    <span className={`mt-0.5 block font-display text-[16px] font-extrabold leading-snug ${locked ? 'text-slate-500 dark:text-slate-500' : 'text-slate-900 dark:text-white'}`}>
+                      <MathRenderer text={c.title} />
                     </span>
                     {!locked && (
-                      <span className="mt-1.5 flex items-center gap-2">
-                        <ThinBar percent={c.percent} className="flex-1" />
-                        <span className="w-10 shrink-0 text-right text-[12.5px] font-medium tabular-nums text-slate-600 dark:text-slate-400">{c.percent} %</span>
+                      <span className="mt-2 flex items-center gap-2.5">
+                        <ColorBar percent={c.percent} color={card.color} className="flex-1" />
+                        <span className="w-10 shrink-0 text-right text-[12.5px] font-black tabular-nums text-slate-600 dark:text-slate-400">{c.percent} %</span>
                       </span>
                     )}
                   </span>
                   {!locked && (
-                    <ChevronDown className={`h-4 w-4 shrink-0 text-slate-400 transition-transform ${isOpen ? 'rotate-180' : ''}`} aria-hidden="true" />
+                    <ChevronDown className={`h-5 w-5 shrink-0 text-slate-400 transition-transform ${isOpen ? 'rotate-180' : ''}`} aria-hidden="true" />
                   )}
                 </button>
                 {lockedNote === c.id && (
-                  <div className="mx-4 mb-3.5 rounded-lg border border-slate-200 bg-slate-50 px-3.5 py-3 dark:border-slate-800 dark:bg-slate-800/60">
+                  <div className="mx-4 mb-4 rounded-2xl border-2 border-dashed border-slate-300 px-3.5 py-3 dark:border-white/15">
                     <p className="text-[13.5px] leading-relaxed text-slate-700 dark:text-slate-300">
                       Ce chapitre s'ouvre quand tu termines le précédent, ou quand ton prof y arrive. Tu le connais déjà ? Réussis le test à 80 % pour l'ouvrir tout de suite.
                     </p>
                     <button
                       type="button"
                       onClick={() => onUnlockTest(track.volet, c)}
-                      className="mt-3 flex h-11 w-full items-center justify-center gap-2 rounded-lg border border-blue-600 text-[14px] font-semibold text-blue-600 hover:bg-blue-50 dark:border-blue-400 dark:text-blue-300 dark:hover:bg-blue-950/30 cursor-pointer"
+                      className="mt-3 flex min-h-[48px] w-full items-center justify-center gap-2 rounded-2xl border-2 border-blue-600 bg-white/60 font-display text-[15px] font-extrabold text-blue-700 shadow-[0_3px_0_#2563EB] active:translate-y-[2px] active:shadow-[0_1px_0_#2563EB] dark:border-blue-400 dark:bg-transparent dark:text-blue-300 dark:shadow-[0_3px_0_#3B82F6] cursor-pointer"
                     >
                       <Unlock className="h-4 w-4" aria-hidden="true" /> Passer le test de déblocage
                     </button>
@@ -511,6 +527,7 @@ const SubjectMap: React.FC<{
                 {isOpen && !locked && (
                   <LessonList
                     points={c.points}
+                    color={card.color}
                     onOpen={(p) => onLaunch(track.volet, p)}
                     onLocked={() => onToast?.('Termine d’abord la leçon précédente.')}
                   />
@@ -528,42 +545,60 @@ const SubjectMap: React.FC<{
  * Leçons d'un chapitre, numérotées comme dans un cahier : 1, 2, 3…
  * KONAN sérieux (2026-12-12) : remplace le chemin animé façon jeu (LessonPath).
  */
-const LessonList: React.FC<{ points: PointNode[]; onOpen: (p: PointNode) => void; onLocked: () => void }> = ({ points, onOpen, onLocked }) => {
+const LessonList: React.FC<{ points: PointNode[]; color: string; onOpen: (p: PointNode) => void; onLocked: () => void }> = ({ points, color, onOpen, onLocked }) => {
   // L'ancienne animation de fin de leçon n'existe plus : on oublie ces marques pour qu'elles ne s'accumulent pas
   useEffect(() => {
     const ids = justCompletedIds();
     if (ids.size) points.forEach((p) => { if (ids.has(p.id)) consumeLessonJustCompleted(p.id); });
   }, [points]);
+  // Design « aube », lot 3 : leçons numérotées, la prochaine mise en avant (fond teinté + bouton en relief)
   return (
-    <ol className="border-t border-slate-100 bg-slate-50/60 px-2 py-1.5 dark:border-slate-800 dark:bg-slate-950/30">
+    <ol className="space-y-1 border-t border-slate-200/80 px-2 py-2 dark:border-white/[0.07]">
       {points.map((p, i) => {
         const locked = p.status === 'locked';
+        const next = p.status === 'next';
         return (
           <li key={p.id}>
             <button
               type="button"
               onClick={() => (locked ? onLocked() : onOpen(p))}
               aria-label={`Leçon ${i + 1} : ${p.title}${locked ? ' (verrouillée)' : ''}`}
-              className="flex w-full min-h-[48px] items-center gap-3 rounded-lg px-2.5 py-2.5 text-left hover:bg-white dark:hover:bg-slate-900 cursor-pointer"
+              className={`flex w-full min-h-[52px] items-center gap-3 rounded-2xl px-2.5 py-2.5 text-left cursor-pointer ${next ? '' : 'hover:bg-slate-200/50 dark:hover:bg-white/5'}`}
+              style={next ? { background: `${color}14`, boxShadow: `inset 0 0 0 2px ${color}40` } : undefined}
             >
-              <span className={`w-6 shrink-0 text-right text-[13px] font-semibold tabular-nums ${locked ? 'text-slate-400 dark:text-slate-600' : 'text-slate-600 dark:text-slate-400'}`}>{i + 1}.</span>
+              <span
+                className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full font-display text-[13.5px] font-black tabular-nums ${
+                  p.status === 'done'
+                    ? 'bg-emerald-100 text-emerald-700 dark:bg-emerald-400/15 dark:text-emerald-300'
+                    : locked
+                      ? 'bg-slate-200/80 text-slate-400 dark:bg-white/[0.06] dark:text-slate-600'
+                      : next ? '' : 'border-2 border-slate-300 text-slate-600 dark:border-white/20 dark:text-slate-300'
+                }`}
+                style={next ? { background: color, color: '#FFFFFF' } : undefined}
+              >
+                {p.status === 'done' ? <Check className="h-4 w-4" strokeWidth={3} aria-hidden="true" /> : i + 1}
+              </span>
               <span className="min-w-0 flex-1">
-                <span className={`block text-[14px] leading-snug ${locked ? 'text-slate-500 dark:text-slate-500' : p.status === 'next' ? 'font-semibold text-slate-900 dark:text-white' : 'text-slate-800 dark:text-slate-200'}`}>
+                <span className={`block text-[14.5px] leading-snug ${locked ? 'text-slate-500 dark:text-slate-500' : next ? 'font-bold text-slate-900 dark:text-white' : 'font-semibold text-slate-800 dark:text-slate-200'}`}>
                   <MathRenderer text={p.title} />
                 </span>
                 <span className="mt-0.5 block text-[12.5px] text-slate-600 dark:text-slate-400">
-                  {p.status === 'done' && (p.score !== null ? <>Faite · score <span className="tabular-nums">{p.score} %</span></> : 'Faite')}
-                  {p.status === 'next' && 'Prochaine leçon'}
+                  {p.status === 'done' && (p.score !== null ? <>Faite · score <span className="font-bold tabular-nums">{p.score} %</span></> : 'Faite')}
+                  {next && 'Prochaine leçon'}
                   {p.status === 'open' && 'À faire'}
                   {locked && 'Verrouillée'}
                 </span>
               </span>
-              {p.status === 'done' && <Check className="h-4 w-4 shrink-0 text-emerald-700 dark:text-emerald-400" aria-hidden="true" />}
               {locked && <Lock className="h-4 w-4 shrink-0 text-slate-400" aria-hidden="true" />}
-              {p.status === 'next' && (
-                <span className="shrink-0 rounded-md bg-blue-600 px-3 py-1.5 text-[13px] font-semibold text-white dark:bg-blue-600">Commencer</span>
+              {next && (
+                <span
+                  className="shrink-0 rounded-xl px-3.5 py-2 font-display text-[14px] font-extrabold"
+                  style={{ background: color, color: '#FFFFFF', boxShadow: 'inset 0 -3px 0 rgba(0,0,0,0.2)' }}
+                >
+                  Commencer
+                </span>
               )}
-              {p.status === 'open' && <ChevronRight className="h-4 w-4 shrink-0 text-slate-400" aria-hidden="true" />}
+              {(p.status === 'open' || p.status === 'done') && <ChevronRight className="h-4 w-4 shrink-0 text-slate-400" aria-hidden="true" />}
             </button>
           </li>
         );
@@ -595,8 +630,8 @@ function useUpcomingHomework(userId: string): Record<string, string> {
 }
 
 const EmptyState: React.FC<{ title: string; text: string }> = ({ title, text }) => (
-  <div className="mx-auto mt-10 max-w-sm rounded-xl border border-slate-200 bg-white p-6 text-center dark:border-slate-800 dark:bg-slate-900">
-    <h2 className="text-[17px] font-bold text-slate-900 dark:text-white">{title}</h2>
+  <div className="k-card mx-auto mt-10 max-w-sm p-6 text-center">
+    <h2 className="font-display text-[19px] font-black text-slate-900 dark:text-white">{title}</h2>
     <p className="mt-1.5 text-[13.5px] leading-snug text-slate-600 dark:text-slate-400">{text}</p>
   </div>
 );
@@ -604,7 +639,7 @@ const EmptyState: React.FC<{ title: string; text: string }> = ({ title, text }) 
 export const ListSkeleton: React.FC = () => (
   <div className="mx-auto w-full max-w-xl space-y-2.5" aria-busy="true" aria-label="Chargement">
     {[0, 1, 2, 3].map((i) => (
-      <div key={i} className="h-[72px] animate-pulse rounded-xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900" />
+      <div key={i} className="k-card h-[78px] animate-pulse" />
     ))}
   </div>
 );
