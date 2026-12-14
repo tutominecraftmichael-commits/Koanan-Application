@@ -23,6 +23,7 @@ import {
   ALERT_KINDS,
   buildStudentContext,
   DEFAULT_TIMEZONE,
+  isEtudiantUser,
   ymdIn,
 } from './_konanVoice.js';
 import { generateKonanMessage, mapWithLimit } from './_konanAI.js';
@@ -168,6 +169,11 @@ function checkEnvelope(env, userData) {
   // autres) : c'est elle qui fait foi pour la matière et l'heure. La fiche cloud peut être en retard
   // sur ce planning ; on ne s'en sert que pour savoir si la séance est déjà faite.
   if (userData?.cycleCompletedDate === env.date) return { ok: false, reason: 'programme du jour terminé' };
+  // Étudiant (LMD, BTS) : seulement le rappel « bougie + quête », jamais une alerte de séance (programme du jour).
+  // Les anciennes enveloppes de séance d'un étudiant sont écartées ; l'appli à jour dépose le rappel du jour.
+  const etudiant = Boolean(env.etudiant) || isEtudiantUser(userData);
+  if (etudiant && env.kind !== 'rappel') return { ok: false, reason: 'étudiant : bougie et quête seulement' };
+  if (etudiant) return { ok: true, alert: { ...env, etudiant: true, devoir: undefined } };
   const sessions = Array.isArray(userData?.studySessions) ? userData.studySessions : [];
   const s = sessions.find((x) => x && x.id === env.sessionId);
   // « Faite » ne vaut que pour SON jour : la même séance de la semaine suivante doit encore être rappelée

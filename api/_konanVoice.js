@@ -33,6 +33,25 @@ export const ALERT_KINDS = Object.freeze({
 /** Identifiant de « séance » des rappels du mode libre (aucune séance réelle derrière). */
 export const FREE_REMINDER_ID = 'rappel-libre';
 
+/**
+ * Étudiants (LMD, BTS, université : niveaux « superieur_… » et filières « lmd_… »), fondateur 2026-12-14 :
+ * leurs notifications les invitent seulement à venir allumer la bougie et faire leur quête du jour.
+ * Jamais leur programme du jour (ni matière, ni heure, ni séance). Un seul rappel par jour, comme le mode libre.
+ */
+export function isEtudiantLevel(level) {
+  return /^(superieur|lmd_)/i.test(String(level || '').trim());
+}
+
+/**
+ * Vrai si la fiche (users/{uid} ou état de l'appli) est celle d'un étudiant. Même ordre que l'appli
+ * (App.tsx, studentGradeRaw) : la classe des préférences d'abord, la copie du compte ensuite.
+ */
+export function isEtudiantUser(user) {
+  const u = user || {};
+  const grade = String(u.preferences?.gradeLevel || u.userAccount?.gradeLevel || '').trim();
+  return isEtudiantLevel(grade);
+}
+
 // La préparation aux devoirs et examens est en pause (src/lib/featureFlags.ts, EXAM_PREP_PAUSED) :
 // tant qu'elle l'est, KONAN ne parle pas des dates de devoirs. Passer à true quand elle revient.
 export const EXAM_URGENCY_ENABLED = false;
@@ -169,9 +188,28 @@ export function buildStudentContext(user, alert, now = new Date(), tz = DEFAULT_
   }
 
   const account = u.userAccount || {};
+  const classe = String(account.gradeLevel || u.preferences?.gradeLevel || u.academicLevel || account.academicLevel || '').trim();
+  const etudiant = Boolean(a.etudiant) || isEtudiantUser(u);
+  if (etudiant) {
+    // Étudiant : bougie et quête seulement, rien sur le programme du jour (ni matière, ni heure, ni devoir)
+    return {
+      prenom: firstName(u.studentName || account.name),
+      classe,
+      etudiant: true,
+      matiere: 'tes révisions',
+      situation: SITUATIONS.RAPPEL,
+      heureSeance: '',
+      dureeMinutes: 10,
+      rattrapageA: null,
+      estRattrapage: false,
+      historique: { valideesSur3Jours, rateesSur3Jours: 0, rateeHier: false, serie, dernierTravail: null },
+      urgence: null,
+      moment: momentOfDay(hourIn(now, tz)),
+    };
+  }
   return {
     prenom: firstName(u.studentName || account.name),
-    classe: String(account.gradeLevel || u.preferences?.gradeLevel || u.academicLevel || account.academicLevel || '').trim(),
+    classe,
     matiere,
     situation: a.situation || SITUATIONS.AVANT,
     heureSeance: a.startTime || '',
@@ -291,6 +329,22 @@ const BANK = {
       '{prenom}, ton futur toi compte sur toi : une mini-leçon maintenant, et c’est réglé.',
     ],
   },
+  // Étudiants (LMD, BTS) : allumer la bougie et faire la quête du jour, sans jamais parler du programme
+  rappelEtudiant: {
+    titles: [
+      'Ta bougie est éteinte 🕯️', '{prenom}, ta bougie t’attend', 'Ta quête du jour t’attend', 'C’est KONAN 👋',
+      'On allume la bougie ?', 'Quête du jour : pas encore faite', '{prenom}, tu viens ?',
+    ],
+    bodies: [
+      'Ta bougie est encore éteinte aujourd’hui. Viens l’allumer et faire ta quête du jour, c’est rapide.',
+      '{prenom}, ta quête du jour t’attend. Une mini-leçon et ta bougie s’allume.',
+      'Pas encore de flamme aujourd’hui… Viens allumer ta bougie et attaque ta quête.',
+      'Ta quête du jour n’est pas encore faite. Ouvre KONAN, allume ta bougie, et c’est parti.',
+      '{prenom}, je garde ta bougie au chaud, mais c’est toi qui l’allumes. Ta quête t’attend.',
+      'Une petite quête aujourd’hui et ta bougie brille. Tu viens ?',
+      'Ta bougie s’ennuie toute seule. Viens l’allumer et boucler ta quête du jour.',
+    ],
+  },
   // Rappel du soir à J-3, J-2, J-1 d'un devoir de « Mes devoirs » ({quand} = « demain », « dans 3 jours »)
   rappelDevoir: {
     titles: [
@@ -337,8 +391,8 @@ export function kindFromContext(ctx) {
 export function fallbackMessage(ctx, seed = '', recent = []) {
   const kind = kindFromContext(ctx);
   // Rappel du soir avec un devoir proche : phrases qui parlent du devoir
-  const homeworkReminder = kind === 'rappel' && ctx.urgence;
-  const set = homeworkReminder ? BANK.rappelDevoir : BANK[kind];
+  const homeworkReminder = kind === 'rappel' && ctx.urgence && !ctx.etudiant;
+  const set = ctx.etudiant ? BANK.rappelEtudiant : homeworkReminder ? BANK.rappelDevoir : BANK[kind];
   const key = `${seed}|${ctx.matiere}|${kind}`;
   // Sans prénom connu, on écarte les phrases qui commencent par lui
   const usable = (list) => (ctx.prenom ? list : list.filter((t) => !t.includes('{prenom}')));
@@ -408,11 +462,14 @@ export function buildKonanPrompt(ctx, { angle = '', recent = [] } = {}) {
   };
   const isReminder = ctx.situation === SITUATIONS.RAPPEL;
   // Rappel du soir avec un devoir proche (« Mes devoirs ») : KONAN pousse à réviser CETTE matière ce soir
-  const homeworkReminder = isReminder && ctx.urgence && ctx.matiere;
+  const homeworkReminder = isReminder && ctx.urgence && ctx.matiere && !ctx.etudiant;
   const quand = ctx.urgence ? (ctx.urgence.dansJours === 1 ? 'demain' : `dans ${ctx.urgence.dansJours} jours`) : '';
+  const etudiantSituation = 'C’est un ÉTUDIANT (université, LMD ou BTS). Il n’a encore fait AUCUNE mini-leçon aujourd’hui : sa bougie du jour est éteinte et sa quête du jour n’est pas faite. Invite-le à venir allumer sa bougie et faire sa quête du jour dans KONAN.';
   return [
-    `Situation : ${situations[ctx.situation] || situations['5_MIN_AVANT']}`,
-    homeworkReminder
+    `Situation : ${ctx.etudiant ? etudiantSituation : situations[ctx.situation] || situations['5_MIN_AVANT']}`,
+    ctx.etudiant
+      ? 'Parle UNIQUEMENT de sa bougie et de sa quête du jour (cite au moins l’une des deux). Ne dis RIEN de son programme du jour : aucune matière, aucune heure, aucune séance, aucun cours, aucun devoir.'
+      : homeworkReminder
       ? `L’élève a un ${ctx.urgence.type} de « ${ctx.matiere} » ${quand}. Pousse-le à réviser « ${ctx.matiere} » ce soir (ses mini-leçons du devoir l’attendent dans KONAN). Ne cite aucune autre matière, ni aucune heure.`
       : isReminder
         ? 'Aucune matière n’est imposée : ne cite AUCUNE matière, ni aucune heure.'
@@ -460,6 +517,23 @@ export function mentionsOtherSubject(text, matiere) {
   return SUBJECT_FAMILIES.some((isFamily) => words.some(isFamily) && !own.some(isFamily));
 }
 
+/** Message d'étudiant acceptable : parle de la bougie ou de la quête, jamais du programme du jour. */
+export function etudiantMessageOk(text) {
+  const t = String(text || '');
+  const words = wordsOf(t);
+  if (!words.some((w) => w.startsWith('bougie') || w.startsWith('quete'))) return false;
+  if (/\b\d{1,2}\s?h(\d{2})?\b|\b\d{1,2}:\d{2}\b/i.test(t)) return false; // une heure
+  const programme = [
+    'programme', 'seance', 'seances', 'cours', 'devoir', 'devoirs', 'interro', 'examen', 'examens', 'partiel', 'partiels',
+    'td', 'tp', 'emploi', 'planning', 'agenda', 'amphi',
+    // matières du supérieur, que la liste des familles (lycée) ne connaît pas
+    'droit', 'marketing', 'finances', 'comptabilite', 'gestion', 'management', 'algebre', 'analyse', 'statistiques',
+    'referencement', 'seo', 'environnement', 'fiscalite', 'audit',
+  ];
+  if (words.some((w) => programme.includes(w))) return false;
+  return !mentionsOtherSubject(t, '');
+}
+
 /** Vérifie la réponse de l'IA ; renvoie null si elle n'est pas utilisable (on prend alors le secours). */
 export function validateAiMessage(raw, ctx) {
   if (!raw || typeof raw !== 'object') return null;
@@ -468,6 +542,8 @@ export function validateAiMessage(raw, ctx) {
   if (!title || !body || title.length > 60 || body.length > 200 || body.length < 15) return null;
   // Jamais une autre matière que celle de la séance
   if (mentionsOtherSubject(`${title} ${body}`, ctx.matiere)) return null;
+  // Étudiant : bougie ou quête obligatoires, et rien du programme du jour (heure, séance, cours, devoir…)
+  if (ctx.etudiant && !etudiantMessageOk(`${title} ${body}`)) return null;
   // KONAN agit comme un frère mais ne le dit jamais
   if (/\bfr[èe]res?\b|\bs[œo]eurs?\b|\bmon petit\b|\bton coach\b|\bgrand[- ]fr/i.test(`${title} ${body}`)) return null;
   // Pour une séance manquée replacée, l'heure du rattrapage doit apparaître

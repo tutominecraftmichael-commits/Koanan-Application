@@ -57,6 +57,7 @@ import { soundFX } from './lib/audioEffects';
 import { KonanVoiceTestPanel } from './features/notifications/KonanReminderBanner';
 import { NotificationActivationCard } from './features/notifications/NotificationActivationCard';
 import { syncPushPlan, cancelSessionAlerts, markSessionStarted } from './services/pushQueueService';
+import { isEtudiantLevel } from '../api/_konanVoice.js';
 import { autoRegisterWebPush, detachDeviceFromAccount } from './services/webPushService';
 
 // Layout
@@ -847,6 +848,8 @@ export function App() {
         classSlots: state.classSlots,
         preferences: state.preferences,
         cycleCompletedDate: state.cycleCompletedDate,
+        // Étudiants (LMD, BTS) : rappel « bougie + quête » seulement, pas de programme du jour
+        etudiant: isEtudiantLevel(studentGradeRaw),
       };
       const syncAlerts = () => {
         // Identifiant Firebase réel (les règles Firestore l'exigent pour écrire dans push_queue)
@@ -883,6 +886,7 @@ export function App() {
     state.classSlots,
     state.preferences,
     state.cycleCompletedDate,
+    studentGradeRaw,
   ]);
 
   // =========================================================================
@@ -1348,8 +1352,9 @@ export function App() {
       classSlots: state.classSlots,
       preferences: state.preferences,
       cycleCompletedDate: state.cycleCompletedDate,
+      etudiant: isEtudiantLevel(studentGradeRaw),
     }).catch(() => { });
-  }, [state.isDemoMode, state.studySessions, state.subjects, state.classSlots, state.preferences, state.cycleCompletedDate]);
+  }, [state.isDemoMode, state.studySessions, state.subjects, state.classSlots, state.preferences, state.cycleCompletedDate, studentGradeRaw]);
 
   // Gestion d'authentification mobile et synchronisation au démarrage
   useEffect(() => {
