@@ -91,11 +91,22 @@ const isStage2Preview =
   typeof window !== 'undefined' &&
   new URLSearchParams(window.location.search).get('preview') === 'etape2';
 
+// « La Positivité » (étape 3, 2026-12-15) : page du parent, sans compte ni application (/encourager/<lien>)
+const ParentPage = React.lazy(() => import('./features/parent-positivity/ParentPage'));
+const parentToken =
+  typeof window !== 'undefined'
+    ? (window.location.pathname.match(/^\/encourager\/([A-Za-z0-9_-]{20,40})\/?$/) || [])[1] || null
+    : null;
+
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <RootErrorBoundary>
       <ThemeProvider>
-        {isStage2Preview ? (
+        {parentToken ? (
+          <React.Suspense fallback={<div className="min-h-screen bg-slate-50 dark:bg-[#0F172A]" />}>
+            <ParentPage token={parentToken} />
+          </React.Suspense>
+        ) : isStage2Preview ? (
           <React.Suspense fallback={<div className="min-h-screen bg-[#090D16]" />}>
             <Stage2PreviewPage />
           </React.Suspense>

@@ -226,6 +226,31 @@ export default async function handler(req, res) {
   }
   if (!isAllowedOrigin(req)) return send(res, 403, { success: false, error: 'FORBIDDEN_ORIGIN' });
   loadLocalEnvIfPresent();
+  let body;
+  try {
+    body = await readBody(req, 200_000);
+  } catch (e) {
+    return send(res, e?.code === 413 ? 413 : 400, { success: false, error: 'BAD_BODY' });
+  }
+
+  // « La Positivité » (étape 3, 2026-12-15) : page du PARENT, sans compte. Seules ces deux actions passent
+  // sans élève connecté ; le lien secret (jeton aléatoire) remplace la connexion.
+  if (body?.action === 'parent_public_view' || body?.action === 'parent_public_send') {
+    try {
+      const db = await getDb();
+      const p = await import('./_parentPositivity.js');
+      const tok = str(String(body.token || ''), 60);
+      const out = body.action === 'parent_public_view'
+        ? await p.parentPublicView(db, tok)
+        : await p.parentPublicSend(db, tok, { role: body.role, intent: body.intent, variant: body.variant });
+      if (out?.error) return send(res, out.error === 'NOT_FOUND' ? 404 : 409, { success: false, ...out });
+      return send(res, 200, { success: true, ...out });
+    } catch (err) {
+      console.error('[league/parent-public]', err?.message || err);
+      return send(res, 500, { success: false, error: 'SERVER_ERROR' });
+    }
+  }
+
   const authHeader = String(req.headers.authorization || '');
   const token = authHeader.startsWith('Bearer ') ? authHeader.slice(7).trim() : '';
   let uid;
@@ -236,12 +261,6 @@ export default async function handler(req, res) {
     admin = isAdminPayload(payload); // compte administrateur : Pro (énergie illimitée, avatars Pro…)
   } catch (e) {
     return send(res, 401, { success: false, error: e?.message === 'TOKEN_EXPIRED' ? 'TOKEN_EXPIRED' : 'UNAUTHORIZED' });
-  }
-  let body;
-  try {
-    body = await readBody(req, 200_000);
-  } catch (e) {
-    return send(res, e?.code === 413 ? 413 : 400, { success: false, error: 'BAD_BODY' });
   }
 
   // Amis (2026-11-17) : mêmes contrôles (élève connecté), sans toucher à la ligue
@@ -376,6 +395,30 @@ export default async function handler(req, res) {
       return send(res, 200, { success: true, ...out });
     } catch (err) {
       console.error('[league/community]', err?.message || err);
+      return send(res, 500, { success: false, error: String(err?.message || 'SERVER_ERROR').slice(0, 120) });
+    }
+  }
+
+  // « La Positivité » (étape 3) : côté élève (lien parents, efforts partagés, encouragements reçus)
+  const PARENT_ACTIONS = ['parent_state', 'parent_config', 'parent_reset', 'parent_sync', 'parent_read', 'parent_test'];
+  if (PARENT_ACTIONS.includes(body?.action)) {
+    try {
+      const db = await getDb();
+      const p = await import('./_parentPositivity.js');
+      const a = body.action;
+      let out;
+      if (a === 'parent_state') out = await p.parentState(db, uid);
+      else if (a === 'parent_config') {
+        const lp = await leagueCol(db, 'league_players').doc(uid).get().catch(() => null);
+        out = await p.saveParentConfig(db, uid, body.config || {}, { name: (lp?.exists && lp.get('displayName')) || str(String(body.name || ''), 60) });
+      } else if (a === 'parent_reset') out = await p.resetParentToken(db, uid);
+      else if (a === 'parent_sync') out = await p.syncParentStats(db, uid, body);
+      else if (a === 'parent_read') out = await p.markParentRead(db, uid);
+      else out = admin ? await p.testParentEncouragement(db, uid) : { error: 'ADMIN_ONLY' };
+      if (out?.error) return send(res, out.error === 'NOT_FOUND' ? 404 : 409, { success: false, ...out });
+      return send(res, 200, { success: true, ...out });
+    } catch (err) {
+      console.error('[league/parent]', err?.message || err);
       return send(res, 500, { success: false, error: String(err?.message || 'SERVER_ERROR').slice(0, 120) });
     }
   }

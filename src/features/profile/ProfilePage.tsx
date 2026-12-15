@@ -363,6 +363,8 @@ export interface ProfilePageProps {
   onOpenSubjectSettings?: () => void;
   /** Ouvrir directement un écran (ex. « Ajouter des amis » depuis la cloche) */
   initialScreen?: 'menu' | 'friends' | 'privacy';
+  /** Carte « La Positivité — Lien Parents » (étape 3), affichée dans le menu */
+  parentCard?: React.ReactNode;
 }
 
 export const ProfilePage: React.FC<ProfilePageProps> = (props) => {
@@ -539,6 +541,7 @@ export const ProfilePage: React.FC<ProfilePageProps> = (props) => {
               </button>
               <KonanIdCopySquare id={konanId} />
             </div>
+            {props.parentCard && <div id="parent-positivity-card">{props.parentCard}</div>}
             {(onOpenLeague || onOpenStats || onOpenSubjectSettings) && (
               <div className="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-white/[0.08] divide-y divide-slate-100 dark:divide-white/[0.06] overflow-hidden">
                 {onOpenLeague && (

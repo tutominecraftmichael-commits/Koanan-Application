@@ -32,6 +32,8 @@ import {
 import { BarChart3, BookOpen, CalendarDays, Home, Infinity as InfinityIcon, MoreHorizontal, Settings2, Store, UserRound, Users, Zap } from 'lucide-react';
 import { CandleIcon } from '../../features/v2/CandleIcon';
 import { CANDLE_EVENT, getCandleSnapshot, type CandleSnapshot } from '../../lib/candle';
+import { ParentEncouragementList, useParentInbox } from '../../features/parent-positivity/ParentRuntime';
+import { markAllParentRead } from '../../features/parent-positivity/parentStore';
 
 /** Onglet Entraide (communauté, étape 2, 2026-12-15) dans la barre du haut (ordinateur) */
 const CommunityTabIcon: React.FC<{ isActive?: boolean; className?: string }> = ({ className }) => <Users className={className} />;
@@ -499,11 +501,22 @@ export const Navbar: React.FC<NavbarProps> = ({
     return list;
   }, [friendNotices, incomingFriends]);
 
+  // « La Positivité » (étape 3) : encouragements des parents, pastille chiffrée tant qu'ils ne sont pas lus
+  const parentInbox = useParentInbox();
+  const parentUnread = parentInbox.unread;
+  useEffect(() => {
+    if (!isNotificationsOpen || parentUnread === 0) return;
+    // Lu après un court instant : les nouveaux restent en surbrillance le temps de les voir
+    const t = window.setTimeout(() => { void markAllParentRead().catch(() => {}); }, 2500);
+    return () => window.clearTimeout(t);
+  }, [isNotificationsOpen, parentUnread]);
+
   const totalPendingCount = activePendingInvitations.length + incomingQuests.length + incomingFriends.length;
   const hasClearableFriendNotices = effectiveFriendNotices.some((n) => !(n.kind === 'request' && n.from.relation === 'incoming'));
 
   // Les demandes en attente (amis, quêtes, invitations) gardent toujours le point rouge actif tant qu'elles ne sont pas traitées.
   const hasUnreadNotifications = totalPendingCount > 0
+    || parentUnread > 0
     || normalizedOwnerNotifications.some(notif => notif?.id && !seenNotificationIds.has(notif.id))
     || paymentNotices.some(n => n?.id && !seenNotificationIds.has(n.id))
     || effectiveFriendNotices.some(n => n?.id && !(n.kind === 'request' && n.from.relation === 'incoming') && !seenNotificationIds.has(n.id))
@@ -750,7 +763,11 @@ export const Navbar: React.FC<NavbarProps> = ({
                       aria-label={hasUnreadNotifications ? 'Notifications (non lues)' : 'Notifications'}
                     >
                       <Bell className={`w-3.5 h-3.5 sm:w-4 sm:h-4 transition-transform ${isBellRinging ? 'animate-bell-ring text-amber-500' : 'group-hover:animate-bell-ring group-hover:text-amber-500 dark:group-hover:text-amber-300'}`} />
-                      {hasUnreadNotifications && (
+                      {parentUnread > 0 ? (
+                        <span className="absolute -top-1 -right-1 flex h-[18px] min-w-[18px] items-center justify-center rounded-full bg-amber-500 px-1 text-[10.5px] font-black leading-none text-white ring-2 ring-white shadow-[0_0_10px_rgba(245,158,11,0.7)] dark:ring-slate-950" aria-hidden="true">
+                          {parentUnread > 9 ? '9+' : parentUnread}
+                        </span>
+                      ) : hasUnreadNotifications && (
                         <span className="absolute top-0.5 right-0.5 flex h-2 w-2 sm:h-2.5 sm:w-2.5" aria-hidden="true">
                           <span className="absolute inline-flex h-full w-full rounded-full bg-rose-500 opacity-60 animate-ping" />
                           <span className="relative inline-flex h-2 w-2 sm:h-2.5 sm:w-2.5 rounded-full bg-rose-500 ring-2 ring-white dark:ring-slate-950" />
@@ -784,7 +801,8 @@ export const Navbar: React.FC<NavbarProps> = ({
                           </div>
                         </div>
 
-                        {activePendingInvitations.length === 0 && normalizedOwnerNotifications.length === 0 && paymentNotices.length === 0 && effectiveFriendNotices.length === 0 && effectiveQuestNotices.length === 0 ? (
+                        <ParentEncouragementList items={parentInbox.encouragements} />
+                        {parentInbox.encouragements.length === 0 && activePendingInvitations.length === 0 && normalizedOwnerNotifications.length === 0 && paymentNotices.length === 0 && effectiveFriendNotices.length === 0 && effectiveQuestNotices.length === 0 ? (
                           <div className="py-6 text-center text-xs text-slate-500 dark:text-slate-400">
                             <Bell className="w-6 h-6 mx-auto text-slate-400 dark:text-slate-600 mb-2 opacity-50" />
                             <p>Aucune notification pour le moment.</p>
@@ -956,7 +974,8 @@ export const Navbar: React.FC<NavbarProps> = ({
                           </div>
 
                           <h2 className="text-[13px] font-black uppercase tracking-[0.12em] text-slate-500 dark:text-slate-400">Pour toi</h2>
-                          {activePendingInvitations.length === 0 && normalizedOwnerNotifications.length === 0 && paymentNotices.length === 0 && effectiveFriendNotices.length === 0 && effectiveQuestNotices.length === 0 ? (
+                          <ParentEncouragementList items={parentInbox.encouragements} />
+                          {parentInbox.encouragements.length > 0 && activePendingInvitations.length === 0 && normalizedOwnerNotifications.length === 0 && paymentNotices.length === 0 && effectiveFriendNotices.length === 0 && effectiveQuestNotices.length === 0 ? null : activePendingInvitations.length === 0 && normalizedOwnerNotifications.length === 0 && paymentNotices.length === 0 && effectiveFriendNotices.length === 0 && effectiveQuestNotices.length === 0 ? (
                             <div className="rounded-2xl border border-slate-200 bg-white px-4 py-4 text-center text-[13px] font-semibold text-slate-500 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-400">
                               Rien de nouveau pour toi : invitations, demandes d’amis et quêtes en duo arrivent ici.
                             </div>
