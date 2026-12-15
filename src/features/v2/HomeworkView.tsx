@@ -310,7 +310,8 @@ const HomeworkDetail: React.FC<{
               <MockButton
                 icon={<FileText className="h-5 w-5" />}
                 title="Sujet complet"
-                hint="2 h · noté sur 20"
+                // Durée selon le type : interro 1 h, devoir 2 h, examen 4 h (même règle que le serveur)
+                hint={`${hw.kind === 'interro' ? '1 h' : hw.kind === 'examen' ? '4 h' : '2 h'} · noté sur 20`}
                 color={ACCENT}
                 suggested={suggested === 'sujet2h'}
                 done={doneMocks.includes('sujet2h')}

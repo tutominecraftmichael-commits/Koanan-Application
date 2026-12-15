@@ -10,10 +10,10 @@
  * Limite : 1 sujet par jour et par élève (choix du fondateur, 2026-11-17 : coût de l'IA maîtrisé ;
  * le planning ne propose de toute façon un sujet de 2 h qu'un jour sur trois). Un échec n'est pas décompté.
  */
-import { getExamTemplate, canonicalExamGrade, COMMON_STYLE_RULES } from './_examTemplates.js';
+import { getExamTemplate, canonicalExamGrade, COMMON_STYLE_RULES, EXAM_KINDS, levelRules, templateForKind } from './_examTemplates.js';
 import { isOutsideCI, neutralizeForCountry, NEUTRAL_COUNTRY_RULE } from './_country.js';
 import { activeStudyGoal, goalLines } from './_studyGoal.js';
-import { guard, readBody, send, str, readUsage, addUsage, askGeminiJson, aiErrorCode, getDb, startExamTimer } from './_examCommon.js';
+import { guard, readBody, send, str, readUsage, addUsage, askGeminiJson, aiErrorCode, getDb, startExamTimer, examKind } from './_examCommon.js';
 
 export const DAILY_SUJETS = 1;
 
@@ -140,13 +140,15 @@ function buildSujetPromptCI({ template, classe, gradeId, matiere, chapitres, obj
     ? `\nEXEMPLES DE SUJETS OFFICIELS (modèles de style, ne pas recopier) :\n${template.exemples.map((x, i) => `--- Exemple ${i + 1} ---\n${x}`).join('\n')}`
     : '';
   const isLmd = String(gradeId || '').startsWith('lmd_') || String(template.source || '').includes('universitaire');
-  const styleRules = isLmd
+  const kind = EXAM_KINDS[template.kind] ? template.kind : 'devoir';
+  const heures = template.duree === '1 h' ? '1 heure' : template.duree === '4 h' ? '4 heures' : '2 heures';
+  const styleRules = (isLmd
     ? COMMON_STYLE_RULES.filter((r) => !/APC|lycées/i.test(r))
-    : COMMON_STYLE_RULES;
+    : COMMON_STYLE_RULES).map((r) => r.replace('en 2 heures', `en ${heures}`));
   return [
     isLmd
-      ? `Tu es un enseignant-chercheur universitaire en ${template.matiere}. Rédige un SUJET D'EXAMEN / DEVOIR SURVEILLÉ de ${template.duree} pour la filière ${classe}, noté sur 20.`
-      : `Tu es un professeur de ${template.matiere} en Côte d'Ivoire. Rédige un SUJET DE DEVOIR SURVEILLÉ de ${template.duree} pour la classe de ${classe}, noté sur 20.`,
+      ? `Tu es un enseignant-chercheur universitaire en ${template.matiere}. Rédige un SUJET (${EXAM_KINDS[kind].label.toUpperCase()}) de ${template.duree} pour la filière ${classe}, noté sur 20.`
+      : `Tu es un professeur de ${template.matiere} en Côte d'Ivoire, réputé pour ses sujets exigeants. Rédige un SUJET (${EXAM_KINDS[kind].label.toUpperCase()}) de ${template.duree} pour la classe de ${classe}, noté sur 20.`,
     `Structure et barème à respecter EXACTEMENT (${template.source}) :`,
     structure,
     noteClasse ? `Niveau : ${noteClasse}` : '',
@@ -158,6 +160,7 @@ function buildSujetPromptCI({ template, classe, gradeId, matiere, chapitres, obj
       : '',
     'Règles de rédaction :',
     ...styleRules.map((r) => `- ${r}`),
+    ...levelRules(kind).map((r) => `- ${r}`),
     ...(template.reglesMatiere || []).map((r) => `- ${r} (règle propre à la matière : elle passe avant les règles générales)`),
     // KONAN Plus : niveau d'exigence selon l'objectif de l'élève (toujours dans le format et le programme)
     ...goalLines(objectif, 'sujet'),
@@ -191,7 +194,8 @@ export function buildReviewPrompt({ sujet, classe, chapitres }) {
     '4. BARÈME : les points des questions d’un exercice font bien les points de l’exercice (sauf exercice au choix).',
     '5. PROGRAMME : aucune question hors des chapitres ci-dessus ni au-dessus du niveau de la classe.',
     '6. CLARTÉ : consignes compréhensibles par un élève, sans faute de français grossière.',
-    'gravite = "grave" seulement si l’élève serait pénalisé (corrigé faux, donnée manquante ou contradictoire, question impossible, deux bonnes réponses, barème faux, hors programme) ; "mineur" sinon.',
+    '7. NIVEAU ET LONGUEUR : le sujet doit être de difficulté moyenne à difficile, comme un vrai sujet officiel exigeant. Un exercice long (hors tests objectifs) trop facile (calcul direct d’une ligne, simple récitation) ou trop court (moins de 4 questions enchaînées) est une erreur grave : donne en correction les questions à ajouter ou à rendre plus exigeantes.',
+    'gravite = "grave" seulement si l’élève serait pénalisé (corrigé faux, donnée manquante ou contradictoire, question impossible, deux bonnes réponses, barème faux, hors programme) ou si le sujet est trop facile ou trop court (point 7) ; "mineur" sinon.',
     'Ne signale PAS de problème imaginaire : si tout est juste, problemes = [].',
     'Réponds UNIQUEMENT en JSON : {"problemes":[{"exercice":1,"question":"2","gravite":"grave","probleme":"ce qui ne va pas, en une phrase","correction":"ce qu’il faut changer, précisément"}]}',
     '',
@@ -309,17 +313,32 @@ export function stripLeadingNumber(texte, numero) {
   return texte.replace(new RegExp(`^\\s*(?:question\\s*)?${esc}\\s*[.)\\-–:]\\s*`, 'i'), '');
 }
 
+/**
+ * Problème en parties (« Partie A », « Partie B ») : la numérotation recommence à 1 dans chaque partie, comme sur
+ * les sujets officiels. Pour que la correction ne confonde pas le 1. de la partie A et celui de la partie B, chaque
+ * question d'une partie reçoit la lettre de sa partie (« B.1 », « B.2.a ») ; la fiche l'affiche sans la lettre.
+ */
+export function partNumbers(questions) {
+  let part = '';
+  return questions.map((q) => {
+    const m = String(q.numero).match(/^partie\s+([A-Z])\b/i);
+    if (m) { part = m[1].toUpperCase(); return { ...q, numero: `Partie ${part}`, points: 0 }; }
+    if (!part || new RegExp(`^${part}[.\\-]`, 'i').test(q.numero)) return q;
+    return { ...q, numero: `${part}.${q.numero}` };
+  });
+}
+
 export function cleanSujet(raw, template) {
   if (!raw || typeof raw !== 'object' || !Array.isArray(raw.exercices)) return null;
   if (raw.exercices.length !== template.exercices.length) return null;
   const exercices = template.exercices.map((model, i) => {
     const e = raw.exercices[i] || {};
     const questions = Array.isArray(e.questions)
-      ? e.questions
+      ? partNumbers(e.questions
           // Un sujet « au choix » du format BAC contient son texte d'étude : longueur autorisée plus grande (questionMax)
           .map((q) => { const numero = str(String(q?.numero ?? ''), 12).replace(/[\s.)]+$/, ''); return { numero, texte: stripLeadingNumber(tidyText(str(q?.texte, model.questionMax || 1500)), numero), points: num(q?.points) }; })
           .filter((q) => q.texte)
-          .slice(0, 20)
+          .slice(0, 32)) // examen de 4 h : problèmes en deux parties, jusqu'à 15 questions chacun
       : [];
     const tableau = cleanTable(e.tableau);
     // Documents numérotés (texte ou tableau de valeurs), affichés chacun dans son cadre
@@ -373,12 +392,13 @@ export function cleanSujet(raw, template) {
           return { exercice: Number(c?.exercice) || 0, question: str(String(c?.question ?? ''), 12), etapes, resultat, reponse, points: num(c?.points) };
         })
         .filter((c) => c.exercice >= 1 && c.exercice <= exercices.length && c.reponse)
-        .slice(0, 80)
+        .slice(0, 140)
     : [];
   if (corrige.length < exercices.length) return null;
   // Titre : jamais l'en-tête du ministère (déjà affiché à part) ni un titre trop long
   const titreBrut = tidyText(str(raw.titre, 200)).replace(/\s+/g, ' ').trim();
-  const titre = !titreBrut || titreBrut.length > 90 || /minist|r[ée]publique|direction des examens/i.test(titreBrut) ? `Devoir ${/^[aeiouyhéèêâî]/i.test(template.matiere) ? 'd’' : 'de '}${template.matiere}` : titreBrut;
+  const mot = EXAM_KINDS[template.kind]?.titre || 'Devoir';
+  const titre = !titreBrut || titreBrut.length > 90 || /minist|r[ée]publique|direction des examens/i.test(titreBrut) ? `${mot} ${/^[aeiouyhéèêâî]/i.test(template.matiere) ? 'd’' : 'de '}${template.matiere}` : titreBrut;
   return { titre, exercices, corrige };
 }
 
@@ -396,7 +416,7 @@ export default async function handler(req, res) {
   // Début de l'épreuve (« Commencer l'épreuve ») : l'heure est notée par le serveur, jamais par le téléphone
   if (body.action === 'start') {
     try {
-      const timer = await startExamTimer(await getDb(), ctx.uid, str(body.sessionId, 80), Date.now());
+      const timer = await startExamTimer(await getDb(), ctx.uid, str(body.sessionId, 80), Date.now(), examKind(body.kind));
       return send(res, 200, { success: true, ...timer });
     } catch (e) {
       return send(res, e?.code === 400 ? 400 : 500, { success: false, error: String(e?.message || 'SERVER_ERROR').slice(0, 120) });
@@ -405,7 +425,8 @@ export default async function handler(req, res) {
 
   const gradeId = canonicalExamGrade(str(body.gradeId, 40)); // « premiere_a » → série A1 (bonnes notes de classe)
   // Le modèle dépend de la classe : format du BAC pour les Terminales A, modèles de Seconde sinon
-  const template = getExamTemplate(str(body.subjectKey, 40), gradeId);
+  // Interro 1 h, devoir 2 h, examen 4 h (le type vient du devoir noté dans l'EDT)
+  const template = templateForKind(getExamTemplate(str(body.subjectKey, 40), gradeId), examKind(body.kind));
   if (!template) return send(res, 400, { success: false, error: 'NO_TEMPLATE' });
   const classe = str(body.classe, 40) || 'Seconde';
   const matiere = str(body.matiere, 80) || template.matiere;
@@ -453,7 +474,7 @@ export default async function handler(req, res) {
   await addUsage(usage.ref, ctx.uid, 'sujet');
   return send(res, 200, {
     success: true,
-    sujet: { ...reviewed.sujet, matiere: template.matiere, duree: template.duree, source: template.source, relecture: reviewed.relecture },
+    sujet: { ...reviewed.sujet, matiere: template.matiere, duree: template.duree, kind: template.kind, source: template.source, relecture: reviewed.relecture },
     remaining: Math.max(0, DAILY_SUJETS - usage.used - 1),
   });
 }
