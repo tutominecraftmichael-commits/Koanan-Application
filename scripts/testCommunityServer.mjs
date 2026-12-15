@@ -88,15 +88,14 @@ eq('réaction', (await c.reactPost(db, 'B', q.id, 'helpful')).reactions, { suppo
 eq('réaction changée', (await c.reactPost(db, 'B', q.id, 'support')).reactions, { support: 1, helpful: 0, celebrate: 0 });
 eq('réaction retirée', (await c.reactPost(db, 'B', q.id, null)).reactions, { support: 0, helpful: 0, celebrate: 0 });
 
-const r1 = await c.replyPost(db, 'B', q.id, 'Utilise le théorème des gendarmes', now + 20);
-const r2 = await c.replyPost(db, 'C', q.id, 'Regarde la raison de la suite', now + 21);
-eq('réponses', [Boolean(r1.reply?.id), Boolean(r2.reply?.id)], [true, true]);
-eq('réponse moqueuse refusée', await c.replyPost(db, 'C', q.id, 'même ça tu sais pas', now), { error: 'MOCKING' });
+// Question : seulement montrée, personne n'y répond (fondateur 2026-12-15)
+eq('pas de réponse sous une question', await c.replyPost(db, 'B', q.id, 'Utilise le théorème des gendarmes', now + 20), { error: 'NO_REPLIES' });
+eq('question sans réponses', store.get(`community/${q.id}`).replies, []);
+const r1 = await c.replyPost(db, 'A', ci.id, 'Bravo, continue !', now + 20);
+const r2 = await c.replyPost(db, 'A', cf.id, 'Courage, ça va passer', now + 21);
+eq('réponses sous les check-ins', [Boolean(r1.reply?.id), Boolean(r2.reply?.id)], [true, true]);
+eq('réponse moqueuse refusée', await c.replyPost(db, 'B', ci.id, 'même ça tu sais pas', now), { error: 'MOCKING' });
 eq('non-ami ne répond pas au check-in amis', await c.replyPost(db, 'C', cf.id, 'Courage', now), { error: 'NOT_FOUND' });
-eq('seul l’auteur valide', await c.acceptReply(db, 'B', q.id, r1.reply.id), { error: 'NOT_AUTHOR' });
-eq('validation', await c.acceptReply(db, 'A', q.id, r1.reply.id), { acceptedId: r1.reply.id });
-await c.acceptReply(db, 'A', q.id, r2.reply.id);
-eq('une seule explication validée', store.get(`community/${q.id}`).replies.map((r) => r.isAcceptedAnswer), [false, true]);
 eq('suppression par un autre refusée', await c.deletePost(db, 'B', q.id), { error: 'NOT_AUTHOR' });
 eq('suppression par l’auteur', await c.deletePost(db, 'A', q.id), { deleted: true });
 console.log(fail ? `${fail} ÉCHEC(S)` : 'TOUT OK');

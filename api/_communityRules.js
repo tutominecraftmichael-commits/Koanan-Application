@@ -71,6 +71,7 @@ export function communityErrorMessage(reason) {
     case 'DAY_LIMIT': return 'Tu as atteint la limite du jour. Reviens demain !';
     case 'TOO_MANY': return 'Ce post a déjà beaucoup de réponses.';
     case 'NOT_FOUND': return 'Ce post n’existe plus.';
+    case 'NO_REPLIES': return 'Les questions partagées se regardent seulement : pas de réponse.';
     case 'NOT_AUTHOR': return 'Seul l’auteur peut faire cela.';
     case 'OWN_POST': return 'Tu ne peux pas réagir à ton propre post.';
     default: return 'Pas de connexion. Réessaie dans un instant.';

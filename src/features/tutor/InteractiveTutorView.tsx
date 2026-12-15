@@ -2399,7 +2399,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                     <span>Rattrapage</span>
                   </span>
                 )}
-                {/* Communauté d'entraide (étape 2) : partager cette question (sans la réponse), la leçon continue */}
+                {/* Communauté d'entraide (étape 2) : montrer cette question (sans la réponse, personne n'y répond), la leçon continue */}
                 {userId && userId !== 'local_student' && (
                   <AskCommunityButton
                     exercise={activeExercise}

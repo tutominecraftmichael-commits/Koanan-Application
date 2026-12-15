@@ -24,8 +24,6 @@ export const reactCommunity = (id: string, reaction: CommunityReaction | null) =
 
 export const replyCommunity = (id: string, text: string) => wrap<{ reply: CommunityReply }>({ action: 'community_reply', id, text });
 
-export const acceptCommunityReply = (id: string, replyId: string) => wrap<{ acceptedId: string | null }>({ action: 'community_accept', id, replyId });
-
 export const deleteCommunityPost = (id: string) => wrap<{ deleted: boolean }>({ action: 'community_delete', id });
 
 /** Publie un check-in partagé (amis ou communauté) ; il est marqué « partagé » sur le téléphone. */

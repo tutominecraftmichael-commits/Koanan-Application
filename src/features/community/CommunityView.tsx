@@ -9,8 +9,9 @@ import { QuestionBox } from './QuestionBox';
 /**
  * Communauté d'entraide (étape 2, 2026-12-15) : « Entraide & Réussite — On avance ensemble ».
  * Deux sortes de cartes seulement, jamais de post libre :
- * - Carte Question : une question de mini-leçon partagée (« Poser à la communauté »), réponses et explication validée ;
- * - Carte Expérience : un check-in partagé (victoire ou besoin de soutien), encouragements.
+ * - Carte Question : une question de mini-leçon partagée, seulement MONTRÉE (réactions, pas de réponses :
+ *   fondateur 2026-12-15 « c'est pas pour que quelqu'un réponde, c'est juste pour montrer ») ;
+ * - Carte Expérience : un check-in partagé (victoire ou besoin de soutien), encouragements et réponses bienveillantes.
  * Prénom, avatar et classe seulement. Textes vérifiés avant l'envoi (et par le serveur).
  */
 
@@ -47,21 +48,18 @@ const timeOf = (iso: string) => { try { return formatNotificationTime(iso); } ca
 interface Api {
   react: (id: string, r: CommunityReaction | null) => Promise<{ ok: boolean; reactions?: CommunityPost['reactions']; error?: string }>;
   reply: (id: string, text: string) => Promise<{ ok: boolean; reply?: CommunityReply; error?: string }>;
-  accept: (id: string, replyId: string) => Promise<{ ok: boolean; acceptedId?: string | null; error?: string }>;
   remove: (id: string) => Promise<{ ok: boolean; error?: string }>;
 }
 
 const serverApi: Api = {
   react: async (id, r) => { const m = await import('./communityApi'); const x = await m.reactCommunity(id, r); return x.ok ? { ok: true, reactions: x.data.reactions } : { ok: false, error: x.error }; },
   reply: async (id, t) => { const m = await import('./communityApi'); const x = await m.replyCommunity(id, t); return x.ok ? { ok: true, reply: x.data.reply } : { ok: false, error: x.error }; },
-  accept: async (id, rid) => { const m = await import('./communityApi'); const x = await m.acceptCommunityReply(id, rid); return x.ok ? { ok: true, acceptedId: x.data.acceptedId } : { ok: false, error: x.error }; },
   remove: async (id) => { const m = await import('./communityApi'); const x = await m.deleteCommunityPost(id); return x.ok ? { ok: true } : { ok: false, error: x.error }; },
 };
 
 const previewApi: Api = {
   react: async () => ({ ok: true }),
   reply: async (_id, text) => ({ ok: true, reply: { id: `r_${Date.now()}`, authorName: 'Toi', text, createdAt: new Date().toISOString(), mine: true } }),
-  accept: async (_id, rid) => ({ ok: true, acceptedId: rid }),
   remove: async () => ({ ok: true }),
 };
 
@@ -103,15 +101,6 @@ const PostCard: React.FC<{ post: CommunityPost; api: Api; onChange: (p: Communit
     onChange({ ...post, replies: [...post.replies, res.reply] });
   };
 
-  const accept = async (replyId: string) => {
-    if (busy) return;
-    setBusy(true);
-    const res = await api.accept(post.id, replyId);
-    setBusy(false);
-    if (!res.ok) { setError(communityErrorMessage(res.error)); return; }
-    onChange({ ...post, replies: post.replies.map((r) => ({ ...r, isAcceptedAnswer: r.id === res.acceptedId })) });
-  };
-
   const remove = async () => {
     setBusy(true);
     const res = await api.remove(post.id);
@@ -119,8 +108,7 @@ const PostCard: React.FC<{ post: CommunityPost; api: Api; onChange: (p: Communit
     if (res.ok) onChange(null); else setError(communityErrorMessage(res.error));
   };
 
-  // Explication validée en premier
-  const replies = [...post.replies].sort((a, b) => Number(Boolean(b.isAcceptedAnswer)) - Number(Boolean(a.isAcceptedAnswer)));
+  const replies = post.replies;
   const mood = post.mood ? MOOD_BADGE[post.mood] : null;
   const total = post.reactions.support + post.reactions.helpful + post.reactions.celebrate;
 
@@ -186,7 +174,8 @@ const PostCard: React.FC<{ post: CommunityPost; api: Api; onChange: (p: Communit
       </div>
       {mine && total === 0 && <p className="mt-1.5 text-[11.5px] text-slate-400 dark:text-slate-500">Les réactions des autres élèves s'afficheront ici.</p>}
 
-      {/* Réponses */}
+      {/* Réponses bienveillantes : seulement sous un check-in (une question partagée se regarde seulement) */}
+      {!isQuestion && (
       <div className="mt-3 border-t border-slate-100 pt-3 dark:border-white/[0.06]">
         {replies.length > 0 && !showReplies && (
           <button type="button" onClick={() => setShowReplies(true)} className="text-[13px] font-bold text-[#2563EB] dark:text-blue-300 cursor-pointer">
@@ -196,23 +185,12 @@ const PostCard: React.FC<{ post: CommunityPost; api: Api; onChange: (p: Communit
         {showReplies && replies.length > 0 && (
           <ul className="space-y-2">
             {replies.map((r) => (
-              <li
-                key={r.id}
-                className={`rounded-2xl px-3 py-2.5 ${r.isAcceptedAnswer
-                  ? 'border border-emerald-300 bg-emerald-50 dark:border-emerald-400/30 dark:bg-emerald-500/10'
-                  : 'bg-slate-50 dark:bg-[#0F172A]'}`}
-              >
+              <li key={r.id} className="rounded-2xl bg-slate-50 px-3 py-2.5 dark:bg-[#0F172A]">
                 <div className="flex flex-wrap items-center gap-1.5">
                   <span className="text-[13px] font-extrabold text-slate-900 dark:text-white">{r.mine ? 'Toi' : r.authorName}</span>
                   {r.authorClass && <span className="text-[11px] font-semibold text-slate-400">{r.authorClass}</span>}
-                  {r.isAcceptedAnswer && <span className={`${badge} bg-emerald-600 text-white`}>✅ Explication validée</span>}
                 </div>
                 <p className="mt-1 whitespace-pre-line text-[14px] leading-relaxed text-slate-700 dark:text-slate-200">{r.text}</p>
-                {mine && isQuestion && !r.mine && (
-                  <button type="button" onClick={() => void accept(r.id)} disabled={busy} className="mt-1.5 text-[12px] font-bold text-emerald-700 dark:text-emerald-300 cursor-pointer">
-                    {r.isAcceptedAnswer ? 'Retirer la validation' : '✅ Valider cette explication'}
-                  </button>
-                )}
               </li>
             ))}
           </ul>
@@ -223,7 +201,7 @@ const PostCard: React.FC<{ post: CommunityPost; api: Api; onChange: (p: Communit
             onChange={(e) => { setDraft(e.target.value.slice(0, 400)); setError(''); }}
             rows={1}
             maxLength={400}
-            placeholder={isQuestion ? (mine ? 'Ajouter une précision…' : 'Explique la méthode…') : mine ? 'Répondre…' : 'Un mot bienveillant…'}
+            placeholder={mine ? 'Répondre…' : 'Un mot bienveillant…'}
             className="min-h-[42px] min-w-0 flex-1 resize-none rounded-2xl border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-[14px] text-slate-900 placeholder:text-slate-400 focus:border-[#2563EB] focus:outline-none dark:border-white/10 dark:bg-[#0F172A] dark:text-white dark:placeholder:text-slate-500"
           />
           <button type="submit" disabled={busy || !draft.trim()} aria-label="Envoyer" className="flex h-[42px] w-[42px] shrink-0 items-center justify-center rounded-2xl bg-[#2563EB] text-white disabled:opacity-40 cursor-pointer">
@@ -232,6 +210,8 @@ const PostCard: React.FC<{ post: CommunityPost; api: Api; onChange: (p: Communit
         </form>
         {error && <p className="mt-1.5 text-[12px] font-semibold text-rose-600 dark:text-rose-300" role="alert">{error}</p>}
       </div>
+      )}
+      {isQuestion && error && <p className="mt-1.5 text-[12px] font-semibold text-rose-600 dark:text-rose-300" role="alert">{error}</p>}
     </li>
   );
 };
@@ -273,10 +253,10 @@ export const CommunityView: React.FC<Props> = ({ userId, isLoggedIn, classLabel,
 
   const empty = failed ? 'Pas de connexion : la communauté s’affichera dès que tu seras en ligne.'
     : !isLoggedIn ? 'Connecte-toi pour rejoindre la communauté.'
-      : filter === 'question' ? 'Aucune question pour le moment. Dans une leçon, touche « Poser à la communauté » sous une question qui te bloque.'
+      : filter === 'question' ? 'Aucune question pour le moment. Dans une leçon, touche « Montrer à la communauté » au-dessus d’une question.'
         : filter === 'checkin' ? 'Aucune victoire partagée pour le moment. Le soir, après une grosse journée, KONAN te demande comment elle s’est passée.'
           : filter === 'class' ? 'Personne de ta classe n’a encore publié. Lance-toi !'
-            : 'La communauté démarre. Pose une question depuis une leçon ou partage ta journée !';
+            : 'La communauté démarre. Partage une question depuis une leçon ou raconte ta journée !';
 
   return (
     <section className="mx-auto w-full max-w-xl pb-8" aria-label="Communauté">

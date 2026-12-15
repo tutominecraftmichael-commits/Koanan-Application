@@ -4,7 +4,9 @@
  *
  * - Aucune publication libre : un post est soit une question (énoncé copié de la leçon, sans la réponse),
  *   soit un check-in.
- * - Tout le monde peut réagir (💡 / 💪 / 🔥) et répondre ; l'auteur d'une question valide la meilleure explication.
+ * - Tout le monde peut réagir en un geste. Une question est seulement MONTRÉE à la communauté : personne n'y
+ *   répond (fondateur, 2026-12-15 : « c'est pas pour que quelqu'un réponde, c'est juste pour montrer »).
+ *   Les check-ins peuvent recevoir des réponses bienveillantes.
  * - Protection des élèves : prénom, avatar et classe seulement (jamais l'école ni la ville). Textes vérifiés
  *   (insultes, moqueries, liens, numéros) avec les mêmes règles que l'appli (_communityRules.js).
  * - Limites par jour (questions, check-ins, réponses) tenues par le serveur.
@@ -172,6 +174,8 @@ export async function replyPost(db, uid, id, rawText, nowMs = Date.now()) {
   const ref = postsCol(db).doc(String(id || '').slice(0, 140));
   const pre = await ref.get();
   if (!pre.exists) return { error: 'NOT_FOUND' };
+  // Question partagée : seulement montrée, pas de réponses
+  if (pre.get('type') === 'question') return { error: 'NO_REPLIES' };
   if (pre.get('visibility') === 'friends' && pre.get('uid') !== uid) {
     const fr = await friendsCol(db).doc(uid).get();
     if (!(fr.exists && (fr.get('friends') || []).includes(pre.get('uid')))) return { error: 'NOT_FOUND' };
@@ -193,22 +197,6 @@ export async function replyPost(db, uid, id, rawText, nowMs = Date.now()) {
   });
 }
 
-/** L'auteur d'une question valide (ou retire) la meilleure explication : une seule à la fois. */
-export async function acceptReply(db, uid, id, replyId) {
-  const ref = postsCol(db).doc(String(id || '').slice(0, 140));
-  return db.runTransaction(async (tx) => {
-    const snap = await tx.get(ref);
-    if (!snap.exists) return { error: 'NOT_FOUND' };
-    if (snap.get('uid') !== uid || snap.get('type') !== 'question') return { error: 'NOT_AUTHOR' };
-    const replies = Array.isArray(snap.get('replies')) ? snap.get('replies') : [];
-    const target = replies.find((r) => r.id === replyId);
-    if (!target || target.uid === uid) return { error: 'NOT_FOUND' };
-    const on = !target.isAcceptedAnswer;
-    const next = replies.map((r) => ({ ...r, isAcceptedAnswer: on && r.id === replyId }));
-    tx.update(ref, { replies: next });
-    return { acceptedId: on ? replyId : null };
-  });
-}
 
 /** L'auteur retire son post. */
 export async function deletePost(db, uid, id) {

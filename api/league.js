@@ -357,8 +357,8 @@ export default async function handler(req, res) {
     }
   }
 
-  // Communauté d'entraide (étape 2, 2026-12-15) : questions de cours partagées et check-ins, réponses, réactions
-  const COMMUNITY_ACTIONS = ['community_list', 'community_question', 'community_checkin', 'community_react', 'community_reply', 'community_accept', 'community_delete'];
+  // Communauté d'entraide (étape 2, 2026-12-15) : questions de cours montrées (sans réponses) et check-ins, réactions
+  const COMMUNITY_ACTIONS = ['community_list', 'community_question', 'community_checkin', 'community_react', 'community_reply', 'community_delete'];
   if (COMMUNITY_ACTIONS.includes(body?.action)) {
     try {
       const db = await getDb();
@@ -371,7 +371,6 @@ export default async function handler(req, res) {
       else if (a === 'community_checkin') out = await c.postCheckIn(db, uid, body);
       else if (a === 'community_react') out = await c.reactPost(db, uid, id, body.reaction ?? null);
       else if (a === 'community_reply') out = await c.replyPost(db, uid, id, body.text);
-      else if (a === 'community_accept') out = await c.acceptReply(db, uid, id, str(String(body.replyId || ''), 40));
       else out = await c.deletePost(db, uid, id);
       if (out?.error) return send(res, out.error === 'NOT_FOUND' ? 404 : 409, { success: false, ...out });
       return send(res, 200, { success: true, ...out });

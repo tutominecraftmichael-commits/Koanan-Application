@@ -6,9 +6,10 @@ import type { QuestionSnapshot } from './communityTypes';
 import { QuestionBox } from './QuestionBox';
 
 /**
- * « Poser à la communauté » (étape 2) : petit bouton sur chaque question d'une mini-leçon (QCM, phrase à trou,
- * relier, vrai/faux). Il ouvre une fenêtre avec l'aperçu de la question et une courte note, puis publie une
- * Carte Question dans Communauté. La leçon n'est pas interrompue (fenêtre par-dessus).
+ * « Montrer à la communauté » (étape 2) : petit bouton sur chaque question d'une mini-leçon (QCM, phrase à trou,
+ * relier, vrai/faux). Il ouvre une fenêtre avec l'aperçu de la question et un petit mot facultatif, puis publie
+ * une Carte Question dans l'onglet Entraide. La question est seulement MONTRÉE : personne n'y répond (fondateur,
+ * 2026-12-15). La leçon n'est pas interrompue (fenêtre par-dessus).
  */
 
 /** Aperçu partagé : énoncé et propositions, JAMAIS la bonne réponse ni l'explication. */
@@ -41,7 +42,7 @@ export const AskCommunityButton: React.FC<Props> = (props) => {
         className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-2.5 py-1 text-[12px] font-semibold text-slate-600 hover:border-[#2563EB]/40 hover:text-[#2563EB] dark:border-white/10 dark:bg-white/5 dark:text-slate-300 dark:hover:text-blue-300 cursor-pointer"
       >
         <MessagesSquare className="h-3.5 w-3.5" aria-hidden />
-        Poser à la communauté
+        Montrer à la communauté
       </button>
       {open && <AskCommunitySheet {...props} onClose={() => setOpen(false)} />}
     </>
@@ -97,26 +98,26 @@ const AskCommunitySheet: React.FC<Props & { onClose: () => void }> = ({ exercise
           <div className="flex flex-col items-center py-6 text-center" aria-live="polite">
             <CheckCircle2 className="h-12 w-12 text-emerald-500" aria-hidden />
             <p className="mt-3 text-[16px] font-bold text-slate-900 dark:text-white">Question publiée</p>
-            <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">Continue ta leçon : tu verras les réponses dans l'onglet Entraide.</p>
+            <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">Continue ta leçon : tu la retrouveras dans l'onglet Entraide.</p>
           </div>
         ) : (
           <>
             <button type="button" onClick={close} className="absolute right-4 top-3.5 rounded-full px-2.5 py-1 text-xs font-semibold text-slate-400 hover:bg-slate-100 hover:text-slate-600 dark:text-slate-500 dark:hover:bg-slate-800 dark:hover:text-slate-300">
               Annuler
             </button>
-            <h2 id="ask-community-title" className="font-display pr-20 text-lg font-bold text-slate-900 dark:text-white">Poser à la communauté</h2>
-            <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">Les autres élèves verront cette question (sans la réponse) et pourront t'expliquer.</p>
+            <h2 id="ask-community-title" className="font-display pr-20 text-lg font-bold text-slate-900 dark:text-white">Montrer à la communauté</h2>
+            <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">Les autres élèves verront cette question dans l'onglet Entraide, sans la réponse.</p>
 
             <QuestionBox subject={subject} chapterTitle={chapterTitle} snapshot={snapshot} className="mt-3" />
 
-            <label htmlFor="ask-note" className="mt-4 block text-[13px] font-semibold text-slate-700 dark:text-slate-300">Qu'est-ce qui te bloque ? <span className="font-normal text-slate-400">(facultatif)</span></label>
+            <label htmlFor="ask-note" className="mt-4 block text-[13px] font-semibold text-slate-700 dark:text-slate-300">Un petit mot pour l'accompagner <span className="font-normal text-slate-400">(facultatif)</span></label>
             <textarea
               id="ask-note"
               value={note}
               onChange={(e) => { setNote(e.target.value); setError(''); }}
               maxLength={280}
               rows={3}
-              placeholder="Je ne comprends pas pourquoi on utilise cette formule ici..."
+              placeholder="Ex : Celle-là m'a fait réfléchir !"
               className="mt-1.5 w-full resize-none rounded-2xl border border-slate-200 bg-slate-50 px-3.5 py-3 text-[15px] text-slate-900 placeholder:text-slate-400 focus:border-[#2563EB] focus:outline-none focus:ring-2 focus:ring-[#2563EB]/20 dark:border-white/10 dark:bg-[#1E293B] dark:text-slate-100 dark:placeholder:text-slate-500"
             />
             {error ? (
@@ -130,7 +131,7 @@ const AskCommunitySheet: React.FC<Props & { onClose: () => void }> = ({ exercise
               disabled={busy}
               className="mt-4 w-full rounded-2xl bg-[#2563EB] py-3.5 text-[15px] font-bold text-white shadow-[0_4px_0_#1d4ed8] active:translate-y-[2px] active:shadow-[0_2px_0_#1d4ed8] disabled:opacity-60"
             >
-              {busy ? 'Publication…' : 'Publier ma question'}
+              {busy ? 'Publication…' : 'Publier'}
             </button>
           </>
         )}
