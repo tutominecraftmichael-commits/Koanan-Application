@@ -12,8 +12,8 @@ import { daysUntil, HOMEWORK_EVENT, HOMEWORK_KIND_LABEL, listHomework, requestOp
 import { applyUnlock, buildUnlockTest, type UnlockTest } from '../../lib/curriculum/unlockTest';
 import { AllSubjectsStatsView, SubjectStatsView } from './StudyStats';
 import { classDaysByCard } from '../../lib/dailyQuests';
-import { buildErrorTraining, recordErrorTrainingAnswer, wrongEntries, type ErrorQuestion } from '../../lib/curriculum/errorTraining';
-import type { ReviewEntry } from '../../lib/curriculum/reviewMemory';
+import { requestEvening } from '../../lib/eveningProgramme';
+import { useRevisionCount } from './useRevisionCount';
 import type { ClassSlot, Subject } from '../../types';
 import { SubjectTile } from './SubjectGlyph';
 import { IconTile } from '../onboarding/burnout/ui';
@@ -78,31 +78,11 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
   const afterUnlock = useRef<(() => void) | null>(null);
   const upcoming = useUpcomingHomework(userId);
 
-  // « Mes erreurs » : nombre de questions encore ratées, et l'entraînement en cours
-  const [errorTick, setErrorTick] = useState(0);
-  const [errorsBusy, setErrorsBusy] = useState(false);
-  const [errorRun, setErrorRun] = useState<ErrorQuestion[] | null>(null);
+  // « Révisions » (2026-12-14, remplace « Mes erreurs ») : questions à revoir aujourd'hui ; la série s'ouvre
+  // dans EveningPracticeHost (même série que le programme du jour), le compteur se met à jour à la fermeture
   const subjectIds = useMemo(() => [...new Set((cards || []).map((c) => c.subjectId))], [cards]);
-  const errorCount = useMemo(
-    () => (grade && subjectIds.length ? wrongEntries(userId, grade, subjectIds).length : 0),
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-    [userId, grade, subjectIds, errorTick],
-  );
-  const openErrors = async () => {
-    if (!grade || !cards || errorsBusy) return;
-    setErrorsBusy(true);
-    const titleOf = (e: ReviewEntry) => (cards.find((c) => c.subjectId === e.subject && c.tracks.some((t) => t.volet === e.subCategory))
-      || cards.find((c) => c.subjectId === e.subject))?.title || '';
-    try {
-      const run = await buildErrorTraining(userId, grade, subjectIds, titleOf);
-      if (!run.length) onToast?.('Aucune erreur à revoir pour le moment. Tes questions ratées arriveront ici.');
-      else setErrorRun(run);
-    } catch {
-      onToast?.('Connexion trop faible pour charger tes questions. Réessaie dans un instant.');
-    } finally {
-      setErrorsBusy(false);
-    }
-  };
+  const revisionCount = useRevisionCount(userId, grade, subjectIds);
+  const openRevision = () => requestEvening({ kind: 'practice' });
 
   const startUnlock = (card: SubjectCardModel, volet: StemSubCategory, chapter: ChapterNode, onPassed?: () => void) => {
     if (!grade) return;
@@ -194,19 +174,18 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
           </header>
 
           <div className="mb-4 grid grid-cols-2 gap-3">
-            {/* « Mes erreurs » : 15 questions ratées au hasard, toutes matières (fondateur, 2026-12-10) */}
+            {/* « Révisions » : tes erreurs + ce qu'il est temps de revoir (fondateur, 2026-12-14 ; avant « Mes erreurs ») */}
             <button
               type="button"
-              onClick={() => void openErrors()}
-              disabled={errorsBusy}
-              className="k-card flex items-center gap-3 p-3.5 text-left disabled:opacity-60 cursor-pointer"
+              onClick={openRevision}
+              className="k-card flex items-center gap-3 p-3.5 text-left cursor-pointer"
             >
               <IconTile tone="rose" icon={RotateCcw} size={42} />
               <span className="min-w-0">
-                <span className={`block font-display text-[22px] font-black leading-none tabular-nums ${errorCount > 0 ? 'text-rose-600 dark:text-rose-400' : 'text-slate-900 dark:text-white'}`}>
-                  {errorsBusy ? '…' : errorCount > 99 ? '99+' : errorCount}
+                <span className={`block font-display text-[22px] font-black leading-none tabular-nums ${revisionCount > 0 ? 'text-rose-600 dark:text-rose-400' : 'text-slate-900 dark:text-white'}`}>
+                  {revisionCount > 99 ? '99+' : revisionCount}
                 </span>
-                <span className="mt-1 block text-[13px] font-bold text-slate-700 dark:text-slate-300">Mes erreurs</span>
+                <span className="mt-1 block text-[13px] font-bold text-slate-700 dark:text-slate-300">Révisions</span>
               </span>
             </button>
             <button
@@ -292,17 +271,6 @@ export const MatieresV2: React.FC<Props> = ({ userId, grade, classLabel, openKey
             afterUnlock.current = null;
           }}
           onClose={() => { setUnlock(null); refresh(); }}
-        />
-      )}
-
-      {errorRun && (
-        <UnlockTestView
-          variant="errors"
-          color="#B91C1C"
-          test={{ targetChapterId: '', targetNumber: 0, targetTitle: 'Mes erreurs', covered: [], questions: errorRun.map((q) => q.exercise), passMark: Math.ceil(errorRun.length * 0.6) }}
-          questionLabels={errorRun.map((q) => q.label)}
-          onAnswer={(i, correct, picked) => { const q = errorRun[i]; if (q) recordErrorTrainingAnswer(userId, q, correct, picked); }}
-          onClose={() => { setErrorRun(null); setErrorTick((n) => n + 1); refresh(); }}
         />
       )}
 

@@ -1456,6 +1456,13 @@ a, button, [role="button"], input, select, textarea, label {
   height: 176px;
   padding-top: 46px;
 }
+/* KONAN (personnage dessiné, 2026-12-14) : respiration douce, chaque nouvelle pose arrive en fondu. Ni sauts ni étoiles. */
+@keyframes kcx-breathe { 0%,100% { transform: scale(1, 1) } 50% { transform: scale(1.012, 1.025) } }
+@keyframes kcx-in { from { opacity: 0; transform: translateY(4px) scale(.96) } to { opacity: 1; transform: none } }
+.kcx-breathe { transform-origin: 50% 100%; animation: kcx-breathe 3.4s ease-in-out infinite; }
+.kcx-in { animation: kcx-in .28s cubic-bezier(.2,1.2,.4,1) both; }
+@media (prefers-reduced-motion: reduce) { .kcx-breathe, .kcx-in { animation: none !important; } }
+
 /* KONAN garde une seule ombre pendant la danse : celle du sol (la sienne monterait avec lui) */
 .konan-dancer--konan .kcm-shadow { display: none; }
 .konan-dancer { position: relative; display: flex; flex-direction: column; align-items: center; }

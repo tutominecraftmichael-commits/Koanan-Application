@@ -360,7 +360,7 @@ const EveningDetail: React.FC<{ evening: Evening; plan: BurnoutPlan; isToday: bo
       {(evening.status === 'today' || evening.status === 'future') && (
         <>
           <p className="mt-0.5 text-[13px] text-slate-600 dark:text-slate-400">
-            {evening.blocks} · {METHOD[plan.pauseStyle]}{evening.capped ? ' · jour chargé : séance courte' : ''} · rappel actif et révision espacée dans chaque leçon
+            {evening.blocks} · {METHOD[plan.pauseStyle]}{evening.capped ? ' · jour chargé : séance courte' : ''} · tes erreurs reviennent dans « Révisions »
           </p>
           {evening.catchUp > 0 && (
             <p className="mt-1.5 rounded-lg bg-amber-50 px-2.5 py-1.5 text-[12.5px] text-amber-900 dark:bg-amber-500/10 dark:text-amber-200">+{evening.catchUp} min de rattrapage (séance ratée rééquilibrée)</p>

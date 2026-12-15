@@ -18,7 +18,7 @@ const events: { type: string; detail: any }[] = [];
 };
 
 const { blockedNewLesson, eveningPhase } = await import('../src/lib/eveningProgramme');
-const { orderEveningEntries } = await import('../src/lib/curriculum/eveningPractice');
+const { orderRevisionEntries, dueEntries } = await import('../src/lib/curriculum/dailyRevision');
 const chrono = await import('../src/lib/studyChrono');
 
 let failures = 0;
@@ -48,19 +48,40 @@ eq('matière hors programme pendant les leçons : ouverte', blockedNewLesson(hal
 eq('devoir proche : jamais bloqué', blockedNewLesson([line('maths', true, 'devoir'), line('physique', true)], 'practice', 'maths', 20), null);
 eq('sans créneau : jamais bloqué', blockedNewLesson(done2, 'none', 'maths', 0), null);
 
-// 3. Ordre de l'entraînement du soir
-const entry = (id: string, subject: string, lastResult: 'ok' | 'ko', lastDay: string, grade = 'seconde_c') => ({
-  exerciseId: id, pointId: 'p', chapterId: 'c', subject, grade, subCategory: 'numerique', box: 0, due: lastDay, lastResult, seen: 1, updatedAt: 0, lastDay,
+// 3. « Révisions » (2026-12-14) : les questions arrivées à leur date d'abord (ratées, puis les plus en retard),
+// y compris les RÉUSSIES (avant, seules les erreurs revenaient), puis celles d'aujourd'hui (ratées d'abord)
+const entry = (id: string, subject: string, lastResult: 'ok' | 'ko', lastDay: string, due: string, grade = 'seconde_c', box = 0) => ({
+  exerciseId: id, pointId: 'p', chapterId: 'c', subject, grade, subCategory: 'numerique', box, due, lastResult, seen: 1, updatedAt: 0, lastDay,
 }) as any;
-const ordered = orderEveningEntries([
-  entry('vieille_ok', 'maths', 'ok', '2026-12-01'),
-  entry('soir_ok', 'maths', 'ok', '2026-12-14'),
-  entry('autre_ko', 'svt', 'ko', '2026-12-02'),
-  entry('soir_ko', 'maths', 'ko', '2026-12-14'),
-  entry('vieille_ko', 'maths', 'ko', '2026-12-03'),
-  entry('autre_classe', 'maths', 'ko', '2026-12-14', 'terminale_d'),
-] as any, 'seconde_c' as any, ['maths', 'svt'] as any, '2026-12-14', () => 0.5);
-eq('entraînement : ordre', ordered.map((e) => e.exerciseId).join(','), 'soir_ko,soir_ok,vieille_ko,autre_ko');
+const pool = [
+  entry('reussie_due', 'maths', 'ok', '2026-12-07', '2026-12-14', 'seconde_c', 2), // réussie il y a 7 jours : à revoir
+  entry('reussie_pas_due', 'maths', 'ok', '2026-12-12', '2026-12-19', 'seconde_c', 2), // revient le 19 : pas encore
+  entry('soir_ok', 'maths', 'ok', '2026-12-14', '2026-12-15'),
+  entry('autre_ko', 'svt', 'ko', '2026-12-02', '2026-12-03'), // ratée, très en retard
+  entry('soir_ko', 'maths', 'ko', '2026-12-14', '2026-12-15'),
+  entry('vieille_ko', 'maths', 'ko', '2026-12-12', '2026-12-13'),
+  entry('autre_classe', 'maths', 'ko', '2026-12-12', '2026-12-13', 'terminale_d'),
+] as any;
+const ordered = orderRevisionEntries(pool, 'seconde_c' as any, ['maths', 'svt'] as any, '2026-12-14', () => 0.5);
+eq('révisions : ordre', ordered.map((e) => e.exerciseId).join(','), 'autre_ko,vieille_ko,reussie_due,soir_ko,soir_ok');
+eq('révisions : compteur du jour (questions dues seulement)', dueEntries(pool, 'seconde_c' as any, ['maths', 'svt'] as any, '2026-12-14').length, 3);
+
+// 3 bis. Espacement réel (reviewMemory) : réussie → 1, 3, 7 jours… ; ratée → demain ; deux fois le même jour ne compte pas
+{
+  const { recordReviewAnswer } = await import('../src/lib/curriculum/reviewMemory');
+  const ctx = { subject: 'maths', grade: 'seconde_c', subCategory: 'numerique', chapterId: 'c', pointId: 'p' } as any;
+  const at = (d: string) => new Date(`${d}T18:00:00`).getTime();
+  let e = recordReviewAnswer('esp', ctx, 'q1', true, '2026-12-01', at('2026-12-01'));
+  eq('réussie la 1re fois : revient le lendemain', e.due, '2026-12-02');
+  e = recordReviewAnswer('esp', ctx, 'q1', true, '2026-12-01', at('2026-12-01'));
+  eq('réussie 2 fois le même jour : ne monte pas', e.due, '2026-12-02');
+  e = recordReviewAnswer('esp', ctx, 'q1', true, '2026-12-02', at('2026-12-02'));
+  eq('réussie en révision : revient 3 jours plus tard', e.due, '2026-12-05');
+  e = recordReviewAnswer('esp', ctx, 'q1', true, '2026-12-05', at('2026-12-05'));
+  eq('réussie encore : 7 jours plus tard', e.due, '2026-12-12');
+  e = recordReviewAnswer('esp', ctx, 'q1', false, '2026-12-12', at('2026-12-12'));
+  eq('ratée : revient demain, on repart du début', `${e.due}-${e.box}`, '2026-12-13-0');
+}
 
 // 4. Pause obligatoire (chrono)
 chrono.__resetChrono('t1');
