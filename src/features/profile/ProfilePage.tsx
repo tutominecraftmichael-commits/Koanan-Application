@@ -21,7 +21,7 @@ const tierTone = (t?: string) =>
   t === 'plus' || t === 'pro' ? 'text-blue-600 dark:text-blue-300' : 'text-slate-600 dark:text-slate-300';
 const fr = (n?: number) => (n ?? 0).toLocaleString('fr-FR');
 
-/** Photo de l'élève (ou ses initiales). La photo des autres n'arrive que pour les amis (serveur). */
+/** Photo de l'élève (ou ses initiales). La photo des autres n'arrive que si elle a été vérifiée (serveur). */
 export const Avatar: React.FC<{ name: string; src?: string; size?: number; className?: string }> = ({ name, src, size = 44, className = '' }) => (
   <ProfilePhoto name={name} src={src} size={size} className={className} />
 );
@@ -97,8 +97,24 @@ const ProfileHero: React.FC<{
     setPhotoMsg('');
     try {
       const dataUrl = await resizeImageToAvatar(file, 192);
+      // Fondateur, 2026-12-15 : la photo est vue par tous → vérifiée avant (jamais de contenu inapproprié)
+      setPhotoMsg('Vérification de la photo…');
+      const [{ leagueAvatarOf }, { checkProfilePhoto }] = await Promise.all([
+        import('../../lib/gamification/leagueAvatar'),
+        import('../../services/friendsApi'),
+      ]);
+      const small = await leagueAvatarOf(dataUrl);
+      const verdict = small ? await checkProfilePhoto(small) : 'pending';
+      if (verdict === 'refused') {
+        setPhotoMsg('Cette photo ne peut pas être utilisée sur KONAN. Choisis-en une autre : ton visage, un paysage, un dessin…');
+        return;
+      }
+      if (verdict === 'limit') {
+        setPhotoMsg('Tu as changé de photo trop de fois aujourd’hui. Réessaie demain.');
+        return;
+      }
       onChangePhoto(dataUrl);
-      setPhotoMsg('Photo enregistrée.');
+      setPhotoMsg(verdict === 'ok' ? 'Photo enregistrée. Tout le monde la verra.' : 'Photo enregistrée. Les autres la verront dès qu’elle aura été vérifiée.');
     } catch (err) {
       setPhotoMsg(err instanceof Error ? err.message : 'Impossible de lire cette photo.');
     } finally {
@@ -479,8 +495,8 @@ export const ProfilePage: React.FC<ProfilePageProps> = (props) => {
     .map((p) => ({
       konanId: p.konanId,
       name: p.name,
-      // Ligue : la photo des camarades qui ne sont pas encore amis n'est jamais montrée
-      avatar: '',
+      // Photo vérifiée envoyée par le classement (vide = initiales)
+      avatar: p.avatar || '',
       tier: p.tier,
       totalXp: p.xp,
       relation: incomingIds.has(p.konanId) ? 'incoming' : outgoingIds.has(p.konanId) ? 'outgoing' : 'none',
@@ -759,7 +775,7 @@ export const ProfilePage: React.FC<ProfilePageProps> = (props) => {
                     );
                   })}
                 </div>
-                <span className="block text-xs text-slate-600 dark:text-slate-400">Dans la ligue, les autres voient ton nom, tes initiales et ton ID. Ta photo n’est visible que par tes amis.</span>
+                <span className="block text-xs text-slate-600 dark:text-slate-400">Les autres élèves voient ton nom, ta photo (après une vérification automatique) et ton ID.</span>
                 {privacyMsg && <span className="block text-xs font-bold text-emerald-600 dark:text-emerald-400">{privacyMsg}</span>}
               </div>
             </div>

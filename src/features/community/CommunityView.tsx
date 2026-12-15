@@ -1,18 +1,20 @@
 import React, { useCallback, useEffect, useState } from 'react';
 import { RefreshCw, Send, Trash2, Users } from 'lucide-react';
-import { AnimatedAvatar } from '../avatar/AnimatedAvatar';
+import { ProfilePhoto } from '../profile/ProfilePhoto';
 import { formatNotificationTime } from '../../lib/utils';
 import { checkCommunityText, communityErrorMessage, COMMUNITY_REMINDER } from '../../../api/_communityRules.js';
-import type { CommunityPost, CommunityReaction, CommunityReply } from './communityTypes';
+import type { CommunityAnswer, CommunityPost, CommunityReaction, CommunityReply } from './communityTypes';
 import { QuestionBox } from './QuestionBox';
+import { MathRenderer } from '../../components/common/MathRenderer';
 
 /**
  * Communauté d'entraide (étape 2, 2026-12-15) : « Entraide & Réussite — On avance ensemble ».
  * Deux sortes de cartes seulement, jamais de post libre :
- * - Carte Question : une question de mini-leçon partagée, seulement MONTRÉE (réactions, pas de réponses :
- *   fondateur 2026-12-15 « c'est pas pour que quelqu'un réponde, c'est juste pour montrer ») ;
+ * - Carte Question : une question de mini-leçon partagée. Pas de commentaires ; les autres peuvent y répondre
+ *   comme à un petit quiz (fondateur 2026-12-15) : coche verte ou croix pour celui qui répond, l'auteur voit
+ *   seulement combien d'élèves ont répondu (jamais qui, ni juste ou faux) ;
  * - Carte Expérience : un check-in partagé (victoire ou besoin de soutien), encouragements et réponses bienveillantes.
- * Prénom, avatar et classe seulement. Textes vérifiés avant l'envoi (et par le serveur).
+ * Prénom, photo de profil vérifiée et classe seulement. Textes vérifiés avant l'envoi (et par le serveur).
  */
 
 type Filter = 'all' | 'question' | 'checkin' | 'class';
@@ -49,18 +51,59 @@ interface Api {
   react: (id: string, r: CommunityReaction | null) => Promise<{ ok: boolean; reactions?: CommunityPost['reactions']; error?: string }>;
   reply: (id: string, text: string) => Promise<{ ok: boolean; reply?: CommunityReply; error?: string }>;
   remove: (id: string) => Promise<{ ok: boolean; error?: string }>;
+  answer: (id: string, choice: number) => Promise<{ ok: boolean; myAnswer?: CommunityAnswer; answerCount?: number; error?: string }>;
 }
 
 const serverApi: Api = {
   react: async (id, r) => { const m = await import('./communityApi'); const x = await m.reactCommunity(id, r); return x.ok ? { ok: true, reactions: x.data.reactions } : { ok: false, error: x.error }; },
   reply: async (id, t) => { const m = await import('./communityApi'); const x = await m.replyCommunity(id, t); return x.ok ? { ok: true, reply: x.data.reply } : { ok: false, error: x.error }; },
   remove: async (id) => { const m = await import('./communityApi'); const x = await m.deleteCommunityPost(id); return x.ok ? { ok: true } : { ok: false, error: x.error }; },
+  answer: async (id, c) => { const m = await import('./communityApi'); const x = await m.answerCommunity(id, c); return x.ok ? { ok: true, ...x.data } : { ok: false, error: x.error }; },
 };
 
 const previewApi: Api = {
   react: async () => ({ ok: true }),
   reply: async (_id, text) => ({ ok: true, reply: { id: `r_${Date.now()}`, authorName: 'Toi', text, createdAt: new Date().toISOString(), mine: true } }),
   remove: async () => ({ ok: true }),
+  // Aperçu : la bonne réponse est la première proposition
+  answer: async (_id, choice) => ({ ok: true, myAnswer: { choice, correct: choice === 0, correctIndex: 0, explanation: 'Exemple d’explication affichée après la réponse.' } }),
+};
+
+const answeredLine = (n: number) => (n <= 0 ? '' : n === 1 ? '1 élève a répondu' : `${n} élèves ont répondu`);
+
+/** Sous une question-quiz : mon résultat (coche ou croix), ou pour l'auteur seulement le nombre de réponses. */
+const QuizStatus: React.FC<{ post: CommunityPost; mine: boolean }> = ({ post, mine }) => {
+  const n = post.answerCount || 0;
+  if (mine) {
+    return (
+      <p className="mt-2.5 rounded-2xl bg-slate-50 px-3.5 py-2.5 text-[13px] font-semibold text-slate-600 dark:bg-[#0F172A] dark:text-slate-300">
+        {n > 0 ? `👥 ${answeredLine(n)} à ta question.` : 'Personne n’a encore répondu. Tu verras ici combien d’élèves ont répondu, jamais leurs réponses.'}
+      </p>
+    );
+  }
+  const a = post.myAnswer;
+  if (!a) {
+    return (
+      <p className="mt-2 text-[12.5px] font-semibold text-slate-500 dark:text-slate-400">
+        Touche ta réponse{n > 0 ? ` · ${answeredLine(n)}` : ''} · facultatif
+      </p>
+    );
+  }
+  const letter = String.fromCharCode(65 + a.correctIndex);
+  return (
+    <div
+      role="status"
+      className={`mt-2.5 rounded-2xl border px-3.5 py-3 ${a.correct
+        ? 'border-emerald-200 bg-emerald-50 text-emerald-900 dark:border-emerald-400/25 dark:bg-emerald-500/10 dark:text-emerald-100'
+        : 'border-rose-200 bg-rose-50 text-rose-900 dark:border-rose-400/25 dark:bg-rose-500/10 dark:text-rose-100'}`}
+    >
+      <p className="text-[14px] font-extrabold">{a.correct ? '✅ Bonne réponse !' : `❌ Pas tout à fait. La bonne réponse est ${letter}.`}</p>
+      {!a.correct && a.explanation && (
+        <div className="mt-1 text-[13.5px] leading-relaxed text-slate-700 dark:text-slate-200"><MathRenderer text={a.explanation} /></div>
+      )}
+      {n > 0 && <p className="mt-1.5 text-[11.5px] font-semibold opacity-70">{answeredLine(n)}. Toi seul vois ton résultat.</p>}
+    </div>
+  );
 };
 
 const PostCard: React.FC<{ post: CommunityPost; api: Api; onChange: (p: CommunityPost | null) => void }> = ({ post, api, onChange }) => {
@@ -101,6 +144,17 @@ const PostCard: React.FC<{ post: CommunityPost; api: Api; onChange: (p: Communit
     onChange({ ...post, replies: [...post.replies, res.reply] });
   };
 
+  /** Répondre au quiz : une seule fois ; le résultat n'est montré qu'à moi. */
+  const answer = async (choice: number) => {
+    if (mine || busy || post.myAnswer) return;
+    setBusy(true);
+    setError('');
+    const res = await api.answer(post.id, choice);
+    setBusy(false);
+    if (!res.ok || !res.myAnswer) { setError(communityErrorMessage(res.error)); return; }
+    onChange({ ...post, myAnswer: res.myAnswer, answerCount: res.answerCount ?? (post.answerCount || 0) + 1 });
+  };
+
   const remove = async () => {
     setBusy(true);
     const res = await api.remove(post.id);
@@ -116,7 +170,7 @@ const PostCard: React.FC<{ post: CommunityPost; api: Api; onChange: (p: Communit
     <li className="rounded-3xl border border-slate-200 bg-white p-4 shadow-sm dark:border-white/[0.06] dark:bg-[#1E293B] dark:shadow-none">
       {/* En-tête : prénom, classe, matière, heure */}
       <div className="flex items-start gap-3">
-        <AnimatedAvatar config={post.avatarConfig || undefined} seed={post.konanId || post.authorName} size={40} alt={post.authorName} />
+        <ProfilePhoto name={post.authorName} src={post.avatar} size={40} />
         <div className="min-w-0 flex-1">
           <div className="flex flex-wrap items-center gap-1.5">
             <span className="text-[14.5px] font-extrabold text-slate-900 dark:text-white">{mine ? 'Toi' : post.authorName}</span>
@@ -146,8 +200,17 @@ const PostCard: React.FC<{ post: CommunityPost; api: Api; onChange: (p: Communit
       {!isQuestion && mood && <span className={`mt-3 inline-flex rounded-full border px-2.5 py-0.5 text-[12.5px] font-bold ${mood.tone}`}>{mood.label}</span>}
       {post.content && <p className="mt-2.5 whitespace-pre-line text-[15px] leading-relaxed text-slate-800 dark:text-slate-100">{post.content}</p>}
       {isQuestion && post.questionSnapshot && (
-        <QuestionBox subject={post.subject} chapterTitle={post.chapterTitle} snapshot={post.questionSnapshot} className="mt-3" />
+        <QuestionBox
+          subject={post.subject}
+          chapterTitle={post.chapterTitle}
+          snapshot={post.questionSnapshot}
+          className="mt-3"
+          onPick={post.answerable && !mine ? (i) => void answer(i) : undefined}
+          answer={post.myAnswer}
+          busy={busy}
+        />
       )}
+      {isQuestion && post.answerable && <QuizStatus post={post} mine={mine} />}
 
       {/* Réactions en 1 geste */}
       <div className="mt-3 flex flex-wrap gap-2">

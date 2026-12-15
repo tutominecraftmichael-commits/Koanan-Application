@@ -9,6 +9,7 @@
  */
 import { FieldPath, FieldValue } from 'firebase-admin/firestore';
 import { leagueCol } from './_leagueRules.js';
+import { approvedAvatar } from './_photoModeration.js';
 
 const feedCol = (db) => leagueCol(db, 'feed');
 const friendsCol = (db) => leagueCol(db, 'friendships');
@@ -140,6 +141,10 @@ export async function feedList(db, uid) {
     const g = await leagueCol(db, 'league_groups').doc(groupId).get().catch(() => null);
     groupMates = new Set(g?.exists ? g.get('members') || [] : []);
   }
+  // Photos vérifiées des auteurs (fondateur, 2026-12-15 : la photo choisie remplace l'ancien personnage)
+  const authorIds = [...new Set(snap.docs.map((d) => d.get('uid')).filter(Boolean))].slice(0, 100);
+  const photoSnaps = authorIds.length ? await db.getAll(...authorIds.map((u) => leagueCol(db, 'league_players').doc(u))).catch(() => []) : [];
+  const photos = new Map(photoSnaps.filter((s) => s?.exists).map((s) => [s.id, s.id === uid ? String(s.get('avatar') || '') : approvedAvatar(s.data())]));
   const items = snap.docs.map((d) => {
     const x = d.data();
     const mine = x.uid === uid;
@@ -151,7 +156,7 @@ export async function feedList(db, uid) {
       id: d.id,
       name: x.name || 'Un élève',
       konanId: x.konanId || '',
-      avatarConfig: x.avatarConfig || null,
+      avatar: photos.get(x.uid) || '',
       kind: x.kind,
       text: x.text,
       at: x.at,

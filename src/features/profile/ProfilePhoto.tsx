@@ -1,6 +1,6 @@
 /**
  * KONAN sérieux (2026-12-12) : photo de profil ronde, ou les initiales si l'élève n'a pas de photo
- * (ou si on n'a pas le droit de la voir : dans la ligue, seuls les amis voient la photo).
+ * (ou si sa photo n'a pas encore été vérifiée : seules les photos acceptées sont montrées aux autres).
  * Remplace le personnage dessiné (AnimatedAvatar).
  */
 import React, { useState } from 'react';

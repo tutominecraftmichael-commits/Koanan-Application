@@ -1,6 +1,6 @@
 import React, { useCallback, useEffect, useState } from 'react';
 import { BookOpenCheck, Gift, MessageCircle, Send, Sparkles, Trophy, Users } from 'lucide-react';
-import { AnimatedAvatar } from '../avatar/AnimatedAvatar';
+import { ProfilePhoto } from '../profile/ProfilePhoto';
 import { CandleIcon } from './CandleIcon';
 import { formatNotificationTime } from '../../lib/utils';
 import { soundFX } from '../../lib/audioEffects';
@@ -8,7 +8,7 @@ import type { FeedItem, FeedReaction } from '../../services/friendsApi';
 
 /**
  * Fil de la communauté (fondateur, 2026-12-09, comme Duolingo) : les réussites des élèves du monde entier.
- * Tout le monde peut féliciter ; on ne commente que ses amis. Prénom + avatar seulement (élèves mineurs).
+ * Tout le monde peut féliciter ; on ne commente que ses amis. Prénom + photo de profil vérifiée seulement.
  */
 
 type Filter = 'all' | 'friends' | 'league';
@@ -87,7 +87,7 @@ const FeedCard: React.FC<{ item: FeedItem; onChange: (next: FeedItem) => void }>
     <li className="rounded-2xl border border-slate-200 bg-white p-3.5 dark:border-slate-800 dark:bg-slate-900">
       <div className="flex items-start gap-3">
         <span className="relative shrink-0">
-          <AnimatedAvatar config={item.avatarConfig || undefined} seed={item.konanId || item.name} size={44} alt={item.name} />
+          <ProfilePhoto name={item.name} src={item.avatar} size={44} />
           <span className="absolute -bottom-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full text-white ring-2 ring-white dark:ring-slate-900" style={{ backgroundColor: style.tint }} aria-hidden="true">
             {style.icon}
           </span>

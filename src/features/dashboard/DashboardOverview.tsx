@@ -15,7 +15,7 @@ import { getDaysRemaining, getSessionExamCountdown, parseTimeToMinutes } from '.
 import { isExamPrepOpenFor } from '../../lib/featureFlags';
 import { ExamPrepPausedNotice } from '../../components/common/ExamPrepPausedNotice';
 import { WhatsAppCommunityCard } from '../../components/common/WhatsAppCommunityCard';
-import { AnimatedAvatar } from '../avatar/AnimatedAvatar';
+import { ProfilePhoto } from '../profile/ProfilePhoto';
 import type { AvatarConfig } from '../../lib/avatar/avatarCatalog';
 import { 
   CheckCircle2, 
@@ -65,6 +65,8 @@ export interface DashboardOverviewProps {
   avatarConfig?: AvatarConfig | null;
   hasCustomizedAvatar?: boolean;
   onOpenAvatarEditor?: () => void;
+  /** Photo de profil choisie dans la galerie (remplace l'ancien personnage, fondateur 2026-12-15) */
+  photo?: string;
   /** KONAN Plus : « Corriger mon devoir » en photo (absent = carte cachée) */
   onOpenPhotoCorrection?: () => void;
   /** KONAN Plus : « Mon plan pour l'objectif » (absent = carte cachée) */
@@ -106,9 +108,7 @@ export const DashboardOverview: React.FC<DashboardOverviewProps> = ({
   userUid: _userUid,
   leagueSummary = null,
   friendQuestSlot: _friendQuestSlot,
-  avatarConfig = null,
-  hasCustomizedAvatar = false,
-  onOpenAvatarEditor,
+  photo,
   onOpenPhotoCorrection,
   onOpenGoalPlan,
   goalPlanLabel,
@@ -204,22 +204,7 @@ export const DashboardOverview: React.FC<DashboardOverviewProps> = ({
             </p>
           </div>
 
-          <button
-            type="button"
-            onClick={() => onOpenAvatarEditor?.()}
-            title={hasCustomizedAvatar ? 'Personnaliser mon personnage' : 'Créer mon personnage'}
-            aria-label="Personnaliser mon personnage"
-            className="shrink-0 rounded-full cursor-pointer transition-transform hover:scale-105 active:scale-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-400"
-          >
-            <AnimatedAvatar
-              config={avatarConfig}
-              seed={_konanId || studentName}
-              size={58}
-              className="ring-2 ring-sky-400/60 shadow-lg shadow-sky-500/15"
-              showCustomizeBadge={!hasCustomizedAvatar}
-              alt={`Personnage de ${studentName}`}
-            />
-          </button>
+          <ProfilePhoto name={studentName} src={photo} size={58} className="ring-2 ring-sky-400/60" />
         </div>
 
         {isCycleCompletedToday ? (
