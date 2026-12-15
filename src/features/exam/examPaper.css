@@ -1,0 +1,224 @@
+/*
+ * FICHE D'ÉPREUVE (2026-12-15) : le sujet comme une feuille tapée sur Word — papier blanc, police à empattements,
+ * en-tête encadré, matière dans un cadre, points à droite. Toujours en clair, même en mode sombre (c'est une feuille).
+ */
+.kp-sheet {
+  color-scheme: light;
+  background: #ffffff;
+  color: #111111;
+  font-family: "Times New Roman", Times, "Liberation Serif", "Noto Serif", Georgia, serif;
+  font-size: 15px;
+  line-height: 1.5;
+  border-radius: 4px;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08), 0 8px 28px rgba(15, 23, 42, 0.12);
+  padding: 18px 16px 26px;
+  max-width: 794px; /* largeur d'une page A4 à l'écran */
+  margin: 0 auto;
+}
+@media (min-width: 640px) {
+  .kp-sheet { padding: 34px 40px 40px; font-size: 16px; }
+}
+.kp-sheet * { border-color: #111111; }
+
+/* ---------------------------------------------------------------- en-tête */
+.kp-head {
+  display: grid;
+  grid-template-columns: 72px 1fr 96px;
+  border: 1.5px solid #111;
+}
+@media (min-width: 640px) {
+  .kp-head { grid-template-columns: 110px 1fr 150px; }
+}
+.kp-head > div { padding: 8px 6px; }
+.kp-head > div + div { border-left: 1.5px solid #111; }
+.kp-logo { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; }
+.kp-logo img { width: 52px; height: 52px; }
+@media (min-width: 640px) { .kp-logo img { width: 74px; height: 74px; } }
+.kp-logo span { font-size: 11px; font-weight: 700; letter-spacing: 0.18em; }
+.kp-center { text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; }
+.kp-motto { margin: 0; font-size: 11px; font-style: italic; }
+.kp-kind { margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+.kp-epreuve { margin: 2px 0 0; font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+.kp-matiere {
+  margin-top: 2px;
+  border: 2px solid #111;
+  padding: 4px 10px;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  overflow-wrap: normal;
+  word-break: keep-all;
+  hyphens: manual;
+  max-width: 100%;
+}
+/* nom long (« Mathématiques », « Histoire-Géographie ») : plus petit sur téléphone, jamais coupé au milieu d'un mot */
+.kp-matiere.kp-long { font-size: 12px; letter-spacing: 0.03em; padding: 4px 6px; }
+.kp-matiere.kp-xlong { font-size: 11px; letter-spacing: 0.02em; padding: 4px 5px; }
+@media (min-width: 640px) {
+  .kp-motto { font-size: 13px; }
+  .kp-kind { font-size: 15px; }
+  .kp-epreuve { font-size: 12px; }
+  .kp-matiere, .kp-matiere.kp-long { font-size: 22px; padding: 6px 18px; letter-spacing: 0.16em; }
+  .kp-matiere.kp-xlong { font-size: 17px; padding: 6px 12px; letter-spacing: 0.08em; }
+}
+.kp-meta { display: flex; flex-direction: column; justify-content: center; gap: 4px; font-size: 12px; }
+.kp-meta p { margin: 0; }
+.kp-meta b { display: block; font-size: 14px; }
+@media (min-width: 640px) {
+  .kp-meta { font-size: 13px; padding-left: 12px !important; }
+  .kp-meta b { display: inline; font-size: 15px; }
+}
+
+/* ---------------------------------------------------------------- élève, consignes */
+.kp-student {
+  margin-top: 10px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2px 16px;
+  font-size: 14px;
+}
+@media (min-width: 640px) { .kp-student { grid-template-columns: 1fr auto; } }
+.kp-student p { margin: 0; }
+.kp-dots { border-bottom: 1px dotted #111; padding: 0 4px; font-weight: 700; }
+.kp-rules {
+  margin-top: 12px;
+  border: 1px solid #111;
+  padding: 8px 12px;
+  font-size: 13px;
+  font-style: italic;
+  text-align: center;
+}
+.kp-rules p { margin: 0; }
+.kp-rules p + p { margin-top: 2px; }
+.kp-chapters { margin: 10px 0 0; font-size: 13px; }
+
+/* ---------------------------------------------------------------- exercices */
+.kp-ex { margin-top: 22px; }
+.kp-ex-title {
+  margin: 0 0 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  font-size: 16px;
+  font-weight: 700;
+}
+.kp-ex-title > span:first-child { text-decoration: underline; text-underline-offset: 3px; text-transform: uppercase; }
+.kp-ex-title .kp-pts { font-weight: 700; white-space: nowrap; }
+.kp-ex p { margin: 0; }
+.kp-block + .kp-block { margin-top: 8px; }
+.kp-consigne { font-weight: 700; }
+.kp-context { text-align: justify; }
+.kp-donnees { font-style: italic; }
+.kp-donnees b { font-style: normal; }
+
+.kp-q { display: grid; grid-template-columns: auto 1fr auto; gap: 0 8px; margin-top: 6px; }
+.kp-q.kp-sub { padding-left: 1.3em; }
+.kp-q-num { font-weight: 700; white-space: nowrap; }
+.kp-q-pts { font-size: 13px; font-weight: 700; white-space: nowrap; padding-left: 6px; }
+
+/* tableaux : traits noirs, comme sur la feuille */
+.kp-table-wrap { overflow-x: auto; }
+.kp-table { border-collapse: collapse; width: 100%; font-size: 14px; }
+.kp-table th, .kp-table td { border: 1px solid #111; padding: 4px 6px; vertical-align: top; }
+.kp-table th { font-weight: 700; text-align: center; }
+.kp-table td.kp-c { text-align: center; }
+
+/* document numéroté : cadre simple, légende en gras */
+.kp-doc { border: 1px solid #111; padding: 8px 10px; }
+.kp-doc-cap { font-weight: 700; margin-bottom: 4px; }
+.kp-doc-cap i { font-weight: 400; }
+/* le graphique dessiné par KONAN reste lisible sur la feuille blanche, même en mode sombre */
+.kp-sheet .katex, .kp-sheet .katex * { color: #111111 !important; }
+.kp-sheet svg text { fill: #222 !important; }
+.kp-sheet svg line { stroke: #555 !important; }
+.kp-sheet figure p, .kp-sheet figure span { color: #222 !important; }
+
+/* texte à lignes numérotées (Français, Histoire-Géo) */
+.kp-lines { border-left: 1px solid #111; padding-left: 8px; }
+.kp-line { display: grid; grid-template-columns: 22px 1fr; gap: 6px; }
+.kp-line-n { font-size: 11px; text-align: right; padding-top: 3px; }
+
+.kp-end { margin-top: 26px; text-align: center; font-weight: 700; letter-spacing: 0.2em; font-size: 13px; }
+
+.kp-hidden { margin-top: 18px; border: 1px dashed #111; padding: 22px 14px; text-align: center; }
+.kp-hidden p { margin: 0; }
+.kp-hidden p + p { margin-top: 6px; font-size: 14px; }
+
+/* ---------------------------------------------------------------- protection du sujet
+   Pas de sélection, pas de menu « Copier » à l'appui long, pas d'impression ; floutée quand l'élève part. */
+.kp-wrap { position: relative; }
+.kp-protected {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  background-repeat: repeat;
+}
+.kp-protected img { pointer-events: none; -webkit-user-drag: none; }
+.kp-sheet.kp-away > * { filter: blur(9px); }
+.kp-away-msg {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 24px;
+  border: 0;
+  background: rgba(15, 23, 42, 0.55);
+  color: #ffffff;
+  text-align: center;
+  font: 600 15px/1.4 ui-sans-serif, system-ui, sans-serif;
+  cursor: pointer;
+}
+.kp-away-msg b { font-size: 19px; font-weight: 900; }
+.kp-away-msg span { max-width: 320px; }
+.kp-print-msg { display: none; }
+@media print {
+  .kp-sheet, .kp-timer, .kp-away-msg { display: none !important; }
+  .kp-print-msg { display: block !important; font: 700 18px/1.4 sans-serif; text-align: center; margin-top: 40px; }
+}
+
+/* ---------------------------------------------------------------- chrono en pastille (reste en haut de l'écran) */
+.kp-timer {
+  position: fixed;
+  top: calc(env(safe-area-inset-top, 0px) + 10px);
+  right: 12px;
+  z-index: 60;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: #0f172a;
+  color: #ffffff;
+  font: 800 14px/1 ui-sans-serif, system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.28);
+  cursor: pointer;
+  border: 0;
+}
+.dark .kp-timer { background: #2563eb; }
+/* dans la barre du haut de l'épreuve : à sa place, la feuille défile dessous sans être cachée */
+.kp-timer.kp-inline { position: static; box-shadow: none; }
+/* barre fixe (pas « sticky » : #root a overflow-x: hidden, qui l'empêcherait de rester en haut) */
+.kp-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 40;
+  padding: calc(env(safe-area-inset-top, 0px) + 8px) 12px 8px;
+  background: rgba(241, 245, 249, 0.92);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+.dark .kp-bar { background: rgba(2, 6, 23, 0.88); }
+.kp-bar-in { max-width: 48rem; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.kp-bar-space { height: calc(env(safe-area-inset-top, 0px) + 58px); }
+.kp-timer.kp-warn { background: #b45309; }
+.kp-timer.kp-over { background: #be123c; }
+.kp-timer small { font-weight: 700; font-size: 11px; opacity: 0.8; }

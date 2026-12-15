@@ -168,6 +168,8 @@ import { addQuestLesson, GOLD_EVENT } from './lib/questTime';
 import { rememberLastSubject, rememberLastVolet } from './features/v2/useSubjectCards';
 import type { StemSubjectId, StemSubCategory, CurriculumGradeLevel } from './lib/curriculum/types';
 import { EXAM_PREP_DURATIONS, formatExactDurationFrench, isTerminaleExamGrade } from './lib/exam/examPrepRules';
+// Petit module (pas le sujet entier) : la pastille du chrono d'une épreuve en cours, visible partout
+import { RunningExamPill } from './features/exam/runningExam';
 import { daysUntil, homeworkTitle, markMockDone, mockSessionId, requestOpenHomework, type HomeworkItem, type MockMode } from './lib/homework';
 import { localYmd as localYmdOf } from './lib/curriculum/reviewMemory';
 import { setWorkRhythm } from './lib/studyChrono';
@@ -231,6 +233,8 @@ export function App() {
     gradeLevel: CurriculumGradeLevel;
     /** Devoir blanc lancé depuis la page d'un devoir : on y revient après. */
     homework?: { subjectKey: string; id: string };
+    /** Type du devoir (EDT) : interro 1 h, devoir 2 h, examen 4 h. */
+    kind?: 'devoir' | 'interro' | 'examen';
   } | null>(null);
   const [isPresetModalOpen, setIsPresetModalOpen] = useState(false);
   const [isSettingsOpen, setIsSettingsOpen] = useState(false);
@@ -2813,7 +2817,7 @@ export function App() {
     const isPaidPlan = effectivePlanTier === 'pro' || effectivePlanTier === 'plus';
     if (!isPaidPlan && !(isTerminaleExamGrade(grade) && mode === 'qcm30')) {
       showToast(mode === 'sujet2h'
-        ? 'Le sujet complet de 2 h, corrigé par KONAN, fait partie de KONAN Pro.'
+        ? 'Le sujet complet, chronométré et corrigé par KONAN, fait partie de KONAN Pro.'
         : 'Le devoir blanc fait partie de KONAN Pro.', 5500);
       setIsPlansOpen(true);
       return;
@@ -2845,6 +2849,7 @@ export function App() {
       stemSubjectId: card.subjectId,
       gradeLevel: grade,
       homework: { subjectKey: card.key, id: hw.id },
+      kind: hw.kind,
     });
     setActiveView('exam');
     soundFX.playCheckmarkPop();
@@ -3537,6 +3542,10 @@ export function App() {
               subjectName={activeExamSession.subjectName}
               stemSubjectId={activeExamSession.stemSubjectId}
               gradeLevel={activeExamSession.gradeLevel}
+              kind={activeExamSession.kind}
+              studentName={effectiveStudentName}
+              // La pastille du chrono rouvre ce sujet depuis n'importe quelle page
+              resumePayload={activeExamSession}
               onExit={() => {
                 if (finishHomeworkMock(activeExamSession, false)) return;
                 setActiveExamSession(null);
@@ -3657,6 +3666,15 @@ export function App() {
           suppressed={Boolean(activeTutorSession && !activeTutorSession.focusPointId && ['pomodoro', 'time_blocking', 'deep_work'].includes(String(activeTutorSession.pacingMethod || '')))}
           // Pause obligatoire du rythme : elle attend la fin de la mini-leçon en cours
           inLesson={activeView === 'tutor' && Boolean(activeTutorSession)}
+        />
+      )}
+      {/* Sujet chronométré en cours : la pastille du chrono reste en haut de l'écran et rouvre le sujet */}
+      {(state.userAccount?.isLoggedIn || state.isDemoMode) && activeView !== 'exam' && (
+        <RunningExamPill
+          onOpen={(exam) => {
+            setActiveExamSession(exam.payload as NonNullable<typeof activeExamSession>);
+            setActiveView('exam');
+          }}
         />
       )}
       {(state.userAccount?.isLoggedIn || state.isDemoMode) && (

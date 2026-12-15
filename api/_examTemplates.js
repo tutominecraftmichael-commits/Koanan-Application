@@ -745,6 +745,73 @@ export function canonicalExamGrade(gradeId) {
   return g;
 }
 
+// ---------------------------------------------------------------------------
+// TYPE D'ÉPREUVE ET NIVEAU (fondateur 2026-12-15) : « les sujets ne sont pas complets, ce sont des petites
+// questions, pas type examen ». Interro 1 h, devoir 2 h, examen 4 h ; toujours de difficulté moyenne à difficile.
+// ---------------------------------------------------------------------------
+export const EXAM_KINDS = {
+  interro: { duree: '1 h', label: 'interrogation écrite', titre: 'Interrogation' },
+  devoir: { duree: '2 h', label: 'devoir surveillé', titre: 'Devoir' },
+  examen: { duree: '4 h', label: 'examen blanc, type examen de fin d’année ou de semestre', titre: 'Examen blanc' },
+};
+
+/** Règles de niveau et de longueur, pour tous les sujets (lycée, BTS, LMD). */
+export function levelRules(kind) {
+  const k = EXAM_KINDS[kind] ? kind : 'devoir';
+  return [
+    'NIVEAU : difficulté MOYENNE À DIFFICILE, jamais facile. C’est un sujet pour se préparer au vrai examen : questions qui demandent de réfléchir, d’enchaîner plusieurs étapes et de justifier, comme dans les meilleurs sujets officiels. Aucune question de simple récitation hors des tests objectifs.',
+    'UN VRAI SUJET, PAS UN QUIZ : chaque exercice hors tests objectifs est construit et progressif, avec 5 à 10 questions enchaînées (1., 2.a., 2.b., 3., …) : chaque résultat sert à la question suivante, jusqu’à une conclusion (démontrer, déduire, interpréter, conclure). La dernière question d’un exercice est la plus exigeante.',
+    'Les tests objectifs (QCM, Vrai/Faux) restent exigeants : propositions proches les unes des autres, pièges classiques, petits calculs ou raisonnements à faire avant de répondre.',
+    'Un problème long peut avoir des parties : ajoute alors dans « questions » une entrée {"numero":"Partie B","texte":"introduction de la partie (nouvelle fonction, nouvelles données…)","points":0} avant ses questions, et recommence la numérotation à 1. dans chaque partie. Dans « corrige », une question d’une partie s’écrit avec la lettre de la partie : "A.1", "B.2.a".',
+    k === 'interro'
+      ? 'DURÉE 1 h : moins d’exercices qu’un devoir, mais aussi exigeants ; tout doit pouvoir être traité en 1 heure par un bon élève.'
+      : k === 'examen'
+        ? 'DURÉE 4 h (examen blanc) : sujet LONG et COMPLET, comme un sujet de BAC ou d’examen de fin de semestre : les exercices longs sont des problèmes en deux parties (Partie A, Partie B) de 8 à 15 questions, avec des données riches ; il faut vraiment 4 heures à un bon élève.'
+        : 'DURÉE 2 h : sujet complet de devoir surveillé ; il faut vraiment 2 heures à un bon élève.',
+  ];
+}
+
+/** Répartit `total` selon les poids, au pas de `step`, la dernière part absorbe l'arrondi. */
+function rescale(weights, total, step) {
+  const sum = weights.reduce((s, w) => s + w, 0) || 1;
+  const out = weights.map((w) => Math.round((w / sum) * total / step) * step);
+  out[out.length - 1] = Math.round((total - out.slice(0, -1).reduce((s, v) => s + v, 0)) / step) * step;
+  return out;
+}
+
+/**
+ * Modèle adapté au type d'épreuve :
+ * - devoir : le modèle officiel tel quel (2 h) ;
+ * - examen : même structure et même barème, durée 4 h (exercices plus longs, voir levelRules) ;
+ * - interro : 1 h, le premier exercice (tests objectifs) et le dernier (situation, problème ou sujet au choix),
+ *   renumérotés et ramenés à 20 points (la grille d'une situation complexe suit la même échelle).
+ */
+export function templateForKind(template, kind) {
+  if (!template) return template;
+  const k = EXAM_KINDS[kind] ? kind : 'devoir';
+  const base = { ...template, duree: EXAM_KINDS[k].duree, kind: k };
+  if (k !== 'interro' || template.exercices.length < 3) return base;
+  const kept = [template.exercices[0], template.exercices[template.exercices.length - 1]];
+  const points = rescale(kept.map((e) => e.points), 20, 1); // points entiers : 6 + 14, 12 + 8…
+  const exercices = kept.map((e, i) => {
+    const grille = e.grille
+      ? (() => {
+          const g = rescale(e.grille.map((c) => c.points), points[i], 0.25);
+          return e.grille.map((c, j) => ({ ...c, points: g[j] }));
+        })()
+      : undefined;
+    return {
+      ...e,
+      numero: i + 1,
+      points: points[i],
+      // « Porte sur d'autres leçons que les exercices 3, 4 et 5 » n'a plus de sens avec deux exercices
+      consignes: `${String(e.consignes || '').replace(/\s*Porte sur d['’]autres leçons[^.]*\./g, '')}${points[i] !== e.points ? ` (Dans cette interrogation, l’exercice vaut ${String(points[i]).replace('.', ',')} points : ajuste le nombre d’items, de questions et les points de chacun pour faire exactement ce total.)` : ''}`,
+      ...(grille ? { grille } : {}),
+    };
+  });
+  return { ...base, exercices, source: `${template.source} — version interrogation d’1 h (2 exercices ramenés à 20 points)` };
+}
+
 export function getExamTemplate(subjectKey, gradeId0) {
   const gradeId = canonicalExamGrade(gradeId0);
   if ((gradeId === 'lmd_entd_l1' || gradeId === 'lmd_srit_l1' || String(gradeId || '').startsWith('lmd_') || String(subjectKey || '').startsWith('lmd_')) && LMD_ENTD_L1_TEMPLATES[subjectKey]) {

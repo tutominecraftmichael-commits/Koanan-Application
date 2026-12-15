@@ -231,21 +231,28 @@ export async function askGeminiJson(apiKey, parts, clean, temperature = 0.4, pri
 // retard calculé à la correction. Collection exam_timers/{uid}_{sessionId}, écrite par le serveur seulement.
 // ---------------------------------------------------------------------------
 export const EXAM_DURATION_MS = 2 * 60 * 60 * 1000;
-/** Marge pour photographier et envoyer la copie après les 2 h. */
+/**
+ * Durée selon le type d'épreuve (fondateur 2026-12-15) : interro 1 h, devoir 2 h, examen 4 h.
+ * Fixée par le serveur à partir du type, jamais un nombre envoyé par le téléphone.
+ */
+export const EXAM_KIND_DURATION_MS = { interro: 60 * 60 * 1000, devoir: EXAM_DURATION_MS, examen: 4 * 60 * 60 * 1000 };
+export const examKind = (raw) => (raw === 'interro' || raw === 'examen' ? raw : 'devoir');
+/** Marge pour photographier et envoyer la copie après la fin de l'épreuve. */
 export const EXAM_GRACE_MS = 15 * 60 * 1000;
 
 const timerRef = (db, uid, sessionId) => db.collection('exam_timers').doc(`${uid}_${String(sessionId).replace(/[^\w-]/g, '').slice(0, 80)}`);
 
 /** Démarre le chrono (ou renvoie celui déjà lancé : relancer ne remet jamais le compteur à zéro). */
-export async function startExamTimer(db, uid, sessionId, nowMs) {
+export async function startExamTimer(db, uid, sessionId, nowMs, kind = 'devoir') {
   if (!sessionId) throw Object.assign(new Error('NO_SESSION'), { code: 400 });
   const ref = timerRef(db, uid, sessionId);
+  const durationMs = EXAM_KIND_DURATION_MS[examKind(kind)];
   return db.runTransaction(async (tx) => {
     const snap = await tx.get(ref);
     if (snap.exists && Number(snap.get('startedAt')) > 0) {
       return { startedAt: Number(snap.get('startedAt')), endsAt: Number(snap.get('endsAt')) };
     }
-    const timer = { uid, sessionId, startedAt: nowMs, endsAt: nowMs + EXAM_DURATION_MS, sent: [] };
+    const timer = { uid, sessionId, startedAt: nowMs, endsAt: nowMs + durationMs, sent: [] };
     tx.set(ref, timer);
     return { startedAt: timer.startedAt, endsAt: timer.endsAt };
   });
@@ -266,12 +273,13 @@ export async function examTiming(db, uid, sessionId, nowMs) {
     submittedAt = nowMs;
     try { await ref.update({ firstSubmitAt: nowMs }); } catch { /* sans gravité */ }
   }
-  return timingFrom(Number(snap.get('startedAt')), submittedAt);
+  return timingFrom(Number(snap.get('startedAt')), submittedAt, Number(snap.get('endsAt')) || 0);
 }
 
-export function timingFrom(startedAt, nowMs) {
+/** endsAtMs : fin notée au départ (selon le type d'épreuve) ; à défaut, 2 h après le début (anciens chronos). */
+export function timingFrom(startedAt, nowMs, endsAtMs = 0) {
   if (!(startedAt > 0)) return null;
-  const endsAt = startedAt + EXAM_DURATION_MS;
+  const endsAt = endsAtMs > startedAt ? endsAtMs : startedAt + EXAM_DURATION_MS;
   const overMs = nowMs - endsAt;
   return {
     startedAt,
