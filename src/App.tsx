@@ -88,6 +88,9 @@ import {
 import type { AvatarConfig } from './lib/avatar/avatarCatalog';
 import type { EditorTab } from './features/avatar/AvatarEditorModal';
 import { ProfilePage, PublicProfileSheet } from './features/profile/ProfilePage';
+import { ParentLinkCard } from './features/parent-positivity/ParentLinkCard';
+import { ParentRuntime } from './features/parent-positivity/ParentRuntime';
+import { PARENT_OPEN_EVENT } from './features/parent-positivity/parentStore';
 import { fetchStudyGoal, fetchSubscription, saveStudyGoal as saveStudyGoalApi, setAdminTier, subscriptionErrorText, type PaidTier, type StudyGoal, type SubscriptionInfo } from './services/subscriptionApi';
 import { studyGoalInfo } from './lib/studyGoals';
 import { enterSessionFullscreen, exitSessionFullscreen, isFullscreenSupported, isInFullscreen } from './lib/fullscreen';
@@ -250,6 +253,15 @@ export function App() {
   const [isPrivacyModalOpen, setIsPrivacyModalOpen] = useState(false);
   // Page Profil (2026-11-17, comme Duolingo) et fiche d'un élève (ligue, amis)
   const [profileScreen, setProfileScreen] = useState<null | 'menu' | 'friends' | 'privacy'>(null);
+  // « La Positivité » (étape 3) : après un check-in difficile, « Inviter mes parents » ouvre le Profil sur la carte
+  useEffect(() => {
+    const open = () => {
+      setProfileScreen('menu');
+      window.setTimeout(() => document.getElementById('parent-positivity-card')?.scrollIntoView({ behavior: 'smooth', block: 'center' }), 350);
+    };
+    window.addEventListener(PARENT_OPEN_EVENT, open);
+    return () => window.removeEventListener(PARENT_OPEN_EVENT, open);
+  }, []);
   const [playerCardId, setPlayerCardId] = useState<string | null>(null);
   const [pendingAuth, setPendingAuth] = useState<{
     profile: UserAccount;
@@ -3777,7 +3789,15 @@ export function App() {
           onOpenLeague={gradeIsInLeague ? () => { setProfileScreen(null); setActiveView('league'); } : undefined}
           onOpenStats={() => { setProfileScreen(null); setActiveView('analytics'); }}
           onOpenSubjectSettings={() => { setProfileScreen(null); setActiveView('subjects'); }}
+          parentCard={state.userAccount?.isLoggedIn && !state.isDemoMode && state.userAccount.googleId ? (
+            <ParentLinkCard uid={state.userAccount.googleId} studentName={effectiveStudentName} showTest={isAdminAccount || import.meta.env.DEV} />
+          ) : undefined}
         />
+      )}
+
+      {/* « La Positivité » (étape 3) : encouragements des parents (bandeau 4 s, cloche) */}
+      {state.userAccount?.isLoggedIn && !state.isDemoMode && state.userAccount.googleId && (
+        <ParentRuntime uid={state.userAccount.googleId} />
       )}
 
       {/* Éditeur de personnage animé & Boutique de skins (Pièces d'or) */}

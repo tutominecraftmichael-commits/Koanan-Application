@@ -5,6 +5,7 @@ import { HOMEWORK_EVENT, listHomework } from '../../lib/homework';
 import { localYmd } from '../../lib/curriculum/reviewMemory';
 import { KonanMascot } from '../../components/common/KonanMascot';
 import { checkCommunityText, communityErrorMessage } from '../../../api/_communityRules.js';
+import { PARENT_OPEN_EVENT, readCachedConfig } from '../parent-positivity/parentStore';
 import {
   dayLoad, dismissCheckIn, readCheckInHistory, saveCheckIn, shouldTriggerDailyCheckIn,
   type CheckInMood, type CheckInVisibility, type DayLoad,
@@ -63,6 +64,7 @@ export const DailyCheckIn: React.FC<Props> = ({ userId, classSlots, classLabel, 
   const [visibility, setVisibility] = useState<CheckInVisibility>('private');
   const [reassure, setReassure] = useState<string | null>(null);
   const [error, setError] = useState('');
+  const [inviteParents, setInviteParents] = useState(false);
   const timers = useRef<number[]>([]);
 
   // Vérifie à l'ouverture de l'accueil, au retour dans l'appli, à chaque devoir noté et toutes les minutes
@@ -105,6 +107,7 @@ export const DailyCheckIn: React.FC<Props> = ({ userId, classSlots, classLabel, 
       setVisibility('private');
       setReassure(null);
       setError('');
+      setInviteParents(false);
     }, 250));
   }, []);
 
@@ -126,8 +129,13 @@ export const DailyCheckIn: React.FC<Props> = ({ userId, classSlots, classLabel, 
       void import('../community/communityApi').then((m) => m.shareCheckIn(userId, entry, classLabel)).catch(() => {});
     }
     if (mood === 'tired' || mood === 'hard') {
+      // « La Positivité » (étape 3) : si l'élève l'a choisi, ses parents voient « journée intense » (jamais le texte)
+      void import('../parent-positivity/parentStore').then((m) => m.syncParentEfforts(userId, { energyAlert: true })).catch(() => {});
       setReassure(REASSURE[mood]);
-      timers.current.push(window.setTimeout(close, 2000));
+      // Pas encore de lien parents : un accès discret pour les inviter (un peu plus de temps pour le lire)
+      const offerParents = !readCachedConfig(userId);
+      setInviteParents(offerParents);
+      timers.current.push(window.setTimeout(close, offerParents ? 5000 : 2000));
     } else {
       close();
     }
@@ -162,6 +170,15 @@ export const DailyCheckIn: React.FC<Props> = ({ userId, classSlots, classLabel, 
           <div className="flex flex-col items-center py-4 text-center" aria-live="polite">
             <KonanMascot pose="encourage" size={92} />
             <p className="mt-3 max-w-xs text-[15px] font-semibold leading-snug text-slate-800 dark:text-slate-100">{reassure}</p>
+            {inviteParents && (
+              <button
+                type="button"
+                onClick={() => { close(); window.dispatchEvent(new Event(PARENT_OPEN_EVENT)); }}
+                className="mt-3 rounded-full border border-amber-200 bg-amber-50 px-3.5 py-1.5 text-[13px] font-semibold text-amber-800 dark:border-amber-400/30 dark:bg-amber-400/10 dark:text-amber-200 cursor-pointer"
+              >
+                💛 Inviter mes parents à m'encourager
+              </button>
+            )}
           </div>
         ) : !mood ? (
           // Écran 1 : l'humeur en un geste
