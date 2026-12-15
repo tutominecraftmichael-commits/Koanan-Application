@@ -140,6 +140,7 @@ const SubscriptionView = lazyView(() => import('./features/pro/SubscriptionView'
 const TutorChat = lazyView(() => import('./features/tutor/TutorChat').then((m) => m.TutorChat));
 const PlansSheet = lazyView(() => import('./features/pro/PlansSheet').then((m) => m.PlansSheet));
 const GoalPlanView = lazyView(() => import('./features/plus/GoalPlanView').then((m) => m.GoalPlanView));
+const CommunityView = lazyView(() => import('./features/community/CommunityView').then((m) => m.CommunityView));
 const HomeworkPhotoView = lazyView(() => import('./features/plus/HomeworkPhotoView').then((m) => m.HomeworkPhotoView));
 const StudyGoalSheet = lazyView(() => import('./features/plus/StudyGoalSheet').then((m) => m.StudyGoalSheet));
 const AuthPage = lazyView(loadAuthPage);
@@ -3265,6 +3266,15 @@ export function App() {
             subjects={state.subjects}
             classSlots={state.classSlots}
             onToast={(m) => showToast(m, 4000)}
+          />
+        )}
+
+        {/* Communauté d'entraide (étape 2, 2026-12-15) : questions de cours partagées et check-ins */}
+        {activeView === 'community' && (state.userAccount?.isLoggedIn || state.isDemoMode) && (
+          <CommunityView
+            userId={state.userAccount?.googleId || 'local_student'}
+            isLoggedIn={Boolean(state.userAccount?.isLoggedIn) && !state.isDemoMode}
+            classLabel={effectiveClassLabel}
           />
         )}
 

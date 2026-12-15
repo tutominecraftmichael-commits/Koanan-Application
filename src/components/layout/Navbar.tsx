@@ -1,8 +1,8 @@
 import React, { useState, useRef, useEffect, Suspense } from 'react';
 import { createPortal } from 'react-dom';
-import { 
+import {
   Clock,
-  ShieldCheck, 
+  ShieldCheck,
   GraduationCap,
   Bell,
   Crown,
@@ -24,14 +24,17 @@ import { formatNotificationTime } from '../../lib/utils';
 import { soundFX } from '../../lib/audioEffects';
 import { verifyAdminPassword, adminLoginErrorMessage } from '../../lib/adminAuth';
 import { AdminGoogleLoginButton } from '../common/AdminGoogleLoginButton';
-import { 
+import {
   AnimatedDashboardIcon,
   AnimatedSubjectsIcon,
   AnimatedScheduleIcon,
 } from '../common/AnimatedNavIcons';
-import { BarChart3, BookOpen, CalendarDays, Home, Infinity as InfinityIcon, MoreHorizontal, Settings2, Store, UserRound, Zap } from 'lucide-react';
+import { BarChart3, BookOpen, CalendarDays, Home, Infinity as InfinityIcon, MoreHorizontal, Settings2, Store, UserRound, Users, Zap } from 'lucide-react';
 import { CandleIcon } from '../../features/v2/CandleIcon';
 import { CANDLE_EVENT, getCandleSnapshot, type CandleSnapshot } from '../../lib/candle';
+
+/** Onglet Entraide (communauté, étape 2, 2026-12-15) dans la barre du haut (ordinateur) */
+const CommunityTabIcon: React.FC<{ isActive?: boolean; className?: string }> = ({ className }) => <Users className={className} />;
 
 export interface OwnerNotificationItem {
   id: string;
@@ -61,11 +64,10 @@ const PaymentNoticeItem: React.FC<{ notice: PaymentNotice; onOpen?: () => void }
     <button
       type="button"
       onClick={onOpen}
-      className={`w-full p-3 rounded-xl border flex items-start gap-2.5 shadow-sm text-left transition-all ${
-        ok
+      className={`w-full p-3 rounded-xl border flex items-start gap-2.5 shadow-sm text-left transition-all ${ok
           ? 'bg-emerald-50/80 border-emerald-200 dark:bg-emerald-950/40 dark:border-emerald-500/30'
           : 'bg-rose-50/80 border-rose-200 dark:bg-rose-950/40 dark:border-rose-500/30'
-      }`}
+        }`}
     >
       <span className={`p-1.5 rounded-lg shrink-0 mt-0.5 ${ok ? 'bg-emerald-100 dark:bg-emerald-500/20' : 'bg-rose-100 dark:bg-rose-500/20'}`}>
         {ok ? <CheckCircle2 className="w-4 h-4 text-emerald-600 dark:text-emerald-400" /> : <XCircle className="w-4 h-4 text-rose-600 dark:text-rose-400" />}
@@ -410,12 +412,12 @@ export const Navbar: React.FC<NavbarProps> = ({
     const raw = (ownerNotifications && ownerNotifications.length > 0)
       ? ownerNotifications
       : (acceptedNotifications || []).map(a => ({
-          id: a.id,
-          type: 'accepted' as const,
-          name: a.name,
-          konanId: a.konanId,
-          timestamp: a.timestamp,
-        }));
+        id: a.id,
+        type: 'accepted' as const,
+        name: a.name,
+        konanId: a.konanId,
+        timestamp: a.timestamp,
+      }));
 
     const now = Date.now();
     const TTL_24H = 24 * 60 * 60 * 1000;
@@ -551,6 +553,7 @@ export const Navbar: React.FC<NavbarProps> = ({
     { id: 'dashboard' as ActiveAppView, label: lang === 'fr' ? 'Accueil' : 'Home', component: AnimatedDashboardIcon, icon: AnimatedDashboardIcon },
     { id: 'matieres' as ActiveAppView, label: lang === 'fr' ? 'Matières' : 'Subjects', component: AnimatedSubjectsIcon, icon: AnimatedSubjectsIcon },
     { id: 'league' as ActiveAppView, label: 'Ligue', component: LeagueTabIcon, icon: LeagueTabIcon },
+    { id: 'community' as ActiveAppView, label: 'Entraide', component: CommunityTabIcon, icon: CommunityTabIcon },
     { id: 'schedule' as ActiveAppView, label: t('navSchedule', lang), component: AnimatedScheduleIcon, icon: AnimatedScheduleIcon },
   ];
 
@@ -558,6 +561,8 @@ export const Navbar: React.FC<NavbarProps> = ({
   const mobileItems: Array<{ id: ActiveAppView; label: string; icon: React.ComponentType<{ className?: string; strokeWidth?: number }> }> = [
     { id: 'dashboard', label: 'Accueil', icon: Home },
     { id: 'matieres', label: 'Matières', icon: BookOpen },
+    // « Communauté » ne tient pas dans un onglet sur un téléphone de 360 px : « Entraide » (titre « Entraide & Réussite »)
+    { id: 'community', label: 'Entraide', icon: Users },
     { id: 'schedule', label: 'EDT', icon: CalendarDays },
   ];
   const moreViews: ActiveAppView[] = ['analytics', 'subjects'];
@@ -590,349 +595,177 @@ export const Navbar: React.FC<NavbarProps> = ({
 
   return (
     <>
-      <header className={`sticky top-0 z-40 w-full transition-all pt-safe ${
-      activeView === 'landing' 
-        ? 'bg-[#F9FAFB]/90 dark:bg-[#0A0E1A]/85 backdrop-blur-xl lg:border-b lg:border-slate-200/80 lg:dark:border-white/[0.08]' 
-        : 'lg:border-b lg:border-slate-200/80 lg:dark:border-slate-800/80 bg-[#F3F8FF]/80 dark:bg-[#08112A]/80 backdrop-blur-xl'
-    }`}>
-      <div className="max-w-7xl mx-auto px-2.5 sm:px-6 lg:px-8">
-        
-        {/* Main Navbar Top Row */}
-        <div className="flex items-center justify-between h-14 sm:h-[68px] gap-1.5 sm:gap-4">
-          
-          {/* KONAN sérieux (fondateur, 2026-12-12) : sur téléphone, plus d'avatar ni de sac à dos en haut ;
+      <header className={`sticky top-0 z-40 w-full transition-all pt-safe ${activeView === 'landing'
+          ? 'bg-[#F9FAFB]/90 dark:bg-[#0A0E1A]/85 backdrop-blur-xl lg:border-b lg:border-slate-200/80 lg:dark:border-white/[0.08]'
+          : 'lg:border-b lg:border-slate-200/80 lg:dark:border-slate-800/80 bg-[#F3F8FF]/80 dark:bg-[#08112A]/80 backdrop-blur-xl'
+        }`}>
+        <div className="max-w-7xl mx-auto px-2.5 sm:px-6 lg:px-8">
+
+          {/* Main Navbar Top Row */}
+          <div className="flex items-center justify-between h-14 sm:h-[68px] gap-1.5 sm:gap-4">
+
+            {/* KONAN sérieux (fondateur, 2026-12-12) : sur téléphone, plus d'avatar ni de sac à dos en haut ;
               le profil et les matières sont dans la barre du bas. Le logo reste visible. */}
-          <div className="flex items-center shrink-0 min-w-0">
-            <button
-              onClick={() => onNavigate(isAppView && (userAccount?.isLoggedIn || isDemoMode) ? 'dashboard' : 'landing')}
-              className="flex items-center gap-2 sm:gap-3 group text-left cursor-pointer focus:outline-none shrink-0"
-              title="Retour à l'accueil KONAN"
-            >
-              {activeView === 'landing' ? (
-                <div className="w-9 h-9 sm:w-10 sm:h-10 flex items-center justify-center shrink-0 drop-shadow-[0_0_15px_rgba(56,189,248,0.45)] group-hover:scale-105 transition-transform duration-300">
-                  <KonanCube size={38} showStars={false} glow={true} />
-                </div>
-              ) : (
-                <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-full p-[1.5px] bg-gradient-to-tr from-sky-400 via-blue-500 to-sky-400 shadow-md shadow-sky-500/25 group-hover:scale-105 transition-transform duration-200 shrink-0 flex items-center justify-center overflow-hidden">
-                  <img
-                    src="/konan-logo.png"
-                    alt="Logo Officiel KONAN"
-                    className="w-full h-full object-contain rounded-full bg-[#091427]"
-                  />
-                </div>
-              )}
-              <div className="min-w-0">
-                <div className="flex items-center gap-1.5">
-                  <span className="font-display font-black text-[17px] sm:text-xl tracking-[0.04em] text-slate-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-300 transition-colors">
-                    KONAN
-                  </span>
-                  <Badge variant="cyan" size="sm" className="hidden sm:inline-flex text-[10px] px-1.5 py-0">v1.0</Badge>
-                </div>
-                <p className="text-[10px] sm:text-[11px] text-slate-500 dark:text-slate-400 hidden md:block truncate">Compagnon Académique</p>
-              </div>
-            </button>
-          </div>
-
-          {/* Desktop Navigation Links - Centered, shrink-0, perfectly spaced */}
-          {activeView !== 'landing' && activeView !== 'auth' && activeView !== 'pro-wizard' && (
-            <nav className="hidden lg:flex items-center gap-1 xl:gap-1.5 bg-slate-100 dark:bg-slate-900/90 p-1 rounded-xl border border-slate-200 dark:border-slate-800/80 shrink-0 mx-2 shadow-xs">
-              {navItems.map((item) => {
-                const IconComponent = item.component;
-                const isActive = activeView === item.id;
-                return (
-                  <button
-                    key={item.id}
-                    onClick={() => {
-                      soundFX.playCheckmarkPop();
-                      if (!userAccount?.isLoggedIn && !isDemoMode) {
-                        onNavigate('auth');
-                      } else {
-                        onNavigate(item.id);
-                      }
-                    }}
-                    className={`group flex items-center gap-1.5 px-2.5 xl:px-3 py-1.5 rounded-lg text-xs font-semibold transition-all duration-200 cursor-pointer shrink-0 whitespace-nowrap active:scale-95 ${
-                      isActive
-                        ? 'bg-gradient-to-r from-blue-600 to-sky-400 text-white shadow-md shadow-blue-600/40 ring-1 ring-blue-400/40'
-                        : 'text-slate-600 hover:text-slate-900 hover:bg-slate-200/80 dark:text-slate-400 dark:hover:text-white dark:hover:bg-slate-800/80'
-                    }`}
-                  >
-                    <IconComponent
-                      isActive={isActive}
-                      className={`w-4 h-4 shrink-0 transition-transform duration-300 ease-out ${
-                        isActive 
-                          ? 'scale-110 text-white drop-shadow-[0_0_6px_rgba(255,255,255,0.6)]' 
-                          : 'group-hover:text-blue-500 dark:group-hover:text-blue-300'
-                      }`}
+            <div className="flex items-center shrink-0 min-w-0">
+              <button
+                onClick={() => onNavigate(isAppView && (userAccount?.isLoggedIn || isDemoMode) ? 'dashboard' : 'landing')}
+                className="flex items-center gap-2 sm:gap-3 group text-left cursor-pointer focus:outline-none shrink-0"
+                title="Retour à l'accueil KONAN"
+              >
+                {activeView === 'landing' ? (
+                  <div className="w-9 h-9 sm:w-10 sm:h-10 flex items-center justify-center shrink-0 drop-shadow-[0_0_15px_rgba(56,189,248,0.45)] group-hover:scale-105 transition-transform duration-300">
+                    <KonanCube size={38} showStars={false} glow={true} />
+                  </div>
+                ) : (
+                  <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-full p-[1.5px] bg-gradient-to-tr from-sky-400 via-blue-500 to-sky-400 shadow-md shadow-sky-500/25 group-hover:scale-105 transition-transform duration-200 shrink-0 flex items-center justify-center overflow-hidden">
+                    <img
+                      src="/konan-logo.png"
+                      alt="Logo Officiel KONAN"
+                      className="w-full h-full object-contain rounded-full bg-[#091427]"
                     />
-                    <span className="transition-colors duration-200">{item.label}</span>
-                  </button>
-                );
-              })}
-              <button
-                type="button"
-                onClick={() => { soundFX.playCheckmarkPop(); setIsMoreOpen(true); }}
-                aria-haspopup="dialog"
-                className={`flex items-center gap-1.5 px-2.5 xl:px-3 py-1.5 rounded-lg text-xs font-semibold transition-all cursor-pointer ${
-                  isMoreActive
-                    ? 'bg-gradient-to-r from-blue-600 to-sky-400 text-white shadow-md shadow-blue-600/40'
-                    : 'text-slate-600 hover:text-slate-900 hover:bg-slate-200/80 dark:text-slate-400 dark:hover:text-white dark:hover:bg-slate-800/80'
-                }`}
-              >
-                <MoreHorizontal className="w-4 h-4" /> Plus
+                  </div>
+                )}
+                <div className="min-w-0">
+                  <div className="flex items-center gap-1.5">
+                    <span className="font-display font-black text-[17px] sm:text-xl tracking-[0.04em] text-slate-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-300 transition-colors">
+                      KONAN
+                    </span>
+                    <Badge variant="cyan" size="sm" className="hidden sm:inline-flex text-[10px] px-1.5 py-0">v1.0</Badge>
+                  </div>
+                  <p className="text-[10px] sm:text-[11px] text-slate-500 dark:text-slate-400 hidden md:block truncate">Compagnon Académique</p>
+                </div>
               </button>
-            </nav>
-          )}
+            </div>
 
-          {/* Right Action Controls */}
-          <div className="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
-            {/* KONAN V2 : bougie bleue du jour + série (les pièces d'or sont dans « … » → Boutique) */}
-            {isAppView && userAccount?.isLoggedIn && (
-              <>
-              <button
-                type="button"
-                onClick={() => { soundFX.playCheckmarkPop(); setIsStreakOpen(true); }}
-                aria-label={`Série : ${candle.streak} jour${candle.streak > 1 ? 's' : ''}. Bougie ${candle.litToday ? 'allumée' : 'éteinte'} aujourd'hui. Ouvrir la page Série`}
-                title={candle.litToday ? 'Bougie allumée aujourd’hui' : 'Une mini-leçon allume ta bougie'}
-                className={`flex items-center gap-0.5 h-10 pl-1.5 pr-3 rounded-full border font-display text-[17px] font-black tabular-nums cursor-pointer transition-transform active:scale-95 ${
-                  candle.litToday
-                    ? 'bg-sky-50 border-sky-200 text-sky-700 dark:bg-sky-400/10 dark:border-sky-400/30 dark:text-sky-300'
-                    : 'bg-white/80 border-slate-200 text-slate-500 dark:bg-white/[0.04] dark:border-white/10 dark:text-slate-400'
-                }`}
-              >
-                <CandleIcon level={candle.level} size={28} />
-                <span>{candle.streak}</span>
-              </button>
-              {isStreakOpen && (
-                <Suspense fallback={null}>
-                  <StreakPage uid={candleUid} onClose={() => setIsStreakOpen(false)} onStartLesson={() => { setIsStreakOpen(false); onNavigate('dashboard'); }} />
-                </Suspense>
-              )}
-              </>
+            {/* Desktop Navigation Links - Centered, shrink-0, perfectly spaced */}
+            {activeView !== 'landing' && activeView !== 'auth' && activeView !== 'pro-wizard' && (
+              <nav className="hidden lg:flex items-center gap-1 xl:gap-1.5 bg-slate-100 dark:bg-slate-900/90 p-1 rounded-xl border border-slate-200 dark:border-slate-800/80 shrink-0 mx-2 shadow-xs">
+                {navItems.map((item) => {
+                  const IconComponent = item.component;
+                  const isActive = activeView === item.id;
+                  return (
+                    <button
+                      key={item.id}
+                      onClick={() => {
+                        soundFX.playCheckmarkPop();
+                        if (!userAccount?.isLoggedIn && !isDemoMode) {
+                          onNavigate('auth');
+                        } else {
+                          onNavigate(item.id);
+                        }
+                      }}
+                      className={`group flex items-center gap-1.5 px-2.5 xl:px-3 py-1.5 rounded-lg text-xs font-semibold transition-all duration-200 cursor-pointer shrink-0 whitespace-nowrap active:scale-95 ${isActive
+                          ? 'bg-gradient-to-r from-blue-600 to-sky-400 text-white shadow-md shadow-blue-600/40 ring-1 ring-blue-400/40'
+                          : 'text-slate-600 hover:text-slate-900 hover:bg-slate-200/80 dark:text-slate-400 dark:hover:text-white dark:hover:bg-slate-800/80'
+                        }`}
+                    >
+                      <IconComponent
+                        isActive={isActive}
+                        className={`w-4 h-4 shrink-0 transition-transform duration-300 ease-out ${isActive
+                            ? 'scale-110 text-white drop-shadow-[0_0_6px_rgba(255,255,255,0.6)]'
+                            : 'group-hover:text-blue-500 dark:group-hover:text-blue-300'
+                          }`}
+                      />
+                      <span className="transition-colors duration-200">{item.label}</span>
+                    </button>
+                  );
+                })}
+                <button
+                  type="button"
+                  onClick={() => { soundFX.playCheckmarkPop(); setIsMoreOpen(true); }}
+                  aria-haspopup="dialog"
+                  className={`flex items-center gap-1.5 px-2.5 xl:px-3 py-1.5 rounded-lg text-xs font-semibold transition-all cursor-pointer ${isMoreActive
+                      ? 'bg-gradient-to-r from-blue-600 to-sky-400 text-white shadow-md shadow-blue-600/40'
+                      : 'text-slate-600 hover:text-slate-900 hover:bg-slate-200/80 dark:text-slate-400 dark:hover:text-white dark:hover:bg-slate-800/80'
+                    }`}
+                >
+                  <MoreHorizontal className="w-4 h-4" /> Plus
+                </button>
+              </nav>
             )}
 
-            {/* Énergie ⚡ des exercices (le mode jour / nuit est désormais dans les Paramètres) */}
-            {isAppView && energy && (
-              <button
-                type="button"
-                onClick={() => onOpenExercises?.()}
-                aria-label={`Charges : ${energy.unlimited ? 'illimitées' : `${energy.value} sur 25`}. Ouvrir les mini-jeux`}
-                className="flex items-center gap-0.5 px-2.5 py-1.5 rounded-full bg-amber-50 border border-amber-200 text-amber-700 dark:bg-amber-500/10 dark:border-amber-400/30 dark:text-amber-300 text-sm font-black tabular-nums cursor-pointer active:scale-95"
-              >
-                <Zap className="w-4 h-4 fill-current" />
-                {energy.unlimited ? <InfinityIcon className="w-4 h-4" strokeWidth={2.6} /> : energy.value}
-              </button>
-            )}
-
-            {activeView !== 'landing' && activeView !== 'auth' ? (
-              <>
-                {/* Les paramètres sont désormais accessibles depuis la page Profil (façon Duolingo) */}
-
-                {/*  Notifications & Invitations Tab */}
-                <div className="relative" ref={notificationsMenuRef}>
+            {/* Right Action Controls */}
+            <div className="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
+              {/* KONAN V2 : bougie bleue du jour + série (les pièces d'or sont dans « … » → Boutique) */}
+              {isAppView && userAccount?.isLoggedIn && (
+                <>
                   <button
                     type="button"
-                    onClick={(e) => {
-                      e.stopPropagation();
-                      setIsNotificationsOpen(prev => {
-                        const next = !prev;
-                        if (next) onRefreshNotifications?.();
-                        return next;
-                      });
-                      setIsBellRinging(true);
-                      setTimeout(() => setIsBellRinging(false), 800);
-                    }}
-                    onTouchStart={() => {
-                      setIsBellRinging(true);
-                      setTimeout(() => setIsBellRinging(false), 800);
-                    }}
-                    className="group relative p-2 rounded-full border text-xs font-semibold transition-all cursor-pointer flex items-center justify-center min-h-[40px] min-w-[40px] bg-white/80 text-slate-700 border-slate-200 hover:text-slate-900 hover:border-slate-300 dark:bg-white/[0.04] dark:text-slate-300 dark:border-white/10 dark:hover:text-white dark:hover:border-white/20 active:scale-95 shrink-0"
-                    title={hasUnreadNotifications ? 'Nouvelles notifications non lues' : 'Notifications'}
-                    aria-label={hasUnreadNotifications ? 'Notifications (non lues)' : 'Notifications'}
+                    onClick={() => { soundFX.playCheckmarkPop(); setIsStreakOpen(true); }}
+                    aria-label={`Série : ${candle.streak} jour${candle.streak > 1 ? 's' : ''}. Bougie ${candle.litToday ? 'allumée' : 'éteinte'} aujourd'hui. Ouvrir la page Série`}
+                    title={candle.litToday ? 'Bougie allumée aujourd’hui' : 'Une mini-leçon allume ta bougie'}
+                    className={`flex items-center gap-0.5 h-10 pl-1.5 pr-3 rounded-full border font-display text-[17px] font-black tabular-nums cursor-pointer transition-transform active:scale-95 ${candle.litToday
+                        ? 'bg-sky-50 border-sky-200 text-sky-700 dark:bg-sky-400/10 dark:border-sky-400/30 dark:text-sky-300'
+                        : 'bg-white/80 border-slate-200 text-slate-500 dark:bg-white/[0.04] dark:border-white/10 dark:text-slate-400'
+                      }`}
                   >
-                    <Bell className={`w-3.5 h-3.5 sm:w-4 sm:h-4 transition-transform ${isBellRinging ? 'animate-bell-ring text-amber-500' : 'group-hover:animate-bell-ring group-hover:text-amber-500 dark:group-hover:text-amber-300'}`} />
-                    {hasUnreadNotifications && (
-                      <span className="absolute top-0.5 right-0.5 flex h-2 w-2 sm:h-2.5 sm:w-2.5" aria-hidden="true">
-                        <span className="absolute inline-flex h-full w-full rounded-full bg-rose-500 opacity-60 animate-ping" />
-                        <span className="relative inline-flex h-2 w-2 sm:h-2.5 sm:w-2.5 rounded-full bg-rose-500 ring-2 ring-white dark:ring-slate-950" />
-                      </span>
-                    )}
+                    <CandleIcon level={candle.level} size={28} />
+                    <span>{candle.streak}</span>
                   </button>
-
-                  {/* Desktop Dropdown Menu for Notifications */}
-                  {isNotificationsOpen && (
-                    <div className="hidden sm:block absolute right-0 top-full mt-2 w-96 rounded-2xl bg-white border border-slate-200 shadow-2xl p-3 z-50 animate-in fade-in slide-in-from-top-2 space-y-2.5 dark:bg-slate-900 dark:border-slate-800">
-                      <div className="flex items-center justify-between pb-2 border-b border-slate-200 dark:border-slate-800 text-xs">
-                        <span className="font-bold text-slate-900 dark:text-white flex items-center gap-1.5">
-                          <Bell className="w-3.5 h-3.5 text-amber-500 dark:text-amber-400" />
-                          Notifications & Invitations
-                        </span>
-                        <div className="flex items-center gap-2">
-                          {hasClearableFriendNotices && onClearFriendNotices && (
-                            <button
-                              type="button"
-                              onClick={() => { onClearFriendNotices(); }}
-                              className="text-[10px] font-bold text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white cursor-pointer transition-colors"
-                            >
-                              Effacer les lues
-                            </button>
-                          )}
-                          {totalPendingCount > 0 && (
-                            <span className="text-[10px] font-bold text-amber-700 bg-amber-50 border border-amber-200 dark:text-amber-300 dark:bg-amber-500/20 dark:border-amber-500/30 px-2 py-0.5 rounded-full">
-                              {totalPendingCount} en attente
-                            </span>
-                          )}
-                        </div>
-                      </div>
-
-                      {activePendingInvitations.length === 0 && normalizedOwnerNotifications.length === 0 && paymentNotices.length === 0 && effectiveFriendNotices.length === 0 && effectiveQuestNotices.length === 0 ? (
-                        <div className="py-6 text-center text-xs text-slate-500 dark:text-slate-400">
-                          <Bell className="w-6 h-6 mx-auto text-slate-400 dark:text-slate-600 mb-2 opacity-50" />
-                          <p>Aucune notification pour le moment.</p>
-                        </div>
-                      ) : (
-                        <div className="space-y-2 max-h-80 overflow-y-auto custom-scrollbar">
-                          {/* Quêtes d'XP en duo : invitations, relances, réussites */}
-                          {effectiveQuestNotices.map((n) => (
-                            <QuestNoticeItem key={n.id} notice={n} onRespond={onRespondQuest} onOpen={() => { setIsNotificationsOpen(false); onOpenQuest?.(); }} />
-                          ))}
-                          {/* Paiements KONAN Pro acceptés ou refusés */}
-                          {/* Amis : demandes reçues, acceptées ou refusées */}
-                          {effectiveFriendNotices.map((n) => (
-                            <FriendNoticeItem key={n.id} notice={n} onRespond={onRespondFriend} onOpen={() => { setIsNotificationsOpen(false); onOpenFriends?.(); }} />
-                          ))}
-                          {paymentNotices.map((n) => (
-                            <PaymentNoticeItem key={n.id} notice={n} onOpen={() => { setIsNotificationsOpen(false); onOpenPaymentNotice?.(); }} />
-                          ))}
-                          {/* Owner Notifications (Accepted or Declined) */}
-                          {normalizedOwnerNotifications.map((notif) => {
-                            const isAcc = notif.type === 'accepted';
-                            const timeFormatted = formatNotificationTime(notif.timestamp);
-
-                            return (
-                              <div 
-                                key={notif.id}
-                                className={`p-3 rounded-xl border flex items-start gap-2.5 shadow-sm text-left animate-in fade-in transition-all ${
-                                  isAcc
-                                    ? 'bg-emerald-50/80 border-emerald-200 dark:bg-gradient-to-br dark:from-emerald-950/40 dark:via-slate-950 dark:to-slate-950/30 dark:border-emerald-500/30'
-                                    : 'bg-rose-50/80 border-rose-200 dark:bg-gradient-to-br dark:from-rose-950/40 dark:via-slate-950 dark:to-slate-900 dark:border-rose-500/30'
-                                }`}
-                              >
-                                <div className={`p-1.5 rounded-lg shrink-0 mt-0.5 ${
-                                  isAcc ? 'bg-emerald-100 text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-300' : 'bg-rose-100 text-rose-700 dark:bg-rose-500/20 dark:text-rose-300'
-                                }`}>
-                                  {isAcc ? <CheckCircle2 className="w-4 h-4 text-emerald-600 dark:text-emerald-400" /> : <XCircle className="w-4 h-4 text-rose-600 dark:text-rose-400" />}
-                                </div>
-                                <div className="min-w-0 flex-1">
-                                  <div className="flex items-center justify-between gap-1">
-                                    <span className={`text-[9px] font-black uppercase tracking-wider ${
-                                      isAcc ? 'text-emerald-700 dark:text-emerald-400' : 'text-rose-700 dark:text-rose-400'
-                                    }`}>
-                                      {isAcc ? 'Invitation Acceptée' : 'Invitation Refusée'}
-                                    </span>
-                                    <div className={`inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full border text-[10px] font-bold shrink-0 shadow-xs ${
-                                      isAcc ? 'bg-emerald-100 border-emerald-300 text-emerald-800 dark:bg-emerald-500/20 dark:border-emerald-500/40 dark:text-emerald-300' : 'bg-rose-100 border-rose-300 text-rose-800 dark:bg-rose-500/20 dark:border-rose-500/40 dark:text-rose-300'
-                                    }`}>
-                                      <Clock className={`w-3 h-3 ${isAcc ? 'text-emerald-600 dark:text-emerald-400' : 'text-rose-600 dark:text-rose-400'}`} />
-                                      <span>{timeFormatted}</span>
-                                    </div>
-                                  </div>
-                                  <p className="text-xs font-bold text-slate-900 dark:text-white leading-snug mt-1">
-                                    L'utilisateur : <span className={`font-bold ${isAcc ? 'text-emerald-700 dark:text-emerald-300' : 'text-rose-700 dark:text-rose-300'}`}>{notif.name}</span>{' '}
-                                    {notif.konanId && <span className="font-mono text-amber-700 dark:text-amber-300 font-bold">[{notif.konanId}]</span>}{' '}
-                                    {isAcc ? 'a accepté votre invitation' : 'a refusé votre invitation'}
-                                  </p>
-                                  <p className="text-[11px] text-slate-600 dark:text-slate-300 mt-1 leading-relaxed">
-                                    {isAcc 
-                                      ? 'Ce membre a rejoint votre groupe KONAN PLUS.' 
-                                      : 'Cette place est de nouveau libre dans votre groupe d\'étude (4 comptes inclus).'}
-                                  </p>
-                                </div>
-                              </div>
-                            );
-                          })}
-
-                          {/* Guest Pending Invitations */}
-                          {activePendingInvitations.map((inv) => {
-                            const timeFormatted = formatNotificationTime(inv.createdAt);
-
-                            return (
-                              <div 
-                                key={inv.id}
-                                className="p-3.5 rounded-xl bg-amber-50/80 border border-amber-300/80 space-y-2.5 shadow-md text-left dark:bg-gradient-to-br dark:from-amber-500/10 dark:via-slate-950 dark:to-slate-950/30 dark:border-amber-500/40"
-                              >
-                                <div className="flex items-start gap-2.5">
-                                  <div className="p-2 rounded-lg bg-amber-100 text-amber-700 dark:bg-amber-500/20 dark:text-amber-300 shrink-0">
-                                    <Crown className="w-4 h-4" />
-                                  </div>
-                                  <div className="min-w-0 flex-1">
-                                    <div className="flex items-center justify-between gap-1">
-                                      <span className="text-[9px] font-black uppercase tracking-wider text-amber-800 dark:text-amber-400">
-                                        Invitation Officielle
-                                      </span>
-                                      <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-amber-100 border border-amber-300 text-amber-800 dark:bg-amber-500/20 dark:border-amber-500/40 dark:text-amber-300 text-[11px] font-bold shrink-0 shadow-xs">
-                                        <Clock className="w-3.5 h-3.5 text-amber-600 dark:text-amber-400 shrink-0" />
-                                        <span>{timeFormatted}</span>
-                                      </div>
-                                    </div>
-                                    <p className="text-xs font-bold text-slate-900 dark:text-white leading-snug mt-1">
-                                      Vous avez reçu une invitation de la part de{' '}
-                                      <span className="text-amber-700 dark:text-amber-300 font-bold">{inv.senderName}</span>.
-                                    </p>
-                                    <p className="text-[11px] text-slate-600 dark:text-slate-300 mt-1 leading-relaxed">
-                                      Acceptez pour activer immédiatement votre accès complet et gratuit à KONAN PLUS.
-                                    </p>
-                                  </div>
-                                </div>
-
-                                <div className="flex items-center gap-2 pt-1">
-                                  <button
-                                    type="button"
-                                    onClick={(e) => {
-                                      e.stopPropagation();
-                                      e.preventDefault();
-                                      onAcceptInvitation?.(inv);
-                                      setIsNotificationsOpen(false);
-                                    }}
-                                    className="flex-1 py-2 px-3.5 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white font-bold text-xs flex items-center justify-center gap-1.5 transition-all shadow-md shadow-emerald-950/40 cursor-pointer active:scale-95"
-                                  >
-                                    <Check className="w-3.5 h-3.5" />
-                                    <span>Accepter l'invitation</span>
-                                  </button>
-                                  <button
-                                    type="button"
-                                    onClick={(e) => {
-                                      e.stopPropagation();
-                                      e.preventDefault();
-                                      onDeclineInvitation?.(inv);
-                                      setIsNotificationsOpen(false);
-                                    }}
-                                    className="py-2 px-3.5 rounded-xl bg-slate-100 hover:bg-rose-50 hover:text-rose-700 border border-slate-300 hover:border-rose-300 text-slate-700 dark:bg-slate-800 dark:hover:bg-rose-950/50 dark:hover:text-rose-300 dark:border-slate-700 dark:hover:border-rose-500/40 dark:text-slate-300 font-semibold text-xs flex items-center justify-center gap-1.5 transition-all cursor-pointer active:scale-95"
-                                  >
-                                    <X className="w-3.5 h-3.5" />
-                                    <span>Refuser</span>
-                                  </button>
-                                </div>
-                              </div>
-                            );
-                          })}
-                        </div>
-                      )}
-                    </div>
+                  {isStreakOpen && (
+                    <Suspense fallback={null}>
+                      <StreakPage uid={candleUid} onClose={() => setIsStreakOpen(false)} onStartLesson={() => { setIsStreakOpen(false); onNavigate('dashboard'); }} />
+                    </Suspense>
                   )}
+                </>
+              )}
 
-                  {/* Mobile Portal Dropdown Menu for Notifications (Immune to header overflow & clipping) */}
-                  {isNotificationsOpen && typeof document !== 'undefined' && createPortal(
-                    // Téléphone (2026-12-09) : onglet « Notifications » de la barre du bas, en page entière,
-                    // avec mes notifications puis le fil de la communauté (la barre du bas reste visible)
-                    <div
-                      ref={mobileNotificationsMenuRef}
-                      className="fixed inset-0 z-[45] sm:hidden overflow-y-auto bg-slate-50 dark:bg-slate-950 pt-safe pb-[calc(88px+env(safe-area-inset-bottom))] animate-in fade-in duration-150"
-                      role="dialog"
-                      aria-label="Notifications"
+              {/* Énergie ⚡ des exercices (le mode jour / nuit est désormais dans les Paramètres) */}
+              {isAppView && energy && (
+                <button
+                  type="button"
+                  onClick={() => onOpenExercises?.()}
+                  aria-label={`Charges : ${energy.unlimited ? 'illimitées' : `${energy.value} sur 25`}. Ouvrir les mini-jeux`}
+                  className="flex items-center gap-0.5 px-2.5 py-1.5 rounded-full bg-amber-50 border border-amber-200 text-amber-700 dark:bg-amber-500/10 dark:border-amber-400/30 dark:text-amber-300 text-sm font-black tabular-nums cursor-pointer active:scale-95"
+                >
+                  <Zap className="w-4 h-4 fill-current" />
+                  {energy.unlimited ? <InfinityIcon className="w-4 h-4" strokeWidth={2.6} /> : energy.value}
+                </button>
+              )}
+
+              {activeView !== 'landing' && activeView !== 'auth' ? (
+                <>
+                  {/* Les paramètres sont désormais accessibles depuis la page Profil (façon Duolingo) */}
+
+                  {/*  Notifications & Invitations Tab */}
+                  <div className="relative" ref={notificationsMenuRef}>
+                    <button
+                      type="button"
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        setIsNotificationsOpen(prev => {
+                          const next = !prev;
+                          if (next) onRefreshNotifications?.();
+                          return next;
+                        });
+                        setIsBellRinging(true);
+                        setTimeout(() => setIsBellRinging(false), 800);
+                      }}
+                      onTouchStart={() => {
+                        setIsBellRinging(true);
+                        setTimeout(() => setIsBellRinging(false), 800);
+                      }}
+                      className="group relative p-2 rounded-full border text-xs font-semibold transition-all cursor-pointer flex items-center justify-center min-h-[40px] min-w-[40px] bg-white/80 text-slate-700 border-slate-200 hover:text-slate-900 hover:border-slate-300 dark:bg-white/[0.04] dark:text-slate-300 dark:border-white/10 dark:hover:text-white dark:hover:border-white/20 active:scale-95 shrink-0"
+                      title={hasUnreadNotifications ? 'Nouvelles notifications non lues' : 'Notifications'}
+                      aria-label={hasUnreadNotifications ? 'Notifications (non lues)' : 'Notifications'}
                     >
-                      <div className="mx-auto w-full max-w-xl px-3.5 pt-4 space-y-3">
-                        <div className="flex items-center justify-between pb-1 text-xs">
-                          <h1 className="text-[22px] font-black tracking-tight text-slate-900 dark:text-white">Notifications</h1>
+                      <Bell className={`w-3.5 h-3.5 sm:w-4 sm:h-4 transition-transform ${isBellRinging ? 'animate-bell-ring text-amber-500' : 'group-hover:animate-bell-ring group-hover:text-amber-500 dark:group-hover:text-amber-300'}`} />
+                      {hasUnreadNotifications && (
+                        <span className="absolute top-0.5 right-0.5 flex h-2 w-2 sm:h-2.5 sm:w-2.5" aria-hidden="true">
+                          <span className="absolute inline-flex h-full w-full rounded-full bg-rose-500 opacity-60 animate-ping" />
+                          <span className="relative inline-flex h-2 w-2 sm:h-2.5 sm:w-2.5 rounded-full bg-rose-500 ring-2 ring-white dark:ring-slate-950" />
+                        </span>
+                      )}
+                    </button>
+
+                    {/* Desktop Dropdown Menu for Notifications */}
+                    {isNotificationsOpen && (
+                      <div className="hidden sm:block absolute right-0 top-full mt-2 w-96 rounded-2xl bg-white border border-slate-200 shadow-2xl p-3 z-50 animate-in fade-in slide-in-from-top-2 space-y-2.5 dark:bg-slate-900 dark:border-slate-800">
+                        <div className="flex items-center justify-between pb-2 border-b border-slate-200 dark:border-slate-800 text-xs">
+                          <span className="font-bold text-slate-900 dark:text-white flex items-center gap-1.5">
+                            <Bell className="w-3.5 h-3.5 text-amber-500 dark:text-amber-400" />
+                            Notifications & Invitations
+                          </span>
                           <div className="flex items-center gap-2">
                             {hasClearableFriendNotices && onClearFriendNotices && (
                               <button
@@ -940,7 +773,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                                 onClick={() => { onClearFriendNotices(); }}
                                 className="text-[10px] font-bold text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white cursor-pointer transition-colors"
                               >
-                                Effacer
+                                Effacer les lues
                               </button>
                             )}
                             {totalPendingCount > 0 && (
@@ -948,65 +781,53 @@ export const Navbar: React.FC<NavbarProps> = ({
                                 {totalPendingCount} en attente
                               </span>
                             )}
-                            <button
-                              type="button"
-                              onClick={() => setIsNotificationsOpen(false)}
-                              className="p-1 rounded-lg text-slate-500 hover:text-slate-900 hover:bg-slate-100 dark:text-slate-400 dark:hover:text-white dark:hover:bg-slate-800 transition-colors cursor-pointer"
-                              aria-label="Fermer"
-                            >
-                              <X className="w-4 h-4" />
-                            </button>
                           </div>
                         </div>
 
-                        <h2 className="text-[13px] font-black uppercase tracking-[0.12em] text-slate-500 dark:text-slate-400">Pour toi</h2>
                         {activePendingInvitations.length === 0 && normalizedOwnerNotifications.length === 0 && paymentNotices.length === 0 && effectiveFriendNotices.length === 0 && effectiveQuestNotices.length === 0 ? (
-                          <div className="rounded-2xl border border-slate-200 bg-white px-4 py-4 text-center text-[13px] font-semibold text-slate-500 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-400">
-                            Rien de nouveau pour toi : invitations, demandes d’amis et quêtes en duo arrivent ici.
+                          <div className="py-6 text-center text-xs text-slate-500 dark:text-slate-400">
+                            <Bell className="w-6 h-6 mx-auto text-slate-400 dark:text-slate-600 mb-2 opacity-50" />
+                            <p>Aucune notification pour le moment.</p>
                           </div>
                         ) : (
-                          <div className="space-y-2.5">
+                          <div className="space-y-2 max-h-80 overflow-y-auto custom-scrollbar">
                             {/* Quêtes d'XP en duo : invitations, relances, réussites */}
                             {effectiveQuestNotices.map((n) => (
-                              <QuestNoticeItem key={`mob-${n.id}`} notice={n} onRespond={onRespondQuest} onOpen={() => { setIsNotificationsOpen(false); onOpenQuest?.(); }} />
+                              <QuestNoticeItem key={n.id} notice={n} onRespond={onRespondQuest} onOpen={() => { setIsNotificationsOpen(false); onOpenQuest?.(); }} />
                             ))}
                             {/* Paiements KONAN Pro acceptés ou refusés */}
-                          {/* Amis : demandes reçues, acceptées ou refusées */}
-                          {effectiveFriendNotices.map((n) => (
-                            <FriendNoticeItem key={n.id} notice={n} onRespond={onRespondFriend} onOpen={() => { setIsNotificationsOpen(false); onOpenFriends?.(); }} />
-                          ))}
-                          {paymentNotices.map((n) => (
-                            <PaymentNoticeItem key={n.id} notice={n} onOpen={() => { setIsNotificationsOpen(false); onOpenPaymentNotice?.(); }} />
-                          ))}
-                          {/* Owner Notifications (Accepted or Declined) */}
+                            {/* Amis : demandes reçues, acceptées ou refusées */}
+                            {effectiveFriendNotices.map((n) => (
+                              <FriendNoticeItem key={n.id} notice={n} onRespond={onRespondFriend} onOpen={() => { setIsNotificationsOpen(false); onOpenFriends?.(); }} />
+                            ))}
+                            {paymentNotices.map((n) => (
+                              <PaymentNoticeItem key={n.id} notice={n} onOpen={() => { setIsNotificationsOpen(false); onOpenPaymentNotice?.(); }} />
+                            ))}
+                            {/* Owner Notifications (Accepted or Declined) */}
                             {normalizedOwnerNotifications.map((notif) => {
                               const isAcc = notif.type === 'accepted';
                               const timeFormatted = formatNotificationTime(notif.timestamp);
 
                               return (
-                                <div 
-                                  key={`mob-${notif.id}`}
-                                  className={`p-3 rounded-xl border flex items-start gap-2.5 shadow-sm text-left animate-in fade-in transition-all ${
-                                    isAcc
+                                <div
+                                  key={notif.id}
+                                  className={`p-3 rounded-xl border flex items-start gap-2.5 shadow-sm text-left animate-in fade-in transition-all ${isAcc
                                       ? 'bg-emerald-50/80 border-emerald-200 dark:bg-gradient-to-br dark:from-emerald-950/40 dark:via-slate-950 dark:to-slate-950/30 dark:border-emerald-500/30'
                                       : 'bg-rose-50/80 border-rose-200 dark:bg-gradient-to-br dark:from-rose-950/40 dark:via-slate-950 dark:to-slate-900 dark:border-rose-500/30'
-                                  }`}
+                                    }`}
                                 >
-                                  <div className={`p-1.5 rounded-lg shrink-0 mt-0.5 ${
-                                    isAcc ? 'bg-emerald-100 text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-300' : 'bg-rose-100 text-rose-700 dark:bg-rose-500/20 dark:text-rose-300'
-                                  }`}>
+                                  <div className={`p-1.5 rounded-lg shrink-0 mt-0.5 ${isAcc ? 'bg-emerald-100 text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-300' : 'bg-rose-100 text-rose-700 dark:bg-rose-500/20 dark:text-rose-300'
+                                    }`}>
                                     {isAcc ? <CheckCircle2 className="w-4 h-4 text-emerald-600 dark:text-emerald-400" /> : <XCircle className="w-4 h-4 text-rose-600 dark:text-rose-400" />}
                                   </div>
                                   <div className="min-w-0 flex-1">
                                     <div className="flex items-center justify-between gap-1">
-                                      <span className={`text-[9px] font-black uppercase tracking-wider ${
-                                        isAcc ? 'text-emerald-700 dark:text-emerald-400' : 'text-rose-700 dark:text-rose-400'
-                                      }`}>
+                                      <span className={`text-[9px] font-black uppercase tracking-wider ${isAcc ? 'text-emerald-700 dark:text-emerald-400' : 'text-rose-700 dark:text-rose-400'
+                                        }`}>
                                         {isAcc ? 'Invitation Acceptée' : 'Invitation Refusée'}
                                       </span>
-                                      <div className={`inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full border text-[10px] font-bold shrink-0 shadow-xs ${
-                                        isAcc ? 'bg-emerald-100 border-emerald-300 text-emerald-800 dark:bg-emerald-500/20 dark:border-emerald-500/40 dark:text-emerald-300' : 'bg-rose-100 border-rose-300 text-rose-800 dark:bg-rose-500/20 dark:border-rose-500/40 dark:text-rose-300'
-                                      }`}>
+                                      <div className={`inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full border text-[10px] font-bold shrink-0 shadow-xs ${isAcc ? 'bg-emerald-100 border-emerald-300 text-emerald-800 dark:bg-emerald-500/20 dark:border-emerald-500/40 dark:text-emerald-300' : 'bg-rose-100 border-rose-300 text-rose-800 dark:bg-rose-500/20 dark:border-rose-500/40 dark:text-rose-300'
+                                        }`}>
                                         <Clock className={`w-3 h-3 ${isAcc ? 'text-emerald-600 dark:text-emerald-400' : 'text-rose-600 dark:text-rose-400'}`} />
                                         <span>{timeFormatted}</span>
                                       </div>
@@ -1017,8 +838,8 @@ export const Navbar: React.FC<NavbarProps> = ({
                                       {isAcc ? 'a accepté votre invitation' : 'a refusé votre invitation'}
                                     </p>
                                     <p className="text-[11px] text-slate-600 dark:text-slate-300 mt-1 leading-relaxed">
-                                      {isAcc 
-                                        ? 'Ce membre a rejoint votre groupe KONAN PLUS.' 
+                                      {isAcc
+                                        ? 'Ce membre a rejoint votre groupe KONAN PLUS.'
                                         : 'Cette place est de nouveau libre dans votre groupe d\'étude (4 comptes inclus).'}
                                     </p>
                                   </div>
@@ -1031,8 +852,8 @@ export const Navbar: React.FC<NavbarProps> = ({
                               const timeFormatted = formatNotificationTime(inv.createdAt);
 
                               return (
-                                <div 
-                                  key={`mob-${inv.id}`}
+                                <div
+                                  key={inv.id}
                                   className="p-3.5 rounded-xl bg-amber-50/80 border border-amber-300/80 space-y-2.5 shadow-md text-left dark:bg-gradient-to-br dark:from-amber-500/10 dark:via-slate-950 dark:to-slate-950/30 dark:border-amber-500/40"
                                 >
                                   <div className="flex items-start gap-2.5">
@@ -1070,7 +891,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                                       }}
                                       className="flex-1 py-2 px-3.5 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white font-bold text-xs flex items-center justify-center gap-1.5 transition-all shadow-md shadow-emerald-950/40 cursor-pointer active:scale-95"
                                     >
-                                      <Check className="w-4 h-4" />
+                                      <Check className="w-3.5 h-3.5" />
                                       <span>Accepter l'invitation</span>
                                     </button>
                                     <button
@@ -1083,7 +904,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                                       }}
                                       className="py-2 px-3.5 rounded-xl bg-slate-100 hover:bg-rose-50 hover:text-rose-700 border border-slate-300 hover:border-rose-300 text-slate-700 dark:bg-slate-800 dark:hover:bg-rose-950/50 dark:hover:text-rose-300 dark:border-slate-700 dark:hover:border-rose-500/40 dark:text-slate-300 font-semibold text-xs flex items-center justify-center gap-1.5 transition-all cursor-pointer active:scale-95"
                                     >
-                                      <X className="w-4 h-4" />
+                                      <X className="w-3.5 h-3.5" />
                                       <span>Refuser</span>
                                     </button>
                                   </div>
@@ -1092,249 +913,417 @@ export const Navbar: React.FC<NavbarProps> = ({
                             })}
                           </div>
                         )}
-
-                        {/* KONAN sérieux (fondateur, 2026-12-12) : le fil de la communauté n'est plus affiché */}
                       </div>
-                    </div>,
-                    document.body
-                  )}
-                </div>
+                    )}
 
-                {/* User / Google Profile Pill -> opens Settings Modal on click (Masqué sur mobile pour éviter le doublon avec la barre inférieure) */}
-                {userAccount && userAccount.isLoggedIn ? (
-                  <div className="flex items-center gap-1 sm:gap-2 pl-1 sm:pl-2 border-l border-slate-200 dark:border-slate-800/80 shrink-0">
-                    <div
-                      onClick={onOpenProfile || onOpenSettings}
-                      title="Voir mon profil"
-                      className="hidden lg:flex items-center gap-1 sm:gap-2 hover:opacity-90 transition-opacity cursor-pointer text-left shrink-0"
-                    >
-                      <ProfilePhoto name={displayName} src={getDisplayAvatar(userAccount)} size={34} />
-                      <div className="hidden xl:block">
-                        <p className={`text-xs font-bold leading-tight truncate max-w-[120px] ${
-                          effectivePlan === 'plus'
-                            ? 'plus-multicolor-shimmer-text font-black'
-                            : effectivePlan === 'pro'
-                            ? 'gold-shimmer-text font-black'
-                            : 'text-slate-900 dark:text-white'
-                        }`}>{displayName}</p>
-                        <p className="text-[10px] text-cyan-600 dark:text-cyan-400 font-mono truncate max-w-[120px]">
-                          {userAccount.isDemo ? t('demoAccount', lang) : userAccount.email || 'Connecté'}
-                        </p>
-                      </div>
-                    </div>
-
-                    {/* Badge de version : Pro ou Plus, cliquable → page « Abonnements » (refonte 2026-11-30) */}
-                    {effectivePlan === 'plus' ? (
-                      <button
-                        type="button"
-                        onClick={(e) => {
-                          e.stopPropagation();
-                          if (onOpenPlans) onOpenPlans();
-                          else if (onViewPricing) onViewPricing();
-                          else onNavigate('landing');
-                        }}
-                        className="hidden lg:inline-flex items-center gap-1 px-1.5 sm:px-2.5 py-0.5 rounded-full text-[9px] sm:text-[10px] font-black uppercase tracking-wider shrink-0 shadow-xs border bg-gradient-to-r from-amber-500/20 via-sky-400/20 to-cyan-500/20 text-amber-700 dark:text-amber-300 border-amber-500/40 hover:scale-105 active:scale-95 transition-transform cursor-pointer"
-                        title="KONAN Plus actif : voir les abonnements"
-                        aria-label="KONAN Plus actif : voir les abonnements"
+                    {/* Mobile Portal Dropdown Menu for Notifications (Immune to header overflow & clipping) */}
+                    {isNotificationsOpen && typeof document !== 'undefined' && createPortal(
+                      // Téléphone (2026-12-09) : onglet « Notifications » de la barre du bas, en page entière,
+                      // avec mes notifications puis le fil de la communauté (la barre du bas reste visible)
+                      <div
+                        ref={mobileNotificationsMenuRef}
+                        className="fixed inset-0 z-[45] sm:hidden overflow-y-auto bg-slate-50 dark:bg-slate-950 pt-safe pb-[calc(88px+env(safe-area-inset-bottom))] animate-in fade-in duration-150"
+                        role="dialog"
+                        aria-label="Notifications"
                       >
-                        <Crown className="w-2.5 h-2.5 sm:w-3 sm:h-3 text-amber-500 dark:text-amber-400 shrink-0" />
-                        <span>PLUS</span>
-                      </button>
-                    ) : effectivePlan === 'pro' ? (
-                      <button
-                        type="button"
-                        onClick={(e) => {
-                          e.stopPropagation();
-                          if (onOpenPlans) onOpenPlans();
-                          else if (onViewPricing) onViewPricing();
-                        }}
-                        className="hidden lg:inline-flex items-center gap-1 px-1.5 sm:px-2.5 py-0.5 rounded-full text-[9px] sm:text-[10px] font-black uppercase tracking-wider shrink-0 shadow-sm border bg-gradient-to-r from-amber-400 via-amber-300 to-yellow-400 text-slate-950 border-amber-300/80 hover:scale-105 active:scale-95 transition-transform cursor-pointer"
-                        title="KONAN Pro actif : voir les abonnements"
-                        aria-label="KONAN Pro actif : voir les abonnements"
-                      >
-                        <span>PRO</span>
-                      </button>
-                    ) : (
-                      <div className="flex items-center gap-1 shrink-0">
-                        {(isDemoMode || userAccount?.isDemo) && (
-                          <span
-                            className="inline-flex items-center gap-1 px-1.5 sm:px-2 py-0.5 rounded-full text-[9px] sm:text-[10px] font-bold uppercase tracking-wider shrink-0 shadow-xs border bg-amber-500/15 text-amber-700 dark:text-amber-300 border-amber-500/30 cursor-default select-none"
-                            title="Mode Démo Actif"
-                          >
-                            <GraduationCap className="w-2.5 h-2.5 sm:w-3 sm:h-3 text-amber-500 dark:text-amber-400 shrink-0" />
-                            <span>Démo</span>
-                          </span>
-                        )}
-                        {/* Élève Gratuit : aucun badge à côté de la cloche (demande du 2026-11-16) */}
-                      </div>
+                        <div className="mx-auto w-full max-w-xl px-3.5 pt-4 space-y-3">
+                          <div className="flex items-center justify-between pb-1 text-xs">
+                            <h1 className="text-[22px] font-black tracking-tight text-slate-900 dark:text-white">Notifications</h1>
+                            <div className="flex items-center gap-2">
+                              {hasClearableFriendNotices && onClearFriendNotices && (
+                                <button
+                                  type="button"
+                                  onClick={() => { onClearFriendNotices(); }}
+                                  className="text-[10px] font-bold text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white cursor-pointer transition-colors"
+                                >
+                                  Effacer
+                                </button>
+                              )}
+                              {totalPendingCount > 0 && (
+                                <span className="text-[10px] font-bold text-amber-700 bg-amber-50 border border-amber-200 dark:text-amber-300 dark:bg-amber-500/20 dark:border-amber-500/30 px-2 py-0.5 rounded-full">
+                                  {totalPendingCount} en attente
+                                </span>
+                              )}
+                              <button
+                                type="button"
+                                onClick={() => setIsNotificationsOpen(false)}
+                                className="p-1 rounded-lg text-slate-500 hover:text-slate-900 hover:bg-slate-100 dark:text-slate-400 dark:hover:text-white dark:hover:bg-slate-800 transition-colors cursor-pointer"
+                                aria-label="Fermer"
+                              >
+                                <X className="w-4 h-4" />
+                              </button>
+                            </div>
+                          </div>
+
+                          <h2 className="text-[13px] font-black uppercase tracking-[0.12em] text-slate-500 dark:text-slate-400">Pour toi</h2>
+                          {activePendingInvitations.length === 0 && normalizedOwnerNotifications.length === 0 && paymentNotices.length === 0 && effectiveFriendNotices.length === 0 && effectiveQuestNotices.length === 0 ? (
+                            <div className="rounded-2xl border border-slate-200 bg-white px-4 py-4 text-center text-[13px] font-semibold text-slate-500 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-400">
+                              Rien de nouveau pour toi : invitations, demandes d’amis et quêtes en duo arrivent ici.
+                            </div>
+                          ) : (
+                            <div className="space-y-2.5">
+                              {/* Quêtes d'XP en duo : invitations, relances, réussites */}
+                              {effectiveQuestNotices.map((n) => (
+                                <QuestNoticeItem key={`mob-${n.id}`} notice={n} onRespond={onRespondQuest} onOpen={() => { setIsNotificationsOpen(false); onOpenQuest?.(); }} />
+                              ))}
+                              {/* Paiements KONAN Pro acceptés ou refusés */}
+                              {/* Amis : demandes reçues, acceptées ou refusées */}
+                              {effectiveFriendNotices.map((n) => (
+                                <FriendNoticeItem key={n.id} notice={n} onRespond={onRespondFriend} onOpen={() => { setIsNotificationsOpen(false); onOpenFriends?.(); }} />
+                              ))}
+                              {paymentNotices.map((n) => (
+                                <PaymentNoticeItem key={n.id} notice={n} onOpen={() => { setIsNotificationsOpen(false); onOpenPaymentNotice?.(); }} />
+                              ))}
+                              {/* Owner Notifications (Accepted or Declined) */}
+                              {normalizedOwnerNotifications.map((notif) => {
+                                const isAcc = notif.type === 'accepted';
+                                const timeFormatted = formatNotificationTime(notif.timestamp);
+
+                                return (
+                                  <div
+                                    key={`mob-${notif.id}`}
+                                    className={`p-3 rounded-xl border flex items-start gap-2.5 shadow-sm text-left animate-in fade-in transition-all ${isAcc
+                                        ? 'bg-emerald-50/80 border-emerald-200 dark:bg-gradient-to-br dark:from-emerald-950/40 dark:via-slate-950 dark:to-slate-950/30 dark:border-emerald-500/30'
+                                        : 'bg-rose-50/80 border-rose-200 dark:bg-gradient-to-br dark:from-rose-950/40 dark:via-slate-950 dark:to-slate-900 dark:border-rose-500/30'
+                                      }`}
+                                  >
+                                    <div className={`p-1.5 rounded-lg shrink-0 mt-0.5 ${isAcc ? 'bg-emerald-100 text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-300' : 'bg-rose-100 text-rose-700 dark:bg-rose-500/20 dark:text-rose-300'
+                                      }`}>
+                                      {isAcc ? <CheckCircle2 className="w-4 h-4 text-emerald-600 dark:text-emerald-400" /> : <XCircle className="w-4 h-4 text-rose-600 dark:text-rose-400" />}
+                                    </div>
+                                    <div className="min-w-0 flex-1">
+                                      <div className="flex items-center justify-between gap-1">
+                                        <span className={`text-[9px] font-black uppercase tracking-wider ${isAcc ? 'text-emerald-700 dark:text-emerald-400' : 'text-rose-700 dark:text-rose-400'
+                                          }`}>
+                                          {isAcc ? 'Invitation Acceptée' : 'Invitation Refusée'}
+                                        </span>
+                                        <div className={`inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full border text-[10px] font-bold shrink-0 shadow-xs ${isAcc ? 'bg-emerald-100 border-emerald-300 text-emerald-800 dark:bg-emerald-500/20 dark:border-emerald-500/40 dark:text-emerald-300' : 'bg-rose-100 border-rose-300 text-rose-800 dark:bg-rose-500/20 dark:border-rose-500/40 dark:text-rose-300'
+                                          }`}>
+                                          <Clock className={`w-3 h-3 ${isAcc ? 'text-emerald-600 dark:text-emerald-400' : 'text-rose-600 dark:text-rose-400'}`} />
+                                          <span>{timeFormatted}</span>
+                                        </div>
+                                      </div>
+                                      <p className="text-xs font-bold text-slate-900 dark:text-white leading-snug mt-1">
+                                        L'utilisateur : <span className={`font-bold ${isAcc ? 'text-emerald-700 dark:text-emerald-300' : 'text-rose-700 dark:text-rose-300'}`}>{notif.name}</span>{' '}
+                                        {notif.konanId && <span className="font-mono text-amber-700 dark:text-amber-300 font-bold">[{notif.konanId}]</span>}{' '}
+                                        {isAcc ? 'a accepté votre invitation' : 'a refusé votre invitation'}
+                                      </p>
+                                      <p className="text-[11px] text-slate-600 dark:text-slate-300 mt-1 leading-relaxed">
+                                        {isAcc
+                                          ? 'Ce membre a rejoint votre groupe KONAN PLUS.'
+                                          : 'Cette place est de nouveau libre dans votre groupe d\'étude (4 comptes inclus).'}
+                                      </p>
+                                    </div>
+                                  </div>
+                                );
+                              })}
+
+                              {/* Guest Pending Invitations */}
+                              {activePendingInvitations.map((inv) => {
+                                const timeFormatted = formatNotificationTime(inv.createdAt);
+
+                                return (
+                                  <div
+                                    key={`mob-${inv.id}`}
+                                    className="p-3.5 rounded-xl bg-amber-50/80 border border-amber-300/80 space-y-2.5 shadow-md text-left dark:bg-gradient-to-br dark:from-amber-500/10 dark:via-slate-950 dark:to-slate-950/30 dark:border-amber-500/40"
+                                  >
+                                    <div className="flex items-start gap-2.5">
+                                      <div className="p-2 rounded-lg bg-amber-100 text-amber-700 dark:bg-amber-500/20 dark:text-amber-300 shrink-0">
+                                        <Crown className="w-4 h-4" />
+                                      </div>
+                                      <div className="min-w-0 flex-1">
+                                        <div className="flex items-center justify-between gap-1">
+                                          <span className="text-[9px] font-black uppercase tracking-wider text-amber-800 dark:text-amber-400">
+                                            Invitation Officielle
+                                          </span>
+                                          <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-amber-100 border border-amber-300 text-amber-800 dark:bg-amber-500/20 dark:border-amber-500/40 dark:text-amber-300 text-[11px] font-bold shrink-0 shadow-xs">
+                                            <Clock className="w-3.5 h-3.5 text-amber-600 dark:text-amber-400 shrink-0" />
+                                            <span>{timeFormatted}</span>
+                                          </div>
+                                        </div>
+                                        <p className="text-xs font-bold text-slate-900 dark:text-white leading-snug mt-1">
+                                          Vous avez reçu une invitation de la part de{' '}
+                                          <span className="text-amber-700 dark:text-amber-300 font-bold">{inv.senderName}</span>.
+                                        </p>
+                                        <p className="text-[11px] text-slate-600 dark:text-slate-300 mt-1 leading-relaxed">
+                                          Acceptez pour activer immédiatement votre accès complet et gratuit à KONAN PLUS.
+                                        </p>
+                                      </div>
+                                    </div>
+
+                                    <div className="flex items-center gap-2 pt-1">
+                                      <button
+                                        type="button"
+                                        onClick={(e) => {
+                                          e.stopPropagation();
+                                          e.preventDefault();
+                                          onAcceptInvitation?.(inv);
+                                          setIsNotificationsOpen(false);
+                                        }}
+                                        className="flex-1 py-2 px-3.5 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white font-bold text-xs flex items-center justify-center gap-1.5 transition-all shadow-md shadow-emerald-950/40 cursor-pointer active:scale-95"
+                                      >
+                                        <Check className="w-4 h-4" />
+                                        <span>Accepter l'invitation</span>
+                                      </button>
+                                      <button
+                                        type="button"
+                                        onClick={(e) => {
+                                          e.stopPropagation();
+                                          e.preventDefault();
+                                          onDeclineInvitation?.(inv);
+                                          setIsNotificationsOpen(false);
+                                        }}
+                                        className="py-2 px-3.5 rounded-xl bg-slate-100 hover:bg-rose-50 hover:text-rose-700 border border-slate-300 hover:border-rose-300 text-slate-700 dark:bg-slate-800 dark:hover:bg-rose-950/50 dark:hover:text-rose-300 dark:border-slate-700 dark:hover:border-rose-500/40 dark:text-slate-300 font-semibold text-xs flex items-center justify-center gap-1.5 transition-all cursor-pointer active:scale-95"
+                                      >
+                                        <X className="w-4 h-4" />
+                                        <span>Refuser</span>
+                                      </button>
+                                    </div>
+                                  </div>
+                                );
+                              })}
+                            </div>
+                          )}
+
+                          {/* KONAN sérieux (fondateur, 2026-12-12) : le fil de la communauté n'est plus affiché */}
+                        </div>
+                      </div>,
+                      document.body
                     )}
                   </div>
-                ) : (
-                  <button
-                    onClick={() => onNavigate('auth')}
-                    className="flex items-center gap-1.5 px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-xl bg-white border border-slate-300 hover:border-slate-400 text-slate-700 hover:text-slate-900 dark:bg-slate-900 dark:border-sky-400/40 dark:hover:border-sky-400 dark:text-white text-[11px] sm:text-xs font-semibold shadow-sm cursor-pointer shrink-0 transition-colors"
-                  >
-                    <svg viewBox="0 0 24 24" className="w-3.5 h-3.5 shrink-0">
-                      <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.66-5.17 3.66-9.17z" />
-                      <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.26v3.15C3.27 21.37 7.35 24 12 24z" />
-                      <path fill="#FBBC05" d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.26C.46 8.16 0 9.97 0 12s.46 3.84 1.26 5.42l4.02-3.15z" />
-                      <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.35 0 3.27 2.63 1.26 6.58l4.02 3.15c.95-2.83 3.6-4.98 6.72-4.98z" />
-                    </svg>
-                    <span>Connexion</span>
-                  </button>
-                )}
-              </>
-            ) : (
-              /* Landing page actions */
-              <div className="flex items-center gap-2 shrink-0">
-                {userAccount && userAccount.isLoggedIn && !isDemoMode ? (
-                  <button
-                    type="button"
-                    onClick={() => onNavigate('dashboard')}
-                    className="flex items-center gap-1.5 px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-900 border border-slate-200 dark:bg-white/[0.08] dark:hover:bg-white/[0.15] dark:text-white dark:border-white/10 backdrop-blur-md text-xs sm:text-sm font-semibold transition-all hover:scale-105 active:scale-95 shadow-sm cursor-pointer"
-                  >
-                    <span>Mon Espace</span>
-                    <span className="text-blue-600 dark:text-sky-300">→</span>
-                  </button>
-                ) : (
-                  <>
-                    {onEnterDemoMode && (
-                      <button
-                        type="button"
-                        onClick={onEnterDemoMode}
-                        className="hidden xs:flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 hover:text-slate-900 border border-slate-200 dark:bg-white/[0.04] dark:hover:bg-white/[0.08] dark:text-slate-300 dark:hover:text-white dark:border-white/10 backdrop-blur-md text-xs font-medium transition-all cursor-pointer"
+
+                  {/* User / Google Profile Pill -> opens Settings Modal on click (Masqué sur mobile pour éviter le doublon avec la barre inférieure) */}
+                  {userAccount && userAccount.isLoggedIn ? (
+                    <div className="flex items-center gap-1 sm:gap-2 pl-1 sm:pl-2 border-l border-slate-200 dark:border-slate-800/80 shrink-0">
+                      <div
+                        onClick={onOpenProfile || onOpenSettings}
+                        title="Voir mon profil"
+                        className="hidden lg:flex items-center gap-1 sm:gap-2 hover:opacity-90 transition-opacity cursor-pointer text-left shrink-0"
                       >
-                        <GraduationCap className="w-3.5 h-3.5 text-sky-700 dark:text-sky-400 shrink-0" />
-                        <span>Démo</span>
-                      </button>
-                    )}
-                    {/* Bouton discret "Connexion ->" */}
+                        <ProfilePhoto name={displayName} src={getDisplayAvatar(userAccount)} size={34} />
+                        <div className="hidden xl:block">
+                          <p className={`text-xs font-bold leading-tight truncate max-w-[120px] ${effectivePlan === 'plus'
+                              ? 'plus-multicolor-shimmer-text font-black'
+                              : effectivePlan === 'pro'
+                                ? 'gold-shimmer-text font-black'
+                                : 'text-slate-900 dark:text-white'
+                            }`}>{displayName}</p>
+                          <p className="text-[10px] text-cyan-600 dark:text-cyan-400 font-mono truncate max-w-[120px]">
+                            {userAccount.isDemo ? t('demoAccount', lang) : userAccount.email || 'Connecté'}
+                          </p>
+                        </div>
+                      </div>
+
+                      {/* Badge de version : Pro ou Plus, cliquable → page « Abonnements » (refonte 2026-11-30) */}
+                      {effectivePlan === 'plus' ? (
+                        <button
+                          type="button"
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            if (onOpenPlans) onOpenPlans();
+                            else if (onViewPricing) onViewPricing();
+                            else onNavigate('landing');
+                          }}
+                          className="hidden lg:inline-flex items-center gap-1 px-1.5 sm:px-2.5 py-0.5 rounded-full text-[9px] sm:text-[10px] font-black uppercase tracking-wider shrink-0 shadow-xs border bg-gradient-to-r from-amber-500/20 via-sky-400/20 to-cyan-500/20 text-amber-700 dark:text-amber-300 border-amber-500/40 hover:scale-105 active:scale-95 transition-transform cursor-pointer"
+                          title="KONAN Plus actif : voir les abonnements"
+                          aria-label="KONAN Plus actif : voir les abonnements"
+                        >
+                          <Crown className="w-2.5 h-2.5 sm:w-3 sm:h-3 text-amber-500 dark:text-amber-400 shrink-0" />
+                          <span>PLUS</span>
+                        </button>
+                      ) : effectivePlan === 'pro' ? (
+                        <button
+                          type="button"
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            if (onOpenPlans) onOpenPlans();
+                            else if (onViewPricing) onViewPricing();
+                          }}
+                          className="hidden lg:inline-flex items-center gap-1 px-1.5 sm:px-2.5 py-0.5 rounded-full text-[9px] sm:text-[10px] font-black uppercase tracking-wider shrink-0 shadow-sm border bg-gradient-to-r from-amber-400 via-amber-300 to-yellow-400 text-slate-950 border-amber-300/80 hover:scale-105 active:scale-95 transition-transform cursor-pointer"
+                          title="KONAN Pro actif : voir les abonnements"
+                          aria-label="KONAN Pro actif : voir les abonnements"
+                        >
+                          <span>PRO</span>
+                        </button>
+                      ) : (
+                        <div className="flex items-center gap-1 shrink-0">
+                          {(isDemoMode || userAccount?.isDemo) && (
+                            <span
+                              className="inline-flex items-center gap-1 px-1.5 sm:px-2 py-0.5 rounded-full text-[9px] sm:text-[10px] font-bold uppercase tracking-wider shrink-0 shadow-xs border bg-amber-500/15 text-amber-700 dark:text-amber-300 border-amber-500/30 cursor-default select-none"
+                              title="Mode Démo Actif"
+                            >
+                              <GraduationCap className="w-2.5 h-2.5 sm:w-3 sm:h-3 text-amber-500 dark:text-amber-400 shrink-0" />
+                              <span>Démo</span>
+                            </span>
+                          )}
+                          {/* Élève Gratuit : aucun badge à côté de la cloche (demande du 2026-11-16) */}
+                        </div>
+                      )}
+                    </div>
+                  ) : (
+                    <button
+                      onClick={() => onNavigate('auth')}
+                      className="flex items-center gap-1.5 px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-xl bg-white border border-slate-300 hover:border-slate-400 text-slate-700 hover:text-slate-900 dark:bg-slate-900 dark:border-sky-400/40 dark:hover:border-sky-400 dark:text-white text-[11px] sm:text-xs font-semibold shadow-sm cursor-pointer shrink-0 transition-colors"
+                    >
+                      <svg viewBox="0 0 24 24" className="w-3.5 h-3.5 shrink-0">
+                        <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.66-5.17 3.66-9.17z" />
+                        <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.26v3.15C3.27 21.37 7.35 24 12 24z" />
+                        <path fill="#FBBC05" d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.26C.46 8.16 0 9.97 0 12s.46 3.84 1.26 5.42l4.02-3.15z" />
+                        <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.35 0 3.27 2.63 1.26 6.58l4.02 3.15c.95-2.83 3.6-4.98 6.72-4.98z" />
+                      </svg>
+                      <span>Connexion</span>
+                    </button>
+                  )}
+                </>
+              ) : (
+                /* Landing page actions */
+                <div className="flex items-center gap-2 shrink-0">
+                  {userAccount && userAccount.isLoggedIn && !isDemoMode ? (
                     <button
                       type="button"
-                      onClick={() => onNavigate('auth')}
-                      className="flex items-center gap-1.5 px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full bg-sky-50 hover:bg-sky-100 text-sky-800 border border-sky-200 dark:bg-white/[0.08] dark:hover:bg-white/[0.15] dark:text-white dark:border-white/15 backdrop-blur-md text-xs sm:text-sm font-semibold transition-all hover:scale-105 active:scale-95 shadow-sm cursor-pointer"
+                      onClick={() => onNavigate('dashboard')}
+                      className="flex items-center gap-1.5 px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-900 border border-slate-200 dark:bg-white/[0.08] dark:hover:bg-white/[0.15] dark:text-white dark:border-white/10 backdrop-blur-md text-xs sm:text-sm font-semibold transition-all hover:scale-105 active:scale-95 shadow-sm cursor-pointer"
                     >
-                      <span>Connexion</span>
-                      <span className="text-sky-700 dark:text-sky-300">→</span>
+                      <span>Mon Espace</span>
+                      <span className="text-blue-600 dark:text-sky-300">→</span>
                     </button>
-                  </>
-                )}
-              </div>
-            )}
+                  ) : (
+                    <>
+                      {onEnterDemoMode && (
+                        <button
+                          type="button"
+                          onClick={onEnterDemoMode}
+                          className="hidden xs:flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 hover:text-slate-900 border border-slate-200 dark:bg-white/[0.04] dark:hover:bg-white/[0.08] dark:text-slate-300 dark:hover:text-white dark:border-white/10 backdrop-blur-md text-xs font-medium transition-all cursor-pointer"
+                        >
+                          <GraduationCap className="w-3.5 h-3.5 text-sky-700 dark:text-sky-400 shrink-0" />
+                          <span>Démo</span>
+                        </button>
+                      )}
+                      {/* Bouton discret "Connexion ->" */}
+                      <button
+                        type="button"
+                        onClick={() => onNavigate('auth')}
+                        className="flex items-center gap-1.5 px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full bg-sky-50 hover:bg-sky-100 text-sky-800 border border-sky-200 dark:bg-white/[0.08] dark:hover:bg-white/[0.15] dark:text-white dark:border-white/15 backdrop-blur-md text-xs sm:text-sm font-semibold transition-all hover:scale-105 active:scale-95 shadow-sm cursor-pointer"
+                      >
+                        <span>Connexion</span>
+                        <span className="text-sky-700 dark:text-sky-300">→</span>
+                      </button>
+                    </>
+                  )}
+                </div>
+              )}
+            </div>
+
           </div>
 
         </div>
+      </header>
 
-      </div>
-    </header>
-
-    {/* Fixed Bottom Navigation Bar on Mobile (Fini les éléments coupés et zéro bordure noire) */}
-    {activeView !== 'landing' && activeView !== 'auth' && activeView !== 'pro-wizard' && (
-      <nav 
-        role="navigation"
-        aria-label="Navigation principale mobile"
-        className="lg:hidden fixed bottom-0 left-0 right-0 z-50 px-3 pb-[max(0.6rem,env(safe-area-inset-bottom))] pointer-events-none"
-      >
-        {/* KONAN sérieux (fondateur, 2026-12-12) : Accueil · Matières · EDT · Profil. La ligue, les statistiques
+      {/* Fixed Bottom Navigation Bar on Mobile (Fini les éléments coupés et zéro bordure noire) */}
+      {activeView !== 'landing' && activeView !== 'auth' && activeView !== 'pro-wizard' && (
+        <nav
+          role="navigation"
+          aria-label="Navigation principale mobile"
+          className="lg:hidden fixed bottom-0 left-0 right-0 z-50 px-3 pb-[max(0.6rem,env(safe-area-inset-bottom))] pointer-events-none"
+        >
+          {/* KONAN sérieux (fondateur, 2026-12-12) : Accueil · Matières · EDT · Profil. La ligue, les statistiques
             et les réglages sont dans Profil ; les notifications sous la cloche, en haut.
             Design « aube » (2026-12-14) : barre flottante arrondie, l'onglet actif dans une pastille bleue. */}
-        <div className="pointer-events-auto grid grid-cols-4 items-center max-w-md mx-auto h-[66px] px-1.5 rounded-[24px] border border-slate-200/90 bg-white/90 shadow-[0_14px_34px_-14px_rgba(30,64,175,0.35)] backdrop-blur-xl dark:border-white/10 dark:bg-[#0E1830]/90 dark:shadow-[0_14px_34px_-12px_rgba(0,0,0,0.85)]">
-          {mobileItems.map((item) => {
-            const Icon = item.icon;
-            const isActive = activeView === item.id && !isNotificationsOpen;
-            return (
-              <button
-                key={`bottom-${item.id}`}
-                type="button"
-                aria-current={isActive ? 'page' : undefined}
-                onClick={() => {
-                  setIsNotificationsOpen(false);
-                  if (!userAccount?.isLoggedIn && !isDemoMode) onNavigate('auth');
-                  else onNavigate(item.id);
-                }}
-                className={`relative flex flex-col items-center justify-center gap-1 w-full h-full cursor-pointer transition-colors active:scale-95 ${
-                  isActive ? 'text-blue-600 dark:text-blue-300' : 'text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200'
-                }`}
-              >
-                <span className="relative flex h-8 w-14 items-center justify-center">
-                  {isActive && <span className="k-tab-pill absolute inset-0 rounded-full bg-blue-100 dark:bg-blue-500/20" aria-hidden="true" />}
-                  <Icon className="relative w-[22px] h-[22px]" strokeWidth={isActive ? 2.4 : 1.9} />
-                </span>
-                <span className={`font-display text-[11.5px] leading-none ${isActive ? 'font-black' : 'font-bold'}`}>{item.label}</span>
-              </button>
-            );
-          })}
-          <button
-            type="button"
-            onClick={() => {
-              setIsNotificationsOpen(false);
-              if (!userAccount?.isLoggedIn && !isDemoMode) { onNavigate('auth'); return; }
-              (onOpenProfile || onOpenSettings)?.();
-            }}
-            className="flex flex-col items-center justify-center gap-1 w-full h-full cursor-pointer transition-colors active:scale-95 text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200"
-          >
-            <span className="flex h-8 w-14 items-center justify-center">
-              <UserRound className="w-[22px] h-[22px]" strokeWidth={1.9} />
-            </span>
-            <span className="font-display text-[11.5px] font-bold leading-none">Profil</span>
-          </button>
-        </div>
-      </nav>
-    )}
-
-    {isMoreOpen && createPortal(
-      <div className="fixed inset-0 z-[70] flex items-end lg:items-start lg:justify-end lg:pt-20 lg:pr-8" role="dialog" aria-modal="true" aria-label="Plus">
-        <button type="button" aria-label="Fermer" onClick={() => setIsMoreOpen(false)} className="absolute inset-0 bg-slate-950/40 cursor-default" />
-        <div className="relative w-full lg:w-80 rounded-t-3xl lg:rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-2xl px-3 pt-3 pb-[max(1rem,env(safe-area-inset-bottom))]">
-          <div className="mx-auto mb-2 h-1 w-10 rounded-full bg-slate-200 dark:bg-slate-700 lg:hidden" />
-          {([
-            { view: 'analytics' as ActiveAppView, label: 'Statistiques', hint: 'Temps de travail et progrès', Icon: BarChart3 },
-            { view: 'subjects' as ActiveAppView, label: 'Réglages des matières', hint: 'Coefficients, dates d’examen', Icon: Settings2 },
-          ]).map(({ view, label, hint, Icon }) => (
+          <div className="pointer-events-auto grid grid-cols-5 items-center max-w-md mx-auto h-[66px] px-1.5 rounded-[24px] border border-slate-200/90 bg-white/90 shadow-[0_14px_34px_-14px_rgba(30,64,175,0.35)] backdrop-blur-xl dark:border-white/10 dark:bg-[#0E1830]/90 dark:shadow-[0_14px_34px_-12px_rgba(0,0,0,0.85)]">
+            {mobileItems.map((item) => {
+              const Icon = item.icon;
+              const isActive = activeView === item.id && !isNotificationsOpen;
+              return (
+                <button
+                  key={`bottom-${item.id}`}
+                  type="button"
+                  aria-current={isActive ? 'page' : undefined}
+                  onClick={() => {
+                    setIsNotificationsOpen(false);
+                    if (!userAccount?.isLoggedIn && !isDemoMode) onNavigate('auth');
+                    else onNavigate(item.id);
+                  }}
+                  className={`relative flex flex-col items-center justify-center gap-1 w-full h-full cursor-pointer transition-colors active:scale-95 ${isActive ? 'text-blue-600 dark:text-blue-300' : 'text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200'
+                    }`}
+                >
+                  <span className="relative flex h-8 w-14 items-center justify-center">
+                    {isActive && <span className="k-tab-pill absolute inset-0 rounded-full bg-blue-100 dark:bg-blue-500/20" aria-hidden="true" />}
+                    <Icon className="relative w-[22px] h-[22px]" strokeWidth={isActive ? 2.4 : 1.9} />
+                  </span>
+                  <span className={`font-display text-[11.5px] leading-none ${isActive ? 'font-black' : 'font-bold'}`}>{item.label}</span>
+                </button>
+              );
+            })}
             <button
-              key={view}
               type="button"
-              onClick={() => goTo(view)}
-              className={`w-full flex items-center gap-3 px-3 py-3 rounded-xl text-left cursor-pointer ${
-                activeView === view ? 'bg-slate-100 dark:bg-slate-800' : 'hover:bg-slate-50 dark:hover:bg-slate-800/60'
-              }`}
+              onClick={() => {
+                setIsNotificationsOpen(false);
+                if (!userAccount?.isLoggedIn && !isDemoMode) { onNavigate('auth'); return; }
+                (onOpenProfile || onOpenSettings)?.();
+              }}
+              className="flex flex-col items-center justify-center gap-1 w-full h-full cursor-pointer transition-colors active:scale-95 text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200"
             >
-              <Icon className="w-5 h-5 text-slate-600 dark:text-slate-300 shrink-0" />
-              <span className="min-w-0">
-                <span className="block text-[14px] font-bold text-slate-900 dark:text-white">{label}</span>
-                <span className="block text-[12px] font-medium text-slate-500 dark:text-slate-400">{hint}</span>
+              <span className="flex h-8 w-14 items-center justify-center">
+                <UserRound className="w-[22px] h-[22px]" strokeWidth={1.9} />
               </span>
+              <span className="font-display text-[11.5px] font-bold leading-none">Profil</span>
             </button>
-          ))}
-          {onOpenShop && (
-            <button
-              type="button"
-              onClick={() => { soundFX.playCheckmarkPop(); setIsMoreOpen(false); onOpenShop(); }}
-              className="w-full flex items-center gap-3 px-3 py-3 rounded-xl text-left hover:bg-slate-50 dark:hover:bg-slate-800/60 cursor-pointer"
-            >
-              <Store className="w-5 h-5 text-slate-600 dark:text-slate-300 shrink-0" />
-              <span className="flex-1 text-[14px] font-bold text-slate-900 dark:text-white">Boutique</span>
-              {typeof gold === 'number' && (
-                <span className="flex items-center gap-1 text-[13px] font-black tabular-nums text-amber-700 dark:text-amber-300">
-                  <GoldCoinIcon size={15} /> {gold.toLocaleString('fr-FR')}
+          </div>
+        </nav>
+      )}
+
+      {isMoreOpen && createPortal(
+        <div className="fixed inset-0 z-[70] flex items-end lg:items-start lg:justify-end lg:pt-20 lg:pr-8" role="dialog" aria-modal="true" aria-label="Plus">
+          <button type="button" aria-label="Fermer" onClick={() => setIsMoreOpen(false)} className="absolute inset-0 bg-slate-950/40 cursor-default" />
+          <div className="relative w-full lg:w-80 rounded-t-3xl lg:rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-2xl px-3 pt-3 pb-[max(1rem,env(safe-area-inset-bottom))]">
+            <div className="mx-auto mb-2 h-1 w-10 rounded-full bg-slate-200 dark:bg-slate-700 lg:hidden" />
+            {([
+              { view: 'analytics' as ActiveAppView, label: 'Statistiques', hint: 'Temps de travail et progrès', Icon: BarChart3 },
+              { view: 'subjects' as ActiveAppView, label: 'Réglages des matières', hint: 'Coefficients, dates d’examen', Icon: Settings2 },
+            ]).map(({ view, label, hint, Icon }) => (
+              <button
+                key={view}
+                type="button"
+                onClick={() => goTo(view)}
+                className={`w-full flex items-center gap-3 px-3 py-3 rounded-xl text-left cursor-pointer ${activeView === view ? 'bg-slate-100 dark:bg-slate-800' : 'hover:bg-slate-50 dark:hover:bg-slate-800/60'
+                  }`}
+              >
+                <Icon className="w-5 h-5 text-slate-600 dark:text-slate-300 shrink-0" />
+                <span className="min-w-0">
+                  <span className="block text-[14px] font-bold text-slate-900 dark:text-white">{label}</span>
+                  <span className="block text-[12px] font-medium text-slate-500 dark:text-slate-400">{hint}</span>
                 </span>
-              )}
-            </button>
-          )}
-          {(onOpenProfile || onOpenSettings) && (
-            <button
-              type="button"
-              onClick={() => { soundFX.playCheckmarkPop(); setIsMoreOpen(false); (onOpenProfile || onOpenSettings)?.(); }}
-              className="w-full flex items-center gap-3 px-3 py-3 rounded-xl text-left hover:bg-slate-50 dark:hover:bg-slate-800/60 cursor-pointer"
-            >
-              <UserRound className="w-5 h-5 text-slate-600 dark:text-slate-300 shrink-0" />
-              <span className="text-[14px] font-bold text-slate-900 dark:text-white">Profil et paramètres</span>
-            </button>
-          )}
-        </div>
-      </div>,
-      document.body
-    )}
+              </button>
+            ))}
+            {onOpenShop && (
+              <button
+                type="button"
+                onClick={() => { soundFX.playCheckmarkPop(); setIsMoreOpen(false); onOpenShop(); }}
+                className="w-full flex items-center gap-3 px-3 py-3 rounded-xl text-left hover:bg-slate-50 dark:hover:bg-slate-800/60 cursor-pointer"
+              >
+                <Store className="w-5 h-5 text-slate-600 dark:text-slate-300 shrink-0" />
+                <span className="flex-1 text-[14px] font-bold text-slate-900 dark:text-white">Boutique</span>
+                {typeof gold === 'number' && (
+                  <span className="flex items-center gap-1 text-[13px] font-black tabular-nums text-amber-700 dark:text-amber-300">
+                    <GoldCoinIcon size={15} /> {gold.toLocaleString('fr-FR')}
+                  </span>
+                )}
+              </button>
+            )}
+            {(onOpenProfile || onOpenSettings) && (
+              <button
+                type="button"
+                onClick={() => { soundFX.playCheckmarkPop(); setIsMoreOpen(false); (onOpenProfile || onOpenSettings)?.(); }}
+                className="w-full flex items-center gap-3 px-3 py-3 rounded-xl text-left hover:bg-slate-50 dark:hover:bg-slate-800/60 cursor-pointer"
+              >
+                <UserRound className="w-5 h-5 text-slate-600 dark:text-slate-300 shrink-0" />
+                <span className="text-[14px] font-bold text-slate-900 dark:text-white">Profil et paramètres</span>
+              </button>
+            )}
+          </div>
+        </div>,
+        document.body
+      )}
 
       {/* Modal d'authentification administrateur */}
       {showAdminModal && createPortal(
@@ -1401,6 +1390,6 @@ export const Navbar: React.FC<NavbarProps> = ({
         </div>,
         document.body
       )}
-  </>
-);
+    </>
+  );
 };

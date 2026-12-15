@@ -34,6 +34,15 @@ export function nextNameChangeAt(lastChangeIso, nowMs = Date.now()) {
 
 const strip = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 
+/**
+ * Un texte contient-il un mot interdit (même liste que les noms) ? Utilisé aussi par la communauté
+ * (_communityRules.js), avec des exceptions : des mots de cours (« sexe » en SVT, « Hitler » en Histoire…).
+ */
+export function hasBannedWord(text, allowed = new Set()) {
+  const words = strip(text).split(/[^a-z0-9]+/).filter(Boolean);
+  return words.some((w) => BANNED.has(w) && !allowed.has(w));
+}
+
 /** @returns {{ ok: true, name: string } | { ok: false, reason: string }} */
 export function checkStudentName(raw) {
   const name = String(raw || '').replace(/\s+/g, ' ').trim();

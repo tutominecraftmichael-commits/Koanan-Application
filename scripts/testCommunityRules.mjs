@@ -1,0 +1,46 @@
+import { checkCommunityText, cleanQuestionSnapshot, classKey } from '../api/_communityRules.js';
+let fail = 0;
+const t = (txt, want) => {
+  const r = checkCommunityText(txt, 280, { allowEmpty: true });
+  const got = r.ok ? 'ok' : r.reason;
+  if (got !== want) fail++;
+  console.log(got === want ? 'OK  ' : 'FAIL', JSON.stringify(txt), '→', got);
+};
+// permis
+t("Je ne comprends pas pourquoi on utilise cette formule ici...", 'ok');
+t("C'est pas bête comme méthode !", 'ok');
+t('Le match nul en probabilité, on le compte ?', 'ok');
+t("Je ne le trouve nulle part dans le cours", 'ok');
+t('Détermination du sexe chez les mammifères : je bloque', 'ok');
+t("Pourquoi Hitler a envahi la Pologne ?", 'ok');
+t('La Négritude, le mot nègre chez Césaire', 'ok');
+t("L'empire mongol au XIIIe siècle", 'ok');
+t('mdr j’ai enfin compris', 'ok');
+t('Bravo, tu vas gérer 💪', 'ok');
+t('', 'ok');
+t('La population est de 100 000 000 habitants', 'ok');
+t('N = 6,02 . 10^23 et 1 000 000 000', 'ok');
+t('u_n = 0,5 n + 3 donc u_10 = 8', 'ok');
+t('appelle +225 07 07 07 07 07', 'LINK');
+t('mon num 0707070707', 'LINK');
+t('06 12 34 56 78', 'LINK');
+// refusés
+t("t'es nul", 'MOCKING');
+t('T’es trop bête frère', 'MOCKING');
+t('tu es vraiment nulle', 'MOCKING');
+t('quel idiot', 'MOCKING');
+t('même ça tu sais pas ?', 'MOCKING');
+t('ptdr', 'MOCKING');
+t('hahahaha', 'MOCKING');
+t('connard', 'MOCKING');
+t('Écris-moi sur wa 07 07 07 07 07', 'LINK');
+t('va sur www.site.com', 'LINK');
+t('x'.repeat(300), 'TOO_LONG');
+const s = cleanQuestionSnapshot({ prompt: 'Calcule $2+2$', options: ['3', '4', ''], exerciseType: 'qcm', correctAnswerIndex: 1, explanation: 'secret' });
+const okSnap = JSON.stringify(s) === JSON.stringify({ prompt: 'Calcule $2+2$', options: ['3', '4'], exerciseType: 'qcm' });
+if (!okSnap) fail++;
+console.log(okSnap ? 'OK  ' : 'FAIL', 'snapshot sans réponse', JSON.stringify(s));
+const ck = classKey('Tle D') === classKey('tle  d') && classKey('ENTD 2') === 'entd 2';
+if (!ck) fail++;
+console.log(ck ? 'OK  ' : 'FAIL', 'classKey');
+console.log(fail ? `${fail} ÉCHEC(S)` : 'TOUT OK');

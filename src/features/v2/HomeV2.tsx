@@ -13,6 +13,7 @@ import { RhythmCard } from './RhythmCard';
 import { HomeHero } from './HomeHero';
 import { SubjectTile } from './SubjectGlyph';
 import { IconTile } from '../onboarding/burnout/ui';
+import { DailyCheckIn } from '../checkin/DailyCheckIn';
 
 /**
  * Accueil, KONAN sérieux (fondateur, 2026-12-12 ; maquette « KONAN sérieux » validée) :
@@ -267,6 +268,9 @@ export const HomeV2: React.FC<Props> = ({
           onSaved={() => { setProfOpen(false); refresh(); }}
         />
       )}
+
+      {/* « Comment était ta journée ? » : après une journée chargée, 16 h 30 – 21 h 30, au plus une fois en 48 h */}
+      <DailyCheckIn userId={userId} classSlots={classSlots} classLabel={classLabel} />
     </div>
   );
 };
