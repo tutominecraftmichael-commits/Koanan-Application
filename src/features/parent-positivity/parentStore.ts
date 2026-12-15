@@ -8,7 +8,7 @@
 import { CANDLE_EVENT, getCandleHistory, getCandleSnapshot } from '../../lib/candle';
 import { lessonsDoneTodayBySubject } from '../../lib/studyOrganizer';
 import { localYmd } from '../../lib/curriculum/reviewMemory';
-import type { ParentEncouragement, ParentShareConfig } from './parentTypes';
+import type { ParentEncouragement, ParentReportState, ParentShareConfig } from './parentTypes';
 
 const CFG_KEY = (uid: string) => `konan_parent_cfg_v1_${uid}`;
 const TOASTED_KEY = (uid: string) => `konan_parent_toasted_v1_${uid}`;
@@ -16,9 +16,9 @@ export const PARENT_TOAST_EVENT = 'konan-parent-encouragement';
 /** Ouvrir la carte « La Positivité » du Profil (depuis le check-in) */
 export const PARENT_OPEN_EVENT = 'konan-open-parent-link';
 
-export interface ParentInboxState { encouragements: ParentEncouragement[]; unread: number; config: ParentShareConfig | null }
+export interface ParentInboxState { encouragements: ParentEncouragement[]; unread: number; config: ParentShareConfig | null; report: ParentReportState | null }
 
-let state: ParentInboxState = { encouragements: [], unread: 0, config: null };
+let state: ParentInboxState = { encouragements: [], unread: 0, config: null, report: null };
 const listeners = new Set<() => void>();
 const emit = () => listeners.forEach((l) => l());
 export const subscribeParent = (l: () => void) => { listeners.add(l); return () => { listeners.delete(l); }; };
@@ -63,8 +63,13 @@ export async function refreshParent(uid: string) {
   const r = await fetchParentState();
   if (!r.ok) return;
   cacheConfig(uid, r.data.config);
-  setState({ encouragements: r.data.encouragements || [] });
+  setState({ encouragements: r.data.encouragements || [], report: r.data.report || null });
   announce(uid, r.data.encouragements || []);
+}
+
+/** Bilan e-mail : nouvel état après une invitation ou un retrait. */
+export function setParentReport(report: ParentReportState | null) {
+  setState({ report });
 }
 
 /** Un encouragement simulé (mode test) arrive comme un vrai. */
@@ -85,7 +90,8 @@ let lastSync = 0;
 /** Envoie les efforts du jour (si le lien existe et est actif). */
 export async function syncParentEfforts(uid: string, { force = false, energyAlert = false } = {}) {
   const cfg = readCachedConfig(uid);
-  if (!cfg?.isEnabled) return;
+  // Efforts envoyés si le lien est actif, ou si un parent reçoit le bilan de la semaine par e-mail
+  if (!cfg || (!cfg.isEnabled && state.report?.status !== 'confirmed')) return;
   if (energyAlert && !cfg.shareEnergyAlert) energyAlert = false;
   if (!force && !energyAlert && Date.now() - lastSync < 10 * 60 * 1000) return;
   lastSync = Date.now();
@@ -93,19 +99,21 @@ export async function syncParentEfforts(uid: string, { force = false, energyAler
   const history = getCandleHistory(uid);
   const today = new Date();
   let activeDays7 = 0;
+  const subjects = new Set<string>();
   for (let i = 0; i < 7; i++) {
     const d = localYmd(new Date(today.getFullYear(), today.getMonth(), today.getDate() - i));
     if ((history[d] || []).length > 0) activeDays7 += 1;
+    (history[d] || []).forEach((s) => subjects.add(s));
   }
   const lessonsToday = Object.values(lessonsDoneTodayBySubject(uid)).reduce((s, n) => s + n, 0);
   const { syncParentStats } = await import('./parentApi');
-  await syncParentStats({ day: localYmd(today), streak: candle.streak, litToday: candle.litToday, lessonsToday, activeDays7, energyAlert });
+  await syncParentStats({ day: localYmd(today), streak: candle.streak, litToday: candle.litToday, lessonsToday, activeDays7, subjects7: [...subjects].slice(0, 12), energyAlert });
 }
 
 /** Démarre la surveillance (une fois, pour l'élève connecté). Renvoie la fonction d'arrêt. */
 export function startParentRuntime(uid: string): () => void {
   const cached = readCachedConfig(uid);
-  setState({ config: cached, encouragements: [] });
+  setState({ config: cached, encouragements: [], report: null });
   if (!cached) {
     // Lien peut-être créé sur un autre téléphone : une vérification par jour suffit
     const key = `konan_parent_checked_v1_${uid}`;

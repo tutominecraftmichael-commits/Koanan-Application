@@ -260,13 +260,30 @@ export default async function handler(req, res) {
     }
   }
 
+  // Bilan de la semaine par e-mail (fondateur, 2026-12-15) : le parent accepte ou arrête, sans compte (jeton de l'e-mail)
+  if (body?.action === 'parent_report_view' || body?.action === 'parent_report_decide') {
+    try {
+      const db = await getDb();
+      const r = await import('./_parentReport.js');
+      const tok = str(String(body.token || ''), 60);
+      const out = body.action === 'parent_report_view' ? await r.reportView(db, tok) : await r.reportDecide(db, tok, body.accept === true);
+      if (out?.error) return send(res, out.error === 'NOT_FOUND' ? 404 : 409, { success: false, ...out });
+      return send(res, 200, { success: true, ...out });
+    } catch (err) {
+      console.error('[league/parent-report]', err?.message || err);
+      return send(res, 500, { success: false, error: 'SERVER_ERROR' });
+    }
+  }
+
   const authHeader = String(req.headers.authorization || '');
   const token = authHeader.startsWith('Bearer ') ? authHeader.slice(7).trim() : '';
   let uid;
   let admin = false;
+  let userEmail = '';
   try {
     const payload = await verifyFirebaseIdToken(token);
     uid = payload.sub;
+    userEmail = String(payload.email || '');
     admin = isAdminPayload(payload); // compte administrateur : Pro (énergie illimitée, avatars Pro…)
   } catch (e) {
     return send(res, 401, { success: false, error: e?.message === 'TOKEN_EXPIRED' ? 'TOKEN_EXPIRED' : 'UNAUTHORIZED' });
@@ -423,7 +440,7 @@ export default async function handler(req, res) {
   }
 
   // « La Positivité » (étape 3) : côté élève (lien parents, efforts partagés, encouragements reçus)
-  const PARENT_ACTIONS = ['parent_state', 'parent_config', 'parent_reset', 'parent_sync', 'parent_read', 'parent_test'];
+  const PARENT_ACTIONS = ['parent_state', 'parent_config', 'parent_reset', 'parent_sync', 'parent_read', 'parent_test', 'parent_email_invite', 'parent_email_remove', 'parent_report_test'];
   if (PARENT_ACTIONS.includes(body?.action)) {
     try {
       const db = await getDb();
@@ -437,6 +454,20 @@ export default async function handler(req, res) {
       } else if (a === 'parent_reset') out = await p.resetParentToken(db, uid);
       else if (a === 'parent_sync') out = await p.syncParentStats(db, uid, body);
       else if (a === 'parent_read') out = await p.markParentRead(db, uid);
+      else if (a === 'parent_email_invite' || a === 'parent_email_remove' || a === 'parent_report_test') {
+        const r = await import('./_parentReport.js');
+        if (a === 'parent_report_test') {
+          // Administrateur : un exemple de bilan envoyé à sa propre adresse (pour voir l'e-mail)
+          out = admin ? await r.sendSampleReport(db, uid, userEmail, { origin: String(req.headers.origin || '') }) : { error: 'ADMIN_ONLY' };
+        } else if (a === 'parent_email_remove') out = await r.removeParentEmail(db, uid);
+        else {
+          const lp = await leagueCol(db, 'league_players').doc(uid).get().catch(() => null);
+          out = await r.inviteParentByEmail(db, uid, str(String(body.email || ''), 254), {
+            name: (lp?.exists && lp.get('displayName')) || str(String(body.name || ''), 60),
+            origin: String(req.headers.origin || ''),
+          });
+        }
+      }
       else out = admin ? await p.testParentEncouragement(db, uid) : { error: 'ADMIN_ONLY' };
       if (out?.error) return send(res, out.error === 'NOT_FOUND' ? 404 : 409, { success: false, ...out });
       return send(res, 200, { success: true, ...out });

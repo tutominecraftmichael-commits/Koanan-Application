@@ -24,6 +24,13 @@ export interface ParentEncouragement {
   test?: boolean;
 }
 
+/** Bilan de la semaine par e-mail (fondateur, 2026-12-15) : adresse masquée, en attente ou acceptée par le parent. */
+export interface ParentReportState {
+  email: string;
+  status: 'pending' | 'confirmed';
+  invitedAt?: number | null;
+}
+
 /** Ce que voit le parent (efforts positifs seulement). */
 export interface ParentPublicView {
   firstName: string;
