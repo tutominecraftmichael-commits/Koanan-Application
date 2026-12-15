@@ -358,6 +358,8 @@ export type ActiveAppView =
   | 'tutor'
   | 'exam'
   | 'league'
+  /** Communauté d'entraide (étape 2, 2026-12-15) : questions de cours partagées et check-ins */
+  | 'community'
   | 'pro-wizard'
   | 'admin';
 

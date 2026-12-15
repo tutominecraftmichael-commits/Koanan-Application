@@ -270,7 +270,7 @@ export const HomeV2: React.FC<Props> = ({
       )}
 
       {/* « Comment était ta journée ? » : après une journée chargée, 16 h 30 – 21 h 30, au plus une fois en 48 h */}
-      <DailyCheckIn userId={userId} classSlots={classSlots} />
+      <DailyCheckIn userId={userId} classSlots={classSlots} classLabel={classLabel} />
     </div>
   );
 };

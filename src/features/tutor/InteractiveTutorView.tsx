@@ -73,6 +73,7 @@ import { FeynmanChallenge } from './FeynmanChallenge';
 import { pullLearning, startLearningSync } from '../../lib/curriculum/learningCloudSync';
 import { MathRenderer, VisualSchemaRenderer, SmartKeyFormulaBox } from '../../components/common/MathRenderer';
 import { MatchPairsExercise } from './MatchPairsExercise';
+import { AskCommunityButton } from '../community/AskCommunity';
 import { ChapterTransitionScreen } from './ChapterTransitionScreen';
 import { FullscreenReturnIcon, KonanSays, LessonFlame, LessonProgressBar, LessonStreakLine } from './lessonUi';
 import { KonanMascot } from '../../components/common/KonanMascot';
@@ -2383,7 +2384,7 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
 
           {/* PARTIE 2 (maquette « KONAN sérieux ») : la question, posée simplement, puis les réponses */}
           <div className="space-y-4 pt-2">
-            <div className="flex items-center justify-between gap-2">
+            <div className="flex flex-wrap items-center justify-between gap-2">
               <span className="k-label">
                 {phase === 'warmup'
                   ? `Révision ${warmupIndex + 1} sur ${warmupItems.length}`
@@ -2391,12 +2392,22 @@ export const InteractiveTutorView: React.FC<InteractiveTutorViewProps> = ({
                   ? `Question ${activeStepIndex + 1} sur ${totalSteps} · Vrai ou faux`
                   : `Question ${activeStepIndex + 1} sur ${totalSteps}`}
               </span>
-              {phase === 'catchup' && (
-                <span className="text-[12px] font-semibold uppercase tracking-[0.06em] text-orange-800 dark:text-orange-300 flex items-center gap-1">
-                  <RotateCcw className="w-3.5 h-3.5" aria-hidden="true" />
-                  <span>Rattrapage</span>
-                </span>
-              )}
+              <span className="flex items-center gap-2">
+                {phase === 'catchup' && (
+                  <span className="text-[12px] font-semibold uppercase tracking-[0.06em] text-orange-800 dark:text-orange-300 flex items-center gap-1">
+                    <RotateCcw className="w-3.5 h-3.5" aria-hidden="true" />
+                    <span>Rattrapage</span>
+                  </span>
+                )}
+                {/* Communauté d'entraide (étape 2) : partager cette question (sans la réponse), la leçon continue */}
+                {userId && userId !== 'local_student' && (
+                  <AskCommunityButton
+                    exercise={activeExercise}
+                    subject={subjectTitle}
+                    chapterTitle={(phase === 'warmup' ? warmupItem?.point.title : currentItem?.chapterTitle) || currentPoint?.title || ''}
+                  />
+                )}
+              </span>
             </div>
 
             {/* KONAN pose la question (avant : l'ancien cube) ; il réagit quand l'élève a répondu */}

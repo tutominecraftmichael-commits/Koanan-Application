@@ -357,6 +357,30 @@ export default async function handler(req, res) {
     }
   }
 
+  // Communauté d'entraide (étape 2, 2026-12-15) : questions de cours partagées et check-ins, réponses, réactions
+  const COMMUNITY_ACTIONS = ['community_list', 'community_question', 'community_checkin', 'community_react', 'community_reply', 'community_accept', 'community_delete'];
+  if (COMMUNITY_ACTIONS.includes(body?.action)) {
+    try {
+      const db = await getDb();
+      const c = await import('./_community.js');
+      const id = str(String(body.id || ''), 140);
+      const a = body.action;
+      let out;
+      if (a === 'community_list') out = await c.communityList(db, uid);
+      else if (a === 'community_question') out = await c.postQuestion(db, uid, body);
+      else if (a === 'community_checkin') out = await c.postCheckIn(db, uid, body);
+      else if (a === 'community_react') out = await c.reactPost(db, uid, id, body.reaction ?? null);
+      else if (a === 'community_reply') out = await c.replyPost(db, uid, id, body.text);
+      else if (a === 'community_accept') out = await c.acceptReply(db, uid, id, str(String(body.replyId || ''), 40));
+      else out = await c.deletePost(db, uid, id);
+      if (out?.error) return send(res, out.error === 'NOT_FOUND' ? 404 : 409, { success: false, ...out });
+      return send(res, 200, { success: true, ...out });
+    } catch (err) {
+      console.error('[league/community]', err?.message || err);
+      return send(res, 500, { success: false, error: String(err?.message || 'SERVER_ERROR').slice(0, 120) });
+    }
+  }
+
   // Course aux Questions (mini-jeu, 2026-12-03) : le serveur arbitre la course et verse les récompenses
   const DUEL_ACTIONS = ['duel_stats', 'duel_start', 'duel_finish', 'duel_search', 'duel_search_cancel', 'duel_live_state', 'duel_play', 'duel_react',
     'duel_invite', 'duel_invite_status', 'duel_invite_cancel', 'duel_invite_respond'];

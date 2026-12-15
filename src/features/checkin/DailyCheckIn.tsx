@@ -4,6 +4,7 @@ import type { ClassSlot } from '../../types';
 import { HOMEWORK_EVENT, listHomework } from '../../lib/homework';
 import { localYmd } from '../../lib/curriculum/reviewMemory';
 import { KonanMascot } from '../../components/common/KonanMascot';
+import { checkCommunityText, communityErrorMessage } from '../../../api/_communityRules.js';
 import {
   dayLoad, dismissCheckIn, readCheckInHistory, saveCheckIn, shouldTriggerDailyCheckIn,
   type CheckInMood, type CheckInVisibility, type DayLoad,
@@ -47,11 +48,13 @@ const hasEvaluationToday = (uid: string, now: Date) => {
 interface Props {
   userId: string;
   classSlots?: ClassSlot[];
+  /** Classe affichée sur le post partagé (si la fiche de ligue n'en a pas) */
+  classLabel?: string;
   /** Aperçu / tests : ouvre la feuille sans vérifier l'heure ni la charge. */
   forceOpen?: boolean;
 }
 
-export const DailyCheckIn: React.FC<Props> = ({ userId, classSlots, forceOpen = false }) => {
+export const DailyCheckIn: React.FC<Props> = ({ userId, classSlots, classLabel, forceOpen = false }) => {
   const [open, setOpen] = useState(false);
   const [shown, setShown] = useState(false); // pour l'animation d'entrée / sortie
   const [load, setLoad] = useState<DayLoad>({ subjects: 0, hours: 0, hasEvaluation: false });
@@ -59,6 +62,7 @@ export const DailyCheckIn: React.FC<Props> = ({ userId, classSlots, forceOpen = 
   const [message, setMessage] = useState('');
   const [visibility, setVisibility] = useState<CheckInVisibility>('private');
   const [reassure, setReassure] = useState<string | null>(null);
+  const [error, setError] = useState('');
   const timers = useRef<number[]>([]);
 
   // Vérifie à l'ouverture de l'accueil, au retour dans l'appli, à chaque devoir noté et toutes les minutes
@@ -100,6 +104,7 @@ export const DailyCheckIn: React.FC<Props> = ({ userId, classSlots, forceOpen = 
       setMessage('');
       setVisibility('private');
       setReassure(null);
+      setError('');
     }, 250));
   }, []);
 
@@ -110,7 +115,16 @@ export const DailyCheckIn: React.FC<Props> = ({ userId, classSlots, forceOpen = 
 
   const submit = () => {
     if (!mood) return;
-    saveCheckIn(userId, { mood, message, visibility, dayLoadHours: load.hours });
+    // Partagé : mêmes règles que la communauté (pas d'insulte, de moquerie, de lien ni de numéro)
+    if (visibility !== 'private') {
+      const check = checkCommunityText(message, 280, { allowEmpty: true });
+      if (!check.ok) { setError(communityErrorMessage(check.reason)); return; }
+    }
+    const entry = saveCheckIn(userId, { mood, message, visibility, dayLoadHours: load.hours });
+    if (entry.visibility !== 'private') {
+      // Publication dans la Communauté en arrière-plan ; hors connexion, elle partira à l'ouverture du fil
+      void import('../community/communityApi').then((m) => m.shareCheckIn(userId, entry, classLabel)).catch(() => {});
+    }
     if (mood === 'tired' || mood === 'hard') {
       setReassure(REASSURE[mood]);
       timers.current.push(window.setTimeout(close, 2000));
@@ -180,7 +194,7 @@ export const DailyCheckIn: React.FC<Props> = ({ userId, classSlots, forceOpen = 
             </button>
             <textarea
               value={message}
-              onChange={(e) => setMessage(e.target.value)}
+              onChange={(e) => { setMessage(e.target.value); setError(''); }}
               maxLength={280}
               rows={3}
               placeholder={positive ? "Partage ta victoire (ex : J'ai eu 16/20 au devoir de Maths !)" : "Qu'est-ce qui a été dur aujourd'hui ? Vide ton sac..."}
@@ -208,9 +222,10 @@ export const DailyCheckIn: React.FC<Props> = ({ userId, classSlots, forceOpen = 
             </div>
             {sharing && (
               <p className="mt-2 text-xs text-slate-500 dark:text-slate-400">
-                Le fil d'entraide arrive bientôt : ton message y sera partagé dès son ouverture.
+                {visibility === 'friends' ? 'Visible par tes amis dans l’onglet Entraide.' : 'Visible par tous dans l’onglet Entraide (prénom et classe seulement).'}
               </p>
             )}
+            {error && <p className="mt-2 text-xs font-semibold text-rose-600 dark:text-rose-300" role="alert">{error}</p>}
             <button
               type="button"
               onClick={submit}

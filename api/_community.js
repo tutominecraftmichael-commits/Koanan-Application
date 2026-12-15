@@ -1,0 +1,221 @@
+/**
+ * Communauté d'entraide (fondateur, étape 2, 2026-12-15) : questions de cours partagées depuis une mini-leçon
+ * et check-ins (« Comment était ta journée ? ») partagés avec les amis ou tout le monde.
+ *
+ * - Aucune publication libre : un post est soit une question (énoncé copié de la leçon, sans la réponse),
+ *   soit un check-in.
+ * - Tout le monde peut réagir (💡 / 💪 / 🔥) et répondre ; l'auteur d'une question valide la meilleure explication.
+ * - Protection des élèves : prénom, avatar et classe seulement (jamais l'école ni la ville). Textes vérifiés
+ *   (insultes, moqueries, liens, numéros) avec les mêmes règles que l'appli (_communityRules.js).
+ * - Limites par jour (questions, check-ins, réponses) tenues par le serveur.
+ * Le préfixe « _ » empêche Vercel d'en faire une route (appelé par /api/league, actions community_*).
+ */
+import { FieldPath, FieldValue } from 'firebase-admin/firestore';
+import { leagueCol } from './_leagueRules.js';
+import { firstNameOf } from './_feed.js';
+import { COMMUNITY_LIMITS as L, COMMUNITY_REACTIONS, checkCommunityText, classKey, cleanQuestionSnapshot } from './_communityRules.js';
+
+const postsCol = (db) => leagueCol(db, 'community');
+const quotaCol = (db) => leagueCol(db, 'community_quota');
+const friendsCol = (db) => leagueCol(db, 'friendships');
+const PAGE = 80;
+const MOODS = ['great', 'ok', 'tired', 'hard'];
+const dayKeyOf = (ms) => new Date(ms).toISOString().slice(0, 10);
+const newId = (nowMs) => `${nowMs.toString(36)}${Math.random().toString(36).slice(2, 8)}`;
+
+/** Auteur vu par les autres : prénom, classe, avatar (fiche de ligue). */
+async function authorOf(db, uid, fallbackClass = '') {
+  const lp = await leagueCol(db, 'league_players').doc(uid).get().catch(() => null);
+  const d = lp?.exists ? lp.data() : {};
+  return {
+    authorName: firstNameOf(d.displayName),
+    authorClass: String(d.classLabel || fallbackClass || '').slice(0, 24),
+    avatarConfig: d.avatarConfig || null,
+    konanId: String(d.konanId || ''),
+  };
+}
+
+/** Compte du jour (questions, check-ins, réponses) ; refuse au-delà de la limite. Transaction. */
+async function takeQuota(db, uid, kind, max, nowMs) {
+  const ref = quotaCol(db).doc(uid);
+  const day = dayKeyOf(nowMs);
+  return db.runTransaction(async (tx) => {
+    const snap = await tx.get(ref);
+    const cur = snap.exists && snap.get('day') === day ? snap.data() : { day };
+    const used = Number(cur[kind]) || 0;
+    if (used >= max) return false;
+    tx.set(ref, { ...cur, day, [kind]: used + 1 }, { merge: false });
+    return true;
+  });
+}
+
+function reactionCounts(map) {
+  const out = { support: 0, helpful: 0, celebrate: 0 };
+  for (const r of Object.values(map || {})) if (COMMUNITY_REACTIONS.includes(r)) out[r] += 1;
+  return out;
+}
+
+/** Post tel que l'appli le reçoit (pas d'uid des autres élèves). */
+function view(doc, uid, { friends, myClass }) {
+  const x = doc.data();
+  const mine = x.uid === uid;
+  return {
+    id: doc.id,
+    type: x.type,
+    authorName: x.authorName || 'Un élève',
+    authorClass: x.authorClass || '',
+    avatarConfig: x.avatarConfig || null,
+    konanId: x.konanId || '',
+    createdAt: x.createdAt,
+    subject: x.subject || undefined,
+    chapterTitle: x.chapterTitle || undefined,
+    questionSnapshot: x.questionSnapshot || undefined,
+    mood: x.mood || undefined,
+    content: x.content || '',
+    visibility: x.visibility === 'friends' ? 'friends' : 'public',
+    reactions: reactionCounts(x.reactionsBy),
+    myReaction: (x.reactionsBy || {})[uid] || null,
+    replies: (Array.isArray(x.replies) ? x.replies : []).map((r) => ({
+      id: r.id, authorName: r.authorName, authorClass: r.authorClass || '', text: r.text, createdAt: r.createdAt,
+      isAcceptedAnswer: Boolean(r.isAcceptedAnswer), mine: r.uid === uid,
+    })),
+    mine,
+    relation: mine ? 'me' : friends.has(x.uid) ? 'friend' : 'world',
+    sameClass: Boolean(myClass) && classKey(x.authorClass) === myClass,
+  };
+}
+
+/** Le fil : posts récents ; les check-ins « amis » ne sont montrés qu'aux amis de l'auteur (et à lui). */
+export async function communityList(db, uid) {
+  const [snap, frSnap, me] = await Promise.all([
+    postsCol(db).orderBy('at', 'desc').limit(PAGE).get(),
+    friendsCol(db).doc(uid).get(),
+    leagueCol(db, 'league_players').doc(uid).get().catch(() => null),
+  ]);
+  const friends = new Set(frSnap.exists && Array.isArray(frSnap.data()?.friends) ? frSnap.data().friends : []);
+  const myClass = classKey(me?.exists ? me.get('classLabel') : '');
+  const posts = snap.docs
+    .filter((d) => {
+      const x = d.data();
+      return x.visibility !== 'friends' || x.uid === uid || friends.has(x.uid);
+    })
+    .map((d) => view(d, uid, { friends, myClass }));
+  return { posts, myClass: me?.exists ? String(me.get('classLabel') || '') : '' };
+}
+
+/** Question de cours partagée depuis une mini-leçon (énoncé + propositions, jamais la réponse). */
+export async function postQuestion(db, uid, body, nowMs = Date.now()) {
+  const snapshot = cleanQuestionSnapshot(body.questionSnapshot);
+  if (!snapshot) return { error: 'EMPTY' };
+  const note = checkCommunityText(body.content, L.contentMax, { allowEmpty: true });
+  if (!note.ok) return { error: note.reason };
+  if (!(await takeQuota(db, uid, 'questions', L.questionsPerDay, nowMs))) return { error: 'DAY_LIMIT' };
+  const author = await authorOf(db, uid, body.authorClass);
+  const ref = postsCol(db).doc(`q_${newId(nowMs)}`);
+  await ref.create({
+    uid, type: 'question', ...author,
+    subject: String(body.subject || '').slice(0, 60),
+    chapterTitle: String(body.chapterTitle || '').slice(0, 120),
+    questionSnapshot: snapshot,
+    content: note.text,
+    visibility: 'public',
+    createdAt: new Date(nowMs).toISOString(), at: nowMs,
+    reactionsBy: {}, replies: [],
+  });
+  return { id: ref.id };
+}
+
+/** Check-in partagé (amis ou communauté). Une seule publication par check-in (clé fixe), 1 par jour. */
+export async function postCheckIn(db, uid, body, nowMs = Date.now()) {
+  const mood = MOODS.includes(body.mood) ? body.mood : null;
+  const visibility = body.visibility === 'friends' ? 'friends' : body.visibility === 'public' ? 'public' : null;
+  const entryId = String(body.entryId || '').replace(/[^\w-]/g, '').slice(0, 40);
+  if (!mood || !visibility || !entryId) return { error: 'EMPTY' };
+  const text = checkCommunityText(body.content, L.contentMax, { allowEmpty: true });
+  if (!text.ok) return { error: text.reason };
+  const ref = postsCol(db).doc(`c_${uid}_${entryId}`.slice(0, 140));
+  if ((await ref.get()).exists) return { id: ref.id, already: true };
+  if (!(await takeQuota(db, uid, 'checkins', L.checkinsPerDay, nowMs))) return { error: 'DAY_LIMIT' };
+  const author = await authorOf(db, uid, body.authorClass);
+  try {
+    await ref.create({
+      uid, type: 'checkin', ...author, mood, content: text.text, visibility,
+      createdAt: new Date(nowMs).toISOString(), at: nowMs,
+      reactionsBy: {}, replies: [],
+    });
+  } catch {
+    return { id: ref.id, already: true };
+  }
+  return { id: ref.id };
+}
+
+/** Réaction (une par élève, changeable ; null = retirer). Pas sur ses propres posts. */
+export async function reactPost(db, uid, id, reaction) {
+  const r = reaction === null || reaction === undefined || reaction === '' ? null : String(reaction);
+  if (r !== null && !COMMUNITY_REACTIONS.includes(r)) return { error: 'BAD_REACTION' };
+  const ref = postsCol(db).doc(String(id || '').slice(0, 140));
+  return db.runTransaction(async (tx) => {
+    const snap = await tx.get(ref);
+    if (!snap.exists) return { error: 'NOT_FOUND' };
+    if (snap.get('uid') === uid) return { error: 'OWN_POST' };
+    tx.update(ref, new FieldPath('reactionsBy', uid), r === null ? FieldValue.delete() : r);
+    const next = { ...(snap.get('reactionsBy') || {}) };
+    if (r === null) delete next[uid]; else next[uid] = r;
+    return { reactions: reactionCounts(next), myReaction: r };
+  });
+}
+
+/** Réponse (explication ou encouragement). Texte vérifié, limites par post et par jour. */
+export async function replyPost(db, uid, id, rawText, nowMs = Date.now()) {
+  const t = checkCommunityText(rawText, L.replyMax);
+  if (!t.ok) return { error: t.reason };
+  const ref = postsCol(db).doc(String(id || '').slice(0, 140));
+  const pre = await ref.get();
+  if (!pre.exists) return { error: 'NOT_FOUND' };
+  if (pre.get('visibility') === 'friends' && pre.get('uid') !== uid) {
+    const fr = await friendsCol(db).doc(uid).get();
+    if (!(fr.exists && (fr.get('friends') || []).includes(pre.get('uid')))) return { error: 'NOT_FOUND' };
+  }
+  if (!(await takeQuota(db, uid, 'replies', L.repliesPerDay, nowMs))) return { error: 'DAY_LIMIT' };
+  const author = await authorOf(db, uid);
+  return db.runTransaction(async (tx) => {
+    const snap = await tx.get(ref);
+    if (!snap.exists) return { error: 'NOT_FOUND' };
+    const replies = Array.isArray(snap.get('replies')) ? snap.get('replies') : [];
+    if (replies.length >= L.repliesPerPost) return { error: 'TOO_MANY' };
+    const reply = {
+      id: `r_${newId(nowMs)}`, uid, authorName: author.authorName, authorClass: author.authorClass,
+      text: t.text, createdAt: new Date(nowMs).toISOString(), isAcceptedAnswer: false,
+    };
+    tx.update(ref, { replies: [...replies, reply] });
+    const { uid: _u, ...pub } = reply;
+    return { reply: { ...pub, mine: true } };
+  });
+}
+
+/** L'auteur d'une question valide (ou retire) la meilleure explication : une seule à la fois. */
+export async function acceptReply(db, uid, id, replyId) {
+  const ref = postsCol(db).doc(String(id || '').slice(0, 140));
+  return db.runTransaction(async (tx) => {
+    const snap = await tx.get(ref);
+    if (!snap.exists) return { error: 'NOT_FOUND' };
+    if (snap.get('uid') !== uid || snap.get('type') !== 'question') return { error: 'NOT_AUTHOR' };
+    const replies = Array.isArray(snap.get('replies')) ? snap.get('replies') : [];
+    const target = replies.find((r) => r.id === replyId);
+    if (!target || target.uid === uid) return { error: 'NOT_FOUND' };
+    const on = !target.isAcceptedAnswer;
+    const next = replies.map((r) => ({ ...r, isAcceptedAnswer: on && r.id === replyId }));
+    tx.update(ref, { replies: next });
+    return { acceptedId: on ? replyId : null };
+  });
+}
+
+/** L'auteur retire son post. */
+export async function deletePost(db, uid, id) {
+  const ref = postsCol(db).doc(String(id || '').slice(0, 140));
+  const snap = await ref.get();
+  if (!snap.exists) return { deleted: true };
+  if (snap.get('uid') !== uid) return { error: 'NOT_AUTHOR' };
+  await ref.delete();
+  return { deleted: true };
+}

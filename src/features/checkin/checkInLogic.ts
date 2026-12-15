@@ -2,8 +2,8 @@
  * CHECK-IN « COMMENT ÉTAIT TA JOURNÉE ? » (fondateur, étape 1, 2026-12-15) — logique et stockage.
  * La question n'est posée qu'après une journée chargée, en fin d'après-midi ou en soirée, et jamais plus
  * d'une fois toutes les 48 h (réponse donnée OU « Plus tard » : les deux comptent).
- * Les réponses sont gardées sur le téléphone (par compte). La visibilité « amis » / « communauté » est
- * enregistrée pour l'étape 2 (fil d'entraide) : rien n'est publié tant qu'elle n'existe pas.
+ * Les réponses sont gardées sur le téléphone (par compte). « Amis » / « communauté » : publiées dans la
+ * Communauté d'entraide (étape 2, src/features/community/communityApi.ts → shareCheckIn).
  */
 import type { ClassSlot } from '../../types';
 import { toMinutes } from '../../lib/timetableLayout';
@@ -19,6 +19,8 @@ export interface CheckInEntry {
   message: string;
   visibility: CheckInVisibility;
   dayLoadHours: number;
+  /** Amis / communauté : date de publication dans la communauté (absente tant que ce n'est pas envoyé) */
+  sharedAt?: string;
 }
 
 export interface CheckInHistory {
@@ -90,6 +92,12 @@ function write(uid: string, h: CheckInHistory) {
 /** « Plus tard » ou fermeture : la question ne revient pas avant 48 h. */
 export function dismissCheckIn(uid: string, now = Date.now()) {
   write(uid, { ...readCheckInHistory(uid), lastCheckInPromptAt: now });
+}
+
+/** Check-in publié dans la communauté (ou refusé pour de bon) : on ne le renvoie plus. */
+export function markCheckInShared(uid: string, entryId: string, now = new Date()) {
+  const h = readCheckInHistory(uid);
+  write(uid, { ...h, entries: h.entries.map((e) => (e.id === entryId ? { ...e, sharedAt: now.toISOString() } : e)) });
 }
 
 export function saveCheckIn(uid: string, input: { mood: CheckInMood; message: string; visibility: CheckInVisibility; dayLoadHours: number }, now = new Date()): CheckInEntry {

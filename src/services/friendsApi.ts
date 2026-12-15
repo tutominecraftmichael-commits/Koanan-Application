@@ -95,7 +95,8 @@ async function waitForAuthUser() {
   return auth.currentUser;
 }
 
-async function call<T>(body: Record<string, unknown>): Promise<FriendApiResult<T>> {
+/** Appel authentifié à /api/league (aussi utilisé par la communauté, src/features/community/communityApi.ts). */
+export async function call<T>(body: Record<string, unknown>): Promise<FriendApiResult<T>> {
   const user = await waitForAuthUser();
   if (!user) return { ok: false, error: 'UNAUTHORIZED' };
   const attempt = async (refresh: boolean) => {
