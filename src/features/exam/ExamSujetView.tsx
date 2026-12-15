@@ -10,7 +10,7 @@
  * Les photos ne sont gardées nulle part : envoyées une fois pour la correction, puis oubliées.
  */
 import React, { useEffect, useRef, useState } from 'react';
-import { ArrowLeft, Camera, Clock, FileText, Trash2, ChevronDown, ChevronUp, Check, X, Minus, AlertTriangle, Target } from 'lucide-react';
+import { ArrowLeft, Camera, Clock, FileText, Trash2, ChevronDown, ChevronUp, Check, X, Minus, AlertTriangle, Target, PenLine } from 'lucide-react';
 import { studyGoalInfo } from '../../lib/studyGoals';
 import type { StudySession } from '../../types';
 import type { CurriculumGradeLevel, StemSubjectId } from '../../lib/curriculum/types';
@@ -111,6 +111,8 @@ export interface Correction {
     grille?: { critere: string; obtenu: number; sur: number }[];
   }[];
   appreciation: string;
+  /** Clarté du raisonnement et présentation de la copie (corrections depuis le 2026-12-15). */
+  presentation?: string;
   conseils: string[];
   pointsForts?: string[];
   aRevoir?: { notion: string; pourquoi: string }[];
@@ -153,6 +155,8 @@ export { PlainTextContext };
 
 /** « 1. » ou « 1 » → « 1. » ; « Sujet 1 » → « Sujet 1. » (jamais « 1.. »). */
 const numLabel = (n: string) => `${String(n || '').replace(/\.+$/, '')}.`;
+/** « B.1.a » (question 1.a de la partie B) → « Partie B · question 1.a » ; « 2.b » → « Question 2.b ». */
+const questionLabel = (n: string) => { const s = String(n || '').replace(/\.+$/, ''); const m = s.match(/^([A-Z])\.(.+)$/); return m ? `Partie ${m[1]} · question ${m[2]}` : `Question ${s}`; };
 
 const storageKey = (sessionId: string) => `konan_exam_sujet_v1_${sessionId}`;
 const pts = (n: number) => `${String(n).replace('.', ',')} point${n > 1 ? 's' : ''}`;
@@ -790,6 +794,17 @@ export const CorrectionReport: React.FC<{ correction: Correction; sujet: Sujet; 
         <p className="min-w-0 text-sm leading-relaxed text-sky-900 dark:text-sky-100">{correction.appreciation}</p>
       </div>
 
+      {/* 3 bis. Raisonnement et présentation : ils comptent dans la note (points retirés question par question) */}
+      {correction.presentation && (
+        <div className="flex gap-3 p-3.5 rounded-2xl bg-white border-2 border-slate-200 dark:bg-slate-900 dark:border-slate-700">
+          <PenLine className="w-5 h-5 shrink-0 mt-0.5 text-slate-500 dark:text-slate-400" />
+          <div className="min-w-0 space-y-0.5">
+            <SectionTitle>Raisonnement et présentation</SectionTitle>
+            <p className="text-sm leading-relaxed text-slate-700 dark:text-slate-200">{correction.presentation}</p>
+          </div>
+        </div>
+      )}
+
       {/* 3 bis. KONAN Plus : vers ton objectif (la note reste celle du barème officiel) */}
       {correction.versObjectif && (() => {
         const goal = studyGoalInfo(correction.objectif);
@@ -839,7 +854,7 @@ export const CorrectionReport: React.FC<{ correction: Correction; sujet: Sujet; 
                   return (
                     <li key={i} className={`p-3.5 space-y-2 border-l-4 ${st.edge}`}>
                       <div className="flex items-center justify-between gap-2">
-                        <span className="text-sm font-black text-slate-900 dark:text-white">Question {numLabel(q.numero).replace(/\.$/, '')}</span>
+                        <span className="text-sm font-black text-slate-900 dark:text-white">{questionLabel(q.numero)}</span>
                         <span className="flex items-center gap-2">
                           <span className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-black ${st.chip}`}>
                             <st.Icon className="w-3 h-3" />{st.label}
@@ -932,7 +947,7 @@ export const Corrige: React.FC<{ sujet: Sujet }> = ({ sujet }) => (
             return (
               <div key={i} className="p-3.5 space-y-2 text-sm">
                 <div className="flex items-center justify-between gap-2">
-                  <span className="font-black text-slate-900 dark:text-white">Question {numLabel(c.question).replace(/\.$/, '')}</span>
+                  <span className="font-black text-slate-900 dark:text-white">{questionLabel(c.question)}</span>
                   <span className="text-xs font-black text-slate-500 dark:text-slate-400 tabular-nums">{ptShort(c.points)}</span>
                 </div>
                 {etapes ? (
